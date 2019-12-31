@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20191001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20191001-fr-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> octobre 2019)
+du 29 septembre 1995 (Etat le 1<sup>er</sup> janvier 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -228,9 +228,9 @@ Les prestations au sens de l’al. 1 comprennent:[^47]
 
 - a.[^48]
   l’évaluation, les conseils et la coordination:[^49]
-  - 1. évaluation des besoins du patient et de l’environnement de ce dernier; planification, en collaboration avec le médecin et le patient, des mesures nécessaires,
+  - 1.[^50] évaluation des besoins du patient et de l’environnement de ce dernier; planification des mesures nécessaires,
   - 2. conseils au patient ainsi que, le cas échéant, aux intervenants non professionnels pour les soins, en particulier quant à la manière de gérer les symptômes de la maladie, pour l’administration des médicaments ou pour l’utilisation d’appareils médicaux; contrôles nécessaires,
-  - 3.[^50] coordination des mesures et dispositions par des infirmières et infirmiers spécialisés en lien avec des complications dans des situations de soins complexes et instables;
+  - 3.[^51] coordination des mesures et dispositions par des infirmières et infirmiers spécialisés en lien avec des complications dans des situations de soins complexes et instables;
 - b.
   les examens et les traitements:
   - 1. contrôle des signes vitaux (tension artérielle, pouls, température, respiration, poids),
@@ -239,39 +239,39 @@ Les prestations au sens de l’al. 1 comprennent:[^47]
   - 4. mesures thérapeutiques pour la respiration (telles que l’administration d’oxygène, les inhalations, les exercices respiratoires simples, l’aspiration),
   - 5. pose de sondes et de cathéters, ainsi que les soins qui y sont liés,
   - 6. soins en cas d’hémodialyse ou de dialyse péritonéale,
-  - 7.[^51] préparation et administration de médicaments ainsi que documentation des activités qui leur sont associées,
+  - 7.[^52] préparation et administration de médicaments ainsi que documentation des activités qui leur sont associées,
   - 8. administration entérale ou parentérale de solutions nutritives,
   - 9. surveillance de perfusions, de transfusions ou d’appareils servant au contrôle et au maintien des fonctions vitales ou au traitement médical,
   - 10. rinçage, nettoyage et pansement de plaies (y compris les escarres et les ulcères) et de cavités du corps (y compris les soins pour trachéo-stomisés et stomisés), soins pédicures pour les diabétiques,
   - 11. soins en cas de troubles de l’évacuation urinaire ou intestinale, y compris la rééducation en cas d’incontinence,
   - 12. assistance pour des bains médicinaux partiels ou complets, application d’enveloppements, cataplasmes et fangos,
-  - 13.[^52] soins destinés à la mise en œuvre au quotidien de la thérapie du médecin, tels que l’exercice de stratégies permettant de gérer la maladie et l’instruction pour la gestion des agressions, des angoisses et des idées paranoïaques,
-  - 14.[^53] soutien apporté aux malades psychiques dans des situations de crise, en particulier pour éviter les situations aiguës de mise en danger de soi-même ou d’autrui;
+  - 13.[^53] soins destinés à la mise en œuvre au quotidien de la thérapie du médecin, tels que l’exercice de stratégies permettant de gérer la maladie et l’instruction pour la gestion des agressions, des angoisses et des idées paranoïaques,
+  - 14.[^54] soutien apporté aux malades psychiques dans des situations de crise, en particulier pour éviter les situations aiguës de mise en danger de soi-même ou d’autrui;
 - c.
   les soins de base:
   - 1. soins de base généraux pour les patients dépendants, tels que: bander les jambes du patient, lui mettre des bas de compression, refaire son lit, l’installer, lui faire faire des exercices, le mobiliser, prévenir les escarres, prévenir et soigner les lésions de la peau consécutives à un traitement; aider aux soins d’hygiène corporelle et de la bouche; aider le patient à s’habiller et à se dévêtir, ainsi qu’à s’alimenter,
-  - 2.[^54] mesures destinées à surveiller et à soutenir les malades psychiques pour accomplir les actes ordinaires de la vie, telles que la planification et la structuration de leurs journées de manière appropriée, l’établissement et la promotion des contacts sociaux par un entraînement ciblé et le soutien lors de l’utilisation d’aides à l’orientation et du recours à des mesures de sécurité.
+  - 2.[^55] mesures destinées à surveiller et à soutenir les malades psychiques pour accomplir les actes ordinaires de la vie, telles que la planification et la structuration de leurs journées de manière appropriée, l’établissement et la promotion des contacts sociaux par un entraînement ciblé et le soutien lors de l’utilisation d’aides à l’orientation et du recours à des mesures de sécurité.
 
 <sup>2</sup>
 
 <sup>bis</sup> Les conditions suivantes doivent être remplies:
 
 - a. les prestations visées à l’al. 2, let. a, ch. 3, doivent être fournies par une infirmière ou un infirmier (art. 49 OAMal) pouvant justifier d’une expérience professionnelle de deux ans dans la collaboration interdisciplinaire et la gestion des patients dans des réseaux;
-- b. il appartient à une infirmière ou à un infirmier (art. 49 OAMal) pouvant justifier d’une expérience professionnelle de deux ans dans le domaine psychiatrique d’évaluer si des mesures telles que celles qui sont prévues à l’al. 2, let. b, ch. 13 et 14, et c, ch. 2, doivent être prises.[^55]
+- b. il appartient à une infirmière ou à un infirmier (art. 49 OAMal) pouvant justifier d’une expérience professionnelle de deux ans dans le domaine psychiatrique d’évaluer si des mesures telles que celles qui sont prévues à l’al. 2, let. b, ch. 13 et 14, et c, ch. 2, doivent être prises.[^56]
 
-<sup>2ter</sup> Les prestations peuvent être fournies de manière ambulatoire ou dans un établissement médico-social. Elles peuvent également être fournies exclusivement pendant le jour ou la nuit.[^56]
+<sup>2ter</sup> Les prestations peuvent être fournies de manière ambulatoire ou dans un établissement médico-social. Elles peuvent également être fournies exclusivement pendant le jour ou la nuit.[^57]
 
-<sup>3</sup> Sont réputées prestations de soins aigus et de transition au sens de l’art. 25*a*, al. 2, LAMal, les prestations mentionnées à l’al. 2, fournies par des personnes ou institutions au sens de l’al. 1, let. a à c, selon l’évaluation des soins requis prévue à l’al. 2, let. a, et à l’art. 8, après un séjour hospitalier et sur prescription d’un médecin de l’hôpital.[^57]
+<sup>3</sup> Sont réputées prestations de soins aigus et de transition au sens de l’art. 25*a*, al. 2, LAMal, les prestations mentionnées à l’al. 2, fournies par des personnes ou institutions au sens de l’al. 1, let. a à c, selon l’évaluation des soins requis prévue à l’al. 2, let. a, et à l’art. 8, après un séjour hospitalier et sur prescription d’un médecin de l’hôpital.[^58]
 
-###### Art. 7a[^58] Montants
+###### Art. 7a[^59] Montants
 
 <sup>1</sup>
 
 Pour les fournisseurs de prestations visés à l’art. 7, al. 1, let. a et b, l’assurance prend en charge les montants suivants, par heure, sur les coûts des prestations définies à l’art. 7, al. 2:
 
-- a. pour les prestations définies à l’art. 7, al. 2, let. a: 79 fr. 80;
-- b. pour les prestations définies à l’art. 7, al. 2, let. b: 65 fr. 40;
-- c. pour les prestations définies à l’art. 7, al. 2, let. c: 54 fr. 60.
+- a. pour les prestations définies à l’art. 7, al. 2, let. a: 76 fr. 90;
+- b. pour les prestations définies à l’art. 7, al. 2, let. b: 63 fr. 00;
+- c. pour les prestations définies à l’art. 7, al. 2, let. c: 52 fr. 60.[^60]
 
 <sup>2</sup> Le remboursement des montants, selon l’al. 1, s’effectue par unité de temps de 5 minutes. Au minimum 10 minutes sont remboursées.
 
@@ -279,80 +279,102 @@ Pour les fournisseurs de prestations visés à l’art. 7, al. 1, let. a et b, l
 
 Pour les fournisseurs de prestations visés à l’art. 7, al. 1, let. c, l’assurance prend en charge les montants suivants, par jour, sur les coûts des prestations définies à l’art. 7, al. 2:
 
-- a. jusqu’à 20 minutes de soins requis: 9 francs;
-- b. de 21 à 40 minutes de soins requis: 18 francs;
-- c. de 41 à 60 minutes de soins requis: 27 francs;
-- d. de 61 à 80 minutes de soins requis: 36 francs;
-- e. de 81 à 100 minutes de soins requis: 45 francs;
-- f. de 101 à 120 minutes de soins requis: 54 francs;
-- g. de 121 à 140 minutes de soins requis: 63 francs;
-- h. de 141 à 160 minutes de soins requis: 72 francs;
-- i. de 161 à 180 minutes de soins requis: 81 francs;
-- j. de 181 à 200 minutes de soins requis: 90 francs;
-- k. de 201 à 220 minutes de soins requis: 99 francs;
-- l. plus de 220 minutes de soins requis: 108 francs.
+- a. jusqu’à 20 minutes de soins requis: 9 fr 60;
+- b. de 21 à 40 minutes de soins requis: 19 fr. 20;
+- c. de 41 à 60 minutes de soins requis: 28 fr. 80;
+- d. de 61 à 80 minutes de soins requis: 38 fr. 40;
+- e. de 81 à 100 minutes de soins requis: 48 fr. 00;
+- f. de 101 à 120 minutes de soins requis: 57 fr. 60;
+- g. de 121 à 140 minutes de soins requis: 67 fr. 20;
+- h. de 141 à 160 minutes de soins requis: 76 fr. 80;
+- i. de 161 à 180 minutes de soins requis: 86 fr. 40;
+- j. de 181 à 200 minutes de soins requis: 96 fr. 00;
+- k. de 201 à 220 minutes de soins requis: 105 fr. 60;
+- l. plus de 220 minutes de soins requis: 115 fr. 20.[^61]
 
 <sup>4</sup> Pour les structures de soins de jour ou de nuit selon l’art. 7, al. 2<sup>ter</sup>, l’assurance prend en charge les montants selon l’al. 3, par jour ou par nuit, sur les coûts des prestations définies à l’art. 7, al. 2.
 
-###### Art. 7b[^59] Prise en charge des soins aigus et de transition
+###### Art. 7b[^62] Prise en charge des soins aigus et de transition
 
 <sup>1</sup> Le canton de résidence et les assureurs prennent en charge les coûts des prestations de soins aigus et de transition, selon leur part respective. Le canton de résidence fixe pour chaque année civile, au plus tard neuf mois avant le début de l’année civile, la part cantonale pour les habitants du canton. Celle-ci se monte à 55 % au moins.
 
-<sup>2</sup> Le canton de résidence verse sa part de la rémunération directement au fournisseur de prestations. Les modalités sont convenues entre le fournisseur de prestations et le canton de résidence. L’assureur et le canton de résidence peuvent convenir que le canton paie sa part à l’assureur et que ce dernier verse les deux parts au fournisseur de prestations. La facturation entre le fournisseur de prestations et l’assureur est réglée à l’art. 42 LAMal[^60].
+<sup>2</sup> Le canton de résidence verse sa part de la rémunération directement au fournisseur de prestations. Les modalités sont convenues entre le fournisseur de prestations et le canton de résidence. L’assureur et le canton de résidence peuvent convenir que le canton paie sa part à l’assureur et que ce dernier verse les deux parts au fournisseur de prestations. La facturation entre le fournisseur de prestations et l’assureur est réglée à l’art. 42 LAMal[^63].
 
-###### Art. 8[^61] Prescription ou mandat médical et évaluation des soins requis
+###### Art. 8[^64] Prescription ou mandat médical
 
-<sup>1</sup> La prescription ou le mandat médical détermine, sur la base de l’évaluation des soins requis et de la planification commune, les prestations à effectuer par les infirmiers ou par les organisations d’aide et de soins à domicile.
+<sup>1</sup> La prescription ou le mandat médical détermine si le patient a besoin de prestations au sens de l’art. 7, al. 2, ou de soins aigus et de transition au sens de l’art. 25*a*, al. 2, LAMal[^65]. Le médecin peut y déclarer la nécessité de certaines prestations au sens de l’art. 7, al. 2.
 
-<sup>2</sup> Sont compris dans l’évaluation des soins requis, l’appréciation de l’état général du patient, l’évaluation de son environnement ainsi que celle des soins et de l’aide dont il a besoin.
-
-<sup>3</sup> L’évaluation des soins requis se fonde sur des critères uniformes. Les résultats sont inscrits sur un formulaire. Celui-ci indiquera notamment le temps nécessaire prévu. Les partenaires tarifaires établissent un formulaire uniforme.
-
-<sup>3bis</sup> L’évaluation des soins aigus et de transition requis se fonde sur des critères uniformes. Les résultats sont inscrits sur un formulaire unique.[^62]
-
-<sup>4</sup> L’évaluation des soins requis dans les établissements médico-sociaux se fonde sur des besoins en soins requis (art. 9, al. 2). Le besoin en soins requis déterminé par le médecin tient lieu d’ordonnance ou de mandat médical.[^63]
-
-<sup>5</sup> Les assureurs peuvent exiger que leur soient communiquées les données de l’évaluation des soins requis relevant des prestations prévues à l’art. 7, al. 2.
-
-<sup>6</sup>
+<sup>2</sup>
 
 La durée de la prescription ou du mandat médical ne peut dépasser:
 
-- a. trois mois lorsque le patient est atteint d’une maladie aiguë;
-- b. six mois lorsque le patient est atteint d’une maladie de longue durée;
-- c. deux semaines lorsque le patient nécessite des soins aigus et de transition.[^64]
+- a. neuf mois pour les prestations prévues à l’art. 7, al. 2;
+- b. deux semaines pour les soins aigus et de transition au sens de l’art. 25*a*, al. 2, LAMal.
 
-<sup>6bis</sup> L’attestation médicale qui justifie l’allocation pour impotence grave ou moyenne versée par l’assurance-vieillesse et survivants, par l’assurance-invalidité ou par l’assurance-accidents vaut comme prescription ou mandat médical de durée illimitée en ce qui concerne les prestations de soins nécessitées par l’impotence. Lorsque l’allocation est révisée, l’assuré doit communiquer le résultat du réexamen à l’assureur. Une prescription ou un mandat médical doit être établi à la suite de la révision de l’allocation pour impotent.[^65]
+<sup>3</sup> L’attestation médicale qui justifie l’allocation pour impotence grave ou moyenne versée par l’assurance-vieillesse et survivants, par l’assurance-invalidité ou par l’assurance-accidents vaut comme prescription ou mandat médical de durée illimitée en ce qui concerne les prestations nécessitées par l’impotence. Lorsque l’allocation est révisée, l’assuré doit communiquer le résultat du réexamen à l’assureur. Une prescription ou un mandat médical doit être établi à la suite de la révision de l’allocation pour impotent.
 
-<sup>7</sup> La prescription ou le mandat médical, selon l’al. 6, let. a et b, peuvent être renouvelés.[^66]
+<sup>4</sup> Dans les cas visés à l’al. 2, let. a, la prescription ou le mandat médical peut être renouvelé.
 
-###### Art. 8a[^67] Procédure de contrôle et de conciliation
+###### Art. 8a[^66] Évaluation des soins requis
 
-<sup>1</sup> Les fournisseurs de prestations au sens de l’art. 7, al. 1, let. a et b, et les assureurs conviennent d’une procédure de contrôle et de conciliation commune pour les soins ambulatoires prodigués.
+<sup>1</sup> L’évaluation du besoin en prestations au sens de l’art. 7, al. 2, qui sont nécessaires pour mettre en œuvre la prescription ou le mandat médical au sens de l’art. 8 (évaluation des soins requis) est effectuée par un infirmier ou une infirmière au sens de l’art. 49 OAMal en collaboration avec le patient ou ses proches. Le résultat est transmis immédiatement pour information au médecin qui a établi la prescription ou le mandat médical.
 
-<sup>2</sup> À défaut de convention, le gouvernement cantonal fixe, après avoir entendu les parties, la procédure de contrôle et de conciliation prévue à l’al. 1.
+<sup>2</sup> Les prestations au sens de l’art. 7, al. 2, let. b, qui sont nécessaires selon les résultats de l’évaluation des soins requis ne peuvent être fournies qu’avec l’accord explicite du médecin. En cas de refus du médecin, une nouvelle évaluation des soins requis est effectuée. La nouvelle évaluation s’effectue en collaboration avec le médecin si celui-ci le juge nécessaire.
 
-<sup>3</sup> La procédure sert à vérifier le bien-fondé de l’évaluation des soins requis et à contrôler l’adéquation et le caractère économique des prestations. Les prescriptions ou les mandats médicaux peuvent être examinés par le médecin-conseil (art. 57 LAMal[^68]) lorsqu’ils prévoient plus de 60 heures de soins par trimestre. Lorsqu’ils prévoient moins de 60 heures de soins par trimestre, ils sont examinés par sondages.
+<sup>3</sup> L’évaluation des soins requis comprend aussi l’appréciation de l’état général du patient et l’évaluation de son environnement social.
 
-###### Art. 9[^69] Facturation
+<sup>4</sup> Elle se fonde sur des critères uniformes. Les résultats sont inscrits sur un formulaire standardisé, établi en commun par les fournisseurs de prestations et les assureurs. Celui-ci indique notamment le temps nécessaire aux prestations prévues.
+
+<sup>5</sup> L’instrument utilisé pour l’évaluation des soins requis doit permettre de saisir les données relatives aux indicateurs de qualité médicaux au sens de l’art. 59*a*, al. 1, let. f, LAMal[^67] grâce à des données de routine collectées lors de l’évaluation.
+
+<sup>6</sup> Les assureurs peuvent exiger que les données de l’évaluation des soins requis portant sur les prestations prévues à l’art. 7, al. 2, leur soient communiquées.
+
+<sup>7</sup> En cas de nouvelle prescription ou de nouveau mandat médical ou en cas de renouvellement de la prescription ou du mandat médical, une nouvelle évaluation des soins requis est effectuée.
+
+###### Art. 8b[^68] Évaluation des soins requis dans les établissements médico-sociaux
+
+<sup>1</sup>
+
+L’évaluation des soins requis dans les établissements médico-sociaux doit se fonder sur un instrument qui remplit les conditions suivantes:
+
+- a. distinguer les prestations au sens de l’art. 7, al. 2, des autres prestations;
+- b. se fonder sur les prestations effectivement fournies, déterminées dans des études qui évaluent le temps nécessaire pour fournir les soins requis, et garantir que la moyenne des prestations effectivement fournies respecte les temps de soins requis définis à l’art. 7*a*, al. 3, pour tous les cas que les études précitées attribuent à l’un d’entre eux;
+- c. présenter pour chaque temps de soins requis affiché la variance des prestations effectivement fournies que les études visées à la let. b ont déterminée.
+
+<sup>2</sup>
+
+Les études visées à l’al. 1, let. b, doivent respecter les critères suivants:
+
+- a.
+  reposer sur une méthode uniforme sur le plan suisse, établie en commun par les fournisseurs de prestations, les assureurs et les cantons, qui réponde aux conditions suivantes:
+  - 1. être reconnue scientifiquement,
+  - 2. permettre de distinguer les prestations au sens de l’art. 7, al. 2, des autres prestations;
+- b. avoir été réalisées en Suisse;
+- c. être suffisamment représentatives pour l’ensemble des patients des établissements médico-sociaux pour lesquels l’instrument évalue les soins requis.
+
+###### Art. 8c[^69] Procédure de contrôle
+
+La procédure de contrôle sert à vérifier le bien-fondé de l’évaluation des soins requis et à contrôler l’adéquation et le caractère économique des prestations par les fournisseurs de prestations visés à l’art. 7, al. 1, let. a et b. Si l’évaluation des soins requis prévoit plus de 60 heures de soins par trimestre, le médecin-conseil (art. 57 LAMal[^70]) peut vérifier l’évaluation. Si elle prévoit moins de 60 heures de soins par trimestre, le médecin-conseil procède par sondages systématiques. Les fournisseurs de prestations et les assureurs peuvent convenir de règles supplémentaires pour la procédure de contrôle.
+
+###### Art. 9[^71] Facturation
 
 <sup>1</sup> Les prestations définies à l’art. 7, al. 2, qui sont fournies par des infirmiers ou des infirmières ou par des organisations d’aide et de soins à domicile doivent être facturées selon leur nature.
 
 <sup>2</sup> Les prestations définies à l’art. 7, al. 2, qui sont fournies dans des établissements médico-sociaux doivent être facturées selon le besoin en soins requis.
 
-###### Art. 9a[^70]
+###### Art. 9a[^72]
 
-### Section 3a[^71] Conseils nutritionnels
+### Section 3a[^73] Conseils nutritionnels
 
-###### Art. 9b[^72]
+###### Art. 9b[^74]
 
 <sup>1</sup>
 
-Les diététiciens et les organisations de diététique, au sens des art. 46, 50*a* et 52*b* OAMal, prodiguent, sur prescription ou sur mandat médical, des conseils diététiques aux assurés qui souffrent des maladies suivantes:[^73]
+Les diététiciens et les organisations de diététique, au sens des art. 46, 50*a* et 52*b* OAMal, prodiguent, sur prescription ou sur mandat médical, des conseils diététiques aux assurés qui souffrent des maladies suivantes:[^75]
 
-- a.[^74] troubles du métabolisme;
-- b.[^75] obésité (indice de masse corporelle de plus de 30) et affections qui découlent de la surcharge pondérale ou qui y sont associées;
-- b<sup>bis</sup>.[^76] obésité et surpoids dans le cadre de la «thérapie individuelle multiprofessionnelle structurée ambulatoire pour enfants et adolescents en surpoids ou atteints d’obésité» selon annexe 1, ch. 4;
+- a.[^76] troubles du métabolisme;
+- b.[^77] obésité (indice de masse corporelle de plus de 30) et affections qui découlent de la surcharge pondérale ou qui y sont associées;
+- b<sup>bis</sup>.[^78] obésité et surpoids dans le cadre de la «thérapie individuelle multiprofessionnelle structurée ambulatoire pour enfants et adolescents en surpoids ou atteints d’obésité» selon annexe 1, ch. 4;
 - c. maladies cardio-vasculaires;
 - d. maladies du système digestif;
 - e. maladies des reins;
@@ -363,7 +385,7 @@ Les diététiciens et les organisations de diététique, au sens des art. 46, 50
 
 <sup>3</sup> Si les conseils nutritionnels doivent être poursuivis aux frais de l’assurance après douze séances, le médecin traitant en réfère au médecin-conseil; il lui transmet une proposition dûment motivée concernant la poursuite des conseils nutritionnels. Le médecin-conseil propose à l’assureur de poursuivre ou non les séances de conseils nutritionnels aux frais de l’assurance, en indiquant dans quelle mesure.
 
-### Section 3b[^77] Conseils aux diabétiques
+### Section 3b[^79] Conseils aux diabétiques
 
 ###### Art. 9c
 
@@ -376,7 +398,7 @@ L’assurance prend en charge le coût des conseils aux diabétiques qui sont pr
 
 <sup>2</sup> Les conseils aux diabétiques comprennent les conseils et les instructions sur tous les aspects des soins nécessaires au traitement de la maladie (*Diabetes mellitus*).
 
-<sup>3</sup> L’assurance prend en charge par prescription médicale au plus les coûts de dix séances de conseils. Pour que, après dix séances, celles-ci continuent à être prises en charge, le médecin traitant doit adresser un rapport au médecin-conseil de l’assureur et lui remettre une proposition dûment motivée. Le médecin-conseil propose de poursuivre ou non les conseils aux frais de l’assurance, en indiquant dans quelle mesure.[^78]
+<sup>3</sup> L’assurance prend en charge par prescription médicale au plus les coûts de dix séances de conseils. Pour que, après dix séances, celles-ci continuent à être prises en charge, le médecin traitant doit adresser un rapport au médecin-conseil de l’assureur et lui remettre une proposition dûment motivée. Le médecin-conseil propose de poursuivre ou non les conseils aux frais de l’assurance, en indiquant dans quelle mesure.[^80]
 
 <sup>4</sup> Les diététiciens (art. 50*a* OAMal) employés dans un centre de conseils de l’Association suisse du diabète peuvent prodiguer les prestations qui figurent à l’art. 9*b*, al. 1, let. a, ainsi qu’aux al. 2 et 3.
 
@@ -384,24 +406,24 @@ L’assurance prend en charge le coût des conseils aux diabétiques qui sont pr
 
 ###### Art. 10 Principe
 
-Les logopédistes-orthophonistes ou les organisations de logopédistes-orthophonistes traitent, sur prescription médicale, les patients souffrant de troubles du langage et de la parole, de l’articulation, de la voix ou du débit ayant une des causes suivantes:[^79]
+Les logopédistes-orthophonistes ou les organisations de logopédistes-orthophonistes traitent, sur prescription médicale, les patients souffrant de troubles du langage et de la parole, de l’articulation, de la voix ou du débit ayant une des causes suivantes:[^81]
 
 - a. atteinte cérébrale organique par infection, par traumatisme, comme séquelle post-opératoire, par intoxication, par tumeur ou par troubles vasculaires;
 - b. affections phoniatriques (par exemple malformation labio-maxillo-palatine partielle ou totale; altération de la mobilité bucco-linguo-faciale ou du voile du palais d’origine infectieuse ou traumatique ou comme séquelle post-opératoire; dysphonie hypo- ou hyperfonctionnelle; altération de la fonction du larynx d’origine infectieuse ou traumatique ou comme séquelle post-opératoire).
 
 ###### Art. 11 Conditions
 
-<sup>1</sup> L’assurance prend en charge, par prescription médicale, au plus douze séances de thérapie logopédique, le premier traitement devant intervenir dans les huit semaines qui suivent la prescription médicale.[^80]
+<sup>1</sup> L’assurance prend en charge, par prescription médicale, au plus douze séances de thérapie logopédique, le premier traitement devant intervenir dans les huit semaines qui suivent la prescription médicale.[^82]
 
 <sup>2</sup> Une nouvelle prescription médicale est nécessaire pour la prise en charge d’un plus grand nombre de séances.
 
-<sup>3</sup> Si une thérapie logopédique doit être poursuivie aux frais de l’assurance après un traitement équivalent à 60 séances d’une heure dans une période d’une année, le médecin traitant en réfère au médecin-conseil; il lui transmet une proposition dûment motivée concernant la poursuite de la thérapie. Le médecin-conseil propose de poursuivre ou non la thérapie aux frais de l’assurance, en indiquant dans quelle mesure.[^81]
+<sup>3</sup> Si une thérapie logopédique doit être poursuivie aux frais de l’assurance après un traitement équivalent à 60 séances d’une heure dans une période d’une année, le médecin traitant en réfère au médecin-conseil; il lui transmet une proposition dûment motivée concernant la poursuite de la thérapie. Le médecin-conseil propose de poursuivre ou non la thérapie aux frais de l’assurance, en indiquant dans quelle mesure.[^83]
 
 <sup>4</sup> Le médecin traitant adresse au médecin-conseil un rapport relatif au traitement et à l’indication de la thérapie au moins une fois par an.
 
 <sup>5</sup> Les rapports adressés au médecin-conseil, en application des al. 3 et 4, ne contiennent que les indications nécessaires à établir si le traitement continuera à être pris en charge par l’assureur.
 
-### Section 5[^82] Neuropsychologie
+### Section 5[^84] Neuropsychologie
 
 ###### Art. 11a
 
@@ -411,9 +433,9 @@ Les logopédistes-orthophonistes ou les organisations de logopédistes-orthophon
 
 ## Chapitre 3 Mesures de prévention
 
-###### Art. 12[^83] Principe
+###### Art. 12[^85] Principe
 
-L’assurance prend en charge les mesures médicales de prévention suivantes (art. 26 LAMal[^84]):
+L’assurance prend en charge les mesures médicales de prévention suivantes (art. 26 LAMal[^86]):
 
 - a. Vaccinations prophylactiques (art. 12*a*);
 - b. Mesures visant la prophylaxie des maladies (art. 12*b*);
@@ -421,27 +443,27 @@ L’assurance prend en charge les mesures médicales de prévention suivantes (a
 - d. Mesures de dépistage précoce de maladies chez certains groupes à risques (art. 12*d*);
 - e. Mesures de dépistage précoce de maladies dans toute la population; en font également partie les mesures qui s’adressent à toutes les personnes d’une certaine tranche d’âge ou uniquement aux hommes ou aux femmes (art. 12*e*).
 
-###### Art. 12a[^85] Vaccinations prophylactiques
+###### Art. 12a[^87] Vaccinations prophylactiques
 
 L’assurance prend en charge les coûts des vaccinations prophylactiques suivantes aux conditions ci-après:
 
 | Mesure | Conditions |
 |---|---|
-| a.[^86] Vaccination et rappels contre la diphtérie, le tétanos, la coqueluche, la poliomyélite; vaccination contre la rougeole, les oreillons et la rubéole | Selon le «Plan de vaccination suisse 2019» (Plan de vaccination 2019)[^87] établi par l’Office fédéral de la santé publique (OFSP) et la Commission fédérale pour les vaccinations (CFV). |
-| b.[^88] Vaccination contre Haemophilus influenzae | Selon le Plan de vaccination 2019, pour les enfants jusqu’à l’âge de 5 ans révolus. |
-| c.[^89] Vaccination contre l’influenza | 1. Vaccination annuelle pour les personnes présentant un risque de complications élevé, selon le Plan de vaccination 2019.2. En cas de menace de pandémie d’influenza ou lors d’une pandémie d’influenza, pour les personnes pour lesquelles l’OFSP recommande une vaccination (conformément à l’art. 12 de l’ordonnance du 27 avril 2005 sur la pandémie d’influenza[^90]). Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
-| d.[^91] Vaccination contre l’hépatite B | Selon le Plan de vaccination 2019. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
+| a.[^88] Vaccination et rappels contre la diphtérie, le tétanos, la coqueluche, la poliomyélite; vaccination contre la rougeole, les oreillons et la rubéole | Selon le «Plan de vaccination suisse 2019» (Plan de vaccination 2019)[^89] établi par l’Office fédéral de la santé publique (OFSP) et la Commission fédérale pour les vaccinations (CFV). |
+| b.[^90] Vaccination contre Haemophilus influenzae | Selon le Plan de vaccination 2019, pour les enfants jusqu’à l’âge de 5 ans révolus. |
+| c.[^91] Vaccination contre l’influenza | 1. Vaccination annuelle pour les personnes présentant un risque de complications élevé, selon le Plan de vaccination 2019.2.[^92] En cas de menace de pandémie d’influenza ou lors d’une pandémie d’influenza, pour les personnes pour lesquelles l’OFSP recommande une vaccination[^93].<br>Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
+| d.[^94] Vaccination contre l’hépatite B | Selon le Plan de vaccination 2019. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
 | e. Vaccination passive avec Hépatites B-Immunoglobuline | Pour les nouveau-nés de mères HbsAg‑positives. |
-| f.[^92] Vaccination contre les pneumocoques | Selon le Plan de vaccination 2019, pour les enfants jusqu’à l’âge de 5 ans révolus. |
-| g.[^93] Vaccination contre les méningocoques | Selon le Plan de vaccination 2019. Les coûts ne sont pris en charge que pour les vaccinations effectuées à l’aide de vaccins autorisés pour le groupe d’âge concerné. En cas d’indication professionnelle ou de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
-| h.[^94] Vaccination contre la tuberculose | Avec le vaccin BCG, selon le Plan de vaccination 2019. |
-| i.[^95] Vaccination contre l’encéphalite à tiques | Selon le Plan de vaccination 2019. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. |
-| j.[^96] Vaccination contre la varicelle | Selon le Plan de vaccination 2019. |
-| k.[^97] Vaccination contre le papillomavirus humain | 1. Selon le Plan de vaccination 2019:a. vaccination de base des filles de 11 à 15 ans révolus;b. vaccination des filles et des jeunes femmes de 15 à 27 ans révolus; c. vaccination complémentaire pour les garçons et les jeunes hommes de 11 à 27 ans révolus.2. Vaccination dans le cadre de programmes cantonaux de vaccination qui doivent satisfaire aux exigences minimales suivantes:a. l’information des groupes cibles et de leurs parents ou représentants légaux sur la disponibilité des vaccins et les recommandations de l’OFSP et de la CFV visées au ch. 1 est assurée;b. la vaccination complète est visée;c. les prestations et les obligations des responsables du programme, des médecins chargés de la vaccination et des assureurs-maladie sont définies;d. la collecte des données, le décompte, les flux d’information et les flux financiers sont réglés.3. Aucune franchise n’est prélevée sur cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris).4. La prise en charge du vaccin nonavalent est en cours d’évaluation; elle est limitée au 31 décembre 2022. |
-| l.[^98] Vaccination contre l’hépatite A | Selon le Plan de vaccination 2019. Pour les personnes suivantes:– pour les patients atteints d’une affection chronique du foie;– pour les enfants en provenance de pays à forte ou moyenne endémie qui vivent en Suisse et retournent dans leur pays d’origine pour un séjour temporaire;– pour les consommateurs de drogue par injection;– pour les hommes ayant des relations sexuelles avec d’autres hommes en dehors d’une relation stable. Vaccination post-expositionnelle dans les sept jours suivant l’exposition. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
+| f.[^95] Vaccination contre les pneumocoques | Selon le Plan de vaccination 2019, pour les enfants jusqu’à l’âge de 5 ans révolus. |
+| g.[^96] Vaccination contre les méningocoques | Selon le Plan de vaccination 2019. Les coûts ne sont pris en charge que pour les vaccinations effectuées à l’aide de vaccins autorisés pour le groupe d’âge concerné. En cas d’indication professionnelle ou de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
+| h.[^97] Vaccination contre la tuberculose | Avec le vaccin BCG, selon le Plan de vaccination 2019. |
+| i.[^98] Vaccination contre l’encéphalite à tiques | Selon le Plan de vaccination 2019. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. |
+| j.[^99] Vaccination contre la varicelle | Selon le Plan de vaccination 2019. |
+| k.[^100] Vaccination contre le papillomavirus humain | 1. Selon le Plan de vaccination 2019:a. vaccination de base des filles de 11 à 15 ans révolus;b. vaccination des filles et des jeunes femmes de 15 à 27 ans révolus; c. vaccination complémentaire pour les garçons et les jeunes hommes de 11 à 27 ans révolus.2. Vaccination dans le cadre de programmes cantonaux de vaccination qui doivent satisfaire aux exigences minimales suivantes:a. l’information des groupes cibles et de leurs parents ou représentants légaux sur la disponibilité des vaccins et les recommandations de l’OFSP et de la CFV visées au ch. 1 est assurée;b. la vaccination complète est visée;c. les prestations et les obligations des responsables du programme, des médecins chargés de la vaccination et des assureurs-maladie sont définies;d. la collecte des données, le décompte, les flux d’information et les flux financiers sont réglés.3. Aucune franchise n’est prélevée sur cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris).4. La prise en charge du vaccin nonavalent est en cours d’évaluation; elle est limitée au 31 décembre 2022. |
+| l.[^101] Vaccination contre l’hépatite A | Selon le Plan de vaccination 2019. Pour les personnes suivantes:– pour les patients atteints d’une affection chronique du foie;– pour les enfants en provenance de pays à forte ou moyenne endémie qui vivent en Suisse et retournent dans leur pays d’origine pour un séjour temporaire;– pour les consommateurs de drogue par injection;– pour les hommes ayant des relations sexuelles avec d’autres hommes en dehors d’une relation stable. Vaccination post-expositionnelle dans les sept jours suivant l’exposition. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
 | m. Vaccination contre la rage | Vaccination post-expositionnelle, après une morsure par un animal enragé ou susceptible de l’être. En cas d’indication professionnelle la vaccination n’est pas prise en charge par l’assurance. |
 
-###### Art. 12b[^99] Mesures visant la prophylaxie de maladies
+###### Art. 12b[^102] Mesures visant la prophylaxie de maladies
 
 L’assurance prend en charge les coûts des mesures suivantes visant la prophylaxie de maladies aux conditions ci-après:
 
@@ -449,67 +471,67 @@ L’assurance prend en charge les coûts des mesures suivantes visant la prophyl
 |---|---|
 | a. Prophylaxie à la vitamine K | Chez les nouveau-nés (3 doses). |
 | b. Prophylaxie du rachitisme à la vitamine D | Chez les enfants pendant leur première année. |
-| c.[^100] Prophylaxie VIH post-exposition | Selon les recommandations de l’OFSP du 24 novembre 2014 (Bulletin de l’OFSP n<sup>o</sup> 48, 2014)[^101]. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. |
-| d.[^102] Immunisation passive post-expositionnelle | Selon les recommandations de l’OFSP et de la Commission suisse pour les vaccinations (directives et recommandations «Immunisation passive post-expositionnelle» d’octobre 2004)[^103]. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. |
-| e.[^104] Mastectomie et / ou adnexectomie prophylactique | Chez les porteuses du gène BRCA1 ou BRCA2. |
+| c.[^103] Prophylaxie VIH post-exposition | Selon les recommandations de l’OFSP du 24 novembre 2014 (Bulletin de l’OFSP n<sup>o</sup> 48, 2014)[^104]. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. |
+| d.[^105] Immunisation passive post-expositionnelle | Selon les recommandations de l’OFSP et de la Commission suisse pour les vaccinations (directives et recommandations «Immunisation passive post-expositionnelle» d’octobre 2004)[^106]. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. |
+| e.[^107] Mastectomie et / ou adnexectomie prophylactique | Chez les porteuses du gène BRCA1 ou BRCA2. |
 
-###### Art. 12c[^105] Examens concernant l’état de santé général
+###### Art. 12c[^108] Examens concernant l’état de santé général
 
 L’assurance prend en charge les coûts des mesures suivantes concernant l’état de santé général aux conditions ci-après:
 
 | Mesure | Conditions |
 |---|---|
-| a.[^106] Examen de bonne santé et de développement de l’enfant d’âge préscolaire | Selon les recommandations des «Checklists pour les examens de prévention», éditées par la Société suisse de pédiatrie (4<sup>e</sup> édition, 2011[^107]). Huit examens au maximum sont pris en charge. |
+| a.[^109] Examen de bonne santé et de développement de l’enfant d’âge préscolaire | Selon les recommandations des «Checklists pour les examens de prévention», éditées par la Société suisse de pédiatrie (4<sup>e</sup> édition, 2011[^110]). Huit examens au maximum sont pris en charge. |
 
-###### Art. 12d[^108] Mesures en vue du dépistage précoce de maladies chez certains groupes à risques
+###### Art. 12d[^111] Mesures en vue du dépistage précoce de maladies chez certains groupes à risques
 
 <sup>1</sup> L’assurance prend en charge les coûts des mesures suivantes en vue du dépistage précoce de maladies chez certains groupes à risques aux conditions ci-après:
 
 | Mesure | Conditions |
 |---|---|
-| a.[^109] Test VIH | Pour les nourrissons de mères séropositives. Pour les autres personnes, selon la directive de l’OFSP «Dépistage du VIH effectué sur l’initiative des médecins en présence de certaines pathologies (maladies évocatrices d’une infection à VIH)» du 18 mai 2015[^110]. |
+| a.[^112] Test VIH | Pour les nourrissons de mères séropositives. Pour les autres personnes, selon la directive de l’OFSP «Dépistage du VIH effectué sur l’initiative des médecins en présence de certaines pathologies (maladies évocatrices d’une infection à VIH)» du 18 mai 2015[^113]. |
 | b. Coloscopie | En cas de cancer du côlon familial (au moins trois parents du premier degré atteints ou un avant l’âge de 30 ans). |
 | c. Examen de la peau | En cas de risque élevé de mélanome familial (mélanome chez un parent au premier degré). |
-| d.[^111] Mammographie numérique, IRM du sein | [tab]1.[^112] Pour les femmes présentant un risque modérément ou fortement accru de cancer du sein en raison d’antécédents familiaux ou d’antécédents personnels comparables. Désignation du risque selon le document de référence de l’OFSP «Évaluation du risque» (état 2/2015)[^113].Pour déterminer si le risque est fortement accru, un conseil génétique au sens de la let. f doit être effectué. Indication, fréquence et méthode d’analyse adaptées en fonction du risque et de l’âge, selon le document de référence de l’OFSP «Schéma de surveillance» (état 2/2015)<sup>[^114]</sup>. Un entretien explicatif et de conseil doit précéder le premier examen et être consigné.2. Pose de l’indication, entretien explicatif et de conseil, réalisation de surveillance ainsi que conseils et analyses supplémentaires en cas de résultats anormaux par un centre du sein certifié qui répond aux exigences du «Label de qualité pour les centres du sein» d’octobre 2015 de la Ligue suisse contre le cancer et de la Société suisse de sénologie[^115], rédigées d’après les recommandations «The requirements of a specialist Breast Centre» de la*European society of breast cancer specialists* publiées le 19 août 2013[^116] ou d’après les critères «Erhebungsbogen Brustkrebszentren» de la Société allemande contre le cancer et de la Société allemande pour la sénologie publiés le 14 juillet 2016[^117].Subsidiairement, l’imagerie peut être effectuée par un fournisseur de prestations qui collabore sur la base d’un contrat avec un centre du sein certifié.Si l’imagerie doit être effectuée dans un centre non reconnue, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. |
+| d.[^114] Mammographie numérique, IRM du sein | [tab]1.[^115] Pour les femmes présentant un risque modérément ou fortement accru de cancer du sein en raison d’antécédents familiaux ou d’antécédents personnels comparables. Désignation du risque selon le document de référence de l’OFSP «Évaluation du risque» (état 2/2015)[^116].Pour déterminer si le risque est fortement accru, un conseil génétique au sens de la let. f doit être effectué. Indication, fréquence et méthode d’analyse adaptées en fonction du risque et de l’âge, selon le document de référence de l’OFSP «Schéma de surveillance» (état 2/2015)<sup>[^117]</sup>. Un entretien explicatif et de conseil doit précéder le premier examen et être consigné.2. Pose de l’indication, entretien explicatif et de conseil, réalisation de surveillance ainsi que conseils et analyses supplémentaires en cas de résultats anormaux par un centre du sein certifié qui répond aux exigences du «Label de qualité pour les centres du sein» d’octobre 2015 de la Ligue suisse contre le cancer et de la Société suisse de sénologie[^118], rédigées d’après les recommandations «The requirements of a specialist Breast Centre» de la*European society of breast cancer specialists* publiées le 19 août 2013[^119] ou d’après les critères «Erhebungsbogen Brustkrebszentren» de la Société allemande contre le cancer et de la Société allemande pour la sénologie publiés le 14 juillet 2016[^120].Subsidiairement, l’imagerie peut être effectuée par un fournisseur de prestations qui collabore sur la base d’un contrat avec un centre du sein certifié.Si l’imagerie doit être effectuée dans un centre non reconnue, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. |
 | e. Test de contracture musculaire in vitro concernant la détection d’une prédisposition pour l’hyperthermie maligne | Chez les personnes ayant présenté lors d’une anesthésie un épisode laissant soupçonner une hyperthermie maligne et chez la parenté consanguine au premier degré des personnes pour lesquelles une hyperthermie maligne sous anesthésie est connue et une prédisposition pour l’hyperthermie maligne est documentée. Dans un centre reconnu par le European Malignant Hyperthermia Group. |
-| f.[^118] Conseil génétique, pose d’indication pour des analyses génétiques et prescription des analyses de laboratoire associées conformément à la liste des analyses (LA) en cas de suspicion de prédisposition à un cancer héréditaire | Chez les patients et leurs parents au premier degré présentant:– un syndrome héréditaire de cancer du sein ou de l’ovaire– une polypose colique ou une forme atténuée de polypose colique– un syndrome héréditaire de cancer colorectal sans polypose (syndrome HNPCC, hereditary non polypotic colon cancer)– un rétinoblastome. Par des médecins spécialisés en génétique médicale ou par des membres du «Network for Cancer Predisposition Testing and Counseling» du Groupe suisse de recherche clinique sur le cancer (SAKK) pouvant prouver leur collaboration technique avec un médecin spécialisé en génétique médicale. |
-| g.[^119] Conseil génétique, pose d’indication pour des analyses génétiques et prescription des analyses de laboratoire associées conformément à la liste des analyses (LA) en cas de suspicion de prédisposition à une porphyrie (hépathique) aiguë (porphyrie aiguë intermittente, porphyrie variegata ou coproporphyrie héréditaire) | Pour les membres de la famille d’une personne souffrant de la maladie de façon avérée qui présentent un risque d’au moins 12,5 % d’hériter cette maladie génétique. |
+| f.[^121] Conseil génétique, pose d’indication pour des analyses génétiques et prescription des analyses de laboratoire associées conformément à la liste des analyses (LA) en cas de suspicion de prédisposition à un cancer héréditaire | Chez les patients et leurs parents au premier degré présentant:– un syndrome héréditaire de cancer du sein ou de l’ovaire– une polypose colique ou une forme atténuée de polypose colique– un syndrome héréditaire de cancer colorectal sans polypose (syndrome HNPCC, hereditary non polypotic colon cancer)– un rétinoblastome. Par des médecins spécialisés en génétique médicale ou par des membres du «Network for Cancer Predisposition Testing and Counseling» du Groupe suisse de recherche clinique sur le cancer (SAKK) pouvant prouver leur collaboration technique avec un médecin spécialisé en génétique médicale. |
+| g.[^122] Conseil génétique, pose d’indication pour des analyses génétiques et prescription des analyses de laboratoire associées conformément à la liste des analyses (LA) en cas de suspicion de prédisposition à une porphyrie (hépathique) aiguë (porphyrie aiguë intermittente, porphyrie variegata ou coproporphyrie héréditaire) | Pour les membres de la famille d’une personne souffrant de la maladie de façon avérée qui présentent un risque d’au moins 12,5 % d’hériter cette maladie génétique. |
 
-<sup>2</sup> Si l’attribution à un groupe de risque repose sur un certain degré de parenté avec une ou plusieurs personnes malades, celui-ci est déterminé sur la base de données anamnestiques au sens bio-médical.[^120]
+<sup>2</sup> Si l’attribution à un groupe de risque repose sur un certain degré de parenté avec une ou plusieurs personnes malades, celui-ci est déterminé sur la base de données anamnestiques au sens bio-médical.[^123]
 
-###### Art. 12e[^121] Mesures de dépistage précoce de maladies dans toute la population
+###### Art. 12e[^124] Mesures de dépistage précoce de maladies dans toute la population
 
 L’assurance prend en charge les coûts des mesures suivantes en vue du dépistage précoce de maladies dans toute la population aux conditions ci-après:
 
 | Mesure | Conditions |
 |---|---|
-| a.[^122] Dépistage de: phénylcétonurie, galactosémie, déficit en biotinidase, syndrome adrénogénital, hypothyroïdie congénitale, déficit en acyl-CoA medium-chain-déhydrogénase (MCAD), fibrose kystique, acidurie glutarique de type 1, maladie du sirop d’érable, déficits immunitaires congénitaux sévères. | Pour les nouveau-nés. Analyses de laboratoire selon la liste des analyses (LA). |
-| b.[^123] Examen gynécologique, y compris les prélèvements de dépistage cytologiques cervico-vaginaux | Les deux premiers examens, y compris les prélèvements de dépistage cytologiques, sont réalisés annuellement puis tous les trois ans. Ce schéma est valable en cas de résultats normaux. Sinon, la fréquence des examens dépend de l’évaluation clinique. |
-| c.[^124] Mammographie de dépistage | Dès l’âge de 50 ans, tous les deux ans. Dans le cadre d’un programme organisé de dépistage du cancer du sein qui remplit les conditions fixées par l’ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein par mammographie[^125]. Aucune franchise n’est prélevée sur cette prestation. |
-| d.[^126] Dépistage du cancer du côlon | Tranche d’âge de 50 à 69 ans Méthodes:– analyse visant à détecter la présence de sang occulte dans les selles, tous les deux ans, analyses de laboratoire selon la liste des analyses (LA), coloscopie en cas de résultat positif, ou– coloscopie, tous les dix ans. Si l’analyse a lieu dans le cadre des programmes cantonaux genevois, grisons, jurassiens, neuchâtelois, uranais, vaudois, valaisan ou de l’arrondissement administratif du Jura bernois, aucune franchise n’est perçue pour cette prestation. |
+| a.[^125] Dépistage de: phénylcétonurie, galactosémie, déficit en biotinidase, syndrome adrénogénital, hypothyroïdie congénitale, déficit en acyl-CoA medium-chain-déhydrogénase (MCAD), fibrose kystique, acidurie glutarique de type 1, maladie du sirop d’érable, déficits immunitaires congénitaux sévères. | Pour les nouveau-nés. Analyses de laboratoire selon la liste des analyses (LA). |
+| b.[^126] Examen gynécologique, y compris les prélèvements de dépistage cytologiques cervico-vaginaux | Les deux premiers examens, y compris les prélèvements de dépistage cytologiques, sont réalisés annuellement puis tous les trois ans. Ce schéma est valable en cas de résultats normaux. Sinon, la fréquence des examens dépend de l’évaluation clinique. |
+| c.[^127] Mammographie de dépistage | Dès l’âge de 50 ans, tous les deux ans. Dans le cadre d’un programme organisé de dépistage du cancer du sein qui remplit les conditions fixées par l’ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein par mammographie[^128]. Aucune franchise n’est prélevée sur cette prestation. |
+| d.[^129] Dépistage du cancer du côlon | Tranche d’âge de 50 à 69 ans Méthodes:– analyse visant à détecter la présence de sang occulte dans les selles, tous les deux ans, analyses de laboratoire selon la liste des analyses (LA), coloscopie en cas de résultat positif, ou– coloscopie, tous les dix ans. Si l’analyse a lieu dans le cadre des programmes cantonaux de Bâle-Ville, de Fribourg, de Genève, des Grisons, du Jura, de Neuchâtel, d’Uri, de Vaud, du Valais ou de l’arrondissement administratif du Jura bernois, aucune franchise n’est perçue pour cette prestation. |
 
 ## Chapitre 4 Prestations spécifiques en cas de maternité
 
 ###### Art. 13 Examens de contrôle
 
-L’assurance prend en charge, en cas de maternité, les examens de contrôle suivants (art. 29, al. 2, let. a, LAMal[^127]):
+L’assurance prend en charge, en cas de maternité, les examens de contrôle suivants (art. 29, al. 2, let. a, LAMal[^130]):
 
 | Mesure | Conditions |
 |---|---|
 | a. contrôles |  |
-| 1.[^128] lors d’une grossesse normale sept examens | – *première consultation:* anamnèse, examen gynécologique et clinique, conseils, examen des veines et recherche d’œdèmes des jambes; prescription des analyses de laboratoire nécessaires conformément à la liste des analyses (LA);– *consultations ultérieures:* contrôle de l’état de santé général, notamment du poids, de la tension artérielle et de la hauteur de l’utérus, examen urinaire et auscultation des bruits cardiaques fœtaux; prescription des analyses de laboratoire nécessaires conformément à la liste des analyses (LA); conseils généraux relatifs à la grossesse et plus précisément aux troubles liés à la grossesse.– Si les contrôles ont été faits exclusivement par des médecins, ceux-ci informent l’assurée que l’entretien de conseil avec une sage-femme visé à l’art. 14 est judicieux durant le deuxième trimestre. |
+| 1.[^131] lors d’une grossesse normale sept examens | – *première consultation:* anamnèse, examen gynécologique et clinique, conseils, examen des veines et recherche d’œdèmes des jambes; prescription des analyses de laboratoire nécessaires conformément à la liste des analyses (LA);– *consultations ultérieures:* contrôle de l’état de santé général, notamment du poids, de la tension artérielle et de la hauteur de l’utérus, examen urinaire et auscultation des bruits cardiaques fœtaux; prescription des analyses de laboratoire nécessaires conformément à la liste des analyses (LA); conseils généraux relatifs à la grossesse et plus précisément aux troubles liés à la grossesse.– Si les contrôles ont été faits exclusivement par des médecins, ceux-ci informent l’assurée que l’entretien de conseil avec une sage-femme visé à l’art. 14 est judicieux durant le deuxième trimestre. |
 | 2. lors d’une grossesse à risque | renouvellement des examens selon l’évaluation clinique |
-| b.[^129] contrôles ultrasonographiques |  |
-| 1.[^130] lors d’une grossesse normale: une échographie entre la 12<sup>e</sup> et la 14<sup>e</sup> semaine de grossesse; une échographie entre la 20<sup>e</sup> et la 23<sup>e</sup> semaine de grossesse. | Après un entretien approfondi d’explication et de conseil qui doit être consigné. Selon les «Recommandations pour les examens échographiques en cours de grossesse», de la Société suisse d’ultrasonographie en médecine (SSUM), section gynécologie et obstétrique, 3e édition (2011)[^131]. Seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale (SSUM). Seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale (SSUM). |
+| b.[^132] contrôles ultrasonographiques |  |
+| 1.[^133] lors d’une grossesse normale: une échographie entre la 12<sup>e</sup> et la 14<sup>e</sup> semaine de grossesse; une échographie entre la 20<sup>e</sup> et la 23<sup>e</sup> semaine de grossesse. | Après un entretien approfondi d’explication et de conseil qui doit être consigné. Selon les «Recommandations pour les examens échographiques en cours de grossesse», de la Société suisse d’ultrasonographie en médecine (SSUM), section gynécologie et obstétrique, 3e édition (2011)[^134]. Seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale (SSUM). Seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale (SSUM). |
 | 2. lors d’une grossesse à risque | renouvellement des examens selon l’évaluation clinique Seulement par des médecins avec attestation de formation continue (AFC) en ultrasonographie prénatale. |
-| b<sup>bis</sup>.[^132] test du premier trimestre | Analyse prénatale du risque de trisomie 21, 18 et 13: en mesurant la clarté nucale par échographie (entre la 12<sup>e</sup> et la 14<sup>e</sup> semaine), par dosage de la PAPP-A et de la fraction libre de la bêta-hCG dans le sang maternel, sur la base d’autres facteurs liés au fœtus et à la mère. Information conformément à l’art. 16 et respect du droit à l’autodétermination au sens de l’art. 18 de la loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine (LAGH)[^133]. Prescription seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale de la SSUM et certification complémentaire pour la mesure de la clarté nucale. Mesure de la clarté nucale seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale (SSUM). Analyses de laboratoire selon la liste des analyses (LA). |
-| b<sup>ter</sup>.[^134] test prénatal non invasif (TPNI) | Uniquement pour détecter une trisomie 21, 18 ou 13. À partir de la 12<sup>e</sup> semaine de grossesse. Chez les femmes enceintes dont le fœtus présente un risque de 1:1000 ou plus de trisomie 21, 18 ou 13. Évaluation du risque et pose de l’indication en cas de malformation du fœtus détectée pendant l’examen échographique, selon l’avis d’experts n<sup>o</sup> 52 du 14 mars 2018[^135] de Gynécologie suisse rédigé par le groupe de travail de l’Académie de médecine fœto-maternelle et la Société suisse de génétique médicale. En cas de grossesse gémellaire, les TPNI par micro-réseau ou par polymorphisme mononucléotidique (SNP) sont exclus de la prise en charge des coûts par l’assurance. Après un entretien explicatif et de conseil conformément aux art. 14 et 15 LAGH et après obtention du consentement écrit de la femme enceinte, dans le respect de son droit à l’autodétermination au sens de l’art. 18 LAGH. Prescription seulement par des spécialistes en gynécologie et obstétrique avec formation approfondie en médecine fœto-maternelle, par des spécialistes en génétique médicale ou par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale de la SSUM. Analyses de laboratoire selon la liste des analyses (LA). Si le sexe du fœtus est déterminé pour des raisons techniques, cette information ne peut être communiquée avant la fin de la 12<sup>e</sup> semaine d’aménorrhée. |
-| c.[^136] examen pré-partum au moyen de la cardiotocographie | lors d’une grossesse à risque |
-| d.[^137] amniocentèse, prélèvement des villosités choriales, cordocentèse | Après un entretien approfondi qui doit être consigné dans les cas suivants:– pour confirmer un résultat positif chez les femmes enceintes dont le test de diagnostic prénatal non invasif (DPNI) laisse fortement supposer que le fœtus est atteint d’une trisomie 21, 18 ou 13 ou dont le test du premier trimestre indique qu’elles présentent un risque de 1:380 ou plus que le fœtus soit atteint d’une telle maladie;– pour les femmes enceintes chez lesquelles le résultat de l’échographie, l’anamnèse familiale ou toute autre raison laisse supposer un risque de 1:380 ou plus que le fœtus soit atteint d’une maladie due à des facteurs exclusivement génétiques;– en cas de mise en danger du foetus par une complication, une maladie de la femme enceinte, une maladie qui n'est pas due à des facteurs génétiques ou par des troubles du développement du foetus; Prescription d’analyses génétiques seulement par des spécialistes en gynécologie et obstétrique avec formation approfondie en médecine fœto-maternelle, par des spécialistes en génétique médicale ou par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale de la SSUM. – Analyses de laboratoire selon la liste des analyses (LA). |
+| b<sup>bis</sup>.[^135] test du premier trimestre | Analyse prénatale du risque de trisomie 21, 18 et 13: en mesurant la clarté nucale par échographie (entre la 12<sup>e</sup> et la 14<sup>e</sup> semaine), par dosage de la PAPP-A et de la fraction libre de la bêta-hCG dans le sang maternel, sur la base d’autres facteurs liés au fœtus et à la mère. Information conformément à l’art. 16 et respect du droit à l’autodétermination au sens de l’art. 18 de la loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine (LAGH)[^136]. Prescription seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale de la SSUM et certification complémentaire pour la mesure de la clarté nucale. Mesure de la clarté nucale seulement par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale (SSUM). Analyses de laboratoire selon la liste des analyses (LA). |
+| b<sup>ter</sup>.[^137] test prénatal non invasif (TPNI) | Uniquement pour détecter une trisomie 21, 18 ou 13. À partir de la 12<sup>e</sup> semaine de grossesse. Chez les femmes enceintes dont le fœtus présente un risque de 1:1000 ou plus de trisomie 21, 18 ou 13. Évaluation du risque et pose de l’indication en cas de malformation du fœtus détectée pendant l’examen échographique, selon l’avis d’experts n<sup>o</sup> 52 du 14 mars 2018[^138] de Gynécologie suisse rédigé par le groupe de travail de l’Académie de médecine fœto-maternelle et la Société suisse de génétique médicale. En cas de grossesse gémellaire, les TPNI par micro-réseau ou par polymorphisme mononucléotidique (SNP) sont exclus de la prise en charge des coûts par l’assurance. Après un entretien explicatif et de conseil conformément aux art. 14 et 15 LAGH et après obtention du consentement écrit de la femme enceinte, dans le respect de son droit à l’autodétermination au sens de l’art. 18 LAGH. Prescription seulement par des spécialistes en gynécologie et obstétrique avec formation approfondie en médecine fœto-maternelle, par des spécialistes en génétique médicale ou par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale de la SSUM. Analyses de laboratoire selon la liste des analyses (LA). Si le sexe du fœtus est déterminé pour des raisons techniques, cette information ne peut être communiquée avant la fin de la 12<sup>e</sup> semaine d’aménorrhée. |
+| c.[^139] examen pré-partum au moyen de la cardiotocographie | lors d’une grossesse à risque |
+| d.[^140] amniocentèse, prélèvement des villosités choriales, cordocentèse | Après un entretien approfondi qui doit être consigné dans les cas suivants:– pour confirmer un résultat positif chez les femmes enceintes dont le test de diagnostic prénatal non invasif (DPNI) laisse fortement supposer que le fœtus est atteint d’une trisomie 21, 18 ou 13 ou dont le test du premier trimestre indique qu’elles présentent un risque de 1:380 ou plus que le fœtus soit atteint d’une telle maladie;– pour les femmes enceintes chez lesquelles le résultat de l’échographie, l’anamnèse familiale ou toute autre raison laisse supposer un risque de 1:380 ou plus que le fœtus soit atteint d’une maladie due à des facteurs exclusivement génétiques;– en cas de mise en danger du foetus par une complication, une maladie de la femme enceinte, une maladie qui n'est pas due à des facteurs génétiques ou par des troubles du développement du foetus; Prescription d’analyses génétiques seulement par des spécialistes en gynécologie et obstétrique avec formation approfondie en médecine fœto-maternelle, par des spécialistes en génétique médicale ou par des médecins avec attestation de formation complémentaire en ultrasonographie prénatale de la SSUM. – Analyses de laboratoire selon la liste des analyses (LA). |
 | e. contrôle post-partum un examen | entre la sixième et la dixième semaine post-partum: anamnèse intermédiaire, statut gynécologique et clinique y compris l’octroi de conseils. |
-| f.[^138] contrôle après une fausse couche | Après une fausse couche ou une interruption de grossesse médicalement indiquée à partir de la 13<sup>e</sup> jusqu’à la fin de la 23<sup>e</sup> semaine de grossesse. Anamnèse intermédiaire, statut gynécologique et clinique, conseils; analyses de laboratoire et contrôle ultrasonographique selon l’évaluation clinique. Contrôle ultrasonographique seulement par des médecins avec attestation de formation continue en ultrasonographie prénatale (SSUM). |
+| f.[^141] contrôle après une fausse couche | Après une fausse couche ou une interruption de grossesse médicalement indiquée à partir de la 13<sup>e</sup> jusqu’à la fin de la 23<sup>e</sup> semaine de grossesse. Anamnèse intermédiaire, statut gynécologique et clinique, conseils; analyses de laboratoire et contrôle ultrasonographique selon l’évaluation clinique. Contrôle ultrasonographique seulement par des médecins avec attestation de formation continue en ultrasonographie prénatale (SSUM). |
 
-###### Art. 14[^139] Préparation à l’accouchement
+###### Art. 14[^142] Préparation à l’accouchement
 
 L’assurance prend en charge une contribution de 150 francs:
 
@@ -518,11 +540,11 @@ L’assurance prend en charge une contribution de 150 francs:
 
 ###### Art. 15 Conseils en cas d’allaitement
 
-<sup>1</sup> Les conseils en cas d’allaitement (art. 29, al. 2, let. c, LAMal[^140]) sont à la charge de l’assurance lorsqu’ils sont prodigués par une sage-femme, par une organisation de sages-femmes ou par une infirmière ou un infirmier ayant suivi une formation spéciale dans ce domaine.[^141]
+<sup>1</sup> Les conseils en cas d’allaitement (art. 29, al. 2, let. c, LAMal[^143]) sont à la charge de l’assurance lorsqu’ils sont prodigués par une sage-femme, par une organisation de sages-femmes ou par une infirmière ou un infirmier ayant suivi une formation spéciale dans ce domaine.[^144]
 
 <sup>2</sup> Le remboursement est limité à trois séances.
 
-###### Art. 16[^142] Prestations des sages-femmes
+###### Art. 16[^145] Prestations des sages-femmes
 
 <sup>1</sup>
 
@@ -532,7 +554,7 @@ Les sages-femmes et les organisations de sages-femmes peuvent effectuer à la ch
   les prestations définies à l’art. 13, let. a:
   - 1. lors d’une grossesse normale, la sage-femme ou l’organisation de sages-femmes peut effectuer sept examens de contrôle; elle est tenue de signaler à l’assurée qu’une consultation médicale est indiquée pendant le premier trimestre,
   - 2. lors d’une grossesse à risque, sans manifestation pathologique, la sage-femme ou l’organisation de sages-femmes collabore avec le médecin; lors d’une grossesse pathologique, la sage-femme ou l’organisation de sages-femmes effectue ses prestations selon la prescription médicale;
-- a<sup>bis</sup>.[^143]
+- a<sup>bis</sup>.[^146]
   un suivi consistant en des visites à domicile pour prodiguer des soins à l’assurée et surveiller son état de santé après une fausse couche ou une interruption de grossesse médicalement indiquée à partir de la 13<sup>e</sup> jusqu’à la fin de la 23<sup>e</sup> semaine de grossesse, aux conditions suivantes:
   - 1. après la fausse couche ou l’interruption de grossesse, la sage-femme ou l’organisation peut effectuer dix visites à domicile au maximum,
   - 2. toute visite à domicile supplémentaire nécessite une ordonnance médicale;
@@ -551,7 +573,7 @@ Les sages-femmes et les organisations de sages-femmes peuvent effectuer à la ch
 
 ###### Art. 17 Maladies du système de la mastication
 
-À condition que l’affection puisse être qualifiée de maladie et le traitement n’étant pris en charge par l’assurance que dans la mesure où le traitement de l’affection l’exige, l’assurance prend en charge les soins dentaires occasionnés par les maladies graves et non évitables suivantes du système de la mastication (art. 31, al. 1, let. a, LAMal[^144]):
+À condition que l’affection puisse être qualifiée de maladie et le traitement n’étant pris en charge par l’assurance que dans la mesure où le traitement de l’affection l’exige, l’assurance prend en charge les soins dentaires occasionnés par les maladies graves et non évitables suivantes du système de la mastication (art. 31, al. 1, let. a, LAMal[^147]):
 
 - a.
   maladies dentaires:
@@ -584,13 +606,13 @@ Les sages-femmes et les organisations de sages-femmes peuvent effectuer à la ch
   - 2. troubles graves de la déglutition,
   - 3. asymétries graves cranio-faciales.
 
-###### Art. 18 Autres maladies[^145]
+###### Art. 18 Autres maladies[^148]
 
 <sup>1</sup>
 
-L’assurance prend en charge les soins dentaires occasionnés par les autres maladies graves suivantes ou leurs séquelles et nécessaires à leur traitement (art. 31, al. 1, let. b, LAMal[^146]):
+L’assurance prend en charge les soins dentaires occasionnés par les autres maladies graves suivantes ou leurs séquelles et nécessaires à leur traitement (art. 31, al. 1, let. b, LAMal[^149]):
 
-- a.[^147]
+- a.[^150]
   maladies du système hématopoïétique:
   - 1. neutropénie, agranulocytose,
   - 2. anémie aplastique sévère,
@@ -613,28 +635,28 @@ L’assurance prend en charge les soins dentaires occasionnés par les autres ma
   - 6. SIDA,
   - 7. maladies psychiques graves avec une atteinte consécutive grave de la fonction de mastication;
 - d. maladies des glandes salivaires;
-- e.[^148] …
+- e.[^151] ...
 
-<sup>2</sup> Les prestations mentionnées à l’al. 1 ne sont prises en charge que si l’assureur-maladie donne préalablement une garantie spéciale en tenant compte de la recommandation du médecin-conseil.[^149]
+<sup>2</sup> Les prestations mentionnées à l’al. 1 ne sont prises en charge que si l’assureur-maladie donne préalablement une garantie spéciale en tenant compte de la recommandation du médecin-conseil.[^152]
 
-###### Art. 19[^150] Soins dentaires[^151]
+###### Art. 19[^153] Soins dentaires[^154]
 
-L’assurance prend en charge les soins dentaires nécessaires pour réaliser et garantir les traitements médicaux (art. 31, al. 1, let. c, LAMal[^152]):
+L’assurance prend en charge les soins dentaires nécessaires pour réaliser et garantir les traitements médicaux (art. 31, al. 1, let. c, LAMal[^155]):
 
 - a. lors du remplacement des valves cardiaques, de l’implantation de prothèses de revascularisation ou de shunt crânien;
 - b. lors d’interventions qui nécessiteront un traitement immuno-suppresseur de longue durée;
 - c. lors d’une radiothérapie ou d’une chimiothérapie d’une pathologie maligne;
 - d. lors d’endocardite;
-- e.[^153] en cas de syndrome de l’apnée du sommeil.
+- e.[^156] en cas de syndrome de l’apnée du sommeil.
 
-###### Art. 19a[^154] Infirmités congénitales
+###### Art. 19a[^157] Infirmités congénitales
 
 <sup>1</sup>
 
-L’assurance prend en charge les coûts des traitements dentaires occasionnés par les infirmités congénitales, au sens de l’al. 2, lorsque:[^155]
+L’assurance prend en charge les coûts des traitements dentaires occasionnés par les infirmités congénitales, au sens de l’al. 2, lorsque:[^158]
 
 - a. les traitements sont nécessaires après la 20<sup>e</sup> année;
-- b. les traitements sont nécessaires avant la 20<sup>e</sup> année pour un assuré soumis à la LAMal[^156] mais qui n’est pas assuré par l’assurance-invalidité fédérale.
+- b. les traitements sont nécessaires avant la 20<sup>e</sup> année pour un assuré soumis à la LAMal[^159] mais qui n’est pas assuré par l’assurance-invalidité fédérale.
 
 <sup>2</sup>
 
@@ -655,8 +677,8 @@ Les infirmités congénitales, au sens de l’al. 1, sont:
 - 13. cheilo-gnatho-palatoschisis (fissure labiale, maxillaire, division palatine);
 - 14. fissures faciales, médianes, obliques et transverses;
 - 15. fistules congénitales du nez et des lèvres;
-- 16.[^157] proboscis lateralis;
-- 17.[^158] dysplasies dentaires congénitales, lorsqu’au moins douze dents de la seconde dentition après éruption sont très fortement atteintes et lorsqu’il est prévisible de les traiter définitivement par la pose de couronnes;
+- 16.[^160] proboscis lateralis;
+- 17.[^161] dysplasies dentaires congénitales, lorsqu’au moins douze dents de la seconde dentition après éruption sont très fortement atteintes et lorsqu’il est prévisible de les traiter définitivement par la pose de couronnes;
 - 18. anodontie congénitale totale ou anodontie congénitale partielle par absence d’au moins deux dents permanentes juxtaposées ou de quatre dents permanentes par mâchoire à l’exclusion des dents de sagesse;
 - 19. hyperodontie congénitale, lorsque la ou les dents surnuméraires provoquent une déviation intramaxillaire ou intramandibulaire qui nécessite un traitement au moyen d’appareils;
 - 20.
@@ -674,8 +696,8 @@ Les infirmités congénitales, au sens de l’al. 1, sont:
 - 25. glossoschisis;
 - 26. macroglossie et microglossie congénitales, lorsqu’une opération de la langue est nécessaire;
 - 27. kystes congénitaux et tumeurs congénitales de la langue;
-- 28.[^159] affections congénitales des glandes salivaires et de leurs canaux excréteurs (fistules, sténoses, kystes, tumeurs, ectasies et hypo- ou aplasies de toutes les glandes salivaires importantes);
-- 28*a*.[^160] rétention ou ankylose congénitale des dents lorsque plusieurs molaires ou au moins deux prémolaires ou molaires de la seconde dentition placées l’une à côté de l’autre (à l’exclusion des dents de sagesse) sont touchées, l’absence de dents (à l’exclusion des dents de sagesse) est traitée de la même manière que la rétention ou l’ankylose;
+- 28.[^162] affections congénitales des glandes salivaires et de leurs canaux excréteurs (fistules, sténoses, kystes, tumeurs, ectasies et hypo- ou aplasies de toutes les glandes salivaires importantes);
+- 28*a*.[^163] rétention ou ankylose congénitale des dents lorsque plusieurs molaires ou au moins deux prémolaires ou molaires de la seconde dentition placées l’une à côté de l’autre (à l’exclusion des dents de sagesse) sont touchées, l’absence de dents (à l’exclusion des dents de sagesse) est traitée de la même manière que la rétention ou l’ankylose;
 - 29. kystes congénitaux du cou, fistules et fentes cervicales congénitales et tumeurs congénitales (cartilage de Reichert);
 - 30. hémangiome caverneux ou tubéreux;
 - 31. lymphangiome congénital, lorsqu’une opération est nécessaire;
@@ -704,19 +726,19 @@ Les infirmités congénitales, au sens de l’al. 1, sont:
 
 ## Chapitre 6 Moyens et appareils diagnostiques ou thérapeutiques
 
-###### Art. 20[^161] Principe
+###### Art. 20[^164] Principe
 
 L’assurance octroie un remboursement pour les moyens et appareils thérapeutiques ou diagnostiques visant à surveiller le traitement d’une maladie et ses conséquences, remis sur prescription médicale par un centre de remise au sens de l’art. 55 OAMal et utilisés par l’assuré lui-même ou avec l’aide d’un intervenant non professionnel impliqué dans l’examen ou le traitement.
 
-###### Art. 20a[^162] Liste des moyens et appareils
+###### Art. 20a[^165] Liste des moyens et appareils
 
 <sup>1</sup> Les moyens et appareils sont répertoriés à l’annexe 2 par nature et par groupe de produits.
 
-<sup>2</sup> Les moyens et appareils qui sont implantés dans le corps ou qui sont utilisés par les fournisseurs de prestations pratiquant à la charge de l’assurance obligatoire des soins selon l’art. 35, al. 2, LAMal[^163] ne figurent pas sur la liste. Le remboursement est fixé dans les conventions tarifaires avec celui de l’examen ou du traitement correspondant.
+<sup>2</sup> Les moyens et appareils qui sont implantés dans le corps ou qui sont utilisés par les fournisseurs de prestations pratiquant à la charge de l’assurance obligatoire des soins selon l’art. 35, al. 2, LAMal[^166] ne figurent pas sur la liste. Le remboursement est fixé dans les conventions tarifaires avec celui de l’examen ou du traitement correspondant.
 
-<sup>3</sup> La liste des moyens et appareils n’est pas publiée au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS). Les modifications sont mises en ligne sur le site Internet de l’OFSP[^164]. Une liste globale paraît en principe une fois par an[^165].[^166]
+<sup>3</sup> La liste des moyens et appareils n’est pas publiée au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS). Les modifications sont mises en ligne sur le site Internet de l’OFSP[^167]. Une liste globale paraît en principe une fois par an[^168].[^169]
 
-###### Art. 21[^167] Annonce
+###### Art. 21[^170] Annonce
 
 Les demandes qui ont pour objet l’admission de nouveaux moyens et appareils sur la liste ou le montant du remboursement doivent être adressées à l’OFSP. L’OFSP examine chaque demande et la présente à la Commission fédérale des analyses, moyens et appareils.
 
@@ -758,19 +780,19 @@ L’assurance prend en charge 50 % des frais de sauvetage en Suisse. Le montant 
 
 ### Section 1 Liste des analyses
 
-###### Art. 28[^168]
+###### Art. 28[^171]
 
-<sup>1</sup> La liste mentionnée à l’art. 52, al. 1, let. a, ch. 1, LAMal[^169], fait partie intégrante de la présente ordonnance, dont elle constitue l’annexe 3 intitulée «Liste des analyses» («LAna»).[^170]
+<sup>1</sup> La liste mentionnée à l’art. 52, al. 1, let. a, ch. 1, LAMal[^172], fait partie intégrante de la présente ordonnance, dont elle constitue l’annexe 3 intitulée «Liste des analyses» («LAna»).[^173]
 
-<sup>2</sup> La liste des analyses n’est pas publiée au RO ni au RS. Les modifications sont mises en ligne sur le site Internet de l’OFSP[^171]. Une liste globale paraît en principe une fois par an[^172].[^173]
+<sup>2</sup> La liste des analyses n’est pas publiée au RO ni au RS. Les modifications sont mises en ligne sur le site Internet de l’OFSP[^174]. Une liste globale paraît en principe une fois par an[^175].[^176]
 
 ### Section 2 Liste des médicaments avec tarif
 
-###### Art. 29[^174]
+###### Art. 29[^177]
 
-<sup>1</sup> La liste prévue à l’art. 52, al. 1, let. a, ch. 2, LAMal[^175], fait partie intégrante de la présente ordonnance dont elle constitue l’annexe 4 portant le titre Liste des médicaments avec tarif (abrégé «LMT»).
+<sup>1</sup> La liste prévue à l’art. 52, al. 1, let. a, ch. 2, LAMal[^178], fait partie intégrante de la présente ordonnance dont elle constitue l’annexe 4 portant le titre Liste des médicaments avec tarif (abrégé «LMT»).
 
-<sup>2</sup> La liste des médicaments avec tarif n’est pas publiée dans le Recueil officiel des lois fédérales (RO) ni dans le Recueil systématique du droit fédéral (RS). Elle paraît en principe une fois par an et peut être commandée à l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne[^176].[^177]
+<sup>2</sup> La liste des médicaments avec tarif n’est pas publiée dans le Recueil officiel des lois fédérales (RO) ni dans le Recueil systématique du droit fédéral (RS). Elle paraît en principe une fois par an et peut être commandée à l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne[^179].[^180]
 
 ### Section 3 Liste des spécialités
 
@@ -778,38 +800,38 @@ L’assurance prend en charge 50 % des frais de sauvetage en Suisse. Le montant 
 
 <sup>1</sup>
 
-Un médicament peut être admis sur la liste des spécialités:[^178]
+Un médicament peut être admis sur la liste des spécialités:[^181]
 
-- a.[^179] lorsque la preuve de son efficacité, de sa valeur thérapeutique et de son caractère économique est établie;
-- b.[^180] lorsqu’il est autorisé par l’Institut suisse des produits thérapeutiques (Swissmedic).
+- a.[^182] lorsque la preuve de son efficacité, de sa valeur thérapeutique et de son caractère économique est établie;
+- b.[^183] lorsqu’il est autorisé par l’Institut suisse des produits thérapeutiques (Swissmedic).
 
-<sup>2</sup> …[^181]
+<sup>2</sup> ...[^184]
 
-###### Art. 30a[^182] Demande d’admission
+###### Art. 30a[^185] Demande d’admission
 
 <sup>1</sup>
 
 Une demande d’admission dans la liste des spécialités doit notamment contenir:
 
-- a.[^183] pour les demandes visées à l’art. 31, al. 1, let. a et c, le préavis délivré par Swissmedic précisant l’autorisation qu’il entend donner ainsi que les indications et les dosages qui seront autorisés, la décision d’autorisation et l’attestation d’autorisation de Swissmedic, si celles-ci sont déjà disponibles, ainsi que la version définitive de la notice destinée aux professions médicales;
-- a<sup>bis</sup>.[^184] pour les demandes visées à l’art. 31, al. 2, la décision d’autorisation et l’attestation d’autorisation de Swissmedic ainsi que la version définitive de la notice destinée aux professions médicales;
+- a.[^186] pour les demandes visées à l’art. 31, al. 1, let. a et c, le préavis délivré par Swissmedic précisant l’autorisation qu’il entend donner ainsi que les indications et les dosages qui seront autorisés, la décision d’autorisation et l’attestation d’autorisation de Swissmedic, si celles-ci sont déjà disponibles, ainsi que la version définitive de la notice destinée aux professions médicales;
+- a<sup>bis</sup>.[^187] pour les demandes visées à l’art. 31, al. 2, la décision d’autorisation et l’attestation d’autorisation de Swissmedic ainsi que la version définitive de la notice destinée aux professions médicales;
 - b. la notice destinée aux professions médicales qui a été fournie à Swissmedic;
-- b<sup>bis</sup>.[^185] dans le cas des préparations originales qui sont protégées par un brevet les numéros des brevets et des certificats complémentaires de protection, avec la date d’expiration;
-- c.[^186] si le médicament est déjà autorisé à l’étranger, les indications approuvées à l’étranger;
+- b<sup>bis</sup>.[^188] dans le cas des préparations originales qui sont protégées par un brevet les numéros des brevets et des certificats complémentaires de protection, avec la date d’expiration;
+- c.[^189] si le médicament est déjà autorisé à l’étranger, les indications approuvées à l’étranger;
 - d. le résumé de la documentation sur les études cliniques qui a été fournie à Swissmedic;
 - e. les études cliniques les plus importantes;
-- f.[^187] les prix de fabrique dans tous les pays de référence visés à l’art. 34*a*<sup>bis</sup>, al. 1;
-- g.[^188] …
+- f.[^190] les prix de fabrique dans tous les pays de référence visés à l’art. 34*a*<sup>bis</sup>, al. 1;
+- g.[^191] ...
 
 <sup>2</sup> La version définitive de la notice destinée aux professions médicales, indiquant les éventuelles modifications et le prix-cible définitif pour la Communauté européenne, doit être fournie en même temps que la décision d’autorisation et l’attestation de l’autorisation.
 
-###### Art. 31[^189] Procédure d’admission
+###### Art. 31[^192] Procédure d’admission
 
 <sup>1</sup>
 
 L’OFSP décide, après avoir consulté la Commission fédérale des médicaments (CFM):
 
-- a.[^190] des demandes d’admission d’une préparation originale dans la liste des spécialités;
+- a.[^193] des demandes d’admission d’une préparation originale dans la liste des spécialités;
 - b. des demandes d’augmentation de prix visées à l’art. 67, al. 2, OAMal;
 - c. des demandes et des conséquences des communications visées à l’art. 65*f*OAMal.
 
@@ -817,42 +839,42 @@ L’OFSP décide, après avoir consulté la Commission fédérale des médicamen
 
 Il décide sans consulter la CFM:
 
-- a.[^191] des demandes d’admission de nouvelles formes galéniques pour les médicaments qui figurent déjà sur la liste des spécialités, pour autant que les indications du médicament ne doivent pas être modifiées;
-- a<sup>bis</sup>.[^192] des demandes d’admission de nouvelles tailles d’emballage ou de nouveaux dosages pour les médicaments qui figurent déjà sur la liste des spécialités, pour autant que les indications du médicament ne doivent pas être modifiées;
-- b. des demandes d’admission de médicaments qui ont fait l’objet d’une demande d’un deuxième requérant auprès de Swissmedic au sens de l’art. 12 de la loi du 15 décembre 2000 sur les produits thérapeutiques[^193] et dont la préparation originale figure déjà sur la liste des spécialités;
+- a.[^194] des demandes d’admission de nouvelles formes galéniques pour les médicaments qui figurent déjà sur la liste des spécialités, pour autant que les indications du médicament ne doivent pas être modifiées;
+- a<sup>bis</sup>.[^195] des demandes d’admission de nouvelles tailles d’emballage ou de nouveaux dosages pour les médicaments qui figurent déjà sur la liste des spécialités, pour autant que les indications du médicament ne doivent pas être modifiées;
+- b. des demandes d’admission de médicaments qui ont fait l’objet d’une demande d’un deuxième requérant auprès de Swissmedic au sens de l’art. 12 de la loi du 15 décembre 2000 sur les produits thérapeutiques[^196] et dont la préparation originale figure déjà sur la liste des spécialités;
 - c. des demandes d’admission de médicaments en co-marketing dont la préparation de base figure déjà sur la liste des spécialités.
 
 <sup>3</sup> Il peut consulter la CFM pour les demandes d’admission visées à l’al. 2 si son avis revêt un intérêt particulier.
 
 <sup>4</sup> Lorsqu’elle est consultée, la CFM émet une recommandation.
 
-###### Art. 31a[^194] Procédure rapide d’admission
+###### Art. 31a[^197] Procédure rapide d’admission
 
-<sup>1</sup> Si Swissmedic a accepté une procédure rapide d’autorisation au sens de l’art. 7 de l’ordonnance du 21 septembre 2018 sur les médicaments[^195], l’OFSP lance une procédure rapide d’admission.
+<sup>1</sup> Si Swissmedic a accepté une procédure rapide d’autorisation au sens de l’art. 7 de l’ordonnance du 21 septembre 2018 sur les médicaments[^198], l’OFSP lance une procédure rapide d’admission.
 
 <sup>2</sup> Le titulaire de l’autorisation doit avoir déposé une demande d’admission auprès de l’OFSP au plus tard 30 jours avant la séance de la CFM au cours de laquelle la demande d’autorisation doit être traitée.
 
-###### Art. 31b[^196] Durée de la procédure d’admission dans la liste des spécialités
+###### Art. 31b[^199] Durée de la procédure d’admission dans la liste des spécialités
 
 Si les conditions régissant l’entrée en matière sur les demandes énoncées à l’art. 69, al. 4, OAMal sont remplies avant l’autorisation définitive par Swissmedic, l’OFSP décide en règle générale dans les 60 jours suivant l’autorisation définitive.
 
-###### Art. 32[^197] Efficacité
+###### Art. 32[^200] Efficacité
 
 Pour juger de l’efficacité d’un médicament, l’OFSP s’appuie sur les documents qui ont fondé l’autorisation accordée par Swissmedic. Il peut exiger des documents supplémentaires.
 
-###### Art. 33[^198] Valeur thérapeutique
+###### Art. 33[^201] Valeur thérapeutique
 
 <sup>1</sup> La valeur thérapeutique d’un médicament quant à ses effets et à sa composition est examinée du point de vue clinico-pharmacologique et galénique; l’examen porte également sur les effets secondaires et le danger d’un usage abusif.
 
-<sup>2</sup> Pour juger de la valeur thérapeutique d’un médicament, l’OFSP s’appuie sur les documents qui ont fondé l’autorisation accordée par Swissmedic. Il peut exiger des documents supplémentaires.[^199]
+<sup>2</sup> Pour juger de la valeur thérapeutique d’un médicament, l’OFSP s’appuie sur les documents qui ont fondé l’autorisation accordée par Swissmedic. Il peut exiger des documents supplémentaires.[^202]
 
-###### Art. 34[^200]
+###### Art. 34[^203]
 
-###### Art. 34a[^201] Admission de nouvelles tailles d’emballage ou de nouveaux dosages
+###### Art. 34a[^204] Admission de nouvelles tailles d’emballage ou de nouveaux dosages
 
 Pour les demandes visées à l’art. 31, al. 2, let. a<sup>bis</sup>, le caractère économique est évalué exclusivement sur la base d’une comparaison thérapeutique avec les tailles d’emballage ou dosages du médicament qui figurent déjà sur la liste des spécialités.
 
-###### Art. 34a<sup>bis</sup>[^202] Comparaison avec les prix pratiqués à l’étranger: pays de référence et objet de la comparaison
+###### Art. 34a<sup>bis</sup>[^205] Comparaison avec les prix pratiqués à l’étranger: pays de référence et objet de la comparaison
 
 <sup>1</sup> Le caractère économique est évalué sur la base d’une comparaison avec les prix pratiqués en Allemagne, au Danemark, en Grande-Bretagne, aux Pays-Bas, en France, en Autriche, en Belgique, en Finlande et en Suède. La comparaison peut être établie avec d’autres pays ayant des structures économiques comparables dans le domaine pharmaceutique, pour autant que le prix de fabrique, le prix de revient pour les pharmacies ou le prix de gros soit public.
 
@@ -860,7 +882,7 @@ Pour les demandes visées à l’art. 31, al. 2, let. a<sup>bis</sup>, le caract
 
 <sup>3</sup> Les différences d’indications entre la Suisse et les pays de référence ne sont pas prises en compte.
 
-###### Art. 34b[^203] Comparaison avec les prix pratiqués à l’étranger: marges des grossistes et rabais imposés aux fabricants
+###### Art. 34b[^206] Comparaison avec les prix pratiqués à l’étranger: marges des grossistes et rabais imposés aux fabricants
 
 <sup>1</sup>
 
@@ -877,17 +899,17 @@ Lors de la comparaison avec les prix pratiqués à l’étranger, les marges sui
 Lors de la comparaison avec les prix pratiqués à l’étranger, les rabais suivants imposés aux fabricants conformément à l’art. 65*b*, al. 4, sont déduits du prix de fabrique pratiqué en Allemagne:
 
 - a. pour les préparations originales: 7 %, déduction faite de la TVA;
-- b. pour les génériques et les préparations originales dont le brevet a expiré: 16 %, déduction faite de la TVA.[^204]
+- b. pour les génériques et les préparations originales dont le brevet a expiré: 16 %, déduction faite de la TVA.[^207]
 
 <sup>3</sup> Si le titulaire de l’autorisation peut prouver que les montants visés aux al. 1 ou 2 diffèrent du montant effectif de la marge ou du rabais, les montants effectifs sont déduits.
 
-###### Art. 34c[^205] Comparaison avec les prix pratiqués à l’étranger: calcul et communication du prix de fabrique des pays de référence
+###### Art. 34c[^208] Comparaison avec les prix pratiqués à l’étranger: calcul et communication du prix de fabrique des pays de référence
 
 <sup>1</sup> Le titulaire de l’autorisation communique à l’OFSP le prix de fabrique des pays de référence. Il le fait attester par le titulaire de l’autorisation dans le pays de référence, par une autorité compétente ou par une association compétente. L’OFSP définit dans des directives les sources d’information déterminantes s’il n’est pas possible de déterminer clairement le prix de fabrique, le prix de revient pour les pharmacies ou le prix de gros ou que le titulaire de l’autorisation refuse de lui communiquer les prix concernés.
 
 <sup>2</sup> Le prix de fabrique dans les pays de référence est converti en francs suisses au cours de change moyen sur douze mois calculé par l’OFSP.
 
-###### Art. 34d[^206] Réexamen des conditions d’admission tous les trois ans: répartition des médicaments[^207]
+###### Art. 34d[^209] Réexamen des conditions d’admission tous les trois ans: répartition des médicaments[^210]
 
 <sup>1</sup> L’OFSP procède une fois par année civile au réexamen des prix de fabrique des médicaments prévu à l’art. 65*d*, al. 1, OAMal. Il examine en un bloc les médicaments qui appartiennent au même groupe thérapeutique (groupe IT) de la liste des spécialités.
 
@@ -901,7 +923,7 @@ Les groupes IT sont répartis dans les blocs suivants, conformément à l’art.
   - 2. métabolisme (07),
   - 3. antidotes (15),
   - 4. échangeurs de cations (16),
-  - 5.[^208] …
+  - 5.[^211] ...
   - 6. gastroenterologica (médecines complémentaires) (54),
   - 7. métabolisme (médecines complémentaires) (57);
 - b.
@@ -929,16 +951,16 @@ Les groupes IT sont répartis dans les blocs suivants, conformément à l’art.
   - 9. maladies infectieuses (médecines complémentaires) (58),
   - 10. gynaecologica (médecines complémentaires) (59),
   - 11. ophtalmologica (médecines complémentaires) (61),
-  - 12. oto-rhinolaryngologica (médecines complémentaires) (62).[^209]
+  - 12. oto-rhinolaryngologica (médecines complémentaires) (62).[^212]
 
 <sup>2</sup>
 
 Le réexamen visé à l’al. 1 ne s’applique pas aux préparations originales suivantes:
 
-- a.[^210] préparations originales dont le prix a été réexaminé depuis le dernier réexamen du caractère économique en raison d’une extension des indications ou d’une modification ou suppression d’une limitation conformément à l’art. 65*f*, al. 4, OAMal; l’OFSP procède au réexamen de ces préparations originales au plus tôt au cours de la deuxième année qui suit le dernier réexamen du prix;
+- a.[^213] préparations originales dont le prix a été réexaminé depuis le dernier réexamen du caractère économique en raison d’une extension des indications ou d’une modification ou suppression d’une limitation conformément à l’art. 65*f*, al. 4, OAMal; l’OFSP procède au réexamen de ces préparations originales au plus tôt au cours de la deuxième année qui suit le dernier réexamen du prix;
 - b. préparations originales qui figurent sur la liste des spécialités depuis moins de treize mois au 1<sup>er</sup> janvier de l’année du réexamen.
 
-###### Art. 34e[^211] Réexamen des conditions d’admission tous les trois ans: comparaison avec les prix pratiqués à l’étranger
+###### Art. 34e[^214] Réexamen des conditions d’admission tous les trois ans: comparaison avec les prix pratiqués à l’étranger
 
 <sup>1</sup> Le titulaire de l’autorisation fournit à l’OFSP, au plus tard le 15 février de l’année du réexamen, les prix de fabrique pratiqués dans tous les pays de référence au 1<sup>er</sup> janvier de l’année du réexamen ainsi que des données actualisées avec indication des informations relatives au médicament qui ont changé depuis le réexamen précédent.
 
@@ -951,9 +973,9 @@ Sur demande de l’OFSP, le titulaire de l’autorisation lui remet les document
 
 <sup>3</sup> Pour calculer les prix visés à l’al. 1, le titulaire de l’autorisation qui distribue la préparation originale communique à l’OFSP, pour toutes les formes commercialisées de la même substance active, quel est l’emballage qui a généré le plus gros chiffre d’affaires en Suisse au cours des douze derniers mois. L’OFSP peut exiger les chiffres en question.
 
-<sup>4</sup> …[^212]
+<sup>4</sup> ...[^215]
 
-###### Art. 34f[^213] Réexamen des conditions d’admission tous les trois ans: comparaison thérapeutique
+###### Art. 34f[^216] Réexamen des conditions d’admission tous les trois ans: comparaison thérapeutique
 
 <sup>1</sup> Lors de la comparaison thérapeutique au sens de l’art. 65*b*, al. 2, let. b, OAMal, les préparations originales prises en compte sont celles qui figurent sur la liste des spécialités au moment du réexamen et qui sont utilisées pour traiter la même maladie.
 
@@ -961,7 +983,7 @@ Sur demande de l’OFSP, le titulaire de l’autorisation lui remet les document
 
 <sup>3</sup> L’OFSP prend en compte les modifications des données nécessaires à la comparaison thérapeutique et des prix de fabrique des préparations de comparaison intervenues jusqu’au 1<sup>er</sup> juillet de l’année de réexamen.
 
-###### Art. 34g[^214] Réexamen des conditions d’admission tous les trois ans: réexamen de l’efficacité des génériques
+###### Art. 34g[^217] Réexamen des conditions d’admission tous les trois ans: réexamen de l’efficacité des génériques
 
 Dans le cadre du réexamen visé à l’art. 34*d*, al. 1, les génériques sont réputés économiques si leur prix de fabrique est inférieur aux prix de fabrique des préparations originales correspondantes au 1<sup>er</sup> décembre de l’année du réexamen, plus précisément:
 
@@ -971,39 +993,37 @@ Dans le cadre du réexamen visé à l’art. 34*d*, al. 1, les génériques sont
 - d. s’il leur est inférieur d’au moins 30 % et que le volume du marché suisse de la préparation originale, de son médicament en co-marketing et de son générique se situe entre 16 et 25 millions de francs par an en moyenne pour chaque forme commerciale durant les trois années précédant l’année du réexamen;
 - e. s’il leur est inférieur d’au moins 35 % et que le volume du marché suisse de la préparation originale, de son médicament en co-marketing et de son générique dépasse 25 millions de francs par an en moyenne pour chaque forme commerciale pendant les trois années précédant l’année du réexamen.
 
-###### Art. 34h[^215] Réexamen des conditions d’admission tous les trois ans: volume et moment de la baisse du prix de fabrique
+###### Art. 34h[^218] Réexamen des conditions d’admission tous les trois ans: volume et moment de la baisse du prix de fabrique
 
 <sup>1</sup> Si le réexamen des conditions d’admission tous les trois ans entraîne une baisse de prix, le pourcentage de baisse calculé s’applique aux prix de fabrique de toutes les formes commercialisées de la même substance active.
 
-<sup>2</sup> L’OFSP abaisse le prix de fabrique d’un médicament avec effet au 1<sup>er</sup> décembre de l’année du réexamen.[^216]
+<sup>2</sup> L’OFSP abaisse le prix de fabrique d’un médicament avec effet au 1<sup>er</sup> décembre de l’année du réexamen.[^219]
 
-###### Art. 35[^217] Mesure extraordinaire pour endiguer la hausse des coûts
+###### Art. 35[^220]
 
-Toute augmentation de prix fondée sur l’art. 67, al. 2, OAMal est exclue. L’OFSP peut autoriser, à titre exceptionnel, une augmentation de prix afin que la couverture des besoins en soins de la population suisse soit assurée s’il n’y a pas d’autre solu-tion thérapeutique.
+###### Art. 35a[^221]
 
-###### Art. 35a[^218]
+###### Art. 35b[^222]
 
-###### Art. 35b[^219]
+###### Art. 35c[^223]
 
-###### Art. 35c[^220]
+###### Art. 36 Évaluation du caractère économique au cours des 15 premières années[^224]
 
-###### Art. 36 Évaluation du caractère économique au cours des 15 premières années[^221]
-
-<sup>1</sup> Les médicaments qui font l’objet d’une demande d’augmentation de prix sont soumis à un réexamen de l’OFSP destiné à vérifier que les conditions d’admission fixées à l’art. 67, al. 2, OAMal sont toujours remplies.[^222]
+<sup>1</sup> Les médicaments qui font l’objet d’une demande d’augmentation de prix sont soumis à un réexamen de l’OFSP destiné à vérifier que les conditions d’admission fixées à l’art. 67, al. 2, OAMal sont toujours remplies.[^225]
 
 <sup>2</sup> Si ce réexamen révèle que le prix requis est trop élevé, l’OFSP rejette la demande.
 
-<sup>3</sup> La CFM peut demander à l’OFSP de supprimer complètement ou en partie la prime à l’innovation si les conditions qui en avaient déterminé l’octroi ne sont plus remplies.[^223]
+<sup>3</sup> La CFM peut demander à l’OFSP de supprimer complètement ou en partie la prime à l’innovation si les conditions qui en avaient déterminé l’octroi ne sont plus remplies.[^226]
 
-###### Art. 37[^224] Réexamen des conditions d’admission à l’expiration du brevet
+###### Art. 37[^227] Réexamen des conditions d’admission à l’expiration du brevet
 
 Pour le réexamen d’une préparation originale prévu à l’art. 65*e* OAMal, le titulaire de l’autorisation doit communiquer spontanément à l’OFSP, au plus tard six mois avant l’échéance de la protection du brevet, les prix pratiqués dans tous les pays de référence et les chiffres d’affaires des trois années précédant l’échéance du brevet, conformément à l’art. 65*c*, al. 2 à 4, OAMal.
 
-###### Art. 37a[^225] Extension des indications ou modification de la limitation: documents à fournir
+###### Art. 37a[^228] Extension des indications ou modification de la limitation: documents à fournir
 
 Si le titulaire de l’autorisation demande une modification de la limitation ou qu’il communique une modification de l’indication d’une préparation originale conformément à l’art. 65*f* OAMal, il doit fournir à l’OFSP les documents visés à l’art. 30*a*.
 
-###### Art. 37b[^226] Restriction de l’indication
+###### Art. 37b[^229] Restriction de l’indication
 
 <sup>1</sup>
 
@@ -1014,17 +1034,17 @@ Pour le réexamen d’une préparation originale en raison d’une restriction d
 - c. la version définitive de la notice destinée aux professions médicales;
 - d. les documents contenant les informations et les données cliniques sur la base desquelles Swissmedic a décidé de modifier l’autorisation.
 
-<sup>2</sup> L’OFSP peut informer la CFM de la restriction d’une indication et exiger d’autres documents du titulaire de l’autorisation.[^227]
+<sup>2</sup> L’OFSP peut informer la CFM de la restriction d’une indication et exiger d’autres documents du titulaire de l’autorisation.[^230]
 
-###### Art. 37c[^228]
+###### Art. 37c[^231]
 
-###### Art. 37d[^229] Étendue et moment des réexamens
+###### Art. 37d[^232] Étendue et moment des réexamens
 
 <sup>1</sup> Les réexamens visés aux art. 37 à 37*c* concernent l’ensemble des tailles d’emballage, des dosages et des formes galéniques de la préparation originale.
 
-<sup>2</sup> …[^230]
+<sup>2</sup> ...[^233]
 
-###### Art. 37e[^231] Remboursement de l’excédent de recettes
+###### Art. 37e[^234] Remboursement de l’excédent de recettes
 
 <sup>1</sup>
 
@@ -1053,11 +1073,11 @@ Le calcul de l’excédent de recettes dans le cas visé à l’al. 1, let. c, s
 
 <sup>6</sup> Si l’OFSP a des doutes fondés sur l’exactitude des indications données par le titulaire de l’autorisation, il peut exiger de celui-ci qu’il fasse confirmer ces indications, pour le médicament concerné, par l’organe de révision externe.
 
-<sup>7</sup> Si le titulaire de l’autorisation abaisse de son propre chef avant le 1<sup>er</sup> décembre de l’année du réexamen le prix de fabrique de sa préparation originale au niveau du prix de fabrique déterminé à l’art. 65*b* OAMal, il communique à l’OFSP le prix de fabrique des pays de référence au moment de la demande de baisse volontaire du prix. Si cette baisse a lieu au cours des 18 premiers mois suivant l’admission de la préparation originale dans la liste des spécialités, le titulaire de l’autorisation n’est pas tenu de rembourser l’excédent de recettes, en dérogation à l’art. 67*a*, al. 1, OAMal.[^232]
+<sup>7</sup> Si le titulaire de l’autorisation abaisse de son propre chef avant le 1<sup>er</sup> décembre de l’année du réexamen le prix de fabrique de sa préparation originale au niveau du prix de fabrique déterminé à l’art. 65*b* OAMal, il communique à l’OFSP le prix de fabrique des pays de référence au moment de la demande de baisse volontaire du prix. Si cette baisse a lieu au cours des 18 premiers mois suivant l’admission de la préparation originale dans la liste des spécialités, le titulaire de l’autorisation n’est pas tenu de rembourser l’excédent de recettes, en dérogation à l’art. 67*a*, al. 1, OAMal.[^235]
 
 <sup>8</sup> L’OFSP fixe dans sa décision de remboursement le montant de l’excédent de recettes et le délai imparti pour le verser à l’institution commune.
 
-###### Art. 38[^233] Part relative à la distribution
+###### Art. 38[^236] Part relative à la distribution
 
 <sup>1</sup>
 
@@ -1082,9 +1102,9 @@ La prime par emballage pour les médicaments qui ne sont remis que sur prescript
 
 <sup>4</sup> La part relative à la distribution est fixée pour tous les fournisseurs de prestations d’une manière uniforme. L’OFSP peut en outre tenir compte de situations de distribution particulières.
 
-### Section 4[^234] Quote-part des médicaments
+### Section 4[^237] Quote-part des médicaments
 
-###### Art. 38a[^235]
+###### Art. 38a[^238]
 
 <sup>1</sup> La quote-part s’élève à 20 % des coûts dépassant la franchise pour les médicaments dont le prix de fabrique est au moins 10 % supérieur à la moyenne des prix de fabrique du tiers le plus avantageux de tous les médicaments composés des mêmes substances actives et figurant sur la liste des spécialités.
 
@@ -1102,23 +1122,23 @@ La prime par emballage pour les médicaments qui ne sont remis que sur prescript
 
 # Titre 2 Conditions du droit de fournir des prestations
 
-## Chapitre 1 …
+## Chapitre 1 ...
 
-###### Art. 39[^236]
+###### Art. 39[^239]
 
 ## Chapitre 2 Écoles de chiropratique
 
-###### Art. 40[^237]
+###### Art. 40[^240]
 
-Les écoles de chiropratique reconnues au sens de l’art. 44, al. 1, let. a, OAMal sont précisées à l’art. 1 de l’ordonnance du DFI du 20 août 2007 sur les filières d’études de chiropratique reconnues offertes par des hautes écoles universitaires étrangères[^238].
+Les écoles de chiropratique reconnues au sens de l’art. 44, al. 1, let. a, OAMal sont précisées à l’art. 1 de l’ordonnance du DFI du 20 août 2007 sur les filières d’études de chiropratique reconnues offertes par des hautes écoles universitaires étrangères[^241].
 
-## Chapitre 3 …
+## Chapitre 3 ...
 
-###### Art. 41[^239]
+###### Art. 41[^242]
 
 ## Chapitre 4 Laboratoires
 
-###### Art. 42 Formation et formation postgrade[^240]
+###### Art. 42 Formation et formation postgrade[^243]
 
 <sup>1</sup> Sont reconnues comme formation universitaire au sens de l’art. 54, al. 2 et 3, let. a, OAMal, des études universitaires complètes en médecine dentaire, médecine vétérinaire, chimie, biochimie, biologie ou microbiologie.
 
@@ -1129,20 +1149,20 @@ Sont reconnus comme formation supérieure au sens de l’art. 54, al. 2, OAMal:
 - a. le diplôme de «laborantin médical avec formation professionnelle supérieure CRS» délivré par une institution de formation reconnue par la Croix-Rouge suisse;
 - b. le diplôme de «technicien en analyses biomédicales ES avec formation professionnelle supérieure CRS» délivré par une institution de formation reconnue par la Croix-Rouge suisse;
 - c. l’attestation d’équivalence de chef laborantin délivrée par la Croix-Rouge suisse;
-- d. le diplôme fédéral d’«expert en analyses biomédicales et gestion de laboratoire» ou un diplôme reconnu équivalent.[^241]
+- d. le diplôme fédéral d’«expert en analyses biomédicales et gestion de laboratoire» ou un diplôme reconnu équivalent.[^244]
 
-<sup>3</sup> Est réputé titre de formation postgrade au sens de l’art. 54, al. 3, let. b, OAMal un titre postgrade en médecine de laboratoire dans les branches de spécialisation hématologie, chimie clinique, immunologie clinique ou microbiologie médicale.[^242]
+<sup>3</sup> Est réputé titre de formation postgrade au sens de l’art. 54, al. 3, let. b, OAMal un titre postgrade en médecine de laboratoire dans les branches de spécialisation hématologie, chimie clinique, immunologie clinique ou microbiologie médicale.[^245]
 
-<sup>4</sup> …[^243]
+<sup>4</sup> ...[^246]
 
-###### Art. 43[^244] Exigences supplémentaires en matière de génétique médicale
+###### Art. 43[^247] Exigences supplémentaires en matière de génétique médicale
 
 <sup>1</sup>
 
 Les analyses répertoriées au chapitre Génétique de la liste des analyses ne peuvent être effectuées que dans des laboratoires:
 
 - a. dont le chef peut justifier d’un titre de formation postgrade en médecine de laboratoire de génétique médicale (génétique humaine axée sur la santé et la maladie) au sens de l’art. 54, al. 3, let. b, OAMal;
-- b. disposant, pour lesdites analyses, d’une autorisation au sens de l’art. 8, LAGH[^245].
+- b. disposant, pour lesdites analyses, d’une autorisation au sens de l’art. 8, LAGH[^248].
 
 <sup>2</sup>
 
@@ -1157,48 +1177,48 @@ Certaines analyses figurant dans le chapitre Génétique de la liste des analyse
 
 Sont abrogées:
 
-- a. l’ordonnance 2 du DFI du 16 février 1965[^246] sur l’assurance-maladie fixant les contributions des assureurs aux frais de diagnostic et de traitement de la tuberculose;
-- b. l’ordonnance 3 du DFI du 5 mai 1965[^247] sur l’assurance-maladie concernant l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
-- c. l’ordonnance 4 du DFI du 30 juillet 1965[^248] sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir des assurés mineurs;
-- d. l’ordonnance 6 du DFI du 10 décembre 1965[^249] sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
-- e. l’ordonnance 7 du DFI du 13 décembre 1965[^250] sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge par les caisses-maladie reconnues;
-- f. l’ordonnance 8 du DFI du 20 décembre 1985[^251] sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie reconnues;
-- g. l’ordonnance 9 du DFI du 18 décembre 1990[^252] sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des caisses-maladie reconnues;
-- h. l’ordonnance 10 du DFI du 19 novembre 1968[^253] sur l’assurance-maladie concernant l’admission des médicaments sur la liste des spécialités;
-- i. l’ordonnance du DFI du 28 décembre 1989[^254] sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
-- k. l’ordonnance du DFI du 23 décembre 1988[^255] sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
+- a. l’ordonnance 2 du DFI du 16 février 1965[^249] sur l’assurance-maladie fixant les contributions des assureurs aux frais de diagnostic et de traitement de la tuberculose;
+- b. l’ordonnance 3 du DFI du 5 mai 1965[^250] sur l’assurance-maladie concernant l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
+- c. l’ordonnance 4 du DFI du 30 juillet 1965[^251] sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir des assurés mineurs;
+- d. l’ordonnance 6 du DFI du 10 décembre 1965[^252] sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
+- e. l’ordonnance 7 du DFI du 13 décembre 1965[^253] sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge par les caisses-maladie reconnues;
+- f. l’ordonnance 8 du DFI du 20 décembre 1985[^254] sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie reconnues;
+- g. l’ordonnance 9 du DFI du 18 décembre 1990[^255] sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des caisses-maladie reconnues;
+- h. l’ordonnance 10 du DFI du 19 novembre 1968[^256] sur l’assurance-maladie concernant l’admission des médicaments sur la liste des spécialités;
+- i. l’ordonnance du DFI du 28 décembre 1989[^257] sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
+- k. l’ordonnance du DFI du 23 décembre 1988[^258] sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
 
-###### Art. 45[^256]
+###### Art. 45[^259]
 
-###### Art. 46 Entrée en vigueur[^257]
+###### Art. 46 Entrée en vigueur[^260]
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1996.
 
-<sup>2</sup> …[^258]
+<sup>2</sup> ...[^261]
 
-<sup>3</sup> …[^259]
+<sup>3</sup> ...[^262]
 
-# Disposition finale de la modification du 17 novembre 2003[^260]
+# Disposition finale de la modification du 17 novembre 2003[^263]
 
-Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience en génétique médicale, conformément au point 8.4 des dispositions transitoires du règlement et du programme de formation postgraduée pour spécialiste FAMH en analyses de laboratoire médical dans sa version du 1<sup>er</sup> mars 2001 (complément «diagnostic ADN/ARN»)[^261].
+Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience en génétique médicale, conformément au point 8.4 des dispositions transitoires du règlement et du programme de formation postgraduée pour spécialiste FAMH en analyses de laboratoire médical dans sa version du 1<sup>er</sup> mars 2001 (complément «diagnostic ADN/ARN»)[^264].
 
-# Disposition finale de la modification du 12 décembre 2005[^262]
+# Disposition finale de la modification du 12 décembre 2005[^265]
 
 Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 1<sup>er</sup> avril 2006.
 
-# Dispositions finales de la modification du 3 juillet 2006[^263]
+# Dispositions finales de la modification du 3 juillet 2006[^266]
 
-<sup>1</sup> Du 1<sup>er</sup> juillet 2006 au 30 septembre 2006, la prise en charge de la tomographie par émissions de positron (TEP) est régie par l’annexe 1, ch. 9.2 dans sa teneur du 9 novembre 2005[^264].[^265]
+<sup>1</sup> Du 1<sup>er</sup> juillet 2006 au 30 septembre 2006, la prise en charge de la tomographie par émissions de positron (TEP) est régie par l’annexe 1, ch. 9.2 dans sa teneur du 9 novembre 2005[^267].[^268]
 
-<sup>2</sup> …[^266]
+<sup>2</sup> ...[^269]
 
-# Dispositions finales de la modification du 4 avril 2007[^267]
+# Dispositions finales de la modification du 4 avril 2007[^270]
 
-<sup>1</sup> Les chefs de laboratoire qui ne répondent pas aux exigences de l’art. 42, al. 3, et qui ont été autorisés en vertu du droit antérieur à effectuer certaines analyses spéciales restent autorisés à le faire après l’entrée en vigueur de la modification du 4 avril 2007[^268].
+<sup>1</sup> Les chefs de laboratoire qui ne répondent pas aux exigences de l’art. 42, al. 3, et qui ont été autorisés en vertu du droit antérieur à effectuer certaines analyses spéciales restent autorisés à le faire après l’entrée en vigueur de la modification du 4 avril 2007[^271].
 
 <sup>2</sup> Les demandes d’autorisation pendantes au moment de l’entrée en vigueur de la modification du 4 avril 2007 sont examinées conformément au droit antérieur.
 
-# Dispositions transitoires de la modification du 21 septembre 2007[^269]
+# Dispositions transitoires de la modification du 21 septembre 2007[^272]
 
 <sup>1</sup> L’OFSP réexamine les prix de fabrique des préparations originales inscrites dans la liste des spécialités entre le 1<sup>er</sup> janvier 1993 et le 31 décembre 2002 et ceux des génériques interchangeables.
 
@@ -1215,37 +1235,31 @@ Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 
 
 <sup>6</sup> Si l’OFSP décide, après réexamen, d’adapter le prix d’une préparation originale, il adapte également les prix des génériques interchangeables conformément aux dispositions en vigueur.
 
-# Dispositions transitoires de la modification du 30 juin 2010[^270]
+# Dispositions transitoires de la modification du 30 juin 2010[^273]
 
-<sup>1</sup> Le premier réexamen selon les années définies à l’art. 35*b*, al. 1, a lieu en 2012.
-
-<sup>2</sup> L’OFSP réexamine en 2010 les prix de fabrique des préparations originales admises dans la liste des spécialités en 2007 et, en 2011, ceux des préparations originales admises dans la liste des spécialités en 2008, pour vérifier qu’elles remplissent toujours les conditions d’admission. L’entreprise qui distribue la préparation originale communique à l’OFSP, jusqu’au 31 août, les prix de fabrique valables le 1<sup>er</sup> juillet dans les six pays de référence visés à l’art. 35, al. 2. L’éventuelle baisse de prix prend effet, pour l’une, le 1<sup>er</sup> novembre 2010, pour l’autre, le 1<sup>er</sup> novembre 2011. Pour le reste, l’art. 35*b* est déterminant.
-
-<sup>3</sup> Lors du réexamen des préparations originales qui ont été admises dans la liste des spécialités en 2007 et en 2008, l’art. 35*c*, al. 6, ne s’applique pas au remboursement de l’excédent des recettes.
-
-# Dispositions transitoires de la modification du 2 février 2011[^271]
+# Dispositions transitoires de la modification du 2 février 2011[^274]
 
 <sup>1</sup> En dérogation à l’art. 38*a*, al. 3, la détermination de la moyenne du tiers le plus avantageux a lieu le 1<sup>er</sup> juillet en 2011 et le 1<sup>er</sup> janvier et le 1<sup>er</sup> novembre en 2012.
 
 <sup>2</sup> À partir du 1<sup>er</sup> juillet 2011, la quote-part prévue à l’art. 38*a*, al. 1, s’applique aux préparations originales et aux médicaments en co-marketing, dont le prix de fabrique, après l’échéance du brevet, a été abaissé en une fois avant le 1<sup>er</sup> juillet 2009, au niveau du prix des génériques au moment de l’expiration du brevet.
 
-# Dispositions transitoires de la modification du 21 mars 2012[^272]
+# Dispositions transitoires de la modification du 21 mars 2012[^275]
 
-# Disposition transitoire relative à la modification du 29 avril 2015[^273]
+# Disposition transitoire relative à la modification du 29 avril 2015[^276]
 
-<sup>1</sup> Aucun réexamen des conditions d’admission au sens des art. 34*d* à 34*h* n’est réalisé en 2016.[^274]
+<sup>1</sup> Aucun réexamen des conditions d’admission au sens des art. 34*d* à 34*h* n’est réalisé en 2016.[^277]
 
 <sup>2</sup> Les dispositions de la modification du 29 avril 2015 sont également applicables aux demandes sur lesquelles l’OFSP ne s’est pas encore prononcé à l’entrée en vigueur de ladite modification.
 
 <sup>3</sup>Pour les médicaments qui ont été admis dans la liste des spécialités avant l’entrée en vigueur de la modification du 29 avril 2015 et dont le réexamen des conditions d’admission tous les trois ans au sens de l’art. 65*d*OAMal n’avait pas encore eu lieu, le remboursement de l’excédent de recettes est évalué lors du prochain réexamen des conditions d’admission au sens de l’article précité selon les conditions prévues à l’art. 35*c* de l’ancien droit.
 
-# Dispositions transitoires relatives à la modification du 21 octobre 2015[^275]
+# Dispositions transitoires relatives à la modification du 21 octobre 2015[^278]
 
-<sup>1</sup> …[^276]
+<sup>1</sup> ...[^279]
 
-<sup>2</sup> Pour les médicaments qui ont été admis dans la liste des spécialités avant le 1<sup>er</sup> juin 2015, le remboursement de l’excédent de recettes est régi par l’al. 3 de la disposition transitoire relative à la modification du 29 avril 2015[^277].
+<sup>2</sup> Pour les médicaments qui ont été admis dans la liste des spécialités avant le 1<sup>er</sup> juin 2015, le remboursement de l’excédent de recettes est régi par l’al. 3 de la disposition transitoire relative à la modification du 29 avril 2015[^280].
 
-# Dispositions transitoires relatives à la modification du 1<sup>er</sup> février 2017[^278]
+# Dispositions transitoires relatives à la modification du 1<sup>er</sup> février 2017[^281]
 
 <sup>1</sup> Les dispositions de la modification du 1<sup>er</sup> février 2017 sont également applicables aux demandes sur lesquelles l’OFSP ne s’est pas encore prononcé à l’entrée en vigueur de ladite modification.
 
@@ -1254,6 +1268,10 @@ Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 
 <sup>3</sup> En 2017, le titulaire de l’autorisation fournit à l’OFSP, au plus tard le 31 mars, les résultats de la comparaison avec les prix pratiqués à l’étranger conformément à l’art. 34*e*, al. 1, les résultats de la comparaison thérapeutique au sens de l’art. 34*f*, al. 2, et toutes les données nécessaires à ces comparaisons.
 
 <sup>4</sup> Toute augmentation de prix fondée sur l’art. 67, al. 2, OAMal est exclue en 2017. L’OFSP peut, à titre exceptionnel, autoriser une augmentation de prix pour assurer l’approvisionnement de la population suisse s’il n’y a pas d’autre solution thérapeutique.
+
+# Disposition transitoire relative à la modification du 2 juillet 2019[^282]
+
+L’évaluation des soins requis dans les établissements médico-sociaux peut être effectuée selon l’ancien droit jusqu’au 31 décembre 2021.
 
 Annexe 1
 
@@ -1304,13 +1322,13 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Reconstruction mammaire | Oui | Pour rétablir l’intégrité physique et psychique de la patiente après une ablation totale ou partielle du sein médicalement indiquée. | 23.8.1984/ 1.3.1995/ 1.1.2015 |
 | Réduction du sein intact en cas de mastectomie totale ou partielle du sein atteint | Oui | Pour corriger une asymétrie mammaire et rétablir l’intégrité physique et psychique de la patiente. | 1.1.2015/ 1.1.2018 |
 | Autotransfusion | Oui |  | 1.1.1991 |
-| Traitement chirurgical de l’adiposité | Oui | Le patient présente un indice de masse corporelle (IMC) supérieur à 35. Un traitement amaigrissant approprié de deux ans est resté sans effet. Pose de l’indication, réalisation, assurance de la qualité et contrôle de suivi, comme prévu dans lesDirectives médicales du 31 octobre 2017 du *Swiss Study Group for Mo**r**bid Obesity and Metabolic Disorders* (SMOB) pour le traitement chirurgical de l’obésité[^279]. Réalisation dans des centres qui, du fait de leur organisation et de leur personnel, sont en mesure de respecter les directives médicales du SMOB du 31 octobre 2017 pour le traitement chirurgical de l’adiposité. Les centres reconnus par le SMOB conformément aux directives administratives pour le traitement chirurgical de l’obésité du 31 octobre 2017 sont réputés satisfaire à ces conditions. Si l’intervention doit se dérouler dans un centre non reconnu par le SMOB, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.1.2004/ 1.1.2005/ 1.1.2007/ 1.7.2009/ 1.1.2011/ 1.1.2014/ 1.1.2018 |
+| Traitement chirurgical de l’adiposité | Oui | Le patient présente un indice de masse corporelle (IMC) supérieur à 35. Un traitement amaigrissant approprié de deux ans est resté sans effet. Pose de l’indication, réalisation, assurance de la qualité et contrôle de suivi, comme prévu dans lesDirectives médicales du 31 octobre 2017 du *Swiss Study Group for Mo**r**bid Obesity and Metabolic Disorders* (SMOB) pour le traitement chirurgical de l’obésité[^283]. Réalisation dans des centres qui, du fait de leur organisation et de leur personnel, sont en mesure de respecter les directives médicales du SMOB du 31 octobre 2017 pour le traitement chirurgical de l’adiposité. Les centres reconnus par le SMOB conformément aux directives administratives pour le traitement chirurgical de l’obésité du 31 octobre 2017 sont réputés satisfaire à ces conditions. Si l’intervention doit se dérouler dans un centre non reconnu par le SMOB, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.1.2004/ 1.1.2005/ 1.1.2007/ 1.7.2009/ 1.1.2011/ 1.1.2014/ 1.1.2018 |
 | Traitement de l’adiposité par ballonnet intragastrique | Non |  | 25.8.1988 |
 | Ablation thermique endoveineuse de veines saphènes en cas de varices | Oui | Par radiofréquence ou laser Seulement par des médecins avec attestation de formation continue (AFC) en ablation thermique endoveineuse de veines saphènes en cas de varices. | 1.7.2002/ 1.1.2004/ 1.1.2016 |
 | Traitement des varices par ablation mécano-chimique endoveineuse de type Clarivein® | Non |  | 1.7.2013 |
-| Traitement hospitalier:interventions électives concernant des varices, des hémorroïdes des hernies inguinales, des végétations adénoïdes ou des amygdales, d’interventions arthroscopiques sur le genou ou d’interventions diagnostiques et thérapeutiques dans l’utérus conformément au document de référence de l’OFSP «liste des interventions électives à effectuer en ambulatoire» version 1.0 du 23 novembre 2017[^280] | Oui | Prise en charge seulement si l’intervention ne peut pas, en raison de circonstances particulières, être effectuée en ambulatoire. | 1.1.2019 |
+| Traitement hospitalier:interventions électives concernant des varices, des hémorroïdes des hernies inguinales, des végétations adénoïdes ou des amygdales, d’interventions arthroscopiques sur le genou ou d’interventions diagnostiques et thérapeutiques dans l’utérus conformément au document de référence de l’OFSP «liste des interventions électives à effectuer en ambulatoire» version 1.0 du 23 novembre 2017[^284] | Oui | Prise en charge seulement si l’intervention ne peut pas, en raison de circonstances particulières, être effectuée en ambulatoire. | 1.1.2019 |
 | 1.2 Chirurgie de transplantation |  |  |  |
-| Transplantation rénale isolée | Oui | Sont inclus les frais d’opération du donneur, y compris le traitement des complications éventuelles ainsi que les prestations visées à l’art. 14, al. 1 et 2, de la loi fédérale du 8 octobre 2004 sur la transplantation[^281] et à l’art. 12 de l’ordonnance du 16 mars 2007 sur la transplantation[^282]. La responsabilité de l’assureur du receveur en cas de décès éventuel du donneur est exclue. | 25.3.1971/ 23.3.1972/ 1.8.2008 |
+| Transplantation rénale isolée | Oui | Sont inclus les frais d’opération du donneur, y compris le traitement des complications éventuelles ainsi que les prestations visées à l’art. 14, al. 1 et 2, de la loi fédérale du 8 octobre 2004 sur la transplantation[^285] et à l’art. 12 de l’ordonnance du 16 mars 2007 sur la transplantation[^286]. La responsabilité de l’assureur du receveur en cas de décès éventuel du donneur est exclue. | 25.3.1971/ 23.3.1972/ 1.8.2008 |
 | Transplantation cardiaque isolée | Oui | En cas d’affections cardiaques graves et incurables telles que la cardiopathie ischémique, la cardiomyopathie idiopathique, les malformations cardiaques et l’arythmie maligne. | 31.8.1989 |
 | Transplantation isolée du poumon d’un donneur non vivant | Oui | Stade terminal d’une maladie pulmonaire chronique. Dans les centres suivants: Universitätsspital Zürich, Hôpital cantonal universitaire de Genève en collaboration avec le Centre hospitalier universitaire vaudois. | 1.1.2003 |
 | Transplantation cœur‑poumon | Non |  | 31.8.1989/1.4.1994 |
@@ -1337,9 +1355,9 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Thérapie par ondes de choc radiales | Non |  | 1.1.2004 |
 | Protection des hanches pour prévenir les fractures du col du fémur | Non |  | 1.1.1999/ 1.1.2000 |
 | Greffe ostéochondrale en mosaïque pour couvrir des lésions du tissu osseux ou cartilagineux | Oui | Traitement des lésions osseuses ou cartilagineuses post-traumatiques de l’articulation du genou d’une étendue maximale de 2 cm<sup>2</sup>. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2002/ 1.1.2017 |
-| Greffe autologue de chondrocytes | Oui | En cours d’évaluation Traitement des lésions osseuses post-traumatiques de l’articulation du genou. Les indications et contre-indications énumérées dans la fiche d’information 2016.131.725.01-1 du 26 octobre 2011 de la CMT sont déterminantes. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2002/ 1.1.2004/ 1.1.2017 jusqu’au 31.12.2019 |
+| Greffe autologue de chondrocytes | Oui | En cours d’évaluation Traitement des lésions osseuses post-traumatiques de l’articulation du genou. Les indications et contre-indications énumérées dans la fiche d’information 2016.131.725.01-1 du 26 octobre 2011 de la Commission des tarifs médicaux LAA (CMT) sont déterminantes. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2002/ 1.1.2004/ 1.1.2017 / 1.1.2020 jusqu’au 31.12.2020 |
 | Viscosupplémentation pour le traitement de l’arthrose | Non |  | 1.7.2002/ 1.1.2003/ 1.1.2004/ 1.1.2007 |
-| Cyphoplastie à ballonnet pour le traitement des fractures vertébrales | Oui | Fractures récentes, douloureuses, du corps vertébral qui ne répondent pas au traitement analgésique et qui montrent une déformation ayant besoin d’être corrigée. Indications selon les lignes directrices du 23 septembre 2004 de la Société suisse de chirurgie spinale[^283]. L’opération doit être exécutée par un chirurgien qualifié. Les chirurgiens reconnus par la Société suisse de chirurgie spinale, la Société suisse d’orthopédie et la Société suisse de neurochirurgie sont réputés suffisamment qualifiés. Si l’intervention doit être pratiquée par un chirurgien non reconnu par la Société suisse de chirurgie spinale, la Société suisse d’orthopédie et la Société suisse de neurochirurgie, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2004/ 1.1.2005/ 1.1.2008/ 1.1.2011/ 1.1.2013 |
+| Cyphoplastie à ballonnet pour le traitement des fractures vertébrales | Oui | Fractures récentes, douloureuses, du corps vertébral qui ne répondent pas au traitement analgésique et qui montrent une déformation ayant besoin d’être corrigée. Indications selon les lignes directrices du 23 septembre 2004 de la Société suisse de chirurgie spinale[^287]. L’opération doit être exécutée par un chirurgien qualifié. Les chirurgiens reconnus par la Société suisse de chirurgie spinale, la Société suisse d’orthopédie et la Société suisse de neurochirurgie sont réputés suffisamment qualifiés. Si l’intervention doit être pratiquée par un chirurgien non reconnu par la Société suisse de chirurgie spinale, la Société suisse d’orthopédie et la Société suisse de neurochirurgie, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2004/ 1.1.2005/ 1.1.2008/ 1.1.2011/ 1.1.2013 |
 | Coussinets en gel dans le cas d’une prothèse totale du genou | Non |  | 1.1.2006 |
 | Implant de ménisque au collagène | Non |  | 1.8.2008 |
 | Ménisectomie au laser | Non |  | 1.1.2006 |
@@ -1370,7 +1388,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Traitement par O<sub>2</sub> hyperbare | Oui | – lésions actiniques chroniques ou tardives; | 1.4.1994 |
 |  |  | – ostéomyélite aiguë de la mâchoire;– ostéomyélite chronique; | [tab]1.9.1988 |
 |  |  | – syndrome du pied diabétique au stade ≥2B selon la classification Wagner-Armstrong; | [tab]1.7.2011 |
-|  |  | – maladie de la décompression lorsque la notion d’accident n’est pas satisfaite. Traitement à l’étranger lorsqu’il n’est pas possible de garantir que le transport jusqu’au prochain caisson hyperbare à l’intérieur du territoire suisse soit assez rapide et ménage suffisamment le patient. Dans les centres cités dans la «Notice pour services d’urgences» élaborée par le Divers Alert Network (DAN) et la REGA[^284]. | 1.1.2006/ 1.7.2011 |
+|  |  | – maladie de la décompression lorsque la notion d’accident n’est pas satisfaite. Traitement à l’étranger lorsqu’il n’est pas possible de garantir que le transport jusqu’au prochain caisson hyperbare à l’intérieur du territoire suisse soit assez rapide et ménage suffisamment le patient. Dans les centres cités dans la «Notice pour services d’urgences» élaborée par le Divers Alert Network (DAN) et la REGA[^288]. | 1.1.2006/ 1.7.2011 |
 |  | Non | – surdité soudaine neurosensorielle idiopathique; | 1.1.2016 |
 | Cellulothérapie à cellules fraîches | Non |  | 1.1.1976 |
 | Sérocythothérapie | Non |  | 3.12.1981 |
@@ -1383,14 +1401,14 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Hémodialyse à domicile | Oui |  | 27.11.1975 |
 | Dialyse péritonéale | Oui |  | 1.9.1967 |
 | Nutrition entérale à domicile | Oui | Lorsqu’une nutrition suffisante par voie orale sans utilisation de sonde est impossible. | 1.3.1995 |
-| Nutrition entérale à domicile sans utilisation de sonde | Oui | Indication posée selon les «directives de la Société suisse de nutrition clinique (SSNC) sur Home care, nutrition artificielle à domicile»[^285] de janvier 2013 | 1.7.2002/ 1.7.2012/ 1.7.2013 |
+| Nutrition entérale à domicile sans utilisation de sonde | Oui | Indication posée selon les «directives de la Société suisse de nutrition clinique (SSNC) sur Home care, nutrition artificielle à domicile»[^289] de janvier 2013 | 1.7.2002/ 1.7.2012/ 1.7.2013 |
 | Nutrition parentérale à domicile | Oui |  | 1.3.1995 |
 | Perfusion parentérale d’antibiotiques à l’aide d’une pompe à perfusion continue, traitement ambulatoire | Oui |  | 1.1.1997 |
 | Plasmaphérèse | Oui | Indications:– syndrome d’hyperviscosité; – maladies du système immunitaire, lorsqu’une plasmaphérèse s’est révélée efficace, soit notamment en cas de:– myasthénie grave– purpura thrombocytopénique– anémie hémolytique immune– leucémie– syndrome de Goodpasture– syndrome de Guillain-Barré– intoxication aiguë– hypercholestérolémie familiale homozygote. | 25.8.1988 |
 | LDL-Aphérèse | Oui | Hypercholestérolémie familiale homozygote Mise en oeuvre dans un centre qui dispose de l’infrastructure et de l’expérience nécessaire. | 25.8.1988/ 1.1.2005 |
 |  | Non | Hypercholestérolémie familiale hétérozygote | 1.1.1993/ 1.3.1995/ 1.1.2005 |
 |  | Non | En cas de hypercholestérolémie réfractaire à la thérapie | 1.1.2007 |
-| Greffe de cellules souches hémato-poïétiques |  | Dans les centres reconnus par le groupe «Swiss Blood Stem Cell Transplantation» (SBST). Exécution selon les normes éditées par le Comité «The Joint Accreditation Committee-ISCT & EBMT» et la «Foundation for the Accreditation of Cellular Therapy»: «FACT-JACIE International Standards for hematopoietic Cellular Therapy Product Collection, Processing and Administration», 7<sup>e</sup> édition de mars 2018[^286]. Les frais de l’opération du donneur sont également à la charge de l’assureur du receveur, y compris le traitement des complications éventuelles ainsi que les prestations visées à l’art. 14, al. 1 et 2, de la loi du 8 octobre 2004 sur la transplantation[^287] et à l’art. 12 de l’ordonnance du 16 mars 2007 sur la transplantation[^288]. La responsabilité de l’assureur du receveur en cas de décès du donneur est exclue. | 1.8.2008/ 1.1.2011/ 1.7.2013/ 1.3.2019 |
+| Greffe de cellules souches hémato-poïétiques |  | Dans les centres reconnus par le groupe «Swiss Blood Stem Cell Transplantation» (SBST). Exécution selon les normes éditées par le Comité «The Joint Accreditation Committee-ISCT & EBMT» et la «Foundation for the Accreditation of Cellular Therapy»: «FACT-JACIE International Standards for hematopoietic Cellular Therapy Product Collection, Processing and Administration», 7<sup>e</sup> édition de mars 2018[^290]. Les frais de l’opération du donneur sont également à la charge de l’assureur du receveur, y compris le traitement des complications éventuelles ainsi que les prestations visées à l’art. 14, al. 1 et 2, de la loi du 8 octobre 2004 sur la transplantation[^291] et à l’art. 12 de l’ordonnance du 16 mars 2007 sur la transplantation[^292]. La responsabilité de l’assureur du receveur en cas de décès du donneur est exclue. | 1.8.2008/ 1.1.2011/ 1.7.2013/ 1.3.2019 |
 | – autologue | Oui | – lymphomes– leucémie lymphatique aiguë– leucémie myéloïde aiguë– myélome multiple– neuroblastome– médulloblastome– tumeur germinale– sclérodermie systémique | 1.1.1997/ 1.1.2013/ 1.1.2018 |
 |  | Oui | dans le cadre d’études cliniques:– sarcome d’Ewing– sarcome des tissus mous– tumeur de Wilms | 1.1.2002/ 1.1.2008/ 1.1.2013/ 1.1.2018 jusqu’au 31.12.2022 |
 |  | Oui | Dans le cadre d’études cliniques multicentriques prospectives:– en cas de maladie auto-immune hors sclérodermie systémique, maladie de Crohn et diabète sucré. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. En cas d’échec de la thérapie conventionnelle ou de progression de la maladie. | 1.1.2002/ 1.1.2008/ 1.1.2013/ 1.1.2018 jusqu’au 31.12.2022 |
@@ -1399,28 +1417,25 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | – allogénique | Oui | – leucémie myéloïde aiguë– leucémie lymphatique aiguë– leucémie myéloïde chronique– syndrome myélodisplasique– anémie aplasique– déficit immunitaire et enzymopathie congénitale– thalassémie et anémie drépanocytaire– myélome multiple– tumeur du système lymphatique (lymphome de Hodgkin, lymphome non hodgkinien, leucémie lymphatique chronique) | 1.1.1997/ 1.1.2013/ 1.1.2018 |
 |  | Oui | Dans le cadre d’études cliniques multicentriques prospectives:– en cas de maladie auto-immune. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. En cas d’échec de la thérapie conventionnelle ou de progression de la maladie. | 1.1.2002/ 1.1.2008/ 1.1.2013/ 1.1.2018 jusqu’au 31.12.2022 |
 |  | Non | – tumeurs solides– mélanome– cancer du sein– carcinome du rein– polyarthrite rhumatoïde | 1.1.1997/ 1.1.2002// 1.1.2008/ 1.1.2013/ 1.1.2018 |
-| – allogénique | Oui | – leucémie myéloïde aiguë– leucémie lymphatique aiguë– leucémie myéloïde chronique– syndrome myélodisplasique– anémie aplasique– déficit immunitaire et enzymopathie congénitale– thalassémie et anémie drépanocytaire– myélome multiple– tumeur du système lymphatique (lymphome de Hodgkin, lymphome non hodgkinien, leucémie lymphatique chronique) | 1.1.1997/ 1.1.2013/ 1.1.2018 |
-|  | Oui | Dans le cadre d’études cliniques multicentriques prospectives:– en cas de maladie auto-immune. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. En cas d’échec de la thérapie conventionnelle ou de progression de la maladie. | 1.1.2002/ 1.1.2008/ 1.1.2013/ 1.1.2018 jusqu’au 31.12.2022 |
-|  | Non | – tumeurs solides– mélanome– cancer du sein– carcinome du rein– polyarthrite rhumatoïde | 1.1.1997/ 1.1.2002// 1.1.2008/ 1.1.2013/ 1.1.2018 |
 | Lithotritie des calculs biliaires | Oui | Calcul biliaire intrahépatique; calcul biliaire extrahépatique dans la région du pancréas et du cholédoque. Calculs intrarésiculaires lorsque le patient est inopérable (y compris par une cholécystectomie laparoscopique). | 1.4.1994 |
-| Polysomnographie Polygraphie | Oui | En cas de forte suspicion de:– syndrome de l’apnée du sommeil– mouvements périodiques des jambes pendant le sommeil– narcolepsie, lorsque le diagnostic clinique est incertain– parasomnie sévère (par ex. dystonie épileptique nocturne ou comportements violents pendant le sommeil), lorsque le diagnostic est incertain et qu’une thérapie s’impose. Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la **«**Swiss Society for Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)[^289]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.3.1995/ 1.1.1997/ 1.1.2002/ 1.7.2017 |
+| Polysomnographie Polygraphie | Oui | En cas de forte suspicion de:– syndrome de l’apnée du sommeil– mouvements périodiques des jambes pendant le sommeil– narcolepsie, lorsque le diagnostic clinique est incertain– parasomnie sévère (par ex. dystonie épileptique nocturne ou comportements violents pendant le sommeil), lorsque le diagnostic est incertain et qu’une thérapie s’impose. Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la **«**Swiss Society for Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)[^293]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.3.1995/ 1.1.1997/ 1.1.2002/ 1.7.2017 |
 |  | Non | Examen de routine de l’insomnie passagère et de l’insomnie chronique, de la fibromyalgie et du syndrome de fatigue chronique. | 1.1.1997 |
 |  | Non | En cas de forte suspicion de:– troubles de l’endormissement et du sommeil, lorsque le diagnostic initial est incertain et seulement lorsque le traitement comportemental ou médicamenteux est sans succès;– troubles persistants du rythme circadien, lorsque le diagnostic est incertain. | 1.1.1997/ 1.1.2002/ 1.4.2003 |
 |  | Non | Frères et sœurs de nourrissons décédés du syndrome de mort subite. | 1.7.2011 |
-| Polygraphie | Oui | Forte suspicion d’un syndrome de l’apnée du sommeil. Exécution uniquement par un médecin spécialisé (pneumologie ou oto-rhino-laryngologie) pouvant justifier d’une formation et d’une expérience pratique en polygraphie respiratoire qui répond aux conditions de certification des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la **«**Swiss Society for Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)[^290] ou aux «Directives pour la délivrance d’un certificat d’aptitude à la réalisation de polygraphies respiratoires par des médecins ORL» du 26 mars 2015 de la Société suisse d’oto-rhino-laryngologie et de chirurgie cervico-faciale (SSORL)[^291]. Les médecins spécialistes (pneumologie ou ORL) reconnus par la Société suisse de pneumologie (SSP) ou la SSORL sont réputés satisfaire à ces conditions. Si l’examen est exécuté par un médecin spécialiste non reconnu par la SSP ou la SSORL, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.7.2002/ 1.1.2006/ 1.1.2012/ 15.7.2015/ 1.7.2017 |
+| Polygraphie | Oui | Forte suspicion d’un syndrome de l’apnée du sommeil. Exécution uniquement par un médecin spécialisé (pneumologie ou oto-rhino-laryngologie) pouvant justifier d’une formation et d’une expérience pratique en polygraphie respiratoire qui répond aux conditions de certification des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la **«**Swiss Society for Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)[^294] ou aux «Directives pour la délivrance d’un certificat d’aptitude à la réalisation de polygraphies respiratoires par des médecins ORL» du 26 mars 2015 de la Société suisse d’oto-rhino-laryngologie et de chirurgie cervico-faciale (SSORL)[^295]. Les médecins spécialistes (pneumologie ou ORL) reconnus par la Société suisse de pneumologie (SSP) ou la SSORL sont réputés satisfaire à ces conditions. Si l’examen est exécuté par un médecin spécialiste non reconnu par la SSP ou la SSORL, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.7.2002/ 1.1.2006/ 1.1.2012/ 15.7.2015/ 1.7.2017 |
 | Dosage de la mélatonine sénique | Non |  | 1.1.1997 |
-| Test des latences multiples d’endormissement (*mult**i**ple sleep latency test*) | Oui | Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la SSSSC[^292]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.7.2017 |
-| Test de maintien de l’éveil (*maintenance of wakeful**l**ness test*) | Oui | Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la SSSSC[^293]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.7.2017 |
-| Actigraphie | Oui | Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la SSSSC[^294]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.7.2017 |
+| Test des latences multiples d’endormissement (*mult**i**ple sleep latency test*) | Oui | Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la SSSSC[^296]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.7.2017 |
+| Test de maintien de l’éveil (*maintenance of wakeful**l**ness test*) | Oui | Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la SSSSC[^297]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.7.2017 |
+| Actigraphie | Oui | Pose de l’indication et exécution par des centres qui répondent aux conditions des «Directives pour la certification des centres de médecine du sommeil et pour l’obtention du certificat pour l’enregistrement de polygraphies respiratoires» du 2 novembre 2016 de la SSSSC[^298]. Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions. Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2000/ 1.7.2017 |
 | Test respiratoire à l’urée (13C) pour mise en évidence d’Helicobacter pylori | Oui |  | 16.9.1998/ 1.1.2001 |
 | Immunothérapie par cellules dendritiques pour le traitement du mélanome | Non |  | 1.7.2002 |
 | Traitement photodynamique au méthylester de l’acide aminolévulinique | Oui | Kératose actinique, carcinome basocellulaire, maladie de Bowen et carcinome spinocellulaire mince. | 1.7.2002 |
 | Traitement photodynamique à l’acide 5-aminolévulinique | Oui | Patients présentant une kératose actinique selon les limitations fixées dans la liste des spécialités. | 1.1.2014/ 1.1.2018 |
 | Calorimétrie et/ou mesure de la densité corporelle dans le traitement de l’adiposité | Non |  | 1.1.2004 |
 | Capsule-endoscopie | Oui | Pour examen de l’intestin grêle, de l’angle de Treitz à la valvule iléocæcale – hémorragies d’origine inconnue– inflammation chronique de l’intestin grêle. Si la gastroscopie et la colonoscopie se sont révélées négatives. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2004/ 1.1.2006 |
-| Photophorèse extracorporelle | Oui | Réticulomatose cutanée (syndrome de Sézary). | 1.1.1997 |
+| Photophérèse extracorporelle | Oui | Réticulomatose cutanée (syndrome de Sézary). | 1.1.1997 |
 |  | Oui | Maladie du greffon contre l’hôte en cas d’échec de la thérapie conventionnelle (par ex. corticostéroïdes). | 1.1.2009/ 1.1.2012 |
-|  | Oui | En cours d’évaluation En cas de syndrome de bronchiolite oblitérante après une transplantation pulmonaire, lorsque l’augmentation de l’immunosuppression ou la tentative de traitement par macrolides ont échoué. | 1.1.2009/ 1.8.2016 jusqu’au 31.12.2019 |
+|  | Oui | En cours d’évaluation En cas de syndrome de bronchiolite oblitérante après une transplantation pulmonaire, lorsque l’augmentation de l’immunosuppression ou la tentative de traitement par macrolides ont échoué. | 1.1.2009/ 1.8.2016/ 1.1.2020 jusqu’au 31.12.2021 |
 | 2.2 Maladies cardio-vasculaires, médecine intensive |  |  |  |
 | Insufflation d’oxygène | Non |  | 27.6.1968 |
 | Massage séquentiel péristaltique | Oui |  | 27.3.1969/ 1.1.1996 |
@@ -1435,8 +1450,8 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Curiethérapie endocoronarienne | Non |  | 1.1.2003 |
 | Implantation de stent coronariens à libération de médicaments | Oui |  | 1.1.2005 |
 | Angioplastie coronaire avec cathéter à ballonnet recouvert de Paclitaxel | Oui | Indications:– resténose intrastent– sténose de petites artères coronaires | 1.7.2012 |
-| Intervention par voie percutanée visant à traiter une grave insuffisance mitrale | Oui | Pour les patients inopérables souffrant d’une grave insuffisance mitrale (mortalité prédite de 10 % à 15 % en l’espace de 12 mois) et dont les valvules cardiaques ont une morphologie permettant cette intervention. Participation au «Swiss Mitra Registry» | 1.1.2013 |
-| Implantation trans-cathéter de valve aortique (TAVI) | Oui | En cours d’évaluation En cas de sténose aortique sévère chez les patients inopérables et à haut risque opératoire lorsque les conditions (cumulatives) suivantes sont remplies:1. les conditions d’application de la procédure TAVI suivent les directives européennes: «Guidelines on the management of valvular heart disease (version 2012)»[^295];2. la procédure TAVI ne peut être pratiquée que dans les institutions pratiquant la chirurgie cardiaque sur place;3. la décision d’admissibilité de tous les patients à la procédure TAVI doit être prise au sein de l’équipe Heart Team, comprenant au moins deux spécialistes en cardiologie, dont une personne spécialisée en cardiologie interventionnelle disposant d’une formation pour les interventions TAVI, ainsi qu’un spécialiste en chirurgie cardiaque et un autre en anesthésie;4. tous les centres pratiquant la procédure TAVI doivent fournir leurs données au SWISS TAVI Registry. | 1.7.2013/ 1.1.2019/ 1.7.2019 jusqu’au 30.6.2020 |
+| Intervention par voie percutanée visant à traiter une grave insuffisance mitrale | Oui | Pour les patients inopérables souffrant d’une grave insuffisance mitrale (mortalité prédite de 10 % à 15 % en l’espace de 12 mois) et dont les valvules cardiaques ont une morphologie permettant cette intervention. Participation au «Mitra Swiss Registry» | 1.1.2013 |
+| Implantation trans-cathéter de valve aortique (TAVI) | Oui | En cours d’évaluation En cas de sténose aortique sévère chez les patients inopérables et à haut risque opératoire lorsque les conditions (cumulatives) suivantes sont remplies:1. les conditions d’application de la procédure TAVI suivent les directives européennes: «Guidelines on the management of valvular heart disease (version 2012)»[^299];2. la procédure TAVI ne peut être pratiquée que dans les institutions pratiquant la chirurgie cardiaque sur place;3. la décision d’admissibilité de tous les patients à la procédure TAVI doit être prise au sein de l’équipe Heart Team, comprenant au moins deux spécialistes en cardiologie, dont une personne spécialisée en cardiologie interventionnelle disposant d’une formation pour les interventions TAVI, ainsi qu’un spécialiste en chirurgie cardiaque et un autre en anesthésie;4. tous les centres pratiquant la procédure TAVI doivent fournir leurs données au SWISS TAVI Registry. | 1.7.2013/ 1.1.2019/ 1.7.2019 jusqu’au 30.6.2020 |
 | 2.3 Neurologie, y compris la thérapie des douleurs et l’anesthésie |  |  |  |
 | Massages en cas de paralysie consécutive à des affections du système nerveux central | Oui |  | 23.3.1972 |
 | Potentiels évoqués visuels dans le cadre d’examens neurologiques spéciaux | Oui |  | 15.11.1979 |
@@ -1447,7 +1462,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Opération stéréotactique (ablation par radiofréquence et stimulation chronique du thalamus) en vue de traiter le tremblement non parkinsonien, chronique et réfractaire aux traitements non chirurgicaux | Oui | Diagnostic établi d’un tremblement non parkinsonien, progression des symptômes sur un minimum de deux ans, contrôle insuffisant des symptômes par le traitement médicamenteux. Examens et opérations dans des centres spécialisés qui disposent des infrastructures nécessaires (neurochirurgie fonctionnelle, neurologie, électrophysiologie neurologique, neuroradiologie). | 1.7.2002 |
 | Traitement par ultrasons focalisés du pallidum, du thalamus et du noyau subthalamique | Oui | En cours d’évaluation. Pour le traitement: – en cas de diagnostic établi d’une maladie de Parkinson idiopathique, progression des symptômes sur un minimum de deux ans, contrôle insuffisant des symptômes par le traitement dopaminergique (phénomène off, fluctuations on/off, dyskinésies on); – d’un tremblement non parkinsonien (diagnostic établi), progression des symptômes sur un minimum de deux ans, contrôle insuffisant des symptômes par le traitement médicamenteux; – des douleurs neuropathiques graves chroniques, réfractaires au traitement. Gestion d’un registre d’évaluation | 15.7.2015 jusqu’au 30.6.2020 |
 | Électro-neurostimulation transcutanée (TENS) | Oui | Si le patient utilise lui-même le stimulateur TENS, l’assureur lui rembourse les frais de location de l’appareil lorsque les conditions suivantes sont remplies:– le médecin ou, sur ordre de celui-ci, le physiothérapeute doit avoir testé l’efficacité du TENS sur le patient et avoir initié ce dernier à l’utilisation du stimulateur;– le médecin-conseil doit avoir confirmé que le traitement par le patient lui-même est indiqué;– indication notamment dans les cas suivants:– douleurs dues à un névrome; par ex. douleurs localisées pouvant être déclenchées par pression dans des membres amputés (moignons);– douleurs pouvant être déclenchées ou renforcées par la stimulation (pression, extension ou stimulation électrique) d’un point névralgique; par ex. douleurs de type sciatique ou syndromes de l’épaule et du bras;– douleurs provoquées par la compression des nerfs; par ex. douleurs irradiantes persistantes après opération d’une hernie discale ou du canal carpien. | 23.8.1984 |
-| Stimulation nerveuse périphérique du nerf occipital | Oui | En cas de migraine chronique réfractaire à la thérapie au sens des critères diagnostiques de l’International Headache Society (International classification of headache disorders, 2nd edition, Cephalalgia 2004 (suppl 1) IHS ICHD-II code 1.5.1[^296]). | 1.7.2014 |
+| Stimulation nerveuse périphérique du nerf occipital | Oui | En cas de migraine chronique réfractaire à la thérapie au sens des critères diagnostiques de l’International Headache Society (International classification of headache disorders, 2nd edition, Cephalalgia 2004 (suppl 1) IHS ICHD-II code 1.5.1[^300]). | 1.7.2014 |
 | Traitement par Baclofen à l’aide d’un doseur implantable de médicament | Oui | En cas de spasticité résistant à la thérapie. | 1.1.1996 |
 | Traitement intrathécal d’une douleur chronique somatique à l’aide d’un doseur implantable de médicament | Oui |  | 1.1.1991 |
 | Potentiels évoqués moteurs dans le cadre d’examens neurologiques spécialisés | Oui | Diagnostic d’une maladie neurologique. L’examinateur responsable est titulaire du certificat de capacité ou de l’attestation de formation complémentaire en électroencéphalographie ou en électroneuromyographie de la Société suisse de neurophysiologie clinique. | 1.1.1999 |
@@ -1477,8 +1492,11 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 |  | Non | Mélanome ou sarcome:– envahissant la racine du membre;– accompagné de métastases viscérales. | 1.1.2001 |
 | Immunothérapie spécifique active pour la thérapie adjuvante du cancer du colon de stade II | Non |  | 1.8.2007 |
 | Low-dose-rate-Curiethérapie | Oui | Par grains d’iode 125 ou de palladium 103. En cas de carcinome de la prostate avec risque de récidive faible ou moyen et – espérance de vie > 5 ans– volume de la prostate < 60 ccm– pas d’obstruction vésicale sévère. Centre qualifié offrant une collaboration interdisciplinaire étroite entre urologues, radio-oncologues et physiciens médicaux. | 1.7.2002/ 1.1.2005/ 1.1.2009/ 1.7.2011 |
-| Test d’expression multigénique en cas de cancer du sein | Oui | En cours d’évaluation Indication: Examen du tissu tumoral d’un cancer du sein, primaire, invasif avec les caractéristiques suivantes:– état positif au récepteur d’œstrogènes;– état négatif au récepteur 2 du facteur de croissance épidermique humain (HER2-);– jusqu’à trois ganglions lymphatiques loco-régionaux sont atteints;– les résultats conventionnels seuls ne permettent pas de décider clairement d’une chimiothérapie adjuvante. Exigences concernant le test: Le test doit être effectué par un médecin spécialisé en pathologie avec comme sous-spécialité la pathologie moléculaire. S’il a lieu dans un laboratoire étranger, celui-ci doit satisfaire à la directive IVDD 98/79/CE[^297] ou à la norme ISO 15189 /17025[^298]. | 1.1.2011/ 1.1.2015/ 1.1.2019 jusqu’au 31.12.2023 |
+| Test d’expression multigénique en cas de cancer du sein | Oui | En cours d’évaluation Indication: Examen du tissu tumoral d’un cancer du sein, primaire, invasif avec les caractéristiques suivantes:– état positif au récepteur d’œstrogènes;– état négatif au récepteur 2 du facteur de croissance épidermique humain (HER2-);– jusqu’à trois ganglions lymphatiques loco-régionaux sont atteints;– les résultats conventionnels seuls ne permettent pas de décider clairement d’une chimiothérapie adjuvante. Exigences concernant le test: Le test doit être effectué par un médecin spécialisé en pathologie avec comme sous-spécialité la pathologie moléculaire. S’il a lieu dans un laboratoire étranger, celui-ci doit satisfaire à la directive IVDD 98/79/CE[^301] ou à la norme ISO 15189 /17025[^302]. | 1.1.2011/ 1.1.2015/ 1.1.2019 jusqu’au 31.12.2023 |
 | Mesures visant à préserver la fertilité chez les adolescents et les adultes atteints d’un cancer | Oui | Pour les adolescents post-pubères et les adultes jusqu’à l’âge de 40 ans, présentant un risque moyen ou élevé (> 20%) d’aménorrhée permanente (femmes) ou d’azoospermie (hommes) par suite d’un traitement. Mesures chez la femme:– prélèvement d’ovules après stimulation ovarienne, cryoconservation d’ovules fécondés ou non fécondés; une éventuelle fécondation avant une cryoconservation n’est pas à la charge de l’assurance; [tab]ou– résection, cryoconservation et réimplantation de tissus ovariens; Mesures chez l’homme:– cryoconservation de spermatozoïdes ;– si nécessaire: biopsie testiculaire (extraction de spermatozoïdes testiculaires). Cryoconservation pour 5 ans au plus; prolongation de 5 ans supplémentaires uniquement en cas d’insuffisance ovarienne persistante ou d’azoospermie. Prise en charge d’une cryoconservation de spermes et d’ovules non fécondés en cas d’insuffisance ovarienne persistante ou d’azoospermie allant au-delà. uniquement si l’assureur a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. Pose de l’indication et exécution par des centres multidisciplinaires qui participent à un programme multicentrique de garantie de la qualité avec gestion d’un registre des mesures visant à conserver la fertilité chez les hommes et les femmes en âge de procréer et souffrant d’un cancer ou qui sont associés à un tel centre. | 1.7.2019 |
+| Thérapie par lymphocytes CAR-T <br>(CAR = récepteur antigénique chimérique) avec/chez: | Oui | La thérapie comprend le complexe thérapeutique suivant: le prélèvement de lymphocytes T autologues (aphérèse), leur modification génétique et leur expansion ex vivo, les éventuelles préthérapies de lymphodéplétion, la perfusion des lymphocytes CAR-T ainsi que le traitement des éventuels effets secondaires spécifiques à ces lymphocytes. Réalisation dans les centres accrédités par «*The Joint Accreditation Committee-ISCT & EBMT (JACIE)*» pour la transplantation allogénique et/ou autologue de cellules souches et selon les normes éditées par JACIE et la «*Foundation for the Accreditation of Cellular Therapy (Fact)*»: «*FACT-JACIE International Standards for hematopoietic Cellular Therapy Product Collection, Processing and Administration*», 6<sup>e</sup> édition de mars 2017 ou 7<sup>e</sup> édition de mars 2018. Tous les cas doivent être saisis dans un registre. Si la thérapie doit être effectuée dans un centre qui n’est pas reconnu conformément aux exigences susmentionnées, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.1.2020 |
+| – Tisagenlecleucel: En cas de lymphome diffus à grandes cellules B (LDGCB, selon la classification 2008 des néoplasies hématopoïétiques et lymphoïdes de l’OMS) en rechute ou réfractaire à la thérapie, après au moins deux lignes de traitement. Chez les patients pédiatriques et les jeunes adultes jusqu’à l’âge de 25 ans présentant une leucémie aiguë lymphoblastique à cellules B (LAL à cellules B), qui:– est réfractaire,– a récidivé après une transplantation autologue de cellules souches, ou qui– a récidivé après deux ou plus lignesde traitement. | Oui | En cours d’évaluation. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2020 <br>jusqu’au 31.12.2022 |
+| – Axicabtagène Ciloleucel: En cas de lymphome diffus à grandes cel-lules B (LDGCB, selon la classification 2008 des néoplasies hémato-poïétiques et lym-phoïdes de l’OMS) en rechute ou réfractaire à la thérapie ou de lymphome médiastinal primitif à cellules B (LBPM), après au moins deux lignes de traitement | Oui | En cours d’évaluation. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2020<br>jusqu’au 31.12.2022 |
 | 3 Gynécologie, obstétrique |  |  |  |
 | Échographie | Oui | L’art. 13, let. b, OPAS est réservé pour les contrôles par échographie durant la grossesse. | 23.3.1972/ 1.1.1997 |
 | Insémination artificielle | Oui | Insémination intra-utérine. Au maximum trois cycles de traitement par grossesse. | 1.1.2001 |
@@ -1491,12 +1509,12 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Frottis de Papanicolaou pour la détection précoce des cancers du col de l’utérus (art. 12*e*, let. b, OPAS) | Oui |  | 1.1.1996/ 1.8.2008 |
 | Cytologie en couches minces pour la détection précoce des cancers du col de l’utérus selon les méthodes ThinPrep ou Autocyte Prep/SurePath (art. 12*e*, let. b, OPAS) | Oui |  | 1.4.2003/ 1.7.2005/ 1.8.2008 |
 | Détection du papillomavirus humain (HPV) pour le dépistage du cancer du col de l’utérus (art. 12*e*, let. b, OPAS) | Non |  | 1.7.2002/ 1.8.2008/ |
-| Interventions mammaires mini-invasives sous guidage radiologique ou échographique | Oui | Selon les déclarations consensuelles de la Société suisse de sénologie (SSS) et du groupe de travail «Bildgesteuerte minimal invasive Mammaeingriffe»; Senologie – Zeitschrift für Mammadiagnostik und ‑therapie 2009; 6: 181–184[^299]. | 1.7.2002/ 1.1.2007/ 1.1.2008/ 1.7.2009 |
-| Mise en place d’une bandelette sous-urétrale pour le traitement de l’incontinence urinaire d’effort chez la femme | Oui | – Selon les recommandations de l’Association pour l’urogynécologie et la pathologie du plancher pelvien GTU, mise à jour de l’avis d’experts du 16 juin 2016 «mise en place de bandelettes pour le traitement de l’incontinence d’effort féminine»[^300].– L’implant Reemex® n’est pas pris en charge. | 1.1.2004/ 1.1.2005/ 1.1.2019 |
+| Interventions mammaires mini-invasives sous guidage radiologique ou échographique | Oui | Selon les déclarations consensuelles de la Société suisse de sénologie (SSS) et du groupe de travail «Bildgesteuerte minimal invasive Mammaeingriffe»; Senologie – Zeitschrift für Mammadiagnostik und ‑therapie 2009; 6: 181–184[^303]. | 1.7.2002/ 1.1.2007/ 1.1.2008/ 1.7.2009 |
+| Mise en place d’une bandelette sous-urétrale pour le traitement de l’incontinence urinaire d’effort chez la femme | Oui | – Selon les recommandations de l’Association pour l’urogynécologie et la pathologie du plancher pelvien GTU, mise à jour de l’avis d’experts du 16 juin 2016 «mise en place de bandelettes pour le traitement de l’incontinence d’effort féminine»[^304].– L’implant Reemex® n’est pas pris en charge. | 1.1.2004/ 1.1.2005/ 1.1.2019 |
 | 4 Pédiatrie, psychiatrie de l’enfant |  |  |  |
-| Programmes de traitements ambulatoires et pluridisciplinaires de groupe destinés aux enfants et adolescents souffrant de surpoids ou d’obésité | Oui | 1. Indication:a. en cas d’obésité(IMC > 97<sup>e</sup> centile);b. en cas de surpoids(IMC entre le 90<sup>e</sup> et le 97<sup>e</sup> centile) et présence d’au moins une des maladies ci‑après si le surpoids en aggrave le pronostic ou si elles sont dues à la surcharge pondérale: hypertension, diabète sucré de type 2, troubles de la tolérance glucidique, troubles endocriniens, syndrome des ovaires polykystiques, maladies orthopédiques, stéatohépatite non alcoolique, maladies respiratoires, glomérulopathie, troubles alimentaires faisant l’objet d’un traitement psychiatrique.Définition de l’obésité, du surpoids et des maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la revue Pediatrica n<sup>o</sup> 6/2006 du 19 décembre 2006[^301] et n<sup>o</sup> 1/2011 du 4 mars 2011[^302]2. Programmes:programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association suisse Obésité de l’enfant et de l’adolescent publiées dans la revue «Pediatrica» n<sup>o</sup> 2/2007 du 13 avril 2007[^303]. Les programmes en groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent, sont réputés satisfaire à ces conditions.Si la thérapie s’inscrit dans un programme qui n’est pas reconnu par cette commission, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte de la recommandation du médecin-conseil.3. Une rémunération forfaitaire doit être convenue. | 1.1.2008/ 1.7.2009/ 1.1.2014/ 1.7.2014 |
+| Programmes de traitements ambulatoires et pluridisciplinaires de groupe destinés aux enfants et adolescents souffrant de surpoids ou d’obésité | Oui | 1. Indication:a. en cas d’obésité(IMC > 97<sup>e</sup> centile);b. en cas de surpoids(IMC entre le 90<sup>e</sup> et le 97<sup>e</sup> centile) et présence d’au moins une des maladies ci‑après si le surpoids en aggrave le pronostic ou si elles sont dues à la surcharge pondérale: hypertension, diabète sucré de type 2, troubles de la tolérance glucidique, troubles endocriniens, syndrome des ovaires polykystiques, maladies orthopédiques, stéatohépatite non alcoolique, maladies respiratoires, glomérulopathie, troubles alimentaires faisant l’objet d’un traitement psychiatrique.Définition de l’obésité, du surpoids et des maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la revue Pediatrica n<sup>o</sup> 6/2006 du 19 décembre 2006[^305] et n<sup>o</sup> 1/2011 du 4 mars 2011[^306]2. Programmes:programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association suisse Obésité de l’enfant et de l’adolescent publiées dans la revue «Pediatrica» n<sup>o</sup> 2/2007 du 13 avril 2007[^307]. Les programmes en groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent, sont réputés satisfaire à ces conditions.Si la thérapie s’inscrit dans un programme qui n’est pas reconnu par cette commission, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte de la recommandation du médecin-conseil.3. Une rémunération forfaitaire doit être convenue. | 1.1.2008/ 1.7.2009/ 1.1.2014/ 1.7.2014 |
 |  | Non | Programme allégé pour les enfants de 4 à 8 ans. | 1.1.2014 |
-| Thérapie individuelle multiprofessionnelle structurée ambulatoire pour les enfants et adolescents en surpoids ou atteints d’obésité, en 4 étapes | Oui | 1. Indication:a. en cas d’obésité(IMC > 97<sup>e</sup> centile);b. en cas de surpoids(IMC entre le 90<sup>e</sup> et le 97<sup>e</sup> centile) et présence d’au moins une des maladies ci-après si le surpoids en aggrave le pronostic ou si elles sont dues à la surcharge pondérale: hypertension, diabète sucré de type 2, troubles de la tolérance glucidique, troubles endocriniens, syndrome des ovaires polykystiques, maladies orthopédiques, stéatohépatite non alcoolique, maladies respiratoires, glomérulopathie troubles alimentaires faisant l’objet d’un traitement psychiatrique.Définition de l’obésité, du surpoids et des maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la revue Pediatrica n<sup>o</sup> 6/2006[^304] du 19 décembre 2006 et n<sup>o</sup> 1/2011[^305] du 4 mars 2011.2. Thérapie:a. étape 1: suivi multidisciplinaire par un médecin pendant 6 mois avec au maximum 6 séances de consultation diététique et 2 séances de physiothérapie diagnostique,b. étapes 2 et 3: programmes multidisciplinaires dirigés par un médecin si l’étape 1 dure plus de 6 mois ou en présence d’une comorbidité importante,c. étape 4: suivi thérapeutique par un médecin.3. Programmes pour les étapes 2 et 3:programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association suisse Obésité de l’enfant et de l’adolescent publiées dans la revue «Pediatrica» n<sup>o</sup> 2/2007 du 13 avril 2007[^306]. Les programmes en groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent sont réputés satisfaire à ces conditions.Si la thérapie s’inscrit dans un programme qui n’est pas reconnu par cette commission, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte de la recommandation du médecin-conseil. | 1.1.2014 |
+| Thérapie individuelle multiprofessionnelle structurée ambulatoire pour les enfants et adolescents en surpoids ou atteints d’obésité, en 4 étapes | Oui | 1. Indication:a. en cas d’obésité(IMC > 97<sup>e</sup> centile);b. en cas de surpoids(IMC entre le 90<sup>e</sup> et le 97<sup>e</sup> centile) et présence d’au moins une des maladies ci-après si le surpoids en aggrave le pronostic ou si elles sont dues à la surcharge pondérale: hypertension, diabète sucré de type 2, troubles de la tolérance glucidique, troubles endocriniens, syndrome des ovaires polykystiques, maladies orthopédiques, stéatohépatite non alcoolique, maladies respiratoires, glomérulopathie troubles alimentaires faisant l’objet d’un traitement psychiatrique.Définition de l’obésité, du surpoids et des maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la revue Pediatrica n<sup>o</sup> 6/2006[^308] du 19 décembre 2006 et n<sup>o</sup> 1/2011[^309] du 4 mars 2011.2. Thérapie:a. étape 1: suivi multidisciplinaire par un médecin pendant 6 mois avec au maximum 6 séances de consultation diététique et 2 séances de physiothérapie diagnostique,b. étapes 2 et 3: programmes multidisciplinaires dirigés par un médecin si l’étape 1 dure plus de 6 mois ou en présence d’une comorbidité importante,c. étape 4: suivi thérapeutique par un médecin.3. Programmes pour les étapes 2 et 3:programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association suisse Obésité de l’enfant et de l’adolescent publiées dans la revue «Pediatrica» n<sup>o</sup> 2/2007 du 13 avril 2007[^310]. Les programmes en groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent sont réputés satisfaire à ces conditions.Si la thérapie s’inscrit dans un programme qui n’est pas reconnu par cette commission, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte de la recommandation du médecin-conseil. | 1.1.2014 |
 | Thérapie par le jeu et la peinture chez l’enfant | Oui | Pratiquée par le médecin ou sous sa surveillance directe. | 7.3.1974 |
 | Traitement de l’énurésie par appareil avertisseur | Oui | Dès l’âge de 5 ans | 1.1.1993 |
 | Électrostimulation de la vessie | Oui | En cas de problèmes organiques de la miction. | 16.2.1978 |
@@ -1517,7 +1535,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Thérapie climatique au bord de la Mer Morte | Non |  | 1.1.1997/ 1.1.2001 |
 | Balnéo-photothérapie ambulatoire | Non |  | 1.7.2002 |
 | Stimulation des cellules par des ondes acoustiques pulsées (PACE) pour le traitement des problèmes de cicatrisation de la peau aigus ou chroniques | Non |  | 1.7.2009 |
-| Utilisation des équivalents de peau | Oui | Pour le traitement des plaies chroniques. Équivalents de peau autogènes ou allogènes autorisés selon les prescriptions légales. Pose de l’indication selon la directive «Richtlinien zum Einsatz von azellulären biologisch aktiven Materialien bei schwer heilenden Wunden» du 1<sup>er</sup> avril 2018 de la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de plaies[^307]. Dans des centres reconnus par la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de plaies. Si le traitement doit se dérouler dans un centre non reconnu par la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de plaies, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.7.2011/ 1.3.2019 |
+| Utilisation des équivalents de peau | Oui | Pour le traitement des plaies chroniques. Équivalents de peau autogènes ou allogènes autorisés selon les prescriptions légales. Pose de l’indication selon la directive «Richtlinien zum Einsatz von azellulären biologisch aktiven Materialien bei schwer heilenden Wunden» du 1<sup>er</sup> avril 2018 de la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de plaies[^311]. Dans des centres reconnus par la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de plaies. Si le traitement doit se dérouler dans un centre non reconnu par la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de plaies, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte la recommandation du médecin-conseil. | 1.7.2011/ 1.3.2019 |
 | Traitement de plaie par asticots | Oui | Pour le traitement de plaies chroniques. | 1.7.2011 |
 | Traitement de la lipoatrophie du visage par materiel de comblement | Oui | En cas de lipoatrophie faciale découlant d’un traitement médicamenteux ou d’une maladie. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.7.2013 |
 | 6 Ophtalmologie |  |  |  |
@@ -1557,8 +1575,8 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Traitement de la toxicomanie |  |  | 25.3.1971 |
 | – ambulatoire | Oui | Réduction des prestations possible en cas de faute grave de l’assuré. |  |
 | – hospitalier | Oui |  |  |
-| Traitement de substitution en cas de dépendance aux opiacés | Oui | 1. Respect des dispositions, directives et recommandations suivantes:a. concernant le traitement avec prescription de méthadone, de buprénorphine et de morphine-retard: «Dépendance aux opioïdes: traitements basés sur la substitution – Recommandations de l’Office fédéral de la santé publique (OFSP), de la Société Suisse de Médecine de l’Addiction (SSAM) et de l’Association des médecins cantonaux de Suisse (AMCS)» de juillet 2013[^308]; | 1.1.2001/ 1.1.2007/ 1.1.2010/ 1.7.2012 |
-|  |  | b. concernant le traitement avec prescription d’héroïne: les dispositions de l’ordonnance du 25 mai 2011 relative à l’addiction aux stupéfiants (RS *812.121.6*) et les directives et recommandations du manuel de l’OFSP «Traitement avec prescription d’héroïne; directives, recommandations, informations» de septembre 2000[^309]. | 1.1.2001/ 1.1.2007/ 1.1.2010/ 1.1.2014 |
+| Traitement de substitution en cas de dépendance aux opiacés | Oui | 1. Respect des dispositions, directives et recommandations suivantes:a. concernant le traitement avec prescription de méthadone, de buprénorphine et de morphine-retard: «Dépendance aux opioïdes: traitements basés sur la substitution – Recommandations de l’Office fédéral de la santé publique (OFSP), de la Société Suisse de Médecine de l’Addiction (SSAM) et de l’Association des médecins cantonaux de Suisse (AMCS)» de juillet 2013[^312]; | 1.1.2001/ 1.1.2007/ 1.1.2010/ 1.7.2012 |
+|  |  | b. concernant le traitement avec prescription d’héroïne: les dispositions de l’ordonnance du 25 mai 2011 relative à l’addiction aux stupéfiants (RS *812.121.6*) et les directives et recommandations du manuel de l’OFSP «Traitement avec prescription d’héroïne; directives, recommandations, informations» de septembre 2000[^313]. | 1.1.2001/ 1.1.2007/ 1.1.2010/ 1.1.2014 |
 |  |  | 2. La substance ou la préparation utilisée doivent figurer sur la liste des médicaments avec tarif (LMT) ou sur la liste des spécialités (LS) dans le groupe thérapeutique (IT) approuvé par Swissmedic.3. Le traitement de substitution comprend les prestations suivantes:a. prestations médicales:– examen d’entrée, y compris anamnèse de la dépendance, examen psychique et somatique avec une attention particulière aux troubles liés à la dépendance et ayant causé la dépendance;– demandes d’informations supplémentaires (famille, partenaire, services de traitement précédents);– établissement du diagnostic et de l’indication;– établissement d’un plan thérapeutique;– procédure de demande d’autorisation et établissement de rapports à l’intention de l’assureur-maladie;– mise en œuvre et exécution du traitement de substitution;– remise surveillée de la substance ou de la préparation, pour autant que celle-ci ne se fasse pas par l’intermédiaire d’un pharmacien;– assurance de la qualité;– traitement des troubles liés à l’usage d’autres substances psychotropes;– évaluation du processus thérapeutique;– demandes de renseignements auprès de l’institution en charge de la remise des produits;– réexamen du diagnostic et de l’indication;– adaptation du traitement et correspondance qui en résulte avec les autorités;– établissement de rapports à l’intention des autorités et de l’assureur-maladie;– contrôle de la qualité.b. prestations du pharmacien:– fabrication de solutions orales selon la LMT, y compris contrôle de la qualité;– remise surveillée de la substance ou de la préparation;– tenue de la comptabilité concernant les substances actives et établissement de rapports destinés aux autorités;– établissement de rapports à l’intention du médecin responsable;– conseils.4. La prestation doit être fournie par l’institution compétente selon le ch. 1.5. Des rémunérations forfaitaires peuvent être convenues pour le traitement de substitution. |  |
 | Sevrage des opiacés ultra-court (SOUC) sous sédation profonde | Non |  | 1.1.2001 |
 | Sevrage des opiacés ultra-court (SOUC) sous anesthésie générale | Non |  | 1.1.1998 |
@@ -1586,17 +1604,17 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Mammographie | Oui | Pour le diagnostic en cas de forte suspicion clinique de pathologie mammaire. | 1.1.2008 |
 | 9.2 Autres procédés d’imagerie |  |  |  |
 | Résonance magnétique nucléaire (IRM) | Oui |  | 1.1.1999 |
-| Tomographie par émission de positrons (TEP, TEP/TC) | Oui | Dans des centres qui satisfont aux directives administratives du 20 juin 2008 de la Société suisse de médecine nucléaire (SSMN)[^310]. a) Au moyen de 18F-Fluoro-Deoxy-Glucose (FDG), seulement pour les indications suivantes:1. en cardiologie:– comme mesure préopératoire avant une transplantation cardiaque,– en cas de suspicion de sarcoïdose cardiaque, comme diagnostic secondaire et contrôle thérapeutique– en cas de suspicion d’infection d’implants cardiologiques;2. en oncologie:– selon les directives cliniques du 28 avril 2011 de la SSMN[^311], chapitre 1.0, pour TEP au FDG,3. en neurologie:– comme mesure préopératoire en cas d’épilepsie focale résistante à la thérapie,– pour diagnostic de démence: comme examen complémentaire dans des cas peu clairs, après examen préalable par des spécialistes en gériatrie, psychiatrie ou neurologie; jusqu’à l’âge de 80 ans révolus, avec un test de Folstein (Mini-Mental-Status-Test) d’au moins 10 points et une démence durant depuis 5 ans au maximum; pas d’examen préalable par TEP ou TEMP,4. En médecine interne et infectiologie:– en cas de fièvre d’origine inconnue, après un examen non conclusif en médecine interne et en infectiologie et imagerie médicale y compris IRM ou TC, selon prescription par des spécialistes en médecine interne, en rhumatologie, en immunologie et en infectiologie, – en cas de suspicion d’infection de greffons vasculaires,– en cas d’échinococcose alvéolaire dans la perspective d’une éventuelle suspension du traitement médicamenteux; | 1.1.1994/ 1.4.1994/ 1.1.1997/ 1.1.1999/ 1.1.2001/ 1.1.2004/ 1.1.2005/ 1.1.2006/ 1.8.2006/ 1.1.2009/ 1.1.2011/ 1.7.2013/ 1.7.2014/ 1.1.2016/ 1.7.2018/ 1.1.2019/<br>1.3.2019 |
-|  |  | 5. En cours d’évaluation:pour la question «effet de masse», selon les directives cliniques du 28 avril 2011 de la SSMN, chapitre 2.0, pour TEP au FDG. | 1.7.2014/ 1.1.2018/ 1.1.2019 jusqu’au 31.12.2019 |
+| Tomographie par émission de positrons (TEP, TEP/TC) | Oui | Dans des centres qui satisfont aux directives administratives du 20 juin 2008 de la Société suisse de médecine nucléaire (SSMN)[^314]. a) Au moyen de 18F-Fluoro-Deoxy-Glucose (FDG), seulement pour les indications suivantes:1. en cardiologie:– comme mesure préopératoire avant une transplantation cardiaque,– en cas de suspicion de sarcoïdose cardiaque, comme diagnostic secondaire et contrôle thérapeutique– en cas de suspicion d’infection d’implants cardiologiques;2. en oncologie:– selon les directives cliniques du 28 avril 2011 de la SSMN[^315], chapitre 1.0, pour TEP au FDG,3. en neurologie:– comme mesure préopératoire en cas d’épilepsie focale résistante à la thérapie,– pour diagnostic de démence: comme examen complémentaire dans des cas peu clairs, après examen préalable par des spécialistes en gériatrie, psychiatrie ou neurologie; jusqu’à l’âge de 80 ans révolus, avec un test de Folstein (Mini-Mental-Status-Test) d’au moins 10 points et une démence durant depuis 5 ans au maximum; pas d’examen préalable par TEP ou TEMP (*Single Photon Emission Computed Tomography*).4. En médecine interne générale ou infectiologie:– en cas de fièvre d’origine inconnue, après un examen non conclusif en médecine interne et en infectiologie et imagerie médicale y compris IRM ou TC, selon prescription par des spécialistes en médecine interne générale, en infectiologie, en rhumatologie, en allergologie et immunologie clinique, – en cas de suspicion d’infection de greffons vasculaires,– en cas d’échinococcose alvéolaire dans la perspective d’une éventuelle suspension du traitement médicamenteux; | 1.1.1994/ 1.4.1994/ 1.1.1997/ 1.1.1999/ 1.1.2001/ 1.1.2004/ 1.1.2005/ 1.1.2006/ 1.8.2006/ 1.1.2009/ 1.1.2011/ 1.7.2013/ 1.7.2014/ 1.1.2016/ 1.7.2018/ 1.1.2019/<br>1.3.2019 |
+|  |  | 5. En cours d’évaluation:pour la question «effet de masse», selon les directives cliniques du 28 avril 2011 de la SSMN, chapitre 2.0, pour TEP au FDG. | 1.7.2014/ 1.1.2018/ 1.1.2019/ 1.1.2020 jusqu’au 31.12.2020 |
 |  |  | b) Au moyen de N-13 Ammoniaque, seulement pour l’indication suivante:pour examiner la perfusion du myocarde (au repos et à l’effort) en vue d’évaluer l’ischémie du myocarde. | 1.7.2013 |
 |  |  | c) Au moyen de rubidium 82, seulement pour l’indication suivante:pour examiner la perfusion du myocarde (au repos et à l’effort) en vue d’évaluer l’ischémie du myocarde. | 1.7.2013 |
 |  |  | d) Au moyen de 18F-Fluorocholine, seulement pour les indications suivantes:pour examiner une récidive biochimique démontrée (élévation du PSA) d’un carcinome prostatique | 1.7.2014/ 1.1.2018/ 1.1.2019 |
 |  |  | En cours d’évaluation:pour la localisation préopératoire d’un adénome parathyroïdien en cas d’hyperparathyroïdie primaire, si l’imagerie médicale conventionnelle est négative ou non conclusive (scintigraphie au sestamibi ou ‑TEMP/TC). | 1.7.2018 jusqu’au 30.6.2020 |
-|  |  | e) Au moyen de 18F Éthyl-Thyrosine (FET), seulement pour l’indication suivante:à des fins d’évaluation dans le cas des tumeurs cérébrales et de réévaluation dans le cas des tumeurs cérébrales malignes. | 1.1.2016 |
+|  |  | e) Au moyen de 18F Ethyl-Thyrosine (FET), seulement pour l’indication suivante:à des fins d’évaluation dans le cas des tumeurs cérébrales et de réévaluation dans le cas des tumeurs cérébrales malignes. | 1.1.2016 |
 |  |  | f) Au moyen du traceur PSMA, seulement pour l’indication suivante:pour examiner une récidive biochimique démontrée (élévation du PSA) d’un carcinome prostatique. | 1.1.2017/ 1.1.2019 |
 |  |  | g) Au moyen de peptides DOTA, seulement pour l’indication suivante:tumeurs neuroendocrines différenciées: évaluation (*staging*) et réévaluation (*restaging*) du stade d’évolution de la maladie. | 1.7.2017 |
 |  |  | h) Au moyen de H<sub>2</sub><sup>15</sup>O, seulement pour l’indication suivante:pour mesurer la perfusion avant et après une intervention de revascularisation cérébrale en cas de maladie de Moyamoya. | 1.7.2018 |
-|  | Non | a) Au moyen de 18F-Fluorideb) Au moyen de 18F-Florbetapirc) Avec d’autres isotopes que 18F-Fluoro-Deoxy-Glucose (FDG), 18F-Fluorocholine, N-13 Ammoniaque, rubidium 82 ou 18F-Éthyl-Thyrosine (FET), PSMA, péptides DOTA ou H<sub>2</sub><sup>15</sup>O | 1.1.2013/ 1.7.2014/ 1.1.2015/ 1.1.2011/ 1.1.2016/ 1.7.2017/ 1.7.2018/ 1.1.2019 |
+|  | Non | a) Au moyen de 18F-Fluorideb) Au moyen de 18F-Florbetapirc) Avec d’autres isotopes que 18F-Fluoro-Deoxy-Glucose (FDG), 18F-Fluorocholine, N-13 Ammoniaque, rubidium 82 ou 18F-Ethyl-Thyrosine (FET), PSMA, péptides DOTA ou H<sub>2</sub><sup>15</sup>O[tab] | 1.1.2013/ 1.7.2014/ 1.1.2015/ 1.1.2011/ 1.1.2016/ 1.7.2017/ 1.7.2018/ 1.1.2019 |
 | Magnétoencéphalographie | Non |  | 1.7.2002 |
 | Élastographie impulsionnelle du foie | Oui | Pour le diagnostic et le suivi en cas de fibrose ou de cirrhose hépatique (par ex. par hépatite virale, prise régulière de toxines hépatiques). | 1.1.2012 |
 | 9.3 Radiologie interventionnelle et radiothérapie |  |  |  |
@@ -1626,11 +1644,11 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Thérapie neurale selon Huneke | Non |  | 1.7.1999/ 1.1.2005/ 1.7.2005/ 1.7.1999/ 1.1.2012/ 1.7.2012 |
 | 11 Réadaptation |  |  |  |
 | Réadaptation hospitalière | Oui | Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2003 |
-| Réadaptation des patients souffrant de maladies cardio-vasculaires ou de diabète |  | Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. La réadaptation en cas de diagnostic principal d’une maladie artérielle périphérique (MAP) et de diabète a lieu sous forme ambulatoire. La rééducation cardio-vasculaire peut faire l’objet d’un traitement ambulatoire ou hospitalier. Les critères suivants plaident en faveur d’un traitement hospitalier:– un risque cardiaque élevé– une insuffisance myocardique– une comorbidité (diabète sucré, COPD, etc.). La durée du traitement ambulatoire est de 2 à 6 mois selon l’intensité du traitement requis. La durée du traitement hospitalier est en règle générale de 4 semaines, mais peut être, dans des cas simples, réduite à 2 ou 3 semaines. La réadaptation est pratiquée dans une institution dirigée par un médecin. Le déroulement du programme, le personnel et l’infrastructure doivent correspondre aux exigences suivantes: Réadaptation cardiaque: profil indiqué par le Groupe de travail pour la réhabilitation cardiaque de la Société suisse de cardiologie (GSRC, pour des cliniques de réhabilitation /institutions reconnues officiellement par le GSRC) le 15 mars 2011[^312]. Réadaptation en cas de MAP: profil indiqué par la Société suisse d’angiologie le 5 mars 2009[^313]. Réadaptation en cas de diabète: profil indiqué par la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010[^314]. | 12.5.1977/ 1.1.1997/ 1.1.2000/ 1.1.2003/ 1.1.2009/ 1.7.2009/ 1.1.2010/ 1.7.2011 1.1.2013 |
+| Réadaptation des patients souffrant de maladies cardio-vasculaires ou de diabète |  | Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. La réadaptation en cas de diagnostic principal d’une maladie artérielle périphérique (MAP) et de diabète a lieu sous forme ambulatoire. La rééducation cardio-vasculaire peut faire l’objet d’un traitement ambulatoire ou hospitalier. Les critères suivants plaident en faveur d’un traitement hospitalier:– un risque cardiaque élevé– une insuffisance myocardique– une comorbidité (diabète sucré, COPD, etc.). La durée du traitement ambulatoire est de 2 à 6 mois selon l’intensité du traitement requis. La durée du traitement hospitalier est en règle générale de 4 semaines, mais peut être, dans des cas simples, réduite à 2 ou 3 semaines. La réadaptation est pratiquée dans une institution dirigée par un médecin. Le déroulement du programme, le personnel et l’infrastructure doivent correspondre aux exigences suivantes: Réadaptation cardiaque: profil indiqué par le Groupe de travail pour la réhabilitation cardiaque de la Société suisse de cardiologie (GSRC, pour des cliniques de réhabilitation /institutions reconnues officiellement par le GSRC) le 15 mars 2011[^316]. Réadaptation en cas de MAP: profil indiqué par la Société suisse d’angiologie le 5 mars 2009[^317]. Réadaptation en cas de diabète: profil indiqué par la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010[^318]. | 12.5.1977/ 1.1.1997/ 1.1.2000/ 1.1.2003/ 1.1.2009/ 1.7.2009/ 1.1.2010/ 1.7.2011 1.1.2013 |
 |  | Oui | Indications:– Patients ayant fait un infarctus du myocarde, avec ou sans PTCA– Patients ayant subi un pontage– Patients ayant subi d’autres interventions au niveau du cœur ou des gros vaisseaux– Patients après PTCA, en particulier après une période d’inactivité ou présentant de multiples facteurs de risque– Patients souffrant d’une maladie cardiaque chronique et présentant de multiples facteurs de risque réfractaires à la thérapie mais ayant une bonne espérance de vie– Patients souffrant d’une maladie cardiaque chronique et d’une mauvaise fonction ventriculaire– Patients souffrant d’un diabète sucré type II (limitation: au maximum une fois en trois ans). |  |
 |  | Oui | – Patients souffrant d’une maladie artérielle périphérique (MAP) à partir du stade IIa selon Fontaine | 1.7.2009/ 1.1.2013 |
 |  | Non | – Patients souffrant d’une maladie artérielle périphérique (MAP) au stade I selon Fontaine[tab]. | 1.7.2013 |
-| Réadaptation pulmonaire | Oui | Programmes pour patients souffrant de maladies pulmonaires chroniques graves. La thérapie peut être pratiquée en ambulatoire ou dans une institution dirigée par un médecin. Le déroulement du programme, le personnel et l’infrastructure doivent correspondre aux indications formulées en 2003 par la Commission de réadaptation pulmonaire de la Société suisse de pneumologie[^315]. Le directeur du programme doit être reconnu par la Commission de réadaptation pulmonaire et de formation des patients de la Société suisse de pneumologie Prise en charge une fois par an au maximum. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2005 |
+| Réadaptation pulmonaire | Oui | Programmes pour patients souffrant de maladies pulmonaires chroniques graves. La thérapie peut être pratiquée en ambulatoire ou dans une institution dirigée par un médecin. Le déroulement du programme, le personnel et l’infrastructure doivent correspondre aux indications formulées en 2003 par la Commission de réadaptation pulmonaire de la Société suisse de pneumologie[^319]. Le directeur du programme doit être reconnu par la Commission de réadaptation pulmonaire et de formation des patients de la Société suisse de pneumologie Prise en charge une fois par an au maximum. Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2005 |
 
 Annexe 1a
 
@@ -1644,11 +1662,11 @@ Annexe 1a
 
 Les interventions marquées d’un astérisque (*) ne doivent être effectuées en ambulatoire en principe que si elles sont unilatérales.
 
-| Code selon CHOP 2019<sup>[^316]</sup> | Dénomination |
+| Code selon CHOP 2020<sup>[^320]</sup> | Dénomination |
 |---|---|
-| Ligature et stripping de veines variqueuses (38.5): |  |
+| Ligature et stripping de veines variqueuses: |  |
 | 38.50 | Ligature et stripping de veines variqueuses, site non précisé |
-| Ligature et stripping de veines variqueuses des membres inférieurs (38.59), Détail de la sous‑catégorie 38.59 (38.59.0): |  |
+| Ligature et stripping de veines variqueuses des membres inférieurs: |  |
 | 38.59.00 | Ligature et stripping de veines variqueuses des membres inférieurs, SAP |
 | 38.59.10 | Ligature, excision et stripping de veines variqueuses et veines perforantes des membres inférieurs (en tant qu’intervention indépendante) |
 | 38.59.20* | Crossectomie et stripping de veines variqueuses des membres inférieurs, SAP |
@@ -1663,74 +1681,71 @@ Les interventions marquées d’un astérisque (*) ne doivent être effectuées 
 | 38.59.52 | Ablation endoveineuse de veines variqueuses par radiofréquence |
 | 38.59.59 | Traitement endoluminal de veines variqueuses, autre |
 | 38.59.99 | Ligature et stripping de veines variqueuses des membres inférieurs, autre |
-| Autre excision de vaisseau (38.6): |  |
+| Autre excision de vaisseau: |  |
 | 38.69 | Autre excision de veines de membre inférieur |
 
 ### 2. Interventions pour hémorroïdes
 
-| Code selon CHOP 2019 | Dénomination |
+| Code selon CHOP 2020 | Dénomination |
 |---|---|
-| Interventions pour hémorroïdes (49.4): |  |
+| Interventions pour hémorroïdes: |  |
+| 49.40 | Interventions pour hémorroïdes, SAP |
 | 49.41 | Réduction d’hémorroïdes |
 | 49.42 | Injection d’hémorroïdes |
 | 49.43 | Cautérisation d’hémorroïdes |
 | 49.44 | Destruction d’hémorroïdes par cryothérapie |
 | 49.45 | Ligature d’hémorroïdes |
-| Excision d’hémorroïdes (49.46), Détail de la sous-catégorie 49.46 (49.46.0): |  |
+| Excision d’hémorroïdes: |  |
 | 49.46.00 | Excision d’hémorroïdes, SAP |
 | 49.46.10 | Excision d’hémorroïdes, hémorroïdopexie |
 | 49.46.11 | Excision d’hémorroïdes, ligature d’artère hémorroïdale |
 | 49.46.12 | Excision d’hémorroïdes avec plastie réparatrice |
 | 49.46.99 | Excision d’hémorroïdes, autre |
 | 49.47 | Évacuation d’hémorroïdes thrombosées |
-| Autres interventions pour hémorroïdes (49.49), Détail de la sous-catégorie 49.49 (49.49.0): |  |
-| 49.49.00 | Autres interventions pour hémorroïdes, SAP |
-| 49.49.10 | Autres interventions pour hémorroïdes, sclérose |
-| 49.49.11 | Autres interventions pour hémorroïdes, ligature élastique |
-| 49.49.99 | Autres interventions pour hémorroïdes, autre |
+| 49.49 | Interventions pour hémorroïdes, autre |
 
 ### 3. Opérations unilatérales des hernies
 
-Les interventions électives suivantes ne doivent en principe être effectuées en ambulatoire que si:
+Les interventions électives suivantes ne doivent en principe être effectuées en ambulatoire que:
 
-- a. elles concernent un seul côté du corps;
-- b. il ne s’agit pas d’une opération de récidive.
+- a. si elles concernent un seul côté du corps;
+- b. s’il ne s’agit pas d’une opération de récidive.
 
-| Code selon CHOP 2019 | Dénomination |
+| Code selon CHOP 2020 | Dénomination |
 |---|---|
-| Réparation de hernie inguinale (53.0): |  |
+| Réparation de hernie inguinale: |  |
 | 53.00 | Réparation de hernie inguinale, SAP |
-| Opération de hernie inguinale, par chirurgie ouverte (53.06), Détail de la sous-catégorie 53.06 (53.06.0): |  |
+| Opération de hernie inguinale, par chirurgie ouverte: |  |
 | 53.06.11 | Opération de hernie inguinale, par chirurgie ouverte, sans implantation de membranes ou filets |
 | 53.06.21 | Opération de hernie inguinale, par chirurgie ouverte, avec implantation de membranes et filets |
-| Opération de hernie inguinale, par laparoscopie (53.07), Détail de la sous-catégorie 53.07 (53.07.0): |  |
+| Opération de hernie inguinale, par laparoscopie (: |  |
 | 53.07.11 | Opération de hernie inguinale, par laparoscopie, sans implantation de membranes ou filets |
 | 53.07.21 | Opération de hernie inguinale, par laparoscopie, avec implantation de membranes et filets |
-| 53.09* | Réparation de hernie inguinale, autre |
+| 53.09 | Réparation de hernie inguinale, autre |
 
 ### 4. Examens/interventions au niveau du col utérin ou de l’utérus
 
-Les interventions marquées du signe « ° » ne doivent en principe être effectuées en ambulatoire que si elles sont indépendantes d’un accouchement.
+Les interventions marquées du signe «°» ne doivent en principe être effectuées en ambulatoire que si elles sont indépendantes d’un accouchement.
 
-| Code selon CHOP 2019 | Dénomination |
+| Code selon CHOP 2020 | Dénomination |
 |---|---|
-| Opérations du col utérin (67): |  |
+| Opérations du col utérin: |  |
 | 67.0 | Dilatation du canal cervical |
-| Techniques diagnostiques concernant le col utérin (67.1): |  |
+| Techniques diagnostiques concernant le col utérin: |  |
 | 67.11 | Biopsie endocervicale |
 | 67.12 | Autre biopsie du col utérin |
 | 67.19 | Autres techniques diagnostiques concernant le col utérin |
 | 67.2 | Conisation du col utérin |
-| Autre excision ou destruction de lésion ou de tissu du col utérin (67.3): |  |
+| Autre excision ou destruction de lésion ou de tissu du col utérin: |  |
 | 67.31 | Marsupialisation de kyste du col utérin |
 | 67.32 | Destruction de lésion du col utérin par cautérisation |
 | 67.33 | Destruction de lésion du col utérin par cryochirurgie |
 | 67.34 | Destruction de lésion ou de tissu du col utérin par électrocoagulation |
 | 67.35 | Destruction de lésion ou de tissu du col utérin par coagulation au laser |
 | 67.39 | Autre excision ou destruction de lésion ou de tissu du col utérin |
-| Techniques diagnostiques concernant l’utérus et les structures de soutien (68.1): |  |
+| Techniques diagnostiques concernant l’utérus et les structures de soutien: |  |
 | 68.11 | Examen digital de l’utérus |
-| Endoscopie diagnostique de l’utérus et des structures de soutien (68.12), Détail de la sous-catégorie 68.12 (68.12.0): |  |
+| Endoscopie diagnostique de l’utérus et des structures de soutien: |  |
 | 68.12.00 | Endoscopie diagnostique de l’utérus et des structures de soutien, SAP |
 | 68.12.10 | Hystéroscopie, SAP |
 | 68.12.11 | Hystéroscopie diagnostique |
@@ -1739,35 +1754,35 @@ Les interventions marquées du signe « ° » ne doivent en principe être effec
 | 68.12.99 | Endoscopie diagnostique de l’utérus et des structures de soutien, autre |
 | 68.15 | Biopsie fermée des ligaments utérins |
 | 68.16 | Biopsie fermée de l’utérus |
-| Autres opérations de l’utérus et des structures de soutien (69), Dilatation et curetage de l’utérus (69.0): |  |
+| Autres opérations de l’utérus et des structures de soutien, Dilatation et curetage de l’utérus: |  |
 | 69.02° | Dilatation et curetage utérin après accouchement ou avortement |
 | 69.09 | Autre dilatation et curetage de l’utérus |
-| Aspiration curetage de l’utérus (69.5): |  |
+| Aspiration curetage de l’utérus: |  |
 | 69.52° | Aspiration curetage d’utérus après accouchement ou avortement |
 | 69.59 | Aspiration curetage de l’utérus, autre |
 
 ### 5. Arthroscopies du genou, y compris opérations du ménisque
 
-| Code selon CHOP 2019 | Dénomination |
+| Code selon CHOP 2020 | Dénomination |
 |---|---|
-| Arthroscopie, genou (80.26), Détail de la sous-catégorie 80.26 (80.26.0): |  |
+| Arthroscopie, genou: |  |
 | 80.26.00 | Arthroscopie, genou, SAP |
 | 80.26.10 | Arthroscopie diagnostique, genou |
 | 80.26.99 | Arthroscopie, genou, autre |
-| Meniscectomie du genou (80.6), Meniscectomie du genou (80.6X), Détail de la sous-catégorie 80.6X (80.6X.0): |  |
+| Meniscectomie du genou: |  |
 | 80.6X.00 | Méniscectomie du genou, SAP |
 | 80.6X.10 | Méniscectomie du genou, sous arthroscopie, partielle |
 | 80.6X.11 | Méniscectomie du genou, sous arthroscopie, totale |
 | 80.6X.99 | Méniscectomie du genou, autre |
-| Autre excision ou destruction locale de lésion articulaire, genou (80.86), Détail de la sous-catégorie 80.86 (80.86.0): |  |
+| Autre excision ou destruction locale de lésion articulaire, genou: |  |
 | 80.86.11 | Débridement de l’articulation du genou |
 | 80.86.13 | Excision de kyste méniscal de l’articulation du genou |
 
 ### 6. Opérations sur des amygdales et des végétations adénoïdes
 
-| Code selon CHOP 2019 | Dénomination |
+| Code selon CHOP 2020 | Dénomination |
 |---|---|
-| Amygdalectomie, sans excision de végétations adénoïdes (28.2): |  |
+| Tonsillotomie et adénoïdectomie: |  |
 | 28.2X.10 | Résection partielle d’amygdale, sans excision de végétations adénoïdes |
 | 28.6 | Excision de végétations adénoïdes, sans amygdalectomie |
 
@@ -1777,7 +1792,7 @@ Les interventions marquées du signe « ° » ne doivent en principe être effec
 
 L’astérisque (*) qui suit le code CIM-10 dans la dernière colonne du tableau signifie que tous les codes CIM-10 débutant avec cette racine (= lettre et numéro avant l’astérisque) sont concernés par la réglementation définie dans la ligne.
 
-| N° | Catégorie | Critère | Référence selon les données standard de MedStat<sup>[^317]</sup> (classification CIM-10-GM, version 2018<sup>[^318]</sup>, âge) |
+| N° | Catégorie | Critère | Référence selon les données standard de MedStat<sup>[^321]</sup> (classification CIM-10-GM, version 2018<sup>[^322]</sup>, âge) |
 |---|---|---|---|
 |  | Âge |  |  |
 | 1.1 | Enfant | ≤3 ans | Âge |
@@ -1796,7 +1811,7 @@ L’astérisque (*) qui suit le code CIM-10 dans la dernière colonne du tableau
 | 7.1 | Métabolisme | Diabète sucré difficile à réguler, instable | non codé |
 | 7.2 |  | Obésité (IMC ≥40) (chez les enfants: >97<sup>e</sup> percentile) | E66*, cinquième position -2, -4,<br>-5 |
 | N° | Catégorie | Critère | Référence selon les données standard de MedStat (classification CIM-10-GM, version 2018, âge) |
-| 7.3 |  | Malnutrition/cachexie (IMC <17,5; chez les enfants: PYMS-Score ≥3 et définition des stades de la malnutrition chez les enfants selon le manuel de codage[^319]) | E40*–E46*, à l’exception de E44.1; R64; R63.6 |
+| 7.3 |  | Malnutrition/cachexie (IMC <17,5; chez les enfants: PYMS-Score ≥3 et définition des stades de la malnutrition chez les enfants selon le manuel de codage[^323]) | E40*–E46*, à l’exception de E44.1; R64; R63.6 |
 | 7.4 |  | Anomalies sévères du métabolisme | E70*–E72*; E74*–E77*; E80*; E84*; E85* |
 | 9.1 | Psychisme | Dépendances (alcool, médicaments, drogue) avec complications | F10*–19*, quatrième position -0, -3, <br>-4, -5, -6 |
 | 9.2 |  | Troubles mentaux sévères et instables, qui rendent impossible le suivi du traitement après une intervention ambulatoire | non codé |
@@ -1874,249 +1889,249 @@ Annexe 4
 [^47]: Nouvelle teneur selon le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
 [^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
 [^49]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^50]: Introduit par le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^51]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^52]: Introduit par le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
+[^50]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145).
+[^51]: Introduit par le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
+[^52]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
 [^53]: Introduit par le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
-[^54]: Nouvelle teneur selon le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
-[^55]: Introduit par le ch. I de l’O du DFI du 20 déc. 2006 (RO 2006 5769). Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^56]: Introduit par le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^57]: Introduit par le ch. I de l’O du DFI du 3 juil. 1997 (RO 1997 2039). Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^58]: Introduit par le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
+[^54]: Introduit par le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
+[^55]: Nouvelle teneur selon le ch. I de l’O du DFI du 20 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5769).
+[^56]: Introduit par le ch. I de l’O du DFI du 20 déc. 2006 (RO 2006 5769). Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
+[^57]: Introduit par le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
+[^58]: Introduit par le ch. I de l’O du DFI du 3 juil. 1997 (RO 1997 2039). Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
 [^59]: Introduit par le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^60]: RS 832.10
-[^61]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 juil. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2039).
+[^60]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145).
 [^62]: Introduit par le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^63]: Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^65]: Introduit par le ch. I de l’O du DFI du 18 sept. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2436).
-[^66]: Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^67]: Introduit par le ch. I de l’O du DFI du 3 juil. 1997 (RO 1997 2039). Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^68]: RS 832.10
-[^69]: Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^70]: Introduit par le ch. I de l’O du DFI du 18 sept. 1997 (RO 1997 2436). Abrogé par le ch. I de l’O du DFI du 24 juin 2009, avec effet au 1er janv. 2011 (RO 2009 3527 6849 ch. I).
-[^71]: Introduite par le ch. I de l’O du DFI du 13 déc. 1996, en vigueur depuis le 1er juil. 1997 (RO 1997 564).
-[^72]: Anciennement art. 9a.
-[^73]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5829).
-[^74]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 528).
-[^75]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5329).
-[^76]: Introduite par le ch. I de l’O du DFI du 6 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5329).
-[^77]: Introduite par le ch. I de l’O du DFI du 18 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 528).
-[^78]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4253).
-[^79]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^80]: Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2537).
-[^81]: Nouvelle teneur de la phrase selon le ch. I de l’O du DFI du 13 déc. 1996, en vigueur depuis le 1er janv. 1997 (RO 1997 564).
-[^82]: Introduite par le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 4933).
-[^83]: Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
-[^84]: RS 832.10
-[^85]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007 (RO 2007 6839). Nouvelle teneur selon le ch. I de l’O du DFI du 10 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1925).
-[^86]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 janv. 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 439).
-[^87]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^88]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^89]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^90]: [RO 2005 2137, 2007 2941, 2011 5227 ch. I 2.9. RO 2015 1463 art. 107 ch. 2]. Voir actuellement l’O du 29 avr. 2015 sur les épidémies (RS 818.101.1).
-[^91]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^92]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^93]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^63]: RS 832.10
+[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145).
+[^65]: RS 832.10
+[^66]: Introduit par le ch. I de l’O du DFI du 3 juil. 1997 (RO 1997 2039). Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145).
+[^67]: RS 832.10
+[^68]: Introduit par le ch. I de l’O du DFI du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145). Voir aussi les disp. trans. de la mod. du 2 juil. 2019 à la fin du texte.
+[^69]: Introduit par le ch. I de l’O du DFI du 2 juil. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2145).
+[^70]: RS 832.10
+[^71]: Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3527 6849 ch. I).
+[^72]: Introduit par le ch. I de l’O du DFI du 18 sept. 1997 (RO 1997 2436). Abrogé par le ch. I de l’O du DFI du 24 juin 2009, avec effet au 1er janv. 2011 (RO 2009 3527 6849 ch. I).
+[^73]: Introduite par le ch. I de l’O du DFI du 13 déc. 1996, en vigueur depuis le 1er juil. 1997 (RO 1997 564).
+[^74]: Anciennement art. 9a.
+[^75]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5829).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 528).
+[^77]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5329).
+[^78]: Introduite par le ch. I de l’O du DFI du 6 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5329).
+[^79]: Introduite par le ch. I de l’O du DFI du 18 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 528).
+[^80]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4253).
+[^81]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^82]: Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2537).
+[^83]: Nouvelle teneur de la phrase selon le ch. I de l’O du DFI du 13 déc. 1996, en vigueur depuis le 1er janv. 1997 (RO 1997 564).
+[^84]: Introduite par le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 4933).
+[^85]: Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
+[^86]: RS 832.10
+[^87]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007 (RO 2007 6839). Nouvelle teneur selon le ch. I de l’O du DFI du 10 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1925).
+[^88]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 janv. 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 439).
+[^89]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^90]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^91]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4387).
+[^92]: Erratum du 24 déc. 2019 (RO 2019 5017).
+[^93]: Voir l’O du 29 avr. 2015 sur les épidémies; RS 818.101.1.
 [^94]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^95]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^96]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^97]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^98]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^99]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
-[^100]: Introduite par le ch. I de l’O du DFI du 5 juin 2009 (RO 2009 2821). Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4393).
-[^101]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^102]: Introduite par le ch. I de l’O du DFI du 5 juin 2009 (RO 2009 2821). Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2669).
-[^103]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^104]: Introduite par le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^105]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
-[^106]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4639).
-[^107]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^99]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^100]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^101]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^102]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
+[^103]: Introduite par le ch. I de l’O du DFI du 5 juin 2009 (RO 2009 2821). Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4393).
+[^104]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^105]: Introduite par le ch. I de l’O du DFI du 5 juin 2009 (RO 2009 2821). Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2669).
+[^106]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^107]: Introduite par le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
 [^108]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
-[^109]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 janv. 2019, en vigueur depuis le 1er mars 2019 (RO 2019 439).
+[^109]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4639).
 [^110]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^111]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7151).
-[^112]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^111]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
+[^112]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 janv. 2019, en vigueur depuis le 1er mars 2019 (RO 2019 439).
 [^113]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^114]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^115]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^114]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7151).
+[^115]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^116]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^117]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^118]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^119]: Introduite par le ch. I de l’O du DFI du 20 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2537).
-[^120]: Introduit par le ch. I de l’O du DFI du 17 juin 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2197).
-[^121]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
-[^122]: Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5085).
-[^123]: Erratum du 19 juin 2018 (RO 2018 2419).
-[^124]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^125]: RS 832.102.4
-[^126]: Introduite par le ch. I de l’O du DFI du 10 juin 2013 (RO 2013 1925). Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^127]: RS 832.10
-[^128]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4639).
-[^129]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 juin 2008, en vigueur depuis le 1er août 2008 (RO 2008 3553).
-[^130]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5125).
-[^131]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^132]: Introduite par le ch. I de l’O du DFI du 17 juin 2015 (RO 2015 2197). Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5125).
-[^133]: RS 810.12
-[^134]: Introduite par le ch. I de l’O du DFI du 17 juin 2015 (RO 2015 2197). Nouvelle teneur selon le ch. I de l’O du DFI du 16 janv. 2019, en vigueur depuis le 1er mars 2019 (RO 2019 439).
-[^135]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^136]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 juin 2008, en vigueur depuis le 1er août 2008 (RO 2008 3553).
-[^137]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 juin 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2197). Erratum du 15 sept. 2015 (RO 2015 3147).
-[^138]: Introduite par le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^139]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^140]: RS 832.10
-[^141]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^118]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^119]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^120]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^121]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
+[^122]: Introduite par le ch. I de l’O du DFI du 20 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2537).
+[^123]: Introduit par le ch. I de l’O du DFI du 17 juin 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2197).
+[^124]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
+[^125]: Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5085).
+[^126]: Erratum du 19 juin 2018 (RO 2018 2419).
+[^127]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^128]: RS 832.102.4
+[^129]: Introduite par le ch. I de l’O du DFI du 10 juin 2013 (RO 2013 1925). Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4387).
+[^130]: RS 832.10
+[^131]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4639).
+[^132]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 juin 2008, en vigueur depuis le 1er août 2008 (RO 2008 3553).
+[^133]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5125).
+[^134]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^135]: Introduite par le ch. I de l’O du DFI du 17 juin 2015 (RO 2015 2197). Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5125).
+[^136]: RS 810.12
+[^137]: Introduite par le ch. I de l’O du DFI du 17 juin 2015 (RO 2015 2197). Nouvelle teneur selon le ch. I de l’O du DFI du 16 janv. 2019, en vigueur depuis le 1er mars 2019 (RO 2019 439).
+[^138]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^139]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 juin 2008, en vigueur depuis le 1er août 2008 (RO 2008 3553).
+[^140]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 juin 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2197). Erratum du 15 sept. 2015 (RO 2015 3147).
+[^141]: Introduite par le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^142]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^143]: Introduite par le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^144]: RS 832.10
-[^145]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2923).
-[^146]: RS 832.10
-[^147]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2923).
-[^148]: Abrogée par le ch. I de l’O du DFI du 9 juil. 1998, avec effet au 1er janv. 1999 (RO 1998 2923).
-[^149]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013, 2005 5021). Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7151).
+[^143]: RS 832.10
+[^144]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^145]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^146]: Introduite par le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
+[^147]: RS 832.10
+[^148]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2923).
+[^149]: RS 832.10
 [^150]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2923).
-[^151]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
-[^152]: RS 832.10
-[^153]: Introduite par le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
-[^154]: Introduit par le ch. I de l’O du DFI du 13 déc. 1996, en vigueur depuis le 1er janv. 1997 (RO 1997 564).
-[^155]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 juil. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2697).
-[^156]: RS 832.10
-[^157]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 2923).
-[^158]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 2923).
-[^159]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 2001, en vigueur depuis le ler janv. 2001 (RO 2001 2150).
-[^160]: Introduit par le ch. I de l’O du DFI du 9 juil. 1998 (RO 1998 2923). Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 2001, en vigueur depuis le ler janv. 2001 (RO 2001 2150).
-[^161]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3581).
-[^162]: Introduit par le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3581).
-[^163]: RS 832.10
-[^164]: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Liste des moyens et appareils (LiMA).
-[^165]: La liste peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne.
-[^166]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^167]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 3581).
-[^168]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 juil. 1996, en vigueur depuis le 1er oct. 1996 (RO 1996 2430).
-[^169]: RS 832.10
-[^170]: Nouvelle teneur selon le ch. I de l’O du DFI du 10 juil. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2546).
-[^171]: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
-[^172]: La liste peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne
-[^173]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
-[^174]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
-[^175]: RS 832.10
-[^176]: La liste des médicaments avec tarif peut aussi être consultée soit à l’Office fédéral de la santé publique, Assurance-maladie et accident, 3003 Berne, soit à l’adresse Internet: www.bag.admin.ch/themen/krankenversicherung/06492/06493/index.html?lang=fr
-[^177]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
-[^178]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
-[^179]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3088).
-[^180]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^181]: Abrogé par le ch. II 2 de l’O du DFI du 26 oct. 2001, avec effet au 1er janv. 2002 (RO 2001 3397).
-[^182]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013). Voir aussi les disp. trans. de la mod. du 21 mars 2012 à la fin du texte.
-[^183]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^184]: Introduite par le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^185]: Introduite par le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
+[^151]: Abrogée par le ch. I de l’O du DFI du 9 juil. 1998, avec effet au 1er janv. 1999 (RO 1998 2923).
+[^152]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013, 2005 5021). Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7151).
+[^153]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2923).
+[^154]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
+[^155]: RS 832.10
+[^156]: Introduite par le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
+[^157]: Introduit par le ch. I de l’O du DFI du 13 déc. 1996, en vigueur depuis le 1er janv. 1997 (RO 1997 564).
+[^158]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 juil. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2697).
+[^159]: RS 832.10
+[^160]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 2923).
+[^161]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 2923).
+[^162]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 2001, en vigueur depuis le ler janv. 2001 (RO 2001 2150).
+[^163]: Introduit par le ch. I de l’O du DFI du 9 juil. 1998 (RO 1998 2923). Nouvelle teneur selon le ch. I de l’O du DFI du 9 juil. 2001, en vigueur depuis le ler janv. 2001 (RO 2001 2150).
+[^164]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3581).
+[^165]: Introduit par le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3581).
+[^166]: RS 832.10
+[^167]: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Liste des moyens et appareils (LiMA).
+[^168]: La liste peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne.
+[^169]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
+[^170]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 3581).
+[^171]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 juil. 1996, en vigueur depuis le 1er oct. 1996 (RO 1996 2430).
+[^172]: RS 832.10
+[^173]: Nouvelle teneur selon le ch. I de l’O du DFI du 10 juil. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2546).
+[^174]: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
+[^175]: La liste peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne
+[^176]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
+[^177]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
+[^178]: RS 832.10
+[^179]: La liste des médicaments avec tarif peut aussi être consultée soit à l’Office fédéral de la santé publique, Assurance-maladie et accident, 3003 Berne, soit à l’adresse Internet: www.bag.admin.ch/themen/krankenversicherung/06492/06493/index.html?lang=fr
+[^180]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
+[^181]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
+[^182]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3088).
+[^183]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^184]: Abrogé par le ch. II 2 de l’O du DFI du 26 oct. 2001, avec effet au 1er janv. 2002 (RO 2001 3397).
+[^185]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013). Voir aussi les disp. trans. de la mod. du 21 mars 2012 à la fin du texte.
 [^186]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^187]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^188]: Abrogée par le ch. I de l’O du DFI du 8 mai 2013, avec effet au 1er juin 2013 (RO 2013 1357).
-[^189]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^187]: Introduite par le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^188]: Introduite par le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
+[^189]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
 [^190]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^191]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^192]: Introduite par le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^193]: RS 812.21
-[^194]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^195]: RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^196]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^197]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
-[^198]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3088).
-[^199]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
-[^200]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
-[^201]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015 (RO 2015 4189). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^202]: Anciennement art. 34a. Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^203]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^204]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^205]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^206]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. des 29 avr. 2015, 21 oct. 2015 et 1er fév. 2017 à la fin du texte.
+[^191]: Abrogée par le ch. I de l’O du DFI du 8 mai 2013, avec effet au 1er juin 2013 (RO 2013 1357).
+[^192]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^193]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^194]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^195]: Introduite par le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^196]: RS 812.21
+[^197]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^198]: RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^199]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^200]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
+[^201]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3088).
+[^202]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
+[^203]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
+[^204]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015 (RO 2015 4189). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^205]: Anciennement art. 34a. Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^206]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
 [^207]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^208]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
-[^209]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015, en vigueur depuis le 15 nov. 2015 (RO 2015 4189).
+[^208]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^209]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. des 29 avr. 2015, 21 oct. 2015 et 1er fév. 2017 à la fin du texte.
 [^210]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^211]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. du 29 avr. 2015 et du 1er fév. 2017 à la fin du texte.
-[^212]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
-[^213]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
-[^214]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
-[^215]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. de cette mod. à la fin du texte.
-[^216]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^217]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2017, en vigueur depuis le 1er janv. 2018 jusqu’au 31 déc. 2019 (RO 2017 7151, 2018 5085).
-[^218]: Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359). Teneur du 28 nov. 2017 en vigueur du 1er janv. au 31 déc. 2018 (RO 2017 7151).
-[^219]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359). Voir aussi les disp. trans. de la mod. du 30 juin 2010 à la fin du texte.
-[^220]: Introduit par le ch. I de l’O du DFI du 30 juin 2010 (RO 2010 3249). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^221]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
-[^222]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^223]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 mai 2013, en vigueur depuis le 1er juin 2013 (RO 2013 1357).
-[^224]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^225]: Introduit par le ch. I de l’O du DFI du 26 avri. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^226]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^227]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^228]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Abrogé par le ch. I de l’O du DFI du 24 sept. 2007, avec effet au 1er oct. 2007 (RO 2007 4443 4633).
-[^229]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
-[^230]: Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
-[^231]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^232]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^233]: Anciennement art. 35a. Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4251).
-[^234]: Introduite par le ch. I de l’O du DFI du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2006 23).
+[^211]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
+[^212]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015, en vigueur depuis le 15 nov. 2015 (RO 2015 4189).
+[^213]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^214]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. du 29 avr. 2015 et du 1er fév. 2017 à la fin du texte.
+[^215]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
+[^216]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
+[^217]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
+[^218]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. de cette mod. à la fin du texte.
+[^219]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^220]: Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^221]: Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^222]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^223]: Introduit par le ch. I de l’O du DFI du 30 juin 2010 (RO 2010 3249). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^224]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
+[^225]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^226]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 mai 2013, en vigueur depuis le 1er juin 2013 (RO 2013 1357).
+[^227]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^228]: Introduit par le ch. I de l’O du DFI du 26 avri. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^229]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^230]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^231]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Abrogé par le ch. I de l’O du DFI du 24 sept. 2007, avec effet au 1er oct. 2007 (RO 2007 4443 4633).
+[^232]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
+[^233]: Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^234]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
 [^235]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^236]: Abrogé par le ch. I de l’O du DFI du 2 juil. 2002, avec effet au 1er juil. 2002 (RO 2002 3013).
-[^237]: Nouvelle teneur selon l’art. 2 de l’O du DFI du 20 août 2007 sur les filières d’études de chiropratique reconnues offertes par des hautes écoles universitaires étrangères, en vigueur depuis le 1er sept. 2007 (RO 2007 4085).
-[^238]: RS 811.115.4
-[^239]: Abrogé par le ch. I de l’O du DFI du 29 juin 1999, avec effet au 1er janv. 2000 (RO 1999 2517).
-[^240]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^241]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
-[^242]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^243]: Abrogé par le ch. I de l’O du DFI du 4 avr. 2007, avec effet au 1er avr. 2007 (RO 2007 1367).
-[^244]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^245]: RS 810.12
-[^246]: [RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
-[^247]: [RO 1965 429, 1968 1052, 1974 688, 1986 891]
-[^248]: [RO 1965 619, 1986 1487 ch. II]
-[^249]: [RO 1965 1211, 1986 1487 ch. II, 1988 973]
-[^250]: [RO 1965 1213, 1968 838, 1971 1258, 1986 1487 ch. II, 1988 2012, 1993 349, 1995 890]
-[^251]: [RO 1986 87]
-[^252]: [RO 1991 519, 1995 891]
-[^253]: [RO 1968 1543, 1986 1487]
-[^254]: [RO 1990 127, 1991 959, 1994 765]
-[^255]: [RO 1989 374, 1995 750 3688]
-[^256]: Abrogé par le ch. I de l’O du DFI du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3088).
-[^257]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
-[^258]: Abrogé par le ch. I de l’O du DFI du 15 janv. 1996, avec effet au 1er mai 1996 (RO 1996 909).
-[^259]: Abrogé par le ch. I de l’O du DFI du 26 fév. 1996, avec effet au 1er juin 1996 (RO 1996 1232).
-[^260]: RO 2003 5283
-[^261]: Ce règlement n’est pas publié au RO. Il peut être consulté à l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne.
-[^262]: RO 2006 21
-[^263]: RO 2006 2957
-[^264]: RO 2006 23
-[^265]: En vigueur depuis le 1er juil. 2006.
-[^266]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6487).
-[^267]: RO 2007 1367
-[^268]: Cette mod. entre en vigueur le 1er avr. 2007.
-[^269]: RO 2007 4443
-[^270]: RO 2010 3249
-[^271]: RO 2011 657
-[^272]: Applicable du 1er mai 2012 au 31 déc. 2014 (RO 2012 1769, ch. III al. 2).
-[^273]: RO 2015 1359
-[^274]: Nouvelle teneur selon le ch. I de l’O du DFI du 21 mars 2016, en vigueur depuis le 1er mai 2016 (RO 2016 1177).
-[^275]: RO 2015 4189
-[^276]: Abrogé par le ch. I de l’O du DFI du 21 mars 2016, avec effet au 1er mai 2016 (RO 2016 1177).
-[^277]: RO 2015 1359
-[^278]: RO 2017 633
-[^279]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^280]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^281]: RS 810.21
-[^282]: RS 810.211
+[^236]: Anciennement art. 35a. Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4251).
+[^237]: Introduite par le ch. I de l’O du DFI du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2006 23).
+[^238]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^239]: Abrogé par le ch. I de l’O du DFI du 2 juil. 2002, avec effet au 1er juil. 2002 (RO 2002 3013).
+[^240]: Nouvelle teneur selon l’art. 2 de l’O du DFI du 20 août 2007 sur les filières d’études de chiropratique reconnues offertes par des hautes écoles universitaires étrangères, en vigueur depuis le 1er sept. 2007 (RO 2007 4085).
+[^241]: RS 811.115.4
+[^242]: Abrogé par le ch. I de l’O du DFI du 29 juin 1999, avec effet au 1er janv. 2000 (RO 1999 2517).
+[^243]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^244]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
+[^245]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^246]: Abrogé par le ch. I de l’O du DFI du 4 avr. 2007, avec effet au 1er avr. 2007 (RO 2007 1367).
+[^247]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^248]: RS 810.12
+[^249]: [RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
+[^250]: [RO 1965 429, 1968 1052, 1974 688, 1986 891]
+[^251]: [RO 1965 619, 1986 1487 ch. II]
+[^252]: [RO 1965 1211, 1986 1487 ch. II, 1988 973]
+[^253]: [RO 1965 1213, 1968 838, 1971 1258, 1986 1487 ch. II, 1988 2012, 1993 349, 1995 890]
+[^254]: [RO 1986 87]
+[^255]: [RO 1991 519, 1995 891]
+[^256]: [RO 1968 1543, 1986 1487]
+[^257]: [RO 1990 127, 1991 959, 1994 765]
+[^258]: [RO 1989 374, 1995 750 3688]
+[^259]: Abrogé par le ch. I de l’O du DFI du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3088).
+[^260]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
+[^261]: Abrogé par le ch. I de l’O du DFI du 15 janv. 1996, avec effet au 1er mai 1996 (RO 1996 909).
+[^262]: Abrogé par le ch. I de l’O du DFI du 26 fév. 1996, avec effet au 1er juin 1996 (RO 1996 1232).
+[^263]: RO 2003 5283
+[^264]: Ce règlement n’est pas publié au RO. Il peut être consulté à l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne.
+[^265]: RO 2006 21
+[^266]: RO 2006 2957
+[^267]: RO 2006 23
+[^268]: En vigueur depuis le 1er juil. 2006.
+[^269]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6487).
+[^270]: RO 2007 1367
+[^271]: Cette mod. entre en vigueur le 1er avr. 2007.
+[^272]: RO 2007 4443
+[^273]: RO 2010 3249
+[^274]: RO 2011 657
+[^275]: Applicable du 1er mai 2012 au 31 déc. 2014 (RO 2012 1769, ch. III al. 2).
+[^276]: RO 2015 1359
+[^277]: Nouvelle teneur selon le ch. I de l’O du DFI du 21 mars 2016, en vigueur depuis le 1er mai 2016 (RO 2016 1177).
+[^278]: RO 2015 4189
+[^279]: Abrogé par le ch. I de l’O du DFI du 21 mars 2016, avec effet au 1er mai 2016 (RO 2016 1177).
+[^280]: RO 2015 1359
+[^281]: RO 2017 633
+[^282]: RO 2019 2145
 [^283]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^284]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^285]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^286]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^287]: RS 810.21
-[^288]: RS 810.211
+[^285]: RS 810.21
+[^286]: RS 810.211
+[^287]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^288]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^289]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^290]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^291]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^292]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^291]: RS 810.21
+[^292]: RS 810.211
 [^293]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^294]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^295]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
@@ -2140,7 +2155,11 @@ Annexe 4
 [^313]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^314]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^315]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
-[^316]: La classification suisse des interventions chirurgicales (CHOP), version 2019, est disponible sur: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codages médicaux > Instruments pour le codage médical.
-[^317]: La statistique médicale des hôpitaux peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Statistique médicale des hôpitaux.
-[^318]: La classification statistique internationale des maladies et des problèmes de santé connexes, 10e révision, German Modification, version 2018 (CIM-10-GM, version 2018) peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codage médicaux > Instruments pour le codage médical > CIM-10-GM.
-[^319]: Manuel de codage médical, BFS, version 2019, annexe: Malnutrition, définition des stades de la malnutrition dans l’annexe. Peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Système de santé > Nomenclatures > Classifications et codage médicaux > Instruments pour le codage médical.
+[^316]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^317]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^318]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^319]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^320]: La classification suisse des interventions chirurgicales (CHOP), version 2020, est disponible sur: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codages médicaux > Instruments pour le codage médical.
+[^321]: La statistique médicale des hôpitaux peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Statistique médicale des hôpitaux.
+[^322]: La classification statistique internationale des maladies et des problèmes de santé connexes, 10e révision, German Modification, version 2018 (CIM-10-GM, version 2018) peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codage médicaux > Instruments pour le codage médical > CIM-10-GM.
+[^323]: Manuel de codage médical, BFS, version 2019, annexe: Malnutrition, définition des stades de la malnutrition dans l’annexe. Peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Système de santé > Nomenclatures > Classifications et codage médicaux > Instruments pour le codage médical.
