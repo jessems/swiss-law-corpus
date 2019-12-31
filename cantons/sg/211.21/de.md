@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.21"
 title: "Verordnung über den Schulärztlichen Dienst"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.21/versions/1366/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.21/versions/2758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15197"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Schulärztlichen Dienst
 
 (VSäD)
 
-vom 31.05.2005 (Stand 01.08.2005)
+vom 31.05.2005 (Stand 01.01.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -137,12 +137,12 @@ als Verordnung:[^2]
 
 ###### Art. 18 Entschädigung a) Untersuchungen
 
-<sup>1</sup> Schulärztliche Untersuchungen werden nach dem Tarifvertrag TARMED vom 28. Dezember 2001[^3] zum Ansatz für die Versicherer nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^4] entschädigt.
+<sup>1</sup> Schulärztliche Untersuchungen werden nach dem Tarifvertrag TARMED vom 30. September 2002[^3] zum Ansatz für die Versicherer nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^4] entschädigt.\*
 
 <sup>2</sup> Für die Untersuchungen können je Schülerin und Schüler in Rechnung gestellt werden:
 
-- a) im Kindergarten höchstens 15 Minuten;
-- b) in der 5. Klasse und vor Schulaustritt höchstens 10 Minuten.
+- a)\* im Kindergarten höchstens 15 Minuten zuzüglich Fr. 40.– zur Abgeltung des gesamten administrativen Aufwands;
+- b)\* in der 5. Klasse und vor Schulaustritt höchstens 10 Minuten zuzüglich Fr. 40.– zur Abgeltung des gesamten administrativen Aufwands.
 
 ###### Art. 19 b) Beratungen, Begutachtungen und Berichterstattung
 
@@ -168,16 +168,22 @@ nGS 40–53
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 40–53 | 31.05.2005 | 01.08.2005 |
+| Art. 18, Abs. 1 | geändert | 2019-040 | 14.05.2019 | 01.01.2020 |
+| Art. 18, Abs. 2, a) | geändert | 2019-040 | 14.05.2019 | 01.01.2020 |
+| Art. 18, Abs. 2, b) | geändert | 2019-040 | 14.05.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 31.05.2005 | 01.08.2005 | Erlass | Grunderlass | 40–53 |
+| 14.05.2019 | 01.01.2020 | Art. 18, Abs. 1 | geändert | 2019-040 |
+| 14.05.2019 | 01.01.2020 | Art. 18, Abs. 2, a) | geändert | 2019-040 |
+| 14.05.2019 | 01.01.2020 | Art. 18, Abs. 2, b) | geändert | 2019-040 |
 
 [^1]: sGS 311.1.
 [^2]: Abgekürzt VSäD. Im Amtsblatt veröffentlicht am 27. Juni 2005, ABl 2005, 1287; in Vollzug ab 1. August 2005.
-[^3]: Tarifvertrag TARMED zwischen den Versicherern gemäss Bundesgesetz über die Unfallversicherung, vertreten durch die Medizinaltarif-Kommission UVG (MTK), dem Bundesamt für Militärversicherung (BAMV), der Invalidenversicherung, vertreten durch das Bundesamt für Sozialversicherung, und der Verbindung Schweizer Ärztinnen und Ärzte (FMH); in der Gesetzessammlung nicht veröffentlicht; zu beziehen bei der Zentralstelle für Medizinaltarife UVG, Postfach, 6002 Luzern.
+[^3]: Tarifvertrag TARMED zwischen den Versicherern gemäss Bundesgesetz über die Unfallversicherung, vertreten durch die Medizinaltarif-Kommission UVG (MTK), dem Bundesamt für Militärversicherung (BAMV), der Invalidenversicherung, vertreten durch das Bundesamt für Sozialversicherung, und der Verbindung Schweizer Ärztinnen und Ärzte (FMH); in der Gesetzessammlung nicht veröffentlicht; abrufbar unter www.mtk-ctm.ch.
 [^4]: SR 832.20.
 [^5]: SR 832.20.
 [^6]: nGS 17–16 (sGS 211.21).
