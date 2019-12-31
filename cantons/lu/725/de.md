@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2018-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/725/versions/3257/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/725/versions/3460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11435"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Gesetz<br>über die Jagd und den Schutz wildlebender Säugetiere und 
 
 (Kantonales Jagdgesetz, KJSG)
 
-vom 04.12.2017 (Stand 01.04.2018)
+vom 04.12.2017 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -460,7 +460,7 @@ beschliesst:
 
 <sup>2</sup> Zur Verfolgung von Straftaten des eidgenössischen und des kantonalen Jagdrechts sind die Wildhüterinnen und -hüter im ganzen Kantonsgebiet befugt, wie die Luzerner Polizei Personen anzuhalten, ihre Personalien festzustellen, Räume, Einrichtungen und Fahrzeuge zu durchsuchen sowie Gegenstände zu beschlagnahmen. Widersetzt sich eine Person diesen polizeilichen Zwangsmassnahmen, ziehen die Wildhüterinnen und -hüter die Luzerner Polizei bei.
 
-<sup>3</sup> Bei Widerhandlungen gegen das kantonale Jagdrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, erheben sie wie die Luzerner Polizei Ordnungsbussen.
+<sup>3</sup> Bei Widerhandlungen gegen eidgenössisches und kantonales Jagdrecht, welche die Wildhüterinnen und -hüter bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, erheben sie wie die Luzerner Polizei Ordnungsbussen. \*
 
 <sup>4</sup> Wildhüterinnen und -hüter sind verpflichtet, Straftaten des eidgenössischen und des kantonalen Jagdrechts der Luzerner Polizei anzuzeigen, soweit sie für die Verfolgung nicht selber zuständig sind.
 
@@ -554,13 +554,13 @@ beschliesst:
 
 ###### § 55 Übertretungen
 
-<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 7 Absatz 4, 17 Absatz 8, 21 Absatz 3, 23 Absatz 1, 24, 25 Absätze 1 und 2, 27 sowie 32 Absatz 1 dieses Gesetzes, gegen seine Ausführungsbestimmungen, welche Strafandrohungen vorsehen, und gegen die gestützt darauf erlassenen Verfügungen werden mit Busse bis 20 000 Franken bestraft.
+<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 7 Absatz 4, 17 Absatz 8, 19 Absatz 3, 21 Absatz 3, 23 Absatz 1, 24, 25 Absätze 1 und 2, 27 sowie 32 Absatz 1 dieses Gesetzes, gegen seine Ausführungsbestimmungen, welche Strafandrohungen vorsehen, und gegen die gestützt darauf erlassenen Verfügungen werden mit Busse bis 20 000 Franken bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. \*
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Der Regierungsrat regelt, welche Übertretungen im Ordnungsbussenverfahren ohne Strafverfolgung geahndet werden können. Er bestimmt die Höhe der Ordnungsbusse sowie die Zuständigkeit und das Verfahren.
+<sup>3</sup> … \*
 
-<sup>4</sup> Vorbehalten bleiben Artikel 17 und 18 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^6].
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts. \*
 
 ###### § 56 Mitteilungspflicht
 
@@ -599,16 +599,23 @@ K 2017 3492 | G 2018-014
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 04.12.2017 | 01.04.2018 | Erstfassung | K 2017 3492 \| G 2018-014 |
+| § 47 Abs. 3 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 55 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 55 Abs. 3 | 09.09.2019 | 01.01.2020 | aufgehoben | G 2019-059 |
+| § 55 Abs. 4 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 04.12.2017 | 01.04.2018 | Erlass | Erstfassung | K 2017 3492 \| G 2018-014 |
+| 09.09.2019 | 01.01.2020 | § 47 Abs. 3 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 55 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 55 Abs. 3 | aufgehoben | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 55 Abs. 4 | geändert | G 2019-059 |
 
 [^1]: B 95-2017
 [^2]: SR 210
 [^3]: SR 922.0
 [^4]: SR 281.1
 [^5]: SRL Nr. 40
-[^6]: SR 922.0
