@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.115"
 title: "Verordnung zur geleiteten Schule"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2322/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur geleiteten Schule
 
-Vom 23.11.2005 (Stand 01.01.2017)
+Vom 23.11.2005 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -75,14 +75,15 @@ beschliesst:
 
 <sup>2</sup> Die Akten sind während mindestens 10 Jahren aufzubewahren.
 
-###### § 8 Einrichtung einer Schulleitung
+###### § 8 Kompetenzaufteilung \*
 
-<sup>1</sup> Zur Einrichtung einer Schulleitung und Aufteilung der Kompetenzen im Sinne von § 71 des Schulgesetzes vom 17. März 1981 trifft die Schulpflege folgende Massnahmen:
+<sup>1</sup> Zur Aufteilung der Kompetenzen gemäss § 71 des Schulgesetzes vom 17. März 1981 trifft die Schulpflege folgende Massnahmen: \*
 
-- a) Ausarbeiten eines Organisationskonzepts,
-- b) Formulieren des Führungsverständnisses an der Schule,
-- c) Erstellen eines Funktionendiagramms,
-- d) Erstellen eines Pflichtenhefts für die Schulleitung zur Umsetzung deren Berufsauftrags gemäss § 33 der Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL) vom 13. Oktober 2004[^3].
+- a) \* Klärung von Aufgaben und Zuständigkeit,
+- b) \* Klärung der Ausgestaltung von Partizipationsformen der Lehrpersonen,
+- c) \* Festlegung von Leitlinien zum Ressourceneinsatz,
+- d) \* Festlegung von Leitlinien bezüglich der Förderung von Schülerinnen und Schülern mit besonderen Bedürfnissen,
+- e) \* längerfristige Entwicklungsziele und Mehrjahresplanung.
 
 <sup>2</sup> Das Departement Bildung, Kultur und Sport kann bei der Schulpflege die entsprechenden Unterlagen einfordern und Auflagen an die Aus- und Weiterbildung der Schulleiterinnen und Schulleiter machen.
 
@@ -217,7 +218,7 @@ beschliesst:
 
 ###### § 27 Weitergabe und Veröffentlichung von Berichten
 
-<sup>1</sup> Die Schulpflege hat als öffentliches Organ die Verfügungsmacht über die Evaluationsberichte und ist verantwortliche Behörde im Sinne des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^4]. \*
+<sup>1</sup> Die Schulpflege hat als öffentliches Organ die Verfügungsmacht über die Evaluationsberichte und ist verantwortliche Behörde im Sinne des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^3]. \*
 
 <sup>2</sup> Sie informiert die Öffentlichkeit in geeigneter Weise über die Ergebnisse des rechenschaftsorientierten Teils der Evaluation. \*
 
@@ -229,11 +230,11 @@ beschliesst:
 
 ###### § 30 Anpassung geltenden Rechts
 
-<sup>1</sup> Die Verordnung über die Volksschule vom 29. April 1985[^5] wird wie folgt geändert:
+<sup>1</sup> Die Verordnung über die Volksschule vom 29. April 1985[^4] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Die Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen (Verordnung Bezirksschulabschlussprüfung, V BAP) vom 13. November 1972[^6] wird wie folgt geändert:
+<sup>2</sup> Die Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen (Verordnung Bezirksschulabschlussprüfung, V BAP) vom 13. November 1972[^5] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -317,6 +318,13 @@ Dr. Grünenfelder
 | 26.10.2016 | 01.01.2017 | § 26 Abs. 1 | geändert | 2016/7-28 |
 | 26.10.2016 | 01.01.2017 | § 26 Abs. 2 | geändert | 2016/7-28 |
 | 26.10.2016 | 01.01.2017 | § 26 Abs. 3 | geändert | 2016/7-28 |
+| 20.03.2019 | 01.01.2020 | § 8 | Titel geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 Abs. 1 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. a) | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. b) | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. c) | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. d) | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. e) | eingefügt | 2019/6-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -331,6 +339,13 @@ Dr. Grünenfelder
 | § 2 Abs. 1, lit. d) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. e) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 3 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 8 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
+| § 8 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 8 Abs. 1, lit. a) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 8 Abs. 1, lit. b) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 8 Abs. 1, lit. c) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 8 Abs. 1, lit. d) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 8 Abs. 1, lit. e) | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-01 |
 | § 10 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | § 11 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | Titel 5. | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
@@ -379,7 +394,6 @@ Dr. Grünenfelder
 
 [^1]: SAR 401.100
 [^2]: SAR 411.250
-[^3]: SAR 411.211
-[^4]: SAR 150.700
-[^5]: AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119; 1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68, 260, 306; 2005 S. 270 (SAR 421.311)
-[^6]: AGS Bd. 8. S. 341; Bd. 9 S. 197; Bd. 10 S. 153, 687; Bd. 11 S. 169; Bd. 12 S. 253; Bd. 14 S. 467; 1998 S. 185; 1999 S. 127 (SAR 421.751)
+[^3]: SAR 150.700
+[^4]: AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119; 1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68, 260, 306; 2005 S. 270 (SAR 421.311)
+[^5]: AGS Bd. 8. S. 341; Bd. 9 S. 197; Bd. 10 S. 153, 687; Bd. 11 S. 169; Bd. 12 S. 253; Bd. 14 S. 467; 1998 S. 185; 1999 S. 127 (SAR 421.751)
