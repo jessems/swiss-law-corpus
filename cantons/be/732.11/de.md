@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Strassengesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107431/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/107436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 732.11
 
 Strassengesetz (SG)
-vom 04.06.2008 (Stand 01.01.2012)
+vom 04.06.2008 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 34 der Kantonsverfassung 1), gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 4. Oktober 1985 über Fuss- und Wanderwege
 (FWG)2), Artikel 61 Absätze 1 und 2 des Bundesgesetzes vom 8. März 1960
-über die Nationalstrassen (NSG)3) sowie Artikel 106 Absätze 2 und 3 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG) 4),
+über die Nationalstrassen (NSG)3) sowie Artikel 106 Absätze 2 und 3 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG)4),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -136,7 +136,7 @@ Art. 11
 Hoheit und Eigentum
 1
 Die Strassenhoheit steht dem Kanton und im Rahmen dieses Gesetzes den
-Gemeinden zu. Sie erstreckt sich auf Privatstrassen, die dem Verkehr tatsächlich offen stehen, soweit es das Gesetz bestimmt.
+Gemeinden zu. Sie erstreckt sich auf Privatstrassen, die dem Verkehr tatsäch lich offen stehen, soweit es das Gesetz bestimmt.
 2
 
 Kantonsstrassen stehen im Eigentum des Kantons, Gemeindestrassen im
@@ -325,7 +325,7 @@ Er teilt die Kantonsstrassen in die folgenden Kategorien ein:
 a
 
 Kantonsstrassen der Kategorie A umfassen die Hauptstrassen im Sinne
-von Artikel 12 ff. des Bundesgesetzes vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG) 1) (Ergänzungsnetz).
+von Artikel 12 ff. des Bundesgesetzes vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG)1) (Ergänzungsnetz).
 b
 Kantonsstrassen der Kategorie B schliessen Städte und Ortschaften an
 das übergeordnete Netz (Grundnetz und Ergänzungsnetz) an, verbinden
@@ -350,7 +350,7 @@ die Park-and-ride- und die Bike-and-ride-Anlagen von regionaler Bedeutung.
 Art. 26
 Veränderung des Strassennetzes
 1
-Der Strassennetzplan legt die Veränderungen des Strassennetzes von strategischer Bedeutung mindestens für die nächsten 16 Jahre fest, bezeichnet vor gesehene Massnahmen wie planerische Abklärungen, Neubau, Ausbau und
+Der Strassennetzplan legt die Veränderungen des Strassennetzes von strategischer Bedeutung mindestens für die nächsten 16 Jahre fest, bezeichnet vorgesehene Massnahmen wie planerische Abklärungen, Neubau, Ausbau und
 Rückbau, gibt Aufschluss über den Stand der Massnahmen und beziffert den
 ungefähren Finanzbedarf.
 2
@@ -807,7 +807,7 @@ Art. 68
 Gesteigerter Gemeingebrauch
 1
 Jede über den Gemeingebrauch hinausgehende Benutzung einer öffentlichen
-Strasse ist bewilligungspflichtig. Das zuständige Gemeinwesen kann bestimmte Nutzungen für bewilligungsfrei erklären.
+Strasse ist bewilligungspflichtig. Das zuständige Gemeinwesen kann bestimmte Nutzungen für bewilligungsfrei erklären, mit Ausnahme von Demonstrationen, Kundgebungen, Versammlungen und Umzügen. *
 2
 
 Das zuständige Gemeinwesen erteilt die Bewilligung, wenn nicht überwiegende öffentliche oder private Interessen entgegenstehen. Die Bewilligung ist befristet und kann mit Auflagen und Bedingungen versehen werden.
@@ -1148,7 +1148,7 @@ Art. 92
 Rechtspflege
 1
 Unter Vorbehalt von Artikel 32 Absatz 2 gelten die Vorschriften des Gesetzes
-vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
+vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
 Art. 93
 Herstellung des rechtmässigen Zustandes
 1
@@ -1236,22 +1236,27 @@ Verfügung vom 5. September 2008 genehmigt.
 Beschluss
 04.06.2008
 01.02.2011
+10.02.2019
 
 Inkrafttreten
 01.01.2009
 01.01.2012
+01.01.2020
 
 Element
 Erlass
 Art. 51
+Art. 68 Abs. 1
 
 Änderung
 Erstfassung
 aufgehoben
+geändert
 
 BAG-Fundstelle
 08-131
 11-105
+19-077
 
 732.11
 
@@ -1261,19 +1266,24 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 51
+Art. 68 Abs. 1
 
 Beschluss
 04.06.2008
 01.02.2011
+10.02.2019
 
 Inkrafttreten
 01.01.2009
 01.01.2012
+01.01.2020
 
 Änderung
 Erstfassung
 aufgehoben
+geändert
 
 BAG-Fundstelle
 08-131
 11-105
+19-077
