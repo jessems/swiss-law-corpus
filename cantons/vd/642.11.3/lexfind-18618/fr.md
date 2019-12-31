@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.3"
 title: "RÈGLEMENT sur l'imposition de la famille"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/93695/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/211152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18618"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2011 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 13.12.2019
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 17.12.2021
 
 RÈGLEMENT
 sur l'imposition de la famille
@@ -23,7 +23,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu les articles 9, 37, alinéa 1, lettre k, 42a, 43 et 45 de la loi du 4 juillet 2000 sur les impôts
 directs cantonaux (LI) [A]
 vu le préavis du Département des finances et des relations extérieures
-
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
@@ -92,7 +91,7 @@ Art. 3
 
 Déduction pour frais de garde (art. 37, al. 1, let. k LI)
 
-Parents mariés vivant en ménage commun
+Parents mariés vivant en ménage commun 1
 
 1 La déduction pour frais de garde (art. 37, al. 1, let. k LI [A] ) peut être requise par des parents mariés
 
@@ -107,33 +106,38 @@ ou
 l'enfant par des tiers.
 3 La déduction est accordée pour des enfants qui n'ont pas encore atteint leur 14ème anniversaire. Elle
 
-correspond aux frais prouvés, engendrés par la garde des enfants par un tiers, mais ne peut
-excéder 7000 francs par enfant.
+correspond aux frais prouvés, engendrés par la garde des enfants par un tiers, mais ne peut excéder
+9100 francs par enfant.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 4
 
-Parent célibataire, veuf, divorcé ou parent marié imposé séparément
+Parent célibataire, veuf, divorcé ou parent marié imposé séparément 1
 
 1 Les dispositions prévues pour les parents mariés s'appliquent par analogie au parent célibataire, veuf,
 
 divorcé ou imposé séparément (art. 10 LI [A] ) qui vit en ménage commun avec un enfant mineur dont il
 assure l'entretien complet. Les alinéas 2 et 3 demeurent réservés.
-2 Lorsque des parents divorcésou imposés séparément (art. 10 LI) exercent en commun l'autorité
+2 Lorsque des parents divorcés ou imposés séparément (art. 10 LI) exercent en commun l'autorité
 
 parentale sur leur enfant mineur, chacun d'eux peut faire valoir les frais de garde prouvés jusqu'à
-concurrence de 3500 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une
+concurrence de 4550 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une
 mesure comparable. Le versement de contributions déductibles pour l'entretien de l'enfant est sans
 effet.
-3 Les parents non mariés vivant en ménage communpeuvent chacun faire valoir les frais de garde
+3 Les parents non mariés vivant en ménage commun peuvent chacun faire valoir les frais de garde
 
-prouvés jusqu'à concurrence de 3500 francs au maximum :
+prouvés jusqu'à concurrence de 4550 francs au maximum :
+
+1
+
+Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+
+2
+
 -
 
 en cas d'exercice conjoint de l'autorité parentale sur leur enfant mineur dont ils assurent l'entretien
 complet
-
-2
 
 -
 
@@ -193,6 +197,8 @@ la déduction pour contribuable modeste concernant l'enfant (art. 42, al. 2 LI)
 la déduction supplémentaire pour enfant (art. 42a, al. 2 LI).
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
+3
+
 Sous-section II
 
 Art. 7
@@ -207,8 +213,6 @@ Parts de quotient
 
 de l'enfant. Toutefois, elle est partagée par moitié lorsque les parents subviennent à l'entretien de
 l'enfant dans une mesure comparable.
-
-3
 
 2 La part de quotient de 1,3 est octroyée au parent qui tient un ménage indépendant seul avec l'enfant à
 
@@ -268,6 +272,8 @@ de :
 
 la déduction d'assurances et d'intérêts de capitaux d'épargne pour enfant (art. 37, al. 1, let. g LI [A] )
 
+4
+
 -
 
 la déduction pour contribuable modeste concernant l'enfant (art. 42, al. 2 LI)
@@ -276,8 +282,6 @@ la déduction pour contribuable modeste concernant l'enfant (art. 42, al. 2 LI)
 
 la déduction supplémentaire pour enfant (art. 42a, al. 2 LI).
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-4
 
 Sous-section II
 
@@ -347,12 +351,12 @@ la déduction d'assurances et d'intérêts de capitaux d'épargne pour enfant (a
 
 la déduction pour contribuable modeste concernant l'enfant (art. 42, al. 2 LI)
 
+5
+
 -
 
 la déduction supplémentaire pour enfant (art. 42a, al. 2 LI).
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-5
 
 Art. 15
 
