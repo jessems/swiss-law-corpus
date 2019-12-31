@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.840"
 title: "Gebührenreglement der Zentralen Dienste"
 lang: "de"
-version: "2019-02-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/4616/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/5799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5088"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.840
 
 Gebührenreglement der Zentralen Dienste
 
-Vom 4. Februar 2014 (Stand 18. Februar 2019)
+Vom 4. Februar 2014 (Stand 1. Januar 2020)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -27,9 +27,12 @@ beschliesst:
 
 <sup>1</sup> Im Verfahren der ordentlichen Einbürgerung erheben die Zentralen Dienste folgende Gebühren:
 
-- a) von ausländischen Bürgerrechtsbewerbenden über 25 Jahren
-- b) von ausländischen Bürgerrechtsbewerbenden unter 25 Jahren
-- c) von Schweizer Bürgerrechtsbewerbenden
+- a) \* von ausländischen Bürgerrechtsbewerbenden ab 25 Jahren
+  -  Einzelpersonen
+  -  Ehepaare, eingetragene Paare, Familien, Einzelperson mit Kind oder Kindern
+- b) \* von ausländischen Bürgerrechtsbewerbenden unter 25 Jahren
+- c) \* von Schweizer Bürgerrechtsbewerbenden
+- d) \* …
 
 ###### § 2 Entlassung aus dem Bürgerrecht
 
@@ -101,6 +104,10 @@ beschliesst:
 
 <sup>1</sup> Für die Bearbeitung von Gesuchen für die vollständige/teilweise Befreiung vom Sprachtest, die vor der Wirksamkeit dieses Reglements eingereicht worden sind, gilt noch das Gebührenreglement der Zentralen Dienste vom 26. Juni 2012.
 
+###### § 9 \* Übergangsbestimmung zur Änderung vom 12. November 2019
+
+<sup>1</sup> Die Gebühren für die ordentliche Einbürgerung gemäss § 1 gelten für alle Gesuche, die ab dem 1. Januar 2020 bei der Bürgergemeinde eingehen.
+
 Schlussbestimmung
 
 Dieses Reglement ist zu publizieren; es wird sofort wirksam[^4]. Auf den gleichen Zeitpunkt wird das Gebührenreglement der Zentralen Dienste vom 26. Juni 2012 aufgehoben.
@@ -120,12 +127,25 @@ KB 24.04.2014
 | 05.02.2019 | 18.02.2019 | § 3 Abs. 1, lit. c) | eingefügt | KB 13.02.2018 |
 | 05.02.2019 | 18.02.2019 | § 3 Abs. 2 | geändert | KB 13.02.2018 |
 | 05.02.2019 | 18.02.2019 | § 4 Abs. 1 | geändert | KB 13.02.2018 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. a) | geändert | KB 16.11.2019 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. a), aa) | eingefügt | KB 16.11.2019 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. a), ab) | eingefügt | KB 16.11.2019 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. b) | geändert | KB 16.11.2019 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. c) | geändert | KB 16.11.2019 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. d) | geändert | KB 17.02.2021 |
+| 12.11.2019 | 01.01.2020 | § 9 | eingefügt | KB 16.11.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.02.2014 | 25.04.2014 | Erstfassung | KB 24.04.2014 |
+| § 1 Abs. 1, lit. a) | 12.11.2019 | 01.01.2020 | geändert | KB 16.11.2019 |
+| § 1 Abs. 1, lit. a), aa) | 12.11.2019 | 01.01.2020 | eingefügt | KB 16.11.2019 |
+| § 1 Abs. 1, lit. a), ab) | 12.11.2019 | 01.01.2020 | eingefügt | KB 16.11.2019 |
+| § 1 Abs. 1, lit. b) | 12.11.2019 | 01.01.2020 | geändert | KB 16.11.2019 |
+| § 1 Abs. 1, lit. c) | 12.11.2019 | 01.01.2020 | geändert | KB 16.11.2019 |
+| § 1 Abs. 1, lit. d) | 12.11.2019 | 01.01.2020 | geändert | KB 17.02.2021 |
 | § 3 | 05.02.2019 | 18.02.2019 | Titel geändert | KB 13.02.2018 |
 | § 3 Abs. 1 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
 | § 3 Abs. 1, lit. a) | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
@@ -134,6 +154,7 @@ KB 24.04.2014
 | § 3 Abs. 2 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
 | § 3a | 19.12.2017 | 01.07.2018 | eingefügt | KB 09.05.2018 |
 | § 4 Abs. 1 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 9 | 12.11.2019 | 01.01.2020 | eingefügt | KB 16.11.2019 |
 
 [^1]: SG 121.100.
 [^2]: SG 153.800.
