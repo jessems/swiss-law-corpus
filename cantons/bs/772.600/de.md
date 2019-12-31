@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.600"
 title: "Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Fernwärme"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/16089/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3744"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abgabe von Fernwärme: Ausführungsbestimmungen
 
 Ausführungsbestimmungen der IWB Industrielle Werke Basel
 betreffend die Abgabe von Fernwärme 1)
-Vom 28. November 2011 (Stand 1. Januar 2012)
+Vom 28. November 2011 (Stand 1. Januar 2020)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes
 über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
@@ -696,9 +696,17 @@ von den IWB abgelesen und in Rechnung gestellt.
 11
 
 772.600
-§ 51
 
 Energie- und Wasserversorgung
+
+Die Zahlung hat mittels Banküberweisung auf das von IWB bezeichnete Konto zu erfolgen. Wählt die Benützerin oder der Benützer
+einen anderen Zahlungsweg und werden dadurch bei IWB Kosten
+verursacht (wie beispielsweise bei Bareinzahlungen am Postschalter),
+ist IWB berechtigt, diese Kosten der Benützerin oder dem Benützer
+zusätzlich in Rechnung zu stellen. 3)
+3
+
+§ 51
 
 3. Rechnungsstellung an Dritte
 
@@ -736,6 +744,17 @@ Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der L
 Die §§ 52 und 53 sind auch in Bezug auf die Anschlussgebühren anwendbar.
 1
 
+3)
+
+Eingefügt am 13. Dezember 2019, in Kraft seit 1. Januar 2020 (KB
+01.02.2020)
+
+12
+
+Abgabe von Fernwärme: Ausführungsbestimmungen
+
+772.600
+
 X. Besondere Vereinbarungen und ergänzende Vorschriften
 § 55
 
@@ -752,18 +771,12 @@ Wärmelieferungsbedingungen festsetzen und spezielle Verträge abschliessen.
 Die IWB können für bestimmte Fernwärmeanwendungen zusätzliche Vorschriften erlassen.
 1
 
-12
-
-Abgabe von Fernwärme: Ausführungsbestimmungen
-
-772.600
-
 XI. Schlussbestimmungen
 
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden am
-1. Januar 2012 wirksam. 3) Die Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
+1. Januar 2012 wirksam. 4) Die Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
 
-3)
+4)
 
 Publiziert am 4. 2. 2012.
 
