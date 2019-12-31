@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2014-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/2165/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/2755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>en faveur de la jeunesse
 
 (LJe)
 
-du 11.05.2000 (état 01.10.2014)
+du 11.05.2000 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais,
 
@@ -321,7 +321,7 @@ ordonne:
 
 ###### Art. 33 Participation du canton
 
-<sup>1</sup> Le canton participe au financement des réseaux d’accueil à temps d’ouverture élargie qu’il a dûment autorisés, sur la base d’un contrat de prestations correspondant à 30 pour cent des salaires admis. \*
+<sup>1</sup> Le canton participe au financement des réseaux d’accueil à temps d’ouverture élargie qu’il a dûment autorisés, sur la base d’un contrat de prestations de 30 à 35 pour cent des salaires admis. \*
 
 <sup>2</sup> Le canton participe au financement du matériel éducatif admis sur la base d’un montant forfaitaire par enfant. \*
 
@@ -677,6 +677,7 @@ RCV BO/Abl. 25/2000, 20/2001
 | 13.06.2014 | 01.10.2014 | Art. 58 al. 2 | modifié | BO/Abl. 27/2014, 44/2014 |
 | 13.06.2014 | 01.10.2014 | Art. 58 al. 3 | modifié | BO/Abl. 27/2014, 44/2014 |
 | 13.06.2014 | 01.10.2014 | Art. 58 al. 4 | modifié | BO/Abl. 27/2014, 44/2014 |
+| 12.03.2020 | 01.01.2020 | Art. 33 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
@@ -706,6 +707,7 @@ RCV BO/Abl. 25/2000, 20/2001
 | Art. 24 al. 1 | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
 | Art. 25 al. 1 | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
 | Art. 33 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011 |
+| Art. 33 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 33 al. 2 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011 |
 | Art. 33 al. 3 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011 |
 | Art. 33 al. 4 | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011 |
