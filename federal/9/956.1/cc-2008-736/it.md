@@ -5,1609 +5,1001 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Legge federale del 22 giugno 2007 concernente l'Autorità federale di vigilanza sui mercati finanziari (Legge sulla vigilanza dei mercati finanziari, LFINMA)"
 short: "LFINMA"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20190101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2008-736-20200101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-concernente l’Autorità federale di vigilanza
-sui mercati finanziari
-
 956.1
 
-(Legge sulla vigilanza dei mercati finanziari, LFINMA1)
-del 22 giugno 2007 (Stato 1° gennaio 2019)
+Legge federale<br>concernente l’Autorità federale di vigilanza<br>sui mercati finanziari
+
+(Legge sulla vigilanza dei mercati finanziari, LFINMA**[^1]**)
+
+del 22 giugno 2007 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 95 e 98 della Costituzione federale2;
-visto il messaggio del Consiglio federale del 1° febbraio 20063,
+
+visti gli articoli 95 e 98 della Costituzione federale[^2];<br>visto il messaggio del Consiglio federale del 1° febbraio 2006[^3],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Titolo primo: Disposizioni generali[^4]
 
-Oggetto
+###### Art. 1 Oggetto
 
-1 La Confederazione istituisce un’autorità di vigilanza sui mercati finanziari ai sensi
+<sup>1</sup>
 
-delle seguenti leggi (leggi sui mercati finanziari):
-a.
+La Confederazione istituisce un’autorità di vigilanza sui mercati finanziari ai sensi delle seguenti leggi (leggi sui mercati finanziari):
 
-legge del 25 giugno 19304 sulle obbligazioni fondiarie;
+- a. legge del 25 giugno 1930[^5] sulle obbligazioni fondiarie;
+- b. legge federale del 2 aprile 1908[^6] sul contratto d’assicurazione;
+- c. legge del 23 giugno 2006[^7] sugli investimenti collettivi;
+- d. legge dell’8 novembre 1934[^8] sulle banche;
+- e.[^9] legge del 15 giugno 2018[^10] sugli istituti finanziari;
+- f. legge del 10 ottobre 1997[^11] sul riciclaggio di denaro;
+- g. legge del 17 dicembre 2004[^12] sulla sorveglianza degli assicuratori;
+- h.[^13] legge del 19 giugno 2015[^14] sull’infrastruttura finanziaria;
+- i.[^15] legge del 15 giugno 2018[^16] sui servizi finanziari.
 
-b.
+<sup>2</sup> La presente legge stabilisce l’organizzazione e gli strumenti di vigilanza di questa autorità.
 
-legge federale del 2 aprile 19085 sul contratto d’assicurazione;
+###### Art. 2 Relazione con le leggi sui mercati finanziari
 
-c.
+<sup>1</sup> La presente legge è applicabile sempreché le leggi sui mercati finanziari non prevedano altrimenti.
 
-legge del 23 giugno 20066 sugli investimenti collettivi;
+<sup>2</sup> Gli accordi internazionali conclusi nel quadro dell’imposizione alla fonte in ambito internazionale e le convenzioni interstatali afferenti, riguardanti segnatamente le verifiche transfrontaliere e l’accesso al mercato, prevalgono sulla presente legge e sulle leggi concernenti i mercati finanziari.[^17]
 
-d.
-
-legge dell’8 novembre 19347 sulle banche;
-
-e.
-
-legge del 24 marzo 19958 sulle borse;
-
-f.
-
-legge del 10 ottobre 19979 sul riciclaggio di denaro;
-
-g.
-
-legge del 17 dicembre 200410 sulla sorveglianza degli assicuratori;
-
-h.11 legge del 19 giugno 201512 sull’infrastruttura finanziaria.
-2 La presente legge stabilisce l’organizzazione e gli strumenti di vigilanza di questa
-
-autorità.
-
-RU 2008 5207
-1
-Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-2
-RS 101
-3
-FF 2006 2625
-4
-RS 211.423.4
-5
-RS 221.229.1
-6
-RS 951.31
-7
-RS 952.0
-8
-RS 954.1
-9
-RS 955.0
-10
-RS 961.01
-11
-Introdotta dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-12
-RS 958.1
-
-1
-
-956.1
-
-Vigilanza dei mercati finanziari
-
-Art. 2
-
-Relazione con le leggi sui mercati finanziari
-
-1 La presente legge è applicabile sempreché le leggi sui mercati finanziari non pre-
-
-vedano altrimenti.
-2 Gli accordi internazionali conclusi nel quadro dell’imposizione alla fonte in ambito
-
-internazionale e le convenzioni interstatali afferenti, riguardanti segnatamente le
-verifiche transfrontaliere e l’accesso al mercato, prevalgono sulla presente legge e
-sulle leggi concernenti i mercati finanziari.13
-Art. 3
-
-Assoggettati alla vigilanza
+###### Art. 3 Assoggettati alla vigilanza
 
 Sottostanno alla vigilanza sui mercati finanziari:
-a.
 
-le persone che in virtù delle leggi sui mercati finanziari necessitano di un’autorizzazione, di un riconoscimento, di un’abilitazione o di una registrazione
-dell’autorità di vigilanza sui mercati finanziari; e
+- a. le persone che in virtù delle leggi sui mercati finanziari necessitano di un’autorizzazione, di un riconoscimento, di un’abilitazione o di una registrazione dell’autorità di vigilanza sui mercati finanziari; e
+- b. gli investimenti collettivi di capitale;
+- c.[^18] ...
 
-b.
+###### Art. 4[^19] Obiettivi della vigilanza
 
-gli investimenti collettivi di capitale;
+Conformemente alle leggi sui mercati finanziari, la vigilanza sui mercati finanziari si prefigge la protezione dei creditori, degli investitori e degli assicurati, nonché la tutela della funzionalità dei mercati finanziari. Essa contribuisce in tal modo a rafforzare la reputazione e la concorrenzialità della piazza finanziaria svizzera, nonché la capacità di quest’ultima di affrontare le sfide future.
 
-c.14
+# Titolo secondo: Autorità federale di vigilanza sui mercati finanziari[^20]
 
-...
+## Capitolo 1: Disposizioni generali[^21]
 
-Art. 415
+###### Art. 5[^22] Forma giuridica, sede e nome
 
-Obiettivi della vigilanza
+<sup>1</sup> L’autorità che vigila sui mercati finanziari è un ente di diritto pubblico con personalità giuridica propria e sede a Berna.
 
-Conformemente alle leggi sui mercati finanziari, la vigilanza sui mercati finanziari si
-prefigge la protezione dei creditori, degli investitori e degli assicurati, nonché la
-tutela della funzionalità dei mercati finanziari. Essa contribuisce in tal modo a rafforzare la reputazione e la concorrenzialità della piazza finanziaria svizzera, nonché
-la capacità di quest’ultima di affrontare le sfide future.
-Art. 516
+<sup>2</sup> Essa porta il nome di «Autorità federale di vigilanza sui mercati finanziari (FINMA)».
 
-Forma giuridica, sede e nome
+<sup>3</sup> La FINMA si organizza autonomamente secondo i principi di una buona Corporate Governance e di una gestione economica. Tiene altresì una contabilità propria.
 
-1 L’autorità che vigila sui mercati finanziari è un ente di diritto pubblico con perso-
+###### Art. 6 Compiti
 
-nalità giuridica propria e sede a Berna.
-2 Essa
+<sup>1</sup> La FINMA esercita la vigilanza conformemente alle leggi sui mercati finanziari e alla presente legge.
 
-porta il nome di «Autorità federale di vigilanza sui mercati finanziari
-(FINMA)».
+<sup>2</sup> Essa adempie i compiti internazionali in relazione con la sua attività di vigilanza.
 
-3 La FINMA si organizza autonomamente secondo i principi di una buona Corporate
+###### Art. 7 Principi di regolazione
 
-Governance e di una gestione economica. Tiene altresì una contabilità propria.
+<sup>1</sup>
 
-13
-14
+La FINMA disciplina per il tramite di:
 
-15
-16
+- a. ordinanze, se così previsto dalla legislazione sui mercati finanziari; e
+- b. circolari concernenti l’applicazione della legislazione sui mercati finanziari.
 
-2
+<sup>2</sup>
 
-Introdotto dall’art. 46 della LF del 15 giu. 2012 sull’imposizione alla fonte in ambito
-internazionale, in vigore dal 20 dic. 2012 (RU 2013 27; FF 2012 4343).
-Abrogata dal n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle
-imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073;
-FF 2013 5901).
-Nuovo testo giusta il n. II 16 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in
-vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
-Nuovo testo giusta il n. II 16 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in
-vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+Essa disciplina soltanto se necessario in considerazione degli obiettivi di vigilanza e, nella misura del possibile, limitandosi a definire principi basilari. In tale contesto essa considera il diritto federale superiore e segnatamente:[^23]
 
-L sulla vigilanza dei mercati finanziari
+- a. i costi che insorgono agli assoggettati alla vigilanza per il fatto della regolazione;
+- b. le ripercussioni che la regolazione ha sulla concorrenza, sulla capacità di innovazione e sulla concorrenzialità a livello internazionale della piazza finanziaria svizzera;
+- c.[^24] la diversità delle dimensioni, della complessità, delle strutture, delle attività commerciali e dei rischi degli assoggettati alla vigilanza; e
+- d. gli standard internazionali minimi.
 
-Art. 6
+<sup>3</sup> La FINMA sostiene l’autodisciplina e la può riconoscere e imporre come standard minimo nell’ambito delle sue competenze di vigilanza.
 
-956.1
+<sup>4</sup> Provvede a un processo trasparente di regolazione e a un’adeguata partecipazione degli interessati.
 
-Compiti
+<sup>5</sup> Emana direttive per l’attuazione di questi principi. In tale contesto opera d’intesa con il Dipartimento federale delle finanze (DFF)[^25].
 
-1 La FINMA esercita la vigilanza conformemente alle leggi sui mercati finanziari e
+## Capitolo 2: Organizzazione
 
-alla presente legge.
-2 Essa adempie i compiti internazionali in relazione con la sua attività di vigilanza.
+### Sezione 1: Organi e personale
 
-Art. 7
-
-Principi di regolazione
-
-1 La FINMA disciplina per il tramite di:
-
-a.
-
-ordinanze, se così previsto dalla legislazione sui mercati finanziari; e
-
-b.
-
-circolari concernenti l’applicazione della legislazione sui mercati finanziari.
-
-2 Essa disciplina soltanto se necessario a mente degli obiettivi di vigilanza. In tale
-
-contesto essa considera segnatamente:
-a.
-
-i costi che insorgono agli assoggettati alla vigilanza per il fatto della regolazione;
-
-b.
-
-le ripercussioni che la regolazione ha sulla concorrenza, sulla capacità di
-innovazione e sulla concorrenzialità a livello internazionale della piazza
-finanziaria svizzera;
-
-c.
-
-la diversità di attività commerciali e di rischi degli assoggettati alla vigilanza; e
-
-d.
-
-gli standard internazionali minimi.
-
-3 La FINMA sostiene l’autodisciplina e la può riconoscere e imporre come standard
-
-minimo nell’ambito delle sue competenze di vigilanza.
-4 Provvede a un processo trasparente di regolazione e a un’adeguata partecipazione
-
-degli interessati.
-5 Emana direttive per l’attuazione di questi principi. In tale contesto opera d’intesa
-
-con il Dipartimento federale delle finanze.
-
-Capitolo 2: Organizzazione
-Sezione 1: Organi e personale
-Art. 8
-
-Organi
+###### Art. 8 Organi
 
 Gli organi della FINMA sono:
-a.
 
-il consiglio di amministrazione;
+- a. il consiglio di amministrazione;
+- b. la direzione;
+- c. l’ufficio di revisione.
 
-b.
+###### Art. 9 Consiglio di amministrazione
 
-la direzione;
+<sup>1</sup>
 
-c.
+Il consiglio di amministrazione è l’organo strategico della FINMA. Esso ha i seguenti compiti:
 
-l’ufficio di revisione.
+- a. stabilisce gli obiettivi strategici della FINMA e li sottopone per approvazione al Consiglio federale;
+- b. decide in merito agli affari di grande portata;
+- c. emana le ordinanze delegate alla FINMA e adotta le circolari;
+- d. sorveglia la direzione;
+- e. istituisce una revisione interna e provvede ai controlli interni;
+- f. allestisce il rapporto di gestione e lo sottopone per approvazione al Consiglio federale prima della sua pubblicazione;
+- g. nomina il direttore, fatta salva l’approvazione da parte del Consiglio federale;
+- h. nomina i membri della direzione;
+- i. emana il regolamento di organizzazione e le direttive sull’attività informativa;
+- j. approva il preventivo.
 
-3
+<sup>2</sup> Il consiglio di amministrazione è composto di sette a nove membri esperti, indipendenti dagli assoggettati alla vigilanza. È nominato per una durata di quattro anni; ogni membro può essere rieletto due volte.
 
-956.1
-Art. 9
+<sup>3</sup> Il Consiglio federale nomina il consiglio di amministrazione. Bada in tal ambito a un’adeguata rappresentanza dei due sessi. Designa il presidente e il vicepresidente del consiglio di amministrazione. Stabilisce inoltre le indennità. L’articolo 6*a* della legge del 24 marzo 2000[^26] sul personale federale è applicabile per analogia.
 
-Vigilanza dei mercati finanziari
+<sup>4</sup> Il presidente non può svolgere un’altra attività economica, né ricoprire una carica federale o cantonale a meno che ciò sia nell’interesse dell’adempimento dei compiti della FINMA.
 
-Consiglio di amministrazione
+<sup>5</sup> Il Consiglio federale revoca i membri del consiglio di amministrazione e approva lo scioglimento dei rapporti di lavoro del direttore da parte del consiglio di amministrazione se le esigenze di esercizio della carica non sono più adempite.
 
-1 Il consiglio di amministrazione è l’organo strategico della FINMA. Esso ha i
+###### Art. 10 Direzione
 
-seguenti compiti:
-a.
+<sup>1</sup> La direzione è l’organo operativo. Essa è posta sotto la direzione di un direttore.
 
-stabilisce gli obiettivi strategici della FINMA e li sottopone per approvazione al Consiglio federale;
+<sup>2</sup>
 
-b.
+La direzione ha segnatamente i seguenti compiti:
 
-decide in merito agli affari di grande portata;
+- a. emana le decisioni conformemente al regolamento di organizzazione;
+- b. elabora le basi decisionali del consiglio di amministrazione e gli fa regolarmente rapporto, senza indugio in caso di eventi speciali;
+- c. adempie tutti i compiti che non sono assegnati a un altro organo.
 
-c.
+<sup>3</sup> Il regolamento di organizzazione disciplina i dettagli.
 
-emana le ordinanze delegate alla FINMA e adotta le circolari;
+###### Art. 11 Rappresentanza specialistica
 
-d.
+<sup>1</sup> La FINMA si articola in settori specialistici. Il regolamento di organizzazione disciplina i particolari.
 
-sorveglia la direzione;
+<sup>2</sup> Il Consiglio federale e il consiglio di amministrazione provvedono a un’adeguata rappresentanza dei diversi settori specialistici in seno al consiglio di amministrazione e alla direzione.
 
-e.
-
-istituisce una revisione interna e provvede ai controlli interni;
-
-f.
-
-allestisce il rapporto di gestione e lo sottopone per approvazione al Consiglio
-federale prima della sua pubblicazione;
-
-g.
-
-nomina il direttore, fatta salva l’approvazione da parte del Consiglio federale;
-
-h.
-
-nomina i membri della direzione;
-
-i.
-
-emana il regolamento di organizzazione e le direttive sull’attività informativa;
-
-j.
-
-approva il preventivo.
-
-2 Il consiglio di amministrazione è composto di sette a nove membri esperti, indipen-
-
-denti dagli assoggettati alla vigilanza. È nominato per una durata di quattro anni;
-ogni membro può essere rieletto due volte.
-3 Il Consiglio federale nomina il consiglio di amministrazione. Bada in tal ambito a
-
-un’adeguata rappresentanza dei due sessi. Designa il presidente e il vicepresidente
-del consiglio di amministrazione. Stabilisce inoltre le indennità. L’articolo 6a della
-legge del 24 marzo 200017 sul personale federale è applicabile per analogia.
-4 Il presidente non può svolgere un’altra attività economica, né ricoprire una carica
-
-federale o cantonale a meno che ciò sia nell’interesse dell’adempimento dei compiti
-della FINMA.
-5 Il Consiglio federale revoca i membri del consiglio di amministrazione e approva
-
-lo scioglimento dei rapporti di lavoro del direttore da parte del consiglio di amministrazione se le esigenze di esercizio della carica non sono più adempite.
-Art. 10
-
-Direzione
-
-1 La direzione è l’organo operativo. Essa è posta sotto la direzione di un direttore.
-2 La direzione ha segnatamente i seguenti compiti:
-
-17
-
-4
-
-a.
-
-emana le decisioni conformemente al regolamento di organizzazione;
-
-b.
-
-elabora le basi decisionali del consiglio di amministrazione e gli fa regolarmente rapporto, senza indugio in caso di eventi speciali;
-
-RS 172.220.1
-
-L sulla vigilanza dei mercati finanziari
-
-c.
-
-956.1
-
-adempie tutti i compiti che non sono assegnati a un altro organo.
-
-3 Il regolamento di organizzazione disciplina i dettagli.
-
-Art. 11
-
-Rappresentanza specialistica
-
-1 La FINMA si articola in settori specialistici. Il regolamento di organizzazione
-
-disciplina i particolari.
-2 Il Consiglio federale e il consiglio di amministrazione provvedono a un’adeguata
-
-rappresentanza dei diversi settori specialistici in seno al consiglio di amministrazione e alla direzione.
-Art. 12
-
-Ufficio di revisione
+###### Art. 12 Ufficio di revisione
 
 Il Controllo federale delle finanze è l’ufficio di revisione esterno e informa il consiglio di amministrazione e il Consiglio federale sul risultato delle sue verifiche.
-Art. 1318
 
-Personale
+###### Art. 13[^27] Personale
 
-1 La FINMA assume il suo personale conformemente al diritto pubblico.
-2 L’articolo 6a della legge del 24 marzo 200019 sul personale federale si applica per
+<sup>1</sup> La FINMA assume il suo personale conformemente al diritto pubblico.
 
-analogia.
-3 La previdenza professionale del personale è disciplinata dalla legislazione sulla
+<sup>2</sup> L’articolo 6*a*della legge del 24 marzo 2000[^28] sul personale federale si applica per analogia.
 
-Cassa pensioni della Confederazione.
-4 Il consiglio d’amministrazione disciplina mediante ordinanza:
+<sup>3</sup> La previdenza professionale del personale è disciplinata dalla legislazione sulla Cassa pensioni della Confederazione.
 
-a.
+<sup>4</sup>
 
-il rapporto di lavoro del personale, in particolare la retribuzione, le prestazioni accessorie, il tempo di lavoro, l’obbligo di fedeltà e la disdetta;
+Il consiglio d’amministrazione disciplina mediante ordinanza:
 
-b.
+- a. il rapporto di lavoro del personale, in particolare la retribuzione, le prestazioni accessorie, il tempo di lavoro, l’obbligo di fedeltà e la disdetta;
+- b. la composizione, la procedura di nomina e l’organizzazione dell’organo paritetico della cassa di previdenza della FINMA.
 
-la composizione, la procedura di nomina e l’organizzazione dell’organo
-paritetico della cassa di previdenza della FINMA.
+<sup>5</sup> Esso sottopone per approvazione l’ordinanza al Consiglio federale.
 
-5 Esso sottopone per approvazione l’ordinanza al Consiglio federale.
+###### Art. 13a[^29] Trattamento dei dati
 
-Art. 14
+<sup>1</sup>
 
-Segreto d’ufficio
+La FINMA tratta in forma cartacea o in uno o più sistemi d’informazione i dati del suo personale necessari per l’adempimento dei compiti previsti dalla presente legge, in particolare per:
 
-1 Il personale e gli organi sono obbligati a serbare il segreto sugli affari ufficiali.
-2 L’obbligo del segreto sussiste anche dopo la cessazione del rapporto di lavoro o
+- a. la costituzione, l’esecuzione e la cessazione dei rapporti di lavoro;
+- b. la gestione del personale e dei salari;
+- c. lo sviluppo del personale;
+- d. la valutazione delle prestazioni;
+- e. i provvedimenti d’integrazione in caso di malattia e infortunio.
 
-dell’appartenenza a un organo della FINMA.
-3 Senza l’accordo della FINMA, in caso di interrogatori e di procedimenti giudiziari
+<sup>2</sup>
 
-gli impiegati e i singoli organi della FINMA non possono esprimersi come parte,
-testimone o perito su accertamenti fatti nello svolgimento dei loro compiti e che si
-riferiscono ai loro compiti ufficiali.
+Può trattare, in quanto necessari all’adempimento dei compiti di cui al capoverso 1, i seguenti dati del suo personale, inclusi i dati personali degni di particolare protezione e i profili della personalità:
 
-18
-19
+- a. dati relativi alla persona;
+- b. dati sullo stato di salute con riferimento alla capacità al lavoro;
+- c. dati sulle prestazioni, sulle potenzialità e sullo sviluppo personale e professionale;
+- d. dati necessari nel quadro della collaborazione all’applicazione del diritto delle assicurazioni sociali;
+- e. atti procedurali e decisioni di autorità attinenti al lavoro.
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-RS 172.220.1
+<sup>3</sup>
 
-5
+Emana disposizioni di esecuzione concernenti:
 
-956.1
+- a. l’architettura, l’organizzazione e la gestione del sistema o dei sistemi d’informazione;
+- b. il trattamento dei dati, in particolare la raccolta, la conservazione, l’archiviazione e la distruzione degli stessi;
+- c. le autorizzazioni al trattamento dei dati;
+- d. le categorie di dati di cui al capoverso 2;
+- e. la protezione e la sicurezza dei dati.
 
-Vigilanza dei mercati finanziari
+###### Art. 14 Segreto d’ufficio
 
-4 Sono altresì soggette al segreto d’ufficio tutte le persone incaricate dalla FINMA
+<sup>1</sup> Il personale e gli organi sono obbligati a serbare il segreto sugli affari ufficiali.
 
-(incaricati di verifiche, incaricati d’inchieste, incaricati di risanamenti, liquidatori,
-amministratori).20
+<sup>2</sup> L’obbligo del segreto sussiste anche dopo la cessazione del rapporto di lavoro o dell’appartenenza a un organo della FINMA.
 
-Sezione 2: Finanziamento e gestione finanziaria
-Art. 15
+<sup>3</sup> Senza l’accordo della FINMA, in caso di interrogatori e di procedimenti giudiziari gli impiegati e i singoli organi della FINMA non possono esprimersi come parte, testimone o perito su accertamenti fatti nello svolgimento dei loro compiti e che si riferiscono ai loro compiti ufficiali.
 
-Finanziamento
+<sup>4</sup> Sono altresì soggette al segreto d’ufficio tutte le persone incaricate dalla FINMA (incaricati di verifiche, incaricati d’inchieste, incaricati di risanamenti, liquidatori, amministratori).[^30]
 
-1 La FINMA riscuote emolumenti per singole procedure di vigilanza e per presta-
+### Sezione 2: Finanziamento e gestione finanziaria
 
-zioni di servizi. Inoltre, per ambito di vigilanza, riscuote ogni anno dagli assoggettati
-alla vigilanza una tassa di vigilanza per i costi non coperti dagli emolumenti.
-2 La tassa di vigilanza è calcolata in funzione dei seguenti criteri:
+###### Art. 15 Finanziamento
 
-a.21 per gli assoggettati alla vigilanza secondo l’articolo 1a della legge dell’8 novembre 193422 sulle banche, secondo la legge del 24 marzo 199523 sulle
-borse e secondo la legge del 25 giugno 193024 sulle obbligazioni fondiarie
-sono determinanti la somma di bilancio e il volume dei valori trattati; per gli
-assoggettati alla vigilanza secondo l’articolo 1b della legge sulle banche sono determinanti la somma di bilancio e il reddito lordo;
-abis.25 per gli assoggettati alla vigilanza in virtù della legge del 19 giugno 201526
-sull’infrastruttura finanziaria sono determinanti la somma di bilancio e il
-volume dei valori trattati oppure, se non vengono trattati valori, il reddito
-lordo;
+<sup>1</sup> La FINMA riscuote emolumenti per singole procedure di vigilanza e per prestazioni di servizi. Inoltre, per ambito di vigilanza, riscuote ogni anno dagli assoggettati alla vigilanza una tassa di vigilanza per i costi non coperti dagli emolumenti.
 
-20
+<sup>2</sup>
 
-21
-22
-23
-24
-25
-26
-27
-28
+La tassa di vigilanza è calcolata in funzione dei seguenti criteri:
 
-6
+- a.[^31] ...
+- a<sup>bis</sup>.[^32] per gli assoggettati alla vigilanza secondo l’articolo 1*a* della legge dell’8 novembre 1934[^33] sulle banche, secondo l’articolo 2 capoverso 1 lettera e della legge del 15 giugno 2018<sup>[^34]</sup> sugli istituti finanziari e secondo la legge del 25 giugno 1930[^35] sulle obbligazioni fondiarie sono determinanti la somma di bilancio e il volume dei valori trattati; per gli assoggettati alla vigilanza secondo l’articolo 2 capoverso 1 lettere c e d della legge sugli istituti finanziari sono determinanti l’entità del patrimonio gestito, il reddito lordo e le dimensioni aziendali; per gli assoggettati alla vigilanza secondo l’articolo 1*b* della legge sulle banche sono determinanti la somma di bilancio e il reddito lordo;
+- a<sup>ter</sup>.[^36] per gli assoggettati alla vigilanza in virtù della legge del 19 giugno 2015[^37] sull’infrastruttura finanziaria sono determinanti la somma di bilancio e il volume dei valori trattati oppure, se non vengono trattati valori, il reddito lordo;
+- b. per gli assoggettati alla vigilanza in virtù della legge del 23 giugno 2006[^38] sugli investimenti collettivi sono determinanti l’entità del patrimonio gestito, il reddito lordo e le dimensioni aziendali;
+- c. per un’impresa di assicurazione ai sensi della legge del 17 dicembre 2004[^39] sulla sorveglianza degli assicuratori è determinante la sua quota di partecipazione al volume complessivo di premi incassati da tutte le imprese di assicurazione; per gli intermediari d’assicurazioni ai sensi dell’articolo 43 capoverso 1 della legge del 17 dicembre 2004 sulla sorveglianza degli assicuratori sono determinanti il loro numero e loro dimensioni aziendali;
+- d.[^40] per gli organismi di autodisciplina ai sensi della legge del 10 ottobre 1997[^41] sul riciclaggio di denaro sono determinanti il reddito lordo e il numero di membri;
+- e.[^42] per un organismo di vigilanza secondo il titolo terzo è determinante la quota degli assoggettati alla sua vigilanza rispetto al numero complessivo degli assoggettati alla vigilanza di tutti gli organismi di vigilanza; la tassa di vigilanza copre anche le spese della FINMA causate dagli assoggettati alla vigilanza che non sono coperte dagli emolumenti.
 
-b.
+<sup>3</sup> Il Consiglio federale può disporre che la tassa di vigilanza sia suddivisa in una tassa fissa di base e in una tassa variabile supplementare.
 
-per gli assoggettati alla vigilanza in virtù della legge del 23 giugno 200627
-sugli investimenti collettivi sono determinanti l’entità del patrimonio gestito,
-il reddito lordo e le dimensioni aziendali;
+<sup>4</sup>
 
-c.
+Il Consiglio federale disciplina i dettagli, segnatamente:
 
-per un’impresa di assicurazione ai sensi della legge del 17 dicembre 200428
-sulla sorveglianza degli assicuratori è determinante la sua quota di partecipazione al volume complessivo di premi incassati da tutte le imprese di assicurazione; per gli intermediari d’assicurazioni ai sensi dell’articolo 43 capoverso 1 della legge del 17 dicembre 2004 sulla sorveglianza degli assicuratori sono determinanti il loro numero e loro dimensioni aziendali;
+- a. le basi di calcolo;
+- b. gli ambiti di vigilanza ai sensi del capoverso 1; e
+- c. la ripartizione tra gli ambiti di vigilanza dei costi da finanziare mediante la tassa di vigilanza.
 
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Nuovo testo giusta il n. II 16 dell’all. alla LF del 15 giu. 2018 sugli istituti finanziari, in
-vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
-RS 952.0
-RS 954.1
-RS 211.423.4
-Introdotta dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-RS 958.1
-RS 951.31
-RS 961.01
-
-L sulla vigilanza dei mercati finanziari
-
-d.
-
-956.1
-
-per gli organismi di autodisciplina ai sensi della legge del 10 ottobre 199729
-sul riciclaggio di denaro sono determinanti il reddito lordo e il numero di
-membri; per gli intermediari finanziari direttamente sottoposti alla FINMA
-ai sensi dell’articolo 2 capoverso 3 della legge del 10 ottobre 1997 sul riciclaggio di denaro sono determinanti il reddito lordo e le dimensioni aziendali;
-
-e.30 ...
-3 Il Consiglio federale può disporre che la tassa di vigilanza sia suddivisa in una
-
-tassa fissa di base e in una tassa variabile supplementare.
-4 Il Consiglio federale disciplina i dettagli, segnatamente:
-
-a.
-
-le basi di calcolo;
-
-b.
-
-gli ambiti di vigilanza ai sensi del capoverso 1; e
-
-c.
-
-la ripartizione tra gli ambiti di vigilanza dei costi da finanziare mediante la
-tassa di vigilanza.
-
-Art. 16
-
-Riserve
+###### Art. 16 Riserve
 
 Per svolgere la sua attività di vigilanza la FINMA costituisce entro un congruo termine riserve in volume pari al suo preventivo annuale.
-Art. 17
 
-Tesoreria
+###### Art. 17 Tesoreria
 
-1 L’Amministrazione federale delle finanze gestisce le liquidità della FINMA nel
+<sup>1</sup> L’Amministrazione federale delle finanze gestisce le liquidità della FINMA nel quadro della sua tesoreria centrale.
 
-quadro della sua tesoreria centrale.
-2 Per garantirne la disponibilità di pagamento, essa concede alla FINMA mutui alle
+<sup>2</sup> Per garantirne la disponibilità di pagamento, essa concede alla FINMA mutui alle condizioni di mercato.
 
-condizioni di mercato.
-3 L’Amministrazione federale delle finanze e la FINMA convengono i dettagli di
+<sup>3</sup> L’Amministrazione federale delle finanze e la FINMA convengono i dettagli di questa collaborazione.
 
-questa collaborazione.
-Art. 18
+###### Art. 18 Rendiconto
 
-Rendiconto
+<sup>1</sup> Il rendiconto della FINMA espone integralmente lo stato patrimoniale, finanziario e di reddito.
 
-1 Il rendiconto della FINMA espone integralmente lo stato patrimoniale, finanziario
+<sup>2</sup> Esso segue i principi generali dell’essenzialità, della comprensibilità, della continuità e dell’espressione al lordo e si orienta su standard riconosciuti universalmente.
 
-e di reddito.
-2 Esso segue i principi generali dell’essenzialità, della comprensibilità, della conti-
+<sup>3</sup> Le norme di allibramento a bilancio e di valutazione derivate dai principi di rendiconto devono essere rese pubbliche.
 
-nuità e dell’espressione al lordo e si orienta su standard riconosciuti universalmente.
-3 Le norme di allibramento a bilancio e di valutazione derivate dai principi di rendi-
+###### Art. 19 Responsabilità
 
-conto devono essere rese pubbliche.
+<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità della FINMA, dei suoi organi, del suo personale e delle persone da essa incaricate è disciplinata dalla legge del 14 marzo 1958[^43] sulla responsabilità.[^44]
 
-29
-30
+<sup>2</sup>
 
-RS 955.0
-Abrogata dal n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle
-imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073;
-FF 2013 5901).
+La FINMA e le persone da essa incaricate sono responsabili soltanto se:
 
-7
+- a. hanno violato importanti doveri d’ufficio; e
+- b. i danni non sono riconducibili a violazioni di obblighi da parte di una persona sottoposta a vigilanza.
 
-956.1
+###### Art. 20 Esenzione fiscale
 
-Vigilanza dei mercati finanziari
+<sup>1</sup> La FINMA è esentata da qualsiasi imposta della Confederazione, dei Cantoni e dei Comuni.
 
-Art. 19
+<sup>2</sup>
 
-Responsabilità
+È fatta salva la legislazione federale in materia di:
 
-1 Fatto salvo il capoverso 2, la responsabilità della FINMA, dei suoi organi, del suo
+- a. imposta sul valore aggiunto;
+- b. imposta preventiva;
+- c. tasse di bollo.
 
-personale e delle persone da essa incaricate è disciplinata dalla legge del 14 marzo
-195831 sulla responsabilità.32
-2 La FINMA e le persone da essa incaricate sono responsabili soltanto se:
+### Sezione 3: Indipendenza e vigilanza
 
-a.
+###### Art. 21
 
-hanno violato importanti doveri d’ufficio; e
+<sup>1</sup> La FINMA esercita la sua attività di vigilanza in modo autonomo e indipendente.
 
-b.
+<sup>2</sup> Essa discute almeno una volta all’anno con il Consiglio federale la strategia della sua attività di vigilanza nonché questioni attuali di politica della piazza finanziaria.
 
-i danni non sono riconducibili a violazioni di obblighi da parte di una persona sottoposta a vigilanza.
+<sup>3</sup> Essa corrisponde con il Consiglio federale per il tramite del DFF.
 
-Art. 20
+<sup>4</sup> Le Camere federali esercitano l’alta vigilanza.
 
-Esenzione fiscale
+### Sezione 4: Informazione del pubblico e trattamento dei dati
 
-1 La FINMA è esentata da qualsiasi imposta della Confederazione, dei Cantoni e dei
+###### Art. 22 Informazione del pubblico
 
-Comuni.
-2 È fatta salva la legislazione federale in materia di:
+<sup>1</sup> La FINMA informa almeno una volta all’anno il pubblico sulle sue attività e prassi di vigilanza.
 
-a.
+<sup>2</sup>
 
-imposta sul valore aggiunto;
+Essa non informa su singoli procedimenti eccetto che ve ne sia speciale necessità dal profilo della legislazione in materia di vigilanza, segnatamente se l’informazione è necessaria:
 
-b.
+- a. alla protezione dei partecipanti al mercato o degli assoggettati alla vigilanza;
+- b. alla rettifica di informazioni false o fallaci; oppure
+- c. alla tutela della reputazione della piazza finanziaria svizzera.
 
-imposta preventiva;
+<sup>3</sup> Se ha informato in merito a un procedimento, la FINMA informa senza indugio anche sulla relativa archiviazione. Può prescinderne su richiesta dell’interessato.
 
-c.
+<sup>4</sup> Nell’ambito della sua attività informativa complessiva, la FINMA tiene conto dei diritti della personalità degli interessati. La pubblicazione di dati personali può essere effettuata in forma elettronica o a stampa.
 
-tasse di bollo.
+###### Art. 23 Trattamento dei dati ed elenco pubblico
 
-Sezione 3: Indipendenza e vigilanza
-Art. 21
-1 La FINMA esercita la sua attività di vigilanza in modo autonomo e indipendente.
-2 Essa discute almeno una volta all’anno con il Consiglio federale la strategia della
+<sup>1</sup> Nell’ambito della vigilanza ai sensi della presente legge e delle leggi sui mercati finanziari, la FINMA tratta dati personali, compresi dati personali degni di particolare protezione e profili della personalità. Essa disciplina i dettagli.
 
-sua attività di vigilanza nonché questioni attuali di politica della piazza finanziaria.
-3 Essa corrisponde con il Consiglio federale per il tramite del Dipartimento federale
+<sup>2</sup> La FINMA tiene un elenco degli assoggettati alla vigilanza. L’elenco è accessibile in forma elettronica al pubblico.
 
-delle finanze.
-4 Le Camere federali esercitano l’alta vigilanza.
+## Capitolo 3: Strumenti di vigilanza
 
-Sezione 4: Informazione del pubblico e trattamento dei dati
-Art. 22
+### Sezione 1: Verifica (audit)
 
-Informazione del pubblico
+###### Art. 24[^45] Principio
 
-1 La FINMA informa almeno una volta all’anno il pubblico sulle sue attività e prassi
+<sup>1</sup>
 
-di vigilanza.
+La FINMA può effettuare le verifiche degli assoggettati alla vigilanza, conformemente alle leggi sui mercati finanziari (art. 1 cpv. 1), direttamente o per il tramite di:
 
-31
-32
+- a. società di audit incaricate dagli assoggettati alla vigilanza e abilitate dall’Autorità federale di sorveglianza dei revisori ai sensi dell’articolo 9*a* della legge del 16 dicembre 2005[^46] sui revisori; o
+- b. incaricati di verifiche conformemente all’articolo 24*a*.
 
-8
+<sup>2</sup> La verifica si concentra in particolare sui rischi che l’assoggettato alla vigilanza può far correre ai creditori, agli investitori, agli assicurati e alla funzionalità dei mercati finanziari. Per quanto possibile occorre evitare i doppioni in ambito di verifica.
 
-RS 170.32
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
+<sup>3</sup> Per la tutela del segreto da parte delle società di audit si applica per analogia l’articolo 730*b* capoverso 2 del Codice delle obbligazioni[^47].
 
-L sulla vigilanza dei mercati finanziari
+<sup>4</sup> Il Consiglio federale disciplina le linee fondamentali del contenuto e dello svolgimento della verifica secondo il capoverso 1 lettera a, come pure la forma del rendiconto. Esso può autorizzare la FINMA a emanare disposizioni di esecuzione negli ambiti tecnici.
 
-956.1
+<sup>5</sup> I costi della verifica sono a carico degli assoggettati alla vigilanza.
 
-2 Essa non informa su singoli procedimenti eccetto che ve ne sia speciale necessità
+###### Art. 24a[^48] Incaricati di verifiche
 
-dal profilo della legislazione in materia di vigilanza, segnatamente se l’informazione
-è necessaria:
-a.
+<sup>1</sup> La FINMA può incaricare uno specialista indipendente di eseguire verifiche presso assoggettati alla vigilanza.
 
-alla protezione dei partecipanti al mercato o degli assoggettati alla vigilanza;
+<sup>2</sup> Definisce nella decisione di nomina i compiti dell’incaricato della verifica.
 
-b.
+<sup>3</sup> I costi dell’incaricato della verifica sono a carico degli assoggettati alla vigilanza.
 
-alla rettifica di informazioni false o fallaci; oppure
+###### Art. 25[^49] Obblighi degli assoggettati alla vigilanza oggetto di una verifica
 
-c.
+<sup>1</sup> L’assoggettato alla vigilanza fornisce alla società di audit designata o all’incaricato dalla FINMA tutte le informazioni e i documenti necessari per l’adempimento dei loro compiti.
 
-alla tutela della reputazione della piazza finanziaria svizzera.
+<sup>2</sup> L’assoggettato alla vigilanza informa la FINMA sulla designazione di una società di audit.
 
-3 Se ha informato in merito a un procedimento, la FINMA informa senza indugio
+###### Art. 26[^50]
 
-anche sulla relativa archiviazione. Può prescinderne su richiesta dell’interessato.
-4 Nell’ambito della sua attività informativa complessiva, la FINMA tiene conto dei
+###### Art. 27 Rendiconto e provvedimenti
 
-diritti della personalità degli interessati. La pubblicazione di dati personali può
-essere effettuata in forma elettronica o a stampa.
-Art. 23
+<sup>1</sup> La società di audit presenta alla FINMA un rapporto sulle sue verifiche. La società di audit mette il rapporto a disposizione dell’organo di direzione supremo dell’assoggettato sottoposto a vigilanza.[^51]
 
-Trattamento dei dati ed elenco pubblico
+<sup>2</sup> Se constata violazioni delle disposizioni legali in materia di vigilanza o altre irregolarità, la società di audit impartisce alla persona sottoposta a vigilanza un congruo termine per il ripristino della situazione conforme. In caso di inosservanza del termine, ne informa la FINMA.
 
-1 Nell’ambito della vigilanza ai sensi della presente legge e delle leggi sui mercati
+<sup>3</sup> In caso di gravi violazioni delle disposizioni legali in materia di vigilanza e di gravi irregolarità la società di audit ne informa senza indugio la FINMA.
 
-finanziari, la FINMA tratta dati personali, compresi dati personali degni di particolare protezione e profili della personalità. Essa disciplina i dettagli.
-2 La FINMA tiene un elenco degli assoggettati alla vigilanza. L’elenco è accessibile
+###### Art. 28 Vigilanza sulle società di audit
 
-in forma elettronica al pubblico.
+<sup>1</sup> ...[^52]
 
-Capitolo 3: Strumenti di vigilanza
-Sezione 1: Verifica (audit)
-Art. 2433
+<sup>2</sup> La FINMA e l’Autorità federale di sorveglianza dei revisori si scambiano tutte le informazioni e i documenti di cui hanno bisogno per applicare la rispettiva legislazione.[^53]
 
-Principio
+###### Art. 28a[^54] Scelta e cambiamento della società di audit
 
-1 La FINMA può effettuare le verifiche degli assoggettati alla vigilanza, conforme-
+<sup>1</sup> Per la verifica nel quadro di una procedura di autorizzazione e per le altre verifiche devono essere incaricate due diverse società di audit.
 
-mente alle leggi sui mercati finanziari (art. 1 cpv. 1), direttamente o per il tramite di:
-a.
+<sup>2</sup> In casi motivati la FINMA può esigere che l’assoggettato alla vigilanza cambi la società di audit.
 
-società di audit incaricate dagli assoggettati alla vigilanza e abilitate dall’Autorità federale di sorveglianza dei revisori ai sensi dell’articolo 9a della
-legge del 16 dicembre 200534 sui revisori; o
+<sup>3</sup> Prima di ordinare un cambiamento secondo il capoverso 2 la FINMA informa l’Autorità federale di sorveglianza dei revisori.
 
-b.
+### Sezione 2: Altri strumenti di vigilanza
 
-incaricati di verifiche conformemente all’articolo 24a.
+###### Art. 29 Obbligo d’informazione e di notifica
 
-2 La verifica si concentra in particolare sui rischi che l’assoggettato alla vigilanza
+<sup>1</sup> Gli assoggettati alla vigilanza, le loro società di audit e i loro uffici di revisione, nonché le persone e imprese che detengono una partecipazione qualificata o determinante ad assoggettati alla vigilanza devono fornire alla FINMA tutte le informazioni e i documenti necessari per l’adempimento dei suoi compiti.
 
-può far correre ai creditori, agli investitori, agli assicurati e alla funzionalità dei mercati finanziari. Per quanto possibile occorre evitare i doppioni in ambito di verifica.
-3 Per la tutela del segreto da parte delle società di audit si applica per analogia
+<sup>2</sup> Gli assoggettati alla vigilanza e le società di audit che eseguono verifiche presso di loro devono inoltre notificare senza indugio alla FINMA tutti gli eventi di grande importanza ai fini della vigilanza.[^55]
 
-l’articolo 730b capoverso 2 del Codice delle obbligazioni35.
+###### Art. 30 Avviso di avvio di un procedimento
 
-33
+Se avvia un procedimento perché vi sono indizi di violazione di disposizioni legali in materia di vigilanza la FINMA ne avvisa le parti.
 
-34
-35
+###### Art. 31 Ripristino della situazione conforme
 
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-RS 221.302
-RS 220
+<sup>1</sup> La FINMA provvede al ripristino della situazione conforme se una persona sottoposta a vigilanza viola le disposizioni della presente legge o di una legge sui mercati finanziari oppure se esistono altre irregolarità.
 
-9
+<sup>2</sup> Se i diritti dei clienti risultano minacciati, la FINMA può obbligare la persona sottoposta a vigilanza a prestare garanzie.[^56]
 
-956.1
+###### Art. 32 Decisione di accertamento ed esecuzione sostitutiva[^57]
 
-Vigilanza dei mercati finanziari
+<sup>1</sup> La FINMA può emanare una decisione di accertamento se dal procedimento risulta che la persona sottoposta a vigilanza ha violato gravemente disposizioni legali in materia di vigilanza e se non devono essere presi provvedimenti per il ripristino della situazione conforme.
 
-4 Il Consiglio federale disciplina le linee fondamentali del contenuto e dello svolgi-
+<sup>2</sup> Se una decisione esecutoria della FINMA rimane disattesa nonostante diffida, la FINMA può, a spese della parte inadempiente, eseguire essa stessa l’operazione ordinata o farla eseguire da terzi.[^58]
 
-mento della verifica secondo il capoverso 1 lettera a, come pure la forma del rendiconto. Esso può autorizzare la FINMA a emanare disposizioni di esecuzione negli
-ambiti tecnici.
-5 I costi della verifica sono a carico degli assoggettati alla vigilanza.
+###### Art. 33 Divieto di esercizio della professione
 
-Art. 24a36
+<sup>1</sup> Se constata una grave violazione delle disposizioni legali in materia di vigilanza, la FINMA può vietare al responsabile l’esercizio di un’attività dirigente presso una persona sottoposta a vigilanza.
 
-Incaricati di verifiche
+<sup>2</sup> Il divieto di esercizio della professione può essere ordinato per una durata massima di cinque anni.
 
-1 La FINMA può incaricare uno specialista indipendente di eseguire verifiche presso
+###### Art. 33a[^59] Divieto di esercizio dell’attività
 
-assoggettati alla vigilanza.
-2 Definisce nella decisione di nomina i compiti dell’incaricato della verifica.
-3 I costi dell’incaricato della verifica sono a carico degli assoggettati alla vigilanza.
+<sup>1</sup>
 
-Art. 2537
+La FINMA può vietare temporaneamente o, in caso di recidiva, durevolmente alle seguenti persone l’esercizio dell’attività di negoziazione di strumenti finanziari o di consulente alla clientela se esse violano gravemente le disposizioni delle leggi sui mercati finanziari, le disposizioni di esecuzione o le prescrizioni interne:
 
-Obblighi degli assoggettati alla vigilanza oggetto di una verifica
+- a. i collaboratori di un assoggettato alla vigilanza responsabili della negoziazione di strumenti finanziari;
+- b. i collaboratori di un assoggettato alla vigilanza che esercitano l’attività di consulente alla clientela.
 
-1 L’assoggettato alla vigilanza fornisce alla società di audit designata o all’incaricato
+<sup>2</sup> Se il divieto comprende un’attività nell’ambito della vigilanza esercitata da un organismo di vigilanza, quest’ultimo è informato della decisione.
 
-dalla FINMA tutte le informazioni e i documenti necessari per l’adempimento dei
-loro compiti.
-2 L’assoggettato alla vigilanza informa la FINMA sulla designazione di una società
+###### Art. 34 Pubblicazione di una decisione in materia di vigilanza
 
-di audit.
-Art. 2638
-Art. 27
+<sup>1</sup> In caso di grave violazione delle disposizioni legali in materia di vigilanza, ad avvenuto giudicato la FINMA può pubblicare in forma elettronica o a stampa la sua decisione finale con l’indicazione dei dati personali.
 
-Rendiconto e provvedimenti
+<sup>2</sup> La pubblicazione deve essere ordinata nella decisione stessa.
 
-1 La società di audit presenta alla FINMA un rapporto sulle sue verifiche. La socie-
+###### Art. 35 Confisca
 
-tà di audit mette il rapporto a disposizione dell’organo di direzione supremo
-dell’assoggettato sottoposto a vigilanza.39
-2 Se constata violazioni delle disposizioni legali in materia di vigilanza o altre irre-
+<sup>1</sup> La FINMA può confiscare l’utile che una persona sottoposta a vigilanza o un responsabile con funzioni dirigenti ha realizzato violando gravemente disposizioni legali in materia di vigilanza.
 
-golarità, la società di audit impartisce alla persona sottoposta a vigilanza un congruo
-termine per il ripristino della situazione conforme. In caso di inosservanza del termine, ne informa la FINMA.
-3 In caso di gravi violazioni delle disposizioni legali in materia di vigilanza e di
+<sup>2</sup> Questa norma si applica per analogia se la persona sottoposta a vigilanza o un responsabile con funzioni dirigenti ha evitato una perdita violando gravemente disposizioni legali in materia di vigilanza.
 
-gravi irregolarità la società di audit ne informa senza indugio la FINMA.
-36
+<sup>3</sup> Se l’entità dei valori patrimoniali da confiscare non può essere accertata o lo può essere soltanto con un dispendio sproporzionato, la FINMA può effettuare una stima.
 
-37
+<sup>4</sup> Il diritto di confisca si prescrive in sette anni.
 
-38
+<sup>5</sup> La confisca penale ai sensi degli articoli 70–72 del Codice penale[^60] ha il primato sulla confisca di cui alla presente disposizione.
 
-39
+<sup>6</sup> I valori patrimoniali confiscati sono devoluti alla Confederazione, sempreché non debbano essere versati alle persone lese.
 
-10
+###### Art. 36 Incaricato dell’inchiesta
 
-Introdotto dal n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
-sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Abrogato dal n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle
-imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073;
-FF 2013 5901).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
+<sup>1</sup> La FINMA può incaricare uno specialista indipendente (incaricato dell’inchiesta) di accertare la fattispecie rilevante presso una persona sottoposta a vigilanza o di attuare i provvedimenti fondati sulla legislazione in materia di vigilanza da essa ordinati.
 
-L sulla vigilanza dei mercati finanziari
+<sup>2</sup> La FINMA definisce nella decisione di nomina i compiti dell’incaricato dell’inchiesta. Essa stabilisce in quale misura l’incaricato dell’inchiesta deve agire al posto degli organi della persona sottoposta a vigilanza.
 
-Art. 28
+<sup>3</sup> Gli assoggettati alla vigilanza devono garantire l’accesso ai loro locali all’incaricato dell’inchiesta e fornirgli tutte le informazioni e i documenti necessari all’adempimento dei suoi compiti.
 
-956.1
+<sup>4</sup> I costi dell’incaricato dell’inchiesta sono a carico della persona sottoposta a vigilanza. Su ordine della FINMA la persona sottoposta a vigilanza versa un anticipo dei costi.
 
-Vigilanza sulle società di audit
+###### Art. 37 Revoca dell’autorizzazione, del riconoscimento o dell’abilitazione[^61]
 
-1 ...40
-2 La FINMA e l’Autorità federale di sorveglianza dei revisori si scambiano tutte le
+<sup>1</sup> La FINMA revoca l’autorizzazione, il riconoscimento o l’abilitazione se la persona sottoposta a vigilanza non adempie più le condizioni di esercizio dell’attività o viola gravemente le disposizioni legali in materia di vigilanza.[^62]
 
-informazioni e i documenti di cui hanno bisogno per applicare la rispettiva legislazione.41
-Art. 28a42
+<sup>2</sup> Con la revoca la persona sottoposta a vigilanza perde il diritto di esercitare l’attività. Le ulteriori conseguenze della revoca sono disciplinate dalle pertinenti leggi sui mercati finanziari.
 
-Scelta e cambiamento della società di audit
+<sup>3</sup> Tali conseguenze si applicano per analogia se la persona sottoposta a vigilanza esercita la sua attività senza autorizzazione, riconoscimento, abilitazione o registrazione.
 
-1 Per la verifica nel quadro di una procedura di autorizzazione e per le altre verifiche
+### Sezione 3: Collaborazione con le autorità svizzere
 
-devono essere incaricate due diverse società di audit.
-2 In casi motivati la FINMA può esigere che l’assoggettato alla vigilanza cambi la
+###### Art. 38 Autorità penali
 
-società di audit.
-3 Prima di ordinare un cambiamento secondo il capoverso 2 la FINMA informa
+<sup>1</sup> La FINMA e la competente autorità di perseguimento penale si scambiano le informazioni necessarie all’adempimento dei compiti nell’ambito della loro collaborazione. Esse utilizzano le informazioni ricevute esclusivamente per adempiere i loro compiti.[^63]
 
-l’Autorità federale di sorveglianza dei revisori.
+<sup>2</sup> Esse coordinano le inchieste per quanto possibile e necessario.
 
-Sezione 2: Altri strumenti di vigilanza
-Art. 29
+<sup>3</sup> La FINMA informa le competenti autorità di perseguimento penale se ha conoscenza di crimini e delitti di diritto comune, nonché di infrazioni alla presente legge e alle leggi sui mercati finanziari.
 
-Obbligo d’informazione e di notifica
+###### Art. 39[^64] Altre autorità nazionali
 
-1 Gli assoggettati alla vigilanza, le loro società di audit e i loro uffici di revisione,
+<sup>1</sup> La FINMA è autorizzata a trasmettere ad altre autorità svizzere di vigilanza e alla Banca nazionale svizzera le informazioni non accessibili al pubblico di cui esse necessitano per adempiere i loro compiti.
 
-nonché le persone e imprese che detengono una partecipazione qualificata o determinante ad assoggettati alla vigilanza devono fornire alla FINMA tutte le informazioni
-e i documenti necessari per l’adempimento dei suoi compiti.
-2 Gli assoggettati alla vigilanza e le società di audit che eseguono verifiche presso di
+<sup>1bis</sup> La FINMA e l’autorità di vigilanza secondo la legge del 26 settembre 2014[^65] sulla vigilanza sull’assicurazione malattie coordinano le loro attività di vigilanza. Si informano reciprocamente non appena abbiano notizia di eventi significativi per l’altra autorità di vigilanza.[^66]
 
-loro devono inoltre notificare senza indugio alla FINMA tutti gli eventi di grande
-importanza ai fini della vigilanza.43
-Art. 30
+<sup>2</sup> La FINMA può inoltre scambiare con il DFF informazioni non accessibili al pubblico relative a determinati partecipanti al mercato finanziario, se questo concorre a preservare la stabilità del sistema finanziario.[^67]
 
-Avviso di avvio di un procedimento
+###### Art. 40 Motivi di rifiuto
 
-Se avvia un procedimento perché vi sono indizi di violazione di disposizioni legali
-in materia di vigilanza la FINMA ne avvisa le parti.
+La FINMA può rifiutarsi di comunicare informazioni non accessibili al pubblico e di trasmettere atti alle autorità di perseguimento penale e ad altre autorità svizzere se:
 
-40
+- a. le informazioni e gli atti servono unicamente alla formazione interna dell’opinione;
+- b. la loro comunicazione o trasmissione potrebbe pregiudicare un procedimento in corso o l’adempimento dei suoi compiti;
+- c. la loro comunicazione o trasmissione è incompatibile con gli obiettivi della vigilanza sui mercati finanziari o con lo scopo della medesima.
 
-41
+###### Art. 41 Controversie
 
-42
+Il Tribunale amministrativo federale statuisce a richiesta di una delle autorità interessate sulle divergenze d’opinione in materia di collaborazione tra la FINMA da un canto e le autorità di perseguimento penale o altre autorità svizzere dall’altro.
 
-43
+###### Art. 41a[^68] Notificazione delle sentenze
 
-Abrogato dal n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle
-imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073;
-FF 2013 5901).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Introdotto dal n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
-sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
+<sup>1</sup> I tribunali civili cantonali e il Tribunale federale notificano gratuitamente alla FINMA copia integrale delle sentenze pronunciate nelle controversie tra gli assoggettati alla vigilanza e i creditori, gli investitori o gli assicurati.
 
-11
+<sup>2</sup> La FINMA inoltra all’organismo di vigilanza le sentenze che riguardano gli assoggettati alla vigilanza di quest’ultimo.
 
-956.1
-Art. 31
+### Sezione 4: Collaborazione con servizi esteri[^69]
 
-Vigilanza dei mercati finanziari
+###### Art. 42[^70] Assistenza amministrativa
 
-Ripristino della situazione conforme
+<sup>1</sup> La FINMA può chiedere alle autorità estere di vigilanza sui mercati finanziari informazioni per l’esecuzione delle leggi sui mercati finanziari.
 
-La FINMA provvede al ripristino della situazione conforme se una persona sottoposta a vigilanza viola le disposizioni della presente legge o di una legge sui mercati
-finanziari oppure se esistono altre irregolarità.
-Art. 32
+<sup>2</sup>
 
-Decisione di accertamento
+La FINMA può trasmettere alle autorità estere di vigilanza sui mercati finanziari informazioni non accessibili al pubblico soltanto se:
 
-La FINMA può emanare una decisione di accertamento se dal procedimento risulta
-che la persona sottoposta a vigilanza ha violato gravemente disposizioni legali in
-materia di vigilanza e se non devono essere presi provvedimenti per il ripristino
-della situazione conforme.
-Art. 33
+- a. tali informazioni sono utilizzate esclusivamente per l’esecuzione delle leggi sui mercati finanziari oppure sono ritrasmesse a tale scopo ad altre autorità, tribunali od organi;
+- b. le autorità richiedenti sono vincolate al segreto d’ufficio o al segreto professionale, ferme restando le prescrizioni sulla pubblicità dei procedimenti e l’informazione del pubblico su simili procedimenti.
 
-Divieto di esercizio della professione
+<sup>3</sup> I capoversi 1 e 2 si applicano per analogia allo scambio di informazioni non accessibili al pubblico tra la FINMA e le autorità, i tribunali e gli organi esteri coinvolti nel risanamento e nella risoluzione delle crisi di titolari dell’autorizzazione.
 
-1 Se constata una grave violazione delle disposizioni legali in materia di vigilanza, la
+<sup>4</sup> L’assistenza amministrativa è prestata sollecitamente. La FINMA tiene conto del principio di proporzionalità. Non è ammessa la trasmissione di informazioni concernenti persone manifestamente non implicate.
 
-FINMA può vietare al responsabile l’esercizio di un’attività dirigente presso una
-persona sottoposta a vigilanza.
-2 Il divieto di esercizio della professione può essere ordinato per una durata massima
+<sup>5</sup> D’intesa con l’Ufficio federale di giustizia, la FINMA può permettere che le informazioni trasmesse siano comunicate alle autorità penali per uno scopo diverso da quello previsto nel capoverso 2 lettera a, a condizione che l’assistenza giudiziaria in materia penale non sia esclusa.
 
-di cinque anni.
-Art. 34
+###### Art. 42a[^71] Procedura di assistenza amministrativa
 
-Pubblicazione di una decisione in materia di vigilanza
+<sup>1</sup> Se non è ancora in possesso delle informazioni da trasmettere, la FINMA può esigerle dal suo detentore. Le persone informate sui fatti possono rifiutare l’interrogatorio conformemente all’articolo 16 della legge federale del 20 dicembre 1968[^72] sulla procedura amministrativa.
 
-1 In caso di grave violazione delle disposizioni legali in materia di vigilanza, ad
+<sup>2</sup> Se le informazioni che la FINMA deve trasmettere riguardano singoli clienti si applica la legge federale del 20 dicembre 1968 sulla procedura amministrativa, fatti salvi i capoversi 3–6.
 
-avvenuto giudicato la FINMA può pubblicare in forma elettronica o a stampa la sua
-decisione finale con l’indicazione dei dati personali.
-2 La pubblicazione deve essere ordinata nella decisione stessa.
+<sup>3</sup> La FINMA può negare la consultazione della corrispondenza con le autorità estere. È fatto salvo l’articolo 28 della legge federale del 20 dicembre 1968 sulla procedura amministrativa.
 
-Art. 35
+<sup>4</sup> In via eccezionale, la FINMA può prescindere dall’informare i clienti interessati prima della trasmissione di informazioni se ciò vanificherebbe lo scopo dell’assistenza amministrativa e l’adempimento efficace dei compiti dell’autorità richiedente. In questi casi i clienti interessati devono essere informati a posteriori.
 
-Confisca
+<sup>5</sup> Nei casi di cui al capoverso 4 la FINMA informa del differimento dell’informazione i detentori delle informazioni e le autorità che sono a conoscenza della richiesta. Fino al momento dell’informazione a posteriori, i detentori e le autorità non possono informare i clienti in merito alla richiesta.
 
-1 La FINMA può confiscare l’utile che una persona sottoposta a vigilanza o un
+<sup>6</sup> Il cliente può impugnare entro dieci giorni al Tribunale amministrativo federale la decisione della FINMA concernente la trasmissione di informazioni a un’autorità estera di vigilanza sui mercati finanziari. L’articolo 22*a* della legge federale del 20 dicembre 1968 sulla procedura amministrativa non è applicabile. Nei casi di cui al capoverso 4 può essere chiesto unicamente l’accertamento dell’illiceità.
 
-responsabile con funzioni dirigenti ha realizzato violando gravemente disposizioni
-legali in materia di vigilanza.
-2 Questa norma si applica per analogia se la persona sottoposta a vigilanza o un
+###### Art. 42b[^73] Collaborazione con organizzazioni e organismi internazionali
 
-responsabile con funzioni dirigenti ha evitato una perdita violando gravemente
-disposizioni legali in materia di vigilanza.
-3 Se l’entità dei valori patrimoniali da confiscare non può essere accertata o lo può
+<sup>1</sup> Per adempiere i propri compiti secondo l’articolo 6 la FINMA può partecipare a iniziative multilaterali di organizzazioni e organismi internazionali nel cui ambito sono scambiate informazioni.
 
-essere soltanto con un dispendio sproporzionato, la FINMA può effettuare una
-stima.
-4 Il diritto di confisca si prescrive in sette anni.
-5 La confisca penale ai sensi degli articoli 70–72 del Codice penale44 ha il primato
+<sup>2</sup> Nel caso di iniziative multilaterali di grande portata per la piazza finanziaria svizzera la partecipazione allo scambio di informazioni è effettuata d’intesa con il DFF.
 
-sulla confisca di cui alla presente disposizione.
-6 I valori patrimoniali confiscati sono devoluti alla Confederazione, sempreché non
+<sup>3</sup>
 
-debbano essere versati alle persone lese.
-44
+In caso di partecipazione la FINMA può trasmettere alle organizzazioni e agli organismi internazionali informazioni non accessibili al pubblico soltanto se:
 
-12
+- a. queste informazioni sono utilizzate esclusivamente per l’adempimento di compiti in relazione con l’elaborazione e l’osservanza di standard di regolamentazione oppure per l’analisi di rischi sistemici;
+- b. è garantita la tutela del segreto.
 
-RS 311.0
+<sup>4</sup> La FINMA concorda con le organizzazioni e gli organismi internazionali lo scopo preciso di utilizzazione delle informazioni comunicate e della loro eventuale ritrasmissione. È fatto salvo il capoverso 3.
 
-L sulla vigilanza dei mercati finanziari
+###### Art. 42c[^74] Trasmissione di informazioni da parte di assoggettati alla vigilanza
 
-Art. 36
+<sup>1</sup>
 
-956.1
+Gli assoggettati alla vigilanza possono trasmettere informazioni non accessibili al pubblico alle competenti autorità estere di vigilanza sui mercati finanziari e ad altri enti esteri incaricati della vigilanza se:
 
-Incaricato dell’inchiesta
+- a. sono adempiute le condizioni di cui all’articolo 42 capoverso 2;
+- b. sono tutelati i diritti dei clienti e di terzi.
 
-1 La FINMA può incaricare uno specialista indipendente (incaricato dell’inchiesta)
+<sup>2</sup> Se i diritti dei clienti e dei terzi sono tutelati, possono inoltre trasmettere ad autorità estere e a enti da queste incaricati informazioni non accessibili al pubblico relative a operazioni di clienti e di assoggettati alla vigilanza.
 
-di accertare la fattispecie rilevante presso una persona sottoposta a vigilanza o di
-attuare i provvedimenti fondati sulla legislazione in materia di vigilanza da essa
-ordinati.
-2 La FINMA definisce nella decisione di nomina i compiti dell’incaricato dell’in-
+<sup>3</sup> La trasmissione di informazioni di grande importanza secondo l’articolo 29 capoverso 2 va previamente notificata alla FINMA.
 
-chiesta. Essa stabilisce in quale misura l’incaricato dell’inchiesta deve agire al posto
-degli organi della persona sottoposta a vigilanza.
-3 Gli assoggettati alla vigilanza devono garantire l’accesso ai loro locali all’inca-
+<sup>4</sup> La FINMA può riservarsi la via dell’assistenza amministrativa.
 
-ricato dell’inchiesta e fornirgli tutte le informazioni e i documenti necessari
-all’adempimento dei suoi compiti.
-4 I costi dell’incaricato dell’inchiesta sono a carico della persona sottoposta a vigi-
+<sup>5</sup> Se è necessario per assicurare l’adempimento dei suoi compiti e non vi si oppongono interessi privati o pubblici preponderanti, la FINMA può subordinare al proprio accordo la trasmissione, la pubblicazione o l’inoltro di atti concernenti la relazione di vigilanza.
 
-lanza. Su ordine della FINMA la persona sottoposta a vigilanza versa un anticipo dei
-costi.
-Art. 37
+###### Art. 43 Verifiche transfrontaliere
 
-Revoca dell’autorizzazione, del riconoscimento, dell’abilitazione
-o della registrazione
+<sup>1</sup> La FINMA può, ai fini dell’esecuzione delle leggi sui mercati finanziari, effettuare personalmente verifiche dirette degli assoggettati alla vigilanza all’estero oppure farle eseguire da società di audit o da incaricati.[^75]
 
-1 La FINMA revoca l’autorizzazione, il riconoscimento, l’abilitazione o la registra-
+<sup>2</sup>
 
-zione se la persona sottoposta a vigilanza non adempie più le condizioni di esercizio
-dell’attività o viola gravemente le disposizioni legali in materia di vigilanza.
-2 Con la revoca la persona sottoposta a vigilanza perde il diritto di esercitare l’attività. Le ulteriori conseguenze della revoca sono disciplinate dalle pertinenti leggi sui
-mercati finanziari.
-3 Tali conseguenze si applicano per analogia se la persona sottoposta a vigilanza
+Essa può permettere alle autorità estere di vigilanza sui mercati finanziari di effettuare verifiche dirette degli assoggettati, purché:
 
-esercita la sua attività senza autorizzazione, riconoscimento, abilitazione o registrazione.
+- a. tali autorità siano responsabili, nel quadro del controllo nel Paese di origine, della vigilanza sugli assoggettati oggetto della verifica oppure siano responsabili nel loro territorio della vigilanza sull’attività degli assoggettati oggetto della verifica; e
+- b. siano adempiute le condizioni dell’assistenza amministrativa di cui all’articolo 42 capoverso 2.[^76]
 
-Sezione 3: Collaborazione con le autorità svizzere
-Art. 38
+<sup>3</sup>
 
-Autorità penali
+Mediante verifiche transfrontaliere dirette possono essere acquisite unicamente informazioni necessarie all’attività di vigilanza delle autorità estere di vigilanza sui mercati finanziari. Possono essere acquisite segnatamente le informazioni intese a chiarire se un istituto, considerando tutto il gruppo:
 
-1 La FINMA e la competente autorità di perseguimento penale si scambiano le
+- a. sia organizzato in maniera adeguata;
+- b. rilevi, limiti e sorvegli debitamente i rischi connessi alla sua attività;
+- c. sia diretto da persone che garantiscono un’attività irreprensibile;
+- d. rispetti su base consolidata le prescrizioni relative ai fondi propri e alla ripartizione dei rischi; e
+- e. adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.[^77]
 
-informazioni necessarie all’adempimento dei compiti nell’ambito della loro collaborazione. Esse utilizzano le informazioni ricevute esclusivamente per adempiere i loro
-compiti.45
-2 Esse coordinano le inchieste per quanto possibile e necessario.
-3 La FINMA informa le competenti autorità di perseguimento penale se ha cono-
+<sup>3bis</sup> Se, nell’ambito di verifiche dirette eseguite in Svizzera, le autorità estere di vigilanza sui mercati finanziari intendono accedere a informazioni legate direttamente o indirettamente alle operazioni relative all’amministrazione di beni, al commercio di valori mobiliari oppure ai depositi di singoli clienti, la FINMA rileva essa stessa le informazioni e le trasmette alle autorità richiedenti. Lo stesso vale per le informazioni che riguardano direttamente o indirettamente singoli investitori in investimenti collettivi di capitali. Si applica l’articolo 42*a*.[^78]
 
-scenza di crimini e delitti di diritto comune, nonché di infrazioni alla presente legge
-e alle leggi sui mercati finanziari.
-45
+<sup>3ter</sup> La FINMA può consentire alle autorità estere di vigilanza sui mercati finanziari responsabili della vigilanza su base consolidata sugli assoggettati alla verifica di consultare un numero limitato di dossier di singoli clienti per gli scopi di cui al capoverso 3. La scelta dei dossier deve essere effettuata in maniera casuale in base a criteri predefiniti.[^79]
 
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+<sup>4</sup> La FINMA può accompagnare le autorità estere di vigilanza sui mercati finanziari nel corso delle loro verifiche dirette eseguite in Svizzera oppure farle accompagnare da una società di audit o da un incaricato delle verifiche. Le persone interessate sottoposte a vigilanza possono esigere tale accompagnamento.[^80]
 
-13
+<sup>5</sup> Le stabili organizzazioni organizzate secondo il diritto svizzero devono fornire alle competenti autorità estere di vigilanza sui mercati finanziari nonché alla FINMA le informazioni necessarie all’esecuzione delle verifiche dirette o dell’assistenza amministrativa da parte della FINMA e devono consentire loro l’accesso alle proprie scritture contabili.
 
-956.1
+<sup>6</sup>
 
-Vigilanza dei mercati finanziari
+Sono considerate stabili organizzazioni:
 
-Art. 3946
+- a. le filiali, le succursali e le rappresentanze di assoggettati alla vigilanza o di istituti esteri; e
+- b. altre imprese la cui attività rientri nella vigilanza su base consolidata svolta da un’autorità di vigilanza sui mercati finanziari.
 
-Altre autorità nazionali
+# Titolo terzo:[^81] Vigilanza su gestori patrimoniali, trustee e saggiatori del commercio
 
-1 La FINMA è autorizzata a trasmettere ad altre autorità svizzere di vigilanza e alla
+## Capitolo 1: Disposizioni generali
 
-Banca nazionale svizzera le informazioni non accessibili al pubblico di cui esse
-necessitano per adempiere i loro compiti.
-2 Essa può inoltre scambiare con il Dipartimento federale delle finanze informazioni
+###### Art. 43a Organismo di vigilanza
 
-non accessibili al pubblico relative a determinati partecipanti al mercato finanziario,
-se questo concorre a preservare la stabilità del sistema finanziario.
-Art. 40
+<sup>1</sup> La vigilanza continua su gestori patrimoniali e trustee secondo l’articolo 17 della legge del 15 giugno 2018[^82] sugli istituti finanziari e sui saggiatori del commercio secondo l’articolo 42<sup>bis</sup> della legge del 20 giugno 1933[^83] sul controllo dei metalli preziosi è esercitata da uno o più organismi di vigilanza con sede in Svizzera.
 
-Motivi di rifiuto
+<sup>2</sup> Prima di iniziare la sua attività, l’organismo di vigilanza necessita di un’autorizzazione della FINMA; è assoggettato alla vigilanza di quest’ultima.
 
-La FINMA può rifiutarsi di comunicare informazioni non accessibili al pubblico e di
-trasmettere atti alle autorità di perseguimento penale e ad altre autorità svizzere se:
-a.
+<sup>3</sup> Se è riconosciuto quale organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^84] sul riciclaggio di denaro, l’organismo di vigilanza può esercitare la vigilanza anche sugli intermediari finanziari di cui all’articolo 2 capoverso 3 della legge sul riciclaggio di denaro, relativamente al rispetto degli obblighi definiti da tale legge.
 
-le informazioni e gli atti servono unicamente alla formazione interna dell’opinione;
+<sup>4</sup> Se svolge anche l’attività di organismo di autodisciplina secondo il capoverso 3, l’organismo di vigilanza provvede affinché ciò sia riconoscibile in ogni momento ai terzi.
 
-b.
+###### Art. 43b Vigilanza continua
 
-la loro comunicazione o trasmissione potrebbe pregiudicare un procedimento in corso o l’adempimento dei suoi compiti;
+<sup>1</sup> L’organismo di vigilanza verifica in modo continuato se i gestori patrimoniali e i trustee secondo l’articolo 17 della legge del 15 giugno 2018[^85] sugli istituti finanziari nonché i saggiatori del commercio secondo l’articolo 42<sup>bis</sup> della legge del 20 giugno 1933[^86] sul controllo dei metalli preziosi rispettano le leggi sui mercati finanziari loro applicabili.
 
-c.
+<sup>2</sup> Se constata violazioni delle disposizioni legali in materia di vigilanza o altre irregolarità, l’organismo di vigilanza impartisce all’assoggettato alla vigilanza un congruo termine per il ripristino della situazione conforme. In caso di inosservanza del termine, ne informa immediatamente la FINMA.
 
-la loro comunicazione o trasmissione è incompatibile con gli obiettivi della
-vigilanza sui mercati finanziari o con lo scopo della medesima.
+<sup>3</sup> Il Consiglio federale stabilisce i principi e i contenuti della vigilanza continua. A tal fine tiene conto delle dimensioni e dei rischi d’impresa degli assoggettati alla vigilanza. Può autorizzare la FINMA a emanare disposizioni di esecuzione negli ambiti tecnici.
 
-Art. 41
+## Capitolo 2: Autorizzazione
 
-Controversie
+###### Art. 43c Principio
 
-Il Tribunale amministrativo federale statuisce a richiesta di una delle autorità interessate sulle divergenze d’opinione in materia di collaborazione tra la FINMA da un
-canto e le autorità di perseguimento penale o altre autorità svizzere dall’altro.
+<sup>1</sup> La FINMA rilascia un’autorizzazione all’organismo di vigilanza se le disposizioni del presente capitolo sono adempiute.
 
-Sezione 4: Collaborazione con servizi esteri47
-Art. 4248
+<sup>2</sup> Approva gli statuti e il regolamento di organizzazione dell’organismo di vigilanza nonché la nomina delle persone incaricate dell’amministrazione e della gestione.
 
-Assistenza amministrativa
+<sup>3</sup> La modifica di fatti soggetti all’obbligo di autorizzazione o di documenti soggetti all’obbligo di approvazione richiede rispettivamente la previa autorizzazione o la previa approvazione della FINMA.
 
-1 La FINMA può chiedere alle autorità estere di vigilanza sui mercati finanziari
+<sup>4</sup> Se sono costituiti più organismi di vigilanza, il Consiglio federale può emanare regole per il coordinamento delle loro attività e per l’attribuzione degli assoggettati alla vigilanza a un determinato organismo di vigilanza.
 
-informazioni per l’esecuzione delle leggi sui mercati finanziari.
-2 La FINMA può trasmettere alle autorità estere di vigilanza sui mercati finanziari
+###### Art. 43d Organizzazione
 
-informazioni non accessibili al pubblico soltanto se:
-a.
+<sup>1</sup> L’organismo di vigilanza deve essere effettivamente diretto dalla Svizzera.
 
-46
-47
-48
+<sup>2</sup> Stabilisce regole adeguate di conduzione dell’impresa e si organizza in modo tale da poter adempiere gli obblighi previsti dalla presente legge.
 
-14
+<sup>3</sup> Dispone dei mezzi finanziari e del personale necessari all’adempimento dei suoi compiti.
 
-tali informazioni sono utilizzate esclusivamente per l’esecuzione delle leggi
-sui mercati finanziari oppure sono ritrasmesse a tale scopo ad altre autorità,
-tribunali od organi;
+<sup>4</sup> Dispone di una direzione quale organo operativo.
 
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+###### Art. 43e Garanzia e indipendenza
 
-L sulla vigilanza dei mercati finanziari
+<sup>1</sup> L’organismo di vigilanza e le persone incaricate della sua gestione devono offrire la garanzia di un’attività irreprensibile.
 
-b.
+<sup>2</sup> Le persone incaricate dell’amministrazione e della gestione dell’organismo di vigilanza devono inoltre godere di buona reputazione e disporre delle qualifiche professionali necessarie alla funzione.
 
-956.1
+<sup>3</sup> La maggioranza delle persone incaricate dell’amministrazione deve essere indipendente dagli assoggettati alla vigilanza dell’organismo di vigilanza.
 
-le autorità richiedenti sono vincolate al segreto d’ufficio o al segreto professionale, ferme restando le prescrizioni sulla pubblicità dei procedimenti e
-l’informazione del pubblico su simili procedimenti.
+<sup>4</sup> I membri della direzione devono essere indipendenti dagli assoggettati alla vigilanza dell’organismo di vigilanza.
 
-3 I capoversi 1 e 2 si applicano per analogia allo scambio di informazioni non acces-
+<sup>5</sup> Le persone incaricate della vigilanza devono essere indipendenti dagli assoggettati alla stessa. I compiti dell’organismo di vigilanza secondo la presente legge e quelli dell’organismo di autodisciplina secondo la legge del 10 ottobre 1997[^87] sul riciclaggio di denaro possono essere diretti dalle stesse persone e svolti dagli stessi collaboratori.
 
-sibili al pubblico tra la FINMA e le autorità, i tribunali e gli organi esteri coinvolti
-nel risanamento e nella risoluzione delle crisi di titolari dell’autorizzazione.
-4 L’assistenza amministrativa è prestata sollecitamente. La FINMA tiene conto del
+###### Art. 43f Finanziamento e riserve
 
-principio di proporzionalità. Non è ammessa la trasmissione di informazioni concernenti persone manifestamente non implicate.
-5 D’intesa con l’Ufficio federale di giustizia, la FINMA può permettere che le in-
+<sup>1</sup> L’organismo di vigilanza finanzia la sua attività di vigilanza e le sue prestazioni mediante contributi degli assoggettati alla vigilanza interessati.
 
-formazioni trasmesse siano comunicate alle autorità penali per uno scopo diverso da
-quello previsto nel capoverso 2 lettera a, a condizione che l’assistenza giudiziaria in
-materia penale non sia esclusa.
-Art. 42a49
+<sup>2</sup> Per svolgere la sua attività di vigilanza l’organismo di vigilanza costituisce entro un congruo termine riserve pari al suo preventivo annuale.
 
-Procedura di assistenza amministrativa
+<sup>3</sup> La Confederazione può concedere all’organismo di vigilanza mutui alle condizioni di mercato per garantirne la disponibilità di pagamento fino alla costituzione integrale delle riserve di cui al capoverso 2.
 
-1 Se non è ancora in possesso delle informazioni da trasmettere, la FINMA può esi-
+###### Art. 43g Responsabilità
 
-gerle dal suo detentore. Le persone informate sui fatti possono rifiutare l’interrogatorio conformemente all’articolo 16 della legge federale del 20 dicembre 196850 sulla
-procedura amministrativa.
-2 Se le informazioni che la FINMA deve trasmettere riguardano singoli clienti si
+L’articolo 19 si applica per analogia anche all’organismo di vigilanza.
 
-applica la legge federale del 20 dicembre 1968 sulla procedura amministrativa, fatti
-salvi i capoversi 3–6.
-3 La FINMA può negare la consultazione della corrispondenza con le autorità estere.
+## Capitolo 3: Vigilanza sugli organismi di vigilanza
 
-È fatto salvo l’articolo 28 della legge federale del 20 dicembre 1968 sulla procedura
-amministrativa.
-4 In via eccezionale, la FINMA può prescindere dall’informare i clienti interessati
+###### Art. 43h Principio
 
-prima della trasmissione di informazioni se ciò vanificherebbe lo scopo dell’assistenza amministrativa e l’adempimento efficace dei compiti dell’autorità richiedente. In questi casi i clienti interessati devono essere informati a posteriori.
-5 Nei casi di cui al capoverso 4 la FINMA informa del differimento dell’informa-
+<sup>1</sup> L’organismo di vigilanza informa periodicamente la FINMA sulla sua attività di vigilanza.
 
-zione i detentori delle informazioni e le autorità che sono a conoscenza della richiesta. Fino al momento dell’informazione a posteriori, i detentori e le autorità non
-possono informare i clienti in merito alla richiesta.
-6 Il cliente può impugnare entro dieci giorni al Tribunale amministrativo federale la
+<sup>2</sup> La FINMA verifica se l’organismo di vigilanza adempie i requisiti di cui al capitolo 2 del presente titolo e se esercita i suoi compiti di vigilanza.
 
-decisione della FINMA concernente la trasmissione di informazioni a un’autorità
-estera di vigilanza sui mercati finanziari. L’articolo 22a della legge federale del 20
-dicembre 1968 sulla procedura amministrativa non è applicabile. Nei casi di cui al
-capoverso 4 può essere chiesto unicamente l’accertamento dell’illiceità.
+<sup>3</sup> L’organismo di vigilanza fornisce alla FINMA tutte le informazioni e i documenti necessari a quest’ultima per eseguire la vigilanza sugli organismi di vigilanza.
 
-49
-50
+###### Art. 43i Misure
 
-Introdotto dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-RS 172.021
+<sup>1</sup> Se l’organismo di vigilanza non adempie i requisiti di cui al capitolo 2 del presente titolo o non esercita i suoi compiti di vigilanza, la FINMA adotta le misure necessarie.
 
-15
+<sup>2</sup> La FINMA può revocare il mandato alle persone che non offrono più la garanzia di un’attività irreprensibile.
 
-956.1
+<sup>3</sup> Se nessun’altra misura risulta efficace, la FINMA può liquidare l’organismo di vigilanza e delegare l’attività di vigilanza a un altro organismo di vigilanza.
 
-Vigilanza dei mercati finanziari
+<sup>4</sup>
 
-Art. 42b51
+Se vi sono indizi di irregolarità e l’organismo di vigilanza non provvede a ripristinare la situazione conforme, la FINMA può:
 
-Collaborazione con organizzazioni e organismi internazionali
+- a. procedere a una verifica dell’assoggettato;
+- b. incaricare uno specialista secondo l’articolo 24*a* di eseguire una verifica; o
+- c. avvalersi degli strumenti di vigilanza previsti dagli articoli 29–37.
 
-1 Per adempiere i propri compiti secondo l’articolo 6 la FINMA può partecipare a
+## Capitolo 4: Trattamento dei dati
 
-iniziative multilaterali di organizzazioni e organismi internazionali nel cui ambito
-sono scambiate informazioni.
-2 Nel
+###### Art. 43j
 
-caso di iniziative multilaterali di grande portata per la piazza finanziaria
-svizzera la partecipazione allo scambio di informazioni è effettuata d’intesa con il
-Dipartimento federale delle finanze.
+L’articolo 23 si applica per analogia.
 
-3 In caso di partecipazione la FINMA può trasmettere alle organizzazioni e agli or-
+## Capitolo 5: Strumenti di vigilanza dell’organismo di vigilanza
 
-ganismi internazionali informazioni non accessibili al pubblico soltanto se:
-a.
+###### Art. 43k Verifica (audit)
 
-queste informazioni sono utilizzate esclusivamente per l’adempimento di
-compiti in relazione con l’elaborazione e l’osservanza di standard di regolamentazione oppure per l’analisi di rischi sistemici;
+<sup>1</sup>
 
-b.
+L’organismo di vigilanza può effettuare le verifiche degli assoggettati alla vigilanza direttamente o per il tramite di società di audit:
 
-è garantita la tutela del segreto.
+- a. abilitate dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 6 della legge del 16 dicembre 2005[^88] sui revisori;
+- b. sufficientemente organizzate per effettuare tali verifiche; e
+- c. che non esercitano nessun’altra attività sottoposta all’obbligo di autorizzazione conformemente alle leggi sui mercati finanziari.
 
-4 La FINMA concorda con le organizzazioni e gli organismi internazionali lo scopo
+<sup>2</sup>
 
-preciso di utilizzazione delle informazioni comunicate e della loro eventuale ritrasmissione. È fatto salvo il capoverso 3.
-Art. 42c52
+Se la verifica è effettuata da una società di audit secondo il capoverso 1, gli auditor responsabili della verifica devono:
 
-Trasmissione di informazioni da parte di assoggettati alla vigilanza
+- a. essere abilitati dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 5 della legge sui revisori;
+- b. disporre delle conoscenze specialistiche e dell’esperienza professionale necessarie per effettuare le verifiche di cui al capoverso 1.
 
-1 Gli assoggettati alla vigilanza possono trasmettere informazioni non accessibili al
+<sup>3</sup> Gli articoli 24 capoversi 2–5 e 24*a*–28*a* si applicano per analogia.
 
-pubblico alle competenti autorità estere di vigilanza sui mercati finanziari e ad altri
-enti esteri incaricati della vigilanza se:
-a.
+<sup>4</sup> Su ordine dell’organismo di vigilanza, gli assoggettati alla vigilanza versano un anticipo dei costi.
 
-sono adempiute le condizioni di cui all’articolo 42 capoverso 2;
+###### Art. 43l Obbligo d’informazione e di notifica
 
-b.
+<sup>1</sup> Gli assoggettati alla vigilanza, le loro società di audit e i loro uffici di revisione, nonché le persone e imprese che detengono una partecipazione qualificata o determinante in assoggettati alla vigilanza devono fornire all’organismo di vigilanza tutte le informazioni e i documenti necessari per l’adempimento dei suoi compiti.
 
-sono tutelati i diritti dei clienti e di terzi.
+<sup>2</sup> Gli assoggettati alla vigilanza e le società di audit che effettuano verifiche presso di loro devono inoltre notificare senza indugio all’organismo di vigilanza tutti gli eventi di grande importanza ai fini della vigilanza.
 
-2 Se i diritti dei clienti e dei terzi sono tutelati, possono inoltre trasmettere ad autorità
+# Titolo quarto: Disposizioni penali[^89]
 
-estere e a enti da queste incaricati informazioni non accessibili al pubblico relative a
-operazioni di clienti e di assoggettati alla vigilanza.
-3 La trasmissione di informazioni di grande importanza secondo l’articolo 29 capo-
+###### Art. 44 Esercizio di un’attività senza autorizzazione, riconoscimento, abilitazione, registrazione o affiliazione a un organismo di autodisciplina[^90]
 
-verso 2 va previamente notificata alla FINMA.
-4 La FINMA può riservarsi la via dell’assistenza amministrativa.
-5 Se è necessario per assicurare l’adempimento dei suoi compiti e non vi si oppon-
+<sup>1</sup> Chiunque, intenzionalmente, esercita senza autorizzazione, riconoscimento, abilitazione, registrazione o affiliazione a un organismo di autodisciplina ai sensi dell’articolo 24 capoverso 1 della legge del 10 ottobre 1997[^91] sul riciclaggio di denaro un’attività che è soggetta ad autorizzazione, riconoscimento, abilitazione, registrazione conformemente alle leggi sui mercati finanziari o che presuppone l’affiliazione a un organismo di autodisciplina, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^92]
 
-gono interessi privati o pubblici preponderanti, la FINMA può subordinare al proprio accordo la trasmissione, la pubblicazione o l’inoltro di atti concernenti la relazione di vigilanza.
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-51
-52
+<sup>3</sup> …[^93]
 
-16
+###### Art. 45 Comunicazione di informazioni false
 
-Introdotto dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Introdotto dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+<sup>1</sup> Chiunque, intenzionalmente, fornisce informazioni false alla FINMA, a una società di audit, a un organismo di vigilanza, a un organismo di autodisciplina o a una persona incaricata è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^94]
 
-L sulla vigilanza dei mercati finanziari
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-Art. 43
+<sup>3</sup> …[^95]
 
-956.1
+###### Art. 46 Violazione di obblighi da parte delle persone incaricate[^96]
 
-Verifiche transfrontaliere
+<sup>1</sup>
 
-1 La FINMA può, ai fini dell’esecuzione delle leggi sui mercati finanziari, effettuare
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente, in qualità di persona incaricata viola gravemente le disposizioni legali in materia di vigilanza:[^97]
 
-personalmente verifiche dirette degli assoggettati alla vigilanza all’estero oppure
-farle eseguire da società di audit o da incaricati.53
-2 Essa può permettere alle autorità estere di vigilanza sui mercati finanziari di effet-
+- a.[^98] fornendo informazioni false o tacendo fatti essenziali nel rapporto;
+- b. omettendo di fornire alla FINMA una comunicazione prescritta;
+- c. omettendo di inviare agli assoggettati alla vigilanza oggetto della verifica un’intimazione secondo l’articolo 27.
 
-tuare verifiche dirette degli assoggettati, purché:
-a.
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-tali autorità siano responsabili, nel quadro del controllo nel Paese di origine,
-della vigilanza sugli assoggettati oggetto della verifica oppure siano responsabili nel loro territorio della vigilanza sull’attività degli assoggettati oggetto
-della verifica; e
+<sup>3</sup> …[^99]
 
-b.
+###### Art. 47 Verifica del consuntivo annuale
 
-siano adempiute le condizioni dell’assistenza amministrativa di cui all’articolo 42 capoverso 2.54
+<sup>1</sup>
 
-3 Mediante verifiche transfrontaliere dirette possono essere acquisite unicamente
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:
 
-informazioni necessarie all’attività di vigilanza delle autorità estere di vigilanza sui
-mercati finanziari. Possono essere acquisite segnatamente le informazioni intese a
-chiarire se un istituto, considerando tutto il gruppo:
-a.
+- a.[^100] omette di fare verificare da una società di audit abilitata il consuntivo annuale prescritto dalle leggi sui mercati finanziari o di fare effettuare una verifica ordinata dalla FINMA o da un organismo di vigilanza;
+- b. non adempie gli obblighi che gli incombono nei confronti della società di audit o della persona incaricata.
 
-sia organizzato in maniera adeguata;
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-b.
+<sup>3</sup> …[^101]
 
-rilevi, limiti e sorvegli debitamente i rischi connessi alla sua attività;
+###### Art. 48 Inosservanza di decisioni[^102]
 
-c.
+Chiunque, intenzionalmente, non ottempera a una decisione passata in giudicato intimatagli dalla FINMA con la comminatoria della pena prevista dal presente articolo o a una decisione delle autorità di ricorso è punito con la multa sino a 100 000 franchi.
 
-sia diretto da persone che garantiscono un’attività irreprensibile;
+###### Art. 49 Infrazioni commesse nell’azienda
 
-d.
+Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 1974[^103] sul diritto penale amministrativo), se:
 
-rispetti su base consolidata le prescrizioni relative ai fondi propri e alla ripartizione dei rischi; e
+- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974 sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
+- b. per le infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari è prevista una multa massima di 50 000 franchi.
 
-e.
+###### Art. 50 Competenza
 
-adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.55
+<sup>1</sup> La legge federale del 22 marzo 1974[^104] sul diritto penale amministrativo è applicabile alle infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari, sempreché la presente legge o le leggi sui mercati finanziari non prevedano altrimenti. Il DFF è l’autorità di perseguimento e di giudizio.
 
-3bis Se, nell’ambito di verifiche dirette eseguite in Svizzera, le autorità estere di
+<sup>2</sup> Se è stato chiesto il giudizio di un tribunale o se il DFF ritiene adempite le condizioni per una pena detentiva o per una misura privativa della libertà, il giudizio del reato compete alla giurisdizione federale. In tal caso il DFF trasmette gli atti al Ministero pubblico della Confederazione all’attenzione del Tribunale penale federale. La trasmissione degli atti funge da accusa. Gli articoli 73–83 della legge federale del 22 marzo 1974 sul diritto penale amministrativo sono applicabili per analogia.
 
-vigilanza sui mercati finanziari intendono accedere a informazioni legate direttamente o indirettamente alle operazioni relative all’amministrazione di beni, al commercio di valori mobiliari oppure ai depositi di singoli clienti, la FINMA rileva essa
-stessa le informazioni e le trasmette alle autorità richiedenti. Lo stesso vale per le
-informazioni che riguardano direttamente o indirettamente singoli investitori in
-investimenti collettivi di capitali. Si applica l’articolo 42a.56
-3ter La FINMA può consentire alle autorità estere di vigilanza sui mercati finanziari
+<sup>3</sup> Il rappresentante del Ministero pubblico della Confederazione e il rappresentante del DFF non devono comparire personalmente al dibattimento.
 
-responsabili della vigilanza su base consolidata sugli assoggettati alla verifica di
-consultare un numero limitato di dossier di singoli clienti per gli scopi di cui al
+###### Art. 51 Riunione del perseguimento penale
 
-53
-54
-55
-56
+<sup>1</sup> Se nell’ambito di una causa penale è data sia la competenza del DFF, sia quella della giurisdizione federale o cantonale, il DFF può ordinare la riunione del perseguimento penale dinanzi all’autorità di perseguimento che già se ne occupa, sempreché vi sia stretta connessione materiale, la causa non sia ancora pendente presso l’autorità giudicante e la riunione non ritardi in misura insostenibile la procedura in corso.
 
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Introdotto dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+<sup>2</sup> Le contestazioni tra il DFF e il Ministero pubblico della Confederazione o le autorità cantonali sono decise dalla Corte dei reclami penali del Tribunale penale federale.
 
-17
+###### Art. 52 Prescrizione
 
-956.1
+Il perseguimento delle contravvenzioni alla presente legge e alle leggi sui mercati finanziari si prescrive in sette anni.
 
-Vigilanza dei mercati finanziari
+# Titolo quinto: Procedura e tutela giurisdizionale[^105]
 
-capoverso 3. La scelta dei dossier deve essere effettuata in maniera casuale in base a
-criteri predefiniti.57
-4 La FINMA può accompagnare le autorità estere di vigilanza sui mercati finanziari
-nel corso delle loro verifiche dirette eseguite in Svizzera oppure farle accompagnare
-da una società di audit o da un incaricato delle verifiche. Le persone interessate
-sottoposte a vigilanza possono esigere tale accompagnamento.58
-5 Le stabili organizzazioni organizzate secondo il diritto svizzero devono fornire alle
+###### Art. 53 Procedura amministrativa
 
-competenti autorità estere di vigilanza sui mercati finanziari nonché alla FINMA le
-informazioni necessarie all’esecuzione delle verifiche dirette o dell’assistenza
-amministrativa da parte della FINMA e devono consentire loro l’accesso alle proprie
-scritture contabili.
-6 Sono considerate stabili organizzazioni:
+La procedura è disciplinata dalle disposizioni della legge federale del 20 dicembre 1968[^106] sulla procedura amministrativa.
 
-a.
+###### Art. 54 Tutela giurisdizionale
 
-le filiali, le succursali e le rappresentanze di assoggettati alla vigilanza o di
-istituti esteri; e
+<sup>1</sup> Il ricorso contro le decisioni della FINMA è disciplinato dalle disposizioni sull’amministrazione della giustizia federale.
 
-b.
+<sup>2</sup> La FINMA è legittimata a interporre ricorso al Tribunale federale.
 
-altre imprese la cui attività rientri nella vigilanza su base consolidata svolta
-da un’autorità di vigilanza sui mercati finanziari.
+# Titolo sesto: Disposizioni finali[^107]
 
-Capitolo 4: Disposizioni penali
-Art. 44
+## Capitolo 1: Esecuzione[^108]
 
-Attività senza autorizzazione, riconoscimento, abilitazione
-o registrazione
+###### Art. 55[^109] Disposizioni di esecuzione
 
-1 Chiunque, intenzionalmente, esercita senza autorizzazione, riconoscimento, abili-
+<sup>1</sup> Il Consiglio federale emana le disposizioni di esecuzione. A tal fine considera i principi di regolazione stabiliti dall’articolo 7 capoverso 2 e tiene conto della maggioranza degli assoggettati alla vigilanza interessati. Sono fatte salve esigenze più severe, in particolare in caso di rischi per la stabilità del sistema finanziario.
 
-tazione o registrazione un’attività soggetta ad autorizzazione, riconoscimento, abilitazione o registrazione conformemente alle leggi sui mercati finanziari è punito con
-una pena detentiva sino a tre anni o con una pena pecuniaria.
-2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
-3 …59
+<sup>2</sup> Il Consiglio federale può autorizzare la FINMA a emanare disposizioni di esecuzione della presente legge e delle leggi sui mercati finanziari negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.
 
-Art. 45
-
-Comunicazione di informazioni false
-
-1 Chiunque, intenzionalmente, fornisce informazioni false alla FINMA, a una società
-
-di audit, a un organismo di autodisciplina o a una persona incaricata è punito con
-una pena detentiva sino a tre anni o con una pena pecuniaria.
-2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
-
-57
-58
-
-59
-
-18
-
-Introdotto dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Abrogato dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, con
-effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-
-L sulla vigilanza dei mercati finanziari
-
-956.1
-
-3 …60
-
-Art. 46
-
-Violazione di obblighi da parte delle persone incaricate61
-
-1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
-
-que, intenzionalmente, in qualità di persona incaricata viola gravemente le disposizioni legali in materia di vigilanza:62
-a.63 fornendo informazioni false o tacendo fatti essenziali nel rapporto;
-b.
-
-omettendo di fornire alla FINMA una comunicazione prescritta;
-
-c.
-
-omettendo di inviare agli assoggettati alla vigilanza oggetto della verifica
-un’intimazione secondo l’articolo 27.
-
-2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
-3 …64
-
-Art. 47
-
-Verifica del consuntivo annuale
-
-1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
-
-que, intenzionalmente:
-a.
-
-omette di fare verificare da una società di audit abilitata il consuntivo annuale prescritto dalle leggi sui mercati finanziari o di fare effettuare una verifica
-ordinata dalla FINMA;
-
-b.
-
-non adempie gli obblighi che gli incombono nei confronti della società di
-audit o della persona incaricata.
-
-2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
-3 …65
-
-Art. 48
-
-Inosservanza di decisioni della FINMA
-
-Chiunque, intenzionalmente, non ottempera a una decisione passata in giudicato
-intimatagli dalla FINMA con la comminatoria della pena prevista dal presente
-
-60
-61
-
-62
-
-63
-
-64
-65
-
-Abrogato dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, con
-effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Nuovo testo giusta il n. 8 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
-Abrogato dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, con
-effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Abrogato dal n. 13 dell’ all. alla LF del 19 giu. 2015 sull’infrastruttura finanziaria, con
-effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-
-19
-
-956.1
-
-Vigilanza dei mercati finanziari
-
-articolo o a una decisione delle autorità di ricorso è punito con la multa sino a
-100 000 franchi.
-Art. 49
-
-Infrazioni commesse nell’azienda
-
-Si può prescindere dalla determinazione delle persone punibili e condannare in loro
-vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 197466 sul
-diritto penale amministrativo), se:
-a.
-
-la determinazione delle persone punibili ai sensi dell’articolo 6 della legge
-federale del 22 marzo 1974 sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
-
-b.
-
-per le infrazioni alle disposizioni penali della presente legge o delle leggi sui
-mercati finanziari è prevista una multa massima di 50 000 franchi.
-
-Art. 50
-
-Competenza
-
-1 La legge federale del 22 marzo 197467 sul diritto penale amministrativo è applica-
-
-bile alle infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari, sempreché la presente legge o le leggi sui mercati finanziari non
-prevedano altrimenti. Il Dipartimento federale delle finanze è l’autorità di perseguimento e di giudizio.
-2 Se è stato chiesto il giudizio di un tribunale o se il Dipartimento federale delle
-
-finanze ritiene adempite le condizioni per una pena detentiva o per una misura
-privativa della libertà, il giudizio del reato compete alla giurisdizione federale. In tal
-caso il Dipartimento federale delle finanze trasmette gli atti al Ministero pubblico
-della Confederazione all’attenzione del Tribunale penale federale. La trasmissione
-degli atti funge da accusa. Gli articoli 73–83 della legge federale del 22 marzo 1974
-sul diritto penale amministrativo sono applicabili per analogia.
-3 Il rappresentante del Ministero pubblico della Confederazione e il rappresentante
-
-del Dipartimento federale delle finanze non devono comparire personalmente al
-dibattimento.
-Art. 51
-
-Riunione del perseguimento penale
-
-1 Se nell’ambito di una causa penale è data sia la competenza del Dipartimento fede-
-
-rale delle finanze, sia quella della giurisdizione federale o cantonale, il Dipartimento
-federale delle finanze può ordinare la riunione del perseguimento penale dinanzi
-all’autorità di perseguimento che già se ne occupa, sempreché vi sia stretta connessione materiale, la causa non sia ancora pendente presso l’autorità giudicante e la
-riunione non ritardi in misura insostenibile la procedura in corso.
-2 Le contestazioni tra il Dipartimento federale delle finanze e il Ministero pubblico
-
-della Confederazione o le autorità cantonali sono decise dalla Corte dei reclami
-penali del Tribunale penale federale.
-66
-67
-
-20
-
-RS 313.0
-RS 313.0
-
-L sulla vigilanza dei mercati finanziari
-
-Art. 52
-
-956.1
-
-Prescrizione
-
-Il perseguimento delle contravvenzioni alla presente legge e alle leggi sui mercati
-finanziari si prescrive in sette anni.
-
-Capitolo 5: Procedura e tutela giurisdizionale
-Art. 53
-
-Procedura amministrativa
-
-La procedura è disciplinata dalle disposizioni della legge federale del 20 dicembre
-196868 sulla procedura amministrativa.
-Art. 54
-
-Tutela giurisdizionale
-
-1 Il
-
-ricorso contro le decisioni della FINMA è disciplinato dalle disposizioni
-sull’amministrazione della giustizia federale.
-
-2 La FINMA è legittimata a interporre ricorso al Tribunale federale.
-
-Capitolo 6: Disposizioni finali
-Sezione 1: Esecuzione
-Art. 55
-
-Disposizioni di esecuzione
-
-1 Il Consiglio federale emana le disposizioni di esecuzione.
-2 Esso può autorizzare la FINMA a emanare disposizioni di esecuzione della presen-
-
-te legge e delle leggi sui mercati finanziari negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.
-Art. 56
-
-Esecuzione
+###### Art. 56 Esecuzione
 
 La FINMA è competente per l’esecuzione della presente legge e delle leggi sui mercati finanziari.
 
-Sezione 2: Modifica del diritto vigente
-Art. 57
+## Capitolo 2: Modifica di altri atti normativi[^110]
+
+###### Art. 57
+
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-68
+## Capitolo 3: Disposizioni transitorie[^111]
 
-RS 172.021
+###### Art. 58[^112] Disposizioni transitorie della modifica del 15 giugno 2018
 
-21
+Le domande di autorizzazione secondo l’articolo 43c capoverso 1 devono essere sottoposte alla FINMA nei primi sei mesi dopo l’entrata in vigore della modifica del 15 giugno 2018. La FINMA decide entro sei mesi dal ricevimento della domanda.
 
-956.1
+###### Art. 59 Trasferimento dei rapporti di lavoro
 
-Vigilanza dei mercati finanziari
+<sup>1</sup> Conformemente all’articolo 58 capoverso 1, i rapporti di lavoro del personale della Commissione federale delle banche, dell’Ufficio federale delle assicurazioni private e dell’Autorità di controllo per la lotta contro il riciclaggio di denaro sono trasferiti alla FINMA e sono continuati ai sensi della presente legge.
 
-Sezione 3: Disposizioni transitorie
-Art. 58
+<sup>2</sup> Non è dato diritto al proseguimento della funzione, dell’ambito di lavoro e della classificazione organizzativa, ma sussiste durante un anno il diritto al medesimo stipendio.
 
-Trasferimento di diritti e di obblighi
+<sup>3</sup> Le procedure di candidatura sono effettuate soltanto se rese necessarie da una riorganizzazione o dalla presenza di numerosi candidati.
 
-1 Il Consiglio federale determina il momento in cui la FINMA acquisisce la persona-
+<sup>4</sup> La FINMA si sforza di attuare le ristrutturazioni in modo socialmente sostenibile.
 
-lità giuridica. A quel momento essa subentra alla Commissione federale delle banche, all’Ufficio federale delle assicurazioni private e all’Autorità di controllo per la
-lotta contro il riciclaggio di denaro.
-2 Il Consiglio federale stabilisce i diritti, gli obblighi e i valori trasferiti alla FINMA,
+###### Art. 60 Datore di lavoro competente
 
-determina il momento in cui il trasferimento ha efficacia giuridica e approva il
-bilancio iniziale. Esso prende tutte le misure necessarie al trasferimento ed emana
-disposizioni corrispondenti.
-3 La FINMA riprende tutti i procedimenti della Commissione federale delle banche,
+<sup>1</sup>
 
-dell’Ufficio federale delle assicurazioni private e dell’Autorità di controllo per la
-lotta contro il riciclaggio di denaro in corso all’entrata in vigore della presente legge.
-Art. 59
+La FINMA è considerata il datore di lavoro competente per i beneficiari di rendite:
 
-Trasferimento dei rapporti di lavoro
+- a. che dipendono dalla Commissione federale delle banche, dall’Ufficio federale delle assicurazioni private e dall’Autorità di controllo per la lotta contro il riciclaggio di denaro; e
+- b. le cui rendite di vecchiaia, di invalidità o di superstiti a titolo della previdenza professionale hanno iniziato a decorrere presso la Cassa pensioni della Confederazione prima dell’entrata in vigore della presente legge.
 
-1 Conformemente all’articolo 58 capoverso 1, i rapporti di lavoro del personale della
+<sup>2</sup> La FINMA è parimenti considerata il datore di lavoro competente se l’inizio dell’incapacità lavorativa che provoca successivamente l’invalidità precede l’entrata in vigore della presente legge e se la rendita inizia a decorrere soltanto dopo la sua entrata in vigore.
 
-Commissione federale delle banche, dell’Ufficio federale delle assicurazioni private
-e dell’Autorità di controllo per la lotta contro il riciclaggio di denaro sono trasferiti
-alla FINMA e sono continuati ai sensi della presente legge.
-2 Non è dato diritto al proseguimento della funzione, dell’ambito di lavoro e della
-classificazione organizzativa, ma sussiste durante un anno il diritto al medesimo
-stipendio.
-3 Le procedure di candidatura sono effettuate soltanto se rese necessarie da una
+## Capitolo 4: Referendum ed entrata in vigore[^113]
 
-riorganizzazione o dalla presenza di numerosi candidati.
-4 La FINMA si sforza di attuare le ristrutturazioni in modo socialmente sostenibile.
+###### Art. 61
 
-Art. 60
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Datore di lavoro competente
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-1 La FINMA è considerata il datore di lavoro competente per i beneficiari di rendite:
-
-a.
-
-che dipendono dalla Commissione federale delle banche, dall’Ufficio federale delle assicurazioni private e dall’Autorità di controllo per la lotta contro
-il riciclaggio di denaro; e
-
-b.
-
-le cui rendite di vecchiaia, di invalidità o di superstiti a titolo della previdenza professionale hanno iniziato a decorrere presso la Cassa pensioni della
-Confederazione prima dell’entrata in vigore della presente legge.
-
-2 La FINMA è parimenti considerata il datore di lavoro competente se l’inizio del-
-
-l’incapacità lavorativa che provoca successivamente l’invalidità precede l’entrata in
-vigore della presente legge e se la rendita inizia a decorrere soltanto dopo la sua
-entrata in vigore.
-
-22
-
-L sulla vigilanza dei mercati finanziari
-
-956.1
-
-Sezione 4: Referendum ed entrata in vigore
-Art. 61
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore:69
-Art. 4, 7, 8, 9 cpv. 1 lett. a–e e g–j, nonché cpv. 2–5, art. 10–14, 17–20, 21 cpv. 3 e 4, 53–55,
-58 cpv. 2 secondo per., 59 cpv. 2–4, all. n. 4 (L sul Tribunale amministrativo federale), tit.
-prima dell’art. 31 e 33 lett. b: 1° febbraio 2008
-Tutte le altre disposizioni: 1° gennaio 2009
-
-69
-
-RU 2008 5205
-
-23
-
-956.1
-
-Vigilanza dei mercati finanziari
+Data dell’entrata in vigore:[^114]<br>Art. 4, 7, 8, 9 cpv. 1 lett. a–e e g–j, nonché cpv. 2–5, art. 10–14, 17–20, 21 cpv. 3 e 4, 53–55, 58 cpv. 2 secondo per., 59 cpv. 2–4, all. n. 4 (L sul Tribunale amministrativo federale), tit. prima dell’art. 31 e 33 lett. b: 1° febbraio 2008<br>Tutte le altre disposizioni: 1° gennaio 2009
 
 Allegato
+
 (art. 57)
 
-Modifica del diritto vigente
+# Modifica del diritto vigente
+
 Le leggi qui appresso sono modificate come segue:
-…70
 
-70
+...[^115]
 
-24
-
-Le mod. possono essere consultate alla RU 2008 5207.
+[^1]: Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^2]: RS 101
+[^3]: FF 2006 2625
+[^4]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^5]: RS 211.423.4
+[^6]: RS 221.229.1
+[^7]: RS 951.31
+[^8]: RS 952.0
+[^9]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^10]: RS 954.1
+[^11]: RS 955.0
+[^12]: RS 961.01
+[^13]: Introdotta dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^14]: RS 958.1
+[^15]: Introdotta dall’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^16]: RS 950.1
+[^17]: Introdotto dall’art. 46 della LF del 15 giu. 2012 sull’imposizione alla fonte in ambito internazionale, in vigore dal 20 dic. 2012 (RU 2013 27; FF 2012 4343).
+[^18]: Abrogata dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^19]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^20]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^21]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^22]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^23]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^24]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^25]: Nuova espr. giusta l’all. n. 4 della L del 15 giugno 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417, 2019 4631; FF 2015 7293).
+[^26]: RS 172.220.1
+[^27]: Nuovo testo giusta dall’all. n. 4 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^28]: RS 172.220.1
+[^29]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^30]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^31]: Privo d’oggetto, vedi art. 75 cpv. 5 della L del 15 giu. 2018 sugli istituti finanziari (RS 954.1)
+[^32]: Introdotta dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^33]: RS 952.0
+[^34]: RS 954.1
+[^35]: RS 211.423.4
+[^36]: Ex lett. abis. Introdotta dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^37]: RS 958.1
+[^38]: RS 951.31
+[^39]: RS 961.01
+[^40]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^41]: RS 955.0
+[^42]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^43]: RS 170.32
+[^44]: Nuovo testo giusta dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^45]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^46]: RS 221.302
+[^47]: RS 220
+[^48]: Introdotto dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^49]: Nuovo testo giusta dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^50]: Abrogato dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^51]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^52]: Abrogato dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^53]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^54]: Introdotto dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^55]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^56]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^57]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^58]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^59]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^60]: RS 311.0
+[^61]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^62]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^63]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^64]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^65]: RS 832.12
+[^66]: Introdotto dall’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^67]: Nuovo testo giusta l’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^68]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^69]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^70]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^71]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^72]: RS 172.021
+[^73]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^74]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^75]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^76]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^77]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^78]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^79]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^80]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^81]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^82]: RS 954.1
+[^83]: RS 941.31
+[^84]: RS 955.0
+[^85]: RS 954.1
+[^86]: RS 941.31
+[^87]: RS 955.0
+[^88]: RS 221.302
+[^89]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^90]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^91]: RS 955.0
+[^92]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^93]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^94]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^95]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^96]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^97]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^98]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^99]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^100]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^101]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^102]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^103]: RS 313.0
+[^104]: RS 313.0
+[^105]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^106]: RS 172.021
+[^107]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^108]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^109]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^110]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^111]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^112]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^113]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^114]: RU 2008 5205
+[^115]: Le mod. possono essere consultate alla RU 2008 5207.
