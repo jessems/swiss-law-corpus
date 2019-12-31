@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/92542/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/92544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (TG ELV) *
-vom 11. Dezember 2007 (Stand 1. Januar 2018)
+Invalidenversicherung * (TG ELV)
+vom 11. Dezember 2007 (Stand 1. Januar 2020)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -33,7 +33,7 @@ können.
 § 3
 Kostenbeteiligung in der Krankenversicherung
 1 Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im
-Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV)1)
+Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV) 1)
 vergütet.
 2 Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach
 Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung (KVG) 2)
@@ -50,12 +50,13 @@ SR 832.10
 1
 
 831.31
-
-RRV Ergänzungsleistungen zur AHV/IV
-
 § 4
+
+TG ELV
+
 Transportkosten
-1 Vergütet werden Kosten bis insgesamt höchstens 4 800 Franken pro Jahr:
+
+Vergütet werden Kosten bis insgesamt höchstens 4 800 Franken pro Jahr:
 1.
 für einen Notfalltransport in der Schweiz;
 2.
@@ -67,8 +68,10 @@ die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf de
 3 Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung
 der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen,
 zumutbaren Transportmittels vergütet. *
-4 Für private Personenwagen werden pauschal höchstens 70 Rp./km vergütet; erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens
-25 Rp./km. *
+4 Für private Personenwagen werden pauschal höchstens 70 Rp./km vergütet; erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./
+km. *
+1
+
 § 5
 Vergütung nach dem Tod
 1 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden ihre Krankheits- und Behinderungskosten vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach dem
@@ -83,7 +86,7 @@ ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden.
 
 2
 
-RRV Ergänzungsleistungen zur AHV/IV
+TG ELV
 
 831.31
 
@@ -107,7 +110,7 @@ Pflegefamilien mit Bewilligung gemäss Artikel 4 PAVO;
 6.
 Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des
 Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
-Spitalschulung und spezielle Unterstützungsangebote 6).
+Spitalschulung und spezielle Unterstützungsangebote6).
 § 6
 Maximal anrechenbare Tagestaxe *
 1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Altersoder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an
@@ -117,7 +120,8 @@ Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden
 Kosten. *
 1 Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim
 werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: *
-1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
+1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie,
+die eine professionelle Betreuung von Kindern garantiert:
 Fr. 205.–
 2. * andere Pflegefamilie:
 Fr. 85.–
@@ -131,21 +135,22 @@ Fr. 85.–
 6)
 
 SR 831.301
-832.1
-832.10
-850.1
+RB 832.1
+RB 832.10
+RB 850.1
 SR 211.222.338
-411.411
+RB 411.411
 
 3
 
 831.31
 
-RRV Ergänzungsleistungen zur AHV/IV
+TG ELV
 
 4. *
 
-von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
+von der Politischen Gemeinde bewilligtes Betreuungs- und
+Pflegeangebot:
 Fr. 120.–
 5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
 Fr. 135.–
@@ -169,7 +174,7 @@ maximal 4 800 Franken pro Jahr vergütet. *
 § 8
 Verpflegungsbeitrag
 1 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die
-Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 1).
+Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung1).
 
 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 § 9
@@ -182,16 +187,21 @@ Anerkannte ambulante Organisationen *
 4
 
 SR 831.101
-832.1
-
-RRV Ergänzungsleistungen zur AHV/IV
+RB 832.1
 
 831.31
 
+TG ELV
+
 § 9a *
+
 Eigenanteil an ambulante Pflegeleistungen
-1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
-des Krankenversicherers verbleibenden Kosten.
+
+An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des
+Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des
+Beitrags des Krankenversicherers verbleibenden Kosten.
+1
+
 § 10
 Direkt angestelltes Personal
 1 Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder
@@ -202,8 +212,8 @@ konkreten Fall nicht von einer anerkannten ambulanten Organisation erbracht werd
 Amt für Gesundheit nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. *
 3 Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig
 den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um
-Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle über
-die Ablehnung des Assistenzbeitrages beizulegen. *
+Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle
+über die Ablehnung des Assistenzbeitrages beizulegen. *
 § 11
 
 Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft *
@@ -220,29 +230,32 @@ AHV-Altersrente beziehen.
 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 3 Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin
 oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante Organisationen oder Dritte werden nicht zusätzlich vergütet. *
-4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit die
-Kosten geprüft und Stellung genommen hat. *
+4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit
+die Kosten geprüft und Stellung genommen hat. *
 
 5
 
 831.31
-
-RRV Ergänzungsleistungen zur AHV/IV
-
 § 12
+
+TG ELV
+
 Tagesstätten und andere anerkannte ambulante Organisationen *
-1 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
-Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50.– und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100.– pro Tag vergütet, sofern die Notwendigkeit der
+
+Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
+Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zu sammenhängenden Stunden mit höchstens Fr. 50.– und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100.– pro Tag vergütet, sofern die Notwendigkeit der
 Beanspruchung im Einzelfall ärztlich bescheinigt ist. *
 2 Keine Kosten werden vergütet:
 1.
 bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
 2.
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2).
+1
+
 § 12a * Anerkannte gemeinnützige Entlastungsdienste
-1 Kosten für Hilfe und Betreuung durch anerkannte gemeinnützige Entlastungsdienste werden höchstens für 32 Stunden pro Monat vergütet. Bei einem abgestuften Tarif
-wird nur der tiefste Tarif angerechnet, jedoch höchstens Fr. 35.– pro Stunde und
-Haushalt.
+1 Kosten für Hilfe und Betreuung zu Hause durch vom Departement anerkannte
+gemeinnützige Entlastungsdienste werden höchstens für 48 Stunden pro Monat vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, jedoch
+höchstens Fr. 35 pro Stunde und Haushalt. *
 § 13
 Haushaltshilfe
 1 Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich
@@ -263,15 +276,19 @@ nicht im gleichen Haushalt lebt oder
 SR 831.26
 SR 831.30
 
-RRV Ergänzungsleistungen zur AHV/IV
-
 831.31
 
+TG ELV
+
 § 14
+
 Begleitetes Wohnen *
-1 Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50.– pro
+
+Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50.– pro
 Stunde und Fr. 9 600.– pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. *
 2 … *
+1
+
 § 14a * Betreutes Wohnen
 1 Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu
 Hause werden mit höchstens Fr. 8 400.– pro Jahr und Wohnung vergütet, wenn:
@@ -288,8 +305,7 @@ Anrechnung der Hilflosenentschädigung
 wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den
 Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag
 nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
-2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten
-zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
+2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
 angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
 von den Kosten abgezogen.
 3 Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2 sinngemäss.
@@ -314,7 +330,7 @@ SR 831.30
 
 831.31
 
-RRV Ergänzungsleistungen zur AHV/IV
+TG ELV
 
 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
 besteht zudem bei Hilfsmitteln:
@@ -331,7 +347,8 @@ Leihweise Abgabe
 von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
 § 18
 Reparaturen, Anpassungen und Erneuerungen
-1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten
+sinngemäss die Vorschriften der Invalidenversicherung.
 § 19
 Verhältnis zu Leistungen anderer Versicherungen
 1 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
@@ -355,14 +372,14 @@ Jahr vergütet.
 
 8
 
-RRV Ergänzungsleistungen zur AHV/IV
+TG ELV
 
 831.31
 
 6. Schlussbestimmung
 § 22
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2008 in Kraft. 1)
+1 Diese Verordnung tritt am 1. Januar 2008 in Kraft.1)
 
 1)
 
@@ -372,7 +389,7 @@ vom Bund genehmigt am 10. März 2008.
 
 831.31
 
-RRV Ergänzungsleistungen zur AHV/IV
+TG ELV
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -418,6 +435,8 @@ Erlasstitel
 6.3.
 § 6 Abs. 1, 6.,
 6.3.
+§ 6 Abs. 1, 6.,
+6.4.
 
 10
 
@@ -593,13 +612,19 @@ geändert
 
 48/2012
 
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
+50/2010
+
 831.31
 
-RRV Ergänzungsleistungen zur AHV/IV
+TG ELV
 
 Element
-§ 6 Abs. 1, 6.,
-6.4.
 § 6 Abs. 1, 6.,
 6.4.
 § 6 Abs. 1, 7.
@@ -630,6 +655,7 @@ Element
 § 12
 § 12 Abs. 1
 § 12a
+§ 12a Abs. 1
 § 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
@@ -642,23 +668,15 @@ Element
 § 14a
 
 Beschluss
-14.12.2010
-
-Inkrafttreten
-01.01.2011
-
-Änderung
-eingefügt
-
-Amtsblatt
-50/2010
-
 27.11.2012
 
+Inkrafttreten
 01.01.2013
 
+Änderung
 geändert
 
+Amtsblatt
 48/2012
 
 14.12.2010
@@ -704,6 +722,7 @@ eingefügt
 05.12.2017
 05.12.2017
 05.12.2017
+03.12.2019
 14.12.2010
 05.12.2017
 14.12.2010
@@ -738,6 +757,7 @@ eingefügt
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
 01.01.2011
 01.01.2018
 01.01.2011
@@ -772,6 +792,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -806,6 +827,7 @@ eingefügt
 49/2017
 49/2017
 49/2017
+49/2019
 50/2010
 49/2017
 50/2010
