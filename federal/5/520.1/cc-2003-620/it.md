@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20170101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sulla protezione civile
 520.1
 
 (LPPC)
-del 4 ottobre 2002 (Stato 1° gennaio 2017)
+del 4 ottobre 2002 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 61 della Costituzione federale1;
@@ -347,8 +347,8 @@ cui il milite compie i 35 anni.
 
 Art. 14
 
-Estensione dell’obbligo di prestare servizio in caso
-di conflitto armato
+Estensione dell’obbligo di prestare servizio in caso di conflitto
+armato
 
 In caso di conflitto armato il Consiglio federale può inoltre obbligare a prestare
 servizio di protezione civile:
@@ -615,10 +615,9 @@ b.
 per svolgere lavori di ripristino;
 
 c.27 ...
-2bis Gli interventi per lavori di ripristino devono essere conclusi entro tre anni
-dall’evento. I militi di protezione civile possono essere chiamati in servizio per
-svolgere lavori di ripristino per al massimo 21 giorni all’anno. In casi eccezionali, il
-termine e il limite temporale massimo possono essere prolungati. Il Consiglio federale definisce i criteri.28
+2bis Gli interventi per lavori di ripristino devono essere conclusi entro tre anni dall’evento. I militi di protezione civile possono essere chiamati in servizio per svolgere
+lavori di ripristino per al massimo 21 giorni all’anno. In casi eccezionali, il termine e
+il limite temporale massimo possono essere prolungati. Il Consiglio federale definisce i criteri.28
 3 I Cantoni disciplinano la procedura di chiamata.29
 
 Art. 27a30
@@ -704,8 +703,7 @@ lo scopo e i compiti della protezione civile.
 
 a.
 
-ai lavori di ripristino che non possono essere conclusi entro tre mesi
-dall’evento;
+ai lavori di ripristino che non possono essere conclusi entro tre mesi dall’evento;
 
 b.
 
@@ -765,8 +763,8 @@ I proprietari e i locatari sono tenuti a tollerare sui loro fondi gli impianti t
 necessari alla protezione civile. L’eventuale deprezzamento è equamente risarcito.
 Art. 32
 
-Uso di proprietà in caso di catastrofi e in situazioni d’emergenza
-o in caso di conflitto armato
+Uso di proprietà in caso di catastrofi e in situazioni d’emergenza o in
+caso di conflitto armato
 
 In caso di catastrofi e in situazioni d’emergenza o in caso di conflitto armato, la
 protezione civile ha il diritto di requisire alle stesse condizioni dell’esercito.
@@ -1330,8 +1328,8 @@ danni che gli sono stati direttamente arrecati. Sono fatte salve le pretese risu
 danni causati intenzionalmente o per negligenza grave.65
 Art. 62
 
-Responsabilità per danni nei confronti della Confederazione,
-dei Cantoni e dei Comuni
+Responsabilità per danni nei confronti della Confederazione, dei
+Cantoni e dei Comuni
 
 1 Il personale insegnante e i militi della protezione civile sono responsabili per i
 
@@ -1387,53 +1385,56 @@ ordine.
 
 adeguata. In tal caso, se l’uso dell’oggetto personale in questione era necessario per
 ragioni di servizio, se ne terrà debitamente conto.
-Art. 65
+Art. 6567
 
 Prescrizione
 
-1 Il diritto al risarcimento nei confronti della Confederazione, dei Cantoni e dei
+1 Il diritto al risarcimento nei confronti della Confederazione, di un Cantone o di un
 
-Comuni secondo gli articoli 60 e 64 si prescrive in un anno dal giorno in cui il
-danneggiato ha avuto conoscenza del danno, e in ogni caso in cinque anni dal giorno
-in cui si è verificato il danno.
-2 Il diritto di regresso della Confederazione, dei Cantoni e dei Comuni secondo
+Comune secondo gli articoli 60 e 64 si prescrive secondo le disposizioni del Codice
+delle obbligazioni68 sugli atti illeciti. È considerata azione ai sensi dell’articolo 135
+numero 2 del Codice delle obbligazioni anche la richiesta scritta di risarcimento presentata alla Confederazione, al Cantone o al Comune.
+2 Il diritto di regresso della Confederazione, di un Cantone o di un Comune secondo
 
-l’articolo 61 si prescrive in un anno dal momento in cui l’avente diritto ha avuto
-conoscenza del danno e dell’identità del responsabile, e in ogni caso in cinque anni
-dal giorno in cui si è verificato il danno.
-3 Se il diritto al risarcimento o il diritto di regresso risulta da un reato per il quale il
+l’articolo 61 si prescrive in tre anni dal riconoscimento o dall’accertamento con
+forza di giudicato della responsabilità della Confederazione, del Cantone o del
+Comune, ma comunque in dieci anni o, in caso di morte di una persona o di lesione
+corporale, in 20 anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
+3 Il diritto al risarcimento della Confederazione, di un Cantone o di un Comune
 
-diritto penale prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
-4 Gli articoli 135 a 142 del Codice delle obbligazioni67 sono applicabili per analogia
+secondo l’articolo 62 si prescrive in tre anni dal giorno in cui la Confederazione, il
+Cantone o il Comune ha avuto conoscenza del danno e dell’identità del responsabile,
+ma comunque in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è
+cessato.
+4 Se il fatto dannoso commesso dal responsabile costituisce un fatto punibile, il dirit-
 
-alla prescrizione e alla sua interruzione. È considerata azione anche la richiesta di
-risarcimento inviata per scritto alla Confederazione, ai Cantoni e ai Comuni.
+to al risarcimento si prescrive al più presto alla scadenza del termine di prescrizione
+dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una
+sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla
+comunicazione della sentenza.
+
+67
+68
+
+20
+
+Nuovo testo giusta il n. 7 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina
+della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+RS 220
+
+Protezione della popolazione e protezione civile. LF
+
+520.1
 
 Capitolo 8: Protezione giuridica e procedimento
-Sezione 1: Pretese non pecuniarie68
-Art. 6669
+Sezione 1: Pretese non pecuniarie69
+Art. 6670
 
 Apprezzamento dell’idoneità al servizio di protezione civile
 
 1 Contro le decisioni della Commissione per la visita sanitaria di reclutamento e
 
 delle altre commissioni per la visita sanitaria in merito all’apprezzamento
-67
-68
-69
-
-20
-
-RS 220
-Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6015; FF 2009 5137).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6015; FF 2009 5137).
-
-Protezione della popolazione e protezione civile. LF
-
-520.1
-
 dell’idoneità al servizio di protezione civile è ammesso il ricorso presso un’altra
 Commissione per la visita sanitaria. Quest’ultima decide definitivamente.
 2 Hanno il diritto di ricorrere:
@@ -1458,34 +1459,39 @@ i medici del Servizio medico militare.
 
 3 La procedura di ricorso è retta dalle disposizioni della legge federale del 20 dicem-
 
-bre 196870 sulla procedura amministrativa.
-Art. 66a71
+bre 196871 sulla procedura amministrativa.
+Art. 66a72
 
 Attribuzione a una funzione
 
 Chi non accetta l’attribuzione a una funzione nella protezione civile può interporre
 ricorso al Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS).
-Art. 66b72
+Art. 66b73
 
 Ricorsi contro le decisioni cantonali di ultima istanza
 
 1 Nelle controversie di natura non pecuniaria, eccettuato l’ambito delle chiamate in
 
 servizio, le decisioni delle autorità cantonali di ultima istanza sono impugnabili con
-ricorso al Tribunale amministrativo federale.73
+ricorso al Tribunale amministrativo federale.74
 2 Il DDPS può impugnare le decisioni cantonali di ultima istanza con ricorso al Tri-
 
 bunale amministrativo federale. Su richiesta, le autorità cantonali di ultima istanza
 notificano senza indugio e gratuitamente al DDPS le loro decisioni.
-
+69
 70
 71
-
 72
 
 73
 
+74
+
+Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
 RS 172.021
 Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010 (RU 2010 6015; FF 2009 5137).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
@@ -1502,10 +1508,10 @@ Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1
 
 Protezione della popolazione e protezione civile
 
-Sezione 2: Pretese pecuniarie74
+Sezione 2: Pretese pecuniarie75
 Art. 67
 
-Competenze e ricorso75
+Competenze e ricorso76
 
 1 I Cantoni designano le autorità chiamate a decidere, a livello cantonale e comunale, sulle pretese di risarcimento e sulle azioni di regresso per danni occorsi durante i
 servizi di protezione civile cantonali e comunali. Contro la decisione di queste
@@ -1516,9 +1522,9 @@ danni occorsi durante i servizi di protezione civile organizzati o svolti dalla 
 3 L’UFPP decide sulle pretese di natura pecuniaria della Confederazione o nei con-
 
 fronti di essa quando sono fondate sulla presente legge e non concernono la responsabilità per danni.
-4 ...76
+4 ...77
 
-Art. 67a77
+Art. 67a78
 
 Opposizione
 
@@ -1532,7 +1538,7 @@ la decisione di cui al capoverso 1 può essere fatta opposizione entro
 30 giorni dalla notificazione.
 
 Capitolo 9: Disposizioni penali
-Art. 6878
+Art. 6879
 
 Infrazioni alla legge
 
@@ -1541,11 +1547,11 @@ Infrazioni alla legge
 intenzionalmente:
 a.
 
-74
 75
 76
 77
 78
+79
 
 22
 
@@ -1610,7 +1616,7 @@ può rinunciare a sporgere denuncia penale o ad avviare un procedimento penale; 
 ammonire l’interessato.
 6 Sono fatti salvi il perseguimento penale e l’azione civile in virtù di altre leggi.
 
-Art. 6979
+Art. 6980
 
 Infrazioni alle prescrizioni esecutive
 
@@ -1631,10 +1637,10 @@ Perseguimento penale
 1 Il perseguimento e il giudizio degli atti per cui la presente legge commina una pena
 
 spettano ai Cantoni.
-2 ...80
+2 ...81
 
-79
 80
+81
 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5891; FF 2010 5293).
@@ -1689,10 +1695,10 @@ dagli interventi in caso di conflitto armato.
 
 giamento, il rinnovamento e il cambiamento di utilizzazione degli impianti di protezione nonché, in caso di soppressione degli stessi, per lo smantellamento necessario
 delle installazioni tecniche di protezione. Se a seguito della soppressione di un centro sanitario protetto o di un ospedale protetto non è più raggiunto il numero minimo
-prescritto di posti letto, la Confederazione non si assume tali costi.81
+prescritto di posti letto, la Confederazione non si assume tali costi.82
 2bis Essa si assume i costi supplementari riconosciuti per la realizzazione e il rinnovamento di rifugi per beni culturali destinati agli archivi cantonali e alle collezioni
 d’importanza nazionale e i costi per l’equipaggiamento dei rifugi per beni culturali
-degli archivi cantonali.82
+degli archivi cantonali.83
 3 Essa versa un contributo forfettario annuale per la manutenzione degli impianti di
 
 protezione al fine di garantirne l’efficienza operativa in caso di conflitto armato.
@@ -1701,8 +1707,8 @@ protezione al fine di garantirne l’efficienza operativa in caso di conflitto a
 o private nel campo della protezione civile.
 5 La Confederazione non si assume:
 
-81
 82
+83
 
 24
 
@@ -1729,14 +1735,14 @@ Protezione della popolazione e protezione civile. LF
 520.1
 
 Capitolo 2: Trattamento di dati personali
-Art. 7283
+Art. 7284
 
 Trattamento di dati
 
 1 Per svolgere i suoi compiti nel quadro del reclutamento (art. 16) e dei controlli
 
 (art. 28), l’UFPP tratta i dati personali riguardanti i militi della protezione civile nel
-Sistema di gestione del personale dell’esercito e della protezione civile.84 Al riguardo può trattare i seguenti dati personali degni di particolare protezione e profili della
+Sistema di gestione del personale dell’esercito e della protezione civile.85 Al riguardo può trattare i seguenti dati personali degni di particolare protezione e profili della
 personalità:
 a.
 
@@ -1758,28 +1764,28 @@ dati concernenti la salute;
 
 b.
 
-profili della personalità per la valutazione del potenziale per funzioni di quadro o di specialista.85
+profili della personalità per la valutazione del potenziale per funzioni di quadro o di specialista.86
 
-1ter …86
+1ter …87
 2 I Cantoni possono trattare i dati riguardanti i militi della protezione civile se ciò è
 
 necessario per l’adempimento dei loro compiti secondo la presente legge. In particolare essi possono trattare i dati sanitari riguardanti i militi della protezione civile
 necessari per l’apprezzamento dell’idoneità a prestare servizio.
 3 I dati di cui al capoverso 2 devono essere distrutti al più tardi cinque anni dopo il
 
-proscioglimento dall’obbligo di prestare servizio di protezione civile.87
-4 …88
+proscioglimento dall’obbligo di prestare servizio di protezione civile.88
+4 …89
 5 L’UFPP e i Cantoni sono autorizzati a utilizzare sistematicamente il numero di
 
-assicurato AVS per eseguire i controlli.89
-83
+assicurato AVS per eseguire i controlli.90
 84
 85
 86
-
 87
+
 88
 89
+90
 
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione
 militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
@@ -1810,18 +1816,18 @@ Comunicazione di dati
 1 Gli organi cantonali addetti ai controlli trasmettono all’UFPP i dati relativi ai militi
 
 della protezione civile, per quanto questi siano necessari all’adempimento dei compiti secondo la presente legge.
-2 Essi comunicano inoltre i dati all’assicurazione militare90, il quale li utilizza nello
+2 Essi comunicano inoltre i dati all’assicurazione militare91, il quale li utilizza nello
 
-svolgimento dei suoi compiti secondo la LAM91.
+svolgimento dei suoi compiti secondo la LAM92.
 2bis L’UFPP può mettere a disposizione degli organi cantonali responsabili dell’istru-
 
-zione le valutazioni del potenziale per funzioni di quadro o di specialista dei partecipanti ai servizi d’istruzione della Confederazione.92
+zione le valutazioni del potenziale per funzioni di quadro o di specialista dei partecipanti ai servizi d’istruzione della Confederazione.93
 3 L’UFPP può comunicare o rendere accessibili mediante procedura di richiamo i
 
 dati del sistema informatico centralizzato della protezione civile agli organi federali
-competenti nonché agli organi cantonali responsabili della protezione civile.93
+competenti nonché agli organi cantonali responsabili della protezione civile.94
 
-Capitolo 3:94 Prestazioni commerciali
+Capitolo 3:95 Prestazioni commerciali
 Art. 73a
 1 L’UFPP può fornire prestazioni commerciali a terzi se tali prestazioni:
 
@@ -1842,15 +1848,8 @@ non richiedono importanti mezzi materiali e risorse di personale supplementari.
 analitica, a prezzi che coprano almeno i costi. Il Dipartimento federale della difesa,
 della protezione della popolazione e dello sport può prevedere eccezioni per determinate prestazioni, se non ne risulta alcuna concorrenza per l’economia privata.
 
-Capitolo 4:95 Disposizioni finali
-Art. 74
-
-Vigilanza
-
-Il Consiglio federale esercita la vigilanza.
-90
-
 91
+
 92
 93
 94
@@ -1868,13 +1867,18 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 201
 (RU 2011 5891; FF 2010 5293).
 Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6015; FF 2009 5137).
-Originario Cap. 3.
 
 Protezione della popolazione e protezione civile. LF
 
-Art. 75
-
 520.1
+
+Capitolo 4:96 Disposizioni finali
+Art. 74
+
+Vigilanza
+
+Il Consiglio federale esercita la vigilanza.
+Art. 75
 
 Disposizioni esecutive
 
@@ -1882,7 +1886,7 @@ Disposizioni esecutive
 2 Esso può delegare competenze legislative all’UFPP.
 3 Per il resto, l’esecuzione spetta ai Cantoni.
 
-Art. 75a96
+Art. 75a97
 
 Delega di compiti d’esecuzione
 
@@ -1895,11 +1899,11 @@ Diritto previgente: abrogazione
 Le seguenti leggi federali sono abrogate:
 1.
 
-Legge federale del 17 giugno 199497 sulla protezione civile;
+Legge federale del 17 giugno 199498 sulla protezione civile;
 
 2.
 
-Legge federale del 4 ottobre 196398 sull’edilizia di protezione civile.
+Legge federale del 4 ottobre 196399 sull’edilizia di protezione civile.
 
 Art. 77
 
@@ -1908,18 +1912,19 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200499
+Data dell’entrata in vigore: 1° gennaio 2004100
 
 96
 97
-98
-99
 
+Originario Cap. 3.
 Introdotto dal n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4277; FF 2014 5939).
+98
 [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14]
+99
 [RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
-DCF del 30 ott. 2003.
+100 DCF del 30 ott. 2003.
 
 27
 
