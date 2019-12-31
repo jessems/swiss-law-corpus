@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/59366/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ zum Gesetz über die Verkehrsabgaben und den
 Vollzug des eidgenössischen
 Strassenverkehrsrechtes *
 (Strassenverkehrsverordnung)
-vom 9. Dezember 1986 (Stand 1. März 2017)
+vom 9. Dezember 1986 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben
-und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994 1 sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 19932,
-auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes, 3 *
+und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941 sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 19932,
+auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,3 *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -31,6 +31,9 @@ Das Strassenverkehrsamt vollzieht das Strassenverkehrsrecht und das Gesetz über
 Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom
 15. März 1994, wenn nichts anderes vorgesehen ist.
 1
+
+Die Dienststelle Verkehr und Infrastruktur4 vollzieht die Strassensignalisationsverordnung vom 5. September 19795. Besondere Regelungen bleiben vorbehalten.
+2
 
 1
 2
@@ -50,13 +53,14 @@ G 1986 262
 
 Nr. 777
 
-Die Dienststelle Verkehr und Infrastruktur 4 vollzieht die Strassensignalisationsverordnung vom 5. September 19795. Besondere Regelungen bleiben vorbehalten.
-2
-
-Die Luzerner Polizei6 ist die zuständige Behörde für die Bewilligung von sportlichen
-Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom
-19. Dezember 19587. *
 3
+
+Die Luzerner Polizei *
+a. * erhebt bei Widerhandlungen gegen eidgenössisches Strassenverkehrsrecht, die sie
+bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen,
+b. * ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen
+nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember
+19586.
 
 § 2*
 1
@@ -93,33 +97,29 @@ Fr. 122.–; jede weitere PS beträgt Fr. 24.–. *
 
 3
 
-4
-
-5
-6
-
-7
-
 Für Fahrräder wird keine Steuer erhoben. *
-
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und
-Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
-SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-in den §§ 1 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-SR 741.01
-
-Nr. 777
-
-3
 
 § 4a *
 
 Reduzierte Steuer
 Die Verkehrssteuer für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellenoder Hybridantrieb der Fahrzeugarten gemäss § 13 Absatz 1d und 1h des Gesetzes beträgt 80 Prozent des entsprechenden Steueransatzes. *
 1
+
+4
+
+5
+6
+
+Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
+2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und
+Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
+SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+SR 741.01
+
+Nr. 777
+
+3
 
 2
 
@@ -188,11 +188,6 @@ Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werki
 3
 
 Die Abgabe wird ab Beginn des Monats berechnet, in dem die Bewilligung erteilt wurde.
-
-4
-
-Nr. 777
-
 4
 
 Bei vorzeitiger definitiver Rückgabe der Dauerbewilligung werden über den laufenden
@@ -200,6 +195,10 @@ Monat hinaus bezahlte Abgaben zurückerstattet.
 5
 
 Bei Fahrzeugwechsel werden bereits bezahlte Abgaben angerechnet.
+
+4
+
+Nr. 777
 
 § 4f *
 
@@ -228,8 +227,8 @@ Zeitpunkt, in dem ein Fahrzeug mit luzernischen Kontrollschildern hätte versehe
 
 2
 
-Die Verkehrssteuer ist ungeachtet des Zeitpunkts der Rückgabe der Kontrollschilder für
-mindestens 15 Tage zu entrichten.
+Die Verkehrssteuer ist ungeachtet des Zeitpunkts der Rückgabe der Kontrollschilder
+für mindestens 15 Tage zu entrichten.
 
 § 7*
 
@@ -238,9 +237,10 @@ Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben ber
 1
 
 2
-3
 
 1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. *
+
+3
 
 Bei Personenwagen, Motorrädern, Kleinmotorfahrzeugen und dreirädrigen
 Motorfahrzeugen mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb
@@ -258,16 +258,16 @@ für die weiteren kW
 Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert, gilt
 Letzterer für die Steuerberechnung.
 
-Nr. 777
-
-5
-
 § 8*
 
 Bezug
 Das Strassenverkehrsamt stellt für die Bezahlung der Abgaben Rechnung und legt die
 Zahlungsfristen fest. In Härtefällen kann die Frist auf Gesuch hin erstreckt werden. *
 1
+
+Nr. 777
+
+5
 
 2
 
@@ -283,8 +283,8 @@ Die Beträge werden auf ganze Franken berechnet, wobei Bruchteile bis 49 Rappen 
 § 8a *
 
 Barzahlung
-Tagesausweise und Fahrzeugausweise bei provisorischer Immatrikulation von Fahrzeugen werden nur gegen Barzahlung der für die Gültigkeitsdauer geschuldeten Steuern und
-Abgaben erteilt.
+Tagesausweise und Fahrzeugausweise bei provisorischer Immatrikulation von Fahrzeugen werden nur gegen Barzahlung der für die Gültigkeitsdauer geschuldeten Steuern
+und Abgaben erteilt.
 1
 
 2
@@ -306,7 +306,8 @@ Fahrzeugausweis und die Kontrollschilder verweigert oder entzogen.
 § 10 *
 
 Rückerstattung und Gutschrift
-Werden die Kontrollschilder hinterlegt, werden dem Halter die bezahlten und nicht verfallenen Verkehrssteuern mit einer Anzeige gutgeschrieben oder zurückerstattet. Gutschriften sind auf Verlangen auszuzahlen.
+Werden die Kontrollschilder hinterlegt, werden dem Halter die bezahlten und nicht
+verfallenen Verkehrssteuern mit einer Anzeige gutgeschrieben oder zurückerstattet. Gutschriften sind auf Verlangen auszuzahlen.
 1
 
 2
@@ -326,14 +327,14 @@ Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie
 geworden sind.
 1
 
-6
-
-Nr. 777
-
 2
 
 Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert
 fünf Jahren zurückfordern.
+
+6
+
+Nr. 777
 
 4 Verkehrsmedizinische und verkehrspsychologische
 Untersuchungen *
@@ -358,9 +359,7 @@ im Zusammenhang mit verkehrsmedizinischen Untersuchungsergebnissen und Abklärun
 
 …
 
-§ 14b *
-
-…
+§ 14b * …
 
 5 Verkehrsunterricht
 § 15
@@ -375,10 +374,6 @@ Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgef
 Durchführung
 Das Strassenverkehrsamt organisiert den Verkehrsunterricht. Es zieht Fachleute bei.
 
-Nr. 777
-
-7
-
 6 Kontrollschilder *
 § 16a *
 
@@ -388,17 +383,20 @@ leihweise abgegeben und bleiben im Eigentum des Staates, ausgenommen befristete
 Schilder.
 1
 
+Nr. 777
+
+7
+
 2
 
 Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters
 ersetzt.
 
-§ 16b *
+§ 16b * Hinterlegung
+1
 
-Hinterlegung
 Werden Kontrollschilder hinterlegt, bleiben sie für mindestens ein Jahr auf den Namen
 des Halters reserviert.
-1
 
 § 16c *
 1
@@ -425,31 +423,29 @@ einbringt und diese im Handelsregister eingetragen ist.
 § 17 *
 
 Dienststelle Verkehr und Infrastruktur
-Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
+Die Dienststelle Verkehr und Infrastruktur ist auf Kantonsstrassen und Gemeindestrassen 1. Klasse sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten. *
 1
 
 2
 
-Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
+…*
+
+§ 18 *
+
+Gemeinden
+Die Gemeinden sind auf Gemeindestrassen 2. und 3. Klasse sowie öffentlichen Privatund Güterstrassen für Verkehrsanordnungen zuständig. *
+1
 
 8
 
 Nr. 777
 
-§ 18 *
-
-Gemeinden
-
-Die Gemeinden sind ausser auf Nationalstrassen8 und Kantonsstrassen9 sowie in deren
-Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern
-ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
-1
-
 § 19 *
 
 Polizei
 Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im
-Strassenverkehr, zur kurzfristigen Bekämpfung von hohen Luftschadstoffbelastungen infolge austauscharmer Wetterlagen sowie bei Veranstaltungen wie Umzügen, Märkten
+Strassenverkehr, zur kurzfristigen Bekämpfung von hohen Luftschadstoffbelastungen
+infolge austauscharmer Wetterlagen sowie bei Veranstaltungen wie Umzügen, Märkten
 und Sportanlässen. *
 1
 
@@ -491,23 +487,15 @@ Bauunternehmen müssen Arbeiten, die sich auf den Strassenverkehr auswirken, min
 Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen
 oder Drehkellen genügend gesichert werden können.
 
-8
-9
+§ 23b * Stellungnahme *
+1
 
-vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
-vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. 757.
+Vor dem Erlass von Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten holt die Gemeinde die
+Stellungnahme der Dienststelle Verkehr und Infrastruktur ein und stellt ihr die erforderlichen Unterlagen zu. *
 
 Nr. 777
 
 9
-
-§ 23b *
-
-Meldepflicht
-Die Gemeinden melden Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten mindestens 20 Tage
-vor deren Veröffentlichung der Dienststelle Verkehr und Infrastruktur und stellen ihr die
-erforderlichen Unterlagen zu.
-1
 
 § 24 *
 
@@ -531,7 +519,7 @@ ist.
 
 Beschwerden
 
-Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht 10 angefochten werden. *
+Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht7 angefochten werden. *
 1
 
 2
@@ -539,39 +527,40 @@ Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht 10 ange
 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der
 Gemeinden anzufechten.
 
-§ 26b *
+§ 26b * Verzeichnis
 1
 
-Verzeichnis
 Die Behörden führen über ihre Verkehrsanordnungen ein Verzeichnis.
 
 § 26c *
 
 Ausführung von Verkehrsanordnungen
-Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei
-den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
+Bei Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen
+Strassen die Gemeinde die Verkehrsanordnungen aus. *
 1
 
-§ 26d *
+§ 26d * Gebühren
+1
 
-Gebühren
 Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
-1
+2
 
-10
+Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 19828 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+
+7
+
+8
 
 Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+SRL Nr. 681
 
 10
 
 Nr. 777
 
-2
-
-Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 198211 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 3
 
-Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege12 zur Anwendung gelangt.
+Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege9 zur Anwendung gelangt.
 
 § 27 *
 
@@ -583,8 +572,8 @@ Motorfahrzeugführer und -führerinnen *
 1
 
 Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeitsund Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni
-199513 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren
-Personenwagen vom 6. Mai 198114 (ARV 2).
+199510 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren
+Personenwagen vom 6. Mai 198111 (ARV 2).
 2
 
 Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
@@ -594,22 +583,20 @@ Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
 Aufhebung bisherigen Rechts
 Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des
-eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983 15 wird aufgehoben.
+eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 198312 wird aufgehoben.
 1
 
 § 29 *
 1
 
+9
+10
 11
 12
-13
-14
-15
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
 
-SRL Nr. 681
 SRL Nr. 40
 SR 822.221
 SR 822.222
@@ -626,6 +613,9 @@ Erlasstitel
 Ingress
 §1
 § 1 Abs. 3
+§ 1 Abs. 3
+§ 1 Abs. 3, a.
+§ 1 Abs. 3, b.
 §2
 §4
 § 4 Abs. 1
@@ -678,9 +668,6 @@ Titel 4
 § 13
 § 13
 § 13 Abs. 1
-§ 13 Abs. 2
-§ 14
-§ 14
 
 Beschlussdatum
 09.12.1986
@@ -688,6 +675,9 @@ Beschlussdatum
 07.12.1999
 07.12.1999
 02.12.2003
+26.11.2019
+26.11.2019
+26.11.2019
 07.12.1999
 09.08.1994
 24.01.2017
@@ -740,9 +730,6 @@ Beschlussdatum
 11.12.2007
 06.12.2016
 06.12.2016
-06.12.2016
-11.12.2007
-06.12.2016
 
 Inkrafttreten
 01.01.1987
@@ -750,6 +737,9 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2004
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2000
 01.10.1994
 01.03.2017
@@ -802,9 +792,6 @@ Inkrafttreten
 01.01.2008
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2008
-01.01.2017
 
 Änderung
 Erstfassung
@@ -812,6 +799,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -864,9 +854,6 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
-aufgehoben
 
 Fundstelle G
 G 1986 262
@@ -874,6 +861,9 @@ G 1999 338
 G 1999 338
 G 1999 338
 G 2003 381
+G 2019-066
+G 2019-066
+G 2019-066
 G 1999 338
 G 1994 175
 G 2017-011
@@ -926,12 +916,12 @@ G 2016-62
 G 2007 539
 G 2016-62
 G 2016-62
-G 2016-62
-G 2007 539
-G 2016-62
 
 12
 Element
+§ 13 Abs. 2
+§ 14
+§ 14
 § 14a
 § 14a
 § 14b
@@ -944,7 +934,10 @@ Titel 6
 Titel 7
 Titel 7.1
 § 17
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 18
+§ 18 Abs. 1
 § 19
 § 19 Abs. 1
 § 19 Abs. 3
@@ -956,6 +949,8 @@ Titel 7.2
 § 23
 § 23a
 § 23b
+§ 23b
+§ 23b Abs. 1
 § 24
 § 25
 § 26
@@ -963,6 +958,7 @@ Titel 7.2
 § 26a Abs. 1
 § 26b
 § 26c
+§ 26c Abs. 1
 § 26d
 § 27
 Titel 8
@@ -972,6 +968,9 @@ Titel 8
 
 Nr. 777
 Beschlussdatum
+06.12.2016
+11.12.2007
+06.12.2016
 11.12.2007
 06.12.2016
 11.12.2007
@@ -984,7 +983,10 @@ Beschlussdatum
 27.11.1987
 27.11.1987
 07.12.1999
+15.10.2019
+15.10.2019
 07.12.1999
+15.10.2019
 07.12.1999
 12.12.2006
 04.04.2006
@@ -996,6 +998,8 @@ Beschlussdatum
 22.11.2002
 07.12.1999
 07.12.1999
+15.10.2019
+15.10.2019
 07.12.1999
 07.12.1999
 07.12.1999
@@ -1003,6 +1007,7 @@ Beschlussdatum
 22.11.2002
 07.12.1999
 07.12.1999
+15.10.2019
 07.12.1999
 07.12.1999
 05.02.1999
@@ -1011,6 +1016,9 @@ Beschlussdatum
 27.11.1987
 
 Inkrafttreten
+01.01.2017
+01.01.2008
+01.01.2017
 01.01.2008
 01.01.2017
 01.01.2008
@@ -1023,7 +1031,10 @@ Inkrafttreten
 01.01.1988
 01.01.1988
 01.01.2000
+01.01.2020
+01.01.2020
 01.01.2000
+01.01.2020
 01.01.2000
 01.01.2007
 01.05.2006
@@ -1035,6 +1046,8 @@ Inkrafttreten
 01.01.2003
 01.01.2000
 01.01.2000
+01.01.2020
+01.01.2020
 01.01.2000
 01.01.2000
 01.01.2000
@@ -1042,6 +1055,7 @@ Inkrafttreten
 01.01.2003
 01.01.2000
 01.01.2000
+01.01.2020
 01.01.2000
 01.01.2000
 01.03.1999
@@ -1050,6 +1064,9 @@ Inkrafttreten
 01.01.1988
 
 Änderung
+geändert
+geändert
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -1063,6 +1080,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1074,6 +1094,8 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -1081,6 +1103,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -1089,6 +1112,9 @@ geändert
 geändert
 
 Fundstelle G
+G 2016-62
+G 2007 539
+G 2016-62
 G 2007 539
 G 2016-62
 G 2007 539
@@ -1101,7 +1127,10 @@ G 2006 377
 G 1987 300
 G 1987 300
 G 1999 338
+G 2019-046
+G 2019-046
 G 1999 338
+G 2019-046
 G 1999 338
 G 2006 400
 G 2006 56
@@ -1113,6 +1142,8 @@ G 1999 338
 G 2002 541
 G 1999 338
 G 1999 338
+G 2019-046
+G 2019-046
 G 1999 338
 G 1999 338
 G 1999 338
@@ -1120,6 +1151,7 @@ G 1999 338
 G 2002 541
 G 1999 338
 G 1999 338
+G 2019-046
 G 1999 338
 G 1999 338
 G 1999 17
@@ -1481,6 +1513,15 @@ Beschlussdatum
 24.01.2017
 24.01.2017
 23.05.2017
+15.10.2019
+15.10.2019
+15.10.2019
+15.10.2019
+15.10.2019
+15.10.2019
+26.11.2019
+26.11.2019
+26.11.2019
 
 Nr. 777
 Inkrafttreten
@@ -1521,6 +1562,15 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 19 Abs. 1
@@ -1560,6 +1610,15 @@ Titel 4
 § 4e Abs. 1, b.
 § 4e Abs. 1, c.
 § 7 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 18 Abs. 1
+§ 23b
+§ 23b Abs. 1
+§ 26c Abs. 1
+§ 1 Abs. 3
+§ 1 Abs. 3, a.
+§ 1 Abs. 3, b.
 
 Änderung
 geändert
@@ -1599,6 +1658,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2006 400
@@ -1638,3 +1706,12 @@ G 2017-011
 G 2017-011
 G 2017-011
 G 2017-059
+G 2019-046
+G 2019-046
+G 2019-046
+G 2019-046
+G 2019-046
+G 2019-046
+G 2019-066
+G 2019-066
+G 2019-066
