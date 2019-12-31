@@ -1,32 +1,31 @@
 ---
 jurisdiction: "UR"
 number: "1.4221"
-title: "REGLEMENT zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
+title: "REGLEMENT zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88108/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17851"
 format: "pdf"
 ---
 
 1.4221
 REGLEMENT
-zum Bundesgesetz über die Ausländerinnen und Ausländer und zum
-Asylgesetz
-(vom 18. September 20071; Stand am 1. Januar 2011)
+zum Bundesgesetz über die Ausländerinnen und Ausländer und über
+die Integration und zum Asylgesetz
+(vom 26. November 20191; Stand am 1. Januar 2020)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 124 des Bundesgesetzes vom 16. Dezember 2005 über
-die Ausländerinnen und Ausländer (AuG)2, das Asylgesetz vom
-26. Juni 1998 (AsylG)3 und Artikel 94 der Kantonsverfassung4,
+gestützt auf Artikel 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz)2vom 16. Dezember 2005, auf das Asylgesetz3 vom 26. Juni 1998
+und auf Artikel 94 der Verfassung des Kantons Uri4,
 beschliesst:
 1. Abschnitt:
 
 Gegenstand
 
 Artikel 1
-Dieses Reglement vollzieht das Bundesgesetz über die Ausländerinnen und
-Ausländer, das Asylgesetz und die gestützt darauf erlassenen Verordnungen des Bundesrats.
+Dieses Reglement vollzieht das Ausländer- und Integrationsgesetz, das
+Asylgesetz und die gestützt darauf erlassenen Verordnungen des Bundesrats.
 2. Abschnitt:
 
 Ausländerinnen und Ausländer
@@ -37,14 +36,14 @@ Amt für Arbeit und Migration
 
 1 Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im
 
-Sinne des Bundesgesetzes über die Ausländerinnen und Ausländer und der
-darauf abgestützten Verordnungen.
+Sinne des Ausländer- und Integrationsgesetzes und der darauf gestützten
+Verordnungen.
 2 Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden
 
 überträgt und die weder nach Bundesrecht noch nach kantonalem Recht
 ausdrücklich einer anderen Behörde zugewiesen sind.
 
-AB vom 5. Oktober 2007
+AB vom 13. Dezember 2019
 SR 142.20
 SR 142.31
 4
@@ -58,87 +57,48 @@ RB 1.1101
 1.4221
 Artikel 3
 
-Kantonspolizei
-
-1 Die Kantonspolizei unterstützt das Amt für Arbeit und Migration beim
-
-Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer und
-des Asylgesetzes.
-2 Insbesondere trifft sie im Auftrag des Amts Abklärungen, hört sie Auslän-
-
-derinnen und Ausländer an und wirkt sie mit beim Vollzug von Zwangsmassnahmen, die das Amt für Arbeit und Migration angeordnet hat.
-Artikel 4
-
 Einwohnergemeinden
 
 1 Die Einwohnergemeinden führen eine Kontrolle über Ausländerinnen und
 
-Ausländer, die sich in der Gemeinde aufhalten. Sie sind die zuständige
-Behörde für die An- und Abmeldung nach Artikel 12 und 15 des Bundesgesetzes über die Ausländerinnen und Ausländer.
-2 Sie leisten Amtshilfe nach Artikel 97 des Bundesgesetzes über die Auslän-
+Ausländer, die sich in der Gemeinde aufhalten. Sie sind die gemäss
+Artikel 17 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit 5
+für die An- und Abmeldung nach Artikel 12 und 15 des Ausländer- und Integrationsgesetzes zuständige Behörde.
+2 Sie leisten Amtshilfe nach Artikel 97 des Ausländer- und Integrationsge-
 
-derinnen und Ausländer.
-Artikel 5
+setzes.
+
+Artikel 4
 
 Ansprechstelle für Integrationsfragen
 
 Das Amt für Volksschulen ist Ansprechstelle für Integrationsfragen nach
-Artikel 57 des Bundesgesetzes über die Ausländerinnen und Ausländer.
-Artikel 6
-
-Zuständige richterliche Behörde
-
-1 Das Zwangsmassnahmengericht nach Artikel 19e des Gesetzes über die
-
-Organisation der richterlichen Behörden5 ist die kantonale richterliche
-Behörde im Sinne des Bundesgesetzes über die Ausländerinnen und
-Ausländer und der darauf abgestützten Verordnungen. 6
-2 Sie oder er hat insbesondere:
-
-a) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen
-(Art. 70 Abs. 2 AuG);
-b) auf Gesuch hin nachträglich die Rechtmässigkeit der Festhaltung zu
-überprüfen (Art. 73 Abs. 5 AuG);
-c) Beschwerden gegen angeordnete Ein- und Ausgrenzung zu beurteilen
-(Art. 74 Abs. 3 AuG);
-d) die Rechtmässigkeit und Angemessenheit der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft zu prüfen (Art. 80 Abs. 2 AuG).
-
-RB 2.3221
-Fassung gemäss RRB vom 10. Mai 2011, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 20. Mai 2011).
-5
-6
-
-2
-
-1.4221
-3 Entscheidungen der zuständigen richterlichen Behörde nach Absatz 1 und
-
-2 können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
+Artikel 56 Absatz 4 des Ausländer- und Integrationsgesetzes.
 3. Abschnitt:
 
-Asylsuchende
+Asylsuchende, vorläufig aufgenommene Personen und
+Flüchtlinge
 
-Artikel 7
+Artikel 5
 
 Amt für Arbeit und Migration
 
 1 Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im
 
-Sinne des Asylgesetzes und der darauf abgestützten Verordnungen.
+Sinne des Asylgesetzes und der darauf gestützten Verordnungen.
 
 2 Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden
 
 überträgt und die weder nach Bundesrecht noch nach kantonalem Recht
 ausdrücklich einer anderen Behörde zugewiesen sind. Dazu kann es die
 Hilfe der Kantonspolizei beanspruchen.
-Artikel 8
+Artikel 6
 
-Gesundheits-, Sozial- und Umweltdirektion
+Amt für Soziales
 
-1 Die Gesundheits-, Sozial- und Umweltdirektion ist die zuständige Sozialhil-
+1 Das Amt für Soziales ist die zuständige Sozialhilfebehörde im Sinne von
 
-febehörde im Sinne von Artikel 80 des Asylgesetzes.
+Artikel 80a des Asylgesetzes.
 
 2 Sie gewährleistet die Sozialhilfe für Personen, die sich gestützt auf das
 
@@ -149,32 +109,83 @@ sind diesen gleichgestellt.
 
 Aufenthaltsort zu. Sie kann diesen eine Unterkunft zuweisen oder sie
 kollektiv unterbringen.
-Artikel 9
+
+4 Das Amt für Soziales meldet als zuständige kantonale Sozialhilfebehörde
+
+im Sinne von Artikel 53 Absatz 5 des Ausländer- und Integrationsgesetzes
+
+5
+
+SR 142.201
+
+2
+
+1.4221
+stellenlose anerkannte Flüchtlinge und vorläufig aufgenommene Personen
+bei der öffentlichen Arbeitsvermittlung.
+Artikel 7
 
 Einwohnergemeinden
 
 1 Die Einwohnergemeinden sorgen für die Unterkunft jener Asylsuchenden,
 
 die der Kanton ihnen zuweist, sofern nicht der Kanton oder in dessen
-Auftrag ein zugelassenes Hilfswerk diese Aufgabe übernimmt.
+Auftrag Dritter diese Aufgabe übernimmt.
 
 2 Sie gewähren Flüchtlingen mit Niederlassungsbewilligung, die sich in ihrer
 
-Gemeinde aufhalten, Sozialhilfe nach dem Sozialhilfegesetz 7.
-
+Gemeinde aufhalten, Sozialhilfe nach dem Gesetz über die öffentliche Sozialhilfe6.
 3 Zudem gewähren sie jenen Personen Nothilfe, die ihrer Gemeinde
 
-zugewiesen sind und auf deren Asylgesuch nicht eingetreten oder deren
-Asylgesuch rechtskräftig abgewiesen worden ist.
+zugewiesen und auf deren Asylgesuch nicht eingetreten oder deren Asylgesuch rechtskräftig abgewiesen worden ist.
+4. Abschnitt:
 
+Andere Behörden
+
+Artikel 8
+
+Kantonspolizei
+
+1 Die Kantonspolizei unterstützt das Amt für Arbeit und Migration beim
+
+Vollzug des Ausländer- und Integrationsgesetzes und des Asylgesetzes.
+2 Insbesondere trifft sie im Auftrag des Amts Abklärungen, hört sie Auslän-
+
+derinnen und Ausländer an und wirkt sie mit beim Vollzug von Zwangsmassnahmen, die das Amt für Arbeit und Migration angeordnet hat.
+Artikel 9
+
+Zuständige richterliche Behörde
+
+1 Sieht das Bundesrecht eine richterliche Überprüfung einer Zwangsmass-
+
+nahme oder die Zustimmung einer Zwangsmassnahme vor, so urteilt das
+Zwangsmassnahmengericht nach Artikel 19e des Gesetzes über die Organisation der richterlichen Behörden7 als kantonale richterliche Behörde.
+2 Es hat insbesondere:
+
+a) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen
+(Art. 70 Abs. 2 Ausländer- und Integrationsgesetz);
+b) auf Gesuch hin nachträglich die Rechtmässigkeit der Festhaltung zu
+überprüfen (Art. 73 Abs. 5 Ausländer- und Integrationsgesetz);
+c) Beschwerden gegen angeordnete Ein- und Ausgrenzung zu beurteilen
+(Art. 74 Abs. 3 Ausländer- und Integrationsgesetz);
+
+6
 7
 
 RB 20.3421
+RB 2.3221
 
 3
 
 1.4221
-4. Abschnitt:
+d) die Rechtmässigkeit und Angemessenheit der Vorbereitungshaft (Art. 75
+Ausländer- und Integrationsgesetz), Ausschaffungshaft (Art. 76
+Ausländer- und Integrationsgesetz), Haft im Rahmen des Dublin-Verfahrens (Art. 76a Ausländer- und Integrationsgesetz) und Durchsetzungshaft (Art. 78 Ausländer- und Integrationsgesetz) zu prüfen (Art. 80 Abs. 2
+Ausländer- und Integrationsgesetz).
+3 Entscheidungen der zuständigen richterlichen Behörde können mit
+
+Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
+5. Abschnitt:
 
 Schlussbestimmungen
 
@@ -184,11 +195,11 @@ Rechtsmittel
 
 1 Verfügungen, die die Behörden nach diesem Reglement gestützt auf das
 
-Bundesgesetz über die Ausländerinnen und Ausländer, das Asylgesetz oder
-auf die gestützt darauf erlassenen Verordnungen des Bundesrats treffen,
-können innert dreissig Tagen seit der Eröffnung mit Einsprache bei der
-verfügenden Behörde angefochten werden. Vorbehalten bleiben besondere
-Bestimmungen nach diesem Reglement.
+Ausländer- und Integrationsgesetz, auf das Asylgesetz oder auf die gestützt
+darauf erlassenen Verordnungen des Bundesrats treffen, können innert 30
+Tagen seit der Eröffnung mit Einsprache bei der verfügenden Behörde
+angefochten werden. Vorbehalten bleiben besondere Bestimmungen nach
+diesem Reglement.
 2 Der Einspracheentscheid ist direkt mit Verwaltungsgerichtsbeschwerde
 
 beim Obergericht anfechtbar.
@@ -200,16 +211,16 @@ Artikel 11
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 8. Juli 2003 zum Bundesgesetz über Aufenthalt und
-Niederlassung der Ausländer und zum Asylgesetz 9 wird aufgehoben.
+Das Reglement vom 18. September 2007 zum Bundesgesetz über die
+Ausländerinnen und Ausländer und zum Asylgesetz 9 wird aufgehoben.
 Artikel 12
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 2008 in Kraft.
+Dieses Reglement tritt am 1. Januar 2020 in Kraft.
 Im Namen des Regierungsrats
-Der Landammann: Dr. Markus Stadler
-Der Kanzleidirektor: Dr. Peter Huber
+Der Landammann: Roger Nager
+Der Kanzleidirektor: Roman Balli
 
 8
 9
