@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2474/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Kantonspolizei
 
 (PolG)
 
-vom 11.11.2016 (Stand 01.01.2018)
+vom 11.11.2016 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -728,7 +728,7 @@ verordnet:[^1]
 - c) die Unterkunft;
 - d) die Entschädigungen;
 - e) den Urlaub;
-- f) das Disziplinarfahren betreffend den Verweis.
+- f) \* die administrativen Massnahmen.
 
 # 7 Gemeindepolizei - Status, Aufträge und Zusammenarbeit
 
@@ -908,6 +908,12 @@ verordnet:[^1]
 
 <sup>1</sup> Der Staatsrat erlässt die Vollzugsbestimmungen zu diesem Gesetz.
 
+# T1 Übergangsbestimmung der Änderung vom 09.05.2019 \*
+
+###### Art. T1-1 \* Hängige Verfahren
+
+<sup>1</sup> Zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes hängige Verfahren werden nach den Bestimmungen des bisherigen Rechts zu Ende geführt.
+
 CSW BO/Abl. 49/2016, 49/2017
 
 # Änderungstabelle - Nach Beschluss
@@ -915,11 +921,17 @@ CSW BO/Abl. 49/2016, 49/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 11.11.2016 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 49/2016, 49/2017 |
+| 09.05.2019 | 01.01.2020 | Art. 71 Abs. 1, f) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.11.2016 | 01.01.2018 | Erstfassung | BO/Abl. 49/2016, 49/2017 |
+| Art. 71 Abs. 1, f) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Titel T1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.

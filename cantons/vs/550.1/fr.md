@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2474/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la police cantonale
 
 (LPol)
 
-du 11.11.2016 (état 01.01.2018)
+du 11.11.2016 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -728,7 +728,7 @@ ordonne:[^1]
 - c) du logement;
 - d) des indemnités;
 - e) des congés;
-- f) de la procédure disciplinaire relative au blâme.
+- f) \* des mesures administratives.
 
 # 7 Police municipale - Statut, missions et collaboration
 
@@ -908,6 +908,12 @@ ordonne:[^1]
 
 <sup>1</sup> Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi.
 
+# T1 Disposition transitoire de la modification du 09.05.2019 \*
+
+###### Art. T1-1 \* Procédures pendantes
+
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur de la modification de la présente loi sont poursuivies conformément à l’ancien droit.
+
 RCV BO/Abl. 49/2016, 49/2017
 
 # Tableau des modifications par date de décision
@@ -915,11 +921,17 @@ RCV BO/Abl. 49/2016, 49/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 11.11.2016 | 01.01.2018 | Acte législatif | première version | BO/Abl. 49/2016, 49/2017 |
+| 09.05.2019 | 01.01.2020 | Art. 71 al. 1, f) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | introduit | RO/AGS 2020-007, 2020-008 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.11.2016 | 01.01.2018 | première version | BO/Abl. 49/2016, 49/2017 |
+| Art. 71 al. 1, f) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Titre T1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
