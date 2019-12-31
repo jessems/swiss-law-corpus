@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/2486/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/2599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen
 
-vom 19.12.2018 (Stand 01.01.2019)
+vom 18.12.2019 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,7 +38,7 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014.
 
-###### Art. 2 Fakturierbare Kosten 2019
+###### Art. 2 Fakturierbare Kosten 2020
 
 <sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
@@ -55,7 +55,7 @@ beschliesst:
 - k) bei einem Pflegebedarf von 201 bis 220 Minuten:
 - l) bei einem Pflegebedarf von mehr als 220 Minuten:
 
-###### Art. 3 Restbeitrag 2019
+###### Art. 3 Restbeitrag 2020
 
 <sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
 
@@ -76,16 +76,16 @@ beschliesst:
 
 <sup>1</sup> Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2019-009
+CSW RO/AGS 2020-003
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 19.12.2018 | 01.01.2019 | Erlass | Erstfassung | RO/AGS 2019-009 |
+| 18.12.2019 | 01.01.2020 | Erlass | Erstfassung | RO/AGS 2020-003 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 19.12.2018 | 01.01.2019 | Erstfassung | RO/AGS 2019-009 |
+| Erlass | 18.12.2019 | 01.01.2020 | Erstfassung | RO/AGS 2020-003 |

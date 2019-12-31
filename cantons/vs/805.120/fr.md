@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101091/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les structures de soins de jour
 ou de nuit
-du 19.12.2018 (état 01.01.2019)
+du 18.12.2019 (état 01.01.2020)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -55,7 +55,7 @@ de longue durée.
 805.120
 Art. 2
 
-Coûts facturables 2019
+Coûts facturables 2020
 
 Pour les structures de soins de jour ou de nuit, les coûts facturables pour
 les prestations de soins s’élèvent, par jour, à:
@@ -89,11 +89,11 @@ plus de 220 minutes de soins requis:
 
 Art. 3
 
-Fr. 14.50
-Fr. 29.00
-Fr. 48.00
-Fr. 66.00
-Fr. 85.50
+Fr. 16.00
+Fr. 30.00
+Fr. 49.00
+Fr. 67.00
+Fr. 87.00
 Fr. 103.00
 Fr. 122.50
 Fr. 141.50
@@ -102,7 +102,7 @@ Fr. 181.50
 Fr. 199.50
 Fr. 231.50
 
-Contributions résiduelles 2019
+Contributions résiduelles 2020
 
 Pour les structures de soins de jour ou de nuit, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 1
@@ -135,18 +135,18 @@ de 181 à 200 minutes de soins requis:
 de 201 à 220 minutes de soins requis:
 plus de 220 minutes de soins requis:
 
-Fr. 5.50
-Fr. 11.00
-Fr. 21.00
-Fr. 30.00
-Fr. 40.50
-Fr. 49.00
-Fr. 59.50
-Fr. 69.50
-Fr. 81.00
-Fr. 91.50
-Fr. 100.50
-Fr. 123.50
+Fr. 6.40
+Fr. 10.80
+Fr. 20.20
+Fr. 28.60
+Fr. 39.00
+Fr. 45.40
+Fr. 55.30
+Fr. 64.70
+Fr. 75.60
+Fr. 85.50
+Fr. 93.90
+Fr. 116.30
 
 805.120
 Art. 4
@@ -162,13 +162,13 @@ Le département en charge de la santé est chargé de l’exécution du pré sen
 
 Tableau des modifications par date de décision
 Décision
-19.12.2018
+18.12.2019
 
 4
 
 Entrée en
 vigueur
-01.01.2019
+01.01.2020
 
 Elément
 
@@ -181,7 +181,7 @@ Acte législatif
 première
 version
 
-RO/AGS 2019-009
+RO/AGS 2020-003
 
 805.120
 
@@ -192,11 +192,11 @@ Décision
 
 Acte législatif
 
-19.12.2018
+18.12.2019
 
 Entrée en
 vigueur
-01.01.2019
+01.01.2020
 
 Modification
 
@@ -205,6 +205,6 @@ Source publication
 première
 version
 
-RO/AGS 2019-009
+RO/AGS 2020-003
 
 5
