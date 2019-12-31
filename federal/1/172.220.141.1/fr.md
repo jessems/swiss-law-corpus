@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC)"
 short: "RPEC"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20190501-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
