@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190501-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 1. Mai 2019)
+vom 31. Oktober 1947 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -939,36 +939,36 @@ aber weniger als
 
 Beitragsansatz in Prozenten des Erwerbseinkommens
 
-4,2
-4,3
-4,4
-4,5
-4,6
-4,7
-4,9
-5,1
-5,3
-5,5
-5,7
-5,9
-6,2
-6,5
-6,8
-7,1
-7,4
+4,35
+4,45
+4,55
+4,65
+4,75
+4,85
+5,05
+5,25
+5,45
+5,65
+5,85
+6,05
+6,35
+6,65
+6,95
+7,25
+7,55
 
 Aufgehoben durch Ziff. I des BRB vom 10. März 1957, mit Wirkung seit 1. Jan. 1957
 (AS 1957 406).
 Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 4376).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3525).
+Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3751).
 
 Alters- und Hinterlassenenversicherung. V
 
 831.101
 
-2 Beträgt das nach Artikel 6quater anrechenbare Einkommen weniger als 9500 Franken, so hat der Versicherte einen Beitrag von 4,2 Prozent zu entrichten.
+2 Beträgt das nach Artikel 6quater anrechenbare Einkommen weniger als 9500 Franken, so hat der Versicherte einen Beitrag von 4,35 Prozent zu entrichten.
 
 2. Festsetzung und Ermittlung der Beiträge91
 Art. 2292
@@ -1128,7 +1128,7 @@ Bemessung der Beiträge
 
 1 Die Beiträge der Nichterwerbstätigen, für die nicht der jährliche Mindestbeitrag
 
-von 395 Franken (Art. 10 Abs. 2 AHVG) vorgesehen ist, bemessen sich aufgrund
+von 409 Franken (Art. 10 Abs. 2 AHVG) vorgesehen ist, bemessen sich aufgrund
 ihres Vermögens und ihres Renteneinkommens. Nicht zum Renteneinkommen
 gehören die Renten nach den Artikeln 36 und 39 IVG109. Die Beiträge werden wie
 folgt berechnet:
@@ -1160,8 +1160,7 @@ SR 831.20
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Vermögen bzw. mit 20 multipliziertes
-jährliches Renteneinkommen
+Vermögen bzw. mit 20 multipliziertes jährliches Renteneinkommen
 
 Jahresbeitrag
 
@@ -1174,14 +1173,14 @@ Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
 Franken
 
-395
-420
-2 856
-19 750
+409
+435
+2 958
+20 450
 
 –
-84
-126
+87
+130,50
 –.110
 
 weniger als
@@ -1189,7 +1188,7 @@ weniger als
 300 000
 300 000
 1 750 000
-8 400 000 und mehr
+8 450 000 und mehr
 
 2 Verfügt ein Nichterwerbstätiger gleichzeitig über Vermögen und Renteneinkommen, so wird der mit 20 multiplizierte jährliche Rentenbetrag zum Vermögen hinzugerechnet.
 3 Für die Berechnung des Beitrages ist das Vermögen einschliesslich des mit 20 multiplizierten jährlichen Rentenbetrages auf die nächsten 50000 Franken abzurunden.
@@ -1226,8 +1225,8 @@ ihres Arbeitgebers in einem Kalenderjahr nicht mindestens der Hälfte des Beitra
 
 18
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3525).
+Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3751).
 Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 668). Fassung gemäss Ziff. I
 der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3337).
 Eingefügt durch Ziff. I der V vom 20. Sept. 2002 (AS 2002 3337). Aufgehoben durch
