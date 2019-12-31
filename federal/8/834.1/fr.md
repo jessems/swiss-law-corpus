@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er janvier 2019)
+du 25 septembre 1952 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -471,9 +471,8 @@ Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1976 57; FF 1975 I 1209).
-Montant selon l’art. 7 al. 1 de l’O 19 du 21 sept. 2018 sur les adaptations à l’évolution des
-salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2019 (RO 2018 3527).
+Montant adapté selon l’art. 7 al. 1 de l’O 20 du 13 nov. 2019 sur les adaptations à
+l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2020 (RO 2019 3753).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
@@ -503,7 +502,7 @@ précédant l’accouchement;
 
 b.
 
-ont, au cours de cette période, exercé une activité lucrative durant cinq mois;
+ont, au cours de cette période, exercé une activité lucrative durant cinq mois,
 et
 
 c.
@@ -644,9 +643,8 @@ d’adoption et prélever, pour le financement de ces prestations, des cotisatio
 59
 60
 
-Montant selon l’art. 7 al. 2 de l’O 19 du 21 sept. 2018 sur les adaptations à l’évolution des
-salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2019 (RO 2018 3527).
+Montant adapté selon l’art. 7 al. 2 de l’O 20 du 13 nov. 2019 sur les adaptations à
+l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2020 (RO 2019 3753).
 RS 831.20
 RS 832.10
 RS 832.20
@@ -666,7 +664,7 @@ Exercice du droit à l’allocation
 
 1 Les ayants droit font valoir leur droit auprès de la caisse de compensation compé-
 
-tente. A défaut, les personnes suivantes ont qualité pour agir:
+tente. À défaut, les personnes suivantes ont qualité pour agir:
 a.
 
 les proches, si l’ayant droit ne remplit pas à leur égard ses obligations
@@ -856,7 +854,7 @@ Organes et dispositions applicables
 survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes de
 protection; pour le service civil, en collaboration avec l’Office fédéral du service
 civil79 et les établissements d’affectation.80
-2 A moins que la présente loi n’en dispose autrement, les dispositions de la LAVS81
+2 À moins que la présente loi n’en dispose autrement, les dispositions de la LAVS81
 concernant les employeurs, les caisses de compensation, le règlement des comptes et
 des paiements, la comptabilité, la révision des caisses et le contrôle des employeurs,
 la Centrale de compensation et le numéro d’assuré sont applicables par analogie. La
@@ -1053,8 +1051,8 @@ cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art.
 LAVS. L’art. 9bis LAVS est applicable par analogie.107
 3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
 
-surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA108, sont applicables par analogie.109 110
-Art. 28111
+surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA108, sont applicables par analogie.109
+Art. 28110
 
 Fonds de compensation du régime des allocations pour perte de gain
 
@@ -1067,7 +1065,7 @@ crédité ou débité de toutes les ressources et prestations prévues par la pr
 rale, être inférieurs à 50 % des dépenses annuelles.
 3 L’administration du Fonds de compensation du régime des APG est régie par la loi
 
-du 16 juin 2017 sur les fonds de compensation112.
+du 16 juin 2017 sur les fonds de compensation111.
 
 103
 104
@@ -1077,27 +1075,28 @@ du 16 juin 2017 sur les fonds de compensation112.
 107
 108
 109
+
 110
+111
 
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
 RS 831.10
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Montant selon l’art. 9 de l’O 19 du 21 sept. 2018 sur les adaptations à l’évolution des
-salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2019 (RO 2018 3527).
+Montant adapté selon l’art. 9 de l’O 20 du 13 nov. 2019 sur les adaptations à l’évolution
+des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur du
+1er janv. au 31 déc. 2020 (RO 2019 3753).
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 RS 830.1
-
 Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’AVS (RO 1969 120;
 FF 1968 I 627). Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du
 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le
 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-111 Nouvelle teneur selon le ch. II 6 de l’annexe à la L du 16 juin 2017 sur les fonds de
+Nouvelle teneur selon le ch. II 6 de l’annexe à la L du 16 juin 2017 sur les fonds de
 compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-112 RS 830.2
+RS 830.2
 
 15
 
@@ -1105,33 +1104,33 @@ compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
 
 Allocations pour perte de gain
 
-Chapitre 5113 Relation avec le droit européen
-Art. 28a114
+Chapitre 5112 Relation avec le droit européen
+Art. 28a113
 1 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
-sociale de la Suisse ou d’un ou de plusieurs Etats de l’Union européenne et qui sont
-des ressortissants suisses ou des ressortissants de l’un des Etats de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un Etat de
+sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont
+des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de
 l’Union européenne, ainsi que pour les membres de la famille et les survivants de
 ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de
 l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse,
-d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
-libre circulation des personnes115 (accord sur la libre circulation des personnes) sont
+d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la
+libre circulation des personnes114 (accord sur la libre circulation des personnes) sont
 applicables aux prestations comprises dans le champ d’application de la présente loi:
 a.
 
-le règlement (CE) no 883/2004116;
+le règlement (CE) no 883/2004115;
 
 b.
 
-le règlement (CE) no 987/2009117;
+le règlement (CE) no 987/2009116;
 
 c.
 
-le règlement (CEE) no 1408/71118;
+le règlement (CEE) no 1408/71117;
 
 d.
 
-le règlement (CEE) no 574/72119.
+le règlement (CEE) no 574/72118.
 
 2 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
@@ -1139,18 +1138,18 @@ sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui 
 ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de
 la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui
 lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier
-1960 instituant l’Association européenne de libre-échange120 (convention AELE)
+1960 instituant l’Association européenne de libre-échange119 (convention AELE)
+112
 113
-114
 
+114
 115
 116
 117
+
 118
 
 119
-
-120
 
 16
 
@@ -1202,42 +1201,42 @@ le règlement (CEE) no 574/72.
 al. 1 et 2 chaque fois qu’une modification de l’annexe II de l’accord sur la libre
 circulation des personnes et de l’appendice 2 de l’annexe K de la convention AELE
 est adoptée.
-4 Les expressions «Etats membres de l’Union européenne», «Etats membres de la
+4 Les expressions «États membres de l’Union européenne», «États membres de la
 
-Communauté européenne», «Etats de l’Union européenne» et «Etats de la Communauté européenne» figurant dans la présente loi désignent les Etats auxquels
+Communauté européenne», «États de l’Union européenne» et «États de la Communauté européenne» figurant dans la présente loi désignent les États auxquels
 s’applique l’accord sur la libre circulation des personnes.
 
-Chapitre 6121
-Art. 29122
+Chapitre 6120
+Art. 29121
 
 Dispositions finales et transitoires
 Dispositions applicables
 
-Les dispositions de la LAVS123 concernant le traitement de données personnelles,
+Les dispositions de la LAVS122 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
-Art. 29a124
+Art. 29a123
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées dans des cas d’espèce et sur demande écrite et motivée,
-en dérogation à l’art. 33 LPGA125, aux autorités chargées d’appliquer la loi fédérale
-du 12 juin 1959 sur l’exemption de l’obligation de servir126, conformément à
+en dérogation à l’art. 33 LPGA124, aux autorités chargées d’appliquer la loi fédérale
+du 12 juin 1959 sur l’exemption de l’obligation de servir125, conformément à
 l’art. 24 de ladite loi.
-2 Au surplus, l’art. 50a LAVS127, y compris ses dérogations à la LPGA, est applica-
+2 Au surplus, l’art. 50a LAVS126, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
 
+120
 121
 122
 123
-124
 
+124
 125
 126
-127
 
 Anciennement chap. 5
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
@@ -1256,9 +1255,9 @@ RS 831.10
 
 Allocations pour perte de gain
 
-Art. 30128
-Art. 31129
-Art. 32130
+Art. 30127
+Art. 31128
+Art. 32129
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1270,11 +1269,11 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 …131
+2 …130
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-Dispositions finales de la modification du 20 mars 1981132
-Dispositions finales de la modification du 3 octobre 2003133
+Dispositions finales de la modification du 20 mars 1981131
+Dispositions finales de la modification du 3 octobre 2003132
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1285,13 +1284,13 @@ termine qu’après l’entrée en vigueur de la présente modification, seuls l
 taux des allocations sont applicables. La période décomptée par le comptable est
 déterminante.
 
+127
 128
 129
 130
 131
-132
 
-133
+132
 
 18
 
