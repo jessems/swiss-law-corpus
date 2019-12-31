@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.41"
 title: "Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.41/versions/867/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.41/versions/2031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18403"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen \*
 
-(Pensionskassenverordnung)
+(Pensionskassenverordnung; PKVO)
 
-vom 13.04.2005 (Stand 01.01.2014)
+vom 13.04.2005 (Stand 01.01.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -58,9 +58,11 @@ vom 13.04.2005 (Stand 01.01.2014)
 - 3. \* bei den Verwaltungskosten:
 - 4. \* bei den Sanierungsbeiträgen:
 
-<sup>2</sup> Die Beitragsrahmen betragen für die Sparversicherung je 6 bis 12 %, für die Risikoversicherung je 0 bis 2 %, für die Verwaltungskosten je 0 bis 1 % und für Sanierungsbeiträge je 0 bis 2 % der beitragspflichtigen Besoldung. \*
+<sup>2</sup> Die Beitragsrahmen betragen für die Sparversicherung je 6 % bis 12 %, für die Risikoversicherung je 0 % bis 2 % und für die Verwaltungskosten je 0 % bis 1 % der beitragspflichtigen Besoldung. \*
 
-<sup>3</sup> Mit Arbeitgeberinnen oder Arbeitgebern, die gemäss § 5 Absatz 2 neu beitreten, kann die Kasse höhere Beiträge festlegen. \*
+<sup>3</sup> Der Beitragsrahmen für die Sanierungsbeiträge beträgt je 0 % bis 5 % der beitragspflichtigen Besoldung. Sanierungsbeiträge der Arbeitnehmerinnen und Arbeitnehmer können sich aus direkten Abzügen von der Besoldung sowie aus einer Minder- oder Nullverzinsung der Altersguthaben zusammensetzen. Die Minderverzinsung orientiert sich am Realzins, der durch die Pensionskassenkommission zur Erreichung des Leistungsziels der Pensionskasse festgelegt wird. \*
+
+<sup>4</sup> Mit Arbeitgeberinnen und Arbeitgebern, die gemäss § 5 Abs. 2 neu beitreten, kann die Kasse höhere Beiträge festlegen. \*
 
 ###### § 8 Anpassung der Renten
 
@@ -104,9 +106,9 @@ vom 13.04.2005 (Stand 01.01.2014)
 
 <sup>8</sup> Für den versicherungstechnischen Barwert der bis 2008 aufgelaufenen Teuerungszulage per 31. Dezember 2013 und für die gleitende Absenkung des Umwandlungssatzes bis zum 31. Dezember 2015 werden der Pensionskasse des Kantons Thurgau per 1. Januar 2014 total 53 Millionen Franken vergütet. \*
 
-<sup>9</sup> Der Kanton leistet für alle angeschlossenen Arbeitgeberinnen und Arbeitgeber einen Beitrag von mindestens 28 Millionen Franken bis zu maximal 56 Millionen Franken als einmaligen Sanierungsbeitrag, unter der Bedingung, dass auch die Arbeitnehmerinnen und Arbeitnehmer einen dem Verhältnis gemäss § 7 Absatz 1 Ziffer 4 entsprechenden Sanierungsbeitrag von mindestens 22 Millionen Franken bis zu maximal 44 Millionen Franken leisten. \*
+<sup>9</sup> Der Kanton leistet für alle angeschlossenen Arbeitgeberinnen und Arbeitgeber einen Beitrag von mindestens 28 Millionen Franken bis zu maximal 56 Millionen Franken als einmaligen Sanierungsbeitrag, unter der Bedingung, dass auch die Arbeitnehmerinnen und Arbeitnehmer einen dem Verhältnis gemäss § 7 Abs. 1 Ziff. 4 entsprechenden Sanierungsbeitrag von mindestens 22 Millionen Franken bis zu maximal 44 Millionen Franken leisten. \*
 
-<sup>10</sup> Der Kanton leistet nach erfolgtem Sanierungsschritt gemäss § 11 Absatz 9 zur Erreichung eines Deckungsgrades von 100 % eine Einlage als Arbeitgeberbeitragsreserve mit Verwendungsverzicht von maximal 50 Millionen Franken. Der Regierungsrat regelt die Einzelheiten. \*
+<sup>10</sup> Der Kanton leistet nach erfolgtem Sanierungsschritt gemäss § 11 Abs. 9 zur Erreichung eines Deckungsgrades von 100 % eine Einlage als Arbeitgeberbeitragsreserve mit Verwendungsverzicht von maximal 50 Millionen Franken. Der Regierungsrat regelt die Einzelheiten. \*
 
 ###### § 12 Aufhebung bisherigen Rechtes
 
@@ -144,7 +146,10 @@ ABl. 16/2005
 | § 7 Abs. 1, 3. | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
 | § 7 Abs. 1, 4. | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
 | § 7 Abs. 2 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 2 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
 | § 7 Abs. 3 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 3 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 7 Abs. 4 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
 | § 8 Abs. 1 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
 | § 8 Abs. 3 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
 | § 8 Abs. 4 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
