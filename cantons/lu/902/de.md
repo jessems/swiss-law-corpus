@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/57467/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/57469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10878"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 902
 Kantonales Landwirtschaftsgesetz
 (KLwG)
-vom 12. September 1995 (Stand 1. Januar 2019)
+vom 12. September 1995 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. August 1994 1,
@@ -342,7 +342,7 @@ Alpgebäude.
 
 Beitragskürzungen und nichtbeitragsberechtigte Kosten
 Die Kostenpflicht der an Strukturverbesserungen beteiligten Eigentümerinnen und
-Eigentümer richtet sich nach der Perimeterverordnung 3.
+Eigentümer richtet sich nach der Perimeterverordnung3.
 1
 
 2
@@ -450,24 +450,26 @@ im Grundbuch angemerkt werden. *
 
 2
 
-5
-
 Vorbehalten bleiben Ansprüche aus enteignungsähnlichen Eigentumsbeschränkungen.
-
-SR 210. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 902
-
-9
 
 2.2.5 Güterstrassen
 § 41
 
 Rechtsverweis
 
-Für Güterstrassen gilt das Strassengesetz 6, soweit dieses nicht besondere Regelungen
+Für Güterstrassen gilt das Strassengesetz6, soweit dieses nicht besondere Regelungen
 vorbehält.
 1
+
+5
+6
+
+SR 210. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 755
+
+Nr. 902
+
+9
 
 2.2.6 Besondere Bestimmungen für landwirtschaftliche
 Güterzusammenlegungen
@@ -508,17 +510,13 @@ Für die Erstellung von Güterstrassen, Bewirtschaftungswegen und andern für di
 Der Landbedarf für öffentliche Zwecke sowie für Schutzzonen und ökologische Ausgleichsflächen ist durch einen freihändigen Erwerb oder Einwurf andern Landes zu decken. Soweit dies nicht möglich ist, ist der Regierungsrat berechtigt, vom eingeworfenen
 Wert des Bodens einen weiteren prozentualen Abzug zu machen, der zum Verkehrswert
 zu entschädigen ist.
-6
+3
 
-SRL Nr. 755
+Die Kostentragung richtet sich nach den Bestimmungen der Natur- und Landschaftsschutzgesetzgebung.
 
 10
 
 Nr. 902
-
-3
-
-Die Kostentragung richtet sich nach den Bestimmungen der Natur- und Landschaftsschutzgesetzgebung.
 
 2.2.7 Vorkaufsrecht
 § 46
@@ -537,7 +535,7 @@ Rückerstattung der Beiträge
 
 Rechtsverweis
 Für die Bewirtschaftungs- und Unterhaltspflicht, das Verbot der Zweckentfremdung
-und der erneuten Zerstückelung sowie die Rückerstattung von Beiträgen sind sinngemäss die bundesrechtlichen Vorschriften 9 anwendbar.
+und der erneuten Zerstückelung sowie die Rückerstattung von Beiträgen sind sinngemäss die bundesrechtlichen Vorschriften9 anwendbar.
 1
 
 § 48
@@ -761,11 +759,11 @@ bereit.
 1
 
 § 63a *
+1
 
 Öko-Qualitätsbeiträge
-Die Standortgemeinden tragen die nach Abzug der Finanzhilfen des Bundes verbleibenden Restkosten für die Öko-Qualitätsbeiträge, die nach der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen
-in der Landwirtschaft vom 4. April 200115 an die Bewirtschafterinnen und die Bewirtschafter ausgerichtet werden.
-1
+
+…*
 
 § 64
 
@@ -782,14 +780,6 @@ die Bewirtschaftung der staatseigenen Landwirtschaftsbetriebe. Die staatseigenen
 Betriebe sollen nach den Richtlinien der IP oder des Biologischen Landbaus bewirtschaftet werden. Diese Weisungen sind in den Pachtverträgen zu berücksichtigen.
 1
 
-15
-
-SR 910.14
-
-Nr. 902
-
-15
-
 3.2 Tierproduktion
 § 66 *
 
@@ -797,6 +787,10 @@ Förderung der Tierzucht
 Der Kanton kann kantonal oder regional tätige Zuchtorganisationen im Rahmen von
 Leistungsvereinbarungen unterstützen. Er kann zudem Beiträge an kantonale und regionale Tierausstellungen und zur Förderung von Selbsthilfemassnahmen für die Vermarktung von Zuchtvieh ausrichten.
 1
+
+Nr. 902
+
+15
 
 § 67
 
@@ -838,10 +832,6 @@ Der Kanton fördert den Pflanzenbau insbesondere durch Aus- und Weiterbildung de
 Landwirtinnen und Landwirte sowie durch den Vollzug von bundesrechtlich und kantonalrechtlich vorgeschriebenen Massnahmen.
 1
 
-16
-
-Nr. 902
-
 § 72 *
 
 Vollzug
@@ -856,7 +846,11 @@ sie im Grundbuch angemerkt werden. *
 3
 
 Sie erstellt ein amtliches Verzeichnis der empfohlenen Rebsorten und legt die Bedingungen für die Produktion und die Klassifizierung von Weinen fest.
+
+16
 4
+
+Nr. 902
 
 Der Regierungsrat regelt das Nähere.
 
@@ -897,10 +891,6 @@ Pflanzen, Pflanzenteilen und Pflanzenerzeugnissen sowie Produktionsmitteln und G
 wahrzunehmen glaubt, hat dies unverzüglich der zuständigen Dienststelle zu melden.
 1
 
-Nr. 902
-
-17
-
 § 79 *
 
 Massnahmen
@@ -908,6 +898,10 @@ Die zuständige Dienststelle kann zur Verhinderung der Verbreitung meldepflichti
 gemeingefährlicher Krankheiten und Schädlinge für den ganzen Kanton oder für begrenzte Gebiete die erforderlichen Abwehrmassnahmen anordnen. Ist keine andere geeignete und wirtschaftlich tragbare Bekämpfung möglich, kann es die Vernichtung der
 Befallsherde verfügen.
 1
+
+Nr. 902
+
+17
 
 3.3.3 Beiträge für erschwerte Produktionsverhältnisse
 § 80
@@ -942,10 +936,6 @@ Der Kanton unterstützt im Interesse der Erhaltung und Pflege der Kulturlandscha
 Waldes die bäuerliche Waldwirtschaft. Er fördert mit flankierenden Massnahmen die Bewirtschaftung des Waldes sowie den Absatz und den Gebrauch von einheimischem Holz.
 1
 
-18
-
-Nr. 902
-
 4 Allgemeine und soziale Förderungsmassnahmen
 4.1 Ursprungsbezeichnung, Produktequalität
 § 83
@@ -958,6 +948,10 @@ Qualitätsmarken und Gütezeichen, unterstützen.
 2
 
 Der Kanton kann Massnahmen, die im Hinblick auf die Echtheits- und Qualitätsgarantie der Luzerner Landwirtschaftsprodukte getroffen werden, unterstützen.
+
+18
+
+Nr. 902
 
 4.2 Alternative Produktionszweige, Absatzförderung
 einheimischer Spezialitäten
@@ -983,10 +977,6 @@ von regionaler und überregionaler Bedeutung gewähren, welche Produktion und Ab
 landwirtschaftlicher Erzeugnisse fördern und bei den Konsumentinnen und Konsumenten das Verständnis für die Landwirtschaft verbessern helfen.
 1
 
-Nr. 902
-
-19
-
 4.4 Energiesparen, Alternativenergien
 § 86
 
@@ -1004,6 +994,10 @@ Beiträge. Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Beit
 Kürzungen sind möglich, wenn die zumutbaren Versicherungen nicht abgeschlossen
 wurden.
 1
+
+Nr. 902
+
+19
 
 2
 
@@ -1037,10 +1031,6 @@ b.
 die Organisation und den Einsatz von bäuerlichen Betriebs- und Familienhilfen.
 1
 
-20
-
-Nr. 902
-
 § 91 *
 
 …
@@ -1056,8 +1046,16 @@ Der Kanton kann Tätigkeiten zur Erhaltung und Fortentwicklung der bäuerlichen 
 
 Normalarbeitsvertrag
 Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts
-(OR)16 einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
+(OR)15 einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
 1
+
+15
+
+SR 220
+
+20
+
+Nr. 902
 
 2
 
@@ -1069,35 +1067,18 @@ für die Lehrlinge im Vergleich zum Lehrvertrag günstiger ist.
 § 94 *
 
 Rechtsmittel
-Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 17 angefochten werden.
+Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 16 angefochten werden.
 1
 
 2
 
-Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes18, des Strassengesetzes19, des Weggesetzes20 oder des Wasserbaugesetzes 21 anfechtbar.
+Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes17, des Strassengesetzes18, des Weggesetzes19 oder des Wasserbaugesetzes20 anfechtbar.
 3
 
 Verfügungen im Verfahren für landwirtschaftliche Güterzusammenlegungen sind nach
 den massgebenden Vorschriften des Planungs- und Baugesetzes anfechtbar, soweit für
 dieses Verfahren die §§ 86–101 des Planungs- und Baugesetzes Anwendung finden.
-16
-17
-18
-19
-20
-21
-
-SR 220
-SRL Nr. 40
-SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 755
-SRL Nr. 758a
-SRL Nr. 760
-
-Nr. 902
 4
-
-21
 
 Vorbehalten bleiben anders lautende Vorschriften des Bundes.
 
@@ -1116,6 +1097,22 @@ zurückzuerstatten.
 
 Die zuständige Dienststelle kann für eine bestimmte Zeit Beitragszahlungen verweigern. *
 
+16
+17
+18
+19
+20
+
+SRL Nr. 40
+SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 755
+SRL Nr. 758a
+SRL Nr. 760
+
+Nr. 902
+
+21
+
 5.3 Schlussbestimmungen
 § 96
 
@@ -1132,7 +1129,7 @@ widersprechen.
 
 § 97
 
-Änderung von Erlassen22
+Änderung von Erlassen21
 
 § 98
 
@@ -1140,39 +1137,19 @@ Aufhebung von Gesetzen
 Folgende Erlasse werden aufgehoben:
 a.
 Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Hang- und
-Steillagen vom 30. November 198123,
+Steillagen vom 30. November 198122,
 b.
-Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957 24,
+Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957 23,
 c.
-Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930 25,
+Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930 24,
 d.
-Gesetz über die Förderung der Tierzucht vom 27. Juni 196126,
-1
-
-22
-
-23
-24
-25
-26
-
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-G 1982 57 (SRL Nr. 914)
-G XV 212 (SRL Nr. 920)
-G XI 227 (SRL Nr. 922)
-G XVI 160 (SRL Nr. 923)
-
-22
-
-Nr. 902
-
+Gesetz über die Förderung der Tierzucht vom 27. Juni 196125,
 e.
+Gesetz über die Viehversicherung vom 15. Mai 194626,
 f.
-
-Gesetz über die Viehversicherung vom 15. Mai 194627,
 Gesetz über den Schutz von Pflanzen vor gemeingefährlichen Krankheiten vom 5.
-Dezember 198928.
+Dezember 198927.
+1
 
 § 99
 
@@ -1186,23 +1163,41 @@ Regierungsrat hängigen Rechtsmittel sind nach dem neuen Recht, die hängigen Ve
 Übergangsbestimmung Steillagen
 Wer bisher jährliche Bewirtschaftungsbeiträge für die landwirtschaftliche Nutzung von
 Steillagen bezogen hat, ist bis zum 1. Juli 2001 im Hinblick auf Pflegevereinbarungen
-nach dem Gesetz über den Natur- und Landschaftsschutz 29 prioritär zu berücksichtigen.
+nach dem Gesetz über den Natur- und Landschaftsschutz28 prioritär zu berücksichtigen.
 1
+
+21
+
+22
+23
+24
+25
+26
+27
+28
+
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
+G 1982 57 (SRL Nr. 914)
+G XV 212 (SRL Nr. 920)
+G XI 227 (SRL Nr. 922)
+G XVI 160 (SRL Nr. 923)
+G XIII 236 (SRL Nr. 938)
+G 1990 340 (SRL Nr. 941)
+SRL Nr. 709a
+
+22
+
+Nr. 902
 
 § 100
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum30.
+Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum29.
 1
 
-27
-28
 29
-30
 
-G XIII 236 (SRL Nr. 938)
-G 1990 340 (SRL Nr. 941)
-SRL Nr. 709a
 Die Referendumsfrist lief am 17. November 1995 unbenützt ab (K 1995 3328).
 
 Nr. 902
@@ -1266,11 +1261,11 @@ Titel 2.1.4
 § 59 Abs. 1, b.
 § 61
 § 63a
+§ 63a Abs. 1
 § 66
 § 68
 § 69
 § 72
-§ 72 Abs. 2
 
 Beschlussdatum
 12.09.1995
@@ -1328,11 +1323,11 @@ Beschlussdatum
 19.03.2007
 19.01.2004
 14.06.2004
+18.02.2019
 10.09.2007
 10.09.2007
 19.01.2004
 19.01.2004
-03.11.2014
 
 Inkrafttreten
 01.01.1996
@@ -1390,11 +1385,11 @@ Inkrafttreten
 01.01.2008
 01.04.2004
 01.01.2005
+01.01.2020
 01.01.2008
 01.01.2008
 01.04.2004
 01.04.2004
-01.06.2015
 
 Änderung
 Erstfassung
@@ -1452,10 +1447,10 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
 geändert
 
 Fundstelle G
@@ -1514,14 +1509,15 @@ G 2004 150
 G 2007 108
 G 2004 150
 G 2004 371
+G 2019-017
 G 2007 342
 G 2007 342
 G 2004 150
 G 2004 150
-G 2015 1
 
 24
 Element
+§ 72 Abs. 2
 § 73
 § 74
 § 78
@@ -1537,6 +1533,7 @@ Element
 
 Nr. 902
 Beschlussdatum
+03.11.2014
 19.01.2004
 19.01.2004
 19.01.2004
@@ -1551,6 +1548,7 @@ Beschlussdatum
 30.06.1998
 
 Inkrafttreten
+01.06.2015
 01.04.2004
 01.04.2004
 01.04.2004
@@ -1565,6 +1563,7 @@ Inkrafttreten
 01.01.1999
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1579,6 +1578,7 @@ geändert
 eingefügt
 
 Fundstelle G
+G 2015 1
 G 2004 150
 G 2004 150
 G 2004 150
@@ -1921,6 +1921,7 @@ Beschlussdatum
 22.10.2018
 22.10.2018
 22.10.2018
+18.02.2019
 
 Nr. 902
 Inkrafttreten
@@ -1936,6 +1937,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Element
 § 33 Abs. 4, c .
@@ -1950,6 +1952,7 @@ Element
 § 58 Abs. 1, a.
 § 58 Abs. 1, b.
 § 58 Abs. 1, c.
+§ 63a Abs. 1
 
 Änderung
 aufgehoben
@@ -1964,6 +1967,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 Fundstelle G
 G 2007 342
@@ -1978,3 +1982,4 @@ G 2018-102
 G 2018-102
 G 2018-102
 G 2018-102
+G 2019-017
