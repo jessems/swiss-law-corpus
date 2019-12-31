@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.221"
 title: "Anstellungsrichtlinien der Evangelischen Synode des Kantons Thurgau für katechetisch und sozial-diakonisch Tätige der Kirchgemeinden"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/87294/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/201929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17715"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Anstellungsrichtlinien der Evangelischen Synode des
 Kantons Thurgau für katechetisch und sozial-diakonisch
 Tätige der Kirchgemeinden
-vom 24. November 2003 (Stand 1. August 2015)
+vom 24. November 2003 (Stand 1. Januar 2020)
 
 1. Allgemeines
 § 1
 Geltungsbereich
-1 Diese Richtlinien gelten für Personen, die in einer Kirchgemeinde der Evangeli schen Landeskirche des Kantons Thurgau einen teilzeitlichen Auftrag für den kirchlichen Religionsunterricht in der Volksschule übernehmen.
+1 Diese Richtlinien gelten für Personen, die in einer Kirchgemeinde der Evangelischen Landeskirche des Kantons Thurgau einen teilzeitlichen Auftrag für den kirchlichen Religionsunterricht in der Volksschule übernehmen.
 2 Sie gelten ebenso für nichtordinierte Personen, die einen sozialdiakonischen Auftrag erfüllen.
 3 Der Auftrag kann auch weitere Tätigkeiten im Bereich Kirche, Kind und Jugend
 umfassen.
@@ -62,6 +62,14 @@ wenn dies der über alle Kirchgemeinden kumulierte Jahreslohn ermöglicht. *
 der Pensionskasse ab. Ausnahmsweise kann jede Kirchgemeinde für ihr Teilpensum
 abrechnen. *
 3 Eine Jahreslektion Religionsunterricht entspricht 3,75 % einer 100 %-Anstellung. *
+§ 5bis *
+Pensionierung
+1 Das Vertragsverhältnis zwischen der Kirchgemeinde und den Arbeitnehmerinnen
+oder Arbeitnehmern endet spätestens auf Ende des Monates, in welchem die Arbeitnehmerinnen oder Arbeitnehmer das ordentliche Rücktrittsalter gemäss Vorsorgereglement der Pensionskasse Perkos erreicht haben.
+§ 5ter *
+Kündigung durch den Arbeitgeber
+1 Der Arbeitgeber hat bei der Kündigung des Arbeitsverhältnisses die entsprechenden Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des
+Staatspersonals vom 9. Dezember 20032) zu beachten.
 § 6
 Spesen, Entschädigungen
 1 Die Kirchenvorsteherschaft legt die Ansätze für Spesen und Entschädigungen fest
@@ -69,6 +77,18 @@ soweit diese nicht von der Synode geregelt sind.
 § 7
 Weiterbildung, Supervision
 1 Die Mitarbeitenden haben das Recht und die Pflicht, sich regelmässig weiterzubilden. Die Kirchenvorsteherschaft fördert den Besuch der Aus- und Weiterbildung sowie der Supervision durch finanzielle Beiträge. *
+
+1)
+2)
+
+2
+
+RB 187.22
+RB 177.112
+
+Anstellungsrichtlinien der Evangelischen Synode
+
+187.221
 
 2. Anstellungsbedingungen für katechetisch Tätige
 § 8
@@ -78,17 +98,6 @@ vorgängige Ausbildung oder eine berufsbegleitende Fachausbildung notwendig.
 2 Die Anstellungsfähigkeit für eine katechetische Tätigkeit wird durch den Kirchenrat mit einem Ausweis für die entsprechende Stufe anerkannt.
 3 Lehrpersonen ohne Ausweis oder in Ausbildung können provisorisch angestellt
 werden.
-
-1)
-
-2
-
-187.22
-
-Anstellungsrichtlinien der Evangelischen Synode
-
-187.221
-
 § 9
 Dienstverhältnis
 1 Die Anstellung erfolgt in der Regel für die Dauer von mindestens einem Schuljahr
@@ -113,20 +122,10 @@ Besoldung *
 1 Die Besoldung wird mit einer Pauschale pro Jahreslektion nach folgenden Ansätzen festgelegt:: *
 1. * Für Unterrichtende auf der Primarstufe
 Fr. 3 100.–
-1.1. * …
-1.2. * …
 2. * Für Unterrichtende auf der Sekundarstufe I
 Fr. 3 300.–
-2.1. * …
-2.2. * …
 2 Die Pauschale wird um Fr. 200.– reduziert bei Unterrichtenden in Ausbildung oder
 ohne Fachausweis Katechetik. *
-3 Die Pauschale wird während der ersten 12 Jahre durch einen Erfahrungszuschlag
-mit je 1 % des Anfangslohnes erhöht. Es zählen die Dienstjahre nach der abgeschlossenen Ausbildung. *
-4 Die Beträge sind der Teuerung anzupassen. *
-5 Die Besoldung der Unterrichtenden wird als Pauschale pro Jahreslektion monatlich
-ausbezahlt. *
-6 Einzellektionen bei Stellvertretungen werden mit 1/40 der Jahrespauschale entschädigt. *
 
 3
 
@@ -134,17 +133,21 @@ ausbezahlt. *
 
 Anstellungsrichtlinien der Evangelischen Synode
 
-In der Jahrespauschale sind der 13. Monatslohn und die Ferienentschädigung enthalten. *
+Die Pauschale wird während der ersten 12 Jahre durch einen Erfahrungszuschlag
+mit je 1 % des Anfangslohnes erhöht. Es zählen die Dienstjahre nach der abgeschlossenen Ausbildung. *
+4 Die Beträge sind der Teuerung anzupassen. *
+5 Die Besoldung der Unterrichtenden wird als Pauschale pro Jahreslektion monatlich
+ausbezahlt. *
+6 Einzellektionen bei Stellvertretungen werden mit 1/40 der Jahrespauschale entschädigt. *
+7 In der Jahrespauschale sind der 13. Monatslohn und die Ferienentschädigung enthalten. *
 8 Mit der Pauschale sind Büro- und PC-Nutzungskosten und ähnliches abgegolten. *
-7
+3
 
 § 13
 Aufwand ausserhalb Unterrichtslektionen *
 1 Elternabende und Besprechungen im üblichen Rahmen mit Eltern, Behörden oder
 Schulleitungen sowie die Mitgestaltung eines Gottesdienstes pro Schuljahr gehören
 zum Lehrauftrag und werden nicht separat entschädigt. *
-1. * …
-2. * …
 2 Besondere Aktionen oder Exkursionen können kompensiert oder ausfallenden Lektionen angerechnet werden. *
 3 zusätzliche Projekte oder Intensivtage sind nach Aufwand und Verantwortlichkeit
 im Rahmen der folgenden Ansätze zu entschädigen: *
@@ -166,16 +169,11 @@ Kantons Thurgau1) entschädigt. *
 § 15
 Voraussetzungen
 1 Für eine sozial-diakonische Tätigkeit können Männer und Frauen angestellt werden, die über eine entsprechende Ausbildung verfügen.
-2 Über die Anerkennung der Anstellungsfähigkeit entscheidet der Kirchenrat.
-§ 16
-Dienstverhältnis
-1 Die Anstellung erfolgt auf unbestimmte Zeit mit einer mindestens dreimonatigen
-Kündigungsfrist.
 1)
 
 4
 
-187.143
+RB 187.143
 
 Anstellungsrichtlinien der Evangelischen Synode
 
@@ -183,8 +181,13 @@ Anstellungsrichtlinien der Evangelischen Synode
 
 187.221
 
-Bei Neuanstellungen kann eine ein- bis dreimonatige Probezeit vereinbart werden.
+Über die Anerkennung der Anstellungsfähigkeit entscheidet der Kirchenrat.
 
+§ 16
+Dienstverhältnis
+1 Die Anstellung erfolgt auf unbestimmte Zeit mit einer mindestens dreimonatigen
+Kündigungsfrist.
+2 Bei Neuanstellungen kann eine ein- bis dreimonatige Probezeit vereinbart werden.
 § 17
 Besoldung
 1 Von der Kirchenvorsteherschaft angestellte Diakone oder Diakoninnen sowie nicht
@@ -217,6 +220,8 @@ Erlass
 § 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 3
+§ 5bis
+§ 5ter
 § 7 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
@@ -259,6 +264,8 @@ Beschluss
 24.11.2014
 24.11.2014
 24.11.2014
+24.06.2019
+24.06.2019
 24.11.2014
 24.11.2014
 24.11.2014
@@ -275,6 +282,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2020
+01.01.2020
 01.08.2015
 01.08.2015
 01.08.2015
@@ -290,6 +299,8 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -307,6 +318,8 @@ keine Angabe
 16/2015
 16/2015
 16/2015
+32/2019
+32/2019
 16/2015
 16/2015
 16/2015
