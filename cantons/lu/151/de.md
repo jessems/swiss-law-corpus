@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "151"
 title: "Verordnung über die Gemeinden im Kanton Luzern"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/151/versions/2701/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/151/versions/3487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11731"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gemeinden im Kanton Luzern
 
 (GV)
 
-vom 13.02.2009 (Stand 01.01.2013)
+vom 13.02.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 \*
 
-<sup>1</sup> Im Kanton Luzern bestehen folgende Gemeinden: Adligenswil, Alberswil, Aesch, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Egolzwil, Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Greppen, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil, Kriens, Luthern, Luzern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sempach, Sursee, Triengen, Udligenswil, Ufhusen, Vitznau, Wauwil, Weggis, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
+<sup>1</sup> Im Kanton Luzern bestehen folgende Gemeinden: Adligenswil, Alberswil, Aesch, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Doppleschwand, Ebikon, Egolzwil, Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Greppen, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil, Kriens, Luthern, Luzern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sempach, Sursee, Triengen, Udligenswil, Ufhusen, Vitznau, Wauwil, Weggis, Werthenstein, Wikon, Willisau, Wolhusen, Zell. \*
 
 ###### § 2
 
@@ -41,6 +41,7 @@ G 2009 53
 |---|---|---|---|---|
 | Erlass | 13.02.2009 | 01.03.2009 | Erstfassung | G 2009 53 |
 | § 1 | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 1 Abs. 1 | 20.08.2019 | 01.01.2020 | geändert | G 2019-036 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -48,5 +49,6 @@ G 2009 53
 |---|---|---|---|---|
 | 13.02.2009 | 01.03.2009 | Erlass | Erstfassung | G 2009 53 |
 | 04.12.2012 | 01.01.2013 | § 1 | geändert | G 2012 349 |
+| 20.08.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-036 |
 
 [^1]: SRL Nr. 150
