@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "642.21_Anhang"
 title: "Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang)"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/181388/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32148"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Konditionen EWN
 
 ANHANG1
 PREISKONDITIONEN - EINSPEISUNG
-Vergütungstarif - Tarif R 2019
+Vergütungstarif - Tarif R 2020
 
 Vergütungshöhe Wirkenergie
 exkl. MWST
@@ -32,7 +32,7 @@ Einfachtarif (Rp./kWh)
 16.0
 BFE
 
-PREISKONDITIONEN 2019 - ENERGIE
+PREISKONDITIONEN 2020 - ENERGIE
 Energie
 
 Tarif N
@@ -51,18 +51,18 @@ Abgabe in Niederspannung 0.4 kV
 Einfachtarif
 Einfachtarif (Rp./kWh)
 
-7.20
+7.00
 
-7.20
+7.00
 
 Doppeltarif
 Hochtarif (Rp./kWh)
 Niedertarif (Rp./kWh)
 
-7.20
+7.00
 6.50
 
-7.20
+7.00
 6.50
 
 6.90
@@ -77,15 +77,15 @@ Niedertarif (Rp./kWh)
 6.90
 
 Ersatzenergie3
-Hoch- und Niedertarif vom 01.01.2019 – 31.03.2019 (Rp./kWh)
-Hoch- und Niedertarif vom 01.04.2019 – 30.09.2019 (Rp./kWh)
-Hoch- und Niedertarif vom 01.10.2019 – 31.12.2019 (Rp./kWh)
+Hoch- und Niedertarif vom 01.01.2020 – 31.03.2020 (Rp./kWh)
+Hoch- und Niedertarif vom 01.04.2020 – 30.09.2020 (Rp./kWh)
+Hoch- und Niedertarif vom 01.10.2020 – 31.12.2020 (Rp./kWh)
 
 9.00
 7.00
 9.00
 
-KONDITIONEN 2019 - NETZNUTZUNG
+KONDITIONEN 2020 - NETZNUTZUNG
 Netznutzung
 Abgabe in Niederspannung 0.4 kV
 Einfach- /Doppeltarif und Leistung
@@ -95,7 +95,7 @@ Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
 Grundpreis Einfachtarif (CHF/Monat)
 
-Stand: 1. April 2019
+Stand: 15. Januar 2020
 
 Tarif N
 
@@ -123,7 +123,7 @@ exkl. MWST
 
 3.40
 3.00
-4.80
+5.30
 
 9
 
@@ -162,8 +162,8 @@ Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
 Grundpreis (CHF/Monat)
 
-4.20
-4.20
+2.30
+2.30
 3.50
 *882.00
 
@@ -177,21 +177,20 @@ Netzzuschlag (Rp./kWh)
 Zuschlag ökologische Sanierungen
 Wasserkraft (Rp./kWh)
 Blindenergie (Rp./kVarh)
-
 1
 
 1.00
-0.24
+0.16
 2.20
 0.10
 
 1.00
-0.24
+0.16
 2.20
 0.10
 
 1.00
-0.24
+0.16
 2.20
 0.10
 
@@ -201,13 +200,13 @@ Blindenergie (Rp./kVarh)
 
 4.50
 
-Fassung gemäss Verwaltungsratsbeschluss vom 20. August 2018, A 2019, 396, in Kraft
-seit 1. Januar 2019 beziehungsweise ab der Dezemberablesung 2018
+Fassung gemäss Verwaltungsratsbeschluss vom 19. August 2019, A 2019, 2012; in
+Kraft seit 1. Januar 2020 beziehungsweise ab der Dezemberablesung 2019
 2
 BFE, Bundesamt für Energie, quartalsweise Veröffentlichung der Marktpreise
 3
 Falls die Energielieferung durch den Drittlieferanten nicht oder nicht umfassend
-abgewickelt wird, kommen die Preise für Ersatzenergielieferung für den Endkunden
-zur Anwendung
+abgewickelt wird, kommen die Preise für Ersatzenergielieferung für den
+Endkunden zur Anwendung
 
 10
