@@ -1,409 +1,270 @@
 ---
 jurisdiction: "NW"
 number: "311.41"
-title: "Vollziehungsverordnung zum Gesetz über die Ausbildungsbeiträge"
+title: "Vollzugsverordnung zum Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/181240/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.41/versions/581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32132"
-format: "pdf"
+format: "lexwork"
 ---
 
 311.41
-Vollziehungsverordnung
-zum Gesetz über die Ausbildungsbeiträge
-(Stipendienverordnung, StipV)9
-vom 27. März 19961
 
-De r Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 21
-des Gesetzes vom 30. April 1995 über die Ausbildungsbeiträge (Stipendiengesetz)2,
-b e sch li e s st:
-I.
+Vollzugsverordnung<br>zum Gesetz über die Ausbildungsbeiträge
 
-ORGANISATION
+(Stipendienverordnung, StipV)
 
-§1
+vom 10.12.2019 (Stand 01.01.2020)
 
-Regierungsrat
+Der Regierungsrat von Nidwalden,
 
-Dem Regierungsrat obliegt die Oberaufsicht über den Vollzug der
-Gesetzgebung über die Ausbildungsbeiträge.
-1
+gestützt auf Art. 27 des Gesetzes vom 25. September 2019 über die Ausbildungsbeiträge (Stipendiengesetz, StipG)[^1],
 
-Er erlässt ein Reglement mit folgendem Inhalt:
-1. die Berechnungsgrundsätze und das anzuwendende Punktesystem;
-2. die Höchst- und Mindestansätze für Stipendien und Darlehen.
-2
+beschliesst:
 
-3
+# 1 Beitragsvoraussetzungen
 
-Er hat es periodisch den veränderten Verhältnissen anzupassen.
+###### § 1 Ausbildungen auf der Sekundarstufe II
 
-Der Regierungsrat entscheidet bei Gesuchen betreffend den teilweisen oder gänzlichen Verzicht auf die Rückerstattung eines Darlehens.
-4
+<sup>1</sup> Die Ausbildungen der Sekundarstufe II schliessen an die obligatorische Volksschule an. Zur Sekundarstufe II zählen insbesondere folgende Ausbildungen:
 
-§2
+- 1. Berufsvorbereitungsschulen, insbesondere Brückenangebote;
+- 2. Berufslehren, Berufsfachschulen, berufspraktische Bildungen und eidgenössische Berufsmaturitätsschulen gemäss dem Bundesgesetz über die Berufsbildung[^2];
+- 3. Handelsmittelschulen, Fachmittelschulen und Gymnasien, Vorbereitungskurse auf Pädagogische Hochschulen sowie Passerellen; allfällige Austauschjahre sind eingeschlossen.
 
-Zuständige Direktion
+###### § 2 Ausbildungen auf der Tertiärstufe
 
-Der zuständigen Direktion obliegt die Aufsicht über den Vollzug der
-Gesetzgebung über die Ausbildungsbeiträge; sie ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen
-Instanz übertragen sind.
-1
+<sup>1</sup> Die Ausbildungen der Tertiärstufe schliessen an die Ausbildungsgänge der Sekundarstufe II an und führen im Rahmen einer Erstausbildung zu einem anerkannten Abschluss (Diplom, Bachelor, Master).
 
-Ihr obliegt insbesondere:
-1. stipendienrechtliche Anerkennung von Ausbildungsstätten gemäss
-Art. 5 des Stipendiengesetzes2;
-2.7 der Entscheid über die Gesuche für Ausbildungsbeiträge.
-2
+<sup>2</sup> Zur Tertiärstufe zählen insbesondere:
 
-Stand: 1. Januar 2016
+- 1. eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen;
+- 2. höhere Fachschulen;
+- 3. Fachhochschulen;
+- 4. Pädagogische Hochschulen;
+- 5. Universitäten und Eidgenössische Technische Hochschulen.
 
-1
+###### § 3 Aus- und Weiterbildungen im Ausland
 
-311.41
-§3
+<sup>1</sup> Die gesuchstellende Person hat den Nachweis der Gleichwertigkeit einer Aus- oder Weiterbildung im Ausland mit einer Aus- oder Weiterbildung in der Schweiz zu erbringen.
 
-Stipendienverordnung, StipV
+<sup>2</sup> Die Gleichwertigkeit ist in der Regel durch die zuständige Anerkennungsstelle in der Schweiz festzustellen und ausweisen zu lassen.
 
-Fachstelle für Ausbildungsbeiträge7
+<sup>3</sup> Für eine Anerkennung einer Aus- und Weiterbildungen im Ausland wird vorausgesetzt, dass die Person in Ausbildung die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz erfüllt.
 
-Die Fachstelle für Ausbildungsbeiträge hat insbesondere folgende Aufgaben:
-1. Bearbeitung der Gesuche für Ausbildungsbeiträge;
-2. Beratung der Gesuchstellenden und ihrer gesetzlichen Vertretung;
-3. Information der Öffentlichkeit über das Stipendienwesen;
-4. Geltendmachung allfälliger Bundesbeiträge.
-§4
+###### § 4 Minimale Ausbildungsdauer
 
-Finanzverwaltung7
+<sup>1</sup> Anerkannte Ausbildungen müssen mindestens einen Drittel eines Ausbildungsjahres umfassen (20 ECTS-Punkte oder 600 Lektionen), damit sie beitragsberechtigt sind.
 
-Die Finanzverwaltung ist zuständig für:
-1. die Rechnungsführung über die Ausbildungsbeiträge;
-2. die Auszahlung der Ausbildungsbeiträge;
-3. den Abschluss von Darlehensverträgen im Rahmen der Entscheide
-der zuständigen Direktion;
-4. die Kontrolle betreffend die Verzinsung und Rückzahlung der Ausbildungsdarlehen;
-5. das Inkasso der Rückzahlungen von Ausbildungsdarlehen;
-6. das Inkasso der Rückzahlung von Stipendien gemäss Art. 18 des
-Stipendiengesetzes2.
-§5
+<sup>2</sup> In begründeten Fällen, insbesondere zum beruflichen Wiedereinstieg oder zur wirtschaftlichen Existenzsicherung, kann die Direktion eine Ausbildung mit einer geringeren Studienleistung als beitragsberechtigt erklären.
 
-Mitarbeit weiterer Stellen
+###### § 5 Dauer der Beitragsgewährung
 
-Die kommunalen und kantonalen Amtsstellen sind verpflichtet, der
-zuständigen Direktion auf Ersuchen alle für die Beurteilung eines Gesuches betreffend Ausbildungsbeiträge notwendigen Auskünfte zu erteilen
-und die erforderlichen Unterlagen zur Verfügung zu stellen.
-1
+<sup>1</sup> Als ordentliche Ausbildungsdauer gilt die vom jeweiligen Ausbildungsträger festgelegte Regelstudiendauer bis zum angestrebten Abschluss.
 
-Insbesondere haben das kantonale Steueramt und die Gemeindesteuerämter die Aufgabe, die steuerrechtlichen Verhältnisse der gesuchstellenden Person, deren Ehegattin oder Ehegatten beziehungsweise deren eingetragene Partnerin oder eingetragener Partner, deren
-Eltern, oder anderer gesetzlich Verpflichteter zu bestätigen oder entsprechende Angaben zu machen.8
-2
+<sup>2</sup> Für die Beitragsgewährung ist die bereits absolvierte Ausbildungszeit mitzuberücksichtigen, unabhängig davon, ob dafür Ausbildungsbeiträge ausgerichtet wurden oder nicht.
 
-II.
-§6
+<sup>3</sup> Verlängerungen der ordentlichen Ausbildungsdauer wegen Krankheit, Schwangerschaft, Militärdienst oder anderer ausserordentlicher Umstände sind zu berücksichtigen.
 
-ANERKANNTE AUSBILDUNGEN
-Vorbildung
+# 2 Ausbildungsbeiträge
 
-Als Vorbildung gilt der erforderliche Besuch von Schulen und Kursen,
-der auf eine nachfolgende Ausbildung vorbereitet.
+###### § 6 Anerkannte Ausbildungskosten
 
-2
+<sup>1</sup> Für Ausbildungen auf der Sekundarstufe II gelten folgende jährlichen Beträge als anerkannt:
 
-Stipendienverordnung, StipV
+- 1. Schulgeld und Prüfungsgebühren: tatsächliche Kosten, höchstens 5'000 Franken;
+- 2. Schulmaterial, Laborgebühren und Exkursionen: 1'200 Franken;
+- 3. Reisekosten: tatsächliche Kosten der öffentlichen Verkehrsmittel, höchstens aber die Kosten eines Generalabonnements der 2. Klasse.
 
-§7
+<sup>2</sup> Für Ausbildungen auf der Tertiärstufe gelten folgende jährlichen Beträge als anerkannt:
 
-311.41
+- 1. Schulgeld , Studien- und Prüfungsgebühren: tatsächliche Kosten, höchstens 10'000 Franken;
+- 2. Schulmaterial, Laborgebühren und Exkursionen: 2'100 Franken;
+- 3. Reisekosten: tatsächliche Kosten der öffentlichen Verkehrsmittel, höchstens aber die Kosten eines Generalabonnements der 2. Klasse. Kann die Bildungsinstitution nicht oder nur erschwert mit öffentlichen Verkehrsmitteln erreicht werden, wird ein Zuschlag von 65 Prozent, insgesamt jedoch höchstens ein Betrag von 3'500 Franken gewährt.
 
-Erstausbildung
+###### § 7 Anerkannte Lebenshaltungskosten
 
-Die Erstausbildung ist eine Ausbildung, der sich eine Person unterzieht,
-die noch keine anerkannte Berufsausbildung besitzt; sie dauert in der
-Regel bis zum Erreichen eines öffentlich anerkannten Berufsabschlusses.
-§8
+<sup>1</sup> Als allgemeine Lebenshaltungskosten werden folgende jährlichen Beträge anerkannt:
 
-Weiterbildung
+- 1. Krankenkassenprämie abzüglich der gewährten Prämienverbilligung;
+- 2. für Kleider, Wäsche und Taschengeld: bis 18 Jahre 1'000 Franken, ab 18 Jahre 3'000 Franken;
+- 3. für jedes minderjährige oder in Ausbildung stehende Kind, für dessen Unterhalt die gesuchstellende Person zu sorgen hat: 9'000 Franken.
 
-Als Weiterbildung gilt der Besuch von Schulen und Lehrgängen, der das
-Erreichen einer höheren Stufe im Bereich der erlernten Berufsrichtung
-ermöglicht.
-§9
+<sup>2</sup> Für ausbildungsbedingte Kosten für Unterkunft und Verpflegung ausserhalb des Elternhauses gelten folgende jährliche Beträge als anerkannt:
 
-Zweitausbildung
+- 1. Kostgeld (Morgen-, Mittag- und Abendessen) auswärts: 5'500 Franken;
+- 2. nur Mittagessen auswärts: 3'000 Franken;
+- 3. Logis auswärts, ausser die Anreise vom bisherigen Wohnort ist zumutbar: tatsächliche Kosten, höchstens 10'000 Franken;
+- 4. Aufenthalt in einem Internat: tatsächliche Kosten, höchstens die Beträge gemäss Ziff. 1 und 3.
 
-Als Zweitausbildung gilt der Besuch von Schulen und Lehrgängen nach
-abgeschlossener Erstausbildung, der zu einem neuen Beruf führt.
-§ 10
+<sup>3</sup> Ist der gesuchstellenden Person das Wohnen bei den Eltern aus Gründen wie Alter oder persönlicher Verhältnisse nicht zumutbar, werden die Lebenshaltungskosten gemäss Abs. 1 Ziff. 1 und 2 sowie Abs. 2 pauschal mit 20'000 Franken, berücksichtigt.
 
-Umschulung
+<sup>4</sup> Die Ansätze gelten für Vollzeitausbildungen und für ein Jahr; für Teilzeitausbildungen werden sie anteilsmässig gekürzt.
 
-Als Umschulung gilt die Ausbildung von Personen, die aus gesundheitlichen oder arbeitsmarktlichen Gründen ihren angestammten Beruf nicht
-mehr ausüben können, soweit die Umschulung nicht durch Leistungen
-einer Sozialversicherung finanziert wird.
-III.
+###### § 8 Zumutbare Eigenleistung 1. anrechenbares Einkommen
 
-GRUNDSÄTZE DER GEWÄHRUNG VON
-AUSBILDUNGSBEITRÄGEN
+<sup>1</sup> Das anrechenbare Einkommen setzt sich aus dem gesamten um die steuerlich anerkannten Gewinnungskosten gekürzten Einkommen für den Beitragszeitraum zusammen.
 
-§ 11
+<sup>2</sup> Angerechnet werden auch:
 
-Minimale Ausbildungsdauer
+- 1. die für sie bestimmten Versicherungsleistungen, insbesondere Renten, soweit sie nicht im steuerbaren Einkommen der Eltern enthalten sind;
+- 2. von der Ehegattin oder dem Ehegatten zu erwartende Zuwendungen;
+- 3. gemeinnützige Leistungen Dritter.
 
-Anerkannte Ausbildungen mit einer Vollzeit-Kursdauer von weniger
-als vier Monaten sowie berufsbegleitende Kurse, die umgerechnet nicht
-wenigstens vier Monate dauern, sind nicht beitragsberechtigt.
-1
+<sup>3</sup> Bei Vollzeitausbildungen mit Verdienst wird das anrechenbare Einkommen nur zu 90 Prozent berücksichtigt.
 
-In begründeten Fällen, insbesondere zum beruflichen Wiedereinstieg
-oder zur wirtschaftlichen Existenzsicherung, kann die zuständige Direktion eine kürzere Ausbildung anerkennen.
-2
+<sup>4</sup> Auf der Sekundarstufe II werden mindestens 1'000 Franken und auf der Tertiärstufe mindestens 4'000 Franken als anrechenbares Einkommen berücksichtigt.
 
-§ 12
+###### § 9 2. Vermögensanteil
 
-Ordentliche Ausbildungsdauer
+<sup>1</sup> Der für die Berechnung der zumutbaren Eigenleistung anrechenbare Anteil des gesamten Reinvermögens beträgt 15 Prozent.
 
-Als ordentliche Ausbildungsdauer im Sinne von Art. 14 des Stipendiengesetzes gilt die für die gewählte Ausbildung reglementarisch festgelegte ordentliche Ausbildungsdauer bis zum Erwerb des Diploms, des
-Lizentiats oder des Fähigkeitsausweises; für die Beitragsgewährung ist
-die bereits absolvierte Ausbildungszeit mitzuberücksichtigen, unabhän1
+###### § 10 Zumutbare Fremdleistung 1. anrechenbares Einkommen
 
-Stand: 1. Januar 2016
+<sup>1</sup> Das anrechenbare Einkommen setzt sich zusammen aus:
 
-3
+- 1. dem Reineinkommen der direkten Bundessteuer;
+- 2. 80 Prozent des im vereinfachten Verfahren abgerechneten Bruttolohns gemäss dem Bundesgesetz gegen die Schwarzarbeit (BGSA)[^3];
+- 3. 80 Prozent des quellenbesteuerten Bruttolohns;
+- 4. dem Einkauf in die berufliche Vorsorge;
+- 5. dem Einkauf in die berufliche Vorsorge durch den Ehepartner;
+- 6. den getätigten Einlagen in die gebundene Selbstvorsorge (Säule 3a);
+- 7. den getätigten Einlagen in die gebundene Selbstvorsorge (Säule 3a) durch die Ehepartner;
+- 8. der Aufrechnung der Abzüge aus Teileinkünfteverfahren;
+- 9. der Aufrechnung des Abzuges für Liegenschaftsunterhalt, abzüglich 15 Prozent der Erträge privater Liegenschaften.
 
-311.41
+###### § 11 2. Vermögensanteil
 
-Stipendienverordnung, StipV
+<sup>1</sup> Der für die Berechnung der zumutbaren Fremdleistung anrechenbare Anteil des gesamten Reinvermögens beträgt 6 Prozent.
 
-gig davon, ob dafür Ausbildungsbeiträge ausgerichtet wurden oder
-nicht.
-Verlängerungen der ordentlichen Ausbildungsdauer wegen Krankheit, Schwangerschaft, Militärdienst oder anderer ausserordentlicher
-Umstände sind zu berücksichtigen.
-2
+###### § 12 3. stipendienrechtliche Abzüge
 
-Für die Zeit der militärischen Ausbildung sowie des dazugehörigen
-Abverdienens können keine Ausbildungsbeiträge bezogen werden.
-3
+<sup>1</sup> Die stipendienrechtlichen Abzüge der Eltern oder anderer zum Unterhalt verpflichteten Personen betragen:
 
-§ 13
+- 1. 68'000 Franken, wenn sie einen gemeinsamen Haushalt führen;
+- 2. je 45'000 Franken, wenn sie keinen gemeinsamen Haushalt führen;
+- 3. 55'000 Franken für Alleinerziehende, wenn aus objektiven Gründen (z.B. Tod oder unbekannter Aufenthalt) nicht mit Leistungen von weiteren Erziehungsberechtigten oder zum Unterhalt verpflichteten Personen gerechnet werden kann.
 
-Scheidung, Trennung, Auflösung der eingetragenen
-Partnerschaft der Eltern8
+<sup>2</sup> Die stipendienrechtlichen Abzüge für die nicht erwerbstätigen Geschwister der gesuchstellenden Person betragen:
 
-Sind die Eltern geschieden oder getrennt und leistet ein Elternteil Unterhaltsbeiträge an die gesuchstellende Person, sind die Einkommensund Vermögensverhältnisse desjenigen Elternteils massgebend, dem
-die elterliche Sorge zusteht oder zuletzt zustand.
-1
+- 1. für Geschwister bis zum erfüllten 12. Altersjahr: je 5'500 Franken;
+- 2. für Geschwister bis zum erfüllten 18. Altersjahr: je 7'000 Franken;
+- 3. für Geschwister ab dem erfüllten 18. Altersjahr, die sich in einer stipendienrechtlich anerkannten Ausbildung befinden: je 12'000 Franken.
 
-Ist die gesuchstellende Person über 25 Jahre alt oder leistet kein Elternteil Unterhaltsbeiträge, wird der Durchschnitt der Einkommens- und
-Vermögensverhältnisse der beiden Elternteile zugrundegelegt.
-2
+###### § 13 4. Scheidung, Trennung, Auflösung der eingetragenen Partnerschaft
 
-Wenn ein Elternteil, dem die elterliche Sorge zusteht oder zuletzt zustand, wieder verheiratet ist beziehungsweise in eingetragener Partnerschaft lebt, wird das Einkommen und Vermögen der Ehegattin oder des
-Ehegatten beziehungsweise der Partnerin oder des Partners aus eingetragenen Partnerschaft zu 50 Prozent angerechnet.
-3
+<sup>1</sup> Sind die Eltern geschieden oder getrennt und leistet ein Elternteil Unterhaltsbeiträge an die gesuchstellende Person, sind die Einkommens- und Vermögensverhältnisse desjenigen Elternteils massgebend, dem die elterliche Sorge zusteht oder zuletzt zustand. Bei gemeinsamer elterlichen Sorge sind die höheren Einkommen- und Vermögensverhältnisse massgebend.
 
-§ 14
+<sup>2</sup> Ist die gesuchstellende Person über 25 Jahre alt oder leistet kein Elternteil Unterhaltsbeiträge, wird der Durchschnitt der Einkommens- und Vermögensverhältnisse der beiden Elternteile zugrunde gelegt.
 
-...6
+<sup>3</sup> Wenn ein Elternteil, dem die elterliche Sorge zusteht oder zuletzt zustand, wieder verheiratet ist beziehungsweise in eingetragener Partnerschaft lebt, wird das Einkommen und Vermögen der Ehegattin oder des Ehegatten beziehungsweise der Partnerin oder des Partners aus eingetragenen Partnerschaft zu 50 Prozent angerechnet.
 
-§ 15
+###### § 14 5. teilweise Berücksichtigung
 
-Teilzeitausbildung
+<sup>1</sup> Bei teilweiser Berücksichtigung der zumutbaren Fremdleistung gemäss Art. 18 Abs. 3 StipG[^4] wird nur jener Teil berücksichtigt, der 40'000 Franken übersteigt.
 
-Bei einer Teilzeitausbildung wird vorausgesetzt, dass die gesuchstellende Person eine zeitlich angemessene Erwerbstätigkeit ausübt; trifft
-dies nicht zu, wird der gesuchstellenden Person eine zumutbare Eigenleistung angerechnet.
-1
+###### § 15 Pauschalen für Flüchtlinge und Staatenlose
 
-Absolviert die gesuchstellende Person eine Fernmaturität, wird vorausgesetzt, dass sie ihre Erwerbstätigkeit erst während der letzten drei
-Semester aussetzt.
-2
+<sup>1</sup> Die Pauschalen gemäss Art. 15 Abs. 2 StipG[^5] betragen:
 
-§ 16
+- 1. 6'000 Franken für Personen in Ausbildungen auf der Sekundarstufe II;
+- 2. 12'000 Franken für Personen in Ausbildungen auf der Tertiärstufe.
 
-Zweitausbildung7
+<sup>2</sup> Diese Pauschalen erhöhen sich bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 5'000 Franken je Kind.
 
-Für eine Zweitausbildung wird der Ausbildungsbeitrag als Darlehen
-gewährt.
+<sup>3</sup> Die Pauschalen gelten für Vollzeitausbildungen und für ein Jahr; für Teilzeitausbildungen werden sie anteilsmässig gekürzt.
 
-4
+# 3 Organisation und Verfahren
 
-Stipendienverordnung, StipV
+###### § 16 Direktion
 
-§ 17
+<sup>1</sup> Die Direktion ist zuständig für alle Massnahmen und Entscheide, die nicht ausdrücklich einer anderen Instanz übertragen sind.
 
-311.41
+<sup>2</sup> Ihr obliegt insbesondere:
 
-Doktorat, zweites Hochschulstudium und Nachdiplomstudium7
+- 1. die stipendienrechtliche Anerkennung von Aus- und Weiterbildungen gemäss Art. 8 StipG[^6];
+- 2. der Entscheid über die Gesuche für Ausbildungsbeiträge;
+- 3. der Entscheid über die Rückforderung von Ausbildungsbeiträgen sowie den teilweisen oder gänzlichen Verzicht auf die Rückerstattung eines Darlehens;
+- 4. die Weiterleitung der statistischen Angaben zuhanden des Bundes.
 
-Für ein Doktorat, ein zweites Hochschulstudium oder ein Nachdiplomstudium wird der Ausbildungsbeitrag als Darlehen gewährt.
-IV.
-§ 18
+###### § 17 Fachstelle für Ausbildungsbeiträge
 
-DARLEHEN
-Darlehensvertrag
+<sup>1</sup> Die Fachstelle für Ausbildungsbeiträge ist zuständig für die Bearbeitung der Gesuche.
 
-Über das Darlehen ist mit der berechtigten Person ein Darlehensvertrag
-abzuschliessen.
-§ 19
+<sup>2</sup> Sie ist insbesondere zuständig für:
 
-Verfall
+- 1. die Beratung der Gesuchstellenden und ihrer gesetzlichen Vertretung;
+- 2. die Information der Öffentlichkeit über das Stipendienwesen;
+- 3. die Geltendmachung allfälliger Bundesbeiträge.
 
-Darlehen, die nicht während des Ausbildungsjahres, für das sie bestimmt sind, durch Vorlage der erforderlichen Unterlagen bezogen werden, verfallen.
-§ 20
+###### § 18 Finanzverwaltung
 
-Verzinsung von Darlehen
+<sup>1</sup> Die Finanzverwaltung ist zuständig für:
 
-Darlehen sind zinsfrei bis zum Beginn des ersten Kalenderjahres
-nach dem Abschluss der Ausbildung, für die sie gewährt worden sind.
-1
+- 1. die Rechnungsführung über die Ausbildungsbeiträge;
+- 2. die Auszahlung der Ausbildungsbeiträge;
+- 3. den Abschluss von Darlehensverträgen im Rahmen der Entscheide der zuständigen Direktion;
+- 4. die Kontrolle betreffend die Verzinsung und Rückerstattung der Ausbildungsdarlehen;
+- 5. das Inkasso der Rückerstattung von Ausbildungsdarlehen;
+- 6. das Inkasso der Rückerstattung von Stipendien.
 
-2
+###### § 19 Gesuch
 
-Der Zinsfuss beträgt 4½ Prozent.
+<sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist der Fachstelle für Ausbildungsbeiträge bis spätestens acht Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die anteilsmässige Auszahlung nur noch für den Rest des laufenden Ausbildungsjahres; dieses dauert vom 1. September bis zum 31. August.
 
-§ 21
+<sup>2</sup> Das Gesuch um Ausbildungsbeiträge ist auf einem amtlichen Formular einzureichen.
 
-Rückzahlung von Darlehen
+<sup>3</sup> Dem Gesuch sind beizulegen:
 
-Mit Beginn des fünften Kalenderjahres nach dem Abschluss der Ausbildung beginnt die Rückzahlungspflicht mit jährlich mindestens 15 Prozent des gesamten Darlehensbetrages.
-1
+- 1. die Steuerveranlagung gemäss Art. 17 Abs. 3 und Art. 18 Abs. 2 StipG[^7];
+- 2. die Angaben zur Feststellung des zu erwartenden anrechenbaren Einkommens der gesuchstellenden Person während der Beitragszeit;
+- 3. die Zeugnisse über die bisherige und die laufende Ausbildung;
+- 4. der Nachweis über den Besuch der jeweiligen Ausbildung oder der Lehrvertrag.
 
-Wird mit der jährlichen Rückzahlung von mindestens 20 Prozent des
-Darlehensbetrages vor Beginn des zweiten Kalenderjahres nach dem
-Abschluss der Ausbildung begonnen und ohne Unterbruch fortgesetzt,
-ist das Darlehen nicht zu verzinsen.
-2
+<sup>4</sup> Die Fachstelle für Ausbildungsbeiträge kann weitere Unterlagen und Auskünfte verlangen, die zur Beurteilung eines Gesuches notwendig sind.
 
-V.
-§ 22
+<sup>5</sup> Das Gesuch um Ausbildungsbeiträge ist für jedes weitere Jahr zu erneuern.
 
-VERFAHREN
-Gesuche
+###### § 20 Auszahlung
 
-Gesuche um Ausbildungsbeiträge sind bis spätestens acht Wochen
-nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die anteils1
+<sup>1</sup> Die Auszahlung eines Jahresstipendiums erfolgt in der Regel in einer Rate.
 
-Stand: 1. Januar 2016
+###### § 21 Verfall
 
-5
+<sup>1</sup> Darlehen verfallen, wenn sie nicht während des Ausbildungsjahres, für das sie bestimmt sind, bezogen werden.
 
-311.41
+###### § 22 Rückerstattung, Verzinsung
 
-Stipendienverordnung, StipV
+<sup>1</sup> Darlehen sind binnen sechs Jahren nach der Beendigung oder dem Abbruch der Ausbildung in gleichen Raten zurückzuerstatten. Die Rückzahlungspflicht beginnt im Folgejahr nach Abschluss oder Abbruch der Ausbildung. Im Darlehensvertrag wird ein Zahlungsplan vereinbart. Die jährliche Rückzahlungsrate beträgt mindestens 1'000 Franken.
 
-mässige Auszahlung nur noch für den Rest des laufenden Ausbildungsjahres.
-Das Gesuch um Ausbildungsbeiträge ist auf einem amtlichen Formular einzureichen.
-2
+<sup>2</sup> Auf Gesuch hin kann eine Verlängerung auf acht Jahre erfolgen. Der Restbestand ist ab dem siebten Jahr zu verzinsen. Der Zinssatz entspricht dem Verzugszins gemäss der Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Gebührenverordnung, GebV)[^8].
 
-Dem Gesuch sind beizulegen:
-1. amtlich bestätigter Steuerausweis;
-2. Zeugnisse über die bisherige und die laufende Ausbildung;
-3. Nachweis über den regelmässigen Besuch der betreffenden Ausbildung oder der Lehrvertrag.
-3
+# 4 Schlussbestimmung
 
-Die Fachstelle für Ausbildungsbeiträge kann weitere Unterlagen und
-Auskünfte verlangen, die zur Beurteilung eines Gesuches notwendig
-sind.7
-4
+###### § 23 Inkrafttreten
 
-Gesuche um Ausbildungsbeiträge sind für jedes weitere Jahr zu erneuern.
-5
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 
-§ 23
+A 2019, 2224
 
-Gesuchstellende Person9
+# Änderungstabelle - Nach Beschluss
 
-Minderjährige stellen ihr Gesuch durch die Inhaberin oder den Inhaber
-der elterlichen Sorge.
-§ 24
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.12.2019 | 01.01.2020 | Erlass | Erstfassung | A 2019, 2224 |
 
-Verfügung
+# Änderungstabelle - Nach Artikel
 
-Die Verfügung über das Gesuch um Ausbildungsbeiträge wird dem Gesuchsteller beziehungsweise seiner gesetzlichen Vertretung schriftlich
-mitgeteilt.
-§ 25
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.2019 | 01.01.2020 | Erstfassung | A 2019, 2224 |
 
-Auszahlung
-
-Die Auszahlung eines Jahresstipendiums erfolgt in der Regel in zwei
-Raten. Die Auszahlung der ersten Rate erfolgt zu Beginn der Ausbildung nach Ablauf der Einsprachefrist.
-1
-
-Die zweite Rate wird in der Regel entrichtet, sobald der Gesuchsteller
-den Nachweis des Abschlusses des ersten Semesters oder den Nachweis der Belegung des zweiten Semesters erbracht hat.
-2
-
-Darlehen werden gemäss den Bestimmungen des Darlehensvertrages ausbezahlt.
-3
-
-6
-
-Stipendienverordnung, StipV
-
-VI.
-§ 26
-
-311.41
-
-RECHTSSCHUTZ
-Einsprache10
-
-Gegen Verfügungen der Direktion kann binnen 20 Tagen nach erfolgter
-Zustellung Einsprache erhoben werden.
-§ 27
-VII.
-§ 28
-
-…10
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Bisherige Verfügungen
-
-Verfügungen betreffend Gesuche um Ausbildungsbeiträge werden auf
-Antrag des Gesuchstellers für den Rest der Ausbildungsdauer angepasst.
-§ 29
-
-Rechtskraft
-
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im
-Amtsblatt zu veröffentlichen.
-1
-
-Sie tritt gemäss Art. 46 des Organisationsgesetzes4 auf den 1. August 1996 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-2
-
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung vom 18. Mai 1984 zum
-Gesetz über die Ausbildungsbeiträge (Stipendienverordnung)5.
-3
-
-_____________________
-1
-
-A 1996, 661, 1309
-NG 311.4
-3
-NG 265
-4
-NG 151.1 (heute aufgehoben)
-5
-A 1984, 629, A 1989, 807, A 1992, 1093, A 1993, 1194
-6
-Fassung gemäss Landratsbeschluss vom 22. März 2000, A 2000, 415, 890, 1621; in
-Kraft seit 1. Januar 2001
-7
-Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in
-Kraft seit 1. Januar 2008
-8
-Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft
-seit 1. Mai 2008
-9
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012,
-558; in Kraft seit 1. Januar 2013
-10
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-2
-
-Stand: 1. Januar 2016
-
-7
+[^1]: NG 311.4
+[^2]: SR 412.10
+[^3]: SR 822.41
+[^4]: NG 311.4
+[^5]: NG 311.4
+[^6]: NG 311.4
+[^7]: NG 311.4
+[^8]: NG 265.51
