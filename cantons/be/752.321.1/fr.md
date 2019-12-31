@@ -3,436 +3,282 @@ jurisdiction: "BE"
 number: "752.321.1"
 title: "Wasserversorgungsverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106886/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/253556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20283"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'alimentation en eau (OAEE)
 
-752.321.1
-
-Ordonnance
-sur l'alimentation en eau (OAEE)
-du 17.10.2001 (état au 01.01.2009)
+du 17.10.2001 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 5a, alinéas 1 et 5, l'article 11 et l'article 12 de la loi du 11 novembre
-1996 sur l'alimentation en eau (LAEE)1),
-sur proposition de la Direction des travaux publics, des transports et de
-l'énergie,
+
+vu l'article 5a, alinéas 1 et 5, l'article 11 et l'article 12 de la loi du 11 novembre 1996 sur l'alimentation en eau (LAEE)[^1],
+
+sur proposition de la Direction des travaux publics, des transports et de l'énergie, \*
+
 arrête:
 
-1 Généralités
-Art. 1
-Principe
-1
-La présente ordonnance règle les détails concernant l'octroi de subventions
-prélevées du Fonds pour l'alimentation en eau.
-Art. 2
-Tâches de l'OED *
-1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie (TTE) au sens de la LAEE est l'Office des eaux et des déchets
-(OED). *
-2
+# 1 Généralités
 
-a
-b
-c
-d
-e
-f
-g
-1)
+###### Art. 1 Principe
 
-L'OED exerce notamment les tâches et attributions suivantes: *
-traitement des demandes et édiction ou préparation des décisions,
-approbation des projets et des modifications de projets,
-fixation des frais imputables liés aux installations donnant droit à
-subvention, des taux de subvention et des suppléments aux taux de
-subvention,
-fixation des conditions et charges nécessaires pour garantir l'observation
-des dispositions légales,
-édiction des décisions portant rejet des demandes,
-délivrance d'autorisations d'exécution anticipée des travaux de
-construction,
-élaboration de listes des priorités lorsque les demandes dépassent les
-ressources du fonds,
+<sup>1</sup> La présente ordonnance règle les détails concernant l'octroi de subventions prélevées du Fonds pour l'alimentation en eau.
 
-RSB 752.32
-* Tableaux des modifications à la fin du document
-01-72
+###### Art. 2 Tâches de l'OED \*
 
-752.321.1
-h
-i
+<sup>1</sup> Le service compétent de la Direction des travaux publics et des transports (DTT) au sens de la LAEE est l'Office des eaux et des déchets (OED). \*
 
-2
+<sup>2</sup> L'OED exerce notamment les tâches et attributions suivantes: \*
 
-administration du Fonds pour l'alimentation en eau,
-octroi de contributions aux installations d'extinction à la demande de
-l'Assurance immobilière du canton de Berne.
+- a \* traitement des demandes de subvention et édiction ou préparation des décisions,
+- b approbation des projets et des modifications de projets,
+- c fixation des frais imputables liés aux installations donnant droit à subvention, des taux de subvention et des suppléments aux taux de subvention,
+- d fixation des conditions et charges nécessaires pour garantir l'observation des dispositions légales,
+- e édiction des décisions portant rejet des demandes,
+- f délivrance d'autorisations d'exécution anticipée des travaux de construction,
+- g \* élaboration de listes des priorités lorsque les demandes de subvention dépassent les ressources du fonds,
+- h administration du Fonds pour l'alimentation en eau,
+- i octroi de contributions aux installations d'extinction à la demande de l'Assurance immobilière du canton de Berne.
 
-2 Procédure
-Art. 3
-Présentation des demandes
-1
-Les demandes de subvention qui sont fondées sur un projet approuvé et qui
-relèvent de la compétence financière de l'OED seront présentées au plus tard
-lorsque le décompte final est établi. *
-2
+# 2 Demandes de subvention \*
 
-Les demandes de subvention ne relevant pas de la compétence financière de
-l'OED seront soumises en temps utile, avant le début des travaux de
-construction. *
-3
+###### Art. 3 Contenu \*
 
-Le dossier de la demande de subvention contiendra tous les documents et
-indications qui sont nécessaires pour vérifier si les conditions de
-subventionnement sont remplies.
-4
+<sup>1–2</sup> … \*
 
-Les demandes de subvention portant sur des projets d'envergure peuvent
-être traitées par étapes.
-Art. 4
-Décompte final
-1
-Le décompte final doit être présenté dans l'année qui suit la mise en service
-de l'ouvrage.
+<sup>3</sup> Le dossier de la demande de subvention contiendra tous les documents et indications qui sont nécessaires pour vérifier si les conditions de subventionnement sont remplies.
 
-3 Subventions
-Art. 5
-Bases
-1
-Conformément à l'article 5a LAEE1), les taux de subvention sont définis en
-fonction du nombre d'habitants permanents et non permanents.
-2
+<sup>4</sup> Les demandes de subvention portant sur des projets d'envergure peuvent être traitées par étapes.
 
-Les équivalents-habitants (EH) des habitants non permanents sont
-déterminés comme suit:
-Objet
+###### Art. 4 Délai \*
 
-Nombre d'EH
+<sup>1</sup> Les demandes de subvention seront déposées avant le début des travaux de construction. \*
 
-Surface de référence
+<sup>2</sup> Toute demande de subvention déposée hors délai est irrecevable. \*
 
-Hôpitaux, homes
+<sup>3</sup> Les demandes de subvention portant sur des réfections urgentes peuvent être déposées après le début des travaux lorsqu'il est établi qu'une présentation avant le début des travaux ne pouvait raisonnablement pas être exigée. \*
 
-1
+# 3 Calcul et versement des subventions \*
 
-Lit
+###### Art. 4a \* Taux de subvention minimal
 
-Hôtels, pensions
+<sup>1</sup> Le taux de subvention minimal conformément à l'article 5a, alinéa 1, lettre a LAEE s'élève à dix pour cent.
 
-0.5
+###### Art. 4b \* Montant des subventions
 
-Lit
+<sup>1</sup> Le taux de subvention en faveur des frais imputables conformément à l'article 5b, alinéa 1a LAEE est déterminé comme suit:
 
-1)
+| Coûts annuels de maintien de la valeur en francs par habitant-e et par an |  | Taux de subvention en pourcentage |  |
+|---|---|---|---|
+| Plus de 120 |  | 35 |  |
+| 109 à 120 |  | 30 |  |
+| 97 à 108 |  | 25 |  |
+| 85 à 96 |  | 20 |  |
+| 73 à 84 |  | 15 |  |
+| 49 à 72 |  | 10 |  |
+| 25 à 48 |  | 5 |  |
+| Jusqu'à 24 |  | 0 |  |
 
-RSB 752.32
+<sup>2</sup> Les subventions octroyées pour les mesures organisationnelles au sens de l'article 5, alinéa 1, lettre i LAEE s'élèvent à 50 pour cent des frais imputables.
 
-3
+<sup>3</sup> Le taux de subvention en faveur des frais imputables pour le renouvellement de conduites de transport conformément à l'article 5, alinéa 3 LAEE est le suivant:
 
-752.321.1
+| Coûts annuels de maintien de la valeur en francs par habitant-e et par an | Taux de subvention en pourcentage |
+|---|---|
+| Plus de 156 | 30 |
+| 145 à 156 | 25 |
+| 133 à 144 | 20 |
 
-Objet
+###### Art. 5 Habitants et habitantes non permanents \*
 
-Nombre d'EH
+<sup>1</sup> … \*
 
-Surface de référence
+<sup>2</sup> Les équivalents-habitants (EH) des habitants et habitantes non permanents sont déterminés comme suit: \*
 
-Maisons et appartements de
-vacances
+| Objet | Nombre d'EH | Surface de référence |
+|---|---|---|
+| Hôpitaux, homes | 1 | Lit |
+| Hôtels, pensions | 0,5 \* | Lit |
+| Maisons et appartements de vacances \* | 0,5 \* | Chambre |
+| Places de camping | 40 | Hectare |
 
-0.5
+###### Art. 6 Valeurs d'acquisition et coûts de maintien de la valeur
 
-Chambre
+<sup>1</sup> Les valeurs d'acquisition et les coûts de maintien de la valeur sont recensés périodiquement par l'OED selon des critères uniformes. Les services des eaux sont tenus de fournir les informations requises. \*
 
-Places de camping
+###### Art. 7 Promesse de subvention \*
 
-40
+<sup>1</sup> L'organe compétent en matière financière donne la promesse de subvention. \*
 
-Hectare
+<sup>2</sup> La promesse de subvention devient caduque si les travaux n'ont pas commencé dans un délai de trois ans à compter de la date de ladite promesse. \*
 
-Art. 6
-Valeurs d'acquisition et coûts de maintien de la valeur
-1
-Les valeurs d'acquisition et les coûts de maintien de la valeur sont recensés
-périodiquement par l'OED selon des critères uniformes. Les services des eaux
-sont tenus de fournir les informations requises. *
-Art. 7
+###### Art. 8 Versement \*
 
-Versement
-a Décisions de l'OED *
-1
-Les subventions sont versées en fonction des ressources du fonds, après
-l'établissement du décompte final et après l'entrée en force de la décision de
-subventionnement.
-Art. 8
-b Autres décisions
-1
-Les subventions sont versées par acomptes appropriés en fonction des
-ressources du fonds et de l'avancement des travaux.
-2
+<sup>1</sup> La subvention est versée en fonction des ressources du Fonds et après l'approbation du décompte final. \*
 
-L'OED procède à une retenue appropriée sur les acomptes, qui ne sera
-versée en règle générale qu'au moment de l'approbation du décompte final. *
-3
+<sup>2</sup> Des acomptes peuvent être versés en fonction de l'avancement des travaux et des ressources du Fonds. \*
 
-Le versement définitif s'opère sur la base du décompte final approuvé.
-Lorsqu'il est établi que des frais supplémentaires sont dus au renchérissement,
-la subvention est versée sans qu'il soit nécessaire de présenter une nouvelle
-demande.
-Art. 9
-Caducité des subventions
-1
-La promesse de subvention pour les demandes au sens de l'article 3, alinéa 2
-devient caduque si les travaux n'ont pas commencé dans un délai d'une année
-à compter de la date de ladite promesse.
-2
+<sup>3</sup> Lorsqu'il est établi que des frais supplémentaires sont dus au renchérissement, la subvention est versée sans qu'il soit nécessaire de présenter une nouvelle demande. \*
 
-Dans des circonstances exceptionnelles,
-prolongation appropriée du délai. *
+###### Art. 9 Caducité des subventions
 
-l'OED
+<sup>1</sup> Les subventions non encore versées deviennent caduques si le décompte final n'est pas présenté dans les trois ans qui suivent la mise en service de l'ouvrage. \*
 
-peut
+<sup>2</sup> … \*
 
-accorder
+# 3a. Couverture des coûts \*
 
-une
+###### Art. 9a \*
 
-752.321.1
+<sup>1</sup> Les taxes doivent être fixées à un niveau garantissant la couverture de toutes les dépenses d’exploitation et d’entretien incombant au service des eaux, ainsi que les attributions au financement spécial au sens de l’alinéa 2.
 
-4
+<sup>2</sup> Les attributions au financement spécial sont utilisées en priorité à des fins d’amortissement, conformément à l’article 12 LAEE[^2], et représentent par année au minimum 60 pour cent de la somme des valeurs suivantes:
 
-3a. Couverture des coûts *
-Art. 9a *
-1
-Les taxes doivent être fixées à un niveau garantissant la couverture de toutes
-les dépenses d’exploitation et d’entretien incombant au service des eaux, ainsi
-que les attributions au financement spécial au sens de l’alinéa 2.
-2
+- a 1,25 pour cent de la valeur actuelle de remplacement des conduites et hydrants,
+- b 1,5 pour cent de la valeur actuelle de remplacement des réservoirs et autres récipients d’eau,
+- c 2 pour cent de la valeur actuelle de remplacement des captages d’eau, des stations de pompage, des chambres et des autres ouvrages spéciaux,
+- d 3 pour cent de la valeur actuelle de remplacement des stations de traitement de l’eau,
+- e \* 5 pour cent de la valeur actuelle de remplacement des installations de mesure, de commande et de régulation,
+- f \* un pourcentage de la prise de participations à des installations d'alimentation en eau existantes à déterminer en fonction de la période,
+- g \* un pourcentage de la redevance unique de concession à déterminer en fonction de la période.
 
-Les attributions au financement spécial sont utilisées en priorité à des fins
-d’amortissement, conformément à l’article 12 LAEE 1), et représentent par
-année au minimum 60 pour cent de la somme des valeurs suivantes:
-a
+<sup>2a</sup> La valeur de remplacement nette est déterminante pour le montant de l'attribution annuelle. \*
 
-1,25 pour cent de la valeur actuelle de remplacement des conduites et
-hydrants,
-b
-1,5 pour cent de la valeur actuelle de remplacement des réservoirs et
-autres récipients d’eau,
-c
-2 pour cent de la valeur actuelle de remplacement des captages d’eau,
-des stations de pompage, des chambres et des autres ouvrages
-spéciaux,
-d
-3 pour cent de la valeur actuelle de remplacement des stations de
-traitement de l’eau,
-e
-5 pour cent de la valeur actuelle de remplacement des installations de
-mesure, de commande et de régulation.
-3
-Si le montant du financement spécial atteint 25 pour cent de la valeur de
-remplacement, il peut être renoncé partiellement ou totalement à des
-attributions au financement spécial.
+<sup>2b</sup> La valeur de remplacement nette correspond à la valeur de remplacement, déduction faite des subventions du Fonds calculées conformément au tableau suivant: \*
 
-4 Disposition finale
-Art. 10
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2002.
+| Coûts annuels de maintien de la valeur en francs par habitant-e et par an | Taux de subvention en pourcentage |
+|---|---|
+| Plus de 120 | 50 |
+| 109 à120 | 45 |
+| 97 à 108 | 40 |
+| 85 à 96 | 35 |
+| 73 à 84 | 30 |
+| 49 à 72 | 25 |
 
-Berne, le 17 octobre 2001
+<sup>2c</sup> Les subventions octroyées pour le renouvellement de conduites de transport au sens de l'article 4b, alinéa 3 doivent en outre être déduites. \*
 
-1)
+<sup>3</sup> Si le montant du financement spécial atteint 25 pour cent de la valeur de remplacement, il peut être renoncé partiellement ou totalement à des attributions au financement spécial.
 
-RSB 752.32
+# 4 Disposition finale
 
-Au nom du Conseil-exécutif,
-le président: Luginbühl
-le chancelier: Nuspliger
+###### Art. 10 Entrée en vigueur
 
-5
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 
-752.321.1
+Berne, le 17 octobre 2001 Au nom du Conseil-exécutif, le président: Luginbühl le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-17.10.2001
-13.10.2004
-13.10.2004
-26.10.2005
-26.10.2005
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
 
-Entrée en
-vigueur
-01.01.2002
-01.01.2005
-01.01.2005
-01.01.2006
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Titre 3a.
-Art. 9a
-Art. 2 al. 1
-Art. 8 al. 2
-Art. 2
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 3 al. 1
-Art. 3 al. 2
-Art. 6 al. 1
-Art. 7
-Art. 8 al. 2
-Art. 9 al. 2
-
-première version
-introduit
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-
-01-72
-04-76
-04-76
-05-129
-05-129
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-
-752.321.1
-
-6
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 17.10.2001 |  | 01.01.2002 |  | Texte législatif |  | première version |  | 01-72 |  |
+| 13.10.2004 |  | 01.01.2005 |  | Titre 3a. |  | introduit |  | 04-76 |  |
+| 13.10.2004 |  | 01.01.2005 |  | Art. 9a |  | introduit |  | 04-76 |  |
+| 26.10.2005 |  | 01.01.2006 |  | Art. 2 al. 1 |  | modifié |  | 05-129 |  |
+| 26.10.2005 |  | 01.01.2006 |  | Art. 8 al. 2 |  | modifié |  | 05-129 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 2 |  | titre modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 2 al. 1 |  | modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 2 al. 2 |  | modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 3 al. 1 |  | modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 3 al. 2 |  | modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 6 al. 1 |  | modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 7 |  | titre modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 8 al. 2 |  | modifié |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 9 al. 2 |  | modifié |  | 08-125 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Préambule |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 2 al. 1 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 2 al. 2, a |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 2 al. 2, g |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Titre 2 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 3 |  | titre modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 3 al. 1 |  | abrogé |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 3 al. 2 |  | abrogé |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 |  | titre modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 al. 1 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 al. 2 |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 al. 3 |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Titre 3 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4a |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4b |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 |  | titre modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 al. 1 |  | abrogé |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 al. 2 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 al. 2, Tableau, "Hôtels, pensions" / "Nombre d'EH" |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 al. 2, Tableau, "Maisons et appartements de vacances" |  | renommé |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 al. 2, Tableau, "Maisons et appartements de vacances" / "Nombre d'EH" |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 7 |  | titre modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 7 al. 1 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 7 al. 2 |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 |  | titre modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 al. 1 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 al. 2 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 al. 3 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9 al. 1 |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9 al. 2 |  | abrogé |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a al. 2, e |  | modifié |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a al. 2, f |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a al. 2, g |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a al. 2a |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a al. 2b |  | introduit |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a al. 2c |  | introduit |  | 19-073 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 17.10.2001 |  | 01.01.2002 |  | première version |  | 01-72 |  |
+| Préambule |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 2 |  | 29.10.2008 |  | 01.01.2009 |  | titre modifié |  | 08-125 |  |
+| Art. 2 al. 1 |  | 26.10.2005 |  | 01.01.2006 |  | modifié |  | 05-129 |  |
+| Art. 2 al. 1 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 2 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 2 al. 2 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 2 al. 2, a |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 2 al. 2, g |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Titre 2 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 3 |  | 20.11.2019 |  | 01.01.2020 |  | titre modifié |  | 19-073 |  |
+| Art. 3 al. 1 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 3 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | abrogé |  | 19-073 |  |
+| Art. 3 al. 2 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 3 al. 2 |  | 20.11.2019 |  | 01.01.2020 |  | abrogé |  | 19-073 |  |
+| Art. 4 |  | 20.11.2019 |  | 01.01.2020 |  | titre modifié |  | 19-073 |  |
+| Art. 4 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 4 al. 2 |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 4 al. 3 |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Titre 3 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 4a |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 4b |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 5 |  | 20.11.2019 |  | 01.01.2020 |  | titre modifié |  | 19-073 |  |
+| Art. 5 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | abrogé |  | 19-073 |  |
+| Art. 5 al. 2 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 5 al. 2, Tableau, "Hôtels, pensions" / "Nombre d'EH" |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 5 al. 2, Tableau, "Maisons et appartements de vacances" |  | 20.11.2019 |  | 01.01.2020 |  | renommé |  | 19-073 |  |
+| Art. 5 al. 2, Tableau, "Maisons et appartements de vacances" / "Nombre d'EH" |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 6 al. 1 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 7 |  | 29.10.2008 |  | 01.01.2009 |  | titre modifié |  | 08-125 |  |
+| Art. 7 |  | 20.11.2019 |  | 01.01.2020 |  | titre modifié |  | 19-073 |  |
+| Art. 7 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 7 al. 2 |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 8 |  | 20.11.2019 |  | 01.01.2020 |  | titre modifié |  | 19-073 |  |
+| Art. 8 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 8 al. 2 |  | 26.10.2005 |  | 01.01.2006 |  | modifié |  | 05-129 |  |
+| Art. 8 al. 2 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 8 al. 2 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 8 al. 3 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 9 al. 1 |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 9 al. 2 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-125 |  |
+| Art. 9 al. 2 |  | 20.11.2019 |  | 01.01.2020 |  | abrogé |  | 19-073 |  |
+| Titre 3a. |  | 13.10.2004 |  | 01.01.2005 |  | introduit |  | 04-76 |  |
+| Art. 9a |  | 13.10.2004 |  | 01.01.2005 |  | introduit |  | 04-76 |  |
+| Art. 9a al. 2, e |  | 20.11.2019 |  | 01.01.2020 |  | modifié |  | 19-073 |  |
+| Art. 9a al. 2, f |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 9a al. 2, g |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 9a al. 2a |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 9a al. 2b |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
+| Art. 9a al. 2c |  | 20.11.2019 |  | 01.01.2020 |  | introduit |  | 19-073 |  |
 
-Texte législatif
-Art. 2
-Art. 2 al. 1
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 3 al. 1
-Art. 3 al. 2
-Art. 6 al. 1
-Art. 7
-Art. 8 al. 2
-Art. 8 al. 2
-Art. 9 al. 2
-Titre 3a.
-Art. 9a
-
-17.10.2001
-29.10.2008
-26.10.2005
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-26.10.2005
-29.10.2008
-29.10.2008
-13.10.2004
-13.10.2004
-
-Entrée en
-vigueur
-01.01.2002
-01.01.2009
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2005
-01.01.2005
-
-Modification
-
-Référence ROB
-
-première version
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-
-01-72
-08-125
-05-129
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-05-129
-08-125
-08-125
-04-76
-04-76
+[^1]: RSB 752.32
+[^2]: RSB 752.32
