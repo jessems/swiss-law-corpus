@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/14285/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/208832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kinder- und Jugendhilfe
-Vom 3. Dezember 2013 (Stand 1. Dezember 2019)
+Vom 3. Dezember 2013 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) sowie
@@ -300,6 +300,8 @@ zur Verfügung stehen wird.
 3
 Beiträge an die Aufenthalts- und Betreuungskosten in ausserkantonalen
 Wohnheimen werden ausgerichtet, wenn Angebot und Kosten eines geeigneten Platzes im interkantonalen Vergleich angemessen sind.
+3bis
+Das Amt leistet Beiträge gemäss Art. 22 Abs. 2 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20021). *
 4
 …*
 5
@@ -316,6 +318,8 @@ dem Heimeintritt einzureichen. Bei Kriseninterventionen kann das Gesuch unmittel
 Ausrichtung
 1
 Der Beitrag wird an das Wohnheim ausgerichtet.
+
+1) SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1354,6 +1358,16 @@ eingefügt
 
 GS 2019.068
 
+14.09.2021
+
+01.01.2020
+
+§ 14 Abs. 3bis
+
+eingefügt
+
+GS 2021.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -1512,6 +1526,16 @@ GS 2019.068
 geändert
 
 GS 2019.068
+
+§ 14 Abs. 3bis
+
+14.09.2021
+
+01.01.2020
+
+eingefügt
+
+GS 2021.078
 
 § 14 Abs. 4
 
@@ -1743,16 +1767,6 @@ aufgehoben
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. d.
-
-30.06.2015
-
-01.08.2015
-
-aufgehoben
-
-GS 2015.043
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -1769,6 +1783,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 37 Abs. 2, lit. d.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
 
 § 37 Abs. 2, lit. e.
 
