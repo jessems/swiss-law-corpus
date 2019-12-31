@@ -1,247 +1,70 @@
 ---
 jurisdiction: "LU"
 number: "715"
-title: "Verordnung betreffend den Pflanzenschutz"
+title: "Verordnung über den Pflanzenschutz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60614/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/60615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11470"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-Nr. 715
-Verordnung
-betreffend den Pflanzenschutz
-vom 2. Mai 1923 (Stand 1. Januar 2010)
+Verordnung über den Pflanzenschutz
+
+vom 26. November 2019 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901,
-auf Bericht und Antrag des Militär- und Polizeidepartementes, *
+
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^1],
+
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+
 beschliesst:
 
-§ 1
-1
+###### § 1
 
-Das Pflücken, Ausgraben, Ausreissen, Feilbieten und Versenden folgender wildwachsender, in ihrem Bestande bedrohten Pflanzen sind unter Vorbehalt der Bestimmungen
-des § 2 verboten:
-a.
-Alpenrosen
-(Rhododendron ferrugineum et hirsutum)
-b.
-Gelber Enzian
-(Gentiana lutea)
-c.
-Purpurenzian
-(Gentiana purpurea)
-d.
-Türkenbundlilie
-(Lilium martagon)
-e.
-Feuerlilie
-(Lilium croceum)
-f.
-Frauenschuh
-(Cypripedium calceolus)
-g.
-Bränderli
-(Nigritella nigra)
-h.
-Weisse Narzisse
-(Narcissus angustifolius)
-i.
-Fluhblume
-(Primula auricula)
-k.
-Sumpf-Drachenwurz
-(Calla palustris)
-l.
-Weisse Seerose
-(Nymphaea alba)
-m.
-Edelweiss
-(Leontopodium alpinum)
-n. * Immergrüner Seidelbast
-(Daphne laureola)
-2
-…*
+<sup>1</sup> Das unberechtigte Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten folgender wildwachsender, in ihrem Bestande bedrohten Pflanzen sind unter Vorbehalt von § 2 verboten:
 
-1
+- a. Alpenrosen (Rhododendron ferrugineum et hirsutum)
+- b. Gelber Enzian (Gentiana lutea)
+- c. Purpurenzian (Gentiana purpurea)
+- d. Weisse Narzisse (Narcissus poëticus aggr.)
+- e. Fluhblume (Primula auricula)
+- f. Edelweiss (Leontopodium alpinum)
+- g. Immergrüner Seidelbast (Daphne laureola)
 
-*
+###### § 2
 
-SRL Nr. 709a
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald kann das Pflücken oder Ausgraben von Pflanzen, die nach kantonalem Recht geschützt sind, für wissenschaftliche Zwecke erlauben. Der Bestand der Art darf nicht gefährdet werden.
 
-VX4
+###### § 3
 
-2
+<sup>1</sup> Vorbehalten sind die Privatrechte an Grund und Boden.
 
-Nr. 715
+###### § 4
 
-§ 2
-1
+<sup>1</sup> Luzerner Polizei, Jagdaufseherinnen und -aufseher, Wildhüterinnen und -hüter, Revierförsterinnen und -förster sowie die Aufsichtspersonen von Natur- und Pflanzenschutzgebieten überwachen die Einhaltung der Verordnung.
 
-Das Pflücken kleiner Sträusse und das Sammeln einzelner Exemplare dieser Pflanzen
-für Herbarien sind gestattet.
-2
+<sup>2</sup> Die Polizei- und die Aufsichtsorgane ziehen die Pflanzen an Ort und Stelle ein.
 
-Weitergehendes Pflücken oder Ausgraben bedarf der Bewilligung der Dienststelle
-Landwirtschaft und Wald2, die darauf zu achten hat, dass der Bestand der Art nicht gefährdet wird. *
+###### § 5
 
-§ 3
-1
+<sup>1</sup> Widerhandlungen gegen die §§ 1 und 2 werden mit Busse bis 2000 Franken bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren.
 
-Vorbehalten sind die Privatrechte an Grund und Boden.
+<sup>2</sup> Bei geringfügigen Widerhandlungen gegen § 1 im Umfang von bis zu fünf Stück, welche die Wildhüterinnen und -hüter feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen.
 
-§ 4*
-1
-
-Polizeiorgane, Revierförsterinnen und -förster, Jagdaufseherinnen und -aufseher und
-die Aufsichtspersonen von Natur- und Pflanzenschutzgebieten überwachen die Einhaltung der Verordnung und zeigen Übertretungen an. Bei geringfügigen Übertretungen
-kann anstelle der Strafanzeige eine Ermahnung ausgesprochen werden.
-2
-
-Die Polizei- und die Aufsichtsorgane ziehen die widerrechtlich gepflückten Pflanzen an
-Ort und Stelle ein.
-
-§ 5*
-1
-
-Widerhandlungen gegen die §§ 1 Absatz 1 und 2 Absatz 2 werden mit Busse bis 2000
-Franken bestraft.
-
-§ 6*
-
-…
-
-§ 7
-Diese Verordnung, durch welche diejenige vom 14. März 19083 betreffend den Pflanzenschutz aufgehoben wird, tritt sofort in Kraft.
-1
-
-2
-
-Sie ist im Kantonsblatt zu publizieren, in den Trams, Bahnhöfen, Dampfschiffen, an
-den öffentlichen Anschlagstellen und in den Hotels anzuschlagen, in den Tageszeitungen
-bekanntzugeben, dem Bildungs- und Kulturdepartemente 4 mitzuteilen zwecks alljährlicher Bekanntgabe in den Schulen, jeweilen im Frühling sowie urschriftlich ins Staatsarchiv niederzulegen und in die Sammlung der Verordnungen aufzunehmen.
-
-2
-
-3
-4
-
-Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde
-die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-V VIII 373
-Departementsbezeichnung gemäss Organisationsgesetz vom 17. Februar 2003, in Kraft seit dem
-1. Juli 2003 (G 2003 89).
-
-Nr. 715
-
-3
+<sup>3</sup> Die Revierförsterinnen und -förster, die Jagdaufseherinnen und -aufseher sowie die Aufsichtspersonen von Natur- und Pflanzenschutzgebieten zeigen Übertretungen an. Für das Anhalten von Personen und die Feststellung ihrer Personalien ziehen sie die Luzerner Polizei bei.
 
 Änderungstabelle - nach Paragraf
-Element
-Erlass
-Ingress
-§ 1 Abs. 1, n.
-§ 1 Abs. 2
-§ 2 Abs. 2
-§4
-§5
-§6
 
-Beschlussdatum
-02.05.1923
-23.03.2004
-10.06.1929
-23.03.2004
-23.03.2004
-23.03.2004
-23.03.2004
-23.03.2004
-
-Inkrafttreten
-02.05.1923
-01.04.2004
-keine Angabe
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
-VX4
-G 2004 176
-V X 453
-G 2004 176
-G 2004 176
-G 2004 176
-G 2004 176
-G 2004 176
-
-4
-
-Nr. 715
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 26.11.2019 | 01.01.2020 | Erstfassung | G 2019-064 |
 
 Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-02.05.1923
-10.06.1929
-23.03.2004
-23.03.2004
-23.03.2004
-23.03.2004
-23.03.2004
-23.03.2004
 
-Inkrafttreten
-02.05.1923
-keine Angabe
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 26.11.2019 | 01.01.2020 | Erlass | Erstfassung | G 2019-064 |
 
-Element
-Erlass
-§ 1 Abs. 1, n.
-Ingress
-§ 1 Abs. 2
-§ 2 Abs. 2
-§4
-§5
-§6
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
-VX4
-V X 453
-G 2004 176
-G 2004 176
-G 2004 176
-G 2004 176
-G 2004 176
-G 2004 176
+[^1]: SRL Nr. 709a
