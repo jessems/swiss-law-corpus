@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/424/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Löhne besonderer Personalkategorien
-Vom 19. September 2001 (Stand 1. Mai 2019)
+Vom 19. September 2001 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) und § 2 Abs. 1 lit. a und b sowie Anhang II
@@ -95,7 +95,7 @@ SR 837.02
 
 Lohn von anderen Berufspraktikantinnen und Berufspraktikanten, welche
 durch Institutionen oder Organisationen vermittelt werden, die den Arbeitslosen bei
-der Eingliederung in den Arbeitsmarkt behilflich sind, wird von der Anstellungsbehörde mit Zustimmung der Abteilung Personal und Organisation festgelegt.
+der Eingliederung in den Arbeitsmarkt behilflich sind, wird von der Anstellungsbehörde mit Zustimmung von Human Resources Aargau (HR Aargau) festgelegt. *
 § 7
 Urlaub
 1 Die Anstellungsbehörde kann bezahlte Freistellungen für die im direkten Zusammenhang mit der Ausbildung stehenden Veranstaltungen gewähren.
@@ -210,6 +210,7 @@ Beschluss
 18.06.2014
 18.06.2014
 23.01.2019
+16.10.2019
 
 6
 
@@ -235,6 +236,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.05.2019
+01.01.2020
 
 Element
 §2
@@ -258,6 +260,7 @@ Anhang I
 Anhang III
 Anhang IV
 Anhang I
+§ 6 Abs. 3
 
 Änderung
 totalrevidiert
@@ -281,6 +284,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 AGS Fundstelle
 AGS 2005 S. 357
@@ -304,6 +308,7 @@ AGS 2014/5-2
 AGS 2014/5-2
 AGS 2014/5-2
 AGS 2019/2-02
+AGS 2019/7-09
 
 165.175
 
@@ -314,6 +319,7 @@ Element
 §4
 §5
 §6
+§ 6 Abs. 3
 § 7 Abs. 2
 § 7 Abs. 3
 Titel 3.
@@ -337,6 +343,7 @@ Beschluss
 16.08.2006
 16.08.2006
 16.08.2006
+16.10.2019
 16.08.2006
 16.08.2006
 23.02.2011
@@ -360,6 +367,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2020
 01.01.2007
 01.01.2007
 01.08.2011
@@ -387,6 +395,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 eingefügt
 Inhalt geändert
@@ -406,6 +415,7 @@ AGS 2005 S. 357
 AGS 2006 S. 169
 AGS 2006 S. 169
 AGS 2006 S. 169
+AGS 2019/7-09
 AGS 2006 S. 169
 AGS 2006 S. 169
 AGS 2011/3-16
