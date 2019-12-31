@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.115"
 title: "Arbeitszeitverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/161.115/versions/2285/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/161.115/versions/3583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Arbeitszeitverordnung
 
 (AZV)
 
-Vom 01.09.1999 (Stand 01.01.2017)
+Vom 01.09.1999 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,13 +29,13 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für die Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung sowie der Gerichte. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle Erlasse bestehen.
+<sup>1</sup> Diese Verordnung gilt für die Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung sowie der Gerichte und der Justizverwaltung. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle Erlasse bestehen. \*
 
 ###### § 2 Zuständigkeiten
 
-<sup>1</sup> Der Vollzug dieser Verordnung obliegt den Departementen, der Justizleitung sowie der Staatskanzlei. Sie bezeichnen innerhalb ihrer Organisation die zuständigen Stellen und Personen. \*
+<sup>1</sup> Der Vollzug dieser Verordnung obliegt den Departementen, den Gerichten und der Justizverwaltung sowie der Staatskanzlei. Sie bezeichnen innerhalb ihrer Organisation die zuständigen Stellen und Personen. \*
 
-<sup>2</sup> Die Abteilung Personal und Organisation berät und unterstützt die Departemente, die Justizleitung sowie die Staatskanzlei bei der Umsetzung. Sie überprüft den vorschriftsgemässen Vollzug. \*
+<sup>2</sup> Human Resources Aargau (HR Aargau) berät und unterstützt die Departemente, die Gerichte und die Justizverwaltung sowie die Staatskanzlei bei der Umsetzung. Sie überprüft den vorschriftsgemässen Vollzug. \*
 
 ## 1.2. Betriebszeit
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Die Betriebszeiten sind von Montag bis Freitag von 8.00 Uhr bis 12.00 Uhr und von 14.00 Uhr bis 17.00 Uhr. Während den Betriebszeiten ist die Auskunfts- und Funktionsbereitschaft der einzelnen Organisationseinheiten für die Öffentlichkeit und den internen Betrieb sicherzustellen.
 
-<sup>2</sup> Im Interesse der Öffentlichkeit und der Kunden oder aus betrieblichen Gründen legen die Departemente, die Gerichte sowie die Staatskanzlei für einzelne Dienststellen nötigenfalls zusätzliche Betriebszeiten fest.
+<sup>2</sup> Im Interesse der Öffentlichkeit und der Kunden oder aus betrieblichen Gründen legen die Departemente, die Gerichte und die Justizverwaltung sowie die Staatskanzlei für einzelne Dienststellen nötigenfalls zusätzliche Betriebszeiten fest. \*
 
 <sup>3</sup> Reduktionen der Betriebszeiten gemäss Absatz 1 bedürfen der Genehmigung des Regierungsrates bzw. der Justizleitung. \*
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Die bei einem Vollpensum täglich, monatlich und jährlich zu leistenden Regel-Sollarbeitszeiten berechnen sich auf der Basis von 42 Wochenstunden. Bei einem Teilzeitpensum reduzieren sich die Sollarbeitszeiten entsprechend dem Beschäftigungsgrad.
 
-<sup>2</sup> Die Abteilung Personal und Organisation berechnet die tägliche, monatliche und jährliche Regel-Sollarbeitszeit und gibt diese rechtzeitig bekannt.
+<sup>2</sup> HR Aargau berechnet die tägliche, monatliche und jährliche Regel-Sollarbeitszeit und gibt diese rechtzeitig bekannt. \*
 
 ###### § 6 Arbeitszeitrahmen
 
@@ -102,7 +102,7 @@ beschliesst:
 
 <sup>3</sup> Kurze dienstliche Arbeiten ausserhalb der Büroräumlichkeiten mit Rückkehr zum Arbeitsplatz am gleichen Vor- oder Nachmittag sind nicht festzuhalten.
 
-<sup>4</sup> Die Departemente, die Justizleitung und die Staatskanzlei können Weisungen für die in ihrem Bereich geltende Erfassung der Arbeitszeit erlassen. \*
+<sup>4</sup> Die Departemente, die Gerichte und die Justizverwaltung sowie die Staatskanzlei können Weisungen für die in ihrem Bereich geltende Erfassung der Arbeitszeit erlassen. \*
 
 <sup>5</sup> Der Regierungsrat und die Justizleitung können Ausnahmen von der Pflicht zur Arbeitszeiterfassung beschliessen. \*
 
@@ -168,7 +168,7 @@ beschliesst:
 
 <sup>2</sup> Die Arbeitszeitvereinbarung gilt in der Regel jeweils für ein Kalenderjahr und ist bis Ende November des Vorjahres zu regeln. Sie wird automatisch um ein Kalenderjahr verlängert, wenn von den Beteiligten keine Änderungswünsche angemeldet werden.
 
-<sup>3</sup> Arbeitszeitvereinbarungen im Zusammenhang mit dem Bandbreitenmodell sind durch die zuständigen Stellen der Abteilung Personal und Organisation zu melden, sofern sie sich auf den Lohn auswirken.
+<sup>3</sup> Arbeitszeitvereinbarungen im Zusammenhang mit dem Bandbreitenmodell sind durch die zuständigen Stellen HR Aargau zu melden, sofern sie sich auf den Lohn auswirken. \*
 
 ###### § 19 Subsidiäres Recht
 
@@ -299,6 +299,13 @@ Pfirter
 | 27.06.2012 | 01.01.2013 | § 10 Abs. 4 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 10 Abs. 5 | geändert | 2012/5-09 |
 | 10.08.2016 | 01.01.2017 | § 14 Abs. 2 | geändert | 2016/6-05 |
+| 16.10.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 2 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 3 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 10 Abs. 4 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 18 Abs. 3 | geändert | 2019/7-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -306,14 +313,21 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 01.09.1999 | 01.01.2000 | Erstfassung | 1999 S. 219 |
 | Ingress | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
+| § 1 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 2 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 2 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 2 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 3 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 3 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 4 Abs. 1 | 25.08.2004 | 01.11.2004 | geändert | 2004 S. 115 |
+| § 5 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 10 Abs. 4 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 10 Abs. 4 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 10 Abs. 5 | 20.10.2004 | 01.11.2004 | eingefügt | 2004 S. 289 |
 | § 10 Abs. 5 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 14 Abs. 2 | 10.08.2016 | 01.01.2017 | geändert | 2016/6-05 |
+| § 18 Abs. 3 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 24 Abs. 1 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
 | § 24 Abs. 2 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
 | § 24 Abs. 3 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
