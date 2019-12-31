@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.100"
 title: "Reglement welches die Ausführungsbestimmungen zum Schutz gegen Feuer und Naturelemente festlegt"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.100/versions/1446/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.100/versions/2628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18947"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>welches die Ausführungsbestimmungen zum Schutz gegen Feuer und Nat
 
 (RSFN)
 
-vom 12.12.2001 (Stand 01.01.2012)
+vom 12.12.2001 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -259,9 +259,9 @@ beschliesst:
 
 <sup>1</sup> Das Hydrantennetz muss so erstellt sein, dass bei einem Einsatz der Feuer-wehr ab einem Hydranten auch für das höchste Gebäude beim Strahlrohr ein Druck von fünf bar gesichert ist.
 
-<sup>2</sup> Wenn nötig kann bei Hochhäusern als Schutzmassnahme eine Pumpe verlangt werden, welche den für den innern Schutz eines Gebäudes notwendigen Druck sichert.
+<sup>2</sup> Wenn nötig kann bei Hochhäusern als Schutzmassnahme eine Pumpe verlangt werden, welche den für den inneren Schutz eines Gebäudes notwendigen Druck sichert. \*
 
-<sup>3</sup> An Orten mit einem Hydrantennetz muss jedes Gebäude in Reichweite von 100 Metern durch einen Hydranten, dessen Typ vom KAF anerkannt ist, geschützt sein.
+<sup>3</sup> In Bauzonen muss jedes Gebäude durch einen Hydranten, dessen Typ vom KAF anerkannt ist, in Abstand von maximal 100 Metern, geschützt sein. Ausserhalb der Bauzonen kann der Abstand höchstens 400 Metern betragen. \*
 
 ###### Art. 21 Betriebsfeuerwehrkorps (Art. 18 GSFN)
 
@@ -470,7 +470,7 @@ beschliesst:
 
 ###### Art. 40 Subventionen an die Gemeinden (Art. 38 GSFN)
 
-<sup>1</sup> Die Subventionen werden nur jenen Gemeinden gewährt, deren Feuerwehrdienst den Anforderungen des Kantonalen Konzeptes entspricht. \*
+<sup>1</sup> Die Subventionen werden nur jenen Gemeinden gewährt, die die Weisungen des Departements einhalten und deren Feuerwehrdienst den Anforderungen des Kantonalen Konzeptes entspricht. \*
 
 - a) \* …
 - b) \* …
@@ -481,10 +481,20 @@ beschliesst:
 
 <sup>3</sup> Folgende Subventionen werden auf Vorweisung der quittierten Originalrechnungen gewährt: \*
 
-- a) \* 43 Prozent des Ankaufspreises für Bekleidung, Ausrüstung, Geräte und Fahrzeuge der FWK und Baukosten für Feuerwehrlokale;
+- a) \* 43 Prozent des Ankaufspreises für Bekleidung, Ausrüstung, Polycom Funkzubehör und Alarmmittel, Geräte und Fahrzeuge der FWK und Baukosten für Feuerwehrlokale;
 - b) \* …
-- c) \* 13 Prozent der effektiven Baukosten von Wasserreservoirs und Wasserversorgungsanlagen für die Hydrantenspeisung nach Abzug der von der Dienststelle ermittelten, für die Trinkwasser- und Wässerwasserversorgung ausgeführten Arbeiten.
+- c) \* einen Pauschalbetrag von 1'000 Franken pro neu erstellten Hydranten, gemäss festgelegten Modalitäten des Departements.
 - d) \* …
+
+<sup>3<sup>bis</sup></sup> Eine jährliche Pauschale, deren Betrag vom Departement festgelegt ist, wird pro ganzjährigem betriebsbereitem Hydranten, nach Vorweisung eines Beleges, gewährt. Dieser Betrag deckt folgendes: \*
+
+- a) die generelle Planungsarbeiten und die Hydrantenpläne;
+- b) die Projektierungs-, Bauplanungs- und Bauleitungsarbeiten;
+- c) die Wasserbeschaffung;
+- d) die Pumpwerke, die Reservoirs, die Löschwasserbehälter und die Fernsteuerungen;
+- e) das Leitungsnetz, die Rohr- und Grabarbeiten;
+- f) die Trockensteigleitungen;
+- g) die Kontrolle und den Unterhalt der Installationen.
 
 <sup>4</sup> … \*
 
@@ -493,7 +503,8 @@ beschliesst:
 - a) auf den Kaufpreis der Grundstücke für den FW-Dienst;
 - b) auf die Gebühren für die Baubewilligung, Steuern, Bauzinse, Einweihungskosten;
 - c) beim Ankauf von Occasionsmaterial, ausser es sei von der Dienststelle vorgängig geprüft und als besonders günstig bezeichnet worden;
-- d) auf die Kontrolle und den Unterhalt von Material und Installationen.
+- d) \* auf die Kontrolle und den Unterhalt von Material und Installationen, ausser in Fällen gemäss Abs. 3<sup>bis</sup>, Bst. g;
+- e) \* für den Ersatz eines bereits bestehenden Hydranten.
 
 <sup>6</sup> Die Subventionsberechtigung ist an die Reglemente betreffend die Vergebung von subventionierten Arbeiten und an die vom Staat vorgeschriebenen Kontrollbestimmungen gebunden. \*
 
@@ -548,6 +559,14 @@ beschliesst:
 <sup>2</sup> Während dieser Periode erhalten die Gemeinden, welche nicht dem kantonalen Konzept entsprechen, für das Feuerwehrmaterial eine Subvention von 33 Prozent.
 
 <sup>3</sup> Ab dem 1. Januar 2013 werden den Feuerwehren der Gemeinden, welche nicht dem kantonalen Konzept entsprechen, überhaupt keine Subventionen mehr entrichtet.
+
+# T3 Übergangsbestimmung der Änderung vom 12.02.2020 \*
+
+###### Art. T3-1 \*
+
+<sup>1</sup> Für Beitragsgesuche, welche zum Zeitpunkt des Inkrafttreten des neuen Hydrantensubventionssystems hängig sind, bleibt die alte Gesetzgebung bis zur Einreichung der Schlussabrechnung an das KAF, aber spätestens bis zum 31. Dezember 2023, anwendbar.
+
+<sup>2</sup> Während der Einführungsphase des neuen Funkzubehörs Polycom und der Alarmmittel, jedoch bis spätestens am 31. Dezember 2024, beträgt der Subventionsansatz 60 Prozent der vollständigen Erstausrüstung der Feuerwehren.
 
 CSW BO/Abl. 51/2001
 
@@ -647,6 +666,16 @@ CSW BO/Abl. 51/2001
 | 21.12.2011 | 01.01.2012 | Art. 40 Abs. 4 | aufgehoben | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Titel T2 | eingefügt | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. T2-1 | eingefügt | BO/Abl. 52/2011 |
+| 12.02.2020 | 01.01.2020 | Art. 20 Abs. 2 | geändert | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 20 Abs. 3 | geändert | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 Abs. 1 | geändert | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 Abs. 3, a) | geändert | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 Abs. 3, c) | geändert | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 Abs. 5, d) | geändert | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 Abs. 5, e) | eingefügt | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Titel T3 | eingefügt | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. T3-1 | eingefügt | RO/AGS 2020-023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -684,6 +713,8 @@ CSW BO/Abl. 51/2001
 | Art. 17 Abs. 1, c) | 25.06.2008 | 01.01.2009 | aufgehoben | BO/Abl. 30/2008 |
 | Art. 17 Abs. 2 | 25.06.2008 | 01.01.2009 | eingefügt | BO/Abl. 30/2008 |
 | Art. 17 Abs. 3 | 25.06.2008 | 01.01.2009 | eingefügt | BO/Abl. 30/2008 |
+| Art. 20 Abs. 2 | 12.02.2020 | 01.01.2020 | geändert | RO/AGS 2020-023 |
+| Art. 20 Abs. 3 | 12.02.2020 | 01.01.2020 | geändert | RO/AGS 2020-023 |
 | Art. 21 Abs. 1 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 21 Abs. 2 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 22 | 25.06.2008 | 01.01.2009 | totalrevidiert | BO/Abl. 30/2008 |
@@ -712,6 +743,7 @@ CSW BO/Abl. 51/2001
 | Art. 36 Abs. 3 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 38 Abs. 1, c) | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 40 Abs. 1 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
+| Art. 40 Abs. 1 | 12.02.2020 | 01.01.2020 | geändert | RO/AGS 2020-023 |
 | Art. 40 Abs. 1, a) | 25.06.2008 | 01.01.2009 | aufgehoben | BO/Abl. 30/2008 |
 | Art. 40 Abs. 1, b) | 25.06.2008 | 01.01.2009 | aufgehoben | BO/Abl. 30/2008 |
 | Art. 40 Abs. 1, c) | 25.06.2008 | 01.01.2009 | aufgehoben | BO/Abl. 30/2008 |
@@ -720,14 +752,19 @@ CSW BO/Abl. 51/2001
 | Art. 40 Abs. 3 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 40 Abs. 3, a) | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 40 Abs. 3, a) | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 40 Abs. 3, a) | 12.02.2020 | 01.01.2020 | geändert | RO/AGS 2020-023 |
 | Art. 40 Abs. 3, b) | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 40 Abs. 3, b) | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 52/2011 |
 | Art. 40 Abs. 3, c) | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 40 Abs. 3, c) | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 40 Abs. 3, c) | 12.02.2020 | 01.01.2020 | geändert | RO/AGS 2020-023 |
 | Art. 40 Abs. 3, d) | 25.06.2008 | 01.01.2009 | aufgehoben | BO/Abl. 30/2008 |
+| Art. 40 Abs. 3<sup>bis</sup> | 12.02.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-023 |
 | Art. 40 Abs. 4 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 40 Abs. 4 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 52/2011 |
 | Art. 40 Abs. 5 | 25.06.2008 | 01.01.2009 | eingefügt | BO/Abl. 30/2008 |
+| Art. 40 Abs. 5, d) | 12.02.2020 | 01.01.2020 | geändert | RO/AGS 2020-023 |
+| Art. 40 Abs. 5, e) | 12.02.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-023 |
 | Art. 40 Abs. 6 | 25.06.2008 | 01.01.2009 | eingefügt | BO/Abl. 30/2008 |
 | Art. 41 Abs. 1 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
 | Art. 42 Abs. 1 | 25.06.2008 | 01.01.2009 | geändert | BO/Abl. 30/2008 |
@@ -744,3 +781,5 @@ CSW BO/Abl. 51/2001
 | Art. T1-1 | 25.06.2008 | 01.01.2009 | eingefügt | BO/Abl. 30/2008 |
 | Titel T2 | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. T2-1 | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
+| Titel T3 | 12.02.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-023 |
+| Art. T3-1 | 12.02.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-023 |
