@@ -5,585 +5,345 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Bundesgesetz vom 3. Oktober 2003 über den Finanz- und Lastenausgleich (FiLaG)"
 short: "FiLaG"
 lang: "de"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20190709-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2005-225-20200101-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den Finanz- und Lastenausgleich
-
 613.2
+
+Bundesgesetz <br>über den Finanz- und Lastenausgleich
 
 (FiLaG)
-vom 3. Oktober 2003 (Stand am 1. Januar 2012)
+
+vom 3. Oktober 2003 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 47, 48, 50 und 135 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 14. November 20012,
+
+gestützt auf die Artikel 47, 48, 50 und 135 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 14. November 2001[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Dieses Gesetz regelt:
-a.
 
-den Ressourcenausgleich durch die ressourcenstarken Kantone und durch
-den Bund zu Gunsten der ressourcenschwachen Kantone;
+- a. den Ressourcenausgleich durch die ressourcenstarken Kantone und durch den Bund zu Gunsten der ressourcenschwachen Kantone;
+- b. den geografisch-topografischen und den soziodemografischen Lastenausgleich durch den Bund;
+- c. die interkantonale Zusammenarbeit mit Lastenausgleich.
 
-b.
-
-den geografisch-topografischen und den soziodemografischen Lastenausgleich durch den Bund;
-
-c.
-
-die interkantonale Zusammenarbeit mit Lastenausgleich.
-
-Art. 2
-
-Ziele
+###### Art. 2 Ziele
 
 Der Finanzausgleich soll:
-a.
 
-die kantonale Finanzautonomie stärken;
+- a. die kantonale Finanzautonomie stärken;
+- b. die Unterschiede in der finanziellen Leistungsfähigkeit und in der Steuerbelastung zwischen den Kantonen verringern;
+- c. die steuerliche Wettbewerbsfähigkeit der Kantone im nationalen und internationalen Verhältnis erhalten;
+- d. den Kantonen eine minimale Ausstattung mit finanziellen Ressourcen gewährleisten;
+- e. übermässige finanzielle Lasten der Kantone auf Grund ihrer geografisch-topografischen oder soziodemografischen Bedingungen ausgleichen;
+- f. einen angemessenen interkantonalen Lastenausgleich gewährleisten.
 
-b.
+# 2. Abschnitt: Ressourcenausgleich durch Bund und Kantone
 
-die Unterschiede in der finanziellen Leistungsfähigkeit und in der Steuerbelastung zwischen den Kantonen verringern;
+###### Art. 3 Ressourcenpotenzial
 
-c.
+<sup>1</sup> Das Ressourcenpotenzial eines Kantons ist der Wert seiner fiskalisch ausschöpfbaren Ressourcen.
 
-die steuerliche Wettbewerbsfähigkeit der Kantone im nationalen und internationalen Verhältnis erhalten;
+<sup>2</sup>
 
-d.
+Es wird berechnet auf der Grundlage:
 
-den Kantonen eine minimale Ausstattung mit finanziellen Ressourcen gewährleisten;
+- a. der steuerbaren Einkommen der natürlichen Personen nach dem Bundesgesetz vom 14. Dezember 1990[^3] über die direkte Bundessteuer;
+- b. der Vermögen der natürlichen Personen;
+- c. der steuerbaren Gewinne der juristischen Personen nach dem Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer.
 
-e.
+<sup>3</sup> Der Bundesrat legt einen einheitlichen Abzug (Freibetrag) von den Einkommen fest. Bei den Vermögen der natürlichen Personen berücksichtigt er die im Vergleich zu den Einkommen unterschiedliche steuerliche Ausschöpfung.[^4] Bei den Gewinnen der juristischen Personen trägt er der im Vergleich zu den Einkommen und Vermögen der natürlichen Personen unterschiedlichen steuerlichen Ausschöpfung Rechnung; dabei unterscheidet er insbesondere zwischen den Gewinnen nach Artikel 24*b*des Bundesgesetzes vom 14. Dezember 1990[^5] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG) und den übrigen Gewinnen.[^6]
 
-übermässige finanzielle Lasten der Kantone auf Grund ihrer geografischtopografischen oder soziodemografischen Bedingungen ausgleichen;
+<sup>4</sup> Er ermittelt in Zusammenarbeit mit den Kantonen jährlich das Ressourcenpotenzial jedes Kantons pro Kopf seiner Einwohnerinnen und Einwohner auf Grund der Zahlen der letzten drei verfügbaren Jahre.
 
-f.
+<sup>5</sup> Kantone, deren Ressourcenpotenzial pro Kopf über dem schweizerischen Durchschnitt liegt, gelten als ressourcenstark. Kantone, deren Ressourcenpotenzial pro Kopf unter dem schweizerischen Durchschnitt liegt, gelten als ressourcenschwach.
 
-einen angemessenen interkantonalen Lastenausgleich gewährleisten.
+###### Art. 3a[^7] Festlegung und Verteilung der Mittel des Ressourcenausgleichs
 
-AS 2005 1481
-1
-SR 101
-2
-BBl 2002 2291
+<sup>1</sup> Der Bundesrat legt die Auszahlungen an die ressourcenschwachen Kantone jährlich aufgrund ihres Ressourcenpotenzials pro Kopf fest.
 
-1
+<sup>2</sup>
 
-613.2
+Die Auszahlungen berechnen sich wie folgt:
 
-Finanzausgleich
+- a. Kantone, deren Ressourcenpotenzial pro Kopf unter 70 Prozent des schweizerischen Mittels liegt, erhalten Leistungen aus dem Ressourcenausgleich, sodass ihr Ressourcenpotenzial pro Kopf nach dem Ausgleich 86,5 Prozent des schweizerischen Mittels erreicht.
+- b. Für die Kantone, deren Ressourcenpotenzial pro Kopf zwischen 70 und 100 Prozent des schweizerischen Mittels liegt, werden die Leistungen aus dem Ressourcenausgleich progressiv mit abnehmender Differenz zwischen dem Ressourcenpotenzial und dem schweizerischen Durchschnitt reduziert; erzielt ein Kanton mit einem Ressourcenpotenzial von 70 Prozent eine zusätzliche Einheit des standardisierten Steuerertrags, so reduzieren sich die Leistungen um 90 Prozent dieser Einheit.
+- c. Die sich aus dem Ressourcenpotenzial pro Kopf ergebende Rangfolge der Kantone darf durch den Ressourcenausgleich nicht verändert werden.
 
-2. Abschnitt: Ressourcenausgleich durch Bund und Kantone
-Art. 3
+<sup>3</sup> Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
 
-Ressourcenpotenzial
+###### Art. 4 Finanzierung des Ressourcenausgleichs
 
-1 Das Ressourcenpotenzial eines Kantons ist der Wert seiner fiskalisch ausschöpf-
+<sup>1</sup> Die ressourcenstarken Kantone und der Bund stellen die Mittel für den Ressourcenausgleich zur Verfügung.
 
-baren Ressourcen.
-2 Es wird berechnet auf der Grundlage:
+<sup>2</sup> Die jährliche Gesamtleistung der ressourcenstarken Kantone an den Ressourcenausgleich beträgt zwei Drittel der Leistungen des Bundes.[^8]
 
-a.
+<sup>3</sup> Die ressourcenstarken Kantone entrichten pro Einwohnerin oder Einwohner einen einheitlichen Prozentsatz der Differenz zwischen ihrem Ressourcenpotenzial pro Kopf und dem schweizerischen Durchschnitt.[^9]
 
-der steuerbaren Einkommen der natürlichen Personen nach dem Bundesgesetz vom 14. Dezember 19903 über die direkte Bundessteuer;
+###### Art. 5 und 6[^10]
 
-b.
+# 3. Abschnitt: Lastenausgleich durch den Bund
 
-der Vermögen der natürlichen Personen;
+###### Art. 7 Geografisch-topografischer Lastenausgleich
 
-c.
+<sup>1</sup> Der Bund gewährt den Kantonen, die durch ihre geografisch-topografische Situation übermässig belastet sind, einen Ausgleich.
 
-der steuerbaren Gewinne der juristischen Personen nach dem Bundesgesetz
-vom 14. Dezember 1990 über die direkte Bundessteuer.
+<sup>2</sup>
 
-3 Der Bundesrat legt einen einheitlichen Abzug (Freibetrag) von den Einkommen
+Kennzeichen für eine hohe Belastung sind insbesondere:
 
-fest. Er berücksichtigt bei den Vermögen nur den Zuwachs und trägt bei den Gewinnen der reduzierten Besteuerung der steuerlich privilegierten Gesellschaften Rechnung.
-4 Er ermittelt in Zusammenarbeit mit den Kantonen jährlich das Ressourcenpotenzial
+- a. ein überdurchschnittlich hoher Anteil an hoch gelegenen Siedlungsgebieten und produktiven Flächen;
+- b. disperse Siedlungsstrukturen und eine geringe Bevölkerungsdichte.
 
-jedes Kantons pro Kopf seiner Einwohnerinnen und Einwohner auf Grund der
-Zahlen der letzten drei verfügbaren Jahre.
-5 Kantone, deren Ressourcenpotenzial pro Kopf über dem schweizerischen Durch-
+###### Art. 8 Soziodemografischer Lastenausgleich
 
-schnitt liegt, gelten als ressourcenstark. Kantone, deren Ressourcenpotenzial pro
-Kopf unter dem schweizerischen Durchschnitt liegt, gelten als ressourcenschwach.
-Art. 4
+<sup>1</sup> Der Bund gewährt den Kantonen, die durch ihre soziodemografische Situation übermässig belastet sind, einen Ausgleich.
 
-Finanzierung des Ressourcenausgleichs
+<sup>2</sup>
 
-1 Die ressourcenstarken Kantone und der Bund stellen die Mittel für den Ressour-
+Kennzeichen für eine hohe Belastung sind insbesondere überdurchschnittlich hohe Anteile an:
 
-cenausgleich zur Verfügung.
-2 Die jährliche Gesamtleistung der ressourcenstarken Kantone an den Ressourcen-
+- a. in Armut lebenden Menschen;
+- b. Hochbetagten;
+- c.–e.[^11] …
+- f. Ausländerinnen und Ausländern, die zur Integration Unterstützung brauchen.
 
-ausgleich beträgt mindestens zwei Drittel und höchstens 80 Prozent der Leistungen
-des Bundes.
-Art. 5
+<sup>3</sup> Zusätzlich ist der besonderen Belastung der Kernstädte von grossen Agglomerationen Rechnung zu tragen.
 
-Festlegung der Mittel für den Ressourcenausgleich
+###### Art. 9 Festlegung und Verteilung der Mittel
 
-1 Die Bundesversammlung legt mit einem dem Referendum unterstehenden Bundes-
+<sup>1</sup> Der Beitrag an den geografisch-topografischen Lastenausgleich im Jahr 2020 entspricht dem Beitrag für das Jahr 2019 von 361 806 484 Franken angepasst um die Teuerung gegenüber dem Vorjahresmonat im April 2019. Der Bundesrat passt die Beiträge für die nachfolgenden Jahre entsprechend an die Teuerung an.[^12]
 
-beschluss jeweils für vier Jahre den Grundbeitrag der ressourcenstarken Kantone
-und denjenigen des Bundes an den Ressourcenausgleich fest. Sie berücksichtigt
-dabei die Ergebnisse des Wirksamkeitsberichts (Art. 18) und hält am Ziel fest,
-international konkurrenzfähige Steuersätze in den Kantonen zu erhalten.
-2 Der Bundesrat passt für das zweite, dritte und vierte Jahr den Grundbeitrag der
+<sup>2</sup> Der Beitrag an den soziodemografischen Lastenausgleich im Jahr 2020 entspricht dem Beitrag für das Jahr 2019 von 361 806 484 Franken, angepasst um die Teuerung gegenüber dem Vorjahresmonat im April 2019. Der Bundesrat passt die Beiträge für die nachfolgenden Jahre entsprechend an die Teuerung an.[^13]
 
-ressourcenstarken Kantone an die Entwicklung des Ressourcenpotenzials dieser
-Kantone und den Grundbeitrag des Bundes an die Entwicklung des Ressourcenpotenzials aller Kantone an.
-3
+<sup>2bis</sup> Die Beiträge an den soziodemografischen Lastenausgleich erhöhen sich im Jahr 2021 um 80 Millionen Franken und ab 2022 dauerhaft um 140 Millionen Franken. Diese Erhöhung wird nicht an die Teuerung angepasst.[^14]
 
-2
+<sup>3</sup> Er legt die Kriterien zur Verteilung der Mittel nach Anhörung der Kantone fest.
 
-SR 642.11
+<sup>4</sup> Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
 
-Finanz- und Lastenausgleich
+# 3a. Abschnitt:[^15] Nachträgliche Berichtigung von Ausgleichszahlungen
 
-613.2
+###### Art. 9a
 
-3 Die ressourcenstarken Kantone entrichten pro Einwohnerin oder Einwohner einen
+<sup>1</sup>
 
-einheitlichen Prozentsatz der Differenz zwischen ihren massgebenden eigenen
-Ressourcen und dem schweizerischen Durchschnitt.
-Art. 6
+Der Bundesrat berichtigt fehlerhafte Ausgleichszahlungen im Bereich des Ressourcen- oder Lastenausgleichs nachträglich, wenn der Fehler:
 
-Verteilung der Mittel des Ressourcenausgleichs
+- a. auf einer unrichtigen Erfassung, Übermittlung oder Verarbeitung der Daten beruht; und
+- b. für mindestens einen der Kantone mit erheblichen finanziellen Auswirkungen verbunden ist.
 
-1 Der Bundesrat legt die Verteilung der Mittel auf die ressourcenschwachen Kantone
+<sup>2</sup> Er nimmt die Fehlerkorrektur spätestens dann vor, wenn das vom Fehler betroffene Bemessungsjahr zum letzten Mal zur Berechnung der Ausgleichszahlungen verwendet wird.
 
-jährlich auf Grund ihres Ressourcenpotenzials und der Zahl ihrer Einwohnerinnen
-und Einwohner fest. Der Beitrag pro Einwohnerin und Einwohner steigt progressiv
-mit zunehmender Differenz zwischen den massgebenden eigenen Ressourcen eines
-Kantons und dem schweizerischen Durchschnitt. Die Rangfolge der Kantone darf
-durch den Ressourcenausgleich nicht verändert werden.
-2 Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
-3 Zusammen mit den Leistungen aus dem Ressourcenausgleich wird angestrebt, dass
+<sup>3</sup> Er legt jährlich die Grenzen der finanziellen Erheblichkeit nach Absatz 1 Buchstabe b fest. Er orientiert sich dabei am durchschnittlichen Pro-Kopf-Ressourcenpotenzial der Einwohnerinnen und Einwohner der Schweiz.
 
-die massgebenden eigenen Ressourcen jedes Kantons pro Einwohnerin oder Einwohner mindestens 85 Prozent des schweizerischen Durchschnitts erreichen.
+<sup>4</sup> Sind die Voraussetzungen für die Berichtigung erfüllt, so werden die Ausgleichszahlungen auf den nächstmöglichen Zeitpunkt angepasst. Nötigenfalls kann die Anpassung auf mehrere Jahre erstreckt werden.
 
-3. Abschnitt: Lastenausgleich durch den Bund
-Art. 7
+# 4. Abschnitt: Interkantonale Zusammenarbeit mit Lastenausgleich
 
-Geografisch-topografischer Lastenausgleich
+###### Art. 10 Pflicht zur Zusammenarbeit
 
-1 Der Bund gewährt den Kantonen, die durch ihre geografisch-topografische Situa-
+<sup>1</sup> Die Bundesversammlung kann die Kantone in den Aufgabenbereichen gemäss Artikel 48*a* Absatz 1 der Bundesverfassung zur Zusammenarbeit mit Lastenausgleich verpflichten.
 
-tion übermässig belastet sind, einen Ausgleich.
-2 Kennzeichen für eine hohe Belastung sind insbesondere:
+<sup>2</sup> Die Verpflichtung erfolgt in Form der Allgemeinverbindlicherklärung (Art. 14) oder der Beteiligungspflicht (Art. 15).
 
-a.
+<sup>3</sup> Die Kantone regeln ihre Zusammenarbeit in interkantonalen Verträgen.
 
-ein überdurchschnittlich hoher Anteil an hoch gelegenen Siedlungsgebieten
-und produktiven Flächen;
+###### Art. 11 Ziele
 
-b.
+Mit der interkantonalen Zusammenarbeit mit Lastenausgleich werden folgende Ziele angestrebt:
 
-disperse Siedlungsstrukturen und eine geringe Bevölkerungsdichte.
+- a. Sicherstellung einer Mindestversorgung mit öffentlichen Leistungen;
+- b. wirtschaftliche Erfüllung kantonaler Aufgaben im Verbund mit anderen Kantonen;
+- c. gerechter Ausgleich kantonsübergreifender Leistungen bei angemessener Mitsprache und Mitwirkung der betroffenen Kantone.
 
-Art. 8
+###### Art. 12 Grundsätze für den Ausgleich
 
-Soziodemografischer Lastenausgleich
+Für den Ausgleich kantonsübergreifender Leistungen sind insbesondere die effektive Beanspruchung dieser Leistungen, der Umfang der Mitsprache- und Mitwirkungsrechte sowie damit verbundene erhebliche Standortvorteile und -nachteile zu berücksichtigen.
 
-1 Der Bund gewährt den Kantonen, die durch ihre soziodemografische Situation
+###### Art. 13 Interkantonale Rahmenvereinbarung
 
-übermässig belastet sind, einen Ausgleich.
-2 Kennzeichen für eine hohe Belastung sind insbesondere überdurchschnittlich hohe
+Die Kantone erarbeiten für die interkantonale Zusammenarbeit mit Lastenausgleich eine interkantonale Rahmenvereinbarung. Darin legen sie insbesondere fest:
 
-Anteile an:
-a.
+- a. die Grundsätze der interkantonalen Zusammenarbeit;
+- b. die Grundsätze des Lastenausgleichs;
+- c. die zuständigen Organe;
+- d. die Mitwirkung der kantonalen Parlamente bei der Zusammenarbeit mit Lastenausgleich;
+- e. das Beitritts- und Austrittsverfahren;
+- f. das interkantonale Streitbeilegungsverfahren, das für alle Streitigkeiten im Zusammenhang mit der interkantonalen Zusammenarbeit mit Lastenausgleich zur Anwendung kommt;
+- g. wie weit die Grundsätze der interkantonalen Zusammenarbeit und des Lastenausgleichs im innerkantonalen Verhältnis zwischen den Kantonen und ihren Gemeinden zu beachten sind.
 
-in Armut lebenden Menschen;
+###### Art. 14 Allgemeinverbindlicherklärung
 
-b.
+<sup>1</sup>
 
-Hochbetagten;
+Die Bundesversammlung kann in Form eines dem Referendum unterstehenden Bundesbeschlusses für allgemein verbindlich erklären:
 
-c.
+- a. auf Antrag von mindestens 21 Kantonen: die interkantonale Rahmenvereinbarung;
+- b. auf Antrag von mindestens 18 Kantonen: einen interkantonalen Vertrag in den Bereichen nach Artikel 48*a* Absatz 1 der Bundesverfassung.
 
-Jugendlichen mit besonderen Ausbildungsbedürfnissen;
+<sup>2</sup> Die betroffenen Kantone werden vor dem Entscheid angehört.
 
-d.
+<sup>3</sup> Die Kantone, die durch eine Allgemeinverbindlicherklärung zur Beteiligung an einem Vertrag verpflichtet werden, übernehmen die gleichen Rechte und Pflichten wie die übrigen Vertragspartner.
 
-Arbeitslosen;
+<sup>4</sup> Die Allgemeinverbindlichkeit kann für höchstens 25 Jahre angeordnet werden.
 
-e.
+<sup>5</sup>
 
-Suchtmittelabhängigen;
+Bundesbeschlüsse über die Allgemeinverbindlicherklärung können vorsehen, dass die Bundesversammlung die Allgemeinverbindlichkeit mit einfachem Bundesbeschluss aufheben kann, wenn ihre Aufrechterhaltung auf Grund der Umstände nicht mehr gerechtfertigt ist, insbesondere wenn:
 
-f.
+- a. mindestens sechs Kantone die Aufhebung der Allgemeinverbindlichkeit der Rahmenvereinbarung verlangen;
+- b. mindestens neun Kantone die Aufhebung der Allgemeinverbindlichkeit eines interkantonalen Vertrags verlangen.
 
-Ausländerinnen und Ausländern, die zur Integration Unterstützung brauchen.
+<sup>6</sup> Die Kantone können frühestens nach fünf Jahren einen Antrag auf Aufhebung der Allgemeinverbindlicherklärung stellen.
 
-3 Zusätzlich ist der besonderen Belastung der Kernstädte von grossen Agglomeratio-
+###### Art. 15 Beteiligungspflicht
 
-nen Rechnung zu tragen.
-3
+<sup>1</sup> Die Bundesversammlung kann in Form des einfachen Bundesbeschlusses auf Antrag von mindestens der Hälfte der Kantone, die an einem interkantonalen Vertrag oder an einem definitiv ausgehandelten Vertragsentwurf beteiligt sind, einen oder mehrere Kantone zur Beteiligung verpflichten.
 
-613.2
+<sup>2</sup> Die betroffenen Kantone werden vor dem Entscheid angehört.
 
-Finanzausgleich
+<sup>3</sup> Die Kantone, die zur Beteiligung verpflichtet werden, übernehmen die gleichen Rechte und Pflichten wie die übrigen Vertragspartner.
 
-Art. 9
+<sup>4</sup> Die Beteiligung kann für höchstens 25 Jahre angeordnet werden.
 
-Festlegung und Verteilung der Mittel
+<sup>5</sup> Die Bundesversammlung kann in Form des einfachen Bundesbeschlusses die Beteiligungspflicht aufheben, wenn ihre Aufrechterhaltung auf Grund der Umstände nicht mehr gerechtfertigt ist, insbesondere wenn mindestens die Hälfte der Kantone, die an einem interkantonalen Vertrag beteiligt sind, die Aufhebung verlangt.
 
-1 Die Bundesversammlung legt mit einem dem Referendum unterstehenden Bundes-
+<sup>6</sup> Die Kantone können frühestens nach fünf Jahren einen Antrag auf Aufhebung der Beteiligungspflicht stellen.
 
-beschluss jeweils für vier Jahre je einen Grundbeitrag für den geografisch-topografischen und für den soziodemografischen Lastenausgleich fest. Sie berücksichtigt
-dabei die Ergebnisse des Wirksamkeitsberichts (Art. 18).
-2 Der Bundesrat passt die Mittel für das zweite, dritte und vierte Jahr an die Teue-
+###### Art. 16 Rechtsmittel
 
-rung an.
-3 Er legt die Kriterien zur Verteilung der Mittel nach Anhörung der Kantone fest.
-4 Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
+<sup>1</sup> Die Kantone setzen richterliche Behörden ein, die als letztinstanzliche kantonale oder interkantonale Behörden über Beschwerden gegen Entscheide interkantonaler Organe befinden.
 
-3a. Abschnitt:4 Nachträgliche Berichtigung von Ausgleichszahlungen
-Art. 9a
-1 Der Bundesrat berichtigt fehlerhafte Ausgleichszahlungen im Bereich des Res-
+<sup>2</sup> Verletzt ein Kanton einen Vertrag oder verbindliche Beschlüsse eines interkantonalen Organs, so kann jeder Kanton oder das entsprechende interkantonale Organ beim Bundesgericht Klage erheben, wenn das interkantonale Streitbeilegungsverfahren zu keiner Einigung geführt hat.
 
-sourcen- oder Lastenausgleichs nachträglich, wenn der Fehler:
-a.
+###### Art. 17 Direkte Anwendbarkeit
 
-auf einer unrichtigen Erfassung, Übermittlung oder Verarbeitung der Daten
-beruht; und
+Setzt ein Kanton einen Vertrag oder einen verbindlichen Beschluss eines interkantonalen Organs nicht oder nicht rechtzeitig um, so können die betroffenen Bürgerinnen und Bürger Ansprüche aus diesem Vertrag oder diesem Beschluss geltend machen, sofern die entsprechenden Bestimmungen inhaltlich hinreichend bestimmt und klar sind.
 
-b.
+# 5. Abschnitt: Wirksamkeitsbericht
 
-für mindestens einen der Kantone mit erheblichen finanziellen Auswirkungen verbunden ist.
+###### Art. 18
 
-2 Er nimmt die Fehlerkorrektur spätestens dann vor, wenn das vom Fehler betroffene
+<sup>1</sup> Der Bundesrat legt der Bundesversammlung alle vier Jahre einen Bericht über den Vollzug und die Wirksamkeit dieses Gesetzes vor.
 
-Bemessungsjahr zum letzten Mal zur Berechnung der Ausgleichszahlungen verwendet wird.
-3 Er legt jährlich die Grenzen der finanziellen Erheblichkeit nach Absatz 1 Buch-
+<sup>2</sup> Der Bericht gibt Aufschluss über die Erreichung der Ziele des Finanzausgleichs in der vergangenen Periode und erörtert die möglichen Massnahmen für die kommende Periode.
 
-stabe b fest. Er orientiert sich dabei am durchschnittlichen Pro-Kopf-Ressourcenpotenzial der Einwohnerinnen und Einwohner der Schweiz.
-4 Sind die Voraussetzungen für die Berichtigung erfüllt, so werden die Ausgleichs-
+<sup>3</sup> Die Wirkungen der interkantonalen Zusammenarbeit mit Lastenausgleich werden gesondert dargelegt.
 
-zahlungen auf den nächstmöglichen Zeitpunkt angepasst. Nötigenfalls kann die
-Anpassung auf mehrere Jahre erstreckt werden.
+# 6. Abschnitt: Übergangsbestimmungen
 
-4. Abschnitt: Interkantonale Zusammenarbeit mit Lastenausgleich
-Art. 10
+###### Art. 19 Härteausgleich
 
-Pflicht zur Zusammenarbeit
+<sup>1</sup> Der Bund und die Kantone stellen die finanziellen Mittel zur Verfügung, mit denen für ressourcenschwache Kantone Härten aufgefangen werden, die sich aus dem Übergang vom bisherigen zum neuen Finanzausgleichssystem ergeben. Der Lastenausgleich im Rahmen der interkantonalen Zusammenarbeit wird dabei nicht berücksichtigt.
 
-1 Die Bundesversammlung kann die Kantone in den Aufgabenbereichen gemäss
+<sup>2</sup> Der Bund finanziert den Härteausgleich zu zwei Dritteln, die Kantone zu einem Drittel.
 
-Artikel 48a Absatz 1 der Bundesverfassung zur Zusammenarbeit mit Lastenausgleich verpflichten.
+<sup>3</sup> Die Bundesversammlung legt mit einem dem Referendum unterstehenden Bundesbeschluss die anfängliche Höhe des Härteausgleiches fest. Dieser Anfangsbetrag bleibt während acht Jahren fest und verringert sich anschliessend um je 5 Prozent pro Jahr. Der Anfangsbeitrag jedes Kantons wird auf Grund der Zahl seiner Einwohnerinnen und Einwohner festgelegt.
 
-4
+<sup>4</sup> Die Bundesversammlung beschliesst mit einem dem Referendum unterstehenden Bundesbeschluss über die ganze oder teilweise Aufhebung des Härteausgleichs, wenn sich dessen Weiterführung auf Grund der Ergebnisse des Wirksamkeitsberichts als nicht oder nicht mehr vollumfänglich notwendig erweist.
 
-4
+<sup>5</sup> Der Bundesrat regelt die Verteilung der Mittel unter den Kantonen nach Massgabe ihres Ressourcenpotenzials und der Ergebnisse der finanziellen Bilanz aus dem Übergang vom bisherigen zum neuen Finanzausgleichssystem. Er hört vorgängig die Kantone an. Der Lastenausgleich im Rahmen der interkantonalen Zusammenarbeit wird dabei nicht berücksichtigt.
 
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5633; BBl 2010 8615).
+<sup>6</sup> Ein Kanton verliert seinen Anspruch auf den Härteausgleich, wenn sein Ressourcenpotenzial über den schweizerischen Durchschnitt steigt.
 
-Finanz- und Lastenausgleich
+<sup>7</sup> Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
 
-613.2
+<sup>8</sup> …[^16]
 
-2 Die Verpflichtung erfolgt in Form der Allgemeinverbindlicherklärung (Art. 14)
+###### Art. 19a[^17] Festlegung des Ausgleichs in den Jahren 2020 und 2021
 
-oder der Beteiligungspflicht (Art. 15).
-3 Die Kantone regeln ihre Zusammenarbeit in interkantonalen Verträgen.
+<sup>1</sup> In Abweichung von Artikel 3*a* Absatz 2 Buchstabe a beträgt im Jahr 2020 das Ressourcenpotenzial pro Kopf der Kantone, die vor Ausgleich weniger als 70 Prozent des schweizerischen Mittels erreichen, nach Ausgleich 87,7 Prozent des schweizerischen Mittels.
 
-Art. 11
+<sup>2</sup> Im Jahr 2021 beträgt dieses 87,1 Prozent des schweizerischen Mittels.
 
-Ziele
+###### Art. 19b[^18] Wirksamkeitsbericht 2020–2025
 
-Mit der interkantonalen Zusammenarbeit mit Lastenausgleich werden folgende Ziele
-angestrebt:
-a.
+In Abweichung von Artikel 18 Absatz 1 legt der Bundesrat der Bundesversammlung im Jahr 2024 einen Wirksamkeitsbericht vor, der den Zeitraum von 2020–2025 umfasst.
 
-Sicherstellung einer Mindestversorgung mit öffentlichen Leistungen;
+###### Art. 19c[^19] Temporäre Abfederungsmassnahmen zugunsten der ressourcenschwachen Kantone
 
-b.
+<sup>1</sup> Der Bund stellt die finanziellen Mittel zur Verfügung, mit denen in den Jahren 2021–2025 für die ressourcenschwachen Kantone Veränderungen der Ausgleichszahlungen abgefedert werden, die sich aus dem Übergang vom bisherigen zum neuen Finanzausgleichssystem ergeben.
 
-wirtschaftliche Erfüllung kantonaler Aufgaben im Verbund mit anderen Kantonen;
+<sup>2</sup>
 
-c.
+Die Mittel nach Absatz 1 betragen für das Jahr:
 
-gerechter Ausgleich kantonsübergreifender Leistungen bei angemessener
-Mitsprache und Mitwirkung der betroffenen Kantone.
+- a. 2021: 80 Millionen Franken;
+- b. 2022: 200 Millionen Franken;
+- c. 2023: 160 Millionen Franken;
+- d. 2024: 120 Millionen Franken;
+- e. 2025: 80 Millionen Franken.
 
-Art. 12
+<sup>3</sup> Die Mittel nach Absatz 1 werden an die ressourcenschwachen Kantone pro Kopf der Bevölkerung verteilt. Ein Kanton verliert seinen Anspruch, wenn sein Ressourcenpotenzial über den schweizerischen Durchschnitt steigt. Er erlangt den Anspruch nicht wieder, wenn er ressourcenschwach wird. Die entsprechenden Mittel werden unter den verbleibenden ressourcenschwachen Kantonen aufgeteilt.
 
-Grundsätze für den Ausgleich
+###### Art. 20[^20]
 
-Für den Ausgleich kantonsübergreifender Leistungen sind insbesondere die effektive
-Beanspruchung dieser Leistungen, der Umfang der Mitsprache- und Mitwirkungsrechte sowie damit verbundene erhebliche Standortvorteile und -nachteile zu berücksichtigen.
-Art. 13
+# 7. Abschnitt: Schlussbestimmungen
 
-Interkantonale Rahmenvereinbarung
-
-Die Kantone erarbeiten für die interkantonale Zusammenarbeit mit Lastenausgleich
-eine interkantonale Rahmenvereinbarung. Darin legen sie insbesondere fest:
-a.
-
-die Grundsätze der interkantonalen Zusammenarbeit;
-
-b.
-
-die Grundsätze des Lastenausgleichs;
-
-c.
-
-die zuständigen Organe;
-
-d.
-
-die Mitwirkung der kantonalen Parlamente bei der Zusammenarbeit mit Lastenausgleich;
-
-e.
-
-das Beitritts- und Austrittsverfahren;
-
-f.
-
-das interkantonale Streitbeilegungsverfahren, das für alle Streitigkeiten im
-Zusammenhang mit der interkantonalen Zusammenarbeit mit Lastenausgleich zur Anwendung kommt;
-
-g.
-
-wie weit die Grundsätze der interkantonalen Zusammenarbeit und des Lastenausgleichs im innerkantonalen Verhältnis zwischen den Kantonen und ihren Gemeinden zu beachten sind.
-
-5
-
-613.2
-Art. 14
-
-Finanzausgleich
-
-Allgemeinverbindlicherklärung
-
-1 Die Bundesversammlung kann in Form eines dem Referendum unterstehenden
-
-Bundesbeschlusses für allgemein verbindlich erklären:
-a.
-
-auf Antrag von mindestens 21 Kantonen: die interkantonale Rahmenvereinbarung;
-
-b.
-
-auf Antrag von mindestens 18 Kantonen: einen interkantonalen Vertrag in
-den Bereichen nach Artikel 48a Absatz 1 der Bundesverfassung.
-
-2 Die betroffenen Kantone werden vor dem Entscheid angehört.
-3 Die Kantone, die durch eine Allgemeinverbindlicherklärung zur Beteiligung an
-
-einem Vertrag verpflichtet werden, übernehmen die gleichen Rechte und Pflichten
-wie die übrigen Vertragspartner.
-4 Die Allgemeinverbindlichkeit kann für höchstens 25 Jahre angeordnet werden.
-5 Bundesbeschlüsse über die Allgemeinverbindlicherklärung können vorsehen, dass
-
-die Bundesversammlung die Allgemeinverbindlichkeit mit einfachem Bundesbeschluss aufheben kann, wenn ihre Aufrechterhaltung auf Grund der Umstände
-nicht mehr gerechtfertigt ist, insbesondere wenn:
-a.
-
-mindestens sechs Kantone die Aufhebung der Allgemeinverbindlichkeit der
-Rahmenvereinbarung verlangen;
-
-b.
-
-mindestens neun Kantone die Aufhebung der Allgemeinverbindlichkeit eines interkantonalen Vertrags verlangen.
-
-6 Die Kantone können frühestens nach fünf Jahren einen Antrag auf Aufhebung der
-
-Allgemeinverbindlicherklärung stellen.
-Art. 15
-
-Beteiligungspflicht
-
-1 Die
-
-Bundesversammlung kann in Form des einfachen Bundesbeschlusses auf
-Antrag von mindestens der Hälfte der Kantone, die an einem interkantonalen Vertrag oder an einem definitiv ausgehandelten Vertragsentwurf beteiligt sind, einen
-oder mehrere Kantone zur Beteiligung verpflichten.
-
-2 Die betroffenen Kantone werden vor dem Entscheid angehört.
-3 Die Kantone, die zur Beteiligung verpflichtet werden, übernehmen die gleichen
-
-Rechte und Pflichten wie die übrigen Vertragspartner.
-4 Die Beteiligung kann für höchstens 25 Jahre angeordnet werden.
-5 Die
-
-Bundesversammlung kann in Form des einfachen Bundesbeschlusses die
-Beteiligungspflicht aufheben, wenn ihre Aufrechterhaltung auf Grund der Umstände
-nicht mehr gerechtfertigt ist, insbesondere wenn mindestens die Hälfte der Kantone,
-die an einem interkantonalen Vertrag beteiligt sind, die Aufhebung verlangt.
-
-6 Die Kantone können frühestens nach fünf Jahren einen Antrag auf Aufhebung der
-
-Beteiligungspflicht stellen.
-
-6
-
-Finanz- und Lastenausgleich
-
-Art. 16
-
-613.2
-
-Rechtsmittel
-
-1 Die Kantone setzen richterliche Behörden ein, die als letztinstanzliche kantonale
-
-oder interkantonale Behörden über Beschwerden gegen Entscheide interkantonaler
-Organe befinden.
-2 Verletzt ein Kanton einen Vertrag oder verbindliche Beschlüsse eines interkanto-
-
-nalen Organs, so kann jeder Kanton oder das entsprechende interkantonale Organ
-beim Bundesgericht Klage erheben, wenn das interkantonale Streitbeilegungsverfahren zu keiner Einigung geführt hat.
-Art. 17
-
-Direkte Anwendbarkeit
-
-Setzt ein Kanton einen Vertrag oder einen verbindlichen Beschluss eines interkantonalen Organs nicht oder nicht rechtzeitig um, so können die betroffenen Bürgerinnen und Bürger Ansprüche aus diesem Vertrag oder diesem Beschluss geltend
-machen, sofern die entsprechenden Bestimmungen inhaltlich hinreichend bestimmt
-und klar sind.
-
-5. Abschnitt: Wirksamkeitsbericht
-Art. 18
-1 Der Bundesrat legt der Bundesversammlung alle vier Jahre einen Bericht über den
-
-Vollzug und die Wirksamkeit dieses Gesetzes vor.
-2 Der Bericht gibt Aufschluss über die Erreichung der Ziele des Finanzausgleichs in
-
-der vergangenen Periode und erörtert die möglichen Massnahmen für die kommende
-Periode.
-3 Die Wirkungen der interkantonalen Zusammenarbeit mit Lastenausgleich werden
-
-gesondert dargelegt.
-
-6. Abschnitt: Übergangsbestimmungen
-Art. 19
-
-Härteausgleich
-
-1 Der Bund und die Kantone stellen die finanziellen Mittel zur Verfügung, mit denen
-
-für ressourcenschwache Kantone Härten aufgefangen werden, die sich aus dem
-Übergang vom bisherigen zum neuen Finanzausgleichssystem ergeben. Der Lastenausgleich im Rahmen der interkantonalen Zusammenarbeit wird dabei nicht berücksichtigt.
-2 Der Bund finanziert den Härteausgleich zu zwei Dritteln, die Kantone zu einem
-
-Drittel.
-3 Die Bundesversammlung legt mit einem dem Referendum unterstehenden Bundes-
-
-beschluss die anfängliche Höhe des Härteausgleiches fest. Dieser Anfangsbetrag
-bleibt während acht Jahren fest und verringert sich anschliessend um je 5 Prozent
-7
-
-613.2
-
-Finanzausgleich
-
-pro Jahr. Der Anfangsbeitrag jedes Kantons wird auf Grund der Zahl seiner Einwohnerinnen und Einwohner festgelegt.
-4 Die Bundesversammlung beschliesst mit einem dem Referendum unterstehenden
-
-Bundesbeschluss über die ganze oder teilweise Aufhebung des Härteausgleichs,
-wenn sich dessen Weiterführung auf Grund der Ergebnisse des Wirksamkeitsberichts als nicht oder nicht mehr vollumfänglich notwendig erweist.
-5 Der Bundesrat regelt die Verteilung der Mittel unter den Kantonen nach Massgabe
-ihres Ressourcenpotenzials und der Ergebnisse der finanziellen Bilanz aus dem
-Übergang vom bisherigen zum neuen Finanzausgleichssystem. Er hört vorgängig die
-Kantone an. Der Lastenausgleich im Rahmen der interkantonalen Zusammenarbeit
-wird dabei nicht berücksichtigt.
-6 Ein Kanton verliert seinen Anspruch auf den Härteausgleich, wenn sein Ressour-
-
-cenpotenzial über den schweizerischen Durchschnitt steigt.
-7 Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
-8 Bei der Überprüfung der Erreichung des Mindestausstattungsziels gemäss Artikel 6
-
-Absatz 3 werden die Leistungen aus dem Härteausgleich mitberücksichtigt.
-Art. 20
-
-Subventionsrecht
-
-Soweit der neue Finanzausgleich eine finanzielle Entlastung des Bundes vorsieht,
-gilt:
-a.
-
-Gesuche um Finanzhilfen und Abgeltungen, die nach Inkrafttreten dieser
-Bestimmung, aber vor Inkrafttreten des neuen Finanzausgleichs im betreffenden Beitragsbereich eingereicht wurden, werden nach dem im Zeitpunkt
-der Zusicherung geltenden Recht beurteilt.
-
-b.
-
-Vor dem Inkrafttreten des neuen Finanzausgleichs vom Bund rechtskräftig
-zugesicherte Beitragsleistungen für Vorhaben, die erst nach dem Inkrafttreten in Angriff genommen werden, sind nur noch geschuldet, wenn die
-Schlussabrechnung für das realisierte Vorhaben innerhalb von drei Jahren
-nach dem Inkrafttreten unterbreitet wird.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 21
-
-Vollzug
+###### Art. 21 Vollzug
 
 Der Bundesrat erlässt die Vollzugsbestimmungen. Er hört vorgängig die Kantone an.
-Art. 22
 
-Verlängerung der Geltungsdauer der Bundesbeschlüsse nach
-den Artikeln 5 Absatz 1 und 9 Absatz 1
+###### Art. 22[^21]
 
-1 Verzögert sich das Inkrafttreten eines neuen Bundesbeschlusses nach den Arti-
+###### Art. 23 Aufhebung bisherigen Rechts
 
-keln 5 Absatz 1 und 9 Absatz 1, so verlängert sich die Geltungsdauer des geltenden
-Bundesbeschlusses bis zum Inkrafttreten des nachfolgenden Bundesbeschlusses,
-höchstens jedoch um zwei Jahre.
-8
+Das Bundesgesetz vom 19. Juni 1959[^22] über den Finanzausgleich unter den Kantonen wird aufgehoben.
 
-Finanz- und Lastenausgleich
+###### Art. 23a[^23] Übergangsbestimmungen zur Änderung vom 28. September 2018
 
-613.2
+<sup>1</sup> Für die ersten fünf Jahre nach der Inkraftsetzung der Änderung vom 28. September 2018 berücksichtigt der Bundesrat weiterhin den besonderen Steuerstatus von juristischen Personen nach Artikel 28 Absätze 2–4[^24] StHG[^25] bisherigen Rechts. In dieser Zeit berechnet sich der massgebende Gewinn nach Artikel 3 Absatz 3 des vorliegenden Gesetzes in der bis zur Inkraftsetzung dieser Änderung geltenden Fassung. Es werden die Faktoren Beta des Referenzjahres 2020 angewendet. Die mit den Faktoren Beta gewichteten Gewinne fliessen in die Berechnung des Ressourcenpotenzials der entsprechenden Referenzjahre ein; ab dem zweiten Jahr nach der Inkraftsetzung wird das Volumen dieser Gewinne jährlich um einen Fünftel reduziert.
 
-2 Der Bundesrat kann die Mittel für die Dauer der Verlängerung gemäss den Arti-
+<sup>2</sup> Diese Berechnungsweise wird auch angewendet, wenn die juristische Person nach dem 31. Dezember 2016 freiwillig auf ihren besonderen Steuerstatus verzichtet hat.
 
-keln 5 Absatz 2 und 9 Absatz 2 anpassen.
-Art. 23
+<sup>3</sup> Vom fünften bis zum elften Referenzjahr nach der Inkraftsetzung dieser Änderung kann der Bundesrat Untergrenzen und Obergrenzen für die Faktoren einführen, mit denen bei der Berechnung des Ressourcenpotenzials nach Artikel 3 Absatz 3 die Gewinne der juristischen Personen berücksichtigt werden.
 
-Aufhebung bisherigen Rechts
+<sup>4</sup> In den Jahren nach Absatz 3 richtet sich die Mindestausstattung nach Artikel 3*a*Absatz 2 Buchstabe a nach den massgebenden Ressourcen im vierten Jahr nach Inkrafttreten der Änderung. Der Bund leistet den betroffenen Kantonen Ergänzungsbeiträge von jährlich 180 Millionen Franken. Diese werden bei der Berechnung der Mindestausstattung nicht berücksichtigt.[^26]
 
-Das Bundesgesetz vom 19. Juni 19595 über den Finanzausgleich unter den Kantonen
-wird aufgehoben.
-Art. 24
+###### Art. 24 Referendum und Inkrafttreten
 
-Referendum und Inkrafttreten
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es wird nach Annahme des Bundesbeschlusses vom 3. Oktober 20036 zur Neuges-
+<sup>2</sup> Es wird nach Annahme des Bundesbeschlusses vom 3. Oktober 2003[^27] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen durch Volk und Stände im Bundesblatt veröffentlicht.
 
-taltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-durch Volk und Stände im Bundesblatt veröffentlicht.
-3 Der Bundesrat bestimmt das Inkrafttreten. Er berücksichtigt dabei den Stand der
+<sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten. Er berücksichtigt dabei den Stand der interkantonalen Zusammenarbeit mit Lastenausgleich.
 
-interkantonalen Zusammenarbeit mit Lastenausgleich.
-Datum des Inkrafttretens: 1. Januar 20087
-Art. 20: 1. April 20058
+Datum des Inkrafttretens: 1. Januar 2008[^28] <br>Art. 20: 1. April 2005[^29]
 
-5
-6
-7
-8
-
-[AS 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 Anhang Ziff. 12]
-BBl 2002 2560
-V vom 7. Nov. 2007 (AS 2007 6821)
-BRB vom 3. März 2005 (AS 2005 1637)
-
-9
-
-613.2
-
-10
-
-Finanzausgleich
+[^1]: SR 101
+[^2]: BBl 2002 2291
+[^3]: SR 642.11
+[^4]: Fassung des zweiten Satzes gemäss Ziff. II Abs. 1 des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^5]: SR 642.14
+[^6]: Dritter Satz eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung (AS 2019 2395, 2413; BBl 2018 2527). Fassung des dritten Satzes gemäss Ziff. II Abs. 1 des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^7]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^8]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^9]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^10]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2019, mit Wirkung seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^11]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2019, mit Wirkung seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^12]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^13]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^14]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^15]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Januar 2012 (AS 2011 5633; BBl 2010 8615).
+[^16]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2019, mit Wirkung seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^17]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^18]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^19]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^20]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2019, mit Wirkung seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^21]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2019, mit Wirkung seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^22]: [AS 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 Anhang Ziff. 12]
+[^23]: Eingefügt durch Ziff. I 1 des BG vom 28. September 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Januar 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^24]: AS 1991 1256, 1998 669
+[^25]: SR 642.14
+[^26]: Fassung gemäss Ziff. II Abs. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Januar 2020 (AS 2019 3817; BBl 2018 6577).
+[^27]: BBl 2002 2560
+[^28]: V vom 7. November 2007 (AS 2007 6821)
+[^29]: BRB vom 3. März 2005 (AS 2005 1637)
