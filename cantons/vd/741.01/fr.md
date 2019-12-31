@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.01"
 title: "LOI sur la circulation routière"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/108937/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/220657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20467"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 05.12.2019
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.08.2022 (Actuelle)
+Document généré le : 23.08.2022
 
 LOI
 sur la circulation routière
@@ -34,25 +34,24 @@ vu l'ordonnance fédérale sur la durée du travail et du repos des conducteurs 
 véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes (OTR 2)
 du 6 mai 1981[I]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 1
 
 [A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-
 [B] Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
-
 [C] Ordonnance du 27.10.1976 réglant l'admission des personnes et des véhicules à la circulation
 
 routière (RS 741.51)
 [D] Ordonnance du 20.11.1959 sur l'assurance des véhicules (RS 741.31)
-[E] Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
+[E] Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
 [F] Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
 [G] Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
 [H] Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels
+
 de véhicules automobiles (RS 822.221)
 [I] Ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels
+
 de véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes (RS
 822.222)
 
@@ -65,7 +64,6 @@ Champ d'application 14
 routière[A] et sur les amendes d'ordre[F] infligées aux usagers de la route, ainsi que leurs dispositions
 d'exécution.
 [A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-
 [F] Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
 
 Chapitre I
@@ -101,30 +99,24 @@ législation fédérale sur le travail [K] ;
 peut édicter des prescriptions complémentaires sur la circulation routière au sens de
 l'article 106 LCR [A] ;
 
+Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+13 Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+15 Modifié par la loi du 23.08.2016 entrée en vigueur le 01.01.2017
+14
+5
+
+2
+
 6.
 
 désigne les polices communales au bénéfice de compétences supplémentaires selon l'article 12,
 alinéas 4 et 5.
-
-14
-5
-13
-15
-
-Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 23.08.2016 entrée en vigueur le 01.01.2017
-
-2
-
 [A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-
 [J] Règlement du 07.07.2004 sur les émoluments perçus par le Service des automobiles et de la
 
 navigation (BLV 741.15.1)
-
-[K] Actuellement loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[K] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Art. 3
 
@@ -134,7 +126,9 @@ Département en charge de la circulation routière 10, 14
 
 les mesures en matière de circulation routière qui ne sont pas attribuées à une autre autorité par la
 présente loi ou ses dispositions d'exécution.
-[L] Actuellement Département du territoire et de l'environnement
+[L]
+
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 3a
 
@@ -192,13 +186,6 @@ organiser la formation et le perfectionnement des experts de la circulation ;
 
 organiser des cours de sécurité routière ;
 
-5.
-
-délivrer des facilités de stationnement pour personnes à mobilité réduite.
-
-4 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par les dispositions
-
-d'exécution de la présente loi.
 10
 14
 
@@ -206,6 +193,14 @@ Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
 Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
 
 3
+
+5.
+
+délivrer des facilités de stationnement pour personnes à mobilité réduite.
+
+4 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par les dispositions
+
+d'exécution de la présente loi.
 
 Art. 4
 
@@ -220,13 +215,13 @@ consultée.
 3 La législation relative à la publicité sur les routes, autoroutes et semi-autoroutes et à leurs abords est
 
 réservée [N] .
+[M]
 
-[M] Actuellement Département des infrastructures et des ressources humaines
+Voir l'organigramme de l'Etat de Vaud
+[N] Voir art. 6 loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), art. 53 loi fédérale du
 
-[N] Voir art. 6 loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), art. 53 loi fédérale
-
-du 08.03.1960 sur les routes nationales (RS 725.11) ainsi que loi du 06.12.1988 sur les procédés
-de réclame (BLV 943.11) et règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les
+08.03.1960 sur les routes nationales (RS 725.11) ainsi que loi du 06.12.1988 sur les procédés de
+réclame (BLV 943.11) et règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les
 procédés de réclame (BLV 943.11.1)
 
 Art. 5
@@ -240,9 +235,9 @@ fédérales sur la durée du travail et du repos des conducteurs professionnels 
 2 Avec l'accord du Conseil d'Etat, il peut déléguer sa compétence à l'autorité communale, dans le cadre
 
 des dispositions du droit fédéral.
+[O]
 
-[O] Actuellement Département de l'économie et du sport
-
+Voir l'organigramme de l'Etat de Vaud
 [P] Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels
 
 de véhicules automobiles (RS 822.221) et ordonnance du 06.05.1981 sur la durée du travail et du
@@ -259,16 +254,6 @@ représentants du département et du département en charge des routes[M] elle c
 étrangères à l'administration cantonale.
 2 Elle donne son préavis :
 
-1.
-
-sur les projets du département en charge des routes fixant la vitesse maximale autorisée des
-véhicules ;
-
-2.
-
-sur les objets que lui soumet le Conseil d'Etat ou un département.
-[M] Actuellement Département des infrastructures et des ressources humaines
-
 7
 10
 
@@ -277,21 +262,31 @@ Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
 
 4
 
+1.
+
+sur les projets du département en charge des routes fixant la vitesse maximale autorisée des
+véhicules ;
+
+2.
+
+sur les objets que lui soumet le Conseil d'Etat ou un département.
+[M]
+
+Voir l'organigramme de l'Etat de Vaud
+
 Art. 7
 
 … 1, 4, 5
 
 Art. 8
 
-Autorités communales 14
+Autorités communales 14, 16
 
 1 Outre les pouvoirs qui leur sont délégués en vertu de la présente loi, les communes sont compétentes
 
-pour réglementer le service des taxis.
-
-2 Les communes sont également l'autorité compétente au sens de l'article 20, alinéas 1 et 2 OCR[B] .
-
-[B] Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
+pour réglementer l'usage accru du domaine public par les taxis conformément à la loi du 31 mai 2005
+sur l'exercice des activités économiques.
+2 Les communes sont également l'autorité compétente au sens de l'article 20, alinéa 1 OCR.
 
 Art. 9
 
@@ -332,6 +327,18 @@ lésions corporelles en rapport avec les infractions routières.
 les infractions réprimées par les articles 95, 96, 97, chiffre 1, alinéas 1 et 3 LCR [A] et par
 l'article 145 OAC [C] ;
 
+Modifié par la loi du 23.02.1983 entrée en vigueur le 26.04.1983
+Modifié par la loi du 26.09.1989 entrée en vigueur le 01.01.1990
+5
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+14 Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+16 Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+13 Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+1
+4
+
+5
+
 -
 
 les infractions réprimées par l'article 92, alinéa 1 LCR, pour autant que les opérations d'enquête ne
@@ -340,20 +347,6 @@ dépassent pas le territoire de l'accréditation.
 3 En cas d'accident ayant entraîné un décès, la police communale fait appel à la police cantonale. Dans
 
 ce cas, elle n'établit au besoin qu'un rapport sur ses premières constatations.
-
-1
-4
-5
-14
-13
-
-Modifié par la loi du 23.02.1983 entrée en vigueur le 26.04.1983
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.01.1990
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
-Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
-
-5
 
 4 Dans la mesure où la police communale remplit les conditions fixées par le droit fédéral et par le
 
@@ -408,7 +401,6 @@ Dispositions générales 12
 
 réprimées, selon leur nature ou leur gravité, par les autorités municipale, préfectorale ou judiciaire, ou
 par le Ministère public, dans les limites de leur compétence.
-2…
 
 13
 12
@@ -417,6 +409,8 @@ Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 
 6
+
+2…
 
 Art. 14
 
@@ -482,19 +476,17 @@ Préfet 8, 12
 contraventions.
 2…
 
-7
-13
-14
-2
-8
-12
-
 Modifié par la loi du 20.06.1994 entrée en vigueur le 01.09.1994
 Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+14 Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+2
 Modifié par la loi du 28.11.1983 entrée en vigueur le 03.02.1984
+8
 Modifié par la loi du 09.03.1999 entrée en vigueur le 01.10.1999
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+12 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+7
+
+13
 
 7
 
@@ -545,26 +537,20 @@ administrative[Q] est applicable.
 7…
 
 [A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-
 [Q] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-8
-9
-12
-2
-7
-10
-11
-14
 
 Modifié par la loi du 09.03.1999 entrée en vigueur le 01.10.1999
 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+12 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+2
 Modifié par la loi du 28.11.1983 entrée en vigueur le 03.02.1984
+7
 Modifié par la loi du 20.06.1994 entrée en vigueur le 01.09.1994
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+10 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+11 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+14 Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+8
+9
 
 8
 
@@ -597,8 +583,7 @@ par l'article 12.
 
 pour les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités
 dans les communes qui en disposent.
-[E] Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
-
+[E] Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
 [F] Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
 
 Art. 25
@@ -632,15 +617,13 @@ la Feuille des avis officiels.
 
 communication ou publication de la sommation.
 
-10
-7
-13
-3
-
 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
 Modifié par la loi du 20.06.1994 entrée en vigueur le 01.09.1994
-Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+13 Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+3
 Modifié par la loi du 26.05.1986 entrée en vigueur le 29.07.1986
+10
+7
 
 9
 
@@ -683,14 +666,12 @@ commise.
 Art. 29
 1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-10
-14
-6
-13
-
 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
 Modifié par la loi du 26.11.2013 entrée en vigueur le 01.03.2014
+6
 Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
-Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+13 Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+10
+14
 
 10
