@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/48444/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -102,10 +102,10 @@ pour les adultes, les adultes de moins de 25 ans révolus et les enfants de
 moins de 18 ans révolus.
 4 La prime est réduite, pour les enfants de moins de 18 ans révolus et les
 
-adultes de moins de 25 ans en formation qui sont à la charge de leurs
-parents, d'au moins la moitié de la prime cantonale moyenne fixée dans
-l'ordonnance du DFI relative aux primes moyennes de l'assurance
-obligatoire des soins pour le calcul des prestations complémentaires5).
+adultes en formation de moins de 25 ans révolus qui sont à la charge de
+leurs parents, d'au moins la moitié de la prime la plus avantageuse en
+modèle d'assurance du médecin de famille offerte par un assureur sur
+l'ensemble du territoire cantonal.14)
 
 2
 
@@ -178,18 +178,19 @@ revenu déterminant.
 b) Réduction
 totale des primes
 
-Art. 108)9)13)
+Art. 108)9)13)14)
 Une réduction totale de la prime est accordée aux
 catégories suivantes d'assurés domiciliés dans le canton du Jura :
-a)12) les bénéficiaires de prestations complémentaires à l'AVS/AI, jusqu’à
+a) les bénéficiaires de prestations complémentaires à l'AVS/AI, jusqu’à
 concurrence de la prime de l'assureur qui offre, sur l'ensemble du
-territoire cantonal, la prime la plus avantageuse;
-b)
-les bénéficiaires de prestations d'aide sociale, y compris ceux qui
+territoire cantonal, la prime la plus avantageuse en modèle
+d'assurance du médecin de famille;
+b) les bénéficiaires de prestations d'aide sociale, y compris ceux qui
 pourraient obtenir de l'aide sociale s'ils ne bénéficiaient pas de la
-réduction de prime, jusqu'à concurrence de la prime de l'assureur
-qui offre, sur l'ensemble du territoire cantonal, la prime la plus
-avantageuse en tiers payant.
+réduction de prime, jusqu'à concurrence de la prime de l'assureur qui
+offre, sur l'ensemble du territoire cantonal, la prime la plus
+avantageuse en tiers payant et en modèle d'assurance du médecin
+de famille.
 
 c) Couverture
 des primes,
@@ -329,8 +330,8 @@ dans la mesure où il en a déjà bénéficié l'année précédente.
 Réduction des
 primes
 
-Art. 20 La réduction annuelle accordée à un assuré ne peut dépasser le
-montant de sa prime annuelle. L’article 10, alinéa 2, demeure réservé.
+Art. 2014) La réduction annuelle accordée à un assuré ne peut dépasser
+le montant de sa prime annuelle.
 
 Début et fin du
 droit à la
@@ -482,7 +483,7 @@ RS 832.10
 RS 831.30
 3) RS 832.102
 4) RSJU 832.10
-5) RS 831.309.1
+5) …
 6) RSJU 641.11
 7) RSJU 175.1
 8) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis
@@ -496,6 +497,8 @@ depuis le 1er janvier 2016
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 24 octobre 2017, en vigueur depuis
 le 1er janvier 2018
 13) Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2017
+14) Nouvelle teneur selon le ch. I de l'ordonnance du 26 novembre 2019, en vigueur
+depuis le 1er janvier 2020
 2)
 
 9
