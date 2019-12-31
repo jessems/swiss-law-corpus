@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’impôt fédéral direct1
 
 642.124
 
-du 10 décembre 1992 (Etat le 1er janvier 2019)
+du 10 décembre 1992 (Etat le 1er janvier 2020)
 
 Le Département fédéral des finances (DFF),
 vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990 sur
@@ -139,13 +139,13 @@ première fois aux impôts de l’année 1995.
 
 2
 
-Echéance et intérêts en matière d’impôt fédéral direct. O du DFF
+Échéance et intérêts en matière d’impôt fédéral direct. O du DFF
 
 642.124
 
 Annexe5
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau6 ci-dessous indique, pour l’année civile 2019, les taux applicables à
+Le tableau6 ci-dessous indique, pour l’année civile 2020, les taux applicables à
 l’intérêt moratoire (art. 3, al. 2), à l’intérêt rémunératoire (art. 4, al. 3) et à l’intérêt
 sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
@@ -158,18 +158,19 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
-2019
-20187
-20178
-20169
-201510
-201411
-201312
-201213
-201114
-201015
-200916
+2020
+20197
+20188
+20179
+201610
+201511
+201412
+201313
+201214
+201115
+201016
 
+3,0
 3,0
 3,0
 3,0
@@ -180,11 +181,11 @@ sur paiements préalables
 3,0
 3,5
 3,5
-4,0
 
 0
 0
 0
+0
 0,25
 0,25
 0,25
@@ -192,7 +193,6 @@ sur paiements préalables
 1,0
 1,0
 1,0
-1,5
 
 5
 
@@ -209,10 +209,11 @@ sur paiements préalables
 16
 
 Introduite par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 12 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 3817).
-Pour mémoire, le tableau contient également les taux d’intérêts fixés antérieurement et
-auxquels on a encore souvent recours.
+selon le ch. I de l’O du DFF du 10 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3215).
+Pour mémoire, le tableau contient également les taux d’intérêts fixés antérieurement
+et auxquels on a encore souvent recours.
+Modification du 12 octobre 2018, RO 2018 3817
 Modification du 2 oct. 2017, RO 2017 5829
 Modification du 17 oct. 2016, RO 2016 3683
 Modification du 21 août 2015, RO 2015 2949
@@ -222,7 +223,6 @@ Modification du 21 sept. 2012, RO 2012 5425
 Modification du 29 sept. 2011, RO 2011 4545
 Modification du 23 nov. 2010, RO 2010 5189
 Modification du 22 sept. 2009, RO 2009 5397
-Modification du 18 nov. 2008, RO 2008 5735
 
 3
 

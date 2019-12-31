@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer1
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 1. Januar 2019)
+vom 10. Dezember 1992 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -151,25 +151,26 @@ Fälligkeit und Verzinsung der direkten Bundessteuer. V des EFD
 
 Anhang5
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2019 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle6.
+Für das Kalenderjahr 2020 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle6.
 Gültig für
 
-Verzugs- und Rückerstattungs- Vergütungszins
-zins (in Prozenten)
-für Vorauszahlungen
+Verzugs- und Rückerstattungszins
 (in Prozenten)
 
-2019
-20187
-20178
-20169
-201510
-201411
-201312
-201213
-201114
-201015
-200916
+Vergütungszins für Vorauszahlungen
+(in Prozenten)
+
+2020
+20197
+20188
+20179
+201610
+201511
+201412
+201313
+201214
+201115
+201016
 
 3,0
 3,0
@@ -179,9 +180,21 @@ für Vorauszahlungen
 3,0
 3,0
 3,0
+3,0
 3,5
 3,5
-4,0
+
+0
+0
+0
+0
+0,25
+0,25
+0,25
+0,25
+1,0
+1,0
+1,0
 
 5
 
@@ -197,23 +210,12 @@ für Vorauszahlungen
 15
 16
 
-0
-0
-0
-0,25
-0,25
-0,25
-0,25
-1,0
-1,0
-1,0
-1,5
-
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 12. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3817).
+gemäss Ziff. I der V des EFD vom 10. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3215).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
+Änderung vom 12. Okt. 2018, AS 2018 3817
 Änderung vom 2. Okt. 2017, AS 2017 5829
 Änderung vom 17. Okt. 2016, AS 2016 3683
 Änderung vom 21. Aug. 2015, AS 2015 2949
@@ -223,7 +225,6 @@ gelangende Zinssätze.
 Änderung vom 29. Sept. 2011, AS 2011 4545
 Änderung vom 23. Nov. 2010, AS 2010 5189
 Änderung vom 22. Sept. 2009, AS 2009 5397
-Änderung vom 18. Nov. 2008, AS 2008 5735
 
 3
 
