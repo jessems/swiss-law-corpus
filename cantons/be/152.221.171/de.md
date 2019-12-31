@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/127023/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/127025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.03.2019)
+vom 18.10.1995 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -744,6 +744,7 @@ Beschluss
 24.01.2018
 24.01.2018
 23.01.2019
+20.11.2019
 
 12
 Inkrafttreten
@@ -787,6 +788,7 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2019
+01.01.2020
 
 Element
 Art. 10 Abs. 1, q
@@ -829,6 +831,7 @@ Art. 11 Abs. 1, q
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 1 Abs. 1, o
+Art. 11 Abs. 1, b
 
 Änderung
 geändert
@@ -870,6 +873,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -913,6 +917,7 @@ BAG-Fundstelle
 18-012
 18-012
 19-004
+19-080
 
 13
 
@@ -1158,6 +1163,7 @@ Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a
 Art. 11 Abs. 1, b
+Art. 11 Abs. 1, b
 Art. 11 Abs. 1, c
 Art. 11 Abs. 1, d
 Art. 11 Abs. 1, e
@@ -1201,6 +1207,7 @@ Beschluss
 24.01.2018
 24.01.2018
 24.01.2018
+20.11.2019
 24.01.2018
 24.01.2018
 24.01.2018
@@ -1243,6 +1250,7 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.01.2020
 01.03.2018
 01.03.2018
 01.03.2018
@@ -1268,6 +1276,7 @@ Inkrafttreten
 01.07.2005
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1327,6 +1336,7 @@ BAG-Fundstelle
 18-012
 18-012
 18-012
+19-080
 18-012
 18-012
 18-012
