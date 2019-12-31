@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.11.2"
 title: "ARRÊTÉ fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/136407/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/183868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2017 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 17.12.2019
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 22.02.2020
 
 ARRÊTÉ
 832.11.2
@@ -135,9 +135,13 @@ Entrée en vigueur
 
 en vigueur avec effet au 1er janvier 2012.
 
-Annexes
+Annexes 2
 1. Annexe I
 2. Annexe II
+
+2
+
+Modifié par le arrêté du 11.12.2019 entré en vigueur le 01.01.2020
 
 3
 
@@ -146,151 +150,101 @@ Annexe I
 Annexe I – Montants, par heure, couvrant le financement résiduel pour les soins délivrés par des
 infirmiers et infirmières exerçant de façon professionnellement indépendante et autorisés à
 pratiquer dans le canton de Vaud
-Infirmiers et infirmières exerçant pour leur propre compte (art. 7 al. 1 let. a OPAS)
-
-Type OPAS
-
-Coût total des soins
-
-Part assurance
-obligatoire des
-soins (AOS) selon
-art. 7a al. 1 let. a
-OPAS
-
-Evaluation, conseil et coordination (art. 7 al. 2 let. a,
-art. 7 al. 2bis OPAS)
-
-110 frs
-
-79 frs 80
-
-30 frs 20
-
--
-
-Examens et traitements (art. 7 al. 2 let. b OPAS)
-
-90 frs
-
-65 frs 40
-
-24 frs 60
-
--
-
-Soins de base (art. 7 al. 2 let. c OPAS)
-
-70 frs
-
-54 frs 60
-
-15 frs 40
-
--
-
-Part Etat selon
-art. 25a al. 5
-LAMal
-
-Part patient
-selon art.
-25a LAMal
 
 Annexe II
 
-Annexe II – Montants, par heure, couvrant le financement résiduel pour les soins délivrés par
-des organisations de soins à domicile privées autorisées à exercer dans le canton de Vaud
+Annexe II – Montants, par heure, couvrant le financement résiduel pour les soins délivrés par des
+organisations de soins à domicile privées autorisées à exercer dans le canton de Vaud
+
 Organisations de soins à domicile (Osàd) de type 1* du canton de Vaud (art. 7 al. 1 let. b OPAS)
-Part assurance
-Part Etat selon
-obligatoire des
+
 Type OPAS
-Coût total des soins soins (AOS) selon
-art. 25a al. 5
-art. 7a al. 1 let. a
-LAMal
-OPAS
+
 Evaluation et conseil (art. 7 al. 2 let. a OPAS)
-115 frs 70
-79 frs 80
-35 frs 90
-
-Part patient
-selon art.
-25a LAMal
--
-
 Examens et traitements (art. 7 al. 2 let. b OPAS)
-
-94 frs 85
-
-65 frs 40
-
-29 frs 45
-
--
-
 Soins de base (art. 7 al. 2 let. c OPAS)
-
-79 frs 20
-
-54 frs 60
-
-24 frs 60
-
--
-
-Coût total des soins
 
 Part assurance
-obligatoire des
-soins (AOS) selon
-art. 7a al. 1 let. a
-OPAS
+Obligatoire des
+Coût total des
+soins (AOS)
+soins
+selon art 7a al.1
+let.a
+115.70 CHF
+94.85 CHF
+79.20 CHF
 
-Part Etat selon
-art. 25a al. 5
-LAMal
+76.90 CHF
+(-2.9 CHF)
+63.00 CHF
+(-2.4 CHF)
+52.60 CHF
+(-2 CHF)
 
-Part patient
+Part Etat
 selon art.
-25a LAMal
+25a al.5
+LAMal
+38.80 CHF
+(+2.9 CHF)
+31.85 CHF
+(+2.4 CHF)
+26.60 CHF
+(+2 CHF)
 
-Evaluation et conseil (art. 7 al. 2 let. a OPAS)
-
-79 frs 80
-
-79 frs 80
-
--
-
--
-
-Examens et traitements (art. 7 al. 2 let. b OPAS)
-
-65 frs 40
-
-65 frs 40
-
--
-
--
-
-Soins de base (art. 7 al. 2 let. c OPAS)
-
-54 frs 60
-
-54 frs 60
-
--
-
+Part
+patient
+selon
+art 25a
+LAMal
 -
 
 Organisations de soins à domicile (Osàd) de type 2** du canton de Vaud (art. 7 al. 1 let. b OPAS)
 
 Type OPAS
 
-* Sont des Osàd de type 1, les organisations de soins à domicile qui dispensent leurs prestations sur une aire géographique délimitée par au moins
-l'entier d'un réseau de soins.
-** Sont des Osàd de type 2, les organisations de soins à domicile qui n'entrent pas dans la catégorie des Osàd de type 1.
+Evaluation et conseil (art. 7 al. 2 let. a OPAS)
+Examens et traitements (art. 7 al. 2 let. b OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Part assurance
+Obligatoire des
+Coût total des
+soins (AOS)
+soins
+selon art 7a al.1
+let.a
+79.80 CHF
+65.40 CHF
+54.60 CHF
+
+76.90 CHF
+(-2.9 CHF)
+63.00 CHF
+(-2.4 CHF)
+52.60 CHF
+(-2 CHF)
+
+Part Etat
+selon art.
+25a al.5
+LAMal
+2.90 CHF
+(+2.9 CHF)
+2.40 CHF
+(+2.4 CHF)
+2.00 CHF
+(+2 CHF)
+
+*Sont des Osàd de type 1, les organisations de soins à domicile qui dispensent leurs prestations sur
+une aire géographique délimitée par au moins l’entier d’un réseau de soins.
+**Sont des Osàd de type 2, les organisations de soins à domicile qui n’entrent pas dans la catégorie
+des Osàd de type 1.
+
+Part
+patient
+selon
+art 25a
+LAMal
+-
