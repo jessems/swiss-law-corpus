@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/95656/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/223546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ausführungsgesetz zum Bundesgesetz über
 die Familienzulagen
 (AGFamZG)
-vom 11.09.2008 (Stand 01.01.2019)
+vom 11.09.2008 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 3 und 42 Absatz 2 der Kantonsverfassung;
@@ -201,9 +201,9 @@ Die Haushaltszulage des kantonalen Familienfonds ist eine jährliche Leistung, d
 und Kinderlasten ausgerichtet wird, die ihren Wohnsitz im Kanton haben.
 1
 
+Der Staatsrat entscheidet unter Berücksichtigung der finanziellen Situation
+der betroffenen Familien über die Höhe der Haushaltszulage. *
 2
-
-Die Haushaltszulage beträgt 1'350 Franken.
 
 Die einmalige Hilfe für ein krankes oder verunfalltes Kind ist eine einmalige Leistung zur Unterstützung von Familien, die mit der längeren Pflege
 oder einem längeren Spitalaufenthalt eines Kindes konfrontiert sind. *
@@ -881,8 +881,8 @@ c)
 die Erträge aus dem Vermögen;
 d)
 Schenkungen und Vermächtnisse.
-Der jährlich vom Staatsrat festgelegte Beitragssatz darf 0.2 Prozent der
-deklarierten AHV-Löhne nicht übersteigen.
+Der jährlich vom Staatsrat festgelegte Beitragssatz beträgt mindestens
+0,15 Prozent und höchstens 0,2 Prozent der deklarierten AHV-Löhne. *
 2
 
 Art. 47
@@ -1434,6 +1434,22 @@ Art. 55 Abs. 3
 
 eingefügt
 
+12.03.2020
+
+01.01.2020
+
+Art. 10 Abs. 2
+
+geändert
+
+12.03.2020
+
+01.01.2020
+
+Art. 46 Abs. 2
+
+geändert
+
 Quelle Publikation
 RO/AGS 2018-062,
 2018-063
@@ -1443,6 +1459,10 @@ RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
 2018-063
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
 
 23
 
@@ -1514,6 +1534,14 @@ Art. 10
 01.01.2019
 
 Titel geändert
+
+Art. 10 Abs. 2
+
+12.03.2020
+
+01.01.2020
+
+geändert
 
 Art. 10 Abs. 3
 
@@ -1651,14 +1679,6 @@ Art. 45b
 
 eingefügt
 
-Art. 46 Abs. 1, a)
-
-13.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 9 Abs. 1
 
 24
@@ -1682,6 +1702,8 @@ BO/Abl. 39/2012;
 3/2013
 RO/AGS 2018-062,
 2018-063
+RO/AGS 2020-065,
+2020-066
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1716,12 +1738,10 @@ RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
 2018-063
-BO/Abl. 39/2012,
-3/2013
 
 836.1
 Element
-Art. 46 Abs. 1, b)
+Art. 46 Abs. 1, a)
 
 Beschluss
 13.09.2012
@@ -1730,6 +1750,22 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+geändert
+
+Art. 46 Abs. 1, b)
+
+13.09.2012
+
+01.01.2013
+
+geändert
+
+Art. 46 Abs. 2
+
+12.03.2020
+
+01.01.2020
+
 geändert
 
 Art. 48a
@@ -1759,6 +1795,10 @@ eingefügt
 Quelle Publikation
 BO/Abl. 39/2012,
 3/2013
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2020-065,
+2020-066
 RO/AGS 2018-062,
 2018-063
 BO/Abl. 39/2012,

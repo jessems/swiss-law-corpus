@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/95656/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/223546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application de la loi fédérale sur les
 allocations familiales
 (LALAFam)
-du 11.09.2008 (état 01.01.2019)
+du 11.09.2008 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 3 et 42 alinéa 2 de la Constitution cantonale;
@@ -201,9 +201,8 @@ L'allocation de ménage du Fonds cantonal pour la famille est une prestation ver
 modestes domiciliées dans le canton, avec charge d'enfant.
 1
 
+Le Conseil d’Etat détermine le montant de l’allocation de ménage en fonction de la situation financière des familles concernées. *
 2
-
-L'allocation de ménage s'élève à 1'350 francs.
 
 L'aide unique pour enfant malade ou accidenté est une prestation unique
 destinée à soutenir les familles confrontées à des soins ou à un traitement
@@ -239,16 +238,16 @@ l'article 4 alinéa 2 au même terme et dans le même pourcentage que le
 Conseil fédéral, tel que prévu à l'article 5 alinéa 3 LAFam.
 1
 
+4
+
+836.1
 Art. 13
 1
-
-4
 
 Cumul - Concours de droit - Contribution d'entretien
 
 Les articles correspondants de la LAFam sont applicables.
 
-836.1
 Art. 14
 
 Avance des allocations familiales
@@ -295,25 +294,24 @@ actives dans le canton:
 
 a)
 b)
-c)
-d)
-e)
 
 être gérées de façon totalement indépendante des associations fondatrices et des autres tâches qui leur sont confiées;
 verser les allocations et percevoir les contributions prévues par la
 présente loi;
-participer au financement du Fonds pour la famille;
-percevoir la contribution au Fonds pour la formation professionnelle;
-participer au Fonds de surcompensation;
-
 5
 
 836.1
+c)
+d)
+e)
 f)
 
 g)
 h)
 
+participer au financement du Fonds pour la famille;
+percevoir la contribution au Fonds pour la formation professionnelle;
+participer au Fonds de surcompensation;
 tenir une comptabilité séparée pour les allocations versées selon la
 législation valaisanne, attestée comme exacte par l'organe de révision;
 disposer des réserves légales suffisantes pour garantir le versement
@@ -357,13 +355,13 @@ une demande écrite en y joignant les statuts et les documents justificatifs
 au sens des articles 15 et 16.
 1
 
+6
+
+836.1
 Le Conseil d'Etat établit une décision de reconnaissance valable aussi
 longtemps que les conditions sont remplies.
 2
 
-6
-
-836.1
 Art. 18
 
 Retrait de la reconnaissance
@@ -407,6 +405,9 @@ Les caisses qui ne sont plus admises doivent verser les réserves légales
 à la nouvelle caisse.
 2
 
+7
+
+836.1
 Art. 21
 
 Caisse cantonale d'allocations familiales
@@ -416,9 +417,6 @@ de l'article 17 alinéa 1 de la LAFam est la Caisse Interprofessionnelle Valaisa
 Sion. *
 1
 
-7
-
-836.1
 La caisse cantonale a un rôle supplétif. Elle affilie prioritairement l'administration cantonale et les institutions cantonales de droit public, ainsi que les
 membres ne pouvant adhérer à une caisse d'allocations familiales reconnue créée par une association professionnelle ou interprofessionnelle. *
 2
@@ -446,18 +444,21 @@ Conseil d'Etat.
 Art. 23
 1
 
-Affiliation
-
 Chaque employeur doit s'affilier en matière d'allocations familiales, soit:
 
 a)
 b)
 c)
 
+8
+
+Affiliation
+
 à la caisse d'allocations familiales reconnue de son domaine d'activités;
 à la caisse d'allocations familiales gérée par sa caisse AVS;
 à la Caisse cantonale d'allocations familiales en tant que caisse supplétive si les possibilités selon les lettres a et b ne sont pas réalisables.
 
+836.1
 Les caisses ont l'obligation de communiquer au Service cantonale des allocations familiales par un moyen approprié la liste des membres ainsi que
 toutes les mutations ultérieures.
 2
@@ -466,9 +467,6 @@ Tout employeur non affilié ou dont l'affiliation n'est pas admise par le Servic
 une caisse en vertu de l'alinéa 1.
 3
 
-8
-
-836.1
 Si l'employeur n'obtempère pas, le Service cantonal peut établir une décision d'affiliation d'office auprès d'une des caisses appropriées.
 4
 
@@ -516,6 +514,9 @@ Les taux de contribution des employeurs varient selon la structure de financemen
 des salaires.
 4
 
+9
+
+836.1
 Toute augmentation future des contributions due à des adaptations non
 prévues ou supérieures aux montants minimums fixés au niveau fédéral est
 prise en charge paritairement entre les employeurs et les salariés.
@@ -527,9 +528,6 @@ Les frais d'administration des caisses, compris dans le taux de contribution, ne
 La contribution au Fonds pour la famille est prélevée en plus des contributions selon l'alinéa 2.
 7
 
-9
-
-836.1
 Les caisses sont habilitées à encaisser en sus la contribution de formation
 à prélever auprès des employeurs pour le Fonds cantonal en faveur de la
 formation professionnelle.
@@ -572,6 +570,9 @@ doivent dissocier dans leur comptabilité les réserves nécessaires pour les
 allocations familiales versées dans le canton.
 5
 
+10
+
+836.1
 Art. 28
 
 Contrôles d'employeur
@@ -585,9 +586,6 @@ caisses AVS les rapports des contrôles d'employeur, en s'acquittant d'une
 indemnité à convenir avec elles.
 2
 
-10
-
-836.1
 Art. 29
 
 Révision des caisses
@@ -626,6 +624,9 @@ Les caisses reconnues au sens de l’article 23 alinéa 1 lettre a demandent
 à la Caisse de compensation compétente pour l’AVS la décision de cotisation personnelle.
 3
 
+11
+
+836.1
 Art. 31a * Allocations
 1
 
@@ -635,9 +636,6 @@ Les articles 4 à 14 sont applicables en matière d’allocations.
 
 Les concours de droit sont réglés à l’article 7 alinéa 1 LAFam.
 
-11
-
-836.1
 2.3 Travailleurs agricoles
 Art. 32
 
@@ -682,25 +680,25 @@ est confié à la Caisse de compensation du canton du Valais qui est indemnisée
 Art. 35
 1
 
-Agriculteurs indépendants
-
 Sont assujettis à la présente loi:
 
 a)
 b)
+
+12
+
+Agriculteurs indépendants
 
 les personnes de condition indépendante, domiciliées en Valais, qui
 vouent dans le canton leur activité principale à l'agriculture;
 les salariés domiciliés en Valais qui exercent dans le canton, à titre
 accessoire, une activité indépendante appréciable dans l'agriculture.
 
+836.1
 L'ordonnance définit les notions d'exploitant agricole, d'activité principale
 et indépendante.
 2
 
-12
-
-836.1
 Art. 36
 
 Allocations complémentaires
@@ -759,15 +757,15 @@ La gestion de la Caisse AFI est confiée à la Caisse de compensation AVS
 du canton du Valais.
 2
 
+13
+
+836.1
 L'organisation, la surveillance et la responsabilité sont réglées par la loi
 d'application de la loi fédérale sur l'assurance-vieillesse et survivants et par
 le règlement concernant la Caisse de compensation du canton du Valais et
 les agences locales AVS.
 3
 
-13
-
-836.1
 La Caisse AFI doit encaisser les contributions et verser les allocations aux
 agriculteurs indépendants.
 4
@@ -905,10 +903,14 @@ c)
 les revenus de la fortune;
 d)
 les dons et legs.
-Le taux de contribution fixé chaque année par le Conseil d'Etat n'excède
-pas 0.2 pour cent des salaires AVS déclarés.
+Le taux de contribution fixé chaque année par le Conseil d'Etat n'est pas
+inférieur à 0,15 pour cent et n'excède pas 0,2 pour cent des salaires AVS
+déclarés. *
 2
 
+16
+
+836.1
 Art. 47
 
 Fonds de réserve
@@ -916,9 +918,6 @@ Fonds de réserve
 Le fonds de réserve légal doit correspondre aux normes fixées dans l'OAFam.
 1
 
-16
-
-836.1
 Art. 48
 
 Gestion
@@ -962,13 +961,13 @@ correspond au 80 pour cent de la différence entre son taux de financement
 et le taux moyen de toutes les caisses, multipliée par la somme de ses salaires.
 5
 
+17
+
+836.1
 6
 
 Le Conseil d'Etat fixe les modalités dans l'ordonnance.
 
-17
-
-836.1
 Art. 50
 
 Gestion
@@ -1478,6 +1477,22 @@ Art. 55 al. 3
 
 introduit
 
+12.03.2020
+
+01.01.2020
+
+Art. 10 al. 2
+
+modifié
+
+12.03.2020
+
+01.01.2020
+
+Art. 46 al. 2
+
+modifié
+
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1488,6 +1503,10 @@ RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
 2018-063
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
 
 23
 
@@ -1557,6 +1576,14 @@ Art. 10
 01.01.2019
 
 titre modifié
+
+Art. 10 al. 2
+
+12.03.2020
+
+01.01.2020
+
+modifié
 
 Art. 10 al. 3
 
@@ -1686,14 +1713,6 @@ Art. 45a
 
 introduit
 
-Art. 45b
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
 RO/AGS 2009 f 34, 308
 | d 36, 324
 BO/Abl. 39/2012,
@@ -1710,6 +1729,8 @@ BO/Abl. 39/2012;
 3/2013
 RO/AGS 2018-062,
 2018-063
+RO/AGS 2020-065,
+2020-066
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1734,8 +1755,6 @@ BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,
 3/2013
-RO/AGS 2018-062,
-2018-063
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1768,20 +1787,36 @@ Modification
 
 Source publication
 
-13.09.2012
+15.06.2018
 
 Entrée en
 vigueur
-01.01.2013
+01.01.2019
 
+Art. 45b
 Art. 46 al. 1, a)
-Art. 46 al. 1, b)
 
-modifié
+introduit
 
 13.09.2012
 
 01.01.2013
+
+modifié
+
+Art. 46 al. 1, b)
+
+13.09.2012
+
+01.01.2013
+
+modifié
+
+Art. 46 al. 2
+
+12.03.2020
+
+01.01.2020
 
 modifié
 
@@ -1809,10 +1844,14 @@ Art. 55 al. 3
 
 introduit
 
+RO/AGS 2018-062,
+2018-063
 BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,
 3/2013
+RO/AGS 2020-065,
+2020-066
 RO/AGS 2018-062,
 2018-063
 BO/Abl. 39/2012,
