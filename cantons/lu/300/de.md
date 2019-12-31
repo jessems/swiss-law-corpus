@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "300"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/300/versions/2882/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/300/versions/3451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10314"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (UeStG)
 
-vom 14.09.1976 (Stand 01.01.2013)
+vom 14.09.1976 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -25,9 +25,11 @@ beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
-###### § 1 Verhältnis zum StGB
+###### § 1 Anwendung von StGB und OBG \*
 
-<sup>1</sup> Die allgemeinen Bestimmungen des StGB finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^2] (StGB) finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung. \*
+
+<sup>2</sup> Das Ordnungsbussengesetz (OBG) vom 18. März 2016[^3] gilt auch für Verfahren in Anwendung des kantonalen Ordnungsbussenrechts. \*
 
 ###### § 2 Vorsatz und Fahrlässigkeit
 
@@ -51,11 +53,11 @@ beschliesst:
 
 ###### § 5 \* Ordnungsbussen
 
-<sup>1</sup> Der Regierungsrat bestimmt, bei welchen geringfügigen Übertretungen die Polizeiorgane Ordnungsbussen erheben dürfen, wenn der Fehlbare damit einverstanden ist.
+<sup>1</sup> Die Luzerner Polizei und die in Spezialerlassen bezeichneten Vollzugsbehörden erheben bei Übertretungen gegen kantonales Recht, auf die das Ordnungsbussenverfahren angewendet wird, die Ordnungsbussen. \*
 
-<sup>2</sup> Er bestimmt, wie hoch die Bussen für die einzelnen Übertretungen sind und welches Verfahren anzuwenden ist. Die Höchstgrenze der Ordnungsbussen entspricht derjenigen des Ordnungsbussengesetzes vom 24. Juni 1970[^2].
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung, für welche geringfügigen Übertretungen gegen kantonales Recht eine Ordnungsbusse erhoben wird und wie hoch die Bussen für die einzelnen Übertretungen sind. \*
 
-<sup>3</sup> Die Ordnungsbussen nach dem Ordnungsbussengesetz bleiben vorbehalten.
+<sup>3</sup> Er bestimmt die für die Erhebung von Ordnungsbussen des eidgenössischen Rechts zuständigen Behörden. \*
 
 # 2 Die einzelnen Übertretungen
 
@@ -63,7 +65,7 @@ beschliesst:
 
 ###### § 6 Vernachlässigung von Aufsicht und Pflege
 
-<sup>1</sup> Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse[^3] bestraft, wenn die Tat nicht unter die Art. 134 und 219 StGB[^4] fällt.
+<sup>1</sup> Wer eine ihm anvertraute hilfsbedürftige Person vernachlässigt, wird mit Busse[^4] bestraft, wenn die Tat nicht unter den Artikel 219 StGB fällt. \*
 
 <sup>2</sup> Der Richter verständigt die Kindes- und Erwachsenenschutzbehörde. \*
 
@@ -257,10 +259,17 @@ G 1976 223
 |---|---|---|---|---|
 | Erlass | 14.09.1976 | 01.01.1977 | Erstfassung | G 1976 223 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
+| § 1 | 09.09.2019 | 01.01.2020 | Titel geändert | G 2019-059 |
+| § 1 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 1 Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 3 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 3 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 4 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 5 | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 19 |
+| § 5 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 5 Abs. 2 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 5 Abs. 3 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 6 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 6 Abs. 2 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 7 | 28.04.2008 | 08.02.2009 | aufgehoben | G 2009 19 |
 | § 8 Abs. 1 | 28.04.2008 | 08.02.2009 | geändert | G 2009 19 |
@@ -296,11 +305,18 @@ G 1976 223
 | 28.04.2008 | 08.02.2009 | § 8 Abs. 1 | geändert | G 2009 19 |
 | 28.04.2008 | 08.02.2009 | § 16 | aufgehoben | G 2009 19 |
 | 13.12.2011 | 01.01.2013 | § 6 Abs. 2 | geändert | G 2012 45 |
+| 09.09.2019 | 01.01.2020 | § 1 | Titel geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 5 Abs. 3 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 6 Abs. 1 | geändert | G 2019-059 |
 
 [^1]: GR 1976 172
-[^2]: SR 741.03
-[^3]: Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde in den §§ 6–13, 15, 17, 18, 20–26, 29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-[^4]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: SR 311.0.
+[^3]: SR 314.1 (AS 2017 6559). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde in den §§ 6–13, 15, 17, 18, 20–26, 29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
 [^5]: G XII 290
 [^6]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
 [^7]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
