@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "935.110"
 title: "Tourismusförderungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/2614/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/858"
 format: "pdf"
 ---
@@ -13,33 +13,232 @@ Kanton Appenzell Innerrhoden
 
 935.110
 
-Tourismusförderungsverordnung *
+Tourismusförderungsverordnung
 (TFV)
-vom 13. September 1999 (Stand 1. Januar 2017)
+vom 21. Oktober 2019 (Stand 1. Januar 2020)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art 19 des Tourismusförderungsgesetzes vom 25. April 1999
-(TFG), *
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
+1872 und in Ausführung des Tourismusförderungsgesetzes (TFG) vom 28.
+April 2019,
 beschliesst:
-Art. 1 *
+
+I. Allgemeines
+Art. 1
 1
 
-Grundsatz
+Grundsätze
 
-Diese Verordnung regelt die Höhe der Beiträge (exkl. allfällige MWST):
+Die Standeskommission übt die Aufsicht über die Tourismusförderung aus.
+
+Zuständig für den Vollzug ist das Volkswirtschaftsdepartement. Es erstattet
+der Standeskommission jährlich Bericht.
+2
+
+Das Departement kann regionalen, nationalen und internationalen Tourismusorganisationen sowie Organisationen mit tourismusrelevantem Zweck
+als Mitglied beitreten.
+3
+
+In dieser Verordnung aufgeführte Beiträge verstehen sich ohne allfällige
+Mehrwertsteuer.
+4
+
+Art. 2
+
+Personen- und Objektdaten
+
+Zur Erhebung der für die Abgaben relevanten Personen- und Objektdaten
+kann die zuständige Stelle zudem die Daten der kantonalen Liegenschaftssoftware abfragen und verwenden.
+1
+
+Art. 3
+
+Fonds für die Tourismusförderung
+
+Die Standeskommission regelt das Verfahren der Finanzierung des Fonds
+und entscheidet über die Mittelverwendung.
+1
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+935.110
+
+Kanton Appenzell Innerrhoden
+
+Beitragsgesuche sind schriftlich und begründet beim Departement einzureichen.
+2
+
+Beiträge können zurückgefordert werden, insbesondere wenn Auflagen
+und Bedingungen nicht eingehalten werden.
+3
+
+II. Kurtaxe
+Art. 4
+1
+
+Die Kurtaxe beträgt je Übernachtung:
 
 a)
 b)
 
-der Beherbergungsbetriebe und der Gastwirtschaftsbetriebe;
-der übrigen am Tourismus interessierten Unternehmen und Betriebe
-im Sinne von Art. 13 TFG.
+2
 
-Art. 2 *
+in der Hotellerie und in Ferienhäusern, Ferienwohnungen und Gästezimmern
+auf Campingplätzen und in den übrigen Übernachtungsmöglichkeiten wie Gruppenunterkünften und Alphütten
 
-Höhe der Beiträge der Beherbergungsbetriebe
+Fr. 2.50
+Fr. 2.50
 
-Es werden pro Person (ab vollendetem 16. Altersjahr) und Nacht folgende
-Beiträge erhoben:
+Die Jahrespauschale beträgt für:
+
+a)
+b)
+c)
+d)
+
+Art. 5
+1
+
+Höhe der Kurtaxe
+
+Ferienhäuser und -wohnungen pro Quadratmeter Nettowohnfläche
+Wohnwagen, -mobile, Zelte und dergleichen, die länger
+als drei Monate ab- oder aufgestellt sind pro Standplatz
+Alphütten
+übrige Unterkünfte wie Gruppenunterkünfte pro Schlafplatz
+
+Fr. 4.-Fr. 120.-Fr. 90.-Fr. 20.--
+
+Ausnahmen
+
+Zusätzlich zu den gesetzlichen Ausnahmen sind von der Kurtaxe befreit:
+
+a)
+b)
+Art. 6
+
+Angehörige der Armee, des Zivilschutzes oder eines Polizeikorps, die
+sich im Dienst befinden;
+Teilnehmende von Schulausflügen oder -lagern.
+Fälligkeit
+
+Die vom Beherbergenden einzuziehenden Kurtaxen werden am Tag der
+Abreise des Gastes fällig.
+1
+
+2
+
+2
+
+Die Jahrespauschalen werden 30 Tage nach dem Rechnungsdatum fällig.
+
+Kanton Appenzell Innerrhoden
+
+935.110
+
+III. Tourismusförderungsabgabe
+Art. 7
+1
+
+Grundsatz
+
+Die Tourismusförderungsabgabe wird für jedes Kalenderjahr erhoben.
+
+Bezahlte Tourismusförderungsabgaben werden bei Einstellung der Betriebstätigkeit weder ganz noch teilweise zurückerstattet.
+2
+
+Die Tourismusförderungsabgabe wird 30 Tage nach dem Rechnungsdatum fällig.
+3
+
+Art. 8
+
+Abgabepflichtige Personen
+
+Abgabepflichtige Personen, die vom Tourismus profitieren, sind insbesondere:
+1
+
+a)
+b)
+c)
+d)
+e)
+
+Beherbergungsbetriebe und andere Anbietende von entgeltlichen
+Übernachtungsmöglichkeiten;
+Restaurants, Bars, Unterhaltungslokale;
+Seil-, Bergbahn- und Skiliftunternehmen;
+Handels-, Gewerbe- und Dienstleistungsbetriebe;
+Sport- und Freizeitanbietende.
+
+Art. 9
+
+Höhe bei Gastgewerbe sowie Seil- und Bergbahnen
+
+Patent- oder bewilligungspflichtige Betriebe gemäss kantonaler Gastgewerbegesetzgebung leisten die Tourismusförderungsabgabe:
+1
+
+a)
+b)
+
+für Restaurantsitzplätze pro Sitzplatz
+für Saal-, Gartensitzplätze pro Sitzplatz
+
+Fr. 5.-Fr. 3.--
+
+Für Seil- und Bergbahnen beträgt die Abgabe Fr. 0.02 pro transportierten
+Fahrgast.
+2
+
+Art. 10
+
+Höhe für Ferienhäuser und -wohnungen
+
+Der Nutzen aus dem Tourismus für das entgeltliche Anbieten von Übernachtungsmöglichkeiten in Ferienhäusern oder Ferienwohnungen bemisst
+sich nach der Anzahl Quadratmeter der Nettowohnfläche. Die Abgabe wird
+als Pauschale erhoben und beträgt
+1
+
+a)
+b)
+
+bis 90m² Nettowohnfläche
+für mehr als 90m² Nettowohnfläche
+
+Fr. 100.-Fr. 200.-3
+
+935.110
+
+Kanton Appenzell Innerrhoden
+
+Die Abgabe für die übrigen Übernachtungsmöglichkeiten, wie Gästezimmer, Alphütten, Gruppenunterkünfte oder Wohnwagen wird als Pauschale
+erhoben und beträgt Fr. 100.-- pro Objekt.
+2
+
+Art. 11
+
+Höhe bei übrigen Abgabepflichtigen
+
+Für die Bemessung des Nutzens, den eine übrige, abgabepflichtige Person
+direkt oder indirekt aus dem Tourismus zieht, gelten folgende Kriterien:
+1
+
+a)
+b)
+c)
+
+Anteil der tourismusrelevanten Produkte oder Dienstleistungen am
+Gesamtsortiment und Umsatz;
+Anzahl der tourismusrelevanten Vollzeitstellen des Vorjahrs;
+Tourismusrelevanz des Standorts.
+
+Die Beitragshöhe ergibt sich aus der Summe der Punkte für die drei Kriterien gemäss Anhang, multipliziert mit Fr. 25.--.
+2
+
+Art. 12
+
+Ausnahmen
+
+Zusätzlich zu den gesetzlichen Ausnahmen sind von der Tourismusförderungsabgabe befreit:
 1
 
 a)
@@ -49,147 +248,79 @@ d)
 e)
 f)
 
-Hotelbetriebe:
-Touristenlager in Ferienheimen, Herbergen, öffentlichen Unterkünften und Berghütten:
-Parahotelleriebetriebe:
-Klubhäuser, Klubhütten und andere Beherbergungsbetriebe:
-Campingplätze:
-andere entgeltliche Übernachtungsmöglichkeiten (wie
-z.B. Senn- und Alphütten etc.):
-
-Fr. 2.70
-Fr. 1.70
-Fr. 2.70
-Fr. 1.70
-Fr. 1.70
-Fr. 1.70
-
-Inhaber, Eigentümer oder Dauermieter von Parahotelleriebetrieben, Campingplätzen, Klubhäusern, Klubhütten und anderen Beherbergungsbetrieben
-entrichten nachfolgende Pauschalen. In den Pauschalen inbegriffen sind nur
-Familienangehörige, Personal und unentgeltlich beherbergte Gäste:
-2
-
-a)
-
-Ferienhaus, Ferienwohnung:
-1.
-Grundtaxe bis und mit 5 Betten:
-
-Fr. 160.-1
-
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-935.110
-
-b)
-c)
-
-Kanton Appenzell Innerrhoden
-
-2.
-Zuschlag für jedes weitere Bett:
-Ferien- sowie Senn- und Alphütten
-Abgestellte Wohnwagen, Zelte usw. auf öffentlichen
-oder privaten Campingplätzen
-
-Art. 3 *
-
-Fr. 25.-Fr. 90.-Fr. 120.--
-
-Höhe der Beiträge der Gastwirtschaftsbetriebe
-
-Für die Gastwirtschaftsbetriebe werden Beiträge nach Anzahl Sitzplätzen
-(getrennt nach Restaurantsitzplätzen und Saal-/Gartensitzplätzen) erhoben:
-1
-
-a)
-b)
-Art. 4
-
-Restaurantsitzplätze:
-Saal- / Gartensitzplätze:
-
-Fr. 4.-Fr. 3.--
-
-Beiträge der Unternehmen und Betriebe *
-
-Die Höhe der Beiträge der Unternehmen und Betriebe im Sinne von Art. 13
-TFG richtet sich nach dem Nutzen aus dem Tourismus.
-1
-
-2
-
-Für die Beurteilung des Nutzens gelten folgende Kriterien:
-
-a)
-b)
-c)
-
-der Anteil der tourismusrelevanten Produkte und Dienstleistungen am
-Gesamtsortiment und Umsatz (doppelt gewichtet);
-die Anzahl der tourismusrelevanten Arbeitsplätze (einfach gewichtet);
-die Tourismusrelevanz des Standorts (einfach gewichtet).
-
-3
-
-Der Bestimmung der Beitragshöhe dient die Tabelle im Anhang.
-
 4
 
-Der Mindestbeitrag beträgt Fr. 100.--, der Maximalbeitrag Fr. 1'000. --.
-
-Als Unternehmen und Betriebe im Sinne von Art. 13 TFG gelten insbesondere: Ärzte, Ausflugsbahnen, Apotheken, Architekturbüros, Banken, Bauhaupt- und Nebengewerbe, Coiffeur- und Kosmetikgeschäfte, Detailhandel,
-Drogerien, Druckereien, Fahrrad- und Motorradhandel, Galerien, Garagen,
-Ingenieurbüros, Möbel- und Kunsthandwerk, Rechtsanwälte, Transportgewerbe, Treuhandbüros, Versicherungsgewerbe, Werbe- und Grafikateliers,
-Zulieferbetriebe des Gastgewerbes etc. *
-5
-
-Art. 5
-
-Freiwillige Beiträge
-
-Öffentliche Institutionen, Beherbergungs- und Gastwirtschaftsbetriebe, Unternehmen und Private können freiwillige Beiträge leisten.
-1
-
-2
+abgabepflichtige Personen für das erste Geschäftsjahr (Ende des
+ersten Kalenderjahrs);
+gemäss kantonaler Gastgewerbegesetzgebung bewilligungspflichtige
+Festwirtschaften, die höchstens 7 Tage pro Kalenderjahr geöffnet
+sind, sowie Vereinswirtschaften;
+aufgelöste juristische Personen, die ihre Firma mit dem Zusatz „in Liquidation“ führen;
+Non-Profit-Organisationen;
+Anbietende von entgeltlichen Übernachtungsmöglichkeiten, wenn für
+das betreffende Objekt eine Jahrespauschale gemäss Art. 7 Abs. 2
+TFG bezahlt wird;
+Immobiliengesellschaften, sofern ihr Zweck darin besteht, die Liegenschaften der mit ihr verbundenen Unternehmen zu verwalten.
 
 Kanton Appenzell Innerrhoden
-Art. 6
 
 935.110
 
-Befreiung von der Beitragspflicht
+IV. Schlussbestimmungen
+Art. 13
 
-In Sonderfällen entscheidet auf Gesuch hin die Standeskommission über
-eine teilweise oder gänzliche Beitragsbefreiung.
+Verjährung
+
+Für die Veranlagungs- und Bezugsverjährung der Kurtaxe und der Tourismusförderungsabgabe gelten sinngemäss die Bestimmungen der kantonalen Steuergesetzgebung.
+1
+
+Art. 14
+
+Erlass
+
+Das Gesuch um Erlass von der Bezahlung der Abgabe oder um Befreiung
+von der Abgabepflicht ist schriftlich und begründet bei der zuständigen Stelle
+einzureichen.
 1
 
 2
 
-Von der Beitragsleistung nach Art. 12 Abs. 1 TFG sind befreit: *
+Zuständig für den Entscheid ist das Departement.
 
-a)
-b)
-c)
+Art. 15
 
-Kinder unter 16 Jahren;
-Angehörige der Armee und des Zivilschutzes, die sich im Dienst befinden;
-Schulen bei Schulausflügen in Begleitung von Lehrkräften.
+Rechtsschutz und Strafbestimmungen
 
-Art. 7 *
+1
 
-…
+Das Departement ist Einspracheinstanz gegen Veranlagungsverfügungen.
 
-Art. 8
+2
+
+Es stellt Strafantrag in den im Gesetz vorgesehenen Fällen.
+
+Art. 16
+
+Aufhebung bisherigen Rechts
+
+Die Tourismusförderungsverordnung vom 13. September 1999 wird unter
+Vorbehalt von Abs. 2 aufgehoben.
+1
+
+Abgabe, Höhe, Veranlagung und Bezug für die Zeit vor Inkrafttreten des
+Gesetzes und dieser Verordnung bestimmen sich nach bisherigem Recht.
+2
+
+Art. 17
 
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat zusammen
-mit dem Gesetz über die Förderung des Tourismus vom 25. April 1999 am
-1. Januar 2000 in Kraft.
+mit dem Tourismusförderungsgesetz vom 28. April 2019 am 1. Januar 2020
+in Kraft.
 1
 
-3
+5
 
 935.110
 
@@ -206,117 +337,17 @@ Element
 
 cGS Publikation
 
-13.09.1999
+21.10.2019
 
-01.01.2000
+01.01.2020
 
 Erlass
 
 Erstfassung
 
--
+2019-37
 
-25.10.2004
-
-25.10.2004
-
-Erlasstitel
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Ingress
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 2
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 3
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 4
-
-Titel geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 4 Abs. 5
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 7
-
-aufgehoben
-
--
-
-20.06.2016
-
-01.01.2017
-
-Art. 1
-
-geändert
-
--
-
-20.06.2016
-
-01.01.2017
-
-Art. 2
-
-geändert
-
--
-
-20.06.2017
-
-01.01.2017
-
-Art. 6 Abs. 2
-
-geändert
-
--
-
-4
+6
 
 935.110
 
@@ -335,127 +366,24 @@ cGS Publikation
 
 Erlass
 
-13.09.1999
+21.10.2019
 
-01.01.2000
+01.01.2020
 
 Erstfassung
 
--
+2019-37
 
-Erlasstitel
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Ingress
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 1
-
-20.06.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 2
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 2
-
-20.06.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 3
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 4
-
-25.10.2004
-
-25.10.2004
-
-Titel geändert
-
--
-
-Art. 4 Abs. 5
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 6 Abs. 2
-
-20.06.2017
-
-01.01.2017
-
-geändert
-
--
-
-Art. 7
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-5
+7
 
 935.110-A1
 
 Kanton Appenzell Innerrhoden
 
-Anhang 1: Bemessung des Nutzens aus dem
-Tourismus für Unternehmen und Betriebe im
-Sinne von Art. 13 TFG
-(Stand 1. Januar 2000)
+Anhang: Bemessung Nutzen aus dem
+Tourismus gemäss Art. 11 TFV
 
-Anteil der tourismusrelevanten Produkte und Dienstleistungen am
-Gesamt-sortiment und Umsatz
+Anteil der tourismusrelevanten Produkte und Dienstleistungen am Gesamtsortiment und Umsatz
 bis 1/3
 2
 
@@ -479,7 +407,7 @@ bis 1/3
 
 20
 
-Anzahl der tourismusrelevanten Arbeitsplätze
+Anzahl der tourismusrelevanten Vollzeitstellen des Vorjahres
 bis 3
 1
 
@@ -528,7 +456,7 @@ günstig
 10
 
 Die zutreffenden Werte sind anzukreuzen. Die Summe dieser Werte ergibt
-eine Gesamtpunktzahl. Der zu leistende Beitrag beträgt Fr. 25.-- mal die
-Anzahl Punkte.
+eine Gesamtpunktzahl. Die zu leistende Abgabe beträgt Fr. 25.-- multipliziert
+mit der Gesamtpunktzahl.
 
 1
