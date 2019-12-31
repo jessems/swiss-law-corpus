@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/1938/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/193688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Schulgeld
-Vom 16. Dezember 1985 (Stand 1. Januar 2017)
+Vom 16. Dezember 1985 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 52 Abs. 4 und § 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1),
@@ -21,12 +21,10 @@ beschliesst:
 § 1
 1
 Das Schulgeld berechnet sich aus einem Anlage- und einem Betriebskostenanteil
-sowie aus einem Anteil an den Kosten für den Personalaufwand gemäss Dekret über
-die Beteiligung am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005 2). Anlage- und Betriebskostenanteil dürfen drei Viertel des gemäss den nachstehenden Bestimmungen berechneten
-Maximalansatzes nicht unterschreiten. *
+sowie einem Anteil an den Kosten für den Personalaufwand für die Schulleitung. Anlage- und Betriebskostenanteil dürfen drei Viertel des gemäss den nachstehenden Bestimmungen berechneten Maximalansatzes nicht unterschreiten. *
 2
-Für die Musikalische Grundschulung und die Musikschulen der Gemeinden werden spezielle Schulgelder nach dem Durchschnittskostenprinzip der Betriebskosten
-berechnet.
+Für die Musikschulen der Gemeinden werden spezielle Schulgelder nach dem
+Durchschnittskostenprinzip der Betriebskosten berechnet. *
 3
 …*
 § 2
@@ -38,22 +36,19 @@ Die Berechnung der Schulgelder erfolgt jährlich auf Grund der Erfolgsrechnung
 der Einwohnergemeinde im Basisjahr. *
 2
 Das Basisjahr ist das zweite dem Zahlungsjahr vorausgehende Jahr.
+3
+Im Zahlungsjahr werden die Schulgelder den Gemeinden auf Grund der Schülerzahl des abgelaufenen oder laufenden Schuljahres in Rechnung gestellt.
 
 1)
-2)
 
 SAR 401.100
-SAR 411.250
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 11 S. 651
+Bd. 11 S. 651
 
 1
 
 403.151
-3
-
-Im Zahlungsjahr werden die Schulgelder den Gemeinden auf Grund der Schülerzahl des abgelaufenen oder laufenden Schuljahres in Rechnung gestellt.
 § 4
 1
 Der Anlagekostenanteil berechnet sich wie folgt:
@@ -90,10 +85,13 @@ Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Netto
 5
 Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss
 Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein,
-als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der In vestitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung)
+als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung)
 vom 19. September 2012 1). Entsprechende Einnahmen sind in Abzug zu bringen,
 und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. *
-
+§ 5
+1
+Der Betriebskostenanteil berechnet sich aus dem Nettoaufwand, geteilt durch die
+Anzahl Schülerinnen und Schüler aller oder der betreffenden Schulstufen. *
 1)
 
 2
@@ -101,17 +99,15 @@ und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. *
 SAR 617.113
 
 403.151
-§ 5
-1
-Der Betriebskostenanteil berechnet sich aus dem Nettoaufwand, geteilt durch die
-Anzahl Schülerinnen und Schüler aller oder der betreffenden Schulstufen. *
 2
-Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die
-Schulverwaltung, abzüglich der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. *
+
+Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb gemäss Lehrplan, die Schulanlagen und die Schulverwaltung, abzüglich der
+Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder,
+Benützungsgebühren und Abschreibungen. *
 § 5a *
 1
-Der Gemeindeanteil an den Kosten des Personalaufwands für Lehrpersonen und
-Schulleitungen wird gemäss Gemeindebeteiligungsdekret auf die Schulträger verteilt.
+Der Gemeindeanteil an den Kosten des Personalaufwands für Schulleitungen wird
+gemäss Gemeindebeteiligungsdekret auf die Schulträger verteilt. *
 2
 Die Schulträger belasten ihren Gemeindeanteil ohne Anrechnung einer Standortgunst und getrennt von den übrigen Schulgeldern den Wohngemeinden der Schülerinnen und Schüler.
 3
@@ -166,6 +162,10 @@ Beschluss
 18.03.2015
 18.03.2015
 14.09.2016
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
 
 4
 
@@ -194,6 +194,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 1 Abs. 3
@@ -220,6 +224,10 @@ Element
 § 5 Abs. 1
 § 5 Abs. 2
 § 4 Abs. 3bis
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 5 Abs. 2
+§ 5a Abs. 1
 
 Änderung
 aufgehoben
@@ -246,38 +254,48 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
-AGS Bd. 12 S. 731
-AGS Bd. 12 S. 731
-AGS Bd. 13 S. 233
-AGS 1998 S. 155
-AGS 1998 S.155
-AGS 1998 S.155
-AGS 1998 S.155
-AGS 1998 S. 155
-AGS 1998 S. 155
-AGS 2005 S. 697
-AGS 2005 S. 697
-AGS 2008 S. 463
-AGS 2013/7-3
-AGS 2013/7-3
-AGS 2013/7-3
-AGS 2013/7-3
-AGS 2013/1-17
-AGS 2015/5-1
-AGS 2015/5-1
-AGS 2015/5-1
-AGS 2015/5-1
-AGS 2015/5-1
-AGS 2015/5-1
-AGS 2016/6-7
+Bd. 12 S. 731
+Bd. 12 S. 731
+Bd. 13 S. 233
+1998 S. 155
+1998 S.155
+1998 S.155
+1998 S.155
+1998 S. 155
+1998 S. 155
+2005 S. 697
+2005 S. 697
+2008 S. 463
+2013/7-03
+2013/7-03
+2013/7-03
+2013/7-03
+2013/1-17
+2015/5-01
+2015/5-01
+2015/5-01
+2015/5-01
+2015/5-01
+2015/5-01
+2016/6-07
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
 
 403.151
 
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 1
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 1 Abs. 3
 § 2 Abs. 1
 § 3 Abs. 1
@@ -298,12 +316,16 @@ Element
 § 5 Abs. 2
 § 5 Abs. 2
 § 5 Abs. 2
+§ 5 Abs. 2
 § 5a
+§ 5a Abs. 1
 §6
 § 6 Abs. 2
 
 Beschluss
 16.11.2005
+20.03.2019
+20.03.2019
 19.12.1988
 19.09.2012
 08.04.1998
@@ -324,12 +346,16 @@ Beschluss
 19.09.2012
 05.12.2012
 18.03.2015
+20.03.2019
 16.11.2005
+20.03.2019
 19.12.1988
 21.05.2008
 
 Inkrafttreten
 01.01.2006
+01.01.2020
+01.01.2020
 01.01.1989
 01.01.2014
 30.06.1998
@@ -350,12 +376,16 @@ Inkrafttreten
 01.01.2014
 01.08.2013
 01.01.2016
+01.01.2020
 01.01.2006
+01.01.2020
 01.01.1989
 01.01.2009
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -376,34 +406,40 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 totalrevidiert
 geändert
 
 AGS Fundstelle
-AGS 2005 S. 697
-AGS Bd. 12 S. 731
-AGS 2013/7-3
-AGS 1998 S. 155
-AGS 2013/7-3
-AGS 1998 S.155
-AGS 2015/5-1
-AGS 2015/5-1
-AGS 1998 S.155
-AGS 2015/5-1
-AGS 1998 S.155
-AGS 1998 S. 155
-AGS 2015/5-1
-AGS 2016/6-7
-AGS Bd. 13 S. 233
-AGS 2013/7-3
-AGS 1998 S. 155
-AGS 2015/5-1
-AGS 2013/7-3
-AGS 2013/1-17
-AGS 2015/5-1
-AGS 2005 S. 697
-AGS Bd. 12 S. 731
-AGS 2008 S. 463
+2005 S. 697
+2019/6-01
+2019/6-01
+Bd. 12 S. 731
+2013/7-03
+1998 S. 155
+2013/7-03
+1998 S.155
+2015/5-01
+2015/5-01
+1998 S.155
+2015/5-01
+1998 S.155
+1998 S. 155
+2015/5-01
+2016/6-07
+Bd. 13 S. 233
+2013/7-03
+1998 S. 155
+2015/5-01
+2013/7-03
+2013/1-17
+2015/5-01
+2019/6-01
+2005 S. 697
+2019/6-01
+Bd. 12 S. 731
+2008 S. 463
 
 5
