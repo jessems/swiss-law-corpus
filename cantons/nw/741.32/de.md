@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "741.32"
-title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2019"
+title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2020"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/69121/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/183096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13504"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 741.32
 Verordnung
 zur Begrenzung der anrechenbaren Pflegeheimkosten
-im Bereich der Ergänzungsleistungen für das Jahr 2019
-vom 4. Dezember 20181
+im Bereich der Ergänzungsleistungen für das Jahr 2020
+vom 3. Dezember 20191
 
 Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 4
@@ -30,25 +30,25 @@ des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und 
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Dezember 2017 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das
-Jahr 20184 wird aufgehoben.
+Die Verordnung vom 4. Dezember 2018 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das
+Jahr 20194 wird aufgehoben.
 §3
 
 Inkrafttreten
 
-Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den
-Bund1 am 1. Januar 2019 in Kraft.
+Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund
+am 1. Januar 2020 in Kraft.
 ___________________
 1
 
-A 2018, 2116; vom Bund genehmigt am 3. Mai 2019
+A 2019, 2123; vom Bund genehmigt am 11. Februar 2020
 NG 741.3
 3
 SR 831.30
 4
-A 2017, 2233
+A 2018, 2116
 2
 
-Stand: 1. Juni 2019
+Stand: 1. März 2020
 
 1
