@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "191"
 title: "Kirchengesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/191/versions/2415/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/191/versions/2547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2936"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kirchengesetz \*
 
-Vom 03.04.1950 (Stand 01.01.2015)
+Vom 03.04.1950 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -84,9 +84,9 @@ beschliesst:[^2]
 
 ###### § 6
 
-<sup>1</sup> In den Verfassungen der Landeskirchen sind die einzelnen Kirchgemeinden zu bezeichnen. Diese haben ebenfalls öffentlich-rechtliche Persönlichkeit.
+<sup>1</sup> Die Landeskirchen legen in ihren Kirchenverfassungen den innerkirchlichen Erlass fest, der ihre Gliederung in Kirchgemeinden regelt. \*
 
-<sup>2</sup> Zusammenlegung oder Trennung einzelner Kirchgemeinden können nur auf dem Wege von Verfassungsänderungen vorgenommen werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Den Landeskirchen ist es freigestellt, Diasporagemeinden innerhalb des Kantonsgebietes in ihren Verband aufzunehmen.
 
@@ -146,6 +146,14 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Kanton kann an die Landeskirchen zusätzliche Beiträge für besondere kirchliche Aufgaben leisten.
 
+###### § 8e \* Anteil der Landeskirchen an der direkten Bundessteuer
+
+<sup>1</sup> Vom Kantonsanteil an der direkten Bundessteuer gemäss Art. 196 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990[^5] über die direkte Bundessteuer (Bundessteueranteil) erhalten die 3 kantonalen Landeskirchen 0,6 %.
+
+<sup>2</sup> Der Anteil der einzelnen Landeskirchen richtet sich nach dem Verhältnis ihrer Kirchenglieder zur Anzahl Kirchenglieder aller Landeskirchen des Kantons. Massgebend für die Anzahl Kirchenglieder sind die Zahlen der kantonalen Bevölkerungsstatistik per Ende September des der Auszahlung vorangehenden Jahres.
+
+<sup>3</sup> Die Auszahlung an die Landeskirchen erfolgt jeweils quartalsweise durch die kantonale Steuerverwaltung. Die 1. Auszahlung findet im 2. Quartal 2020, gestützt auf die Abrechnung für den Bundessteueranteil (Generalausweis) des1. Quartals 2020, statt.
+
 ###### § 9
 
 <sup>1</sup> Die Kirchen verwalten ihr Vermögen selbständig unter der Oberaufsicht des Regierungsrates. Das Kirchenvermögen darf zu keinen anderen Zwecken als denjenigen, die die betreffende Kirche verfolgt, verwendet werden.
@@ -190,7 +198,7 @@ beschliesst:[^2]
 
 ###### § 15
 
-<sup>1</sup> Der Landrat bestimmt im Falle der Annahme des Gesetzes durch das Volk den Tag des In-Kraft-Tretens.[^5]
+<sup>1</sup> Der Landrat bestimmt im Falle der Annahme des Gesetzes durch das Volk den Tag des In-Kraft-Tretens.[^6]
 
 <sup>2</sup> ... \*
 
@@ -214,7 +222,7 @@ GS 20.131
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5488)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6388)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -253,6 +261,11 @@ GS 20.131
 | 07.02.2013 | 01.05.2013 | § 19 | eingefügt | GS 38.112 |
 | 13.02.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 06.06.2019 | 01.01.2020 | § 8e | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.075 |
+| 12.09.2019 | 01.01.2020 | § 6 Abs. 1 | geändert | GS 2019.069 |
+| 12.09.2019 | 01.01.2020 | § 6 Abs. 2 | aufgehoben | GS 2019.069 |
+| 12.09.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -267,6 +280,8 @@ GS 20.131
 | § 1c | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 1d | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 2 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 6 Abs. 1 | 12.09.2019 | 01.01.2020 | geändert | GS 2019.069 |
+| § 6 Abs. 2 | 12.09.2019 | 01.01.2020 | aufgehoben | GS 2019.069 |
 | § 7 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | Titel 3 | 09.03.1989 | 01.01.1991 | geändert | GS 30.77 |
 | § 8 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
@@ -277,6 +292,7 @@ GS 20.131
 | § 8b Abs. 4 | 07.02.2013 | 01.05.2013 | eingefügt | GS 38.112 |
 | § 8c | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 8d | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
+| § 8e | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 9 Abs. 2 | 08.06.2006 | 01.01.2007 | geändert | GS 35.997 |
 | § 9 Abs. 3 | 08.06.2006 | 01.01.2007 | geändert | GS 35.997 |
 | § 9 Abs. 4 | 08.06.2006 | 01.01.2007 | eingefügt | GS 35.997 |
@@ -291,9 +307,12 @@ GS 20.131
 | § 18 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 19 | 07.02.2013 | 01.05.2013 | eingefügt | GS 38.112 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
+| Anhang 1 | 06.06.2019 | 01.01.2020 | Inhalt geändert | GS 2019.075 |
+| Anhang 1 | 12.09.2019 | 01.01.2020 | Inhalt geändert | GS 2019.069 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 25. Juni 1950 angenommen.
 [^3]: SGS 191.11
 [^4]: SGS 191.12
-[^5]: In Kraft seit 1. Januar 1951.
+[^5]: SR 642.11
+[^6]: In Kraft seit 1. Januar 1951.
