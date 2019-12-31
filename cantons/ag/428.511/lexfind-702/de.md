@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2678/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2019)
+Vom 08.11.2006 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ###### § 11 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Die fachkundige Leitung im Sinne von § 5 Abs. 1 lit. a des Betreuungsgesetzes gilt als sichergestellt, wenn die für die Leitung der Einrichtung vorgesehenen Personen dazu fachlich qualifiziert sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. Die Bewilligungserteilung an eine natürliche Person setzt voraus, dass diese die Einrichtung persönlich leitet.
+<sup>1</sup> Die fachkundige Leitung gemäss § 5 Abs. 1 lit. a Betreuungsgesetz gilt als sichergestellt, wenn die für die Leitung der Einrichtung vorgesehenen Personen dazu fachlich qualifiziert sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. \*
 
 <sup>2</sup> Bestand und Ausbildung des Personals müssen dergestalt sein, dass die fachlich angemessene, dem jeweiligen Zweck entsprechende Leistungserbringung gewährleistet ist.
 
@@ -125,17 +125,18 @@ beschliesst:
 
 ###### § 14 Organisation
 
-<sup>1</sup> Die Einrichtungen erstellen ein Leitbild, ein Leistungs- und ein Strukturkonzept. Sie bilden integraler Bestandteil des Rahmenvertrags.
+<sup>1</sup> Die Einrichtungen erstellen ein Strategie-, ein Leistungs- und ein Strukturkonzept. Sie bilden integralen Bestandteil des Rahmenvertrags. \*
 
 <sup>2</sup> Die privatrechtlichen Trägerschaften von Einrichtungen sind im Handelsregister einzutragen. \*
 
-###### § 15 Leitbild
+###### § 15 Strategiekonzept \*
 
-<sup>1</sup> Das Leitbild beschreibt
+<sup>1</sup> Das Strategiekonzept beschreibt für die aktuelle Situation und einen Zeithorizont von 8 bis 12 Jahren \*
 
 - a) das Leistungsangebot,
 - b) Ziel und Zweck des Angebots,
-- c) die fachlichen Grundhaltungen bezüglich Leistungserbringung.
+- c) \* die fachlichen Grundhaltungen bezüglich Leistungserbringung,
+- d) \* die Nutzung der Infrastruktur.
 
 ###### § 16 Leistungskonzept
 
@@ -144,7 +145,7 @@ beschliesst:
 - a) die Beschreibung der Leistungen,
 - b) die Adressaten der Leistungen,
 - c) das Einzugsgebiet,
-- d) die Wirkungsziele der einzelnen Leistungsbereiche.
+- d) \* …
 
 ###### § 17 Strukturkonzept
 
@@ -157,13 +158,24 @@ beschliesst:
 
 <sup>2</sup> In begründeten Fällen kann das Departement Bildung, Kultur und Sport Einrichtungen von der Erstellung des Strukturkonzepts oder einzelner Bestandteile davon befreien.
 
-###### § 18 Entwicklung und Sicherung der Qualität
+###### § 18 Qualitätsstandards \*
 
-<sup>1</sup> Zur Entwicklung und Sicherung der Qualität definieren die Einrichtungen zu den Wirkungszielen gemäss Leistungskonzept sowie zu den Entwicklungsschwerpunkten gemäss Leistungsvertrag überprüfbare Qualitätsziele mit entsprechenden Standards. \*
+<sup>1</sup> In der Leistungsvereinbarung gemäss § 19 Betreuungsgesetz werden Qualitätsstandards sowie überprüfbare Qualitätsindikatoren in den folgenden Bereichen vereinbart: \*
+
+- a) \* Grundlagen,
+- b) \* Infrastruktur,
+- c) \* Leitung und Personal,
+- d) \* betreute Personen.
+
+<sup>2</sup> Die Einrichtungen können im Leistungskonzept weitere Qualitätsstandards sowie überprüfbare Qualitätsindikatoren definieren. \*
+
+<sup>3</sup> Die Einrichtungen sind verpflichtet, die Erfüllung der Qualitätsstandards gemäss Absatz 1 mindestens alle vier Jahre durch eine externe Auditgesellschaft überprüfen zu lassen. Der Auditbericht ist unverzüglich an das Departement weiterzuleiten. Die Durchführung des externen Audits richtet sich nach den Vorgaben des Departements. \*
 
 ###### § 19 Bau und Räumlichkeiten
 
 <sup>1</sup> Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die Umgebung der Einrichtung haben den besonderen Bedürfnissen der aufzunehmenden Menschen zu entsprechen.
+
+<sup>2</sup> Vor dem Kauf oder der Anmietung von Räumlichkeiten ist die Genehmigung des Departements Bildung, Kultur und Sport einzuholen. Für Bauvorhaben gelten die §§ 40–46. \*
 
 ###### § 20 Rechnungsführung und Jahresrechnung
 
@@ -192,27 +204,20 @@ beschliesst:
 
 - a)
   -  bei Betriebsbewilligungsgesuchen: Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
-  -  bei Anerkennungsgesuchen: Leitbild, Leistungs- und Strukturkonzept sowie den Handelsregisterauszug bei privatrechtlichen Trägerschaften,
+  -  bei Anerkennungsgesuchen: Strategie-, Leistungs- und Strukturkonzept sowie Handelsregisterauszug bei privatrechtlichen Trägerschaften,
 - b) Statuten oder Stiftungsurkunde der Trägerschaft und Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
 - c) \* Personalien und Qualifikation der Leiterin oder des Leiters der Einrichtung und bei Betriebsbewilligungsgesuchen einen Strafregisterauszug,
 - d) Stellenplan,
-- e) Musterarbeitsvertrag für Mitarbeitende,
-- f) Mustervertrag eines Betreuungs- und Pensionsvertrags bei stationären Einrichtungen beziehungsweise eines Arbeitsvertrags bei Werkstätten,
+- e) \* …
+- f) \* …
 - g) aktuelles Budget und Finanzplan für die nächsten drei Jahre,
-- h) Angaben über Gebäude und Ausstattung sowie Nutzung der Räumlichkeiten.
+- h) \* …
 
 <sup>2</sup> Das Departement kann von der Trägerschaft und der Leitung zusätzliche Unterlagen einfordern.
 
 <sup>3</sup> Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
 
-###### § 22 Gesuche bestehender Einrichtungen
-
-<sup>1</sup> Gesuche von bestehenden Einrichtungen müssen zusätzlich zu § 21 folgende Angaben und Unterlagen enthalten:
-
-- a) Personalien und Qualifikation der Mitarbeitenden,
-- b) Liste der zu betreuenden Personen,
-- c) letzte vollständige Jahresrechung,
-- d) Nachweis der gesetzlichen Kontrollen durch das Lebensmittelinspektorat und die Feuerpolizei.
+###### § 22 \* …
 
 ###### § 23 Gesuche von Sonderschulen und Ambulatorien mit privater Trägerschaft
 
@@ -227,13 +232,15 @@ beschliesst:
 - a) Änderungen der Statuten oder der Stiftungsurkunde,
 - b) Wechsel der leitenden Person der Einrichtung oder des Präsidiums der Trägerschaft,
 - c) Standortwechsel der Einrichtung und massgebliche Änderungen bei den Räumlichkeiten,
-- d) Änderungen des Leitbilds, des Leistungs- und des Strukturkonzepts bei den anerkannten Einrichtungen beziehungsweise des Betriebskonzepts bei den Einrichtungen mit Betriebsbewilligung.
+- d) \* Änderungen des Strategie-, des Leistungs- und des Strukturkonzepts bei den anerkannten Einrichtungen beziehungsweise des Betriebskonzepts bei den Einrichtungen mit Betriebsbewilligung.
 
 ###### § 25 Aufsicht
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport überprüft die Einrichtungen mit Betriebsbewilligung auf der Grundlage einer jährlichen standardisierten Berichterstattung auf die Einhaltung der Betriebsbewilligungsvoraussetzungen. Mindestens alle drei Jahre findet eine Überprüfung vor Ort statt.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport überprüft die Einrichtungen mit Betriebsbewilligung auf der Grundlage einer jährlichen standardisierten Berichterstattung auf die Einhaltung der Betriebsbewilligungsvoraussetzungen. Mindestens alle vier Jahre findet eine Überprüfung vor Ort statt. \*
 
 <sup>2</sup> Bei den anerkannten Einrichtungen wird die Einhaltung der Anerkennungsvoraussetzungen im Rahmen der Leistungsüberprüfung gemäss § 38 überprüft.
+
+<sup>3</sup> Bei erheblichen Hinweisen auf eine mangelhafte Leistungserbringung oder bei Verdacht auf erhebliche Qualitätsdefizite kann das Departement ein externes Audit anordnen. Die Kosten trägt das Departement. \*
 
 ###### § 26 Gebühren
 
@@ -279,6 +286,8 @@ beschliesst:
 
 <sup>1</sup> Die Leistungsabgeltung orientiert sich an kantonalen Durchschnittswerten und deckt die für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der Betriebsbeiträge des Bundes. \*
 
+<sup>2</sup> Die Leistungsabgeltung der Aufwendungen für immobile Sachanlagen, inklusive Instandsetzungs- und Instandhaltungskosten, sowie Aufwendungen zur Miete von immobilen Sachanlagen richten sich nach den sachlich erforderlichen Kosten und den Vorgaben gemäss den §§ 35, 43 und 46. \*
+
 ###### § 35 Anrechenbare Aufwendungen
 
 <sup>1</sup> Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von CURAVIVA.
@@ -287,15 +296,22 @@ beschliesst:
 
 <sup>1<sup>ter</sup></sup> Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht werden. Das Departement Bildung Kultur und Sport kann Ausnahmen bewilligen. \*
 
+<sup>1<sup>quater</sup></sup> Folgende Aufwendungen können nur mit Genehmigung des Departements geltend gemacht werden: \*
+
+- a) Kauf- und Mietkosten von immobilen Sachanlagen,
+- b) Fremdkapitalkosten von immobilen Sachanlagen.
+
+<sup>1<sup>quinquies</sup></sup> Der Beitrag an die Instandhaltung der immobilen Sachanlagen zu Gunsten des Instandhaltungsfonds gemäss § 39a berechnet sich nach einem vom Departement vorgegebenen Immobilienbewirtschaftungssystem. \*
+
 <sup>2</sup> Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
 
-- a) 4 % auf immobilen Sachanlagen,
+- a) \* 3 % auf immobilen Sachanlagen,
 - b) \* 20 % auf Mobilien, Maschinen und Fahrzeugen,
 - c) 33 ⅓ % auf Informatik- und Kommunikationssystemen.
 
-<sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr beziehungsweise immobile Sachanlagen mit einem Anschaffungswert von Fr. 50'000.– oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist der gesamte Anschaffungswert für die Aktivierung massgebend. \*
+<sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sowie immobile Sachanlagen und Instandsetzungen mit einem Anschaffungswert von Fr. 50'000.– oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist der gesamte Anschaffungswert für die Aktivierung massgebend. \*
 
-<sup>4</sup> Für die Verzinsung von Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs. 1, das für den Betrieb der Einrichtung eingesetzt wird, kann maximal der Zinssatz für öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als Trägerschaften von Tagessonderschulen und Ambulatorien werden nach dem durchschnittlichen Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet. Massgebend ist der Zinssatz am 1. Januar desjenigen Kalenderjahres, welches dem Kalenderjahr bei Beginn des Leistungsvertrags vorangeht. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Nicht als anrechenbare Aufwendungen gelten
 
@@ -338,21 +354,29 @@ beschliesst:
 
 <sup>1</sup> Die Erfüllung der Leistungsvereinbarung wird jährlich durch die Einrichtung und das Departement Bildung, Kultur und Sport überprüft. Grundlage für die Leistungsüberprüfung durch das Departement bilden folgende Unterlagen der Einrichtung:
 
-- a) standardisierter Bericht zur quantitativen Leistungserbringung,
-- b) Bericht zur qualitativen Leistungserbringung,
+- a) \* standardisierter Bericht zur quantitativen und qualitativen Leistungserbringung,
+- b) \* …
 - c) Bericht über aktuelle Entwicklungen,
-- d) \* Bericht zur finanziellen Entwicklung,
-- e) \* Kostenrechnung, Betriebsabrechnung, geprüfte Jahresrechnung beziehungsweise Gemeinderechnung sowie Revisionsstellenbericht.
+- d) \* …
+- e) \* geprüfte Betriebsabrechnung und geprüfte Jahresrechnung beziehungsweise Gemeinderechnung sowie Revisionsstellenbericht.
 
 <sup>2</sup> Das Departement kann in der Einrichtung insbesondere die Betriebsabrechnung inklusive deren Basisdaten prüfen. Es teilt der Einrichtung die Resultate seiner Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. \*
 
-<sup>3</sup> Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bilden die Grundlage für die Festlegung von Menge und Kosten im nächsten Leistungsvertrag sowie für allfällige Anpassungen bei den Qualitätszielen und Entwicklungsschwerpunkten. \*
+<sup>3</sup> Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bilden die Grundlage für die Festlegung von Menge und Leistungsabgeltung im nächsten Leistungsvertrag sowie für allfällige Anpassungen bei den Entwicklungsschwerpunkten. \*
+
+<sup>4</sup> Die Einrichtungen können vom Departement verpflichtet werden, die Revision auf weitere von der Betreuungsgesetzgebung oder der Leistungsvereinbarung vorgeschriebene Elemente auszuweiten. \*
 
 ###### § 39 Rücklagenfonds \*
 
 <sup>1</sup> Die Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. \*
 
-<sup>2</sup> Der Rücklagenfonds darf den Saldo von höchstens 20 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten. \*
+<sup>2</sup> Der Saldo des Rücklagenfonds darf folgende Maximalbeträge nicht überschreiten: \*
+
+- a) \* Einrichtungen mit einer jährlichen Leistungsabgeltung von weniger als 1 Million Franken: 40 % der jährlichen Leistungsabgeltung,
+- b) \* Einrichtungen mit einer jährlichen Leistungsabgeltung zwischen 1 Million und 3 Millionen Franken: 30 % der jährlichen Leistungsabgeltung,
+- c) \* Einrichtungen mit einer jährlichen Leistungsabgeltung von mehr als 3 Millionen Franken: 20 % der jährlichen Leistungsabgeltung.
+
+<sup>2<sup>bis</sup></sup> Ein über den Maximalbetrag gemäss Absatz 2 hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten. \*
 
 <sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis und zur Deckung von Rückstellungsrisiken. \*
 
@@ -361,6 +385,16 @@ beschliesst:
 <sup>5</sup> … \*
 
 <sup>6</sup> … \*
+
+###### § 39a \* Instandhaltungsfonds
+
+<sup>1</sup> Die Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge der Instandhaltungsfinanzierung der immobilen Sachanlagen einem Instandhaltungsfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen.
+
+<sup>2</sup> Der Saldo des Instandhaltungsfonds darf den Betrag von höchstens 200 % der jährlich für die Instandhaltung vorgesehenen Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten.
+
+<sup>3</sup> Der Instandhaltungsfonds dient dem Ausgleich von Schwankungen der Instandhaltungsfinanzierung.
+
+<sup>4</sup> Die Verwendung der Fondsmittel richtet sich nach den Richtlinien des Departements.
 
 ## 4.2. Bauvorhaben der anerkannten Einrichtungen
 
@@ -372,10 +406,10 @@ beschliesst:
 
 <sup>1</sup> Das Genehmigungsverfahren eines Bauvorhabens umfasst folgende Phasen:
 
-- a) \* Anmeldung des Bauvorhabens mit Bedarfsnachweis sowie betrieblichen und finanziellen Auswirkungen,
-- b) \* Raumprogramm sowie Erwerb von Grundstücken und Liegenschaften,
-- c) \* Wettbewerbsprojekt für ein Verfahren gemäss Submissionsdekret (SubmD) vom 26. November 1996[^12],
-- d) \* Vorprojekt,
+- a) \* Anmeldung des Bauvorhabens mit Bedarfsnachweis und Raumprogramm sowie betrieblichen und finanziellen Auswirkungen,
+- b) \* …
+- c) \* …
+- d) \* …
 - e) \* Bauprojekt,
 - f) \* Bauabrechnung.
 
@@ -399,11 +433,11 @@ beschliesst:
 
 ###### § 43a \* Eigenmittel und Fremdnutzung
 
-<sup>1</sup> Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anlagekosten hinaus mit Eigenmitteln oder mit einer Fremdnutzung realisieren will, wird mit der Genehmigung des angemeldeten Bauvorhabens ein Kostendach für die gesamten Anlagekosten mit der Trägerschaft vereinbart. Kommt keine Einigung zustande, erlässt das Departement Bildung, Kultur und Sport eine Verfügung.
+<sup>1</sup> Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anlagekosten hinaus mit Eigenmitteln oder mit einer Fremdnutzung realisieren will, hat sie aufzuzeigen, wie sie die Refinanzierung dieser Kosten sicherstellt. Zeigen diese Darlegungen nach betriebswirtschaftlichen Grundsätzen keine genügende Refinanzierung auf, kann das Departement Bildung, Kultur und Sport die Genehmigung des Bauvorhabens verweigern. \*
 
 ###### § 44 Planung und Ausführung
 
-<sup>1</sup> Die Vergabe der Planungs- und Ausführungsarbeiten erfolgt nach den Bestimmungen des Submissionsdekrets.
+<sup>1</sup> Die Vergabe der Planungs- und Ausführungsarbeiten sowie die Auswahl des Investors oder der Investorin bei Bauvorhaben mit Investoren erfolgt nach den Bestimmungen des Submissionsdekrets. \*
 
 <sup>2</sup> Mit der Bauausführung darf erst nach der Genehmigung des Bauprojekts begonnen werden.
 
@@ -411,13 +445,13 @@ beschliesst:
 
 ###### § 45 Bauabrechnung
 
-<sup>1</sup> Die Bauabrechnung ist spätestens 12 Monate nach Bauvollendung dem Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen.
+<sup>1</sup> Die Bauabrechnung ist in der Regel 12 Monate nach Bauvollendung dem Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen. \*
 
 ###### § 46 Bauvorhaben mit Investoren
 
 <sup>1</sup> Bei Bauvorhaben, welche die Trägerschaft mit einem Investor oder einer Investorin realisiert, muss das Raumprogramm vom Departement Bildung, Kultur und Sport nach Massgabe seines Richtraumprogramms genehmigt werden. Gleichzeitig mit der Genehmigung des Raumprogramms werden die maximal anrechenbaren Mietkosten festgelegt.
 
-## 4.3. Weitere Bestimmungen
+## 4.3. … \*
 
 ###### § 47 \*
 
@@ -510,7 +544,7 @@ beschliesst:
 
 <sup>3</sup> Der individuelle Beitrag pro Kalendertag reduziert sich um Fr. 20.–, wenn die Person an diesem Tag in der Einrichtung nicht übernachtet. Hilflosenentschädigungen werden für diesen Tag nicht verrechnet. \*
 
-<sup>4</sup> Betreffend Meldepflicht und Änderung des individuellen Beitrags gelten sinngemäss die Art. 24 und 25 der bundesrätlichen Verordnung über die Ergänzungsleistungen zur Alters- Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^13].
+<sup>4</sup> Betreffend Meldepflicht und Änderung des individuellen Beitrags gelten sinngemäss die Art. 24 und 25 der bundesrätlichen Verordnung über die Ergänzungsleistungen zur Alters- Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^12].
 
 ###### § 57 Anmeldung bei der SVA
 
@@ -547,7 +581,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton mit Beiträgen unterstützt werden: \*
 
-- a) \* kantonsweite Entlastung, Erwachsenenbildung und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
+- a) \* kantonsweite Entlastung, Erwachsenenbildung sowie Rechts- und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
 - b) \* das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
 
 # 7. Schluss- und Übergangsbestimmungen
@@ -556,9 +590,15 @@ beschliesst:
 
 ###### § 63 \* …
 
-###### § 63a \* Rücklagenfonds
+###### § 63a \* …
 
-<sup>1</sup> Die Senkung des Rücklagenfonds von 30 % auf 20 % hat bei Einrichtungen, die im Betriebsergebnis des Jahres 2014 über einen Rücklagenfonds von über 20 % der für die Leistungsabgeltung berücksichtigten Kosten verfügen, ab 2015 in Jahrestranchen bis spätestens am 31. Dezember 2017 zu erfolgen.
+###### § 63b \* Abschreibung von immobilen Sachanlagen
+
+<sup>1</sup> Für immobile Sachanlagen, die vor dem 1. Januar 2020 gekauft, errichtet oder erneuert wurden, gilt in Abweichung von § 35 Abs. 2 lit. a der bisherige Abschreibungssatz bis zur vollständigen Abschreibung.
+
+###### § 63c \* Verzinsung von Eigenkapital
+
+<sup>1</sup> Für die vor dem 1. Januar 2020 als anrechenbare Aufwendung vom Departement Bildung, Kultur und Sport genehmigte Verzinsung von für den Betrieb eingesetztem Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs. 1 gilt bis zur vollständigen Abschreibung gemäss § 63b das bisherige Recht.
 
 ###### § 64 Publikation und Inkrafttreten
 
@@ -714,6 +754,60 @@ Dr. Grünenfelder
 | 07.11.2018 | 01.01.2019 | § 36a Abs. 2 | geändert | 2018/7-19 |
 | 07.11.2018 | 01.01.2019 | § 39 Abs. 3 | geändert | 2018/7-19 |
 | 07.11.2018 | 01.01.2019 | § 49a Abs. 2 | geändert | 2018/7-19 |
+| 26.06.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 14 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 | Titel geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 Abs. 1, lit. c) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 Abs. 1, lit. d) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 16 Abs. 1, lit. d) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 | Titel geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. a) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. b) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. c) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. d) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 2 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 3 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 19 Abs. 2 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. a), 2. | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. e) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. f) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. h) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 22 | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 24 Abs. 1, lit. d) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 25 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 25 Abs. 3 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 34 Abs. 2 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 1<sup>quater</sup> | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 1<sup>quinquies</sup> | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 2, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 3 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 4 | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. b) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. d) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. e) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 3 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 4 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2, lit. a) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2, lit. b) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2, lit. c) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2<sup>bis</sup> | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39a | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. b) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. c) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. d) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 43a Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 44 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 45 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | Titel 4.3. | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 61 Abs. 1, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 63a | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 63b | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 63c | eingefügt | 2019/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -734,15 +828,39 @@ Dr. Grünenfelder
 | § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 10 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 11 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 14 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 14 Abs. 2 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 14 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 15 | 26.06.2019 | 01.01.2020 | Titel geändert | 2019/6-03 |
+| § 15 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 15 Abs. 1, lit. c) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 15 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 16 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 18 | 26.06.2019 | 01.01.2020 | Titel geändert | 2019/6-03 |
 | § 18 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 18 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 18 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. b) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. c) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 3 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 19 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 21 Abs. 1, lit. a), 2. | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 21 Abs. 1, lit. a), 2. | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 21 Abs. 1, lit. c) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 21 Abs. 1, lit. e) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 21 Abs. 1, lit. f) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 21 Abs. 1, lit. h) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 22 | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 24 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 25 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 25 Abs. 3 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | Titel 3. | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 27 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 28 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
@@ -762,11 +880,17 @@ Dr. Grünenfelder
 | § 33 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 34 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
 | § 34 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 34 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 35 Abs. 1<sup>bis</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
 | § 35 Abs. 1<sup>ter</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
+| § 35 Abs. 1<sup>quater</sup> | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 35 Abs. 1<sup>quinquies</sup> | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 35 Abs. 2, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 35 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 35 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 35 Abs. 3 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 35 Abs. 4 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 35 Abs. 4 | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 35 Abs. 5, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 35 Abs. 5, lit. c) | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 35 Abs. 6 | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
@@ -780,13 +904,24 @@ Dr. Grünenfelder
 | § 37 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 37 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 37 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 38 Abs. 1, lit. b) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 38 Abs. 1, lit. d) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 38 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 1, lit. e) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 38 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 38 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 3 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 38 Abs. 4 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 39 | 07.11.2012 | 01.01.2013 | Titel geändert | 2012/7-30 |
 | § 39 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 2 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
+| § 39 Abs. 2 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 39 Abs. 2, lit. a) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2, lit. b) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2, lit. c) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2<sup>bis</sup> | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 39 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
@@ -794,11 +929,16 @@ Dr. Grünenfelder
 | § 39 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 Abs. 5 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 39 Abs. 6 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 39a | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 40 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 41 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 41 Abs. 1, lit. b) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. b) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 41 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. c) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 41 Abs. 1, lit. d) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 41 Abs. 1, lit. e) | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
 | § 41 Abs. 1, lit. f) | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
 | § 41 Abs. 2 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
@@ -811,6 +951,10 @@ Dr. Grünenfelder
 | § 43 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 43 Abs. 2 | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
 | § 43a | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 43a Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 44 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 45 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| Titel 4.3. | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 47 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
 | § 48 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
 | § 49 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
@@ -847,10 +991,14 @@ Dr. Grünenfelder
 | § 61 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 61 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
 | § 61 Abs. 1, lit. a) | 22.10.2014 | 01.01.2015 | geändert | 2014/6-08 |
+| § 61 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 61 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
 | § 62 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
 | § 63 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
 | § 63a | 17.12.2014 | 01.01.2015 | eingefügt | 2014/6-22 |
+| § 63a | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 63b | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 63c | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 
 [^1]: SAR 428.500
 [^2]: SAR 210.300
@@ -863,5 +1011,4 @@ Dr. Grünenfelder
 [^9]: Verband Heime und Institutionen Schweiz
 [^10]: Diese Richtlinie kann bei der Sozialdirektorenkonferenz bezogen werden.
 [^11]: Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim Departement Bildung, Kultur und Sport
-[^12]: SAR 150.910
-[^13]: SR 831.301
+[^12]: SR 831.301
