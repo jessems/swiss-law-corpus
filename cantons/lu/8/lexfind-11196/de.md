@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/8/versions/3385/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/8/versions/3450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11196"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
 
-vom 27.11.2009 (Stand 01.01.2015)
+vom 27.11.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -32,6 +32,8 @@ beschliesst:
 ###### § 2 Amt für Migration
 
 <sup>1</sup> Das Amt für Migration ist die zuständige kantonale Behörde gemäss AuG und AsylG sowie gemäss deren Ausführungserlassen, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+<sup>2</sup> Die von der Dienststellenleitung bezeichneten Fachbearbeiterinnen und Fachbearbeiter der zuständigen Abteilung erheben bei Widerhandlungen gegen eidgenössisches Ausländer- und Asylrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen. \*
 
 ###### § 2a \* Ansprechstelle für Integrationsfragen
 
@@ -119,6 +121,7 @@ G 2009 419
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 27.11.2009 | 01.01.2010 | Erstfassung | G 2009 419 |
+| § 2 Abs. 2 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-062 |
 | § 2a | 06.07.2010 | 01.08.2010 | eingefügt | G 2010 125 |
 | § 10 Abs. 2, b. | 09.12.2014 | 01.01.2015 | geändert | G 2014 414 |
 | § 10 Abs. 2, d. | 01.05.2012 | 01.06.2012 | geändert | G 2012 108 |
@@ -135,6 +138,7 @@ G 2009 419
 | 01.05.2012 | 01.06.2012 | § 10 Abs. 2, f. | aufgehoben | G 2012 108 |
 | 09.12.2014 | 01.01.2015 | § 10 Abs. 2, b. | geändert | G 2014 414 |
 | 09.12.2014 | 01.01.2015 | § 10 Abs. 2, h. | geändert | G 2014 414 |
+| 26.11.2019 | 01.01.2020 | § 2 Abs. 2 | eingefügt | G 2019-062 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 7 (G 2009 349)
