@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/8471/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/8474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -236,13 +236,21 @@ Pikettdienst und ausserordentliche Arbeitszeit
 
 Pikettdienst wird als Präsenzdienst oder Bereitschaftsdienst geleistet: *
 
-a) * Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur Verfügung zu stehen und sich darum in unmittelbarer Nähe
+a) *
+
+b) *
+
+c) *
+
+Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur Verfügung zu stehen und sich darum in unmittelbarer Nähe
 des Arbeitsplatzes aufzuhalten haben.
-b) * Bereitschaftsdienst liegt vor, wenn sich Angestellte auf Abruf bereit zu
+Bereitschaftsdienst liegt vor, wenn sich Angestellte auf Abruf bereit zu
 halten haben, um innert einer vorgegebenen Frist am Arbeitsplatz zu
 erscheinen und die Arbeit aufzunehmen.
-c) * Bei Abruf der Arbeitsleistung während des Pikettdienstes wird für die
-nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung oder keine Pikettdienst-Zeitgutschrift mehr gewährt.
+Bei Abruf der Arbeitsleistung während des Pikettdienstes wird für die
+nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung oder
+keine Pikettdienst-Zeitgutschrift mehr gewährt.
+
 2
 
 Angeordnete Arbeit ausserhalb der ordentlichen Arbeitszeit (Überstunden),
@@ -288,14 +296,15 @@ im Hinblick auf eine Adoption besteht, erhalten unter folgenden Voraussetzungen 
 für die ausserfamiliäre Kinderbetreuung:
 a)
 b)
+
 c)
 d)
 e)
 
 Der Beschäftigungsgrad beträgt mindestens die Hälfte eines vollen
 Pensums;
-die Betreuung eines Kindes während der Arbeitszeit kann nicht anders
-sichergestellt werden als durch eine ausserfamiliäre Kinderbetreuung;
+die Betreuung eines Kindes während der Arbeitszeit kann nicht
+anders sichergestellt werden als durch eine ausserfamiliäre Kinderbetreuung;
 die Betreuung erfolgt durch eine dazu spezialisierte Einrichtung oder
 Person;
 der Kanton stellt kein eigenes oder entsprechend vergünstigtes
@@ -442,13 +451,12 @@ d)
 8
 
 Kategorie A: Lehrende mit akademischer und pädagogischer Ausbildung, diplomierte Lehrende an Berufsschulen und Lehrende für Bildnerisches Gestalten, Musik und Sport, die Klassenunterricht erteilen
-und eine anerkannte pädagogische Ausbildung für die Sekundarstufe II
-vorweisen können.
+und eine anerkannte pädagogische Ausbildung für die Sekundarstufe
+II vorweisen können.
 Kategorie B: Lehrende mit akademischer Ausbildung, die nicht über
 eine entsprechende pädagogische Ausbildung verfügen.
 Kategorie C: Lehrende mit Lehrbefähigung für die Sekundarstufe I,
-Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer
-Ausbildung und Lehrende, welche Einzelunterricht erteilen.
+Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer Ausbildung und Lehrende, welche Einzelunterricht erteilen.
 Kategorie D: alle übrigen Lehrenden
 
 Ausserrhodische Gesetzessammlung
@@ -549,23 +557,21 @@ h)
 i)
 
 Aspirantin/Aspirant
-Polizistin/Polizist
-Gefreite
-Korporalin/Korporal
-Wachtmeisterin/Wachtmeister
-Feldweibelin/Feldweibel
-Adjutantin/Adjutant
-Polizeioffizierin/ Polizeioffizier (gemäss Funktionswert)
-Polizeikommandantin/ Polizeikommandant
-
 Klasse 4
+Polizistin/Polizist
 Klasse 6
+Gefreite
 Klasse 7
+Korporalin/Korporal
 Klasse 8
+Wachtmeisterin/Wachtmeister
 Klasse 9
+Feldweibelin/Feldweibel
 Klasse 10
+Adjutantin/Adjutant
 Klasse 12
-Klasse 13–17
+Polizeioffizierin/ Polizeioffizier (gemäss Funktionswert) Klasse 13–17
+Polizeikommandantin/ Polizeikommandant
 Klasse 19
 
 2
@@ -608,8 +614,7 @@ a)
 b)
 
 Verordnung zum Polizeigesetz3)
-Verordnung über die Anstellungsbedingungen der Chef- und Leitenden
-Ärzte an den kantonalen Spitälern4)
+Verordnung über die Anstellungsbedingungen der Chef- und Leitenden Ärzte an den kantonalen Spitälern4)
 
 Art. 23
 
@@ -1179,8 +1184,8 @@ Lf. Nr. / Abl.
 
 Anhang 1
 
-Lohntabelle 2019
-(Löhne 2019; ohne generelle Erhöhung)
+Lohntabelle 2020
+(Löhne 2020; mit genereller Erhöhung)
 
 Jahresgehalt
 
@@ -1190,423 +1195,415 @@ Gehaltsklasse
 
 Funktionswerte
 
-Mittelwert
-
-Minimum
-
-Maximum
-
-Differenz
-
-Mittelwert
-
-Minimum
-
-Maximum
-
-Differenz
-
 1
 
 1 - 108
 
-53'599
+Mittelwert
+53'921
 
-42'879
+Minimum
+43'136
 
-64'319
+Maximum
+64'705
 
-21'440
+Differenz
+21'569
 
-4'124
+Mittelwert
+4'148
 
-3'299
+Minimum
+3'318
 
-4'948
+Maximum
+4'977
 
-1'649
+Differenz
+1'659
 
 2
 
 109 - 135
 
-57'612
+57'958
 
-46'090
+46'367
 
-69'133
+69'548
 
-23'043
+23'181
 
-4'431
+4'459
 
-3'545
+3'567
 
-5'318
+5'350
 
-1'773
+1'783
 
 3
 
 136 - 163
 
-61'924
+62'296
 
-50'158
+50'459
 
-73'691
+74'133
 
-23'532
+23'674
 
-4'763
+4'792
 
-3'858
+3'881
 
-5'669
+5'703
 
-1'811
+1'822
 
 4
 
 164 - 192
 
-66'560
+66'959
 
-53'914
+54'237
 
-79'206
+79'681
 
-25'293
+25'444
 
-5'120
+5'151
 
-4'147
+4'172
 
-6'092
+6'129
 
-1'946
+1'957
 
 5
 
 193 - 222
 
-71'543
+71'973
 
-58'664
+59'016
 
-84'422
+84'929
 
-25'758
+25'913
 
-5'504
+5'537
 
-4'513
+4'540
 
-6'494
+6'533
 
-1'981
+1'993
 
 6
 
 223 - 253
 
-76'901
+77'362
 
-63'059
+63'437
 
-90'742
+91'286
 
-27'683
+27'849
 
-5'916
+5'951
 
-4'851
+4'880
 
-6'981
+7'022
 
-2'130
+2'142
 
 7
 
 254 - 285
 
-82'657
+83'153
 
-68'605
+69'017
 
-96'708
+97'288
 
-28'103
+28'271
 
-6'359
+6'397
 
-5'277
+5'309
 
-7'439
+7'484
 
-2'162
+2'175
 
 8
 
 286 - 318
 
-88'845
+89'378
 
-73'741
+74'183
 
-103'949
+104'573
 
-30'208
+30'390
 
-6'835
+6'875
 
-5'673
+5'706
 
-7'996
+8'044
 
-2'323
+2'338
 
 9
 
 319 - 352
 
-95'497
+96'069
 
-80'217
+80'698
 
-110'775
+111'440
 
-30'557
+30'742
 
-7'346
+7'390
 
-6'171
+6'208
 
-8'521
+8'572
 
-2'350
+2'364
 
 10
 
 353 - 387
 
-102'644
+103'259
 
-86'220
+86'737
 
-119'067
+119'781
 
-32'847
+33'044
 
-7'896
+7'943
 
-6'633
+6'672
 
-9'159
+9'214
 
-2'526
+2'542
 
 11
 
 388 - 423
 
-110'329
+110'991
 
-93'780
+94'343
 
-126'877
+127'638
 
-33'096
+33'295
 
-8'488
+8'538
 
-7'214
+7'257
 
-9'760
+9'818
 
-2'546
+2'561
 
 12
 
 424 - 460
 
-118'587
+119'299
 
-100'798
+101'403
 
-136'376
+137'194
 
-35'578
+35'791
 
-9'122
+9'177
 
-7'753
+7'800
 
-10'491
+10'553
 
-2'737
+2'753
 
 13
 
 461 - 498
 
-127'466
+128'231
 
-108'345
+108'995
 
-146'586
+147'466
 
-38'241
+38'471
 
-9'805
+9'864
 
-8'335
+8'384
 
-11'276
+11'344
 
-2'942
+2'960
 
 14
 
 499 - 537
 
-137'008
+137'830
 
-116'457
+117'156
 
-157'559
+158'504
 
-41'102
+41'348
 
-10'540
+10'603
 
-8'958
+9'012
 
-12'120
+12'193
 
-3'162
+3'181
 
 15
 
 538 - 577
 
-147'265
+148'149
 
-125'176
+125'927
 
-169'354
+170'370
 
-44'178
+44'443
 
-11'329
+11'396
 
-9'628
+9'687
 
-13'028
+13'105
 
-3'399
+3'418
 
 16
 
 578 - 618
 
-158'288
+159'237
 
-134'544
+135'351
 
-182'031
+183'123
 
-47'486
+47'772
 
-12'177
+12'249
 
-10'350
+10'412
 
-14'003
+14'086
 
-3'653
+3'674
 
 17
 
 619 - 660
 
-170'137
+171'158
 
-144'618
+145'486
 
-195'656
+196'830
 
-51'038
+51'344
 
-13'088
+13'166
 
-11'124
+11'191
 
-15'051
+15'141
 
-3'926
+3'950
 
 18
 
 661 - 703
 
-182'874
+183'971
 
-155'442
+156'375
 
-210'304
+211'566
 
-54'862
+55'191
 
-14'068
+14'152
 
-11'957
+12'029
 
-16'177
+16'274
 
-4'220
+4'245
 
 19
 
 704 - 747
 
-196'562
+197'741
 
-167'077
+168'079
 
-226'046
+227'402
 
-58'969
+59'323
 
-15'120
+15'211
 
-12'852
+12'929
 
-17'388
+17'492
 
-4'536
+4'563
 
 20
 
 ab 748
 
-211'275
+212'543
 
-179'583
+180'660
 
-242'967
+244'425
 
-63'384
+63'765
 
-16'252
+16'350
 
-13'814
+13'897
 
-18'689
+18'802
 
-4'875
+4'905
 
-Genehmigt gemäss RRB-2018-505 vom 20. November 2018
+Genehmigt gemäss RRB-2019-565 vom 17. Dezember 2019
 
 "OIBOH
 
@@ -1818,189 +1815,23 @@ Total
 
 Anhang 3
 
-Lohntabelle für kantonale Lehrende für das Jahr 2019
+Lohntabelle für kantonale Lehrende für das Jahr 2020
 Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai 2010 (bGS 142.211.3).
 
 Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
-
-93780
-99151
-104522
-111606
-114901
-120396
-122715
-124915
-126014
-126877
-136047
-138249
-140451
-142653
-144856
-151462
-153965
-155068
-155869
-157559
-158148
-158739
-159328
-159918
-160507
-161098
-161687
-162277
-162866
-163457
-164046
-164636
-165225
-165816
-166405
-166995
-167585
-168175
-168765
-
-Kategorie B
-97,5% Kat. A
-91436
-96673
-101909
-108815
-112029
-117386
-119647
-121792
-122863
-123705
-132646
-134792
-136939
-139086
-141235
-147676
-150116
-151191
-151972
-153620
-154195
-154770
-155345
-155920
-156495
-157070
-157645
-158220
-158795
-159370
-159945
-160520
-161095
-161671
-162245
-162820
-163395
-163971
-164545
-
-Kategorie C
-95,0% Kat. A
-89091
-94194
-99296
-106025
-109156
-114376
-116579
-118669
-119713
-120533
-129245
-131336
-133428
-135520
-137613
-143889
-146267
-147314
-148075
-149681
-150241
-150802
-151362
-151922
-152482
-153043
-153603
-154163
-154723
-155284
-155844
-156404
-156964
-157525
-158085
-158645
-159205
-159766
-160326
-
-Kategorie D
-90% Kat. A
-84402
-89236
-94070
-100445
-103411
-108356
-110443
-112424
-113412
-114189
-122443
-124424
-126406
-128388
-130370
-136316
-138569
-139561
-140282
-141803
-142333
-142865
-143395
-143926
-144457
-144988
-145519
-146049
-146580
-147111
-147642
-148172
-148703
-149234
-149765
-150295
-150826
-151358
-151888
-
-169354
-
-165120
-
-160886
-
-152419
-
 Laufbahnstufe
 
 Kategorie A
+
+Kategorie B
+97,5% Kat. A
+
+Kategorie C
+95,0% Kat. A
+
+Kategorie D
+90% Kat. A
 
 1
 2
@@ -2041,4 +1872,171 @@ Kategorie A
 37
 38
 39
+
+94'343
+99'746
+105'149
+112'276
+115'590
+121'118
+123'451
+125'664
+126'770
+127'638
+136'863
+139'078
+141'294
+143'509
+145'725
+152'371
+154'889
+155'998
+156'804
+158'504
+159'097
+159'691
+160'284
+160'878
+161'470
+162'065
+162'657
+163'251
+163'843
+164'438
+165'030
+165'624
+166'216
+166'811
+167'403
+167'997
+168'591
+169'184
+169'778
+170'370
+
+91'984
+97'252
+102'520
+109'469
+112'700
+118'090
+120'365
+122'522
+123'601
+124'447
+133'441
+135'601
+137'762
+139'921
+142'082
+148'562
+151'017
+152'098
+152'884
+154'541
+155'120
+155'699
+156'277
+156'856
+157'433
+158'013
+158'591
+159'170
+159'747
+160'327
+160'904
+161'483
+162'061
+162'641
+163'218
+163'797
+164'376
+164'954
+165'534
+166'111
+
+89'626
+94'759
+99'892
+106'662
+109'811
+115'062
+117'278
+119'381
+120'432
+121'256
+130'020
+132'124
+134'229
+136'334
+138'439
+144'752
+147'145
+148'198
+148'964
+150'579
+151'142
+151'706
+152'270
+152'834
+153'397
+153'962
+154'524
+155'088
+155'651
+156'216
+156'779
+157'343
+157'905
+158'470
+159'033
+159'597
+160'161
+160'725
+161'289
+161'852
+
+84'909
+89'771
+94'634
+101'048
+104'031
+109'006
+111'106
+113'098
+114'093
+114'874
+123'177
+125'170
+127'165
+129'158
+131'153
+137'134
+139'400
+140'398
+141'124
+142'654
+143'187
+143'722
+144'256
+144'790
+145'323
+145'859
+146'391
+146'926
+147'459
+147'994
+148'527
+149'062
+149'594
+150'130
+150'663
+151'197
+151'732
+152'266
+152'800
+153'333
+
 40
+
+Gemäss RRB-2019-565 vom 17. Dezember 2019
