@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/79392/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. August 2019)
+vom 4. Januar 2011 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -180,10 +180,6 @@ nGS 45–2 (sGS 141.41).
 
 141.41
 
-4
-
-141.41
-
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
@@ -224,6 +220,8 @@ Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
+
+4
 
 Änderungstyp
 Grunderlass
@@ -311,14 +309,14 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-001
 2018-017
+2018-001
 2018-052
 2019-002
 2019-020
 2019-036
-2019-048
 2019-047
+2019-048
 2015-020
 2018-001
 2015-019
@@ -391,8 +389,6 @@ Vollzugsbeginn
 01.10.2017
 01.01.2018
 
-5
-
 141.41
 Bestimmung
 Anhang 7
@@ -400,10 +396,14 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
+Anhang 7
+Anhang 8
 Anhang 8
 Anhang 8
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -418,8 +418,10 @@ nGS-Fundstelle
 2017-008
 2018-001
 2019-036
+2020-004
 2017-017
 2018-001
+2019-089
 
 Erlassdatum
 08.10.2013
@@ -427,8 +429,10 @@ Erlassdatum
 22.11.2016
 05.12.2017
 16.04.2019
+07.01.2020
 13.12.2016
 05.12.2017
+03.12.2019
 
 Vollzugsbeginn
 01.11.2013
@@ -436,8 +440,10 @@ Vollzugsbeginn
 01.01.2017
 01.01.2018
 01.06.2019
+01.01.2020
 01.06.2017
 01.01.2018
+01.01.2020
 
 Änderungstyp
 Grunderlass
@@ -468,16 +474,14 @@ Artikeltitel geändert
 geändert
 eingefügt
 Artikeltitel geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-041
 2015-042
+2015-041
 2015-019
 2015-020
 2016-001
@@ -592,25 +596,16 @@ Art. 5, Abs. 1, b)
 Art. 5a
 Art. 6
 
-05.12.2017
-05.12.2017
+2018-001
+2018-001
+2018-001
 
-01.01.2018
-01.01.2018
-
-Art. 6, Abs. 1
-Art. 6a
-
-6
-
-2018-001
-2018-001
-2018-001
-2018-001
-2018-001
+5
 
 141.41
 Erlassdatum
+05.12.2017
+05.12.2017
 05.12.2017
 05.12.2017
 05.12.2017
@@ -626,8 +621,14 @@ Erlassdatum
 16.04.2019
 18.06.2019
 18.06.2019
+03.12.2019
+07.01.2020
+
+6
 
 Vollzugsbeginn
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -643,8 +644,12 @@ Vollzugsbeginn
 01.06.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
 
 Bestimmung
+Art. 6, Abs. 1
+Art. 6a
 Anhang 2
 Anhang 3
 Anhang 3
@@ -660,8 +665,14 @@ Anhang 3
 Anhang 7
 Anhang 3
 Anhang 3
+Anhang 8
+Anhang 7
 
 Änderungstyp
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -681,6 +692,8 @@ Inhalt geändert
 nGS-Fundstelle
 2018-001
 2018-001
+2018-001
+2018-001
 2018-017
 2018-001
 2018-001
@@ -694,8 +707,8 @@ nGS-Fundstelle
 2019-036
 2019-048
 2019-047
-
-7
+2019-089
+2020-004
 
 141.41
 Anhang
@@ -6744,19 +6757,13 @@ Zivilschutz
 
 SJD.A.12 3
 
-Sicherheitsund Justizdepartement
+…
 
-Festlegung
-des Umfangs
-der Zugriffsberechtigung
+…
 
-Art. 3 der
-Verordnung über
-die kantonale
-Einwohnerdatenplattform
+…
 
-Sachbearbeiterin
-oder Sachbearbeiter des Rechtsdienstes
+…
 
 SJD.B.01.014 Migrationsamt
 
@@ -6829,7 +6836,7 @@ SJD.B.02.026 …
 
 …
 
-SJD.B.02.036 …
+SJD.B.02.036
 
 …
 
@@ -6837,7 +6844,10 @@ SJD.B.02.036 …
 
 …
 
-3	Geändert durch Abschnitt II des Nachtrags zur V über die kantonale Einwohnerdatenplattform vom 22. November 2016, nGS 2017-008 (sGS 453.11).
+…
+
+3	Aufgehoben durch Abschnitt II der V über die kantonale Einwohnerdatenplattform vom
+7. Januar 2020, nGS 2020-004 (sGS 453.11).
 4
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 5
@@ -8029,10 +8039,10 @@ Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -8097,6 +8107,27 @@ amtlicher Fachassistent: Tierschutz, Tierseuchen,
 Tierarzneimittel
 und Lebensmittel
 
-9
+Verfügung
+betreffend
+Einschränkung der
+Hundehaltung
 
+Art. 17 ff. des
+Hundegesetzes
+
+Kantonstierärztin
+oder Kantonstierarzt, amtliche
+Tierärztin oder
+amtlicher Tierarzt
+sowie Fachbearbeiterin oder Fach­bearbeiter der Abteilung Tierschutz
+und auffällige
+Hunde
+
+GD.B.01.1010 Amt für
+Verbraucherschutz und
+Veterinärwesen
+
+9
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+10	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
+2019-089.
