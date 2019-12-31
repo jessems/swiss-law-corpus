@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/57258/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/57259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10831"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 950
 Verordnung
 zum Bundesgesetz über das Messwesen
-vom 11. Dezember 2001 (Stand 1. Juli 2014)
+vom 11. Dezember 2001 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni
@@ -250,8 +250,7 @@ Fr. 20.–
 Fr. 50.–
 9.
 Lieferung von Messmitteln nach Aufwand gemäss Absatz 1h
-m.
-Messvorschriften für Lebensmittelzähler
+m. Messvorschriften für Lebensmittelzähler
 Fr. 30.–
 2
 Mit Messmittelherstellern, bei denen Ersteichungen gemacht werden und die regelmässig die Eichmeisterinnen und -meister in Anspruch nehmen, kann eine Pauschale für die
@@ -280,9 +279,9 @@ Anhang 1: Gebiete der vier Eichkreise
 § A1-1 *
 
 Eichkreis LU+1
-Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Ebersecken,
-Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Grosswangen, Hergiswil, Luthern,
-Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
+Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee,
+Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz,
+Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell *
 1
 
 § A1-2 *
@@ -337,6 +336,7 @@ Titel 2
 § 7 Abs. 1, f., 2.
 § 7 Abs. 1, f., 3.
 § A1-1
+§ A1-1 Abs. 1
 § A1-2
 § A1-3
 § A1-4
@@ -354,6 +354,7 @@ Beschlussdatum
 18.01.2011
 18.01.2011
 18.03.2014
+20.08.2019
 18.03.2014
 18.03.2014
 18.03.2014
@@ -371,6 +372,7 @@ Inkrafttreten
 01.03.2011
 01.03.2011
 01.07.2014
+01.01.2020
 01.07.2014
 01.07.2014
 01.07.2014
@@ -383,6 +385,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -405,6 +408,7 @@ G 2010 63
 G 2011 45
 G 2011 45
 G 2014 179
+G 2019-036
 G 2014 179
 G 2014 179
 G 2014 179
@@ -430,6 +434,7 @@ Beschlussdatum
 18.03.2014
 18.03.2014
 18.03.2014
+20.08.2019
 
 Inkrafttreten
 01.01.2002
@@ -447,6 +452,7 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2020
 
 Element
 Erlass
@@ -464,6 +470,7 @@ Titel 2
 § A1-2
 § A1-3
 § A1-4
+§ A1-1 Abs. 1
 
 Änderung
 Erstfassung
@@ -477,6 +484,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -498,3 +506,4 @@ G 2014 179
 G 2014 179
 G 2014 179
 G 2014 179
+G 2019-036
