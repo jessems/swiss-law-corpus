@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "836.1"
 title: "Loi portant introduction à la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/47447/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/47449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8910"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ CHAPITRE II : Allocations familiales
 
 Montants
 
-Art. 3 1 L’allocation pour enfant s’élève à 250 francs par mois.
-2 L’allocation de formation professionnelle s’élève à 300 francs par mois.
+Art. 3 1 L’allocation pour enfant s’élève à 275 francs par mois.14)
+2 L’allocation de formation professionnelle s’élève à 325 francs par mois.14)
 
 L’allocation de
 1 500 francs.13)
@@ -176,9 +176,8 @@ personnel.
 2 Le Département de la Santé et des Affaires sociales rend une décision sur
 
 les demandes en réparation.
-3 Les personnes agissant en tant qu’organes ou agents d’une
+3 Les personnes agissant en tant qu’organes ou agents d’une caisse, d’un
 
-caisse, d’un
 organe de révision ou de contrôle ou auxquelles sont confiées des tâches
 dans le cadre de la législation sur les allocations familiales, sont soumises à
 la même responsabilité pénale que les membres des organes d’exécution et
@@ -419,6 +418,8 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 12) Nouvelle teneur selon le ch. I de la loi du 5 septembre 2012, en vigueur depuis le
 1er janvier 2013
 13) Nouvelle teneur selon le ch. I de la loi du 21 juin 2017, en vigueur depuis le 1 er janvier 2018
+14) Nouvelle teneur selon le ch. I de la loi du 4 septembre 2019, en vigueur depuis le
+1er janvier 2020
 2)
 
 9
