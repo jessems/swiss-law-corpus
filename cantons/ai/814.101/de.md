@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "814.101"
 title: "Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug"
 lang: "de"
-version: "2015-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/814.101/versions/1568/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.101/versions/2124/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug \*
 
 (StKB Abfall)
 
-vom 07.01.1997 (Stand 01.01.2015)
+vom 07.01.1997 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -45,6 +45,8 @@ beschliesst:
 
 <sup>2</sup> Kompostierbare Abfälle: Organische Abfälle, die kompostiert und verwertet werden können.
 
+<sup>2a</sup> Küchenabfälle: Kompostierbare Abfälle, die bei der Bereitstellung oder Verarbeitung von Lebensmitteln anfallen. \*
+
 <sup>3</sup> Separat zu sammelnde Abfälle: Abfälle aus Haushalt, Gewerbe, Industrie und Dienstleistungsbetrieben, welche ganz oder teilweise der Verwertung zugeführt werden können. Diese werden jährlich verbindlich im Gebührentarif aufgeführt.
 
 <sup>4</sup> Sonderabfälle und andere kontrollpflichtige Abfälle: Die in der bundesrätlichen Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005 (VeVa) aufgeführten Abfälle. \*
@@ -70,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Hauskehricht ist im inneren Landesteil gemäss den Vorschriften des Vereins A-Region (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil gemäss den Vorschriften des Zweckverbands Kehrichtverwertung Rheintal (KVR) bereitzustellen und zu entsorgen. Betriebe mit ausserordentlichem Kehrichtanfall können von dieser Regelung ausgenommen werden. \*
 
-<sup>2</sup> Kompostierbare Abfälle sind nach Möglichkeit selbst zu kompostieren. Bei Mehrfamilienhäusern sind Kompostierplätze in angemessener Grösse zur Verfügung zu stellen.
+<sup>2</sup> Kompostierbare Abfälle sind nach Möglichkeit selbst zu kompostieren. \*
 
 <sup>3</sup> Die separat zu sammelnden Abfälle und Sonderabfälle müssen den entsprechenden Spezialabfuhren mitgegeben oder zu den dafür vorgesehenen Sammelstellen gebracht werden. Sie dürfen weder mit anderen Abfällen vermischt noch mit diesen zusammen entsorgt werden. Betriebe führen grössere Mengen dieser Abfälle selbst und auf eigene Kosten der Verwertung zu. Einzelheiten werden vom Departement festgelegt.
 
@@ -80,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> In den Abfallführern werden die zulässigen bzw. zu verwendenden Abfallbehältnisse sowie deren Kennzeichnung vorgeschrieben. Defekte, überfüllte und nicht zugelassene Abfallbehältnisse werden nicht entsorgt.
 
-<sup>2</sup> Die Abfälle sind frühestens am Vorabend des Abfuhrtages bei der bewohnten oder genutzten Liegenschaft an einer für die Durchfahrt der Kehrichtfahrzeuge geeigneten Stelle bereitzustellen. Der Fussgänger- und Fahrverkehr darf nicht behindert werden. In den Wintermonaten ist besonders auf die Schneeräumung Rücksicht zu nehmen.
+<sup>2</sup> Der Fussgänger- und Fahrverkehr darf durch die Bereitstellung der Abfälle nicht behindert werden. In den Wintermonaten ist besonders auf die Schneeräumung Rücksicht zu nehmen. \*
 
 <sup>3</sup> Für einzelne Überbauungen oder Gebiete können Standplätze für die Abfallbehältnisse bezeichnet werden.
 
@@ -117,17 +119,25 @@ beschliesst:
 
 <sup>1</sup> Es werden pro Landesteil Grundgebühren und mengenabhängige Gebühren erhoben.
 
-<sup>2</sup> Die Grundgebühr beträgt Fr. 20.-- bis Fr. 100.-- je überbaute Liegenschaft zuzüglich Fr. 20.-- bis Fr. 100.-- je weitere Miet- oder Eigentumswohnung bzw. weiteren Gewerbe- oder Industriebetrieb. \*
+<sup>2</sup> Grundgebühren werden erhoben, sofern eine Liegenschaft überbaut ist. Die Grundgebühr erhöht sich durch Zuschläge je nach Gebäudenutzung. \*
 
 <sup>3</sup> Von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind mit Bauten und Anlagen, die nicht für Wohn- und Gewerbezwecke errichtet worden sind und weder bewohnt noch gewerblich genutzt werden und bei denen erfahrungsgemäss kein Abfall anfällt. Ebenfalls von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind mit rein technisch genutzten Bauten (wie Trafohäuschen), mit nicht bewohnbaren, der Land- oder Forstwirtschaft dienenden Gebäulichkeiten (wie Waldhütten, Weidstadel, Streueschopfen) oder mit landwirtschaftlich genutzten Alphütten im Alpgebiet gemäss Alpgesetzgebung (Sömmerungsgebietszone). \*
 
-<sup>4</sup> Campingplätze sind den Miet- oder Eigentumswohnungen gleichgestellt. \*
+<sup>4</sup> Standplätze auf Campingplätzen sind Wohnungen gleichgestellt. \*
 
 <sup>5</sup> Für die Bezahlung der Grundgebühr haftet der Grundeigentümer im Zeitpunkt der Rechnungsstellung, die in der Regel in der ersten Jahreshälfte erfolgt. Bei in Stockwerkeigentumsanteile aufgeteilten Liegenschaften haftet die Stockwerkeigentümergemeinschaft für die Bezahlung der gesamten Grundgebühr. \*
 
 ###### Art. 12a \* Ausnahmen
 
 <sup>1</sup> Das Departement kann für grenznahe Gebiete die Abfallbewirtschaftung abweichend regeln und insbesondere mit ausserkantonalen Entsorgern Verträge abschliessen. Die Gebühren für diese Gebiete können abweichend von diesem Standeskommissionsbeschluss geregelt werden.
+
+###### Art. 12b \* Pauschalgebühren
+
+<sup>1</sup> Wer Küchenabfälle in der zentralen Wertstoffsammelstelle entsorgt, entrichtet eine Pauschalgebühr für jedes Kalenderjahr. Es wird unterschieden zwischen Pauschalgebühren für private Haushalte, für Gastgewerbebetriebe und Jugendunterkünfte und für alle anderen Betriebe. Der Vollzug erfolgt durch eine Zugangskontrolle.
+
+<sup>2</sup> Die Pauschalgebühr für Gastgewerbebetriebe und Jugendunterkünfte richtet sich nach der Anzahl gewichteter Sitzplätze. Die Gewichtung erfolgt im Verhältnis der Monate, während denen der Betrieb geöffnet ist, zu einem ganzen Jahr. Fünf Aussensitzplätze entsprechen einem Innensitzplatz.
+
+<sup>3</sup> Die Pauschalgebühr für andere Betriebe richtet sich nach der Anzahl der Standorte, an denen der Betrieb Nahrungsmittel herstellt oder verkauft.
 
 ###### Art. 13 Gebühren, Festlegung
 
@@ -151,13 +161,13 @@ beschliesst:
 
 <sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend auf den 1. Januar 1997 in Kraft.
 
-# A1. Anhang 1: Gebührentarif (inkl. 8% MWSt.)
+# A1. Anhang 1: Gebührentarif (inkl. 7.7% MWSt.) \*
 
 ## A1.1. Grundgebühren
 
-###### Art. A1-1 \*
+###### Art. A1-1 \* Grundgebühr und Zuschläge \*
 
-<sup>1</sup> Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 51.--. Pro weitere Miet- oder Eigentumswohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 33.-- erhoben.
+<sup>1</sup> Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 51.--. Pro weitere Wohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 33.-- erhoben. \*
 
 ## A1.2. Mengenabhängige Gebühren
 
@@ -177,18 +187,39 @@ beschliesst:
 
 <sup>4</sup> Bei der Abgabe von Benzin, Diesel oder Heizölen ist pro Kilogramm eine Entsorgungsgebühr von Fr. 2.-- zu entrichten.
 
-###### Art. A1-4 \* Hauskehricht und kompostierbare Abfälle
+###### Art. A1-3a \* Hauskehricht
 
 <sup>1</sup> Die Gebühren für die Entsorgung von Hauskehricht (gemischte brennbare Abfälle wie Kehricht und Sperrgut) richten sich im inneren Landesteil nach dem Gebührentarif des Vereins A-Region (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil nach dem Gebührentarif des Zweckverbands Kehrichtverwertung Rheintal (KVR).
 
+###### Art. A1-4 \* Kompostierbare Abfälle \*
+
+<sup>1</sup> … \*
+
 <sup>2</sup> Kompostierbare Abfälle können im inneren Landesteil in Säcken oder zu Bündeln gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt oder während den Öffnungszeiten in der zentralen Wertstoffsammelstelle abgeben werden. Es gilt:
 
-- a) Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer Gebührenmarke im Wert von Fr. 1.60 zu versehen;
-- b) Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit zwei Gebührenmarken im Wert von Fr. 3.20 zu versehen;
-- c) Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei Gebührenmarken im Wert von Fr. 4.80 zu versehen;
-- d) Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit vier Gebührenmarken im Wert von Fr. 6.40 zu versehen; sie dürfen maximal ein Gewicht von 25 Kilogramm aufweisen.
+- a) \* Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer Gebührenmarke zu versehen;
+- b) \* Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit zwei Gebührenmarken zu versehen;
+- c) \* Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei Gebührenmarken zu versehen;
+- d) \* Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit vier Gebührenmarken zu versehen; sie dürfen maximal ein Gewicht von 25 Kilogramm aufweisen.
+- e) \* Bei der Abgabe in der zentralen Wertstoffsammelstelle sind pro Kubikmeter Abfall Fr. 25.60 zu bezahlen oder 16 Gebührenmarken abzugeben.
+- f) \* Der Preis einer Gebührenmarke beträgt Fr. 1.60.
 
 <sup>3</sup> Im äusseren Landesteil sind kompostierbare Abfälle direkt beim Kompostplatz Rosenbergsau in Au abzugeben. Die Entsorgungsgebühren richten sich nach dem Gebührentarif des Zweckverbands Kehrichtverwertung Rheintal (KVR).
+
+###### Art. A1-5 \* Küchenabfälle
+
+<sup>1</sup> Die Pauschalgebühr für private Haushalte beträgt Fr. 50.--.
+
+<sup>2</sup> Die Pauschalgebühr für Gastgewerbebetriebe und Jugendunterkünfte beträgt:
+
+- a) Fr. 300.-- bei 50 und weniger gewichteten Sitzplätzen;
+- b) Fr. 400.-- bei 51 bis 100 gewichteten Sitzplätzen;
+- c) Fr. 500.-- bei 101 und mehr gewichteten Sitzplätzen.
+
+<sup>3</sup> Die Pauschalgebühr für andere Betriebe beträgt:
+
+- a) Fr. 250.-- bei einem Standort;
+- b) Fr. 500.-- bei zwei oder mehr Standorten.
 
 cGS -
 
@@ -228,6 +259,25 @@ cGS -
 | 14.05.2013 | 01.01.2013 | Art. A1-4 | geändert | - |
 | 22.04.2014 | 01.01.2015 | Art. 13 Abs. 1 | geändert | - |
 | 22.04.2014 | 01.01.2015 | Art. A1-2 Abs. 2 | geändert | - |
+| 03.03.2020 | 01.01.2020 | Art. 4 Abs. 2a | eingefügt | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. 7 Abs. 2 | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. 8 Abs. 2 | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. 12 Abs. 2 | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. 12 Abs. 4 | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. 12b | eingefügt | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Titel A1. | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-1 | Titel geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-1 Abs. 1 | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-3a | eingefügt | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 | Titel geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 1 | aufgehoben | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, a) | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, b) | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, c) | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, d) | geändert | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, e) | eingefügt | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, f) | eingefügt | 2020-6 |
+| 03.03.2020 | 01.01.2020 | Art. A1-5 | eingefügt | 2020-6 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -238,6 +288,7 @@ cGS -
 | Art. 2 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 3 | 16.08.2004 | 16.08.2004 | eingefügt | - |
 | Art. 4 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 4 Abs. 2a | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 | Art. 4 Abs. 4 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 4 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 5 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | - |
@@ -245,25 +296,43 @@ cGS -
 | Art. 6 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 7 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 7 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 7 Abs. 2 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. 8 Abs. 2 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. 10 | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 10 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 11 Abs. 2 | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 11 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 12 Abs. 2 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 2 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. 12 Abs. 3 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 12 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 4 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. 12 Abs. 5 | 18.12.2001 | 01.01.2002 | eingefügt | - |
 | Art. 12 Abs. 5 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 12a | 14.05.2013 | 01.05.2013 | eingefügt | - |
+| Art. 12b | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 | Art. 13 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | - |
 | Art. 14 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 14 Abs. 2 | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 14 Abs. 2 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
 | Art. 16 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Titel A1. | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. A1-1 | 14.05.2013 | 01.01.2013 | geändert | - |
+| Art. A1-1 | 03.03.2020 | 01.01.2020 | Titel geändert | 2020-6 |
+| Art. A1-1 Abs. 1 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. A1-2 | 14.05.2013 | 01.01.2013 | geändert | - |
 | Art. A1-2 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | - |
 | Art. A1-3 | 14.05.2013 | 01.01.2013 | geändert | - |
+| Art. A1-3a | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 | Art. A1-4 | 14.05.2013 | 01.01.2013 | geändert | - |
+| Art. A1-4 | 03.03.2020 | 01.01.2020 | Titel geändert | 2020-6 |
+| Art. A1-4 Abs. 1 | 03.03.2020 | 01.01.2020 | aufgehoben | 2020-6 |
+| Art. A1-4 Abs. 2, a) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, b) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, c) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, d) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, e) | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
+| Art. A1-4 Abs. 2, f) | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
+| Art. A1-5 | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
