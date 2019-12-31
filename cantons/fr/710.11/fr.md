@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/5916/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/6414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur l'aménagement du territoire et les constr
 
 (ReLATeC)
 
-du 01.12.2009 (version entrée en vigueur le 01.01.2019)
+du 01.12.2009 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -861,7 +861,7 @@ Arrête:
 - a) la construction de nouveaux bâtiments, les démolitions (sous réserve de l'art. 150 al. 1 LATeC), les reconstructions, les agrandissements et les surélévations;
 - b) les réparations et transformations modifiant la structure du bâtiment, ses éléments dignes de protection ou l'affectation des locaux;
 - c) les changements d'affectation de locaux et les modifications d'installations susceptibles de porter atteinte à l'environnement, notamment les nouvelles installations au sens de l'article 2 al. 4 let. a de l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair), les installations notablement modifiées au sens de l'article 8 al. 2 et 3 de l'ordonnance fédérale du 15 décembre 1986 sur la protection contre le bruit (OPB), les installations modifiées au sens de l'article 9 de l'ordonnance fédérale du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI), les installations soumises à l'étude d'impact sur l'environnement au sens de l'article 10a de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE) ainsi que les installations susceptibles de porter atteinte aux eaux;
-- d) les installations de chauffage et les équipements techniques qui leur sont liés, sous réserve de l'article 85 al. 1 let. d;
+- d) les installations de chauffage et/ou d'eau chaude sanitaire et les équipements qui leur sont liés, sous réserve de l'article 85 al. 1 let. d;
 - e) …
 - f) les ouvrages de génie civil tels que remblais, déblais, murs de soutènement d'une hauteur de plus de 1,20 m par rapport au terrain naturel, murs et parois paraphones, conduites, canalisations, captages d'eau, aménagements de cours d'eau, ainsi que les accès à une route publique, les aménagements sommaires de routes communales, les routes et les ponts qui ne sont pas régis par la loi sur les routes;
 - g) l'exploitation de gravières, de décharges et de carrières ainsi que toutes les installations liées à ces exploitations;
@@ -881,7 +881,7 @@ Arrête:
 - b) les travaux d'entretien, de réparation, de rénovation de façades et de toitures qui modifient sensiblement l'aspect de l'ouvrage;
 - c) les changements d'affectation de locaux et les modifications d'installations qui ne nécessitent pas de travaux ni ne sont susceptibles de porter atteinte à l'environnement ou aux eaux;
 - c<sup>bis</sup>) les changements d'affectation en résidences secondaires de logements utilisés comme résidences principales ainsi que les modifications prévues par la législation fédérale sur les résidences secondaires (art. 13 LRS), dans la mesure où cela ne nécessite pas de travaux ni n'est susceptible de porter atteinte à l'environnement ou aux eaux;
-- d) les changements de système de chauffage, y compris les travaux nécessaires à l'aménagement de la nouvelle installation;
+- d) les renouvellements de système de chauffage et/ou d'eau chaude sanitaire, y compris les travaux nécessaires qui y sont liés;
 - e) les installations sanitaires;
 - f) les installations solaires, dans la mesure où elles ne sont pas dispensées de permis en vertu du droit fédéral; sont notamment soumises à l'obligation de permis les installations solaires prévues sur des bâtiments situés dans une zone de protection au sens de l'article 59 LATeC ou dans un périmètre de protection au sens de l'article 72 al. 1 LATeC;
 - g) les déblais et remblais d'une hauteur maximale de 1,20 m par rapport au terrain naturel et dont la surface n'excède pas 500 m²;
@@ -1193,9 +1193,9 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/437)
-- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/439)
-- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/441)
+- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/1321)
+- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/1323)
+- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/1325)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -1251,6 +1251,8 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | 04.12.2018 | Art. 51a al. 3, b) | modifié | 01.01.2019 | 2018_113 |
 | 04.12.2018 | Art. 51e al. 1 | modifié | 01.01.2019 | 2018_113 |
 | 04.12.2018 | Art. 51e al. 1, a) | modifié | 01.01.2019 | 2018_113 |
+| 05.11.2019 | Art. 84 al. 1, d) | modifié | 01.01.2020 | 2019_095 |
+| 05.11.2019 | Art. 85 al. 1, d) | modifié | 01.01.2020 | 2019_095 |
 
 # Tableau des modifications – Par article
 
@@ -1294,10 +1296,12 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | Art. 83a | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 84 | modifié | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 84 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
+| Art. 84 al. 1, d) | modifié | 05.11.2019 | 01.01.2020 | 2019_095 |
 | Art. 85 | modifié | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 85 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 85 | modifié | 27.06.2017 | 01.09.2017 | 2017_060 |
 | Art. 85 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 85 al. 1, d) | modifié | 05.11.2019 | 01.01.2020 | 2019_095 |
 | Art. 87 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 87 | modifié | 27.06.2017 | 01.09.2017 | 2017_060 |
 | Art. 88 | modifié | 19.06.2017 | 01.07.2017 | 2017_054 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/5916/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/6414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Raumplanungs- und Baugesetz
 
 (RPBR)
 
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2019)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -861,7 +861,7 @@ beschliesst:
 - a) der Bau neuer Gebäude, der Abbruch (unter Vorbehalt von Artikel 150 Abs. 1 RPBG), der Wiederaufbau, die Vergrösserung und Aufstockung;
 - b) Ausbesserungen und Umbauten, welche die Gebäudestruktur, die schützenswerten Elemente oder die Zweckbestimmung der Räume verändern;
 - c) Nutzungsänderungen von Räumen und die Änderungen von Anlagen, die die Umwelt beeinträchtigen könnten, insbesondere neue Anlagen im Sinne von Artikel 2 Abs. 4 Bst. a der Luftreinhalte-Verordnung (LRV), wesentlich geänderte Anlagen im Sinne von Artikel 8 Abs. 2 und 3 der Lärmschutz-Verordnung (LSV), geänderte Anlagen im Sinne von Artikel 9 der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV), Anlagen, die der Umweltverträglichkeitsprüfung im Sinne von Artikel 10a des Umweltschutzgesetzes vom 7. Oktober 1983 (USG) unterstehen, und wassergefährdende Anlagen;
-- d) Heizungsanlagen und damit verbundene technische Anlagen unter Vorbehalt von Artikel 85 Abs. 1 Bst. d;
+- d) Heiz- und/oder Warmwasseranlagen und damit verbundene technische Anlagen unter Vorbehalt von Artikel 85 Abs. 1 Bst. d;
 - e) …
 - f) Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Stützmauern, die höher sind als 1,20 m ab gewachsenem Boden, Lärmschutzmauern und –wände, Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von Wasserläufen sowie die Zugänge zu einer öffentlichen Strasse, der summarische Ausbau von Gemeindestrassen, die Strassen und Brücken, die nicht unter die Strassengesetzgebung fallen;
 - g) der Kiesabbau, die Deponien und die Steinbrüche sowie alle Anlagen, die mit diesen Installationen zusammenhängen;
@@ -881,7 +881,7 @@ beschliesst:
 - b) Unterhalts-, Ausbesserungs- und Renovationsarbeiten an Dach und Fassade, die das Aussehen des Bauwerkes wesentlich verändern;
 - c) Nutzungsänderungen und Anlageänderungen, die weder Arbeiten erfordern noch die Umwelt oder Gewässer beeinträchtigen;
 - c<sup>bis</sup>) Umnutzungen zu Zweitwohnzwecken von bisher zu Erstwohnzwecken genutzten Wohnungen sowie Änderungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 13 ZWG), soweit diese weder Arbeiten erfordern noch die Umwelt oder die Gewässer beeinträchtigen;
-- d) Wechsel von Heizsystemen einschliesslich der erforderlichen Arbeiten zur Einrichtung der neuen Anlage;
+- d) der Ersatz von Heiz- und Warmwassersystemen, einschliesslich der damit verbundenen Arbeiten;
 - e) Sanitäranlagen;
 - f) Solaranlagen, sofern sie nicht gemäss dem Bundesrecht bewilligungsfrei sind; insbesondere sind Solaranlagen auf Bauten, die sich in der Schutzzone gemäss Artikel 59 RPBG oder in einem Schutzperimeter gemäss Artikel 72 Abs. 1 RPBG befinden, der Baubewilligungspflicht unterstellt;
 - g) Abgrabungen und Aufschüttungen bis zu einer maximalen Höhe von 1,20 m ab gewachsenem Boden und deren Fläche 500 m² nicht überschreitet;
@@ -1193,9 +1193,9 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Schemas über die geschlossene Bauweise (Art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/438)
-- [Anhang 2: Schemas über die Böschungen und die Mauern (art. 59 und 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/440)
-- [Anhang 3: Schemas über die verringerten Abstände (Art. 82 Abs. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/442)
+- [Anhang 1: Schemas über die geschlossene Bauweise (Art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/1322)
+- [Anhang 2: Schemas über die Böschungen und die Mauern (art. 59 und 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/1324)
+- [Anhang 3: Schemas über die verringerten Abstände (Art. 82 Abs. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/1326)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -1251,6 +1251,8 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 | 04.12.2018 | Art. 51a Abs. 3, b) | geändert | 01.01.2019 | 2018_113 |
 | 04.12.2018 | Art. 51e Abs. 1 | geändert | 01.01.2019 | 2018_113 |
 | 04.12.2018 | Art. 51e Abs. 1, a) | geändert | 01.01.2019 | 2018_113 |
+| 05.11.2019 | Art. 84 Abs. 1, d) | geändert | 01.01.2020 | 2019_095 |
+| 05.11.2019 | Art. 85 Abs. 1, d) | geändert | 01.01.2020 | 2019_095 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1294,10 +1296,12 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 | Art. 83a | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 84 | geändert | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 84 | geändert | 10.12.2014 | 01.01.2015 | 2014_100 |
+| Art. 84 Abs. 1, d) | geändert | 05.11.2019 | 01.01.2020 | 2019_095 |
 | Art. 85 | geändert | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 85 | geändert | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 85 | geändert | 27.06.2017 | 01.09.2017 | 2017_060 |
 | Art. 85 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 85 Abs. 1, d) | geändert | 05.11.2019 | 01.01.2020 | 2019_095 |
 | Art. 87 | geändert | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 87 | geändert | 27.06.2017 | 01.09.2017 | 2017_060 |
 | Art. 88 | geändert | 19.06.2017 | 01.07.2017 | 2017_054 |
