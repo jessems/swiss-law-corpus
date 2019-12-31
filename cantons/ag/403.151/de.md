@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/2287/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/2752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Schulgeld
 
-Vom 16.12.1985 (Stand 01.01.2017)
+Vom 16.12.1985 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Das Schulgeld berechnet sich aus einem Anlage- und einem Betriebskostenanteil sowie aus einem Anteil an den Kosten für den Personalaufwand gemäss Dekret über die Beteiligung am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005[^2]. Anlage- und Betriebskostenanteil dürfen drei Viertel des gemäss den nachstehenden Bestimmungen berechneten Maximalansatzes nicht unterschreiten. \*
+<sup>1</sup> Das Schulgeld berechnet sich aus einem Anlage- und einem Betriebskostenanteil sowie einem Anteil an den Kosten für den Personalaufwand für die Schulleitung. Anlage- und Betriebskostenanteil dürfen drei Viertel des gemäss den nachstehenden Bestimmungen berechneten Maximalansatzes nicht unterschreiten. \*
 
-<sup>2</sup> Für die Musikalische Grundschulung und die Musikschulen der Gemeinden werden spezielle Schulgelder nach dem Durchschnittskostenprinzip der Betriebskosten berechnet.
+<sup>2</sup> Für die Musikschulen der Gemeinden werden spezielle Schulgelder nach dem Durchschnittskostenprinzip der Betriebskosten berechnet. \*
 
 <sup>3</sup> … \*
 
@@ -62,17 +62,17 @@ beschliesst:
 
 <sup>4</sup> Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
 
-<sup>5</sup> Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein, als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 19. September 2012[^3]. Entsprechende Einnahmen sind in Abzug zu bringen, und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. \*
+<sup>5</sup> Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein, als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 19. September 2012[^2]. Entsprechende Einnahmen sind in Abzug zu bringen, und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. \*
 
 ###### § 5
 
 <sup>1</sup> Der Betriebskostenanteil berechnet sich aus dem Nettoaufwand, geteilt durch die Anzahl Schülerinnen und Schüler aller oder der betreffenden Schulstufen. \*
 
-<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die Schulverwaltung, abzüglich der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. \*
+<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb gemäss Lehrplan, die Schulanlagen und die Schulverwaltung, abzüglich der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. \*
 
 ###### § 5a \*
 
-<sup>1</sup> Der Gemeindeanteil an den Kosten des Personalaufwands für Lehrpersonen und Schulleitungen wird gemäss Gemeindebeteiligungsdekret auf die Schulträger verteilt.
+<sup>1</sup> Der Gemeindeanteil an den Kosten des Personalaufwands für Schulleitungen wird gemäss Gemeindebeteiligungsdekret auf die Schulträger verteilt. \*
 
 <sup>2</sup> Die Schulträger belasten ihren Gemeindeanteil ohne Anrechnung einer Standortgunst und getrennt von den übrigen Schulgeldern den Wohngemeinden der Schülerinnen und Schüler.
 
@@ -131,6 +131,10 @@ Bd. 11 S. 651
 | 18.03.2015 | 01.01.2016 | § 5 Abs. 1 | geändert | 2015/5-01 |
 | 18.03.2015 | 01.01.2016 | § 5 Abs. 2 | geändert | 2015/5-01 |
 | 14.09.2016 | 01.01.2017 | § 4 Abs. 3<sup>bis</sup> | aufgehoben | 2016/6-07 |
+| 20.03.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 1 Abs. 2 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 5a Abs. 1 | geändert | 2019/6-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -138,6 +142,8 @@ Bd. 11 S. 651
 |---|---|---|---|---|
 | Erlass | 16.12.1985 | 01.01.1986 | Erstfassung | Bd. 11 S. 651 |
 | § 1 Abs. 1 | 16.11.2005 | 01.01.2006 | geändert | 2005 S. 697 |
+| § 1 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 1 Abs. 2 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 1 Abs. 3 | 19.12.1988 | 01.01.1989 | aufgehoben | Bd. 12 S. 731 |
 | § 2 Abs. 1 | 19.09.2012 | 01.01.2014 | geändert | 2013/7-03 |
 | § 3 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
@@ -158,10 +164,11 @@ Bd. 11 S. 651
 | § 5 Abs. 2 | 19.09.2012 | 01.01.2014 | geändert | 2013/7-03 |
 | § 5 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 5 Abs. 2 | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
+| § 5 Abs. 2 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 5a | 16.11.2005 | 01.01.2006 | eingefügt | 2005 S. 697 |
+| § 5a Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 6 | 19.12.1988 | 01.01.1989 | totalrevidiert | Bd. 12 S. 731 |
 | § 6 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 463 |
 
 [^1]: SAR 401.100
-[^2]: SAR 411.250
-[^3]: SAR 617.113
+[^2]: SAR 617.113
