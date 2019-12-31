@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/54039/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/54040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 400a
 Gesetz
 über die Volksschulbildung
 (VBG)
-vom 22. März 1999 (Stand 1. Januar 2018)
+vom 22. März 1999 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -352,7 +352,7 @@ in eine andere Schulstufe, in Reglementen.
 
 Begriff
 Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des
-Schweizerischen Zivilgesetzbuchs 3 berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
+Schweizerischen Zivilgesetzbuchs3 berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
 1
 
 § 19
@@ -363,8 +363,8 @@ Die Erziehungsberechtigten entscheiden darüber, ob die von ihnen Vertretenen di
 
 2
 
-Sie wirken im Rahmen der Rechtsordnung beim Eintritt in die Kindergartenstufe, in
-die Primarstufe und in die Sonderschule, bei der Beurteilung der Lernenden sowie beim
+Sie wirken im Rahmen der Rechtsordnung beim Eintritt in die Kindergartenstufe, in die
+Primarstufe und in die Sonderschule, bei der Beurteilung der Lernenden sowie beim
 Übertritt in die Sekundarstufe I und beim Entscheid über die Nutzung von Förderangeboten mit.
 3
 
@@ -1117,10 +1117,12 @@ zu einer Musikschule.
 Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
 3
 
-Der Kanton leistet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten,
-einen durchschnittlichen Pro-Kopf-Beitrag von 350 Franken. Der Regierungsrat passt
-den Beitrag nach Bedarf im Rahmen der verfügbaren Mittel an die Kostenentwicklung
-an.
+Der Kanton entrichtet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten,
+Staatsbeiträge an die Betriebskosten. Die Elternbeiträge sind in Abzug zu bringen. Die
+Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten. *
+3bis
+
+Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen ProKopf-Beiträgen. *
 4
 
 Die Lehrpersonen an den Musikschulen verfügen über die persönlichen Eigenschaften
@@ -1220,16 +1222,47 @@ und die Standortgemeinde oder die Träger der Förderangebote und der schulische
 Dienste nicht einigen können.
 4
 
-An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im
-Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit
-der Gemeinden nach Massgabe der Einwohnerzahl getragen. *
+…*
+
+§ 61a *
+
+Gemeindebeiträge
+Die Gemeinden entrichten an die Kosten der Sonderschulung gemäss § 7 Beiträge im
+Umfang von 50 Prozent der Betriebskosten.
+1
+
+2
+
+Die Gemeinden entrichten Beiträge im Umfang von 50 Prozent der dem Kanton entstehenden Kosten für
+a.
+Zusatzbeiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender,
+b.
+das kantonale Weiterbildungsangebot für die Lehrpersonen und für Stellvertretungskosten, welche vom Kanton während der Dauer der Weiterbildung übernommen werden,
+c.
+die Dienstleistungen, welche Dritte im Auftrag des Kantons für das kommunale
+Volksschulbildungsangebot erbringen,
+d.
+Schulentwicklungsprojekte.
+3
+Die Beiträge gemäss den Absätzen 1 und 2 werden von der Gesamtheit der Gemeinden
+nach Massgabe der Einwohnerzahl getragen.
+4
+
+Die Gemeinden leisten dem Kanton für Klassen des Kindergartens, der Basisstufe und
+der Primarschule sowie der Sekundarstufe I, deren Grösse die kantonalen Vorgaben unterschreitet, eine Ausgleichszahlung pro Klasse und Schuljahr von maximal 20 000
+Franken. Der Regierungsrat bestimmt die Höhe.
 
 § 62 *
 
 Kantonsbeiträge
 Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss
-§ 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten. *
+§ 59 Abs. 2) für das kommunale Volksschulangebot. Bei den Betriebskosten der schulund familienergänzenden Tagesstrukturen sind die Elternbeiträge in Abzug zu bringen.
+Die Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten. *
 1
+
+Nr. 400a
+
+21
 
 2
 
@@ -1255,10 +1288,6 @@ Der Kanton kann Beiträge an private Anbieterinnen ausrichten.
 6
 
 Der Regierungsrat regelt das Nähere in einer Verordnung.
-
-Nr. 400a
-
-21
 
 14 Disziplinar-, Straf- und
 Rechtsmittelbestimmungen
@@ -1288,6 +1317,14 @@ Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschw
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
+5
+
+SRL Nr. 40
+
+22
+
+Nr. 400a
+
 15 Schlussbestimmungen
 § 65
 1
@@ -1306,22 +1343,7 @@ Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
 
 § 66
 
-5
-6
-7
-8
-
 Änderung des Gemeindegesetzes8
-
-SRL Nr. 40
-G XIV 361 (SRL Nr. 400)
-G XIV 361 (SRL Nr. 400)
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-
-22
-
-Nr. 400a
 
 § 67
 
@@ -1364,29 +1386,40 @@ Die Gemeinden haben die Sprachstandserhebung gemäss § 55a Absatz 2 spätestens
 1. August 2018 durchzuführen.
 
 § 68
-
-Inkrafttreten
-
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 9
-
-2
-
-Das Gesetz unterliegt dem fakultativen Referendum. 10
+6
+7
+8
 
 9
 
-10
+Inkrafttreten
 
+Der Regierungsrat bestimmt das Inkrafttreten. 9
+
+G XIV 361 (SRL Nr. 400)
+G XIV 361 (SRL Nr. 400)
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
 Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G
 1999 366; SRL Nr. 400y).
+
+Nr. 400a
+2
+
+10
+
+23
+
+Das Gesetz unterliegt dem fakultativen Referendum. 10
+
 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In
 der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314).
 
-Nr. 400a
+24
 
-23
+Nr. 400a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1699,7 +1732,7 @@ G 2016 73
 G 2016 73
 G 2016 73
 
-24
+Nr. 400a
 Element
 § 46 Abs. 2, b.
 § 46 Abs. 2, c.
@@ -1737,6 +1770,8 @@ Element
 § 49b
 § 55a
 § 56
+§ 56 Abs. 3
+§ 56 Abs. 3bis
 § 56 Abs. 4
 § 57
 § 59 Abs. 3
@@ -1745,8 +1780,11 @@ Element
 § 61 Abs. 2
 § 61 Abs. 4
 § 61 Abs. 4
+§ 61 Abs. 4
+§ 61a
 § 62
 § 62
+§ 62 Abs. 1
 § 62 Abs. 1
 § 62 Abs. 2
 § 62 Abs. 2bis
@@ -1761,10 +1799,8 @@ Element
 § 67 Abs. 5
 § 67a
 § 67b
-Anhang 1
-Anhang 2
 
-Nr. 400a
+25
 Beschlussdatum
 14.03.2016
 14.03.2016
@@ -1802,6 +1838,8 @@ Beschlussdatum
 07.11.2016
 14.03.2016
 26.01.2009
+18.02.2019
+18.02.2019
 14.03.2016
 09.12.2013
 14.03.2016
@@ -1810,9 +1848,12 @@ Beschlussdatum
 10.09.2007
 10.09.2007
 24.01.2011
+18.02.2019
+18.02.2019
 05.03.2002
 10.09.2007
 24.01.2011
+18.02.2019
 24.01.2011
 14.03.2016
 24.01.2011
@@ -1825,8 +1866,6 @@ Beschlussdatum
 14.03.2016
 24.01.2011
 10.09.2007
-14.03.2016
-14.03.2016
 14.03.2016
 
 Inkrafttreten
@@ -1866,6 +1905,8 @@ Inkrafttreten
 01.02.2017
 01.08.2016
 01.08.2010
+01.01.2020
+01.01.2020
 01.08.2016
 01.07.2014
 01.08.2016
@@ -1874,9 +1915,12 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2011
+01.01.2020
+01.01.2020
 01.01.2003
 01.01.2008
 01.08.2011
+01.01.2020
 01.08.2011
 01.08.2016
 01.08.2011
@@ -1889,8 +1933,6 @@ Inkrafttreten
 01.08.2016
 01.08.2011
 01.01.2008
-01.08.2016
-01.08.2016
 01.08.2016
 
 Änderung
@@ -1931,11 +1973,16 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1954,8 +2001,6 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-Inhalt geändert
-Inhalt geändert
 
 Fundstelle G
 G 2016 73
@@ -1994,6 +2039,8 @@ G 2007 171
 G 2017-002
 G 2016 73
 G 2010 65
+G 2019-017
+G 2019-017
 G 2016 73
 G 2014 25
 G 2016 73
@@ -2002,9 +2049,12 @@ G 2002 257
 G 2007 342
 G 2007 342
 G 2011 153
+G 2019-017
+G 2019-017
 G 2002 257
 G 2007 342
 G 2011 153
+G 2019-017
 G 2011 153
 G 2016 73
 G 2011 153
@@ -2018,12 +2068,32 @@ G 2016 73
 G 2011 153
 G 2007 342
 G 2016 73
+
+26
+Element
+Anhang 1
+Anhang 2
+
+Nr. 400a
+Beschlussdatum
+14.03.2016
+14.03.2016
+
+Inkrafttreten
+01.08.2016
+01.08.2016
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
 G 2016 73
 G 2016 73
 
 Nr. 400a
 
-25
+27
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2336,7 +2406,7 @@ G 2015 58
 G 2016 73
 G 2016 73
 
-26
+28
 Beschlussdatum
 14.03.2016
 14.03.2016
@@ -2400,6 +2470,9 @@ Beschlussdatum
 20.06.2016
 20.06.2016
 07.11.2016
+18.02.2019
+18.02.2019
+18.02.2019
 
 Nr. 400a
 Inkrafttreten
@@ -2465,6 +2538,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.02.2017
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 21 Abs. 3
@@ -2529,6 +2605,9 @@ Anhang 2
 § 46 Abs. 2, c.
 § 46 Abs. 2, e.
 § 49b
+§ 56 Abs. 3
+§ 56 Abs. 3bis
+§ 61 Abs. 4
 
 Änderung
 geändert
@@ -2593,6 +2672,9 @@ Inhalt geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2016 73
@@ -2657,6 +2739,31 @@ G 2016 73
 G 2016 173
 G 2016 173
 G 2017-002
+G 2019-017
+G 2019-017
+G 2019-017
+
+Nr. 400a
+Beschlussdatum
+18.02.2019
+18.02.2019
+
+29
+Inkrafttreten
+01.01.2020
+01.01.2020
+
+Element
+§ 61a
+§ 62 Abs. 1
+
+Änderung
+eingefügt
+geändert
+
+Fundstelle G
+G 2019-017
+G 2019-017
 
 Nr. 400a-A1
 
