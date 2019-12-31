@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.11"
 title: "Arbeitsmarktgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/103933/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/103935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19984"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 836.11
 
 Arbeitsmarktgesetz (AMG)
-vom 23.06.2003 (Stand 01.01.2017)
+vom 23.06.2003 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 In Ausführung von Artikel 30 Absatz 1 Buchstabe a und Artikel 39 der Kantonsverfassung1), gestützt auf Artikel 7 Absatz 1 Buchstabe d des Bundesgesetzes
@@ -365,9 +365,9 @@ von Arbeitslosigkeit bedrohten Personen,
 d
 für Pilotprojekte, die dazu dienen, Erfahrungen mit neuen arbeitsmarktlichen Massnahmen zu sammeln, bestehende Arbeitsplätze zu erhalten
 oder Arbeitslose wieder einzugliedern,
-e
-für Pilotprojekte, die dazu dienen, die interinstitutionelle Zusammenarbeit
-gemäss Bundesvorschriften zu fördern.
+e * für Pilotprojekte, die dazu dienen, die interinstitutionelle Zusammenarbeit
+nach den Bundesvorschriften zu fördern,
+f * für die Schweizer Berufsmeisterschaften.
 3
 Der Regierungsrat kann zeitlich befristet besondere Massnahmen zur Förderung der Vermittlung und der vorübergehenden Beschäftigung älterer arbeitsloser Personen oder Massnahmen zur Förderung des Vorruhestandes einführen,
 wenn eine andauernde und erhebliche Arbeitslosigkeit, die eine Region, eine
@@ -825,6 +825,8 @@ Beschluss
 19.11.2015
 19.11.2015
 19.11.2015
+12.03.2019
+12.03.2019
 
 14
 Inkrafttreten
@@ -838,6 +840,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
 
 Element
 Art. 17
@@ -850,6 +854,8 @@ Art. 30 Abs. 4
 Art. 31 Abs. 2, b
 Art. 31 Abs. 2, c
 Art. 35 Abs. 1
+Art. 22 Abs. 2, e
+Art. 22 Abs. 2, f
 
 Änderung
 aufgehoben
@@ -862,6 +868,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 16-068
@@ -874,6 +882,8 @@ BAG-Fundstelle
 16-068
 16-068
 16-068
+19-050
+19-050
 
 15
 
@@ -922,7 +932,7 @@ Art. 17
 Titel 4.2
 Art. 20
 Art. 21
-Art. 26
+Art. 22 Abs. 2, e
 
 Beschluss
 23.06.2003
@@ -966,7 +976,7 @@ Beschluss
 19.11.2015
 19.11.2015
 19.11.2015
-19.11.2015
+12.03.2019
 
 Inkrafttreten
 01.01.2004
@@ -1010,7 +1020,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
+01.01.2020
 
 Änderung
 Erstfassung
@@ -1054,7 +1064,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
+geändert
 
 BAG-Fundstelle
 03-117
@@ -1098,10 +1108,12 @@ BAG-Fundstelle
 16-068
 16-068
 16-068
-16-068
+19-050
 
 836.11
 Element
+Art. 22 Abs. 2, f
+Art. 26
 Art. 27 Abs. 1
 Art. 28
 Art. 29
@@ -1115,6 +1127,8 @@ Art. 35 Abs. 1
 
 16
 Beschluss
+12.03.2019
+19.11.2015
 19.11.2015
 11.06.2009
 11.06.2009
@@ -1127,6 +1141,8 @@ Beschluss
 19.11.2015
 
 Inkrafttreten
+01.01.2020
+01.01.2017
 01.01.2017
 01.01.2010
 01.01.2010
@@ -1139,6 +1155,8 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+eingefügt
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1151,6 +1169,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+19-050
+16-068
 16-068
 09-149
 09-149
