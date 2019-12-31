@@ -1,0 +1,2470 @@
+---
+jurisdiction: "BE"
+number: "410.111"
+title: "Verordnung über die bernischen Landeskirchen"
+lang: "de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/134583/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/24145"
+format: "pdf"
+---
+
+1
+
+410.111
+
+Verordnung
+über die bernischen Landeskirchen (LKV)
+vom 24.04.2019 (Stand 01.01.2020)
+
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 37 des Gesetzes vom 21. März 2018 über die bernischen
+Landeskirchen (Landeskirchengesetz, LKG)1) und auf Artikel 13 Absatz 4 des
+Kirchensteuergesetzes vom 16. März 1994 (KStG)2),
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+beschliesst:
+
+1 Allgemeine Bestimmungen
+Art. 1
+1
+Diese Verordnung enthält die Ausführungsbestimmungen zum LKG, soweit
+dieses Gesetz den Kanton für zuständig erklärt und soweit dafür nicht besondere Verordnungen bestehen.
+
+2 Aufgaben kantonaler Stellen
+Art. 2
+Spezialgesetzgebung
+1
+Die Zuständigkeit kantonaler Stellen richtet sich nach der Spezialgesetzgebung.
+Art. 3
+
+Beauftragte oder Beauftragte für kirchliche und religiöse Angelegenheiten
+1
+Die oder der Beauftrage für kirchliche und religiöse Angelegenheiten
+a
+b
+c
+d
+1)
+
+bereitet sämtliche Geschäfte in kirchlichen und religiösen Angelegenheiten der Direktion für Inneres und Justiz vor,
+prüft und beurteilt die von den Landeskirchen in ihren Berichten ausgewiesenen Leistungen im gesamtgesellschaftlichen Interesse,
+verhandelt mit den Landeskirchen über den Beitrag nach Artikel 31 Absatz
+1 LKG und den jeweiligen Anteil jeder Landeskirche,
+veranlasst die Auszahlung der Beiträge des Kantons,
+
+BSG 410.11
+BSG 415.0
+* Änderungstabellen am Schluss des Erlasses
+19-033
+2)
+
+410.111
+e
+f
+g
+
+2
+
+betreut die Geistlichen, die weiterhin vom Kanton angestellt sind,
+nimmt von Amtes wegen Einsitz in die theologischen Prüfungskommissionen und unterstützt deren Sekretariate administrativ,
+stellt den Landeskirchen jährlich die Statistik über ihre Konfessionszugehörigkeit, gegliedert nach Kirchgemeinden und Gesamtkirchgemeinden,
+unentgeltlich zu.
+
+Art. 4
+Amt für Gemeinden und Raumordnung
+1
+Das Amt für Gemeinden und Raumordnung
+a
+
+b
+
+weist jährlich für die Gesamtheit der Kirchgemeinden und der Gesamtkirchgemeinden der jeweiligen Landeskirche die negative Zweckbindung
+der Kirchensteuern der juristischen Personen nach Artikel 1 Absatz 1a
+KStG nach,
+ist zuständig für die Erhebung, Nachführung und Verwaltung der Kirchgemeindegrenzen.
+
+Art. 5
+Steuerverwaltung
+1
+Die Steuerverwaltung
+a
+b
+
+c
+
+bewertet auf Anfrage der Landeskirchen die Dienstwohnungen,
+stellt den Landeskirchen jährlich die für die Berechnung des innerkirchlichen Finanzausgleichs notwendigen Daten zu den Steuererträgen der juristischen und der natürlichen Personen der einzelnen Kirchgemeinden
+und Gesamtkirchgemeinden unentgeltlich zu,
+stellt den einzelnen Kirchgemeinden und Gesamtkirchgemeinden auf deren Begehren die für die Budgetierung und Finanzplanung notwendigen
+Daten zu den Veranlagungen der juristischen und der natürlichen Personen unentgeltlich zur Verfügung.
+
+3 Wahlen in die Legislativen der Landeskirchen
+Art. 6
+Grundsatz
+1
+Die Landeskirchen regeln die Organisation der Wahlen in ihre Legislative in
+einem Reglement und führen diese grundsätzlich selbständig durch.
+Art. 7
+Mitwirkung des Kantons
+1
+Die Landeskirchen können bis spätestens sechs Monate vor dem geplanten
+Wahldatum bei der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter einen Antrag nach Artikel 7 Absatz 3 LKG betreffend Wählbarkeit der vorgeschlagenen Kandidatinnen und Kandidaten einreichen.
+
+3
+
+410.111
+
+2
+
+Die Geschäftsleitung leitet den Antrag an die für die Mitwirkung zuständige
+Regierungsstatthalterin oder an den dafür zuständigen Regierungsstatthalter
+weiter.
+3
+
+Die Regierungsstatthalterin oder der Regierungsstatthalter prüft die Wählbarkeit der vorgeschlagenen Kandidatinnen und Kandidaten und entscheidet darüber.
+4
+
+Sie oder er berät die Landeskirchen und die für die Organisation und Durchführung der Wahlen zuständigen kirchlichen Bezirke in Rechtsfragen, insbesondere zu Wahlverfahren gemäss den kirchlichen Bestimmungen.
+
+4 Register
+4.1 Einwohnerregisterführung über die Zugehörigkeit zu einer
+Landeskirche
+Art. 8
+Einwohnerregister
+1
+Die Einwohnergemeinden und die gemischten Gemeinden halten die Zugehörigkeit einer natürlichen Person zu einer Landeskirche im Einwohnerregister
+fest.
+Art. 9
+Meldepflicht bei Zuzug
+1
+Die Organe der Einwohnerkontrolle haben bei der Anmeldung zuziehender
+Personen deren Zugehörigkeit zu einer Landeskirche festzustellen, in den Akten festzuhalten und den entsprechenden Kirchgemeinden und Gesamtkirchgemeinden mitzuteilen.
+2
+
+Personen, die keiner Landeskirche angehören, haben dies beim Zuzug gegenüber der Einwohnerkontrolle glaubhaft zu machen. Im Zweifelsfall überprüft
+die Einwohnerkontrolle diese Angaben mit den Daten der Einwohnerkontrolle
+am früheren Wohnsitz.
+Art. 10
+Meldepflicht bei Eintritt
+1
+Der Kirchgemeinderat meldet den Eintritt in eine Landeskirche von Personen,
+die bereits in der Gemeinde Wohnsitz haben, innert 30 Tagen der Einwohnerkontrolle und der Steuerregisterführung.
+Art. 11
+Zugehörigkeit des Kindes
+1
+Die Einwohnergemeinden und die gemischten Gemeinden klären bei den Eltern die Zugehörigkeit des Kindes zu einer Landeskirche ab.
+
+410.111
+
+4
+
+4.2 Kirchensteuerregister
+Art. 12
+Zuständigkeit und Meldepflicht
+1
+Die Einwohnergemeinden und die gemischten Gemeinden führen die Kirchensteuerregister.
+2
+
+Sie melden den Kirchgemeinden und den Gesamtkirchgemeinden die erforderlichen Personendaten für die Führung ihrer Mitgliederverzeichnisse und
+Stimmregister monatlich oder nach Absprache mit den Kirchgemeinden und
+den Gesamtkirchgemeinden. Sie melden namentlich die Versichertennummer
+nach Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)1)
+Art. 13
+Entschädigung für die Registerführung
+1
+Die Kirchgemeinden und die Gesamtkirchgemeinden entschädigen die
+Einwohnergemeinden oder die gemischten Gemeinden für die Registerführung
+mit zwei Franken pro steuerpflichtige Person pro Jahr.
+2
+
+Die Entschädigung für Ehepaare oder in einer registrierten Partnerschaft
+lebende Personen beträgt ebenfalls zwei Franken pro Jahr.
+3
+
+Weitere Dienstleistungen der Einwohnergemeinden oder der gemischten
+Gemeinden auf Ersuchen der Kirchgemeinden werden zusätzlich nach Vereinbarung oder gestützt auf die Ansätze der Gebührenordnung der Einwohnergemeinden entschädigt.
+
+5 Austritt aus einer Landeskirche
+Art. 14
+Austrittserklärung
+1
+Wer aus einer Landeskirche austreten will, hat dies mit einer schriftlichen und
+handschriftlich unterzeichneten Erklärung mitzuteilen.
+2
+
+Die Austrittserklärung ist an den Kirchgemeinderat oder an eine durch diesen
+bezeichnete Stelle zu richten.
+Art. 15
+Austritt von Kindern
+1
+Der Austritt von Kindern, die das 16. Altersjahr noch nicht vollendet haben, ist
+von den Inhaberinnen und Inhabern der elterlichen Sorge zu erklären.
+
+1)
+
+SR 831.10
+
+5
+
+410.111
+
+Art. 16
+Zeitpunkt
+1
+Der Austritt gilt als zu jenem Zeitpunkt vollzogen, in dem die Austrittserklärung
+der zuständigen Stelle (Art. 14 Abs. 2), der Schweizerischen Post oder einer
+schweizerischen diplomatischen oder konsularischen Vertretung übergeben
+wird.
+Art. 17
+
+Information der Einwohnergemeinde oder der gemischten
+Gemeinde
+1
+Der Kirchgemeinderat oder die von ihm bezeichnete Stelle meldet den Austritt
+innert 30 Tagen der Einwohnergemeinde oder der gemischten Gemeinde.
+
+6 Kirchgemeinden und Gesamtkirchgemeinden
+6.1 Namen und Gebiet
+Art. 18
+Namen
+1
+Die Namen der Kirchgemeinden werden in den Anhängen 1 bis 3 dieser Verordnung festgelegt.
+Art. 19
+Gebiet
+1
+Die Lage und der Verlauf der Grenzen der evangelisch-reformierten, der römisch-katholischen und der christkatholischen Kirchgemeinden werden in digitalen kantonalen Geobasisdaten rechtsverbindlich festgelegt.
+Art. 20
+Kantonale Fachstelle
+1
+Das Amt für Gemeinden und Raumordnung ist die kantonale Fachstelle für
+Geobasisdaten und
+a
+b
+c
+
+erlässt Vorgaben für deren Erhebung, Nachführung und Verwaltung,
+gibt die entsprechenden Geodaten- und Darstellungsmodelle vor,
+sorgt für die erstmalige Erfassung und Nachführung der Geobasisdaten in
+der vorgegebenen Qualität.
+
+Art. 21
+Erfassung und Nachführen der Geobasisdaten
+1
+Die erstmalige Erfassung der Kirchgemeindegrenzen in Geobasisdaten basiert auf
+a
+
+1)
+
+dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung
+der evangelisch-reformierten Kirchgemeinden des Kantons Bern (Stand
+31.12.2019)1),
+BSG 411.21
+
+410.111
+
+6
+
+b
+
+dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung
+der römisch-katholischen Kirchgemeinden des Kantons Bern (Stand
+31.12.2019)2),
+c
+dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung
+der christkatholischen Kirchgemeinden des Kantons Bern (Stand am
+31.12.2019)3)
+2
+Die Nachführung der Geobasisdaten erfolgt jeweils gestützt auf einen Regierungsratsbeschluss, mit dem die angepassten Kirchgemeindegrenzen genehmigt werden. Der Beschluss wird den betroffenen Landeskirchen zur Kenntnis
+gebracht.
+3
+
+Blosse Grenz- und Fehlerbereinigungen fallen in die Kompetenz des Amtes
+für Gemeinden und Raumordnung.
+Art. 22
+Beziehung zu den Einwohnergemeindegrenzen
+1
+Nimmt der Regierungsrat Änderungen der Gemeindegrenzen vor, hat er in
+seinem Beschluss über deren Auswirkungen auf die Grenzen der Kirchgemeinden zu entscheiden.
+2
+
+Blosse Grenz- und Fehlerbereinigungen bei den Gemeindegrenzen gelten
+ohne weiteres auch für die Kirchgemeindegrenzen.
+
+6.2 Zugehörigkeit zu einer französisch- oder einer zweisprachigen
+Kirchgemeinde im deutschsprachigen Kantonsgebiet
+Art. 23
+
+Französischsprachige Mitglieder von evangelisch-reformierten
+Kirchgemeinden
+1
+Die französischsprachigen Mitglieder der evangelisch-reformierten Landeskirche mit Wohnsitz im deutschsprachigen Kantonsgebiet und im Einzugsgebiet
+einer französisch- oder einer zweisprachigen Kirchgemeinde nach Anhang 1
+können entweder der deutschsprachigen Kirchgemeinde ihres Wohnsitzes
+oder der entsprechenden französisch- oder zweisprachigen Kirchgemeinde
+angehören.
+2
+
+Das Wahlrecht gilt auch für die Ehegattin oder den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner und für die Kinder, sofern diese
+der evangelisch-reformierten Landeskirche angehören.
+
+2)
+3)
+
+BSG 411.31
+BSG 411.41
+
+7
+
+410.111
+
+3
+
+Wer in eine Gemeinde zuzieht und ein Wahlrecht nach Absatz 1 oder 2 hat,
+teilt der Einwohnerkontrolle mit, welcher Kirchgemeinde sie oder er angehören
+will.
+Art. 24
+
+Französischsprachige Mitglieder von römisch-katholischen Kirchgemeinden
+1
+Die französischsprachigen Mitglieder der römisch-katholischen Landeskirche
+mit Wohnsitz im deutschsprachigen Kantonsgebiet und im Einzugsgebiet einer
+französisch- oder zweisprachigen Kirchgemeinde nach Anhang 2 können entweder der deutschsprachigen Kirchgemeinde ihres Wohnsitzes oder der entsprechenden französisch- oder zweisprachigen Kirchgemeinde angehören.
+2
+
+Das Wahlrecht gilt auch für die Ehegattin oder den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner und für die Kinder, sofern diese
+der römisch-katholischen Landeskirche angehören.
+3
+
+Wer in eine Gemeinde zuzieht und ein Wahlrecht nach Absatz 1 oder 2 hat,
+teilt der Einwohnergemeinde mit, welcher Kirchgemeinde sie oder er angehören will.
+Art. 25
+Übertritt
+1
+Wünscht ein Kirchenmitglied gestützt auf Artikel 23 und Artikel 24 den Übertritt in die Kirchgemeinde der anderen Sprache, stellt es bei dieser ein Übertrittsgesuch.
+2
+
+Dieses ist schriftlich und unterzeichnet an den Kirchgemeinderat oder an eine
+durch diesen bezeichnete Stelle zu richten.
+3
+
+Der Kirchgemeinderat oder die bezeichnete Stelle meldet den Übertritt innert
+30 Tagen der bisherigen Kirchgemeinde sowie der zuständigen Einwohnerkontrolle.
+4
+
+Das in die neue Kirchgemeinde übertretende Kirchenmitglied ist vom Tag des
+Übertritts an in der neuen Kirchgemeinde stimm- und wahlberechtigt.
+Art. 26
+Kirchensteuer
+1
+Jedes Kirchenmitglied mit Wohnsitz im deutschsprachigen Kantonsgebiet ist
+in der deutschsprachigen Kirchgemeinde seines Wohnsitzes steuerpflichtig.
+2
+
+Die Gesamtkirchgemeinden mit französischsprachigen Kirchgemeinden sind
+berechtigt, die Kirchensteuern der ausserhalb der Gesamtkirchgemeinde
+wohnhaften französischsprachigen Mitglieder bei den deutschsprachigen Kirchgemeinden am Wohnsitz dieser Mitglieder einzufordern.
+
+410.111
+
+8
+
+3
+
+Zweisprachige Kirchgemeinden, die für ihre französischsprachigen Mitglieder
+ein grösseres Gemeindegebiet aufweisen als für die deutschsprachigen (Art. 11
+Abs. 3 LKG), können die Kirchensteuern ihrer französischsprachigen Mitglieder
+bei den deutschsprachigen Kirchgemeinden am Wohnsitz dieser Mitglieder einfordern.
+4
+
+Für die Bestimmung des Anspruchs können die Kirchgemeinden bei der Steuerverwaltung einmal jährlich die dafür notwendigen Informationen (steuerbares
+Einkommen und steuerbares Vermögen) beziehen.
+5
+
+Bei einem Übertritt während des Kalenderjahres wird der Anspruch anteilmässig auf die betroffenen Kirchgemeinden aufgeteilt.
+
+7 Zugang der Kirchgemeinden und der Gesamtkirchgemeinden auf
+beim Kanton erfasste Daten
+Art. 27
+1
+Die Zugangsberechtigung und der Umfang des Zugangs der Kirchgemeinden
+und Gesamtkirchgemeinden zu den Daten der GERES-Plattform richten sich
+nach den Bestimmungen des Benutzerprofils Nr. 11 des Anhangs 1 der Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV) 1)
+
+8 Beiträge des Kantons für Leistungen im
+gesamtgesellschaftlichen Interesse
+Art. 28
+Gesamtgesellschaftliche Leistungen
+1
+Leistungen im gesamtgesellschaftlichen Interesse im Sinne von Artikel 31
+LKG sind Tätigkeiten der Landeskirchen, die dem Gemeinwohl dienen und allen Menschen offen stehen.
+Art. 29
+Berichterstattung
+1
+Die Landeskirchen erstatten der oder dem Beauftragten für kirchliche und religiöse Angelegenheiten alle sechs Jahre, jeweils bis Ende Januar des vierten
+Jahres einer Beitragsperiode Bericht über die Verwendung der kantonalen Beiträge in den Jahren eins und zwei der laufenden sowie den Jahren drei bis
+sechs der vorangegangenen Beitragsperiode, sowie über ihre in dieser Zeit im
+gesamtgesellschaftlichen Interesse erbrachten Leistungen.
+2
+
+Die Berichterstattung umfasst auch die von den Kirchgemeinden, Gesamtkirchgemeinden und regionalen Einheiten eingesetzten Mittel.
+1)
+
+BSG 152.051
+
+9
+
+410.111
+
+Art. 30
+Inhalt der Berichte
+1
+Die Landeskirchen äussern sich in ihren Berichten insbesondere zu den folgenden Punkten:
+a
+
+ihrem Aufwand und Ertrag sowie zum Aufwand und Ertrag ihrer Kirchgemeinden, Gesamtkirchgemeinden und ihrer regionalen Einheiten,
+b
+den von ihnen, ihren Kirchgemeinden, Gesamtkirchgemeinden und regionalen Einheiten erbrachten Leistungen im gesamtgesellschaftlichen Interesse,
+c
+dem Gesamtvolumen der Zeit, die sie sowie ihre Kirchgemeinden, Gesamtkirchgemeinden und regionalen Einheiten für unentgeltliche und ehrenamtliche Tätigkeiten im gesamtgesellschaftlichen Interesse eingesetzt
+haben,
+d
+ihrer Gesamtsituation und den besonderen Herausforderungen.
+2
+Zur Vereinheitlichung der Berichterstattung der drei Landeskirchen kann die
+Direktion für Inneres und Justiz verbindliche Vorgaben erlassen. Sie hört die
+Landeskirchen dazu vorgängig an.
+Art. 31
+Weitere Unterlagen
+1
+Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten kann
+bei den Landeskirchen unter Ansetzung einer angemessenen Frist die Herausgabe weiterer, für die Bewertung der im gesamtgesellschaftlichen Interesse erbrachten Leistungen, nötigen Daten verlangen.
+Art. 32
+
+Beurteilung der Berichte durch die oder den Beauftragten für
+kirchliche und religiöse Angelegenheiten
+1
+Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten prüft
+und beurteilt die von den Landeskirchen eingereichten Berichte und Daten.
+2
+
+a
+b
+
+Sie oder er berücksichtigt
+den buchhalterisch erfassten Gesamtaufwand für Leistungen im gesamtgesellschaftlichen Interesse der Kirchgemeinden, der Gesamtkirchgemeinden, der Landeskirchen sowie der regionalen Einheiten,
+das Gesamtvolumen der Zeit, die in den Kirchgemeinden, den Gesamtkirchgemeinden und den Landeskirchen sowie ihren regionalen Einheiten
+für unentgeltliche und ehrenamtliche Tätigkeiten im gesamtgesellschaftlichen Interesse eingesetzt worden ist.
+
+410.111
+
+10
+
+Art. 33
+
+Volumen der anerkannten Leistungen im gesamtgesellschaftlichen Interesse
+1
+Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten bespricht mit den Landeskirchen die von ihnen jeweils erbrachten und vom
+Kanton insgesamt anerkannten Leistungen im gesamtgesellschaftlichen Interesse, bereinigt anschliessend ihre bzw. seine Beurteilung der Berichte der
+Landeskirchen und unterbreitet das Resultat der Direktion für Inneres und Justiz zur Genehmigung.
+2
+
+Können sich die oder der Beauftragte für kirchliche und religiöse Angelegenheiten und die Landeskirchen darüber nicht einigen, führt die Direktion für Inneres und Justiz die Verhandlungen weiter und legt fest, in welchem Umfang und
+in welchem Verhältnis die Leistungen der Landeskirchen als gesamtgesellschaftlich im Sinne von Artikel 31 LKG anerkannt werden.
+Art. 34
+
+Festlegen der Höhe des Beitrags an die Landeskirchen für die
+nächste Beitragsperiode
+1
+Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten verhandelt mit den Landeskirchen über die Höhe des Beitrags des Kantons nach Artikel 31 Absatz 1 LKG für die folgende Beitragsperiode und unterbreitet das Re sultat der Direktion für Inneres und Justiz zur Genehmigung.
+2
+
+Können sich die oder der Beauftragte für kirchliche und religiöse Angelegenheiten und die Landeskirchen über die Höhe nicht einigen oder genehmigt die
+Direktion für Inneres und Justiz den ausgehandelten Beitrag nicht, führt die Direktion die Verhandlungen mit den Landeskirchen über die Höhe des Beitrags
+fort und entscheidet, bis Ende des vierten Jahres einer Beitragsperiode, über
+ihren Antrag zur Beitragshöhe an den Regierungsrat.
+3
+
+Die Landeskirchen erhalten in diesem Fall die Gelegenheit, der Direktion für
+Inneres und Justiz zuhanden des Regierungsrates dazu eine Stellungnahme
+abzugeben.
+Art. 35
+
+Antrag der Direktion für Inneres und Justiz an den Regierungsrat
+zuhanden des Grossen Rats
+1
+Die Direktion für Inneres und Justiz unterbreitet dem Regierungsrat den Antrag zuhanden des Grossen Rates betreffend Höhe des Beitrags des Kantons
+nach Artikel 31 Absatz 1 LKG.
+2
+
+a
+
+Sie unterbreitet dem Regierungsrat gleichzeitig
+die Berichte der Landeskirchen nach Artikel 30 Absatz 1,
+
+11
+
+410.111
+
+b
+
+die von der oder vom Beauftragten für kirchliche und religiösen Angelegenheiten verfasste Stellungnahme zu den Berichten der Landeskirchen
+nach Artikel 32 Absatz 1 sowie gegebenenfalls
+c
+die Stellungnahmen der Landeskirchen nach Artikel 34 Absatz 3.
+3
+Der Regierungsrat beschliesst über den Antrag zuhanden des Grossen Rates
+betreffend die Höhe des Beitrags des Kantons nach Artikel 31 Absatz 1 LKG.
+Art. 36
+Festsetzen des Beitrages durch den Grossen Rat
+1
+Der Grosse Rat beschliesst jeweils spätestens in der Wintersession des fünften Jahres einer Beitragsperiode den Kredit für den Beitrag des Kantons an die
+Landeskirchen nach Artikel 31 Absatz 1 LKG.
+Art. 37
+Aufteilung des Beitrages unter den Landeskirchen
+1
+Die Direktion für Inneres und Justiz stellt dem Regierungsrat Antrag, wie der
+vom Grossen Rat beschlossene Beitrag im Sinne von Artikel 33 LKG unter den
+Landeskirchen aufzuteilen ist.
+2
+
+Der Regierungsrat legt jeweils bis spätestens Ende Dezember des fünften
+Jahres einer Beitragsperiode den Anteil jeder Landeskirche fest.
+3
+
+Er beschliesst kantonal letztinstanzlich.
+
+Art. 38
+Auszahlung
+1
+Der Kanton überweist den Landeskirchen die Beiträge nach Artikel 29 ff LKG
+alljährlich monatlich in zwölf gleichmässigen Tranchen.
+2
+
+Die Zahlung erfolgt bis jeweils am 10. des Monats. Fällt der 10. des Monats
+auf ein Wochenende oder einen Feiertag, erfolgt die Zahlung am nächsten
+Arbeitstag.
+
+9 Übergangs- und Schlussbestimmungen
+Art. 39
+
+Festlegen der Beiträge nach Artikel 31 Absatz 1 LKG für die erste
+Beitragsperiode ab 2026
+1
+Die Landeskirchen erstatten ihren Berichte nach Artikel 30 Absatz 1 erstmals
+bis Ende Januar 2023 bei der oder dem Beauftragten für kirchliche und religiöse Angelegenheiten.
+2
+
+Sie berichten darin über ihre in den Jahren 2020 und 2021 aufgewendeten
+Mittel sowie über ihre in diesem Zeitraum erbrachten Leistungen im gesamtgesellschaftlichen Interesse.
+3
+
+Im Übrigen richtet sich das Verfahren nach den Artikeln 30 ff.
+
+410.111
+
+12
+
+Art. 40
+Übergabe der Personaldaten an die Landeskirchen
+1
+Die Landeskirchen erhalten per 1. Januar 2020 von der oder vom Beauftragten für kirchliche und religiöse Angelegenheiten die für die Personaladministration der übernommenen Geistlichen nötigen Personaldaten in elektronischer
+Form und auf Papier.
+2
+
+Alle Personaldaten werden von der oder dem Beauftragten für kirchliche und
+religiöse Angelegenheiten aufbewahrt und fünf Jahre nach der Übergabe der
+Dienstverhältnisse von dieser oder diesem vernichtet (Art. 6 Abs. 3 Personalverordnung vom 18. Mai 2005 (PV)1).
+Art. 41
+Aufhebung von Erlassen
+1
+Folgende Erlasse werden aufgehoben:
+1.
+2.
+3.
+4.
+5.
+
+Verordnung vom 19. Oktober 1994 betreffend die Feststellung der Zugehörigkeit zu einer Landeskirche2);
+Verordnung vom 21. November 2012 über die Zugehörigkeit zu einer französischsprachigen evangelisch-reformierten Kirchgemeinde im deutschen
+Sprachgebiet3);
+Verordnung vom 22. September 1976 über die Mitgliedschaft bei der
+Französischen römisch-katholischen Kirchgemeinde Bern und Umgebung4);
+Verordnung vom 24. April 2013 über das Arbeitsverhältnis der evangelisch-reformierten und christkatholischen Lernvikarinnen und Lernvikare
+(Lernvikariatsanstellungsverordnung, LVAV)5);
+Verordnung vom 19. Oktober 1994 über die Entschädigung der Gemeinden für die Registerführung im Kirchenwesen6).
+
+Art. 42
+Vorläufige Weitergeltung von Erlassen
+1
+Die folgenden Erlasse finden nur noch auf die gestützt auf Artikel 38 Absatz 1
+LKG weiterhin vom Kanton angestellten Geistlichen Anwendung und bleiben
+solange in Kraft, bis diese an andere Arbeitgeber übergeben worden sind:
+a
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+Verordnung vom 9. November 2005 über die Weiterbildung und den Studienurlaub für Pfarrerinnen und Pfarrer der Landeskirchen 7);
+BSG 153.011.1
+BSG 410.141
+BSG 411.211
+BSG 411.324.12
+BSG 414.312
+BSG 415.11
+BSG 414.111
+
+13
+
+410.111
+
+b
+
+Verordnung vom 19. Oktober 2011 über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen (APHV)1);
+c
+Verordnung vom 10. September 2008 über die Entschädigung für pfarramtliche Funktionen bei Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV)2).
+2
+Die Aufhebung der in Absatz 1 genannten Verordnungen ist öffentlich zu publizieren.
+Art. 43
+Änderung von Erlassen
+1
+Die folgenden Erlasse werden geändert:
+a
+
+Verordnung vom 12. März 2008 über die Harmoniniserung amtlicher Register (RegV)3).
+Personalverordnung vom 18. Mai 2005 (PV)4);
+Verordnung vom 5. November 1997 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)5).
+
+b
+c
+
+Art. 44
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2020 in Kraft.
+
+A1 Anhang 1 zu Artikel 18 Absatz 1: Namen der evangelischreformierten Kirchgemeinden
+Art. A1-1 Verwaltungsregion Berner Jura
+1
+Der Verwaltungskreis Berner Jura umfasst die folgenden Kirchgemeinden:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+1)
+2)
+3)
+4)
+5)
+
+Bévilard
+Corgémont-Cortébert
+Courtelary-Cormoret
+Court
+Diesse
+Grandval
+La Ferrière
+La Neuveville
+Moutier
+Nods
+
+BSG 414.311
+BSG 414.522
+BSG 152.051
+BSG 153.011.1
+BSG 910.112
+
+410.111
+
+14
+
+11 * Haute-Birse
+12 Renan (BE)
+13 Rondchâtel
+14 Saint-Imier
+15 Sonceboz-Sombeval
+16 Sonvilier
+17 Sornetan
+18 * …
+19 Tramelan
+20 Villeret
+Art. A1-2 Verwaltungsregion Seeland
+1
+Der Verwaltungskreis Biel/Bienne umfasst die folgenden Kirchgemeinden:
+1*
+
+Gesamtkirchgemeinde Biel, umfassend die deutschsprachige Kirchgemeinde Biel und die Paroisse française de Bienne
+2 * Bürgelen
+3 * Gottstatt
+4 * Lengnau
+5 * Nidau
+6 * Pieterlen
+7 * Pilgerweg Bielersee
+8 * Sutz
+9* …
+2
+Der Verwaltungskreis Seeland umfasst die folgenden Kirchgemeinden:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+Aarberg
+Arch
+Bargen
+Büren an der Aare und Meienried
+Diessbach
+Erlach-Tschugg
+Gampelen-Gals
+Grossaffoltern
+Ins
+Kallnach-Niederried
+Kappelen-Werdt
+Leuzigen
+Lyss
+Oberwil bei Büren
+Radelfingen
+
+15
+
+410.111
+
+16 * Rapperswil (BE)
+17 Rüti bei Büren
+18 Schüpfen
+19 Seedorf
+20 Siselen-Finsterhennen
+21 Täuffelen
+22 Vinelz-Lüscherz
+23 Walperswil-Bühl
+24 Wengi bei Büren
+Art. A1-3 Verwaltungsregion Emmental-Oberaargau
+1
+Der Verwaltungskreis Oberaargau umfasst die folgenden Kirchgemeinden:
+1
+Aarwangen
+2
+Bleienbach
+3
+Eriswil
+4
+Huttwil
+5
+Herzogenbuchsee
+6
+Langenthal
+7
+Lotzwil
+8
+Madiswil
+9
+Melchnau
+10 Niederbipp
+11 Oberbipp
+12 Roggwil
+13 Rohrbach
+14 Seeberg
+15 Thunstetten
+16 Ursenbach
+17 Walterswil
+18 Wangen an der Aare
+19 Wynau
+20 Wyssachen
+2
+Der Verwaltungskreis Emmental umfasst folgende Kirchgemeinden:
+1
+2
+3
+4
+5
+6
+
+Affoltern im Emmental
+Bätterkinden
+Burgdorf
+Dürrenroth
+Eggiwil
+Hasle bei Burgdorf
+
+410.111
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+
+16
+
+Heimiswil
+Hindelbank
+Kirchberg
+Koppigen
+Krauchthal
+Langnau im Emmental
+Lauperswil
+Lützelflüh
+Oberburg
+Röthenbach im Emmental
+Rüderswil
+Rüegsau
+Schangnau
+Signau
+Sumiswald
+Trachselwald
+Trub
+Trubschachen
+Utzenstorf
+Wasen im Emmental
+Wynigen
+
+Art. A1-4 Verwaltungsregion Bern-Mittelland
+1
+Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
+1*
+
+Gesamtkirchgemeinde Bern, umfassend die zwölf Kirchgemeinden Bethlehem, Bümpliz, Paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johannes, Markus, Matthäus Bern und Bremgarten, Münster, Nydegg, Paulus, Petrus
+2 * Bernisch und freiburgisch Ferenbalm
+3 * Bernisch und freiburgisch Kerzers
+4 * Belp, Belpberg und Toffen
+5 * Bernisch Messen
+6 * Biglen
+7 * Bolligen
+8 * Frauenkappelen
+9 * Gerzensee
+10 * Grafenried
+11 * Grosshöchstetten
+
+17
+12 * Guggisberg
+13 * Jegenstorf-Urtenen
+14 * Ittigen
+15 * Kehrsatz
+16 * Kirchdorf
+17 * Kirchlindach
+18 * Köniz
+19 * Konolfingen
+20 * Laupen
+21 * Limpach
+22 * Linden
+23 * Meikirch
+24 * Mühleberg
+25 * Münchenbuchsee-Moosseedorf
+26 * Münchenwiler-Clavaleyres, Bernisch Murten
+27 * Münsingen
+28 * Muri-Gümligen
+29 * Neuenegg
+30 * Oberbalm
+31 * Oberdiessbach
+32 * Ostermundigen
+33 * Riggisberg
+34 * Rüeggisberg
+35 * Rüschegg
+36 * Schlosswil
+37 * Schwarzenburg
+38 * Stettlen
+39 * Thurnen
+40 * Vechigen
+41 * Walkringen
+42 * Wichtrach
+43 * Wohlen bei Bern
+44 * Worb
+45 * Zimmerwald
+46 * Zollikofen
+2
+…*
+
+410.111
+
+410.111
+
+18
+
+Art. A1-5 Verwaltungsregion Oberland
+1
+Der Verwaltungskreis Thun umfasst die folgenden Kirchgemeinden:
+1
+Amsoldingen
+2
+Blumenstein
+3
+Buchen
+4
+Buchholterberg
+5
+Gurzelen-Seftigen
+6
+Heimberg
+7
+Hilterfingen
+8
+Reutigen
+9
+Schwarzenegg
+10 Sigriswil
+11 Steffisburg
+12 Thierachern
+13 * Gesamtkirchgemeinde Thun, umfassend die fünf Kirchgemeinden ThunStadt, Strättligen, Lerchenfeld, Goldiwil-Schwendibach und Paroisse
+française de Thoune
+14 * Wattenwil-Forst
+2
+…*
+3
+
+Der Verwaltungskreis Obersimmental-Saanen umfasst die folgenden Kirchgemeinden:
+1
+Boltigen
+2 * Saanen-Gsteig
+3
+Lauenen
+4
+Lenk
+5* …
+6
+Sankt Stephan
+7
+Zweisimmen
+4
+Der Verwaltungskreis Frutigen-Niedersimmental umfasst die folgenden Kirchgemeinden:
+1
+2
+3
+4
+5
+6
+7
+
+Adelboden
+Aeschi-Krattigen
+Därstetten
+Diemtigen
+Erlenbach im Simmental
+Frutigen
+Kandergrund-Kandersteg
+
+19
+
+410.111
+
+8
+Oberwil im Simmental
+9
+Reichenbach im Kandertal
+10 Spiez
+11 Wimmis
+5
+Der Verwaltungskreis Interlaken-Oberhasli umfasst die folgenden Kirchgemeinden:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+Beatenberg
+Brienz
+Gadmen
+Grindelwald
+Gsteig-Interlaken
+Guttannen
+Habkern
+Innertkirchen
+Lauterbrunnen
+Leissigen-Därligen
+Meiringen
+Ringgenberg
+Unterseen
+
+A2 Anhang 2 zu Artikel 18 Absatz 2: Namen der römischkatholischen Kirchgemeinden
+Art. A2-1 Verwaltungsregion Berner Jura
+1
+Der Verwaltungskreis Berner Jura umfasst die folgenden Kirchgemeinden:
+1
+2
+3
+4
+5
+6
+
+La Neuveville
+Malleray-Bévilard
+Moutier
+Tavannes
+Tramelan
+Vallon de Saint-Imier
+
+Art. A2-2 Verwaltungsregion Seeland
+1
+Der Verwaltungskreis Biel/Bienne umfasst die folgenden Kirchgemeinden:
+1
+2
+
+Biel und Umgebung
+Pieterlen
+2
+Der Verwaltungskreis Seeland umfasst die folgende Kirchgemeinde:
+1
+
+Seeland-Lyss
+
+410.111
+
+20
+
+Art. A2-3 Verwaltungsregion Emmental-Oberaargau
+1
+Der Verwaltungskreis Oberaargau umfasst die folgende Kirchgemeinde:
+1
+2
+
+Langenthal
+Der Verwaltungskreis Emmental umfasst die folgenden Kirchgemeinden:
+
+1
+2
+3
+
+Burgdorf
+Utzenstorf
+Langnau im Emmental
+
+Art. A2-4 Verwaltungsregion Bern-Mittelland
+1
+Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
+1*
+
+Gesamtkirchgemeinde Bern und Umgebung, umfassend die zwölf Kirchgemeinden Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern;
+Sankt Mauritius, Bern; Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern; Paroisse de langue française de Berne et environs
+2 * Konolfingen
+3 * Münsingen
+4* …
+5* …
+6* …
+7* …
+8* …
+9* …
+10 * …
+11 * …
+2
+…*
+Art. A2-5 Verwaltungsregion Oberland
+1
+Der Verwaltungskreis Thun umfasst die folgende Kirchgemeinde:
+1
+
+Thun
+Der Verwaltungskreis Obersimmental-Saanen umfasst die folgende Kirchgemeinde:
+2
+
+1
+
+Gstaad
+
+21
+
+410.111
+
+3
+
+Der Verwaltungskreis Frutigen-Niedersimmental umfasst die folgenden Kirchgemeinden: *
+1
+2
+
+Frutigen
+Spiez
+4
+Der Verwaltungskreis Interlaken-Oberhasli umfasst die folgenden Kirchgemeinden:
+1
+2
+
+Interlaken
+Oberhasli-Brienz
+
+A3 Anhang 3 zu Artikel 18 Absatz 3: Namen der christkatholischen
+Kirchgemeinden
+Art. A3-1 Christkatholische Kirchgemeinden
+1
+Christkatholische Kirchgemeinden sind:
+1
+2*
+3*
+4
+
+Bern
+Biel
+Saint-Imier
+Thun
+
+Bern, 24. April 2019
+
+Im Namen des Regierungsrates
+Der Präsident: Neuhaus
+Der Staatsschreiber: Auer
+
+410.111
+
+22
+
+Änderungstabelle - nach Beschluss
+Beschluss
+24.04.2019
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+Element
+Erlass
+Art. A1-1 Abs. 1,
+11
+Art. A1-1 Abs. 1,
+18
+Art. A1-2 Abs. 1, 1
+Art. A1-2 Abs. 1, 2
+Art. A1-2 Abs. 1, 3
+Art. A1-2 Abs. 1, 4
+Art. A1-2 Abs. 1, 5
+Art. A1-2 Abs. 1, 6
+Art. A1-2 Abs. 1, 7
+Art. A1-2 Abs. 1, 8
+Art. A1-2 Abs. 1, 9
+Art. A1-2 Abs. 2,
+16
+Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1, 1
+Art. A1-4 Abs. 1, 2
+Art. A1-4 Abs. 1, 3
+Art. A1-4 Abs. 1, 4
+Art. A1-4 Abs. 1, 5
+Art. A1-4 Abs. 1, 6
+Art. A1-4 Abs. 1, 7
+Art. A1-4 Abs. 1, 8
+Art. A1-4 Abs. 1, 9
+Art. A1-4 Abs. 1,
+10
+Art. A1-4 Abs. 1,
+11
+Art. A1-4 Abs. 1,
+12
+Art. A1-4 Abs. 1,
+13
+Art. A1-4 Abs. 1,
+14
+Art. A1-4 Abs. 1,
+15
+Art. A1-4 Abs. 1,
+16
+Art. A1-4 Abs. 1,
+17
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+19-033
+19-068
+
+aufgehoben
+
+19-068
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+
+geändert
+
+19-068
+
+geändert
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+23
+
+410.111
+
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+Element
+Art. A1-4 Abs. 1,
+18
+Art. A1-4 Abs. 1,
+19
+Art. A1-4 Abs. 1,
+20
+Art. A1-4 Abs. 1,
+21
+Art. A1-4 Abs. 1,
+22
+Art. A1-4 Abs. 1,
+23
+Art. A1-4 Abs. 1,
+24
+Art. A1-4 Abs. 1,
+25
+Art. A1-4 Abs. 1,
+26
+Art. A1-4 Abs. 1,
+27
+Art. A1-4 Abs. 1,
+28
+Art. A1-4 Abs. 1,
+29
+Art. A1-4 Abs. 1,
+30
+Art. A1-4 Abs. 1,
+31
+Art. A1-4 Abs. 1,
+32
+Art. A1-4 Abs. 1,
+33
+Art. A1-4 Abs. 1,
+34
+Art. A1-4 Abs. 1,
+35
+Art. A1-4 Abs. 1,
+36
+Art. A1-4 Abs. 1,
+37
+Art. A1-4 Abs. 1,
+38
+Art. A1-4 Abs. 1,
+39
+Art. A1-4 Abs. 1,
+40
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+410.111
+
+24
+
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. A1-4 Abs. 1,
+41
+Art. A1-4 Abs. 1,
+42
+Art. A1-4 Abs. 1,
+43
+Art. A1-4 Abs. 1,
+44
+Art. A1-4 Abs. 1,
+45
+Art. A1-4 Abs. 1,
+46
+Art. A1-4 Abs. 2
+Art. A1-5 Abs. 1,
+13
+Art. A1-5 Abs. 1,
+14
+Art. A1-5 Abs. 2
+Art. A1-5 Abs. 3, 2
+Art. A1-5 Abs. 3, 5
+Art. A2-4 Abs. 1
+Art. A2-4 Abs. 1, 1
+Art. A2-4 Abs. 1, 2
+Art. A2-4 Abs. 1, 3
+Art. A2-4 Abs. 1, 4
+Art. A2-4 Abs. 1, 5
+Art. A2-4 Abs. 1, 6
+Art. A2-4 Abs. 1, 7
+Art. A2-4 Abs. 1, 8
+Art. A2-4 Abs. 1, 9
+Art. A2-4 Abs. 1,
+10
+Art. A2-4 Abs. 1,
+11
+Art. A2-4 Abs. 2
+Art. A2-5 Abs. 3
+Art. A3-1 Abs. 1, 2
+Art. A3-1 Abs. 1, 3
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+aufgehoben
+eingefügt
+
+19-068
+19-068
+
+eingefügt
+
+19-068
+
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+geändert
+geändert
+geändert
+
+19-068
+19-068
+19-068
+19-068
+
+25
+
+410.111
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. A1-1 Abs. 1,
+11
+Art. A1-1 Abs. 1,
+18
+Art. A1-2 Abs. 1, 1
+Art. A1-2 Abs. 1, 2
+Art. A1-2 Abs. 1, 3
+Art. A1-2 Abs. 1, 4
+Art. A1-2 Abs. 1, 5
+Art. A1-2 Abs. 1, 6
+Art. A1-2 Abs. 1, 7
+Art. A1-2 Abs. 1, 8
+Art. A1-2 Abs. 1, 9
+Art. A1-2 Abs. 2,
+16
+Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1, 1
+Art. A1-4 Abs. 1, 2
+Art. A1-4 Abs. 1, 3
+Art. A1-4 Abs. 1, 4
+Art. A1-4 Abs. 1, 5
+Art. A1-4 Abs. 1, 6
+Art. A1-4 Abs. 1, 7
+Art. A1-4 Abs. 1, 8
+Art. A1-4 Abs. 1, 9
+Art. A1-4 Abs. 1,
+10
+Art. A1-4 Abs. 1,
+11
+Art. A1-4 Abs. 1,
+12
+Art. A1-4 Abs. 1,
+13
+Art. A1-4 Abs. 1,
+14
+Art. A1-4 Abs. 1,
+15
+Art. A1-4 Abs. 1,
+16
+Art. A1-4 Abs. 1,
+17
+
+Beschluss
+24.04.2019
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+19-033
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+410.111
+Element
+Art. A1-4 Abs. 1,
+18
+Art. A1-4 Abs. 1,
+19
+Art. A1-4 Abs. 1,
+20
+Art. A1-4 Abs. 1,
+21
+Art. A1-4 Abs. 1,
+22
+Art. A1-4 Abs. 1,
+23
+Art. A1-4 Abs. 1,
+24
+Art. A1-4 Abs. 1,
+25
+Art. A1-4 Abs. 1,
+26
+Art. A1-4 Abs. 1,
+27
+Art. A1-4 Abs. 1,
+28
+Art. A1-4 Abs. 1,
+29
+Art. A1-4 Abs. 1,
+30
+Art. A1-4 Abs. 1,
+31
+Art. A1-4 Abs. 1,
+32
+Art. A1-4 Abs. 1,
+33
+Art. A1-4 Abs. 1,
+34
+Art. A1-4 Abs. 1,
+35
+Art. A1-4 Abs. 1,
+36
+Art. A1-4 Abs. 1,
+37
+Art. A1-4 Abs. 1,
+38
+Art. A1-4 Abs. 1,
+39
+Art. A1-4 Abs. 1,
+40
+
+26
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+27
+Element
+Art. A1-4 Abs. 1,
+41
+Art. A1-4 Abs. 1,
+42
+Art. A1-4 Abs. 1,
+43
+Art. A1-4 Abs. 1,
+44
+Art. A1-4 Abs. 1,
+45
+Art. A1-4 Abs. 1,
+46
+Art. A1-4 Abs. 2
+Art. A1-5 Abs. 1,
+13
+Art. A1-5 Abs. 1,
+14
+Art. A1-5 Abs. 2
+Art. A1-5 Abs. 3, 2
+Art. A1-5 Abs. 3, 5
+Art. A2-4 Abs. 1
+Art. A2-4 Abs. 1, 1
+Art. A2-4 Abs. 1, 2
+Art. A2-4 Abs. 1, 3
+Art. A2-4 Abs. 1, 4
+Art. A2-4 Abs. 1, 5
+Art. A2-4 Abs. 1, 6
+Art. A2-4 Abs. 1, 7
+Art. A2-4 Abs. 1, 8
+Art. A2-4 Abs. 1, 9
+Art. A2-4 Abs. 1,
+10
+Art. A2-4 Abs. 1,
+11
+Art. A2-4 Abs. 2
+Art. A2-5 Abs. 3
+Art. A3-1 Abs. 1, 2
+Art. A3-1 Abs. 1, 3
+
+410.111
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+
+aufgehoben
+eingefügt
+
+19-068
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+aufgehoben
+geändert
+geändert
+geändert
+
+19-068
+19-068
+19-068
+19-068
