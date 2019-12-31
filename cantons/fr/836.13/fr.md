@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.13"
 title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/19029/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/19030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
@@ -12,25 +12,26 @@ format: "pdf"
 836.13
 Ordonnance fixant le taux des cotisations dues à la Caisse
 cantonale de compensation pour allocations familiales
-du 05.12.2016 (version entrée en vigueur le 01.01.2019)
+du 05.12.2016 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 26 septembre 1990 sur les allocations familiales;
 Vu le règlement du 18 février 1991 d'exécution de ladite loi;
 Considérant:
-Le règlement du 18 février 1991 d'exécution de la loi sur les allocations familiales prévoit, à son article 14a, que les cotisations des personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allo cations familiales sont fixées par le Conseil d'Etat, sur la proposition de la
-commission administrative de l'Etablissement cantonal des assurances sociales.
+Le règlement du 18 février 1991 d'exécution de la loi sur les allocations familiales prévoit, à son article 14a, que les cotisations des personnes physiques
+ou morales affiliées à la Caisse cantonale de compensation pour allocations
+familiales sont fixées par le Conseil d'Etat, sur la proposition de la commission administrative de l'Etablissement cantonal des assurances sociales.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
 Art. 1
 1
-Le taux des cotisations dues par les personnes physiques ou morales affi liées à la Caisse cantonale de compensation pour allocations familiales est
-fixé à 0,70 % des salaires pour l'agriculture et à 2,65 % des salaires pour
+Le taux des cotisations dues par les personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allocations familiales est
+fixé à 0,80 % des salaires pour l'agriculture et à 2,80 % des salaires pour
 toutes les autres branches économiques.
 Art. 2
 1
-Cette ordonnance entre en vigueur le 1 er janvier 2017.
+Cette ordonnance entre en vigueur le 1er janvier 2017.
 
 1
 
@@ -42,19 +43,23 @@ Elément touché
 
 05.12.2016
 28.08.2018
+24.09.2019
 
 Acte
+Art. 1 al. 1
 Art. 1 al. 1
 
 Type de
 modification
 acte de base
 modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2017
 01.01.2019
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -62,27 +67,33 @@ Entrée en
 vigueur
 01.01.2017
 01.01.2019
+01.01.2020
 
 Source (ROF depuis 2002)
 
 2016_158
 2018_071
+2019_079
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 1
+Art. 1 al. 1
 
 Type de
 modification
 acte de base
 modifié
+modifié
 
 Adoption
 05.12.2016
 28.08.2018
+24.09.2019
 
 2
 
 2016_158
 2018_071
+2019_079

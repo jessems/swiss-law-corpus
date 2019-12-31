@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.13"
 title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/19029/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/19030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
@@ -12,25 +12,21 @@ format: "pdf"
 836.13
 Verordnung über den Beitragsansatz der Kantonalen
 Ausgleichskasse für Familienzulagen
-vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2019)
+vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 26. September 1990 über die Familienzulagen;
 gestützt auf das dazugehörige Ausführungsreglement vom 18. Februar 1991;
 in Erwägung:
-Nach Artikel 14a des Ausführungsreglements vom 18. Februar 1991 zum
-Gesetz über die Familienzulagen setzt der Staatsrat auf Antrag der Verwaltungskommission der Kantonalen Sozialversicherungsanstalt den Beitrag für
-natürliche oder juristische Personen, die der kantonalen Ausgleichskasse für
-Familienzulagen angeschlossen sind, fest.
+Nach Artikel 14a des Ausführungsreglements vom 18. Februar 1991 zum Gesetz über die Familienzulagen setzt der Staatsrat auf Antrag der Verwaltungskommission der Kantonalen Sozialversicherungsanstalt den Beitrag für natürliche oder juristische Personen, die der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind, fest.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
 1
 Der Ansatz für den Beitrag der natürlichen oder juristischen Personen, die
-der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind,
-beträgt 0,70 % der Löhne in der Landwirtschaft und 2,65 % der Löhne in
-den übrigen Wirtschaftszweigen.
+der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind, beträgt 0,80 % der Löhne in der Landwirtschaft und 2,80 % der Löhne in den
+übrigen Wirtschaftszweigen.
 Art. 2
 1
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
@@ -42,38 +38,52 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 Beschluss
 05.12.2016
 28.08.2018
+24.09.2019
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2017
-2016_158
 01.01.2019
+01.01.2020
+
+Quelle (ASF seit 2002)
+2016_158
 2018_071
+2019_079
+
+Inkrafttreten
+01.01.2017
+01.01.2019
+01.01.2020
+
+Quelle (ASF seit 2002)
+2016_158
+2018_071
+2019_079
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 
 Beschluss
 05.12.2016
 28.08.2018
+24.09.2019
 
 2
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2017
-2016_158
-01.01.2019
-2018_071
