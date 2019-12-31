@@ -4,23 +4,23 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati"
 lang: "it"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20160721-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.343.1
 
-Traduzione1
+Traduzione
 
 Protocollo addizionale
-alla Convenzione sul trasferimento dei condannati
+alla Convenzione sul trasferimento dei condannati1
 Concluso a Strasburgo il 18 dicembre 1997
 Approvato dall’Assemblea federale il 19 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 18 giugno 2004
 Entrato in vigore per la Svizzera il 1° ottobre 2004
 
-(Stato 21 luglio 2016)
+(Stato 1° gennaio 2020)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari del presente
@@ -39,19 +39,14 @@ Disposizioni generali
 1. I termini e le espressioni utilizzati nel presente Protocollo devono essere interpretati ai sensi della Convenzione.
 2. Le disposizioni della Convenzione sono applicabili nella misura in cui sono
 compatibili con le disposizioni del presente Protocollo.
-Art. 2
-
-Persone evase dallo Stato di condanna
-
-1. Quando un cittadino di una Parte, che è stato oggetto di una condanna definitiva
-pronunciata nel territorio di un’altra Parte, tenta di sottrarsi all’esecuzione o alla
-continuazione dell’esecuzione della condanna nello Stato di condanna, rifugiandosi
-nel territorio della prima Parte prima di aver scontato la pena, lo Stato di condanna
-può chiedere alla prima Parte di incaricarsi dell’esecuzione di detta condanna.
 
 RU 2004 4307; FF 2002 3864
 1
-Dal testo originale francese.
+Prot. consolidato: l’emendamento del 22 nov. 2017 (RS 0.343.11; RU 2019 5025), in
+vigore per la Svizzera, è inserito nel presente Prot. Questo emendamento è in vigore solo
+nei rapporti tra gli Stati che li hanno ratificati e che hanno rilasciato una dichiarazione di
+applicazione provvisoria di detto emendamento. Vedi dunque il campo d’applicazione
+nello citato testo RS.
 2
 Art. 1 cpv. 1 del DF del 19 dic. 2003 (RU 2004 4161).
 3
@@ -60,8 +55,27 @@ RS 0.343
 1
 
 0.343.1
+Art. 2
 
 Esecuzione delle pene
+
+Persone che hanno lasciato lo Stato di condanna prima
+dell’esecuzione integrale della pena4
+
+1 Quando un cittadino di una Parte è stato oggetto di una condanna definitiva, lo
+
+Stato di condanna può chiedere allo Stato di cui questa persona ha la cittadinanza di
+incaricarsi dell’esecuzione della condanna nei casi in cui:
+a)
+
+il cittadino è fuggito o è rientrato in altro modo nel suo Stato di cittadinanza
+essendo a conoscenza di un procedimento penale in corso a suo carico nello
+Stato di condanna; o
+
+b)
+
+il cittadino è fuggito o è rientrato in altro modo nel suo Stato di cittadinanza
+essendo a conoscenza che è stata emessa una sentenza nei suoi confronti.5
 
 2. Su richiesta dello Stato di condanna, lo Stato d’esecuzione può, prima di ricevere
 la documentazione a sostegno della richiesta, o in attesa della decisione relativa a
@@ -73,49 +87,69 @@ stesso.
 3. Per il trasferimento dell’esecuzione non è necessario il consenso del condannato.
 Art. 3
 
-Condannati oggetto di un provvedimento di espulsione o di
-riaccompagnamento alla frontiera
+Condannati oggetto di un provvedimento di espulsione
+o di riaccompagnamento alla frontiera6
 
-1. Su richiesta dello Stato di condanna, lo Stato d’esecuzione può, fatta salva l’applicazione delle disposizioni del presente articolo, dare il proprio consenso al trasferimento di un condannato senza il consenso di quest’ultimo quando la condanna
-pronunciata nei suoi confronti, o una decisione amministrativa presa in seguito a tale
-condanna, comportano una misura di espulsione o di riaccompagnamento alla frontiera o qualsiasi altra misura in applicazione della quale il condannato, dopo la sua
-scarcerazione, non potrà più soggiornare nel territorio dello Stato di condanna.
+1 Su richiesta dello Stato di condanna, lo Stato d’esecuzione può, fatte salve le
+
+disposizioni del presente articolo, dare il proprio consenso al trasferimento di un
+condannato senza il consenso di quest’ultimo quando la condanna pronunciata nei
+suoi confronti, o una decisione amministrativa, comporta una misura di espulsione o
+di riaccompagnamento alla frontiera o qualsiasi altra misura in applicazione della
+quale il condannato, dopo la sua scarcerazione, non potrà più soggiornare nel territorio dello Stato di condanna. 7
 2. Lo Stato d’esecuzione dà il proprio consenso ai sensi del paragrafo 1 solo dopo
 aver considerato il parere del condannato.
-3. Ai fini dell’applicazione del presente articolo, lo Stato di condanna fornisce allo
-Stato d’esecuzione:
-a)
+3 Ai fini dell’applicazione del presente articolo, lo Stato di condanna fornisce allo
+Stato di esecuzione:
 
-una dichiarazione contenente il parere del condannato riguardo al suo eventuale trasferimento, e
+4
+5
+6
+7
 
+2
+
+Nuovo testo giusta l’art. 1 del Prot. di em. del 22 nov. 2017, approvato dall’AF il 21 giu.
+2019 e applicato provvisoriamente dal 1° gen. 2020 (RU 2019 5025 5023; FF 2018 3175).
+Nuovo testo giusta l’art. 1 del Prot. di em. del 22 nov. 2017, approvato dall’AF il 21 giu.
+2019 e applicato provvisoriamente dal 1° gen. 2020 (RU 2019 5025 5023; FF 2018 3175).
+Nuovo testo giusta l’art. 2 del Prot. di em. del 22 nov. 2017, approvato dall’AF il 21 giu.
+2019 e applicato provvisoriamente dal 1° gen. 2020 (RU 2019 5025 5023; FF 2018 3175).
+Nuovo testo giusta l’art. 2 del Prot. di em. del 22 nov. 2017, approvato dall’AF il 21 giu.
+2019 e applicato provvisoriamente dal 1° gen. 2020 (RU 2019 5025 5023; FF 2018 3175).
+
+Transferimento dei condannati. Prot. add.
+
+0.343.1
+
+a) 8 una dichiarazione contenente il parere del condannato riguardo al suo eventuale trasferimento o una dichiarazione nella quale si indica che il condannato rifiuta di esprimere un parere a tale riguardo; e
 b)
 
 una copia del provvedimento di espulsione o di riaccompagnamento alla
 frontiera o di qualsiasi altra misura in applicazione della quale il condannato,
 dopo la sua scarcerazione, non potrà più soggiornare nel territorio dello Stato di condanna.
 
-4. Ogni persona trasferita in applicazione del presente articolo non sarà perseguita,
-giudicata, detenuta ai fini dell’esecuzione di una pena o di una misura di sicurezza, o
+4 Ogni persona trasferita in applicazione del presente articolo non sarà perseguita,
+
+giudicata, detenuta ai fini dell’esecuzione di una pena o di una misura di sicurezza o
 sottoposta ad altra restrizione della libertà personale, per un qualsiasi fatto, anteriore
 al trasferimento, diverso da quello che ha motivato la condanna esecutiva, ad eccezione dei seguenti casi:
-
-2
-
 a)
 
 quando lo Stato di condanna lo autorizza: a tale scopo viene presentata una
 domanda, corredata della relativa documentazione e di un verbale giudiziario contenente le dichiarazioni del condannato; tale autorizzazione viene data
 quando lo stesso reato per cui viene richiesta prevede l’estradizione conformemente alla legislazione dello Stato di condanna, o quando l’estradizione
-sarebbe esclusa solo in ragione dell’entità della pena;
+sarebbe esclusa solo in ragione dell’entità della pena. La decisione sarà presa
+quanto prima, ma al più tardi entro un termine di 90 giorni a decorrere dalla
+data di ricezione della richiesta di consenso. Se non è in grado di rispettare il
+termine previsto nel presente paragrafo, lo Stato di condanna ne informa lo
+Stato d’esecuzione indicando i motivi del ritardo e il tempo che stima necessario per prendere la decisione;
 
 b)
 
 quando, avendo avuto la possibilità di farlo, il condannato non ha lasciato,
-nei quarantacinque giorni successivi alla sua scarcerazione definitiva, il territorio dello Stato d’esecuzione, o se vi è ritornato dopo averlo lasciato.
-
-Transferimento dei condannati. Prot. add.
-
-0.343.1
+nei 30 giorni successivi alla sua scarcerazione definitiva, il territorio dello
+Stato di esecuzione, o se vi è ritornato dopo averlo lasciato. 9
 
 5. Nonostante le disposizioni del paragrafo 4 del presente articolo, lo Stato d’esecuzione può adottare le misure necessarie, conformemente alla propria legislazione, ivi
 compreso il ricorso ad un procedimento in contumacia, ai fini di una interruzione
@@ -129,7 +163,21 @@ Firma ed entrata in vigore
 1. Il presente Protocollo è aperto alla firma degli Stati membri del Consiglio
 d’Europa e degli altri Stati firmatari della Convenzione. Esso è sottoposto a ratifica,
 accettazione o approvazione. Uno Stato firmatario non può ratificare, accettare o
-approvare il presente Protocollo senza avere precedentemente o contemporaneamente ratificato, accettato o approvato la Convenzione. Gli strumenti di ratifica, accettazione o approvazione sono depositati presso il Segretario Generale del Consiglio
+approvare il presente Protocollo senza avere precedentemente o contemporaneamente ratificato, accettato o approvato la Convenzione. Gli strumenti di ratifica, accetta8
+9
+
+Nuovo testo giusta l’art. 2 del Prot. di em. del 22 nov. 2017, approvato dall’AF il 21 giu.
+2019 e applicato provvisoriamente dal 1° gen. 2020 (RU 2019 5025 5023; FF 2018 3175).
+Nuovo testo giusta l’art. 2 del Prot. di em. del 22 nov. 2017, approvato dall’AF il 21 giu.
+2019 e applicato provvisoriamente dal 1° gen. 2020 (RU 2019 5025 5023; FF 2018 3175).
+
+3
+
+0.343.1
+
+Esecuzione delle pene
+
+zione o approvazione sono depositati presso il Segretario Generale del Consiglio
 d’Europa.
 2. Il presente Protocollo entra in vigore il primo giorno del mese successivo alla
 scadenza di un periodo di tre mesi a decorrere dalla data di deposito del terzo strumento di ratifica, accettazione o approvazione.
@@ -159,12 +207,6 @@ mese successivo alla scadenza di un periodo di tre mesi a decorrere dalla data d
 ricevimento della dichiarazione da parte del Segretario Generale.
 3. Ogni dichiarazione fatta in applicazione dei due paragrafi precedenti può essere
 ritirata, per quanto riguarda qualsiasi territorio indicato in tale dichiarazione,
-3
-
-0.343.1
-
-Esecuzione delle pene
-
 mediante notifica indirizzata al Segretario Generale. Il ritiro ha efficacia dal primo
 giorno del mese successivo alla scadenza di un periodo di tre mesi a decorrere dalla
 data di ricevimento della notifica da parte del Segretario Generale.
@@ -178,6 +220,13 @@ Art. 8
 Denuncia
 
 1. Ogni Stato contraente può in qualsiasi momento denunciare il presente Protocollo, mediante notifica da indirizzare al Segretario Generale del Consiglio d’Europa.
+
+4
+
+Transferimento dei condannati. Prot. add.
+
+0.343.1
+
 2. La denuncia ha effetto dal primo giorno del mese successivo alla scadenza di un
 periodo di tre mesi a decorrere dalla data di ricevimento della notifica da parte del
 Segretario Generale.
@@ -191,9 +240,6 @@ Notifiche
 
 Il Segretario Generale del Consiglio d’Europa notifica agli Stati membri del Consiglio d’Europa, ad ogni Stato firmatario, a ogni Parte, nonché a ogni altro Stato che
 sia stato invitato ad aderire alla Convenzione:
-
-4
-
 a)
 
 tutte le firme;
@@ -212,10 +258,6 @@ d)
 ogni altro atto, dichiarazione, notifica o comunicazione relativi al presente
 Protocollo.
 
-Transferimento dei condannati. Prot. add.
-
-0.343.1
-
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato il
 presente Protocollo.
 Fatto a Strasburgo il 18 dicembre 1997, in francese e in inglese, i due testi facenti
@@ -231,7 +273,7 @@ della Convenzione e ad ogni Stato invitato ad aderire alla Convenzione.
 
 Esecuzione delle pene
 
-Campo d’applicazione il 21 luglio 20164
+Campo d’applicazione il 21 luglio 201610
 Stati partecipanti
 
 Ratifica
@@ -311,7 +353,7 @@ Turchia*
 18 giugno
 2 maggio
 
-4
+10
 
 6
 
