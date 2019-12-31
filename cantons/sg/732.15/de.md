@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2019-05-07"
-source: "https://www.lexfind.ch/tolv/184046/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über den Kantonsstrassenplan
-vom 28. September 1987 (Stand 7. Mai 2019)
+vom 28. September 1987 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Mai 19861 Kenntnis genommen
@@ -154,7 +154,7 @@ Erlassdatum
 Vollzugsbeginn
 01.01.1989
 01.01.2013
-07.05.2019
+01.01.2020
 
 Änderungstyp
 Grunderlass
@@ -177,7 +177,7 @@ Erlassdatum
 Vollzugsbeginn
 01.01.1989
 01.01.2013
-07.05.2019
+01.01.2020
 
 Bestimmung
 Erlass
