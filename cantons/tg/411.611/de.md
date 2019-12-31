@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1570/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulg
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2019)
+vom 28.09.2010 (Stand 01.01.2020)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -27,7 +27,7 @@ vom 28.09.2010 (Stand 01.01.2019)
 
 <sup>2</sup> Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich fest.
 
-<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
+<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20.1 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
 
 ###### § 2 Lektionenfaktor
 
@@ -45,7 +45,7 @@ vom 28.09.2010 (Stand 01.01.2019)
 
 ###### § 3 Besoldung Schulleitung
 
-<sup>1</sup> Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22, Normalzone 125 %.
+<sup>1</sup> Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22, Aufstiegszone 135 %. \*
 
 <sup>2</sup> Die anrechenbare Besoldung der Schulleitung pro Schülerin oder Schüler ergibt sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule[^1].
 
@@ -59,7 +59,7 @@ vom 28.09.2010 (Stand 01.01.2019)
 
 ###### § 5 Beitrag für Mehrklassen auf der Primarstufe und für die Basisstufe \*
 
-<sup>1</sup> Als zusätzlicher Beitrag für Schülerinnen und Schüler der Basisstufe oder auf der Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 1 angerechnet. \*
+<sup>1</sup> Als zusätzlicher Beitrag für Schülerinnen und Schüler der Basisstufe oder auf der Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 3 angerechnet. \*
 
 ###### § 6 Beitrag aufgrund der Grösse einer Sekundarschule
 
@@ -86,7 +86,7 @@ vom 28.09.2010 (Stand 01.01.2019)
 
 <sup>2</sup> Das Departement legt zur Berechnung der Abschreibung und Verzinsung den Investitionswert pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde fest, welcher sich aus dem Sollraumprogramm ergibt.
 
-<sup>3</sup> Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 2 %. Der Gebäudeunterhalt wird mit 2 % des Investitionswertes in der Betriebspauschale berücksichtigt. \*
+<sup>3</sup> Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 1.5 %. Der Gebäudeunterhalt wird mit 3 % des Investitionswertes in der Betriebspauschale berücksichtigt. \*
 
 <sup>4</sup> Das Departement erlässt eine Richtlinie über die Schulbauten.
 
@@ -177,27 +177,33 @@ ABl. 39/2010
 | Erlass | 28.09.2010 | 01.01.2011 | Erstfassung | ABl. 39/2010 |
 | § 1 Abs. 3 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 1 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 1 Abs. 3 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 2 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 2 Abs. 2, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 2 Abs. 2, 2. | 11.12.2018 | 01.01.2019 | geändert | 50/2018 |
 | § 2 Abs. 2, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 3 Abs. 1 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 4 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
 | § 5 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 5 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 5 Abs. 1 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 6 Abs. 1, 1. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 6 Abs. 1, 2. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 9 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 9 Abs. 3 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 10 Abs. 1, 1. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 1. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 1. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 10 Abs. 1, 2. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 2. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
+| § 10 Abs. 1, 2. | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 10 Abs. 1, 3. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 3. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
+| § 10 Abs. 1, 3. | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 12 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 13 | 12.08.2014 | 01.01.2015 | aufgehoben | 33/2014 |
 | § 13a | 06.12.2016 | 01.01.2017 | eingefügt | 49/2016 |
@@ -211,5 +217,5 @@ ABl. 39/2010
 | § 22 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
 | § 23 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
 
-[^1]: 411.111
-[^2]: 411.114
+[^1]: RB 411.111
+[^2]: RB 411.114
