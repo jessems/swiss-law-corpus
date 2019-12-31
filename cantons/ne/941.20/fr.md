@@ -1,236 +1,230 @@
 ---
 jurisdiction: "NE"
 number: "941.20"
-title: "Règlement d'administration des bureaux de contrôle des ouvrages en métaux précieux"
+title: "Règlement transitoire d’administration du bureau de contrôle des ouvrages en métaux précieux de La Chaux-de-Fonds"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55491/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10455"
 format: "pdf"
 ---
 
 941.20
-11
-février
-1936
+4
+décembre
+2019
 
-Règlement d'administration
-des bureaux de contrôle des ouvrages en métaux
-précieux
+Règlement
+transitoire d’administration du bureau de contrôle des
+ouvrages en métaux précieux de La Chaux-de-Fonds
 
-Etat au
-er
-1 août 2013
+État au
+1er janvier 2020
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 37 de la loi fédérale sur le contrôle du commerce des métaux
-précieux et des ouvrages en métaux précieux, du 20 juin 19331), et les articles
-7, 8, 9, 10, 13, 16 et 19 du règlement fédéral d'exécution, du 8 mai 19342);
-sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
-arrête:
-Article premier Les bureaux institués dans le canton pour le contrôle et la
-garantie du titre des ouvrages en métaux précieux sont administrés, sous
-l'autorité et la surveillance du Conseil d'Etat par un conseil local au sein duquel
-un siège sera réservé à un représentant du bureau central. Ce conseil porte le
-nom d'administration du contrôle.
-Art. 2 Chaque administration est nommée pour trois ans par le Conseil d'Etat
-sur présentations faites à la majorité des voix par l'assemblée générale des
-intéressés.
-Art. 3 1Chaque administration est composée de cinq à neuf membres. Elle se
-constitue elle-même. Les membres sortant sont immédiatement rééligibles.
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi fédérale sur le contrôle du commerce des métaux précieux et des
+ouvrages en métaux précieux (LCMP), du 20 juin 19331), et son ordonnance
+d'application (OCMP)2) ;
+sur la proposition du conseiller d'État, chef du Département de l'économie et
+de l'action sociale,
+arrête :
+
+Statut
+
+Article premier 1Le bureau de contrôle des ouvrages en métaux précieux de
+La Chaux-de-Fonds (ci-après : le bureau) est juridiquement rattaché à l’État de
+Neuchâtel et administré sous l'autorité et la surveillance du Conseil d'État.
+Le Département du développement territorial est l’organe d’exécution (ciaprès : le département).
 2
 
-Si le besoin l'exige, le Conseil d'Etat déterminera la proportion dans laquelle
-les principaux groupes professionnels qui composent l'assemblée des
-intéressés seront représentés, en tenant compte de leur importance.
-Art. 4 1L'assemblée générale des intéressés est composée des fabricants et
-des négociants en horlogerie, des fabricants de boîtes, des fabricants de
-pendants et d'anneaux, des chefs d'ateliers de décoration, bijoutiers, etc.,
-inscrits au registre du commerce et des négociants faisant commerce des
-métaux précieux, soit des personnes en relations directes et régulières avec le
-bureau de contrôle, et reconnues comme telles par l'administration.
+Organes
+1. généralités
+
+Art. 2
+
+1
+
+Les organes du bureau sont :
+
+a) le conseil d'administration ;
+b) la direction opérationnelle technique ;
+c) l'organe de révision.
 2
 
-Les essayeurs-jurés et autres fonctionnaires du bureau assistent à cette
-assemblée avec voix consultative.
-Art. 5 1Toutes les personnes qui revendiquent le droit d'être inscrites au
-registre des intéressés et de prendre part à l'assemblée générale doivent
-s'adresser à l'administration, qui décide, après examen, s'il y a lieu d'accorder
-l'inscription.
-RLN I 654
-1)
-RS 941.31
-2)
-RS 941.311
+La direction opérationnelle technique et son personnel doivent être
+indépendants du conseil d’administration qui ne peut leur donner aucune
+instruction et qui ne peut pas avoir accès aux données relatives aux clients du
+bureau.
+Le conseil d’administration se fait appuyer sur des thématiques liées à la
+branche et sur l’affectation d’un éventuel excédent de recettes à des œuvres
+d’utilité publique par une assemblée consultative composée de membres de la
+branche de l’horlogerie ou de la joaillerie. Il édicte un règlement sur le
+fonctionnement de cette assemblée soumis à l’approbation du département.
+3
+
+2. conseil
+d'administration
+
+Art. 3 1Le conseil d’administration est nommé pour quatre ans par le Conseil
+d'État qui désigne le Président. Un siège est réservé à un membre du bureau
+central du contrôle des métaux précieux (ci-après : le bureau central).
+Il est composé de cinq à neuf membres et s’organise lui-même.
+
+2
+
+Il œuvre en tant que commission de surveillance du bureau au sens de
+l’article 7, alinéa 2 OCMP et est compétent pour traiter de toutes les questions
+relatives à la gestion du bureau selon le présent règlement et selon la
+législation fédérale et internationale applicable en la matière.
+3
+
+FO 2020 No 2
+1) RS 941.31
+2) RS 941.311
 
 1
 
 941.20
+4
+
+Il désigne les membres de la direction opérationnelle technique.
+
+5
+
+Il détaille ses tâches et ses responsabilités par le biais d'un règlement
+d'organisation qui est soumis à l’approbation du département et du bureau
+central. Ce règlement doit porter notamment sur les points suivants :
+a) les rapports entre les organes de façon à exclure tout conflit d’intérêts direct
+ou indirect, conformément à l'article 2, alinéa 2 ;
+b) la politique d'engagement, de rémunération et de prévoyance du
+personnel ;
+c) le système de contrôle interne ;
+d) le mode de signature ;
+e) le processus de traitement et d'évaluation des plaintes ;
+f) il adopte un code de conduite qui définit en particulier la politique en matière
+d'acceptation de cadeaux ou de tout autre avantage.
+Il décide de l’affectation d’un éventuel excédent de recettes, dans le respect
+de l’article 7.
+6
+
+7
+
+Il transmet les comptes annuels révisés au département.
+
+3. direction
+opérationnelle
+technique
+
+Art. 4 1La direction opérationnelle technique comporte deux ou plusieurs
+membres.
 2
 
-L'administration peut décider en outre la radiation de toutes les personnes qui
-ne réuniraient plus les conditions exigées pour figurer au registre des
-intéressés et prendre part à l'assemblée générale.
-Art. 63) Les décisions prises par les administrations du contrôle en application
-des articles 4 et 5 du présent règlement peuvent faire l'objet de recours au
-Département du développement territorial et de l'environnement (ci-après: le
-département), puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administrative.
-Art. 74) 1L'assemblée générale des intéressés doit être réunie obligatoirement
-au mois de janvier de chaque année. Elle peut être convoquée
-extraordinairement, soit par l'administration lorsque le besoin l'exige, soit sur la
-demande du tiers des intéressés inscrits. Elle est présidée par le chef du
-département.
+Elle veille à ce que les opérations de contrôle des métaux précieux soient
+faites conformément à la législation en la matière.
+Elle édicte un règlement d’organisation pour la mise en œuvre du droit
+fédéral, qui devra être accepté par le conseil d’administration, le département
+et le bureau central.
+3
+
+4
+
+Elle engage le personnel nécessaire au fonctionnement du bureau.
+
+5
+
+La désignation des membres de la direction opérationnelle technique et
+l'engagement du personnel sont soumis à approbation par l'autorité fédérale
+conformément à l'article 8, alinéa 4 de l'OCMP.
+6
+
+Les membres de la direction opérationnelle technique et le personnel sont
+assurés auprès de l'institution de prévoyance de la fonction publique
+cantonale.
+4. organe de
+révision
+
+Art. 5 Les comptes annuels du bureau au sens de l'article 959 CO sont
+soumis à un contrôle ordinaire, exercé par un réviseur agréé désigné par le
+Conseil d’État.
+
+Dispositions
+financières
+1. généralités
+
+Art. 6 1La tenue des comptes s'effectue conformément aux dispositions du
+code des obligations.
 2
 
-A défaut, l'assemblée
-l'administration.
+La loi sur les finances de l'État et des communes (LFinEC), du 24 juin 20143),
+n'est pas applicable au bureau.
+2. excédents de
+recettes
 
-générale
-
-est
-
-présidée
-
-par
-
-le
-
-président
-
-de
-
-Art. 8 1La convocation de l'assemblée générale a lieu par cartes permettant
-aux intéressés de justifier de leur droit et servant à constater le nombre des
-membres présents à chaque assemblée.
-2
-
-Les décisions de l'assemblée générale sont prises à la majorité absolue des
-membres présents.
-Art. 9 Les attributions de l'assemblée générale sont les suivantes:
-a) arrêter la liste des présentations à faire au Conseil d'Etat pour la nomination
-des membres de l'administration;
-b) recevoir communication des comptes annuels de l'administration;
-c) entendre le rapport de la commission chargée de vérifier l'état de situation
-et les comptes présentés par l'administration et d'en voter l'approbation s'il y
-a lieu;
-d) désigner la commission chargée de cette vérification annuelle;
-e) déterminer l'emploi des excédents de recettes, conformément à l'article 18
-du présent règlement et sous réserve de la ratification du Conseil d'Etat et
-de l'approbation du Département fédéral des finances et des douanes.
-f) se prononcer sur toutes les questions qui lui sont soumises par
-l'administration.
-Art. 10 Les attributions et obligations de l'administration sont les suivantes:
-a) se réunir une fois au moins par trimestre et, en outre, chaque fois qu'elle est
-convoquée par son président ou sur la demande écrite du tiers de ses
-membres;
+Art. 7 1Les excédents de recettes qui peuvent être réalisés par le bureau
+doivent être affectés :
 
 3)
 
-4)
-
 2
 
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. Dans
-tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
-er
-juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-Teneur selon A du 8 octobre 1990 (RLN XV 184)
+RSN 601
 
 941.20
-b) désigner dans sa première réunion annuelle une délégation de ses
-membres chargés de vérifier une fois par mois les écritures;
-c) dresser chaque trimestre le rapport qui doit être transmis au Bureau central
-du contrôle des métaux précieux à Berne sur le service du bureau, le
-nombre des objets qui y ont été contrôlés, la situation des recettes et des
-dépenses et sur tous les faits intéressant l'application de la loi (art. 19 du
-règlement fédéral d'exécution). Un exemplaire de ce rapport doit être
-envoyé au département;
-d) établir le budget annuel et le soumettre à la sanction des autorités
-cantonale et fédérale;
-e) recevoir et examiner les comptes du secrétaire-caissier, afin de les
-soumettre en temps et lieu à la commission chargée de les vérifier;
-f) préaviser à l'assemblée générale sur l'affectation à donner aux excédents
-de recettes;
-g) pourvoir au placement des excédents réalisés par le bureau et à la bonne
-gestion de son fonds de réserve;
-h) diriger le personnel du bureau, sous réserve des dispositions de l'article 14
-du règlement fédéral d'exécution, et prendre toutes les mesures que peut
-exiger la bonne marche du service;
-i) fixer la répartition du travail entre les fonctionnaires et veiller à l'exécution
-des instructions du Département fédéral des finances et des douanes sur la
-durée du travail (art. 16 du règlement d'exécution);
-j) fixer, sous réserve d'approbation par le Département fédéral des finances et
-des douanes et du Conseil d'Etat, le traitement de chaque fonctionnaire de
-l'administration (art. 8 du règlement fédéral d'exécution).
-Art. 11 1Chaque bureau de contrôle doit être pourvu d'un nombre de
-fonctionnaires suffisant pour assurer le service sans retard. Le bureau central
-fixe le nombre nécessaire d'essayeurs (art. 8 du règlement fédéral
-d'exécution).
+a) à la constitution d'un fonds de réserve suffisant pour subvenir aux
+prestations envers l'institution de prévoyance, aux frais d'exploitation du
+bureau pendant trois années au moins, ainsi qu'aux indemnités éventuelles
+qui pourraient être encourues ;
+b) au développement de l'industrie et du commerce, spécialement des
+établissements d'enseignement industriel et commercial, ainsi qu'à des
+œuvres d'utilité publique.
 2
 
-Les fonctionnaires sont nommés par l'administration pour une période
-indéterminée, sous réserve de ratification par le Conseil d'Etat et d'approbation
-par le Département fédéral des finances et des douanes.
-Art. 125)
-Art. 136) 1Les fonctionnaires des bureaux de contrôle, au bénéfice d'une
-nomination régulière, sont assurés contre les conséquences économiques du
-décès, de l'invalidité et de la vieillesse, auprès de la Caisse de pensions de
-l'Etat.
-2
-Les bureaux de contrôle sont soumis aux mêmes prestations que celles de
-l'Etat et le personnel verse les primes prévues pour les assurés de la caisse.
-Art. 14 Sous réserve des cas de mutations (art. 8 du règlement fédéral
-d'exécution), tout fonctionnaire qui veut résilier ses fonctions est tenu d'en
-informer trois mois à l'avance, et par écrit, le président de l'administration qui
-en avise immédiatement le bureau central. Le même délai doit aussi être
-5)
-6)
+Ils peuvent aussi être reportés, en tout ou partie.
 
-er
+Disposition
+transitoire
 
-Abrogé par A du 1 mai 1964
-Teneur selon A du 19 mai 1972
+Art. 8 Un renouvellement du conseil d’administration
+simultanément à l’adoption du présent règlement.
 
+interviendra
+
+Modification du
+droit en vigueur
+
+Art. 9 Le règlement d’exécution des lois sur la police du commerce et sur les
+établissements publics (RELPComEP), du 17 décembre 20144), est modifié
+comme suit :
+Article premier, al. 3 (nouveau)
+S’agissant du contrôle des métaux précieux au sens de l’article 42 de la
+loi, le département compétent est le Département de l’économie et de
+l’action sociale (DEAS) et le service compétent est le service de
+l’économie (NECO).
 3
 
-941.20
-observé par l'administration, si c'est cette dernière qui résilie le contrat après
-entente avec les autorités cantonale et fédérale, par exemple par suite de crise
-économique ou de maladie.
-Art. 15 Sous réserve de recours à l'autorité cantonale, un essayeur ou
-employé du contrôle peut être révoqué par l'administration:
-a) à la suite de plaintes reconnues fondées par les autorités cantonale et
-fédérale;
-b) pour manquement grave aux devoirs de sa charge ou incapacité établie
-(art. 40 de la loi);
-c) lorsqu'il y a violation du secret professionnel au sens de l'article 38, 3e
-alinéa de la loi;
-d) à la suite d'un jugement pénal pour un fait délictueux ou une infraction à la
-loi fédérale sur le contrôle du commerce des métaux précieux ou des
-ouvrages en métaux précieux.
-Art. 16 Chaque administration fixe, d'entente avec le bureau central et en
-tenant compte des circonstances locales, les heures pendant lesquelles le
-bureau de contrôle est ouvert au public.
-Art. 17 L'administration peut confier à un ou plusieurs fonctionnaires la
-direction des opérations et le soin d'exercer la surveillance du bureau.
-Art. 18 Les excédents de recettes qui peuvent être réalisés par les bureaux
-de contrôle doivent être affectés:
-1. à la constitution d'un fonds de réserve suffisant pour subvenir aux
-prestations envers la Caisse de pensions et de retraite, aux frais
-d'exploitation du bureau pendant trois années au moins, ainsi qu'aux
-indemnités éventuelles qui pourraient être encourues;
-2. au développement de l'industrie et du commerce, spécialement des
-établissements d'enseignement industriel et commercial, ainsi qu'à des
-oeuvres d'utilité publique.
-Art. 19 Le règlement du 3 janvier 1905 est abrogé, ainsi que toutes
-dispositions contraires au présent règlement; celui-ci sera inséré au Recueil de
-la législation neuchâteloise.
+Abrogation
 
-Règlement approuvé par le Département fédéral des finances et des douanes
-le 2 avril 1936.
+Art. 10 Le règlement d'administration des bureaux de contrôle des ouvrages
+en métaux précieux, du 11 février 19365), est abrogé.
 
-4
+Entrée en vigueur
+et publication
+
+Art. 11
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2020.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4)
+5)
+
+RSN 941.010
+RLN I 654
+
+3
