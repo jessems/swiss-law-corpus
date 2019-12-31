@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.110"
 title: "Regolamento sull’esercizio dei diritti politici"
 lang: "it"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/101124/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101126/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19714"
 format: "pdf"
 ---
@@ -150,8 +150,9 @@ Art. 13
 Il numero degli uffici elettorali nelle elezioni con spoglio cantonale è stabilito dalla
 Cancelleria dello Stato.
 b) composizione
-1I candidati non possono far parte degli uffici elettorali.
+1I candidati non possono far parte degli uffici elettorali; questa norma non si applica alle
 Art. 14
+elezioni comunali con il sistema proporzionale.1
 2Gli uffici elettorali del voto per corrispondenza possono essere composti dalle medesime persone.
 c) ufficio elettorale incompleto
 1In caso di necessità di completare l’ufficio elettorale, il presidente convoca i membri
@@ -194,12 +195,15 @@ c) lo svolgimento cronologico delle operazioni di voto e di spoglio;
 d) i risultati indicati nell’articolo 42 capoverso 1 lettere a-b LEDP e, nelle elezioni con il sistema
 maggioritario, il numero dei voti ottenuti da ciascun candidato;
 e) le osservazioni e le contestazioni dei membri dell’ufficio elettorale e dei delegati;
-f) le decisioni dell’ufficio elettorale succintamente motivate.
-2Nel verbale dell’ufficio elettorale principale figurano:
-a) le informazioni indicate nel capoverso 1 lettere a-c ed e-f;
+1
+
+Cpv. modificato dal R 25.9.2019; in vigore dal 1.1.2020 - BU 2019, 339.
 3
 
 150.110
+f) le decisioni dell’ufficio elettorale succintamente motivate.
+2Nel verbale dell’ufficio elettorale principale figurano:
+a) le informazioni indicate nel capoverso 1 lettere a-c ed e-f;
 b) i risultati indicati nell’articolo 42 capoverso 1 lettere a-c LEDP per l’intero Comune.
 3La Cancelleria dello Stato può chiedere che nel verbale figurino ulteriori dati (art. 42 cpv. 3 LEDP).
 b) elenco dei votanti
@@ -258,17 +262,15 @@ Art. 28
 distruzione:
 a) delle schede;
 b) dell’elenco dei votanti allegato al verbale;
-c) delle carte di legittimazione.
-
 4
 
 150.110
+c) delle carte di legittimazione.
 2La distruzione del materiale votato è ordinata dalla Cancelleria dello Stato dopo la crescita in
 giudicato dei risultati e dopo l’eventuale autorizzazione della Confederazione; nel caso di votazioni
 o elezioni comunali con il sistema maggioritario la distruzione è ordinata dal Municipio.
 3La Cancelleria dello Stato, la cancelleria comunale o il servizio comunale competente redige il
 verbale della distruzione del materiale.
-
 Luogo e termine di deposito delle proposte
 1Le proposte di lista e di candidatura devono essere depositate alla Cancelleria dello
 Art. 29
@@ -323,11 +325,12 @@ Art. 36
 estraendo dapprima le liste che partecipano sia all’elezione dell’autorità esecutiva sia a quella
 dell’autorità legislativa, poi quelle che partecipano solo all’elezione dell’autorità esecutiva e infine
 quelle che partecipano solo all’elezione dell’autorità legislativa.
-2Nell’elezione dei giudici di pace e dei giudici di pace supplenti l’ordine di successione dei candidati
-è determinato dall’ordine di deposito delle proposte di candidatura.
+
 5
 
 150.110
+2Nell’elezione dei giudici di pace e dei giudici di pace supplenti l’ordine di successione dei candidati
+è determinato dall’ordine di deposito delle proposte di candidatura.
 
 Pubblicazione delle liste
 1Le liste e le candidature definitive, con le eventuali iscrizioni figuranti nell’estratto del
@@ -378,14 +381,17 @@ Il regolamento di applicazione della legge sull’esercizio dei diritti politici
 1998 è abrogato.
 Entrata in vigore
 Art. 44
-Ricevuta l’approvazione della Confederazione1 in conformità all’articolo 91 capoverso 2
+Ricevuta l’approvazione della Confederazione2 in conformità all’articolo 91 capoverso 2
 della legge federale sui diritti politici del 17 dicembre 1976, il regolamento è pubblicato nel Bollettino
 ufficiale delle leggi e entra in vigore il 1° settembre 2019.
 
 Pubblicato nel BU 2019, 294.
-
-1
+2
 
 6
 
 Approvato dalla Cancelleria federale: 5 agosto 2019 - BU 2019, 294.
+
+150.110
+
+7
