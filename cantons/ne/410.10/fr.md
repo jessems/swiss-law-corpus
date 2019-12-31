@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2017-08-14"
-source: "https://www.lexfind.ch/tolv/56580/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mars
 Loi
 sur l'organisation scolaire (LOS)
 
-Etat en
-août 2017
+Etat au
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -68,26 +68,16 @@ Le Centre scolaire régional constitue le noyau de base du cercle scolaire et
 regroupe l'ensemble des élèves des cycles de la scolarité obligatoire d'une ou
 de plusieurs commune-s.
 RLN X 221
-1)
-RS 101
-2)
-RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
-3)
-RSN 410.181
-4)
-RSN 171.1
-5)
-RSN 601
-6)
-RSN 152.510; actuellement L du 28 juin 1995
-7)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+1) RS 101
+2) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+3) RSN 410.181
+4) RSN 171.1
+5) RSN 601
+6) RSN 152.510; actuellement L du 28 juin 1995
+7) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-8)
-er
-Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-9)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+8) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+9) Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 
 1
@@ -172,27 +162,20 @@ Art. 916)
 
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-11)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+11) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-12)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+12) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-13)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+13) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-14)
-Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
+14) Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
 avec effet au 31 mai 2005. La désignation du département a été adaptée en application de
 l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
-er
-chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-15)
-Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+15) Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
-16)
-Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+16) Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 
 2
@@ -265,23 +248,15 @@ rendre obligatoire.
 Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
-18)
-er
-Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-19)
-Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5)
+18) Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+19) Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5)
 avec effet au début de l'année scolaire 2011-2012
-20)
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) et L du 25 janvier 2011 (FO 2011 N°
+20) Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) et L du 25 janvier 2011 (FO 2011 N°
 5) avec effet au début de l'année scolaire 2011-2012
-21)
-RSN 410.23
-22)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-23)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+21) RSN 410.23
+22) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
+23) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 
 3
@@ -355,17 +330,12 @@ le cadre de la scolarité obligatoire.
 
 Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-25)
-Abrogé par L du 26 septembre 2017 (FO 2017 N° 42) avec effet rétroactif au début de
+25) Abrogé par L du 26 septembre 2017 (FO 2017 N° 42) avec effet rétroactif au début de
 l'année scolaire 2017-2018
-26)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-27)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+26) Teneur selon L du 26 mars 1991 (RLN XV 454)
+27) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-28)
-er
-Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+28) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 
 4
 
@@ -388,17 +358,20 @@ demander à l’autorité compétente du cercle scolaire où il habite de pouvoi
 fréquenter l’école d’un autre cercle scolaire si celle-ci est plus proche de son
 domicile et à condition que l’organisation ou la bonne marche de l’école de son
 domicile n’en soit pas perturbée.
-2
-
 Avant de prendre sa décision, l’autorité compétente du cercle scolaire doit
 demander l’accord préalable à celle du cercle scolaire qui est appelé à
 accueillir l’élève.
+2
+
 Fréquentation:
 responsabilité des
 parents
 
-Art. 2732) 1Les parents veillent à ce que leurs enfants fréquentent
+Art. 2732) 1Les parents veillent
 régulièrement l'école.
+
+à ce que leurs enfants fréquentent
+
 2
 
 En cas d'infraction, ils sont passibles de l'amende.
@@ -443,16 +416,11 @@ des services parascolaires reconnus par le Conseil d'Etat.
 
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-30)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1 août 2012
-31)
-Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et introduit par L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1 août 2012
-32)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+30) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012 et L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1er août 2012
+31) Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012 et introduit par L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1er août 2012
+32) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 5
 
@@ -528,12 +496,9 @@ d'enseigner à des personnes dont la compétence est reconnue.
 
 Teneur selon L du 21 juin 2000 (FO 2000 N° 49) et L du 25 janvier 2011 (FO 2011 N° 5)
 avec effet au début de l'année scolaire 2011-2012
-34)
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-35)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+34) Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+35) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 
 6
 
@@ -610,20 +575,13 @@ c) à la prise en charge d'enseignements particuliers dispensés à des élèves
 
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-37)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-38)
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-39)
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
-40)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+37) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+38) Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+39) Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
+40) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-41)
-Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
-er
-N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
+41) Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
+N° 70) avec effet au 1er janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
 début de l'année scolaire 2011-2012
 
 7
@@ -649,6 +607,38 @@ est déterminée, pour chaque année de la scolarité obligatoire, annuellement
 sur la base de la dernière version disponible des données publiées par l'Office
 fédéral de la statistique relativement aux dépenses publiques d'éducation.
 
+Répartition des
+charges liées au
+traitement des
+enseignants entre
+les communes
+
+Art. 45b43) 1Les communes membres de cercles scolaires, dont les charges
+nettes relatives au traitement et à la prévoyance professionnelle du personnel
+enseignant sont inférieures à la moyenne de l’ensemble des cercles scolaires,
+alimentent le fonds de péréquation des charges scolaires en fonction de leur
+population et de l’écart des charges nettes précitées par rapport à la moyenne
+de l’ensemble des cercles scolaires.
+2
+
+Les communes membres de cercles scolaires, dont les charges nettes
+relatives au traitement et à la prévoyance professionnelle du personnel
+enseignant sont supérieures à la moyenne de l’ensemble des cercles
+scolaires, bénéficient des transferts du fonds de péréquation des charges
+scolaires en fonction de leur population et de l’écart des charges nettes
+précitées par rapport à la moyenne de l’ensemble des cercles scolaires.
+3
+
+La population prise en compte pour les communes dont les élèves fréquentent
+deux ou plusieurs cercles scolaires est proportionnelle à la répartition entre les
+différents cercles scolaires des élèves domiciliés dans la commune.
+4
+
+Elle correspond à la population résidante selon le recensement cantonal.
+Le décompte de l’année n est établi sur la base des données de l’année n-2.
+
+5
+
 Responsabilité
 financière
 
@@ -660,7 +650,7 @@ Subventionnement des
 traitements
 a) Règle
 
-Art. 4843)
+Art. 4844)
 
 1
 
@@ -668,6 +658,17 @@ L'Etat prend en charge au titre de subvention cantonale:
 
 a) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux membres du corps enseignant;
+42)
+
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) et modifié par L du 18 février 2014 (FO
+2014 N° 11) avec effet au 1er août 2014
+43) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+44) Teneur selon L du 17 août 1999 (FO 1999 N° 66) et L du 3 décembre 2015 (FO 2015 N° 50)
+avec effet au 1er janvier 2016
+
+8
+
+410.10
 b) abrogée;
 c) les 37% des prestations dues par les communes à la Caisse de pensions
 de l'Etat pour les membres du personnel enseignant des établissements
@@ -677,30 +678,15 @@ communaux d'enseignement public.
 Le présent article ne s'applique pas aux cotisations et autres contributions
 dues par l'employeur à la Caisse cantonale de remplacement du personnel des
 établissements d'enseignement public qui font l'objet d'autres lois.
-Art. 4944)
+Art. 4945)
 c) Réserve
 
 Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
 l'introduction de branches d'enseignement ne sera subventionnée si elle n'a
 pas été préalablement approuvée par le département.
 
-42)
-
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) et modifié par L du 18 février 2014 (FO
-er
-2014 N° 11) avec effet au 1 août 2014
-43)
-Teneur selon L du 17 août 1999 (FO 1999 N° 66) et L du 3 décembre 2015 (FO 2015 N° 50)
-er
-avec effet au 1 janvier 2016
-44)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-
-8
-
-410.10
 d) Service
-Art. 5145) Les directeurs et les membres du corps enseignant accomplissant
+Art. 5146) Les directeurs et les membres du corps enseignant accomplissant
 militaire,
 du service dans l'armée suisse, exécutant un service civil ou de la protection
 protection civile,
@@ -708,26 +694,24 @@ civile suisse ainsi que ceux qui suivent un cours "Jeunesse et sport" sont
 Jeunesse et
 remplacés aux frais des communes.
 sport
-Subventionnement Art. 5246)
+Subventionnement Art. 5247)
 des constructions
 a) Règle
 b) Location de
 locaux
 
-Art. 5347)
+Art. 5348)
 
-Subventionnement Art. 5448)
+Subventionnement Art. 5449)
 du matériel et du
 mobilier
-SubventionneArt. 5549)
+SubventionneArt. 5550)
 ment des
 transports d'élèves
 Limites et
 Art. 56 Le Conseil d'Etat fixe les limites et les modalités de subventionnement
 modalités
-
 pour l'application des articles 48 à 55.
-
 Réduction de la
 subvention
 
@@ -745,19 +729,33 @@ traitements du
 personnel
 enseignant
 
-Art. 58a50) 1Sur l'ensemble du canton, la gestion des traitements du personnel
+Art. 58a51) 1Sur l'ensemble du canton, la gestion des traitements du personnel
 enseignant est réalisée à partir d'un système informatique unique et identique
 à celui utilisé par l'Etat.
+
+45)
+
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 1er février 1999 (FO 1999 N° 12)
+47) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
+48) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
+49) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+50) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
+46)
+
+9
+
+410.10
 2
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
-données (LCPD), du 30 septembre 200851), des données introduites par les
+données (LCPD), du 30 septembre 200852), des données introduites par les
 centres régionaux.
 Gestion
 administrative des
 écoles
 
-Art. 58b52) 1Sur l'ensemble du canton, la gestion administrative et la
+Art. 58b53) 1Sur l'ensemble du canton, la gestion administrative et la
 planification scolaire des écoles sont réalisées à partir du système
 d'information mis à disposition par l'Etat.
 2
@@ -765,37 +763,6 @@ d'information mis à disposition par l'Etat.
 Les développements et les processus d'utilisation du système d'information
 sont gérés par l'entité en charge de l'informatique scolaire, au sein du
 département.
-
-45)
-
-er
-
-Teneur selon L du 1 février 1999 (FO 1999 N° 12)
-er
-Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-47)
-er
-Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-48)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-49)
-er
-Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-50)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-51)
-RSN 150.30
-52)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-46)
-
-9
-
-410.10
 3
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
@@ -822,7 +789,7 @@ Sont réservées les conventions avec d'autres cantons.
 
 Frais effectifs
 
-Art. 6053 1Les frais effectifs sont ceux qui demeurent à la charge de la
+Art. 6054 1Les frais effectifs sont ceux qui demeurent à la charge de la
 commune siège de l'école après déduction de toutes recettes et subventions.
 2
 
@@ -835,7 +802,7 @@ Sont réservées les conventions entre communes.
 Participation des
 parents
 
-Art. 6154) 1La commune de domicile peut demander aux parents qui envoient
+Art. 6155) 1La commune de domicile peut demander aux parents qui envoient
 leurs enfants dans une autre école du même genre le remboursement partiel
 de la contribution dont elle s'est acquittée en vertu de l'article 59.
 2
@@ -852,15 +819,33 @@ Entrée en vigueur
 
 Art. 62 1La présente loi entre en vigueur au 1er janvier 1985, sous réserve
 des articles 16 et 17.
+
+51)
+
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+52) RSN 150.30
+53) Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
+54) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+55) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+
+10
+
+410.10
 2
 
 Le Conseil d'Etat détermine la date d'entrée en vigueur des dispositions
 relatives à l'orientation (art. 16 et 17).
-Subventionnement Art. 62a55) 1Les projets terminés peuvent faire
-des constructions subvention définitive jusqu'au 30 novembre 2018.
+Subventionnement Art. 62a56)
+des constructions
 
-l'objet d'une demande de
+1
 
+Les projets terminés peuvent faire l'objet d'une demande de
+subvention définitive jusqu'au 30 novembre 2018.
 2
 
 Les projets répondant à des besoins reconnus avant le 31 décembre 2016
@@ -870,39 +855,23 @@ peuvent faire l'objet d'une demande de subvention provisoire jusqu'au 30 juin
 
 Le Conseil d'Etat arrête par voie réglementaire les modalités de l'abandon du
 subventionnement des constructions.
-Art. 6356)
-53)
-
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-54)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-55)
-er
-Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-56)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-
-10
-
-410.10
-Art. 6457)
-Art. 6558)
-Art. 6659) Les maîtres porteurs de brevets d'enseignement ou du certificat
+Art. 6357)
+Art. 6458)
+Art. 6559)
+Art. 6660) Les maîtres porteurs de brevets d'enseignement ou du certificat
 pédagogique obtenus selon des dispositions légales abrogées restent au
 bénéfice des droits acquis.
 Abrogation
 
 Art. 67 Sont abrogées, à partir de la mise en vigueur de la présente loi,
 toutes dispositions contraires, notamment:
-a) la loi sur l'enseignement primaire, du 18 novembre 190860);
-b) la loi sur l'enseignement secondaire, du 22 avril 191961), à l'exception des
+a) la loi sur l'enseignement primaire, du 18 novembre 190861);
+b) la loi sur l'enseignement secondaire, du 22 avril 191962), à l'exception des
 articles 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58,
 alinéa 2, et 60a, qui concernent les gymnases cantonaux et communaux;
 c) la loi instituant une neuvième année de scolarité obligatoire, du 11 octobre
-194362);
-d) la loi concernant l'orientation scolaire, du 21 décembre 198363).
+194363);
+d) la loi concernant l'orientation scolaire, du 21 décembre 198364).
 Art. 68
 
 1
@@ -917,52 +886,48 @@ Loi promulguée par arrêté du 30 mai 1984. L'entrée en vigueur est fixée ave
 effet au 1er janvier 1985, sous réserve des articles 16 et 17. Le Conseil d'Etat
 déterminera la date d'entrée en vigueur des dispositions relatives à l'orientation
 (art. 16 et 17).
+56)
 
-Disposition finale à la modification du 26 mars 199164)
-Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
-fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
-l'article 48 qui entrera en vigueur le 1er janvier 1992.
-
-Disposition finale à la modification du 21 juin 200065)
-L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
-des lois fédérales du concordat intercantonal créant une Haute école
-pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
+Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+58) Abrogé par L du 26 mars 1991 (RLN XV 454)
+59) Abrogé par L du 26 mars 1991 (RLN XV 454)
+60) Teneur selon L du 26 mars 1991 (RLN XV 454)
+61) RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+62) RLN I 123
+63) RLN I 825
+64) RLN X 174
 57)
-
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-59)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-60)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-61)
-RLN I 123
-62)
-RLN I 825
-63)
-RLN X 174
-64)
-RLN XV 454
-65)
-FO 2000 N° 49
-58)
 
 11
 
 410.10
 
+Disposition finale à la modification du 26 mars 199165)
+Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
+fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
+l'article 48 qui entrera en vigueur le 1er janvier 1992.
+
+Disposition finale à la modification du 21 juin 200066)
+L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
+des lois fédérales du concordat intercantonal créant une Haute école
+pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
+
 Disposition finale à la modification liée à la rénovation du cycle 3, années
-9, 10 et 11 de la scolarité obligatoire (dès la rentrée scolaire 2015-2016)66)
+9, 10 et 11 de la scolarité obligatoire (dès la rentrée scolaire 2015-2016)67)
 L'ancien droit prévoyant l'enseignement par sections reste applicable aux
 classes ayant débuté leur neuvième année avant la rentrée scolaire 20152016. Le Conseil d'Etat règlemente l'intégration dans le nouveau système à
 niveaux des élèves qui prolongent leur scolarité notamment pour cause de
 redoublement ou de congé de longue durée.
 
+65)
+
+RLN XV 454
+FO 2000 N° 49
+67) FO 2014 N° 11
 66)
 
 12
-
-FO 2014 N° 11
 
 410.10
 TABLE DES MATIERES
@@ -1092,6 +1057,8 @@ CHAPITRE 6
 Dispositions financières et systèmes de gestion
 Principe ..........................................................................................
 Elèves en école ou en établissement spécialisés ............................
+Répartition des charges liées au traitement des enseignants entre les
+communes ......................................................................................
 Responsabilité financière ...............................................................
 Subventionnement des traitements ................................................
 a) Règle .........................................................................................
@@ -1113,6 +1080,7 @@ Participation des parents ......................................................
 
 45
 45a
+45b
 46, 47
 48
 48
