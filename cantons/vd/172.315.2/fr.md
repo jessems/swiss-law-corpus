@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.2"
 title: "RÈGLEMENT relatif au système de rétribution des collaborateurs de l'Etat de Vaud"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/135314/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24198"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2012 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 29.10.2019
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 03.12.2020
 
 RÈGLEMENT
 172.315.2
@@ -22,9 +22,8 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu les articles 23, 24, alinéas 1 et 2, 26 et 28 de la loi du 12 novembre 2001 sur le personnel de
 l'Etat [A]
 vu le préavis du Département des finances et des relations extérieures
-
 arrête
-[A] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 1
 
@@ -45,25 +44,30 @@ Echelle des salaires
 
 Art. 3
 
-Classes salariales 2
+Classes salariales 2, 5
 
 1 Chaque classe comprend un salaire minimum et un salaire maximum.
-2 L'amplitude entre les salaires minimum et maximum de chaque classe est de 45% à l'exception des
+2 L'amplitude entre les salaires minimum et maximum de chaque classe est de 45 % à l'exception des
 
-classes 1 et 2 compte tenu du salaire minimum, fixé à CHF 46'800.– (valeur 2008).
+classes 1 et 2 compte tenu du salaire minimum fixé à 52'000.- fr. (valeur 2020).
+
 3 Chaque classe est composée de 26 échelons divisés en trois zones : la première
 
 comprend 8 échelons, la deuxième 9 échelons, la troisième 9 échelons.
 
 4 La progression au sein de chaque classe est répartie de la manière suivante :
 
+2
+5
+
+Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
+Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
+
+1
+
 a.
 
 dans la 1ère zone, l'augmentation représente 2,44% du salaire minimum ;
-
-2 Modifié par le Règlement du 17.03.2010 entré en vigueur le 01.04.2010
-
-1
 
 b.
 
@@ -79,6 +83,7 @@ dans la 3ème zone, l'augmentation représente 1,17% du salaire minimum.
 Art. 3a
 
 Fixation du salaire initial 2
+
 a) principe
 
 1 Le Service du personnel fixe le salaire initial du collaborateur entre le minimum et le maximum de la
@@ -132,13 +137,15 @@ rapports de travail.
 Art. 4
 
 Salaire
+
 a) modalités (LPers art. 23)
 
 1 Le droit au salaire prend naissance le jour où le contrat prend effet. Il s'éteint le jour où le contrat
 
 prend fin.
+2
 
-2 Modifié par le Règlement du 17.03.2010 entré en vigueur le 01.04.2010
+Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
 
 2
 
@@ -204,7 +211,9 @@ Promotion 2
 la fixation du salaire initial.
 2 Le salaire déterminé conformément à l'alinéa 1 ne peut pas être inférieur au salaire avant promotion.
 
-2 Modifié par le Règlement du 17.03.2010 entré en vigueur le 01.04.2010
+2
+
+Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
 
 3
 
@@ -216,14 +225,14 @@ Indemnité pour travaux spéciaux 2
 
 a.
 
-qui accomplit des tâches particulières découlant notamment d'une modification de
-l'organisation du travail et qui ne figurent pas dans son cahier des charges ;
+qui accomplit des tâches particulières découlant notamment d'une modification de l'organisation du
+travail et qui ne figurent pas dans son cahier des charges ;
 
 b.
 
 qui assure le remplacement du titulaire d'une fonction supérieure pour une durée équivalente ou
-supérieure à un mois, lorsque ce remplacement ne figure pas dans son cahier des charges ou
-qu'il dépasse notablement les exigences de sa fonction.
+supérieure à un mois, lorsque ce remplacement ne figure pas dans son cahier des charges ou qu'il
+dépasse notablement les exigences de sa fonction.
 
 2 L'autorité d'engagement fixe le montant de l'indemnité pour travaux spéciaux sur la base d'une
 
@@ -231,9 +240,9 @@ proposition motivée et après avoir obtenu le préavis du SPEV.
 
 3 L'indemnité au sens de l'alinéa 1, lettre a) ne peut en principe pas être cumulée avec l'augmentation
 
-de salaire prévue à l'article 26, alinéa 3 LPers [A] .
+de salaire prévue à l'article 26, alinéa 3 LPers[A] .
 
-[A] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 8
 
@@ -252,13 +261,19 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 3, 4
+Annexes 3, 4, 5
 1. Fonctions hors périmètre
 2. Annexe 2 - Echelle des salaires
 
-2 Modifié par le Règlement du 17.03.2010 entré en vigueur le 01.04.2010
-3 Modifié par le Règlement du 19.05.2010 entré en vigueur le 01.01.2011
-4 Modifié par le Règlement du 19.12.2011 entré en vigueur le 01.01.2012
+2
+3
+4
+5
+
+Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
+Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
 
 4
 
@@ -310,68 +325,123 @@ Convention)
 Annexe 2 - Echelle des
 salaires
 
-Annexe 2
-Echelle des salaires
+Règlement relatif au système de rétribution des collaborateurs de l’Etat de Vaud (RSRC) Annexe 2
 
-Salaire annuel 13ème compris
+Echelle des salaires (valeur 2020)
+
+Salaire annuel 13e compris
 Classes
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
 
 Minimum
-46'800*
-46'800*
-47'438
-50'531
-53'962
-57'782
-62'041
-66'793
-72'116
-78'088
-84'795
-92'342
-100'865
-110'508
-121'437
-133'848
-147'969
-164'068
-
-* Salaire minimum garanti
 
 Maximum
-61'074
-64'738
-68'785
-73'269
-78'244
-83'784
-89'959
-96'850
-104'569
-113'227
-122'953
-133'896
-146'255
-160'237
-176'084
-194'080
-214'555
-237'899
+
+1
+
+* 52 000
+
+67 859
+
+2
+
+* 52 000
+
+71 932
+
+3
+
+* 52 000
+
+75 400
+
+4
+
+53 560
+
+77 661
+
+5
+
+56 219
+
+81 516
+
+6
+
+59 403
+
+86 134
+
+7
+
+63 781
+
+92 483
+
+8
+
+68 667
+
+99 567
+
+9
+
+74 139
+
+107 503
+
+10
+
+80 278
+
+116 403
+
+11
+
+87 174
+
+126 402
+
+12
+
+94 932
+
+137 652
+
+13
+
+103 694
+
+150 358
+
+14
+
+113 608
+
+164 732
+
+15
+
+124 843
+
+181 023
+
+16
+
+137 603
+
+199 524
+
+17
+
+152 120
+
+220 573
+
+18
+
+168 671
+
+244 572
+
+* Salaire minimum garanti
