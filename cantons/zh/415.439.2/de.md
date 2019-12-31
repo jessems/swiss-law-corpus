@@ -3,178 +3,94 @@ jurisdiction: "ZH"
 number: "415.439.2"
 title: "Gebührenverordnung der Institute für Medizinische Mikrobiologie und für Medizinische Virologie der Universität Zürich"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/123832/de"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/415.439.2-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22274"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-GebV – Institute für Med. Mikrobiologie und Med. Virologie
+Gebührenverordnung der Institute für Medizinische Mikrobiologie und für Medizinische Virologie der Universität Zürich
 
-415.439.2
+(vom 27. Januar 2014)[^1][^2]
 
-Gebührenverordnung
-der Institute für Medizinische Mikrobiologie
-und für Medizinische Virologie der Universität Zürich
-(vom 27. Januar 2014)1, 2
 Der Universitätsrat beschliesst:
-§ 1. 1 Das Institut für Medizinische Mikrobiologie und das Institut Geltungsbereich
-für Medizinische Virologie der Universität Zürich führen bakteriologische, mykologische, serologische und virologische Laboruntersuchungen gemäss den Bestimmungen der eidgenössischen Analysenliste durch.
-Für die Untersuchungen werden Gebühren erhoben, deren Höhe sich
-nach dem Tarif der Analysenliste bestimmt.
-2 An den Instituten werden zusätzlich die in § 2 genannten Untersuchungen durchgeführt, die nicht in der eidgenössischen Analysenliste geregelt sind.
-3 Für diese Untersuchungen werden Gebühren erhoben, welche
-sich in der Regel durch Multiplikation aus den Taxpunkten mit einem
-Taxpunktwert von Fr. 1 pro Taxpunkt errechnen.
-§ 2. 1 Die zusätzlichen Untersuchungen des Instituts für Medi- Untersuchungen
-zinische Mikrobiologie und deren Taxpunkte sind:
-Pos.Nr.
 
-Taxpunkte Bezeichnung der Analyse
+###### § 1 Geltungsbereich
 
-9027.00
-9045.00
-9046.00
-9090.00
-9090.10
-9028.00
-9004.00
-9003.00
-9086.00
-9099.00
-9036.00
-9037.00
-9093.00
-9009.00
-9002.00
+<sup>1</sup> Das Institut für Medizinische Mikrobiologie und das Institut für Medizinische Virologie der Universität Zürich führen bakteriologische, mykologische, serologische und virologische Laboruntersuchungen gemäss den Bestimmungen der eidgenössischen Analysenliste durch. Für die Untersuchungen werden Gebühren erhoben, deren Höhe sich nach dem Tarif der Analysenliste bestimmt.
 
-98 TP
-78 TP
-170 TP
-42 TP
-50 TP
-180 TP
-78 TP
-170 TP
-180 TP
-180 TP
-180 TP
-180 TP
-180 TP
-180 TP
-180 TP
+<sup>2</sup> An den Instituten werden zusätzlich die in § 2 genannten Untersuchungen durchgeführt, die nicht in der eidgenössischen Analysenliste geregelt sind.
 
-1. 7. 14 - 85
+<sup>3</sup> Für diese Untersuchungen werden Gebühren erhoben, welche sich in der Regel durch Multiplikation aus den Taxpunkten mit einem Taxpunktwert von Fr. 1 pro Taxpunkt errechnen.
 
-Identifizierung einer externen Kultur (ohne Sequenzierung)
-Nachweis von ESBL, negativ
-Nachweis von ESBL, positiv
-Nachweis von MRSA, negativ
-Nachweis von MRSA, positiv
-Identifizierung einer externen Kultur (mit Sequenzierung)
-Nachweis eines multiresistenten Keimes, negativ
-Nachweis eines multiresistenten Keimes, positiv
-Francisella tularensis PCR (Bioterror)
-Brucella PCR (Bioterror)
-Breitspektrum Pilz PCR
-Eubakterielle PCR
-B. Cepacia Komplex Genotyp PCR
-vanA PCR
-PCR-Nachweis eines humanpathogenen Keims
+###### § 2 Untersuchungen
 
-1
+<sup>1</sup> Die zusätzlichen Untersuchungen des Instituts für Medizinische Mikrobiologie und deren Taxpunkte sind:
 
-415.439.2
+# Pos.-Nr. Taxpunkte Bezeichnung der Analyse
 
-GebV – Institute für Med. Mikrobiologie und Med. Virologie
+| 9027.00 | 98 TP | Identifizierung einer externen Kultur (ohne Sequenzierung) |
+|---|---|---|
+| 9045.00 | 78 TP | Nachweis von ESBL, negativ |
+| 9046.00 | 170 TP | Nachweis von ESBL, positiv |
+| 9090.00 | 42 TP | Nachweis von MRSA, negativ |
+| 9090.10 | 50 TP | Nachweis von MRSA, positiv |
+| 9028.00 | 180 TP | Identifizierung einer externen Kultur (mit Sequenzierung) |
+| 9004.00 | 78 TP | Nachweis eines multiresistenten Keimes, negativ |
+| 9003.00 | 170 TP | Nachweis eines multiresistenten Keimes, positiv |
+| 9086.00 | 180 TP | Francisella tularensis PCR (Bioterror) |
+| 9099.00 | 180 TP | Brucella PCR (Bioterror) |
+| 9036.00 | 180 TP | Breitspektrum Pilz PCR |
+| 9037.00 | 180 TP | Eubakterielle PCR |
+| 9093.00 | 180 TP | B. Cepacia Komplex Genotyp PCR |
+| 9009.00 | 180 TP | vanA PCR |
+| 9002.00 | 180 TP | PCR-Nachweis eines humanpathogenen Keims |
 
-2 Die zusätzlichen Untersuchungen des Instituts für Medizinische
-Virologie und deren Taxpunkte sind:
+<sup>2</sup> Die zusätzlichen Untersuchungen des Instituts für Medizinische Virologie und deren Taxpunkte sind:[^3]
 
-Pos.Nr.
+# Pos.-Nr. Taxpunkte Bezeichnung der Analyse
 
-Taxpunkte Bezeichnung der Analyse
+| 9601.00 | 24 TP | Enteroviren, Isolierung mittels Kurzkulturen |
+|---|---|---|
+| 9602.00 | 24 TP | Masernvirus, Isolierung mittels Kurzkulturen |
+| 9603.00 | 24 TP | Mumpsvirus, Isolierung mittels Kurzkulturen |
+| 9604.00 | 24 TP | Rubellavirus, Isolierung mittels Kurzkulturen |
+| 9605.00 | 24 TP | Respiratorische Viren, Isolierung mittels Kurzkulturen |
+| 9611.00 | 14,8 TP | Respiratorische Viren, Antigen-Nachweis |
+| 9621.00 | 29 TP | Serologienachweis hochspezifischer Virus – Antikörper, Ig oder IgG, ql |
+| 9622.00 | 33 TP | Serologienachweis hochspezifischer Virus – Antikörper, IgM oder IgA, ql |
+| 9623.00 | 80 TP | SARS-CoV-2 Antikörpernachweis Differenzierung, IgG / IgM / IgA |
+| 9631.00 | 70 TP | Rubellavirus, IgG, Avidität |
+| 9641.00 | 70 TP | Immunität gegen ein humanpathogenes Virus mittels Neutrali- sationstest |
+| 9650.00 | 180 TP | PCR-Nachweis eines humanpathogenen Virus |
+| 9651.00 | 180 TP | Norovirus RNA-Nachweis mittels PCR, qualitativ |
+| 9652.00 | 180 TP | Rhinovirus RNA-Nachweis mittels PCR, qualitativ |
+| 9653.00 | 180 TP | Typisierung HTLV mittels PCR |
+| 9655.00 | 180 TP | Retrovirus-Nachweis/-Quantifizierung mittels Reverser Transcripase-Aktivität (PERT Assay) |
+| 9661.00 | 360 TP | Virus-Nachweis mittels high-input PCR (Mega-PCR) |
+| 9671.00 | 540 TP | Virale Blockanalyse mittels PCR qualitativ, Gastrointestinaler Block |
+| 9672.00 | 540 TP | Virale Blockanalyse mittels PCR qualitativ, Respiratorischer Block |
+| 9673.00 | 540 TP | Virale Blockanalyse mittels PCR qualitativ, Neurologischer Block |
+| 9691.00 | 610 TP | Molekulare Viruspopulationsanalyse (minority variants) |
+| 9692.00 | 1920 TP | Molekulare Virologie Metagenom-Analyse |
 
-9601.00
-9602.00
-9603.00
-9604.00
-9605.00
-9611.00
-9631.00
-9651.00
-9652.00
-9653.00
-9655.00
+###### § 3 Zuschläge, Reduktionen und Unentgeltlichkeit
 
-24 TP
-24 TP
-24 TP
-24 TP
-24 TP
-14,8 TP
-70 TP
-180 TP
-180 TP
-180 TP
-180 TP
+<sup>1</sup> Für besonders zeit- oder materialaufwendige Arbeiten kann ein Zuschlag von bis zu 50 Taxpunkten erhoben werden.
 
-9661.00
-9671.00
-9672.00
-9673.00
-9691.00
-9692.00
+<sup>2</sup> Untersuchungen werden unentgeltlich erbracht, wenn dies aufgrund der eidgenössischen oder kantonalen Gesetzgebung vorgeschrieben ist.
 
-360 TP
-540 TP
-540 TP
-540 TP
-610 TP
-1920 TP
+<sup>3</sup> Die Bedingungen für Untersuchungen im Rahmen von wissenschaftlichen Studien und Forschungsprojekten können von den ausführenden Instituten abweichend geregelt werden.
 
-Enteroviren, Isolierung mittels Kurzkulturen
-Masernvirus, Isolierung mittels Kurzkulturen
-Mumpsvirus, Isolierung mittels Kurzkulturen
-Rubellavirus, Isolierung mittels Kurzkulturen
-Respiratorische Viren, Isolierung mittels Kurzkultur
-Respiratorische Viren, Antigen-Nachweis
-Rubellavirus, IgG, Avidität
-Norovirus RNA-Nachweis mittels PCR, qualitativ
-Rhinovirus RNA-Nachweis mittels PCR, qualitativ
-Typisierung HTLV mittels PCR
-Retrovirus-Nachweis/Quantifizierung mittels Reverser
-Transcriptase-Aktivität (PERT Assay)
-Virus-Nachweis mittels high-input PCR (Mega-PCR)
-Virale Blockanalyse mittels PCR qualitativ, Gastrointestinaler Block
-Virale Blockanalyse mittels PCR qualitativ, Respiratorischer Block
-Virale Blockanalyse mittels PCR qualitativ, Neurologischer Block
-Molekulare Viruspopulationsanalyse (minority variants)
-Molekulare Virologie Metagenom-Analyse
+###### § 4 Auftragstaxe
 
-Zuschläge,
-Reduktionen
-und Unentgeltlichkeit
+Pro Patient und Rechnung wird eine Auftragstaxe von 24 Taxpunkten erhoben.
 
-§ 3. 1 Für besonders zeit- oder materialaufwendige Arbeiten kann
-ein Zuschlag von bis zu 50 Taxpunkten erhoben werden.
-2 Untersuchungen werden unentgeltlich erbracht, wenn dies aufgrund der eidgenössischen oder kantonalen Gesetzgebung vorgeschrieben ist.
-3 Die Bedingungen für Untersuchungen im Rahmen von wissenschaftlichen Studien und Forschungsprojekten können von den ausführenden Instituten abweichend geregelt werden.
+###### § 5 Rechnungstellung
 
-Auftragstaxe
+Die Verrechnung der Analysen stationärer Patientinnen und Patienten erfolgt an den Auftraggeber, bei ambulanten Patientinnen und Patienten an diese oder die jeweilige Krankenversicherung.
 
-§ 4. Pro Patient und Rechnung wird eine Auftragstaxe von 24 Taxpunkten erhoben.
-
-Rechnungstellung
-
-§ 5. Die Verrechnung der Analysen stationärer Patientinnen und
-Patienten erfolgt an den Auftraggeber, bei ambulanten Patientinnen
-und Patienten an diese oder die jeweilige Krankenversicherung.
-
-1
-2
-
-2
-
-OS 69, 174; Begründung siehe ABl 2014-02-21.
-Inkrafttreten: 1. Mai 2014.
+[^1]: OS 69, 174; Begründung siehe ABl 2014-02-21.
+[^2]: Inkrafttreten: 1. Mai 2014.
+[^3]: Fassung gemäss URB vom 9. Juli 2020 (OS 75, 367; ABl 2020-07-17). In Kraft seit 1. Januar 2020.
