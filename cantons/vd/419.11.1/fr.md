@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f748bb0a-6889-40af-8140-35b5596d32cd/html"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cb3f587c-83ed-4584-bc3f-47dc32207cb0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "portal-html"
 ---
@@ -51,7 +51,7 @@ arrête
 
 ###### Art. 5 Plan d'intentions[^3]
 
-<sup>1</sup> Le plan d'intentions prévu à l'article 23 LHEP[^1] constitue la contribution de la HEP à la négociation du plan stratégique pluriannuel avec le département en charge de la formation supérieure (ci-après : le département).
+<sup>1</sup> Le plan d'intentions prévu à l'article 23 LHEP[^1] constitue la contribution de la HEP à la négociation du plan stratégique pluriannuel avec le département en charge de la formation supérieure (ci-après : le département)[^4].
 
 <sup>2</sup> Il précise notamment :
 
@@ -69,11 +69,11 @@ arrête
 - b. les développements et l'évaluation des activités de la HEP ;
 - c. la gestion du personnel.
 
-###### Art. 7 Evaluation des activités de la HEP[^4]
+###### Art. 7 Evaluation des activités de la HEP[^5]
 
 <sup>1</sup> Le Comité de direction procède à l'évaluation des activités de la HEP à l'aide d'indicateurs fondés sur des critères quantitatifs et qualitatifs.
 
-<sup>2</sup> Les standards, critères et calendrier sont ceux définis en application de la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine des hautes écoles et de la réglementation intercantonale sur la reconnaissance des diplômes d'enseignement.
+<sup>2</sup> Les standards, critères et calendrier sont ceux définis en application de la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine des hautes écoles[^6] et de la réglementation intercantonale sur la reconnaissance des diplômes d'enseignement.
 
 ###### Art. 8 Collaborations
 
@@ -105,17 +105,17 @@ arrête
 
 ## Section I Comité de direction
 
-###### Art. 10a Engagement du recteur[^5] – a) Commission de sélection
+###### Art. 10a Engagement du recteur[^7] – a) Commission de sélection
 
 <sup>1</sup> Le département met sur pied une commission chargée d'examiner les candidatures au poste de recteur ainsi que de lui donner son avis.
 
 <sup>2</sup> La commission est composée de neuf membres au plus, dont le représentant du Conseil de la HEP.
 
-###### Art. 10b b) Désignation du recteur[^6]
+###### Art. 10b b) Désignation du recteur[^8]
 
 <sup>1</sup> La désignation intervient en principe au plus tard trois mois avant la fin du mandat du recteur en fonction.
 
-###### Art. 10c Renouvellement, non renouvellement ou fin anticipée des rapports de travail avec le recteur[^7]
+###### Art. 10c Renouvellement, non renouvellement ou fin anticipée des rapports de travail avec le recteur[^9]
 
 <sup>1</sup> Le recteur informe le Conseil d'Etat, par l'intermédiaire du département, de sa volonté de renouveler ou non son contrat au plus tard douze mois avant son échéance.
 
@@ -125,7 +125,7 @@ arrête
 
 <sup>4</sup> Le Conseil d'Etat et le recteur peuvent convenir d'une fin des rapports de travail avant l'échéance du contrat. Dans ce cas, ils passent une convention qui fixe les modalités.
 
-###### Art. 10d Engagement des autres membres du Comité de direction[^8]
+###### Art. 10d Engagement des autres membres du Comité de direction[^10]
 
 <sup>1</sup> Le recteur propose les autres membres du Comité de direction au département. Ce dernier formule une proposition au Conseil d'Etat.
 
@@ -137,7 +137,7 @@ arrête
 
 <sup>5</sup> Si le Conseil d'Etat entend refuser la proposition, il invite le département à lui en présenter une nouvelle.
 
-###### Art. 10e Délai d'annonce en cas de non renouvellement ou de fin anticipée des rapports de travail des autres membres du Comité de direction[^9]
+###### Art. 10e Délai d'annonce en cas de non renouvellement ou de fin anticipée des rapports de travail des autres membres du Comité de direction[^11]
 
 <sup>1</sup> Si le Conseil d'Etat entend ne pas renouveler le contrat d'un autre membre du Comité de direction, il en informe ce dernier au moins six mois avant la fin de son engagement.
 
@@ -149,7 +149,7 @@ arrête
 
 <sup>2</sup> Les décisions sont prises de manière consensuelle. En cas de désaccord, le recteur tranche.
 
-###### Art. 11a Exercice de la fonction[^10]
+###### Art. 11a Exercice de la fonction[^12]
 
 <sup>1</sup> Les membres du Comité de direction exercent leur fonction à plein temps.
 
@@ -157,11 +157,11 @@ arrête
 
 <sup>3</sup> Des membres du Comité de direction peuvent être autorisés à exercer temporairement leur fonction à un taux plus bas, notamment pour pouvoir concilier vie familiale et professionnelle et à condition que ces personnes consacrent l'entier de leur taux d'activité à leur tâche de direction.
 
-###### Art. 11b Intégration au personnel d'enseignement et de recherche à l'issue du mandat[^11]
+###### Art. 11b Intégration au personnel d'enseignement et de recherche à l'issue du mandat[^13]
 
 <sup>1</sup> Les membres du Comité de direction qui, à l'issue de leur mandat, répondent aux conditions définies par les articles 42, 43 ou 44 LHEP, intègrent, s'ils en font la demande, le personnel d'enseignement et de recherche dans une fonction correspondant à leurs qualifications, sous réserve de la disponibilié d'un poste correspondant.
 
-###### Art. 11c Congé scientifique[^12]
+###### Art. 11c Congé scientifique[^14]
 
 <sup>1</sup> Les membres du Comité de direction qui intègrent le personnel d'enseignement et de recherche à l'issue de leur mandat peuvent solliciter un congé scientifique d'une durée maximale de six mois avec versement intégral de leur salaire.
 
@@ -173,13 +173,13 @@ arrête
 
 <sup>5</sup> Le Comité de direction tient compte, pour fixer la durée du congé, de la pertinence et de l'ampleur du programme scientifique à suivre et de la durée des fonctions assumées par les intéressés au sein du Comité de direction.
 
-###### Art. 11d Activités accessoires[^13]
+###### Art. 11d Activités accessoires[^15]
 
 <sup>1</sup> Les activités accessoires sont exercées pour un tiers, pour le propre compte et sous la propre responsabilité des membres du Comité de direction.
 
 <sup>2</sup> L'autorité d'engagement peut interdire aux membres du Comité de direction l'exercice d'une activité accessoire notamment si elle est incompatible avec leur fonction.
 
-###### Art. 11e Modalités de rétrocession[^14]
+###### Art. 11e Modalités de rétrocession[^16]
 
 <sup>1</sup> Les revenus perçus par les membres du Comité de direction au titre d'activités accessoires qui présentent un lien avec l'activité principale sont soumis aux modalités de rétrocession en vigueur pour le personnel de l'Etat de Vaud.
 
@@ -193,7 +193,7 @@ arrête
 
 <sup>3</sup> Les élections sont organisées par le Comité de direction, qui en précise les modalités par voie de directive.
 
-###### Art. 13 Organisation[^15]
+###### Art. 13 Organisation[^17]
 
 <sup>1</sup> Le Conseil de la HEP se réunit en séance constitutive au plus tard dans les deux mois suivant les élections, sous la présidence du président sortant de charge ou, à défaut, du recteur. Il élit son président, à la majorité absolue des membres présents.
 
@@ -201,17 +201,17 @@ arrête
 
 ## Section III Unité d'enseignement et de recherche
 
-###### Art. 14 Unité d'enseignement et de recherche[^16]
+###### Art. 14 Unité d'enseignement et de recherche[^18]
 
 <sup>1</sup> L'unité d'enseignement et de recherche (ci-après : l'UER) est une entité créée sur la base d'une thématique académique et professionnelle spécifique.
 
 <sup>2</sup> Elle regroupe les membres du personnel d'enseignement et de recherche dont le domaine de compétence appartient à ces thématiques.
 
-###### Art. 15 Organisation[^17]
+###### Art. 15 Organisation[^19]
 
 <sup>1</sup> Chaque UER est placée sous la responsabilité d'un membre du corps professoral désigné par le Comité de direction pour une durée de trois ans, renouvelable.
 
-###### Art. 16 Attributions[^18]
+###### Art. 16 Attributions[^20]
 
 <sup>1</sup> Dans son domaine de compétence, l'UER exerce les attributions suivantes :
 
@@ -229,15 +229,15 @@ arrête
 
 ## Section IV Filière
 
-###### Art. 18 Filière[^19]
+###### Art. 18 Filière[^21]
 
 <sup>1</sup> La filière organise l'enseignement en programmes de formation cohérents et reconnus au niveau national et international.
 
-###### Art. 19 Organisation[^20]
+###### Art. 19 Organisation[^22]
 
 <sup>1</sup> La filière est placée sous la direction du directeur chargé de la formation. Son activité est coordonnée par un responsable de filière. Celui-ci est un membre du corps professoral désigné par le Comité de direction pour une durée de trois ans, renouvelable.
 
-###### Art. 20 Attributions[^21]
+###### Art. 20 Attributions[^23]
 
 <sup>1</sup> La filière exerce les attributions suivantes :
 
@@ -252,7 +252,7 @@ arrête
 
 <sup>1</sup> La filière dispose des ressources mises à sa disposition par le Comité de direction.
 
-###### Art. 22 Commission des études[^22]
+###### Art. 22 Commission des études[^24]
 
 <sup>1</sup> Chaque filière dispose d'une commission des études présidée par le responsable de filière.
 
@@ -262,15 +262,15 @@ arrête
 
 ## Section V Unité de service
 
-###### Art. 22a Unité de service[^23]
+###### Art. 22a Unité de service[^25]
 
 <sup>1</sup> L'unité de service assure la réalisation de tâches transversales spécifiques, en matière de gestion administrative, de gestion académique ou de soutien particulier.
 
-###### Art. 22b Organisation[^24]
+###### Art. 22b Organisation[^26]
 
 <sup>1</sup> L'unité de service est placée sous la direction de l'un des membres du Comité de direction. Son activité est coordonnée par un responsable d'unité.
 
-###### Art. 22c Attributions[^25]
+###### Art. 22c Attributions[^27]
 
 <sup>1</sup> L'unité de service exerce les attributions suivantes :
 
@@ -279,7 +279,7 @@ arrête
 - c. définir son plan de développement à l'intention du Comité de direction qui l'approuve ;
 - d. rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de direction comprenant, le cas échéant, des mesures d'adaptation.
 
-###### Art. 22d Ressources[^26]
+###### Art. 22d Ressources[^28]
 
 <sup>1</sup> L'unité de service dispose des ressources mises à sa disposition par le Comité de direction.
 
@@ -287,17 +287,17 @@ arrête
 
 ## Section I Dispositions générales
 
-###### Art. 22e Principes[^27]
+###### Art. 22e Principes[^29]
 
-<sup>1</sup> La HEP gère de manière autonome l'ensemble de son personnel en collaboration avec le service en charge du personnel de l'Etat.
+<sup>1</sup> La HEP gère de manière autonome l'ensemble de son personnel en collaboration avec le service en charge du personnel de l'Etat[^4].
 
-<sup>2</sup> Une convention conclue entre la HEP et l'Etat, représenté par le service en charge du personnel et le service en charge de l'enseignement supérieur, précise la délégation et la répartition des tâches en matière de gestion du personnel dans le but d'assurer le respect de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud et ses règlements et directives d'application.
+<sup>2</sup> Une convention conclue entre la HEP et l'Etat, représenté par le service en charge du personnel et le service en charge de l'enseignement supérieur, précise la délégation et la répartition des tâches en matière de gestion du personnel dans le but d'assurer le respect de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^30] et ses règlements et directives d'application.
 
 ###### Art. 23 Cahier des charges
 
 <sup>1</sup> Chaque collaborateur de la HEP exerce ses fonctions selon son cahier des charges.
 
-###### Art. 24 Engagements conjoints[^28]
+###### Art. 24 Engagements conjoints[^31]
 
 <sup>1</sup> Le Comité de direction détermine précisément les raisons qui lui paraissent justifier l'engagement conjoint avec une autre haute école d'un membre du personnel d'enseignement et de recherche.
 
@@ -307,7 +307,7 @@ arrête
 
 ###### Art. 25 Commission du personnel
 
-<sup>1</sup> La commission du personnel exerce les attributions prévues par la loi du 12 décembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^29] et son règlement général d'application[^30] .
+<sup>1</sup> La commission du personnel exerce les attributions prévues par la loi du 12 décembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^30] et son règlement général d'application[^32] .
 
 ## Section II Engagement du corps professoral
 
@@ -327,21 +327,21 @@ arrête
 
 <sup>4</sup> Les travaux de la commission de présentation sont strictement confidentiels.
 
-###### Art. 28 Mise au concours[^31]
+###### Art. 28 Mise au concours[^33]
 
 <sup>1</sup> Tout poste du corps professoral nouveau ou vacant est mis au concours et fait l'objet d'une annonce publique.
 
 <sup>2</sup> Toutefois, lorsque la HEP veut s'assurer la collaboration d'une personnalité éminente, un poste de professeur HEP ordinaire peut, à titre exceptionnel, être pourvu par voie d'appel.
 
-###### Art. 29 Engagement ad personam[^32]
+###### Art. 29 Engagement ad personam[^34]
 
-<sup>1</sup> Une personnalité possédant les qualifications requises au sens des articles 42 et 43 LHEP, tant comme enseignant que comme chercheur, et exerçant ses activités pour une part au moins à la HEP, peut recevoir le titre de professeur HEP ordinaire ou de professeur HEP associé ad personam.
+<sup>1</sup> Une personnalité possédant les qualifications requises au sens des articles 42 et 43 LHEP[^1], tant comme enseignant que comme chercheur, et exerçant ses activités pour une part au moins à la HEP, peut recevoir le titre de professeur HEP ordinaire ou de professeur HEP associé ad personam.
 
 <sup>2</sup> Ce titre ne donne droit à aucune rémunération et n'entraîne pas la création d'un poste.
 
-###### Art. 30 Communication[^33]
+###### Art. 30 Communication[^35]
 
-<sup>1</sup> L'engagement de membres du corps professoral est communiqué pour information au service en charge de l'enseignement supérieur.
+<sup>1</sup> L'engagement de membres du corps professoral est communiqué pour information au service en charge de l'enseignement supérieur[^4].
 
 ## Section III Engagement des chargés d'enseignement et des autres catégories d'enseignants
 
@@ -363,17 +363,17 @@ arrête
 
 ## Section IV Renouvellement des fonctions et démission
 
-###### Art. 34 Evaluation avant la fin de la période probatoire[^34]
+###### Art. 34 Evaluation avant la fin de la période probatoire[^36]
 
 <sup>1</sup> Deux ans avant la fin de la période probatoire, les professeurs HEP ordinaires, les professeurs HEP associés et les chargés d'enseignement sont avisés par le Comité de direction qu'ils doivent remettre au responsable de l'unité ou de la filière à laquelle ils sont rattachés, dans un délai de deux mois, un rapport portant sur leurs activités telles que décrites dans le cahier des charges.
 
-<sup>2</sup> Ce rapport fait l'objet d'une évaluation par le responsable de l'unité ou de la filière qui donne un préavis. Le rapport et le préavis sont ensuite transmis au Comité de direction, lequel peut confirmer l'engagement ou y mettre fin conformément à l'article 47, alinéa 2 LHEP.
+<sup>2</sup> Ce rapport fait l'objet d'une évaluation par le responsable de l'unité ou de la filière qui donne un préavis. Le rapport et le préavis sont ensuite transmis au Comité de direction, lequel peut confirmer l'engagement ou y mettre fin conformément à l'article 47, alinéa 2 LHEP[^1].
 
 <sup>3</sup> Lorsqu'ils font eux-mêmes l'objet d'une procédure d'évaluation, les responsables d'unité ou de filière transmettent leur rapport au membre du Comité de direction auquel ils sont rattachés.
 
 <sup>4</sup> La procédure d'évaluation est fixée par une directive du Comité de direction.
 
-###### Art. 35 Evaluation lors du renouvellement des fonctions[^35]
+###### Art. 35 Evaluation lors du renouvellement des fonctions[^37]
 
 <sup>1</sup> Deux ans avant l'échéance de leur engagement, les professeurs HEP ordinaires, les professeurs HEP associés et les chargés d'enseignement font l'objet d'une procédure d'évaluation analogue à celle décrite à l'article 34 du présent règlement.
 
@@ -385,13 +385,13 @@ arrête
 
 <sup>1</sup> La démission est en principe donnée pour la fin d'une année académique. La lettre de démission est adressée au Comité de direction par la voie de service, six mois au plus tard avant la fin de l'activité.
 
-###### Art. 37 Examens qui suivent la fin de l'enseignement[^36]
+###### Art. 37 Examens qui suivent la fin de l'enseignement[^38]
 
 <sup>1</sup> L'enseignant est tenu d'administrer les examens qui suivent la fin de son enseignement et qui précèdent le début des cours du semestre suivant. Aucune rétribution ou indemnité n'est due de ce chef.
 
 ## Section V Dispositions diverses
 
-###### Art. 38 Congé scientifique[^37] – a) Principe
+###### Art. 38 Congé scientifique[^39] – a) Principe
 
 <sup>1</sup> Le professeur HEP ordinaire et le professeur HEP associé peuvent solliciter un congé scientifique après chaque période d'enseignement de six ans.
 
@@ -413,7 +413,7 @@ arrête
 
 <sup>4</sup> L'UER organise les suppléances nécessaires à la bonne marche de l'enseignement durant le congé.
 
-###### Art. 40 Suppléances[^38]
+###### Art. 40 Suppléances[^40]
 
 <sup>1</sup> Les fonctions de professeur HEP ordinaire, de professeur HEP associé et de chargé d'enseignement peuvent être temporairement assurées par des suppléants et suppléants invités.
 
@@ -421,7 +421,7 @@ arrête
 
 <sup>3</sup> Le barème de rétribution est fixé par le Conseil d'Etat.
 
-###### Art. 40a Modalités de rétrocession des revenus d'activités accessoires[^39]
+###### Art. 40a Modalités de rétrocession des revenus d'activités accessoires[^41]
 
 <sup>1</sup> Les revenus d'activités accessoires autorisées qui présentent un lien avec l'activité principale exercée pour la haute école sont soumis à rétrocession, selon des modalités fixées par le Comité de direction et approuvées par le département.
 
@@ -431,7 +431,7 @@ arrête
 
 <sup>2</sup> Les indemnités sont allouées par la HEP. Le département en fixe le montant sur la base d'un barème arrêté par le Conseil d'Etat.
 
-###### Art. 41a Paiement du salaire en cas d'incapacité de travail[^40]
+###### Art. 41a Paiement du salaire en cas d'incapacité de travail[^42]
 
 <sup>1</sup> En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire des professeurs HEP ordinaires, des professeurs HEP associés, des chargés d'enseignement et des professeurs formateurs au bénéfice du régime transitoire prévu par l'article 61a, alinéa 2, est payé en entier :
 
@@ -500,7 +500,7 @@ arrête
 
 ## Section I Définition
 
-###### Art. 50 Etudiant[^41]
+###### Art. 50 Etudiant[^43]
 
 <sup>1</sup> Est étudiant celui qui est admis et immatriculé à la HEP en vue d'obtenir un titre correspondant au moins à un semestre d'études à plein temps.
 
@@ -514,7 +514,7 @@ arrête
 
 <sup>1</sup> L'admission n'est possible que pour le début d'un semestre académique, sauf décision contraire prise par le Comité de direction.
 
-###### Art. 53 Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire[^42]
+###### Art. 53 Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire[^44]
 
 <sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un des titres suivants ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission :
 
@@ -528,7 +528,7 @@ arrête
 
 <sup>3</sup> Le règlement d'études fixe les exigences spécifiques en matière de maîtrise des langues étrangères.
 
-###### Art. 54 Master en enseignement secondaire I et Diplôme d'enseignement pour le degré secondaire I[^43]
+###### Art. 54 Master en enseignement secondaire I et Diplôme d'enseignement pour le degré secondaire I[^45]
 
 <sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un Bachelor délivré par une haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
@@ -536,7 +536,7 @@ arrête
 
 <sup>3</sup> La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des titres.
 
-###### Art. 55 Master of Advanced studies en enseignement secondaire II et Diplôme d'enseignement pour le degré secondaire II[^44]
+###### Art. 55 Master of Advanced studies en enseignement secondaire II et Diplôme d'enseignement pour le degré secondaire II[^46]
 
 <sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats :
 
@@ -547,7 +547,7 @@ arrête
 
 <sup>3</sup> La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des titres.
 
-###### Art. 56 Master et Diplôme dans le domaine de la pédagogie spécialisée[^45]
+###### Art. 56 Master et Diplôme dans le domaine de la pédagogie spécialisée[^47]
 
 <sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu, au moins de niveau Bachelor, ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
@@ -563,7 +563,7 @@ arrête
 
 <sup>1</sup> Les règlements d'études de ces formations fixent les conditions et modalités d'admission.
 
-###### Art. 59 Décision d'admission et immatriculation[^46]
+###### Art. 59 Décision d'admission et immatriculation[^48]
 
 <sup>1</sup> Le Comité de direction admet à la HEP les candidats qui remplissent les conditions décrites aux articles 53 à 58.
 
@@ -575,7 +575,7 @@ arrête
 
 ## Section III Procédure
 
-###### Art. 60 Admission[^47]
+###### Art. 60 Admission[^49]
 
 <sup>1</sup> Les candidats déposent une demande d'admission et un dossier de candidature auprès de la HEP.
 
@@ -583,7 +583,7 @@ arrête
 
 <sup>3</sup> Le Comité de direction peut échelonner les délais de remise des différentes pièces du dossier de candidature.
 
-###### Art. 61 Dossier de candidature[^48]
+###### Art. 61 Dossier de candidature[^50]
 
 <sup>1</sup> Le dossier de candidature comprend nécessairement les pièces suivantes :
 
@@ -612,7 +612,7 @@ arrête
 
 <sup>1</sup> En cas de problèmes de santé, le médecin conseil de la HEP, nommé par le médecin cantonal, rencontre le candidat pour déterminer les éventuelles suites à donner. Si ces problèmes sont incompatibles avec l'exercice de la profession d'enseignant, le médecin conseil transmet ses conclusions et propositions au Comité de direction, qui statue.
 
-###### Art. 64 Finance d'inscription[^49]
+###### Art. 64 Finance d'inscription[^51]
 
 <sup>1</sup> Une finance d'inscription de Fr. 100.-, non remboursable, est perçue lors du dépôt de la candidature.
 
@@ -620,7 +620,7 @@ arrête
 
 <sup>3</sup> Si le paiement n'est pas effectué au terme du délai fixé, le dossier de candidature est refusé.
 
-###### Art. 65 Limitation des admissions[^50] – a) Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire
+###### Art. 65 Limitation des admissions[^52] – a) Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire
 
 <sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
@@ -630,31 +630,31 @@ arrête
 - b. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres requis pour l'admission ;
 - c. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-###### Art. 66 b) Master en enseignement secondaire I et Diplômes d'enseignement pour le degré secondaire I[^51]
+###### Art. 66 b) Master en enseignement secondaire I et Diplômes d'enseignement pour le degré secondaire I[^53]
 
 <sup>1</sup> Lorsque le nombre de places de formation pratique disponibles par discipline d'enseignement est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
 <sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
 - a. qui répondent aux conditions de l'admission dans le plus de disciplines enseignables au degré secondaire I ;
-- b. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
+- b. qui ont déjà déposé un dossier dans le cadre de la procédure des années précédentes et qui cumulent le plus de refus d'admission lors de l'application des mesures de limitation des admissions ;
 - c. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres requis pour l'admission ;
 - d. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-###### Art. 67 c) Master of advanced studies en enseignement secondaire II et[^52] – c) diplôme d'enseignement pour le degré secondaire II
+###### Art. 67 c) Master of advanced studies en enseignement secondaire II et[^54] – c) diplôme d'enseignement pour le degré secondaire II
 
 <sup>1</sup> Lorsque le nombre de places de formation pratique disponibles par discipline d'enseignement est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
 <sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
 - a. dont la discipline concernée constitue la première discipline des études de Master ;
-- b. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
+- b. qui ont déjà déposé un dossier dans le cadre de la procédure des années précédentes et qui cumulent le plus de refus d'admission lors de l'application des mesures de limitation des admissions ;
 - c. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, d'un doctorat dans la discipline concernée ;
 - d. qui sont inscrits dans un programme menant à un Master portant sur la discipline concernée, délivré conjointement par une autre haute école suisse et par la HEP ;
 - e. qui disposent de l'un des titres requis à l'article 55 du présent règlement au délai fixé à l'article 60 du présent règlement ;
 - f. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-###### Art. 68 d) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation enseignement spécialisé[^53]
+###### Art. 68 d) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation enseignement spécialisé[^55]
 
 <sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
@@ -665,7 +665,7 @@ arrête
 - c. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres requis pour l'admission ;
 - d. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-###### Art. 68a e) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation éducation précoce spécialisée[^54]
+###### Art. 68a e) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation éducation précoce spécialisée[^56]
 
 <sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
@@ -680,19 +680,19 @@ arrête
 
 <sup>2</sup> Sont retenus les candidats qui obtiennent le plus de points.
 
-###### Art. 70 Admission sur dossier et admission avec validation des acquis de l'expérience[^55]
+###### Art. 70 Admission sur dossier et admission avec validation des acquis de l'expérience[^57]
 
 <sup>1</sup> Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les règlements d'études des différentes filières peuvent prévoir une admission sur dossier ou une admission avec validation des acquis de l'expérience (VAE).
 
 <sup>2</sup> …
 
-###### Art. 70a Finances[^56] – a) Admission sur dossier
+###### Art. 70a Finances[^58] – a) Admission sur dossier
 
 <sup>1</sup> Le candidat à l'admission sur dossier s'acquitte, en sus de la finance d'inscription prévue à l'article 64 du présent règlement, d'une finance non remboursable de Fr. 200.- à titre de frais de traitement de la demande.
 
 <sup>2</sup> Les frais de traitement de la demande sont perçus par la HEP lors de l'inscription.
 
-###### Art. 70b b) Admission avec validation des acquis de l'expérience[^57]
+###### Art. 70b b) Admission avec validation des acquis de l'expérience[^59]
 
 <sup>1</sup> Le candidat à l'admission avec VAE s'acquitte, en sus de la finance d'inscription prévue à l'article 64 du présent règlement, d'une finance non remboursable de Fr. 100.- à titre de frais de traitement de la demande.
 
@@ -708,7 +708,7 @@ arrête
 
 <sup>3</sup> Le changement de filière n'est pas autorisé lorsque l'étudiant a été exclu pour des motifs correspondant aux lettres a à d de l'article 75 du présent règlement.
 
-###### Art. 71a Immatriculation[^58]
+###### Art. 71a Immatriculation[^60]
 
 <sup>1</sup> Lors de l'immatriculation, le futur étudiant est tenu de se présenter notamment avec :
 
@@ -720,7 +720,7 @@ arrête
 
 ## Section IV Arrêt des études
 
-###### Art. 72 Congés[^59]
+###### Art. 72 Congés[^61]
 
 <sup>1</sup> Sur demande écrite de l'étudiant, le Comité de direction peut accorder un congé d'un ou de deux semestres.
 
@@ -728,7 +728,7 @@ arrête
 
 <sup>3</sup> Pendant le congé, l'étudiant conserve son statut. A ce titre, il est redevable de la taxe d'études et de la taxe semestrielle, sous réserve d'une décision contraire du Comité de direction.
 
-###### Art. 73 Départ[^60]
+###### Art. 73 Départ[^62]
 
 <sup>1</sup> L'étudiant qui désire arrêter définitivement ses études le communique par écrit au Comité de direction.
 
@@ -740,7 +740,7 @@ arrête
 
 <sup>5</sup> En cas de nouvelle admission, les résultats acquis avant l'exmatriculation restent acquis durant cinq ans.
 
-###### Art. 74 Echec définitif[^61]
+###### Art. 74 Echec définitif[^63]
 
 <sup>1</sup> L'étudiant qui échoue définitivement dans les cas prévus par les règlements d'études le concernant n'est plus autorisé à poursuivre ses études dans le même programme à la HEP. Il est exmatriculé.
 
@@ -748,7 +748,7 @@ arrête
 
 <sup>3</sup> En cas d'admission dans un autre programme, les résultats acquis avant l'exmatriculation dans des éléments de formation communs aux deux programmes restent acquis durant cinq ans.
 
-###### Art. 74a Exmatriculation[^62]
+###### Art. 74a Exmatriculation[^64]
 
 <sup>1</sup> Est exmatriculé l'étudiant qui :
 
@@ -777,7 +777,7 @@ arrête
 
 ## Section V Sanctions disciplinaires
 
-###### Art. 75 Violation de ses obligations par l'étudiant[^63]
+###### Art. 75 Violation de ses obligations par l'étudiant[^65]
 
 <sup>1</sup> Est passible de sanctions disciplinaires l'étudiant qui :
 
@@ -796,13 +796,13 @@ arrête
 
 ## Section VI Taxes
 
-###### Art. 77 Taxe d'études[^64]
+###### Art. 77 Taxe d'études[^66]
 
 <sup>1</sup> Les étudiants et les auditeurs s'acquittent d'une taxe d'études se montant à Fr. 300.- par semestre.
 
 <sup>2</sup> Les délais pour le paiement des taxes sont fixés par le Comité de direction.
 
-###### Art. 78 Dispense[^65]
+###### Art. 78 Dispense[^67]
 
 <sup>1</sup> Sauf cas de force majeure, le congé, l'arrêt définitif des études ou l'exclusion en cours de semestre ne dispense pas du paiement de la taxe d'études relative au semestre courant.
 
@@ -818,7 +818,7 @@ arrête
 
 <sup>3</sup> Sauf cas de force majeure, le congé, l'arrêt définitif des études ou l'exclusion en cours de semestre ne dispense pas du paiement de la taxe semestrielle relative au semestre courant.
 
-###### Art. 81 Délais[^66]
+###### Art. 81 Délais[^68]
 
 <sup>1</sup> Les délais pour le paiement de la taxe d'études et de la taxe semestrielle sont fixés par le Comité de direction. Les étudiants en sont informés suffisamment tôt.
 
@@ -826,7 +826,7 @@ arrête
 
 ###### Art. 82 Principe
 
-<sup>1</sup> Les étudiants de la HEP peuvent former une association au sens des articles 60 et suivants du Code civil suisse. L'article 9 du présent règlement s'applique par analogie.
+<sup>1</sup> Les étudiants de la HEP peuvent former une association au sens des articles 60 et suivants du Code civil suisse[^69]. L'article 9 du présent règlement s'applique par analogie.
 
 <sup>2</sup> Les étudiants qui ne désirent pas faire partie de l'Association en informent par écrit le Comité de direction.
 
@@ -874,7 +874,7 @@ arrête
 
 # Chapitre VII Commission de recours
 
-###### Art. 91 Décisions sujettes à recours[^67]
+###### Art. 91 Décisions sujettes à recours[^70]
 
 <sup>1</sup> La Commission de recours (ci-après : la Commission) connaît des recours contre les décisions du Comité de direction qui concernent notamment :
 
@@ -889,19 +889,19 @@ arrête
 
 <sup>2</sup> Le président doit avoir une formation juridique complète. Les autres membres doivent être compétents dans le domaine d'activité de la Commission.
 
-###### Art. 93 Organisation[^68]
+###### Art. 93 Organisation[^71]
 
 <sup>1</sup> La Commission s'organise elle-même ; elle adopte son propre règlement.
 
-<sup>2</sup> Elle dispose d'un secrétariat dont les frais sont pris en charge par la HEP.
+<sup>2</sup> Elle dispose d'un secrétariat dont les frais sont pris en charge par le département.
 
-###### Art. 94 Statut des membres[^69]
+###### Art. 94 Statut des membres[^72]
 
 <sup>1</sup> Le président et les membres de la Commission exercent leur fonction à titre accessoire.
 
-<sup>2</sup> Ils bénéficient d'une indemnité dont le montant est fixé par le Conseil d'Etat et qui est prise en charge par la HEP.
+<sup>2</sup> Ils bénéficient d'une indemnité dont le montant est fixé par le Conseil d'Etat et qui est prise en charge par le département.
 
-###### Art. 95 Incompatibilités[^70]
+###### Art. 95 Incompatibilités[^73]
 
 <sup>1</sup> Le président et les membres de la Commission ne peuvent exercer une activité susceptible de nuire à l'exercice de leur fonction, à l'indépendance de la Commission ou à sa réputation.
 
@@ -918,74 +918,74 @@ arrête
 [^1]: Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
 [^2]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 2-3; entrée en vigueur au 01.08.2018)
 [^3]: Historique: Modif. 4 du 04.07.2018 (Abrogation Al. 2, c; entrée en vigueur au 01.08.2018)
-[^4]: Historique: Modif. 4 du 04.07.2018 (Introduction Al. 2; entrée en vigueur au 01.08.2018)
-[^5]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10a; entrée en vigueur au 01.08.2018)
-[^6]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10b; entrée en vigueur au 01.08.2018)
-[^7]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10c; entrée en vigueur au 01.08.2018)
-[^8]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10d; entrée en vigueur au 01.08.2018)
-[^9]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10e; entrée en vigueur au 01.08.2018)
-[^10]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11a; entrée en vigueur au 01.08.2018)
-[^11]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11b; entrée en vigueur au 01.08.2018)
-[^12]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11c; entrée en vigueur au 01.08.2018)
-[^13]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11d; entrée en vigueur au 01.08.2018)
-[^14]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11e; entrée en vigueur au 01.08.2018)
-[^15]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^16]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 4 du 04.07.2018 (Introduction Al. 2; entrée en vigueur au 01.08.2018)
+[^6]: Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des hautes écoles (RS 414.20)
+[^7]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10a; entrée en vigueur au 01.08.2018)
+[^8]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10b; entrée en vigueur au 01.08.2018)
+[^9]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10c; entrée en vigueur au 01.08.2018)
+[^10]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10d; entrée en vigueur au 01.08.2018)
+[^11]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10e; entrée en vigueur au 01.08.2018)
+[^12]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11a; entrée en vigueur au 01.08.2018)
+[^13]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11b; entrée en vigueur au 01.08.2018)
+[^14]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11c; entrée en vigueur au 01.08.2018)
+[^15]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11d; entrée en vigueur au 01.08.2018)
+[^16]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11e; entrée en vigueur au 01.08.2018)
 [^17]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^18]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, a; entrée en vigueur au 01.08.2018)
+[^18]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
 [^19]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^20]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^21]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, d; entrée en vigueur au 01.08.2018; Introduction Al. 1, e-f; entrée en vigueur au 01.08.2018)
-[^22]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
-[^23]: Historique: Modif. 4 du 04.07.2018 (Introduction ; entrée en vigueur au 01.08.2018; Introduction ; entrée en vigueur au 01.08.2018)
-[^24]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22b; entrée en vigueur au 01.08.2018; Introduction Art. 22b; entrée en vigueur au 01.08.2018)
-[^25]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22c; entrée en vigueur au 01.08.2018; Introduction Art. 22c; entrée en vigueur au 01.08.2018)
-[^26]: Historique: Modif. 4 du 04.07.2018 (Introduction ; entrée en vigueur au 01.08.2018; Introduction ; entrée en vigueur au 01.08.2018)
-[^27]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22e; entrée en vigueur au 01.08.2018)
-[^28]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^29]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^30]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^31]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
-[^32]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^33]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^34]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1-3; entrée en vigueur au 01.08.2018; Introduction Al. 4; entrée en vigueur au 01.08.2018)
+[^20]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, a; entrée en vigueur au 01.08.2018)
+[^21]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^22]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^23]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, d; entrée en vigueur au 01.08.2018; Introduction Al. 1, e-f; entrée en vigueur au 01.08.2018)
+[^24]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
+[^25]: Historique: Modif. 4 du 04.07.2018 (Introduction ; entrée en vigueur au 01.08.2018; Introduction ; entrée en vigueur au 01.08.2018)
+[^26]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22b; entrée en vigueur au 01.08.2018; Introduction Art. 22b; entrée en vigueur au 01.08.2018)
+[^27]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22c; entrée en vigueur au 01.08.2018; Introduction Art. 22c; entrée en vigueur au 01.08.2018)
+[^28]: Historique: Modif. 4 du 04.07.2018 (Introduction ; entrée en vigueur au 01.08.2018; Introduction ; entrée en vigueur au 01.08.2018)
+[^29]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22e; entrée en vigueur au 01.08.2018)
+[^30]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^31]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^32]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^33]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
+[^34]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
 [^35]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^36]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^36]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1-3; entrée en vigueur au 01.08.2018; Introduction Al. 4; entrée en vigueur au 01.08.2018)
 [^37]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^38]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 1-2; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^39]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 40a; entrée en vigueur au 01.08.2018)
-[^40]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 41a; entrée en vigueur au 01.08.2018)
-[^41]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^42]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 53; entrée en vigueur au 01.08.2018; Introduction Al. 1, e; entrée en vigueur au 01.08.2018)
-[^43]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 54; entrée en vigueur au 01.08.2018)
-[^44]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 1; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 55; entrée en vigueur au 01.08.2018)
-[^45]: Historique: Modif. 1 du 08.09.2010 (Modification Al. 1; entrée en vigueur au 01.09.2010) / Modif. 2 du 25.06.2014 (Modification Al. t; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^46]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 2; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 59; entrée en vigueur au 01.08.2018; Modification Al. 1-2; entrée en vigueur au 01.08.2018; Introduction Al. 2bis; entrée en vigueur au 01.08.2018; Modification Al. 3; entrée en vigueur au 01.08.2018)
-[^47]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 60; entrée en vigueur au 01.08.2018; Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
-[^48]: Historique: Modif. 4 du 04.07.2018 (Abrogation Al. 1, b,e; entrée en vigueur au 01.08.2018; Introduction Al. 1bis,1quater,1ter; entrée en vigueur au 01.08.2018)
-[^49]: Historique: Modif. 4 du 04.07.2018 (Introduction Al. 2-3; entrée en vigueur au 01.08.2018)
-[^50]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 65; entrée en vigueur au 01.08.2018; Modification Al. 2, b; entrée en vigueur au 01.08.2018)
-[^51]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 66; entrée en vigueur au 01.08.2018; Modification Al. 2, a,c; entrée en vigueur au 01.08.2018) / Modif. 5 du 18.12.2019 (Modification Al. 2, b; entrée en vigueur au 01.01.2020)
-[^52]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 2 b,d-f; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 67; entrée en vigueur au 01.08.2018; Modification Al. 2, c; entrée en vigueur au 01.08.2018) / Modif. 5 du 18.12.2019 (Modification Al. 2, b; entrée en vigueur au 01.01.2020)
-[^53]: Historique: Modif. 2 du 25.06.2014 (Modification Al. t,2 c; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 68; entrée en vigueur au 01.08.2018; Modification Al. 2, a-c; entrée en vigueur au 01.08.2018; Introduction Al. 2, d; entrée en vigueur au 01.08.2018)
-[^54]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 68a; entrée en vigueur au 01.08.2018)
-[^55]: Historique: Modif. 2 du 25.06.2014 (Modification Art. 70; entrée en vigueur au 01.07.2014) / Modif. 3 du 10.09.2014 (Abrogation Al. 2; entrée en vigueur au 19.09.2014)
-[^56]: Historique: Modif. 3 du 10.09.2014 (Introduction Art. 70a; entrée en vigueur au 19.09.2014)
-[^57]: Historique: Modif. 3 du 10.09.2014 (Introduction Art. 70b; entrée en vigueur au 19.09.2014)
-[^58]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 71a; entrée en vigueur au 01.08.2018)
-[^59]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 3; entrée en vigueur au 01.08.2018)
-[^60]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3-5; entrée en vigueur au 01.08.2018)
-[^61]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
-[^62]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 74a; entrée en vigueur au 01.08.2018)
-[^63]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, d; entrée en vigueur au 01.08.2018)
-[^64]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 77; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018; Introduction Al. 2; entrée en vigueur au 01.08.2018; Modification Al. 2; entrée en vigueur au 01.08.2018; Modification Art. 77; entrée en vigueur au 01.08.2018)
-[^65]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 78; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018)
-[^66]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 81; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018)
-[^67]: Historique: Modif. 6 du 01.07.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 1, a-d; entrée en vigueur au 01.08.2026)
-[^68]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.01.2019) / Modif. 5 du 18.12.2019 (Modification Al. 2; entrée en vigueur au 01.01.2020)
-[^69]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 5 du 18.12.2019 (Modification Al. 2; entrée en vigueur au 01.01.2020)
-[^70]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 3; entrée en vigueur au 01.08.2018)
-[^71]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^72]: Code civil suisse du 10 décembre 1907, RS 210
-[^73]: Voir l'organigramme de l'Etat de Vaud
-[^74]: Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des hautes écoles (RS 414.20)
+[^38]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^39]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^40]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 1-2; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^41]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 40a; entrée en vigueur au 01.08.2018)
+[^42]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 41a; entrée en vigueur au 01.08.2018)
+[^43]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^44]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 53; entrée en vigueur au 01.08.2018; Introduction Al. 1, e; entrée en vigueur au 01.08.2018)
+[^45]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 54; entrée en vigueur au 01.08.2018)
+[^46]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 1; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 55; entrée en vigueur au 01.08.2018)
+[^47]: Historique: Modif. 1 du 08.09.2010 (Modification Al. 1; entrée en vigueur au 01.09.2010) / Modif. 2 du 25.06.2014 (Modification Al. t; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^48]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 2; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 59; entrée en vigueur au 01.08.2018; Modification Al. 1-2; entrée en vigueur au 01.08.2018; Introduction Al. 2bis; entrée en vigueur au 01.08.2018; Modification Al. 3; entrée en vigueur au 01.08.2018)
+[^49]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 60; entrée en vigueur au 01.08.2018; Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
+[^50]: Historique: Modif. 4 du 04.07.2018 (Abrogation Al. 1, b,e; entrée en vigueur au 01.08.2018; Introduction Al. 1bis,1quater,1ter; entrée en vigueur au 01.08.2018)
+[^51]: Historique: Modif. 4 du 04.07.2018 (Introduction Al. 2-3; entrée en vigueur au 01.08.2018)
+[^52]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 65; entrée en vigueur au 01.08.2018; Modification Al. 2, b; entrée en vigueur au 01.08.2018)
+[^53]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 66; entrée en vigueur au 01.08.2018; Modification Al. 2, a,c; entrée en vigueur au 01.08.2018) / Modif. 5 du 18.12.2019 (Modification Al. 2, b; entrée en vigueur au 01.01.2020)
+[^54]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 2 b,d-f; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 67; entrée en vigueur au 01.08.2018; Modification Al. 2, c; entrée en vigueur au 01.08.2018) / Modif. 5 du 18.12.2019 (Modification Al. 2, b; entrée en vigueur au 01.01.2020)
+[^55]: Historique: Modif. 2 du 25.06.2014 (Modification Al. t,2 c; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 68; entrée en vigueur au 01.08.2018; Modification Al. 2, a-c; entrée en vigueur au 01.08.2018; Introduction Al. 2, d; entrée en vigueur au 01.08.2018)
+[^56]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 68a; entrée en vigueur au 01.08.2018)
+[^57]: Historique: Modif. 2 du 25.06.2014 (Modification Art. 70; entrée en vigueur au 01.07.2014) / Modif. 3 du 10.09.2014 (Abrogation Al. 2; entrée en vigueur au 19.09.2014)
+[^58]: Historique: Modif. 3 du 10.09.2014 (Introduction Art. 70a; entrée en vigueur au 19.09.2014)
+[^59]: Historique: Modif. 3 du 10.09.2014 (Introduction Art. 70b; entrée en vigueur au 19.09.2014)
+[^60]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 71a; entrée en vigueur au 01.08.2018)
+[^61]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 3; entrée en vigueur au 01.08.2018)
+[^62]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3-5; entrée en vigueur au 01.08.2018)
+[^63]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
+[^64]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 74a; entrée en vigueur au 01.08.2018)
+[^65]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, d; entrée en vigueur au 01.08.2018)
+[^66]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 77; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018; Introduction Al. 2; entrée en vigueur au 01.08.2018; Modification Al. 2; entrée en vigueur au 01.08.2018; Modification Art. 77; entrée en vigueur au 01.08.2018)
+[^67]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 78; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018)
+[^68]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 81; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018)
+[^69]: Code civil suisse du 10 décembre 1907, RS 210
+[^70]: Historique: Modif. 6 du 01.07.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 1, a-d; entrée en vigueur au 01.08.2026)
+[^71]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.01.2019) / Modif. 5 du 18.12.2019 (Modification Al. 2; entrée en vigueur au 01.01.2020)
+[^72]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 5 du 18.12.2019 (Modification Al. 2; entrée en vigueur au 01.01.2020)
+[^73]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 3; entrée en vigueur au 01.08.2018)
+[^74]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
