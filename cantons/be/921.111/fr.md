@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.111"
 title: "Kantonale Waldverordnung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/100592/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/100599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19615"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les forêts (OCFo)
-du 29.10.1997 (état au 01.01.2014)
+du 29.10.1997 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi cantonale du 5 mai 1997 sur les forêts (LCFo) 1),
@@ -24,37 +24,42 @@ arrête:
 
 1 Dispositions générales
 Art. 1
-
-Constatations de la nature forestière
-1. En général *
 1
-L'Office des forêts (OFOR) effectue les constatations de la nature forestière
-qui sont en relation avec les procédures de défrichement.
+…*
+
+Constatations de la nature forestière *
+
 2
 
-La division forestière est compétente pour les autres constatations de la
-nature forestière.
+La division forestière est compétente pour les constatations de la nature forestière. *
 3
 
-Les constatations de la nature forestière sont contraignantes pour les
-aménagements locaux futurs conformément à l'article 2.
+Les constatations de la nature forestière sont contraignantes pour les aménagements locaux futurs conformément à l'article 2.
 Art. 2 *
-2. En relation avec les aménagements locaux
+
+Constatations de la nature forestière dans les plans d'affectation
+1. Saisie et dépôt public *
 1
-Lors de la publication ou de la révision de plans d'affectation, la division
-forestière constate, sur demande de la commune et le plus rapidement
-possible, si la forêt jouxte des zones à bâtir existantes ou futures et, le cas
-échéant, marque sur le terrain le tracé de ces limites à l'aide de piquets ou
-d'une autre manière adéquate.
+Lors de la publication ou de la révision de plans d'affectation, la commune veille à ce que la division forestière définisse ou contrôle le plus rapidement possible les limites de forêt requises et les fasse saisir numériquement
+dans le modèle de données du plan d'affectation, en collaboration avec le géomètre conservateur ou la géomètre conservatrice disposant du mandat communal correspondant. *
 2
 
-La commune confie la saisie et la mise à jour numériques de ces limites de
-forêt à un ou une spécialiste conformément aux consignes de l’OFOR.
+…*
+
 3
 
-Elle reporte ces limites de forêt sur un plan qu’elle met en dépôt public
-pendant au moins 30 jours, au plus tard avec le plan d’affectation, en indiquant
-les possibilités d’opposition.
+Les limites de forêt saisies ou à supprimer sont représentées sur le plan d'affectation et mis en dépôt public avec ce dernier. *
+4
+
+…*
+
+5
+
+…*
+
+6
+
+…*
 
 1)
 
@@ -63,42 +68,64 @@ RSB 921.11
 97-105
 
 921.111
+7
 
 2
 
-4
+…*
 
-Elle traite les oppositions avec la division forestière lors de séances de
-conciliation.2)
-5
+Art. 2a *
+2. Procédure d'opposition
+1
+Les limites de forêt saisies ou à supprimer peuvent faire l'objet d'une opposition écrite et motivée pendant la période de dépôt public.
+2
 
-Le plan établi selon le 2 e alinéa nécessite l'approbation de l'OFOR qui se
-charge de liquider les oppositions.2)
-6
+La commune et la division forestière mènent ensemble les pourparlers de
+conciliation.
+3
 
-La commune reporte les limites de la forêt, légalement fixées, dans le plan
-d'affectation.3)
-7
+La division forestière définit les limites de forêt par voie de décision et statue
+sur les oppositions non vidées.
+Art. 2b *
+3. Voies de droit et harmonisation chronologique
+1
+Les décisions des divisions forestières concernant les limites de forêt peuvent
+faire l'objet d'un recours auprès de la Direction de l'économie publique.
+2
 
-Si le plan est mis en dépôt public avec le plan d’affectation, les décisions
-d’approbation et les décisions sur recours doivent être accordées dans le
-temps.
+Il convient d'harmoniser chronologiquement la décision en procédure de
+constatation de la nature forestière et la décision d'approbation relative au plan
+d'affectation communal ainsi que les décisions sur recours y relatives.
 Art. 3
 Limite de la forêt
 1
 En règle générale, la limite de la forêt par rapport au terrain non boisé passe
-à trois mètres de la ligne reliant le milieu des troncs des derniers arbres ou des
-souches, respectivement des buissons, ou longe la limite des parcelles lorsque
-celle-ci se situe à l'intérieur de la marge des trois mètres.
+à trois mètres de la ligne reliant le milieu des troncs des derniers arbres ou
+souches. *
+2
+
+Si la lisière forestière consiste en un cordon buissonnant fermé, la limite de la
+forêt passe en général à un mètre de la ligne reliant le milieu des troncs des
+derniers buissons. *
+3
+
+Si une limite parcellaire ou topographique claire telle qu'une arête de terrain,
+une rive de cours d'eau ou un chemin stabilisé sépare la limite de la forêt au
+sens de l'alinéa 1 ou 2 du peuplement boisé à proprement parler, la limite de la
+forêt se confond avec cette limite parcellaire ou topographique. *
 Art. 4
-Pâturages boisés
+Forêts pâturées et pâturages boisés *
 1
-Les surfaces de pâturages boisés doivent être mentionnées dans le plan
-forestier régional. Il faudra en préciser le taux de boisement.
+Les surfaces de pâturages boisés et de forêts pâturées doivent être mentionnées dans le plan forestier régional. Il faudra en préciser le taux de boise ment. *
 2
 
 Ce taux de boisement doit être maintenu à long terme, alors que la répartition
 des peuplements sur le terrain peut varier.
+
+3
+
+921.111
+
 Art. 5
 Promotion du bois
 1
@@ -108,21 +135,8 @@ de toutes ses activités. Il soutient les mesures encourageant l'utilisation du 
 ainsi que la recherche dans le secteur du bois. *
 2
 
-Lors de la planification de bâtiments cantonaux ou subventionnés par le
-canton à raison d'au moins dix pour cent, il faut étudier le mode de construction
-en bois, en tenant également compte des critères écologiques.
-
-2)
-2)
-3)
-
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
-
-3
-
-921.111
+Lors de la planification de bâtiments cantonaux ou subventionnés par le canton à raison d'au moins dix pour cent, il faut étudier le mode de construction en
+bois, en tenant également compte des critères écologiques.
 
 2 Entretien et exploitation des forêts
 2.1 Planification forestière
@@ -135,37 +149,40 @@ a
 des indications concernant l'état de la forêt, les conditions de station, la
 gestion actuelle et les fonctions de la forêt,
 b
-les objectifs, les orientations de développement et les valeurs de
-référence pour le développement permanent,
+les objectifs, les orientations de développement et les valeurs de référence pour le développement permanent,
 c
-les principes et les conditions-cadres pour la gestion et l'entretien des
-forêts,
+les principes et les conditions-cadres pour la gestion et l'entretien des forêts,
 d
 les exigences vis-à-vis de la forêt et leur importance,
 e
-un aperçu et des informations concernant les surfaces forestières
-soumises à des prescriptions particulières de gestion,
+un aperçu et des informations concernant les surfaces forestières soumises à des prescriptions particulières de gestion,
 f
 des indications concernant la coordination des projets et
 g
 l'exposé des conflits ouverts et des solutions possibles.
+1a
+Il peut contenir des indications sur les concepts forêt-gibier existants et sur
+d'autres planifications relevant de l'écologie de la faune. *
 2
-L'établissement, la mise à jour et l'application du plan forestier régional
-relèvent de la division forestière.
+
+L'établissement, la mise à jour et l'application du plan forestier régional relèvent de la division forestière. *
 3
 
-Après une durée de 15 ans au plus tard, il convient d'étudier si le plan
-forestier régional doit être revu.
+Après une durée de 15 ans au plus tard, il convient d'étudier si le plan forestier régional doit être revu.
 4
 
 Une adaptation anticipée est entreprise en cas de modification considérable
 des circonstances.
+
+921.111
+
+4
+
 Art. 7
 Possibilités de participation
 1
 La division forestière renseigne à temps les propriétaires forestiers et le reste
-de la population, ainsi que les communes et les services spécialisés
-cantonaux, sur l'établissement ou la révision du plan forestier.
+de la population, ainsi que les communes et les services spécialisés cantonaux, sur l'établissement ou la révision du plan forestier.
 2
 
 Lors du suivi de la planification, elle consulte les propriétaires forestiers ainsi
@@ -174,24 +191,17 @@ que d’autres milieux intéressés et les services cantonaux. *
 
 Le plan forestier régional, après parution dans la Feuille officielle et les
 feuilles officielles d'avis, est déposé publiquement pendant au moins 30 jours
-aux endroits adéquats, en une ou plusieurs étapes, pour la participation
-publique.
+aux endroits adéquats, en une ou plusieurs étapes, pour la participation publique.
 4
 
 Des objections et des suggestions peuvent être formulées dans le cadre de la
 participation. Elles doivent être portées à la connaissance de la Direction de
 l’économie publique sous la forme appropriée. *
-
-921.111
-
-4
-
 Art. 8 *
 Programme de gestion forestière (plan de gestion)
 1
-Un programme de gestion forestière concrétise les dispositions du plan
-forestier régional ou fixe les orientations de développement à courte ou
-moyenne échéance sur une surface forestière définie.
+Un programme de gestion forestière concrétise les dispositions du plan forestier régional ou fixe les orientations de développement à courte ou moyenne
+échéance sur une surface forestière définie.
 2
 
 Il est élaboré par le ou la propriétaire de forêt ou une organisation forestière,
@@ -215,41 +225,49 @@ La gestion, proche de la nature, de la forêt vise
 a
 b
 c
-d
+d*
+1)
 
 une régénération naturelle,
 une représentation équilibrée des classes d'âge,
 un ensemble naturel et diversifié d'essences adaptées à la station et
-une préservation de la végétation, du sol et des biotopes dignes de
-protection.
-
-Art. 10
-Gestion des pâturages boisés
-1
-Les pâturages boisés doivent être gérés de manière extensive.
-2
-
-Pour le rajeunissement et la conservation des peuplements, la division
-forestière peut ordonner des mesures sylvicoles et limiter ou interdire
-temporairement le pâturage par certaines espèces animales.
-Art. 11
-Clôture obligatoire entre forêt, pâturages et pâturages boisés
-1
-Forêts et pâturages doivent en principe être séparés au niveau de leur
-surface et de leur gestion. La forêt fermée jouxtant les pâturages boisés doit
-être protégée contre la pâture.
-2
-
-Sous réserve d'un autre usage local, la pose de clôtures pour protéger la forêt
-incombe au détenteur ou à la détentrice des animaux.
-1)
+…
 
 RSB 921.11
 
 5
-3
 
 921.111
+
+e*
+
+une meilleure résistance des peuplements forestiers en vue de parer au
+changement climatique.
+2
+La gestion permet de préserver la végétation, le sol et les biotopes dignes de
+protection. *
+Art. 10
+Gestion des pâturages boisés et des forêts pâturées *
+1
+Les pâturages boisés et les forêts pâturées doivent être gérés de manière extensive. *
+2
+
+Pour le rajeunissement et la conservation des peuplements, la division forestière peut ordonner des mesures sylvicoles et limiter ou interdire temporairement le pâturage par certaines espèces animales.
+3
+
+Il est interdit d'arracher ou de fragmenter des souches. La division forestière
+peut accorder des dérogations. *
+Art. 11
+Clôture obligatoire entre forêt, pâturages et pâturages boisés
+1
+Forêts et pâturages doivent en principe être séparés au niveau de leur surface et de leur gestion. La forêt fermée jouxtant les pâturages boisés, forêts
+pâturées ou pâturages ouverts doit être protégée contre la pâture. *
+2
+
+Sous réserve d'un autre usage local, la pose de clôtures pour protéger la forêt
+incombe au détenteur ou à la détentrice des animaux.
+3
+
 La forêt doit rester accessible au public.
 
 Art. 12
@@ -264,40 +282,43 @@ bosquets champêtres et la végétation des rives sont réservées.
 Art. 13
 Contrats avec le canton
 1
-L’OFOR peut conclure des contrats au sens de l’article 9 LCFo. *
+L’Office des forêts et des dangers naturels (OFDN) peut conclure des contrats
+au sens de l’article 9 LCFo. *
 2
-
-Le contrat comprend en règle générale
 
 a
 b
 c
 d
 e
-f
 
+Le contrat comprend en règle générale *
 la description de la zone forestière et son report sur un plan,
 les objectifs et les prestations à remplir pour les atteindre,
 des exigences contrôlables de qualité et de quantité,
 les indemnités,
 les dispositions relatives aux contrôles d'efficacité,
-les dispositions relatives à la durée, à la résiliation et à la dissolution
-anticipée du contrat ainsi que
+
+921.111
+
+6
+
+f
+
+les dispositions relatives à la durée, à la résiliation et à la dissolution anticipée du contrat ainsi que
 g
 les règles concernant la succession juridique.
 3
-La conclusion d'un contrat peut être assujettie à la condition que les
-propriétaires forestiers concernés se regroupent en une communauté de droit
-appropriée ou que des tiers participent aux frais.
+La conclusion d'un contrat peut être assujettie à la condition que les propriétaires forestiers concernés se regroupent en une communauté de droit appropriée ou que des tiers participent aux frais.
 4
 
-Les contrats conclus en vertu de la loi sur la protection de la nature sont
-réservés.
+Les contrats conclus en vertu de la loi du 15 septembre 1992 sur la protection
+de la nature1) sont réservés. *
 Art. 14
 Contrats avec des communes
 1
 Les communes communiquent à la division forestière les contrats qu'elles ont
-conclus en vertu de l'article 9 LCFo1).
+conclus en vertu de l'article 9 LCFo2).
 Art. 15
 Autorisation de coupe et usage personnel
 1
@@ -309,14 +330,7 @@ Les coupes de bois pour un usage personnel sont admises sans autorisation
 jusqu’à 25 mètres cubes au maximum par propriétaire de forêt et par année,
 excepté dans les pâturages boisés. Les prescriptions de gestion particulières
 contraires fixées dans le plan forestier régional sont réservées. *
-1)
-
-RSB 921.11
-
-921.111
 3
-
-6
 
 L'autorisation est exempte d'émolument.
 
@@ -327,31 +341,103 @@ Il ne faut utiliser à des fins sylvicoles que du matériel de reproduction adap
 à la station et dont l'origine est connue.
 2
 
-L'OFOR tient un cadastre des peuplements semenciers et établit les
-certificats d'origine.
+L'OFDN tient un cadastre des peuplements semenciers et établit les certificats d'origine. *
 Art. 17
 Aliénation et morcellement de la forêt
 1
-La division forestière statue sur les demandes d'aliénation ou de
-morcellement de la forêt, sous réserve de l'article 25, 2 e alinéa de la loi fédérale
-du 4 octobre 1991 sur les forêts (LFo)1).
+La division forestière statue sur les demandes d'aliénation ou de morcellement de la forêt, sous réserve de l'article 25, 2 e alinéa de la loi fédérale du 4
+octobre 1991 sur les forêts (LFo)3).
 2
 
 Lorsque des communes ou des corporations aliènent des surfaces forestières
 de moins de 25 ares, l'autorisation est considérée comme octroyée.
+1)
+2)
+3)
+
+RSB 426.11
+RSB 921.11
+RS 921.0
+
+7
+
+921.111
 
 2.2.2 Prévention et élimination des dégâts aux forêts
 Art. 18
 Protection des forêts
 1
 Les propriétaires forestiers prennent les mesures préventives nécessaires et
-s'occupent de l'élimination des dégâts aux forêts, dans la mesure où la
-conservation de la forêt ou les fonctions de cette dernière sont menacées.
+s'occupent de l'élimination des dégâts aux forêts, dans la mesure où la conservation de la forêt ou les fonctions de cette dernière sont menacées. *
 2
 
 S'il y a un risque de dégâts aux forêts, les résineux abattus et non écorcés
 doivent être évacués de la forêt ou traités par le ou la propriétaire du bois
 contre l'attaque des insectes. *
+3
+
+Si le risque de dégâts provient de peuplements boisés ou de plantations situés hors de la forêt, le Service forestier peut ordonner des mesures de prévention ou de réduction des dangers hors de cette dernière. *
+Art. 18a * Tâches phytosanitaires de l'OFDN
+1
+L'OFDN assure la réception des signalements portant sur des organismes
+nuisibles particulièrement dangereux qui sont soumis à l'obligation d'annoncer
+en vertu des prescriptions fédérales.
+2
+
+Il ordonne des mesures visant à combattre et à surveiller les organismes nuisibles particulièrement dangereux ainsi qu'à contrôler les biens-fonds.
+3
+
+Pour exécuter ses tâches, il peut faire appel au personnel des communes
+concernées ainsi qu'à d'autres spécialistes et organisations.
+Art. 18b * Tâches phytosanitaires des communes
+1
+Pour lutter contre les organismes nuisibles particulièrement dangereux soumis à l'obligation d'annoncer en vertu des prescriptions fédérales, les communes doivent prendre les mesures suivantes:
+a
+b
+c
+d
+e
+
+informer la population, en particulier concernant l'obligation d'annoncer,
+les possibilités de se faire conseiller et les personnes à qui s'adresser;
+assurer la réception des signalements et les transférer au service compétent;
+désigner les objets protégés;
+appliquer les mesures ordonnées par l'OFDN;
+surveiller les zones concernées.
+
+921.111
+
+8
+
+Art. 18c *
+
+Obligation de signaler et de combattre les organismes nuisibles
+particulièrement dangereux
+1
+Les exploitants et exploitantes qui découvrent sur leurs biens-fonds ou sur
+des biens-fonds avoisinants des organismes nuisibles particulièrement dangereux qui sont soumis à l'obligation d'annoncer en vertu des prescriptions fédérales doivent les signaler immédiatement à l'OFDN.
+2
+
+Ils doivent appliquer les mesures ordonnées par l'OFDN sur leurs biensfonds. Si cela ne peut être exigé d'eux, ils soutiennent les prestataires que
+l'OFDN a mandatés à cet effet.
+3
+
+Si les biens-fonds concernés ne sont pas exploités, l'obligation d'appliquer
+ces mesures ou de soutenir les prestataires mandatés par l'OFDN incombe au
+propriétaire foncier ou à la propriétaire foncière.
+Art. 18d * Droit d'accès
+1
+Le personnel de l'OFDN et des communes ainsi que les spécialistes et organisations auxquels l'OFDN ou les communes font appel sont autorisés à accéder aux biens-fonds concernés ou menacés pour appliquer les mesures de surveillance, de contrôle et de lutte.
+2
+
+S'il y a péril en la demeure, ils peuvent accéder à ces biens-fonds sans en informer préalablement le propriétaire foncier ou la propriétaire foncière.
+3
+
+Ils doivent en informer par la suite le propriétaire foncier ou la propriétaire foncière.
+Art. 18e * Indemnisation
+1
+Le canton indemnise les dépenses des communes ainsi que des spécialistes
+et organisations auxquels l'OFDN fait appel.
 Art. 19
 Dégâts exceptionnels
 1
@@ -359,55 +445,48 @@ Sont réputés dégâts exceptionnels les dégâts aux forêts importants, touch
 toute une région. *
 2
 
-L'OFOR désigne les dégâts exceptionnels.
+L'OFDN désigne les dégâts exceptionnels. *
 
 Art. 20
 Prévention des dégâts causés par le gibier
 1
-La gestion des forêts et la chasse doivent être exercées de manière
-concertée afin de permettre une régénération naturelle par des essences
-adaptées à la station, sans mesures de protection particulières, sur les trois
-quarts de la surface forestière au moins.
+La gestion des forêts et la chasse doivent être exercées de manière concertée afin de permettre une régénération naturelle par des essences adaptées à
+la station, sans mesures de protection particulières. *
 
-1)
-
-RS 921.0
-
-7
+9
 
 921.111
 
 2
 
-La division forestière désigne avec l'Inspection de la chasse les zones
-forestières dans lesquelles des mesures particulières de prévention des dégâts
-causés par le gibier doivent être prises.
+La division forestière désigne avec l'Inspection de la chasse les zones forestières dans lesquelles des mesures particulières de prévention des dégâts causés par le gibier doivent être prises.
 3
 
-Pour le reste, les dispositions de la législation sur la chasse et sur la
-protection du gibier et des oiseaux sont applicables.
+Pour le reste, les dispositions de la législation sur la chasse et sur la protection du gibier et des oiseaux sont applicables.
 Art. 21 *
 
 Feux en forêt
 1. En général
 1
 Les feux en forêt ne sont autorisés que si toutes les mesures nécessaires ont
-été prises pour éviter des dégâts.
+été prises pour éviter des dégâts et s'ils n'ont pas été interdits conformément à
+l'alinéa 3. *
 2
 
-L’OFOR évalue constamment le risque d’incendie de forêt ou de broussailles;
-il en informe les autorités et la population si nécessaire. *
+…*
+
 3
 
-En cas de danger d’incendie, le préfet ou la préfète peut interdire les feux en
-forêt dans les zones forestières menacées. *
+En cas de danger d’incendie, le préfet ou la préfète peut interdire d'allumer
+des feux ou de tirer des feux d'artifice soit dans toute la zone menacée, soit
+uniquement en forêt ou à proximité de cette dernière. *
 Art. 21a * 2. Incinération de rémanents de coupe
 1
 L’incinération des rémanents de coupe en forêt est interdite.
 2
 
-Moyennant un accord de la division forestière compétente et une surveillance
-constante du feu, il est permis de brûler les rémanents de coupe,
+Moyennant un accord de la division forestière et une surveillance constante
+du feu, il est permis de brûler les rémanents de coupe, *
 a
 b
 
@@ -415,10 +494,9 @@ c
 d
 
 s’ils sont atteints de parasites ou de maladies qui menacent la forêt;
-s’ils ne peuvent être entassés et évacués à un coût raisonnable, en
-particulier s’ils se trouvent sur des talus bordant un torrent ou dans des
-lits de ruisseaux (risques d’embâcle) ou sur des surfaces agricoles à forte
-pente (prés, pâturages);
+s’ils ne peuvent être entassés et évacués à un coût raisonnable, en particulier s’ils se trouvent sur des talus bordant un torrent ou dans des lits de
+ruisseaux (risques d’embâcle) ou sur des surfaces agricoles à forte pente
+(prés, pâturages);
 si la sécurité au travail l’exige dans des régions en forte déclivité, ou
 si l’entretien des pâturages boisés l’exige.
 
@@ -428,54 +506,45 @@ Réserves forestières
 1
 Les réserves forestières doivent notamment permettre de conserver et de
 promouvoir des zones forestières particulièrement précieuses du point de vue
-écologique et leur développement, ainsi que des formes particulières de
-peuplement issues de l'exploitation humaine; elles servent aussi à la recherche
+écologique et leur développement, ainsi que des formes particulières de peuplement issues de l'exploitation humaine; elles servent aussi à la recherche
 dans le domaine des sciences naturelles et de la sylviculture.
 2
 
-Les réserves forestières sont délimitées pour une durée d’au moins 50 ans
-par l’OFOR et mentionnées au registre foncier. *
+Elles sont délimitées pour une durée d’au moins 50 ans par l’OFDN et mentionnées au registre foncier. *
 
 921.111
 
-8
+10
 
 3
 
-Dans les réserves totales, il convient en principe de renoncer à toute
-intervention humaine; dans les réserves partielles, la forêt est entretenue ou
-exploitée de manière à atteindre les objectifs voulus.
+Dans les réserves totales, il convient en principe de renoncer à toute intervention humaine; dans les réserves partielles, la forêt est entretenue ou exploitée
+de manière à atteindre les objectifs voulus.
 4
 
 Il convient d'étudier l'aménagement d'une réserve naturelle en forêt lorsque la
 protection et la conservation d'espèces animales et végétales menacées, une
-protection illimitée ou l'ordre donné à des tiers de prendre des mesures de
-protection se trouvent au premier plan.
+protection illimitée ou l'ordre donné à des tiers de prendre des mesures de protection se trouvent au premier plan.
 Art. 23
 Compensation écologique
 1
 Sont considérées comme compensation écologique les mesures particulières
-dans le domaine de la biodiversité en forêt. Elles complètent et relient les
-réserves forestières et les réserves naturelles. *
+dans le domaine de la biodiversité en forêt. Elles complètent et relient les réserves forestières et les réserves naturelles. *
 2
 
-La division forestière conseille les communes et veille à la coordination
-intercommunale des mesures de compensation écologique.
+La division forestière conseille les communes et veille à la coordination intercommunale des mesures de compensation écologique.
 3
 
-Les communes renseignent la division forestière à temps sur les mesures
-envisagées.
+Les communes renseignent la division forestière à temps sur les mesures envisagées.
 4
 
-Pour le reste, la législation cantonale sur la protection de la nature est
-applicable.
+Pour le reste, la législation cantonale sur la protection de la nature est applicable.
 
 2.2.4 Améliorations forestières
 Art. 24
 Genres d'améliorations forestières
 1
-Les mesures ou ouvrages suivants peuvent être effectués, avec la
-participation des pouvoirs publics, à titre d'améliorations forestières:
+Les mesures ou ouvrages suivants peuvent être effectués, avec la participation des pouvoirs publics, à titre d'améliorations forestières:
 a
 b
 c
@@ -483,7 +552,7 @@ d
 e
 f
 g
-h
+h*
 i*
 k*
 l*
@@ -497,12 +566,12 @@ mesures sylvicoles, techniques et organisationnelles à titre de protection
 contre les catastrophes naturelles,
 élaboration de bases de planification forestière,
 mesures de sylviculture (rajeunissement forestier, mesures d'entretien et
-d'éclaircie, remise en état de forêts endommagées),
+d'éclaircie, remise en état de forêts endommagées, mesures de prévention des dégâts du gibier),
 création de réserves forestières,
 aliénation ou affermage de parcelles forestières et
 remaniements de forêts.
 
-9
+11
 
 921.111
 
@@ -511,14 +580,12 @@ Art. 25
 Dispositions particulières
 1. Communautés d'exploitation
 1
-Si les propriétaires forestiers participant à la gestion commune sont peu
-nombreux, il suffit de créer une société simple, pour autant que les
-circonstances du cas laissent supposer une collaboration durable.
+Si les propriétaires forestiers participant à la gestion commune sont peu nombreux, il suffit de créer une société simple, pour autant que les circonstances
+du cas laissent supposer une collaboration durable.
 Art. 26
 2. Regroupement pour une gestion commune
 1
-Les propriétaires en communauté peuvent prévoir l'attribution de droits
-d'exploitation individuels et transmissibles sur la propriété commune.
+Les propriétaires en communauté peuvent prévoir l'attribution de droits d'exploitation individuels et transmissibles sur la propriété commune.
 2
 
 En vue de la gestion commune de parcelles forestières, il est possible de
@@ -529,8 +596,7 @@ Art. 27
 1
 Dans le cadre de son activité de vulgarisation, le Service forestier soutient la
 vente, l'échange ou l'affermage de forêts ainsi que l'établissement de contrats
-d'affermage et d'exploitation, pour autant que ces mesures permettent
-d'améliorer sensiblement la gestion.
+d'affermage et d'exploitation, pour autant que ces mesures permettent d'améliorer sensiblement la gestion.
 
 2.2.5 Sécurité au travail
 Art. 28
@@ -540,14 +606,14 @@ matière de récolte du bois et de travaux à la tronçonneuse et instruit sur l
 prescriptions et mesures de sécurité à observer.
 2
 
-Elle dure au moins cinq jours.
+Elle dure au moins dix jours. *
 
 3
 
-Une formation correspondante, acquise depuis moins de dix ans, ou une
-expérience pratique équivalente, sont reconnues comme formation de base au
-sens du 1er alinéa. La reconnaissance de cette formation relève de la division
-forestière.
+L'OFDN décide dans quelle mesure des cours de formation antérieurs ou l'expérience pratique acquise peuvent être imputés à cette formation de base obligatoire. *
+4
+
+La formation de base obligatoire peut être raccourcie de cinq jours au maximum pour les personnes pouvant attester d'une expérience pratique de plusieurs années. *
 
 1)
 
@@ -555,7 +621,7 @@ RS 210
 
 921.111
 
-10
+12
 
 3 Protection des forêts contre les atteintes de l'homme
 3.1 Accès
@@ -567,15 +633,14 @@ a
 
 les manifestations avec usage de matériel technique tel qu'installations
 d'éclairage ou d'amplification du son,
+a1 * les manifestations réunissant plus de 600 personnes,
 b
 les courses d'orientation internationales ou nationales ainsi que les
 courses d'orientation cantonales par équipes,
 c
-les manifestations cyclistes auxquelles sont attendus plus de 200
-participants et participantes,
+les manifestations cyclistes auxquelles sont attendus plus de 200 participants et participantes,
 d
-les manifestations hippiques auxquelles sont attendus plus de 50
-participants et participantes,
+les manifestations hippiques auxquelles sont attendus plus de 50 participants et participantes,
 e* …
 f * les manifestations dans des réserves forestières.
 2
@@ -585,18 +650,32 @@ soit déjà fortement mise à contribution par des manifestations.
 3
 
 Les organisateurs et organisatrices doivent demander le consentement des
-propriétaires fonciers particulièrement touchés.
+propriétaires forestiers particulièrement touchés. *
 Art. 30
 Procédure
 1
-Les demandes d'autorisation doivent être présentées à l'OFOR au plus tard
-trois mois avant la date prévue pour la manifestation. Elles doivent contenir des
-indications sur le nombre attendu de participants et participantes et de
-spectateurs et spectatrices, le parcours, les emplacements des infrastructures
-ainsi que les déviations de la circulation et les passages réservés aux
-spectateurs et spectatrices.
-2
+Les demandes d'autorisation doivent être présentées au plus tard trois mois
+avant la date prévue pour la manifestation. Elles doivent contenir des indications sur le nombre attendu de participants et participantes et de spectateurs et
+spectatrices, le parcours, les emplacements des infrastructures ainsi que les
+déviations de la circulation et les passages réservés aux spectateurs et spectatrices. La déclaration de consentement des propriétaires de forêt particulièrement touchés doit y être jointe. Le dossier de la demande doit être adressé aux
+autorités suivantes: *
+a*
+b*
+c*
 
+demandes relevant de l'article 29, alinéa 1, lettre a: communes compétentes, à l'attention de la préfecture,
+demandes relevant de l'article 29, alinéa 1, lettres b et d: OFDN,
+demandes relevant de l'article 29, alinéa 1, lettre c: Office de la circulation
+routière et de la navigation,
+
+13
+
+921.111
+
+d*
+
+demandes relevant de l'article 29, alinéa 1, lettres a1 et f: autorité compétente pour l'activité planifiée selon les lettres a à c.
+2
 Les manifestations qui ont lieu périodiquement dans le même cadre peuvent
 être autorisées pour plusieurs années.
 3
@@ -609,11 +688,6 @@ Equitation et cyclisme
 Pour autant qu'il n'y ait pas d'interdiction de circuler à cheval ou d'interdiction
 générale de circuler, la pratique de l'équitation et du cyclisme est autorisée sur
 les chemins suffisamment résistants et les pistes spécialement balisées.
-
-11
-
-921.111
-
 2
 
 Sont réputés pistes spécialement balisées, au sens de l'article 22, 2 e alinéa
@@ -624,16 +698,15 @@ par la division forestière.
 
 3.2 Routes forestières
 Art. 32
-Circulation sur les routes forestières
+Ediction du plan des routes forestières *
 1
 La division forestière désigne sur un plan les routes et les tronçons de routes
 réputés routes forestières.
 2
 
 Elle désigne en collaboration avec les communes et les propriétaires de
-routes concernés, après consultation des services spécialisés, les routes
-forestières qui, en vertu de l'article 23 LCFo 2), sont subordonnées à des
-limitations soit plus, soit moins restrictives.
+routes concernés, après consultation des services spécialisés, les routes forestières qui, en vertu de l'article 23 LCFo 2), sont subordonnées à des limitations
+soit plus, soit moins restrictives.
 3
 
 Le plan des routes forestières est mis en dépôt public simultanément dans
@@ -641,12 +714,38 @@ toutes les communes concernées pendant au moins 30 jours, avec mention de
 la possibilité de faire opposition.
 4
 
-Il requiert l'approbation de l'OFOR qui se charge d'étudier les oppositions.
-
+La division forestière examine les oppositions et approuve le plan des routes
+forestières. *
 5
 
-Les mêmes dispositions s'appliquent aux modifications du plan. Seules les
-modifications peuvent cependant faire l'objet d'une opposition.
+1)
+2)
+
+…*
+
+RSB 921.11
+RSB 921.11
+
+921.111
+
+14
+
+Art. 32a * Modification du plan des routes forestières
+1
+Sous réserve de l'alinéa 2, les dispositions relatives à l'édiction du plan des
+routes forestières (art. 32) s'appliquent par analogie aux modifications du plan
+des routes forestières.
+2
+
+La division forestière peut décider des modifications mineures sans mise en
+dépôt public, sur approbation des propriétaires fonciers concernés.
+3
+
+Les décisions portant sur des modifications mineures du plan des routes forestières doivent être publiées.
+Art. 32b * Mise en œuvre du plan des routes forestières
+1
+La division forestière peut ordonner que les restrictions et exceptions prévues
+par le plan des routes forestières soient dûment signalisées aux frais du canton.
 Art. 33
 Mesures en cas d'infractions aux interdictions de circuler
 1
@@ -655,49 +754,49 @@ l'organisme responsable, à fermer une route forestière à l'aide d'une barriè
 ou d'autres obstacles, s'il est contrevenu constamment à l'interdiction légale de
 circuler.
 
-1)
-2)
-
-RSB 921.11
-RSB 921.11
-
-921.111
-
-12
-
 3.3 Distance par rapport à la forêt
 Art. 34 *
 Principe
 1
 La distance légale par rapport à la forêt s'applique à tous les projets soumis
 au régime du permis de construire à l'exception
-a
+a*
 
-des transformations, des rénovations, des installations à l'intérieur des
-bâtiments ainsi que des constructions annexes, à condition que la
-distance par rapport à la forêt ne s'en trouve pas diminuée, que l'accès à
-la forêt ne soit pas entravé et que l'affectation du bâtiment demeure
-inchangée;
-b
-du réaménagement extérieur de bâtiments (façades, toitures, matériaux,
-enduits, etc.);
+b*
 c
-de la démolition de bâtiments ou de parties de bâtiments;
 d
-des bouées d'amarrage et
 e
+
+des transformations, des rénovations, des installations à l'intérieur des bâtiments ainsi que des constructions annexes, à condition que la distance
+par rapport à la forêt ne s'en trouve pas diminuée, que l'accès à la forêt
+ne soit pas entravé et que l'affectation du bâtiment demeure inchangée;
+du réaménagement extérieur de bâtiments (façades, toitures, matériaux,
+enduits, etc.) pour autant que la distance par rapport à la forêt n'en soit
+modifiée que dans une mesure insignifiante;
+de la démolition de bâtiments ou de parties de bâtiments;
+des bouées d'amarrage et
 des bâtiments qui ne sont pas destinés à la résidence, des entrepôts et
 des installations similaires, ainsi que des constructions souterraines, à
 condition qu'une distance minimale de 15 mètres les sépare de la forêt et
 que le ou la propriétaire de forêt concernée ait donné son consentement.
+
+15
 2
+
+921.111
+
 La division forestière statue sur les demandes de dérogations.
+
 Art. 34a * Alignements forestiers
 1
 Pour les zones à bâtir importantes et continues, les communes peuvent, dans
 les cas décrits à l’alinéa 2, prévoir des distances à la forêt raccourcies sous
 forme d’alignements forestiers dans les plans de quartier, le règlement de
 construction ou le plan de zones.
+1a
+
+Cette disposition vaut également pour les plans de quartier des conférences
+régionales et du canton. *
 2
 
 Les alignements forestiers peuvent être définis aux endroits où les zones à
@@ -707,22 +806,28 @@ LFo)1) existent, ou si la limite de la forêt suit une ligne visible sur le terr
 proximité de la zone à bâtir.
 3
 
-1)
-
 Les alignements forestiers requièrent l’approbation de la division forestière.
 
-RS 921.0
+4
 
-13
+La division forestière doit faire mentionner au registre foncier les conventions
+d'entretien des lisières de forêt au sens de l'article 26, alinéa 3 LCFo. *
+Art. 34b * Nouveaux boisements
+1
+Est considérée comme nouveau boisement au sens de l'article 25, alinéa 2
+LCFo la végétation ligneuse plantée sur une surface non boisée dans le but de
+faire reconnaître cette dernière comme forêt.
+2
 
-921.111
+Les surfaces connaissant un reboisement naturel devant être reconnu comme
+compensation de défrichements ne sont pas considérées comme de nouveaux
+boisements.
 
 3.4 Petites constructions et installations non forestières
 Art. 35
 1
-De petites constructions et installations non forestières peuvent être
-autorisées lorsque leur aménagement en forêt s'impose et qu'il n'entrave que
-dans une mesure insignifiante les fonctions de la forêt.
+De petites constructions et installations non forestières peuvent être autorisées lorsque leur aménagement en forêt s'impose et qu'il n'entrave que dans
+une mesure insignifiante les fonctions de la forêt.
 2
 
 Sont réputés notamment petites constructions et installations non forestières *
@@ -733,23 +838,32 @@ b
 les sentiers sportifs et didactiques,
 les conduites électriques enterrées, les stations de transformateurs et les
 antennes de petite dimension,
-c
-les miradors,
+
+1)
+
+RS 921.0
+
+921.111
+
+16
+
+b1 * les puits, échelles et accès de petites dimensions aux constructions et
+installations souterraines,
+c * les miradors ne reposant pas sur une base de planification forestière,
 d
 les ruchers,
-e
-les remises pour matériel et outillage destinés à l'entretien d'ouvrages
-publics,
-f * les foyers à ciel ouvert ou abrités, ainsi que les abris d’une surface de 25
+e * les remises pour matériel et outillage qui sont destinés à l'entretien d'ouvrages publics et dont la surface au sol ne dépasse pas 50 mètres carrés,
+e1 * les constructions et installations pour le sport, les loisirs et la détente en
+forêt dont l'implantation est imposée par leur destination,
+f * les foyers à ciel ouvert ou abrités, ainsi que les abris d’une surface de 50
 mètres carrés au maximum,
 g * les clôtures,
 h * les panneaux de signalisation fixes et les stèles,
 i * les objets non forestiers tels que les oeuvres d’art, les monuments ou
 plaques commémoratives érigés à long terme ou durablement,
-k * les installations fixes et durables d’ateliers de jeux en forêt ou
-d’institutions comparables et
-l * les pistes de vélo et d’équitation en forêt spécialement signalées et
-nouvellement tracées ou aménagées, ainsi que leurs obstacles.
+k * les installations fixes et durables d’ateliers de jeux en forêt ou d’institutions comparables,
+l * les pistes de vélo et d’équitation en forêt spécialement signalées et nouvellement tracées ou aménagées, ainsi que leurs obstacles et
+m * les petites étendues d'eau.
 3
 La division forestière statue sur les demandes d'autorisation.
 
@@ -757,37 +871,35 @@ La division forestière statue sur les demandes d'autorisation.
 Art. 36
 Coordination des tâches
 1
-L'OFOR veille à l'exécution de toutes les tâches se rapportant à la protection
+L'OFDN veille à l'exécution de toutes les tâches se rapportant à la protection
 contre les catastrophes naturelles, conjointement avec l'Office des ponts et
-chaussées.
+chaussées (OPC), l'Office de la sécurité civile, du sport et des affaires militaires
+(OSSM) et d'autres services cantonaux. *
+Art. 37
+
+Tâches de la Division Dangers naturels
+1. Généralités *
+1
+La Division Dangers naturels est le service cantonal spécialisé pour la prévention des risques liés aux mouvements de neige et de masses à l'intérieur et
+à l'extérieur des forêts, tels qu'avalanches de neige et de glace, chutes de
+glace, de pierres et de rochers, éboulements de montagne, glissements de terrain, coulées de boue et phénomènes d'érosion. *
+1a
+
+Elle est également le service spécialisé pour les incendies de végétation. *
+
+17
+2
 
 921.111
 
-14
-
-Art. 37
-
-Tâches de la Division de protection contre les dangers naturels
-1. Généralités
-1
-La Division de protection contre les dangers naturels est le service cantonal
-spécialisé pour la prévention des mouvements de neige et de masses à
-l'intérieur et à l'extérieur des forêts, tels qu'avalanches de neige et de glace,
-chutes de glace, de pierres et de rochers, éboulements de montagne,
-glissements de terrain, coulées de boue et phénomènes d'érosion.
-2
-
-Ladite division
+La Division Dangers naturels *
 
 a
 
-conseille, soutient et surveille les communes, les exploitants et
-exploitantes d'installations et les tiers lors de la préparation et de la
-réalisation de mesures de protection;
-b
-coordonne les mesures subventionnées destinées à la défense contre les
-catastrophes naturelles, dans la mesure où les exploitants et exploitantes
-de l'installation n'en ont pas la responsabilité;
+conseille, soutient et surveille les communes, les exploitants et exploitantes d'installations et les tiers lors de la préparation et de la réalisation
+de mesures de protection;
+b * coordonne les mesures subventionnées destinées à réduire les risques
+de catastrophes naturelles, dans la mesure où les exploitants et exploitantes de l'installation n'en ont pas la responsabilité;
 c
 planifie dans des cas particuliers, sur demande de tiers, des mesures de
 protection, dirige les travaux de réalisation ou les effectue elle-même;
@@ -798,58 +910,64 @@ e
 ordonne l'exécution par substitution;
 f
 examine les demandes d'octroi de subventions;
-g
-rédige des corapports concernant des plans et des projets et
-h
-informe la population et les autorités sur les catastrophes naturelles et
-leur prévention.
+g * rédige des corapports concernant des affaires de construction, de planification et de concession;
+h * informe la population et les autorités, d'entente avec les autres services
+spécialisés, sur les dangers naturels et leur prévention;
+i * évalue constamment le risque d'incendie de forêt ou de broussailles et
+k * informe, si nécessaire, la population et les autorités sur le risque d'incendie de forêt ou de broussailles.
 3
-Sont réservées les compétences de l'Office des ponts et chaussées en
-matière de protection contre les crues et de mouvements du sol dans le
-domaine des eaux.
+Sont réservées les compétences de l'OPC en matière de protection contre les
+crues et de mouvements du sol dans le domaine des eaux. *
 Art. 38
 2. Planification de base
 1
-La Division de protection contre les dangers naturels établit, dans le cadre de
-ses compétences, et met à jour les bases suivantes:
-a
+La Division Dangers naturels établit, dans le cadre de ses compétences, et
+met à jour les bases suivantes: *
+a*
+b*
+c*
+d*
+e*
 
-b
-
-un cadastre des dangers répertoriant les catastrophes naturelles déjà
-survenues avec leurs zones d'impact et leurs effets dévastateurs et
-signalant les mesures d'aménagement préventives effectuées ainsi que
-les éventuels points faibles;
-une carte synoptique des dangers soulignant les zones d'impact
-potentielles de phénomèmes naturels et servant à déceler à temps
-d'éventuels conflits en rapport avec l'affectation d'une zone.
-
-15
+un cadastre des événements répertoriant les catastrophes naturelles déjà
+survenues avec leurs zones d'impact et leurs effets dévastateurs;
+une carte synoptique des dangers soulignant les zones d'impact potentielles de phénomènes naturels et servant à déceler à temps d'éventuels
+conflits en rapport avec l'affectation d'une zone;
+une vue d'ensemble des risques couvrant le canton entier afin d'identifier
+les plus dangereux et de suivre leur évolution au fil du temps;
+un cadastre des ouvrages de protection recensant les ouvrages de protection réalisés et leur état et
+un cadastre des stations de mesure recensant les stations importantes
+pour la sécurité des agglomérations et des infrastructures importantes.
 
 921.111
+
+18
 
 2
 
 En vue de créer les bases de décision nécessaires à la détection préventive
-des catastrophes naturelles, la Division de protection contre les dangers
-naturels installe des stations régionales de mesure en complément au réseau
-national.
+des catastrophes naturelles, la Division Dangers naturels installe des stations
+régionales de mesure en complément au réseau national. *
 Art. 39
 
 Tâches des communes
 1. Prévention
 1
 Les communes surveillent, dans le territoire de l'agglomération, l'apparition et
-l'évolution de menaces de catastrophes naturelles, en se fondant sur le
-cadastre des dangers, la carte synoptique des dangers ainsi que d'autres
-bases disponibles telles qu'observations ou avertissements. Elles ordonnent
-les mesures requises.
+l'évolution de menaces de catastrophes naturelles, en se fondant sur la carte
+des dangers visée à l'alinéa 2, le cadastre des événements, la carte synoptique
+des dangers ainsi que d'autres bases disponibles telles qu'observations ou
+avertissements. Elles ordonnent les mesures requises. *
 2
 
 Dans les cas où il existe des dangers naturels apparents pour le territoire de
-l'agglomération, les communes établissent une carte signalant de tels dangers
-ainsi que les risques en découlant pour la population et les biens d'une valeur
-notable.
+l'agglomération, elles établissent une carte signalant de tels dangers ainsi que
+les risques en découlant pour la population et les biens d'une valeur notable, et
+édictent un plan d'urgence. *
+2a
+
+Elles actualisent régulièrement la carte des dangers et le plan d'urgence. *
+
 3
 
 Elles tiennent compte des cartes des dangers ainsi que des autres bases
@@ -858,21 +976,23 @@ permis de construire et de toute activité ayant des effets sur l'organisation d
 territoire.
 4
 
-Elles font en sorte que, dans les limites du raisonnable, les installations et
-bâtiments, nouveaux ou anciens, soient adaptés aux dangers naturels
-existants quant à leur emplacement, leur affectation et leur type de
-construction, quitte à les transférer, le cas échéant, en des lieux sûrs.
+Elles font en sorte que, dans les limites du raisonnable, les installations et bâtiments, nouveaux ou anciens, soient adaptés aux dangers naturels existants
+quant à leur emplacement, leur affectation et leur type de construction, quitte à
+les transférer, le cas échéant, en des lieux sûrs.
 Art. 40
 2. Mesures d'organisation
 1
 Les communes menacées par des dangers naturels organisent un système
-d'alarme efficace pour alerter à temps la population en cas de catastrophe
-naturelle imminente.
+d'alarme efficace pour alerter à temps la population en cas de catastrophe naturelle imminente.
 2
 
-Elles ordonnent des mesures préventives telles que l'évacuation et le
-bouclage de la région menacée, ou exceptionnellement, le déclenchement
-artificiel d'avalanches ou le dynamitage de parois rocheuses instables.
+Se basant sur leur plan d'urgence, elles ordonnent des mesures préventives
+telles que l'évacuation et le bouclage de la région menacée, ou exceptionnellement, le déclenchement artificiel d'avalanches ou le dynamitage de parois rocheuses instables. *
+
+19
+
+921.111
+
 Art. 41
 3. Mesures sylvicoles et techniques
 1
@@ -880,16 +1000,10 @@ En vue d'empêcher ou de limiter un danger naturel, les communes veillent à
 la conservation, à l'entretien ou à la nouvelle plantation de forêts protectrices et
 construisent les ouvrages ou installations techniques de défense, pour autant
 que ces mesures puissent être exigées d'elles.
-
-921.111
-
-16
-
 2
 
-Si un propriétaire forestier ou une propriétaire forestière s'oppose aux
-dispositions particulières d'exploitation, la division forestière ordonne
-l'exécution par substitution sur proposition des communes.
+Si un propriétaire forestier ou une propriétaire forestière s'oppose aux dispositions particulières d'exploitation, la division forestière ordonne l'exécution par
+substitution sur proposition des communes. *
 
 5 Subventions
 5.1 Généralités
@@ -897,46 +1011,45 @@ Art. 42
 Conditions de subventionnement
 1
 Les mesures d'entretien et d'amélioration structurelle de la forêt ne peuvent
-bénéficier de subventions que si les allocataires participent aux mesures
-d'entraide de l'économie forestière et de l'industrie du bois.
+bénéficier de subventions que si les allocataires participent aux mesures d'entraide de l'économie forestière et de l'industrie du bois.
 2
 
-Des indemnités ne sont versées que pour des mesures ordonnées ou
-convenues contractuellement.
+…*
+
 Art. 43 *
 Montant et nature des subventions
 1
-Le montant des subventions est déterminé en fonction de l’un ou de plusieurs des critères suivants:
+Le montant des subventions est déterminé en fonction de l’un ou de plusieurs
+des critères suivants: *
 a
 b
 c
 d
-e
+e*
 
 la dépense engendrée par l’exécution économe de la mesure,
 l’importance de la mesure du point de vue de l’intérêt public,
 la charge financière supportée par l’organisme responsable,
 l’efficacité du coût et la qualité de la mesure,
-les propres intérêts et les prestations préalables de l’organisme
-responsable.
+les propres intérêts et les prestations préalables de l’organisme responsable,
+f * le degré de collaboration entre les propriétaires d'une part et entre les en treprises d'autre part.
 2
 Les subventions sont versées sous forme de forfaits liés aux prestations pour
-autant qu’elles puissent être basées sur des valeurs fiables tirées de la
-pratique et que l’évaluation des dépenses économiquement justifiées ne
-présente pas de difficulté particulière.
+autant qu’elles puissent être basées sur des valeurs fiables tirées de la pratique et que l’évaluation des dépenses économiquement justifiées ne présente
+pas de difficulté particulière.
 3
 
 Le forfait ou le taux de subvention alloué aux projets standardisés peut être
 déterminé de manière uniforme.
+
+921.111
+
+20
+
 Art. 44
 Dépôts des demandes
 1
-Les demandes de subvention doivent être présentées à la division forestière
-avec le dossier requis.
-
-17
-
-921.111
+Les demandes de subvention doivent être présentées à l'OFDN avec le dossier requis. *
 
 5.2 Indemnités et aides financières avec participation fédérale
 Art. 45 *
@@ -946,14 +1059,11 @@ frais subventionnables des mesures suivantes au sens des articles 36, 37 et
 38, alinéa 1, lettres a, c, d et e LFo1):
 a
 
-les mesures visant la protection de la population et des valeurs
-matérielles considérables contre les catastrophes naturelles,
+les mesures visant la protection de la population et des valeurs matérielles considérables contre les catastrophes naturelles,
 b
-les mesures indispensables à l’exercice de sa fonction par la forêt
-protectrice,
+les mesures indispensables à l’exercice de sa fonction par la forêt protectrice,
 c
-les mesures qui contribuent à la conservation et à l’amélioration de la
-biodiversité en forêt.
+les mesures qui contribuent à la conservation et à l’amélioration de la biodiversité en forêt.
 2
 Il peut allouer des aides financières jusqu’à concurrence de 70 pour cent des
 frais subventionnables des mesures suivantes au sens des articles 38, alinéa
@@ -970,35 +1080,31 @@ professionnelle.
 5.3 Crédits d'investissement de la Confédération
 Art. 46
 1
-Les demandes de crédits d'investissement doivent être adressées à la
-division forestière.
+Les demandes de crédits d'investissement doivent être adressées à la division forestière.
 2
 
-La Fondation bernoise de crédit agricole décide l'octroi des crédits sur
-proposition de l'OFOR et après avoir examiné que les exigences financières et
-formelles soient remplies.
+La Fondation bernoise de crédit agricole décide l'octroi des crédits sur proposition de l'OFDN et après avoir examiné que les exigences financières et formelles soient remplies. *
 3
 
 Elle effectue les paiements.
 
 4
 
-Lorsque des conditions ou des charges ne sont pas respectées, elle peut
-ordonner le remboursement anticipé ou la dénonciation du crédit, après s'être
-concertée avec l'OFOR ou sur proposition de ce dernier.
+Lorsque des conditions ou des charges ne sont pas respectées, elle peut ordonner le remboursement anticipé ou la dénonciation du crédit, après s'être
+concertée avec l'OFDN ou sur proposition de ce dernier. *
+1)
+
+RS 921.0
+
+21
+
+921.111
+
 5
 
 En octroyant le crédit d'investissement, le canton s'engage à le restituer à la
 Confédération au cas où le débiteur ou la débitrice ne s'acquitterait pas de son
 obligation de rembourser.
-
-1)
-
-RS 921.0
-
-921.111
-
-18
 
 5.4 Subventions cantonales sans participation fédérale
 Art. 47
@@ -1006,12 +1112,10 @@ Art. 47
 Indemnités
 1. Prévention des dégâts causés par le gibier
 1
-Lorsque le rajeunissement nécessaire ne peut être réalisé en dépit des
-mesures de chasse et de sylviculture, des indemnités sont allouées, dans les
-limites du budget, pour les coûts des mesures techniques de prévention des
-dégâts causés par le gibier, dans la mesure où les prestations des chasseurs
-et chasseuses et les moyens issus du Fonds cantonal des dommages causés
-par le gibier ne suffisent pas.
+Lorsque le rajeunissement nécessaire d'essences adaptées à la station et capables de subsister dans le futur ne peut être réalisé en dépit des mesures de
+chasse et de sylviculture, les coûts des mesures techniques de prévention des
+dégâts causés par le gibier sont pris en charge dans les limites du budget, dans la mesure où les prestations des chasseurs et chasseuses et les
+moyens issus du Fonds cantonal des dommages causés par le gibier ne suffisent pas. *
 Art. 47a * 2. Mesures sylvicoles dans les forêts protectrices
 1
 Des indemnités peuvent être accordées jusqu’à concurrence de 100 pour
@@ -1027,35 +1131,32 @@ Aides financières
 1. Construction de routes forestières
 1
 Des aides financières peuvent être accordées jusqu’à concurrence de 70
-pour cent des frais subventionnables résultant de l’aménagement, de
-l’extension et de la réparation de routes forestières.
+pour cent des frais subventionnables résultant de l’aménagement, de l’extension et de la réparation de routes forestières.
 Art. 50
 2. Entretien des routes forestières
 1
-Des aides financières forfaitaires allant jusqu’à 50 pour cent peuvent être
-accordées pour les frais de l’entretien périodique des routes forestières *
+Des aides financières forfaitaires allant jusqu’à 50 pour cent peuvent être accordées pour les frais de l’entretien périodique des routes forestières *
 a
 b
+c
+d
 
 si la route est comprise dans le plan des routes forestières;
-s'il existe pour cette route un organisme responsable, juridiquement
-indépendant, ainsi qu'une réglementation rationnelle pour l'utilisation et
-l'entretien;
-c
+s'il existe pour cette route un organisme responsable, juridiquement indépendant, ainsi qu'une réglementation rationnelle pour l'utilisation et l'entretien;
 si les limitations de circulation sont réglées de manière conforme au droit
 et fonctionnelle, et qu'elles soient appliquées correctement;
-d
 si d'autres utilisateurs ou utilisatrices réguliers de la route participent à
 l'entretien et
-e
-si la nécessité d'un entretien est confirmée par la division forestière.
-2
-Lorsque l'organisme responsable néglige l'entretien courant, aucune
-subvention ne peut être accordée.
-
-19
 
 921.111
+
+22
+
+e
+
+si la nécessité d'un entretien est confirmée par la division forestière.
+Lorsque l'organisme responsable néglige l'entretien courant, aucune subvention ne peut être accordée.
+2
 
 Art. 51
 3. Promotion de la vente du bois
@@ -1087,36 +1188,30 @@ pour cent des frais subventionnables occasionnés par l’élaboration de bases
 de planification forestière répondant à un intérêt public.
 2
 
-Sont réputés bases de planification forestière au sens de l’alinéa 1
-notamment les inventaires régionaux établis sur la base de critères cantonaux
-uniformisés et les plans de mesures fondés sur ces inventaires.
+Sont réputés bases de planification forestière au sens de l’alinéa 1 notamment les inventaires régionaux établis sur la base de critères cantonaux uniformisés et les plans de mesures fondés sur ces inventaires.
 
 6 Service forestier cantonal
 6.1 Délégation de tâches cantonales
 Art. 52
 Contrat de triage
 1
-L'OFOR peut déléguer les tâches au sens de l'article 40 LCFo 1) à un
-organisme responsable sur la base d’un contrat de prestations. *
-2
-
-Le contrat de prestations règle au moins les points suivants: *
-
-a*
-b
-c
+L'OFDN peut déléguer les tâches au sens de l'article 40 LCFo 1) à un organisme responsable sur la base d’un contrat de prestations. *
 1)
-
-la nature, l’ampleur et le contrôle des tâches à déléguer,
-le périmètre d'application,
-des exigences de qualité contrôlables pour l'accomplissement des tâches,
 
 RSB 921.11
 
+23
+2
+
 921.111
 
-20
+Le contrat de prestations règle au moins les points suivants: *
 
+a * la nature, l’ampleur et le contrôle des tâches à déléguer,
+b
+le périmètre d'application,
+c
+des exigences de qualité contrôlables pour l'accomplissement des tâches,
 d* …
 e
 les contrôles d'efficacité,
@@ -1125,14 +1220,12 @@ g
 la durée ainsi que la résiliation du contrat.
 3
 Lorsque l'organisme responsable ne remplit pas ses engagements ou ne le
-fait que de manière insuffisante, l'OFOR peut réduire l’indemnité ou résilier le
+fait que de manière insuffisante, l'OFDN peut réduire l’indemnité ou résilier le
 contrat de prestations. *
 Art. 53
 Conditions pour la conclusion d'un contrat
 1
-Entrent en ligne de compte comme organismes responsables de tâches
-cantonales des corporations de droit public, des syndicats ainsi que d'autres
-regroupements durables de propriétaires forestiers.
+Entrent en ligne de compte comme organismes responsables de tâches cantonales des corporations de droit public, des syndicats ainsi que d'autres regroupements durables de propriétaires forestiers.
 2
 
 L'organisme responsable doit disposer du personnel qualifié nécessaire au
@@ -1154,8 +1247,7 @@ La surface forestière à gérer et les conditions de propriété sont détermin
 pour le calcul du forfait. *
 3
 
-Les conditions topographiques et les fonctions de la forêt causant des
-dépenses supplémentaires particulières donnent droit à une majoration. *
+Les conditions topographiques et les fonctions de la forêt causant des dépenses supplémentaires particulières donnent droit à une majoration. *
 4
 
 L'indemnité forfaitaire est adaptée en cas de modifications importantes des
@@ -1163,48 +1255,34 @@ conditions contractuelles.
 Art. 55
 2. Autres tâches
 1
-D'autres tâches peuvent être déléguées et sont indemnisées en règle
-générale selon le temps requis.
-2
-
-Une indemnité supplémentaire peut être allouée pour un surcroît de
-prestations lorsque la surveillance de l'état de la forêt entraîne des dépenses
-nettement plus importantes que prévu en raison de dégâts extraordinaires.
+D'autres tâches peuvent être déléguées et sont indemnisées en règle générale selon le temps requis.
 
 1)
 
 RS 921.0
 
-21
-
 921.111
 
-Art. 56
-3. Administrations techniques des forêts
-1
-Sont réputés administrations techniques des forêts les organismes
-responsables de triages qui engagent à titre principal un spécialiste forestier ou
-une spécialiste forestière titulaire du certificat d’éligibilité pour gérer l'entreprise
-forestière. *
+24
+
 2
 
-Les administrations techniques des forêts sont reconnues par l'OFOR.
+Une indemnité supplémentaire peut être allouée pour un surcroît de prestations lorsque la surveillance de l'état de la forêt entraîne des dépenses nette ment plus importantes que prévu en raison de dégâts extraordinaires.
+Art. 56 *
 
-3
-
-Elles ont droit à une indemnité forfaitaire supplémentaire pour les travaux
-d'ingénieur qui leur sont délégués par le Service forestier.
+…
 
 6.2 Gestion des forêts domaniales
 Art. 57 *
 1
-L’Entreprise Forêts domaniales élabore pour les forêts domaniales un
-programme de gestion forestière fixant les principaux objectifs et mesures
-d’application à moyen et à long terme.
+L’Entreprise Forêts domaniales élabore pour les forêts domaniales un programme de gestion forestière fixant les principaux objectifs et mesures d’application à moyen et à long terme.
 2
 
-L’OFOR approuve les parties contraignantes du programme de gestion
-forestière.
+L’OFDN approuve les parties contraignantes du programme de gestion forestière. *
+3
+
+L'Entreprise Forêts domaniales gère les forêts domaniales selon des principes entrepreneuriaux dans le cadre d'une convention de prestations passée
+avec l'OFDN. *
 
 6.3 Vulgarisation et travaux pour des tiers
 Art. 58
@@ -1214,13 +1292,14 @@ D'ordinaire, la vulgarisation est gratuite dans les domaines suivants:
 a
 b
 c
-d
+d*
 
 martelage du bois et sylviculture,
 renseignements simples ainsi que conseils et instructions pratiques,
 informations sur les mesures d'encouragement et
-reconnaissance et quantification des dangers naturels ainsi que soutien
-lors de la planification de mesures de protection.
+travaux préliminaires sommaires de reconnaissance et de quantification
+des dangers naturels ainsi que soutien visant à assurer la qualité de la
+planification et de la réalisation de mesures de protection.
 
 Art. 59
 Prestations de service payantes
@@ -1230,39 +1309,22 @@ les prestations de service qui lui sont demandées apportent un avantage
 évident, les frais doivent en être imputés aux bénéficiaires.
 2
 
-a
-b
-c
-d
-e
-
-Les prestations suivantes sont payantes dans tous les cas:
-cubage et classification du bois,
-vente et négoce du bois,
-installation de grues à câbles, de pistes de débardage ou autres, etc.,
-plans d'affectation du personnel et des machines,
-planifications, directions des travaux de construction et décomptes,
-
-921.111
-f
-g
-
-22
-
-expertises ainsi que
-gestion et planification d'exploitation.
+…*
 
 Art. 60 *
 
 …
 
+25
+
+921.111
+
 6.4 Formation forestière *
 Art. 61
 Tâches du Service forestier
 1
-L’OFOR peut fournir des prestations pour la formation de base, la formation
-continue et le perfectionnement dans le domaine forestier, ainsi que pour la
-formation professionnelle dans des branches de métiers apparentées. *
+L’OFDN peut fournir des prestations pour la formation de base, la formation
+continue et le perfectionnement dans le domaine forestier, ainsi que pour la formation professionnelle dans des branches de métiers apparentées. *
 2
 
 Il peut fournir des aides financières à la formation de base obligatoire pour les
@@ -1284,29 +1346,18 @@ Art. 62 *
 
 …
 
-6.5 Personnel cantonal s'occupant des soins à donner à la forêt
-Art. 63
-1
-Lors d'interruptions de travail en raison des conditions météorologiques, les
-employés et les employées ont droit à une indemnité en cas d'intempéries au
-sens de la législation sur l'assurance-chômage.
-2
+6.5 … *
+Art. 63 *
 
-La période de carence et les pertes de salaire qui ne sont pas couvertes par
-l'assurance-chômage sont à la charge du canton.
+…
 
 6.6 Autres tâches *
 Art. 63a *
 1
-Lorsqu’il constate des infractions à la législation sur les forêts, le service
-forestier prend des mesures pour y remédier.
+Lorsqu’il constate des infractions à la législation sur les forêts, le service forestier prend des mesures pour y remédier.
 2
 
 Il informe les autorités compétentes des autres abus qu’il a constatés.
-
-23
-
-921.111
 
 7 Dispositions transitoires et finales
 Art. 64
@@ -1320,24 +1371,24 @@ Art. 65
 Organismes responsables des triages
 1
 L'obligation de créer une commission de triage disparaît avec l'abrogation par
-l'OFOR de l'homologation des triages.
+l'OFDN de l'homologation des triages. *
+
+921.111
 2
 
-Les nouveaux organismes responsables des triages s'organisent en
-conséquence et désignent les interlocuteurs ou interlocutrices pour le Service
-forestier.
-3
+26
 
-a
-b
-c
+Les nouveaux organismes responsables des triages *
 
-Ces organismes
-concluent la convention de prestations avec l'OFOR;
-rendent compte de l'exécution du mandat de prestations et
-encouragent la collaboration entre les propriétaires forestiers au sein du
+a*
+
+s'organisent en conséquence et désignent les interlocuteurs ou interlocutrices pour le Service forestier;
+b * concluent la convention de prestations avec l'OFDN;
+c * rendent compte de l'exécution du mandat de prestations et
+d * encouragent la collaboration entre les propriétaires forestiers au sein du
 triage.
-
+3
+…*
 Art. 66
 Fixation de nouvelles contributions aux triages
 1
@@ -1355,47 +1406,47 @@ b
 c
 d
 e
-1)
 
-prestations de compensation en cas de fléchissement de l'exploitation
-annuelle;
+prestations de compensation en cas de fléchissement de l'exploitation annuelle;
 financement d'ouvrages forestiers importants (tels que par ex. dessertes
-de forêts, reboisements et construction de remises) et acquisition de
-machines onéreuses au cas où les recettes ordinaires de l'entreprise
-forestière n'y suffisent pas;
+de forêts, reboisements et construction de remises) et acquisition de machines onéreuses au cas où les recettes ordinaires de l'entreprise forestière n'y suffisent pas;
 couverture des frais restants occasionnés par des travaux de planification,
 ainsi que des frais d'arpentage et d'autres planifications;
 acquisition de propriétés forestières et de droits réels en forêt;
 compensation de déficits d'exploitation.
-RSB 921.11
-
-921.111
-
-24
 
 Art. 68
 Abrogation de textes législatifs
 1
 Les textes législatifs suivants sont abrogés:
 1.
+2.
+3.
+4.
+1)
 
 ordonnance du 22 juin 1994 portant introduction de la loi fédérale sur les
 forêts,
-2. ordonnance du 23 juillet 1974 concernant les constructions à proximité de
+ordonnance du 23 juillet 1974 concernant les constructions à proximité de
 la forêt,
-3. ordonnance du 6 mai 1975 sur les contrats de gestion de forêts,
-4. ordonnance du 6 mai 1975 concernant les fonds de réserve forestiers,
-5. ordonnance du 31 juillet 1928 sur les ventes aux enchères de bois de
+ordonnance du 6 mai 1975 sur les contrats de gestion de forêts,
+ordonnance du 6 mai 1975 concernant les fonds de réserve forestiers,
+RSB 921.11
+
+27
+
+921.111
+
+5.
+
+ordonnance du 31 juillet 1928 sur les ventes aux enchères de bois de
 l'Etat,
-6. ordonnance du 2 décembre 1905 concernant l'organisation du service
-forestier dans le canton de Berne,
+6. ordonnance du 2 décembre 1905 concernant l'organisation du service forestier dans le canton de Berne,
 7. ordonnance du 5 février 1974 sur l'organisation et les attributions de la
 commission de triage forestier,
-8. ordonnance du 22 novembre 1984 sur l'apprentissage des forestiersbûcherons,
-9. ordonnance du 19 octobre 1994 sur les conditions d'engagement du
-personnel s'occupant des soins à donner à la forêt,
-10. ordonnance du 5 février 1974 sur la répartition des frais entre les
-propriétaires de forêts et l'Etat.
+8. ordonnance du 22 novembre 1984 sur l'apprentissage des forestiers-bûcherons,
+9. ordonnance du 19 octobre 1994 sur les conditions d'engagement du personnel s'occupant des soins à donner à la forêt,
+10. ordonnance du 5 février 1974 sur la répartition des frais entre les propriétaires de forêts et l'Etat.
 Art. 69
 Entrée en vigueur
 1
@@ -1405,21 +1456,19 @@ La présente ordonnance entre en vigueur le 1 er janvier 1998, sous réserve du
 
 Les articles 49 et 50 entrent en vigueur le 1er janvier 2001.
 
+T1 Disposition transitoire de la modification du 23.10.2019 *
+Art. T1-1 *
+1
+L'article 28, alinéas 2 à 4 OCFo s'applique à partir du 1er janvier 2022.
+
 Berne, le 29 octobre 1997
 
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-25
-
-921.111
-
 Approuvée par le Département fédéral de l'intérieur le 4 décembre 1997.
-Par décision du 13 novembre 2013, le Département fédéral de
-l'environnement, des transports, de l'énergie et de la communication a
-approuvé la modification du 16 octobre 2013 de l'ordonnance cantonale sur les
-forêts (OCFo)1).
+Par décision du 13 novembre 2013, le Département fédéral de l'environnement, des transports, de l'énergie et de la communication a approuvé la modification du 16 octobre 2013 de l'ordonnance cantonale sur les forêts (OCFo) 1).
 
 1)
 
@@ -1427,7 +1476,7 @@ ROB 13–104
 
 921.111
 
-26
+28
 
 Tableau des modifications par date de décision
 Décision
@@ -1473,8 +1522,7 @@ Décision
 16.10.2013
 16.10.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.01.2003
 01.05.2003
@@ -1649,7 +1697,7 @@ introduit
 13-83
 13-83
 
-27
+29
 Décision
 16.10.2013
 16.10.2013
@@ -1674,10 +1722,30 @@ Décision
 16.10.2013
 16.10.2013
 16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
 921.111
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1701,6 +1769,27 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1731,6 +1820,27 @@ Art. 61 al. 2
 Art. 61 al. 3
 Titre 6.6
 Art. 63a
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 2 al. 4
+Art. 2 al. 5
+Art. 2 al. 6
+Art. 2 al. 7
+Art. 2a
+Art. 2b
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 4
+Art. 4 al. 1
+Art. 6 al. 1a
+Art. 6 al. 2
+Art. 9 al. 1, d
 
 introduit
 introduit
@@ -1755,6 +1865,27 @@ modifié
 abrogé
 introduit
 introduit
+titre modifié
+abrogé
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+modifié
+abrogé
 
 13-83
 13-83
@@ -1779,10 +1910,591 @@ introduit
 13-83
 13-83
 13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
 
 921.111
+Décision
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
-28
+30
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 9 al. 1, e
+Art. 9 al. 2
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 11 al. 1
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 4
+Art. 16 al. 2
+Art. 18 al. 1
+Art. 18 al. 3
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
+Art. 18e
+Art. 19 al. 2
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 21a al. 2
+Art. 22 al. 2
+Art. 24 al. 1, h
+Art. 28 al. 2
+Art. 28 al. 3
+Art. 28 al. 4
+Art. 29 al. 1, a1
+Art. 29 al. 3
+Art. 30 al. 1
+Art. 30 al. 1, a
+Art. 30 al. 1, b
+Art. 30 al. 1, c
+Art. 30 al. 1, d
+Art. 32
+Art. 32 al. 4
+Art. 32 al. 5
+Art. 32a
+Art. 32b
+Art. 34 al. 1, a
+Art. 34 al. 1, b
+Art. 34a al. 1a
+Art. 34a al. 4
+
+introduit
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+
+31
+Décision
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+921.111
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 34b
+Art. 35 al. 2, b1
+Art. 35 al. 2, c
+Art. 35 al. 2, e
+Art. 35 al. 2, e1
+Art. 35 al. 2, f
+Art. 35 al. 2, k
+Art. 35 al. 2, l
+Art. 35 al. 2, m
+Art. 36 al. 1
+Art. 37
+Art. 37 al. 1
+Art. 37 al. 1a
+Art. 37 al. 2
+Art. 37 al. 2, b
+Art. 37 al. 2, g
+Art. 37 al. 2, h
+Art. 37 al. 2, i
+Art. 37 al. 2, k
+Art. 37 al. 3
+Art. 38 al. 1
+Art. 38 al. 1, a
+Art. 38 al. 1, b
+Art. 38 al. 1, c
+Art. 38 al. 1, d
+Art. 38 al. 1, e
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 2a
+Art. 40 al. 2
+Art. 41 al. 2
+Art. 42 al. 2
+Art. 43 al. 1
+Art. 43 al. 1, e
+Art. 43 al. 1, f
+Art. 44 al. 1
+Art. 46 al. 2
+Art. 46 al. 4
+Art. 47 al. 1
+Art. 52 al. 1
+Art. 52 al. 3
+Art. 56
+Art. 57 al. 2
+
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+
+921.111
+Décision
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+32
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 57 al. 3
+Art. 58 al. 1, d
+Art. 59 al. 2
+Art. 61 al. 1
+Titre 6.5
+Art. 63
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 65 al. 2, a
+Art. 65 al. 2, b
+Art. 65 al. 2, c
+Art. 65 al. 2, d
+Art. 65 al. 3
+Titre T1
+Art. T1-1
+
+introduit
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+
+33
+
+921.111
 
 Tableau des modifications par disposition
 Elément
@@ -1791,131 +2503,130 @@ Décision
 
 Texte législatif
 Art. 1
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 2
 Art. 2
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 2 al. 4
+Art. 2 al. 5
+Art. 2 al. 6
+Art. 2 al. 7
+Art. 2a
+Art. 2b
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 4
+Art. 4 al. 1
 Art. 5 al. 1
+Art. 6 al. 1a
+Art. 6 al. 2
 Art. 7 al. 2
 Art. 7 al. 4
 Art. 8
+Art. 9 al. 1, d
+Art. 9 al. 1, e
+Art. 9 al. 2
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 11 al. 1
 Art. 13 al. 1
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 4
 Art. 15 al. 2
-Art. 18 al. 2
-Art. 19 al. 1
-Art. 21
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 21 al. 4
-Art. 21a
-Art. 22 al. 2
-Art. 23 al. 1
-Art. 24 al. 1, i
-Art. 24 al. 1, k
-Art. 24 al. 1, l
-Art. 29 al. 1, e
-Art. 29 al. 1, f
-Art. 34
-Art. 34a
-Art. 35 al. 2
-Art. 35 al. 2, f
-Art. 35 al. 2, g
-Art. 35 al. 2, h
-Art. 35 al. 2, i
-Art. 35 al. 2, k
-Art. 35 al. 2, l
-Art. 43
-Art. 45
-Art. 47a
-Art. 48
-Art. 49
-Art. 50 al. 1
-Art. 51a
-Art. 51b
-Art. 51c
+Art. 16 al. 2
+Art. 18 al. 1
 
 29.10.1997
 16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
 16.10.2013
 16.10.2013
 16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
 16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-11.02.2004
-11.02.2004
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-26.02.2003
-26.02.2003
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-24.10.2007
-24.10.2007
-24.10.2007
-16.10.2013
-24.10.2007
-16.10.2013
-24.10.2007
-24.10.2007
-24.10.2007
+23.10.2019
+23.10.2019
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.06.2004
-01.06.2004
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2003
-01.05.2003
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2008
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2020
+01.01.2020
 
 Modification
 
@@ -1923,168 +2634,230 @@ Référence ROB
 
 première version
 titre modifié
+titre modifié
+abrogé
 modifié
 modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
 modifié
 abrogé
 introduit
-modifié
-modifié
-modifié
-modifié
 introduit
-abrogé
-modifié
+titre modifié
 modifié
 introduit
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
 modifié
 modifié
-introduit
-abrogé
 modifié
 modifié
-introduit
-introduit
-introduit
+modifié
 
 97-105
 13-83
+19-069
+19-069
+19-069
+13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+13-83
+19-069
+19-069
 13-83
 13-83
 13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
 13-83
+19-069
+19-069
+19-069
 13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-04-21
-04-21
-13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-03-30
-03-30
-13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-13-83
-07-129
-07-129
-07-129
-13-83
-07-129
-13-83
-07-129
-07-129
-07-129
-
-29
+19-069
+19-069
 
 921.111
+
+34
 
 Elément
 
 Décision
 
-Art. 52 al. 1
-Art. 52 al. 2
-Art. 52 al. 2, a
-Art. 52 al. 2, d
-Art. 52 al. 2, f
-Art. 52 al. 3
-Art. 53 al. 3
-Art. 54 al. 1
-Art. 54 al. 2
-Art. 54 al. 3
-Art. 56 al. 1
-Art. 57
-Art. 60
-Titre 6.4
-Art. 61 al. 1
-Art. 61 al. 1
-Art. 61 al. 2
-Art. 61 al. 3
-Art. 61 al. 4
-Art. 61 al. 5
-Art. 62
-Titre 6.6
-Art. 63a
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
+Art. 18e
+Art. 19 al. 1
+Art. 19 al. 2
+Art. 20 al. 1
+Art. 21
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21a
+Art. 21a al. 2
+Art. 22 al. 2
+Art. 22 al. 2
+Art. 23 al. 1
+Art. 24 al. 1, h
+Art. 24 al. 1, i
+Art. 24 al. 1, k
+Art. 24 al. 1, l
+Art. 28 al. 2
+Art. 28 al. 3
+Art. 28 al. 4
+Art. 29 al. 1, a1
+Art. 29 al. 1, e
+Art. 29 al. 1, f
+Art. 29 al. 3
+Art. 30 al. 1
+Art. 30 al. 1, a
+Art. 30 al. 1, b
+Art. 30 al. 1, c
+Art. 30 al. 1, d
+Art. 32
+Art. 32 al. 4
+Art. 32 al. 5
+Art. 32a
+Art. 32b
+Art. 34
 
 16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+11.02.2004
+23.10.2019
+11.02.2004
+23.10.2019
+16.10.2013
+16.10.2013
+23.10.2019
+16.10.2013
+23.10.2019
+16.10.2013
+23.10.2019
 16.10.2013
 16.10.2013
 16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-09.11.2005
-27.11.2002
-16.10.2013
-16.10.2013
-16.10.2013
-09.11.2005
-09.11.2005
-09.11.2005
-16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+26.02.2003
+26.02.2003
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 16.10.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.06.2004
+01.01.2020
+01.06.2004
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2006
-01.01.2003
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.05.2003
+01.05.2003
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2014
 
 Modification
@@ -2092,49 +2865,660 @@ Modification
 Référence ROB
 
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
 modifié
 modifié
 abrogé
+introduit
 modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
 abrogé
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
 modifié
-abrogé
-abrogé
-abrogé
 abrogé
 introduit
 introduit
+modifié
 
 13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+13-83
+19-069
+19-069
+13-83
+19-069
+04-21
+19-069
+04-21
+19-069
+13-83
+13-83
+19-069
+13-83
+19-069
+13-83
+19-069
+13-83
+13-83
+13-83
+19-069
+19-069
+19-069
+19-069
+03-30
+03-30
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+13-83
+
+35
+
+921.111
+
+Elément
+
+Décision
+
+Art. 34 al. 1, a
+Art. 34 al. 1, b
+Art. 34a
+Art. 34a al. 1a
+Art. 34a al. 4
+Art. 34b
+Art. 35 al. 2
+Art. 35 al. 2, b1
+Art. 35 al. 2, c
+Art. 35 al. 2, e
+Art. 35 al. 2, e1
+Art. 35 al. 2, f
+Art. 35 al. 2, f
+Art. 35 al. 2, g
+Art. 35 al. 2, h
+Art. 35 al. 2, i
+Art. 35 al. 2, k
+Art. 35 al. 2, k
+Art. 35 al. 2, l
+Art. 35 al. 2, l
+Art. 35 al. 2, m
+Art. 36 al. 1
+Art. 37
+Art. 37 al. 1
+Art. 37 al. 1a
+Art. 37 al. 2
+Art. 37 al. 2, b
+Art. 37 al. 2, g
+Art. 37 al. 2, h
+Art. 37 al. 2, i
+Art. 37 al. 2, k
+Art. 37 al. 3
+Art. 38 al. 1
+Art. 38 al. 1, a
+Art. 38 al. 1, b
+Art. 38 al. 1, c
+Art. 38 al. 1, d
+Art. 38 al. 1, e
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 2a
+Art. 40 al. 2
+Art. 41 al. 2
+
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+
+19-069
+19-069
+13-83
+19-069
+19-069
+19-069
+13-83
+19-069
+19-069
+19-069
+19-069
+13-83
+19-069
+13-83
+13-83
+13-83
+13-83
+19-069
+13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+
+921.111
+
+36
+
+Elément
+
+Décision
+
+Art. 42 al. 2
+Art. 43
+Art. 43 al. 1
+Art. 43 al. 1, e
+Art. 43 al. 1, f
+Art. 44 al. 1
+Art. 45
+Art. 46 al. 2
+Art. 46 al. 4
+Art. 47 al. 1
+Art. 47a
+Art. 48
+Art. 49
+Art. 50 al. 1
+Art. 51a
+Art. 51b
+Art. 51c
+Art. 52 al. 1
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 2, a
+Art. 52 al. 2, d
+Art. 52 al. 2, f
+Art. 52 al. 3
+Art. 52 al. 3
+Art. 53 al. 3
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 54 al. 3
+Art. 56
+Art. 56 al. 1
+Art. 57
+Art. 57 al. 2
+Art. 57 al. 3
+Art. 58 al. 1, d
+Art. 59 al. 2
+Art. 60
+Titre 6.4
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 3
+Art. 61 al. 4
+
+23.10.2019
+24.10.2007
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+24.10.2007
+23.10.2019
+23.10.2019
+23.10.2019
+24.10.2007
+16.10.2013
+24.10.2007
+16.10.2013
+24.10.2007
+24.10.2007
+24.10.2007
+16.10.2013
+23.10.2019
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+23.10.2019
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+23.10.2019
+16.10.2013
+16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+09.11.2005
+27.11.2002
+16.10.2013
+23.10.2019
+16.10.2013
+16.10.2013
+09.11.2005
+
+Entrée en vigueur
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2006
+01.01.2003
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2006
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+
+19-069
+07-129
+19-069
+19-069
+19-069
+19-069
+07-129
+19-069
+19-069
+19-069
+07-129
+13-83
+07-129
+13-83
+07-129
+07-129
+07-129
+13-83
+19-069
 13-83
 13-83
 13-83
 13-83
 13-83
+19-069
 13-83
 13-83
 13-83
 13-83
+19-069
 13-83
 13-83
+19-069
+19-069
+19-069
+19-069
 13-83
 05-136
 03-5
 13-83
+19-069
 13-83
 13-83
 05-136
+
+37
+
+921.111
+
+Elément
+
+Décision
+
+Art. 61 al. 5
+Art. 62
+Titre 6.5
+Art. 63
+Titre 6.6
+Art. 63a
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 65 al. 2, a
+Art. 65 al. 2, b
+Art. 65 al. 2, c
+Art. 65 al. 2, d
+Art. 65 al. 3
+Titre T1
+Art. T1-1
+
+09.11.2005
+09.11.2005
+23.10.2019
+23.10.2019
+16.10.2013
+16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+Entrée en vigueur
+01.01.2006
+01.01.2006
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+
 05-136
 05-136
+19-069
+19-069
 13-83
 13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
