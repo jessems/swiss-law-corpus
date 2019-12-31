@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.512"
 title: "Verordnung über das Ordnungsbussenverfahren"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/4972/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/193775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1353"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Ordnungsbussenverfahren
 (Ordnungsbussenverfahrenverordnung, OBVV)
-Vom 14. November 2007 (Stand 1. Mai 2012)
+Vom 14. November 2007 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 38 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung
@@ -24,58 +24,47 @@ beschliesst:
 Grundsatz
 1
 Zur Anwendung des Ordnungsbussenverfahrens sind die Angehörigen der
-Kantonspolizei berechtigt.
+Kantonspolizei und der Polizeikräfte der Gemeinden berechtigt. *
 2
-Für die Gewährleistung der Aufgaben der lokalen Sicherheit kann der Gemeinderat
-die Polizeikräfte der Gemeinden zur Anwendung des Ordnungsbussenverfahrens ermächtigen.
+…*
 3
 Widerhandlungen von Jugendlichen unter 15 Jahren sind durch die Behörden der
 Jugendstrafrechtspflege nach den Vorschriften des Jugendstrafrechts zu beurteilen.
-§ 2
-Uniformpflicht
-1
-Bei der Ausstellung von Ordnungsbussen haben die Angehörigen der Kantonspolizei und die Polizeikräfte der Gemeinden die Dienstuniform zu tragen, sofern das Ge setz oder diese Verordnung nicht etwas Anderes bestimmen.
+§ 2*
+
+…
+
 § 3
 Ordnungsbussenverfahren im Allgemeinen
 1
-Sofern das Ordnungsbussenverfahren anwendbar ist, wird gegenüber der Täterin
-oder dem Täter auf der Stelle eine Busse erhoben, die sofort oder innert 30 Tagen
-bezahlt werden kann. Mit der Bezahlung wird die Busse rechtskräftig.
+Die Durchführung des Ordnungsbussenverfahrens richtet sich nach den Bestimmungen des Ordnungsbussengesetzes (OBG) 2) vom 18. März 2016. *
 2
-Bei sofortiger Bezahlung ist eine Quittung auszustellen, die den Namen der Täterin
-oder des Täters nicht nennt.
+…*
+3
+…*
+4
+…*
+5
+…*
+§ 4*
 1)
+2)
+
+…
 
 SAR 251.200
+SR 314.1
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2007 S. 543
+2007 S. 543
 
 1
 
 991.512
-3
-
-Bezahlt die Täterin oder der Täter die Busse nicht sofort, so wird ein Bedenkfristformular ausgehändigt, das bei Bezahlung innert 30 Tagen zu vernichten ist. Andernfalls ist das ordentliche Verfahren einzuleiten.
-4
-Wird der Täterin oder dem Täter zusätzlich eine Widerhandlung vorgeworfen, für
-die das Ordnungsbussenverfahren nicht vorgesehen ist, kommt ausschliesslich das
-ordentliche Verfahren zur Anwendung.
-5
-Bestreitet die Täterin oder der Täter eine von mehreren ihr beziehungsweise ihm
-vorgeworfenen Widerhandlungen, für die das Ordnungsbussenverfahren vorgesehen
-ist, kommt ausschliesslich das ordentliche Verfahren zur Anwendung.
-§ 4
-Ablehnung
-1
-Die Angehörigen der Kantonspolizei und die Polizeikräfte der Gemeinden sind verpflichtet, der Täterin oder dem Täter mitzuteilen, dass das Ordnungsbussenverfahren
-von Vornherein abgelehnt werden kann.
-2
-Die Ablehnung des Ordnungsbussenverfahrens hat die Durchführung des ordentlichen Verfahrens zur Folge.
 § 5
-Bussenanfall
+Ordnungsbussenanfall *
 1
-Die Bussenbeträge fallen zu Gunsten des aufwandbelasteten Gemeinwesens an.
+Die Ordnungsbussenbeträge fallen zu Gunsten des aufwandbelasteten Gemeinwesens an. *
 § 6
 Ordnungsbussenverfahren im kantonalen Strafrecht
 1
@@ -85,13 +74,29 @@ geahndet werden, sind mit den entsprechenden Bussenbeträgen in Anhang 1 aufgef�
 Ordnungsbussenverfahren im kommunalen Strafrecht
 1
 Übertretungen in kommunalen Reglementen können im Rahmen des Ordnungsbussenverfahrens bestraft werden, sofern dies im Polizeireglement oder in anderen Reglementen ausdrücklich bestimmt wird und die strafbare Handlung nicht mit einer
-Busse von mehr als Fr. 300.– bedroht ist.
+Ordnungsbusse von mehr als Fr. 300.– bedroht ist. *
 1bis
-Erfüllt die Täterin oder der Täter durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, werden die Bussen zusammengezählt und es wird
-eine Gesamtbusse auferlegt. Übersteigt die Summe mehrerer Ordnungsbussen den
-Betrag von Fr. 600.–, ist auf alle Übertretungen das im Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1) geregelte Strafbefehlsverfahren des Gemeinderats als ordentliches Verfahren anzuwenden. *
+Beträgt die zu erwartende Ordnungsbusse mehr als Fr. 600.–, so werden alle Widerhandlungen im Strafbefehlsverfahren des Gemeinderats gemäss § 38 des Geset zes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember
+1978 1) beurteilt. *
 2
-Das Verfahren richtet sich nach den Bestimmungen der §§ 1–5.
+…*
+§ 8*
+
+…
+
+§ 9
+Ordnungsbussenverfahren im Strassenverkehrsrecht
+1
+…*
+2
+Zur Erfassung von Widerhandlungen im ruhenden Verkehr sind neben den Angehörigen der Kantonspolizei und der Polizeikräfte der Gemeinden auch weitere von der
+Kantonspolizei und den Polizeikräften der Gemeinden angestellte Personen berechtigt, Ordnungsbussen zu erheben. *
+3
+…*
+§ 10
+Publikation und Inkrafttreten
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
 
 1)
 
@@ -100,28 +105,6 @@ Das Verfahren richtet sich nach den Bestimmungen der §§ 1–5.
 SAR 171.100
 
 991.512
-§ 8
-Ordnungsbussenverfahren im Ausländerrecht
-1
-Widerhandlungen gegen Vorschriften des Ausländerrechts, die im Ordnungsbussenverfahren geahndet werden, sind mit den entsprechenden Bussenbeträgen in Anhang 2 aufgeführt.
-2
-Besonders leichte Fälle, in denen in analoger Anwendung von Art. 52 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 1) von einer Strafe Umgang genommen werden kann, bleiben vorbehalten.
-§ 9
-Ordnungsbussenverfahren im Strassenverkehrsrecht
-1
-Die Ausfällung von Ordnungsbussen im Strassenverkehrsrecht richtet sich nach
-den Vorschriften des Bundes.
-2
-Zur Erfassung von Widerhandlungen im ruhenden Verkehr sind die Angehörigen
-der Kantonspolizei und die Polizeikräfte der Gemeinden sowie deren polizeiliche
-Assistentinnen und Assistenten berechtigt, in Zivil Ordnungsbussen zu erheben.
-3
-…*
-§ 10
-Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
-
 Aarau, 14. November 2007
 
 Regierungsrat Aargau
@@ -129,10 +112,6 @@ Landammann
 HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
-
-1)
-
-SR 311.0
 
 3
 
@@ -144,6 +123,25 @@ Beschluss
 23.06.2010
 23.06.2010
 07.03.2012
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
 
 4
 
@@ -152,63 +150,234 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.05.2012
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 7 Abs. 1bis
 Ingress
 § 9 Abs. 3
 Anhang 1
+§ 1 Abs. 1
+§ 1 Abs. 2
+§2
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§4
+§5
+§ 5 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 1bis
+§ 7 Abs. 2
+§8
+§ 9 Abs. 1
+§ 9 Abs. 2
+Anhang 1
+Anhang 2
 
 Änderung
 eingefügt
 geändert
 aufgehoben
 Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
-AGS 2008 S. 568
-AGS 2010/5-12
-AGS 2010/5-12
-AGS 2012/2-6
+2008 S. 568
+2010/5-12
+2010/5-12
+2012/2-06
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
 
 991.512
 
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2
+§2
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§4
+§5
+§ 5 Abs. 1
+§ 7 Abs. 1
 § 7 Abs. 1bis
+§ 7 Abs. 1bis
+§ 7 Abs. 2
+§8
+§ 9 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 3
 Anhang 1
+Anhang 1
+Anhang 2
 
 Beschluss
 23.06.2010
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
 19.11.2008
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
 23.06.2010
 07.03.2012
+13.11.2019
+13.11.2019
 
 Inkrafttreten
 01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2011
 01.05.2012
+01.01.2020
+01.01.2020
 
 Änderung
 geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 Inhalt geändert
+Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
-AGS 2010/5-12
-AGS 2008 S. 568
-AGS 2010/5-12
-AGS 2012/2-6
+2010/5-12
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2008 S. 568
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2019/7-17
+2010/5-12
+2012/2-06
+2019/7-17
+2019/7-17
 
 5
 
-SAR 991.512
+991.512
+Anhang 1 1 (Stand 1. Januar 2020)
 
-Anhang 1 1)
 (§ 6)
 Ordnungsbussenverfahren im kantonalen Strafrecht
 
@@ -234,10 +403,7 @@ Fr. 100.–
 
 Widerhandlungen gegen das Gesetz über das
 Gastgewerbe und den Kleinhandel mit alkoholhaltigen
-Getränken
-(Gastgewerbegesetz,
-GGG)
-vom
+Getränken (Gastgewerbegesetz, GGG) vom
 25. November 1997 4)
 
 2.1
@@ -255,10 +421,15 @@ Fr. 100.–
 2.3
 
 Verletzung der Anzeigepflicht gemäss § 6 Abs. 4 der Verordnung über das Gastgewerbe und den Kleinhandel mit
-alkoholhaltigen
-Getränken
-(Gastgewerbeverordnung,
+alkoholhaltigen Getränken (Gastgewerbeverordnung,
 GGV) vom 25. März 1998 5)
+
+Fr. 100.–
+
+2.4
+
+Verletzung der Pflicht zur Führung einer Gästekontrolle
+gemäss § 7 Abs. 1; pro Gast
 
 Fr. 100.–
 
@@ -269,7 +440,7 @@ Fr. 100.–
 4)
 5)
 
-Anhang zur Verordnung über das Ordnungsbussenverfahren (Ordnungsbussenverfahrenverordnung, OBVV) vom 14. November 2007 (SAR 991.512)
+Anhang 1 zur Verordnung über das Ordnungsbussenverfahren (Ordnungsbussenverfahrenverordnung, OBVV) vom 14. November 2007 (SAR 991.512)
 SAR 393.400
 SAR 393.411
 SAR 970.100
@@ -277,7 +448,7 @@ SAR 970.111
 
 1
 
-SAR 991.512
+991.512
 
 3.
 
@@ -288,41 +459,123 @@ vom 20. Januar 2009 1)
 
 Verletzung des Abgabeverbots gemäss § 37 Abs. 4
 
+4.
+
+Widerhandlungen gegen das Einführungsgesetz zur
+Bundesgesetzgebung über den Schutz von Umwelt und
+Gewässern (EG Umweltrecht, EG UWR) vom
+4. September 2007 2)
+Verletzung des Litteringverbots gemäss § 38 Abs. 1 lit. b bis Fr. 300.–
+
+4.1
+
 1)
+2
 
 2
 
 SAR 301.100
+SAR 781.200
 
 Fr. 100.–
-
-Anhang 2
 
 991.512
 
-Anhang 2
-(§ 8)
-Ordnungsbussenverfahren im Ausländerrecht
-1.
+1
+2
+3
+4
+5
 
-Widerhandlungen gegen das Bundesgesetz über die
-Ausländerinnen und Ausländer (AuG)
+5.
 
-1.1
+Widerhandlungen gegen das Gesetz über
+Raumentwicklung und Bauwesen (Baugesetz, BauG)
+vom 19. Januar 1993 1)
 
-Verletzung der Meldepflicht bei gewerbsmässiger
-Beherbergung durch Logisgeber gemäss Art. 16 AuG 1)
+5.1
 
-1)
+Verletzung des Campierverbots gemäss § 5 Abs. 2 des
+Dekrets über den Schutz der Reuss und ihrer Ufer
+unterhalb Bremgarten (Reussuferschutzdekret, RUD) vom
+17. März 1966 2)
 
 Fr. 100.–
 
-SR 142.20
+5.2
+
+Missachtung des Weggebots gemäss § 5a Abs. 2 RUD
+
+Fr. 100.–
+
+5.3
+
+Verletzung der Leinen- und Führpflicht gemäss § 5a Abs. 2
+RUD
+
+Fr. 100.–
+
+5.4
+
+Verletzung des Campierverbots gemäss § 2 Abs. 1 des
+Dekrets über den Schutz der Landschaft und die Nutzung
+im Gebiet der Reusstalsanierung (Reusstaldekret, RTD)
+vom 19. Januar 1982 3)
+
+Fr. 100.–
+
+5.5
+
+Missachtung des Weggebots gemäss § 5 Abs. 2 RTD in
+Verbindung mit § 1 Abs. 1 der Verordnung zum Dekret
+über den Schutz der Landschaft und die Nutzung im Gebiet
+der Reusstalsanierung (Reusstalverordnung, RTV) vom
+9. Mai 1983 4)
+
+Fr. 100.–
+
+5.6
+
+Verletzung der Leinen- und Führpflicht gemäss § 2 Abs. 3
+RTD in Verbindung mit § 1 Abs. 1 RTV
+
+Fr. 100.–
+
+5.7
+
+Missachtung des Weggebots gemäss § 4 Abs. 2 des
+Dekrets zum Schutze der Hallwilerseelandschaft
+(Hallwilerseeschutzdekret) vom 13. Mai 1986 5)
+
+Fr. 100.–
+
+5.8
+
+Missachtung des Betret- und Befahrverbots gemäss § 3
+Abs. 2 Hallwilerseeschutzdekret
+
+Fr. 100.–
+
+SAR 731.100
+SAR 761.520
+SAR 787.330
+SAR 787.331
+SAR 787.350
+
+3
+
+991.512
+
+5.9
 
 1
 
-991.512
+4
 
-2
+Missachten des Betret- und Befahrverbots gemäss § 6
+Abs. 2 des Dekrets über den Schutz des Klingnauer
+Stausees und seiner Umgebung vom 17. Mai 1988 1)
 
-Anhang 2
+SAR 761.560
+
+Fr. 100.–
