@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/81897/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf-layout"
 ---
@@ -193,15 +193,13 @@ Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweis
 
 <sup>3</sup> Bei verspäteten Gesuchen gilt das Antragsrecht als verwirkt.
 
-###### § 25 6. Erlass
-
-Erlassgesuche im Sinne von § 194 StG können nur die steuerpflichtigen Personen einreichen, nicht jedoch die Schuldner der steuerbaren Leistungen.
+###### § 25[^19]
 
 ###### § 26 7. Vollstreckung und Steuersicherung
 
 Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstreckungsverfahren und Steuersicherung gelten sinngemäss.
 
-###### § 27[^19] 8. Bezugsprovision
+###### § 27[^20] 8. Bezugsprovision
 
 <sup>1</sup> Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 2 Prozent des Steuerbetrags. Die kantonale Steuerverwaltung regelt die Modalitäten.
 
@@ -223,23 +221,23 @@ Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstre
 
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach bisherigem Recht besteuert.
 
-###### § 29a[^20] 1a. Übergangsbestimmung zur Änderung vom 10. Dezember 2013
+###### § 29a[^21] 1a. Übergangsbestimmung zur Änderung vom 10. Dezember 2013
 
 Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von § 29 analog mit Stichtag 31. Dezember 2013.
 
-###### § 29b[^21] 1b. Übergangsbestimmung zur Änderung vom 21. Oktober 2014
+###### § 29b[^22] 1b. Übergangsbestimmung zur Änderung vom 21. Oktober 2014
 
 Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von § 29 analog mit Stichtag 31. Dezember 2014.
 
 ###### § 30 2. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^22] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^23]
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^23] und ersetzt .24 die Verordnung über die Quellensteuer vom 20. Dezember 1994
 
 ###### § 31 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c) und vom 27. November 2018 (GS 25-34).
+[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c), vom 27. November 2018 (GS 25-34) und vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-66c).
 [^2]: SRSZ 172.200.
 [^3]: SR 642.11.
 [^4]: Fassung vom 15. Dezember 2009 (Abs. 2 neu).
@@ -254,11 +252,12 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^13]: Fassung vom 19. Dezember 2006.
 [^14]: Fassung vom 19. Dezember 2006.
 [^15]: Abs. 1 Bst. a und d in der Fassung vom 10. Dezember 2013.
-[^16]: Abs. 2 in der Fassung vom 10 Dezember 2013; Abs. 1 in der Fassung vom 21. Oktober 2014.
+[^16]: Abs. 2 in der Fassung vom 10. Dezember 2013; Abs. 1 in der Fassung vom 21. Oktober 2014.
 [^17]: Abs. 1 in der Fassung vom 19. Dezember 2006; Abs. 2 und 3 in der Fassung vom und Abs. 1a aufgehoben am 10. Dezember 2013.
 [^18]: Abs. 1 in der Fassung vom 19. Dezember 2006.
-[^19]: Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 2 in der Fassung vom 21. Oktober 2014; Abs. 1 in der Fassung vom 27. November 2018.
-[^20]: Neu eingefügt am 10. Dezember 2013.
-[^21]: Neu eingefügt am 21. Oktober 2014.
-[^22]: Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) und 27. November 2018 am 1. Januar 2019 (Abl 2018 2706) in Kraft getreten.
-[^23]: GS 18-523.
+[^19]: Aufgehoben am 10. Dezember 2019.
+[^20]: Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 2 in der Fassung vom 21. Oktober 2014; Abs. 1 in der Fassung vom 27. November 2018.
+[^21]: Neu eingefügt am 10. Dezember 2013.
+[^22]: Neu eingefügt am 21. Oktober 2014.
+[^23]: Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 27. November 2018 am 1. Januar 2019 (Abl 2018 2706) und vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001) in Kraft getreten.
+[^24]: GS 18-523.
