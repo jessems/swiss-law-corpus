@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.04"
 title: "Règlement relatif aux prestations complémentaires familiales"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/180069/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31906"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ J 4 25.04
 
 Tableau historique
 du 27 juin 2012
-(Entrée en vigueur : 1 er novembre 2012)
+(Entrée en vigueur : 1er novembre 2012)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les prestations complémentaires cantonales, du 25 octobre 1968 (ci-après : la loi),
@@ -90,6 +90,7 @@ le taux d'activité annualisé réalisé au cours des 6 mois qui précèdent la 
 vigueur d'un nouveau contrat de travail de durée déterminée, le taux est recalculé en application de l'alinéa 3.
 Art. 12 Taux d'activité des personnes considérées comme exerçant une activité lucrative
 1 Le taux d'activité des personnes considérées comme exerçant une activité lucrative, au sens de l'article 36A, alinéa 4, de la loi et de l'article 10 du présent règlement, correspond au
+
 taux d'activité réalisé immédiatement avant la perception des indemnités pour perte de gain.
 2 Lorsque le taux d'activité, déterminé selon l'alinéa 1, est inférieur aux normes fixées par l'article 36A, alinéa 4, de la loi, le taux moyen des 6 mois précédant la perception des
 indemnités pour perte de gain est pris en considération.
@@ -173,6 +174,7 @@ e) les frais d'animation parascolaire, y compris les repas, après réception de
 f) les camps de vacances, à concurrence de 500 francs par année et par enfant.
 2 Les frais mentionnés aux lettres a à d, de l'année civile en cours, sont pris en charge selon les tarifs de référence indiqués par les services compétents pour les prestations agréées.
 3 Un droit au remboursement n'existe que dans la mesure où ces frais ne sont pas pris en charge par une autre entité publique ou privée.
+
 4 Les frais doivent être présentés au service dans un délai de 6 mois à compter de la date de facturation. Pour les nouveaux dossiers, le délai commence à courir dès la notification de
 la première décision de prestations.
 Art. 23 Revenus et fortune déterminants dans le temps
@@ -182,7 +184,6 @@ b) les prestations périodiques en cours, telles que les allocations de logement
 les pensions alimentaires et contributions d'entretien;
 c) l'état de la fortune au 1 er janvier de l'année pour laquelle la prestation est versée.
 2 Pour les ayants droit dont la fortune et les revenus à prendre en compte peuvent être déterminés à l'aide d'une taxation fiscale, la période de calcul correspond à celle sur laquelle se
-
 fonde la dernière taxation fiscale, si aucune modification sensible de la situation économique de l'ayant droit n'est intervenue entretemps.
 Art. 24 Modification des prestations
 1 La prestation complémentaire annuelle doit être augmentée, réduite ou supprimée :
@@ -215,8 +216,8 @@ familiales au motif que les conditions de l'article 36A, alinéas 1, lettres c e
 4 L'Hospice général est compétent pour le versement des prestations d'aide sociale après la notification d'une décision mettant fin aux prestations complémentaires familiales au motif
 que les conditions de l'article 36A, alinéa 1, lettre b, ne sont plus réalisées.
 Art. 27 Prime d'assurance-maladie obligatoire des soins
-1 La part de l'excédent de dépenses, après déduction du subside défini selon l'article 11A du règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie, du
-15 décembre 1997, destinée à la couverture de la prime de l'assurance obligatoire des soins, est versée par le service au bénéficiaire.
+1 La part de l'excédent de dépenses, après déduction du subside défini selon l'article 11B du règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie, du
+15 décembre 1997, destinée à la couverture de la prime de l'assurance obligatoire des soins, est versée par le service au bénéficiaire.(5)
 2 Il incombe au bénéficiaire de payer la prime des personnes prises en compte dans le calcul des prestations délivrées par le service, sous déduction du subside mentionné à l'alinéa 1.
 En cas de primes impayées, il est mis fin aux prestations complémentaires familiales, y compris celles d'aide sociale dues en vertu de l'article 3, alinéa 2, lettre c, de la loi sur l'insertion
 et l'aide sociale individuelle, du 22 mars 2007.
@@ -254,14 +255,17 @@ Entrée en vigueur
 15.05.2014
 26.11.2014
 21.11.2018
+04.12.2019
 
 01.01.2013
 15.05.2014
 01.01.2015
 01.01.2019
+01.01.2020
 
 Modifications :
 1. n.t. : 20/1
 2. n.t. : rectification selon 7C/1, B 2 05 (6/1, 7)
 3. n.t. : 20/1
 4. n.t. : 20/1
+5. n.t. : 27/1
