@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/60900/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11521"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 711c
 Verordnung
 zum Schutz des Sempachersees und seiner Ufer
-vom 14. Februar 2003 (Stand 1. Januar 2014)
+vom 14. Februar 2003 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
@@ -83,7 +83,7 @@ vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Ver
 2
 
 Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon,
-Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald 2 zur Einsicht
+Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald2 zur Einsicht
 auf. *
 
 § 4
@@ -103,7 +103,7 @@ Die Wasserzone umfasst die gesamte Wasserfläche des Sees.
 
 2
 
-Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 19793.
+Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 17. Juni 20193. *
 3
 
 Es ist verboten, Gebiete mit Wasservegetation, wie Schilf, Binsen und Seerosen, zu befahren, diese Vegetation zu entfernen oder sonst wie zu zerstören.
@@ -134,8 +134,8 @@ Nr. 711c
 § 7
 
 Ruhezone A
-In der Ruhezone A für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten das
-ganze Jahr verboten.
+In der Ruhezone A für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten
+das ganze Jahr verboten.
 1
 
 2
@@ -216,7 +216,9 @@ Lärmschutzmassnahmen sowie Massnahmen zum Bau eines Rad-/Gehweges vorbehalten.
 4
 
 In der Uferschutzzone sind Einrichtungen für den Privatgebrauch gestattet (Tische,
-Sitzbänke, Cheminées, Spielgeräte und dergleichen), wenn sie zur Wasserzone einen Abstand von mindestens 8 m einhalten und sich in die Uferlandschaft eingliedern. Für kleine Grundstücke können Ausnahmen gestattet werden.
+Sitzbänke, Cheminées, Spielgeräte und dergleichen), wenn sie zur Wasserzone einen
+Abstand von mindestens 8 m einhalten und sich in die Uferlandschaft eingliedern. Für
+kleine Grundstücke können Ausnahmen gestattet werden.
 5
 
 Die Pflege von Gärten, die zu bewohnten Bauten gehören, ist gestattet, wobei ausser
@@ -234,7 +236,7 @@ den See.
 In der Landschaftsschutzzone ist der Gesamtcharakter der Seelandschaft zu wahren.
 Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume,
 Obstgärten, Bach- und Feldgehölze sollen in ihrer natürlichen Eigenart so weit wie möglich erhalten und gefördert werden. Die übrigen Funktionen der Landwirtschaftszone
-nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 4
+nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 19794
 bleiben erhalten.
 3
 
@@ -284,8 +286,8 @@ Für die Pflanzung von Ufergehölzen, Hecken, Lebhägen oder Einzelbäumen sind 
 
 Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 1
-In der Reservat-, in der Naturschutz- und in der Uferschutzzone sind Vorkehrungen und
-Nutzungen verboten, die den Schutzzielen entgegenstehen.
+In der Reservat-, in der Naturschutz- und in der Uferschutzzone sind Vorkehrungen
+und Nutzungen verboten, die den Schutzzielen entgegenstehen.
 2
 
 In diesen Zonen ist insbesondere Folgendes verboten: (x: in der entsprechenden Zone
@@ -370,9 +372,10 @@ zu reiten
 zu campieren oder
 x
 zu zelten, d.h.
-Wohnwagen, Wohnmobile, Zelte oder
-dergleichen aufzustellen, einzurichten
-oder zu nutzen
+Wohnwagen,
+Wohnmobile, Zelte
+oder dergleichen
+aufzustellen, einzurichten oder zu nutzen
 Feuer zu machen
 x
 Boote und
@@ -517,28 +520,26 @@ Ausnahmen von den Zonenvorschriften können bewilligt werden,
 a.
 im Interesse der Schutzziele oder
 b.
-wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
-werden.
+wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 2
-Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 18
+Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 199918
 und die Artikel 24 ff. RPG.
 1
 
 § 20
 
 Zuständigkeit
-
-1
-
 Zuständig ist
 a.
-für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raum
-und Wirtschaft19 gemäss § 58 der Planungs- und Bauverordnung vom 27. November 200120,
+für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle
+Raum und Wirtschaft19 gemäss § 58 der Planungs- und Bauverordnung vom 27.
+November 200120,
 b.
 für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 2
 Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 196621 entscheidet die Dienststelle
 Landwirtschaft und Wald.
+1
 
 18
 19
@@ -575,7 +576,7 @@ Wer die Vorschriften der §§ 5 Absatz 3, 7, 8, 10 Absatz 3, 14, 15 Absätze 2 u
 
 Aufhebung eines Erlasses
 
-Die Verordnung zum Schutze des Sempachersees und seiner Ufer vom 20. Juli 1964 23
+Die Verordnung zum Schutze des Sempachersees und seiner Ufer vom 20. Juli 196423
 wird aufgehoben.
 1
 
@@ -600,22 +601,26 @@ Element
 Erlass
 § 3 Abs. 1
 § 3 Abs. 2
+§ 5 Abs. 2
 § 21 Abs. 1
 
 Beschlussdatum
 14.02.2003
 23.02.2010
 11.12.2007
+15.10.2019
 12.12.2006
 
 Inkrafttreten
 01.04.2003
 01.03.2010
 01.01.2008
+01.01.2020
 01.01.2007
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -624,6 +629,7 @@ Fundstelle G
 G 2003 13
 G 2010 37
 G 2007 445
+G 2019-044
 G 2006 451
 
 12
@@ -636,21 +642,25 @@ Beschlussdatum
 12.12.2006
 11.12.2007
 23.02.2010
+15.10.2019
 
 Inkrafttreten
 01.04.2003
 01.01.2007
 01.01.2008
 01.03.2010
+01.01.2020
 
 Element
 Erlass
 § 21 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 1
+§ 5 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -660,3 +670,4 @@ G 2003 13
 G 2006 451
 G 2007 445
 G 2010 37
+G 2019-044
