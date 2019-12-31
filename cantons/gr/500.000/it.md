@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz zum Schutz der Gesundheit im Kanton Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45939/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244969/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla tutela della salute nel Cantone dei Grigioni
 (Legge sanitaria)
-del 2 settembre 2016 (stato 1 gennaio 2018)
+del 2 settembre 2016 (stato 1 gennaio 2020)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 87 e 31 cpv. 1 della Costituzione cantonale2),
@@ -85,13 +85,13 @@ c)
 titolare dell'autorizzazione: persona in possesso di un'autorizzazione per l'esercizio della professione rispettivamente proprietario o ente responsabile con
 autorizzazione d'esercizio;
 d)
-paziente: persona malata, ferita, bisognosa di cure o sana che fa ricorso a pre stazioni di un professionista della salute o di un'azienda del settore sanitario;
+paziente: persona malata, ferita, bisognosa di cure o sana che fa ricorso a prestazioni di un professionista della salute o di un'azienda del settore sanitario;
 e)
 ausiliario: persona che nel quadro della propria attività presso un professionista della salute o un'azienda del settore sanitario può venire a conoscenza di
 dati personali;
 f)
 familiari: coniugi, partner, parenti e affini in linea diretta, fidanzati, fratelli o
-sorelle e i rispettivi coniugi o partner, fratelli o sorelle del coniuge o del part ner, genitori adottivi, fratelli adottivi, figli adottivi, genitori affilianti e figli affiliati, nonché persone che vivono nella stessa economia domestica.
+sorelle e i rispettivi coniugi o partner, fratelli o sorelle del coniuge o del partner, genitori adottivi, fratelli adottivi, figli adottivi, genitori affilianti e figli affiliati, nonché persone che vivono nella stessa economia domestica.
 
 2. Competenze
 Art. 5
@@ -215,7 +215,7 @@ Protezione dei non fumatori
 Limitatamente a luoghi definiti all'aperto, i comuni possono abrogare il divieto di
 fumo secondo il capoverso 1 in occasione di manifestazioni ed eventi che si rivolgono prevalentemente ad adulti nonché in scuole con un'offerta di formazione esclusivamente post-obbligatoria.
 3
-Le strutture per fumatori conformemente all'articolo 3 della legge federale concernente la protezione contro il fumo passivo1) non sono ammesse.
+Le strutture per fumatori conformemente all'articolo 3 della legge federale concernente la protezione contro il fumo passivo4) non sono ammesse.
 
 4. Autorizzazioni di polizia sanitaria
 4.1. DISPOSIZIONI GENERALI
@@ -231,7 +231,7 @@ Vigilanza
 1
 L'Ufficio vigila sul rispetto delle condizioni d'autorizzazione nonché degli obblighi
 dei professionisti della salute e delle aziende del settore sanitario. Esso effettua controlli e adotta le misure necessarie.
-1)
+4)
 
 4
 
@@ -243,8 +243,8 @@ RS 818.31
 I controlli ordinari vengono svolti su appuntamento. A tale scopo l'Ufficio o terzi
 da esso incaricati devono poter accedere ai locali, alle attrezzature e alle registrazioni e devono essere fornite loro le informazioni necessarie.
 3
-Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte,
-come pure in caso di violazione degli obblighi professionali o d'esercizio oppure delle prescrizioni stabilite dalla legislazione della Confederazione o del Cantone in materia, la persona o l'azienda oggetto dei sospetti deve concedere in ogni momento e
+Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte, come pure in caso di violazione degli obblighi professionali o d'esercizio oppure delle
+prescrizioni stabilite dalla legislazione della Confederazione o del Cantone in materia, la persona o l'azienda oggetto dei sospetti deve concedere in ogni momento e
 senza preavviso all'Ufficio o a terzi da esso incaricati l'accesso ai locali, alle attrezzature e alle registrazioni. Esso può disporre il sequestro di atti od oggetti.
 Art. 12
 Revoca dell'autorizzazione
@@ -348,7 +348,7 @@ dispone di un diploma federale o di un diploma riconosciuto in tutta la Svizzera
 attestato federale di capacità, di un certificato di capacità riconosciuto in tutta
 la Svizzera o di un attestato professionale federale;
 b)
-è degno di fiducia e offre la garanzia, dal profilo fisico e psichico, di un esercizio ineccepibile della professione;
+è degno di fiducia e offre la garanzia, dal profilo fisico e psichico, di un eser cizio ineccepibile della professione;
 c)
 dispone delle necessarie conoscenze di una lingua ufficiale del Cantone.
 2
@@ -462,7 +462,7 @@ Art. 23
 5. Condizione supplementare per servizi di cura e assistenza a domicilio
 1
 L'autorizzazione d'esercizio viene rilasciata al proprietario o all'ente responsabile di
-un servizio di cura e assistenza a domicilio se è stata designata la persona responsa bile delle cure. Questa persona deve disporre della corrispondente autorizzazione
+un servizio di cura e assistenza a domicilio se è stata designata la persona responsabile delle cure. Questa persona deve disporre della corrispondente autorizzazione
 all'esercizio della professione. Un cambio della persona responsabile deve essere notificato all'Ufficio.
 
 8
@@ -480,7 +480,7 @@ all'esercizio della professione di medico. Un cambio della persona responsabile 
 b)
 è garantita la libera scelta del medico e dell'ospedale.
 2
-Le aziende che trasportano a scopo professionale malati e infortunati le cui funzio ni vitali non sono pregiudicate sono esentate dall'obbligo di adempiere la condizione
+Le aziende che trasportano a scopo professionale malati e infortunati le cui funzioni vitali non sono pregiudicate sono esentate dall'obbligo di adempiere la condizione
 di cui al capoverso 1 lettera a.
 Art. 25
 Estinzione dell'autorizzazione
@@ -545,9 +545,9 @@ La cartella sanitaria deve essere conservata per almeno dieci anni a contare dal
 conclusione dell'ultimo trattamento, sempre che non venga consegnata al paziente
 prima di questo termine.
 4
-Il titolare dell'autorizzazione fa in modo che la cartella sanitaria rimanga accessibi le al rispettivo paziente nel rispetto del segreto professionale anche dopo il suo decesso o dopo la cessazione dell'esercizio della professione o dell'attività dell'azienda.
+Il titolare dell'autorizzazione fa in modo che la cartella sanitaria rimanga accessibile al rispettivo paziente nel rispetto del segreto professionale anche dopo il suo decesso o dopo la cessazione dell'esercizio della professione o dell'attività dell'azienda.
 5
-Se il titolare dell'autorizzazione decede o se un'azienda viene chiusa, le cartelle sa nitarie possono essere consegnate per la conservazione all'Ufficio, dietro pagamento
+Se il titolare dell'autorizzazione decede o se un'azienda viene chiusa, le cartelle sanitarie possono essere consegnate per la conservazione all'Ufficio, dietro pagamento
 di un emolumento. L'emolumento va a carico della massa successoria della persona
 defunta o dell'azienda.
 6
@@ -570,17 +570,17 @@ Art. 31
 Trattamento di persone incapaci di discernimento
 1
 La gestione di pazienti incapaci di discernimento si conforma alle disposizioni in
-materia del Codice civile svizzero1).
+materia del Codice civile svizzero5).
 Art. 32
 Autopsia
 1
 Un'autopsia può essere effettuata se è dato il consenso del defunto o se in sua vece
 prestano il loro consenso le persone con diritto di rappresentanza conformemente al
-Codice civile svizzero2).
+Codice civile svizzero6).
 2
 Sono fatte salve la disposizione da parte dell'autorità in caso di sospetto di malattia
 trasmissibile dell'essere umano nonché l'autopsia secondo le norme del Codice di
-procedura penale3) e dei suoi atti legislativi accessori.
+procedura penale7) e dei suoi atti legislativi accessori.
 Art. 33
 Annuncio e pubblicità
 1
@@ -595,10 +595,9 @@ Obblighi nei confronti dell'autorità di vigilanza
 Durante lo svolgimento dei controlli ordinari, i titolari dell'autorizzazione e i professionisti della salute devono concedere all'Ufficio o a terzi da esso incaricati
 l'accesso ai locali, alle attrezzature e alle registrazioni e devono fornire loro le informazioni necessarie.
 2
-Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte,
-come pure in caso di violazione degli obblighi professionali o d'esercizio oppure delle prescrizioni stabilite dalla legislazione della Confederazione o del Cantone in materia, devono concedere in ogni momento e senza preavviso all'Ufficio o a terzi da
-esso incaricati l'accesso ai locali, alle attrezzature e alle registrazioni, nonché fornire
-le informazioni necessarie.
+Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte, come pure in caso di violazione degli obblighi professionali o d'esercizio oppure delle
+prescrizioni stabilite dalla legislazione della Confederazione o del Cantone in materia, devono concedere in ogni momento e senza preavviso all'Ufficio o a terzi da esso incaricati l'accesso ai locali, alle attrezzature e alle registrazioni, nonché fornire le
+informazioni necessarie.
 Art. 35
 Assunzione di collaboratori
 1
@@ -611,9 +610,9 @@ ai quali in un Cantone o in un altro Paese è stata revocata l'autorizzazione
 all'esercizio della professione;
 c)
 contro i quali è stato pronunciato un divieto di esercitare la professione.
-1)
-2)
-3)
+5)
+6)
+7)
 
 RS 210
 RS 210
@@ -667,15 +666,14 @@ Gli obblighi professionali relativi a professioni disciplinate dalla legislazion
 professioni sanitarie si conformano alle disposizioni contenute in questi atti normativi.
 4
 Il Governo stabilisce la durata e l'entità del perfezionamento professionale specifico.
-
+5
+Esso può delegare al rispettivo ordine professionale il controllo dell'adempimento
+del perfezionamento professionale prescritto.
 12
 
 500.000
-5
-
-Esso può delegare al rispettivo ordine professionale il controllo dell'adempimento
-del perfezionamento professionale prescritto.
 6
+
 I medici e i dentisti sono tenuti a trattare pazienti bisognosi di assistenza pubblica.
 Salvo in casi di emergenza, prima dell'inizio del trattamento devono richiedere una
 garanzia di assunzione delle spese al comune competente per l'assistenza. In assenza
@@ -718,6 +716,7 @@ oppure la cartella anamnestica dell'imputato allo scopo di chiarire se sia stato
 4
 L'Ufficio è competente per la liberazione dal segreto professionale, nei casi in cui il
 paziente stesso non abbia fornito tale consenso.
+
 13
 
 500.000
@@ -813,9 +812,7 @@ Assistenza spirituale
 1
 I pazienti e gli ospiti di case di cura hanno diritto a un'adeguata assistenza spiritua le da parte delle Chiese riconosciute dal Cantone.
 2
-Su domanda degli assistenti spirituali, gli ospedali, le cliniche e le case di cura
-sono autorizzati a comunicare loro il nome e l'indirizzo degli aderenti alla loro confessione, se dopo essere stati informati in merito i pazienti o gli ospiti non si sono
-opposti a tale comunicazione di dati.
+Su domanda degli assistenti spirituali, gli ospedali, le cliniche e le case di cura sono autorizzati a comunicare loro il nome e l'indirizzo degli aderenti alla loro confessione, se dopo essere stati informati in merito i pazienti o gli ospiti non si sono opposti a tale comunicazione di dati.
 Art. 50
 Cure palliative
 1
@@ -848,8 +845,8 @@ Esso può concedere contributi alle spese di campagne di vaccinazione contro mal
 Art. 53
 Obbligo di vaccinazione
 1
-Il Governo può dichiarare obbligatorie vaccinazioni secondo l'articolo 22 della legge federale sulla lotta contro le malattie trasmissibili dell'essere umano 1).
-1)
+Il Governo può dichiarare obbligatorie vaccinazioni secondo l'articolo 22 della legge federale sulla lotta contro le malattie trasmissibili dell'essere umano 8).
+8)
 
 16
 
@@ -870,7 +867,7 @@ Art. 55
 Termine di attesa
 1
 Le inumazioni e le cremazioni possono avvenire al più presto dopo l'accertamento
-del decesso da parte di un medico ammesso all'esercizio della professione in Svizzera. Il raffreddamento della salma deve essere garantito fino al momento della sepol tura.
+del decesso da parte di un medico ammesso all'esercizio della professione in Svizzera. Il raffreddamento della salma deve essere garantito fino al momento della sepoltura.
 2
 Il certificato medico di morte vale quale autorizzazione di sepoltura. Sono fatti salvi i casi di sepoltura urgente per motivi di polizia sanitaria.
 Art. 56
@@ -1008,8 +1005,7 @@ b)
 il divieto di esercitare un'attività non ammessa senza autorizzazione
 (art. 14 cpv. 1).
 3
-Esso punisce i professionisti della salute con una multa fino a 20 000 franchi in
-caso di infrazioni riguardanti:
+Esso punisce i professionisti della salute con una multa fino a 20 000 franchi in caso di infrazioni riguardanti:
 a)
 l'obbligo di indirizzare a un medico la persona trattata (art. 14 cpv. 2);
 b)
@@ -1062,7 +1058,7 @@ l)
 l'obbligo di custodia e di protezione (art. 40);
 m) l'obbligo di ammettere malati e feriti 24 ore su 24 (art. 41);
 n)
-l'obbligo di indicare il numero di chiamata del servizio di coordinamento cen trale (art. 42);
+l'obbligo di indicare il numero di chiamata del servizio di coordinamento centrale (art. 42);
 o)
 l'obbligo di collaborazione nella prevenzione e nella lotta contro malattie trasmissibili dell'essere umano (art. 54).
 5
@@ -1081,14 +1077,25 @@ c)
 sepolture (art. 55 e 56).
 2
 Infrazioni contro gli articoli 8 e 9 nonché contro le disposizioni concernenti le sepolture (art. 55 e 56) sono punite con la multa fino a 20 000 franchi.
+3
+I comuni sono competenti per la riscossione di multe disciplinari secondo quanto
+previsto dalla legislazione federale in materia di multe disciplinari9). *
+9)
+
+20
+
+RS 741.03; 741.031
+
+500.000
+4
+
+La procedura si conforma alla legge federale sulle multe disciplinari10). *
+
 Art. 66
 Controversie risultanti dal rapporto terapeutico
 1
 Controversie di diritto patrimoniale risultanti dal rapporto terapeutico tra paziente e
 aziende del settore sanitario sono giudicate dal giudice civile.
-20
-
-500.000
 Art. 67
 Prelievo di tessuti e cellule
 1
@@ -1096,7 +1103,7 @@ L'ammissibilità del prelievo di tessuti e cellule rigenerabili da persone incap
 discernimento o minorenni è giudicata, quale autorità indipendente, dal presidente
 del tribunale regionale del rispettivo luogo di domicilio.
 2
-Per la procedura di cui al capoverso 1 fanno stato le disposizioni del Codice di diritto processuale civile svizzero1) concernenti la procedura sommaria.
+Per la procedura di cui al capoverso 1 fanno stato le disposizioni del Codice di diritto processuale civile svizzero11) concernenti la procedura sommaria.
 
 11. Disposizioni finali
 Art. 68
@@ -1111,10 +1118,12 @@ Le autorizzazioni rilasciate a ospedali pubblici e cliniche rimangono valide per
 Art. 69
 Procedimenti pendenti
 1
-A procedimenti disciplinari e penali pendenti al momento dell'entrata in vigore del la presente legge si applica il diritto previgente.
+A procedimenti disciplinari e penali pendenti al momento dell'entrata in vigore della presente legge si applica il diritto previgente.
 
-1)
+10)
+11)
 
+RS 741.03
 RS 272
 
 21
@@ -1124,37 +1133,57 @@ RS 272
 Tabella modifiche - Secondo decisione
 Decisione
 02.09.2016
+31.08.2018
+31.08.2018
 
 22
 
 Entrata in vigore
 01.01.2018
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
+Art. 65 cpv. 3
+Art. 65 cpv. 4
 
 Cambiamento
 prima versione
+introduzione
+introduzione
 
 Rimando AGS
 2017-023
+2019-029
+2019-029
 
 500.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 65 cpv. 3
+Art. 65 cpv. 4
 
 Decisione
 02.09.2016
+31.08.2018
+31.08.2018
 
 Entrata in vigore
 01.01.2018
+01.01.2020
+01.01.2020
 
 Cambiamento
 prima versione
+introduzione
+introduzione
 
 Rimando AGS
 2017-023
+2019-029
+2019-029
 
 23

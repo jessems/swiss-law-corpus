@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz zum Schutz der Gesundheit im Kanton Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45939/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244969/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Lescha davart la protecziun da la sanadad en il chantun
 Grischun (lescha da sanadad)
-dals 02-09-2016 (versiun dals 01-01-2018)
+dals 02-09-2016 (versiun dals 01-01-2020)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 87 e 31 al. 1 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 17 da matg 2016 3),
+suenter avair gì invista da la missiva da la regenza dals 17 da matg 20163),
 concluda:
 
 1. Disposiziuns generalas
@@ -49,6 +49,8 @@ g)
 ils dretgs e las obligaziuns da las pazientas e dals pazients;
 h)
 il cumbat cunter malsognas transmissiblas da l'uman;
+i)
+ils fatgs da sepultura;
 1)
 2)
 3)
@@ -62,10 +64,8 @@ pagina 109
 1
 
 500.000
-i)
 j)
 
-ils fatgs da sepultura;
 las mesiras da la polizia da sanadad e la giurisdicziun.
 
 Art. 2
@@ -119,6 +119,7 @@ promover la sanadad e la prevenziun, uschenavant ch'el vegn designà sco
 cumpetent per quai en questa lescha;
 b)
 cussegliar mammas e babs;
+
 2
 
 500.000
@@ -238,7 +239,7 @@ stabiliments da scola che han sulettamain ina purschida da furmaziun
 postobligatorica – en lieus definids a l'extern dal stabiliment da scola.
 3
 Manaschis per fimadras e fimaders tenor l'artitgel 3 da la lescha federala davart la
-protecziun cunter il fimar passiv1) n'èn betg admess.
+protecziun cunter il fimar passiv4) n'èn betg admess.
 
 4. Permissiuns da la polizia da sanadad
 4.1. DISPOSIZIUNS GENERALAS
@@ -247,7 +248,7 @@ Concessiun da la permissiun
 1
 Las permissiuns vegnan concedidas da l'uffizi cumpetent (uffizi).
 
-1)
+4)
 
 4
 
@@ -558,6 +559,7 @@ Stop da recepziun
 En cas che las prescripziuns da la regenza areguard las localitads, la gestiun u il
 persunal na vegnan betg ademplidas po l'uffizi decretar envers purschidas
 staziunaras in stop da recepziun empè da la privaziun da la permissiun.
+
 9
 
 500.000
@@ -627,8 +629,8 @@ er suenter la mort da la titulara u dal titular respectivamain suenter ch'ella u
 smess la professiun ubain suenter ch'il manaschi è vegnì serrà.
 5
 Sch'ina titulara u in titular da la permissiun mora u sch'il manaschi vegn serrà, po la
-documentaziun vegnir surdada cunter ina taxa a l'uffizi per la tegnair en salv. La taxa
-sto vegnir pajada tras l'ierta da la persuna defuncta u tras il manaschi.
+documentaziun vegnir surdada cunter ina taxa a l'uffizi per la tegnair en salv. La
+taxa sto vegnir pajada tras l'ierta da la persuna defuncta u tras il manaschi.
 6
 La taxa per tegnair en salv ina documentaziun importa en cas da:
 a)
@@ -646,17 +648,17 @@ Art. 31
 Tractament da persunas che n'èn betg ablas da giuditgar
 1
 Las relaziuns cun pazientas e pazients che n'èn betg abels da giuditgar sa drizza
-tenor las disposiziuns respectivas dal cudesch civil svizzer 1).
+tenor las disposiziuns respectivas dal cudesch civil svizzer5).
 Art. 32
 Obducziun
 1
 In'obducziun dastga vegnir fatga, sch'il consentiment da la persuna defuncta è
 avant maun u sche las persunas che han il dretg da represchentanza tenor il cudesch
-civil svizzer2) approveschan in'obducziun en num da la persuna defuncta.
+civil svizzer6) approveschan in'obducziun en num da la persuna defuncta.
 2
 Resalvada resta l'ordinaziun d'ina autoritad en cas d'in suspect ch'i sa tractia d'ina
 malsogna transmissibla da l'uman sco er l'obducziun tenor las prescripziuns dal
-cudesch da procedura penala3) e da ses relaschs accessorics.
+cudesch da procedura penala7) e da ses relaschs accessorics.
 Art. 33
 Annunzia e reclama
 1
@@ -668,9 +670,9 @@ guariziun.
 I dastgan vegnir duvrads mo las designaziuns professiunalas ed ils titels ch'èn
 renconuschids dal dretg federal.
 
-1)
-2)
-3)
+5)
+6)
+7)
 
 CS 210
 CS 210
@@ -783,6 +785,7 @@ Medias e medis sco er dentistas e dentists che adempleschan las premissas per
 obtegnair la permissiun per pratitgar la professiun e che pratitgeschan en il chantun
 èn obligads da sa participar al servetsch d'urgenza regiunal da l'organisaziun
 professiunala chantunala tenor las reglas da quella.
+
 13
 
 500.000
@@ -870,10 +873,10 @@ uschia, ch'el tegna quint da la structura geografica dal chantun, e reglar ils d
 las obligaziuns da las medias e dals medis respectivamain da las dentistas e dals
 dentists che resultan dal servetsch d'urgenza.
 2
-L'organisaziun dal servetsch d'urgenza regiunal ed ils dretgs e las obligaziuns da las
-medias e dals medis respectivamain da las dentistas e dals dentists che resultan en il
-rom dal servetsch d'urgenza ston vegnir reglads da las organisaziuns professiunalas
-chantunalas en enclegientscha cun il departament.
+L'organisaziun dal servetsch d'urgenza regiunal ed ils dretgs e las obligaziuns da
+las medias e dals medis respectivamain da las dentistas e dals dentists che resultan
+en il rom dal servetsch d'urgenza ston vegnir reglads da las organisaziuns
+professiunalas chantunalas en enclegientscha cun il departament.
 3
 La regenza po concluder cun las organisaziuns professiunalas chantunalas
 cunvegnas da prestaziun davart il servetsch d'urgenza.
@@ -954,9 +957,6 @@ Umans incurablamain malsauns ed umans muribunds han il dretg d'ina tgira
 cumplessiva tenor ils princips da la medischina palliativa, da la tgira palliativa e da
 l'accumpagnament palliativ.
 
-17
-
-500.000
 7.2. OBLIGAZIUNS
 Art. 51
 Cooperaziun
@@ -989,7 +989,7 @@ Art. 53
 Obligatori da vaccinar
 1
 La regenza po declerar sco obligatoricas vaccinaziuns tenor l'artitgel 22 da la
-lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman 1).
+lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman8).
 Art. 54
 Obligaziun da cooperar
 1
@@ -999,12 +999,11 @@ l'uman.
 2
 El po surpigliar ils custs e las perditas d'entradas che l'obligaziun da cooperar
 chaschuna als manaschis sco er a las persunas spezialisadas dal sectur da sanadad.
-
-1)
-
-18
+8)
 
 CS 818.101
+
+17
 
 500.000
 9. Fatgs da sepultura
@@ -1061,7 +1060,7 @@ Las professiuns regladas en la legislaziun federala davart las professiuns medic
 universitaras, davart las professiuns psicologicas e davart las professiuns da sanadad
 èn suttamessas a las proceduras disciplinaras ch'èn cuntegnidas en questa.
 
-19
+18
 
 500.000
 Art. 58
@@ -1124,7 +1123,8 @@ a)
 ellas han fatg sbagls professiunals gravants;
 b)
 ellas pericliteschan cun lur activitad la sanadad da lur pazientas e pazients;
-20
+
+19
 
 500.000
 c)
@@ -1189,7 +1189,7 @@ g)
 il scumond da duvrar numers da servetschs cun valur agiuntada per lur numers
 d'urgenza (art. 45);
 
-21
+20
 
 500.000
 h)
@@ -1252,16 +1252,26 @@ ils fatgs da sepultura (art. 55 e 56).
 2
 Cuntravenziuns cunter ils artitgels 8 e 9 sco er cunter las disposiziuns davart ils
 fatgs da sepultura (art. 55 e 56) vegnan chastiadas cun ina multa fin 20 000 francs.
+3
+Las vischnancas èn cumpetentas per incassar multas disciplinaras tenor la
+legislaziun federala davart las multas disciplinaras9). *
+4
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras10). *
+9)
+10)
+
+CS 741.03; 741.031
+CS 741.03
+
+21
+
+500.000
 Art. 66
 Dispitas or da la relaziun da tractament
 1
 Dispitas da dretg da facultad che resultan d'in tractament tranter las pazientas ed ils
 pazients ed ils manaschis dal sectur da sanadad vegnan giuditgadas da la dretgira
 civila.
-
-22
-
-500.000
 Art. 67
 Prelevaziun da tessids e da cellas
 1
@@ -1271,7 +1281,7 @@ domicil da questas persunas, sch'igl è admissibel da prelevar tessids regenerab
 cellas regenerablas da questas persunas.
 2
 Per la procedura tenor l'alinea 1 valan las disposiziuns dal cudesch da procedura
-civila svizzer1) davart la procedura summarica.
+civila svizzer11) davart la procedura summarica.
 
 11. Disposiziuns finalas
 Art. 68
@@ -1291,48 +1301,68 @@ Proceduras pendentas
 Per proceduras disciplinaras e penalas ch'èn pendentas, cur che questa lescha entra
 en vigur, vegn applitgà il dretg vertent.
 
-1)
+11)
+
+22
 
 CS 272
-
-23
 
 500.000
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 02-09-2016
-
-24
+31-08-2018
+31-08-2018
 
 Entrada en vigur
 01-01-2018
+01-01-2020
+01-01-2020
 
 Element
 relasch
+Art. 65 al. 3
+Art. 65 al. 4
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-023
+2019-029
+2019-029
+
+23
 
 500.000
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 65 al. 3
+Art. 65 al. 4
+
+24
 
 Conclus
 02-09-2016
+31-08-2018
+31-08-2018
 
 Entrada en vigur
 01-01-2018
+01-01-2020
+01-01-2020
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-023
-
-25
+2019-029
+2019-029
