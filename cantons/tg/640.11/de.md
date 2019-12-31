@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1569/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1730/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
 (StV)
 
-vom 10.11.1992 (Stand 01.01.2019)
+vom 10.11.1992 (Stand 01.01.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -40,13 +40,15 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 1c \* Ausschluss der Sozialabzüge
 
-<sup>1</sup> Sozialabzüge gemäss den §§ 36 und 53 des Gesetzes sind nicht zulässig.
+<sup>1</sup> Sozialabzüge gemäss § 36 und § 53 des Gesetzes sind nicht zulässig.
 
 ###### § 1d \* Anwendbare Tarife; Satzbestimmung
 
 <sup>1</sup> Die jährliche Steuer nach dem Aufwand wird nach dem ordentlichen Einkommenssteuertarif gemäss § 37 beziehungsweise Vermögenssteuertarif § 54 des Gesetzes berechnet.
 
 <sup>2</sup> Das nicht unter § 17a Absatz 6 Ziffern 1 bis 6 des Gesetzes fallende Einkommen und Vermögen des Steuerpflichtigen bleibt in Abweichung von § 10 Absatz 1 des Gesetzes auch für die Festsetzung des Steuersatzes ausser Betracht. \*
+
+<sup>3</sup> Steuergutschriften gemäss § 188a Absatz 2 des Gesetzes sind im geschuldeten Steuerbetrag eingeschlossen. \*
 
 ###### § 1e \* Modifizierte Besteuerung
 
@@ -113,6 +115,32 @@ vom 10.11.1992 (Stand 01.01.2019)
 - 4. die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
 - 5. private Aufwendungen wie Heizungskosten, Energieverbrauch, Wasserzins, Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren.
 
+###### § 7a \* Rückbaukosten im Hinblick auf den Ersatzneubau
+
+<sup>1</sup> Als abziehbare Rückbaukosten im Hinblick auf den Ersatzneubau gelten die Kosten der Demontage von Installationen, des Abbruchs des vorbestehenden Gebäudes sowie des Abtransports und der Entsorgung des Bauabfalls.
+
+<sup>2</sup> Nicht abziehbar sind insbesondere die Kosten von Altlastensanierungen des Bodens und von Geländeverschiebungen, Rodungen, Planierungsarbeiten sowie Aushubarbeiten im Hinblick auf den Ersatzneubau.
+
+<sup>3</sup> Die steuerpflichtige Person hat der zuständigen Steuerbehörde die abziehbaren Kosten, gegliedert nach Demontage-, Abbruch-, Abtransport- und Entsorgungskosten, in einer separaten Abrechnung auszuweisen.
+
+<sup>4</sup> Rückbaukosten sind nur insoweit abziehbar, als der Ersatzneubau durch dieselbe steuerpflichtige Person vorgenommen wird.
+
+###### § 7b \* Ersatzneubau
+
+<sup>1</sup> Als Ersatzneubau gilt ein Bau, der nach Abschluss des Rückbaus eines Wohngebäudes oder eines gemischt genutzten Gebäudes innert angemessener Frist auf dem gleichen Grundstück errichtet wird und eine gleichartige Nutzung aufweist.
+
+###### § 7c \* Auf die beiden nachfolgenden Steuerperioden übertragbare Kosten
+
+<sup>1</sup> Können die dem Energiesparen und dem Umweltschutz dienenden Investitionskosten oder die Rückbaukosten im Hinblick auf den Ersatzneubau im Jahr der angefallenen Aufwendungen nicht vollständig steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
+
+<sup>2</sup> Können die übertragenen Kosten auch in dieser Steuerperiode nicht vollständig steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
+
+<sup>3</sup> Der Übertrag erfolgt, sofern das Reineinkommen negativ ist.
+
+<sup>4</sup> Werden Kosten auf eine folgende Steuerperiode übertragen, so kann auch in dieser Steuerperiode kein Pauschalabzug geltend gemacht werden.
+
+<sup>5</sup> Erfolgt nach Vornahme des Ersatzneubaus ein Wohnsitzwechsel innerhalb der Schweiz oder eine Eigentumsübertragung der Liegenschaft, so behält die steuerpflichtige Person das Recht, die verbleibenden übertragbaren Kosten abzuziehen. Dies gilt auch bei Wegzug ins Ausland, wenn die Liegenschaft im Eigentum der steuerpflichtigen Person verbleibt.
+
 ###### § 8 \* Liegenschaftenaufwand nach Erwerb
 
 <sup>1</sup> Aufwendungen für die Instandstellung einer Liegenschaft nach dem Erwerb stellen abzugsfähige Unterhaltskosten dar, soweit ihnen kein wertvermehrender Charakter zukommt.
@@ -126,7 +154,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 - 1. \* für Gebäude, die am Ende der Steuerperiode bis zu zehn Jahre alt sind, 10 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes;
 - 2. für mehr als zehn Jahre alte Gebäude 20 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes.
 
-<sup>3</sup> Im Pauschalabzug sind die Unterhaltskosten, die Ausgaben für Energiesparen und Umweltschutz, Versicherungsprämien, denkmalpflegerische Aufwendungen und ähnliches sowie die Liegenschaftensteuer inbegriffen.
+<sup>3</sup> Im Pauschalabzug sind die Kosten für den Unterhalt, die Instandstellung von neu erworbenen Liegenschaften, die Verwaltung durch Dritte, die Investitionen, die dem Energiesparen und dem Umweltschutz dienen, die Rückbaukosten im Hinblick auf den Ersatzneubau, die Versicherungsprämien, die Denkmalpflege sowie die Liegenschaftensteuer inbegriffen. \*
 
 ###### § 10 Ausschluss der Pauschalierung
 
@@ -134,11 +162,11 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 - 1. bei Liegenschaften des Geschäftsvermögens;
 - 2. bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden;
-- 3. bei Liegenschaften, deren Bruttomietertrag Fr. 50 000.– im Jahr übersteigt.
+- 3. bei Liegenschaften, deren Bruttomietertrag Fr. 50'000 im Jahr übersteigt.
 
 ###### § 10a \* Vermögensverwaltungskosten
 
-<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt vorbehalten. \*
+<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal Fr. 6'000 abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt vorbehalten. \*
 
 ###### § 11 Anlagekosten
 
@@ -156,13 +184,13 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>2</sup> Die durch die Behinderung bedingten Mehrkosten sind nach § 34 Absatz 1 Ziffer 12 des Gesetzes abzugsfähig.
 
-<sup>3</sup> Für im Pflegeheim lebende Personen gelten in der Regel Fr. 2 000.– pro Monat als private Lebenshaltungskosten. Die darüber hinausgehenden Beträge werden als behinderungsbedingte Kosten anerkannt. \*
+<sup>3</sup> Für im Pflegeheim lebende Personen gelten in der Regel Fr. 2'000 pro Monat als private Lebenshaltungskosten. Die darüber hinausgehenden Beträge werden als behinderungsbedingte Kosten anerkannt. \*
 
 <sup>4</sup> Hilflosenentschädigungen der AHV und IV sind von den behinderungsbedingten Kosten abzuziehen. \*
 
 ###### § 11c \* Kinderbetreuungskosten
 
-<sup>1</sup> Für die Drittbetreuung von Kindern nach § 34 Absatz 1 Ziffer 13 des Gesetzes können pro Kind in der Regel 75 Prozent der nachgewiesenen Kosten, maximal jedoch Fr. 4 000.– in Abzug gebracht werden. \*
+<sup>1</sup> Für die Drittbetreuung von Kindern nach § 34 Absatz 1 Ziffer 13 des Gesetzes können pro Kind in der Regel 75 Prozent der nachgewiesenen Kosten, maximal jedoch Fr. 10'100 in Abzug gebracht werden. \*
 
 <sup>2</sup> Die betreuende Person muss das 16. Altersjahr vollendet haben.
 
@@ -195,7 +223,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>1</sup> Mitarbeiterbeteiligungen nach § 19b Absatz 1 des Gesetzes sind zum Verkehrswert einzusetzen. Allfällige Sperrfristen sind angemessen zu berücksichtigen.
 
-<sup>2</sup> Mitarbeiterbeteiligungen nach den §§ 19b Absatz 3 und 19c des Gesetzes sind bei Zuteilung ohne Steuerwert zu deklarieren.
+<sup>2</sup> Mitarbeiterbeteiligungen nach § 19b Absatz 3 und § 19c des Gesetzes sind bei Zuteilung ohne Steuerwert zu deklarieren.
 
 ###### § 13b \* …
 
@@ -203,7 +231,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 14 \* Steuerperiode
 
-<sup>1</sup> Erbt der Steuerpflichtige während der Steuerperiode Vermögen, wird die Vermögenssteuerveranlagung nur angepasst, sofern die Erbschaft mindestens Fr. 50 000.– beträgt.
+<sup>1</sup> Erbt der Steuerpflichtige während der Steuerperiode Vermögen, wird die Vermögenssteuerveranlagung nur angepasst, sofern die Erbschaft mindestens Fr. 50'000 beträgt.
 
 ###### § 15 \* Bemessung des Einkommens
 
@@ -227,19 +255,13 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 17 \* …
 
-###### § 18 \* Holdinggesellschaft
+###### § 17a \* Hinzurechnungsbesteuerung
 
-<sup>1</sup> Anrechenbar sind nur massgebliche Beteiligungen von mindestens 10 Prozent des Grund- oder Stammkapitals einer Gesellschaft oder mit einem Wert von mindestens Fr. 1 000 000.–. \*
+<sup>1</sup> Die Höherbesteuerung erfolgt zu einem Gewinnsteuersatz, der der von einem anderen Staat geforderten Mindestbesteuerung entspricht.
 
-<sup>2</sup> Massgebend ist der Verkehrswert der Beteiligungen.
+<sup>2</sup> Auf eine rechtskräftig festgesetzte Höherbesteuerung kann nicht zurückgekommen werden, auch wenn der ausländische Staat wider Erwarten keine Mindestbesteuerung einfordert.
 
-###### § 19 \* Übergang zur Holdinggesellschaft
-
-<sup>1</sup> Die Besteuerung der Kapitalgewinne gemäss § 89 Absätze 1 und 2 des Gesetzes entfällt, soweit es Kapitalgewinne auf Beteiligungen betrifft, für die im Zeitpunkt des Aufschubes der Besteuerung eine Ermässigung der Gewinnsteuer möglich gewesen wäre.
-
-<sup>2</sup> Über die restlichen stillen Reserven, die in der zur steuerprivilegierten Holding gewordenen Gesellschaft verbleiben, ist aus steuersystematischen Gründen abzurechnen. \*
-
-###### § 20 \* …
+###### § 18–20 \* …
 
 ###### § 21 Kapitalsteuer für Kapitalgesellschaften und Genossenschaften
 
@@ -247,9 +269,9 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>2</sup> Reserven aus Kapitaleinlagen sind einbezahltem Grund- oder Stammkapital gleichgestellt. \*
 
-###### § 21a \* Kapitalsteuer von gemischten Gesellschaften
+<sup>3</sup> Offengelegte stille Reserven sind zum steuerbaren Eigenkapital zu rechnen. \*
 
-<sup>1</sup> Die gemischten Gesellschaften nach § 88 Absatz 2 des Gesetzes entrichten die Kapitalsteuer nach den Bestimmungen für Verwaltungsgesellschaften.
+###### § 21a \* …
 
 # 4. Quellensteuer für natürliche und juristische Personen
 
@@ -279,7 +301,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 - 10. \* Tarifcode O: Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen;
 - 11. \* Tarifcode P: Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen.
 
-<sup>2</sup> Der Tarifcode D gemäss Absatz 1 Ziffer 4 wird angewendet, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als Fr. 2 000.– betragen. \*
+<sup>2</sup> Der Tarifcode D gemäss Absatz 1 Ziffer 4 wird angewendet, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als Fr. 2'000 betragen. \*
 
 <sup>3</sup> Das Gemeindesteueramt teilt dem Schuldner der steuerbaren Leistung den anwendbaren Tarif ohne Berücksichtigung der Kinderabzüge mit. Diese sind vom Schuldner der steuerbaren Leistung nach Massgabe der ausgerichteten Kinder- und Ausbildungszulagen festzusetzen.
 
@@ -295,7 +317,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 23 \* Nachträgliche ordentliche Veranlagung
 
-<sup>1</sup> Übersteigen die der Besteuerung an der Quelle unterliegenden Bruttoeinkünfte in einem Kalenderjahr Fr. 120 000.–, so werden für dieses und die nachfolgenden Jahre bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlichen Verfahren für das gesamte Einkommen und Vermögen durchgeführt. \*
+<sup>1</sup> Übersteigen die der Besteuerung an der Quelle unterliegenden Bruttoeinkünfte in einem Kalenderjahr Fr. 120'000, so werden für dieses und die nachfolgenden Jahre bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlichen Verfahren für das gesamte Einkommen und Vermögen durchgeführt. \*
 
 <sup>2</sup> Die ordentliche Veranlagung wird beibehalten, auch wenn der Grenzbetrag gemäss Absatz 1 vorübergehend oder dauernd wieder unterschritten wird.
 
@@ -365,7 +387,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 - 1. \* zwei Prozente des Steuerabzugs, sofern die Abrechnung elektronisch gemäss Absatz 4 erfolgt;
 - 2. \* ein Prozent des Steuerabzugs, sofern die Abrechnung nicht gemäss Absatz 4 erfolgt;
-- 3. \* ein Prozent des Steuerabzugs auf Kapitalleistungen aus Vorsorge gemäss § 25a, höchstens aber Fr. 100.–.
+- 3. \* ein Prozent des Steuerabzugs auf Kapitalleistungen aus Vorsorge gemäss § 25a, höchstens aber Fr. 100.
 
 <sup>2</sup> Die Entschädigung kann gekürzt oder verweigert werden, wenn die Quellensteuer nicht fristgerecht oder nicht ordnungsgemäss abgerechnet wird. Verunmöglicht der Schuldner der steuerbaren Leistung eine Kontrolle der Steuererhebung, kann die Entschädigung zurückgefordert werden.
 
@@ -375,7 +397,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 26c \* Meldepflicht der Arbeitgeber
 
-<sup>1</sup> Arbeitgeber haben die Beschäftigung von Personen, die nach den §§ 109 oder 114 des Gesetzes quellensteuerpflichtig sind, der zuständigen Bezugsbehörde innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+<sup>1</sup> Arbeitgeber haben die Beschäftigung von Personen, die nach § 109 oder § 114 des Gesetzes quellensteuerpflichtig sind, der zuständigen Bezugsbehörde innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
 
 <sup>2</sup> Arbeitgeber, welche die elektronische Übermittlung im Sinn von § 26 Absatz 4 wählen, können die Meldung gemäss Absatz 1 zusammen mit der monatlichen Abrechnung vornehmen. \*
 
@@ -418,15 +440,15 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>1</sup> Wird ein land- oder forstwirtschaftlicher Betrieb, nach Massgabe des Bundesrechts, im Zusammenhang mit einer Umstrukturierung (insbesondere Fusion, Spaltung oder Umwandlung) auf eine andere Personenunternehmung (Einzelfirma, Personengesellschaft) oder auf eine juristische Person übertragen und sind die Voraussetzungen von § 21 Absatz 1 des Gesetzes erfüllt, werden bei der Übertragung von Grundstücken keine Grundstückgewinn- und Handänderungssteuern erhoben.
 
-<sup>2</sup> Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert, werden die übertragenen stillen Reserven auf den Grundstücken mit der Grundstückgewinn- und Handänderungssteuer nach den §§ 204 bis 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend angepasst.
+<sup>2</sup> Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert, werden die übertragenen stillen Reserven auf den Grundstücken mit der Grundstückgewinn- und Handänderungssteuer nach § 204 bis § 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend angepasst.
 
 # 6. Steuerbehörden
 
 ###### § 32 Bezugsbehörde
 
-<sup>1</sup> Die Einkommens- und Vermögenssteuer natürlicher Personen, die Gewinn- und Kapitalsteuer beziehungsweise die Minimalsteuer vom Grundeigentum juristischer Personen sowie die Quellensteuer werden durch die politische Gemeinde bezogen. \*
+<sup>1</sup> Die Einkommens- und Vermögenssteuer natürlicher Personen sowie die Quellensteuer werden durch die Politische Gemeinde bezogen. \*
 
-<sup>2</sup> Der Bezug der Quellensteuer auf Renten und Kapitalabfindungen, der Liegenschaftensteuer, der Grundstückgewinnsteuer und sämtlicher Bussen obliegt der Steuerverwaltung. \*
+<sup>2</sup> Der Bezug der Gewinn- und Kapitalsteuer beziehungsweise der Minimalsteuer vom Grundeigentum juristischer Personen, der Quellensteuer auf Renten und Kapitalabfindungen, der Liegenschaftensteuer, der Grundstückgewinnsteuer sowie sämtlicher Bussen und Gebühren obliegt der Steuerverwaltung. \*
 
 <sup>3</sup> Der Bezug der Handänderungssteuer erfolgt durch das Grundbuchamt.
 
@@ -498,11 +520,11 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>2</sup> Die erstmalige Fristerstreckung ist gebührenfrei.
 
-<sup>3</sup> Für jedes weitere Fristerstreckungsgesuch wird eine Kanzleigebühr von Fr. 30.– erhoben.
+<sup>3</sup> Für jedes weitere Fristerstreckungsgesuch wird eine Kanzleigebühr von Fr. 30 erhoben.
 
-<sup>4</sup> Reicht eine steuerpflichtige Person die Steuererklärung nicht fristgerecht ein oder läuft eine erstreckte Frist unbenutzt ab, erfolgt eine Mahnung mit neuer Fristansetzung. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 50.– erhoben. \*
+<sup>4</sup> Reicht eine steuerpflichtige Person die Steuererklärung nicht fristgerecht ein oder läuft eine erstreckte Frist unbenutzt ab, erfolgt eine Mahnung mit neuer Fristansetzung. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 50 erhoben. \*
 
-<sup>5</sup> Die Kanzleigebühren werden mit der Steuerrechnung eröffnet und bezogen. Betreffend juristischer Personen erfolgen Eröffnung und Bezug zusammen mit der direkten Bundessteuerrechnung. Deren Anfechtung richtet sich nach § 191a des Gesetzes.
+<sup>5</sup> Die Kanzleigebühren werden mit der Steuerrechnung eröffnet und bezogen. Bei juristischen Personen erfolgen Eröffnung und Bezug zusammen mit der Rechnung für die Staats- und Gemeindesteuern. Deren Anfechtung richtet sich nach § 191a des Gesetzes. \*
 
 <sup>6</sup> Rechtskräftige Gebührenrechnungen gelten als definitive Rechtsöffnungstitel im Sinne von § 192 Absatz 4 des Gesetzes.
 
@@ -543,7 +565,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 - 1. bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor dem 1. Juni, der 31. August der Steuerperiode;
 - 2. bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach Beginn der Steuerpflicht, spätestens der 31. Dezember der Steuerperiode;
-- 3. bei Ende der Steuerpflicht vor dem 1. Juni, der 90. Tag nach Beendigung der Steuerpflicht.
+- 3. bei Ende der Steuerpflicht vor dem 1. Juni, der 90 Tag nach Beendigung der Steuerpflicht.
 
 <sup>2</sup> Zieht der Steuerpflichtige aus einem anderen Postnumerandokanton zu, gilt der ordentliche Verfalltermin.
 
@@ -597,11 +619,31 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>1</sup> Die Steuerverwaltung erhebt für die von ihr bezogenen Steuerbetreffnisse und Bussen Mahn- und Inkassogebühren. Geht nach Ablauf der Zahlungsfrist keine Zahlung ein, wird der steuerpflichtigen Person eine gebührenfreie Zahlungserinnerung zugestellt.
 
-<sup>2</sup> Bleibt die Zahlungserinnerung ohne Wirkung, wird die steuerpflichtige Person gemahnt. Jede Mahnung löst eine Mahngebühr von Fr. 50.– aus und wird mit dieser in Rechnung gestellt. Deren Anfechtung richtet sich nach § 191a des Gesetzes.
+<sup>2</sup> Bleibt die Zahlungserinnerung ohne Wirkung, wird die steuerpflichtige Person gemahnt. Jede Mahnung löst eine Mahngebühr von Fr. 50 aus und wird mit dieser in Rechnung gestellt. Deren Anfechtung richtet sich nach § 191a des Gesetzes.
 
-<sup>3</sup> Bleibt auch die Mahnung ohne Wirkung und muss die offene Forderung auf dem Betreibungsweg eingetrieben werden, ist der steuerpflichtigen Person eine Inkassogebühr von Fr. 80.– aufzuerlegen.
+<sup>3</sup> Bleibt auch die Mahnung ohne Wirkung und muss die offene Forderung auf dem Betreibungsweg eingetrieben werden, ist der steuerpflichtigen Person eine Inkassogebühr von Fr. 80 aufzuerlegen.
 
 <sup>4</sup> Rechtskräftige Gebührenrechnungen gelten als definitive Rechtsöffnungstitel im Sinne von § 192 Absatz 4 des Gesetzes.
+
+###### § 46b \* Steuergutschriften für minderjährige Kinder
+
+<sup>1</sup> Im Kanton beschränkt Steuerpflichtige haben keinen Anspruch auf Steuergutschriften nach § 188a Absatz 2 des Gesetzes.
+
+<sup>2</sup> Bei Beginn und Ende der unbeschränkten Steuerpflicht während der Steuerperiode wird die Steuergutschrift im Verhältnis der Dauer der Steuerpflicht gewährt. Im interkantonalen Verhältnis richtet sich die Anspruchsgewährung sinngemäss nach der Einheit der Steuerperiode.
+
+<sup>3</sup> Quellensteuerpflichtige mit Wohnsitz im Thurgau haben ihren Anspruch auf Steuergutschriften bis Ende März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres, oder bei Wegzug innerhalb von 30 Tagen nach Ende der Steuerpflicht, bei der Bezugsbehörde geltend zu machen. Bei einer allfälligen nachträglichen ordentlichen Veranlagung erfolgt die Steuergutschrift auf diesem Weg.
+
+<sup>4</sup> Bei gemeinsamer elterlicher Sorge von getrennt besteuerten Elternteilen ohne gemeinsamen Haushalt gilt § 12a Absatz 2 sinngemäss. Die Steuergutschriften werden diesfalls je hälftig beiden Elternteilen zugesprochen.
+
+###### § 46c \* Steuergutschriften und Schlussrechnungen
+
+<sup>1</sup> Zuständig für die Gewährung der Steuergutschriften für minderjährige Kinder gemäss § 188a Absatz 2 des Gesetzes sind die Bezugsbehörden der jeweiligen Wohnsitzgemeinden der Anspruchsteller.
+
+<sup>2</sup> Die Steuergutschriften werden mit der Schlussrechnung festgesetzt und vom geschuldeten Steuerbetrag in Abzug gebracht. Sie sind separat auszuweisen.
+
+<sup>3</sup> Rechtsmittel gegen Steuergutschriften folgen den Bestimmungen der Anfechtung von Schlussrechnungen gemäss § 191a des Gesetzes.
+
+<sup>4</sup> Steuergutschriften gemäss § 188a Absatz 2 des Gesetzes fliessen in die Steuerkraftberechnung ein.
 
 ###### § 47 \* Rückerstattungszins
 
@@ -609,13 +651,13 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 48 \* Bezugslimiten
 
-<sup>1</sup> Beläuft sich die einfache Steuer einer Steuerperiode bei den Hauptsteuern auf weniger als Fr. 30.–, werden sie nicht bezogen. \*
+<sup>1</sup> Beläuft sich die einfache Steuer einer Steuerperiode bei den Hauptsteuern auf weniger als Fr. 30, werden sie nicht bezogen. \*
 
-<sup>2</sup> Beträgt die Liegenschaftensteuer für einen Steuerpflichtigen weniger als Fr. 20.–, wird sie nicht bezogen.
+<sup>2</sup> Beträgt die Liegenschaftensteuer für einen Steuerpflichtigen weniger als Fr. 20, wird sie nicht bezogen.
 
-<sup>3</sup> Grundstückgewinnsteuerbeträge unter Fr. 50.– werden nicht erhoben.
+<sup>3</sup> Grundstückgewinnsteuerbeträge unter Fr. 50 werden nicht erhoben.
 
-<sup>4</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung, Verzugs- sowie Rückerstattungszinsen werden nicht bezogen beziehungsweise nicht ausbezahlt, wenn sie nicht mehr als Fr. 30.– betragen. \*
+<sup>4</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung, Verzugs- sowie Rückerstattungszinsen werden nicht bezogen beziehungsweise nicht ausbezahlt, wenn sie nicht mehr als Fr. 30 betragen. \*
 
 ###### § 48a \* Rückkauf von Verlustscheinen
 
@@ -661,7 +703,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 ###### § 51 Gesetzliches Pfandrecht
 
-<sup>1</sup> Die Parteien sind anlässlich der öffentlichen Beurkundung des Vertrages, der eine Grundstückgewinnsteuerpflicht auslöst, auf das gesetzliche Pfandrecht und auf die Möglichkeit einer vertraglichen Sicherstellung der mutmasslichen Steuer hinzuweisen.
+<sup>1</sup> Die Parteien sind anlässlich der öffentlichen Beurkundung des Vertrags auf das gesetzliche Pfandrecht und auf die Möglichkeit einer vertraglichen Sicherstellung der mutmasslichen Steuer hinzuweisen. \*
 
 ## 8.5. Ablieferung und Aufteilung
 
@@ -677,9 +719,9 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>3</sup> Zusammen mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes sind damit sämtliche Leistungen der Gemeinde im Zusammenhang mit der Veranlagung, dem Bezug und der Ablieferung der Steuern abgegolten.
 
-<sup>4</sup> Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung von Fr. 5.– zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet wird. \*
+<sup>4</sup> Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung von Fr. 5 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet wird. \*
 
-<sup>5</sup> Für die Beschaffung und den Betrieb des Quellensteuerprogrammes hat jede Politische Gemeinde jährlich einen festen Betrag von Fr. 800.– sowie pro quellensteuerpflichtige Person Fr. 9.50 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet werden. \*
+<sup>5</sup> Für die Beschaffung und den Betrieb des Quellensteuerprogrammes hat jede Politische Gemeinde jährlich einen festen Betrag von Fr. 800 sowie pro quellensteuerpflichtige Person Fr. 9.50 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet werden. \*
 
 ###### § 53 Ablieferung
 
@@ -739,13 +781,7 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>3</sup> Die Steuerverwaltung kann bestimmen, welche der Organisationen gemäss Absatz 2 von der Steuerpflicht weiterhin befreit sind.
 
-###### § 62a \* Kinderbetreuungskosten
-
-<sup>1</sup> Von den Einkünften können die nachgewiesenen Kosten, höchstens aber Fr. 4 000.–, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen, abgezogen werden. § 11c bleibt vorbehalten.
-
-<sup>2</sup> Der Abzug nach § 34 Absatz 1 Ziffer 13 des Gesetzes findet keine Anwendung mehr.
-
-###### § 62b–63a \* …
+###### § 62a–63a \* …
 
 ###### § 63b \* Alleinerziehende
 
@@ -759,9 +795,9 @@ vom 10.11.1992 (Stand 01.01.2019)
 
 <sup>1</sup> Das Gesetz und diese Verordnung treten am 1. Januar 1993 in Kraft.
 
-<sup>2</sup> Die §§ 109 bis 113 des Gesetzes und die §§ 22 und 23 dieser Verordnung treten am 1. Januar 1995 in Kraft.
+<sup>2</sup> § 109 bis § 113 des Gesetzes und § 22 und § 23 dieser Verordnung treten am 1. Januar 1995 in Kraft.
 
-<sup>3</sup> Soweit sie die Kinderunterhaltsbeiträge betreffen, treten die §§ 25 Ziffer 5, 34 Absatz 1 Ziffer 5 und 36 Absatz 7 des Gesetzes am 1. Januar 1997 in Kraft.
+<sup>3</sup> Soweit sie die Kinderunterhaltsbeiträge betreffen, treten § 25 Ziffer 5, § 34 Absatz 1 Ziffer 5 und § 36 Absatz 7 des Gesetzes am 1. Januar 1997 in Kraft.
 
 ABl. 51/1992
 
@@ -779,6 +815,7 @@ ABl. 51/1992
 | § 1c | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 1d | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 1d Abs. 2 | 29.11.2011 | 01.01.2012 | geändert | ABl. 48/2011 |
+| § 1d Abs. 3 | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
 | § 1e | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 1e Abs. 1 | 29.11.2011 | 01.01.2012 | geändert | ABl. 48/2011 |
 | § 1f | 08.12.2009 | 01.01.2010 | eingefügt | ABl. 50/2009 |
@@ -802,8 +839,12 @@ ABl. 51/1992
 | § 5 | 02.12.2008 | 01.01.2009 | aufgehoben | ABl. 49/2008 |
 | § 5 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
 | § 6 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
+| § 7a | 19.11.2019 | 01.01.2020 | eingefügt | ABl. 47/2019 |
+| § 7b | 19.11.2019 | 01.01.2020 | eingefügt | ABl. 47/2019 |
+| § 7c | 19.11.2019 | 01.01.2020 | eingefügt | ABl. 47/2019 |
 | § 8 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 9 Abs. 2, 1. | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
+| § 9 Abs. 3 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 10a | 02.12.2008 | 01.01.2009 | eingefügt | ABl. 49/2008 |
 | § 10a Abs. 1 | 02.12.2014 | 01.01.2015 | geändert | ABl. 49/2014 |
 | § 10a Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
@@ -817,6 +858,7 @@ ABl. 51/1992
 | § 11c Abs. 1 | 08.12.2009 | 01.01.2010 | geändert | ABl. 50/2009 |
 | § 11c Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
 | § 11c Abs. 1 | 29.11.2011 | 01.01.2012 | geändert | ABl. 48/2011 |
+| § 11c Abs. 1 | 18.02.2020 | 01.01.2020 | geändert | ABl. 8/2020 |
 | § 12 Abs. 2 | 11.11.2003 | 01.01.2004 | eingefügt | ABl. 45/2003 |
 | § 12a | 07.12.2004 | 01.01.2005 | eingefügt | ABl. 49/2004 |
 | § 12a Abs. 2, 1. | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
@@ -835,13 +877,18 @@ ABl. 51/1992
 | § 16 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 16 Abs. 5 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
 | § 17 | 19.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
+| § 17a | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
 | § 18 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
+| § 18 | 19.11.2019 | 01.01.2020 | aufgehoben | ABl. 47/2019 |
 | § 18 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
 | § 19 | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
+| § 19 | 19.11.2019 | 01.01.2020 | aufgehoben | ABl. 47/2019 |
 | § 19 Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 20 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
 | § 21 Abs. 2 | 11.12.2018 | 01.01.2019 | eingefügt | ABl. 50/2018 |
+| § 21 Abs. 3 | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
 | § 21a | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
+| § 21a | 19.11.2019 | 01.01.2020 | aufgehoben | ABl. 47/2019 |
 | Titel 4.1. | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 22 | 18.10.1994 | 01.01.1995 | geändert | ABl. 42/1994 |
 | § 22a | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
@@ -898,7 +945,9 @@ ABl. 51/1992
 | § 31a Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 31b | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 32 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
+| § 32 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 32 Abs. 2 | 04.12.2007 | 01.01.2008 | geändert | ABl. 49/2007 |
+| § 32 Abs. 2 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 34 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 35 | 22.09.2009 | 01.10.2009 | geändert | ABl. 39/2009 |
 | § 35a | 22.09.2009 | 01.10.2009 | eingefügt | ABl. 39/2009 |
@@ -907,6 +956,7 @@ ABl. 51/1992
 | § 39a | 11.11.2003 | 01.01.2004 | Titel geändert | ABl. 45/2003 |
 | § 39b | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 39b Abs. 4 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
+| § 39b Abs. 5 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 39c | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 39d | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 40 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
@@ -927,6 +977,8 @@ ABl. 51/1992
 | § 45 | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 46 | 11.11.2003 | 01.01.2004 | geändert | ABl. 45/2003 |
 | § 46a | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 46b | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
+| § 46c | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
 | § 47 | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 48 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 48 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
@@ -938,6 +990,7 @@ ABl. 51/1992
 | § 50a Abs. 4 | 11.11.2003 | 01.01.2004 | aufgehoben | ABl. 45/2003 |
 | § 50a Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
 | § 50b | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 51 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 52 Abs. 1 | 23.10.2001 | 01.01.2002 | geändert | ABl. 44/2001 |
 | § 52 Abs. 1 | 05.12.2006 | 01.01.2007 | geändert | ABl. 49/2006 |
 | § 52 Abs. 1 | 13.05.2008 | 01.01.2008 | geändert | ABl. 49/2008 |
@@ -963,6 +1016,7 @@ ABl. 51/1992
 | Titel 11. | 27.11.2012 | 01.01.2013 | geändert | ABl. 48/2012 |
 | § 62a | 28.11.2000 | 01.01.2001 | aufgehoben | ABl. 48/2000 |
 | § 62a | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
+| § 62a | 18.02.2020 | 01.01.2020 | aufgehoben | ABl. 8/2020 |
 | § 62b | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 62b | 08.12.2009 | 01.01.2010 | aufgehoben | ABl. 50/2009 |
 | § 62c | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
