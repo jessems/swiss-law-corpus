@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/27523/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/213959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "pdf"
 ---
 
 770.1
 Loi sur l'énergie (LEn)
-du 09.06.2000 (version entrée en vigueur le 01.08.2013)
+du 09.06.2000 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 26 juin 1998 sur l'énergie;
@@ -66,6 +66,26 @@ rentabilité prenant en compte les coûts externes de l'énergie.
 3
 Si des dérogations doivent être accordées, elles sont liées à des charges ou
 des conditions particulières ou, à défaut, à des mesures compensatoires.
+Art. 3a
+
+Intérêt cantonal à l'utilisation des énergies renouvelables indigènes
+1
+L'utilisation des énergies renouvelables indigènes et leur développement revêtent un intérêt cantonal.
+2
+Lorsqu'une autorité doit statuer sur l'autorisation d'un projet de construction,
+d'agrandissement ou de rénovation, ou sur l'octroi d'une concession portant
+sur une installation valorisant les énergies renouvelables indigènes, l'intérêt
+cantonal attaché à la réalisation de ces projets doit être considéré comme
+équivalant aux autres intérêts cantonaux lors de la pesée des intérêts.
+3
+Le Conseil d'Etat fixe la taille et l'importance requise pour les installations
+de chauffage et de production d'électricité au bénéfice de l'intérêt cantonal.
+Pour ce faire, il tient compte de critères tels que la ressource valorisée, la
+puissance, la production ou la flexibilité de production dans le temps et en
+fonction des besoins du marché.
+4
+L'intérêt public des installations hydroélectriques et des éoliennes est régi
+uniquement par le droit fédéral.
 Art. 4
 Coordination et collaboration
 1
@@ -75,6 +95,13 @@ Il collabore avec les autres cantons dans le but d'harmoniser autant que possibl
 3
 Il collabore avec les organisations économiques pour exécuter la présente
 loi.
+
+2
+
+770.1
+
+Energie – L
+
 Art. 5
 Devoirs de l'Etat et des communes
 1
@@ -90,13 +117,7 @@ règlement d'exécution.
 Pour tous leurs nouveaux bâtiments construits à compter de l'entrée en vigueur de la présente disposition, l'Etat et les communes utilisent des moyens
 de production de chaleur destinée au chauffage et à l'eau chaude sanitaire
 neutres du point de vue des émissions de CO2.
-
-2
-
-770.1
-
-Energie – L
-
+5
 Si le recours à une production de chaleur neutre en CO 2 n'est techniquement, économiquement ou écologiquement pas possible, une compensation
 équivalente doit être effectuée prioritairement par l'assainissement de la production de chaleur d'un bâtiment existant consommant une énergie fossile ou
 par des mesures visant à réduire d'autant les besoins de chaleur sur un ou des
@@ -109,8 +130,6 @@ L'Etat et les communes s'engagent, d'ici au 31 décembre 2018, à assainir
 l'éclairage public dont ils ont la charge, afin de le rendre conforme à l'état de
 la technique et de l'exploiter de manière efficace au sens de l'article 15a de la
 présente loi.
-5
-
 2
 
 Politique et planification énergétiques
@@ -122,7 +141,13 @@ Le Conseil d'Etat définit la politique énergétique cantonale; il en fixe les
 priorités et les exigences en tenant compte de la politique fédérale en la matière.
 2
 Elle est réexaminée périodiquement et adaptée si nécessaire.
+
 3
+
+770.1
+
+Energie – L
+
 La Direction responsable de l'énergie 1)(ci-après: la Direction) se charge de
 l'application de cette politique. Pour ce faire, elle dispose d'un service chargé
 des questions relatives à l'énergie 2) (ci-après: le Service).
@@ -132,6 +157,8 @@ elles concernent des problèmes liés à l'énergie.
 5
 Il exerce en outre les compétences que la loi ou les dispositions d'exécution
 ne réservent pas à une autre autorité.
+3
+
 Art. 7
 Plan sectoriel
 1
@@ -141,19 +168,6 @@ Le plan sectoriel répertorie notamment les secteurs convenant particulièrement
 leurs utilisations.
 3
 Les résultats du plan sectoriel sont intégrés au plan directeur cantonal.
-
-1)
-2)
-
-Actuellement: Direction de l'économie et de l'emploi.
-Actuellement: Service de l'énergie.
-
-3
-
-770.1
-
-Energie – L
-
 Art. 8
 Plan communal des énergies
 1
@@ -175,6 +189,19 @@ Le plan communal des énergies peut être établi en commun par un ensemble
 de communes ou une région.
 5
 Le plan communal des énergies est validé par le Service.
+
+1)
+2)
+
+Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
+Actuellement: Service de l'énergie.
+
+4
+
+770.1
+
+Energie – L
+
 Art. 9
 Prescriptions communales particulières
 1
@@ -195,13 +222,6 @@ Le raccordement à un réseau de chaleur à distance ou à une centrale de
 chauffage commune ne peut être rendu obligatoire pour un bâtiment dont les
 besoins en chauffage et en eau chaude sont couverts à 75% au moins par des
 énergies renouvelables.
-
-4
-
-770.1
-
-Energie – L
-
 Art. 10
 Système d'information
 1
@@ -224,11 +244,19 @@ Dans le but d'utiliser l'énergie de manière aussi économe et rationnelle que
 possible, des mesures doivent être prises, notamment dans les secteurs énumérés dans la présente section, en se fondant sur l'état de la technique.
 2
 Le Conseil d'Etat précise l'état de la technique.
-3
+
+5
+
+770.1
+
+Energie – L
+
 Les mesures exigées pour les bâtiments neufs et les nouvelles installations
 s'appliquent également aux bâtiments et installations existantes qui subissent
 une transformation, une rénovation ou un changement d'affectation important
 et soumis à autorisation.
+3
+
 Art. 11a Justificatif d'efficacité énergétique
 1
 Un certificat énergétique des bâtiments est obligatoire pour tout nouveau
@@ -241,32 +269,44 @@ Le certificat est établi par un expert reconnu par le Service.
 Les frais d'établissement du certificat sont à la charge du propriétaire.
 4
 Le certificat est communiqué aux acheteurs éventuels.
+Art. 11b
+
+Apport minimal d'énergie renouvelable pour les besoins en chaleur et en électricité des bâtiments
+1
+Les bâtiments à construire et les extensions (surélévations, annexes, etc.)
+doivent être érigés et équipés de sorte que les énergies non renouvelables ne
+couvrent pas plus de 70 % des besoins de chaleur admissibles pour le chauffage et l'eau chaude sanitaire.
+2
+Lors du renouvellement d'une installation de chauffage, les énergies non renouvelables ne doivent pas couvrir plus de 80 % des besoins de chaleur admissibles pour le chauffage et l'eau chaude sanitaire.
+3
+Les bâtiments à construire sont équipés de sorte que les besoins d'électricité
+soient couverts en partie par une source renouvelable.
 Art. 12
 Isolation thermique
 1
 Les constructions neuves, chauffées ou refroidies, doivent présenter des caractéristiques thermiques adéquates dans les domaines de l'isolation, de l'accumulation thermique et de la perméabilité de l'air.
-
-5
-
-770.1
-
-Energie – L
-
-Le Conseil d'Etat fixe les exigences relatives à l'isolation thermique des bâtiments, notamment la méthode de calcul à appliquer et les valeurs admissibles de demande d'énergie thermique.
 2
-
+Le Conseil d'Etat fixe les exigences relatives à l'isolation thermique des bâtiments, notamment la méthode de calcul à appliquer et les valeurs admissibles de demande d'énergie thermique.
 Art. 13
 Chauffage et eau chaude – Principes généraux
 1
 Les installations de chauffage et de préparation d'eau chaude sont conçues,
 montées et exploitées de manière à assurer une consommation d'énergie aussi
 limitée que possible et à éviter les nuisances.
-2
+
+6
+
+770.1
+
+Energie – L
+
 Les installations de combustion doivent faire l'objet de contrôles périodiques, conformément à la législation sur la protection de l'environnement.
 3
 L'installation d'un chauffage en plein air est interdite; des dérogations
 peuvent être accordées pour des cas particuliers définis par le règlement
 d'exécution.
+2
+
 Art. 13a Chauffage et eau chaude – Nouvelles installations
 1
 Les nouveaux bâtiments, privés ou publics, ainsi que les bâtiments publics
@@ -293,19 +333,40 @@ construire après l'entrée en vigueur de la présente loi.
 3
 Le Conseil d'Etat fixe les conditions particulières d'exploitation; il arrête notamment les possibilités de dérogation pour les bâtiments neufs à faible
 consommation d'énergie.
+Art. 15
+Chauffage et chauffe-eau électriques
+1
+Le montage d'un nouveau chauffage électrique fixe à résistance pour le
+chauffage ou l'appoint au chauffage des bâtiments est interdit.
+2
+Le renouvellement complet ou partiel d'une installation de chauffage électrique fixe à résistance équipant un bâtiment est autorisé uniquement si:
+a) les besoins en chaleur de la partie concernée par le renouvellement sont
+couverts au moins pour moitié par des énergies renouvelables, ou si
 
-6
+7
 
 770.1
 
 Energie – L
 
-Art. 15
-Chauffage électrique
-1
-L'installation d'un chauffage électrique fixe à résistance est soumise à autorisation du Service.
-2
-Le Conseil d'Etat édicte les prescriptions d'exécution.
+b)
+
+les besoins en électricité pour le chauffage de la partie concernée par le
+renouvellement sont couverts au moins pour moitié par de l'électricité
+produite sur le site même, au moyen d'une ressource renouvelable, ou si
+c) le bâtiment se situe au moins en classe C du Certificat énergétique cantonal des bâtiments (CECB) pour ce qui concerne son enveloppe thermique.
+3
+Le montage d'un nouveau chauffe-eau électrique direct pour la production
+d'eau chaude sanitaire et le renouvellement d'un tel appareil ne sont autorisés
+que si:
+a) pendant la période de chauffe, l'eau sanitaire est chauffée ou préchauffée avec le générateur de chaleur destiné au chauffage, ou si
+b) l'eau chaude sanitaire est chauffée au moins pour 50 % avec des énergies renouvelables ou des rejets thermiques, ou si,
+c) s'agissant d'un habitat collectif, le renouvellement est partiel et les
+conditions posées à la lettre a ou à la lettre b seront respectées au plus
+tard lors du renouvellement de la distribution intérieure d'eau potable.
+4
+Des dérogations peuvent être octroyées pour des installations provisoires,
+des installations de secours et des cas particuliers.
 Art. 15a Eclairage
 1
 Sont considérées comme éclairages les installations mobiles ou stationnaires
@@ -322,6 +383,13 @@ paysage sont interdits. Pour des motifs importants, la commune peut autoriser
 des exceptions limitées dans le temps.
 5
 Les communes peuvent fixer par voie de règlement des exigences particulières relatives à l'efficacité énergétique, la luminosité et les heures de fonctionnement destinées aux éclairages.
+
+8
+
+770.1
+
+Energie – L
+
 Art. 16
 Ventilation et climatisation
 1
@@ -337,13 +405,6 @@ Dès le 1er janvier 2015, les installations de production de froid, nouvelles
 ou assainies, destinées à l'amélioration du confort d'exploitation d'un bâtiment, doivent être alimentées exclusivement par des énergies renouvelables
 produites sur le site. Une production d'énergie équivalente, réalisée au moyen
 d'une installation solaire photovoltaïque implantée en dehors du site, est possible si des raisons techniques l'imposent.
-
-7
-
-770.1
-
-Energie – L
-
 Art. 17
 Récupération de chaleur
 1
@@ -365,6 +426,13 @@ de leur consommation.
 2
 Les mesures sont raisonnables si elles correspondent au niveau des connaissances techniques, si elles sont rentables sur la durée d'utilisation de l'investissement et si elles n'entraînent pas d'inconvénients majeurs sur le plan de
 l'exploitation.
+
+9
+
+770.1
+
+Energie – L
+
 4
 
 Production d'électricité
@@ -387,16 +455,9 @@ l'énergie.
 2
 Le Service est compétent pour réduire le tarif de reprise, dans des cas isolés,
 s'il y a disproportion manifeste entre son taux et les coûts de production.
-8
-
-770.1
-
-Energie – L
-
+3
 Il est chargé, en cas de litige, de fixer les conditions de raccordement des
 producteurs d'électricité indépendants.
-3
-
 5
 
 Mesures d'encouragement et aides financières
@@ -416,9 +477,16 @@ Formation et perfectionnement
 1
 L'Etat et les communes peuvent soutenir la formation et le perfectionnement
 des spécialistes de l'énergie et des autres professionnels concernés.
-2
 Pour ce faire, ils peuvent s'assurer la collaboration de l'Université, de la
 Haute Ecole fribourgeoise de technique et de gestion, des écoles professionnelles ainsi que des associations professionnelles.
+2
+
+10
+
+770.1
+
+Energie – L
+
 Art. 23
 Mesures d'encouragement et aides financières
 1
@@ -436,13 +504,6 @@ En fonction des objectifs et des priorités de la politique énergétique canton
 conditions techniques ainsi que le taux de la subvention.
 4
 Le Service est chargé de l'application des mesures.
-
-9
-
-770.1
-
-Energie – L
-
 Art. 24
 Recherche, développement et démonstration
 1
@@ -469,6 +530,13 @@ par le conseiller d'Etat-Directeur et composée de treize membres au maximum.
 2
 Cette Commission consultative est chargée de donner son avis sur la politique énergétique du canton et sur les projets importants de l'Etat sous l'angle
 de l'énergie.
+
+11
+
+770.1
+
+Energie – L
+
 Art. 27
 Commissions communales de l'énergie
 1
@@ -487,13 +555,6 @@ et les constructions.
 Le Service peut également, en tout temps et en tout lieu, sur avertissement
 préalable, exécuter les contrôles d'application de la présente loi et, à cet effet,
 visiter les constructions et les installations; il peut au besoin requérir l'intervention de la commune et dénoncer le cas au préfet. Ces contrôles sont financés par la perception d'émoluments, pour autant qu'un défaut ait été constaté.
-
-10
-
-770.1
-
-Energie – L
-
 Art. 29
 Sanctions
 1
@@ -514,6 +575,13 @@ Art. 31
 Prescriptions d'exécution
 1
 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires à l'application de la présente loi.
+
+12
+
+770.1
+
+Energie – L
+
 7
 
 Dispositions transitoires et finales
@@ -542,13 +610,7 @@ date d'entrée en vigueur. 3)
 
 Date d'entrée en vigueur: 1er octobre 2000 (ACE 26.09.2000).
 
-11
-
-770.1
-
-Energie – L
-
-12
+13
 
 770.1
 
@@ -590,6 +652,16 @@ Elément touché
 15.05.2013
 15.05.2013
 15.05.2013
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
 
 Acte
 Art. 8
@@ -623,6 +695,16 @@ Art. 16
 Art. 17
 Art. 18a
 Art. 25
+Art. 3a
+Art. 11b
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2, a)
+Art. 15 al. 2, b)
+Art. 15 al. 2, c)
+Art. 15 al. 3
+Art. 15 al. 4
 
 Type de
 modification
@@ -658,6 +740,18 @@ modifié
 modifié
 introduit
 abrogé
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+
+14
 
 Entrée en
 vigueur
@@ -693,23 +787,18 @@ vigueur
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.10.2000
-01.02.2010
-01.08.2013
-01.08.2013
-01.01.2003
-01.08.2013
-01.07.2001
-01.01.2010
-01.08.2013
-
-Source (ROF depuis 2002)
-
 BL/AGS 2000 f 400 / d 373
 AGS 2000 d 674
 AGS 2000 d 674
@@ -742,10 +831,24 @@ AGS 2000 d 674
 2013_033
 2013_033
 2013_033
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
 
+770.1
+
+Energie – L
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3a
 Art. 5
 Art. 5
 Art. 6
@@ -754,52 +857,21 @@ Art. 7
 Art. 8
 Art. 8
 Art. 8
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-09.06.2000
-13.11.2009
-15.05.2013
-15.05.2013
-14.11.2002
-15.05.2013
-15.11.2000
-02.12.2008
-15.05.2013
-
-13
-
-BL/AGS 2000 f 400 / d 373
-2009_119
-2013_033
-2013_033
-2002_120
-2013_033
-AGS 2000 d 674
-2008_154
-2013_033
-
-770.1
-
-Energie – L
-Elément touché
 Art. 9
 Art. 10
 Art. 11a
+Art. 11b
 Art. 13
 Art. 13a
 Art. 15
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2, a)
+Art. 15 al. 2, b)
+Art. 15 al. 2, c)
+Art. 15 al. 3
+Art. 15 al. 4
 Art. 15a
 Art. 16
 Art. 16
@@ -820,12 +892,31 @@ Art. 29
 
 Type de
 modification
+acte de base
+introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 introduit
 modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -845,12 +936,31 @@ modifié
 modifié
 
 Adoption
+09.06.2000
+27.06.2019
+13.11.2009
+15.05.2013
+15.05.2013
+14.11.2002
+15.05.2013
+15.11.2000
+02.12.2008
+15.05.2013
 15.05.2013
 15.11.2000
 15.05.2013
+27.06.2019
 15.05.2013
 15.05.2013
 15.11.2000
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
 15.05.2013
 15.11.2000
 15.05.2013
@@ -869,16 +979,35 @@ Adoption
 15.11.2000
 31.05.2010
 
-14
+15
 
 Entrée en
 vigueur
+01.10.2000
+01.01.2020
+01.02.2010
+01.08.2013
+01.08.2013
+01.01.2003
+01.08.2013
+01.07.2001
+01.01.2010
+01.08.2013
 01.08.2013
 01.07.2001
 01.08.2013
+01.01.2020
 01.08.2013
 01.08.2013
 01.07.2001
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2013
 01.07.2001
 01.08.2013
@@ -898,12 +1027,31 @@ vigueur
 01.01.2011
 
 Source (ROF depuis 2002)
+BL/AGS 2000 f 400 / d 373
+2019_059
+2009_119
+2013_033
+2013_033
+2002_120
+2013_033
+AGS 2000 d 674
+2008_154
+2013_033
 2013_033
 AGS 2000 d 674
 2013_033
+2019_059
 2013_033
 2013_033
 AGS 2000 d 674
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
 2013_033
 AGS 2000 d 674
 2013_033

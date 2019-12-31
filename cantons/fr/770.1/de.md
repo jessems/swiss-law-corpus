@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/27523/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/213959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "pdf"
 ---
 
 770.1
 Energiegesetz (EnGe)
-vom 09.06.2000 (Fassung in Kraft getreten am 01.08.2013)
+vom 09.06.2000 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Energiegesetz des Bundes vom 26. Juni 1998;
@@ -65,6 +65,22 @@ Rentabilitätsberechnungen unter Berücksichtigung der externen Energiekosten be
 3
 Allfällige Ausnahmebewilligungen werden mit besonderen Auflagen oder
 Bedingungen oder gegebenenfalls mit Ausgleichsmassnahmen verbunden.
+Art. 3a
+
+Kantonales Interesse an der Nutzung von einheimischen erneuerbaren Energien
+1
+Das kantonale Interesse an der Nutzung und Entwicklung einheimischer erneuerbarer Energien wird anerkannt.
+2
+Eine Behörde, die über die Bewilligung des Baus, der Erweiterung oder der
+Erneuerung einer Anlage zur Nutzung einheimischer erneuerbarer Energien
+oder über deren Konzessionierung entscheiden muss, betrachtet das kantonale Interesse an der Realisierung dieses Vorhabens bei der Interessenabwägung als gleichrangig mit anderen kantonalen Interessen.
+3
+Der Staatsrat legt für die Heiz- und Stromerzeugungsanlagen von kantonalem Interesse die erforderliche Grösse und Bedeutung fest. Er berücksichtigt
+dabei Kriterien wie verwertete Ressource, Leistung und Produktion sowie die
+Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.
+4
+Das öffentliche Interesse an Wasser- und Windkraftanlagen wird allein
+durch Bundesrecht geregelt.
 Art. 4
 Koordination und Zusammenarbeit
 1
@@ -75,6 +91,13 @@ gut wie möglich aufeinander abzustimmen.
 3
 Er arbeitet beim Vollzug des Gesetzes mit den Organisationen der
 Wirtschaft zusammen.
+
+2
+
+770.1
+
+Energiegesetz
+
 Art. 5
 Pflichten des Kantons und der Gemeinden
 1
@@ -90,13 +113,7 @@ Qualitätskriterien für die Erlangung eines Labels entsprechen, die im Ausführ
 4
 Für alle ihre neuen Gebäude, die nach Inkrafttreten dieser Bestimmung gebaut werden, benutzen der Staat und die Gemeinden CO2-neutrale Mittel zur
 Wärmeproduktion für Heizung und Warmwasser.
-
-2
-
-770.1
-
-Energiegesetz
-
+5
 Falls eine CO2-neutrale Wärmeproduktion technisch, wirtschaftlich oder
 ökologisch nicht möglich ist, muss eine gleichwertige Kompensation vorgenommen werden. Diese besteht vorrangig in der Sanierung der Wärmeproduktion eines bestehenden Gebäudes, das eine fossile Energiequelle benutzt,
 oder in Massnahmen zur Reduktion des Wärmebedarfs eines oder mehrerer
@@ -109,8 +126,6 @@ Naturemade Star oder ein gleichwertiges Label trägt.
 7
 Der Staat und die Gemeinden verpflichten sich, bis 31. Dezember 2018 die
 öffentliche Beleuchtung, für die sie zuständig sind, mit Sanierungsmassnahmen auf den neusten Stand der Technik zu bringen und die Beleuchtung energiesparend im Sinne von Artikel 15a dieses Gesetzes zu betreiben.
-5
-
 2 Energiepolitik und Energieplanung
 Art. 6
 Kantonale Energiepolitik
@@ -120,7 +135,13 @@ des Bundes die Prioritäten und Anforderungen der kantonalen Energiepolitik
 fest.
 2
 Diese wird regelmässig überprüft und wenn nötig angepasst.
+
 3
+
+770.1
+
+Energiegesetz
+
 Die für die Energie zuständige Direktion 1) (die Direktion) sorgt für die Umsetzung dieser Energiepolitik. Zu diesem Zweck verfügt sie über ein Amt,
 das für Energiefragen zuständig ist 2) (das Amt).
 4
@@ -128,6 +149,8 @@ Das Amt koordiniert namentlich die Tätigkeit des Staats im Energiebereich.
 5
 Es übt ausserdem die Kompetenzen aus, die in diesem Gesetz oder in den
 Ausführungsbestimmungen nicht einer anderen Behörde vorbehalten werden.
+3
+
 Art. 7
 Sachplan
 1
@@ -136,19 +159,6 @@ Die Direktion erstellt einen Sachplan Energie.
 Der Sachplan führt unter anderem die Gebiete auf, die für die Nutzung bestimmter Energieträger besonders geeignet sind, und legt die Nutzungsprioritäten fest.
 3
 Die Ergebnisse des Sachplans werden in den kantonalen Richtplan integriert.
-
-1)
-2)
-
-Heute: Volkswirtschaftsdirektion.
-Heute: Amt für Energie.
-
-3
-
-770.1
-
-Energiegesetz
-
 Art. 8
 Kommunale Energiepläne
 1
@@ -167,6 +177,19 @@ Der kommunale Energieplan kann gemeinsam von mehreren Gemeinden
 oder von einer Region aufgestellt werden.
 5
 Der kommunale Energieplan wird vom Amt validiert.
+
+1)
+2)
+
+Heute: Volkswirtschafts- und Berufsbildungsdirektion.
+Heute: Amt für Energie.
+
+4
+
+770.1
+
+Energiegesetz
+
 Art. 9
 Besondere Gemeindevorschriften
 1
@@ -184,13 +207,6 @@ Einrichtung eines gemeinsamen Heizwerks oder Heizkraftwerks für eine
 3
 Wer seinen Heiz- und Warmwasserbedarf zu mindestens 75% aus erneuerbaren Energien deckt, kann nicht zum Anschluss an ein Fernwärmenetz oder
 an ein gemeinsames Heizwerk verpflichtet werden.
-
-4
-
-770.1
-
-Energiegesetz
-
 Art. 10
 Informationssystem
 1
@@ -211,11 +227,19 @@ sind insbesondere in den in diesem Abschnitt aufgezählten Bereichen unter
 Berücksichtigung des Standes der Technik Massnahmen zu treffen.
 2
 Der Staatsrat umschreibt, was als Stand der Technik gilt.
-3
+
+5
+
+770.1
+
+Energiegesetz
+
 Die für Neubauten und neue Anlagen erforderlichen Massnahmen sind auch
 auf bestehende Bauten und Anlagen anwendbar, die umgebaut oder renoviert
 werden oder eine bedeutende und bewilligungspflichtige Nutzungsänderung
 erfahren.
+3
+
 Art. 11a Nachweis für die Energieeffizienz
 1
 Die Erstellung eines Gebäudeenergieausweises ist obligatorisch für Neubauten und für alle Bauten, die Gegenstand einer Veräusserung sind. Nicht als
@@ -230,21 +254,34 @@ Die Kosten zur Erstellung des Gebäudeenergieausweises gehen zulasten der
 Eigentümerin oder des Eigentümers.
 4
 Der Gebäudeenergieausweis wird den Käuferinnen und Käufern vorgelegt.
+Art. 11b
+
+Mindestanteil an erneuerbaren Energien zur Deckung des
+Wärme- und Strombedarfs von Gebäuden
+1
+Neubauten und Erweiterungen von bestehenden Bauten (Aufstockung, Anbau usw.) müssen so gebaut und ausgerüstet werden, dass höchstens 70 %
+des zulässigen Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt werden.
+2
+Bei der Erneuerung einer Heizanlage dürfen höchstens 80 % des zulässigen
+Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt werden.
+3
+Neubauten müssen so ausgerüstet werden, dass der Strombedarf teilweise
+durch erneuerbare Energien gedeckt wird.
 Art. 12
 Wärmedämmung
 1
 Geheizte oder gekühlte Neubauten müssen in den Bereichen Wärmeschutz,
 Wärmespeicherung und Luftdurchlässigkeit angemessene thermische Eigenschaften aufweisen.
-5
+2
+Der Staatsrat setzt die Anforderungen im Bereich des Wärmeschutzes der
+Gebäude fest, insbesondere die anzuwendende Berechnungsmethode und die
+zulässigen Heizenergiebedarfswerte.
+
+6
 
 770.1
 
 Energiegesetz
-
-Der Staatsrat setzt die Anforderungen im Bereich des Wärmeschutzes der
-Gebäude fest, insbesondere die anzuwendende Berechnungsmethode und die
-zulässigen Heizenergiebedarfswerte.
-2
 
 Art. 13
 Heizung und Warmwasser – Allgemeine Grundsätze
@@ -277,20 +314,38 @@ eine Baubewilligung erteilt wurde.
 3
 Der Staatsrat legt die besonderen betrieblichen Anforderungen fest; er beschliesst insbesondere über die Möglichkeit von Ausnahmebewilligungen für
 Neubauten mit geringem Energieverbrauch.
+Art. 15
+Elektroheizung und Elektroboiler
+1
+Der Neueinbau ortsfester elektrischer Widerstandsheizungen für die Gebäudeheizung oder als Zusatzheizung ist verboten.
 
-6
+7
 
 770.1
 
 Energiegesetz
 
-Art. 15
-Elektroheizungen
-1
-Ortsfeste elektrische Widerstandsheizungen dürfen nur mit Bewilligung des
-Amtes eingebaut werden.
+Die vollständige oder teilweise Erneuerung ortsfester elektrischer Widerstandsheizungen ist nur erlaubt, wenn
+a) der Wärmebedarf des von der Erneuerung betroffenen Gebäudeteils
+mindestens zur Hälfte mit erneuerbaren Energien gedeckt wird; oder
+b) der Strombedarf für die Beheizung des von der Erneuerung betroffenen
+Gebäudeteils mindestens zur Hälfte mit am Standort erzeugtem erneuerbarem Strom gedeckt wird; oder
+c) das Gebäude bei der Gebäudehülle mindestens die GEAK-Klasse C
+(Gebäudeenergieausweis der Kantone) erreicht.
+3
+Der Neueinbau und die Erneuerung einer direkt-elektrischen Erwärmung
+des Warmwassers sind nur erlaubt, wenn
+a) das Warmwasser während der Heizperiode mit dem Wärmeerzeuger für
+die Raumheizung erwärmt oder vorgewärmt wird; oder
+b) mindestens 50 % des Warmwassers mit erneuerbaren Energien oder
+Abwärme erwärmt werden; oder
+c) bei einer teilweisen Erneuerung in einem Mehrfamilienhaus die Bedingungen nach Buchstaben a oder b spätestens bei der Erneuerung des
+hausinternen Trinkwasserverteilsystems eingehalten werden.
+4
+Ausnahmen können für provisorische Anlagen, Notanlagen und besondere
+Fälle gewährt werden.
 2
-Der Staatsrat erlässt die Ausführungsvorschriften.
+
 Art. 15a Beleuchtung
 1
 Als Beleuchtung gelten mobile und stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Objektbeleuchtungen und Beleuchtungen
@@ -306,6 +361,13 @@ sind verboten. Die Gemeinde kann aus wichtigen Gründen befristete Ausnahmen bew
 5
 Die Gemeinden können in einem Reglement besondere Anforderungen an
 die Energieeffizienz, die Leuchtstärke und die Beleuchtungsdauer stellen.
+
+8
+
+770.1
+
+Energiegesetz
+
 Art. 16
 Lüftungs- und Klimaanlagen
 1
@@ -323,13 +385,6 @@ Art. 17
 Wärmerückgewinnung
 1
 Die Abwärme insbesondere aus neuen Anlagen in Industrie- und Gewerbebetrieben, aus mechanischen Lüftungs-, Abluft-, Kühlungs- und Klimaanlagen sowie aus Elektrizitätserzeugungsanlagen muss genutzt werden.
-
-7
-
-770.1
-
-Energiegesetz
-
 Art. 18
 Schwimmbäder
 1
@@ -348,11 +403,19 @@ Art. 19
 Bewilligungsverfahren
 1
 Bau oder Umbau einer mit fossilen Brennstoffen betriebenen Elektrizitätserzeugungsanlage müssen vom Amt bewilligt werden.
-2
+
+9
+
+770.1
+
+Energiegesetz
+
 Die Bewilligung wird nur gewährt, wenn:
 a) die Gesuchstellerin oder der Gesuchsteller belegt, dass ein überwiegender Teil der Abwärme genutzt wird;
 b) es sich um ein Notstromaggregat handelt;
 c) die Anlage nicht ans Elektrizitätsnetz angeschlossen ist.
+2
+
 Art. 20
 Anschlussbedingungen für unabhängige Produzenten
 1
@@ -362,13 +425,6 @@ denjenigen der Bundesgesetzgebung.
 Das Amt kann im Einzelfall die Vergütung für die Überschussenergie herabsetzen, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
 3
 Es ist bei Streitfällen zuständig für die Festlegung der Anschlussbedingungen für unabhängige Stromproduzenten.
-
-8
-
-770.1
-
-Energiegesetz
-
 5
 
 Förderungsmassnahmen und Finanzhilfen
@@ -396,7 +452,13 @@ Förderungsmassnahmen und Finanzhilfen
 Der Kanton fördert die sparsame und rationelle Nutzung aller Energien und
 die Nutzung erneuerbarer Energien; er kann Vereinigungen, die eines der in
 diesem Gesetz vorgesehenen Ziele verfolgen, unterstützen.
-2
+
+10
+
+770.1
+
+Energiegesetz
+
 Zu diesem Zweck kann er folgende Massnahmen finanziell unterstützen:
 a) Energiesparmassnahmen in Gebäuden oder an Anlagen;
 b) Massnahmen zur Erhöhung der Energieeffizienz;
@@ -408,12 +470,7 @@ Der Staatsrat legt unter Berücksichtigung der Ziele und Prioritäten der
 kantonalen Energiepolitik fest, welche Bereiche zu fördern sind, und bestimmt die technischen Bedingungen und den Subventionssatz.
 4
 Das Amt wird mit dem Vollzug der Massnahmen beauftragt.
-
-9
-
-770.1
-
-Energiegesetz
+2
 
 Art. 24
 Forschung, Entwicklung und Demonstration
@@ -448,6 +505,12 @@ bestehende Kommission angeschlossen werden oder eine solche erweitern
 kann.
 2
 Regionale Kommissionen, die mehrere kommunale Kommissionen vertreten, können von den betroffenen Gemeinden eingesetzt werden.
+11
+
+770.1
+
+Energiegesetz
+
 Art. 28
 Vollzugskontrolle
 1
@@ -460,13 +523,6 @@ Vollzug dieses Gesetzes kontrollieren und dazu Gebäude und Anlagen
 besichtigen; wenn nötig kann es die Gemeinde zum Handeln auffordern und
 den Fall dem Oberamtmann melden. Für die Finanzierung dieser Kontrollen
 werden Gebühren erhoben, soweit Mängel festgestellt wurden.
-
-10
-
-770.1
-
-Energiegesetz
-
 Art. 29
 Sanktionen
 1
@@ -501,6 +557,13 @@ Art. 33
 Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
 folgt geändert:
 ...
+
+12
+
+770.1
+
+Energiegesetz
+
 Art. 34
 Aufhebung bisherigen Rechts
 1
@@ -515,13 +578,7 @@ Datum des Inkrafttretens fest. 3)
 
 Datum des Inkrafttretens: 1. Oktober 2000 (StRB 26.09.2000).
 
-11
-
-770.1
-
-Energiegesetz
-
-12
+13
 
 770.1
 
@@ -560,6 +617,16 @@ Beschluss
 15.05.2013
 15.05.2013
 15.05.2013
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
 
 Berührtes Element
 Erlass
@@ -594,6 +661,16 @@ Art. 16
 Art. 17
 Art. 18a
 Art. 25
+Art. 3a
+Art. 11b
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a)
+Art. 15 Abs. 2, b)
+Art. 15 Abs. 2, c)
+Art. 15 Abs. 3
+Art. 15 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -628,6 +705,16 @@ geändert
 geändert
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.10.2000
@@ -662,6 +749,16 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Quelle (ASF seit 2002)
 BL/AGS 2000 f 400 / d 373
@@ -696,36 +793,38 @@ AGS 2000 d 674
 2013_033
 2013_033
 2013_033
-
-Inkrafttreten
-01.10.2000
-01.02.2010
-01.08.2013
-01.08.2013
-01.01.2003
-01.08.2013
-01.07.2001
-01.01.2010
-01.08.2013
-01.08.2013
-01.07.2001
-
-Quelle (ASF seit 2002)
-BL/AGS 2000 f 400 / d 373
-2009_119
-2013_033
-2013_033
-2002_120
-2013_033
-AGS 2000 d 674
-2008_154
-2013_033
-2013_033
-AGS 2000 d 674
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+09.06.2000
+
+14
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.10.2000
+BL/AGS 2000 f 400 / d 373
+
+770.1
+
+Energiegesetz
+Berührtes Element
+Art. 3a
 Art. 5
 Art. 5
 Art. 6
@@ -736,43 +835,19 @@ Art. 8
 Art. 8
 Art. 9
 Art. 10
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-09.06.2000
-13.11.2009
-15.05.2013
-15.05.2013
-14.11.2002
-15.05.2013
-15.11.2000
-02.12.2008
-15.05.2013
-15.05.2013
-15.11.2000
-
-13
-
-770.1
-
-Energiegesetz
-Berührtes Element
 Art. 11a
+Art. 11b
 Art. 13
 Art. 13a
 Art. 15
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a)
+Art. 15 Abs. 2, b)
+Art. 15 Abs. 2, c)
+Art. 15 Abs. 3
+Art. 15 Abs. 4
 Art. 15a
 Art. 16
 Art. 16
@@ -794,8 +869,28 @@ Art. 29
 Änderungstyp
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -815,10 +910,30 @@ geändert
 geändert
 
 Beschluss
+27.06.2019
+13.11.2009
 15.05.2013
+15.05.2013
+14.11.2002
+15.05.2013
+15.11.2000
+02.12.2008
 15.05.2013
 15.05.2013
 15.11.2000
+15.05.2013
+27.06.2019
+15.05.2013
+15.05.2013
+15.11.2000
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
 15.05.2013
 15.11.2000
 15.05.2013
@@ -837,13 +952,33 @@ Beschluss
 15.11.2000
 31.05.2010
 
-14
+15
 
 Inkrafttreten
+01.01.2020
+01.02.2010
 01.08.2013
+01.08.2013
+01.01.2003
+01.08.2013
+01.07.2001
+01.01.2010
 01.08.2013
 01.08.2013
 01.07.2001
+01.08.2013
+01.01.2020
+01.08.2013
+01.08.2013
+01.07.2001
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2013
 01.07.2001
 01.08.2013
@@ -863,10 +998,30 @@ Inkrafttreten
 01.01.2011
 
 Quelle (ASF seit 2002)
+2019_059
+2009_119
 2013_033
+2013_033
+2002_120
+2013_033
+AGS 2000 d 674
+2008_154
 2013_033
 2013_033
 AGS 2000 d 674
+2013_033
+2019_059
+2013_033
+2013_033
+AGS 2000 d 674
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
+2019_059
 2013_033
 AGS 2000 d 674
 2013_033
