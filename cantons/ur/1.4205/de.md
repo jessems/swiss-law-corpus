@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.4205"
 title: "REGLEMENT zum Kantonalen Registerharmonisierungsgesetz"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/90698/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/240152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18262"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 1.4205
 REGLEMENT
 zum Kantonalen Registerharmonisierungsgesetz (KRGR)
-(vom 11. Januar 20111; Stand am 1. Februar 2014)
+(vom 11. Januar 20111; Stand am 1. Januar 2020)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 9, 11, 14 und 25 des Gesetzes vom 30. November 2008
@@ -94,9 +94,7 @@ Artikel 4
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Februar 2011 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Markus Züst
-Der Kanzleidirektor: Dr. Peter Huber
+
 Gemeinderegistersystem (GERES)
 Finanzdirektion, Amt für Informatik
 7
@@ -111,6 +109,9 @@ RB 3.2521
 2
 
 1.4205
+Im Namen des Regierungsrats
+Der Landammann: Markus Züst
+Der Kanzleidirektor: Dr. Peter Huber
 Anhang:
 – Zugriffsberechtigungen auf die kantonale Datenplattform GERES
 
@@ -119,90 +120,86 @@ Anhang:
 1.4205
 Anhang
 Zugriffsberechtigungen auf die kantonale Datenplattform GERES 10
-1. Zugriffsberechtigte Behörden, Stellen und Dritte
+1. Zugriffsberechtigte Behörden, Stellen und Dritte11
 
-Zugriffsberechtigte
+Zugriffberechtge
 
 Merkmalsgruppe
 (1)
 
-Finanzdirektion
+Finanzdirektin
+Amt für Finanzen: Statistik
+M1/5
+Amt für Informatik: etrieb GERES
+M1
 Amt für Finanzen
-M2
-Amt für Informatik: Betrieb
-M2
-GERES
+M2/3
 Amt für Steuern
 M2
 Amt für Informatik und Amt für
-M1
-Steuern: nur für andere Adressarten wie sek. Steuerpflichtige
-und Finanzadressen
+Steuern: nur für andere AdressM1
+arten wie sek. Steuerpfiictige und
+Finanzadressen
 Amt für Personal
 M3
 Pensionskasse Uri
 M4
 Urner Gemeinden
-Einwohnerkontrolle
-M1
-Rechenzentrum Altdorf
+Einwocnerkontrolle
 M2
-Korporation Uri
+Reicenzentrum Altdorf
+M2
+Kirpiratin Uri
 M3
-Betreibungsämter Uri
+Betreibungfämter Uri
 M4
 Kirchgemeinden
 M4
 Landammannamt
 Passbüro
 M4
-Auslandschweizer-Wahlregister
+Auslandsicweizer-Waclregister (9)
 M1
-(9)
-Baudirektion
-Bildungs- und Kulturdirektion
-Direktionssekretariat:
+Baudirektin
+Bildungf- und Kulturdirektin
+Direktionssekretariat: iCaampus
 M2
-Schulanwendungen iCampus
 Direktionssekretariat: Stipendien
 M3
-Abteilung Sport:
+Abteilung Kultur und Sport:
 M3
-Teilnehmende J+S-Kurse
-Amt für Berufsbildung und MittelM3
-schulen: Anwendung ICS Escada
-bwz uri: Verwaltung der SchülerM3
-daten mit ICS Escada
-Verwaltung Kantonale Mittelschule
+Teilnecmende J+S-Kurse
+Amt für eratungsdienste
 M3
-Uri: Verwaltung der Schülerdaten
-Gesundheits-, Sozial- und Umweltdirektion
-AHV/IV, Sozialversicherungsstelle
+Amt für erufsbildung:
+M3
+Anwendung ICaS Esiada
+bwz uri: Verwaltung der SicülerM3
+daten mit ICaS Esiada
+Verwaltung Kantonale Mitelsicule
+M3
+Uri: Verwaltung der Sicülerdaten
+Gefundheitf-, Sizial- und Umweltdirektin
+Direktionssekretariat
+M3
+AHV/IV, Sozialversiicerungsstelle
 M4
-Amt für Gesundheit
-M4
-und Zentralschweizer Krebsregister
-KESB
+Amt für Gesundceit und Soziales
+M3
+Amt für Umweltsicutz
+M3
+Zentralsicweizer Krebsregister
+M3
+KES
+M7
+Juftzdirektin
+DS und Amt für Justizvollzug:
 M2
-Justizdirektion
-Amt für Justiz: Zivilstandsregister,
-M2
-Handelsregister, Vostra
-Gerichte
-M4
-Amt für das Grundbuch
-M2
+Zivilstandsregister,
 
 Identifikatoren
-AH
-EG
-UI
-VN
-ID
-D
-(2)
-(3)
-(4)
+AHVN EGID UID
+(2) (3) (4)
 
 Raum
 
@@ -222,43 +219,51 @@ Abo
 
 x
 x
-
 x
 x
 
 x
 x
-
-KT
-KT
-
-x
-
 x
 x
 
 x
 x
-
-x
-x
-
-x
-x
-
 x
 x
 
 KT
 KT
+KT
+KT
 
 x
 x
-
 x
 x
 
 x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+KT
+
+x
+
+x
+
 x
 
 x
@@ -307,6 +312,7 @@ x
 x
 x
 x
+x
 
 x
 x
@@ -318,33 +324,20 @@ x
 
 x
 -
-
--
-
-KT
-KT
-
-x
-
-x
-x
-
-x
--
-
-x
-
-x
 
 -
 
 KT
+KT
 
+x
+x
+
+x
+x
+
+x
 -
-
-x
-
-x
 
 x
 x
@@ -408,27 +401,8 @@ x
 x
 
 x
-x
 
 x
-x
-
--
-
-KT
-KT
-
--
-
-x
-x
-
-x
-x
-
-x
-
--
 
 -
 
@@ -438,6 +412,59 @@ KT
 
 x
 
+x
+
+x
+
+x
+
+-
+
+KT
+
+-
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+-
+
+-
+
+KT
+KT
+KT
+KT
+KT
+KT
+
+-
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
 -
 
 x
@@ -452,100 +479,30 @@ KT
 
 x
 
--
-
-x
 x
 
-x
-x
-
-x
-x
-
-KT
-KT
-
--
-
-x
-x
-
-x
-x
-
-Fassung gemäss RRB vom 21. Januar 2014, in Kraft gesetzt auf den 1. Februar 2014
-(AB vom 7. Februar 2014).
+Fassung gemäss RRB vom 7. Januar 2020, in Kraft gesetzt auf den 1. Januar 2020 (AB
+vom 17. Januar 2020).
+11
+Fassung gemäss RRB vom 7. Januar 2020, in Kraft gesetzt auf den 1. Januar 2020 (AB
+vom 17. Januar 2020).
 10
 
 4
 
 1.4205
-Sicherheitsdirektion
-Amt für Kantonspolizei
-Amt für Strassen- und
-Schiffsverkehr
-Abteilung Kreiskommando
-und Wehrpflichtersatz
-Volkswirtschaftsdirektion
+Handelsregister, Vostra
+Geriicte, Staatsanwaltsicaf
+Amt für das Grundbuic
+Sicherheitfdirektin
+Amt für Kantonspolizei: Mais
+Amt für Strassen- und Sicifsverkecr
+Amt für evölkerungssicutz und
+Militär: Wecrpfiictersatz; Pisa
+Vilkfwirtfchaftfdirektin
 Amt für Arbeit und Migration
-
-M2
-M3
-
-x
-x
-
-x
--
-
-x
-x
-
-KT
-KT
-
--
-
-x
-x
-
-x
-x
-
-M3
-
-x
-
--
-
--
-
-KT
-
--
-
-x
-
-x
-
-M2
-
-x
-
-x
-
--
-
-KT
-
--
-
-x
-
-x
-
-- = keine Berechtigung x = Berechtigung
+Direktionssekretariat
+- = keine Berechtigung
 (1)
 (2)
 (3)
@@ -556,6 +513,92 @@ x
 (8)
 (9)
 
+M2
+M2
+
+x
+x
+
+x
+x
+
+x
+x
+
+KT
+KT
+
+-
+
+x
+x
+
+x
+x
+
+M7
+M3/9
+
+x
+x
+
+x
+-
+
+x
+x
+
+KT
+KT
+
+-
+
+x
+x
+
+x
+x
+
+M3/8
+
+x
+
+-
+
+-
+
+KT
+
+-
+
+x
+
+x
+
+M2
+M2
+
+x
+x
+
+x
+x
+
+-
+
+KT
+KT
+
+-
+
+x
+x
+
+x
+x
+
+x = Berechtigung
+
 Merkmalsgruppen gemäss Ziffer 2 des Anhanges
 AHV-Versichertennummer (AHVNR13)
 Eidgenössischer Gebäudeidentifikator (EGID)
@@ -564,405 +607,1282 @@ Raum: Gemeinden erhalten die Zugriffsberechtigung für ihre Gemeinde (GD), kanto
 ganzen Kanton (KT), das Rechenzentrum Altdorf (RA) für alle Nest-Gemeinden
 Historie: Berechtigung für den Zugriff auf historisierte Datensätze, um Verläufe nachvollziehbar zu machen
 Export: Berechtigung zum elektronischen Datenexport
-Abonnement: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+Abonnement/Service: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen
 Merkmalsgruppe gilt nur für das Register Auslandschweizer, Datenhoheit
 
-2. Merkmalsgruppen
+5
 
-Merkmale
-Personendaten
+1.4205
+2. Materialgruppen12
+Merkmalsgruppe GERES intern
+Gruppe
+Identifikation
 
-Amtlicher Name
-Vorname
-AHVNR13
-alte AHV-Nummer
-Personennummer Gemeinde
-kantonale Personennummer
+Namen
+
+Staatsangecörigkeit
+
+Zivilstand
+
+Versiciedenes
+
+Merkmal
+Amtliicer Name
+Vornamen
+Geburtsdatum
+Gesicleict
+Gemeinde Personen-ID
+Versiicerungsnummer
+(AHVN13)
+AHV-Nummer
 ZAR-Nummer
 EU Personen-ID
 ZEMIS-ID
 Vera-ID
 Kantonale Personen-ID
 Andere Personen-ID
-Geburtsdatum
-Todesdatum
-Geschlecht
 Aliasname
 Allianzname
 Rufname
-Vorname Vater, amtlicher Name Vater
-Vorname Mutter, amtlicher Name Mutter
 Lediger Name
 Anderer Name
-Name Geburtsort, BFS-Nr. Gemeinde, Land, KT
-Konfession
-Korrespondenzsprache
-Nationalität
-Heimatort, Kantonskürzel
+Amtliicer Name Vater
+Amtliicer Naicweis Name Vater
+Amtliicer Name Muter
+Amtliicer Naicweis Name
+Muter
+Name im ausländisicen Pass
+Name gemäss Deklaration
+Namen gültig ab
+Anrede
+Titel
+Status Staatsangecörigkeit
+Staatsangecörigkeit
+Staatsangecörigkeit gültig ab
+Heimatort
 Erwerbsgrund
 Erwerbsdatum
 Entlassungsdatum
 Ausländerkategorie
-gültig bis Ausländerkategorie
-Name im ausländischen Pass
-Datensperre
-Schriftensperre
-Personenstatus
+Ausländerkategorie gültig ab
+Ausländerkategorie gültig bis
+Einreisedatum
+Zivilstand
+Datum Zivilstandsänderung
+Trennungsbeginn
+Trennungsende
+Aufösungsgrund
+Trennung
+Amtliicer Naicweis Zivilstand
+Trauungsort
+Eingesicränktes Stimm- und
+Waclreict
 
-Merkmalsgruppen
 M1
-M2
-M3
-M4
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-M
-L
-L
-L
-M
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-L
-M
-L
-L
-M
-L
-L
-M
-L
-L
-L
+x
+x
+x
+x
+x
+x
 
-5
+M2
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+M3
+x
+x
+x
+x
+x
+x
+
+M4
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+
+M5
+x
+x
+x
+x
+x
+x
+
+M6
+x
+x
+x
+x
+
+M7
+x
+x
+x
+x
+
+M8
+x
+x
+x
+x
+
+M9
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+x
+
+x
+
+x
+x
+
+x
+
+x
+x
+
+x
+
+x
+x
+
+Eingefügt gemäss RRB vom 7. Januar 2020, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 17. Januar 2020).
+12
+
+6
+
+x
+x
+x
+x
+x
+x
+
+x
+x
 
 1.4205
 
 Adressdaten
 
-Berufsdaten
+eruf
 
-Beziehungsdaten
+Kantonale Atribute
+eziecungen
 
-Kantonale Attribute
-
-Fehlerkennzeichen
+Militärdienstpfiictangaben
+Wecrdienstpfiict- / Feuerwecrdienstpfiictangaben
+Zivilsicutzdienstpfiictangaben
+Güter- und/oder erbreictliice
+Vereinbarungen
+Krankenversiicerungsangaben
+Geburtsort
+Todesdatum
+Todesort
+Konfession
+Datum eginn der Gültigkeit
+der Konfessionszugecörigkeit
+Korrespondenzspraice
+Datensperre
+Datensperre gültig ab
+Datensperre gültig bis
+Sicrifensperre
+Sicrifensperre gültig ab
+Sicrifensperre gültig bis
 Notizen zu Personen
 Notizen zu Ereignissen
-Haushalt-Nr.
-Zivilstand
-Datum Zivilstandsänderung
-Trennungsdatum
-Auflösungsgrund
-Trennung
-Status Staatsangehörigkeit, Name, Iso
-Zustelladresse, Kontaktadresse
-Meldegemeinde, BFS-Nr., Name, Kanton
-Aufenthaltsadresse
-Adresszusatz 1, 2, Postfach, … PLZ CH,
-PLZ Zusatzziffer, ... Gebiet, Ortsname
+Feclerkennzeiicen
+Personenstatus
+Zustelladresse
+Kontakt gültig ab
+Kontakt gültig bis
+Meldegemeinde
+Aufentcaltsadresse
 EGID
 EWID
-Haushaltsart
+Hauscaltart
 Umzugsdatum
-Herkunftsort
 Zuzugsdatum
-Ort CH, Ort Ausland, Anrede, Namen, Titel,
-Adresszusatz 1, PLZ, Gebiet …
+Herkunfsort
 Wegzugsdatum
-Zielort CH, Ort Ausland, Anrede, Namen, Titel,
-Adresszusatz 1, PLZ, Gebiet …
-Nebenwohnsitz
-Ort in der Schweiz / Secondary Residence
-Berufsbezeichnung
+Zielort
+Nebenwocnsitz
+erufsbezeiicnung
 Erwerbstätigkeit
 Arbeitgeber
-Arbeitgeberort
+Arbeitgeberadresse
 Arbeitsadresse
-Ehepartner, eingetragener Partner
-Eltern mit Sorgerecht
-Eltern ohne Sorgerecht
-Pflegeeltern
-Beistand
-Beirat
+UID Arbeitgeber
+Angaben Gültig ab
+Angaben Gültig bis
+Muterspraice (FR)
+Autobesitzer (FR)
+esitzt Fücrersicein (FR)
+Partner
+Eltern mit Sorgereict
+Eltern ocne Sorgereict
+Pfegeeltern
+eistand
+eirat
 Vormund
-Vorsorgebeauftragter
-Kinder mit Sorgerecht
-Kinder ohne Sorgerecht
-Geschwister
-Sorgerecht
+Vorsorgebeaufragter
+Kinder mit Sorgereict
+Kinder ocne Sorgereict
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+7
+
+1.4205
+Gesicwister
+Sorgereict
 Gesetzesgrundlage
-Muttersprache (FR)
+Identifikator der eziecung
+eziecung gültig ab
+Hauscalt
+leer = keine Berechtigung
 
-- = keine Berechtigung M = Mutation L = nur Lesen
+Legende:
+M1: ur-m1-db
+M2: ur-m2-db
+M3: ur-m3-db
+M4: ur-m4-db
+M5: ur-m5- akom-db
+M6: ur-m6-eUmzug-db
+M7:ur-m7-PI-Webserviie-db
+M8:ur-m8-Pisa-db
+M9: ur-m9-iari-piws
 
-6
+8
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
+x = Berechtigung
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+x
+x
+x
+x
+x
+x
 
-L
-L
-L
-L
-L
-L
-L
+x
+x
+x
+x
+x
+x
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+x
+x
+x
+x
 
-M
-M
-M
-M
-M
-M
-M
+x
 
-L
-L
-L
-L
-L
-L
-L
+x
 
-L
-L
-L
-L
-L
-L
+x
 
-L
-L
-L
-L
-L
-L
+x
 
-M
-M
+1.4205
+3. Funktionsgruppen13
+Funktinsgruppe GERES intern
+Gruppe
+Ansiicten
 
-L
-L
+Datenlieferungen
 
-L
-L
+Administration
 
-L
-L
+Funktin
+Login
+Personen suicen und anzeigen
+Personen-History einsecen: Alle Versionen (Zeitsicnitze) der Personendaten einsecen
+Gelösicte Personen einsecen
+Data Import: Liste aller Datenübernacmen
+Gemeindefusion
+Meldeilient für Einwocnerkontrollen
+ZEMIS Info siicten
+Export im Format CaSV
+Export im Format eCaH-0020 Forgiving
+Export im Format eCaH-0099
+Plausibilisierung
+Prüfung Zu-/Wegzüge
+Notizen zu Personen und Ereignissen
+anzeigen und erfassen
+Liste zum Ausdruiken
+Details einer Person druiken
+Datenzugrif mit anonymisiertem Logging
+Dascboard
+Gemeindelisten verwalten
+Gemeindelisten verwenden
+Gemeindeübergreifende Gesamtcistorie der Person
+Karte Anzeigen
+Pendenzen verwalten
+Validierungslieferung
+Statistiklieferung
+Datenlieferung für evölkerungsstatistik
+Export im Format eCaH-0020 Striit
+Export im Format eCaH-0020 Forgiving
+Datenlieferungen RTVG
+PIX Export
+Export Krebsregister
+Gesamtkiricgemeinde Auswertung
+Ad Hoi Reports
+Administration
+ereictigungen Verwalten: Erlaub das
+Vergeben von ereictigungen
+etrieb: aticjobs steuern und ansecen
+Monitor: Java Monitoring
+Meldungsexport: Export von Meldungen zu Testzweiken
+Regeln mutieren
+Druikansiict enutzer
+Administration RoutingServiie
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
+F1
+x
+x
+x
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+F2
+x
+x
+x
 
-L
--
+x
+x
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
--
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+
+x
+
+F3
+x
+x
+
+F4
+x
+x
+x
+
+F5
+x
+x
+
+F6
+x
+x
+
+F9
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+F10
+
+x
+x
+x
+
+x
+x
+
+x
+
+x
+
+Eingefügt gemäss RRB vom 7. Januar 2020, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 17. Januar 2020).
+13
+
+9
+
+1.4205
+
+Ereignisse
+
+Sonderbereictigungen
+Serviies Externe
+Systeme
+
+PersonIndex
+
+Adressregister
+
+Skriptengine
+Logdateien aufisten und cerunterladen
+Person lösicen
+ereinigung: Feclercafe Meldungen
+bearbeiten
+Meldungen verarbeiten: z. . Meldungen wiedercolen
+Kontrolle Zuzug-Wegzug
+Regeln anzeigen
+Test Driver
+Auskunf Meldungen
+Sonderbereictigung Download ocne
+ereictigung auf alle Personendaten
+Vollständige Abfrage
+Person Info Web Serviie
+Persondenidentifikation Web Serviie
+(eUmzug)
+ereictigungsserviie
+ereictigungsanfrage für andere Applikationen
+Meldungsweiterleitung
+Temporäre Identifikation
+Administration
+Reverse Identifier Registration Serviie
+Suice
+Calearing
+Administration
+Suice
+Address Information Serviie
+
+leer = keine Berechtigung
+
+Legende:
+F1: ur-f-admin-all
+F2: ur-f-statistikamt
+F3: ur-f-ocne cistory
+F4: ur-f-mit cistory
+F5: ur-f-bakom
+F6: ur-f-eUmzug
+F7:ur-f-PI-WebServiie
+F8:ur-f-routing
+
+10
+
+x = Berechtigung
+
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+1.4205
+4. Personenfilter14
+Beschreibung Persinenflter
+
+Bezeichnung GERES
+
+Alter
+Ausländerkategorie
+
+AGE
+RESIDENCaE_PERMIT_T
+YPE
+SEX
+NATIONALITY
+DATA_LOCaK
+MARITAL_STATUS
+MUNICaIPALITY
+RELIGION
+CaITIZENSHIP
+PERSON_STATE
+RESIDENT_STATE
+PIX_ENTRY
+PIX_FAMILY_ENTRY
+
+Gesicleict
+Staatsangecörigkeit
+Datensperre
+Zivilstand
+Gemeindezugecörigkeit
+Konfession
+Fremdenpolizei
+Personenstatus
+Meldevercältnis
+PIX Eintrag
+PIX Eintrag Familienangecörige
+PIX Calearing
+
+PIX_CaLEARING
+
+Kinfguriert als verfügbar
+
+Variabeln kinfguriert
+
+x
+x
+
+Alle
+Alle
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Alle
+Alle
+Alle
+Alle
+Gemeinde-ID, Alle
+Alle
+Alle
+Alle
+Alle
+Keine
+Keine
+Keine
+
+Eingefügt gemäss RRB vom 7. Januar 2020, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 17. Januar 2020).
+14
+
+11
+
+1.4205
+5. Ereignisfiler15
+
+Ereignisfilter GERES intern
+Gruppe
+Zuzug / Umzug / Abgang
+
+Partner
+
+Staatsangehörigkeit / Bürgerrecht / Fremdenkontrolle
+
+Ereignis
+Geburt
+Tod
+Verschollen
+Zuzug
+Wegzug
+Umzug innerhalb Gemeinde
+Umwandlung Meldeverhältnis
+Aufhebung Verschollenerklärung
+Korrektur Meldeverhältnis
+Korrektur Geburtsinformationen
+Korrektur Todesangaben
+Eheschliessung
+Trennung
+Aufhebung Trennung
+Scheidung
+Zivilstandsänderung Partner/in
+Ungültigerklärung Ehe
+Namensänderung
+Eintragung Partnerschaft
+Auflösung Partnerschaft
+Korrektur Beziehungsdaten
+Korrektur Zivilstandsinformationen
+Einbürgerung Ausländer
+Einbürgerung Schweizer in Gemeinde
+Bürgerrechtsentlassung aus Gemeinde
+Aberkennung Schweizer Bürgerrecht
+Ausländerkategorie
+Wechsel Staatszugehörigkeit
+Verlängerung Ausländerbewilligung
+Änderung Bürgerrecht
+Korrektur Staatsangehörigkeit
+Korrektur Heimatinformationen
+
+E1
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Eingefügt gemäss RRB vom 7. Januar 2020, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 17. Januar 2020).
+15
+
+12
+
+1.4205
+Adressen / Sperren
+
+Kinder / Kindes- und Erwachsenenschutzmassnahmen
+
+Diverses
+
+Konfession
+Identifikatoren / Gelöscht im
+Register
+Rechten / Pflichten
+
+Korrektur Ausländerkategorie
+Zustelladresse
+Änderung Datensperre
+Änderung Schriftensperre
+Korrektur Adressdaten
+Korrektur Zustelladresse
+Korrektur Datensperre
+Korrektur Schriftensperre
+Kindes- und erwachsenenschutzrechtliche Massnahme
+Aufhebung kindes- und erwachsenenschutzrechtliche Massnahme
+Änderung elterlicher Sorge
+Wechsel kindes- und erwachsenenschutzrechtliche Massnahme
+Korrektur kindes- und erwachsenenschutzrechtliche Beziehung
+Korrektur Elternbeziehung
+Arbeitgeberwechsel / Änderung
+der beruflichen Tätigkeit
+Korrektur Person
+Korrektur Angaben zum Arbeitgeber und der beruflichen Tätigkeit
+Korrektur Namensinformationen
+Korrektur Korrespondenzsprache
+Korrekturpersonenzusatzangaben
+Konfessionswechsel
+Korrektur Konfession
+Korrektur Identifikatoren
+Gelöscht im Register
+Umschlüsselung
+Ändern Militärdienstpflichtangaben
+Ändern Zivilschutzdienstpflichtangaben
+Ändern Wehrdienstpflichtangaben
+Ändern Krankenversicherungsangaben
+Ändern güter- und/oder ergrechtliche Vereinbarungen
+Korrektur politische Rechte
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Legende:
+E1: ur-e1-all-data
+
+13
