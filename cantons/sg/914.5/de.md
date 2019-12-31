@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.5"
 title: "Verordnung über die Gebühren für Amtshandlungen der Grundbuchämter und für die Durchführung von Grundstückschätzungen"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/71874/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/71876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14222"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Gebühren für Amtshandlungen der Grundbuchämter
 und für die Durchführung von Grundstückschätzungen
-vom 10. November 2015 (Stand 1. April 2016)
+vom 10. November 2015 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -35,10 +35,8 @@ Dieser Erlass regelt die Erhebung der Gebühren für Amtshandlungen der Grundbuc
 
 2
 
-Er wird sachgemäss für Rechtsgeschäfte im Bereich des Alpbuches nach Art. 188
-des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911 /
-22. Juni 19425 und Art. 1 der Verordnung über das Alpbuch vom 22. März 19516
-angewendet.
+Er wird sachgemäss für Rechtsgeschäfte über selbständige Anteilrechte an privatrechtlichen Korporationen und die darauf bezogenen Amtshandlungen des Grundbuchamtes nach Art. 187 und 188 des Einführungsgesetzes zum Schweizerischen
+Zivilgesetzbuch vom 3. Juli 19115 sowie nach der Verordnung über die selbständigen Anteilrechte und das Alpbuch vom 2. Juli 20196 angewendet.7
 Art. 2
 
 Richtlinien über die Gebührenbemessung
@@ -55,10 +53,10 @@ sGS 814.1.
 3
 sGS 951.1.
 4	Abgekürzt GB-GebV; in Vollzug ab 1. April 2016.
-5
-sGS 911.1.
-6
-sGS 914.41.
+5	sGS 911.1.
+6	sGS 914.41.
+7	Geändert durch Abschnitt II der V über die selbständigen Anteilrechte und das Alpbuch vom
+2. Juli 2019, nGS 2019-053 (sGS 914.41).
 
 nGS 2016-035
 
@@ -77,7 +75,7 @@ Steuerwert
 1
 
 Als Steuerwert nach diesem Erlass gilt der nach Art. 8 Bst. a der Verordnung über
-die Durchführung der Grundstückschätzung vom 5. Dezember 20007 ermittelte
+die Durchführung der Grundstückschätzung vom 5. Dezember 20008 ermittelte
 rechtskräftige Verkehrswert des Grundstücks, bei landwirtschaftlichen Grundstücken der landwirtschaftliche Ertragswert.
 
 II. Gebühren für Amtshandlungen der Grundbuchämter
@@ -119,7 +117,7 @@ ausserhalb der Amtsräume  . . . . . . . . . . . . . . . .
 Rechtsgeschäft  . . . . . . . . . . . . . . . . . . . . . . . . . .
 1.04	Öffentliche Beurkundung eines nicht beurkundungsbedürftigen Rechtsgeschäfts auf Parteibegehren  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1.05	Vorausverzicht auf ein gesetzliches Vorkaufsrecht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-7
+8
 
 2
 
@@ -179,8 +177,8 @@ zur gesamten Hand oder bei Liquidation einer Personengesellschaft wird die Gebü
 5
 
 Die Gebühr entfällt bei Eintragungen im Zusammenhang mit Bodenverbesserungen oder Bodenaustausch zum Zweck der Abrundung landwirtschaftlicher Betriebe
-nach Art. 954 Abs. 2 ZGB8 oder mit Umlegungen und Grenzbereinigungen nach
-dem Bundesgesetz über die Landwirtschaft vom 29. April 19989. Die Erhebung der
+nach Art. 954 Abs. 2 ZGB9 oder mit Umlegungen und Grenzbereinigungen nach
+dem Bundesgesetz über die Landwirtschaft vom 29. April 199810. Die Erhebung der
 Gebühr für die öffentliche Beurkundung bleibt vorbehalten.
 Art. 8
 
@@ -198,8 +196,8 @@ Fr.
 zuzüglich 0,5 Promille des darüber liegenden
 Erwerbspreises, ausgenommen in Fällen der
 Nr. 20.02 dieses Erlasses, im Rahmen von . . . .
-8
 9
+10
 
 200.– bis 10 000.–
 
@@ -226,12 +224,12 @@ Vertrags, im Rahmen von  . . . . . . . . . . . . . . . . .
 20.02.03	Ein- und Austritt von Mitgliedern einer Gemeinschaft zur gesamten Hand:
 	2 Promille des Erwerbspreises im Rahmen von
 20.02.04	Vereinigung, Inkorporation und Abtrennung
-von Gemeindeteilen nach dem Gemeindevereinigungsgesetz vom 17. April 200710:
+von Gemeindeteilen nach dem Gemeindevereinigungsgesetz vom 17. April 200711:
 1 Promille des Steuerwerts im Rahmen von  . .
 20.02.05	Fusion, Spaltung und Vermögensübertragung
 nach dem Bundesgesetz über Fusion, Spaltung,
 Umwandlung und Vermögensübertragung vom
-3. Oktober 2003 11:
+3. Oktober 2003 12:
 2 Promille des Erwerbspreises im Rahmen von
 20.02.06
 Urteil:
@@ -256,8 +254,8 @@ Miteigentümergemeinschaft, zuzüglich Gebühr
 gemäss Nr. 20.01 oder 20.02 dieses Erlasses auf
 einen allfälligen Aufpreis . . . . . . . . . . . . . . . . . .
 
-10
 11
+12
 
 4
 
@@ -313,7 +311,7 @@ oder der Grundpfandverschreibung inbegriffen.
 2
 
 Die Eintragungsgebühr, nicht jedoch die Gebühr für die allfällige Beurkundung
-nach Art. 5 und 6 dieses Erlasses, entfällt bei Eintragung eines Bodenverbesserungspfandrechts nach Art. 820 ZGB12.
+nach Art. 5 und 6 dieses Erlasses, entfällt bei Eintragung eines Bodenverbesserungspfandrechts nach Art. 820 ZGB13.
 
 Art. 10
 
@@ -343,7 +341,7 @@ unterschritten werden.
 21.02	Ausfertigung des Papier-Schuldbriefs bei Errichtung, Umwandlung oder Zerlegung . . . . . .
 300.–
 
-12
+13
 
 SR 210.
 
@@ -396,9 +394,9 @@ Pfandentlassung, je Pfandrecht . . . . . . . . . . . . .
 50.–
 21.15	Eintrag Gläubiger, Nutzniesser, Bevollmächtigter oder Vertreter nach Art. 144 Abs. 2 Bst. j
 der eidg Grundbuchverordnung vom 23. Sep50.–
-tember 201113, je Pfandrecht  . . . . . . . . . . . . . .
+tember 201114, je Pfandrecht  . . . . . . . . . . . . . .
 
-13
+14
 
 6
 
@@ -500,7 +498,7 @@ unlimitiertes Vorkaufsrecht . . . . . . . . . . . . . . . .
 100.– bis
 23.05	Aufhebung oder Änderung eines gesetzlichen
 100.– bis
-Vorkaufsrechts (Art. 681b Abs. 1 ZGB 14)  . . . . .
+Vorkaufsrechts (Art. 681b Abs. 1 ZGB 15)  . . . . .
 23.06	Ausschluss des Aufhebungsanspruchs der Miteigentümer  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vormerkung eines anderen persönlichen Rechts
 50.– bis
@@ -540,7 +538,7 @@ Es wird keine Gebühr erhoben für:
 a)	die Eintragung und Änderung von Anmerkungen öffentlich-rechtlicher Eigentumsbeschränkungen, ausgenommen Anmerkungen, für die eine Gebühr gemäss Nr. 24.01 erhoben wird, sowie von Grundlasten;
 b) Anmerkungen, die von Amtes wegen vorzunehmen sind, und deren Änderung.
 
-14
+15
 
 8
 
@@ -564,7 +562,7 @@ Fr.
 Veräusserungsbeschränkung nach Art. 30e Abs. 1
 des Bundesgesetzes über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge vom
-25. Juni 1982 15  . . . . . . . . . . . . . . . . . . . . . . . . . .
+25. Juni 1982 16  . . . . . . . . . . . . . . . . . . . . . . . . . .
 24.02	
 andere Anmerkungen oder Änderung einer
 Anmerkung, ausgenommen Nrn. 25.07 bis
@@ -616,7 +614,7 @@ Nr. 21.01 nicht.
 Anmerkung Reglement  . . . . . . . . . . . . . . . . . . .
 200.– bis
 
-15
+16
 
 3000.–
 1000.–
@@ -640,7 +638,7 @@ Fr.
 200.– bis
 25.09	Anmerkung Nachtrag zu Reglement oder Nutzungs- und Verwaltungsordnung . . . . . . . . . . .
 100.– bis
-25.10	Anmerkung Verwaltungsbeschlüsse, Gerichtsurteile und Verfügungen nach Art. 649a ZGB16
+25.10	Anmerkung Verwaltungsbeschlüsse, Gerichtsurteile und Verfügungen nach Art. 649a ZGB17
 
 500.–
 250.–
@@ -690,7 +688,7 @@ Erhöhung eines Pfandrechts teilt das ersteintragende Grundbuchamt die Gebühren
 beteiligten Gemeinden entfallenden Steuerwerte auf. Die Mindestgebühr je Grundbuchkreis beträgt Fr. 30.–. Die Eintragungsgebühr wird, wenn der Anteil für einen
 Grundbuchkreis kleiner ist, entsprechend erhöht.
 
-16
+17
 
 10
 
@@ -726,11 +724,11 @@ Gebührenfreie Amtshandlungen
 1
 
 Es wird keine Gebühr erhoben für:
-a)	die Bescheinigung des Tagebucheintrags nach Art. 81 Abs. 3 der Grundbuchverordnung vom 23. September 201117 und der Grundbucheintragung;
+a)	die Bescheinigung des Tagebucheintrags nach Art. 81 Abs. 3 der Grundbuchverordnung vom 23. September 201118 und der Grundbucheintragung;
 b)	andere als die in Art. 21 dieses Erlasses bezeichneten Anzeigen, einschliesslich
-Anzeigen nach Art. 969 Abs. 1 ZGB18;
+Anzeigen nach Art. 969 Abs. 1 ZGB19;
 c)	die Ergänzung von Personendaten nach Art. 90 der Grundbuchverordnung vom
-23. September 201119 bei Personen, die vor dem 1. Januar 2012 im Grundbuch
+23. September 201120 bei Personen, die vor dem 1. Januar 2012 im Grundbuch
 eingetragen worden sind.
 Art. 21
 
@@ -746,7 +744,7 @@ Nr.
 Fr.
 
 3.01	
-Schuldübernahmeanzeige (Art. 834 Abs. 1 ZGB 20)
+Schuldübernahmeanzeige (Art. 834 Abs. 1 ZGB 21)
 und Anzeige an Grundpfandgläubiger infolge
 Erbgang und Untererbgang . . . . . . . . . . . . . . . .
 3.02	Anzeigen im Rahmen des Vorkaufsrechtsverfahrens im Auftrag des Veräusserers . . . . . . . . .
@@ -754,10 +752,10 @@ Erbgang und Untererbgang . . . . . . . . . . . . . . . .
 3.03	Grundbuchauszug auf Papier oder elektronisch
 signiert, zuzüglich Fr. 10.– je weiteres Grundstück mit Ausnahme von Stammgrundstücken
 und Anmerkungsgrundstücken  . . . . . . . . . . . .
-17
 18
 19
 20
+21
 
 30.–
 300.–
@@ -797,23 +795,23 @@ Geschäft führen  . . . . . . . . . . . . . . . . . . . . . . . . . 			 bis 500
 3.10	Feststellung der vorkaufsberechtigten Personen
 auf Verlangen des Veräusserers (Art. 42, 47 und
 49 des Bundesgesetzes über das bäuerliche
-Bodenrecht vom 4. Oktober 199121), ohne Auslagen für Dokumentenbeschaffung  . . . . . . . . .
+Bodenrecht vom 4. Oktober 199122), ohne Auslagen für Dokumentenbeschaffung  . . . . . . . . .
 50.– bis 300.–
 3.11	Anwesenheit der Grundbuchverwalterin oder
 des Grundbuchverwalters bei einer freiwilligen öffentlichen Grundstücksversteigerung
 (Art. 189a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911 /
 100.– bis 1000.–
-22. Juni 1942 22)  . . . . . . . . . . . . . . . . . . . . . . . . .
-3.12	Verfahren nach Art. 976a und 976b ZGB 23, einschliesslich Erlass von Verfügungen . . . . . . . . .
+22. Juni 1942 23)  . . . . . . . . . . . . . . . . . . . . . . . . .
+3.12	Verfahren nach Art. 976a und 976b ZGB 24, einschliesslich Erlass von Verfügungen . . . . . . . . .
 100.– bis 1000.–
 3.13	
 Änderung der Gesellschafts- oder Gemeinschaftsform, des Namens, eines Vornamens, des
 Geschlechts, des Heimatorts, der Staatsangehörigkeit, der Firma, des Sitzes oder der Unternehmens-Identifikationsnummer (UID), je Person
 50.–
 
-21
 22
 23
+24
 
 12
 
@@ -826,7 +824,7 @@ Nr.
 
 Fr.
 
-3.14	Änderungen nach dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003 24 und dem Gemeindevereinigungsgesetz vom 17. April 200725
+3.14	Änderungen nach dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003 25 und dem Gemeindevereinigungsgesetz vom 17. April 200726
 bei Berechtigten von Dienstbarkeiten, Grundlasten, Vormerkungen und Grundpfandrechten
 3.15	Berichtigung eines Eintrags wegen Nichtigkeit
 des Rechtsgrundausweises . . . . . . . . . . . . . . . . .
@@ -850,7 +848,7 @@ Gebührenfreie Amtshandlungen
 
 Es wird keine Gebühr erhoben für:
 a) die Löschung sämtlicher Einträge im Grundbuch;
-b)	das öffentliche Bereinigungsverfahren nach Art. 976c ZGB 26 sowie Eintragungen
+b)	das öffentliche Bereinigungsverfahren nach Art. 976c ZGB 27 sowie Eintragungen
 und Änderungen im Rahmen dieses Verfahrens.
 
 Art. 23
@@ -861,9 +859,9 @@ Gebührentarif der Gemeinde
 
 Der Gemeinderat erlässt einen Tarif über die Gebühren für die Grundbuchbereinigung.
 
-24
 25
 26
+27
 
 SR 221.301.
 sGS 151.3.
@@ -881,28 +879,28 @@ Gebührentarif
 1
 
 Für Grundstückschätzungen nach Art. 12 des Gesetzes über die Durchführung
-der Grundstückschätzung vom 9. November 200027 werden Gebühren nach folgendem Tarif erhoben:
+der Grundstückschätzung vom 9. November 200028 werden Gebühren nach folgendem Tarif erhoben:
 Nr.
 
 Fr.
 
 5.01	Wenn ein Grundstück nicht besichtigt werden
 200.– bis 500.–
-kann (Art. 12 Abs. 1 Bst. b GGS 28) . . . . . . . . . . .
+kann (Art. 12 Abs. 1 Bst. b GGS 29) . . . . . . . . . . .
 5.02	Beantragte Neubeurteilung ohne Änderung der
 Schätzungswerte:
 	1 Promille des Steuerwerts bis Fr. 1 000 000.–
 zuzüglich 0,2 Promille des darüber liegenden
-Steuerwerts (Art. 12 Abs. 1 Bst. c GGS 29) im Rahmen von  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Steuerwerts (Art. 12 Abs. 1 Bst. c GGS 30) im Rahmen von  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 200.– bis 3000.–
 5.03	Vorläufige Schätzung eines landwirtschaftlichen
 Gewerbes oder Grundstücks (Art. 87 Abs. 1 des
 Bundesgesetzes über das bäuerliche Bodenrecht
 300.– bis 1500.–
-vom 4. Oktober 199130)  . . . . . . . . . . . . . . . . . . .
+vom 4. Oktober 199131)  . . . . . . . . . . . . . . . . . . .
 5.04	Genehmigung einer durch einen Schätzungsexperten vorgenommenen Ertragswertschätzung nach Art. 87 Abs. 2 des Bundesgesetzes
 über das bäuerliche Bodenrecht vom 4. Okto200.– bis 1500.–
-ber 199131  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ber 199132  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5.05	
 Schätzungskopie und Schätzungsunterlagen,
 je Grundstück . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -917,11 +915,11 @@ Auf gebührenpflichtige Amtshandlungen, die vor Vollzugsbeginn dieses Erlasses
 vorgenommen wurden, wird das neue Recht angewendet, wenn die Anmeldung zur
 Grundbucheintragung nach Vollzugsbeginn dieses Erlasses erfolgt.
 
-27
 28
 29
 30
 31
+32
 
 14
 
@@ -930,11 +928,3 @@ sGS 814.1.
 sGS 814.1.
 SR 211.412.11.
 SR 211.412.11.
-
-914.5
-
-15
-
-914.5
-
-16
