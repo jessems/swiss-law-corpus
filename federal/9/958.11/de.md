@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2019-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190831/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190831-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung, FinfraV)
-vom 25. November 2015 (Stand am 31. August 2019)
+vom 25. November 2015 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzmarktinfrastrukturgesetz vom 19. Juni 20151 (FinfraG),
@@ -1062,11 +1062,11 @@ g.
 regelmässig geprüft werden, um zu gewährleisten, dass die Anforderungen
 nach den Buchstaben a–f erfüllt sind.
 
-3 Er hat über schriftliche Vereinbarungen mit allen Teilnehmern mit einer besonde-
+3 Er muss mit allen Teilnehmern mit einer besonderen Funktion, namentlich mit
 
-ren Funktion zu verfügen, namentlich mit denjenigen, die an dem Handelsplatz eine
-Market-Making-Strategie verfolgen. Er unterhält Systeme und Verfahren, die die
-Einhaltung der Regeln durch diese Teilnehmer gewährleisten.
+denjenigen, die an dem Handelsplatz eine Market-Making-Strategie verfolgen, eine
+Vereinbarung in schriftlicher Form oder in anderer Form, die den Nachweis durch
+Text ermöglicht, abschliessen. Er unterhält Systeme und Verfahren, die gewährleisten, dass diese Teilnehmer die Regeln einhalten.3
 4 Er kann in seinen Reglementen vorsehen, dass Teilnehmer Leerverkäufe in seinem
 
 Handelssystem zu kennzeichnen haben.
@@ -1094,6 +1094,9 @@ haben.
 
 den und die auf diese Weise erzeugten Aufträge zu kennzeichnen, Aufzeichnungen
 von allen gesendeten Aufträgen einschliesslich Auftragsstornierungen aufzubewahren und insbesondere über wirksame Vorkehrungen und Risikokontrollen zu verfügen, um sicherzustellen, dass ihre Systeme:
+
+3
+
 a.
 
 belastbar sind und mit ausreichenden Kapazitäten für Spitzenvolumina an
@@ -1116,15 +1119,22 @@ e.
 angemessenen Tests von Algorithmen und Kontrollmechanismen unterliegen, einschliesslich Vorkehrungen zur:
 1. Begrenzung des Verhältnisses nicht ausgeführter Handelsaufträge zu
 Geschäften, die von einem Teilnehmer in das System eingegeben werden können,
-2. Verlangsamung des Auftragsaufkommens, wenn das Risiko besteht,
-dass die Systemkapazität erreicht wird, und
-3. Begrenzung und Durchsetzung der kleinstmöglichen Mindestpreisänderungsgrösse, die auf dem Handelsplatz zulässig ist.
+
+Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
 
 15
 
 958.11
 
 Finanzmarktinfrastrukturen
+
+2.
+3.
+
+Verlangsamung des Auftragsaufkommens, wenn das Risiko besteht,
+dass die Systemkapazität erreicht wird, und
+Begrenzung und Durchsetzung der kleinstmöglichen Mindestpreisänderungsgrösse, die auf dem Handelsplatz zulässig ist.
 
 3 Um der zusätzlichen Belastung der Systemkapazität Rechnung zu tragen, kann der
 
@@ -1183,9 +1193,6 @@ Zulassung von Effekten durch ein multilaterales Handelssystem
 1 Das multilaterale Handelssystem gewährleistet, dass alle zum Handel zugelassenen
 
 Effekten fair, effizient und ordnungsgemäss gehandelt werden können.
-2 Bei Derivaten stellt es insbesondere sicher, dass die Ausgestaltung des Derivate-
-
-handels eine ordnungsgemässe Kursbildung ermöglicht.
 
 16
 
@@ -1193,6 +1200,9 @@ Finanzmarktinfrastrukturverordnung
 
 958.11
 
+2 Bei Derivaten stellt es insbesondere sicher, dass die Ausgestaltung des Derivate-
+
+handels eine ordnungsgemässe Kursbildung ermöglicht.
 3 Das multilaterale Handelssystem trifft die Vorkehrungen, die notwendig sind, um
 
 die von ihm zum Handel zugelassenen Effekten auf Erfüllung der Zulassungsanforderungen hin zu überprüfen.
@@ -1210,7 +1220,7 @@ angehören noch in einem Arbeitsverhältnis oder einem anderen Vertragsverhältn
 mit dem Handelsplatz stehen, das zu Interessenkonflikten führt.
 3 Für die Mitglieder der unabhängigen Beschwerdeinstanz gelten die Ausstandbe-
 
-stimmungen des Bundesgerichtsgesetzes vom 17. Juni 20053.
+stimmungen des Bundesgerichtsgesetzes vom 17. Juni 20054.
 4 Das
 
 Reglement über die unabhängige Beschwerdeinstanz enthält Vorschriften
@@ -1243,7 +1253,7 @@ Meldepflicht der Teilnehmer
 getätigten Geschäfte in Effekten, die an einem Handelsplatz zum Handel zugelassen
 sind. Zu melden sind insbesondere:
 
-3
+4
 
 a.
 
@@ -1256,18 +1266,16 @@ Volumen, Datum und Zeitpunkt des Abschlusses;
 c.
 
 der Kurs; und
-
-d.
-
-Angaben zur Identifizierung des wirtschaftlich Berechtigten.
-
 SR 173.110
 
 17
 
 958.11
+d.
 
 Finanzmarktinfrastrukturen
+
+Angaben zur Identifizierung des wirtschaftlich Berechtigten.
 
 2 Die Meldepflicht gilt auch für Geschäfte in Derivaten, die aus Effekten abgeleitet
 
@@ -1283,8 +1291,8 @@ Geschäfte in Effekten, die an einem Handelsplatz in der Schweiz zum Handel zuge
 Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches
 zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde
 regelmässig mitgeteilt werden, wenn:
-1. sie von der Zweigniederlassung eines schweizerischen Effektenhändlers
-oder von einem ausländischen zugelassenen Teilnehmer getätigt werden, und
+1. sie von der Zweigniederlassung eines schweizerischen Wertpapierhauses5 oder von einem ausländischen zugelassenen Teilnehmer getätigt
+werden, und
 2. die Zweigniederlassung oder der ausländische Teilnehmer von der betreffenden ausländischen Aufsichtsbehörde zum Handel ermächtigt und
 im betreffenden Staat oder im Heimatstaat meldepflichtig ist;
 
@@ -1304,7 +1312,7 @@ Bewilligungs- und Anerkennungsvoraussetzungen
 
 Die Bewilligungs- und Anerkennungsvoraussetzungen für den Betreiber eines
 organisierten Handelssystems richten sich nach den Finanzmarktgesetzen nach
-Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20074.
+Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20076.
 Art. 39
 
 Organisation und Vermeidung von Interessenkonflikten
@@ -1314,24 +1322,27 @@ Organisation und Vermeidung von Interessenkonflikten
 
 des Handels und überwacht die Einhaltung der gesetzlichen und reglementarischen
 Vorschriften sowie den Ablauf des Handels.
-2 Er führt chronologische Aufzeichnungen über sämtliche im Rahmen des organi-
 
-sierten Handelssystems getätigten Aufträge und Geschäfte.
-3 Bei Vertragsabschlüssen nach diskretionären Regeln dürfen sich deckende Kun-
+5
 
-denaufträge nur zusammengeführt werden, wenn die bestmögliche Erfüllung ge-
-
-4
+6
 
 18
 
+Ausdruck gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019,
+in Kraft seit 1. Jan. 2020 (AS 2019 4633). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 SR 956.1
 
 Finanzmarktinfrastrukturverordnung
 
 958.11
 
-währt werden kann. Ausnahmen sind nur zulässig, sofern die betroffenen Kundinnen
+2 Er führt chronologische Aufzeichnungen über sämtliche im Rahmen des organi-
+
+sierten Handelssystems getätigten Aufträge und Geschäfte.
+3 Bei Vertragsabschlüssen nach diskretionären Regeln dürfen sich deckende Kun-
+
+denaufträge nur zusammengeführt werden, wenn die bestmögliche Erfüllung gewährt werden kann. Ausnahmen sind nur zulässig, sofern die betroffenen Kundinnen
 und Kunden ausdrücklich auf eine bestmögliche Erfüllung verzichtet haben.
 Art. 40
 
@@ -1379,7 +1390,6 @@ Funktion
 
 Die zentrale Gegenpartei gewährleistet insbesondere die standardisierte Aufzeichnung sämtlicher Einzelheiten der von ihr abgerechneten Geschäfte, der Forderungen
 und Verpflichtungen der Teilnehmer sowie ihrer Meldungen an Transaktionsregister.
-
 19
 
 958.11
@@ -1438,9 +1448,9 @@ Eigenmittel
 
 1 Die zentrale Gegenpartei muss Kreditrisiken, nicht gegenparteibezogene Risiken,
 
-Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV5 unterlegen. Die FINMA kann nach Artikel 45
+Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV7 unterlegen. Die FINMA kann nach Artikel 45
 
-5
+7
 
 20
 
@@ -1451,7 +1461,7 @@ Finanzmarktinfrastrukturverordnung
 958.11
 
 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der
-ERV.6
+ERV.8
 2 Die
 
 zugeordneten Eigenmittel nach Artikel 53 Absatz 2 Buchstabe c FinfraG
@@ -1480,7 +1490,7 @@ Risikoverteilung
 
 Die zentrale Gegenpartei überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den
 Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der
-ERV7.
+ERV9.
 Art. 50
 
 Liquidität
@@ -1488,8 +1498,8 @@ Liquidität
 
 1 Als Liquidität in einer Währung nach Artikel 52 Absatz 1 FinfraG gelten:
 
-6
-7
+8
+9
 
 a.
 
@@ -1631,14 +1641,14 @@ Eigenmittel
 1 Der
 
 Zentralverwahrer muss Kreditrisiken, nicht gegenparteibezogene Risiken,
-Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV8 unterlegen. Die FINMA kann nach Artikel 45
+Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV10 unterlegen. Die FINMA kann nach Artikel 45
 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der
-ERV.9
+ERV.11
 
 2 Im Übrigen gilt Artikel 48 Absätze 3–6 sinngemäss.
 
-8
-9
+10
+11
 
 SR 952.03
 Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
@@ -1655,7 +1665,7 @@ Art. 57
 Risikoverteilung
 (Art. 66 FinfraG)
 
-Der Zentralverwahrer überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV10.
+Der Zentralverwahrer überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV12.
 Art. 58
 
 Liquidität
@@ -1704,7 +1714,7 @@ Nebendienstleistungen
 
 Bietet das Transaktionsregister Nebendienstleistungen an, so muss es diese betrieblich getrennt von seinen wesentlichen Dienstleistungen erbringen.
 
-10
+12
 
 24
 
@@ -2340,7 +2350,7 @@ nach Ablauf von 18 Monaten: für alle übrigen Derivatgeschäfte, die neu abgesc
 Art. 86
 
 Nicht erfasste Geschäfte
-(Art. 94 Abs. 4 und 97 Abs. 2 FinfraG)11
+(Art. 94 Abs. 4 und 97 Abs. 2 FinfraG)13
 
 1 Geschäfte mit Gegenparteien, die nach den Artikeln 98 Absatz 2 oder 99 Absatz 2
 
@@ -2353,7 +2363,7 @@ welche die Bestimmungen über den Handel mit Derivaten nicht gelten, müssen nic
 
 ein Rechtsträger eines Deckungsstocks für gedeckte Schuldverschreibungen beteiligt
 
-11
+13
 
 Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
@@ -2391,7 +2401,7 @@ Die übrigen unter dem Netting-Set abgeschlossenen Derivatgeschäfte hängen mit
 
 e.
 
-Die Besicherungsquote des Deckungsstocks beträgt mindestens 102 Prozent.12
+Die Besicherungsquote des Deckungsstocks beträgt mindestens 102 Prozent.14
 
 Art. 87
 
@@ -2401,8 +2411,8 @@ Derivatgeschäfte zur Reduzierung von Risiken
 Derivatgeschäfte zur Reduzierung von Risiken sind unmittelbar mit der Geschäftstätigkeit oder der Liquiditäts- oder Vermögensbewirtschaftung der Nichtfinanziellen
 Gegenpartei verbunden, wenn sie:
 
-12
-13
+14
+15
 
 34
 
@@ -2419,7 +2429,7 @@ von Schwankungen der Zinssätze, Inflationsraten, Devisenkurse oder Kreditrisike
 c.
 
 als Absicherungsgeschäfte nach einem Rechnungslegungsstandard gelten,
-der nach Artikel 1 der Verordnung vom 21. November 201213 über die anerkannten Standards zur Rechnungslegung anerkannt ist; oder
+der nach Artikel 1 der Verordnung vom 21. November 201215 über die anerkannten Standards zur Rechnungslegung anerkannt ist; oder
 
 d.
 
@@ -2757,7 +2767,7 @@ e.
 ordnungsgemäss dokumentiert und vom Leitungsorgan, von der Geschäftsleitung oder von einem durch diese delegierten Risikoausschuss genehmigt
 und mindestens einmal jährlich überprüft werden.
 
-Art. 10014
+Art. 10016
 
 Pflicht zum Austausch von Sicherheiten
 (Art. 110 FinfraG)
@@ -2786,7 +2796,7 @@ der Sicht jeder Gruppengesellschaft gezählt.
 3 Die Pflicht nach Absatz 2 besteht jeweils während des gesamten darauffolgenden
 
 Kalenderjahres.
-Art. 100a15
+Art. 100a17
 
 Ausnahmen von der Pflicht zum Austausch von Sicherheiten
 (Art. 110 FinfraG)
@@ -2794,8 +2804,8 @@ Ausnahmen von der Pflicht zum Austausch von Sicherheiten
 1 Auf einen Austausch von Ersteinschuss- und Nachschusszahlungen kann verzichtet
 
 werden, wenn:
-14
-15
+16
+17
 
 Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
@@ -2835,7 +2845,7 @@ b.
 der Emittent der gedeckten Schuldverschreibung oder der Rechtsträger des
 Deckungsstocks keine Nachschusszahlungen und die Gegenpartei Nachschusszahlungen in bar leistet.
 
-Art. 100b16
+Art. 100b18
 
 Reduktion der Ersteinschusszahlungen
 (Art. 110 FinfraG)
@@ -2850,7 +2860,7 @@ aller Gruppen- oder Konzerngesellschaften.
 3 Bei gruppen- oder konzerninternen Geschäften kann die Ersteinschusszahlung um
 
 höchstens 10 Millionen Franken reduziert werden.
-Art. 10117
+Art. 10119
 
 Zeitpunkt der Berechnung und Leistung der Ersteinschusszahlung
 (Art. 110 FinfraG)
@@ -2868,8 +2878,8 @@ beiden Zeitzonen am Vortag vor 16 Uhr getätigt wurden.
 3 Die Ersteinschusszahlung ist am jeweiligen Berechnungstag nach Absatz 1 zu
 
 leisten. Für die Abwicklung gelten die handelsüblichen Fristen.
-16
-17
+18
+19
 
 40
 
@@ -2880,7 +2890,7 @@ Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 
 Finanzmarktinfrastrukturverordnung
 
-Art. 101a18
+Art. 101a20
 
 958.11
 
@@ -2919,7 +2929,7 @@ zum möglichen Ausfall der Gegenpartei zuzüglich der Tage vom Berechnungstag bi
 2. die Zeitspanne, die schätzungsweise notwendig ist, um die betreffenden
 OTC-Derivatgeschäfte zu ersetzen oder die daraus resultierenden Risiken abzusichern.
 
-Art. 10219
+Art. 10221
 
 Handhabung der Ersteinschusszahlung
 (Art. 110 FinfraG)
@@ -2930,8 +2940,8 @@ Handhabung der Ersteinschusszahlung
 von der leistenden Gegenpartei unabhängigen schweizerischen Bank oder einer
 unabhängigen ausländischen Bank, die einer angemessenen Regulierung und Aufsicht untersteht, gehalten werden.
 
-18
-19
+20
+21
 
 Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
@@ -3032,12 +3042,12 @@ Finanzmarktinfrastrukturverordnung
 
 5 Finanzielle Gegenparteien, die einen von der FINMA genehmigten Marktrisiko-
 
-Modellansatz nach Artikel 88 der ERV20 für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den
-Artikeln 50a–50d der Aufsichtsverordnung vom 9. November 200521 zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden,
+Modellansatz nach Artikel 88 der ERV22 für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den
+Artikeln 50a–50d der Aufsichtsverordnung vom 9. November 200523 zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden,
 können die Ersteinschusszahlung gestützt darauf berechnen, solange sich kein international harmonisiertes, branchenweit anerkanntes Standardmodell etabliert hat. Die
 FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell
 erfüllen muss.
-6 …22
+6 …24
 
 Art. 104
 
@@ -3067,7 +3077,7 @@ hochwertige Pfandbriefe und gedeckte Schuldverschreibungen;
 
 e.
 
-Aktien eines Hauptindexes gemäss Artikel 4 Buchstabe b ERV23 einschliesslich Wandelanleihen;
+Aktien eines Hauptindexes gemäss Artikel 4 Buchstabe b ERV25 einschliesslich Wandelanleihen;
 
 f.
 
@@ -3077,20 +3087,20 @@ g.
 
 Geldmarktfonds;
 
-h.24 Anteile an Effektenfonds nach Artikel 53 des Kollektivanlagengesetzes vom
-23. Juni 200625, wenn:
+h.26 Anteile an Effektenfonds nach Artikel 53 des Kollektivanlagengesetzes vom
+23. Juni 200627, wenn:
 1. die Anteile täglich bewertet werden, und
 2. die Effektenfonds ausschliesslich in Vermögenswerte nach den Buchstaben a–g oder in Derivate investieren, die solche Vermögenswerte absichern.
 2 Hochwertig sind Sicherheiten, die hochliquide sind, eine hohe Wertbeständigkeit
 
 auch in einer Stressperiode aufweisen und innerhalb einer angemessenen Frist
 monetarisiert werden können.
-20
-21
 22
 23
 24
 25
+26
+27
 
 SR 952.03
 SR 961.011
@@ -3127,7 +3137,7 @@ die Währung der geleisteten Ersteinschusszahlung von der Währung abweicht, die
 b.
 
 die Währung der nicht in bar geleisteten Nachschusszahlung von den Währungen abweicht, die im Derivatvertrag, in der Netting-Rahmenvereinbarung
-oder im Besicherungsanhang für die Nachschusszahlung vereinbart wurden.26
+oder im Besicherungsanhang für die Nachschusszahlung vereinbart wurden.28
 
 3 Gegenparteien dürfen die Wertabschläge mittels eigener Schätzungen der Markt-
 
@@ -3157,14 +3167,14 @@ Grenzüberschreitende Geschäfte
 
 Pflicht, bei grenzüberschreitenden Geschäften Sicherheiten auszutauschen,
 besteht unter Vorbehalt der Absätze 2, 2bis und 2ter auch dann, wenn die ausländische Gegenpartei der austauschpflichtigen Schweizer Gegenpartei austauschpflichtig
-wäre, wenn sie ihren Sitz in der Schweiz hätte.27
+wäre, wenn sie ihren Sitz in der Schweiz hätte.29
 
 2 Keine Sicherheiten müssen ausgetauscht werden, sofern die ausländische Gegen-
 
 partei:
 
-26
-27
+28
+29
 
 44
 
@@ -3194,7 +3204,7 @@ die Aufrechnungs- oder Besicherungsvereinbarungen gegenüber der ausländischen 
 
 b.
 
-Vereinbarungen zur Trennung von Sicherheiten nicht international anerkannten Standards entsprechen.28
+Vereinbarungen zur Trennung von Sicherheiten nicht international anerkannten Standards entsprechen.30
 
 2ter Sie kann auf die Einforderung von Ersteinschuss- und Nachschusszahlungen von
 
@@ -3209,7 +3219,7 @@ b.
 
 das Verhältnis der nach Inkrafttreten der Pflicht zur Einforderung von Ersteinschuss- und Nachschusszahlungen abgeschlossenen und ausstehenden
 unbesicherten Transaktionen zu allen OTC-Derivatgeschäften kleiner ist als
-2,5 Prozent, wobei gruppeninterne Geschäfte bei der Berechnung nicht miteinzubeziehen sind.29
+2,5 Prozent, wobei gruppeninterne Geschäfte bei der Berechnung nicht miteinzubeziehen sind.31
 
 3 Die übrigen Risikominderungspflichten, die ein Mitwirken der Gegenpartei erfor-
 
@@ -3234,8 +3244,8 @@ Beginn der Pflicht
 Die Pflicht, ein Derivatgeschäft nach Artikel 112 FinfraG über einen Handelsplatz
 oder ein organisiertes Handelssystem zu handeln (Plattformhandelspflicht), gilt,
 gerechnet ab dem Zeitpunkt, an dem sie die FINMA für das betreffende Derivatgeschäft bekannt macht:
-28
-29
+30
+31
 
 Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
@@ -3319,9 +3329,10 @@ Art. 113
 Dokumentation
 (Art. 116 FinfraG)
 
-1 Finanzielle und Nichtfinanzielle Gegenparteien regeln schriftlich die Abläufe, mit
+1 Finanzielle und Nichtfinanzielle Gegenparteien regeln schriftlich oder in anderer
 
-denen sie die Umsetzung der Pflichten sicherstellen:
+Form, die den Nachweis durch Text ermöglicht, die Abläufe, mit denen sie die
+Umsetzung der Pflichten sicherstellen:32
 a.
 
 zur Abrechnung über eine zentrale Gegenpartei (Art. 97 FinfraG);
@@ -3345,8 +3356,8 @@ FinfraG).
 
 2 Nichtfinanzielle Gegenparteien, die nicht mit Derivaten handeln wollen, können
 
-diesen Beschluss schriftlich festhalten und sind dann von der Pflicht nach Absatz 1
-befreit.
+diesen Beschluss schriftlich oder in anderer Form, die den Nachweis durch Text
+ermöglicht, festhalten und sind dann von der Pflicht nach Absatz 1 befreit.33
 3 Finanzielle Gegenparteien, die von anderen Finanziellen oder Nichtfinanziellen
 
 Gegenparteien mit der Umsetzung von deren Pflichten beauftragt werden, regeln die
@@ -3361,7 +3372,7 @@ e genannten Pflichten beim Handel mit Derivaten einzuhalten.
 2 Sie trägt bei der Prüfung den Grundsätzen der risikoorientierten Prüfung und der
 
 Wesentlichkeit Rechnung.
-3 Die Revisionsstelle nach Artikel 727 des Obligationenrechts (OR)30 hält das Resul-
+3 Die Revisionsstelle nach Artikel 727 des Obligationenrechts (OR)34 hält das Resul-
 
 tat der Prüfung im umfassenden Bericht an den Verwaltungsrat nach Artikel 728b
 Absatz 1 OR fest.
@@ -3372,14 +3383,15 @@ des geprüften Unternehmens über das Resultat der Prüfung.
 
 Derivaten fest, so hält sie diese in der Berichterstattung nach den Absätzen 3 und 4
 fest. Sie setzt eine Frist für die Behebung der gemeldeten Verstösse.
-6 Hat
 
-die geprüfte Gesellschaft während der Prüfperiode keine Derivatgeschäfte
-getätigt und stehen an deren Ende auch keine aus, so kann die Berichterstattung nach
-den Absätzen 3 und 4 unterbleiben.
+32
+33
+34
 
-30
-
+Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
+Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
 SR 220
 
 47
@@ -3387,6 +3399,12 @@ SR 220
 958.11
 
 Finanzmarktinfrastrukturen
+
+6 Hat
+
+die geprüfte Gesellschaft während der Prüfperiode keine Derivatgeschäfte
+getätigt und stehen an deren Ende auch keine aus, so kann die Berichterstattung nach
+den Absätzen 3 und 4 unterbleiben.
 
 7 Die Revisionsstelle meldet die Verstösse dem EFD, wenn die Gesellschaft die
 
@@ -3440,10 +3458,6 @@ c.
 3 Die Gebühr beträgt mindestens 50 000 Franken und höchstens 250 000 Franken. In
 
 besonderen Fällen kann die Gebühr, je nach Umfang und Schwierigkeit der Transaktion, um bis zu 50 Prozent vermindert oder erhöht werden.
-4 Werden Effekten zum Tausch angeboten, die an einer Börse kotiert sind, so wird
-
-der Gesamtbetrag des Angebots aufgrund des volumengewichteten Durchschnittskurses der börslichen Abschlüsse der letzten 60 Börsentage vor der Unterbreitung
-des Angebots beziehungsweise der Voranmeldung an die Übernahmekommission
 
 48
 
@@ -3451,6 +3465,10 @@ Finanzmarktinfrastrukturverordnung
 
 958.11
 
+4 Werden Effekten zum Tausch angeboten, die an einer Börse kotiert sind, so wird
+
+der Gesamtbetrag des Angebots aufgrund des volumengewichteten Durchschnittskurses der börslichen Abschlüsse der letzten 60 Börsentage vor der Unterbreitung
+des Angebots beziehungsweise der Voranmeldung an die Übernahmekommission
 ermittelt. Für nicht liquide oder nicht kotierte Effekten wird die Gebühr aufgrund der
 Bewertung durch die Prüfstelle ermittelt.
 5 In besonderen Fällen, namentlich wenn die Zielgesellschaft oder eine qualifizierte
@@ -3508,16 +3526,15 @@ Verfahren bei Kraftloserklärung der restlichen Beteiligungspapiere
 1 Erhebt der Anbieter gegen die Gesellschaft Klage zwecks Kraftloserklärung der
 
 restlichen Beteiligungspapiere, so macht dies das Gericht öffentlich bekannt und es
-weist die restlichen Aktionärinnen und Aktionäre darauf hin, dass sie dem Verfahren
-beitreten können. Es setzt dafür eine Frist von mindestens drei Monaten fest. Die
-Frist beginnt am Tag der ersten Bekanntmachung.
-
 49
 
 958.11
 
 Finanzmarktinfrastrukturen
 
+weist die restlichen Aktionärinnen und Aktionäre darauf hin, dass sie dem Verfahren
+beitreten können. Es setzt dafür eine Frist von mindestens drei Monaten fest. Die
+Frist beginnt am Tag der ersten Bekanntmachung.
 2 Die Bekanntmachung ist dreimal im Schweizerischen Handelsamtsblatt zu veröf-
 
 fentlichen. In besonderen Fällen kann das Gericht noch in anderer Weise für angemessene Veröffentlichung sorgen.
@@ -3576,23 +3593,18 @@ e.
 
 während Handelsunterbrüchen sowie der Eröffnungs- oder der Schlussauktion keine Kurse gestellt werden;
 
+Finanzmarktinfrastrukturverordnung
+
+958.11
+
 f.
 
 Verkäufe eigener Beteiligungspapiere während des Rückkaufprogramms
 ausschliesslich zur Erfüllung von Mitarbeiterbeteiligungsprogrammen erfolgen oder die folgenden Bedingungen erfüllen:
-
-Finanzmarktinfrastrukturverordnung
-
-1.
-2.
-3.
-
-958.11
-
-sie werden am Börsentag nach deren Vornahme der Börse gemeldet,
-sie werden spätestens am fünften Börsentag nach deren Vornahme vom
+1. sie werden am Börsentag nach deren Vornahme der Börse gemeldet,
+2. sie werden spätestens am fünften Börsentag nach deren Vornahme vom
 Emittenten veröffentlicht, und
-sie übersteigen pro Tag den Umfang von 5 Prozent des Tagesvolumens
+3. sie übersteigen pro Tag den Umfang von 5 Prozent des Tagesvolumens
 nicht, das während dreissig Tagen vor der Veröffentlichung des Rückkaufprogramms auf der ordentlichen Handelslinie durchschnittlich gehandelt wurde;
 
 g.
@@ -3645,6 +3657,12 @@ b.
 
 der gegenwärtig beste Angebotspreis auf der ordentlichen Handelslinie, sofern dieser unter dem Preis nach Buchstabe a liegt.
 
+51
+
+958.11
+
+Finanzmarktinfrastrukturen
+
 Art. 124
 
 Black-out-Perioden
@@ -3654,12 +3672,6 @@ Black-out-Perioden
 
 Beteiligungspapiere, wenn das Rückkaufprogramm angekündigt oder der Rückkauf
 eigener Beteiligungspapiere vorgenommen wird:
-51
-
-958.11
-
-Finanzmarktinfrastrukturen
-
 a.
 
 während der Emittent die Bekanntgabe einer kursrelevanten Tatsache gemäss den Bestimmungen der Börse aufschiebt;
@@ -3676,12 +3688,13 @@ mehr als neun Monate nach dem Stichtag des letzten veröffentlichten konsolidier
 
 a.
 
-einen Effektenhändler, der vor der Eröffnung des Rückkaufprogramms beauftragt wurde und seine Entscheide ohne Beeinflussung durch den Emittenten innerhalb der von dieser vorgegebenen Parameter trifft;
+ein Wertpapierhaus, der vor der Eröffnung des Rückkaufprogramms beauftragt wurde und seine Entscheide ohne Beeinflussung durch den Emittenten
+innerhalb der von dieser vorgegebenen Parameter trifft;
 
 b.
 
 eine Handelseinheit, die mit Informationsbarrieren geschützt wird, sofern es
-sich beim Emittenten um einen Effektenhändler handelt.
+sich beim Emittenten um ein Wertpapierhaus handelt.
 
 3 Die Parameter gemäss Absatz 2 Buchstabe a müssen vor der Veröffentlichung des
 
@@ -3719,6 +3732,10 @@ Schweiz zum Handel zugelassen ist, zu stabilisieren und unter die Artikel 142 Ab
 
 52
 
+Finanzmarktinfrastrukturverordnung
+
+958.11
+
 a.
 
 sie innerhalb von 30 Tagen nach der öffentlichen Platzierung der zu stabilisierenden Effekte getätigt werden;
@@ -3728,14 +3745,10 @@ b.
 sie höchstens zum Emissionspreis oder, beim Handel mit Bezugs- oder
 Wandelrechten, höchstens zum Marktpreis getätigt werden;
 
-Finanzmarktinfrastrukturverordnung
-
-958.11
-
 c.
 
 die Dauer, während der die Effektengeschäfte längstens getätigt werden
-können, und der für ihre Tätigung zuständige Effektenhändler vor Aufnahme
+können, und das für ihre Tätigung zuständige Wertpapierhaus vor Aufnahme
 des Handels mit der zu stabilisierenden Effekte veröffentlicht werden;
 
 d.
@@ -3771,7 +3784,7 @@ zu Anlagezwecken getätigt werden von:
 1. Bund, Kantonen oder Gemeinden,
 2. der SNB,
 3. der BIZ, und
-4. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der ERV31.
+4. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der ERV35.
 
 2 Absatz 1
 
@@ -3779,6 +3792,9 @@ kann auch für Effektengeschäfte anwendbar erklärt werden, die von
 folgenden Stellen getätigt werden, vorausgesetzt die Geschäfte werden im Rahmen
 öffentlicher Aufgaben und nicht zu Anlagezwecken getätigt, es wird Gegenrecht
 gewährt und eine Ausnahme steht nicht im Widerspruch zum Gesetzeszweck:
+
+35
+
 a.
 
 ausländische Zentralbanken;
@@ -3796,21 +3812,18 @@ d.
 
 die EFSF;
 
-e.
-
-der ESM.
-
-3 Das EFD veröffentlicht eine Liste der Stellen, die unter Absatz 2 fallen.
-
-31
-
 SR 952.03
 
 53
 
 958.11
+e.
 
 Finanzmarktinfrastrukturen
+
+der ESM.
+
+3 Das EFD veröffentlicht eine Liste der Stellen, die unter Absatz 2 fallen.
 
 Art. 128
 
@@ -3834,32 +3847,34 @@ hinweist, dass die Insiderinformation nicht ausgenützt werden darf, und
 dokumentiert.
 
 4. Titel: Übergangs- und Schlussbestimmungen
-Art. 12932
+Art. 12936
 
 Finanzmarktinfrastrukturen
 
 1 Die Pflichten nach den Artikeln 27, 28 Absätze 2–4, 30 Absätze 2 und 3, 31, 40
 
-zweiter Satz und 41–43 sind spätestens ab dem 1. Januar 2018 zu erfüllen.33
+zweiter Satz und 41–43 sind spätestens ab dem 1. Januar 2018 zu erfüllen.37
 1bis Die Aufzeichnungs- und Meldepflichten nach den Artikeln 36 Absatz 2 und 37
 Absätze 1 Buchstabe d und 2 sind spätestens ab dem 1. Oktober 2018 zu erfüllen.
 Zwischen dem 1. Januar 2018 und dem 30. September 2018 eingetretene Sachverhalte, welche unter diese Pflichten fallen, sind bis spätestens 31. Dezember 2018
-nachführend aufzuzeichnen und nachzumelden.34
-1ter Ausländische Zweigniederlassungen von schweizerischen Effektenhändlern und
+nachführend aufzuzeichnen und nachzumelden.38
+1ter Ausländische
 
-ausländische Teilnehmer an einem Handelsplatz haben ihre Pflichten nach den
+Zweigniederlassungen von schweizerischen Wertpapierhäusern
+und ausländische Teilnehmer an einem Handelsplatz haben ihre Pflichten nach den
 Artikeln 36 Absatz 2 und 37 Absätze 1 Buchstabe d und 2 spätestens ab dem
-1. Januar 2019 zu erfüllen.35
+1. Januar 2019 zu erfüllen.39
+
 2 Die
 
 Ausnahme von der Meldepflicht nach Artikel 37 Absatz 4 kann bis zum
 31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder
 ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
 
-32
-33
-34
-35
+36
+37
+38
+39
 
 54
 
@@ -3898,7 +3913,7 @@ klein ist;
 c.
 
 ab dem 1. Januar 2024: für zu diesem Zeitpunkt offene Derivatgeschäfte in
-allen übrigen Fällen.36
+allen übrigen Fällen.40
 
 2 Für die Meldung von Derivatgeschäften, die über Handelsplätze oder den Betreiber
 
@@ -3927,13 +3942,13 @@ nach 18 Monaten: für alle übrigen zu diesem Zeitpunkt offenen Derivatgeschäft
 gerechnet ab Inkrafttreten dieser Verordnung nach 12 Monaten für zu diesem Zeitpunkt offene Derivatgeschäfte.
 3 Die Pflicht zum Austausch von Sicherheiten nach Artikel 110 FinfraG gilt nur für
 
-Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5bis abgeschlossen werden.37
+Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5bis abgeschlossen werden.41
 4 Die Pflicht zum Austausch von Nachschusszahlungen gilt:
 
 a.
 
-36
-37
+40
+41
 
 ab dem 1. September 2016: für Gegenparteien, deren aggregierte Monatsend-Durchschnittsbruttoposition der nicht zentral abgerechneten OTC-DeriFassung gemäss Ziff. I der V vom 14. Sept. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3377).
@@ -3971,14 +3986,12 @@ d.
 
 für die Monate März, April und Mai 2019 jeweils grösser ist als 750 Milliarden Franken: ab dem 1. September 2019;
 
-e.
-
-für die Monate März, April und Mai 2020 jeweils grösser ist als 8 Milliarden
-Franken: ab dem 1. September 2020.38
-
+dbis.42 für die Monate März, April und Mai 2020 jeweils grösser ist als 50 Milliarden Franken: ab dem 1. September 2020;
+e.43 für die Monate März, April und Mai 2021 jeweils grösser ist als 8 Milliarden
+Franken: ab dem 1. September 2021.44
 5bis Die Pflicht zum Austausch von Sicherheiten für nicht zentral abgerechnete OTCDerivatgeschäfte, bei denen es sich um Optionen auf einzelne Aktien, Indexoptionen
 oder ähnliche Aktienderivate wie Derivate auf Aktienkörbe handelt, gilt ab dem
-4. Januar 2020.39
+4. Januar 2020.45
 6 Die FINMA kann die Fristen nach diesem Artikel erstrecken, um anerkannten
 
 internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu
@@ -3989,35 +4002,36 @@ Prüfung
 
 Die Pflicht nach Artikel 114 zur Prüfung durch die Revisionsstellen gilt nach
 12 Monaten gerechnet ab dem Inkrafttreten dieser Verordnung.
-Art. 13340
+
+42
+43
+44
+45
+
+56
+
+Eingefügt durch Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
+Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
+Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
+(AS 2017 3715).
+Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
+(AS 2017 3715).
+
+Finanzmarktinfrastrukturverordnung
+
+Art. 13346
+
+958.11
 
 Vorsorgeeinrichtungen und Anlagestiftungen
 
 1 Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60a des
 
-Bundesgesetzes vom 25. Juni 198241 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
-
-38
-39
-40
-41
-
-56
-
-Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
-(AS 2017 3715).
-Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
-(AS 2017 3715).
-Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
-(AS 2017 3715).
-SR 831.40
-
-Finanzmarktinfrastrukturverordnung
-
-958.11
-
+Bundesgesetzes vom 25. Juni 198247 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
 30. September 2020 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
-Reduzierung von Risiken eingehen.42
+Reduzierung von Risiken eingehen.48
 2 Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstre-
 
 cken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
@@ -4032,8 +4046,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-42
+46
+47
+48
 
+Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
+(AS 2017 3715).
+SR 831.40
 Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2019, in Kraft seit 31. Aug. 2019
 (AS 2019 2577).
 
@@ -4048,9 +4067,9 @@ Anhang 1
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…43
+…49
 
-43
+49
 
 58
 
@@ -4060,13 +4079,13 @@ Die Änderungen können unter AS 2015 5413 konsultiert werden.
 
 Finanzmarktinfrastrukturverordnung
 
-Anhang 2
+Anhang 250
 (Art. 93)
 
 Transaktionsregistern zu meldende Angaben
 Legende für Kolonne «Validierung für T / P / B»:
-T: Meldung einer einzelnen Transaktion44
-P: Meldung einer Position45
+T: Meldung einer einzelnen Transaktion51
+P: Meldung einer Position52
 B: Meldung einer Bewertung
 N:
 Feld
@@ -4092,6 +4111,8 @@ T
 P
 
 B
+
+Zusätzliche Ausführungen
 
 1
 
@@ -4133,15 +4154,15 @@ Wenn weder LEI noch BIC verfügbar:
 Interne Kennziffer bestehend aus maximal
 50 Zeichen
 
-44
-45
+50
+51
+52
 
+Bereinigt gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 Feld «Ebene der Meldung» weist den Wert «T» auf
 Feld «Ebene der Meldung» weist den Wert «P» auf
 
 59
-
-Zusätzliche Ausführungen
 
 958.11
 
@@ -4206,21 +4227,23 @@ N
 Für Finanzielle Gegenparteien:
 – A = Banken nach Artikel 1 Absatz 1
 des Bankengesetzes vom 8. November
-193446
-– B = Effektenhändler nach Artikel 2
-Buchstabe d des Börsengesetzes vom
-24. März 199547
-– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember
-200448
+193453
+– B = Wertpapierhäuser nach Artikel 41
+des Finanzinstitutsgesetzes vom
+15. Juni 201854 (FINIG)
+– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom
+17. Dezember 200455
 – D = Konzernobergesellschaften einer
 Finanz- oder Versicherungsgruppe oder
 eines Finanz- oder Versicherungskonglomerats
-– E = Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen
-nach Artikel 13 Absatz 2 Buchstaben a
+– E = Verwalter von Kollektivvermögen
+und Fondsleitungen nach Artikel 24
+und 32 FINIG
+– F = kollektive Kapitalanlagen nach
 
-46
-47
-48
+53
+54
+55
 
 SR 952.0
 SR 954.1
@@ -4243,12 +4266,9 @@ für T / P / B
 
 Erlaubte Werte
 
-und f des Kollektivanlagengesetzes
-vom 23. Juni 200649
-– F = kollektive Kapitalanlagen nach
 dem Kollektivanlagengesetz
 – G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des
-Bundesgesetzes vom 25. Juni 198250
+Bundesgesetzes vom 25. Juni 198256
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für Nichtfinanzielle Gegenparteien:
 – H = Erdöl & Erdgas
@@ -4267,13 +4287,11 @@ etc.)
 Für zentrale Gegenparteien:
 – Q = Zentrale Gegenpartei
 
-49
-50
+56
 
 61
 
-SR 951.31
-SR 831.40
+SR 831.10
 
 Zusätzliche Ausführungen
 
@@ -6147,14 +6165,14 @@ Marktwerte aller Geschäfte gemäss Artikel 109 FinfraG und Artikel 99 FinfraV m
 
 Finanzmarktinfrastrukturverordnung
 
-Anhang 451
+Anhang 457
 (Art. 105 Abs. 1)
 
 Wertabschläge auf Sicherheiten
 Ratingklasse
 gemäss
 Anhängen 2–4
-ERV52
+ERV58
 
 Restlaufzeit
 
@@ -6271,8 +6289,8 @@ und
 Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV fallen würden,
 sind generell nicht als Sicherheiten anerkannt.
 
-51
-52
+57
+58
 
 Fassung gemäss Ziff. II der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
