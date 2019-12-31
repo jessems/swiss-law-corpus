@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.611"
 title: "Décret concernant la Commission cantonale des recours en matière d'impôts"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48133/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9062"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ d'impôts
 du 22 décembre 1988
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 160, alinéa 2, de la loi d'impôt du 26 mai 1988 (LI) 1).,
+vu l'article 160, alinéa 2, de la loi d'impôt du 26 mai 1988 (LI)1).,
 arrête :
 
 SECTION 1 : Composition
@@ -52,8 +52,8 @@ matière cantonale est éligible en qualité de membre de la Commission.
 2 Sont incompatibles avec la fonction de membre de la Commission celles de
 
 membre du Gouvernement, de député ou suppléant au Parlement, de
-magistrat de l'ordre judiciaire au sens de l'article 6 de la loi d'organisation
-judiciaire3), ainsi que de collaborateur au Service des contributions.
+procureur, de juge permanent, de juge suppléant du Tribunal cantonal, ainsi
+que de collaborateur au Service des contributions.15)
 1
 
 641.611
@@ -80,7 +80,7 @@ dispositions
 
 La Commission statue sur la demande de récusation en l'absence du
 membre concerné.
-3 Pour le surplus, les dispositions du Code de procédure administrative5) sont
+3 Pour le surplus, les dispositions du Code de procédure administrative 5) sont
 
 applicables par analogie.
 SECTION 3 : Organisation
@@ -132,7 +132,7 @@ jugements
 
 Art. 10 1 La Commission ne statue valablement que si sept membres ou
 suppléants au moins, y compris le président, sont présents.
-2 En cas de renforcement de la Commission (art. 1er, al. 3), ce nombre est
+2 En cas de renforcement de la Commission (art. 1 er, al. 3), ce nombre est
 
 augmenté de la moitié de celui des membres supplémentaires.
 II. Secrétariat
@@ -273,7 +273,7 @@ la personne entendue refuse de signer, il en est fait mention.
 2. Témoins
 
 Art. 23 1 L'audition de témoins est admise pour établir des faits particuliers.
-Les moyens de coercition prévus par le Code de procédure civile8) sont
+Les moyens de coercition prévus par le Code de procédure civile 8) sont
 applicables au témoin récalcitrant.
 2
 
@@ -423,25 +423,27 @@ Le secrétaire : Jean-Claude Montavon
 1)
 
 RSJU 641.11
-Nouvelle teneur selon le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er
+Nouvelle teneur selon le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1 er
 janvier 2001
 3) RSJU 181.1
 4) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111). Il a été tenu compte de cette modification dans tout le présent décret.
 5) RSJU 175.1
-6) Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1 er janvier 2001
+6) Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
 7) RS 220
 8) RSJU 271.1
 9) Abrogé par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
 10) RSJU 176.11
 11) RSJU 176.533
 12) Texte inséré dans ledit décret
-13) Nouvelle teneur selon le ch. XXI de la loi du 1 er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+13) Nouvelle teneur selon le ch. XXI de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
 14) Nouvelle teneur selon le ch. XXVIII de la loi du 1er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+15) Nouvelle teneur selon le ch. I du décret du 2 octobre 2019, en vigueur depuis le 1 er janvier
+2020
 2)
 
 8
