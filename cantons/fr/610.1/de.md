@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/5278/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/6411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzhaushalt des Staates
 
 (FHG)
 
-vom 25.11.1994 (Fassung in Kraft getreten am 01.08.2017)
+vom 25.11.1994 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -473,11 +473,11 @@ beschliesst:
 
 <sup>1</sup> Es wird ein Fonds für die aktive Bodenpolitik geschaffen; der Fonds wird anfänglich mit 100'000'000 Franken dotiert.
 
-<sup>2</sup> Wird bei Rechnungsabschluss ein Finanzierungsüberschuss ausgewiesen, so kann der Staatsrat einen Teil davon diesem Fonds zuweisen.
+<sup>2</sup> Die Finanzierung der Massnahmen sowie die Einzelheiten zur Funktionsweise und Verwaltung des Fonds werden in einem Spezialgesetz geregelt.
 
-<sup>3</sup> Dieser Fonds ist für die Finanzierung oder Vorfinanzierung des Erwerbs von Grundstücken sowie für ihre Erstverwaltung und Aufwertung im Hinblick auf eine aktive Bodenpolitik bestimmt.
+<sup>3</sup> …
 
-<sup>4</sup> Die Einzelheiten zur Tätigkeit dieses Fonds werden in einem Spezialgesetz geregelt.
+<sup>4</sup> …
 
 # 5a Leistungsorientierte Führung
 
@@ -806,6 +806,9 @@ BL/AGS 1994 f 613 / d 619
 | 06.10.2010 | Art. 46 | geändert | 01.01.2011 | 2010_106 |
 | 06.10.2010 | Art. 47 | geändert | 01.01.2011 | 2010_106 |
 | 18.05.2017 | Art. 42a<sup>ter</sup> | eingefügt | 01.08.2017 | 2017_045 |
+| 18.10.2019 | Art. 42a<sup>ter</sup> Abs. 2 | geändert | 01.01.2020 | 2019_083 |
+| 18.10.2019 | Art. 42a<sup>ter</sup> Abs. 3 | aufgehoben | 01.01.2020 | 2019_083 |
+| 18.10.2019 | Art. 42a<sup>ter</sup> Abs. 4 | aufgehoben | 01.01.2020 | 2019_083 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -863,6 +866,9 @@ BL/AGS 1994 f 613 / d 619
 | Art. 42a | geändert | 06.10.2010 | 01.01.2011 | 2010_106 |
 | Art. 42a<sup>bis</sup> | eingefügt | 06.10.2010 | 01.01.2011 | 2010_106 |
 | Art. 42a<sup>ter</sup> | eingefügt | 18.05.2017 | 01.08.2017 | 2017_045 |
+| Art. 42a<sup>ter</sup> Abs. 2 | geändert | 18.10.2019 | 01.01.2020 | 2019_083 |
+| Art. 42a<sup>ter</sup> Abs. 3 | aufgehoben | 18.10.2019 | 01.01.2020 | 2019_083 |
+| Art. 42a<sup>ter</sup> Abs. 4 | aufgehoben | 18.10.2019 | 01.01.2020 | 2019_083 |
 | Abschnitt 5a | eingefügt | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 42b | eingefügt | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 42b | geändert | 03.09.2008 | 01.03.2009 | 2008_099 |
