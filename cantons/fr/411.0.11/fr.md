@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/19861/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/19864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
 
 411.0.11
 Règlement de la loi sur la scolarité obligatoire (RLS)
-du 19.04.2016 (version entrée en vigueur le 01.08.2019)
+du 19.04.2016 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -2404,33 +2404,38 @@ Financement de l'école
 
 Art. 133
 
-Frais des moyens d'enseignement (art. 22 al. 2, 66 al. 2 et 71 al. 2
-LS)
+Frais des moyens d'enseignement et des fournitures scolaires (art.
+22 al. 2, 66 al. 2 et 71 al. 2 LS)
 1
-La Direction établit annuellement la liste des moyens d'enseignement reconnus.
+La Direction établit annuellement et par degré d'enseignement la liste des
+moyens d'enseignement reconnus et des fournitures scolaires.
 2
 Les établissements passent les commandes auprès de l'Office cantonal du
-matériel scolaire et contrôlent les livraisons.
+matériel scolaire et contrôlent les livraisons. S'agissant des fournitures spécifiques destinées à une activité créatrice particulière et à l'économie familiale,
+les établissements peuvent s'approvisionner auprès des commerces de proximité si les fournitures ne sont pas disponibles à l'Office cantonal du matériel
+scolaire.
 3
-La Direction paie l'Office cantonal du matériel scolaire en fonction du forfait reconnu par élève.
+La Direction paie l'Office cantonal du matériel scolaire en fonction du forfait reconnu par élève. Les achats effectués dans les commerces de proximité
+et validés par les directions d'établissement sont payés selon des modalités
+définies par la Direction.
 4
 Sur la base d'une demande préalable et motivée des directions d'établissement, les communes peuvent prendre en charge ce qui dépasse le forfait ou
 les moyens d'enseignement non reconnus.
 5
-Les moyens d'enseignement peuvent être facturés aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
-Art. 134
-
-Frais de traitement du corps enseignant et du personnel socioéducatif (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS)
-1
-Les frais de traitement comprennent:
-a) les traitements de base;
-
+Les moyens d'enseignement et les fournitures scolaires peuvent être facturés
+aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
 46
 
 411.0.11
 
 Scolarité obligatoire – R
 
+Art. 134
+
+Frais de traitement du corps enseignant et du personnel socioéducatif (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS)
+1
+Les frais de traitement comprennent:
+a) les traitements de base;
 b) les augmentations de traitement;
 c) les gratifications d'ancienneté;
 d) les éventuelles primes de fidélité;
@@ -2466,18 +2471,20 @@ f)
 la part de l'Etat aux cotisations d'assurance-chômage;
 g) les contributions de l'Etat au fonds pré-AVS;
 h) la contribution de l'Etat aux structures d'accueil extrafamilial;
-i)
-les frais administratifs relatifs à l'assurance-vieillesse et survivants, à
-l'assurance-invalidité et aux allocations pour perte de gain;
-j)
-les frais administratifs relatifs au paiement et à la récupération des frais
-de traitement.
 
 47
 
 411.0.11
 
 Scolarité obligatoire – R
+
+i)
+j)
+
+les frais administratifs relatifs à l'assurance-vieillesse et survivants, à
+l'assurance-invalidité et aux allocations pour perte de gain;
+les frais administratifs relatifs au paiement et à la récupération des frais
+de traitement.
 
 Art. 136 Indemnités de déplacement (art. 67 al. 1 let. d LS)
 1
@@ -2498,31 +2505,31 @@ A l'école primaire, le décompte des frais incombant à chaque commune est
 Les communes paient les factures dans les trente jours.
 9 Enseignement privé
 9.1 Ecoles privées (art. 76 à 80 LS)
-Art. 139
-
-Autorisation (art. 76 LS)
-
+Art. 139 Autorisation (art. 76 LS)
+1
 La demande d'autorisation pour l'ouverture d'une école privée doit être déposée au plus tard le 31 décembre pour l'année scolaire suivante. Elle doit
 comprendre notamment les éléments suivants:
 a) la liste des membres de la direction et du corps enseignant avec un curriculum vitæ, accompagné des titres acquis, d'un extrait du casier judiciaire ainsi que de l'extrait spécial du casier judiciaire pour chacun
 d'eux;
 b) la forme juridique et l'appellation de l'école;
 c) les années d'enseignement concernées;
-d) la description des locaux et installations scolaires;
-e) les conditions d'admission et la formule d'inscription des élèves;
-f)
-le programme d'enseignement, la répartition hebdomadaire des unités
-d'enseignement et la langue d'enseignement;
-1
+d)
+e)
 
-g)
-
-un exemplaire du bulletin scolaire ou du document consignant les résultats scolaires ainsi qu'un exemplaire du certificat, du diplôme ou de l'attestation que l'école délivre.
+la description des locaux et installations scolaires;
+les conditions d'admission et la formule d'inscription des élèves;
 48
 
 411.0.11
 
 Scolarité obligatoire – R
+
+f)
+g)
+
+le programme d'enseignement, la répartition hebdomadaire des unités
+d'enseignement et la langue d'enseignement;
+un exemplaire du bulletin scolaire ou du document consignant les résultats scolaires ainsi qu'un exemplaire du certificat, du diplôme ou de l'attestation que l'école délivre.
 
 Art. 140 Portée de l'autorisation
 1
@@ -2557,25 +2564,26 @@ Art. 144 Autorisation (art. 81 LS)
 1
 La demande d'autorisation d'enseignement à domicile doit notamment comprendre les éléments suivants:
 a) le nom et la date de naissance de l'enfant ou des enfants concernés;
-b) le nom de la personne ou des personnes chargées de l'enseignement,
-avec un curriculum vitæ, accompagné des titres acquis, pour chacune
-d'elles;
-c) le programme d'enseignement, la répartition hebdomadaire des unités
-d'enseignement et la langue d'enseignement;
-d) les mesures prises afin de socialiser l'enfant ou les enfants.
 49
 
 411.0.11
 
 Scolarité obligatoire – R
 
+b)
+
+le nom de la personne ou des personnes chargées de l'enseignement,
+avec un curriculum vitæ, accompagné des titres acquis, pour chacune
+d'elles;
+c) le programme d'enseignement, la répartition hebdomadaire des unités
+d'enseignement et la langue d'enseignement;
+d) les mesures prises afin de socialiser l'enfant ou les enfants.
+2
 La demande doit être renouvelée chaque année.
+3
 L'enseignement à domicile est réservé à la fratrie ou aux enfants d'une famille recomposée.
 4
 Les parents sont responsables de l'enseignement dispensé à leurs enfants.
-2
-3
-
 Art. 145 Atteinte des objectifs d'apprentissage (art. 81 al. 4 LS)
 1
 L'article 142 s'applique par analogie.
@@ -2607,17 +2615,16 @@ faits sans être limitée par le contenu de la réclamation; elle peut entendre 
 parents et, lorsque les circonstances le justifient, l'élève concerné-e.
 4
 La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
-Art. 148 Décisions prises sur délégation (art. 87 LS)
-1
-Les décisions des adjoints et adjointes de direction qui affectent ou peuvent
-affecter le statut de l'élève sont susceptibles de recours à la Direction conformément à l'article 87 de la loi scolaire.
-
 50
 
 411.0.11
 
 Scolarité obligatoire – R
 
+Art. 148 Décisions prises sur délégation (art. 87 LS)
+1
+Les décisions des adjoints et adjointes de direction qui affectent ou peuvent
+affecter le statut de l'élève sont susceptibles de recours à la Direction conformément à l'article 87 de la loi scolaire.
 Art. 149 Plainte des parents (art. 88 LS) – Autorités compétentes
 1
 Les autorités de plainte sont:
@@ -2653,14 +2660,14 @@ exposé des faits, des motifs et moyens de preuve ainsi que l'énoncé des
 conclusions.
 2
 La Direction mène la procédure avec célérité et établit les faits sans être limitée par le contenu de la réclamation.
-3
-La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
-
 51
 
 411.0.11
 
 Scolarité obligatoire – R
+
+La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
+3
 
 Art. 153
 
@@ -2701,10 +2708,13 @@ Art. 155 Règlement d'établissement (art. 27)
 1
 Les établissements ont jusqu'au 1er août 2018 pour adopter un règlement
 d'établissement.
-Art. 156 Temps hebdomadaire d'enseignement (art. 30 et 35)
-1
+Art. 156
+
+Temps hebdomadaire d'enseignement (art. 30 et 35)
+
 Les cercles scolaires ont jusqu'au 1er août 2018 pour modifier les unités
 d'enseignement des 3H et 4H.
+1
 
 52
 
@@ -3025,6 +3035,11 @@ Adoption
 24.09.2019
 24.09.2019
 24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
 Elément touché
 
@@ -3088,140 +3103,135 @@ Art. 108 al. 4
 introduit
 Art. 127 al. 1
 modifié
+Art. 133
+titre modifié
+Art. 133 al. 1
+modifié
+Art. 133 al. 2
+modifié
+Art. 133 al. 3
+modifié
+Art. 133 al. 5
+modifié
 Art. 139 al. 1
 modifié
 Art. 139 al. 1, a)
 modifié
 
-Entrée en
-vigueur
-01.08.2019
-
-Source (ROF depuis 2002)
-
-01.08.2019
-
-2019_075
-
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-
-01.08.2019
-
-2019_075
-
-01.08.2019
-
-2019_075
-
-01.08.2019
-
-2019_075
-
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-
-01.08.2019
-
-2019_075
-
-01.08.2019
-
-2019_075
-
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-
-Entrée en
-vigueur
-01.08.2016
-01.08.2019
-01.08.2019
-01.08.2019
-
-Source (ROF depuis 2002)
-
-2019_075
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 5 al. 2
-Art. 6
-Art. 6 al. 1
-
-Type de
-modification
-acte de base
-modifié
-titre modifié
-modifié
-
-Adoption
-19.04.2016
-24.09.2019
-24.09.2019
-24.09.2019
-
 55
 
-2016_061
+Entrée en
+vigueur
+01.08.2019
+
+Source (ROF depuis 2002)
+
+01.08.2019
+
+2019_075
+
+01.08.2019
+01.08.2019
+
 2019_075
 2019_075
+
+01.08.2019
+
+2019_075
+
+01.08.2019
+
+2019_075
+
+01.08.2019
+
+2019_075
+
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+
+01.08.2019
+
+2019_075
+
+01.08.2019
+
+2019_075
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+
 2019_075
 
 411.0.11
 
 Scolarité obligatoire – R
+Tableau des modifications – Par article
 Elément touché
 
 Type de
 modification
+Acte
+acte de base
+Art. 5 al. 2
+modifié
+Art. 6
+titre modifié
+Art. 6 al. 1
+modifié
 Art. 9
 titre modifié
 Art. 9 al. 1
@@ -3294,19 +3304,15 @@ Art. 48 al. 2, Tableau, introduit
 "de 14 à 27 élèves"
 Art. 48 al. 2, Tableau, introduit
 "de 28 à 54 élèves"
-Art. 48 al. 2, Tableau, introduit
-"de 55 à 81 élèves"
-Art. 48 al. 2, Tableau, introduit
-"..."
-Art. 48 al. 3
-modifié
-Art. 48 al. 3, Tableau, introduit
-"de 11 à 21 élèves"
 
 Adoption
 
 Source (ROF depuis 2002)
 
+19.04.2016
+24.09.2019
+24.09.2019
+24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3336,6 +3342,10 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.08.2016
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -3415,31 +3425,14 @@ vigueur
 
 01.08.2019
 
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-24.09.2019
-24.09.2019
-
-01.08.2019
-01.08.2019
-
-2019_075
 2019_075
 
 56
 
+2016_061
+2019_075
+2019_075
+2019_075
 2019_075
 2019_075
 2019_075
@@ -3474,6 +3467,14 @@ Elément touché
 
 Type de
 modification
+Art. 48 al. 2, Tableau, introduit
+"de 55 à 81 élèves"
+Art. 48 al. 2, Tableau, introduit
+"..."
+Art. 48 al. 3
+modifié
+Art. 48 al. 3, Tableau, introduit
+"de 11 à 21 élèves"
 Art. 48 al. 3, Tableau, introduit
 "de 22 à 42 élèves"
 Art. 48 al. 3, Tableau, introduit
@@ -3524,6 +3525,16 @@ Art. 108 al. 4
 introduit
 Art. 127 al. 1
 modifié
+Art. 133
+titre modifié
+Art. 133 al. 1
+modifié
+Art. 133 al. 2
+modifié
+Art. 133 al. 3
+modifié
+Art. 133 al. 5
+modifié
 Art. 139 al. 1
 modifié
 Art. 139 al. 1, a)
@@ -3548,6 +3559,27 @@ vigueur
 2019_075
 
 24.09.2019
+24.09.2019
+
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+24.09.2019
 
 01.08.2019
 
@@ -3574,6 +3606,11 @@ vigueur
 
 2019_075
 
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3614,10 +3651,20 @@ vigueur
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2019
 01.08.2019
 01.01.2019
 
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
 2019_075
 2019_075
 2019_075

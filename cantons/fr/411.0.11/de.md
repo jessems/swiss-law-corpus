@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/19861/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/19864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.0.11
 Reglement zum Gesetz über die obligatorische Schule
 (SchR)
-vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2019)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -2471,26 +2471,32 @@ Finanzierung der Schule
 
 Art. 133
 
-Kosten der Lehrmittel (Art. 22 Abs. 2, 66 Abs. 2 und 71 Abs. 2
-SchG)
+Kosten der Lehrmittel und des übrigen Schulmaterials (Art. 22
+Abs. 2, 66 Abs. 2 und 71 Abs. 2 SchG)
 1
-Die Direktion erstellt jährlich die Liste der anerkannten Lehrmittel.
+Die Direktion erstellt jährlich für die jeweilige Unterrichtsstufe die Liste der
+anerkannten Lehrmittel und des Schulmaterials.
 2
-Die Schulen bestellen die anerkannten Lehrmittel bei der kantonalen Lehrmittelverwaltung und kontrollieren die Lieferungen.
+Die Schulen bestellen das Material bei der kantonalen Lehrmittelverwaltung
+und kontrollieren die Lieferungen. Spezifische Materialien für bestimmte gestalterische Aktivitäten oder für den Hauswirtschaftsunterricht können sie in
+den örtlichen Geschäften beziehen, wenn diese nicht bei der kantonalen Lehrmittelverwaltung erhältlich sind.
 3
-Die Direktion vergütet der kantonalen Lehrmittelverwaltung den pro Schülerin oder Schüler festgelegten Pauschalbetrag.
-4
-Auf ein vorab begründetes Gesuch der Schulleitungen hin können die
-Gemeinden den Teil, der diesen Pauschalbetrag übersteigt, oder die Kosten
-der nicht anerkannten Lehrmittel übernehmen.
-5
-Die Lehrmittel können den Eltern in Rechnung gestellt werden, wenn ihr
-Kind sie verliert oder nicht mit der üblichen Sorgfalt behandelt.
+Die Direktion überweist der kantonalen Lehrmittelverwaltung den pro
+Schülerin oder Schüler anerkannten Pauschalbetrag. Die in lokalen Geschäften getätigten und von den Schulleitungen validierten Einkäufe werden nach
+den von der Direktion festgelegten Modalitäten übernommen.
 49
 
 411.0.11
 
 Obligatorische Schule – R
+
+Auf ein vorab begründetes Gesuch der Schulleitungen hin können die
+Gemeinden den Teil, der diesen Pauschalbetrag übersteigt, oder die Kosten
+der nicht anerkannten Lehrmittel übernehmen.
+5
+Die Lehrmittel und das Schulmaterial können den Eltern in Rechnung gestellt werden, wenn ihr Kind sie verliert oder nicht mit der üblichen Sorgfalt
+behandelt.
+4
 
 Art. 134
 
@@ -2525,23 +2531,28 @@ b) den Beiträgen an die Kantonale Ausgleichskasse für Familienzulagen;
 c) dem Anteil des Staates an den Beiträgen für die Alters- und Hinterlassenenversicherung und die Invalidenversicherung sowie an den Beiträgen
 zum Erwerbsersatz für dienstleistendes Personal;
 d) dem Arbeitgeberbeitrag an die Finanzierung der Berufsschulen;
-e) den Prämien der obligatorischen Versicherung gegen Berufsunfälle und
-gegen Berufskrankheiten sowie dem Anteil des Staates an den Prämien
-der obligatorischen Versicherung gegen Nichtberufsunfälle;
-f)
-dem Anteil des Staates an den Beiträgen für die Arbeitslosenversicherung;
-g) den Zusatzrentenfondsbeiträgen des Staates;
-h) dem Beitrag des Staates an familienergänzende Betreuungsangebote;
+
 50
 
 411.0.11
 
 Obligatorische Schule – R
 
+e)
+
+f)
+g)
+h)
 i)
 
 j)
 
+den Prämien der obligatorischen Versicherung gegen Berufsunfälle und
+gegen Berufskrankheiten sowie dem Anteil des Staates an den Prämien
+der obligatorischen Versicherung gegen Nichtberufsunfälle;
+dem Anteil des Staates an den Beiträgen für die Arbeitslosenversicherung;
+den Zusatzrentenfondsbeiträgen des Staates;
+dem Beitrag des Staates an familienergänzende Betreuungsangebote;
 den Verwaltungskosten für die Alters- und Hinterlassenenversicherung
 und die Invalidenversicherung sowie die Erwerbsausfallentschädigungen;
 den Verwaltungskosten für die Bezahlung und Rückforderung der
@@ -2565,6 +2576,13 @@ Auf Primarschulstufe wird die Kostenabrechnung für jede Gemeinde auf der
 Grundlage der gesetzlichen Einwohnerzahl erstellt, die in dem Jahr veröffentlicht worden ist, das dem Abrechnungsjahr vorausgegangen ist.
 2
 Die Gemeinden bezahlen die Rechnungen innert dreissig Tagen.
+
+51
+
+411.0.11
+
+Obligatorische Schule – R
+
 9
 9.1
 
@@ -2578,26 +2596,13 @@ Für die Erteilung der Bewilligung zur Eröffnung einer Privatschule ist bis
 a) die Liste der Mitglieder der Schulleitung und der Lehrpersonen mit
 Lebenslauf und erworbenen Ausbildungsabschlüssen, ein Strafregisterauszug und ein Sonderprivatauszug aus dem Strafregister für jede einzelne Person;
 b) die Rechtsform und die Bezeichnung der Schule;
-c)
-d)
-
-die betreffenden Schuljahre;
-die Beschreibung der Schulräume und Schulanlagen;
-51
-
-411.0.11
-
-Obligatorische Schule – R
-
-e)
+c) die betreffenden Schuljahre;
+d) die Beschreibung der Schulräume und Schulanlagen;
+e) die Zulassungsbedingungen und das Einschreibeformular für die Schülerinnen und Schüler;
 f)
-g)
-
-die Zulassungsbedingungen und das Einschreibeformular für die Schülerinnen und Schüler;
 das Unterrichtsprogramm, der wöchentliche Stundenplan und die Unterrichtssprache;
-ein Exemplar des Schulzeugnisses oder des Dokuments, in dem die
+g) ein Exemplar des Schulzeugnisses oder des Dokuments, in dem die
 Schulergebnisse ausgewiesen werden, sowie des von der Schule ausgestellten Zertifikats, Diploms oder Ausweises.
-
 Art. 140 Geltungsbereich der Bewilligung
 1
 Die Privatschule trägt die Verantwortung für den erteilten Unterricht. Eine
@@ -2610,6 +2615,13 @@ Art. 141 Meldepflicht an die Gemeinden
 Die Privatschule, die schulpflichtige Schülerinnen und Schüler aufnimmt
 oder entlässt, muss dies der Gemeinde mitteilen, in der die Schülerin oder der
 Schüler den Wohnsitz oder ständigen Aufenthaltsort hat.
+
+52
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 142 Erreichen der Lernziele (Art. 76 Abs. 2 Bst. c SchG)
 1
 Die Direktion überprüft mindestens einmal jährlich, ob mit der erteilten
@@ -2625,13 +2637,6 @@ Art. 143 Sicherheitsmassnahmen
 1
 Für die Privatschulen gilt Artikel 126 über die Sicherheitsmassnahmen. Die
 darin erwähnten Verpflichtungen fallen in die Verantwortung der Privatschule.
-
-52
-
-411.0.11
-
-Obligatorische Schule – R
-
 9.2
 
 Unterricht zu Hause (Art. 81–85 SchG)
@@ -2655,6 +2660,13 @@ ihrer Kinder.
 Art. 145 Erreichen der Lernziele (Art. 81 Abs. 4 SchG)
 1
 Artikel 142 gilt sinngemäss.
+
+53
+
+411.0.11
+
+Obligatorische Schule – R
+
 10
 
 Rechtsmittel
@@ -2670,13 +2682,6 @@ d) das Ergebnis einer Beurteilung, darunter auch die Benotung mit der
 tiefsten Note, sofern dieses nicht als direkte Grundlage für eine Promotion oder einen Schullaufbahnentscheid dient (Art. 70 und 75);
 e) die Zuweisung in eine Klasse oder der Wechsel einer Klasse innerhalb
 einer Schule.
-
-53
-
-411.0.11
-
-Obligatorische Schule – R
-
 Art. 147 Einspracheverfahren (Art. 86 SchG)
 1
 Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine Begründung sowie ein Rechtsbegehren.
@@ -2695,6 +2700,13 @@ Die Entscheide von Stellvertreterinnen und Stellvertretern der Schulleitung,
 welche die Stellung einer Schülerin oder eines Schülers beeinträchtigen oder
 zu beeinträchtigen vermögen, können nach Artikel 87 des Schulgesetzes bei
 der Direktion angefochten werden.
+
+54
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 149
 
 Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Zuständige Beschwerdeinstanzen
@@ -2710,13 +2722,6 @@ c) das Amt bei Beschwerden gegen Handlungen oder Unterlassungen einer Schulinspe
 2
 Die Direktion ist zuständig für die Beurteilung einer Beschwerde gegen den
 Entscheid der Schulbehörde, mit dem die Aufsichtsbeschwerde für unzulässig oder unbegründet erklärt wird oder der Beschwerdeführerin oder dem Beschwerdeführer Verfahrenskosten auferlegt werden.
-
-54
-
-411.0.11
-
-Obligatorische Schule – R
-
 Art. 150 Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Verfahren
 1
 Die Aufsichtsbeschwerde wird in schriftlicher Form, mit Datum versehen
@@ -2736,6 +2741,13 @@ Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Verfahrenskosten
 Verfahrenskosten sind die aus der Instruktion hervorgegangenen Auslagen,
 insbesondere die Kosten für die Beweiserhebung, die Reiseentschädigungen
 und die Honorare Dritter.
+
+55
+
+411.0.11
+
+Obligatorische Schule – R
+
 Art. 152 Einsprache gegen Finanzierungsentscheide (Art. 91 SchG)
 1
 Die Einsprache gegen einen Entscheid in finanziellen Angelegenheiten enthält eine Darlegung der Tatsachen, der Gründe und der Beweismittel sowie
@@ -2758,22 +2770,12 @@ b) die Abweichung von den Bedingungen eines Schulkreises (Art. 59 Abs.
 c) die Genehmigung zur Zusammenarbeit mit Gemeinden anderer Kantone für die Bildung eines Schulkreises (Art. 59 Abs. 3 SchG);
 d) die Verfügung zur Bildung eines Schulkreises (Art. 60 Abs. 2 SchG);
 e) die Genehmigung der geografischen Grenzen der Schulen eines Schulkreises (Art. 60 Abs. 3 SchG);
-
-55
-
-411.0.11
-
-Obligatorische Schule – R
-
 f)
-
-g)
-
-11
-
 die Bewilligung einer Gemeindeübereinkunft für die Schaffung und den
 Betrieb einer Orientierungsschule und die Genehmigung der entsprechenden Vereinbarung (Art. 61 Abs. 2 SchG);
-die Anerkennung logopädischer, psychologischer und psychomotorischen Dienste (Art. 129).
+g) die Anerkennung logopädischer, psychologischer und psychomotorischen Dienste (Art. 129).
+11
+
 Kantonale Behörden
 
 Art. 154 Monitoring des Schulsystems (Art. 96 Abs. 1 SchG)
@@ -2782,6 +2784,13 @@ Das Schulsystem wird regelmässig evaluiert, um damit zur Qualitätssicherung be
 2
 Die Direktion richtet ein Evaluationskonzept mit quantitativen und qualitativen Indikatoren ein, mit denen das Schulsystem beobachtet, analysiert und
 reguliert werden kann.
+
+56
+
+411.0.11
+
+Obligatorische Schule – R
+
 12 Schlussbestimmungen
 Art. 155 Schulordnung (Art. 27)
 1
@@ -2801,37 +2810,26 @@ a) das Ausführungsreglement vom 16. Dezember 1986 zum Schulgesetz
 (RSchG, SGF 411.0.11);
 b) der Beschluss vom 9. Januar 1973 über die Einführung des Westschweizer Lehrplanes in den ersten vier Primarklassen (SGF
 411.21.52);
-c)
-
-der Beschluss vom 1. Oktober 1979 betreffend die Genehmigung des
+c) der Beschluss vom 1. Oktober 1979 betreffend die Genehmigung des
 Lehrplans für die 5. und 6. Klasse der Primarschule französischer Sprache (SGF 411.21.53);
-56
+d) der Beschluss vom 17. Februar 1986 über die Annahme der Rahmenprogramme für die französischsprachigen Orientierungsschulen (SGF
+411.31.52);
+e) die Verordnung vom 20. Dezember 2005 über die Entschädigung der
+Schulleiterinnen und Schulleiter des Kindergartens und der Primarschule (SGF 415.4.21);
+f)
+die Verordnung vom 27. Juni 2006 über die Entschädigung der Stellvertreterinnen und Stellvertreter der Direktion der Orientierungsschulen
+(SGF 415.4.22);
+g) der Beschluss vom 30. September 1974 betreffend die Auszahlung der
+Besoldungen an die Lehrerschaft der IV-Hilfsklassen (SGF 415.4.62);
+h) der Beschluss vom 7. Juni 1982 über die Einrichtung eines Koordinationsausschusses für den Schüleraustausch (SGF 417.12);
+i)
+das Reglement vom 7. Januar 1986 des Fonds der Schüleraustausche
+(SGF 417.16).
+57
 
 411.0.11
 
 Obligatorische Schule – R
-
-d)
-
-e)
-
-f)
-
-g)
-h)
-i)
-
-der Beschluss vom 17. Februar 1986 über die Annahme der Rahmenprogramme für die französischsprachigen Orientierungsschulen (SGF
-411.31.52);
-die Verordnung vom 20. Dezember 2005 über die Entschädigung der
-Schulleiterinnen und Schulleiter des Kindergartens und der Primarschule (SGF 415.4.21);
-die Verordnung vom 27. Juni 2006 über die Entschädigung der Stellvertreterinnen und Stellvertreter der Direktion der Orientierungsschulen
-(SGF 415.4.22);
-der Beschluss vom 30. September 1974 betreffend die Auszahlung der
-Besoldungen an die Lehrerschaft der IV-Hilfsklassen (SGF 415.4.62);
-der Beschluss vom 7. Juni 1982 über die Einrichtung eines Koordinationsausschusses für den Schüleraustausch (SGF 417.12);
-das Reglement vom 7. Januar 1986 des Fonds der Schüleraustausche
-(SGF 417.16).
 
 Art. 159 Änderung bisherigen Rechts
 1
@@ -2842,7 +2840,7 @@ Art. 160 Inkrafttreten
 1
 Dieses Reglement tritt am 1. August 2016 in Kraft, mit Ausnahme der Bestimmungen über die Anerkennung eines Schülertransports sowie die Modalitäten seiner Unentgeltlichkeit (Art. 10–16), für die noch zwei Jahre nach Inkrafttreten dieses Reglements das bisherige Recht gilt.
 
-57
+58
 
 411.0.11
 
@@ -3079,12 +3077,15 @@ geändert
 
 2019_075
 
-58
+59
 
 411.0.11
 
 Obligatorische Schule – R
 Beschluss
+24.09.2019
+24.09.2019
+24.09.2019
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3158,8 +3159,11 @@ Art. 106 Abs. 2
 Art. 108 Abs. 1
 Art. 108 Abs. 4
 Art. 127 Abs. 1
-Art. 139 Abs. 1
-Art. 139 Abs. 1, a)
+Art. 133
+Art. 133 Abs. 1
+Art. 133 Abs. 2
+Art. 133 Abs. 3
+Art. 133 Abs. 5
 
 Änderungstyp
 eingefügt
@@ -3252,6 +3256,9 @@ geändert
 geändert
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -3273,8 +3280,11 @@ geändert
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 2019_075
 2019_075
@@ -3296,12 +3306,33 @@ geändert
 2019_075
 2019_075
 2019_075
+2019_075
+2019_075
+2019_075
 
-59
+60
 
 411.0.11
 
 Obligatorische Schule – R
+Beschluss
+24.09.2019
+24.09.2019
+
+Berührtes Element
+Art. 139 Abs. 1
+Art. 139 Abs. 1, a)
+
+Änderungstyp
+geändert
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2019
+2019_075
+01.08.2019
+2019_075
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -3343,10 +3374,6 @@ Art. 48 Abs. 1, Tabelle, "15 bis 29 Schüler/
 innen"
 Art. 48 Abs. 1, Tabelle, "30 bis 58 Schüler/
 innen"
-Art. 48 Abs. 1, Tabelle, "59 bis 87 Schüler/
-innen"
-Art. 48 Abs. 1, Tabelle, "..."
-Art. 48 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -3512,36 +3539,16 @@ eingefügt
 
 2019_075
 
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-eingefügt
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-geändert
-
-24.09.2019
-
-01.08.2019
-
-2019_075
-
-60
+61
 
 411.0.11
 
 Obligatorische Schule – R
 Berührtes Element
+Art. 48 Abs. 1, Tabelle, "59 bis 87 Schüler/
+innen"
+Art. 48 Abs. 1, Tabelle, "..."
+Art. 48 Abs. 2
 Art. 48 Abs. 2, Tabelle, "14 bis 27 Schüler/
 innen"
 Art. 48 Abs. 2, Tabelle, "28 bis 54 Schüler/
@@ -3579,10 +3586,6 @@ Art. 102 Abs. 1
 Art. 106 Abs. 2
 Art. 108 Abs. 1
 Art. 108 Abs. 4
-Art. 127 Abs. 1
-Art. 139 Abs. 1
-Art. 139 Abs. 1, a)
-Art. 157 Abs. 1
 
 Änderungstyp
 eingefügt
@@ -3592,6 +3595,26 @@ Beschluss
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.08.2019
+2019_075
+
+eingefügt
+
+24.09.2019
+
+01.08.2019
+
+2019_075
+
+geändert
+eingefügt
+
+24.09.2019
+24.09.2019
+
+01.08.2019
+01.08.2019
+
+2019_075
 2019_075
 
 eingefügt
@@ -3699,10 +3722,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 24.09.2019
 24.09.2019
@@ -3716,6 +3735,76 @@ geändert
 24.09.2019
 24.09.2019
 24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+2019_075
+
+62
+
+411.0.11
+
+Obligatorische Schule – R
+Berührtes Element
+Art. 127 Abs. 1
+Art. 133
+Art. 133 Abs. 1
+Art. 133 Abs. 2
+Art. 133 Abs. 3
+Art. 133 Abs. 5
+Art. 139 Abs. 1
+Art. 139 Abs. 1, a)
+Art. 157 Abs. 1
+
+Änderungstyp
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3726,40 +3815,20 @@ geändert
 24.09.2019
 18.12.2018
 
+63
+
+Inkrafttreten
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2019
 01.08.2019
 01.01.2019
 
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
-2019_075
+Quelle (ASF seit 2002)
 2019_075
 2019_075
 2019_075
@@ -3769,5 +3838,3 @@ geändert
 2019_075
 2019_075
 2018_127
-
-61
