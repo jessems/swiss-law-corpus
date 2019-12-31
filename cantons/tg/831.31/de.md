@@ -3,17 +3,19 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1469/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
 
 831.31
 
-Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (TG ELV) \*
+Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
 
-vom 11.12.2007 (Stand 01.01.2018)
+(TG ELV)
+
+vom 11.12.2007 (Stand 01.01.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -148,7 +150,7 @@ vom 11.12.2007 (Stand 01.01.2018)
 
 ###### § 12a \* Anerkannte gemeinnützige Entlastungsdienste
 
-<sup>1</sup> Kosten für Hilfe und Betreuung durch anerkannte gemeinnützige Entlastungsdienste werden höchstens für 32 Stunden pro Monat vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, jedoch höchstens Fr. 35.– pro Stunde und Haushalt.
+<sup>1</sup> Kosten für Hilfe und Betreuung zu Hause durch vom Departement anerkannte gemeinnützige Entlastungsdienste werden höchstens für 48 Stunden pro Monat vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, jedoch höchstens Fr. 35 pro Stunde und Haushalt. \*
 
 ###### § 13 Haushaltshilfe
 
@@ -300,6 +302,7 @@ ABl. 50/2007
 | § 12 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
 | § 12 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 12a | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 12a Abs. 1 | 03.12.2019 | 01.01.2020 | geändert | 49/2019 |
 | § 13 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 13 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 13 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
@@ -314,13 +317,13 @@ ABl. 50/2007
 [^1]: SR 832.102
 [^2]: SR 832.10
 [^3]: SR 831.301
-[^4]: 832.1
-[^5]: 832.10
-[^6]: 850.1
+[^4]: RB 832.1
+[^5]: RB 832.10
+[^6]: RB 850.1
 [^7]: SR 211.222.338
-[^8]: 411.411
+[^8]: RB 411.411
 [^9]: SR 831.101
-[^10]: 832.1
+[^10]: RB 832.1
 [^11]: SR 831.26
 [^12]: SR 831.30
 [^13]: SR 831.30
