@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.1"
 title: "Gesetz über die Berufsbildung"
 lang: "fr"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.1/versions/5192/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.1/versions/7194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4513"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la formation professionnelle
 
 (LFP)
 
-du 13.12.2007 (version entrée en vigueur le 01.08.2016)
+du 13.12.2007 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -537,6 +537,8 @@ Décrète:
 
 <sup>3</sup> Cette contribution se calcule en pour-mille des salaires soumis à contribution pour les allocations familiales, et son taux est fixé par le Conseil d'Etat.
 
+<sup>4</sup> Sont applicables par analogie les dispositions de la législation sur l'AVS concernant la responsabilité de l'employeur (art. 52 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants – LAVS), la compensation (art. 20 LAVS), le taux des intérêts moratoires et des intérêts rémunératoires, la réduction et la remise des cotisations (art. 11 LAVS) et la perception des cotisations (art. 14 à 16 LAVS).
+
 ###### Art. 69 Contribution patronale – Excédent
 
 <sup>1</sup> Le montant provenant de la perception de la contribution patronale qui excède la part à la charge des employeurs est rétrocédé à une fondation constituée en vue, notamment, de promouvoir la formation professionnelle, de compléter et de perfectionner l'équipement technique des centres de formation professionnelle et des ateliers de cours interentreprises, de soutenir des actions d'information et de promotion de la formation professionnelle ainsi que de promouvoir la formation continue sous toutes ses formes.
@@ -548,6 +550,18 @@ Décrète:
 ###### Art. 70 Contribution patronale – Encaissement et réclamation
 
 <sup>1</sup> Le Conseil d'Etat fixe le mode d'encaissement des contributions et la procédure de réclamation.
+
+###### Art. 70a Fonds «réforme fiscale»
+
+<sup>1</sup> Il est institué un fonds visant à favoriser la formation professionnelle et la formation professionnelle supérieure. Dans les limites des montants disponibles, ce fonds peut en particulier contribuer au financement:
+
+- a) des cours interentreprises;
+- b) de START!;
+- c) des réseaux d'entreprises formatrices;
+- d) des travaux de construction et de rénovation des immeubles destinés à la formation professionnelle;
+- e) de mesures pour les jeunes en difficulté.
+
+<sup>2</sup> Le financement du fonds est réglé dans la loi sur la mise en œuvre de la réforme fiscale.
 
 ## 3.3 Subventions
 
@@ -656,6 +670,8 @@ Décrète:
 | 31.05.2010 | Art. 78 | modifié | 01.01.2011 | 2010_066 |
 | 12.06.2012 | Art. 68 | modifié | 01.01.2013 | 2012_050 |
 | 05.02.2016 | Art. 35 | modifié | 01.08.2016 | 2016_017 |
+| 13.12.2018 | Art. 68 al. 4 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 70a | introduit | 01.01.2020 | 2018_124 |
 
 # Tableau des modifications – Par article
 
@@ -664,10 +680,12 @@ Décrète:
 | Acte | acte de base | 13.12.2007 | 01.01.2008 | 2007_136 |
 | Art. 35 | modifié | 05.02.2016 | 01.08.2016 | 2016_017 |
 | Art. 68 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |
+| Art. 68 al. 4 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 70a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 77 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 78 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^2]: Actuellement: Service de la formation professionnelle.
 [^3]: Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
 [^4]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 29.01.2008).
