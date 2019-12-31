@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2018-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/811.11/versions/1842/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/811.11/versions/2058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20611"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz
 
 (V EG USG)
 
-Vom 5. Mai 1998 (Stand 1. Oktober 2018)
+Vom 5. Mai 1998 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>1</sup> Der Inhaber eines Betriebes oder eines Verkehrsweges muss einen Störfall unverzüglich der Einsatzzentrale der Polizei Zug melden und alles unternehmen, um den Störfall zu bewältigen[^11]. \*
 
-<sup>2</sup> Die Einsatzzentrale der Polizei alarmiert je nach Ereignis die Bevölkerung und erteilt Verhaltensanweisungen. Bei grösseren Ereignissen bleibt die Katastrophenhilfe gemäss Notorganisationsgesetz[^12] vorbehalten. \*
+<sup>2</sup> Die Einsatzzentrale der Polizei alarmiert je nach Ereignis die Bevölkerung und erteilt Verhaltensanweisungen. Bei grösseren Ereignissen richtet sich die Zuständigkeit nach dem Bevölkerungsschutzgesetz[^12]. \*
 
 <sup>3</sup> Die Meldung von Störfällen an die Alarmzentrale des Bundes bei der Schweizerischen Meteorologischen Anstalt (ARMA)[^13] ist in jedem Fall Aufgabe der Einsatzzentrale der Polizei. \*
 
@@ -342,6 +342,7 @@ GS 26, 63
 | 03.07.2012 | 01.09.2012 | Titel 13. | eingefügt | GS 31, 583 |
 | 25.09.2018 | 01.10.2018 | Ingress | geändert | GS 2018/031 |
 | 25.09.2018 | 01.10.2018 | § 1a | eingefügt | GS 2018/031 |
+| 10.12.2019 | 01.01.2020 | § 4 Abs. 2 | geändert | GS 2019/089 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -353,6 +354,7 @@ GS 26, 63
 | Titel 2. | 03.07.2012 | 01.09.2012 | geändert | GS 31, 583 |
 | § 4 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 4 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 4 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | GS 2019/089 |
 | § 4 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 6 Abs. 1, b) | 03.07.2012 | 01.09.2012 | geändert | GS 31, 583 |
 | § 6 Abs. 2 | 03.07.2012 | 01.09.2012 | geändert | GS 31, 583 |
