@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 1er novembre 2019)
+du 11 août 1999 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi2),
@@ -2079,8 +2079,8 @@ Bâle-Campagne
 
 139
 
-17,7
-12,2
+17,8
+12,1
 4,8
 0,4
 1,9
@@ -2116,15 +2116,16 @@ Jura
 2,3
 7,9
 3,2
-4,2
-9,3
+4,1
+9,4
 4,0
 2,1
 5,8
 0,9
 
 Introduite par le ch. II de l’O du 8 juin 2018 (RO 2018 2857). Nouvelle teneur selon le
-ch. I de l’O du 10 mai 2019, en vigueur depuis le 1er mars 2019 (RO 2019 1607).
+ch. I de l’O du DFJP du 19s nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 4099).
 
 31
 

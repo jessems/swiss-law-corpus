@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’asilo relativa a questioni procedurali
 142.311
 
 (Ordinanza 1 sull’asilo, OAsi 1)
-dell’11 agosto 1999 (Stato 1° novembre 2019)
+dell’11 agosto 1999 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi2),
@@ -628,9 +628,9 @@ essere prolungato di un periodo appropriato in particolare se nel quadro della p
 52
 53
 
-Introdotto dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo
-testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015
-1849).
+Introdotto dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421).
+Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5577).
 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
@@ -1971,7 +1971,7 @@ Svezia
 Ungheria
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1873). Nuovo testo giusta il n. I
-dell’O del 28 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2813).
+dell’O del DFGP del 28 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2813).
 
 142.311
 
@@ -2000,8 +2000,8 @@ Basilea Campagna
 
 146
 
-17,7
-12,2
+17,8
+12,1
 4,8
 0,4
 1,9
@@ -2037,15 +2037,15 @@ Giura
 2,3
 7,9
 3,2
-4,2
-9,3
+4,1
+9,4
 4,0
 2,1
 5,8
 0,9
 
 Introdotto dal n. II dell’O dell’8 giu. 2018 (RU 2018 2857). Nuovo testo giusta il n. I
-dell’O del 10 mag. 2019, in vigore dal 1° mar. 2019 (RU 2019 1607).
+dell’O del DFGP del 19 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4099).
 
 31
 
