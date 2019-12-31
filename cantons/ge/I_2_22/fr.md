@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/180377/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/180378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -41,9 +41,9 @@ Art. 2 Exceptions
 1 Les activités visées à l’article 1 ne sont pas soumises à la présente loi si la législation fédérale les en exempte, de même que lorsqu’elles sont exercées à la seule destination des
 personnes bénéficiaires des prestations spécifiques et du personnel des établissements suivants :
 a) les établissements scolaires ou éducatifs;
-b) les maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l’enfance et la jeunesse, du 1 er mars 2018, à la loi sur les
-structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation
-genevoise pour l’animation socioculturelle, du 15 mai 1998;(2)
+b) les maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l’enfance et la jeunesse, du 1 er mars 2018, à la loi sur
+l’accueil préscolaire, du 12 septembre 2019, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15
+mai 1998;(4)
 c) les établissements de détention préventive et d’exécution de peines et mesures;
 d) les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi
 sur la santé, du 7 avril 2006;
@@ -649,12 +649,15 @@ Entrée en vigueur
 
 01.03.2018
 03.09.2019
+12.09.2019
 
 19.05.2018
 03.09.2019
+01.01.2020
 
 Modifications :
 1. n. : titre IVA, 59A, 59B, 59C, 59D;
 n.t. : 14
 2. n.t. : 2/1b
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1)
+4. n.t. : 2/1b
