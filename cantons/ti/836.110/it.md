@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "836.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/113001/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/113003/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20906"
 format: "pdf"
 ---
@@ -19,19 +19,18 @@ sulla protezione contro le sostanze e i preparati pericolosi
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste
-la Legge federale sulla protezione contro le sostanze e i preparati pericolosi del 15 dicembre
-2000 (LPChim), nonché le relative ordinanze e direttive d’applicazione,
+la Legge federale sulla protezione contro le sostanze e i preparati pericolosi del 15 dicembre 2000
+(LPChim), nonché le relative ordinanze e direttive d’applicazione,
 la Legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i
 preparati pericolosi (LALPChim) del 21 gennaio 2008,
 decreta:
 Competenze del Dipartimento del territorio
 Art. 1
 Il Dipartimento del territorio (in seguito Dipartimento) è responsabile del coordinamento
-dell’attuazione dei compiti in materia di protezione contro le sostanze e i preparati pericolosi
-affidati a tutte le unità amministrative subordinate al Consiglio di Stato, agli altri enti pubblici e ai
-privati. In particolare, esso provvede al coordinamento delle attività rientranti nel campo di
-applicazione della LALPChim con quelle in materia di protezione dell’ambiente, di protezione della
-salute e dei lavoratori.
+dell’attuazione dei compiti in materia di protezione contro le sostanze e i preparati pericolosi affidati a
+tutte le unità amministrative subordinate al Consiglio di Stato, agli altri enti pubblici e ai privati. In
+particolare, esso provvede al coordinamento delle attività rientranti nel campo di applicazione della
+LALPChim con quelle in materia di protezione dell’ambiente, di protezione della salute e dei lavoratori.
 Competenze della Divisione dell’ambiente
 Art. 1a1 La Divisione dell’ambiente è competente per il perseguimento e il giudizio delle
 contravvenzioni di cui all’art. 9 cpv. 2 LALPChim.
@@ -49,44 +48,35 @@ Art. 3
 La Sezione dell’agricoltura del Dipartimento finanze e dell’economia è competente per
 l’applicazione dell’art. 20 ORRPChim.
 Tasse
-Art. 4
-Le tasse previste dall’art. 6 della legge sono fissate conformemente all’allegato
-tariffario. Per gli atti e i provvedimenti non contemplati nel medesimo, le tasse vengono
-determinate anche in funzione delle tariffe SIA.
+Art. 43
+L’ammontare delle singole tasse e spese è stabilito nel tariffario per le prestazioni in
+materia ambientale emanato dalla Divisione dell’ambiente del Dipartimento del territorio.
 Norma abrogativa
 Art. 5
-Il Decreto esecutivo d’applicazione della legge federale del 21 marzo 1969 sul
-commercio dei veleni del 3 gennaio 1974 è abrogato.
+Il Decreto esecutivo d’applicazione della legge federale del 21 marzo 1969 sul commercio
+dei veleni del 3 gennaio 1974 è abrogato.
 Entrata in vigore
 Art. 6
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore3 unitamente al suo allegato contemporaneamente alla legge cantonale
-di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra in vigore4 unitamente al suo allegato contemporaneamente alla legge cantonale di
+applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi
 (LaLPChim) del 21 gennaio 2008.
 Art. introdotto dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
 Lett. abrogata dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
-3 Entrata in vigore: 1.7.2008 - BU 2008, 335.
+3 Art. modificato dal R 18.12.2019; in vigor dal 1.1.2020 - BU 2019, 452.
+4 Entrata in vigore: 1° luglio 2008 - BU 2008, 335.
 1
 2
 
 1
 
 836.110
-
-Allegato
-Tariffario per altre prestazioni dell’autorità in virtù dell’art. 9 cpv. 2 LaLPChim
-Tipo di intervento/prestazione
-
-Tassa
-
--
-
-da fr. 100.-- a fr. 300.-da fr. 100.-- a fr. 1000.-da fr. 200.-- a fr. 1000.--
-
-ispezioni e prelievi
-esame di domande
-rilascio di autorizzazioni
+Allegato5
 
 Pubblicato nel BU 2008, 335.
 
+5
+
 2
+
+Allegato abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452.
