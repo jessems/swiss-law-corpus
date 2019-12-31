@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "643.72"
 title: "Verordnung über Entschädigungen und Gebühren im Veterinärwesen"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/75418/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/75419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15013"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Entschädigungen und Gebühren im Veterinärwesen
-vom 14. Dezember 2010 (Stand 21. Juni 2011)
+vom 14. Dezember 2010 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -34,9 +34,9 @@ Art. 1
 Geltungsbereich
 
 Dieser Erlass regelt:
-a) die Entschädigungen für Verrichtungen von Tierärztinnen und Tierärzten, die
-im Auftrag des Gesundheitsdepartementes oder der Kantonstierärztin oder
-des Kantonstierarztes tätig sind;
+a) die Entschädigungen für Verrichtungen von Tierärztinnen und Tierärzten,
+die im Auftrag des Gesundheitsdepartementes oder der Kantonstierärztin
+oder des Kantonstierarztes tätig sind;
 b) die Gebühren für Amtshandlungen.
 1
 
@@ -166,32 +166,34 @@ nGS 44–21 (sGS 643.72).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 1
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 46–28
+Inhalt geändert 2019-089
 
 Erlassdatum Vollzugsbeginn
 14.12.2010
 01.01.2011
+03.12.2019
+01.01.2020
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 14.12.2010
 01.01.2011
+Erlass
+03.12.2019
+01.01.2020
+Anhang 1
 
 4
 
-Bestimmung
-Erlass
-
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 46–28
+Inhalt geändert 2019-089
 
 643.72
 Anhang
@@ -389,15 +391,16 @@ Zeugnisse
 Exportzeugnisse  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 221.12
 übrige Zeugnisse  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-221.2	Kennzeichnung eines Hundes mit einem Microchip
-(einschliesslich Registrierungsgebühr der Animal
-Identity Services AG) . . . . . . . . . . . . . . . . . . . . . . . . . .
+221.21	Kennzeichnung eines Hundes mit einem Mikrochip
+(einschliesslich Kosten Mikrochip) . . . . . . . . . . . . . . .
+221.32
+Registrierung in der Hundedatenbank, je Hund (einschliesslich Registrierungsgebühr Hundedatenbank)
 222
 
 16 bis 82 TP
 10 bis 20 TP
-
-50 TP
+30 TP
+30 TP
 
 Amt für Verbraucherschutz und Veterinärwesen
 
@@ -444,6 +447,11 @@ Fr. 2.50
 Fr. –.50
 Fr. –.25
 8 bis 82 TP
+
+1	Geändert durch Abschnitt II Ziff. 3 der Hundeverordnung vom 3. Dezember 2019, nGS
+2019-089.
+2	Eingefügt durch Abschnitt II Ziff. 3 der Hundeverordnung vom 3. Dezember 2019, nGS
+2019-089.
 
 643.72
 23
