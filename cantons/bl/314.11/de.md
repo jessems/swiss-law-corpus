@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "314.11"
 title: "Verordnung zum Gesetz über die Beteiligungen (Public Corporate Governance)"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/314.11/versions/2050/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/314.11/versions/2528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32083"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Beteiligungen (Public Corporate Governance)
 
 (PCGV)
 
-Vom 12.12.2017 (Stand 01.01.2018)
+Vom 12.12.2017 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -42,7 +42,7 @@ beschliesst:
 
 - a. Vorbereitung der Geschäfte des Regierungsrats, insbesondere im Zusammenhang mit:
   -  der Eigentümerstrategie;
-  -  einer Leistungsvereinbarung;
+  -  …
   -  dem Wahlbeschluss;
   -  dem Mandatsvertrag;
   -  dem Beschluss zum Anforderungsprofil;
@@ -115,27 +115,9 @@ beschliesst:
 
 # 3 Leistungsvereinbarung
 
-###### § 10 Begriff und Inhalt
+###### § 10 \* …
 
-<sup>1</sup> Bestellt der Kanton bei der Beteiligung zu entschädigende, genau spezifizierte und quantifizierte Leistungen, schliesst er mit ihr eine Leistungsvereinbarung ab.
-
-<sup>2</sup> Die Leistungsvereinbarung beschreibt die zu erfüllende öffentliche Aufgabe hinsichtlich:
-
-- a. Menge, Qualität und Preis der Leistungen;
-- b. Zeit und Dauer des Auftrags;
-- c. Modalitäten der Abgeltungen;
-- d. Verantwortlichkeiten der Vertragsparteien;
-- e. Auflagen und Bedingungen;
-- f. Folgen bei Schlecht- oder Nichterfüllung;
-- g. Berichterstattung.
-
-###### § 11 Dauer und Überprüfung
-
-<sup>1</sup> Leistungsvereinbarungen sind grundsätzlich mehrjährig auszugestalten und zu befristen.
-
-<sup>2</sup> Bei Bedarf wird die Leistungsvereinbarung in eine mehrjährige Rahmenleistungsvereinbarung und eine 1-jährige Jahresleistungsvereinbarung aufgeteilt.
-
-<sup>3</sup> Der Kanton prüft periodisch die Notwendigkeit des Leistungseinkaufs und die Effizienz der anbietenden Institution.
+###### § 11 \* …
 
 # 4 Eigentümergespräch
 
@@ -243,12 +225,18 @@ GS 2017.078
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.078 |
+| 17.12.2019 | 01.01.2020 | § 2 Abs. 2, Bst. a., 2. | aufgehoben | GS 2019.082 |
+| 17.12.2019 | 01.01.2020 | § 10 | aufgehoben | GS 2019.082 |
+| 17.12.2019 | 01.01.2020 | § 11 | aufgehoben | GS 2019.082 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | GS 2017.078 |
+| § 2 Abs. 2, Bst. a., 2. | 17.12.2019 | 01.01.2020 | aufgehoben | GS 2019.082 |
+| § 10 | 17.12.2019 | 01.01.2020 | aufgehoben | GS 2019.082 |
+| § 11 | 17.12.2019 | 01.01.2020 | aufgehoben | GS 2019.082 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 2017.077, SGS 314
