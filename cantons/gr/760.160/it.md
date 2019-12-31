@@ -3,188 +3,111 @@ jurisdiction: "GR"
 number: "760.160"
 title: "Verordnung über die Erhebung von Ordnungsbussen bei Fischereirechtsübertretungen"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/42429/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/263361/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7998"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-760.160
+Ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla pesca (OMDP)
 
-Ordinanza sulla riscossione di multe disciplinari per
-contravvenzioni alla legislazione sulla pesca (OMDP)
-del 8 dicembre 2003 (stato 1 gennaio 2014)
+del 8 dicembre 2003 (stato 1 gennaio 2020)
 
 emanata dal Governo l'8 dicembre 2003
-visto l'art. 47 della legge d'applicazione del Codice di diritto processuale penale
-svizzero1) e l'art. 36a della legge cantonale sulla pesca *
-Art. 1 *
-Principio
-1
-Contravvenzioni alle prescrizioni sulla pesca vengono punite in una procedura di
-multa disciplinare, nella misura in cui siano soddisfatti i presupposti di cui all'articolo 45 della legge d'applicazione del Codice di diritto processuale penale svizzero 2).
-Art. 2 *
-Elenco delle multe
-1
-Le contravvenzioni alle prescrizioni sulla pesca, punite con multe disciplinari, sono
-elencate nelle prescrizioni per l'esercizio della pesca con i relativi importi delle mul te.
-Art. 3 *
 
-…
+visto l'art. 47 della legge d'applicazione del Codice di diritto processuale penale svizzero[^1] e l'art. 36a della legge cantonale sulla pesca \*
 
-Art. 4
-Competenti organi di vigilanza sulla pesca
-1
-Gli organi di vigilanza sulla pesca ai sensi dell'articolo 33 capoverso 1 lettere a-e
-della legge cantonale sulla pesca3) sono autorizzati a riscuotere multe disciplinari.
-Art. 5
-Rifiuto di pagare e denuncia
-1
-Gli organi di vigilanza sulla pesca sono tenuti a comunicare all'autore che egli può
-opporsi alla procedura di multa disciplinare.
-2
-Se l'autore si oppone alla procedura di multa disciplinare, si applica la procedura
-penale ordinaria.
-1)
-2)
-3)
+# 1. Procedura di multa disciplinare secondo il diritto cantonale \*
 
-RS 312.0
-CSC 350.100
-CSC 760.100
+###### Art. 1 \* Principio
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> Contravvenzioni alle prescrizioni sulla pesca vengono punite in una procedura di multa disciplinare, nella misura in cui siano soddisfatti i presupposti di cui all'articolo 45 della legge d'applicazione del Codice di diritto processuale penale svizzero[^2].
 
-1
+###### Art. 2 \* Elenco delle multe
 
-760.160
-3
+<sup>1</sup> Le contravvenzioni alle prescrizioni sulla pesca, punite con multe disciplinari, sono elencate nelle prescrizioni per l'esercizio della pesca con i relativi importi delle multe.
 
-Se l'autore si oppone alla procedura di multa disciplinare per una delle infrazioni
-imputategli, la procedura penale ordinaria si applica a tutte le infrazioni.
-Art. 6
-Moduli delle multe, polizze di versamento e direttive
-1
-I moduli delle multe devono contenere almeno le indicazioni seguenti:
-a)
-cognome, nome, data di nascita e domicilio dell'autore;
-b)
-tipo, ora e luogo dell'infrazione nonché i relativi numeri dell'elenco delle multe;
-c)
-importo della multa;
-d)
-indicazione che in caso di mancato pagamento della multa entro trenta giorni
-sarà avviata la procedura ordinaria;
-e)
-termine di riflessione;
-f)
-data del rilascio del modulo;
-g)
-firma dell'organo di vigilanza sulla pesca.
-2
-L'Ufficio per la caccia e la pesca emana le direttive necessarie per l'esecuzione della procedura di multa disciplinare.
-Art. 7
-Pagamento
-1
-L'autore può pagare la multa immediatamente o entro trenta giorni.
-2
-In caso di pagamento immediato viene rilasciata una ricevuta.
-3
-Se l'autore non paga la multa immediatamente, gli viene concesso un periodo di riflessione di trenta giorni a partire dal momento della fatturazione. In caso di paga mento entro il termine, il modulo compilato della multa deve essere distrutto. In
-caso di mancato pagamento entro il termine di riflessione, deve essere avviata la
-procedura penale ordinaria.
-Art. 8 *
+###### Art. 3 \*…
 
-…
+###### Art. 4 Competenti organi di vigilanza sulla pesca
 
-Art. 9
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° febbraio 2004.
+<sup>1</sup> Gli organi di vigilanza sulla pesca ai sensi dell'articolo 33 capoverso 1 lettere a-e della legge cantonale sulla pesca[^3] sono autorizzati a riscuotere multe disciplinari.
 
-2
+###### Art. 5 Rifiuto di pagare e denuncia
 
-760.160
+<sup>1</sup> Gli organi di vigilanza sulla pesca sono tenuti a comunicare all'autore che egli può opporsi alla procedura di multa disciplinare.
+
+<sup>2</sup> Se l'autore si oppone alla procedura di multa disciplinare, si applica la procedura penale ordinaria.
+
+<sup>3</sup> Se l'autore si oppone alla procedura di multa disciplinare per una delle infrazioni imputategli, la procedura penale ordinaria si applica a tutte le infrazioni.
+
+###### Art. 6 Moduli delle multe, polizze di versamento e direttive
+
+<sup>1</sup> I moduli delle multe devono contenere almeno le indicazioni seguenti:
+
+- a) cognome, nome, data di nascita e domicilio dell'autore;
+- b) tipo, ora e luogo dell'infrazione nonché i relativi numeri dell'elenco delle multe;
+- c) importo della multa;
+- d) indicazione che in caso di mancato pagamento della multa entro trenta giorni sarà avviata la procedura ordinaria;
+- e) termine di riflessione;
+- f) data del rilascio del modulo;
+- g) firma dell'organo di vigilanza sulla pesca.
+
+<sup>2</sup> L'Ufficio per la caccia e la pesca emana le direttive necessarie per l'esecuzione della procedura di multa disciplinare.
+
+###### Art. 7 Pagamento
+
+<sup>1</sup> L'autore può pagare la multa immediatamente o entro trenta giorni.
+
+<sup>2</sup> In caso di pagamento immediato viene rilasciata una ricevuta.
+
+<sup>3</sup> Se l'autore non paga la multa immediatamente, gli viene concesso un periodo di riflessione di trenta giorni a partire dal momento della fatturazione. In caso di pagamento entro il termine, il modulo compilato della multa deve essere distrutto. In caso di mancato pagamento entro il termine di riflessione, deve essere avviata la procedura penale ordinaria.
+
+###### Art. 8 \*…
+
+# 2. Procedura di multa disciplinare secondo il diritto federale \*
+
+###### Art. 8a \* Autorità competente
+
+<sup>1</sup> Gli organi di vigilanza sulla pesca conformemente all'articolo 33 capoverso 1 lettera a – lettera e della legge cantonale sulla pesca[^4] sono competenti per la riscossione di multe disciplinari secondo quanto previsto dalla legislazione federale in materia di multe disciplinari[^5].
+
+<sup>2</sup> La procedura si conforma alla legge federale sulle multe disciplinari[^6].
+
+###### Art. 9 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° febbraio 2004.
 
 Tabella modifiche - Secondo decisione
-Decisione
-08.12.2003
-21.12.2010
-21.12.2010
-21.12.2010
-29.10.2013
-29.10.2013
 
-Entrata in vigore
-01.02.2004
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2014
-
-Elemento
-atto normativo
-Art. 1
-Art. 3
-Art. 8
-ingresso
-Art. 2
-
-Cambiamento
-prima versione
-revisione totale
-abrogazione
-abrogazione
-modifica
-revisione totale
-
-Rimando AGS
-2010, 4816
-2010, 4816
-2010, 4816
--
-
-3
-
-760.160
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 08.12.2003 | 01.02.2004 | atto normativo | prima versione | - |
+| 21.12.2010 | 01.01.2011 | Art. 1 | revisione totale | 2010, 4816 |
+| 21.12.2010 | 01.01.2011 | Art. 3 | abrogazione | 2010, 4816 |
+| 21.12.2010 | 01.01.2011 | Art. 8 | abrogazione | 2010, 4816 |
+| 29.10.2013 | 01.01.2014 | ingresso | modifica | - |
+| 29.10.2013 | 01.01.2014 | Art. 2 | revisione totale | - |
+| 10.12.2019 | 01.01.2020 | Titolo 1. | introduzione | 2019-030 |
+| 10.12.2019 | 01.01.2020 | Titolo 2. | introduzione | 2019-030 |
+| 10.12.2019 | 01.01.2020 | Art. 8a | introduzione | 2019-030 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-ingresso
-Art. 1
-Art. 2
-Art. 3
-Art. 8
 
-4
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 08.12.2003 | 01.02.2004 | prima versione | - |
+| ingresso | 29.10.2013 | 01.01.2014 | modifica | - |
+| Titolo 1. | 10.12.2019 | 01.01.2020 | introduzione | 2019-030 |
+| Art. 1 | 21.12.2010 | 01.01.2011 | revisione totale | 2010, 4816 |
+| Art. 2 | 29.10.2013 | 01.01.2014 | revisione totale | - |
+| Art. 3 | 21.12.2010 | 01.01.2011 | abrogazione | 2010, 4816 |
+| Art. 8 | 21.12.2010 | 01.01.2011 | abrogazione | 2010, 4816 |
+| Titolo 2. | 10.12.2019 | 01.01.2020 | introduzione | 2019-030 |
+| Art. 8a | 10.12.2019 | 01.01.2020 | introduzione | 2019-030 |
 
-Decisione
-08.12.2003
-29.10.2013
-21.12.2010
-29.10.2013
-21.12.2010
-21.12.2010
-
-Entrata in vigore
-01.02.2004
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2011
-
-Cambiamento
-prima versione
-modifica
-revisione totale
-revisione totale
-abrogazione
-abrogazione
-
-Rimando AGS
-2010, 4816
-2010, 4816
-2010, 4816
+[^1]: RS 312.0
+[^2]: CSC 350.100
+[^3]: CSC 760.100
+[^4]: CSC 760.100
+[^5]: RS 741.03; RS 741.031
+[^6]: RS 741.03
