@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.2"
 title: "Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2016-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.2/versions/2260/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.2/versions/2605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19507"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Personal der obligatorischen Schulzeit und der allgemeinen M
 
 (GPOS)
 
-vom 14.09.2011 (Stand 01.12.2016)
+vom 14.09.2011 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -107,7 +107,7 @@ verordnet:
 
 ###### Art. 12 Anstellungsbedingungen
 
-<sup>1</sup> Für eine provisorische Anstellung auf bestimmte oder unbestimmte Zeit an einer Schule, Lehranstalt oder Sonderschule, die dem vorliegenden Gesetz unterstellt ist, muss die interessierte Person: \*
+<sup>1</sup> Für eine Anstellung auf bestimmte oder unbestimmte Zeit an einer Schule, Lehranstalt oder Sonderschule, die dem vorliegenden Gesetz unterstellt ist, muss die interessierte Person: \*
 
 - a) im Besitz der Diplome oder Titel gemäss den geltenden Bestimmungen sein;
 - b) über die für die Stelle erforderlichen menschlichen und beruflichen Qualitäten, Fähigkeiten und die entsprechende Motivation verfügen;
@@ -116,9 +116,13 @@ verordnet:
 - e) handlungsfähig sein;
 - f) frei von jeglicher mit der Ausübung der Funktion unvereinbaren strafrechtlichen Verurteilung sein; der Bewerbung ist ein Auszug aus dem Strafregister beizulegen.
 
+<sup>1<sup>bis</sup></sup> Die Anstellungsbehörde kann eine ergänzende psychologische Untersuchung oder eine Sicherheitskontrolle verlangen. \*
+
 <sup>2</sup> Bei Lehrermangel kann die Anstellungsbehörde zeitweise von Buchstabe a des vorliegenden Artikels abweichen. In diesem Fall wird die entsprechende Lehrperson als Stellvertretung für die maximale Dauer eines Verwaltungsjahres angestellt. Die Stelle muss für das folgende Schuljahr neu ausgeschrieben werden.
 
 <sup>3</sup> Schuldirektoren, Inhaber einer hierarchischen Funktion und Inspek-toren müssen die Bedingungen von Absatz 1 des vorliegenden Artikels erfüllen, praktische Unterrichtserfahrung vorweisen und eine vom Departement anerkannte spezifische Ausbildung absolviert haben. Falls erforderlich, verpflichten sie sich, eine solche Ausbildung zu den vom Departement vorgegebenen Bedingungen und innerhalb der festgesetzten Frist zu besuchen.
+
+<sup>4</sup> Der Dienstchef, beziehungsweise die Anstellungsbehörde, kann nach der Anstellung vom Mitglied des durch dieses Gesetz geregelten Personals jederzeit den Nachweis verlangen, dass es die in diesem Artikel aufgeführten Bedingungen für die Ausübung seiner Funktion immer noch erfüllt. \*
 
 ###### Art. 13 Anstellungs- und Kündigungsbehörde für die Lehrpersonen der obligatorischen Schulzeit
 
@@ -218,9 +222,9 @@ verordnet:
 
 <sup>1</sup> Zu Beginn jedes Schuljahres kann die Dienststelle für Berufsbildung Nebenamtlehrer für den Berufsschulunterricht anstellen, um damit nicht vorhersehbare Schwankungen bei den Schülerzahlen aufzufangen.
 
-<sup>2</sup> Diese Nebenamtlehrer erhalten einen befristeten Vertrag.
+<sup>2</sup> Die Nebenamtlehrer werden für eine befristete Zeit angestellt. \*
 
-<sup>3</sup> Nebenamtlehrer mit befristetem Vertrag werden vom Departement angestellt und erhalten einen Monatslohn gemäss dem Gesetz über die Besoldung des Lehrpersonals, basierend auf dem Beschäftigungsgrad des gesamten Jahres.
+<sup>3</sup> Die befristet angestellten Nebenamtlehrer werden vom Departement angestellt und erhalten einen Monatslohn gemäss dem Gesetz über die Besoldung des Lehrpersonals, basierend auf dem Beschäftigungsgrad des gesamten Jahres. \*
 
 <sup>4</sup> Stellen, die für ein ganzes Schuljahr von einem Nebenamtlehrer besetzt werden, müssen im darauf folgenden Schuljahr neu ausgeschrieben werden.
 
@@ -342,6 +346,12 @@ verordnet:
 
 <sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal hat seinen Vorgesetzten gegenüber das Recht auf Anhörung zu einer Angelegenheit, die das vorliegende Gesetz und das Personal persönlich betrifft.
 
+###### Art. 41a \* Information bei Strafverfolgung
+
+<sup>1</sup> Ein Mitglied des durch dieses Gesetz geregelten Personals, das aufgrund eines Verbrechens oder Vergehens, das in Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers schaden könnte, strafrechtlich verfolgt wird, ist verpflichtet, den Staatsrat unverzüglich darüber zu informieren. Es übermittelt dem Staatsrat umgehend den in der Sache definitiv ergangenen rechtskräftigen Entscheid.
+
+<sup>2</sup> Die Strafjustizbehörden und die Staatsanwaltschaft, die sich mit einem Fall befassen, in dem ein Mitglied des durch dieses Gesetz geregelten Personals für ein Verbrechen oder ein Vergehen beschuldigt beziehungsweise angeklagt wird, das in Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers schaden könnte, können den Staatsrat unverzüglich darüber informieren. Sie können dem Staatsrat den in der Sache definitiv ergangenen rechtskräftigen Entscheid übermitteln.
+
 ## 4.3 Spezifische Anstellungsbedingungen für das Lehrpersonal
 
 ###### Art. 42 Hierarchie
@@ -370,19 +380,73 @@ verordnet:
 
 <sup>3</sup> Alle zwingenden Aktivitäten sind im Pflichtenheft ausdrücklich aufgeführt.
 
-###### Art. 46 Disziplinarmassnahmen
+###### Art. 45a \* Grundsatz der administrativen Verantwortlichkeit
 
-<sup>1</sup> Gegen das Personal der obligatorischen Schulzeit, der allgemeinen Mittelschulen und der Berufsfachschulen, das seine Pflichten vernachlässigt, grobfahrlässig handelt, sich Misshandlungen zu schulden kommen lässt oder sich schlecht benimmt, kann das Departement nach begründetem Bericht der zuständigen Behörde folgende Sanktionen aussprechen:
+<sup>1</sup> Die Lehrperson, die vorsätzlich oder fahrlässig ihre Dienstpflicht verletzt, ist für ihr Handeln haftbar.
 
-- a) schriftlicher Verweis;
-- b) Gehaltskürzung;
-- c) Änderung der von der Progression abhängigen Erfahrungsanteile;
-- d) Suspendierung ohne Lohnzahlung;
-- e) Entlassung.
+<sup>2</sup> Das Recht, administrative Massnahmen zu ergreifen, bleibt unabhängig von der Eröffnung eines Zivil- oder Strafverfahrens, das in Anbetracht derselben Tatsachen eingeleitet wurde, fortbestehen.
 
-<sup>2</sup> Das Departement kann im Sinne vorsorglicher Massnahmen eine Lehrkraft, gegen die eine administrative und/oder strafrechtliche Untersuchung hängig ist, während deren Dauer suspendieren.
+###### Art. 46 Administrative Massnahmen \*
 
-<sup>3</sup> Die Beschwerde an den Staatsrat beziehungsweise an das Kantonsgericht und das Recht auf Anhörung bleiben vorbehalten.
+<sup>1</sup> Nach Anhörung der Lehrperson kann die Anstellungsbehörde folgende administrativen Massnahmen anordnen: \*
+
+- a) \* Verwarnung, sofern möglich mit Verbesserungsmassnahmen;
+- b) \* Kürzung der Besoldung um bis zu einem Drittel des Monatslohnes während höchstens eines Jahres;
+- c) \* Versetzung in eine andere Funktion oder an eine andere Stelle, die gleich oder tiefer eingestuft ist, mit einer der neuen Situation entsprechenden Besoldung;
+- d) \* fristlose Entlassung ohne Entschädigung.
+- e) \* …
+
+<sup>2</sup> Die administrative Massnahme wird nach der Schwere der Dienstpflichtverletzung und unter Berücksichtigung des bisherigen Verhaltens der Lehrperson festgesetzt. \*
+
+<sup>3</sup> Wenn es die Umstände erfordern, können verschiedene administrative Massnahmen miteinander verbunden werden. \*
+
+<sup>4</sup> Falls die betroffene Lehrperson ihre Kündigung einreicht, kann die Anstellungsbehörde auf eine administrative Massnahme verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. \*
+
+###### Art. 46a \* Anrufung der Disziplinarkommission
+
+<sup>1</sup> Die Anstellungsbehörde kann dem Staatsrat gegebenenfalls vorschlagen, die Disziplinarkommission anzurufen. Die Bestimmungen betreffend diese Kommission gelten für das Lehrpersonal.
+
+###### Art. 46b \* Verwaltungsverfahren
+
+<sup>1</sup> Die zuständige Behörde unterrichtet die Lehrperson schriftlich über die gegen sie erhobenen Vorwürfe. Die Lehrperson hat namentlich das Recht, sich in ausreichender Weise zu äussern, alle zu ihrer Entlastung dienenden Tatsachen vorzubringen und Beweismittel einzubringen.
+
+<sup>2</sup> Die Lehrperson kann sich von einem Vertreter verbeiständen lassen.
+
+<sup>3</sup> Der Verwaltungsentscheid muss der Lehrperson begründet, in schriftlicher Form sowie unter Angabe der Rechtsmittel und der geltenden Fristen eröffnet werden.
+
+###### Art. 46c \* Disziplinarkommission
+
+<sup>1</sup> Der Staatsrat ernennt eine Disziplinarkommission mit drei bis fünf Mitgliedern.
+
+<sup>2</sup> Die Disziplinarkommission befasst sich mit Fällen von Belästigung und anderen Fällen, die der Staatsrat wegen ihrer Komplexität an sie überweist.
+
+<sup>3</sup> Die Disziplinarkommission hat die Aufgabe, die ihr unterbreiteten Fälle zu prüfen und Vorschläge zuhanden der Anstellungsbehörde zu erarbeiten. Die Disziplinarkommission befragt die Lehrperson und stellt sicher, dass alle dienlichen Untersuchungen durchgeführt werden.
+
+<sup>4</sup> Eine Verordnung präzisiert die Zusammensetzung, die Organisation und die Funktionsweise der Disziplinarkommission.
+
+<sup>5</sup> Auf Antrag der Disziplinarkommission oder unter Umständen von Amtes wegen überträgt der Staatsrat die Prüfung eines Falls einem oder mehreren unabhängigen externen Spezialisten.
+
+###### Art. 46d \* Vorsorgliche Massnahmen
+
+<sup>1</sup> Die Anstellungsbehörde kann jederzeit vorsorgliche Massnahmen treffen, mit voller, teilweiser oder ohne Besoldung.
+
+<sup>2</sup> Diese Massnahmen unterliegen einer Interessenabwägung und müssen dem überwiegenden öffentlichen Interesse dienen.
+
+<sup>3</sup> Unter Vorbehalt der Dringlichkeit muss die Lehrperson vorweg über die vorgesehenen Massnahmen informiert worden sein und die Gelegenheit erhalten haben, sich dazu zu äussern.
+
+###### Art. 46e \* Verjährung
+
+<sup>1</sup> Die administrative Verantwortlichkeit der Lehrperson verjährt, wenn innert Frist eines Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Verwaltungsverfahren eingeleitet wurde und in jedem Fall fünf Jahre nach der letzten Verletzung dieser Pflichten.
+
+<sup>2</sup> Während eines Beschwerdeverfahrens betreffend das Verwaltungsverfahren wird die Verjährung unterbrochen.
+
+###### Art. 46f \* Strafrechtliche Verantwortlichkeit
+
+<sup>1</sup> Für die strafrechtliche Verantwortlichkeit der Lehrperson gelten die Bestimmungen der eidgenössischen und der kantonalen Strafgesetzgebung.
+
+###### Art. 46g \* Zivilrechtliche Verantwortlichkeit
+
+<sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Lehrperson wird durch die Bestimmungen des kantonalen Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt.
 
 ## 4.4 Rechte des Lehrpersonals
 
@@ -474,7 +538,7 @@ verordnet:
 
 ###### Art. 58 Statut der Lehrperson
 
-<sup>1</sup> Als Lehrperson im Sinne des vorliegenden Gesetzes gilt die Person, die für eine bestimmte oder unbestimmte Zeit gemäss öffentlichem Recht durch die zuständige Behörde angestellt ist und entsprechend dem Gesetz über die Besoldung entlöhnt wird.
+<sup>1</sup> Als Lehrperson im Sinne des vorliegenden Gesetzes gilt die Person, die für eine bestimmte oder unbestimmte Zeit gemäss öffentlichem Recht durch die zuständige Behörde angestellt ist. \*
 
 ###### Art. 59 Anstellungsverfügung
 
@@ -482,45 +546,52 @@ verordnet:
 
 <sup>2</sup> Die Verfügung beinhaltet:
 
-- a) die Art der Anstellung (provisorisch, bestimmte oder unbestimmte Zeit);
+- a) \* die Art der Anstellung (bestimmte oder unbestimmte Zeit);
 - b) die zu besetzende(n) Stelle(n);
 - c) den Beschäftigungsgrad, gegebenenfalls die Anstellungsrate;
 - d) die Lohnklasse und die Berechnungskriterien;
 - e) die Pensionskasse;
-- f) das Datum des Stellenantritts.
+- f) \* das Datum des Stellenantritts;
+- g) \* die Dauer der Probezeit.
 
-###### Art. 60 Probezeit
+###### Art. 60 Probezeit \*
 
-<sup>1</sup> Im Allgemeinen werden Lehrpersonen für ein Jahr auf Probe angestellt.
+<sup>1</sup> Das Lehrpersonal ist einer Probezeit von maximal einem Jahr unterworfen. \*
 
-<sup>2</sup> Die zuständige Behörde kann die Anstellung auf Probe um ein Jahr verlängern, um es der Lehrperson zu ermöglichen, ihre pädagogischen Leistungen oder ihr Verhalten zu verbessern. Die Verlängerung wird bis zum 1. Mai mitgeteilt. \*
+<sup>2</sup> In der Regel wird die Probezeit nicht verlängert. Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit. \*
 
-<sup>3</sup> Die zuständige Behörde kann von einer Anstellung auf Probe absehen und eine Lehrperson direkt auf unbestimmte Zeit anstellen, wenn die betroffene Lehrperson bereits eine fünfjährige Unterrichtserfahrung vorweisen kann und sie an ihrer früheren Stelle ebenso lange angestellt war.
+<sup>2<sup>bis</sup></sup> Im Verlaufe dieser Zeit findet ein Beurteilungsgespräch statt. \*
 
-<sup>4</sup> Während einer Anstellung auf Probe kann das Dienstverhältnis beidseitig grundsätzlich nur auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung gekündigt werden. Diese Fristen können im gegenseitigen Einverständnis geändert werden. \*
+<sup>3</sup> Die zuständige Behörde kann von der Probezeit absehen und eine Lehrperson direkt auf unbestimmte Zeit anstellen, wenn die betroffene Lehrperson bereits eine fünfjährige Unterrichtserfahrung vorweisen kann und an ihrer früheren Stelle auf unbestimmte Zeit angestellt war. \*
+
+<sup>4</sup> … \*
+
+###### Art. 60a \* Kündigung während der Probezeit
+
+<sup>1</sup> Während der Probezeit kann die Anstellung von beiden Seiten nur auf Ende eines Monats mit einer Voranzeige von zwei Wochen gekündigt werden.
 
 ###### Art. 61 Anstellung auf unbestimmte Zeit
 
-<sup>1</sup> Im Allgemeinen folgt auf eine Anstellung auf Probe die Anstellung auf unbestimmte Zeit.
+<sup>1</sup> Im Allgemeinen werden Lehrpersonen auf unbestimmte Zeit angestellt. \*
 
-<sup>2</sup> Die Anstellung auf unbestimmte Zeit erfolgt basierend auf einem Bericht der Schuldirektion und des Schulinspektors per schriftlichen Neuentscheid der zuständigen Behörde.
+<sup>2</sup> … \*
 
 ###### Art. 62 Anstellung auf bestimmte Zeit
 
-<sup>1</sup> Am Ende der Anstellung auf Probe und soweit die Person zufrieden stellend arbeitet, bildet die Anstellung auf bestimmte Zeit eine Ausnahme und muss durch spezielle Umstände (namentlich Auflösung von Klassen), durch persönliche Gründe der Lehrperson (namentlich Pensionierung) oder durch gegenseitige Vereinbarung gerechtfertigt sein.
+<sup>1</sup> Die Anstellung auf bestimmte Zeit bildet grundsätzlich eine Ausnahme und muss entweder durch spezielle Umstände (namentlich die Auflösung von Klassen) oder durch persönliche Gründe der Lehrperson (namentlich Pensionierung oder für die erwarteten Dauer der Ausbildung einer Lehrperson) gerechtfertigt sein oder im gegenseitigen Einvernehmen erfolgen. \*
 
 ###### Art. 63 Beendigung des Dienstverhältnisses ohne Kündigung
 
 <sup>1</sup> Das Dienstverhältnis endet ohne Kündigung:
 
-- a) bei der von der AHV gesetzlich vorgesehenen Altersgrenze;
+- a) \* am Ende des laufenden Monats, in dem die Lehrperson das gesetzliche AHV-Alter erreicht, das Arbeitsverhältnis kann höchstens bis zum Schuljahresende des Jahres, in dem die Lehrperson das 70. Altersjahr erreicht, verlängert werden, der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungswege fest;
 - b) beim Tod des Betroffenen;
 - c) drei Monate nach dem Verschollensein des Betroffenen bei Todesgefahr oder ohne Nachricht zu hinterlassen;
 - d) nach Ablauf der Anstellung auf bestimmte Zeit, ausser bei einer Verlängerung der Anstellung.
 
 ###### Art. 64 Ordentliche Kündigung einer Anstellung auf unbestimmte Zeit durch die zuständige Behörde
 
-<sup>1</sup> Während einer Anstellung auf unbestimmte Zeit kann die zuständige Behörde aus objektiven Gründen das Dienstverhältnis auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung kündigen.
+<sup>1</sup> Nach Ablauf der Probezeit kann die zuständige Behörde eine Anstellung auf unbestimmte Zeit aus objektiven Gründen auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung kündigen. \*
 
 <sup>2</sup> Ein solcher Grund liegt namentlich in folgenden Fällen vor: \*
 
@@ -530,15 +601,23 @@ verordnet:
 
 <sup>3</sup> Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfalls während der Kündigungsfrist, wird die Kündigungsfrist von vier Monaten um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um 30 Tage während des ersten Dienstjahres, um 90 Tage während des zweiten und dritten Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr verlängert. \*
 
-###### Art. 65 Kündigung einer unbefristeten Anstellung durch die zuständige Anstellungsbehörde bei bleibender Arbeitsunfähigkeit - Pensionierung
+###### Art. 65 Kündigung einer unbefristeten Anstellung durch die zuständige Anstellungsbehörde bei bleibender Arbeitsunfähigkeit \*
 
 <sup>1</sup> Für das dem vorliegenden Gesetz unterstellte Personal sind die Bestimmungen des Gesetzes über das Personal des Staates Wallis anwendbar.
 
+###### Art. 65a \* Vorzeitige Versetzung in den Ruhestand
+
+<sup>1</sup> Die Anstellungsbehörde kann eine Lehrperson, die die Anforderungen an ihre Funktion aufgrund ihrer Leistung, ihres Verhaltens oder ihrer Fähigkeiten nicht mehr vollständig erfüllt, vorzeitig gänzlich oder teilweise in den Ruhestand versetzen.
+
+<sup>2</sup> Die Ausführungsbestimmungen für die vorzeitige Versetzung in den Ruhestand werden vom Staatsrat auf dem Verordnungswege festgelegt.
+
 ###### Art. 66 Kündigung
 
-<sup>1</sup> Die auf unbestimmte Zeit angestellte Lehrperson kann das Arbeitsverhältnis auf Ende des laufenden Schuljahres mittels schriftlicher Kündigung spätestens bis zum 1. Mai auflösen. \*
+<sup>1</sup> Nach Ablauf der Probezeit kann die auf unbestimmte Zeit angestellte Lehrperson das Arbeitsverhältnis auf Ende des laufenden Verwaltungsjahres mittels schriftlicher Kündigung spätestens bis zum 1. Mai auflösen. \*
 
 <sup>2</sup> Die zuständige Behörde kann auf Antrag der betreffenden Lehrperson auf eine Kündigung während des Schuljahres eintreten, sofern der Unterricht nicht darunter leidet.
+
+<sup>3</sup> Unter Wahrung derselben Frist hat die Lehrperson nach Eintritt des Mindestalters der flexiblen Rente das Recht, entsprechend der durch den Staatsrat in einer Verordnung festgelegten Modalitäten, in Rente zu gehen. \*
 
 ###### Art. 67 Aufhebung einer Stelle
 
@@ -548,7 +627,7 @@ verordnet:
 
 ###### Art. 68 Auflösung des Dienstverhältnisses aus wichtigen Gründen
 
-<sup>1</sup> Die zuständige Behörde kann die Anstellung einer Lehrperson unabhängig der Art ihrer Anstellung (für eine bestimmte oder unbestimmte Zeit) jederzeit aus wichtigen Gründen auflösen.
+<sup>1</sup> Die zuständige Behörde kann die Anstellung einer Lehrperson unabhängig der Art ihrer Anstellung (für eine bestimmte oder unbestimmte Zeit) jederzeit aus wichtigen Gründen auflösen. \*
 
 <sup>2</sup> Als wichtiger Grund gilt namentlich jeder Umstand, unter welchem dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
 
@@ -672,6 +751,18 @@ verordnet:
 
 <sup>1</sup> Die Besoldung wird im Gesetz über die Besoldung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geregelt.
 
+# 7a Rechtsmittel \*
+
+###### Art. 87a \* Rechtsmittel
+
+<sup>1</sup> Die von einem Dienstchef erlassene Verfügung kann innert 30 Tagen seit ihrer Eröffnung beim Staatsrat angefochten werden. Innert derselben Frist kann die vom Departementsvorsteher oder vom Staatsrat erlassene Verfügung mittels Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen Abteilung des Kantonsgerichts angefochten werden.
+
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung. Die Verfügungs- oder Beschwerdeinstanz kann der mit dem Besoldungsanspruch verbundenen aufschiebenden Wirkung im Falle einer Beschwerde gegen einen Entscheid, der das Ende des Dienstverhältnisses vorsieht, zustimmen beziehungsweise sie wiederherstellen, sofern die betroffene Person belegen kann, dass sie ein Besoldungsausfall in eine heikle finanzielle Situation bringen würde und dass sie auf keine andere ausreichende Einnahmequelle zurückgreifen kann.
+
+<sup>3</sup> Wird die Beschwerde abgewiesen, sind die unter aufschiebender Wirkung erhaltenen Leistungen stets zurückzuerstatten.
+
+<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
+
 # 8 Übergangs- und Schlussbestimmungen
 
 ###### Art. 88 Bestehende Dienstverhältnisse
@@ -682,15 +773,9 @@ verordnet:
 
 <sup>1</sup> Vor dem Inkrafttreten des vorliegenden Gesetzes bereits eröffnete Verfahren werden nach altem Recht weiterbehandelt.
 
-###### Art. 90 Beschwerdeinstanzen
+###### Art. 90 \* …
 
-<sup>1</sup> Gegen Entscheide des Departements im Zusammenhang mit dem vorliegenden Gesetz kann beim Staatsrat Beschwerde eingereicht werden; vorbehalten bleibt die Beschwerde an das Kantonsgericht.
-
-<sup>2</sup> Gegen Entscheide des Staatsrates im Zusammenhang mit dem vorliegenden Gesetz kann beim Kantonsgericht Beschwerde eingereicht werden.
-
-###### Art. 91 Verfahren
-
-<sup>1</sup> Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
+###### Art. 91 \* …
 
 ###### Art. 92 Änderung des geltenden Rechts
 
@@ -711,6 +796,20 @@ verordnet:
 - a) die Artikel 13, 75 bis 80, 82, 83 bis 88, 89d, 90 bis 90c, 95, 96, 98 und 103 bis 105 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
 - b) das Reglement über die Anstellungsbedingungen des Lehrpersonals der Primar-, der Sekundar- und der Mittelschulen vom 20. Juni 1963.
 
+# T1 Übergangsbestimmungen der Änderung vom 09.05.2019 \*
+
+###### Art. T1-1 \* Hängige Verfahren
+
+<sup>1</sup> Zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes hängige Verfahren werden nach den Bestimmungen des bisherigen Rechts zu Ende geführt.
+
+###### Art. T1-2 \* Zum Zeitpunkt des Inkrafttretens der Änderung bestehende Dienstverhältnisse
+
+<sup>1</sup> Für das Lehrpersonal, das zum Zeitpunkt des Inkrafttretens der Änderung dieses Gesetzes auf Probe angestellt ist, kann das Dienstverhältnis beidseitig grundsätzlich nur auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung gekündigt werden. Diese Fristen können im gegenseitigen Einverständnis geändert werden.
+
+<sup>2</sup> Die zuständige Behörde kann die Anstellung auf Probe um ein Jahr verlängern, um es der unter Absatz 1 genannten Lehrperson zu ermöglichen, ihre pädagogischen Leistungen oder ihr Verhalten zu verbessern. Die Verlängerung wird bis zum 1. Mai mitgeteilt.
+
+<sup>3</sup> Die Anstellung auf bestimmte oder unbestimmte Zeit einer zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes auf Probe angestellten Lehrperson ist Gegenstand eines schriftlichen Neuentscheids der zuständigen Behörde.
+
 CSW BO/Abl. 38/2011, 52/2011
 
 # Änderungstabelle - Nach Beschluss
@@ -726,6 +825,58 @@ CSW BO/Abl. 38/2011, 52/2011
 | 18.12.2014 | 01.08.2015 | Art. 67 Abs. 1 | geändert | BO/Abl. 5/2015, 24/2015 |
 | 12.05.2016 | 01.12.2016 | Art. 3 Abs. 2 | geändert | BO/Abl. 24/2016, 42/2016 |
 | 12.05.2016 | 01.12.2016 | Art. 12 Abs. 1 | geändert | BO/Abl. 24/2016, 42/2016 |
+| 14.12.2018 | 01.01.2020 | Art. 63 Abs. 1, a) | geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 65 | Titel geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 65a | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 66 Abs. 3 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 09.05.2019 | 01.01.2020 | Art. 12 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 12 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 12 Abs. 4 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 26 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 26 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 41a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 45a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, a) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, b) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, c) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, d) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, e) | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 4 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46b | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46c | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46d | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46e | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46f | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46g | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 58 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 Abs. 2, a) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 Abs. 2, f) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 Abs. 2, g) | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 4 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 61 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 61 Abs. 2 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 62 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 64 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 66 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 68 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel 7a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 87a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 90 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 91 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-2 | eingefügt | RO/AGS 2020-007, 2020-008 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -734,9 +885,61 @@ CSW BO/Abl. 38/2011, 52/2011
 | Erlass | 14.09.2011 | 01.09.2012 | Erstfassung | BO/Abl. 38/2011, 52/2011 |
 | Art. 3 Abs. 2 | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
 | Art. 12 Abs. 1 | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
+| Art. 12 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 12 Abs. 1<sup>bis</sup> | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 12 Abs. 4 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 26 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 26 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 41a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 45a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, a) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, b) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, c) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, d) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, e) | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 4 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46b | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46c | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46d | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46e | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46f | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46g | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 58 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 59 Abs. 2, a) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 59 Abs. 2, f) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 59 Abs. 2, g) | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 60 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
 | Art. 60 Abs. 2 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 60 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 2<sup>bis</sup> | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
 | Art. 60 Abs. 4 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 60 Abs. 4 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 60a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 61 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 61 Abs. 2 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 62 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 63 Abs. 1, a) | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 64 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
 | Art. 64 Abs. 2 | 18.12.2014 | 01.08.2015 | eingefügt | BO/Abl. 5/2015, 24/2015 |
 | Art. 64 Abs. 3 | 18.12.2014 | 01.08.2015 | eingefügt | BO/Abl. 5/2015, 24/2015 |
+| Art. 65 | 14.12.2018 | 01.01.2020 | Titel geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 65a | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
 | Art. 66 Abs. 1 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 66 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 66 Abs. 3 | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
 | Art. 67 Abs. 1 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 68 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Titel 7a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 87a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 90 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 91 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Titel T1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-2 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |

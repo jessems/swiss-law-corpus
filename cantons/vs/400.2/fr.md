@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.2"
 title: "Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2016-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.2/versions/2260/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.2/versions/2605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19507"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le personnel de la scolarité obligatoire et de l'enseignement second
 
 (LPSO)
 
-du 14.09.2011 (état 01.12.2016)
+du 14.09.2011 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -107,7 +107,7 @@ ordonne:
 
 ###### Art. 12 Conditions d'engagement
 
-<sup>1</sup> Pour être engagé à l'essai, pour une durée déterminée ou indéterminée dans l'une des écoles, établissements ou écoles spécialisées relevant de la présente loi, l'intéressé doit: \*
+<sup>1</sup> Pour être engagé pour une durée déterminée ou indéterminée dans l'une des écoles, établissements ou écoles spécialisées relevant de la présente loi, l'intéressé doit: \*
 
 - a) être porteur des diplômes ou titres exigés par les dispositions en vigueur;
 - b) avoir sur le plan humain et professionnel les qualités, la motivation et les aptitudes répondant aux exigences du poste;
@@ -116,9 +116,13 @@ ordonne:
 - e) avoir l'exercice des droits civils;
 - f) ne pas avoir fait l'objet d'une condamnation pénale incompatible avec l'exercice de la fonction; un extrait du casier judiciaire est remis avec la postulation.
 
+<sup>1<sup>bis</sup></sup> L'autorité d'engagement peut demander une évaluation complémentaire psychologique ou un contrôle de sécurité. \*
+
 <sup>2</sup> En cas de pénurie, l’autorité compétente peut momentanément déroger à la lettre a du présent article. Dans ce cas, l’intéressé est engagé comme remplaçant pour une durée maximale d’une année administrative. Le poste doit être remis au concours pour l’année administrative suivante.
 
 <sup>3</sup> Les directeurs, les titulaires d’une fonction hiérarchique et les inspecteurs doivent remplir les conditions prévues à l’alinéa 1 du présent article, justifier d’une expérience pratique de l’enseignement et bénéficier d’une formation spécifique reconnue par le Département. Le cas échéant, ils s’engagent à suivre une telle formation dans les conditions et délais fixés par le Département.
+
+<sup>4</sup> Le chef de service, respectivement l'autorité d'engagement, peut en tout temps, à la suite de l'engagement, exiger du membre du personnel régi par la présente loi qu'il démontre que les exigences indiquées dans le présent article pour l'exercice de sa fonction sont toujours remplies. \*
 
 ###### Art. 13 Autorité d'engagement et de licenciement du personnel enseignant des écoles de la scolarité obligatoire
 
@@ -218,9 +222,9 @@ ordonne:
 
 <sup>1</sup> Au début de chaque année scolaire, pour faire face à la variation imprévisible des effectifs, le Service de la formation professionnelle peut faire appel à des auxiliaires afin d’assurer l’enseignement professionnel.
 
-<sup>2</sup> Les auxiliaires sont au bénéfice d’un contrat de durée déterminée.
+<sup>2</sup> Les auxiliaires sont engagés pour une durée déterminée. \*
 
-<sup>3</sup> Les auxiliaires à contrat de durée déterminée sont engagés par le Département et sont rémunérés au mois, conformément à la loi sur le traitement, sur la base d’un taux d’activité annuel.
+<sup>3</sup> Les auxiliaires de durée déterminée sont engagés par le Département et sont rémunérés au mois, conformément à la loi sur le traitement, sur la base d’un taux d’activité annuel. \*
 
 <sup>4</sup> Les postes confiés à un auxiliaire pour une année scolaire complète doivent être remis au concours pour l’année scolaire suivante.
 
@@ -342,6 +346,12 @@ ordonne:
 
 <sup>1</sup> Le personnel régi par la présente loi a le droit d’être entendu par sa hiérarchie sur un objet en lien avec la présente loi qui le concerne personnellement.
 
+###### Art. 41a \* Information d’une poursuite pénale
+
+<sup>1</sup> Le membre du personnel régi par la présente loi qui fait l'objet d'une poursuite pénale pour un crime ou un délit est tenu d’en informer le Conseil d’Etat sans délai, si les faits incriminés ont un lien avec la nature de son activité professionnelle ou s’ils sont de nature à jeter le discrédit sur l’employeur. Il transmet sans délai au Conseil d'Etat la décision entrée en force qui statue définitivement sur la cause.
+
+<sup>2</sup> Les autorités judiciaires pénales et le ministère public saisis d’une affaire dans laquelle un membre du personnel régi par la présente loi a la qualité de prévenu, respectivement d'accusé, pour un crime ou un délit peuvent informer le Conseil d'Etat sans délai, si les faits incriminés ont un lien avec la nature de son activité professionnelle ou s’ils sont de nature à jeter le discrédit sur l’employeur. Ils peuvent transmettre au Conseil d'Etat la décision entrée en force qui statue définitivement sur la cause.
+
 ## 4.3 Conditions d'emploi spécifiques au personnel enseignant
 
 ###### Art. 42 Hiérarchie
@@ -370,19 +380,73 @@ ordonne:
 
 <sup>3</sup> Les activités incompressibles y sont expressément mentionnées.
 
-###### Art. 46 Sanctions disciplinaires
+###### Art. 45a \* Principe de la responsabilité administrative
 
-<sup>1</sup> Pour le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel, le Département peut, sur rapport de l’autorité compétente, prononcer contre l’enseignant qui n’accomplit pas ses obligations, se rend coupable de négligence grave ou de mauvais traitement ou a un comportement indigne de sa profession, les sanctions suivantes:
+<sup>1</sup> L’enseignant qui viole intentionnellement ou par négligence ses devoirs de service engage sa responsabilité.
 
-- a) le blâme écrit;
-- b) la retenue partielle du traitement;
-- c) la modification de l'évolution des parts d'expérience;
-- d) la suspension sans traitement;
-- e) la révocation.
+<sup>2</sup> Le droit de prononcer des mesures administratives subsiste indépendamment de l’ouverture d’une procédure civile ou pénale engagée en raison des mêmes faits.
 
-<sup>2</sup> Le Département peut, par voie de mesures provisionnelles, prononcer la suspension pendant l’enquête administrative et/ou pénale.
+###### Art. 46 Mesures administratives \*
 
-<sup>3</sup> Les recours au Conseil d’Etat, respectivement au Tribunal cantonal, et le droit pour l’intéressé d’être entendu sont réservés.
+<sup>1</sup> Après avoir entendu l'enseignant, l’autorité d'engagement peut prononcer les mesures administratives suivantes: \*
+
+- a) \* l’avertissement accompagné, dans la mesure du possible, de mesures d’amélioration;
+- b) \* la diminution du traitement mensuel jusqu'à concurrence du tiers, pour une durée maximale d'une année;
+- c) \* le transfert dans une autre fonction ou à un autre poste, équivalent ou inférieur, avec traitement correspondant à la nouvelle situation;
+- d) \* le renvoi sans délai et sans indemnité.
+- e) \* …
+
+<sup>2</sup> La mesure administrative est fixée selon la gravité du manquement aux devoirs de service et selon la conduite antérieure de l'enseignant. \*
+
+<sup>3</sup> Si les circonstances l’exigent, plusieurs mesures administratives peuvent être cumulées. \*
+
+<sup>4</sup> En cas de démission présentée par l'enseignant concerné, l'autorité d'engagement peut renoncer à une mesure administrative et accepter la démission, si cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. \*
+
+###### Art. 46a \* Saisine de la commission disciplinaire
+
+<sup>1</sup> L’autorité d’engagement peut, le cas échéant, proposer au Conseil d’Etat la saisine de la commission disciplinaire. Les dispositions relatives à cette commission s’appliquent au personnel enseignant.
+
+###### Art. 46b \* Procédure administrative
+
+<sup>1</sup> L’autorité compétente donne connaissance par écrit à l’enseignant des reproches formulés à son encontre. L’enseignant a notamment le droit de se déterminer de manière suffisante, de faire valoir tous les faits à sa décharge et de proposer des moyens de preuve.
+
+<sup>2</sup> L’enseignant peut se faire assister d'un mandataire.
+
+<sup>3</sup> La décision administrative doit être motivée et notifiée par écrit à l’enseignant, avec indication des voies de droit ainsi que des délais.
+
+###### Art. 46c \* Commission disciplinaire
+
+<sup>1</sup> Le Conseil d’Etat nomme une commission disciplinaire de trois à cinq membres.
+
+<sup>2</sup> La commission disciplinaire traite des situations de harcèlement et des autres cas dont le Conseil d’Etat l’aurait saisie en raison de leur complexité.
+
+<sup>3</sup> La commission disciplinaire est chargée d’examiner les cas qui lui sont soumis et d’élaborer des propositions à l’attention de l’autorité d’engagement. La commission disciplinaire auditionne l’enseignant et veille à ce que toutes les investigations utiles soient réalisées.
+
+<sup>4</sup> Une ordonnance précise la composition, l'organisation et le fonctionnement de la commission disciplinaire.
+
+<sup>5</sup> Sur demande de la commission disciplinaire ou d’office, selon les circonstances, le Conseil d’Etat confie l’examen d’une situation à un ou plusieurs spécialiste(s) externe(s) et indépendant(s).
+
+###### Art. 46d \* Mesures provisionnelles
+
+<sup>1</sup> L’autorité d’engagement peut en tout temps arrêter des mesures provisionnelles, avec ou sans maintien total ou partiel du traitement.
+
+<sup>2</sup> Ces mesures sont prononcées après une pesée des divers intérêts en présence et doivent répondre à un intérêt public prépondérant.
+
+<sup>3</sup> Sous réserve de l’urgence, l'enseignant doit avoir été préalablement informé des mesures envisagées le concernant et avoir eu l’occasion de se déterminer sur celles-ci.
+
+###### Art. 46e \* Prescription
+
+<sup>1</sup> La responsabilité administrative de l’enseignant est prescrite si aucune procédure administrative n’est engagée dans le délai d’une année après la découverte du manquement aux devoirs de service et dans tous les cas cinq ans après le dernier manquement aux dits devoirs.
+
+<sup>2</sup> La prescription est suspendue pendant la durée des procédures de recours concernant la procédure administrative.
+
+###### Art. 46f \* Responsabilité pénale
+
+<sup>1</sup> La responsabilité pénale de l’enseignant est régie par les dispositions des lois pénales fédérales et cantonales.
+
+###### Art. 46g \* Responsabilité civile
+
+<sup>1</sup> La responsabilité civile de l’enseignant est régie par les dispositions de la loi cantonale sur la responsabilité des collectivités publiques et de leurs agents.
 
 ## 4.4 Droits du personnel enseignant
 
@@ -474,7 +538,7 @@ ordonne:
 
 ###### Art. 58 Statut d'enseignant
 
-<sup>1</sup> Est considéré comme enseignant au sens de la présente loi la personne engagée sous rapport de droit public par l’autorité compétente, à l’essai, pour une durée déterminée ou indéterminée, rémunérée conformément à la loi sur le traitement.
+<sup>1</sup> Est considéré comme enseignant au sens de la présente loi la personne engagée sous rapport de droit public par l’autorité compétente, pour une durée déterminée ou indéterminée. \*
 
 ###### Art. 59 Décision d'engagement
 
@@ -482,45 +546,52 @@ ordonne:
 
 <sup>2</sup> La décision mentionne:
 
-- a) la nature de l'engagement (à l'essai, à durée déterminée ou indéterminée);
+- a) \* la nature de l'engagement (à durée déterminée ou indéterminée);
 - b) le/les poste(s) pourvu(s);
 - c) le degré d'occupation, cas échéant une fourchette du taux;
 - d) la classe de traitement et les éléments de calcul;
 - e) l'affiliation à la caisse de retraite;
-- f) la date d'entrée en fonctions.
+- f) \* la date d'entrée en fonction;
+- g) \* la durée du temps d'essai.
 
-###### Art. 60 Engagement à l'essai
+###### Art. 60 Temps d'essai \*
 
-<sup>1</sup> En règle générale, le personnel enseignant est engagé à l’essai pour une année.
+<sup>1</sup> Le personnel enseignant est soumis à un temps d'essai d'une année au maximum. \*
 
-<sup>2</sup> L'autorité compétente peut prolonger d'un an l'engagement à l'essai pour permettre à l'intéressé d'améliorer ses prestations pédagogiques ou son comportement. La prolongation est notifiée pour le 1<sup>er</sup> mai. \*
+<sup>2</sup> En principe, le temps d'essai n'est pas prolongé. Lorsque, pendant le temps d'essai, le travail est interrompu par suite de maladie, d'accident ou d'accomplissement d'une obligation légale incombant au travailleur sans qu'il ait demandé de l'assumer, le temps d'essai est prolongé d'autant. \*
 
-<sup>3</sup> Elle peut exempter un enseignant de l’engagement à l’essai et l’engager directement pour une durée indéterminée si l’intéressé est au bénéfice d’une expérience professionnelle de cinq ans complets d’enseignement et qu’il était engagé pour une telle durée au poste antérieur.
+<sup>2<sup>bis</sup></sup> Un entretien d’appréciation a lieu au cours de cette période. \*
 
-<sup>4</sup> Pendant la durée de l'engagement à l'essai, la résiliation des rapports de service ne peut, en principe, intervenir de part et d'autre que pour la fin de l'année administrative, par décision notifiée pour le 1<sup>er</sup> mai au plus tard. Ces échéances peuvent être modifiées moyennant entente entre les parties. \*
+<sup>3</sup> L'autorité compétente peut exempter un enseignant du temps d’essai et l’engager directement pour une durée indéterminée si l’intéressé est au bénéfice d’une expérience professionnelle de cinq ans complets d’enseignement et qu’il était engagé pour une telle durée au poste antérieur. \*
+
+<sup>4</sup> … \*
+
+###### Art. 60a \* Résiliation pendant le temps d'essai
+
+<sup>1</sup> La résiliation d’un engagement pendant le temps d’essai ne peut intervenir, de part et d’autre, que pour la fin d’un mois, moyennant un préavis de deux semaines.
 
 ###### Art. 61 Engagement pour une durée indéterminée
 
-<sup>1</sup> En règle générale, l’engagement à l’essai est suivi d’un engagement pour une durée indéterminée.
+<sup>1</sup> En règle générale, le personnel enseignant est engagé pour une durée indéterminée. \*
 
-<sup>2</sup> L’engagement pour une durée indéterminée, qui se fonde notamment sur un rapport circonstancié de la direction et de l’inspecteur, fait l’objet d’une nouvelle décision écrite de l’autorité compétente.
+<sup>2</sup> … \*
 
 ###### Art. 62 Engagement pour une durée déterminée
 
-<sup>1</sup> Au terme de l’engagement à l’essai et dans la mesure où la personne donne satisfaction, l’engagement pour une période déterminée est en principe exceptionnel et doit se justifier soit par des circonstances particulières (notamment la fermeture de classes) soit par des circonstances tenant à la personne de l’enseignant (notamment prise de retraite) ou encore à une entente entre les parties.
+<sup>1</sup> L’engagement pour une période déterminée est en principe exceptionnel et doit se justifier soit par des circonstances particulières (notamment la fermeture de classes) soit par des circonstances tenant à la personne de l’enseignant (notamment pour prise de retraite ou pour la durée présumée de la formation d'un enseignant) ou soit par entente entre les parties. \*
 
 ###### Art. 63 Fin des rapports de service sans résiliation
 
 <sup>1</sup> Les rapports de service prennent fin sans résiliation:
 
-- a) à l'âge limite prévu par l'âge légal AVS;
+- a) \* à la fin du mois au cours duquel l’enseignant atteint l’âge légal AVS, les rapports de service pouvant être prolongés au maximum jusqu’à la fin de l'année scolaire au cours de laquelle l'enseignant atteint l'âge de 70 ans et le Conseil d’Etat fixant les modalités d’application par voie d’ordonnance;
 - b) au décès de l'intéressé;
 - c) trois mois après la disparition de l'intéressé en danger de mort ou resté sans donner de nouvelles;
 - d) à l'expiration du temps d'engagement à durée déterminée; la prolongation de l'engagement est réservée.
 
 ###### Art. 64 Résiliation ordinaire par l'autorité compétente d'un engagement de durée indéterminée
 
-<sup>1</sup> Pendant l'engagement de durée indéterminée, l'autorité compétente peut, pour motifs objectivement fondés, résilier les rapports de service pour la fin d'une année administrative moyennant décision notifiée pour le 1<sup>er</sup> mai au plus tard.
+<sup>1</sup> Après le temps d'essai, l'autorité compétente peut, pour motifs objectivement fondés, résilier un engagement de durée indéterminée pour la fin d'une année administrative moyennant décision notifiée pour le 1<sup>er</sup> mai au plus tard. \*
 
 <sup>2</sup> Un tel motif existe notamment dans les cas suivants: \*
 
@@ -530,15 +601,23 @@ ordonne:
 
 <sup>3</sup> En cas d'incapacité de travail, par suite de maladie ou d'accident durant le délai de résiliation, le délai légal de 4 mois est prolongé d'une durée égale au nombre de jours effectifs d'incapacité, mais au maximum de 30 jours au cours de la première année de service, de 90 jours au cours des deuxième et troisième années de service ainsi que de 180 jours à partir de la quatrième année de service. \*
 
-###### Art. 65 Résiliation par l'autorité compétente d'un engagement de durée indéterminée en cas d'incapacité durable de travail - Mise à la retraite
+###### Art. 65 Résiliation par l'autorité compétente d'un engagement de durée indéterminée en cas d'incapacité durable de travail \*
 
 <sup>1</sup> Les dispositions de la loi sur le personnel de l’Etat du Valais sont applicables au personnel régi par la présente loi.
 
+###### Art. 65a \* Mise à la retraite anticipée
+
+<sup>1</sup> L’autorité d’engagement peut mettre à la retraite anticipée, totale ou partielle, un enseignant qui ne satisfait plus complètement aux exigences de la fonction sous l’angle des prestations, du comportement ou des aptitudes.
+
+<sup>2</sup> Les modalités de la mise en retraite anticipée sont fixées par le Conseil d’Etat par voie d’ordonnance.
+
 ###### Art. 66 Démission
 
-<sup>1</sup> Le personnel engagé pour une durée indéterminée peut donner sa démission pour la fin de l'année administrative en cours par avis notifié pour le 1<sup>er</sup> mai au plus tard. \*
+<sup>1</sup> Après le temps d'essai, le personnel engagé pour une durée indéterminée peut donner sa démission pour la fin de l'année administrative en cours par avis notifié pour le 1<sup>er</sup> mai au plus tard. \*
 
 <sup>2</sup> Sur demande de l’intéressé, l’autorité compétente peut accepter une démission en cours d’année scolaire, pour autant que l’enseignement n’ait pas à en souffrir.
+
+<sup>3</sup> Moyennant le respect d’un même délai, l’intéressé a le droit de prendre sa retraite dès l’atteinte de l’âge minimal de la retraite flexible selon les modalités fixées dans une ordonnance du Conseil d’Etat. \*
 
 ###### Art. 67 Suppression de poste
 
@@ -548,7 +627,7 @@ ordonne:
 
 ###### Art. 68 Résiliation pour justes motifs
 
-<sup>1</sup> L’autorité compétente peut résilier en tout temps pour justes motifs l’engagement d’un enseignant, indépendamment de la nature de son engagement (à l’essai, pour une durée déterminée ou indéterminée).
+<sup>1</sup> L’autorité compétente peut résilier en tout temps pour justes motifs l’engagement d’un enseignant, indépendamment de la nature de son engagement (pour une durée déterminée ou indéterminée). \*
 
 <sup>2</sup> Sont notamment considérés comme de justes motifs toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas d’exiger de l’autorité compétente la continuation des rapports de service.
 
@@ -672,6 +751,18 @@ ordonne:
 
 <sup>1</sup> Le traitement est défini dans la loi sur le traitement du personnel enseignant, des directeurs et inspecteurs de la scolarité obligatoire et des degrés secondaire général et professionnel.
 
+# 7a Voies de droit \*
+
+###### Art. 87a \* Voies de droit
+
+<sup>1</sup> La décision prise par un chef de service peut être attaquée auprès du Conseil d'Etat dans un délai de 30 jours à dater de sa notification. Dans le même délai, la décision prise par le chef de département ou par le Conseil d'Etat peut être attaquée par la voie du recours de droit administratif auprès de la Cour de droit public du Tribunal cantonal.
+
+<sup>2</sup> Le recours est dépourvu d’effet suspensif. L’autorité de décision ou de recours peut accorder, respectivement restituer, l’effet suspensif lié au droit au traitement en cas de recours contre une décision impliquant la fin des rapports de service, pour autant que le concerné justifie que la privation du traitement le place dans une situation financière précaire et qu’il ne peut pas bénéficier d’une autre source de revenu suffisante.
+
+<sup>3</sup> En cas de rejet du recours, les prestations reçues au bénéfice de l’effet suspensif sont toujours sujettes à restitution.
+
+<sup>4</sup> Les dispositions de la loi sur la procédure et la juridiction administratives sont pour le reste applicables.
+
 # 8 Dispositions transitoires et finales
 
 ###### Art. 88 Rapports de service existants
@@ -682,15 +773,9 @@ ordonne:
 
 <sup>1</sup> Les procédures déjà introduites avant l’entrée en vigueur de la présente loi sont poursuivies selon l’ancien droit.
 
-###### Art. 90 Autorités de recours
+###### Art. 90 \* …
 
-<sup>1</sup> Les décisions du Département fondées sur la présente loi peuvent faire l’objet d’un recours au Conseil d’Etat, sous réserve de recours au Tribunal cantonal.
-
-<sup>2</sup> Les décisions du Conseil d’Etat fondées sur la présente loi peuvent faire l’objet d’un recours au Tribunal cantonal.
-
-###### Art. 91 Procédure
-
-<sup>1</sup> La procédure de recours est régie par la loi sur la procédure et la juridiction administratives.
+###### Art. 91 \* …
 
 ###### Art. 92 Modifications du droit en vigueur
 
@@ -711,6 +796,20 @@ ordonne:
 - a) les articles 13, 75 à 80, 82, 83 à 88, 89d, 90 à 90c, 95, 96, 98 et 103 à 105 de la loi sur l'instruction publique du 4 juillet 1962;
 - b) le règlement concernant les conditions d'engagement du personnel enseignant des écoles primaires et secondaires du 20 juin 1963.
 
+# T1 Dispositions transitoires de la modification du 09.05.2019 \*
+
+###### Art. T1-1 \* Procédures pendantes
+
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur de la modification de la présente loi sont poursuivies conformément à l’ancien droit.
+
+###### Art. T1-2 \* Rapports de service existants au moment de l’entrée en vigueur de la modification
+
+<sup>1</sup> Pour le personnel enseignant engagé à l’essai lors de l’entrée en vigueur de la modification de la présente loi, la résiliation des rapports de service ne peut, en principe, intervenir de part et d'autre que pour la fin de l'année administrative, par décision notifiée pour le 1<sup>er</sup> mai au plus tard. Ces échéances peuvent être modifiées moyennant entente entre les parties.
+
+<sup>2</sup> L'autorité compétente peut prolonger d'un an l'engagement à l'essai du personnel cité à l’alinéa 1 pour permettre à l'intéressé d'améliorer ses prestations pédagogiques ou son comportement. La prolongation est notifiée pour le 1<sup>er</sup> mai.
+
+<sup>3</sup> L’engagement pour une durée indéterminée ou déterminée pour le personnel enseignant engagé à l’essai lors de l’entrée en vigueur de la modification de la présente loi fait l’objet d’une nouvelle décision écrite de l’autorité compétente.
+
 RCV BO/Abl. 38/2011, 52/2011
 
 # Tableau des modifications par date de décision
@@ -726,6 +825,58 @@ RCV BO/Abl. 38/2011, 52/2011
 | 18.12.2014 | 01.08.2015 | Art. 67 al. 1 | modifié | BO/Abl. 5/2015, 24/2015 |
 | 12.05.2016 | 01.12.2016 | Art. 3 al. 2 | modifié | BO/Abl. 24/2016, 42/2016 |
 | 12.05.2016 | 01.12.2016 | Art. 12 al. 1 | modifié | BO/Abl. 24/2016, 42/2016 |
+| 14.12.2018 | 01.01.2020 | Art. 63 al. 1, a) | modifié | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 65 | titre modifié | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 65a | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 66 al. 3 | introduit | RO/AGS 2019-105, 2019-106 |
+| 09.05.2019 | 01.01.2020 | Art. 12 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 12 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 12 al. 4 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 26 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 26 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 41a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 45a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 1, a) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 1, b) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 1, c) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 1, d) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 1, e) | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 al. 4 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46b | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46c | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46d | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46e | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46f | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46g | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 58 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 al. 2, a) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 al. 2, f) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 al. 2, g) | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 al. 4 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 61 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 61 al. 2 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 62 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 64 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 66 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 68 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titre 7a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 87a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 90 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 91 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-2 | introduit | RO/AGS 2020-007, 2020-008 |
 
 # Tableau des modifications par disposition
 
@@ -734,9 +885,61 @@ RCV BO/Abl. 38/2011, 52/2011
 | Acte législatif | 14.09.2011 | 01.09.2012 | première version | BO/Abl. 38/2011, 52/2011 |
 | Art. 3 al. 2 | 12.05.2016 | 01.12.2016 | modifié | BO/Abl. 24/2016, 42/2016 |
 | Art. 12 al. 1 | 12.05.2016 | 01.12.2016 | modifié | BO/Abl. 24/2016, 42/2016 |
+| Art. 12 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 12 al. 1<sup>bis</sup> | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 12 al. 4 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 26 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 26 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 41a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 45a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46 | 09.05.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 1, a) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 1, b) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 1, c) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 1, d) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 1, e) | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 46 al. 4 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46b | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46c | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46d | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46e | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46f | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 46g | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 58 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 59 al. 2, a) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 59 al. 2, f) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 59 al. 2, g) | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 60 | 09.05.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 60 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
 | Art. 60 al. 2 | 18.12.2014 | 01.08.2015 | modifié | BO/Abl. 5/2015, 24/2015 |
+| Art. 60 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 60 al. 2<sup>bis</sup> | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 60 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
 | Art. 60 al. 4 | 18.12.2014 | 01.08.2015 | modifié | BO/Abl. 5/2015, 24/2015 |
+| Art. 60 al. 4 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 60a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 61 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 61 al. 2 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 62 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 63 al. 1, a) | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 64 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
 | Art. 64 al. 2 | 18.12.2014 | 01.08.2015 | introduit | BO/Abl. 5/2015, 24/2015 |
 | Art. 64 al. 3 | 18.12.2014 | 01.08.2015 | introduit | BO/Abl. 5/2015, 24/2015 |
+| Art. 65 | 14.12.2018 | 01.01.2020 | titre modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 65a | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
 | Art. 66 al. 1 | 18.12.2014 | 01.08.2015 | modifié | BO/Abl. 5/2015, 24/2015 |
+| Art. 66 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 66 al. 3 | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
 | Art. 67 al. 1 | 18.12.2014 | 01.08.2015 | modifié | BO/Abl. 5/2015, 24/2015 |
+| Art. 68 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Titre 7a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 87a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 90 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 91 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Titre T1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. T1-2 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
