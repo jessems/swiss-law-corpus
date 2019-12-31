@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2019)
+del 10 novembre 1993 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -57,8 +57,7 @@ RS 510.10
 5
 RS 512.21
 6
-Nuovo testo giusta il n. II 8 dell’all. 7 all’O del 22 nov. 2017 concernente l’obbligo di
-prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+Nuovo testo giusta l’all. 7 n. II 8 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
 7
 Abrogato dal n. I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
 8
@@ -335,13 +334,13 @@ di promozione civile della pace e di rafforzamento dei diritti dell’uomo.
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
-Nuovo testo giusta il n. 4 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
 (RU 2015 195).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
 RS 520.1
-Nuovo testo giusta il n. 4 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
+Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015
 (RU 2015 195).
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
@@ -397,7 +396,7 @@ legge federale del 20 marzo 198132 sull’assicurazione contro gli infortuni. L�
 31
 32
 
-Introdotto dal n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
+Introdotto dall’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile
 (RU 1996 2685). Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal
 1° gen. 1998 (RU 1997 2751).
 RS 824.0
@@ -468,16 +467,16 @@ gli stabilimenti svizzeri e i reparti di quelli destinati alla cura ospedaliera 
 
 6
 
-Introdotto dal n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
-Nuovo testo giusta il n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile, in
-vigore dal 1° ott. 1996 (RU 1996 2685).
+Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore
+dal 1° ott. 1996 (RU 1996 2685).
 RS 834.1
-Nuovo testo giusta il n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile, in
-vigore dal 1° ott. 1996 (RU 1996 2685).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore
+dal 1° ott. 1996 (RU 1996 2685).
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 
 Assicurazione militare. O
@@ -538,16 +537,16 @@ prestazione comprovati in modo trasparente e i costi necessari per la fornitura 
 44
 45
 
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005
 (RU 2004 5081).
 RS 832.102
 Nuova espr. giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6345). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 RS 832.10
 
@@ -596,34 +595,31 @@ assicuratori.
 4 Il termine per la disdetta di convenzioni tariffali e di collaborazione è di almeno sei
 
 mesi.
-Art. 14
-
-Coordinamento delle tariffe
-
-1 ...50
 
 46
 47
 48
 49
-50
 
 8
 
-Introdotto dal n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 RS 832.104
-Introdotto dal n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
-Introdotto dal n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4393).
-Abrogato dal n. 3 dell’all. all’O del 9 nov. 2016, con effetto dal 1° gen. 2017
+Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 
 Assicurazione militare. O
 
+Art. 14
+
 833.11
 
+Coordinamento delle tariffe
+
+1 ...50
 2 L’assicurazione militare risarcisce i medicamenti, le specialità farmaceutiche e le
 
 analisi di laboratorio secondo gli elenchi redatti sulla base dell’articolo 52 capoverso
@@ -664,19 +660,19 @@ considerati.
 che nella contabilità commerciale risulta dal bilancio di esercizio e negli altri casi
 dal reddito lordo detratti i costi di produzione e, se del caso, gli ammortamenti, le
 perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzione
-dell’impresa, è eccessivamente basso, è considerato guadagno assicurato il valore
-obiettivo della prestazione di lavoro prodotta per l’impresa dall’assicurato.
-
+50
 51
 52
 53
 54
 55
 
+Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017
+(RU 2016 4393).
 RS 832.10
-Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
+Nuovo testo giusta l’all. n. 5 dell’O del 27 giu. 1995 sull’assicurazione militare,
 in vigore dal 1° gen. 1996 (RU 1995 3867).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 Nuovo testo giusta l’art. 5 dell’O AM del 31 ott. 2018 concernente l’adeguamento, in
 vigore dal 1° gen. 2019 (RU 2018 4147).
@@ -689,6 +685,8 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 
 Assicurazione militare
 
+dell’impresa, è eccessivamente basso, è considerato guadagno assicurato il valore
+obiettivo della prestazione di lavoro prodotta per l’impresa dall’assicurato.
 4 Fatta eccezione per gli assegni familiari secondo la legge del 24 marzo 200656
 sugli assegni familiari le indennità supplementari regolari come quelle per ore supplementari, lavoro domenicale, notturno o a turni, l’indennità supplementare di
 rischio e l’indennità di residenza sono considerate. I redditi in natura e i costi sono
@@ -727,33 +725,31 @@ del datore di lavoro e del lavoratore inerenti a quest’ultima per l’AVS, l�
 
 l’assicurazione militare versa i contributi del datore di lavoro e del lavoratore alla
 Cassa federale di compensazione e li conteggia con quest’ultima.59
-3 Gli articoli 6quater e 34d dell’ordinanza del 31 ottobre 194760 sull’assicurazione per
-
-la vecchiaia e per i superstiti (OAVS) concernenti i contributi dovuti dagli assicurati
 
 56
 57
 58
 59
-60
 
 10
 
 RS 836.2
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 Nuovo testo del per. giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5645).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5645).
-RS 831.101
 
 Assicurazione militare. O
 
 833.11
 
+3 Gli articoli 6quater e 34d dell’ordinanza del 31 ottobre 194760 sull’assicurazione per
+la vecchiaia e per i superstiti (OAVS) concernenti i contributi dovuti dagli assicurati
 attivi dopo i 65 rispettivamente dopo i 64 anni e il salario di poco conto non sono
 applicabili.61
+
 Art. 20
 
 Contributi alle assicurazioni sociali per gli indipendenti e le persone
@@ -791,26 +787,21 @@ di sostentamento o di assistenza.
 
 una clinica psichiatrica, in una casa per anziani e di cura o in un istituto analogo
 ammonta, per giorno di soggiorno, al:
+a.
 
+60
 61
 62
 63
 64
 
-a.
-
 40 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
 ma al massimo 40 franchi per le persone sole senza obblighi di sostentamento o di assistenza;
 
-b.
-
-30 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
-ma al massimo 30 franchi per i coniugati e le persone sole con obblighi di
-sostentamento o di assistenza.
-
+RS 831.101
 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5189).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
@@ -819,8 +810,13 @@ Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 200
 11
 
 833.11
+b.
 
 Assicurazione militare
+
+30 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
+ma al massimo 30 franchi per i coniugati e le persone sole con obblighi di
+sostentamento o di assistenza.
 
 3 Per i coniugati o le persone sole, che devono provvedere a ragazzi minorenni o in
 
@@ -869,7 +865,6 @@ il guadagno massimo assicurato.
 6 Il nuovo importo massimo del guadagno annuo assicurato va tutt’al più considerato
 
 per tutte le rendite.
-
 65
 66
 
@@ -968,7 +963,7 @@ Art. 28a
 
 Premio per prestazioni in caso di malattia
 
-1 Il premio mensile per le prestazioni in caso di malattia ammonta a 346 franchi.74
+1 Il premio mensile per le prestazioni in caso di malattia ammonta a 349 franchi.74
 2 Per gli assicurati a titolo professionale, il cui stipendio rientra in una delle seguenti
 
 fasce, il premio è ridotto come segue:
@@ -1007,15 +1002,15 @@ pieno.
 
 14
 
-Nuovo testo giusta il n. 7 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento, in vigore dal
-1° mag. 2002 (RU 2002 723).
+Nuovo testo giusta l’all. 2 n. 7 dell’O del 10 apr. 2002 sul reclutamento, in vigore dal 1°
+mag. 2002 (RU 2002 723).
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4145).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3419).
 RS 172.220.111.3
 
 Assicurazione militare. O
@@ -1028,7 +1023,7 @@ Premio per prestazioni in caso di infortunio per gli assicurati
 dell’assicurazione di base facoltativa
 
 Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le
-prestazioni in caso di infortunio ammonta a 30 franchi al mese.
+prestazioni in caso di infortunio ammonta a 35 franchi al mese.
 Art. 28c
 
 Riscossione dei premi per gli assicurati a titolo professionale
@@ -1087,8 +1082,8 @@ f.
 
 il numero di assicurati che ottiene una riduzione dei premi nonché la somma
 delle riduzioni dei premi accordate;
-Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4145).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3419).
 
 15
 
@@ -1199,7 +1194,7 @@ integralmente:81
 80
 81
 
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
@@ -1337,7 +1332,7 @@ Art. 3593
 92
 93
 
-Abrogato dal n. 3 dell’all. all’O del 9 nov. 2016, con effetto dal 1° gen. 2017
+Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017
 (RU 2016 4393).
 Originario art. 35. Nuovo testo giusta il n. II 99 dell’O dell’8 nov. 2006 concernente
 l’adeguamento di ordinanze del Consiglio federale alla revisione totale

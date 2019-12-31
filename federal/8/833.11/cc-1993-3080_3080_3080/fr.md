@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2019)
+du 10 novembre 1993 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -61,7 +61,7 @@ RS 510.10
 5
 RS 512.21
 6
-Nouvelle teneur selon le ch. II 8 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+Nouvelle teneur selon l’annexe 7 ch. II 8 de l’O du 22 nov. 2017 sur les obligations
 militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 7
 Abrogé par le ch. I de l’O du 19 nov. 1997, avec effet au 1er janv. 1998 (RO 1997 2751).
@@ -328,14 +328,14 @@ participe à la formation au sens de l’art. 40, al. 1, de la loi fédérale du
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de l’O du 17 déc. 2014, en vigueur depuis le
 1er fév. 2015 (RO 2015 195).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
 RS 520.1
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de l’O du 17 déc. 2014, en vigueur depuis le
 1er fév. 2015 (RO 2015 195).
 
 Assurance militaire. O
@@ -468,7 +468,7 @@ anticipé du service, ne lui est pas remboursée.
 
 6
 
-Introduit par le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
+Introduit par l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4393).
 Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
@@ -531,18 +531,18 @@ a.
 45
 
 l’art. 43, al. 2 et 3, de la loi fédérale du 18 mars 1994 sur l’assurancemaladie (LAMal)45.
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5081).
 RS 832.102
 Nouvelle expression selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le
 1er janv. 2018 (RO 2017 6345). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
 RS 832.10
 
@@ -605,12 +605,12 @@ rance militaire.
 
 8
 
-Introduit par le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
+Introduit par l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4393).
 RS 832.104
-Introduit par le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
+Introduit par l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4393).
-Introduit par le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
+Introduit par l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4393).
 
 Assurance militaire. O
@@ -670,12 +670,12 @@ fonction du revenu brut après déduction des coûts de production et, le cas é
 54
 55
 
-Abrogé par le ch. 3 de l’annexe à l’O du 9 nov. 2016, avec effet au 1er janv. 2017
+Abrogé par l’annexe ch. 3 de l’O du 9 nov. 2016, avec effet au 1er janv. 2017
 (RO 2016 4393).
 RS 832.10
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
-en vigueur depuis le 1er janv. 1996 (RO 1995 3867).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 27 juin 1995 sur l’assurance-maladie, en
+vigueur depuis le 1er janv. 1996 (RO 1995 3867).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
 Nouvelle teneur selon l’art. 5 de l’O AM du 31 oct. 2018 sur l’adaptation, en vigueur
 depuis le 1er janv. 2019 (RO 2018 4147).
@@ -691,7 +691,7 @@ Assurance militaire
 des amortissements, pertes et provisions. Si le revenu net est disproportionnellement
 faible, notamment en période de création de l’entreprise, c’est la valeur objective du
 travail fourni dans l’exploitation qui est portée en compte comme gain assuré.
-4 A l’exception des allocations familiales au sens de la loi fédérale du 24 mars 2006
+4 À l’exception des allocations familiales au sens de la loi fédérale du 24 mars 2006
 
 sur les allocations familiales56, les allocations supplémentaires régulières telles que
 les indemnités pour heures supplémentaires, travail dominical, de nuit ou par
@@ -740,7 +740,7 @@ l’assurance-invalidité, au régime des APG et à l’assurance-chômage.58
 10
 
 RS 836.2
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5645).
@@ -812,8 +812,8 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1e
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5189).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4393).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv.
+2017 (RO 2016 4393).
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
@@ -978,7 +978,7 @@ Art. 28a
 
 Primes pour les prestations en cas de maladie
 
-1 La prime mensuelle pour les prestations en cas de maladie est de 346 francs.74
+1 La prime mensuelle pour les prestations en cas de maladie est de 349 francs.74
 2 La prime est réduite comme suit pour les assurés à titre professionnel dont le
 
 salaire se situe dans l’une des fourchettes suivantes:
@@ -1022,8 +1022,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1e
 (RO 2005 2885).
 Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6345).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4145).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3419).
 RS 172.220.111.3
 
 Assurance militaire. O
@@ -1032,12 +1032,12 @@ Art. 28b76
 
 833.11
 
-Prime pour les prestations en cas d’accident des assurés
-auprès de l’assurance de base facultative
+Prime pour les prestations en cas d’accident des assurés auprès
+de l’assurance de base facultative
 
 Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif),
 le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime
-pour les prestations en cas de maladie, s’élève à 30 francs par mois.
+pour les prestations en cas de maladie, s’élève à 35 francs par mois.
 Art. 28c
 
 Prélèvement des primes des assurés à titre professionnel
@@ -1099,8 +1099,8 @@ f.
 le nombre d’assurés qui bénéficient d’une réduction de prime ainsi que le
 total de réductions de primes accordées;
 
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4145).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3419).
 
 15
 
@@ -1119,9 +1119,7 @@ l’année en cours et l’année suivante, sur la base de la situation effectiv
 
 a.
 
-l’adaptation de la prime selon l’art. 28a afin de garantir que les recettes
-atteignent un taux de couverture d’au moins 80 %; en vue du calcul des
-recettes, le montant réduit est pris en compte pour les primes réduites;
+l’adaptation de la prime selon l’art. 28a afin de garantir que les recettes atteignent un taux de couverture d’au moins 80 %; en vue du calcul des recettes, le montant réduit est pris en compte pour les primes réduites;
 
 b.
 
@@ -1172,7 +1170,7 @@ l’affection.78
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
 
 Assurance militaire. O
@@ -1306,7 +1304,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 (RO 2002 3937).
 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
-Abrogé par le ch. 3 de l’annexe à l’O du 9 nov. 2016, avec effet au 1er janv. 2017
+Abrogé par l’annexe ch. 3 de l’O du 9 nov. 2016, avec effet au 1er janv. 2017
 (RO 2016 4393).
 
 Assurance militaire. O
