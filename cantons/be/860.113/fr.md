@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/102690/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.08.2019)
+du 02.11.2011 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -582,13 +582,13 @@ Art. 29
 Tarifs minimal et maximal
 1
 Le tarif minimal est facturé jusqu'à un revenu déterminant de 43'000 francs. Il
-se monte à 0,78 franc par heure de prise en charge en garderie et en famille
+se monte à 0,79 franc par heure de prise en charge en garderie et en famille
 d'accueil. *
 2
 
 Le tarif maximal est facturé à partir d'un revenu déterminant de
-160'000 francs. Il se monte à 12,24 francs par heure en garderie et à
-9,41 francs par heure en famille d'accueil. *
+160'000 francs. Il se monte à 12,35 francs par heure en garderie et à
+9,49 francs par heure en famille d'accueil. *
 Art. 30
 Calcul du tarif
 1
@@ -1146,8 +1146,8 @@ la compensation des charges et réellement occupées ou effectuées.
 
 Les coûts normatifs par heure et par enfant se montent, pour un maximum de
 neuf heures par jour et de 240 jours par année, *
-a * à 12,24 francs dans les garderies,
-b * à 9,41 francs dans les familles d'accueil.
+a * à 12,35 francs dans les garderies,
+b * à 9,49 francs dans les familles d'accueil.
 3
 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition
 que les garderies soient ouvertes au minimum 11,5 heures par jour pendant au
@@ -1422,7 +1422,7 @@ Montant maximal des subventions imputables
 Le montant maximal notifié dans les autorisations d’admission à la compensation des charges se compose *
 a*
 
-d'un montant de base de 79,53 francs multiplié par le nombre d'enfants et
+d'un montant de base de 80,25 francs multiplié par le nombre d'enfants et
 d'adolescents jusqu'à l’âge de 20 ans révolus du bassin de population
 considéré,
 b
@@ -1574,6 +1574,11 @@ cadre des deux systèmes.
 Art. T4-5 *
 1
 Les modifications des articles 25 et 29 s’appliquent à partir du 1 er août 2019.
+
+T5 Disposition transitoire de la modification du 03.02.2020 *
+Art. T5-1 *
+1
+La modification de l’article 29 s’applique à partir du 1er août 2020.
 
 Berne, le 2 novembre 2011
 
@@ -2071,6 +2076,13 @@ Décision
 13.02.2019
 09.10.2019
 09.10.2019
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
 
 32
 Entrée en vigueur
@@ -2104,6 +2116,13 @@ Entrée en vigueur
 01.04.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -2141,6 +2160,13 @@ Art. T4-5
 Annexe 1a
 Art. 29 al. 1
 Art. 29 al. 2
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 37 al. 2, a
+Art. 37 al. 2, b
+Art. 59 al. 1, a
+Titre T5
+Art. T5-1
 
 introduit
 introduit
@@ -2172,6 +2198,13 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 
 19-009
 19-009
@@ -2203,6 +2236,13 @@ modifié
 19-009
 19-053
 19-053
+20-017
+20-017
+20-017
+20-017
+20-017
+20-017
+20-017
 
 33
 
@@ -2442,6 +2482,8 @@ Art. 29 al. 1
 Art. 29 al. 1
 Art. 29 al. 1
 Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
@@ -2478,8 +2520,6 @@ Art. 35 al. 1
 Art. 35 al. 2
 Art. 36 al. 1, c
 Art. 37 al. 2
-Art. 37 al. 2
-Art. 37 al. 2
 
 27.04.2015
 25.01.2016
@@ -2487,6 +2527,7 @@ Art. 37 al. 2
 09.02.2018
 13.02.2019
 09.10.2019
+03.02.2020
 27.03.2012
 03.03.2014
 27.04.2015
@@ -2495,6 +2536,7 @@ Art. 37 al. 2
 09.02.2018
 13.02.2019
 09.10.2019
+03.02.2020
 13.02.2019
 13.02.2019
 13.02.2019
@@ -2523,8 +2565,6 @@ Art. 37 al. 2
 13.02.2019
 16.11.2016
 17.03.2012
-03.03.2014
-27.04.2015
 
 Entrée en vigueur
 01.08.2015
@@ -2533,6 +2573,7 @@ Entrée en vigueur
 01.01.2018
 01.04.2019
 01.08.2019
+01.01.2020
 01.08.2012
 01.08.2014
 01.08.2015
@@ -2541,6 +2582,7 @@ Entrée en vigueur
 01.01.2018
 01.04.2019
 01.08.2019
+01.01.2020
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2569,13 +2611,13 @@ Entrée en vigueur
 01.04.2019
 01.01.2017
 01.01.2012
-01.01.2014
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2618,8 +2660,6 @@ modifié
 introduit
 abrogé
 modifié
-modifié
-modifié
 
 15-38
 16-010
@@ -2627,6 +2667,7 @@ modifié
 18-017
 19-009
 19-053
+20-017
 12-32
 14-33
 15-38
@@ -2635,6 +2676,7 @@ modifié
 18-017
 19-009
 19-053
+20-017
 19-009
 19-009
 19-009
@@ -2663,8 +2705,6 @@ modifié
 19-009
 16-083
 12-32
-14-33
-15-38
 
 35
 
@@ -2674,10 +2714,14 @@ Elément
 
 Décision
 
+Art. 37 al. 2
+Art. 37 al. 2
 Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, a
+Art. 37 al. 2, a
+Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
@@ -2685,6 +2729,7 @@ Art. 37 al. 2, b
 Art. 43a
 Art. 47 al. 1, c
 Art. 59 al. 1
+Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
@@ -2703,16 +2748,22 @@ Art. T4-2
 Art. T4-3
 Art. T4-4
 Art. T4-5
+Titre T5
+Art. T5-1
 Annexe 1a
 
+03.03.2014
+27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
 08.02.2019
+03.02.2020
 25.01.2016
 06.02.2017
 09.02.2018
 08.02.2019
+03.02.2020
 13.02.2019
 16.11.2016
 03.03.2014
@@ -2721,6 +2772,7 @@ Annexe 1a
 06.02.2017
 09.02.2018
 08.02.2019
+03.02.2020
 13.12.2017
 16.11.2016
 16.11.2016
@@ -2734,17 +2786,23 @@ Annexe 1a
 13.02.2019
 13.02.2019
 13.02.2019
+03.02.2020
+03.02.2020
 13.02.2019
 
 Entrée en vigueur
+01.01.2014
+01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.04.2019
 01.01.2017
 01.01.2014
@@ -2753,6 +2811,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2019
 01.01.2017
 01.01.2017
@@ -2766,6 +2825,8 @@ Entrée en vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2020
+01.01.2020
 01.04.2019
 
 Modification
@@ -2780,7 +2841,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -2802,15 +2868,21 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 
+14-33
+15-38
 16-010
 17-014
 18-017
 19-005
+20-017
 16-010
 17-014
 18-017
 19-005
+20-017
 19-009
 16-083
 14-33
@@ -2819,6 +2891,7 @@ introduit
 17-014
 18-017
 19-005
+20-017
 17-071
 16-083
 16-083
@@ -2832,6 +2905,8 @@ introduit
 19-009
 19-009
 19-009
+20-017
+20-017
 19-009
 
 1
