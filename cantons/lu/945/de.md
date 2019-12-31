@@ -3,1678 +3,755 @@ jurisdiction: "LU"
 number: "945"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/57291/de"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/945/versions/3472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10836"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 945
+945
+
 Kantonales Waldgesetz
+
 (KWaG)
-vom 1. Februar 1999 (Stand 1. Juli 2018)
+
+vom 01.02.1999 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf Artikel 50 des Bundesgesetzes über den Wald vom 4. Oktober 19911,
-nach Einsicht in die Botschaft des Regierungsrates vom 19. August 19972,
+
+gestützt auf Artikel 50 des Bundesgesetzes über den Wald vom 4. Oktober 1991[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 19. August 1997[^2],
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wald (Waldgesetz,
-WaG)3 und das Forstwesen im Kanton Luzern.
-1
+###### § 1 Zweck
 
-2
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wald (Waldgesetz, WaG)[^3] und das Forstwesen im Kanton Luzern.
 
-Es hat den Zweck
-a.
-den Wald in seiner Fläche und in seiner räumlichen Verteilung zu erhalten,
-b. * den Wald als naturnahe, vernetzte Lebensgemeinschaft zu schützen,
-c.
-dafür zu sorgen, dass der Wald seine Funktionen, namentlich die Schutz-, die
-Wohlfahrts- und die Nutzfunktion (Waldfunktionen), erfüllen kann,
-d. * die Waldwirtschaft, insbesondere die Nutzung des Waldes als nachwachsenden
-Rohstoff- und Energielieferanten sowie die Verwendung von einheimischem Holz,
-zu fördern und zu erhalten.
-3
-Es soll ausserdem dazu beitragen, dass Menschen und erhebliche Sachwerte vor Naturereignissen wie Lawinen, Rutschungen, Erosion und Steinschlag geschützt werden.
+<sup>2</sup> Es hat den Zweck
 
-1
-2
-3
+- a. den Wald in seiner Fläche und in seiner räumlichen Verteilung zu erhalten,
+- b. \* den Wald als naturnahe, vernetzte Lebensgemeinschaft zu schützen,
+- c. dafür zu sorgen, dass der Wald seine Funktionen, namentlich die Schutz-, die Wohlfahrts- und die Nutzfunktion (Waldfunktionen), erfüllen kann,
+- d. \* die Waldwirtschaft, insbesondere die Nutzung des Waldes als nachwachsenden Rohstoff- und Energielieferanten sowie die Verwendung von einheimischem Holz, zu fördern und zu erhalten.
 
-*
+<sup>3</sup> Es soll ausserdem dazu beitragen, dass Menschen und erhebliche Sachwerte vor Naturereignissen wie Lawinen, Rutschungen, Erosion und Steinschlag geschützt werden.
 
-SR 921.0
-GR 1997 1020
-SR 921.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+###### § 2 Begriff des Waldes
+
+<sup>1</sup> Für den Waldbegriff gilt die Definition in Artikel 2 des Waldgesetzes.
+
+<sup>2</sup> Folgende Mindestkriterien müssen erfüllt sein:
+
+- a. Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m²,
+- b. Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m,
+- c. Alter der Bestockung auf Einwuchsflächen: 20 Jahre.
+
+<sup>3</sup> Erfüllt die Bestockung in besonderem Masse Wohlfahrts- oder Schutzfunktionen, so gilt sie auch dann als Wald, wenn sie die Mindestkriterien nicht erfüllt.
+
+###### § 2a \* Zuständigkeit
+
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+
+<sup>2</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. \*
+
+# 2 Schutz des Waldes vor Eingriffen
+
+## 2.1 Rodung und Waldfeststellung
+
+###### § 3 \* Rodungsverfahren
+
+<sup>1</sup> Die zuständige Dienststelle ist die kantonale Rodungsbewilligungsbehörde.
+
+<sup>2</sup> Die öffentliche Bekanntmachung und Auflage des Rodungsgesuchs richtet sich nach den Verfahrensvorschriften des Projekts, für welches die Rodung anbegehrt wird. Gleiches gilt für Einsprachen gegen das Rodungsvorhaben.
+
+###### § 4 \* …
+
+###### § 5 Ausgleichsbeitrag
+
+<sup>1</sup> Der Ausgleichsbeitrag, den der Empfänger oder die Empfängerin der Rodungsbewilligung nach Artikel 9 des Waldgesetzes zu leisten hat, entspricht der Hälfte des durch die neue Nutzung entstandenen Mehrwertes. Massgeblich für die Ermittlung des Mehrwertes ist die Differenz zwischen dem Verkehrswert des Waldbodens (Rodungsfläche) und dem Wert der mit der Rodung ermöglichten neuen Bodennutzung, abzüglich Rodungsersatzkosten. \*
+
+<sup>2</sup> Die zuständige Dienststelle setzt den Ausgleichsbeitrag fest. \*
+
+<sup>3</sup> Dieser ist dem kantonalen Fonds für Walderhaltung zuzuweisen.
+
+###### § 6 \* Waldfeststellung
+
+<sup>1</sup> Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
+
+<sup>2</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979[^4] hat die Gemeinde bei der zuständigen Dienststelle Waldfeststellungen zu beantragen \*
+
+- a. \* in Gebieten, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen,
+- b. \* in Gebieten ausserhalb der Bauzonen, in denen gemäss kantonalem Richtplan eine Zunahme des Waldes verhindert werden soll.
+
+## 2.2 Betreten und Befahren des Waldes
+
+###### § 7 Grundsatz
+
+<sup>1</sup> Wer sich im Wald aufhält, hat den Waldboden, die im Wald wachsenden Pflanzen sowie die Tiere und ihre Brutstätten und Aufenthaltsorte zu schonen.
+
+###### § 8 Zugänglichkeit
+
+<sup>1</sup> Die Allgemeinheit hat grundsätzlich freien Zugang zum Wald.
+
+<sup>2</sup> Vorrichtungen, welche die Zugänglichkeit des Waldes einschränken, sind verboten. Vorbehalten bleiben einfache landwirtschaftliche Viehzäune.
+
+<sup>3</sup> Wo dies die Walderhaltung oder andere öffentliche Interessen verlangen, ist die Zugänglichkeit des Waldes ausnahmsweise einzuschränken. Der Regierungsrat regelt das Nähere in der Verordnung.
+
+###### § 9 Veranstaltungen
+
+<sup>1</sup> Veranstaltungen im Wald, welche die Erhaltung des Waldes oder andere öffentliche Interessen, wie namentlich den Schutz von Pflanzen und wildlebenden Tieren, beeinträchtigen können, sind bewilligungspflichtig. Der Regierungsrat bezeichnet insbesondere Art und Grösse dieser Veranstaltungen in der Verordnung.
+
+<sup>2</sup> Die zuständige Dienststelle bewilligt diese Veranstaltungen. Sie kann die Bewilligung an Auflagen und Bedingungen knüpfen. \*
+
+###### § 10 Reiten und Velofahren
+
+<sup>1</sup> Reiten und Velofahren im Wald sind nur auf Waldstrassen, befestigten Waldwegen oder speziell markierten Pisten erlaubt. Ausnahmen regelt der Regierungsrat in der Verordnung.
+
+###### § 11 Motorisierter Verkehr
+
+<sup>1</sup> Zusätzlich zu den durch den Bund festgelegten Ausnahmen dürfen die Waldstrassen soweit notwendig zu folgenden Zwecken befahren werden:
+
+- a. Land- und Alpwirtschaft,
+- b. Bau und Unterhalt von Werken,
+- c. Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und vereidigte Jagdaufseherinnen oder -aufseher des jeweiligen Jagdreviers.
+
+<sup>2</sup> Die zuständige Dienststelle oder die von ihr eingesetzte Stelle kann das Befahren von Waldstrassen überdies in begründeten Einzelfällen befristet bewilligen. \*
+
+## 2.3 Schutz vor anderen Beeinträchtigungen
+
+###### § 12 \* Bauten und Anlagen im Wald
+
+<sup>1</sup> Soll eine forstliche Baute oder Anlage im Wald erstellt oder baulich oder in ihrer Nutzung geändert werden, ist die zuständige Dienststelle anzuhören.
+
+<sup>2</sup> Bei nichtforstlichen Kleinbauten und -anlagen im Wald, die keiner Rodungsbewilligung bedürfen, ist der zustimmende Entscheid der zuständigen Dienststelle erforderlich.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+###### § 13 \* Nachteilige Nutzungen
+
+<sup>1</sup> Bestehende Rechte an nachteiligen Nutzungen, wie namentlich das Niederhalten von Bäumen oder der Weidegang im Wald, sind abzulösen. Wenn nötig erteilt der Regierungsrat der zuständigen Dienststelle das Enteignungsrecht gemäss dem Enteignungsgesetz vom 29. Juni 1970[^5].
+
+<sup>2</sup> Aus wichtigen Gründen kann die zuständige Dienststelle solche Nutzungen unter Auflagen und Bedingungen bewilligen.
+
+###### § 14 Waldabstand
+
+<sup>1</sup> Der Abstand von Bauten und Anlagen zum Wald richtet sich nach dem Planungs- und Baugesetz vom 7. März 1989[^6].
+
+<sup>2</sup> Der Abstand von Strassen zum Wald richtet sich nach dem Strassengesetz vom 21. März 1995[^7].
+
+<sup>3</sup> Neuaufforstungen haben einen Abstand von mindestens 20 m zu Bauten, Anlagen und Bauzonen einzuhalten.
+
+###### § 15 \* Umweltgefährdende Stoffe
+
+<sup>1</sup> Die zuständige Dienststelle bewilligt die Verwendung umweltgefährdender Stoffe im Wald, soweit dies nach der Wald- und Umweltschutzgesetzgebung zulässig ist.
+
+###### § 16 Ablagerungsverbot
+
+<sup>1</sup> Im Wald ist das Ablagern von zugeführten festen und flüssigen Stoffen aller Art verboten.
+
+<sup>2</sup> Im Wald liegen gelassene Abfälle, deren Urheberin oder Urheber nicht ermittelt werden kann, sind durch die Gemeinden auf deren Kosten zu entsorgen.
+
+# 3 Schutz vor Naturereignissen
+
+###### § 17 Grundlagen und Frühwarndienst \*
+
+<sup>1</sup> Der Kanton erarbeitet unter Mitwirkung der Gemeinden die Grundlagen für die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 15 der eidgenössischen Verordnung über den Wald (Waldverordnung) vom 30. November 1992[^8]. Gefahrenkarten werden unter dem Vorbehalt besonderer Verhältnisse von den Gemeinden nach den Vorgaben des Bundes und des Kantons erstellt. \*
+
+<sup>2</sup> Die zuständige Dienststelle organisiert den Aufbau und den Betrieb der Frühwarndienste gemäss Artikel 16 der Waldverordnung. \*
+
+<sup>3</sup> … \*
+
+###### § 17a \* Sicherung von Gefahrengebieten
+
+<sup>1</sup> Die Sicherung von Gefahrengebieten gemäss Artikel 17 der Waldverordnung und die Überwachung von Gefahrenquellen obliegen, unter dem Vorbehalt besonderer Rechtsverhältnisse und sofern nicht ausdrücklich eine andere Regelung vorgesehen ist,
+
+- a. dem Kanton, sofern Massnahmen ganz oder überwiegend zum Schutz von kantonalen Bauten und Anlagen auszuführen sind,
+- b. der Gemeinde in den übrigen Fällen.
+
+<sup>2</sup> Für waldbauliche Massnahmen gemäss Artikel 17 Absatz 1a der Waldverordnung gelten die Bestimmungen zur Pflege und Nutzung des Waldes.
+
+<sup>3</sup> Massnahmen gemäss Absatz 1 können angeordnet werden, wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert. Sie bedürfen, soweit es sich nicht um Überwachungs- und Unterhaltsarbeiten handelt, einer Projektbewilligung.
+
+<sup>4</sup> Eine Baubewilligung der Gemeinde ist nicht erforderlich, soweit die Bauten und Anlagen Bestandteile eines Schutzprojekts nach Absatz 3 sind.
+
+<sup>5</sup> Für die Planung, Koordination und Ausführung der Massnahmen sowie für das Bewilligungsverfahren gelten sinngemäss
+
+- a. im Fall von Absatz 1a die §§ 11 sowie 16–21 des Wasserbaugesetzes vom 17. Juni 2019[^9],
+- b. im Fall von Absatz 1b die §§ 71a–72 sowie 74 des Strassengesetzes[^10].
+
+<sup>6</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+###### § 17b \* Planung der Gemeinden
+
+<sup>1</sup> Die Gemeinde legt die Massnahmen gemäss § 17a Absatz 1b in ihrer Zuständigkeit fest.
+
+<sup>2</sup> Sollen Massnahmen durch den Bund finanziell unterstützt werden, übergibt die Gemeinde der zuständigen Dienststelle eine Massnahmenplanung als Grundlage der Programmvereinbarung mit dem Bund und zur Anmeldung von Einzelprojekten. Die Dienststelle ist frühzeitig in die Planung und Projektierung wie auch in die Realisierung einzubeziehen.
+
+###### § § 17c \* Zusammenarbeit der Gemeinden
+
+<sup>1</sup> Die Gemeinden arbeiten zusammen, sofern einzelne Massnahmen gemäss § 17a Absatz 1b dies erfordern.
+
+<sup>2</sup> Bei fehlender Bereitschaft zur Zusammenarbeit oder bei Uneinigkeit entscheidet der Regierungsrat über die erforderlichen Massnahmen.
+
+# 4 Pflege und Nutzung des Waldes
+
+## 4.1 Bewirtschaftung und Planung
+
+###### § 18 Grundsatz
+
+<sup>1</sup> Bei der Bewirtschaftung des Waldes sind die Grundsätze gemäss Artikel 20 des Waldgesetzes zu berücksichtigen. Insbesondere sind bei der Bewirtschaftung die Bestände der eigenen und der benachbarten Waldgrundstücke zu schonen, und bei der Bestandesbegründung und der Jungwaldpflege sind die Standortverhältnisse zu berücksichtigen.
+
+<sup>2</sup> Der Kanton, die Gemeinden, die Waldeigentümerinnen und -eigentümer sowie die Organisationen, denen gemäss § 40 Aufgaben übertragen worden sind, arbeiten zu diesem Zweck bei der Planung der Waldbewirtschaftung und bei der Pflege und Nutzung des Waldes, namentlich für eine nachhaltige Bewirtschaftung, partnerschaftlich zusammen. \*
+
+<sup>3</sup> Bei der Erarbeitung neuer Instruktionen und Ausführungsbestimmungen zur Waldbewirtschaftung durch die zuständige Dienststelle ist die Mitwirkung der Waldeigentümerinnen und -eigentümer sichergestellt. \*
+
+###### § 18a \* Bearbeiten von Sach- und Personendaten
+
+<sup>1</sup> Die zuständige Dienststelle kann für die Planung der Waldbewirtschaftung und für die Pflege und Nutzung des Waldes Sach- und Personendaten bearbeiten. Sie betreibt dafür eine zentrale Datenbank.
+
+<sup>2</sup> Die zuständige Dienststelle kann Sach- und Personendaten, die das Gebiet der Organisationen betreffen, denen gemäss § 40 Aufgaben übertragen worden sind, diesen zur Erfüllung ihrer Aufgaben bekannt geben oder mittels eines Abrufverfahrens zugänglich machen.
+
+<sup>3</sup> Sie kann zur Sicherung und Förderung der Selbsthilfemassnahmen der Wald- und Holzwirtschaft Angaben zur Holznutzung von Waldeigentümerinnen und -eigentümern, die nicht Mitglied einer Organisation sind, der entsprechenden privaten Institution der Wald- und Holzwirtschaft bekannt geben.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere zu den Daten, die bekannt gegeben oder zugänglich gemacht werden dürfen, in der Verordnung.
+
+###### § 19 \* Waldentwicklungspläne
+
+<sup>1</sup> Die zuständige Dienststelle erarbeitet für den Wald des gesamten Kantonsgebiets Waldentwicklungspläne (WEP) unter Berücksichtigung der Vorgaben des kantonalen Richtplans. Der Regierungsrat erlässt die WEP. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+
+<sup>2</sup> Die Waldentwicklungspläne geben für ein bestimmtes Waldareal Aufschluss über die Standortverhältnisse, über die Waldfunktionen und deren Gewichtung sowie über die angestrebten Entwicklungen. Sie beschränken das Grundeigentum nicht, sind jedoch für die Behörden verbindlich.
+
+<sup>3</sup> WEP-Entwürfe sind während 30 Tagen aufzulegen. Die Auflage ist öffentlich bekannt zu machen.
+
+<sup>4</sup> Personen, Organisationen und Behörden des betroffenen Gebiets können sich zum Entwurf äussern. In der Bekanntmachung ist auf dieses Recht hinzuweisen. Zu den eingegangenen Meinungsäusserungen nimmt die zuständige Dienststelle zuhanden des Regierungsrates Stellung.
+
+<sup>5</sup> Die Waldentwicklungspläne sind im Rahmen der kantonalen Richtplanung zu überprüfen und nötigenfalls anzupassen. Eine frühere Überprüfung ist möglich, wenn sich die Verhältnisse geändert haben, sich neue Aufgaben stellen oder eine gesamthaft bessere Lösung möglich ist.
+
+###### § 20 \* Waldreservate und Naturobjekte im Wald
+
+<sup>1</sup> Der Regierungsrat scheidet nach Anhören der Waldeigentümerinnen und -eigentümer Waldreservate und Naturobjekte im Wald von besonderer Bedeutung aus. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+
+<sup>2</sup> Form und Inhalt der Schutzmassnahmen richten sich nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990[^11].
+
+<sup>3</sup> Wo es die Sicherung der Reservate und der Naturobjekte erfordert, kann die zuständige Dienststelle mit den Waldeigentümerinnen und -eigentümern langfristige Verträge abschliessen.
+
+###### § 21 \* Holznutzung
+
+<sup>1</sup> Für das Fällen von Bäumen im Wald ist ab 20 cm Stammdurchmesser, gemessen in 1,3 m Höhe über dem gewachsenen Boden, eine Nutzungsbewilligung der zuständigen Dienststelle oder der von ihr eingesetzten Stelle erforderlich.
+
+<sup>2</sup> Die Nutzungsbewilligung wird erteilt, wenn der Eingriff den waldbaulichen Zielen und den massgebenden Waldfunktionen gemäss der übergeordneten Planung entspricht. Sie ergeht
+
+- a. als Jahresbewilligung, wenn sie sich auf Betriebspläne oder Jahresnutzungsplanungen stützt,
+- b. als Einzelbewilligung in den übrigen Fällen.
+
+<sup>3</sup> Die Bewilligung ist gebührenfrei und auf drei Jahre befristet.
+
+<sup>4</sup> Die Bewilligung kann bei einer jährlichen Nutzungsmenge von weniger als 10 m³ für den Eigenbedarf ohne Anzeichnung erteilt werden.
+
+<sup>5</sup> Nach ausserordentlichen Schadenereignissen im Wald kann die zuständige Dienststelle Ausnahmen von der Bewilligungspflicht verfügen.
+
+###### § 22 \* Kahlschlag
+
+<sup>1</sup> Die zuständige Dienststelle kann Kahlschläge im Rahmen des ordentlichen Nutzungsbewilligungsverfahrens ausnahmsweise gestatten, wenn damit besondere waldbauliche Ziele verfolgt werden.
+
+###### § 23 Teilung von Privatwald
+
+<sup>1</sup> Jede Teilung von Privatwald bedarf der Bewilligung der zuständigen Dienststelle. \*
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die Teilung zu einer Stärkung von Waldfunktionen führt.
+
+<sup>3</sup> Das Nähere regelt der Regierungsrat in der Verordnung.
+
+###### § 24 Veräusserung und Teilung von Wald im Eigentum des Staates und der Gemeinden
+
+<sup>1</sup> Die Veräusserung und die Teilung von Wald im Eigentum der Gemeinden bedarf der Bewilligung durch den Regierungsrat. Diese darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt oder dadurch ein Werk verwirklicht werden kann, an dem das öffentliche Interesse grösser ist als die forstlichen Interessen. \*
+
+<sup>2</sup> Wald im Eigentum des Staates mit überwiegender Schutzfunktion darf grundsätzlich weder veräussert noch geteilt werden. Der Regierungsrat kann Ausnahmen zum Zwecke der Arrondierung bewilligen.
+
+<sup>3</sup> Die Veräusserung oder die Teilung der übrigen Wälder im Eigentum des Staates bedarf der Genehmigung des Kantonsrates, wenn die Waldfläche 50 ha übersteigt. Bei einer Waldfläche unter 50 ha ist der Regierungsrat zuständig. Die Bewilligung darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt oder dadurch ein Werk verwirklicht werden kann, an dem das öffentliche Interesse grösser ist als die forstlichen Interessen. \*
+
+## 4.2 Verhütung und Behebung von Waldschäden
+
+###### § 25 \* Allgemeine Waldschäden
+
+<sup>1</sup> Die zuständige Dienststelle überwacht ergänzend zu den Waldeigentümerinnen und -eigentümern den Gesundheitszustand des Waldes, insbesondere die Ausbreitung von Schädlingen und Krankheiten.
+
+<sup>2</sup> Sie ordnet Massnahmen gemäss Artikel 27 Absatz 1 des Waldgesetzes an. \*
+
+###### § 26 Wildschäden
+
+<sup>1</sup> Die Wildbestände sind nach wildbiologischen Grundsätzen so zu regulieren, dass eine natürliche Waldverjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen gewährleistet ist. Zu diesem Zweck hat die zuständige Jagdgesellschaft im Einvernehmen mit der zuständigen Dienststelle oder mit der von dieser eingesetzten Stelle einen Abschussplan gemäss den jagdrechtlichen Bestimmungen zu erstellen. Die Beteiligten arbeiten bei der Erfolgskontrolle zusammen. \*
+
+<sup>2</sup> Wo das in Absatz 1 genannte Ziel nicht erreicht werden kann, sind Massnahmen zur Verhütung von Wildschäden zu treffen.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+# 5 Förderungsmassnahmen und Finanzierung \*
+
+## 5.1 Ausbildung, Beratung und Information
+
+###### § 27 Ausbildung
+
+<sup>1</sup> Die zuständige Dienststelle sorgt unter Mitwirkung von Berufsverbänden und forstlichen Organisationen für die Kurse im Lehrlingswesen sowie für die Weiter- und Fortbildung des gesamten Forstpersonals. Sie kann Kurse obligatorisch erklären. \*
+
+<sup>2</sup> Zur Gewährleistung der Arbeitssicherheit gilt Artikel 21a des Waldgesetzes. \*
+
+<sup>3</sup> Der Kanton kann sich an den Kosten von forstlichen Fach- und Spezialkursen beteiligen.
+
+<sup>4</sup> Der Regierungsrat kann mit andern Kantonen Vereinbarungen über die Errichtung, den Ausbau und den Betrieb von forstlichen Lehrstätten treffen.
+
+###### § 28 \* Beratung und Information
+
+<sup>1</sup> Der Kanton sorgt für eine unentgeltliche Beratung der Waldeigentümerinnen und ‑eigentümer, soweit diese der Wahrung der Waldfunktionen, insbesondere der Schutz-, Wohlfahrts- und Nutzfunktion des Waldes, dient. Der Regierungsrat regelt das Nähere dazu in der Verordnung. \*
+
+<sup>2</sup> Die zuständige Dienststelle beschafft die Informationen, die zur Erfüllung der Aufgaben des Forstdienstes, insbesondere zur Überwachung der Nachhaltigkeit, notwendig sind. Die Vorschriften von Artikel 33 des Waldgesetzes sind sinngemäss anwendbar.
+
+<sup>3</sup> Die zuständige Dienststelle sorgt für eine zweckmässige Information von Behörden, Öffentlichkeit und Waldeigentümerinnen und -eigentümern über die Bedeutung und den Zustand des Waldes sowie über die Wald- und Holzwirtschaft.
+
+## 5.2 Holzförderung und Förderung von Organisationen \*
+
+###### § 29 Holzförderung
+
+<sup>1</sup> Der Kanton fördert die Verwendung von einheimischem Holz als Bau- und Werkstoff sowie als Energieträger bei allen seinen Tätigkeiten. Er unterstützt Massnahmen zur Förderung der Holzverwendung und der Holzforschung.
+
+<sup>2</sup> Bei der Projektierung von kantonalen und kommunalen sowie vom Kanton subventionierten Bauten ist die Holzbauweise und die Nutzung der Holzenergie in die Evaluation einzubeziehen. Dabei sind auch ökologische Kriterien zu gewichten.
+
+###### § 30 \* Förderung von Organisationen
+
+<sup>1</sup> Der Kanton fördert Organisationen, denen gemäss § 40 Aufgaben übertragen worden sind, mit Beiträgen.
+
+<sup>2</sup> Er kann überdies Leistungen Dritter zur Erhaltung der Waldfunktionen mit Beiträgen fördern.
+
+## 5.2a Schutz vor Naturereignissen \*
+
+###### § 30a \* Kosten
+
+<sup>1</sup> Kanton und Gemeinden tragen unter dem Vorbehalt besonderer Rechtsverhältnisse die jeweiligen Kosten der ihnen obliegenden Aufgaben zum Schutz vor Naturereignissen.
+
+<sup>2</sup> Die Gemeinde kann die Kosten der Massnahmen gemäss § 17a Absatz 1b den Interessierten nach den §§ 109–112 des Planungs- und Baugesetzes[^12] im Perimeterverfahren ganz oder teilweise überbinden.
+
+<sup>3</sup> Wird auf Verlangen von Gemeinden und Dritten eine Ausführung beschlossen, die über den erforderlichen Standard hinausgeht, haben diese die Mehrkosten zu tragen.
+
+###### § 30b \* Finanzierung
+
+<sup>1</sup> Kanton und Gemeinden verwenden für die ihnen obliegenden Aufgaben folgende Mittel:
+
+- a. Beiträge des Bundes,
+- b. Beiträge des Kantons, von Gemeinden und Dritten gemäss diesem Gesetz,
+- c. Präventionsbeiträge der Gebäudeversicherung Luzern,
+- d. weitere dafür bereitgestellte Mittel.
+
+<sup>2</sup> Die Beiträge des Bundes an die Kosten von kommunalen Aufgaben werden den Gemeinden nach Massgabe ihres Aufwandes vergütet.
+
+###### § 30c \* Beiträge des Kantons
+
+<sup>1</sup> Der Kanton leistet einen angemessenen Beitrag an kommunale Massnahmen gemäss § 17a Absatz 1b, wenn sich dadurch Massnahmen in kantonaler Zuständigkeit erübrigen oder kostengünstiger ausführen lassen.
+
+<sup>2</sup> Überdies kann der Kanton Beiträge von 10 bis 30 Prozent an die Kosten der kommunalen Massnahmen gemäss § 17a Absatz 1b leisten.
+
+###### § 30d \* Beiträge von Gemeinden und Dritten
+
+<sup>1</sup> Gemeinden leisten einen angemessenen Beitrag an Massnahmen gemäss § 17a Absatz 1b anderer Gemeinden, an deren Ausführung sie ein besonderes Interesse haben.
+
+<sup>2</sup> Zudem leisten Gemeinden und Dritte einen angemessenen Beitrag an Massnahmen gemäss § 17a Absatz 1b, wenn sich dadurch Massnahmen erübrigen oder kostengünstiger ausführen lassen, zu welchen sie verpflichtet sind.
+
+<sup>3</sup> Die Höhe des Beitrags bemisst sich nach dem Nutzen und den Vorteilen, die ihnen aus den Massnahmen erwachsen. Im Streitfall setzt der Regierungsrat den Beitrag fest.
+
+## 5.3 Weitere Förderungsmassnahmen \*
+
+###### § 31 Grundsatz
+
+<sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Kredite vorab \*
+
+- a. \* …
+- b. \* Massnahmen, die zur Erhaltung des Waldes und zur Erfüllung seiner Funktionen gemäss § 1 Absatz 2c notwendig sind,
+- c. Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald beitragen,
+- d. Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
+- e. die forstliche Aus- und Weiterbildung,
+- f. die Öffentlichkeitsarbeit.
+
+<sup>2</sup> Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des naturnahen Waldbaus ausgeführt werden. Es können auch Massnahmen ausserhalb des Waldes angeordnet werden. \*
+
+<sup>3</sup> Der Kanton kann seine finanziellen Leistungen davon abhängig machen, dass
+
+- a. sich die Empfängerinnen und Empfänger angemessen an den Kosten beteiligen,
+- b. \* …
+- c. \* …
+- d. Dritte, insbesondere Nutzniesserinnen und Nutzniesser oder Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen werden,
+- e. eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird,
+- f. sich die Empfängerinnen und Empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen.
+
+###### § 32 \* Beiträge des Kantons \*
+
+<sup>1</sup> An die Kosten der Massnahmen gemäss § 31 Absatz 1 kann der Kanton Beiträge von 10 bis 50 Prozent leisten. In Härtefällen können diese Beiträge um bis zu 10 Prozent erhöht werden.
+
+<sup>1<sup>bis</sup></sup> Die Beiträge können auch auf der Grundlage von Zielvereinbarungen ausbezahlt werden. \*
+
+<sup>2</sup> Der Kanton trägt die nach Abzug allfälliger Beiträge von Gemeinden und Dritten verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3. \*
+
+<sup>3</sup> An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
+
+###### § 33 Forstliche Investitionskredite des Bundes
+
+<sup>1</sup> Die zuständige Dienststelle entscheidet im Rahmen der verfügbaren Kredite über die Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des Bundesrechts die Darlehensbedingungen fest. \*
+
+<sup>2</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+###### § 33a \* Beiträge von Gemeinden und Dritten \*
+
+<sup>1</sup> An Massnahmen nach § 31 Absatz 1 mit hohem Nutzen für einzelne Gemeinden können diese Beiträge leisten.
+
+<sup>2</sup> Zudem leisten Gemeinden und Dritte einen angemessenen Beitrag an Massnahmen in Wäldern mit besonderer Schutzfunktion, wenn sich dadurch Massnahmen erübrigen oder kostengünstiger ausführen lassen, zu welchen sie verpflichtet sind. Die Höhe des Beitrags bemisst sich nach dem Nutzen und den Vorteilen, die ihnen aus den Massnahmen erwachsen. Im Streitfall entscheidet die zuständige Dienststelle. \*
+
+## 5.4 … \*
+
+###### § 34 \* …
+
+## 5.5 Fonds für Walderhaltung
+
+###### § 35
+
+<sup>1</sup> Die zuständige Dienststelle führt den kantonalen Fonds für Walderhaltung gemäss § 5. \*
+
+<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Verwendung der Mittel.
+
+# 6 Forstorganisation
+
+###### § 36 \* …
+
+###### § 37 Gliederung
+
+<sup>1</sup> Die zuständige Dienststelle legt die Grenzen der Forstkreise fest und teilt die Forstkreise in Forstreviere ein. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. \*
+
+<sup>2</sup> Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen der Kreisförsterinnen und -förster sowie der Revierförsterinnen und -förster festzulegen.
+
+###### § 38 Waldgenossenschaften
+
+<sup>1</sup> Waldeigentümerinnen und -eigentümer innerhalb eines Forstreviers können sich für die gemeinsame Bewältigung forstlicher Projekte zu einer Genossenschaft kantonalen Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^13] zusammenschliessen. Für die Bildung gilt Artikel 703 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^14]. \*
+
+<sup>2</sup> Der Regierungsrat regelt das Verfahren.
+
+###### § 39 Staatliche Forstbetriebe
+
+<sup>1</sup> Der Kanton führt eigene Forstbetriebe für die Erfüllung von Aufgaben der Waldpflege, des Forstschutzes, des Natur- und Landschaftsschutzes und der Bewirtschaftung des Staatswaldes. Die staatlichen Forstbetriebe stellen insbesondere die Ausbildung von forstlichen Arbeitskräften sicher.
+
+###### § 40 \* Übertragung von Aufgaben
+
+<sup>1</sup> Die zuständige Dienststelle kann einzelne Aufgaben bei der Planung der Waldbewirtschaftung sowie bei der Pflege und Nutzung des Waldes Organisationen des öffentlichen oder des privaten Rechts oder den Waldeigentümerinnen und -eigentümern mit grösseren Waldflächen übertragen.
+
+<sup>2</sup> Sie schliesst mit ihnen Leistungsvereinbarungen ab. Diese regeln insbesondere
+
+- a. die zu erfüllenden Aufgaben,
+- b. Qualität und Ausmass der Aufgabenerfüllung,
+- c. \* die Abgeltung,
+- d. \* die Berichterstattung mit dem Nachweis, dass die Aufgaben nach wirtschaftlichen, ökologischen und nachhaltigen Grundsätzen gemäss § 1 Absatz 2 erfüllt wurden.
+
+<sup>3</sup> Sie kann ihnen auf Gesuch hin die Beratung der nicht organisierten Waldeigentümerinnen und -eigentümer in ihrem Gebiet übertragen. \*
+
+<sup>4</sup> Sie kann sie ermächtigen, im Einvernehmen mit den Waldeigentümerinnen und -eigentümern deren Vertretung bei Holznutzungs- und Förderprojektbewilligungsverfahren zu übernehmen. \*
+
+###### § 40a \* Gebiete der Organisationen
+
+<sup>1</sup> Können sich Organisationen, denen nach § 40 Aufgaben übertragen worden sind, nicht über die Abgrenzung ihrer Gebiete einigen, legt die zuständige Dienststelle unter Anhörung der Beteiligten die Gebiete fest.
+
+###### § 41 \* …
+
+# 7 Strafbestimmungen
+
+###### § 42 Übertretungen
+
+<sup>1</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15, 16 oder 17a Absatz 3 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst. \*
+
+<sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, ist die Strafe Busse.
+
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts. \*
+
+###### § 43 Aufsicht
+
+<sup>1</sup> Die Forstorgane überwachen die Anwendung der eidgenössischen und der kantonalen Vorschriften über den Wald.
+
+<sup>2</sup> Bei begründetem Verdacht der Widerhandlung gegen forstrechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen. \*
+
+<sup>2<sup>bis</sup></sup> Bei Widerhandlungen gegen das eidgenössische Waldrecht, welche die Luzerner Polizei bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, erhebt diese Ordnungsbussen. Bei Widerhandlungen gegen die Zugangsvorschriften beim Betreten und Befahren von Wald oder Waldstrassen erheben auch die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes[^15] Ordnungsbussen. \*
+
+<sup>3</sup> Die Forstorgane weisen sich bei Amtshandlungen über ihre Berechtigung aus. \*
+
+# 8 Verfahren
+
+###### § 44 \* Rechtsmittel
+
+<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^16] angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+
+<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes[^17], des Strassengesetzes[^18], des Weggesetzes[^19] oder des Wasserbaugesetzes[^20] anfechtbar.
+
+###### § 44a \* Einsprache- und Beschwerdebefugnis
+
+<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
+
+- a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
+- b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
+- c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
+- d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes oder der Land- und Waldwirtschaft, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder der Land- oder Waldwirtschaft im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder der Land- oder Waldwirtschaft berührt werden,
+- e. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
+
+<sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
+
+- a. wer sich am Einspracheverfahren als Partei beteiligt hat oder
+- b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
+
+###### § 45 Wiederherstellung des rechtmässigen Zustands
+
+<sup>1</sup> Wer einer eidgenössischen oder kantonalen Vorschrift über den Wald oder einer gestützt darauf erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
+
+<sup>2</sup> Die zuständige Dienststelle hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen. \*
+
+###### § 45a \* Kostentragung durch Verursacherinnen und Verursacher
+
+<sup>1</sup> Die Kosten von Massnahmen, welche die zuständige Dienststelle zur Abwehr einer unmittelbar drohenden Gefährdung oder Beeinträchtigung des Waldes sowie zu deren Feststellung und Behebung trifft oder anordnet, werden dem schuldhaften Verursacher oder der schuldhaften Verursacherin überbunden.
+
+# 9 Schlussbestimmungen
+
+###### § 46 Aufhebung des Forstgesetzes
+
+<sup>1</sup> Das Forstgesetz vom 4. Februar 1969[^21] wird aufgehoben.
+
+###### § 47 Änderung von Erlassen[^22]
+
+###### § 48 Hängige Verfahren
+
+<sup>1</sup> Beim Inkrafttreten dieses Gesetzes hängige Verfahren werden nach neuem Recht durch die nach altem Recht zuständige Behörde weitergeführt. Hängige Verwaltungsgerichtsbeschwerden sind nach bisherigem Recht zu entscheiden.
+
+###### § 49 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^23]
+
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^24]
 
 K 1999 253 und G 1999 257
 
-2
-
-Nr. 945
-
-§ 2
-1
-
-Begriff des Waldes
-Für den Waldbegriff gilt die Definition in Artikel 2 des Waldgesetzes.
-
-2
-
-Folgende Mindestkriterien müssen erfüllt sein:
-a.
-Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m²,
-b.
-Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m,
-c.
-Alter der Bestockung auf Einwuchsflächen: 20 Jahre.
-3
-Erfüllt die Bestockung in besonderem Masse Wohlfahrts- oder Schutzfunktionen, so
-gilt sie auch dann als Wald, wenn sie die Mindestkriterien nicht erfüllt.
-
-§ 2a *
-
-Zuständigkeit
-Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen
-vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
-1
-
-2
-
-Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist
-die zuständige Stelle der Gemeinde der Gemeinderat. *
-
-2 Schutz des Waldes vor Eingriffen
-2.1 Rodung und Waldfeststellung
-§ 3*
-1
-
-Rodungsverfahren
-Die zuständige Dienststelle ist die kantonale Rodungsbewilligungsbehörde.
-
-2
-
-Die öffentliche Bekanntmachung und Auflage des Rodungsgesuchs richtet sich nach
-den Verfahrensvorschriften des Projekts, für welches die Rodung anbegehrt wird. Gleiches gilt für Einsprachen gegen das Rodungsvorhaben.
-
-§ 4*
-
-…
-
-§ 5
-
-Ausgleichsbeitrag
-Der Ausgleichsbeitrag, den der Empfänger oder die Empfängerin der Rodungsbewilligung nach Artikel 9 des Waldgesetzes zu leisten hat, entspricht der Hälfte des durch die
-neue Nutzung entstandenen Mehrwertes. Massgeblich für die Ermittlung des Mehrwertes ist die Differenz zwischen dem Verkehrswert des Waldbodens (Rodungsfläche) und
-dem Wert der mit der Rodung ermöglichten neuen Bodennutzung, abzüglich Rodungsersatzkosten. *
-1
-
-2
-
-Die zuständige Dienststelle setzt den Ausgleichsbeitrag fest. *
-
-Nr. 945
-3
-
-3
-
-Dieser ist dem kantonalen Fonds für Walderhaltung zuzuweisen.
-
-§ 6*
-
-Waldfeststellung
-Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
-1
-
-2
-
-Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über
-die Raumplanung vom 22. Juni 19794 hat die Gemeinde bei der zuständigen Dienststelle
-Waldfeststellungen zu beantragen *
-a. * in Gebieten, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen
-sollen,
-b. * in Gebieten ausserhalb der Bauzonen, in denen gemäss kantonalem Richtplan eine
-Zunahme des Waldes verhindert werden soll.
-
-2.2 Betreten und Befahren des Waldes
-§ 7
-
-Grundsatz
-Wer sich im Wald aufhält, hat den Waldboden, die im Wald wachsenden Pflanzen sowie die Tiere und ihre Brutstätten und Aufenthaltsorte zu schonen.
-1
-
-§ 8
-1
-
-Zugänglichkeit
-Die Allgemeinheit hat grundsätzlich freien Zugang zum Wald.
-
-2
-
-Vorrichtungen, welche die Zugänglichkeit des Waldes einschränken, sind verboten.
-Vorbehalten bleiben einfache landwirtschaftliche Viehzäune.
-3
-
-Wo dies die Walderhaltung oder andere öffentliche Interessen verlangen, ist die Zugänglichkeit des Waldes ausnahmsweise einzuschränken. Der Regierungsrat regelt das
-Nähere in der Verordnung.
-
-§ 9
-
-Veranstaltungen
-Veranstaltungen im Wald, welche die Erhaltung des Waldes oder andere öffentliche Interessen, wie namentlich den Schutz von Pflanzen und wildlebenden Tieren, beeinträchtigen können, sind bewilligungspflichtig. Der Regierungsrat bezeichnet insbesondere Art
-und Grösse dieser Veranstaltungen in der Verordnung.
-1
-
-2
-
-Die zuständige Dienststelle bewilligt diese Veranstaltungen. Sie kann die Bewilligung
-an Auflagen und Bedingungen knüpfen. *
-
-4
-
-SR 700
-
-4
-
-Nr. 945
-
-§ 10
-
-Reiten und Velofahren
-Reiten und Velofahren im Wald sind nur auf Waldstrassen, befestigten Waldwegen oder
-speziell markierten Pisten erlaubt. Ausnahmen regelt der Regierungsrat in der Verordnung.
-1
-
-§ 11
-
-Motorisierter Verkehr
-Zusätzlich zu den durch den Bund festgelegten Ausnahmen dürfen die Waldstrassen soweit notwendig zu folgenden Zwecken befahren werden:
-a.
-Land- und Alpwirtschaft,
-b.
-Bau und Unterhalt von Werken,
-c.
-Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und vereidigte Jagdaufseherinnen oder -aufseher des jeweiligen Jagdreviers.
-2
-Die zuständige Dienststelle oder die von ihr eingesetzte Stelle kann das Befahren von
-Waldstrassen überdies in begründeten Einzelfällen befristet bewilligen. *
-1
-
-2.3 Schutz vor anderen Beeinträchtigungen
-§ 12 *
-
-Bauten und Anlagen im Wald
-Soll eine forstliche Baute oder Anlage im Wald erstellt oder baulich oder in ihrer Nutzung geändert werden, ist die zuständige Dienststelle anzuhören.
-1
-
-2
-
-Bei nichtforstlichen Kleinbauten und -anlagen im Wald, die keiner Rodungsbewilligung bedürfen, ist der zustimmende Entscheid der zuständigen Dienststelle erforderlich.
-3
-
-Der Regierungsrat regelt das Nähere in der Verordnung.
-
-§ 13 *
-
-Nachteilige Nutzungen
-Bestehende Rechte an nachteiligen Nutzungen, wie namentlich das Niederhalten von
-Bäumen oder der Weidegang im Wald, sind abzulösen. Wenn nötig erteilt der Regierungsrat der zuständigen Dienststelle das Enteignungsrecht gemäss dem Enteignungsgesetz vom 29. Juni 19705.
-1
-
-2
-
-Aus wichtigen Gründen kann die zuständige Dienststelle solche Nutzungen unter Auflagen und Bedingungen bewilligen.
-
-§ 14
-
-Waldabstand
-Der Abstand von Bauten und Anlagen zum Wald richtet sich nach dem Planungs- und
-Baugesetz vom 7. März 19896.
-1
-
-5
-6
-
-SRL Nr. 730
-SRL Nr. 735
-
-Nr. 945
-
-5
-
-2
-
-Der Abstand von Strassen zum Wald richtet sich nach dem Strassengesetz vom
-21. März 19957.
-3
-
-Neuaufforstungen haben einen Abstand von mindestens 20 m zu Bauten, Anlagen und
-Bauzonen einzuhalten.
-
-§ 15 *
-
-Umweltgefährdende Stoffe
-Die zuständige Dienststelle bewilligt die Verwendung umweltgefährdender Stoffe im
-Wald, soweit dies nach der Wald- und Umweltschutzgesetzgebung zulässig ist.
-1
-
-§ 16
-
-Ablagerungsverbot
-Im Wald ist das Ablagern von zugeführten festen und flüssigen Stoffen aller Art verboten.
-1
-
-2
-
-Im Wald liegen gelassene Abfälle, deren Urheberin oder Urheber nicht ermittelt werden
-kann, sind durch die Gemeinden auf deren Kosten zu entsorgen.
-
-3 Schutz vor Naturereignissen
-§ 17
-1
-
-Der zuständigen Dienststelle obliegt die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 19 des Waldgesetzes. *
-2
-
-Der Regierungsrat ist zuständig für die Anordnung der Massnahmen gemäss den Artikeln 16 (Frühwarndienste) und 17 (Sicherung von Gefahrengebieten) der Bundesverordnung über den Wald vom 30. November 1992 (Waldverordnung, WaV)8.
-3
-
-7
-8
-
-Der Regierungsrat regelt das Nähere in der Verordnung.
-
-SRL Nr. 755
-SR 921.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-6
-
-Nr. 945
-
-4 Pflege und Nutzung des Waldes
-4.1 Bewirtschaftung und Planung
-§ 18
-
-Grundsatz
-Bei der Bewirtschaftung des Waldes sind die Grundsätze gemäss Artikel 20 des Waldgesetzes zu berücksichtigen. Insbesondere sind bei der Bewirtschaftung die Bestände der
-eigenen und der benachbarten Waldgrundstücke zu schonen, und bei der Bestandesbegründung und der Jungwaldpflege sind die Standortverhältnisse zu berücksichtigen.
-1
-
-2
-
-Der Kanton, die Gemeinden, die Waldeigentümerinnen und -eigentümer sowie die Organisationen, denen gemäss § 40 Aufgaben übertragen worden sind, arbeiten zu diesem
-Zweck bei der Planung der Waldbewirtschaftung und bei der Pflege und Nutzung des
-Waldes, namentlich für eine nachhaltige Bewirtschaftung, partnerschaftlich zusammen. *
-3
-
-Bei der Erarbeitung neuer Instruktionen und Ausführungsbestimmungen zur Waldbewirtschaftung durch die zuständige Dienststelle ist die Mitwirkung der Waldeigentümerinnen und -eigentümer sichergestellt. *
-
-§ 18a *
-
-Bearbeiten von Sach- und Personendaten
-Die zuständige Dienststelle kann für die Planung der Waldbewirtschaftung und für die
-Pflege und Nutzung des Waldes Sach- und Personendaten bearbeiten. Sie betreibt dafür
-eine zentrale Datenbank.
-1
-
-2
-
-Die zuständige Dienststelle kann Sach- und Personendaten, die das Gebiet der Organisationen betreffen, denen gemäss § 40 Aufgaben übertragen worden sind, diesen zur Erfüllung ihrer Aufgaben bekannt geben oder mittels eines Abrufverfahrens zugänglich
-machen.
-3
-
-Sie kann zur Sicherung und Förderung der Selbsthilfemassnahmen der Wald- und
-Holzwirtschaft Angaben zur Holznutzung von Waldeigentümerinnen und -eigentümern,
-die nicht Mitglied einer Organisation sind, der entsprechenden privaten Institution der
-Wald- und Holzwirtschaft bekannt geben.
-4
-
-Der Regierungsrat regelt das Nähere, insbesondere zu den Daten, die bekannt gegeben
-oder zugänglich gemacht werden dürfen, in der Verordnung.
-
-§ 19 *
-
-Waldentwicklungspläne
-Die zuständige Dienststelle erarbeitet für den Wald des gesamten Kantonsgebiets
-Waldentwicklungspläne (WEP) unter Berücksichtigung der Vorgaben des kantonalen
-Richtplans. Der Regierungsrat erlässt die WEP. Die Verwaltungsgerichtsbeschwerde ist
-ausgeschlossen.
-1
-
-Nr. 945
-
-7
-
-2
-
-Die Waldentwicklungspläne geben für ein bestimmtes Waldareal Aufschluss über die
-Standortverhältnisse, über die Waldfunktionen und deren Gewichtung sowie über die
-angestrebten Entwicklungen. Sie beschränken das Grundeigentum nicht, sind jedoch für
-die Behörden verbindlich.
-3
-
-WEP-Entwürfe sind während 30 Tagen aufzulegen. Die Auflage ist öffentlich bekannt
-zu machen.
-4
-
-Personen, Organisationen und Behörden des betroffenen Gebiets können sich zum Entwurf äussern. In der Bekanntmachung ist auf dieses Recht hinzuweisen. Zu den eingegangenen Meinungsäusserungen nimmt die zuständige Dienststelle zuhanden des Regierungsrates Stellung.
-5
-
-Die Waldentwicklungspläne sind im Rahmen der kantonalen Richtplanung zu überprüfen und nötigenfalls anzupassen. Eine frühere Überprüfung ist möglich, wenn sich die
-Verhältnisse geändert haben, sich neue Aufgaben stellen oder eine gesamthaft bessere
-Lösung möglich ist.
-
-§ 20 *
-
-Waldreservate und Naturobjekte im Wald
-Der Regierungsrat scheidet nach Anhören der Waldeigentümerinnen und -eigentümer
-Waldreservate und Naturobjekte im Wald von besonderer Bedeutung aus. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
-1
-
-2
-
-Form und Inhalt der Schutzmassnahmen richten sich nach dem Gesetz über den Naturund Landschaftsschutz vom 18. September 19909.
-3
-
-Wo es die Sicherung der Reservate und der Naturobjekte erfordert, kann die zuständige
-Dienststelle mit den Waldeigentümerinnen und -eigentümern langfristige Verträge abschliessen.
-
-§ 21 *
-
-Holznutzung
-Für das Fällen von Bäumen im Wald ist ab 20 cm Stammdurchmesser, gemessen in
-1,3 m Höhe über dem gewachsenen Boden, eine Nutzungsbewilligung der zuständigen
-Dienststelle oder der von ihr eingesetzten Stelle erforderlich.
-1
-
-2
-
-Die Nutzungsbewilligung wird erteilt, wenn der Eingriff den waldbaulichen Zielen und
-den massgebenden Waldfunktionen gemäss der übergeordneten Planung entspricht. Sie
-ergeht
-a.
-als Jahresbewilligung, wenn sie sich auf Betriebspläne oder Jahresnutzungsplanungen stützt,
-b.
-als Einzelbewilligung in den übrigen Fällen.
-3
-Die Bewilligung ist gebührenfrei und auf drei Jahre befristet.
-4
-
-Die Bewilligung kann bei einer jährlichen Nutzungsmenge von weniger als 10 m³ für
-den Eigenbedarf ohne Anzeichnung erteilt werden.
-9
-
-SRL Nr. 709a
-
-8
-
-Nr. 945
-
-5
-
-Nach ausserordentlichen Schadenereignissen im Wald kann die zuständige Dienststelle
-Ausnahmen von der Bewilligungspflicht verfügen.
-
-§ 22 *
-
-Kahlschlag
-Die zuständige Dienststelle kann Kahlschläge im Rahmen des ordentlichen Nutzungsbewilligungsverfahrens ausnahmsweise gestatten, wenn damit besondere waldbauliche
-Ziele verfolgt werden.
-1
-
-§ 23
-1
-
-Teilung von Privatwald
-Jede Teilung von Privatwald bedarf der Bewilligung der zuständigen Dienststelle. *
-
-2
-
-Die Bewilligung wird erteilt, wenn die Teilung zu einer Stärkung von Waldfunktionen
-führt.
-3
-
-Das Nähere regelt der Regierungsrat in der Verordnung.
-
-§ 24
-
-Veräusserung und Teilung von Wald im Eigentum des Staates und der
-Gemeinden
-1
-Die Veräusserung und die Teilung von Wald im Eigentum der Gemeinden bedarf der
-Bewilligung durch den Regierungsrat. Diese darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt oder dadurch ein Werk
-verwirklicht werden kann, an dem das öffentliche Interesse grösser ist als die forstlichen
-Interessen. *
-2
-
-Wald im Eigentum des Staates mit überwiegender Schutzfunktion darf grundsätzlich
-weder veräussert noch geteilt werden. Der Regierungsrat kann Ausnahmen zum Zwecke
-der Arrondierung bewilligen.
-3
-
-Die Veräusserung oder die Teilung der übrigen Wälder im Eigentum des Staates bedarf
-der Genehmigung des Kantonsrates, wenn die Waldfläche 50 ha übersteigt. Bei einer
-Waldfläche unter 50 ha ist der Regierungsrat zuständig. Die Bewilligung darf nur erteilt
-werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen
-führt oder dadurch ein Werk verwirklicht werden kann, an dem das öffentliche Interesse
-grösser ist als die forstlichen Interessen. *
-
-4.2 Verhütung und Behebung von Waldschäden
-§ 25 *
-
-Allgemeine Waldschäden
-Die zuständige Dienststelle überwacht ergänzend zu den Waldeigentümerinnen und
--eigentümern den Gesundheitszustand des Waldes, insbesondere die Ausbreitung von
-Schädlingen und Krankheiten.
-1
-
-Nr. 945
-2
-
-9
-
-Sie ordnet Massnahmen gemäss Artikel 27 Absatz 1 des Waldgesetzes an. *
-
-§ 26
-
-Wildschäden
-Die Wildbestände sind nach wildbiologischen Grundsätzen so zu regulieren, dass eine
-natürliche Waldverjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen
-gewährleistet ist. Zu diesem Zweck hat die zuständige Jagdgesellschaft im Einvernehmen mit der zuständigen Dienststelle oder mit der von dieser eingesetzten Stelle einen
-Abschussplan gemäss den jagdrechtlichen Bestimmungen zu erstellen. Die Beteiligten
-arbeiten bei der Erfolgskontrolle zusammen. *
-1
-
-2
-
-Wo das in Absatz 1 genannte Ziel nicht erreicht werden kann, sind Massnahmen zur
-Verhütung von Wildschäden zu treffen.
-3
-
-Der Regierungsrat regelt das Nähere in der Verordnung.
-
-5 Förderungsmassnahmen
-5.1 Ausbildung, Beratung und Information
-§ 27
-
-Ausbildung
-Die zuständige Dienststelle sorgt unter Mitwirkung von Berufsverbänden und forstlichen Organisationen für die Kurse im Lehrlingswesen sowie für die Weiter- und Fortbildung des gesamten Forstpersonals. Sie kann Kurse obligatorisch erklären. *
-1
-
-2
-
-Zur Gewährleistung der Arbeitssicherheit gilt Artikel 21a des Waldgesetzes. *
-
-3
-
-Der Kanton kann sich an den Kosten von forstlichen Fach- und Spezialkursen beteiligen.
-4
-
-Der Regierungsrat kann mit andern Kantonen Vereinbarungen über die Errichtung, den
-Ausbau und den Betrieb von forstlichen Lehrstätten treffen.
-
-§ 28 *
-
-Beratung und Information
-Der Kanton sorgt für eine unentgeltliche Beratung der Waldeigentümerinnen und
--eigentümer, soweit diese der Wahrung der Waldfunktionen, insbesondere der Schutz-,
-Wohlfahrts- und Nutzfunktion des Waldes, dient. Der Regierungsrat regelt das Nähere
-dazu in der Verordnung. *
-1
-
-2
-
-Die zuständige Dienststelle beschafft die Informationen, die zur Erfüllung der Aufgaben des Forstdienstes, insbesondere zur Überwachung der Nachhaltigkeit, notwendig
-sind. Die Vorschriften von Artikel 33 des Waldgesetzes sind sinngemäss anwendbar.
-
-10
-
-Nr. 945
-
-3
-
-Die zuständige Dienststelle sorgt für eine zweckmässige Information von Behörden,
-Öffentlichkeit und Waldeigentümerinnen und -eigentümern über die Bedeutung und den
-Zustand des Waldes sowie über die Wald- und Holzwirtschaft.
-
-5.2 Holzförderung und Förderung von Organisationen *
-§ 29
-
-Holzförderung
-Der Kanton fördert die Verwendung von einheimischem Holz als Bau- und Werkstoff
-sowie als Energieträger bei allen seinen Tätigkeiten. Er unterstützt Massnahmen zur Förderung der Holzverwendung und der Holzforschung.
-1
-
-2
-
-Bei der Projektierung von kantonalen und kommunalen sowie vom Kanton subventionierten Bauten ist die Holzbauweise und die Nutzung der Holzenergie in die Evaluation
-einzubeziehen. Dabei sind auch ökologische Kriterien zu gewichten.
-
-§ 30 *
-
-Förderung von Organisationen
-Der Kanton fördert Organisationen, denen gemäss § 40 Aufgaben übertragen worden
-sind, mit Beiträgen.
-1
-
-2
-
-Er kann überdies Leistungen Dritter zur Erhaltung der Waldfunktionen mit Beiträgen
-fördern.
-
-5.3 Finanzierung
-§ 31
-
-Grundsatz
-Der Kanton fördert im Rahmen der verfügbaren Kredite vorab *
-a.
-Massnahmen, die Menschen und erhebliche Sachwerte vor Naturereignissen
-schützen,
-b. * Massnahmen, die zur Erhaltung des Waldes und zur Erfüllung seiner Funktionen
-gemäss § 1 Absatz 2c notwendig sind,
-c.
-Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im
-Wald beitragen,
-d.
-Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
-e.
-die forstliche Aus- und Weiterbildung,
-f.
-die Öffentlichkeitsarbeit.
-2
-Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des naturnahen Waldbaus ausgeführt werden. Es können auch Massnahmen ausserhalb des
-Waldes angeordnet werden. *
-1
-
-Nr. 945
-
-11
-
-3
-
-Der Kanton kann seine finanziellen Leistungen davon abhängig machen, dass
-a.
-sich die Empfängerinnen und Empfänger angemessen an den Kosten beteiligen,
-b. * …
-c. * …
-d.
-Dritte, insbesondere Nutzniesserinnen und Nutzniesser oder Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen werden,
-e.
-eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird,
-f.
-sich die Empfängerinnen und Empfänger an Selbsthilfemassnahmen der Waldund Holzwirtschaft beteiligen.
-
-§ 32 *
-
-Beiträge
-An die Kosten der Massnahmen gemäss § 31 Absatz 1 kann der Kanton Beiträge von
-10 bis 50 Prozent leisten. In Härtefällen können diese Beiträge um bis zu 10 Prozent erhöht werden.
-1
-
-1bis
-
-Die Beiträge können auch auf der Grundlage von Zielvereinbarungen ausbezahlt werden. *
-2
-
-Der Kanton trägt die nach Abzug allfälliger Beiträge Dritter verbleibenden Restkosten
-für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
-3
-
-An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der
-Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
-
-§ 33
-
-Forstliche Investitionskredite des Bundes
-Die zuständige Dienststelle entscheidet im Rahmen der verfügbaren Kredite über die
-Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des
-Bundesrechts die Darlehensbedingungen fest. *
-1
-
-2
-
-Der Regierungsrat regelt das Nähere in der Verordnung.
-
-§ 33a *
-
-Beiträge der Gemeinden
-An Massnahmen nach § 31 Absatz 1 mit hohem Nutzen für einzelne Gemeinden können diese Beiträge leisten.
-1
-
-5.4 … *
-§ 34 *
-
-…
-
-12
-
-Nr. 945
-
-5.5 Fonds für Walderhaltung
-§ 35
-1
-
-Die zuständige Dienststelle führt den kantonalen Fonds für Walderhaltung gemäss
-§ 5. *
-2
-
-Der Regierungsrat erlässt Vorschriften über die Verwendung der Mittel.
-
-6 Forstorganisation
-§ 36 *
-
-…
-
-§ 37
-
-Gliederung
-Die zuständige Dienststelle legt die Grenzen der Forstkreise fest und teilt die Forstkreise in Forstreviere ein. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. *
-1
-
-2
-
-Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen der Kreisförsterinnen und -förster sowie der Revierförsterinnen und -förster festzulegen.
-
-§ 38
-
-Waldgenossenschaften
-Waldeigentümerinnen und -eigentümer innerhalb eines Forstreviers können sich für die
-gemeinsame Bewältigung forstlicher Projekte zu einer Genossenschaft kantonalen
-Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 200010 zusammenschliessen. Für die Bildung gilt Artikel 703
-des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 11. *
-1
-
-2
-
-Der Regierungsrat regelt das Verfahren.
-
-§ 39
-
-Staatliche Forstbetriebe
-Der Kanton führt eigene Forstbetriebe für die Erfüllung von Aufgaben der Waldpflege,
-des Forstschutzes, des Natur- und Landschaftsschutzes und der Bewirtschaftung des
-Staatswaldes. Die staatlichen Forstbetriebe stellen insbesondere die Ausbildung von
-forstlichen Arbeitskräften sicher.
-1
-
-10
-11
-
-SRL Nr. 200
-SR 210
-
-Nr. 945
-
-13
-
-§ 40 *
-
-Übertragung von Aufgaben
-Die zuständige Dienststelle kann einzelne Aufgaben bei der Planung der Waldbewirtschaftung sowie bei der Pflege und Nutzung des Waldes Organisationen des öffentlichen
-oder des privaten Rechts oder den Waldeigentümerinnen und -eigentümern mit grösseren Waldflächen übertragen.
-1
-
-2
-
-Sie schliesst mit ihnen Leistungsvereinbarungen ab. Diese regeln insbesondere
-a.
-die zu erfüllenden Aufgaben,
-b.
-Qualität und Ausmass der Aufgabenerfüllung,
-c. * die Abgeltung,
-d. * die Berichterstattung mit dem Nachweis, dass die Aufgaben nach wirtschaftlichen,
-ökologischen und nachhaltigen Grundsätzen gemäss § 1 Absatz 2 erfüllt wurden.
-3
-Sie kann ihnen auf Gesuch hin die Beratung der nicht organisierten Waldeigentümerinnen und -eigentümer in ihrem Gebiet übertragen. *
-4
-
-Sie kann sie ermächtigen, im Einvernehmen mit den Waldeigentümerinnen und -eigentümern deren Vertretung bei Holznutzungs- und Förderprojektbewilligungsverfahren zu
-übernehmen. *
-
-§ 40a *
-
-Gebiete der Organisationen
-Können sich Organisationen, denen nach § 40 Aufgaben übertragen worden sind, nicht
-über die Abgrenzung ihrer Gebiete einigen, legt die zuständige Dienststelle unter Anhörung der Beteiligten die Gebiete fest.
-1
-
-§ 41 *
-
-…
-
-7 Strafbestimmungen
-§ 42
-
-Übertretungen
-Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst. *
-1
-
-2
-
-Handelt die Täterin oder der Täter fahrlässig, ist die Strafe Busse.
-
-3
-
-Versuch und Gehilfenschaft sind strafbar.
-
-4
-
-Vorbehalten bleiben die Strafbestimmungen des Bundesrechts (Art. 42, 43 Abs. 1–3
-und 44 WaG).
-
-14
-
-Nr. 945
-
-§ 43
-
-Aufsicht
-Die Forstorgane überwachen die Anwendung der eidgenössischen und der kantonalen
-Vorschriften über den Wald.
-1
-
-2
-
-Bei begründetem Verdacht der Widerhandlung gegen forstrechtliche Bestimmungen
-sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und
-alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen. *
-3
-
-Sie weisen sich bei Amtshandlungen über ihre Berechtigung aus.
-
-8 Verfahren
-§ 44 *
-
-Rechtsmittel
-Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 12 angefochten
-werden, soweit dieses Gesetz nichts anderes bestimmt.
-1
-
-2
-
-Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes13, des Strassengesetzes14, des Weggesetzes15 oder des Wasserbaugesetzes 16 anfechtbar.
-
-§ 44a *
-
-Einsprache- und Beschwerdebefugnis
-Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
-a.
-Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
-b.
-kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und
-Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder
-der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
-c.
-die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes
-beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
-1
-
-12
-13
-14
-15
-16
-
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 735
-SRL Nr. 755
-SRL Nr. 758a
-SRL Nr. 760
-
-Nr. 945
-
-15
-
-d.
-
-andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes oder
-der Land- und Waldwirtschaft, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder der Land- oder Waldwirtschaft im Kanton
-Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen
-des Umwelt-, Natur- oder Heimatschutzes oder der Land- oder Waldwirtschaft berührt werden,
-e.
-andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu
-ermächtigt.
-2
-Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
-a.
-wer sich am Einspracheverfahren als Partei beteiligt hat oder
-b.
-wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen
-Interessen betroffen ist.
-
-§ 45
-
-Wiederherstellung des rechtmässigen Zustands
-Wer einer eidgenössischen oder kantonalen Vorschrift über den Wald oder einer gestützt darauf erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage
-nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
-1
-
-2
-
-Die zuständige Dienststelle hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen. *
-
-§ 45a *
-
-Kostentragung durch Verursacherinnen und Verursacher
-Die Kosten von Massnahmen, welche die zuständige Dienststelle zur Abwehr einer unmittelbar drohenden Gefährdung oder Beeinträchtigung des Waldes sowie zu deren Feststellung und Behebung trifft oder anordnet, werden dem schuldhaften Verursacher oder
-der schuldhaften Verursacherin überbunden.
-1
-
-9 Schlussbestimmungen
-§ 46
-1
-
-§ 47
-
-17
-18
-
-Aufhebung des Forstgesetzes
-
-Das Forstgesetz vom 4. Februar 196917 wird aufgehoben.
-Änderung von Erlassen18
-
-G XVII 475 (SRL Nr. 945)
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-
-16
-
-Nr. 945
-
-§ 48
-
-Hängige Verfahren
-Beim Inkrafttreten dieses Gesetzes hängige Verfahren werden nach neuem Recht durch
-die nach altem Recht zuständige Behörde weitergeführt. Hängige Verwaltungsgerichtsbeschwerden sind nach bisherigem Recht zu entscheiden.
-1
-
-§ 49
-
-Inkrafttreten
-
-1
-
-Der Regierungsrat bestimmt das Inkrafttreten. 19
-
-2
-
-Das Gesetz unterliegt dem fakultativen Referendum. 20
-
-19
-
-20
-
-Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund
-genehmigt am 5. Mai 1999.
-Die Referendumsfrist lief am 7. April 1999 unbenützt ab (K 1999 905).
-
-Nr. 945
-
-17
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-01.02.1999
-
-Inkrafttreten
-01.09.1999
-
-Änderung
-Erstfassung
-
-§ 1 Abs. 2, b.
-§ 1 Abs. 2, d.
-§ 2a
-§ 2a Abs. 2
-§3
-§4
-§ 4 Abs. 1
-§ 5 Abs. 1
-§ 5 Abs. 2
-§6
-§ 6 Abs. 2
-§ 6 Abs. 2
-§ 6 Abs. 2, a.
-§ 6 Abs. 2, b.
-§ 9 Abs. 2
-§ 11 Abs. 2
-§ 12
-§ 13
-§ 15
-§ 17 Abs. 1
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 18a
-§ 19
-§ 20
-§ 21
-§ 22
-§ 23 Abs. 1
-§ 24 Abs. 1
-§ 24 Abs. 1
-§ 24 Abs. 3
-§ 25
-§ 25 Abs. 2
-§ 26 Abs. 1
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 28
-§ 28 Abs. 1
-Titel 5.2
-§ 30
-§ 31 Abs. 1
-§ 31 Abs. 1, b.
-§ 31 Abs. 2
-§ 31 Abs. 3, b.
-§ 31 Abs. 3, c.
-§ 32
-§ 32 Abs. 1bis
-§ 33 Abs. 1
-§ 33a
-Titel 5.4
-§ 34
-§ 35 Abs. 1
-§ 35 Abs. 1
-§ 36
-§ 37 Abs. 1
-§ 38 Abs. 1
-§ 40
-§ 40 Abs. 2, c.
-
-19.03.2018
-04.11.2013
-19.01.2004
-19.03.2007
-19.01.2004
-19.03.2018
-19.01.2004
-19.03.2018
-19.01.2004
-19.01.2004
-19.03.2007
-19.03.2018
-19.03.2018
-19.03.2018
-19.01.2004
-04.11.2013
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-04.11.2013
-04.11.2013
-19.03.2018
-19.01.2004
-19.01.2004
-04.11.2013
-19.01.2004
-19.01.2004
-19.01.2004
-19.03.2018
-19.03.2018
-19.01.2004
-19.03.2018
-04.11.2013
-19.01.2004
-19.03.2018
-19.01.2004
-04.11.2013
-04.11.2013
-04.11.2013
-10.09.2007
-19.03.2018
-19.03.2018
-10.09.2007
-10.09.2007
-10.09.2007
-19.03.2018
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-19.01.2004
-19.03.2018
-19.01.2004
-19.01.2004
-19.01.2004
-04.11.2013
-19.03.2018
-
-01.07.2018
-01.03.2014
-01.04.2004
-01.01.2008
-01.04.2004
-01.07.2018
-01.04.2004
-01.07.2018
-01.04.2004
-01.04.2004
-01.01.2008
-01.07.2018
-01.07.2018
-01.07.2018
-01.04.2004
-01.03.2014
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.03.2014
-01.03.2014
-01.07.2018
-01.04.2004
-01.04.2004
-01.03.2014
-01.04.2004
-01.04.2004
-01.04.2004
-01.07.2018
-01.07.2018
-01.04.2004
-01.07.2018
-01.03.2014
-01.04.2004
-01.07.2018
-01.04.2004
-01.03.2014
-01.03.2014
-01.03.2014
-01.01.2008
-01.07.2018
-01.07.2018
-01.01.2008
-01.01.2008
-01.01.2008
-01.07.2018
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.04.2004
-01.07.2018
-01.04.2004
-01.04.2004
-01.04.2004
-01.03.2014
-01.07.2018
-
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-
-Fundstelle G
-K 1999 253 und G 1999
-257
-G 2018-035
-G 2014 7
-G 2004 155
-G 2007 108
-G 2004 155
-G 2018-035
-G 2004 155
-G 2018-035
-G 2004 155
-G 2004 155
-G 2007 108
-G 2018-035
-G 2018-035
-G 2018-035
-G 2004 155
-G 2014 7
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2014 7
-G 2014 7
-G 2018-035
-G 2004 155
-G 2004 155
-G 2014 7
-G 2004 155
-G 2004 155
-G 2004 155
-G 2018-035
-G 2018-035
-G 2004 155
-G 2018-035
-G 2014 7
-G 2004 155
-G 2018-035
-G 2004 155
-G 2014 7
-G 2014 7
-G 2014 7
-G 2007 342
-G 2018-035
-G 2018-035
-G 2007 342
-G 2007 342
-G 2007 342
-G 2018-035
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2004 155
-G 2018-035
-G 2004 155
-G 2004 155
-G 2004 155
-G 2014 7
-G 2018-035
-
-18
-Element
-§ 40 Abs. 2, d.
-§ 40 Abs. 3
-§ 40 Abs. 4
-§ 40a
-§ 41
-§ 42 Abs. 1
-§ 43 Abs. 2
-§ 44
-§ 44a
-§ 45 Abs. 2
-§ 45a
-
-Nr. 945
-Beschlussdatum
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-10.09.2007
-11.09.2006
-10.05.2010
-19.01.2004
-19.01.2004
-19.01.2004
-19.03.2018
-
-Inkrafttreten
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.01.2008
-01.01.2007
-01.01.2011
-01.04.2004
-01.04.2004
-01.04.2004
-01.07.2018
-
-Änderung
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-
-Fundstelle G
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2007 342
-G 2006 277
-G 2010 129
-G 2004 155
-G 2004 155
-G 2004 155
-G 2018-035
-
-Nr. 945
-
-19
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-01.02.1999
-
-Inkrafttreten
-01.09.1999
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-11.09.2006
-19.03.2007
-19.03.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.05.2010
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-04.11.2013
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-
-§ 2a
-§3
-§ 4 Abs. 1
-§ 5 Abs. 2
-§6
-§ 9 Abs. 2
-§ 12
-§ 13
-§ 15
-§ 17 Abs. 1
-§ 19
-§ 20
-§ 22
-§ 23 Abs. 1
-§ 24 Abs. 1
-§ 25
-§ 27 Abs. 1
-§ 28
-§ 35 Abs. 1
-§ 36
-§ 37 Abs. 1
-§ 38 Abs. 1
-§ 44
-§ 44a
-§ 45 Abs. 2
-§ 42 Abs. 1
-§ 2a Abs. 2
-§ 6 Abs. 2
-§ 31 Abs. 1
-§ 31 Abs. 3, b.
-§ 31 Abs. 3, c.
-§ 32
-§ 33 Abs. 1
-§ 33a
-Titel 5.4
-§ 34
-§ 41
-§ 43 Abs. 2
-§ 1 Abs. 2, d.
-§ 11 Abs. 2
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 21
-§ 26 Abs. 1
-§ 28 Abs. 1
-Titel 5.2
-§ 30
-§ 40
-§ 1 Abs. 2, b.
-§4
-§ 5 Abs. 1
-§ 6 Abs. 2
-§ 6 Abs. 2, a.
-§ 6 Abs. 2, b.
-§ 18a
-§ 24 Abs. 1
-§ 24 Abs. 3
-§ 25 Abs. 2
-
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 1999 253 und G 1999
-257
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2004 155
-G 2006 277
-G 2007 108
-G 2007 108
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2010 129
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2014 7
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-
-20
-Beschlussdatum
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-19.03.2018
-
-Nr. 945
-Inkrafttreten
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-
-Element
-§ 27 Abs. 2
-§ 31 Abs. 1, b.
-§ 31 Abs. 2
-§ 32 Abs. 1bis
-§ 35 Abs. 1
-§ 40 Abs. 2, c.
-§ 40 Abs. 2, d.
-§ 40 Abs. 3
-§ 40 Abs. 4
-§ 40a
-§ 45a
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Fundstelle G
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
-G 2018-035
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 01.02.1999 | 01.09.1999 | Erstfassung | K 1999 253 und G 1999 257 |
+| § 1 Abs. 2, b. | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 1 Abs. 2, d. | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| § 2a | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 155 |
+| § 2a Abs. 2 | 19.03.2007 | 01.01.2008 | eingefügt | G 2007 108 |
+| § 3 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 4 | 19.03.2018 | 01.07.2018 | aufgehoben | G 2018-035 |
+| § 4 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 5 Abs. 1 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 5 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 6 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 6 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 6 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 6 Abs. 2, a. | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 6 Abs. 2, b. | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 9 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 11 Abs. 2 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| § 12 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 13 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 15 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 17 | 17.06.2019 | 01.01.2020 | Titel geändert | G 2019-043 |
+| § 17 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 17 Abs. 1 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 17 Abs. 2 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 17 Abs. 3 | 17.06.2019 | 01.01.2020 | aufgehoben | G 2019-043 |
+| § 17a | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 17b | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § § 17c | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 18 Abs. 2 | 04.11.2013 | 01.03.2014 | eingefügt | G 2014 7 |
+| § 18 Abs. 3 | 04.11.2013 | 01.03.2014 | eingefügt | G 2014 7 |
+| § 18a | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 19 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 20 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 21 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| § 22 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 23 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 24 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 24 Abs. 1 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 24 Abs. 3 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 25 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 25 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 26 Abs. 1 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| Titel 5 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 27 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 27 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 28 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 28 Abs. 1 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| Titel 5.2 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| § 30 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| Titel 5.2a | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30a | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30b | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30c | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30d | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| Titel 5.3 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 31 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 31 Abs. 1, a. | 17.06.2019 | 01.01.2020 | aufgehoben | G 2019-043 |
+| § 31 Abs. 1, b. | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 31 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 31 Abs. 3, b. | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 31 Abs. 3, c. | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 32 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 32 | 17.06.2019 | 01.01.2020 | Titel geändert | G 2019-043 |
+| § 32 Abs. 1<sup>bis</sup> | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 32 Abs. 2 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 33 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 33a | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
+| § 33a | 17.06.2019 | 01.01.2020 | Titel geändert | G 2019-043 |
+| § 33a Abs. 2 | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| Titel 5.4 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 34 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 35 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 35 Abs. 1 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 36 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 155 |
+| § 37 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 38 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 40 | 04.11.2013 | 01.03.2014 | eingefügt | G 2014 7 |
+| § 40 Abs. 2, c. | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 40 Abs. 2, d. | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
+| § 40 Abs. 3 | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 40 Abs. 4 | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 40a | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 41 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 42 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 42 Abs. 1 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 42 Abs. 4 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 43 Abs. 2 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 43 Abs. 2<sup>bis</sup> | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
+| § 43 Abs. 3 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 44 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 44a | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 155 |
+| § 45 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 45a | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 01.02.1999 | 01.09.1999 | Erlass | Erstfassung | K 1999 253 und G 1999 257 |
+| 19.01.2004 | 01.04.2004 | § 2a | eingefügt | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 3 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 4 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 5 Abs. 2 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 6 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 9 Abs. 2 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 12 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 13 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 15 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 17 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 19 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 20 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 22 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 23 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 24 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 25 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 27 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 28 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 35 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 36 | aufgehoben | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 37 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 38 Abs. 1 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 44 | geändert | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 44a | eingefügt | G 2004 155 |
+| 19.01.2004 | 01.04.2004 | § 45 Abs. 2 | geändert | G 2004 155 |
+| 11.09.2006 | 01.01.2007 | § 42 Abs. 1 | geändert | G 2006 277 |
+| 19.03.2007 | 01.01.2008 | § 2a Abs. 2 | eingefügt | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 6 Abs. 2 | geändert | G 2007 108 |
+| 10.09.2007 | 01.01.2008 | § 31 Abs. 1 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 31 Abs. 3, b. | aufgehoben | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 31 Abs. 3, c. | aufgehoben | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 32 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 33 Abs. 1 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 33a | eingefügt | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | Titel 5.4 | aufgehoben | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 34 | aufgehoben | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 41 | aufgehoben | G 2007 342 |
+| 10.05.2010 | 01.01.2011 | § 43 Abs. 2 | geändert | G 2010 129 |
+| 04.11.2013 | 01.03.2014 | § 1 Abs. 2, d. | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 11 Abs. 2 | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 18 Abs. 2 | eingefügt | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 18 Abs. 3 | eingefügt | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 21 | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 26 Abs. 1 | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 28 Abs. 1 | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | Titel 5.2 | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 30 | geändert | G 2014 7 |
+| 04.11.2013 | 01.03.2014 | § 40 | eingefügt | G 2014 7 |
+| 19.03.2018 | 01.07.2018 | § 1 Abs. 2, b. | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 4 | aufgehoben | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 5 Abs. 1 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 6 Abs. 2 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 6 Abs. 2, a. | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 6 Abs. 2, b. | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 18a | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 24 Abs. 1 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 24 Abs. 3 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 25 Abs. 2 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 27 Abs. 2 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 31 Abs. 1, b. | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 31 Abs. 2 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 32 Abs. 1<sup>bis</sup> | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 35 Abs. 1 | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 40 Abs. 2, c. | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 40 Abs. 2, d. | geändert | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 40 Abs. 3 | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 40 Abs. 4 | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 40a | eingefügt | G 2018-035 |
+| 19.03.2018 | 01.07.2018 | § 45a | eingefügt | G 2018-035 |
+| 17.06.2019 | 01.01.2020 | § 17 | Titel geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17 Abs. 1 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17 Abs. 2 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17 Abs. 3 | aufgehoben | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17a | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17b | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § § 17c | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | Titel 5 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | Titel 5.2a | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30a | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30b | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30c | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30d | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | Titel 5.3 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 31 Abs. 1, a. | aufgehoben | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 32 | Titel geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 32 Abs. 2 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 33a | Titel geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 33a Abs. 2 | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 42 Abs. 1 | geändert | G 2019-043 |
+| 09.09.2019 | 01.01.2020 | § 42 Abs. 4 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 43 Abs. 2<sup>bis</sup> | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 43 Abs. 3 | geändert | G 2019-059 |
+
+[^1]: SR 921.0
+[^2]: GR 1997 1020
+[^3]: SR 921.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SR 700
+[^5]: SRL Nr. 730
+[^6]: SRL Nr. 735
+[^7]: SRL Nr. 755
+[^8]: SR 921.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^9]: SRL Nr. 760
+[^10]: SRL Nr. 755
+[^11]: SRL Nr. 709a
+[^12]: SRL Nr. 735
+[^13]: SRL Nr. 200
+[^14]: SR 210
+[^15]: SRL Nr. 725
+[^16]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^17]: SRL Nr. 735
+[^18]: SRL Nr. 755
+[^19]: SRL Nr. 758a
+[^20]: SRL Nr. 760
+[^21]: G XVII 475 (SRL Nr. 945)
+[^22]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^23]: Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund genehmigt am 5. Mai 1999.
+[^24]: Die Referendumsfrist lief am 7. April 1999 unbenützt ab (K 1999 905).
