@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50917/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/183053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Organisation des
 Verwaltungsgerichtes (VGV)
-Vom 5. Dezember 2008 (Stand 1. Januar 2018)
+Vom 5. Dezember 2008 (Stand 1. Januar 2020)
 
 Gestützt auf Art. 14 GOG1)
 vom Verwaltungsgericht erlassen am 5. Dezember 2008
@@ -23,8 +23,7 @@ Art. 1
 Vorsitz, Aufgaben
 1
 Das Gesamtgericht steht unter dem Vorsitz der Präsidentin oder des Präsidenten. Es
-a)
-nimmt die ihm durch das Gerichtsorganisationsgesetz 2) zugewiesenen Aufgaben wahr;
+a) * nimmt die ihm durch das Gerichtsorganisationsgesetz 2) zugewiesenen Aufgaben wahr;
 b)
 übt die Aufsicht über die Enteignungskommissionen aus3);
 c)
@@ -35,15 +34,14 @@ wählt die Gerichtskommissionen für die Dauer der Amtsperiode;
 e)
 genehmigt das Budget und die Rechnung des Verwaltungsgerichtes zu Handen
 des Grossen Rates;
-f)
-verabschiedet den Jahresbericht an den Grossen Rat5);
-g)
-stellt die gemäss Finanzhaushaltsrecht notwendigen Nachtragskreditanträge 6)
+f) * verabschiedet den Geschäftsbericht an den Grossen Rat 5);
+g) * stellt die gemäss Finanzhaushaltsrecht notwendigen Nachtragskreditanträge 6)
 an die Geschäftsprüfungskommission des Grossen Rates;
 h)
 stellt Stellenschaffungsanträge an den Grossen Rat;
-i)
-legt die Grundzüge der Besoldung der Aktuare ad hoc des Verwaltungsgerichts und sonstiger Entschädigungen in Absprache mit dem kantonalen Personalamt fest;
+i) * legt die Grundzüge der Besoldung der Aktuarinnen und Aktuare ad hoc des
+Verwaltungsgerichts und sonstiger Entschädigungen in Absprache mit dem
+kantonalen Personalamt fest;
 
 1)
 2)
@@ -53,11 +51,11 @@ legt die Grundzüge der Besoldung der Aktuare ad hoc des Verwaltungsgerichts und
 6)
 
 BR 173.000
-Vgl. Art. 14 GOG, BR 173.000
+Vgl. Art. 20 GOG, BR 173.000
 Vgl. Art. 21 EntG, BR 803.100
 Vgl. Art. 2 ff. EGzSSV, BR 370.300
-Vgl. Art. 59 Abs. 2 GOG, BR 173.000
-Vgl. Art. 23 FFG, BR 710.100
+Vgl. Art. 68 Abs. 2 GOG, BR 173.000
+Vgl. Art. 20 FHG, BR 710.100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -99,8 +97,7 @@ c)
 Fremdenpolizei;
 d)
 Gewerbepolizei;
-e)
-Grundbuch;
+e) * …
 f)
 Grundstückerwerb durch Personen im Ausland;
 g)
@@ -109,15 +106,16 @@ h)
 übrige Polizei;
 i)
 Personalrecht;
-j)
-Anwalts- und Notariatsrecht;
+j) * Notariatsrecht;
 k)
 Erziehung und Kultur;
 l)
 Strassenrecht;
 m) Submissionen, Wasserwirtschaft, öffentliche Dienste;
-n)
-öffentliche Sachen.
+n) * öffentliche Sachen;
+o) * Staatshaftung;
+p) * Öffentlichkeitsprinzip;
+q) * übriges Verwaltungsrecht.
 Art. 4
 2. Kammer
 1
@@ -126,20 +124,24 @@ a)
 Alters- und Hinterlassenenversicherung;
 b)
 Unfallversicherung;
-c)
-Arbeitslosenversicherung;
-d)
-berufliche Vorsorge;
-e)
-Ergänzungsleistungen, Erwerbsersatzordnung;
 2
 
 173.300
+c)
+d)
+e)
 f)
-g)
+g) *
+h) *
+i) *
 
+Arbeitslosenversicherung;
+berufliche Vorsorge;
+Ergänzungsleistungen, Erwerbsersatzordnung;
 Familienzulagen;
-Opferhilfe.
+Opferhilfe;
+Sozialhilfe;
+unentgeltliche Rechtspflege.
 
 Art. 5
 3. Kammer
@@ -151,12 +153,9 @@ b)
 Krankenversicherung;
 c)
 Militärversicherung;
-d)
-Gesundheitswesen;
-e)
-Sozialhilfe;
-f)
-unentgeltliche Prozessführung.
+d) * Gesundheitswesen.
+e) * …
+f) * …
 Art. 6
 4. Kammer
 1
@@ -173,13 +172,12 @@ e)
 direkte Bundessteuer;
 f)
 Kirchensteuer;
-g)
-Kurtaxen und Tourismusförderungsabgabe;
+g) * Gästetaxe, Beherbergungsabgabe und Tourismusförderungsabgabe;
 h)
 Enteignung;
 i) * amtliche Bewertung;
-j)
-Katastrophenhilfe, Feuerwehr, Zivilschutz.
+j) * Katastrophenhilfe, Feuerwehr, Zivilschutz;
+k) * Anwaltsrecht.
 Art. 7
 5. Kammer
 1
@@ -198,17 +196,17 @@ f)
 Waldrecht;
 g)
 Gebäude- und Elementarschaden;
-h)
-Landwirtschaft.
+h) * Landwirtschaft;
+i) * Strassen- und Wasserbau;
+j) * Grundbuch.
+3
+
+173.300
 Art. 8
 Zuweisung im Zweifelsfall
 1
 Kommen für die Behandlung einer Streitigkeit mehrere Kammern in Frage, bestimmen deren Vorsitzenden die zuständige Kammer im gegenseitigen Einvernehmen.
 Kommt keine Einigung zustande, wird die Zuweisung vom Gesamtgericht vorgenommen.
-
-3
-
-173.300
 Art. 9
 Zusammensetzung
 1
@@ -252,6 +250,9 @@ f)
 bei Fällen mit Parteivortritt Organisation der mündlichen Verhandlung unter
 Mithilfe der Kanzlei und Leitung derselben.
 
+4
+
+173.300
 3. Kommissionen
 Art. 12
 Arten
@@ -262,11 +263,7 @@ b)
 Publikationskommission;
 c)
 Informatikkommission.
-4
-
-173.300
 2
-
 Das Gesamtgericht kann andere ständige oder nicht ständige Kommissionen einsetzen.
 Art. 13 *
 
@@ -289,8 +286,8 @@ Sie vertritt das Gericht in allen Angelegenheiten, welche die Veröffentlichung 
 Art. 16
 Informatikkommission
 1
-Die Informatikkommission setzt sich aus einer Richterin oder einem Richter und
-zwei Aktuarinnen oder Aktuaren zusammen.
+Die Informatikkommission setzt sich aus einer Richterin oder einem Richter sowie
+je einer Person aus dem Aktuariat und aus der Kanzlei zusammen. *
 2
 Sie gewährleistet die Informatisierung des Gerichts. Sie bestimmt die Prioritäten
 und die Benutzungsregeln auf diesem Gebiet.
@@ -307,11 +304,15 @@ Geschäftstätigkeit. Ihr oder ihm obliegen insbesondere folgende Aufgaben: *
 a)
 Erledigung sämtlicher administrativer und personalrechtlicher Geschäfte unter
 Vorbehalt der Zuständigkeiten des Gesamtgerichts;
+
+5
+
+173.300
 b)
+
 Vorbereitung der dem Gesamtgericht und der Verwaltungskommission vorbehaltenen Geschäfte;
-c)
-Teilnahme an den Sitzungen des Grossen Rates zum Budget, zur Rechnung
-und zum Jahresbericht des Gerichts;
+c) * Teilnahme an den Sitzungen des Grossen Rates zum Budget, zur Rechnung
+und zum Geschäftsbericht des Gerichts;
 d)
 Verkehr mit den für das Verwaltungsgericht zuständigen grossrätlichen Kommissionen und Ämtern der kantonalen Verwaltung;
 e)
@@ -319,12 +320,7 @@ Verkehr mit den der Aufsicht des Verwaltungsgerichts unterliegenden Enteignungsk
 f)
 Verfassen von Vernehmlassungen zu Gesetzesvorlagen und Mitwirkung bei
 das Verwaltungsgericht betreffenden Justizvorlagen;
-
-5
-
-173.300
 g)
-
 laufende Überprüfung der durch die Kammern und die einzelnen Mitglieder
 zu bewältigenden Geschäftslast;
 h)
@@ -338,11 +334,12 @@ Besetzen der beiden halbjährlichen Praktikumsstellen;
 l)
 Gewährleistung der Kreditkontrolle und Verantwortung für eine sparsame und
 wirtschaftliche Kreditverwendung und ein zweckmässiges internes Kontrollsystem;
-m) Erstellung der Entwürfe für das Budget, die Jahresrechnung und des Jahresberichtes;
+m) * Erstellung der Entwürfe für das Budget, die Jahresrechnung und des Geschäftsberichts;
 n)
 Tätigung von Ausgaben im Rahmen des genehmigten Budgets und des kantonalen Finanzrechts.
 2
-Die Präsidentin oder der Präsident kann Aufgaben gemäss Absatz 1 der Vizepräsidentin oder dem Vizepräsidenten übertragen. *
+Die Präsidentin oder der Präsident kann Aufgaben gemäss Absatz 1 einer anderen
+Richterin oder einem anderen Richter übertragen. *
 Art. 18
 Entlastung
 1
@@ -352,8 +349,15 @@ Die Vizepräsidentin oder der Vizepräsident unterstützt die Präsidentin oder 
 Präsidenten bei der Erfüllung ihrer oder seiner Aufgaben und übernimmt ihre oder
 seine Stellvertretung. Im Stellvertretungsfall kommen ihr oder ihm die Prädisialaufgaben und –zuständigkeiten zu1).
 3
-Für besondere Aufgaben können auch die übrigen Richterinnen und Richter beige zogen werden.
+Für besondere Aufgaben können auch die übrigen Richterinnen und Richter beigezogen werden.
 
+1)
+
+6
+
+Vgl. Art. 17 dieser Verordnung
+
+173.300
 5. Aktuariat
 Art. 19
 Aufgaben
@@ -369,20 +373,13 @@ d)
 Betreuung der EDV in Zusammenarbeit mit dem Amt für Informatik;
 e)
 Übernahme weiterer, vom Präsidium zugewiesener Aufgaben.
-
-1)
-
-6
-
-Vgl. Art. 17 dieser Verordnung
-
-173.300
 Art. 20
 
 Besoldung
 1. Aktuarinnen und Aktuare
 1
-Die festangestellten Aktuarinnen und Aktuare werden in die Gehaltsklasse 24 gemäss kantonalem Personalgesetz1) eingereiht. *
+Die festangestellten Aktuarinnen und Aktuare werden maximal in die Gehaltsklasse
+24 gemäss kantonalem Personalgesetz2) eingereiht. *
 2
 Das Gesamtgericht legt zu Beginn des Arbeitsverhältnisses den Anfangslohn gemäss den Bestimmungen des kantonalen Personalrechts fest.
 3
@@ -410,23 +407,23 @@ Archivierung von Prozessakten;
 f)
 Erledigung weiterer administrativer Arbeiten im Zusammenhang mit dem Gerichtsbetrieb und dem Personalwesen auf Anweisung der Präsidentin oder des
 Präsidenten.
-Art. 23
-Leitung
-1
-Die Gerichtskanzlei steht unter der Leitung der Kanzleichefin oder des Kanzleichefs. Sie oder er ist verantwortlich für eine effiziente Organisation der Kanzlei, die
-Führung des Kanzleipersonals und sorgt für eine speditive Erledigung der anfallen den Arbeiten.
-Art. 24
-Aufsicht
-1
-Die Gerichtskanzlei steht unter der Aufsicht der Präsidentin oder des Präsidenten.
 
-1)
+2)
 
 BR 170.400
 
 7
 
 173.300
+Art. 23
+Leitung
+1
+Die Gerichtskanzlei steht unter der Leitung der Kanzleichefin oder des Kanzleichefs. Sie oder er ist verantwortlich für eine effiziente Organisation der Kanzlei, die
+Führung des Kanzleipersonals und sorgt für eine speditive Erledigung der anfallenden Arbeiten.
+Art. 24
+Aufsicht
+1
+Die Gerichtskanzlei steht unter der Aufsicht der Präsidentin oder des Präsidenten.
 Art. 25
 Besoldung
 1
@@ -445,7 +442,7 @@ zu seinem Kernbereich gehören, wie
 a)
 das Inkasso der Gerichtsgebühren3);
 b)
-für personalrechtliche Fragen und das Lohnwesen 4);
+für personalrechtliche Fragen und das Lohnwesen4);
 c)
 die Übertragung der Verantwortung für die EDV5);
 d)
@@ -455,15 +452,6 @@ Rechtspflege 7).
 2
 Das Verwaltungsgericht regelt mit den Amtsstellen die Entschädigung für deren
 Aufwand.
-
-8. Rechnungswesen
-Art. 27
-Budget und Jahresrechnung
-1
-Die Präsidentin oder der Präsident erstellt zusammen mit der Kanzleichefin oder
-dem Kanzleichef und der Finanzverwaltung den Entwurf für das Budget und die
-Jahresrechnung zu Handen der Verwaltungskommission beziehungsweise des
-Grossen Rates.
 
 1)
 2)
@@ -484,11 +472,19 @@ Hochbauamt
 Steuerverwaltung
 
 173.300
+8. Rechnungswesen
+Art. 27
+Budget und Jahresrechnung
+1
+Die Präsidentin oder der Präsident erstellt zusammen mit der Kanzleichefin oder
+dem Kanzleichef und der Finanzverwaltung den Entwurf für das Budget und die
+Jahresrechnung zu Handen der Verwaltungskommission beziehungsweise des
+Grossen Rates.
 Art. 28
 Kreditüberwachung
 1
 Die Präsidentin oder der Präsident überwacht zusammen mit der Kanzleichefin
-oder dem Kanzleichef die Budgetkredite und bereitet nötigenfalls rechtzeitig die erforderlichen Nachtragskreditanträge vor.
+oder dem Kanzleichef die Budgetkredite und bereitet nötigenfalls rechtzeitig die er forderlichen Nachtragskreditanträge vor.
 Art. 29
 Unterschriftenregelung
 1
@@ -509,7 +505,7 @@ In gleicher Weise nimmt das Gericht, soweit dies vorgeschrieben ist, die öffent
 Verkündung von Urteilen vor und orientiert über öffentliche Gerichtsverhandlungen.
 3
 Jährlich werden die wichtigsten Entscheide in der Praxis des Verwaltungsgerichts
-des Kantons Graubünden (PVG) in gedruckter Form veröffentlicht.
+des Kantons Graubünden (PVG) veröffentlicht. *
 
 10. Schlussbestimmung
 Art. 31
@@ -533,6 +529,34 @@ Beschluss
 09.04.2013
 09.04.2013
 26.09.2017
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
 
 10
 
@@ -547,6 +571,34 @@ Inkrafttreten
 01.05.2013
 01.05.2013
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -559,6 +611,34 @@ Art. 17 Abs. 2
 Art. 20 Abs. 1
 Art. 26 Abs. 1, e)
 Art. 6 Abs. 1, i)
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, g)
+Art. 1 Abs. 1, i)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, n)
+Art. 3 Abs. 1, o)
+Art. 3 Abs. 1, p)
+Art. 3 Abs. 1, q)
+Art. 4 Abs. 1, g)
+Art. 4 Abs. 1, h)
+Art. 4 Abs. 1, i)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
+Art. 6 Abs. 1, g)
+Art. 6 Abs. 1, j)
+Art. 6 Abs. 1, k)
+Art. 7 Abs. 1, h)
+Art. 7 Abs. 1, i)
+Art. 7 Abs. 1, j)
+Art. 16 Abs. 1
+Art. 17 Abs. 1, c)
+Art. 17 Abs. 1, m)
+Art. 17 Abs. 2
+Art. 20 Abs. 1
+Art. 30 Abs. 3
 
 Änderung
 Erstfassung
@@ -571,63 +651,258 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-035
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
 
 173.300
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, g)
+Art. 1 Abs. 1, i)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, n)
+Art. 3 Abs. 1, o)
+Art. 3 Abs. 1, p)
+Art. 3 Abs. 1, q)
+Art. 4 Abs. 1, g)
+Art. 4 Abs. 1, h)
+Art. 4 Abs. 1, i)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
+Art. 6 Abs. 1, g)
 Art. 6 Abs. 1, i)
+Art. 6 Abs. 1, j)
+Art. 6 Abs. 1, k)
+Art. 7 Abs. 1, h)
+Art. 7 Abs. 1, i)
+Art. 7 Abs. 1, j)
 Art. 12 Abs. 1, a)
 Art. 13
 Art. 14
+Art. 16 Abs. 1
 Art. 17 Abs. 1
+Art. 17 Abs. 1, c)
 Art. 17 Abs. 1, j)
+Art. 17 Abs. 1, m)
+Art. 17 Abs. 2
 Art. 17 Abs. 2
 Art. 20 Abs. 1
+Art. 20 Abs. 1
 Art. 26 Abs. 1, e)
+Art. 30 Abs. 3
 
 Beschluss
 05.12.2008
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
 26.09.2017
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
+21.02.2020
 09.04.2013
 09.04.2013
 09.04.2013
+21.02.2020
 09.04.2013
+21.02.2020
 09.04.2013
+21.02.2020
 09.04.2013
+21.02.2020
 09.04.2013
+21.02.2020
 09.04.2013
+21.02.2020
 
 Inkrafttreten
 01.01.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.05.2013
 01.05.2013
 01.05.2013
+01.01.2020
 01.05.2013
+01.01.2020
 01.05.2013
+01.01.2020
 01.05.2013
+01.01.2020
 01.05.2013
+01.01.2020
 01.05.2013
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
 aufgehoben
-aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
 2017-035
--
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
 
 11
