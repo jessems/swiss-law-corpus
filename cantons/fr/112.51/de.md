@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/32362/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/32364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 112.51
 Verordnung über die Namen der Gemeinden und deren
 Zugehörigkeit zu den Verwaltungsbezirken (NGBV)
-vom 24.11.2015 (Fassung in Kraft getreten am 01.01.2017)
+vom 24.11.2015 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 2 Abs. 2 der Verfassung des Kantons Freiburg vom
 16. Mai 2004;
-gestützt auf die Artikel 2 und 3 des Gesetzes vom 17. März 2015 zur Anpassung der freiburgischen Gesetzgebung an die Bundesgesetzgebung über
-Geoinformation;
-gestützt auf das Gesetz vom 11. Februar 1988 über die Zahl und den Umfang der Verwaltungsbezirke;
+gestützt auf die Artikel 2 und 3 des Gesetzes vom 17. März 2015 zur Anpassung der freiburgischen Gesetzgebung an die Bundesgesetzgebung über Geoinformation;
+gestützt auf das Gesetz vom 11. Februar 1988 über die Zahl und den Umfang
+der Verwaltungsbezirke;
 gestützt auf Artikel 7 des Gesetzes vom 25. September 1980 über die
 Gemeinden;
 gestützt auf die Artikel 4 und 10–19 der Bundesverordnung vom 21. Mai
@@ -38,23 +38,21 @@ Diese Verordnung:
 a) listet die freiburgischen Gemeinden auf und gibt an, zu welchem Verwaltungsbezirk sie gehören;
 b) regelt das Verfahren zur Änderung der Gemeindenamen;
 c) enthält in ihrem Anhang 1 das historisierte Gemeindeverzeichnis (Mutationen aufgrund von Gebietsveränderungen oder Namensänderungen).
-
-1
-
-112.51
-
-Namen der Gemeinden – V
-
 Art. 2
 Grundsätze
 1
 Die Schreibweise der Gemeindenamen richtet sich nach dem amtlichen
 Gemeindeverzeichnis der Schweiz (Bundesverzeichnis). Artikel 10 dieser
 Verordnung bleibt vorbehalten.
+1
+
+112.51
+
+Namen der Gemeinden – V
+
+Die Beifügungen zu Unterscheidungszwecken wie «(FR)» können in anderen Erlassen als dieser Verordnung weggelassen werden, wenn die Gefahr einer Verwechslung mit dem Namen einer anderen Schweizer Gemeinde ausgeschlossen erscheint.
 2
-Die Beifügungen zu Unterscheidungszwecken wie «(FR)» können in anderen Erlassen als dieser Verordnung weggelassen werden, wenn die Gefahr
-einer Verwechslung mit dem Namen einer anderen Schweizer Gemeinde
-ausgeschlossen erscheint.
+
 2
 
 Gemeinden nach Verwaltungsbezirk
@@ -62,10 +60,8 @@ Gemeinden nach Verwaltungsbezirk
 Art. 3
 Saanebezirk
 1
-Der Saanebezirk besteht aus folgenden dreissig Gemeinden:
-Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens, Corminbœuf, Corserey, Cottens (FR), Ependes (FR), Ferpicloz, Freiburg 1), Gibloux, Givisiez,
-Granges-Paccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Noréaz, Pierrafortscha, Ponthaux, Prez-vers-Noréaz, Senèdes, La
-Sonnaz, Treyvaux, Villarsel-sur-Marly, Villars-sur-Glâne.
+Der Saanebezirk besteht aus folgenden achtundzwanzig Gemeinden:
+Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens, Corminbœuf, Cottens (FR), Ependes (FR), Ferpicloz, Freiburg 1), Gibloux, Givisiez, GrangesPaccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Pierrafortscha, Ponthaux, Prez, Senèdes, La Sonnaz, Treyvaux, Villarsel-surMarly, Villars-sur-Glâne.
 Art. 4
 Sensebezirk
 1
@@ -78,15 +74,20 @@ Greyerzbezirk
 1
 Der Greyerzbezirk besteht aus folgenden fünfundzwanzig Gemeinden:
 Bas-Intyamon, Botterens, Broc, Bulle, Châtel-sur-Montsalvens, Corbières,
-Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon,
-Jaun, Marsens, Morlon, Le Pâquier (FR), Pont-en-Ogoz, Pont-la-Ville, Riaz,
-La Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
+Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon, Jaun,
+Marsens, Morlon, Le Pâquier (FR), Pont-en-Ogoz, Pont-la-Ville, Riaz, La
+Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
 Art. 6
 Seebezirk
 1
 Der Seebezirk besteht aus folgenden siebzehn Gemeinden:
 Courgevaux, Courtepin, Cressier (FR), Fräschels, Galmiz, Gempenach,
 Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, MontVully, Muntelier, Murten, Ried bei Kerzers, Ulmiz.
+Art. 7
+Glanebezirk
+1
+Der Glanebezirk besteht aus folgenden achtzehn Gemeinden:
+
 1)
 
 Anmerkung des Autors: Gebrauch gemäss Artikel 10 Abs. 1; im Bundesverzeichnis lautet der
@@ -98,13 +99,8 @@ Name «Fribourg».
 
 Namen der Gemeinden – V
 
-Art. 7
-Glanebezirk
-1
-Der Glanebezirk besteht aus folgenden neunzehn Gemeinden:
 Auboranges, Billens-Hennens, Chapelle (Glane), Le Châtelard, Châtonnaye,
-Ecublens (FR), La Folliaz, Grangettes, Massonnens, Mézières (FR), Montet
-(Glane), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Vil lorsonnens, Vuisternens-devant-Romont.
+Ecublens (FR), Grangettes, Massonnens, Mézières (FR), Montet (Glane), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz, Villorsonnens, Vuisternensdevant-Romont.
 Art. 8
 Broyebezirk
 1
@@ -124,8 +120,8 @@ sprachlichen Form der anderen Amtssprache (Exonyme)
 
 Art. 10
 1
-Folgende Gemeindenamen werden in der sprachlichen Form verwendet,
-die der Amtssprache des Kontexts entspricht:
+Folgende Gemeindenamen werden in der sprachlichen Form verwendet, die
+der Amtssprache des Kontexts entspricht:
 a) Fribourg und Morat auf Französisch;
 b) Freiburg und Murten auf Deutsch.
 2
@@ -142,12 +138,12 @@ Artikeln 13 und 14 GeoNV unterzogen werden, bevor der Text der Fusionsvereinbaru
 2
 Das Amt für Gemeinden eröffnet das Vorprüfungsverfahren aufgrund eines
 Gesuchs der am Projekt beteiligten Gemeinden oder eines Gesuchs ihrer Fusionsprojektleitung.
+
 3
 
 112.51
 
 Namen der Gemeinden – V
-3
 
 Die Stellungnahme der Nomenklaturkommission wird dem Gesuch an die
 Bundesbehörde beigelegt. In dringenden Fällen kann die Stellungnahme der
@@ -155,12 +151,16 @@ Nomenklaturkommission gleichzeitig mit dem Einreichen des Gesuchs um
 Vorprüfung angefordert werden.
 4
 Kommt keine Einigung zu einem in einem Fusionsvereinbarungsentwurf
-vorgeschlagenen Gemeindenamen zustande, so nimmt der Staatsrat Stellung; das Verfahren des Bundes bleibt vorbehalten.
+vorgeschlagenen Gemeindenamen zustande, so nimmt der Staatsrat Stellung;
+das Verfahren des Bundes bleibt vorbehalten.
+3
+
 Art. 12
 Schlussprüfung
 1
 Die Genehmigung der Fusionsvereinbarung durch den Grossen Rat gilt als
-Schlussprüfung des Namens der neuen Gemeinde. Das Verfahren des Bundes nach den Artikeln 15 und 16 GeoNV bleibt vorbehalten.
+Schlussprüfung des Namens der neuen Gemeinde. Das Verfahren des Bundes
+nach den Artikeln 15 und 16 GeoNV bleibt vorbehalten.
 Art. 13
 Weisungen
 1
@@ -174,20 +174,13 @@ Zusammenschluss
 Art. 14
 1
 Die Artikel 11–13 gelten sinngemäss für eine Gemeinde, die ihren Namen
-unabhängig von einem Zusammenschluss ändern möchte. Die kantonale
-Genehmigung gemäss Artikel 12 obliegt jedoch dem Staatsrat.
-6
-
-Zuständige Stelle
-
+unabhängig von einem Zusammenschluss ändern möchte. Die kantonale Genehmigung gemäss Artikel 12 obliegt jedoch dem Staatsrat.
+6 Zuständige Stelle
 Art. 15
 1
 Das Amt für Gemeinden ist die zuständige Stelle im Sinne der Artikel 13
 und 18 Bst. b und d GeoNV.
-7
-
-Schlussbestimmungen
-
+7 Schlussbestimmungen
 Art. 16
 Übergangsrecht für die Änderung von Gemeindenamen
 1
@@ -204,9 +197,7 @@ Namen der Gemeinden – V
 Art. 17
 Änderung bisherigen Rechts
 1
-Rechtserlasse, die den Namen einer bestehenden oder fusionierten
-Gemeinde verwenden, werden allenfalls zu einem späteren Zeitpunkt mit
-einem separaten Erlass angepasst.
+Rechtserlasse, die den Namen einer bestehenden oder fusionierten Gemeinde verwenden, werden allenfalls zu einem späteren Zeitpunkt mit einem separaten Erlass angepasst.
 Art. 18
 Wegfall der Veröffentlichung eines Verzeichnisses
 1
@@ -236,6 +227,9 @@ Beschluss
 31.10.2016
 31.10.2016
 31.10.2016
+27.08.2019
+27.08.2019
+27.08.2019
 
 Berührtes Element
 Erlass
@@ -244,11 +238,17 @@ Art. 4
 Art. 6
 Art. 8
 Anhang 1
+Art. 3 Abs. 1
+Art. 7 Abs. 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+Inhalt geändert
 geändert
 geändert
 Inhalt geändert
@@ -260,6 +260,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
 
 Quelle (ASF seit 2002)
 2015_119
@@ -268,30 +271,42 @@ Quelle (ASF seit 2002)
 2016_134
 2016_134
 2016_134
+2019_067
+2019_067
+2019_067
 
 Inkrafttreten
 01.01.2016
 01.01.2017
+01.01.2020
 01.01.2017
 01.01.2017
+01.01.2020
 01.01.2017
 01.01.2017
+01.01.2020
 
 Quelle (ASF seit 2002)
 2015_119
 2016_134
+2019_067
 2016_134
 2016_134
+2019_067
 2016_134
 2016_134
+2019_067
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 3
+Art. 3 Abs. 1
 Art. 4
 Art. 6
+Art. 7 Abs. 1
 Art. 8
+Anhang 1
 Anhang 1
 
 Änderungstyp
@@ -300,15 +315,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 
 Beschluss
 24.11.2015
 31.10.2016
+27.08.2019
 31.10.2016
 31.10.2016
+27.08.2019
 31.10.2016
 31.10.2016
+27.08.2019
 
 6
 
@@ -1472,8 +1493,8 @@ Wallenried
 Courtepin
 
 Châbles, Cheyres
-
-CheyresChâbles
+Corserey, Noréaz,
+Prez-vers-Noréaz
 
 Genehmigungserlass
 des Grossen Rats
@@ -1487,11 +1508,30 @@ Gesetz
 
 16.12.2015
 
+CheyresChâbles
+
 01.01.2017
 
 Gesetz
 
 16.12.2015
+
+Prez
+
+01.01.2020
+
+Dekret
+
+25.06.2019
+
+La Folliaz, VillazVillaz
+Saint-Pierre
+
+01.01.2020
+
+Dekret
+
+25.06.2019
 
 3. Mutationen aufgrund von Namensänderungen einer Gemeinde
 Datum des
