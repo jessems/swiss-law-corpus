@@ -5,2746 +5,1294 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Ordonnance du 30 avril 2014 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB)"
 short: "OB"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20190401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-273-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les banques et les caisses d’épargne
-
 952.02
+
+Ordonnance<br>sur les banques et les caisses d’épargne
 
 (Ordonnance sur les banques, OB)
-du 30 avril 2014 (Etat le 1er avril 2019)
+
+du 30 avril 2014 (Etat le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 8 novembre 1934 sur les banques (LB)1,
+
+vu la loi fédérale du 8 novembre 1934 sur les banques (LB)[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
-
-Art. 12
-
-Objet
+###### Art. 1[^2] Objet
 
 La présente ordonnance règle notamment:
-a.
 
-pour les banques et les personnes visées à l’art. 1b LB:
-1. l’octroi de l’autorisation d’exercer une activité,
-2. les exigences relatives à l’organisation,
-3. les prescriptions en matière d’établissement des comptes;
+- a.
+  pour les banques et les personnes visées à l’art. 1*b* LB:
+  - 1. l’octroi de l’autorisation d’exercer une activité,
+  - 2. les exigences relatives à l’organisation,
+  - 3. les prescriptions en matière d’établissement des comptes;
+- b.
+  pour les banques:
+  - 1. la garantie des dépôts,
+  - 2. le transfert et la liquidation des avoirs en déshérence;
+- c. pour les banques d’importance systémique: le plan d’urgence ainsi que l’amélioration de leur capacité d’assainissement et de liquidation.
 
-b.
+###### Art. 2 Banques (art. 1, al. 1, LB)
 
-pour les banques:
-1. la garantie des dépôts,
-2. le transfert et la liquidation des avoirs en déshérence;
+<sup>1</sup> ...[^3]
 
-c.
+<sup>2</sup>
 
-pour les banques d’importance systémique: le plan d’urgence ainsi que
-l’amélioration de leur capacité d’assainissement et de liquidation.
+L’Autorité fédérale de surveillance des marchés financiers (FINMA) classe les banques dans les catégories figurant à l’annexe 3 en fonction des critères suivants:
 
-Art. 2
+- a. total du bilan;
+- b. actifs sous gestion;
+- c. dépôts privilégiés;
+- d. fonds propres minimaux.[^4]
 
-Banques
-(art. 1, al. 1, LB)
+<sup>3</sup> Une banque est classée dans la catégorie dont elle remplit au moins trois des critères cités.[^5]
 
-1 …3
-2 L’Autorité fédérale de surveillance des marchés financiers (FINMA) classe les
+###### Art. 3 Non-banques (art. 1, al. 2, LB)
 
-banques dans les catégories figurant à l’annexe 3 en fonction des critères suivants:
-a.
+Ne sont pas considérés comme des banques ou des personnes visées à l’art. 1*b* LB[^6] les corporations et les établissements de droit public ainsi que les caisses dont ces corporations ou établissements garantissent intégralement les engagements, même s’ils acceptent des dépôts du public à titre professionnel.
 
-total du bilan;
+###### Art. 3a[^7] Sociétés du groupe significatives (art. 2<sup>bis</sup> LB)
 
-b.
+Les fonctions d’une société du groupe sont significatives pour les activités soumises à autorisation lorsqu’elles sont nécessaires à la poursuite de processus opérationnels importants, notamment dans la gestion des liquidités, la trésorerie, la gestion des risques, l’administration des données de base et la comptabilité, les ressources humaines, les technologies de l’information, la négociation et le règlement, ainsi que le droit et la compliance.
 
-actifs sous gestion;
+###### Art. 4 Domaine financier (art. 3c, al. 1, let. b, LB)
 
-c.
+<sup>1</sup>
 
-dépôts privilégiés;
+Est actif dans le domaine financier, quiconque:
 
-RO 2014 1269
-1
-RS 952.0
-2
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-3
-Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 5229).
+- a. fournit pour compte propre ou à titre d’intermédiaire des services financiers, en particulier pratique pour lui-même ou pour des tiers les opérations de crédit ou de dépôt, le négoce des valeurs mobilières, les opérations de placement de capitaux ou la gestion de fortune;
+- b. détient des participations qualifiées concernant principalement des sociétés actives dans le domaine financier (société holding), ou
+- c.[^8] est une société du groupe significative au sens de l’art. 3*a*.
 
-1
+<sup>2</sup> L’activité en qualité d’entreprise d’assurances (domaine des assurances) est assimilée à une activité dans le domaine financier si la présente ordonnance ou l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^9] ne prévoit pas de prescriptions dérogatoires pour ce type d’entreprise.
 
-952.02
-d.
+###### Art. 5 Dépôts du public (art. 1, al. 2, LB)
 
-Banques et caisses d’épargne
+<sup>1</sup> Sont considérés comme des dépôts du public tous les engagements envers les clients, à l’exception de ceux visés aux al. 2 et 3.
 
-fonds propres minimaux.4
+<sup>2</sup>
 
-3 Une banque est classée dans la catégorie dont elle remplit au moins trois des cri-
+Ne sont pas considérés comme des dépôts du public les fonds provenant:
 
-tères cités.5
-Art. 3
+- a. de banques suisses ou étrangères ou d’autres entreprises faisant l’objet d’une surveillance de l’État;
+- b. d’actionnaires ou d’associés du débiteur qui détiennent des participations qualifiées;
+- c. de personnes qui ont des liens économiques ou familiaux avec celles visées à la let. b;
+- d. d’investisseurs institutionnels dont la trésorerie est gérée à titre professionnel;
+- e. d’employés et de retraités d’une entreprise lorsque les fonds sont déposés auprès de celle-ci, ou
+- f.
+  de déposants auprès d’associations, de fondations ou de sociétés coopératives qui:
+  - 1. ne sont pas actives dans le domaine financier,
+  - 2. poursuivent un but idéal ou d’entraide mutuelle et utilisent les dépôts exclusivement à cette fin, et
+  - 3. détiennent ceux-ci pour une durée de six mois au minimum.
 
-Non-banques
-(art. 1, al. 2, LB)
+<sup>3</sup>
 
-Ne sont pas considérés comme des banques ou des personnes visées à l’art. 1b LB6
-les corporations et les établissements de droit public ainsi que les caisses dont ces
-corporations ou établissements garantissent intégralement les engagements, même
-s’ils acceptent des dépôts du public à titre professionnel.
-Art. 3a7
+Ne sont pas considérés comme des dépôts:
 
-Sociétés du groupe significatives
-(art. 2bis LB)
+- a. les fonds reçus en contrepartie d’un contrat de transfert de propriété ou de prestations de services, ou remis à titre de garantie;
+- b.[^10]
+  les emprunts par obligations et les autres obligations émises sous une forme standardisée et diffusées en grand nombre ou les droits ayant la même fonction (droits-valeurs), si au moment de l’offre les créanciers sont informés des éléments suivants sous l’une des formes prévues à l’art. 64, al. 3, de la loi fédérale du 15 juin 2018 sur les services financiers[^11]:
+  - 1. nom, siège et description succincte du but de l’émetteur,
+  - 2. taux d’intérêt, prix d’émission, délai de souscription, date de libération, durée et conditions de remboursement,
+  - 3. derniers comptes annuels et comptes consolidés avec le rapport de révision et, si le bilan remonte à plus de six mois, comptes intermédiaires de l’émetteur et du donneur de sûretés, pour autant qu’ils soient disponibles,
+  - 4. sûretés fournies,
+  - 5. représentation des obligataires, si les conditions de placement en prévoient une;
+- c.[^12]
+  les soldes en compte de clients auprès de négociants en valeurs mobilières ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients si:
+  - 1. aucun intérêt n’est versé sur les comptes, et
+  - 2. pour autant qu’il ne s’agisse pas de comptes clients de négociants en valeurs mobilières: l’exécution a lieu dans un délai de 60 jours;
+- d. les fonds dont l’acceptation est liée de manière indissoluble à un contrat d’assurance sur la vie, à la prévoyance professionnelle ou à d’autres formes reconnues de prévoyance au sens de l’art. 82 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^13];
+- e. les fonds de faible montant affectés à un moyen de paiement ou à un système de paiement, lorsqu’ils servent uniquement à l’acquisition future de biens ou de services et ne produisent pas d’intérêt;
+- f. les fonds dont le remboursement et la rémunération sont garantis par une banque (garantie du risque de défaillance).
 
-Les fonctions d’une société du groupe sont significatives pour les activités soumises
-à autorisation lorsqu’elles sont nécessaires à la poursuite de processus opérationnels
-importants, notamment dans la gestion des liquidités, la trésorerie, la gestion des
-risques, l’administration des données de base et la comptabilité, les ressources
-humaines, les technologies de l’information, la négociation et le règlement, ainsi que
-le droit et la compliance.
-Art. 4
+###### Art. 6[^14] Exercice d’une activité à titre professionnel
 
-Domaine financier
-(art. 3c, al. 1, let. b, LB)
+<sup>1</sup> Celui qui, sur une longue période, accepte plus de 20 dépôts du public ou fait appel au public pour obtenir des dépôts, même si le nombre de dépôts obtenus est inférieur à 20, agit à titre professionnel au sens de la LB.
 
-1 Est actif dans le domaine financier, quiconque:
+<sup>2</sup>
 
-a.
+Celui qui, sur une longue période, accepte plus de 20 dépôts du public ou fait appel au public pour obtenir des dépôts n’agit pas à titre professionnel au sens de la LB:
 
-fournit pour compte propre ou à titre d’intermédiaire des services financiers,
-en particulier pratique pour lui-même ou pour des tiers les opérations de crédit ou de dépôt, le négoce des valeurs mobilières, les opérations de placement de capitaux ou la gestion de fortune;
+- a. s’il accepte des dépôts du public d’un montant total de 1 million de francs au maximum;
+- b. s’il n’effectue pas d’opérations d’intérêts, et
+- c.
+  s’il informe les déposants, en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, avant que ceux-ci n’effectuent le dépôt:
+  - 1. qu’il n’est pas surveillé par la FINMA, et
+  - 2. que le dépôt n’est pas couvert par la garantie des dépôts.[^15]
 
-b.
+<sup>3</sup> ... [^16]
 
-détient des participations qualifiées concernant principalement des sociétés
-actives dans le domaine financier (société holding); ou
+<sup>4</sup> Celui qui dépasse le montant indiqué à l’al. 2, let. a, doit l’annoncer dans les 10 jours à la FINMA et lui présenter dans les 30 jours une demande d’autorisation conformément aux dispositions de la LB. Si le but de protection de la LB l’exige, la FINMA peut interdire au demandeur d’accepter d’autres dépôts du public jusqu’à ce qu’elle ait rendu sa décision.
 
-c.8 est une société du groupe significative au sens de l’art. 3a.
-2 L’activité en qualité d’entreprise d’assurances (domaine des assurances) est assimi-
+###### Art. 7 Publicité (art. 1, al. 2, 6a, al. 3, LB)
 
-lée à une activité dans le domaine financier si la présente ordonnance ou l’ordon-
+Celui qui a l’interdiction d’accepter des dépôts du public à titre professionnel ne peut, de quelque manière que ce soit, faire de la publicité à cet effet.
 
-4
-5
-6
+###### Art. 7a[^17] Obligation d’informer incombant aux personnes visées à l’art. 1b LB (art. 1b LB)
 
-7
-8
+<sup>1</sup>
 
-2
+Les personnes visées à l’art. 1*b* LB donnent à leurs clients des informations en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte:
 
-Introduit par le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Introduit par le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Nouvelle expression selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5229). Il a été tenu compte de cette mod. uniquement dans les
-disp. mentionnées au RO.
-Introduit par le ch. 11 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-Introduite par le ch. III de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO
-2018 5241).
+- a. sur les risques qui résultent de leur modèle d’affaires, de leurs services et des technologies qu’elles utilisent;
+- b. sur le fait que les dépôts du public ne sont pas couverts par la garantie des dépôts visée à la section 13 de la LB.
 
-952.02
+<sup>2</sup> L’information doit être donnée aux clients de manière à ce que ceux-ci aient suffisamment de temps pour la comprendre avant de conclure le contrat.
 
-O sur les banques
+<sup>3</sup> L’information concernant les risques visés à l’al. 1, let. a, et la non-application de la garantie des dépôts visée à l’al. 1, let. b, ne doit pas figurer uniquement dans les conditions générales.
 
-nance du 1er juin 2012 sur les fonds propres (OFR)9 ne prévoit pas de prescriptions
-dérogatoires pour ce type d’entreprise.
-Art. 5
+<sup>4</sup> Si les informations sont publiées par voie électronique, les personnes visées à l’art. 1*b*LB doivent veiller à ce que ces informations puissent en tout temps être consultées, téléchargées et stockées sur un support durable.
 
-Dépôts du public
-(art. 1, al. 2, LB)
+<sup>5</sup> Par support de données durable, on entend le papier ou tout autre support permettant de stocker des informations et de les reproduire à l’identique.
 
-1 Sont considérés comme des dépôts du public tous les engagements envers les
+# Chapitre 2 Autorisations
 
-clients, à l’exception de ceux visés aux al. 2 et 3.
-2 Ne sont pas considérés comme des dépôts du public les fonds provenant:
+## Section 1 Indications sur les personnes et les détenteurs de participations dans la demande d’autorisation et modification des faits[^18]
 
-a.
+###### Art. 8 Indications sur les personnes et les détenteurs de participations (art. 1b et 3, al. 2, let. c et c<sup>bis</sup>, al. 5 et 6, LB)[^19]
 
-de banques suisses ou étrangères ou d’autres entreprises faisant l’objet d’une
-surveillance de l’Etat;
+<sup>1</sup>
 
-b.
+Les demandes d’autorisation pour l’ouverture de nouvelles banques doivent contenir notamment les indications et documents suivants sur les personnes chargées d’administrer et de gérer la banque ou la personne visée à l’art. 1*b* LB au sens de l’art. 3, al. 2, let. c, LB, et sur les détenteurs de participations qualifiées au sens de l’art. 3, al. 2, let. c<sup>bis</sup>, LB:
 
-d’actionnaires ou d’associés du débiteur qui détiennent des participations
-qualifiées;
+- a.
+  pour les personnes physiques:
+  - 1. des informations sur la nationalité, sur le domicile, sur les participations qualifiées détenues dans d’autres entités et sur d’éventuelles procédures judiciaires et administratives pendantes,
+  - 2. un curriculum vitae signé par la personne concernée,
+  - 3. des références,
+  - 4. un extrait du casier judiciaire;
+- b.
+  pour les sociétés:
+  - 1. les statuts,
+  - 2. un extrait du registre du commerce ou une attestation analogue,
+  - 3. une description des activités, de la situation financière et, le cas échéant, de la structure du groupe,
+  - 4. des informations sur d’éventuelles procédures judiciaires et administratives, pendantes ou terminées.
 
-c.
+<sup>2</sup> Les actionnaires détenant des participations qualifiées doivent déclarer à la FINMA s’ils acquièrent la participation pour leur propre compte ou à titre fiduciaire pour le compte de tiers et s’ils ont accordé sur celle-ci des options ou autres droits de même nature.
 
-de personnes qui ont des liens économiques ou familiaux avec celles visées à
-la let. b;
+###### Art. 8a[^20] Modification des faits (art. 1b et 3, al. 1, 2 et 3, LB)
 
-d.
+<sup>1</sup> Les banques et les personnes visées à l’art. 1*b* LB signalent à la FINMA toute modification des faits déterminants pour l’octroi de l’autorisation.
 
-d’investisseurs institutionnels dont la trésorerie est gérée à titre professionnel;
+<sup>2</sup> En cas de modification significative, elles demandent l’autorisation de la FINMA avant de poursuivre leur activité.
 
-e.
+## Section 2 Organisation des banques[^21]
 
-d’employés et de retraités d’une entreprise lorsque les fonds sont déposés
-auprès de celle-ci; ou
+###### Art. 9 Champ d’activité (art. 3, al. 2, let. a, LB)
 
-f.
+<sup>1</sup> La banque doit définir de façon précise le champ et le rayon géographique de ses activités dans ses statuts, ses contrats de société ou ses règlements.
 
-de déposants auprès d’associations, de fondations ou de sociétés coopératives qui:
-1. ne sont pas actives dans le domaine financier,
-2. poursuivent un but idéal ou d’entraide mutuelle et utilisent les dépôts
-exclusivement à cette fin, et
-3. détiennent ceux-ci pour une durée de six mois au minimum.
+<sup>2</sup> Le champ d’activité et le rayon géographique d’activité doivent correspondre aux ressources financières et à l’organisation administrative de la banque.
 
-3 Ne sont pas considérés comme des dépôts:
+###### Art. 10 Direction effective (art. 3, al. 2, let. d, LB)
 
-a.
+La direction effective de la banque doit se situer en Suisse. Sont réservées les directives générales et les décisions relatives à la surveillance du groupe, lorsque la banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.
 
-les fonds reçus en contrepartie d’un contrat de transfert de propriété ou de
-prestations de services, ou remis à titre de garantie;
+###### Art. 11 Organes (art. 3, al. 2, let. a, LB)
 
-b.
+<sup>1</sup> Si la nature ou l’ampleur des opérations exige la création d’un organe responsable de la haute direction, de la surveillance et du contrôle, il se composera d’au moins trois membres.[^22]
 
-les emprunts par obligations et les autres obligations émises sous une forme
-standardisée et diffusées en grand nombre ou les droits ayant la même fonction (droits-valeurs), lorsque les créanciers sont informés de manière équivalente aux prescriptions prévues par l’art. 1156 du code des obligations
-(CO)10;
+<sup>2</sup> Aucun membre de l’organe responsable de la haute direction, de la surveillance et du contrôle d’une banque ne peut faire partie de l’organe responsable de la gestion.[^23]
 
-c.11 les soldes en compte de clients auprès de négociants en valeurs mobilières
-ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients si:
-1. aucun intérêt n’est versé sur les comptes, et
+<sup>3</sup> Dans certains cas, la FINMA peut accorder une exception à une banque en la subordonnant à certaines conditions.
 
-9
-10
-11
+###### Art. 12 Séparation des fonctions et gestion des risques (art. 3, al. 2, let. a, 3f et 3g LB)[^24]
 
-RS 952.03
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
-(RO 2017 3823).
+<sup>1</sup> La banque veille sur le plan interne à une séparation efficace des fonctions entre les crédits, le négoce, la gestion de fortune et l’exécution des transactions. La FINMA peut, si les circonstances le justifient, accorder des dérogations ou ordonner une séparation d’autres fonctions.
 
-3
+<sup>2</sup> La banque fixe, dans un règlement ou dans des directives internes, les principes de gestion des risques ainsi que les compétences et la procédure en matière d’octroi de l’autorisation d’effectuer des opérations à risques. Elle doit notamment déterminer, limiter et contrôler les risques de crédit, les risques de pertes, les risques liés au marché, à l’exécution des transactions et au manque de liquidités, les risques opérationnels et juridiques, ainsi que les risques susceptibles de ternir sa réputation.
 
-952.02
+<sup>2bis</sup> La banque veille, à l’échelon de chaque établissement comme à celui du groupe, à ne conclure de nouveaux contrats ou des modifications des contrats existants soumis à un droit ou à un for étranger que lorsque la contrepartie reconnaît un ajournement de la résiliation des contrats au sens de l’art. 30*a* LB.[^25]
 
-Banques et caisses d’épargne
+<sup>3</sup> La documentation interne de la banque concernant les décisions et la surveillance relatives aux affaires comportant des risques doit être conçue de façon à permettre à la société d’audit d’apprécier correctement les activités.
 
-2.
+<sup>4</sup> La banque veille à mettre en place un système de contrôle interne efficace. Elle institue notamment un organe interne de révision indépendant de l’organe responsable de la gestion.[^26] La FINMA peut, dans des cas dûment motivés, exempter une banque de l’obligation d’instituer un organe interne de révision.
 
-pour autant qu’il ne s’agisse pas de comptes clients de négociants en
-valeurs mobilières: l’exécution a lieu dans un délai de 60 jours;
+###### Art. 13 Obligation d’annoncer les participations qualifiées (art. 3, al. 5 et 6, LB)
 
-d.
+<sup>1</sup> La banque annonce l’état des participations qualifiées à la FINMA dans les 60 jours qui suivent la date de clôture des comptes annuels.
 
-les fonds dont l’acceptation est liée de manière indissoluble à un contrat
-d’assurance sur la vie, à la prévoyance professionnelle ou à d’autres formes
-reconnues de prévoyance au sens de l’art. 82 de la loi fédérale du 25 juin
-1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité12;
+<sup>2</sup> L’annonce contient des informations sur l’identité et les quotes-parts de tous les actionnaires détenant des participations qualifiées à la date de clôture ainsi que les éventuelles modifications par rapport à l’année précédente.
 
-e.
+<sup>3</sup> Les informations prévues à l’art. 8 doivent en outre être fournies en ce qui concerne les actionnaires qui n’ont pas été annoncés auparavant.
 
-les fonds de faible montant affectés à un moyen de paiement ou à un système de paiement, lorsqu’ils servent uniquement à l’acquisition future de
-biens ou de services et ne produisent pas d’intérêt;
+###### Art. 14 Banquiers privés (art. 3, al. 3, LB)
 
-f.
+Les banquiers privés sont tenus de consigner dans leur contrat de société ou dans un règlement les dispositions afférentes à l’organisation de leur établissement.
 
-les fonds dont le remboursement et la rémunération sont garantis par une
-banque (garantie du risque de défaillance).
+## Section 2a[^27] Organisation des personnes visées à l’art. 1b LB
 
-Art. 613
+###### Art. 14a Forme juridique, siège et administration effective (art. 1b et 3, al. 2, let. d, LB)
 
-Exercice d’une activité à titre professionnel
+<sup>1</sup>
 
-1 Celui qui, sur une longue période, accepte plus de 20 dépôts du public ou fait appel
+Les personnes visées à l’art. 1*b* LB doivent revêtir l’une des formes juridiques suivantes:
 
-au public pour obtenir des dépôts, même si le nombre de dépôts obtenus est inférieur
-à 20, agit à titre professionnel au sens de la LB.
-2 Celui qui, sur une longue période, accepte plus de 20 dépôts du public ou fait appel
+- a. société anonyme;
+- b. société en commandite par actions;
+- c. société à responsabilité limitée.
 
-au public pour obtenir des dépôts n’agit pas à titre professionnel au sens de la LB:
-a.
+<sup>2</sup> Elles doivent avoir leur siège et leur administration effective en Suisse.
 
-s’il accepte des dépôts du public d’un montant total de 1 million de francs au
-maximum;
+###### Art. 14b Champ d’activité (art. 1b, al. 3, let. a, et 3, al. 2, let. a, LB)
 
-b.
+<sup>1</sup> Les personnes visées à l’art. 1*b* LB doivent définir de façon précise le champ et le rayon géographique de leurs activités dans leurs statuts ou dans un règlement.
 
-s’il n’effectue pas d’opérations d’intérêts, et
+<sup>2</sup> Le champ d’activité et son rayon géographique doivent correspondre aux ressources financières et à l’organisation administrative de la personne.
 
-c.
+###### Art. 14c Gestion (art. 1b, al. 3, let. d, et 3, al. 2, let. d, LB)
 
-s’il informe les déposants, en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, avant que ceux-ci n’effectuent le
-dépôt:
-1. qu’il n’est pas surveillé par la FINMA, et
-2. que le dépôt n’est pas couvert par la garantie des dépôts.14
+<sup>1</sup> La direction effective d’une personne visée à l’art. 1*b* LB doit être en Suisse.
 
-3 … 15
-4 Celui qui dépasse le montant indiqué à l’al. 2, let. a, doit l’annoncer dans les 10
-jours à la FINMA et lui présenter dans les 30 jours une demande d’autorisation
-conformément aux dispositions de la LB. Si le but de protection de la LB l’exige, la
-FINMA peut interdire au demandeur d’accepter d’autres dépôts du public jusqu’à ce
-qu’elle ait rendu sa décision.
+<sup>2</sup> Les personnes chargées de la gestion ont leur domicile en un lieu qui leur permet d’exercer la gestion effective des activités.
 
-12
-13
-14
-15
+###### Art. 14d Organes (art. 1b et 3, al. 2, let. a, LB)
 
-4
+<sup>1</sup> Si la nature ou l’ampleur des activités d’une personne visée à l’art. 1*b*LB exige la création d’un organe responsable de la haute direction, de la surveillance et du contrôle, il se composera de trois membres au moins.
 
-RS 831.40
-Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
-(RO 2017 3823).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019
-(RO 2018 5229).
-Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er avr. 2019 (RO 2018 5229).
+<sup>2</sup> Un tiers au moins des membres de l’organe responsable de la haute direction, de la surveillance et du contrôle doivent être indépendants de la direction.
 
-952.02
+<sup>3</sup> Les personnes physiques ou morales qui détiennent au moins 10 % du capital ou des droits de vote dans une personne visée à l’art. 1*b*LB ou qui peuvent exercer de toute autre manière une influence notable sur la gestion de la personne visée à l’art. 1*b* LB (participation qualifiée) doivent jouir d’une bonne réputation et donner la garantie que leur influence n’est pas susceptible d’être exercée au détriment d’une gestion prudente et saine de la personne.
 
-O sur les banques
+<sup>4</sup> La FINMA peut accorder exceptionnellement et sous certaines conditions des dérogations aux exigences prévues aux al. 1 et 2.
 
-Art. 7
+###### Art. 14e Compliance et gestion des risques (art. 1b, al. 3, let. b, 3, al. 2, let. a, 3f et 3g LB)
 
-Publicité
-(art. 1, al. 2, 6a, al. 3, LB)
+<sup>1</sup> La personne visée à l’art. 1*b* LB garantit que les prescriptions légales et les prescriptions internes à l’entreprise sont respectées (*compliance*), veille à une identification, à une évaluation, à une gestion et à une surveillance efficaces des risques inhérents à son activité (gestion des risques) et instaure un système de contrôle interne efficace.
 
-Celui qui a l’interdiction d’accepter des dépôts du public à titre professionnel ne
-peut, de quelque manière que ce soit, faire de la publicité à cet effet.
-Art. 7a16
+<sup>2</sup> Elle définit dans des documents et directives internes la façon dont les exigences visées à l’al. 1 peuvent être remplies.
 
-Obligation d’informer incombant aux personnes visées à l’art. 1b LB
-(art. 1b LB)
+<sup>3</sup> Les services chargés de surveiller la *compliance* et de gérer les risques doivent être indépendants des activités génératrices de revenus.
 
-1 Les personnes visées à l’art. 1b LB donnent à leurs clients des informations en la
+<sup>4</sup> La personne visée à l’art. 1*b* LB peut recourir à des tiers pour la surveillance de la *compliance* et de la gestion des risques, pour autant que ceux-ci disposent des capacités, des connaissances, de l’expérience et des autorisations requises pour ces activités. Elle instruit et surveille attentivement ces tiers.
 
-forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte:
-a.
+<sup>5</sup>
 
-sur les risques qui résultent de leur modèle d’affaires, de leurs services et des
-technologies qu’elles utilisent;
+Dans certains cas particuliers, la FINMA peut assouplir les exigences énoncées à l’al. 3 si les personnes visées à l’art. 1*b* LB:
 
-b.
+- a. réalisent un produit brut inférieur à 1,5 million de francs;
+- b. démontrent que leur modèle d’affaires présente peu de risques.
 
-sur le fait que les dépôts du public ne sont pas couverts par la garantie des
-dépôts visée à la section 13 de la LB.
+###### Art. 14f Garde des dépôts du public (art. 1b, al. 3, let. b, LB)
 
-2 L’information doit être donnée aux clients de manière à ce que ceux-ci aient suffi-
+<sup>1</sup>
 
-samment de temps pour la comprendre avant de conclure le contrat.
-3 L’information concernant les risques visés à l’al. 1, let. a, et la non-application de
+Les personnes visées à l’art. 1*b* LB doivent:
 
-la garantie des dépôts visée à l’al. 1, let. b, ne doit pas figurer uniquement dans les
-conditions générales.
-4 Si les informations sont publiées par voie électronique, les personnes visées à
+- a. garder séparément de leurs fonds propres les dépôts du public qu’elles ont acceptés, ou
+- b. comptabiliser dans leurs livres ces dépôts de manière à ce qu’ils puissent être présentés en tout temps séparément de leurs fonds propres; dans ce cas, elles doivent se soumettre à un contrôle ordinaire au sens de l’art. 727 CO.
 
-l’art. 1b LB doivent veiller à ce que ces informations puissent en tout temps être
-consultées, téléchargées et stockées sur un support durable.
-5 Par support de données durable, on entend le papier ou tout autre support permet-
+<sup>2</sup>
 
-tant de stocker des informations et de les reproduire à l’identique.
+Les dépôts du public peuvent être gardés:
 
-Chapitre 2 Autorisations
-Section 1
-Indications sur les personnes et les détenteurs de participations
-dans la demande d’autorisation et modification des faits17
-Art. 8
+- a. en tant que dépôts à vue auprès d’une banque ou d’une personne visée à l’art. 1*b* LB;
+- b. en tant qu’actifs liquides de haute qualité de la catégorie 1, visés à l’art. 15*a* de l’ordonnance du 30 novembre 2012 sur les liquidités (OLiq)[^28].
 
-Indications sur les personnes et les détenteurs de participations
-(art. 1b et 3, al. 2, let. c et cbis, al. 5 et 6, LB)18
+<sup>3</sup> Ils doivent être gardés dans la monnaie dans laquelle les clients peuvent exercer leur droit au remboursement.
 
-1 Les demandes d’autorisation pour l’ouverture de nouvelles banques doivent conte-
+<sup>4</sup> Si elles sont considérées comme des dépôts du public, les valeurs patrimoniales cryptographiques doivent être gardées sous la forme dans laquelle elles ont été acceptées.
 
-nir notamment les indications et documents suivants sur les personnes chargées
-d’administrer et de gérer la banque ou la personne visée à l’art. 1b LB au sens de
-l’art. 3, al. 2, let. c, LB, et sur les détenteurs de participations qualifiées au sens de
-l’art. 3, al. 2, let. cbis, LB:
-16
-17
-18
+###### Art. 14g Conflits d’intérêts (art. 1b LB)
 
-Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
+<sup>1</sup> Les personnes visées à l’art. 1*b* LB prennent des mesures organisationnelles adéquates pour éviter les conflits d’intérêts qui pourraient survenir lors de la fourniture de services ou exclure les désavantages qui pourraient résulter de ces conflits pour les clients.
 
-5
+<sup>2</sup> Si un désavantage des clients ne peut être exclu, il doit leur être communiqué.
 
-952.02
+## Section 3 Exigences en matière de capital
 
-Banques et caisses d’épargne
+###### Art. 15 Capital minimum lors de la création d’une banque (art. 3, al. 2, let. b, LB)
 
-a.
+<sup>1</sup> Le capital minimum s’élève à 10 millions de francs. Il doit être entièrement libéré.
 
-pour les personnes physiques:
-1. des informations sur la nationalité, sur le domicile, sur les participations
-qualifiées détenues dans d’autres entités et sur d’éventuelles procédures
-judiciaires et administratives pendantes,
-2. un curriculum vitae signé par la personne concernée,
-3. des références,
-4. un extrait du casier judiciaire;
+<sup>2</sup> Lorsque la fondation a lieu par apports en nature, la valeur des actifs apportés et le montant des passifs repris doivent être vérifiés par une société d’audit agréée.
 
-b.
+###### Art. 16 Capital minimum en cas de transformation d’une entreprise en banque (art. 3, al. 2, let. b, LB)[^29]
 
-pour les sociétés:
-1. les statuts,
-2. un extrait du registre du commerce ou une attestation analogue,
-3. une description des activités, de la situation financière et, le cas
-échéant, de la structure du groupe,
-4. des informations sur d’éventuelles procédures judiciaires et administratives, pendantes ou terminées.
+<sup>1</sup> En cas de transformation d’une entreprise en banque, le capital entièrement libéré peut être inférieur à 10 millions de francs si le total des fonds propres de base durs selon l’art. 21 OFR[^30] atteint ce montant, compte tenu des corrections selon les art. 31 à 40 OFR. La FINMA statue dans chaque cas d’espèce.
 
-2 Les
+<sup>2</sup> L’art. 15, al. 2 s’applique par analogie aux apports en nature.
 
-actionnaires détenant des participations qualifiées doivent déclarer à la
-FINMA s’ils acquièrent la participation pour leur propre compte ou à titre fiduciaire
-pour le compte de tiers et s’ils ont accordé sur celle-ci des options ou autres droits de
-même nature.
-Art. 8a19
+###### Art. 17 Exceptions aux prescriptions en matière de capital minimum
 
-Modification des faits
-(art. 1b et 3, al. 1, 2 et 3, LB)
+Dans certains cas, la FINMA peut autoriser des exceptions aux prescriptions en matière de capital minimum figurant aux art. 15 et 16, notamment:
 
-1 Les banques et les personnes visées à l’art. 1b LB signalent à la FINMA toute
+- a. lorsqu’une banque est affiliée à un organisme central qui garantit ses engagements;
+- b. lorsque l’organisme central visé à la let. a et les banques affiliées respectent les prescriptions en matière de fonds propres et de répartition des risques sur une base consolidée, et
+- c. lorsque la direction de l’organisme central visé à la let. a peut donner des instructions obligatoires aux banques affiliées.
 
-modification des faits déterminants pour l’octroi de l’autorisation.
-2 En cas de modification significative, elles demandent l’autorisation de la FINMA
+###### Art. 17a[^31] Capital minimum des personnes visées à l’art. 1b LB (art. 1b, al. 3, let. c, et 3, al. 2, let. b, LB)
 
-avant de poursuivre leur activité.
+<sup>1</sup> Le capital minimum des personnes visées à l’art. 1*b* LB s’élève à 3 % des dépôts du public au sens de l’art. 5 que celles-ci acceptent, mais au moins à 300 000 francs. Il doit être entièrement libéré et maintenu en permanence. Il ne doit pas être prêté aux détenteurs de participations qualifiées ou aux personnes physiques ou morales qui leur sont proches, ni être investi dans des participations que ces détenteurs ou personnes détiennent à titre majoritaire.
 
-Section 2
+<sup>2</sup> La FINMA arrête les modalités et peut, dans certains cas particuliers, soumettre le capital minimum à des exigences plus élevées, si cela est nécessaire au vu des risques liés aux activités concernées.
 
-Organisation des banques20
+<sup>3</sup> Les dispositions de l’OFR[^32] et de l’OLiq[^33] ne s’appliquent pas aux personnes visées à l’art. 1*b* LB.
 
-Art. 9
+## Section 4 Situations transfrontières
 
-Champ d’activité
-(art. 3, al. 2, let. a, LB)
+###### Art. 18 Autorisation complémentaire (art. 3<sup>ter</sup> LB)
 
-1 La banque doit définir de façon précise le champ et le rayon géographique de ses
+Les demandes d’autorisation complémentaire en tant que banque ou personne visée à l’art. 1*b* LB en mains étrangères selon l’art. 3<sup>ter</sup> LB doivent contenir les indications figurant à l’art. 8.
 
-activités dans ses statuts, ses contrats de société ou ses règlements.
-2 Le champ d’activité et le rayon géographique d’activité doivent correspondre aux
+###### Art. 19 Réciprocité dans le cas des établissements en mains étrangères (art. 3<sup>bis</sup>, al. 1, let. a, LB)
 
-ressources financières et à l’organisation administrative de la banque.
+<sup>1</sup>
 
-19
-20
+La réciprocité est assurée en particulier lorsque:
 
-6
+- a. des personnes ayant leur siège ou leur domicile en Suisse sont à même d’ouvrir des banques dans l’État étranger, qu’il s’agisse de sociétés autonomes, de succursales ou d’agences;
+- b. les banques ou les personnes visées à l’art. 1*b* LB ainsi ouvertes dans l’État étranger ne sont pas soumises dans leur activité à des dispositions nettement plus restrictives que celles qui s’appliquent aux banques étrangères établies en Suisse.
 
-Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
+<sup>2</sup> En cas de représentation permanente d’une banque étrangère selon l’art. 3<sup>bis</sup>, al. 1, LB, la réciprocité est également assurée lorsque des banques suisses peuvent ouvrir dans l’État étranger des représentations permanentes assumant des fonctions identiques.
 
-952.02
+###### Art. 20 Communication relative au début de l’activité à l’étranger (art. 3, al. 7, LB)
 
-O sur les banques
+<sup>1</sup>
 
-Art. 10
+La communication que la banque ou la personne visée à l’art. 1*b* LB doit adresser à la FINMA avant d’être active à l’étranger doit contenir toutes les informations et la documentation nécessaires à l’appréciation de cette activité, notamment:
 
-Direction effective
-(art. 3, al. 2, let. d, LB)
+- a. un programme d’activités décrivant en particulier le type d’opérations envisagées et la structure de l’organisation;
+- b. l’adresse de l’établissement à l’étranger;
+- c. le nom des personnes chargées de l’administration et de la gestion;
+- d. la société d’audit;
+- e. l’autorité chargée de la surveillance dans le pays d’accueil.
 
-La direction effective de la banque doit se situer en Suisse. Sont réservées les directives générales et les décisions relatives à la surveillance du groupe, lorsque la
-banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.
+<sup>2</sup> La banque ou la personne visée à l’art. 1*b* LB doit communiquer également la cessation ou toute modification notable de l’activité ainsi que tout changement de société d’audit ou d’autorité de surveillance.
 
-Art. 11
+# Chapitre 3 Groupes et conglomérats financiers
 
-Organes
-(art. 3, al. 2, let. a, LB)
+###### Art. 21 Unité économique et devoir de prêter assistance (art. 3c, al. 1, let. c, LB)
 
-1 Si la nature ou l’ampleur des opérations exige la création d’un organe responsable
+<sup>1</sup> Des entreprises forment une unité économique lorsque l’une de celles-ci détient de manière directe ou indirecte plus de la moitié des voix ou du capital des autres entreprises ou les domine d’une autre manière.
 
-de la haute direction, de la surveillance et du contrôle, il se composera d’au moins
-trois membres.21
-2 Aucun membre de l’organe responsable de la haute direction, de la surveillance et
+<sup>2</sup>
 
-du contrôle d’une banque ne peut faire partie de l’organe responsable de la gestion.22
-3 Dans certains cas, la FINMA peut accorder une exception à une banque en la
+Un devoir de prêter assistance peut résulter en particulier:
 
-subordonnant à certaines conditions.
-Art. 12
+- a. de l’interdépendance des ressources financières ou en personnel;
+- b. de l’utilisation d’une raison sociale commune;
+- c. d’une présence uniforme sur le marché;
+- d. des lettres de patronage.
 
-Séparation des fonctions et gestion des risques
-(art. 3, al. 2, let. a, 3f et 3g LB)23
+###### Art. 22 Sociétés du groupe (art. 3c, al. 1, let. c, LB)
 
-1 La banque veille sur le plan interne à une séparation efficace des fonctions entre
-les crédits, le négoce, la gestion de fortune et l’exécution des transactions. La
-FINMA peut, si les circonstances le justifient, accorder des dérogations ou ordonner
-une séparation d’autres fonctions.
-2 La banque fixe, dans un règlement ou dans des directives internes, les principes de
+On entend par sociétés du groupe les entreprises liées par une unité économique ou un devoir de prêter assistance.
 
-gestion des risques ainsi que les compétences et la procédure en matière d’octroi de
-l’autorisation d’effectuer des opérations à risques. Elle doit notamment déterminer,
-limiter et contrôler les risques de crédit, les risques de pertes, les risques liés au
-marché, à l’exécution des transactions et au manque de liquidités, les risques opérationnels et juridiques, ainsi que les risques susceptibles de ternir sa réputation.
-2bis La banque veille, à l’échelon de chaque établissement comme à celui du groupe,
-à ne conclure de nouveaux contrats ou des modifications des contrats existants
-soumis à un droit ou à un for étranger que lorsque la contrepartie reconnaît un ajournement de la résiliation des contrats au sens de l’art. 30a LB.24
+###### Art. 23 Étendue de la surveillance des groupes et des conglomérats (art. 3e LB)
 
-21
-22
-23
+<sup>1</sup> La surveillance d’un groupe par la FINMA englobe toutes les sociétés du groupe financier qui sont actives dans le domaine financier au sens de l’art. 4, al. 1. La surveillance des conglomérats englobe de surcroît les sociétés du groupe dont l’activité en qualité d’entreprise d’assurances est assimilée à une activité dans le domaine financier au sens de l’art. 4, al. 2.
 
-24
+<sup>2</sup> La FINMA peut, pour de justes motifs, exclure du champ de la surveillance consolidée des sociétés du groupe actives dans le domaine financier ou déclarer que cette surveillance ne leur est que partiellement applicable, notamment lorsqu’une société du groupe n’est pas significative pour la surveillance consolidée.
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-Nouvelle teneur du renvoi selon le ch. 11 de l’annexe 1 à l’O du 25 nov. 2015 sur
-l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016
-(RO 2015 5413).
-Introduit par le ch. 11 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+<sup>3</sup> Elle peut soumettre intégralement ou partiellement à la surveillance consolidée une entreprise active dans le domaine financier qui est dominée, conjointement avec des tiers, par un groupe financier ou un conglomérat financier qu’elle surveille.
 
-7
+###### Art. 24 Contenu de la surveillance consolidée (art. 3g LB)
 
-952.02
+<sup>1</sup>
 
-Banques et caisses d’épargne
+Dans le cadre de la surveillance consolidée, la FINMA examine notamment si le groupe:
 
-3 La documentation interne de la banque concernant les décisions et la surveillance
+- a. est organisé de manière appropriée;
+- b. dispose d’un système de contrôle interne approprié;
+- c. détermine, limite et surveille de manière appropriée les risques découlant de ses activités;
+- d. est dirigé par des personnes qui donnent toutes les garanties d’une activité irréprochable;
+- e.[^34] respecte la séparation entre le personnel de l’organe responsable de la gestion et celui de l’organe responsable de la haute direction, de la surveillance et du contrôle selon l’art. 11;
+- f. respecte les prescriptions en matière de fonds propres et de répartition des risques;
+- g. dispose des liquidités appropriées;
+- h. applique de manière correcte les prescriptions en matière d’établissement des comptes;
+- i. dispose d’une société d’audit reconnue, indépendante et compétente.
 
-relatives aux affaires comportant des risques doit être conçue de façon à permettre à
-la société d’audit d’apprécier correctement les activités.
-4 La banque veille à mettre en place un système de contrôle interne efficace. Elle
+<sup>2</sup> La FINMA peut déroger à l’al. 1 en ce qui concerne les conglomérats financiers afin de tenir compte des particularités des activités dans le domaine des assurances.
 
-institue notamment un organe interne de révision indépendant de l’organe responsable de la gestion.25 La FINMA peut, dans des cas dûment motivés, exempter une
-banque de l’obligation d’instituer un organe interne de révision.
-Art. 13
+###### Art. 24a[^35] Personnes visées à l’art. 1b LB (art. 1b LB)
 
-Obligation d’annoncer les participations qualifiées
-(art. 3, al. 5 et 6, LB)
+<sup>1</sup> Si plusieurs personnes visées à l’art. 1*b* LB forment un groupe au sens de l’art. 22, le plafond de 100 millions de francs fixé à l’art. 1*b* LB pour les dépôts du public est calculé à l’échelle du groupe.
 
-1 La
+<sup>2</sup> La FINMA peut exclure de la perspective consolidée certaines personnes visées à l’art. 1*b* LB lorsque celles-ci sont manifestement indépendantes des autres sociétés du groupe.
 
-banque annonce l’état des participations qualifiées à la FINMA dans les
-60 jours qui suivent la date de clôture des comptes annuels.
+<sup>3</sup> Il y a notamment indépendance lorsque les modèles d’affaires ou les objectifs opérationnels sont sensiblement différents.
 
-2 L’annonce contient des informations sur l’identité et les quotes-parts de tous les
+# Chapitre 4 Établissement des comptes
 
-actionnaires détenant des participations qualifiées à la date de clôture ainsi que les
-éventuelles modifications par rapport à l’année précédente.
-3 Les informations prévues à l’art. 8 doivent en outre être fournies en ce qui con-
+## Section 1 Comptes individuels
 
-cerne les actionnaires qui n’ont pas été annoncés auparavant.
-Art. 14
+###### Art. 25 Comptes annuels (art. 6, al. 1, let. a, 6b, al. 1 et 3, LB)
 
-Banquiers privés
-(art. 3, al. 3, LB)
+<sup>1</sup>
 
-Les banquiers privés sont tenus de consigner dans leur contrat de société ou dans un
-règlement les dispositions afférentes à l’organisation de leur établissement.
+La banque établit des comptes annuels. Dans ces comptes, elle présente sa situation économique de façon:
 
-Section 2a26 Organisation des personnes visées à l’art. 1b LB
-Art. 14a
+- a. à permettre à des tiers de s’en faire une opinion fondée (comptes individuels statutaires avec présentation fiable), ou
+- b. à en refléter l’état réel selon le principe de l’image fidèle (comptes individuels statutaires conformes au principe de l’image fidèle).
 
-Forme juridique, siège et administration effective
-(art. 1b et 3, al. 2, let. d, LB)
+<sup>2</sup>
 
-1 Les personnes visées à l’art. 1b LB doivent revêtir l’une des formes juridiques
+Dans les comptes individuels statutaires établis selon le principe de l’image fidèle, les dispositions du CO[^36] relatives aux objets suivants ne s’appliquent pas:
 
-suivantes:
-a.
+- a. l’enregistrement d’amortissements et de corrections de valeur supplémentaires ainsi que la renonciation à dissoudre des amortissements et des corrections de valeur qui ne sont plus justifiés (art. 960*a*, al. 4, CO);
+- b. la constitution de provisions au titre de mesures prises pour la remise en état des immobilisations corporelles et pour assurer la prospérité de l’entreprise à long terme (art. 960*e*, al. 3, ch. 2 et 4, CO);
+- c. la dissolution de provisions qui ne se justifient plus (art. 960*e*, al. 4, CO).
 
-société anonyme;
+<sup>3</sup> Les comptes annuels se composent du bilan, du compte de résultat, de l’état des capitaux propres, du tableau des flux de trésorerie et de l’annexe. Les banques qui établissent des comptes individuels statutaires avec présentation fiable sont libérées de l’obligation d’établir un tableau des flux de trésorerie.
 
-b.
+<sup>4</sup>
 
-société en commandite par actions;
+L’art. 962, al. 1, ch. 2, CO ne s’applique pas aux sociétés coopératives:
 
-c.
+- a. si la société coopérative est affiliée à une organisation centrale qui garantit ses engagements;
+- b. si l’organisation centrale mentionnée à la let. a établit et publie des comptes consolidés, selon les art. 33 à 41 ou selon un standard comptable international reconnu par la FINMA, qui intègrent toutes les sociétés coopératives affiliées, et
+- c. si les titres de participation ne sont pas cotés en bourse.
 
-société à responsabilité limitée.
+<sup>5</sup> Les personnes mentionnées à l’art. 962, al. 2, CO peuvent exiger des comptes annuels selon le principe de l’image fidèle en l’absence de comptes consolidés établis par la banque selon les art. 33 à 41 ou selon un standard comptable international reconnu par la FINMA.
 
-2 Elles doivent avoir leur siège et leur administration effective en Suisse.
+###### Art. 26 Règles fondamentales et principes (art. 6, al. 3, 6b, al. 1, LB)
 
-25
-26
+<sup>1</sup> Les règles fondamentales relatives à l’établissement des comptes annuels sont le principe de continuité de l’exploitation (art. 958*a* CO[^37]) ainsi que la délimitation périodique et le rattachement des charges aux produits (art. 958*b*, al. 1, CO).
 
-8
+<sup>2</sup>
 
-Nouvelle teneur de la phrase selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5229).
-Introduite par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
+Les comptes annuels se fondent en particulier sur les principes suivants:
 
-952.02
+- a. la saisie régulière des opérations;
+- b. la clarté et l’intelligibilité;
+- c. l’intégralité;
+- d. la fiabilité;
+- e. l’importance relative des données;
+- f. la prudence;
+- g. la permanence de la présentation et des méthodes d’évaluation;
+- h. l’interdiction de la compensation entre les actifs et les passifs et entre les charges et les produits;
+- i. l’aspect économique.
 
-O sur les banques
+###### Art. 27 Évaluation et enregistrement (art. 6, al. 3, 6b, al. 1 et 3, LB)
 
-Art. 14b
+<sup>1</sup> Les actifs sont en règle générale portés au bilan à leur coût d’acquisition, déduction faite des amortissements ou des corrections de valeur, et les engagements à leur valeur nominale. La FINMA détermine les postes du bilan qui sont inscrits d’une autre manière. Les réserves de fluctuation selon l’art. 960*b*, al. 2, CO[^38] ne sont pas autorisées.
 
-Champ d’activité
-(art. 1b, al. 3, let. a, et 3, al. 2, let. a, LB)
+<sup>2</sup> Les actifs, les engagements et les opérations hors bilan sont en règle générale évalués individuellement s’ils sont importants et qu’en raison de leur similitude ils ne sont habituellement pas regroupés. Dans tous les cas, les participations, les immobilisations corporelles et les valeurs immatérielles font l’objet d’une évaluation individuelle.
 
-1 Les personnes visées à l’art. 1b LB doivent définir de façon précise le champ et le
-
-rayon géographique de leurs activités dans leurs statuts ou dans un règlement.
-2 Le champ d’activité et son rayon géographique doivent correspondre aux res-
-
-sources financières et à l’organisation administrative de la personne.
-Art. 14c
-
-Gestion
-(art. 1b, al. 3, let. d, et 3, al. 2, let. d, LB)
-
-1 La direction effective d’une personne visée à l’art. 1b LB doit être en Suisse.
-2 Les personnes chargées de la gestion ont leur domicile en un lieu qui leur permet
-
-d’exercer la gestion effective des activités.
-Art. 14d
-
-Organes
-(art. 1b et 3, al. 2, let. a, LB)
-
-1 Si la nature ou l’ampleur des activités d’une personne visée à l’art. 1b LB exige la
-création d’un organe responsable de la haute direction, de la surveillance et du
-contrôle, il se composera de trois membres au moins.
-2 Un tiers au moins des membres de l’organe responsable de la haute direction, de la
-
-surveillance et du contrôle doivent être indépendants de la direction.
-3 Les personnes physiques ou morales qui détiennent au moins 10 % du capital ou
-
-des droits de vote dans une personne visée à l’art. 1b LB ou qui peuvent exercer de
-toute autre manière une influence notable sur la gestion de la personne visée à
-l’art. 1b LB (participation qualifiée) doivent jouir d’une bonne réputation et donner
-la garantie que leur influence n’est pas susceptible d’être exercée au détriment d’une
-gestion prudente et saine de la personne.
-4 La
-
-FINMA peut accorder exceptionnellement et sous certaines conditions des
-dérogations aux exigences prévues aux al. 1 et 2.
-Art. 14e
-
-Compliance et gestion des risques
-(art. 1b, al. 3, let. b, 3, al. 2, let. a, 3f et 3g LB)
-
-1 La personne visée à l’art. 1b LB garantit que les prescriptions légales et les prescriptions internes à l’entreprise sont respectées (compliance), veille à une identification, à une évaluation, à une gestion et à une surveillance efficaces des risques
-inhérents à son activité (gestion des risques) et instaure un système de contrôle
-interne efficace.
-2 Elle définit dans des documents et directives internes la façon dont les exigences
-
-visées à l’al. 1 peuvent être remplies.
-3 Les services chargés de surveiller la compliance et de gérer les risques doivent être
-
-indépendants des activités génératrices de revenus.
-4 La personne visée à l’art. 1b LB peut recourir à des tiers pour la surveillance de la
-
-compliance et de la gestion des risques, pour autant que ceux-ci disposent des capa9
-
-952.02
-
-Banques et caisses d’épargne
-
-cités, des connaissances, de l’expérience et des autorisations requises pour ces
-activités. Elle instruit et surveille attentivement ces tiers.
-5 Dans certains cas particuliers, la FINMA peut assouplir les exigences énoncées à
-
-l’al. 3 si les personnes visées à l’art. 1b LB:
-a.
-
-réalisent un produit brut inférieur à 1,5 million de francs;
-
-b.
-
-démontrent que leur modèle d’affaires présente peu de risques.
-
-Art. 14f
-
-Garde des dépôts du public
-(art. 1b, al. 3, let. b, LB)
-
-1 Les personnes visées à l’art. 1b LB doivent:
-
-a.
-
-garder séparément de leurs fonds propres les dépôts du public qu’elles ont
-acceptés, ou
-
-b.
-
-comptabiliser dans leurs livres ces dépôts de manière à ce qu’ils puissent
-être présentés en tout temps séparément de leurs fonds propres; dans ce cas,
-elles doivent se soumettre à un contrôle ordinaire au sens de l’art. 727 CO.
-
-2 Les dépôts du public peuvent être gardés:
-
-a.
-
-en tant que dépôts à vue auprès d’une banque ou d’une personne visée à
-l’art. 1b LB;
-
-b.
-
-en tant qu’actifs liquides de haute qualité de la catégorie 1, visés à l’art. 15a
-de l’ordonnance du 30 novembre 2012 sur les liquidités (OLiq)27.
-
-3 Ils doivent être gardés dans la monnaie dans laquelle les clients peuvent exercer
-
-leur droit au remboursement.
-4 Si elles sont considérées comme des dépôts du public, les valeurs patrimoniales
-
-cryptographiques doivent être gardées sous la forme dans laquelle elles ont été
-acceptées.
-Art. 14g
-
-Conflits d’intérêts
-(art. 1b LB)
-
-1 Les personnes visées à l’art. 1b LB prennent des mesures organisationnelles adé-
-
-quates pour éviter les conflits d’intérêts qui pourraient survenir lors de la fourniture
-de services ou exclure les désavantages qui pourraient résulter de ces conflits pour
-les clients.
-2 Si un désavantage des clients ne peut être exclu, il doit leur être communiqué.
-
-27
-
-10
-
-RS 952.06
-
-952.02
-
-O sur les banques
-
-Section 3
-
-Exigences en matière de capital
-
-Art. 15
-
-Capital minimum lors de la création d’une banque
-(art. 3, al. 2, let. b, LB)
-
-1 Le capital minimum s’élève à 10 millions de francs. Il doit être entièrement libéré.
-2 Lorsque la fondation a lieu par apports en nature, la valeur des actifs apportés et le
-
-montant des passifs repris doivent être vérifiés par une société d’audit agréée.
-Art. 16
-
-Capital minimum en cas de transformation d’une entreprise
-en banque
-(art. 3, al. 2, let. b, LB)28
-
-1 En cas de transformation d’une entreprise en banque, le capital entièrement libéré
-
-peut être inférieur à 10 millions de francs si le total des fonds propres de base durs
-selon l’art. 21 OFR29 atteint ce montant, compte tenu des corrections selon les
-art. 31 à 40 OFR. La FINMA statue dans chaque cas d’espèce.
-2 L’art. 15, al. 2 s’applique par analogie aux apports en nature.
-
-Art. 17
-
-Exceptions aux prescriptions en matière de capital minimum
-
-Dans certains cas, la FINMA peut autoriser des exceptions aux prescriptions en
-matière de capital minimum figurant aux art. 15 et 16, notamment:
-a.
-
-lorsqu’une banque est affiliée à un organisme central qui garantit ses engagements;
-
-b.
-
-lorsque l’organisme central visé à la let. a et les banques affiliées respectent
-les prescriptions en matière de fonds propres et de répartition des risques sur
-une base consolidée; et
-
-c.
-
-lorsque la direction de l’organisme central visé à la let. a peut donner des
-instructions obligatoires aux banques affiliées.
-
-Art. 17a30
-
-Capital minimum des personnes visées à l’art. 1b LB
-(art. 1b, al. 3, let. c, et 3, al. 2, let. b, LB)
-
-1 Le capital minimum des personnes visées à l’art. 1b LB s’élève à 3 % des dépôts
-
-du public au sens de l’art. 5 que celles-ci acceptent, mais au moins à 300 000 francs.
-Il doit être entièrement libéré et maintenu en permanence. Il ne doit pas être prêté
-aux détenteurs de participations qualifiées ou aux personnes physiques ou morales
-qui leur sont proches, ni être investi dans des participations que ces détenteurs ou
-personnes détiennent à titre majoritaire.
-2 La FINMA arrête les modalités et peut, dans certains cas particuliers, soumettre le
-
-28
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-RS 952.03
-Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-
-11
-
-952.02
-
-Banques et caisses d’épargne
-
-capital minimum à des exigences plus élevées, si cela est nécessaire au vu des
-risques liés aux activités concernées.
-3 Les dispositions de l’OFR31 et de l’OLiq32 ne s’appliquent pas aux personnes
-
-visées à l’art. 1b LB.
-
-Section 4
-
-Situations transfrontières
-
-Art. 18
-
-Autorisation complémentaire
-(art. 3ter LB)
-
-Les demandes d’autorisation complémentaire en tant que banque ou personne visée
-à l’art. 1b LB en mains étrangères selon l’art. 3ter LB doivent contenir les indications
-figurant à l’art. 8.
-Art. 19
-
-Réciprocité dans le cas des établissements en mains étrangères
-(art. 3bis, al. 1, let. a, LB)
-
-1 La réciprocité est assurée en particulier lorsque:
-
-a.
-
-des personnes ayant leur siège ou leur domicile en Suisse sont à même
-d’ouvrir des banques dans l’Etat étranger, qu’il s’agisse de sociétés autonomes, de succursales ou d’agences;
-
-b.
-
-les banques ou les personnes visées à l’art. 1b LB ainsi ouvertes dans l’Etat
-étranger ne sont pas soumises dans leur activité à des dispositions nettement
-plus restrictives que celles qui s’appliquent aux banques étrangères établies
-en Suisse.
-
-2 En
-
-cas de représentation permanente d’une banque étrangère selon
-l’art. 3bis, al. 1, LB, la réciprocité est également assurée lorsque des banques suisses
-peuvent ouvrir dans l’Etat étranger des représentations permanentes assumant des
-fonctions identiques.
-Art. 20
-
-Communication relative au début de l’activité à l’étranger
-(art. 3, al. 7, LB)
-
-1 La communication que la banque ou la personne visée à l’art. 1b LB doit adresser à
-
-la FINMA avant d’être active à l’étranger doit contenir toutes les informations et la
-documentation nécessaires à l’appréciation de cette activité, notamment:
-
-31
-32
-
-12
-
-a.
-
-un programme d’activités décrivant en particulier le type d’opérations envisagées et la structure de l’organisation;
-
-b.
-
-l’adresse de l’établissement à l’étranger;
-
-c.
-
-le nom des personnes chargées de l’administration et de la gestion;
-
-d.
-
-la société d’audit;
-
-RS 952.03
-RS 952.06
-
-952.02
-
-O sur les banques
-
-e.
-
-l’autorité chargée de la surveillance dans le pays d’accueil.
-
-2 La banque ou la personne visée à l’art. 1b LB doit communiquer également la
-
-cessation ou toute modification notable de l’activité ainsi que tout changement de
-société d’audit ou d’autorité de surveillance.
-
-Chapitre 3
-
-Groupes et conglomérats financiers
-
-Art. 21
-
-Unité économique et devoir de prêter assistance
-(art. 3c, al. 1, let. c, LB)
-
-1 Des entreprises forment une unité économique lorsque l’une de celles-ci détient de
-
-manière directe ou indirecte plus de la moitié des voix ou du capital des autres
-entreprises ou les domine d’une autre manière.
-2 Un devoir de prêter assistance peut résulter en particulier:
-
-a.
-
-de l’interdépendance des ressources financières ou en personnel;
-
-b.
-
-de l’utilisation d’une raison sociale commune;
-
-c.
-
-d’une présence uniforme sur le marché;
-
-d.
-
-des lettres de patronage.
-
-Art. 22
-
-Sociétés du groupe
-(art. 3c, al. 1, let. c, LB)
-
-On entend par sociétés du groupe les entreprises liées par une unité économique ou
-un devoir de prêter assistance.
-Art. 23
-
-Etendue de la surveillance des groupes et des conglomérats
-(art. 3e LB)
-
-1 La surveillance d’un groupe par la FINMA englobe toutes les sociétés du groupe
-
-financier qui sont actives dans le domaine financier au sens de l’art. 4, al. 1. La
-surveillance des conglomérats englobe de surcroît les sociétés du groupe dont
-l’activité en qualité d’entreprise d’assurances est assimilée à une activité dans le
-domaine financier au sens de l’art. 4, al. 2.
-2 La FINMA peut, pour de justes motifs, exclure du champ de la surveillance conso-
-
-lidée des sociétés du groupe actives dans le domaine financier ou déclarer que cette
-surveillance ne leur est que partiellement applicable, notamment lorsqu’une société
-du groupe n’est pas significative pour la surveillance consolidée.
-3 Elle peut soumettre intégralement ou partiellement à la surveillance consolidée une
-
-entreprise active dans le domaine financier qui est dominée, conjointement avec des
-tiers, par un groupe financier ou un conglomérat financier qu’elle surveille.
-
-13
-
-952.02
-
-Banques et caisses d’épargne
-
-Art. 24
-
-Contenu de la surveillance consolidée
-(art. 3g LB)
-
-1 Dans le cadre de la surveillance consolidée, la FINMA examine notamment si le
-
-groupe:
-a.
-
-est organisé de manière appropriée;
-
-b.
-
-dispose d’un système de contrôle interne approprié;
-
-c.
-
-détermine, limite et surveille de manière appropriée les risques découlant de
-ses activités;
-
-d.
-
-est dirigé par des personnes qui donnent toutes les garanties d’une activité
-irréprochable;
-
-e.33 respecte la séparation entre le personnel de l’organe responsable de la gestion et celui de l’organe responsable de la haute direction, de la surveillance
-et du contrôle selon l’art. 11;
-f.
-
-respecte les prescriptions en matière de fonds propres et de répartition des
-risques;
-
-g.
-
-dispose des liquidités appropriées;
-
-h.
-
-applique de manière correcte les prescriptions en matière d’établissement
-des comptes;
-
-i.
-
-dispose d’une société d’audit reconnue, indépendante et compétente.
-
-2 La FINMA peut déroger à l’al. 1 en ce qui concerne les conglomérats financiers
-
-afin de tenir compte des particularités des activités dans le domaine des assurances.
-Art. 24a34
-
-Personnes visées à l’art. 1b LB
-(art. 1b LB)
-
-1 Si plusieurs personnes visées à l’art. 1b LB forment un groupe au sens de l’art. 22,
-
-le plafond de 100 millions de francs fixé à l’art. 1b LB pour les dépôts du public est
-calculé à l’échelle du groupe.
-2 La FINMA peut exclure de la perspective consolidée certaines personnes visées à
-
-l’art. 1b LB lorsque celles-ci sont manifestement indépendantes des autres sociétés
-du groupe.
-3 Il y a notamment indépendance lorsque les modèles d’affaires ou les objectifs
-
-opérationnels sont sensiblement différents.
-
-33
-34
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
-
-952.02
-
-O sur les banques
-
-Chapitre 4
-Section 1
-
-Etablissement des comptes
-Comptes individuels
-
-Art. 25
-
-Comptes annuels
-(art. 6, al. 1, let. a, 6b, al. 1 et 3, LB)
-
-1 La banque établit des comptes annuels. Dans ces comptes, elle présente sa situation
-
-économique de façon:
-a.
-
-à permettre à des tiers de s’en faire une opinion fondée (comptes individuels
-statutaires avec présentation fiable); ou
-
-b.
-
-à en refléter l’état réel selon le principe de l’image fidèle (comptes individuels statutaires conformes au principe de l’image fidèle).
-
-2 Dans les comptes individuels statutaires établis selon le principe de l’image fidèle,
-les dispositions du CO35 relatives aux objets suivants ne s’appliquent pas:
-
-a.
-
-l’enregistrement d’amortissements et de corrections de valeur supplémentaires ainsi que la renonciation à dissoudre des amortissements et des corrections de valeur qui ne sont plus justifiés (art. 960a, al. 4, CO);
-
-b.
-
-la constitution de provisions au titre de mesures prises pour la remise en état
-des immobilisations corporelles et pour assurer la prospérité de l’entreprise à
-long terme (art. 960e, al. 3, ch. 2 et 4, CO);
-
-c.
-
-la dissolution de provisions qui ne se justifient plus (art. 960e, al. 4, CO).
-
-3 Les comptes annuels se composent du bilan, du compte de résultat, de l’état des
-
-capitaux propres, du tableau des flux de trésorerie et de l’annexe. Les banques qui
-établissent des comptes individuels statutaires avec présentation fiable sont libérées
-de l’obligation d’établir un tableau des flux de trésorerie.
-4 L’art. 962, al. 1, ch. 2, CO ne s’applique pas aux sociétés coopératives:
-
-a.
-
-si la société coopérative est affiliée à une organisation centrale qui garantit
-ses engagements;
-
-b.
-
-si l’organisation centrale mentionnée à la let. a établit et publie des comptes
-consolidés, selon les art. 33 à 41 ou selon un standard comptable international reconnu par la FINMA, qui intègrent toutes les sociétés coopératives affiliées; et
-
-c.
-
-si les titres de participation ne sont pas cotés en bourse.
-
-5 Les personnes mentionnées à l’art. 962, al. 2, CO peuvent exiger des comptes
-
-annuels selon le principe de l’image fidèle en l’absence de comptes consolidés
-établis par la banque selon les art. 33 à 41 ou selon un standard comptable international reconnu par la FINMA.
-
-35
-
-RS 220
-
-15
-
-952.02
-
-Banques et caisses d’épargne
-
-Art. 26
-
-Règles fondamentales et principes
-(art. 6, al. 3, 6b, al. 1, LB)
-
-1 Les règles fondamentales relatives à l’établissement des comptes annuels sont le
-
-principe de continuité de l’exploitation (art. 958a CO36) ainsi que la délimitation
-périodique et le rattachement des charges aux produits (art. 958b, al. 1, CO).
-2 Les comptes annuels se fondent en particulier sur les principes suivants:
-
-a.
-
-la saisie régulière des opérations;
-
-b.
-
-la clarté et l’intelligibilité;
-
-c.
-
-l’intégralité;
-
-d.
-
-la fiabilité;
-
-e.
-
-l’importance relative des données;
-
-f.
-
-la prudence;
-
-g.
-
-la permanence de la présentation et des méthodes d’évaluation;
-
-h.
-
-l’interdiction de la compensation entre les actifs et les passifs et entre les
-charges et les produits;
-
-i.
-
-l’aspect économique.
-
-Art. 27
-
-Evaluation et enregistrement
-(art. 6, al. 3, 6b, al. 1 et 3, LB)
-
-1 Les actifs sont en règle générale portés au bilan à leur coût d’acquisition, déduction
-
-faite des amortissements ou des corrections de valeur, et les engagements à leur
-valeur nominale. La FINMA détermine les postes du bilan qui sont inscrits d’une
-autre manière. Les réserves de fluctuation selon l’art. 960b, al. 2, CO37 ne sont pas
-autorisées.
-2 Les actifs, les engagements et les opérations hors bilan sont en règle générale
-
-évalués individuellement s’ils sont importants et qu’en raison de leur similitude ils
-ne sont habituellement pas regroupés. Dans tous les cas, les participations, les immobilisations corporelles et les valeurs immatérielles font l’objet d’une évaluation
-individuelle.
-Art. 28
-
-Structure minimale
-(art. 6, al. 3, 6b, al. 3, LB)
+###### Art. 28 Structure minimale (art. 6, al. 3, 6b, al. 3, LB)
 
 La structure des comptes annuels est établie selon l’annexe 1.
-Art. 29
 
-Rapport annuel
-(art. 6, al. 1, let. b, 6b, al. 1, LB)
+###### Art. 29 Rapport annuel (art. 6, al. 1, let. b, 6b, al. 1, LB)
 
-Le rapport annuel de la banque se fonde sur l’art. 961c CO38.
-36
-37
-38
+Le rapport annuel de la banque se fonde sur l’art. 961*c* CO[^39].
 
-16
+###### Art. 30 Contenu du rapport de gestion (art. 6b, al. 1, LB)
 
-RS 220
-RS 220
-RS 220
+Le rapport de gestion visé à l’art. 6, al. 1, LB contient le rapport récapitulatif de l’organe de révision.
 
-952.02
+###### Art. 31 Comptes intermédiaires (art. 6, al. 2, 6b, al. 1 et 3, LB)
 
-O sur les banques
+<sup>1</sup> La banque établit semestriellement des comptes intermédiaires. Ceux-ci se composent du bilan et du compte de résultat. Ils doivent être établis selon les mêmes règles fondamentales et les mêmes principes que les comptes annuels.
 
-Art. 30
+<sup>2</sup> Les comptes intermédiaires des banques dont les titres de participation ou les titres de créance sont cotés contiennent en outre un état des capitaux propres et une annexe succincte. La FINMA fixe le contenu de l’annexe succincte dans ses dispositions d’exécution.
 
-Contenu du rapport de gestion
-(art. 6b, al. 1, LB)
+###### Art. 32 Publication (art. 6a, 6b, al. 1 et 3, LB)
 
-Le rapport de gestion visé à l’art. 6, al. 1, LB contient le rapport récapitulatif de
-l’organe de révision.
-Art. 31
+<sup>1</sup> Le rapport de gestion doit être accessible au public dans un délai de quatre mois à compter de la date de clôture, les comptes intermédiaires dans un délai de deux mois à compter de la date de clôture. Ils doivent être disponibles sous forme imprimée.
 
-Comptes intermédiaires
-(art. 6, al. 2, 6b, al. 1 et 3, LB)
+<sup>2</sup> Le rapport de gestion et les comptes intermédiaires doivent être remis à la FINMA. Celle-ci fixe dans ses dispositions d’exécution le nombre, le mode de distribution ainsi que le délai de remise des rapports de gestion et des comptes intermédiaires.
 
-1 La banque établit semestriellement des comptes intermédiaires. Ceux-ci se compo-
+<sup>3</sup> La FINMA peut prolonger les délais à la demande de la banque.
 
-sent du bilan et du compte de résultat. Ils doivent être établis selon les mêmes règles
-fondamentales et les mêmes principes que les comptes annuels.
-2 Les comptes intermédiaires des banques dont les titres de participation ou les titres
+<sup>4</sup> Les banquiers privés sont libérés de l’obligation de publication lorsque leur publicité se réfère uniquement à leur activité de gestionnaire de fortune ou de négociant en valeurs mobilières, et non à l’acceptation de dépôts.
 
-de créance sont cotés contiennent en outre un état des capitaux propres et une annexe succincte. La FINMA fixe le contenu de l’annexe succincte dans ses dispositions d’exécution.
-Art. 32
+## Section 2 Comptes consolidés
 
-Publication
-(art. 6a, 6b, al. 1 et 3, LB)
+###### Art. 33 Comptes consolidés (art. 6, al. 1, let. c, 6b, al. 1, LB)
 
-1 Le rapport de gestion doit être accessible au public dans un délai de quatre mois à
+<sup>1</sup> Les comptes consolidés sont établis selon le principe de l’image fidèle (art. 25, al. 1, let. b) et se composent du bilan, du compte de résultat, de l’état des capitaux propres, du tableau des flux de trésorerie et de l’annexe.
 
-compter de la date de clôture, les comptes intermédiaires dans un délai de deux mois
-à compter de la date de clôture. Ils doivent être disponibles sous forme imprimée.
-2 Le rapport de gestion et les comptes intermédiaires doivent être remis à la FINMA.
-Celle-ci fixe dans ses dispositions d’exécution le nombre, le mode de distribution
-ainsi que le délai de remise des rapports de gestion et des comptes intermédiaires.
-3 La FINMA peut prolonger les délais à la demande de la banque.
-4 Les banquiers privés sont libérés de l’obligation de publication lorsque leur publi-
+<sup>2</sup> Les règles fondamentales et les principes énoncés à l’art. 26 s’appliquent aux comptes consolidés. Ceux-ci doivent être établis selon la méthode de l’intégration globale.
 
-cité se réfère uniquement à leur activité de gestionnaire de fortune ou de négociant
-en valeurs mobilières, et non à l’acceptation de dépôts.
+<sup>3</sup> L’évaluation et la saisie des actifs et des passifs se font selon l’art. 27.
 
-Section 2
+###### Art. 34 Obligation d’établir des comptes consolidés (art. 6, al. 1, let. c, 6b, al. 1 et 2, LB)
 
-Comptes consolidés
+<sup>1</sup>
 
-Art. 33
+La banque établit des comptes consolidés en plus de ses comptes annuels lorsqu’elle:
 
-Comptes consolidés
-(art. 6, al. 1, let. c, 6b, al. 1, LB)
+- a. contrôle une ou plusieurs entreprises;
+- b. est en mesure d’influencer les activités opérationnelles d’une entreprise de telle manière qu’elle est le bénéficiaire principal de ses avantages économiques, ou
+- c. supporte à titre principal les risques liés aux activités opérationnelles d’une autre entreprise.
 
-1 Les comptes consolidés sont établis selon le principe de l’image fidèle (art. 25,
+<sup>2</sup> Lorsque la société mère d’un groupe financier au sens de l’art. 3*c* LB est une société holding, cette dernière établit les comptes consolidés.
 
-al. 1, let. b) et se composent du bilan, du compte de résultat, de l’état des capitaux
-propres, du tableau des flux de trésorerie et de l’annexe.
-2 Les règles fondamentales et les principes énoncés à l’art. 26 s’appliquent aux
+<sup>3</sup>
 
-comptes consolidés. Ceux-ci doivent être établis selon la méthode de l’intégration
-globale.
-3 L’évaluation et la saisie des actifs et des passifs se font selon l’art. 27.
+La banque ou la société holding contrôle une entreprise notamment lorsqu’elle:
 
-17
+- a. dispose directement ou indirectement de la majorité des voix au sein de l’organe suprême;
+- b. dispose directement ou indirectement du droit de désigner ou de révoquer la majorité des membres de l’organe supérieur de direction ou d’administration, ou
+- c. peut exercer une influence dominante d’une autre manière que celles visées aux let. a et b.
 
-952.02
-Art. 34
+<sup>4</sup>
 
-Banques et caisses d’épargne
+La banque ou la société holding n’inclut pas une entreprise contrôlée dans ses comptes consolidés:
 
-Obligation d’établir des comptes consolidés
-(art. 6, al. 1, let. c, 6b, al. 1 et 2, LB)
+- a. si elle ne participe pas au résultat de l’entreprise contrôlée ni n’en retire un autre avantage, dans le présent ou le futur, et ne supporte pas de risques liés aux activités opérationnelles de cette entreprise;
+- b. si des tiers indépendants bénéficient des avantages provenant des activités opérationnelles de l’entreprise contrôlée et en supportent seuls les risques, et
+- c. si la rémunération monétaire ou non monétaire découlant de sa relation avec cette entreprise est conforme au marché et correspond aux prestations fournies.
 
-1 La banque établit des comptes consolidés en plus de ses comptes annuels lors-
+<sup>5</sup> L’obligation d’établir des comptes consolidés ne peut pas être transférée à une entreprise contrôlée.
 
-qu’elle:
-a.
+###### Art. 35 Exceptions à l’obligation d’établir des comptes consolidés (art. 6b, al. 1 à 3, LB)
 
-contrôle une ou plusieurs entreprises;
+<sup>1</sup>
 
-b.
+Il n’est pas nécessaire d’inclure dans les comptes consolidés:
 
-est en mesure d’influencer les activités opérationnelles d’une entreprise de
-telle manière qu’elle est le bénéficiaire principal de ses avantages économiques; ou
+- a. les participations à des entreprises qui ne sont pas significatives pour l’information financière ou la situation en matière de risques;
+- b. les participations significatives mais reprises sans visée stratégique, lorsque la banque peut établir qu’un désinvestissement ou une liquidation va survenir dans les douze prochains mois.
 
-c.
+<sup>2</sup> Les participations visées à l’al. 1, let. b doivent figurer dans l’annexe aux comptes consolidés. Leur non-consolidation doit être motivée.
 
-supporte à titre principal les risques liés aux activités opérationnelles d’une
-autre entreprise.
+<sup>3</sup>
 
-2 Lorsque la société mère d’un groupe financier au sens de l’art. 3c LB est une
+Un sous-groupe inclus dans les comptes consolidés d’une société mère ne doit pas établir de comptes consolidés propres lorsque les comptes consolidés de la société mère:
 
-société holding, cette dernière établit les comptes consolidés.
-3 La banque ou la société holding contrôle une entreprise notamment lorsqu’elle:
+- a. sont établis et vérifiés selon la présente ordonnance ou selon un standard comptable international reconnu par la FINMA, et
+- b. sont accessibles au public.
 
-a.
+<sup>4</sup> La FINMA peut, pour de justes motifs, exiger l’établissement de comptes consolidés au niveau du sous-groupe et leur publication.
 
-dispose directement ou indirectement de la majorité des voix au sein de
-l’organe suprême;
+###### Art. 36 Allégements lors de l’établissement des comptes consolidés (art. 6b, al. 2 et 3, LB)
 
-b.
+<sup>1</sup> La banque est libérée de l’obligation d’établir un tableau des flux de trésorerie dans les comptes annuels ainsi qu’un rapport annuel au niveau individuel, si
 
-dispose directement ou indirectement du droit de désigner ou de révoquer la
-majorité des membres de l’organe supérieur de direction ou d’administration; ou
+- a. elle établit des comptes consolidés selon les art. 33 à 41 ou selon un standard comptable international reconnu par la FINMA et les publie avec un rapport annuel consolidé, ou
+- b. elle est consolidée selon l’art. 34 dans les comptes d’un groupe financier surveillé par la FINMA, qui remplit les conditions fixées à la let. a.
 
-c.
+<sup>2</sup> La libération selon l’al. 1, let. b ne s’applique pas lorsque les titres de participation de la banque sont cotés.
 
-peut exercer une influence dominante d’une autre manière que celles visées
-aux let. a et b.
+<sup>3</sup>
 
-4 La banque ou la société holding n’inclut pas une entreprise contrôlée dans ses
+La FINMA détermine dans ses dispositions d’exécution:
 
-comptes consolidés:
-a.
+- a. les données qui peuvent être omises dans les comptes annuels dès lors que des comptes consolidés sont établis;
+- b. dans quelle mesure la publication de comptes intermédiaires consolidés libère de l’obligation de publier les comptes intermédiaires individuels.
 
-si elle ne participe pas au résultat de l’entreprise contrôlée ni n’en retire un
-autre avantage, dans le présent ou le futur, et ne supporte pas de risques liés
-aux activités opérationnelles de cette entreprise;
+<sup>4</sup>
 
-b.
+Les personnes mentionnées à l’art. 961*d*, al. 2, CO[^40] peuvent exiger:
 
-si des tiers indépendants bénéficient des avantages provenant des activités
-opérationnelles de l’entreprise contrôlée et en supportent seuls les risques; et
+- a. des comptes annuels complets et un rapport annuel;
+- b. la publication de comptes intermédiaires individuels.
 
-c.
+###### Art. 37 Structure minimale
 
-si la rémunération monétaire ou non monétaire découlant de sa relation avec
-cette entreprise est conforme au marché et correspond aux prestations fournies.
+La FINMA établit les prescriptions particulières relatives à la structure des comptes consolidés dans des dispositions d’exécution. Elle tient compte à cet égard des particularités de l’activité bancaire.
 
-5 L’obligation d’établir des comptes consolidés ne peut pas être transférée à une
-entreprise contrôlée.
+###### Art. 38 Rapport annuel consolidé
 
-Art. 35
+Le rapport annuel consolidé se fonde sur l’art. 961*c* CO[^41].
 
-Exceptions à l’obligation d’établir des comptes consolidés
-(art. 6b, al. 1 à 3, LB)
+###### Art. 39 Contenu du rapport de gestion (art. 6b, al. 1 et 3, LB)
 
-1 Il n’est pas nécessaire d’inclure dans les comptes consolidés:
+<sup>1</sup> Le rapport de gestion contient, outre les comptes annuels, le rapport annuel et les comptes consolidés, également les rapports récapitulatifs de l’organe de révision.
 
-18
+<sup>2</sup> Si la société mère est une société holding, la publication des comptes annuels n’est pas obligatoire.
 
-a.
+###### Art. 40 Comptes intermédiaires (art. 6, al. 2, 6b, al. 1 et 3, LB)
 
-les participations à des entreprises qui ne sont pas significatives pour l’information financière ou la situation en matière de risques;
+<sup>1</sup> Les banques et les sociétés holdings qui sont tenues de présenter des comptes consolidés établissent semestriellement des comptes intermédiaires consolidés.
 
-b.
+<sup>2</sup> Ceux-ci comprennent les mêmes éléments que les comptes intermédiaires individuels selon l’art. 31 et se fondent sur les mêmes règles fondamentales et les mêmes principes que les comptes consolidés.
 
-les participations significatives mais reprises sans visée stratégique, lorsque
-la banque peut établir qu’un désinvestissement ou une liquidation va survenir dans les douze prochains mois.
+###### Art. 41 Publication (art. 6a, al. 1 à 3, 6b, al. 1 et 3, LB)
 
-952.02
+La publication du rapport de gestion et des comptes intermédiaires se fonde sur l’art. 32.
 
-O sur les banques
+## Section 3 Dispositions d’exécution en matière d’établissement des comptes
 
-2 Les participations visées à l’al. 1, let. b doivent figurer dans l’annexe aux comptes
+###### Art. 42 (art. 6b, al. 3 et 4, LB)
 
-consolidés. Leur non-consolidation doit être motivée.
-3 Un sous-groupe inclus dans les comptes consolidés d’une société mère ne doit pas
+La FINMA précise les dispositions en matière d’établissement des comptes de la présente ordonnance, notamment en ce qui concerne:
 
-établir de comptes consolidés propres lorsque les comptes consolidés de la société
-mère:
-a.
+- a. la composition et l’évaluation des postes des comptes annuels et des comptes consolidés;
+- b. les particularités relatives aux comptes consolidés;
+- c. la publication d’informations qui ne sont pas prévues dans le standard comptable international utilisé par la banque et reconnu par la FINMA, mais qui sont nécessaires à l’évaluation de la situation économique.
 
-sont établis et vérifiés selon la présente ordonnance ou selon un standard
-comptable international reconnu par la FINMA; et
+# Chapitre 5 Garantie des dépôts gardés par les banques[^42]
 
-b.
+###### Art. 43 Plan de remboursement (art. 37j LB)
 
-sont accessibles au public.
+<sup>1</sup> Le chargé d’enquête, le chargé d’assainissement ou le liquidateur (mandataire) nommé par la FINMA dresse un plan de remboursement comprenant les créances inscrites dans les livres de la banque qui sont considérées comme des dépôts garantis au sens de l’art. 37*h*, al. 1, LB et ne sont pas remboursées selon l’art. 37*b*LB (plan de remboursement).
 
-4 La FINMA peut, pour de justes motifs, exiger l’établissement de comptes consoli-
+<sup>2</sup> Aucune obligation n’incombe au mandataire de vérifier les créances à inscrire dans le plan de remboursement sur la base des livres de la banque. Les créances manifestement injustifiées ne sont pas inscrites dans le plan de remboursement.
 
-dés au niveau du sous-groupe et leur publication.
-Art. 36
+<sup>3</sup> Le chargé d’enquête peut demander aux déposants de justifier leurs prétentions lorsqu’il y a lieu de douter de la régularité de la comptabilité. La FINMA règle les détails.
 
-Allégements lors de l’établissement des comptes consolidés
-(art. 6b, al. 2 et 3, LB)
+###### Art. 44 Remboursement des dépôts garantis (art. 37j, al. 1, LB)
 
-1 La banque est libérée de l’obligation d’établir un tableau des flux de trésorerie dans
+<sup>1</sup> Le mandataire rembourse les dépôts garantis aux déposants conformément au plan de remboursement dès qu’il a reçu le montant que l’organisme de garantie lui a versé selon l’art. 37*i*, al. 2, LB.
 
-les comptes annuels ainsi qu’un rapport annuel au niveau individuel, si
-a.
+<sup>2</sup> Si ce montant ne suffit pas à rembourser l’ensemble des créances inscrites dans le plan de remboursement, le paiement de chacune d’elles est effectué de manière proportionnelle.
 
-elle établit des comptes consolidés selon les art. 33 à 41 ou selon un standard
-comptable international reconnu par la FINMA et les publie avec un rapport
-annuel consolidé; ou
+# Chapitre 6 Avoirs en déshérence
 
-b.
+## Section 1 Définition
 
-elle est consolidée selon l’art. 34 dans les comptes d’un groupe financier
-surveillé par la FINMA, qui remplit les conditions fixées à la let. a.
+###### Art. 45 (art. 37l, al. 4, LB)
 
-2 La libération selon l’al. 1, let. b ne s’applique pas lorsque les titres de participation
+<sup>1</sup> Des avoirs sont réputés en déshérence lorsque la banque ou la personne visée à l’art. 1*b* LB n’est plus parvenue, depuis dix ans à compter du dernier contact, à reprendre contact avec le client concerné ou avec ses successeurs légaux (ayants droit), ou encore avec un fondé de procuration désigné par eux.
 
-de la banque sont cotés.
-3 La FINMA détermine dans ses dispositions d’exécution:
+<sup>2</sup> Est considéré comme dernier contact celui qui ressort comme tel des dossiers de la banque ou la personne visée à l’art. 1*b* LB.
 
-a.
+<sup>3</sup> Les avoirs qui, en raison de la liquidation d’une banque ou d’une personne visée à l’art. 1*b* LB, sont transférés à une autre banque ou une autre personne visée à l’art. 1*b* LB, sont réputés en déshérence avant l’expiration du délai de dix ans lorsque la banque ou la personne visée à l’art. 1*b* LB transférante prouve qu’elle a effectué toutes les démarches nécessaires pour reprendre contact avec les ayants droit.
 
-les données qui peuvent être omises dans les comptes annuels dès lors que
-des comptes consolidés sont établis;
+## Section 2 Transfert
 
-b.
+###### Art. 46 Contrat de transfert (art. 37l, al. 2, LB)
 
-dans quelle mesure la publication de comptes intermédiaires consolidés libère de l’obligation de publier les comptes intermédiaires individuels.
+<sup>1</sup>
 
-4 Les personnes mentionnées à l’art. 961d, al. 2, CO39 peuvent exiger:
+Doivent figurer dans le contrat écrit par lequel les avoirs en déshérence sont transférés d’une banque ou de la personne visée à l’art. 1*b* LB à une autre (contrat de transfert):
 
-a.
+- a. le nom de l’ayant droit ou d’autres indications permettant de l’identifier, et
+- b. la liste des avoirs qui sont attribués à l’ayant droit et qui sont transférés.
 
-des comptes annuels complets et un rapport annuel;
+<sup>2</sup>
 
-b.
+La banque ou la personne visée à l’art. 1*b* LB transférante met à la disposition de la banque reprenante les documents suivants:
 
-la publication de comptes intermédiaires individuels.
+- a. les pièces justificatives de la dernière prise de contact documentée avec l’ayant droit;
+- b. les documents relatifs aux rapports contractuels établis avec l’ayant droit.
 
-Art. 37
+<sup>3</sup> Les frais occasionnés par le transfert d’avoirs en déshérence ne peuvent pas être débités de ces avoirs.
 
-Structure minimale
+###### Art. 47 Obligations de la banque ou la personne visée à l’art. 1b LB reprenante (art. 3, al. 2, let. a, et 37l, al. 1, LB)
 
-La FINMA établit les prescriptions particulières relatives à la structure des comptes
-consolidés dans des dispositions d’exécution. Elle tient compte à cet égard des
-particularités de l’activité bancaire.
-Art. 38
+<sup>1</sup>
 
-Rapport annuel consolidé
+La banque ou la personne visée à l’art. 1*b* LB reprenante doit:
 
-Le rapport annuel consolidé se fonde sur l’art. 961c CO40.
-39
+- a. disposer d’une organisation appropriée pour garder en dépôt et gérer les avoirs en déshérence, et
+- b. dans la mesure des informations disponibles, être à tout moment à même d’attribuer les avoirs en déshérence qui lui ont été transférés à leur ayant droit.
 
-RS 220
+<sup>2</sup> La banque ou la personne visée à l’art. 1*b* LB reprenante regroupe les avoirs en déshérence qui lui ont été transférés par différentes banques pour le même ayant droit.
 
-19
+<sup>3</sup> Toute banque ou personne visée à l’art. 1*b* LB reprenant des avoirs en déshérence d’une autre banque ou d’une personne visée à l’art. 1*b* LB pour la première fois est tenue d’en informer la FINMA.
 
-952.02
+<sup>4</sup> Si les avoirs en déshérence sont enregistrés dans une base de données pour avoirs en déshérence (base de données), la banque ou la personne visée à l’art. 1*b* LB reprenante y signale leur transfert en indiquant sa raison sociale.
 
-Banques et caisses d’épargne
+###### Art. 48 Obligation de la banque ou la personne visée à l’art. 1b LB transférante (art. 37l, al. 1, LB)
 
-Art. 39
+Lorsque des personnes font valoir des prétentions sur les avoirs transférés, la banque ou la personne visée à l’art. 1*b* LB transférante les renvoie à la la banque ou la personne visée à l’art. 1*b* LB reprenante ou à la base de données.
 
-Contenu du rapport de gestion
-(art. 6b, al. 1 et 3, LB)
+## Section 3 Publication
 
-1 Le rapport de gestion contient, outre les comptes annuels, le rapport annuel et les
+###### Art. 49 Obligation et contenu (art. 37m, al. 1 et 4, LB)
 
-comptes consolidés, également les rapports récapitulatifs de l’organe de révision.
-2 Si la société mère est une société holding, la publication des comptes annuels n’est
+<sup>1</sup> Les banques ou les personnes visées à l’art. 1*b* LB appellent publiquement les ayants droit à faire valoir leurs prétentions sur les avoirs qui sont en déshérence depuis 50 ans dans le délai d’un an (délai d’annonce).
 
-pas obligatoire.
-Art. 40
+<sup>2</sup> La publication n’est pas requise pour les avoirs ne dépassant pas 500 francs.
 
-Comptes intermédiaires
-(art. 6, al. 2, 6b, al. 1 et 3, LB)
+<sup>3</sup>
 
-1 Les banques et les sociétés holdings qui sont tenues de présenter des comptes
+Pour autant qu’elles soient disponibles et dans la mesure où aucun intérêt manifeste de l’ayant droit ne s’y oppose, les indications suivantes doivent figurer dans la publication:
 
-consolidés établissent semestriellement des comptes intermédiaires consolidés.
-2 Ceux-ci comprennent les mêmes éléments que les comptes intermédiaires indivi-
+- a. l’adresse à laquelle l’annonce doit être transmise;
+- b. le nom, la date de naissance et la nationalité, ou la raison sociale, de l’ayant droit, ainsi que son dernier domicile ou siège social connu;
+- c. le numéro de compte ou de livret si les indications disponibles semblent insuffisantes pour permettre l’identification de l’ayant droit.
 
-duels selon l’art. 31 et se fondent sur les mêmes règles fondamentales et les mêmes
-principes que les comptes consolidés.
-Art. 41
+<sup>4</sup>
 
-Publication
-(art. 6a, al. 1 à 3, 6b, al. 1 et 3, LB)
+La publication doit mentionner expressément que:
 
-La publication du rapport de gestion et des comptes intermédiaires se fonde sur
-l’art. 32.
+- a. la banque ou la personne visée à l’art. 1*b* LB peut facturer au prétendant les frais occasionnés pour l’examen de l’annonce aux conditions énoncées à l’art. 53, al. 3;
+- b. la liquidation des avoirs en déshérence entraînera l’extinction de toute prétention sur ces derniers.
 
-Section 3
-Dispositions d’exécution en matière d’établissement des comptes
-Art. 42
-(art. 6b, al. 3 et 4, LB)
+###### Art. 50 Supports de publication (art. 37m, al. 1 et 4, LB)
 
-La FINMA précise les dispositions en matière d’établissement des comptes de la
-présente ordonnance, notamment en ce qui concerne:
+<sup>1</sup> L’appel visé à l’art. 49 est publié dans la Feuille officielle suisse du commerce (FOSC).
 
-40
+<sup>2</sup> En lieu et place de la publication dans la FOSC, les banques ou les personnes visées à l’art. 1*b* LB peuvent publier les appels sur une plateforme électronique organisée et gérée par elles.
 
-20
+<sup>3</sup> S’il ressort du cas d’espèce que, pour trouver les ayants droit, il est indiqué de procéder à la publication par un autre moyen de communication, la banque ou la personne visée à l’art. 1*b* LB publie également l’appel par cet autre moyen.
 
-a.
+<sup>4</sup> La banque ou la personne visée à l’art. 1*b* LB tient compte en l’occurrence du dernier domicile, lieu de séjour ou siège social connu de l’ayant droit.
 
-la composition et l’évaluation des postes des comptes annuels et des comptes
-consolidés;
+<sup>5</sup> La publication peut regrouper divers avoirs en déshérence.
 
-b.
+###### Art. 51 Répétition de la publication (art. 37m, al. 1 et 4, LB)
 
-les particularités relatives aux comptes consolidés;
+Si de nouveaux renseignements sur les ayants droit sont obtenus avant la clôture de la liquidation (art. 57), la banque ou la personne visée à l’art. 1*b* LB modifie l’appel en conséquence et le publie à nouveau. Un nouveau délai d’annonce d’un an commence à courir dès la publication.
 
-c.
+###### Art. 52 Frais de publication (art. 37m, al. 1 et 4, LB)
 
-la publication d’informations qui ne sont pas prévues dans le standard comptable international utilisé par la banque et reconnu par la FINMA, mais qui
-sont nécessaires à l’évaluation de la situation économique.
+<sup>1</sup> Les frais de publication sont débités des avoirs en déshérence concernés.
 
-RS 220
+<sup>2</sup> Ils doivent se situer dans un rapport de proportionnalité raisonnable avec ces avoirs.
 
-952.02
+###### Art. 53 Examen des annonces (art. 37m, al. 1 et 4, LB)
 
-O sur les banques
+<sup>1</sup> La banque ou la personne visée à l’art. 1*b* LB examine le bien-fondé des prétentions sur les avoirs en déshérence qui lui sont annoncées à la lumière des dispositions légales et contractuelles applicables dans le cas d’espèce.
 
-Chapitre 5
+<sup>2</sup> Si l’examen conclut au bien-fondé des prétentions, les avoirs concernés ne sont plus réputés être en déshérence.
 
-Garantie des dépôts gardés par les banques41
+<sup>3</sup> Si une prétention est manifestement infondée et que le prétendant ne peut faire valoir aucun lien crédible avec les avoirs réclamés, la banque ou la personne visée à l’art. 1*b* LB peut lui demander le remboursement des frais occasionnés par l’examen de la prétention.
 
-Art. 43
+<sup>4</sup> La banque ou la personne visée à l’art. 1*b* LB documente les résultats de ses examens de manière à en garantir la plausibilité et la traçabilité.
 
-Plan de remboursement
-(art. 37j LB)
+## Section 4 Liquidation
 
-1 Le chargé d’enquête, le chargé d’assainissement ou le liquidateur (mandataire)
+###### Art. 54 Procédure (art. 37m, al. 1 et 4, LB)
 
-nommé par la FINMA dresse un plan de remboursement comprenant les créances
-inscrites dans les livres de la banque qui sont considérées comme des dépôts garantis
-au sens de l’art. 37h, al. 1, LB et ne sont pas remboursées selon l’art. 37b LB (plan
-de remboursement).
-2 Aucune obligation n’incombe au mandataire de vérifier les créances à inscrire dans
+<sup>1</sup>
 
-le plan de remboursement sur la base des livres de la banque. Les créances manifestement injustifiées ne sont pas inscrites dans le plan de remboursement.
-3 Le chargé d’enquête peut demander aux déposants de justifier leurs prétentions
+La banque ou la personne visée à l’art. 1*b* LB liquide les avoirs en déshérence si:
 
-lorsqu’il y a lieu de douter de la régularité de la comptabilité. La FINMA règle les
-détails.
-Art. 44
+- a. aucune annonce ne lui est parvenue: au plus tard deux ans après l’expiration du délai d’annonce;
+- b. des annonces lui sont parvenues: au plus tard deux ans après qu’il est établi que les prétentions étaient infondées.
 
-Remboursement des dépôts garantis
-(art. 37j, al. 1, LB)
+<sup>2</sup> La banque ou la personne visée à l’art. 1*b* LB propose à la Confédération de reprendre les avoirs en déshérence qui ne sont pas réalisables ou n’ont pas de valeur de liquidation. Si celle-ci refuse, la banque ou la personne visée à l’art. 1*b* LB peut les détruire.
 
-1 Le mandataire rembourse les dépôts garantis aux déposants conformément au plan
+###### Art. 55 Procès-verbal de décision de liquidation (art. 37m, al. 1 et 4, LB)
 
-de remboursement dès qu’il a reçu le montant que l’organisme de garantie lui a
-versé selon l’art. 37i, al. 2, LB.
-2 Si ce montant ne suffit pas à rembourser l’ensemble des créances inscrites dans le
+<sup>1</sup> La banque ou la personne visée à l’art. 1*b* LB dresse un procès-verbal de sa décision de liquider les avoirs en déshérence.
 
-plan de remboursement, le paiement de chacune d’elles est effectué de manière
-proportionnelle.
+<sup>2</sup>
 
-Chapitre 6
-Section 1
+Le procès-verbal inclut:
 
-Avoirs en déshérence
-Définition
+- a. la documentation de l’examen prévu à l’art. 53;
+- b. une liste des avoirs à liquider;
+- c. l’indication de la procédure de liquidation prévue.
 
-Art. 45
-(art. 37l, al. 4, LB)
-1 Des avoirs sont réputés en déshérence lorsque la banque ou la personne visée à
+###### Art. 56 Procès-verbal de liquidation (art. 37m, al. 1 et 4, LB)
 
-l’art. 1b LB n’est plus parvenue, depuis dix ans à compter du dernier contact, à
-reprendre contact avec le client concerné ou avec ses successeurs légaux (ayants
-droit), ou encore avec un fondé de procuration désigné par eux.
-2 Est considéré comme dernier contact celui qui ressort comme tel des dossiers de la
+<sup>1</sup> La banque ou la personne visée à l’art. 1*b* LB dresse un procès-verbal de liquidation.
 
-banque ou la personne visée à l’art. 1b LB.
-3 Les avoirs qui, en raison de la liquidation d’une banque ou d’une personne visée à
+<sup>2</sup>
 
-l’art. 1b LB, sont transférés à une autre banque ou une autre personne visée à
-l’art. 1b LB, sont réputés en déshérence avant l’expiration du délai de dix ans lors41
+Pour tout avoir liquidé, le procès-verbal renseigne notamment sur:
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5229).
+- a. le type de liquidation;
+- b. le produit de la liquidation;
+- c. les frais de liquidation.
 
-21
+###### Art. 57 Produit et clôture de la liquidation (art. 37m, al. 2 à 4, LB)
 
-952.02
+<sup>1</sup> Les frais de liquidation sont débités du produit de la liquidation.
 
-Banques et caisses d’épargne
+<sup>2</sup> La banque ou la personne visée à l’art. 1*b* LB vire le produit net de la liquidation à l’Administration fédérale des finances au moins une fois par an.
 
-que la banque ou la personne visée à l’art. 1b LB transférante prouve qu’elle a
-effectué toutes les démarches nécessaires pour reprendre contact avec les ayants
-droit.
+<sup>3</sup> Le virement est réputé clore la liquidation.
 
-Section 2
+<sup>4</sup> La clôture de la liquidation entraîne l’extinction des prétentions des ayants droit. Les prétentions sur les avoirs en déshérence non réalisables s’éteignent avec le transfert des avoirs à la Confédération ou avec leur destruction.
 
-Transfert
+<sup>5</sup> Si un ayant droit fait valoir des prétentions sur les avoirs en déshérence après la liquidation, mais avant le virement, ces prétentions portent uniquement sur le produit de la liquidation.
 
-Art. 46
+<sup>6</sup> Si les avoirs en déshérence sont enregistrés dans une base de données, la banque ou la personne visée à l’art. 1*b* LB y signale la clôture de leur liquidation.
 
-Contrat de transfert
-(art. 37l, al. 2, LB)
+###### Art. 58 Conservation des documents (art. 37l et 37m, al. 4, LB)
 
-1 Doivent figurer dans le contrat écrit par lequel les avoirs en déshérence sont trans-
+La banque ou la personne visée à l’art. 1*b* LB liquidatrice conserve les documents relatifs à la reprise, à la liquidation et au virement à la Confédération conformément aux dispositions légales applicables.
 
-férés d’une banque ou de la personne visée à l’art. 1b LB à une autre (contrat de
-transfert):
-a.
+###### Art. 59 Liquidation sans publication préalable (art. 37m, al. 1 et 4, LB)
 
-le nom de l’ayant droit ou d’autres indications permettant de l’identifier, et
+<sup>1</sup> Les art. 54 à 57 s’appliquent par analogie aux avoirs en déshérence qui, en vertu de l’art. 37*m*, al. 1, 2<sup>e</sup> phrase, LB, sont liquidés sans publication préalable.
 
-b.
+<sup>2</sup> La valeur de ces avoirs est calculée en fonction de la valeur totale des avoirs en déshérence du même ayant droit qui sont comptabilisés, gardés en dépôt ou gérés par la banque ou la personne visée à l’art. 1*b* LB.
 
-la liste des avoirs qui sont attribués à l’ayant droit et qui sont transférés.
+# Chapitre 7 Dispositions spéciales applicables aux banques d’importance systémique
 
-2 La banque ou la personne visée à l’art. 1b LB transférante met à la disposition de la
+## Section 1 Plan d’urgence
 
-banque reprenante les documents suivants:
-a.
+###### Art. 60 Plan d’urgence (art. 8, 9, al. 2, let. d, et 10, al. 2, LB)
 
-les pièces justificatives de la dernière prise de contact documentée avec
-l’ayant droit;
+<sup>1</sup> La banque d’importance systémique s’assure que ses fonctions d’importance systémique au sens de l’art. 8 LB peuvent être poursuivies sans interruption, indépendamment des autres parties de la banque, en cas de menace d’insolvabilité. Elle prend les mesures nécessaires à cet effet.
 
-b.
+<sup>2</sup> Elle décrit dans un plan d’urgence les mesures requises et prouve ainsi à la FINMA qu’elle est à même de remplir ses obligations selon l’al. 1, 1<sup>re</sup> phrase, conformément à l’expérience générale et en l’état actuel des connaissances.
 
-les documents relatifs aux rapports contractuels établis avec l’ayant droit.
+<sup>3</sup> Dans les trois ans suivant la constatation de leur importance systémique par la BNS, les banques d’importance systémique qui ne sont pas actives au niveau international au sens de l’art. 124*a* OFR[^43] doivent établir un plan d’urgence suisse applicable. La FINMA peut prolonger ce délai dans des cas justifiés. Les mesures du plan d’urgence doivent être appliquées à titre préparatoire si cela est nécessaire à la poursuite sans interruption des fonctions d’importance systémique.[^44]
 
-3 Les frais occasionnés par le transfert d’avoirs en déshérence ne peuvent pas être
+<sup>4</sup> La banque d’importance systémique doit actualiser le plan d’urgence chaque année, avant la fin du deuxième trimestre, et le remettre à la FINMA. Des actualisations doivent également être remises si des modifications impliquent un remaniement du document ou si la FINMA le demande.
 
-débités de ces avoirs.
-Art. 47
+###### Art. 61 Contrôle du plan d’urgence (art. 10, al. 2, LB)
 
-Obligations de la banque ou la personne visée à l’art. 1b LB
-reprenante
-(art. 3, al. 2, let. a, et 37l, al. 1, LB)
+<sup>1</sup>
 
-1 La banque ou la personne visée à l’art. 1b LB reprenante doit:
+La FINMA examine les mesures du plan d’urgence quant à leur efficacité en cas de menace d’insolvabilité de la banque. Lors de cet examen, elle tient compte du degré d’application des mesures prévues à l’art. 60, al. 3. Elle examine notamment si:
 
-a.
+- a. la poursuite des fonctions d’importance systémique est garantie sur le plan technique aussi bien qu’organisationnel, en tenant compte du temps à disposition, du coût, des obstacles juridiques et des ressources nécessaires;
+- b. les rapports juridiques et économiques au sein du groupe financier, notamment les garanties et les financements internes, et les rapports de même nature relatifs aux clients et à d’autres tiers n’entravent pas la poursuite des fonctions d’importance systémique;
+- c. la planification des fonds propres et des liquidités destinés à la poursuite des fonctions d’importance systémique prévoit une dotation correspondante suffisante pour appliquer le plan d’urgence;
+- d. des processus adéquats et l’infrastructure requise pour l’opérabilité des fonctions d’importance systémique sont prévus et l’accès aux ressources nécessaires est garanti à tout moment, indépendamment des parties de la banque n’ayant pas une importance systémique;
+- e. les ressources humaines nécessaires à la poursuite des fonctions d’importance systémique sont disponibles, fonctions de conduite et de contrôle comprises;
+- f. les contrats relatifs à la poursuite des fonctions d’importance systémique conclus au sein du groupe, notamment les garanties et les financements internes, de même que les contrats de même nature conclus avec des clients et d’autres tiers sont enregistrés avec les documents d’affaires correspondants et si la liste est mise à jour régulièrement;
+- g. le plan d’urgence est compatible avec les lois et les exigences de surveillance essentielles à l’étranger.
 
-disposer d’une organisation appropriée pour garder en dépôt et gérer les
-avoirs en déshérence, et
+<sup>2</sup> La capacité globale de liquidation fait partie de l’examen du plan d’urgence suisse pour autant qu’elle soit déterminante pour la mise en œuvre de ce plan.[^45]
 
-b.
+###### Art. 62 Correction des lacunes et mesures ordonnées (art. 10, al. 2, LB)
 
-dans la mesure des informations disponibles, être à tout moment à même
-d’attribuer les avoirs en déshérence qui lui ont été transférés à leur ayant
-droit.
+<sup>1</sup> Si le plan d’urgence ne répond pas aux exigences relatives à la poursuite des fonctions d’importance systémique en cas de menace d’insolvabilité, la FINMA fixe à la banque un délai adéquat pour corriger les lacunes constatées. Elle peut à cet égard faire des propositions concrètes.
 
-2 La banque ou la personne visée à l’art. 1b LB reprenante regroupe les avoirs en
+<sup>2</sup>
 
-déshérence qui lui ont été transférés par différentes banques pour le même ayant
-droit.
-3 Toute banque ou personne visée à l’art. 1b LB reprenant des avoirs en déshérence
-d’une autre banque ou d’une personne visée à l’art. 1b LB pour la première fois est
-tenue d’en informer la FINMA.
-4 Si les avoirs en déshérence sont enregistrés dans une base de données pour avoirs
+Si la banque ne comble pas ces lacunes dans le délai imparti, la FINMA lui accorde un délai supplémentaire. Lorsque les lacunes ne sont toujours pas corrigées à l’issue du délai supplémentaire, la FINMA peut notamment ordonner les mesures suivantes:
 
-en déshérence (base de données), la banque ou la personne visée à l’art. 1b LB
-reprenante y signale leur transfert en indiquant sa raison sociale.
-22
+- a. constitution d’une entité juridique indépendante en Suisse, à laquelle les fonctions d’importance systémique pourront être transférées;
+- b. adaptation de la structure juridique et opérationnelle de la banque afin que les fonctions d’importance systémique puissent être dissociées rapidement;
+- c. dissociation de l’infrastructure et des services nécessaires à la poursuite des fonctions d’importance systémique dans une société dirigée de manière centralisée au sein du groupe financier ou dans une entité hors de ce dernier.
 
-952.02
+###### Art. 63 Déclenchement du plan d’urgence (art. 25 et 26 LB)
 
-O sur les banques
+<sup>1</sup> Lorsque les conditions prévues à l’art. 25, al. 1, LB sont remplies, la FINMA peut ordonner, sur la base du plan d’urgence, les mesures protectrices et les mesures applicables en cas d’insolvabilité selon le chapitre XI de la loi qui sont requises pour garantir les fonctions d’importance systémique.
 
-Art. 48
+<sup>2</sup>
 
-Obligation de la banque ou la personne visée à l’art. 1b LB
-transférante
-(art. 37l, al. 1, LB)
+Une banque d’importance systémique ne satisfait pas aux exigences en matière de fonds propres selon l’art. 25, al. 1, LB:
 
-Lorsque des personnes font valoir des prétentions sur les avoirs transférés, la banque
-ou la personne visée à l’art. 1b LB transférante les renvoie à la la banque ou la
-personne visée à l’art. 1b LB reprenante ou à la base de données.
+- a.[^46] lorsque les fonds propres de base durs pris en compte sont inférieurs à 5 % des positions pondérées en fonction des risques, ou
+- b. dans le cas prévu à l’art. 42, al. 4, OFR.
 
-Section 3
+## Section 2 Amélioration de la capacité d’assainissement et de liquidation
 
-Publication
+###### Art. 64 Plan de stabilisation et plan de liquidation (art. 9, 25 ss LB)
 
-Art. 49
+<sup>1</sup> La banque d’importance systémique est tenue d’élaborer un plan de stabilisation (*recovery plan*). La banque y présente les mesures qu’elle entend prendre pour se stabiliser durablement en cas de crise de manière à pouvoir poursuivre son activité sans intervention de l’État. Ce plan doit être soumis à l’approbation de la FINMA.
 
-Obligation et contenu
-(art. 37m, al. 1 et 4, LB)
+<sup>2</sup> La FINMA élabore un plan de liquidation (*resolution plan*) dans lequel elle indique comment réaliser l’assainissement ou la liquidation de la banque d’importance systémique qu’elle a ordonnés. La banque doit fournir les informations nécessaires à cet effet.
 
-1 Les banques ou les personnes visées à l’art. 1b LB appellent publiquement les
+<sup>3</sup> Le plan de stabilisation et le plan de liquidation doivent tenir compte des dispositions relatives à la stabilisation, à l’assainissement et à la liquidation émises par les autorités de surveillance et les banques centrales étrangères.
 
-ayants droit à faire valoir leurs prétentions sur les avoirs qui sont en déshérence
-depuis 50 ans dans le délai d’un an (délai d’annonce).
-2 La publication n’est pas requise pour les avoirs ne dépassant pas 500 francs.
-3 Pour autant qu’elles soient disponibles et dans la mesure où aucun intérêt mani-
+<sup>4</sup> La banque d’importance systémique remet à la FINMA chaque année, avant la fin du deuxième trimestre, le plan de stabilisation et les informations nécessaires au plan de liquidation. Les mêmes documents doivent être remis si des modifications impliquent un remaniement du document ou si la FINMA le demande.
 
-feste de l’ayant droit ne s’y oppose, les indications suivantes doivent figurer dans la
-publication:
-a.
+<sup>5</sup> Lors de la remise des documents, elle décrit les mesures mentionnées à l’art. 66 qui visent à améliorer la capacité d’assainissement et de liquidation en Suisse et à l’étranger qu’elle a prévues ou déjà réalisées.
 
-l’adresse à laquelle l’annonce doit être transmise;
+###### Art. 65[^47] Remises sur les fonds supplémentaires destinés à absorber les pertes (art. 10, al. 3, LB)
 
-b.
+<sup>1</sup> La FINMA accorde des remises sur les fonds supplémentaires visés aux art. 132 et 133 OFR[^48] si la banque d’importance systémique améliore très vraisemblablement sa capacité d’assainissement et de liquidation en Suisse et à l’étranger grâce à des mesures selon l’art. 66. Pour ce faire, elle tient compte du degré d’application de ces mesures en Suisse et à l’étranger.
 
-le nom, la date de naissance et la nationalité, ou la raison sociale, de l’ayant
-droit, ainsi que son dernier domicile ou siège social connu;
+<sup>2</sup> L’al. 1 ne s’applique pas au respect des exigences énoncées à l’art. 9, al. 2, let. d, LB[^49].
 
-c.
+###### Art. 66 Mesures visant à améliorer la capacité d’assainissement et de liquidation (art. 10, al. 3, LB)
 
-le numéro de compte ou de livret si les indications disponibles semblent insuffisantes pour permettre l’identification de l’ayant droit.
+Les mesures visant à améliorer la capacité d’assainissement et de liquidation de la banque peuvent notamment comprendre les éléments suivants:
 
-4 La publication doit mentionner expressément que:
+- a.
+  améliorations et décentralisations structurelles:
+  - 1. structure juridique axée sur les unités d’affaires (*business-aligned legal entities*),
+  - 2. création d’unités de service juridiquement indépendantes,
+  - 3. suppression ou prévention des devoirs d’assistance de fait, notamment en créant une structure de conduite indépendante,
+  - 4. réduction des asymétries géographiques ou bilancielles;
+- b.[^50]
+  décentralisations financières pour limiter les risques de contagion:
+  - 1. réduction des participations en capital entre entités juridiques de même niveau,
+  - 2. limitation de l’octroi de crédits et de garanties sans sûretés entre entités juridiques de même niveau au sein du groupe financier,
+  - 3. création d’une structure incitative en vue d’un financement interne aussi proche que possible du marché;
+- c.
+  décentralisation opérationnelle pour protéger les données et poursuivre les principales prestations d’exploitation:
+  - 1. octroi d’un accès aux portefeuilles de données, aux banques de données et aux moyens informatiques et garantie de leur utilisation,
+  - 2. séparation ou dissociation durable des fonctions essentielles,
+  - 3. accès aux systèmes essentiels à l’exploitation et poursuite de leur utilisation.
 
-a.
+# Chapitre 8 Dispositions finales
 
-la banque ou la personne visée à l’art. 1b LB peut facturer au prétendant les
-frais occasionnés pour l’examen de l’annonce aux conditions énoncées à
-l’art. 53, al. 3;
+###### Art. 67 Abrogation d’un autre acte
 
-b.
+L’ordonnance du 17 mai 1972 sur les banques[^51] est abrogée.
 
-la liquidation des avoirs en déshérence entraînera l’extinction de toute prétention sur ces derniers.
-
-Art. 50
-
-Supports de publication
-(art. 37m, al. 1 et 4, LB)
-
-1 L’appel visé à l’art. 49 est publié dans la Feuille officielle suisse du commerce
-(FOSC).
-2 En lieu et place de la publication dans la FOSC, les banques ou les personnes
-
-visées à l’art. 1b LB peuvent publier les appels sur une plateforme électronique
-organisée et gérée par elles.
-3 S’il ressort du cas d’espèce que, pour trouver les ayants droit, il est indiqué de
-
-procéder à la publication par un autre moyen de communication, la banque ou la
-personne visée à l’art. 1b LB publie également l’appel par cet autre moyen.
-
-23
-
-952.02
-
-Banques et caisses d’épargne
-
-4 La banque ou la personne visée à l’art. 1b LB tient compte en l’occurrence du
-
-dernier domicile, lieu de séjour ou siège social connu de l’ayant droit.
-5 La publication peut regrouper divers avoirs en déshérence.
-
-Art. 51
-
-Répétition de la publication
-(art. 37m, al. 1 et 4, LB)
-
-Si de nouveaux renseignements sur les ayants droit sont obtenus avant la clôture de
-la liquidation (art. 57), la banque ou la personne visée à l’art. 1b LB modifie l’appel
-en conséquence et le publie à nouveau. Un nouveau délai d’annonce d’un an commence à courir dès la publication.
-Art. 52
-
-Frais de publication
-(art. 37m, al. 1 et 4, LB)
-
-1 Les frais de publication sont débités des avoirs en déshérence concernés.
-2 Ils doivent se situer dans un rapport de proportionnalité raisonnable avec ces
-
-avoirs.
-Art. 53
-
-Examen des annonces
-(art. 37m, al. 1 et 4, LB)
-
-1 La banque ou la personne visée à l’art. 1b LB examine le bien-fondé des prétentions sur les avoirs en déshérence qui lui sont annoncées à la lumière des dispositions légales et contractuelles applicables dans le cas d’espèce.
-2 Si l’examen conclut au bien-fondé des prétentions, les avoirs concernés ne sont
-plus réputés être en déshérence.
-3 Si une prétention est manifestement infondée et que le prétendant ne peut faire
-valoir aucun lien crédible avec les avoirs réclamés, la banque ou la personne visée à
-l’art. 1b LB peut lui demander le remboursement des frais occasionnés par l’examen
-de la prétention.
-4 La banque ou la personne visée à l’art. 1b LB documente les résultats de ses exa-
-
-mens de manière à en garantir la plausibilité et la traçabilité.
-
-Section 4
-
-Liquidation
-
-Art. 54
-
-Procédure
-(art. 37m, al. 1 et 4, LB)
-
-1 La banque ou la personne visée à l’art. 1b LB liquide les avoirs en déshérence si:
-
-24
-
-a.
-
-aucune annonce ne lui est parvenue: au plus tard deux ans après l’expiration
-du délai d’annonce;
-
-b.
-
-des annonces lui sont parvenues: au plus tard deux ans après qu’il est établi
-que les prétentions étaient infondées.
-
-952.02
-
-O sur les banques
-
-2 La banque ou la personne visée à l’art. 1b LB propose à la Confédération de re-
-
-prendre les avoirs en déshérence qui ne sont pas réalisables ou n’ont pas de valeur de
-liquidation. Si celle-ci refuse, la banque ou la personne visée à l’art. 1b LB peut les
-détruire.
-Art. 55
-
-Procès-verbal de décision de liquidation
-(art. 37m, al. 1 et 4, LB)
-
-1 La banque ou la personne visée à l’art. 1b LB dresse un procès-verbal de sa déci-
-
-sion de liquider les avoirs en déshérence.
-2 Le procès-verbal inclut:
-
-a.
-
-la documentation de l’examen prévu à l’art. 53;
-
-b.
-
-une liste des avoirs à liquider;
-
-c.
-
-l’indication de la procédure de liquidation prévue.
-
-Art. 56
-
-Procès-verbal de liquidation
-(art. 37m, al. 1 et 4, LB)
-
-1 La banque ou la personne visée à l’art. 1b LB dresse un procès-verbal de liquida-
-
-tion.
-2 Pour tout avoir liquidé, le procès-verbal renseigne notamment sur:
-
-a.
-
-le type de liquidation;
-
-b.
-
-le produit de la liquidation;
-
-c.
-
-les frais de liquidation.
-
-Art. 57
-
-Produit et clôture de la liquidation
-(art. 37m, al. 2 à 4, LB)
-
-1 Les frais de liquidation sont débités du produit de la liquidation.
-2 La banque ou la personne visée à l’art. 1b LB vire le produit net de la liquidation à
-
-l’Administration fédérale des finances au moins une fois par an.
-3 Le virement est réputé clore la liquidation.
-4 La clôture de la liquidation entraîne l’extinction des prétentions des ayants droit.
-
-Les prétentions sur les avoirs en déshérence non réalisables s’éteignent avec le
-transfert des avoirs à la Confédération ou avec leur destruction.
-5 Si un ayant droit fait valoir des prétentions sur les avoirs en déshérence après la
-
-liquidation, mais avant le virement, ces prétentions portent uniquement sur le produit
-de la liquidation.
-6 Si les avoirs en déshérence sont enregistrés dans une base de données, la banque ou
-
-la personne visée à l’art. 1b LB y signale la clôture de leur liquidation.
-
-25
-
-952.02
-Art. 58
-
-Banques et caisses d’épargne
-
-Conservation des documents
-(art. 37l et 37m, al. 4, LB)
-
-La banque ou la personne visée à l’art. 1b LB liquidatrice conserve les documents
-relatifs à la reprise, à la liquidation et au virement à la Confédération conformément
-aux dispositions légales applicables.
-Art. 59
-
-Liquidation sans publication préalable
-(art. 37m, al. 1 et 4, LB)
-
-1 Les art. 54 à 57 s’appliquent par analogie aux avoirs en déshérence qui, en vertu de
-
-l’art. 37m, al. 1, 2e phrase, LB, sont liquidés sans publication préalable.
-2 La valeur de ces avoirs est calculée en fonction de la valeur totale des avoirs en
-
-déshérence du même ayant droit qui sont comptabilisés, gardés en dépôt ou gérés
-par la banque ou la personne visée à l’art. 1b LB.
-
-Chapitre 7
-Dispositions spéciales applicables aux banques
-d’importance systémique
-Section 1
-Plan d’urgence
-Art. 60
-
-Plan d’urgence
-(art. 8, 9, al. 2, let. d, et 10, al. 2, LB)
-
-1 La
-
-banque d’importance systémique s’assure que ses fonctions d’importance
-systémique au sens de l’art. 8 LB peuvent être poursuivies sans interruption, indépendamment des autres parties de la banque, en cas de menace d’insolvabilité. Elle
-prend les mesures nécessaires à cet effet.
-
-2 Elle décrit dans un plan d’urgence les mesures requises et prouve ainsi à la FINMA
-
-qu’elle est à même de remplir ses obligations selon l’al. 1, 1re phrase, conformément
-à l’expérience générale et en l’état actuel des connaissances.
-3 Dans les trois ans suivant la constatation de leur importance systémique par la
-BNS, les banques d’importance systémique qui ne sont pas actives au niveau international au sens de l’art. 124a OFR42 doivent établir un plan d’urgence suisse applicable. La FINMA peut prolonger ce délai dans des cas justifiés. Les mesures du plan
-d’urgence doivent être appliquées à titre préparatoire si cela est nécessaire à la
-poursuite sans interruption des fonctions d’importance systémique.43
-4 La
-
-banque d’importance systémique doit actualiser le plan d’urgence chaque
-année, avant la fin du deuxième trimestre, et le remettre à la FINMA. Des actualisations doivent également être remises si des modifications impliquent un remaniement du document ou si la FINMA le demande.
-
-42
-43
-
-26
-
-RS 952.03
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 1725).
-
-952.02
-
-O sur les banques
-
-Art. 61
-
-Contrôle du plan d’urgence
-(art. 10, al. 2, LB)
-
-1 La FINMA examine les mesures du plan d’urgence quant à leur efficacité en cas de
-
-menace d’insolvabilité de la banque. Lors de cet examen, elle tient compte du degré
-d’application des mesures prévues à l’art. 60, al. 3. Elle examine notamment si:
-a.
-
-la poursuite des fonctions d’importance systémique est garantie sur le plan
-technique aussi bien qu’organisationnel, en tenant compte du temps à disposition, du coût, des obstacles juridiques et des ressources nécessaires;
-
-b.
-
-les rapports juridiques et économiques au sein du groupe financier, notamment les garanties et les financements internes, et les rapports de même nature relatifs aux clients et à d’autres tiers n’entravent pas la poursuite des
-fonctions d’importance systémique;
-
-c.
-
-la planification des fonds propres et des liquidités destinés à la poursuite des
-fonctions d’importance systémique prévoit une dotation correspondante suffisante pour appliquer le plan d’urgence;
-
-d.
-
-des processus adéquats et l’infrastructure requise pour l’opérabilité des fonctions d’importance systémique sont prévus et l’accès aux ressources nécessaires est garanti à tout moment, indépendamment des parties de la banque
-n’ayant pas une importance systémique;
-
-e.
-
-les ressources humaines nécessaires à la poursuite des fonctions d’importance systémique sont disponibles, fonctions de conduite et de contrôle comprises;
-
-f.
-
-les contrats relatifs à la poursuite des fonctions d’importance systémique
-conclus au sein du groupe, notamment les garanties et les financements internes, de même que les contrats de même nature conclus avec des clients et
-d’autres tiers sont enregistrés avec les documents d’affaires correspondants
-et si la liste est mise à jour régulièrement;
-
-g.
-
-le plan d’urgence est compatible avec les lois et les exigences de surveillance essentielles à l’étranger.
-
-2 La capacité globale de liquidation fait partie de l’examen du plan d’urgence suisse
-
-pour autant qu’elle soit déterminante pour la mise en œuvre de ce plan.44
-Art. 62
-
-Correction des lacunes et mesures ordonnées
-(art. 10, al. 2, LB)
-
-1 Si le plan d’urgence ne répond pas aux exigences relatives à la poursuite des fonc-
-
-tions d’importance systémique en cas de menace d’insolvabilité, la FINMA fixe à la
-banque un délai adéquat pour corriger les lacunes constatées. Elle peut à cet égard
-faire des propositions concrètes.
-2 Si la banque ne comble pas ces lacunes dans le délai imparti, la FINMA lui accorde un délai supplémentaire. Lorsque les lacunes ne sont toujours pas corrigées à
-
-44
-
-Introduit par le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-
-27
-
-952.02
-
-Banques et caisses d’épargne
-
-l’issue du délai supplémentaire, la FINMA peut notamment ordonner les mesures
-suivantes:
-a.
-
-constitution d’une entité juridique indépendante en Suisse, à laquelle les
-fonctions d’importance systémique pourront être transférées;
-
-b.
-
-adaptation de la structure juridique et opérationnelle de la banque afin que
-les fonctions d’importance systémique puissent être dissociées rapidement;
-
-c.
-
-dissociation de l’infrastructure et des services nécessaires à la poursuite des
-fonctions d’importance systémique dans une société dirigée de manière centralisée au sein du groupe financier ou dans une entité hors de ce dernier.
-
-Art. 63
-
-Déclenchement du plan d’urgence
-(art. 25 et 26 LB)
-
-1 Lorsque les conditions prévues à l’art. 25, al. 1, LB sont remplies, la FINMA peut
-
-ordonner, sur la base du plan d’urgence, les mesures protectrices et les mesures
-applicables en cas d’insolvabilité selon le chapitre XI de la loi qui sont requises pour
-garantir les fonctions d’importance systémique.
-2 Une banque d’importance systémique ne satisfait pas aux exigences en matière de
-
-fonds propres selon l’art. 25, al. 1, LB:
-a.45 lorsque les fonds propres de base durs pris en compte sont inférieurs à 5 %
-des positions pondérées en fonction des risques, ou
-b.
-
-dans le cas prévu à l’art. 42, al. 4, OFR.
-
-Section 2
-Amélioration de la capacité d’assainissement et de liquidation
-Art. 64
-
-Plan de stabilisation et plan de liquidation
-(art. 9, 25 ss LB)
-
-1 La banque d’importance systémique est tenue d’élaborer un plan de stabilisation
-
-(recovery plan). La banque y présente les mesures qu’elle entend prendre pour se
-stabiliser durablement en cas de crise de manière à pouvoir poursuivre son activité
-sans intervention de l’Etat. Ce plan doit être soumis à l’approbation de la FINMA.
-2 La FINMA élabore un plan de liquidation (resolution plan) dans lequel elle in-
-
-dique comment réaliser l’assainissement ou la liquidation de la banque d’importance
-systémique qu’elle a ordonnés. La banque doit fournir les informations nécessaires à
-cet effet.
-3 Le plan de stabilisation et le plan de liquidation doivent tenir compte des disposi-
-
-tions relatives à la stabilisation, à l’assainissement et à la liquidation émises par les
-autorités de surveillance et les banques centrales étrangères.
-
-45
-
-28
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 1725).
-
-952.02
-
-O sur les banques
-
-4 La banque d’importance systémique remet à la FINMA chaque année, avant la fin
-
-du deuxième trimestre, le plan de stabilisation et les informations nécessaires au plan
-de liquidation. Les mêmes documents doivent être remis si des modifications impliquent un remaniement du document ou si la FINMA le demande.
-5 Lors de la remise des documents, elle décrit les mesures mentionnées à l’art. 66 qui
-
-visent à améliorer la capacité d’assainissement et de liquidation en Suisse et à
-l’étranger qu’elle a prévues ou déjà réalisées.
-Art. 6546
-
-Remises sur les fonds supplémentaires destinés à absorber les pertes
-(art. 10, al. 3, LB)
-
-1 La FINMA accorde des remises sur les fonds supplémentaires visés aux art. 132 et
-
-133 OFR47 si la banque d’importance systémique améliore très vraisemblablement
-sa capacité d’assainissement et de liquidation en Suisse et à l’étranger grâce à des
-mesures selon l’art. 66. Pour ce faire, elle tient compte du degré d’application de ces
-mesures en Suisse et à l’étranger.
-2 L’al. 1 ne s’applique pas au respect des exigences énoncées à l’art. 9, al. 2, let. d,
-
-LB48.
-Art. 66
-
-Mesures visant à améliorer la capacité d’assainissement et
-de liquidation
-(art. 10, al. 3, LB)
-
-Les mesures visant à améliorer la capacité d’assainissement et de liquidation de la
-banque peuvent notamment comprendre les éléments suivants:
-a.
-
-améliorations et décentralisations structurelles:
-1. structure juridique axée sur les unités d’affaires (business-aligned legal
-entities),
-2. création d’unités de service juridiquement indépendantes,
-3. suppression ou prévention des devoirs d’assistance de fait, notamment
-en créant une structure de conduite indépendante,
-4. réduction des asymétries géographiques ou bilancielles;
-
-b.49 décentralisations financières pour limiter les risques de contagion:
-1. réduction des participations en capital entre entités juridiques de même
-niveau,
-2. limitation de l’octroi de crédits et de garanties sans sûretés entre entités
-juridiques de même niveau au sein du groupe financier,
-3. création d’une structure incitative en vue d’un financement interne aussi proche que possible du marché;
-46
-47
-48
-49
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 1725).
-RS 952.03
-RS 952.0
-Nouvelle teneur selon le ch. 11 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-
-29
-
-952.02
-c.
-
-Banques et caisses d’épargne
-
-décentralisation opérationnelle pour protéger les données et poursuivre les
-principales prestations d’exploitation:
-1. octroi d’un accès aux portefeuilles de données, aux banques de données
-et aux moyens informatiques et garantie de leur utilisation,
-2. séparation ou dissociation durable des fonctions essentielles,
-3. accès aux systèmes essentiels à l’exploitation et poursuite de leur utilisation.
-
-Chapitre 8
-
-Dispositions finales
-
-Art. 67
-
-Abrogation d’un autre acte
-
-L’ordonnance du 17 mai 1972 sur les banques50 est abrogée.
-Art. 68
-
-Modification d’autres actes
+###### Art. 68 Modification d’autres actes
 
 La modification d’autres actes est réglée à l’annexe 2.
-Art. 69
 
-Dispositions transitoires
+###### Art. 69 Dispositions transitoires
 
-1 Pendant les deux premiers exercices qui suivent l’entrée en vigueur de la présente
+<sup>1</sup> Pendant les deux premiers exercices qui suivent l’entrée en vigueur de la présente ordonnance, les banques peuvent inscrire globalement à l’actif les corrections de valeur visées à l’art. 27, al. 1 en tant que montant total ou partiel (poste négatif). La FINMA règle les détails.
 
-ordonnance, les banques peuvent inscrire globalement à l’actif les corrections de
-valeur visées à l’art. 27, al. 1 en tant que montant total ou partiel (poste négatif). La
-FINMA règle les détails.
-2 Le principe de l’évaluation individuelle selon l’art. 27, al. 2 doit être appliqué aux
+<sup>2</sup> Le principe de l’évaluation individuelle selon l’art. 27, al. 2 doit être appliqué aux participations, aux immobilisations corporelles et aux valeurs immatérielles au plus tard le 1<sup>er</sup> janvier 2020. Les pertes non réalisées et non enregistrées doivent figurer dans l’annexe aux comptes annuels.
 
-participations, aux immobilisations corporelles et aux valeurs immatérielles au plus
-tard le 1er janvier 2020. Les pertes non réalisées et non enregistrées doivent figurer
-dans l’annexe aux comptes annuels.
-3 Les banques d’importance systémique qui sont actives au niveau international au
+<sup>3</sup> Les banques d’importance systémique qui sont actives au niveau international au sens de l’art. 124*a* OFR[^52] ont jusqu’au 31 décembre 2019 pour appliquer à titre préparatoire les mesures du plan d’urgence suisse visé à l’art. 60, al. 3, si cela est nécessaire à la poursuite sans interruption des fonctions d’importance systémique. La FINMA peut prolonger ce délai dans des cas justifiés.[^53]
 
-sens de l’art. 124a OFR51 ont jusqu’au 31 décembre 2019 pour appliquer à titre
-préparatoire les mesures du plan d’urgence suisse visé à l’art. 60, al. 3, si cela est
-nécessaire à la poursuite sans interruption des fonctions d’importance systémique.
-La FINMA peut prolonger ce délai dans des cas justifiés.52
-4 L’établissement et la publication des comptes intermédiaires de 2015 peuvent être
+<sup>4</sup> L’établissement et la publication des comptes intermédiaires de 2015 peuvent être effectués selon le droit actuel, à l’exception de la règle au sens de l’art. 23*b*, al. 1, du droit antérieur.
 
-effectués selon le droit actuel, à l’exception de la règle au sens de l’art. 23b, al. 1, du
-droit antérieur.
+<sup>5</sup> La FINMA peut accorder des délais appropriés aux banques pour la mise en œuvre des mesures au sens de l’art. 12, al. 2<sup>bis</sup>.[^54]
 
-50
+###### Art. 70 Entrée en vigueur
 
-51
-52
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2015.
 
-30
-
-[RO 1972 832 1916, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 ch. 1, 1998 16,
-2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 annexe 7 ch. 1, 2008 1199 5363 annexe ch. 7, 2009 5279, 2011 931, 2012 5435 5441 annexe 6 ch. 2 7251 art. 32]
-RS 952.03
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 1725).
-
-952.02
-
-O sur les banques
-
-5 La FINMA peut accorder des délais appropriés aux banques pour la mise en œuvre
-
-des mesures au sens de l’art. 12, al. 2bis.53
-Art. 70
-
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er janvier 2015.
-2 La FINMA peut autoriser l’application des dispositions relatives à l’établissement
-
-des comptes figurant au chapitre 4 à l’exercice précédant l’entrée en vigueur de la
-présente ordonnance.
-
-53
-
-Introduit par le ch. 11 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-
-31
-
-952.02
-
-Banques et caisses d’épargne
+<sup>2</sup> La FINMA peut autoriser l’application des dispositions relatives à l’établissement des comptes figurant au chapitre 4 à l’exercice précédant l’entrée en vigueur de la présente ordonnance.
 
 Annexe 1
+
 (art. 28)
 
-Structure minimale des comptes annuels
-A. Bilan
-1. Actifs
+# Structure minimale des comptes annuels
+
+## A. Bilan
+
+### 1. Actifs
+
 Les postes suivants doivent figurer séparément à l’actif du bilan:
-1.1
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
-1.8
-1.9
-1.10
-1.11
-1.12
-1.13
-1.14
-1.15
-1.16
-1.16.1
-1.16.1.1
 
-Liquidités
-Créances sur les banques
-Créances résultant d’opérations de financement de titres
-Créances sur la clientèle
-Créances hypothécaires
-Opérations de négoce
-Valeurs de remplacement positives d’instruments financiers dérivés
-Autres instruments financiers évalués à la juste valeur
-Immobilisations financières
-Comptes de régularisation
-Participations
-Immobilisations corporelles
-Valeurs immatérielles
-Autres actifs
-Capital social non libéré
-Total des actifs
-Total des créances subordonnées
-dont avec obligation de conversion et/ou abandon de créance
+1.1 Liquidités
 
-2. Passifs
+1.2 Créances sur les banques
+
+1.3 Créances résultant d’opérations de financement de titres
+
+1.4 Créances sur la clientèle
+
+1.5 Créances hypothécaires
+
+1.6 Opérations de négoce
+
+1.7 Valeurs de remplacement positives d’instruments financiers dérivés
+
+1.8 Autres instruments financiers évalués à la juste valeur
+
+1.9 Immobilisations financières
+
+1.10 Comptes de régularisation
+
+1.11 Participations
+
+1.12 Immobilisations corporelles
+
+1.13 Valeurs immatérielles
+
+1.14 Autres actifs
+
+1.15 Capital social non libéré
+
+1.16 Total des actifs
+
+1.16.1 Total des créances subordonnées
+
+1.16.1.1 dont avec obligation de conversion et/ou abandon de créance
+
+### 2. Passifs
+
 Les postes suivants doivent figurer séparément au passif du bilan:
-2.1
-Engagements envers les banques
-2.2
-Engagements résultant d’opérations de financement de titres
-2.3
-Engagements résultant des dépôts de la clientèle
-2.4
-Engagements résultant d’opérations de négoce
-2.5
-Valeurs de remplacement négatives d’instruments financiers dérivés
-2.6
-Engagements résultant des autres instruments financiers évalués à la
-juste valeur
-2.7
-Obligations de caisse
-2.8
-Emprunts et prêts des centrales d’émission de lettres de gage
-2.9
-Comptes de régularisation
-2.10
-Autres passifs
-2.11
-Provisions
-2.12
-Réserves pour risques bancaires généraux
-2.13
-Capital social
-2.14
-Réserve légale issue du capital
-2.14.1
-dont réserve issue d’apports en capital exonérés fiscalement
-32
 
-O sur les banques
+2.1 Engagements envers les banques
 
-2.15
-2.16
-2.17
-2.18
-2.19
-2.20
-2.20.1
-2.20.1.1
+2.2 Engagements résultant d’opérations de financement de titres
 
-952.02
+2.3 Engagements résultant des dépôts de la clientèle
 
-Réserve légale issue du bénéfice
-Réserves facultatives issues du bénéfice
-Propres parts du capital (poste négatif)
-Bénéfice reporté / perte reportée
-Bénéfice / perte (résultat de la période)
-Total des passifs
-Total des engagements subordonnés
-dont avec obligation de conversion et/ou abandon de créance
+2.4 Engagements résultant d’opérations de négoce
 
-3. Opérations hors bilan
-3.1
-3.2
-3.3
-3.4
+2.5 Valeurs de remplacement négatives d’instruments financiers dérivés
 
-Engagements conditionnels
-Engagements irrévocables
-Engagements de libérer et d’effectuer des versements supplémentaires
-Crédits par engagement
+2.6 Engagements résultant des autres instruments financiers évalués à la juste valeur
 
-D’autres postes significatifs doivent également apparaître dans le bilan ou dans
-l’annexe.
+2.7 Obligations de caisse
+
+2.8 Emprunts et prêts des centrales d’émission de lettres de gage
+
+2.9 Comptes de régularisation
+
+2.10 Autres passifs
+
+2.11 Provisions
+
+2.12 Réserves pour risques bancaires généraux
+
+2.13 Capital social
+
+2.14 Réserve légale issue du capital
+
+2.14.1 dont réserve issue d’apports en capital exonérés fiscalement
+
+2.15 Réserve légale issue du bénéfice
+
+2.16 Réserves facultatives issues du bénéfice
+
+2.17 Propres parts du capital (poste négatif)
+
+2.18 Bénéfice reporté / perte reportée
+
+2.19 Bénéfice / perte (résultat de la période)
+
+2.20 Total des passifs
+
+2.20.1 Total des engagements subordonnés
+
+2.20.1.1 dont avec obligation de conversion et/ou abandon de créance
+
+### 3. Opérations hors bilan
+
+3.1 Engagements conditionnels
+
+3.2 Engagements irrévocables
+
+3.3 Engagements de libérer et d’effectuer des versements supplémentaires
+
+3.4 Crédits par engagement
+
+D’autres postes significatifs doivent également apparaître dans le bilan ou dans l’annexe.
+
 Le bilan doit indiquer les chiffres de l’exercice précédent.
 
-B. Compte de résultat
-Les postes suivants doivent figurer séparément dans le compte de résultat présenté
-sous forme de liste:
-1
-1.1
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
+## B. Compte de résultat
 
-Résultat des opérations d’intérêts
-Produit des intérêts et des escomptes
-Produit des intérêts et des dividendes des opérations de négoce
-Produit des intérêts et des dividendes des immobilisations financières
-Charges d’intérêts
-Résultat brut des opérations d’intérêts (1.1 + 1.2 + 1.3 – 1.4)
-Variations des corrections de valeur pour risques de défaillance et pertes
-liées aux opérations d’intérêts
-Sous-total résultat net des opérations d’intérêts (1.5 –/+ 1.6)
+Les postes suivants doivent figurer séparément dans le compte de résultat présenté sous forme de liste:
 
-2
-2.1
-2.2
-2.3
-2.4
-2.5
+1 Résultat des opérations d’intérêts
 
-Résultat des opérations de commissions et des prestations de service
-Produit des commissions sur les titres et les opérations de placement
-Produit des commissions sur les opérations de crédit
-Produit des commissions sur les autres prestations de service
-Charges de commissions
-Sous-total résultat des opérations de commissions et des prestations de
-service (2.1 + 2.2 + 2.3 – 2.4)
+1.1 Produit des intérêts et des escomptes
 
-3
+1.2 Produit des intérêts et des dividendes des opérations de négoce
 
-Résultat des opérations de négoce et de l’option de la juste valeur
+1.3 Produit des intérêts et des dividendes des immobilisations financières
 
-4
-4.1
-4.2
-4.3
-4.4
+1.4 Charges d’intérêts
 
-Autres résultats ordinaires
-Résultat des aliénations d’immobilisations financières
-Produit des participations
-Résultat des immeubles
-Autres produits ordinaires
-33
+1.5 Résultat brut des opérations d’intérêts (1.1 + 1.2 + 1.3 – 1.4)
 
-952.02
+1.6 Variations des corrections de valeur pour risques de défaillance et pertes liées aux opérations d’intérêts
 
-Banques et caisses d’épargne
+1.7 Sous-total résultat net des opérations d’intérêts (1.5 –/+ 1.6)
 
-4.5
-4.6
+2 Résultat des opérations de commissions et des prestations de service
 
-Autres charges ordinaires
-Sous-total autres résultats ordinaires (4.1 + 4.2 + 4.3 + 4.4 – 4.5)
+2.1 Produit des commissions sur les titres et les opérations de placement
 
-5
-5.1
-5.2
-5.3
+2.2 Produit des commissions sur les opérations de crédit
 
-Charges d’exploitation
-Charges de personnel
-Autres charges d’exploitation
-Sous-total charges d’exploitation (5.1 + 5.2)
+2.3 Produit des commissions sur les autres prestations de service
 
-6
+2.4 Charges de commissions
 
-Corrections de valeur sur participations, amortissements sur immobilisations corporelles et valeurs immatérielles
+2.5 Sous-total résultat des opérations de commissions et des prestations de service (2.1 + 2.2 + 2.3 – 2.4)
 
-7
+3 Résultat des opérations de négoce et de l’option de la juste valeur
 
-Variations des provisions et autres corrections de valeur, pertes
+4 Autres résultats ordinaires
 
-8
+4.1 Résultat des aliénations d’immobilisations financières
 
-Résultat opérationnel (1.7 + 2.5 + 3 + 4.6 – 5.3 – 6 –/+ 7)
+4.2 Produit des participations
 
-9
+4.3 Résultat des immeubles
 
-Produits extraordinaires
+4.4 Autres produits ordinaires
 
-10
+4.5 Autres charges ordinaires
 
-Charges extraordinaires
+4.6 Sous-total autres résultats ordinaires (4.1 + 4.2 + 4.3 + 4.4 – 4.5)
 
-11
+5 Charges d’exploitation
 
-Variations des réserves pour risques bancaires généraux
+5.1 Charges de personnel
 
-12
+5.2 Autres charges d’exploitation
 
-Impôts
+5.3 Sous-total charges d’exploitation (5.1 + 5.2)
 
-13
+6 Corrections de valeur sur participations, amortissements sur immobilisations corporelles et valeurs immatérielles
 
-Bénéfice / perte (résultat de la période)
+7 Variations des provisions et autres corrections de valeur, pertes
 
-D’autres postes significatifs doivent également apparaître dans le compte de résultat
-ou dans l’annexe.
+8 Résultat opérationnel (1.7 + 2.5 + 3 + 4.6 – 5.3 – 6 –/+ 7)
+
+9 Produits extraordinaires
+
+10 Charges extraordinaires
+
+11 Variations des réserves pour risques bancaires généraux
+
+12 Impôts
+
+13 Bénéfice / perte (résultat de la période)
+
+D’autres postes significatifs doivent également apparaître dans le compte de résultat ou dans l’annexe.
+
 Le compte de résultat doit indiquer les chiffres de la période correspondante précédente.
 
-C. Tableau des flux de trésorerie
-Le tableau des flux de trésorerie doit indiquer les sources et emplois de fonds qui
-sont à l’origine de la variation des liquidités durant l’exercice.
+## C. Tableau des flux de trésorerie
+
+Le tableau des flux de trésorerie doit indiquer les sources et emplois de fonds qui sont à l’origine de la variation des liquidités durant l’exercice.
+
 Il comprend au moins les composantes suivantes:
-–
 
-flux de fonds du résultat opérationnel;
+- – flux de fonds du résultat opérationnel;
+- – flux de fonds des transactions relatives aux capitaux propres;
+- – flux de fonds des mutations relatives aux participations, immobilisations corporelles et valeurs immatérielles;
+- – flux de fonds de l’activité bancaire.
 
-–
+## D. État des capitaux propres
 
-flux de fonds des transactions relatives aux capitaux propres;
+L’état des capitaux propres montre de façon synoptique le solde initial, le solde final et une réconciliation entre ces deux chiffres pour chaque composante significative des capitaux propres, et ce pour chaque période de référence. Chaque mouvement significatif pour l’analyse de la situation économique doit être présenté séparément.
 
-–
+## E. Annexe
 
-flux de fonds des mutations relatives aux participations, immobilisations
-corporelles et valeurs immatérielles;
-
-–
-
-flux de fonds de l’activité bancaire.
-
-D. Etat des capitaux propres
-L’état des capitaux propres montre de façon synoptique le solde initial, le solde final
-et une réconciliation entre ces deux chiffres pour chaque composante significative
-des capitaux propres, et ce pour chaque période de référence. Chaque mouvement
-significatif pour l’analyse de la situation économique doit être présenté séparément.
-
-34
-
-O sur les banques
-
-952.02
-
-E. Annexe
 L’annexe doit être structurée comme suit:
-a.
 
-Indication de la raison sociale ou du nom ainsi que de la forme juridique et
-du siège de la banque;
-
-b.
-
-Principes de comptabilisation et d’évaluation:
-1. Indication du type de comptes et, éventuellement, du type du standard
-comptable international reconnu par la FINMA, ainsi que des principes
-de comptabilisation et d’évaluation des différents postes du bilan et des
-opérations hors bilan,
-2. Si des comptes individuels supplémentaires sont établis pour la première fois selon le principe de l’image fidèle: indication du mode de
-calcul des chiffres de l’exercice précédent ou renvoi aux comptes individuels statutaires de l’exercice précédent,
-3. Motivation des modifications des principes de comptabilisation et
-d’évaluation affectant l’exercice de référence, avec indication et commentaire de leurs influences, notamment sur les réserves latentes,
-4. Indications relatives à la saisie des opérations,
-5. Indications relatives au traitement des intérêts en souffrance,
-6. Indications relatives au traitement des différences de conversion des
-monnaies étrangères, à la méthode de conversion utilisée et aux principaux cours de conversion,
-7. Indications relatives au traitement du refinancement des positions contractées dans le cadre de l’activité de négoce;
-
-c.
-
-Indications relatives à la gestion des risques, particulièrement au niveau du
-traitement du risque de variation de taux, des autres risques de marché et des
-risques de crédit;
-
-d.
-
-Commentaire des méthodes appliquées pour l’identification des risques de
-défaillance et pour la détermination du besoin de corrections de valeur;
-
-e.
-
-Commentaire de l’évaluation des sûretés de crédit, en particulier des critères
-importants appliqués à la détermination des valeurs vénales et des valeurs de
-nantissement;
-
-f.
-
-Commentaire de la politique d’affaires lors de la mise en œuvre d’instruments financiers dérivés, y c. les commentaires en lien avec l’utilisation de
-la comptabilité de couverture (hedge accounting);
-
-g.
-
-Commentaire des événements significatifs survenus après la date du bilan;
-
-h.
-
-Motifs qui ont conduit à une démission de l’organe de révision avant le
-terme de son mandat;
-
-i.
-
-Informations relatives au bilan:
-1. Répartition des opérations de financement de titres (actifs et passifs),
-2. Présentation des couvertures des créances et des opérations hors bilan
-ainsi que des créances compromises,
-
-35
-
-952.02
-
-Banques et caisses d’épargne
-
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-
-19.
-20.
-21.
-22.
-
-23.
-24.
-
-54
-55
-
-36
-
-Répartition des opérations de négoce et des autres instruments financiers évalués à la juste valeur (actifs et passifs),
-Présentation des instruments financiers dérivés (actifs et passifs),
-Répartition des immobilisations financières,
-Présentation des participations,
-Indication des entreprises dans lesquelles la banque détient une participation permanente significative, directe ou indirecte,
-Présentation des immobilisations corporelles,
-Présentation des valeurs immatérielles,
-Répartition des autres actifs et autres passifs,
-Indication des actifs mis en gage ou cédés en garantie de propres engagements ainsi que des actifs qui font l’objet d’une réserve de propriété,
-Indication des engagements envers les propres institutions de prévoyance professionnelle ainsi que du nombre et du type des instruments
-de capitaux propres de la banque détenus par ces institutions,
-Indications relatives à la situation économique des propres institutions
-de prévoyance,
-Présentation des produits structurés émis,
-Présentation des emprunts obligataires et des emprunts à conversion
-obligatoire en cours,
-Présentation des corrections de valeur, des provisions et des réserves
-pour risques bancaires généraux ainsi que de leurs variations durant
-l’exercice de référence,
-Présentation du capital social,
-Nombre et valeur des droits de participation ou des options sur de tels
-droits accordés à tous les membres des organes de direction et d’administration ainsi qu’aux collaborateurs, et indications concernant d’éventuels plans de participation des collaborateurs,
-Indication des créances et engagements envers les parties liées,
-Indication des participants significatifs,
-Indications relatives aux propres parts du capital et à la composition du
-capital propre,
-Indications selon l’ordonnance du 20 novembre 2013 contre les rémunérations abusives dans les sociétés anonymes cotées en bourse54 et
-l’art. 663c, al. 3, CO55 applicables aux banques dont les titres de participation sont cotés,
-Présentation de la structure des échéances des instruments financiers,
-Présentation des actifs et passifs répartis entre la Suisse et l’étranger selon le principe du domicile,
-
-RS 221.331
-RS 220
-
-O sur les banques
-
-952.02
-
-25. Répartition du total des actifs par pays ou par groupe de pays (principe
-du domicile),
-26. Répartition du total des actifs selon la solvabilité des groupes de pays
-(domicile du risque),
-27. Présentation des actifs et passifs répartis selon les monnaies les plus
-importantes pour la banque;
-j.
-
-Informations relatives aux opérations hors bilan:
-28. Répartition et commentaires des créances et engagements conditionnels,
-29. Répartition des crédits par engagement,
-30. Répartition des opérations fiduciaires,
-31. Répartition des avoirs administrés et présentation de leur évolution;
-
-k.
-
-Informations relatives au compte de résultat:
-32. Répartition du résultat des opérations de négoce et de l’option de la
-juste valeur,
-33. Indication d’un produit de refinancement significatif dans la rubrique
-Produit des intérêts et des escomptes ainsi que des intérêts négatifs significatifs,
-34. Répartition des charges de personnel,
-35. Répartition des autres charges d’exploitation,
-36. Commentaires des pertes significatives, des produits et charges extraordinaires ainsi que des dissolutions significatives de réserves latentes, de
-réserves pour risques bancaires généraux et de corrections de valeur et
-provisions libérées,
-37. Indication et motivation des réévaluations de participations et d’immobilisations corporelles jusqu’à concurrence de la valeur d’acquisition,
-38. Présentation du résultat opérationnel réparti entre la Suisse et l’étranger
-selon le principe du domicile de l’exploitation,
-39. Présentation des impôts courants et latents, avec indication du taux
-d’imposition,
-40. Indications et commentaires sur le résultat par droit de participation
-pour les banques dont les titres de participation sont cotés.
-
-37
-
-952.02
-
-Banques et caisses d’épargne
+- a. Indication de la raison sociale ou du nom ainsi que de la forme juridique et du siège de la banque;
+- b.
+  Principes de comptabilisation et d’évaluation:
+  - 1. Indication du type de comptes et, éventuellement, du type du standard comptable international reconnu par la FINMA, ainsi que des principes de comptabilisation et d’évaluation des différents postes du bilan et des opérations hors bilan,
+  - 2. Si des comptes individuels supplémentaires sont établis pour la première fois selon le principe de l’image fidèle: indication du mode de calcul des chiffres de l’exercice précédent ou renvoi aux comptes individuels statutaires de l’exercice précédent,
+  - 3. Motivation des modifications des principes de comptabilisation et d’évaluation affectant l’exercice de référence, avec indication et commentaire de leurs influences, notamment sur les réserves latentes,
+  - 4. Indications relatives à la saisie des opérations,
+  - 5. Indications relatives au traitement des intérêts en souffrance,
+  - 6. Indications relatives au traitement des différences de conversion des monnaies étrangères, à la méthode de conversion utilisée et aux principaux cours de conversion,
+  - 7. Indications relatives au traitement du refinancement des positions contractées dans le cadre de l’activité de négoce;
+- c. Indications relatives à la gestion des risques, particulièrement au niveau du traitement du risque de variation de taux, des autres risques de marché et des risques de crédit;
+- d. Commentaire des méthodes appliquées pour l’identification des risques de défaillance et pour la détermination du besoin de corrections de valeur;
+- e. Commentaire de l’évaluation des sûretés de crédit, en particulier des critères importants appliqués à la détermination des valeurs vénales et des valeurs de nantissement;
+- f. Commentaire de la politique d’affaires lors de la mise en œuvre d’instruments financiers dérivés, y c. les commentaires en lien avec l’utilisation de la comptabilité de couverture (*hedge accou**n**ting*);
+- g. Commentaire des événements significatifs survenus après la date du bilan;
+- h. Motifs qui ont conduit à une démission de l’organe de révision avant le terme de son mandat;
+- i.
+  Informations relatives au bilan:
+  - 1. Répartition des opérations de financement de titres (actifs et passifs),
+  - 2. Présentation des couvertures des créances et des opérations hors bilan ainsi que des créances compromises,
+  - 3. Répartition des opérations de négoce et des autres instruments financiers évalués à la juste valeur (actifs et passifs),
+  - 4. Présentation des instruments financiers dérivés (actifs et passifs),
+  - 5. Répartition des immobilisations financières,
+  - 6. Présentation des participations,
+  - 7. Indication des entreprises dans lesquelles la banque détient une participation permanente significative, directe ou indirecte,
+  - 8. Présentation des immobilisations corporelles,
+  - 9. Présentation des valeurs immatérielles,
+  - 10. Répartition des autres actifs et autres passifs,
+  - 11. Indication des actifs mis en gage ou cédés en garantie de propres engagements ainsi que des actifs qui font l’objet d’une réserve de propriété,
+  - 12. Indication des engagements envers les propres institutions de prévoyance professionnelle ainsi que du nombre et du type des instruments de capitaux propres de la banque détenus par ces institutions,
+  - 13. Indications relatives à la situation économique des propres institutions de prévoyance,
+  - 14. Présentation des produits structurés émis,
+  - 15. Présentation des emprunts obligataires et des emprunts à conversion obligatoire en cours,
+  - 16. Présentation des corrections de valeur, des provisions et des réserves pour risques bancaires généraux ainsi que de leurs variations durant l’exercice de référence,
+  - 17. Présentation du capital social,
+  - 18. Nombre et valeur des droits de participation ou des options sur de tels droits accordés à tous les membres des organes de direction et d’administration ainsi qu’aux collaborateurs, et indications concernant d’éventuels plans de participation des collaborateurs,
+  - 19. Indication des créances et engagements envers les parties liées,
+  - 20. Indication des participants significatifs,
+  - 21. Indications relatives aux propres parts du capital et à la composition du capital propre,
+  - 22. Indications selon l’ordonnance du 20 novembre 2013 contre les rémunérations abusives dans les sociétés anonymes cotées en bourse[^55] et l’art. 663*c*, al. 3, CO[^56] applicables aux banques dont les titres de participation sont cotés,
+  - 23. Présentation de la structure des échéances des instruments financiers,
+  - 24. Présentation des actifs et passifs répartis entre la Suisse et l’étranger selon le principe du domicile,
+  - 25. Répartition du total des actifs par pays ou par groupe de pays (principe du domicile),
+  - 26. Répartition du total des actifs selon la solvabilité des groupes de pays (domicile du risque),
+  - 27. Présentation des actifs et passifs répartis selon les monnaies les plus importantes pour la banque;
+- j.
+  Informations relatives aux opérations hors bilan:
+  - 28. Répartition et commentaires des créances et engagements conditionnels,
+  - 29. Répartition des crédits par engagement,
+  - 30. Répartition des opérations fiduciaires,
+  - 31. Répartition des avoirs administrés et présentation de leur évolution;
+- k.
+  Informations relatives au compte de résultat:
+  - 32. Répartition du résultat des opérations de négoce et de l’option de la juste valeur,
+  - 33. Indication d’un produit de refinancement significatif dans la rubrique Produit des intérêts et des escomptes ainsi que des intérêts négatifs significatifs,
+  - 34. Répartition des charges de personnel,
+  - 35. Répartition des autres charges d’exploitation,
+  - 36. Commentaires des pertes significatives, des produits et charges extraordinaires ainsi que des dissolutions significatives de réserves latentes, de réserves pour risques bancaires généraux et de corrections de valeur et provisions libérées,
+  - 37. Indication et motivation des réévaluations de participations et d’immobilisations corporelles jusqu’à concurrence de la valeur d’acquisition,
+  - 38. Présentation du résultat opérationnel réparti entre la Suisse et l’étranger selon le principe du domicile de l’exploitation,
+  - 39. Présentation des impôts courants et latents, avec indication du taux d’imposition,
+  - 40. Indications et commentaires sur le résultat par droit de participation pour les banques dont les titres de participation sont cotés.
 
 Annexe 2
+
 (art. 68)
 
-Modification d’autres actes
+# Modification d’autres actes
+
 Les ordonnances suivantes sont modifiées comme suit:
-…56
 
-56
+...[^57]
 
-38
+Annexe 3
 
-Les mod. peuvent être consultées au RO 2014 1269.
-
-952.02
-
-O sur les banques
-
-Annexe 357
 (art. 2, al. 2 et 3)
 
-Classification des banques
-Catégorie
+# Classification des banques
 
-Critères (en milliards de CHF)
+| Catégorie | Critères (en milliards de CHF) |  |  |
+|---|---|---|---|
+| 1 | Total du bilan | > | 250 |
+|  | Actifs sous gestion | > | 1000 |
+|  | Dépôts privilégiés | > | 30 |
+|  | Fonds propres minimaux | > | 20 |
+| 2 | Total du bilan | > | 100 |
+|  | Actifs sous gestion | > | 500 |
+|  | Dépôts privilégiés | > | 20 |
+|  | Fonds propres minimaux | > | 2 |
+| 3 | Total du bilan | > | 15 |
+|  | Actifs sous gestion | > | 20 |
+|  | Dépôts privilégiés | > | 0,5 |
+|  | Fonds propres minimaux | > | 0,25 |
+| 4 | Total du bilan | > | 1 |
+|  | Actifs sous gestion | > | 2 |
+|  | Dépôts privilégiés | > | 0,1 |
+|  | Fonds propres minimaux | > | 0,05 |
+| 5 | Total du bilan | < | 1 |
+|  | Actifs sous gestion | < | 2 |
+|  | Dépôts privilégiés | < | 0,1 |
+|  | Fonds propres minimaux | < | 0,05 |
 
-1
-
-Total du bilan
-Actifs sous gestion
-Dépôts privilégiés
-Fonds propres minimaux
-
-2
-
-Total du bilan
-Actifs sous gestion
-Dépôts privilégiés
-Fonds propres minimaux
-
-3
-
-Total du bilan
-Actifs sous gestion
-Dépôts privilégiés
-Fonds propres minimaux
-
-4
-
-Total du bilan
-Actifs sous gestion
-Dépôts privilégiés
-Fonds propres minimaux
-
-5
-
-Total du bilan
-Actifs sous gestion
-Dépôts privilégiés
-Fonds propres minimaux
-
-57
-
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
-<
-<
-<
-<
-
-250
-1000
-30
-20
-100
-500
-20
-2
-15
-20
-0,5
-0,25
-1
-2
-0,1
-0,05
-1
-2
-0,1
-0,05
-
-Introduite par le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 1725).
-
-39
-
-952.02
-
-40
-
-Banques et caisses d’épargne
+[^1]: RS 952.0
+[^2]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^3]: Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 5229).
+[^4]: Introduit par l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^5]: Introduit par l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^6]: Nouvelle expression selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229). Il a été tenu compte de cette mod. uniquement dans les disp. mentionnées au RO.
+[^7]: Introduit par l’annexe 1 ch. 11 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^8]: Introduite par le ch. III de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5241).
+[^9]: RS 952.03
+[^10]: Nouvelle teneur selon l’annexe 11 ch. 2 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^11]: RS 950.1
+[^12]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3823).
+[^13]: RS 831.40
+[^14]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3823).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
+[^16]: Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er avr. 2019 (RO 2018 5229).
+[^17]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^20]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^24]: Nouvelle teneur du renvoi selon l’annexe 1 ch. 11 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^25]: Introduit par l’annexe 1 ch. 11 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^26]: Nouvelle teneur de la phrase selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^27]: Introduite par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^28]: RS 952.06
+[^29]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^30]: RS 952.03
+[^31]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^32]: RS 952.03
+[^33]: RS 952.06
+[^34]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^35]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^36]: RS 220
+[^37]: RS 220
+[^38]: RS 220
+[^39]: RS 220
+[^40]: RS 220
+[^41]: RS 220
+[^42]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^43]: RS 952.03
+[^44]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^45]: Introduit par l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^46]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^47]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^48]: RS 952.03
+[^49]: RS 952.0
+[^50]: Nouvelle teneur selon l’annexe 1 ch. 11 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^51]: [RO 1972 832 1916, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 ch. 1, 1998 16, 2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 annexe 7 ch. 1, 2008 1199 5363 annexe ch. 7, 2009 5279, 2011 931, 2012 5435 5441 annexe 6 ch. 2 7251 art. 32]
+[^52]: RS 952.03
+[^53]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^54]: Introduit par l’annexe 1 ch. 11 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^55]: RS 221.331
+[^56]: RS 220
+[^57]: Les mod. peuvent être consultées au RO 2014 1269.
