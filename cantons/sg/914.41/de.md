@@ -1,180 +1,170 @@
 ---
 jurisdiction: "SG"
 number: "914.41"
-title: "Verordnung über das Alpbuch"
+title: "Verordnung über die selbständigen Anteilrechte und das Alpbuch"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.41/versions/1510/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.41/versions/2800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15882"
 format: "lexwork"
 ---
 
 914.41
 
-Verordnung<br>über das Alpbuch
+Verordnung<br>über die selbständigen Anteilrechte und das Alpbuch
 
-vom 22.03.1951 (Stand 01.03.2014)
+(VSAA)
 
-Landammann und Regierungsrat des Kantons St.Gallen,
+vom 02.07.2019 (Stand 01.01.2020)
 
-in Ausführung von Art. 188 des Einführungsgesetzes zum ZGB[^1],
+Die Regierung des Kantons St.Gallen
 
-verordnen:[^2]
+erlässt
 
-# (1.) I. Einrichtung des Alpbuches
+in Ausführung von Art. 187 Abs. 1 Satz 1 und Art. 188 Abs. 2 sowie gestützt auf Art. 194 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911[^1]
 
-###### Art. 1
+als Verordnung:[^2]
 
-<sup>1</sup> Für jede einer privatrechtlichen Korporation nach Art. 44/45 EG zum ZGB[^3] gehörende Alp oder Weide, die in selbständige Anteilrechte (Kuhrechte, Stösse und dergleichen) eingeteilt ist, wird vom Grundbuchamt der Gemeinde, in deren Gebiet der dem Flächenmasse nach grössere Teil des Alp- oder Weidegrundstücks liegt, ein Alpbuch im Sinne von Art. 188 EG zum ZGB[^4] geführt.
+# (1.) I. Allgemeine Bestimmungen
 
-###### Art. 2
+###### Art. 1 Gegenstand
 
-<sup>1</sup> Das Alpbuch bildet einen Bestandteil des Grundbuches. Die Eintragungen in das Alpbuch haben für die Anteilrechte die gleichen Wirkungen wie die Eintragungen in das Grundbuch für die Grundstücke.
+<sup>1</sup> Dieser Erlass regelt:
 
-<sup>2</sup> In den für das Alpgrundstück bestehenden Grundbuchblättern ist auf das Alpbuch hinzuweisen.
+- a) Rechtsgeschäfte über selbständige Anteilrechte an privatrechtlichen Korporationen;
+- b) die Führung des Alpbuchs für Alpen und Weiden im Eigentum von Alpkorporationen.[^3]
 
-###### Art. 3\*
+###### Art. 2 Verhältnis zum Grundbuch
 
-<sup>1</sup> Das Alpbuch wird nach einem einheitlichen, vom Departement des Innern aufgestellten Formular angelegt.
+<sup>1</sup> Soweit dieser Erlass keine Bestimmungen enthält, werden für Eintragungen von selbständigen Anteilrechten die Vorschriften des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^4] über das Grundbuch sowie der eidgenössischen Grundbuchverordnung vom 23. September 2011[^5] und der Verordnung über das Grundbuch vom 7. Januar 2014[^6] über die Führung des Grundbuchs sachgemäss angewendet.
 
-<sup>2</sup> Das Formular enthält die Namen der Alp oder Weide und der Korporation sowie einen Hinweis auf die für das Grundstück bestehenden Grundbuchblätter. Als Grundbelege zum Alpbuch sind in einer besondern Mappe aufzubewahren eine Abschrift der Statuten, Reglemente usw. mit dem Vermerk, dass und wann die Statuten vom Regierungsrat genehmigt[^5] worden sind, ferner eine Bescheinigung der Verwaltung der Alpkorporation über die Gesamtzahl der ganzen Anteilrechte jeder Nutzungsart, z. B. Weide-, Streue-, Holz- oder besondere Gebäudenutzungsrechte.
+# (2.) II. Rechtsgeschäfte über selbständige Anteilrechte
 
-<sup>3</sup> Das Alpbuch hat die zur Darstellung der Rechtsverhältnisse bei den Anteilrechten erforderliche Anzahl von Blättern und schliesslich ein alphabetisch geordnetes, laufend nachzuführendes Verzeichnis der Anteilrechtseigentümer zu enthalten.
+###### Art. 3 Grundbelege
 
-<sup>4</sup> Vor der Übertragung dinglicher Rechte an Anteilrechten ist der Eintrag den allenfalls eingetretenen Veränderungen der Verhältnisse entsprechend zu ergänzen.
+<sup>1</sup> Das Grundbuchamt bewahrt als Grundbelege auf:
 
-###### Art. 4
+- a) eine Kopie der Statuten der privatrechtlichen Korporation mit Vermerk über die Genehmigung durch das Departement des Innern[^7];
+- b) Kopien von Reglementen und weiteren allgemein verbindlichen Erlassen der privatrechtlichen Korporation;
+- c) eine Bescheinigung des obersten Verwaltungsorgans der privatrechtlichen Korporation über die Gesamtzahl der ganzen selbständigen Anteilrechte jeder Nutzungsart, wie Weide-, Streue-, Holz- oder Waldnutzungsrechte, soweit sich diese Angaben nicht aus den Statuten oder aus Reglementen ergeben;
+- d) Verträge über nicht vormerkbare Gebäudenutzungsrechte ohne dingliche Wirkung, insbesondere Alpzimmerrechte. Die Vertragsparteien reichen dem Grundbuchamt Kopien der Verträge ein.
 
-<sup>1</sup> Die Alpbuchblätter werden für jede Alp gesondert geführt. Alle einem Anteilsberechtigten gehörenden Anteilrechte derselben Alp werden auf das gleiche Blatt eingetragen.
+###### Art. 4 Form
 
-<sup>2</sup> Anteilrechte im Gesamteigentum oder im Miteigentum und gesondert verpfändete Anteilrechte werden auf besondere Blätter eingetragen.
+<sup>1</sup> Rechtsgeschäfte über selbständige Anteilrechte bedürfen derselben Form wie Rechtsgeschäfte betreffend Grundstücke.
 
-<sup>3</sup> Teile von weniger als einem Viertel eines Kuhrechtes (Stosses) werden nicht in das Alpbuch aufgenommen (Art. 15).
+###### Art. 5 Öffentliche Beurkundung
 
-<sup>4</sup> Geiss- und Schafweiderechte eines Mitgliedes werden in das Alpbuch aufgenommen, wenn ihr Gesamtnutzungswert mindestens einem Viertel eines Anteilrechtes gleichkommt.
+<sup>1</sup> Zuständig für die öffentliche Beurkundung ist die Grundbuchverwalterin oder der Grundbuchverwalter der politischen Gemeinde, in deren Gebiet das Grundstück der privatrechtlichen Korporation liegt.
 
-# (2.) II. Eintragungen in das Alpbuch
+<sup>2</sup> Die Bestimmungen der Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 14. Dezember 1945[^8] über die öffentliche Beurkundung von Rechtsgeschäften betreffend Grundstücke werden mit Ausnahme von Art. 50 sachgemäss angewendet.
 
-###### Art. 5
+###### Art. 6 Belege zu Eintragungen
 
-<sup>1</sup> Für die Eintragung, Änderung und Löschung im Alpbuch finden, soweit diese Verordnung nicht anders bestimmt, die Vorschriften über die Führung des Grundbuches[^6] entsprechende Anwendung.
+<sup>1</sup> Das Grundbuchamt reiht Belege zu Eintragungen zeitlich fortlaufend mit den Grundbuchbelegen ein.
 
-<sup>2</sup> Jedes Anteilrecht ist mit einer Nummer zu bezeichnen. Bruchteile eines solchen werden dadurch kenntlich gemacht, dass dieser Nummer für jeden Viertel-Bruchteil (Fuss) ein Buchstabe beigefügt wird, z. B. Nr. 1a (= 1/4), Nr. 1a, b ( = 2/4); ähnlich bei Bruchteilen von einem Drittel eines Anteilrechtes. Ausserdem können zum Ausweis der Identität unter den Anmerkungen Angaben über frühere Verurkundungen und Eigentumsverhältnisse gemacht werden.
+# (3.) III. Alpbuch
 
-<sup>3</sup> Die Belege zu den Eintragungen im Alpbuch werden in zeitlicher Reihenfolge mit den Grundbuchbelegen eingereiht.
+###### Art. 7 Grundsätze
 
-###### Art. 6
+<sup>1</sup> Das nach Art. 5 dieses Erlasses zuständige Grundbuchamt führt für jede Alpkorporation mit selbständigen Anteilrechten Alpbuchblätter.
 
-<sup>1</sup> Rechtsgeschäfte über Kauf, Tausch, Schenkung oder Verpfändung von Anteilrechten, die Begründung eines Nutzniessungsrechtes an solchen und die Begründung eines Kauf- oder Rückkaufsrechtes bedürfen der öffentlichen Beurkundung durch den Grundbuchverwalter.\*
+<sup>2</sup> Die Gesamtheit der Alpbuchblätter einer Alpkorporation bildet das Alpbuch.
 
-###### Art. 7
+<sup>3</sup> In dem für das Alp- oder Weidegrundstück bestehenden Hauptbuchblatt wird auf das Alpbuch hingewiesen.
 
-<sup>1</sup> Zum Erwerb des Eigentums an Anteilrechten, zur Verpfändung solcher und zur Begründung eines Nutzniessungsrechtes an Anteilrechten bedarf es der Eintragung in das Alpbuch.
+###### Art. 8 Alpbuchblatt
 
-<sup>2</sup> Andere Dienstbarkeiten als Nutzniessungsrechte können an Anteilrechten nicht begründet werden.
+<sup>1</sup> Das Alpbuchblatt enthält:
 
-<sup>3</sup> Bei Begründung dinglicher Rechte sowie bei Vormerkungen und Anmerkungen ist im Alpbuch die Zahl der davon betroffenen Anteilrechte anzugeben.
+- a) den Namen des Grundbuchs und der für das Alpbuch zuständigen politischen Gemeinde;
+- b) die Nummer des Alpbuchblatts;
+- c) den Hinweis «Alpbuch nach kantonalem Recht»;
+- d) die Gesamtzahl der selbständigen Anteilrechte;
+- e) die Art des Nutzungsrechts;
+- f) den Hinweis auf das für das Alp- oder Weidegrundstück bestehende Hauptbuchblatt;
+- g) den Namen der Alpkorporation sowie der Alp oder der Weide;
+- h) Eigentümerin oder Eigentümer mit Erwerbstitel;
+- i) Nutzniessungsrechte[^9];
+- j) Grundpfandrechte;
+- k) Vormerkungen;
+- l) Anmerkungen;
+- m) Bemerkungen;
+- n) Informationen über Gebäudenutzungsrechte gestützt auf die Kopien der Verträge nach Art. 3 Bst. d dieses Erlasses.
 
-<sup>4</sup> Die Verpfändung nur eines Teiles der auf dem Blatt des Alpbuches aufgenommenen Anteilrechte kann erst erfolgen, nachdem diese Anteilrechte auf ein besonderes Blatt des Alpbuches aufgenommen und gegebenenfalls aus der bisherigen Pfandhaft entlassen sind.
+###### Art. 9 Eintragungen a) im Allgemeinen
 
-###### Art. 8
+<sup>1</sup> Das Grundbuchamt trägt die im Eigentum einer oder eines einzelnen Anteilsberechtigten stehenden Anteilrechte derselben Alp oder Weide auf dasselbe Alpbuchblatt ein.
 
-<sup>1</sup> Die Korporation kann Anteilrechte an der eigenen Alp oder Weide erwerben und als Eigentum beibehalten. Sie kann zu Lasten des Grundstückes Baurechte zu eigenen Gunsten oder zu Gunsten Dritter errichten oder auf dem Grundstück bestehende selbständige Baurechte erwerben.
+<sup>2</sup> Selbständige Anteilrechte im Gesamt- oder Miteigentum und gesondert verpfändete selbständige Anteilrechte werden auf einem besonderen Alpbuchblatt eingetragen.
 
-<sup>2</sup> Zu Lasten des Grundstückes eingetragene selbständige und dauernde Baurechte können auf Verlangen der Berechtigten als Grundstücke in das Grundbuch aufgenommen werden.[^7]
+<sup>3</sup> Bei der Begründung einer Nutzniessung sowie bei Vormerkungen und Anmerkungen wird in der Eintragung im Alpbuchblatt die Zahl der davon betroffenen selbständigen Anteilrechte angegeben.
 
-###### Art. 9
+<sup>4</sup> Das Grundbuchamt teilt dem obersten Verwaltungsorgan der Alpkorporation die im Alpbuch eingetragene Eigentumsübertragung sowie die Eröffnung und Schliessung eines Alpbuchblatts mit.
 
-<sup>1</sup> Auf Anteilrechte der gleichen Alp oder Weide, auch solche auf verschiedenen Blättern, auf Anteilrechte verschiedener Alpen und Weiden sowie auf Anteilrechte und Grundstücke zusammen kann für eine Forderung ein Gesamtpfandrecht errichtet werden. Werden Anteilrechte mit Grundstücken verpfändet, so ist das Pfandrecht zuerst im Grundbuch einzutragen. Über die Mitverpfändung sind in den betreffenden Blättern des Alpbuches und gegebenenfalls des Grundbuches Verweisungen anzubringen.
+###### Art. 10 b) Änderungen im Bestand der Alpbuchblätter und der selbständigen Anteilrechte
 
-###### Art. 10
+<sup>1</sup> Das Grundbuchamt verweist im Alpbuchblatt bei dessen Eröffnung auf das frühere, bei dessen Schliessung auf das neue Alpbuchblatt.
 
-<sup>1</sup> Bei Eröffnung eines Blattes im Alpbuch ist darin auf das frühere, im Falle der Schliessung eines Blattes auf das neue Blatt zu verweisen.
+<sup>2</sup> Werden selbständige Anteilrechte aus einem Alpbuchblatt entfernt oder in ein Alpbuchblatt aufgenommen, verweist das Grundbuchamt auf das andere Alpbuchblatt.
 
-<sup>2</sup> Scheiden einzelne Anteilrechte aus einem Blatte des Alpbuches aus oder erhält ein Blatt Zuwachs, so ist auf die entsprechende Ziffer des andern Blattes zu verweisen.
+###### Art. 11 Gesamtpfandrecht
 
-<sup>3</sup> Bei der Eröffnung eines Blattes im Alpbuch und bei jeder spätern Bestandesänderung auf diesem Blatt ist die Gesamtzahl der dort eingetragenen Anteilrechte jeweils neu anzugeben.
+<sup>1</sup> Ein Gesamtpfandrecht kann errichtet werden auf:
 
-# (3.) III. Verschiedene Bestimmungen
+- a) selbständige Anteilrechte derselben Alp oder Weide;
+- b) selbständige Anteilrechte verschiedener Alpen und Weiden;
+- c) selbständige Anteilrechte und Grundstücke.
 
-###### Art. 11\*
+###### Art. 12 Andere privatrechtliche Korporationen
 
-<sup>1</sup> Auf die Anteilrechte wird die eidgenössische[^8] und die kantonale[^9] Gesetzgebung über das bäuerliche Bodenrecht angewendet.
+<sup>1</sup> Die Bestimmungen über das Alpbuch werden auf Wald-, Torf-, Steinbruch- und Allmendkorporationen mit selbständigen Anteilrechten sachgemäss angewendet.
 
-###### Art. 12
+<sup>2</sup> Blätter über selbständige Anteilrechte werden bei Eintragung eines Rechtsgeschäfts angelegt.
 
-<sup>1</sup> …\*
+# (4.) IV. Übergangsbestimmungen
 
-<sup>2</sup> Der Einführung des Alpbuches hat eine allgemeine Bereinigung der dinglichen Rechte an den Anteilrechten vorauszugehen.
+###### Art. 13 Errichtung des Alpbuchs
 
-<sup>3</sup> Spätestens drei Jahre nach dem Inkrafttreten dieser Verordnung ist für jede unter dieselbe fallende Alp ein provisorisches Alpbuch anzulegen. Dieses ist bis zur Einführung des definitiven Alpbuches nachzuführen.
+<sup>1</sup> Politische Gemeinden, die das Alpbuch noch nicht eingeführt haben oder noch über ein nach Art. 12 Abs. 2 der Verordnung über das Alpbuch vom 22. März 1951[^10] angelegtes provisorisches Alpbuch verfügen, errichten innert dreier Jahre nach Vollzugsbeginn dieses Erlasses das Alpbuch nach den Vorschriften dieses Erlasses.
 
-<sup>4</sup> Die eidgenössischen[^10] und kantonalen[^11] Vorschriften über die Einführung des Grundbuches finden sachgemässe Anwendung.
+<sup>2</sup> Sie bereinigen vorgängig die dinglichen Rechte an den selbständigen Anteilrechten, soweit diese nicht den Bestimmungen von Art. 187 und 188 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911[^11] entsprechen.
 
-###### Art. 13
+<sup>3</sup> Die kantonalen Vorschriften über die Einführung des Grundbuchs werden sachgemäss angewendet.[^12]
 
-<sup>1</sup> Das Grundbuchamt hat die zur Anlage und Nachführung des Alpbuches erforderlichen Erhebungen von Amtes wegen vorzunehmen.
+###### Art. 14 Erhebungen und Zustellung von Unterlagen
 
-<sup>2</sup> Die Korporationsverwaltung hat dem Grundbuchamt das Mitgliederverzeichnis, die Statuten, Reglemente, Alpurbare und Akten auf Verlangen zur Verfügung zu stellen, alle erforderlichen Angaben zu machen und die nach der Einführung des Alpbuches durchgeführten Änderungen der Statuten und Reglemente unaufgefordert mitzuteilen.
+<sup>1</sup> Das Grundbuchamt nimmt die für die Errichtung des Alpbuchs erforderlichen Erhebungen von Amtes wegen vor.
 
-###### Art. 14
+<sup>2</sup> Das oberste Verwaltungsorgan der Alpkorporation stellt dem zuständigen Grundbuchamt auf dessen Verlangen zu:
 
-<sup>1</sup> Dem Regierungsrat steht jederzeit die Entscheidung zu, ob die an einem Alp- oder Weidegrundstück Beteiligten eine privatrechtliche Korporation im Sinne von Art. 44/45 EG zum ZGB[^12] bilden.[^13]
+- a) Statuten sowie Reglemente und weitere allgemein verbindliche Erlasse der Alpkorporation;
+- b) Übersichten, Verzeichnisse oder Alpurbare über die bestehenden selbständigen Anteilrechte;
+- c) weitere für die Errichtung des Alpbuchs notwendige Unterlagen.
 
-###### Art. 15\*
-
-<sup>1</sup> Die gemäss Art. 4 Abs. 3 vom Alpbuch ausgeschlossenen Anteile können bei der Einführung des Alpbuches innert einer vom Grundbuchamt, im Beschwerdeverfahren[^14] vom Departement des Innern festzusetzenden Notfrist durch Veräusserung und Erwerb zu eintragsfähigen Anteilen zusammengelegt werden. Soweit dies unterbleibt, hat die Korporation die vom Alpbuch ausgeschlossenen Anteile zum Schätzungswert auszulösen.
-
-<sup>2</sup> Ebenso sind die nach bisherigem Rechte bestehenden beschränkten dinglichen Rechte, die nicht mehr begründet werden können, zu bereinigen und in gleicher Weise auszulösen.
-
-<sup>3</sup> Das Departement des Innern bestimmt das Auslösungsverfahren und die für die Durchführung erforderlichen unparteiischen Organe. Die Korporationsverwaltung und der auszulösende Berechtigte sind anzuhören.
-
-###### Art. 16
-
-<sup>1</sup> Die Verwaltung der Alpkorporation ist verpflichtet, von jeder bei ihr angemeldeten Handänderung von Anteilrechten dem Grundbuchamt sofort Mitteilung zu machen. Das Grundbuchamt seinerseits hat der Alpkorporation jede im Grundbuch bzw. Alpbuch eingetragene Eigentumsübertragung mitzuteilen.[^15]
-
-# (4.) IV. Schlussbestimmung
-
-###### Art. 17
-
-<sup>1</sup> Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.
-
-nGS GS 20, 14
+nGS 2019-053
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | GS 20, 14 | 22.03.1951 | 09.04.1951 |
-| Art. 3 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 6, Abs. 1 | geändert | 2014-041 | 07.01.2014 | 01.03.2014 |
-| Art. 11 | geändert | 29–38 | 01.03.1994 | *keine Angabe* |
-| Art. 12, Abs. 1 | aufgehoben | 13–53 | 29.08.1978 | *keine Angabe* |
-| Art. 15 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Erlass | Grunderlass | 2019-053 | 02.07.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 22.03.1951 | 09.04.1951 | Erlass | Grunderlass | GS 20, 14 |
-| 29.08.1978 | *keine Angabe* | Art. 12, Abs. 1 | aufgehoben | 13–53 |
-| 01.03.1994 | *keine Angabe* | Art. 11 | geändert | 29–38 |
-| 30.10.2007 | *keine Angabe* | Art. 3 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 15 | geändert | 42–101 |
-| 07.01.2014 | 01.03.2014 | Art. 6, Abs. 1 | geändert | 2014-041 |
+| 02.07.2019 | 01.01.2020 | Erlass | Grunderlass | 2019-053 |
 
-[^1]: sGS 911.1.
-[^2]: GS 20, 14; bGS 5, 188. Vom Bundesrat genehmigt am 9. April 1951; in Vollzug ab 9. April 1951.
-[^3]: sGS 911.1.
-[^4]: sGS 911.1.
-[^5]: Vgl. aber Art. 44 Abs. 2 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1, wonach die Genehmigung durch das zuständige Departement genügt.
-[^6]: Art. 942 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; eidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1; Art. 66 ff. EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-[^7]: Vgl. Art. 943 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 7 und 9 der eidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1.
-[^8]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-[^9]: EG zum BG über das bäuerliche Bodenrecht; V zum EG zum BG über das bäuerliche Bodenrecht.
-[^10]: Art. 38 ff. des Schlusstitels vom Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^11]: Art. 183 ff. EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; GBBV, sGS 914.31; RRB über Massnahmen zur Beschleunigung der Einführung des eidgenössischen Grundbuches, sGS 914.311.
-[^12]: sGS 911.1.
-[^13]: Vgl. Art. 44 Abs. 3 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^14]: Art. 28 GBBV, sGS 914.31.
-[^15]: Vgl. Art. 130 Ziff. 9 EV zum Schweizerischen Zivilgesetzbuchs, sGS 911.11.
+[^1]: sGS 911.1; abgekürzt EG-ZGB.
+[^2]: Abgekürzt VSAA. Vom eidg Justiz- und Polizeidepartement genehmigt am 22. August 2019; in Vollzug ab 1. Januar 2020.
+[^3]: Art. 188 Abs. 1 EG-ZGB.
+[^4]: SR 210; abgekürzt ZGB.
+[^5]: SR 211.432.1.
+[^6]: sGS 914.13.
+[^7]: Art. 44 Abs. 2 und 4 EG-ZGB.
+[^8]: sGS 911.11.
+[^9]: Art. 187 Abs. 1 Satz 3 EG-ZGB.
+[^10]: sGS 914.41.
+[^11]: sGS 911.1.
+[^12]: Art. 183 ff. EG-ZGB; Grundbuchbereinigungsverordnung vom 29. August 1978, sGS 914.31.
