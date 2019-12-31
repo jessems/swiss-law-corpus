@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2017-10-23"
-source: "https://www.lexfind.ch/tolv/2457/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Steuerverordnung
 (StV)
-vom 20. November 2000 (Stand 23. Oktober 2017)
+vom 20. November 2000 (Stand 1. Januar 2020)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 185 des Steuergesetzes vom 25. April 1999 (StG), *
 beschliesst:
@@ -102,17 +102,18 @@ nach dem Differenzbetrag zwischen dem Erlös und den ausgewiesenen Gestehungskos
 werden von den Gestehungskosten abgerechnet.
 2
 
-Bei der Überführung von Bestandteilen des Geschäftsvermögens in das
-Privatvermögen gilt der tatsächliche Verkehrswert als massgebender Überführungswert. Bei Liegenschaften gilt der amtliche Verkehrswert als Basiswert. Bei gewerblich genutzten Liegenschaften wird auf den amtlich geschätzten Verkehrswert, bei Wohnliegenschaften auf den um 30% erhöhten
-amtlich geschätzten Verkehrswert abgestellt. Fehlt eine aktuelle Schätzung,
-kann vom Eigentümer oder von der Steuerbehörde eine Neuschätzung verlangt werden.
-3
-
 2
 
 Kanton Appenzell Innerrhoden
 
 640.010
+
+Bei der Überführung von Bestandteilen des Geschäftsvermögens in das
+Privatvermögen gilt der tatsächliche Verkehrswert als massgebender Überführungswert. Bei Liegenschaften gilt der amtliche Verkehrswert als Basiswert. Bei gewerblich genutzten Liegenschaften wird auf den amtlich geschätzten Verkehrswert, bei Wohnliegenschaften auf den um 15% erhöhten
+amtlich geschätzten Verkehrswert abgestellt; fehlt eine aktuelle Schätzung,
+können der Eigentümer oder die Steuerbehörde eine Neuschätzung verlangen; auf Antrag des Eigentümers und auf dessen Kosten holt die Steuerbehörde für Wohnliegenschaften eine Schätzung des Marktwerts ein, der ohne
+Zuschlag zur Anwendung gelangt. *
+3
 
 Bei der Überführung einer dem bäuerlichen Bodenrecht unterstellten Liegenschaft in das Privatvermögen ist der im Zeitpunkt der Überführung in guten Treuen realisierbare Verkaufspreis massgebend. Erscheint infolge Verpachtung eine spätere Wiederaufnahme des Landwirtschaftsbetriebes durch
 den Betriebsinhaber oder einen direkten Nachkommen als wahrscheinlich,
@@ -148,9 +149,13 @@ der Steuerpflichtige einen rechtlichen Anspruch darauf erhält. Art. 23 Abs. 1
 lit. c 2. Satz StG bleibt vorbehalten.
 3
 
+3
+
+640.010
 Art. 10
 1
 
+Kanton Appenzell Innerrhoden
 d) Einkünfte aus unbeweglichem Vermögen
 1. Mietertrag (Art. 24 Abs. 1 lit. a StG)
 
@@ -162,12 +167,6 @@ b)
 die Mietzinseinnahmen, einschliesslich die dem Hauswart für Arbeitsleistung gewährte Mietzinsreduktion;
 alle Vergütungen der Mieter für Nebenkosten, ausgenommen die
 Zahlungen für Heizung, Wasser, Reinigung usw., soweit sie die tatsächlichen Auslagen des Vermieters nicht übersteigen.
-
-3
-
-640.010
-
-Kanton Appenzell Innerrhoden
 
 Zur Abgeltung der höheren Betriebskosten gelten bei Vermietung möblierter Wohnungen in der Regel vier Fünftel bzw. bei Vermietung einschliesslich
 Wäsche zwei Drittel der Mietzinseinnahmen als steuerbarer Brutto-Mietertrag.
@@ -207,6 +206,12 @@ Für Wertverminderungen von Geschäftsaktiven sind Abschreibungen zulässig, sow
 ausgewiesen werden.
 1
 
+4
+
+Kanton Appenzell Innerrhoden
+
+640.010
+
 Die Höhe der Abschreibungen richtet sich nach dem Anlagewert (Anschaffungs- oder Herstellungskosten) und dem Endwert des abzuschreibenden
 Vermögenswertes. Die Abschreibungen entsprechen der Entwertung der
 einzelnen Vermögenswerte im Geschäftsjahr oder werden nach der voraussichtlichen Gebrauchsdauer angemessen verteilt.
@@ -218,12 +223,7 @@ Die Höherbewertung von Aktiven kann den Ausgangswert für die Abschreibungen er
 Weitergehende Abschreibungen werden gemäss den Weisungen der Standeskommission zugelassen.
 4
 
-4
-
-Kanton Appenzell Innerrhoden
 Art. 15
-
-640.010
 
 b) Wertberichtigungen (Art. 31 Abs. 1 lit. b StG)
 
@@ -252,8 +252,12 @@ für Verpflichtungen, die durch Ereignisse in den für die Einkommensbesteuerung
 für unmittelbar drohende Verlustrisiken, die in den massgeblichen
 Geschäftsjahren begründet werden.
 
+5
+
+640.010
 Art. 17
 
+Kanton Appenzell Innerrhoden
 d) Ersatzbeschaffungen (Art. 32 StG)
 
 Die für eine Ersatzbeschaffung gebildete Rückstellung kann innert drei
@@ -271,12 +275,8 @@ auf ein Ersatzobjekt übertragen werden, als dadurch der Einkommenssteuerwert de
 werden.
 3
 
-5
-
-640.010
 Art. 18
 
-Kanton Appenzell Innerrhoden
 e) Verluste (Art. 33 Abs. 2 StG)
 
 Als Unterbilanz gilt der Betrag, um den das Fremdkapital die ausgewiesenen Aktiven übersteigt.
@@ -310,7 +310,12 @@ Auslagen des Steuerpflichtigen, soweit sie nicht Entschädigung für eigene
 Arbeit darstellen.
 3
 
+6
+
+Kanton Appenzell Innerrhoden
 4
+
+640.010
 
 …*
 
@@ -330,14 +335,10 @@ nicht aber durch staatliche Leistungen finanziert werden.
 2
 
 Art. 21 *
-6
 
 …
 
-Kanton Appenzell Innerrhoden
 Art. 22
-
-640.010
 
 Steuerfreies Vermögen (Art. 41 Abs. 2 StG)
 
@@ -365,6 +366,12 @@ Rechtskraft oder wenigstens eröffnet ist. Ist die eröffnete Schätzung Gegenst
 rückwirkend ab dem Datum der Eröffnung Rechtsverbindlichkeit.
 1
 
+7
+
+640.010
+
+Kanton Appenzell Innerrhoden
+
 Die Grundstücke werden in der Regel alle zehn Jahre neu geschätzt. Der
 Steuerpflichtige oder die Steuerbehörde können jederzeit eine Neuschatzung verlangen, insbesondere nach baulichen Veränderungen.
 2
@@ -380,12 +387,6 @@ steuerfreien Beträge abgezogen.
 Art. 24bis * Steuerberechnung (Art. 45 Abs. 4 StG)
 Die auf einer Beteiligung lastende Vermögenssteuer wird im Verhältnis dieser Beteiligung zum Total der Vermögenswerte berechnet.
 1
-
-7
-
-640.010
-
-Kanton Appenzell Innerrhoden
 
 III. Gewinn- und Kapitalsteuern
 Art. 25
@@ -421,9 +422,14 @@ Zustimmung der Steuerbehörde.
 
 3
 
+8
+
 …*
 
+Kanton Appenzell Innerrhoden
 Art. 27
+
+640.010
 
 Steuernachfolge (Art. 56 Abs. 3 StG)
 
@@ -438,12 +444,6 @@ Juristische Personen, deren Gewinn und Kapital auf die Dauer teilweise
 ausschliesslich öffentlichen oder gemeinnützigen Zwecken dienen, können
 die Steuerfreiheit für die entsprechenden Teile des Gewinns und des Kapitals beanspruchen.
 1
-
-8
-
-Kanton Appenzell Innerrhoden
-
-640.010
 
 Von der Steuerpflicht befreit sind Zweckverbände von Gemeinwesen und
 öffentlich-rechtliche Korporationen, die ausschliesslich öffentliche Aufgaben
@@ -478,6 +478,12 @@ Freiwillige Zuwendungen sind nicht geschäftsmässig begründet, soweit sie
 vorwiegend im Interesse von Personen geleistet werden, die der zuwendenden juristischen Person nahestehen.
 1
 
+9
+
+640.010
+
+Kanton Appenzell Innerrhoden
+
 Art. 31 *
 
 …
@@ -497,12 +503,8 @@ soweit eine dauerhafte wesentliche Werteinbusse aus anderen Gründen
 nachgewiesen werden kann.
 2
 
-9
-
-640.010
 Art. 33
 
-Kanton Appenzell Innerrhoden
 d) Verluste (Art. 66 StG)
 
 Als Unterbilanz gilt der Betrag, der zur Deckung des Grundkapitals und der
@@ -540,7 +542,12 @@ Als Ertrag aus Beteiligungen gelten alle ordentlichen und ausserordentlichen Gew
 worden sind.
 1
 
+10
+
+Kanton Appenzell Innerrhoden
 2
+
+640.010
 
 Keine Beteiligungserträge sind insbesondere:
 
@@ -561,12 +568,7 @@ Für die Ermittlung der Quote von 10% können mehrere Veräusserungen
 oder Aufwertungen in einem Geschäftsjahr zusammengerechnet werden.
 1
 
-10
-
-Kanton Appenzell Innerrhoden
 Art. 36
-
-640.010
 
 c) Holding- und Verwaltungsgesellschaften (Art. 69 Abs. 1 und
 Art. 70 Abs. 1 StG)
@@ -589,6 +591,12 @@ insbesondere Inkasso, Fakturierung, Marktuntersuchungen, das Zusammenstellen von
 von Immaterialgüterrechten innerhalb des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash- Managements.
 4
 
+11
+
+640.010
+
+Kanton Appenzell Innerrhoden
+
 Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die
 Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung
 von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung
@@ -607,12 +615,6 @@ Verzerrungen in der Bemessungsgrundlage ausgeschlossen sind. Die Kapitalsteuer i
 temporis geschuldet.
 2
 
-11
-
-640.010
-
-Kanton Appenzell Innerrhoden
-
 IV. Quellensteuern für natürliche und juristische Personen
 Art. 38
 
@@ -629,6 +631,12 @@ Im Falle von Bezirken, die eine Schulgemeinde aufgenommen haben, werden für das
 nach Art. 82 Abs. 2 StG die Durchschnittswerte der Bezirks- beziehungsweise der Schulgemeindesteuerfüsse der letzten drei Kalenderjahre vor der
 Aufnahme genommen. *
 3
+
+12
+
+Kanton Appenzell Innerrhoden
+
+640.010
 
 V. Erbschafts- und Schenkungssteuern
 Art. 39
@@ -647,12 +655,6 @@ weder ungewöhnlich ist, noch vorwiegend der Steuereinsparung dient.
 Eine Zuwendung unterliegt auch dann der Schenkungssteuer, wenn zwischen Leistung und Gegenleistung ein offensichtliches Missverhältnis besteht (gemischte Schenkung). Steuerlich liegt eine gemischte Schenkung
 vor, wenn der Wertunterschied mindestens 25% beträgt.
 3
-
-12
-
-Kanton Appenzell Innerrhoden
-
-640.010
 
 VI. Grundstückgewinnsteuer
 Art. 40 *
@@ -681,8 +683,12 @@ Grundstückgewinne, deren Besteuerung aufgeschoben worden ist, werden
 bei der Veräusserung des Ersatzgrundstückes besteuert. Für die Steuerberechnung wird die Besitzesdauer des ersetzten Grundstückes mitberücksichtigt.
 4
 
+13
+
+640.010
 Art. 42 *
 
+Kanton Appenzell Innerrhoden
 Inkonvenienzentschädigungen (Art. 106 Abs. 1 StG)
 
 Nicht zum steuerbaren Erlös gehören Inkonvenienzentschädigungen, soweit vom Erwerber die mit der Veräusserung verbundenen Kosten für Anpassungsarbeiten, Betriebsverlegung, Umzug sowie allfällige Erwerbsausfälle entschädigt werden.
@@ -698,12 +704,6 @@ Minderwertentschädigung (Art. 108 Abs. 3 StG)
 
 Als Leistungen Dritter, die von den Anlagekosten abgerechnet werden, gelten auch Entschädigungen für einen Minderwert, soweit sie nicht mit der Einkommenssteuer erfasst wurden oder werden.
 1
-
-13
-
-640.010
-
-Kanton Appenzell Innerrhoden
 
 VII. Liegenschaftssteuer
 Art. 44
@@ -732,7 +732,12 @@ Steuerpflichtige bei der Steuerbehörde schriftlich Einsprache erheben (Art.
 143 StG).
 3
 
+14
+
+Kanton Appenzell Innerrhoden
 Art. 46 *
+
+640.010
 
 Steuerbefreiung (Art. 118 StG)
 
@@ -745,12 +750,6 @@ Nach dem Tod des Ehegatten ist die Handänderung steuerfrei nach Massgabe des g�
 Keine Steuerbefreiung erfolgt beim Erwerb durch einen Erben im Rahmen
 der Erbteilung oder durch einen Universalerben.
 3
-
-14
-
-Kanton Appenzell Innerrhoden
-
-640.010
 
 IX. Verfahrensrecht
 Art. 47
@@ -781,8 +780,12 @@ Steuervertretung (Art. 128 Abs. 2 StG)
 Angestellte der kantonalen Steuerverwaltung dürfen im Kanton keine Vertretung in Steuersachen übernehmen.
 1
 
+15
+
+640.010
 Art. 50
 
+Kanton Appenzell Innerrhoden
 Elektronischer Datenaustausch (Art. 133 und 140 StG)
 
 Der Austausch von Daten zwischen dem Steuerpflichtigen und der Steuerbehörde kann auch elektronisch erfolgen. Die Steuerbehörde kann die Voraussetzungen regeln.
@@ -802,12 +805,6 @@ Steuerbezug (Art. 158 StG)
 Der Staat erhält von den Bezirken und Gemeinden eine Veranlagungsentschädigung von 1,2% sowie eine Bezugsentschädigung von 0,8% der an sie
 abgelieferten Steuererträge.
 1
-
-15
-
-640.010
-
-Kanton Appenzell Innerrhoden
 
 Als Entschädigung für den Bezug der Quellensteuern erhält der Staat 10%
 der abgelieferten Steuerbeträge.
@@ -838,7 +835,7 @@ b)
 c)
 
 d)
-e)
+16
 
 am Tag, an dem der Steuerpflichtige, der das Land dauernd verlassen will, Anstalten zur Ausreise trifft;
 mit der Anmeldung zur Löschung einer steuerpflichtigen Person im
@@ -847,6 +844,12 @@ im Zeitpunkt, in dem der ausländische Steuerpflichtige seinen Geschäftsbetrieb
 Grundbesitz oder seine durch inländische Grundstücke gesicherte
 Forderungen aufgibt;
 bei der Konkurseröffnung über den Steuerpflichtigen;
+
+Kanton Appenzell Innerrhoden
+e)
+
+640.010
+
 beim Tod des Steuerpflichtigen.
 
 Der Fälligkeitstermin bleibt unverändert, auch wenn zu diesem Zeitpunkt
@@ -868,12 +871,7 @@ die vollständige Entrichtung der geschuldeten Beträge innert einem Jahr
 nach Rechnungsstellung gesichert erscheint.
 1
 
-16
-
-Kanton Appenzell Innerrhoden
 Art. 55
-
-640.010
 
 Betreibung (Art. 163 StG)
 
@@ -896,6 +894,12 @@ nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde
 festzuhalten.
 2
 
+17
+
+640.010
+
+Kanton Appenzell Innerrhoden
+
 X. Steuerstrafrecht
 Art. 57
 
@@ -906,12 +910,6 @@ Die Bussen wegen Verletzung von Verfahrenspflichten fallen in die Staatskasse.
 
 Die Bussen wegen Steuerhinterziehung fallen im Verhältnis der Nachsteuern an Staat, Bezirke und Gemeinden.
 2
-
-17
-
-640.010
-
-Kanton Appenzell Innerrhoden
 
 XI. Übergangsbestimmungen
 Art. 58
@@ -938,6 +936,12 @@ Mehrwerte und ohne nicht ausschüttbare Reserven der Kapitalgesellschaft
 oder Genossenschaft. Der Endwert beläuft sich auf den Nominalwert der Beteiligung.
 3
 
+18
+
+Kanton Appenzell Innerrhoden
+
+640.010
+
 Bei Beteiligungen an Kapitalgesellschaften und Genossenschaften, die in
 den Steuerjahren 1999 und 2000 nur für eine Teilquote ihres Gewinnes im
 Kanton steuerpflichtig waren, bestimmt sich der Einkommenssteuerwert aufgrund des Nominalwertes der Beteiligung, zuzüglich der im Abschluss des
@@ -952,19 +956,18 @@ Jahren, in das Privatvermögen über.
 
 6
 
-18
-
 Art. 21 Abs. 2 StG wird nicht angewendet.
-
-Kanton Appenzell Innerrhoden
-
-640.010
 
 Die Einkommenssteuerwerte und die Endwerte im Sinne von Abs. 3 und 4
 dieses Artikels werden bei der Veranlagung der beteiligten steuerpflichtigen
 natürlichen Personen für das Steuerjahr 2001 in einer anfechtbaren Verfügung, gegen welche Einsprache und Beschwerde erhoben werden kann,
 festgelegt.
 7
+
+Art. 58bis * Einkünfte aus selbständiger Erwerbstätigkeit
+Für bis 31. Dezember 2019 vorgenommene Überführungen von Wohnliegenschaften aus dem Geschäftsvermögen in das Privatvermögen gilt Art. 7
+Abs. 3 dieser Verordnung in der bisherigen Fassung.
+1
 
 XII. Schlussbestimmungen
 Art. 59 *
@@ -1259,6 +1262,26 @@ eingefügt
 
 -
 
+22.06.2020
+
+01.01.2020
+
+Art. 7 Abs. 3
+
+geändert
+
+2020-24
+
+22.06.2020
+
+01.01.2020
+
+Art. 58bis
+
+eingefügt
+
+2020-24
+
 20
 
 640.010
@@ -1335,6 +1358,16 @@ Art. 4
 aufgehoben
 
 -
+
+Art. 7 Abs. 3
+
+22.06.2020
+
+01.01.2020
+
+geändert
+
+2020-24
 
 Art. 8
 
@@ -1515,6 +1548,16 @@ Art. 56 Abs. 1
 geändert
 
 -
+
+Art. 58bis
+
+22.06.2020
+
+01.01.2020
+
+eingefügt
+
+2020-24
 
 Art. 59
 
