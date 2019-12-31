@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/952/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/193690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen * (V Förderung bei
 besonderen schulischen Bedürfnissen)
-Vom 28. Juni 2000 (Stand 1. August 2018)
+Vom 28. Juni 2000 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
@@ -40,7 +40,7 @@ Soweit diese Verordnung nichts anderes bestimmt, sind für diese Klassen die Bes
 SAR 401.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2000 S. 112
+2000 S. 112
 
 1
 
@@ -93,132 +93,66 @@ Zuweisung
 1
 Für Schülerinnen und Schüler besteht kein Anspruch auf wahlweise Zuweisung in
 eine Regelklasse mit heilpädagogischer Unterstützung oder in eine Klein- bzw. Einschulungsklasse.
-§ 8
-Zuteilung von Ressourcen
+§ 7a * Standards
 1
-Pro Schülerin oder Schüler des Kindergartens, der Primar-, Real- und Sekundarschule werden zur Förderung bei Lernschwierigkeiten 0,15 Lektionen zugeteilt. *
-a) * …
-b) * …
-c) * …
-d) * …
-e) * …
-1bis
-Pro Schülerin oder Schüler der Primarschule werden zur Förderung bei Minderleistungen von besonders begabten Schülerinnen und Schülern 0,02 Lektionen zugeteilt. *
-2
-…*
-3
-Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung und
-Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher
-sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. *
-4
 Das Departement Bildung, Kultur und Sport formuliert Standards für die
-heilpädagogische Unterstützung von Regelklassen. *
-5
-Anstelle von Förderunterricht mit schulischer Heilpädagogik können zur Beaufsichtigung und zur Begleitung Assistenzpersonen eingesetzt werden. Dabei entspricht der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer
-Assistenzperson. *
+heilpädagogische Unterstützung von Regelklassen.
+§ 8*
+
+…
+
 § 9
 Lehrplan
 1
 Für Regelklassen mit heilpädagogischer Unterstützung ist der Lehrplan der jeweiligen Regelklasse verbindlich, wobei Schülerinnen und Schüler mit Lernschwierigkeiten nicht an dasselbe Ziel geführt werden müssen. *
-§ 10
-Begleitung und Berichterstattung
-1
-Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Führung von
-Regelklassen mit heilpädagogischer Unterstützung entschieden haben, werden bei
-Bedarf vom Departement Bildung, Kultur und Sport begleitet. Dieses kann jeweils
-am Ende jedes zweiten Schuljahrs einen Bericht verlangen. *
+§ 10 *
 
-3
+…
 
-421.331
-3. Massnahmen für fremdsprachige Kinder und Jugendliche *
+3. Förderung der Schülerinnen und Schüler mit Deutsch als
+Zweitsprache *
 § 11
 Zweck
 1
-Die Massnahmen für fremdsprachige Kinder und Jugendliche schaffen die Voraussetzungen, die Einschulung in die Regelklassen ohne Schwierigkeiten sicherzustellen, sprachlich bedingte Rückstände in rund drei Jahren ohne Repetition aufzuholen
-und allfällige im fremdsprachlichen Umfeld begründete Schulschwierigkeiten zu
-überwinden. *
+Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist und die mit noch unzureichenden Deutschkenntnissen in die Volksschule eintreten, sind speziell zu fördern. Die Förderung dient dem gezielten Erwerb von Deutsch als Zweitsprache. Sie
+soll die betroffenen Schülerinnen und Schüler beim Aufbau der notwendigen unterrichtssprachlichen Kenntnisse unterstützen, um dem Regelunterricht möglichst rasch
+folgen und erfolgreich lernen zu können. *
 2
 Die Zusammenarbeit von Kanton und Gemeinden mit diplomatischen Vertretungen
 und privaten Institutionen ergänzt die entsprechenden Massnahmen und verfolgt das
 Ziel, dass fremdsprachige Schülerinnen und Schüler parallel zur Integration in ihrer
 Muttersprache und der Kultur ihres Heimatlandes verwurzelt bleiben.
-§ 12 * Deutsch im Kindergarten
+§ 12 * Förderung *
 1
-Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist,
-bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 bis 4 Kinder 3, für 5 bis 7 Kinder 4, für 8 bis 11 Kinder 6, für 12 bis 14 Kinder 7 Lektionen
-und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann
-es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. *
-§ 13
-Stützkurse
-1
-Schülerinnen und Schüler der Einschulungsklasse sowie der 1. und 2. Klasse der
-Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben wäh rend dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. *
-1bis
-Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen
-Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. *
+…*
 2
-Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1 pro Abteilung *
-a) * der Primarschule und der Kleinklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3
-bis 6 Kinder 2, für 7 bis 9 Kinder 3, für 10 bis 12 Kinder 4, für 13 bis 15 Kinder 5 und ab 16 Kinder 6 Lektionen,
-b) * der Einschulungsklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3 bis 10 Kinder
-2 und ab 11 Kinder 3 Lektionen.
-2bis
-Ausnahmsweise werden bei zwei Kindern zwei Lektionen bewilligt, wenn mindestens eines davon den Kindergarten nur ein Jahr lang besucht hat oder es sich im
-ersten Jahr nach dem Intensivunterricht befindet. *
-2ter
-Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1bis für 1 Kind 1 Lektion und für 2 bis 6 Kinder 2 Lektionen. Bei
-der Bildung grösserer Kurse können mehr als 2 Lektionen bewilligt werden. *
-4
+Dauer und Intensität der Fördermassnahmen orientieren sich am Stand der
+Deutschkenntnisse der Schülerinnen und Schüler. *
 
-421.331
-2quater
-
-Das Departement Bildung, Kultur und Sport kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. *
 3
-Die Lektionen sind gleichmässig über die Woche zu verteilen. *
-§ 14
-Intensivkurse
-1
-Schülerinnen und Schüler, die im Verlauf des 2. Kindergartenjahrs oder später aus
-einem fremdsprachigen Land oder Gebiet einreisen, haben ab der 1. Klasse der Primarschule Anspruch auf den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro Woche für die Dauer eines Jahres; in Ausnahmefällen kann das Departement Bildung, Kultur und Sport eine Verlängerung dieser Massnahme bewilligen.
-Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf 4 Lektionen. *
-2
-Das Departement Bildung, Kultur und Sport bewilligt die Deutsch-Intensivkurse.
-In der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam
-unterrichtet. Bei der Bildung grösserer Kurse können mehr als 6 Lektionen pro Woche bewilligt werden. In Ausnahmefällen können auch Intensivkurse mit anderem
-Fächerinhalt bewilligt werden.
-3
-Die Lektionen sind gleichmässig über die Woche zu verteilen. *
-§ 15
-Einschulungsbegleitung
-1
-Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden. *
-2
-Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro
-Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
-3
-Das Departement Bildung, Kultur und Sport kann Gemeinden mit mindestens
-6 neu zugezogenen fremdsprachigen Kindern und Jugendlichen als feste Einschulungsbegleitung gestützt auf die erhobenen Bedürfnisse Lektionen im Rahmen von
-Absatz 2 für die Dauer von einem oder zwei Semestern bewilligen. *
-§ 16
-Kommunale und regionale Integrationskurse
-1
-Das Departement Bildung, Kultur und Sport kann einer Gemeinde oder mehreren
-Gemeinden einer Region mit mindestens 6 neu zugezogenen fremdsprachigen Kindern und Jugendlichen oder einem bereits vorhandenen hohen Anteil fremdsprachiger Schülerinnen und Schüler anstelle von Intensivkursen gemäss § 14 und Einschulungsbegleitungen gemäss § 15 einen auf ein Jahr befristeten Integrationskurs bewilligen. *
-2
-In kommunalen Integrationskursen werden die Schülerinnen und Schüler individuell, schrittweise in eine Klasse integriert.
-
-5
 
 421.331
 3
 
-In den regionalen Integrationskursen bleiben Schülerinnen und Schüler während
-3 Monaten bis zu einem Jahr und werden anschliessend in eine Klasse ihrer Wohngemeinde eingeschult. *
-4
-Der Verbleib einzelner Schülerinnen und Schüler in den regionalen Integrationskursen kann ausnahmsweise um maximal ein Schulhalbjahr verlängert werden,
-wenn es deren Übertritt in ein Anschlussangebot dient. *
+Formen von Fördermassnahmen, bei denen die Eingliederung in die Regelklasse
+aufgeschoben wird, sind grundsätzlich auf ein Jahr zu befristen. Der Verbleib einzelner Schülerinnen und Schüler in den regionalen Integrationskursen kann ausnahmsweise um maximal ein Schulhalbjahr verlängert werden, wenn es deren Eintritt in
+ein Anschlussangebot dient. *
+§ 13 *
+
+…
+
+§ 14 *
+
+…
+
+§ 15 *
+
+…
+
+§ 16 *
+
+…
+
 § 17
 Kurse in heimatlicher Sprache und Kultur
 1
@@ -231,133 +165,70 @@ allfällige Dispensationen und durch unentgeltliche Überlassung von Schulraum u
 Verbrauchsmaterialien die Integration dieser Kurse in die bestehende Schulorganisation. *
 3
 Der Besuch der Kurse wird im Zeugnis vermerkt. *
-§ 18
-Verfahren
-1
-Das Departement Bildung, Kultur und Sport klärt im Hinblick auf die gemäss den
-§§ 13–17 bereitzustellenden Angebote die jeweiligen Bedürfnisse von Schülerinnen
-und Schülern, die dem regulären Unterricht aus sprachlichen oder anderen Gründen
-nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsprechenden Pensenmeldungen der Schulpflegen. *
-2
-Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und
-Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligun gen des Departement Bildung, Kultur und Sportes vorliegen.
+§ 18 *
 
-4. Fördermassnahmen für Schülerinnen und Schüler mit
-besonderen Begabungen
+…
+
+4. Förderung der Schülerinnen und Schüler mit besonderen
+Begabungen *
 § 19
 Zweck
 1
-Massnahmen zur Begabungsförderung sollen helfen, herausragende Fähigkeiten
-frühzeitig zu erkennen, überdurchschnittliche Leistungsbereitschaft zu unterstützen,
-Sach-, Sozial- und Selbstkompetenz zu stärken und Fehlentwicklungen zu vermeiden.
-§ 20
-Förderangebote; Grundsatz
-1
-Die Schulpflege hat dafür zu sorgen, dass die Begabungsförderung in erster Linie
-innerhalb der bestehenden Schulorganisation und mit den zur Verfügung stehenden
-Mitteln vor Ort sichergestellt ist.
-6
+Die Förderung von Schülerinnen und Schülern mit besonderen Begabungen soll
+helfen, herausragende Fähigkeiten frühzeitig zu erkennen, überdurchschnittliche
+Leistungsbereitschaft zu unterstützen, personale, soziale und methodische Kompetenzen zu stärken und Fehlentwicklungen zu vermeiden. *
 
-421.331
-2
-
-Die Schulpflege kann Schülerinnen und Schülern mit besonderen Begabungen den
-Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten.
-3
-Die Schulpflege kann in Ergänzung zur bestehenden Schulorganisation Gruppenund Einzelangebote für Schülerinnen und Schüler mit besonderen Begabungen einrichten.
-§ 21
-Gruppenangebote
-1
-Sind die innerhalb der bestehenden Schulorganisation möglichen Fördermassnahmen ausgeschöpft, kann das Departement Bildung, Kultur und Sport auf Gesuch der
-Schulpflege die Kosten für ein Gruppenangebot zu Gunsten von mindestens 3 Schülerinnen und Schülern übernehmen, deren besondere Begabungen durch ihre Lehrperson, eine andere Fachperson oder eine Fachstelle bestätigt sind.
-2
-Die Schulpflege hat mit ihrem schriftlichen Gesuch einen Detailbeschrieb des vor gesehenen Gruppenangebots einzureichen.
-3
-Wird die erforderliche Mindestgrösse der Gruppe nicht erreicht, können die betroffenen Gemeinden ein regionales Angebot bereitstellen.
-§ 22
-Einzelangebote
-1
-Personen, welche bei Schülerinnen und Schülern mit besonderen Begabungen die
-elterliche Sorge ausüben, können bei der Schulpflege ein Gesuch stellen, in Ergänzung zu den bereits ergriffenen Fördermassnahmen ein Einzelangebot einzurichten.
-2
-Mit dem schriftlichen Gesuch sind folgende Unterlagen einzureichen:
-a)
-Bericht über die Vorgeschichte aus der Sicht der Eltern;
-b)
-Bericht des zuständigen psychologischen Schuldienstes.
-3
-Soweit die Schulpflege das Gesuch unterstützt und die damit verbundenen Mehrkosten vom Kanton übernommen werden sollen, hat sie mit den am Förderprozess
-beteiligten Personen eine individuelle Lernvereinbarung abzuschliessen und diese
-zusammen mit dem privaten Gesuch um Gewährung eines Einzelangebots an das
-Departement Bildung, Kultur und Sport weiterzuleiten.
 4
-Mit der individuellen Lernvereinbarung sind die Zielsetzung, die vorgesehenen
-Massnahmen und die Verantwortlichkeiten aller am Förderprozess beteiligten Personen auszuweisen.
-§ 23
-Zuteilung von Ressourcen
-1
-Das Departement Bildung, Kultur und Sport teilt aus dem für Fördermassnahmen
-bereitgestellten Kredit den ein Gesuch stellenden Schulpflegen die entsprechenden
-Ressourcen zu.
-
-7
 
 421.331
+§ 20
+Förderung *
+1
+Die Schule hat dafür zu sorgen, dass die Förderung von Schülerinnen und Schülern
+mit herausragenden Fähigkeiten, hohem Engagement und hoher Kreativität in erster
+Linie innerhalb der bestehenden Schulorganisation sichergestellt ist. *
 2
+Sie kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von
+Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten. *
+3
+…*
+§ 21 *
 
-Das Departement Bildung, Kultur und Sport berücksichtigt bei seinem Entscheid
-über die Zuteilung von Beiträgen zur Errichtung spezieller Förderangebote an Schulen im Wesentlichen folgende Aspekte:
-a)
-die Bereitschaft der Schule, klassenübergreifende Förderangebote bereitzustellen;
-b)
-die Bereitschaft der Gemeinde oder des Gemeindeverbandes, Schülerinnen
-und Schüler mit besonderen Begabungen aus anderen Gemeinden ohne Überbindung von Schulgeldern in ihr Förderprogramm aufzunehmen;
-c)
-die Schülerzahlen der bestehenden Abteilungen.
+…
+
+§ 22 *
+
+…
+
+§ 23 *
+
+…
+
 § 24
 Regionale Förderangebote
 1
 Das Departement Bildung, Kultur und Sport kann Förderangebote in Form von regionalen Einrichtungen für mehrere Schulen gemeinsam bereitstellen.
-§ 25
-Berichterstattung
-1
-Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
-Schulangebotes zusätzliche kostenwirksame Fördermassnahmen bewilligt wurden,
-haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines Schuljahres oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
+§ 25 *
+
+…
 
 5. Unterstützende Massnahmen im Einzelfall
-§ 26
-Bewilligung kostenwirksamer Massnahmen
+§ 26 *
+
+…
+
+§ 26a * …
+§ 26b * Zweck und Förderung
 1
-Das Departement Bildung, Kultur und Sport kann auf Gesuch der Schulpflege für
-schulpflichtige Kinder und Jugendliche, die aufgrund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind, heilpädagogische oder
-andere unterstützende Massnahmen bewilligen. Nicht unter solche Massnahmen fallen Therapien. *
+Unterstützende Massnahmen im Einzelfall dienen der Förderung schulpflichtiger
+Kinder und Jugendlicher, die aufgrund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind.
 2
-Die Schulpflege hat dem Gesuch folgende Unterlagen beizulegen:
-a)
-Bericht über die Vorgeschichte aus der Sicht der Eltern oder der betroffenen
-Lehrperson;
-b)
-Bericht einer psychologischen oder medizinischen Fachstelle.
-c) * Individuelle Lernvereinbarung.
-3
-Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981 1) kann das Departement Bildung, Kultur und Sport auf
-Antrag der Schulpflege unterstützende Massnahmen im Einzelfall bis maximal
-6 Lektionen pro Woche bewilligen. *
+Sie dienen ausserdem der Förderung schulpflichtiger Kinder und Jugendlicher, die
+im Rahmen einer disziplinarischen Massnahme vorübergehend von der Schule ausgeschlossen werden müssen.
 
-1)
-
-8
-
-SAR 401.100
+5
 
 421.331
-§ 26a * Berichterstattung
-1
-Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
-Schulangebots zusätzliche unterstützende Massnahmen im Einzelfall bewilligt wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines
-Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
-
 6. … *
 6.1. … *
 § 27 *
@@ -395,14 +266,15 @@ Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
 …
 
-9
-
-421.331
 6bis Spezialklassen *
 § 34a * Zweck
 1
 Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit
 sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regel klasse zurückkehren und ihre Grundausbildung abschliessen können.
+
+6
+
+421.331
 § 34b * Zuweisung
 1
 Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des
@@ -436,15 +308,14 @@ angeboten.
 2
 Für Jugendliche ab vollendetem 14. Altersjahr dürfen Kooperationslösungen mit
 dem lokalen Gewerbe vereinbart werden.
-
-10
-
-421.331
 § 34e * Wiedereingliederung
 1
 Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf
 der Grundlage eines Austrittsgesprächs.
 
+7
+
+421.331
 7. Übergangs- und Schlussbestimmungen
 § 35
 Aufhebung bisherigen Rechts
@@ -466,9 +337,9 @@ PFIRTER
 
 1)
 
-AGS 1995 S. 36
+8
 
-11
+AGS 1995 S. 36
 
 421.331
 
@@ -536,8 +407,6 @@ Beschluss
 26.03.2014
 26.03.2014
 
-12
-
 Inkrafttreten
 01.08.2002
 01.08.2002
@@ -728,67 +597,69 @@ geändert
 eingefügt
 
 AGS Fundstelle
-AGS 2002 S. 193
-AGS 2002 S. 193
-AGS 2002 S. 193
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2006 S. 233
-AGS 2006 S. 233
-AGS 2010 S. 41
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 73
-AGS 2011/3-22
-AGS 2011/3-22
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-15
-AGS 2014/3-15
-AGS 2014/3-15
-AGS 2014/3-15
-AGS 2014/3-15
+2002 S. 193
+2002 S. 193
+2002 S. 193
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 137
+2006 S. 233
+2006 S. 233
+2010 S. 41
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 73
+2011/3-22
+2011/3-22
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2012/7-14
+2014/3-07
+2014/3-07
+2014/3-07
+2014/3-07
+2014/3-07
+2014/3-07
+2014/3-07
+2014/3-15
+2014/3-15
+2014/3-15
+2014/3-15
+2014/3-15
+
+9
 
 421.331
 Beschluss
@@ -814,6 +685,35 @@ Beschluss
 25.10.2017
 25.10.2017
 25.10.2017
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+
+10
 
 Inkrafttreten
 01.08.2014
@@ -838,6 +738,33 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 13 Abs. 2
@@ -862,6 +789,33 @@ Titel 2.
 Titel 3.
 § 11 Abs. 1
 § 26 Abs. 1
+§ 7a
+§8
+§ 10
+Titel 3.
+§ 11 Abs. 1
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 13
+§ 14
+§ 15
+§ 16
+§ 18
+Titel 4.
+§ 19 Abs. 1
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 21
+§ 22
+§ 23
+§ 25
+§ 26
+§ 26a
+§ 26b
 
 Änderung
 geändert
@@ -886,32 +840,84 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 AGS Fundstelle
-AGS 2014/3-15
-AGS 2015/2-3
-AGS 2015/2-3
-AGS 2015/2-3
-AGS 2016/7-31
-AGS 2016/7-31
-AGS 2016/7-31
-AGS 2017/5-13
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2018/4-3
-
-13
+2014/3-15
+2015/2-03
+2015/2-03
+2015/2-03
+2016/7-31
+2016/7-31
+2016/7-31
+2017/5-13
+2017/5-16
+2017/5-16
+2017/5-16
+2017/5-16
+2017/5-16
+2017/5-16
+2018/4-03
+2018/4-03
+2018/4-03
+2018/4-03
+2018/4-03
+2018/4-03
+2018/4-03
+2018/4-03
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
 
 421.331
 
@@ -923,6 +929,8 @@ Ingress
 § 5 Abs. 1
 Titel 2.
 Titel 2.
+§ 7a
+§8
 § 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1
@@ -943,14 +951,22 @@ Titel 2.
 § 8 Abs. 4
 § 8 Abs. 5
 § 9 Abs. 1
+§ 10
 § 10 Abs. 1
 § 10 Abs. 1
 Titel 3.
+Titel 3.
 § 11 Abs. 1
+§ 11 Abs. 1
+§ 12
 § 12
 § 12 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 13
 § 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 1
@@ -965,21 +981,9 @@ Titel 3.
 § 13 Abs. 2ter
 § 13 Abs. 2quater
 § 13 Abs. 3
+§ 14
 § 14 Abs. 1
 § 14 Abs. 3
-§ 15 Abs. 1
-§ 15 Abs. 3
-§ 16 Abs. 1
-§ 16 Abs. 3
-§ 16 Abs. 4
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 18 Abs. 1
-§ 26 Abs. 1
-§ 26 Abs. 1
-§ 26 Abs. 2, lit. c)
-
-14
 
 Beschluss
 25.10.2017
@@ -988,6 +992,8 @@ Beschluss
 27.06.2012
 20.06.2006
 25.10.2017
+20.03.2019
+20.03.2019
 27.06.2012
 26.03.2014
 25.10.2017
@@ -1008,14 +1014,22 @@ Beschluss
 27.06.2012
 25.10.2017
 27.04.2011
+20.03.2019
 20.06.2006
 26.10.2016
 25.10.2017
+20.03.2019
 25.10.2017
+20.03.2019
 20.06.2006
+20.03.2019
 27.06.2012
 26.03.2014
 21.01.2015
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
 11.03.2009
 27.06.2012
 26.03.2014
@@ -1030,19 +1044,9 @@ Beschluss
 11.01.2017
 11.01.2017
 20.06.2006
+20.03.2019
 27.06.2012
 20.06.2006
-27.06.2012
-19.06.2002
-20.06.2006
-19.06.2002
-02.11.2016
-20.06.2006
-20.06.2006
-19.06.2002
-08.11.2006
-25.10.2017
-08.11.2006
 
 Inkrafttreten
 01.08.2018
@@ -1051,6 +1055,8 @@ Inkrafttreten
 01.08.2013
 01.01.2007
 01.08.2018
+01.01.2020
+01.01.2020
 01.08.2013
 01.08.2014
 01.08.2018
@@ -1071,14 +1077,22 @@ Inkrafttreten
 01.08.2013
 01.08.2018
 01.08.2011
+01.01.2020
 01.01.2007
 01.01.2017
 01.08.2018
+01.01.2020
 01.08.2018
+01.01.2020
 01.01.2007
+01.01.2020
 01.08.2013
 01.08.2014
 01.08.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2010
 01.08.2013
 01.08.2014
@@ -1093,18 +1107,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.01.2007
+01.01.2020
 01.08.2013
-01.01.2007
-01.08.2013
-01.08.2002
-01.01.2007
-01.08.2002
-01.08.2017
-01.01.2007
-01.01.2007
-01.08.2002
-01.01.2007
-01.08.2018
 01.01.2007
 
 Änderung
@@ -1114,6 +1118,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1133,15 +1139,23 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 totalrevidiert
+Titel geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1156,88 +1170,107 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
+aufgehoben
 geändert
 eingefügt
 
 AGS Fundstelle
-AGS 2018/4-3
-AGS 2012/7-14
-AGS 2014/3-7
-AGS 2012/7-14
-AGS 2006 S. 137
-AGS 2018/4-3
-AGS 2012/7-14
-AGS 2014/3-15
-AGS 2018/4-3
-AGS 2006 S. 137
-AGS 2012/7-14
-AGS 2006 S. 137
-AGS 2012/7-14
-AGS 2006 S. 137
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2014/3-15
-AGS 2018/4-3
-AGS 2006 S. 137
-AGS 2010 S. 73
-AGS 2011/3-22
-AGS 2012/7-14
-AGS 2012/7-14
-AGS 2018/4-3
-AGS 2011/3-22
-AGS 2006 S. 137
-AGS 2016/7-31
-AGS 2018/4-3
-AGS 2018/4-3
-AGS 2006 S. 137
-AGS 2012/7-14
-AGS 2014/3-15
-AGS 2015/2-3
-AGS 2010 S. 41
-AGS 2012/7-14
-AGS 2014/3-15
-AGS 2015/2-3
-AGS 2014/3-15
-AGS 2014/3-15
-AGS 2015/2-3
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2017/5-16
-AGS 2006 S. 137
-AGS 2012/7-14
-AGS 2006 S. 137
-AGS 2012/7-14
-AGS 2002 S. 193
-AGS 2006 S. 137
-AGS 2002 S. 193
-AGS 2017/5-13
-AGS 2006 S. 137
-AGS 2006 S. 137
-AGS 2002 S. 193
-AGS 2006 S. 233
-AGS 2018/4-3
-AGS 2006 S. 233
+2018/4-03
+2012/7-14
+2014/3-07
+2012/7-14
+2006 S. 137
+2018/4-03
+2019/6-01
+2019/6-01
+2012/7-14
+2014/3-15
+2018/4-03
+2006 S. 137
+2012/7-14
+2006 S. 137
+2012/7-14
+2006 S. 137
+2012/7-14
+2012/7-14
+2012/7-14
+2014/3-15
+2018/4-03
+2006 S. 137
+2010 S. 73
+2011/3-22
+2012/7-14
+2012/7-14
+2018/4-03
+2011/3-22
+2019/6-01
+2006 S. 137
+2016/7-31
+2018/4-03
+2019/6-01
+2018/4-03
+2019/6-01
+2006 S. 137
+2019/6-01
+2012/7-14
+2014/3-15
+2015/2-03
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2010 S. 41
+2012/7-14
+2014/3-15
+2015/2-03
+2014/3-15
+2014/3-15
+2015/2-03
+2017/5-16
+2017/5-16
+2017/5-16
+2017/5-16
+2017/5-16
+2017/5-16
+2006 S. 137
+2019/6-01
+2012/7-14
+2006 S. 137
+
+11
 
 421.331
 Element
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 3
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 16 Abs. 4
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 18
+§ 18 Abs. 1
+Titel 4.
+§ 19 Abs. 1
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 21
+§ 22
+§ 23
+§ 25
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 2, lit. c)
 § 26 Abs. 3
 § 26 Abs. 3
 § 26a
+§ 26a
+§ 26b
 Titel 6.
 Titel 6.1.
 § 27
@@ -1258,10 +1291,39 @@ Titel 6bis
 § 34d
 § 34e
 
+12
+
 Beschluss
+20.03.2019
+27.06.2012
+19.06.2002
+20.03.2019
+20.06.2006
+19.06.2002
+02.11.2016
+20.06.2006
+20.06.2006
+20.03.2019
+19.06.2002
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+08.11.2006
+25.10.2017
+08.11.2006
 20.06.2006
 26.10.2016
 20.06.2006
+20.03.2019
+20.03.2019
 19.08.2009
 19.08.2009
 19.08.2009
@@ -1283,9 +1345,36 @@ Beschluss
 20.11.2013
 
 Inkrafttreten
+01.01.2020
+01.08.2013
+01.08.2002
+01.01.2020
+01.01.2007
+01.08.2002
+01.08.2017
+01.01.2007
+01.01.2007
+01.01.2020
+01.08.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2007
+01.08.2018
+01.01.2007
 01.01.2007
 01.01.2017
 01.01.2007
+01.01.2020
+01.01.2020
 01.08.2010
 01.08.2010
 01.08.2010
@@ -1307,8 +1396,35 @@ Inkrafttreten
 01.08.2014
 
 Änderung
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
@@ -1331,27 +1447,52 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
-AGS 2006 S. 137
-AGS 2016/7-31
-AGS 2006 S. 137
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2016/7-31
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
-
-15
+2019/6-01
+2012/7-14
+2002 S. 193
+2019/6-01
+2006 S. 137
+2002 S. 193
+2017/5-13
+2006 S. 137
+2006 S. 137
+2019/6-01
+2002 S. 193
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2006 S. 233
+2018/4-03
+2006 S. 233
+2006 S. 137
+2016/7-31
+2006 S. 137
+2019/6-01
+2019/6-01
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2010 S. 54
+2014/3-07
+2014/3-07
+2014/3-07
+2016/7-31
+2014/3-07
+2014/3-07
+2014/3-07
