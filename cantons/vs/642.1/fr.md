@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "fr"
-version: "2019-04-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/2502/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/3152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>fiscale
 
 (LF)
 
-du 10.03.1976 (état 15.04.2019)
+du 10.03.1976 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -58,31 +58,31 @@ arrête:
 
 <sup>5</sup> Les personnes physiques domiciliées à l'étranger qui sont exonérées totalement ou partiellement des impôts sur le revenu en raison de leur activité pour le compte de la Confédération ou d'autres corporations ou établissements de droit public suisse, sont également assujetties à l'impôt dans la commune d'origine. Lorsque le contribuable possède plusieurs droits de cité, il est assujetti à l'impôt dans la commune dont il a acquis le droit de cité en dernier lieu. Si le contribuable n'a pas la nationalité suisse, il est assujetti à l'impôt au domicile ou au siège de son employeur. L'assujettissement s'étend également au conjoint et aux enfants pour autant qu'ils soient fiscalement représentés par la personne contribuable. \*
 
-###### Art. 3 1.2. Rattachement économique a) Exploitations commerciales, immeubles et établissements stables
+###### Art. 3 1.2 Assujettissement à raison du rattachement économique \*
 
-<sup>1</sup> Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour dans le canton sont assujetties à l'impôt à raison de circonstances de rattachement économique:
+<sup>1</sup> Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour dans le canton sont assujetties à l’impôt à raison du rattachement économique lorsqu’elles y exploitent une entreprise ou un établissement stable, y possèdent des immeubles, en ont la jouissance ou font du commerce immobilier. \*
 
-- a) \* lorsqu'elles sont propriétaires ou usufruitières d'exploitations commerciales dans le canton ou y sont intéressées comme associées;
-- b) lorsqu'elles exploitent un établissement stable dans le canton;
-- c) \* lorsqu'elles sont propriétaires d'immeubles sis dans le canton ou qu'elles sont titulaires de droits de jouissance réels ou de droits personnels, assimilables économiquement à des droits de jouissance réels, portant sur des immeubles sis dans le canton;
-- d) lorsqu'elles font commerce d'immeubles sis dans le canton ou servent d'intermédiaires dans des opérations immobilières.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 - e) \* …
 
-<sup>2</sup> On entend par établissement stable toute installation fixe dans laquelle s'exerce tout ou partie de l'activité commerciale d'une entreprise ou d'une profession libérale. Sont en particulier considérés comme établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations permanentes, chantiers, mines et autres lieux d'exploitation de ressources naturelles, ainsi que les chantiers de construction ou de montage ouverts pendant douze mois au moins. \*
+<sup>2</sup> Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour en Suisse sont assujetties à l'impôt à raison du rattachement économique lorsque: \*
 
-###### Art. 4 b) Autres éléments imposables
-
-<sup>1</sup> Les personnes physiques qui, du point de vue fiscal, ne sont ni domiciliées, ni en séjour dans le canton sont assujetties à l'impôt en raison de circonstances de rattachement économique:
-
-- a) lorsqu'elles exercent une activité personnelle dans le canton pour laquelle elles reçoivent des indemnités;
+- a) \* elles exercent une activité lucrative dans le canton;
 - b) \* en leur qualité de membres de l'administration ou de la direction d'une personne morale qui a son siège ou un établissement stable dans le canton, elles reçoivent des tantièmes, jetons de présence, indemnités fixes, participations de collaborateur ou autres rémunérations;
-- c) \* lorsqu'elles sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement sur des immeubles sis dans le canton;
-- d) lorsque, ensuite d'une activité pour le compte d'autrui régie par le droit public, elles reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance qui a son siège ou un établissement stable dans le canton;
-- e) \* …
-- f) lorsqu'elles travaillent à bord d'un navire ou d'un bateau de navigation intérieure, d'un aéronef ou d'un véhicule de transports routiers, affectés au trafic international, et qu'elles reçoivent un salaire ou d'autres rémunérations d'un employeur qui a son siège ou un établissement stable dans le canton;
-- g) \* lorsqu'elles perçoivent des revenus provenant d'institutions suisses de droit privé ayant trait à la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée.
+- c) \* elles sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement sur des immeubles sis dans le canton;
+- d) \* ensuite d'une activité pour le compte d'autrui régie par le droit public, elles reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance qui a son siège dans le canton;
+- e) \* elles perçoivent des revenus provenant d'institutions suisses de droit privé ayant trait à la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée;
+- f) \* en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, elles reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou un établissement stable dans le canton; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt;
+- g) \* elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton.
 
-<sup>2</sup> Lorsque, en lieu et place de l'une des personnes mentionnées ci-dessus, la prestation est versée à un tiers, c'est ce dernier qui est assujetti à l'impôt.
+<sup>3</sup> Lorsque, en lieu et place de l’une des personnes mentionnées ci-dessus, la prestation est versée à un tiers, c’est ce dernier qui est assujetti à l’impôt. \*
+
+<sup>4</sup> On entend par établissement stable toute installation fixe dans laquelle s'exerce tout ou partie de l'activité commerciale d'une entreprise ou d'une profession libérale. Sont en particulier considérés comme établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations permanentes, chantiers, mines et autres lieux d'exploitation de ressources naturelles, ainsi que les chantiers de construction ou de montage ouverts pendant 12 mois au moins. \*
+
+###### Art. 4 \* …
 
 ###### Art. 5 \* 1.3. Etendue de l'assujettissement
 
@@ -258,6 +258,10 @@ arrête:
 
 <sup>2</sup> L'imposition partielle n'est accordée sur les bénéfices d'aliénation que si les droits de participations restent propriété du contribuable ou de l'entreprise de personnes pendant un an au moins.
 
+###### Art. 14c \* Revenus provenant de brevets et de droits comparables en cas d’activité indépendante
+
+<sup>1</sup> Les articles 88a et 88b s’appliquent par analogie aux revenus provenant de brevets et de droits comparables en cas d’activité lucrative indépendante.
+
 ###### Art. 15 \* Restructurations
 
 <sup>1</sup> Les réserves latentes d'une entreprise de personnes (raison individuelle, société de personnes) ne sont pas imposées lors de restructurations, notamment lors d'une fusion, d'une scission ou d'une transformation, pour autant que cette entreprise reste assujettie à l'impôt en Suisse et que les éléments soient repris à leur dernière valeur déterminante pour l'impôt sur le revenu: \*
@@ -285,16 +289,32 @@ arrête:
 
 <sup>2</sup> Le produit de la vente de droits de souscription ne fait pas partie du rendement de la fortune, à condition que les droits patrimoniaux appartiennent à la fortune privée du contribuable. \*
 
-<sup>3</sup> Le remboursement d'apports, d'agios et de versements supplémentaires, effectué par les détenteurs des droits de participations après le 31 décembre 1996, est traité de la même manière que le remboursement du capital-actions ou du capital social. \*
+<sup>3</sup> … \*
 
 ###### Art. 16a \* b) Cas particuliers
 
 <sup>1</sup> Sont également considérés comme rendements de la fortune mobilière au sens de l'article 16 alinéa 1 lettre c:
 
 - a) le produit de la vente d'une participation d'au moins 20 pour cent au capital-actions ou au capital social d'une société de capitaux ou d'une coopérative représentant un transfert de la fortune privée à la fortune commerciale d'une autre personne physique ou d'une personne morale, pour autant que de la substance non nécessaire à l'exploitation, existante et susceptible d'être distribuée au sens du droit commercial au moment de la vente, soit distribuée dans les cinq ans avec la participation du vendeur; il en va de même lorsque plusieurs participants procèdent en commun à la vente d'une telle participation ou que plusieurs participations représentant ensemble au moins 20 pour cent sont vendues dans les cinq ans; si de la substance est distribuée, le vendeur est, le cas échéant, imposé ultérieurement en procédure de rappel d'impôt au sens des articles 158 à 159a;
-- b) le produit du transfert d'une participation d'au moins 5 pour cent au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d'une entreprise de personnes ou d'une personne morale dans laquelle le vendeur ou la personne qui effectue l'apport détient une participation d'au moins 50 pour cent au capital après le transfert, dans la mesure où le total de la contre-prestation reçue est supérieur à la valeur nominale de la participation transférée; il en va de même lorsque plusieurs participants effectuent le transfert en commun.
+- b) \* le produit du transfert d’une participation au capital-actions ou au capital social d’une société de capitaux ou d’une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d’une entreprise de personnes ou d’une personne morale dans laquelle le vendeur ou la personne qui effectue l’apport détient une participation d’au moins 50 pour cent au capital après le transfert, dans la mesure où le total de la contre-prestation reçue est supérieur à la somme de la valeur nominale de la participation transférée et des réserves issues d’apports de capital, visés à l’article 16b; il en va de même lorsque plusieurs participants effectuent le transfert en commun.
 
 <sup>2</sup> Il y a participation au sens de l'alinéa l lettre a lorsque le vendeur sait ou devait savoir que des fonds seraient prélevés de la société pour en financer le prix d'achat et qu'ils ne lui seraient pas rendus.
+
+###### Art. 16b \* Principe de l’apport en capital
+
+<sup>1</sup> Le remboursement d’apports, d’agios et de versements supplémentaires (réserves issues d’apports de capital) effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social. L’alinéa 2 est réservé.
+
+<sup>2</sup> Si, lors du remboursement de réserves issues d’apports de capital conformément à l’alinéa 1, une société de capitaux ou une société coopérative cotée dans une bourse suisse ne distribue pas d’autres réserves au moins pour un montant équivalent, le remboursement est imposable à hauteur de la moitié de la différence entre le remboursement et la distribution des autres réserves, mais au plus à hauteur du montant des autres réserves pouvant être distribuées en vertu du droit commercial qui sont disponibles dans la société.
+
+<sup>3</sup> L’alinéa 2 ne s’applique pas aux réserves issues d’apports de capital:
+
+- a) qui ont été constituées après le 24 février 2008 dans le cadre de concentrations équivalant économiquement à des fusions, par l’apport de droits de participation ou de droits de sociétariat dans une société de capitaux étrangère ou une société coopérative au sens de l’article 84 alinéa 1 lettre c, ou lors d’un transfert transfrontalier dans une société de capitaux suisse selon l’article 84 alinéa 1 lettre d;
+- b) qui existaient déjà au sein d’une société de capitaux ou d’une société coopérative étrangère au moment d’une fusion ou restructuration transfrontalière au sens de l’article 84 alinéa 1 lettre b, et alinéa 3, ou du déplacement du siège ou de l’administration effective après le 24 février 2008;
+- c) en cas de liquidation de la société de capitaux ou de la société coopérative.
+
+<sup>4</sup> Les alinéa 2 et 3 s’appliquent par analogie en cas d’utilisation de réserves issues d’apports de capital pour l’émission d’actions gratuites ou l’augmentation gratuite de la valeur nominale.
+
+<sup>5</sup> Si, lors de la vente de droits de participation à une société de capitaux ou une société coopérative qui est cotée dans une bourse suisse et qui les a émis, le remboursement des réserves issues d’apports de capital ne correspond pas au moins à la moitié de l’excédent de liquidation obtenu, la part de cet excédent de liquidation imposable est réduite d’un montant correspondant à la moitié de la différence entre cette part et le remboursement, mais au plus du montant des réserves qui sont imputables à ces droits de participation et qui sont disponibles dans la société.
 
 ###### Art. 17 1.5. Rendement de la fortune immobilière
 
@@ -354,8 +374,11 @@ arrête:
 - f) \* la solde du service militaire et l'indemnité de fonction pour service de protection civile, ainsi que l'argent de poche des personnes astreintes au service civil;
 - g) \* les versements à titre de réparation du tort moral;
 - h) \* les revenus perçus en vertu de la législation fédérale sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité;
-- i) \* les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les maisons de jeu du 18 décembre 1998;
-- j) \* la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant annuel de 8'000 francs, pour les activités liées à l'accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.
+- i) \* les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale sur les jeux d’argent (LJAr), pour autant que ces gains ne soient pas issus d’une activité lucrative indépendante;
+- i<sup>bis</sup>) \* les gains unitaires jusqu’à concurrence d’un montant d’un million de francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr;
+- i<sup>ter</sup>) \* les gains provenant d’un jeu de petite envergure autorisé par la LJAr;
+- j) \* les gains unitaires jusqu’à 1'000 francs provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l’article 1 alinéa 2 lettres d et e, de cette loi;
+- k) \* la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant annuel de 8'000 francs, pour les activités liées à l'accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.
 
 ###### Art. 21 3. Détermination du revenu net 3.1. Règle
 
@@ -424,17 +447,21 @@ arrête:
 
 <sup>3</sup> Les alinéas 1 et 2 sont applicables en cas de changement de domicile au regard du droit fiscal ou de transfert du lieu d'exploitation de l'entreprise à l'intérieur de la Suisse. \*
 
+###### Art. 27a \* Déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante
+
+<sup>1</sup> L’article 88e s’applique par analogie à la déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante.
+
 ###### Art. 28 \* 3.4. Déductions liées à la fortune
 
 <sup>1</sup> Le contribuable qui possède une fortune mobilière privée peut déduire les frais d'administration par des tiers et les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés.
 
-<sup>2</sup> Le contribuable qui possède des immeubles privés peut déduire les frais nécessaires à leur entretien, les frais de remises en état d'immeubles acquis récemment, les primes d'assurances relatives à ces immeubles et les frais d'administration par des tiers.
+<sup>2</sup> Le contribuable qui possède des immeubles privés peut déduire les frais d’entretien, les frais de remise en état d’immeubles acquis récemment, les primes d’assurances relatives à ces immeubles et les frais d’administration par des tiers. Les investissements destinés à économiser l’énergie et à ménager l’environnement sont assimilés à des frais d’entretien dans la mesure où ils sont déductibles au niveau de l’impôt fédéral direct. Il en va de même des frais de démolition en vue d’une construction de remplacement. Les déductions prévues par la règlementation relative à l’impôt fédéral direct s’appliquent. \*
 
-Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les investissements destinés à économiser l'énergie et à ménager l'environnement peuvent être assimilés aux frais d'entretien. \*
+<sup>2<sup>bis</sup></sup> Les coûts d’investissement et les frais de démolition en vue d’une construction de remplacement visés à l’alinéa 2, sont déductibles au cours des deux périodes fiscales suivantes, lorsqu’ils ne peuvent pas être entièrement pris en considération durant la période fiscale en cours, pendant laquelle les dépenses ont été effectuées. \*
 
 <sup>3</sup> Sont en outre déductibles les frais occasionnés par des travaux de restauration de monuments historiques que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés.
 
-<sup>4</sup> Au lieu du montant effectif des frais et primes se rapportant aux immeubles privés, le contribuable peut faire valoir une déduction forfaitaire. Le Conseil d'Etat arrête cette déduction forfaitaire.
+<sup>4</sup> Au lieu du montant effectif des frais et primes se rapportant aux immeubles privés, le contribuable peut faire valoir une déduction forfaitaire. La déduction forfaitaire correspond à celle applicable en matière d’impôt fédéral direct. \*
 
 ###### Art. 29 3.5. Déductions générales
 
@@ -506,7 +533,7 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
   -  la personne contribuable n'a pas de fortune imposable;
 - g) \* pour chaque étudiant bénéficiant d'un enseignement public du degré secondaire, 5'000 francs par année au maximum pour les frais effectifs d'internat ou de famille d'accueil;
 - h) \* pour chaque enfant suivant une formation tertiaire qui doit être logé de façon permanente à l'extérieur du domicile parental, 5'000 francs par année au maximum. La déduction n'est pas accordée lorsque l'enfant peut suivre une formation équivalente auprès d'un établissement sis en Valais;
-- i) \* pour les aidants bénévoles d'une personne âgée de 65 ans au moins ou d'une personne en situation de handicap bénéficiant d'une rente d'impotence moyenne ou grave, 3'000 francs. La déduction est accordée si l'aide apportée est régulière et s'il est établi qu'à défaut de cette aide, la personne devrait être placée dans un EMS ou dans une institution; l'état de santé de la personne et l'aide apportée doivent être attestés par un médecin ou par le centre médico-social. Lorsque plusieurs aidants bénévoles favorisent le maintien à domicile de la personne, la déduction est partagée entre eux.
+- i) \* pour les aidants bénévoles 5'000 francs. La déduction est accordée si l'aide apportée est régulière et s'il est établi qu'à défaut de cette aide, la personne devrait être placée dans un EMS ou dans une institution; l'état de santé de la personne et l'aide apportée doivent être attestés par un médecin ou par le centre médico-social. Lorsque plusieurs aidants bénévoles favorisent le maintien à domicile de la personne, la déduction est partagée entre eux.
 
 <sup>2</sup> Les montants exonérés sont fixés d'après la situation existant à la fin de la période fiscale (art. 61) ou de l'assujettissement à l'impôt. \*
 
@@ -553,14 +580,14 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 <sup>3</sup> Déductions: \*
 
 - a) \* pour les époux vivant en ménage commun ainsi que pour les contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien, l'impôt se réduit de 35 pour cent, au minimum de 600 francs et au maximum de 4'500 francs. Le Grand Conseil peut porter le maximum à 6'000 francs. Lorsque les parents imposés séparément exercent l'autorité parentale commune sur l'enfant et que la déduction sociale pour enfant est partagée par moitié entre eux (art. 31 al. 1), chaque parent a droit à l'abattement de 35 pour cent, réduit de moitié, au minimum de 300 francs et au maximum de 2'250 francs;
-- b) \* sous réserve de la lettre ci-après, une déduction sur le revenu net imposable de 10'200 francs est accordée aux contribuables qui n'ont pas droit à l'abattement prévu à la lettre a. Cette déduction se réduit de 850 francs par tranches de 1'700 francs dépassant un revenu imposable de 10'200 francs. La déduction tombe dès que le revenu net imposable dépasse 28'900 francs;
+- b) \* sous réserve de la lettre c, une déduction sur le revenu net imposable de 20'000 francs est accordée aux contribuables qui n'ont pas droit à l’abattement prévu à la lettre a. Cette déduction se réduit de 2’000 francs par tranches de 1’500 francs dépassant un revenu imposable net de 20’000 francs. La déduction tombe dès que le revenu net imposable dépasse 33’500 francs;
 - c) les déductions prévues aux lettres a et b ne sont pas accordées aux personnes vivant en union libre.
 
 <sup>4</sup> Chaque fois que l'indice des prix à la consommation augmente de 3 pour cent, les taux d'impôts ci-dessus sont automatiquement applicables à des revenus majorés de 3 pour cent. Si la situation financière l'exige, le Grand Conseil peut décider de ne pas atténuer ou d'atténuer partiellement la progression à froid. La variation de 3 pour cent est calculée sur la base du dernier barème adapté. Le niveau de l'indice au 30 juin précédant le début de la période de taxation est déterminant; toutefois, la variation d'indice non compensée précédemment est également prise en considération. L'adaptation est exclue si le renchérissement est négatif. L'adaptation qui a lieu après un renchérissement négatif se fait sur la base du dernier barème adapté. \*
 
 <sup>5</sup> Le Grand Conseil peut décider pour le début de chaque période de rattraper la progression à froid qui n'a pas été corrigée. \*
 
-<sup>6</sup> Le contribuable qui, par l'effet des déductions légales, n'est pas atteint par l'impôt sur le revenu, doit un impôt minimum de 10 francs. L'article 167 demeure réservé.
+<sup>6</sup> Le contribuable qui n'est pas atteint par l'impôt sur le revenu doit un impôt minimum de 10 francs. L'article 167 demeure réservé. \*
 
 ###### Art. 33 6.2. Versement de capitaux remplaçant des prestations périodiques
 
@@ -572,15 +599,15 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 <sup>1</sup> Pour les petites rémunérations provenant d'une activité lucrative salariée, l'impôt est prélevé au taux de 4.5 pour cent sans tenir compte des autres revenus, ni d'éventuels frais professionnels ou déductions sociales, à la condition que l'employeur paie l'impôt dans le cadre de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale sur le travail au noir du 17 juin 2005. Les impôts cantonaux et communaux sur le revenu sont ainsi acquittés.
 
-<sup>2</sup> L'article 108a est applicable par analogie.
+<sup>2</sup> L'article 108e alinéa 1 lettre a est applicable par analogie. \*
 
 <sup>3</sup> Le débiteur de la prestation imposable a l'obligation de verser périodiquement les impôts à la caisse de compensation AVS compétente.
 
 <sup>4</sup> La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l'impôt retenu. Elle verse à l'autorité fiscale compétente les impôts encaissés.
 
-<sup>5</sup> Le droit à une commission de perception selon l'article 108a alinéa 4 est transféré à la caisse de compensation AVS compétente.
+<sup>5</sup> Le droit à une commission de perception selon l'article 108e alinéa 4 est transféré à la caisse de compensation AVS compétente. \*
 
-<sup>6</sup> Le Conseil d'Etat règle les modalités en tenant compte de l'article 108a.
+<sup>6</sup> Le Conseil d'Etat règle les modalités en tenant compte de l'article 108e. \*
 
 ###### Art. 33b \* Prestations en capital provenant de la prévoyance
 
@@ -594,9 +621,9 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 ###### Art. 33c \* Gains de loterie
 
-<sup>1</sup> Les gains de loterie et les gains réalisés dans des manifestations similaires aux loteries sont imposés à raison du 50 pour cent des taux du barème ordinaire, séparément de tout autre revenu, l'année fiscale durant laquelle ils ont été touchés.
+<sup>1</sup> Les gains de loterie et les gains réalisés dans des manifestations similaires aux loteries sont imposés à raison du 50 pour cent des taux du barème ordinaire, séparément de tout autre revenu, l'année fiscale durant laquelle ils ont été touchés. \*
 
-<sup>2</sup> Le gain n'est imposé, compte tenu de la déduction des mises jusqu'à concurrence du 5 pour cent des gains bruts, que s'il atteint au moins le montant annuel de 5'000 francs. Les montants inférieurs à 100 francs sont abandonnés lors du calcul de l'impôt. \*
+<sup>2</sup> Sont déduits des gains unitaires provenant des jeux d’argent non exonérés de l’impôt selon l’article 20 alinéa 1 lettres i<sup>bis</sup> à j, 5 pour cent à titre de mise, mais au plus 5'000 francs. Sont déduites des gains unitaires provenant de la participation en ligne à des jeux de casino visés à l’article 20 alinéa 1 lettre i<sup>bis</sup>, les mises prélevées du compte en ligne du joueur au cours de l’année fiscale mais au plus 25'000 francs. \*
 
 <sup>3</sup> Une perte provenant des autres éléments de revenus est imputée sur le gain de loterie réalisé durant la même année fiscale que ces revenus.
 
@@ -752,7 +779,7 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 <sup>1</sup> Font partie de la fortune immobilière notamment:
 
 - a) les immeubles au sens de l'article 655 CC, y compris les parties intégrantes (art. 642 CC) et les droits de jouissance, charges et servitudes qui y sont attachés (art. 730 et ss CC);
-- b) les installations et machines de production;
+- b) \* …
 - c) les constructions érigées sur le fonds d'autrui en vertu d'un droit de superficie dépendant inscrit au registre foncier;
 - d) les servitudes personnelles inscrites au registre foncier;
 - e) les conduites d'électricité et de gaz et les autres constructions analogues;
@@ -952,17 +979,18 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 ###### Art. 74 2.2. Rattachement économique
 
-<sup>1</sup> Les personnes morales qui n'ont ni leur siège, ni leur administration effective dans le canton sont assujetties à l'impôt en raison de circonstances de rattachement économiques:
+<sup>1</sup> Les personnes morales dont le siège ou l'administration effective se trouve hors du canton sont assujetties à l'impôt, lorsque: \*
 
-- a) lorsqu'elles exploitent des établissements stables dans le canton;
-- b) lorsqu'elles participent à une exploitation commerciale dans le canton;
-- c) lorsqu'elles sont propriétaires d'immeubles sis dans le canton ou qu'elles sont titulaires de droits de jouissance réels ou de droits personnels, assimilables économiquement à des droits de jouissance réels, portant sur des immeubles sis dans le canton.
+- a) \* elles sont associées à une entreprise établie dans le canton;
+- b) \* elles exploitent un établissement stable dans le canton;
+- c) \* elles sont propriétaires d'un immeuble sis dans le canton ou qu'elles ont sur un tel immeuble des droits de jouissance réels ou des droits personnels assimilables économiquement à des droits de jouissance réels;
+- d) \* elles font le commerce d’immeubles sis dans le canton.
 
-<sup>2</sup> Les personnes morales qui ont leur siège ou leur administration effective à l'étranger sont, en outre, assujetties à l'impôt:
+<sup>2</sup> Les personnes morales qui ont leur siège ou leur administration effective à l'étranger sont en outre assujetties à l'impôt, lorsque: \*
 
-- a) lorsqu'elles sont titulaires ou bénéficiaires de créances garanties directement ou indirectement par un immeuble sis dans le canton;
+- a) \* elles sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement sur des immeubles sis dans le canton;
 - b) \* …
-- c) lorsqu'elles font commerce d'immeubles sis dans le canton ou servent d'intermédiaires dans des opérations immobilières.
+- c) \* elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton.
 
 <sup>3</sup> Constitue un établissement stable toute installation fixe et permanente, dans laquelle s'exerce tout ou partie de l'activité commerciale de l'entreprise. Sont notamment des établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations permanentes, chantiers, mines et autres lieux d'exploitation des richesses du sol.
 
@@ -1077,9 +1105,11 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 <sup>3</sup> Les sociétés de capitaux et les coopératives suisses qui sont sous le contrôle (majorité des voix ou autre) d'une seule et même société de capitaux ou coopérative peuvent transférer entre elles des participations directes ou indirectes d'au moins 20 pour cent du capital-actions ou du capital social d'une autre société de capitaux ou société coopérative des exploitations ou parties distinctes d'exploitation ainsi que des actifs immobilisés d'exploitation à leur dernière valeur déterminante pour l'impôt sur le bénéfice. Le transfert à une société fille au sens de l'alinéa 1 lettre d est réservé.
 
+<sup>3<sup>bis</sup></sup> Lorsqu’une société de capitaux ou une société coopérative transfère une participation à une société du même groupe sise à l’étranger, l’imposition de la différence entre la valeur déterminante pour l’impôt sur le bénéfice et la valeur vénale de la participation est différée. Le report de l’imposition prend fin si la participation transférée est vendue à un tiers étranger au groupe ou si la société dont les droits de participation ont été transférés aliène une part importante de ses actifs et passifs ou encore si elle est liquidée. \*
+
 <sup>4</sup> Les réserves latentes transférées selon l'alinéa 3 font l'objet de la procédure de rappel d'impôt prévue aux articles 158 et 159 en cas d'aliénation des valeurs patrimoniales transférées ou si la direction unique est abandonnée durant cette période de disparition du contrôle majoritaire unique par une autre société ou de disparition du contrôle majoritaire unique par une autre société dans un délai de cinq ans suivant le transfert. La personne morale bénéficiaire peut dans ce cas faire valoir les réserves latentes correspondantes imposées comme bénéfice. Toutes les sociétés de capitaux et les coopératives suisses réunies sous direction unique au moment de la violation du délai de blocage répondent solidairement du rappel d'impôt.
 
-<sup>5</sup> Les réserves latentes transférées à une société holding ou à une société de domicile dans le cadre d'une restructuration (art. 84 al. 1) ou d'un transfert de patrimoine (art. 84 al. 3) sont fiscalement décomptées, à l'exception des réserves latentes sur des participations (art. 90) ou sur des immeubles. Les réserves latentes sur des participations sont fixées par décision et sont imposées conformément à l'article 92 alinéa 5. Les réserves latentes sur les immeubles sont imposées conformément à l'article 92 alinéas 4 et 7.
+<sup>5</sup> … \*
 
 <sup>6</sup> Les réévaluations comptables et les prestations complémentaires sont imposées conformément aux dispositions générales sur la détermination du bénéfice net.
 
@@ -1115,12 +1145,82 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 <sup>3</sup> Les alinéas 1 et 2 sont applicables en cas de transfert de siège ou de l'administration effective à l'intérieur de la Suisse. \*
 
+###### Art. 88a \* Brevets et droits comparables: Définitions
+
+<sup>1</sup> Sont réputés brevets:
+
+- a) les brevets au sens de la Convention du 5 octobre 1973 sur le brevet européen dans sa version révisée du 29 novembre 2000 désignant la Suisse;
+- b) les brevets au sens de la loi sur les brevets du 25 juin 1954;
+- c) les brevets étrangers correspondant aux brevets visés aux lettres a ou b.
+
+<sup>2</sup> Sont réputés droits comparables:
+
+- a) les certificats complémentaires de protection au sens de la loi sur les brevets et la prolongation de leur durée du 25 juin 1954;
+- b) les topographies protégées en vertu de la loi sur les topographies du 9 octobre 1992;
+- c) les variétés végétales protégées en vertu de la loi fédérale sur la protection des obtentions végétales du 20 mars 1975;
+- d) les données protégées en vertu de la loi sur les produits thérapeutiques du 15 décembre 2000;
+- e) les rapports protégés en vertu d’une disposition d’exécution de la loi sur l’agriculture du 28 avril 1998;
+- f) les droits étrangers correspondant aux droits visés aux lettres a à e.
+
+###### Art. 88b \* Brevets et droits comparables: Imposition
+
+<sup>1</sup> Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris en compte dans le calcul du bénéfice net imposable en proportion des dépenses de recherche et de développement éligibles par rapport aux dépenses totales de recherche et de développement par brevet ou droit comparable (quotient Nexus) avec une réduction de 90 pour cent.
+
+<sup>2</sup> Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé en soustrayant du bénéfice net de chacun de ces produits 6 pour cent des coûts attribués à ces produits ainsi que la rémunération de la marque.
+
+<sup>3</sup> Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première fois à un taux réduit, les dépenses de recherche et de développement qui ont déjà été prises en compte lors de périodes fiscales antérieures, ainsi qu’une éventuelle déduction au sens de l’article 88e, sont ajoutées au bénéfice net imposable. Une réserve latente imposée doit être constituée dans la mesure du montant ajouté. Sur demande de la société, les réserves latentes peuvent être imposées dans les 5 ans à compter du début de l’imposition réduite. Le taux d’imposition est fixé à 2 pour cent pour le canton et à 2 pour cent pour les communes.
+
+<sup>4</sup> Les dispositions complémentaires de l’ordonnance du Conseil fédéral sont applicables, notamment sur:
+
+- a) le calcul du bénéfice net provenant de brevets et de droits comparables imposable à un taux réduit, notamment le quotient Nexus;
+- b) l’application de la réglementation aux produits qui ne présentent que de faibles différences entre eux et se fondent sur les mêmes brevets et droits comparables;
+- c) les obligations en matière de documentation;
+- d) le début et la fin de l’imposition réduite, et
+- e) le traitement des pertes provenant de brevets et de droits comparables.
+
+###### Art. 88c \* Détermination du bénéfice net. Déclaration de réserves latentes au début de l’assujettissement
+
+<sup>1</sup> Si le contribuable déclare des réserves latentes au début de l’assujettissement, y compris la plus-value qu’il a créée lui-même, ces réserves ne sont pas soumises à l’impôt sur le bénéfice. Ne peuvent pas être déclarées les réserves latentes d’une société de capitaux ou d’une société coopérative provenant de la possession de 10 pour cent au moins du capital-actions ou du capital social d’une autre société, ou d’une participation de 10 pour cent au moins au bénéfice et aux réserves d’une autre société.
+
+<sup>2</sup> Sont considérés comme début de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de parties distinctes d’exploitation ou de fonctions de l’étranger à une entreprise suisse ou à un établissement stable situé en Suisse, la fin d’une exonération visée à l’article 79 alinéa 1, ainsi que le transfert en Suisse du siège ou du lieu de l’administration effective.
+
+<sup>3</sup> Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à l’amortissement des valeurs patrimoniales concernées.
+
+<sup>4</sup> La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de 10 ans.
+
+###### Art. 88d \* Imposition de réserves latentes à la fin de l’assujettissement
+
+<sup>1</sup> Lorsque l’assujettissement à l’impôt prend fin, les réserves latentes non imposées et qui existent alors, y compris la plus-value immatérielle créée par le contribuable lui-même, sont imposées.
+
+<sup>2</sup> Sont considérés comme fin de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de parties distinctes d’exploitation ou de fonctions de Suisse à une entreprise étrangère ou à un établissement stable situé à l’étranger, le passage à une exonération visée à l’article 79 alinéa 1, ainsi que le transfert à l’étranger du siège ou du lieu de l’administration effective.
+
+###### Art. 88e \* Déduction supplémentaire des dépenses de recherche et de développement
+
+<sup>1</sup> Sur demande, le contribuable peut faire valoir la déduction des dépenses de recherche et de développement engagées en Suisse directement, ou par l’intermédiaire de tiers, à raison d’un montant dépassant de 50 pour cent au plus les dépenses de recherche et de développement justifiées par l’usage commercial.
+
+<sup>2</sup> Sont réputées recherche et développement la recherche scientifique et l’innovation fondée sur la science au sens de l’article 2 de la loi fédérale sur l’encouragement de la recherche et de l’innovation.
+
+<sup>3</sup> Une déduction augmentée est admissible pour:
+
+- a) les dépenses de personnel directement imputables à la recherche et au développement, plus un supplément équivalant à 35 pour cent de ces dépenses, mais jusqu’à concurrence des dépenses totales;
+- b) 80 pour cent des dépenses pour les travaux de recherche et de développement facturés par des tiers.
+
+<sup>4</sup> Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le mandataire n’a droit à aucune déduction à ce titre.
+
+###### Art. 88f \* Limites de la réduction fiscale
+
+<sup>1</sup> La réduction fiscale globale selon les articles 88b alinéas 1 et 2, 88e et T1-2 ne doit pas dépasser 50 pour cent du bénéfice imposable avant déduction des pertes reportées, à l’exclusion du rendement net des participations selon les articles 90 et 91, et avant déduction des réductions précitées.
+
+<sup>2</sup> Ni les réductions individuelles ni la réduction fiscale globale ne doivent entraîner de reports de pertes.
+
 ###### Art. 89 2. Calcul de l'impôt 2.1. Sociétés de capitaux et sociétés coopératives
 
 <sup>1</sup> L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est perçu par tranches, selon le barème suivant: \*
 
-- a) 3 pour cent jusqu'à concurrence de 150'000 francs;
-- b) 9.5 pour cent de 150'001 francs et plus.
+- a) \* 2,25 pour cent jusqu'à concurrence de 250'000 francs;
+- b) \* 5,2 pour cent de 250'001 francs et plus.
+
+L’impôt ne peut cependant être inférieur au taux de 2,25 pour cent avant les déductions prévues aux articles 88b, 88e et T1-2.
 
 <sup>2</sup> … \*
 
@@ -1154,38 +1254,11 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 <sup>5</sup> Les transactions qui se traduisent au sein du groupe par une économie d'impôt injustifiée entraînent une rectification du bénéfice imposable ou une diminution de la réduction. L'économie d'impôt est injustifiée lorsque les bénéfices en capital et les pertes en capital ou les amortissements relatifs à des participations sont en relation de cause à effet. \*
 
-###### Art. 92 2.3. Holdings \*
+###### Art. 92 \* … \*
 
-<sup>1</sup> Les sociétés de capitaux et les sociétés coopératives dont le but statutaire principal consiste à gérer durablement des participations et qui n'ont pas d'autres activités commerciales en Suisse ne sont pas soumises à l'impôt sur le bénéfice, sous réserve de l'alinéa 4. \*
+###### Art. 92a \* …
 
-<sup>2</sup> L'administration de participations constitue l'activité principale d'une société de capitaux ou d'une société coopérative lorsque et aussi longtemps que ces participations ou leur rendement représente au moins 2/3 du total des actifs ou des recettes. Les prêts à moyen et long terme à des sociétés affiliées sont assimilés à des participations et les intérêts y relatifs à des rendements de participation. \*
-
-<sup>3</sup> La distinction entre le rendement des participations et les autres recettes est effectuée conformément à l'article 91.
-
-<sup>4</sup> Les rendements et les bénéfices d'immeubles valaisans dont ces sociétés sont propriétaires sont assujettis à l'impôt sur le bénéfice, compte tenu des charges justifiées par l'usage commercial (frais d'entretien et d'administration des biens fonciers, ainsi que les intérêts des dettes d'une charge hypothécaire usuelle). \*
-
-<sup>5</sup> Les réserves latentes sur des participations dont l'imposition a été reportée (art. 84 al. 5) suite à une restructuration d'une personne morale imposée ordinairement (art. 84 al. 1) ou à un transfert de patrimoine (art. 84 al. 3) sont assujetties à l'impôt sur le bénéfice lorsqu'elles sont réalisées dans un délai de dix ans; toutefois l'impôt sur le bénéfice porte au maximum sur le bénéfice effectivement réalisé ou sur le bénéfice comptable; les bénéfices en capital et les bénéfices de réévaluations sur les participations au sens de l'article 91 alinéa 4 ne sont imposés qu'à concurrence des amortissements effectués qui ont eu une incidence au plan fiscal. \*
-
-<sup>6</sup> Les personnes morales qui, tout en ayant leur siège dans le canton, ne réalisent aucune recette d'une activité avec une clientèle en Suisse, n'achètent pas de marchandises en Suisse, sont exonérées de l'impôt sur le bénéfice. \*
-
-<sup>7</sup> Si ces sociétés possèdent des immeubles, l'alinéa 4 est applicable. \*
-
-<sup>8</sup> Les personnes morales, imposées en vertu de l'alinéa 5, qui reçoivent des revenus imposés à la source provenant d'Etats avec lesquels la Suisse a conclu des conventions de double imposition, paient l'impôt sur le bénéfice, en vertu de l'article 89, sur toutes les recettes pour lesquelles elles demandent d'être mises au bénéfice de ces conventions. \*
-
-###### Art. 92a \* 2.4. Sociétés de domicile et sociétés mixtes
-
-<sup>1</sup> Les sociétés de capitaux, les sociétés coopératives et les fondations qui ont en Suisse une activité administrative, mais pas d'activité commerciale, paient l'impôt sur le bénéfice comme il suit:
-
-- a) le rendement des participations au sens des articles 90 et 91 ainsi que les bénéfices en capital et les bénéfices de réévaluations provenant de ces participations sont exonérés de l'impôt;
-- b) les autres recettes de source suisse sont imposées de façon ordinaire;
-- c) les autres recettes de source étrangère sont imposées de façon ordinaire en fonction de l'importance de l'activité administrative en Suisse;
-- d) les charges justifiées par l'usage commercial, en relation économique avec les rendements et les recettes déterminés, doivent être déduites de ceux-ci en priorité. Les pertes subies sur des participations au sens de la lettre a ne peuvent être compensées qu'avec des rendements mentionnés à la lettre a.
-
-<sup>2</sup> Les sociétés de capitaux et les sociétés coopératives dont l'activité commerciale est essentiellement orientée vers l'étranger et qui n'exercent en Suisse qu'une activité subsidiaire paient l'impôt sur le bénéfice conformément à l'alinéa 1. Les autres recettes de source étrangère mentionnées à l'alinéa 1 lettre c sont imposées selon l'importance de l'activité commerciale en Suisse.
-
-###### Art. 92b \* 2.5. Convention de double imposition
-
-<sup>1</sup> Les recettes et rendements pour lesquels un dégrèvement des impôts à la source étrangers est demandé ne bénéficient pas des réductions de l'impôt sur le bénéfice prévues aux articles 92 et 92a lorsque la convention internationale prescrit que ces recettes et rendements doivent être imposés selon le régime ordinaire.
+###### Art. 92b \* …
 
 ###### Art. 93 2.6. Associations, fondations et autres personnes morales
 
@@ -1213,11 +1286,7 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 <sup>2</sup> … \*
 
-###### Art. 97 c) Holding
-
-<sup>1</sup> Le capital propre imposable des sociétés holding définies à l'article 92 comprend le capital-actions ou le capital social libéré, les réserves ouvertes et la partie des réserves latentes qui auraient été constituées au moyen de bénéfices imposés, si l'impôt sur le bénéfice était prélevé.
-
-<sup>2</sup> L'article 96 est applicable par analogie.
+###### Art. 97 \* …
 
 ###### Art. 98 1.3. Associations, fondations et autres personnes morales
 
@@ -1236,19 +1305,19 @@ L'impôt ne peut cependant être inférieur à 200 francs.
 
 <sup>2</sup> Le Grand Conseil peut modifier les taux prévus à l'alinéa 1 jusqu'à 0.5 pour mille maximum. \*
 
-<sup>3</sup> Pour les sociétés mentionnées à l'article 92, l'impôt est perçu au taux de 0.1 pour mille du capital propre imposable, mais au minimum 200 francs. \*
+<sup>3</sup> Le capital propre afférent aux droits de participation visés à l’article 90, aux brevets et droits comparables visés à l’article 88a ainsi qu’aux prêts consentis à des sociétés du groupe, est réduit de 90 pour cent. \*
 
 ###### Art. 100 2.2. Associations, fondations et autres personnes morales
 
 <sup>1</sup> L'impôt sur le capital du canton, des communes municipales, des bourgeoisies, des associations, fondations et autres personnes morales est calculé d'après les taux de l'impôt sur la fortune des personnes physiques.
 
-<sup>2</sup> Le capital propre n'est pas imposé, lorsqu'il n'atteint pas 10'000 francs.
+<sup>2</sup> Le capital propre n'est pas imposé, lorsqu'il n'atteint pas 100'000 francs. \*
 
 ### 1.2.4 Impôt foncier
 
 ###### Art. 101 Objet
 
-<sup>1</sup> L'impôt foncier des personnes morales est perçu sur la valeur fiscale des immeubles sans défalcation de dettes. Sont considérées comme immeubles au sens de cette disposition les conduites d'électricité et de gaz ainsi que d'autres constructions analogues. L'article 54 s'applique par analogie. \*
+<sup>1</sup> L'impôt foncier des personnes morales est perçu sur la valeur fiscale des immeubles sans défalcation de dettes. L’article 54 s’applique par analogie. \*
 
 <sup>2</sup> Le taux de l'impôt foncier est de 0.8 pour mille. \*
 
@@ -1270,7 +1339,7 @@ L'impôt ne peut cependant être inférieur à 200 francs.
 
 ###### Art. 104 3. Taux
 
-<sup>1</sup> Sur les recettes brutes provenant du commerce de détail, l'impôt se calcule au taux de 2 pour mille; sur toutes les autres recettes, il se calcule au taux de 0.5 pour mille.
+<sup>1</sup> Sur les recettes brutes provenant du commerce de détail, l'impôt se calcule au taux de 1,2 pour mille; sur toutes les autres recettes, il se calcule au taux de 0,3 pour mille. \*
 
 ### 1.2.6 Imposition dans le temps
 
@@ -1605,9 +1674,7 @@ Le Département des finances revoit périodiquement les montants compte tenu de 
 
 <sup>4</sup> Les notifications doivent être adressées à chaque époux lorsqu'ils vivent séparés de fait ou de droit. \*
 
-###### Art. 127 2.5. Obligation d'être représenté
-
-<sup>1</sup> Les autorités fiscales peuvent exiger que le contribuable qui a son domicile ou son siège à l'étranger ait un représentant en Suisse.
+###### Art. 127 \* …
 
 ###### Art. 128 3. Délais
 
@@ -1685,9 +1752,15 @@ Le Département des finances revoit périodiquement les montants compte tenu de 
 
 <sup>3</sup> Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f du Code des obligations. \*
 
+<sup>4</sup> Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les apports, les réserves issues d’apports de capital visées à l’article 16b, portés au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre. \*
+
 ###### Art. 134 c) Devoirs ultérieurs
 
 <sup>1</sup> Dans la procédure de taxation ou de réclamation, le contribuable doit fournir à l'autorité fiscale tous les documents et renseignements nécessaires pour sa taxation.
+
+###### Art. 134a \* d) Obligation d’être représenté
+
+<sup>1</sup> Les autorités fiscales peuvent exiger que le contribuable qui a son domicile ou son siège à l’étranger désigne un représentant en Suisse.
 
 ###### Art. 135 1.3. Pièces justificatives
 
@@ -1695,7 +1768,7 @@ Le Département des finances revoit périodiquement les montants compte tenu de 
 
 <sup>2</sup> Lorsque, malgré sommation, le contribuable ne produit pas les attestations mentionnées à l'alinéa 1, l'autorité fiscale peut les exiger directement du tiers. Le secret professionnel prévu par la loi demeure réservé.
 
-<sup>3</sup> Les employeurs peuvent être tenus de remettre à l'autorité de taxation les certificats de salaire de leur personnel.
+<sup>3</sup> Les employeurs peuvent être tenus de remettre à l'autorité de taxation les certificats de salaire de leur personnel. \*
 
 ###### Art. 136 1.4. Informations de tiers
 
@@ -2202,7 +2275,7 @@ Les frais peuvent ne pas être mis à la charge du recourant, lorsque des circon
 
 ###### Art. 177 2. Impôt personnel
 
-<sup>1</sup> La commune perçoit pro rata temporis un impôt personnel de 12 francs à 24 francs par an de toute personne physique majeure qui a son domicile dans la commune.
+<sup>1</sup> La commune perçoit pro rata temporis un impôt personnel de 12 francs à 24 francs par an de toute personne physique majeure qui a son domicile dans la commune. \*
 
 <sup>2</sup> Sont exonérés de l'impôt personnel:
 
@@ -2242,11 +2315,11 @@ Les frais peuvent ne pas être mis à la charge du recourant, lorsque des circon
 
 <sup>2</sup> De 5000 francs à 200'000 francs y compris, le taux de l'impôt se calcule par interpolation. Les fractions inférieures à 100 francs sont négligées. Un barème annexé à la présente loi établit par échelons de 100 francs le montant de l'impôt dû. \*
 
-<sup>3</sup> \*
+<sup>3</sup> Déductions: \*
 
-- a) Pour les époux vivant en ménage commun ainsi que pour les contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien, l'impôt est réduit de 35 pour cent, au minimum de 600 francs et au maximum de 4'500 francs. Le Grand Conseil peut porter le maximum à 6'000 francs.
-- b) Sous réserve de la lettre ci-après, une déduction sur le revenu net imposable de 10'200 francs est accordée aux contribuables qui n'ont pas droit à l'abattement prévu à la lettre a. Cette déduction se réduit de 850 francs par tranches de 1'700 francs dépassant un revenu net imposable de 10'200 francs. La déduction tombe dès que le revenu net imposable dépasse 28'900 francs.
-- c) Les déductions prévues aux lettres a et b ne sont pas accordées aux personnes vivant en union libre.
+- a) \* pour les époux vivant en ménage commun ainsi que pour les contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien, l'impôt est réduit de 35 pour cent, au minimum de 600 francs et au maximum de 4'500 francs. Le Grand Conseil peut porter le maximum à 6'000 francs. Lorsque les parents imposés séparément exercent l'autorité parentale commune sur l'enfant et que la déduction sociale pour enfant est partagée par moitié entre eux (art. 31 al. 1), chaque parent a droit à l'abattement de 35 pour cent, réduit de moitié, au minimum de 300 francs et au maximum de 2'250 francs;
+- b) \* sous réserve de la lettre c, une déduction sur le revenu net imposable de 20’000 francs est accordée aux contribuables qui n'ont pas droit à l'abattement prévu à la lettre a. Cette déduction se réduit de 2’000 francs par tranches de 1’500 francs dépassant un revenu net imposable de 20’000 francs. La déduction tombe dès que le revenu net imposable dépasse 33’500 francs;
+- c) \* les déductions prévues aux lettres a et b ne sont pas accordées aux personnes vivant en union libre.
 
 <sup>4</sup> Les communes appliquent suivant leurs besoins un coefficient aux taux de base ci-dessus prévus; ce coefficient ne sera pas inférieur à 1 ni supérieur à 1.5.
 
@@ -2256,7 +2329,7 @@ Si la situation financière de la commune l'exige, le législatif communal peut 
 
 <sup>6</sup> Le législatif communal peut décider pour le début de chaque année de rattraper la progression à froid qui n'a pas été corrigée.
 
-Lorsque les parents imposés séparément exercent l'autorité parentale commune sur l'enfant et que la déduction sociale pour enfant est partagée par moitié entre eux (art. 31 al. 1), chaque parent a droit à l'abattement de 35 pour cent, réduit de moitié, au minimum de 300 francs et au maximum de 2'250 francs. \*
+\*
 
 ###### Art. 179 4. Taux de l'impôt sur la fortune
 
@@ -2264,15 +2337,26 @@ Lorsque les parents imposés séparément exercent l'autorité parentale commune
 
 <sup>2</sup> Les dispositions de l'alinéa 4 de l'article précédent sont applicables par analogie.
 
-###### Art. 180 5. Taux d'impôt des personnes morales
+###### Art. 180 5. Taux de l’impôt minimum et sur le capital des personnes morales \*
 
-<sup>1</sup> Les taux de l'impôt sur le capital des personnes morales, sur le bénéfice et le cas échéant de l'impôt minimum (art. 102 à 104) sont les mêmes qu'à l'impôt cantonal. \*
+<sup>1</sup> Les taux de l’impôt sur le capital des personnes morales, de l’impôt minimum (art. 104), sont les mêmes qu'à l’impôt cantonal. \*
 
 <sup>2</sup> L'impôt minimum sur le capital de 200 francs prévu à l'article 99 ne s'applique pas à l'impôt communal. \*
 
+###### Art. 180a \* Taux de l'impôt sur le bénéfice des personnes morales
+
+<sup>1</sup> L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est perçu par tranches, selon le barème suivant:
+
+- a) 2,75 pour cent jusqu'à concurrence de 250'000 francs;
+- b) 6,75 pour cent de 250'001 francs et plus.
+
+L’impôt ne peut cependant être inférieur au taux de 2,75 pour cent avant les déductions prévues aux articles 88b, 88e et T1-2.
+
 ###### Art. 181 \* 6. Impôt foncier Objet et calcul
 
-<sup>1</sup> La Commune perçoit annuellement un impôt foncier sur tous les immeubles situés sur son territoire, calculé sur la valeur fiscale au 31 décembre, sans défalcation des dettes, aux taux de 1 pour mille pour les personnes physiques et de 1.25 pour mille pour les personnes morales. \*
+<sup>1</sup> La Commune perçoit annuellement un impôt foncier sur tous les immeubles situés sur son territoire, calculé sur la valeur fiscale au 31 décembre, sans défalcation des dettes, aux taux de 1 pour mille pour les personnes physiques et de 1,25 pour mille pour les personnes morales. Sont notamment soumis à l’impôt foncier communal les éléments de fortune énumérés à l’article 54 et les installations et machines de production. \*
+
+<sup>1<sup>bis</sup></sup> A compter de 10 ans après l'entrée en vigueur de la présente loi, les installations et machines de production sont exonérées de l'impôt foncier communal. \*
 
 <sup>2</sup> Pour les non-domiciliés, l'impôt foncier minimum est de 25 francs. \*
 
@@ -2504,7 +2588,7 @@ est punie de l'amende.
 
 <sup>4</sup> La décision sur réclamation est susceptible d'un recours à la Commission cantonale de recours en matière d'impôt. \*
 
-<sup>5</sup> Les dispositions de la loi sur la procédure et la juridiction administratives sont applicables à la procédure pénale. \*
+<sup>5</sup> Les dispositions relatives aux principes généraux, à la procédure de taxation et à la procédure de recours sont applicables par analogie. \*
 
 ###### Art. 209 b) En cas de soustraction d'impôt
 
@@ -2514,14 +2598,19 @@ est punie de l'amende.
 
 <sup>3</sup> Les frais provoqués par des mesures spéciales d'instruction (expertise comptable, rapports d'experts, etc.) sont en principe, à la charge de la personne reconnue coupable de soustraction d'impôt; ils peuvent également être mis à la charge de la personne qui a obtenu un non-lieu, lorsqu'elle a induit l'autorité fiscale à ouvrir une procédure de soustraction par son comportement fautif ou qu'elle a considérablement compliqué ou ralenti l'instruction.
 
-###### Art. 210 \* 1.6. Prescription de la procédure en contravention
+###### Art. 210 \* 1.6. Prescription de la poursuite pénale \*
 
-<sup>1</sup> La poursuite pénale se prescrit:
+<sup>1</sup> La poursuite de la violation d'obligations de procédure se prescrit par 3 ans et celle de la tentative de soustraction par 6 ans, à compter de la clôture définitive de la procédure au cours de laquelle la violation d'obligations de procédure ou la tentative de soustraction a été commise. \*
 
-- a) en cas de violation des obligations de procédure par deux ans et en cas de tentative de soustraction d'impôt par quatre ans, à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de procédure ou la tentative de soustraction a été commise;
-- b) en cas de soustraction d'impôt consommée, par dix ans à compter de la fin de la période fiscale pour laquelle l'impôt à la source n'a pas été perçu de façon incomplète, ou pour laquelle la taxation n'a pas été effectuée ou l'a été de façon incomplète, ou pour laquelle l'impôt à la source n'a pas été perçu conformément à la loi. Elle se prescrit par dix ans à compter de la fin de l'année civile au cours de laquelle une restitution d'impôt illégale ou une remise d'impôt injustifiée a été obtenue, ou des biens ont été dissimulés ou distraits dans la procédure d'inventaire.
+- a) \* …
+- b) \* …
 
-<sup>2</sup>
+<sup>2</sup> La poursuite de la soustraction d'impôt consommée se prescrit par 10 ans: \*
+
+- a) \* à compter de la fin de la période fiscale pour laquelle le contribuable n'a pas été taxé ou l'a été de manière incomplète, ou pour laquelle la retenue de l'impôt à la source n'a pas été faite conformément à la loi (art. 203 al. 1);
+- b) \* à compter de la fin de l'année civile au cours de laquelle une restitution illégale ou une remise injustifiée d'impôt a été obtenue (art. 203 al. 1) ou des biens successoraux dissimulés ou distraits dans la procédure d'inventaire (art. 205a al. 1 à 3).
+
+<sup>3</sup> La prescription ne court plus si une décision a été rendue par l’autorité désignée à l’article 219 alinéa 3 avant l’échéance du délai de prescription. \*
 
 ###### Art. 211 1.7. Perception et prescription des amendes et des frais
 
@@ -2529,9 +2618,9 @@ est punie de l'amende.
 
 <sup>2</sup> Au surplus, la perception des amendes et des frais prononcés ensuite d'une contravention est réglée par les articles 163 alinéa 1, 170 à 174, et leur prescription, par l'article 130, appliqués par analogie.
 
-###### Art. 212 2. Délits
+###### Art. 212 2. Délits. 2.1 Fraude fiscale \*
 
-<sup>1</sup> Celui qui dans le but de commettre une soustraction d'impôt au sens des articles 203 à 205, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres comptables, des bilans, des comptes de résultats ou des certificats de salaire et autres attestations de tiers dans le dessein de tromper l'autorité fiscale sera puni de l'emprisonnement ou d'une amende de 30'000 francs au plus. \*
+<sup>1</sup> Celui qui, dans le but de commettre une soustraction d’impôt, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10'000 francs au plus. \*
 
 <sup>2</sup> … \*
 
@@ -2539,27 +2628,27 @@ est punie de l'amende.
 
 <sup>4</sup> Les dispositions générales du code pénal sont applicables, sous réserve de prescriptions légales contraires. \*
 
-<sup>5</sup> En cas de dénonciation spontanée d'une soustraction d'impôt au sens des articles 203 alinéa 3 ou 206bis alinéa 1, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de soustraire des impôts. Cette disposition s'applique également aux cas visés aux articles 205 alinéa 3 et 206a alinéas 3 et 4. \*
+<sup>5</sup> En cas de dénonciation spontanée d'une soustraction d'impôt au sens des articles 203 alinéa 3 ou 206a alinéa 1, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de soustraire des impôts. Cette disposition s'applique également aux cas visés aux articles 205 alinéa 3 et 206a alinéas 3 et 4. \*
 
 ###### Art. 213 2.2. Détournement de l'impôt à la source
 
-<sup>1</sup> Celui qui, tenu de percevoir l'impôt à la source, détourne les montants perçus à son profit ou à celui d'un tiers est puni de l'emprisonnement ou de l'amende jusqu'à 30'000 francs. \*
+<sup>1</sup> Celui qui, tenu de percevoir l’impôt à la source, détourne les montants perçus à son profit ou à celui d’un tiers, est puni d’une peine privative de liberté de 3 ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10'000 francs au plus. \*
 
-<sup>2</sup> En cas de dénonciation spontanée non punissable d'un détournement de l'impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de détourner des impôts à la source. Cette disposition s'applique également aux cas visés aux articles 205 alinéa 3 et 206<sup>bis</sup> alinéas 3 et 4. \*
+<sup>2</sup> En cas de dénonciation spontanée non punissable d'un détournement de l'impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de détourner des impôts à la source. Cette disposition s'applique également aux cas visés aux articles 205 alinéa 3 et 206a alinéas 3 et 4. \*
 
 ###### Art. 214 2.3. Procédure
 
 <sup>1</sup> Lorsque l'autorité fiscale présume qu'un délit au sens des articles 212 et 213 a été commis, elle dénonce l'infraction à l'autorité compétente pour la poursuite du délit fiscal. \*
 
-<sup>2</sup> La procédure est réglée conformément aux dispositions légales de procédure pénale. \*
+<sup>2</sup> La procédure est régie par les dispositions pertinentes du Code de procédure pénale (CPP). \*
 
-<sup>3</sup> Si l'auteur est condamné à une peine privative de liberté, le jugement cantonal de dernière instance peut faire l'objet d'un pourvoi en nullité conformément à l'article 268 de la loi fédérale sur la procédure pénale. \*
+<sup>3</sup> Si l’auteur est condamné à une peine privative de liberté, le jugement cantonal de dernière instance peut faire l’objet d’un recours en matière pénale devant le Tribunal fédéral selon les articles 78 à 81 de la loi du 17 juin 2005 sur le Tribunal fédéral. \*
 
-###### Art. 214a \* Prescription
+###### Art. 214a \* Prescription de la poursuite pénale \*
 
-<sup>1</sup> La procédure pénale des délits fiscaux se prescrit par dix ans, à compter du jour où le délinquant a exercé son activité coupable.
+<sup>1</sup> La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où le délinquant a commis sa dernière infraction. \*
 
-<sup>2</sup> La prescription est interrompue par tout acte tendant à poursuivre l'auteur du délit, l'instigateur ou le complice. L'interruption est opposable à chacune de ces personnes. Un nouveau délai commence à courir à chaque interruption; la prescription ne peut toutefois être prolongée de plus de cinq ans.
+<sup>2</sup> La prescription ne court plus si un jugement de première instance a été rendu avant l’échéance du délai de prescription. \*
 
 ###### Art. 215 3. Code pénal
 
@@ -2592,11 +2681,9 @@ est punie de l'amende.
 
 <sup>1</sup> Pour les contribuables dépendants: L'autorité de taxation et de réclamation de l'impôt sur le revenu, de l'impôt sur la fortune et de l'impôt foncier est le Service cantonal des contributions. \*
 
-<sup>2</sup> Pour les contribuables indépendants: Les autorités de taxation de l'impôt sur le revenu, de l'impôt sur la fortune et de l'impôt foncier sont les Commissions communales d'impôts ou, sur délégation de la commune concernée, le Service cantonal des contributions. Ces commissions se composent d'un représentant du Service cantonal des contributions qui la préside et de deux représentants de la commune concernée.
+<sup>2</sup> Pour les contribuables indépendants: Les autorités de taxation de l'impôt sur le revenu, de l'impôt sur la fortune et de l'impôt foncier sont les commissions communales d'impôts ou, sur délégation de la commune concernée, le Service cantonal des contributions. Ces commissions se composent d'un représentant du Service cantonal des contributions qui la préside et de deux représentants de la commune concernée.
 
-L'autorité de réclamation de l'impôt sur le revenu, de l'impôt sur la fortune et de l'impôt foncier est la Commission cantonale d'impôts des personnes physiques. Cette commission se compose d'un représentant du Service cantonal des contributions qui la préside, de deux membres et de deux suppléants nommés par le Conseil d'Etat pour quatre ans.
-
-Les commissions peuvent continuer de siéger en l'absence temporaire d'un membre. Elles peuvent s'adjoindre des experts. \*
+L'autorité de réclamation de l'impôt sur le revenu, de l'impôt sur la fortune et de l'impôt foncier est la Commission cantonale d'impôts des personnes physiques. Cette commission se compose d'un représentant du Service cantonal des contributions qui la préside, de deux membres et de deux suppléants nommés par le Conseil d'Etat pour 4 ans. Les commissions peuvent continuer de siéger en l'absence temporaire d'un membre. Elles peuvent s'adjoindre des experts. \*
 
 <sup>3</sup> Pour les personnes morales: L'autorité de taxation et de réclamation est la Commission cantonale d'impôts des personnes morales qui se compose d'un fonctionnaire du Service cantonal des contributions qui la préside, et de deux membres et de deux suppléants nommés par le Conseil d'Etat pour quatre ans.
 
@@ -2777,6 +2864,8 @@ La commission peut s'adjoindre des experts, elle consulte les communes intéress
 
 <sup>4</sup> Le Conseil d'Etat perçoit pour chaque décision d'exonération un droit de sceau de 100 à 10'000 francs. \*
 
+<sup>5</sup> Afin de soutenir la recherche et le développement, les entreprises innovantes notamment issues des Hautes écoles sises en Valais peuvent bénéficier d’une exonération fiscale totale pour la première année où elles réalisent un bénéfice imposable et pour les 4 années suivantes, mais au maximum dans les 10 ans à compter de la fondation. \*
+
 # 7 Dispositions transitoires et abrogatoires
 
 ###### Art. 239 1. Dispositions transitoires a) Concernant les personnes morales
@@ -2934,6 +3023,46 @@ La commission peut s'adjoindre des experts, elle consulte les communes intéress
 ###### Art. 252 \*
 
 <sup>1</sup> Les articles 244 à 251 s'appliquent de manière analogique pour l'impôt fédéral direct.
+
+# T1 Dispositions transitoires de la modification du 12.03.2020 \*
+
+###### Art. T1-1 \* Disposition transitoire relative à l’adaptation aux dispositions générales du Code pénal
+
+<sup>1</sup> Le nouveau droit de la prescription des contraventions et des délits fiscaux (art. 210, 212 et 213) s’applique au jugement des infractions commises au cours des périodes fiscales antérieures au 1<sup>er</sup> janvier 2017 s’il est plus favorable que le droit en vigueur au cours de ces périodes fiscales.
+
+###### Art. T1-2 \* Disposition transitoire relative à la RFFA
+
+<sup>1</sup> Si des personnes morales ont été imposées sur la base des articles 92 et 92a, de l’ancien droit, les réserves latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, doivent, lors de leur réalisation, être imposées séparément dans les cinq ans qui suivent, dans la mesure où elles n’ont pas été imposables jusqu’alors. Le taux d’imposition est fixé à 2 pour cent pour le canton et à 2 pour cent pour les communes.
+
+<sup>2</sup> Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu’il a créée lui-même, est fixé par une décision de l’autorité de taxation.
+
+<sup>3</sup> Les amortissements de réserves latentes, y compris de la plus-value créée par le contribuable lui-même, qui ont été déclarées à la fin de l’imposition fondée sur les articles 92 et 92a de l’ancien droit, sont pris en compte dans le calcul de la limitation de la réduction fiscale visée à l’articles 88f.
+
+###### Art. T1-3 \* Disposition transitoire relative au calcul de l'impôt: Sociétés de capitaux et sociétés coopératives (art. 89)
+
+<sup>1</sup> Pour la période fiscale de l’entrée en vigueur de l’article 89 (année n) et pour la période fiscale suivante (année n+1), l’impôt cantonal sur le bénéfice des sociétés de capitaux et des sociétés coopératives est perçu par tranches, selon le barème suivant:
+
+- a) pour l’année fiscale de l’entrée en vigueur de la modification (année n):
+  -  2,25 pour cent jusqu'à concurrence de 150'000 francs,
+  -  8,10 pour cent de 150'001 francs et plus;
+- b) pour l’année n+1:
+  -  2,25 pour cent jusqu'à concurrence de 200'000 francs,
+  -  6,65 pour cent de 200'001 francs et plus.
+
+<sup>2</sup> L’impôt ne peut cependant être inférieur au taux de 2,25 pour cent avant les déductions prévues aux articles 88b, 88e et T1-2.
+
+###### Art. T1-4 \* Disposition transitoire relative au calcul de l'impôt: Sociétés de capitaux et sociétés coopératives (art. 180a)
+
+<sup>1</sup> Pour la période fiscale de l’entrée en vigueur de l’article 180a (année n) et pour la période fiscale suivante (année n+1), l’impôt communal sur le bénéfice des sociétés de capitaux et des sociétés coopératives est perçu par tranches, selon le barème suivant:
+
+- a) pour l’année fiscale de l’entrée en vigueur de la modification (année n):
+  -  2,75 pour cent jusqu'à concurrence de 150'000 francs,
+  -  8,60 pour cent de 150'001 francs et plus;
+- b) pour l’année n+1:
+  -  2,75 pour cent jusqu'à concurrence de 200'000 francs,
+  -  7,65 pour cent de 200'001 francs et plus.
+
+<sup>2</sup> L’impôt ne peut cependant être inférieur au taux de 2,75 pour cent avant les déductions prévues aux articles 88b, 88e et T1-2.
 
 RCV RO/AGS 1976 f 203, 262 | d 205, 272
 
@@ -3732,6 +3861,115 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | 10.11.2016 | 01.01.2018 | Art. 180 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 180 al. 2 | modifié | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 241h | introduit | BO/Abl. 49/2016, 34/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 3 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 1, a) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 1, b) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 1, c) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 1, d) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, c) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, d) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, e) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, f) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 2, g) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 3 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 al. 4 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 4 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 14c | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 16 al. 3 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 16a al. 1, b) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 16b | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 al. 1, i) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 al. 1, i<sup>bis</sup>) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 al. 1, i<sup>ter</sup>) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 al. 1, j) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 al. 1, k) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 27a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 28 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 28 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 28 al. 4 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 31 al. 1, g) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 31 al. 1, i) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 32 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 32 al. 3, b) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 32 al. 6 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33a al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33a al. 5 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33a al. 6 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33c al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33c al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 54 al. 1, b) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 1, a) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 1, b) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 1, c) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 1, d) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 2, a) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 al. 2, c) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 84 al. 3<sup>bis</sup> | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 84 al. 5 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88b | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88c | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88d | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88e | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88f | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 89 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 89 al. 1, a) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 89 al. 1, b) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 92 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 92a | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 92b | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 97 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 99 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 100 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 101 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 104 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 127 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 133 al. 4 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 134a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 135 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 177 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 al. 3, a) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 al. 3, b) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 al. 3, c) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 al. 6 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 180 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 180 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 180a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 181 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 181 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 208 al. 5 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 1, a) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 1, b) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 2, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 2, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 al. 3 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 212 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 212 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 212 al. 5 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 213 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 213 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214a | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214a al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214a al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 218 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 238 al. 5 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-1 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-2 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-3 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-4 | introduit | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
@@ -3745,10 +3983,27 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 2 al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 2 al. 4 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 2 al. 5 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 | 12.03.2020 | 01.01.2020 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 3 al. 1, a) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 al. 1, a) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 1, b) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 3 al. 1, c) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 al. 1, c) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 1, d) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 3 al. 1, e) | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 3 al. 2 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, a) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, b) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, c) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, d) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, e) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, f) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 2, g) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 3 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 3 al. 4 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 4 | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 4 al. 1, b) | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012; 5/2013 |
 | Art. 4 al. 1, c) | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 4 al. 1, e) | 15.05.1992 | 01.01.1993 | abrogé | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -3789,6 +4044,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 14 al. 6 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 14a | 08.11.2007 | 01.01.2008 | introduit | BO/Abl. 49/2007 |
 | Art. 14b | 08.11.2007 | 01.01.2007 | introduit | BO/Abl. 49/2007 |
+| Art. 14c | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 15 | 17.06.2005 | 01.01.2006 | révisé totalement | BO/Abl. 28/2005 |
 | Art. 15 | 10.09.2010 | 01.01.2011 | révisé totalement | BO/Abl. 39/2010 |
 | Art. 15 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
@@ -3807,7 +4063,10 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 16 al. 2 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 16 al. 3 | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 16 al. 3 | 08.11.2007 | 01.01.2008 | introduit | BO/Abl. 49/2007 |
+| Art. 16 al. 3 | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 16a | 08.11.2007 | 01.01.2007 | introduit | BO/Abl. 49/2007 |
+| Art. 16a al. 1, b) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 16b | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 17 al. 2 | 26.09.1986 | 01.01.1987 | introduit | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 18 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 18 al. 3, c) | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
@@ -3831,7 +4090,12 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 20 al. 1, h) | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 20 al. 1, h) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 20 al. 1, i) | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 20 al. 1, i) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 20 al. 1, i<sup>bis</sup>) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 20 al. 1, i<sup>ter</sup>) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 20 al. 1, j) | 14.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012, 5/2013 |
+| Art. 20 al. 1, j) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 20 al. 1, k) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 22 al. 1, c) | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 22 al. 1, c) | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
 | Art. 22 al. 1, d) | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -3856,9 +4120,13 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 27 al. 1 | 13.09.2001 | 01.01.2003 | modifié | BO/Abl. 43/2001 |
 | Art. 27 al. 3 | 27.06.2000 | 01.01.2001 | abrogé | BO/Abl. 29/2000, 51/2000 |
 | Art. 27 al. 3 | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
+| Art. 27a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 28 | 26.09.1986 | 01.01.1987 | révisé totalement | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 28 | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
 | Art. 28 al. 2 | 12.12.2008 | 01.01.2010 | modifié | BO/Abl. 3/2009 |
+| Art. 28 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 28 al. 2<sup>bis</sup> | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 28 al. 4 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 29 al. 1, a) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 29 al. 1, a) | 08.11.2007 | 01.01.2007 | modifié | BO/Abl. 49/2007 |
 | Art. 29 al. 1, a) | 10.09.2010 | 01.01.2010 | modifié | BO/Abl. 39/2010 |
@@ -3911,8 +4179,10 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 31 al. 1, e) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 31 al. 1, f) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 31 al. 1, g) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 31 al. 1, g) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 31 al. 1, h) | 12.12.2008 | 01.01.2009 | introduit | BO/Abl. 3/2009 |
 | Art. 31 al. 1, i) | 14.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012, 5/2013 |
+| Art. 31 al. 1, i) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 31 al. 2 | 13.09.2001 | 01.01.2003 | modifié | BO/Abl. 43/2001 |
 | Art. 31 al. 3 | 13.09.2001 | 01.01.2003 | modifié | BO/Abl. 43/2001 |
 | Art. 31a | 17.06.2005 | 01.01.2006 | introduit | BO/Abl. 28/2005 |
@@ -3922,14 +4192,17 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 32 al. 2 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 32 al. 3 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 32 al. 3 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 32 al. 3 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 32 al. 3, a) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 32 al. 3, a) | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
 | Art. 32 al. 3, a) | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 32 al. 3, b) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 32 al. 3, b) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 32 al. 4 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 32 al. 4 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 32 al. 4 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 32 al. 5 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 32 al. 6 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 33 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 33 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 33 al. 2 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -3937,6 +4210,9 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 33 al. 2 | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
 | Art. 33 al. 2 | 08.11.2007 | 01.01.2008 | abrogé | BO/Abl. 49/2007 |
 | Art. 33a | 08.11.2007 | 01.01.2008 | introduit | BO/Abl. 49/2007 |
+| Art. 33a al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 33a al. 5 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 33a al. 6 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 33b | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 33b | 08.11.2007 | 01.01.2008 | révisé totalement | BO/Abl. 49/2007 |
 | Art. 33b al. 1 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
@@ -3944,7 +4220,9 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 33b al. 1 | 09.03.2016 | 01.01.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 33b al. 4 | 09.03.2016 | 01.01.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 33c | 08.11.2007 | 01.01.2007 | introduit | BO/Abl. 49/2007 |
+| Art. 33c al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 33c al. 2 | 01.11.2007 | 01.01.2007 | introduit | BO/Abl. 49/2007 |
+| Art. 33c al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 33d | 08.11.2007 | 01.01.2007 | introduit | BO/Abl. 49/2007 |
 | Art. 33d | 10.09.2010 | 01.01.2011 | titre modifié | BO/Abl. 39/2010 |
 | Titre 1.1.3 | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
@@ -3988,6 +4266,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 53 al. 4 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 53a | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 54 | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 54 al. 1, b) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 55 | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
 | Art. 55 al. 2 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 56 | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
@@ -4037,7 +4316,15 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 72 al. 1, c) | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 72 al. 1, c) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 73 al. 2 | 10.09.2010 | 01.01.2011 | introduit | BO/Abl. 39/2010 |
+| Art. 74 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 74 al. 1, a) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 74 al. 1, b) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 74 al. 1, c) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 74 al. 1, d) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 74 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 74 al. 2, a) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 74 al. 2, b) | 15.05.1992 | 01.01.1993 | abrogé | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 74 al. 2, c) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 75 al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 77 | 13.09.2001 | 01.01.2003 | titre modifié | BO/Abl. 43/2001 |
 | Art. 77 | 01.03.2003 | 01.03.2003 | révisé totalement | Redaktionelle Berichtigung |
@@ -4081,6 +4368,8 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 84 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 84 al. 1, a) | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 84 al. 1, d) | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 84 al. 3<sup>bis</sup> | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 84 al. 5 | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 85 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 85 al. 2 | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 85 al. 2 | 27.06.2000 | 01.01.2001 | remis en vigueur | BO/Abl. 29/2000, 51/2000 |
@@ -4096,11 +4385,20 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 88 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 88 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 88 al. 3 | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
+| Art. 88a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 88b | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 88c | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 88d | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 88e | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 88f | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 89 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 89 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 89 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 89 al. 1 | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
 | Art. 89 al. 1 | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
+| Art. 89 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 89 al. 1, a) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 89 al. 1, b) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 89 al. 2 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 89 al. 2 | 15.05.1992 | 01.01.1993 | abrogé | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 89 al. 3 | 27.06.2000 | 01.01.2001 | abrogé | BO/Abl. 29/2000, 51/2000 |
@@ -4117,6 +4415,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 92 | 27.06.2000 | 01.01.2001 | titre modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 92 | 17.06.2005 | 01.01.2006 | titre modifié | BO/Abl. 28/2005 |
 | Art. 92 | 10.09.2010 | 01.01.2011 | titre modifié | BO/Abl. 39/2010 |
+| Art. 92 | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 92 al. 1 | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
 | Art. 92 al. 1 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 92 al. 2 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4131,8 +4430,10 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 92 al. 8 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 92a | 17.06.2005 | 01.01.2006 | introduit | BO/Abl. 28/2005 |
 | Art. 92a | 10.09.2010 | 01.01.2011 | introduit | BO/Abl. 39/2010 |
+| Art. 92a | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 92b | 17.06.2005 | 01.01.2006 | introduit | BO/ABl. 28/2005 |
 | Art. 92b | 10.09.2010 | 01.01.2011 | introduit | BO/Abl. 39/2010 |
+| Art. 92b | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 93 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 93 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 93 al. 1 | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
@@ -4144,6 +4445,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 95 al. 2 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 96 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 96 al. 2 | 27.06.2000 | 01.01.2001 | abrogé | BO/Abl. 29/2000, 51/2000 |
+| Art. 97 | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 98 al. 2 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 99 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 99 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
@@ -4159,12 +4461,16 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 99 al. 3 | 10.09.2010 | 01.01.2011 | introduit | BO/Abl. 39/2010 |
 | Art. 99 al. 3 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 99 al. 3 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 99 al. 3 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 100 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 101 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 101 al. 1 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
+| Art. 101 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 101 al. 2 | 26.09.1986 | 01.01.1987 | introduit | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 101 al. 2 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 101 al. 2 | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
 | Art. 101 al. 2 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
+| Art. 104 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 106 al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl.29/2000, 51/2000 |
 | Art. 107 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 107 al. 2 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4254,6 +4560,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 125 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 126 al. 3 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 126 al. 4 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 127 | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 129 al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 129 al. 4 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 130 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
@@ -4267,6 +4574,9 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 132 al. 2a | 09.03.2016 | 01.01.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 133 al. 2 | 09.03.2016 | 01.01.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 133 al. 3 | 09.03.2016 | 01.01.2016 | introduit | BO/Abl. 15/2016 |
+| Art. 133 al. 4 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 134a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 135 al. 3 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 136 al. 1, d) | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 136 al. 1, e) | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 136 al. 1, f) | 14.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012, 5/2013 |
@@ -4354,25 +4664,36 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 174 al. 3 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
 | Art. 174 al. 3 | 14.09.2010 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
 | Art. 174 al. 4 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 177 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 178 | 27.06.2000 | 01.01.2001 | révisé totalement | RO/AGS 2000, 81; BO/Abl. 16/2005 |
 | Art. 178 al. 2 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 al. 3 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 al. 3 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 178 al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 178 al. 3 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
+| Art. 178 al. 3 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 178 al. 3, a) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 178 al. 3, b) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 178 al. 3, c) | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 178 al. 5 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 al. 5 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 178 al. 5 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 178 al. 5 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 178 al. 6 | 26.09.1986 | 01.01.1987 | introduit | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 al. 6 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 178 al. 6 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 180 | 12.03.2020 | 01.01.2020 | titre modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 180 al. 1 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 180 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 180 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 180 al. 2 | 16.12.2014 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
 | Art. 180 al. 2 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 180a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 181 | 13.09.2001 | 01.01.2003 | révisé totalement | BO/Abl. 43/2001 |
 | Art. 181 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 181 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 181 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 181 al. 1<sup>bis</sup> | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 181 al. 2 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 181 al. 2 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 182 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4430,20 +4751,39 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 208 al. 4 | 17.06.2005 | 01.01.2006 | modifié | BO/Abl. 28/2005 |
 | Art. 208 al. 4 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 208 al. 5 | 06.10.1976 | 02.01.1978 | introduit | RO/AGS 1976 f 285 \| d 291, RO/AGS 1977 f 175 \| d 138 |
+| Art. 208 al. 5 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 209 al. 1 | 08.11.2007 | 01.01.2008 | modifié | BO/Abl. 49/2007 |
 | Art. 209 al. 2 | 15.05.1992 | 01.01.1993 | abrogé | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 209 al. 2 | 08.11.2007 | 01.01.2008 | introduit | BO/Abl. 49/2007 |
 | Art. 210 | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 210 | 12.03.2020 | 01.01.2020 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 1, a) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 1, b) | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 2, a) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 2, b) | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 210 al. 3 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 212 | 12.03.2020 | 01.01.2020 | titre modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 212 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 212 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 212 al. 2 | 27.06.2000 | 01.01.2001 | abrogé | BO/Abl. 29/2000, 51/2000 |
 | Art. 212 al. 4 | 10.09.2010 | 01.01.2010 | introduit | BO/Abl. 39/2010 |
 | Art. 212 al. 5 | 10.09.2010 | 01.01.2010 | introduit | BO/Abl. 39/2010 |
+| Art. 212 al. 5 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 213 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 213 al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 213 al. 2 | 10.09.2010 | 01.01.2010 | introduit | BO/Abl. 39/2010 |
+| Art. 213 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 214 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 214 al. 2 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 214 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 214 al. 3 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 214 al. 3 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 214a | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 214a | 12.03.2020 | 01.01.2020 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 214a al. 1 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 214a al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 215 al. 2 | 10.09.2010 | 01.01.2010 | modifié | BO/Abl. 39/2010 |
 | Art. 216 al. 2 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 216 al. 3 | 10.09.2010 | 01.01.2010 | introduit | BO/Abl. 39/2010 |
@@ -4451,6 +4791,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 218 al. 2 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 218 al. 2 | 12.12.2008 | 01.01.2009 | modifié | BO/Abl. 3/2009 |
 | Art. 218 al. 2 | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
+| Art. 218 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 218 al. 3 | 12.12.2008 | 01.01.2009 | modifié | BO/Abl. 3/2009 |
 | Art. 218 al. 4 | 13.09.2001 | 01.01.2003 | modifié | BO/Abl. 43/2001 |
 | Art. 218 al. 4 | 12.12.2008 | 01.01.2009 | modifié | BO/Abl. 3/2009 |
@@ -4490,6 +4831,7 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 238 | 26.09.1986 | 01.01.1987 | révisé totalement | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 238 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 238 al. 4 | 12.12.2008 | 01.01.2009 | modifié | BO/Abl. 3/2009 |
+| Art. 238 al. 5 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 239a | 17.02.1995 | 17.02.1995 | introduit | RO/AGS 1995 f 55, 101 \| d 57, 103 |
 | Art. 239a al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 239a al. 4 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
@@ -4528,3 +4870,8 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 250 | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
 | Art. 251 | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
 | Art. 252 | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
+| Titre T1 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. T1-1 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. T1-2 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. T1-3 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. T1-4 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
