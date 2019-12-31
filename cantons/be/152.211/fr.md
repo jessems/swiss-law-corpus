@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/127783/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/201953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,42 +16,38 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Chancellerie d'Etat (Ordonnance
 d'organisation CHA, OO CHA)
-du 18.10.1995 (état au 01.01.2019)
+du 18.10.1995 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 34 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
-sur proposition de la Chancellerie d'Etat,
+vu les articles 21, alinéa 1b, 25, alinéa 2a et 50, alinéa 1, lettre b de la loi du 20
+juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
+sur proposition de la Chancellerie d'Etat, *
 arrête:
 
 1 Tâches de la Chancellerie d'Etat
 Art. 1
 1
-La Chancellerie d'Etat sert d'état-major au Grand Conseil et au Conseil-exécutif et assure les rapports entre ces deux autorités.
+La Chancellerie d'Etat (CHA) sert d'état-major au Grand Conseil et au
+Conseil-exécutif et assure les rapports entre ces deux autorités. *
 2
 
 Elle assume notamment les tâches suivantes:
 
 a
-b
-c*
-d*
-e*
-f
-g*
-
-1)
-
 elle est responsable de la planification politique générale;
+b
 elle assure le déroulement des élections et des votations;
-elle coordonne la collaboration entre l'administration cantonale et la Députation, le Conseil du Jura bernois (CJB) et le Conseil des affaires francophones du district bilingue de Bienne (CAF);
-elle traite les questions touchant aux relations extérieures du canton et à
+b1 * elle se charge de la procédure préliminaire en cas de révision totale de la
+Constitution;
+c * elle coordonne la collaboration entre l'administration cantonale et la Députation, le Conseil du Jura bernois (CJB) et le Conseil des affaires francophones du district bilingue de Bienne (CAF);
+d * elle traite les questions touchant aux relations extérieures du canton et à
 l'intégration européenne, pour autant que d'autres Directions ne soient
 pas compétentes;
-elle assure l’information du public et du personnel de l’administration cantonale;
+e * elle assure l’information du public et du personnel de l’administration cantonale;
+f
 elle planifie et coordonne les affaires interdirectionnelles, pour autant que
 d'autres Directions ne soient pas compétentes;2)
-elle accompagne l’activité législative du canton et veille à la publication
-des actes législatifs;
+1)
 
 RSB 152.01
 Ancienne lettre e
@@ -63,28 +59,34 @@ Ancienne lettre e
 
 2
 
-h
+g*
 
+elle accompagne l’activité législative du canton et veille à la publication
+des actes législatifs;
+h
 elle traite les questions touchant au bilinguisme du canton et coordonne
 les travaux de traduction et de terminologie effectués dans l'administration
-cantonale;1)
+cantonale;2)
 i
-elle conserve les archives;2)
+elle conserve les archives;3)
 k
 elle traite les questions touchant à l'égalité des droits entre la femme et
-l'homme;3)
+l'homme;4)
 l * elle est compétente pour les achats centralisés de matériel de bureau,
 d'imprimés, d'ouvrages spécialisés et de produits de presse, ainsi que de
 services de poste et de courrier;
 m * elle prend, conjointement avec les Services parlementaires, les mesures
 nécessaires pour que le Grand Conseil et ses organes puissent accomplir
 leurs tâches (art. 95, al. 1 de la loi du 4 juin 2013 sur le Grand Conseil
-[LGC]4)), et accomplit les tâches décrites à l’article 95, alinéa 2 et 3 LGC
-ainsi qu’à l’article 95, alinéa 4 LGC en relation avec l’article 133 du règlement du Grand Conseil du 4 juin 2013 (RGC)5).
+[LGC]5)), et accomplit les tâches décrites à l’article 95, alinéa 2 et 3 LGC
+ainsi qu’à l’article 95, alinéa 4 LGC en relation avec l’article 133 du règlement du Grand Conseil du 4 juin 2013 (RGC)6).
 n * elle exécute les tâches relevant du domaine des armoiries et est chargée
 de l’exécution de la législation fédérale sur la protection des armoiries;
 o * elle représente le canton de Berne au sein de l'association «Forum politique Berne» et la soutient dans l'élaboration d'une organisation solide et
-durable.
+durable;
+p * elle se tient à la disposition du Conseil-exécutif pour établir des avis juridiques s'il n'y a pas d'autres unités administratives compétentes;
+q * elle encourage la transition numérique de l'administration en collaboration
+avec les Directions et les communes.
 
 2 Structure
 Art. 2
@@ -92,22 +94,18 @@ Offices et Service du personnel *
 1
 La Chancellerie d’Etat comprend les offices suivants figurant dans l'annexe
 1: *
-a * l'Office du soutien au gouvernement et des droits politiques (OGDP),
-b * l'Office du bilinguisme, de la législation et des ressources (OBLR),
-c * l’Office de la communication (ComBE),
-d
-les Archives de l'Etat (AEB),
-e
-le Bureau de l'égalité entre la femme et l'homme (BEFH),
-f* …
-2
-Le Service du personnel est directement subordonné au chancelier ou à la
-chancelière. *
-1)
+a*
+b*
+c*
 2)
 3)
 4)
 5)
+6)
+
+l'Office du soutien au gouvernement et des droits politiques (OGDP),
+l'Office du bilinguisme, de la législation et des ressources (OBLR),
+l’Office de la communication (ComBE),
 
 Ancienne lettre g
 Ancienne lettre h
@@ -116,9 +114,18 @@ RSB 151.21
 RSB 151.211
 
 3
-3
 
 152.211
+
+d
+les Archives de l'Etat (AEB),
+e
+le Bureau de l'égalité entre la femme et l'homme (BEFH),
+f* …
+2
+Le Secrétariat à l'administration numérique et le Service du personnel sont directement subordonnés au chancelier ou à la chancelière. *
+3
+
 Les offices se subdivisent au besoin en autres unités administratives. *
 
 Art. 3 *
@@ -165,6 +172,11 @@ Berne francophone.
 
 Le Conseil du Jura bernois et le Conseil des affaires francophones du district
 bilingue de Bienne sont consultés préalablement sur les candidats ou candidates issus du Jura bernois et de l'arrondissement administratif de Biel/Bienne.
+
+152.211
+
+4
+
 Art. 5b *
 2. Tâches
 1
@@ -175,11 +187,6 @@ Conseil-exécutif.
 Elle veille à établir un réseau d'information et de communication entre ledit
 bureau et les diverses organisations et institutions qui s'occupent de questions
 concernant l'égalité des sexes.
-
-152.211
-
-4
-
 Art. 6
 3. Constitution et secrétariat *
 1
@@ -189,11 +196,7 @@ La commission se constitue elle-même. *
 Le Bureau de l'égalité assiste aux séances de la commission avec voix
 consultative et il peut présenter des propositions. Il assure le secrétariat de la
 commission. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -228,6 +231,10 @@ de leurs activités.
 
 Le Réseau se constitue lui-même.
 
+5
+
+152.211
+
 3 Conduite
 Art. 7
 
@@ -237,11 +244,6 @@ Chancelier ou chancelière
 Le chancelier ou la chancelière dirige la Chancellerie d’Etat et prend toutes
 les décisions du ressort de celle-ci pour autant que la compétence de décision
 n’ait pas été déléguée à un office ou à une autre unité administrative par la législation ou le règlement de la Chancellerie d’Etat. *
-
-5
-
-152.211
-
 2
 
 Il ou elle édicte le règlement de la Chancellerie d’Etat et règle les détails de
@@ -271,13 +273,7 @@ b
 c
 d
 e
-f*
-g*
-h
-i*
-k*
-l*
-m
+
 1)
 
 dirige l'état-major du Conseil-exécutif;
@@ -286,25 +282,25 @@ conseille le Conseil-exécutif pour la planification générale au niveau gouver
 prépare le programme gouvernemental de législature et fournit au
 Conseil-exécutif un rapport sur la mise en uvre dudit programme;
 assure la coordination des affaires devant être soumises au Conseil-exécutif;
-seconde la présidence du Grand Conseil et celle du Conseil-exécutif dans
-la coordination de leurs activités;
-…
-assure la liaison entre le Conseil-exécutif et l'administration d'une part et
-le Grand Conseil d'autre part;
-…
-…
-préside la Conférence des secrétaires généraux;
-préside la Commission de rédaction;
 
 RSB 152.01
 
 152.211
-n*
 
 6
 
-défend les affaires de la Chancellerie d’Etat au Grand Conseil, sauf décision contraire du Conseil-exécutif.
+f*
 
+seconde la présidence du Grand Conseil et celle du Conseil-exécutif dans
+la coordination de leurs activités;
+g* …
+h
+assure la liaison entre le Conseil-exécutif et l'administration d'une part et
+le Grand Conseil d'autre part;
+i–k * …
+l * préside la Conférence des secrétaires généraux;
+m préside la Commission de rédaction;
+n * défend les affaires de la Chancellerie d’Etat au Grand Conseil, sauf décision contraire du Conseil-exécutif.
 Art. 9
 Vice-chanceliers et vice-chancelières
 1
@@ -334,13 +330,17 @@ Les présentes dispositions s’appliquent par analogie aux chefs et cheffes des
 autres unités administratives. *
 
 4 Tâches des offices *
-Art. 10a *
+Art. 10a–11 *
+
+1)
+
+Ancien alinéa 2
 
 …*
 
-Art. 11 *
+7
 
-…*
+152.211
 
 Art. 11a *
 
@@ -351,21 +351,23 @@ L'Office du soutien au gouvernement et des droits politiques
 a*
 b
 c
-
-1)
+d
+e
+f
+g
+h
+i
+k
+l
+m
+n
+o
+p*
+q*
 
 seconde le chancelier ou la chancelière dans l'examen juridique des affaires du Conseil-exécutif;
 seconde le chancelier ou la chancelière dans le domaine de la planification politique générale;
 coordonne les rapports entre l’administration cantonale, le Conseil-exécutif, le Grand Conseil et les organes de celui-ci;
-
-Ancien alinéa 2
-
-7
-
-152.211
-
-d
-
 participe à la planification et à la documentation des sessions du Grand
 Conseil et soutient le Grand Conseil, ses organes et les Services parlementaires dans d’autres domaines importants;
 assure la préparation et le suivi des séances du Conseil-exécutif;
@@ -383,20 +385,9 @@ gère l’informatique de la Chancellerie d’Etat, à l’inclusion de la prote
 des données dans ce domaine;
 assure la réception et légalise les signatures officielles et notariales;
 gère la vente de certains imprimés cantonaux;
-coordonne, sur mandat de la chancelière ou du chancelier, les affaires et
-les organes concernant plusieurs offices.
-
-e
-f
-g
-h
-i
-k
-l
-m
-n
-o
-p
+coordonne, sur mandat du chancelier ou de la chancelière, les affaires et
+les organes concernant plusieurs offices;
+organise les échanges réguliers entre les responsables des offices juridiques et des services juridiques des Directions.
 
 Art. 12 *
 
@@ -406,14 +397,35 @@ Art. 12a * Office du bilinguisme, de la législation et des ressources (OBLR)
 1
 L'Office du bilinguisme, de la législation et des ressources
 a
+
+est chargé des questions touchant au bilinguisme du canton;
+
+152.211
 b
 
 c
 d
+e
+f
+g
+
+h
+i
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
 
 1)
 
-est chargé des questions touchant au bilinguisme du canton;
+8
+
 coordonne la collaboration entre l’administration cantonale et les organes
 institués par la loi du 13 septembre 2004 sur le statut particulier du Jura
 bernois et sur la minorité francophone du district bilingue de Bienne (loi
@@ -422,56 +434,42 @@ du Jura bernois et celui du Conseil des affaires francophones du district
 bilingue de Bienne;
 assure le service de la Délégation du Conseil-exécutif pour les affaires jurassiennes;
 assure le secrétariat de langue française de la Chancellerie d’Etat;
-
-RSB 102.1
-
-152.211
-
-8
-
-e
-
 coordonne l’interprétation simultanée pour les séances plénières du
 Grand Conseil;
-f
 seconde le secrétariat de la Députation;
-g
 contrôle les textes édictés par le Grand Conseil et le Conseil-exécutif
 dans l’optique de la concordance des textes allemands et français et de la
 correction linguistique ainsi que les autres textes traduits dans les Directions, par sondage ou sur demande;
-h
 traduit pour les besoins de la Chancellerie d’Etat;
-i
 seconde et conseille les services de traduction des Directions;
-k
 dirige les travaux de terminologie et gère la banque de terminologie et le
 centre de documentation terminologique de l’administration cantonale;
-l
 est responsable du Service de législation, des affaires jurassiennes et du
 bilinguisme, à l’inclusion de la publication de la législation;
-m tient le secrétariat de la Commission de rédaction;
-n
+tient le secrétariat de la Commission de rédaction;
 participe à la préparation administrative et au déroulement des sessions
 du Grand Conseil;
-o
 assure le contrôle des finances;
-p
 tient la comptabilité et gère les finances de la Chancellerie d’Etat de manière centralisée;
-q
 s’occupe de la planification intégrée des tâches et des ressources au sein
 de la Chancellerie d’Etat;
-r
 gère la Centrale d’achat cantonale des fournitures et des imprimés (CAC
 fournitures et imprimés);
-s
 est responsable au niveau cantonal de l’achat centralisé de matériel de
 bureau, d'imprimés, d'ouvrages spécialisés, de produits de presse ainsi
 que de services de poste et de courrier;
-t
 administre l'Hôtel du gouvernement et assure le service des huissiers et
 huissières;
-u
-exerce la surveillance des feuilles officielles.
+RSB 102.1
+
+9
+
+152.211
+
+u*
+
+assure la publication de la Feuille officielle du canton de Berne et en
+exerce la surveillance.
 2
 Le Service de législation, des affaires jurassiennes et du bilinguisme est autonome et accomplit ses tâches de manière indépendante lorsqu’il s’agit du suivi
 législatif.
@@ -480,20 +478,14 @@ Office de la communication (ComBE) *
 1
 L’Office de la communication *
 a
-b
 
 garantit l'information du public sur les décisions et les intentions du
 Conseil-exécutif ainsi que sur les activités de l'administration cantonale;
+b
 coordonne les activités touchant à l'information dans l'administration cantonale;
-
-9
-
-152.211
-
 c
-d
-
 coordonne l'information dans les situations de crise;
+d
 sert d'intermédiaire dans les relations entre l'administration cantonale et
 les médias;
 e
@@ -513,22 +505,25 @@ n * conseille et soutient les Directions et la Chancellerie d’Etat en ce qui
 concerne la présentation, l’architecture et le contenu des sites web de
 manière à ce qu’ils soient conformes à l’Image graphique du canton et
 édicte les instructions techniques nécessaires pour l’administration cantonale;
-o * conseille et soutient les Directions dans la mise en oeuvre de la Charte
-graphique du canton de Berne (identité visuelle);
-p * définit l’identité visuelle à respecter à l’intérieur de la Chancellerie d’Etat
+o * conseille et soutient les Directions dans la mise en œuvre de la Charte
+graphique du canton de Berne (Image graphique), et élabore les instructions nécessaires;
+
+152.211
+p*
+q*
+
+10
+
+définit l’identité visuelle à respecter à l’intérieur de la Chancellerie d’Etat
 et vérifie sa mise en œuvre;
-q * traite les questions touchant aux relations extérieures du canton et coordonne la représentation des intérêts du canton de Berne auprès de la
+traite les questions touchant aux relations extérieures du canton et coordonne la représentation des intérêts du canton de Berne auprès de la
 Confédération, des autres cantons et des organes intercantonaux, des
 pays voisins, de l’Union européenne et de la Berne internationale.
+
 Art. 14 *
 Archives de l'Etat (AEB)
 1
 Les tâches des Archives de l'Etat sont régies par les dispositions de la législation sur l'archivage.
-
-152.211
-
-10
-
 Art. 15
 
 Bureau de l'égalité entre la femme et l'homme (BEFH)
@@ -542,21 +537,38 @@ indirecte.
 Le Bureau de l'égalité assume notamment les tâches suivantes:
 
 a*
+b*
+
+c*
+
+d
+e*
+f
+g
+
+1)
+2)
 
 il développe des mesures et des projets destinés à l’instauration de l’égalité de fait entre les femmes et les hommes dans le canton de Berne;
-b * il agit pour l’inclusion de la perspective de l’égalité dans tous les domaines politiques de l’administration et soutient les services compétents
+il agit pour l’inclusion de la perspective de l’égalité dans tous les domaines politiques de l’administration et soutient les services compétents
 dans la préparation et la mise en œuvre de mesures, projets et textes législatifs déterminants en matière d’égalité;
-c * il peut contrôler la conformité des actes législatifs cantonaux et des mesures arrêtées par le canton avec l'article 8, alinéas 2 et 3 de la Constitution fédérale1) et avec l’article 10, alinéas 2 et 3 de la Constitution cantonale2);
-d
+il peut contrôler la conformité des actes législatifs cantonaux et des mesures arrêtées par le canton avec l'article 8, alinéas 2 et 3 de la Constitution fédérale1) et avec l’article 10, alinéas 2 et 3 de la Constitution cantonale2);
 il peut contrôler la pratique du canton en matière de subventions et de
 soumissions du point de vue de la réalisation par les particuliers de l'égalité de fait entre hommes et femmes;
-e* …
-f
+…
 il peut rédiger et faire rédiger des expertises sur les questions touchant à
 l'égalité des sexes;
-g
 il collabore avec les organisations et institutions qui s'occupent de questions concernant l'égalité des sexes;
+
+RS 101
+RSB 101.1
+
+11
+
+152.211
+
 h
+
 il conseille les autorités, les organisations, les entreprises et les particuliers sur les questions touchant à l'égalité des sexes et leur soumet des
 recommandations ou des propositions de médiation;
 i* …
@@ -567,17 +579,6 @@ Le Bureau de l'égalité est autonome dans son travail.
 
 Il tient le secrétariat de la Commission de l’égalité et le secrétariat général du
 Réseau égalité Berne francophone. *
-
-1)
-2)
-
-RS 101
-RSB 101.1
-
-11
-
-152.211
-
 Art. 16
 2. Collaboration
 1
@@ -618,31 +619,28 @@ Art. 18
 La Chancellerie d'Etat dispose des postes de cadre suivants: *
 a
 b*
-c*
-d*
-e*
-f*
 
 deux vice-chanceliers ou vice-chancelières,
 …
-trois chefs ou cheffes d’office,
-…
-un délégué ou une déléguée aux relations extérieures,
-un chef ou une cheffe du Service de législation, des affaires jurassiennes
+
+152.211
+
+12
+
+c * trois chefs ou cheffes d’office,
+d* …
+d1 * un responsable ou une responsable du Secrétariat à l'administration numérique,
+e * un délégué ou une déléguée aux relations extérieures,
+f * un chef ou une cheffe du Service de législation, des affaires jurassiennes
 et du bilinguisme.
 2
 L'élection du chancelier ou de la chancelière et la nomination des vice-chanceliers ou vice-chancelières doivent répondre aux impératifs suivants:
 a
 
 l'une de ces trois personnes doit avoir suivi une formation juridique complète;
-
-152.211
 b
-3
-
-12
-
 l'une de ces trois personnes doit être de langue maternelle française.
+3
 Le règlement de la Chancellerie d'Etat énumère les autres postes de cadre.
 
 6 Dispositions finales
@@ -670,6 +668,18 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
+1)
+2)
+3)
+
+RSB 107.1
+RSB 107.111
+Abrogée par O du 4. 11. 2009 sur l'archivage (OArch); RSB 108.111
+
+13
+
+152.211
+
 T1 Dispositions transitoires de la modification du 19.02.2014 *
 Art. T1-1 *
 1
@@ -686,21 +696,13 @@ chiffre II, chiffres 3, 4 et 5.
 
 Berne, le 18 octobre 1995
 
-1)
-2)
-3)
-
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-RSB 107.1
-RSB 107.111
-Abrogée par O du 4. 11. 2009 sur l'archivage (OArch); RSB 108.111
-
-13
-
 152.211
+
+14
 
 Tableau des modifications par date de décision
 Décision
@@ -921,7 +923,7 @@ abrogé
 14-28
 14-28
 
-152.211
+15
 Décision
 19.02.2014
 19.02.2014
@@ -968,7 +970,7 @@ Décision
 19.02.2014
 19.02.2014
 
-14
+152.211
 Entrée en vigueur
 01.03.2014
 01.03.2014
@@ -1156,7 +1158,7 @@ introduit
 14-28
 14-28
 
-15
+152.211
 Décision
 19.02.2014
 19.02.2014
@@ -1203,7 +1205,7 @@ Décision
 29.11.2017
 29.11.2017
 
-152.211
+16
 Entrée en vigueur
 01.03.2014
 01.06.2014
@@ -1391,7 +1393,7 @@ modifié
 17-064
 17-064
 
-152.211
+17
 Décision
 29.11.2017
 29.11.2017
@@ -1422,8 +1424,22 @@ Décision
 23.05.2018
 23.05.2018
 21.11.2018
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
-16
+152.211
 Entrée en vigueur
 01.06.2018
 01.06.2018
@@ -1454,6 +1470,20 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1490,6 +1520,20 @@ Art. 6 al. 3
 Art. 6 al. 4
 Art. 6a
 Art. 11a al. 1, a
+Préambule
+Art. 1 al. 1
+Art. 1 al. 2, b1
+Art. 1 al. 2, o
+Art. 1 al. 2, p
+Art. 1 al. 2, q
+Art. 2 al. 2
+Art. 11a al. 1, p
+Art. 11a al. 1, q
+Art. 12a al. 1, u
+Art. 13 al. 1, n
+Art. 13 al. 1, o
+Art. 18 al. 1, d1
+Annexe 1
 
 modifié
 modifié
@@ -1520,6 +1564,20 @@ abrogé
 abrogé
 titre modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+Contenu modifié
 
 17-064
 17-064
@@ -1550,10 +1608,24 @@ modifié
 18-043
 18-043
 18-094
-
-17
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
+19-055
 
 152.211
+
+18
 
 Tableau des modifications par disposition
 Elément
@@ -1561,6 +1633,9 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 1 al. 1
+Art. 1 al. 2, b1
 Art. 1 al. 2, c
 Art. 1 al. 2, d
 Art. 1 al. 2, e
@@ -1572,6 +1647,9 @@ Art. 1 al. 2, m
 Art. 1 al. 2, n
 Art. 1 al. 2, n
 Art. 1 al. 2, o
+Art. 1 al. 2, o
+Art. 1 al. 2, p
+Art. 1 al. 2, q
 Art. 2
 Art. 2
 Art. 2
@@ -1586,6 +1664,7 @@ Art. 2 al. 1, c
 Art. 2 al. 1, c
 Art. 2 al. 1, f
 Art. 2 al. 2
+Art. 2 al. 2
 Art. 2 al. 3
 Art. 2 al. 3
 Art. 2 al. 3
@@ -1594,15 +1673,11 @@ Art. 5
 Art. 5
 Art. 5 al. 1, b
 Art. 5 al. 1, c
-Art. 5a
-Art. 5b
-Art. 6
-Art. 6 al. 1
-Art. 6 al. 1
-Art. 6 al. 1
-Art. 6 al. 2
 
 18.10.1995
+23.10.2019
+23.10.2019
+23.10.2019
 19.02.2014
 22.12.1999
 03.11.2004
@@ -1614,6 +1689,9 @@ Art. 6 al. 2
 09.11.2016
 20.09.2017
 20.09.2017
+23.10.2019
+23.10.2019
+23.10.2019
 19.02.2014
 20.01.2016
 29.11.2017
@@ -1628,6 +1706,7 @@ Art. 6 al. 2
 29.11.2017
 19.02.2014
 19.02.2014
+23.10.2019
 19.02.2014
 20.01.2016
 29.11.2017
@@ -1636,16 +1715,12 @@ Art. 6 al. 2
 23.05.2018
 08.06.2016
 08.06.2016
-23.05.2018
-23.05.2018
-23.05.2018
-19.02.2014
-08.06.2016
-23.05.2018
-19.02.2014
 
 Entrée en vigueur
 01.01.1996
+01.01.2020
+01.01.2020
+01.01.2020
 01.03.2014
 01.03.2000
 01.01.2005
@@ -1657,6 +1732,9 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
 01.03.2014
 01.03.2016
 01.06.2018
@@ -1671,6 +1749,7 @@ Entrée en vigueur
 01.06.2018
 01.03.2014
 01.03.2014
+01.01.2020
 01.03.2014
 01.03.2016
 01.06.2018
@@ -1679,13 +1758,6 @@ Entrée en vigueur
 01.07.2018
 01.08.2016
 01.08.2016
-01.07.2018
-01.07.2018
-01.07.2018
-01.06.2014
-01.08.2016
-01.07.2018
-01.06.2014
 
 Modification
 
@@ -1694,6 +1766,9 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1702,6 +1777,9 @@ introduit
 modifié
 introduit
 modifié
+introduit
+modifié
+introduit
 introduit
 titre modifié
 titre modifié
@@ -1717,6 +1795,7 @@ modifié
 modifié
 abrogé
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1725,15 +1804,11 @@ modifié
 titre modifié
 modifié
 introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
 
 95-83
+19-055
+19-055
+19-055
 14-28
 00-10
 04-96
@@ -1745,6 +1820,9 @@ modifié
 16-074
 17-045
 17-045
+19-055
+19-055
+19-055
 14-28
 16-007
 17-064
@@ -1759,6 +1837,7 @@ modifié
 17-064
 14-28
 14-28
+19-055
 14-28
 16-007
 17-064
@@ -1767,22 +1846,22 @@ modifié
 18-043
 16-041
 16-041
-18-043
-18-043
-18-043
-14-28
-16-041
-18-043
-14-28
+
+19
 
 152.211
-
-18
 
 Elément
 
 Décision
 
+Art. 5a
+Art. 5b
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 Art. 6 al. 2
 Art. 6 al. 3
 Art. 6 al. 4
@@ -1820,17 +1899,17 @@ Art. 10 al. 1
 Art. 10 al. 1
 Art. 10 al. 1
 Art. 10 al. 3
-Titre 4
-Titre 4
-Titre 4
-Art. 10a
-Art. 10a
-Art. 10a
-Art. 10a
 
 23.05.2018
 23.05.2018
 23.05.2018
+19.02.2014
+08.06.2016
+23.05.2018
+19.02.2014
+23.05.2018
+23.05.2018
+23.05.2018
 08.06.2016
 23.05.2018
 19.02.2014
@@ -1865,18 +1944,18 @@ Art. 10a
 20.01.2016
 29.11.2017
 19.02.2014
-12.05.2010
-20.01.2016
-29.11.2017
-15.11.2006
-12.05.2010
-20.01.2016
-08.06.2016
 
 Entrée en vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.06.2014
+01.08.2016
+01.07.2018
+01.06.2014
+01.07.2018
+01.07.2018
+01.07.2018
 01.08.2016
 01.07.2018
 01.03.2014
@@ -1911,18 +1990,18 @@ Entrée en vigueur
 01.03.2016
 01.06.2018
 01.03.2014
-01.08.2010
-01.03.2016
-01.06.2018
-01.01.2007
-01.08.2010
-01.03.2016
-01.08.2016
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -1960,14 +2039,14 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-titre modifié
-titre modifié
 
+18-043
+18-043
+18-043
+14-28
+16-041
+18-043
+14-28
 18-043
 18-043
 18-043
@@ -2005,22 +2084,22 @@ titre modifié
 16-007
 17-064
 14-28
-10-41
-16-007
-17-064
-07-10
-10-41
-16-007
-16-041
-
-19
 
 152.211
+
+20
 
 Elément
 
 Décision
 
+Titre 4
+Titre 4
+Titre 4
+Art. 10a
+Art. 10a
+Art. 10a
+Art. 10a
 Art. 10a
 Art. 10a al. 1
 Art. 10a al. 1
@@ -2047,6 +2126,8 @@ Art. 11 al. 1, o
 Art. 11 al. 1, p
 Art. 11a
 Art. 11a al. 1, a
+Art. 11a al. 1, p
+Art. 11a al. 1, q
 Art. 12
 Art. 12
 Art. 12 al. 1, d
@@ -2056,16 +2137,14 @@ Art. 12 al. 1, m
 Art. 12 al. 1, n
 Art. 12 al. 1, o
 Art. 12 al. 1, p
-Art. 12 al. 2
-Art. 12a
-Art. 13
-Art. 13
-Art. 13 al. 1
-Art. 13 al. 1, g
-Art. 13 al. 1, i
-Art. 13 al. 1, k
-Art. 13 al. 1, l
 
+12.05.2010
+20.01.2016
+29.11.2017
+15.11.2006
+12.05.2010
+20.01.2016
+08.06.2016
 29.11.2017
 12.05.2010
 20.01.2016
@@ -2092,6 +2171,8 @@ Art. 13 al. 1, l
 19.02.2014
 29.11.2017
 21.11.2018
+23.10.2019
+23.10.2019
 15.11.2006
 29.11.2017
 19.02.2014
@@ -2101,17 +2182,15 @@ Art. 13 al. 1, l
 19.02.2014
 19.02.2014
 19.02.2014
-19.02.2014
-29.11.2017
-02.07.2008
-29.11.2017
-02.07.2008
-03.11.2004
-03.11.2004
-12.05.2010
-12.05.2010
 
 Entrée en vigueur
+01.08.2010
+01.03.2016
+01.06.2018
+01.01.2007
+01.08.2010
+01.03.2016
+01.08.2016
 01.06.2018
 01.08.2010
 01.03.2016
@@ -2138,6 +2217,8 @@ Entrée en vigueur
 01.03.2014
 01.06.2018
 01.01.2019
+01.01.2020
+01.01.2020
 01.01.2007
 01.06.2018
 01.06.2014
@@ -2147,20 +2228,18 @@ Entrée en vigueur
 01.03.2014
 01.03.2014
 01.03.2014
-01.03.2014
-01.06.2018
-01.08.2008
-01.06.2018
-01.08.2008
-01.01.2005
-01.01.2005
-01.08.2010
-01.08.2010
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+titre modifié
 abrogé
 modifié
 modifié
@@ -2188,24 +2267,24 @@ introduit
 introduit
 modifié
 modifié
+introduit
+modifié
 abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-modifié
-introduit
-titre modifié
-titre modifié
-modifié
-modifié
-introduit
 introduit
 introduit
 
+10-41
+16-007
+17-064
+07-10
+10-41
+16-007
+16-041
 17-064
 10-41
 16-007
@@ -2232,6 +2311,8 @@ introduit
 14-28
 17-064
 18-094
+19-055
+19-055
 07-10
 17-064
 14-28
@@ -2241,26 +2322,29 @@ introduit
 14-28
 14-28
 14-28
-14-28
-17-064
-08-73
-17-064
-08-73
-04-96
-04-96
-10-41
-10-41
+
+21
 
 152.211
-
-20
 
 Elément
 
 Décision
 
+Art. 12 al. 2
+Art. 12a
+Art. 12a al. 1, u
+Art. 13
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 1, g
+Art. 13 al. 1, i
+Art. 13 al. 1, k
+Art. 13 al. 1, l
 Art. 13 al. 1, m
 Art. 13 al. 1, n
+Art. 13 al. 1, n
+Art. 13 al. 1, o
 Art. 13 al. 1, o
 Art. 13 al. 1, p
 Art. 13 al. 1, q
@@ -2281,6 +2365,7 @@ Art. 18 al. 1, b
 Art. 18 al. 1, b
 Art. 18 al. 1, c
 Art. 18 al. 1, d
+Art. 18 al. 1, d1
 Art. 18 al. 1, e
 Art. 18 al. 1, f
 Titre T1
@@ -2288,10 +2373,23 @@ Art. T1-1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
-12.05.2010
-12.05.2010
 19.02.2014
+29.11.2017
+23.10.2019
+02.07.2008
+29.11.2017
+02.07.2008
+03.11.2004
+03.11.2004
+12.05.2010
+12.05.2010
+12.05.2010
+12.05.2010
+23.10.2019
+19.02.2014
+23.10.2019
 19.02.2014
 19.02.2014
 04.11.2009
@@ -2311,6 +2409,7 @@ Annexe 1
 29.11.2017
 15.11.2006
 19.02.2014
+23.10.2019
 19.02.2014
 19.02.2014
 19.02.2014
@@ -2318,11 +2417,24 @@ Annexe 1
 19.02.2014
 20.01.2016
 29.11.2017
+23.10.2019
 
 Entrée en vigueur
-01.08.2010
-01.08.2010
 01.03.2014
+01.06.2018
+01.01.2020
+01.08.2008
+01.06.2018
+01.08.2008
+01.01.2005
+01.01.2005
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.01.2020
+01.03.2014
+01.01.2020
 01.03.2014
 01.03.2014
 01.01.2010
@@ -2342,6 +2454,7 @@ Entrée en vigueur
 01.06.2018
 01.01.2007
 01.03.2014
+01.01.2020
 01.03.2014
 01.03.2014
 01.03.2014
@@ -2349,14 +2462,27 @@ Entrée en vigueur
 01.06.2014
 01.03.2016
 01.06.2018
+01.01.2020
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
 introduit
 introduit
 introduit
+introduit
+introduit
+modifié
+introduit
+modifié
 introduit
 introduit
 modifié
@@ -2376,17 +2502,31 @@ modifié
 abrogé
 modifié
 abrogé
+introduit
 modifié
 modifié
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
-10-41
-10-41
 14-28
+17-064
+19-055
+08-73
+17-064
+08-73
+04-96
+04-96
+10-41
+10-41
+10-41
+10-41
+19-055
+14-28
+19-055
 14-28
 14-28
 09-137
@@ -2406,6 +2546,7 @@ Contenu modifié
 17-064
 07-10
 14-28
+19-055
 14-28
 14-28
 14-28
@@ -2413,21 +2554,24 @@ Contenu modifié
 14-28
 16-007
 17-064
+19-055
 
 1
 
 152.211-A1
 
 Annexe 1 à l’article 2
-(état 01.06.2018)
+(état 01.01.2020)
 
 CHANCELLERIE D’ETAT
-(CHA)
-Organigramme de la Chancellerie d’Etat
+Organigramme
 
 Chancelier ou chancelière
 
 ––– subordonnés
+
+Secrétariat à l’administration
+numérique
 
 Service du personnel
 
@@ -2450,7 +2594,7 @@ l’égalité entre la
 femme et
 l’homme
 
-(OSGDP)
+(OGDP)
 
 (OBLR)
 
