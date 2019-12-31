@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "643.12"
 title: "Verordnung über die Tiergesundheit"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/643.12/versions/83/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/643.12/versions/2848/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Tiergesundheit
 
 (VTG)
 
-vom 06.03.2001 (Stand 21.06.2011)
+vom 06.03.2001 (Stand 01.01.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -86,30 +86,11 @@ als Verordnung:[^4]
 
 <sup>2</sup> Das Register enthält insbesondere Art und Zahl der in den Betrieben gehaltenen Klauentiere, der Pferde, des Nutzgeflügels, der Speise- und der Besatzfische sowie der Honigbienen.
 
-###### Art. 11<sup>bis</sup>\* Registrierung von Hunden a) Kennzeichnung
+###### Art. 11<sup>bis</sup>\* …
 
-<sup>1</sup> Der Tierarzt meldet die mit der Kennzeichnung erhobenen Daten[^11] der Animal Identity Service AG (ANIS).
+###### Art. 11<sup>ter</sup>\* …
 
-<sup>2</sup> Der Halter eines registrierten Hundes meldet der ANIS:
-
-- a) die Änderung seiner Adresse;
-- b) Namen und Adresse eines neuen Halters;
-- c) den Tod seines Hundes.
-
-###### Art. 11<sup>ter</sup>\* b) Auskunft
-
-<sup>1</sup> Auskunft aus dem Register der ANIS erhalten:
-
-- a) das Amt für Verbraucherschutz und Veterinärwesen;
-- b) die politische Gemeinde über die Hundehaltungen in ihrer Gemeinde;
-- c) über einzelne Mikrochip-Nummern:
-  -  die Polizeiorgane;
-  -  die Tierärzte mit Praxisbewilligung;
-  -  bewilligte Tierheime.
-
-###### Art. 11<sup>quater</sup>\* c) Anerkennung
-
-<sup>1</sup> Die politische Gemeinde kann den Mikrochip als Kontrollmarke nach Art. 5 des Hundegesetzes vom 5. Dezember 1985[^12] anerkennen.
+###### Art. 11<sup>quater</sup>\* …
 
 ###### Art. 12\* Tiertransporte mit Strassenfahrzeugen
 
@@ -119,7 +100,7 @@ als Verordnung:[^4]
 
 ###### Art. 13\* Märkte, Ausstellungen und ähnliche Veranstaltungen a) Melde- und Bewilligungspflicht
 
-<sup>1</sup> Wer Märkte, Ausstellungen und ähnliche Veranstaltungen organisiert, an denen von der eidgenössischen Tierseuchengesetzgebung[^13] erfasste Tiere aus verschiedenen Betrieben zusammenkommen, meldet dies dem Amt für Verbraucherschutz und Veterinärwesen wenigstens vier Wochen vor der Veranstaltung.
+<sup>1</sup> Wer Märkte, Ausstellungen und ähnliche Veranstaltungen organisiert, an denen von der eidgenössischen Tierseuchengesetzgebung[^11] erfasste Tiere aus verschiedenen Betrieben zusammenkommen, meldet dies dem Amt für Verbraucherschutz und Veterinärwesen wenigstens vier Wochen vor der Veranstaltung.
 
 <sup>2</sup> Das Amt für Verbraucherschutz und Veterinärwesen trifft die notwendigen seuchenpolizeilichen Anordnungen und erteilt allfällige Bewilligungen.
 
@@ -141,7 +122,7 @@ als Verordnung:[^4]
 
 ###### Art. 17 Viehhandel a) Patent 1. Grundsatz
 
-<sup>1</sup> Das Patent für den Viehhandel richtet sich nach der eidgenössischen Tierseuchengesetzgebung[^14] und dem Viehhandelskonkordat vom 13. September 1943.[^15]
+<sup>1</sup> Das Patent für den Viehhandel richtet sich nach der eidgenössischen Tierseuchengesetzgebung[^12] und dem Viehhandelskonkordat vom 13. September 1943.[^13]
 
 <sup>2</sup> Das Patent für den Grossviehhandel berechtigt zum Handel mit Kleinvieh.
 
@@ -169,7 +150,7 @@ als Verordnung:[^4]
 
 ###### Art. 21 Entsorgung von tierischen Abfällen a) Grundsatz
 
-<sup>1</sup> Tierische Abfälle nach der eidgenössischen Tierseuchengesetzgebung[^16] sind einer Tierkörperbeseitigungsanlage zuzuführen. Die Zuführung wird nicht entschädigt.
+<sup>1</sup> Tierische Abfälle nach der eidgenössischen Tierseuchengesetzgebung[^14] sind einer Tierkörperbeseitigungsanlage zuzuführen. Die Zuführung wird nicht entschädigt.
 
 <sup>2</sup> Die schriftliche Vereinbarung zum Nachweis der langfristig gesicherten Entsorgung der tierischen Abfälle ist alle fünf Jahre zu erneuern.
 
@@ -177,7 +158,7 @@ als Verordnung:[^4]
 
 <sup>1</sup> Die Regierung kann die politische Gemeinde verpflichten, sich an der Errichtung einer gemeinsamen Sammelstelle für tierische Abfälle zu beteiligen oder eine Sammelstelle für tierische Abfälle mitzubenützen.
 
-<sup>2</sup> Bei Neu- und Umbau einer Sammelstelle für tierische Abfälle sind die Pläne dem Amt für Verbraucherschutz und Veterinärwesen vor Baubeginn einzureichen. Dieses prüft und genehmigt die Pläne nach der eidgenössischen Tierseuchengesetzgebung[^17] und stellt sicher, dass auch Tierkörper von Grosstieren zwischengelagert werden können. Das baupolizeiliche Verfahren bleibt vorbehalten.
+<sup>2</sup> Bei Neu- und Umbau einer Sammelstelle für tierische Abfälle sind die Pläne dem Amt für Verbraucherschutz und Veterinärwesen vor Baubeginn einzureichen. Dieses prüft und genehmigt die Pläne nach der eidgenössischen Tierseuchengesetzgebung[^15] und stellt sicher, dass auch Tierkörper von Grosstieren zwischengelagert werden können. Das baupolizeiliche Verfahren bleibt vorbehalten.
 
 ###### Art. 23 c) Sammeldienst
 
@@ -203,9 +184,9 @@ als Verordnung:[^4]
 
 ###### Art. 26 Entschädigung nach Bundesrecht a) Höhe
 
-<sup>1</sup> Die Entschädigung für Tierverluste richtet sich nach der eidgenössischen Tierseuchengesetzgebung[^18]. Sie entspricht 90 Prozent der rechtskräftig festgesetzten Schätzungssumme, wenigstens aber dem vollen Verwertungserlös.
+<sup>1</sup> Die Entschädigung für Tierverluste richtet sich nach der eidgenössischen Tierseuchengesetzgebung[^16]. Sie entspricht 90 Prozent der rechtskräftig festgesetzten Schätzungssumme, wenigstens aber dem vollen Verwertungserlös.
 
-<sup>2</sup> Sie wird unter den Voraussetzungen von Art. 34 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966[^19] herabgesetzt oder nicht geleistet.
+<sup>2</sup> Sie wird unter den Voraussetzungen von Art. 34 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966[^17] herabgesetzt oder nicht geleistet.
 
 ###### Art. 27\* b) Schätzung
 
@@ -240,7 +221,7 @@ als Verordnung:[^4]
 <sup>1</sup> Der Tierhalter trägt:
 
 - a) die Kosten der Vorbeugungs- oder Bekämpfungsmassnahmen bei Tierseuchen, die weder die öffentliche Gesundheit gefährden noch das öffentliche Leben beeinträchtigen. Das Gesundheitsdepartement kann in besonderen Fällen die Übernahme solcher Kosten aus der Tierseuchenkasse beschliessen; es regelt die Kostenverteilung und den Einzug der Tierhalterbeiträge;
-- b) Erwerbseinbussen einschliesslich des Nutzausfalls, unter Vorbehalt von Beiträgen nach Art. 17 Bst. c des Veterinärgesetzes vom 15. Juni 1971;[^20]
+- b) Erwerbseinbussen einschliesslich des Nutzausfalls, unter Vorbehalt von Beiträgen nach Art. 17 Bst. c des Veterinärgesetzes vom 15. Juni 1971;[^18]
 - c) Material- und Futterverluste infolge von Reinigungen und Desinfektionen;
 - d) die Entschädigung für Verrichtungen des amtlichen Tierarztes im Zusammenhang mit Import und Export von Tieren.
 
@@ -265,7 +246,7 @@ als Verordnung:[^4]
 
 ###### Art. 37 Bemessung der jährlichen Beiträge der politischen Gemeinde
 
-<sup>1</sup> Die Zahl der Einwohner einer politischen Gemeinde wird nach der ständigen Bevölkerung bemessen. Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes.[^21]
+<sup>1</sup> Die Zahl der Einwohner einer politischen Gemeinde wird nach der ständigen Bevölkerung bemessen. Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes.[^19]
 
 <sup>2</sup> Die Zahl der Grossvieheinheiten wird anhand der jährlichen Nutztierzählung ermittelt.
 
@@ -279,7 +260,7 @@ als Verordnung:[^4]
 
 ###### Art. 39 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Tierseuchenverordnung vom 21. Dezember 1971[^22] wird aufgehoben.
+<sup>1</sup> Die Tierseuchenverordnung vom 21. Dezember 1971[^20] wird aufgehoben.
 
 ###### Art. 40 Vollzugsbeginn
 
@@ -304,8 +285,11 @@ nGS 42–125
 | Art. 10 | aufgehoben | 46–90 | 21.06.2011 | *keine Angabe* |
 | Art. 11 | geändert | 46–90 | 21.06.2011 | *keine Angabe* |
 | Art. 11<sup>bis</sup> | eingefügt | 41–14 | 20.12.2005 | *keine Angabe* |
+| Art. 11<sup>bis</sup> | aufgehoben | 2019-089 | 03.12.2019 | 01.01.2020 |
 | Art. 11<sup>ter</sup> | geändert | 46–90 | 21.06.2011 | *keine Angabe* |
+| Art. 11<sup>ter</sup> | aufgehoben | 2019-089 | 03.12.2019 | 01.01.2020 |
 | Art. 11<sup>quater</sup> | eingefügt | 41–14 | 20.12.2005 | *keine Angabe* |
+| Art. 11<sup>quater</sup> | aufgehoben | 2019-089 | 03.12.2019 | 01.01.2020 |
 | Art. 12 | geändert | 46–90 | 21.06.2011 | *keine Angabe* |
 | Art. 13 | geändert | 46–90 | 21.06.2011 | *keine Angabe* |
 | Art. 15 | geändert | 46–90 | 21.06.2011 | *keine Angabe* |
@@ -360,6 +344,9 @@ nGS 42–125
 | 21.06.2011 | *keine Angabe* | Art. 33 | geändert | 46–90 |
 | 21.06.2011 | *keine Angabe* | Art. 35 | geändert | 46–90 |
 | 21.06.2011 | *keine Angabe* | Art. 38 | geändert | 46–90 |
+| 03.12.2019 | 01.01.2020 | Art. 11<sup>bis</sup> | aufgehoben | 2019-089 |
+| 03.12.2019 | 01.01.2020 | Art. 11<sup>ter</sup> | aufgehoben | 2019-089 |
+| 03.12.2019 | 01.01.2020 | Art. 11<sup>quater</sup> | aufgehoben | 2019-089 |
 
 [^1]: sGS 643.1.
 [^2]: SR 916.4.
@@ -371,15 +358,13 @@ nGS 42–125
 [^8]: SR 916.4.
 [^9]: SR 916.4.
 [^10]: SR 916.4.
-[^11]: Art. 16 der eidg Tierseuchenverordnung vom 27. Juni 1995, SR 916.401.
-[^12]: sGS 456.1.
-[^13]: SR 916.4.
+[^11]: SR 916.4.
+[^12]: SR 916.4.
+[^13]: sGS 641.31.
 [^14]: SR 916.4.
-[^15]: sGS 641.31.
+[^15]: SR 916.4.
 [^16]: SR 916.4.
-[^17]: SR 916.4.
-[^18]: SR 916.4.
-[^19]: SR 916.40.
-[^20]: sGS 643.1.
-[^21]: Bundesstatistikgesetz vom 9. Oktober 1992, SR 431.01, und Anhang 1 der eidgV über die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni 1993, SR 431.012.1.
-[^22]: nGS 22–29 (sGS 643.12).
+[^17]: SR 916.40.
+[^18]: sGS 643.1.
+[^19]: Bundesstatistikgesetz vom 9. Oktober 1992, SR 431.01, und Anhang 1 der eidgV über die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni 1993, SR 431.012.1.
+[^20]: nGS 22–29 (sGS 643.12).
