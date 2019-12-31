@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/410.1-095.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/410.1-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22181"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -78,7 +78,7 @@ Die für das Bildungswesen zuständige Direktion setzt den Schuljahresbeginn fü
 
 <sup>1</sup> Das Bildungswesen gliedert sich in die Volksschulstufe, die Sekundarstufe II und die Tertiärstufe.
 
-<sup>2</sup> Die Volksschulstufe besteht aus der Grundstufe, der Primarstufe und der Sekundarstufe I. Die Sekundarstufe I umfasst die letzten drei Jahre der obligatorischen Schulpflicht, die in der Volksschule oder in den Mittelschulen erfüllt werden.
+<sup>2</sup> Die Volksschulstufe besteht aus der Kindergartenstufe, der Primarstufe und der Sekundarstufe I. Die Sekundarstufe I umfasst die letzten drei Jahre der obligatorischen Schulpflicht, die in der Volksschule oder in den Mittelschulen erfüllt werden.[^9]
 
 <sup>3</sup> Die Sekundarstufe II besteht aus der beruflichen Grundbildung und der Ausbildung in den Mittelschulen nach der obligatorischen Schulpflicht.
 
@@ -102,7 +102,7 @@ Die für das Bildungswesen zuständige Direktion setzt den Schuljahresbeginn fü
 
 # 4. Teil: Versuche
 
-###### § 11[^9] Allgemeines
+###### § 11[^10] Allgemeines
 
 <sup>1</sup> Der Regierungsrat kann zur Beschaffung von Entscheidungsgrundlagen für die Weiterentwicklung des Bildungswesens Versuche anordnen.
 
@@ -110,7 +110,7 @@ Die für das Bildungswesen zuständige Direktion setzt den Schuljahresbeginn fü
 
 <sup>3</sup> Der Kanton kann Versuche an nichtstaatlichen Schulen unterstützen.
 
-###### § 12[^9] Drittmittel
+###### § 12[^10] Drittmittel
 
 Die Unterstützung von Versuchen durch Dritte ist zulässig, soweit diese keinen Einfluss auf Ziele, Gegenstand und Durchführung nehmen können und ihr Ansehen und ihre Geschäftstätigkeit mit dem Bildungszweck vereinbar sind.
 
@@ -122,9 +122,17 @@ Die Unterstützung von Versuchen durch Dritte ist zulässig, soweit diese keinen
 
 An Bildungseinrichtungen, die in anderen Gesetzen nicht geregelt sind, können Leistungen nach §§ 14 und 15 ausgerichtet werden.
 
-###### § 14[^3] Subventionen
+###### § 14[^9] Subventionen
 
-Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen insbesondere im Bereich der Sekundarstufe II und der Erwachsenenbildung Subventionen ausrichten.
+<sup>1</sup> Der Kanton kann Subventionen ausrichten an:
+
+- a. allgemein zugängliche Aus- und Weiterbildungseinrichtungen insbesondere im Bereich der Sekundarstufe II und der Erwachsenenbildung,
+- b. Gemeinde- und Volksschulbibliotheken,
+- c. Institutionen und Dritte, die Leistungen zugunsten des kantonalen Bibliotheksnetzes, der Sicherung der Qualität der bibliothekarischen Dienstleistungen oder der Leseförderung erbringen.
+
+<sup>2</sup> In den Fällen von Abs. 1 lit. b und c betragen die Subventionen bis zu zwei Dritteln der anrechenbaren Kosten.
+
+<sup>3</sup> Die Subventionen können in Form von Pauschalen ausgerichtet werden.
 
 ###### § 15[^3] Kostenanteile
 
@@ -138,7 +146,7 @@ Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen i
 
 ###### § 16 Zweck
 
-<sup>1</sup> Der Kanton unterstützt auszubildende Personen mit Beiträgen, sofern diese Personen aufgrund ihrer finanziellen Verhältnisse, insbesondere unter Berücksichtigung der zumutbaren Eigen- und Fremdleistungen, nicht für die anerkannten Ausbildungs- und Lebenshaltungskosten aufkommen können.[^10]
+<sup>1</sup> Der Kanton unterstützt auszubildende Personen mit Beiträgen, sofern diese Personen aufgrund ihrer finanziellen Verhältnisse, insbesondere unter Berücksichtigung der zumutbaren Eigen- und Fremdleistungen, nicht für die anerkannten Ausbildungs- und Lebenshaltungskosten aufkommen können.[^11]
 
 <sup>2</sup> Die Beiträge werden für die Ausbildung auf den Sekundarstufen sowie bis zu einem ersten ordentlichen Abschluss auf der Tertiärstufe als Stipendien ausgerichtet.
 
@@ -160,7 +168,7 @@ Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen i
 
 <sup>2</sup> In besonderen Fällen können auch Ausbildungsbeiträge für den Besuch anderer Schulen nach Abschluss der Volksschule gewährt werden.
 
-###### § 19[^11] Ausrichtung der Beiträge
+###### § 19[^12] Ausrichtung der Beiträge
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion entscheidet über die Ausrichtung und Rückforderung von Ausbildungsbeiträgen.
 
@@ -176,11 +184,11 @@ Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen i
 
 # 6. Teil: Bildungsrat
 
-###### § 20[^12] Stellung
+###### § 20[^13] Stellung
 
 Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben. Die Bestimmungen über die Geschäftsordnung des Regierungsrates gelten sinngemäss für den Bildungsrat.
 
-###### § 21[^12] Aufgaben
+###### § 21[^13] Aufgaben
 
 <sup>1</sup> Der Bildungsrat fördert das Bildungswesen und koordiniert zwischen den Bildungsbereichen.
 
@@ -188,7 +196,7 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 <sup>3</sup> Die Entscheidungskompetenzen des Bildungsrates in den einzelnen Bildungsbereichen werden durch die weiteren das Bildungswesen betreffenden Gesetze geregelt.
 
-###### § 22[^12] Zusammensetzung
+###### § 22[^13] Zusammensetzung
 
 <sup>1</sup> Der Bildungsrat besteht aus neun Mitgliedern. Es gehören ihm an:
 
@@ -215,7 +223,7 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 <sup>2</sup> Sie berät wesentliche Fragen des zürcherischen Bildungswesens und stellt Anträge an die Behörden. Sie nominiert die Vertretungen im Bildungsrat sowie in den bildungsrätlichen Kommissionen.
 
-<sup>3</sup> Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.[^13]
+<sup>3</sup> Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.[^14]
 
 # 8. Teil: Schlussbestimmungen
 
@@ -223,39 +231,40 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
 
-- a. [^14] das Unterrichtsgesetz vom 23. Dezember 1859,
-- b. [^9] das Gesetz über Schulversuche vom 7. September 1975.
+- a. [^15] das Unterrichtsgesetz vom 23. Dezember 1859,
+- b. [^10] das Gesetz über Schulversuche vom 7. September 1975.
 
 ###### § 26 Änderungen bisherigen Rechts
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^15], 9
-- b. Das Mittelschulgesetz vom 13. Juni 1999: . . .[^15], 6 , 10
-- c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . .[^15], 7 , 10
-- d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .[^15], 5
-- e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999: . . .[^15], 5
-- f. Das Fachhochschulgesetz vom 27. September 1998: . . .[^15], 9
-- g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . .<sup>2, 8,</sup>[^16][^9][^14]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^16][^13]
+- b. Das Mittelschulgesetz vom 13. Juni 1999: . . .[^16][^17][^18]
+- c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . . 2, 7,[^18]
+- d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .[^16], 5
+- e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999: . . .[^16], 5
+- f. Das Fachhochschulgesetz vom 27. September 1998: . . .[^16][^13]
+- g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . . 2, 8,[^18]
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^2]: OS 58,.
+[^2]: OS 58, 3.
 [^3]: In Kraft seit 1. Oktober 2004 (OS 59, 290).
 [^4]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71, 115; ABl 2016-04-15).
 [^5]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71, 115; ABl 2016-04-15).
 [^6]: SR 831.10.
 [^7]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
 [^8]: LS 413.31.
-[^9]: In Kraft seit 1. Februar 2003 (OS 58,).
-[^10]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483; ABl 2015-02-20). In Kraft seit 1. Januar 2017.
-[^11]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
-[^12]: In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^13]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^14]: In Kraft seit 31. Dezember 2007 (OS 61, 220).
-[^15]: Text siehe OS 58, 3.
-[^16]: Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
-[^17]: In Kraft seit 1. Juli 2003 (OS 58, 77).
-[^18]: In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^19]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes (OS 58, 153).
-[^20]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
-[^21]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
+[^9]: Fassung gemäss G vom 15. April 2019 (OS 74, 602; ABl 2018-06-22). In Kraft seit 1. Januar 2020.
+[^10]: In Kraft seit 1. Februar 2003 (OS 58, 12).
+[^11]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483; ABl 2015-02-20). In Kraft seit 1. Januar 2017.
+[^12]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
+[^13]: In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^14]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^15]: In Kraft seit 31. Dezember 2007 (OS 61, 220).
+[^16]: Text siehe OS 58, 3.
+[^17]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes (OS 58, 153).
+[^18]: Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
+[^19]: In Kraft seit 1. Juli 2003 (OS 58, 77).
+[^20]: In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^21]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
+[^22]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
