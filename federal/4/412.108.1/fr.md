@@ -5,485 +5,330 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Ordonnance du 15 septembre 2017 sur les systèmes d'information dans le domaine de la formation professionnelle et des hautes écoles (OSFPrHE)"
 short: "OSFPrHE"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-574-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
 412.108.1
-Ordonnance
-sur les systèmes d’information dans le domaine
-de la formation professionnelle et des hautes écoles
+
+Ordonnance<br>sur les systèmes d’information dans le domaine de la formation professionnelle et des hautes écoles
+
 (OSFPrHE)
-du 15 septembre 2017 (Etat le 1er janvier 2018)
+
+du 15 septembre 2017 (Etat le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 56b, al. 3, 65, al. 1, et 68, al. 1, de la loi fédérale du 13 décembre 2002
-sur la formation professionnelle (LFPr)1,
-vu l’art. 67 de la loi du 30 septembre 2011 sur l’encouragement et la coordination
-des hautes écoles (LEHE)2,
+
+vu les art. 56*b,* al. 3, 65, al. 1, et 68, al. 1, de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^1], <br>vu l’art. 67 de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^2], <br>vu l’art. 10 de la loi fédérale du 19 juin 1987 concernant l’attribution de bourses à des étudiants et artistes étrangers en Suisse<sup>[^3]</sup>,[^4]
+
 arrête:
 
-Section 1
+# Section 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-1 La présente ordonnance régit le traitement des données dans les systèmes d’infor-
+<sup>1</sup>
 
-mation suivants du Secrétariat d’Etat à la formation, à la recherche et à l’innovation
-(SEFRI):
-a.
+La présente ordonnance régit le traitement des données dans les systèmes d’information suivants du Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI):
 
-le système d’information selon l’art. 56b LFPr pour les subventions versées
-selon l’art. 56a LFPr aux personnes ayant suivi des cours préparatoires aux
-examens professionnels fédéraux et aux examens professionnels fédéraux
-supérieurs (cours préparatoires);
+- a. le système d’information selon l’art. 56*b* LFPr pour les subventions versées selon l’art. 56*a* LFPr aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (cours préparatoires);
+- b. le système d’information pour la liste des cours préparatoires visée à l’art. 66*g* de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^5] (liste des cours préparatoires);
+- c. le système d’information pour la reconnaissance des diplômes et des certificats étrangers (application spécialisée Reconnaissance des diplômes);
+- d. le système d’information pour la liste des titres protégés de la formation professionnelle initiale et de la formation professionnelle supérieure (liste des professions) visée à l’art. 38, al. 1, OFPr;
+- e.[^6] le système d’information pour les bourses attribuées à des chercheurs et artistes étrangers en Suisse.
 
-b.
+<sup>2</sup> Les systèmes d’information mentionnés à l’al. 1, let. a à d, sont des sous-systèmes du système central «BerufsbildungsCompetenz-Center (BeCC)».[^7]
 
-le système d’information pour la liste des cours préparatoires visée à
-l’art. 66g de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)3 (liste des cours préparatoires);
+# Section 2 Système d’information pour les subventions versées aux personnes ayant suivi des cours préparatoires
 
-c.
-
-le système d’information pour la reconnaissance des diplômes et des certificats étrangers (application spécialisée Reconnaissance des diplômes);
-
-d.
-
-le système d’information pour la liste des titres protégés de la formation professionnelle initiale et de la formation professionnelle supérieure (liste des
-professions) visée à l’art. 38, al. 1, OFPr.
-
-2 Les systèmes d’information mentionnés à l’al. 1 sont des sous-systèmes du sys-
-
-tème central «BerufsbildungsCompetenz-Center (BeCC)».
-
-RO 2017 5215
-1
-RS 412.10
-2
-RS 414.20
-3
-RS 412.101
-
-1
-
-412.108.1
-
-Formation professionnelle
-
-Section 2
-Système d’information pour les subventions versées aux personnes
-ayant suivi des cours préparatoires
-Art. 2
-
-But
+###### Art. 2 But
 
 Le SEFRI gère un système d’information pour:
-a.
 
-contrôler le versement des subventions aux personnes ayant suivi des cours
-préparatoires (art. 56a LFPr);
+- a. contrôler le versement des subventions aux personnes ayant suivi des cours préparatoires (art. 56*a*LFPr);
+- b. établir et analyser des statistiques sur le versement de subventions au sens de la let. a.
 
-b.
-
-établir et analyser des statistiques sur le versement de subventions au sens de
-la let. a.
-
-Art. 3
-
-Données
+###### Art. 3 Données
 
 Le système d’information traite les données suivantes:
 
-4
+- a.
+  données personnelles:
+  - 1. nom, prénom,
+  - 2. adresse, domicile fiscal, adresse électronique et numéro de téléphone,
+  - 3. date de naissance, sexe et lieu d’origine,
+  - 4. numéro AVS,
+  - 5. diplômes,
+  - 6. nombre d’années d’expérience professionnelle dans le domaine correspondant,
+  - 7. coordonnées bancaires;
+- b.
+  données sur les cours préparatoires:
+  - 1. cours fréquentés avec indication du numéro de cours,
+  - 2. prestataires;
+- c.
+  documents liés à la demande:
+  - 1. décision concernant la réussite ou l’échec à l’examen qui a été passé (art. 66*b*, let. d, OFPr[^8]),
+  - 2. attestation de paiement des frais de cours pris en considération (art. 66*b*, let. c, OFPr),
+  - 3. attestation du domicile fiscal en Suisse (art. 66*c*, let. a, OFPr),
+  - 4.
+    pour les demandes de subventions partielles au sens de l’art. 66*d* OFPr:
+    - – taxation fiscale de l’impôt fédéral direct du requérant au sens de l’art. 66*d*, al. 1, let. e, OFPr
+    - – engagement au sens de l’art. 66*d*, al. 1, let. b, OFPr;
+- d. décision de subventionnement.
 
-2
-
-a.
-
-données personnelles:
-1. nom, prénom,
-2. adresse, domicile fiscal, adresse électronique et numéro de téléphone,
-3. date de naissance, sexe et lieu d’origine,
-4. numéro AVS,
-5. diplômes,
-6. nombre d’années d’expérience professionnelle dans le domaine correspondant,
-7. coordonnées bancaires;
-
-b.
-
-données sur les cours préparatoires:
-1. cours fréquentés avec indication du numéro de cours,
-2. prestataires;
-
-c.
-
-documents liés à la demande:
-1. décision concernant la réussite ou l’échec à l’examen qui a été passé
-(art. 66b, let. d, OFPr4),
-2. attestation de paiement des frais de cours pris en considération
-(art. 66b, let. c, OFPr),
-3. attestation du domicile fiscal en Suisse (art. 66c, let. a, OFPr),
-4. pour les demandes de subventions partielles au sens de l’art. 66d OFPr:
-– taxation fiscale de l’impôt fédéral direct du requérant au sens de
-l’art. 66d, al. 1, let. e, OFPr
-– engagement au sens de l’art. 66d, al. 1, let. b, OFPr;
-
-d.
-
-décision de subventionnement.
-
-RS 412.101
-
-Systèmes d’information dans le domaine
-de la formation professionnelle et des hautes écoles. O
-
-Art. 4
-
-412.108.1
-
-Traitement des données
+###### Art. 4 Traitement des données
 
 Les données du système d’information sont traitées par:
-a.
 
-les personnes ayant suivi des cours préparatoires et qui recourent au système
-de déclaration accessible sur la plateforme internet du SEFRI pour saisir les
-données mentionnées à l’art. 3, let. a, b et c;
+- a. les personnes ayant suivi des cours préparatoires et qui recourent au système de déclaration accessible sur la plateforme internet du SEFRI pour saisir les données mentionnées à l’art. 3, let. a, b et c;
+- b. les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes.
 
-b.
+###### Art. 5 Transmission des données à d’autres services
 
-les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes.
+Les données du système d’information mentionnées ci-après peuvent être transmises aux services suivants:
 
-Art. 5
+- a. l’Office fédéral de la statistique: date de naissance, sexe, numéro AVS, domicile fiscal, adresse électronique, diplômes, nombre d’années d’expérience professionnelle dans le domaine correspondant, cours fréquentés avec indication du numéro de cours, prestataires, frais de cours pris en considération, examen passé, octroi des subventions avant ou après l’admission à l’examen, montant des subventions allouées;
+- b. les autorités fiscales cantonales: nom, prénom, adresse, date de naissance, numéro AVS, domicile fiscal et lieu d’origine des personnes ayant suivi des cours préparatoires ainsi que le montant des subventions allouées.
 
-Transmission des données à d’autres services
+###### Art. 6 Conservation
 
-Les données du système d’information mentionnées ci-après peuvent être transmises
-aux services suivants:
-a.
+<sup>1</sup> La décision concernant la réussite ou l’échec à l’examen, la décision de subventionnement et le numéro AVS sont conservés durant 25 ans à des fins de contrôle de la limite supérieure des frais de cours pris en considération mentionnée à l’art. 66*f*, al. 2, OFPr[^9].
 
-l’Office fédéral de la statistique: date de naissance, sexe, numéro AVS, domicile fiscal, adresse électronique, diplômes, nombre d’années d’expérience
-professionnelle dans le domaine correspondant, cours fréquentés avec indication du numéro de cours, prestataires, frais de cours pris en considération,
-examen passé, octroi des subventions avant ou après l’admission à l’examen,
-montant des subventions allouées;
+<sup>2</sup> Les autres données sont rendues anonymes ou effacées dix ans après le versement de la subvention. Les dispositions de la législation relative à l’archivage sont réservées.
 
-b.
+# Section 3 Système d’information pour la liste des cours préparatoires
 
-les autorités fiscales cantonales: nom, prénom, adresse, date de naissance,
-numéro AVS, domicile fiscal et lieu d’origine des personnes ayant suivi des
-cours préparatoires ainsi que le montant des subventions allouées.
+###### Art. 7 But
 
-Art. 6
+Le SEFRI gère un système d’information pour la liste des cours préparatoires visée à l’art. 66*g* OFPr[^10].
 
-Conservation
+###### Art. 8 Données
 
-1 La décision concernant la réussite ou l’échec à l’examen, la décision de subven-
+Le système d’information traite les données des prestataires de cours préparatoires mentionnées ci-après:
 
-tionnement et le numéro AVS sont conservés durant 25 ans à des fins de contrôle de
-la limite supérieure des frais de cours pris en considération mentionnée à l’art. 66f,
-al. 2, OFPr5.
-2 Les autres données sont rendues anonymes ou effacées dix ans après le versement
+- a. nom, adresse, personne de contact, adresse électronique, site internet;
+- b. preuve du siège en Suisse;
+- c. numéro d’entreprise (numéro d’identification des entreprises IDE) ou numéro du registre du commerce;
+- d. offre de cours préparatoires;
+- e. conditions générales;
+- f. décision prononçant l’inscription d’un cours sur la liste, le retrait d’un cours de la liste ou la suspension d’un prestataire.
 
-de la subvention. Les dispositions de la législation relative à l’archivage sont réservées.
-
-5
-
-RS 412.101
-
-3
-
-412.108.1
-
-Formation professionnelle
-
-Section 3
-Système d’information pour la liste des cours préparatoires
-Art. 7
-
-But
-
-Le SEFRI gère un système d’information pour la liste des cours préparatoires visée à
-l’art. 66g OFPr6.
-Art. 8
-
-Données
-
-Le système d’information traite les données des prestataires de cours préparatoires
-mentionnées ci-après:
-a.
-
-nom, adresse, personne de contact, adresse électronique, site internet;
-
-b.
-
-preuve du siège en Suisse;
-
-c.
-
-numéro d’entreprise (numéro d’identification des entreprises IDE) ou numéro du registre du commerce;
-
-d.
-
-offre de cours préparatoires;
-
-e.
-
-conditions générales;
-
-f.
-
-décision prononçant l’inscription d’un cours sur la liste, le retrait d’un cours
-de la liste ou la suspension d’un prestataire.
-
-Art. 9
-
-Traitement des données
+###### Art. 9 Traitement des données
 
 Les données du système d’information sont traitées par:
-a.
 
-les prestataires de cours préparatoires qui recourent au système de déclaration accessible sur la plateforme internet du SEFRI pour saisir et actualiser
-les données mentionnées à l’art. 8, let. a à d, et confirmer chaque année les
-cours qui sont reconduits;
+- a. les prestataires de cours préparatoires qui recourent au système de déclaration accessible sur la plateforme internet du SEFRI pour saisir et actualiser les données mentionnées à l’art. 8, let. a à d, et confirmer chaque année les cours qui sont reconduits;
+- b. les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes.
 
-b.
+###### Art. 10 Transmission des données à d’autres services de la Confédération
 
-les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes.
+Le nom, l’adresse et le numéro d’entreprise (numéro d’identification des entreprises IDE) ou le numéro du registre du commerce des prestataires, ainsi que les données relatives aux cours préparatoires qu’ils ont fournies, peuvent être transmis à l’Office fédéral de la statistique.
 
-Art. 10
+###### Art. 11 Conservation
 
-Transmission des données à d’autres services de la Confédération
+Les données sont conservées durant 25 ans à des fins d’assurance de la qualité et d’évaluation historique des cours dispensés en Suisse pour préparer à un examen fédéral et elles sont ensuite effacées. Les dispositions de la législation relative à l’archivage sont réservées.
 
-Le nom, l’adresse et le numéro d’entreprise (numéro d’identification des entreprises
-IDE) ou le numéro du registre du commerce des prestataires, ainsi que les données
-relatives aux cours préparatoires qu’ils ont fournies, peuvent être transmis à l’Office
-fédéral de la statistique.
-Art. 11
+# Section 4 Système d’information pour l’application spécialisée Reconnaissance des diplômes
 
-Conservation
-
-Les données sont conservées durant 25 ans à des fins d’assurance de la qualité et
-d’évaluation historique des cours dispensés en Suisse pour préparer à un examen
-fédéral et elles sont ensuite effacées. Les dispositions de la législation relative à
-l’archivage sont réservées.
-6
-
-4
-
-RS 412.101
-
-Systèmes d’information dans le domaine
-de la formation professionnelle et des hautes écoles. O
-
-412.108.1
-
-Section 4
-Système d’information pour l’application spécialisée Reconnaissance
-des diplômes
-Art. 12
-
-But
+###### Art. 12 But
 
 Le SEFRI gère un système d’information pour:
-a.
 
-traiter les demandes de reconnaissance ou d’attestation de niveau des
-diplômes et des certificats étrangers en vertu des dispositions suivantes:
-1. annexe III de l’Accord du 21 juin 1999 entre la Confédération suisse,
-d’une part, et la Communauté européenne et ses Etats membres, d’autre
-part, sur la libre circulation des personnes7,
-2. annexe K, appendice 3, de la Convention du 4 janvier 1960 instituant
-l’Association Européenne de Libre-Echange (AELE)8,
-3. art. 68, al. 1, LFPr, dans le domaine de la formation professionnelle,
-4. art. 70, al. 1, LEHE, dans le domaine des hautes écoles pour l’exercice
-d’une profession réglementée;
+- a.
+  traiter les demandes de reconnaissance ou d’attestation de niveau des diplômes et des certificats étrangers en vertu des dispositions suivantes:
+  - 1. annexe III de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^11],
+  - 2. annexe K, appendice 3, de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Échange (AELE)[^12],
+  - 3. art. 68, al. 1, LFPr, dans le domaine de la formation professionnelle,
+  - 4.[^13] art. 70 LEHE, dans le domaine des hautes écoles;
+- b. établir et analyser des statistiques sur les activités mentionnées à la let. a.
 
-b.
-
-établir et analyser des statistiques sur les activités mentionnées à la let. a.
-
-Art. 13
-
-Données
+###### Art. 13 Données
 
 Le système d’information traite les données suivantes:
 
-7
-8
+- a.
+  données personnelles:
+  - 1. titre, nom, prénom, nom de naissance,
+  - 2. adresse, domicile, adresse électronique, numéro de téléphone, case postale,
+  - 3. date de naissance, lieu d’origine, nationalité,
+  - 4. langue maternelle, connaissances linguistiques,
+  - 5. cursus scolaire et professionnel;
+- b.
+  documents liés à la demande:
+  - 1. titres/diplômes/qualifications et écoles/institutions de formation,
+  - 2. copie du permis de séjour, copie du passeport,
+  - 3. justifications d’emploidélivrées par les anciens employeurs;
+- c. noms et adresses des anciens employeurs;
+- d. décision de reconnaissance, décision de reconnaissance assortie de mesures compensatoires, recommandation de reconnaissance, attestation de niveau.
 
-a.
-
-données personnelles:
-1. titre, nom, prénom, nom de naissance,
-2. adresse, domicile, adresse électronique, numéro de téléphone, case postale,
-3. date de naissance, lieu d’origine, nationalité,
-4. langue maternelle, connaissances linguistiques,
-5. cursus scolaire et professionnel;
-
-b.
-
-documents liés à la demande:
-1. titres/diplômes/qualifications et écoles/institutions de formation,
-2. copie du permis de séjour, copie du passeport,
-3. justifications d’emploidélivrées par les anciens employeurs;
-
-c.
-
-noms et adresses des anciens employeurs;
-
-d.
-
-décision de reconnaissance, décision de reconnaissance assortie de mesures
-compensatoires, recommandation de reconnaissance, attestation de niveau.
-
-RS 0.142.112.681
-RS 0.632.31
-
-5
-
-412.108.1
-Art. 14
-
-Formation professionnelle
-
-Traitement des données
+###### Art. 14 Traitement des données
 
 Les données du système d’information sont traitées par:
-a.
 
-les requérants qui recourent au système de déclaration accessible sur la plateforme internet du SEFRI pour saisir et actualiser les données mentionnées
-à l’art. 13;
+- a. les requérants qui recourent au système de déclaration accessible sur la plateforme internet du SEFRI pour saisir et actualiser les données mentionnées à l’art. 13;
+- b. les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes;
+- c. les collaborateurs de la Conférence des recteurs des hautes écoles suisses qui traitent les demandes déposées par les titulaires d’un diplôme d’une haute école en vue de l’exercice de professions non réglementées;
+- d.[^14] les collaborateurs de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) qui traitent les demandes de reconnaissance pour les diplômes étrangers d’enseignement, de pédagogie spécialisée, de logopédie et de psychomotricité.
 
-b.
+###### Art. 15 Conservation
 
-les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes;
+<sup>1</sup> La décision positive du SEFRI est conservée durant 50 ans pour permettre l’établissement d’un duplicata à l’intention du requérant.
 
-c.
+<sup>2</sup> Les autres données liées à la demande sont rendues anonymes ou effacées 15 ans après la décision. Les dispositions de la législation relative à l’archivage sont réservées.
 
-les collaborateurs de la Conférence des recteurs des hautes écoles suisses qui
-traitent les demandes déposées par les titulaires d’un diplôme d’une haute
-école en vue de l’exercice de professions non réglementées.
+# Section 5 Système d’information pour la liste des professions
 
-Art. 15
+###### Art. 16 But
 
-Conservation
+Le SEFRI gère un système d’information pour la liste des professions visée à l’art. 38, al. 1, OFPr[^15].
 
-1 La
-
-décision positive du SEFRI est conservée durant 50 ans pour permettre
-l’établissement d’un duplicata à l’intention du requérant.
-
-2 Les autres données liées à la demande sont rendues anonymes ou effacées 15 ans
-
-après la décision. Les dispositions de la législation relative à l’archivage sont réservées.
-
-Section 5
-
-Système d’information pour la liste des professions
-
-Art. 16
-
-But
-
-Le SEFRI gère un système d’information pour la liste des professions visée à
-l’art. 38, al. 1, OFPr9.
-Art. 17
-
-Données
+###### Art. 17 Données
 
 Le système d’information traite les données suivantes:
-a.
 
-titre avec indication du numéro de la profession;
+- a. titre avec indication du numéro de la profession;
+- b.
+  données sur les partenaires de la formation professionnelle en lien avec un titre:
+  - 1. nom,
+  - 2. adresse, numéro de téléphone, adresse électronique, adresse internet.
 
-b.
+###### Art. 18 Traitement des données
 
-données sur les partenaires de la formation professionnelle en lien avec un
-titre:
-1. nom,
-2. adresse, numéro de téléphone, adresse électronique, adresse internet.
+Les données du système d’informations sont traitées par les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes.
 
-Art. 18
+###### Art. 19 Conservation
 
-Traitement des données
+Les données sont utilisées pour la gestion et l’évaluation historique des professions en Suisse et ne sont pas effacées.
 
-Les données du système d’informations sont traitées par les collaborateurs du SEFRI
-chargés des tâches d’exécution correspondantes.
+# Section 5a[^16] Système d’information pour les bourses attribuées à des chercheurs <br>et artistes étrangers en Suisse
 
-9
+###### Art. 19a But
 
-6
+Le SEFRI gère un système d’information pour:
 
-RS 412.101
+- a. enregistrer les demandes d’octroi ou de prolongation de bourses en faveur de chercheurs et artistes étrangers au sens de la loi fédérale du 19 juin 1987 concernant l’attribution de bourses à des étudiants et artistes étrangers en Suisse, procéder à l’examen et à l’évaluation de ces demandes et statuer sur ces demandes;
+- b. gérer les bourses;
+- c. établir et analyser des statistiques sur les activités mentionnées aux let. a et b.
 
-Systèmes d’information dans le domaine
-de la formation professionnelle et des hautes écoles. O
+###### Art. 19b Données
 
-Art. 19
+<sup>1</sup>
 
-412.108.1
+Le système d’information traite les données relatives:
 
-Conservation
+- a. au requérant;
+- b. au professeur chargé de l’encadrement dans le pays d’origine (personne de référence);
+- c. au professeur chargé de l’encadrement en Suisse;
+- d. au projet de recherche ou au travail artistique;
+- e. à l’évaluation de la demande.
 
-Les données sont utilisées pour la gestion et l’évaluation historique des professions
-en Suisse et ne sont pas effacées.
+<sup>2</sup>
 
-Section 6
+Concernant le requérant, le système d’information traite les données suivantes:
 
-Dispositions communes
+- a.
+  données personnelles:
+  - 1. nom, prénom, titre académique, photographie, numéro de passeport, état civil, nombre d’enfants, employeur,
+  - 2. adresse, domicile, adresse électronique, numéro de téléphone, personne de contact, caisse-maladie,
+  - 3. sexe, date de naissance, nationalité,
+  - 4. langue maternelle, connaissances linguistiques,
+  - 5. parcours scolaire et professionnel, diplômes, séjours de recherche, séjours à l’étranger, autres contributions à la formation,
+  - 6. projets d’avenir;
+- b.
+  documents:
+  - 1. copies des certificats et diplômes,
+  - 2. lettre de motivation,
+  - 3. lettre de soutien de la personne de référence: informations sur la personnalité et les compétences du requérant, description du domaine de recherche et de son importance pour la haute école ou description du travail artistique et de son importance pour la carrière de l’artiste,
+  - 4. projet de recherche pour les demandes émanant de chercheurs ou travail artistique pour les demandes émanant d’artistes,
+  - 5.
+    évaluation et commentaires de l’expert:
+    - – pour les chercheurs: concernant la qualité scientifique, l’originalité, la méthodologie et la faisabilité du projet, de même que l’adéquation de l’institut du domaine des hautes écoles choisi par le requérant
+    - – pour les artistes: concernant l’originalité, le potentiel et la qualité du travail artistique,
+  - 6. commentaires de la représentation diplomatique suisse correspondante dans le réseau extérieur du DFAE.
 
-Art. 20
+<sup>3</sup>
 
-Droits des personnes concernées
+Concernant le professeur chargé de l’encadrement en Suisse, le système d’information traite les données suivantes:
 
-Les droits des personnes concernées, notamment le droit d’accès et le droit à la
-rectification ou à la destruction de données, sont régis par la loi fédérale du 19 juin
-1992 sur la protection des données10 et ses dispositions d’exécution.
-Art. 21
+- a. nom, prénom, titre académique, adresse électronique;
+- b. employeur, adresse.
 
-Sécurité des données
+<sup>4</sup>
 
-1 La sécurité des données et la sécurité informatique sont régies par la loi fédérale du
+Concernant la personne de référence, le système d’information traite les données suivantes:
 
-19 juin 1992 sur la protection des données11 et ses dispositions d’exécution, par
-l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale12 et par les directives du Conseil fédéral du 1er juillet 2015 concernant la sécurité informatique dans l’administration fédérale13.
-2 Le SEFRI édicte un concept de rôles et d’accès dans lequel il définit son organisa-
+- a. nom, prénom, titre académique, adresse électronique;
+- b. employeur, adresse;
+- c. lien avec le requérant.
 
-tion interne, les procédures de traitement des données et de contrôle, et les mesures
-de sécurité.
-3 Il veille à ce que les dispositions régissant la sécurité informatique du système
+###### Art. 19c Traitement des données
 
-soient intégrées dans les conventions de prestations conclues avec des tiers.
-Art. 22
+Les données du système d’information sont traitées par:
 
-Octroi des droits d’accès individuels
+- a. les requérants qui recourent au système de déclaration accessible sur la plateforme internet du SEFRI pour saisir et actualiser les données relatives à leur demande au sens de l’art. 19*b*;
+- b. les collaborateurs des représentations diplomatiques suisses du réseau extérieur du DFAE chargés des tâches d’exécution correspondantes;
+- c. les collaborateurs de l’Office fédéral de la culture chargés des tâches d’exécution correspondantes qui recourent au système d’évaluation en ligne pour examiner les demandes en vue de l’octroi ou de la prolongation d’une bourse artistique;
+- d. les membres de la Commission fédérale des bourses pour étudiants étrangers chargés de l’examen, de l’évaluation et de la sélection des demandes de bourse qui recourent au système d’évaluation en ligne;
+- e. les collaborateurs des hautes écoles suisses chargés des tâches d’exécution correspondantes;
+- f. les collaborateurs du SEFRI chargés des tâches d’exécution correspondantes.
 
-Les droits d’accès individuels sont octroyés conformément au concept de rôles et
-d’accès.
+###### Art. 19d Transmission des données à d’autres services
 
-Section 7
+Les données suivantes concernant les requérants peuvent être transmises aux offices cantonaux des migrations concernés si les boursiers ont déposé une demande de permis de séjour:
 
-Entrée en vigueur
+- a. nom, prénom, titre académique, numéro de passeport, état civil, nombre d’enfants;
+- b. adresse, domicile, adresse électronique;
+- c. sexe, date de naissance, nationalité;
+- d. langue maternelle.
 
-Art. 23
-La présente ordonnance entre en vigueur le 1er janvier 2018.
+###### Art. 19e Conservation
 
-10
-11
-12
-13
+<sup>1</sup> La décision positive du SEFRI est conservée durant 50 ans pour permettre l’établissement d’un duplicata à l’intention du requérant.
 
-RS 235.1
-RS 235.1
-RS 172.010.58
-FF 2015 5313
+<sup>2</sup> Les autres données sont rendues anonymes ou effacées 15 ans après la décision. Les dispositions de la législation relative à l’archivage sont réservées.
 
-7
+# Section 6 Dispositions communes
 
-412.108.1
+###### Art. 20 Droits des personnes concernées
 
-8
+Les droits des personnes concernées, notamment le droit d’accès et le droit à la rectification ou à la destruction de données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^17] et ses dispositions d’exécution.
 
-Formation professionnelle
+###### Art. 21 Sécurité des données
+
+<sup>1</sup> La sécurité des données et la sécurité informatique sont régies par la loi fédérale du 19 juin 1992 sur la protection des données[^18] et ses dispositions d’exécution, par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^19] et par les directives du Conseil fédéral du 1<sup>er</sup> juillet 2015 concernant la sécurité informatique dans l’administration fédérale[^20].
+
+<sup>2</sup> Le SEFRI édicte un concept de rôles et d’accès dans lequel il définit son organisation interne, les procédures de traitement des données et de contrôle, et les mesures de sécurité.
+
+<sup>3</sup> Il veille à ce que les dispositions régissant la sécurité informatique du système soient intégrées dans les conventions de prestations conclues avec des tiers.
+
+###### Art. 22 Octroi des droits d’accès individuels
+
+Les droits d’accès individuels sont octroyés conformément au concept de rôles et d’accès.
+
+# Section 7 Entrée en vigueur
+
+###### Art. 23
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
+
+[^1]: RS 412.10
+[^2]: RS 414.20
+[^3]: RS 416.2
+[^4]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
+[^5]: RS 412.101
+[^6]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
+[^8]: RS 412.101
+[^9]: RS 412.101
+[^10]: RS 412.101
+[^11]: RS 0.142.112.681
+[^12]: RS 0.632.31
+[^13]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
+[^14]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
+[^15]: RS 412.101
+[^16]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
+[^17]: RS 235.1
+[^18]: RS 235.1
+[^19]: RS 172.010.58
+[^20]: FF 2015 5313

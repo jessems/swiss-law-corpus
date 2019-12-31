@@ -5,453 +5,330 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Verordnung vom 15. September 2017 über die Informationssysteme im Berufsbildungs- und im Hochschulbereich (IBH-V)"
 short: "IBH-V"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-574-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Informationssysteme
-im Berufsbildungs- und im Hochschulbereich
-
 412.108.1
+
+Verordnung<br>über die Informationssysteme <br>im Berufsbildungs- und im Hochschulbereich
 
 (IBH-V)
-vom 15. September 2017 (Stand am 1. Januar 2018)
+
+vom 15. September 2017 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 56b Absatz 3, 65 Absatz 1 und 68 Absatz 1
-des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG)
-und auf Artikel 67 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. September 20112 (HFKG),
+
+gestützt auf die Artikel 56*b* Absatz 3, 65 Absatz 1 und 68 Absatz 1 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), <br>auf Artikel 67 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September 2011[^2] (HFKG) und <br>auf Artikel 10 des Bundesgesetzes vom 19. Juni 1987[^3] über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz,[^4]
+
 verordnet:
 
-1. Abschnitt: Gegenstand
-Art. 1
-1 Diese Verordnung regelt die Bearbeitung von Daten in den folgenden Informati-
+# 1. Abschnitt: Gegenstand
 
-onssystemen des Staatssekretariats für Bildung, Forschung und Innnovation (SBFI):
-a.
+###### Art. 1
 
-Informationssystem gemäss Artikel 56b BBG für Beiträge nach Artikel 56a
-BBG an Absolventinnen und Absolventen von Kursen, die auf eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen vorbereiten (vorbereitende Kurse);
+<sup>1</sup>
 
-b.
+Diese Verordnung regelt die Bearbeitung von Daten in den folgenden Informationssystemen des Staatssekretariats für Bildung, Forschung und Innnovation (SBFI):
 
-Informationssystem für die Liste der vorbereitenden Kurse nach Artikel 66g
-der Berufsbildungsverordnung vom 19. November 20033 (BBV) (Liste der
-vorbereitenden Kurse);
+- a. Informationssystem gemäss Artikel 56*b* BBG für Beiträge nach Artikel 56*a* BBG an Absolventinnen und Absolventen von Kursen, die auf eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen vorbereiten (vorbereitende Kurse);
+- b. Informationssystem für die Liste der vorbereitenden Kurse nach Artikel 66*g* der Berufsbildungsverordnung vom 19. November 2003[^5] (BBV) (Liste der vorbereitenden Kurse);
+- c. Informationssystem für die Anerkennung ausländischer Diplome und Ausweise (Fachanwendung Diplomanerkennung);
+- d. Informationssystem für das Verzeichnis der geschützten Titel der beruflichen Grundbildung und der höheren Berufsbildung (Berufsverzeichnis) nach Artikel 38 Absatz 1 BBV;
+- e.[^6] Informationssystem für Stipendien an ausländische Forschende und Kunstschaffende in der Schweiz.
 
-c.
+<sup>2</sup> Die Informationssysteme gemäss Absatz 1 Buchstaben a–d sind Subsysteme des zentralen Systems «BerufsbildungsCompetenz-Center (BeCC)».[^7]
 
-Informationssystem für die Anerkennung ausländischer Diplome und Ausweise (Fachanwendung Diplomanerkennung);
+# 2. Abschnitt: Informationssystem für Beiträge an Absolventinnen und Absolventen von vorbereitenden Kursen
 
-d.
-
-Informationssystem für das Verzeichnis der geschützten Titel der beruflichen Grundbildung und der höheren Berufsbildung (Berufsverzeichnis)
-nach Artikel 38 Absatz 1 BBV.
-
-2 Die Informationssysteme gemäss Absatz 1 sind Subsysteme des zentralen Systems
-
-«BerufsbildungsCompetenz-Center (BeCC)».
-
-AS 2017 5215
-1
-SR 412.10
-2
-SR 414.20
-3
-SR 412.101
-
-1
-
-412.108.1
-
-Berufsbildung
-
-2. Abschnitt:
-Informationssystem für Beiträge an Absolventinnen und Absolventen
-von vorbereitenden Kursen
-Art. 2
-
-Zweck
+###### Art. 2 Zweck
 
 Das SBFI führt ein Informationssystem:
-a.
 
-zur Kontrolle der Zahlung von Beiträgen nach Artikel 56a BBG an Absolventinnen und Absolventen von vorbereitenden Kursen;
+- a. zur Kontrolle der Zahlung von Beiträgen nach Artikel 56*a* BBG an Absolventinnen und Absolventen von vorbereitenden Kursen;
+- b. zur Erstellung und Auswertung von Statistiken über die Zahlung von Beiträgen nach Buchstabe a.
 
-b.
-
-zur Erstellung und Auswertung von Statistiken über die Zahlung von Beiträgen nach Buchstabe a.
-
-Art. 3
-
-Daten
+###### Art. 3 Daten
 
 Im Informationssystem werden folgende Daten bearbeitet:
 
-4
+- a.
+  Angaben zur Person:
+  - 1. Name, Vorname,
+  - 2. Wohnadresse, steuerlicher Wohnsitz, E-Mail-Adresse und Telefonnummer,
+  - 3. Geburtsdatum, Geschlecht und Heimatort,
+  - 4. AHV-Nummer,
+  - 5. Bildungsabschlüsse,
+  - 6. Anzahl Jahre einschlägige Berufserfahrung,
+  - 7. Bankverbindung;
+- b.
+  Angaben zu den vorbereitenden Kursen:
+  - 1. besuchte Kurse mit Kursnummer,
+  - 2. Anbieter;
+- c.
+  Dokumente zum Gesuch:
+  - 1. Verfügung über das Bestehen oder Nichtbestehen der absolvierten Prüfung gemäss Artikel 66*b* Buchstabe d BBV[^8],
+  - 2. Bestätigung der von der Absolventin oder dem Absolventen bezahlten anrechenbaren Kursgebühren gemäss Artikel 66*b* Buchstabe c BBV,
+  - 3. Bestätigung des steuerlichen Wohnsitzes in der Schweiz gemäss Artikel 66*c* Buchstabe a BBV,
+  - 4.
+    bei Anträgen auf Teilbeiträge gemäss Artikel 66*d* BBV:
+    - – Steuerveranlagung der direkten Bundessteuer der Antragstellerin oder des Antragstellers gemäss Artikel 66*d* Absatz 1 Buchstabe e BBV,
+    - – Verpflichtung gemäss Artikel 66*d* Absatz 1 Buchstabe b BBV;
+- d. Subventionsentscheid.
 
-2
-
-a.
-
-Angaben zur Person:
-1. Name, Vorname,
-2. Wohnadresse, steuerlicher Wohnsitz, E-Mail-Adresse und Telefonnummer,
-3. Geburtsdatum, Geschlecht und Heimatort,
-4. AHV-Nummer,
-5. Bildungsabschlüsse,
-6. Anzahl Jahre einschlägige Berufserfahrung,
-7. Bankverbindung;
-
-b.
-
-Angaben zu den vorbereitenden Kursen:
-1. besuchte Kurse mit Kursnummer,
-2. Anbieter;
-
-c.
-
-Dokumente zum Gesuch:
-1. Verfügung über das Bestehen oder Nichtbestehen der absolvierten Prüfung gemäss Artikel 66b Buchstabe d BBV4,
-2. Bestätigung der von der Absolventin oder dem Absolventen bezahlten
-anrechenbaren Kursgebühren gemäss Artikel 66b Buchstabe c BBV,
-3. Bestätigung des steuerlichen Wohnsitzes in der Schweiz gemäss Artikel 66c Buchstabe a BBV,
-4. bei Anträgen auf Teilbeiträge gemäss Artikel 66d BBV:
-– Steuerveranlagung der direkten Bundessteuer der Antragstellerin
-oder des Antragstellers gemäss Artikel 66d Absatz 1 Buchstabe e
-BBV,
-– Verpflichtung gemäss Artikel 66d Absatz 1 Buchstabe b BBV;
-
-d.
-
-Subventionsentscheid.
-
-SR 412.101
-
-Informationssysteme im Berufsbildungs- und im Hochschulbereich. V
-
-Art. 4
-
-412.108.1
-
-Datenbearbeitung
+###### Art. 4 Datenbearbeitung
 
 Die Daten im Informationssystem werden bearbeitet durch:
-a.
 
-die Absolventinnen und Absolventen von vorbereitenden Kursen über das
-Online-Meldesystem auf der Internetplattform des SBFI: zur Erfassung der
-Daten gemäss Artikel 3 Buchstabe a, b und c;
+- a. die Absolventinnen und Absolventen von vorbereitenden Kursen über das Online-Meldesystem auf der Internetplattform des SBFI: zur Erfassung der Daten gemäss Artikel 3 Buchstabe a, b und c;
+- b. die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter des SBFI.
 
-b.
-
-die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und
-Mitarbeiter des SBFI.
-
-Art. 5
-
-Weitergabe der Daten an andere Behörden
+###### Art. 5 Weitergabe der Daten an andere Behörden
 
 Den folgenden Behörden dürfen die nachstehenden Daten aus dem Informationssystem weitergegeben werden:
-a.
 
-dem Bundesamt für Statistik: Geburtsdatum, Geschlecht, AHV-Nummer,
-steuerlicher Wohnsitz, E-Mail-Adresse, Bildungsabschlüsse, Anzahl Jahre
-einschlägige Berufserfahrung, besuchte Kurse mit Kursnummer, Anbieter,
-anrechenbare Kursgebühr, absolvierte Prüfung, Beitragsgewährung vor oder
-nach Prüfungsantritt, Höhe der gewährten Beiträge.
+- a. dem Bundesamt für Statistik: Geburtsdatum, Geschlecht, AHV-Nummer, steuerlicher Wohnsitz, E-Mail-Adresse, Bildungsabschlüsse, Anzahl Jahre einschlägige Berufserfahrung, besuchte Kurse mit Kursnummer, Anbieter, anrechenbare Kursgebühr, absolvierte Prüfung, Beitragsgewährung vor oder nach Prüfungsantritt, Höhe der gewährten Beiträge.
+- b. den kantonalen Steuerbehörden: Name, Vorname, Adresse, Geburtsdatum, AHV-Nummer, steuerlicher Wohnsitz und Heimatort der Absolventinnen und Absolventen sowie Höhe der gewährten Beiträge.
 
-b.
+###### Art. 6 Aufbewahrung
 
-den kantonalen Steuerbehörden: Name, Vorname, Adresse, Geburtsdatum,
-AHV-Nummer, steuerlicher Wohnsitz und Heimatort der Absolventinnen
-und Absolventen sowie Höhe der gewährten Beiträge.
+<sup>1</sup> Die Verfügung über das Bestehen oder Nichtbestehen der Prüfung, der Subventionsentscheid und die AHV-Nummer werden zur Kontrolle der Ausschöpfung der Obergrenze der anrechenbaren Kursgebühren gemäss Artikel 66*f* Absatz 2 BBV[^9] 25 Jahre aufbewahrt.
 
-Art. 6
+<sup>2</sup> Die restlichen Daten werden 10 Jahre nach erfolgter Auszahlung anonymisiert oder gelöscht. Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung.
 
-Aufbewahrung
+# 3. Abschnitt: Informationssystem für die Liste der vorbereitenden Kurse
 
-1 Die Verfügung über das Bestehen oder Nichtbestehen der Prüfung, der Subven-
+###### Art. 7 Zweck
 
-tionsentscheid und die AHV-Nummer werden zur Kontrolle der Ausschöpfung der
-Obergrenze der anrechenbaren Kursgebühren gemäss Artikel 66f Absatz 2 BBV5
-25 Jahre aufbewahrt.
-2 Die restlichen Daten werden 10 Jahre nach erfolgter Auszahlung anonymisiert oder
+Das SBFI führt ein Informationssystem für die Liste der vorbereitenden Kurse gemäss Artikel 66*g*BBV[^10].
 
-gelöscht. Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung.
+###### Art. 8 Daten
 
-3. Abschnitt:
-Informationssystem für die Liste der vorbereitenden Kurse
-Art. 7
+Im Informationssystem werden folgende Daten der Anbieter vorbereitender Kurse bearbeitet:
 
-Zweck
+- a. Name, Adresse, Kontaktperson, E-Mail-Adresse, Homepage;
+- b. Nachweis des Sitzes in der Schweiz;
+- c. Firmennummer (Unternehmensidentifikationsnummer UID) oder Handelsregisternummer;
+- d. angebotene vorbereitende Kurse;
+- e. allgemeine Geschäftsbedingungen;
+- f. Entscheid über die Aufnahme eines Kurses in die Liste, die Streichung eines Kurses aus der Liste oder die Sperre eines Anbieters.
 
-Das SBFI führt ein Informationssystem für die Liste der vorbereitenden Kurse
-gemäss Artikel 66g BBV6.
-
-5
-6
-
-SR 412.101
-SR 412.101
-
-3
-
-412.108.1
-Art. 8
-
-Berufsbildung
-
-Daten
-
-Im Informationssystem werden folgende Daten der Anbieter vorbereitender Kurse
-bearbeitet:
-a.
-
-Name, Adresse, Kontaktperson, E-Mail-Adresse, Homepage;
-
-b.
-
-Nachweis des Sitzes in der Schweiz;
-
-c.
-
-Firmennummer (Unternehmensidentifikationsnummer UID) oder Handelsregisternummer;
-
-d.
-
-angebotene vorbereitende Kurse;
-
-e.
-
-allgemeine Geschäftsbedingungen;
-
-f.
-
-Entscheid über die Aufnahme eines Kurses in die Liste, die Streichung eines
-Kurses aus der Liste oder die Sperre eines Anbieters.
-
-Art. 9
-
-Datenbearbeitung
+###### Art. 9 Datenbearbeitung
 
 Die Daten im Informationssystem werden bearbeitet durch:
-a.
 
-die Anbieter von vorbereitenden Kursen über das Online-Meldesystem auf
-der Internetplattform des SBFI: zur Erfassung und Nachführung der Daten
-gemäss Artikel 8 Buchstabe a–d und zur jährlichen Bestätigung der Kurse,
-die fortgeführt werden sollen;
+- a. die Anbieter von vorbereitenden Kursen über das Online-Meldesystem auf der Internetplattform des SBFI: zur Erfassung und Nachführung der Daten gemäss Artikel 8 Buchstabe a–d und zur jährlichen Bestätigung der Kurse, die fortgeführt werden sollen;
+- b. die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter des SBFI.
 
-b.
+###### Art. 10 Weitergabe der Daten an andere Bundesstellen
 
-die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und
-Mitarbeiter des SBFI.
+Dem Bundesamt für Statistik dürfen Name, Adresse, Firmen-Nummer (Unternehmensidentifikationsnummer UID) oder Handelsregisternummer der Anbieter sowie deren Angaben zu den vorbereitenden Kursen weitergegeben werden.
 
-Art. 10
+###### Art. 11 Aufbewahrung
 
-Weitergabe der Daten an andere Bundesstellen
+Die Daten werden zur Qualitätssicherung der auf eine eidgenössische Prüfung vorbereitenden Kurse in der Schweiz sowie zur deren historischer Betrachtung 25 Jahre aufbewahrt und danach gelöscht. Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung.
 
-Dem Bundesamt für Statistik dürfen Name, Adresse, Firmen-Nummer (Unternehmensidentifikationsnummer UID) oder Handelsregisternummer der Anbieter sowie
-deren Angaben zu den vorbereitenden Kursen weitergegeben werden.
-Art. 11
+# 4. Abschnitt: Informationssystem für die Fachanwendung Diplomanerkennung
 
-Aufbewahrung
-
-Die Daten werden zur Qualitätssicherung der auf eine eidgenössische Prüfung
-vorbereitenden Kurse in der Schweiz sowie zur deren historischer Betrachtung 25
-Jahre aufbewahrt und danach gelöscht. Vorbehalten bleiben die Bestimmungen der
-Archivierungsgesetzgebung.
-
-4
-
-Informationssysteme im Berufsbildungs- und im Hochschulbereich. V
-
-412.108.1
-
-4. Abschnitt:
-Informationssystem für die Fachanwendung Diplomanerkennung
-Art. 12
-
-Zweck
+###### Art. 12 Zweck
 
 Das SBFI führt ein Informationssystem:
-a.
 
-zur Abwicklung von Gesuchen um Anerkennungen oder Niveaubestätigungen ausländischer Diplome und Ausweise nach den folgenden Bestimmungen:
-1. Anhang III des Abkommens vom 21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit,
-2. Anhang K Anlage 3 des Übereinkommens vom 4. Januar 19608 zur Errichtung der Europäischen Freihandelsassoziation (EFTA),
-3. Artikel 68 Absatz 1 BBG im Berufsbildungsbereich,
-4. Artikel 70 Absatz 1 HFKG im Hochschulbereich für die Ausübung eines reglementierten Berufs;
+- a.
+  zur Abwicklung von Gesuchen um Anerkennungen oder Niveaubestätigungen ausländischer Diplome und Ausweise nach den folgenden Bestimmungen:
+  - 1. Anhang III des Abkommens vom 21. Juni 1999[^11] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit,
+  - 2. Anhang K Anlage 3 des Übereinkommens vom 4. Januar 1960[^12] zur Errichtung der Europäischen Freihandelsassoziation (EFTA),
+  - 3. Artikel 68 Absatz 1 BBG im Berufsbildungsbereich,
+  - 4.[^13] Artikel 70 HFKG im Hochschulbereich;
+- b. zur Erstellung und Auswertung von Statistiken über Tätigkeiten nach Buchstabe a.
 
-b.
-
-zur Erstellung und Auswertung von Statistiken über Tätigkeiten nach Buchstabe a.
-
-Art. 13
-
-Daten
+###### Art. 13 Daten
 
 Im Informationssystem werden folgende Daten bearbeitet:
 
-7
-8
+- a.
+  Angaben zur Person:
+  - 1. Anrede, Name, Vorname, Geburtsname,
+  - 2. Adresse, Wohnsitz, E-Mail-Adresse, Telefonnummer, Postfach,
+  - 3. Geburtsdatum, Heimatort, Nationalität,
+  - 4. Muttersprache, Sprachkenntnisse,
+  - 5. schulischer und beruflicher Werdegang;
+- b.
+  Dokumente zum Gesuch:
+  - 1. Abschlüsse/Diplome/Qualifikationen sowie Schulen/Ausbildungsstellen,
+  - 2. Kopie der Aufenthaltsbewilligung, Kopie des Passes,
+  - 3. Tätigkeitsnachweise der vormaligen Arbeitgeber;
+- c. Name und Adresse der vormaligen Arbeitgeber;
+- d. Anerkennungsentscheid, Anerkennungsentscheid mit Ausgleichsmassnahmen, Anerkennungsempfehlung, Niveaubestätigung.
 
-a.
-
-Angaben zur Person:
-1. Anrede, Name, Vorname, Geburtsname,
-2. Adresse, Wohnsitz, E-Mail-Adresse, Telefonnummer, Postfach,
-3. Geburtsdatum, Heimatort, Nationalität,
-4. Muttersprache, Sprachkenntnisse,
-5. schulischer und beruflicher Werdegang;
-
-b.
-
-Dokumente zum Gesuch:
-1. Abschlüsse/Diplome/Qualifikationen sowie Schulen/Ausbildungsstellen,
-2. Kopie der Aufenthaltsbewilligung, Kopie des Passes,
-3. Tätigkeitsnachweise der vormaligen Arbeitgeber;
-
-c.
-
-Name und Adresse der vormaligen Arbeitgeber;
-
-d.
-
-Anerkennungsentscheid, Anerkennungsentscheid mit Ausgleichsmassnahmen, Anerkennungsempfehlung, Niveaubestätigung.
-
-SR 0.142.112.681
-SR 0.632.31
-
-5
-
-412.108.1
-Art. 14
-
-Berufsbildung
-
-Datenbearbeitung
+###### Art. 14 Datenbearbeitung
 
 Die Daten im Informationssystem werden bearbeitet durch:
-a.
 
-die Gesuchstellerinnen und Gesuchsteller über das Online-Meldesystem auf
-der Internetplattform des SBFI: zur Erfassung und Nachführung der Daten
-gemäss Artikel 13;
+- a. die Gesuchstellerinnen und Gesuchsteller über das Online-Meldesystem auf der Internetplattform des SBFI: zur Erfassung und Nachführung der Daten gemäss Artikel 13;
+- b. die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter des SBFI;
+- c. die Mitarbeiterinnen und Mitarbeiter der Rektorenkonferenz der schweizerischen Hochschulen, die Gesuche für die Ausübung nicht reglementierter Berufe mit Hochschulabschluss bearbeiten;
+- d.[^14] die Mitarbeiterinnen und Mitarbeiter der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), die Gesuche um Anerkennung ausländischer Lehrdiplome und Diplome in Sonderpädagogik, Logopädie und Psychomotoriktherapie bearbeiten.
 
-b.
+###### Art. 15 Aufbewahrung
 
-die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und
-Mitarbeiter des SBFI;
+<sup>1</sup> Der positive Entscheid des SBFI wird für die Erstellung eines Duplikats für den Gesuchsteller oder die Gesuchstellerin 50 Jahre aufbewahrt.
 
-c.
+<sup>2</sup> Die übrigen Gesuchsdaten werden 15 Jahre nach dem Entscheid anonymisiert oder gelöscht. Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung.
 
-die Mitarbeiterinnen und Mitarbeiter der Rektorenkonferenz der schweizerischen Hochschulen, die Gesuche für die Ausübung nicht reglementierter Berufe mit Hochschulabschluss bearbeiten.
+# 5. Abschnitt: Informationssystem für das Berufsverzeichnis
 
-Art. 15
+###### Art. 16 Zweck
 
-Aufbewahrung
+Das SBFI betreibt ein Informationssystem für das Berufsverzeichnis nach Artikel 38 Absatz 1 BBV[^15].
 
-1 Der positive Entscheid des SBFI wird für die Erstellung eines Duplikats für den
-
-Gesuchsteller oder die Gesuchstellerin 50 Jahre aufbewahrt.
-2 Die übrigen Gesuchsdaten werden 15 Jahre nach dem Entscheid anonymisiert oder
-
-gelöscht. Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung.
-
-5. Abschnitt: Informationssystem für das Berufsverzeichnis
-Art. 16
-
-Zweck
-
-Das SBFI betreibt ein Informationssystem für das Berufsverzeichnis nach Artikel 38
-Absatz 1 BBV9.
-Art. 17
-
-Daten
+###### Art. 17 Daten
 
 Im Informationssystem werden folgende Daten bearbeitet:
-a.
 
-Titel mit der Berufsnummer;
+- a. Titel mit der Berufsnummer;
+- b.
+  Angaben zu den einem Titel zugeordneten Partner der Berufsbildung:
+  - 1. Name,
+  - 2. Adresse, Telefonnummer, E-Mail-Adresse, Internetadresse.
 
-b.
-
-Angaben zu den einem Titel zugeordneten Partner der Berufsbildung:
-1. Name,
-2. Adresse, Telefonnummer, E-Mail-Adresse, Internetadresse.
-
-Art. 18
-
-Datenbearbeitung
+###### Art. 18 Datenbearbeitung
 
 Die Daten im Informationssystem werden durch die mit entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter des SBFI bearbeitet.
-Art. 19
 
-Aufbewahrung
+###### Art. 19 Aufbewahrung
 
-Die Daten dienen der Pflege und historischen Betrachtung der Berufe in der Schweiz
-und werden nie gelöscht.
-9
+Die Daten dienen der Pflege und historischen Betrachtung der Berufe in der Schweiz und werden nie gelöscht.
 
-6
+# 5a. Abschnitt:[^16] Informationssystem für Stipendien an ausländische Forschende und Kunstschaffende in der Schweiz
 
-SR 412.101
+###### Art. 19a Zweck
 
-Informationssysteme im Berufsbildungs- und im Hochschulbereich. V
+Das SBFI führt ein Informationssystem:
 
-412.108.1
+- a. zur Eingabe von Gesuchen um Gewährung und Verlängerung von Stipendien an ausländische Forschende und Kunstschaffende nach dem Bundesgesetz vom 19. Juni 1987 über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz, zur Prüfung und Begutachtung dieser Gesuche und zum Entscheid über diese Gesuche;
+- b. zur Verwaltung der Stipendien;
+- c. zur Erstellung und Auswertung von Statistiken über die Tätigkeit nach den Buchstaben a und b.
 
-6. Abschnitt: Gemeinsame Bestimmungen
-Art. 20
+###### Art. 19b Daten
 
-Rechte der betroffenen Personen
+<sup>1</sup>
 
-Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das
-Recht auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Bundesgesetz vom 19. Juni 199210 über den Datenschutz und seinen Ausführungsbestimmungen.
-Art. 21
+Im Informationssystem werden Daten bearbeitet:
 
-Datensicherheit
+- a. zur Gesuchstellerin oder zum Gesuchsteller;
+- b. zur betreuenden Professorin oder zum betreuenden Professor im Herkunftsland (Referenzperson);
+- c. zur betreuenden Professorin oder zum betreuenden Professor in der Schweiz;
+- d. zum Forschungsprojekt oder zu den Werkproben;
+- e. zur Beurteilung des Gesuchs.
 
-1 Die Daten- und Informatiksicherheit richten sich nach dem Bundesgesetz vom
+<sup>2</sup>
 
-19. Juni 199211 über den Datenschutz und seinen Ausführungsbestimmungen, der
-Bundesinformatikverordnung vom 9. Dezember 201112 sowie den Weisungen des
-Bundesrates vom 1. Juli 201513 über die IKT-Sicherheit in der Bundesverwaltung.
-2 Das SBFI legt in einem Rollen- und Zugriffskonzept seine interne Organisation,
+Über die Gesuchstellerin und den Gesuchsteller werden folgende Daten bearbeitet:
 
-das Datenbearbeitungs- und Kontrollverfahren sowie die einzelnen Sicherheitsmassnahmen fest.
-3 Es sorgt dafür, dass die Bestimmungen über die Systemsicherheit Teil der mit
+- a.
+  Angaben zur Person:
+  - 1. Name, Vorname, akademischer Titel, Fotografie, Passnummer, Zivilstand, Anzahl Kinder, Arbeitgeber,
+  - 2. Adresse, Wohnsitz, E-Mail-Adresse, Telefonnummer, Kontaktperson, Krankenkasse,
+  - 3. Geschlecht, Geburtsdatum, Nationalität,
+  - 4. Muttersprache, Sprachkenntnisse,
+  - 5. schulischer und beruflicher Werdegang, Bildungsabschlüsse, Forschungsaufenthalte, Auslandaufenthalte, andere Ausbildungsbeiträge,
+  - 6. Zukunftspläne;
+- b.
+  Dokumente:
+  - 1. Kopien der Zeugnisse, Zertifikate und Diplome,
+  - 2. Motivationsschreiben,
+  - 3. Unterstützungsschreiben der Referenzperson, (fachliche und persönliche Beschreibung der Gesuchstellerin oder des Gesuchstellers, Beschreibung des Forschungsfelds und der Bedeutung für die Hochschule beziehungsweise Beschreibung der Werkprobe und der Bedeutung für die Laufbahn des Kunstschaffenden),
+  - 4. Forschungsprojekt bei Gesuchen um Wissenschaftsstipendien beziehungsweise Werkprobe bei Gesuchen um Kunststipendien,
+  - 5.
+    Bewertung und Kommentar der Gutachterin und des Gutachters:
+    - – bei Forschenden: betreffend die wissenschaftliche Qualität, Originalität, Methodologie und Durchführbarkeit des Projekts sowie die Eignung des gewählten Hochschulinstituts
+    - – bei Kunstschaffenden: Bewertung und Kommentar der Gutachterin und des Gutachters betreffend Originalität, Potential und Qualität der Werkproben,
+  - 6. Kommentar der entsprechenden schweizerischen diplomatischen Vertretung im EDA-Aussennetz.
 
-Dritten abgeschlossenen Leistungsvereinbarungen sind.
-Art. 22
+<sup>3</sup>
 
-Erteilung der individuellen Zugriffsberechtigung
+Über die betreuende Professorin oder den betreuenden Professor in der Schweiz werden folgende Angaben zur Person bearbeitet:
+
+- a. Name, Vorname, akademischer Titel, E-Mail-Adresse;
+- b. Arbeitgeber, Adresse.
+
+<sup>4</sup>
+
+Über die Referenzperson werden folgende Angaben zur Person bearbeitet:
+
+- a. Name, Vorname, akademischer Titel, E-Mail-Adresse;
+- b. Arbeitgeber, Adresse;
+- c. Verhältnis zur Gesuchstellerin oder zum Gesuchsteller.
+
+###### Art. 19c Datenbearbeitung
+
+Die Daten im Informationssystem werden bearbeitet durch:
+
+- a. die Gesuchstellerinnen und Gesuchsteller über das Online-Meldesystem auf der Internetplattform des SBFI zur Erfassung und Nachführung der Gesuchsdaten gemäss Artikel 19*b*;
+- b. die mit den entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter der schweizerischen diplomatischen Vertretungen im EDA-Aussennetz;
+- c. die mit den entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter des Bundesamts für Kultur zur Prüfung der Gesuche um Gewährung und Verlängerung von Kunststipendien über das Online-Begutachtungssystem;
+- d. die mit der Prüfung, Begutachtung und Auswahl von Stipendiengesuchen betrauten Mitglieder der Eidgenössischen Stipendienkommission für ausländische Studierende über das Online-Begutachtungssystem;
+- e. die mit den entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter der schweizerischen Hochschulen;
+- f. die mit den entsprechenden Vollzugsaufgaben betrauten Mitarbeiterinnen und Mitarbeiter des SBFI.
+
+###### Art. 19d Weitergabe der Daten an andere Behörden
+
+Den zuständigen kantonalen Migrationsämtern dürfen für die Gesuche um Aufenthaltsbewilligungen der Stipendiatinnen und Stipendiaten folgende Daten einer Gesuchstellerin oder eines Gesuchstellers weitergegeben werden:
+
+- a. Name, Vorname, akademischer Titel, Passnummer, Zivilstand, Anzahl Kinder;
+- b. Adresse, Wohnsitz, E-Mail-Adresse;
+- c. Geschlecht, Geburtsdatum, Nationalität;
+- d. Muttersprache.
+
+###### Art. 19e Aufbewahrung
+
+<sup>1</sup> Der positive Entscheid des SBFI wird für die Erstellung eines Duplikats für die Gesuchstellerin oder den Gesuchsteller 50 Jahre aufbewahrt.
+
+<sup>2</sup> Die übrigen Daten werden 15 Jahre nach dem Entscheid anonymisiert oder gelöscht. Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung.
+
+# 6. Abschnitt: Gemeinsame Bestimmungen
+
+###### Art. 20 Rechte der betroffenen Personen
+
+Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das Recht auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^17] über den Datenschutz und seinen Ausführungsbestimmungen.
+
+###### Art. 21 Datensicherheit
+
+<sup>1</sup> Die Daten- und Informatiksicherheit richten sich nach dem Bundesgesetz vom 19. Juni 1992[^18] über den Datenschutz und seinen Ausführungsbestimmungen, der Bundesinformatikverordnung vom 9. Dezember 2011[^19] sowie den Weisungen des Bundesrates vom 1. Juli 2015[^20] über die IKT-Sicherheit in der Bundesverwaltung.
+
+<sup>2</sup> Das SBFI legt in einem Rollen- und Zugriffskonzept seine interne Organisation, das Datenbearbeitungs- und Kontrollverfahren sowie die einzelnen Sicherheitsmassnahmen fest.
+
+<sup>3</sup> Es sorgt dafür, dass die Bestimmungen über die Systemsicherheit Teil der mit Dritten abgeschlossenen Leistungsvereinbarungen sind.
+
+###### Art. 22 Erteilung der individuellen Zugriffsberechtigung
 
 Die individuellen Zugriffsberechtigungen werden gemäss dem Rollen- und Zugriffskonzept erteilt.
 
-7. Abschnitt: Inkrafttreten
-Art. 23
+# 7. Abschnitt: Inkrafttreten
+
+###### Art. 23
+
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-10
-11
-12
-13
-
-SR 235.1
-SR 235.1
-SR 172.010.58
-BBl 2015 5795
-
-7
-
-412.108.1
-
-8
-
-Berufsbildung
+[^1]: SR 412.10
+[^2]: SR 414.20
+[^3]: SR 416.2
+[^4]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
+[^5]: SR 412.101
+[^6]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
+[^7]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
+[^8]: SR 412.101
+[^9]: SR 412.101
+[^10]: SR 412.101
+[^11]: SR 0.142.112.681
+[^12]: SR 0.632.31
+[^13]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
+[^14]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
+[^15]: SR 412.101
+[^16]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
+[^17]: SR 235.1
+[^18]: SR 235.1
+[^19]: SR 172.010.58
+[^20]: BBl 2015 5795
