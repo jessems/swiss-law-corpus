@@ -3,24 +3,24 @@ jurisdiction: "VD"
 number: "414.11"
 title: "LOI sur l'Université de Lausanne"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/98613/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/260707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19311"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.02.2011 (Actuelle)
+Entrée en vigueur dès le 01.01.2020 jusqu'au 30.06.2026 (Actuelle)
+Document généré le : 23.06.2026
 
 LOI
 sur l'Université de Lausanne
 (LUL)
-du 6 juillet 2004
 
 414.11
 
+du 6 juillet 2004
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Titre I
@@ -35,9 +35,9 @@ Art. 1
 
 Statut juridique
 
-1 L'Université de Lausanne (ci-après : l'Université) est un établissement de droit public
+1 L'Université de Lausanne (ci-après : l'Université) est un établissement de droit public autonome doté
 
-autonome doté de la personnalité morale.
+de la personnalité morale.
 
 Art. 2
 
@@ -47,8 +47,7 @@ Missions
 
 a.
 
-de transmettre les connaissances et développer la science par l'enseignement et
-la recherche;
+de transmettre les connaissances et développer la science par l'enseignement et la recherche;
 
 b.
 
@@ -68,25 +67,23 @@ de préparer aux professions nécessitant une formation académique;
 
 f.
 
-d'organiser une formation continue dans les domaines qui relèvent de sa
-compétence;
+d'organiser une formation continue dans les domaines qui relèvent de sa compétence;
 
 g.
 
-d'exercer une fonction de service en faveur de la collectivité et de stimuler le
-débat de société.
-
-1
+d'exercer une fonction de service en faveur de la collectivité et de stimuler le débat de société.
 
 Art. 3
 
 Principes scientifiques et éthiques fondamentaux
 
-1 L'Université accomplit ses missions dans le respect des principes scientifiques et
+1 L'Université accomplit ses missions dans le respect des principes scientifiques et éthiques
 
-éthiques fondamentaux.
+fondamentaux.
 
 2 Les tâches de l'Université dans la formation et la recherche impliquent :
+
+1
 
 a.
 
@@ -98,30 +95,29 @@ l'exposé objectif des différents courants de pensée;
 
 c.
 
-l'usage de méthodes critiques rigoureuses dans la discussion des opinions
-scientifiques, sociales, politiques, philosophiques ou religieuses;
+l'usage de méthodes critiques rigoureuses dans la discussion des opinions scientifiques, sociales,
+politiques, philosophiques ou religieuses;
 
 d.
 
-le respect des dispositions nationales et internationales en matière de protection
-des droits humains et de l'environnement.
+le respect des dispositions nationales et internationales en matière de protection des droits humains
+et de l'environnement.
 
-3 En outre, l'Université a pour rôle de faire prendre conscience de la responsabilité des
+3 En outre, l'Université a pour rôle de faire prendre conscience de la responsabilité des chercheurs, des
 
-chercheurs, des enseignants et des étudiants envers la société.
+enseignants et des étudiants envers la société.
 
 Art. 4
 
 Champ d'activité
 
-1 L'Université assure l'enseignement et la recherche, notamment dans les domaines
+1 L'Université assure l'enseignement et la recherche, notamment dans les domaines suivants :
 
-suivants : théologie, sciences des religions, lettres et philosophies, sciences juridiques,
-sciences sociales et politiques, sciences économiques, sciences naturelles et
-environnementales, sciences médicales.
-2 Elle veille également à ce que des enseignements transdisciplinaires soient mis en
+théologie, sciences des religions, lettres et philosophies, sciences juridiques, sciences sociales et
+politiques, sciences économiques, sciences naturelles et environnementales, sciences médicales.
+2 Elle veille également à ce que des enseignements transdisciplinaires soient mis en place, notamment
 
-place, notamment les études genre.
+les études genre.
 
 Art. 5
 
@@ -133,63 +129,55 @@ Art. 6
 
 Terminologie
 
-1 La désignation des fonctions et des titres s'applique indifféremment aux femmes et
-
-aux hommes.
+1 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
 Art. 7
 
 Collaborations 2
 
-1 L'Université s'intègre dans un espace national et international de la formation et de la
+1 L'Université s'intègre dans un espace national et international de la formation et de la recherche. A cet
 
-recherche. A cet effet, elle collabore avec les autres hautes écoles, notamment sur la
-base d'accords interuniversitaires, ainsi qu'avec d'autres institutions d'enseignement et
-de recherche.
-2 Des institutions d'enseignement ou de recherche à but non lucratif, extérieures à
+effet, elle collabore avec les autres hautes écoles, notamment sur la base d'accords interuniversitaires,
+ainsi qu'avec d'autres institutions d'enseignement et de recherche.
+2 Des institutions d'enseignement ou de recherche à but non lucratif, extérieures à l'Université, peuvent
 
-l'Université, peuvent être associées à l'Université.
+être associées à l'Université.
 
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
+3 Pour assurer sa mission dans le domaine des sciences médicales, l'Université s'associe avec le
+
+Centre hospitalier universitaire vaudois ; les modalités de cette association sont définies dans un
+règlement particulier.
+4 L'Université collabore également avec les milieux économiques et des personnes privées. Les
+
+modalités sont définies dans le règlement d'application de la présente loi (ci-après : le RLUL)[A].
+
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 2
 
-3 Pour assurer sa mission dans le domaine des sciences médicales, l'Université
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
 
-s'associe avec le Centre hospitalier universitaire vaudois ; les modalités de cette
-association sont définies dans un règlement particulier.
-4 L'Université collabore également avec les milieux économiques et des personnes
-
-privées. Les modalités sont définies dans le règlement d'application de la présente loi
-(ci-après : le RLUL) [A] .
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+2
 
 Art. 8
 
 Conseil consultatif des hautes écoles
 
-1 Le Conseil d'Etat institue un conseil consultatif des hautes écoles, dont la composition
+1 Le Conseil d'Etat institue un conseil consultatif des hautes écoles, dont la composition et les
 
-et les compétences sont fixées par un règlement particulier du Conseil d'Etat [A] .
-
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+compétences sont fixées par un règlement particulier du Conseil d'Etat.
 
 Art. 9
 
 Plan stratégique et plan d'intentions 2
 
-1 Un plan stratégique pluriannuel est établi en début de législature par le Conseil d'Etat
+1 Un plan stratégique pluriannuel est établi en début de législature par le Conseil d'Etat et la Direction
 
-et la Direction de l'Université (ci-après : la Direction) ; le Conseil d'Etat le soumet au
-Grand Conseil pour adoption.
+de l'Université (ci-après : la Direction) ; le Conseil d'Etat le soumet au Grand Conseil pour adoption.
 
-2 La Direction élabore un plan d'intentions qui servira de base au plan stratégique ; il
+2 La Direction élabore un plan d'intentions qui servira de base au plan stratégique ; il figure dans les
 
-figure dans les annexes transmises au Grand Conseil
+annexes transmises au Grand Conseil.
 
 Chapitre II
 Art. 10
@@ -198,9 +186,8 @@ Cadre de l'autonomie
 
 Règlements 2
 
-1 Le Conseil d'Etat adopte le RLUL [A] , après consultation de la Direction, lequel précise
+1 Le Conseil d'Etat adopte le RLUL[A], après consultation de la Direction, lequel précise notamment :
 
-notamment :
 a.
 
 les dispositions financières ;
@@ -217,37 +204,36 @@ d.
 
 les droits et devoirs des étudiants.
 
-2 Le Conseil de l'Université adopte le règlement interne de l'Université (ci-après : le RI) et
+2 Le Conseil de l'Université adopte le règlement interne de l'Université (ci-après : le RI) et d'autres
 
-d'autres règlements particuliers, dont notamment ceux relatifs à l'organisation générale
-des études et de la recherche et aux principes scientifiques et éthiques fondamentaux.
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-3
-
+règlements particuliers, dont notamment ceux relatifs à l'organisation générale des études et de la
+recherche et aux principes scientifiques et éthiques fondamentaux.
 3 Les facultés soumettent leurs règlements à la Direction pour adoption.
 
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 11
 
 Surveillance de l'Etat
 
-1 La gestion de l'Université est placée sous la surveillance de l'Etat, exercée par
+1 La gestion de l'Université est placée sous la surveillance de l'Etat, exercée par l'intermédiaire du
 
-l'intermédiaire du Département de la formation et de la jeunesse (ci-après : le
-département).
+Département de la formation et de la jeunesse (ci-après : le département)[B].
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 12
 
 Evaluation des activités de l'Université
 
-1 L'Université procède aux évaluations requises par les dispositions du droit fédéral. Le
+1 L'Université procède aux évaluations requises par les dispositions du droit fédéral. Le résultat de ces
 
-résultat de ces évaluations est transmis au département.
+évaluations est transmis au département.
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+3
 
 Chapitre III
 Art. 13
@@ -256,18 +242,17 @@ Communauté universitaire
 
 Communauté universitaire
 
-1 La communauté universitaire se compose du corps enseignant, du personnel
+1 La communauté universitaire se compose du corps enseignant, du personnel administratif et
 
-administratif et technique, des collaborateurs engagés sur des fonds extérieurs à l'Etat
-ainsi que des étudiants.
+technique, des collaborateurs engagés sur des fonds extérieurs à l'Etat ainsi que des étudiants.
 
 Art. 14
 
 Egalité des chances
 
-1 L'Université respecte l'égalité des chances, notamment entre hommes et femmes, à
+1 L'Université respecte l'égalité des chances, notamment entre hommes et femmes, à tous les niveaux
 
-tous les niveaux de l'Université. Elle adopte des mesures spécifiques à cet effet.
+de l'Université. Elle adopte des mesures spécifiques à cet effet.
 
 Art. 15
 
@@ -275,39 +260,32 @@ Liberté académique
 
 1 La liberté de l'enseignement et de la recherche est garantie.
 2 Le libre choix des études est garanti.
-3 L'indépendance des activités d'enseignement, de recherche et de publication est
+3 L'indépendance des activités d'enseignement, de recherche et de publication est garantie dans les
 
-garantie dans les limites des devoirs inhérents aux différentes fonctions. Elle doit être
-explicitement sauvegardée en cas d'engagements contractuels.
+limites des devoirs inhérents aux différentes fonctions. Elle doit être explicitement sauvegardée en cas
+d'engagements contractuels.
 
 Art. 16
 
-Droit de réunion 2
+Droit de réunion
 
-1 Les associations universitaires à but non-lucratif qui ont déposé leurs statuts auprès
+1 Les associations universitaires à but non-lucratif qui ont déposé leurs statuts auprès de la Direction
 
-de la Direction ont le droit de tenir des assemblées dans les locaux de l'Université.
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-4
+ont le droit de tenir des assemblées dans les locaux de l'Université.
 
 Art. 17
 
 Participation
 
-1 Les membres de la communauté universitaire participent à la gestion de l'Université. A
+1 Les membres de la communauté universitaire participent à la gestion de l'Université. A cet effet, ils
 
-cet effet, ils sont représentés au sein des organes universitaires tels que définis par la
-présente loi.
+sont représentés au sein des organes universitaires tels que définis par la présente loi.
 
 Art. 18
 
 Relève académique et formation continue
 
-1 L'Université organise la relève académique. Elle encourage la formation continue de
-
-son personnel.
+1 L'Université organise la relève académique. Elle encourage la formation continue de son personnel.
 
 Titre II
 
@@ -321,14 +299,17 @@ Art. 19
 
 Subdivisions de l'Université et des facultés
 
-1 L'Université est structurée en facultés, lesquelles sont subdivisées en unités
+1 L'Université est structurée en facultés, lesquelles sont subdivisées en unités scientifiques ou
 
-scientifiques ou administratives.
+administratives.
 
-2 Les facultés traitent de domaines d'enseignement et de recherche scientifique
+2 Les facultés traitent de domaines d'enseignement et de recherche scientifique cohérents. Elles
 
-cohérents. Elles organisent l'enseignement et la recherche dans le cadre fixé par le
-Direction et le Conseil de l'Université. Certaines unités peuvent être interfacultaires.
+organisent l'enseignement et la recherche dans le cadre fixé par le Direction et le Conseil de
+l'Université. Certaines unités peuvent être interfacultaires.
+
+4
+
 3 La Direction comprend des unités administratives.
 
 Art. 20
@@ -343,13 +324,11 @@ Art. 21
 
 Droits et obligations
 
-1 Au sein du Conseil de l'Université et des Conseils de facultés, les membres bénéficient
+1 Au sein du Conseil de l'Université et des Conseils de facultés, les membres bénéficient des mêmes
 
-des mêmes droits et sont soumis aux mêmes obligations.
+droits et sont soumis aux mêmes obligations.
 
 2 Dans les cas présentant un caractère personnel, la délibération est soumise au secret.
-
-5
 
 Chapitre II
 
@@ -363,10 +342,9 @@ Art. 22
 
 Composition de la Direction
 
-1 La Direction de l'Université se compose d'un recteur ainsi que de membres
+1 La Direction de l'Université se compose d'un recteur ainsi que de membres académiques et
 
-académiques et administratifs qui lui sont subordonnés. Ces derniers sont
-responsables de secteurs particuliers.
+administratifs qui lui sont subordonnés. Ces derniers sont responsables de secteurs particuliers.
 2 La Direction se compose de sept membres au maximum.
 
 Art. 23
@@ -375,13 +353,12 @@ Désignation et durée des fonctions
 
 1 Le recteur est désigné par le Conseil d'Etat sur proposition du Conseil de l'Université.
 2 En principe, il dispose d'une expérience académique confirmée.
-3 Les autres membres de la Direction sont désignés par le recteur; la désignation des
+3 Les autres membres de la Direction sont désignés par le recteur; la désignation des membres
 
-membres académiques est ratifiée en bloc par le Conseil de l'Université, hormis
-d'éventuelles repourvues en cours de période.
+académiques est ratifiée en bloc par le Conseil de l'Université, hormis d'éventuelles repourvues en
+cours de période.
 4 Les membres académiques constituent la majorité de la Direction.
 5 Les membres de la Direction peuvent être choisis en dehors de l'Université.
-
 6 Les membres de la Direction doivent tout leur temps à l'exercice de leur mandat.
 7 Le mandat du recteur et des membres académiques est de cinq ans, renouvelable.
 
@@ -391,18 +368,22 @@ Attributions de la Direction 2
 
 1 La Direction a notamment les attributions suivantes :
 
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+5
+
 a.
 
 définir et mettre en oeuvre la politique générale et à long terme de l'Université ;
 
 b.
 
-élaborer, en début de législature, un plan d'intentions soumisau Conseil de
-l'Université pour préavis ;
+élaborer, en début de législature, un plan d'intentions soumis au Conseil de l'Université pour préavis ;
 
-bbis sur la base du plan d'intentions, négocier le plan stratégique pluriannuel avec le
-.
-département à l'intention du Conseil d'Etat ;
+bbis. sur la base du plan d'intentions, négocier le plan stratégique pluriannuel avec le département à
+l'intention du Conseil d'Etat ;
 c.
 
 proposer au Conseil de l'Université le budget annuel pour ratification ;
@@ -410,10 +391,6 @@ proposer au Conseil de l'Université le budget annuel pour ratification ;
 d.
 
 proposer au Conseil de l'Université l'organisation de l'Université en facultés ;
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-6
 
 e.
 
@@ -425,8 +402,8 @@ f.
 
 g.
 
-créer et supprimer les unités, de sa propre initiative avec l'accord ou sur
-proposition des Conseils de facultés concernés ;
+créer et supprimer les unités, de sa propre initiative avec l'accord ou sur proposition des Conseils de
+facultés concernés ;
 
 h.
 
@@ -446,24 +423,27 @@ désigner les doyens des facultés sur proposition des Conseils de facultés ;
 
 l.
 
-négocier et conclure des accords de collaboration interuniversitaires, après
-consultation des facultés concernées ;
+négocier et conclure des accords de collaboration interuniversitaires, après consultation des
+facultés concernées ;
 
-m. émettre périodiquement un rapport sur le suivi du plan stratégique pluriannuel à
-l'intention du Conseil d'Etat ;
+m.
+
+émettre périodiquement un rapport sur le suivi du plan stratégique pluriannuel à l'intention du
+Conseil d'Etat ;
+
 n.
 
 assurer le contrôle de la gestion administrative des facultés ;
 
 o.
 
-conférer les grades universitaires et titres honorifiques, sur proposition des
-Décanats ou de sa propre initiative ;
+conférer les grades universitaires et titres honorifiques, sur proposition des Décanats ou de sa
+propre initiative ;
 
 p.
 
-approuver les règlements et la gestion des fonds figurant au bilan de l'Université
-ainsi qu'en désigner les organes ;
+approuver les règlements et la gestion des fonds figurant au bilan de l'Université ainsi qu'en désigner
+les organes ;
 
 q.
 
@@ -475,38 +455,32 @@ définir les besoins de l'Université en locaux et en infrastructures ;
 
 s.
 
-mettre sur pied les structures relatives à la valorisation des résultats de la
-recherche, élaborer des principes et directives correspondantes et veiller à leur
-application ;
+mettre sur pied les structures relatives à la valorisation des résultats de la recherche, élaborer des
+principes et directives correspondantes et veiller à leur application ;
 
 t.
 
 conclure, elle-même ou par délégation, les mandats de recherche.
 
-2 La Direction est en outre compétente pour toutes les décisions relatives au
+2 La Direction est en outre compétente pour toutes les décisions relatives au fonctionnement de
 
-fonctionnement de l'Université que la loi, le RLUL [A] , le RI ou tout autre règlement fondé
-sur la présente loi ne confient pas à un autre organe ou qu'elle n'a pas ellemême déléguées.
+l'Université que la loi, le RLUL[A], le RI ou tout autre règlement fondé sur la présente loi ne confient pas à
+un autre organe ou qu'elle n'a pas elle-même déléguées.
 3 Le Conseil d'Etat délègue à l'Université la gestion administrative de son personnel.
 
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
-(BLV 414.11.1)
-
-7
+6
 
 Art. 25
 
 Fin de mandat des membres académiques de la Direction 2
 
-1 A la fin de leur mandat, les membres académiques de la Direction peuvent bénéficier
+1 A la fin de leur mandat, les membres académiques de la Direction peuvent bénéficier d'un congé
 
-d'un congé scientifique d'un an au maximum pour favoriser leur retour dans
-l'enseignement et la recherche. Le RLUL [A] en précise les modalités.
-
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+scientifique d'un an au maximum pour favoriser leur retour dans l'enseignement et la recherche. Le
+RLUL[A] en précise les modalités.
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Section II
 Art. 26
@@ -514,9 +488,9 @@ Art. 26
 Conseil de l'Université
 Composition
 
-1 Le Conseil de l'Université est composé de représentants des corps de l'Université, qui
+1 Le Conseil de l'Université est composé de représentants des corps de l'Université, qui sont au nombre
 
-sont au nombre de :
+de :
 a.
 
 dix-huit pour le corps professoral;
@@ -533,61 +507,54 @@ d.
 
 douze pour les étudiants.
 
-2 Les membres de la Direction et les doyens assistent aux séances avec voix
-
-consultative.
+2 Les membres de la Direction et les doyens assistent aux séances avec voix consultative.
 
 Art. 27
 
 Election et durée des mandats 2
 
-1 L'élection a lieu séparément pour chaque faculté et pour chacun des corps en leur
+1 L'élection a lieu séparément pour chaque faculté et pour chacun des corps en leur sein. Une
 
-sein. Une représentation minimale des facultés est garantie. Le RLUL [A] en précise les
-modalités.
-2 La durée des mandats est de trois ans, à l'exception des étudiants pour lesquels elle
+représentation minimale des facultés est garantie. Le RLUL[A] en précise les modalités.
 
-est de deux ans.
-
+2 La durée des mandats est de trois ans, à l'exception des étudiants pour lesquels elle est de deux ans.
 3 Les mandats sont renouvelables.
 
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 28
 
 Constitution et organisation
 
-1 Le Conseil de l'Université élit son président lors de sa première séance, ouverte sous la
+1 Le Conseil de l'Université élit son président lors de sa première séance, ouverte sous la présidence du
 
-présidence du recteur. Pour le reste, il s'organise lui-même.
+recteur. Pour le reste, il s'organise lui-même.
 
 2 Sous réserve de l'article 21, les séances sont en principe publiques.
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-8
 
 Art. 29
 
 Attributions 2
 
-1 Le Conseil de l'Université est l'autorité délibérative de l'Université. Il a les attributions
+1 Le Conseil de l'Université est l'autorité délibérative de l'Université. Il a les attributions suivantes :
 
-suivantes :
+2
+
 a.
 
 proposer au Conseil d'Etat un candidat pour le poste de recteur ;
 
 b.
 
-ratifier en bloc les membres académiques de la Direction désignés par le
-recteur ;
+ratifier en bloc les membres académiques de la Direction désignés par le recteur ;
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+7
 
 c.
 
-préaviser le plan d'intentions;
+préaviser le plan d'intentions ;
 
 d.
 
@@ -607,8 +574,8 @@ adopter l'organisation de l'Université en facultés sur proposition de la Direc
 
 h.
 
-se prononcer sur la gestion de la Direction et les comptes et adopter le rapport
-annuel de suivi du plan stratégique pluriannuel de l'Université ;
+se prononcer sur la gestion de la Direction et les comptes et adopter le rapport annuel de suivi du
+plan stratégique pluriannuel de l'Université ;
 
 i.
 
@@ -618,14 +585,13 @@ j.
 
 adopter des résolutions sur toute question relative à l'Université.
 
-2 Chaque membre du Conseil de l'Université a le droit de proposition et d'interpellation
+2 Chaque membre du Conseil de l'Université a le droit de proposition et d'interpellation sur toute
 
-sur toute question relative à l'Université.
+question relative à l'Université.
 
-3 Le Conseil de l'Université désigne en son sein une commission des finances et de
+3 Le Conseil de l'Université désigne en son sein une commission des finances et de gestion. Il peut
 
-gestion. Il peut désigner d'autres commissions. Leur composition reflète celle du
-Conseil de l'Université.
+désigner d'autres commissions. Leur composition reflète celle du Conseil de l'Université.
 
 Chapitre III
 Art. 30
@@ -640,13 +606,10 @@ Principe
 Art. 31
 
 Composition
+
 a) Décanat
 
 1 Le Décanat, présidé par le doyen, est composé de trois à cinq membres.
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-9
 
 Art. 32
 
@@ -670,22 +633,25 @@ d.
 
 des étudiants qui suivent leur enseignement principal dans la faculté.
 
-2 La proportionnalité de la représentation de chaque corps est comparable à celle du
+2 La proportionnalité de la représentation de chaque corps est comparable à celle du Conseil de
 
-Conseil de l'Université.
+l'Université.
+
+8
 
 Art. 33
 
 Désignation
+
 a) membres du Décanat
 
-1 Le doyen est désigné par la Direction sur proposition du Conseil de faculté. Il est choisi
+1 Le doyen est désigné par la Direction sur proposition du Conseil de faculté. Il est choisi au sein du
 
-au sein du corps professoral de la faculté.
+corps professoral de la faculté.
 
-2 Les autres membres sont élus par le Conseil de faculté au sein du corps enseignant de
+2 Les autres membres sont élus par le Conseil de faculté au sein du corps enseignant de la faculté, sur
 
-la faculté, sur proposition du doyen.
+proposition du doyen.
 
 Art. 34
 
@@ -704,9 +670,9 @@ Art. 36
 
 Attributions
 
-1 Les attributions respectives du Décanat et du Conseil de faculté sont fixées par le
+1 Les attributions respectives du Décanat et du Conseil de faculté sont fixées par le règlement de
 
-règlement de faculté.
+faculté.
 
 Titre III
 Art. 37
@@ -714,109 +680,120 @@ Art. 37
 Finances
 Financement
 
-1 Le canton fournit à l'Université les moyens financiers nécessaires à son
+1 Le canton fournit à l'Université les moyens financiers nécessaires à son fonctionnement et à son
 
-fonctionnement et à son développement, sous la forme d'une subvention annuelle.
+développement, sous la forme d'une subvention annuelle.
 
-10
+2 Le financement de l'Université est assuré par l'apport cantonal, les subventions fédérales, les
 
-2 Le financement de l'Université est assuré par l'apport cantonal, les subventions
-
-fédérales, les contributions des autres cantons, les taxes, les contributions de tiers et
-les ressources propres.
+contributions des autres cantons, les taxes, les contributions de tiers et les ressources propres.
 
 Art. 38
 
 Subvention annuelle 2
 
-1 Le Grand Conseil, sur proposition du Conseil d'Etat, vote la subvention annuelle allouée
+1 Le Grand Conseil, sur proposition du Conseil d'Etat, vote la subvention annuelle allouée à l'Université
 
-à l'Université dans le cadre du budget de l'Etat.
+dans le cadre du budget de l'Etat.
 
-2 Le Conseil d'Etat détermine l'autorité compétente pour l'octroi, le suivi et le contrôle de
+2 Le Conseil d'Etat détermine l'autorité compétente pour l'octroi, le suivi et le contrôle de la subvention
 
-la subvention annuelle.
+annuelle.
 
-3 La subvention annuelle a pour objectif de permettre à l'Université de remplir les
+3 La subvention annuelle a pour objectif de permettre à l'Université de remplir les missions qui lui sont
 
-missions qui lui sont assignées à l'article 2 de la présente loi.
+assignées à l'article 2 de la présente loi.
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+9
 
 Art. 38a
 
 Application de la loi sur les subventions 2
 
-1 La loi du 22 février 2005 [B] (LSubv) s'applique à la subvention allouée à l'Université.
-2 Les exigences énumérées à l'article 11 LSubv, notamment les bases et modalités de
+1 La loi du 22 février 2005 sur les subventions (LSubv)[C] s'applique à la subvention allouée à
 
-calcul de la subvention ainsi que les procédures de suivi et de contrôle, sont précisées
-dans le règlement d'application des dispositions financières de la LUL.
-[B] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+l'Université.
+
+2 Les exigences énumérées à l'article 11 LSubv, notamment les bases et modalités de calcul de la
+
+subvention ainsi que les procédures de suivi et de contrôle, sont précisées dans le règlement
+d'application des dispositions financières de la LUL[D].
+[C] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+
+[D] Règlement du 06.04.2005 d'application des dispositions financières de la loi du 06.07.2007 sur
+
+l'Université de Lausanne (BLV 414.11.3)
 
 Art. 38b
 
-Gestion de la subvention 2
+Gestion de la subvention
 
-1 La subvention annuelle est gérée par l'Université, qui règle la répartition des
+1 La subvention annuelle est gérée par l'Université, qui règle la répartition des ressources entre les
 
-ressources entre les différentes facultés et les Services centraux.
+différentes facultés et les Services centraux.
 
 Art. 39
 
-…2
+…
 
 Art. 40
 
 Comptabilité, bilan et trésorerie
 
-1 L'Université établit sa propre comptabilité, comportant les comptes de
+1 L'Université établit sa propre comptabilité, comportant les comptes de fonctionnement, les comptes
 
-fonctionnement, les comptes d'investissements, le bilan et ses annexes et un tableau de
-financement. Le contenu de ces documents est précisé par un règlement. Cette
-comptabilité unique englobe l'entier des fonds de l'Université, y compris ceux mis à
-disposition de collaborateurs de l'Université par des tiers. Les fonds hors bilan ne sont
-pas autorisés.
+d'investissements, le bilan et ses annexes et un tableau de financement. Le contenu de ces documents
+est précisé par un règlement. Cette comptabilité unique englobe l'entier des fonds de l'Université, y
+compris ceux mis à disposition de collaborateurs de l'Université par des tiers. Les fonds hors bilan ne
+sont pas autorisés.
 2 L'Université est responsable de la gestion de sa trésorerie.
-3 Pour l'ensemble des opérations financières, la Direction de l'Université collabore
+3 Pour l'ensemble des opérations financières, la Direction de l'Université collabore étroitement avec les
 
-étroitement avec les responsables administratifs et financiers des facultés; elle adopte
-les directives et instructions financières internes.
+responsables administratifs et financiers des facultés; elle adopte les directives et instructions
+financières internes.
 
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
+4 Les comptes de l'Université sont approuvés par le Conseil d'Etat; ils sont annexés aux comptes de
 
-11
+l'Etat. Ils sont soumis à l'examen de la Commission des finances du Grand Conseil.
 
-4 Les comptes de l'Université sont approuvés par le Conseil d'Etat; ils sont annexés aux
+5 Le Conseil d'Etat adopte un règlement sur la gestion financière et les normes comptables de
 
-comptes de l'Etat. Ils sont soumis à l'examen de la Commission des finances du Grand
-Conseil.
-5 Le Conseil d'Etat adopte un règlement sur la gestion financière et les normes
+l'Université. Il désigne un organe de révision indépendant.
 
-comptables de l'Université. Il désigne un organe de révision indépendant.
+6 Pour le surplus, les dispositions de la loi sur les finances[E] de l'Etat s'appliquent.
 
-6 Pour le surplus, les dispositions de la loi sur les finances [C] de l'Etat s'appliquent.
-
-[C] Loi du 20.09.2005 sur les finances (BLV 610.11)
+[E] Loi du 20.09.2005 sur les finances (BLV 610.11)
 
 Art. 41
 
 Fonds de réserve et d'innovation
 
-1 La Direction crée un fonds de réserve et d'innovation destiné à soutenir des activités
+1 La Direction crée un fonds de réserve et d'innovation destiné à soutenir des activités spécifiques de
 
-spécifiques de l'Université et à compenser les dépassements et/ou la perte d'un
-exercice. Son règlement est adopté par le Conseil d'Etat.
+l'Université et à compenser les dépassements et/ou la perte d'un exercice. Son règlement est adopté
+par le Conseil d'Etat.
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+10
 
 Art. 42
 
 Reports de crédits
 
-1 La Direction et les facultés peuvent reporter d'une année à l'autre 5% au plus des
+1 La Direction et les facultés peuvent reporter d'une année à l'autre 5% au plus des crédits annuels qui
 
-crédits annuels qui leur sont alloués.
+leur sont alloués.
 
-2 A la fin de l'exercice, la part des ressources inutilisées dépassant le 5% est affectée au
+2 A la fin de l'exercice, la part des ressources inutilisées dépassant le 5% est affectée au fonds de
 
-fonds de réserve et d'innovation.
+réserve et d'innovation.
 
 Art. 43
 
@@ -824,10 +801,9 @@ Immeubles
 
 1 L'Etat met à disposition de l'Université les immeubles dont elle a besoin.
 2 L'Université en assure l'entretien courant.
-3 La construction des bâtiments destinés à l'Université ainsi que leur rénovation et
+3 La construction des bâtiments destinés à l'Université ainsi que leur rénovation et transformation
 
-transformation lourdes sont directement à la charge de l'Etat, de même que les
-amortissements liés.
+lourdes sont directement à la charge de l'Etat, de même que les amortissements liés.
 
 4 Le Conseil d'Etat peut déléguer la maîtrise de l'ouvrage à la Direction de l'Université.
 
@@ -835,11 +811,9 @@ Art. 44
 
 Infrastructures et équipements
 
-1 L'Université exploite de manière efficiente les infrastructures immobilières,
+1 L'Université exploite de manière efficiente les infrastructures immobilières, informatiques ainsi que
 
-informatiques ainsi que les équipements dont elle dispose.
-
-12
+les équipements dont elle dispose.
 
 Titre IV
 
@@ -877,76 +851,75 @@ Art. 47
 
 Cahier des charges
 
-1 Chaque collaborateur de l'Université exerce ses fonctions personnellement selon son
+1 Chaque collaborateur de l'Université exerce ses fonctions personnellement selon son cahier des
 
-cahier des charges.
+charges.
+
+11
 
 Art. 47a
 
-Activités accessoires 2
+Activités accessoires
 
-1 Les activités accessoires des membres du personnel de l'Université sont soumises à
+1 Les activités accessoires des membres du personnel de l'Université sont soumises à l'autorisation
 
-l'autorisation préalable de la Direction.
+préalable de la Direction.
 
 Art. 47b
 
-Rétrocession des revenus d'activités accessoires 2
+Rétrocession des revenus d'activités accessoires
 
-1 Les revenus d'activités accessoires sont soumis à rétrocession lorsque l'activité
+1 Les revenus d'activités accessoires sont soumis à rétrocession lorsque l'activité accessoire présente
 
-accessoire présente un lien avec l'activité principale exercée pour l'Université. La
-Direction en fixe les modalités.
+un lien avec l'activité principale exercée pour l'Université. La Direction en fixe les modalités.
 
 Art. 48
 
 Application de la loi sur le personnel de l'Etat de Vaud 2
 
-1 Le personnel de l'Université est soumis à la loi du 12 novembre 2001 sur le personnel
+1 Le personnel de l'Université est soumis à la loi du 12 novembre 2001 sur le personnel de l'Etat de
 
-de l'Etat de Vaud (Lpers) [D] , sous réserve des dispositions particulières de la présente
-loi et du RLUL [A] , à l'exception du personnel rétribué par des fonds extérieurs à l'Etat, qui
-est soumis au Code des obligations [E] .
+Vaud (Lpers)[F], sous réserve des dispositions particulières de la présente loi et du RLUL[F], à l'exception
+du personnel rétribué par des fonds extérieurs à l'Etat, qui est soumis au Code des obligations[G].
 2 Les assistants sont soumis aux dispositions réglementaires du Conseil d'Etat.
 
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-13
-
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
-[D] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[E] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[F] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[G] Code des obligations du 30 mars 1911, RS 220
 
 Art. 49
 
 Dérogations
 
-1 La Direction peut, notamment en application de l'article 14 de la présente loi, déroger
+1 La Direction peut, notamment en application de l'article 14 de la présente loi, déroger aux règles
 
-aux règles instituées en matière de taux d'activité et de durée des engagements.
+instituées en matière de taux d'activité et de durée des engagements.
 
 Art. 50
 
 Engagements conjoints
 
-1 Dans la mesure nécessaire à la coordination des procédures entre université ou
+1 Dans la mesure nécessaire à la coordination des procédures entre université ou établissement
 
-établissement d'enseignement supérieur, la Direction peut déroger aux articles 53 à 58
-de la présente loi, en vue de permettre des engagements conjoints de professeurs.
+d'enseignement supérieur, la Direction peut déroger aux articles 53 à 58 de la présente loi, en vue de
+permettre des engagements conjoints de professeurs.
 2 Le Conseil de l'Université est informé des dérogations accordées.
 
 Art. 51
 
 Commission du personnel
 
-1 L'Université instaure une commission du personnel au sens de la Lpers [D] .
-2 Les membres de la Direction ne peuvent être membres de la commission du personnel.
+1 L'Université instaure une commission du personnel au sens de la Lpers[F].
+2 Les membres de la Direction ne peuvent être membres de la commission du personnel. Ils ne
 
-Ils ne participent pas à son élection.
+participent pas à son élection.
 
-[D] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[F] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+12
 
 Chapitre II
 
@@ -964,8 +937,7 @@ Composition 2
 
 a.
 
-du corps professoral : professeurs ordinaires, professeurs associés et
-professeurs assistants;
+du corps professoral : professeurs ordinaires, professeurs associés et professeurs assistants;
 
 b.
 
@@ -978,68 +950,52 @@ maîtres d'enseignement et de recherche et maîtres assistants;
 
 assistants.
 
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
+2 Participent en outre à l'enseignement les privat-docents, les professeurs titulaires, les professeurs
 
-14
-
-2 Participent en outre à l'enseignement les privat-docents, les professeurs titulaires, les
-
-professeurs invités et les chargés de cours, dont le RLUL [A] définit les fonctions et
-précise les conditions d'engagement et de résiliation.
-
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+invités et les chargés de cours, dont le RLUL définit les fonctions et précise les conditions
+d'engagement et de résiliation.
 
 Art. 53
 
 Conditions d'engagement 2
 
-1 Les procédures et conditions d'engagement, de renouvellement et de cessation des
+1 Les procédures et conditions d'engagement, de renouvellement et de cessation des fonctions du
 
-fonctions du corps enseignant sont fixées par le RLUL [A] .
+corps enseignant sont fixées par le RLUL[A].
 
-2 Sont réservées la législation ecclésiastique [F] et la législation sur l'organisation
+2 Sont réservées la législation ecclésiastique et la législation sur l'organisation sanitaire.
 
-sanitaire [G] .
-
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
-[F] Loi du 09.01.2007 sur l'Eglise évangélique réformée du Canton de Vaud
-(BLV 180.11) et l'ensemble de la section 180
-[G] Voir loi du 29.05.1985 sur la santé publique ( BLV 800.01) et l'ensemble de la
-section BLV 800
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 54
 
 Niveau de fonction et rémunération
 
-1 Le Conseil d'Etat fixe le niveau de fonction des différentes catégories du corps
+1 Le Conseil d'Etat fixe le niveau de fonction des différentes catégories du corps enseignant et la
 
-enseignant et la rémunération y afférente.
+rémunération y afférente.
 
 Art. 55
 
 Professeur assistant avec prétitularisation conditionnelle 2
 
-1 La mise au concours d'un poste de professeur ordinaire ou associé peut être ouverte à
+1 La mise au concours d'un poste de professeur ordinaire ou associé peut être ouverte à la fonction de
 
-la fonction de professeur assistant avec prétitularisation conditionnelle.
+professeur assistant avec prétitularisation conditionnelle.
 
-2 Elle peut également être restreinte à la seule fonction de professeur assistant avec
+2 Elle peut également être restreinte à la seule fonction de professeur assistant avec prétitularisation
 
-prétitularisation conditionnelle.
+conditionnelle.
 
-3 Le RLUL [A] précise les conditions de cette procédure.
+3 Le RLUL[A] précise les conditions de cette procédure.
 
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
-(BLV 414.11.1)
+2
 
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
 
-15
+13
 
 Section II
 Art. 56
@@ -1047,135 +1003,121 @@ Art. 56
 Définition des fonctions
 Professeur ordinaire
 
-1 Le professeur ordinaire assume la responsabilité de l'enseignement et de la recherche
+1 Le professeur ordinaire assume la responsabilité de l'enseignement et de la recherche dans une
 
-dans une discipline, ainsi que les tâches d'organisation et de gestion qui y sont liées,
-quel que soit son taux d'activité.
+discipline, ainsi que les tâches d'organisation et de gestion qui y sont liées, quel que soit son taux
+d'activité.
+2 Il exerce son activité à plein temps; à sa demande et pour lui permettre d'exercer des activités
 
-2 Il exerce son activité à plein temps; à sa demande et pour lui permettre d'exercer des
-
-activités accessoires régulières, son taux d'activité peut être réduit jusqu'à 80%. Ces
-activités accessoires doivent répondre aux mêmes règles scientifiques et éthiques que
-l'activité universitaire.
+accessoires régulières, son taux d'activité peut être réduit jusqu'à 80%. Ces activités accessoires
+doivent répondre aux mêmes règles scientifiques et éthiques que l'activité universitaire.
 3 Il assure la relève académique dans son domaine d'activité.
 
 Art. 57
 
 Professeur associé
 
-1 Le professeur associé est responsable de l'enseignement et de la recherche qui lui
+1 Le professeur associé est responsable de l'enseignement et de la recherche qui lui sont confiés dans
 
-sont confiés dans le cadre d'une discipline; il participe aux tâches de gestion ou
-d'organisation qui y sont liées.
+le cadre d'une discipline; il participe aux tâches de gestion ou d'organisation qui y sont liées.
 
 Art. 58
 
 Professeur assistant
 
-1 Le professeur assistant participe pour la moitié au moins de son activité, en vue de la
+1 Le professeur assistant participe pour la moitié au moins de son activité, en vue de la relève
 
-relève académique, à l'enseignement et à la recherche dans le cadre d'une discipline.
+académique, à l'enseignement et à la recherche dans le cadre d'une discipline.
 
 Art. 59
 
 Maître d'enseignement et de recherche 2
 
-1 Le maître d'enseignement et de recherche participe à un enseignement et à la
+1 Le maître d'enseignement et de recherche participe à un enseignement et à la recherche; il collabore
 
-recherche; il collabore aux tâches d'encadrement des étudiants et des doctorants.
-2 Le RLUL [A] définit les catégories relevant de cette fonction et fixe pour chacune la part
+aux tâches d'encadrement des étudiants et des doctorants.
 
-respective de l'enseignement et de la recherche.
+2 Le RLUL[A] définit les catégories relevant de cette fonction et fixe pour chacune la part respective de
 
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
+l'enseignement et de la recherche.
 
-(BLV 414.11.1)
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 60
 
 Maître assistant
 
-1 Le maître assistant participe, en principe pour la totalité de son activité, à un
+1 Le maître assistant participe, en principe pour la totalité de son activité, à un enseignement et à la
 
-enseignement et à la recherche sous la responsabilité d'un professeur ordinaire ou
-associé.
+recherche sous la responsabilité d'un professeur ordinaire ou associé.
+
 2 En vue de la relève académique, sa charge d'enseignement est limitée.
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-16
 
 Art. 61
 
 Assistant
 
-1 L'assistant diplômé et le premier assistant secondent un professeur dans
+1 L'assistant diplômé et le premier assistant secondent un professeur dans l'enseignement et la
 
-l'enseignement et la recherche. Ils sont rattachés administrativement à une unité
-d'enseignement et de recherche.
-2 Ils consacrent une partie de leur temps d'engagement à compléter leur formation
+recherche. Ils sont rattachés administrativement à une unité d'enseignement et de recherche.
 
-universitaire et à poursuivre des recherches personnelles.
+2 Ils consacrent une partie de leur temps d'engagement à compléter leur formation universitaire et à
+
+poursuivre des recherches personnelles.
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+14
 
 Section III
 Art. 62
 
 Durée de l'engagement
-Professeur ordinaire, professeur associé et maître d'enseignement
-et de recherche 2
+Professeur ordinaire, professeur associé et maître d'enseignement et de
+recherche 2
 
-1 Le professeur ordinaire, le professeur associé et le maître d'enseignement et de
+1 Le professeur ordinaire, le professeur associé et le maître d'enseignement et de recherche sont
 
-recherche sont engagés pour une période de six ans, renouvelable.
+engagés pour une période de six ans, renouvelable.
 
-2 Les quatre premières années qui suivent l'engagement sont toutefois considérées
+2 Les quatre premières années qui suivent l'engagement sont toutefois considérées comme période
 
-comme période probatoire, durant laquelle l'engagement peut être résilié de part et
-d'autre, moyennant un avertissement donné six mois à l'avance, pour la fin de l'année
-académique.
-3 L'évaluation avant la fin de la période probatoire fait l'objet d'une procédure fixée dans
+probatoire, durant laquelle l'engagement peut être résilié de part et d'autre, moyennant un
+avertissement donné six mois à l'avance, pour la fin de l'année académique.
 
-le RLUL [A] .
+3 L'évaluation avant la fin de la période probatoire fait l'objet d'une procédure fixée dans le RLUL[A].
 
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 63
 
 Professeur assistant
 
-1 Le professeur assistant est engagé pour une période de deux ans, renouvelable deux
-
-fois.
+1 Le professeur assistant est engagé pour une période de deux ans, renouvelable deux fois.
 
 Art. 64
 
 Maître assistant 2
 
-1 Le maître assistant est engagé pour une période de deux ans, renouvelable une fois et,
+1 Le maître assistant est engagé pour une période de deux ans, renouvelable une fois et, à titre
 
-à titre exceptionnel, une seconde fois.
+exceptionnel, une seconde fois.
 
-2 Sous réserve d'une évaluation et sur proposition de la faculté, le maître assistant peut
+2 Sous réserve d'une évaluation et sur proposition de la faculté, le maître assistant peut être confirmé
 
-être confirmé au terme de son engagement à un poste de maître d'enseignement et de
-recherche. Le RLUL [A] précise les modalités de cette procédure.
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-17
+au terme de son engagement à un poste de maître d'enseignement et de recherche. Le RLUL[A] précise
+les modalités de cette procédure.
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 65
 
 Assistant
 
-1 L'assistant diplômé et le premier assistant sont engagés pour une première année,
+1 L'assistant diplômé et le premier assistant sont engagés pour une première année, mandat qui peut
 
-mandat qui peut être reconduit pour une période de deux ans, renouvelable une fois.
+être reconduit pour une période de deux ans, renouvelable une fois.
 2 La durée totale de l'engagement ne peut excéder cinq ans.
 
 Section IV
@@ -1184,49 +1126,50 @@ Art. 66
 Dispositions diverses
 Promotion
 
-1 Sur proposition de la faculté, un membre du corps enseignant peut exceptionnellement
+1 Sur proposition de la faculté, un membre du corps enseignant peut exceptionnellement être promu à
 
-être promu à une fonction académique supérieure.
+une fonction académique supérieure.
 
 2 Le RI fixe les conditions et la procédure de cette promotion.
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+15
 
 Art. 67
 
 Evaluation
 
-1 Le renouvellement périodique des contrats d'engagement des membres du corps
+1 Le renouvellement périodique des contrats d'engagement des membres du corps enseignant est
 
-enseignant est précédé d'une évaluation de l'activité de ces derniers. Le RI en définit les
-modalités.
-2 La Direction peut en tout temps demander une évaluation d'un membre du corps
+précédé d'une évaluation de l'activité de ces derniers. Le RI en définit les modalités.
 
-enseignant.
+2 La Direction peut en tout temps demander une évaluation d'un membre du corps enseignant.
 
 Art. 68
 
 Mandats de recherche
 
-1 L'exécution de mandats de recherche conclus entre l'Université et un tiers fait partie du
+1 L'exécution de mandats de recherche conclus entre l'Université et un tiers fait partie du cahier des
 
-cahier des charges des membres du corps enseignant. Ces mandats doivent en outre
-être exécutés dans le respect des principes scientifiques et éthiques fondamentaux et
-de la liberté académique.
+charges des membres du corps enseignant. Ces mandats doivent en outre être exécutés dans le
+respect des principes scientifiques et éthiques fondamentaux et de la liberté académique.
 
-2 Les revenus provenant de mandats de recherche sont à la disposition des subdivisions
+2 Les revenus provenant de mandats de recherche sont à la disposition des subdivisions de l'Université
 
-de l'Université qui ont exécuté le mandat, sous réserve de la rétrocession partielle fixée
-par la Direction au budget de l'Université.
+qui ont exécuté le mandat, sous réserve de la rétrocession partielle fixée par la Direction au budget de
+l'Université.
 
 Art. 69
 
 Congé scientifique
 
-1 Les membres du corps professoral et les maîtres d'enseignement et de recherche
+1 Les membres du corps professoral et les maîtres d'enseignement et de recherche peuvent obtenir un
 
-peuvent obtenir un congé scientifique accordé par la Direction, selon des modalités
-fixées dans un règlement du Conseil de l'Université.
-
-18
+congé scientifique accordé par la Direction, selon des modalités fixées dans un règlement du Conseil
+de l'Université.
 
 Chapitre III
 Art. 70
@@ -1235,49 +1178,44 @@ Propriété intellectuelle
 
 Propriété intellectuelle
 
-1 A l'exception des droits d'auteur, l'Université est titulaire des droits de propriété
+1 A l'exception des droits d'auteur, l'Université est titulaire des droits de propriété intellectuelle portant
 
-intellectuelle portant sur toute création intellectuelle technique ainsi que sur des
-résultats de recherche obtenus par les membres du corps enseignant dans l'exercice de
-leurs activités au service de l'Université. Sont réservés les accords comportant des
-clauses de cession ou de licence en faveur de tiers ayant financé partiellement ou
-totalement les recherches.
-2 Les droits exclusifs d'utilisation des programmes informatiques créés par les
+sur toute création intellectuelle technique ainsi que sur des résultats de recherche obtenus par les
+membres du corps enseignant dans l'exercice de leurs activités au service de l'Université. Sont
+réservés les accords comportant des clauses de cession ou de licence en faveur de tiers ayant financé
+partiellement ou totalement les recherches.
+2 Les droits exclusifs d'utilisation des programmes informatiques créés par les membres du corps
 
-membres du corps enseignant dans l'exercice de leurs activités au sein de l'Université
-reviennent à cette dernière.
-3 La Direction peut convenir avec les ayants droit de se faire céder les droits d'auteur
+enseignant dans l'exercice de leurs activités au sein de l'Université reviennent à cette dernière.
 
-concernant les autres catégories d'oeuvres.
+3 La Direction peut convenir avec les ayants droit de se faire céder les droits d'auteur concernant les
 
-4 Dans la mesure où une obligation contractuelle ou le maintien du secret ne s'y
+autres catégories d'oeuvres.
 
-opposent pas, les membres du corps enseignant restent libres d'utiliser et de
-communiquer les résultats de leurs recherches à des fins scientifiques ou académiques,
-à l'exclusion d'une utilisation commerciale.
+4 Dans la mesure où une obligation contractuelle ou le maintien du secret ne s'y opposent pas, les
+
+membres du corps enseignant restent libres d'utiliser et de communiquer les résultats de leurs
+recherches à des fins scientifiques ou académiques, à l'exclusion d'une utilisation commerciale.
 
 Art. 71
 
 Valorisation des résultats de recherche
 
-1 Le Conseil d'Etat fixe par règlement [H] , après consultation de la Direction, les
+1 Le Conseil d'Etat fixe par règlement, après consultation de la Direction, les dispositions sur la
 
-dispositions sur la valorisation des résultats de recherches obtenus par les membres du
-corps enseignant.
-[H] Règlement du 25.02.2009 sur la valorisation des résultats de recherche au sein
+valorisation des résultats de recherches obtenus par les membres du corps enseignant.
 
-de l'Université de Lausanne et des Hospices cantonaux (BLV 414.11.2)
+16
 
 Art. 72
 
 Mandats et propriété intellectuelle
 
-1 Les articles 68, 70 et 71 de la présente loi s'appliquent par analogie au personnel
+1 Les articles 68, 70 et 71 de la présente loi s'appliquent par analogie au personnel administratif et
 
-administratif et technique de l'Université ainsi qu'aux collaborateurs engagés sur des
-fonds extérieurs à l'Etat. Le personnel administratif et technique ne peut être tenu
-d'effectuer des tâches dans le cadre des mandats privés des membres du corps
-enseignant.
+technique de l'Université ainsi qu'aux collaborateurs engagés sur des fonds extérieurs à l'Etat. Le
+personnel administratif et technique ne peut être tenu d'effectuer des tâches dans le cadre des
+mandats privés des membres du corps enseignant.
 
 Titre V
 Art. 73
@@ -1285,61 +1223,66 @@ Art. 73
 Etudiants et auditeurs
 Définition
 
-1 Est étudiant celui qui est immatriculé à l'Université et inscrit dans une faculté en vue
+1 Est étudiant celui qui est immatriculé à l'Université et inscrit dans une faculté en vue d'obtenir un
 
-d'obtenir un grade universitaire.
+grade universitaire.
 
-19
+2 Est auditeur celui qui, sans être immatriculé, est autorisé sur décision de la faculté concernée à
 
-2 Est auditeur celui qui, sans être immatriculé, est autorisé sur décision de la faculté
-
-concernée à s'inscrire pour suivre certains enseignements.
+s'inscrire pour suivre certains enseignements.
 
 Art. 74
 
-Conditions d'accès à l'université 2
+Conditions d'accès à l'université
 
-1 L'Université est ouverte à toute personne remplissant les conditions d'immatriculation
+1 L'Université est ouverte à toute personne remplissant les conditions d'immatriculation et d'inscription.
+1bis Sont réservées les limitations d'admission aux études de médecine de niveaux Bachelor et Master
 
-et d'inscription.
+prévues pour les candidats étrangers, conformément aux dispositions intercantonales. Le Conseil
+d'Etat en fixe les modalités dans un règlement.
 
-1bis Sont réservées les limitations d'admission aux études de médecine de niveaux
+2 En cas de nécessité, lorsque la capacité d'accueil de l'Université est manifestement insuffisante, le
 
-Bachelor et Master prévues pour les candidats étrangers, conformément aux
-dispositions intercantonales. Le Conseil d'Etat en fixe les modalités dans un règlement.
-2 En cas de nécessité, lorsque la capacité d'accueil de l'Université est manifestement
-
-insuffisante, le Conseil d'Etat peut limiter par un arrêté, valable pour une seule année
-académique, l'accès aux études dans une faculté de l'Université. Dans ce cas, le Conseil
-d'Etat et l'Université veillent à atténuer dans toute la mesure du possible les
-conséquences de cette limitation, notamment dans le cadre de la coordination entre les
-Hautes Ecoles universitaires suisses.
+Conseil d'Etat peut limiter par un arrêté, valable pour une seule année académique, l'accès aux études
+dans une faculté de l'Université. Dans ce cas, le Conseil d'Etat et l'Université veillent à atténuer dans
+toute la mesure du possible les conséquences de cette limitation, notamment dans le cadre de la
+coordination entre les Hautes Ecoles universitaires suisses.
 
 Art. 75
 
 Immatriculation et exmatriculation 2
 
-1 Les conditions d'immatriculation, d'exmatriculation, d'inscription et d'exclusion des
+1 Les conditions d'immatriculation, d'exmatriculation, d'inscription et d'exclusion des étudiants et
 
-étudiants et auditeurs sont fixées par le RLUL.
-2…
-3…
+auditeurs sont fixées par le RLUL[A].
+2 ...
+3 ...
+
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 
 Art. 75a
 
 Examen préalable et admission sur dossier 2
 
-1 Une personne peut être admise aux cursus de Bachelor sur examen préalable ou sur
+1 Une personne peut être admise aux cursus de Bachelor sur examen préalable ou sur dossier ; les
 
-dossier ; les conditions sont fixées dans le RLUL.
+conditions sont fixées dans le RLUL[A].
+
+[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
+
+2
+
+Modifié par la loi du 30.11.2010 entrée en vigueur le 01.02.2011
+
+17
 
 Art. 76
 
-Taxes d'inscription aux cours et taxes d'examen 2
+Taxes d'inscription aux cours et taxes d'examen
 
-1 L'étudiant inscrit s'acquitte de taxes d'inscription aux cours et de taxes d'examen dont
+1 L'étudiant inscrit s'acquitte de taxes d'inscription aux cours et de taxes d'examen dont le montant est
 
-le montant est fixé par le Conseil d'Etat.
+fixé par le Conseil d'Etat.
 
 2 Ces taxes ne doivent pas constituer un obstacle à l'accès aux études.
 
@@ -1347,17 +1290,13 @@ Art. 77
 
 Sanctions disciplinaires
 
-1 L'étudiant ou l'auditeur qui enfreint les règles et usages de l'Université est passible des
+1 L'étudiant ou l'auditeur qui enfreint les règles et usages de l'Université est passible des sanctions
 
-sanctions suivantes, prononcées par le Conseil de discipline, compte tenu notamment
-de la gravité de l'infraction :
+suivantes, prononcées par le Conseil de discipline, compte tenu notamment de la gravité de l'infraction
+:
 a.
 
 l'avertissement;
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-20
 
 b.
 
@@ -1367,10 +1306,10 @@ c.
 
 l'exclusion.
 
-2 Le Conseil de discipline est composé d'un président extérieur à l'Université et désigné
+2 Le Conseil de discipline est composé d'un président extérieur à l'Université et désigné par la Direction,
 
-par la Direction, de deux membres du corps professoral, de deux membres du corps
-intermédiaire et de deux étudiants désignés par le Conseil de l'Université.
+de deux membres du corps professoral, de deux membres du corps intermédiaire et de deux étudiants
+désignés par le Conseil de l'Université.
 
 Titre VI
 Art. 78
@@ -1378,31 +1317,31 @@ Art. 78
 Grades et titres
 Collation de grades
 
-1 Aux conditions prévues par les règlements des facultés, l'Université confère les grades
+1 Aux conditions prévues par les règlements des facultés, l'Université confère les grades et délivre les
 
-et délivre les certificats et attestations.
+certificats et attestations.
 
 Art. 79
 
-Professeur honoraire 2
+Professeur honoraire
 
-1 Le titre de professeur honoraire peut être conféré par la Direction, sur proposition d'une
+1 Le titre de professeur honoraire peut être conféré par la Direction, sur proposition d'une faculté, à un
 
-faculté, à un professeur ordinaire ou associé qui cesse son enseignement après dix ans
-d'activité au moins.
+professeur ordinaire ou associé qui cesse son enseignement après dix ans d'activité au moins.
 
 Art. 80
 
 Docteur honoris causa
 
-1 Sur proposition d'une faculté, l'Université peut conférer le titre de docteur honoris
+1 Sur proposition d'une faculté, l'Université peut conférer le titre de docteur honoris causa à des
 
-causa à des personnes qui, par leurs publications, leurs recherches ou les oeuvres
-qu'elles ont créées, se sont acquis des mérites particuliers dans les sciences, les lettres
-ou les arts.
-2 L'Université peut également conférer le titre de docteur honoris causa à des personnes
+personnes qui, par leurs publications, leurs recherches ou les oeuvres qu'elles ont créées, se sont
+acquis des mérites particuliers dans les sciences, les lettres ou les arts.
+2 L'Université peut également conférer le titre de docteur honoris causa à des personnes qui ont rendu
 
-qui ont rendu des services éminents à l'Université ou à la cité.
+des services éminents à l'Université ou à la cité.
+
+18
 
 Titre VII
 Art. 81
@@ -1410,159 +1349,140 @@ Art. 81
 Promotion de l'égalité, médiation et recours
 Instance pour la promotion de l'égalité
 
-1 La Direction institue une instance indépendante chargée de la promotion de l'égalité,
+1 La Direction institue une instance indépendante chargée de la promotion de l'égalité, notamment
 
-notamment entre femmes et hommes.
-
-2 Modifié par la Loi du 30.11.2010 entrée en vigueur le 01.02.2011
-
-21
+entre femmes et hommes.
 
 Art. 82
 
 Instance pour la médiation
 
-1 La Direction institue une instance indépendante chargée de la médiation, dont la
+1 La Direction institue une instance indépendante chargée de la médiation, dont la mission est d'offrir
 
-mission est d'offrir un processus de traitement des conflits, confidentiel et volontaire,
-visant au maitien ou au rétablissement de relations de travail ou d'études acceptables
-pour tous.
+un processus de traitement des conflits, confidentiel et volontaire, visant au maitien ou au
+rétablissement de relations de travail ou d'études acceptables pour tous.
 
 Art. 83
 
 Recours 1
 
-1 Dans les 10 jours dès leur notification, les décisions des facultés peuvent faire l'objet
+1 Dans les 10 jours dès leur notification, les décisions des facultés peuvent faire l'objet d'un recours
 
-d'un recours auprès de la Direction, celles prises par la Direction d'un recours à la
-Commission de recours.
-2…
+auprès de la Direction, celles prises par la Direction d'un recours à la Commission de recours.
+2 ...
 
-3 Sont réservées les compétences du Tribunal de Prud'hommes de l'Administration
-
-cantonale.
+3 Sont réservées les compétences du Tribunal de Prud'hommes de l'Administration cantonale.
 
 Art. 84
 
 Commission de recours 1
 
 1 La Commission de recours est indépendante de l'Université.
-2 Elle est composée de quatre à six membres et d'un président, désignés par le Conseil
+2 Elle est composée de quatre à six membres et d'un président, désignés par le Conseil d'Etat.
+3 La loi sur la procédure administrative[H] est applicable à la procédure devant la Commission de
 
-d'Etat.
+recours.
 
-3 La loi sur la procédure administrative [I] est applicable à la procédure devant la
-
-Commission de recours.
-
-[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[H] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Titre VIII
 Art. 85
 
 Dispositions transitoires et finales
-Entrée en fonction et attributions des organes de l'Université et des
-facultés
+Entrée en fonction et attributions des organes de l'Université et des facultés
 
-1 Les organes de l'Université et des facultés sont en fonction au 1er septembre 2006 au
-
-plus tard.
-
-2 Dès leur entrée en fonction, la Direction de l'Université et le Conseil de l'Université
-
-exercent les attributions prévues par la présente loi.
-
-3 Dès leur entrée en fonction, les Décanats et les Conseils de facultés exercent les
+1 Les organes de l'Université et des facultés sont en fonction au 1er septembre 2006 au plus tard.
+2 Dès leur entrée en fonction, la Direction de l'Université et le Conseil de l'Université exercent les
 
 attributions prévues par la présente loi.
 
-1 Modifié par la Loi du 28.10.2008 entrée en vigueur le 01.01.2009
+3 Dès leur entrée en fonction, les Décanats et les Conseils de facultés exercent les attributions prévues
 
-22
+par la présente loi.
+
+1
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+
+19
 
 Art. 86
 
 Election du Conseil de l'Université
 
-1 Le Conseil de l'Université est élu selon des modalités fixées par un arrêté du Conseil
+1 Le Conseil de l'Université est élu selon des modalités fixées par un arrêté du Conseil d'Etat .
 
-d'Etat [A] . L'Université pourvoit à l'organisation de l'élection, qui a lieu au plus tard un
-mois après l'entrée en vigueur de la présente loi.
+L'Université pourvoit à l'organisation de l'élection, qui a lieu au plus tard un mois après l'entrée en
+vigueur de la présente loi.
 2 Une fois élu, le Conseil de l'Université se réunit en séance constitutive.
-
-[A] Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université
-
-(BLV 414.11.1)
 
 Art. 87
 
-Désignation du Recteur et des autres membres de la Direction de
-l'Université
+Désignation du Recteur et des autres membres de la Direction de l'Université
 
-1 Le Conseil de l'Université propose au Conseil d'Etat la désignation d'un candidat pour
+1 Le Conseil de l'Université propose au Conseil d'Etat la désignation d'un candidat pour le poste de
 
-le poste de recteur, conformément aux articles 23, alinéa 1 et 29, alinéa 1, lettre a de la
-loi.
+recteur, conformément aux articles 23, alinéa 1 et 29, alinéa 1, lettre a de la loi.
 2 Une fois désigné, le recteur choisit les autres membres de la Direction.
-3 La ratification de la désignation des membres académiques de la Direction par le
 
-Conseil de l'Université doit intervenir au plus tard un mois avant l'entrée en fonction de
-la Direction.
+3 La ratification de la désignation des membres académiques de la Direction par le Conseil de
+
+l'Université doit intervenir au plus tard un mois avant l'entrée en fonction de la Direction.
 
 Art. 88
 
 Suppression des organes existants
 
-1 Le Sénat, le Rectorat, le Conseil académique et le Conseil des Doyens sont supprimés
+1 Le Sénat, le Rectorat, le Conseil académique et le Conseil des Doyens sont supprimés dès l'entrée en
 
-dès l'entrée en fonction de la Direction de l'Université et du Conseil de l'Université.
+fonction de la Direction de l'Université et du Conseil de l'Université.
 
-2 Durant la période séparant la mise en vigueur de la présente loi de l'entrée en fonction
+2 Durant la période séparant la mise en vigueur de la présente loi de l'entrée en fonction des nouveaux
 
-des nouveaux organes de l'Université, le Rectorat et le Sénat exercent les attributions de
-la Direction de l'Université et du Conseil de l'Université.
+organes de l'Université, le Rectorat et le Sénat exercent les attributions de la Direction de l'Université et
+du Conseil de l'Université.
 
 Art. 89
 
 Dissolution des organes facultaires
 
-1 Les Décanats et les Conseils de facultés sont dissous dès l'entrée en fonction des
+1 Les Décanats et les Conseils de facultés sont dissous dès l'entrée en fonction des nouveaux organes
 
-nouveaux organes facultaires.
+facultaires.
 
-2 Durant la période séparant la mise en vigueur de la présente loi de l'entrée en fonction
+2 Durant la période séparant la mise en vigueur de la présente loi de l'entrée en fonction des nouveaux
 
-des nouveaux organes facultaires, les attributions prévues par l'article 36 de la présente
-loi sont exercées par les Décanats et les Conseils de facultés siégeant dans la
-composition prévue par la loi du 6 décembre 1977 sur l'Université de Lausanne.
+organes facultaires, les attributions prévues par l'article 36 de la présente loi sont exercées par les
+Décanats et les Conseils de facultés siégeant dans la composition prévue par la loi du 6 décembre
+1977 sur l'Université de Lausanne.
 
 Art. 90
 
 Rapports de service existants
 
-1 Les membres du corps enseignant de l'Université engagés aux conditions définies par
+1 Les membres du corps enseignant de l'Université engagés aux conditions définies par l'ancien droit
 
-l'ancien droit sont soumis au nouveau dès l'entrée en vigueur de la présente loi.
+sont soumis au nouveau dès l'entrée en vigueur de la présente loi.
 
-23
+2 La durée de leur nouvel engagement est valable jusqu'à concurrence de celle prévue par les
 
-2 La durée de leur nouvel engagement est valable jusqu'à concurrence de celle prévue
-
-par les dispositions de la présente loi.
+dispositions de la présente loi.
 
 Art. 91
 
 Procédures en cours contre des membres du corps enseignant
 
-1 Les procédures de renvoi pour justes motifs et de révocation, de même que les
+1 Les procédures de renvoi pour justes motifs et de révocation, de même que les procédures
 
-procédures disciplinaires engagées contre des membres du corps enseignant avant
-l'entrée en vigueur de la présente loi, sont traitées conformément à la loi du 6 décembre
-1977 sur l'Université de Lausanne.
-2 Les causes instruites et en état d'être jugées sont tranchées par l'autorité devant
+disciplinaires engagées contre des membres du corps enseignant avant l'entrée en vigueur de la
+présente loi, sont traitées conformément à la loi du 6 décembre 1977 sur l'Université de Lausanne.
 
-laquelle elles sont pendantes, qui doit rendre sa décision dans un délai maximum de six
-mois à compter de l'entrée en vigueur de la présente loi.
+20
+
+2 Les causes instruites et en état d'être jugées sont tranchées par l'autorité devant laquelle elles sont
+
+pendantes, qui doit rendre sa décision dans un délai maximum de six mois à compter de l'entrée en
+vigueur de la présente loi.
 3 Les décisions prises en matière de discipline sont définitives.
 
 Art. 92
@@ -1577,17 +1497,16 @@ la loi du 6 décembre 1977 sur l'Université de Lausanne;
 
 b.
 
-le décret du 11 décembre 1989 fixant les traitements des professeurs à
-l'Université de Lausanne.
+le décret du 11 décembre 1989 fixant les traitements des professeurs à l'Université de Lausanne.
 
 Art. 93
 
 Mise en vigueur
 
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi, excepté l'article 24,
+1 Le Conseil d'Etat est chargé de l'exécution de la présente loi, excepté l'article 24, alinéa 3 dont l'entrée
 
-alinéa 3 dont l'entrée en vigueur sera fixée séparément par le Conseil d'Etat. Il en
-publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution
-cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+en vigueur sera fixée séparément par le Conseil d'Etat. Il en publiera le texte conformément à
+l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
+en vigueur.
 
-24
+21
