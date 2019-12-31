@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "611.001"
 title: "Standeskommissionsbeschluss über die Rechnungslegung"
 lang: "de"
-version: "2016-01-05"
-source: "https://ai.clex.ch/api/de/texts_of_law/611.001/versions/1262/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/611.001/versions/1762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Rechnungslegung
 
-vom 22.10.2013 (Stand 05.01.2016)
+vom 22.10.2013 (Stand 01.01.2020)
 
 Die Standeskommission,
 
@@ -100,6 +100,16 @@ beschliesst:
 - i) den Eigenkapitalnachweis, den Anlagespiegel zu den materiellen und immateriellen Anlagen im Verwaltungs- und Finanzvermögen, den Beteiligungsspiegel, den Rückstellungsspiegel und den Gewährleistungsspiegel.
 
 <sup>2</sup> Der Anhang des Budgets enthält alle Angaben, die für die Beurteilung der beantragten Budget- und Investitionskredite notwendig sind, namentlich die Angaben gemäss Abs. 1 lit. a–c.
+
+###### Art. 8a \* Separate Rechnungen
+
+<sup>1</sup> Es werden separate Rechnungen für das Abwasser-, das Strassen- und das Abfallwesen geführt.
+
+<sup>2</sup> Sie beinhalten je eine Erfolgs- und Investitionsrechnung und eine Bilanz.
+
+<sup>3</sup> Ihnen wird in der Regel jeder direkte und jeder kalkulatorische Aufwand und jede Ausgabe belastet und jeder Ertrag und jede Einnahme gutgeschrieben.
+
+<sup>4</sup> Die separaten Rechnungen werden zusammen mit der Verwaltungsrechnung ohne Binnenumsätze konsolidiert.
 
 ###### Art. 9 Bilanzierung und Bewertung
 
@@ -191,6 +201,7 @@ cGS -
 | 22.10.2013 | 01.01.2015 | Erlass | Erstfassung | - |
 | 24.03.2015 | 01.01.2015 | Art. 5 Abs. 2 | geändert | - |
 | 05.01.2016 | 05.01.2016 | Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" | geändert | - |
+| 17.12.2019 | 01.01.2020 | Art. 8a | eingefügt | 2019-54 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -198,4 +209,5 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 22.10.2013 | 01.01.2015 | Erstfassung | - |
 | Art. 5 Abs. 2 | 24.03.2015 | 01.01.2015 | geändert | - |
+| Art. 8a | 17.12.2019 | 01.01.2020 | eingefügt | 2019-54 |
 | Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" | 05.01.2016 | 05.01.2016 | geändert | - |
