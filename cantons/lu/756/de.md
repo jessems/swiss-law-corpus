@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "756"
 title: "Strassenverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/756/versions/3173/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/756/versions/3535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11299"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Strassenverordnung \*
 
 (StrV)
 
-vom 19.01.1996 (Stand 01.01.2018)
+vom 19.01.1996 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3, 83a Absatz 2 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^2],
+gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^2],
 
 auf Antrag des Baudepartementes, \*
 
@@ -145,13 +145,7 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 <sup>3</sup> Ein Staatsbeitrag wird nur ausgerichtet, wenn die Baukosten mindestens 20 000 Franken betragen.
 
-###### § 8a \* Beiträge aus Schwerverkehrsabgabe und Verkehrssteuer
-
-<sup>1</sup> Die Anteile der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe und aus der Verkehrssteuer nach § 83a Absatz 1b und d des Strassengesetzes werden zu drei Vierteln nach ihrer Einwohnerzahl und zu einem Viertel nach ihrer Fläche auf die Gemeinden aufgeteilt.
-
-<sup>2</sup> Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss kantonaler Statistik. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung.
-
-<sup>3</sup> Die Dienststelle Verkehr und Infrastruktur zahlt den Gemeinden ihre Anteile gestützt auf den von der zentralen Statistikstelle errechneten Teiler bis Ende März jenes Jahres aus, in dem der Bund dem Kanton den ihm zufallenden Anteil aus der leistungsabhängigen Schwerverkehrsabgabe des vorangehenden Rechnungsjahres zuweist.
+###### § 8a \* …
 
 # 6 Strassengenossenschaften
 
@@ -250,7 +244,7 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 ###### § 13b \* Bauliche Massnahmen innerhalb von Projektierungszonen
 
-<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^9], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^10] oder im Wasserbaugesetz vom 30. Januar 1979[^11] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
+<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^9], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^10] oder im Wasserbaugesetz vom 17. Juni 2019[^11] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum. \*
 
 <sup>2</sup> Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^12] für die Wiederherstellung des rechtmässigen Zustandes.
 
@@ -312,6 +306,7 @@ K 1996 163 | G 1996 19
 | Erlass | 19.01.1996 | 01.01.1996 | Erstfassung | K 1996 163 \| G 1996 19 |
 | Erlasstitel | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | Ingress | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
+| Ingress | 15.10.2019 | 01.01.2020 | geändert | G 2019-045 |
 | Titel 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | § 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | § 1 Abs. 1, b. | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
@@ -326,6 +321,7 @@ K 1996 163 | G 1996 19
 | § 5 Abs. 1, a. | 29.10.2013 | 01.01.2014 | geändert | G 2013 523 |
 | § 7 | 23.03.2004 | 01.04.2004 | Titel geändert | G 2004 219 |
 | § 8a | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
+| § 8a | 15.10.2019 | 01.01.2020 | aufgehoben | G 2019-045 |
 | § 9 | 23.03.2004 | 01.04.2004 | Titel geändert | G 2004 219 |
 | § 9 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 9 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
@@ -341,6 +337,7 @@ K 1996 163 | G 1996 19
 | Titel 10 | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | § 13a | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 415 |
 | § 13b | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
+| § 13b Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
 | § 13c | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | § 13d | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | § 13e | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
@@ -392,6 +389,9 @@ K 1996 163 | G 1996 19
 | 20.10.2009 | 01.01.2010 | § 1a Abs. 3 | geändert | G 2009 309 |
 | 29.10.2013 | 01.01.2014 | § 5 Abs. 1, a. | geändert | G 2013 523 |
 | 26.09.2017 | 01.01.2018 | § 1 Abs. 5 | eingefügt | G 2017-097 |
+| 15.10.2019 | 01.01.2020 | Ingress | geändert | G 2019-045 |
+| 15.10.2019 | 01.01.2020 | § 8a | aufgehoben | G 2019-045 |
+| 15.10.2019 | 01.01.2020 | § 13b Abs. 1 | geändert | G 2019-044 |
 
 [^1]: SR 725.11
 [^2]: SRL Nr. 755
