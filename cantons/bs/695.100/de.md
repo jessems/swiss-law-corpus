@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "695.100"
 title: "Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/695.100/versions/4758/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/695.100/versions/5786/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3166"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebäudeversicherungsgesetz
 
-Vom 22. März 1973 (Stand 1. Januar 2012)
+Vom 22. März 1973 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -189,6 +189,8 @@ erlässt folgendes Gesetz:
 
 <sup>6</sup> Die Nebenleistungen gemäss § 23 sind in jedem Fall zusätzlich zu vergüten.
 
+<sup>7</sup> Wenn die Kosten eines Hagelereignisses die gesamte Rückversicherungskapazität sowie 50% des Reservefonds der Gebäudeversicherung übersteigen, so wird die maximale Versicherungsleistung pro Gebäude inklusive Nebenleistungen gemäss Abs. 6 auf Fr. 100'000 beschränkt. Fallen aufgrund der Beschränkung die ausgerichteten Leistungen geringer als die gesamte Rückversicherungskapazität sowie 50% des Reservefonds der Gebäudeversicherung aus, so wird die Differenz proportional auf die verbleibenden Schäden verteilt. \*
+
 ###### § 21 Unvollendete Gebäude
 
 <sup>1</sup> Bei Schäden an unvollendeten Gebäuden ist nur der Wert der zur Zeit des Schadenereignisses eingebauten Gebäudeteile zu vergüten, soweit sie bei der Ermittlung der Versicherungswerte zu berücksichtigen sind.
@@ -322,6 +324,7 @@ KB 24.03.1973
 | 19.10.2005 | 04.12.2005 | § 20 Abs. 2 | geändert | - |
 | 19.10.2005 | 04.12.2005 | § 23 Abs. 2 | eingefügt | - |
 | 14.12.2011 | 01.01.2012 | § 9 | totalrevidiert | - |
+| 16.10.2019 | 01.01.2020 | § 20 Abs. 7 | eingefügt | KB 21.12.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -334,11 +337,12 @@ KB 24.03.1973
 | § 18 | 19.10.2005 | 04.12.2005 | totalrevidiert | - |
 | § 19 | 19.10.2005 | 04.12.2005 | totalrevidiert | - |
 | § 20 Abs. 2 | 19.10.2005 | 04.12.2005 | geändert | - |
+| § 20 Abs. 7 | 16.10.2019 | 01.01.2020 | eingefügt | KB 21.12.2019 |
 | § 23 Abs. 2 | 19.10.2005 | 04.12.2005 | eingefügt | - |
 | § 34 | 22.04.1976 | *keine Angabe* | Titel geändert | - |
 | § 34 Abs. 1 | 22.04.1976 | *keine Angabe* | geändert | - |
 | § 34 Abs. 2 | 22.04.1976 | *keine Angabe* | geändert | - |
 
-[^1]: § 8: Für das Jahr 2020 beträgt der Baukostenindex 138,3 Punkte (KB 20. 11. 2019).
+[^1]: § 8: Für das Jahr 2023 beträgt der Baukostenindex 149,2 Punkte (KB 19. 10. 2022).
 [^2]: § 36 (Änderung des aufgehobenen Geschäftsordnungsgesetzes des Regierungsrates) wird hier nicht abgedruckt.
 [^3]: Mit RRB vom 14. 8. 1973 auf den 1. 1. 1974 in Wirksamkeit erklärt.
