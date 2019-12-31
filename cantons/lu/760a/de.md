@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "760a"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/760a/versions/2656/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/760a/versions/3481/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11284"
 format: "lexwork"
 ---
@@ -15,203 +15,256 @@ Wasserbauverordnung
 
 (WBV)
 
-vom 23.03.2004 (Stand 01.01.2014)
+vom 15.10.2019 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2a, 13, 22 Absatz 1, 22c, 32 Absatz 3, 34 Absatz 1, 37 Absatz 5b des Wasserbaugesetzes vom 30. Januar 1979[^1],
+gestützt auf die §§ 3 Absatz 3, 6 Absatz 3, 8 Absatz 6, 9 Absatz 2, 10 Absatz 2, 17 Absatz 1, 20 Absatz 1, 28 Absatz 2 und 36 Absatz 5 des Wasserbaugesetzes vom 17. Juni 2019[^1],
 
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-# 1 Zuständigkeit
+# 1 Allgemeine Bestimmungen
 
-###### § 1
+###### § 1 Zuständigkeit
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement
-
-- a. ist das zuständige Departement nach dem Wasserbaugesetz vom 30. Januar 1979[^2],
-- b. handelt als Instruktionsinstanz, wenn der Regierungsrat über Wasserbauprojekte oder als kantonale Behörde im Sinn von § 37 Absatz 5a des Wasserbaugesetzes entscheidet.
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement handelt als Instruktionsinstanz, wenn der Regierungsrat über Wasserbauprojekte entscheidet.
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur
 
-- a. nimmt die im Wasserbaugesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung nichts anderes geregelt ist,
+- a. nimmt die im Wasserbaugesetz (WBG) vom 17. Juni 2019[^2] der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung nichts anderes geregelt ist,
 - b. handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement im vereinfachten Projektbewilligungsverfahren über Wasserbauprojekte entscheidet.
 
-<sup>3</sup> Die Dienststelle Raum und Wirtschaft[^3]
+<sup>3</sup> Die Dienststelle Raum und Wirtschaft
 
-- a. bewilligt Ausnahmen von den gesetzlichen Gewässerabständen (§ 5 Abs. 6 des Wasserbaugesetzes),
-- b. bewilligt bauliche Veränderungen an Bauten und Anlagen, die den Gewässerabstand gemäss § 5 des Wasserbaugesetzes nicht einhalten (§ 6 Abs. 2 des Wasserbaugesetzes),
-- c. bewilligt Bauten und Anlagen, die unter Inanspruchnahme eines öffentlichen Gewässers erstellt oder baulich oder in ihrer Nutzung geändert werden (§ 32 Abs. 1 des Wasserbaugesetzes),
-- d. handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement als kantonale Behörde im Sinn von § 37 Absatz 5b des Wasserbaugesetzes entscheidet,
-- e. verfügt die Beseitigung von Bauten und Anlagen, deren Bewilligung nicht erneuert werden kann (§ 44 Abs. 4 des Wasserbaugesetzes),
-- f. erklärt Bewilligungen für Bauten und Anlagen als verwirkt und ordnet die erforderlichen Sicherstellungs- und Wiederherstellungsarbeiten an (§ 45 Abs. 2 und 3 des Wasserbaugesetzes),
-- g. bewilligt, soweit notwendig, Bauten und Anlagen, die unter Inanspruchnahme eines privaten Gewässers erstellt oder baulich oder in ihrer Nutzung geändert werden (§ 46 Abs. 1 des Wasserbaugesetzes),
-- h. sorgt nach den Vorschriften des Verwaltungsrechtspflegegesetzes für die Wiederherstellung des gesetzmässigen Zustandes (§ 70 Abs. 2 des Wasserbaugesetzes).
+- a. bewilligt Massnahmen gemäss § 9 Absatz 1 WBG, die ausserhalb des Massnahmenprogramms gemäss § 11 WBG durch Gemeinden und Dritte auf deren Kosten geplant und ausgeführt werden (§ 16 Abs. 3 WBG),
+- b. bewilligt Massnahmen gemäss § 9 Absatz 1 WBG bei privaten Gewässern,
+- c. verfügt im Einzelfall grössere Abstände von Bauten und Anlagen zum Gewässer (§ 25 Abs. 3 WBG),
+- d. bewilligt Ausnahmen von den gemäss § 25 Absätze 1 und 2 WBG festgelegten Abständen von Bauten und Anlagen zum Gewässer (§§ 26 Abs. 1 und 2 und 27 Abs. 1 WBG),
+- e. bewilligt Bauten und Anlagen, die in einem öffentlichen Gewässer erstellt oder baulich oder in ihrer Nutzung geändert werden (§ 30 Abs. 1 und 2 WBG), und stimmt einer Übertragung der Bewilligung auf Dritte zu (§ 32 Abs. 1 WBG),
+- f. widerruft Bewilligungen für Bauten und Anlagen in öffentlichen Gewässern und ordnet die erforderlichen Sicherstellungs- und Wiederherstellungsarbeiten an (§ 34 Abs. 2 und 3 WBG),
+- g. verfügt die Beseitigung von geduldeten Bauten und Anlagen in öffentlichen Gewässern (§ 35 Abs. 1 WBG),
+- h. erhebt Gebühren für Bauten und Anlagen in öffentlichen Gewässern (§ 36 Abs. 1 WBG),
+- i. bewilligt, soweit notwendig, Bauten und Anlagen, die in einem privaten Gewässer erstellt oder baulich oder in ihrer Nutzung geändert werden (§ 37 Abs. 1 WBG),
+- j. sorgt nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^3] für die Wiederherstellung des gesetzmässigen Zustandes (§ 41 Abs. 2 WBG),
+- k. bewilligt Anlagen im Sinn von Artikel 41c Absätze 1 und 2 der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 1998[^4], solange der Gewässerraum noch nicht in der Nutzungsplanung festgelegt ist (§ 46 Abs. 1 WBG).
 
-# 2 Wasserbau
+###### § 2 Hochwasserschutzziele
 
-###### § 2 Projekt, Vernehmlassungsverfahren
+<sup>1</sup> Mit Hochwasserschutzmassnahmen werden für verschiedene Schutzgüter folgende Schutzziele angestrebt:
+
+- a. für Personen in festen Gebäuden, in öffentlichen Räumen und auf öffentlichen Verkehrswegen
+  -  Schutz gegen Hochwasser, sofern das Todesfallrisiko den Grenzwert von 10<sup>-5</sup> Todesfällen pro Jahr übersteigt,
+- b. für geschlossene Siedlungen, Gewerbe, Industrie-, Freizeit- und Sportanlagen
+  -  Schutz gegen ein dreissigjährliches (HQ<sub>30</sub>) und ein hundertjährliches Hochwasser (HQ<sub>100</sub>) jeglicher Intensität,
+  -  Schutz gegen ein dreihundertjährliches Hochwasser (HQ<sub>300</sub>) von mittlerer und starker Intensität,
+- c. für zeitweise oder dauernd bewohnte Einzelgebäude, Weiler, Ställe, Verkehrswege von nationaler, kantonaler oder grosser kommunaler Bedeutung, Leitungen von nationaler Bedeutung
+  -  Schutz gegen Hochwasser HQ<sub>30</sub> und HQ<sub>100</sub> von mittlerer und starker Intensität,
+  -  Schutz gegen Hochwasser HQ<sub>300</sub> von starker Intensität,
+- d. für unbewohnte Gebäude, Verkehrswege von kommunaler Bedeutung, Leitungen von kantonaler Bedeutung, Wald mit erheblicher oder besonderer Schutzfunktion, landwirtschaftlich hochwertiges Land
+  -  Schutz gegen Hochwasser HQ<sub>30</sub> und HQ<sub>100</sub> von starker Intensität.
+
+<sup>2</sup> Für Objekte mit besonderer Schadenanfälligkeit, besonderem Schadenausmass oder besonderen Folgeschäden (Sonderrisiken) werden die Schutzziele fallweise und risikobasiert festgelegt.
+
+<sup>3</sup> Von einem Schutzziel gemäss Absatz 1 kann im Einzelfall zugunsten einer risikobasierten Festlegung des Schutzziels abgewichen werden.
+
+<sup>4</sup> Für den Überlastfall sind organisatorische, raumplanerische und bauliche Massnahmen aufzuzeigen und risikobasiert festzulegen. Organisatorische und mobile bauliche Massnahmen sind in die kommunalen Notfallplanungen zu integrieren.
+
+<sup>5</sup> Massnahmen werden nur ausgeführt, wenn deren Kosten geringer sind als der Schaden, der mit den Massnahmen verhindert werden soll. Ausgenommen sind Sonderrisiken.
+
+<sup>6</sup> Keine Schutzziele gelten für den Schutz von Kleinbauten mit unwesentlichem Schadenpotenzial, von Flurwegen, Leitungen von kommunaler Bedeutung, Alpweiden, Ödland und Naturlandschaften. Ein angemessener Schutz von touristischen Anlagen wie Bergbahnen, Pisten und Loipen, Wander- und Bergwegen sowie Campingplätzen obliegt deren Betreiberinnen und Betreibern.
+
+###### § 3 Periodisch Wasser führende Gewässer
+
+<sup>1</sup> Als periodisch Wasser führend gelten Gewässer, die in regelmässigen Zyklen Wasser führen und die auch ohne Wasserführung ein typisches Wasserbett mit Sohle und eine charakteristische tierische und pflanzliche Besiedlung aufweisen.
+
+# 2 Gewässerunterhalt und Wasserbau
+
+###### § 4 Gewässerunterhalt
+
+<sup>1</sup> Die Räumungs- und Reinigungsarbeiten gemäss § 8 Absatz 2a WBG umfassen insbesondere die Beseitigung von Treibgut, von Unrat im Wasser und von Auflandungen sowie das Bewirtschaften der Geschiebesammler. Die Dienststelle Verkehr und Infrastruktur erlässt unter Mitwirkung der Gemeinden eine Richtlinie zum Umgang mit Auflandungen. Sie kann für das Bewirtschaften von Geschiebesammlern Betriebsreglemente erlassen.
+
+<sup>2</sup> Der Erhalt und die Pflege der Ufervegetation gemäss § 8 Absatz 2b WBG umfassen insbesondere das Mähen der Böschungen und das Zurückschneiden der Sträucher sowie die Entfernung der den Hochwasserabfluss behindernden Bäume und Sträucher. Die Dienststelle Verkehr und Infrastruktur kann auf Gesuch einer Gemeinde oder weiterer Interessierter auf deren Kosten Pflegepläne für die Pflege der Ufervegetation erarbeiten. Vorbehalten bleiben die Bestimmungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^5].
+
+<sup>3</sup> Gewässerunterhaltsarbeiten sind der Dienststelle Verkehr und Infrastruktur und der Dienststelle Landwirtschaft und Wald im Voraus zu melden, wenn diese mit maschinellen Eingriffen in die Gewässersohle oder -böschung verbunden sind, die Beseitigung von Ufervegetation vorsehen oder zeitlich beschränkte Änderungen des Wasserabflusses zur Folge haben. Gestützt auf andere Rechtserlasse erforderliche Bewilligungen sind rechtzeitig einzuholen.
+
+<sup>4</sup> Die übliche Pflege von privaten Gartenflächen ist nicht Bestandteil des Gewässerunterhalts.
+
+###### § 5 Wasserbau
+
+<sup>1</sup> Schutzbauten und -anlagen gemäss § 9 Absatz 1a WBG sind insbesondere Geschiebesammler, Hochwasserrückhaltebecken, Uferverbauungen, Gerinneaufweitungen, Dämme, Leitwerke, Rampen, Sohlensicherungen, Buhnen, Umgehungsgerinne, Entlastungskorridore, Fischaufstiegs- und Fischabstiegshilfen sowie Brems- und Ablenkungselemente an murgangfähigen Fliessgewässern.
+
+<sup>2</sup> Wo es notwendig ist, sind zulasten des Wasserbaus Wege für den künftigen Unterhalt anzulegen. Diese dürfen auch für die landwirtschaftliche Nutzung befahren werden. Überdies ist zulasten der betroffenen Grundstücke ein öffentliches Fusswegrecht im Grundbuch einzutragen.
+
+###### § 6 Aufgaben des Kantons
+
+<sup>1</sup> Die folgenden Gewässerabschnitte sind vom Kanton im Sinn von § 10 Absatz 2 WBG betrieblich zu unterhalten:
+
+- a. Reuss, Seeauslauf Stadt Luzern bis Kantonsgrenze Zug/Aargau,
+- b. Kleine Emme, Mündung Wissemme (Schüpfheim) bis Mündung in die Reuss (Luzern-Emmen),
+- c. Waldemme, Kantonsgrenze Obwalden bis Zusammenfluss mit Wissemme (Schüpfheim),
+- d. Rotbach Flühli, Mündung Blattligraben bis Mündung in die Waldemme (Flühli),
+- e. Hochwäldlibach, Verzweigung Hinter Pörtere (Flühli) bis Mündung in die Waldemme,
+- f. Ilfis, Mündung Hilferen bis Kantonsgrenze Bern,
+- g. Grosse Entlen, Mündung Rotbach bis Mündung in die Kleine Emme,
+- h. Grosse Fontanne, Mündung Seeblibach (Bramboden) bis Mündung in die Kleine Emme,
+- i. Rümlig, Mündung Chrümelbach (Dorf Schwarzenberg) bis Mündung in die Kleine Emme,
+- j. Wigger, Mündung Seewag in Enziwigger bis Kantonsgrenze Aargau,
+- k. Luthern, ab Brücke Eimatt (Grenze Ufhusen-Luthern) bis Mündung in die Wigger,
+- l. Sure, Unterhalb Sursee Wald bis Kantonsgrenze Aargau.
+
+<sup>2</sup> Das Verfahren für die Übertragung des betrieblichen Gewässerunterhalts im Rahmen der Erteilung einer Wassernutzungskonzession an einen Konzessionär oder eine Konzessionärin im Bereich der konzessionierten Gewässerstrecke richtet sich nach dem Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^6].
+
+###### § 7 Meldung von Notmassnahmen
+
+<sup>1</sup> Ordnet die Gemeinde Notmassnahmen an, benachrichtigt sie unverzüglich die Dienststelle Verkehr und Infrastruktur.
+
+# 3 Wasserbauprojekte
+
+###### § 8 Pläne und Gesuchsunterlagen
 
 <sup>1</sup> Das Wasserbauprojekt enthält nach Bedarf
 
-- a. einen Situationsplan (auf der Basis eines Grundbuchplans),
-- b. ein Längenprofil,
-- c. Querprofile,
-- d. ein Normalprofil,
-- e. eine Abflussmengenberechnung,
-- f. geologische Untersuchungen,
-- g. einen Landerwerbsplan,
-- h. Angaben über die Bepflanzung,
-- i. Unterhaltswege,
-- j. Gewässergrenzen,
-- k. Baulinien,
-- l. einen Kostenvoranschlag,
-- m. einen technischen Bericht.
+- a. einen Übersichtsplan,
+- b. einen Situationsplan (auf der Basis eines Grundbuchplans),
+- c. ein Längenprofil,
+- d. Querprofile,
+- e. Normalprofile und Gestaltungsprofile,
+- f. einen Werkleitungsplan,
+- g. einen Plan zum Erwerb von Grund und Rechten,
+- h. ein Rodungsgesuch,
+- i. einen Gestaltungs-, Bepflanzungs- und Pflegeplan,
+- j. einen Situationsplan mit Angaben über die Baulinien und den Gewässerraum,
+- k. einen technischen Bericht nach Vorgabe der zuständigen Behörde,
+- l. einen Kostenvoranschlag.
 
-<sup>2</sup> Vor der öffentlichen Auflage des Wasserbauprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 22c des Wasserbaugesetzes holt die Dienststelle Verkehr und Infrastruktur die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein.
+###### § 9 Vernehmlassung
 
-###### § 3 Vereinfachtes Projektbewilligungsverfahren
+<sup>1</sup> Den betroffenen Gemeinden und den interessierten kantonalen Stellen ist Gelegenheit zu geben, zum Wasserbauprojekt innert der gesetzten Frist Stellung zu nehmen.
 
-<sup>1</sup> Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann im vereinfachten Projektbewilligungsverfahren nach § 22c des Wasserbaugesetzes entschieden werden über
+###### § 10 Projektauflage und Aussteckung
+
+<sup>1</sup> Die Instruktionsinstanz hat das Wasserbauprojekt gleichzeitig ortsüblich, im Internet und – falls erforderlich – in anderer Form, insbesondere im Luzerner Kantonsblatt, öffentlich bekannt zu machen.
+
+<sup>2</sup> In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
+
+<sup>3</sup> Spätestens mit Beginn der öffentlichen Bekanntmachung und bis zur rechtskräftigen Erledigung des Bewilligungsverfahrens ist das Wasserbauprojekt auf gut erkennbare Weise auszustecken oder zu markieren. Die Instruktions- und, während des Beschwerdeverfahrens, die Beschwerdeinstanz können die vorzeitige Beseitigung der Aussteckung oder Markierung verfügen, wenn es der Stand des Verfahrens erlaubt.
+
+###### § 11 Einsprachen
+
+<sup>1</sup> Nach Ablauf der Einsprachefrist leitet die Gemeinde die Einsprachen mit ihrer Vernehmlassung an die Instruktionsinstanz weiter. Es können Einspracheverhandlungen durchgeführt werden.
+
+###### § 12 Vereinfachtes Projektbewilligungsverfahren
+
+<sup>1</sup> Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann im vereinfachten Projektbewilligungsverfahren nach § 20 WBG entschieden werden über
 
 - a. örtlich begrenzte Wasserbauprojekte mit wenigen, eindeutig bestimmbaren Betroffenen,
-- b. Wasserbauprojekte, die das äussere Erscheinungsbild nicht wesentlich verändern und sich nur unerheblich auf Raum und Umwelt auswirken,
+- b. Wasserbauprojekte, die das äussere Erscheinungsbild des Gewässers nicht wesentlich verändern und sich nur unerheblich auf Raum und Umwelt auswirken,
 - c. Wasserbauprojekte mit Baukosten bis 200 000 Franken,
 - d. andere Wasserbauprojekte, wenn sich dies bei der Prüfung im Einzelfall rechtfertigt.
 
-<sup>2</sup> Sind neben der Projektbewilligung nach dem Wasserbaugesetz in der gleichen Sache weitere Bewilligungen oder Verfügungen erforderlich und gebieten es die Grundsätze der Koordination, ist auch für die in Absatz 1 angeführten Wasserbauprojekte ein ordentliches Projektbewilligungsverfahren durchzuführen.
+<sup>2</sup> Sind neben der Projektbewilligung nach dem Gewässergesetz in der gleichen Sache weitere Bewilligungen oder Verfügungen erforderlich und gebieten es die Grundsätze der Koordination, ist auch für die in Absatz 1 angeführten Wasserbauprojekte ein ordentliches Projektbewilligungsverfahren durchzuführen.
 
-###### § 4 Kosten
+# 4 Bauten und Anlagen in öffentlichen Gewässern
 
-<sup>1</sup> Die Kosten des Wasserbaus bestehen aus den Aufwendungen für die Projektierung, den Erwerb der erforderlichen Rechte, die Ausführung und die Bauleitung.
+###### § 13 Bewilligungspflichtige Bauten und Anlagen
 
-<sup>2</sup> Werden Wasserbauprojekte durch die Interessierten oder durch Wuhrgenossenschaften ausgeführt, entscheidet die Projektbewilligungsbehörde bei der Kostenverteilung nach § 20 Absatz 1 des Wasserbaugesetzes über die Anrechnung von Bauzinsen.
+<sup>1</sup> Als Bauten und Anlagen, für deren Erstellung, bauliche Änderung oder Nutzungsänderung eine Bewilligung nach § 28 Absatz 1 WBG einzuholen ist, gelten namentlich
 
-###### § 5 Massnahmen bei drohenden Gefahren
+- a. Wohnbauten,
+- b. Industrie-, Gewerbe- und Dienstleistungsbauten,
+- c. öffentliche Bauten (Kirchen, Schulhäuser, Spitäler, Heime u.a.),
+- d. Sport- und Freizeitanlagen (Badeanlagen, Flosse, Sprungtürme, Einrichtungen für die Erholung und die Fischerei u.a.),
+- e. landwirtschaftliche Bauten und Anlagen,
+- f. Bauten und Anlagen für Gärtnereien und den Gartenbau,
+- g. Erschliessungsanlagen, einschliesslich Verkehrsanlagen (Strassen, Wege, Plätze, Brücken, Stege, Leitungen usw.),
+- h. Lager- und Abstellplätze,
+- i. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen,
+- j. Mauern, Einfriedungen, Dämme, Molen und Uferschutzbauten,
+- k. Eindeckungen und Durchlässe,
+- l. Vorrichtungen für Kiesentnahmen,
+- m. Einrichtungen für die Wasserung, Verankerung oder Landung von Wasserfahrzeugen,
+- n. Bootshäfen, Schiffsstandplätze, Bojen und dergleichen.
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur ist befugt, die zur Abwendung von Gefahren (Hochwasser, Überschwemmungen, Rutschungen usw.) notwendigen Wasserbauarbeiten auszuführen.
+<sup>2</sup> Für Bojen und Schiffsstandplätze ist neben der Bewilligung nach § 28 Absatz 1 WBG keine Baubewilligung nach § 196 des Planungs- und Baugesetzes vom 7. März 1989[^7] erforderlich.
 
-# 3 Gewässerunterhalt
+<sup>3</sup> Für das vereinfachte Bewilligungsverfahren finden die Vorschriften in § 53 Absätze 2 und 3 der Planungs- und Bauverordnung vom 29. Oktober 2013[^8] sinngemäss Anwendung. Zusätzlich kann im vereinfachten Bewilligungsverfahren entschieden werden über
 
-###### § 6 Wuhraufseherin oder -aufseher
+- a. Wege, Brücken, Stege und Leitungen,
+- b. Dämme, Molen und Uferschutzbauten,
+- c. Eindeckungen und Durchlässe,
+- d. Bojen und dergleichen.
 
-<sup>1</sup> Jede Gemeinde bestimmt eine Wuhraufseherin oder einen Wuhraufseher, die oder der mindestens einmal im Jahr, in jedem Fall aber nach einem Hochwasser, die Gewässer zu begehen und dabei deren Zustand und die Besorgung der Uferpflege zu kontrollieren hat. Die Gemeinde kann mit dieser Aufgabe Wuhraufseherinnen oder -aufseher von Wuhrgenossenschaften und Korporationen betrauen.
+###### § 14 Beilagen zum Bewilligungsgesuch
 
-<sup>2</sup> Die Wuhraufseherinnen und -aufseher der Gemeinden sind der Dienststelle Verkehr und Infrastruktur bekannt zu geben.
+<sup>1</sup> Mit dem Bewilligungsgesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen. Die Vorschriften in § 55 der Planungs- und Bauverordnung[^9] finden sinngemäss Anwendung.
 
-<sup>3</sup> Stellt die Wuhraufseherin oder der Wuhraufseher fest, dass Schäden bestehen oder die Gewässer nicht ordnungsgemäss unterhalten oder die Ufer nicht vorschriftsgemäss gepflegt werden, hat sie oder er unverzüglich die Gemeinde zu benachrichtigen, welche die nötigen Vorkehren anordnet. Zugleich ist die Dienststelle Verkehr und Infrastruktur davon in Kenntnis zu setzen. \*
+###### § 15 Gebühren für die Sondernutzung
 
-###### § 7 Uferpflege, Räumungs- und Reinigungsarbeiten
+<sup>1</sup> Innerhalb des in § 36 Absatz 4 WBG festgelegten Gebührenrahmens richtet sich die Höhe der Gebühr ausschliesslich nach den in § 36 Absatz 3 WBG genannten Kriterien.
 
-<sup>1</sup> Die Uferpflege gemäss § 10 Absätze 1 und 2 des Wasserbaugesetzes umfasst insbesondere das Mähen der Böschungen und das Zurückschneiden der Sträucher sowie die Entfernung der den Hochwasserabfluss behindernden Bäume und Sträucher. Vorbehalten bleiben dafür erforderliche Ausnahmebewilligungen.
+<sup>2</sup> Als Bauten und feste Anlagen im Sinn von § 36 Absatz 4a WBG gelten insbesondere Aufschüttungen, Eindeckungen, Eindolungen, Brücken, Stege, Hafenanlagen, Werften, Sprungtürme, Molen, Bojen, Mauern, Dämme, Durchlässe, Wasserungsstellen und Bootshäuser.
 
-<sup>2</sup> Die Räumungs- und Reinigungsarbeiten gemäss § 11 Absatz 4 des Wasserbaugesetzes umfassen insbesondere die Beseitigung von Unrat, Treibgut und Auflandungen sowie das Ausräumen der Geschiebesammler.
+<sup>3</sup> Bei Hafenanlagen und Werften gilt die gesamte beanspruchte Wasserfläche als Grundlage für die Berechnung der Sondernutzungsgebühr nach § 36 Absatz 4a WBG. Dabei sind keine zusätzlichen Gebühren für die Verankerung von Wasserfahrzeugen zu entrichten.
 
-###### § 8 \* Eigenleistungen der Interessierten
+<sup>4</sup> Keine Gebühren sind zu entrichten für
 
-<sup>1</sup> Die Gemeinde kann Interessierten, die Beiträge nach § 28 des Wasserbaugesetzes zu leisten haben, auf deren Gesuch hin gestatten, einzelne Unterhaltsarbeiten in Anrechnung an die Gesamtkosten des Gewässerunterhalts auszuführen, sofern dies aufgrund der gegebenen Verhältnisse angezeigt erscheint.
+- a. die Über-, Unter- oder Durchquerung eines öffentlichen Gewässers mit Leitungen, die der Entsorgung oder Versorgung der Bevölkerung mit Wasser, Energie oder Kommunikationsdiensten dienen,
+- b. Abwasseranlagen von Gemeinden und Gemeindeverbänden,
+- c. Wassernutzungsanlagen im Sinn des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^10],
+- d. öffentliche Strassen und Wege.
 
-###### § 9 Meldung
+###### § 16 Gebührenerhebung
 
-<sup>1</sup> Unterhaltsarbeiten sind der Dienststelle Verkehr und Infrastruktur und der Dienststelle Landwirtschaft und Wald im Voraus zu melden.
+<sup>1</sup> Die Gebührenpflicht entsteht in dem Jahr, in welchem die Baute oder Anlage rechtskräftig bewilligt ist. Sie endet mit dem Jahr, in dem die bewilligte Baute oder Anlage entfernt wird.
 
-# 4 Inanspruchnahme der Gewässer
+<sup>2</sup> Die Gebühren sind innert 30 Tagen seit Rechnungsstellung zu entrichten. Die Rechnungen sind jährlich zu stellen. Im Einzelfall kann die Gebühr für mehrere Jahre gesamthaft erhoben werden.
 
-###### § 10 Bewilligungspflichtige Bauten und Anlagen
+<sup>3</sup> Wird der Gebührenbetrag binnen 30 Tagen seit Rechnungsstellung nicht entrichtet, ist der Gebührenpflichtige zu mahnen. Der Verzugszins beträgt 5 Prozent pro Jahr.
 
-<sup>1</sup> Als Bauten oder Anlagen, für deren Erstellung, bauliche Änderung oder Änderung in der Nutzung eine Bewilligung nach § 32 Absatz 1 des Wasserbaugesetzes einzuholen ist, gelten namentlich
-
-- a. Wohnbauten, Industrie-, Gewerbe- und Dienstleistungsbauten sowie öffentliche Bauten (Kirchen, Schulhäuser, Spitäler, Heime usw.),
-- b. landwirtschaftliche Bauten und Anlagen,
-- c. Bauten und Anlagen für Gärtnereien und den Gartenbau,
-- d. Sport- und Freizeitanlagen (Badeanlagen, Flosse, Sprungtürme, Einrichtungen für die Erholung und die Fischerei usw.),
-- e. Erschliessungsanlagen, einschliesslich Verkehrsanlagen (Strassen, Wege, Plätze, Brücken, Stege, Leitungen usw.),
-- f. Lager- und Abstellplätze,
-- g. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen,
-- h. Mauern, Einfriedungen, Dämme, Molen und Uferschutzbauten,
-- i. Eindeckungen und Durchlässe,
-- j. Vorrichtungen für Kiesentnahmen,
-- k. Einrichtungen für die Wasserung, Verankerung oder Landung von Wasserfahrzeugen,
-- l. Bootshäfen, Bojen und dergleichen.
-
-<sup>2</sup> Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann im vereinfachten Bewilligungsverfahren nach § 37a des Wasserbaugesetzes entschieden werden über
-
-- a. zeitlich befristete Bauten, Anlagen und Änderungen,
-- b. Bauten, Anlagen oder Änderungen mit Baukosten unter 80 000 Franken,
-- c. Veränderungen der Fassaden von Bauten in Gestaltung oder Farbe,
-- d. zonenkonforme Nutzungsänderungen,
-- e. Wege, Brücken, Stege und Leitungen,
-- f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen,
-- g. Mauern, Einfriedungen, Dämme, Molen und Uferschutzbauten,
-- h. Eindeckungen und Durchlässe,
-- i. Bojen und dergleichen,
-- j. andere Bauten, Anlagen oder Änderungen, wenn sich dies bei der Prüfung im Einzelfall rechtfertigt.
-
-<sup>3</sup> Sind neben der Bewilligung nach § 32 Absatz 1 des Wasserbaugesetzes in der gleichen Sache weitere Bewilligungen oder Verfügungen erforderlich und gebieten es die Grundsätze der Koordination, ist auch für die in Absatz 2 angeführten Bauten, Anlagen und Änderungen ein ordentliches Bewilligungsverfahren durchzuführen.
-
-###### § 11 Bewilligungsgesuch, Beilagen
-
-<sup>1</sup> Mit dem Bewilligungsgesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen.
-
-<sup>2</sup> Die Vorschriften in § 62 der Planungs- und Bauverordnung vom 27. November 2001[^4] finden sinngemäss Anwendung.
-
-###### § 12 Kantonale Leit- oder Entscheidsbehörde
-
-<sup>1</sup> Kantonale Behörde im Sinn von § 37 Absatz 5b des Wasserbaugesetzes ist
-
-- a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn die Bewilligung nach § 32 Absatz 1 des Wasserbaugesetzes mit Bewilligungen oder Verfügungen mindestens eines Departementes zu koordinieren ist,
-- b. die Dienststelle Raum und Wirtschaft in den übrigen Fällen.
-
-###### § 13 Koordination
-
-<sup>1</sup> Ist die Bewilligung nach § 32 Absatz 1 des Wasserbaugesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung sinngemäss Anwendung.
-
-###### § 14 Einsprachen
-
-<sup>1</sup> Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
+<sup>4</sup> Für temporäre Bauten und Anlagen ist die Gebühr mindestens für ein Jahr zu erheben.
 
 # 5 Schlussbestimmungen
 
-###### § 15 Aufhebung eines Erlasses
+###### § 17 Änderung von Erlassen
 
-<sup>1</sup> Die Wasserbauverordnung vom 11. Juli 1980[^5] wird aufgehoben.
+<sup>1</sup> In den folgenden Erlassen werden die einfachen Verweise auf das Wasserbaugesetz oder das kantonale Wasserbaugesetz vom 30. Januar 1979[^11] durch Verweise auf das Wasserbaugesetz vom 17. Juni 2019[^12] ersetzt:
 
-###### § 16 Änderung von Erlassen
+- a. Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003[^13],
+- b. Verordnung zum Schutz des Rotsees und seiner Ufer vom 30. April 2013[^14],
+- c. Verordnung zum Schutz des Tuetensees und seiner Umgebung vom 7. Juli 2009[^15],
+- d. Reklameverordnung vom 3. Juni 1997[^16],
+- e. Strassenverordnung vom 19. Januar 1996[^17].
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^6] geändert:
-
-- a. Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003[^7],
-- b. Verordnung über die Schiffahrt vom 11. Januar 1982[^8].
-
-###### § 17 Inkrafttreten
-
-<sup>1</sup> Die Verordnung tritt am 1. April 2004 in Kraft. Sie ist zu veröffentlichen.
-
-G 2004 231
+G 2019-044
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 23.03.2004 | 01.04.2004 | Erstfassung | G 2004 231 |
-| § 6 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
-| § 8 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| Erlass | 15.10.2019 | 01.01.2020 | Erstfassung | G 2019-044 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 23.03.2004 | 01.04.2004 | Erlass | Erstfassung | G 2004 231 |
-| 11.12.2007 | 01.01.2008 | § 6 Abs. 3 | geändert | G 2007 445 |
-| 11.12.2007 | 01.01.2008 | § 8 | geändert | G 2007 445 |
+| 15.10.2019 | 01.01.2020 | Erlass | Erstfassung | G 2019-044 |
 
 [^1]: SRL Nr. 760
-[^2]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in den §§ 1 und 12 die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
-[^4]: SRL Nr. 736. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^5]: G 1980 127 (SRL Nr. 760a)
-[^6]: Die Erlassänderungen, die der Regierungsrat am 23. März 2004 zusammen mit der Wasserbauverordnung beschlossen hat, bilden gemäss § 16 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 3. April 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 238). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^7]: SRL Nr. 771
-[^8]: SRL Nr. 787
+[^2]: SRL Nr. 760
+[^3]: SRL Nr. 40
+[^4]: SR 814.201
+[^5]: SRL Nr. 717
+[^6]: SRL Nr. 770
+[^7]: SRL Nr. 735
+[^8]: SRL Nr. 736
+[^9]: SRL Nr. 736
+[^10]: SRL Nr. 770
+[^11]: G 1979 61 (SRL Nr. 760)
+[^12]: SRL Nr. 760
+[^13]: SRL Nr. 711c
+[^14]: SRL Nr. 711d
+[^15]: SRL Nr. 711g
+[^16]: SRL Nr. 739
+[^17]: SRL Nr. 756
