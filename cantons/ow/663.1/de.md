@@ -1,551 +1,484 @@
 ---
 jurisdiction: "OW"
 number: "663.1"
-title: "Gesetz über das Elektrizitätswerk Obwalden"
+title: "Gesetz über das Elektrizitätswerk Obwalden und die Stromversorgung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/67372/de"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/663.1/versions/1734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13133"
-format: "pdf"
+format: "lexwork"
 ---
 
 663.1
-Gesetz
-über das Elektrizitätswerk Obwalden
-vom 22. September 2004 (Stand 1. Januar 2017)
+
+Gesetz<br>über das Elektrizitätswerk Obwalden und die Stromversorgung \*
+
+(EWOG)
+
+vom 22.09.2004 (Stand 01.01.2020)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 35 Absatz 2 und Artikel 60 der Kantonsverfassung vom
-19. Mai 19681),
+
+in Ausführung von Artikel 30 Absatz 1 des Bundesgesetzes über die Stromversorgung vom 23. März 2007 (Stromversorgungsgesetz, StromVG)[^1],
+
+gestützt auf Artikel 35 Absatz 2 und Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^2], \*
+
 beschliesst:
-1. Rechtsform, Auftrag und Dotationskapital
-Art. 1
 
-Rechtsform
+# 1. Rechtsform, Auftrag und Dotationskapital des Elektrizitätswerks Obwalden \*
 
-1
+###### Art. 1 Rechtsform
 
-Das Elektrizitätswerk Obwalden (im Folgenden Werk genannt) ist eine
-öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in
-Kerns.
-Art. 2
+<sup>1</sup> Das Elektrizitätswerk Obwalden (im Folgenden «EWO» genannt) ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Kerns. \*
 
-Zweck und Auftrag
+###### Art. 2 Zweck und Auftrag
 
-1
+<sup>1</sup> Der öffentliche Auftrag an das EWO umfasst: \*
 
-Der öffentliche Auftrag an das Werk umfasst:
-a.
-die sichere, wirtschaftliche und umweltschonende Versorgung im
-Kanton Obwalden mit elektrischer Energie;
-b.
-die Förderung rationeller Energienutzung und der Einsatz erneuerbarer Energie im Rahmen marktwirtschaftlicher Dienstleistungen.
-Art. 3
-1
+- a. die sichere, wirtschaftliche und umweltschonende Versorgung im Kanton Obwalden mit elektrischer Energie;
+- b. die Förderung rationeller Energienutzung und der Einsatz erneuerbarer Energie im Rahmen marktwirtschaftlicher Dienstleistungen.
 
-Aufgaben
-a. Grundauftrag im Einzelnen
+###### Art. 3 Aufgaben a. Grundauftrag im Einzelnen
 
-Das Werk:
-a.
-erzeugt elektrische Energie durch den Betrieb eigener Kraftwerke
-und beteiligt sich an Produktionsgesellschaften;
-b.
-stellt allein die Verteilung elektrischer Energie im Kantonsgebiet
-durch den Bau, die Beschaffung und den Betrieb von Verteilanlagen
-sicher;
-1)
+<sup>1</sup> Das EWO: \*
 
-GDB 101.0
+- a. \* erzeugt elektrische Energie durch den Bau und den Betrieb eigener Kraftwerke und kann sich an Produktionsgesellschaften beteiligen;
+- b. \* stellt die Versorgung mit elektrischer Energie im Rahmen der ihm zugewiesenen Netzgebiete sicher;
+- c. beschafft, verkauft und tauscht elektrische Energie aus;
+- d. fördert die Nutzung erneuerbarer Energieformen;
+- e. informiert und berät in Fragen der Stromversorgung und -anwendung.
 
-OGS 2004, 96
+<sup>2</sup> Das EWO kann ferner insbesondere: \*
 
-663.1
-c.
-d.
-e.
+- a. Energie aus Wärme-Kraft-Kopplungsanlagen, Holzschnitzel- und anderen Energiegewinnungsanlagen aufbereiten und verteilen;
+- b. das eigene Leitungsnetz für Telekommunikations- und andere damit zusammenhängende Dienstleistungen bereitstellen;
+- c. das Installationsgeschäft ausüben.
 
-beschafft, verkauft und tauscht elektrische Energie aus;
-fördert die Nutzung erneuerbarer Energieformen;
-informiert und berät in Fragen der Stromversorgung und -anwendung.
+<sup>3</sup> Das EWO kann auch ausserhalb des Kantonsgebiets tätig sein. Es ist ferner berechtigt, sämtliche Tätigkeiten auszuüben, die mit seinen Aufgaben unmittelbar oder mittelbar zusammenhängen. Es kann sich hiezu an öffentlich-rechtlichen oder privatrechtlichen Unternehmen beteiligen sowie Betriebsbereiche nach Absatz 2 sowie die überregionalen Verteilanlagen in rechtlich eigenständige Einheiten überführen. \*
 
-2
+###### Art. 4 b. kaufmännische und betriebswirtschaftliche Führung
 
-Das Werk kann ferner insbesondere:
-a.
-Energie aus Wärme-Kraft-Kopplungsanlagen, Holzschnitzel- und anderen Energiegewinnungsanlagen aufbereiten und verteilen;
-b.
-das eigene Leitungsnetz für Telekommunikations- und andere damit
-zusammenhängende Dienstleistungen bereitstellen;
-c.
-das Installationsgeschäft ausüben.
-3
+<sup>1</sup> Das EWO wird nach anerkannten kaufmännischen und betriebswirtschaftlichen Grundsätzen geführt. Die Ergebnisse der einzelnen Geschäftsbereiche sind gesondert auszuweisen. \*
 
-Das Werk kann auch ausserhalb des Kantonsgebiets tätig sein. Es ist
-ferner berechtigt, sämtliche Tätigkeiten auszuüben, die mit seinen Aufgaben unmittelbar oder mittelbar zusammenhängen. Es kann sich hiezu an
-öffentlich-rechtlichen oder privatrechtlichen Unternehmen beteiligen sowie
-Betriebsbereiche nach Absatz 2 sowie die überregionalen Verteilanlagen
-in rechtlich eigenständige Einheiten überführen.
-Art. 4
+<sup>2</sup> Das EWO soll einen dem eingesetzten Kapital angemessenen Gewinn erwirtschaften. \*
 
-b. kaufmännische und betriebswirtschaftliche Führung
+###### Art. 5–7 \* …
 
-1
+###### Art. 8 Dotationskapital
 
-Das Werk wird nach anerkannten kaufmännischen und betriebswirtschaftlichen Grundsätzen geführt. Die Ergebnisse der einzelnen Geschäftsbereiche sind gesondert auszuweisen.
-2
+<sup>1</sup> Das Dotationskapital des EWO beträgt 7,5 Millionen Franken, woran der Kanton mit acht Fünfzehnteln und die sieben Einwohnergemeinden mit je einem Fünfzehntel beteiligt sind. \*
 
-Das Werk soll einen angemessenen Gewinn erzielen.
+<sup>2</sup> Das EWO hat das Dotationskapital angemessen zu verzinsen. Das Kapitalrisiko ist im Zinsfuss zu berücksichtigen. \*
 
-Art. 5
+<sup>3</sup> Das Dotationskapital kann zur Erfüllung der Aufgaben des EWO auf Antrag des Verwaltungsrats durch Kantonsratsbeschluss erhöht werden. Die Gemeinden können sich an der Erhöhung im ursprünglichen Verhältnis beteiligen. \*
 
-c. während der Geltung des Stromversorgungsmonopols
+# 2. Organisation des EWO \*
 
-1
+## 2.1. Aufgaben des Kantons
 
-Das Werk hat das Recht, die Verbraucher im Kanton weiterhin allein mit
-elektrischer Energie zu versorgen.
-2
-
-Solange das staatliche Monopol für die Versorgung mit elektrischer
-Energie Bestand hat, ist das Werk verpflichtet:
-a.
-alle dem bestehenden Netz angeschlossenen Abnehmer und Abnehmerinnen mit elektrischer Energie zu versorgen;
-b.
-eine Stromtarifordnung zu erlassen und zu veröffentlichen.
-3
-
-In Berücksichtigung der Marktverhältnisse kann das Werk von den Tarifen im Einzelfall abweichen.
-
-2
-
-663.1
-Art. 6
-
-d. nach der Aufhebung des Stromversorgungsmonopols
-
-1
-
-Nach der Aufhebung des Monopols für die Stromversorgung ist das
-Werk verpflichtet:
-a.
-den Netzanschluss innerhalb der Bauzonen sicherzustellen;
-b.
-die bestehenden Netzanschlüsse ausserhalb der Bauzonen zu erhalten;
-c.
-alle Abnehmer und Abnehmerinnen in seinem Netzgebiet, welche
-nicht von der Möglichkeit der freien Wahl des Lieferanten bzw. der
-Lieferantin Gebrauch machen, diskriminierungsfrei mit elektrischer
-Energie zu versorgen; die Preise werden veröffentlicht;
-d.
-seinen Abnehmern und Abnehmerinnen innerhalb der gleichen Abnehmergruppe für gleiche Netzleistungen gleiche Preise zu verrechnen.
-Art. 7
-
-e. Erschliessungsaufgaben
-
-1
-
-Das Werk nimmt die den Gemeinden auf Grund des Bau- und Planungsrechts obliegenden Pflichten und Rechte zur Erschliessung im Bereich
-der Verteilung elektrischer Energie ausschliesslich wahr.
-2
-
-Der Kanton kann nach Anhörung des betreffenden Einwohnergemeinderats Änderungen der Anschlusspflicht ausserhalb der Bauzonen beschliessen, sofern dies durch ein öffentliches Interesse gerechtfertigt,
-technisch möglich, wirtschaftlich vertretbar und Eigenversorgung nicht zumutbar ist sowie die Anschlussberechtigten die Kosten für Zuleitung und
-Anschluss übernehmen.
-Art. 8
-
-Dotationskapital
-
-1
-
-Das Dotationskapital des Werks beträgt 7,5 Millionen Franken, woran
-der Kanton mit acht Fünfzehnteln und die sieben Einwohnergemeinden
-mit je einem Fünfzehntel beteiligt sind.
-2
-
-Das Werk hat das Dotationskapital angemessen zu verzinsen. Das Kapitalrisiko ist im Zinsfuss zu berücksichtigen.
-3
-
-Das Dotationskapital kann zur Erfüllung der Aufgaben des Werks auf Antrag des Verwaltungsrats durch Kantonsratsbeschluss erhöht werden. Die
-Gemeinden können sich an der Erhöhung im ursprünglichen Verhältnis
-beteiligen.
-
-3
-
-663.1
-2. Organisation
-2.1. Aufgaben des Kantons
-Art. 9
-
-Kantonsrat
-
-1
-
-Der Kantonsrat:
-a.
-übt die Oberaufsicht aus;
-b.
-genehmigt jährlich den Geschäftsbericht und die Jahresrechnung
-und entlastet die Organe des Werks;
-c.
-genehmigt Beteiligungen, welche acht Millionen Franken, und
-Neuinvestitionen, welche 20 Millionen Franken übersteigen;
-d.
-beschliesst nach Anhörung der Einwohnergemeinden Änderungen
-des Dotationskapitals.
-Art. 10
-1
-
-Regierungsrat
-
-Der Regierungsrat:
-a.
-übt die Aufsicht über das Werk aus und regelt die Modalitäten;
-b.
-regelt die Modalitäten der Wahl und Abberufung des Verwaltungsrats; wählt auf eine Amtsdauer von vier Jahren die Mitglieder und
-das Präsidium und genehmigt deren Entschädigung;
-c.
-bestimmt die Revisionsstelle;
-d.
-prüft jährlich den Geschäftsbericht und gestützt auf den Revisionsbericht die Jahresrechnung des Werks und der Gesellschaften, an
-welchen das Werk mehrheitlich beteiligt ist, und stellt dem Kantonsrat Antrag;
-e.
-kann die Abklärung von Sonderfragen veranlassen;
-f.
-bestimmt abschliessend über die Verteilung des Bilanzgewinns unter
-Berücksichtigung von Art. 21 dieses Gesetzes;
-g.
-legt den Zinssatz und die Einzelheiten der Verzinsung des Dotationskapitals abschliessend fest;
-h.
-entscheidet über Anschlüsse an das Versorgungsnetz ausserhalb
-der Bauzone nach Art. 7 Abs. 2 dieses Gesetzes;
-i.
-legt den Zeitpunkt der Aufhebung des Stromversorgungsmonopols
-fest. Er kann dabei nach Kundensegmenten staffeln.
-
-4
-
-663.1
-2.2 Organe des Werks
-Art. 11
-
-Organe
-
-1
-
-Die Organe des Werks sind:
-a.
-der Verwaltungsrat;
-b.
-die Direktion;
-c.
-die Revisionsstelle.
-Art. 12
-
-Verwaltungsrat
-a. Anzahl
-
-1
-
-Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern. Den
-Einwohnergemeinderäten sowie dem Verwaltungsrat steht das Vorschlagsrecht zu.
-Art. 13
-
-b. Aufgaben
-
-1
-
-Der Verwaltungsrat führt die Geschäfte des Werks, soweit er die Geschäftsführung nicht übertragen hat und nach diesem Gesetz nicht eine
-andere kantonale Behörde zuständig ist.
-2
-
-Er hat die folgenden unentziehbaren und unübertragbaren Aufgaben:
-a.
-die Oberleitung des Werks auszuüben und die nötigen Weisungen
-zu erteilen;
-b.
-die Organisation des Werks festzulegen und ein Organisationsreglement zu erlassen;
-c.
-das Rechnungswesen und die Finanzkontrolle auszugestalten sowie
-die Finanzplanung festzulegen;
-d.
-die mit der Geschäftsführung (Direktion) und Vertretung beauftragten Personen zu ernennen und abzuberufen;
-e.
-die Oberaufsicht über die mit der Geschäftsführung betrauten Personen auszuüben, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen;
-f.
-den Geschäftsbericht zu erstellen sowie in den durch den Regierungsrat zu entscheidenden Geschäften nach Art. 10 Bst. b, c und d
-sowie f bis k dieses Gesetzes Antrag zu stellen;
-g.
-die generellen Anstellungsbedingungen des Personals auf der
-Grundlage des Obligationenrechts festzulegen;
-h.
-das Geschäftsjahr festzulegen;
-i.
-Dritte mit der Leistungserbringung zu beauftragen;
-5
-
-663.1
-k.
-
-die Stromtarife festzusetzen und zu veröffentlichen.
-
-3
-
-Im Übrigen gelten die Vorschriften von Art. 716a ff. des Obligationenrechts2) sinngemäss.
-Art. 14
-
-Direktion
-
-1
-
-Die Direktion ist das geschäftsführende Organ des Werks. Stellung, Aufgaben und Befugnisse im Einzelnen werden vom Verwaltungsrat im Organisationsreglement festgelegt.
-Art. 15
-
-Revisionsstelle
+###### Art. 9 Kantonsrat
 
-1
-
-Die Revisionsstelle muss sinngemäss die Anforderungen an die Befähigung nach Art. 727a ff. des Obligationenrechts3) erfüllen. Sie prüft jährlich
-die Rechnung nach den gesetzlichen Vorschriften und den anerkannten
-schweizerischen Revisionsgrundsätzen.
-2
+<sup>1</sup> Der Kantonsrat:
 
-Sie erstattet dem Verwaltungsrat Bericht und Antrag zuhanden des Regierungsrats.
-3. Besondere Bestimmungen
-Art. 16
+- a. übt die Oberaufsicht aus;
+- b. \* genehmigt jährlich den Geschäftsbericht und die Jahresrechnung und entlastet die Organe des EWO;
+- c. genehmigt Beteiligungen, welche acht Millionen Franken, und Neuinvestitionen, welche 20 Millionen Franken übersteigen;
+- d. \* beschliesst nach Anhörung der Einwohnergemeinden Änderungen des Dotationskapitals;
+- e. \* nimmt von der Eigentümerstrategie einschliesslich künftiger Änderungen derselben Kenntnis.
 
-Sorgfaltspflicht und Datenschutz
+###### Art. 10 Regierungsrat
 
-1
+<sup>1</sup> Der Regierungsrat:
 
-Für die Mitglieder des Verwaltungsrats und der Direktion sowie die Revisionsstelle gilt die Sorgfalts- und Treuepflicht nach Art. 717 Abs. 1
-bzw. 728 ff. des Obligationenrechts4) sinngemäss.
-2
+- a. \* übt die Aufsicht über das EWO aus und regelt die Modalitäten;
+- a1. \* legt im Rahmen der Eigentümerstrategie zusammen mit den übrigen Eigentümern die unternehmerischen, wirtschaftlichen und politischen Ziele des Kantons und der Einwohnergemeinden als Eigentümer sowie die Vorgaben zur Führung, Kontrolle, Effizienz und Transparenz fest, überprüft diese periodisch und nimmt bei Bedarf entsprechende Anpassungen vor;
+- b. regelt die Modalitäten der Wahl und Abberufung des Verwaltungsrats; wählt auf eine Amtsdauer von vier Jahren die Mitglieder und das Präsidium und genehmigt deren Entschädigung;
+- c. bestimmt die Revisionsstelle;
+- d. \* prüft jährlich den Geschäftsbericht und gestützt auf den Revisionsbericht die Jahresrechnung des EWO und der Gesellschaften, an welchen das EWO mehrheitlich beteiligt ist, und stellt dem Kantonsrat Antrag;
+- e. kann die Abklärung von Sonderfragen veranlassen;
+- f. \* …
+- g. legt den Zinssatz und die Einzelheiten der Verzinsung des Dotationskapitals abschliessend fest;
+- h.–i. \* …
 
-Der Datenschutz richtet sich sinngemäss nach den Vorschriften des
-Staatsverwaltungsgesetzes5).
-Art. 17
-1
+## 2.2 Organe des EWO \*
 
-Haftung
+###### Art. 11 Organe
 
-Für Verbindlichkeiten sowie Dritten zugefügten Schaden haftet ausschliesslich das Werk mit seinem eigenen Vermögen.
+<sup>1</sup> Die Organe des EWO sind: \*
 
-2)
-3)
-4)
-5)
+- a. der Verwaltungsrat;
+- b. \* die Geschäftsleitung;
+- c. die Revisionsstelle.
 
-6
+###### Art. 12 Verwaltungsrat a. Anzahl
 
-SR 220
-SR 220
-SR 220
-GDB 130.1
+<sup>1</sup> Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern. Den Einwohnergemeinderäten sowie dem Verwaltungsrat steht das Vorschlagsrecht zu.
 
-663.1
-2
+###### Art. 13 b. Aufgaben
 
-Die Mitglieder des Verwaltungsrats, der Direktion sowie der Revisionsstelle haften dem Werk sowie dem Kanton und den Gemeinden für den
-Schaden, den sie durch schuldhafte Verletzung ihrer Sorgfaltspflichten
-verursachen. Für die Haftung aus hoheitlicher Tätigkeit ist das Haftungsgesetz6) massgebend.
-Art. 18
+<sup>1</sup> Der Verwaltungsrat führt die Geschäfte des EWO, soweit er die Geschäftsführung nicht übertragen hat und nach diesem Gesetz nicht eine andere kantonale Behörde zuständig ist. \*
 
-Zurverfügungstellung von öffentlichem Grund und Boden
+<sup>2</sup> Er hat die folgenden unentziehbaren und unübertragbaren Aufgaben:
 
-1
+- a. \* die Oberleitung des EWO auszuüben und die nötigen Weisungen zu erteilen;
+- b. \* die Organisation des EWO festzulegen und ein Organisationsreglement zu erlassen;
+- c. das Rechnungswesen und die Finanzkontrolle auszugestalten sowie die Finanzplanung festzulegen;
+- d. \* die mit der Geschäftsführung (Geschäftsleitung) und Vertretung beauftragten Personen zu ernennen und abzuberufen;
+- e. die Oberaufsicht über die mit der Geschäftsführung betrauten Personen auszuüben, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen;
+- f. \* den Geschäftsbericht zu erstellen sowie in den durch den Regierungsrat zu entscheidenden Geschäften nach Art. 10 Bst. a1, b, c und d sowie g dieses Gesetzes Antrag zu stellen;
+- g. die generellen Anstellungsbedingungen des Personals auf der Grundlage des Obligationenrechts festzulegen;
+- h. das Geschäftsjahr festzulegen;
+- i. Dritte mit der Leistungserbringung zu beauftragen;
+- k. \* die Elektrizitätstarife und Netznutzungstarife festzusetzen und zu veröffentlichen.
 
-Kanton und Gemeinden sowie andere öffentlich-rechtliche Körperschaften und Anstalten sind verpflichtet, dem Werk für die Verteilnetze ihren im
-Gemeingebrauch stehenden öffentlichen Grund und Boden unentgeltlich
-zur Verfügung zu stellen.
-2
+<sup>2a</sup> Der Verwaltungsrat übt seine Tätigkeit im Einklang mit der Eigentümerstrategie gemäss Art. 10 Bst. a1 dieses Gesetzes aus. \*
 
-Das Leitungseigentum des Werks für Verteilleitungen steht dem Werk
-bis zum Anschlussüberstromunterbrecher zu, auch wenn die Leitung über
-privates Gelände führt.
-3
+<sup>3</sup> Im Übrigen gelten die Vorschriften von Art. 716a ff. des Obligationenrechts[^3] sinngemäss.
 
-Der Verlauf der Leitungen wird ins Geoinformationssystem aufgenommen. *
-Art. 19
+###### Art. 14 Geschäftsleitung \*
 
-Wohlerworbene Rechte
+<sup>1</sup> Die Geschäftsleitung ist das operative Führungsorgan des EWO. Stellung, Aufgaben und Befugnisse im Einzelnen werden vom Verwaltungsrat im Organisationsreglement festgelegt. \*
 
-1
+###### Art. 15 Revisionsstelle
 
-Im Rahmen erteilter Konzessionen oder wohlerworbener Rechte an
-Gewässern bestehende Ansprüche unabhängiger Produzenten oder
-Rechte an bestehenden Leitungen und Anlagen bleiben gewahrt.
-Art. 20
+<sup>1</sup> Die Revisionsstelle muss sinngemäss die Anforderungen an die Befähigung nach Art. 727a ff. des Obligationenrechts[^4] erfüllen. Sie prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und den anerkannten schweizerischen Revisionsgrundsätzen.
 
-Elektrizitätspreise und Rechtsbeziehungen
+<sup>2</sup> Sie erstattet dem Verwaltungsrat Bericht und Antrag zuhanden des Regierungsrats.
 
-1
+# 3. Besondere Bestimmungen zum EWO \*
 
-Bei der Festsetzung des Strompreises für die im Kanton abzugebende
-elektrische Energie sind das langfristige Fortbestehen des Unternehmens,
-dessen Investitionsbedarf, die Interessen der Bevölkerung sowie die wirtschaftliche Entwicklung zu berücksichtigen.
-2
+###### Art. 16 Sorgfaltspflicht und Datenschutz
 
-Die Rechtsbeziehungen zu den Kundinnen und Kunden sowie Dritten
-unterstehen dem privaten Recht. Soweit das Werk Erschliessungsaufgaben nach Art. 7 Abs. 1 dieses Gesetzes erfüllt, gelten die öffentlich-rechtlichen Vorschriften.
-Art. 21
+<sup>1</sup> Für die Mitglieder des Verwaltungsrats und der Geschäftsleitung sowie die Revisionsstelle gilt die Sorgfalts- und Treuepflicht nach Art. 717 Abs. 1 bzw. 728 ff. des Obligationenrechts[^5] sinngemäss. \*
 
-Verteilung des auszuschüttenden Reingewinns
+<sup>2</sup> Der Datenschutz richtet sich sinngemäss nach den Vorschriften des Staatsverwaltungsgesetzes[^6].
 
-1
+###### Art. 17 Haftung
 
-Der auszuschüttende Teil des Reingewinns erfolgt nach der Höhe des
-Dotationskapitals. *
-6)
+<sup>1</sup> Für Verbindlichkeiten sowie Dritten zugefügten Schaden haftet ausschliesslich das EWO mit seinem eigenen Vermögen. \*
 
-GDB 130.3
-7
+<sup>2</sup> Die Mitglieder des Verwaltungsrats, der Geschäftsleitung sowie der Revisionsstelle haften dem EWO sowie dem Kanton und den Gemeinden für den Schaden, den sie durch schuldhafte Verletzung ihrer Sorgfaltspflichten verursachen. Für die Haftung aus hoheitlicher Tätigkeit ist das Haftungsgesetz[^7] massgebend. \*
 
-663.1
-Art. 22
-1
+###### Art. 18 Zurverfügungstellung von öffentlichem Grund und Boden
 
-Steuerfreiheit
+<sup>1</sup> Kanton und Gemeinden sowie andere öffentlich-rechtliche Körperschaften und Anstalten sind verpflichtet, dem EWO für die Verteilnetze ihren im Gemeingebrauch stehenden öffentlichen Grund und Boden unentgeltlich zur Verfügung zu stellen. \*
 
-Das Werk hat keine Staats- und Gemeindesteuern zu entrichten.
+<sup>2</sup> Das Leitungseigentum des EWO für Verteilleitungen steht dem EWO bis zum Anschlussüberstromunterbrecher zu, auch wenn die Leitung über privates Gelände führt. \*
 
-4. Übergangs- und Schlussbestimmungen
-Art. 23
+<sup>3</sup> Der Verlauf der Leitungen wird ins Geoinformationssystem aufgenommen. \*
 
-Übergangsbestimmung
+###### Art. 19 Wohlerworbene Rechte
 
-1
+<sup>1</sup> Im Rahmen erteilter Konzessionen oder wohlerworbener Rechte an Gewässern bestehende Ansprüche unabhängiger Produzenten oder Rechte an bestehenden Leitungen und Anlagen bleiben gewahrt.
 
-Der Regierungsrat ist ermächtigt alle vorbereitenden Handlungen und
-Massnahmen, die ihm auf Grund von Art. 10 dieses Gesetzes zustehen,
-zu treffen, um die rechtzeitige Umsetzung dieses Gesetzes zu ermöglichen. Wo nach diesem Gesetz Organe Anträge stellen, kann er auf die
-Anträge der bisherigen so bezeichneten Organe des Werks abstellen.
-2
+###### Art. 20 Elektrizitätstarife und Rechtsbeziehungen \*
 
-Bis zum Erlass neuer Regelungen bzw. Abschluss neuer Vereinbarungen gelten die bisherigen Rechtsbeziehungen zu Dritten nach den bisherigen Bestimmungen und Vereinbarungen weiter.
-3
+<sup>1</sup> Bei der Festsetzung der Elektrizitätstarife sind die bundesrechtlichen Vorgaben gemäss Stromversorgungsgesetzgebung des Bundes massgebend. Dabei sind für die im Kanton abzugebende Energie das langfristige Fortbestehen des Unternehmens, dessen Investitionsbedarf, die Interessen der Bevölkerung sowie die wirtschaftliche Entwicklung zu berücksichtigen. \*
 
-Der Regierungsrat kann weitere übergangsrechtliche Bestimmungen für
-einen reibungslosen Übergang erlassen.
-Art. 24
+<sup>2</sup> Die Rechtsbeziehungen zu den Kundinnen und Kunden sowie Dritten unterstehen dem privaten Recht. Soweit das EWO Aufgaben gemäss Art. 22a ff. dieses Gesetzes erfüllt, gelten die öffentlich-rechtlichen Vorschriften. \*
 
-Aufhebung bisherigen Rechts
+###### Art. 21 Verteilung des auszuschüttenden Reingewinns
 
-1
+<sup>1</sup> Der auszuschüttende Teil des Reingewinns erfolgt nach der Höhe des Dotationskapitals und richtet sich nach den Vorgaben der Eigentümerstrategie, die eine Regelung zwischen dem Kanton, den Einwohnergemeinden und dem EWO hinsichtlich der Höhe des auszuschüttenden Teils des Reingewinns beinhaltet. \*
 
-Es werden aufgehoben:
-a.
-das Gesetz über das Elektrizitätswerk Obwalden vom 29. November 19817);
-b.
-die Verordnung über das Elektrizitätswerk Obwalden vom 18. Dezember 19818);
-c.
-der Kantonsratsbeschluss über die Erhöhung des Dotationskapitals
-des Elektrizitätswerks Obwalden vom 13. November 19929).
-Art. 25
+###### Art. 22 Steuerfreiheit
 
-Inkrafttreten
+<sup>1</sup> Das EWO hat keine Staats- und Gemeindesteuern zu entrichten. \*
 
-1
+# 3a. Vollzug der Stromversorgungsgesetzgebung des Bundes \*
 
-Dieses Gesetz tritt unter Vorbehalt der Annahme des Verfassungsnachtrags (Neuregelung des Elektrizitätswerks Obwalden) am 1. Januar 2005
-in Kraft.10)
-2
+###### Art. 22a \* Zuteilung der Netzgebiete a. Zuständigkeiten
 
-Art. 10 und 22 treten unmittelbar nach der Rechtsgültigkeit dieses Gesetzes in Kraft.
-7)
-8)
-9)
-10)
+<sup>1</sup> Der Regierungsrat entscheidet über die Zuteilung der Netzgebiete. Er hat vorgängig die Netzeigentümer, die Netzbetreiber sowie die Gemeinden anzuhören.
 
-8
+###### Art. 22b \* b. Grundsätze für die Zuteilung
 
-OGS 1983, 28, OGS 1999, 31
-OGS 1983, 29, OGS 1999, 32
-OGS 1993, 62
-In Kraft seit 1. Januar 2005 (OGS 2004, 79)
+<sup>1</sup> Die Zuteilung der Netzgebiete hat flächendeckend über das gesamte Kantonsgebiet zu erfolgen.
 
-663.1
-3
+<sup>2</sup> Die Netzgebiete werden für die Netzebene 7 bezeichnet. Für die Netzebenen 3 und 5 hat eine Netzgebietszuweisung zu erfolgen, sofern ein künftiger Bedarf absehbar ist.
 
-Dieses Gesetz unterliegt dem fakultativen Referendum.
+<sup>3</sup> Bei Zuteilung der Netzgebiete hat der Regierungsrat:
 
-Informationen zum Erlass
+- a. soweit als möglich bestehende Eigentumsverhältnisse an den Elektrizitätsnetzen sowie bestehende, vertragliche Verhältnisse betreffend den Bau, Betrieb und Unterhalt der Elektrizitätsnetze zu berücksichtigen;
+- b. bestehende Netzgebiete grundsätzlich nicht aufzuteilen, wobei Ausnahmen aus besonderen Gründen zulässig sind;
+- c. eine rechtsgleiche, transparente und diskriminierungsfreie Zuteilung der Netzgebiete sicherzustellen;
+- d. eine sichere, effiziente und kostengünstige Stromversorgung zu gewährleisten.
+
+###### Art. 22c \* c. Pflichten der Netzeigentümer sowie der Netzbetreiber
+
+<sup>1</sup> Betreibt ein Netzeigentümer das Netz nicht selber, so hat er sämtliche Massnahmen des Netzbetreibers zu dulden, welche der Erfüllung der Grundversorgung, der Versorgungssicherheit und der Leistungsaufträge gemäss Art. 22e dieses Gesetzes dienen.
+
+<sup>2</sup> Sämtliche Netzeigentümer sowie Netzbetreiber sind verpflichtet, dem Bau- und Raumentwicklungsdepartement sämtliche relevanten Änderungen im Zusammenhang mit dem Betrieb und dem Eigentum umgehend zu melden.
+
+###### Art. 22d \* d. Anpassungen und Aufhebungen der Zuteilung
+
+<sup>1</sup> Nach der erstmaligen Zuteilung der Netzgebiete nimmt der Regierungsrat aufgrund eines Gesuchs eines Netzbetreibers, einer Meldung gemäss Art. 22c Abs. 2 dieses Gesetzes oder von Amtes wegen entsprechende Anpassungen an der Zuteilung der Netzgebiete vor.
+
+<sup>2</sup> Der Regierungsrat kann eine Zuteilung eines bestimmten Netzgebiets entschädigungslos ganz oder teilweise aufheben, wenn:
+
+- a. der Netzbetreiber ein entsprechendes Gesuch stellt;
+- b. die Versorgung nicht mehr gewährleistet ist;
+- c. gesetzliche Bestimmungen oder wichtige Nebenbestimmungen im Zusammenhang mit der Zuteilung eines Netzgebiets oder mit dem Leistungsauftrag trotz Ansetzung einer Nachfrist verletzt werden.
+
+###### Art. 22e \* Leistungsauftrag
+
+<sup>1</sup> Der Regierungsrat kann Netzbetreibern einen Leistungsauftrag erteilen, insbesondere für:
+
+- a. die Sicherstellung der Grundversorgung;
+- b. die Sicherstellung der Versorgungssicherheit im Netzbereich;
+- c. die Steigerung der Energieeffizienz;
+- d. das Erbringen von Energiedienstleistungen.
+
+<sup>2</sup> Bei der Erteilung von Leistungsaufträgen sind Wettbewerbsverzerrungen zwischen den Netzbetreibern zu vermeiden.
+
+###### Art. 22f \* Anschluss innerhalb des Netzgebiets
+
+<sup>1</sup> Innerhalb des ihm zugeteilten Netzgebiets ist ausschliesslich der bezeichnete Netzbetreiber zur Gewährleistung des Netzanschlusses verpflichtet.
+
+<sup>2</sup> Der Regierungsrat kann Netzbetreiber verpflichten, Endverbraucher ausserhalb der Bauzone, welche nicht aufgrund des Bundesrechts anzuschliessen sind, an ihr Netz anzuschliessen, sofern:
+
+- a. die Anschlusskosten für den Endverbraucher unverhältnismässig hoch sind;
+- b. eine Selbstversorgung für den Endverbraucher nicht zumutbar ist;
+- c. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirtschaftlich zumutbar ist.
+
+<sup>3</sup> Die Kosten für den Anschluss an das Netz sind grundsätzlich von den Endverbrauchern ausserhalb der Bauzone zu tragen.
+
+<sup>4</sup> Abweichende Kostenregelungen sind im Rahmen der bundesrechtlichen Vorschriften zulässig, soweit die Beiträge der Endverbraucher die tatsächlichen Kosten nicht übersteigen. Können sich die Parteien über die Kostentragung nicht einigen, entscheidet das Bau- und Raumentwicklungsdepartement.
+
+<sup>5</sup> Für die Anschlusskosten der Elektrizitätserzeuger gilt die Regelung der Energiegesetzgebung des Bundes.
+
+###### Art. 22g \* Anschluss ausserhalb des Netzgebiets
+
+<sup>1</sup> Der Regierungsrat kann Netzbetreiber verpflichten, Endverbraucher auch ausserhalb ihres Netzgebiets an ihr Netz anzuschliessen, wenn:
+
+- a. die Versorgung auf andere Weise nicht möglich oder wirtschaftlich nicht zumutbar ist;
+- b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.
+
+<sup>2</sup> Im Umfang der Verpflichtung des neuen Netzbetreibers wird der bisherige Netzbetreiber von der Anschlusspflicht befreit.
+
+###### Art. 22h \* Angleichung der Netznutzungstarife
+
+<sup>1</sup> Der Regierungsrat trifft, nach vorgängiger Anhörung der Gemeinden und der Netzbetreiber sowie im Rahmen seiner Zuständigkeiten, Massnahmen, um unverhältnismässige Unterschiede der Netznutzungstarife im Kanton auszugleichen.
+
+# 3b. Strafbestimmungen \*
+
+###### Art. 22i \* Strafbestimmungen
+
+<sup>1</sup> Vorsätzliche Widerhandlungen gegen Melde- und Anschlusspflichten sowie die Nichterfüllung des Leistungsauftrages werden mit Busse bis Fr. 100 000.– bestraft.
+
+<sup>2</sup> Handelt der Täter bzw. die Täterin fahrlässig, so beträgt die Busse bis zu Fr. 20 000.–.
+
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>4</sup> Anstelle einer juristischen Person oder einer Personengesellschaft sind die natürlichen Personen strafbar, die für Erstere gehandelt haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
+
+<sup>5</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^8].
+
+# 4. Übergangs- und Schlussbestimmungen
+
+###### Art. 23 Übergangsbestimmung betreffend das EWO \*
+
+<sup>1</sup> Der Regierungsrat ist ermächtigt, alle vorbereitenden Handlungen und Massnahmen, die ihm auf Grund von Art. 10 dieses Gesetzes zustehen, zu treffen, um die rechtzeitige Umsetzung dieses Gesetzes zu ermöglichen. Wo nach diesem Gesetz Organe Anträge stellen, kann er auf die Anträge der bisherigen so bezeichneten Organe des EWO abstellen. \*
+
+<sup>2</sup> Bis zum Erlass neuer Regelungen bzw. Abschluss neuer Vereinbarungen gelten die bisherigen Rechtsbeziehungen zu Dritten nach den bisherigen Bestimmungen und Vereinbarungen weiter.
+
+<sup>3</sup> Der Regierungsrat kann weitere übergangsrechtliche Bestimmungen für einen reibungslosen Übergang erlassen.
+
+###### Art. 23a \* Übergangsbestimmung betreffend die Stromversorgung
+
+<sup>1</sup> Die bei Inkrafttreten dieses Gesetzes hängigen Gesuche werden nach neuem Recht beurteilt.
+
+###### Art. 23b \* Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
+
+<sup>2</sup> In den Ausführungsbestimmungen kann er insbesondere die Richtlinien der Branche und die Fachnormen für anwendbar erklären.
+
+###### Art. 24 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. das Gesetz über das Elektrizitätswerk Obwalden vom 29. November 1981[^9];
+- b. die Verordnung über das Elektrizitätswerk Obwalden vom 18. Dezember 1981[^10];
+- c. der Kantonsratsbeschluss über die Erhöhung des Dotationskapitals des Elektrizitätswerks Obwalden vom 13. November 1992[^11].
+
+###### Art. 25 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt der Annahme des Verfassungsnachtrags (Neuregelung des Elektrizitätswerks Obwalden) am 1. Januar 2005 in Kraft.[^12]
+
+<sup>2</sup> Art. 10 und 22 treten unmittelbar nach der Rechtsgültigkeit dieses Gesetzes in Kraft.
+
+<sup>3</sup> Dieses Gesetz unterliegt dem fakultativen Referendum.
+
+**Informationen zum Erlass**
+
 Ursprüngliche Fundstelle: OGS 2004, 96 und 79
+
 geändert durch
-- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September
-2011 (OGS 2011, 36, Anhang Ziff. I., OGS 2011, 46),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
-vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
-und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-und 44)
 
-9
-
-663.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.09.2004
-01.07.2011
-19.05.2016
-
-01.01.2005
-01.09.2011
-01.01.2017
-
-Erlass
-Art. 18 Abs. 3
-Art. 21 Abs. 1
-
-Erstfassung
-eingefügt
-geändert
+- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September 2011 (OGS 2011, 36, Anhang Ziff. I., OGS 2011, 46),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag vom 24. Januar 2019 (OGS 2019, 13), Botschaft und Regierungsrat vom 16. Oktober 2018, Kantonsratssitzungen vom 5. Dezember 2018 und 24. Januar 2019 (22.18.06), in Kraft seit 1. Januar 2020 (OGS 2019, 17)
 
 OGS 2004, 96
-OGS 2011, 36
-OGS 2016, 35
 
-10
+# Änderungstabelle - Nach Beschluss
 
-663.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.09.2004 | 01.01.2005 | Erlass | Erstfassung | OGS 2004, 96 |
+| 01.07.2011 | 01.09.2011 | Art. 18 Abs. 3 | eingefügt | OGS 2011, 36 |
+| 19.05.2016 | 01.01.2017 | Art. 21 Abs. 1 | geändert | OGS 2016, 35 |
+| 24.01.2019 | 01.01.2020 | Erlasstitel | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Ingress | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Titel 1. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 1 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 2 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 3 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 3 Abs. 1, a. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 3 Abs. 1, b. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 3 Abs. 2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 3 Abs. 3 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 4 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 4 Abs. 2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 5 | aufgehoben | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 6 | aufgehoben | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 7 | aufgehoben | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 8 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 8 Abs. 2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 8 Abs. 3 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Titel 2. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 9 Abs. 1, b. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 9 Abs. 1, d. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 9 Abs. 1, e. | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 10 Abs. 1, a. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 10 Abs. 1, a1. | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 10 Abs. 1, d. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 10 Abs. 1, f. | aufgehoben | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 10 Abs. 1, h. | aufgehoben | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 10 Abs. 1, i. | aufgehoben | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Titel 2.2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 11 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 11 Abs. 1, b. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 2, a. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 2, b. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 2, d. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 2, f. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 2, k. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 13 Abs. 2a | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 14 | Titel geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 14 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Titel 3. | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 16 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 17 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 17 Abs. 2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 18 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 18 Abs. 2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 20 | Titel geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 20 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 20 Abs. 2 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 21 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Titel 3a. | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22a | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22b | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22c | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22d | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22e | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22f | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22g | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22h | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Titel 3b. | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 22i | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 23 | Titel geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 23 Abs. 1 | geändert | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 23a | eingefügt | OGS 2019, 13 |
+| 24.01.2019 | 01.01.2020 | Art. 23b | eingefügt | OGS 2019, 13 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.09.2004 | 01.01.2005 | Erstfassung | OGS 2004, 96 |
+| Erlasstitel | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Ingress | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Titel 1. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 1 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 2 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 3 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 3 Abs. 1, a. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 3 Abs. 1, b. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 3 Abs. 2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 3 Abs. 3 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 4 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 4 Abs. 2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 5 | 24.01.2019 | 01.01.2020 | aufgehoben | OGS 2019, 13 |
+| Art. 6 | 24.01.2019 | 01.01.2020 | aufgehoben | OGS 2019, 13 |
+| Art. 7 | 24.01.2019 | 01.01.2020 | aufgehoben | OGS 2019, 13 |
+| Art. 8 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 8 Abs. 2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 8 Abs. 3 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Titel 2. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 9 Abs. 1, b. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 9 Abs. 1, d. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 9 Abs. 1, e. | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 10 Abs. 1, a. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 10 Abs. 1, a1. | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 10 Abs. 1, d. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 10 Abs. 1, f. | 24.01.2019 | 01.01.2020 | aufgehoben | OGS 2019, 13 |
+| Art. 10 Abs. 1, h. | 24.01.2019 | 01.01.2020 | aufgehoben | OGS 2019, 13 |
+| Art. 10 Abs. 1, i. | 24.01.2019 | 01.01.2020 | aufgehoben | OGS 2019, 13 |
+| Titel 2.2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 11 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 11 Abs. 1, b. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 2, a. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 2, b. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 2, d. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 2, f. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 2, k. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 13 Abs. 2a | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 14 | 24.01.2019 | 01.01.2020 | Titel geändert | OGS 2019, 13 |
+| Art. 14 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Titel 3. | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 16 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 17 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 17 Abs. 2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 18 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 18 Abs. 2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 18 Abs. 3 | 01.07.2011 | 01.09.2011 | eingefügt | OGS 2011, 36 |
+| Art. 20 | 24.01.2019 | 01.01.2020 | Titel geändert | OGS 2019, 13 |
+| Art. 20 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 20 Abs. 2 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 21 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 21 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 22 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Titel 3a. | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22a | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22b | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22c | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22d | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22e | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22f | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22g | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22h | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Titel 3b. | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 22i | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 23 | 24.01.2019 | 01.01.2020 | Titel geändert | OGS 2019, 13 |
+| Art. 23 Abs. 1 | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
+| Art. 23a | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
+| Art. 23b | 24.01.2019 | 01.01.2020 | eingefügt | OGS 2019, 13 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 18 Abs. 3
-Art. 21 Abs. 1
-
-22.09.2004
-01.07.2011
-19.05.2016
-
-01.01.2005
-01.09.2011
-01.01.2017
-
-Erstfassung
-eingefügt
-geändert
-
-OGS 2004, 96
-OGS 2011, 36
-OGS 2016, 35
-
-11
+[^1]: SR 734.7
+[^2]: GDB 101.0
+[^3]: SR 220
+[^4]: SR 220
+[^5]: SR 220
+[^6]: GDB 130.1
+[^7]: GDB 130.3
+[^8]: SR 312.0
+[^9]: OGS 1983, 28, OGS 1999, 31
+[^10]: OGS 1983, 29, OGS 1999, 32
+[^11]: OGS 1993, 62
+[^12]: In Kraft seit 1. Januar 2005 (OGS 2004, 79)
