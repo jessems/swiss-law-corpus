@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.32"
 title: "Wasserversorgungsgesetz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/106861/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/106862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20282"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'alimentation en eau (LAEE)
-du 11.11.1996 (état au 01.01.2003)
+du 11.11.1996 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 20 et 21 de la loi fédérale du 24 janvier 1991 sur la protection
@@ -41,7 +41,7 @@ les rapports entre les services des eaux.
 Art. 2
 Champ d'application
 1
-La présente loi est applicable à tous les services des eaux au sens de la pré sente loi.
+La présente loi est applicable à tous les services des eaux au sens de la présente loi.
 2
 
 Sont réputés services des eaux les services des eaux de droit public ou de
@@ -67,11 +67,6 @@ RSB 101.1
 
 752.32
 b
-c
-d
-e
-f
-g
 
 2
 
@@ -85,6 +80,12 @@ de crise;
 de recueillir des données hydrogéologiques en vue du captage d'eau;
 de délimiter des périmètres de protection autour des sources et des ressources en eau souterraine inexploitées qui seront nécessaires à l'avenir
 pour assurer l'approvisionnement en eau.
+
+c
+d
+e
+f
+g
 
 Art. 4 *
 Fonds pour l'alimentation en eau
@@ -108,65 +109,79 @@ Subventions
 1
 Des subventions prélevées sur le Fonds pour l'alimentation en eau sont octroyées aux services des eaux aux conditions fixées à l'article 5a, et ce pour
 a
-b
+b*
 c
 d
-e
 
 la construction, le renouvellement et l'extension de toutes les installations
 d'alimentation en eau, à l'exception des conduites et des hydrants situés
 dans les zones desservies;
-la moitié des coûts afférents aux conduites de transport situées dans les
-zones desservies et qui servent en même temps à la distribution de l'eau;
+la moitié des coûts afférents à la construction et l'extension des conduites
+de transport situées dans les zones desservies, qui servent en même
+temps à la distribution de l'eau;
 les études, les schémas directeurs et les recherches hydrogéologiques,
 pour autant que le canton ne les réalise pas lui-même;
 la reprise d'installations privées donnant droit à subvention conformément
 aux lettres a et b;
-la prise de participations à des installations d'alimentation en eau existantes;
 
 3
 
 752.32
 
-f
+e
 
+la prise de participations à des installations d'alimentation en eau existantes;
+f
 le préfinancement de réserves de capacité pour lesquelles il n'existe pas
 encore d'organisme responsable;
-la participation à des services des eaux afin de garantir une adhésion ultérieure;
-la délimitation de zones de protection des eaux souterraines et de zones
-de protection des sources et l'acquisition de droits réels.
-
 g
-h
+la participation à des services des eaux afin de garantir une adhésion ultérieure;
+h * la délimitation de zones de protection des eaux souterraines et de zones
+de protection des sources et l'acquisition de droits réels;
+i * les mesures organisationnelles nécessaires à la fondation ou à l'extension
+des services des eaux régionaux.
+2
+Sous réserve de l'alinéa 3, aucune subvention n'est octroyée pour le renouvellement de conduites de transport. *
+3
 
+Les services des eaux dont les coûts de maintien de la valeur sont inhabituellement élevés obtiennent des subventions appropriées pour le renouvellement
+de conduites de transport. Le Conseil-exécutif règle les détails par voie d'ordonnance. *
+4
+
+Les demandes de subvention seront soumises avant le début des travaux de
+construction. Toute demande de subvention déposée hors délai est irrecevable.
+Le Conseil-exécutif peut prévoir une date ultérieure pour les demandes de subvention en particulier pour celles qui concernent des travaux de réfection urgents. *
 Art. 5a *
 2 Conditions
 1
 Des subventions sont versées lorsque
-le taux de subvention conformément à l'article 5b, 1 er alinéa s'élève au
-moins à 25 pour cent;
-b
-le projet se fonde sur une planification appropriée, correspond à l'état de
-la technique et se révèle économique;
-c
-des extensions ou des transformations planifiées d'installations appartenant aux services concernés sont nécessaires plutôt qu'une collaboration
-avec d'autres services des eaux;
-d
-le droit de regard du canton lors de la construction est assuré et
+a*
+
+le taux de subvention conformément à l'article 5b, alinéa 1a atteint la valeur minimale fixée par voie d'ordonnance;
+b * le projet se fonde sur un plan général d'alimentation en eau approuvé,
+correspond à l'état de la technique et se révèle économique;
+c * la construction, le renouvellement ou l'extension planifiés d'installations
+appartenant aux services concernés est nécessaire plutôt qu'une collaboration avec d'autres services des eaux;
+d * le droit de regard du canton lors de l'étude de projet et de la construction
+est assuré et
 e
 les fonds nécessaires sont disponibles.
 2
-Des subventions sont versées indépendamment du taux de subvention minimal au sens du 1er alinéa, lettre a pour
-a
-
-a
-b
+Des subventions sont versées indépendamment du taux de subvention minimal au sens de l'alinéa 1, lettre a pour *
+a*
 
 le plan général d'alimentation en eau,
-les installations servant à des nouvelles connexions intercommunales
-d'alimentation en eau ou à leur extension,
-c
-les études hydrogéologiques particulièrement coûteuses ou qui sont nécessaires à l'évaluation des gisements d'eau souterraine.
+
+752.32
+
+4
+
+b*
+
+les installations servant à de nouveaux services des eaux régionaux ou à
+l'extension de tels services,
+c * les études hydrogéologiques particulièrement coûteuses ou qui sont nécessaires à l'évaluation des gisements d'eau souterraine,
+d * les mesures au sens de l'article 5, alinéa 1, lettre i.
 3
 Le Fonds pour l'alimentation en eau finance en outre la taxe sur la valeur
 ajoutée perçue sur la redevance et due par les redevables. *
@@ -177,88 +192,61 @@ en eau.
 5
 
 Les articles 21 à 27 de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)1) concernant la garantie de l'utilisation conforme à l'affectation
-sont applicables par analogie.
-
-1)
-
-RSB 641.1
-
-752.32
-
-4
-
+sont applicables par analogie. *
 Art. 5b *
-3 Barème
 1
-Le taux de subvention en faveur des frais imputables dépend des coûts annuels de maintien de la valeur et des habitants perma-nents et non permanents
-desservis par chaque service des eaux selon le tableau suivant:
-Coûts annuels de maintien de la valeur (CHF Taux de subvention en pour cent
-par hab. et par an)
-plus de 100
+…*
 
-50
+3 Barème
 
-91–100
+1a
 
-45
-
-81–90
-
-40
-
-71–80
-
-35
-
-61–70
-
-30
-
-41–60
-
-25
-
-21–40
-
-20
-
-11–20
-
-15
-
-jusqu'à 10
-
-10
-
+Le taux de subvention en faveur des frais imputables se base sur les coûts
+annuels de maintien de la valeur proportionnellement au nombre d'habitants
+permanents et non permanents approvisionnés. Plus les coûts de maintien de
+la valeur sont élevés, plus le taux de subvention augmente. *
 2
 
 Les coûts de maintien de la valeur sont déterminés par les valeurs d'acquisition des installations devant être remplacées ou renouvelées en vertu du plan
 général d'alimentation en eau, multipliées par le taux de renouvellement
 moyen.
-3
+2a
 
-Lorsqu'un service des eaux dessert plusieurs communes ou plusieurs localités à l'intérieur d'une commune, le taux de subvention est déterminé par la
-moyenne pondérée des taux de subvention et des coûts de maintien de la va leur.
-4
+Lors du calcul des coûts de maintien de la valeur selon l'alinéa 2, *
 
-Le taux de subvention ordinaire peut être augmenté de 15 pour cent au maximum
 a
-b
-c
 
-si les installations sont particulièrement coûteuses au regard de leurs performances;
-si les conditions hydrogéologiques sont défavorables ou si l'emplacement
-présente d'autres inconvénients;
-s'il s'agit de favoriser des installations communes de plusieurs services
-des eaux.
+les valeurs d'acquisition des conduites et des hydrants situés dans les
+zones desservies ne sont pas prises en compte;
+b
+les valeurs d'acquisition des conduites de transport situées dans les
+zones desservies, qui servent en même temps à la distribution de l'eau,
+sont prises en compte seulement pour moitié.
+3
+Lorsqu'un service des eaux dessert plusieurs communes ou plusieurs localités à l'intérieur d'une commune, le taux de subvention est déterminé par la
+moyenne pondérée des taux de subvention et des coûts de maintien de la valeur.
+
+1)
+
+RSB 641.1
 
 5
 
 752.32
 
-5
+4
 
-Le Fonds pour l'alimentation en eau peut servir à financer intégralement l'accomplissement des tâches au sens de l'article 3, lettres d à g.
+Le taux de subvention ordinaire peut être augmenté de 15 pour cent au maximum
+a*
+
+si les installations sont particulièrement coûteuses au regard de leurs performances;
+b
+si les conditions hydrogéologiques sont défavorables ou si l'emplacement
+présente d'autres inconvénients;
+c * si les installations servent à de nouveaux services des eaux régionaux ou
+à l'extension de tels services.
+5
+Le Fonds pour l'alimentation en eau peut servir à financer intégralement l'accomplissement des tâches au sens de l'article 3, alinéa 1, lettres d à g. *
 6
 
 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
@@ -279,6 +267,12 @@ excéder 40 pour cent.
 
 Les demandes de subvention selon le 2 e alinéa sont traitées par le service
 compétent de la Direction de l'économie publique avec la participation du service compétent de la TTE.
+Art. 5d *
+5 Droit applicable
+1
+Les demandes de subvention provenant du Fonds pour l'alimentation en eau
+sont examinées selon la législation en vigueur au moment de la promesse de
+subvention.
 
 3 Organisation et financement des services des eaux
 Art. 6
@@ -286,6 +280,11 @@ Organisation
 1
 L'alimentation en eau, y compris la protection contre le feu par des hydrants
 au sens de la législation sur la protection contre le feu et sur les sapeurs-pompiers, incombe à la commune. *
+
+752.32
+
+6
+
 2
 
 Les communes peuvent attribuer cette tâche à d'autres organisations de droit
@@ -293,9 +292,9 @@ public ou à des organisations de droit privé. Celles-ci ont les mêmes droits 
 obligations que les communes.
 3
 
-a
-
 Les services des eaux peuvent se regrouper
+
+a
 
 sous forme de syndicats de communes ou d'organisations de droit privé,
 s'il s'agit de services communaux;
@@ -306,11 +305,6 @@ eaux.
 Dans les cas d'organisations de droit privé, dont la qualité de membre n'est
 pas liée au prélèvement d'eau, les personnes privées ne peuvent pas disposer
 ensemble de la majorité des voix. *
-
-752.32
-
-6
-
 5
 
 Les services des eaux peuvent conclure entre eux des contrats de fourniture
@@ -341,6 +335,17 @@ Qualité de l'eau, pression
 1
 La qualité de l'eau potable doit satisfaire aux exigences de la législation sur
 les denrées alimentaires.
+
+1)
+2)
+
+Ancien alinéa 4
+Ancien alinéa 5
+
+7
+
+752.32
+
 2
 
 La pression de service des nouvelles installations doit être suffisante pour répondre aux exigences des usages domestiques de l'eau et de la protection
@@ -360,16 +365,6 @@ bâtir.
 La disposition et le dimensionnement des installations tiennent compte des
 plans d'affectation et permettent le raccordement au réseau d'alimentation en
 eau moyennant un coût supportable.
-1)
-2)
-
-Ancien alinéa 4
-Ancien alinéa 5
-
-7
-
-752.32
-
 Art. 10
 Autofinancement
 1
@@ -399,6 +394,10 @@ et de la durée de vie des installations.
 Les apports au financement spécial doivent garantir le maintien durable de la
 valeur des installations. Ils seront utilisés en priorité à des fins d'amortissement.
 
+752.32
+
+8
+
 4 Rapports des services des eaux avec les usagers
 Art. 13
 Règlement d'alimentation en eau
@@ -416,15 +415,11 @@ majeure ou de travaux d'entretien.
 Les services des eaux ne sont pas tenus d'augmenter les quantités d'eau
 d'usage fournies à certains usagers s'il en résulte un surcroît de dépenses qui
 devra être supporté par les autres usagers.
-
-752.32
-
-8
-
 Art. 15
 Obligation de prélèvement
 1
-S'il existe un service des eaux au sens de l'article 6, tous les propriétaires fonciers de la zone desservie doivent prélever l'eau potable sur les installations
+S'il existe un service des eaux au sens de l'article 6, tous les propriétaires
+fonciers de la zone desservie doivent prélever l'eau potable sur les installations
 qu'il exploite. L'obligation de prélèvement s'applique aussi à l'eau d'usage, pour
 autant que celle-ci doive posséder la qualité d'eau potable.
 2
@@ -446,6 +441,11 @@ contractuels se limitent strictement à la fourniture d'eau.
 
 Les syndicats et les sociétés d'alimentation en eau sont tenus d'accepter de
 nouveaux membres et d'édicter à cet effet les dispositions réglementaires nécessaires. Les nouveaux membres doivent participer au financement des installations existantes.
+
+9
+
+752.32
+
 Art. 17
 Fourniture d'eau
 1
@@ -459,11 +459,7 @@ b
 de fournir de l'eau à ces services des eaux à un prix de production et un
 prix de consommation couvrant les frais.
 2
-S'agissant des installations de captage d'eau soumises à concession, l'autorité concédante statue, en concertation avec les distributeurs d'eau, sur l'obliga tion de fournir de l'eau aux services des eaux voisins et fixe les conditions y relatives.
-
-9
-
-752.32
+S'agissant des installations de captage d'eau soumises à concession, l'autorité concédante statue, en concertation avec les distributeurs d'eau, sur l'obligation de fournir de l'eau aux services des eaux voisins et fixe les conditions y relatives.
 
 6 Planification, construction et exploitation des installations
 d'alimentation en eau
@@ -496,13 +492,18 @@ b
 c
 d
 e
-f
 
 des règles techniques et des normes des associations professionnelles,
 des exigences du PGA,
 de la sécurité d'approvisionnement,
 de la rentabilité,
 des préoccupations environnementales et
+
+752.32
+f
+
+10
+
 des besoins liés à l'alimentation en eau potable en temps de crise.
 
 Art. 20
@@ -518,11 +519,6 @@ Les autres services des eaux, qui distribuent de l'eau potable dans des zones
 non desservies par un service des eaux au sens de l'article 6, peuvent faire
 établir, sur demande, des zones de protection autour de leurs captages d'eau
 de source ou d'eau souterraine.
-
-752.32
-
-10
-
 3
 
 Le service compétent de la TTE délimite des périmètres de protection en vue
@@ -559,6 +555,11 @@ d'exécuter des mesures susceptibles d'empêcher ou d'entraver considérablement
 
 Après approbation, le tracé des conduites dont l'implantation est garantie par
 le droit public peut faire l'objet d'une mention au registre foncier.
+
+11
+
+752.32
+
 Art. 22
 3 Procédure et compétences
 1
@@ -582,10 +583,6 @@ compétent de la TTE.
 5
 
 La décision rendue peut faire l'objet d'un recours auprès de la TTE.
-
-11
-
-752.32
 
 Art. 23
 Etablissement des installations
@@ -618,6 +615,10 @@ les pointes de consommation,
 ordonnent au besoin des mesures d'économie d'eau et
 informent de manière appropriée les usagers.
 
+752.32
+
+12
+
 7 Alimentation en eau potable en temps de crise
 Art. 25
 Objet
@@ -641,11 +642,6 @@ Le service compétent de la TTE exécute les prescriptions fédérales relatives
 
 En temps de crise, il exerce la surveillance sur l'AEC dans le cadre de l'orga nisation cantonale d'état-major pour les secours en cas de catastrophe et la
 défense générale.
-
-752.32
-
-12
-
 3
 
 Il veille à la création et à l'exploitation de centres d'entretien régionaux ainsi
@@ -676,6 +672,10 @@ Elles prennent des mesures complémentaires en matière d'organisation et de
 construction, font l'acquisition du matériel nécessaire et mettent à disposition
 leurs sapeurs-pompiers et le personnel de leur service de protection civile. *
 
+13
+
+752.32
+
 8 Exécution et voies de droit
 Art. 30
 Surveillance
@@ -686,11 +686,6 @@ Coopération
 1
 Les Directions et offices cantonaux chargés d'assurer l'alimentation en eau
 coopèrent et coordonnent leurs activités.
-
-13
-
-752.32
-
 Art. 32
 Voies de recours
 1
@@ -711,33 +706,35 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
-T1 Disposition transitoire de la modification du 7.6.2001 *
-Art. T1-1 *
-1
-Les demandes de subvention provenant du Fonds pour l'alimentation en eau
-sont examinées selon la législation en vigueur au moment de la remise du dossier complet.
+T1 … *
+Art. T1-1 * …
 
 Berne, le 11 novembre 1996
+
+1)
+2)
+
+RSB 724.1
+RSB 155.21
 
 Au nom du Grand Conseil,
 le président: Kaufmann
 le vice-chancelier: Krähenbühl
 
+752.32
 ACE no 975 du 15 avril 1997:
 entrée en vigueur le 1er juin 1997.
 Approuvée par le Département fédéral de justice et police le 4 août 2006 3)
 
-1)
-2)
 3)
 
-RSB 724.1
-RSB 155.21
 ROB 06–97
 
-752.32
-
 14
+
+15
+
+752.32
 
 Tableau des modifications par date de décision
 Décision
@@ -753,6 +750,31 @@ Décision
 07.06.2001
 25.03.2002
 25.03.2002
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 
 Entrée en vigueur
 01.06.1997
@@ -767,6 +789,31 @@ Entrée en vigueur
 01.01.2002
 01.01.2003
 01.01.2003
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -786,6 +833,31 @@ Titre T1
 Art. T1-1
 Art. 6 al. 1
 Art. 29 al. 2
+Art. 5 al. 1, b
+Art. 5 al. 1, h
+Art. 5 al. 1, i
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 4
+Art. 5a al. 1, a
+Art. 5a al. 1, b
+Art. 5a al. 1, c
+Art. 5a al. 1, d
+Art. 5a al. 2
+Art. 5a al. 2, a
+Art. 5a al. 2, b
+Art. 5a al. 2, c
+Art. 5a al. 2, d
+Art. 5a al. 5
+Art. 5b al. 1
+Art. 5b al. 1a
+Art. 5b al. 2a
+Art. 5b al. 4, a
+Art. 5b al. 4, c
+Art. 5b al. 5
+Art. 5d
+Titre T1
+Art. T1-1
 
 première version
 modifié
@@ -799,6 +871,31 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
 
 97-40
 01-88
@@ -812,10 +909,35 @@ modifié
 01-88
 02-67
 02-67
-
-15
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 
 752.32
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -825,42 +947,117 @@ Décision
 Texte législatif
 Art. 4
 Art. 5
+Art. 5 al. 1, b
+Art. 5 al. 1, h
+Art. 5 al. 1, i
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 4
 Art. 5a
+Art. 5a al. 1, a
+Art. 5a al. 1, b
+Art. 5a al. 1, c
+Art. 5a al. 1, d
+Art. 5a al. 2
+Art. 5a al. 2, a
+Art. 5a al. 2, b
+Art. 5a al. 2, c
+Art. 5a al. 2, d
 Art. 5a al. 3
+Art. 5a al. 5
 Art. 5b
+Art. 5b al. 1
+Art. 5b al. 1a
+Art. 5b al. 2a
+Art. 5b al. 4, a
+Art. 5b al. 4, c
+Art. 5b al. 5
 Art. 5c
+Art. 5d
 Art. 6 al. 1
 Art. 6 al. 4
 Art. 29 al. 2
 Titre T1
+Titre T1
+Art. T1-1
 Art. T1-1
 
 11.11.1996
 07.06.2001
 07.06.2001
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 07.06.2001
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 07.06.2001
+11.06.2019
 07.06.2001
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 07.06.2001
+11.06.2019
 25.03.2002
 07.06.2001
 25.03.2002
 07.06.2001
+11.06.2019
 07.06.2001
+11.06.2019
 
 Entrée en vigueur
 01.06.1997
 01.01.2002
 01.01.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2001
+01.01.2020
 01.01.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2002
+01.01.2020
 01.01.2003
 01.01.2002
 01.01.2003
 01.01.2002
+01.01.2020
 01.01.2002
+01.01.2020
 
 Modification
 
@@ -869,6 +1066,9 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
+modifié
+introduit
 introduit
 introduit
 introduit
@@ -876,18 +1076,65 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
+modifié
+introduit
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
 
 97-40
 01-88
 01-88
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 01-88
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 01-88
+19-072
 01-88
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 01-88
+19-072
 02-67
 01-88
 02-67
 01-88
+19-072
 01-88
+19-072
