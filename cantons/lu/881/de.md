@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/58162/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/58164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11001"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 881
 Gesetz
 über die Ergänzungsleistungen zur AHV/IV
-vom 10. September 2007 (Stand 1. Januar 2019)
+vom 10. September 2007 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007 1,
@@ -35,13 +35,6 @@ nach dem Repartitionswert angerechnet, der für die interkantonale Steueraussche
 massgebend ist.
 1
 
-§ 3
-
-Anrechenbare Tagestaxen
-Der Regierungsrat legt die Höhe der anrechenbaren Tagestaxen für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, durch Verordnung fest.
-Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
-1
-
 1
 2
 
@@ -57,6 +50,14 @@ K 2007 2497 | G 2007 372
 
 Nr. 881
 
+§ 3
+
+Anrechenbare Tagestaxen
+Der Regierungsrat legt die Höhe der anrechenbaren Tagestaxen für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, durch Verordnung fest.
+Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. Die Mehrheit der Gemeinden, welche zugleich die Mehrheit der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern umfasst,
+kann eine Anpassung der Verordnung beantragen. *
+1
+
 2
 
 Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen
@@ -67,7 +68,8 @@ Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Ta
 Betrag für persönliche Auslagen
 Der Regierungsrat legt für Personen, die dauernd oder längere Zeit in einem Heim oder
 in einem Spital leben, den anrechenbaren Betrag für persönliche Auslagen durch Verordnung fest. Er kann ihn nach dem Grad der Pflegebedürftigkeit abstufen. Die Gemeinden
-sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
+sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. Die Mehrheit
+der Gemeinden, welche zugleich die Mehrheit der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern umfasst, kann eine Anpassung der Verordnung beantragen. *
 1
 
 § 5
@@ -87,25 +89,27 @@ und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Das Soz
 
 2
 
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die Krankheits- und Behinderungskosten, die zu vergüten sind.
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die Krankheits- und Behinderungskosten, die zu vergüten sind. Die Gemeinden
+sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. Die Mehrheit
+der Gemeinden, welche zugleich die Mehrheit der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern umfasst, kann eine Anpassung der Verordnung beantragen. *
+
+Nr. 881
+
+3
 
 2 Organisation und Verfahren
 § 7
 
 Organisation
-Die Durchführung dieses Gesetzes wird dem Sozialversicherungszentrum übertragen.
-Der Kanton vergütet ihm die daraus entstehenden Verwaltungskosten. Die Gemeinden
-tragen 50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt § 12 Absatz 3 sinngemäss. *
+Die Durchführung dieses Gesetzes wird der Ausgleichskasse Luzern übertragen. Die
+Gemeinden vergüten ihr die daraus entstehenden Verwaltungskosten. Für die Ermittlung
+des Anteils der einzelnen Gemeinden und das Inkasso gilt § 12 Absätze 3 und 4 sinngemäss. *
 1
 
 2
 
 Die AHV-Zweigstellen nehmen die ihnen vom Sozialversicherungszentrum übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt
 die Gemeinde. *
-
-Nr. 881
-
-3
 
 § 8
 
@@ -139,19 +143,7 @@ Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts.
 § 12
 1
 
-Bund, Kanton und Gemeinden finanzieren die Ergänzungsleistungen.
-
-2
-
-Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30
-Prozent und die Gesamtheit der Gemeinden 70 Prozent. Vom 1. Januar 2018 bis zum
-31. Dezember 2019 trägt die Gesamtheit der Gemeinden 100 Prozent des verbleibenden
-Aufwands für Ergänzungsleistungen zu einer AHV-Rente. *
-3
-
-Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der
-ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik
-Luzern. *
+Bund und Gemeinden finanzieren die Ergänzungsleistungen. *
 
 3
 
@@ -160,6 +152,19 @@ SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 4
 
 Nr. 881
+
+2
+
+Die Gemeinden tragen den Aufwand, der nach Abzug des Bundesbeitrages verbleibt. *
+
+3
+
+Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der
+ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik
+Luzern. *
+4
+
+Die Ausgleichskasse Luzern stellt den Gemeinden deren Anteil am Aufwand in Rechnung. *
 
 4 Schlussbestimmungen
 § 13
@@ -202,42 +207,63 @@ Nr. 881
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 1
 § 3 Abs. 2
+§ 4 Abs. 1
 § 5 Abs. 1
 § 6 Abs. 1
+§ 6 Abs. 2
+§ 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 2
 § 8 Abs. 1
 § 9 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
 § 12 Abs. 2
 § 12 Abs. 3
+§ 12 Abs. 4
 
 Beschlussdatum
 10.09.2007
+18.02.2019
 13.09.2010
+18.02.2019
 01.12.2014
 10.09.2018
+18.02.2019
 11.03.2013
 10.09.2018
+18.02.2019
 10.09.2018
 10.09.2018
 10.09.2018
+18.02.2019
 12.12.2016
+18.02.2019
 10.09.2018
+18.02.2019
 
 Inkrafttreten
 01.01.2008
+01.01.2020
 01.01.2011
+01.01.2020
 01.01.2016
 01.01.2019
+01.01.2020
 01.01.2014
 01.01.2019
+01.01.2020
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 01.03.2017
+01.01.2020
 01.01.2019
+01.01.2020
 
 Änderung
 Erstfassung
@@ -251,19 +277,33 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 K 2007 2497 | G 2007 372
+G 2019-017
 G 2010 276
+G 2019-017
 G 2015 70
 G 2018-066
+G 2019-017
 G 2013 231
 G 2018-066
+G 2019-017
 G 2018-066
 G 2018-066
 G 2018-066
+G 2019-017
 G 2017-034
+G 2019-017
 G 2018-066
+G 2019-017
 
 6
 
@@ -282,6 +322,13 @@ Beschlussdatum
 10.09.2018
 10.09.2018
 10.09.2018
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
 
 Inkrafttreten
 01.01.2008
@@ -295,6 +342,13 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -308,6 +362,13 @@ Erlass
 § 8 Abs. 1
 § 9 Abs. 1
 § 12 Abs. 3
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 4
 
 Änderung
 Erstfassung
@@ -321,6 +382,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 K 2007 2497 | G 2007 372
@@ -334,3 +402,10 @@ G 2018-066
 G 2018-066
 G 2018-066
 G 2018-066
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
