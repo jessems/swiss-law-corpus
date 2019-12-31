@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190901-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 1° settembre 2019)
+del 26 maggio 2016
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -219,6 +219,14 @@ Abrogazione di un altro atto normativo
 
 L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 20028 sugli
 impianti di telecomunicazione è abrogata.
+Art. 10a9
+
+Disposizione transitoria della modifica del 12 novembre 2019
+
+I telefoni cellulari con funzionalità informatiche avanzate che non soddisfano i
+requisiti essenziali supplementari di cui all’articolo 7 capoverso 3 OIT in combinato
+disposto con l’allegato 1 numero 6 possono essere messi a disposizione sul mercato
+fino al 16 marzo 2022.
 Art. 11
 
 Entrata in vigore
@@ -227,34 +235,42 @@ La presente ordinanza entra in vigore il 13 giugno 2016.
 
 8
 
+9
+
 4
 
 [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
+Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019, in vigore dal 1° gen. 2020
+(RU 2019 4241).
 
 784.101.21
 
 Impianti di telecomunicazione. O dell’UFCOM
 
-Allegato 1
+Allegato 110
 (art. 1)
 
 Requisiti essenziali supplementari applicabili di cui all’articolo 7
 capoverso 3 OIT e impianti di radiocomunicazione ai quali essi si
 riferiscono
-Impianti di radiocomunicazione ai quali
-essi si riferiscono
+N.
+
+Impianti di radiocomunicazione
+ai quali essi si riferiscono
 
 Requisiti essenziali
 Riferimento/fonte
 supplementari applicabili
 
-Impianti di radiocomunicazione
-sottoposti all’accordo regionale
-concernente il servizio di
-radiotelefono nelle vie di
-navigazione interna
+1
+
+Impianti di radiocomunicazione sottoposti all’accordo
+regionale concernente il
+servizio di radiotelefono
+nelle vie di navigazione
+interna
 
 art. 7 cpv. 3
 lett. g OIT
@@ -265,20 +281,22 @@ paragrafo 3 lettera e) della Direttiva
 1999/5/CE alle apparecchiature radio
 contemplate dall’accordo regionale
 concernente il servizio di radiotelefono nelle vie di navigazione interna
-Versione GU L 269 du 21.10.2000,
+Versione GU L 269 del 21.10.2000,
 pag. 50
 
-Impianti di radiocomunicazione art. 7 cpv. 3
-marittimi che devono essere
-lett. g OIT
-installati su navi marittime non
-sottoposte alla Convenzione
-internazionale del 1° novembre
-19749 per la salvaguardia della vita
+2
+
+Impianti di radiocomuniart. 7 cpv. 3
+cazione marittimi che devo- lett. g OIT
+no essere installati su navi
+marittime non sottoposte alla
+Convenzione internazionale
+del 1° novembre 197411 per
+la salvaguardia della vita
 umana in mare (convenzione
 SOLAS) per partecipare al
-sistema mondiale di soccorso e
-sicurezza in mare (SMSSM)
+sistema mondiale di soccorso
+e sicurezza in mare (SMSSM)
 
 Decisione 2013/638/UE della Commissione del 12 agosto 2013 sui
 requisiti essenziali dell’attrezzatura di
@@ -289,9 +307,11 @@ sicurezza in mare (SMSSM)
 Versione GU L 296 del 7.11.2013,
 pag. 22
 
-Impianti di ricerca in valanga
-che operano sulla frequenza
-457 kHz
+3
+
+Impianti di ricerca in
+valanga che operano sulla
+frequenza 457 kHz
 
 art. 7 cpv. 3
 lett. g OIT
@@ -303,27 +323,31 @@ in valanga
 Versione GU L 55 del 24.2.2001,
 pag. 65
 
-Impianti di radiocomunicazione
-del sistema d’identificazione
-automatico (AIS) installati
-su imbarcazioni che non sottostanno alla convenzione SOLAS
+4
+
+Impianti di radiocomunicazione del sistema d’identificazione automatico
+(AIS) installati su imbarcazioni che non sottostanno
+alla convenzione SOLAS
 
 art. 7 cpv. 3
 lett. g OIT
 
-Decisione 2003/213/CE della Commissione del 25 marzo 2003 riguardante l’applicazione dell’articolo 3
-paragrafo 3 lettera e) della Direttiva
+Decisione 2005/53/CE della Commissione, del 25 gennaio 2005, riguardante l’applicazione dell’articolo 3,
+paragrafo 3, lettera e), della direttiva
 1999/5/CE del Parlamento europeo e
-del Consiglio agli impianti di radiocomunicazione del sistema
-d’identificazione automatico (AIS)
-installati su imbarcazioni che non
-sottostanno alla convenzione SOLAS
-Versione GU L81 del 28.3.2003,
-pag. 46
+del Consiglio alle apparecchiature
+radio destinate a far parte del sistema
+d’identificazione automatica (AIS)
+Versione GU L22 del 26.1.2005,
+pag. 14
 
-9
+10
 
+Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFCOM del 12 nov. 2019, in vigore dal
+1° gen. 2020 (RU 2019 4241).
 RS 0.747.363.33
+
+11
 
 5
 
@@ -331,16 +355,24 @@ RS 0.747.363.33
 
 Telecomunicazioni
 
-Impianti di radiocomunicazione ai quali
-essi si riferiscono
+N.
+
+Impianti di radiocomunicazione
+ai quali essi si riferiscono
 
 Requisiti essenziali
 Riferimento/fonte
 supplementari applicabili
 
-Luci di localizzazione CospasSarsat (406 MHz)
+5
 
-art. 7 l. 3 lett. g OIT Decisione 2005/631/CE della Commissione del 29 agosto 2005 riguardante i requisiti essenziali di cui alla
+Luci di localizzazione
+Cospas-Sarsat (406 MHz)
+
+art. 7 cpv. 3
+lett. g OIT
+
+Decisione 2005/631/CE della Commissione del 29 agosto 2005 riguardante i requisiti essenziali di cui alla
 Direttiva 1999/5/CE del Parlamento
 europeo e del Consiglio per assicurare
 ai servizi d’emergenza l’accesso alle
@@ -350,14 +382,35 @@ pag. 28
 
 6
 
+I telefoni cellulari con
+funzionalità informatiche
+avanzate («smartphone»)
+
+art. 7 cpv. 3
+lett. g OIT
+
+Regolamento delegato (UE) 2019/320
+della Commissione, del 12 dicembre
+2018, che integra la direttiva
+2014/53/UE del Parlamento europeo e
+del Consiglio per quanto riguarda
+l’applicazione dei requisiti essenziali
+di cui all’articolo 3, paragrafo 3,
+lettera g), di tale direttiva, al fine di
+garantire la localizzazione del chiamante nelle comunicazioni di emergenza da dispositivi mobili
+Versione GU L 55 del 25.2.2019,
+pag. 1
+
+6
+
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-Allegato 210
+Allegato 212
 (art. 2 cpv. 1)
 
 Prescrizioni tecniche applicabili alle interfacce di cui
-all’articolo 3 capoverso 1 OIT11
+all’articolo 3 capoverso 1 OIT13
 N.
 
 Titolo del documento
@@ -391,7 +444,6 @@ RIR1001
 RIR1002
 RIR1003
 RIR1004
-RIR1005
 
 Prescrizioni tecniche d’interfacce: documento di base
 Comunicazione aeronautica
@@ -422,11 +474,10 @@ Sistemi d’allarme
 Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
-Applicazioni induttive
 
-10
+12
 
-11
+13
 
 Edizione
 
@@ -436,34 +487,34 @@ Edizione
 6
 3
 2
-13
+14
 20
-9
-24
+10
+25
 16
 8
 10
 8
 17
-5
+6
 8
 8
 9
 6
 7
 5
-13
+14
 15
 3
 11
 10
 15
 15
-12
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018 (RU 2018 2685).
-Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019 (RU 2019 985) e dal n. I
-dell’O dell’UFCOM del 6 ago. 2019, in vigore dal 1° set. 2019 (RU 2019 2575).
+Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019 (RU 2019 985), dal n. I
+dell’O dell’UFCOM del 6 ago. 2019 (RU 2019 2575) e dal n. II cpv. 1 dell’O
+dell’UFCOM del 12 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4241).
 Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
@@ -479,6 +530,7 @@ N.
 
 Titolo del documento
 
+RIR1005
 RIR1006
 RIR1007
 RIR1008
@@ -493,6 +545,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
@@ -511,16 +564,17 @@ Radiolocalizzazione (civile)
 
 Edizione
 
+12
 16
 8
-17
-23
+18
+24
 15
 10
-12
+13
 15
 11
-9
+10
 12
 8
 8
@@ -546,9 +600,9 @@ dal 1° gennaio 2008.
 
 (Soppressione dell’ampiezza di banda
 di 25 kHz nelle frequenze UHF a
-seguito della modifica della RIR 050712)
+seguito della modifica della RIR 050714)
 
-12
+14
 
 Cfr. all. 2.
 
@@ -571,7 +625,7 @@ Domanda di omologazione
 1.1
 
 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione
-destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo13, corredato della documentazione tecnica di cui all’articolo 14 OIT.
+destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo15, corredato della documentazione tecnica di cui all’articolo 14 OIT.
 
 1.2
 
@@ -610,11 +664,11 @@ sua intenzione di modificare il contrassegno (art. 18 cpv. 4 OIT) o di cambiare 
 
 3.2
 
-Deve comunicare all’UFCOM, mediante l’apposito modulo14, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
+Deve comunicare all’UFCOM, mediante l’apposito modulo16, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
 prima se le modifiche previste necessitano di una nuova omologazione.
 
-13
-14
+15
+16
 
 10
 
@@ -668,13 +722,13 @@ b) iiii: numero individuale a quattro cifre.
 
 Telecomunicazioni
 
-Allegato 515
+Allegato 517
 (art. 4 cpv. 2 e art. 6)
 
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento16
+Titolo del documento18
 
 PTA 5.1
 (art. 6)
@@ -701,8 +755,8 @@ PTA 5.3
 PTA 5.4
 (art. 4 cpv. 2)
 
-15
-16
+17
+18
 
 12
 
@@ -724,7 +778,7 @@ d’esecuzione > Apparecchi e impianti > Altre prescrizioni.
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-Allegato 617
+Allegato 619
 (art. 2a)
 
 Pittogramma
@@ -741,7 +795,7 @@ secondo l’allegato 1 numero 2 OIT riporta, sotto o accanto al simbolo di cui a
 capoverso 2, le abbreviazioni dei Paesi in cui esistono restrizioni d’esercizio.
 5 Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamen-
 
-to di esecuzione (UE) 2017/135418; sono completate dai Paesi seguenti:
+to di esecuzione (UE) 2017/135420; sono completate dai Paesi seguenti:
 a.
 
 Svizzera: CH;
@@ -763,8 +817,8 @@ Islanda: IS.
 colore, forma vuota o piena, spessore del tratto) sono autorizzate, a condizione che il
 pittogramma resti visibile e leggibile.
 
-17
-18
+19
+20
 
 Introdotto dal n. II cpv. 3 dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018
 (RU 2017 7137 7787).

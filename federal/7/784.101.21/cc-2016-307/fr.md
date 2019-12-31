@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190901-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er septembre 2019)
+du 26 mai 2016 (Etat le 1er janvier 2020)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -217,6 +217,15 @@ Abrogation d’un autre acte
 
 L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur les
 installations de télécommunication8 est abrogée.
+Art. 10a9
+
+Disposition transitoire relative à la modification
+du 12 novembre 2019
+
+Les téléphones portables possédant des capacités informatiques avancées et ne
+respectant pas l’exigence essentielle additionnelle de l’art. 7, al. 3, let. g, OIT en
+relation avec l’annexe 1, ch. 6, peuvent être mis à disposition sur le marché jusqu’au
+16 mars 2022.
 Art. 11
 
 Entrée en vigueur
@@ -225,38 +234,44 @@ La présente ordonnance entre en vigueur le 13 juin 2016.
 
 8
 
+9
+
 4
 
 [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
+Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 4241).
 
 784.101.21
 
 Installations de télécommunication. O de l’OFCOM
 
-Annexe 19
+Annexe 110
 (art. 1)
 
 Exigences essentielles additionnelles applicables visées à l’art. 7,
 al. 3, OIT et installations de radiocommunication concernées
-Installations de radiocommunication
-concernées
+Ch. Installations de radiocommunication concernées
 
-Exigence(s) essenRéférence/source
-tielle(s) additionnelle(s)
+Exigence(s) essentielle(s) additionnelle(s)
 applicable(s)
 
+Référence/source
+
+1
+
 Installations de radiocommunication soumises à
-l’arrangement régional relatif
-au service radiotéléphonique
-sur les voies de navigation intérieure
+l’arrangement régional
+relatif au service radiotéléphonique sur les voies de
+navigation intérieure
 
 art. 7, al. 3, let. g,
 OIT
 
 Décision 2000/637/CE de la Commission du 22 septembre 2000 relative à
-l’application de l’art. 3, par. 3, point e),
+l’application de l’art. 3, par. 3, pt e),
 de la directive 1999/5/CE
 aux équipements hertziens soumis à
 l’accord régional relatif aux services
@@ -265,63 +280,71 @@ intérieure
 Version du JO L 269 du 21.10.2000,
 p. 50
 
-art. 7, al. 3, let. g,
-Installations de radiocomOIT
-munications marines destinées
-à être utilisées à bord des navires non soumis à la Convention
-internationale du 1er novembre
-1974 pour la sauvegarde de la vie
-humaine en mer (convention
-SOLAS)10, en vue de participer
-au système mondial de détresse et
-de sécurité en mer (SMDSM)
+2
 
-Décision 2013/638/UE de la Commission du 12 août 2013 concernant les
-exigences essentielles relatives aux
-équipements hertziens marins destinés
-à être utilisés à bord des navires non
-soumis à la convention SOLAS en vue
-de participer au système mondial de
-détresse et de sécurité en mer
-(SMDSM)
+Installations de radiocomart. 7, al. 3, let. g,
+munications marines desti- OIT
+nées à être utilisées à bord
+des navires non soumis à
+la Convention internationale
+du 1er novembre 1974 pour
+la sauvegarde de la vie
+humaine en mer (convention
+SOLAS)11, en vue
+de participer au système
+mondial de détresse et de
+sécurité en mer (SMDSM)
+
+Décision 2013/638/UE de la Commission du 12 août 2013 concernant
+les exigences essentielles relatives
+aux équipements hertziens marins
+destinés à être utilisés à bord des
+navires non soumis à la convention
+SOLAS en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM)
 Version du JO L 296 du 7.11.2013,
 p. 22
 
-Balises d’avalanche avec une
-fréquence de travail de 457 kHz
+3
+
+Balises d’avalanche avec
+une fréquence de travail
+de 457 kHz
 
 art. 7, al. 3, let. g,
 OIT
 
 Décision 2001/148/CE de la Commission du 21 février 2001 concernant
-l’application de l’art. 3, par. 3, point e),
-de la directive 1999/5/CE sur les
-balises d’avalanche
-Version du JO L 55 du 24.2.2001, p. 65
+l’application de l’art. 3, par. 3, pt e),
+de la directive 1999/5/CE
+sur les balises d’avalanche
+Version du JO L 55 du 24.2.2001,
+p. 65
 
-Équipements hertziens destinés
-à équiper des navires nonSOLAS et à participer
-au système d’identification
-automatique (AIS)
+4
 
 art. 7, al. 3, let. g,
+Équipements hertziens
 OIT
+destinés à équiper des navires non-SOLAS et à participer au système
+d’identification automatique (AIS)
 
 Décision 2005/53/CE de la Commission du 25 janvier 2005 relative à
-l’application de l’article 3, par. 3, point
-e), de la directive 1999/5/CE du Parlement européen et du Conseil aux
-équipements hertziens destinés à
+l’application de l’art. 3, par. 3, pt e),
+de la directive 1999/5/CE
+du Parlement européen et du Conseil
+aux équipements hertziens destinés à
 participer au système d’identification
 automatique (Automatic Identification
 System: AIS)
-Version du JO L 22 du 26.1.2005, p. 14
+Version du JO L22 du 26.1.2005, p. 14
 
-9
 10
 
-Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 21 nov. 2017, en vigueur
-depuis le 1er janv. 2018 (RO 2017 7137).
+Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 12 nov. 2019, en vigueur
+depuis le 1er janv. 2020 (RO 2019 4241).
 RS 0.747.363.33
+
+11
 
 5
 
@@ -329,37 +352,57 @@ RS 0.747.363.33
 
 Télécommunications
 
-Installations de radiocommunication
-concernées
+Ch. Installations de radiocommunication concernées
 
-Exigence(s) essenRéférence/source
-tielle(s) additionnelle(s)
+Exigence(s) essentielle(s) additionnelle(s)
 applicable(s)
 
-Balises de localisation CospasSarsat (406 MHz)
+Référence/source
+
+5
+
+Balises de localisation Cospas-Sarsat (406 MHz)
 
 art. 7, al. 3, let. g,
 OIT
 
-6
-
-Décision 2005/631/CE de la Commission du 29 août 2005 concernant les
-exigences essentielles visées par la
-directive 1999/5/CE du Parlement
-européen et du Conseil assurant l’accès
-des services d’urgence aux balises de
-localisation Cospas-Sarsat
+Décision 2005/631/CE de la Commission du 29 août 2005 concernant
+les exigences essentielles visées par
+la directive 1999/5/CE du Parlement
+européen et du Conseil assurant
+l’accès des services d’urgence aux
+balises de localisation Cospas-Sarsat
 Version du JO L 225 du 31.8.2005,
 p. 28
+
+6
+
+Téléphones portables possé- art. 7, al. 3, let. g,
+dant des capacités informa- OIT
+tiques avancées
+
+Règlement délégué (UE) 2019/320 de
+la Commission du 12 décembre 2018
+complétant la directive 2014/53/UE
+du Parlement européen et du Conseil
+en ce qui concerne l’application des
+exigences essentielles visées à l’art. 3,
+par. 3, pt g), de ladite directive afin
+d’assurer la localisation de l’appelant
+dans les communications d’urgence
+provenant d’appareils mobiles
+Version du JO L 55 du 25.2.2019, p. 1
+
+6
 
 Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-Annexe 211
+Annexe 212
 (art. 2, al. 1)
 
 Prescriptions techniques applicables aux interfaces,
-conformément à l’art. 3, al. 1, OIT12
+conformément à l’art. 3, al. 1, OIT13
 No
 
 Titre du document
@@ -423,9 +466,9 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-11
-
 12
+
+13
 
 Édition
 
@@ -435,23 +478,23 @@ RIR1003
 6
 3
 2
-13
+14
 20
-9
-24
+10
+25
 16
 8
 10
 8
 17
-5
+6
 8
 8
 9
 6
 7
 5
-13
+14
 15
 3
 11
@@ -459,9 +502,9 @@ RIR1003
 15
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018 (RO 2018 2685).
-Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019 (RO 2019 985) et le
-ch. I de l’O de l’OFCOM du 6 août 2019, en vigueur depuis le 1er sept. 2019
-(RO 2019 2571).
+Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019 (RO 2019 985), le
+ch. I de l’O de l’OFCOM du 6 août 2019 (RO 2019 2571) et le ch. II al. 2 de l’O de
+l’OFCOM du 12 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4241).
 Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de
 l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou
 consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM >
@@ -517,14 +560,14 @@ Radiolocalisation (civil)
 12
 16
 8
-17
-23
+18
+24
 15
 10
-12
+13
 15
 11
-9
+10
 12
 8
 8
@@ -549,9 +592,9 @@ depuis le 1er janvier 2008.
 
 (Suppression de la largeur de bande de
 25 kHz dans les fréquences UHF suite
-à la modification de la RIR 050713)
+à la modification de la RIR 050714)
 
-13
+14
 
 Voir annexe 2.
 
@@ -574,7 +617,7 @@ Demande d’homologation
 1.1
 
 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique
-par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc14, accompagnée de la documentation technique prévue à
+par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc15, accompagnée de la documentation technique prévue à
 l’art. 14 OIT.
 
 1.2
@@ -614,7 +657,7 @@ changer de raison sociale ou d’adresse, ou, dans le cas d’une personne moral
 3.2
 
 Il doit également aviser l’OFCOM de toute modification technique qu’il
-envisage d’apporter à l’installation au moyen de la formule ad hoc15.
+envisage d’apporter à l’installation au moyen de la formule ad hoc16.
 L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
 4
@@ -625,8 +668,8 @@ Durée de l’homologation
 
 En règle générale, l’homologation est accordée pour une durée indéterminée.
 
-14
 15
+16
 
 10
 
@@ -672,13 +715,13 @@ b) iiii: numéro individuel à quatre chiffres.
 
 Télécommunications
 
-Annexe 516
+Annexe 517
 (art. 4, al. 2, et 6)
 
 Prescriptions techniques et administratives diverses
 No
 
-Titre du document17
+Titre du document18
 
 PTA 5.1
 (art. 6)
@@ -703,8 +746,8 @@ PTA 5.3
 PTA 5.4
 (art. 4, al. 2)
 
-16
 17
+18
 
 12
 
@@ -728,7 +771,7 @@ prescriptions.
 Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-Annexe 618
+Annexe 619
 (art. 2a)
 
 Pictogramme
@@ -747,7 +790,7 @@ d’exploitation.
 5 Les
 
 abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement
-d’exécution (UE) 2017/135419, complétée pour les pays suivants:
+d’exécution (UE) 2017/135420, complétée pour les pays suivants:
 a.
 
 Suisse: CH;
@@ -769,8 +812,8 @@ Islande: IS.
 couleur, aspect solide ou creux, épaisseur du trait) sont autorisées, à la condition
 qu’ils restent visibles et lisibles.
 
-18
 19
+20
 
 Introduite par le ch. II al. 3 de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
 9 août 2018 (RO 2017 7137 7787).

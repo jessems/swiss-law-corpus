@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190901-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 1. September 2019)
+vom 26. Mai 2016 (Stand am 1. Januar 2020)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -219,6 +219,14 @@ Aufhebung eines anderen Erlasses
 
 Die Verordnung des Bundesamts für Kommunikation vom 14. Juni 20028 über
 Fernmeldeanlagen wird aufgehoben.
+Art. 10a9
+
+Übergangsbestimmung zur Änderung vom 12. November 2019
+
+Handmobiltelefone mit fortgeschrittenen Rechenfähigkeiten, die der zusätzlichen
+grundlegenden Anforderung gemäss Artikel 7 Absatz 3 FAV in Verbindung mit
+Anhang 1 Ziffer 6 nicht entsprechen, dürfen bis zum 16. März 2022 auf dem Markt
+bereitgestellt werden.
 Art. 11
 
 Inkrafttreten
@@ -227,78 +235,97 @@ Diese Verordnung tritt am 13. Juni 2016 in Kraft.
 
 8
 
+9
+
 4
 
 [AS 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
+Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 4241).
 
 784.101.21
 
 Fernmeldeanlagen. V des BAKOM
 
-Anhang 19
+Anhang 110
 (Art. 1)
 
 Anwendbare zusätzliche grundlegende Anforderungen nach
 Artikel 7 Absatz 3 FAV und die betreffenden Funkanlagen
-Betreffende Funkanlagen
+Ch. Betreffende Funkanlagen
 
 Anwendbare zusätzliche grundlegende
 Anforderungen
 
 Referenz/Quelle
 
-Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen
+1
 
-Art. 7 Abs. 3
+Funkanlagen, die der Regio- Art. 7 Abs. 3
+nalen Vereinbarung über
 Bst. g FAV
+den Binnenschifffahrtsfunk
+unterliegen
 
-Entscheidung 2000/637/EG der Kommission vom 22. September 2000 über
-die Anwendung von Artikel 3 Absatz 3
-Buchstabe e) der Richtlinie 1999/5/EG
-auf Funkanlagen, die der Regionalen
-Vereinbarung über den Binnenschifffahrtsfunk unterliegen
+Entscheidung 2000/637/EG der
+Kommission vom 22. September 2000
+über die Anwendung von Artikel 3
+Absatz 3 Buchstabe e) der Richtlinie
+1999/5/EG auf Funkanlagen, die der
+Regionalen Vereinbarung über den
+Binnenschifffahrtsfunk unterliegen
 Fassung gemäss ABl. L 269 vom
 21.10.2000, S. 50
 
-Seefunkanlagen, die auf nicht
+2
+
+Seefunkanlagen, die auf
 Art. 7 Abs. 3
-dem Internationalen Übereinkom- Bst. g FAV
-10
-men vom 1. November 1974
-zum Schutz des menschlichen
-Lebens auf See (SOLASÜbereinkommen) unterliegenden
-Schiffen zwecks Teilnahme am
-weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) bestimmt sind
+nicht dem Internationalen
+Bst. g FAV
+Übereinkommen vom
+11
+1. November 1974 zum
+Schutz des menschlichen
+Lebens auf See (SOLASÜbereinkommen) unterliegenden Schiffen zwecks
+Teilnahme am weltweiten
+Seenot- und Sicherheitsfunksystem (GMDSS) bestimmt
+sind
 
 Beschluss 2013/638/EU der Kommission vom 12. August 2013 über
-grundlegende Anforderungen an Seefunkanlagen, die auf nicht dem
-SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und am
-weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen
+grundlegende Anforderungen an
+Seefunkanlagen, die auf nicht dem
+SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und
+am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen
 sollen
 Fassung gemäss ABl. L 296 vom
 7.11.2013, S. 22
 
-Lawinenverschüttetensuchgeräte
-mit einer Betriebsfrequenz von
-457 kHz
+3
+
+Lawinenverschüttetensuchgeräte mit einer Betriebsfrequenz von 457 kHz
 
 Art. 7 Abs. 3
 Bst. g FAV
 
-Entscheidung 2001/148/EG der Kommission vom 21. Februar 2001 über die
-Anwendung von Artikel 3 Absatz 3
-Buchstabe e) der Richtlinie 1999/5/EG
-auf Lawinenverschüttetensuchgeräte
+Entscheidung 2001/148/EG der
+Kommission vom 21. Februar 2001
+über die Anwendung von Artikel 3
+Absatz 3 Buchstabe e) der Richtlinie
+1999/5/EG auf Lawinenverschüttetensuchgeräte
 Fassung gemäss ABl. L 55 vom
 24.02.2001, S. 65
 
-Funkanlagen des automatischen Art. 7 Abs. 3
-Schiffsidentifizierungssystems
+4
+
+Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS), die auf
+nicht dem SOLAS-Übereinkommen unterliegenden
+Schiffen installiert sind
+
+Art. 7 Abs. 3
 Bst. g FAV
-(AIS), die auf nicht dem
-SOLAS-Übereinkommen unterliegenden Schiffen installiert sind
 
 Entscheidung 2005/53/EG der Kommission vom 25. Januar 2005 über die
 Anwendung von Artikel 3 Absatz 3
@@ -309,50 +336,74 @@ Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems
 Fassung gemäss ABl. L 22 vom
 26.01.2005, S. 14
 
-9
 10
 
-Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 21. Nov. 2017, in Kraft seit
-1. Jan. 2018 (AS 2017 7137).
+Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 12. Nov. 2019, in Kraft seit
+1. Jan. 2020 (AS 2019 4241).
 SR 0.747.363.33
+
+11
 
 5
 
 784.101.21
 
-Fernmeldeverkehr
+Ch. Betreffende Funkanlagen
 
-Betreffende Funkanlagen
+Fernmeldeverkehr
 
 Anwendbare zusätzliche grundlegende
 Anforderungen
 
 Referenz/Quelle
 
-Cospas-Sarsat-Ortungsbaken
-(406 MHz)
+5
 
-Art. 7 Abs. 3
+Cospas-Sarsat-Ortungsbaken Art. 7 Abs. 3
+(406 MHz)
 Bst. g FAV
 
-Entscheidung 2005/631/EG der Kommission vom 29. August 2005 über
-grundlegende Anforderungen in Sinne
-der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates zur
-Sicherstellung des Zugangs von Cospas-Sarsat-Ortungsbaken zu Notfalldiensten
+Entscheidung 2005/631/EG der
+Kommission vom 29. August 2005
+über grundlegende Anforderungen in
+Sinne der Richtlinie 1999/5/EG des
+Europäischen Parlaments und des
+Rates zur Sicherstellung des Zugangs
+von Cospas-Sarsat-Ortungsbaken zu
+Notfalldiensten
 Fassung gemäss ABl. L 225 vom
 31.8.2005, S. 28
 
 6
 
+Handmobiltelefone mit
+fortgeschrittenen Rechenfähigkeiten
+
+Delegierte Verordnung (EU) 2019/320
+der Kommission vom 12. Dezember
+2018 zur Ergänzung der Richtlinie
+2014/53/EU des Europäischen Parlaments und des Rates hinsichtlich der
+Anwendung der in Artikel 3 Absatz 3
+Buchstabe g der Richtlinie genannten
+grundlegenden Anforderungen zur
+Gewährleistung der Anruferstandortbestimmung bei Notrufen über Mobilgeräte
+Fassung gemäss ABl. L 55 vom
+25.2.2019, S. 1
+
+6
+
+Art. 7, Abs. 3,
+Bst. g FAV
+
 784.101.21
 
 Fernmeldeanlagen. V des BAKOM
 
-Anhang 211
+Anhang 212
 (Art. 2 Abs. 1)
 
 Anwendbare technische Vorschriften nach Artikel 3 Absatz 1
-FAV für Schnittstellen12
+FAV für Schnittstellen13
 Nr.
 
 Titel der technischen Anforderung
@@ -417,9 +468,9 @@ RIR1001
 RIR1002
 RIR1003
 
-11
-
 12
+
+13
 
 Ausgabe
 
@@ -429,23 +480,23 @@ Ausgabe
 6
 3
 2
-13
+14
 20
-9
-24
+10
+25
 16
 8
 10
 8
 17
-5
+6
 8
 8
 9
 6
 7
 5
-13
+14
 15
 3
 11
@@ -453,9 +504,9 @@ Ausgabe
 15
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 3. Juli 2018 (AS 2018 2685).
-Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019 (AS 2019 985)
-und Ziff. I der V des BAKOM vom 6. Aug. 2019, in Kraft seit 1. Sept. 2019
-(AS 2019 2571).
+Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019 (AS 2019 985),
+Ziff. I der V des BAKOM vom 6. Aug. 2019 (AS 2019 2571) und Ziff. II Abs. 2 der V
+des BAKOM vom 12. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4241).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -510,14 +561,14 @@ Ausgabe
 12
 16
 8
-17
-23
+18
+24
 15
 10
-12
+13
 15
 11
-9
+10
 12
 8
 8
@@ -542,9 +593,9 @@ Ohne entsprechende Konzession ist das
 Betreiben seit dem 1. Januar 2008 nicht
 mehr erlaubt.
 
-(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt13)
+(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt14)
 
-13
+14
 
 Siehe Anhang 2.
 
@@ -568,7 +619,7 @@ Zulassungsgesuch
 
 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist,
 zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden,
-muss diese auf dem entsprechenden Formular14 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
+muss diese auf dem entsprechenden Formular15 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
 
 1.2
 
@@ -609,7 +660,7 @@ dies dem BAKOM ebenfalls vorgängig gemeldet werden.
 
 3.2
 
-Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular15 melden. Das BAKOM entscheidet so rasch wie
+Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular16 melden. Das BAKOM entscheidet so rasch wie
 möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
 
 4
@@ -620,8 +671,8 @@ Dauer der Zulassung
 
 In der Regel wird die Zulassung auf unbestimmte Zeit erteilt.
 
-14
 15
+16
 
 10
 
@@ -666,13 +717,13 @@ b. iiii: individuelle vierstellige Zahl.
 
 Fernmeldeverkehr
 
-Anhang 516
+Anhang 517
 (Art. 4 Abs. 2 und Art. 6)
 
 Verschiedene technische und administrative Vorschriften
 Nr.
 
-Titel der technischen Anforderung17
+Titel der technischen Anforderung18
 
 TAV 5.1
 (Art. 6)
@@ -694,8 +745,8 @@ TAV 5.3
 TAV 5.4
 (Art. 4 Abs. 2)
 
-16
 17
+18
 
 12
 
@@ -717,7 +768,7 @@ beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder i
 Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-Anhang 618
+Anhang 619
 (Art. 2a)
 
 Piktogramm
@@ -739,7 +790,7 @@ sind.
 
 5 Die Abkürzungen der Staaten gemäss Absatz 4 sind im Anhang II der Durchfüh-
 
-rungsverordnung (EU) 2017/135419; sie werden ergänzt durch die folgenden Staaten:
+rungsverordnung (EU) 2017/135420; sie werden ergänzt durch die folgenden Staaten:
 a.
 
 Schweiz: CH;
@@ -761,8 +812,8 @@ Island: IS.
 massive oder hohle Darstellung, Linienstärke) sind zulässig, sofern sie sichtbar und
 lesbar bleiben.
 
-18
 19
+20
 
 Eingefügt durch Ziff. II Abs. 3 der V des BAKOM vom 21. Nov. 2017, in Kraft seit
 9. Aug. 2018 (AS 2017 7137 7787).
