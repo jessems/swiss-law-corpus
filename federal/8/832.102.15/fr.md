@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI)"
 short: "ORe-DFI"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20170101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les réserves dans l’assurance-maladie sociale
 832.102.15
 
 (ORe-DFI)
-du 18 octobre 2011 (Etat le 1er janvier 2017)
+du 18 octobre 2011 (Etat le 1er janvier 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 5, 11, al. 2, et 13, al. 3, de l’ordonnance du 18 novembre 2015
@@ -25,15 +25,15 @@ arrête:
 
 Section 1
 
-Evaluation des actifs et des engagements
+Évaluation des actifs et des engagements
 
 Art. 1
 
-Evaluation des actifs
+Évaluation des actifs
 
 1 Sont notamment considérés comme actifs pour lesquels il existe une valeur de
 
-marché sûre les espèces, les emprunts d’Etat et les actions cotées en bourse.
+marché sûre les espèces, les emprunts d’État et les actions cotées en bourse.
 2 Seuls les instruments financiers cotés sont considérés comme actifs comparables
 
 au sens de l’art. 10, al. 2, OSAMal3.
@@ -46,7 +46,7 @@ reconnu actuariellement;
 
 b.
 
-reposant dans la mesure du possible sur des grandeurs du marché observées;
+reposant dans la mesure du possible sur des grandeurs du marché observées,
 et
 
 c.
@@ -55,7 +55,7 @@ intégré dans les processus internes de l’entreprise d’assurance.
 
 Art. 2
 
-Evaluation des engagements
+Évaluation des engagements
 
 1 Sont notamment considérés comme des engagements les comptes à payer, les
 
@@ -114,13 +114,11 @@ Art. 4
 Risque de marché
 
 1 Le risque de marché est quantifié sur une année normale.
-2 La
+2 La quantification du risque de marché tient compte du risque de fluctuation pos-
 
-quantification du risque de marché tient compte du risque de fluctuation
-possible des taux d’intérêts, du cours des actions, des taux de change, des prix de
+sible des taux d’intérêts, du cours des actions, des taux de change, des prix de
 l’immobilier et des grandeurs du marché comparables pour les actifs et pour les
 passifs.
-
 3 La répartition du résultat possible du marché financier est estimée sur la base d’une
 
 loi de Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de
@@ -132,15 +130,14 @@ Risque de crédit
 
 Le risque de crédit comprend les risques de solvabilité et de défaillance que
 l’assureur doit prendre en compte pour les créances envers les tiers, notamment pour
-les emprunts d’Etat ou pour les créances envers des clients ou des réassureurs.
+les emprunts d’État ou pour les créances envers des clients ou des réassureurs.
 Art. 6
 
 Scénarios
 
 1 Afin de couvrir les risques qui ont des effets plus négatifs sur l’évaluation des
 
-actifs ou des passifs que les risques d’une année normale, des événements
-
+actifs ou des passifs que les risques d’une année normale, des événements hypothétiques ou des combinaisons d’événements (scénarios) sont définis et leurs probabilités respectives de survenance sont déterminées.
 4
 5
 6
@@ -157,8 +154,6 @@ Réserves dans l’assurance-maladie sociale. O du DFI
 
 832.102.15
 
-hypothétiques ou des combinaisons d’événements (scénarios) sont définis et leurs
-probabilités respectives de survenance sont déterminées.
 2 L’Office fédéral de la santé publique (OFSP) peut autoriser un assureur, à sa
 
 demande, à évaluer les scénarios selon des méthodes simplifiées.
@@ -224,8 +219,8 @@ Assurance en cas de maladie et d’accidents
 Annexe8
 (art. 8)
 
-Formulaire électronique pour le calcul du niveau
-minimal des réserves9
+Formulaire électronique pour le calcul
+du niveau minimal des réserves9
 
 8
 
@@ -234,8 +229,9 @@ minimal des réserves9
 4
 
 Introduite par le ch. II de l’O du DFI du 5 déc. 2011 (RO 2011 6257). Nouvelle teneur
-selon le ch. I de l’O du DFI du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4347).
-Le formulaire électronique n’est pas publié au RO. Il peut être consulté sous
-www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Assureurs et surveillance > Présentation des rapports > Test de solvabilité LAMal. La version en vigueur est
-celle du 9 nov. 2016.
+selon le ch. I de l’O du DFI du 6 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 2965).
+Conformément à l’art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le formulaire électronique n’est pas publié au RO. Il peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances >
+Assurance-maladie > Assureurs et surveillance > Présentation des rapports >
+Test de solvabilité LAMal.
+La version en vigueur est celle du 6 septembre 2019.
