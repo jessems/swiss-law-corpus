@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ invalidité facultative
 831.111
 
 (OAF)1
-du 26 mai 1961 (Etat le 1er janvier 2019)
+du 26 mai 1961 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -294,12 +294,12 @@ Art. 13b30
 
 Taux de cotisation AVS/AI
 
-1 Les cotisations des assurés exerçant une activité lucrative sont égales à 9,8 % du
+1 Les cotisations des assurés exerçant une activité lucrative sont égales à 10,1 % du
 
 revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de
-922 francs par an.
+950 francs par an.
 2 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
-entre 922 francs et 23 050 francs par an, déterminée sur la base de leur fortune et le
+entre 950 francs et 23 750 francs par an, déterminée sur la base de leur fortune et du
 revenu acquis sous forme de rente. La cotisation se calcule comme suit:
 Fortune ou revenu annuel acquis
 sous forme de rente, multiplié par 20
@@ -318,14 +318,14 @@ fr.
 
 fr.
 
-922
-980
-3 332
-23 050
+950
+1 010
+3 434
+23 750
 
 –
-98
-147
+101
+151,50
 –
 
 moins de
@@ -335,7 +335,7 @@ Art. 1431
 550 000
 550 000
 1 750 000
-8 400 000 et plus
+8 450 000 et plus
 
 Calcul des cotisations, année de cotisation
 
@@ -366,7 +366,7 @@ Les assurés peuvent payer périodiquement des acomptes pendant l’année de co
 33
 
 Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le
-ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3531).
+ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3757).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 1359).
 RS 831.101
@@ -535,7 +535,7 @@ Mesures de précaution
 
 1 La caisse de compensation vérifie périodiquement si les ayants droit sont encore en
 
-vie et si leur état civil s’est modifié. A cet effet elle leur demande un certificat y relatif.
+vie et si leur état civil s’est modifié. À cet effet elle leur demande un certificat y relatif.
 2 Les certificats doivent en règle générale être attestés par les autorités compétentes
 
 du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation,
@@ -584,8 +584,7 @@ Entrée en vigueur et exécution
 
 1 La présente ordonnance entre en vigueur le 1er juin 1961. Elle est également appli-
 
-cable aux demandes de prestations non liquidées au moment de son entrée en
-vigueur.
+cable aux demandes de prestations non liquidées au moment de son entrée en vigueur.
 2 L’ordonnance
 
 du 9 avril 1954 concernant l’assurance-vieillesse et survivants
@@ -597,21 +596,20 @@ prescriptions complémentaires.
 
 Disposition finale de la modification du 29 novembre 199559
 Dispositions finales de la modification du 18 octobre 200060
-1 Les ressortissants suisses qui résident dans un Etat membre de la Communauté
+1 Les ressortissants suisses qui résident dans un État membre de la Communauté
 
 européenne peuvent adhérer à l’assurance facultative au plus tard jusqu’au 31 mars
 2001. Passé le délai, l’adhésion n’est plus possible.
-2 Dans les Etats membres de la Communauté européenne, les ressortissants suisses
+2 Dans les États membres de la Communauté européenne, les ressortissants suisses
 ayant adhéré dans le délai fixé à l’al. 1 peuvent rester assurés au plus tard jusqu’au
 31 mars 2007; ceux d’entre eux qui auront eu 50 ans révolus avant le 1er avril 2001
 pourront rester assurés jusqu’à l’âge légal de la retraite.
 3 Les ressortissants suisses qui, avant le 31 mars 2007, déplacent leur résidence d’un
 
-Etat membre de la Communauté européenne dans un Etat non membre restent assurés facultativement au-delà de cette date.
+État membre de la Communauté européenne dans un État non membre restent assurés facultativement au-delà de cette date.
 4 Jusqu’au 31 décembre 2001, les personnes assurées facultativement qui remplis-
 
-sent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple
-demande, transférées à la caisse de compensation de leur conjoint pour être assurées
+sent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple demande, transférées à la caisse de compensation de leur conjoint pour être assurées
 obligatoirement.
 55
 56
@@ -636,10 +634,10 @@ RO 2000 2828
 Assurance-vieillesse et survivants, assurance invalidité
 
 Dispositions finales de la modification du 16 mars 200761
-1 Les cotisations dues pour des années civiles antérieures à la date d’entrée en
+1 Les cotisations dues pour des années civiles antérieures à la date d’entrée en vi-
 
-vigueur de la présente modification sont prélevées aux conditions prévues par
-l’ancien droit.
+gueur de la présente modification sont prélevées aux conditions prévues par l’ancien
+droit.
 2 Les art. 3, 4, 5, 13, al. 1, 16, al. 2, 20, al. 1, et 21, al. 2, de l’ancien droit restent
 
 applicables aux services AVS/AI qui sont maintenus après le 1er janvier 2008. Le
@@ -746,8 +744,7 @@ services AVS/AI.72
 Art. 573 Obligation de renseigner
 Les assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la
 caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous
-les renseignements nécessaires à l’application de l’assurance facultative; sur
-demande, ils établiront par pièces l’exactitude de leurs indications.
+les renseignements nécessaires à l’application de l’assurance facultative; sur demande, ils établiront par pièces l’exactitude de leurs indications.
 Art. 13, al. 1
 1 Les assurés sont exclus de l’assurance facultative s’ils n’ont pas acquitté entière-
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.111
 
 (VFV)1
-vom 26. Mai 1961 (Stand am 1. Januar 2019)
+vom 26. Mai 1961 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -284,12 +284,12 @@ Art. 13b28
 
 Beitragssatz für die AHV/IV
 
-1 Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 9,8 Prozent des
+1 Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 10,1 Prozent des
 
-massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 922 Franken im Jahr entrichten.
+massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 950 Franken im Jahr entrichten.
 2 Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und
 
-ihres Renteneinkommens einen Beitrag zwischen 922 und 23 050 Franken im Jahr.
+ihres Renteneinkommens einen Beitrag zwischen 950 und 23 750 Franken im Jahr.
 Der Beitrag berechnet sich wie folgt:
 Vermögen bzw.
 mit 20 multipliziertes jährliches
@@ -308,14 +308,14 @@ Franken
 
 Franken
 
-922
-980
-3 332
-23 050
+950
+1 010
+3 434
+23 750
 
 –
-98
-147
+101
+151,50
 –
 
 weniger als
@@ -325,7 +325,7 @@ Art. 1429
 550 000
 550 000
 1 750 000
-8 400 000 und mehr
+8 450 000 und mehr
 
 Grundlagen der Beitragsberechnung, Beitragsjahr
 
@@ -353,7 +353,7 @@ leisten.
 31
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I
-der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3531).
+der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3757).
 Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 1359).
 SR 831.101
