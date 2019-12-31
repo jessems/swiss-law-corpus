@@ -1,96 +1,58 @@
 ---
 jurisdiction: "BE"
 number: "439.20"
-title: "Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997"
+title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/180798/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/253583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32098"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen
 
-439.20
+vom 11.12.2019 (Stand 01.01.2020)
 
-Grossratsbeschluss
-Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung
-vom 20. Februar 1997
-vom 17.06.1997 (Stand 01.01.1998)
+Der Regierungsrat des Kantons Bern,
 
-Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 62 Absatz 1 Buchstabe b sowie Artikel 74 Absatz 2 Buchstabe b der Verfassung des Kantons Bern vom 6. Juni 1993 1),
-auf Antrag des Regierungsrates,
+gestützt auf Artikel 64 Absatz 1 des Gesetzes vom 5. September 1996 über die Universität (UniG)[^1],
+
+auf Antrag der Erziehungsdirektion,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt der Interkantonalen Universitätsvereinbarung vom 20.
-Februar 1997 (BSG 439.20-1) bei.
-Art. 2
-1
-Die Erziehungsdirektion wird ermächtigt, dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren diesen Beschluss zu
-eröffnen.
-Art. 3
-1
-Die sich aus dieser Vereinbarung ergebenden finanziellen Verpflichtungen sowie die Erträge werden im Voranschlag und in der Staatsrechnung aufgeführt.
-Art. 4
-1
-Der Regierungsrat wird ermächtigt, die Vereinbarung gemäss Artikel 24 zu
-kündigen, wenn sich durch Anpassung der Beiträge und/oder Abzüge wesentliche Veränderungen zu Lasten des Kantons Bern ergeben.
-Art. 5
-1
-Dieser Beschluss unterliegt dem fakultativen Referendum. Er ist in die Gesetzessammlung aufzunehmen.
 
-1)
+###### Art. 1 Beitritt
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-97-138
+<sup>1</sup> Der Kanton Bern tritt der unter der BAG-Nummer 20-007 veröffentlichten Interkantonalen Vereinbarung vom 27. Juni 2019 über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) bei.
 
-439.20
-Bern, 17. Juni 1997
+###### Art. 2 Vertretung des Kantons
 
-2
-Im Namen des Grossen Rates
-Der Präsident: Seiler
-Der Vizestaatsschreiber: Krähenbühl
+<sup>1</sup> Der Kanton Bern wird durch die Bildungs- und Kulturdirektorin oder den Bildungs- und Kulturdirektor in der Konferenz der Vereinbarungskantone vertreten.
 
-3
+###### Art. 3 Aufhebung
 
-439.20
+<sup>1</sup> Der Grossratsbeschluss vom 17. Juni 1997 Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997[^2] wird aufgehoben und aus der Bernischen Gesetzessammlung entfernt.
+
+<sup>2</sup> Die Interkantonale Universitätsvereinbarung vom 20. Februar 1997[^3] wird auf den Zeitpunkt des Inkrafttretens der Interkantonalen Vereinbarung vom 27. Juni 2019 über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) aus der Bernischen Gesetzessammlung entfernt.
+
+###### Art. 4 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2020 in Kraft.
+
+Bern, 11. Dezember 2020 Im Namen des Regierungsrates Der Präsident: Ammann Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-17.06.1997
 
-Inkrafttreten
-01.01.1998
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-97-138
-
-439.20
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 11.12.2019 | 01.01.2020 | Erlass | Erstfassung | 20-006 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-17.06.1997
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.12.2019 | 01.01.2020 | Erstfassung | 20-006 |
 
-Inkrafttreten
-01.01.1998
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-97-138
+[^1]: BSG 436.11
+[^2]: BSG 439.20
+[^3]: BSG 439.20-1
