@@ -3,281 +3,157 @@ jurisdiction: "SG"
 number: "575.11"
 title: "Tourismusverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/185171/de"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.11/versions/2923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16223"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 575.11
 
 Tourismusverordnung
-vom 9. Dezember 1996 (Stand 1. Januar 2013)
+
+vom 09.12.1996 (Stand 01.01.2020)
 
 Landammann und Regierung des Kantons St.Gallen
+
 erlassen
-in Ausführung des Tourismusgesetzes vom 26. November 19951
-als Verordnung:2
 
-I. Zuständigkeit
-Art. 1
-1
+in Ausführung des Tourismusgesetzes vom 26. November 1995[^1]
 
-(1.)
+als Verordnung:[^2]
 
-Volkswirtschaftsdepartement
+# (1.) I. Zuständigkeit
 
-Das Volkswirtschaftsdepartement gewährt Staatsbeiträge bis Fr. 200 000.–.
+###### Art. 1 Volkswirtschaftsdepartement
 
-Art. 2*
+<sup>1</sup> Das Volkswirtschaftsdepartement gewährt Staatsbeiträge bis Fr. 200 000.–.
 
-Amt für Wirtschaft und Arbeit
+###### Art. 2\* Amt für Wirtschaft und Arbeit
 
-Das Amt für Wirtschaft und Arbeit vollzieht die Tourismusgesetzgebung, soweit
-diese keine andere Zuständigkeit vorsieht.
-1
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit vollzieht die Tourismusgesetzgebung, soweit diese keine andere Zuständigkeit vorsieht.
 
-II. Staatsbeiträge
-Art. 3*
+# (2.) II. Staatsbeiträge
 
-(2.)
+###### Art. 3\* Voraussetzungen
 
-Voraussetzungen
+<sup>1</sup> Ein Staatsbeitrag setzt voraus, dass der Gesuchsteller das Gesuch vor Ausführungsbeginn der Massnahme eingereicht hat und mit der Ausführung zuwartet, bis der Staatsbeitrag gewährt ist.
 
-Ein Staatsbeitrag setzt voraus, dass der Gesuchsteller das Gesuch vor Ausführungsbeginn der Massnahme eingereicht hat und mit der Ausführung zuwartet,
-bis der Staatsbeitrag gewährt ist.
-1
+<sup>2</sup> Das Amt für Wirtschaft und Arbeit kann den Gesuchsteller auf rechtzeitiges Ersuchen hin ermächtigen, mit der Ausführung der Massnahme vor der Gewährung des Staatsbeitrags zu beginnen, wenn diese keinen Aufschub duldet.\*
 
-Das Amt für Wirtschaft und Arbeit kann den Gesuchsteller auf rechtzeitiges Ersuchen hin ermächtigen, mit der Ausführung der Massnahme vor der Gewährung
-des Staatsbeitrags zu beginnen, wenn diese keinen Aufschub duldet.*
-2
+###### Art. 4 Gesuch
 
-1
-2
+<sup>1</sup> Das Gesuch bedarf:
 
-sGS 575.1.
-nGS 32–15. Im Amtsblatt veröffentlicht am 23. Dezember 1996, ABl 1996, 2665; in Vollzug
-ab 1. Januar 1997.
+- a) einer Beschreibung der Marketingstrategie und der eingesetzten Marketinginstrumente;
+- b) einer Umschreibung der Zielmärkte;
+- c) eines Kostenvoranschlags;
+- d) einer Finanzplanung.
+
+###### Art. 5 Einzelmassnahmen
+
+<sup>1</sup> Für Einzelmassnahmen der Marktbearbeitung und der Distribution[^3] werden Staatsbeiträge bis höchstens 50 Prozent der anrechenbaren Kosten gewährt.
+
+# (3.) III. Abgaben
+
+## (3.1.) 1. Beherbergungsabgabe
+
+###### Art. 6 Abgabesatz
+
+<sup>1</sup> Die Beherbergungsabgabe beträgt je Jahr:
+
+- a) in Hotels und in Kurbetrieben je Bett: Fr. 40.–
+- b) in Jugendherbergen je Schlafstelle: Fr. 10.–
+- c) auf Zelt- und Wohnwagenplätzen je Standplatz: Fr. 40.–
+- d) in Ferienhäusern und Ferienwohnungen je Bett: Fr. 30.–
+- e) in Privatzimmern je Bett: Fr. 20.–
+- f) in Gruppenunterkünften je Schlafstelle: Fr. 10.–
+
+<sup>2</sup> Für die Kalenderjahre 2020 und 2021 wird keine Beherbergungsabgabe erhoben.\*
+
+## (3.2.) 2. Gastwirtschaftsabgabe
+
+###### Art. 7 Abgabesatz
+
+<sup>1</sup> Die Gastwirtschaftsabgabe beträgt je Jahr in Betrieben mit:
+
+- a) weniger als 30 Sitzplätzen: Fr. 100.–
+- b) 30 bis 80 Sitzplätzen: Fr. 200.–
+- c) mehr als 80 Sitzplätzen: Fr. 300.–
+
+<sup>2</sup> In politischen Gemeinden mit erheblicher touristischer Bedeutung[^4] wird die Abgabe um Fr. 100.– je Betrieb erhöht.
+
+<sup>3</sup> Für die Kalenderjahre 2020 und 2021 wird keine Gastwirtschaftsabgabe erhoben.\*
+
+###### Art. 8 Anrechenbare Sitzplätze
+
+<sup>1</sup> Anrechenbar sind die im Betrieb vorhandenen Sitzplätze. Die politische Gemeinde nimmt die notwendigen Erhebungen vor.
+
+<sup>2</sup> In Betrieben, welche die Voraussetzung für die Herabsetzung der Abgabe[^5] nicht erfüllen, werden saisonal genutzte Sitzplätze im Freien zu einem Drittel angerechnet.
+
+<sup>3</sup> Nicht angerechnet werden Sitzplätze in:
+
+- a) Speisesälen von Beherbergungsbetrieben;
+- b) Kongressräumen;
+- c) Sitzungszimmern;
+- d) Sälen für kulturelle Veranstaltungen.
+
+## (3.3.) 3. Gemeinsame Bestimmungen
+
+###### Art. 9 Politische Gemeinden mit erheblicher touristischer Bedeutung
+
+<sup>1</sup> Erhebliche touristische Bedeutung haben politische Gemeinden, die eine Tourismusabgabe[^6] erheben.
+
+###### Art. 10 Herabsetzung der Abgabe
+
+<sup>1</sup> Ist ein Betrieb weniger als sechs Monate im Jahr geöffnet, werden die Abgaben anteilmässig herabgesetzt.
+
+###### Art. 11 Abrechnung
+
+<sup>1</sup> Die politische Gemeinde überweist die Abgaben bis 31. Dezember.
+
+<sup>2</sup> Mit der Überweisung stellt sie die Abrechnung zu.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 12 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vollzugsverordnung zum Fremdenverkehrsgesetz vom 8. Juni 1971[^7] wird aufgehoben.
+
+###### Art. 13 Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung wird ab 1. Januar 1997 angewendet.
 
 nGS 32-15
 
-575.11
-Art. 4
+# \* Änderungstabelle - Nach Bestimmung
 
-Gesuch
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 32-15 | 09.12.1996 | 01.01.1997 |
+| Art. 2 | geändert | 34-62 | 08.06.1999 | *keine Angabe* |
+| Art. 2 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
+| Art. 3 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
+| Art. 3, Abs. 2 | geändert | 34-62 | 08.06.1999 | *keine Angabe* |
+| Art. 6, Abs. 2 | eingefügt | 2020-016 | 31.03.2020 | 01.01.2020 |
+| Art. 7, Abs. 3 | eingefügt | 2020-016 | 31.03.2020 | 01.01.2020 |
 
-Das Gesuch bedarf:
-a) einer Beschreibung der Marketingstrategie und der eingesetzten Marketinginstrumente;
-b) einer Umschreibung der Zielmärkte;
-c) eines Kostenvoranschlags;
-d) einer Finanzplanung.
-1
+# \* Änderungstabelle - Nach Erlassdatum
 
-Art. 5
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 09.12.1996 | 01.01.1997 | Erlass | Grunderlass | 32-15 |
+| 08.06.1999 | *keine Angabe* | Art. 2 | geändert | 34-62 |
+| 08.06.1999 | *keine Angabe* | Art. 3, Abs. 2 | geändert | 34-62 |
+| 22.01.2013 | 01.01.2013 | Art. 2 | geändert | 48–60 |
+| 22.01.2013 | 01.01.2013 | Art. 3 | geändert | 48–60 |
+| 31.03.2020 | 01.01.2020 | Art. 6, Abs. 2 | eingefügt | 2020-016 |
+| 31.03.2020 | 01.01.2020 | Art. 7, Abs. 3 | eingefügt | 2020-016 |
 
-Einzelmassnahmen
-
-Für Einzelmassnahmen der Marktbearbeitung und der Distribution 3 werden
-Staatsbeiträge bis höchstens 50 Prozent der anrechenbaren Kosten gewährt.
-1
-
-III. Abgaben
-1. Beherbergungsabgabe
-Art. 6
-
-(3.)
-(3.1.)
-
-Abgabesatz
-
-Die Beherbergungsabgabe beträgt je Jahr:
-a) in Hotels und in Kurbetrieben je Bett: Fr. 40.–
-b) in Jugendherbergen je Schlafstelle: Fr. 10.–
-c) auf Zelt- und Wohnwagenplätzen je Standplatz: Fr. 40.–
-d) in Ferienhäusern und Ferienwohnungen je Bett: Fr. 30.–
-e) in Privatzimmern je Bett: Fr. 20.–
-f) in Gruppenunterkünften je Schlafstelle: Fr. 10.–
-1
-
-2. Gastwirtschaftsabgabe
-Art. 7
-
-(3.2.)
-
-Abgabesatz
-
-Die Gastwirtschaftsabgabe beträgt je Jahr in Betrieben mit:
-a) weniger als 30 Sitzplätzen: Fr. 100.–
-b) 30 bis 80 Sitzplätzen: Fr. 200.–
-c) mehr als 80 Sitzplätzen: Fr. 300.–
-1
-
-In politischen Gemeinden mit erheblicher touristischer Bedeutung 4 wird die Abgabe um Fr. 100.– je Betrieb erhöht.
-2
-
-3
-4
-
-2
-
-Art. 4 Abs. 1 lit. a des Tourismusgesetzes, sGS 575.1.
-Art. 9 dieser V.
-
-575.11
-Art. 8
-
-Anrechenbare Sitzplätze
-
-Anrechenbar sind die im Betrieb vorhandenen Sitzplätze. Die politische
-Gemeinde nimmt die notwendigen Erhebungen vor.
-1
-
-In Betrieben, welche die Voraussetzung für die Herabsetzung der Abgabe 5 nicht
-erfüllen, werden saisonal genutzte Sitzplätze im Freien zu einem Drittel angerechnet.
-2
-
-Nicht angerechnet werden Sitzplätze in:
-a) Speisesälen von Beherbergungsbetrieben;
-b) Kongressräumen;
-c) Sitzungszimmern;
-d) Sälen für kulturelle Veranstaltungen.
-3
-
-3. Gemeinsame Bestimmungen
-Art. 9
-
-(3.3.)
-
-Politische Gemeinden mit erheblicher touristischer Bedeutung
-
-Erhebliche touristische Bedeutung haben politische Gemeinden, die eine Tourismusabgabe6 erheben.
-1
-
-Art. 10
-
-Herabsetzung der Abgabe
-
-Ist ein Betrieb weniger als sechs Monate im Jahr geöffnet, werden die Abgaben
-anteilmässig herabgesetzt.
-1
-
-Art. 11
-
-Abrechnung
-
-1
-
-Die politische Gemeinde überweist die Abgaben bis 31. Dezember.
-
-2
-
-Mit der Überweisung stellt sie die Abrechnung zu.
-
-IV. Schlussbestimmungen
-Art. 12
-
-(4.)
-
-Aufhebung bisherigen Rechts
-
-Die Vollzugsverordnung zum Fremdenverkehrsgesetz vom 8. Juni 19717 wird
-aufgehoben.
-1
-
-5
-6
-7
-
-Art. 10 dieser V.
-Art. 16 des Tourismusgesetzes, sGS 575.1.
-nGS 13–71 (sGS 575.11).
-
-3
-
-575.11
-Art. 13
-1
-
-4
-
-Vollzugsbeginn
-
-Diese Verordnung wird ab 1. Januar 1997 angewendet.
-
-575.11
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 2
-Art. 2
-Art. 3
-Art. 3, Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-32-15
-34-62
-48–60
-48–60
-34-62
-
-Erlassdatum
-09.12.1996
-08.06.1999
-22.01.2013
-22.01.2013
-08.06.1999
-
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-01.01.2013
-01.01.2013
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-32-15
-34-62
-34-62
-48–60
-48–60
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-09.12.1996
-08.06.1999
-08.06.1999
-22.01.2013
-22.01.2013
-
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-
-Bestimmung
-Erlass
-Art. 2
-Art. 3, Abs. 2
-Art. 2
-Art. 3
-
-5
+[^1]: sGS 575.1.
+[^2]: nGS 32–15. Im Amtsblatt veröffentlicht am 23. Dezember 1996, ABl 1996, 2665; in Vollzug ab 1. Januar 1997.
+[^3]: Art. 4 Abs. 1 lit. a des Tourismusgesetzes, sGS 575.1.
+[^4]: Art. 9 dieser V.
+[^5]: Art. 10 dieser V.
+[^6]: Art. 16 des Tourismusgesetzes, sGS 575.1.
+[^7]: nGS 13–71 (sGS 575.11).
