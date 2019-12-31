@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.011"
 title: "Loi sur les heures d'ouverture des commerces"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/64537/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12378"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les heures d'ouverture des commerces (LHOCom)
 
 Etat au
-er
-1 avril 2014
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 5 novembre 2012,
@@ -68,9 +67,7 @@ Art. 4 En tant qu'ils revêtent un caractère accessoire et sont essentiellement
 destinés à la clientèle et au personnel des établissements ou institutions
 auxquels ils se rattachent, les commerces installés dans les hôpitaux et les
 homes, dans les institutions à but culturel ou sportif et dans les autres
-o
-
-FO 2013 N 10
+FO 2013 No 10
 
 1
 
@@ -302,8 +299,8 @@ La procédure et les voies de droit sont régies par la loi sur la procédure et
 juridiction administratives (LPJA), du 27 juin 19793).
 Contraventions
 
-Art. 21 1Les infractions à la présente loi et à ses dispositions d'exécution
-sont passibles de l'amende jusqu'à 40.000 francs.
+Art. 21 1Les infractions à la présente loi et à ses dispositions d'exécution sont
+passibles de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -311,25 +308,28 @@ La tentative et la complicité sont punissables.
 Ordonnances
 pénales
 
-Art. 22 1Lorsque les conditions sont réunies au sens du code de procédure
-pénale suisse, le service poursuit et sanctionne les contraventions à la
-présente loi par voie d'ordonnance pénale. Il peut également dénoncer
-l'infraction au Ministère public.
+Art. 224) 1Le service poursuit et sanctionne les contraventions à la présente
+loi par voie d'ordonnance pénale, conformément au code de procédure pénale.
 2
 
-L'opposition à l'ordonnance pénale doit être adressée au service, qui la
-transmet au Ministère public avec le dossier de la cause.
+L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite
+conformément au code de procédure pénale.
+3
+
+Dans les cas de peu de gravité, le service peut renoncer à la poursuite
+pénale.
 Communication
 
 Art. 23 Toute décision prise par une autorité pénale du canton en vertu de la
 présente loi ou de ses dispositions d'exécution doit être communiquée:
 a) au département, lorsqu'elle concerne l'application du droit cantonal;
-
 3)
+4)
 
 4
 
 RSN 152.130
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
 941.011
 b) à la commune intéressée, lorsqu'elle concerne l'application du droit
@@ -341,7 +341,7 @@ Modification du
 droit en vigueur
 
 Art. 24 La loi d'introduction de la loi fédérale sur le travail dans l'industrie,
-l'artisanat et le commerce, du 22 février 19664), est modifiée comme suit:
+l'artisanat et le commerce, du 22 février 19665), est modifiée comme suit:
 Art. 2a (nouveau)
 Le Conseil d’Etat fixe, sur requête, conformément à la loi fédérale, un
 dimanche par année civile pendant lequel le personnel peut être occupé
@@ -350,7 +350,7 @@ dans les commerces sans qu’aucune autorisation ne soit nécessaire.
 Abrogation
 
 Art. 25 Les articles 8 à 27 de la loi sur la police du commerce (LPCom), du
-30 septembre 19915), sont abrogés.
+30 septembre 19916), sont abrogés.
 
 Référendum,
 promulgation et
@@ -380,8 +380,8 @@ Loi acceptée en votation populaire le 24 novembre 2013, par 40.589 oui contre
 Loi promulguée par le Conseil d'Etat le 19 février 2014. L'entrée en vigueur est
 fixée avec effet au 1er avril 2014.
 
-4)
 5)
+6)
 
 RSN 811.10
 RSN 941.01
