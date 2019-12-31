@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/66478/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/66479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 641.41
 Vollziehungsverordnung
 zum Steuergesetz
-vom 18. November 1994 (Stand 1. Januar 2019)
+vom 18. November 1994 (Stand 1. Januar 2020)
 Der Kantonsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 294 des Steuergesetzes vom 30. Oktober 1994 1),
 als Verordnung:
@@ -450,20 +450,17 @@ Gewinnsteuer (Art. 77 bis 86 StG)
 
 Die für die Besteuerung der natürlichen Personen geltenden Bestimmungen dieser Verordnung über die Abschreibungen (Art. 13) und über
 die Ersatzbeschaffung (Art. 14) gelten sinngemäss auch für die Besteuerung der juristischen Personen.
+Art. 28 *
+
+Besondere Fälle (Art. 87 StG) *
+
+1
+
+Der Steuersatz kann in besonderen Fällen im Zusammenhang mit ausländischen Beziehungen erhöht werden. *
 
 9
 
 641.41
-Art. 28 *
-
-Änderung des Steuerstatus (Art. 81 Abs. 5 StG)
-
-1
-
-Bei der Änderung des Steuerstatus gemäss Art. 81 Abs. 5 StG werden
-die stillen Reserven im Zeitpunkt der Anerkennung als Holdinggesellschaft oder der Übertragung der Beteiligungen festgestellt. Die Feststellung des Umfanges der stillen Reserven gilt als anfechtbare Verfügung im
-Sinne von Art. 205 StG; sie ist den von der Umstrukturierung betroffenen
-Kapitalgesellschaften oder Genossenschaften zu eröffnen.
 Art. 29
 
 Nettoertrag aus Beteiligungen (Art. 88 Abs. 1 und 2 StG)
@@ -478,26 +475,9 @@ worden sind.
 
 …*
 
-Art. 30
+Art. 30 *
 
-Holdinggesellschaften (Art. 89 StG)
-
-1
-
-Für die Beurteilung, ob die Beteiligungen oder die Erträge aus den Beteiligungen von Kapitalgesellschaften oder Genossenschaften mindestens
-zwei Drittel der gesamten Aktiven oder Erträge ausmachen, ist von den
-Verkehrswerten auszugehen. *
-2
-
-Die vorübergehende Unterschreitung einer dieser Grenzen hat den Verlust des Holdingprivilegs nicht zur Folge, sofern die gesetzlichen Voraussetzungen innerhalb einer von der Veranlagungsbehörde anzusetzenden
-Frist wieder erfüllt werden.
-3
-
-... *
-
-4
-
-... *
+…
 
 Art. 31 *
 
@@ -507,9 +487,6 @@ Art. 32 *
 
 …
 
-10
-
-641.41
 3. Quellensteuern für natürliche und juristische Personen
 Art. 33
 
@@ -526,13 +503,16 @@ Art. 34 *
 
 5. Grundstückgewinn- und Handänderungssteuer
 Art. 35 *
+1
 
 Angemessene Frist (Art. 145 und 159 StG)
 
-1
-
 Die angemessene Frist gemäss Art. 145 Bst. d und e und Art. 159 Abs. 2
-StG erstreckt sich auf zwei Jahre vor und zwei Jahre nach der steuerbegründenden Veräusserung; Abweichungen davon sind nur in Ausnahmefällen zulässig.
+StG erstreckt sich auf zwei Jahre vor und zwei Jahre nach der steuerbe gründenden Veräusserung; Abweichungen davon sind nur in Ausnahmefällen zulässig.
+
+10
+
+641.41
 Art. 35a *
 
 Begriff des überbauten Grundstückes (Art. 152a StG)
@@ -559,10 +539,6 @@ Periodische Leistungen (Art. 161 StG)
 1
 
 Der Barwert der periodischen Leistungen gemäss Art. 161 StG ist mit einem Kapitalisierungszinssatz von fünf Prozent zu berechnen.
-
-11
-
-641.41
 6. Verfahrensrecht
 6.1. Steuerbehörden
 Art. 37
@@ -573,8 +549,8 @@ Ausführungsbestimmungen (Art. 49, 165, 244 und 248 Abs.
 1
 
 Die vom Regierungsrat für jede Steuerperiode zu erlassenden Ausführungsbestimmungen (Art. 165 Abs. 2 StG) sind im Amtsblatt zu veröffentlichen. Darin werden insbesondere geregelt:
-a. * die Frist für die allgemeine Zustellung der Steuererklärungsformulare sowie die Frist für die Einreichung der Steuererklärung durch die
-Steuerpflichtigen;
+a. * die Frist für die allgemeine Zustellung der Mitteilung zur Einreichung
+der Steuererklärung sowie die Frist für die Einreichung der Steuererklärung durch die Steuerpflichtigen;
 b. * Fälligkeiten, Zahlungsfristen und die Höhe des Verzugs- und Ausgleichszinses;
 c.
 die massgeblichen Faktoren zur Ermittlung des Eigenmietwertes
@@ -582,6 +558,10 @@ landwirtschaftlicher Gebäude aufgrund des Schätzungsprotokolles;
 d.
 allfälliger Ausgleich der kalten Progression;
 e. * …
+
+11
+
+641.41
 Art. 37a *
 
 Veranlagungsbehörde (Art. 167 StG)
@@ -603,11 +583,8 @@ Im interkommunalen Verhältnis gelten die gleichen Ausscheidungsregeln
 wie im interkantonalen Verhältnis. Dabei ist dem Wohnort des Steuerpflichtigen in der Regel ein Vorausanteil von einem Fünftel des Geschäftsergebnisses zuzuweisen.
 Art. 39 *
 
-12
-
 …
 
-641.41
 Art. 40
 
 c. Einsprache (Art. 167 StG)
@@ -635,8 +612,11 @@ Die kantonale Steuerverwaltung ist ermächtigt, nähere Weisungen über
 die Anlegung des Verzeichnisses zu erlassen.
 Art. 42 *
 
+12
+
 …
 
+641.41
 Art. 43
 
 Kantonale Steuerrekurskommission, Beschlussfähigkeit
@@ -657,10 +637,6 @@ StG)
 
 Die Zivilstandsämter oder Einwohnerregisterstellen melden der kantonalen Steuerverwaltung unverzüglich Geburt, Heirat, Scheidung und Tod der
 Personen mit Wohnsitz in der Gemeinde. *
-
-13
-
-641.41
 Art. 45 *
 
 Urkundspersonen (Art. 179 StG)
@@ -687,6 +663,10 @@ Die Frist gilt als eingehalten, wenn die Handlung innerhalb derselben
 vorgenommen wird. Schriftliche Eingaben müssen spätestens am letzten
 Tage der Frist an die Behörde gelangt oder der schweizerischen Post
 übergeben sein.
+
+13
+
+641.41
 6.3. Veranlagungsverfahren
 Art. 47 *
 
@@ -712,10 +692,6 @@ von Fr. 30.– erhoben.
 3
 
 Der Eingang eines Gesuchs gemäss Absatz 2 wird durch die Steuerverwaltung nicht bestätigt. Eine Mitteilung erfolgt nur, wenn das Gesuch abgelehnt wird. *
-
-14
-
-641.41
 4
 
 Gesuche um Erstreckung einer längeren als in Absatz 2 erwähnten Frist
@@ -739,6 +715,9 @@ Die Steuererklärungsformulare werden durch die kantonale Steuerverwaltung zuges
 
 Wer keine Formulare erhält, hat diese zu verlangen.
 
+14
+
+641.41
 Art. 49 *
 
 c. formelle Prüfung (Art. 190 Abs. 4 und Art. 191 StG)
@@ -759,7 +738,7 @@ d. Mahngebühren (Art. 190 Abs. 4 StG)
 
 1
 
-Ab dem zweiten Mahnschreiben sind den Steuerpflichtigen je Fr. 30.–
+Ab dem zweiten Mahnschreiben sind den Steuerpflichtigen je Fr. 40.–
 als Mahngebühr in Rechnung zu stellen. *
 Art. 50 *
 
@@ -769,9 +748,6 @@ Art. 51 *
 
 …
 
-15
-
-641.41
 Art. 52
 
 Steuerberechnung bei teilweiser Steuerpflicht (Art. 197 StG)
@@ -795,6 +771,9 @@ c.
 im Kanton erzieltes steuerbares Einkommen und im Kanton gelegenes steuerbares Vermögen werden zum Höchstsatz besteuert;
 d. * die Sozialabzüge nach Art. 37 StG und die steuerfreien Beträge
 nach Art. 54 StG werden nicht gewährt.
+15
+
+641.41
 3
 
 In solchen Fällen kann auf Mahnung und damit Erhebung einer Busse
@@ -822,10 +801,6 @@ Steuerpflichtigen nachweisen, dass sie durch Militärdienst, Krankheit,
 Landesabwesenheit oder andere erhebliche Gründe an der rechtzeitigen
 Einreichung verhindert waren und dass die Einsprache innert 30 Tagen
 nach Wegfall der Hinderungsgründe eingereicht wurde.
-
-16
-
-641.41
 Art. 55
 
 Bezugsprovision bei Quellensteuern (Art. 209 StG)
@@ -850,6 +825,10 @@ der Ansetzung der Rekursverhandlung Kenntnis gegeben.
 2
 
 Die kantonale Steuerrekurskommission setzt die Steuerfaktoren aufgrund ihrer eigenen Erhebungen fest.
+
+16
+
+641.41
 6.5. Berichtigung von Rechnungsfehlern und Schreibversehen
 Art. 57
 
@@ -874,10 +853,6 @@ Art. 57a *
 Wird auf Verlangen (Art. 582 ZGB) oder wegen Ausschlagung (Art.
 566 ZGB) der Erben ein öffentliches Inventar durch das Konkursamt erstellt, gilt dieses auch für die kantonalen Steuern. Die steuerrechtlichen
 Bewertungsvorschriften sind anzuwenden.
-
-17
-
-641.41
 6.7 Bezug und Sicherung der Steuern *
 Art. 58
 
@@ -902,6 +877,9 @@ Art. 59 *
 
 …
 
+17
+
+641.41
 Art. 60
 
 Mahngebühren (Art. 249 StG) *
@@ -935,10 +913,6 @@ Steuerforderung bekanntzugeben.
 Für Rechtsmittel gegen Entscheide über das Steuerpfandrecht gelten
 die Bestimmungen über das Rechtsmittelverfahren bei Veranlagungen
 sinngemäss.
-
-18
-
-641.41
 Art. 62 *
 
 Kaufverträge (Art. 261 und 262 StG)
@@ -961,6 +935,10 @@ Strafuntersuchungsbehörde Anzeige.
 
 Vor jedem rechtskräftigen Strafurteil gestützt auf Art. 289 oder 290 StG
 ist dem zuständigen Departement eine Kopie zuzustellen. *
+
+18
+
+641.41
 8. Schlussbestimmungen
 8.1. Kostentragung und zuständige Behörden *
 Art. 64
@@ -984,10 +962,6 @@ Der Regierungsrat bestimmt die zuständige Amtsstelle, die für den Steuerbezug 
 2
 
 Den Einwohnergemeinden werden ihre Steueranteile durch die zuständige Behörde abgeliefert. *
-
-19
-
-641.41
 Art. 66
 
 Haftung und Überweisung
@@ -1003,6 +977,13 @@ Steuern den anspruchsberechtigten Gemeinden zu überweisen. Bei verspäteter Abl
 3
 
 Der Regierungsrat kann Richtlinien erlassen über die einheitliche Abrechnung.
+
+4)
+
+GDB 130.3
+19
+
+641.41
 Art. 67 *
 
 Prüfung der Steuerbuchhaltung
@@ -1028,19 +1009,12 @@ Ist für Steueranrechnungen und Steuerrückstellungen im internationalen
 Verhältnis die Mitwirkung kantonaler Behörden vorgesehen, so bezeichnet der Regierungsrat die zuständigen Behörden und erlässt die nach
 Bundesrecht erforderlichen Ausführungsbestimmungen.
 Art. 69
-1
 
 Ausführungsbestimmungen
 
+1
+
 Der Regierungsrat erlässt die zum Vollzug dieser Vollziehungsverordnung erforderlichen Ausführungsbestimmungen.
-
-4)
-
-20
-
-GDB 130.3
-
-641.41
 Art. 70
 
 Aufhebung bisherigen Rechts
@@ -1056,6 +1030,14 @@ Inkrafttreten
 1
 
 Diese Verordnung tritt gleichzeitig mit dem Steuergesetz auf den 1. Januar 1995 in Kraft.
+
+5)
+
+20
+
+OGS, 1980, 29, OGS 1986, 18, OGS 1986, 127, OGS 1989, 5, OGS 1989, 116
+
+641.41
 8.4. Schluss- und Übergangsbestimmungen zum Nachtrag vom 25.
 Juni 1999 *
 Art. 72 *
@@ -1087,9 +1069,6 @@ Anwendung des neuen Rechts
 Das geänderte Recht findet erstmals Anwendung auf die am 1. Januar
 2006 beginnende Steuerperiode.
 
-5)
-
-OGS, 1980, 29, OGS 1986, 18, OGS 1986, 127, OGS 1989, 5, OGS 1989, 116
 21
 
 641.41
@@ -1147,7 +1126,11 @@ Abstimmungsergebnis der Volksabstimmung vom 27. November 2016
 76),
 - Nachtrag zum Steuergesetz vom 5. Dezember 2018 (OGS 2018, 42),
 Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in
-Kraft seit 1. Januar 2019 (OGS 2019, 2)
+Kraft seit 1. Januar 2019 (OGS 2019, 2),
+- Nachtrag zum Steuergesetz vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS
+2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019,
+Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis der Volksabstimmung vom 22. September 2019 (OGS
+2019, 44 und 47), in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47)
 
 23
 
@@ -1826,6 +1809,10 @@ Fundstelle
 05.12.2018
 05.12.2018
 05.12.2018
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
 
 01.01.2019
 01.01.2019
@@ -1833,6 +1820,36 @@ Fundstelle
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
 
 Art. 13 Abs. 2
 Art. 49a Abs. 1
@@ -1840,20 +1857,16 @@ Titel 6.6.
 Art. 57a
 Titel 6.7
 Art. 58a
+Art. 28
+Art. 28 Abs. 1
+Art. 30
+Art. 37 Abs. 1,
+a.
+Art. 49a Abs. 1
 
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
+OGS 2019, 43
 
 27
 
@@ -2079,7 +2092,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 28
+Art. 28 Abs. 1
 Art. 29 Abs. 2
+Art. 30
 Art. 30 Abs. 1
 Art. 30 Abs. 3
 Art. 30 Abs. 4
@@ -2090,6 +2106,8 @@ Art. 34
 Art. 35
 Art. 35a
 Art. 37
+Art. 37 Abs. 1,
+a.
 Art. 37 Abs. 1,
 a.
 Art. 37 Abs. 1,
@@ -2115,13 +2133,11 @@ Art. 47 Abs. 3
 Art. 47 Abs. 3
 Art. 47 Abs. 3
 Art. 47 Abs. 4
-Art. 48 Abs. 2
-Art. 48 Abs. 2
-Art. 49
-Art. 49 Abs. 1
-Art. 49 Abs. 2
 
+28.06.2019
+28.06.2019
 21.09.2000
+28.06.2019
 21.09.2000
 21.09.2000
 21.09.2000
@@ -2134,7 +2150,10 @@ Art. 49 Abs. 2
 25.06.1999
 05.09.1996
 
+01.01.2020
+01.01.2020
 01.01.2001
+01.01.2020
 01.01.2001
 01.01.2001
 01.01.2001
@@ -2147,6 +2166,9 @@ Art. 49 Abs. 2
 01.01.2001
 01.01.1997
 
+Titel geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -2160,7 +2182,10 @@ eingefügt
 Titel geändert
 geändert
 
+OGS 2019, 43
+OGS 2019, 43
 OGS 2000, 59
+OGS 2019, 43
 OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
@@ -2173,6 +2198,14 @@ OGS 2011, 86
 OGS 1999, 88
 OGS 1997, 27
 
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
 25.06.1999
 
 01.01.2001
@@ -2253,41 +2286,21 @@ OGS 2015, 30
 04.12.2008
 27.05.2015
 27.05.2015
-05.09.1996
-25.06.1999
-25.06.1999
-05.09.1996
-05.09.1996
 
 01.03.2005
 01.01.2009
 01.01.2016
 01.01.2016
-01.01.1997
-01.01.2001
-01.01.2001
-01.01.1997
-01.01.1997
 
 geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
 
 OGS 2004, 73
 OGS 2008, 105
 OGS 2015, 30
 OGS 2015, 30
-OGS 1997, 27
-OGS 1999, 88
-OGS 1999, 88
-OGS 1997, 27
-OGS 1997, 27
 29
 
 641.41
@@ -2302,7 +2315,13 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 48 Abs. 2
+Art. 48 Abs. 2
+Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 2
 Art. 49a
+Art. 49a Abs. 1
 Art. 49a Abs. 1
 Art. 50
 Art. 50
@@ -2337,36 +2356,54 @@ Art. 64 Abs. 1
 Art. 64 Abs. 1
 Titel 8.2.
 Art. 65
-Art. 65 Abs. 2
-Art. 66 Abs. 1
-Art. 66 Abs. 2
-Art. 67
-Titel 8.3.
-Titel 8.4.
 
+05.09.1996
+25.06.1999
+25.06.1999
+05.09.1996
+05.09.1996
 02.12.2004
 05.12.2018
+28.06.2019
 05.09.1996
 25.06.1999
 25.06.1999
 21.09.2000
 
+01.01.1997
+01.01.2001
+01.01.2001
+01.01.1997
+01.01.1997
 01.03.2005
 01.01.2019
+01.01.2020
 01.01.1997
 01.01.2001
 01.01.2001
 01.01.2001
 
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 totalrevidiert
 aufgehoben
 aufgehoben
 geändert
 
+OGS 1997, 27
+OGS 1999, 88
+OGS 1999, 88
+OGS 1997, 27
+OGS 1997, 27
 OGS 2004, 73
 OGS 2018, 42
+OGS 2019, 43
 OGS 1997, 27
 OGS 1999, 88
 OGS 1999, 88
@@ -2418,12 +2455,6 @@ OGS 2015, 30
 20.09.2001
 25.06.1999
 25.06.1999
-20.09.2001
-25.06.1999
-25.06.1999
-25.06.1999
-21.09.2000
-21.09.2000
 
 01.03.2005
 01.01.2017
@@ -2445,12 +2476,6 @@ OGS 2015, 30
 01.01.2002
 01.01.2001
 01.01.2002
-01.01.2001
-01.01.2001
-01.01.2002
-01.01.2001
-01.01.2001
-01.01.2001
 01.01.2001
 01.01.2001
 
@@ -2476,12 +2501,6 @@ geändert
 geändert
 geändert
 totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
 
 OGS 2004, 73
 OGS 2016, 35
@@ -2505,12 +2524,6 @@ OGS 1999, 88
 OGS 2001, 83
 OGS 1999, 88
 OGS 1999, 88
-OGS 2001, 83
-OGS 1999, 88
-OGS 1999, 88
-OGS 1999, 88
-OGS 2000, 59
-OGS 2000, 59
 
 30
 
@@ -2526,6 +2539,12 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 65 Abs. 2
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 67
+Titel 8.3.
+Titel 8.4.
 Art. 72
 Art. 72
 Titel 8.5.
@@ -2533,6 +2552,12 @@ Art. 73
 Titel 8.6.
 Art. 74
 
+20.09.2001
+25.06.1999
+25.06.1999
+25.06.1999
+21.09.2000
+21.09.2000
 25.06.1999
 21.09.2000
 21.09.2000
@@ -2540,6 +2565,12 @@ Art. 74
 14.10.2005
 14.10.2005
 
+01.01.2002
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
@@ -2547,6 +2578,12 @@ Art. 74
 01.01.2006
 01.01.2006
 
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
 totalrevidiert
 Titel geändert
 eingefügt
@@ -2554,6 +2591,12 @@ eingefügt
 eingefügt
 eingefügt
 
+OGS 2001, 83
+OGS 1999, 88
+OGS 1999, 88
+OGS 1999, 88
+OGS 2000, 59
+OGS 2000, 59
 OGS 1999, 88
 OGS 2000, 59
 OGS 2000, 59
