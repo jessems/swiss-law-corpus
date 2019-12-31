@@ -5,1478 +5,729 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Legge federale del 30 settembre 2011 concernente la ricerca sull'essere umano (Legge sulla ricerca umana, LRUm)"
 short: "LRUm"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-617-20140101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20200101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-concernente la ricerca sull’essere umano
-
 810.30
+
+Legge federale<br>concernente la ricerca sull’essere umano
 
 (Legge sulla ricerca umana, LRUm)
-del 30 settembre 2011 (Stato 1° gennaio 2014)
+
+del 30 settembre 2011 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 118b capoverso 1 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 21 ottobre 20092,
+
+visto l’articolo 118*b*capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 21 ottobre 2009[^2],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Sezione 1: Scopo, campo d’applicazione e definizioni
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Scopo
+## Sezione 1: Scopo, campo d’applicazione e definizioni
 
-1 La
+###### Art. 1 Scopo
 
-presente legge si prefigge di tutelare la dignità, la personalità e la salute
-dell’essere umano nella ricerca.
+<sup>1</sup> La presente legge si prefigge di tutelare la dignità, la personalità e la salute dell’essere umano nella ricerca.
 
-2 Si prefigge inoltre di:
+<sup>2</sup>
 
-a.
+Si prefigge inoltre di:
 
-istituire condizioni quadro favorevoli alla ricerca sull’essere umano;
+- a. istituire condizioni quadro favorevoli alla ricerca sull’essere umano;
+- b. contribuire a garantire la qualità della ricerca sull’essere umano;
+- c. assicurare la trasparenza della ricerca sull’essere umano.
 
-b.
+###### Art. 2 Campo d’applicazione
 
-contribuire a garantire la qualità della ricerca sull’essere umano;
+<sup>1</sup>
 
-c.
+La presente legge si applica alla ricerca sulle malattie dell’essere umano, nonché sulla struttura e sulla funzione del corpo umano, condotta:
 
-assicurare la trasparenza della ricerca sull’essere umano.
+- a. con persone;
+- b. su persone decedute;
+- c. su embrioni e feti;
+- d. su materiale biologico;
+- e. con dati sanitari personali.
 
-Art. 2
+<sup>2</sup>
 
-Campo d’applicazione
+La presente legge non è applicabile alla ricerca condotta:
 
-1 La presente legge si applica alla ricerca sulle malattie dell’essere umano, nonché
+- a. su embrioni *in vitro* secondo la legge del 19 dicembre 2003[^3] sulle cellule staminali;
+- [tab]
+- b. su materiale biologico anonimizzato;
+- c. con dati sanitari anonimizzati e raccolti in forma anonima.
 
-sulla struttura e sulla funzione del corpo umano, condotta:
-a.
-
-con persone;
-
-b.
-
-su persone decedute;
-
-c.
-
-su embrioni e feti;
-
-d.
-
-su materiale biologico;
-
-e.
-
-con dati sanitari personali.
-
-RU 2013 3215
-1
-RS 101
-2
-FF 2009 6979
-
-1
-
-810.30
-
-Medicina e dignità umana
-
-2 La presente legge non è applicabile alla ricerca condotta:
-
-a.
-
-su embrioni in vitro secondo la legge del 19 dicembre 20033 sulle cellule
-staminali;
-
-b.
-
-su materiale biologico anonimizzato;
-
-c.
-
-con dati sanitari anonimizzati e raccolti in forma anonima.
-
-Art. 3
-
-Definizioni
+###### Art. 3 Definizioni
 
 Ai sensi della presente legge si intende per:
 
-3
+- a. *ricerca:* la ricerca metodologica volta all’acquisizione di conoscenze generalizzabili;
+- b. *ricerca sulle malattie:* la ricerca sulle cause, la prevenzione, la diagnosi, la terapia e l’epidemiologia dei disturbi alla salute umana sul piano fisico e psichico;
+- c. *ricerca sulla struttura e sulla funzione del corpo umano:* la ricerca fondamentale, in particolare sull’anatomia, sulla fisiologia e sulla genetica del corpo umano, nonché la ricerca non correlata alla malattia, relativa agli interventi sul corpo umano;
+- d. *progetto di ricerca con presumibile beneficio diretto:* un progetto di ricerca i cui risultati fanno sperare in un miglioramento della salute delle persone che vi partecipano;
+- e. *materiale biologico:* le sostanze corporee che provengono da persone viventi;
+- f. *dati sanitari personali:* le informazioni relative a una persona determinata o determinabile che fanno riferimento alla sua salute o malattia, ivi compresi i suoi dati genetici;
+- g. *dati genetici:*le informazioni relative al patrimonio genetico di una persona, ottenute mediante un esame genetico;
+- h. *materiale biologico codificato e dati sanitari personali codificati:* il materiale biologico e i dati riferibili a una determinata persona tramite un codice;
+- i. *materiale biologico anonimizzato e dati sanitari anonimizzati:* il materiale biologico e i dati sanitari che non sono riferibili a una determinata persona o possono esserlo soltanto con un onere eccessivo;
+- j. *bambino:*un minore di età inferiore ai 14 anni;
+- k. *adolescente*: un minore di almeno 14 anni;
+- l. *sperimentazione clinica*: un progetto di ricerca con persone nel cui ambito è previsto di sottoporre le stesse a un intervento sanitario al fine di esaminarne gli effetti sulla salute o sulla struttura e sulla funzione del corpo umano.
 
-2
+## Sezione 2: Principi
 
-a.
-
-ricerca: la ricerca metodologica volta all’acquisizione di conoscenze generalizzabili;
-
-b.
-
-ricerca sulle malattie: la ricerca sulle cause, la prevenzione, la diagnosi, la
-terapia e l’epidemiologia dei disturbi alla salute umana sul piano fisico e
-psichico;
-
-c.
-
-ricerca sulla struttura e sulla funzione del corpo umano: la ricerca fondamentale, in particolare sull’anatomia, sulla fisiologia e sulla genetica del
-corpo umano, nonché la ricerca non correlata alla malattia, relativa agli
-interventi sul corpo umano;
-
-d.
-
-progetto di ricerca con presumibile beneficio diretto: un progetto di ricerca i
-cui risultati fanno sperare in un miglioramento della salute delle persone che
-vi partecipano;
-
-e.
-
-materiale biologico: le sostanze corporee che provengono da persone
-viventi;
-
-f.
-
-dati sanitari personali: le informazioni relative a una persona determinata o
-determinabile che fanno riferimento alla sua salute o malattia, ivi compresi i
-suoi dati genetici;
-
-g.
-
-dati genetici: le informazioni relative al patrimonio genetico di una persona,
-ottenute mediante un esame genetico;
-
-h.
-
-materiale biologico codificato e dati sanitari personali codificati: il materiale biologico e i dati riferibili a una determinata persona tramite un codice;
-
-i.
-
-materiale biologico anonimizzato e dati sanitari anonimizzati: il materiale
-biologico e i dati sanitari che non sono riferibili a una determinata persona o
-possono esserlo soltanto con un onere eccessivo;
-
-j.
-
-bambino: un minore di età inferiore ai 14 anni;
-
-k.
-
-adolescente: un minore di almeno 14 anni;
-
-l.
-
-sperimentazione clinica: un progetto di ricerca con persone nel cui ambito è
-previsto di sottoporre le stesse a un intervento sanitario al fine di esaminarne
-gli effetti sulla salute o sulla struttura e sulla funzione del corpo umano.
-
-RS 810.31
-
-810.30
-
-Ricerca umana
-
-Sezione 2: Principi
-Art. 4
-
-Primato degli interessi dell’essere umano
+###### Art. 4 Primato degli interessi dell’essere umano
 
 L’interesse, la salute e il benessere dell’essere umano devono prevalere sull’interesse della scienza e della società.
-Art. 5
 
-Rilevanza scientifica
+###### Art. 5 Rilevanza scientifica
 
-La ricerca sull’essere umano può essere condotta soltanto se affronta una questione
-che abbia rilevanza scientifica:
-a.
+La ricerca sull’essere umano può essere condotta soltanto se affronta una questione che abbia rilevanza scientifica:
 
-ai fini della comprensione delle malattie umane;
+- a. ai fini della comprensione delle malattie umane;
+- b. riguardo alla struttura e alla funzione del corpo umano; o
+- c. per la salute pubblica.
 
-b.
+###### Art. 6 Non discriminazione
 
-riguardo alla struttura e alla funzione del corpo umano; o
+<sup>1</sup> Nessuno deve essere discriminato nell’ambito della ricerca.
 
-c.
+<sup>2</sup> Senza motivi validi non è consentito, segnatamente in sede di selezione dei soggetti di ricerca, coinvolgere in misura eccessiva o escludere uno specifico gruppo di persone.
 
-per la salute pubblica.
+###### Art. 7 Consenso
 
-Art. 6
+<sup>1</sup> La ricerca sull’essere umano può essere condotta soltanto se la persona interessata vi ha acconsentito dopo essere stata sufficientemente informata conformemente alle disposizioni della presente legge o se non ha esercitato il proprio diritto di opposizione dopo essere stata informata.
 
-Non discriminazione
+<sup>2</sup> La persona interessata può negare o revocare in ogni momento il proprio consenso senza dover addurre motivi.
 
-1 Nessuno deve essere discriminato nell’ambito della ricerca.
-2 Senza motivi validi non è consentito, segnatamente in sede di selezione dei sog-
+###### Art. 8 Diritto all’informazione
 
-getti di ricerca, coinvolgere in misura eccessiva o escludere uno specifico gruppo di
-persone.
-Art. 7
+<sup>1</sup> La persona interessata ha il diritto di essere informata sui risultati della ricerca concernenti la sua salute. Le informazioni vanno comunicate in forma adeguata. La persona interessata può rinunciare a questa informazione.
 
-Consenso
+<sup>2</sup> La persona interessata ha il diritto di consultare i dati personali che la concernono.
 
-1 La ricerca sull’essere umano può essere condotta soltanto se la persona interessata
+###### Art. 9 Divieto di commercializzazione
 
-vi ha acconsentito dopo essere stata sufficientemente informata conformemente alle
-disposizioni della presente legge o se non ha esercitato il proprio diritto di opposizione dopo essere stata informata.
-2 La persona interessata può negare o revocare in ogni momento il proprio consenso
+Il corpo umano o sue parti non possono essere alienati o acquistati in quanto tali a scopo di ricerca dietro compenso o altri vantaggi materiali.
 
-senza dover addurre motivi.
-Art. 8
+###### Art. 10 Requisiti di carattere scientifico
 
-Diritto all’informazione
+<sup>1</sup>
 
-1 La persona interessata ha il diritto di essere informata sui risultati della ricerca
+La ricerca sull’essere umano può essere condotta soltanto se:
 
-concernenti la sua salute. Le informazioni vanno comunicate in forma adeguata. La
-persona interessata può rinunciare a questa informazione.
-2 La persona interessata ha il diritto di consultare i dati personali che la concernono.
+- a. sono rispettate le norme riconosciute sull’integrità scientifica, in particolare per quanto riguarda la gestione dei conflitti di interessi;
+- b. i requisiti di qualità scientifica sono soddisfatti;
+- c. sono rispettate le norme internazionali riconosciute riguardanti la buona prassi in materia di ricerca umana; e
+- d. le persone responsabili possiedono qualifiche professionali sufficienti.
 
-Art. 9
+<sup>2</sup> Il Consiglio federale determina le norme nazionali e internazionali che devono essere rispettate.
 
-Divieto di commercializzazione
+# Capitolo 2: Requisiti generali della ricerca con persone
 
-Il corpo umano o sue parti non possono essere alienati o acquistati in quanto tali a
-scopo di ricerca dietro compenso o altri vantaggi materiali.
+## Sezione 1: Protezione dei partecipanti
 
-3
+###### Art. 11 Sussidiarietà
 
-810.30
-Art. 10
+<sup>1</sup> Un progetto di ricerca può essere condotto con persone soltanto se non possono essere acquisite in altro modo conoscenze equivalenti.
 
-Medicina e dignità umana
+<sup>2</sup> Un progetto di ricerca può essere condotto con persone particolarmente vulnerabili soltanto se non possono essere acquisite in altro modo conoscenze equivalenti.
 
-Requisiti di carattere scientifico
+###### Art. 12 Rischi e incomodi
 
-1 La ricerca sull’essere umano può essere condotta soltanto se:
+<sup>1</sup> I rischi e gli incomodi per la persona che partecipa a un progetto di ricerca devono essere per quanto possibile ridotti al minimo.
 
-a.
+<sup>2</sup> I rischi e gli incomodi prevedibili per le persone partecipanti al progetto non devono essere sproporzionati rispetto al beneficio presumibile risultante dal progetto di ricerca.
 
-sono rispettate le norme riconosciute sull’integrità scientifica, in particolare
-per quanto riguarda la gestione dei conflitti di interessi;
+###### Art. 13 Placebo
 
-b.
+Nei progetti di ricerca con presumibile beneficio diretto, l’utilizzo di un placebo o la rinuncia a una terapia sono autorizzati soltanto se non si prevedono per l’interessato rischi supplementari di danni gravi o irreversibili e:
 
-i requisiti di qualità scientifica sono soddisfatti;
+- a. non è disponibile una terapia conforme allo stato della scienza; o
+- b. l’utilizzo di un placebo è necessario, per motivi metodologici imperativi e scientificamente fondati, per verificare l’efficacia o la sicurezza di un metodo terapeutico.
 
-c.
+###### Art. 14 Gratuità della partecipazione
 
-sono rispettate le norme internazionali riconosciute riguardanti la buona
-prassi in materia di ricerca umana; e
+<sup>1</sup> Nessuno può ottenere un compenso o altri vantaggi materiali per la partecipazione a un progetto di ricerca con presumibile beneficio diretto. La partecipazione a un progetto di ricerca senza presumibile beneficio diretto può essere indennizzata in modo adeguato.
 
-d.
+<sup>2</sup> Da chi partecipa a un progetto di ricerca non può essere preteso o accettato un compenso o altri vantaggi materiali.
 
-le persone responsabili possiedono qualifiche professionali sufficienti.
+###### Art. 15 Misure di sicurezza e di protezione
 
-2 Il Consiglio federale determina le norme nazionali e internazionali che devono
+<sup>1</sup> Chi conduce un progetto di ricerca deve previamente adottare tutte le misure necessarie alla protezione di chi partecipa al progetto.
 
-essere rispettate.
+<sup>2</sup> Se durante il progetto di ricerca subentrano circostanze che possono compromettere la sicurezza o la salute dei partecipanti al progetto o provocano una sproporzione tra i rischi o gli incomodi e i benefici, occorre prendere senza indugio tutte le misure necessarie alla protezione dei partecipanti.
 
-Capitolo 2: Requisiti generali della ricerca con persone
-Sezione 1: Protezione dei partecipanti
-Art. 11
+## Sezione 2: Informazione e consenso
 
-Sussidiarietà
+###### Art. 16 Consenso informato
 
-1 Un progetto di ricerca può essere condotto con persone soltanto se non possono
+<sup>1</sup> Una persona può essere coinvolta in un progetto di ricerca soltanto se vi ha acconsentito dopo essere stata sufficientemente informata. Il consenso deve essere rilasciato per scritto; il Consiglio federale può prevedere deroghe.
 
-essere acquisite in altro modo conoscenze equivalenti.
-2 Un progetto di ricerca può essere condotto con persone particolarmente vulnerabili
+<sup>2</sup>
 
-soltanto se non possono essere acquisite in altro modo conoscenze equivalenti.
-Art. 12
+La persona interessata deve essere informata in una forma comprensibile, oralmente e per scritto, circa:
 
-Rischi e incomodi
+- a. il tipo, lo scopo, la durata e lo svolgimento del progetto di ricerca;
+- b. i rischi e gli incomodi prevedibili;
+- c. il beneficio presumibile risultante dal progetto di ricerca, in particolare per se stessa o per altre persone;
+- d. le misure destinate alla protezione dei dati personali raccolti;
+- e. i suoi diritti.
 
-1 I rischi e gli incomodi per la persona che partecipa a un progetto di ricerca devono
+<sup>3</sup> Alla persona interessata deve essere accordato un congruo termine di riflessione entro il quale decidere se dare il proprio consenso.
 
-essere per quanto possibile ridotti al minimo.
-2 I rischi e gli incomodi prevedibili per le persone partecipanti al progetto non
+<sup>4</sup> Il Consiglio federale può stabilire che l’informazione comprenda ulteriori elementi.
 
-devono essere sproporzionati rispetto al beneficio presumibile risultante dal progetto
-di ricerca.
-Art. 13
+###### Art. 17 Consenso alla riutilizzazione a scopo di ricerca
 
-Placebo
+Se al momento del prelievo di materiale biologico o della raccolta di dati sanitari personali se ne prevede la riutilizzazione a scopo di ricerca, la persona interessata deve acconsentirvi già a quel momento ed essere informata sul suo diritto di opposizione.
 
-Nei progetti di ricerca con presumibile beneficio diretto, l’utilizzo di un placebo o la
-rinuncia a una terapia sono autorizzati soltanto se non si prevedono per l’interessato
-rischi supplementari di danni gravi o irreversibili e:
+###### Art. 18 Informazione parziale
 
-4
+<sup>1</sup>
 
-a.
+A titolo eccezionale, la persona interessata può essere informata in modo parziale su singoli aspetti di un progetto di ricerca prima del suo avvio:
 
-non è disponibile una terapia conforme allo stato della scienza; o
+- a. a condizione che ciò sia imprescindibile per motivi metodologici; e
+- b. se il progetto di ricerca comporta rischi e incomodi minimi.
 
-b.
+<sup>2</sup> Conclusa la partecipazione al progetto, la persona interessata deve essere informata in modo sufficiente non appena possibile.
 
-l’utilizzo di un placebo è necessario, per motivi metodologici imperativi e
-scientificamente fondati, per verificare l’efficacia o la sicurezza di un
-metodo terapeutico.
+<sup>3</sup> Se è stato informato conformemente al capoverso 2, il partecipante al progetto può acconsentire all’utilizzazione del suo materiale biologico o dei suoi dati oppure negare il consenso. Il materiale biologico e i dati possono essere utilizzati ai fini del progetto di ricerca soltanto dopo che la persona interessata ha dato il suo consenso.
 
-810.30
+## Sezione 3: Responsabilità e garanzia
 
-Ricerca umana
+###### Art. 19 Responsabilità
 
-Art. 14
+<sup>1</sup> Chi promuove un progetto di ricerca con persone è responsabile dei danni subiti dalle stesse in relazione con il progetto. Il Consiglio federale può prevedere deroghe alla responsabilità civile.
 
-Gratuità della partecipazione
+<sup>2</sup> Le pretese di risarcimento si prescrivono secondo l’articolo 60 del Codice delle obbligazioni[^4]. Il Consiglio federale può prevedere un termine più lungo per singoli campi di ricerca.[^5]
 
-1 Nessuno può ottenere un compenso o altri vantaggi materiali per la partecipazione
+<sup>3</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^6] sugli atti illeciti; per quanto riguarda l’esercizio di una funzione ufficiale, si applica la legge del 14 marzo 1958[^7] sulla responsabilità o il diritto cantonale sulla responsabilità.
 
-a un progetto di ricerca con presumibile beneficio diretto. La partecipazione a un
-progetto di ricerca senza presumibile beneficio diretto può essere indennizzata in
-modo adeguato.
-2 Da chi partecipa a un progetto di ricerca non può essere preteso o accettato un
-compenso o altri vantaggi materiali.
+###### Art. 20 Garanzia
 
-Art. 15
+<sup>1</sup> La responsabilità deve essere garantita in modo adeguato mediante assicurazione o in altra forma. La Confederazione, i suoi enti e i suoi istituti di diritto pubblico non sono soggetti all’obbligo di garanzia.
 
-Misure di sicurezza e di protezione
+<sup>2</sup>
 
-1 Chi conduce un progetto di ricerca deve previamente adottare tutte le misure
+Il Consiglio federale può:
 
-necessarie alla protezione di chi partecipa al progetto.
-2 Se durante il progetto di ricerca subentrano circostanze che possono compromet-
+- a. stabilire i requisiti dell’assicurazione e di altre forme di garanzia;
+- b. esentare dall’obbligo di garanzia campi di ricerca o categorie di danni.
 
-tere la sicurezza o la salute dei partecipanti al progetto o provocano una sproporzione tra i rischi o gli incomodi e i benefici, occorre prendere senza indugio tutte le
-misure necessarie alla protezione dei partecipanti.
+<sup>3</sup>
 
-Sezione 2: Informazione e consenso
-Art. 16
+A tutela del danneggiato, il Consiglio federale può:
 
-Consenso informato
+- a. accordargli una pretesa diretta nei confronti di chi garantisce la responsabilità;
+- b. limitare i diritti di disdetta e le eccezioni di chi garantisce la responsabilità, accordando diritti di regresso adeguati.
 
-1 Una persona può essere coinvolta in un progetto di ricerca soltanto se vi ha accon-
+# Capitolo 3: Requisiti supplementari della ricerca con persone particolarmente vulnerabili
 
-sentito dopo essere stata sufficientemente informata. Il consenso deve essere rilasciato per scritto; il Consiglio federale può prevedere deroghe.
-2 La persona interessata deve essere informata in una forma comprensibile, oral-
+## Sezione 1: Ricerca con bambini, adolescenti e adulti incapaci di discernimento
 
-mente e per scritto, circa:
-a.
+###### Art. 21 Coinvolgimento di incapaci di discernimento nella procedura di consenso
 
-il tipo, lo scopo, la durata e lo svolgimento del progetto di ricerca;
+<sup>1</sup> Gli incapaci di discernimento vanno coinvolti per quanto possibile nella procedura di consenso.
 
-b.
+<sup>2</sup> Il parere di bambini o adolescenti incapaci di discernimento è preso in considerazione come un fattore sempre più importante in funzione dell’età e del grado di maturità.
 
-i rischi e gli incomodi prevedibili;
+###### Art. 22 Progetti di ricerca con bambini
 
-c.
+<sup>1</sup>
 
-il beneficio presumibile risultante dal progetto di ricerca, in particolare per
-se stessa o per altre persone;
+Un progetto di ricerca con presumibile beneficio diretto può essere condotto con bambini capaci di discernimento soltanto se:
 
-d.
+- a. il bambino vi ha acconsentito dopo essere stato sufficientemente informato; e
+- b. il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato.
 
-le misure destinate alla protezione dei dati personali raccolti;
+<sup>2</sup>
 
-e.
+Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con bambini capaci di discernimento soltanto se, oltre ad adempiere le disposizioni di cui al capoverso 1:
 
-i suoi diritti.
+- a. comporta rischi e incomodi minimi; e
+- b. si prevede che permetterà di acquisire conoscenze essenziali in grado, a lungo termine, di recare un beneficio a persone con la stessa malattia o lo stesso disturbo o che si trovano nel medesimo stato di salute.
 
-3 Alla persona interessata deve essere accordato un congruo termine di riflessione
+<sup>3</sup>
 
-entro il quale decidere se dare il proprio consenso.
-4 Il Consiglio federale può stabilire che l’informazione comprenda ulteriori elementi.
+Un progetto di ricerca con presumibile beneficio diretto può essere condotto con bambini incapaci di discernimento soltanto se:
 
-Art. 17
+- a. il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato; e
+- b. il bambino non rifiuta in modo riconoscibile, con espressioni orali o comportamenti, l’attività di ricerca.
 
-Consenso alla riutilizzazione a scopo di ricerca
+<sup>4</sup> Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con bambini incapaci di discernimento soltanto se sono adempiute le condizioni di cui ai capoversi 2 e 3.
 
-Se al momento del prelievo di materiale biologico o della raccolta di dati sanitari
-personali se ne prevede la riutilizzazione a scopo di ricerca, la persona interessata
-deve acconsentirvi già a quel momento ed essere informata sul suo diritto di opposizione.
-5
+###### Art. 23 Progetti di ricerca con adolescenti
 
-810.30
+<sup>1</sup>
 
-Medicina e dignità umana
+Un progetto di ricerca con o senza presumibile beneficio diretto può essere condotto con adolescenti capaci di discernimento soltanto se:
 
-Art. 18
+- a. l’adolescente vi ha acconsentito per scritto dopo essere stato sufficientemente informato; e
+- b. il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato, nel caso in cui il progetto di ricerca comporti rischi e incomodi che non sono minimi.
 
-Informazione parziale
+<sup>2</sup>
 
-1 A titolo eccezionale, la persona interessata può essere informata in modo parziale
+Un progetto di ricerca con presumibile beneficio diretto può essere condotto con adolescenti incapaci di discernimento soltanto se:
 
-su singoli aspetti di un progetto di ricerca prima del suo avvio:
-a.
+- a. il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato; e
+- b. l’adolescente non rifiuta in modo riconoscibile, con espressioni orali o comportamenti, l’attività di ricerca.
 
-a condizione che ciò sia imprescindibile per motivi metodologici; e
+<sup>3</sup>
 
-b.
+Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con adolescenti incapaci di discernimento soltanto se, oltre ad adempiere le condizioni di cui al capoverso 2:
 
-se il progetto di ricerca comporta rischi e incomodi minimi.
+- a. comporta rischi e incomodi minimi; e
+- b. si prevede che permetterà di acquisire conoscenze essenziali in grado, a lungo termine, di recare un beneficio a persone con la stessa malattia o lo stesso disturbo o che si trovano nel medesimo stato di salute.
 
-2 Conclusa la partecipazione al progetto, la persona interessata deve essere informata
+###### Art. 24 Progetti di ricerca con adulti incapaci di discernimento
 
-in modo sufficiente non appena possibile.
-3 Se è stato informato conformemente al capoverso 2, il partecipante al progetto può
+<sup>1</sup>
 
-acconsentire all’utilizzazione del suo materiale biologico o dei suoi dati oppure
-negare il consenso. Il materiale biologico e i dati possono essere utilizzati ai fini del
-progetto di ricerca soltanto dopo che la persona interessata ha dato il suo consenso.
+Un progetto di ricerca con presumibile beneficio diretto può essere condotto con adulti incapaci di discernimento soltanto se:
 
-Sezione 3: Responsabilità e garanzia
-Art. 19
+- a. si dispone di un consenso documentato e rilasciato dalla persona interessata quando era capace di discernimento;
+- b. in assenza di un consenso documentato, il rappresentante legale, una persona di fiducia designata o gli stretti congiunti vi hanno acconsentito per scritto dopo essere stati sufficientemente informati; e
+- c. la persona interessata non rifiuta in modo riconoscibile, con espressioni orali o comportamenti, l’attività di ricerca.
 
-Responsabilità
+<sup>2</sup>
 
-1 Chi promuove un progetto di ricerca con persone è responsabile dei danni subiti
+Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con adulti incapaci di discernimento soltanto se, oltre ad adempiere le condizioni di cui al capoverso 1:
 
-dalle stesse in relazione con il progetto. Il Consiglio federale può prevedere deroghe
-alla responsabilità civile.
-2 Le pretese di risarcimento si prescrivono in tre anni dal giorno in cui il danneggiato
-ha avuto conoscenza del danno e della persona responsabile, ma al più tardi dieci
-anni dopo la fine del progetto di ricerca. Il Consiglio federale può prevedere un
-termine più lungo per singoli campi di ricerca.
-3 Per il rimanente si applicano le disposizioni del Codice delle obbligazioni4 sugli
-atti illeciti; per quanto riguarda l’esercizio di una funzione ufficiale, si applica la
-legge del 14 marzo 19585 sulla responsabilità o il diritto cantonale sulla responsabilità.
+- a. comporta rischi e incomodi minimi; e
+- b. si prevede che permetterà di acquisire conoscenze essenziali in grado, a lungo termine, di recare un beneficio a persone con la stessa malattia o lo stesso disturbo o che si trovano nel medesimo stato di salute.
 
-Art. 20
+## Sezione 2: Ricerca con donne incinte, nonché su embrioni e feti in vivo
 
-Garanzia
-
-1 La responsabilità deve essere garantita in modo adeguato mediante assicurazione o
-
-in altra forma. La Confederazione, i suoi enti e i suoi istituti di diritto pubblico non
-sono soggetti all’obbligo di garanzia.
-2 Il Consiglio federale può:
-
-4
-5
-
-6
-
-a.
-
-stabilire i requisiti dell’assicurazione e di altre forme di garanzia;
-
-b.
-
-esentare dall’obbligo di garanzia campi di ricerca o categorie di danni.
-
-RS 220
-RS 170.32
-
-810.30
-
-Ricerca umana
-
-3 A tutela del danneggiato, il Consiglio federale può:
-
-a.
-
-accordargli una pretesa diretta nei confronti di chi garantisce la responsabilità;
-
-b.
-
-limitare i diritti di disdetta e le eccezioni di chi garantisce la responsabilità,
-accordando diritti di regresso adeguati.
-
-Capitolo 3:
-Requisiti supplementari della ricerca con persone particolarmente
-vulnerabili
-Sezione 1:
-Ricerca con bambini, adolescenti e adulti incapaci di discernimento
-Art. 21
-
-Coinvolgimento di incapaci di discernimento nella procedura
-di consenso
-
-1 Gli incapaci di discernimento vanno coinvolti per quanto possibile nella procedura
-
-di consenso.
-2 Il parere di bambini o adolescenti incapaci di discernimento è preso in considera-
-
-zione come un fattore sempre più importante in funzione dell’età e del grado di
-maturità.
-Art. 22
-
-Progetti di ricerca con bambini
-
-1 Un progetto di ricerca con presumibile beneficio diretto può essere condotto con
-
-bambini capaci di discernimento soltanto se:
-a.
-
-il bambino vi ha acconsentito dopo essere stato sufficientemente informato;
-e
-
-b.
-
-il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato.
-
-2 Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con
-
-bambini capaci di discernimento soltanto se, oltre ad adempiere le disposizioni di cui
-al capoverso 1:
-a.
-
-comporta rischi e incomodi minimi; e
-
-b.
-
-si prevede che permetterà di acquisire conoscenze essenziali in grado, a
-lungo termine, di recare un beneficio a persone con la stessa malattia o lo
-stesso disturbo o che si trovano nel medesimo stato di salute.
-
-3 Un progetto di ricerca con presumibile beneficio diretto può essere condotto con
-bambini incapaci di discernimento soltanto se:
-
-a.
-
-il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato; e
-
-b.
-
-il bambino non rifiuta in modo riconoscibile, con espressioni orali o comportamenti, l’attività di ricerca.
-7
-
-810.30
-
-Medicina e dignità umana
-
-4 Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con
-
-bambini incapaci di discernimento soltanto se sono adempiute le condizioni di cui ai
-capoversi 2 e 3.
-Art. 23
-
-Progetti di ricerca con adolescenti
-
-1 Un progetto di ricerca con o senza presumibile beneficio diretto può essere con-
-
-dotto con adolescenti capaci di discernimento soltanto se:
-a.
-
-l’adolescente vi ha acconsentito per scritto dopo essere stato sufficientemente informato; e
-
-b.
-
-il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato, nel caso in cui il progetto di ricerca comporti rischi e
-incomodi che non sono minimi.
-
-2 Un progetto di ricerca con presumibile beneficio diretto può essere condotto con
-adolescenti incapaci di discernimento soltanto se:
-
-a.
-
-il rappresentante legale vi ha acconsentito per scritto dopo essere stato sufficientemente informato; e
-
-b.
-
-l’adolescente non rifiuta in modo riconoscibile, con espressioni orali o comportamenti, l’attività di ricerca.
-
-3 Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con
-
-adolescenti incapaci di discernimento soltanto se, oltre ad adempiere le condizioni di
-cui al capoverso 2:
-a.
-
-comporta rischi e incomodi minimi; e
-
-b.
-
-si prevede che permetterà di acquisire conoscenze essenziali in grado, a
-lungo termine, di recare un beneficio a persone con la stessa malattia o lo
-stesso disturbo o che si trovano nel medesimo stato di salute.
-
-Art. 24
-
-Progetti di ricerca con adulti incapaci di discernimento
-
-1 Un progetto di ricerca con presumibile beneficio diretto può essere condotto con
-
-adulti incapaci di discernimento soltanto se:
-a.
-
-si dispone di un consenso documentato e rilasciato dalla persona interessata
-quando era capace di discernimento;
-
-b.
-
-in assenza di un consenso documentato, il rappresentante legale, una persona
-di fiducia designata o gli stretti congiunti vi hanno acconsentito per scritto
-dopo essere stati sufficientemente informati; e
-
-c.
-
-la persona interessata non rifiuta in modo riconoscibile, con espressioni orali
-o comportamenti, l’attività di ricerca.
-
-2 Un progetto di ricerca senza presumibile beneficio diretto può essere condotto con
-
-adulti incapaci di discernimento soltanto se, oltre ad adempiere le condizioni di cui
-al capoverso 1:
-
-8
-
-810.30
-
-Ricerca umana
-
-a.
-
-comporta rischi e incomodi minimi; e
-
-b.
-
-si prevede che permetterà di acquisire conoscenze essenziali in grado, a
-lungo termine, di recare un beneficio a persone con la stessa malattia o lo
-stesso disturbo o che si trovano nel medesimo stato di salute.
-
-Sezione 2: Ricerca con donne incinte, nonché su embrioni e feti in vivo
-Art. 25
-
-Progetti di ricerca non consentiti
+###### Art. 25 Progetti di ricerca non consentiti
 
 Non sono consentiti i progetti di ricerca che si prefiggono di modificare le caratteristiche dell’embrione o del feto che non siano correlate a una malattia.
-Art. 26
 
-Progetti di ricerca con donne incinte, nonché su embrioni
-e feti in vivo
+###### Art. 26 Progetti di ricerca con donne incinte, nonché su embrioni e feti in vivo
 
-1 Un progetto di ricerca con presumibile beneficio diretto per la donna incinta,
+<sup>1</sup> Un progetto di ricerca con presumibile beneficio diretto per la donna incinta, l’embrione o il feto può essere condotto soltanto se, sia per la donna incinta, sia per l’embrione o il feto, non vi è sproporzione tra i rischi e gli incomodi prevedibili e il beneficio presumibile.
 
-l’embrione o il feto può essere condotto soltanto se, sia per la donna incinta, sia per
-l’embrione o il feto, non vi è sproporzione tra i rischi e gli incomodi prevedibili e il
-beneficio presumibile.
-2 Un progetto di ricerca senza presumibile beneficio diretto per la donna incinta e
+<sup>2</sup>
 
-per l’embrione o il feto può essere condotto soltanto se:
-a.
+Un progetto di ricerca senza presumibile beneficio diretto per la donna incinta e per l’embrione o il feto può essere condotto soltanto se:
 
-comporta rischi e incomodi minimi per l’embrione o il feto; e
+- a. comporta rischi e incomodi minimi per l’embrione o il feto; e
+- b. si prevede che permetterà di acquisire conoscenze essenziali in grado, a lungo termine, di recare un beneficio alle donne incinte, agli embrioni o ai feti.
 
-b.
+###### Art. 27 Progetti di ricerca concernenti metodi di interruzione della gravidanza
 
-si prevede che permetterà di acquisire conoscenze essenziali in grado, a
-lungo termine, di recare un beneficio alle donne incinte, agli embrioni o ai
-feti.
+<sup>1</sup> A una donna incinta può essere chiesto di partecipare a un progetto di ricerca concernente metodi di interruzione della gravidanza soltanto dopo che abbia deciso di interrompere la gravidanza.
 
-Art. 27
+<sup>2</sup> L’articolo 26 non è applicabile.
 
-Progetti di ricerca concernenti metodi di interruzione
-della gravidanza
+## Sezione 3: Ricerca con persone private della libertà
 
-1 A una donna incinta può essere chiesto di partecipare a un progetto di ricerca
+###### Art. 28 Progetti di ricerca con persone private della libertà
 
-concernente metodi di interruzione della gravidanza soltanto dopo che abbia deciso
-di interrompere la gravidanza.
-2 L’articolo 26 non è applicabile.
+<sup>1</sup> Ai progetti di ricerca con presumibile beneficio diretto con persone private della libertà si applicano le condizioni generali previste per la ricerca con persone; l’articolo 11 capoverso 2 non è applicabile.
 
-Sezione 3: Ricerca con persone private della libertà
-Art. 28
+<sup>2</sup> Un progetto di ricerca senza presumibile beneficio diretto con persone private della libertà può essere condotto soltanto se comporta rischi e incomodi minimi.
 
-Progetti di ricerca con persone private della libertà
+###### Art. 29 Inammissibilità diagevolazioni nell’ambito della privazione della libertà
 
-1 Ai progetti di ricerca con presumibile beneficio diretto con persone private della
+La partecipazione a un progetto di ricerca non può comportare agevolazioni nell’ambito della privazione della libertà.
 
-libertà si applicano le condizioni generali previste per la ricerca con persone; l’articolo 11 capoverso 2 non è applicabile.
-2 Un progetto di ricerca senza presumibile beneficio diretto con persone private della
+## Sezione 4: Ricerca in situazioni d’emergenza
 
-libertà può essere condotto soltanto se comporta rischi e incomodi minimi.
-9
+###### Art. 30 Progetti di ricerca in situazioni d’emergenza
 
-810.30
-Art. 29
+<sup>1</sup>
 
-Medicina e dignità umana
+Un progetto di ricerca con presumibile beneficio diretto può essere condotto in situazioni d’emergenza se:
 
-Inammissibilità di agevolazioni nell’ambito della privazione
-della libertà
+- a. sono stati adottati i provvedimenti necessari per accertare quanto prima la volontà della persona interessata;
+- b. la persona interessata non rifiuta in modo riconoscibile, con espressioni orali o comportamenti, l’attività di ricerca; e
+- c. prima di coinvolgere la persona interessata si è fatto capo a un medico che non partecipa al progetto di ricerca affinché ne tuteli gli interessi; a titolo eccezionale tale esigenza può essere soddisfatta successivamente se motivi validi lo giustificano.
 
-La partecipazione a un progetto di ricerca non può comportare agevolazioni
-nell’ambito della privazione della libertà.
+<sup>2</sup>
 
-Sezione 4: Ricerca in situazioni d’emergenza
-Art. 30
+Un progetto di ricerca senza presumibile beneficio diretto può essere condotto in situazioni d’emergenza se, oltre ad adempiere le condizioni di cui al capoverso 1:
 
-Progetti di ricerca in situazioni d’emergenza
+- a. comporta rischi e incomodi minimi; e
+- b. si prevede che permetterà di acquisire conoscenze essenziali in grado, a lungo termine, di recare un beneficio a persone con la stessa malattia o lo stesso disturbo o che si trovano nel medesimo stato di salute.
 
-1 Un progetto di ricerca con presumibile beneficio diretto può essere condotto in
+###### Art. 31 Consenso a posteriori o sostitutivo
 
-situazioni d’emergenza se:
-a.
+<sup>1</sup> Non appena è di nuovo in grado di esprimere la propria volontà, la persona interessata deve essere sufficientemente informata sul progetto di ricerca. Può quindi dare o negare il proprio consenso a posteriori.
 
-sono stati adottati i provvedimenti necessari per accertare quanto prima la
-volontà della persona interessata;
+<sup>2</sup> Se la persona interessata nega il proprio consenso a posteriori, il materiale biologico e i dati non possono più essere utilizzati per il progetto di ricerca.
 
-b.
+<sup>3</sup> Il Consiglio federale disciplina la procedura per ottenere un consenso a posteriori o sostitutivo, in particolare nel caso in cui siano coinvolti bambini, adolescenti o adulti incapaci di discernimento.
 
-la persona interessata non rifiuta in modo riconoscibile, con espressioni orali
-o comportamenti, l’attività di ricerca; e
+# Capitolo 4: Riutilizzazione di materiale biologico e di dati sanitari personali a scopo di ricerca
 
-c.
+###### Art. 32 Riutilizzazione di materiale biologico e di dati genetici
 
-prima di coinvolgere la persona interessata si è fatto capo a un medico che
-non partecipa al progetto di ricerca affinché ne tuteli gli interessi; a titolo
-eccezionale tale esigenza può essere soddisfatta successivamente se motivi
-validi lo giustificano.
+<sup>1</sup> Il materiale biologico e i dati genetici possono essere riutilizzati in forma non codificata per un progetto di ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti congiunti vi hanno acconsentito dopo essere stati sufficientemente informati. Al consenso si applicano per analogia gli articoli 16 e 22–24.
 
-2 Un progetto di ricerca senza presumibile beneficio diretto può essere condotto in
+<sup>2</sup> Il materiale biologico e i dati genetici possono essere riutilizzati in forma codificata a scopo di ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti congiunti vi hanno acconsentito dopo essere stati sufficientemente informati. Al consenso si applicano per analogia gli articoli 16 e 22–24.
 
-situazioni d’emergenza se, oltre ad adempiere le condizioni di cui al capoverso 1:
-a.
+<sup>3</sup> Il materiale biologico e i dati genetici possono essere anonimizzati a scopo di ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti congiunti sono stati previamente informati e non si sono opposti all’anonimizzazione. All’opposizione si applicano per analogia gli articoli 22–24.
 
-comporta rischi e incomodi minimi; e
+###### Art. 33 Riutilizzazione di dati sanitari personali non genetici
 
-b.
+<sup>1</sup> I dati sanitari personali non genetici possono essere riutilizzati in forma non codificata a scopo di ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti congiunti vi hanno acconsentito dopo essere stati sufficientemente informati. Al consenso si applicano per analogia gli articoli 16 e 22–24.
 
-si prevede che permetterà di acquisire conoscenze essenziali in grado, a
-lungo termine, di recare un beneficio a persone con la stessa malattia o lo
-stesso disturbo o che si trovano nel medesimo stato di salute.
+<sup>2</sup> I dati sanitari personali non genetici possono essere riutilizzati in forma codificata a scopo di ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti congiunti sono stati previamente informati e non si sono opposti. All’opposizione si applicano per analogia gli articoli 22–24.
 
-Art. 31
+###### Art. 34 Assenza di consenso e di informazione
 
-Consenso a posteriori o sostitutivo
+Se non sono adempiute le condizioni relative al consenso e all’informazione di cui agli articoli 32 e 33, il materiale biologico o i dati sanitari personali possono essere eccezionalmente riutilizzati a scopo di ricerca se:
 
-1 Non appena è di nuovo in grado di esprimere la propria volontà, la persona interes-
+- a. è impossibile o particolarmente difficile ottenere il consenso della persona interessata o informarla del diritto di opposizione, oppure ciò non può essere ragionevolmente preteso dalla stessa;
+- b. non vi è un rifiuto documentato; e
+- c. l’interesse della ricerca prevale su quello della persona interessata a decidere in merito alla riutilizzazione del suo materiale biologico o dei suoi dati.
 
-sata deve essere sufficientemente informata sul progetto di ricerca. Può quindi dare o
-negare il proprio consenso a posteriori.
-2 Se la persona interessata nega il proprio consenso a posteriori, il materiale biolo-
-
-gico e i dati non possono più essere utilizzati per il progetto di ricerca.
-3 Il Consiglio federale disciplina la procedura per ottenere un consenso a posteriori o
-
-sostitutivo, in particolare nel caso in cui siano coinvolti bambini, adolescenti o adulti
-incapaci di discernimento.
-
-10
-
-810.30
-
-Ricerca umana
-
-Capitolo 4:
-Riutilizzazione di materiale biologico e di dati sanitari personali a scopo
-di ricerca
-Art. 32
-
-Riutilizzazione di materiale biologico e di dati genetici
-
-1 Il materiale biologico e i dati genetici possono essere riutilizzati in forma non
-
-codificata per un progetto di ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti congiunti vi hanno acconsentito dopo essere stati sufficientemente informati. Al consenso si applicano per analogia gli articoli 16 e 22–24.
-2 Il materiale biologico e i dati genetici possono essere riutilizzati in forma codifi-
-
-cata a scopo di ricerca se la persona interessata o, se del caso, il rappresentante
-legale o gli stretti congiunti vi hanno acconsentito dopo essere stati sufficientemente
-informati. Al consenso si applicano per analogia gli articoli 16 e 22–24.
-3 Il materiale biologico e i dati genetici possono essere anonimizzati a scopo di
-
-ricerca se la persona interessata o, se del caso, il rappresentante legale o gli stretti
-congiunti sono stati previamente informati e non si sono opposti all’anonimizzazione. All’opposizione si applicano per analogia gli articoli 22–24.
-Art. 33
-
-Riutilizzazione di dati sanitari personali non genetici
-
-1 I dati sanitari personali non genetici possono essere riutilizzati in forma non codifi-
-
-cata a scopo di ricerca se la persona interessata o, se del caso, il rappresentante
-legale o gli stretti congiunti vi hanno acconsentito dopo essere stati sufficientemente
-informati. Al consenso si applicano per analogia gli articoli 16 e 22–24.
-2 I dati sanitari personali non genetici possono essere riutilizzati in forma codificata
-
-a scopo di ricerca se la persona interessata o, se del caso, il rappresentante legale o
-gli stretti congiunti sono stati previamente informati e non si sono opposti.
-All’opposizione si applicano per analogia gli articoli 22–24.
-Art. 34
-
-Assenza di consenso e di informazione
-
-Se non sono adempiute le condizioni relative al consenso e all’informazione di cui
-agli articoli 32 e 33, il materiale biologico o i dati sanitari personali possono essere
-eccezionalmente riutilizzati a scopo di ricerca se:
-a.
-
-è impossibile o particolarmente difficile ottenere il consenso della persona
-interessata o informarla del diritto di opposizione, oppure ciò non può essere
-ragionevolmente preteso dalla stessa;
-
-b.
-
-non vi è un rifiuto documentato; e
-
-c.
-
-l’interesse della ricerca prevale su quello della persona interessata a decidere
-in merito alla riutilizzazione del suo materiale biologico o dei suoi dati.
-
-11
-
-810.30
-Art. 35
-
-Medicina e dignità umana
-
-Anonimizzazione e codificazione
+###### Art. 35 Anonimizzazione e codificazione
 
 Il Consiglio federale disciplina i requisiti per una anonimizzazione e una codificazione corrette e sicure, nonché le condizioni di decodificazione.
 
-Capitolo 5: Ricerca su persone decedute
-Art. 36
+# Capitolo 5: Ricerca su persone decedute
 
-Consenso
+###### Art. 36 Consenso
 
-1 La ricerca può essere condotta sulle persone decedute che prima di morire hanno
+<sup>1</sup> La ricerca può essere condotta sulle persone decedute che prima di morire hanno autorizzato l’utilizzazione del proprio corpo a scopo di ricerca.
 
-autorizzato l’utilizzazione del proprio corpo a scopo di ricerca.
-2 Se non vi è un consenso o un rifiuto documentato della persona deceduta, il suo
+<sup>2</sup> Se non vi è un consenso o un rifiuto documentato della persona deceduta, il suo corpo o parti del medesimo possono essere utilizzati a scopo di ricerca se gli stretti congiunti o una persona di fiducia che la persona deceduta aveva designato quando era ancora in vita vi acconsentono.
 
-corpo o parti del medesimo possono essere utilizzati a scopo di ricerca se gli stretti
-congiunti o una persona di fiducia che la persona deceduta aveva designato quando
-era ancora in vita vi acconsentono.
-3 Il consenso degli stretti congiunti o della persona di fiducia è retto dall’articolo 8
+<sup>3</sup> Il consenso degli stretti congiunti o della persona di fiducia è retto dall’articolo 8 della legge dell’8 ottobre 2004[^8] sui trapianti.
 
-della legge dell’8 ottobre 20046 sui trapianti.
-4 La ricerca su una persona deceduta da oltre 70 anni può essere condotta senza il
+<sup>4</sup> La ricerca su una persona deceduta da oltre 70 anni può essere condotta senza il consenso di cui al capoverso 2. Non può essere condotta se gli stretti congiunti vi si oppongono.
 
-consenso di cui al capoverso 2. Non può essere condotta se gli stretti congiunti vi si
-oppongono.
-Art. 37
+###### Art. 37 Altre condizioni
 
-Altre condizioni
+<sup>1</sup> Un progetto di ricerca su una persona deceduta può essere condotto se ne è stato accertato il decesso.
 
-1 Un progetto di ricerca su una persona deceduta può essere condotto se ne è stato
+<sup>2</sup> Un progetto di ricerca su persone decedute sottoposte a respirazione artificiale può essere condotto se, oltre alla condizione di cui al capoverso 1, conoscenze equivalenti non possono essere acquisite con persone decedute non sottoposte a respirazione artificiale. Il Consiglio federale può prevedere condizioni supplementari.
 
-accertato il decesso.
-2 Un progetto di ricerca su persone decedute sottoposte a respirazione artificiale può
+<sup>3</sup> Chi conduce un progetto di ricerca secondo il capoverso 2 non deve aver partecipato all’accertamento del decesso, né avere la facoltà di impartire istruzioni alle persone che hanno partecipato all’accertamento del decesso.
 
-essere condotto se, oltre alla condizione di cui al capoverso 1, conoscenze equivalenti non possono essere acquisite con persone decedute non sottoposte a respirazione artificiale. Il Consiglio federale può prevedere condizioni supplementari.
-3 Chi conduce un progetto di ricerca secondo il capoverso 2 non deve aver parteci-
+###### Art. 38 Ricerca nell’ambito di un’autopsia o di un trapianto
 
-pato all’accertamento del decesso, né avere la facoltà di impartire istruzioni alle
-persone che hanno partecipato all’accertamento del decesso.
-Art. 38
+Se nell’ambito di un’autopsia o di un trapianto vengono prelevate sostanze corporee, una quantità esigua di esse può, senza consenso, essere anonimizzata a scopo di ricerca, sempre che non vi sia un rifiuto documentato della persona deceduta.
 
-Ricerca nell’ambito di un’autopsia o di un trapianto
+# Capitolo 6: Ricerca su embrioni e feti provenienti da interruzioni di gravidanza e da aborti spontanei, ivi compresi i nati morti
 
-Se nell’ambito di un’autopsia o di un trapianto vengono prelevate sostanze corporee,
-una quantità esigua di esse può, senza consenso, essere anonimizzata a scopo di
-ricerca, sempre che non vi sia un rifiuto documentato della persona deceduta.
+###### Art. 39 Condizioni per la ricerca su embrioni e feti provenienti da interruzioni di gravidanza
 
-6
+<sup>1</sup> A una donna incinta può essere chiesto di mettere a disposizione il suo embrione o feto a scopo di ricerca soltanto dopo che ha deciso di interrompere la gravidanza. Al consenso si applicano per analogia gli articoli 16 e 22–24.
 
-12
+<sup>2</sup> Il momento e il metodo di interruzione della gravidanza devono essere scelti indipendentemente dal progetto di ricerca.
 
-RS 810.21
+<sup>3</sup> Gli embrioni o i feti provenienti da interruzioni di gravidanza possono essere utilizzati per un progetto di ricerca soltanto se ne è stato accertato il decesso.
 
-810.30
+<sup>4</sup> Chi conduce un progetto di ricerca secondo il capoverso 3 non può partecipare all’interruzione della gravidanza, né avere facoltà di impartire istruzioni alle persone che partecipano all’intervento.
 
-Ricerca umana
+###### Art. 40 Condizioni per la ricerca su embrioni e feti provenienti da aborti spontanei, ivi compresi i nati morti
 
-Capitolo 6:
-Ricerca su embrioni e feti provenienti da interruzioni di gravidanza
-e da aborti spontanei, ivi compresi i nati morti
-Art. 39
+<sup>1</sup> Gli embrioni e i feti provenienti da aborti spontanei, ivi compresi i nati morti, possono essere utilizzati a scopo di ricerca soltanto con il consenso della coppia interessata. Al consenso si applica per analogia l’articolo 16.
 
-Condizioni per la ricerca su embrioni e feti provenienti
-da interruzioni di gravidanza
+<sup>2</sup> Gli embrioni e i feti provenienti da aborti spontanei possono essere utilizzati per un progetto di ricerca soltanto se ne è stato accertato il decesso.
 
-1 A una donna incinta può essere chiesto di mettere a disposizione il suo embrione o
+# Capitolo 7: Trasmissione, esportazione e conservazione
 
-feto a scopo di ricerca soltanto dopo che ha deciso di interrompere la gravidanza. Al
-consenso si applicano per analogia gli articoli 16 e 22–24.
-2 Il momento e il metodo di interruzione della gravidanza devono essere scelti indi-
+###### Art. 41 Trasmissione per scopi diversi dalla ricerca
 
-pendentemente dal progetto di ricerca.
-3 Gli embrioni o i feti provenienti da interruzioni di gravidanza possono essere
+Il materiale biologico o i dati sanitari personali prelevati, raccolti o riutilizzati a scopo di ricerca possono essere trasmessi per scopi diversi dalla ricerca soltanto se:
 
-utilizzati per un progetto di ricerca soltanto se ne è stato accertato il decesso.
-4 Chi conduce un progetto di ricerca secondo il capoverso 3 non può partecipare
+- a. a tal fine esiste una base legale; oppure
+- b. la persona interessata ha acconsentito nel caso specifico alla trasmissione dopo essere stata sufficientemente informata.
 
-all’interruzione della gravidanza, né avere facoltà di impartire istruzioni alle persone
-che partecipano all’intervento.
-Art. 40
+###### Art. 42 Esportazione
 
-Condizioni per la ricerca su embrioni e feti provenienti
-da aborti spontanei, ivi compresi i nati morti
+<sup>1</sup> Il materiale biologico o i dati genetici possono essere esportati all’estero a scopo di ricerca se la persona interessata vi ha acconsentito dopo essere stata sufficientemente informata. Al consenso si applicano per analogia gli articoli 16, 22–24 e 32.
 
-1 Gli embrioni e i feti provenienti da aborti spontanei, ivi compresi i nati morti,
+<sup>2</sup> I dati sanitari personali non genetici possono essere comunicati all’estero a scopo di ricerca se sono adempiute le condizioni di cui all’articolo 6 della legge federale del 19 giugno 1992[^9] sulla protezione dei dati.
 
-possono essere utilizzati a scopo di ricerca soltanto con il consenso della coppia
-interessata. Al consenso si applica per analogia l’articolo 16.
-2 Gli embrioni e i feti provenienti da aborti spontanei possono essere utilizzati per un
-progetto di ricerca soltanto se ne è stato accertato il decesso.
+###### Art. 43 Conservazione
 
-Capitolo 7: Trasmissione, esportazione e conservazione
-Art. 41
+<sup>1</sup> Chi conserva materiale biologico o dati sanitari personali a scopo di ricerca deve proteggerli da un impiego illecito mediante misure tecniche e organizzative appropriate e soddisfare i presupposti specialistici e operativi.
 
-Trasmissione per scopi diversi dalla ricerca
+<sup>2</sup> Il Consiglio federale disciplina le esigenze in materia di conservazione.
 
-Il materiale biologico o i dati sanitari personali prelevati, raccolti o riutilizzati a
-scopo di ricerca possono essere trasmessi per scopi diversi dalla ricerca soltanto se:
-a.
+###### Art. 44 Persone decedute, embrioni, feti, ivi compresi i nati morti
 
-a tal fine esiste una base legale; oppure
+Gli articoli 41–43 si applicano per analogia a persone decedute, embrioni e feti, ivi compresi i nati morti e parti di essi, nonché ai dati raccolti in tale contesto.
 
-b.
+# Capitolo 8: Autorizzazioni, notifiche e procedura
 
-la persona interessata ha acconsentito nel caso specifico alla trasmissione
-dopo essere stata sufficientemente informata.
+###### Art. 45 Obbligo di autorizzazione
 
-Art. 42
+<sup>1</sup>
 
-Esportazione
+Un’autorizzazione della commissione d’etica competente è necessaria per:
 
-1 Il materiale biologico o i dati genetici possono essere esportati all’estero a scopo di
+- a. condurre un progetto di ricerca; oppure
+- b. riutilizzare materiale biologico o dati sanitari personali a scopo di ricerca in assenza del consenso o dell’informazione sul diritto di opposizione (art. 34).
 
-ricerca se la persona interessata vi ha acconsentito dopo essere stata sufficientemente
-informata. Al consenso si applicano per analogia gli articoli 16, 22–24 e 32.
+<sup>2</sup> L’autorizzazione è rilasciata se le esigenze di natura etica, giuridica e scientifica della presente legge sono adempiute. La relativa decisione va presa entro due mesi dalla presentazione della domanda. Il Consiglio federale può prevedere termini di trattazione più brevi in funzione dei rischi.
 
-13
+<sup>3</sup> Il Consiglio federale può subordinare ad autorizzazione le modifiche apportate a un progetto di ricerca. Al riguardo, tiene conto delle norme internazionali riconosciute.
 
-810.30
+###### Art. 46 Obblighi di notifica e di informazione
 
-Medicina e dignità umana
+<sup>1</sup>
 
-2 I dati sanitari personali non genetici possono essere comunicati all’estero a scopo
+Il Consiglio federale può prevedere obblighi di notifica e di informazione, in particolare per il caso in cui:
 
-di ricerca se sono adempiute le condizioni di cui all’articolo 6 della legge federale
-del 19 giugno 19927 sulla protezione dei dati.
-Art. 43
+- a. il progetto di ricerca sia concluso o interrotto;
+- b. insorgano eventi indesiderati nell’ambito di un progetto di ricerca;
+- c. durante lo svolgimento di un progetto di ricerca si verifichino circostanze che possono compromettere la sicurezza o la salute delle persone che vi partecipano.
 
-Conservazione
+<sup>2</sup> Al riguardo, tiene conto delle norme internazionali riconosciute.
 
-1 Chi conserva materiale biologico o dati sanitari personali a scopo di ricerca deve
+###### Art. 47 Commissione d’etica competente
 
-proteggerli da un impiego illecito mediante misure tecniche e organizzative appropriate e soddisfare i presupposti specialistici e operativi.
-2 Il Consiglio federale disciplina le esigenze in materia di conservazione.
+<sup>1</sup> È competente la commissione d’etica del Cantone nel cui territorio si svolge la ricerca.
 
-Art. 44
+<sup>2</sup> Un progetto di ricerca condotto secondo un protocollo unitario ma in Cantoni diversi (progetto di ricerca multicentrico) necessita di un’autorizzazione della commissione d’etica (commissione direttiva) competente del luogo di attività del coordinatore del progetto.
 
-Persone decedute, embrioni, feti, ivi compresi i nati morti
+<sup>3</sup> Per valutare in che misura sono adempiuti i presupposti specialistici e operativi in altri Cantoni, la commissione direttiva chiede il parere delle commissioni d’etica interessate. È vincolata da tale parere.
 
-Gli articoli 41–43 si applicano per analogia a persone decedute, embrioni e feti, ivi
-compresi i nati morti e parti di essi, nonché ai dati raccolti in tale contesto.
+<sup>4</sup> I capoversi 2 e 3 si applicano per analogia all’autorizzazione relativa all’impiego di materiale biologico e di dati sanitari personali secondo l’articolo 34 che sono riutilizzati o raccolti in Cantoni diversi secondo un protocollo unitario.
 
-Capitolo 8: Autorizzazioni, notifiche e procedura
-Art. 45
+###### Art. 48 Provvedimenti delle autorità
 
-Obbligo di autorizzazione
+<sup>1</sup> Se la sicurezza o la salute delle persone interessate è in pericolo, la commissione d’etica può revocare o sospendere l’autorizzazione, o subordinare la prosecuzione del progetto di ricerca a condizioni supplementari.
 
-1 Un’autorizzazione della commissione d’etica competente è necessaria per:
+<sup>2</sup> La commissione d’etica può esigere che il titolare dell’autorizzazione le fornisca informazioni e documenti. Questi ultimi devono essere forniti o messi a disposizione gratuitamente.
 
-a.
+<sup>3</sup> Sono fatti salvi i provvedimenti delle autorità competenti della Confederazione e dei Cantoni.
 
-condurre un progetto di ricerca; oppure
+<sup>4</sup> Le autorità e le commissioni d’etica si informano reciprocamente e coordinano i loro provvedimenti.
 
-b.
+###### Art. 49 Procedura
 
-riutilizzare materiale biologico o dati sanitari personali a scopo di ricerca in
-assenza del consenso o dell’informazione sul diritto di opposizione (art. 34).
+<sup>1</sup> Il Consiglio federale disciplina la procedura affinché sia garantita l’uniformità e l’applicazione di norme nazionali e internazionali.
 
-2 L’autorizzazione è rilasciata se le esigenze di natura etica, giuridica e scientifica
+<sup>2</sup> Il Consiglio federale può in particolare prevedere condizioni procedurali agevolate per progetti di ricerca con materiale biologico e dati genetici secondo l’articolo 32, nonché con dati sanitari personali non genetici secondo l’articolo 33.
 
-della presente legge sono adempiute. La relativa decisione va presa entro due mesi
-dalla presentazione della domanda. Il Consiglio federale può prevedere termini di
-trattazione più brevi in funzione dei rischi.
-3 Il Consiglio federale può subordinare ad autorizzazione le modifiche apportate a un
+<sup>3</sup> Per il rimanente si applica il diritto di procedura cantonale.
 
-progetto di ricerca. Al riguardo, tiene conto delle norme internazionali riconosciute.
-Art. 46
+###### Art. 50 Tutela giurisdizionale
 
-Obblighi di notifica e di informazione
+<sup>1</sup> La procedura di ricorso contro le decisioni delle commissioni d’etica è retta dal diritto di procedura cantonale e dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-1 Il Consiglio federale può prevedere obblighi di notifica e di informazione, in
+<sup>2</sup> Il ricorrente non può invocare l’inopportunità.
 
-particolare per il caso in cui:
-a.
+# Capitolo 9: Commissioni d’etica per la ricerca
 
-il progetto di ricerca sia concluso o interrotto;
+###### Art. 51 Compiti
 
-b.
+<sup>1</sup> Le commissioni d’etica verificano, nell’ambito dei compiti loro assegnati nel capitolo 8, se i progetti di ricerca e il loro svolgimento sono conformi alle esigenze etiche, giuridiche e scientifiche della presente legge. Verificano in particolare se è garantita la protezione delle persone interessate.
 
-insorgano eventi indesiderati nell’ambito di un progetto di ricerca;
+<sup>2</sup> Possono consigliare i ricercatori, in particolare sulle questioni etiche e, su richiesta di questi ultimi, prendere posizione in merito a progetti di ricerca non soggetti alla presente legge, in particolare quelli condotti all’estero.
 
-c.
+###### Art. 52 Indipendenza
 
-durante lo svolgimento di un progetto di ricerca si verifichino circostanze
-che possono compromettere la sicurezza o la salute delle persone che vi partecipano.
+<sup>1</sup> Le commissioni d’etica assolvono i loro compiti in modo indipendente, senza sottostare a istruzioni dell’autorità di vigilanza.
 
-2 Al riguardo, tiene conto delle norme internazionali riconosciute.
+<sup>2</sup> I membri delle commissioni d’etica sono tenuti a rendere pubblici i loro legami con gruppi d’interesse. A tal proposito, ogni commissione d’etica tiene un registro accessibile al pubblico.
 
-7
+<sup>3</sup> Se un membro di una commissione d’etica è prevenuto, si astiene dalla procedura di valutazione o da decisioni.
 
-14
+###### Art. 53 Composizione
 
-RS 235.1
+<sup>1</sup> Le commissioni d’etica devono essere costituite in modo tale da disporre delle competenze specialistiche e delle esperienze necessarie per svolgere i loro compiti. Sono costituite da specialisti di diversi settori, in particolare della medicina, dell’etica e del diritto. I Cantoni possono prevedere che i pazienti siano rappresentati nelle commissioni.
 
-810.30
+<sup>2</sup> Le commissioni d’etica possono avvalersi di specialisti esterni in qualità di periti.
 
-Ricerca umana
+<sup>3</sup> Il Consiglio federale emana disposizioni supplementari sulla composizione delle commissioni d’etica e sui requisiti dei loro membri. A tal fine tiene conto delle norme internazionali riconosciute.
 
-Art. 47
+###### Art. 54 Organizzazione e finanziamento
 
-Commissione d’etica competente
+<sup>1</sup> Ogni Cantone designa la commissione d’etica competente per il suo territorio e ne nomina i membri. Esercita la vigilanza sulla commissione d’etica.
 
-1 È competente la commissione d’etica del Cantone nel cui territorio si svolge la
+<sup>2</sup> Ogni Cantone annovera al massimo una commissione d’etica. Più Cantoni possono istituire una commissione d’etica comune o decidere che la commissione d’etica di un Cantone sia competente anche per altri Cantoni.
 
-ricerca.
-2 Un progetto di ricerca condotto secondo un protocollo unitario ma in Cantoni
+<sup>3</sup> Il Consiglio federale può definire il numero minimo dei progetti di ricerca che una commissione d’etica deve valutare ogni anno. Consulta previamente i Cantoni.
 
-diversi (progetto di ricerca multicentrico) necessita di un’autorizzazione della commissione d’etica (commissione direttiva) competente del luogo di attività del coordinatore del progetto.
-3 Per valutare in che misura sono adempiuti i presupposti specialistici e operativi in
+<sup>4</sup> Ogni commissione d’etica dispone di una segreteria scientifica. Un regolamento interno accessibile al pubblico ne determina l’organizzazione e le modalità di lavoro.
 
-altri Cantoni, la commissione direttiva chiede il parere delle commissioni d’etica
-interessate. È vincolata da tale parere.
-4 I capoversi 2 e 3 si applicano per analogia all’autorizzazione relativa all’impiego di
+<sup>5</sup> Il Cantone garantisce il finanziamento della commissione d’etica. Può prevedere la riscossione di emolumenti.
 
-materiale biologico e di dati sanitari personali secondo l’articolo 34 che sono riutilizzati o raccolti in Cantoni diversi secondo un protocollo unitario.
-Art. 48
+###### Art. 55 Coordinamento e informazione
 
-Provvedimenti delle autorità
+<sup>1</sup> L’Ufficio federale della sanità pubblica (UFSP) assicura il coordinamento tra le commissioni d’etica e con altre autorità d’esame. Può delegare tale compito a terzi.
 
-1 Se la sicurezza o la salute delle persone interessate è in pericolo, la commissione
+<sup>2</sup> Le commissioni d’etica riferiscono annualmente all’UFSP sulla loro attività, in particolare sul tipo e il numero delle domande valutate e sui tempi richiesti dalla loro trattazione.
 
-d’etica può revocare o sospendere l’autorizzazione, o subordinare la prosecuzione
-del progetto di ricerca a condizioni supplementari.
-2 La commissione d’etica può esigere che il titolare dell’autorizzazione le fornisca
+<sup>3</sup> L’UFSP pubblica un elenco delle commissioni d’etica e informa regolarmente l’opinione pubblica sulla loro attività.
 
-informazioni e documenti. Questi ultimi devono essere forniti o messi a disposizione
-gratuitamente.
-3 Sono fatti salvi i provvedimenti delle autorità competenti della Confederazione e
+<sup>4</sup> Sentite le commissioni d’etica e altre autorità d’esame interessate, può emanare raccomandazioni ai fini di un’adeguata armonizzazione delle procedure e della prassi di valutazione.
 
-dei Cantoni.
-4 Le autorità e le commissioni d’etica si informano reciprocamente e coordinano i
+# Capitolo 10: Trasparenza e protezione dei dati
 
-loro provvedimenti.
-Art. 49
+###### Art. 56 Registro
 
-Procedura
+<sup>1</sup> Le sperimentazioni cliniche autorizzate devono essere iscritte in un registro pubblico. Il Consiglio federale può prevedere deroghe all’obbligo di registrazione fondandosi su norme internazionali riconosciute.
 
-1 Il Consiglio federale disciplina la procedura affinché sia garantita l’uniformità e
+<sup>2</sup> Il Consiglio federale designa il registro indicando le relative modalità d’accesso e determinandone il contenuto, nonché l’obbligo di notifica e la procedura da seguire. Tiene conto delle norme internazionali riconosciute e, per quanto possibile, dei registri esistenti.
 
-l’applicazione di norme nazionali e internazionali.
-2 Il Consiglio federale può in particolare prevedere condizioni procedurali agevolate
+<sup>3</sup>
 
-per progetti di ricerca con materiale biologico e dati genetici secondo l’articolo 32,
-nonché con dati sanitari personali non genetici secondo l’articolo 33.
-3 Per il rimanente si applica il diritto di procedura cantonale.
+Il Consiglio federale può:
 
-Art. 50
+- a. affidare l’istituzione e la tenuta del registro a organizzazioni di diritto pubblico o privato;
+- b. prevedere, in tali registri, la pubblicazione dei risultati dei progetti di ricerca registrati.
 
-Tutela giurisdizionale
+###### Art. 57 Obbligo del segreto
 
-1 La procedura di ricorso contro le decisioni delle commissioni d’etica è retta dal
+Le persone incaricate dell’esecuzione della presente legge sottostanno all’obbligo del segreto.
 
-diritto di procedura cantonale e dalle disposizioni generali sull’amministrazione
-della giustizia federale.
-2 Il ricorrente non può invocare l’inopportunità.
+###### Art. 58 Elaborazione di dati personali
 
-15
+Le commissioni d’etica e gli altri organi esecutivi sono autorizzati a trattare dati personali per assolvere i loro compiti. Per quanto necessario, possono elaborare dati personali degni di particolare protezione.
 
-810.30
+###### Art. 59 Comunicazione di dati
 
-Medicina e dignità umana
+<sup>1</sup>
 
-Capitolo 9: Commissioni d’etica per la ricerca
-Art. 51
+Purché un interesse privato preponderante non vi si opponga, i dati possono essere comunicati:
 
-Compiti
+- a. ai servizi federali e cantonali nonché alle organizzazioni e alle persone di diritto pubblico o privato incaricati dell’esecuzione della presente legge, qualora ne necessitino per l’adempimento degli obblighi conferiti loro dalla presente legge;
+- b. alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine o un reato ai sensi della presente legge.
 
-1 Le
+<sup>2</sup>
 
-commissioni d’etica verificano, nell’ambito dei compiti loro assegnati nel
-capitolo 8, se i progetti di ricerca e il loro svolgimento sono conformi alle esigenze
-etiche, giuridiche e scientifiche della presente legge. Verificano in particolare se è
-garantita la protezione delle persone interessate.
+Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su richiesta scritta, i dati possono essere comunicati:
 
-2 Possono consigliare i ricercatori, in particolare sulle questioni etiche e, su richiesta
+- a. ai tribunali civili, qualora ne necessitino per la decisione di una controversia;
+- b. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per l’accertamento di un crimine o di un delitto.
 
-di questi ultimi, prendere posizione in merito a progetti di ricerca non soggetti alla
-presente legge, in particolare quelli condotti all’estero.
-Art. 52
+<sup>3</sup> I dati di interesse generale relativi all’applicazione della presente legge possono essere pubblicati. Le persone interessate non devono poter essere identificate.
 
-Indipendenza
+<sup>4</sup>
 
-1 Le commissioni d’etica assolvono i loro compiti in modo indipendente, senza
+Negli altri casi è consentito comunicare a terzi:
 
-sottostare a istruzioni dell’autorità di vigilanza.
-2 I membri delle commissioni d’etica sono tenuti a rendere pubblici i loro legami con
+- a. dati non personali, se la loro comunicazione è giustificata da un interesse preponderante;
+- b. dati personali se, nel caso specifico, la persona interessata ha dato il suo consenso scritto.
 
-gruppi d’interesse. A tal proposito, ogni commissione d’etica tiene un registro accessibile al pubblico.
-3 Se un membro di una commissione d’etica è prevenuto, si astiene dalla procedura
+<sup>5</sup> Possono essere comunicati unicamente i dati necessari per lo scopo in questione.
 
-di valutazione o da decisioni.
-Art. 53
+<sup>6</sup> Il Consiglio federale disciplina le modalità di comunicazione e l’informazione delle persone interessate.
 
-Composizione
+###### Art. 60 Trasmissione dei dati ad autorità estere e a organizzazioni internazionali
 
-1 Le commissioni d’etica devono essere costituite in modo tale da disporre delle
+<sup>1</sup>
 
-competenze specialistiche e delle esperienze necessarie per svolgere i loro compiti.
-Sono costituite da specialisti di diversi settori, in particolare della medicina,
-dell’etica e del diritto. I Cantoni possono prevedere che i pazienti siano rappresentati
-nelle commissioni.
-2 Le commissioni d’etica possono avvalersi di specialisti esterni in qualità di periti.
-3 Il Consiglio federale emana disposizioni supplementari sulla composizione delle
+Dati confidenziali possono essere comunicati ad autorità e istituzioni estere e a organizzazioni internazionali soltanto se:
 
-commissioni d’etica e sui requisiti dei loro membri. A tal fine tiene conto delle
-norme internazionali riconosciute.
-Art. 54
+- a. lo esigono trattati internazionali o risoluzioni di organizzazioni internazionali;
+- b. è necessario per scongiurare pericoli che minacciano direttamente la vita e la salute; oppure
+- c. la comunicazione permette di scoprire infrazioni gravi alla presente legge.
 
-Organizzazione e finanziamento
+<sup>2</sup> Il Consiglio federale disciplina le competenze e la procedura per lo scambio di dati con autorità e istituzioni estere e con organizzazioni internazionali.
 
-1 Ogni Cantone designa la commissione d’etica competente per il suo territorio e ne
+###### Art. 61 Valutazione
 
-nomina i membri. Esercita la vigilanza sulla commissione d’etica.
-2 Ogni Cantone annovera al massimo una commissione d’etica. Più Cantoni possono
+<sup>1</sup> L’UFSP provvede affinché l’efficacia della presente legge sia valutata.
 
-istituire una commissione d’etica comune o decidere che la commissione d’etica di
-un Cantone sia competente anche per altri Cantoni.
-3 Il Consiglio federale può definire il numero minimo dei progetti di ricerca che una
+<sup>2</sup> Il Dipartimento federale dell’interno riferisce al Consiglio federale sui risultati della valutazione e formula proposte sul seguito da darvi.
 
-commissione d’etica deve valutare ogni anno. Consulta previamente i Cantoni.
-4 Ogni commissione d’etica dispone di una segreteria scientifica. Un regolamento
+# Capitolo 11: Disposizioni penali
 
-interno accessibile al pubblico ne determina l’organizzazione e le modalità di lavoro.
-16
+###### Art. 62 Delitti
 
-810.30
+<sup>1</sup>
 
-Ricerca umana
+Sempre che non si tratti di un reato più grave secondo il Codice penale[^10], è punito con una pena detentiva fino a tre anni o una pena pecuniaria chiunque intenzionalmente:
 
-5 Il Cantone garantisce il finanziamento della commissione d’etica. Può prevedere la
+- a. conduce un progetto di ricerca senza l’autorizzazione di una commissione d’etica o in violazione di un protocollo di ricerca autorizzato (art. 45) mettendo a rischio la salute delle persone che vi partecipano;
+- b. conduce un progetto di ricerca secondo i capitoli 2, 3, 5 o 6 senza il consenso prescritto dalla presente legge (art. 16, 17, 18 cpv. 3, 22 cpv. 1, 3 lett. a e 4, art. 23, 24, 26, 28, 30, 36 cpv. 1 e 2, 39 cpv. 1 e 40);
+- c. aliena o acquista un corpo umano o sue parti dietro compenso o un altro vantaggio materiale (art. 9);
+- d. conduce un progetto di ricerca che si prefigge di modificare le caratteristiche dell’embrione o del feto che non siano correlate a una malattia (art. 25);
+- e. utilizza embrioni o feti provenienti da interruzioni di gravidanza e aborti spontanei per un progetto di ricerca prima che ne sia stato accertato il decesso (art. 39 cpv. 3 e 40 cpv. 2).
 
-riscossione di emolumenti.
-Art. 55
+<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni; con quest’ultima è cumulata una pena pecuniaria.
 
-Coordinamento e informazione
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.
 
-1 L’Ufficio federale della sanità pubblica (UFSP) assicura il coordinamento tra le
+###### Art. 63 Contravvenzioni
 
-commissioni d’etica e con altre autorità d’esame. Può delegare tale compito a terzi.
-2 Le commissioni d’etica riferiscono annualmente all’UFSP sulla loro attività, in
+<sup>1</sup>
 
-particolare sul tipo e il numero delle domande valutate e sui tempi richiesti dalla loro
-trattazione.
-3 L’UFSP pubblica un elenco delle commissioni d’etica e informa regolarmente
+È punito con la multa chiunque, intenzionalmente o per negligenza:
 
-l’opinione pubblica sulla loro attività.
-4 Sentite le commissioni d’etica e altre autorità d’esame interessate, può emanare
+- a. integra la fattispecie di cui all’articolo 62 capoverso 1 lettera a, senza tuttavia mettere a rischio la salute delle persone partecipanti al progetto di ricerca;
+- b. remunera o accorda un altro vantaggio materiale a una persona per la partecipazione di questa a un progetto di ricerca con presumibile beneficio diretto oppure esige o accetta da una persona un compenso in denaro o un altro vantaggio materiale per la partecipazione di questa a un progetto di ricerca (art. 14);
+- c. riutilizza materiale biologico o dati sanitari personali senza aver ottenuto il consenso o fornito le informazioni conformemente alla presente legge (art. 32 e 33), senza che siano adempiute le condizioni di cui all’articolo 34 e senza aver ricevuto l’autorizzazione della commissione d’etica competente;
+- d. trasmette materiale biologico o dati sanitari personali per scopi diversi dalla ricerca senza base legale o senza il consenso necessario (art. 41).
 
-raccomandazioni ai fini di un’adeguata armonizzazione delle procedure e della
-prassi di valutazione.
+<sup>2</sup> Le contravvenzioni e le relative pene si prescrivono in cinque anni.
 
-Capitolo 10: Trasparenza e protezione dei dati
-Art. 56
+###### Art. 64 Competenze e diritto penale amministrativo
 
-Registro
+<sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-1 Le sperimentazioni cliniche autorizzate devono essere iscritte in un registro pub-
+<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^11] sul diritto penale amministrativo sono applicabili.
 
-blico. Il Consiglio federale può prevedere deroghe all’obbligo di registrazione fondandosi su norme internazionali riconosciute.
-2 Il Consiglio federale designa il registro indicando le relative modalità d’accesso e
+# Capitolo 12: Disposizioni finali
 
-determinandone il contenuto, nonché l’obbligo di notifica e la procedura da seguire.
-Tiene conto delle norme internazionali riconosciute e, per quanto possibile, dei
-registri esistenti.
-3 Il Consiglio federale può:
+###### Art. 65 Disposizioni d’esecuzione
 
-a.
+<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-affidare l’istituzione e la tenuta del registro a organizzazioni di diritto pubblico o privato;
+<sup>2</sup>
 
-b.
+Tiene conto segnatamente delle diverse minacce che i singoli campi di ricerca costituiscono per la dignità e la personalità, in particolare quando si tratta di stabilire:
 
-prevedere, in tali registri, la pubblicazione dei risultati dei progetti di ricerca
-registrati.
+- a. i requisiti scientifici (art. 10);
+- b. eventuali eccezioni alla responsabilità (art. 19) e l’obbligo di garanzia (art. 20);
+- c. le condizioni poste all’assicurazione e ad altre forme di garanzia (art. 20);
+- d. la procedura (art. 49).
 
-Art. 57
-
-Obbligo del segreto
-
-Le persone incaricate dell’esecuzione della presente legge sottostanno all’obbligo
-del segreto.
-Art. 58
-
-Elaborazione di dati personali
-
-Le commissioni d’etica e gli altri organi esecutivi sono autorizzati a trattare dati
-personali per assolvere i loro compiti. Per quanto necessario, possono elaborare dati
-personali degni di particolare protezione.
-
-17
-
-810.30
-
-Medicina e dignità umana
-
-Art. 59
-
-Comunicazione di dati
-
-1 Purché un interesse privato preponderante non vi si opponga, i dati possono essere
-
-comunicati:
-a.
-
-ai servizi federali e cantonali nonché alle organizzazioni e alle persone di
-diritto pubblico o privato incaricati dell’esecuzione della presente legge,
-qualora ne necessitino per l’adempimento degli obblighi conferiti loro dalla
-presente legge;
-
-b.
-
-alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine o un reato ai sensi della presente legge.
-
-2 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
-richiesta scritta, i dati possono essere comunicati:
-
-a.
-
-ai tribunali civili, qualora ne necessitino per la decisione di una controversia;
-
-b.
-
-ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per
-l’accertamento di un crimine o di un delitto.
-
-3 I dati di interesse generale relativi all’applicazione della presente legge possono
-
-essere pubblicati. Le persone interessate non devono poter essere identificate.
-4 Negli altri casi è consentito comunicare a terzi:
-
-a.
-
-dati non personali, se la loro comunicazione è giustificata da un interesse
-preponderante;
-
-b.
-
-dati personali se, nel caso specifico, la persona interessata ha dato il suo consenso scritto.
-
-5 Possono essere comunicati unicamente i dati necessari per lo scopo in questione.
-6 Il Consiglio federale disciplina le modalità di comunicazione e l’informazione
-
-delle persone interessate.
-Art. 60
-
-Trasmissione dei dati ad autorità estere e a organizzazioni
-internazionali
-
-1 Dati confidenziali possono essere comunicati ad autorità e istituzioni estere e a
-
-organizzazioni internazionali soltanto se:
-a.
-
-lo esigono trattati internazionali o risoluzioni di organizzazioni internazionali;
-
-b.
-
-è necessario per scongiurare pericoli che minacciano direttamente la vita e la
-salute; oppure
-
-c.
-
-la comunicazione permette di scoprire infrazioni gravi alla presente legge.
-
-2 Il Consiglio federale disciplina le competenze e la procedura per lo scambio di dati
-
-con autorità e istituzioni estere e con organizzazioni internazionali.
-
-18
-
-810.30
-
-Ricerca umana
-
-Art. 61
-
-Valutazione
-
-1 L’UFSP provvede affinché l’efficacia della presente legge sia valutata.
-2 Il Dipartimento federale dell’interno riferisce al Consiglio federale sui risultati
-
-della valutazione e formula proposte sul seguito da darvi.
-
-Capitolo 11: Disposizioni penali
-Art. 62
-
-Delitti
-
-1 Sempre che non si tratti di un reato più grave secondo il Codice penale8, è punito
-
-con una pena detentiva fino a tre anni o una pena pecuniaria chiunque intenzionalmente:
-a.
-
-conduce un progetto di ricerca senza l’autorizzazione di una commissione
-d’etica o in violazione di un protocollo di ricerca autorizzato (art. 45) mettendo a rischio la salute delle persone che vi partecipano;
-
-b.
-
-conduce un progetto di ricerca secondo i capitoli 2, 3, 5 o 6 senza il consenso prescritto dalla presente legge (art. 16, 17, 18 cpv. 3, 22 cpv. 1, 3
-lett. a e 4, art. 23, 24, 26, 28, 30, 36 cpv. 1 e 2, 39 cpv. 1 e 40);
-
-c.
-
-aliena o acquista un corpo umano o sue parti dietro compenso o un altro vantaggio materiale (art. 9);
-
-d.
-
-conduce un progetto di ricerca che si prefigge di modificare le caratteristiche
-dell’embrione o del feto che non siano correlate a una malattia (art. 25);
-
-e.
-
-utilizza embrioni o feti provenienti da interruzioni di gravidanza e aborti
-spontanei per un progetto di ricerca prima che ne sia stato accertato il
-decesso (art. 39 cpv. 3 e 40 cpv. 2).
-
-2 Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni; con
-
-quest’ultima è cumulata una pena pecuniaria.
-3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
-
-quote giornaliere.
-Art. 63
-
-Contravvenzioni
-
-1 È punito con la multa chiunque, intenzionalmente o per negligenza:
-
-8
-
-a.
-
-integra la fattispecie di cui all’articolo 62 capoverso 1 lettera a, senza
-tuttavia mettere a rischio la salute delle persone partecipanti al progetto di
-ricerca;
-
-b.
-
-remunera o accorda un altro vantaggio materiale a una persona per la partecipazione di questa a un progetto di ricerca con presumibile beneficio diretto
-oppure esige o accetta da una persona un compenso in denaro o un altro van-
-
-RS 311.0
-
-19
-
-810.30
-
-Medicina e dignità umana
-
-taggio materiale per la partecipazione di questa a un progetto di ricerca
-(art. 14);
-c.
-
-riutilizza materiale biologico o dati sanitari personali senza aver ottenuto il
-consenso o fornito le informazioni conformemente alla presente legge
-(art. 32 e 33), senza che siano adempiute le condizioni di cui all’articolo 34 e
-senza aver ricevuto l’autorizzazione della commissione d’etica competente;
-
-d.
-
-trasmette materiale biologico o dati sanitari personali per scopi diversi dalla
-ricerca senza base legale o senza il consenso necessario (art. 41).
-
-2 Le contravvenzioni e le relative pene si prescrivono in cinque anni.
-
-Art. 64
-
-Competenze e diritto penale amministrativo
-
-1 Il perseguimento e il giudizio dei reati spettano ai Cantoni.
-2 Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in docu-
-
-menti, conseguimento fraudolento di una falsa attestazione) della legge federale del
-22 marzo 19749 sul diritto penale amministrativo sono applicabili.
-
-Capitolo 12: Disposizioni finali
-Art. 65
-
-Disposizioni d’esecuzione
-
-1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 Tiene conto segnatamente delle diverse minacce che i singoli campi di ricerca
-
-costituiscono per la dignità e la personalità, in particolare quando si tratta di stabilire:
-a.
-
-i requisiti scientifici (art. 10);
-
-b.
-
-eventuali eccezioni alla responsabilità (art. 19) e l’obbligo di garanzia (art. 20);
-
-c.
-
-le condizioni poste all’assicurazione e ad altre forme di garanzia (art. 20);
-
-d.
-
-la procedura (art. 49).
-
-Art. 66
-
-Modifica del diritto vigente
+###### Art. 66 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 67
 
-Disposizioni transitorie
+###### Art. 67 Disposizioni transitorie
 
-1 Le
+<sup>1</sup> Le autorizzazioni delle commissioni d’etica cantonali per svolgere progetti di ricerca rimangono valide fino alla scadenza dell’autorizzazione.
 
-autorizzazioni delle commissioni d’etica cantonali per svolgere progetti di
-ricerca rimangono valide fino alla scadenza dell’autorizzazione.
+<sup>2</sup> Se per un progetto di ricerca in corso al momento dell’entrata in vigore della presente legge non è ancora stata rilasciata un’autorizzazione ai sensi del capoverso 1, occorre presentare alla commissione d’etica competente, entro sei mesi dall’entrata in vigore della presente legge, una domanda di rilascio di un’autorizzazione secondo l’articolo 45 capoverso 1 lettera a.
 
-2 Se per un progetto di ricerca in corso al momento dell’entrata in vigore della
+<sup>3</sup> Le autorizzazioni a togliere il segreto professionale nella ricerca medica rimangono valide fino alla loro scadenza. Se l’autorizzazione è a tempo indeterminato, occorre presentare alla commissione d’etica competente, entro un anno dall’entrata in vigore della presente legge, una domanda di rilascio di un’autorizzazione secondo l’articolo 45 capoverso 1.
 
-presente legge non è ancora stata rilasciata un’autorizzazione ai sensi del capoverso 1, occorre presentare alla commissione d’etica competente, entro sei mesi
-9
+<sup>4</sup> Il Consiglio federale disciplina la registrazione di cui all’articolo 56 dei progetti di ricerca in corso al momento dell’entrata in vigore della presente legge.
 
-20
+###### Art. 68 Referendum ed entrata in vigore
 
-RS 313.0
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-810.30
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Ricerca umana
-
-dall’entrata in vigore della presente legge, una domanda di rilascio di un’autorizzazione secondo l’articolo 45 capoverso 1 lettera a.
-3 Le autorizzazioni a togliere il segreto professionale nella ricerca medica rimangono
-
-valide fino alla loro scadenza. Se l’autorizzazione è a tempo indeterminato, occorre
-presentare alla commissione d’etica competente, entro un anno dall’entrata in vigore
-della presente legge, una domanda di rilascio di un’autorizzazione secondo l’articolo 45 capoverso 1.
-4 Il Consiglio federale disciplina la registrazione di cui all’articolo 56 dei progetti di
-
-ricerca in corso al momento dell’entrata in vigore della presente legge.
-Art. 68
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 201410
-
-10
-
-DCF del 20 set. 2013
-
-21
-
-810.30
-
-Medicina e dignità umana
+Data dell’entrata in vigore: 1° gennaio 2014[^12]
 
 Allegato
+
 (art. 66)
 
-Modifica del diritto vigente
-…11
+# Modifica del diritto vigente
 
-11
+…[^13]
 
-22
-
-Le mod. possono essere consultate alla RU 2013 3215.
+[^1]: RS 101
+[^2]: FF 2009 6979
+[^3]: RS 810.31
+[^4]: RS 220
+[^5]: Nuovo testo giusta il n. 17 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^6]: RS 220
+[^7]: RS 170.32
+[^8]: RS 810.21
+[^9]: RS 235.1
+[^10]: RS 311.0
+[^11]: RS 313.0
+[^12]: DCF del 20 set. 2013.
+[^13]: Le mod. possono essere consultate alla RU 2013 3215.

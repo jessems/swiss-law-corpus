@@ -5,1504 +5,729 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Bundesgesetz vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)"
 short: "HFG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-617-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2013-617-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Forschung am Menschen
-
 810.30
+
+Bundesgesetz*<br>*über die Forschung am Menschen
 
 (Humanforschungsgesetz, HFG)
-vom 30. September 2011 (Stand am 1. Januar 2014)
+
+vom 30. September 2011 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 118b Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 21. Oktober 20092,
+
+gestützt auf Artikel 118*b* Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 21. Oktober 2009[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-1. Abschnitt: Zweck, Geltungsbereich und Begriffe
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zweck
+## 1. Abschnitt: Zweck, Geltungsbereich und Begriffe
 
-1 Dieses Gesetz soll Würde, Persönlichkeit und Gesundheit des Menschen in der
+###### Art. 1 Zweck
 
-Forschung schützen.
-2 Es soll zudem:
+<sup>1</sup> Dieses Gesetz soll Würde, Persönlichkeit und Gesundheit des Menschen in der Forschung schützen.
 
-a.
+<sup>2</sup>
 
-günstige Rahmenbedingungen für die Forschung am Menschen schaffen;
+Es soll zudem:
 
-b.
+- a. günstige Rahmenbedingungen für die Forschung am Menschen schaffen;
+- b. dazu beitragen, die Qualität der Forschung am Menschen sicherzustellen;
+- c. die Transparenz der Forschung am Menschen gewährleisten.
 
-dazu beitragen, die Qualität der Forschung am Menschen sicherzustellen;
+###### Art. 2 Geltungsbereich
 
-c.
+<sup>1</sup>
 
-die Transparenz der Forschung am Menschen gewährleisten.
+Dieses Gesetz gilt für die Forschung zu Krankheiten des Menschen sowie zu Aufbau und Funktion des menschlichen Körpers, die durchgeführt wird:
 
-Art. 2
+- a. mit Personen;
+- b. an verstorbenen Personen;
+- c. an Embryonen und Föten;
+- d. mit biologischem Material;
+- e. mit gesundheitsbezogenen Personendaten.
 
-Geltungsbereich
+<sup>2</sup>
 
-1 Dieses Gesetz gilt für die Forschung zu Krankheiten des Menschen sowie zu
+Es ist nicht anwendbar auf Forschung:
 
-Aufbau und Funktion des menschlichen Körpers, die durchgeführt wird:
-a.
+- a. an Embryonen *in vitro* nach dem Stammzellenforschungsgesetz vom 19. Dezember 2003[^3];
+- b. mit anonymisiertem biologischem Material;
+- c. mit anonym erhobenen und anonymisierten gesundheitsbezogenen Daten.
 
-mit Personen;
-
-b.
-
-an verstorbenen Personen;
-
-c.
-
-an Embryonen und Föten;
-
-d.
-
-mit biologischem Material;
-
-e.
-
-mit gesundheitsbezogenen Personendaten.
-
-2 Es ist nicht anwendbar auf Forschung:
-
-a.
-
-an Embryonen in vitro nach dem Stammzellenforschungsgesetz vom 19. Dezember 20033;
-
-AS 2013 3215
-1
-SR 101
-2
-BBl 2009 8045
-3
-SR 810.31
-
-1
-
-810.30
-
-Medizin und Menschenwürde
-
-b.
-
-mit anonymisiertem biologischem Material;
-
-c.
-
-mit anonym erhobenen und anonymisierten gesundheitsbezogenen Daten.
-
-Art. 3
-
-Begriffe
+###### Art. 3 Begriffe
 
 Im Sinne dieses Gesetzes gelten als:
 
-2
+- a. *Forschung:* methodengeleitete Suche nach verallgemeinerbaren Erkenntnissen;
+- b. *Forschung zu Krankheiten:* Forschung über Ursachen, Prävention, Diagnose, Therapie und Epidemiologie von physischen und psychischen Beeinträchtigungen der Gesundheit des Menschen;
+- c. *Forschung zu Aufbau und Funktion des menschlichen Körpers:* Grundlagenforschung, insbesondere zur Anatomie, Physiologie und Genetik des menschlichen Körpers, sowie nicht auf Krankheiten bezogene Forschung zu Eingriffen und Einwirkungen auf den menschlichen Körper;
+- d. *Forschungsprojekt mit erwartetem direktem Nutzen:* ein Forschungsprojekt, dessen Ergebnisse eine Verbesserung der Gesundheit der teilnehmenden Personen erwarten lassen;
+- e. *biologisches Material:* Körpersubstanzen, die von lebenden Personen stammen;
+- f. *gesundheitsbezogene Personendaten:* Informationen über eine bestimmte oder bestimmbare Person, die sich auf deren Gesundheit oder Krankheit beziehen, einschliesslich ihrer genetischen Daten;
+- g. *genetische Daten:* Informationen über das Erbgut einer Person, die durch eine genetische Untersuchung gewonnen werden;
+- h. *verschlüsseltes biologisches Material und verschlüsselte gesundheitsbe**zogene Personendaten:*biologisches Material und Daten, die mit einer bestimmten Person über einen Schlüssel verknüpft sind;
+- i. *anonymisiertes biologisches Material und anonymisierte gesundheitsbe**zogene Daten:*biologisches Material und gesundheitsbezogene Daten, die nicht oder nur mit unverhältnismässigem Aufwand auf eine bestimmte Person zurückgeführt werden können;
+- j. *Kind:* minderjährige Person bis zur Vollendung des 14. Altersjahres;
+- k. *Jugendliche*oder*Jugendlicher:* minderjährige Person ab der Vollendung des 14. Altersjahres;
+- l. *klinischer Versuch:* Forschungsprojekt mit Personen, das diese prospektiv einer gesundheitsbezogenen Intervention zuordnet, um deren Wirkungen auf die Gesundheit oder auf den Aufbau und die Funktion des menschlichen Körpers zu untersuchen.
 
-a.
+## 2. Abschnitt: Grundsätze
 
-Forschung: methodengeleitete Suche nach verallgemeinerbaren Erkenntnissen;
+###### Art. 4 Vorrang der Interessen des Menschen
 
-b.
+Interesse, Gesundheit und Wohlergehen des einzelnen Menschen haben Vorrang gegenüber den Interessen der Wissenschaft und der Gesellschaft.
 
-Forschung zu Krankheiten: Forschung über Ursachen, Prävention, Diagnose, Therapie und Epidemiologie von physischen und psychischen Beeinträchtigungen der Gesundheit des Menschen;
+###### Art. 5 Wissenschaftlich relevante Fragestellung
 
-c.
+Forschung am Menschen darf nur durchgeführt werden, wenn eine wissenschaftlich relevante Fragestellung gegeben ist:
 
-Forschung zu Aufbau und Funktion des menschlichen Körpers: Grundlagenforschung, insbesondere zur Anatomie, Physiologie und Genetik des
-menschlichen Körpers, sowie nicht auf Krankheiten bezogene Forschung zu
-Eingriffen und Einwirkungen auf den menschlichen Körper;
+- a. zum Verständnis von Krankheiten des Menschen;
+- b. zum Aufbau und zur Funktion des menschlichen Körpers; oder
+- c. zur öffentlichen Gesundheit.
 
-d.
+###### Art. 6 Nichtdiskriminierung
 
-Forschungsprojekt mit erwartetem direktem Nutzen: ein Forschungsprojekt,
-dessen Ergebnisse eine Verbesserung der Gesundheit der teilnehmenden
-Personen erwarten lassen;
+<sup>1</sup> Niemand darf im Rahmen der Forschung diskriminiert werden.
 
-e.
+<sup>2</sup> Ohne triftige Gründe darf insbesondere bei der Auswahl der Personen für die Forschung keine Personengruppe übermässig in die Forschung einbezogen oder von der Forschung ausgeschlossen werden.
 
-biologisches Material: Körpersubstanzen, die von lebenden Personen stammen;
+###### Art. 7 Einwilligung
 
-f.
+<sup>1</sup> Forschung am Menschen darf nur durchgeführt werden, wenn gemäss den Bestimmungen dieses Gesetzes die betroffene Person nach hinreichender Aufklärung eingewilligt oder nach entsprechender Information von ihrem Widerspruchsrecht keinen Gebrauch gemacht hat.
 
-gesundheitsbezogene Personendaten: Informationen über eine bestimmte
-oder bestimmbare Person, die sich auf deren Gesundheit oder Krankheit beziehen, einschliesslich ihrer genetischen Daten;
+<sup>2</sup> Die betroffene Person kann ihre Einwilligung jederzeit ohne Begründung verweigern oder widerrufen.
 
-g.
+###### Art. 8 Recht auf Information
 
-genetische Daten: Informationen über das Erbgut einer Person, die durch
-eine genetische Untersuchung gewonnen werden;
+<sup>1</sup> Die betroffene Person hat das Recht, über die ihre Gesundheit betreffenden Ergebnisse informiert zu werden. Die Weitergabe der Information hat in angemessener Form zu erfolgen. Die betroffene Person kann auf diese Information verzichten.
 
-h.
+<sup>2</sup> Sie hat das Recht auf Auskunft über alle Personendaten, die über sie vorhanden sind.
 
-verschlüsseltes biologisches Material und verschlüsselte gesundheitsbezogene Personendaten: biologisches Material und Daten, die mit einer bestimmten Person über einen Schlüssel verknüpft sind;
+###### Art. 9 Kommerzialisierungsverbot
 
-i.
+Der menschliche Körper oder dessen Teile dürfen als solche zu Forschungszwecken nicht gegen Entgelt oder einen andern geldwerten Vorteil veräussert oder erworben werden.
 
-anonymisiertes biologisches Material und anonymisierte gesundheitsbezogene Daten: biologisches Material und gesundheitsbezogene Daten, die
-nicht oder nur mit unverhältnismässigem Aufwand auf eine bestimmte Person zurückgeführt werden können;
+###### Art. 10 Wissenschaftliche Anforderungen
 
-j.
+<sup>1</sup>
 
-Kind: minderjährige Person bis zur Vollendung des 14. Altersjahres;
+Forschung am Menschen darf nur durchgeführt werden, wenn:
 
-k.
+- a. die anerkannten Regelungen über die wissenschaftliche Integrität eingehalten werden, insbesondere bezüglich des Umgangs mit Interessenkonflikten;
+- b. die Anforderungen an die wissenschaftliche Qualität erfüllt sind;
+- c. die anerkannten internationalen Regeln der Guten Praxis über die Forschung am Menschen eingehalten werden; und
+- d. die verantwortlichen Personen fachlich hinreichend qualifiziert sind.
 
-Jugendliche oder Jugendlicher: minderjährige Person ab der Vollendung des
-14. Altersjahres;
+<sup>2</sup> Der Bundesrat regelt, welche nationalen und internationalen Regelungen einzuhalten sind.
 
-l.
+# 2. Kapitel: Allgemeine Anforderungen an die Forschung mit Personen
 
-klinischer Versuch: Forschungsprojekt mit Personen, das diese prospektiv
-einer gesundheitsbezogenen Intervention zuordnet, um deren Wirkungen auf
-die Gesundheit oder auf den Aufbau und die Funktion des menschlichen
-Körpers zu untersuchen.
+## 1. Abschnitt: Schutz der teilnehmenden Personen
 
-Humanforschungsgesetz
+###### Art. 11 Subsidiarität
 
-810.30
+<sup>1</sup> Ein Forschungsprojekt mit Personen darf nur durchgeführt werden, wenn gleichwertige Erkenntnisse anders nicht gewonnen werden können.
 
-2. Abschnitt: Grundsätze
-Art. 4
+<sup>2</sup> Ein Forschungsprojekt mit besonders verletzbaren Personen darf nur durchgeführt werden, wenn gleichwertige Erkenntnisse anders nicht gewonnen werden können.
 
-Vorrang der Interessen des Menschen
+###### Art. 12 Risiken und Belastungen
 
-Interesse, Gesundheit und Wohlergehen des einzelnen Menschen haben Vorrang
-gegenüber den Interessen der Wissenschaft und der Gesellschaft.
-Art. 5
+<sup>1</sup> Bei jedem Forschungsprojekt müssen die Risiken und Belastungen für die teilnehmenden Personen so gering wie möglich gehalten werden.
 
-Wissenschaftlich relevante Fragestellung
+<sup>2</sup> Die voraussichtlichen Risiken und Belastungen für die teilnehmenden Personen dürfen nicht in einem Missverhältnis zum erwarteten Nutzen des Forschungsprojekts stehen.
 
-Forschung am Menschen darf nur durchgeführt werden, wenn eine wissenschaftlich
-relevante Fragestellung gegeben ist:
-a.
+###### Art. 13 Placebo
 
-zum Verständnis von Krankheiten des Menschen;
+In Forschungsprojekten mit einem erwarteten direkten Nutzen ist die Verwendung eines Placebos oder der Verzicht auf eine Therapie nur zulässig, wenn für die betroffene Person kein zusätzliches Risiko eines ernsten oder irreversiblen Schadens zu erwarten ist und:
 
-b.
+- a. keine dem aktuellen Stand der Wissenschaft entsprechende Therapie verfügbar ist; oder
+- b. die Verwendung eines Placebos aus zwingenden und wissenschaftlich fundierten methodischen Gründen notwendig ist, um die Wirksamkeit oder Sicherheit einer therapeutischen Methode festzustellen.
 
-zum Aufbau und zur Funktion des menschlichen Körpers; oder
+###### Art. 14 Unentgeltlichkeit der Teilnahme
 
-c.
+<sup>1</sup> Niemand darf für die Teilnahme an einem Forschungsprojekt mit erwartetem direktem Nutzen ein Entgelt oder einen andern geldwerten Vorteil erhalten. Die Teilnahme an einem Forschungsprojekt ohne erwarteten direkten Nutzen kann angemessen entgolten werden.
 
-zur öffentlichen Gesundheit.
+<sup>2</sup> Für die Teilnahme an einem Forschungsprojekt darf von einer Person weder ein Entgelt noch ein anderer geldwerter Vorteil verlangt oder entgegengenommen werden.
 
-Art. 6
+###### Art. 15 Sicherheits- und Schutzmassnahmen
 
-Nichtdiskriminierung
+<sup>1</sup> Wer ein Forschungsprojekt durchführt, muss vor dessen Beginn alle erforderlichen Massnahmen zum Schutz der teilnehmenden Personen treffen.
 
-1 Niemand darf im Rahmen der Forschung diskriminiert werden.
-2 Ohne triftige Gründe darf insbesondere bei der Auswahl der Personen für die
+<sup>2</sup> Treten während des Forschungsprojekts Umstände auf, welche die Sicherheit oder die Gesundheit der teilnehmenden Personen beeinträchtigen können oder die zu einem Missverhältnis zwischen den Risiken und Belastungen und dem Nutzen führen, so sind unverzüglich alle erforderlichen Massnahmen zu ihrem Schutz zu treffen.
 
-Forschung keine Personengruppe übermässig in die Forschung einbezogen oder von
-der Forschung ausgeschlossen werden.
-Art. 7
+## 2. Abschnitt: Aufklärung und Einwilligung
 
-Einwilligung
+###### Art. 16 Einwilligung nach Aufklärung
 
-1 Forschung am Menschen darf nur durchgeführt werden, wenn gemäss den Be-
+<sup>1</sup> Eine Person darf in ein Forschungsprojekt nur einbezogen werden, wenn sie nach hinreichender Aufklärung eingewilligt hat. Die Einwilligung ist schriftlich zu erteilen; der Bundesrat kann Ausnahmen vorsehen.
 
-stimmungen dieses Gesetzes die betroffene Person nach hinreichender Aufklärung
-eingewilligt oder nach entsprechender Information von ihrem Widerspruchsrecht
-keinen Gebrauch gemacht hat.
-2 Die betroffene Person kann ihre Einwilligung jederzeit ohne Begründung verwei-
+<sup>2</sup>
 
-gern oder widerrufen.
-Art. 8
+Die betroffene Person muss in verständlicher Form mündlich und schriftlich aufgeklärt werden über:
 
-Recht auf Information
+- a. Art, Zweck, Dauer und Verlauf des Forschungsprojekts;
+- b. die voraussehbaren Risiken und Belastungen;
+- c. den erwarteten Nutzen des Forschungsprojekts, insbesondere für sie oder für andere Personen;
+- d. die Massnahmen zum Schutz der erhobenen Personendaten;
+- e. ihre Rechte.
 
-1 Die betroffene Person hat das Recht, über die ihre Gesundheit betreffenden Ergeb-
+<sup>3</sup> Bevor die betroffene Person über die Einwilligung entscheidet, muss ihr eine angemessene Bedenkfrist eingeräumt werden.
 
-nisse informiert zu werden. Die Weitergabe der Information hat in angemessener
-Form zu erfolgen. Die betroffene Person kann auf diese Information verzichten.
-2 Sie hat das Recht auf Auskunft über alle Personendaten, die über sie vorhanden
+<sup>4</sup> Der Bundesrat kann weitere Inhalte der Aufklärung festlegen.
 
-sind.
-Art. 9
+###### Art. 17 Einwilligung in die Weiterverwendung für die Forschung
 
-Kommerzialisierungsverbot
+Ist bei der Entnahme von biologischem Material oder bei der Erhebung von gesundheitsbezogenen Personendaten die Weiterverwendung für die Forschung beabsichtigt, so ist bereits im Zeitpunkt der Entnahme oder Erhebung die Einwilligung der betroffenen Person einzuholen beziehungsweise diese Person über ihr Widerspruchsrecht zu informieren.
 
-Der menschliche Körper oder dessen Teile dürfen als solche zu Forschungszwecken
-nicht gegen Entgelt oder einen andern geldwerten Vorteil veräussert oder erworben
-werden.
+###### Art. 18 Partielle Aufklärung
 
-3
+<sup>1</sup>
 
-810.30
+Ausnahmsweise darf die betroffene Person über einzelne Punkte eines Forschungsprojekts vor dessen Beginn partiell aufgeklärt werden:
 
-Medizin und Menschenwürde
+- a. soweit dies aus methodischen Gründen zwingend ist; und
+- b. wenn mit dem Forschungsprojekt nur minimale Risiken und Belastungen verbunden sind.
 
-Art. 10
+<sup>2</sup> Die teilnehmende Person muss nachträglich so bald als möglich hinreichend aufgeklärt werden.
 
-Wissenschaftliche Anforderungen
+<sup>3</sup> Ist sie gemäss Absatz 2 aufgeklärt worden, so kann sie in die Verwendung ihres biologischen Materials oder ihrer Daten einwilligen oder die Einwilligung verweigern. Erst wenn diese Einwilligung vorliegt, dürfen das biologische Material beziehungsweise die Daten für das Forschungsprojekt verwendet werden.
 
-1 Forschung am Menschen darf nur durchgeführt werden, wenn:
+## 3. Abschnitt: Haftung und Sicherstellung
 
-a.
+###### Art. 19 Haftung
 
-die anerkannten Regelungen über die wissenschaftliche Integrität eingehalten werden, insbesondere bezüglich des Umgangs mit Interessenkonflikten;
+<sup>1</sup> Wer die Durchführung eines Forschungsprojekts mit Personen veranlasst, haftet für den Schaden, den sie im Zusammenhang mit dem Projekt erleiden. Der Bundesrat kann Ausnahmen von der Haftpflicht vorsehen.
 
-b.
+<sup>2</sup> Die Ersatzansprüche verjähren nach Artikel 60 des Obligationenrechts[^4]. Der Bundesrat kann für einzelne Forschungsbereiche eine längere Frist festlegen.[^5]
 
-die Anforderungen an die wissenschaftliche Qualität erfüllt sind;
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Obligationenrechts über die unerlaubten Handlungen; bei der Ausübung einer amtlichen Tätigkeit gilt das Verantwortlichkeitsgesetz vom 14. März 1958[^6] beziehungsweise das kantonale Staatshaftungsrecht.
 
-c.
+###### Art. 20 Sicherstellung
 
-die anerkannten internationalen Regeln der Guten Praxis über die Forschung
-am Menschen eingehalten werden; und
+<sup>1</sup> Die Haftung ist durch Versicherung oder in anderer Form angemessen sicherzustellen. Der Bund sowie seine öffentlich-rechtlichen Anstalten und Körperschaften sind von der Sicherstellungspflicht ausgenommen.
 
-d.
+<sup>2</sup>
 
-die verantwortlichen Personen fachlich hinreichend qualifiziert sind.
+Der Bundesrat kann:
 
-2 Der Bundesrat regelt, welche nationalen und internationalen Regelungen einzuhal-
+- a. die Anforderungen an die Versicherung und andere Formen der Sicherstellung festlegen;
+- b. Forschungsbereiche oder Schadenskategorien von der Sicherstellungspflicht ausnehmen.
 
-ten sind.
+<sup>3</sup>
 
-2. Kapitel: Allgemeine Anforderungen an die Forschung mit Personen
-1. Abschnitt: Schutz der teilnehmenden Personen
-Art. 11
+Er kann zum Schutz der geschädigten Person:
 
-Subsidiarität
+- a. dieser ein unmittelbares Forderungsrecht gegen die Person, welche die Haftung sicherstellt, einräumen;
+- b. Kündigungsrechte und Einreden der Person, welche die Haftung sicherstellt, unter Gewährung angemessener Rückgriffsrechte einschränken.
 
-1 Ein Forschungsprojekt mit Personen darf nur durchgeführt werden, wenn gleich-
+# 3. Kapitel: Zusätzliche Anforderungen an die Forschung mit besonders<br>verletzbaren Personen
 
-wertige Erkenntnisse anders nicht gewonnen werden können.
-2 Ein Forschungsprojekt mit besonders verletzbaren Personen darf nur durchgeführt
+## 1. Abschnitt: Forschung mit Kindern, Jugendlichen und urteilsunfähigen Erwachsenen
 
-werden, wenn gleichwertige Erkenntnisse anders nicht gewonnen werden können.
-Art. 12
+###### Art. 21 Einbezug urteilsunfähiger Personen in das Einwilligungsverfahren
 
-Risiken und Belastungen
+<sup>1</sup> Urteilsunfähige Kinder, Jugendliche und Erwachsene sind so weit wie möglich in das Einwilligungsverfahren einzubeziehen.
 
-1 Bei jedem Forschungsprojekt müssen die Risiken und Belastungen für die teilneh-
+<sup>2</sup> Der Meinung von urteilsunfähigen Kindern und Jugendlichen kommt mit zunehmendem Alter und zunehmender Reife ein immer höheres Gewicht zu.
 
-menden Personen so gering wie möglich gehalten werden.
-2 Die voraussichtlichen Risiken und Belastungen für die teilnehmenden Personen
+###### Art. 22 Forschungsprojekte mit Kindern
 
-dürfen nicht in einem Missverhältnis zum erwarteten Nutzen des Forschungsprojekts
-stehen.
-Art. 13
+<sup>1</sup>
 
-Placebo
+Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsfähigen Kindern nur durchgeführt werden, wenn:
 
-In Forschungsprojekten mit einem erwarteten direkten Nutzen ist die Verwendung
-eines Placebos oder der Verzicht auf eine Therapie nur zulässig, wenn für die betroffene Person kein zusätzliches Risiko eines ernsten oder irreversiblen Schadens zu
-erwarten ist und:
+- a. das Kind nach hinreichender Aufklärung eingewilligt hat; und
+- b. die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat.
 
-4
+<sup>2</sup>
 
-a.
+Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsfähigen Kindern nur durchgeführt werden, wenn es zusätzlich zu Absatz 1:
 
-keine dem aktuellen Stand der Wissenschaft entsprechende Therapie verfügbar ist; oder
+- a. nur mit minimalen Risiken und Belastungen verbunden ist; und
+- b. wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen bringen können.
 
-b.
+<sup>3</sup>
 
-die Verwendung eines Placebos aus zwingenden und wissenschaftlich fundierten methodischen Gründen notwendig ist, um die Wirksamkeit oder Sicherheit einer therapeutischen Methode festzustellen.
+Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsunfähigen Kindern nur durchgeführt werden, wenn:
 
-Humanforschungsgesetz
+- a. die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat; und
+- b. das Kind die Forschungshandlung durch Äusserungen oder entsprechendes Verhalten nicht erkennbar ablehnt.
 
-Art. 14
+<sup>4</sup> Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsunfähigen Kindern nur durchgeführt werden, wenn die Anforderungen der Absätze 2 und 3 erfüllt sind.
 
-810.30
+###### Art. 23 Forschungsprojekte mit Jugendlichen
 
-Unentgeltlichkeit der Teilnahme
+<sup>1</sup>
 
-1 Niemand
+Ein Forschungsprojekt mit oder ohne erwarteten direkten Nutzen darf mit urteilsfähigen Jugendlichen nur durchgeführt werden, wenn:
 
-darf für die Teilnahme an einem Forschungsprojekt mit erwartetem
-direktem Nutzen ein Entgelt oder einen andern geldwerten Vorteil erhalten. Die
-Teilnahme an einem Forschungsprojekt ohne erwarteten direkten Nutzen kann
-angemessen entgolten werden.
+- a. die oder der Jugendliche nach hinreichender Aufklärung schriftlich eingewilligt hat; und
+- b. die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat, sofern das Forschungsprojekt mit mehr als minimalen Risiken und Belastungen verbunden ist.
 
-2 Für die Teilnahme an einem Forschungsprojekt darf von einer Person weder ein
-Entgelt noch ein anderer geldwerter Vorteil verlangt oder entgegengenommen
-werden.
+<sup>2</sup>
 
-Art. 15
+Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsunfähigen Jugendlichen nur durchgeführt werden, wenn:
 
-Sicherheits- und Schutzmassnahmen
+- a. die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat; und
+- b. die oder der Jugendliche die Forschungshandlung durch Äusserungen oder entsprechendes Verhalten nicht erkennbar ablehnt.
 
-1 Wer ein Forschungsprojekt durchführt, muss vor dessen Beginn alle erforderlichen
+<sup>3</sup>
 
-Massnahmen zum Schutz der teilnehmenden Personen treffen.
-2 Treten während des Forschungsprojekts Umstände auf, welche die Sicherheit oder
+Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsunfähigen Jugendlichen nur durchgeführt werden, wenn es zusätzlich zu den Anforderungen nach Absatz 2:
 
-die Gesundheit der teilnehmenden Personen beeinträchtigen können oder die zu
-einem Missverhältnis zwischen den Risiken und Belastungen und dem Nutzen
-führen, so sind unverzüglich alle erforderlichen Massnahmen zu ihrem Schutz zu
-treffen.
+- a. nur mit minimalen Risiken und Belastungen verbunden ist; und
+- b. wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen bringen können.
 
-2. Abschnitt: Aufklärung und Einwilligung
-Art. 16
+###### Art. 24 Forschungsprojekte mit urteilsunfähigen Erwachsenen
 
-Einwilligung nach Aufklärung
+<sup>1</sup>
 
-1 Eine Person darf in ein Forschungsprojekt nur einbezogen werden, wenn sie nach
+Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsunfähigen Erwachsenen nur durchgeführt werden, wenn:
 
-hinreichender Aufklärung eingewilligt hat. Die Einwilligung ist schriftlich zu erteilen; der Bundesrat kann Ausnahmen vorsehen.
-2 Die betroffene Person muss in verständlicher Form mündlich und schriftlich auf-
+- a. eine von der betroffenen Person im Zustand der Urteilsfähigkeit erteilte und dokumentierte Einwilligung dies erlaubt;
+- b. die gesetzliche Vertretung, eine bezeichnete Vertrauensperson oder die nächsten Angehörigen nach hinreichender Aufklärung schriftlich eingewilligt haben, falls keine dokumentierte Einwilligung vorliegt; und
+- c. die betroffene Person die Forschungshandlung durch Äusserungen oder entsprechendes Verhalten nicht erkennbar ablehnt.
 
-geklärt werden über:
-a.
+<sup>2</sup>
 
-Art, Zweck, Dauer und Verlauf des Forschungsprojekts;
+Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsunfähigen Erwachsenen nur durchgeführt werden, wenn es zusätzlich zu den Anforderungen nach Absatz 1:
 
-b.
+- a. nur mit minimalen Risiken und Belastungen verbunden ist; und
+- b. wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen bringen können.
 
-die voraussehbaren Risiken und Belastungen;
+## 2. Abschnitt: Forschung mit schwangeren Frauen sowie an Embryonen und <br>Föten in vivo
 
-c.
+###### Art. 25 Unzulässige Forschungsprojekte
 
-den erwarteten Nutzen des Forschungsprojekts, insbesondere für sie oder für
-andere Personen;
+Forschungsprojekte, die eine Änderung von Eigenschaften des Embryos oder des Fötus ohne Bezug zu einer Krankheit zum Ziel haben, sind unzulässig.
 
-d.
+###### Art. 26 Forschungsprojekte mit schwangeren Frauen sowie an Embryonen und Föten in vivo
 
-die Massnahmen zum Schutz der erhobenen Personendaten;
+<sup>1</sup> Ein Forschungsprojekt mit erwartetem direktem Nutzen für die schwangere Frau oder den Embryo beziehungsweise den Fötus darf nur durchgeführt werden, wenn die voraussehbaren Risiken und Belastungen sowohl für die schwangere Frau als auch für den Embryo beziehungsweise den Fötus in keinem Missverhältnis zum erwarteten Nutzen stehen.
 
-e.
+<sup>2</sup>
 
-ihre Rechte.
+Ein Forschungsprojekt ohne erwarteten direkten Nutzen für die schwangere Frau und für den Embryo beziehungsweise den Fötus darf durchgeführt werden, wenn es:
 
-3 Bevor
+- a. nur mit minimalen Risiken und Belastungen für den Embryo beziehungsweise den Fötus verbunden ist; und
+- b. wesentliche Erkenntnisse erwarten lässt, die schwangeren Frauen oder Embryonen beziehungsweise Föten längerfristig einen Nutzen bringen können.
 
-die betroffene Person über die Einwilligung entscheidet, muss ihr eine
-angemessene Bedenkfrist eingeräumt werden.
+###### Art. 27 Forschungsprojekte über Methoden des Schwangerschaftsabbruchs
 
-4 Der Bundesrat kann weitere Inhalte der Aufklärung festlegen.
+<sup>1</sup> Eine schwangere Frau darf für die Teilnahme an einem Forschungsprojekt über Methoden des Schwangerschaftsabbruchs erst angefragt werden, nachdem sie sich zum Schwangerschaftsabbruch entschlossen hat.
 
-Art. 17
+<sup>2</sup> Artikel 26 ist nicht anwendbar.
 
-Einwilligung in die Weiterverwendung für die Forschung
+## 3. Abschnitt: Forschung mit Personen im Freiheitsentzug
 
-Ist bei der Entnahme von biologischem Material oder bei der Erhebung von gesundheitsbezogenen Personendaten die Weiterverwendung für die Forschung beabsich5
+###### Art. 28 Forschungsprojekte mit Personen im Freiheitsentzug
 
-810.30
+<sup>1</sup> Für ein Forschungsprojekt mit erwartetem direktem Nutzen mit Personen im Freiheitsentzug gelten die allgemeinen Anforderungen an die Forschung mit Personen; Artikel 11 Absatz 2 ist nicht anwendbar.
 
-Medizin und Menschenwürde
+<sup>2</sup> Ein Forschungsprojekt ohne erwarteten direkten Nutzen mit Personen im Freiheitsentzug darf nur durchgeführt werden, wenn es nur mit minimalen Risiken und Belastungen verbunden ist.
 
-tigt, so ist bereits im Zeitpunkt der Entnahme oder Erhebung die Einwilligung der
-betroffenen Person einzuholen beziehungsweise diese Person über ihr Widerspruchsrecht zu informieren.
-Art. 18
-
-Partielle Aufklärung
-
-1 Ausnahmsweise
-
-darf die betroffene Person über einzelne Punkte eines Forschungsprojekts vor dessen Beginn partiell aufgeklärt werden:
-a.
-
-soweit dies aus methodischen Gründen zwingend ist; und
-
-b.
-
-wenn mit dem Forschungsprojekt nur minimale Risiken und Belastungen
-verbunden sind.
-
-2 Die teilnehmende Person muss nachträglich so bald als möglich hinreichend auf-
-
-geklärt werden.
-3 Ist sie gemäss Absatz 2 aufgeklärt worden, so kann sie in die Verwendung ihres
-
-biologischen Materials oder ihrer Daten einwilligen oder die Einwilligung verweigern. Erst wenn diese Einwilligung vorliegt, dürfen das biologische Material
-beziehungsweise die Daten für das Forschungsprojekt verwendet werden.
-
-3. Abschnitt: Haftung und Sicherstellung
-Art. 19
-
-Haftung
-
-1 Wer die Durchführung eines Forschungsprojekts mit Personen veranlasst, haftet
-
-für den Schaden, den sie im Zusammenhang mit dem Projekt erleiden. Der Bundesrat kann Ausnahmen von der Haftpflicht vorsehen.
-2 Die Ersatzansprüche verjähren drei Jahre, nachdem die geschädigte Person Kennt-
-
-nis vom Schaden und von der haftpflichtigen Person erlangt hat, spätestens aber
-zehn Jahre nach Abschluss des Forschungsprojekts. Der Bundesrat kann für einzelne
-Forschungsbereiche eine längere Frist festlegen.
-3 Im Übrigen gelten die Bestimmungen des Obligationenrechts4 über die unerlaubten
-
-Handlungen; bei der Ausübung einer amtlichen Tätigkeit gilt das Verantwortlichkeitsgesetz vom 14. März 19585 beziehungsweise das kantonale Staatshaftungsrecht.
-Art. 20
-
-Sicherstellung
-
-1 Die Haftung ist durch Versicherung oder in anderer Form angemessen sicherzu-
-
-stellen. Der Bund sowie seine öffentlich-rechtlichen Anstalten und Körperschaften
-sind von der Sicherstellungspflicht ausgenommen.
-
-4
-5
-
-6
-
-SR 220
-SR 170.32
-
-Humanforschungsgesetz
-
-810.30
-
-2 Der Bundesrat kann:
-
-a.
-
-die Anforderungen an die Versicherung und andere Formen der Sicherstellung festlegen;
-
-b.
-
-Forschungsbereiche oder Schadenskategorien von der Sicherstellungspflicht
-ausnehmen.
-
-3 Er kann zum Schutz der geschädigten Person:
-
-a.
-
-dieser ein unmittelbares Forderungsrecht gegen die Person, welche die Haftung sicherstellt, einräumen;
-
-b.
-
-Kündigungsrechte und Einreden der Person, welche die Haftung sicherstellt,
-unter Gewährung angemessener Rückgriffsrechte einschränken.
-
-3. Kapitel:
-Zusätzliche Anforderungen an die Forschung mit besonders
-verletzbaren Personen
-1. Abschnitt:
-Forschung mit Kindern, Jugendlichen und urteilsunfähigen
-Erwachsenen
-Art. 21
-
-Einbezug urteilsunfähiger Personen in das Einwilligungsverfahren
-
-1 Urteilsunfähige Kinder, Jugendliche und Erwachsene sind so weit wie möglich in
-
-das Einwilligungsverfahren einzubeziehen.
-2 Der Meinung von urteilsunfähigen Kindern und Jugendlichen kommt mit zuneh-
-
-mendem Alter und zunehmender Reife ein immer höheres Gewicht zu.
-Art. 22
-
-Forschungsprojekte mit Kindern
-
-1 Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsfähigen
-
-Kindern nur durchgeführt werden, wenn:
-a.
-
-das Kind nach hinreichender Aufklärung eingewilligt hat; und
-
-b.
-
-die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat.
-
-2 Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsfähigen
-
-Kindern nur durchgeführt werden, wenn es zusätzlich zu Absatz 1:
-a.
-
-nur mit minimalen Risiken und Belastungen verbunden ist; und
-
-b.
-
-wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen
-bringen können.
-
-3 Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsunfähigen
-
-Kindern nur durchgeführt werden, wenn:
-
-7
-
-810.30
-
-Medizin und Menschenwürde
-
-a.
-
-die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat; und
-
-b.
-
-das Kind die Forschungshandlung durch Äusserungen oder entsprechendes
-Verhalten nicht erkennbar ablehnt.
-
-4 Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsunfähigen
-
-Kindern nur durchgeführt werden, wenn die Anforderungen der Absätze 2 und 3
-erfüllt sind.
-Art. 23
-
-Forschungsprojekte mit Jugendlichen
-
-1 Ein Forschungsprojekt mit oder ohne erwarteten direkten Nutzen darf mit urteils-
-
-fähigen Jugendlichen nur durchgeführt werden, wenn:
-a.
-
-die oder der Jugendliche nach hinreichender Aufklärung schriftlich eingewilligt hat; und
-
-b.
-
-die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat, sofern das Forschungsprojekt mit mehr als minimalen Risiken
-und Belastungen verbunden ist.
-
-2 Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsunfähigen
-
-Jugendlichen nur durchgeführt werden, wenn:
-a.
-
-die gesetzliche Vertretung nach hinreichender Aufklärung schriftlich eingewilligt hat; und
-
-b.
-
-die oder der Jugendliche die Forschungshandlung durch Äusserungen oder
-entsprechendes Verhalten nicht erkennbar ablehnt.
-
-3 Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsunfähigen
-
-Jugendlichen nur durchgeführt werden, wenn es zusätzlich zu den Anforderungen
-nach Absatz 2:
-a.
-
-nur mit minimalen Risiken und Belastungen verbunden ist; und
-
-b.
-
-wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen
-bringen können.
-
-Art. 24
-
-Forschungsprojekte mit urteilsunfähigen Erwachsenen
-
-1 Ein Forschungsprojekt mit erwartetem direktem Nutzen darf mit urteilsunfähigen
-
-Erwachsenen nur durchgeführt werden, wenn:
-
-8
-
-a.
-
-eine von der betroffenen Person im Zustand der Urteilsfähigkeit erteilte und
-dokumentierte Einwilligung dies erlaubt;
-
-b.
-
-die gesetzliche Vertretung, eine bezeichnete Vertrauensperson oder die
-nächsten Angehörigen nach hinreichender Aufklärung schriftlich eingewilligt haben, falls keine dokumentierte Einwilligung vorliegt; und
-
-c.
-
-die betroffene Person die Forschungshandlung durch Äusserungen oder entsprechendes Verhalten nicht erkennbar ablehnt.
-
-Humanforschungsgesetz
-
-810.30
-
-2 Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf mit urteilsunfähigen
-
-Erwachsenen nur durchgeführt werden, wenn es zusätzlich zu den Anforderungen
-nach Absatz 1:
-a.
-
-nur mit minimalen Risiken und Belastungen verbunden ist; und
-
-b.
-
-wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen
-bringen können.
-
-2. Abschnitt:
-Forschung mit schwangeren Frauen sowie an Embryonen und
-Föten in vivo
-Art. 25
-
-Unzulässige Forschungsprojekte
-
-Forschungsprojekte, die eine Änderung von Eigenschaften des Embryos oder des
-Fötus ohne Bezug zu einer Krankheit zum Ziel haben, sind unzulässig.
-Art. 26
-
-Forschungsprojekte mit schwangeren Frauen sowie an Embryonen
-und Föten in vivo
-
-1 Ein Forschungsprojekt mit erwartetem direktem Nutzen für die schwangere Frau
-
-oder den Embryo beziehungsweise den Fötus darf nur durchgeführt werden, wenn
-die voraussehbaren Risiken und Belastungen sowohl für die schwangere Frau als
-auch für den Embryo beziehungsweise den Fötus in keinem Missverhältnis zum
-erwarteten Nutzen stehen.
-2 Ein Forschungsprojekt ohne erwarteten direkten Nutzen für die schwangere Frau
-
-und für den Embryo beziehungsweise den Fötus darf durchgeführt werden, wenn es:
-a.
-
-nur mit minimalen Risiken und Belastungen für den Embryo beziehungsweise den Fötus verbunden ist; und
-
-b.
-
-wesentliche Erkenntnisse erwarten lässt, die schwangeren Frauen oder Embryonen beziehungsweise Föten längerfristig einen Nutzen bringen können.
-
-Art. 27
-
-Forschungsprojekte über Methoden des Schwangerschaftsabbruchs
-
-1 Eine schwangere Frau darf für die Teilnahme an einem Forschungsprojekt über
-
-Methoden des Schwangerschaftsabbruchs erst angefragt werden, nachdem sie sich
-zum Schwangerschaftsabbruch entschlossen hat.
-2 Artikel 26 ist nicht anwendbar.
-
-9
-
-810.30
-
-Medizin und Menschenwürde
-
-3. Abschnitt: Forschung mit Personen im Freiheitsentzug
-Art. 28
-
-Forschungsprojekte mit Personen im Freiheitsentzug
-
-1 Für
-
-ein Forschungsprojekt mit erwartetem direktem Nutzen mit Personen im
-Freiheitsentzug gelten die allgemeinen Anforderungen an die Forschung mit Personen; Artikel 11 Absatz 2 ist nicht anwendbar.
-
-2 Ein Forschungsprojekt ohne erwarteten direkten Nutzen mit Personen im Freiheits-
-
-entzug darf nur durchgeführt werden, wenn es nur mit minimalen Risiken und Belastungen verbunden ist.
-Art. 29
-
-Unzulässigkeit von Erleichterungen im Freiheitsentzug
+###### Art. 29 Unzulässigkeit von Erleichterungen im Freiheitsentzug
 
 Die Teilnahme an einem Forschungsprojekt darf nicht mit Erleichterungen im Rahmen des Freiheitsentzugs verbunden sein.
 
-4. Abschnitt: Forschung in Notfallsituationen
-Art. 30
+## 4. Abschnitt: Forschung in Notfallsituationen
 
-Forschungsprojekte in Notfallsituationen
+###### Art. 30 Forschungsprojekte in Notfallsituationen
 
-1 Ein Forschungsprojekt mit erwartetem direktem Nutzen darf in Notfallsituationen
+<sup>1</sup>
 
-durchgeführt werden, wenn:
-a.
+Ein Forschungsprojekt mit erwartetem direktem Nutzen darf in Notfallsituationen durchgeführt werden, wenn:
 
-die nötigen Vorkehrungen getroffen sind, um den Willen der betroffenen
-Person so bald als möglich abzuklären;
+- a. die nötigen Vorkehrungen getroffen sind, um den Willen der betroffenen Person so bald als möglich abzuklären;
+- b. die betroffene Person die Forschungshandlung durch Äusserungen oder entsprechendes Verhalten nicht erkennbar ablehnt; und
+- c. eine Ärztin oder ein Arzt, die oder der am Forschungsprojekt nicht beteiligt ist, vor dem Einbezug der betroffenen Person in das Projekt zur Wahrung von deren Interessen beigezogen wird; ausnahmsweise darf der Beizug später erfolgen, wenn triftige Gründe vorliegen.
 
-b.
+<sup>2</sup>
 
-die betroffene Person die Forschungshandlung durch Äusserungen oder entsprechendes Verhalten nicht erkennbar ablehnt; und
+Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf in Notfallsituationen durchgeführt werden, wenn es zusätzlich zu den Anforderungen nach Absatz 1:
 
-c.
+- a. nur mit minimalen Risiken und Belastungen verbunden ist; und
+- b. wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen bringen können.
 
-eine Ärztin oder ein Arzt, die oder der am Forschungsprojekt nicht beteiligt
-ist, vor dem Einbezug der betroffenen Person in das Projekt zur Wahrung
-von deren Interessen beigezogen wird; ausnahmsweise darf der Beizug später erfolgen, wenn triftige Gründe vorliegen.
+###### Art. 31 Nachträgliche oder stellvertretende Einwilligung
 
-2 Ein Forschungsprojekt ohne erwarteten direkten Nutzen darf in Notfallsituationen
+<sup>1</sup> Sobald die betroffene Person wieder dazu in der Lage ist, ist sie hinreichend über das Forschungsprojekt aufzuklären. Sie kann anschliessend ihre Einwilligung erteilen oder verweigern.
 
-durchgeführt werden, wenn es zusätzlich zu den Anforderungen nach Absatz 1:
-a.
+<sup>2</sup> Verweigert die betroffene Person die nachträgliche Einwilligung, so dürfen das biologische Material und die Daten nicht länger für das Forschungsprojekt verwendet werden.
 
-nur mit minimalen Risiken und Belastungen verbunden ist; und
+<sup>3</sup> Der Bundesrat regelt das Verfahren zur Einholung einer nachträglichen oder stellvertretenden Einwilligung, insbesondere beim Einbezug von Kindern, Jugendlichen und urteilsunfähigen Erwachsenen.
 
-b.
+# 4. Kapitel: Weiterverwendung von biologischem Material und gesundheitsbezogenen Personendaten für die Forschung
 
-wesentliche Erkenntnisse erwarten lässt, die Personen mit derselben Krankheit oder Störung oder in demselben Zustand längerfristig einen Nutzen
-bringen können.
+###### Art. 32 Weiterverwendung von biologischem Material und <br>genetischen Daten
 
-Art. 31
+<sup>1</sup> Biologisches Material und genetische Daten dürfen in unverschlüsselter Form für ein Forschungsprojekt weiterverwendet werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen nach hinreichender Aufklärung eingewilligt haben. Für die Einwilligung gelten die Artikel 16 und 22–24 sinngemäss.
 
-Nachträgliche oder stellvertretende Einwilligung
+<sup>2</sup> Biologisches Material und genetische Daten dürfen in verschlüsselter Form zu Forschungszwecken weiterverwendet werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen nach hinreichender Aufklärung eingewilligt haben. Für die Einwilligung gelten die Artikel 16 und 22–24 sinngemäss.
 
-1 Sobald die betroffene Person wieder dazu in der Lage ist, ist sie hinreichend über
+<sup>3</sup> Biologisches Material und genetische Daten dürfen zu Forschungszwecken anonymisiert werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen vorgängig informiert worden sind und der Anonymisierung nicht widersprochen haben. Für den Widerspruch gelten die Artikel 22–24 sinngemäss.
 
-das Forschungsprojekt aufzuklären. Sie kann anschliessend ihre Einwilligung erteilen oder verweigern.
+###### Art. 33 Weiterverwendung von nichtgenetischen gesundheitsbezogenen Personendaten
 
-10
+<sup>1</sup> Nichtgenetische gesundheitsbezogene Personendaten dürfen in unverschlüsselter Form zu Forschungszwecken weiterverwendet werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen nach hinreichender Aufklärung eingewilligt haben. Für die Einwilligung gelten die Artikel 16 und 22–24 sinngemäss.
 
-Humanforschungsgesetz
+<sup>2</sup> Nichtgenetische gesundheitsbezogene Personendaten dürfen in verschlüsselter Form zu Forschungszwecken weiterverwendet werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen vorgängig informiert worden sind und nicht widersprochen haben. Für den Widerspruch gelten die Artikel 22–24 sinngemäss.
 
-810.30
+###### Art. 34 Fehlende Einwilligung und Information
 
-2 Verweigert die betroffene Person die nachträgliche Einwilligung, so dürfen das
+Sind die Anforderungen an Einwilligung und Information nach den Artikeln 32 und 33 nicht erfüllt, so dürfen biologisches Material oder gesundheitsbezogene Personendaten ausnahmsweise zu Forschungszwecken weiterverwendet werden, wenn:
 
-biologische Material und die Daten nicht länger für das Forschungsprojekt verwendet werden.
-3 Der Bundesrat regelt das Verfahren zur Einholung einer nachträglichen oder stell-
+- a. es unmöglich oder unverhältnismässig schwierig ist, die Einwilligung einzuholen beziehungsweise über das Widerspruchsrecht zu informieren, oder dies der betroffenen Person nicht zugemutet werden kann;
+- b. keine dokumentierte Ablehnung vorliegt; und
+- c. das Interesse der Forschung gegenüber dem Interesse der betroffenen Person, über die Weiterverwendung ihres biologischen Materials und ihrer Daten zu bestimmen, überwiegt.
 
-vertretenden Einwilligung, insbesondere beim Einbezug von Kindern, Jugendlichen
-und urteilsunfähigen Erwachsenen.
-
-4. Kapitel:
-Weiterverwendung von biologischem Material und
-gesundheitsbezogenen Personendaten für die Forschung
-Art. 32
-
-Weiterverwendung von biologischem Material und
-genetischen Daten
-
-1 Biologisches Material und genetische Daten dürfen in unverschlüsselter Form für
-
-ein Forschungsprojekt weiterverwendet werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen nach hinreichender Aufklärung eingewilligt haben. Für die Einwilligung gelten die Artikel 16
-und 22–24 sinngemäss.
-2 Biologisches Material und genetische Daten dürfen in verschlüsselter Form zu
-
-Forschungszwecken weiterverwendet werden, wenn die betroffene Person beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen nach hinreichender Aufklärung eingewilligt haben. Für die Einwilligung gelten die Artikel 16
-und 22–24 sinngemäss.
-3 Biologisches Material und genetische Daten dürfen zu Forschungszwecken ano-
-
-nymisiert werden, wenn die betroffene Person beziehungsweise die gesetzliche
-Vertretung oder die nächsten Angehörigen vorgängig informiert worden sind und
-der Anonymisierung nicht widersprochen haben. Für den Widerspruch gelten die
-Artikel 22–24 sinngemäss.
-Art. 33
-
-Weiterverwendung von nichtgenetischen gesundheitsbezogenen
-Personendaten
-
-1 Nichtgenetische gesundheitsbezogene Personendaten dürfen in unverschlüsselter
-
-Form zu Forschungszwecken weiterverwendet werden, wenn die betroffene Person
-beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen nach
-hinreichender Aufklärung eingewilligt haben. Für die Einwilligung gelten die Artikel 16 und 22–24 sinngemäss.
-2 Nichtgenetische
-
-gesundheitsbezogene Personendaten dürfen in verschlüsselter
-Form zu Forschungszwecken weiterverwendet werden, wenn die betroffene Person
-beziehungsweise die gesetzliche Vertretung oder die nächsten Angehörigen vorgängig informiert worden sind und nicht widersprochen haben. Für den Widerspruch
-gelten die Artikel 22–24 sinngemäss.
-
-11
-
-810.30
-
-Medizin und Menschenwürde
-
-Art. 34
-
-Fehlende Einwilligung und Information
-
-Sind die Anforderungen an Einwilligung und Information nach den Artikeln 32 und
-33 nicht erfüllt, so dürfen biologisches Material oder gesundheitsbezogene Personendaten ausnahmsweise zu Forschungszwecken weiterverwendet werden, wenn:
-a.
-
-es unmöglich oder unverhältnismässig schwierig ist, die Einwilligung einzuholen beziehungsweise über das Widerspruchsrecht zu informieren, oder
-dies der betroffenen Person nicht zugemutet werden kann;
-
-b.
-
-keine dokumentierte Ablehnung vorliegt; und
-
-c.
-
-das Interesse der Forschung gegenüber dem Interesse der betroffenen Person, über die Weiterverwendung ihres biologischen Materials und ihrer Daten zu bestimmen, überwiegt.
-
-Art. 35
-
-Anonymisierung und Verschlüsselung
+###### Art. 35 Anonymisierung und Verschlüsselung
 
 Der Bundesrat regelt die Anforderungen an die korrekte und sichere Anonymisierung und Verschlüsselung sowie die Voraussetzungen für die Entschlüsselung.
 
-5. Kapitel: Forschung an verstorbenen Personen
-Art. 36
+# 5. Kapitel: Forschung an verstorbenen Personen
 
-Einwilligung
+###### Art. 36 Einwilligung
 
-1 Forschung an verstorbenen Personen darf durchgeführt werden, wenn diese vor
+<sup>1</sup> Forschung an verstorbenen Personen darf durchgeführt werden, wenn diese vor ihrem Tod in die Verwendung ihres Körpers zu Forschungszwecken eingewilligt haben.
 
-ihrem Tod in die Verwendung ihres Körpers zu Forschungszwecken eingewilligt
-haben.
-2 Liegt keine dokumentierte Einwilligung oder Ablehnung der verstorbenen Person
+<sup>2</sup> Liegt keine dokumentierte Einwilligung oder Ablehnung der verstorbenen Person vor, so dürfen ihr Körper oder dessen Teile zu Forschungszwecken verwendet werden, wenn die nächsten Angehörigen oder eine von der verstorbenen Person zu Lebzeiten bezeichnete Vertrauensperson einwilligen.
 
-vor, so dürfen ihr Körper oder dessen Teile zu Forschungszwecken verwendet
-werden, wenn die nächsten Angehörigen oder eine von der verstorbenen Person zu
-Lebzeiten bezeichnete Vertrauensperson einwilligen.
-3 Die Einwilligung der nächsten Angehörigen oder der Vertrauensperson richtet sich
+<sup>3</sup> Die Einwilligung der nächsten Angehörigen oder der Vertrauensperson richtet sich nach Artikel 8 des Transplantationsgesetzes vom 8. Oktober 2004[^7].
 
-nach Artikel 8 des Transplantationsgesetzes vom 8. Oktober 20046.
-4 Forschung an verstorbenen Personen, deren Tod vor mehr als 70 Jahren eintrat,
+<sup>4</sup> Forschung an verstorbenen Personen, deren Tod vor mehr als 70 Jahren eintrat, darf ohne Einwilligung nach Absatz 2 durchgeführt werden. Wenden sich die nächsten Angehörigen gegen diese Forschung, so darf sie nicht durchgeführt werden.
 
-darf ohne Einwilligung nach Absatz 2 durchgeführt werden. Wenden sich die nächsten Angehörigen gegen diese Forschung, so darf sie nicht durchgeführt werden.
-Art. 37
+###### Art. 37 Weitere Voraussetzungen
 
-Weitere Voraussetzungen
+<sup>1</sup> Ein Forschungsprojekt an verstorbenen Personen darf durchgeführt werden, wenn deren Tod festgestellt worden ist.
 
-1 Ein Forschungsprojekt an verstorbenen Personen darf durchgeführt werden, wenn
+<sup>2</sup> Ein Forschungsprojekt an verstorbenen Personen, die künstlich beatmet werden, darf durchgeführt werden, wenn zusätzlich zur Anforderung nach Absatz 1 gleichwertige Erkenntnisse nicht mit verstorbenen Personen gewonnen werden können, die nicht künstlich beatmet werden. Der Bundesrat kann weitere Voraussetzungen festlegen.
 
-deren Tod festgestellt worden ist.
-2 Ein Forschungsprojekt an verstorbenen Personen, die künstlich beatmet werden,
+<sup>3</sup> Wer ein Forschungsprojekt nach Absatz 2 durchführt, darf bei der Feststellung des Todes nicht mitgewirkt haben und gegenüber den daran beteiligten Personen nicht weisungsbefugt sein.
 
-darf durchgeführt werden, wenn zusätzlich zur Anforderung nach Absatz 1 gleichwertige Erkenntnisse nicht mit verstorbenen Personen gewonnen werden können,
-6
-
-12
-
-SR 810.21
-
-Humanforschungsgesetz
-
-810.30
-
-die nicht künstlich beatmet werden. Der Bundesrat kann weitere Voraussetzungen
-festlegen.
-3 Wer ein Forschungsprojekt nach Absatz 2 durchführt, darf bei der Feststellung des
-
-Todes nicht mitgewirkt haben und gegenüber den daran beteiligten Personen nicht
-weisungsbefugt sein.
-Art. 38
-
-Forschung im Rahmen einer Obduktion oder Transplantation
+###### Art. 38 Forschung im Rahmen einer Obduktion oder Transplantation
 
 Werden im Rahmen einer Obduktion oder Transplantation Körpersubstanzen entnommen, so darf eine geringfügige Menge davon ohne Einwilligung zu Forschungszwecken anonymisiert werden, sofern keine dokumentierte Ablehnung der verstorbenen Person vorliegt.
 
-6. Kapitel:
-Forschung an Embryonen und Föten aus Schwangerschaftsabbrüchen
-und Spontanaborten einschliesslich Totgeburten
-Art. 39
+# 6. Kapitel: Forschung an Embryonen und Föten aus Schwangerschaftsabbrüchen und Spontanaborten einschliesslich Totgeburten
 
-Voraussetzungen für die Forschung an Embryonen und Föten
-aus Schwangerschaftsabbrüchen
+###### Art. 39 Voraussetzungen für die Forschung an Embryonen und Föten <br>aus Schwangerschaftsabbrüchen
 
-1 Eine schwangere Frau darf erst angefragt werden, ob sie ihren Embryo bezie-
+<sup>1</sup> Eine schwangere Frau darf erst angefragt werden, ob sie ihren Embryo beziehungsweise Fötus zu Forschungszwecken zur Verfügung stellt, nachdem sie sich zum Schwangerschaftsabbruch entschlossen hat. Für die Einwilligung gelten die Artikel 16 und 22–24 sinngemäss.
 
-hungsweise Fötus zu Forschungszwecken zur Verfügung stellt, nachdem sie sich
-zum Schwangerschaftsabbruch entschlossen hat. Für die Einwilligung gelten die
-Artikel 16 und 22–24 sinngemäss.
-2 Zeitpunkt und Methode des Schwangerschaftsabbruchs müssen unabhängig vom
+<sup>2</sup> Zeitpunkt und Methode des Schwangerschaftsabbruchs müssen unabhängig vom Forschungsprojekt gewählt werden.
 
-Forschungsprojekt gewählt werden.
-3 Embryonen und Föten aus Schwangerschaftsabbrüchen dürfen für ein Forschungs-
+<sup>3</sup> Embryonen und Föten aus Schwangerschaftsabbrüchen dürfen für ein Forschungsprojekt verwendet werden, wenn der Tod festgestellt worden ist.
 
-projekt verwendet werden, wenn der Tod festgestellt worden ist.
-4 Wer
+<sup>4</sup> Wer ein Forschungsprojekt nach Absatz 3 durchführt, darf beim Schwangerschaftsabbruch nicht mitwirken und gegenüber den daran beteiligten Personen nicht weisungsbefugt sein.
 
-ein Forschungsprojekt nach Absatz 3 durchführt, darf beim Schwangerschaftsabbruch nicht mitwirken und gegenüber den daran beteiligten Personen nicht
-weisungsbefugt sein.
-Art. 40
+###### Art. 40 Voraussetzungen für die Forschung an Embryonen und Föten <br>aus Spontanaborten einschliesslich Totgeburten
 
-Voraussetzungen für die Forschung an Embryonen und Föten
-aus Spontanaborten einschliesslich Totgeburten
+<sup>1</sup> Embryonen und Föten aus Spontanaborten einschliesslich Totgeburten dürfen nur mit der Einwilligung des betroffenen Paares zu Forschungszwecken verwendet werden. Für die Einwilligung gilt Artikel 16 sinngemäss.
 
-1 Embryonen und Föten aus Spontanaborten einschliesslich Totgeburten dürfen nur
+<sup>2</sup> Embryonen und Föten aus Spontanaborten dürfen für ein Forschungsprojekt verwendet werden, wenn der Tod festgestellt worden ist.
 
-mit der Einwilligung des betroffenen Paares zu Forschungszwecken verwendet
-werden. Für die Einwilligung gilt Artikel 16 sinngemäss.
-2 Embryonen und Föten aus Spontanaborten dürfen für ein Forschungsprojekt ver-
+# 7. Kapitel: Weitergabe, Ausfuhr und Aufbewahrung
 
-wendet werden, wenn der Tod festgestellt worden ist.
+###### Art. 41 Weitergabe zu anderen als zu Forschungszwecken
 
-13
+Biologisches Material oder gesundheitsbezogene Personendaten, die zu Forschungszwecken entnommen beziehungsweise erhoben oder weiterverwendet worden sind, dürfen zu anderen als zu Forschungszwecken nur weitergegeben werden, wenn:
 
-810.30
+- a. für die Weitergabe eine gesetzliche Grundlage besteht; oder
+- b. die betroffene Person im Einzelfall nach hinreichender Aufklärung in die Weitergabe eingewilligt hat.
 
-Medizin und Menschenwürde
+###### Art. 42 Ausfuhr
 
-7. Kapitel: Weitergabe, Ausfuhr und Aufbewahrung
-Art. 41
+<sup>1</sup> Biologisches Material oder genetische Daten dürfen zu Forschungszwecken ins Ausland ausgeführt werden, wenn die betroffene Person nach hinreichender Aufklärung eingewilligt hat. Für die Einwilligung gelten die Artikel 16 und 22–24 sowie 32 sinngemäss.
 
-Weitergabe zu anderen als zu Forschungszwecken
+<sup>2</sup> Nichtgenetische gesundheitsbezogene Personendaten dürfen zu Forschungszwecken ins Ausland bekanntgegeben werden, wenn die Anforderungen von Artikel 6 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz erfüllt sind.
 
-Biologisches Material oder gesundheitsbezogene Personendaten, die zu Forschungszwecken entnommen beziehungsweise erhoben oder weiterverwendet worden sind,
-dürfen zu anderen als zu Forschungszwecken nur weitergegeben werden, wenn:
-a.
+###### Art. 43 Aufbewahrung
 
-für die Weitergabe eine gesetzliche Grundlage besteht; oder
+<sup>1</sup> Wer biologisches Material oder gesundheitsbezogene Personendaten zu Forschungszwecken aufbewahrt, muss sie durch geeignete technische und organisatorische Massnahmen gegen unbefugten Umgang schützen sowie die betrieblichen und fachlichen Anforderungen erfüllen.
 
-b.
+<sup>2</sup> Der Bundesrat regelt die Anforderungen an die Aufbewahrung.
 
-die betroffene Person im Einzelfall nach hinreichender Aufklärung in die
-Weitergabe eingewilligt hat.
+###### Art. 44 Verstorbene Personen, Embryonen und Föten einschliesslich <br>Totgeburten
 
-Art. 42
+Die Artikel 41–43 sind sinngemäss anwendbar auf verstorbene Personen, auf Embryonen und Föten einschliesslich Totgeburten sowie deren Teile und auf in diesem Zusammenhang erhobene Daten.
 
-Ausfuhr
+# 8. Kapitel: Bewilligungen, Meldungen und Verfahren
 
-1 Biologisches Material oder genetische Daten dürfen zu Forschungszwecken ins
+###### Art. 45 Bewilligungspflicht
 
-Ausland ausgeführt werden, wenn die betroffene Person nach hinreichender Aufklärung eingewilligt hat. Für die Einwilligung gelten die Artikel 16 und 22–24 sowie 32
-sinngemäss.
-2 Nichtgenetische
+<sup>1</sup>
 
-gesundheitsbezogene Personendaten dürfen zu Forschungszwecken ins Ausland bekanntgegeben werden, wenn die Anforderungen von Artikel 6
-des Bundesgesetzes vom 19. Juni 19927 über den Datenschutz erfüllt sind.
+Eine Bewilligung der zuständigen Ethikkommission ist erforderlich für:
 
-Art. 43
+- a. die Durchführung eines Forschungsprojekts; oder
+- b. die Weiterverwendung von biologischem Material oder gesundheitsbezogenen Personendaten zu Forschungszwecken bei fehlender Einwilligung oder Information über das Widerspruchsrecht (Art. 34).
 
-Aufbewahrung
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die ethischen, rechtlichen und wissenschaftlichen Anforderungen dieses Gesetzes erfüllt sind. Der Entscheid muss innert zwei Monaten nach Einreichung des Gesuchs vorliegen. Der Bundesrat kann kürzere, risikoadaptierte Obergrenzen für Bearbeitungszeiten festlegen.
 
-1 Wer
+<sup>3</sup> Der Bundesrat kann Änderungen an Forschungsprojekten einer Bewilligungspflicht unterstellen. Dabei beachtet er anerkannte internationale Regelungen.
 
-biologisches Material oder gesundheitsbezogene Personendaten zu Forschungszwecken aufbewahrt, muss sie durch geeignete technische und organisatorische Massnahmen gegen unbefugten Umgang schützen sowie die betrieblichen und
-fachlichen Anforderungen erfüllen.
+###### Art. 46 Melde- und Informationspflichten
 
-2 Der Bundesrat regelt die Anforderungen an die Aufbewahrung.
+<sup>1</sup>
 
-Art. 44
+Der Bundesrat kann Melde- und Informationspflichten vorsehen, insbesondere bei:
 
-Verstorbene Personen, Embryonen und Föten einschliesslich
-Totgeburten
+- a. dem Abschluss oder Abbruch eines Forschungsprojekts;
+- b. unerwünschten Ereignissen im Rahmen eines Forschungsprojekts;
+- c. dem Auftreten von Umständen während der Durchführung eines Forschungsprojekts, die sich auf die Sicherheit oder die Gesundheit der teilnehmenden Personen auswirken können.
 
-Die Artikel 41–43 sind sinngemäss anwendbar auf verstorbene Personen, auf Embryonen und Föten einschliesslich Totgeburten sowie deren Teile und auf in diesem
-Zusammenhang erhobene Daten.
+<sup>2</sup> Dabei beachtet er anerkannte internationale Regelungen.
 
-8. Kapitel: Bewilligungen, Meldungen und Verfahren
-Art. 45
+###### Art. 47 Zuständige Ethikkommission
 
-Bewilligungspflicht
+<sup>1</sup> Zuständig ist die Ethikkommission des Kantons, in dessen Gebiet die Forschung durchgeführt wird.
 
-1 Eine Bewilligung der zuständigen Ethikkommission ist erforderlich für:
+<sup>2</sup> Wird ein Forschungsprojekt nach einheitlichem Plan, aber in verschiedenen Kantonen durchgeführt (multizentrisches Forschungsprojekt), so ist eine Bewilligung derjenigen Ethikkommission erforderlich, die am Tätigkeitsort der das Projekt koordinierenden Person zuständig ist (Leitkommission).
 
-a.
+<sup>3</sup> Die Leitkommission holt zur Beurteilung der fachlichen und der betrieblichen Voraussetzungen in anderen Kantonen die Stellungnahme der betreffenden Ethikkommissionen ein. Sie ist an deren Stellungnahme gebunden.
 
-7
+<sup>4</sup> Die Absätze 2 und 3 gelten sinngemäss für die Bewilligung zum Umgang mit biologischem Material und gesundheitsbezogenen Personendaten nach Artikel 34, die nach einheitlichem Plan, aber in verschiedenen Kantonen weiterverwendet oder gesammelt werden.
 
-14
+###### Art. 48 Behördliche Massnahmen
 
-die Durchführung eines Forschungsprojekts; oder
+<sup>1</sup> Ist die Sicherheit oder die Gesundheit der betroffenen Personen gefährdet, so kann die Ethikkommission die erteilte Bewilligung widerrufen oder sistieren oder die Weiterführung des Forschungsprojekts von zusätzlichen Auflagen abhängig machen.
 
-SR 235.1
+<sup>2</sup> Die Ethikkommission kann von der Inhaberin oder dem Inhaber der Bewilligung Auskünfte und Unterlagen verlangen. Diese sind unentgeltlich zu erteilen beziehungsweise zur Verfügung zu stellen.
 
-Humanforschungsgesetz
+<sup>3</sup> Massnahmen der zuständigen Behörden des Bundes und der Kantone bleiben vorbehalten.
 
-b.
+<sup>4</sup> Behörden und Ethikkommissionen informieren einander und koordinieren ihre Massnahmen.
 
-810.30
+###### Art. 49 Verfahren
 
-die Weiterverwendung von biologischem Material oder gesundheitsbezogenen Personendaten zu Forschungszwecken bei fehlender Einwilligung
-oder Information über das Widerspruchsrecht (Art. 34).
+<sup>1</sup> Der Bundesrat regelt das Verfahren, um einen einheitlichen Vollzug und die Umsetzung nationaler und internationaler Regelungen sicherzustellen.
 
-2 Die Bewilligung wird erteilt, wenn die ethischen, rechtlichen und wissenschaftlichen Anforderungen dieses Gesetzes erfüllt sind. Der Entscheid muss innert zwei
-Monaten nach Einreichung des Gesuchs vorliegen. Der Bundesrat kann kürzere,
-risikoadaptierte Obergrenzen für Bearbeitungszeiten festlegen.
-3 Der
+<sup>2</sup> Er kann insbesondere für Forschungsprojekte mit biologischem Material und genetischen Daten nach Artikel 32 sowie mit nichtgenetischen gesundheitsbezogenen Personendaten nach Artikel 33 erleichterte Anforderungen an das Verfahren vorsehen.
 
-Bundesrat kann Änderungen an Forschungsprojekten einer Bewilligungspflicht unterstellen. Dabei beachtet er anerkannte internationale Regelungen.
-Art. 46
+<sup>3</sup> Im Übrigen gilt das kantonale Verfahrensrecht.
 
-Melde- und Informationspflichten
+###### Art. 50 Rechtsschutz
 
-1 Der Bundesrat kann Melde- und Informationspflichten vorsehen, insbesondere bei:
+<sup>1</sup> Das Verfahren für Beschwerden gegen Entscheide der Ethikkommissionen richtet sich nach dem kantonalen Verfahrensrecht und den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-a.
+<sup>2</sup> Die beschwerdeführende Person kann die Rüge der Unangemessenheit nicht erheben.
 
-dem Abschluss oder Abbruch eines Forschungsprojekts;
+# 9. Kapitel: Ethikkommissionen für die Forschung
 
-b.
+###### Art. 51 Aufgaben
 
-unerwünschten Ereignissen im Rahmen eines Forschungsprojekts;
+<sup>1</sup> Die Ethikkommissionen überprüfen im Rahmen ihrer Zuständigkeiten nach dem 8. Kapitel, ob die Forschungsprojekte und deren Durchführung den ethischen, rechtlichen und wissenschaftlichen Anforderungen dieses Gesetzes entsprechen. Insbesondere überprüfen sie, ob der Schutz der betroffenen Personen gewährleistet ist.
 
-c.
+<sup>2</sup> Sie können die Forscherinnen und Forscher insbesondere zu ethischen Fragen beraten und auf deren Anfrage hin Stellungnahmen zu nicht diesem Gesetz unterstehenden Forschungsvorhaben abgeben, namentlich zu solchen, die im Ausland durchgeführt werden.
 
-dem Auftreten von Umständen während der Durchführung eines Forschungsprojekts, die sich auf die Sicherheit oder die Gesundheit der teilnehmenden Personen auswirken können.
+###### Art. 52 Unabhängigkeit
 
-2 Dabei beachtet er anerkannte internationale Regelungen.
+<sup>1</sup> Die Ethikkommissionen üben ihre Aufgaben fachlich unabhängig aus, ohne diesbezüglich Weisungen der Aufsichtsbehörde zu unterliegen.
 
-Art. 47
+<sup>2</sup> Die Mitglieder der Ethikkommissionen legen ihre Interessenbindungen offen. Jede Ethikkommission führt hierüber ein öffentlich zugängliches Verzeichnis.
 
-Zuständige Ethikkommission
+<sup>3</sup> Mitglieder, die befangen sind, treten bei der Beurteilung und beim Entscheid in den Ausstand.
 
-1 Zuständig ist die Ethikkommission des Kantons, in dessen Gebiet die Forschung
+###### Art. 53 Zusammensetzung
 
-durchgeführt wird.
-2 Wird ein Forschungsprojekt nach einheitlichem Plan, aber in verschiedenen Kan-
+<sup>1</sup> Die Ethikkommissionen müssen so zusammengesetzt sein, dass sie über die zur Wahrnehmung ihrer Aufgaben erforderlichen Fachkompetenzen und Erfahrungen verfügen. Es müssen ihnen Sachverständige verschiedener Bereiche, insbesondere der Medizin, der Ethik und des Rechts, angehören. Die Kantone können den Einsitz von Patientenvertretungen vorsehen.
 
-tonen durchgeführt (multizentrisches Forschungsprojekt), so ist eine Bewilligung
-derjenigen Ethikkommission erforderlich, die am Tätigkeitsort der das Projekt
-koordinierenden Person zuständig ist (Leitkommission).
-3 Die Leitkommission holt zur Beurteilung der fachlichen und der betrieblichen
+<sup>2</sup> Die Ethikkommissionen können externe Fachpersonen als Gutachterinnen beziehungsweise Gutachter beiziehen.
 
-Voraussetzungen in anderen Kantonen die Stellungnahme der betreffenden Ethikkommissionen ein. Sie ist an deren Stellungnahme gebunden.
-4 Die Absätze 2 und 3 gelten sinngemäss für die Bewilligung zum Umgang mit
+<sup>3</sup> Der Bundesrat erlässt weitere Vorschriften zur Zusammensetzung der Ethikkommissionen und zu den Anforderungen an deren Mitglieder. Dabei beachtet er anerkannte internationale Regelungen.
 
-biologischem Material und gesundheitsbezogenen Personendaten nach Artikel 34,
-die nach einheitlichem Plan, aber in verschiedenen Kantonen weiterverwendet oder
-gesammelt werden.
-Art. 48
+###### Art. 54 Organisation und Finanzierung
 
-Behördliche Massnahmen
+<sup>1</sup> Jeder Kanton bezeichnet die für sein Gebiet zuständige Ethikkommission und wählt deren Mitglieder. Er nimmt die Aufsicht über die Ethikkommission wahr.
 
-1 Ist die Sicherheit oder die Gesundheit der betroffenen Personen gefährdet, so kann
+<sup>2</sup> In jedem Kanton besteht höchstens eine Ethikkommission. Mehrere Kantone können eine gemeinsame Ethikkommission bezeichnen oder vereinbaren, dass die Ethikkommission eines Kantons auch für weitere Kantone zuständig ist.
 
-die Ethikkommission die erteilte Bewilligung widerrufen oder sistieren oder die
-Weiterführung des Forschungsprojekts von zusätzlichen Auflagen abhängig machen.
-2 Die Ethikkommission kann von der Inhaberin oder dem Inhaber der Bewilligung
+<sup>3</sup> Der Bundesrat kann Vorgaben über die Mindestzahl der von einer Ethikkommission jährlich zu beurteilenden Forschungsprojekte machen. Er hört die Kantone vorgängig an.
 
-Auskünfte und Unterlagen verlangen. Diese sind unentgeltlich zu erteilen beziehungsweise zur Verfügung zu stellen.
-15
+<sup>4</sup> Jede Ethikkommission verfügt über ein wissenschaftliches Sekretariat. Organisation und Arbeitsweise sind in einem Geschäftsreglement öffentlich zugänglich.
 
-810.30
-3 Massnahmen
+<sup>5</sup> Der Kanton stellt die Finanzierung der Ethikkommission sicher. Er kann die Erhebung von Gebühren vorsehen.
 
-Medizin und Menschenwürde
+###### Art. 55 Koordination und Information
 
-der zuständigen Behörden des Bundes und der Kantone bleiben
+<sup>1</sup> Das Bundesamt für Gesundheit (BAG) stellt die Koordination zwischen den Ethikkommissionen sowie mit weiteren Prüfbehörden sicher. Es kann diese Aufgabe Dritten übertragen.
 
-vorbehalten.
-4 Behörden und Ethikkommissionen informieren einander und koordinieren ihre
-Massnahmen.
+<sup>2</sup> Die Ethikkommissionen erstatten dem BAG jährlich Bericht über ihre Tätigkeit, insbesondere über Art und Anzahl der beurteilten Forschungsprojekte und die Bearbeitungszeiten.
 
-Art. 49
+<sup>3</sup> Das BAG veröffentlicht ein Verzeichnis der Ethikkommissionen und informiert die Öffentlichkeit regelmässig über deren Tätigkeit.
 
-Verfahren
+<sup>4</sup> Es kann nach Rücksprache mit den Ethikkommissionen und weiteren betroffenen Prüfbehörden Empfehlungen zur angemessenen Harmonisierung der Verfahren und der Beurteilungspraxis erlassen.
 
-1 Der Bundesrat regelt das Verfahren, um einen einheitlichen Vollzug und die Um-
+# 10. Kapitel: Transparenz und Datenschutz
 
-setzung nationaler und internationaler Regelungen sicherzustellen.
-2 Er
+###### Art. 56 Registrierung
 
-kann insbesondere für Forschungsprojekte mit biologischem Material und
-genetischen Daten nach Artikel 32 sowie mit nichtgenetischen gesundheitsbezogenen Personendaten nach Artikel 33 erleichterte Anforderungen an das Verfahren
-vorsehen.
+<sup>1</sup> Bewilligte klinische Versuche müssen in einem öffentlichen Register erfasst werden. Der Bundesrat kann Ausnahmen von der Registrierungspflicht bezeichnen; er orientiert sich dabei an den anerkannten internationalen Regelungen.
 
-3 Im Übrigen gilt das kantonale Verfahrensrecht.
+<sup>2</sup> Er bezeichnet das Register, informiert über den Zugang zu diesem und legt dessen Inhalt sowie die Meldepflicht und das Meldeverfahren fest. Er beachtet dabei anerkannte internationale Regelungen und berücksichtigt nach Möglichkeit bereits bestehende Register.
 
-Art. 50
+<sup>3</sup>
 
-Rechtsschutz
+Er kann:
 
-1 Das Verfahren für Beschwerden gegen Entscheide der Ethikkommissionen richtet
+- a. Organisationen des öffentlichen oder des privaten Rechts mit der Einrichtung und Führung des Registers betrauen;
+- b. die Veröffentlichung von Ergebnissen registrierter Forschungsprojekte in solchen Registern vorsehen.
 
-sich nach dem kantonalen Verfahrensrecht und den allgemeinen Bestimmungen über
-die Bundesrechtspflege.
-2 Die beschwerdeführende Person kann die Rüge der Unangemessenheit nicht erhe-
+###### Art. 57 Schweigepflicht
 
-ben.
+Die mit dem Vollzug dieses Gesetzes beauftragten Personen unterstehen der Schweigepflicht.
 
-9. Kapitel: Ethikkommissionen für die Forschung
-Art. 51
+###### Art. 58 Bearbeitung von Personendaten
 
-Aufgaben
+Die Ethikkommissionen sowie die weiteren Vollzugsorgane sind berechtigt, zur Wahrnehmung ihrer Aufgaben Personendaten zu bearbeiten. Besonders schützenswerte Personendaten dürfen bearbeitet werden, soweit dies notwendig ist.
 
-1 Die Ethikkommissionen überprüfen im Rahmen ihrer Zuständigkeiten nach dem
+###### Art. 59 Datenbekanntgabe
 
-8. Kapitel, ob die Forschungsprojekte und deren Durchführung den ethischen, rechtlichen und wissenschaftlichen Anforderungen dieses Gesetzes entsprechen. Insbesondere überprüfen sie, ob der Schutz der betroffenen Personen gewährleistet ist.
-2 Sie können die Forscherinnen und Forscher insbesondere zu ethischen Fragen
+<sup>1</sup>
 
-beraten und auf deren Anfrage hin Stellungnahmen zu nicht diesem Gesetz unterstehenden Forschungsvorhaben abgeben, namentlich zu solchen, die im Ausland
-durchgeführt werden.
-Art. 52
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekanntgegeben werden an:
 
-Unabhängigkeit
+- a. die für den Vollzug dieses Gesetzes zuständigen Stellen von Bund und Kantonen sowie Organisationen und Personen des öffentlichen oder des privaten Rechts, wenn die Daten für die Erfüllung der ihnen nach diesem Gesetz übertragenen Aufgaben erforderlich sind;
+- b. Strafuntersuchungsbehörden, wenn es die Anzeige oder die Abwendung eines Verbrechens oder einer nach diesem Gesetz strafbaren Handlung erfordert.
 
-1 Die Ethikkommissionen üben ihre Aufgaben fachlich unabhängig aus, ohne dies-
+<sup>2</sup>
 
-bezüglich Weisungen der Aufsichtsbehörde zu unterliegen.
-2 Die Mitglieder der Ethikkommissionen legen ihre Interessenbindungen offen. Jede
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzelfall und auf schriftliches Gesuch hin bekanntgegeben werden an:
 
-Ethikkommission führt hierüber ein öffentlich zugängliches Verzeichnis.
-3 Mitglieder, die befangen sind, treten bei der Beurteilung und beim Entscheid in
+- a. Zivilgerichte, wenn die Daten für die Beurteilung eines Streitfalles erforderlich sind;
+- b. Strafgerichte und Strafuntersuchungsbehörden, wenn die Daten für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind.
 
-den Ausstand.
-16
+<sup>3</sup> Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses Gesetzes beziehen, dürfen veröffentlicht werden. Die betroffenen Personen dürfen dabei nicht bestimmbar sein.
 
-Humanforschungsgesetz
+<sup>4</sup>
 
-Art. 53
+In den übrigen Fällen dürfen Daten an Dritte wie folgt bekanntgegeben werden:
 
-810.30
+- a. nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
+- b. Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat.
 
-Zusammensetzung
+<sup>5</sup> Es dürfen nur die Daten bekanntgegeben werden, die für den in Frage stehenden Zweck erforderlich sind.
 
-1 Die Ethikkommissionen müssen so zusammengesetzt sein, dass sie über die zur
+<sup>6</sup> Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der betroffenen Personen.
 
-Wahrnehmung ihrer Aufgaben erforderlichen Fachkompetenzen und Erfahrungen
-verfügen. Es müssen ihnen Sachverständige verschiedener Bereiche, insbesondere
-der Medizin, der Ethik und des Rechts, angehören. Die Kantone können den Einsitz
-von Patientenvertretungen vorsehen.
-2 Die Ethikkommissionen können externe Fachpersonen als Gutachterinnen bezie-
+###### Art. 60 Datenweitergabe an ausländische Behörden und internationale Organisationen
 
-hungsweise Gutachter beiziehen.
-3 Der Bundesrat erlässt weitere Vorschriften zur Zusammensetzung der Ethikkom-
+<sup>1</sup>
 
-missionen und zu den Anforderungen an deren Mitglieder. Dabei beachtet er anerkannte internationale Regelungen.
-Art. 54
+Vertrauliche Daten dürfen an ausländische Behörden und Institutionen sowie an internationale Organisationen nur weitergegeben werden, wenn:
 
-Organisation und Finanzierung
+- a. völkerrechtliche Vereinbarungen oder Beschlüsse internationaler Organisationen dies erfordern;
+- b. dies zur Abwendung einer unmittelbar drohenden Gefahr für Leben oder Gesundheit notwendig ist; oder
+- c. dies die Aufdeckung schwerwiegender Verstösse gegen dieses Gesetz ermöglicht.
 
-1 Jeder
+<sup>2</sup> Der Bundesrat regelt Zuständigkeiten und Verfahren für den Austausch von Daten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen.
 
-Kanton bezeichnet die für sein Gebiet zuständige Ethikkommission und
-wählt deren Mitglieder. Er nimmt die Aufsicht über die Ethikkommission wahr.
+###### Art. 61 Evaluation
 
-2 In
+<sup>1</sup> Das BAG sorgt für die Überprüfung der Wirksamkeit dieses Gesetzes.
 
-jedem Kanton besteht höchstens eine Ethikkommission. Mehrere Kantone
-können eine gemeinsame Ethikkommission bezeichnen oder vereinbaren, dass die
-Ethikkommission eines Kantons auch für weitere Kantone zuständig ist.
+<sup>2</sup> Das Eidgenössische Departement des Innern erstattet dem Bundesrat Bericht über die Ergebnisse der Evaluation und unterbreitet Vorschläge für das weitere Vorgehen.
 
-3 Der Bundesrat kann Vorgaben über die Mindestzahl der von einer Ethikkommis-
+# 11. Kapitel: Strafbestimmungen
 
-sion jährlich zu beurteilenden Forschungsprojekte machen. Er hört die Kantone
-vorgängig an.
-4 Jede Ethikkommission verfügt über ein wissenschaftliches Sekretariat. Organisa-
+###### Art. 62 Vergehen
 
-tion und Arbeitsweise sind in einem Geschäftsreglement öffentlich zugänglich.
-5 Der Kanton stellt die Finanzierung der Ethikkommission sicher. Er kann die Erhe-
+<sup>1</sup>
 
-bung von Gebühren vorsehen.
-Art. 55
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^9] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
 
-Koordination und Information
+- a. ein Forschungsprojekt ohne Bewilligung einer Ethikkommission oder abweichend von einem bewilligten Forschungsplan durchführt (Art. 45) und dadurch die Gesundheit der teilnehmenden Personen gefährdet;
+- b. ein Forschungsprojekt nach dem 2., 3., 5. oder 6. Kapitel durchführt, ohne dass die nach diesem Gesetz erforderliche Einwilligung vorliegt (Art. 16, 17, 18 Abs. 3, 22 Abs. 1, 3 Bst. a und 4, Art. 23, 24, 26, 28, 30, 36 Abs. 1 und 2, 39 Abs. 1, 40);
+- c. den menschlichen Körper oder dessen Teile gegen Entgelt oder einen andern geldwerten Vorteil veräussert oder erwirbt (Art. 9);
+- d. ein Forschungsprojekt durchführt, das eine Änderung von Eigenschaften des Embryos oder des Fötus ohne Bezug zu einer Krankheit zum Ziel hat (Art. 25);
+- e. Embryonen oder Föten aus Schwangerschaftsabbrüchen und Spontanaborten für ein Forschungsprojekt verwendet, bevor der Tod festgestellt worden ist (Art. 39 Abs. 3, 40 Abs. 2).
 
-1 Das Bundesamt für Gesundheit (BAG) stellt die Koordination zwischen den Ethik-
+<sup>2</sup> Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu drei Jahren; mit dieser ist eine Geldstrafe zu verbinden.
 
-kommissionen sowie mit weiteren Prüfbehörden sicher. Es kann diese Aufgabe
-Dritten übertragen.
-2 Die Ethikkommissionen erstatten dem BAG jährlich Bericht über ihre Tätigkeit,
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
 
-insbesondere über Art und Anzahl der beurteilten Forschungsprojekte und die Bearbeitungszeiten.
-3 Das BAG veröffentlicht ein Verzeichnis der Ethikkommissionen und informiert die
+###### Art. 63 Übertretungen
 
-Öffentlichkeit regelmässig über deren Tätigkeit.
-4 Es kann nach Rücksprache mit den Ethikkommissionen und weiteren betroffenen
+<sup>1</sup>
 
-Prüfbehörden Empfehlungen zur angemessenen Harmonisierung der Verfahren und
-der Beurteilungspraxis erlassen.
+Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
-17
+- a. den Tatbestand nach Artikel 62 Absatz 1 Buchstabe a erfüllt, ohne dass die Gesundheit der teilnehmenden Personen gefährdet wird;
+- b. einer Person für die Teilnahme an einem Forschungsprojekt mit erwartetem direktem Nutzen ein Entgelt oder einen andern geldwerten Vorteil entrichtet oder von einer Person für die Teilnahme an einem Forschungsprojekt ein Entgelt oder einen andern geldwerten Vorteil verlangt oder entgegennimmt (Art. 14);
+- c. biologisches Material oder gesundheitsbezogene Personendaten ohne die nach diesem Gesetz erforderliche Einwilligung beziehungsweise Information weiterverwendet (Art. 32, 33), ohne dass die Voraussetzungen nach Artikel 34 und eine entsprechende Bewilligung der zuständigen Ethikkommission vorliegen;
+- d. biologisches Material oder gesundheitsbezogene Personendaten zu anderen als Forschungszwecken ohne gesetzliche Grundlage oder ohne erforderliche Einwilligung weitergibt (Art. 41).
 
-810.30
+<sup>2</sup> Eine Übertretung und die Strafe für eine Übertretung verjähren in fünf Jahren.
 
-Medizin und Menschenwürde
+###### Art. 64 Zuständigkeiten und Verwaltungsstrafrecht
 
-10. Kapitel: Transparenz und Datenschutz
-Art. 56
+<sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-Registrierung
+<sup>2</sup> Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht sind anwendbar.
 
-1 Bewilligte klinische Versuche müssen in einem öffentlichen Register erfasst wer-
+# 12. Kapitel: Schlussbestimmungen
 
-den. Der Bundesrat kann Ausnahmen von der Registrierungspflicht bezeichnen; er
-orientiert sich dabei an den anerkannten internationalen Regelungen.
-2 Er bezeichnet das Register, informiert über den Zugang zu diesem und legt dessen
+###### Art. 65 Ausführungsbestimmungen
 
-Inhalt sowie die Meldepflicht und das Meldeverfahren fest. Er beachtet dabei anerkannte internationale Regelungen und berücksichtigt nach Möglichkeit bereits
-bestehende Register.
-3 Er kann:
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-a.
+<sup>2</sup>
 
-Organisationen des öffentlichen oder des privaten Rechts mit der Einrichtung und Führung des Registers betrauen;
+Er beachtet dabei namentlich das unterschiedliche Ausmass der Gefährdung von Würde und Persönlichkeit, das mit den einzelnen Forschungsbereichen und -vorgehen verbunden ist, insbesondere bei der Festlegung:
 
-b.
+- a. der wissenschaftlichen Anforderungen (Art. 10);
+- b. allfälliger Ausnahmen zur Haftung (Art. 19) und der Pflicht zur Sicherstellung (Art. 20);
+- c. der Anforderungen an die Versicherung und andere Formen der Sicherstellung (Art. 20);
+- d. der Verfahren (Art. 49).
 
-die Veröffentlichung von Ergebnissen registrierter Forschungsprojekte in
-solchen Registern vorsehen.
-
-Art. 57
-
-Schweigepflicht
-
-Die mit dem Vollzug dieses Gesetzes beauftragten Personen unterstehen der
-Schweigepflicht.
-Art. 58
-
-Bearbeitung von Personendaten
-
-Die Ethikkommissionen sowie die weiteren Vollzugsorgane sind berechtigt, zur
-Wahrnehmung ihrer Aufgaben Personendaten zu bearbeiten. Besonders schützenswerte Personendaten dürfen bearbeitet werden, soweit dies notwendig ist.
-Art. 59
-
-Datenbekanntgabe
-
-1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekanntge-
-
-geben werden an:
-a.
-
-die für den Vollzug dieses Gesetzes zuständigen Stellen von Bund und Kantonen sowie Organisationen und Personen des öffentlichen oder des privaten
-Rechts, wenn die Daten für die Erfüllung der ihnen nach diesem Gesetz
-übertragenen Aufgaben erforderlich sind;
-
-b.
-
-Strafuntersuchungsbehörden, wenn es die Anzeige oder die Abwendung eines Verbrechens oder einer nach diesem Gesetz strafbaren Handlung erfordert.
-
-2 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzel-
-
-fall und auf schriftliches Gesuch hin bekanntgegeben werden an:
-
-18
-
-a.
-
-Zivilgerichte, wenn die Daten für die Beurteilung eines Streitfalles erforderlich sind;
-
-b.
-
-Strafgerichte und Strafuntersuchungsbehörden, wenn die Daten für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind.
-
-Humanforschungsgesetz
-
-810.30
-
-3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
-
-Gesetzes beziehen, dürfen veröffentlicht werden. Die betroffenen Personen dürfen
-dabei nicht bestimmbar sein.
-4 In den übrigen Fällen dürfen Daten an Dritte wie folgt bekanntgegeben werden:
-
-a.
-
-nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
-
-b.
-
-Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat.
-
-5 Es dürfen nur die Daten bekanntgegeben werden, die für den in Frage stehenden
-
-Zweck erforderlich sind.
-6 Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der
-
-betroffenen Personen.
-Art. 60
-
-Datenweitergabe an ausländische Behörden und internationale
-Organisationen
-
-1 Vertrauliche Daten dürfen an ausländische Behörden und Institutionen sowie an
-
-internationale Organisationen nur weitergegeben werden, wenn:
-a.
-
-völkerrechtliche Vereinbarungen oder Beschlüsse internationaler Organisationen dies erfordern;
-
-b.
-
-dies zur Abwendung einer unmittelbar drohenden Gefahr für Leben oder
-Gesundheit notwendig ist; oder
-
-c.
-
-dies die Aufdeckung schwerwiegender Verstösse gegen dieses Gesetz ermöglicht.
-
-2 Der Bundesrat regelt Zuständigkeiten und Verfahren für den Austausch von Daten
-mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen.
-
-Art. 61
-
-Evaluation
-
-1 Das BAG sorgt für die Überprüfung der Wirksamkeit dieses Gesetzes.
-2 Das Eidgenössische Departement des Innern erstattet dem Bundesrat Bericht über
-
-die Ergebnisse der Evaluation und unterbreitet Vorschläge für das weitere Vorgehen.
-
-11. Kapitel: Strafbestimmungen
-Art. 62
-
-Vergehen
-
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch8 vorliegt,
-
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
-
-8
-
-SR 311.0
-
-19
-
-810.30
-
-Medizin und Menschenwürde
-
-a.
-
-ein Forschungsprojekt ohne Bewilligung einer Ethikkommission oder abweichend von einem bewilligten Forschungsplan durchführt (Art. 45) und
-dadurch die Gesundheit der teilnehmenden Personen gefährdet;
-
-b.
-
-ein Forschungsprojekt nach dem 2., 3., 5. oder 6. Kapitel durchführt, ohne
-dass die nach diesem Gesetz erforderliche Einwilligung vorliegt (Art. 16, 17,
-18 Abs. 3, 22 Abs. 1, 3 Bst. a und 4, Art. 23, 24, 26, 28, 30, 36 Abs. 1 und 2,
-39 Abs. 1, 40);
-
-c.
-
-den menschlichen Körper oder dessen Teile gegen Entgelt oder einen andern
-geldwerten Vorteil veräussert oder erwirbt (Art. 9);
-
-d.
-
-ein Forschungsprojekt durchführt, das eine Änderung von Eigenschaften des
-Embryos oder des Fötus ohne Bezug zu einer Krankheit zum Ziel hat
-(Art. 25);
-
-e.
-
-Embryonen oder Föten aus Schwangerschaftsabbrüchen und Spontanaborten
-für ein Forschungsprojekt verwendet, bevor der Tod festgestellt worden ist
-(Art. 39 Abs. 3, 40 Abs. 2).
-
-2 Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu drei
-
-Jahren; mit dieser ist eine Geldstrafe zu verbinden.
-3 Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tages-
-
-sätzen.
-Art. 63
-
-Übertretungen
-
-1 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
-
-a.
-
-den Tatbestand nach Artikel 62 Absatz 1 Buchstabe a erfüllt, ohne dass die
-Gesundheit der teilnehmenden Personen gefährdet wird;
-
-b.
-
-einer Person für die Teilnahme an einem Forschungsprojekt mit erwartetem
-direktem Nutzen ein Entgelt oder einen andern geldwerten Vorteil entrichtet
-oder von einer Person für die Teilnahme an einem Forschungsprojekt ein
-Entgelt oder einen andern geldwerten Vorteil verlangt oder entgegennimmt
-(Art. 14);
-
-c.
-
-biologisches Material oder gesundheitsbezogene Personendaten ohne die
-nach diesem Gesetz erforderliche Einwilligung beziehungsweise Information weiterverwendet (Art. 32, 33), ohne dass die Voraussetzungen nach Artikel 34 und eine entsprechende Bewilligung der zuständigen Ethikkommission vorliegen;
-
-d.
-
-biologisches Material oder gesundheitsbezogene Personendaten zu anderen
-als Forschungszwecken ohne gesetzliche Grundlage oder ohne erforderliche
-Einwilligung weitergibt (Art. 41).
-
-2 Eine Übertretung und die Strafe für eine Übertretung verjähren in fünf Jahren.
-
-20
-
-Humanforschungsgesetz
-
-Art. 64
-
-810.30
-
-Zuständigkeiten und Verwaltungsstrafrecht
-
-1 Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
-2 Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkun-
-
-denfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom
-22. März 19749 über das Verwaltungsstrafrecht sind anwendbar.
-
-12. Kapitel: Schlussbestimmungen
-Art. 65
-
-Ausführungsbestimmungen
-
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Er beachtet dabei namentlich das unterschiedliche Ausmass der Gefährdung von
-
-Würde und Persönlichkeit, das mit den einzelnen Forschungsbereichen und -vorgehen verbunden ist, insbesondere bei der Festlegung:
-a.
-
-der wissenschaftlichen Anforderungen (Art. 10);
-
-b.
-
-allfälliger Ausnahmen zur Haftung (Art. 19) und der Pflicht zur Sicherstellung (Art. 20);
-
-c.
-
-der Anforderungen an die Versicherung und andere Formen der Sicherstellung (Art. 20);
-
-d.
-
-der Verfahren (Art. 49).
-
-Art. 66
-
-Änderung bisherigen Rechts
+###### Art. 66 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 67
 
-Übergangsbestimmungen
+###### Art. 67 Übergangsbestimmungen
 
-1 Bewilligungen
+<sup>1</sup> Bewilligungen kantonaler Ethikkommissionen für die Durchführung von Forschungsprojekten bleiben bis zum Ablauf der Bewilligungsdauer gültig.
 
-kantonaler Ethikkommissionen für die Durchführung von Forschungsprojekten bleiben bis zum Ablauf der Bewilligungsdauer gültig.
+<sup>2</sup> Liegt für ein Forschungsprojekt, das bei Inkrafttreten dieses Gesetzes bereits durchgeführt wird, keine Bewilligung nach Absatz 1 vor, so ist der zuständigen Ethikkommission innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um die Erteilung einer Bewilligung nach Artikel 45 Absatz 1 Buchstabe a einzureichen.
 
-2 Liegt
+<sup>3</sup> Bewilligungen für die Offenbarung des Berufsgeheimnisses in der medizinischen Forschung bleiben bis zum Ablauf der Bewilligungsdauer gültig. Ist die Bewilligung unbefristet, so ist der zuständigen Ethikkommission innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes ein Gesuch um die Erteilung einer Bewilligung nach Artikel 45 Absatz 1 einzureichen.
 
-für ein Forschungsprojekt, das bei Inkrafttreten dieses Gesetzes bereits
-durchgeführt wird, keine Bewilligung nach Absatz 1 vor, so ist der zuständigen
-Ethikkommission innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes
-ein Gesuch um die Erteilung einer Bewilligung nach Artikel 45 Absatz 1 Buchstabe a einzureichen.
+<sup>4</sup> Der Bundesrat regelt die Registrierung nach Artikel 56 von Forschungsprojekten, die bei Inkrafttreten dieses Gesetzes durchgeführt werden.
 
-3 Bewilligungen für die Offenbarung des Berufsgeheimnisses in der medizinischen
+###### Art. 68 Referendum und Inkrafttreten
 
-Forschung bleiben bis zum Ablauf der Bewilligungsdauer gültig. Ist die Bewilligung
-unbefristet, so ist der zuständigen Ethikkommission innerhalb eines Jahres nach
-Inkrafttreten dieses Gesetzes ein Gesuch um die Erteilung einer Bewilligung nach
-Artikel 45 Absatz 1 einzureichen.
-4 Der Bundesrat regelt die Registrierung nach Artikel 56 von Forschungsprojekten,
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-die bei Inkrafttreten dieses Gesetzes durchgeführt werden.
-9
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-SR 313.0
+Datum des Inkrafttretens: 1. Januar 2014[^11]
 
-21
-
-810.30
-Art. 68
-
-Medizin und Menschenwürde
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 201410
-
-10
-
-22
-
-BRB vom 20. Sept. 2013
-
-Humanforschungsgesetz
-
-810.30
 Anhang
+
 (Art. 66)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…11
 
-11
+…[^12]
 
-Die Änd. können unter AS 2013 3215 konsultiert werden.
-
-23
-
-810.30
-
-24
-
-Medizin und Menschenwürde
+[^1]: SR 101
+[^2]: BBl 2009 8045
+[^3]: SR 810.31
+[^4]: SR 220
+[^5]: Fassung gemäss Anhang Ziff. 17 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^6]: SR 170.32
+[^7]: SR 810.21
+[^8]: SR 235.1
+[^9]: SR 311.0
+[^10]: SR 313.0
+[^11]: BRB vom 20. Sept. 2013
+[^12]: Die Änd. können unter AS 2013 3215 konsultiert werden.
