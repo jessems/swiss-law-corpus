@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109256/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/109263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 661.711.1
 
 Quellensteuerverordnung (QSV)
-vom 28.10.2009 (Stand 01.01.2018)
+vom 28.10.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 125 und 246 Absatz 2 Buchstabe c des Steuergesetzes
@@ -173,29 +173,26 @@ Art. 12
 Beteiligte Steuerbehörden
 1
 Die Gemeinden sind verantwortlich für die Führung des Registers der in der
-Gemeinde quellenbesteuerten Personen. Sie können die Registerführung vertraglich der kantonalen Steuerverwaltung oder einer der Gemeinden Bern, Biel
-oder Thun übertragen. *
+Gemeinde quellenbesteuerten Personen. Sie können die Registerführung vertraglich der kantonalen Steuerverwaltung übertragen. *
 2
 
-Sie bestätigen der kantonalen Steuerverwaltung jeweils Ende August die vorschriftsgemässe Führung ihres Steuerregisters für das vorangehende Kalenderjahr. Sie sind ausserdem verantwortlich dafür, dass neu zugezogene quellenbesteuerte Personen dem zuständigen Ansprechpartner gemäss den Absätzen 3 bis 5 gemeldet werden. *
+Sie bestätigen der kantonalen Steuerverwaltung jeweils Ende August die vorschriftsgemässe Führung ihres Steuerregisters für das vorangehende Kalenderjahr. Sie sind ausserdem verantwortlich dafür, dass neu zugezogene quellenbesteuerte Personen der kantonalen Steuerverwaltung gemeldet werden. *
 3
 
-Die kantonale Steuerverwaltung und die Gemeinden Bern, Biel und Thun sind
-alleinige Ansprechpartnerinnen der Schuldnerinnen und Schuldner der steuerbaren Leistung. Die für die Registerführung relevanten Ereignisse werden elektronisch mutiert. Die registerführenden Gemeinden können sämtliche Mutationen bis zum Ende der Folgewoche formell genehmigen oder ablehnen. Verzichtet die Gemeinde darauf, gilt die Mutation stillschweigend als genehmigt.
+Die kantonale Steuerverwaltung ist alleinige Ansprechpartnerin der Schuldnerinnen und Schuldner der steuerbaren Leistung. Die für die Registerführung relevanten Ereignisse werden elektronisch mutiert. Die registerführenden
+Gemeinden können sämtliche Mutationen bis zum Ende der Folgewoche formell genehmigen oder ablehnen. Verzichtet die Gemeinde darauf, gilt die Mutation stillschweigend als genehmigt. *
 4
 
-Für die Abrechnung der Leistungen an französische Grenzgängerinnen und
-Grenzgänger ist die kantonale Steuerverwaltung zuständig. *
+…*
+
+5
+
+…*
 
 5
 
 661.711.1
 
-5
-
-Die Zuständigkeiten für die Abrechnung der übrigen Leistungen werden von
-der kantonalen Steuerverwaltung und den Gemeinden Bern, Biel und Thun im
-gegenseitigen Einvernehmen festgelegt. *
 6
 
 Die kantonale Steuerverwaltung schafft die Voraussetzungen für einen elektronischen Datenaustausch zwischen den am Verfahren beteiligten Stellen.
@@ -240,17 +237,16 @@ Art. 16
 Die Schuldnerin oder der Schuldner der steuerbaren Leistung ist verpflichtet,
 Abrechnungen über die Quellensteuer sämtlicher quellenbesteuerter Personen
 einzureichen.
-
-661.711.1
-
-6
-
 2
 
 Die Abrechnungen können über das Internetportal des Kantons, das elektronische Lohnmeldeverfahren ELM oder auf Papierformular eingereicht werden. *
 3
 
 …*
+
+661.711.1
+
+6
 
 4
 
@@ -283,13 +279,12 @@ innert zwanzig Tagen nach Ende der Veranstaltung einzureichen. *
 5
 
 Eine Änderung der Abrechnungsperiodizität wird der Schuldnerin oder dem
-Schuldner der steuerbaren Leistung durch die zuständige Ansprechpartnerin
-(Art. 12 Abs. 3 bis 5) mitgeteilt und von dieser überwacht. *
+Schuldner der steuerbaren Leistung durch die kantonale Steuerverwaltung mitgeteilt und von dieser überwacht. *
 6
 
 Wenn Schuldnerinnen und Schuldner der steuerbaren Leistung ihren Pflichten
 nicht oder nur verspätet nachkommen, kann die Abrechnungsperiodizität von
-den zuständigen Ansprechpartnerinnen neu festgelegt werden.
+der kantonalen Steuerverwaltung neu festgelegt werden. *
 7
 
 Die Abrechnung über die Quellensteuer auf Kapitalleistungen (Art. 11 Abs. 2)
@@ -537,6 +532,13 @@ Beschluss
 13.12.2017
 13.12.2017
 13.12.2017
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 
 Inkrafttreten
 01.01.2010
@@ -572,6 +574,13 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -607,6 +616,13 @@ Art. A1-1
 Art. 17 Abs. 7
 Art. 18 Abs. 3
 Art. 19a Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 17 Abs. 5
+Art. 17 Abs. 6
 
 Änderung
 Erstfassung
@@ -640,6 +656,13 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 
@@ -677,6 +700,13 @@ BAG-Fundstelle
 17-072
 17-072
 17-072
+18-068
+18-068
+18-068
+18-068
+18-068
+18-068
+18-068
 
 661.711.1
 
@@ -695,8 +725,13 @@ Art. 7
 Art. 8
 Art. 8 Abs. 4
 Art. 12 Abs. 1
+Art. 12 Abs. 1
 Art. 12 Abs. 2
+Art. 12 Abs. 2
+Art. 12 Abs. 3
 Art. 12 Abs. 4
+Art. 12 Abs. 4
+Art. 12 Abs. 5
 Art. 12 Abs. 5
 Art. 16 Abs. 2
 Art. 16 Abs. 3
@@ -705,6 +740,8 @@ Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 17 Abs. 5
+Art. 17 Abs. 5
+Art. 17 Abs. 6
 Art. 17 Abs. 7
 Art. 17 Abs. 7
 Art. 18 Abs. 3
@@ -730,9 +767,14 @@ Beschluss
 18.09.2013
 26.10.2011
 18.09.2013
+19.09.2018
 18.09.2013
+19.09.2018
+19.09.2018
 18.09.2013
+19.09.2018
 18.09.2013
+19.09.2018
 18.09.2013
 18.09.2013
 26.10.2011
@@ -740,6 +782,8 @@ Beschluss
 18.09.2013
 26.10.2011
 18.09.2013
+19.09.2018
+19.09.2018
 18.09.2013
 13.12.2017
 18.09.2013
@@ -765,9 +809,14 @@ Inkrafttreten
 01.01.2014
 01.01.2012
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2012
@@ -775,6 +824,8 @@ Inkrafttreten
 01.01.2014
 01.01.2012
 01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2018
 01.01.2015
@@ -804,7 +855,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -835,9 +893,14 @@ BAG-Fundstelle
 13-74
 11-124
 13-74
+18-068
 13-74
+18-068
+18-068
 13-74
+18-068
 13-74
+18-068
 13-74
 13-74
 11-124
@@ -845,6 +908,8 @@ BAG-Fundstelle
 13-74
 11-124
 13-74
+18-068
+18-068
 13-74
 17-072
 13-74
