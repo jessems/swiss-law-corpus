@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "452.010"
 title: "Einführungsverordnung zum Tierschutzgesetz"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/3521/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1057"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Einführungsverordnung zum
 Tierschutzgesetz *
 (EV TSchG)
-vom 19. November 1984 (Stand 1. Dezember 2014)
+vom 19. November 1984 (Stand 1. Januar 2020)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 42 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG) und Art. 27 Abs. 1 der Kantonsverfassung vom
 24. Wintermonat 1872, *
@@ -219,21 +219,10 @@ zu besuchen und bei der Durchführung von Versuchen beizuwohnen. Dieses Recht st
 
 Die daraus entstehenden Kosten werden dem Verursacher überbunden.
 
-IV. Gebühren
+IV. … *
 Art. 12 *
 
-Gebühren
-
-Die Gebühr für die Erteilung von Bewilligungen im Sinne von Art. 2 Abs. 2
-dieser Verordnung sowie für die Vornahme von Kontrollen und andere Verrichtungen in Ausführung der Tierschutzgesetzgebung beträgt Fr. 20.-- bis
-Fr. 500.--.
-1
-
-4
-
-Kanton Appenzell Innerrhoden
-
-452.010
+…
 
 V. Strafverfolgung
 Art. 13
@@ -246,17 +235,23 @@ obliegt, nach den Bestimmungen der kantonalen Strafprozessordnung.
 
 Art. 14 *
 
+4
+
 …
+
+Kanton Appenzell Innerrhoden
+
+452.010
 
 VI. Schlussbestimmung
 Art. 15
 
 Inkrafttreten
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der Genehmigung durch den Bundesrat in Kraft.1)
+Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der Genehmigung durch den Bundesrat in Kraft.2)
 1
 
-1)
+2)
 
 Vom Bundesrat genehmigt am 22. Februar 1985.
 
@@ -407,6 +402,26 @@ geändert
 
 -
 
+24.06.2019
+
+01.01.2020
+
+Titel IV.
+
+aufgehoben
+
+2019-19
+
+24.06.2019
+
+01.01.2020
+
+Art. 12
+
+aufgehoben
+
+2019-19
+
 6
 
 452.010
@@ -534,6 +549,16 @@ geändert
 
 -
 
+Titel IV.
+
+24.06.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-19
+
 Art. 12
 
 23.10.2006
@@ -543,6 +568,16 @@ Art. 12
 geändert
 
 -
+
+Art. 12
+
+24.06.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-19
 
 Art. 14
 
