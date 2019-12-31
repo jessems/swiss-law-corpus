@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/1806/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/2844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Krankenversicherung
 
 (EG-KVG)
 
-vom 09.11.1995 (Stand 01.01.2015)
+vom 09.11.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -231,9 +231,9 @@ als Gesetz:[^3]
 <sup>1</sup> Für die Prämienverbilligung werden eingesetzt:
 
 - a) die Beiträge des Bundes;
-- b) ein vom Kantonsrat mit dem Voranschlag festgelegter Kantonsbeitrag.
+- b)\* ein vom Kantonsrat mit dem Budget festgelegter Kantonsbeitrag.
 
-<sup>2</sup> Bundes- und Kantonsbeitrag einschliesslich der Vergütungen des Kantons an die politischen Gemeinden für Prämien und Verzugszinsen nach Art. 14<sup>bis</sup> dieses Erlasses betragen im Jahr 2008 zusammen wenigstens 152 und höchstens 162 Mio. Franken. Diese Grenzwerte verändern sich in den folgenden Jahren im gleichen prozentualen Umfang, wie sich der Bundesbeitrag gegenüber dem jeweiligen Vorjahr verändert.
+<sup>2</sup> Der Kantonsbeitrag beträgt wenigstens 45,4 und höchstens 54,6 Prozent der Beiträge des Bundes.\*
 
 <sup>3</sup> Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel zum oberen und unteren Grenzwert hinzugezählt. Überschreitungen des oberen Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel vom oberen und unteren Grenzwert abgezogen.
 
@@ -295,11 +295,15 @@ als Gesetz:[^3]
 
 <sup>3</sup> Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeiträge nach bisherigem Recht.
 
+###### Art. 21a\* c) des VIII. Nachtrags vom 17. November 2019[^23]
+
+<sup>1</sup> Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor Vollzugsbeginn des VIII. Nachtrags vom 17. November 2019[^24] nach Massgabe des bisherigen Rechts eingetreten sind.
+
 ###### Art. 22 Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^23]
+**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^25]
 
 II.
 
@@ -341,6 +345,8 @@ nGS 43–131
 | Art. 13, Abs. 2 | aufgehoben | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 14 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 14 | geändert | 45–49 | 20.04.2010 | *keine Angabe* |
+| Art. 14, Abs. 1, b) | geändert | 2019-092 | 17.11.2019 | 01.01.2020 |
+| Art. 14, Abs. 2 | geändert | 2019-092 | 17.11.2019 | 01.01.2020 |
 | Art. 14a | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
 | Art. 14<sup>bis</sup> | eingefügt | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 14<sup>bis</sup> | aufgehoben | 47–90 | 26.06.2012 | 01.01.2012 |
@@ -351,6 +357,7 @@ nGS 43–131
 | Art. 16<sup>ter</sup> | eingefügt | 43–130 | 29.07.2008 | *keine Angabe* |
 | Art. 20 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
 | Art. 21 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
+| Art. 21a | eingefügt | 2019-092 | 17.11.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -396,6 +403,9 @@ nGS 43–131
 | 18.11.2014 | 01.01.2015 | Art. 11<sup>bis</sup> | eingefügt | 2015-012 |
 | 18.11.2014 | 01.01.2015 | Art. 13, Abs. 1 | geändert | 2015-012 |
 | 18.11.2014 | 01.01.2015 | Art. 13, Abs. 2 | aufgehoben | 2015-012 |
+| 17.11.2019 | 01.01.2020 | Art. 14, Abs. 1, b) | geändert | 2019-092 |
+| 17.11.2019 | 01.01.2020 | Art. 14, Abs. 2 | geändert | 2019-092 |
+| 17.11.2019 | 01.01.2020 | Art. 21a | eingefügt | 2019-092 |
 
 [^1]: ABl 1995, 1511.
 [^2]: eidgKVG und eidgenössische Vollzugserlasse dazu.
@@ -419,4 +429,6 @@ nGS 43–131
 [^20]: nGS 26–130 (sGS 331.11).
 [^21]: sGS 311.1.
 [^22]: sGS 381.1.
-[^23]: nGS 47–90.
+[^23]: nGS 2019-092.
+[^24]: nGS 2019-092.
+[^25]: nGS 47–90.
