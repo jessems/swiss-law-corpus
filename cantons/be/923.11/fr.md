@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.11"
 title: "Fischereigesetz"
 lang: "fr"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/100216/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/100222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19558"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la pêche (LPê)
-du 21.06.1995 (état au 01.11.2009)
+du 21.06.1995 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 22, 2e alinéa de la loi fédérale du 21 juin 1991 sur la pêche 1), l'article
@@ -37,12 +37,10 @@ c
 d
 e
 
-de préserver ou d'accroître la diversité naturelle et l'abondance des
-espèces indigènes de poissons, d'écrevisses, d'organismes leur servant
-de pâture ainsi que de protéger, d'améliorer ou, si possible, de
-reconstituer leurs biotopes;
-de protéger les espèces et les races de poissons et d'écrevisses
-menacées, ainsi que leurs biotopes;
+de préserver ou d'accroître la diversité naturelle et l'abondance des espèces indigènes de poissons, d'écrevisses, d'organismes leur servant de
+pâture ainsi que de protéger, d'améliorer ou, si possible, de reconstituer
+leurs biotopes;
+de protéger les espèces et les races de poissons et d'écrevisses menacées, ainsi que leurs biotopes;
 d'assurer l'exploitation à long terme des peuplements de poissons et
 d'écrevisses;
 de réglementer la régale de la pêche du canton, et
@@ -71,19 +69,15 @@ RSB 101.1
 
 2
 
-Les installations de pisciculture et les eaux privées aménagées
-artificiellement, dans lesquelles les poissons et les écrevisses vivant en eau
-libre ne peuvent pas pénétrer naturellement, sont soumises uniquement aux
-dispositions relatives aux espèces, races et variétés étrangères.
+Les installations de pisciculture et les eaux privées aménagées artificiellement, dans lesquelles les poissons et les écrevisses vivant en eau libre ne
+peuvent pas pénétrer naturellement, sont soumises uniquement aux dispositions relatives aux espèces, races et variétés étrangères.
 3
 
-Les installations de pisciculture sont en outre soumises aux dispositions
-relatives aux interventions techniques.
+Les installations de pisciculture sont en outre soumises aux dispositions relatives aux interventions techniques.
 Art. 3
 Définitions
 1
-Les cyclostomes sont des poissons au sens de la présente loi et de ses
-dispositions d'exécution.
+Les cyclostomes sont des poissons au sens de la présente loi et de ses dispositions d'exécution.
 2
 
 Est réputée pratiquer la pêche professionnelle toute personne qui exerce la
@@ -91,13 +85,11 @@ pêche comme profession principale ou accessoire, en se servant avant tout de
 filets, de sennes et de nasses.
 3
 
-Est réputée pratiquer la pêche à la ligne toute personne qui pêche pour
-occuper ses loisirs et pour se délasser, et n'utilise en général que des lignes.
+Est réputée pratiquer la pêche à la ligne toute personne qui pêche pour occuper ses loisirs et pour se délasser, et n'utilise en général que des lignes.
 4
 
 Est réputée pratiquer la pisciculture toute personne qui exploite à titre lucratif
-des installations d'élevage pour la production de poissons et d'écrevisses
-destinés à la consommation ou au repeuplement des eaux libres.
+des installations d'élevage pour la production de poissons et d'écrevisses destinés à la consommation ou au repeuplement des eaux libres.
 5
 
 Sont réputées eaux de droit régalien toutes les eaux pour lesquelles il n'est
@@ -121,10 +113,9 @@ pêche.
 2.1 Principe
 Art. 5
 1
-Le canton veille à préserver la diversité naturelle des espèces et des
-peuplements indigènes de poissons, d'écrevisses et des organismes leur
-servant de pâture, et à maintenir l'exploitation des peuplements à long terme,
-et à cet effet il
+Le canton veille à préserver la diversité naturelle des espèces et des peuplements indigènes de poissons, d'écrevisses et des organismes leur servant de
+pâture, et à maintenir l'exploitation des peuplements à long terme, et à cet effet
+il
 a
 b
 c
@@ -149,8 +140,7 @@ Préservation des espèces et des races
 1
 Le service compétent de la Direction de l'économie publique peut édicter des
 limitations de capture ou d'exploitation et des interdictions de pêcher, aux fins
-de protéger les tronçons de cours d'eau dans lesquels les poissons et les
-écrevisses ont un statut de menace de 1 à 3.
+de protéger les tronçons de cours d'eau dans lesquels les poissons et les écrevisses ont un statut de menace de 1 à 3.
 2
 
 Si la mesure de protection nécessite l'intégration de parcelles de terrain,
@@ -159,8 +149,7 @@ la protection de la nature.
 Art. 7
 Amélioration et reconstitution de biotopes
 1
-Le canton peut soutenir les efforts de l'organe assujetti à l'obligation
-d'aménager les eaux pour améliorer et reconstituer localement des biotopes,
+Le canton peut soutenir les efforts de l'organe assujetti à l'obligation d'aménager les eaux pour améliorer et reconstituer localement des biotopes,
 a
 b
 c
@@ -169,9 +158,8 @@ si un avantage piscicole considérable en résulte;
 si une zone de frai est créée ou mise en valeur ou
 si la diversité des espèces est augmentée.
 2
-Les mesures sont planifiées et réalisées en collaboration avec le service
-compétent de la Direction de l'économie publique et le service cantonal
-compétent dans le domaine de l'aménagement des eaux.
+Les mesures sont planifiées et réalisées en collaboration avec le service compétent de la Direction de l'économie publique et le service cantonal compétent
+dans le domaine de l'aménagement des eaux.
 
 923.11
 
@@ -179,8 +167,7 @@ compétent dans le domaine de l'aménagement des eaux.
 
 3
 
-La procédure est régie par la loi du 14 février 1989 sur l'entretien et sur
-l'aménagement des eaux1) (loi sur l'aménagement des eaux, LAE).
+La procédure est régie par la loi du 14 février 1989 sur l'entretien et sur l'aménagement des eaux1) (loi sur l'aménagement des eaux, LAE).
 Art. 8
 
 Interventions techniques
@@ -221,13 +208,11 @@ Art. 10
 Mesures d'assainissement
 1
 Pour les installations hydrauliques existantes dont la reconstruction exigerait
-une concession, l'autorité de concession peut ordonner des mesures selon
-l'article 9, 1er alinéa de la loi fédérale sur la pêche3).
+une concession, l'autorité de concession peut ordonner des mesures selon l'article 9, 1er alinéa de la loi fédérale sur la pêche3).
 2
 
 Des mesures ne peuvent être ordonnées que si elles sont économiquement
-supportables par les personnes concernées, après l'octroi d'éventuelles
-indemnités.
+supportables par les personnes concernées, après l'octroi d'éventuelles indemnités.
 
 1)
 2)
@@ -244,16 +229,13 @@ RS 923.0
 Art. 11
 Réalisation
 1
-Le service compétent de la Direction de l'économie publique suit la
-planification et la réalisation des mesures en matière de pêche ayant trait à des
-interventions techniques et à des mesures d'assainissement.
+Le service compétent de la Direction de l'économie publique suit la planification et la réalisation des mesures en matière de pêche ayant trait à des interventions techniques et à des mesures d'assainissement.
 Art. 12
 Exécution par substitution
 1
 Lorsque les mesures édictées pour assainir des installations existantes ne
-sont pas réalisées ou que les charges liées à l'autorisation d'interventions
-techniques ne sont pas respectées, le service compétent du canton ordonne
-une exécution par substitution, aux frais des personnes soumises à l'obligation.
+sont pas réalisées ou que les charges liées à l'autorisation d'interventions techniques ne sont pas respectées, le service compétent du canton ordonne une
+exécution par substitution, aux frais des personnes soumises à l'obligation.
 Art. 13
 Protection contre des perturbations
 1
@@ -283,8 +265,7 @@ concernés.
 Art. 15
 Principe
 1
-L'exploitation des eaux est organisée de façon à assurer la reproduction
-naturelle des poissons et des écrevisses d'une part, et, d'autre part, à maintenir
+L'exploitation des eaux est organisée de façon à assurer la reproduction naturelle des poissons et des écrevisses d'une part, et, d'autre part, à maintenir
 l'exploitation des peuplements à long terme.
 2
 
@@ -316,9 +297,8 @@ Le droit de pêcher peut être limité à certaines périodes de la journée, ai
 qu'à certains jours ouvrables et certains jours fériés.
 2
 
-Pour de justes motifs, le service compétent de la Direction de l’économie
-publique peut édicter des interdictions locales de pêcher ou d’autres
-restrictions moins importantes. *
+Pour de justes motifs, le service compétent de la Direction de l’économie publique peut édicter des interdictions locales de pêcher ou d’autres restrictions
+moins importantes. *
 3
 
 Des limitations du nombre de captures pour la pêche à la ligne peuvent être
@@ -326,16 +306,13 @@ fixées pour certaines espèces de poissons ou d'écrevisses.
 Art. 18
 Devoir de précaution
 1
-Les poissons et les écrevisses ne doivent pas subir inutilement de
-souffrances, blessures, ou autres préjudices lors de la capture, du transport ou
-de la détention.
+Les poissons et les écrevisses ne doivent pas subir inutilement de souffrances, blessures, ou autres préjudices lors de la capture, du transport ou de
+la détention.
 Art. 19
 
-Poissons géniteurs, poissons servant d'appâts, organismes
-servant de pâture
+Poissons géniteurs, poissons servant d'appâts, organismes servant de pâture
 1
-La capture de poissons géniteurs nécessite une autorisation du service
-compétent de la Direction de l'économie publique.
+La capture de poissons géniteurs nécessite une autorisation du service compétent de la Direction de l'économie publique.
 2
 
 La capture de poissons servant d'appâts et d'organismes servant de pâture
@@ -347,8 +324,7 @@ Il est permis de pénétrer dans le lit du cours d'eau, d'aller et de stationner
 les rives pour exercer la pêche.
 2
 
-Il est interdit de pénétrer dans les terrains clôturés, les cours ainsi que les
-jardins et les vignobles sans le consentement du ou de la propriétaire.
+Il est interdit de pénétrer dans les terrains clôturés, les cours ainsi que les jar dins et les vignobles sans le consentement du ou de la propriétaire.
 3
 
 Les prétentions en dommages-intérêts sont régies par les dispositions du
@@ -363,8 +339,7 @@ Nouvelles constructions, interdictions d'accès
 1
 Une autorisation du service compétent de la Direction de l'économie publique
 est nécessaire pour établir des constructions, des installations et des clôtures
-entravant ou empêchant le passage sur les rives des cours d'eau de droit
-régalien.
+entravant ou empêchant le passage sur les rives des cours d'eau de droit régalien.
 2
 
 Si le projet requiert d'autres autorisations, la compétence et la procédure sont
@@ -372,8 +347,7 @@ régies par les prescriptions de la loi de coordination 1).
 3
 
 Toute interdiction d'accès limitant le droit de passage sur les rives ne peut
-être édictée qu'avec l'accord du service compétent de la Direction de
-l'économie publique.
+être édictée qu'avec l'accord du service compétent de la Direction de l'économie publique.
 Art. 22
 Concours de pêche
 1
@@ -390,8 +364,7 @@ Captures particulières
 1
 Le service compétent de la Direction de l'économie publique peut autoriser,
 organiser ou ordonner des captures particulières dans l'intérêt de l'exploitation
-et de la préservation de la diversité des espèces et des peuplements,
-notamment pour
+et de la préservation de la diversité des espèces et des peuplements, notamment pour
 a
 b
 c
@@ -411,8 +384,7 @@ la régulation des peuplements,
 la pêche avant des interventions techniques dans les eaux,
 la collecte de données,
 l'enseignement ou la recherche scientifique,
-l'élimination des poissons et des écrevisses étrangers au pays ou à la
-région, et
+l'élimination des poissons et des écrevisses étrangers au pays ou à la région, et
 pour remédier à des événements soudains tels qu'empoisonnements de
 poissons, assèchements ou crues.
 RSB 724.1
@@ -435,9 +407,8 @@ Art. 26
 Recours à des tiers
 1
 Le service compétent de la Direction de l'économie publique peut recourir,
-avec leur accord, aux personnes qui pratiquent la pêche professionnelle, aux
-titulaires de droits de pêche privés, et aux fermiers et fermières, s'il s'agit
-d'eaux affermées, pour réaliser des mesures de protection.
+avec leur accord, aux personnes qui pratiquent la pêche professionnelle, aux titulaires de droits de pêche privés, et aux fermiers et fermières, s'il s'agit d'eaux
+affermées, pour réaliser des mesures de protection.
 
 2.5 Collecte de données
 Art. 27
@@ -446,22 +417,19 @@ Quiconque exerce la pêche aux poissons ou aux écrevisses peut être tenu
 d'établir et d'envoyer une statistique des captures.
 2
 
-Le service compétent de la Direction de l'économie publique dépouille les
-résultats et collecte lui-même ou fait collecter par des tiers d'autres données
-concernant les poissons, les écrevisses et les organismes leur servant de
-pâture, ainsi que leurs biotopes.
+Le service compétent de la Direction de l'économie publique dépouille les résultats et collecte lui-même ou fait collecter par des tiers d'autres données
+concernant les poissons, les écrevisses et les organismes leur servant de pâture, ainsi que leurs biotopes.
 3
 
 Il peut exiger d'autres données, notamment une statistique des mesures de
 repeuplement.
 
-3 Régale de la pêche
+3 Régale de la pêche et contribution aux mesures de protection *
 Art. 28
 Principe
 1
-Le droit de la pêche, notamment la compétence de protéger, le droit de
-capturer ou d'exploiter les poissons, les écrevisses et les organismes leur
-servant de pâture, appartient au canton.
+Le droit de la pêche, notamment la compétence de protéger, le droit de capturer ou d'exploiter les poissons, les écrevisses et les organismes leur servant de
+pâture, appartient au canton.
 2
 
 Le canton exerce ce droit par affermage et par l'octroi de patentes, dans la
@@ -509,8 +477,7 @@ patentes annuelles. *
 Art. 32 *
 3. Remise de la patente
 1
-Le service compétent de la Direction de l’économie publique délivre les
-patentes.
+Le service compétent de la Direction de l’économie publique délivre les patentes.
 Art. 33
 4. Devoirs des titulaires de patente
 1
@@ -519,18 +486,21 @@ d'avoir avec eux la patente de pêche, la statistique de la pêche et les autres
 pièces de légitimation requises et de les présenter aux organes de surveillance
 qui les leur demandent. *
 Art. 34
-5. Adolescents
+5. Adolescents, personnes en formation *
 1
-Les adolescents reçoivent leur dernière patente d'adolescent pour l'année
-civile de leur 16e anniversaire.
+Les adolescents reçoivent leur dernière patente d'adolescent pour l'année civile de leur 16e anniversaire.
 2
 
 Les titulaires d'une patente d'adolescent, âgés de moins de dix ans, ne
 peuvent exercer la pêche qu'en étant accompagnés d'une personne de plus de
 16 ans et elle-même titulaire d'une patente.
 3
+4
 
 Cette limitation n'est pas applicable à l'exercice de la pêche libre à la ligne.
+
+Une patente de personne en formation est attribuée aux personnes en formation à partir de l'année civile de leur 17 e anniversaire et jusqu'à la fin de l'année
+civile de leur 25e anniversaire. *
 
 923.11
 
@@ -543,23 +513,18 @@ Le service compétent de la Direction de l'économie publique désigne les eaux
 qui peuvent être affermées.
 2
 
-Le contrat d'affermage est en général conclu avec la personne ou la
-collectivité offrant la meilleure garantie d'une pêche exercée avec compétence
-et dans les règles, ainsi que d'une exploitation et d'un entretien appropriés des
-eaux.
+Le contrat d'affermage est en général conclu avec la personne ou la collectivité offrant la meilleure garantie d'une pêche exercée avec compétence et dans
+les règles, ainsi que d'une exploitation et d'un entretien appropriés des eaux.
 3
 
-Il n'existe aucun droit à la conclusion ou à la prolongation d'un contrat
-d'affermage.
+Il n'existe aucun droit à la conclusion ou à la prolongation d'un contrat d'affermage.
 4
 
-L'adjudication et le rejet de la demande sont prononcés sous forme de
-décision.
+L'adjudication et le rejet de la demande sont prononcés sous forme de décision.
 Art. 36 *
 Information
 1
-Les dispositions en vigueur sur la pêche sont rendues accessibles aux
-personnes qui achètent une patente ou concluent un contrat d’affermage.
+Les dispositions en vigueur sur la pêche sont rendues accessibles aux personnes qui achètent une patente ou concluent un contrat d’affermage.
 Art. 37
 
 Emoluments régaliens
@@ -568,7 +533,7 @@ Emoluments régaliens
 Le canton perçoit des émoluments régaliens sur les patentes qu'il délivre.
 2
 
-Les adolescents bénéficient d'un tarif réduit.
+Les adolescents et les personnes en formation bénéficient d'un tarif réduit. *
 
 3
 
@@ -577,27 +542,22 @@ Seuls des émoluments administratifs sont perçus sur les patentes collectives.
 Art. 38
 2. Patente de pêche à la ligne
 1
-Les émoluments de patentes de pêche à la ligne varient en fonction de la
-durée de validité et sont fixés comme suit: *
-a
-b
+Les émoluments de patentes de pêche à la ligne varient en fonction de la durée de validité et sont fixés comme suit: *
+a*
+b*
 
 une année civile:
-CHF 200
+CHF 250
 une année civile (y compris la capture de poissons servant d’appâts): CHF
-225
-c
-30 jours:
-CHF 150
-d
-sept jours:
+280
+c * 30 jours:
+CHF 180
+d * sept jours:
+CHF 100
+e * un jour:
+CHF 32
+f * une patente d’invité durant une année civile:
 CHF 85
-e
-un jour:
-CHF 28
-f
-une patente d’invité durant une année civile:
-CHF 70
 2
 Les personnes qui ne sont pas domiciliées dans le canton paient le double
 des émoluments pour les patentes de pêche à la ligne selon le 1 er alinéa,
@@ -611,33 +571,49 @@ lettres a à c. *
 
 Les émoluments de patentes d’adolescent sont fixés comme suit pour tous
 les candidats et candidates: *
+a*
+b*
+
+une année civile:
+CHF 72
+une année civile (y compris la capture de poissons servant d’appâts): CHF
+96
+c * 30 jours:
+CHF 48
+d * sept jours:
+CHF 34
+e * un jour:
+CHF 20
+3a
+Les émoluments de patentes de personne en formation sont fixés comme
+suit pour tous les candidats et candidates: *
 a
 b
 
 une année civile:
-CHF 60
-une année civile (y compris la capture de poissons servant d’appâts): CHF
-80
+CHF 125
+une année civile (y compris la capture de poissons servant d'appâts):
+CHF 140
 c
 30 jours:
-CHF 40
+CHF 90
 d
 sept jours:
-CHF 28
+CHF 50
 e
 un jour:
-CHF 17
+CHF 26
+f
+une patente d'invité durant une année civile:
+CHF 85
 4
-Des patentes gratuites peuvent être remises pour des motifs particuliers,
-notamment pour des organes de surveillance de la pêche et à des fins de
-promotion. *
+Des patentes gratuites peuvent être remises pour des motifs particuliers, notamment pour des organes de surveillance de la pêche et à des fins de promotion. *
 Art. 39
 3. Clause de réciprocité
 1
 Les personnes domiciliées dans un autre canton paient le tarif simple si le
 canton concerné admet en principe tous les pêcheurs sans distinction dans les
-eaux qui se prêtent à la pêche et qu'il applique la réciprocité en matière
-d'émoluments.
+eaux qui se prêtent à la pêche et qu'il applique la réciprocité en matière d'émoluments.
 2
 
 Le Conseil-exécutif peut désigner par voie d'ordonnance d'autres collectivités
@@ -659,8 +635,12 @@ CHF 675
 Art. 41
 5. Adaptation au renchérissement
 1
-Le Conseil-exécutif adapte périodiquement le tarif des émoluments au
-renchérissement.
+Le Conseil-exécutif adapte périodiquement le tarif des émoluments au renchérissement.
+
+923.11
+
+12
+
 Art. 42
 6. Restitution
 1
@@ -671,11 +651,18 @@ Art. 43
 1
 Cinq pour cent au moins des recettes d'émoluments sont utilisés pour des
 mesures de régénération et d'exploitation prises par des tiers.
+Art. 43a * Travaux de protection et contribution aux mesures de protection
+1
+A l’acquisition d’une patente annuelle de pêche à la ligne au sens de l’article
+38, alinéa 1, lettres a et b, la preuve doit être apportée que des travaux de protection ont été effectués.
+2
 
-923.11
+Lorsque cette preuve ne peut être apportée, une contribution aux mesures de
+protection doit être acquittée en sus de l'émolument régalien.
+3
 
-12
-
+Le montant de la contribution annuelle aux mesures de protection est compris
+entre 20 et 100 francs.
 Art. 44
 
 Droits de pêche privés
@@ -688,9 +675,8 @@ Le canton peut acquérir ces droits de gré à gré.
 
 3
 
-Conformément à la législation sur l'expropriation, le Conseil-exécutif peut
-exproprier des droits de pêche privés dans les eaux soumises à patente
-lorsqu'il existe un intérêt public prépondérant.
+Conformément à la législation sur l'expropriation, le Conseil-exécutif peut exproprier des droits de pêche privés dans les eaux soumises à patente lorsqu'il
+existe un intérêt public prépondérant.
 Art. 45
 2. Droit de préemption
 1
@@ -701,7 +687,15 @@ L'aliénation de droits de pêche privés doit être notifiée au service compé
 de la Direction de l'économie publique.
 3
 
+1)
+
 Pour le surplus, les prescriptions du Code civil suisse1) sont applicables.
+
+RS 210
+
+13
+
+923.11
 
 4 Encouragement de la pêche
 Art. 46
@@ -718,9 +712,8 @@ entravent ou empêchent la migration des poissons, si ces mesures ne
 sont économiquement pas supportables sans indemnités,
 les frais de l'organe assujetti à l'obligation d'aménager les eaux qui prend
 des mesures visant à améliorer les conditions de vie des poissons, des
-écrevisses et des organismes leur servant de pâture, ainsi qu'à
-reconstituer localement des biotopes détruits, pour autant que ces
-mesures soient uniquement d'un intérêt piscicole,
+écrevisses et des organismes leur servant de pâture, ainsi qu'à reconstituer localement des biotopes détruits, pour autant que ces mesures soient
+uniquement d'un intérêt piscicole,
 des activités en rapport avec la délivrance de patentes de pêche à la ligne
 ainsi qu’avec la saisie et l’analyse de la statistique de la pêche.
 
@@ -735,28 +728,18 @@ de la Direction de l'économie publique.
 Il peut en outre octroyer des aides financières allant jusqu'à 50 pour cent des
 frais pour
 a
-1)
-
-des travaux de recherche,
-RS 210
-
-13
-
-923.11
-
 b
 c
 d
+e
 
+des travaux de recherche,
 l'information du public concernant la flore et la faune aquatiques,
 la formation des jeunes pêcheurs et pêcheuses,
-les mesures destinées à soutenir l'écoulement des poissons et des
-écrevisses indigènes et
+les mesures destinées à soutenir l'écoulement des poissons et des écrevisses indigènes et
 d'autres efforts d'utilité publique consentis par la pêche professionnelle
 ainsi que par des particuliers et des collectivités défendant les intérêts de
 la pêche.
-
-e
 
 Art. 48
 Dispositions annexes
@@ -769,11 +752,14 @@ Le service compétent de la Direction de l'économie publique refuse de verser
 des subventions promises ou exige le remboursement partiel ou intégral de
 subventions versées, si le ou la bénéficiaire ne respecte pas les conditions et
 les charges qui y sont liées.
+
+923.11
+
+14
+
 2
 
-Il peut agir de même si les prestations attendues de la part du ou de la
-bénéficiaire des subventions ne sont fournies que partiellement ou en dehors
-des délais impartis.
+Il peut agir de même si les prestations attendues de la part du ou de la bénéficiaire des subventions ne sont fournies que partiellement ou en dehors des délais impartis.
 Art. 50
 Information
 1
@@ -786,9 +772,7 @@ Il coordonne cette information avec celle de tiers.
 Art. 51
 Installations de pisciculture
 1
-Le canton soutient l'exploitation piscicole en érigeant et exploitant des
-installations d'incubation et d'élevage de poissons et d'écrevisses de
-repeuplement.
+Le canton soutient l'exploitation piscicole en érigeant et exploitant des installations d'incubation et d'élevage de poissons et d'écrevisses de repeuplement.
 2
 
 Ces installations servent en outre à l'information et fonctionnent comme
@@ -803,11 +787,6 @@ a*
 
 les gardes-pêche cantonaux et les surveillants et surveillantes volontaires
 de la pêche et, de manière subsidiaire,
-
-923.11
-
-14
-
 b * les autres organes de police du canton et des communes.
 c* …
 d* …
@@ -827,8 +806,15 @@ poursuite pénale.
 
 Dans la mesure où l'accomplissement de leurs tâches l'exige, les organes
 cantonaux de surveillance et les experts mandatés par eux disposent d'un droit
-d'accès aux terrains et installations et du droit de mener et d'ordonner des
-enquêtes dans toutes les eaux.
+d'accès aux terrains et installations et du droit de mener et d'ordonner des enquêtes dans toutes les eaux.
+1)
+
+Ancien alinéa 2
+
+15
+
+923.11
+
 Art. 54
 Garde-pêche
 1
@@ -863,20 +849,12 @@ pêche professionnelle sont équitablement représentées dans la commission.
 
 Les autorités chargées de l'exécution de la législation sur la pêche participent
 aux séances de la commission avec voix consultative.
-1)
-
-Ancien alinéa 2
-
-15
-
-923.11
 
 6 Effets préjudiciables
 Art. 56
 Calcul du dommage
 1
-Les dispositions sur la responsabilité civile contenues dans la législation
-fédérale sont applicables.
+Les dispositions sur la responsabilité civile contenues dans la législation fédérale sont applicables.
 2
 
 a
@@ -884,8 +862,7 @@ b
 c
 
 Le calcul du dommage tient compte en particulier
-de la diminution de la capacité du rendement piscicole des eaux
-affectées,
+de la diminution de la capacité du rendement piscicole des eaux affectées,
 des dépenses à engager pour rétablir l'état d'origine, et
 des inconvénients occasionnés par le dommage.
 
@@ -896,6 +873,11 @@ Les coûts des mesures préventives que les autorités ou les tiers compétents
 prennent pour éviter un effet préjudiciable imminent, ainsi que pour le constater
 et l'éliminer, peuvent être mis à la charge de la personne qui serait responsable
 à l'apparition du dommage.
+
+923.11
+
+16
+
 Art. 58
 Droit découlant du contrat d'affermage
 1
@@ -922,41 +904,40 @@ Sera punie de l'amende jusqu'à 20'000 francs toute personne qui *
 a
 b
 c
+d
+
+e
+f*
+g
+h
 
 aura exercé la pêche sans autorisation;
 aura fait sans autorisation un acte nécessitant une autorisation, ou aura
 enfreint une autorisation;
 aura commis un acte entraînant un dommage durable pour les poissons,
 les écrevisses ou les organismes leur servant de pâture;
-
-923.11
-
-16
-
-d
-
 n'aura pas observé les prescriptions concernant les zones et les périodes
 de protection, les limitations de capture et d'exploitation, les interdictions
 de pêcher, les devoirs de précaution, les engins de pêche et accessoires,
 les modes de capture, les longueurs minimales, la pêche des poissons
-géniteurs, la pêche des poissons servant d'appâts et des organismes
-servant de pâture, les concours de pêche, ainsi que les prescriptions de
-protection et d'exploitation;
-e
+géniteurs, la pêche des poissons servant d'appâts et des organismes servant de pâture, les concours de pêche, ainsi que les prescriptions de protection et d'exploitation;
 aura entravé ou empêché, sans l'autorisation du service compétent de la
 Direction de l'économie publique, le passage sur les rives soumises au
 droit de pêche cantonal;
-f * n’aura pas respecté l’obligation d’établir et d’envoyer la statistique de la
+n’aura pas respecté l’obligation d’établir et d’envoyer la statistique de la
 pêche ou qui possède plus qu’un exemplaire de statistique de la pêche
 quant à sa patente;
-g
-n'aura pas respecté les prescriptions limitant la pratique d'activités
-sportives;
-h
+n'aura pas respecté les prescriptions limitant la pratique d'activités sportives;
 ne se sera pas conformée à une ordonnance exécutoire à elle adressée
 qui faisait référence aux prescriptions pénales du présent article, ou
-i * aura fourni des indications fausses ou trompeuses lors de l’achat de
-patentes.
+
+17
+
+923.11
+
+i*
+
+aura fourni des indications fausses ou trompeuses lors de l’achat de patentes.
 2
 La tentative et la complicité sont punissables.
 Art. 61
@@ -975,17 +956,10 @@ droits de partie dans la procédure pénale.
 Art. 63
 Infractions dans la gestion
 1
-Si l'infraction a été commise dans la gestion d'une personne morale, d'une
-société en nom collectif ou d'une société en commandite, celle-ci répond
-solidairement de l'amende, des gains à confisquer, des émoluments et des
-frais.
+Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou d'une société en commandite, celle-ci répond solidairement de l'amende, des gains à confisquer, des émoluments et des frais.
 2
 
 Elle peut exercer les droits de partie dans la procédure pénale.
-
-17
-
-923.11
 
 Art. 64
 Peine accessoire
@@ -995,11 +969,8 @@ pendant une période allant jusqu'à cinq ans.
 Art. 65 *
 Mesure administrative
 1
-Le service compétent de la Direction de l’économie publique peut refuser
-l’octroi de la patente ou retirer une patente déjà octroyée si une personne a
-enfreint gravement ou à plusieurs reprises les prescriptions sur la pêche ou si
-elle a fourni des indications fausses ou trompeuses lors de l’achat de la
-patente.
+Le service compétent de la Direction de l’économie publique peut refuser l’octroi de la patente ou retirer une patente déjà octroyée si une personne a enfreint gravement ou à plusieurs reprises les prescriptions sur la pêche ou si elle
+a fourni des indications fausses ou trompeuses lors de l’achat de la patente.
 Art. 66
 Communication
 1
@@ -1008,73 +979,71 @@ compétent de la Direction de l'économie publique tous les jugements rendus en
 vertu de la législation sur la pêche.
 2
 
-Le service compétent de la Direction de l'économie publique fournit sur
-demande aux services chargés de l'octroi des patentes des renseignements
-sur les jugements communiqués.
-3
-
-Il peut communiquer à tous les services compétents pour délivrer des
-patentes de pêche à la ligne les jugements qui peuvent justifier le refus de la
-patente.
-4
-
-Tous les jugements communiqués sont détruits au plus tard dix ans après
-réception.
-
-8 Exécution et voies de droit
-Art. 67
-Exécution
-1
-Sauf disposition contraire de la présente loi, l'exécution des prescriptions
-fédérales et cantonales de la législation sur la pêche incombe au service
-compétent de la Direction de l'économie publique.
-2
-
-Le service compétent de la Direction de l'économie publique peut recourir
-contractuellement à des tiers pour accomplir ses tâches, notamment pour la
-délivrance des patentes ainsi que pour les mesures ayant trait à la
-régénération et à l’exploitation. *
-3
-
-La conclusion de contrats concernant la pêche dans les eaux intercantonales
-incombe au Conseil-exécutif. Il peut en confier la compétence à la Direction de
-l'économie publique.
+Le service compétent de la Direction de l'économie publique fournit sur demande aux services chargés de l'octroi des patentes des renseignements sur
+les jugements communiqués.
 
 923.11
 
 18
 
+3
+
+Il peut communiquer à tous les services compétents pour délivrer des patentes de pêche à la ligne les jugements qui peuvent justifier le refus de la patente.
+4
+
+Tous les jugements communiqués sont détruits au plus tard dix ans après réception.
+
+8 Exécution et voies de droit
+Art. 67
+Exécution
+1
+Sauf disposition contraire de la présente loi, l'exécution des prescriptions fédérales et cantonales de la législation sur la pêche incombe au service compétent de la Direction de l'économie publique.
+2
+
+Le service compétent de la Direction de l'économie publique peut recourir
+contractuellement à des tiers pour accomplir ses tâches, notamment pour la
+délivrance des patentes ainsi que pour les mesures ayant trait à la régénération et à l’exploitation. *
+3
+
+La conclusion de contrats concernant la pêche dans les eaux intercantonales
+incombe au Conseil-exécutif. Il peut en confier la compétence à la Direction de
+l'économie publique.
 Art. 68
 Ordonnance d'exécution
 1
-Le Conseil-exécutif désigne les eaux soumises à patente par voie
-d'ordonnance.
+Le Conseil-exécutif désigne les eaux soumises à patente par voie d'ordonnance.
 2
-
-Il édicte des dispositions d'exécution concernant notamment
 
 a
 b
+c
+d
+e
+f
 
+1)
+
+Il édicte des dispositions d'exécution concernant notamment
 la prévention des atteintes pendant la période de protection;
 la limitation de la pratique d'activités sportives sur les plans et cours
 d'eau;
-c
 les limitations temporaires générales de l'exercice de la pêche;
-d
 l'octroi de subventions;
-e
-les limitations de capture et d'exploitation ainsi que les interdictions de
-pêcher aux fins de protéger les espèces et les races menacées, ainsi que
+les limitations de capture et d'exploitation ainsi que les interdictions de pêcher aux fins de protéger les espèces et les races menacées, ainsi que
 leurs biotopes;
-f
-la préparation et la réalisation de mesures concernant de nouvelles
-installations conformément à l'article 9, 1 er alinéa de la loi fédérale sur la
+la préparation et la réalisation de mesures concernant de nouvelles installations conformément à l'article 9, 1 er alinéa de la loi fédérale sur la
 pêche1), ainsi que de mesures d'amélioration et de reconstitution;
+
+RS 923.0
+
+19
+
+923.11
+
 g
+
 les engins et les modes de pêche, y compris les principes fixant le
-nombre d'engins de pêche pouvant être utilisés pour la pêche
-professionnelle;
+nombre d'engins de pêche pouvant être utilisés pour la pêche professionnelle;
 h
 les zones de protection;
 i
@@ -1096,21 +1065,12 @@ et de l'exercice de la pêche dans ces eaux;
 r
 la répartition du territoire cantonal en arrondissements de surveillance de
 la pêche;
-s
-la durée des périodes de protection et les longueurs minimales, sous
-réserve des prescriptions fédérales et
-t * les modalités de délivrance des patentes.
+s * la durée des périodes de protection et les longueurs minimales, sous réserve des prescriptions fédérales,
+t * les modalités de délivrance des patentes, ainsi que
+u * la fourniture d'une preuve du travail de protection effectué et le montant
+de la contribution aux mesures de protection.
 3
-Il peut déléguer ses compétences selon le 2e alinéa, lettres e à t à la Direction
-de l'économie publique. *
-1)
-
-RS 923.0
-
-19
-
-923.11
-
+Il peut déléguer ses compétences selon le 2 e alinéa, lettres e à u à la Direction de l'économie publique. *
 Art. 69
 Voies de droit
 1
@@ -1126,14 +1086,21 @@ auprès de la Direction de l'économie publique. *
 Pour le surplus, les prescriptions de la loi du 23 mai 1989 sur la procédure et
 la juridiction administratives (LPJA)1) sont applicables. *
 
+1)
+
+RSB 155.21
+
+923.11
+
+20
+
 9 Dispositions transitoires et finales
 Art. 70
-Prescriptions limitant la pratique d'activités sportives2)
+Prescriptions limitant la pratique d'activités sportives1)
 1
-Tant que la protection nécessaire n'est pas réglée dans des conventions
-déclarées obligatoires au sens de l'article 14, 2 e alinéa, le Conseil-exécutif peut
+Tant que la protection nécessaire n'est pas réglée dans des conventions déclarées obligatoires au sens de l'article 14, 2 e alinéa, le Conseil-exécutif peut
 édicter les limitations indispensables par voie d'ordonnance, après consultation
-des milieux concernés.3)
+des milieux concernés.2)
 Art. 71
 Droit applicable
 1
@@ -1148,43 +1115,9 @@ Les textes législatifs suivants sont modifiés:
 2.
 3.
 
-1)
-2)
-
-3)
-
-4)
-5)
-
-6)
-
-Loi du 3 décembre 1950 sur l'utilisation des eaux4):
-Loi du 9 avril 1967 sur la chasse et sur la protection du gibier et des
-oiseaux5):
-Loi du 15 septembre 1992 sur la protection de la nature 6):
-
-RSB 155.21
-Rectifié
-par
-la
-Commission
-de
-rédaction
-le
-4
-août
-1995
-en application de l'article 25 de la loi sur les publications officielles.
-Rectifié par la Commission de rédaction le 4 août 1995 en application de l'article 25 de la loi sur
-les publications officielles.
-Abrogée par L du 23. 11. 1997 sur l'utilisation des eaux; RSB 752.41
-Abrogée par L du 25. 3. 2002 sur la chasse et la protection de la faune sauvage (LCh); RSB
-922.11
-RSB 426.11
-
-923.11
-
-20
+Loi du 3 décembre 1950 sur l'utilisation des eaux3):
+Loi du 9 avril 1967 sur la chasse et sur la protection du gibier et des oiseaux4):
+Loi du 15 septembre 1992 sur la protection de la nature 5):
 
 Art. 73
 Abrogation de textes législatifs
@@ -1204,8 +1137,37 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi.
 
+1)
+
+2)
+
+3)
+4)
+
+5)
+
+Rectifié
+par
+la
+Commission
+de
+rédaction
+le
+4
+août
+1995
+en application de l'article 25 de la loi sur les publications officielles.
+Rectifié par la Commission de rédaction le 4 août 1995 en application de l'article 25 de la loi sur
+les publications officielles.
+Abrogée par L du 23. 11. 1997 sur l'utilisation des eaux; RSB 752.41
+Abrogée par L du 25. 3. 2002 sur la chasse et la protection de la faune sauvage (LCh); RSB
+922.11
+RSB 426.11
+
+21
 Berne, le 21 juin 1995
 
+923.11
 Au nom du Grand Conseil,
 le président: Emmenegger
 le chancelier: Nuspliger
@@ -1214,9 +1176,9 @@ ACE n° 3301 du 29 novembre 1995:
 entrée en vigueur le 1er janvier 1996
 Approuvée par le Département fédéral de l'intérieur le 13 septembre 1995.
 
-21
-
 923.11
+
+22
 
 Tableau des modifications par date de décision
 Décision
@@ -1250,9 +1212,19 @@ Décision
 20.11.2008
 20.11.2008
 20.11.2008
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.05.2003
 01.05.2003
@@ -1283,6 +1255,17 @@ vigueur
 01.11.2009
 01.11.2009
 01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1320,6 +1303,17 @@ Art. 68 al. 2, p
 Art. 68 al. 2, t
 Art. 68 al. 3
 Art. 69 al. 1
+Titre 3
+Art. 34
+Art. 34 al. 4
+Art. 37 al. 2
+Art. 38 al. 1, a
+Art. 38 al. 1, b
+Art. 38 al. 1, c
+Art. 38 al. 1, d
+Art. 38 al. 1, e
+Art. 38 al. 1, f
+Art. 38 al. 2
 
 première version
 modifié
@@ -1349,6 +1343,17 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -1382,10 +1387,91 @@ modifié
 09-100
 09-100
 09-100
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+
+23
+Décision
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+
+923.11
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 38 al. 3, a
+Art. 38 al. 3, b
+Art. 38 al. 3, c
+Art. 38 al. 3, d
+Art. 38 al. 3, e
+Art. 38 al. 3a
+Art. 43a
+Art. 68 al. 2, s
+Art. 68 al. 2, t
+Art. 68 al. 2, u
+Art. 68 al. 3
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
 
 923.11
 
-22
+24
 
 Tableau des modifications par disposition
 Elément
@@ -1394,17 +1480,35 @@ Décision
 
 Texte législatif
 Art. 17 al. 2
+Titre 3
 Art. 31
 Art. 31 al. 3
 Art. 32
 Art. 33 al. 1
+Art. 34
+Art. 34 al. 4
 Art. 36
+Art. 37 al. 2
 Art. 38 al. 1
+Art. 38 al. 1, a
+Art. 38 al. 1, b
+Art. 38 al. 1, c
+Art. 38 al. 1, d
+Art. 38 al. 1, e
+Art. 38 al. 1, f
+Art. 38 al. 2
 Art. 38 al. 2
 Art. 38 al. 2
 Art. 38 al. 3
+Art. 38 al. 3, a
+Art. 38 al. 3, b
+Art. 38 al. 3, c
+Art. 38 al. 3, d
+Art. 38 al. 3, e
+Art. 38 al. 3a
 Art. 38 al. 4
 Art. 40
+Art. 43a
 Art. 46 al. 1, c
 Art. 52 al. 1, a
 Art. 52 al. 1, b
@@ -1415,27 +1519,38 @@ Art. 60 al. 1
 Art. 60 al. 1, f
 Art. 60 al. 1, i
 Art. 65
-Art. 67 al. 2
-Art. 68 al. 2, p
-Art. 68 al. 2, t
-Art. 68 al. 3
-Art. 69 al. 1
-Art. 69 al. 2
-Art. 69 al. 3
 
 21.06.1995
 20.11.2008
+06.06.2018
 20.11.2008
 20.11.2008
 20.11.2008
 20.11.2008
+06.06.2018
+06.06.2018
 20.11.2008
+06.06.2018
 20.11.2008
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 25.03.2002
 20.11.2008
+06.06.2018
+20.11.2008
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 20.11.2008
 20.11.2008
-20.11.2008
+06.06.2018
 20.11.2008
 25.03.2002
 25.03.2002
@@ -1446,29 +1561,39 @@ Art. 69 al. 3
 20.11.2008
 20.11.2008
 20.11.2008
-20.11.2008
-20.11.2008
-20.11.2008
-20.11.2008
-20.11.2008
-10.04.2008
-10.04.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.11.2009
+01.01.2020
 01.11.2009
 01.11.2009
 01.11.2009
 01.11.2009
+01.01.2020
+01.01.2020
 01.11.2009
+01.01.2020
 01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.05.2003
 01.11.2009
+01.01.2020
+01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.11.2009
 01.11.2009
-01.11.2009
+01.01.2020
 01.11.2009
 01.05.2003
 01.05.2003
@@ -1479,19 +1604,17 @@ vigueur
 01.11.2009
 01.11.2009
 01.11.2009
-01.11.2009
-01.11.2009
-01.11.2009
-01.11.2009
-01.11.2009
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+titre modifié
+introduit
+modifié
 modifié
 titre modifié
 introduit
@@ -1502,8 +1625,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
+introduit
 introduit
 modifié
 modifié
@@ -1513,28 +1649,39 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
 modifié
 
 95-110
 09-100
+18-091
 09-100
 09-100
 09-100
 09-100
+18-091
+18-091
 09-100
+18-091
 09-100
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
 02-68, 03-33
 09-100
+18-091
+09-100
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
 09-100
 09-100
-09-100
+18-091
 09-100
 02-68, 03-33
 02-68, 03-33
@@ -1545,10 +1692,76 @@ modifié
 09-100
 09-100
 09-100
+
+25
+
+923.11
+
+Elément
+
+Décision
+
+Art. 67 al. 2
+Art. 68 al. 2, p
+Art. 68 al. 2, s
+Art. 68 al. 2, t
+Art. 68 al. 2, t
+Art. 68 al. 2, u
+Art. 68 al. 3
+Art. 68 al. 3
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 3
+
+20.11.2008
+20.11.2008
+06.06.2018
+20.11.2008
+06.06.2018
+06.06.2018
+20.11.2008
+06.06.2018
+20.11.2008
+10.04.2008
+10.04.2008
+
+Entrée en vigueur
+01.11.2009
+01.11.2009
+01.01.2020
+01.11.2009
+01.01.2020
+01.01.2020
+01.11.2009
+01.01.2020
+01.11.2009
+01.01.2009
+01.01.2009
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+
 09-100
 09-100
+18-091
 09-100
+18-091
+18-091
 09-100
+18-091
 09-100
 08-109
 08-109
