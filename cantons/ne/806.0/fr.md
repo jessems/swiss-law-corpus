@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.0"
 title: "Loi d'application de loi fédérale sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/53883/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10131"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de loi fédérale sur les denrées alimentaires
 et les objets usuels (LA-LDAl)
 
 État au
-1er mars 2019
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin
@@ -114,18 +114,17 @@ Art. 9 Le Conseil d'État fixe le montant des émoluments.
 Ordonnances
 pénales
 
-Art. 10 1Lorsque les conditions sont réunies au sens du code de procédure
-pénale suisse, le service poursuit et sanctionne les contraventions par voie
-d’ordonnance pénale.
-L’opposition à l’ordonnance pénale doit être adressée au service, qui la
-transmet au tribunal avec le dossier de la cause.
+Art. 102) 1Le service poursuit et sanctionne les contraventions aux législations
+cantonale et fédérale par voie d'ordonnance pénale, conformément au code de
+procédure pénale.
 2
 
-Conformément à l’article 357, alinéa 2 du code de procédure pénale suisse2),
-la procédure est régie par analogie par les dispositions sur l’ordonnance
-pénale.
+L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite
+conformément au code de procédure pénale.
 3
 
+Dans les cas de peu de gravité, le service peut renoncer à la poursuite
+pénale.
 Procédure
 administrative
 
@@ -168,6 +167,6 @@ L’entrée en vigueur est fixée avec effet au 1er mars 2019.
 
 2
 
-RS 312.0
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 RSN 152.130
 FO 1995 N° 51
