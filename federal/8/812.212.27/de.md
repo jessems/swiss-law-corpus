@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.27
 
 (Tierarzneimittelverordnung, TAMV)
-vom 18. August 2004 (Stand am 1. Januar 2019)
+vom 18. August 2004 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 42 Absatz 3, 44 und 82 Absatz 2
@@ -1300,8 +1300,7 @@ Anwendung bei Nutztieren abgeben, sind mindestens alle fünf Jahre zu kontrollie
 2 Je nach Risiko werden zusätzliche Kontrollen durchgeführt.
 3 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 16. Dezember 201674 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom
-23. Oktober 201375 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.76
+nung vom 16. Dezember 201674 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom 31. Oktober 201875 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.76
 4 Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 
 zentralen Informationssystem nach Artikel 54a des Tierseuchengesetzes vom 1. Juli
@@ -1339,20 +1338,21 @@ bei der Entnahme von Proben behilflich sein.
 74
 75
 76
-
 77
 78
+
 79
 
 Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
 SR 817.032
 SR 910.15
-Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
-(AS 2017 339).
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 31. Okt. 2018 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2020 (AS 2018 4171).
 SR 916.40
-Der Text dieser Norm kann eingesehen oder bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 SR 946.512
 
 19
