@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2018-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/3223/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/3817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gymnasialbildung
 
 (GymBG)
 
-vom 12.02.2001 (Stand 01.02.2018)
+vom 12.02.2001 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
 
-Grafik gemäss Anhang 1
+[Bild]
 
 # 2 Bildungsziele
 
@@ -63,7 +63,7 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die Gymnasialbildung gliedert sich wie folgt:
 
-Grafik gemäss Anhang 2
+[Bild]
 
 <sup>2</sup> Die ersten drei Schuljahre des Langzeitgymnasiums sind Teil der obligatorischen Schulzeit.
 
@@ -217,6 +217,8 @@ Grafik gemäss Anhang 2
 ###### § 21 Trägerschaft des Kantons
 
 <sup>1</sup> Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung. \*
+
+<sup>1<sup>bis</sup></sup> Der Kanton erbringt das Angebot in der Regel in eigener Trägerschaft; er kann es auch teilweise durch Dritte erbringen lassen. \*
 
 <sup>2</sup> Der Kantonsrat[^3] errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für Erwachsene und hebt bestehende durch Dekret auf.
 
@@ -431,8 +433,8 @@ K 2001 367 | G 2001 153
 
 # Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1165)
-- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/1166)
+- [Anhang 1: Grafik § 2](#)
+- [Anhang 2: Grafik § 5](#)
 
 # Änderungstabelle - nach Paragraf
 
@@ -446,6 +448,7 @@ K 2001 367 | G 2001 153
 | § 7 Abs. 2 | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
 | § 20a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 21 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 21 Abs. 1<sup>bis</sup> | 18.02.2019 | 01.01.2020 | eingefügt | G 2019-017 |
 | § 23 Abs. 2 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 24 Abs. 3 | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
 | § 25 Abs. 1, d. | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
@@ -499,6 +502,7 @@ K 2001 367 | G 2001 153
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-004 |
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, f. | geändert | G 2018-004 |
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, k. | geändert | G 2018-004 |
+| 18.02.2019 | 01.01.2020 | § 21 Abs. 1<sup>bis</sup> | eingefügt | G 2019-017 |
 
 [^1]: GR 1997 1383
 [^2]: SRL Nr. 800
