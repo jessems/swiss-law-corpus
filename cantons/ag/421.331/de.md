@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2602/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen s
 
 (V Förderung bei besonderen schulischen Bedürfnissen)
 
-Vom 28.06.2000 (Stand 01.08.2018)
+Vom 28.06.2000 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -69,90 +69,41 @@ beschliesst:
 
 <sup>1</sup> Für Schülerinnen und Schüler besteht kein Anspruch auf wahlweise Zuweisung in eine Regelklasse mit heilpädagogischer Unterstützung oder in eine Klein- bzw. Einschulungsklasse.
 
-###### § 8 Zuteilung von Ressourcen
+###### § 7a \* Standards
 
-<sup>1</sup> Pro Schülerin oder Schüler des Kindergartens, der Primar-, Real- und Sekundarschule werden zur Förderung bei Lernschwierigkeiten 0,15 Lektionen zugeteilt. \*
+<sup>1</sup> Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen.
 
-- a) \* …
-- b) \* …
-- c) \* …
-- d) \* …
-- e) \* …
-
-<sup>1<sup>bis</sup></sup> Pro Schülerin oder Schüler der Primarschule werden zur Förderung bei Minderleistungen von besonders begabten Schülerinnen und Schülern 0,02 Lektionen zugeteilt. \*
-
-<sup>2</sup> … \*
-
-<sup>3</sup> Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung und Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. \*
-
-<sup>4</sup> Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen. \*
-
-<sup>5</sup> Anstelle von Förderunterricht mit schulischer Heilpädagogik können zur Beaufsichtigung und zur Begleitung Assistenzpersonen eingesetzt werden. Dabei entspricht der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer Assistenzperson. \*
+###### § 8 \* …
 
 ###### § 9 Lehrplan
 
 <sup>1</sup> Für Regelklassen mit heilpädagogischer Unterstützung ist der Lehrplan der jeweiligen Regelklasse verbindlich, wobei Schülerinnen und Schüler mit Lernschwierigkeiten nicht an dasselbe Ziel geführt werden müssen. \*
 
-###### § 10 Begleitung und Berichterstattung
+###### § 10 \* …
 
-<sup>1</sup> Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Führung von Regelklassen mit heilpädagogischer Unterstützung entschieden haben, werden bei Bedarf vom Departement Bildung, Kultur und Sport begleitet. Dieses kann jeweils am Ende jedes zweiten Schuljahrs einen Bericht verlangen. \*
-
-# 3. Massnahmen für fremdsprachige Kinder und Jugendliche \*
+# 3. Förderung der Schülerinnen und Schüler mit Deutsch als Zweitsprache \*
 
 ###### § 11 Zweck
 
-<sup>1</sup> Die Massnahmen für fremdsprachige Kinder und Jugendliche schaffen die Voraussetzungen, die Einschulung in die Regelklassen ohne Schwierigkeiten sicherzustellen, sprachlich bedingte Rückstände in rund drei Jahren ohne Repetition aufzuholen und allfällige im fremdsprachlichen Umfeld begründete Schulschwierigkeiten zu überwinden. \*
+<sup>1</sup> Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist und die mit noch unzureichenden Deutschkenntnissen in die Volksschule eintreten, sind speziell zu fördern. Die Förderung dient dem gezielten Erwerb von Deutsch als Zweitsprache. Sie soll die betroffenen Schülerinnen und Schüler beim Aufbau der notwendigen unterrichtssprachlichen Kenntnisse unterstützen, um dem Regelunterricht möglichst rasch folgen und erfolgreich lernen zu können. \*
 
 <sup>2</sup> Die Zusammenarbeit von Kanton und Gemeinden mit diplomatischen Vertretungen und privaten Institutionen ergänzt die entsprechenden Massnahmen und verfolgt das Ziel, dass fremdsprachige Schülerinnen und Schüler parallel zur Integration in ihrer Muttersprache und der Kultur ihres Heimatlandes verwurzelt bleiben.
 
-###### § 12 \* Deutsch im Kindergarten
+###### § 12 \* Förderung \*
 
-<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 bis 4 Kinder 3, für 5 bis 7 Kinder 4, für 8 bis 11 Kinder 6, für 12 bis 14 Kinder 7 Lektionen und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. \*
+<sup>1</sup> … \*
 
-###### § 13 Stützkurse
+<sup>2</sup> Dauer und Intensität der Fördermassnahmen orientieren sich am Stand der Deutschkenntnisse der Schülerinnen und Schüler. \*
 
-<sup>1</sup> Schülerinnen und Schüler der Einschulungsklasse sowie der 1. und 2. Klasse der Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben während dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. \*
+<sup>3</sup> Formen von Fördermassnahmen, bei denen die Eingliederung in die Regelklasse aufgeschoben wird, sind grundsätzlich auf ein Jahr zu befristen. Der Verbleib einzelner Schülerinnen und Schüler in den regionalen Integrationskursen kann ausnahmsweise um maximal ein Schulhalbjahr verlängert werden, wenn es deren Eintritt in ein Anschlussangebot dient. \*
 
-<sup>1<sup>bis</sup></sup> Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. \*
+###### § 13 \* …
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1 pro Abteilung \*
+###### § 14 \* …
 
-- a) \* der Primarschule und der Kleinklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3 bis 6 Kinder 2, für 7 bis 9 Kinder 3, für 10 bis 12 Kinder 4, für 13 bis 15 Kinder 5 und ab 16 Kinder 6 Lektionen,
-- b) \* der Einschulungsklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3 bis 10 Kinder 2 und ab 11 Kinder 3 Lektionen.
+###### § 15 \* …
 
-<sup>2<sup>bis</sup></sup> Ausnahmsweise werden bei zwei Kindern zwei Lektionen bewilligt, wenn mindestens eines davon den Kindergarten nur ein Jahr lang besucht hat oder es sich im ersten Jahr nach dem Intensivunterricht befindet. \*
-
-<sup>2<sup>ter</sup></sup> Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1<sup>bis</sup> für 1 Kind 1 Lektion und für 2 bis 6 Kinder 2 Lektionen. Bei der Bildung grösserer Kurse können mehr als 2 Lektionen bewilligt werden. \*
-
-<sup>2<sup>quater</sup></sup> Das Departement Bildung, Kultur und Sport kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. \*
-
-<sup>3</sup> Die Lektionen sind gleichmässig über die Woche zu verteilen. \*
-
-###### § 14 Intensivkurse
-
-<sup>1</sup> Schülerinnen und Schüler, die im Verlauf des 2. Kindergartenjahrs oder später aus einem fremdsprachigen Land oder Gebiet einreisen, haben ab der 1. Klasse der Primarschule Anspruch auf den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro Woche für die Dauer eines Jahres; in Ausnahmefällen kann das Departement Bildung, Kultur und Sport eine Verlängerung dieser Massnahme bewilligen. Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf 4 Lektionen. \*
-
-<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Deutsch-Intensivkurse. In der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als 6 Lektionen pro Woche bewilligt werden. In Ausnahmefällen können auch Intensivkurse mit anderem Fächerinhalt bewilligt werden.
-
-<sup>3</sup> Die Lektionen sind gleichmässig über die Woche zu verteilen. \*
-
-###### § 15 Einschulungsbegleitung
-
-<sup>1</sup> Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden. \*
-
-<sup>2</sup> Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
-
-<sup>3</sup> Das Departement Bildung, Kultur und Sport kann Gemeinden mit mindestens 6 neu zugezogenen fremdsprachigen Kindern und Jugendlichen als feste Einschulungsbegleitung gestützt auf die erhobenen Bedürfnisse Lektionen im Rahmen von Absatz 2 für die Dauer von einem oder zwei Semestern bewilligen. \*
-
-###### § 16 Kommunale und regionale Integrationskurse
-
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann einer Gemeinde oder mehreren Gemeinden einer Region mit mindestens 6 neu zugezogenen fremdsprachigen Kindern und Jugendlichen oder einem bereits vorhandenen hohen Anteil fremdsprachiger Schülerinnen und Schüler anstelle von Intensivkursen gemäss § 14 und Einschulungsbegleitungen gemäss § 15 einen auf ein Jahr befristeten Integrationskurs bewilligen. \*
-
-<sup>2</sup> In kommunalen Integrationskursen werden die Schülerinnen und Schüler individuell, schrittweise in eine Klasse integriert.
-
-<sup>3</sup> In den regionalen Integrationskursen bleiben Schülerinnen und Schüler während 3 Monaten bis zu einem Jahr und werden anschliessend in eine Klasse ihrer Wohngemeinde eingeschult. \*
-
-<sup>4</sup> Der Verbleib einzelner Schülerinnen und Schüler in den regionalen Integrationskursen kann ausnahmsweise um maximal ein Schulhalbjahr verlängert werden, wenn es deren Übertritt in ein Anschlussangebot dient. \*
+###### § 16 \* …
 
 ###### § 17 Kurse in heimatlicher Sprache und Kultur
 
@@ -162,82 +113,45 @@ beschliesst:
 
 <sup>3</sup> Der Besuch der Kurse wird im Zeugnis vermerkt. \*
 
-###### § 18 Verfahren
+###### § 18 \* …
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport klärt im Hinblick auf die gemäss den §§ 13–17 bereitzustellenden Angebote die jeweiligen Bedürfnisse von Schülerinnen und Schülern, die dem regulären Unterricht aus sprachlichen oder anderen Gründen nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsprechenden Pensenmeldungen der Schulpflegen. \*
-
-<sup>2</sup> Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes vorliegen.
-
-# 4. Fördermassnahmen für Schülerinnen und Schüler mit besonderen Begabungen
+# 4. Förderung der Schülerinnen und Schüler mit besonderen Begabungen \*
 
 ###### § 19 Zweck
 
-<sup>1</sup> Massnahmen zur Begabungsförderung sollen helfen, herausragende Fähigkeiten frühzeitig zu erkennen, überdurchschnittliche Leistungsbereitschaft zu unterstützen, Sach-, Sozial- und Selbstkompetenz zu stärken und Fehlentwicklungen zu vermeiden.
+<sup>1</sup> Die Förderung von Schülerinnen und Schülern mit besonderen Begabungen soll helfen, herausragende Fähigkeiten frühzeitig zu erkennen, überdurchschnittliche Leistungsbereitschaft zu unterstützen, personale, soziale und methodische Kompetenzen zu stärken und Fehlentwicklungen zu vermeiden. \*
 
-###### § 20 Förderangebote; Grundsatz
+###### § 20 Förderung \*
 
-<sup>1</sup> Die Schulpflege hat dafür zu sorgen, dass die Begabungsförderung in erster Linie innerhalb der bestehenden Schulorganisation und mit den zur Verfügung stehenden Mitteln vor Ort sichergestellt ist.
+<sup>1</sup> Die Schule hat dafür zu sorgen, dass die Förderung von Schülerinnen und Schülern mit herausragenden Fähigkeiten, hohem Engagement und hoher Kreativität in erster Linie innerhalb der bestehenden Schulorganisation sichergestellt ist. \*
 
-<sup>2</sup> Die Schulpflege kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten.
+<sup>2</sup> Sie kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten. \*
 
-<sup>3</sup> Die Schulpflege kann in Ergänzung zur bestehenden Schulorganisation Gruppen- und Einzelangebote für Schülerinnen und Schüler mit besonderen Begabungen einrichten.
+<sup>3</sup> … \*
 
-###### § 21 Gruppenangebote
+###### § 21 \* …
 
-<sup>1</sup> Sind die innerhalb der bestehenden Schulorganisation möglichen Fördermassnahmen ausgeschöpft, kann das Departement Bildung, Kultur und Sport auf Gesuch der Schulpflege die Kosten für ein Gruppenangebot zu Gunsten von mindestens 3 Schülerinnen und Schülern übernehmen, deren besondere Begabungen durch ihre Lehrperson, eine andere Fachperson oder eine Fachstelle bestätigt sind.
+###### § 22 \* …
 
-<sup>2</sup> Die Schulpflege hat mit ihrem schriftlichen Gesuch einen Detailbeschrieb des vorgesehenen Gruppenangebots einzureichen.
-
-<sup>3</sup> Wird die erforderliche Mindestgrösse der Gruppe nicht erreicht, können die betroffenen Gemeinden ein regionales Angebot bereitstellen.
-
-###### § 22 Einzelangebote
-
-<sup>1</sup> Personen, welche bei Schülerinnen und Schülern mit besonderen Begabungen die elterliche Sorge ausüben, können bei der Schulpflege ein Gesuch stellen, in Ergänzung zu den bereits ergriffenen Fördermassnahmen ein Einzelangebot einzurichten.
-
-<sup>2</sup> Mit dem schriftlichen Gesuch sind folgende Unterlagen einzureichen:
-
-- a) Bericht über die Vorgeschichte aus der Sicht der Eltern;
-- b) Bericht des zuständigen psychologischen Schuldienstes.
-
-<sup>3</sup> Soweit die Schulpflege das Gesuch unterstützt und die damit verbundenen Mehrkosten vom Kanton übernommen werden sollen, hat sie mit den am Förderprozess beteiligten Personen eine individuelle Lernvereinbarung abzuschliessen und diese zusammen mit dem privaten Gesuch um Gewährung eines Einzelangebots an das Departement Bildung, Kultur und Sport weiterzuleiten.
-
-<sup>4</sup> Mit der individuellen Lernvereinbarung sind die Zielsetzung, die vorgesehenen Massnahmen und die Verantwortlichkeiten aller am Förderprozess beteiligten Personen auszuweisen.
-
-###### § 23 Zuteilung von Ressourcen
-
-<sup>1</sup> Das Departement Bildung, Kultur und Sport teilt aus dem für Fördermassnahmen bereitgestellten Kredit den ein Gesuch stellenden Schulpflegen die entsprechenden Ressourcen zu.
-
-<sup>2</sup> Das Departement Bildung, Kultur und Sport berücksichtigt bei seinem Entscheid über die Zuteilung von Beiträgen zur Errichtung spezieller Förderangebote an Schulen im Wesentlichen folgende Aspekte:
-
-- a) die Bereitschaft der Schule, klassenübergreifende Förderangebote bereitzustellen;
-- b) die Bereitschaft der Gemeinde oder des Gemeindeverbandes, Schülerinnen und Schüler mit besonderen Begabungen aus anderen Gemeinden ohne Überbindung von Schulgeldern in ihr Förderprogramm aufzunehmen;
-- c) die Schülerzahlen der bestehenden Abteilungen.
+###### § 23 \* …
 
 ###### § 24 Regionale Förderangebote
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport kann Förderangebote in Form von regionalen Einrichtungen für mehrere Schulen gemeinsam bereitstellen.
 
-###### § 25 Berichterstattung
-
-<sup>1</sup> Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres Schulangebotes zusätzliche kostenwirksame Fördermassnahmen bewilligt wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines Schuljahres oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
+###### § 25 \* …
 
 # 5. Unterstützende Massnahmen im Einzelfall
 
-###### § 26 Bewilligung kostenwirksamer Massnahmen
+###### § 26 \* …
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann auf Gesuch der Schulpflege für schulpflichtige Kinder und Jugendliche, die aufgrund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind, heilpädagogische oder andere unterstützende Massnahmen bewilligen. Nicht unter solche Massnahmen fallen Therapien. \*
+###### § 26a \* …
 
-<sup>2</sup> Die Schulpflege hat dem Gesuch folgende Unterlagen beizulegen:
+###### § 26b \* Zweck und Förderung
 
-- a) Bericht über die Vorgeschichte aus der Sicht der Eltern oder der betroffenen Lehrperson;
-- b) Bericht einer psychologischen oder medizinischen Fachstelle.
-- c) \* Individuelle Lernvereinbarung.
+<sup>1</sup> Unterstützende Massnahmen im Einzelfall dienen der Förderung schulpflichtiger Kinder und Jugendlicher, die aufgrund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind.
 
-<sup>3</sup> Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981[^2] kann das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. \*
-
-###### § 26a \* Berichterstattung
-
-<sup>1</sup> Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres Schulangebots zusätzliche unterstützende Massnahmen im Einzelfall bewilligt wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
+<sup>2</sup> Sie dienen ausserdem der Förderung schulpflichtiger Kinder und Jugendlicher, die im Rahmen einer disziplinarischen Massnahme vorübergehend von der Schule ausgeschlossen werden müssen.
 
 # 6. … \*
 
@@ -301,7 +215,7 @@ beschliesst:
 
 ###### § 35 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom 15. März 1995[^3] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom 15. März 1995[^2] wird aufgehoben.
 
 ###### § 36 Inkrafttreten
 
@@ -409,6 +323,33 @@ Pfirter
 | 25.10.2017 | 01.08.2018 | Titel 3. | geändert | 2018/4-03 |
 | 25.10.2017 | 01.08.2018 | § 11 Abs. 1 | geändert | 2018/4-03 |
 | 25.10.2017 | 01.08.2018 | § 26 Abs. 1 | geändert | 2018/4-03 |
+| 20.03.2019 | 01.01.2020 | § 7a | eingefügt | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 8 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 10 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | Titel 3. | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 12 | Titel geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 12 Abs. 1 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 12 Abs. 2 | eingefügt | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 12 Abs. 3 | eingefügt | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 13 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 14 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 15 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 16 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 18 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | Titel 4. | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 19 Abs. 1 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 20 | Titel geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 20 Abs. 1 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 20 Abs. 2 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 20 Abs. 3 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 21 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 22 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 23 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 25 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 26 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 26a | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 26b | eingefügt | 2019/6-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -421,6 +362,8 @@ Pfirter
 | § 5 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | Titel 2. | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | Titel 2. | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 7a | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-01 |
+| § 8 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 8 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 8 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
 | § 8 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
@@ -441,14 +384,22 @@ Pfirter
 | § 8 Abs. 4 | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-14 |
 | § 8 Abs. 5 | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
 | § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 10 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 10 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 10 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
 | Titel 3. | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| Titel 3. | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 11 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 11 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
+| § 12 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
 | § 12 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 12 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
 | § 12 Abs. 1 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
+| § 12 Abs. 1 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 12 Abs. 2 | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-01 |
+| § 12 Abs. 3 | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-01 |
+| § 13 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 13 Abs. 1 | 11.03.2009 | 01.08.2010 | geändert | 2010 S. 41 |
 | § 13 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 13 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
@@ -463,22 +414,39 @@ Pfirter
 | § 13 Abs. 2<sup>ter</sup> | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
 | § 13 Abs. 2<sup>quater</sup> | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
 | § 13 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 14 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 14 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 14 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 15 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 15 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 15 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
+| § 16 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 16 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 16 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
 | § 16 Abs. 4 | 02.11.2016 | 01.08.2017 | eingefügt | 2017/5-13 |
 | § 17 Abs. 2 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 17 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 18 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 18 Abs. 1 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
+| Titel 4. | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 19 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 20 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
+| § 20 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 20 Abs. 2 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 20 Abs. 3 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 21 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 22 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 23 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 25 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 26 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 26 Abs. 1 | 08.11.2006 | 01.01.2007 | geändert | 2006 S. 233 |
 | § 26 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 26 Abs. 2, lit. c) | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 233 |
 | § 26 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 26 Abs. 3 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
 | § 26a | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 26a | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 26b | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-01 |
 | Titel 6. | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 | Titel 6.1. | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 | § 27 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
@@ -500,5 +468,4 @@ Pfirter
 | § 34e | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 
 [^1]: SAR 401.100
-[^2]: SAR 401.100
-[^3]: AGS 1995 S. 36
+[^2]: AGS 1995 S. 36
