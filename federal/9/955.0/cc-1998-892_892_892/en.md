@@ -4,8 +4,8 @@ sr: "955.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20190101-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -92,13 +92,11 @@ securities dealers as defined in the Stock Exchange Act of 24 March 199515;
 bis.16 central counterparties and central securities depositories in accordance with
 
 the Financial Market Infrastructure Act of 19 June 201517;
+
 ter.18 payment systems that require authorisation from the Swiss Financial Mar-
 
 d
 
-ket Supervisory Authority (FINMA) in accordance with Article 4 paragraph
-2 of the Financial Market Infrastructure Act of 19 June 2015;
-e.19 casinos as defined in the Gambling Act of 29 September 201720 (GamblA);
 7
 
 8
@@ -113,11 +111,11 @@ e.19 casinos as defined in the Gambling Act of 29 September 201720 (GamblA);
 16
 17
 18
-19
-
-20
 
 2
+
+ket Supervisory Authority (FINMA) in accordance with Article 4 paragraph
+2 of the Financial Market Infrastructure Act of 19 June 2015;
 
 Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan.
 2016 (AS 2015 1389; BBl 2014 605).
@@ -139,15 +137,12 @@ force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 SR 958.1
 Inserted by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, in
 force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Inserted by Annex No 4 of the Gambling Act of 18 Dec. 1998 (AS 2000 677; BBl 1997
-III 145). Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since
-1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-SR 935.51
 
 Anti-Money Laundering Act
 
 955.0
 
+e.19 casinos as defined in the Gambling Act of 29 September 201720 (GamblA);
 f.21 promoters of large-scale games under the GamblA.
 3 Financial intermediaries are also persons who on a professional basis accept or
 
@@ -209,16 +204,17 @@ Definitions
 
 1 Politically exposed persons in terms of this Act are:
 
-a.
+19
 
+20
 21
 22
 23
 
-individuals who are or have been entrusted with prominent public functions
-by a foreign country, such as heads of state or of government, senior politicians at national level, senior government, judicial, military or political party
-officials at national level, and senior executives of state-owned corporations
-of national significance (foreign politically exposed persons);
+Inserted by Annex No 4 of the Gambling Act of 18 Dec. 1998 (AS 2000 677; BBl 1997
+III 145). Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since
+1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+SR 935.51
 Inserted by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since
 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 Repealed by Annex No II 8 of the Insurance Supervision Act of 17 Dec. 2004, with effect
@@ -232,6 +228,13 @@ of the Recommendations of the Financial Action Task Force, in force since 1 Jan.
 955.0
 
 Money Laundering
+
+a.
+
+individuals who are or have been entrusted with prominent public functions
+by a foreign country, such as heads of state or of government, senior politicians at national level, senior government, judicial, military or political party
+officials at national level, and senior executives of state-owned corporations
+of national significance (foreign politically exposed persons);
 
 b.
 
@@ -251,6 +254,7 @@ exposed persons in international organisations)
 
 viduals who are closely connected to persons under paragraph 1 either through their
 family or for social or professional reasons.
+
 3 The beneficial owners of an operating legal entity are the natural persons who
 
 ultimately control the legal entity in that they directly or indirectly, alone or in
@@ -280,13 +284,9 @@ Verification of the identity of the customer
 
 the identity of the customer on the basis of a document of evidentiary value. Where
 the customer is a legal entity, the financial intermediary must acknowledge the
-provisions regulating the power to bind the legal entity, and verify the identity of the
-persons who enter into the business relationship on behalf of the legal entity.26
 24
 
 25
-
-26
 
 4
 
@@ -294,14 +294,13 @@ Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 re
 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since
 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-Second sentence inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the
-revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009
-(AS 2009 361; BBl 2007 6269).
 
 Anti-Money Laundering Act
 
 955.0
 
+provisions regulating the power to bind the legal entity, and verify the identity of the
+persons who enter into the business relationship on behalf of the legal entity.26
 2 In the case of cash transactions with a customer whose identity has not yet been
 
 identified, the duty to verify identity applies only if one transaction, or two or more
@@ -313,6 +312,7 @@ single premium, the regular premium or the total of the premiums involves a cons
 
 terrorist financing, the identity of the customer must be verified even if the relevant
 amounts have not been reached.27
+
 5 FINMA, the Federal Gaming Board (FGB)28 and the self-regulatory organisations
 
 shall determine what constitutes a considerable financial value within the meaning
@@ -346,6 +346,8 @@ a cash transaction of considerable financial value in terms of Article 3 paragra
 must require the customer to provide a complete list of the beneficial owners and to
 give notice of any change to the list immediately.
 
+26
+
 27
 
 28
@@ -353,6 +355,9 @@ give notice of any change to the list immediately.
 29
 30
 
+Second sentence inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the
+revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009
+(AS 2009 361; BBl 2007 6269).
 Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised
 Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009
 (AS 2009 361; BBl 2007 6269).
@@ -450,6 +455,7 @@ Duty to keep records
 clarifications required under this Act in such a manner that other specially qualified
 persons are able to make a reliable assessment of the transactions and business
 relationships and of compliance with the provisions of this Act.
+
 2 The financial intermediary must retain the records in such a manner as to be able to
 
 respond within a reasonable time to any requests made by the prosecution authorities
@@ -530,6 +536,7 @@ the power of disposal of a criminal organisation (Art. 260ter no 1 SCC).
 
 is made in two or more instalments and the individual instalments are less than
 100,000 francs, but when added together exceed this amount.
+
 4 They are not subject to the duties if the payments that exceed 100,000 francs are
 
 made through a financial intermediary.
@@ -611,6 +618,7 @@ accordance with paragraph 1. The identity of the financial intermediary’s or d
 staff who are in charge of the case may be made anonymous in the report, provided
 it is guaranteed that the Reporting Office and the competent prosecution authority
 are able to contact them without delay.42
+
 2 Lawyers and notaries are not subject to the duty to report insofar as they are bound
 
 in their activities by professional secrecy in terms of Article 321 SCC.
@@ -885,10 +893,12 @@ Act of 16 December 200565 which have the required technical expertise and experi
 3 The dealers are obliged to provide the audit firm with all the information and
 
 documents required to conduct the audit.
+
 4 The audit firm shall verify compliance with the duties under this Act and prepare a
 
 report thereon for the attention of the responsible management bodies of the dealer
 audited.
+
 5 If a dealer fails to comply with its duty to report, the audit firm shall immediately
 
 file a report with the Reporting Office if it has reasonable grounds to suspect that:
@@ -1035,7 +1045,7 @@ f.
 it maintains a register of the financial intermediaries directly subordinated to
 it and of persons to whom it has refused authorisation to act as a financial intermediary.
 
-2 …79
+2 ...79
 3 In order to preserve professional secrecy, self-regulatory organisations shall ar-
 
 range for inspections under this Act (AMLA inspections) to be carried out on lawyers and notaries by lawyers and notaries respectively. The Federal Council shall
@@ -1118,7 +1128,9 @@ Art. 22a
 1 The Federal Department of Finance (FDF) shall pass on to FINMA and the FGB
 
 data that it has received from another State and which has been published by that
-State on persons and organisations that have been placed on a list in the State con84
+State on persons and organisations that have been placed on a list in the State con-
+
+84
 85
 
 86
@@ -1187,9 +1199,11 @@ Art. 23
 1 The Federal Office of Police94 shall manage the Money Laundering Reporting
 
 Office Switzerland (the Reporting Office).
+
 2 The Reporting Office shall examine and analyse the reports received. If necessary,
 
 it shall obtain additional information in accordance with Article 11a.95.
+
 3 It shall maintain its own data processing system in relation to money laundering.
 4 It must notify the responsible prosecution authority immediately if it has reasonable
 
@@ -1412,9 +1426,11 @@ warning.
 2 If a self-regulatory organisation has its recognition withdrawn, its affiliated finan-
 
 cial intermediaries shall become subject to the direct supervision of FINMA.
+
 3 They shall be subject to the licensing requirement in Article 14, unless they affili-
 
 ate to another self-regulatory organisation within two months.
+
 4 Lawyers and notaries who act as financial intermediaries must affiliate within two
 
 months to another self-regulatory organisation if recognition has been withdrawn
@@ -1495,14 +1511,17 @@ Prosecution authorities
 pending proceedings connected with Articles 260ter Number. 1, 260quinquies paragraph 1, 305bis and 305ter paragraph 1 SCC120. They shall provide the Reporting
 Office without delay with judgements and decisions on the closure of proceedings,
 including the grounds therefor.
+
 2 They shall also notify the Reporting Office without delay of rulings that they have
 
 issued on the basis of a report from the Reporting Office.
+
 3 They may provide FINMA, the FGB and the Intercantonal Supervisory and Execu-
 
 tive Authority under Article 105 GamblA121 with any information and documents
 that they require in order to fulfil their duties, provided that this is not prejudicial to
 the criminal proceedings.122
+
 4 FINMA,
 
 the FGB and the Intercantonal Supervisory and Executive Authority
@@ -1701,7 +1720,8 @@ Cooperation with foreign prosecution authorities129
 
 governed by Article 13 paragraph 2 of the Federal Act of 7 October 1994130 on the
 Central Offices of the Federal Criminal Police.
-2 …131
+
+2 ...131
 3 The name of the person who made the report on behalf of the financial intermedi-
 
 ary or the dealer or who complied with the duty to provide information under Article
@@ -1853,10 +1873,12 @@ Violation of the duty to report
 1 Any person who fails to comply with the duty to report in terms of Article 9 shall
 
 be liable to a fine not exceeding 500,000 francs.
+
 2 If the offender acts through negligence, he or she shall be liable to a fine not ex-
 
 ceeding 150,000 francs.
-3 …147
+
+3 ...147
 
 Art. 38148
 
@@ -1880,6 +1902,7 @@ Implementation
 1 The Federal Council shall issue the provisions required for the implementation of
 
 this Act.
+
 2 It may authorise FINMA and the FGB to issue implementing provisions on matters
 
 of limited importance and in particular on matters of a primarily technical nature.
@@ -1920,6 +1943,7 @@ Transitional provisions
 
 aries within the meaning of Article 2 paragraph 2. The duty to report in terms of
 Article 9 applies from this date to all financial intermediaries.
+
 2 Within one year of this Act coming into force, self-regulatory organisations must
 
 apply to the AML Control Authority for recognition and submit the regulations they
@@ -1947,7 +1971,7 @@ Commencement Date: 1 April 1998151
 
 151
 
-FCD of 16 March 1998.
+FCD of 16 March 1998..
 
 27
 
