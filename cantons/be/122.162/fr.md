@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.162"
 title: "Versuchsverordnung zum elektronischen Umzug"
 lang: "fr"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/134555/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/134557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24134"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 exploratoire sur l'annonce électronique des déménagements
 (OE eDéménagement)
-du 21.11.2018 (état au 01.02.2019)
+du 21.11.2018 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
@@ -38,9 +38,9 @@ des personnes étrangères domiciliées en Suisse pour autant que cela soit
 prévu pour leur statut de séjour.
 2
 Cet essai sert à éprouver en particulier la procédure s'agissant
-a
+a*
 
-du respect des exigences techniques ainsi que des prescriptions en matière de sûreté de l'information et de protection des données,
+du respect des exigences techniques ainsi que des prescriptions en matière de sécurité de l'information et de protection des données,
 b
 des processus administratifs,
 c
@@ -202,22 +202,23 @@ une seconde phase la suivant immédiatement et durant jusqu'à l'abrogation de l
 La première phase sert à l'examen du logiciel utilisé pour l'annonce électronique des déménagements.
 3
 
-a
-b
-
 La seconde phase sert
+
+a
+b*
+
 en premier lieu à l'évaluation des processus administratifs et de l'acceptation de l'annonce électronique des déménagements par les personnes et
 services concernés;
 en second lieu à l'examen du respect des exigences techniques ainsi que
-des prescriptions en matière de sûreté de l'information et de protection
+des prescriptions en matière de sécurité de l'information et de protection
 des données.
 
 Art. 9
 Rapport intermédiaire et mesures
 1
 L'Office d'informatique et d'organisation (OIO) constate par écrit, deux mois
-avant l'expiration de la première phase d'essai, l'existence ou l'absence de problèmes techniques ainsi que de déficit en matière de sûreté de l'information ou
-de protection des données.
+avant l'expiration de la première phase d'essai, l'existence ou l'absence de problèmes techniques ainsi que de déficit en matière de sécurité de l'information
+ou de protection des données. *
 2
 
 a
@@ -411,9 +412,15 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 21.11.2018
+20.11.2019
+20.11.2019
+20.11.2019
 
 Entrée en vigueur
 01.02.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -422,10 +429,19 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1 al. 2, a
+Art. 8 al. 3, b
+Art. 9 al. 1
 
 première version
+modifié
+modifié
+modifié
 
 18-099
+19-080
+19-080
+19-080
 
 7
 
@@ -437,16 +453,31 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 2, a
+Art. 8 al. 3, b
+Art. 9 al. 1
 
 21.11.2018
+20.11.2019
+20.11.2019
+20.11.2019
 
 Entrée en vigueur
 01.02.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 
 18-099
+19-080
+19-080
+19-080
