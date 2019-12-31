@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.151"
 title: "Einführungsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105116/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/105117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20107"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Chemikaliengesetzgebung
 (EV ChemG)
-vom 24.05.2006 (Stand 01.01.2009)
+vom 24.05.2006 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 32 des Bundesgesetzes vom 15. Dezember 2000 über den
@@ -65,10 +65,11 @@ Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen
 die Brennstoffzusätze nach Anhang 2.13 der ChemRRV.
 
 Art. 4
-Zuständigkeit des Amtes für Wald
+Zuständigkeit des Amtes für Wald und Naturgefahren *
 1
-Das Amt für Wald erteilt die Bewilligungen für die Anwendung von Pflanzenschutzmitteln und Düngern im Wald und am Waldrand nach Artikel 4 Buchstabe
-c und den Anhängen 2.5 und 2.6 der ChemRRV und kontrolliert deren Verwendung.
+Das Amt für Wald und Naturgefahren erteilt die Bewilligungen für die Anwendung von Pflanzenschutzmitteln und Düngern im Wald und am Waldrand nach
+Artikel 4 Buchstabe c und den Anhängen 2.5 und 2.6 der ChemRRV und
+kontrolliert deren Verwendung. *
 Art. 5
 Zuständigkeit des Amtes für Landwirtschaft und Natur
 1
@@ -188,23 +189,31 @@ Beschluss
 29.10.2008
 29.10.2008
 29.10.2008
+23.10.2019
+23.10.2019
 
 Inkrafttreten
 01.08.2006
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2020
+01.01.2020
 
 Element
 Erlass
 Art. 6
 Art. 6 Abs. 1
 Art. 7 Abs. 1, b
+Art. 4
+Art. 4 Abs. 1
 
 Änderung
 Erstfassung
 Titel geändert
 geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -212,6 +221,8 @@ BAG-Fundstelle
 08-125
 08-125
 08-125
+19-069
+19-069
 
 813.151
 
@@ -220,18 +231,24 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4
+Art. 4 Abs. 1
 Art. 6
 Art. 6 Abs. 1
 Art. 7 Abs. 1, b
 
 Beschluss
 24.05.2006
+23.10.2019
+23.10.2019
 29.10.2008
 29.10.2008
 29.10.2008
 
 Inkrafttreten
 01.08.2006
+01.01.2020
+01.01.2020
 01.01.2009
 01.01.2009
 01.01.2009
@@ -240,10 +257,14 @@ Inkrafttreten
 Erstfassung
 Titel geändert
 geändert
+Titel geändert
+geändert
 geändert
 
 BAG-Fundstelle
 06-68
+19-069
+19-069
 08-125
 08-125
 08-125
