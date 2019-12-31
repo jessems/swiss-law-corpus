@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "415"
 title: "Verordnung über die kommunalen Musikschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/415/versions/2494/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/415/versions/3513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10119"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die kommunalen Musikschulen
 
-vom 27.04.2010 (Stand 01.08.2010)
+vom 27.04.2010 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 5 Kantonsbeiträge
 
-<sup>1</sup> Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen einen gewichteten Kantonsbeitrag von durchschnittlich 350 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt.
+<sup>1</sup> Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen einen gewichteten Kantonsbeitrag von durchschnittlich 975 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt. \*
 
 <sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. November des Vorjahres massgebend.
 
@@ -76,12 +76,14 @@ G 2010 67
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 27.04.2010 | 01.08.2010 | Erstfassung | G 2010 67 |
+| § 5 Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 27.04.2010 | 01.08.2010 | Erlass | Erstfassung | G 2010 67 |
+| 17.09.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | G 2019-041 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 75
