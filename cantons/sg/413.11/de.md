@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "413.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/78581/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/78582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15771"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Zivilschutz
-vom 1. Oktober 1996 (Stand 1. Januar 2019)
+vom 1. Oktober 1996 (Stand 1. Januar 2020)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -620,7 +620,8 @@ b) legt die Sicherheitsleistungen fest;
 c) kontrolliert die erstellten Schutzräume mit mehr als 50 Schutzplätzen, die erstellten speziellen Schutzräume und die erneuerten Schutzräume mit mehr als
 50 Schutzplätzen;
 d) bewilligt die Aufhebung von Schutzräumen;
-e) ordnet Massnahmen zur Wiederherstellung bei unbewilligter Schutzraumaufhebung an.
+e)* ordnet Massnahmen zur Wiederherstellung bei unbewilligter Schutzraumaufhebung an;
+f)* sorgt alle zehn Jahre für die Kontrolle des Zustands der Schutzräume.
 Art. 39*
 
 c) politische Gemeinde
@@ -631,7 +632,7 @@ b) genehmigt Projekte für private Schutzräume und Projektänderungen, soweit
 nicht das Amt für Militär und Zivilschutz zuständig ist;
 c)* kontrolliert die erstellten und erneuerten Schutzräume, soweit nicht das Amt
 für Militär und Zivilschutz zuständig ist;
-d) kontrolliert alle zehn Jahre den Zustand der Schutzräume und meldet das Ergebnis dem Amt für Militär und Zivilschutz;
+d)* …
 e) plant nach den Weisungen des Bundesamtes für Bevölkerungsschutz die
 Steuerung des Schutzraumbaus;
 f)* zieht die Ersatzbeiträge im Rahmen des Baubewilligungsverfahrens ein und
@@ -1206,8 +1207,11 @@ Art. 37, Abs. 1, c)
 Art. 37, Abs. 1, e)
 Art. 37, Abs. 1, f)
 Art. 38
+Art. 38, Abs. 1, e)
+Art. 38, Abs. 1, f)
 Art. 39
 Art. 39, Abs. 1, c)
+Art. 39, Abs. 1, d)
 Art. 39, Abs. 1, f)
 Art. 40
 Art. 40bis
@@ -1242,7 +1246,10 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1276,7 +1283,10 @@ nGS-Fundstelle
 2019-011
 2019-011
 47–56
+2019-011
+2019-011
 47–56
+2019-011
 2019-011
 2019-011
 36–69
@@ -1308,7 +1318,10 @@ Erlassdatum
 20.11.2018
 20.11.2018
 06.03.2012
+20.11.2018
+20.11.2018
 06.03.2012
+20.11.2018
 20.11.2018
 20.11.2018
 26.06.2001
@@ -1340,8 +1353,11 @@ keine Angabe
 01.01.2019
 01.01.2019
 keine Angabe
+01.01.2020
+01.01.2020
 keine Angabe
 01.01.2019
+01.01.2020
 01.01.2019
 keine Angabe
 keine Angabe
@@ -1373,41 +1389,22 @@ keine Angabe
 01.01.2019
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 01.10.1996
+01.01.1997
+Erlass
 26.06.2001
-26.06.2001
-26.06.2001
-26.06.2001
+keine Angabe
+Art. 1
 
 16
-
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 1
-Art. 8
-Art. 12
-Art. 14
 
 Änderungstyp
 Grunderlass
 geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 44–83
-36–69
-36–69
-36–69
 36–69
 
 413.11
@@ -1417,6 +1414,9 @@ Erlassdatum
 26.06.2001
 26.06.2001
 26.06.2001
+26.06.2001
+26.06.2001
+26.06.2001
 14.11.2006
 14.11.2006
 14.11.2006
@@ -1470,8 +1470,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 8
+Art. 12
+Art. 14
 Art. 16
 Art. 23
 Art. 24
@@ -1513,13 +1519,7 @@ Art. 27
 30.10.2007
 30.10.2007
 30.10.2007
-30.10.2007
-30.10.2007
-06.03.2012
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1545,11 +1545,11 @@ Art. 41
 Art. 2
 Art. 10
 Art. 15bis
-Art. 15ter
-Art. 22
-Art. 25
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1590,11 +1590,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+36–69
+36–69
+36–69
 36–69
 36–69
 36–69
@@ -1635,14 +1635,14 @@ nGS-Fundstelle
 42–101
 42–101
 42–101
-42–101
-42–101
-47–56
 
 17
 
 413.11
 Erlassdatum
+30.10.2007
+30.10.2007
+06.03.2012
 06.03.2012
 06.03.2012
 06.03.2012
@@ -1673,6 +1673,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1689,6 +1692,9 @@ keine Angabe
 01.01.2019
 
 Bestimmung
+Art. 15ter
+Art. 22
+Art. 25
 Art. 36
 Art. 38
 Art. 39
@@ -1764,21 +1770,12 @@ Art. 15ter
 
 20.11.2018
 20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
 
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 
 Art. 15ter, Abs. 1
 Art. 17, Abs. 1
-Art. 19, Abs. 1
-Art. 20, Abs. 1, b)
-Art. 24, Abs. 1
 
 18
 
@@ -1787,6 +1784,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1819,13 +1819,12 @@ Artikeltitel geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+42–101
+42–101
 47–56
 47–56
 47–56
@@ -1833,9 +1832,7 @@ nGS-Fundstelle
 47–56
 47–56
 47–56
-2019-011
-2019-011
-2019-011
+47–56
 2019-011
 2019-011
 2019-011
@@ -1891,6 +1888,12 @@ Erlassdatum
 20.11.2018
 20.11.2018
 20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Vollzugsbeginn
 01.01.2019
@@ -1905,6 +1908,12 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2019
+01.01.2020
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1916,6 +1925,9 @@ Vollzugsbeginn
 01.01.2019
 
 Bestimmung
+Art. 19, Abs. 1
+Art. 20, Abs. 1, b)
+Art. 24, Abs. 1
 Art. 24, Abs. 1, b)
 Art. 24, Abs. 1, c)
 Art. 24, Abs. 1, d)
@@ -1925,7 +1937,10 @@ Art. 30, Abs. 2
 Art. 37, Abs. 1, c)
 Art. 37, Abs. 1, e)
 Art. 37, Abs. 1, f)
+Art. 38, Abs. 1, e)
+Art. 38, Abs. 1, f)
 Art. 39, Abs. 1, c)
+Art. 39, Abs. 1, d)
 Art. 39, Abs. 1, f)
 Art. 40bis, Abs. 1
 Art. 40bis, Abs. 1, b)
@@ -1952,6 +1967,9 @@ Anhang 3
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1961,6 +1979,9 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1977,6 +1998,12 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2019-011
+2019-011
+2019-011
+2019-011
+2019-011
+2019-011
 2019-011
 2019-011
 2019-011
