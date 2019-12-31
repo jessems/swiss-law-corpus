@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/4719/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2018)
+Vom 28.10.1997 (Stand 01.01.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -47,6 +47,7 @@ beschliesst:
 - d) Bezirk Thierstein
   -  Meltingen
   -  Beinwil
+  -  Nunningen
 - e) Bezirk Gösgen
   -  Stüsslingen
   -  Rohr
@@ -204,7 +205,7 @@ beschliesst:
   -  Grindel
   -  Himmelried
   -  Kleinlützel
-  -  Nunningen
+  -  …
   -  Zullwil
 
 # 3. Bürgergemeinden
@@ -345,7 +346,7 @@ beschliesst:
   -  Grindel
   -  Himmelried
   -  Kleinlützel
-  -  Nunningen
+  -  …
   -  Zullwil
 
 # 4. Kirchgemeinden
@@ -423,7 +424,7 @@ beschliesst:
   -  Gempen (Gempen)
   -  Hochwald (Hochwald)
   -  Hofstetten-Flüh (Hofstetten-Flüh)
-  -  Metzerlen (Metzerlen-Mariastein)
+  -  Metzerlen-Mariastein (Metzerlen-Mariastein)
   -  Rodersdorf (Rodersdorf)
   -  Seewen (Seewen)
   -  St. Pantaleon (Nuglar-St. Pantaleon)
@@ -468,7 +469,7 @@ beschliesst:
 - b) Bezirk Bucheggberg
   -  Aetingen-Mühledorf (Buchegg: Ortsteile Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Mühledorf und Tscheppach, Unterramsern)
   -  Lüsslingen (Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil)
-  -  Messen (Bernische Gemeinden Fraubrunnen: Ortsteile Etzelkofen und Mülchi, Jegenstorf: Ortsteil Scheunen exkl. Oberscheunen, Rapperswil: Ortsteil Ruppoldsried; solothurnische Gemeinden Lüterswil-Gächliwil: Ortsteil Gächliwil, Messen)
+  -  Messen (Bernische Gemeinden Fraubrunnen: Ortsteile Etzelkofen und Mülchi, Rapperswil: Ortsteil Ruppoldsried; solothurnische Gemeinden Lüterswil-Gächliwil: Ortsteil Gächliwil, Messen)
   -  Oberwil (Bernische Gemeinde Oberwil bei Büren; solothurnische Gemeinden Biezwil, Buchegg: Ortsteile Bibern und Gossliwil, Lüterswil-Gächliwil: Ortsteil Lüterswil, Schnottwil)
 - c) Bezirk Wasseramt
   -  Biberist-Gerlafingen (Biberist, Gerlafingen, Lohn-Ammannsegg, Obergerlafingen)
@@ -487,8 +488,8 @@ beschliesst:
 - f) Bezirk Dorneck
   -  Dornach-Gempen-Hochwald (Dornach, Gempen, Hochwald)
   -  Leimental (Bättwil, Hofstetten-Flüh, Metzerlen-Mariastein, Rodersdorf, Witterswil)
-  -  Oristal (Büren, Nuglar-St. Pantaleon)
-  -  Seewen (Seewen)
+  -  Büren-Nuglar-St.Pantaleon-Seewen (Büren, Nuglar-St.Pantaleon, Seewen)
+  -  …
 - g) Bezirk Thierstein
   -  Thierstein (Bärschwil, Beinwil, Breitenbach, Büsserach, Erschwil, Fehren, Grindel, Himmelried, Meltingen, Nunningen, Zullwil)
   -  Kleinlützel (Kleinlützel)
@@ -658,6 +659,13 @@ GS 94, 269
 | 12.12.2017 | 01.01.2018 | § 6 Abs. 1, e), 5. | geändert | GS 2017, 57 |
 | 12.12.2017 | 01.01.2018 | § 6 Abs. 1, e), 6. | geändert | GS 2017, 57 |
 | 12.12.2017 | 01.01.2018 | § 6 Abs. 1, f), 2. | geändert | GS 2017, 57 |
+| 07.05.2019 | 01.01.2020 | § 6 Abs. 1, b), 3. | geändert | GS 2019, 16 |
+| 03.09.2019 | 01.01.2020 | § 1 Abs. 1, d), 3. | eingefügt | GS 2019, 28 |
+| 03.09.2019 | 01.01.2020 | § 2 Abs. 1, k), 10. | aufgehoben | GS 2019, 28 |
+| 03.09.2019 | 01.01.2020 | § 3 Abs. 1, k), 10. | aufgehoben | GS 2019, 28 |
+| 11.12.2019 | 01.01.2020 | § 6 Abs. 1, f), 3. | geändert | GS 2019, 53 |
+| 11.12.2019 | 01.01.2020 | § 6 Abs. 1, f), 4. | aufgehoben | GS 2019, 53 |
+| 01.07.2020 | 01.01.2020 | § 4 Abs. 1, g), 6. | geändert | GS 2020, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -675,6 +683,7 @@ GS 94, 269
 | § 1 Abs. 1, c), 4. | 06.05.2003 | 01.01.2003 | eingefügt | - |
 | § 1 Abs. 1, c), 5. | 17.03.2004 | 01.01.2004 | eingefügt | - |
 | § 1 Abs. 1, d), 2. | 29.01.2003 | 01.01.2003 | eingefügt | - |
+| § 1 Abs. 1, d), 3. | 03.09.2019 | 01.01.2020 | eingefügt | GS 2019, 28 |
 | § 1 Abs. 1, e), 1. | 11.11.1998 | 01.01.1998 | eingefügt | - |
 | § 1 Abs. 1, e), 2. | 24.09.2002 | 01.01.2002 | eingefügt | - |
 | § 1 Abs. 1, e), 3. | 24.01.2006 | 01.01.2006 | eingefügt | - |
@@ -738,6 +747,7 @@ GS 94, 269
 | § 2 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
 | § 2 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, k), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 2 Abs. 1, k), 10. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 28 |
 | § 3 Abs. 1, b), 3. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 3 Abs. 1, b), 7. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 3 Abs. 1, c), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
@@ -766,6 +776,7 @@ GS 94, 269
 | § 3 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
 | § 3 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 3 Abs. 1, k), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 3 Abs. 1, k), 10. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 28 |
 | § 4 Abs. 1, a), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, a), 4. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, a), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -785,6 +796,7 @@ GS 94, 269
 | § 4 Abs. 1, f), 8. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, f), 10. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 57 |
 | § 4 Abs. 1, g), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, g), 6. | 01.07.2020 | 01.01.2020 | geändert | GS 2020, 40 |
 | § 4 Abs. 1, h), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, h), 7. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 5 Abs. 1, a) | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -800,6 +812,7 @@ GS 94, 269
 | § 6 Abs. 1, b), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, b), 2. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, b), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, b), 3. | 07.05.2019 | 01.01.2020 | geändert | GS 2019, 16 |
 | § 6 Abs. 1, b), 4. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, c), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, c), 2. | 11.03.2008 | 01.01.2008 | geändert | - |
@@ -814,3 +827,5 @@ GS 94, 269
 | § 6 Abs. 1, e), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, e), 7. | 25.01.2005 | 01.01.2005 | eingefügt | - |
 | § 6 Abs. 1, f), 2. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, f), 3. | 11.12.2019 | 01.01.2020 | geändert | GS 2019, 53 |
+| § 6 Abs. 1, f), 4. | 11.12.2019 | 01.01.2020 | aufgehoben | GS 2019, 53 |
