@@ -1,21 +1,21 @@
 ---
 jurisdiction: "ZG"
 number: "531.1"
-title: "Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
+title: "Gesetz für den Zivilschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/531.1/versions/769/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/531.1/versions/2052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20308"
 format: "lexwork"
 ---
 
 531.1
 
-Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz
+Gesetz<br>für den Zivilschutz \*
 
-(EG BZG)
+(Zivilschutzgesetz)
 
-Vom 30. September 2010 (Stand 1. Januar 2011)
+Vom 30. September 2010 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -123,12 +123,12 @@ beschliesst:
 
 # 4. Dienstleistungen
 
-###### § 11 Einsätze bei Katastrophen und Notlagen
+###### § 11 Einsätze bei Grossereignissen, Katastrophen und Notlagen \*
 
 <sup>1</sup> Zuständig zur Aufbietung von Zivilschutzformationen sind
 
 - a) die Stabschefin oder der Stabschef des kantonalen Führungsstabes bzw. die Stellvertretung für die ganze Zivilschutzorganisation während längstens sieben Einsatztagen;
-- b) die Leiterin oder der Leiter des Katastrophenstabes bzw. ihre Stellvertretung für maximal 500 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
+- b) \* …
 - c) die Zivilschutzkommandantin oder der Zivilschutzkommandant bzw. ihre Stellvertretung für maximal 500 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
 - d) die Einsatzleiterin oder der Einsatzleiter der Zuger Polizei für maximal 100 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
 - e) die Einsatzleiterin und der Einsatzleiter der gemeindlichen Feuerwehr und der Stützpunktfeuerwehr für maximal 100 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>2</sup> Einsätze bis zur Dauer eines Monats bewilligt die Sicherheitsdirektion; längere Einsätze unterliegen der Bewilligung durch den Regierungsrat.
 
-<sup>3</sup> Aufgebote gemäss Abs. 1 Bst. b) sowie Buchstaben d) und e) erfolgen in Absprache mit der Zivilschutzkommandantin resp. dem Zivilschutzkommandanten oder der diensthabenden Pikettoffiziersperson.
+<sup>3</sup> Aufgebote gemäss Abs. 1 Bst. d und e erfolgen in Absprache mit der Zivilschutzkommandantin resp. dem Zivilschutzkommandanten oder der diensthabenden Pikettoffiziersperson. \*
 
 ###### § 12 Einsätze für Aufräum- und Instandstellungsarbeiten
 
@@ -289,12 +289,20 @@ GS 30, 755
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.09.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 755 |
+| 26.09.2019 | 01.01.2020 | Erlasstitel | geändert | GS 2019/088 |
+| 26.09.2019 | 01.01.2020 | § 11 | Titel geändert | GS 2019/088 |
+| 26.09.2019 | 01.01.2020 | § 11 Abs. 1, b) | aufgehoben | GS 2019/088 |
+| 26.09.2019 | 01.01.2020 | § 11 Abs. 3 | geändert | GS 2019/088 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.09.2010 | 01.01.2011 | Erstfassung | GS 30, 755 |
+| Erlasstitel | 26.09.2019 | 01.01.2020 | geändert | GS 2019/088 |
+| § 11 | 26.09.2019 | 01.01.2020 | Titel geändert | GS 2019/088 |
+| § 11 Abs. 1, b) | 26.09.2019 | 01.01.2020 | aufgehoben | GS 2019/088 |
+| § 11 Abs. 3 | 26.09.2019 | 01.01.2020 | geändert | GS 2019/088 |
 
 [^1]: SR 520.1
 [^2]: SR 520.11
