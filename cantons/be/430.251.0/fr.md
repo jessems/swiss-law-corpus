@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/116815/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/116821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.08.2019)
+du 28.03.2007 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -71,7 +71,7 @@ soient pas applicables. *
 3
 
 Les conditions d'engagement dans les écoles professionnelles subventionnées par le canton mentionnées ci-après sont soumises au droit privé et sont
-consignées dans un règlement devant être approuvé par l'Office de l'enseigne ment secondaire du 2e degré et de la formation professionnelle: *
+consignées dans un règlement devant être approuvé par l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle: *
 a*
 b*
 
@@ -383,7 +383,7 @@ Art. 21
 Poste acceptable
 1
 Un ou plusieurs postes sont considérés comme acceptables, s’ils le sont au
-sens de l’article 31 LPers ainsi que des articles 12, 13, 15 et 17 de l’ordonnance du 20 avril 2005 sur le placement (OPlac)1). *
+sens de l’article 31 LPers ainsi que des articles 12, 13, 15 et 17 de l’ordonnance du 20 avril 2005 sur le placement (OPlac) 1). *
 2
 
 Enseigner dans un degré d’enseignement supérieur est également considéré
@@ -633,15 +633,16 @@ RSB 153.011.1
 Art. 35
 Certificat médical *
 1
-Si l’enseignant ou l’enseignante est absente pendant plus de cinq jours pour
-cause de maladie ou d’accident, un certificat médical indiquant la durée présumée de l’absence doit être envoyé à la direction d’école au plus tard le cin quième jour.
+Toute absence pour cause de maladie ou d’accident doit être immédiatement
+signalée à la direction de l’école. Un certificat médical indiquant la durée présumée de l’absence doit être fourni au plus tard le quatrième jour en cas d‘accident et au plus tard le sixième jour en cas de maladie. *
 2
 
 Lorsque de courtes absences allant de un à cinq jours interviennent à plusieurs reprises, la direction d’école peut exiger le certificat médical plus tôt. *
 3
 
-Si l’absence pour cause de maladie dure plus longtemps, un nouveau certificat médical doit être produit tous les deux mois. L’autorité d’engagement peut
-exiger la présentation d’un certificat médical précisant la date à laquelle le tra vail pourra être repris partiellement ou totalement ainsi que la nécessité d’engager des mesures visant à faciliter la réintégration dans le processus de travail. *
+Si l’absence pour cause de maladie ou d'accident dure plus longtemps, un
+nouveau certificat médical doit être produit tous les deux mois. L’autorité d’engagement peut exiger la présentation d’un certificat médical précisant la date à
+laquelle le travail pourra être repris partiellement ou totalement ainsi que la nécessité d’engager des mesures visant à faciliter la réintégration dans le processus de travail. *
 4
 
 La direction d’école transmet le certificat médical à la Section du personnel de
@@ -679,7 +680,7 @@ Art. 36
 Disposition générale
 1
 L’octroi de prestations en nature et d’indemnités communales, d’indemnités
-de fonction, d’allocations liées au marché de l’emploi ou de primes à la perfor mance ou à l’innovation n’est pas autorisé. L’article 36a est réservé. *
+de fonction, d’allocations liées au marché de l’emploi ou de primes à la performance ou à l’innovation n’est pas autorisé. L’article 36a est réservé. *
 Art. 36a * Allocation de fonction
 1
 L’attribution temporaire de tâches supplémentaires aux enseignants et enseignantes du degré secondaire II ou des écoles supérieures pendant une période de trois mois au moins peut donner lieu au versement d’une allocation de
@@ -1084,7 +1085,7 @@ exemption doit être compensée.
 Art. 62
 Corps enseignant ayant un faible taux d’activité
 1
-Si l’enseignant ou l’enseignante a un faible taux d’activité, l’autorité d'engage ment peut le ou la décharger de certaines des activités constitutives de son
+Si l’enseignant ou l’enseignante a un faible taux d’activité, l’autorité d'engagement peut le ou la décharger de certaines des activités constitutives de son
 mandat et la direction d’école de son obligation de présence aux termes de
 l’article 61.
 
@@ -1120,7 +1121,7 @@ satisfaction au travail et utilisation des ressources personnelles,
 c
 détermination d’objectifs et mesures de formation continue,
 d
-futur degré d’occupation, planification éventuelle des congés et de la retraite,
+futur degré d’occupation, planification éventuelle des congés et de la re traite,
 e
 conditions et climat de travail à l’école.
 3
@@ -1260,7 +1261,7 @@ Art. 72a *
 Toute personne enseignant dans un établissement visé à l’article 2, alinéa 1,
 lettres e à h LSE qui reçoit une contribution de plus de 3000 francs aux coûts
 d’une formation continue ou se voit accorder un congé payé totalisant plus de
-dix jours ouvrés s’engage par écrit, avant le début de la formation, à rembour ser ces dépenses.
+dix jours ouvrés s’engage par écrit, avant le début de la formation, à rembourser ces dépenses.
 2
 
 Les articles 176 et 178a à 182 OPers s’appliquent par analogie. L’Office des
@@ -1764,7 +1765,7 @@ Les actes législatifs suivants sont modifiés:
 
 Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la
 Direction de l’instruction publique (OO INS)1):
-Ordonnance du 30 janvier 1985 sur les jardins d’enfants (OJE)2):
+Ordonnance du 30 janvier 1985 sur les jardins d’enfants (OJE) 2):
 Ordonnance du 4 août 1993 sur l’école obligatoire (OEO) 3):
 Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) 4):
 Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP)5):
@@ -3047,6 +3048,8 @@ Décision
 30.05.2018
 30.05.2018
 19.09.2018
+06.11.2019
+06.11.2019
 
 44
 Entrée en vigueur
@@ -3068,6 +3071,8 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2019
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -3093,6 +3098,8 @@ Titre 9.2b
 Annexe 1
 Annexe 1A
 Annexe 4
+Art. 35 al. 1
+Art. 35 al. 3
 
 modifié
 introduit
@@ -3112,6 +3119,8 @@ modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
+modifié
 
 16-071
 16-071
@@ -3131,6 +3140,8 @@ Contenu modifié
 18-044
 18-044
 18-067
+19-066
+19-066
 
 45
 
@@ -3610,7 +3621,9 @@ Art. 33 al. 6
 Art. 34
 Art. 34 al. 1
 Art. 35
+Art. 35 al. 1
 Art. 35 al. 2
+Art. 35 al. 3
 Art. 35 al. 3
 Art. 35 al. 4
 Art. 35 al. 5
@@ -3644,8 +3657,6 @@ Art. 49 al. 4
 Art. 49 al. 5
 Art. 50 al. 1
 Art. 50 al. 1
-Art. 60 al. 3
-Art. 61 al. 1
 
 26.02.2014
 15.10.2008
@@ -3655,8 +3666,10 @@ Art. 61 al. 1
 26.10.2016
 26.10.2016
 26.02.2014
+06.11.2019
 26.02.2014
 26.02.2014
+06.11.2019
 26.02.2014
 26.02.2014
 26.02.2014
@@ -3689,8 +3702,6 @@ Art. 61 al. 1
 26.02.2014
 03.03.2010
 10.01.2013
-10.01.2013
-03.03.2010
 
 Entrée en vigueur
 01.08.2014
@@ -3701,8 +3712,10 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2014
+01.01.2020
 01.08.2014
 01.08.2014
+01.01.2020
 01.08.2014
 01.08.2014
 01.08.2014
@@ -3735,8 +3748,6 @@ Entrée en vigueur
 01.08.2014
 01.08.2010
 01.08.2013
-01.08.2013
-01.08.2010
 
 Modification
 
@@ -3753,27 +3764,19 @@ titre modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
 modifié
 modifié
 abrogé
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3783,6 +3786,14 @@ modifié
 introduit
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -3795,8 +3806,10 @@ modifié
 16-071
 16-071
 14-31
+19-066
 14-31
 14-31
+19-066
 14-31
 14-31
 14-31
@@ -3829,8 +3842,6 @@ modifié
 14-31
 10-27
 13-9
-13-9
-10-27
 
 430.251.0
 
@@ -3840,6 +3851,8 @@ Elément
 
 Décision
 
+Art. 60 al. 3
+Art. 61 al. 1
 Art. 61 al. 1
 Art. 61 al. 1
 Art. 66 al. 1
@@ -3882,10 +3895,10 @@ Art. 90 al. 1
 Art. 90 al. 2
 Titre 9.2a
 Art. 91
-Art. 91 al. 1
-Art. 91 al. 1
 
 10.01.2013
+03.03.2010
+10.01.2013
 26.02.2014
 03.03.2010
 03.03.2010
@@ -3927,11 +3940,11 @@ Art. 91 al. 1
 26.02.2014
 26.02.2014
 26.02.2014
-03.03.2010
-10.01.2013
 
 Entrée en vigueur
 01.08.2013
+01.08.2010
+01.08.2013
 01.08.2014
 01.08.2010
 01.08.2010
@@ -3973,13 +3986,13 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2010
-01.08.2013
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4022,10 +4035,10 @@ modifié
 modifié
 introduit
 titre modifié
-modifié
-modifié
 
 13-9
+10-27
+13-9
 14-31
 10-27
 10-27
@@ -4067,8 +4080,6 @@ modifié
 14-31
 14-31
 14-31
-10-27
-13-9
 
 49
 
@@ -4078,6 +4089,8 @@ Elément
 
 Décision
 
+Art. 91 al. 1
+Art. 91 al. 1
 Art. 91 al. 1
 Art. 91 al. 2
 Art. 91 al. 2
@@ -4120,9 +4133,9 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
-Annexe 1
-Annexe 1
 
+03.03.2010
+10.01.2013
 26.02.2014
 10.01.2013
 26.02.2014
@@ -4165,10 +4178,10 @@ Annexe 1
 03.03.2010
 26.02.2014
 26.10.2016
-15.02.2017
-30.05.2018
 
 Entrée en vigueur
+01.08.2010
+01.08.2013
 01.08.2015
 01.08.2013
 01.08.2015
@@ -4211,13 +4224,13 @@ Entrée en vigueur
 01.08.2010
 01.08.2014
 01.08.2017
-01.08.2017
-01.08.2018
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4260,9 +4273,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+10-27
+13-9
 14-31
 13-9
 14-31
@@ -4305,8 +4318,6 @@ Contenu modifié
 10-27
 14-31
 16-071
-17-010
-18-044
 
 430.251.0
 
@@ -4316,6 +4327,8 @@ Elément
 
 Décision
 
+Annexe 1
+Annexe 1
 Annexe 1A
 Annexe 1A
 Annexe 1A
@@ -4335,6 +4348,8 @@ Annexe 4
 Annexe 4
 Annexe 4
 
+15.02.2017
+30.05.2018
 26.02.2014
 26.10.2016
 15.02.2017
@@ -4355,6 +4370,8 @@ Annexe 4
 19.09.2018
 
 Entrée en vigueur
+01.08.2017
+01.08.2018
 01.08.2014
 01.08.2017
 01.08.2017
@@ -4378,6 +4395,8 @@ Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 Contenu modifié
@@ -4397,6 +4416,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+17-010
+18-044
 14-31
 16-071
 17-010
