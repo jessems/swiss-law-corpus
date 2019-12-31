@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/131167/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/131171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2019)
+du 24.10.2007 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
@@ -176,10 +176,12 @@ tard dès le 1.1.2010)2), Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-S
 Art. A1-2 * Conférence régionale des transports de la Haute-Argovie (CRT
 2) / Conférence régionale de la Haute-Argovie
 1
-Communes de la CRT 2 / Conférence régionale de la Haute-Argovie: Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach, Busswil bei
-Melchnau, Dürrenroth (au plus tard jusqu'au 31.12.2009), Eriswil, Farnern,
-Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen,
-Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
+Communes de la CRT 2 / Conférence régionale de la Haute-Argovie:
+Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
+Busswil bei Melchnau, Dürrenroth (au plus tard jusqu'au 31.12.2009), Eriswil,
+Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE),
+Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei
+Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau, Wyssachen. *
 Art. A1-3 * Conférence régionale des transports de l'Emmental (CRT 3) /
 Conférence régionale de l'Emmental
 1
@@ -240,19 +242,18 @@ dès le 1.1.2010)4), Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Fere
 1.1.2010)5), Gerzensee, Grosshöchstetten (au plus tard dès le 1.1.2010) 6),
 Guggisberg, Gurbrü, Häutligen (au plus tard dès le 1.1.2010) 7), Herbligen (au
 plus tard dès le 1.1.2010)8), Hindelbank (au plus tard jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (au plus tard
-jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach,
-Köniz, Kernenried (au plus tard jusqu'au 31.12.2009), Krauchthal (au plus tard
-jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010) 9),
-Laupen, Linden (au plus tard dès le 1.1.2010)10), Lohnstorf (au plus tard dès le
-1.1.2010)11), Mattstetten, Meikirch, Mirchel (au plus tard dès le 1.1.2010) 12),
-Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler,
-Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le
-1.1.2010)13), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le
-1.1.2010)14), Oberhünigen (au plus tard dès le 1.1.2010) 15), Oberthal (au plus
-tard dès le 1.1.2010)16), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
-tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schüpfen (au plus tard jusqu'au 31.12.2009), 90a. Schwarzenburg,
-Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (au plus
-tard dès le 1.1.2010)17), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern,
+jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen
+(au plus tard jusqu'au 31.12.2009), Krauchthal (au plus tard jusqu'au
+31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010) 9), Laupen,
+Linden (au plus tard dès le 1.1.2010) 10), Mattstetten, Meikirch, Mirchel (au plus
+tard dès le 1.1.2010)11), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le
+1.1.2010)12), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le
+1.1.2010)13), Oberhünigen (au plus tard dès le 1.1.2010) 14), Oberthal (au plus
+tard dès le 1.1.2010)15), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
+tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schüpfen (au plus tard jusqu'au 31.12.2009), Schwarzenburg, Stettlen,
+Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (au
+plus tard dès le 1.1.2010)16), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei
+Bern, Worb, Zäziwil (au plus tard dès le 1.1.2010)17), Zollikofen, Zuzwil (BE). *
 1)
 
 auparavant: CRT Emmental
@@ -274,7 +275,7 @@ auparavant: CRT Emmental
 10)
 auparavant: CRT Emmental
 11)
-auparavant: CRT Oberland Ouest
+auparavant: CRT Emmental
 12)
 auparavant: CRT Emmental
 13)
@@ -293,17 +294,16 @@ auparavant: CRT Emmental
 
 762.413
 
-Worb, Zäziwil (au plus tard dès le 1.1.2010)1), Zollikofen, Zuzwil (BE). *
 Art. A1-5 * Conférence régionale des transports de l'Oberland occidental
 (CRT 5) / Conférence régionale de Thoune- Oberland occidental
 1
 Communes de la CRT 5 / Conférence régionale de Thoune-Oberland occidental:
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni,
 Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
-Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Lohnstorf (au plus tard jusqu'au 31.12.2009), Noflen (au
-plus tard jusqu'au 31.12.2009), Oberhofen am Thunersee, Oberlangenegg,
-Oberwil im Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen,
-Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, StockenHöfen , Teuffenthal (BE), Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg.
+Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im
+Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Seftigen,
+Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE),
+Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
 Art. A1-6 * Conférence régionale des transports de l'Oberland oriental (CRT
 6) / Conférence régionale de l'Oberland oriental
 1
@@ -313,10 +313,6 @@ Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal,
 Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil.
 
 Berne, le 24 octobre 2007
-
-1)
-
-auparavant: CRT Emmental
 
 Au nom du Conseil-exécutif,
 le président: Gasche
@@ -351,6 +347,9 @@ Décision
 16.11.2016
 22.11.2017
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
 
 Entrée en vigueur
 01.01.2008
@@ -376,6 +375,9 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -406,8 +408,14 @@ Art. A1-3 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
+Art. A1-2 al. 1
+Art. A1-4 al. 1
+Art. A1-5 al. 1
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -454,6 +462,9 @@ modifié
 16-082
 17-063
 18-101
+19-068
+19-068
+19-068
 
 9
 
@@ -474,6 +485,7 @@ Art. A1-2
 Art. A1-2 al. 1
 Art. A1-2 al. 1
 Art. A1-2 al. 1
+Art. A1-2 al. 1
 Art. A1-3
 Art. A1-3 al. 1
 Art. A1-3 al. 1
@@ -485,7 +497,9 @@ Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
+Art. A1-4 al. 1
 Art. A1-5
+Art. A1-5 al. 1
 Art. A1-6
 
 24.10.2007
@@ -498,6 +512,7 @@ Art. A1-6
 15.10.2008
 11.11.2009
 28.10.2015
+06.11.2019
 06.11.2013
 15.10.2008
 28.10.2015
@@ -509,7 +524,9 @@ Art. A1-6
 16.11.2016
 22.11.2017
 28.11.2018
+06.11.2019
 06.11.2013
+06.11.2019
 06.11.2013
 
 Entrée en vigueur
@@ -523,6 +540,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2010
 01.01.2016
+01.01.2020
 01.01.2014
 01.01.2010
 01.01.2016
@@ -534,7 +552,9 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
 
 Modification
@@ -542,6 +562,9 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -575,6 +598,7 @@ modifié
 08-115
 09-142
 15-89
+19-068
 13-98
 08-115
 15-89
@@ -586,5 +610,7 @@ modifié
 16-082
 17-063
 18-101
+19-068
 13-98
+19-068
 13-98
