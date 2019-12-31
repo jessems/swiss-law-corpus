@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2019-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/2510/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/3093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kinder- und Jugendhilfe
 
-Vom 03.12.2013 (Stand 01.12.2019)
+Vom 03.12.2013 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -175,6 +175,8 @@ beschliesst:
 
 <sup>3</sup> Beiträge an die Aufenthalts- und Betreuungskosten in ausserkantonalen Wohnheimen werden ausgerichtet, wenn Angebot und Kosten eines geeigneten Platzes im interkantonalen Vergleich angemessen sind.
 
+<sup>3<sup>bis</sup></sup> Das Amt leistet Beiträge gemäss Art. 22 Abs. 2 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^7]. \*
+
 <sup>4</sup> … \*
 
 <sup>5</sup> Der Beitrag wird für den Eintritts- und Austrittsmonat abhängig vom Eintritts- bzw. Austrittsdatum anteilsmässig ausgerichtet. \*
@@ -225,7 +227,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>2</sup> Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
 
-<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 2013[^7] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen. \*
+<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 2013[^8] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen. \*
 
 <sup>4</sup> Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
 
@@ -301,7 +303,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>1</sup> Kindesschutzrechtliche Anordnungen im Sinne dieser Verordnung sind:
 
-- a. die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB[^8] gegenüber Minderjährigen angeordneten Unterbringungen,
+- a. die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB[^9] gegenüber Minderjährigen angeordneten Unterbringungen,
 - b. die durch die Kindesschutzbehörde gestützt auf Artikel 327c Absatz 3/Artikel 428 Absatz 1 ZGB oder durch den Vormund gestützt auf Artikel 327c Absatz 1 ZGB gegenüber Kindern unter Vormundschaft angeordneten Unterbringungen,
 - c. die durch das Gericht gestützt auf Artikel 315a Absatz 1 ZGB gegenüber Minderjährigen angeordneten Unterbringungen.
 
@@ -331,7 +333,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>3</sup> Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
 
-<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober 2007[^9] an der Deckung der Kosten der stationären Unterbringung.
+<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober 2007[^10] an der Deckung der Kosten der stationären Unterbringung.
 
 <sup>5</sup> Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. \*
 
@@ -460,17 +462,17 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>2</sup> Bestehende Verfügungen behalten bis zum Ablauf ihrer Befristung grundsätzlich ihre Gültigkeit.
 
-<sup>3</sup> Führen die Bestimmungen der §§ 28 - 37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^10] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
+<sup>3</sup> Führen die Bestimmungen der §§ 28 - 37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^11] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
 
 ###### § 39 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 15. Januar 2002[^11] über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^12]
+<sup>1</sup> Die Verordnung vom 15. Januar 2002[^12] über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^13]
 
-<sup>2</sup> Die Verordnung vom 12. März 2013[^13] über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^14]
+<sup>2</sup> Die Verordnung vom 12. März 2013[^14] über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^15]
 
 ###### § 40 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 5. September 2006[^15] über die Kinder- und Jugendhilfe wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 5. September 2006[^16] über die Kinder- und Jugendhilfe wird aufgehoben.
 
 ###### § 41 Inkrafttreten
 
@@ -527,6 +529,7 @@ GS 38.0318
 | 26.11.2019 | 01.12.2019 | § 21 Abs. 1 | geändert | GS 2019.068 |
 | 26.11.2019 | 01.12.2019 | § 25 Abs. 1, Bst. e. | aufgehoben | GS 2019.068 |
 | 26.11.2019 | 01.12.2019 | § 27b | eingefügt | GS 2019.068 |
+| 14.09.2021 | 01.01.2020 | § 14 Abs. 3<sup>bis</sup> | eingefügt | GS 2021.078 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -546,6 +549,7 @@ GS 38.0318
 | § 11 Abs. 1, Bst. b. | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
 | § 13a | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
 | § 14 Abs. 1 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 14 Abs. 3<sup>bis</sup> | 14.09.2021 | 01.01.2020 | eingefügt | GS 2021.078 |
 | § 14 Abs. 4 | 26.11.2019 | 01.12.2019 | aufgehoben | GS 2019.068 |
 | § 14 Abs. 5 | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
 | § 17 Abs. 4 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
@@ -584,12 +588,13 @@ GS 38.0318
 [^4]: SR 211.222.338
 [^5]: SR 211.222.338
 [^6]: GS 36.0153, SGS 211
-[^7]: GS 38.0081, SGS 153.18
-[^8]: SR 210
-[^9]: GS 36.0303, SGS 850.19
-[^10]: GS 35.971, SGS 850.15
-[^11]: GS 34.0399, SGS 261.31
-[^12]: GS 38.330
-[^13]: GS 38.0081, SGS 153.18
-[^14]: GS 38.331
-[^15]: GS 35.971, SGS 850.15
+[^7]: SGS 855.2
+[^8]: GS 38.0081, SGS 153.18
+[^9]: SR 210
+[^10]: GS 36.0303, SGS 850.19
+[^11]: GS 35.971, SGS 850.15
+[^12]: GS 34.0399, SGS 261.31
+[^13]: GS 38.330
+[^14]: GS 38.0081, SGS 153.18
+[^15]: GS 38.331
+[^16]: GS 35.971, SGS 850.15
