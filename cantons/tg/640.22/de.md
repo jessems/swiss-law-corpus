@@ -1,90 +1,64 @@
 ---
 jurisdiction: "TG"
 number: "640.22"
-title: "Verordnung des Regierungsrates über die pauschale Steueranrechnung"
+title: "Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/88357/de"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.22/versions/2187/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17891"
-format: "pdf"
+format: "lexwork"
 ---
 
 640.22
 
-Verordnung des Regierungsrates über die pauschale
-Steueranrechnung
-vom 23. September 1968 (Stand 1. Januar 2012)
+Verordnung über die Anrechnung ausländischer Quellensteuern \*
 
-§ 1
-1 Mit dem Vollzug des Bundesratsbeschlusses vom 22. August 1967 über die Durchführung der in den Abkommen des Bundes zur Vermeidung der Doppelbesteuerung
-vorgesehenen Entlastung für ausländische Steuern (pauschale Steueranrechnung) 1)
-wird die kantonale Steuerverwaltung beauftragt.
-§ 2
-1 Der Antrag auf pauschale Steueranrechnung ist auf vorgeschriebenem Formular
-einzureichen, und zwar für natürliche Personen beim Gemeindesteueramt ihrer
-Wohnortsgemeinde, für juristische Personen bei der kantonalen Steuerverwaltung.
-2 … *
-§ 3
-1 Der gemäss Artikel 20 des Bundesratsbeschlusses nicht zu Lasten des Bundes gehende Anteil der Rückerstattung wird (im Verhältnis der Staatssteuer zu den
-Gemeindesteuern) unter Kanton und denjenigen Gemeinden aufgeteilt, in denen der
-Steuerpflichtige die entsprechenden Kapitalerträge versteuert.
-2 Die Abrechnung mit Bund und Gemeinden wird durch die kantonale Steuerverwaltung vorgenommen. *
-§ 4*
-1 Die Bestimmungen der Verordnung des Regierungsrates vom 24. November 1992
-zum Bundesgesetz über die Verrechnungssteuer 2) finden sinngemäss Anwendung.
-§ 5
-1 Dieser Beschluss tritt mit der Veröffentlichung in Kraft 3).
+vom 23.09.1968 (Stand 01.01.2020)
 
-1)
-2)
-3)
+###### § 1
 
-SR 672.201
-642.2
-In Kraft getreten auf den 28. September 1968.
+<sup>1</sup> Mit dem Vollzug der Verordnung des Bundesrates vom 22. August 1967 über die Anrechnung ausländischer Quellensteuern (VStA)[^1] wird die kantonale Steuerverwaltung beauftragt. \*
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 2
 
-1
+<sup>1</sup> Der Antrag auf Anrechnung ausländischer Quellensteuern ist auf einem besonderen Formular einzureichen und zwar: \*
 
-640.22
+- 1. \* natürliche Personen beim Gemeindesteueramt, wo die Antragstellerin oder der Antragsteller am Ende der Steuerperiode, in der die Erträge fällig wurden, ansässig war;
+- 2. \* juristische Personen bei der kantonalen Steuerverwaltung.
 
-RRV Pauschale Steueranrechnung
+<sup>2</sup> … \*
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 2 Abs. 2
-§ 2 Abs. 2
-§ 3 Abs. 2
-§4
+###### § 3
 
-2
+<sup>1</sup> Die Aufteilung der anrechenbaren ausländischen Quellensteuern gemäss Art. 20 der VStA erfolgt im Verhältnis der tatsächlichen Steuerbelastungen von Bund, Kanton und denjenigen Gemeinden, in denen die steuerpflichtige Person die entsprechenden Erträge versteuert hat. Der kantonale Anteil an der direkten Bundessteuer gemäss Art. 196 Abs. 1 des Bundesgesetzes über die direkte Bundessteuer (DBG)[^2] geht zu Lasten des Kantons. \*
 
-Beschluss
-23.09.1968
-07.12.2004
-29.11.2011
-07.12.2004
-07.12.2004
+<sup>2</sup> Die Abrechnung mit Bund und Gemeinden wird durch die kantonale Steuerverwaltung vorgenommen. \*
 
-Inkrafttreten
-28.09.1968
-01.01.2005
-01.01.2012
-01.01.2005
-01.01.2005
+###### § 4 \*
 
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-geändert
+<sup>1</sup> Die Bestimmungen der Verordnung des Regierungsrates vom 24. November 1992 zum Bundesgesetz über die Verrechnungssteuer[^3] finden sinngemäss Anwendung.
 
-Amtsblatt
+###### § 5 \* …
+
 39/1968
-49/2004
-48/2011
-49/2004
-49/2004
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 23.09.1968 | 28.09.1968 | Erstfassung | 39/1968 |
+| Erlasstitel | 10.12.2019 | 01.01.2020 | geändert | ABl. 50/2019 |
+| § 1 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | ABl. 50/2019 |
+| § 2 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | ABl. 50/2019 |
+| § 2 Abs. 1, 1. | 10.12.2019 | 01.01.2020 | eingefügt | ABl. 50/2019 |
+| § 2 Abs. 1, 2. | 10.12.2019 | 01.01.2020 | eingefügt | ABl. 50/2019 |
+| § 2 Abs. 2 | 07.12.2004 | 01.01.2005 | geändert | 49/2004 |
+| § 2 Abs. 2 | 29.11.2011 | 01.01.2012 | aufgehoben | 48/2011 |
+| § 3 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | ABl. 50/2019 |
+| § 3 Abs. 2 | 07.12.2004 | 01.01.2005 | geändert | 49/2004 |
+| § 4 | 07.12.2004 | 01.01.2005 | geändert | 49/2004 |
+| § 5 | 10.12.2019 | 01.01.2020 | aufgehoben | ABl. 50/2019 |
+
+[^1]: SR 672.201
+[^2]: SR 642.11
+[^3]: RB 642.2
