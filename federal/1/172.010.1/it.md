@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20190201-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° febbraio 2019)
+del 25 novembre 1998 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47, 57c capoverso 2 e 57g capoverso 1 della legge del
@@ -3052,7 +3052,7 @@ del 12 nov. 2014 (promozione e coordinamento del settore universitario svizzero)
 1° lug. 2015 (RU 2015 2239), dal n. II dell’O del 9 dic. 2016 (RU 2016 4813), dal n. 1
 dell’all. all’O del 15 nov. 2017 (RU 2017 6607), dal n. I dell’O del 21 set. 2018 (RU 2018
 3475), dai n. II delle O del 17 ott. 2018 (RU 2018 3843) e del 14 dic. 2018, in vigore dal
-1° feb. 2019 (RU 2019 155).
+1° gen. 2020 (RU 2019 155).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -3147,23 +3147,19 @@ Commissione federale del design
 Commissione federale per la nutrizione
 Commissione federale del cinema
 Commissione federale della fondazione Gottfried Keller
-Commissione federale per i problemi inerenti all’alcool
 Commissione federale delle prestazioni generali e delle questioni
 fondamentali
 Commissione federale delle analisi, dei mezzi e degli apparecchi
 Commissione federale dell’assicurazione per la vecchiaia, i superstiti
 e l’invalidità
 Commissione federale della previdenza professionale
-Commissione federale per le questioni legate alla dipendenza
 Commissione federale per le questioni femminili
 Commissione federale per le vaccinazioni
-Commissione federale per la sicurezza alimentare internazionale
 Commissione federale per l’infanzia e la gioventù
 Commissione federale per la preparazione e la risposta alle
 pandemie
 Commissione federale per le questioni relative alle infezioni
 sessualmente trasmissibili
-Commissione federale per la prevenzione del tabagismo
 Commissione federale contro il razzismo
 Commissione federale per le questioni familiari
 Commissione federale delle belle arti
@@ -3175,6 +3171,8 @@ Commissione per la diffusione della formazione svizzera all’estero
 Commissione federale per gli affari riguardanti la Convenzione sulla
 protezione delle specie
 Commissione per gli impianti di stabulazione
+Commissione federale per le questioni relative alle dipendenze e alla
+prevenzione delle malattie non trasmissibili
 
 50
 
@@ -3212,12 +3210,9 @@ Commissione federale dell’abitazione
 Commissione federale di accreditamento
 Commissione federale di maturità professionale
 Ufficio federale di conciliazione per i conflitti collettivi di lavoro
-Commissione federale per i responsabili della formazione professionale
-Commissione federale per le scuole specializzate superiori
 Commissione federale per le questioni spaziali
 Commissione federale delle borse per studenti stranieri
 Forum PMI
-Commissione federale delle denominazioni di origine e delle indicazioni geografiche
 Commissione per la politica economica
 Commissione degli appalti pubblici Confederazione-Cantoni
 Consiglio della ricerca agronomica
@@ -3226,17 +3221,6 @@ Commissione tripartita federale per le misure accompagnatorie alla
 libera circolazione delle persone
 Commissione peritale per le questioni relative alle tariffe doganali
 Commissione federale per la consulenza al Punto di contatto nazionale per le Linee guida dell’OCSE destinate alle imprese multinazionali
-
-51
-
-172.010.1
-
-Consiglio federale e Amministrazione federale
-
-Dipartimento
-competente
-
-Commissione extraparlamentare
 
 DATEC
 
@@ -3250,8 +3234,13 @@ Commissione federale delle inchieste presso i giovani e le reclute
 Commissione federale per la telematica in ambito di salvataggio e
 sicurezza
 Commissione dell’armamento
+51
+
+172.010.1
 
 2.
+
+Consiglio federale e Amministrazione federale
 
 Commissioni di vigilanza sul mercato: categoria di indennizzo,
 importo forfetario e attribuzione ai dipartimenti
