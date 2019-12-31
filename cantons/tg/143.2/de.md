@@ -3,138 +3,96 @@ jurisdiction: "TG"
 number: "143.2"
 title: "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/89746/de"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/143.2/versions/2016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18103"
-format: "pdf"
+format: "lexwork"
 ---
 
 143.2
 
-Verordnung des Regierungsrates über den Vollzug der
-Bundesgesetzgebung über die Ausweise für Schweizer
-Staatsangehörige
-vom 16. Februar 2010 (Stand 1. März 2012)
+Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige
 
-§ 1
-Geltungsbereich
-1 Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise für
-Schweizer Staatsangehörige (Ausweisgesetz, AwG) 1), der Verordnung des Bundesrates über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung,
-VAwG)2) und der Verordnung des Bundesrates über die Einführung des Passes
-20103).
-§ 2
-Zuständigkeit
-1 Der Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige obliegt der kantonalen Ausweisstelle und im Rahmen von § 3 den
-Einwohnerkontrollen der Gemeinden unter Aufsicht des Departementes für Justiz
-und Sicherheit.
-§ 3
-Antragstellende Behörde
-1 Die Einwohnerkontrolle der Wohnsitzgemeinde ist bei reinen Identitätskartenbestellungen ohne Datenchip antragstellende Behörde. *
-§ 4
-Ausstellende Behörde
-1 Ausstellende Behörde ist die kantonale Ausweisstelle.
-§ 5
-Polizeistelle
-1 Zuständige Polizeistelle im Sinne von Artikel 12 Absatz 2 Buchstaben d und e
-AwG ist das Polizeikommando.
+vom 16.02.2010 (Stand 01.01.2020)
 
-1)
-2)
-3)
+###### § 1 Geltungsbereich
 
-SR 143.1
-SR 143.11
-SR 143.13
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG)[^1], der Verordnung des Bundesrates über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)[^2] und der Verordnung des Bundesrates über die Einführung des Passes 2010[^3].
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 2 Zuständigkeit
 
-1
+<sup>1</sup> Der Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige obliegt der kantonalen Ausweisstelle und im Rahmen von § 3 den Einwohnerkontrollen der Gemeinden unter Aufsicht des Departementes für Justiz und Sicherheit.
 
-143.2
+###### § 3 Antragstellende Behörde
 
-Ausweise für Schweizer Staatsangehörige - RRV
+<sup>1</sup> Die Einwohnerkontrolle der Wohnsitzgemeinde ist bei reinen Identitätskartenbestellungen ohne Datenchip antragstellende Behörde. \*
 
-§ 6
-Meldepflicht
-1 Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Vormundschaftsbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten der kantonalen Ausweisstelle die in Artikel 13 Absatz 1 AwG1) vorgesehenen Meldungen.
-§ 7
-Antrag auf Ausstellung
-1 Wer bei der ausstellenden Behörde einen Ausweis beantragen will, muss grundsätzlich vor der persönlichen Vorsprache seine Personendaten mittels Internet oder Telefon übermitteln.
-2 Das Mitbringen einer digitalen Fotografie durch die antragstellende Person ist
-grundsätzlich ausgeschlossen. Digitale Fotografien von Fotohandelsbetrieben können zugelassen werden, sofern sie den bundesrechtlichen Qualitätsanforderungen genügen und das Einlesen technisch möglich ist.
-§ 8
-Gebühren
-1 Die Gebühren für das Ausstellen der Ausweise und für weitere Dienstleistungen im
-Sinne von Artikel 46 VAwG richten sich nach Anhang 2 der VAwG 2).
-2 Die Gebühren für Auslagen im Sinne von Artikel 49 VAwG richten sich nach den
-Gebührenbestimmungen der leistungserbringenden Behörde.
-§ 9
-Gebührenverteilung
-1 Die Gebühreneinnahmen für die Ausstellung von Pässen, von Pässen und Identitätskarten zusammen zu einem Spezialpreis (Kombiangebote) und von provisorischen Pässen gemäss Anhang 3 der VAwG fallen dem Kanton zu.
-2 Von den Gebühreneinnahmen für einzelne Identitätskarten ohne Datenchip gemäss
-Anhang 3 der VAwG stehen dem Kanton 60 % und den Gemeinden 40 % zu. *
-3 Die Gebühren für weitere Dienstleistungen oder Auslagen im Sinne der Artikel 46
-und 49 VAwG fallen der leistungserbringenden Behörde zu.
-§ 10
-Inkasso
-1 Die Gebühren für die Ausweise sind im Falle von § 3 der antragstellenden und in
-den übrigen Fällen der ausstellenden Behörde zu entrichten.
-2 Die Gebühren für weitere Dienstleistungen und Auslagen im Sinne der Artikel 46
-und 49 VAwG sind der leistungserbringenden Behörde zu entrichten.
+###### § 4 Ausstellende Behörde
 
-1)
-2)
+<sup>1</sup> Ausstellende Behörde ist die kantonale Ausweisstelle.
 
-2
+###### § 5 Polizeistelle
 
-SR 143.1
-SR 143.11
+<sup>1</sup> Zuständige Polizeistelle im Sinne von Art. 12 Abs. 2 lit. d und lit. e AwG ist das Polizeikommando.
 
-Ausweise für Schweizer Staatsangehörige - RRV
+###### § 6 Meldepflicht
 
-143.2
+<sup>1</sup> Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Vormundschaftsbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten der kantonalen Ausweisstelle die in Art. 13 Abs. 1 AwG[^4] vorgesehenen Meldungen.
 
-§ 11
-Gebührenabrechnung
-1 Der Kanton rechnet monatlich mit den antragstellenden Behörden ab.
-§ 12
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates betreffend den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige vom 17. Dezember 2002
-wird aufgehoben.
-§ 13
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. März 2010 in Kraft.
+###### § 7 Antrag auf Ausstellung
 
-3
+<sup>1</sup> Wer bei der ausstellenden Behörde einen Ausweis beantragen will, muss grundsätzlich vor der persönlichen Vorsprache seine Personendaten mittels Internet oder Telefon übermitteln.
 
-143.2
+<sup>2</sup> Die digitale Fotografie wird von der ausstellenden Behörde erfasst. Mitgebrachte Fotografien werden nicht verwendet. \*
 
-Ausweise für Schweizer Staatsangehörige - RRV
+###### § 8 Gebühren
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 3 Abs. 1
-§ 9 Abs. 2
+<sup>1</sup> Die Gebühren für das Ausstellen der Ausweise und für weitere Dienstleistungen im Sinne von Art. 46 VAwG richten sich nach Anhang 2 der VAwG[^5].
 
-4
+<sup>2</sup> Die Gebühren für Auslagen im Sinne von Art. 49 VAwG richten sich nach den Gebührenbestimmungen der leistungserbringenden Behörde.
 
-Beschluss
-16.02.2010
-21.02.2012
-21.02.2012
+<sup>3</sup> Bei persönlicher Vorsprache ohne vorgängigen Antrag auf Ausstellung nach § 7 Abs. 1 wird pro Antrag ein Gebührenzuschlag von Fr. 20 nach Art. 46 Abs. 2 lit. a VAwG erhoben. \*
 
-Inkrafttreten
-01.03.2010
-01.03.2012
-01.03.2012
+###### § 9 Gebührenverteilung
 
-Änderung
-Erstfassung
-geändert
-geändert
+<sup>1</sup> Die Gebühreneinnahmen für die Ausstellung von Pässen, von Pässen und Identitätskarten zusammen zu einem Spezialpreis (Kombiangebote) und von provisorischen Pässen gemäss Anhang 3 der VAwG fallen dem Kanton zu.
 
-Amtsblatt
+<sup>2</sup> Von den Gebühreneinnahmen für einzelne Identitätskarten ohne Datenchip gemäss Anhang 3 der VAwG stehen dem Kanton 60 % und den Gemeinden 40 % zu. \*
+
+<sup>3</sup> Die Gebühren für weitere Dienstleistungen oder Auslagen im Sinne der Art. 46 und Art. 49 VAwG fallen der leistungserbringenden Behörde zu.
+
+###### § 10 Inkasso
+
+<sup>1</sup> Die Gebühren für die Ausweise sind im Falle von § 3 der antragstellenden und in den übrigen Fällen der ausstellenden Behörde zu entrichten.
+
+<sup>2</sup> Die Gebühren für weitere Dienstleistungen und Auslagen im Sinne der Art. 46 und Art. 49 VAwG sind der leistungserbringenden Behörde zu entrichten.
+
+###### § 11 Gebührenabrechnung
+
+<sup>1</sup> Der Kanton rechnet monatlich mit den antragstellenden Behörden ab.
+
+###### § 12 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates betreffend den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige vom 17. Dezember 2002 wird aufgehoben.
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. März 2010 in Kraft.
+
 ABl. 7/2010
-ABl. 8/2012
-ABl. 8/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 16.02.2010 | 01.03.2010 | Erstfassung | ABl. 7/2010 |
+| § 3 Abs. 1 | 21.02.2012 | 01.03.2012 | geändert | ABl. 8/2012 |
+| § 7 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | ABl. 50/2019 |
+| § 8 Abs. 3 | 10.12.2019 | 01.01.2020 | eingefügt | ABl. 50/2019 |
+| § 9 Abs. 2 | 21.02.2012 | 01.03.2012 | geändert | ABl. 8/2012 |
+
+[^1]: SR 143.1
+[^2]: SR 143.11
+[^3]: SR 143.13
+[^4]: SR 143.1
+[^5]: SR 143.11
