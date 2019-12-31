@@ -1,86 +1,71 @@
 ---
 jurisdiction: "GE"
 number: "C 1 50.04"
-title: "Règlement concernant l’octroi de subventions en faveur de la formation sportive des jeunes"
+title: "Règlement concernant l'octroi de subventions en faveur de l'activité physique et sportive des populations à besoins spécifiques et des très jeunes enfants"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180341/fr"
+version: "2020-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_c1_50p04.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31988"
-format: "pdf"
+format: "portal-html"
 ---
 
-Règlement concernant l’octroi de subventions en
-faveur de la formation sportive des jeunes(a)
-(ROSFS)
+**Refonte**
 
-C 1 50.04
+Règlement concernant l'octroi de subventions en faveur de l'activité physique et sportive des populations à besoins spécifiques et des très jeunes enfants<br>(RSAPS)
 
-Tableau historique
-du 16 janvier 1985
-(Entrée en vigueur : 26 janvier 1985)
+du 13 novembre 2019
+
+(Entrée en vigueur : 1<sup>er</sup> janvier 2020)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972 (ci-après : la loi fédérale);
-vu l’ordonnance fédérale concernant « Jeunesse et Sport », du 10 novembre 1980;
-vu l’article 7 de la loi sur le sport, du 14 mars 2014, (4)
+
+vu la loi fédérale sur l'encouragement du sport et de l'activité physique, du 17 juin 2011;
+
+vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur les programmes et les projets d'encouragement du sport, du 25 mai 2012;
+
+vu l’article 7 de la loi sur le sport, du 14 mars 2014;
+
+vu la loi sur la répartition des tâches entre les communes et le canton en matière de sport (3<sup>e</sup> train), du 31 août 2017,
+
 arrête :
-Art. 1 (1) Principe
-1 L’Etat encourage l’encadrement et l’entraînement sportifs des jeunes âgés de 7 à 9 ans (soit du 1 er janvier de l’année où ils ont 7 ans jusqu’au 31 décembre de l’année où ils
-atteignent l’âge de 9 ans), en octroyant une aide financière aux sociétés et aux associations sportives du canton (ci-après : organisations) assurant une telle formation.
-2 Cette aide est complémentaire aux prestations du mouvement « Jeunesse et Sport » réservé aux jeunes sportifs de 10 à 20 ans révolus en vertu de la loi fédérale.
-Art. 2 Département compétent
-Le département de la cohésion sociale (5) (ci-après : département) est chargé de l’application des dispositions du présent règlement.
-Art. 3 Conditions
-Une subvention, calculée sur la base du nombre des participants et du nombre des séances d’entraînement, peut être accordée aux organisations qui :
-a) sont sans but lucratif;
-b) placent leurs activités sous la responsabilité de moniteurs « Jeunesse et Sport » ou d’entraîneurs justifiant d’une formation équivalente;
-c) satisfont aux formalités administratives.
-Art. 4 Directives
-1 Le département édicte chaque année les directives d’exécution nécessaires.
-2 Les directives règlent notamment les disciplines sportives reconnues, l’encadrement des jeunes sportifs, l’annonce, la durée, la fréquence des cours et le retour des listes de
-présences.
-Art. 5 Contrôle
-Les activités sportives doivent se dérouler conformément aux programmes annoncés. Elles sont contrôlées par le département.
-Art. 6 (3) Financement
-Le département inscrit chaque année au projet de budget de la politique publique et du programme concernés la somme totale nécessaire pour le versement des subventions prévues
-à l’article 3.
-Art. 7 (4) Rapport d’activité
-Le département présente chaque année un rapport d’activité au conseil consultatif du sport; il en est fait mention dans le rapport annuel sur la gestion du Conseil d’Etat.
 
-RSG
+###### Art. 1 Principe
 
-Intitulé
+<sup>1</sup> L’Etat encourage la promotion et la pratique d'une activité physique ou sportive des populations à besoins spécifiques.
 
-C 1 50.04
+<sup>2</sup> Cette aide est également destinée à financer des mesures en faveur du sport pour les jeunes n'étant pas soutenues par le programme fédéral « Jeunesse et sport ».
 
-R concernant l’octroi de subventions en faveur de la formation sportive des jeunes
+###### Art. 2 Département compétent
 
-Date d'adoption
+L'application du présent règlement est de la compétence du département chargé du sport et des loisirs (ci-après : département).
 
-Entrée en vigueur
+###### Art. 3 Conditions d'octroi
 
-16.01.1985
+<sup>1</sup> Toute demande de subvention doit faire l'objet d'un dépôt de projet.
 
-26.01.1985
+<sup>2</sup> Le bénéficiaire est une personne morale de droit privé ayant son siège dans le canton et satisfaisant aux critères d'attribution.
 
-13.06.1994
-18.05.2010
-20.08.2014
-01.04.2015
-15.05.2015
-04.09.2018
+<sup>3</sup> Le département, soit pour lui l'office chargé du sport et des loisirs, établit et publie les conditions d'octroi qui précisent les critères d'attribution.
 
-01.07.1994
-18.05.2010
-27.08.2014
-08.04.2015
-15.05.2015
-04.09.2018
+<sup>4</sup> Une commission interne au département préavise les projets.
 
-Modifications et commentaire :
-1. n.t. : 1
-2. n.t. : rectification selon 7C/1, B 2 05 (2)
-3. n.t. : 6
-4. n.t. : 3°cons., 7
-a. changement de la référence du règlement (anc. B 6 15.04)
-5. n.t. : rectification selon 7C/1, B 2 05 (2)
+###### Art. 4 Contrôle
+
+<sup>1</sup> Les activités physiques et sportives doivent se dérouler conformément aux programmes annoncés. Elles sont contrôlées par l'office chargé du sport et des loisirs.
+
+<sup>2</sup> Les associations transmettent un compte rendu ainsi qu'un rapport d'exécution et les comptes du projet soutenu. Les documents sont demandés selon un principe de proportionnalité.
+
+###### Art. 5 Clause abrogatoire
+
+Le règlement concernant l'octroi de subventions en faveur de la formation sportive des jeunes, du 16 janvier 1985, est abrogé.
+
+###### Art. 6 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2020.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| C 1 50.04 R concernant l'octroi de subventions en faveur de l'activité physique et sportive des populations à besoins spécifiques et des très jeunes enfants | 13.11.2019 | 01.01.2020 |
+| Modification : néant |  |  |
