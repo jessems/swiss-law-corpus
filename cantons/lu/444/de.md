@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/53620/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/53622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. August 2018)
+vom 2. Juli 2013 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -131,13 +131,13 @@ nach den Vorgaben der Dienststelle Berufs- und Weiterbildung. *
 § 8
 
 Examinierende
-Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Berufsmaturitätsprüfungen ab.
+Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Aufnahme- und die Berufsmaturitätsprüfungen ab. *
 1
 
 2
 
-Sie setzen die Maturitätsprüfungsnoten in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf
-dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte.
+Die Maturitätsprüfungsnoten setzen sie in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf
+dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte. *
 
 § 9
 
@@ -149,7 +149,7 @@ gewählte externe Fachleute.
 2
 
 Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der
-mündlichen Berufsmaturitätsprüfungen.
+mündlichen und der praktischen Berufsmaturitätsprüfungen. *
 3
 
 Sie setzen in Absprache mit den Examinierenden die Maturitätsprüfungsnoten fest und
@@ -217,9 +217,24 @@ Die Aufnahme in ein schulisch organisiertes oder in ein lehrbegleitendes Angebot
 ein bestandenes Aufnahmeverfahren voraus.
 1
 
-2
+1bis
 
+Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2 bis–4bis, *
+a.
+das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten
+Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im
+vorangegangenen Schuljahr,
+b.
+das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch,
+Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im vorangegangenen Schuljahr oder
+c.
+das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+2
 Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
+2bis
+
+In schulisch organisierte Angebote wird nur aufgenommen, wer zu Beginn des ersten
+Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
 3
 
 Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem
@@ -234,11 +249,16 @@ Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von
 Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise
 Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das
 dritte Ausbildungsjahr erforderlich. *
+
+Nr. 444
+
+5
+
 4bis
 
 Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über
-eine gleichwertige Vorbildung voraus. Die ersten zwei Semester nach der Aufnahme gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten
-Semesters die Voraussetzungen von § 17a erfüllt sind. *
+eine gleichwertige Vorbildung voraus. Das erste Semester nach der Aufnahme gilt als
+Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des ersten Semesters die Voraussetzungen von § 17a erfüllt sind. *
 5
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
@@ -254,14 +274,10 @@ Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch 
 Mathematik voraus.
 1
 
-Nr. 444
-
-5
-
 2
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen
-setzt ein bestandenes Aufnahmeverfahren voraus. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. *
+setzt ein bestandenes Aufnahmeverfahren voraus. Die Dienststelle Berufs- und Weiterbildung legt die Voraussetzungen für die prüfungsfreie Aufnahme fest. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. *
 3
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
@@ -290,6 +306,10 @@ Am Ende jedes Semesters wird ein Zeugnis ausgestellt, in dem die Beurteilung der
 Leistung für jedes unterrichtete Fach eingetragen ist.
 1
 
+6
+
+Nr. 444
+
 2
 
 Die Fachnoten, die sich aus dem Mittelwert mehrerer bewerteter Leistungen ergeben,
@@ -317,12 +337,6 @@ weitere Fächer als Promotionsfächer bestimmen. *
 
 2
 
-SR 412.103.1
-
-6
-2
-
-Nr. 444
 …*
 
 3
@@ -352,6 +366,16 @@ c. * nicht mehr als drei Noten ungenügend sind.
 Die Wiederholung des ersten Schuljahres ist nur in begründeten Ausnahmefällen möglich. Die Schulleitung entscheidet über die Ausnahmen. Im Übrigen gilt § 15.
 1
 
+2
+3
+
+SR 412.103.1
+SR 412.103.1
+
+Nr. 444
+
+7
+
 § 17
 
 Promotion in der Fachklasse Grafik
@@ -372,15 +396,7 @@ Fachnoten in den Fächern des Qualifikationsbereiches Informatikkompetenzen mind
 
 2
 
-3
-
 Im Übrigen gilt § 15.
-
-SR 412.103.1
-
-Nr. 444
-
-7
 
 4 Berufsmaturitätsprüfung
 § 18
@@ -396,7 +412,8 @@ Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufs
 zum Qualifikationsverfahren zugelassen sein. *
 3
 
-Die Prüfung wird am Ort jenes Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde.
+Die Prüfung wird in der Regel am Ort jenes Berufsmaturitätsangebotes abgelegt, an
+dem der Unterricht zuletzt besucht wurde. *
 
 § 18a *
 
@@ -419,6 +436,10 @@ Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss einmal wiederholen.
 Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach einem
 Jahr statt.
 1
+
+8
+
+Nr. 444
 
 2
 
@@ -446,10 +467,6 @@ Prüfung verfügen.
 
 …*
 
-8
-
-Nr. 444
-
 5
 
 Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem
@@ -474,8 +491,22 @@ Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentsche
 
 Die Beschwerdefrist beträgt 20 Tage.
 
+§ 22a *
+
+Übergangsbestimmung der Änderung vom 12. November 2019
+Für Lernende der Informatikmittelschule, welche die Ausbildung vor dem 1. August
+2020 begonnen haben, gilt § 12 Absatz 4bis in der Fassung vom 1. August 2018.
+1
+
+4
+
+SRL Nr. 430
+
+Nr. 444
+
 § 23
 
+9
 Aufhebung eines Erlasses
 
 Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 5 wird
@@ -498,7 +529,6 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 § 25
 1
 
-4
 5
 6
 
@@ -508,7 +538,6 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 Inkrafttreten
 Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
-SRL Nr. 430
 G 2006 143 (SRL Nr. 444)
 Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über
 die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie
@@ -517,9 +546,9 @@ mit den Erlassänderungen verzichtet.
 SRL Nr. 438
 SRL Nr. 432
 
-Nr. 444
+10
 
-9
+Nr. 444
 
 Änderungstabelle - nach Paragraf
 Element
@@ -533,11 +562,18 @@ Erlass
 §5
 § 7 Abs. 1
 § 7 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 9 Abs. 2
 § 11 Abs. 2
+§ 12 Abs. 1bis
+§ 12 Abs. 2bis
 § 12 Abs. 3
 § 12 Abs. 3
 § 12 Abs. 4
 § 12 Abs. 4bis
+§ 12 Abs. 4bis
+§ 13 Abs. 2
 § 13 Abs. 2
 § 13a
 § 13a Abs. 2
@@ -553,11 +589,13 @@ Erlass
 § 17 Abs. 1
 § 17a
 § 18 Abs. 2
+§ 18 Abs. 3
 § 18a
 § 19 Abs. 2
 § 20 Abs. 2
 § 20 Abs. 4
 § 21
+§ 22a
 
 Beschlussdatum
 02.07.2013
@@ -570,12 +608,19 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 14.02.2017
+12.11.2019
+12.11.2019
+12.11.2019
 14.02.2017
+12.11.2019
+12.11.2019
 10.11.2015
 14.02.2017
 14.02.2017
 14.02.2017
+12.11.2019
 14.02.2017
+12.11.2019
 06.01.2015
 27.06.2017
 14.02.2017
@@ -590,11 +635,13 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 14.02.2017
+12.11.2019
 14.02.2017
 14.02.2017
 14.02.2017
 14.02.2017
 14.02.2017
+12.11.2019
 
 Inkrafttreten
 01.08.2013
@@ -607,12 +654,19 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2017
+01.01.2020
+01.01.2020
 01.01.2016
 01.08.2017
 01.08.2017
 01.03.2017
+01.01.2020
 01.08.2017
+01.01.2020
 01.02.2015
 01.08.2017
 01.08.2017
@@ -627,11 +681,13 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2020
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2020
 
 Änderung
 Erstfassung
@@ -644,11 +700,18 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -664,11 +727,13 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 
 Fundstelle G
 G 2013 296
@@ -681,12 +746,19 @@ G 2015 315
 G 2017-041
 G 2017-041
 G 2017-041
+G 2019-050
+G 2019-050
+G 2019-050
 G 2017-041
+G 2019-050
+G 2019-050
 G 2015 315
 G 2017-041
 G 2017-041
 G 2017-041
+G 2019-050
 G 2017-041
+G 2019-050
 G 2015 22
 G 2017-072
 G 2017-041
@@ -701,15 +773,17 @@ G 2017-041
 G 2017-041
 G 2017-041
 G 2017-041
+G 2019-050
 G 2017-041
 G 2017-041
 G 2017-041
 G 2017-041
 G 2017-041
-
-10
+G 2019-050
 
 Nr. 444
+
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -748,6 +822,15 @@ Beschlussdatum
 05.06.2018
 05.06.2018
 05.06.2018
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
 
 Inkrafttreten
 01.08.2013
@@ -785,6 +868,15 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -822,6 +914,15 @@ Erlass
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 9 Abs. 2
+§ 12 Abs. 1bis
+§ 12 Abs. 2bis
+§ 12 Abs. 4bis
+§ 13 Abs. 2
+§ 18 Abs. 3
+§ 22a
 
 Änderung
 Erstfassung
@@ -856,6 +957,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -896,3 +1006,12 @@ G 2018-037
 G 2018-037
 G 2018-037
 G 2018-037
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
