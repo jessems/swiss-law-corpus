@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département du développement territorial et de l'environnement"
 lang: "fr"
-version: "2015-10-19"
-source: "https://www.lexfind.ch/tolv/55568/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Département du développement
 territorial et de l'environnement (RO-DDTE)
 
 Etat au
-19 octobre 2015
+1er janvier 2020
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -45,9 +45,9 @@ Organisation
 
 Art. 2
 
-1
-
 Le département dispose d’un secrétariat général.
+
+1
 
 2
 
@@ -73,13 +73,9 @@ services
 Art. 3 1Le chef du département rencontre régulièrement les chefs des
 services et des autres entités, sous forme de réunion générale ou individuelle.
 
-o
-
-FO 2013 N 46
-1)
-RSN 152.100
-2)
-RSN 152.100.0
+FO 2013 No 46
+1) RSN 152.100
+2) RSN 152.100.0
 
 1
 
@@ -125,9 +121,9 @@ territoire
 
 Art. 63)
 
-1
-
 Le service de l’aménagement du territoire a pour champ d’activité:
+
+1
 
 a) l’élaboration, la gestion et la révision des plans directeurs cantonaux;
 b) l'application de la législation en matière d'aménagement du territoire,
@@ -136,9 +132,9 @@ l'observatoire du territoire;
 c) la direction de la communauté de travail pour l’aménagement du territoire
 (CTAT).
 d) l'octroi des autorisations en matière de manifestations sportives.
-2
-
 Il comprend le bureau des permis de construire qui a pour champ d’activité:
+
+2
 
 a) la mise en circulation des dossiers de permis de construire dans les
 services concernés, cas échéant la mise à l'enquête publique des
@@ -155,9 +151,7 @@ Il a pour champ d'activité:
 
 2
 
-er
-
-Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 juillet 2015
+Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 er juillet 2015
 
 152.100.03
 a) la gestion de l'exploitation des matériaux;
@@ -228,9 +222,7 @@ notamment, les tâches suivantes:
 
 4)
 
-er
-
-Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 juillet 2015
+Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 er juillet 2015
 
 3
 
@@ -329,41 +321,41 @@ Art. 115)
 
 Le service de l'agriculture comprend:
 
-a) l'office des améliorations foncières;
-b) l'office de l'équipement agricole;
-c) l'office des paiements directs;
-d) l'office phytosanitaire et station cantonale d'arboriculture;
-e) l'office des vins et des produits du terroir;
-f) la station viticole et encavage de l'Etat.
+a) l'office des améliorations structurelles;
+b) l'office des paiements directs;
+c) l’office de la viticulture et de l’agroécologie;
+d) Evologia, site et pôle de développement du secteur primaire.
 2
 
-Il a pour mission de:
+Il a pour mission:
 
-a) appliquer la législation en matière d'améliorations foncières et de droit
+a) d’appliquer la législation en matière d'améliorations foncières et de droit
 agricole;
-b) préparer, exécuter et coordonner les mesures fédérales et cantonales en
-matière d'approvisionnement économique;
-c) octroyer des conseils et le subventionnement en matière de construction et
-d'équipement de fermes et gérer le crédit agricole et l'aide aux exploitations
-paysannes;
-d) exécuter la législation fédérale sur les paiements directs et écologiques;
-e) exécuter la législation fédérale et cantonale en matière de protection des
+b) d’octroyer des conseils et le subventionnement en matière de construction
+et d'équipement de fermes et gérer le crédit agricole et l'aide aux
+exploitations paysannes;
+c) d’exécuter la législation fédérale sur les paiements directs et écologiques;
+d) d’exécuter la législation fédérale et cantonale en matière de protection des
 végétaux;
-f) exécuter la législation en matière de bail à ferme agricole;
-g) gérer le cadastre viticole et les droits de production viticoles;
+e) de contribuer à exécuter la législation en matière de droit foncier rural et de
+bail à ferme agricole;
+f) d’exécuter la législation fédérale et cantonale en matière de production
+viticole;
+
 5)
 
-er
-
-Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 juillet 2015
+Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 er juillet 2015
+et A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
 
 5
 
 152.100.03
-h) assurer la promotion des dénominations de qualité, notamment des
+g) d’assurer la promotion des dénominations de qualité, notamment des
 appellations d'origine protégées (AOP) et les indications géographiques
 protégées (IGP);
-i) veiller à la protection des eaux en agriculture.
+h) de veiller à la protection des eaux en agriculture;
+i) de gérer et administrer Evologia, dans des buts de réinsertion sociale et
+professionnelle, de formation et de sensibilisation à la terre et à la nature.
 3
 
 Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
@@ -376,12 +368,11 @@ dans le domaine de la viti-viniculture, la gestion des vignes et la vente des vi
 de l'Etat.
 5
 
-Il gère et administre Evologia, pôle de développement du secteur primaire,
-voué à la réinsertion sociale et professionnelle, la formation et la sensibilisation
-à la terre et à la nature.
+Il gère et administre les domaines et terres agricoles de l'Etat.
+
 6
 
-Il gère et administre les domaines et terres agricoles de l'Etat.
+Abrogé.
 
 Service de la
 consommation et
@@ -480,9 +471,9 @@ de la navigation
 
 chargé d’appliquer la législation sur la circulation routière et sur la navigation
 intérieure.
-2
-
 Son organisation fait l’objet d’une loi spéciale7).
+
+2
 
 7)
 
@@ -500,10 +491,9 @@ Art. 15 1Le centre neuchâtelois d’entretien des routes nationales,
 établissement autonome de droit public sans personnalité juridique, a pour but
 de permettre au canton de Neuchâtel de participer à l’entretien courant et aux
 petits travaux d’entretien des routes nationales qui empruntent son territoire.
-2
-
 Son organisation fait l’objet d’une loi spéciale8) et de son règlement
 d'application9).
+2
 
 Section 4: Dispositions finales
 Dispositions
