@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.11"
 title: "Arbeitsmarktgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/103933/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/103935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19984"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le marché du travail (LMT)
-du 23.06.2003 (état au 01.01.2017)
+du 23.06.2003 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 en exécution de l'article 30, alinéa 1, lettre a et de l'article 39 de la Constitution
@@ -322,7 +322,7 @@ Art. 17 *
 Art. 18
 Jours fériés cantonaux
 1
-Donnent droit à l'indemnité de chômage les jours fériés définis par le droit fédéral, ainsi que le Vendredi saint, le lundi de Pâques, le lundi de Pentecôte, le
+Donnent droit à l'indemnité de chômage les jours fériés définis par le droit fé déral, ainsi que le Vendredi saint, le lundi de Pâques, le lundi de Pentecôte, le
 26 décembre et le 2 janvier, lorsqu'ils tombent sur un jour de travail.
 
 4 Mesures de marché du travail
@@ -375,8 +375,8 @@ d
 pour mener des projets-pilotes qui servent à expérimenter de nouvelles
 mesures de marché du travail, à maintenir des emplois ou à réinsérer des
 personnes sans emploi;
-e
-pour des projets-pilotes qui servent à favoriser la collaboration interinstitutionnelle selon les prescriptions fédérales.
+e * pour des projets-pilotes qui servent à favoriser la collaboration interinstitutionnelle conformément aux prescriptions fédérales;
+f * pour les championnats suisses des métiers.
 3
 Le Conseil-exécutif peut instaurer des mesures spéciales de durée limitée,
 aux fins de favoriser le placement ou l'occupation temporaire de personnes
@@ -847,6 +847,8 @@ Décision
 19.11.2015
 19.11.2015
 19.11.2015
+12.03.2019
+12.03.2019
 
 14
 Entrée en vigueur
@@ -861,6 +863,8 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -879,6 +883,8 @@ Art. 30 al. 4
 Art. 31 al. 2, b
 Art. 31 al. 2, c
 Art. 35 al. 1
+Art. 22 al. 2, e
+Art. 22 al. 2, f
 
 abrogé
 abrogé
@@ -891,6 +897,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
 
 16-068
 16-068
@@ -903,6 +911,8 @@ modifié
 16-068
 16-068
 16-068
+19-050
+19-050
 
 15
 
@@ -1136,6 +1146,8 @@ Elément
 
 Décision
 
+Art. 22 al. 2, e
+Art. 22 al. 2, f
 Art. 26
 Art. 27 al. 1
 Art. 28
@@ -1148,6 +1160,8 @@ Art. 31 al. 2, b
 Art. 31 al. 2, c
 Art. 35 al. 1
 
+12.03.2019
+12.03.2019
 19.11.2015
 19.11.2015
 11.06.2009
@@ -1161,6 +1175,8 @@ Art. 35 al. 1
 19.11.2015
 
 Entrée en vigueur
+01.01.2020
+01.01.2020
 01.01.2017
 01.01.2017
 01.01.2010
@@ -1177,6 +1193,8 @@ Modification
 
 Référence ROB
 
+modifié
+introduit
 abrogé
 modifié
 abrogé
@@ -1189,6 +1207,8 @@ modifié
 modifié
 modifié
 
+19-050
+19-050
 16-068
 16-068
 09-149
