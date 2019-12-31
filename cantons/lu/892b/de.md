@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/57877/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/57879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "pdf"
 ---
 
 Nr. 892b
 Kantonale Asylverordnung
-vom 24. November 2015 (Stand 1. März 2017)
+vom 24. November 2015 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 27, 28 und 80–82a des Asylgesetzes vom 26. Juni 1998 1, die Artikel 85 und 86 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 20052 sowie auf die §§ 53 Absatz 4, 54 Absatz 4 und 55 Absatz 2 des Sozialhilfegesetzes vom 16. März 20153,
@@ -168,16 +168,16 @@ Betrag pro Person und tatsächlichen Anwesenheitstag
 9 Personen
 für jede weitere Person
 
-Fr. 11.-- *
-Fr. 10.50 *
-Fr. 9.25 *
-Fr. 8.15 *
-Fr. 7.45 *
-Fr. 7.05 *
-Fr. 6.70 *
-Fr. 6.45 *
-Fr. 6.25 *
-Fr. 4.80 *
+Fr. 11.10 *
+Fr. 10.60 *
+Fr. 9.35 *
+Fr. 8.25 *
+Fr. 7.55 *
+Fr. 7.15 *
+Fr. 6.75 *
+Fr. 6.50 *
+Fr. 6.30 *
+Fr. 4.85 *
 
 In diesen Ansätzen sind die Kosten für das Einkleiden, die Bettwäsche, das Hygieneset,
 das Essgeschirr sowie die Transportkosten nicht enthalten. Für diese Aufwandpositionen
@@ -200,16 +200,16 @@ Betrag pro Person und Tag
 9 Personen
 für jede weitere Person
 
-Fr. 13.50 *
-Fr. 12.55 *
-Fr. 11.45 *
-Fr. 10.20 *
-Fr. 9.45 *
-Fr. 8.95 *
-Fr. 8.70 *
-Fr. 8.40 *
-Fr. 8.20 *
-Fr. 6.55 *
+Fr. 13.65 *
+Fr. 12.70 *
+Fr. 11.60 *
+Fr. 10.30 *
+Fr. 9.55 *
+Fr. 9.05 *
+Fr. 8.80 *
+Fr. 8.50 *
+Fr. 8.30 *
+Fr. 6.60 *
 
 § 8
 
@@ -646,7 +646,17 @@ Erlass
 § 2 Abs. 1
 § 7 Abs. 2, Tabelle, "1
 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "1
+Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
 § 7 Abs. 2, Tabelle, "2
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "2
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "3
 Personen" / "Betrag pro
 Person und tatsächlichen
 Anwesenheitstag"
@@ -658,7 +668,19 @@ Anwesenheitstag"
 Personen" / "Betrag pro
 Person und tatsächlichen
 Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "4
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
 § 7 Abs. 2, Tabelle, "5
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "5
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "6
 Personen" / "Betrag pro
 Person und tatsächlichen
 Anwesenheitstag"
@@ -670,38 +692,14 @@ Anwesenheitstag"
 Personen" / "Betrag pro
 Person und tatsächlichen
 Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "7
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
 § 7 Abs. 2, Tabelle, "8
 Personen" / "Betrag pro
 Person und tatsächlichen
 Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "9
-Personen" / "Betrag pro
-Person und tatsächlichen
-Anwesenheitstag"
-§ 7 Abs. 2, Tabelle, "für
-jede weitere Person" /
-"Betrag pro Person und
-tatsächlichen Anwesenheitstag"
-§ 7 Abs. 3, Tabelle, "1
-Person" / "Betrag pro Person und Tag"
-§ 7 Abs. 3, Tabelle, "2
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "3
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "4
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "5
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "6
-Personen" / "Betrag pro
-Person und Tag"
-§ 7 Abs. 3, Tabelle, "7
-Personen" / "Betrag pro
-Person und Tag"
 
 Beschlussdatum
 24.11.2015
@@ -723,29 +721,13 @@ G 2015 285
 G 2016-38
 G 2016-72
 
-20.12.2016
+10.12.2019
 
-01.03.2017
-
-geändert
-
-G 2016-72
-
-20.12.2016
-
-01.03.2017
+01.01.2020
 
 geändert
 
-G 2016-72
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
+G 2019-076
 
 20.12.2016
 
@@ -755,29 +737,13 @@ geändert
 
 G 2016-72
 
-20.12.2016
+10.12.2019
 
-01.03.2017
-
-geändert
-
-G 2016-72
-
-20.12.2016
-
-01.03.2017
+01.01.2020
 
 geändert
 
-G 2016-72
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
+G 2019-076
 
 20.12.2016
 
@@ -787,29 +753,13 @@ geändert
 
 G 2016-72
 
-20.12.2016
+10.12.2019
 
-01.03.2017
-
-geändert
-
-G 2016-72
-
-20.12.2016
-
-01.03.2017
+01.01.2020
 
 geändert
 
-G 2016-72
-
-20.12.2016
-
-01.03.2017
-
-geändert
-
-G 2016-72
+G 2019-076
 
 20.12.2016
 
@@ -819,6 +769,14 @@ geändert
 
 G 2016-72
 
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
 20.12.2016
 
 01.03.2017
@@ -827,6 +785,14 @@ geändert
 
 G 2016-72
 
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
 20.12.2016
 
 01.03.2017
@@ -835,6 +801,14 @@ geändert
 
 G 2016-72
 
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
 20.12.2016
 
 01.03.2017
@@ -842,6 +816,14 @@ G 2016-72
 geändert
 
 G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
 
 20.12.2016
 
@@ -853,7 +835,241 @@ G 2016-72
 
 14
 Element
+§ 7 Abs. 2, Tabelle, "8
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "9
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "9
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+tatsächlichen Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+tatsächlichen Anwesenheitstag"
+§ 7 Abs. 3, Tabelle, "1
+Person" / "Betrag pro Person und Tag"
+§ 7 Abs. 3, Tabelle, "1
+Person" / "Betrag pro Person und Tag"
+§ 7 Abs. 3, Tabelle, "2
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "2
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "3
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "3
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "4
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "4
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "5
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "5
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "6
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "6
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "7
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "7
+Personen" / "Betrag pro
+Person und Tag"
 § 7 Abs. 3, Tabelle, "8
+Personen" / "Betrag pro
+Person und Tag"
+
+Nr. 892b
+Beschlussdatum
+10.12.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+geändert
+
+Fundstelle G
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+Nr. 892b
+Element
+§ 7 Abs. 3, Tabelle, "8
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "9
 Personen" / "Betrag pro
 Person und Tag"
 § 7 Abs. 3, Tabelle, "9
@@ -863,19 +1079,23 @@ Person und Tag"
 jede weitere Person" /
 "Betrag pro Person und
 Tag"
+§ 7 Abs. 3, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+Tag"
 
-Nr. 892b
+15
 Beschlussdatum
-20.12.2016
+10.12.2019
 
 Inkrafttreten
-01.03.2017
+01.01.2020
 
 Änderung
 geändert
 
 Fundstelle G
-G 2016-72
+G 2019-076
 
 20.12.2016
 
@@ -885,6 +1105,14 @@ geändert
 
 G 2016-72
 
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
 20.12.2016
 
 01.03.2017
@@ -892,10 +1120,18 @@ G 2016-72
 geändert
 
 G 2016-72
+
+10.12.2019
+
+01.01.2020
+
+geändert
+
+G 2019-076
+
+16
 
 Nr. 892b
-
-15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1108,9 +1344,9 @@ geändert
 
 G 2016-72
 
-16
-
 Nr. 892b
+
+17
 
 Beschlussdatum
 20.12.2016
@@ -1126,7 +1362,241 @@ Inkrafttreten
 
 01.03.2017
 
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
 Element
+§ 7 Abs. 3, Tabelle, "8
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "9
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+Tag"
+§ 7 Abs. 2, Tabelle, "1
+Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "2
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "3
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "4
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "5
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "6
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "7
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "8
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "9
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+tatsächlichen Anwesenheitstag"
+§ 7 Abs. 3, Tabelle, "1
+Person" / "Betrag pro Person und Tag"
+§ 7 Abs. 3, Tabelle, "2
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "3
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "4
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "5
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "6
+Personen" / "Betrag pro
+Person und Tag"
+
+Änderung
+geändert
+
+Fundstelle G
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+geändert
+
+G 2019-076
+
+18
+
+Nr. 892b
+
+Beschlussdatum
+10.12.2019
+
+Inkrafttreten
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+10.12.2019
+
+01.01.2020
+
+Element
+§ 7 Abs. 3, Tabelle, "7
+Personen" / "Betrag pro
+Person und Tag"
 § 7 Abs. 3, Tabelle, "8
 Personen" / "Betrag pro
 Person und Tag"
@@ -1142,12 +1612,16 @@ Tag"
 geändert
 
 Fundstelle G
-G 2016-72
+G 2019-076
 
 geändert
 
-G 2016-72
+G 2019-076
 
 geändert
 
-G 2016-72
+G 2019-076
+
+geändert
+
+G 2019-076
