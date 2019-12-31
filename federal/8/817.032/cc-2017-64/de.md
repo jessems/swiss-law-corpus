@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/64"
 title: "Verordnung vom 16. Dezember 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (NKPV)"
 short: "NKPV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/64/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-64-20170501-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/64/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-64-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
