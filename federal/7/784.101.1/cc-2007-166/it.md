@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180301-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui servizi di telecomunicazione
 784.101.1
 
 (OST)
-del 9 marzo 2007 (Stato 1° marzo 2018)
+del 9 marzo 2007 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 2 e 3, 11 capoverso 3, 12a capoversi 1 e 2, 12b, 12c
@@ -454,11 +454,8 @@ un’iscrizione nell’elenco del servizio telefonico pubblico in caso di utiliz
 di uno dei servizi di cui alla lettera a o b; le economie domestiche hanno
 diritto a due iscrizioni;
 
-d.
-
-il servizio di accesso a Internet che garantisca una velocità di trasmissione di
-3000/300 kbit/s;
-
+d.14 il servizio di accesso a Internet che garantisca una velocità di trasmissione di
+10/1 Mbit/s;
 e.
 
 i seguenti servizi per audiolesi:
@@ -473,27 +470,31 @@ il servizio di elenco e di commutazione per ipovedenti e persone con difficoltà
 ufficiali, ai dati degli elenchi dei clienti di tutti i fornitori del servizio telefonico pubblico in Svizzera e messa a disposizione, 24 ore su 24, di un servizio di commutazione (numero 1145); se il concessionario del servizio universale offre un servizio di collegamento, il servizio di commutazione
 permette inoltre di stabilire la comunicazione con i clienti non iscritti
 nell’elenco ma disponibili a essere raggiunti nell’ambito di un servizio di
-collegamento secondo l’articolo 31 capoverso 2bis.14
+collegamento secondo l’articolo 31 capoverso 2bis.15
 
 2 Il
 
 concessionario del servizio universale è tenuto a fornire queste prestazioni
 durante tutta la durata della concessione.
 
-3 L’UFCOM determina i dati tecnici applicabili alle prestazioni del servizio univer-
-
-sale. Essi si fondano sulle norme internazionali armonizzate.
 14
+15
 
+Nuovo testo giusta il n. I dell’O del 30 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3487).
 Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018
 (RU 2017 13).
 
 7
 
 784.101.1
-Art. 1615
 
 Telecomunicazioni
+
+3 L’UFCOM determina i dati tecnici applicabili alle prestazioni del servizio univer-
+
+sale. Essi si fondano sulle norme internazionali armonizzate.
+Art. 1616
 
 Collegamento
 
@@ -557,13 +558,8 @@ scegliere dove situare il punto d’entrata nell’edificio.
 4 Se gli impianti sono già a disposizione, il concessionario non può esigere il cam-
 
 biamento del punto d’entrata nell’edificio.
-5 L’UFCOM
 
-può emanare prescrizioni tecniche relative al punto d’entrata
-
-nell’edificio.
-
-15
+16
 
 8
 
@@ -572,9 +568,14 @@ Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018
 
 Servizi di telecomunicazione. O
 
-Art. 1816
+5 L’UFCOM
 
 784.101.1
+
+può emanare prescrizioni tecniche relative al punto d’entrata
+
+nell’edificio.
+Art. 1817
 
 Collegamenti al di fuori dei centri abitati
 
@@ -597,7 +598,7 @@ per il servizio universale.
 4 In caso di partecipazione finanziaria del cliente la portata della prestazione non può
 
 essere ridotta in virtù dell’articolo 16 capoverso 2 lettera a.
-Art. 19 e 2017
+Art. 19 e 2018
 Art. 21
 
 Criteri qualitativi
@@ -607,8 +608,8 @@ Criteri qualitativi
 servizio universale in base ai seguenti criteri e ne rende conto all’UFCOM in un
 rapporto annuale:
 
-16
 17
+18
 
 a.
 
@@ -640,7 +641,7 @@ Telecomunicazioni
 per l’accesso a Internet:
 1. la disponibilità del servizio,
 2. la qualità della trasmissione dei dati;
-d. tempi di reazione dei servizi destinati ai disabili.18
+d. tempi di reazione dei servizi destinati ai disabili.19
 
 2 L’UFCOM disciplina i dettagli tecnici e stabilisce i valori di riferimento per i
 
@@ -649,21 +650,21 @@ tecnologici.
 3 Il concessionario del servizio universale è tenuto a garantire all’UFCOM l’accesso
 
 agli impianti affinché esso possa controllare che i valori di riferimento per i criteri
-qualitativi siano stati effettivamente raggiunti.19
+qualitativi siano stati effettivamente raggiunti.20
 4 Per controllare che i criteri qualitativi abbiano raggiunto i valori di riferimento,
 
 l’UFCOM può avvalersi della collaborazione di un perito indipendente. I risultati di
-questa perizia possono essere resi pubblici.20
-Art. 2221
+questa perizia possono essere resi pubblici.21
+Art. 2222
 
 Limiti massimi di prezzo
 
 1 Vigono i seguenti limiti massimi di prezzo (IVA esclusa):
 
-18
 19
 20
 21
+22
 
 10
 
@@ -752,18 +753,18 @@ colo 14.
 che precede quello per il quale viene compilato il bilancio preventivo. Se per il
 rilascio della concessione del servizio universale è bandita una pubblica gara, il
 costo previsionale per i primi due anni della concessione è precisato direttamente
-nella candidatura del concessionario del servizio universale.22
+nella candidatura del concessionario del servizio universale.23
 3 Il costo effettivo deve essere presentato all’UFCOM al più tardi due mesi dopo la
 
 fine dell’anno. Il concessionario del servizio universale è tenuto a fornire
-all’UFCOM tutti i dati necessari al relativo controllo.23
+all’UFCOM tutti i dati necessari al relativo controllo.24
 4 La ComCom determina l’indennità finanziaria sulla base del costo effettivo. Per
 
 poter essere indennizzate, le differenze tra il costo previsionale e il costo effettivo
 devono essere giustificate con argomentazioni valide.
 
-22
 23
+24
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4161).
@@ -778,7 +779,7 @@ Telecomunicazioni
 
 5 Il concessionario anticipa l’importo dell’indennità finanziaria annua. L’anticipo è
 remunerato al tasso d’interesse applicato, al momento dell’indennizzo, alle obbligazioni federali concernenti un periodo identico o equivalente.
-6 L’UFCOM può chiedere un audit sui dati contabili e sul calcolo del costo.24
+6 L’UFCOM può chiedere un audit sui dati contabili e sul calcolo del costo.25
 7 Se il concessionario non ha fornito le informazioni richieste entro dodici mesi dalla
 
 fine dell’anno, cessa il diritto a un’indennità finanziaria.
@@ -830,7 +831,7 @@ universale.
 
 tasse destinate al finanziamento del servizio universale.
 
-24
+25
 
 12
 
@@ -841,8 +842,8 @@ Servizi di telecomunicazione. O
 
 784.101.1
 
-Capitolo 4:25 Obblighi derivanti dalla fornitura di servizi specifici
-Art. 26a26
+Capitolo 4:26 Obblighi derivanti dalla fornitura di servizi specifici
+Art. 26a27
 
 Indicazione del numero chiamante
 
@@ -863,7 +864,7 @@ impedire la trasmissione di tali numeri.
 3bis Se un cliente rende verosimile il fatto che terzi utilizzano il suo numero di telefono senza autorizzazione, i fornitori del servizio telefonico pubblico possono, in
 accordo con il cliente, bloccare tutte le chiamate per le quali è stato indicato il suo
 numero. Fanno eccezione le chiamate che provengono realmente dal numero del
-cliente in questione.27
+cliente in questione.28
 4 I numeri telefonici indicati devono essere provvisti di una segnalazione che riveli
 
 se si basano sui dati indicati dal cliente chiamante o sulle informazioni del fornitore
@@ -879,16 +880,16 @@ Accesso ai servizi di chiamata d’emergenza
 
 ogni collegamento telefonico. L’accesso ai numeri 112, 117, 118, 144 e 147 deve
 essere gratuito. Per il numero 143 è possibile riscuotere una tassa forfettaria di
-20 centesimi.28
+20 centesimi.29
 2 I fornitori di servizi di telecomunicazione mobile via satellite che dipendono dal
 
 servizio universale e ai quali l’Unione internazionale delle telecomunicazioni ha
 attribuito elementi d’indirizzo devono solo garantire l’accesso gratuito al numero 112.
 
-25
 26
 27
 28
+29
 
 Originario avanti art. 27.
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
@@ -942,17 +943,17 @@ zioni la trasmissione vocale mediante il protocollo Internet, questo servizio va
 garantito solo per le chiamate d’emergenza provenienti dall’ubicazione principale
 indicata nel contratto d’abbonamento. Lo stesso vale per la localizzazione delle
 chiamate d’emergenza, qualora il numero telefonico del cliente sia indicato ai sensi
-dell’articolo 26a.29
+dell’articolo 26a.30
 1bis I fornitori si assicurano che i clienti siano a conoscenza di queste restrizioni e
 che abbiano espressamente confermato di averne preso atto. Li informano che per le
-chiamate d’emergenza devono impiegare, per quanto possibile, un mezzo di comunicazione più adatto.30
+chiamate d’emergenza devono impiegare, per quanto possibile, un mezzo di comunicazione più adatto.31
 2 Purché la tecnica scelta lo consenta, le chiamate d’emergenza in situazioni straor-
 
 dinarie non possono essere interrotte dall’istradamento prioritario del traffico civile
 delle telecomunicazioni di clienti che, in tali situazioni, sono chiamati ad assumere
 compiti importanti.
-29
 30
+31
 
 14
 
@@ -997,31 +998,31 @@ il suo indirizzo completo;
 
 c.
 
-l’elemento d’indirizzo attraverso il quale è possibile contattarlo.31
+l’elemento d’indirizzo attraverso il quale è possibile contattarlo.32
 
 2ter Informano in modo chiaro e univoco i loro clienti che se essi acconsentono ad
 
 essere raggiunti nell’ambito di un servizio di collegamento, i dati menzionati nel
 capoverso 2bis devono essere trasmessi a ogni fornitore di tale servizio che lo
-richiede.32
+richiede.33
 3 Per adempiere i loro obblighi secondo i capoversi 1, 2 e 2bis possono avvalersi
 
-della collaborazione di terzi, sulla base di un contratto.33
+della collaborazione di terzi, sulla base di un contratto.34
 4 Chi ha ottenuto dati dell’elenco conformemente ai capoversi 2 e 2bis deve garan-
 
-tirne l’integrità; non può in alcun caso modificarne il contenuto.34
+tirne l’integrità; non può in alcun caso modificarne il contenuto.35
 4bis I fornitori che hanno accesso ai dati di cui al capoverso 2bis possono trattare
 
 questi dati unicamente per fornire un servizio di collegamento. Segnatamente, non
 possono pubblicare questi dati, né utilizzarli a fini pubblicitari né comunicarli a
-terzi.35
+terzi.36
 5 L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
 
-31
 32
 33
 34
 35
+36
 
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
@@ -1082,7 +1083,7 @@ Linee affittate
 le linee affittate conformi alle norme internazionali non sono disponibili, o lo sono
 solo in parte, la ComCom può obbligare i fornitori di servizi di telecomunicazione a
 porre rimedio a questa situazione nelle loro zone. A tale scopo, essa tiene conto
-dell’infrastruttura disponibile nella zona e affida il compito al fornitore più adatto.36
+dell’infrastruttura disponibile nella zona e affida il compito al fornitore più adatto.37
 2 Se una determinata zona non è coperta da nessun fornitore di servizi di telecomu-
 
 nicazione, la ComCom affida il compito al fornitore più adatto che gestisce
@@ -1096,7 +1097,7 @@ Quest’ultimo può renderle pubbliche.
 5 L’UFCOM stabilisce le prescrizioni tecniche sulle interfacce e la qualità dei ser-
 
 vizi.
-36
+37
 
 16
 
@@ -1108,7 +1109,7 @@ Servizi di telecomunicazione. O
 784.101.1
 
 Capitolo 5: Servizi a valore aggiunto
-Art. 3537
+Art. 3538
 
 Applicabilità a determinati elementi d’indirizzo
 
@@ -1131,34 +1132,33 @@ Identificazione dei servizi a valore aggiunto
 aggiunto.
 2 I servizi a valore aggiunto offerti mediante elementi d’indirizzo del piano di nume-
 
-razione E.164 possono essere forniti solo con i numeri di chiamata attribuiti individualmente secondo gli articoli 24b–24i ORAT38 e con i numeri brevi secondo gli
-articoli 29–32 e 54 ORAT.39
+razione E.164 possono essere forniti solo con i numeri di chiamata attribuiti individualmente secondo gli articoli 24b–24i dell’ordinanza del 6 ottobre 199739 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (ORAT) e con i
+numeri brevi secondo gli articoli 29–32 e 54 ORAT.40
 3 I servizi a valore aggiunto offerti mediante SMS o MMS possono essere forniti
 
 solo con i numeri brevi di cui agli articoli 15a – 15f ORAT.
 3bis I titolari dei numeri di cui ai capoversi 2 e 3 sono considerati fornitori di servizi a
 
-valore aggiunto anche quando non sono essi stessi ad offrirli.40
+valore aggiunto anche quando non sono essi stessi ad offrirli.41
 4 I servizi a valore aggiunto che non sono forniti né mediante elementi d’indirizzo
 
 del piano di numerazione E.164, né mediante SMS o MMS, vanno designati chiaramente ed esplicitamente come tali.
 5 I servizi a valore aggiunto a carattere erotico o pornografico devono essere com-
 
 presi in una categoria separata, chiaramente identificabile dal cliente.
-Art. 3741
+Art. 3742
 
 Obbligo di sede o di stabile organizzazione
 
 I fornitori di servizi a valore aggiunto devono fornire i loro servizi da una sede o una
 stabile organizzazione in uno Stato contraente della Convenzione di Lugano del
-30 ottobre 200742.
-
-37
+30 ottobre 200743.
 38
 39
 40
 41
 42
+43
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4161).
@@ -1219,7 +1219,7 @@ servizio di telecomunicazione. Il fornitore di servizi di telecomunicazione può
 bloccare l’accesso ai servizi a valore aggiunto.
 Art. 39
 
-Limiti massimi dei prezzi di servizi a valore aggiunto in generale43
+Limiti massimi dei prezzi di servizi a valore aggiunto in generale44
 
 1 Le tariffe di base e le tariffe fisse per servizi a valore aggiunto non possono supe-
 
@@ -1229,13 +1229,13 @@ rare i 100 franchi.
 
 cliente e possono implicare la trasmissione di diverse singole informazioni, la tariffa
 per informazione singola e la somma delle tariffe delle informazioni singole fornite
-nel lasso di un minuto non possono superare i 5 franchi.44
+nel lasso di un minuto non possono superare i 5 franchi.45
 4 Per i servizi a valore aggiunto, la somma di tutte le tariffe (tariffa di base, tariffa
 
 fissa e tariffa determinata dal tempo) non può superare i 400 franchi per collegamento o abbonamento.
 
-43
 44
+45
 
 18
 
@@ -1246,7 +1246,7 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 
 Servizi di telecomunicazione. O
 
-Art. 39a45
+Art. 39a46
 
 784.101.1
 
@@ -1261,19 +1261,19 @@ fatturata al secondo. L’importo finale può essere arrotondato ai successivi 1
 2 Per le comunicazioni verso i numeri del tipo 0800 e 00800, i fornitori di servizi di
 
 telecomunicazione non possono fatturare ai loro clienti alcun genere di tassa.
-Art. 39b46
+Art. 39b47
 
 Trasparenza dei prezzi dei servizi a valore aggiunto
 
 1 Per le comunicazioni verso i numeri del tipo 090x o i numeri brevi di cui agli
 
-articoli 29–32 e 54 ORAT47, i fornitori di servizi di telecomunicazione possono
+articoli 29–32 e 54 ORAT48, i fornitori di servizi di telecomunicazione possono
 fatturare ai loro clienti soltanto il prezzo che è convenuto tra il titolare del numero e
-il fornitore presso cui il numero è attivo, e che è indicato in conformità agli articoli 11a e 13a OIP48.
+il fornitore presso cui il numero è attivo, e che è indicato in conformità agli articoli 11a e 13a OIP49.
 2 Per le comunicazioni verso i numeri del tipo 0800, 00800, 084x, 0878, 090x e per i
 
 numeri brevi di cui agli articoli 29–32 e 54 ORAT non può essere riscosso alcun
-supplemento oltre ai prezzi regolamentati al capoverso 1 e all’articolo 39a.49
+supplemento oltre ai prezzi regolamentati al capoverso 1 e all’articolo 39a.50
 Art. 40
 
 Blocco dell’accesso ai servizi a valore aggiunto
@@ -1281,18 +1281,17 @@ Blocco dell’accesso ai servizi a valore aggiunto
 1 I fornitori di servizi di telecomunicazione garantiscono ai loro clienti la possibilità
 
 di bloccare l’accesso a tutti i numeri del tipo 090x o soltanto ai numeri del tipo 0906
-riservati a contenuti a carattere erotico o pornografico.50
+riservati a contenuti a carattere erotico o pornografico.51
 2 I fornitori di servizi di telecomunicazione che offrono l’accesso ai numeri brevi per
 
-servizi SMS e MMS (art. 15a–15f ORAT51) consentono ai loro clienti di bloccare
+servizi SMS e MMS (art. 15a–15f ORAT52) consentono ai loro clienti di bloccare
 l’accesso a tutti i servizi SMS e MMS o soltanto a quelli a carattere erotico o pornografico. Questa possibilità deve comprendere il blocco della ricezione di questi
-servizi SMS e MMS.52
+servizi SMS e MMS.53
 3 I fornitori di servizi di telecomunicazione riservano ai loro clienti la possibilità di
 
 bloccare l’accesso a tutti i servizi a valore aggiunto di cui all’articolo 35 capoverso 2
 o solo a quelli a carattere erotico o pornografico.
 
-45
 46
 47
 48
@@ -1300,6 +1299,7 @@ o solo a quelli a carattere erotico o pornografico.
 50
 51
 52
+53
 
 Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
 Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
@@ -1327,7 +1327,7 @@ all’articolo 38 capoverso 4 terzo periodo e all’articolo 41.
 
 loro clienti la possibilità di bloccare i servizi a valore aggiunto al momento in cui
 concludono il contratto e, in seguito, almeno una volta all’anno.
-Art. 4153
+Art. 4154
 
 Tutela dei minorenni
 
@@ -1375,7 +1375,7 @@ farlo entro 15 mesi dall’entrata in vigore delle presenti disposizioni.
 
 liazione, a condizione che il delegato:
 
-53
+54
 
 20
 
@@ -1408,7 +1408,7 @@ sul suo operato.
 3 L’UFCOM designa il delegato per una durata determinata. A tale scopo può indire
 
 una pubblica gara che non soggiace agli articoli 32 e seguenti dell’ordinanza
-dell’11 dicembre 199554 sugli acquisti pubblici.
+dell’11 dicembre 199555 sugli acquisti pubblici.
 4 La delega deve essere fatta sotto forma di contratto di diritto amministrativo.
 5 L’UFCOM approva la nomina della persona fisica designata quale responsabile
 
@@ -1462,7 +1462,7 @@ non è stato adito alcun tribunale o tribunale arbitrale.
 
 ufficiali della Confederazione.
 
-54
+55
 
 RS 172.056.11
 
@@ -1508,7 +1508,7 @@ to trasmettono all’organo di conciliazione i dati relativi al traffico delle t
 dell’organo di conciliazione su ogni fattura. Nel caso delle comunicazioni prepagate,
 sono tenuti a farlo ad ogni ricarica effettuata dal cliente titolare del collegamento.
 Devono sempre segnalare che l’organo di conciliazione è competente anche per
-controversie in materia di servizi a valore aggiunto.55
+controversie in materia di servizi a valore aggiunto.56
 Art. 48
 
 Protezione dei dati
@@ -1517,10 +1517,10 @@ Protezione dei dati
 
 controversia purché sia necessario all’adempimento dei compiti affidatigli e
 all’ottenimento del pagamento dovuto dalle parti. Può conservare i dati in questione
-al massimo per cinque anni dopo la conclusione della procedura di conciliazione.56
+al massimo per cinque anni dopo la conclusione della procedura di conciliazione.57
 
-55
 56
+57
 
 22
 
@@ -1534,7 +1534,7 @@ Servizi di telecomunicazione. O
 784.101.1
 
 2 Le persone incaricate dall’organo di conciliazione di svolgere un compito sono
-tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale57.58
+tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale58.59
 3 L’organo di conciliazione può chiedere all’UFCOM di trasmettergli le informazioni personali necessarie per comporre la controversia. Può in particolare chiedergli
 informazioni riguardanti l’apertura di una procedura amministrativa e le sanzioni o
 misure amministrative decise nei confronti di un fornitore di servizi di telecomunicazione o di servizi a valore aggiunto.
@@ -1544,7 +1544,7 @@ net, integralmente o in parte, ad eccezione del nome e di altre indicazioni
 sull’identità delle parti. Pubblica un compendio delle sue principali proposte.
 5 Esso è tenuto a comunicare gratuitamente a un nuovo delegato o all’UFCOM i dati
 
-personali in suo possesso al momento in cui cessa le sue attività di conciliazione.59
+personali in suo possesso al momento in cui cessa le sue attività di conciliazione.60
 Art. 49
 
 Finanziamento
@@ -1576,9 +1576,9 @@ una verifica. Il delegato deve fornire tutte le informazioni utili. Se la verifi
 assume le spese.
 3 Se accerta che il delegato non rispetta i suoi obblighi, l’UFCOM può:
 
-57
 58
 59
+60
 
 a.
 
@@ -1635,16 +1635,16 @@ Non discriminazione
 sul mercato garantisce ad altri fornitori, senza discriminazioni, un accesso ai suoi
 impianti e servizi e alle relative informazioni.
 2 Ogni fornitore deve beneficiare delle medesime condizioni riservate alle unità
-aziendali, alle filiali e agli altri partner del fornitore che detiene una posizione dominante sul mercato.60
-2bis La differenza tra i prezzi di accesso proposti dal fornitore che detiene una posizione dominante sul mercato e i prezzi che questi applica al dettaglio deve permettere a un analogo fornitore efficace di realizzare ricavi a copertura dei costi.61
+aziendali, alle filiali e agli altri partner del fornitore che detiene una posizione dominante sul mercato.61
+2bis La differenza tra i prezzi di accesso proposti dal fornitore che detiene una posizione dominante sul mercato e i prezzi che questi applica al dettaglio deve permettere a un analogo fornitore efficace di realizzare ricavi a copertura dei costi.62
 3 Il fornitore che detiene una posizione dominante sul mercato può costituire solo le
 
 riserve tecniche necessarie alla gestione, alla manutenzione corrente e alla sostituzione dei suoi impianti. Se gli altri fornitori lo richiedono, deve consentire loro di
 visitare i suoi impianti e, se del caso, deve giustificare per iscritto l’insufficienza di
 capacità.
 
-60
 61
+62
 
 24
 
@@ -1659,7 +1659,7 @@ Servizi di telecomunicazione. O
 4 Esso tratta sollecitamente le ordinazioni degli altri fornitori nell’ordine di arrivo.
 
 Può rifiutare un’ordinazione se vi sono dubbi fondati che corrisponda all’effettivo
-bisogno del fornitore richiedente.62
+bisogno del fornitore richiedente.63
 Art. 53
 
 Trasparenza
@@ -1688,7 +1688,7 @@ informazioni rilevanti in merito alla domanda, alle effettive disponibilità e a
 di messa a disposizione. Per le prestazioni simili, paragona le informazioni sui
 propri clienti con quelle valide per altri fornitori.
 
-Art. 5463
+Art. 5464
 
 Formazione dei prezzi in funzione dei costi: principio
 
@@ -1701,8 +1701,8 @@ sione dell’accesso a servizi e dispositivi secondo l’articolo 11 capoverso 1
 cace deve sostenere su basi attuali (forward looking) ed è conforme alle regole
 seguenti:
 
-62
 63
+64
 
 a.
 
@@ -1738,7 +1738,7 @@ effettuati.
 3 Le prestazioni di accesso devono essere calcolate e fatturate separatamente dagli
 
 altri servizi.
-Art. 54a64
+Art. 54a65
 
 Formazione dei prezzi in funzione dei costi: valutazione delle
 canalizzazioni di cavi
@@ -1773,7 +1773,7 @@ rapporto pari a 7:3; in seguito si sottrae dal valore ottenuto il tasso per la
 manutenzione e l’ampliamento dell’infrastruttura e si aggiungono gli investimenti effettuati l’anno precedente dal fornitore che detiene una posizione
 dominante sul mercato.
 
-Art. 54b65
+Art. 54b66
 
 Formazione dei prezzi in funzione dei costi: prezzo soglia
 
@@ -1783,8 +1783,8 @@ soglia.
 2 Il prezzo soglia corrisponde ai costi di un fornitore efficace, che si compongono
 
 dei costi supplementari a breve termine delle componenti di rete utilizzate, dei costi
-64
 65
+66
 
 26
 
@@ -1798,7 +1798,7 @@ Servizi di telecomunicazione. O
 supplementari a breve termine generati esclusivamente dalle prestazioni di accesso,
 nonché dai costi congiunti e dai costi comuni (short run incremental costs plus,
 SRIC+).
-Art. 54c66
+Art. 54c67
 
 Formazione dei prezzi in funzione dei costi: prezzi discriminanti
 
@@ -1807,7 +1807,7 @@ calcolati sottraendo, dalla cifra d’affari che il fornitore che detiene una po
 dominante sul mercato consegue fornendo ai clienti finali servizi basati su una
 determinata forma d’accesso, i costi a valle per la fornitura di tali servizi e in seguito
 riportando il risultato ottenuto a un’unità (retail minus).
-Art. 5567
+Art. 5568
 
 Interfacce
 
@@ -1841,8 +1841,8 @@ nazione agli altri fornitori la possibilità di utilizzare tutti i suoi spazi ne
 all’accesso e di installarvi ed esercitarvi degli impianti.
 2 È in particolare tenuto a consentire agli altri fornitori di:
 
-66
 67
+68
 
 a.
 
@@ -1964,7 +1964,7 @@ valore di un impianto basato sulla coppia elicoidale metallica e, al denominator
 d.
 
 i costi di riacquisto si ottengono moltiplicando il quoziente con i costi di
-riacquisto di un impianto moderno funzionalmente equivalente. 68
+riacquisto di un impianto moderno funzionalmente equivalente. 69
 
 4 In caso di accesso a una parte della rete locale, il fornitore che detiene una posizio-
 
@@ -2014,7 +2014,7 @@ Fatturazione del collegamento
 offerta di base le condizioni tecniche e commerciali concernenti la fatturazione dei
 collegamenti della rete fissa.
 
-68
+69
 
 Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
 (RU 2014 729).
@@ -2085,13 +2085,13 @@ indispensabile alla connessione dei servizi.
 
 una posizione dominante sul mercato propone prezzi di accesso basati sulla capacità
 (capacity based charges), in funzione delle larghezze di banda massime richieste dal
-partner d’interconnessione.69
+partner d’interconnessione.70
 4 Se, per determinare i costi di riacquisto di un impianto moderno funzionalmente
 equivalente secondo l’articolo 54 capoverso 2 lettera a, è necessario basarsi su una
 nuova tecnologia che differisce sostanzialmente da quella finora in uso, si applicano
 le regole seguenti:
 
-69
+70
 
 30
 
@@ -2117,7 +2117,7 @@ due terzi sulla base del nuovo impianto;
 c.
 
 negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti
-interamente sulla base del nuovo impianto. 70
+interamente sulla base del nuovo impianto. 71
 
 Art. 62
 
@@ -2159,7 +2159,7 @@ due terzi sulla base del nuovo impianto;
 c.
 
 negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti
-interamente sulla base del nuovo impianto.71
+interamente sulla base del nuovo impianto.72
 
 Art. 63
 
@@ -2180,8 +2180,8 @@ i dati tecnici concernenti i sistemi di trasmissione utilizzati.
 2 Il sistema online del fornitore che detiene una posizione dominante sul mercato
 
 mette a disposizione dell’altro fornitore le informazioni seguenti:
-70
 71
+72
 
 Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
@@ -2315,19 +2315,19 @@ b.
 
 i fatti essenziali;
 
-c.72 il formulario dell’UFCOM, se la domanda è motivata dalla posizione dominante della controparte e se quest’ultima contesta il fatto di occupare una
+c.73 il formulario dell’UFCOM, se la domanda è motivata dalla posizione dominante della controparte e se quest’ultima contesta il fatto di occupare una
 posizione dominante;
-d.73 ...
-2 ... 74
+d.74 ...
+2 ... 75
 3 L’UFCOM è incaricato dell’istruzione. Se ritiene che la richiesta presentata sia
 
 incompleta o poco chiara, concede al richiedente un breve termine supplementare
 per regolarizzarla, avvisandolo che se le lacune non saranno debitamente colmate
 entro tale termine, proporrà alla ComCom di dichiarare la richiesta irricevibile.
 
-72
 73
 74
+75
 
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
@@ -2470,13 +2470,13 @@ parte corrispondente dei costi totali.
 Telecomunicazioni
 
 Capitolo 9: Segreto delle telecomunicazioni e protezione dei dati
-Art. 8075
+Art. 8076
 
 Trattamento dei dati relativi al traffico e alla fattura
 
 I fornitori di servizi di telecomunicazione possono trattare i dati personali dei clienti,
 se e fino a quando sia necessario per stabilire le comunicazioni, per adempiere i loro
-obblighi secondo la legge federale del 18 marzo 201676 sulla sorveglianza della
+obblighi secondo la legge federale del 18 marzo 201677 sulla sorveglianza della
 corrispondenza postale e del traffico delle telecomunicazioni (LSCPT), nonché per
 ottenere il rimborso dovuto per le loro prestazioni.
 Art. 81
@@ -2487,7 +2487,7 @@ Comunicazione dei dati relativi al traffico e alla fattura
 
 loro fornitore di servizi di telecomunicazione che comunichi loro, su singola richiesta o regolarmente a ogni fattura, tutti i dati utilizzati per la fatturazione. Se sono
 impiegati per la fatturazione, i numeri di chiamata dei collegamenti entranti devono
-essere indicati senza le ultime quattro cifre.77
+essere indicati senza le ultime quattro cifre.78
 2 I dati di cui al capoverso 1 non possono essere comunicati per le chiamate verso il
 
 numero 147.
@@ -2520,10 +2520,10 @@ massa sleale.
 2 Se i dati non possono essere forniti retroattivamente e con ogni probabilità le
 
 chiamate abusive o la pubblicità di massa sleale proseguiranno, il fornitore di servizi
-75
-
 76
+
 77
+78
 
 36
 
@@ -2546,7 +2546,7 @@ di clienti di un altro fornitore di servizi di telecomunicazione, questi è tenu
 indicare i dati al fornitore di servizi di telecomunicazione dei clienti che hanno
 presentato domanda in merito. Soltanto i fornitori che contribuiscono alla trasmissione sono tenuti a comunicare al fornitore di servizi di telecomunicazione dei
 clienti che ne hanno presentato domanda da quale altro fornitore provengano le
-chiamate abusive o la pubblicità di massa sleale.78
+chiamate abusive o la pubblicità di massa sleale.79
 Art. 83
 
 Pubblicità di massa sleale
@@ -2570,7 +2570,7 @@ clienti dalla pubblicità di massa sleale.
 
 6 In caso di violazione dell’articolo 3 lettera o della legge federale del 19 dicem-
 
-bre 198679 contro la concorrenza sleale (LCSl) o di disposizioni estere simili,
+bre 198680 contro la concorrenza sleale (LCSl) o di disposizioni estere simili,
 l’autorità federale competente può chiedere al fornitore di servizi di telecomunicazione le informazioni e la documentazione necessarie per esercitare il suo diritto
 d’intervento e garantire la collaborazione amministrativa ai sensi della LCSl.
 Art. 84
@@ -2588,8 +2588,8 @@ telecomunicazione devono indicare esplicitamente ai loro clienti tale possibilit
 3 In ogni caso, essi devono garantire l’indicazione del numero chiamante per le
 
 chiamate di cui va garantita la localizzazione ai sensi degli articoli 29 capoverso 1 e
-78
 79
+80
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4161).
@@ -2638,7 +2638,7 @@ Elenchi telefonici
 
 non desiderano ricevere messaggi pubblicitari da parte di terzi e che i loro dati non
 possono essere comunicati ai fini della pubblicità diretta.
-2 e 3 ...80
+2 e 3 ...81
 4 Il fornitore di un elenco online deve adottare i provvedimenti tecnici e organizzati-
 
 vi adeguati per impedire che il contenuto di un’iscrizione o di una parte dell’elenco
@@ -2648,10 +2648,10 @@ Art. 89
 Legislazione sulla protezione dei dati
 
 Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge
-federale del 19 giugno 199281 sulla protezione dei dati.
+federale del 19 giugno 199282 sulla protezione dei dati.
 
-80
 81
+82
 
 38
 
@@ -2718,7 +2718,7 @@ polizia, pompieri e organi cui gli enti pubblici affidano compiti di salvataggio
 
 c.
 
-organi cui può essere affidato il compito di assistere le autorità civili conformemente all’articolo 67 della legge federale del 3 febbraio 199582
+organi cui può essere affidato il compito di assistere le autorità civili conformemente all’articolo 67 della legge federale del 3 febbraio 199583
 sull’esercito e sull’amministrazione militare.
 
 Art. 92
@@ -2729,7 +2729,7 @@ Designazione dei fornitori
 
 straordinarie ordina le prestazioni necessarie presso un fornitore di servizi di telecomunicazione di sua scelta, sulla base di un contratto.
 
-82
+83
 
 RS 510.10
 
@@ -2836,7 +2836,7 @@ rilevante di clienti.
 stione della sicurezza dell’informazione, all’obbligo di notificare le interferenze
 nell’esercizio della rete e a ogni altra misura atta a contribuire alla sicurezza e alla
 disponibilità delle infrastrutture e dei servizi di telecomunicazione. Può dichiarare
-applicabili norme tecniche armonizzate a livello internazionale concernenti la sicurezza e la disponibilità delle infrastrutture e dei servizi di telecomunicazione.83
+applicabili norme tecniche armonizzate a livello internazionale concernenti la sicurezza e la disponibilità delle infrastrutture e dei servizi di telecomunicazione.84
 
 Capitolo 11: Statistica ufficiale sulle telecomunicazioni
 Art. 97
@@ -2854,9 +2854,9 @@ nell’ambito del capoverso 1.
 
 3 Collabora e coordina questi lavori con l’Ufficio federale di statistica conforme-
 
-mente all’ordinanza del 30 giugno 199384 sull’organizzazione della statistica federale.
-83
+mente all’ordinanza del 30 giugno 199385 sull’organizzazione della statistica federale.
 84
+85
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4161).
@@ -3025,7 +3025,7 @@ Art. 104
 1 I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi
 
 potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute»
-secondo l’articolo 19 della Convenzione del 22 dicembre 199285 dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
+secondo l’articolo 19 della Convenzione del 22 dicembre 199286 dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
 2 L’UFCOM può riconoscere la qualità di «membro dei Settori» (art. 19 della Con-
 
 venzione dell’UIT) agli altri fornitori di servizi di telecomunicazione nonché a
@@ -3045,22 +3045,22 @@ Art. 106
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 31 ottobre 200186 sui servizi di telecomunicazione è abrogata.
-Art. 106a87
+L’ordinanza del 31 ottobre 200187 sui servizi di telecomunicazione è abrogata.
+Art. 106a88
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 15 dicembre 199788 sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
+L’ordinanza del DATEC del 15 dicembre 199789 sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
 Art. 107
 
 Modifica del diritto vigente
 
-...89
-85
+...90
 86
 87
 88
 89
+90
 
 44
 
@@ -3081,9 +3081,9 @@ Sede o stabile organizzazione in Svizzera
 
 I fornitori di servizi a valore aggiunto che, all’entrata in vigore della presente ordinanza, hanno la loro sede all’estero, devono fissare entro sei mesi una sede o una
 stabile organizzazione in uno Stato contraente della Convenzione del 16 settembre
-198890 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in
+198891 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in
 materia civile e commerciale, conformemente all’articolo 37 capoverso 2.
-Art. 108a91
+Art. 108a92
 
 Disposizioni transitorie relative alla modifica del 2 dicembre 2016
 
@@ -3100,8 +3100,8 @@ Art. 109
 vigore il 1° gennaio 2008.
 3 L’articolo 9 entra in vigore il 1° ottobre 2008.
 
-90
 91
+92
 
 [RU 1991 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339]. Vedi ora la Conv. del
 30 ott. 2007 (RS 0.275.12).
