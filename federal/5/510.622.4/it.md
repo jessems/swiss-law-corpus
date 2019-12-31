@@ -5,624 +5,332 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/553"
 title: "Ordinanza del 2 settembre 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà (OCRDPP)"
 short: "OCRDPP"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-553-20091001-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2009-553-20200101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sul Catasto delle restrizioni di diritto pubblico
-della proprietà
-
 510.622.4
+
+Ordinanza<br>sul Catasto delle restrizioni di diritto pubblico <br>della proprietà
 
 (OCRDPP)
-del 2 settembre 2009 (Stato 1° ottobre 2009)
+
+del 2 settembre 2009 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 949 capoverso 1 del Codice civile svizzero1;
-visti gli articoli 5 capoverso 2, 6 capoverso 1, 12 capoverso 2, 13 capoverso 2,
-16 capoversi 2 e 5 nonché 46 capoverso 2 della legge federale del 5 ottobre 20072
-sulla geoinformazione (LGI),
+
+visto l’articolo 949 capoverso 1 del Codice civile svizzero[^1];<br>visti gli articoli 5 capoverso 2, 6 capoverso 1, 12 capoverso 2, 13 capoverso 2,<br>16 capoversi 2 e 5 nonché 46 capoverso 2 della legge federale del 5 ottobre 2007[^2]<br>sulla geoinformazione (LGI),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto e campo d’applicazione
+###### Art. 1 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina il Catasto delle restrizioni di diritto pubblico della
+<sup>1</sup> La presente ordinanza disciplina il Catasto delle restrizioni di diritto pubblico della proprietà (Catasto) conformemente all’articolo 16 LGI.
 
-proprietà (Catasto) conformemente all’articolo 16 LGI.
-2 Salvo disposizioni particolari della presente ordinanza, si applica l’ordinanza del
+<sup>2</sup> Salvo disposizioni particolari della presente ordinanza, si applica l’ordinanza del 21 maggio 2008[^3] sulla geoinformazione (OGI).
 
-21 maggio 20083 sulla geoinformazione (OGI).
-Art. 2
+###### Art. 2[^4] Funzione principale, nonché informazioni e funzioni supplementari
 
-Scopo del Catasto
+<sup>1</sup> Il Catasto contiene informazioni affidabili sulle vigenti restrizioni di diritto pubblico della proprietà designate dalla Confederazione e dai Cantoni e le rende accessibili (art. 3).
 
-Il Catasto deve contenere informazioni affidabili sulle restrizioni di diritto pubblico
-della proprietà designate dalla Confederazione e dai Cantoni e rendere accessibili
-dette informazioni.
+<sup>2</sup> Può contenere informazioni supplementari (art. 8*b*).
 
-Sezione 2: Contenuto e grado di dettaglio informativo del Catasto
-Art. 3
+<sup>3</sup> Può essere utilizzato dai Cantoni come organo di pubblicazione ufficiale nel settore delle restrizioni di diritto pubblico della proprietà.
 
-Contenuto
+# Sezione 2: Contenuto, carattere determinante e grado di dettaglio informativo[^5]
+
+###### Art. 3 Contenuto
 
 Il Catasto contiene:
-a.
 
-i geodati di base contrassegnati come oggetto del Catasto nell’allegato 1
-OGI4;
+- a. i geodati di base contrassegnati come oggetto del Catasto nell’allegato 1 OGI[^6];
+- b. i geodati di base vincolanti per i proprietari designati dai Cantoni in virtù dell’articolo 16 capoverso 3 LGI;
+- c. le prescrizioni legali che, unitamente ai corrispondenti geodati di base e costituendo un’unità con quest’ultimi, descrivono in maniera immediata le restrizioni della proprietà e per le quali è determinante la medesima procedura;
+- d. le indicazioni concernenti le basi legali delle restrizioni della proprietà;
+- e.[^7] ...
 
-RU 2009 4723
-1
-RS 210
-2
-RS 510.62
-3
-RS 510.620
-4
-RS 510.620
+###### Art. 3a[^8] Carattere determinante
 
-1
+Se il contenuto del Catasto e le decisioni passate in giudicato concernenti la restrizione di diritto pubblico della proprietà sono in contraddizione, prevalgono queste ultime.
 
-510.622.4
+###### Art. 4 Grado di dettaglio informativo
 
-Organizzazione e amministrazione
+<sup>1</sup> L’Ufficio federale di topografia stabilisce un modello quadro interdisciplinare per i dati del Catasto contenente segnatamente la struttura minima per i modelli di dati.
 
-b.
+<sup>2</sup> Il servizio specializzato della Confederazione competente nel caso specifico stabilisce nel modello di dati di cui all’articolo 9 OGI[^9] e nel relativo modello di rappresentazione di cui all’articolo 11 OGI quali geodati di base devono essere approntati e rappresentati nel riferimento planimetrico della misurazione ufficiale.
 
-i geodati di base vincolanti per i proprietari designati dai Cantoni in virtù
-dell’articolo 16 capoverso 3 LGI;
+<sup>3</sup> Il servizio specializzato emana prescrizioni minime in merito alla rappresentazione delle prescrizioni legali e delle indicazioni concernenti le basi legali.
 
-c.
+# Sezione 3: Iscrizione nel Catasto
 
-le prescrizioni legali che, unitamente ai corrispondenti geodati di base e
-costituendo un’unità con quest’ultimi, descrivono in maniera immediata le
-restrizioni della proprietà e per le quali è determinante la medesima procedura;
+###### Art. 5 Approntamento dei dati
 
-d.
+<sup>1</sup> Il servizio di cui all’articolo 8 capoverso 1 LGI mette i dati rilevati e aggiornati ai sensi dell’articolo 3 a disposizione in forma elettronica dell’organo responsabile del Catasto secondo l’articolo 17 capoverso 2.
 
-le indicazioni concernenti le basi legali delle restrizioni della proprietà;
+<sup>2</sup>
 
-e.
+Il servizio di cui all’articolo 8 capoverso 1 LGI conferma all’organo responsabile del Catasto che i dati soddisfano i seguenti requisiti, ossia che:
 
-se previste nel modello di dati di cui all’articolo 9 OGI, ulteriori informazioni e indicazioni utili alla comprensione delle restrizioni di diritto pubblico della proprietà.
+- a. rappresentano restrizioni della proprietà che sono state decise e autorizzate dall’organo competente nell’ambito della procedura prescritta dalla legislazione tecnica;
+- b. sono entrati in vigore;
+- c. la loro conformità con le pertinenti decisioni è stata verificata sotto la responsabilità dell’organo competente.
 
-Art. 4
+<sup>3</sup> I geodati di base di diritto federale devono essere conformi alle direttive di cui all’articolo 4 capoverso 2; i geodati di base designati in via supplementare dai Cantoni devono essere conformi ai requisiti qualitativi e tecnici minimi e generici prescritti per i geodati di base di diritto federale.
 
-Grado di dettaglio informativo
+###### Art. 6 Verifiche da parte dell’organo responsabile del Catasto
 
-1 L’Ufficio federale di topografia stabilisce un modello quadro interdisciplinare per i
+L’organo responsabile del Catasto verifica la ricezione della conferma di cui all’articolo 5 capoverso 2 e la conformità dei dati forniti ai requisiti di cui all’articolo 5 capoverso 3.
 
-dati del Catasto contenente segnatamente la struttura minima per i modelli di dati.
-2 Il servizio specializzato della Confederazione competente nel caso specifico sta-
+###### Art. 7 Iscrizione e modifica dei dati
 
-bilisce nel modello di dati di cui all’articolo 9 OGI5 e nel relativo modello di rappresentazione di cui all’articolo 11 OGI quali geodati di base devono essere approntati e
-rappresentati nel riferimento planimetrico della misurazione ufficiale.
-3 Il servizio specializzato emana prescrizioni minime in merito alla rappresentazione
+<sup>1</sup> I dati sono iscritti nel Catasto dopo il passaggio in giudicato della restrizione. È fatta salva la loro pubblicazione secondo l’articolo 2 capoverso 3 prima del passaggio in giudicato.[^10]
 
-delle prescrizioni legali e delle indicazioni concernenti le basi legali.
+<sup>2</sup> La data dell’iscrizione o dell’ultima modifica dei dati deve sempre essere menzionata.
 
-Sezione 3: Iscrizione nel Catasto
-Art. 5
-
-Approntamento dei dati
-
-1 Il servizio di cui all’articolo 8 capoverso 1 LGI mette i dati rilevati e aggiornati ai
-
-sensi dell’articolo 3 a disposizione in forma elettronica dell’organo responsabile del
-Catasto secondo l’articolo 17 capoverso 2.
-2 Il servizio di cui all’articolo 8 capoverso 1 LGI conferma all’organo responsabile
-
-del Catasto che i dati soddisfano i seguenti requisiti, ossia che:
-a.
-
-rappresentano restrizioni della proprietà che sono state decise e autorizzate
-dall’organo competente nell’ambito della procedura prescritta dalla legislazione tecnica;
-
-b.
-
-sono entrati in vigore;
-
-c.
-
-la loro conformità con le pertinenti decisioni è stata verificata sotto la
-responsabilità dell’organo competente.
-
-3 I geodati di base di diritto federale devono essere conformi alle direttive di cui
-
-all’articolo 4 capoverso 2; i geodati di base designati in via supplementare dai
-Cantoni devono essere conformi ai requisiti qualitativi e tecnici minimi e generici
-prescritti per i geodati di base di diritto federale.
-5
-
-2
-
-RS 510.620
-
-Catasto delle restrizioni di diritto pubblico della proprietà
-
-Art. 6
-
-510.622.4
-
-Verifiche da parte dell’organo responsabile del Catasto
-
-L’organo responsabile del Catasto verifica la ricezione della conferma di cui all’articolo 5 capoverso 2 e la conformità dei dati forniti ai requisiti di cui all’articolo 5
-capoverso 3.
-Art. 7
-
-Iscrizione e modifica dei dati
-
-1 I dati sono iscritti nel Catasto dopo il passaggio in giudicato/l’entrata in vigore
-
-della restrizione. È fatta salva la pubblicazione di cui all’articolo 16.
-2 La data dell’iscrizione o dell’ultima modifica dei dati deve sempre essere men-
-
-zionata.
-Art. 8
-
-Procedura d’iscrizione
+###### Art. 8 Procedura d’iscrizione
 
 I Cantoni disciplinano i dettagli della procedura d’iscrizione.
 
-Sezione 4: Forme di accesso
-Art. 9
+# Sezione 3a:[^11] Rinvio al registro fondiario, informazioni supplementari
 
-Geoservizi
+###### Art. 8a Rinvio al registro fondiario
 
-1 I contenuti del Catasto sono resi accessibili mediante un servizio di rappresenta-
+Il Catasto rinvia in maniera generale alle restrizioni di diritto pubblico della proprietà menzionate nel registro fondiario.
 
-zione. È fatto salvo l’articolo 4 capoverso 2.
-2 I pertinenti geodati di base sono inoltre offerti nel quadro di un servizio di telecari-
+###### Art. 8b Informazioni supplementari
 
-camento.
-Art. 10
+<sup>1</sup>
 
-Estratti
+Oltre ai suoi contenuti il Catasto può comprendere:
 
-1 Un estratto consiste in una rappresentazione analogica o digitale di contenuti del
+- a. informazioni concernenti modifiche previste o in corso di restrizioni di diritto pubblico della proprietà;
+- b. a titolo di informazioni non vincolanti, altri geodati di base di diritto federale ai sensi dell’allegato 1 OGI[^12] e geodati di base di diritto cantonale;
+- c. indicazioni utili alla comprensione delle restrizioni di diritto pubblico della proprietà.
 
-Catasto concernenti almeno un bene immobile o un diritto per sé stante e permanente.
-2 I dati concernenti le restrizioni di diritto pubblico della proprietà sono sovrapposti
+<sup>2</sup> L’organo responsabile del Catasto rappresenta le informazioni supplementari sugli effetti giuridici anticipati di modifiche in corso delle restrizioni di diritto pubblico della proprietà che vengono messe a sua disposizione dal competente servizio specializzato della Confederazione. Gli articoli 5–8 si applicano per analogia.
 
-al livello d’informazione «Beni immobili» della misurazione ufficiale.
-3 Gli estratti informano circa quali contenuti del Catasto vi sono rappresentati e quali
+<sup>3</sup> L’Ufficio federale di topografia può emanare prescrizioni minime in merito alle informazioni supplementari.
 
-vi sono stati omessi.
-4 L’Ufficio federale di topografia emana istruzioni in merito all’allestimento e alla
+<sup>4</sup> Gli articoli 17 e 18 LGI non si applicano alle informazioni supplementari.
 
-rappresentazione di estratti.
-Art. 11
+# Sezione 4: Forme di accesso
 
-Estratti con informazioni ridotte
+###### Art. 9 Geoservizi
 
-Chi fa richiesta di un estratto può chiedere che non vi figurino i contenuti seguenti:
-a.
+<sup>1</sup> I contenuti del Catasto sono resi accessibili mediante un servizio di rappresentazione. È fatto salvo l’articolo 4 capoverso 2.
 
-i geodati di base supplementari designati dai Cantoni;
+<sup>2</sup> Il servizio di cui all’articolo 8 capoverso 1 LGI mette inoltre a disposizione i pertinenti geodati di base nel quadro di un servizio di telecaricamento.[^13]
 
-b.
+###### Art. 10[^14] Estratto
 
-le prescrizioni legali;
+<sup>1</sup> Un estratto consiste in una rappresentazione analogica o digitale di contenuti e informazioni supplementari del Catasto concernenti un fondo, sempre che possa essere differenziato secondo la superficie, fatte salve le quote di comproprietà.
 
-c.
+<sup>2</sup>
 
-i dati non rappresentati nel riferimento planimetrico ufficiale.
+L’estratto contiene almeno:
 
-3
+- a. i geodati di base di all’articolo 3 lettere a e b;
+- b. l’esatta designazione delle prescrizioni legali ai sensi dell’articolo 3 lettera c;
+- c. le indicazioni concernenti le basi legali di cui all’articolo 3 lettera d;
+- d. le informazioni concernenti le modifiche previste o in corso delle restrizioni di diritto pubblico della proprietà di cui all’articolo 8*b* capoverso 1 lettera a.
 
-510.622.4
-Art. 12
+<sup>3</sup> I dati concernenti le restrizioni di diritto pubblico della proprietà sono sovrapposti al livello d’informazione «Beni immobili» della misurazione ufficiale.
 
-Organizzazione e amministrazione
+<sup>4</sup> L’estratto informa circa quali contenuti del Catasto vi sono rappresentati e quali vi sono stati omessi.
 
-Informazioni supplementari
+<sup>5</sup> L’Ufficio federale di topografia emana istruzioni in merito all’allestimento e alla rappresentazione di estratti.
 
-1 Oltre ai contenuti del Catasto possono essere rappresentati in qualità di informa-
+###### Art. 11 e 12[^15]
 
-zioni non vincolanti geodati di base ai sensi dell’allegato 1 OGI6. L’Ufficio federale
-di topografia può emanare prescrizioni minime in merito.
-2 I Cantoni possono interconnettere con il contenuto del Catasto informazioni sulle
+###### Art. 13 Servizio di ricerca
 
-modifiche in corso delle restrizioni di diritto pubblico della proprietà.
-Art. 13
+L’Ufficio federale di topografia rende possibile l’accesso ai Catasti dei Cantoni mediante un servizio di ricerca giusta l’articolo 36 lettera b OGI[^16].
 
-Servizio di ricerca
+# Sezione 5: Autenticazione
 
-L’Ufficio federale di topografia rende possibile l’accesso ai Catasti dei Cantoni
-mediante un servizio di ricerca giusta l’articolo 36 lettera b OGI7.
+###### Art. 14 Estratti autenticati
 
-Sezione 5: Autenticazione
-Art. 14
+<sup>1</sup> Il Cantone può prevedere l’autenticazione di estratti. Nomina l’ufficio competente per l’allestimento e il rilascio di estratti autenticati.[^17]
 
-Estratti autenticati
+<sup>2</sup> Gli estratti autenticati sono rilasciati su richiesta.
 
-1 I Cantoni designano gli organi competenti per l’allestimento e il rilascio di estratti
+<sup>3</sup>
 
-autenticati.
-2 Gli estratti autenticati sono rilasciati su richiesta.
-3 Mediante l’autenticazione è ufficialmente attestato che:
+Mediante l’autenticazione è ufficialmente attestato che:
 
-a.
+- a. i dati riprodotti corrispondono allo stato del Catasto alla data indicata;
+- b. che il livello d’informazione «Beni immobili» corrisponde allo stato alla data indicata.
 
-i dati riprodotti corrispondono allo stato del Catasto alla data indicata;
+<sup>4</sup> I Cantoni disciplinano i dettagli della procedura di autenticazione.
 
-b.
+###### Art. 15[^18]
 
-che il livello d’informazione «Beni immobili» corrisponde allo stato alla
-data indicata.
+# Sezione 6: ...
 
-4 I Cantoni disciplinano i dettagli della procedura di autenticazione.
+###### Art. 16[^19]
 
-Art. 15
+# Sezione 7: Organizzazione
 
-Autenticazione a posteriori
+###### Art. 17 Tenuta del Catasto
 
-I Cantoni possono prevedere che per la valutazione di geodati di base del Catasto
-siano rilasciate autenticazioni a posteriori.
+<sup>1</sup> I Cantoni disciplinano l’organizzazione del rispettivo Catasto.
 
-Sezione 6: Funzione di organo di pubblicazione ufficiale
-Art. 16
-I Cantoni possono prescrivere che per determinate restrizioni di diritto pubblico
-della proprietà sia attribuita al Catasto la funzione di organo di pubblicazione ufficiale.
+<sup>2</sup> Essi designano un organo responsabile del rispettivo Catasto.
 
-6
-7
+<sup>3</sup> Essi garantiscono l’accesso centralizzato al rispettivo Catasto.
 
-4
+###### Art. 18 Alta vigilanza
 
-RS 510.620
-RS 510.620
+<sup>1</sup> L’Ufficio federale di topografia esercita l’alta vigilanza sulla tenuta dei Catasti.
 
-Catasto delle restrizioni di diritto pubblico della proprietà
+<sup>2</sup>
 
-510.622.4
+Esso può segnatamente:
 
-Sezione 7: Organizzazione
-Art. 17
+- a. emanare istruzioni e raccomandazioni generiche in merito all’introduzione, all’allestimento e alla tenuta dei Catasti nonché riguardo all’esecuzione della presente ordinanza;
+- b. svolgere verifiche presso gli organi responsabili del Catasto;
+- c. prendere visione di tutti gli atti ufficiali concernenti la tenuta dei Catasti;
+- d. chiedere al Consiglio federale, per il tramite del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS), di procedere all’esecuzione sostitutiva;
+- e. prelevare o far prelevare da terzi incaricati dati a fini statistici e di valutazione.
 
-Tenuta del Catasto
+<sup>3</sup> L’Ufficio federale di topografia mette a disposizione per tutti i modelli stabiliti dalla Confederazione strumenti di verifica accessibili a chiunque.
 
-1 I Cantoni disciplinano l’organizzazione del rispettivo Catasto.
-2 Essi designano un organo responsabile del rispettivo Catasto.
-3 Essi garantiscono l’accesso centralizzato al rispettivo Catasto.
+###### Art. 18a[^20] Accordo amministrativo con il Liechtenstein
 
-Art. 18
+Il DDPS può concludere con il Principato del Liechtenstein un accordo di diritto internazionale denunciabile e di durata limitata concernente il trasferimento integrale o parziale di compiti relativi al Catasto delle restrizioni di diritto pubblico della proprietà del Liechtenstein all’Ufficio federale di topografia, in particolare riguardo al supporto e al controllo della tenuta del Catasto e all’alta vigilanza ai sensi dell’articolo 18.
 
-Alta vigilanza
-
-1 L’Ufficio federale di topografia esercita l’alta vigilanza sulla tenuta dei Catasti.
-2 Esso può segnatamente:
-
-a.
-
-emanare istruzioni e raccomandazioni generiche in merito all’introduzione,
-all’allestimento e alla tenuta dei Catasti nonché riguardo all’esecuzione della
-presente ordinanza;
-
-b.
-
-svolgere verifiche presso gli organi responsabili del Catasto;
-
-c.
-
-prendere visione di tutti gli atti ufficiali concernenti la tenuta dei Catasti;
-
-d.
-
-chiedere al Consiglio federale, per il tramite del Dipartimento federale della
-difesa, della protezione della popolazione e dello sport (DDPS), di procedere
-all’esecuzione sostitutiva;
-
-e.
-
-prelevare o far prelevare da terzi incaricati dati a fini statistici e di valutazione.
-
-3 L’Ufficio federale di topografia mette a disposizione per tutti i modelli stabiliti
-dalla Confederazione strumenti di verifica accessibili a chiunque.
-
-Art. 19
-
-Strategia della Confederazione
+###### Art. 19 Strategia della Confederazione
 
 Il DDPS definisce la strategia della Confederazione per il Catasto.
 
-Sezione 8: Finanziamento
-Art. 20
+# Sezione 8: Finanziamento
 
-Contributo della Confederazione
+###### Art. 20 Contributo della Confederazione
 
-1 Nel quadro dei crediti autorizzati, i contributi della Confederazione sono:
+<sup>1</sup>
 
-a.
+Nel quadro dei crediti autorizzati, i contributi della Confederazione sono:
 
-impiegati in ragione di al massimo il 10 per cento in qualità di contributi
-globali per progetti prioritari;
+- a. impiegati in ragione di al massimo il 10 per cento in qualità di contributi globali per progetti prioritari;
+- b.[^21] versati in ragione di almeno il 90 per cento in qualità di contributi globali ai costi d’esercizio e di sviluppo sostenuti dai Cantoni.
 
-b.
+<sup>2</sup> L’entità del contributo globale per progetti prioritari è convenuta dal DDPS con il Cantone di volta in volta interessato.
 
-versati in ragione di almeno il 90 per cento in qualità di contributi globali ai
-costi d’esercizio dei Cantoni.
+<sup>3</sup>
 
-2 L’entità del contributo globale per progetti prioritari è convenuta dal DDPS con il
+Le risorse per i contributi globali ai costi d’esercizio e di sviluppo sostenuti dai Cantoni sono calcolate in modo da coprire in media circa la metà dei costi d’esercizio e di sviluppo stimati dei Cantoni. Esse sono ripartite tra i singoli Cantoni come segue:[^22]
 
-Cantone di volta in volta interessato.
+- a. un quinto suddiviso tra i Cantoni in parti uguali;
+- b. tre quinti suddivisi tra i Cantoni in base al rispettivo numero di abitanti;
+- c. un quinto suddiviso tra i Cantoni in base alla rispettiva superficie.
 
-5
+###### Art. 21 Accordi di programma
 
-510.622.4
+<sup>1</sup>
 
-Organizzazione e amministrazione
+Gli accordi di programma tra il DDPS e i Cantoni hanno come oggetto segnatamente:
 
-3 Le risorse per i contributi globali ai costi d’esercizio dei Cantoni sono calcolate in
+- a. le prestazioni del Cantone;
+- b. i contributi della Confederazione;
+- c. il controlling;
+- d. i dettagli in materia di vigilanza finanziaria.
 
-modo da coprire in media circa la metà dei costi d’esercizio stimati dei Cantoni.
-Esse sono ripartite tra i singoli Cantoni come segue:
-a.
+<sup>2</sup> Gli accordi di programma sono stipulati per una durata di quattro anni. Possono essere convenuti obiettivi parziali per una durata inferiore.
 
-un quinto suddiviso tra i Cantoni in parti uguali;
+###### Art. 22 Rapporti e controlli
 
-b.
+<sup>1</sup> Il Cantone presenta ogni anno un rapporto all’Ufficio federale di topografia sull’impiego dei contributi.
 
-tre quinti suddivisi tra i Cantoni in base al rispettivo numero di abitanti;
+<sup>2</sup>
 
-c.
+L’Ufficio federale controlla a campione:
 
-un quinto suddiviso tra i Cantoni in base alla rispettiva superficie.
+- a. l’esecuzione di singole misure conformemente agli obiettivi di programma;
+- b. l’impiego dei contributi versati.
 
-Art. 21
+###### Art. 23 Adempimento parziale
 
-Accordi di programma
+<sup>1</sup>
 
-1 Gli accordi di programma tra il DDPS e i Cantoni hanno come oggetto segnata-
+L’Ufficio federale di topografia sospende totalmente o in parte i pagamenti rateali nel corso del programma se il Cantone:
 
-mente:
-a.
+- a. non adempie all’obbligo di presentare rapporto (art. 22 cpv. 1);
+- b. cagiona per colpa propria una grave inadempienza nella sua prestazione.
 
-le prestazioni del Cantone;
+<sup>2</sup> Se, al termine della durata del programma, risulta che la prestazione è stata eseguita solo parzialmente, l’Ufficio federale di topografia ne esige la corretta esecuzione da parte del Cantone, stabilendo un termine adeguato.
 
-b.
+<sup>3</sup> Se le lacune non sono colmate o la sottrazione allo scopo non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge federale del 5 ottobre 1990[^23] sugli aiuti finanziari e le indennità.
 
-i contributi della Confederazione;
+# Sezione 9: Partecipazione
 
-c.
+###### Art. 24
 
-il controlling;
+Nel quadro della preparazione di direttive della Confederazione rientranti nel campo d’applicazione della presente ordinanza e non concernenti esclusivamente l’Amministrazione federale, la Confederazione assicura in maniera adeguata la partecipazione dei Cantoni e la consultazione delle organizzazioni partner.
 
-d.
+# Sezione 10: Disposizioni finali
 
-i dettagli in materia di vigilanza finanziaria.
-
-2 Gli accordi di programma sono stipulati per una durata di quattro anni. Possono
-
-essere convenuti obiettivi parziali per una durata inferiore.
-Art. 22
-
-Rapporti e controlli
-
-1 Il
-
-Cantone presenta ogni anno un rapporto all’Ufficio federale di topografia
-sull’impiego dei contributi.
-
-2 L’Ufficio federale controlla a campione:
-
-a.
-
-l’esecuzione di singole misure conformemente agli obiettivi di programma;
-
-b.
-
-l’impiego dei contributi versati.
-
-Art. 23
-
-Adempimento parziale
-
-1 L’Ufficio federale di topografia sospende totalmente o in parte i pagamenti rateali
-
-nel corso del programma se il Cantone:
-a.
-
-non adempie all’obbligo di presentare rapporto (art. 22 cpv. 1);
-
-b.
-
-cagiona per colpa propria una grave inadempienza nella sua prestazione.
-
-2 Se, al termine della durata del programma, risulta che la prestazione è stata esegui-
-
-ta solo parzialmente, l’Ufficio federale di topografia ne esige la corretta esecuzione
-da parte del Cantone, stabilendo un termine adeguato.
-3 Se le lacune non sono colmate o la sottrazione allo scopo non è annullata, la resti-
-
-tuzione è retta dagli articoli 28 e 29 della legge federale del 5 ottobre 19908 sugli
-aiuti finanziari e le indennità.
-
-8
-
-6
-
-RS 616.1
-
-Catasto delle restrizioni di diritto pubblico della proprietà
-
-510.622.4
-
-Sezione 9: Partecipazione
-Art. 24
-Nel quadro della preparazione di direttive della Confederazione rientranti nel campo
-d’applicazione della presente ordinanza e non concernenti esclusivamente l’Amministrazione federale, la Confederazione assicura in maniera adeguata la partecipazione dei Cantoni e la consultazione delle organizzazioni partner.
-
-Sezione 10: Disposizioni finali
-Art. 25
-
-Modifica del diritto vigente
+###### Art. 25 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 26
 
-Introduzione del Catasto
+###### Art. 26 a 30[^24]
 
-1 Il Catasto è introdotto in due tappe:
+###### Art. 31[^25] Organo di accompagnamento
 
-a.
+<sup>1</sup> L’Ufficio federale di topografia istituisce un organo di accompagnamento per il coordinamento dell’introduzione e dello sviluppo del Catasto e per la sorveglianza e l’accompagnamento della valutazione di cui all’articolo 43 LGI.
 
-prima tappa: introduzione, nel quadro di un progetto pilota, in Cantoni scelti,
-con inizio dell’esercizio il 1° gennaio 2014 e valutazione del primo intero
-anno d’esercizio nella seconda metà dell’anno 2015;
+<sup>2</sup> L’organo di accompagnamento è composto di rappresentanti delle conferenze specialistiche cantonali, dei competenti servizi specializzati della Confederazione, dei Comuni e dell’organo di coordinamento della Confederazione di cui all’articolo 48 OGI[^26].
 
-b.
+<sup>3</sup> L’organo di accompagnamento consiglia l’Ufficio federale di topografia durante l’introduzione e lo sviluppo del Catasto fino a quattro anni d’esercizio dopo la conclusione della valutazione.
 
-seconda tappa: introduzione definitiva in tutti i Cantoni, con inizio dell’esercizio al più tardi il 1° gennaio 2020.
+<sup>4</sup> L’Ufficio federale di topografia stabilisce in dettaglio i compiti e l’organizzazione dell’organo di accompagnamento.
 
-2 Il DDPS designa i Cantoni che introducono il Catasto nella prima tappa.
+###### Art. 32[^27] Termine per la valutazione
 
-Art. 27
+Il termine per la valutazione ai sensi dell’articolo 43 capoverso 1 LGI si conclude il 31 dicembre 2021.
 
-Termini per le direttive della Confederazione
-
-1 L’Ufficio federale di topografia stabilisce entro il 30 giugno 2010 un modello
-
-quadro interdisciplinare per i dati del Catasto.
-2I
-
-competenti servizi specializzati della Confederazione stabiliscono entro il
-31 dicembre 2011, rispettivamente entro il 31 dicembre 2012 per gli identificatori
-87, 88 e 116–119 giusta l’allegato 1 dell’OGI9, le direttive di cui all’articolo 4
-capoversi 2 e 3.
-Art. 28
-
-Termini per le prescrizioni cantonali
-
-1 I Cantoni emanano le prescrizioni necessarie per l’introduzione del Catasto come
-
-segue:
-
-9
-
-a.
-
-prima tappa: entro il 31 dicembre 2012, le prescrizioni concernenti l’esecuzione del progetto pilota;
-
-b.
-
-seconda tappa: entro il 31 dicembre 2019, le prescrizioni concernenti l’introduzione definitiva del Catasto.
-
-RS 510.620
-
-7
-
-510.622.4
-
-Organizzazione e amministrazione
-
-2 Per la verifica di geodati di base esistenti al momento dell’iscrizione nel Catasto
-
-(art. 5 e 6) durante l’introduzione, i Cantoni possono prescrivere un modo di procedere derogatorio all’articolo 5.
-Art. 29
-
-Contributi della Confederazione durante l’introduzione
-
-1 Sino al 31 dicembre 2019 i contributi globali ai costi d’esercizio dei Cantoni
-
-(art. 20) sono accordati dalla Confederazione sulla base dello stato dell’introduzione
-del Catasto.
-2 Nella prima tappa, la Confederazione versa inoltre ai Cantoni che partecipano al
-
-progetto pilota contributi pari al 50 per cento dei costi complessivi:
-a.
-
-per lavori utili per l’introduzione del Catasto a livello nazionale;
-
-b.
-
-per lavori di valutazione.
-
-Art. 30
-
-Accordi di programma durante l’introduzione
-
-1 Per gli anni 2012–2015 il DDPS stipula accordi di programma particolari con i
-
-Cantoni che partecipano al progetto pilota. In detti accordi di programma sono
-stabiliti l’introduzione e l’esercizio provvisorio del Catasto, i contributi globali
-secondo l’articolo 29 capoverso 1 nonché i lavori e i contributi supplementari
-secondo l’articolo 29 capoverso 2.
-2 Con i rimanenti Cantoni il DDPS stipula accordi di programma particolari per gli
-
-anni 2016–2019. In detti accordi di programma sono stabiliti l’introduzione e
-l’esercizio provvisorio del Catasto nonché i contributi globali secondo l’articolo 29
-capoverso 1.
-Art. 31
-
-Coordinamento dell’introduzione
-
-1 L’Ufficio federale di topografia istituisce un organo di accompagnamento per il
-
-coordinamento dell’introduzione del Catasto e per la sorveglianza e l’accompagnamento della valutazione di cui all’articolo 43 LGI.
-2 Il
-
-gruppo di accompagnamento è composto di rappresentanti delle conferenze
-specialistiche cantonali, dei competenti servizi specializzati della Confederazione,
-dei Comuni e dell’organo di coordinamento della Confederazione di cui all’articolo 48 OGI10.
-
-3 L’Ufficio federale di topografia ne stabilisce i compiti e l’organizzazione.
-
-Art. 32
-
-Termine per la valutazione
-
-Il termine per la valutazione ai sensi dell’articolo 43 capoverso 1 LGI inizia a decorrere con l’inizio dell’esercizio nel primo Comune nel quadro della seconda tappa.
-
-10
-
-8
-
-RS 510.620
-
-Catasto delle restrizioni di diritto pubblico della proprietà
-
-Art. 33
-
-510.622.4
-
-Entrata in vigore
+###### Art. 33 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2009.
 
-9
-
-510.622.4
-
-Organizzazione e amministrazione
-
 Allegato
+
 (art. 25)
 
-Abrogazione e modifica del diritto vigente
+# Abrogazione e modifica del diritto vigente
+
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Regolamento del 22 febbraio 191011 per il registro fondiario
-Art. 80a
-…
-Art. 80b
-Articolo 80a vigente
+…[^28]
 
-2. Ordinanza del 21 maggio 200812 sulla geoinformazione
-Art. 53 cpv. 1bis
-…
-L'allegato 1 è modificato secondo la versione qui annessa:
-…
-
-11
-12
-
-10
-
-RS 211.432.1. Le modifiche qui appresso sono inserite nel R menzionato.
-RS 510.620. Le modifiche qui appresso sono inserite nell’O menzionata.
+[^1]: RS 210
+[^2]: RS 510.62
+[^3]: RS 510.620
+[^4]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^5]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^6]: RS 510.620
+[^7]: Abrogata dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^8]: Introdotto dal n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^9]: RS 510.620
+[^10]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^11]: Introdotta dal n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^12]: RS 510.620
+[^13]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^14]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^15]: Abrogati dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^16]: RS 510.620
+[^17]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^18]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^19]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^20]: Introdotto dal n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^21]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^22]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^23]: RS 616.1
+[^24]: Abrogati dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^25]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^26]: RS 510.620
+[^27]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^28]: Le mod. possono essere consultate alla RU 2009 4723.
