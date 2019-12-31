@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20180601-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 1. Juni 2018)
+vom 28. Oktober 1998 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 36a Absatz 2,
@@ -2080,14 +2080,16 @@ Baden (Anhang 2 Ziff. 11 Abs. 1 Bst. e) nicht erfüllt sind.82
 79
 80
 81
+
 82
 
 28
 
 SR 822.11
 SR 832.20
-Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29,
-8400 Winterthur; www.snv.ch
+Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
 Gewässerschutzverordnung
@@ -2211,14 +2213,18 @@ Verjährung
 sie entstanden ist.
 2 Die Verjährung wird unterbrochen und beginnt neu zu laufen:
 
-a.
-
 92
 93
 
 30
 
+a.
+
 wenn der Abgabepflichtige die Abgabeforderung anerkennt;
+
+b.
+
+durch jede Amtshandlung, mit der die Abgabeforderung beim Abgabepflichtigen geltend gemacht wird.
 
 Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4791).
@@ -2227,11 +2233,7 @@ Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017
 
 Gewässerschutzverordnung
 
-b.
-
 814.201
-
-durch jede Amtshandlung, mit der die Abgabeforderung beim Abgabepflichtigen geltend gemacht wird.
 
 3 Die Abgabeforderung verjährt in jedem Fall 15 Jahre nach Ablauf des Kalender-
 
@@ -2419,7 +2421,8 @@ Art. 56
 
 Ausbildung von Fachpersonal und Aufklärung der Bevölkerung
 
-Die Finanzhilfen für die Ausbildung von Fachpersonal (Art. 64 Abs. 2 GSchG)
+1 Die Finanzhilfen für die Ausbildung von Fachpersonal (Art. 64 Abs. 2 GSchG)
+
 betragen:
 a.
 
@@ -2734,7 +2737,7 @@ c.
 
 3 Anstelle der Kriterien nach Artikel 54b Absatz 1 Buchstaben a und b kann sich die
 
-Höhe der Abgeltungen an Revitalisierungen, die vor dem 31. Dezember 2019 durchgeführt werden, nach dem Umfang der Massnahmen richten.109
+Höhe der Abgeltungen an Revitalisierungen, die vor dem 31. Dezember 2024 durchgeführt werden, nach dem Umfang der Massnahmen richten.109
 4 Artikel 54b Absatz 5 gilt nicht für Revitalisierungen, die vor dem 31. Dezember
 
 2015 durchgeführt werden.
@@ -2744,8 +2747,8 @@ Höhe der Abgeltungen an Revitalisierungen, die vor dem 31. Dezember 2019 durchg
 
 AS 2006 4291
 AS 2011 1955
-Fassung gemäss Ziff. I 4 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die
-Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+Fassung gemäss Ziff. I 1 der V vom 17. April 2019 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die
+Programmperiode 2020–2024, in Kraft seit 1. Jan. 2020 (AS 2019 1487).
 
 37
 
@@ -3123,8 +3126,8 @@ Bei natürlicherweise wenig belasteten Gewässern
 gilt der untere Wert.
 Bei Temperaturen:
 Ammonium
-– über 10 °C: 0,2 mg/l N
 (Summe von
+– über 10 °C: 0,2 mg/l N
 NH4+ - N und NH3 - N)
 – unter 10 °C: 0,4 mg/l N
 
@@ -3167,16 +3170,15 @@ Allgemeine Anforderungen
 1 Die Konzentration von Stoffen, für die Ziffer 22 nummerische Anforderungen ent-
 
 hält, darf im Grundwasser nicht stetig zunehmen.
+2 Die Qualität des Grundwassers muss so beschaffen sein, dass es bei Exfiltration
 
+oberirdische Gewässer nicht verunreinigt.
 43
 
 814.201
 
 Schutz des ökologischen Gleichgewichts
 
-2 Die Qualität des Grundwassers muss so beschaffen sein, dass es bei Exfiltration
-
-oberirdische Gewässer nicht verunreinigt.
 3 Die Temperatur des Grundwassers darf durch Wärmeeintrag oder -entzug gegen-
 
 über dem natürlichen Zustand um höchstens 3 °C verändert werden; vorbehalten
@@ -3242,6 +3244,7 @@ Ammonium
 8
 9
 10
+11
 
 44
 
@@ -3257,6 +3260,7 @@ Flüchtige halogenierte
 Kohlenwasserstoffe (FHKW)
 Adsorbierbare organische
 Halogenverbindungen (AOX)
+Organische Pestizide (Biozidprodukte und Pflanzenschutzmittel)
 
 bei oxischen Verhältnissen: 0,08 mg/l N
 (entspricht 0,1 mg/l Ammonium)
@@ -3270,28 +3274,11 @@ bei anoxischen Verhältnissen: 0,4 mg/l N
 0,1 µg/l je Einzelstoff
 0,001 mg/l je Einzelstoff
 0,01 mg/l X
-
-814.201
+0,1 µg/l je Einzelstoff
 
 Gewässerschutzverordnung
 
-Nr.
-
-Parameter
-
-Anforderung
-
-11
-
-Organische Pestizide (Biozidproduk- 0,1 µg/l je Einzelstoff
-te und Pflanzenschutzmittel)
-
-45
-
 814.201
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 3
 
 Anforderungen an die Ableitung von verschmutztem
@@ -3338,13 +3325,13 @@ hiervor. Die Berichtigung vom 7. Febr. 2017 betrifft nur den italienischen Text
 114 Ein EW entspricht einer organisch-biologisch abbaubaren Belastung mit einem
 biochemischen Sauerstoffbedarf in 5 Tagen von 60 g Sauerstoff pro Tag.
 
-46
+45
 
 814.201
 
-Gewässerschutzverordnung
-
 2
+
+Schutz des ökologischen Gleichgewichts
 
 Allgemeine Anforderungen
 
@@ -3368,14 +3355,6 @@ Chemischer Sauerstoffbedarf (CSB)
 Gelöster organischer
 Kohlenstoff (DOC)
 
-4
-
-Durchsichtigkeit
-(nach Snellen)
-Ammonium
-(Summe von
-NH4+ - N und NH3 - N)
-
 Für Abwasser aus Anlagen mit weniger als 10 000 EW gilt:
 – Abflusskonzentration: 20 mg/l
 Für Abwasser aus Anlagen ab 10 000 EW gilt:
@@ -3392,35 +3371,36 @@ Für Abwasser aus Anlagen ab 2000 EW gilt:
 – Abflusskonzentration: 10 mg/l
 und
 – Reinigungseffekt: 85 %, ausgedrückt in
-mg DOC im gereinigten Abwasser
-)
-100 • (1 –
-mg Totaler organischer Kohlenstoff im
-Rohabwasser
-Ist der Wert nicht eingehalten, bewertet die Behörde die
-Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die
-nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen
-fest.
-30 cm
 
+4
 5
 
 6
 7
 
+46
+
+Durchsichtigkeit
+(nach Snellen)
+Ammonium
+(Summe von
+NH4+ - N und NH3 - N)
+
 Nitrit (NO2– - N)
 Adsorbierbare
 organische Halogenverbindungen (AOX)
 
-Können die Ammoniumkonzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt für eine Abwassertemperatur von
-mehr als 10 °C:
+Ist der Wert nicht eingehalten, bewertet die Behörde die
+Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die
+nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen
+fest.
+30 cm
+Können die Ammoniumkonzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt für eine Abwassertemperatur von mehr
+als 10 °C:
 – Abflusskonzentration: 2 mg/l N
 und
 – Wirkungsgrad der Behandlung: 90 %, ausgedrückt in
-mg Ammonium - N im gereinigten Abwasser
-)
-100 • (1 –
-mg Kjeldahl - N im Rohabwasser
+
 In diesen Fällen ist die Nitrifikation ganzjährig durchzuführen.
 Hinweis: Der Kjeldahl-Stickstoff ist die Summe von
 Ammonium-Stickstoff, Ammoniak-Stickstoff und
@@ -3432,11 +3412,9 @@ Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die
 nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen
 fest.
 
-47
-
 814.201
 
-Schutz des ökologischen Gleichgewichts
+Gewässerschutzverordnung
 
 Nr.
 
@@ -3510,11 +3488,11 @@ und
 
 In Kraft ab 1. Jan. 2021 (AS 2015 4791).
 
-48
+47
 
 814.201
 
-Gewässerschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -3575,25 +3553,28 @@ acht Proben zu untersuchen.
 c. Anlagen ab 10 000 EW
 
 Mindestens zwölf Proben pro Jahr.
-Hinsichtlich der organischen Spurenstoffe sind ab
-dem zweiten Jahr nach Inbetriebnahme oder Erweiterung der Anlage mindestens sechs Proben zu untersuchen, wenn das Abwasser im ersten Jahr die Anforderungen eingehalten hat; hält das Abwasser in
-einem Jahr die Anforderung nicht ein, sind im folgenden Jahr wieder mindestens zwölf Proben zu
-untersuchen.
+Hinsichtlich der organischen Spurenstoffe sind ab dem
+zweiten Jahr nach Inbetriebnahme oder Erweiterung
+der Anlage mindestens sechs Proben zu untersuchen,
+wenn das Abwasser im ersten Jahr die Anforderungen
+eingehalten hat; hält das Abwasser in einem Jahr die
+Anforderung nicht ein, sind im folgenden Jahr wieder
+mindestens zwölf Proben zu untersuchen.
 
-49
+48
 
 814.201
 
-Schutz des ökologischen Gleichgewichts
+Gewässerschutzverordnung
 
 d. Anlagen ab 50 000 EW
-
-42
 
 Mindestens 24 Proben pro Jahr.
 Hinsichtlich der organischen Spurenstoffe sind ab
 dem zweiten Jahr nach Inbetriebnahme oder Erweiterung der Anlage mindestens zwölf Proben zu untersuchen, wenn das Abwasser im ersten Jahr die Anforderungen eingehalten hat; hält das Abwasser in
 einem Jahr die Anforderung nicht ein, sind im folgenden Jahr wieder mindestens 24 Proben zu untersuchen.
+
+42
 
 Zulässige Abweichungen
 
@@ -3705,11 +3686,11 @@ Abweichungen
 24
 25
 
-50
+49
 
 814.201
 
-Gewässerschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 3.2116
 (Art. 6 Abs. 1 und 7 Abs. 1)
@@ -3776,14 +3757,14 @@ dessen Anhörung strengere Werte festlegen.
 nen, keine Anforderungen enthalten, so legt die Behörde in der Bewilligung auf
 116
 
+50
+
 Bereinigt gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4043).
 
-51
-
 814.201
 
-Schutz des ökologischen Gleichgewichts
+Gewässerschutzverordnung
 
 Grund des Standes der Technik die erforderlichen Anforderungen fest. Sie berücksichtigt dabei internationale oder nationale Normen, vom BAFU veröffentlichte
 Richtlinien oder von der betroffenen Branche in Zusammenarbeit mit dem BAFU
@@ -3817,6 +3798,11 @@ pH-Wert
 Temperatur
 
 3
+4
+5
+6
+7
+8
 
 Durchsichtigkeit
 (nach Snellen)
@@ -3826,21 +3812,32 @@ Blei (Pb)
 Cadmium (Cd)
 Chrom (Cr)
 
-4
-5
-6
-7
-8
 9
 10
 11
 12
 13
 14
-15
-16
 
-52
+Kobalt (Co)
+Kupfer (Cu)
+Molybdän (Mo)
+Nickel (Ni)
+Zink (Zn)
+Cyanide (CN–)
+
+15
+
+Gesamte
+Kohlenwasserstoffe
+Leichtflüchtige chlorierte 0,1 mg/l Cl
+Kohlenwasserstoffe (FOCl)
+oder
+oder
+Leichtflüchtige halogenierte 0,1 mg/l X
+Kohlenwasserstoffe (VOX)
+
+16
 
 Kolonne 2: Anforderungen an
 die Einleitung in die öffentliche
@@ -3854,7 +3851,6 @@ Behörde kann kurzfristige, Die Temperatur in der Kanageringfügige Überschreit
 betragen.
 30 cm
 –
-
 20 mg/l
 –
 0,1 mg/l As (gesamt)
@@ -3866,42 +3862,32 @@ betragen.
 2 mg/l Cr (gesamt)
 2 mg/l Cr (gesamt);
 0,1 mg/l Cr-VI
-Kobalt (Co)
 0,5 mg/l Co (gesamt)
 0,5 mg/l Co (gesamt)
-Kupfer (Cu)
 0,5 mg/l Cu (gesamt)
 1 mg/l Cu (gesamt)
 –
 1 mg/l Mo (gesamt)
-Molybdän (Mo)
-Nickel (Ni)
 2 mg/l Ni (gesamt)
 2 mg/l Ni (gesamt)
-Zink (Zn)
 2 mg/l Zn (gesamt)
 2 mg/l Zn (gesamt)
 0,1 mg/l CN– (freies und
 0,5 mg/l CN– (freies und
-Cyanide (CN–)
 leicht freisetzbares Cyanid) leicht freisetzbares Cyanid)
-Gesamte Kohlenwasserstoffe10 mg/l
+10 mg/l
 20 mg/l
-Leichtflüchtige chlorierte 0,1 mg/l Cl
 0,1 mg/l Cl
-Kohlenwasserstoffe (FOCl)
 oder
-oder
-oder
-Leichtflüchtige halogenierte 0,1 mg/l X
 0,1 mg/l X
-Kohlenwasserstoffe (VOX)
+
+51
 
 814.201
 
-Gewässerschutzverordnung
-
 3
+
+Schutz des ökologischen Gleichgewichts
 
 Besondere Anforderungen für bestimmte Stoffe
 aus bestimmten Branchen
@@ -3912,6 +3898,9 @@ international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 5
 31
 
 Lebensmittelverarbeitung
+
+Nr.
+
 Branche/Prozess
 
 Kolonne 1: Anforderungen
@@ -3924,32 +3913,31 @@ an die Einleitung in die
 Kanalisation
 
 – Milchverarbeitung
-– Obst- und Gemüseverarbeitung
+Es gelten die
+In fett- und öl– Obst- und GemüseAnforderungen an kommunales verarbeitenden
+verarbeitung
+Abwasser gemäss
+Betrieben sind
 – Herstellung von
-Erfrischungsgetränken
+Anhang 3.1.
+nötigenfalls AbErfrischungsgetränken
+scheider einzubauen.
+Ausgenommen sind die
 und Getränkeabfüllung
-– Kartoffelverarbeitung
-– Fleischwarenverarbeitung
+Anforderungen an Gesamt– Kartoffelverarbeitung
+phosphor in Fällen, in denen für
+– Fleischwarenverarbeitung die biologische Behandlung des
 – Brauereien
-– Herstellung von Alkohol
-und alkoholischen Getränken
-– Herstellung von Tierfutter aus Pflanzenerzeugnissen
-– Herstellung von Hautleim, Gelatine und
+Abwassers in der Abwasserreini– Herstellung von Alkohol gungsanlage Phosphor zugegeben
+und alkoholischen Geträn- werden muss.
+ken
+– Herstellung von Tierfutter
+aus Pflanzenerzeugnissen
+– Herstellung von Hautleim,
+Gelatine und
 Knochenleim
 – Mälzereien
 – Fischverarbeitung
-
-Es gelten die
-In fett- und ölAnforderungen an kommunales verarbeitenden
-Abwasser gemäss
-Betrieben sind
-Anhang 3.1.
-nötigenfalls Abscheider einzubauen.
-Ausgenommen sind die
-Anforderungen an Gesamtphosphor in Fällen, in denen für
-die biologische Behandlung des
-Abwassers in der Abwasserreinigungsanlage Phosphor zugegeben
-werden muss.
 
 32
 
@@ -3973,6 +3961,23 @@ Gesamte ungelöste Stoffe:
 Kohlenwasserstoffe:
 – 5 g/t behandelter Stahl im Tagesmittel
 
+117
+
+52
+
+Bezug beim Bundesamt für Umwelt, 3003 Bern
+
+814.201
+
+Gewässerschutzverordnung
+
+Nr.
+
+Branche/Prozess
+
+Parameter/Anforderungen an die Einleitung in Gewässer und in die
+öffentliche Kanalisation
+
 2
 
 Kaltwalzen
@@ -3981,23 +3986,6 @@ Gesamte ungelöste Stoffe:
 – 10 g/t behandelter Stahl im Tagesmittel
 Kohlenwasserstoffe:
 – 5 g/t behandelter Stahl im Tagesmittel
-
-117
-
-Bezug beim Bundesamt für Umwelt, 3003 Bern
-
-53
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
-Nr.
-
-Branche/Prozess
-
-Parameter/Anforderungen an die Einleitung in Gewässer und in die
-öffentliche Kanalisation
 
 3
 
@@ -4080,25 +4068,25 @@ Leichtflüchtige halogenierte Kohlenwasserstoffe (VOX):
 – 0,1 mg/l VOX im Tagesmittel
 Cyanid (CN–):
 – 0,2 mg/l CN– (leicht freisetzbare) im Tagesmittel
-Quecksilber (Hg):
-– 0,05 mg/l Hg im Tagesmittel oder
-– 0,03 kg Hg pro Tonne verwendetes Quecksilber im
-Tagesmittel
-Cadmium (Cd):
 
-54
+53
 
 814.201
-
-Gewässerschutzverordnung
 
 Nr.
 
 Branche / Prozess
 
+Schutz des ökologischen Gleichgewichts
+
 Parameter/Anforderungen an die Einleitung in Gewässer und in die
 öffentliche Kanalisation
 
+Quecksilber (Hg):
+– 0,05 mg/l Hg im Tagesmittel oder
+– 0,03 kg Hg pro Tonne verwendetes Quecksilber im
+Tagesmittel
+Cadmium (Cd):
 – 0,2 mg/l Cd im Tagesmittel oder
 – 0,3 kg Cd pro Tonne verwendetes Cadmium im
 Tagesmittel
@@ -4119,15 +4107,11 @@ Silber (Ag):
 – 0,1 mg/l Ag im Tagesmittel
 Zinn (Sn):
 – 2 mg/l Sn im Tagesmittel
-1
-Für Betriebe der Oberflächenbehandlung, die
-kleine
-Metallfrachten ableiten (weniger als 200 g der
-Summe Gesamtchrom, Blei, Kupfer, Nickel
-und
-Zink pro Tag), kann die Behörde höchstens 2
-mg/l
-im Monatsmittel zulassen.
+a
+
+Für Betriebe der Oberflächenbehandlung, die kleine Metallfrachten ableiten (weniger als
+200 g der Summe Gesamtchrom, Blei, Kupfer, Nickel und Zink pro Tag), kann die Behörde
+höchstens 2 mg/l im Monatsmittel zulassen.
 
 34
 
@@ -4154,6 +4138,19 @@ Tagesmittel
 Herstellung von
 Cadmiumpigmenten
 
+54
+
+Parameter/Anforderungen an die Einleitung in Gewässer
+und in die öffentliche Kanalisation
+
+Cadmium (Cd):
+– 0,2 mg/l Cd im Monatsmittel
+– 0,4 mg/l Cd im Tagesmittel
+
+814.201
+
+Gewässerschutzverordnung
+
 35
 
 Herstellung von Papier, Karton und Zellstoff
@@ -4165,33 +4162,13 @@ Branche/Prozess
 Parameter/Anforderungen an
 die Einleitung in Gewässer
 
-Parameter/Anforderungen
-an die Einleitung in die
-öffentliche Kanalisation
-
 1
 
 Herstellung von Papier
-
-Gesamte ungelöste Stoffe:
-
-Die Behörde legt die
-
-Parameter/Anforderungen an die Einleitung in Gewässer
-und in die öffentliche Kanalisation
-
-Cadmium (Cd):
-– 0,2 mg/l Cd im Monatsmittel
-– 0,4 mg/l Cd im Tagesmittel
-
-55
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 oder Karton
 
+Gesamte ungelöste Stoffe:
+Die Behörde legt die
 – 1 Kilogramm pro Tonne Pro- Anforderungen im
 duktion an Papier oder Karton Einzelfall fest.
 im Tagesmittel oder 50 mg/l
@@ -4243,6 +4220,23 @@ lufttrockenem Zellstoff im Monatsmittel
 Anlagen, die vor dem 1.1.1997 in Betrieb genommen
 wurden und die ihre Produktionskapazität nach dem
 1.1.1997 um nicht mehr als 50 Prozent erhöhen
+
+Parameter/Anforderungen
+an die Einleitung in die
+öffentliche Kanalisation
+
+55
+
+814.201
+
+Nr.
+
+Branche/Prozess
+
+Schutz des ökologischen Gleichgewichts
+
+Parameter/Anforderungen an die Einleitung in Gewässer
+
 Adsorbierbare organische Halogenverbindungen (AOX),
 für Betriebe, die nicht ausschliesslich chlorfrei
 gebleichten Zellstoff herstellen:
@@ -4250,12 +4244,6 @@ gebleichten Zellstoff herstellen:
 lufttrockenem Zellstoff im Monatsmittel
 Molekulares Chlorverhältnis:
 – weniger als 0,05 bis 0,1, je nach Zellstoffsorte
-
-56
-
-814.201
-
-Gewässerschutzverordnung
 
 36
 
@@ -4341,8 +4329,8 @@ Monatsmittel
 
 4
 
-Silber (Ag):
 Entsilberung von Fixierbä- Silber (Ag):
+Silber (Ag):
 dern
 Die Behörde legt die Anfor- – 5 mg/l Ag
 derungen im Einzelfall fest.
@@ -4352,27 +4340,36 @@ derungen im Einzelfall fest.
 Entsilberung von
 Bleichfixierbädern
 
+56
+
 Silber (Ag) und Bleichmit- Silber (Ag) und Bleichmittelkomponenten:
 telkomponenten:
 Die Behörde legt die Anfor- – 5 mg/l Ag
 derungen im Einzelfall fest.
+
+814.201
+
+Gewässerschutzverordnung
+
+Nr.
+
+Branche / Prozess
+
+Kolonne 1: Anforderungen an die Kolonne 2: Anforderungen
+Einleitung in Gewässer
+an die Einleitung in die öffentliche
+Kanalisation
+
 Biologisch schwer abbaubare Bleichmittelkomponenten (insbesondere
 Fe-EDTA-Komplex und
 EDTA-Überschuss):
 – Die Behörde legt die
 Anforderungen im
 Einzelfall fest.
-
 1
 
-Richtwert für die Festlegung der Anforderungen an die Einleitung durch die Behörde
-auf Grund der Verhältnisse im Einzelfall.
-
-57
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
+Richtwert für die Festlegung der Anforderungen an die Einleitung durch die Behörde auf
+Grund der Verhältnisse im Einzelfall.
 
 37
 
@@ -4433,8 +4430,6 @@ Amalgamabscheider mit
 einem Wirkungsgrad von
 mindestens 95 % auszurüsten.
 
-58
-
 Kolonne 2: Anforderungen
 an die Einleitung in die öffentliche
 Kanalisation
@@ -4447,9 +4442,11 @@ Amalgam:
 Die Behörde legt die
 Anforderungen im Einzelfall fest.
 
+57
+
 814.201
 
-Gewässerschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 3.3118
 (Art. 6 Abs. 1 und 7 Abs. 1)
@@ -4494,6 +4491,8 @@ zurückgewonnen wird.
 
 118
 
+58
+
 a.
 
 Die Temperatur des Kühlwassers darf höchstens 30 °C betragen. Davon abweichend kann die Behörde zulassen, dass sie höchstens 33 °C beträgt, wenn
@@ -4509,11 +4508,9 @@ Ausnahmen zulassen, wenn die Erwärmung der Wassertemperatur höchstens
 Bereinigt gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Juni 2018
 (AS 2018 1685).
 
-59
+Gewässerschutzverordnung
 
 814.201
-
-Schutz des ökologischen Gleichgewichts
 
 0,01 °C pro Einleitung beträgt oder die Einleitung von einem bestehenden
 Kernkraftwerk stammt.
@@ -4586,18 +4583,19 @@ Fassaden- und Tunnelreinigung
 1 Abwasser aus der Fassaden- oder Tunnelreinigung darf nur in ein Gewässer ein-
 
 geleitet werden, wenn es keine Reinigungsmittel enthält und in einer Anlage ausreichend gereinigt wird.
+
+59
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 2 Es darf in die öffentliche Kanalisation eingeleitet werden, wenn dadurch die Ver-
 
 wertung des Klärschlamms nicht erschwert wird und die Reinigungswirkung der
 Anlage ausreicht, um die Stoffe, die Gewässer verunreinigen können, zu eliminieren.
 
-60
-
-Gewässerschutzverordnung
-
 25
-
-814.201
 
 Deponien
 
@@ -4656,7 +4654,13 @@ andere Stoffe, die Gewässer verunreinigen können, verwendet werden, legt die
 Behörde die zum Schutz der Gewässer erforderlichen Anforderungen im Einzelfall
 fest.
 
+60
+
+Gewässerschutzverordnung
+
 28
+
+814.201
 
 Schwimmbecken
 
@@ -4722,14 +4726,6 @@ Zuströmbereich Zo
 Der Zuströmbereich Zo umfasst das Einzugsgebiet, aus dem der grösste Teil der
 Verunreinigung des oberirdischen Gewässers stammt.
 
-12
-121
-
-Grundwasserschutzzonen
-Allgemeines
-
-1 Grundwasserschutzzonen bestehen aus den Zonen S1 und S2 und:
-
 119
 
 62
@@ -4742,7 +4738,15 @@ Kraft seit 1. Jan. 2016 (AS 2015 4791). Siehe auch die UeB dieser Änd. hiervor.
 
 Gewässerschutzverordnung
 
+12
+121
+
 814.201
+
+Grundwasserschutzzonen
+Allgemeines
+
+1 Grundwasserschutzzonen bestehen aus den Zonen S1 und S2 und:
 
 a.
 
@@ -4802,20 +4806,19 @@ so dimensioniert, dass:
 a.
 
 der Abstand von der Zone S1 bis zum äusseren Rand der Zone S2 in Zuströmrichtung mindestens 100 m beträgt; er kann kleiner sein, wenn durch
-hydrogeologische Untersuchungen nachgewiesen ist, dass die Grundwasserfassung oder -anreicherungsanlage durch wenig durchlässige und nicht verletzte Deckschichten gleichwertig geschützt ist; und
-
-b.
-
-bei Lockergesteins- und schwach heterogenen Karst- und Kluft-Grundwasserleitern die Fliessdauer des Grundwassers vom äusseren Rand der Zone S2
-bis zur Grundwasserfassung oder -anreicherungsanlage mindestens zehn Tage beträgt.
-
-63
+hydrogeologische Untersuchungen nachgewiesen ist, dass die Grundwasser63
 
 814.201
 
+Schutz des ökologischen Gleichgewichts
+
+fassung oder -anreicherungsanlage durch wenig durchlässige und nicht verletzte Deckschichten gleichwertig geschützt ist; und
+b.
+
 124
 
-Schutz des ökologischen Gleichgewichts
+bei Lockergesteins- und schwach heterogenen Karst- und Kluft-Grundwasserleitern die Fliessdauer des Grundwassers vom äusseren Rand der Zone S2
+bis zur Grundwasserfassung oder -anreicherungsanlage mindestens zehn Tage beträgt.
 
 Zone S3
 
@@ -4863,9 +4866,15 @@ Die Grundwasserschutzareale werden so ausgeschieden, dass die Standorte der
 Grundwasserfassungen und -anreicherungsanlagen zweckmässig festgelegt und die
 Grundwasserschutzzonen entsprechend ausgeschieden werden können.
 
+64
+
+Gewässerschutzverordnung
+
 2
 21
 211
+
+814.201
 
 Massnahmen zum Schutz der Gewässer
 Besonders gefährdete Gewässerschutzbereiche
@@ -4884,13 +4893,6 @@ Zustand um höchstens 10 Prozent vermindert wird.
 3 Bei der Ausbeutung von Kies, Sand und anderem Material im Gewässerschutz-
 
 bereich Au muss:
-
-64
-
-Gewässerschutzverordnung
-
-814.201
-
 a.
 
 eine schützende Materialschicht von mindestens 2 m über dem natürlichen,
@@ -4914,6 +4916,9 @@ Werden bei der Bodenbewirtschaftung in den Zuströmbereichen Zu und Zo wegen
 der Abschwemmung und Auswaschung von Stoffen wie Pflanzenschutzmitteln oder
 Düngern Gewässer verunreinigt, so legen die Kantone die zum Schutz des Wassers
 erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
+
+120
+
 a.
 
 Verwendungseinschränkungen für Pflanzenschutzmittel und für Dünger,
@@ -4939,20 +4944,25 @@ f.
 
 Verpflichtung zu dauernder Bodenbedeckung;
 
-g.
+SR 814.81
 
-Verpflichtung zur Verwendung besonders geeigneter technischer Hilfsmittel,
-Verfahren, Einrichtungen oder Betriebsmethoden.
+65
+
+814.201
+g.
 
 22
 221
+
+Schutz des ökologischen Gleichgewichts
+
+Verpflichtung zur Verwendung besonders geeigneter technischer Hilfsmittel,
+Verfahren, Einrichtungen oder Betriebsmethoden.
 
 Grundwasserschutzzonen
 Zone S3
 
 1 In der Zone S3 sind nicht zulässig:
-
-120
 
 a.
 
@@ -4968,14 +4978,6 @@ Ausnahmen gestatten, wenn eine Gefährdung der Trinkwassernutzung ausgeschlossen
 c.
 
 Versickerung von Abwasser, ausgenommen die Versickerung von nicht verschmutztem Abwasser (Art. 3 Abs. 3) über eine biologisch aktive Bodenschicht;
-
-SR 814.81
-
-65
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -5013,18 +5015,25 @@ sind.
 
 gelten die Anhänge 2.4 Ziffer 1, 2.5 und 2.6 ChemRRV.
 
+121
+122
+123
+
+66
+
+SR 746.1
+SR 734.1
+SR 734.2
+
+Gewässerschutzverordnung
+
 221bis
+
+814.201
 
 Zone Sm
 
 1 In der Zone Sm sind nicht zulässig:
-
-121
-122
-123
-124
-
-66
 
 a.
 
@@ -5050,14 +5059,6 @@ Deckschicht);
 e.
 
 Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963124 unterstehen; ausgenommen sind Gasleitungen;
-SR 746.1
-SR 734.1
-SR 734.2
-SR 746.1
-
-Gewässerschutzverordnung
-
-814.201
 
 f.
 
@@ -5093,6 +5094,21 @@ Zone Sh
 1 In der Zone Sh gelten die Anforderungen nach Ziffer 221bis; überdies sind nicht
 
 zulässig:
+
+124
+125
+126
+
+SR 746.1
+SR 734.1
+SR 734.2
+
+67
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 Anlagen und Tätigkeiten, welche die Trinkwassernutzung gefährden;
@@ -5132,19 +5148,8 @@ andere Tätigkeiten, welche die Trinkwassernutzung gefährden.
 2 Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern
 
 gelten die Anhänge 2.4 Ziffer 1, 2.5 und 2.6 ChemRRV.
-125
-126
-
-SR 734.1
-SR 734.2
-
-67
-
-814.201
 
 223
-
-Schutz des ökologischen Gleichgewichts
 
 Zone S1
 
@@ -5229,8 +5234,6 @@ a.
 
 eine Liste der Wasserkraftwerke, deren Inhaber Massnahmen zur Beseitigung von wesentlichen Beeinträchtigungen der einheimischen Tiere und
 Pflanzen sowie von deren Lebensräumen durch Schwall und Sunk treffen
-müssen, mit Angabe der zu treffenden Sanierungsmassnahmen sowie der
-
 Eingefügt durch Ziff. II Abs. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 (AS 2011 1955).
 
@@ -5240,6 +5243,7 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 20
 
 Schutz des ökologischen Gleichgewichts
 
+müssen, mit Angabe der zu treffenden Sanierungsmassnahmen sowie der
 Fristen, innert welcher diese geplant und umgesetzt werden müssen. Die
 Fristen richten sich nach der Dringlichkeit der Sanierung;
 b.
@@ -5303,12 +5307,20 @@ c.
 
 für Anlagen, bei denen aufgrund von besonderen Verhältnissen noch nicht
 festgelegt werden kann, ob sie Sanierungsmassnahmen treffen müssen: eine
-Frist, innert welcher der Kanton festlegt, ob und gegebenenfalls bis wann
-Sanierungsmassnahmen geplant und umgesetzt werden müssen.
 
 Gewässerschutzverordnung
 
 814.201
+
+Frist, innert welcher der Kanton festlegt, ob und gegebenenfalls bis wann
+Sanierungsmassnahmen geplant und umgesetzt werden müssen.
+
+71
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 5
 (Art. 62)
 
@@ -5339,17 +5351,11 @@ das Reglement vom 9. August 1972131 für die Eidgenössische Gewässerschutzkomm
 131
 132
 
+72
+
 [AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6,
 1993 3022 Ziff. I, II]
 [AS 1975 2403, 1989 2048, 1993 3022 Ziff. IV 5]
 [AS 1981 1738]
 [AS 1972 1708]
 Die Änderungen können unter AS 1998 2863 konsultiert werden.
-
-71
-
-814.201
-
-72
-
-Schutz des ökologischen Gleichgewichts
