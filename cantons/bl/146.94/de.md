@@ -3,19 +3,19 @@ jurisdiction: "BL"
 number: "146.94"
 title: "Dienstordnung der Fachstelle Erwachsenenbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/12273/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3081"
 format: "pdf"
 ---
 
-1
-
 146.94
+
+1
 
 Dienstordnung
 der Fachstelle Erwachsenenbildung
-Vom 14. April 2015 (Stand 1. Januar 2015)
+Vom 14. April 2015 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -30,27 +30,30 @@ oder Vorsteher.
 Aufgaben
 1
 Die FEBL hat folgende Aufgaben:
-a.
-Erstellung von Konzepten und Massnahmenkatalogen zuhanden politischer Instanzen;
-b.
-Förderung und Weiterentwicklung der Quartärstufe, mit Ausnahme der
-berufsorientierten Weiterbildung, als eigenständigen Bildungsbereich;
-c.
-subsidiäre Förderung des lebenslangen Lernens und des chancengleichen Zugangs zu Bildung;
-d.
-Informations- und Koordinationsfunktion von kantonal geförderter Weiterbildung im Bereich der nicht berufsorientierten Weiterbildung von Erwachsenen;
+a. * …
+b. * …
+c. * …
+d. * …
 e.
 Bereitstellung von Weiterbildungsangeboten im Schulbereich.
 2
-Im Fokus der Aufgaben b bis e der FEBL stehen strukturell benachteiligte Erwachsene und Bildungsthemen von hohem öffentlichem Interesse.
+*
+…
 § 3
 Gliederung
 1
 Die FEBL gliedert sich in:
 a.
 die Dienststellenleitung;
-1) SGS 140, GS 28.436
-2) SGS 140.1, GS 28.448
+b.
+die Abteilungen
+1.
+Weiterbildung Schulbereich;
+2. * …
+c.
+die Zentralen Dienste und die Kommunikation.
+1) GS 28.436, SGS 140
+2) GS 28.448, SGS 140.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -59,16 +62,6 @@ GS 2015.025
 146.94
 
 2
-b.
-
-c.
-
-die Abteilungen
-1.
-Weiterbildung Schulbereich;
-2.
-Weiterbildung Quartärbereich;
-die Zentralen Dienste und die Kommunikation.
 
 § 4
 Dienststellenleitung
@@ -76,20 +69,19 @@ Dienststellenleitung
 Die Dienststellenleiterin oder der Dienststellenleiter führt die FEBL gemäss
 Leistungsauftrag der FEBL sowie den Führungsrichtlinien der BKSD.
 2
-Zu den Aufgaben der Dienststellenleiterin oder des Dienststellenleiters
-gehören insbesondere:
+Zu den Aufgaben der Dienststellenleiterin oder des Dienststellenleiters gehören insbesondere:
 a.
-Führung der FEBL, der Abteilungen, der Zentralen Dienste und der Kommunikation;
+Führung der FEBL, der Abteilungen, der Zentralen Dienste und der Kom munikation;
 b.
 Vertretung der FEBL nach aussen;
 c.
 Sicherstellung des Geschäftsverkehrs der FEBL;
+*
 d.
 Beratung der Vorsteherin oder des Vorstehers der BKSD sowie der mit
 schulischen Themen befassten Dienststellen der BKSD in allen Fragen
-der Weiterbildung im Schulbereich sowie im Bereich der nicht berufsorientierten Erwachsenenbildung;
-e.
-Leitung der wichtigsten Projekte der Dienststelle im Schul- und Quartärbereich.
+der Weiterbildung im Schulbereich;
+e. * Leitung der wichtigsten Projekte der Dienststelle im Schulbereich.
 3
 Bei Abwesenheit der Dienststellenleiterin oder des Dienststellenleiters übernimmt die Stellvertreterin oder der Stellvertreter deren Aufgaben mit allen dazu
 gehörenden Rechten und Pflichten.
@@ -112,6 +104,18 @@ Erteilung von Kostengutsprachen für schulbeteiligte Personen für externe
 Weiterbildungsveranstaltungen;
 f.
 inhaltliche und finanzielle Unterstützung für die Organisation und Durchführung der «Schulinternen Weiterbildung» (SCHIWE);
+g.
+Aufnahme und Zusammenstellung des Weiterbildungsbedarfs an Schulen
+im Kanton;
+h.
+Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler,
+regionaler und nationaler Ebene.
+§ 6
+1
+…*
+
+Abteilung Weiterbildung Quartärbereich
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.025
@@ -120,37 +124,6 @@ GS 2015.025
 
 146.94
 
-g.
-
-Aufnahme und Zusammenstellung des Weiterbildungsbedarfs an Schulen
-im Kanton;
-Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler,
-regionaler und nationaler Ebene.
-
-h.
-
-§ 6
-Abteilung Weiterbildung Quartärbereich
-1
-Die Abteilung Weiterbildung Quartärbereich hat insbesondere folgende Aufgaben:
-a.
-Förderung und Weiterentwicklung der Erwachsenenbildung mit Ausnahme der berufsorientierten Weiterbildung;
-b.
-subsidiäre finanzielle Förderung und Unterstützung von Massnahmen und
-Angeboten der Erwachsenenbildung sowie Förderung von Rahmenbedingungen und Förderstrukturen;
-c.
-Steuerung, Umsetzung und Weiterentwicklung der kantonalen Sprachförderung für erwachsene Migrantinnen und Migranten sowie Koordination
-der gesamten kantonalen Sprachförderung;
-d.
-Aufnahme von fachlichen und politischen Entwicklungen sowie Förderung
-von deren Umsetzung im kantonalen Kontext;
-e.
-Entwicklung von Konzepten und Massnahmenkatalogen zuhanden politischer oder umsetzender Instanzen;
-f.
-Ausarbeitung und Controlling von programmbezogenen Leistungsvereinbarungen und Projektvereinbarungen;
-g.
-Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler,
-regionaler und nationaler Ebene.
 § 7
 Zentrale Dienste und Kommunikation
 1
@@ -173,6 +146,7 @@ situationsspezifische und adressatengerechte Aufbereitung von Information und Zu
 Organigramm
 1
 Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.025
@@ -202,6 +176,96 @@ Erstfassung
 
 GS 2015.025
 
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 2
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 3 Abs. 1, lit. b., 2.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 4 Abs. 2, lit. d.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 4 Abs. 2, lit. e.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1
+
+aufgehoben
+
+GS 2020.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.025
@@ -230,6 +294,96 @@ Erlass
 Erstfassung
 
 GS 2015.025
+
+§ 2 Abs. 1, lit. a.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 2 Abs. 1, lit. b.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 2 Abs. 1, lit. c.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 2 Abs. 1, lit. d.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 2 Abs. 2
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 3 Abs. 1, lit. b., 2.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 4 Abs. 2, lit. d.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 4 Abs. 2, lit. e.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 6 Abs. 1
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
 
 * Änderungstabellen am Schluss des Erlasses
 
