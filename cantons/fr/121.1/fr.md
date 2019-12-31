@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/19539/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
 
 121.1
 Loi sur le Grand Conseil (LGC)
-du 06.09.2006 (version entrée en vigueur le 01.01.2018)
+du 06.09.2006 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004 (ci-après: Cst.), notamment ses articles 85 et suivants;
@@ -3087,7 +3087,7 @@ c)
 supplément en cas de séance prolongée: Fr. 25
 Présidence du Grand Conseil:
 1.
-indemnité annuelle: Fr. 3900
+indemnité annuelle: Fr. 12'000
 2.
 présidence d'une séance du Grand Conseil: Fr. 265
 3.
@@ -3180,6 +3180,7 @@ Elément touché
 03.11.2016
 15.11.2017
 15.11.2017
+18.11.2020
 
 Acte
 Art. 16
@@ -3221,6 +3222,7 @@ Art. 13
 Art. A1-2
 Art. A1-2
 Art. A1-3
+Art. A1-2 al. 1, b), 1.
 
 Type de
 modification
@@ -3264,6 +3266,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+
+65
 
 Entrée en
 vigueur
@@ -3307,15 +3312,9 @@ vigueur
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2020
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2007
-
-Source (ROF depuis 2002)
-
 2006_099
 2006_118
 2006_118
@@ -3356,26 +3355,14 @@ Source (ROF depuis 2002)
 2016_141
 2017_095
 2017_095
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-
-Type de
-modification
-acte de base
-
-Adoption
-06.09.2006
-
-65
-
-2006_099
+2020_155
 
 121.1
 
 Grand Conseil – L
+Tableau des modifications – Par article
 Elément touché
+Acte
 Art. 2a
 Art. 13
 Art. 15
@@ -3414,10 +3401,12 @@ Section 5a
 Art. 198a
 Art. A1-2
 Art. A1-2
+Art. A1-2 al. 1, b), 1.
 Art. A1-3
 
 Type de
 modification
+acte de base
 introduit
 modifié
 modifié
@@ -3454,11 +3443,13 @@ modifié
 modifié
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
 
 Adoption
+06.09.2006
 09.10.2008
 04.10.2016
 11.09.2009
@@ -3497,12 +3488,14 @@ Adoption
 06.10.2006
 03.11.2016
 15.11.2017
+18.11.2020
 15.11.2017
 
 66
 
 Entrée en
 vigueur
+01.01.2007
 01.01.2009
 01.12.2016
 01.01.2010
@@ -3541,9 +3534,11 @@ vigueur
 01.01.2008
 01.01.2017
 01.01.2018
+01.01.2020
 01.01.2018
 
 Source (ROF depuis 2002)
+2006_099
 2008_118
 2016_122
 2009_099
@@ -3582,4 +3577,5 @@ Source (ROF depuis 2002)
 2006_118
 2016_141
 2017_095
+2020_155
 2017_095

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/19539/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
 
 121.1
 Grossratsgesetz (GRG)
-vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2018)
+vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
@@ -3083,7 +3083,7 @@ Sitzungsgeld: Fr. 210
 Zuschlag für länger dauernde Sitzungen: Fr. 25
 b) Präsidentin oder Präsident des Grossen Rates:
 1.
-jährliche Entschädigung: Fr. 3900
+jährliche Entschädigung: Fr. 12'000
 2.
 Präsidieren einer Sitzung des Grossen Rates: Fr. 265
 3.
@@ -3170,6 +3170,7 @@ Beschluss
 03.11.2016
 15.11.2017
 15.11.2017
+18.11.2020
 
 Berührtes Element
 Erlass
@@ -3212,6 +3213,8 @@ Art. 13
 Art. A1-2
 Art. A1-2
 Art. A1-3
+Art. A1-2 Abs. 1, b),
+1.
 
 Änderungstyp
 Grunderlass
@@ -3227,6 +3230,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3296,6 +3300,7 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2020
 
 Quelle (ASF seit 2002)
 2006_099
@@ -3338,39 +3343,30 @@ Quelle (ASF seit 2002)
 2016_141
 2017_095
 2017_095
-
-Inkrafttreten
-01.01.2007
-01.01.2009
-01.12.2016
-
-Quelle (ASF seit 2002)
-2006_099
-2008_118
-2016_122
+2020_155
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 2a
-Art. 13
 
 Änderungstyp
 Grunderlass
-eingefügt
-geändert
 
 Beschluss
 06.09.2006
-09.10.2008
-04.10.2016
 
 69
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2007
+2006_099
 
 121.1
 
 Grossratsgesetz
 Berührtes Element
+Art. 2a
+Art. 13
 Art. 15
 Art. 16
 Art. 16
@@ -3407,9 +3403,13 @@ Abschnitt 5a
 Art. 198a
 Art. A1-2
 Art. A1-2
+Art. A1-2 Abs. 1, b),
+1.
 Art. A1-3
 
 Änderungstyp
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3449,6 +3449,8 @@ geändert
 geändert
 
 Beschluss
+09.10.2008
+04.10.2016
 11.09.2009
 06.10.2006
 11.05.2007
@@ -3485,11 +3487,11 @@ Beschluss
 06.10.2006
 03.11.2016
 15.11.2017
-15.11.2017
-
-70
+18.11.2020
 
 Inkrafttreten
+01.01.2009
+01.12.2016
 01.01.2010
 01.01.2008
 01.01.2008
@@ -3526,9 +3528,11 @@ Inkrafttreten
 01.01.2008
 01.01.2017
 01.01.2018
-01.01.2018
+01.01.2020
 
 Quelle (ASF seit 2002)
+2008_118
+2016_122
 2009_099
 2006_118
 2007_060
@@ -3565,4 +3569,14 @@ Quelle (ASF seit 2002)
 2006_118
 2016_141
 2017_095
+2020_155
+
+geändert
+
+15.11.2017
+
+01.01.2018
+
 2017_095
+
+70
