@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/3349/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/3527/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatiksicherheit und über die Nutzung von Informati
 
 (Informatiksicherheitsverordnung)
 
-vom 22.11.2016 (Stand 01.01.2019)
+vom 22.11.2016 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -380,7 +380,7 @@ den zuständigen Organisations- und Informatikbeauftragten ohne Verzug zu melden
 
 <sup>1</sup> Die Umsetzung der §§ 15 Absatz 4, 20 und 32 Absatz 1 hat bis zum 31. Dezember 2018 zu erfolgen.
 
-<sup>2</sup> Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2019 zu erfolgen.
+<sup>2</sup> Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2022 zu erfolgen. \*
 
 G 2016-54
 
@@ -390,6 +390,7 @@ G 2016-54
 |---|---|---|---|---|
 | Erlass | 22.11.2016 | 01.01.2017 | Erstfassung | G 2016-54 |
 | § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-072 |
+| § 35 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | G 2019-075 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -397,6 +398,7 @@ G 2016-54
 |---|---|---|---|---|
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-54 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-072 |
+| 10.12.2019 | 01.01.2020 | § 35 Abs. 2 | geändert | G 2019-075 |
 
 [^1]: SRL Nr. 26
 [^2]: SRL Nr. 38
