@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.112"
 title: "Ausführungsbestimmungen über Kosten für Polizeidienste"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.112/versions/1169/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.112/versions/1628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13178"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über Kosten für Polizeidienste
 
-vom 11.01.2005 (Stand 01.01.2017)
+(AB KfP)
+
+vom 11.01.2005 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -35,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Auf die Erhebung von Kosten wird verzichtet bei Einsätzen und Dienstleistungen für kirchliche, patriotische und gemeinnützige Anlässe, Veranstaltungen an den ordentlichen Fasnachtstagen sowie Anlässe, welche der Kanton veranstaltet oder mitträgt.
 
-<sup>2</sup> Im Übrigen kann das Sicherheits- und Justizdepartement[^4] von sich aus oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise verzichten.
+<sup>2</sup> Im Übrigen kann das Sicherheits- und Sozialdepartement[^4] von sich aus oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise verzichten.
 
 ###### Art. 3 Bezug
 
@@ -61,7 +63,7 @@ beschliesst:
 
 Für angebrochene Stunden wird ab 15 Minuten bis 30 Minuten die halbe, darüber hinaus die volle Gebühr erhoben.
 
-<sup>2</sup> Die Gebühren für die Polizeibegleitung von kantonsüberschreitenden Ausnahmetransporten in der Zentralschweiz richten sich nach der Tarifordnung über die Gebühren zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der polizeilichen Begleitung von Ausnahmetransporten vom 31. Oktober 2013[^5]. \*
+<sup>2</sup> … \*
 
 ###### Art. 5 Fahrzeugeinsätze
 
@@ -200,7 +202,7 @@ Für angebrochene Stunden wird ab 15 Minuten bis 30 Minuten die halbe, darüber 
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Ausführungsbestimmungen über Kosten für Polizeidienste vom 29. Juni 1993[^6] werden aufgehoben.
+<sup>1</sup> Die Ausführungsbestimmungen über Kosten für Polizeidienste vom 29. Juni 1993[^5] werden aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -217,7 +219,8 @@ geändert durch
 - Nachtrag vom 23. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 55),
 - die Ausführungsbestimmungen zur Bürgerrechtsverordnung vom 8. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 63)
 - Nachtrag vom 4. Februar 2014, in Kraft seit 1. April 2014 (OGS 2014, 8),
-- Nachtrag vom 29. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 81)
+- Nachtrag vom 29. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 81),
+- Nachtrag vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (OGS 2019, 57)
 
 OGS 2005, 6
 
@@ -291,6 +294,7 @@ OGS 2005, 6
 | 29.11.2016 | 01.01.2017 | Art. 12 | Titel geändert | OGS 2016, 81 |
 | 29.11.2016 | 01.01.2017 | Art. 12 Abs. 1 | geändert | OGS 2016, 81 |
 | 29.11.2016 | 01.01.2017 | Art. 12 Abs. 2 | aufgehoben | OGS 2016, 81 |
+| 03.12.2019 | 01.01.2020 | Art. 4 Abs. 2 | aufgehoben | OGS 2019, 57 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -313,6 +317,7 @@ OGS 2005, 6
 | Art. 4 Abs. 1, i. | 29.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 81 |
 | Art. 4 Abs. 1, k. | 29.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 81 |
 | Art. 4 Abs. 2 | 04.02.2014 | 01.04.2014 | eingefügt | OGS 2014, 8 |
+| Art. 4 Abs. 2 | 03.12.2019 | 01.01.2020 | aufgehoben | OGS 2019, 57 |
 | Art. 5 Abs. 2, Tabelle, "d." / "Einsatzfahrzeug" | 29.11.2016 | 01.01.2017 | geändert | OGS 2016, 81 |
 | Art. 5 Abs. 2, Tabelle, "h." | 29.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 81 |
 | Art. 6 Abs. 2, h. | 29.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 81 |
@@ -366,6 +371,5 @@ OGS 2005, 6
 [^1]: GDB 643.1
 [^2]: GDB 134.15
 [^3]: GDB 501.1
-[^4]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-[^5]: GDB 510.211
-[^6]: OGS 1993, 112, OGS 2000, 19
+[^4]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 (OGS 2008, 49) und auf den 1. Juli 2022 (OGS 2022, 20) angepasst
+[^5]: OGS 1993, 112, OGS 2000, 19
