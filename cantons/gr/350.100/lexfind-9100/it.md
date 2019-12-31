@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/48327/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48329/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione del Codice di diritto processuale
 penale svizzero (LACPP)
-del 16 giugno 2010 (stato 1 gennaio 2019)
+del 16 giugno 2010 (stato 1 gennaio 2020)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2),
@@ -133,7 +133,7 @@ La Procura dei minorenni rappresenta una sezione della Procura pubblica ed è di
 La Procura pubblica ha la propria sede a Coira e gestisce degli uffici esterni decen tralizzati.
 4
 Il Governo disciplina i dettagli organizzativi e le ubicazioni degli uffici esterni in
-un'ordinanza2). Esso può strutturare la Procura pubblica in sezioni, gestite di regola
+un'ordinanza1). Esso può strutturare la Procura pubblica in sezioni, gestite di regola
 da capi procuratori pubblici.
 Art. 8
 Effettivo
@@ -153,7 +153,7 @@ Requisiti per l'assunzione
 I procuratori pubblici e i magistrati dei minorenni devono disporre delle attitudini
 personali e professionali necessarie, di una formazione conclusa in giurisprudenza,
 nonché di regola della patente di avvocato.
-2)
+1)
 
 CSC 350.110
 
@@ -611,22 +611,23 @@ cantonale secondo il diritto penale amministrativo federale 5);
 b)
 l'adozione di misure immediate in caso di incidenti aerei.
 2
-I compiti della Polizia cantonale nell'ambito della procedura di multa disciplinare
-di diritto federale si orientano alla legislazione cantonale sul diritto in materia di circolazione stradale6).
+…*
 Art. 44
 Comuni
 1
 Il perseguimento e il giudizio di contravvenzioni secondo il diritto cantonale o fe derale spetta ai comuni, se ciò è espressamente previsto da una legge.
 2
 Qualora la competenza per il perseguimento e il giudizio di contravvenzioni al di ritto cantonale spetti al comune, la procedura si conforma alla legge sulla giustizia
-amministrativa7). Sono fatte salve particolari prescrizioni procedurali.
+amministrativa6). Sono fatte salve particolari prescrizioni procedurali.
+3
+Nel perseguimento e nel giudizio di contravvenzioni al diritto federale, il comune è
+competente unicamente per la procedura di multa disciplinare.
 1)
 2)
 3)
 4)
 5)
 6)
-7)
 
 12
 
@@ -635,14 +636,28 @@ CSC 310.100 e CSC 310.250
 CSC 350.110
 RS 312.0
 RS 313.0
-CSC 870.100 e 870.110
 CSC 370.100
 
 350.100
+5.1.A PROCEDURA DI MULTA DISCIPLINARE SECONDO IL
+DIRITTO FEDERALE *
+Art. 44a *
+Competenze
+1
+Il Governo designa i servizi amministrativi cantonali autorizzati a riscuotere multe
+disciplinari secondo quanto previsto dalla legislazione federale in materia di multe
+disciplinari7).
+2
+Per quanto non sussista un'altra competenza di diritto speciale, la Polizia cantonale
+è competente per la riscossione di multe disciplinari secondo quanto previsto dalla
+legislazione federale in materia di multe disciplinari.
 3
-
-Nel perseguimento e nel giudizio di contravvenzioni al diritto federale, il comune è
-competente unicamente per la procedura di multa disciplinare.
+Se espressamente previsto da una legge, i comuni sono competenti per la riscossione di multe disciplinari secondo quanto previsto dalla legislazione federale in materia di multe disciplinari.
+Art. 44b *
+Procedura ordinaria
+1
+La procedura penale ordinaria viene condotta dall'autorità cantonale competente in
+materia.
 
 5.2. PROCEDURA DI MULTA DISCIPLINARE SECONDO IL
 DIRITTO CANTONALE
@@ -666,7 +681,15 @@ un organo di polizia autorizzato o dall'autorità amministrativa competente;
 c)
 in caso di infrazioni da parte di minori che non hanno ancora compiuto il
 quindicesimo anno di età;
+7)
+
+RS 741.03; 741.031
+
+13
+
+350.100
 d)
+
 se all'autore è contestata anche un'altra infrazione che non è contemplata
 nell'elenco delle multe;
 e)
@@ -685,10 +708,6 @@ Elenco delle multe e organi competenti
 Il Governo disciplina i dettagli in un'ordinanza. In particolare allestisce l'elenco
 delle contravvenzioni che possono essere punite con multe disciplinari, determina
 l'importo delle multe e definisce gli organi di Polizia o di vigilanza oppure le autori tà amministrative autorizzate a riscuotere multe disciplinari.
-
-13
-
-350.100
 Art. 48
 Pagamento e passaggio in giudicato
 1
@@ -717,6 +736,10 @@ a)
 il Gran Consiglio in caso di pene detentive superiori ai due anni;
 b)
 il Governo negli altri casi.
+
+14
+
+350.100
 Art. 51
 Procedura
 1
@@ -733,9 +756,6 @@ Spese
 1
 Le disposizioni della legislazione sulla giustizia amministrativa trovano applicazione per analogia all'assunzione e alla determinazione delle spese.
 
-14
-
-350.100
 7. Disposizioni finali
 Art. 53
 Abrogazioni
@@ -756,6 +776,25 @@ La modifica di leggi è disciplinata nell'appendice 5).
 Se ordinanze emanate dal Gran Consiglio che non corrispondono alle disposizioni
 dell'articolo 32 capoverso 1 della Costituzione cantonale6) sono in contraddizione
 con disposizioni del Codice di diritto processuale penale svizzero 7) o con la sua applicazione nella presente legge, il Gran Consiglio può adeguarle a questi atti normativi tramite ordinanza.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+AGS 1958, 141; CSC 350.000
+AGS 1996, 3627, CSC 350.035
+RS 312.0
+RS 312.1
+L'appendice non è pubblicata nella CSC; vedi FUC 2010, 2461 e segg.
+CSC 110.100
+RS 312.0
+
+15
+
+350.100
 Art. 55
 Diritto transitorio
 1
@@ -765,31 +804,17 @@ alla presente legge.
 Art. 56
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 8).
+La presente legge è soggetta a referendum facoltativo 1).
 2
-Il Governo stabilisce la data dell'entrata in vigore 9).
+Il Governo stabilisce la data dell'entrata in vigore 2).
 
 1)
 2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
-AGS 1958, 141; CSC 350.000
-AGS 1996, 3627, CSC 350.035
-RS 312.0
-RS 312.1
-L'appendice non è pubblicata nella CSC; vedi FUC 2010, 2461 e segg.
-CSC 110.100
-RS 312.0
+16
+
 Il termine di referendum è scaduto inutilizzato il 29 settembre 2009
 Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
-
-15
 
 350.100
 
@@ -802,8 +827,10 @@ Decisione
 02.02.2016
 02.02.2016
 31.08.2018
-
-16
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
 
 Entrata in vigore
 01.01.2011
@@ -813,6 +840,10 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
@@ -822,6 +853,10 @@ Art. 19 cpv. 1
 Art. 19 cpv. 3
 Art. 20 cpv. 1
 Art. 28a
+Art. 43 cpv. 2
+Titolo 5.1.a
+Art. 44a
+Art. 44b
 
 Cambiamento
 prima versione
@@ -831,6 +866,10 @@ modifica
 modifica
 modifica
 introduzione
+abrogazione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-005
@@ -838,6 +877,12 @@ Rimando AGS
 2016-001
 2016-001
 2018-023
+2019-029
+2019-029
+2019-029
+2019-029
+
+17
 
 350.100
 
@@ -850,6 +895,12 @@ Art. 20 cpv. 1
 Art. 27
 Art. 28a
 Art. 34 cpv. 1, a)
+Art. 43 cpv. 2
+Titolo 5.1.a
+Art. 44a
+Art. 44b
+
+18
 
 Decisione
 16.06.2010
@@ -859,6 +910,10 @@ Decisione
 07.12.2011
 31.08.2018
 13.01.2015
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
 
 Entrata in vigore
 01.01.2011
@@ -868,6 +923,10 @@ Entrata in vigore
 01.01.2013
 01.01.2019
 01.01.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Cambiamento
 prima versione
@@ -877,6 +936,10 @@ modifica
 revisione totale
 introduzione
 modifica
+abrogazione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2016-001
@@ -884,5 +947,7 @@ Rimando AGS
 2016-001
 2018-023
 2015-005
-
-17
+2019-029
+2019-029
+2019-029
+2019-029
