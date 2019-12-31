@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 lang: "fr"
-version: "2019-11-02"
-source: "https://www.lexfind.ch/tolv/178474/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/178475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ a) d'appliquer de manière efficace les règles constitutionnelles et légales e
 b) de disposer des outils de décision et des instruments nécessaires à la gestion financière;
 c) de mettre en œuvre une gestion financière conforme aux principes de performance de l'action publique, tout en garantissant un équilibre des comptes.
 Art. 2 Objet
-La présente loi régit la gestion et la planification financières, les autorisations de dépenses, la présentation des états financiers, le système de contrôle interne (4), les compétences en
+La présente loi régit la gestion et la planification financières, les autorisations de dépenses, la présentation des états financiers, le système de contrôle interne (5), les compétences en
 matière financière et la statistique financière.
 Art. 3 Champ d'application
 1 La présente loi est applicable :
@@ -41,7 +41,7 @@ c) au pouvoir judiciaire;
 d) à l'administration cantonale ainsi qu'aux entités qui lui sont rattachées;
 e) à la Cour des comptes.
 2 Les articles suivants sont applicables aux institutions cantonales de droit public, ainsi qu'aux entités de droit public ou privé faisant partie du périmètre de consolidation, sous réserve
-de dispositions légales de droit fédéral : articles 4, alinéas 3, 6 et 7, 13, alinéas 2 et 6, 17, 18, 19, 22, 50, 51, 53 et 62, lettres a, b et c.
+de dispositions légales de droit fédéral : articles 4, alinéas 3, 6 et 7, 6A, 13, alinéas 2 et 6, 17, 18, 19, 22, 50, 51, 53 et 62, lettres a, b et c.(3)
 3 Le Conseil d'Etat peut, par voie réglementaire ou par décision, déclarer les articles énumérés ci-dessus applicables à des entités bénéficiant d'apports financiers de la part de l'Etat,
 sous la forme de subventions et autres engagements financiers définis aux chapitres VI et VII de la présente loi.
 4 Les entités au bénéfice d'indemnités ou d'aides financières sont assujetties à l'obligation d'instaurer un système de contrôle interne (art. 50, 51 et 53, al. 4).
@@ -76,6 +76,13 @@ Art. 6 Principes et méthodes comptables
 Les principes et méthodes comptables applicables en matière de présentation du budget et des états financiers sont définis par les normes comptables internationales pour le secteur
 public (ci-après : normes IPSAS) publiées par l'IPSAS Board, sous réserve d'une interprétation spécifique ou d'une exception résultant de la présente loi ou de ses dispositions
 d'exécution.
+Art. 6A (3) Recapitalisation d'une institution de prévoyance de droit public
+1 Lors de la recapitalisation d'une institution de prévoyance de droit public, le passif du bilan de l'Etat ou de l'entité soumise à la présente loi conformément à l'article 3, alinéa 2 (ciaprès : l'entité), peut contenir un engagement de prévoyance en contrepartie d'une réserve budgétaire à amortir.
+2 Le montant initial de l'engagement de prévoyance est égal au montant de la recapitalisation.
+3 Les apports en espèces ou en nature effectués à l'institution de prévoyance par l'Etat ou l'entité viennent réduire, au fil du temps, cet engagement. Il en va de même du
+remboursement d'un éventuel prêt octroyé par l'institution.
+4 La réserve budgétaire est amortie en charge de fonctionnement sur une durée fixée par la loi spéciale relative à la recapitalisation.
+5 Dans le cas de l'application de la présente disposition, le compte de résultat comprend un résultat intermédiaire avant amortissement de la réserve budgétaire.
 Art. 7 Bilan
 1 Le bilan reflète la situation financière de l'entité. Il présente les actifs en regard des passifs.
 2 Les actifs de l'Etat sont classés en patrimoine administratif et patrimoine financier.
@@ -99,7 +106,6 @@ Art. 12 Gestion financière conjoncturelle
 2 L'attribution à la réserve conjoncturelle ou son utilisation se font après détermination du résultat annuel et doivent faire l'objet d'une loi. Les principes suivants sont applicables :
 a) en cas d'exercice bénéficiaire, la réserve conjoncturelle ne peut être alimentée qu'à hauteur de l'excédent de revenus qui ressort du compte de résultat, pour autant que les
 investissements soient autofinancés;
-
 b) en cas d'exercice déficitaire, la réserve conjoncturelle est utilisée jusqu'à concurrence des pertes réalisées.
 3 Le budget de fonctionnement peut présenter un excédent de charges, à concurrence maximale de la réserve conjoncturelle disponible.
 4 Lorsque l'hypothèse visée à l'alinéa précédent se présente, le plan financier quadriennal de l'Etat doit démontrer le retour à un excédent de revenus. Pour y parvenir, le Conseil d'Etat
@@ -184,6 +190,7 @@ alternatives.
 4 Le Conseil d'Etat peut soumettre les entités bénéficiant de prestations cantonales définies aux chapitres VI et VII de la présente loi au référentiel comptable principal ou à d'autres
 normes alternatives.
 5 Les conventions intercantonales et le droit fédéral demeurent réservés.
+
 Art. 20 Présentation des états financiers et consolidation
 1 L'Etat présente des états financiers individuels et consolidés.
 2 Le Conseil d'Etat définit par voie réglementaire, en application des normes contenues dans le référentiel comptable principal, les critères et le périmètre de consolidation.
@@ -191,7 +198,6 @@ Art. 20 Présentation des états financiers et consolidation
 Art. 21 Plan comptable de l'Etat
 1 La classification par natures du plan comptable est établie conformément au plan comptable général figurant dans le modèle comptable harmonisé pour les cantons et les communes
 (MCH2), publié par la Conférence des directrices et directeurs cantonaux des finances.
-
 2 Le Conseil d'Etat édicte le cas échéant, par voie réglementaire, les dérogations à la classification rendues nécessaires par l'application des normes IPSAS.
 Art. 22 Inventaires
 1 Les entités assujetties à la présente loi tiennent, mettent à jour et contrôlent un inventaire comptable.
@@ -273,6 +279,7 @@ Exceptions selon le type de crédit supplémentaire
 a) amortissements;
 b) provisions;
 c) pertes de valeur et dépréciations d'actifs;
+
 d) pertes de change et créances irrécouvrables;
 e) variations de juste valeur des instruments financiers dérivés ou des actifs du patrimoine financier;
 f) reclassements entre natures de charges;
@@ -281,7 +288,6 @@ Art. 34 Seuils de matérialité en matière de crédits supplémentaires
 1 Les seuils de matérialité prévus par l'article 33 sont fixés par les alinéas suivants.
 2 En matière de crédits de fonctionnement, le seuil de matérialité s'applique aux crédits :
 a) d'un montant inférieur ou égal à 200 000 francs; ou
-
 b) d'un montant se situant entre 200 000 francs et 1 000 000 de francs, mais n'excédant pas 0,5% du crédit initial voté dans le cadre du budget.
 3 En matière de crédits d'investissement, le seuil de matérialité s'applique aux crédits d'un montant inférieur à 20% du crédit initial voté, mais qui dans tous les cas n'excèdent pas
 2 000 000 de francs.
@@ -359,6 +365,7 @@ c) d'autres subventions régies par la présente loi, notamment celles qui n'ent
 2 Les allocations à des tiers sont des subventions allouées à des personnes physiques ou morales en raison de qualités particulières qui leur sont propres et pour lesquelles une loi
 formelle spécifique prévoit le versement d'une subvention.
 3 Les subventions non monétaires ne sont pas comptabilisées dans l'état de la performance financière. Elles font toutefois l'objet d'une évaluation précise et figurent à titre informatif tant
+
 à l'annexe aux états financiers que dans une annexe du budget.
 Art. 45 Subventions d'investissement
 Les subventions d'investissement sont des montants alloués par l'Etat, liés à des actifs appartenant à des tiers. Elles doivent reposer sur une base légale formelle et faire l'objet d'un
@@ -366,7 +373,6 @@ crédit d'investissement.
 
 Chapitre VII Autres engagements financiers
 Art. 46 Cautionnement
-
 1 Lorsqu'une loi au sens formel le prévoit, le Conseil d'Etat peut engager l'Etat à garantir la dette d'un débiteur sous la forme d'un cautionnement simple au sens de l'article 495 du code
 des obligations.
 2 Le débiteur rémunère l'Etat pour l'octroi de sa garantie.
@@ -396,15 +402,15 @@ Art. 51 Instauration d'un système de contrôle interne
 1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent instaurer un système de contrôle interne adapté à leurs missions et à
 leur structure, sous réserve des dispositions particulières qui leur sont applicables.
 2 L'instauration et la maintenance du système de contrôle interne, selon un référentiel généralement admis, incombent aux entités administratives elles-mêmes, soit à leurs directions.
-Art. 52 Système de contrôle interne transversal (4)
-1 Le système de contrôle interne de l'administration cantonale est complété par un système de contrôle interne transversal (4) en matière de :
+Art. 52 Système de contrôle interne transversal (5)
+1 Le système de contrôle interne de l'administration cantonale est complété par un système de contrôle interne transversal (5) en matière de :
 a) flux comptables et financiers;
 b) gestion des ressources humaines;
 c) bâtiments et logistique;
 d) systèmes d'information.
-2 Un système de contrôle interne transversal (4) est institué aux fins de fixer des exigences minimales applicables à l'instauration d'un système de contrôle interne par l'administration
+2 Un système de contrôle interne transversal (5) est institué aux fins de fixer des exigences minimales applicables à l'instauration d'un système de contrôle interne par l'administration
 cantonale.
-3 La mise en place et la maintenance du système de contrôle interne transversal (4) incombent au Conseil d'Etat, qui peut déléguer cette tâche aux 4 offices transversaux chargés de la
+3 La mise en place et la maintenance du système de contrôle interne transversal (5) incombent au Conseil d'Etat, qui peut déléguer cette tâche aux 4 offices transversaux chargés de la
 gestion transversale des finances, des ressources humaines, des bâtiments et des systèmes d’informations.
 Art. 53 Système de gestion des risques
 1 L'administration cantonale et les entités assujetties se dotent d'un système de gestion des risques adapté à leurs missions et à leur structure, destiné à fournir une assurance
@@ -442,6 +448,7 @@ h) approuver les états financiers des entités du périmètre de consolidation,
 i) approuver les rapports de gestion des entités du périmètre de consolidation, pour autant qu’elles revêtent la forme d’une institution de droit public cantonal. (1)
 Art. 59 Commissions du Grand Conseil
 Des commissions du Grand Conseil :
+
 a) exercent les compétences qui leur sont réservées par la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985;
 b) exercent les compétences qui leur sont réservées par la présente loi en matière de crédits supplémentaires;
 c) sont compétentes en matière d'octroi d'un délai supplémentaire pour la présentation des projets de loi de bouclement des crédits d'investissement.
@@ -451,7 +458,6 @@ a) élaborer et actualiser le plan financier quadriennal;
 b) établir le projet de budget annuel;
 c) établir le projet d'états financiers annuels;
 d) établir son rapport de gestion;
-
 e) soumettre au Grand Conseil les états financiers et les rapports de gestion des entités du périmètre de consolidation;
 f) autoriser les aliénations du patrimoine financier, sous réserve de l'article 98 de la constitution de la République et canton de Genève, du 14 octobre 2012;
 g) décider des changements d'affectation du patrimoine administratif, pour autant qu'ils n'entraînent pas de dépenses;
@@ -475,7 +481,7 @@ a) exercer les tâches qui leur incombent en respectant les principes de gestion
 b) garantir la bonne organisation de la comptabilité et du contrôle de gestion départementaux au sens de la présente loi et de ses dispositions d'exécution;
 c) tenir et mettre à jour les inventaires prévus par la présente loi;
 d) appliquer les directives transversales édictées en application de la présente loi;
-e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental (4);
+e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental (5);
 f) instaurer, appliquer et tenir à jour le contrôle de gestion départemental.
 
 Chapitre XI Dispositions finales et transitoires
@@ -494,20 +500,20 @@ b) la loi sur le retour à l'équilibre des finances de l'Etat de Genève, du 7 
 c) la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre de mesures d'urgence en faveur de l'agriculture, du 27 juin 2002.
 Art. 67 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-Art. 68(3) Dispositions transitoires relatives à la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (RFFA)
+Art. 68(4) Dispositions transitoires relatives à la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (RFFA)
 Modification du 31 janvier 2019
 
 Afin d’accompagner la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (ci-après : RFFA), les dispositions suivantes sont applicables selon les
 modalités définies ci-après :
-a) les articles 12, alinéa 2, lettre b, et alinéas 3 et 5, et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027; (5)
+a) les articles 12, alinéa 2, lettre b, et alinéas 3 et 5, et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027; (6)
 a bis) l’article 12, alinéa 2, lettre b, n’est pas applicable aux comptes 2020 à 2027. En cas d’exercice déficitaire, la réserve conjoncturelle est utilisée à concurrence des pertes
-réalisées qui excèdent la limite de déficit admissible au sens de la lettre c;(5)
+réalisées qui excèdent la limite de déficit admissible au sens de la lettre c;(6)
 b) la démonstration du retour à un excédent de revenus prescrite à l’article 12, alinéa 4, est effectuée sans tenir compte des effets induits par RFFA sur les exercices 2020 à
 2027. Ces effets sont toutefois calculés et présentés séparément à titre d’information sur le risque dans les plans financiers quadriennaux concernés;
 c) l’article 14, alinéa 1, lettre a, n’est pas applicable aux budgets 2020 à 2027. Le déficit budgétaire admissible est toutefois limité à 372 millions de francs en 2020, ce montant
 étant graduellement réduit à raison de 23,25 millions de francs par année, jusqu’à 2027 y compris. Ce déficit budgétaire admissible peut être dépassé à hauteur de la réserve
 conjoncturelle disponible. En cas d’excédent de charges au budget dépassant le déficit budgétaire admissible et la réserve conjoncturelle disponible, la procédure de mesures
-d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;(5)
+d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;(6)
 d) l’article 14, alinéa 1, lettre b, n’est pas applicable aux exercices consécutifs 2020 à 2022, 2021 à 2023, 2022 à 2024, 2023 à 2025, 2024 à 2026 et 2025 à 2027.
 
 RSG
@@ -528,12 +534,14 @@ Entrée en vigueur
 
 22.04.2016
 24.11.2017
+14.12.2018
 31.01.2019
 19.06.2019
 29.08.2019
 
 18.06.2016
 27.01.2018
+01.01.2020
 15.06.2019
 19.06.2019
 02.11.2019
@@ -541,6 +549,7 @@ Entrée en vigueur
 Modifications :
 1. n.t. : 58/h, 58/i
 2. n. : 42/4
-3. n. : 68
-4. n.t. : rectification selon 7C/1, B 2 05 (2, 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e)
-5. n. : 68/a bis; n.t. : 68/a, 68/c
+3. n. : 6A; n.t. : 3/2
+4. n. : 68
+5. n.t. : rectification selon 7C/1, B 2 05 (2, 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e)
+6. n. : 68/a bis; n.t. : 68/a, 68/c
