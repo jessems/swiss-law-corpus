@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.912"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2016-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.912/versions/1157/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.912/versions/2147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1531"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht
 
-vom 08.07.2015 (Stand 01.01.2016)
+vom 22.10.2019 (Stand 01.01.2020)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 
@@ -21,18 +21,20 @@ in Anwendung von Art. 11 lit. h der Interkantonalen Vereinbarung über die Ostsc
 
 erlässt als Tarif:
 
-###### Art. 1 Kostentragung der Vorsorgeeinrichtungen a) Gebührenansätze
+###### Art. 1 Kostentragung der Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen a) Gebührenansätze
 
 <sup>1</sup> Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
 
 | Nr. | Bezeichnung | Fr. |
 |---|---|---|
-| 10 | jährliche Berichterstattungen | 500.-- bis 62‘500.-- |
+| 10 | jährliche Berichterstattungen |  |
+|  | - Vorsorgeeinrichtungen i.S.v. Art. 1 Abs. 2 FZG | 500.-- bis 30'000.-- |
+|  | - alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen | 500.-- bis 20'000.-- |
 | 11 | Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen | 300.-- bis 5'000.-- |
 | 12 | Unterstellung unter die gesetzliche Aufsicht | 300.-- bis 5'000.-- |
 | 13 | Neuschrift der Stiftungsurkunde oder der Statuten | 300.-- bis 5'000.-- |
-| 14 | Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 300.-- und höchstens 5‘000.-- |
-| 15 | Vermögensübertragungen oder -aufhebungen | 1 ‰ des übertragenen Vermögens, wenigstens 300.– und höchstens 5‘000.– |
+| 14 | Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 300.-- und höchstens 5'000.-- |
+| 15 | Vermögensübertragungen oder -aufhebungen | 1‰ des übertragenen Vermögens, wenigstens 300.-- und höchstens 5'000.-- |
 | 16 | Genehmigung von Reglementen über Teilliquidationen | 300.-- bis 5'000.-- |
 | 17 | zusätzliche Amtshandlungen wie Mahnungen | 150.-- bis 5'000.-- |
 | 18 | aufsichtsrechtliche Massnahmen | 300.-- bis 5'000.-- |
@@ -43,17 +45,17 @@ erlässt als Tarif:
 
 <sup>2</sup> Für die Weiterbelastung von Aufsichtsabgabe und Gebühren werden die für die Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen Bestimmungen sachgemäss angewendet.
 
-###### Art. 3 Kostentragung der klassischen Stiftungen
+###### Art. 3 Kostentragung der klassischen Stiftungsaufsicht
 
 <sup>1</sup> Für klassische Stiftungen gelten folgende Gebührenansätze:
 
 | Nr. | Bezeichnung | Fr. |
 |---|---|---|
 | 20 | jährliche Berichterstattungen | 250.-- bis 2'500.-- |
-| 21 | Unterstellung unter die gesetzliche Aufsicht | 150.-- bis 2‘500.-- |
+| 21 | Unterstellung unter die gesetzliche Aufsicht | 150.-- bis 2'500.-- |
 | 22 | Neuschrift der Stiftungsurkunde | 150.-- bis 2'500.-- |
-| 23 | Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 150.-- und höchstens 2‘500.-- |
-| 24 | Vermögensübertragungen oder -aufteilungen | 1‰ des übertragenen Vermögens, wenigstens 150.-- und höchstens 2‘500.-- |
+| 23 | Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 150.-- und höchstens 2'500.-- |
+| 24 | Vermögensübertragungen oder -aufteilungen | 1‰ des übertragenen Vermögens, wenigstens 150.-- und höchstens 2'500.-- |
 | 25 | zusätzliche Amtshandlungen wie Mahnungen | 150.-- bis 2'500.-- |
 | 26 | aufsichtsrechtliche Massnahmen | 150.-- bis 2'500.-- |
 
@@ -63,24 +65,24 @@ erlässt als Tarif:
 
 ###### Art. 5 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht vom 26. November 2010 wird per 31. Dezember 2015 aufgehoben.
+<sup>1</sup> Der Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht vom 8. Juli 2015 wird per 31. Dezember 2019 aufgehoben.
 
 ###### Art. 6 Vollzugsbeginn
 
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2016 angewendet.
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2020 angewendet.
 
-<sup>2</sup> Dieser Erlass wird nach Art. 7 der Interkantonalen Vereinbarung über die Ostschweizer BVG‑ und Stiftungsaufsicht vom 26. September 2005 in den Vereinbarungskantonen publiziert.
+<sup>2</sup> Dieser Erlass wird nach Art. 7 der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005 in den Vereinbarungskantonen publiziert.
 
-cGS -
+cGS 2019-33
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 08.07.2015 | 01.01.2016 | Erlass | Erstfassung | - |
+| 22.10.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-33 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 08.07.2015 | 01.01.2016 | Erstfassung | - |
+| Erlass | 22.10.2019 | 01.01.2020 | Erstfassung | 2019-33 |
