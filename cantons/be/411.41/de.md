@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118312/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/118316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der christkatholischen Kirchgemeinden des
 Kantons Bern
-vom 06.06.2012 (Stand 01.01.2019)
+vom 06.06.2012 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -86,13 +86,14 @@ Art. A1-1 Kirchgemeinde Bern
 Die Verwaltungskreise Bern-Mittelland (ohne die Gemeinden Brenzikofen,
 Herbligen, Jaberg, Kiesen, die Ortschaften Kirchdorf und Noflen der
 Einwohnergemeinde Kirchdorf, Linden, Meikirch, Oberdiessbach, Oppligen und
-Wichtrach), Oberaargau, Emmental sowie die Einwohnergemeinde Bangerten
-(Verwaltungskreis Seeland). *
+Wichtrach), Oberaargau und Emmental sowie die Ortschaft Bangerten der
+Einwohnergemeinde Rapperswil (BE) (Verwaltungskreis Seeland). *
 Art. A1-2 Kirchgemeinde Biel
 1
-Die Verwaltungskreise Biel und Seeland (ohne Bangerten), vom Verwaltungskreis Berner Jura die Gemeinden La Neuveville, Nods und Plateau de Diesse
-sowie vom Verwaltungskreis Bern-Mittelland die Gemeinde Meikirch. *
-Art. A1-3 Kirchgemeinde St. Immer
+Die Verwaltungskreise Biel und Seeland (ohne die Ortschaft Bangerten der
+Einwohnergemeinde Rapperswil [BE]), vom Verwaltungskreis Berner Jura die
+Gemeinden La Neuveville, Nods und Plateau de Diesse sowie vom Verwaltungskreis Bern-Mittelland die Gemeinde Meikirch. *
+Art. A1-3 Kirchgemeinde Saint-Imier *
 1
 Den Verwaltungskreis Berner Jura, ohne die Gemeinden La Neuveville, Nods
 und Plateau de Diesse. *
@@ -104,7 +105,7 @@ und Plateau de Diesse. *
 Art. A1-4 Kirchgemeinde Thun
 1
 Die Verwaltungskreise Thun, Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli. Vom Verwaltungskreis Bern-Mittelland die
-Gemeinden Brenzikofen, Herbligen, Jaberg, Kiesen, Kirchdorf (ohne die Ortschaften Gelterfingen und Mühledorf BE), Linden, Oberdiessbach, Oppligen
+Gemeinden Brenzikofen, Herbligen, Jaberg, Kiesen, Kirchdorf (ohne die Ortschaften Gelterfingen und Mühledorf [BE]), Linden, Oberdiessbach, Oppligen
 und Wichtrach. *
 
 Bern, 6. Juni 2012
@@ -129,6 +130,10 @@ Beschluss
 06.11.2013
 22.11.2017
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
 
 Inkrafttreten
 06.06.2012
@@ -138,6 +143,10 @@ Inkrafttreten
 01.01.2014
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -147,6 +156,10 @@ Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-3
+Art. A1-4 Abs. 1
 
 Änderung
 Erstfassung
@@ -155,6 +168,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -165,6 +182,10 @@ BAG-Fundstelle
 13-97
 17-062
 18-100
+19-067
+19-067
+19-067
+19-067
 
 5
 
@@ -175,8 +196,12 @@ Element
 Erlass
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
 Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-3
 Art. A1-3 Abs. 1
+Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 
@@ -184,24 +209,36 @@ Beschluss
 06.06.2012
 06.11.2013
 28.11.2018
+06.11.2019
 06.11.2013
+06.11.2019
+06.11.2019
 06.11.2013
 06.11.2013
 22.11.2017
+06.11.2019
 
 Inkrafttreten
 06.06.2012
 01.01.2014
 01.01.2019
+01.01.2020
 01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2018
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -211,7 +248,11 @@ BAG-Fundstelle
 12-90
 13-97
 18-100
+19-067
 13-97
+19-067
+19-067
 13-97
 13-97
 17-062
+19-067

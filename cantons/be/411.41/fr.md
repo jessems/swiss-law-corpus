@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118312/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/118316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses catholiques chrétiennes du
 canton de Berne
-du 06.06.2012 (état au 01.01.2019)
+du 06.06.2012 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -81,13 +81,14 @@ Art. A1-1 Paroisse de Berne
 Arrondissements administratifs de Berne-Mittelland (sans les communes de
 Brenzikofen, de Herbligen, de Jaberg et de Kiesen, les localités de Kirchdorf et
 Noflen de la commune de Kirchdorf, les communes de Linden, de Meikirch,
-d'Oberdiessbach, d'Oppligen et de Wichtrach), de la Haute-Argovie et de l'Emmental, ainsi que la commune de Bangerten (arrondissement administratif du
-Seeland). *
+d'Oberdiessbach, d'Oppligen et de Wichtrach), de la Haute-Argovie et de l'Emmental ainsi que la localité de Bangerten de la commune de Rapperswil (BE)
+(arrondissement administratif du Seeland). *
 Art. A1-2 Paroisse de Bienne
 1
-Arrondissements administratifs de Biel/Bienne et du Seeland (sans Bangerten), les communes de l'arrondissement administratif du Jura bernois de La
-Neuveville, de Nods et de Plateau de Diesse, ainsi que la commune de l'arrondissement administratif de Berne-Mittelland de Meikirch. *
-Art. A1-3 Paroisse de Saint-Imier
+Arrondissements administratifs de Biel/Bienne et du Seeland (sans la localité
+de Bangerten de la commune de Rapperswil [BE]), les communes de l'arrondissement administratif du Jura bernois de La Neuveville, de Nods et de Plateau de Diesse, ainsi que la commune de l'arrondissement administratif de
+Berne-Mittelland de Meikirch. *
+Art. A1-3 Paroisse de Saint-Imier *
 1
 Arrondissement administratif du Jura bernois, sans les communes de La Neuveville, de Nods et de Plateau de Diesse. *
 
@@ -99,7 +100,8 @@ Art. A1-4 Paroisse de Thoune
 1
 Arrondissements administratifs de Thoune, du Haut-Simmental et de Gessenay, de Frutigen et du Bas-Simmental ainsi que d'Interlaken- Oberhasli, de
 même que les communes de l'arrondissement administratif de Berne-Mittelland
-de Brenzikofen, de Herbligen, de Jaberg, de Kiesen, de Kirchdorf (sans les localités de Gelterfingen et de Mühledorf BE), de Linden, d'Oberdiessbach, d'Oppligen et de Wichtrach. *
+de Brenzikofen, de Herbligen, de Jaberg, de Kiesen, de Kirchdorf (sans les localités de Gelterfingen et de Mühledorf [BE]), de Linden, d'Oberdiessbach,
+d'Oppligen et de Wichtrach. *
 
 Berne, le 6 juin 2012
 
@@ -123,6 +125,10 @@ Décision
 06.11.2013
 22.11.2017
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
 
 Entrée en vigueur
 06.06.2012
@@ -132,6 +138,10 @@ Entrée en vigueur
 01.01.2014
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -146,6 +156,10 @@ Art. A1-3 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
+Art. A1-2 al. 1
+Art. A1-3
+Art. A1-4 al. 1
 
 première version
 modifié
@@ -153,6 +167,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 
 12-90
@@ -162,6 +180,10 @@ modifié
 13-97
 17-062
 18-100
+19-067
+19-067
+19-067
+19-067
 
 5
 
@@ -175,27 +197,39 @@ Décision
 Texte législatif
 Art. A1-1 al. 1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
 Art. A1-2 al. 1
+Art. A1-2 al. 1
+Art. A1-3
 Art. A1-3 al. 1
+Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 
 06.06.2012
 06.11.2013
 28.11.2018
+06.11.2019
 06.11.2013
+06.11.2019
+06.11.2019
 06.11.2013
 06.11.2013
 22.11.2017
+06.11.2019
 
 Entrée en vigueur
 06.06.2012
 01.01.2014
 01.01.2019
+01.01.2020
 01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2018
+01.01.2020
 
 Modification
 
@@ -207,12 +241,20 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 
 12-90
 13-97
 18-100
+19-067
 13-97
+19-067
+19-067
 13-97
 13-97
 17-062
+19-067
