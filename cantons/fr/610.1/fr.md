@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/25549/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/220366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "pdf"
 ---
 
 610.1
 Loi sur les finances de l'Etat (LFE)
-du 25.11.1994 (version entrée en vigueur le 01.08.2017)
+du 25.11.1994 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 45, 46, 82 à 84, 101, 102, 112 et 113 de la Constitution du
@@ -33,14 +33,11 @@ Champ d'application
 1
 La loi s'applique à l'administration cantonale et à ses établissements.
 2
-Elle est aussi applicable aux établissements érigés en personne morale
-dont la gestion financière et la comptabilité ne sont pas régies par des lois
-spéciales. Le Conseil d'Etat peut toutefois prévoir des exceptions aux règles
-relatives aux crédits budgétaires (art. 34 à 37).
+Elle est aussi applicable aux établissements érigés en personne morale dont
+la gestion financière et la comptabilité ne sont pas régies par des lois spéciales. Le Conseil d'Etat peut toutefois prévoir des exceptions aux règles relatives aux crédits budgétaires (art. 34 à 37).
 3
 Les institutions publiques ou privées bénéficiaires d'une aide financière de
-l'Etat peuvent être soumises à certaines dispositions de la présente loi. Le
-règlement d'exécution fixe les domaines visés.
+l'Etat peuvent être soumises à certaines dispositions de la présente loi. Le règlement d'exécution fixe les domaines visés.
 2
 
 Principes de la politique et de la gestion financière
@@ -48,23 +45,26 @@ Principes de la politique et de la gestion financière
 Art. 3
 Politique financière
 1
-La politique financière a pour objectif de dégager un degré d'autofinance ment suffisant.
+La politique financière a pour objectif de dégager un degré d'autofinancement suffisant.
 2
-L'endettement et le service de la dette doivent être contenus dans des li mites supportables.
+L'endettement et le service de la dette doivent être contenus dans des limites
+supportables.
 
 1
 
 610.1
 
 Finances de l'Etat – L
+
+L'interdépendance entre les finances publiques, l'économie et la conjoncture
+doit être prise en compte.
 3
 
-L'interdépendance entre les finances publiques, l'économie et la conjoncture doit être prise en compte.
 Art. 4
 Gestion financière – Légalité
 1
-Toute dépense ou toute recette doit reposer sur une base légale au sens de
-la présente loi, à savoir:
+Toute dépense ou toute recette doit reposer sur une base légale au sens de la
+présente loi, à savoir:
 a) une loi;
 b) un décret.
 Art. 5
@@ -74,15 +74,15 @@ Le budget du compte de résultats doit être équilibré.
 Art. 6
 Gestion financière – Priorités
 1
-Les dépenses sont inscrites au budget, selon un ordre de priorités arrêté
-dans le plan financier.
+Les dépenses sont inscrites au budget, selon un ordre de priorités arrêté dans
+le plan financier.
 Art. 7
 Gestion financière – Gestion économe et judicieuse des moyens
 1
 Les dépenses doivent être nécessaires et supportables.
 2
-Chaque dépense est engagée, compte tenu de l'objectif visé, sur la base de
-la variante la plus favorable économiquement.
+Chaque dépense est engagée, compte tenu de l'objectif visé, sur la base de la
+variante la plus favorable économiquement.
 3
 Toute dépense, dont le chiffre peut être fixé par la libre concurrence, doit,
 en principe, faire l'objet de soumissions. La législation spéciale règle la procédure de soumission et d'adjudication.
@@ -115,10 +115,8 @@ Dispositions générales
 Art. 11
 Principes de la comptabilité
 1
-La comptabilité doit donner une image claire, complète et véridique de la
-situation financière, du patrimoine et des dettes. La planification financière,
-le budget, les comptes de l'Etat, le contrôle des crédits d'engagement et la
-statistique financière sont établis dans ce but.
+La comptabilité doit donner une image claire, complète et véridique de la situation financière, du patrimoine et des dettes. La planification financière, le
+budget, les comptes de l'Etat, le contrôle des crédits d'engagement et la statistique financière sont établis dans ce but.
 2
 Le règlement d'exécution fixe les principes généraux de la comptabilité.
 Art. 12
@@ -130,10 +128,7 @@ b) le compte de résultats;
 c) le compte des investissements;
 d) le tableau des flux de trésorerie;
 e) les annexes aux comptes, dont le contenu est fixé par le Conseil d'Etat.
-3.2
-
-Bilan
-
+3.2 Bilan
 Art. 13
 Définition
 1
@@ -147,7 +142,7 @@ L'actif se compose du patrimoine financier et du patrimoine administratif.
 2
 Le patrimoine financier comprend les biens aliénables sans nuire à l'exécution des tâches d'intérêt public.
 3
-Le patrimoine administratif comprend les biens indispensables à l'accom plissement des tâches d'intérêt public.
+Le patrimoine administratif comprend les biens indispensables à l'accomplissement des tâches d'intérêt public.
 4
 …
 Art. 15
@@ -162,9 +157,10 @@ régularisation, la dette publique et les provisions.
 610.1
 
 Finances de l'Etat – L
-3
 
 Le capital propre comprend les financements spéciaux, les fonds, les préfinancements ainsi que l'excédent ou le découvert du bilan.
+3
+
 Art. 16
 Financements spéciaux
 1
@@ -172,8 +168,7 @@ Les financements spéciaux sont des moyens financiers qu'une loi ou un décret a
 2
 Les impôts ne peuvent pas être affectés.
 3
-Les engagements envers les financements spéciaux portent des intérêts
-lorsqu'une loi ou un décret en dispose ainsi.
+Les engagements envers les financements spéciaux portent des intérêts lorsqu'une loi ou un décret en dispose ainsi.
 4
 Les financements spéciaux dont le but est atteint ou ne peut plus l'être sont
 dissous.
@@ -192,16 +187,17 @@ compte tenu des amortissements commandés par les circonstances.
 2
 Les passifs figurent au bilan à leur valeur nominale et exigible.
 3
-Les prêts et participations doivent être estimés, en règle générale, d'après
-les principes commerciaux.
+Les prêts et participations doivent être estimés, en règle générale, d'après les
+principes commerciaux.
 4
 Le transfert de biens du patrimoine financier dans le patrimoine administratif s'opère au prix d'achat ou de revient, augmenté d'un intérêt approprié.
 5
-Les biens qui ne sont plus utilisés à des fins d'utilité publique sont transfé rés du patrimoine administratif dans le patrimoine financier à leur valeur résiduelle.
+Les biens qui ne sont plus utilisés à des fins d'utilité publique sont transférés
+du patrimoine administratif dans le patrimoine financier à leur valeur résiduelle.
 6
-La vente de biens à des tiers est effectuée à la valeur vénale, sauf si un in térêt public manifeste s'y oppose.
+La vente de biens à des tiers est effectuée à la valeur vénale, sauf si un intérêt public manifeste s'y oppose.
 7
-Les éléments du patrimoine financier font l'objet d'une réévaluation pério dique, selon des modalités fixées par le Conseil d'Etat.
+Les éléments du patrimoine financier font l'objet d'une réévaluation périodique, selon des modalités fixées par le Conseil d'Etat.
 3.3
 
 Comptes de l'Etat
@@ -216,7 +212,6 @@ fonctionnement de l'Etat durant un exercice.
 610.1
 
 Finances de l'Etat – L
-2
 
 Il indique trois niveaux de résultats:
 a) le résultat opérationnel;
@@ -233,17 +228,20 @@ a) les amortissements supplémentaires;
 b) les préfinancements;
 c) la diminution du découvert du bilan;
 d) les attributions au capital propre ou les prélèvements sur ce dernier.
+2
+
 Art. 20
 Compte des investissements
 1
-Le compte des investissements comprend, pour un exercice, les dépenses
-et les recettes pour la constitution de biens durables.
+Le compte des investissements comprend, pour un exercice, les dépenses et
+les recettes pour la constitution de biens durables.
 2
 Le compte des investissements fait apparaître l'investissement brut et l'investissement net.
 3
 Sont considérées comme extraordinaires les dépenses et les recettes qui:
 a) n'ont pas été budgétisées;
-b) découlent d'événements échappant au contrôle des autorités cantonales, et
+b) découlent d'événements échappant au contrôle des autorités cantonales,
+et
 c) sont d'une certaine importance en termes financiers.
 Art. 21
 Tableau des flux de trésorerie
@@ -274,22 +272,20 @@ Dépense – Dépense nouvelle
 1
 Une dépense est nouvelle lorsque, notamment:
 a) elle ne résulte d'aucune loi;
-b) la loi fixe en termes généraux les objectifs, tout en laissant indétermi nées les conditions générales de l'accomplissement des tâches et l'organisation de leur exécution;
-c) elle permet de remplir une tâche publique de façon nouvelle, ce qui
-entraîne un supplément de frais important;
+b) la loi fixe en termes généraux les objectifs, tout en laissant indéterminées les conditions générales de l'accomplissement des tâches et l'organisation de leur exécution;
+c) elle permet de remplir une tâche publique de façon nouvelle, ce qui entraîne un supplément de frais important;
 d) un nouvel immeuble est construit; un immeuble est transformé en vue
-d'une nouvelle affectation; des modifications importantes à des fins
-administratives sont effectuées dans des immeubles loués; des subventions sont octroyées pour des constructions de tiers. Demeure réservé
+d'une nouvelle affectation; des modifications importantes à des fins administratives sont effectuées dans des immeubles loués; des subventions sont octroyées pour des constructions de tiers. Demeure réservé
 l'article 24 let. a.
 Art. 24
 Dépense – Dépense liée
 1
 Une dépense est liée, notamment lorsqu'elle:
-a) résulte de l'application de concordats, de lois, de décrets ou de l'exécu tion de décisions judiciaires;
+a) résulte de l'application de concordats, de lois, de décrets ou de l'exécution de décisions judiciaires;
 b) permet d'améliorer l'exécution d'une tâche sans en augmenter le coût;
 c) sert au renouvellement d'installations existantes;
-d) découle des moyens en personnel, en locaux et en matériel nécessaires
-à l'activité administrative, à l'exclusion des constructions nouvelles.
+d) découle des moyens en personnel, en locaux et en matériel nécessaires à
+l'activité administrative, à l'exclusion des constructions nouvelles.
 Art. 25
 Dépense – Dépense unique ou périodique
 1
@@ -311,21 +307,20 @@ Finances de l'Etat – L
 
 Art. 25a Placement
 1
-Un placement est un emploi de fonds qui a pour contrepartie une valeur
-réalisable non destinée à l'exécution d'une tâche publique.
+Un placement est un emploi de fonds qui a pour contrepartie une valeur réalisable non destinée à l'exécution d'une tâche publique.
 Art. 26
 Imputations internes
 1
-Les imputations internes sont des facturations de prestations effectuées
-entre unités administratives.
+Les imputations internes sont des facturations de prestations effectuées entre
+unités administratives.
 2
 Le Conseil d'Etat peut désigner les activités et les unités administratives
 soumises à ces imputations.
 Art. 27
 Amortissements
 1
-Les biens du patrimoine administratif sont amortis afin d'obtenir une
-marge d'autofinancement appropriée à la situation économique et financière.
+Les biens du patrimoine administratif sont amortis afin d'obtenir une marge
+d'autofinancement appropriée à la situation économique et financière.
 2
 Sous réserve de l'alinéa 4 ou de dispositions particulières, l'amortissement
 s'élève à 10 % au moins de la valeur résiduelle. Il n'excédera toutefois pas
@@ -334,18 +329,18 @@ une durée de vingt ans.
 Des amortissements supplémentaires peuvent être effectués dans la mesure
 où la situation financière l'autorise.
 4
-Les prêts et les participations du patrimoine administratif sont amortis selon les principes commerciaux.
+Les prêts et les participations du patrimoine administratif sont amortis selon
+les principes commerciaux.
 Art. 28
 Provisions
 1
 La provision est un montant grevant les comptes en vue d'un engagement
-découlant d'un événement survenu dans le passé et connu au moment du
-bouclement annuel.
+découlant d'un événement survenu dans le passé et connu au moment du bouclement annuel.
 2
 La constitution d'une provision ne se justifie que pour des dépenses importantes.
 Art. 28a Préfinancements
 1
-Un préfinancement est un montant grevant les comptes en vue de la réali sation d'un projet qui n'a pas encore été adopté.
+Un préfinancement est un montant grevant les comptes en vue de la réalisation d'un projet qui n'a pas encore été adopté.
 2
 Il peut être inscrit au budget ou décidé lors de la clôture des comptes.
 3
@@ -361,25 +356,24 @@ Un préfinancement ne constitue pas une base légale.
 
 Finances de l'Etat – L
 
-4
+4 Types de crédit
 4.1
 
-Types de crédit
 Crédit d'engagement
 
 Art. 29
 Principes
 1
-Un crédit d'engagement est une autorisation de procéder à des engagements financiers d'un montant déterminé en vue de permettre la réalisation
-d'un investissement, d'un projet ou l'octroi de subventions s'étendant sur une
-ou plusieurs années, conformément à l'article 30.
+Un crédit d'engagement est une autorisation de procéder à des engagements
+financiers d'un montant déterminé en vue de permettre la réalisation d'un investissement, d'un projet ou l'octroi de subventions s'étendant sur une ou plusieurs années, conformément à l'article 30.
 2
 Les dépenses annuelles d'un crédit d'engagement doivent être inscrites au
 budget.
 3
 Un crédit d'engagement est périmé dès que son but est atteint. A moins que
-l'autorité compétente ne prévoie des dispositions contraires lors de son octroi ou ne décide de sa prolongation, le crédit d'engagement devient caduc
-sept ans après la promulgation du décret si aucune dépense n'a été engagée.
+l'autorité compétente ne prévoie des dispositions contraires lors de son octroi
+ou ne décide de sa prolongation, le crédit d'engagement devient caduc sept
+ans après la promulgation du décret si aucune dépense n'a été engagée.
 4
 Le crédit d'engagement est ouvert par la voie d'un décret. Il peut consister
 en un crédit d'objet, un crédit cadre ou un crédit additionnel.
@@ -391,20 +385,21 @@ Art. 30
 Objet
 1
 Doivent faire l'objet d'un crédit d'engagement notamment:
-a) les dépenses brutes d'investissements dont la valeur excède 1/8 % du
-total des dépenses des derniers comptes de l'Etat arrêtés par le Grand
+a)
+
+les dépenses brutes d'investissements dont la valeur excède 1/8 % du total des dépenses des derniers comptes de l'Etat arrêtés par le Grand
 Conseil;
 b) les dépenses brutes de transformation et de rénovation d'immeubles
 dont la valeur excède, pour un seul objet, 1/8 % du total des dépenses
 des derniers comptes de l'Etat arrêtés par le Grand Conseil;
 bis
 b ) les projets engendrant des dépenses uniques ou périodiques excédant
-1/8 % du total des dépenses des derniers comptes de l'Etat arrêtés par
-le Grand Conseil;
-c) les dépenses de subventionnement d'investissements dont le coût à la
-charge de l'Etat excède, sur une période de trois ans au moins, 1/8 %
-du total des dépenses des derniers comptes de l'Etat arrêtés par le
+1/8 % du total des dépenses des derniers comptes de l'Etat arrêtés par le
 Grand Conseil;
+c) les dépenses de subventionnement d'investissements dont le coût à la
+charge de l'Etat excède, sur une période de trois ans au moins, 1/8 % du
+total des dépenses des derniers comptes de l'Etat arrêtés par le Grand
+Conseil;
 d) les dépenses brutes de plus de 500'000 francs pour des études en vue
 d'estimer le coût d'investissements. Ce montant peut être périodiquement adapté au renchérissement par le Conseil d'Etat.
 8
@@ -412,10 +407,10 @@ d'estimer le coût d'investissements. Ce montant peut être périodiquement adap
 610.1
 
 Finances de l'Etat – L
+
+Demeurent réservées les dispositions particulières prévues dans les lois spéciales.
 2
 
-Demeurent réservées les dispositions particulières prévues dans les lois
-spéciales.
 Art. 31
 Types – Crédit d'objet
 1
@@ -428,15 +423,17 @@ d'un programme déterminé.
 2
 Le crédit cadre porte sur une période de deux ans au moins.
 3
-La décision d'ouverture d'un crédit cadre précise l'organe compétent pour
-la répartition du crédit entre les divers objets du programme.
+La décision d'ouverture d'un crédit cadre précise l'organe compétent pour la
+répartition du crédit entre les divers objets du programme.
 Art. 33
 Crédit additionnel
 1
 Si un crédit d'engagement se révèle insuffisant, un crédit additionnel doit
 être demandé avant tout nouvel engagement.
 2
-Le Conseil d'Etat peut autoriser la poursuite d'un projet qui ne souffre aucun retard avant que le crédit additionnel ne soit ouvert. Il requiert au préalable l'avis de la Commission des finances et de gestion.
+Le Conseil d'Etat peut autoriser la poursuite d'un projet qui ne souffre aucun
+retard avant que le crédit additionnel ne soit ouvert. Il requiert au préalable
+l'avis de la Commission des finances et de gestion.
 4.2
 
 Crédit budgétaire
@@ -448,50 +445,49 @@ Le crédit budgétaire est une autorisation annuelle donnée par le Grand
 Conseil au Conseil d'Etat de procéder, jusqu'à un montant déterminé, à
 charge d'une position budgétaire, à une dépense concernant un but précis.
 2
-Les dépenses dont la base légale fait défaut lors du vote du budget sont
-bloquées jusqu'à l'entrée en vigueur de la base légale.
+Les dépenses dont la base légale fait défaut lors du vote du budget sont bloquées jusqu'à l'entrée en vigueur de la base légale.
 Art. 35
 Crédit supplémentaire
 1
-Le crédit supplémentaire est destiné à compléter un crédit budgétaire. Il
-est octroyé par le Conseil d'Etat, préalablement à l'engagement, si la dé pense était imprévisible et qu'elle soit urgente et indispensable.
+Le crédit supplémentaire est destiné à compléter un crédit budgétaire. Il est
+octroyé par le Conseil d'Etat, préalablement à l'engagement, si la dépense
+était imprévisible et qu'elle soit urgente et indispensable.
 2
 Le crédit supplémentaire doit être compensé par une réduction équivalente
 de dépenses.
 2bis
-Si la compensation n'est pas possible selon l'alinéa 2, celle-ci peut aussi
-se faire par une augmentation de revenus si le crédit supplémentaire porte
-sur des charges liées découlant de la législation fédérale ou de concordats
-intercantonaux.
+Si la compensation n'est pas possible selon l'alinéa 2, celle-ci peut aussi se
+faire par une augmentation de revenus si le crédit supplémentaire porte sur
+des charges liées découlant de la législation fédérale ou de concordats intercantonaux.
 9
 
 610.1
 
 Finances de l'Etat – L
+
+Le règlement d'exécution fixe les rubriques du plan comptable qui correspondent à ces charges liées.
+3
+Les crédits supplémentaires sont soumis périodiquement au Grand Conseil.
 2ter
 
-Le règlement d'exécution fixe les rubriques du plan comptable qui cor respondent à ces charges liées.
-3
-Les crédits supplémentaires sont soumis périodiquement au Grand
-Conseil.
 Art. 36
 Dépassements de crédits
 1
 Les dépassements de crédits sont admis pour autant que, durant le même
-exercice, la dépense supplémentaire soit couverte par des recettes qui lui
-sont liées.
+exercice, la dépense supplémentaire soit couverte par des recettes qui lui sont
+liées.
 2
-Les dépassements de crédits sont portés à la connaissance du Grand
-Conseil lors de la présentation des comptes.
+Les dépassements de crédits sont portés à la connaissance du Grand Conseil
+lors de la présentation des comptes.
 Art. 37
 Report de crédit
 1
-Lors de la clôture des comptes, des crédits destinés à des investissements,
-à des projets ou à des dépenses importantes d'entretien et de transformation
+Lors de la clôture des comptes, des crédits destinés à des investissements, à
+des projets ou à des dépenses importantes d'entretien et de transformation
 peuvent être reportés s'ils correspondent à des dépenses déjà engagées mais
 non encore facturées.
 2
-Le report de crédit est comptabilisé sous la forme d'un passif de régularisa tion et, à ce titre, est porté au bilan.
+Le report de crédit est comptabilisé sous la forme d'un passif de régularisation et, à ce titre, est porté au bilan.
 3
 Le Conseil d'Etat précise les critères qui distinguent le report de crédit des
 autres passifs de régularisation.
@@ -502,20 +498,21 @@ Plan financier, budget et comptes de l'Etat
 Art. 38
 Plan financier
 1
-Le Conseil d'Etat établit un plan financier au début de chaque législature.
-Il est actualisé périodiquement selon le principe de la planification finan cière continue.
+Le Conseil d'Etat établit un plan financier au début de chaque législature. Il
+est actualisé périodiquement selon le principe de la planification financière
+continue.
 2
 Le plan financier comprend notamment une estimation:
 a) des charges et des revenus du compte de résultats;
 b) des dépenses et des recettes du compte des investissements;
-bbis) des résultats prévisionnels par prestations des unités administratives
-gérées par prestations;
+bbis) des résultats prévisionnels par prestations des unités administratives gérées par prestations;
 c) des besoins financiers et des moyens de les couvrir;
 d) de l'évolution de la fortune et de l'endettement.
 3
 Le Conseil d'Etat adresse le plan financier au Grand Conseil qui en prend
 acte. Lors de la présentation du budget, le Conseil d'Etat informe le Grand
 Conseil des modifications importantes apportées au plan financier.
+
 10
 
 610.1
@@ -532,14 +529,13 @@ Il est réparti selon la classification institutionnelle et d'après le plan com
 Art. 40
 Budget – Adoption
 1
-Le Conseil d'Etat arrête, en se fondant sur le plan financier, le projet de
-budget jusqu'au 15 septembre. Il le transmet au Grand Conseil pour la session de novembre.
+Le Conseil d'Etat arrête, en se fondant sur le plan financier, le projet de budget jusqu'au 15 septembre. Il le transmet au Grand Conseil pour la session de
+novembre.
 2
 Le budget est accompagné d'un message et d'un projet de décret.
 3
-Si le Grand Conseil n'adopte pas le budget jusqu'au 31 décembre, le
-Conseil d'Etat n'est autorisé à engager que les dépenses indispensables à
-l'activité administrative et à la réalisation des investissements en cours.
+Si le Grand Conseil n'adopte pas le budget jusqu'au 31 décembre, le Conseil
+d'Etat n'est autorisé à engager que les dépenses indispensables à l'activité administrative et à la réalisation des investissements en cours.
 Art. 40a Budget – Principe de l'équilibre budgétaire
 1
 L'Etat équilibre son budget du compte de résultats (art. 83 al. 1 Cst.).
@@ -549,20 +545,23 @@ conjoncturelle difficile ou de besoins financiers exceptionnels.
 3
 Les déficits engendrés par ces situations doivent être compensés dans les
 années suivantes (art. 83 al. 3 Cst.). A défaut d'y parvenir, le Grand Conseil
-doit décider une augmentation du coefficient des impôts cantonaux directs
-ou la perception temporaire de centimes additionnels.
+doit décider une augmentation du coefficient des impôts cantonaux directs ou
+la perception temporaire de centimes additionnels.
 Art. 40b Budget – Situation conjoncturelle difficile
 1
 En cas de situation conjoncturelle difficile, le déficit du budget du compte
-de résultats peut atteindre 2 % au plus du total des revenus avant imputations internes.
+de résultats peut atteindre 2 % au plus du total des revenus avant imputations
+internes.
 2
-La situation conjoncturelle peut être considérée comme difficile notam ment en cas de récession entraînant une augmentation importante du chômage ou une baisse sensible des revenus estimés de la fiscalité.
+La situation conjoncturelle peut être considérée comme difficile notamment
+en cas de récession entraînant une augmentation importante du chômage ou
+une baisse sensible des revenus estimés de la fiscalité.
 3
-Le Conseil d'Etat détermine, lors de la fixation des objectifs budgétaires
-annuels, la mesure dans laquelle une situation conjoncturelle difficile peut
-être prise en considération.
+Le Conseil d'Etat détermine, lors de la fixation des objectifs budgétaires annuels, la mesure dans laquelle une situation conjoncturelle difficile peut être
+prise en considération.
 4
-Le règlement d'exécution fixe les indicateurs permettant d'évaluer la situa tion conjoncturelle et les limites à partir desquelles il est possible de s'écar ter de la règle de l'équilibre.
+Le règlement d'exécution fixe les indicateurs permettant d'évaluer la situation conjoncturelle et les limites à partir desquelles il est possible de s'écarter
+de la règle de l'équilibre.
 
 11
 
@@ -577,14 +576,14 @@ prise à la majorité de ses membres, le déficit du budget du compte de résult
 2
 Sont considérés comme exceptionnels des besoins financiers:
 a) causés par des catastrophes ou d'autres événements et situations présentant un caractère exceptionnel;
-b) dont le coût net total excède 1 % du total des revenus avant imputations internes.
+b) dont le coût net total excède 1 % du total des revenus avant imputations
+internes.
 Art. 40d Budget – Compensation
 1
-Le déficit du compte de résultats, après déduction des recettes extraordi naires, est compensé dans les budgets futurs sur une période de cinq ans au
-maximum. La compensation débute avec le budget du deuxième exercice
-suivant.
+Le déficit du compte de résultats, après déduction des recettes extraordinaires, est compensé dans les budgets futurs sur une période de cinq ans au
+maximum. La compensation débute avec le budget du deuxième exercice suivant.
 2
-Si le déficit du compte de résultats est causé par un besoin financier ex ceptionnel, le Grand Conseil peut prolonger le délai de deux ans au plus.
+Si le déficit du compte de résultats est causé par un besoin financier exceptionnel, le Grand Conseil peut prolonger le délai de deux ans au plus.
 3
 Le règlement d'exécution définit la nature des recettes extraordinaires au
 sens de l'alinéa 1.
@@ -596,65 +595,58 @@ physiques, sur le bénéfice et le capital des personnes morales et de l'impôt
 minimal est fixé chaque année par le Grand Conseil en fonction du résultat
 du budget.
 2
-Le Grand Conseil peut majorer ou réduire de 20 % au plus le coefficient
-annuel des impôts énumérés à l'alinéa 1.
+Le Grand Conseil peut majorer ou réduire de 20 % au plus le coefficient annuel des impôts énumérés à l'alinéa 1.
 3
-Lorsque le déficit du budget du compte de résultats dépasse 2 % du total
-des revenus avant imputations internes, une augmentation du coefficient annuel des impôts est obligatoire. Cette obligation peut être levée si cette limite est dépassée en raison de besoins financiers exceptionnels au sens de
-l'article 40c. L'augmentation du coefficient annuel des impôts ne s'applique
-ni à l'impôt communal ni à l'impôt ecclésiastique.
+Lorsque le déficit du budget du compte de résultats dépasse 2 % du total des
+revenus avant imputations internes, une augmentation du coefficient annuel
+des impôts est obligatoire. Cette obligation peut être levée si cette limite est
+dépassée en raison de besoins financiers exceptionnels au sens de l'article
+40c. L'augmentation du coefficient annuel des impôts ne s'applique ni à l'impôt communal ni à l'impôt ecclésiastique.
 4
 Le Grand Conseil ne peut dépasser le chiffre de dépenses proposé par le
-Conseil d'Etat sans prévoir simultanément une réduction de dépenses équi valentes.
+Conseil d'Etat sans prévoir simultanément une réduction de dépenses équivalentes.
 
 12
 
 610.1
 
 Finances de l'Etat – L
-5
 
-Toute proposition parlementaire de réduire une recette est soumise à un
-examen préalable du Conseil d'Etat et de la Commission des finances et de
-gestion. Si le Conseil d'Etat et la Commission des finances et de gestion
-s'opposent à la réduction de la recette, la proposition est caduque.
+Toute proposition parlementaire de réduire une recette est soumise à un examen préalable du Conseil d'Etat et de la Commission des finances et de gestion. Si le Conseil d'Etat et la Commission des finances et de gestion s'opposent à la réduction de la recette, la proposition est caduque.
 6
 Le Grand Conseil peut décider d'assurer la couverture financière de dépenses très importantes et exceptionnelles par la perception temporaire de
 centimes additionnels à l'impôt cantonal. Cette décision n'affecte ni l'impôt
 communal ni l'impôt ecclésiastique.
+5
+
 Art. 42
 Comptes de l'Etat
 1
-Les comptes de l'Etat ont la même structure que le budget. Ils sont tenus
-selon les principes de la comptabilité publique adoptés par le Conseil d'Etat.
+Les comptes de l'Etat ont la même structure que le budget. Ils sont tenus selon les principes de la comptabilité publique adoptés par le Conseil d'Etat.
 2
-Les comptes de l'Etat, tels qu'ils sont définis à l'article 12 de la présente
-loi, sont accompagnés:
+Les comptes de l'Etat, tels qu'ils sont définis à l'article 12 de la présente loi,
+sont accompagnés:
 a) d'un message et d'un projet de décret;
 b) de la liste et de l'état des fonds;
 c) de la situation des crédits d'engagement;
 d) de la liste des crédits supplémentaires.
 3
-Les comptes de l'Etat sont bouclés au 31 décembre de chaque année. Ils
-sont arrêtés par le Conseil d'Etat jusqu'au 20 février et transmis au Grand
-Conseil pour la session de mai.
+Les comptes de l'Etat sont bouclés au 31 décembre de chaque année. Ils sont
+arrêtés par le Conseil d'Etat jusqu'au 20 février et transmis au Grand Conseil
+pour la session de mai.
 4
-Le Conseil d'Etat fixe la date limite pour la comptabilisation des dépenses
-et des recettes dans les comptes de l'année écoulée.
+Le Conseil d'Etat fixe la date limite pour la comptabilisation des dépenses et
+des recettes dans les comptes de l'année écoulée.
 Art. 42a
 
-Excédent important du compte de résultats et du produit de la
-fiscalité
+Excédent important du compte de résultats et du produit de la fiscalité
 1
-Lorsque le résultat du compte de résultats et le produit de la fiscalité can tonale présentent, par rapport au budget, un excédent de revenus particulièrement important, le Conseil d'Etat soumet au Grand Conseil, à la session
-de mai, un rapport proposant des baisses fiscales, notamment en ce qui
-concerne la fiscalité des familles.
+Lorsque le résultat du compte de résultats et le produit de la fiscalité canto nale présentent, par rapport au budget, un excédent de revenus particulièrement important, le Conseil d'Etat soumet au Grand Conseil, à la session de
+mai, un rapport proposant des baisses fiscales, notamment en ce qui concerne
+la fiscalité des familles.
 2
-L'excédent de revenus du compte de résultats est qualifié de particulièrement important s'il équivaut au moins à 4 % des dépenses. L'excédent du
-produit de la fiscalité cantonale est qualifié de particulièrement important
-lorsqu'il est supérieur d'au moins 6 % au montant prévu au budget. Le produit de la fiscalité cantonale correspond au total des impôts sur le revenu et
-la fortune des personnes physiques, des impôts sur le bénéfice et le capital
-des personnes morales et de l'impôt à la source.
+L'excédent de revenus du compte de résultats est qualifié de particulièrement important s'il équivaut au moins à 4 % des dépenses. L'excédent du produit de la fiscalité cantonale est qualifié de particulièrement important lorsqu'il est supérieur d'au moins 6 % au montant prévu au budget. Le produit de
+la fiscalité cantonale correspond au total des impôts sur le revenu et la fortune des personnes physiques, des impôts sur le bénéfice et le capital des personnes morales et de l'impôt à la source.
 
 13
 
@@ -664,25 +656,24 @@ Finances de l'Etat – L
 
 Art. 42abis Fonds d'infrastructures
 1
-A la clôture, dans la mesure où les comptes dégagent un excédent de financement, le Conseil d'Etat peut affecter une part de cet excédent à un
-fonds d'infrastructures.
+A la clôture, dans la mesure où les comptes dégagent un excédent de financement, le Conseil d'Etat peut affecter une part de cet excédent à un fonds
+d'infrastructures.
 2
 Ce fonds est destiné à financer ou préfinancer des investissements importants à la charge de l'Etat.
 3
-Le Conseil d'Etat règle, par ordonnance, les modalités de fonctionnement
-de ce fonds.
+Le Conseil d'Etat règle, par ordonnance, les modalités de fonctionnement de
+ce fonds.
 Art. 42ater Fonds de politique foncière active
 1
-Il est institué un fonds de politique foncière active, doté d'un montant ini tial de 100'000'000 de francs.
+Il est institué un fonds de politique foncière active, doté d'un montant initial
+de 100'000'000 de francs.
 2
-A la clôture, dans la mesure où les comptes dégagent un excédent de financement, le Conseil d'Etat peut affecter une part de cet excédent à ce
-fonds.
+Une loi spéciale règle le financement des mesures ainsi que les modalités de
+fonctionnement et de gestion du fonds.
 3
-Ce fonds est destiné à financer ou préfinancer des acquisitions d'im meubles, ainsi qu'à financer la gestion initiale et la mise en valeur de ces
-objets, dans un but de politique foncière active.
+…
 4
-Les modalités de fonctionnement de ce fonds seront réglées dans une loi
-spécifique.
+…
 5a
 
 Gestion par prestations
@@ -690,10 +681,11 @@ Gestion par prestations
 Art. 42b Budget par prestations – Contenu
 1
 Le budget de l'unité administrative gérée par prestations présente, pour
-chaque prestation et groupe de prestations, le total des charges et des reve nus ainsi que le solde qui en résulte.
+chaque prestation et groupe de prestations, le total des charges et des revenus
+ainsi que le solde qui en résulte.
 2
-Les justificatifs du budget mentionnent en outre, par prestation et groupe
-de prestations, les objectifs annuels et les indicateurs y relatifs.
+Les justificatifs du budget mentionnent en outre, par prestation et groupe de
+prestations, les objectifs annuels et les indicateurs y relatifs.
 3
 La Direction en charge des finances règle les détails de la présentation du
 budget.
@@ -702,8 +694,10 @@ Art. 42c Budget par prestations – Décision
 La décision budgétaire du Grand Conseil porte sur le solde des charges ou
 revenus de chaque groupe de prestations.
 2
-Les charges et revenus du compte de résultats qui n'entrent pas dans le calcul du coût des prestations ainsi que les recettes et dépenses d'investissements font l'objet d'une décision selon la procédure ordinaire de l'article 34
-de la présente loi.
+Les charges et revenus du compte de résultats qui n'entrent pas dans le calcul du coût des prestations ainsi que les recettes et dépenses d'investissements
+font l'objet d'une décision selon la procédure ordinaire de l'article 34 de la
+présente loi.
+
 14
 
 610.1
@@ -723,7 +717,8 @@ Le crédit pluriannuel doit respecter le plan financier.
 3
 Le crédit pluriannuel ne lie pas le Grand Conseil.
 4
-Le Conseil d'Etat précise, par voie réglementaire, les conditions et les effets pour l'unité administrative de l'attribution d'un crédit pluriannuel.
+Le Conseil d'Etat précise, par voie réglementaire, les conditions et les effets
+pour l'unité administrative de l'attribution d'un crédit pluriannuel.
 Art. 42f Comptabilité analytique
 1
 L'unité administrative qui se gère par prestations tient, parallèlement à la
@@ -735,8 +730,7 @@ coûts. Elle se fonde sur un décompte horaire par prestation.
 Art. 42g Controlling
 1
 Le Conseil d'Etat met en place un système de controlling afin d'assurer le
-suivi et le contrôle de l'utilisation des crédits par prestation et groupe de
-prestations ainsi que le respect des objectifs fixés.
+suivi et le contrôle de l'utilisation des crédits par prestation et groupe de prestations ainsi que le respect des objectifs fixés.
 2
 Le controlling porte notamment sur les prestations, le personnel et les finances et, le cas échéant, sur la réalisation du mandat de prestations.
 3
@@ -745,9 +739,10 @@ Il est exercé, à l'aide de tableaux de bord et de rapports périodiques, aux
 Conseil d'Etat.
 Art. 42h Dérogation
 1
-Lors de l'exécution du budget par prestations, le Conseil d'Etat peut déroger aux dispositions des articles 34 à 37 de la présente loi.
+Lors de l'exécution du budget par prestations, le Conseil d'Etat peut déroger
+aux dispositions des articles 34 à 37 de la présente loi.
 2
-Il peut notamment déroger aux principes comptables de spécialités qualitative, quantitative et temporelle. Toutefois, les crédits ne peuvent être trans férés d'un groupe de prestations à l'autre.
+Il peut notamment déroger aux principes comptables de spécialités qualitative, quantitative et temporelle. Toutefois, les crédits ne peuvent être transférés d'un groupe de prestations à l'autre.
 
 15
 
@@ -772,11 +767,11 @@ de crédits;
 f)
 il autorise les émissions d'emprunts publics;
 g) il autorise l'acquisition de biens immobiliers portant sur le patrimoine
-administratif, l'octroi de cautionnements et d'autres garanties et la par ticipation à des entreprises économiques si les montants en jeu sont
-supérieurs à 0,2 ‰ des charges du dernier compte de résultats arrêté
-par le Grand Conseil;
+administratif, l'octroi de cautionnements et d'autres garanties et la participation à des entreprises économiques si les montants en jeu sont supérieurs à 0,2 ‰ des charges du dernier compte de résultats arrêté par le
+Grand Conseil;
 h) il autorise les achats et les aliénations de biens du patrimoine financier
-dont la valeur dépasse 1/2 % des charges du dernier compte de résultats arrêté par le Grand Conseil.
+dont la valeur dépasse 1/2 % des charges du dernier compte de résultats
+arrêté par le Grand Conseil.
 Art. 44
 Conseil d'Etat
 1
@@ -788,7 +783,7 @@ b) arrêter le projet de budget;
 c) arrêter les comptes de l'Etat;
 d) présenter les crédits d'engagement au Grand Conseil;
 dbis) octroyer les crédits pluriannuels aux unités administratives gérées par
-prestations, sous réserve des articles 29 et 30 relatifs aux crédits d'en gagement;
+prestations, sous réserve des articles 29 et 30 relatifs aux crédits d'engagement;
 e) octroyer les crédits supplémentaires;
 f)
 acquérir des biens immobiliers portant sur le patrimoine administratif,
@@ -818,10 +813,10 @@ k) changer l'affectation de biens du patrimoine administratif;
 l)
 transférer dans le patrimoine financier les biens du patrimoine administratif qui ont perdu leur utilité;
 m) accepter, au nom de l'Etat, sauf dispositions légales contraires, les successions, les legs et les donations;
-n) conclure les conventions-programmes avec la Confédération, sous réserve des dispositions des articles 29 et 30 en matière de crédits d'en gagement.
+n) conclure les conventions-programmes avec la Confédération, sous réserve des dispositions des articles 29 et 30 en matière de crédits d'engagement.
 3
-Le Conseil d'Etat peut déléguer à ses Directions et aux établissements éri gés en personne morale qui leur sont rattachés la compétence d'engager des
-dépenses prévues au budget et de signer des ordres de paiements relatifs à
+Le Conseil d'Etat peut déléguer à ses Directions et aux établissements érigés
+en personne morale qui leur sont rattachés la compétence d'engager des dépenses prévues au budget et de signer des ordres de paiements relatifs à
 celles-ci. Un règlement du Conseil d'Etat fixe les modalités d'exécution de
 cette délégation de compétences.
 4
@@ -833,8 +828,8 @@ Directions
 Les Directions participent à la gestion des finances de l'Etat.
 2
 Elles sont compétentes pour:
-a) préparer leur projet de plan financier et leur avant-projet de budget
-ainsi que la justification de leur compte annuel;
+a) préparer leur projet de plan financier et leur avant-projet de budget ainsi
+que la justification de leur compte annuel;
 b) élaborer les demandes de crédits d'engagement;
 bbis) proposer au Conseil d'Etat les crédits pluriannuels des unités administratives gérées par prestations;
 c) engager les crédits budgétaires accordés dans les limites des dispositions légales particulières ou des dispositions réglementaires édictées
@@ -850,22 +845,20 @@ Finances de l'Etat – L
 e)
 
 accorder une remise de dettes pour autant que la poursuite n'ait pas de
-chance de succès ou que les frais de recouvrement soient disproportionnés par rapport à la créance à récupérer; les dispositions légales
-spéciales sont réservées.
+chance de succès ou que les frais de recouvrement soient disproportionnés par rapport à la créance à récupérer; les dispositions légales spéciales sont réservées.
 3
 Les Directions peuvent déléguer à leurs services la compétence d'engager
-des dépenses prévues au budget et de signer des ordres de paiements relatifs
-à celles-ci. Un règlement du Conseil d'Etat fixe les modalités d'exécution de
+des dépenses prévues au budget et de signer des ordres de paiements relatifs à
+celles-ci. Un règlement du Conseil d'Etat fixe les modalités d'exécution de
 cette délégation de compétences.
 Art. 46
 Direction en charge des finances
 1
 La Direction dont relève la gestion financière de l'Etat 1) (ci-après: la Direction en charge des finances) est notamment compétente pour:
 a) fixer le plan comptable, délimiter le périmètre de consolidation des
-comptes de l'Etat et organiser la comptabilité et la conservation des
-documents comptables;
+comptes de l'Etat et organiser la comptabilité et la conservation des documents comptables;
 b) préparer à l'intention du Conseil d'Etat les projets de plan financier, de
-budget et de comptes et contrôler les demandes de crédits et les esti mations des recettes;
+budget et de comptes et contrôler les demandes de crédits et les estimations des recettes;
 c) élaborer les directives relatives à la gestion financière et conseiller les
 autres Directions sur les questions financières;
 d) préaviser les demandes de crédits supplémentaires à l'intention du
@@ -875,15 +868,14 @@ f)
 tenir la comptabilité et la caisse et assumer le contrôle budgétaire
 lorsque d'autres organes n'en sont pas chargés;
 g) assurer la gestion de la trésorerie et de la dette publique;
-h) préparer les décisions relatives à l'émission d'emprunts publics, obte nir des avances et conclure d'autres emprunts;
+h) préparer les décisions relatives à l'émission d'emprunts publics, obtenir
+des avances et conclure d'autres emprunts;
 i)
 gérer le patrimoine financier, dont le Conseil d'Etat n'a pas confié la
 gestion à une autre Direction, selon les critères de sécurité et de rendement;
 j)
 élaborer la statistique financière;
-k) autoriser la création de services de caisse et de comptabilité séparés
-ainsi que l'ouverture de comptes de chèques postaux ou de comptes
-bancaires;
+k) autoriser la création de services de caisse et de comptabilité séparés ainsi que l'ouverture de comptes de chèques postaux ou de comptes bancaires;
 
 1)
 
@@ -909,18 +901,18 @@ Art. 47
 Etablissements et services
 1
 Les établissements et services ont les attributions ou tâches suivantes:
-a) ils gèrent de manière efficace et économique les crédits et les biens
-mis à leur disposition;
+a) ils gèrent de manière efficace et économique les crédits et les biens mis
+à leur disposition;
 b) ils établissent les documents nécessaires à l'élaboration du plan financier, du budget et des comptes de l'Etat;
-c) ils assurent le contrôle des engagements et de l'utilisation des crédits,
-la tenue de la comptabilité et des inventaires;
-d) ils perçoivent les recettes et défendent leurs droits pécuniaires à
-l'égard des tiers;
+c) ils assurent le contrôle des engagements et de l'utilisation des crédits, la
+tenue de la comptabilité et des inventaires;
+d) ils perçoivent les recettes et défendent leurs droits pécuniaires à l'égard
+des tiers;
 e) ils mettent en place un contrôle interne.
 2
 Ils ne peuvent engager des dépenses prévues au budget ou ordonner des
-paiements que dans les limites des crédits disponibles et des compétences
-qui leur sont déléguées.
+paiements que dans les limites des crédits disponibles et des compétences qui
+leur sont déléguées.
 7
 
 Contrôle des finances
@@ -930,32 +922,31 @@ Organisation
 1
 Le contrôle des finances est effectué par l'Inspection des finances.
 2
-L'Inspection des finances est un service autonome, rattaché administrative ment à la Direction en charge des finances. Elle est indépendante dans
-l'exercice de ses attributions.
+L'Inspection des finances est un service autonome, rattaché administrativement à la Direction en charge des finances. Elle est indépendante dans l'exercice de ses attributions.
 3
-Elle peut effectuer ses contrôles à l'improviste et en tout temps, de sa
-propre initiative ou sur mandat de la Commission des finances et de gestion
-ou du Conseil d'Etat. Elle peut aussi intervenir à la demande d'un membre
-du Conseil d'Etat pour le contrôle d'une unité administrative de sa propre
-Direction.
+Elle peut effectuer ses contrôles à l'improviste et en tout temps, de sa propre
+initiative ou sur mandat de la Commission des finances et de gestion ou du
+Conseil d'Etat. Elle peut aussi intervenir à la demande d'un membre du
+Conseil d'Etat pour le contrôle d'une unité administrative de sa propre Direction.
 
 19
 
 610.1
 
 Finances de l'Etat – L
-4
 
 Elle peut faire appel à des experts si l'exécution d'un contrôle requiert des
 connaissances spéciales.
 5
 Elle ne peut exercer aucune tâche qui ne lui est pas dévolue par la loi.
+4
+
 Art. 49
 Critères de contrôle
 1
 L'Inspection des finances exerce son activité notamment en s'assurant de
-l'application correcte du droit, de l'emploi judicieux et économe des fonds,
-de l'exactitude et du bien-fondé des écritures comptables.
+l'application correcte du droit, de l'emploi judicieux et économe des fonds, de
+l'exactitude et du bien-fondé des écritures comptables.
 Art. 50
 Champ d'activité
 1
@@ -964,7 +955,8 @@ a) à l'administration cantonale et à ses établissements;
 b) aux organismes désignés par le Grand Conseil ou le Conseil d'Etat, en
 exécution de mandats spéciaux.
 2
-L'Inspection des finances peut être chargée de contrôler les comptes d'institutions et d'entreprises exécutant des tâches publiques pour l'Etat ou rece vant des contributions financières de l'Etat.
+L'Inspection des finances peut être chargée de contrôler les comptes d'institutions et d'entreprises exécutant des tâches publiques pour l'Etat ou recevant
+des contributions financières de l'Etat.
 Art. 51
 Tâches
 1
@@ -978,7 +970,7 @@ f)
 les adjudications et les achats importants de matériel et d'équipement;
 g) les facturations et les encaissements;
 h) la tenue du contrôle des engagements;
-hbis) la comptabilité analytique des unités administratives gérées par presta tions;
+hbis) la comptabilité analytique des unités administratives gérées par prestations;
 i)
 l'organisation du travail et l'efficacité des mesures préventives en matière de sécurité financière;
 j)
@@ -992,9 +984,11 @@ membre du Conseil d'Etat sur les dépenses qui lui paraissent évitables.
 610.1
 
 Finances de l'Etat – L
+
+Elle participe à l'élaboration de prescriptions sur le contrôle interne, la révision, la comptabilité, le service des paiements et des encaissements, la tenue
+des inventaires.
 3
 
-Elle participe à l'élaboration de prescriptions sur le contrôle interne, la révision, la comptabilité, le service des paiements et des encaissements, la tenue des inventaires.
 Art. 52
 Obligation de renseigner et d'informer
 1
@@ -1007,8 +1001,8 @@ rapports de révision effectuée par des experts ou des sociétés fiduciaires.
 Art. 53
 Rapports de contrôle
 1
-L'Inspection des finances consigne dans un rapport la nature et l'étendue
-de ses investigations ainsi que le résultat de son contrôle.
+L'Inspection des finances consigne dans un rapport la nature et l'étendue de
+ses investigations ainsi que le résultat de son contrôle.
 2
 Le Conseil d'Etat et la Commission des finances et de gestion reçoivent les
 rapports de contrôle de l'Inspection des finances.
@@ -1018,13 +1012,12 @@ Art. 54
 Remarques de révision
 1
 Lorsque l'Inspection des finances constate des lacunes ou erreurs, elle fixe,
-dans son rapport, un délai à l'organe contrôlé pour y remédier; elle peut for muler des propositions.
+dans son rapport, un délai à l'organe contrôlé pour y remédier; elle peut formuler des propositions.
 2
-Sauf indication contraire de l'Inspection des finances, l'organe contrôlé
-doit prendre position par écrit, dans le délai de trente jours, sur toutes les
-observations et propositions contenues dans le rapport de contrôle. Il
-adresse sa prise de position à l'Inspection des finances et aux destinataires
-du rapport de contrôle.
+Sauf indication contraire de l'Inspection des finances, l'organe contrôlé doit
+prendre position par écrit, dans le délai de trente jours, sur toutes les observations et propositions contenues dans le rapport de contrôle. Il adresse sa prise
+de position à l'Inspection des finances et aux destinataires du rapport de
+contrôle.
 3
 En cas de divergence entre l'Inspection des finances et la Direction concernée, cette dernière ou la Direction en charge des finances saisit le Conseil
 d'Etat qui statue définitivement. Lorsque la Direction en charge des finances
@@ -1056,7 +1049,7 @@ Abrogation
 1
 Sont abrogés:
 a) la loi financière du 15 novembre 1960 (RSF 610.1);
-b) le décret du 25 septembre 1992 (RSF 610.1a) relatif à la durée d'amor tissement des crédits d'engagement.
+b) le décret du 25 septembre 1992 (RSF 610.1a) relatif à la durée d'amortissement des crédits d'engagement.
 Art. 58
 Modification
 1
@@ -1069,7 +1062,8 @@ Exécution et entrée en vigueur
 Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la
 date d'entrée en vigueur. 2)
 2
-Le budget de l'année d'entrée en vigueur de la loi sera établi conformément aux dispositions de la présente loi.
+Le budget de l'année d'entrée en vigueur de la loi sera établi conformément
+aux dispositions de la présente loi.
 
 2)
 
@@ -1080,7 +1074,6 @@ Date d'entrée en vigueur: 1er janvier 1996 (ACE 14.03.1995).
 610.1
 
 Finances de l'Etat – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -1166,11 +1159,11 @@ Art. 42d
 Art. 42e
 Art. 42f
 Art. 42g
-Art. 42h
 Art. 44
 Art. 45
 Art. 46
 Art. 51
+Art. 42h
 Art. 42a
 Art. 42b
 Art. 42c
@@ -1218,11 +1211,11 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 introduit
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 modifié
@@ -1323,11 +1316,11 @@ BL/AGS 2001 f 137 / d 139
 2007_088
 2007_088
 2007_088
+2007_088
+2007_088
+2007_088
+2007_088
 2008_099
-2007_088
-2007_088
-2007_088
-2007_088
 2008_099
 2008_099
 2008_099
@@ -1384,6 +1377,9 @@ Elément touché
 06.10.2010
 06.10.2010
 18.05.2017
+18.10.2019
+18.10.2019
+18.10.2019
 
 Art. 14
 Art. 15
@@ -1419,6 +1415,9 @@ Art. 44
 Art. 46
 Art. 47
 Art. 42ater
+Art. 42ater al. 2
+Art. 42ater al. 3
+Art. 42ater al. 4
 
 Type de
 modification
@@ -1456,6 +1455,9 @@ modifié
 modifié
 modifié
 introduit
+modifié
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -1493,6 +1495,9 @@ vigueur
 01.01.2011
 01.01.2011
 01.08.2017
+01.01.2020
+01.01.2020
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -1500,9 +1505,6 @@ Entrée en
 vigueur
 01.01.1996
 01.01.2006
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1544,6 +1546,9 @@ Source (ROF depuis 2002)
 2010_106
 2010_106
 2017_045
+2019_083
+2019_083
+2019_083
 
 Tableau des modifications – Par article
 Elément touché
@@ -1553,16 +1558,10 @@ Art. 4
 Art. 5
 Art. 11
 Art. 12
-Art. 13
-Art. 14
-Art. 15
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1576,9 +1575,6 @@ Adoption
 06.10.2010
 06.10.2010
 06.10.2010
-06.10.2010
-06.10.2010
-06.10.2010
 
 24
 
@@ -1588,14 +1584,14 @@ BL/AGS 1994 f 613 / d 619
 2010_106
 2010_106
 2010_106
-2010_106
-2010_106
-2010_106
 
 610.1
 
 Finances de l'Etat – L
 Elément touché
+Art. 13
+Art. 14
+Art. 15
 Art. 16
 Art. 18
 Section 3.3
@@ -1637,16 +1633,13 @@ Art. 42
 Art. 42
 Art. 42a
 Art. 42a
-Art. 42a bis
-Art. 42a ter
+Art. 42abis
+Art. 42ater
+Art. 42ater al. 2
+Art. 42ater al. 3
+Art. 42ater al. 4
 Section 5a
 Art. 42b
-Art. 42b
-Art. 42c
-Art. 42c
-Art. 42c
-Art. 42d
-Art. 42d
 
 Type de
 modification
@@ -1659,28 +1652,16 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 introduit
 modifié
-introduit
 modifié
 introduit
 modifié
-introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1692,17 +1673,32 @@ modifié
 introduit
 modifié
 introduit
-introduit
-introduit
-introduit
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+introduit
+introduit
 
 Adoption
+06.10.2010
+06.10.2010
+06.10.2010
 06.10.2010
 06.10.2010
 06.10.2010
@@ -1746,19 +1742,19 @@ Adoption
 06.10.2010
 06.10.2010
 18.05.2017
+18.10.2019
+18.10.2019
+18.10.2019
 13.09.2007
 13.09.2007
-03.09.2008
-13.09.2007
-03.09.2008
-06.10.2010
-13.09.2007
-03.09.2008
 
 25
 
 Entrée en
 vigueur
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1802,16 +1798,16 @@ vigueur
 01.01.2011
 01.01.2011
 01.08.2017
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2008
 01.01.2008
-01.03.2009
-01.01.2008
-01.03.2009
-01.01.2011
-01.01.2008
-01.03.2009
 
 Source (ROF depuis 2002)
+2010_106
+2010_106
+2010_106
 2010_106
 2010_106
 2010_106
@@ -1855,19 +1851,22 @@ BL/AGS 2001 f 137 / d 139
 2010_106
 2010_106
 2017_045
+2019_083
+2019_083
+2019_083
 2007_088
 2007_088
-2008_099
-2007_088
-2008_099
-2010_106
-2007_088
-2008_099
 
 610.1
 
 Finances de l'Etat – L
 Elément touché
+Art. 42b
+Art. 42c
+Art. 42c
+Art. 42c
+Art. 42d
+Art. 42d
 Art. 42e
 Art. 42e
 Art. 42f
@@ -1894,6 +1893,12 @@ Art. 56
 
 Type de
 modification
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 introduit
@@ -1919,6 +1924,12 @@ modifié
 modifié
 
 Adoption
+03.09.2008
+13.09.2007
+03.09.2008
+06.10.2010
+13.09.2007
+03.09.2008
 13.09.2007
 03.09.2008
 13.09.2007
@@ -1947,6 +1958,12 @@ Adoption
 
 Entrée en
 vigueur
+01.03.2009
+01.01.2008
+01.03.2009
+01.01.2011
+01.01.2008
+01.03.2009
 01.01.2008
 01.03.2009
 01.01.2008
@@ -1972,6 +1989,12 @@ vigueur
 01.01.2003
 
 Source (ROF depuis 2002)
+2008_099
+2007_088
+2008_099
+2010_106
+2007_088
+2008_099
 2007_088
 2008_099
 2007_088
