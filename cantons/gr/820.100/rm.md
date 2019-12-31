@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/41493/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/41496/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha introductiva tar la lescha federala davart la
 protecziun da l'ambient (lescha chantunala davart la
 protecziun da l'ambient, LCPAmb)
-dals 02-12-2001 (versiun dals 01-01-2016)
+dals 02-12-2001 (versiun dals 01-01-2020)
 
 sa basond sin ils art. 36 e 65 al. 1 da la lescha federala davart la protecziun da
 l'ambient (lescha davart la protecziun da l'ambient, LPAmb) dals 7 d'october 19831)
@@ -733,20 +733,20 @@ federala è chaussa da las autoritads penalas ordinarias.
 Per la persecuziun e per il giudicament dals surpassaments numnads en la lescha
 federala2) sco er da las cuntravenziuns tenor l'artitgel 54 da questa lescha è
 cumpetent il departament.
+3
+Las vischnancas, il post spezialisà e la polizia chantunala èn cumpetents per
+incassar multas disciplinaras tenor la legislaziun federala davart las multas
+disciplinaras3). *
+4
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras 4). *
 
 9. Disposiziuns finalas
 Art. 57
 Disposiziuns executivas
 1
-La regenza relascha las disposiziuns executivas necessarias tar questa lescha 3). Ella
+La regenza relascha las disposiziuns executivas necessarias tar questa lescha 5). Ella
 regla spezialmain las cumpetenzas e las proceduras, uschenavant che questa lescha
 na cuntegna naginas regulaziuns.
-Art. 58
-Aboliziun dal dretg vertent
-1
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha per economisar ils
-ruments dals 24 da settember 19894).
-Art. 59
 
 1)
 2)
@@ -756,15 +756,22 @@ Art. 59
 
 14
 
-Midada dal dretg vertent5)
-
 CS 313.0
 CS 814.01
+CS 741.03; 741.031
+CS 741.03
 DG 820.110
-CUL 1989, 2207; CUL 1995, 3411
-Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 820.100
+Art. 58
+Aboliziun dal dretg vertent
+1
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha per economisar ils
+ruments dals 24 da settember 19891).
+Art. 59
+
+Midada dal dretg vertent2)
+
 Art. 59a *
 Contracts vertents
 1
@@ -782,14 +789,18 @@ onns suenter l'entrada en vigur da questa lescha.
 Art. 61
 Entrada en vigur
 1
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 1) suenter
-l'approvaziun da las disposiziuns en il senn da l'artitgel 37 da la lescha federala2) tras
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 3) suenter
+l'approvaziun da las disposiziuns en il senn da l'artitgel 37 da la lescha federala4) tras
 la confederaziun.
 
 1)
-
 2)
+3)
 
+4)
+
+CUL 1989, 2207; CUL 1995, 3411
+Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 13 d'avust 2002 per il 1. da settember 2002; approvada dal
 DATEC, ils 5 da mars 2002
 CS 814.01
@@ -825,6 +836,8 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+31-08-2018
+31-08-2018
 
 16
 
@@ -854,6 +867,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2020
+01-01-2020
 
 Element
 relasch
@@ -881,6 +896,8 @@ Art. 49 al. 1
 Art. 49 al. 2
 Art. 49 al. 3
 Art. 49 al. 4
+Art. 56 al. 3
+Art. 56 al. 4
 
 Modificaziun
 emprima versiun
@@ -908,6 +925,8 @@ aboliziun
 midada
 aboliziun
 aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 3326
@@ -925,6 +944,8 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
+2019-029
+2019-029
 
 820.100
 
@@ -954,6 +975,8 @@ Art. 53 al. 1
 Art. 53 al. 2
 Art. 53 al. 3
 Art. 54 al. 1
+Art. 56 al. 3
+Art. 56 al. 4
 Art. 59a
 
 Conclus
@@ -981,6 +1004,8 @@ Conclus
 21-12-2006
 21-12-2006
 23-12-2010
+31-08-2018
+31-08-2018
 11-12-2008
 
 Entrada en vigur
@@ -1008,6 +1033,8 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2011
+01-01-2020
+01-01-2020
 01-10-2009
 
 Modificaziun
@@ -1036,6 +1063,8 @@ midada
 aboliziun
 midada
 integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2014-031
@@ -1053,6 +1082,8 @@ Publicaziun en la CUL
 2006, 3326
 2006, 3326
 2010, 2412
+2019-029
+2019-029
 -
 
 17
