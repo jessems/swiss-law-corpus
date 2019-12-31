@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.010"
 title: "Arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/57026/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/226149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10794"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ cantonal direct, de l'impôt communal direct et de leurs
 contributions annexes
 
 Etat au
-er
-1 janvier 2017
+1er janvier 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -46,10 +45,12 @@ Art. 22) 1Le taux de l'intérêt compensatoire en faveur du contribuable prévu 
 compensatoire dès
 l'article 234, lettre a LCdir est de 0.00% l'an.
 l'année 2017
+
+Le taux de l’intérêt compensatoire à charge du contribuable prévu à l’article
+234, lettre b LCdir est de 3.5% l’an. Pour la période du 1er janvier 2020 au 30
+juin 2020, il est de 0.00%.
 2
 
-Le taux de l'intérêt compensatoire à charge du contribuable prévu à l'article
-234, lettre b LCdir est de 3.5% l'an.
 Intérêt moratoire
 Art. 33) 1Le taux de l'intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
 er
@@ -69,37 +70,31 @@ respectées.
 Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, durant la période
 concernée, à toutes les créances fiscales, amendes et frais.
 Intérêt moratoire
-er
-dès le 1 avril
+dès le 1er avril
 2017
 
 Art. 44) 1Le taux de l'intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
 238, alinéa 2 LCdir est de 8% l'an pour les montants d'impôt dus en dehors de
 facilités de paiement accordées par le service des contributions.
-2
 
-Il est de 4% l'an pour les montants d'impôt dus dans le cadre de facilités de
-paiement accordées par le service des contributions. Ce taux s'applique dès
-l'octroi des facilités de paiement, pour autant que les conditions fixées soient
-respectées.
-o
-
-FO 2014 N 38
-1)
-RSN 631.0
-2)
-er
-Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 janvier 2017
-3)
-er
-Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-4)
-er
-Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+FO 2014 No 38
+1) RSN 631.0
+2) Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 er janvier 2017 et A du
+23 mars 2020 (FO 2020 N° 13) avec effet rétroactif au 1er janvier 2020
+3) Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+4) Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et A du
+23 mars 2020 (FO 2020 N° 13) avec effet rétroactif au 1er janvier 2020
 
 1
 
 631.010
+2
+
+Il est de 4% l'an pour les montants d'impôt dus dans le cadre de facilités de
+paiement accordées par le service des contributions. Il est de 0.00% pour la
+période du 1er janvier 2020 au 30 juin 2020. Ces taux s'appliquent dès l'octroi
+des facilités de paiement, pour autant que les conditions fixées soient
+respectées.
 3
 
 Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, à compter du 1er
@@ -178,9 +173,6 @@ neuchâteloise.
 
 2
 
-er
-
-Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 janvier 2017
-er
-Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 janvier 2017
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 er janvier 2017
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1er janvier 2017
 FO 2005 N°100
