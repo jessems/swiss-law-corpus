@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "709a"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/709a/versions/2363/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/709a/versions/3455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Natur- und Landschaftsschutz
 
 (NLG)
 
-vom 18.09.1990 (Stand 01.06.2015)
+vom 18.09.1990 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -219,7 +219,7 @@ beschliesst:
 
 ###### § 23 Massnahmen des Kantons
 
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, und die sonst zuständigen Behörden des Kantons treffen die erforderlichen Massnahmen zum Schutz und Unterhalt der Objekte von nationaler und regionaler Bedeutung, zur Erhaltung von Hecken und Feldgehölzen und zum Schutz bedrohter Tier-, Pflanzen- und Pilzarten. \*
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, und die sonst zuständigen Behörden des Kantons treffen die erforderlichen Massnahmen zum Schutz und Unterhalt der Objekte von nationaler und regionaler Bedeutung, zur Erhaltung von Hecken, Feldgehölzen und Uferbestockungen und zum Schutz bedrohter Tier-, Pflanzen- und Pilzarten. \*
 
 <sup>2</sup> Die betroffenen Gemeinden sind anzuhören.
 
@@ -455,7 +455,7 @@ beschliesst:
 <sup>2</sup> Mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken, wird bestraft, wer
 
 - a. eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmungen an die Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde,
-- b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
+- b. \* einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde; vorbehalten bleibt das Ordnungsbussenverfahren.
 
 ###### § 53a \* Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen
 
@@ -501,6 +501,7 @@ K 1990 1866 | G 1990 572
 | § 18 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 20 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 23 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 23 Abs. 1 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
 | § 24 Abs. 2 | 19.03.2007 | 01.01.2008 | aufgehoben | G 2007 108 |
 | § 27 | 19.01.2004 | 01.04.2004 | geändert | G 2004 85 |
 | § 27 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
@@ -532,6 +533,7 @@ K 1990 1866 | G 1990 572
 | § 49 Abs. 2 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 52 | 03.11.2014 | 01.06.2015 | geändert | G 2015 1 |
 | § 53 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 53 Abs. 2, b. | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 53a | 11.09.2006 | 01.01.2007 | eingefügt | G 2006 277 |
 | § 55 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 
@@ -592,6 +594,8 @@ K 1990 1866 | G 1990 572
 | 10.09.2007 | 01.01.2008 | § 49 Abs. 2 | aufgehoben | G 2007 342 |
 | 10.09.2007 | 01.01.2008 | § 55 | geändert | G 2007 342 |
 | 03.11.2014 | 01.06.2015 | § 52 | geändert | G 2015 1 |
+| 17.06.2019 | 01.01.2020 | § 23 Abs. 1 | geändert | G 2019-043 |
+| 09.09.2019 | 01.01.2020 | § 53 Abs. 2, b. | geändert | G 2019-059 |
 
 [^1]: SR 101
 [^2]: SR 451. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
