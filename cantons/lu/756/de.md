@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "756"
 title: "Strassenverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/59712/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11299"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 756
 Strassenverordnung *
 (StrV)
-vom 19. Januar 1996 (Stand 1. Januar 2018)
+vom 19. Januar 1996 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen
-vom 8. März 19601 sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3, 83a Absatz 2 und 91 Absatz 2 des
-Strassengesetzes vom 21. März 19952,
+vom 8. März 19601 sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68
+Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3 und 91 Absatz 2 des Strassengesetzes vom 21. März 19952,
 auf Antrag des Baudepartementes, *
 beschliesst:
 
@@ -30,7 +30,7 @@ a.
 nimmt die ihm im Strassengesetz vom 21. März 19953 übertragenen Aufgaben
 und Befugnisse wahr,
 b. * beteiligt sich in Zusammenarbeit mit den Bundesbehörden an der Planung und generellen Projektierung von Nationalstrassen (Art. 10, 11 Abs. 2, 13 und 19 des
-Bundesgesetzes über die Nationalstrassen vom 8. März 1960 4).
+Bundesgesetzes über die Nationalstrassen vom 8. März 19604).
 2
 Das Bau-, Umwelt- und Wirtschaftsdepartement
 a.
@@ -65,12 +65,11 @@ Die Dienststelle Verkehr und Infrastruktur
 a.
 nimmt die im Strassengesetz der zuständigen Dienststelle, bei Kantonsstrassen der
 Strassenverwaltungsbehörde und im Bundesgesetz über die Nationalstrassen dem
-Kanton übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung
-und in der übrigen Rechtsordnung nichts anderes geregelt ist,
+Kanton übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung und in der übrigen Rechtsordnung nichts anderes geregelt ist,
 b.
 handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement im vereinfachten Projektbewilligungsverfahren über Kantonsstrassenprojekte entscheidet.
 4
-Die Dienststelle Raum und Wirtschaft 5
+Die Dienststelle Raum und Wirtschaft5
 a.
 bewilligt den gesteigerten Gemeingebrauch einer Kantonsstrasse (§ 22 Abs. 1 und
 2 des Strassengesetzes),
@@ -127,9 +126,9 @@ Klassen einteilen.
 
 2
 
-Gemeindestrassen 1. Klasse dienen vorwiegend dem Verkehr zwischen Gemeinden, der
-Verbindung von Gemeindeteilen sowie dem Anschluss an die Kantonsstrassen. Sie haben überwiegend Verbindungsfunktion, sind in der Regel verkehrsorientiert und vielfach
-Achsen des öffentlichen Personenverkehrs. *
+Gemeindestrassen 1. Klasse dienen vorwiegend dem Verkehr zwischen Gemeinden,
+der Verbindung von Gemeindeteilen sowie dem Anschluss an die Kantonsstrassen. Sie
+haben überwiegend Verbindungsfunktion, sind in der Regel verkehrsorientiert und vielfach Achsen des öffentlichen Personenverkehrs. *
 3
 
 Gemeindestrassen 2. Klasse dienen vorwiegend dem Verkehr innerhalb der Gemeinde,
@@ -285,21 +284,7 @@ Nr. 756
 
 § 8a *
 
-Beiträge aus Schwerverkehrsabgabe und Verkehrssteuer
-Die Anteile der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe und
-aus der Verkehrssteuer nach § 83a Absatz 1b und d des Strassengesetzes werden zu drei
-Vierteln nach ihrer Einwohnerzahl und zu einem Viertel nach ihrer Fläche auf die
-Gemeinden aufgeteilt.
-1
-
-2
-
-Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss kantonaler Statistik. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung.
-3
-
-Die Dienststelle Verkehr und Infrastruktur zahlt den Gemeinden ihre Anteile gestützt
-auf den von der zentralen Statistikstelle errechneten Teiler bis Ende März jenes Jahres
-aus, in dem der Bund dem Kanton den ihm zufallenden Anteil aus der leistungsabhängigen Schwerverkehrsabgabe des vorangehenden Rechnungsjahres zuweist.
+…
 
 6 Strassengenossenschaften
 § 9
@@ -333,16 +318,6 @@ a.
 Übersichtsplan,
 b.
 Situationsplan,
-1
-
-7
-
-SRL Nr. 200
-
-Nr. 756
-
-7
-
 c.
 Längenprofil,
 d.
@@ -365,14 +340,22 @@ f.
 Signalisations- und Markierungsplan,
 g.
 Bepflanzungs- und Ausstattungsplan,
+1
+
+7
+
+SRL Nr. 200
+
+Nr. 756
+
+7
+
 h.
 Massnahmen nach dem Umweltschutz- und dem Naturschutzrecht,
 i.
 Plan über die Kunstbauten.
 3
-Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen
-Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen
-Gemeinden und der interessierten kantonalen Dienststellen ein. *
+Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein. *
 
 § 10a *
 
@@ -384,14 +367,13 @@ b.
 die Dienststelle Raum und Wirtschaft in den übrigen Fällen.
 1
 
-§ 10b *
+§ 10b * Koordination
+1
 
-Koordination
 Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach
 § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in
 der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und
 Bauverordnung vom 27. November 20018 sinngemäss Anwendung.
-1
 
 § 10c *
 
@@ -399,17 +381,9 @@ Einsprachen
 Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
 1
 
-8
+§ 10d * Vereinfachtes Projektbewilligungsverfahren
+1
 
-SRL Nr. 736
-
-8
-
-Nr. 756
-
-§ 10d *
-
-Vereinfachtes Projektbewilligungsverfahren
 Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann
 im vereinfachten Projektbewilligungsverfahren nach § 72 des Strassengesetzes entschieden werden über
 a.
@@ -423,11 +397,20 @@ d.
 Strassenprojekte mit Baukosten bis 200 000 Franken,
 e.
 andere Strassenprojekte, wenn sich dies bei der Prüfung im Einzelfall rechtfertigt.
+
+8
+
+SRL Nr. 736
+
+8
+
+Nr. 756
+
 2
+
 Sind neben der Projektbewilligung nach dem Strassengesetz in der gleichen Sache weitere Bewilligungen oder Verfügungen erforderlich und gebieten es die Grundsätze der
 Koordination, ist auch für die in Absatz 1 angeführten Strassenprojekte ein ordentliches
 Projektbewilligungsverfahren durchzuführen.
-1
 
 8 Technische Vorschriften
 § 11
@@ -455,10 +438,6 @@ Schweizerischer Strassenfachleute (VSS).
 
 Die Strassenverwaltungsbehörde kann Ausnahmen gestatten, wenn die Verkehrssicherheit nicht beeinträchtigt wird.
 
-Nr. 756
-
-9
-
 9 Übertragung von Aufgaben beim Bau von
 Kantonsstrassen *
 § 13 *
@@ -478,40 +457,29 @@ Gesuch um Übertragung bestimmter Aufgaben beim Bau von Kantonsstrassen einreich
 Für den Baubeschluss gilt § 46 des Strassengesetzes. Das Projektbewilligungsverfahren
 richtet sich nach den §§ 67–71 und 72 des Strassengesetzes.
 
+Nr. 756
+
+9
+
 10 Nationalstrassen *
 § 13a *
 
 …
 
-§ 13b *
-
-Bauliche Massnahmen innerhalb von Projektierungszonen
-Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 19899, im Strassengesetz, im
-Weggesetz vom 23. Oktober 199010 oder im Wasserbaugesetz vom 30. Januar 197911
-sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht
-unterstellten Verfügungen über das Grundeigentum.
+§ 13b * Bauliche Massnahmen innerhalb von Projektierungszonen
 1
 
+Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der
+Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung
+von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 19899, im Strassengesetz, im Weggesetz vom 23. Oktober 199010 oder im Wasserbaugesetz vom 17. Juni
+201911 sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt
+auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum. *
 2
 
 Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt
 die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist,
-nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 12
-für die Wiederherstellung des rechtmässigen Zustandes.
-
-9
-10
-11
-12
-
-SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-10
-
-Nr. 756
+nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
+197212 für die Wiederherstellung des rechtmässigen Zustandes.
 
 § 13c *
 
@@ -530,32 +498,46 @@ Die Gemeinden nehmen innert 30 Tagen seit Ablauf der Auflagefrist unter Berücks
 Der Regierungsrat unterbreitet seine Vorschläge unter Beilage der Stellungnahmen der
 Gemeinden dem zuständigen Bundesamt.
 
-§ 13d *
-
-Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
-Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Nationalstrassenbaulinien finden die massgebenden kantonalen Vorschriften zur Bewilligung von
-Bauten und Anlagen im Planungs- und Baugesetz, im Strassengesetz, im Weggesetz oder
-im Wasserbaugesetz sinngemäss Anwendung.
+§ 13d * Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
 1
+
+Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Nationalstrassenbaulinien finden die massgebenden kantonalen Vorschriften zur Bewilligung
+von Bauten und Anlagen im Planungs- und Baugesetz, im Strassengesetz, im Weggesetz
+oder im Wasserbaugesetz sinngemäss Anwendung.
+
+9
+10
+11
+12
+
+SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+10
+
+Nr. 756
 
 2
 
 Bei widerrechtlichen baulichen Massnahmen innerhalb der Nationalstrassenbaulinien
-sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig
-ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
+sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die
+Wiederherstellung des rechtmässigen Zustandes.
 
 § 13e *
 
 Landerwerb
 Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben,
 soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die
-Dienststelle Immobilien 13 arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+Dienststelle Immobilien13 arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 1
 
 2
 
 Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36
-des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des Planungs- und Baugesetzes zur Landumlegung sinngemäss Anwendung. Die Dienststelle Verkehr und Infrastruktur nimmt die im Planungsund Baugesetz der Gemeinde übertragenen Aufgaben und Befugnisse wahr. *
+des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des Planungs- und Baugesetzes zur Landumlegung
+sinngemäss Anwendung. Die Dienststelle Verkehr und Infrastruktur nimmt die im Planungs- und Baugesetz der Gemeinde übertragenen Aufgaben und Befugnisse wahr. *
 3
 
 Sofern das für den Bau der Nationalstrassen erforderliche Land weder freihändig noch
@@ -563,17 +545,7 @@ im Landumlegungsverfahren erworben werden kann, ist es zu enteignen.
 
 § 13f *
 
-13
-
 …
-
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-
-Nr. 756
-
-11
 
 § 13g *
 
@@ -587,13 +559,22 @@ Für den Bau, die Erweiterung und den Betrieb von Nebenanlagen auf Strassengebie
 In der Konzessionsurkunde sind die erforderlichen Bedingungen und Auflagen sowie
 die Konzessionsgebühren festzulegen.
 
-§ 13h *
+§ 13h * Ergänzendes Recht
+1
 
-Ergänzendes Recht
 Soweit dem Bundesgesetz über die Nationalstrassen, den Ausführungsvorschriften des
 Bundes und dieser Verordnung keine Bestimmung entnommen werden kann, findet das
 Strassengesetz sinngemäss Anwendung.
-1
+
+13
+
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
+Nr. 756
+
+11
 
 11 Schlussbestimmungen
 § 14
@@ -637,6 +618,7 @@ Element
 Erlass
 Erlasstitel
 Ingress
+Ingress
 Titel 1
 §1
 § 1 Abs. 1, b.
@@ -650,6 +632,7 @@ Titel 2
 §3
 § 5 Abs. 1, a.
 §7
+§ 8a
 § 8a
 §9
 § 9 Abs. 1
@@ -666,6 +649,7 @@ Titel 9
 Titel 10
 § 13a
 § 13b
+§ 13b Abs. 1
 § 13c
 § 13d
 § 13e
@@ -678,6 +662,7 @@ Beschlussdatum
 19.01.1996
 23.03.2004
 30.11.2007
+15.10.2019
 23.03.2004
 23.03.2004
 30.11.2007
@@ -692,6 +677,7 @@ Beschlussdatum
 29.10.2013
 23.03.2004
 30.11.2007
+15.10.2019
 23.03.2004
 11.12.2007
 11.12.2007
@@ -707,6 +693,7 @@ Beschlussdatum
 23.03.2004
 30.11.2007
 23.03.2004
+15.10.2019
 23.03.2004
 23.03.2004
 23.03.2004
@@ -719,6 +706,7 @@ Inkrafttreten
 01.01.1996
 01.04.2004
 01.01.2008
+01.01.2020
 01.04.2004
 01.04.2004
 01.01.2008
@@ -733,6 +721,7 @@ Inkrafttreten
 01.01.2014
 01.04.2004
 01.01.2008
+01.01.2020
 01.04.2004
 01.01.2008
 01.01.2008
@@ -748,6 +737,7 @@ Inkrafttreten
 01.04.2004
 01.01.2008
 01.04.2004
+01.01.2020
 01.04.2004
 01.04.2004
 01.04.2004
@@ -763,6 +753,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -774,6 +765,7 @@ aufgehoben
 geändert
 Titel geändert
 geändert
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -789,6 +781,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -801,6 +794,7 @@ Fundstelle G
 K 1996 163 | G 1996 19
 G 2004 219
 G 2007 415
+G 2019-045
 G 2004 219
 G 2004 219
 G 2007 415
@@ -815,6 +809,7 @@ G 2001 385
 G 2013 523
 G 2004 219
 G 2007 415
+G 2019-045
 G 2004 219
 G 2007 445
 G 2007 445
@@ -830,6 +825,7 @@ G 2007 415
 G 2004 219
 G 2007 415
 G 2004 219
+G 2019-044
 G 2004 219
 G 2004 219
 G 2004 219
@@ -883,6 +879,9 @@ Beschlussdatum
 20.10.2009
 29.10.2013
 26.09.2017
+15.10.2019
+15.10.2019
+15.10.2019
 
 Inkrafttreten
 01.01.1996
@@ -924,6 +923,9 @@ Inkrafttreten
 01.01.2010
 01.01.2014
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -965,6 +967,9 @@ Titel 9
 § 1a Abs. 3
 § 5 Abs. 1, a.
 § 1 Abs. 5
+Ingress
+§ 8a
+§ 13b Abs. 1
 
 Änderung
 Erstfassung
@@ -1006,6 +1011,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
 
 Fundstelle G
 K 1996 163 | G 1996 19
@@ -1047,3 +1055,6 @@ G 2009 309
 G 2009 309
 G 2013 523
 G 2017-097
+G 2019-045
+G 2019-045
+G 2019-044
