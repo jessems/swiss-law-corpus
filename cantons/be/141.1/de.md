@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/129279/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/129282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.07.2019)
+vom 05.06.2012 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -2492,57 +2492,48 @@ A2 Anhang 2: zu Artikel 63 Absatz 1
 Art. A2-1
 1
 Der in Artikel 63 Absatz 1 Ziffer 7 bezeichnete Wahlkreis Mittelland- Süd besteht aus den folgenden Einwohnergemeinden:
+43a *
 1
-2
-3
-4
-5
-6
-7*
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-
 Arni (BE),
+2
 Belp,
+3
 Biglen,
+4
 Bowil,
+5
 Brenzikofen,
+6
 Freimettigen,
-…
+7* …
+8
 Gerzensee,
+9
 Grosshöchstetten,
-Guggisberg,
-Häutligen,
-Herbligen,
-Jaberg,
-Kaufdorf,
-Kehrsatz,
-Kiesen,
-Kirchdorf (BE),
-Kirchenthurnen,
-Köniz,
+10 Guggisberg,
+11 Häutligen,
+12 Herbligen,
+13 Jaberg,
+14 Kaufdorf,
+15 Kehrsatz,
+16 Kiesen,
+17 Kirchdorf (BE),
+18 * …
+
+Thurnen
 
 141.1
 
 50
 
+19 Köniz,
 20 Konolfingen,
 21 Landiswil,
 22 Linden,
-23 Lohnstorf,
+23 * …
 24 Mirchel,
 25 * …
-26 Mühlethurnen,
+26 * …
 27 Münsingen,
 28 Niederhünigen,
 29 Niedermuhlern,
@@ -2812,6 +2803,9 @@ Titel geändert
 19-035
 
 53
+
+141.1
+
 Beschluss
 19.11.2018
 19.11.2018
@@ -2829,7 +2823,6 @@ Beschluss
 19.11.2018
 28.11.2018
 
-141.1
 Inkrafttreten
 01.07.2019
 01.07.2019
@@ -2846,6 +2839,22 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.01.2019
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
 
 Element
 Art. 111 Abs. 1
@@ -2864,6 +2873,14 @@ Titel T1
 Art. T1-1
 Art. A1-1 Abs. 1,
 11
+Art. A2-1 Abs. 1,
+43a
+Art. A2-1 Abs. 1,
+18
+Art. A2-1 Abs. 1,
+23
+Art. A2-1 Abs. 1,
+26
 
 Änderung
 geändert
@@ -2898,6 +2915,22 @@ BAG-Fundstelle
 19-035
 19-035
 18-100
+
+eingefügt
+
+19-067
+
+aufgehoben
+
+19-067
+
+aufgehoben
+
+19-067
+
+aufgehoben
+
+19-067
 
 141.1
 
@@ -3133,9 +3166,17 @@ Art. A1-1 Abs. 1,
 25
 Art. A1-1 Abs. 1,
 29
+Art. A2-1 Abs. 1,
+43a
 Art. A2-1 Abs. 1, 7
 Art. A2-1 Abs. 1,
+18
+Art. A2-1 Abs. 1,
+23
+Art. A2-1 Abs. 1,
 25
+Art. A2-1 Abs. 1,
+26
 Art. A2-1 Abs. 1,
 30
 Art. A2-1 Abs. 1,
@@ -3176,17 +3217,49 @@ aufgehoben
 
 13-68
 
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-067
+
 22.11.2017
-22.11.2017
+06.11.2019
 
 01.01.2018
-01.01.2018
+01.01.2020
 
 aufgehoben
 aufgehoben
 
 17-062
+19-067
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-067
+
+22.11.2017
+
+01.01.2018
+
+aufgehoben
+
 17-062
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-067
 
 22.11.2017
 

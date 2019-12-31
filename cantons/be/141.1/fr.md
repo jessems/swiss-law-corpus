@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/129279/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/129282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.07.2019)
+du 05.06.2012 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -2533,54 +2533,48 @@ Art. A2-1
 1
 Le cercle électoral du Mittelland méridional au sens de l'article 63, alinéa 1,
 chiffre 7 se compose des communes municipales suivantes:
+43a *
 1
-2
-3
-4
-5
-6
-7*
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
 Arni (BE),
+2
 Belp,
+3
 Biglen,
+4
 Bowil,
+5
 Brenzikofen,
+6
 Freimettigen,
-…
+7* …
+8
 Gerzensee,
+9
 Grosshöchstetten,
-Guggisberg,
-Häutligen,
-Herbligen,
-Jaberg,
-Kaufdorf,
-Kehrsatz,
-Kiesen,
+10 Guggisberg,
+11 Häutligen,
+12 Herbligen,
+13 Jaberg,
+14 Kaufdorf,
+15 Kehrsatz,
+
+Thurnen
 
 49
 
 141.1
 
+16 Kiesen,
 17 Kirchdorf (BE),
-18 Kirchenthurnen,
+18 * …
 19 Köniz,
 20 Konolfingen,
 21 Landiswil,
 22 Linden,
-23 Lohnstorf,
+23 * …
 24 Mirchel,
 25 * …
-26 Mühlethurnen,
+26 * …
 27 Münsingen,
 28 Niederhünigen,
 29 Niedermuhlern,
@@ -2835,6 +2829,9 @@ introduit
 
 51
 Décision
+
+141.1
+
 19.11.2018
 19.11.2018
 19.11.2018
@@ -2845,8 +2842,8 @@ Décision
 19.11.2018
 19.11.2018
 28.11.2018
+06.11.2019
 
-141.1
 Entrée en vigueur
 01.07.2019
 01.07.2019
@@ -2858,6 +2855,15 @@ Entrée en vigueur
 01.07.2019
 01.07.2019
 01.01.2019
+01.01.2020
+
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -2875,6 +2881,11 @@ Art. 152 al. 1
 Titre T1
 Art. T1-1
 Art. A1-1 al. 1, 11
+Art. A2-1 al. 1,
+43a
+Art. A2-1 al. 1, 18
+Art. A2-1 al. 1, 23
+Art. A2-1 al. 1, 26
 
 modifié
 titre modifié
@@ -2886,6 +2897,7 @@ modifié
 introduit
 introduit
 abrogé
+introduit
 
 19-035
 19-035
@@ -2897,6 +2909,15 @@ abrogé
 19-035
 19-035
 18-100
+19-067
+
+abrogé
+abrogé
+abrogé
+
+19-067
+19-067
+19-067
 
 141.1
 
@@ -3130,27 +3151,16 @@ Elément
 
 Décision
 
-Titre T1
-Art. T1-1
-Art. A1-1 al. 1, 11
-Art. A1-1 al. 1, 25
-Art. A1-1 al. 1, 29
-Art. A2-1 al. 1, 7
-Art. A2-1 al. 1, 25
-Art. A2-1 al. 1, 30
-Art. A2-1 al. 1, 41
-Art. A2-1 al. 1, 43
+Modification
+
+Référence ROB
 
 19.11.2018
 19.11.2018
 28.11.2018
 05.06.2012
 05.06.2012
-22.11.2017
-22.11.2017
-22.11.2017
-22.11.2017
-16.11.2016
+06.11.2019
 
 Entrée en vigueur
 01.07.2019
@@ -3158,34 +3168,70 @@ Entrée en vigueur
 01.01.2019
 01.11.2013
 01.11.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2017
+01.01.2020
 
-Modification
-
-Référence ROB
+Titre T1
+Art. T1-1
+Art. A1-1 al. 1, 11
+Art. A1-1 al. 1, 25
+Art. A1-1 al. 1, 29
+Art. A2-1 al. 1,
+43a
+Art. A2-1 al. 1, 7
+Art. A2-1 al. 1, 18
+Art. A2-1 al. 1, 23
+Art. A2-1 al. 1, 25
+Art. A2-1 al. 1, 26
+Art. A2-1 al. 1, 30
+Art. A2-1 al. 1, 41
+Art. A2-1 al. 1, 43
 
 introduit
 introduit
 abrogé
 abrogé
 abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
+introduit
 
 19-035
 19-035
 18-100
 13-68
 13-68
+19-067
+
+22.11.2017
+06.11.2019
+06.11.2019
+22.11.2017
+06.11.2019
+22.11.2017
+22.11.2017
+16.11.2016
+
+01.01.2018
+01.01.2020
+01.01.2020
+01.01.2018
+01.01.2020
+01.01.2018
+01.01.2018
+01.01.2017
+
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
 17-062
+19-067
+19-067
 17-062
+19-067
 17-062
 17-062
 16-081
