@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "848"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/58548/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11070"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 Nr. 848
 Gesetz
 über das Halten von Hunden
-vom 23. Oktober 1973 (Stand 1. Juni 2013)
+vom 23. Oktober 1973 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966 1,
-nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1973, 2 *
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 19661,
+nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1973,2 *
 beschliesst:
 
 1 Kontrolle
@@ -118,8 +118,7 @@ ihrem Gebiet gehaltenen Hunde, für welche eine Steuer zu entrichten ist. *
 Steuerbefreiung
 Von der Steuer befreit sind Halterinnen und Halter von: *
 a.
-Diensthunden, die von Polizeiorganen oder von andern öffentlichen Diensten
-benötigt werden;
+Diensthunden, die von Polizeiorganen oder von andern öffentlichen Diensten benötigt werden;
 b.
 Militärhunden;
 c.
@@ -132,8 +131,9 @@ Nr. 848
 
 d.
 
-Schweisshunden, welche gemäss § 28 Absatz 4 des kantonalen Gesetzes über Jagd
-und Vogelschutz3 für jedes Jagdrevier vorgeschrieben sind und welche eine kantonale Schweisshundeprüfung bestanden haben;
+Schweisshunden, welche gemäss § 28 Absatz 4 des kantonalen Gesetzes über
+Jagd und Vogelschutz3 für jedes Jagdrevier vorgeschrieben sind und welche eine
+kantonale Schweisshundeprüfung bestanden haben;
 e.
 Blindenführhunden;
 f.
@@ -210,10 +210,14 @@ Hundehaltern erlassen. *
 § 13 *
 
 Strafbestimmungen
-Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt auf
-dieses Gesetz erlassenen Verordnung werden mit Busse bestraft.
+Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt
+auf dieses Gesetz erlassenen Verordnung werden mit Busse bestraft. Vorbehalten bleibt
+das Ordnungsbussenverfahren. *
 1
 
+2bis
+
+Der Regierungsrat bezeichnet durch Verordnung die Aufsichtsorgane, die bei Widerhandlungen gegen Haltungsvorschriften wie die Luzerner Polizei Ordnungsbussen erheben. *
 2
 
 Vorbehalten bleiben die Strafbestimmungen des Bundes.
@@ -267,6 +271,8 @@ Ingress
 § 12 Abs. 3
 § 12 Abs. 4
 § 13
+§ 13 Abs. 1
+§ 13 Abs. 2bis
 
 Beschlussdatum
 23.10.1973
@@ -287,6 +293,8 @@ Beschlussdatum
 15.09.2006
 15.09.2006
 15.09.2006
+09.09.2019
+09.09.2019
 
 Inkrafttreten
 01.01.1974
@@ -307,6 +315,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -327,6 +337,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G XVIII 392
@@ -347,6 +359,8 @@ G 2006 337
 G 2006 337
 G 2006 337
 G 2006 337
+G 2019-059
+G 2019-059
 
 6
 
@@ -372,6 +386,8 @@ Beschlussdatum
 15.09.2006
 15.09.2006
 15.09.2006
+09.09.2019
+09.09.2019
 
 Inkrafttreten
 01.01.1974
@@ -392,6 +408,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -412,6 +430,8 @@ Ingress
 § 12 Abs. 3
 § 12 Abs. 4
 § 13
+§ 13 Abs. 1
+§ 13 Abs. 2bis
 
 Änderung
 Erstfassung
@@ -432,6 +452,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G XVIII 392
@@ -452,3 +474,5 @@ G 2006 337
 G 2006 337
 G 2006 337
 G 2006 337
+G 2019-059
+G 2019-059
