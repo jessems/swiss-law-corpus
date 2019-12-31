@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/2050/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/2145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/1/1
 
 Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.07.2018)
+Vom 17.09.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -116,7 +116,10 @@ verordnet:
 - 9. Herbeiführen einer Gefahr durch Reizen oder Scheumachen von Tieren (Art. 13 EG StGB)
 - 10. Verrichten der Notdurft (Art. 15 Abs. 1 EG StGB)
 - 11. Verunreinigungen von Gebäuden und Anlagen (Art. 15 Abs. 2 EG StGB)
-- 12. Verbotenes Beseitigen von Kleinabfällen, sog. Littering (Art. 15 Abs. 3 EG StGB)
+- 12. \* Littering (Art. 15 Abs. 3 EG StGB):
+  -  einzelne Abfälle (Zigarettenstummel, Getränkedosen usw.)
+  -  mehrere Abfälle bis zum Volumen von fünf Litern, Aschenbecherinhalt
+  -  Kehrichtsack
 - 13. Plakatentfernung (Art. 16 EG StGB)
 - 14. Unbewilligtes Anbringen von Reklamen an Kantonsstrassen (Art. 4 Abs. 2 Reklameverordnung)[^6]
 - 15. Ausübung verbotener Tätigkeiten an öffentlichen Ruhetagen (Art. 3 Ruhetagsgesetz)[^7]
@@ -165,12 +168,13 @@ verordnet:
 
 <sup>1</sup> Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet:
 
-- 1. Nichtmitführen des Jagdpatents (Art. 21 Jagdverordnung)
+- 1. \* …
 - 2. Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24 Jagdverordnung)
 - 3. \* Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung)
 - 4. \* Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung)
 - 5. Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)[^20]
 - 6. Verstoss gegen das Führen von Hunden auf der Jagd (Art. 8 Jagdhundeverordnung)
+- 6a. \* Verstoss gegen die Markierungspflicht bei erlegtem Schalenwild (Art. 7 Abs. 1 Bst. c Jagdgesetz, Jagdvorschriften).
 - 7. Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,[^21] Jagdvorschriften)
 - 8. Unvollständiges Ausfüllen der Abschussmeldung ohne die zwingenden Angaben wie Geschlecht des Schalenwildes, Laktationszustand des Gesäuges (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 9. Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
@@ -187,15 +191,16 @@ verordnet:
 - 1. Fischen ohne Patent (Art. 12 Kantonales Fischereigesetz)
 - 2. Missachtung eines Uferbegehungsverbotes (Art. 13 Abs. 3 Kantonales Fischereigesetz)
 - 3. Betreten und Befischen von Schilfgebieten in stehenden Gewässern (Art. 14 Kantonales Fischereigesetz)
-- 4. Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16 Kantonales Fischereigesetz)
+- 4. \* …
 - 5. Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)[^22]
 - 6. \* Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung[^23])
 - 7. \* Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 8. \* Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 9. \* Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
-- 10. \* Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 10. \* …
 - 11. \* Nichtmitführen, unkorrektes oder verspätetes Ausfüllen der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 12. \* Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 13. \* Verstoss gegen die Bestimmungen über die Verwendung von Widerhaken (Art. 6 Abs. 3 und 4 Verordnung über den Vollzug der Fischereigesetzgebung)
 
 # 4. Übergangsbestimmung
 
@@ -227,6 +232,16 @@ SBE 2013 36
 | 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 7. | aufgehoben | SBE 2018 19 |
 | 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 8. | aufgehoben | SBE 2018 19 |
 | 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 9. | aufgehoben | SBE 2018 19 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12. | geändert | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12., a. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12., b. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12., c. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 15 Abs. 1, 1. | aufgehoben | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 15 Abs. 1, 6a. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 15 Abs. 1, 13. | geändert | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 4. | aufgehoben | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 10. | aufgehoben | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 13. | eingefügt | SBE 2020 04 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -234,22 +249,32 @@ SBE 2013 36
 |---|---|---|---|---|
 | Erlass | 17.09.2013 | 01.01.2014 | Erstfassung | SBE 2013 36 |
 | Art. 2 Abs. 2, b. | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 12 Abs. 1, 12. | 18.02.2020 | 01.01.2020 | geändert | SBE 2020 04 |
+| Art. 12 Abs. 1, 12., a. | 18.02.2020 | 01.01.2020 | eingefügt | SBE 2020 04 |
+| Art. 12 Abs. 1, 12., b. | 18.02.2020 | 01.01.2020 | eingefügt | SBE 2020 04 |
+| Art. 12 Abs. 1, 12., c. | 18.02.2020 | 01.01.2020 | eingefügt | SBE 2020 04 |
 | Art. 14 Abs. 1, 6. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
 | Art. 14 Abs. 1, 7. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
 | Art. 14 Abs. 1, 8. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
 | Art. 14 Abs. 1, 9. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 15 Abs. 1, 1. | 18.02.2020 | 01.01.2020 | aufgehoben | SBE 2020 04 |
 | Art. 15 Abs. 1, 3. | 25.10.2016 | 01.07.2017 | geändert | SBE 2016 31 |
 | Art. 15 Abs. 1, 4. | 25.10.2016 | 01.07.2017 | geändert | SBE 2016 31 |
+| Art. 15 Abs. 1, 6a. | 18.02.2020 | 01.01.2020 | eingefügt | SBE 2020 04 |
 | Art. 15 Abs. 1, 13. | 25.10.2016 | 01.07.2017 | eingefügt | SBE 2016 31 |
+| Art. 15 Abs. 1, 13. | 18.02.2020 | 01.01.2020 | geändert | SBE 2020 04 |
 | Art. 15 Abs. 1, 14. | 25.10.2016 | 01.07.2017 | eingefügt | SBE 2016 31 |
+| Art. 16 Abs. 1, 4. | 18.02.2020 | 01.01.2020 | aufgehoben | SBE 2020 04 |
 | Art. 16 Abs. 1, 6. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 7. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 8. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 9. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 10. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 10. | 18.02.2020 | 01.01.2020 | aufgehoben | SBE 2020 04 |
 | Art. 16 Abs. 1, 11. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 11. | 22.12.2015 | 01.01.2016 | geändert | SBE 2015 59 |
 | Art. 16 Abs. 1, 12. | 25.11.2014 | 28.01.2015 | eingefügt | SBE 2015 01 |
+| Art. 16 Abs. 1, 13. | 18.02.2020 | 01.01.2020 | eingefügt | SBE 2020 04 |
 
 [^1]: GS III F/1
 [^2]: GS VI E/211/2
