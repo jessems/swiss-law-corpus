@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20190101-fr-pdf-a-1.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 28 octobre 2015 (Etat le 1er janvier 2019)
+du 28 octobre 2015 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
@@ -103,12 +103,12 @@ La mod. peut être consultée au RO 2015 4577.
 
 916.404.2
 
-Emoluments liés au trafic des animaux. O
+Émoluments liés au trafic des animaux. O
 
 Annexe7
 (art. 3 et 4, al. 1)
 
-Emoluments
+Émoluments
 Francs
 
 1
@@ -124,13 +124,29 @@ Marques auriculaires, le délai de livraison étant de trois semaines, par pièc
 pour les animaux de l’espèce bovine, les buffles et les bisons
 (double marque auriculaire)
 
-3.60
-
 1.1.2
 
 pour les animaux des espèces ovine et caprine
 
-–.45
+3.60
+
+1.1.2.1 double marque auriculaire sans puce électronique
+
+–.75
+
+1.1.2.2 double marque auriculaire avec puce électronique
+
+1.75
+
+1.1.2.3 marque auriculaire simple pour identification complémentaire,
+sans puce électronique
+
+–.25
+
+1.1.2.4 marque auriculaire simple pour identification complémentaire,
+avec puce électronique
+
+1.25
 
 1.1.3
 
@@ -146,27 +162,37 @@ pour le gibier de l’ordre des artiodactyles détenu en enclos
 
 1.2
 
-Remplacement de marques auriculaires pour les animaux
-des espèces bovine, ovine et caprine, les buffles et les bisons,
-le délai de livraison étant de cinq jours ouvrables, par pièce
+Remplacement de marques auriculaires, le délai de livraison
+étant de cinq jours ouvrables, par pièce:
+
+1.2.1
+
+marque auriculaire sans puce électronique pour les animaux
+des espèces bovine, ovine et caprine, les buffles et les bisons
 
 1.80
 
+marque auriculaire avec puce électronique pour les animaux
+des espèces ovine et caprine
+
+2.80
+
+1.2.2
 1.3
 
 Frais de port, par envoi:
 
 1.3.1
 
-Forfait
+forfait
 
 1.3.2
 
-Port
+port
 
 1.3.3
 
-Supplément pour l’expédition dans un délai de 24 heures
+supplément pour l’expédition dans un délai de 24 heures
 
 2
 
@@ -174,24 +200,38 @@ Enregistrement d’équidés
 
 2.1
 
-Enregistrement d’un équidé lors de la notification de la naissance
-ou lors de la première importation
+Enregistrement d’un équidé
 
-28.50
-
-Enregistrement ultérieur d’un équidé né ou importé une première
-fois avant le 1er janvier 2011
-
-43.—
-
-2.2
-
-3
+7
 
 1.50
 selon le
 tarif postal
 7.50
+
+28.50
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017 (RO 2017 6153). Mise à jour par le
+ch. I de l’O du 25 avr. 2018 (RO 2018 2091), les ch. I et II de l’O du 30 nov. 2018
+(RO 2018 4697) et le ch. II de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3673).
+
+3
+
+916.404.2
+
+Production agricole
+
+Francs
+
+2.2
+
+Enregistrement ultérieur d’un équidé né ou importé une première
+fois avant le 1er janvier 2011
+
+3
+
+43.—
 
 Notification d’animaux abattus
 Notification d’un animal abattu:
@@ -210,28 +250,20 @@ de l’espèce porcine
 
 3.3
 
+des espères ovine et caprine
+
+–.40
+
+3.4
+
 appartenant à la famille des équidés
 
 3.60
 
-7
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017 (RO 2017 6153). Mise à jour selon
-l’annexe à l’O du 31 oct. 2018 (RO 2018 4275) et le ch. I de l’O du 30 nov. 2018, en
-vigueur depuis le 1er janv. 2019 (RO 2018 4697).
-
-3
-
-916.404.2
-
-Production agricole
-
-Francs
-
 4
 
-Notifications manquantes ou indications manquantes
-ou insuffisantes
+Notifications manquantes ou indications manquantes ou
+insuffisantes
 
 4.1
 
@@ -247,20 +279,19 @@ du 26 octobre 2011 sur la BDTA8
 
 4.1.2
 
-indications manquantes ou insuffisantes quant à la race,
-à la couleur, au sexe de l’animal, au numéro BDTA de l’unité
-d’élevage d’où provient l’animal ou au type de sortie
-de l’animal, par carte de notification
+indications manquantes ou insuffisantes quant à la race, à la
+robe, au sexe de l’animal, au numéro BDTA de l’unité d’élevage
+d’où provient l’animal ou au type de sortie de l’animal, par carte
+de notification
 
 2.—
 
 4.1.3
 
 indications manquantes ou insuffisantes quant au numéro BDTA
-de l’unité d’élevage, au numéro d’identification de l’animal,
-au numéro d’identification de la mère ou du père, à la date
-de naissance, d’entrée ou de sortie, de mort ou d’abattage
-de l’animal, par carte de notification
+de l’unité d’élevage, au numéro d’identification de l’animal, au
+numéro d’identification de la mère ou du père, à la date de naissance, d’entrée ou de sortie, de mort ou d’abattage de l’animal,
+par carte de notification
 
 5.—
 
@@ -278,27 +309,46 @@ sur la BDTA
 4.2.2
 
 indications manquantes ou insuffisantes quant à la date d’entrée
-ou d’abattage ou quant au nombre d’animaux, par carte
-de notification
+ou d’abattage ou quant au nombre d’animaux, par carte de notification
 
 5.—
 
 4.3
 
-Concernant les équidés:
-
-4.3.1
-
-notification manquante selon l’art. 8, al. 1, let. c, 2, 4, let. c, et 5,
-let. d et e, de l’ordonnance sur la BDTA
+Concernant les animaux des espèces ovine et caprine:
+notification manquante selon l’art. 7, al. 1bis et 2, de
+l’ordonnance sur la BDTA
 
 5.—
 
-4.3.2
+4.4
 
-par notification manquante au sujet de la naissance ou
-de la première importation d’équidés nés ou importés pour
-la première fois à partir du 1er janvier 2011
+Concernant les équidés:
+
+4.4.1
+
+notification manquante selon l’art. 8, al. 1, let. c, 2, 4, let. c, et
+5, let. d et e, de l’ordonnance sur la BDTA
+
+8
+
+4
+
+RS 916.404.1
+
+5.—
+
+Émoluments liés au trafic des animaux. O
+
+916.404.2
+
+Francs
+
+4.4.2
+
+notification manquante au sujet de la naissance ou de la première
+importation d’équidés nés ou importés pour la première fois
+après le 1er janvier 2011
 
 10.—
 
@@ -314,23 +364,9 @@ visés à l’art. 14 de l’ordonnance sur la BDTA: forfait par année
 civile, unité d’élevage et genre animal; les émoluments inférieurs
 à 20 francs par année civile ne sont pas facturés
 
-8
-
-4
-
-RS 916.404.1
-
 2.—
 
-Emoluments liés au trafic des animaux. O
-
-916.404.2
-
-Francs
-
 5.2
-
-6
 
 Extraits ou évaluations spéciales de données, qui doivent être
 effectués par l’exploitant de la banque: concernant les services
@@ -341,6 +377,8 @@ selon
 le temps
 de travail
 généré
+
+6
 
 Frais de rappel
 Frais de rappel par paiement dû

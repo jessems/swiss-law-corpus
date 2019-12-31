@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Verordnung vom 28. Oktober 2015 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20190101-de-pdf-a-1.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 28. Oktober 2015 (Stand am 1. Januar 2019)
+vom 28. Oktober 2015 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -123,13 +123,27 @@ Ohrmarken mit einer Lieferfrist von drei Wochen, pro Stück:
 
 für Tiere der Rindergattung, Büffel und Bisons (Doppelohrmarke)
 
-3.60
-
 1.1.2
 
-für Tiere der Schaf- und der Ziegengattung
+3.60
 
-–.45
+für Tiere der Schaf- und der Ziegengattung:
+
+1.1.2.1 Doppelohrmarke ohne Mikrochip
+
+0.75
+
+1.1.2.2 Doppelohrmarke mit Mikrochip
+
+1.75
+
+1.1.2.3 Einzelohrmarke zur Nachkennzeichnung ohne Mikrochip
+
+0.25
+
+1.1.2.4 Einzelohrmarke zur Nachkennzeichnung mit Mikrochip
+
+1.25
 
 1.1.3
 
@@ -145,10 +159,21 @@ für in Gehege gehaltenes Wild der Ordnung Paarhufer
 
 1.2
 
-Ersatz von Ohrmarken mit einer Lieferfrist von fünf Arbeitstagen für Tiere der Rinder-, Schaf- und Ziegengattung,
-für Büffel und Bisons, pro Stück
+Ersatz von Ohrmarken mit einer Lieferfrist von fünf Arbeitstagen, pro Stück:
+
+1.2.1
+
+Ohrmarken ohne Mikrochip für Tiere der Rinder-, Schaf- und
+Ziegengattung sowie Büffel und Bisons
 
 1.80
+
+1.2.2
+
+Ohrmarken mit einem Mikrochip für Tiere der Schaf- und
+der Ziegengattung
+
+2.80
 
 1.3
 
@@ -170,10 +195,14 @@ Zuschlag für die Zustellung innerhalb von 24 Stunden
 
 Registrierung von Equiden
 
+1.50
+nach
+Posttarif
+7.50
+
 2.1
 
-Registrierung eines Equiden bei der Meldung der Geburt oder
-der erstmaligen Einfuhr
+Registrierung eines Equiden
 
 28.50
 
@@ -182,41 +211,14 @@ der erstmaligen Einfuhr
 Nachregistrierung eines Equiden, der vor dem 1. Januar 2011
 geboren oder erstmalig eingeführt worden ist
 
-43.—
-
-1.50
-nach Posttarif
-7.50
-
-3
-
-Meldung geschlachteter Tiere
-
-3.1
-
-bei Tieren der Rindergattung, Büffeln und Bisons
-
-3.2
-
-bei Tieren der Schweinegattung
-
-–.07
-
-3.3
-
-bei Equiden
-
-3.60
-
-Meldung eines geschlachteten Tiers:
+43.–
 
 7
 
-3.60
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017 (AS 2017 6153). Bereinigt gemäss
-Anhang der V vom 31. Okt. 2018 (AS 2018 4275) und Ziff. I der V vom 30. Nov. 2018,
-in Kraft seit 1. Jan. 2019 (AS 2018 4697).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017 (AS 2017 6153). Bereinigt gemäss Ziff. I
+der V vom 25. April 2018 (AS 2018 2091) und Ziff. I und II der V vom 30. Nov. 2018,
+Ziff. 2, in Kraft seit 1. Jan. 2019, Ziff. 1 und 3 in Kraft seit 1. Jan. 2020 (AS 2018 4697)
+und Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3673).
 
 3
 
@@ -226,9 +228,38 @@ Landwirtschaftliche Produktion
 
 Franken
 
+3
+
+Meldung geschlachteter Tiere
+
+3.1
+
+bei Tieren der Rindergattung, Büffeln und Bisons
+
+3.60
+
+3.2
+
+bei Tieren der Schweinegattung
+
+–.07
+
+3.3
+
+bei Tieren der Schaf- und der Ziegengattung
+
+–.40
+
+3.4
+
+bei Equiden
+
+3.60
+
 4
 
-Fehlende Meldungen oder fehlende oder mangelhafte Angaben
+Fehlende Meldungen oder
+fehlende oder mangelhafte Angaben
 
 4.1
 
@@ -236,8 +267,8 @@ Bei Tieren der Rindergattung, Büffeln und Bisons:
 
 4.1.1
 
-fehlende Meldung nach Artikel 5 Absätze 2 und 4
-der TVD-Verordnung vom 26. Oktober 20118
+fehlende Meldung nach Artikel 5 Absätze 2 und 4 der
+TVD-Verordnung vom 26. Oktober 20118
 
 5.—
 
@@ -248,13 +279,13 @@ des Geschlechtes des Tiers, der TVD-Nummer der Herkunftstierhaltung oder der Abg
 
 2.—
 
+4.1.3
+
 fehlende oder mangelhafte Angabe der TVD-Nummer der Tierhaltung, der Identifikationsnummer des Tiers, der Identifikationsnummer des Muttertiers, der Identifikationsnummer
 des Vatertiers, des Geburtsdatums, des Zugangsdatums,
 des Abgangsdatums, des Verendungsdatums oder des Schlachtdatums des Tiers, pro Meldekarte
 
 5.—
-
-4.1.3
 
 4.2
 
@@ -267,8 +298,6 @@ der TVD-Verordnung
 
 5.—
 
-4.2.2
-
 fehlende oder mangelhafte Angabe des Zugangsdatums,
 des Schlachtdatums oder der Zahl der Tiere, pro Meldekarte
 
@@ -276,12 +305,20 @@ des Schlachtdatums oder der Zahl der Tiere, pro Meldekarte
 
 4.3
 
+Bei Tieren der Schaf- und der Ziegengattung:
+fehlende Meldung nach Artikel 7 Absätze 1bis und 2
+der TVD-Verordnung
+
+5.—
+
+4.4
+
 Bei Equiden:
 
-4.3.1
+4.4.1
 
-fehlende Meldung nach Artikel 8 Absätze 1 Buchstabe c, 2,
-4 Buchstabe c und 5 Buchstaben d und e der TVD-Verordnung
+fehlende Meldung nach Artikel 8 Absätze 1 Buchstabe c, 2, 4
+Buchstabe c und 5 Buchstaben d und e der TVD-Verordnung
 
 5.—
 
@@ -291,7 +328,23 @@ eingeführt worden sind
 
 10.—
 
-4.3.2
+Meldung eines geschlachteten Tiers:
+
+4.2.2
+
+4.4.2
+
+8
+
+4
+
+SR 916.404.1
+
+Gebühren für den Tierverkehr. V
+
+916.404.2
+
+Franken
 
 5
 
@@ -304,23 +357,9 @@ der TVD-Verordnung; Pauschale pro Kalenderjahr, Tierhaltung
 und Tiergattung; die Gebühren werden bis zu einem Gesamtbetrag von weniger als 20 Franken pro Kalenderjahr nicht in
 Rechnung gestellt
 
-8
-
-4
-
-SR 916.404.1
-
 2.—
 
-Gebühren für den Tierverkehr. V
-
-916.404.2
-
-Franken
-
 5.2
-
-6
 
 Spezielle Datenauszüge oder Datenauswertungen, die durch
 die Betreiberin erstellt werden müssen; den Amtsstellen und
@@ -328,6 +367,8 @@ den von ihnen beigezogenen Firmen, Organisationen und Kontrollorganen wird von d
 Datenauswertung ein Betrag von 500 Franken abgezogen
 
 nach Zeitaufwand
+
+6
 
 Mahngebühren
 Mahngebühr pro ausstehende Zahlung
