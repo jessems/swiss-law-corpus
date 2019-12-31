@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordinanza sull'energia del 1° novembre 2017 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20190401-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia
 730.01
 
 (OEn)
-del 1° novembre 2017 (Stato 1° aprile 2019)
+del 1° novembre 2017 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 vista la legge del 30 settembre 20161 sull’energia (LEne),
@@ -217,10 +217,9 @@ Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 201
 3
 
 730.01
+Art. 6
 
 Energia in generale
-
-Art. 6
 
 Obbligo di notifica
 
@@ -245,7 +244,8 @@ rizzazione secondo l’articolo 14 capoverso 4 LEne compete all’Ufficio federa
 dell’energia (UFE).
 2 I servizi federali competenti devono presentare all’UFE i propri pareri e le proprie
 
-autorizzazioni entro due mesi dalla richiesta dell’UFE, sempre che altri atti legislativi federali non prevedano termini diversi.
+autorizzazioni entro due mesi dalla richiesta dell’UFE, sempre che altri atti legislativi federali non prevedano termini diversi. In caso di procedure particolarmente
+complesse, l’UFE può prorogare il termine di due mesi di al massimo due mesi.7
 
 Sezione 2: Interesse nazionale
 Art. 8
@@ -266,6 +266,12 @@ invaso di almeno 800 ore a piena potenza.
 2 Gli impianti idroelettrici esistenti sono considerati di interesse nazionale se attra-
 
 verso l’ampliamento o il rinnovamento:
+
+6
+7
+
+4
+
 a.
 
 raggiungono una produzione media prevista di almeno 10 GWh all’anno;
@@ -276,20 +282,18 @@ b.
 raggiungono una produzione media prevista di almeno 5 GWh all’anno e
 presentano una durata di invaso di almeno 400 ore a piena potenza.
 
-3 Se la produzione media prevista è compresa tra 10 e 20 GWh all’anno per i nuovi
-
-impianti idroelettrici e tra 5 e 10 GWh all’anno per gli impianti idroelettrici esistenti,
-il requisito della durata di invaso si riduce in maniera lineare.
-6
-
-4
-
 RS 734.71
+Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3465).
 
 730.01
 
 Energia. O
 
+3 Se la produzione media prevista è compresa tra 10 e 20 GWh all’anno per i nuovi
+
+impianti idroelettrici e tra 5 e 10 GWh all’anno per gli impianti idroelettrici esistenti,
+il requisito della durata di invaso si riduce in maniera lineare.
 4 Gli impianti di stoccaggio con pompaggio sono considerati di interesse nazionale
 
 se presentano una potenza installata di almeno 100 MW.
@@ -354,10 +358,6 @@ perturbazioni tecniche al punto di raccordo alla rete.
 ti al punto di raccordo alla rete più conveniente dal punto di vista tecnico ed economico e in modo tale da assicurare l’immissione e il prelievo di energia. Il produttore
 sostiene i costi per la costruzione delle necessarie linee di raccordo fino al punto di
 raccordo alla rete nonché i costi di trasformazione eventualmente necessari. Per il
-rimborso delle spese relative al necessario potenziamento della rete si applica l’articolo 22 capoverso 3 OAEl7.
-7
-
-RS 734.71
 
 5
 
@@ -365,6 +365,7 @@ RS 734.71
 
 Energia in generale
 
+rimborso delle spese relative al necessario potenziamento della rete si applica l’articolo 22 capoverso 3 OAEl8.
 Art. 11
 
 Elettricità da ritirare e da rimunerare
@@ -418,21 +419,23 @@ Potenza dell’impianto
 normalizzata in corrente continua del generatore solare.
 2 La potenza di un impianto idroelettrico si riferisce alla potenza meccanica lorda
 
-media. Per il suo calcolo si applica l’articolo 51 della legge del 22 dicembre 19168
+media. Per il suo calcolo si applica l’articolo 51 della legge del 22 dicembre 19169
 sulle forze idriche.
-3 La potenza degli impianti a biomassa, eolici e geotermici si misura in base alla
-
-potenza nominale del generatore elettrico.
-
 8
+9
 
 6
 
+RS 734.71
 RS 721.80
 
 730.01
 
 Energia. O
+
+3 La potenza degli impianti a biomassa, eolici e geotermici si misura in base alla
+
+potenza nominale del generatore elettrico.
 
 Sezione 2: Consumo proprio
 Art. 14
@@ -445,11 +448,11 @@ Luogo di produzione
 confinante con il fondo su cui è ubicato l’impianto di produzione. I fondi separati gli
 uni dagli altri unicamente da una strada, una ferrovia o un corso d’acqua, con riserva
 dell’approvazione del rispettivo proprietario del fondo valgono ugualmente come
-contigui.9
+contigui.10
 3 È considerata utilizzata nel luogo di produzione soltanto l’elettricità che tra l’impianto di produzione e il consumo non ha utilizzato la rete di distribuzione del
 gestore di rete.
 
-Art. 1510
+Art. 1511
 
 Requisito per il raggruppamento ai fini del consumo proprio
 
@@ -471,6 +474,11 @@ Partecipazione di locatari e affittuari al raggruppamento
 1 Il proprietario fondiario addebita ai singoli locatari e affittuari i seguenti costi,
 
 dedotti i ricavi conseguiti attraverso l’elettricità immessa in rete:
+
+10
+11
+12
+
 a.
 
 per l’elettricità prodotta internamente:
@@ -484,23 +492,13 @@ i costi per l’elettricità acquistata esternamente; e
 c.
 
 i costi per la misurazione interna, la fornitura dei dati, l’amministrazione e la
-contabilizzazione.11
-
-1bis I costi di cui al capoverso 1 lettere a e b vengono addebitati in funzione del
-consumo; i costi di cui al capoverso 1 lettera c possono essere addebitati in funzione
-del consumo o proporzionalmente.12
-9
-10
-11
-12
-
+contabilizzazione.12
 Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
 (RU 2019 913).
 Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
 (RU 2019 913).
 Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
 (RU 2019 913).
-Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
 
 7
 
@@ -508,14 +506,18 @@ Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2
 
 Energia in generale
 
+1bis I costi di cui al capoverso 1 lettere a e b vengono addebitati in funzione del
+consumo; i costi di cui al capoverso 1 lettera c possono essere addebitati in funzione
+del consumo o proporzionalmente.13
 2 I costi del capitale computabili non possono superare l’aliquota adeguata per gli
 
 interessi e l’ammortamento dell’investimento.
 3 I costi interni di cui al capoverso 1 lettere a e c addebitati ai locatari non possono
 
-superare i costi del prodotto elettrico acquistato esternamente per ogni chilowattora.
-Se tali costi interni sono inferiori ai costi del prodotto elettrico acquistato esternamente, il proprietario fondiario può addebitare ai locatari a titolo aggiuntivo al
-massimo la metà del risparmio conseguito.13
+superare i costi del prodotto elettrico standard esterno che essi pagherebbero se non
+facessero parte del raggruppamento. Se tali costi interni sono inferiori ai costi di
+questo prodotto elettrico standard esterno, il proprietario fondiario può addebitare ai
+locatari a titolo aggiuntivo al massimo la metà del risparmio conseguito.14
 4 Nel raggruppamento ai fini del consumo proprio si deve stabilire in forma scritta
 
 almeno:
@@ -548,7 +550,7 @@ scritto con un preavviso di tre mesi e corredata di una motivazione.
 7 I proprietari fondiari a cui spetta l’approvvigionamento elettrico di locatari o affit-
 
 tuari sono esentati dall’obbligo di pubblicazione delle tariffe e dalla tenuta di una
-contabilità per unità finale di imputazione di cui all’articolo 4 OAEl14.
+contabilità per unità finale di imputazione di cui all’articolo 4 OAEl15.
 Art. 17
 
 Impiego di sistemi di accumulazione di elettricità nei
@@ -560,26 +562,29 @@ spese provvedimenti volti a evitare perturbazioni tecniche al punto di raccordo 
 rete.
 2 Il gestore di rete è tenuto ad allacciare il sistema di accumulazione alle medesime
 condizioni di un produttore o consumatore finale comparabile.
-3 I sistemi di accumulazione che possono solo prelevare elettricità dalla rete di
 
-distribuzione o solo cedere elettricità alla rete di distribuzione non devono necessariamente disporre di un dispositivo di misurazione separato.
-4 Il gestore di rete deve gestire i dispositivi di misurazione nel punto di misurazione
-
-di cui all’articolo 2 capoverso 1 lettera c OAEl15 con la modalità basata sul saldo di
-tutte le fasi.
 13
 14
+15
 
 8
 
-Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
-(RU 2019 913).
+Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3465).
 RS 734.71
 
 730.01
 
 Energia. O
 
+3 I sistemi di accumulazione che possono solo prelevare elettricità dalla rete di
+
+distribuzione o solo cedere elettricità alla rete di distribuzione non devono necessariamente disporre di un dispositivo di misurazione separato.
+4 Il gestore di rete deve gestire i dispositivi di misurazione nel punto di misurazione
+
+di cui all’articolo 2 capoverso 1 lettera c OAEl16 con la modalità basata sul saldo di
+tutte le fasi.
 Art. 18
 
 Rapporto con il gestore di rete
@@ -599,15 +604,12 @@ c.
 
 l’impiego di un sistema di accumulazione e le relative modalità;
 
-d.16
-
-il superamento in senso negativo del valore di cui all’articolo 15 capoverso 1.
-
+d.17 il superamento in senso negativo del valore di cui all’articolo 15 capoverso 1.
 2 I proprietari fondiari sono tenuti a notificare senza indugio al gestore di rete l’even-
 
 tuale uscita dal raggruppamento di un locatario o di un affittuario. Il gestore di rete è
 tenuto ad accogliere nel servizio universale secondo l’articolo 6 o 7 della legge del
-23 marzo 200717 sull’approvvigionamento elettrico (LAEl), entro tre mesi, tale locatario o affittuario.
+23 marzo 200718 sull’approvvigionamento elettrico (LAEl), entro tre mesi, tale locatario o affittuario.
 3 Se il proprietario fondiario non è in grado di approvvigionare di elettricità i mem-
 
 bri e i partecipanti del raggruppamento, il gestore di rete deve intervenire immediatamente per garantire tale approvvigionamento.
@@ -627,6 +629,20 @@ Bandi di gara e condizioni di partecipazione
 1 L’UFE indice ogni anno bandi di gara per la realizzazione di misure temporanee di
 
 efficienza nel settore elettrico.
+16
+17
+18
+
+RS 734.71
+Introdotta dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+RS 734.7
+
+9
+
+730.01
+
+Energia in generale
+
 2 Esso fissa ogni anno le condizioni di partecipazione alla procedura di gara. Stabili-
 
 sce priorità per quanto riguarda la promozione e può escludere singoli settori o
@@ -636,20 +652,7 @@ programma ed escludere dalla partecipazione progetti della Confederazione.
 4 Chi partecipa ai bandi di gara può presentare il medesimo progetto o programma
 
 soltanto una volta nello stesso anno di gara.
-15
-16
-17
-
-RS 734.71
-Introdotta dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-RS 734.7
-
-9
-
-730.01
 Art. 20
-
-Energia in generale
 
 Presa in considerazione e selezione
 
@@ -696,6 +699,8 @@ Pubblicazione
 
 1 L’UFE pubblica annualmente le seguenti indicazioni concernenti i bandi di gara:
 
+10
+
 a.
 
 il numero di programmi e di progetti che beneficiano dei contributi di promozione;
@@ -710,16 +715,14 @@ c.
 i mezzi di promozione impiegati per ogni chilowattora risparmiato (efficacia
 rispetto ai costi).
 
+730.01
+
+Energia. O
+
 2 Esso può inoltre pubblicare i dati trasmessi dai responsabili del progetto o del
 
 programma nonché i rapporti intermedi e finali stilati, nel rispetto del segreto
 d’affari e di fabbricazione.
-
-10
-
-730.01
-
-Energia. O
 
 Sezione 2:
 Contributi per l’esplorazione geotermica e garanzie per la geotermia
@@ -770,12 +773,6 @@ soddisfa i requisiti. L’UFE ne dà comunicazione al richiedente.
 
 Se più progetti hanno lo stesso livello d’avanzamento, viene considerato il progetto
 la cui domanda completa è stata presentata per prima in ordine cronologico.
-Art. 26
-
-Versamento della garanzia per la geotermia
-
-La garanzia per la geotermia è versata previa presentazione della domanda se un
-progetto è valutato come successo parziale o come insuccesso. Essa è versata proporzionalmente:
 
 11
 
@@ -783,6 +780,12 @@ progetto è valutato come successo parziale o come insuccesso. Essa è versata p
 
 Energia in generale
 
+Art. 26
+
+Versamento della garanzia per la geotermia
+
+La garanzia per la geotermia è versata previa presentazione della domanda se un
+progetto è valutato come successo parziale o come insuccesso. Essa è versata proporzionalmente:
 a.
 
 in caso di successo parziale;
@@ -799,7 +802,7 @@ Restituzione
 1 Per la restituzione dei contributi per l’esplorazione geotermica e delle garanzie per
 
 la geotermia si applicano per analogia gli articoli 28–30 della legge del 5 ottobre
-199018 sui sussidi (LSu).
+199019 sui sussidi (LSu).
 2 L’UFE può inoltre disporre la restituzione dei contributi per l’esplorazione geo-
 
 termica, se l’esercizio di un impianto ha prodotto utili tali da dimostrare a posteriori
@@ -832,16 +835,15 @@ Domanda
 1 Il titolare di un impianto idroelettrico può presentare alla competente autorità can-
 
 tonale una domanda di rimborso dei costi per le misure di cui all’articolo 83a della
-legge federale del 24 gennaio 199119 sulla protezione delle acque (LPAc) o all’articolo 10 della legge federale del 21 giugno 199120 sulla pesca (LFSP).
+legge federale del 24 gennaio 199120 sulla protezione delle acque (LPAc) o all’articolo 10 della legge federale del 21 giugno 199121 sulla pesca (LFSP).
 2 Tale domanda va presentata prima di iniziare i lavori o di procedere ad acquisti
 
-importanti (art. 26 cpv. 1 LSu21).
+importanti (art. 26 cpv. 1 LSu22).
 3 I requisiti della domanda sono disciplinati nell’allegato 3 numero 1.
-
-18
 19
 20
 21
+22
 
 12
 
@@ -960,7 +962,7 @@ Art. 34
 
 Applicabilità della legge sui sussidi
 
-Per il resto, si applica per analogia il capitolo 3 LSu22.
+Per il resto, si applica per analogia il capitolo 3 LSu23.
 
 Capitolo 6: Supplemento rete
 Sezione 1: Riscossione e utilizzo
@@ -972,15 +974,15 @@ Riscossione
 2 L’organo d’esecuzione addebita con cadenza almeno trimestrale ai gestori di rete e
 
 ai consumatori finali direttamente allacciati alla rete di trasporto il supplemento rete
-in funzione dell’elettricità prelevata dai consumatori finali e lo versa immediatamente nel Fondo per il supplemento rete.23
+in funzione dell’elettricità prelevata dai consumatori finali e lo versa immediatamente nel Fondo per il supplemento rete.24
 3 Se, in base alla regola di cui all’articolo 38 LEne, risulta una modifica del fabbiso-
 
 gno di mezzi di almeno 0,05 ct./kWh, il DATEC presenta al Consiglio federale una
 domanda di ridefinizione del supplemento rete. In tale domanda indica le modalità
 con cui il supplemento è presumibilmente ripartito tra i singoli tipi di utilizzo.
 
-22
 23
+24
 
 14
 
@@ -1166,37 +1168,19 @@ il corrispondente supplemento rete versato.
 4 L’UFE può richiedere altri giustificativi e documenti oltre a quelli indicati ai capo-
 
 versi 2 e 3.
-Art. 43
+Art. 4325
 
 Plusvalore lordo
 
-1 Il plusvalore lordo deve essere determinato sulla base del conto annuale sottoposto
+1 Il plusvalore lordo deve essere determinato sulla base del conto annuale dell’im-
 
-a revisione ordinaria dell’impresa soggetta all’obbligo di tenuta della contabilità e
-presentazione dei conti conformemente all’articolo 957 capoverso 1 del Codice delle
-obbligazioni (CO)24. Il plusvalore lordo si calcola in base all’allegato 5 numero 1.
+presa soggetta all’obbligo di tenuta della contabilità e presentazione dei conti conformemente all’articolo 957 capoverso 1 del Codice delle obbligazioni (CO)26.
 2 Se, ai sensi dell’articolo 962 CO, un’impresa ha l’obbligo di allestire un conto in
 base a una norma contabile riconosciuta, il plusvalore lordo deve essere determinato
-sulla base di questo conto. Inoltre è necessario presentare un’attestazione del corretto calcolo del plusvalore lordo redatta da un perito revisore autorizzato ai sensi
-dell’articolo 4 della legge del 16 dicembre 200525 sui revisori.
-3 Se un’impresa non soggiace agli obblighi di revisione ordinaria ai sensi dell’arti-
+sulla base di questo conto.
+3 Il plusvalore lordo si calcola in base all’allegato 5.
 
-colo 727 capoverso 1 CO, il plusvalore lordo può essere calcolato sulla base dei
-moduli ufficiali per il calcolo dell’imposta sul valore aggiunto dell’anno contabile
-completo conformemente all’allegato 5 numero 2.
-
-24
-25
-
-RS 220
-RS 221.302
-
-17
-
-730.01
 Art. 44
-
-Energia in generale
 
 Costi dell’elettricità, quantità di elettricità e supplemento rete
 
@@ -1204,7 +1188,20 @@ Costi dell’elettricità, quantità di elettricità e supplemento rete
 
 plemento rete versato devono essere determinati sulla base dei giustificativi contabili.
 2 I costi dell’elettricità corrispondono ai costi fatturati al consumatore finale per la
-fornitura di energia elettrica, l’utilizzazione della rete nonché per le tasse e le prestazioni a favore degli enti pubblici, compreso il supplemento rete ed esclusa l’imposta
+fornitura di energia elettrica, l’utilizzazione della rete nonché per le tasse e le presta25
+26
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3465).
+RS 220
+
+17
+
+730.01
+
+Energia in generale
+
+zioni a favore degli enti pubblici, compreso il supplemento rete ed esclusa l’imposta
 sul valore aggiunto.
 3 Sono altresì computati come costi dell’elettricità i costi sostenuti dai consumatori
 
@@ -1251,12 +1248,6 @@ no contabile in corso. L’ammontare del versamento mensile è calcolato secondo
 l’allegato 6 numero 2.
 3 Dopo l’approvazione della domanda sono versati:
 
-18
-
-730.01
-
-Energia. O
-
 a.
 
 l’80 per cento del rimborso atteso per l’ultimo anno contabile concluso;
@@ -1270,7 +1261,13 @@ corso trascorsi fino all’approvazione della domanda.
 
 a.
 
+18
+
 cambiano i parametri rilevanti ai fini del loro calcolo;
+
+730.01
+
+Energia. O
 
 b.
 
@@ -1323,12 +1320,6 @@ verifica delle indicazioni fornite in occasione della presentazione della domand
 particolare mettere a loro disposizione tutti i documenti necessari e garantire
 l’accesso agli impianti durante il normale orario di lavoro.
 
-19
-
-730.01
-
-Energia in generale
-
 Capitolo 7:
 Impiego parsimonioso ed efficiente dell’energia negli edifici
 e nelle imprese
@@ -1339,6 +1330,13 @@ Edifici
 1 Nell’emanare le disposizioni di cui all’articolo 45 capoverso 3 LEne, i Cantoni si
 
 orientano ai criteri armonizzati tra i Cantoni stessi.
+
+19
+
+730.01
+
+Energia in generale
+
 2 Per rinnovamenti considerevoli ai sensi dell’articolo 45 capoverso 3 lettera c LEne
 
 s’intende in particolare:
@@ -1382,9 +1380,6 @@ Informazione e consulenza
 1 La Confederazione può sostenere Cantoni, Comuni e organizzazioni private segna-
 
 tamente per quanto riguarda:
-
-20
-
 a.
 
 la pubblicazione di documentazione;
@@ -1392,10 +1387,6 @@ la pubblicazione di documentazione;
 b.
 
 i contributi dei media;
-
-730.01
-
-Energia. O
 
 c.
 
@@ -1416,6 +1407,12 @@ lo svolgimento di consulenze.
 2 Per poter essere sostenute, queste attività devono essere conformi alla politica
 
 energetica della Confederazione e dei Cantoni.
+20
+
+730.01
+
+Energia. O
+
 Art. 53
 
 Formazione e formazione continua
@@ -1477,15 +1474,15 @@ mercato, e
 2. permettono una valutazione globale sotto il profilo tecnico, economico
 e sociale, nell’ottica dell’effettiva introduzione sul mercato di tecnologie o soluzioni energetiche innovative.
 
+2 Gli impianti e i progetti di dimostrazione possono essere riconosciuti dall’UFE
+
+come progetti faro, se servono a far conoscere tecnologie e concetti nuovi e all’avanguardia e favoriscono il dialogo sull’energia in buona parte della popolazione.
+
 21
 
 730.01
 
 Energia in generale
-
-2 Gli impianti e i progetti di dimostrazione possono essere riconosciuti dall’UFE
-
-come progetti faro, se servono a far conoscere tecnologie e concetti nuovi e all’avanguardia e favoriscono il dialogo sull’energia in buona parte della popolazione.
 
 Sezione 2: Contributi globali
 Art. 55
@@ -1561,13 +1558,8 @@ domande di promozione vengono presentate prima dell’inizio dei lavori di costr
 2 I contributi globali non possono essere impiegati per:
 
 a.
-22
 
 edifici e impianti pubblici della Confederazione e dei Cantoni;
-
-730.01
-
-Energia. O
 
 b.
 
@@ -1577,6 +1569,13 @@ impianti alimentati con energie fossili.
 
 di marketing finalizzati ad accrescere la notorietà dei programmi cantonali per la
 promozione di misure di cui all’articolo 50 LEne.
+
+22
+
+730.01
+
+Energia. O
+
 Art. 58
 
 Certificato energetico degli edifici con rapporto di consulenza
@@ -1643,12 +1642,7 @@ a.
 il numero e il tipo di misure realizzate e i mezzi finanziari impiegati a tale
 scopo;
 
-23
-
-730.01
 b.
-
-Energia in generale
 
 i mezzi finanziari non utilizzati e l’eventuale riporto della quota residua della
 Confederazione all’anno successivo.
@@ -1658,6 +1652,13 @@ Confederazione all’anno successivo.
 quanto riguarda i programmi cantonali per la promozione dell’impiego
 dell’energia e del recupero del calore residuo (art. 50 LEne) il rapporto deve fornire
 informazioni appropriate su:
+
+23
+
+730.01
+
+Energia in generale
+
 a.
 
 i risparmi di energia previsti e conseguiti grazie al programma, nonché la
@@ -1702,8 +1703,6 @@ per dieci anni.
 del calore residuo (art. 50 LEne) effettuano controlli a campione in loco.
 4 L’UFE effettua controlli a campione concernenti:
 
-24
-
 a.
 
 l’esecuzione di singole misure;
@@ -1724,10 +1723,6 @@ e.
 
 il controllo di qualità dei Cantoni.
 
-730.01
-
-Energia. O
-
 Sezione 3: Aiuti finanziari per progetti individuali
 Art. 61
 
@@ -1737,6 +1732,13 @@ dimostrazione e per esperimenti sul terreno e analisi
 1 Gli aiuti finanziari possono essere erogati a impianti nonché progetti pilota e di
 
 dimostrazione (art. 49 cpv. 2 lett. a e 3 LEne), se:
+
+24
+
+730.01
+
+Energia. O
+
 a.
 
 favoriscono l’impiego parsimonioso ed efficiente dell’energia o l’impiego
@@ -1801,12 +1803,6 @@ d.
 
 non sarebbero redditizi in assenza del sostegno.
 
-25
-
-730.01
-
-Energia in generale
-
 Sezione 4: Procedura
 Art. 63
 
@@ -1823,6 +1819,12 @@ delle relative basi giuridiche;
 b.
 
 l’importo del credito cantonale stanziato o richiesto.
+
+25
+
+730.01
+
+Energia in generale
 
 2 Le domande di aiuti finanziari per progetti individuali devono contenere tutte le
 
@@ -1864,9 +1866,6 @@ Art. 65
 Selezione mediante procedura di gara
 
 Se in virtù dell’articolo 49 capoverso 4 LEne una misura viene selezionata nell’ambito di una procedura di gara, il bando di gara comprende almeno le seguenti indicazioni:
-
-26
-
 a.
 
 la delimitazione tematica dell’oggetto della promozione;
@@ -1883,10 +1882,6 @@ d.
 
 i criteri di valutazione e selezione.
 
-730.01
-
-Energia. O
-
 Art. 66
 
 Parere dei Cantoni
@@ -1901,6 +1896,13 @@ Decisione
 
 sulle domande di contributi globali entro tre mesi dal loro ricevimento. Eccezionalmente esso può prorogare questo termine al massimo di due mesi.
 2 Per valutare le domande esso può ricorrere a periti.
+
+26
+
+730.01
+
+Energia. O
+
 3 Esso informa i Cantoni circa la decisione in merito agli aiuti finanziari per progetti
 
 individuali, se questa è di grande importanza per il Cantone interessato.
@@ -1912,7 +1914,7 @@ Art. 68
 dell’Agenzia per l’energia nucleare dell’Organizzazione per la cooperazione e lo
 sviluppo economico, a concludere trattati internazionali di portata limitata in materia
 di cooperazione nella ricerca energetica ai sensi dell’articolo 7a capoverso 2 della
-legge del 21 marzo 199726 sull’organizzazione del Governo e dell’Amministrazione.
+legge del 21 marzo 199727 sull’organizzazione del Governo e dell’Amministrazione.
 2 Esso
 
 può attribuire questa competenza all’UFE e all’Ispettorato federale della
@@ -1928,8 +1930,6 @@ Art. 69
 Monitoraggio
 
 1 Nell’ambito del monitoraggio l’UFE osserva in particolare i seguenti ambiti:
-
-26
 
 a.
 
@@ -1951,14 +1951,6 @@ e.
 
 i prezzi e le spese dell’energia;
 
-RS 172.010
-
-27
-
-730.01
-
-Energia in generale
-
 f.
 
 le ripercussioni sull’ambiente dovute al consumo di energia;
@@ -1979,7 +1971,16 @@ monitoraggio da altre autorità federali, dai Cantoni e dai Comuni nonché da al
 persone giuridiche di diritto pubblico e, nella misura del possibile, rinuncia a svolgere ulteriori rilevamenti diretti. Esso può inoltre accordarsi con gli organi menzionati
 nell’articolo 56 LEne affinché, nell’ambito dei loro rilevamenti, questi rilevino
 anche i dati necessari all’adempimento dei suoi compiti di monitoraggio.
+27
+
+RS 172.010
+
+27
+
+730.01
 Art. 70
+
+Energia in generale
 
 Trattamento di dati personali
 
@@ -2016,12 +2017,6 @@ Approvazione e mandato di prestazioni
 1 L’UFE esamina il preventivo e, se necessario, consente all’organo d’esecuzione di
 
 formulare un parere.
-28
-
-730.01
-
-Energia. O
-
 2 Il preventivo e il catalogo delle prestazioni vengono stabiliti per scritto in un man-
 
 dato di prestazioni. Se questo non viene stilato entro il 15 dicembre, l’UFE ne stabilisce il contenuto mediante decisione prima della fine dell’anno.
@@ -2040,6 +2035,12 @@ sostenuti per le prestazioni fornite in un anno civile.
 2 Se i costi di esecuzione approvati sono superiori al preventivo stabilito nel manda-
 
 to di prestazioni, l’UFE provvede affinché l’importo della differenza venga trasferito
+28
+
+730.01
+
+Energia. O
+
 dal Fondo per il supplemento rete all’organo d’esecuzione; se sono inferiori, l’organo d’esecuzione versa immediatamente l’importo della differenza nel Fondo per il
 supplemento rete.
 Art. 75
@@ -2047,8 +2048,8 @@ Art. 75
 Presentazione dei conti
 
 1 L’anno contabile corrisponde all’anno civile.
-2 Il conto annuale viene redatto conformemente alle prescrizioni del CO27 in materia
-di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)28 della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
+2 Il conto annuale viene redatto conformemente alle prescrizioni del CO28 in materia
+di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)29 della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
 
 Art. 76
 
@@ -2068,19 +2069,7 @@ Art. 78
 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato 7.
-
-27
-28
-
-RS 220
-www.fer.ch
-
-29
-
-730.01
 Art. 79
-
-Energia in generale
 
 Disposizioni transitorie relative all’etichettatura dell’elettricità
 
@@ -2093,12 +2082,26 @@ del 1° novembre 2017 può essere effettuata fino all’anno di fornitura 2020 s
 le disposizioni del diritto previgente.
 3 Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine
 
-del 2019 secondo l’articolo 4 capoverso 3.29
+del 2019 secondo l’articolo 4 capoverso 3.30
 Art. 80
 
 Disposizione transitoria relativa al rimborso del supplemento rete
 
 Per i consumatori finali non aventi diritto al rimborso secondo l’articolo 39 capoverso 3 primo periodo LEne, che hanno concluso un accordo sugli obiettivi secondo il
+28
+29
+30
+
+RS 220
+www.fer.ch
+Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+
+29
+
+730.01
+
+Energia in generale
+
 diritto previgente, a partire dall’entrata in vigore della LEne decade l’obbligo di
 rispetto della convenzione sugli obiettivi.
 Art. 81
@@ -2107,11 +2110,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-29
-
 30
-
-Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
 
 Energia. O
 
@@ -2299,7 +2298,7 @@ c.
 4.2
 
 il requisito minimo di cui all’allegato 1.4 numero 3 dell’ordinanza del
-1° novembre 201730 sulla promozione della produzione di elettricità
+1° novembre 201731 sulla promozione della produzione di elettricità
 generata a partire da energie rinnovabili sarà presumibilmente soddisfatto.
 
 Domanda
@@ -2334,7 +2333,7 @@ Esame della domanda
 
 L’UFE nomina all’interno del gruppo di esperti indipendente un rappresentante di swisstopo, in particolare per la valutazione delle componenti geologiche del progetto e del plusvalore per l’esplorazione in Svizzera.
 
-30
+31
 
 34
 
@@ -2424,7 +2423,7 @@ disposizioni tecniche di swisstopo, i rispettivi geodati.
 
 5.2
 
-Nel quadro degli obiettivi della legge del 5 ottobre 200731 sulla geoinformazione e dell’ordinanza del 21 maggio 200832 sulla geologia nazionale, swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di
+Nel quadro degli obiettivi della legge del 5 ottobre 200732 sulla geoinformazione e dell’ordinanza del 21 maggio 200833 sulla geologia nazionale, swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di
 ubicazione secondo le rispettive regolamentazioni cantonali.
 
 5.3
@@ -2433,8 +2432,8 @@ Esso mette a disposizione del pubblico i geodati primari e i geodati primari
 processati al più tardi entro 24 mesi dalla fine della prospezione ed entro
 12 mesi dalla fine delle attività di perforazione.
 
-31
 32
+33
 
 36
 
@@ -2453,7 +2452,7 @@ Garanzie per la geotermia
 Requisiti minimi
 Le garanzie per la geotermia possono essere prestate soltanto se l’impianto
 previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4
-numero 3 dell’ordinanza del 1° novembre 201733 sulla promozione
+numero 3 dell’ordinanza del 1° novembre 201734 sulla promozione
 dell’energia.
 
 2
@@ -2484,7 +2483,7 @@ i. assistenza geologica, analisi dei dati e interpretazione.
 Non sono computabili i costi generati nell’ambito di procedure ufficiali
 correlate all’esplorazione di risorse geotermiche e alla costruzione di impianti geotermici.
 
-33
+34
 
 RS 730.03
 
@@ -2642,7 +2641,7 @@ cassa scontati.
 3.5.2
 
 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo
-l’articolo 66 dell’ordinanza del 1° novembre 201734 sulla promozione
+l’articolo 66 dell’ordinanza del 1° novembre 201735 sulla promozione
 dell’energia.
 
 4
@@ -2655,7 +2654,7 @@ Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione
 
 4.2
 
-Nel quadro degli obiettivi della legge del 5 ottobre 200735 sulla geoinformazione e dell’ordinanza del 21 maggio 200836 sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni
+Nel quadro degli obiettivi della legge del 5 ottobre 200736 sulla geoinformazione e dell’ordinanza del 21 maggio 200837 sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni
 di ubicazione secondo le rispettive regolamentazioni cantonali.
 
 4.3
@@ -2663,9 +2662,9 @@ di ubicazione secondo le rispettive regolamentazioni cantonali.
 Se la garanzia per la geotermia viene versata, swisstopo mette a disposizione
 del pubblico i geodati primari e i geodati primari processati.
 
-34
 35
 36
+37
 
 40
 
@@ -2712,12 +2711,12 @@ c. pianificazioni di misure di risanamento che si rivelano sproporzionate.
 
 Criteri di valutazione della domanda
 L’autorità cantonale competente e l’UFAM valutano la domanda in relazione ai seguenti aspetti:
-a. adempimento dei requisiti di cui agli articoli 39a e 43a LPAc37 nonché
-all’articolo 10 LFSP38;
+a. adempimento dei requisiti di cui agli articoli 39a e 43a LPAc38 nonché
+all’articolo 10 LFSP39;
 b. economicità delle misure.
 
-37
 38
+39
 
 RS 814.20
 RS 923.0
@@ -2797,16 +2796,16 @@ TCV Tokamak (Tokamak à Configuration Variable)
 
 Energia in generale
 
-Allegato 5
+Allegato 540
 (art. 43 cpv. 1 e 3)
 
 Calcolo del plusvalore lordo
-1
+Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727
+capoverso 1 CO41 (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
+a.
 
-Calcolo del plusvalore lordo in caso di revisione ordinaria
-Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO39 (art. 43 cpv. 1), il plusvalore lordo si calcola nel
-modo seguente:
-a. secondo il procedimento della sottrazione:
+secondo il procedimento della sottrazione:
+
 +
 –
 
@@ -2821,7 +2820,7 @@ ricavi netti da forniture e prestazioni
 + prestazioni proprie attivate
 +/– variazioni delle scorte di prodotti finiti e in corso di fabbricazione,
 nonché di forniture e prestazioni non fatturate
-+ altri ricavi d’esercizio
++ altri ricavi di esercizio
 =
 
 valore della produzione lorda
@@ -2848,117 +2847,16 @@ secondo il procedimento additivo (conto di controllo):
 +/– imposte
 =
 
-39
+40
+41
 
 44
 
-RS 220
-
 plusvalore lordo
 
-730.01
-
-Energia. O
-
-2
-
-Calcolo del plusvalore lordo in caso di revisione limitata
-e opting-out (rinuncia)
-
-2.1
-
-Per le imprese che non soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO (art. 43 cpv. 3), il plusvalore lordo si calcola nel
-modo seguente:
-a. mediante il conteggio con deduzione dell’imposta precedente (metodo
-effettivo):
-–
-=
-
-fatturato lordo
-imposta sul valore aggiunto
-
-+
-+
-+
-+
-–
-
-fatturato netto
-prestazioni anticipate (imposta precedente computabile ÷ aliquota
-normale)
-acquisto di servizi, estero
-importazione di merci, estero
-sussidi
-donazioni, dividendi, risarcimento danni
-investimenti (base conto annuale)
-
-=
-
-totale prestazioni anticipate esclusi investimenti
-
-–
-
-fatturato netto
-totale prestazioni anticipate esclusi investimenti
-
-=
-
-plusvalore lordo (approssimazione)
-
-b.
-
-mediante il conteggio con aliquote saldo:
-
-+
-
-fatturato lordo
-fatturato lordo · quota di fatturato 1a aliquota saldo · (aliquota normale –
-1a aliquota saldo)
-fatturato lordo · quota di fatturato 2a aliquota saldo · (aliquota normale –
-2a aliquota saldo)
-
-=
-
-imposta precedente teorica
-
-+
-+
-+
-+
-–
-
-prestazioni anticipate (imposta precedente teorica ÷ aliquota normale)
-acquisto di servizi, estero
-importazione di merci, estero
-sussidi
-donazioni, dividendi, risarcimento danni
-investimenti (base conto annuale)
-
-=
-
-totale prestazioni anticipate esclusi investimenti
-
-–
-
-fatturato lordo
-totale prestazioni anticipate esclusi investimenti
-
-=
-
-plusvalore lordo (approssimazione)
-
-45
-
-730.01
-2.2
-
-46
-
-Energia in generale
-
-Sia per l’aliquota dell’imposta sul valore aggiunto sia per l’aliquota saldo
-sono determinanti le aliquote applicabili nell’anno contabile per il quale si
-chiede il rimborso.
+Nuovo testo giusta il n. II dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3465).
+RS 220
 
 730.01
 
@@ -2997,7 +2895,7 @@ In caso di rimborso totale in base all’articolo 39 capoverso 1 LEne l’aliquo
 di rimborso è pari al 100 per cento. In caso di rimborso parziale in base
 all’articolo 39 capoverso 2 LEne è determinante l’aliquota di rimborso secondo il numero 1.
 
-47
+45
 
 730.01
 
@@ -3008,16 +2906,16 @@ Allegato 7
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza del 7 dicembre 199840 sull’energia è abrogata.
+L’ordinanza del 7 dicembre 199842 sull’energia è abrogata.
 II
 Gli atti normativi qui appresso sono modificati come segue:
-...41
+...43
 
-40
+42
 
-41
+43
 
-48
+46
 
 [RU 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 n. II 4889 all. 2 n. 2, 2007 4477
 n. IV 19 4525 n. II 4, 2008 1223 all. n. 2, 2009 3473, 2010 809 6125 n. II, 2011 1955 all.
