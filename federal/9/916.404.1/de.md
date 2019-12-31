@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Verordnung vom 26. Oktober 2011 über die Tierverkehrsdatenbank (TVD-Verordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 

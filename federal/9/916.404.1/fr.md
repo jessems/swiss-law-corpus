@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Ordonnance du 26 octobre 2011 relative à la banque de données sur le trafic des animaux (Ordonnance sur la BDTA)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
