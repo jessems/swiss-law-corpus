@@ -4,85 +4,47 @@ sr: "814.670.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/876"
 title: "Ordinanza del DATEC del 28 novembre 2011 sull'ammontare della tassa di smaltimento anticipata per pile"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/876/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-876-20160101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/876/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2011-876-20200101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza del DATEC
-sull’ammontare della tassa di smaltimento
-anticipata per pile
-
 814.670.1
 
-del 28 novembre 2011 (Stato 1° gennaio 2016)
+Ordinanza del DATEC<br>sull’ammontare della tassa di smaltimento<br>anticipata per pile
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni (DATEC),
-visto l’articolo 32abis capoverso 2 della legge del 7 ottobre 19831 sulla
-protezione dell’ambiente,
+del 28 novembre 2011 (Stato 1° gennaio 2020)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia<br>e delle comunicazioni (DATEC),
+
+visto l’articolo 32*a*<sup>bis</sup> capoverso 2 della legge del 7 ottobre 1983[^1] sulla<br>protezione dell’ambiente,
+
 ordina:
 
-Art. 1
+###### Art. 1 Ammontare della tassa
 
-Ammontare della tassa
+<sup>1</sup>
 
-1 La
+La tassa di smaltimento anticipata (tassa) di cui all’allegato 2.15 numero 6.2 dell’ordinanza del 18 maggio 2005[^2] sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim) ammonta a:
 
-tassa di smaltimento anticipata (tassa) secondo l’allegato 2.15 numero 6.2
-dell’ordinanza del 18 maggio 20052 sulla riduzione dei rischi inerenti ai prodotti
-chimici (ORRPChim) ammonta a:
-a.
+- a. 1,60 franchi al chilogrammo per le pile portatili agli ioni di litio, per le pile per autoveicoli agli ioni di litio e per le pile industriali agli ioni di litio gravate dalla tassa, ma come minimo 0,03 franchi per pila portatile;
+- b. 1,90 franchi al chilogrammo per le pile portatili ad acqua salata e per le pile industriali ad acqua salata gravate dalla tassa;
+- c. 0,50 franchi al chilogrammo per le pile al piombo per autoveicoli e per le pile al piombo industriali gravate dalla tassa;
+- d. 2 franchi al chilogrammo per le pile industriali per sistemi ibridi gravate dalla tassa, eccetto per le pile agli ioni di litio;
+- e. 3,20 franchi al chilogrammo per le altre pile portatili gravate dalla tassa, ma come minimo 0,03 franchi per pila portatile;
+- f. 3,20 franchi al chilogrammo per le altre pile per autoveicoli e per le altre pile industriali gravate dalla tassa.[^3]
 
-3.20 franchi al chilogrammo per le pile portatili gravate dalla tassa, ma al
-minimo 0.03 franchi per pila portatile;
+<sup>2</sup> L’organizzazione incaricata dalla Confederazione della riscossione, dell’amministrazione e dell’impiego della tassa secondo l’allegato 2.15 numero 6.7 ORRPChim pubblica in un tariffario l’ammontare della tassa calcolato per i singoli tipi di pile in base alle indicazioni di cui al capoverso 1.
 
-b.
+###### Art. 2 Diritto previgente: abrogazione
 
-0.50 franchi al chilogrammo per le pile al piombo per autoveicoli e industriali gravate dalla tassa;
+L’ordinanza del 29 novembre 1999[^4] sull’ammontare della tassa di smaltimento anticipata per pile e accumulatori è abrogata.
 
-c.
-
-2.00 franchi al chilogrammo per le pile industriali per sistemi ibridi gravate
-dalla tassa;
-
-d.
-
-3.20 franchi al chilogrammo per le altre pile per autoveicoli e industriali
-gravate dalla tassa.3
-
-2 L’organizzazione incaricata dalla Confederazione della riscossione, dell’ammini-
-
-strazione e dell’impiego della tassa secondo l’allegato 2.15 numero 6.7 ORRPChim
-pubblica in un tariffario l’ammontare della tassa calcolato per i singoli tipi di pile in
-base alle indicazioni di cui al capoverso 1.
-Art. 2
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 29 novembre 19994 sull’ammontare della tassa di smaltimento
-anticipata per pile e accumulatori è abrogata.
-
-RU 2011 6251
-1
-RS 814.01
-2
-RS 814.81
-3
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5097).
-4
-[RU 1999 3600, 2005 3417 n. II 5747]
-
-1
-
-814.670.1
-Art. 3
-
-Protezione dell’equilibrio ecologico
-
-Entrata in vigore
+###### Art. 3 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-2
+[^1]: RS 814.01
+[^2]: RS 814.81
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3899).
+[^4]: [RU 1999 3600, 2005 3417 n. II 5747]
