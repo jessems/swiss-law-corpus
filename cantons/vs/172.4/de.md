@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/97050/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 172.4
 
 Gesetz
-betreffend die Besoldung der Angestellten des
-Staates Wallis
-vom 12.11.1982 (Stand 01.07.2011)
+betreffend die Besoldung der Angestellten
+des Staates Wallis
+vom 12.11.1982 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 41 Absatz 1 Buchstabe d und 42 der Kantonsverfassung;
-eingesehen den Artikel 23 des Gesetzes betreffend das Dienstverhältnis
-der Beamten und Angestellten des Staates Wallis (Beamtengesetz);
+eingesehen den Artikel 23 des Gesetzes betreffend das Dienstverhältnis der
+Beamten und Angestellten des Staates Wallis (Beamtengesetz);
 auf Antrag des Staatsrates,
 verordnet:
 
@@ -59,8 +59,8 @@ Der teilzeitbeschäftigte Angestellte erhält eine seinem Beschäftigungsgrad
 entsprechende Besoldung.
 2
 
-Die Besoldungskumulation ist untersagt. Der Angestellte, der aus irgendeinem Grunde in mehreren Verwaltungsabteilungen arbeiten muss, erhält
-keine zusätzliche Besoldung. Der Staatsrat kann jedoch eine Entschädigung zuerkennen, wenn die betreffende Tätigkeit provisorisch ist. *
+Die Besoldungskumulation ist untersagt. Der Angestellte, der aus irgendeinem Grunde in mehreren Verwaltungsabteilungen arbeiten muss, erhält keine zusätzliche Besoldung. Der Staatsrat kann jedoch eine Entschädigung
+zuerkennen, wenn die betreffende Tätigkeit provisorisch ist. *
 3
 
 Art. 3
@@ -70,8 +70,8 @@ Besoldungstabelle
 Die Grundbesoldung ist in der Besoldungstabelle festgelegt, welche integrierenden Bestandteil des vorliegenden Gesetzes bildet (Anhang 1). *
 1
 
-Der Staatsrat kann im Rahmen dieser Besoldungstabelle Halb-Klassen
-einführen, sofern diese Massnahme offensichtlichen strukturellen Bedürfnissen gerecht wird. *
+Der Staatsrat kann im Rahmen dieser Besoldungstabelle Halb-Klassen einführen, sofern diese Massnahme offensichtlichen strukturellen Bedürfnissen
+gerecht wird. *
 2
 
 Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
@@ -105,7 +105,8 @@ Art. 6
 Zuständigkeit für die Einreihung einer Funktion
 
 Der Staatsrat reiht die neuen und die neu zu bewertenden Funktionen auf
-Antrag der Klassifikationskommission in die zutreffenden Besoldungsklassen ein.
+Antrag der Klassifikationskommission in die zutreffenden Besoldungsklassen
+ein.
 1
 
 Art. 7
@@ -161,7 +162,8 @@ beträgt 40 Prozent. *
 1
 
 Der Staatsrat gewährt dem Angestellten alljährlich eine Erhöhung, welche
-bis zu 3 Prozent betragen kann, soweit seine Leistungen und sein Verhalten dies rechtfertigen. *
+bis zu 3 Prozent betragen kann, soweit seine Leistungen und sein Verhalten
+dies rechtfertigen. *
 2
 
 3
@@ -171,8 +173,7 @@ Der Staatsrat kann auf dem Verordnungswege vorsehen, dass diese Erhöhung erst n
 3
 
 Für den neuernannten Angestellten mit beruflicher oder anderer Erfahrung
-setzt der Staatsrat die anfängliche Erhöhung unter Berücksichtigung der
-Natur und Dauer der früheren Tätigkeit fest. *
+setzt der Staatsrat die anfängliche Erhöhung unter Berücksichtigung der Natur und Dauer der früheren Tätigkeit fest. *
 4
 
 Bei jeder Neueinreihung einer Funktion behält der Angestellte in der Regel
@@ -188,7 +189,8 @@ Art. 9
 Leistungsprämie *
 
 Der Angestellte, der das Besoldungsmaximun erreicht hat, kann aufgrund
-seiner Leistungen und seines Verhaltens (Qualifikation) in den Genuss einer Leistungsprämie gelangen. *
+seiner Leistungen und seines Verhaltens (Qualifikation) in den Genuss einer
+Leistungsprämie gelangen. *
 1
 
 Die Leistungen und das Verhalten des Angestellten werden namentlich
@@ -262,8 +264,7 @@ Art. 11
 
 Naturallohnabzüge - Dienstwohnung
 
-Abzüge für Naturalleistungen sind vom Staatsrat festgelegt. Es gelten
-hierzu grundsätzlich die Ansätze der AHV.
+Abzüge für Naturalleistungen sind vom Staatsrat festgelegt. Es gelten hierzu grundsätzlich die Ansätze der AHV.
 1
 
 Der Angestellte, dem eine Dienstwohnung überlassen wird, hat hierfür
@@ -283,11 +284,10 @@ Jede krankheitsbedingte Abwesenheit des Angestellten ist durch eine
 Krankheitsmeldung (ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen.
 1
 
-Für den Angestellten, der seit wenigstens drei Jahren im Dienste steht,
-tritt keine Kürzung der Besoldung ein, wenn die Krankheit, Samstage,
-Sonntage und Feiertage inbegriffen, höchstens zwölf Monate dauert. Nach
-Ablauf dieser Zeit wird die Besoldung um die Hälfte gekürzt und noch während drei Monaten ausgerichtet. Nach einem Jahr und drei Monaten oder
-nach dreizehneinhalb Monaten entfällt jeder Besoldungsanspruch.
+Für den Angestellten, der seit wenigstens drei Jahren im Dienste steht, tritt
+keine Kürzung der Besoldung ein, wenn die Krankheit, Samstage, Sonntage
+und Feiertage inbegriffen, höchstens zwölf Monate dauert. Nach Ablauf dieser Zeit wird die Besoldung um die Hälfte gekürzt und noch während drei
+Monaten ausgerichtet. Nach einem Jahr und drei Monaten oder nach dreizehneinhalb Monaten entfällt jeder Besoldungsanspruch.
 2
 
 5
@@ -322,15 +322,14 @@ bis er im Besitz einer Invalidenversicherungsrente ist, maximal aber während zw
 Bei Berufskrankheiten gelten die gleichen Bestimmungen wie in Absatz 1.
 
 Bei Nichtbetriebsunfall bezieht der Angestellte dieselbe Besoldung wie im
-Krankheitsfall. Ist der Angestellte obligatorisch versichert, fallen die Versicherungsleistungen an den Staat, solange dieser die Besoldung leistet.
-Für die Zeit, während welcher der Angestellte 50 Prozent seiner Besoldung
-erhält, verbleiben ihm die Leistungen der Unfallversicherung bis zur Höhe
-der vollen Besoldung. Der Bezüger von Leistungen der Militärversicherung
-oder der Invalidenversicherung gilt als obligatorisch versicherter Angestellter.
+Krankheitsfall. Ist der Angestellte obligatorisch versichert, fallen die Versicherungsleistungen an den Staat, solange dieser die Besoldung leistet. Für
+die Zeit, während welcher der Angestellte 50 Prozent seiner Besoldung erhält, verbleiben ihm die Leistungen der Unfallversicherung bis zur Höhe der
+vollen Besoldung. Der Bezüger von Leistungen der Militärversicherung oder
+der Invalidenversicherung gilt als obligatorisch versicherter Angestellter.
 3
 
-Bei groben Verschulden hat der verunfallte Angestellte, sofern er obligatorisch versichert ist, keinen Besoldungsanspruch, bezieht aber gegebenenfalls die Leistungen der Versicherung. Ist er nicht obligatorisch versichert,
-so kann der Staatsrat die in Artikel 12 vorgesehenen Leistungen kürzen.
+Bei groben Verschulden hat der verunfallte Angestellte, sofern er obligatorisch versichert ist, keinen Besoldungsanspruch, bezieht aber gegebenenfalls die Leistungen der Versicherung. Ist er nicht obligatorisch versichert, so
+kann der Staatsrat die in Artikel 12 vorgesehenen Leistungen kürzen.
 4
 
 Erleidet ein Angestellter einen Unfall, so gehen die Ansprüche desselben
@@ -340,9 +339,6 @@ auf den Staat über. Diese Bestimmungen sind ebenfalls in Krankheitsfällen
 anwendbar.
 5
 
-6
-
-172.4
 Art. 14 *
 
 Besoldung bei Mutterschaft und Adoption
@@ -352,6 +348,9 @@ sechzehn Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach der
 Niederkunft noch während mindestens sechs Monaten weitergeführt wird.
 1
 
+6
+
+172.4
 Endet das Arbeitsverhältnis auf den Zeitpunkt der Niederkunft, besteht ein
 Besoldungsanspruch von höchstens acht Wochen.
 2
@@ -369,15 +368,15 @@ Art. 15
 Besoldung bei Militär- oder Zivilschutzdienst
 
 In Friedenszeiten hat der Staat während eines obligatorischen, oder nicht
-obligatorischen Militär- oder Zivilschutzdienstes die volle Besoldung zu bezahlen, sofern der Angestellte während mehr als einem Jahr im Staatsdienst steht.
+obligatorischen Militär- oder Zivilschutzdienstes die volle Besoldung zu bezahlen, sofern der Angestellte während mehr als einem Jahr im Staatsdienst
+steht.
 1
 
 Die von der kantonalen Ausgleichskasse ausbezahlte Erwerbsausfallentschädigung fällt indessen dem Staate zu.
 2
 
 Im Falle von Militärdienst von mehr als einem Monat pro Jahr, erhält der
-Angestellte im unterjährigen Dienstverhältnis eine pro rata Besoldung. Er
-erhält indessen die Erwerbsausfallentschädigung der kantonalen Ausgleichskasse bis zur Höhe seiner vollen Besoldung.
+Angestellte im unterjährigen Dienstverhältnis eine pro rata Besoldung. Er erhält indessen die Erwerbsausfallentschädigung der kantonalen Ausgleichskasse bis zur Höhe seiner vollen Besoldung.
 3
 
 Der Angestellte ist innert fünf Tagen nach Erfüllung jedes obligatorischen
@@ -393,18 +392,14 @@ Art. 16
 
 Besoldungsabzüge
 
-Das Finanzdepartement verfügt nach Anhören des betreffenden Angestellten die gebotenen Besoldungsabzüge, sofern dieser den Vorschriften
-betreffend das Melden der Ferien, des Aussendienstes, der Krankheit oder
-des Militärdienstes nicht nachkommt.
+Das Finanzdepartement verfügt nach Anhören des betreffenden Angestellten die gebotenen Besoldungsabzüge, sofern dieser den Vorschriften betreffend das Melden der Ferien, des Aussendienstes, der Krankheit oder des
+Militärdienstes nicht nachkommt.
 1
 
 Art. 17 *
 
 …
 
-7
-
-172.4
 Art. 18
 
 Beginn und Ende des Besoldungsanspruchs
@@ -413,6 +408,9 @@ Der Anspruch auf Besoldung beginnt mit dem Tag des Dienstantritts und
 endet mit dem Tag der Auflösung des Dienstverhältnisses.
 1
 
+7
+
+172.4
 Art. 18a * Kapitalabfindung
 Der Staatsrat kann auf dem Verordnungswege die Auszahlung einer Kapitalabfindung an Angestellte bei vorzeitiger Pensionierung vorsehen.
 1
@@ -450,9 +448,6 @@ Die Familienzulagen werden durch die Spezialgesetzgebung des Bundes
 und des Kantons geregelt. *
 1
 
-8
-
-172.4
 Art. 21 *
 
 Sozialzulage für erwerbsunfähige Kinder
@@ -462,6 +457,9 @@ im Sinne von Artikel 213 Absatz 1 Buchstabe b des Bundesgesetzes vom
 14. Dezember 1990 über die direkte Bundessteuer geben.
 1
 
+8
+
+172.4
 Der Betrag dieser Zulage entspricht jener der Kinderzulage gemäss der
 kantonalen Gesetzgebung über die Familienzulagen.
 2
@@ -497,24 +495,132 @@ Angestellten, der aufgrund seiner Tätigkeit zu solchen Diensten verpflichtet
 werden kann.
 1
 
-Zulagen werden jedoch nur unter Voraussetzung gewährt, dass die besonderen Umstände wie Erschwernisse und Belastungen von vorübergehender Natur nicht in der Grundbesoldung bereits berücksichtigt sind.
+Zulagen werden jedoch nur unter Voraussetzung gewährt, dass die besonderen Umstände wie Erschwernisse und Belastungen von vorübergehender
+Natur nicht in der Grundbesoldung bereits berücksichtigt sind.
 2
 
-5 Arbeitszeit
-Art. 27 *
+5 Berufliche Vorsorge *
+Art. 26a * Berufliche Vorsorge
+Das dem vorliegenden Gesetz unterstellte Personal ist gegen die
+wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL versichert.
+1
 
-…
+Vorbehalten bleiben spezialgesetzliche Bestimmungen sowie die im Gesetz PKWAL vorgesehenen Übergangsbestimmungen.
+2
+
 9
 
 172.4
-Art. 27a * Herabsetzung des Beschäftigungsgrades
-Der Staatsrat kann auf dem Verordnungswege für den Angestellten auf
-sein Gesuch hin die Möglichkeit vorsehen, seinen Beschäftigungsgrad in
-den letzten fünf Jahren vor Erreichung der statutarischen Alterslimite um
-höchstens 20 Prozent herabzusetzen.
+Art. 26b * Massgebendes Gehalt
+Das massgebende Jahresgehalt der monatlich entlöhnten Angestellten besteht aus dem Grundgehalt, allfälligen Erfahrungsanteilen, der individuellen
+Erhöhung aufgrund der Leistung sowie der Leistungsprämie von bis zu
+höchstens 5 Prozent. Der 13. Monatslohn und allfällige Gratifikationen sind
+nicht versichert.
 1
 
-Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur Folge.
+Das massgebende Jahresgehalt der nicht monatlich entlöhnten Angestellten besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn und allfällige Gratifikationen sind nicht versichert.
+2
+
+Art. 26c * Versichertes Gehalt
+Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich eines Koordinationsbetrages.
+1
+
+Der Koordinationsbetrag entspricht 15 Prozent des massgebenden Gehaltes.
+2
+
+Das versicherte Gehalt dient als Basis für die Festlegung der Beiträge und
+Leistungen. Für die nicht monatlich entlöhnten Angestellten werden die Beiträge auf Basis des ausbezahlten Bruttogehalts abzüglich eines Koordinationsbetrages von 15 Prozent berechnet. Für letztere entspricht das versicherte Jahresgehalt der Kumulation der ausbezahlten Bruttogehälter der
+letzten 12 Monate, abzüglich des Koordinationsfaktors. Diese Bestimmung
+findet analoge Anwendung auf die variablen Bestandteile des Gehalts, mit
+Ausnahme der Leistungsprämien.
+3
+
+Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts
+angepasst.
+4
+
+Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen auf dem
+Verordnungswege.
+5
+
+Art. 26d * Referenzrentenalter
+Das Referenzrentenalter für sämtliche Angestellten entspricht dem gesetzlichen AHV-Rentenalter.
+1
+
+Für das Personal der Strafanstalten und der Kantonspolizei entspricht das
+Referenzalter dem gesetzlichen AHV-Rentenalter mit einem Vorbezug von
+zwei Jahren.
+2
+
+10
+
+172.4
+Art. 26e * Flexibles Rentenalter
+Der Staat Wallis bietet seinen Angestellten die Möglichkeit eines flexiblen
+Rentenalters zwischen 58 und 70 Jahren an.
+1
+
+Der Staatsrat kann auf dem Verordnungswege die Ausführungsbestimmungen für die Einführung des flexiblen Rentenalters festlegen.
+2
+
+Art. 26f *
+
+Beginn einer möglichen Mitgliedschaft bei der Vorsorgeeinrichtung
+
+Der Staatsrat legt in einer Verordnung fest, ab welchem Zeitpunkt das Personal frühestens bei seiner beruflichen Vorsorgeeinrichtung versichert werden kann.
+1
+
+Art. 26g * Finanzierung der Vorsorge
+Die Arbeitgeberbeiträge für die Altersvorsorge, die Risikoversicherung und
+die Deckung der administrativen Kosten der PKWAL machen insgesamt
+mindestens 13 Prozent und höchstens 15,5 Prozent der versicherbaren
+Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der Altersstruktur der Angestellten, den langfristigen Ertragsaussichten, der Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie der
+Wirtschaftslage des Staates Wallis.
+1
+
+Die Versicherten der OPK erhalten die Möglichkeit, aus mindestens drei
+verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
+1bis
+
+Für das Personal der Strafanstalten und der Kantonspolizei beträgt der in
+Absatz 1 genannte Prozentsatz mindestens 14 Prozent und höchstens 16,5
+Prozent.
+2
+
+Art. 26h * AHV-Überbrückungsrenten und ihre Finanzierung
+Für den Fall, dass der Rücktritt vor dem Referenzrentenalter angetreten
+wird, ist eine AHV-Überbrückungsrente vorgesehen.
+1
+
+11
+
+172.4
+Der maximale globale Grenzbetrag der AHV-Überbrückungsrente, der für
+den Finanzierungsanteil des Arbeitgebers im Sinne von Absatz 3 massgebend ist, entspricht bei einer Mitgliedschaftsdauer von mindestens 20 Jahren
+bei der PKWAL drei jährlichen maximalen AHV-Renten. Dies gilt für alle
+Angestellten mit Ausnahme des Personals der Strafanstalten und der
+Kantonspolizei, für welche die Grenze 5 jährlichen maximalen AHV-Renten
+entspricht.
+2
+
+Innerhalb dieser Begrenzung wird die Finanzierung der AHV-Überbrückungsrente paritätisch zu je 50 Prozent durch den Arbeitgeber und 50
+Prozent durch den Angestellten sichergestellt.
+3
+
+Art. 27 *
+
+…
+
+Art. 27a * Herabsetzung des Beschäftigungsgrades
+Der Staatsrat sieht auf dem Verordnungswege die Möglichkeit sowie die
+Bedingungen, insbesondere die maximale Dauer, vor, auf Gesuch eines
+Angestellten hin dessen Beschäftigungsgrad um höchstens 20 Prozent zu
+reduzieren, sobald dieser das flexible Rentenalter erreicht hat. Das Personal
+der Strafanstalten und der Kantonspolizei kann diese Möglichkeit um 2 Jahre vorziehen. *
+1
+
+Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung
+zur Folge.
 2
 
 Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades mindestens die Bezahlung der Arbeitgeberbeiträge an die berufliche
@@ -534,20 +640,19 @@ Arbeitsfreie Tage
 
 Neben den kantonalen Feiertagen gelten als arbeitsfreie Tage:
 
-Karfreitag, Ostermontag, 1. Mai (1/2 Tag), Pfingstmontag, 1. August, 24.
-Dezember (1/2 Tag), 26. Dezember oder der nächstfolgende Arbeitstag
-nach Weihnachten sowie der 31. Dezember (1/2 Tag).
+Karfreitag, Ostermontag, 1. Mai (1/2 Tag), Pfingstmontag, 1. August, 24. Dezember (1/2 Tag), 26. Dezember oder der nächstfolgende Arbeitstag nach
+Weihnachten sowie der 31. Dezember (1/2 Tag).
 2
+
+12
 
 Der Staatsrat erlässt Vorschriften über Sonderurlaube.
 
-Der Staatsrat kann den Angestellten bis zu vier zusätzliche arbeitsfreie
-Tage gewähren. Diese Massnahme kann mit Auswirkungen in der Besoldung verbunden werden. *
+172.4
+Der Staatsrat kann den Angestellten bis zu vier zusätzliche arbeitsfreie Tage gewähren. Diese Massnahme kann mit Auswirkungen in der Besoldung
+verbunden werden. *
 3
 
-10
-
-172.4
 7 Übergangs- und Schlussbestimmungen
 Art. 30
 
@@ -601,6 +706,15 @@ Fr. 94'379
 
 Fr. 132'131
 
+13
+
+172.4
+Klassen
+
+Minimum
+
+Maximum
+
 1b
 
 Fr. 92'528
@@ -624,14 +738,6 @@ Fr. 124'510
 Fr. 87'192
 
 Fr. 122'069
-11
-
-172.4
-Klassen
-
-Minimum
-
-Maximum
 
 2
 
@@ -771,6 +877,15 @@ Fr. 37'584
 
 Fr. 52'618
 
+14
+
+172.4
+Klassen
+
+Minimum
+
+Maximum
+
 22
 
 Fr. 35'828
@@ -795,15 +910,6 @@ Fr. 31'039
 
 Fr. 43'455
 
-12
-
-172.4
-Klassen
-
-Minimum
-
-Maximum
-
 26
 
 Fr. 29'589
@@ -813,55 +919,17 @@ Fr. 41'425
 A2 … *
 Art. A2-1 * …
 
-13
+15
 
 172.4
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 12.11.1982
-
-Inkrafttreten
-01.01.1983
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
 18.11.1988
-
-01.01.1989
-
-Art. 3 Abs. 1
-
-geändert
-
 18.11.1988
-
-01.01.1989
-
-Art. 3 Abs. 2
-
-eingefügt
-
 18.11.1988
-
-01.01.1989
-
-Art. 14
-
-totalrevidiert
-
 18.11.1988
-
-01.01.1989
-
-Art. A1-1
-
-totalrevidiert
-
 20.06.1990
 20.06.1990
 20.06.1990
@@ -882,7 +950,16 @@ totalrevidiert
 20.06.1990
 20.06.1990
 12.11.1993
+12.11.1993
+12.11.1993
+20.06.1995
 
+Inkrafttreten
+01.01.1983
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
 01.09.1990
 01.09.1990
 01.09.1990
@@ -903,7 +980,16 @@ totalrevidiert
 01.09.1990
 01.09.1990
 01.01.1994
+01.01.1994
+01.01.1994
+01.01.1999
 
+Element
+Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 14
+Art. A1-1
 Art. 2 Abs. 1
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, c)
@@ -924,7 +1010,16 @@ Art. 10
 Art. 31 Abs. 1
 Art. A1-1
 Art. 20 Abs. 1
+Art. 31
+Art. A2-1
+Art. 1 Abs. 1
 
+Änderung
+Erstfassung
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
 geändert
 geändert
 geändert
@@ -945,699 +1040,433 @@ totalrevidiert
 geändert
 totalrevidiert
 geändert
-
-12.11.1993
-
-01.01.1994
-
-Art. 31
-
 aufgehoben
-
-12.11.1993
-
-01.01.1994
-
-Art. A2-1
-
 totalrevidiert
-
-20.06.1995
-
-01.01.1999
-
-Art. 1 Abs. 1
-
 geändert
 
-20.06.1995
+20.06.1995 01.01.1999
 
-01.01.1999
+Art. 2 Abs. 1, b) geändert
 
-Art. 2 Abs. 1, b)
+20.06.1995 01.01.1996
 
-geändert
+Art. 2 Abs. 1, e) geändert
 
-20.06.1995
-
-01.01.1996
-
-Art. 2 Abs. 1, e)
-
-geändert
-
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 3 Abs. 1
 
 geändert
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 3 Abs. 3
 
 eingefügt
 
-14
+20.06.1995 01.01.1996
 
-Quelle Publikation
-RO/AGS 1982 f 65 | d
-67
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-172.4
-Beschluss
-20.06.1995
-
-Inkrafttreten
-01.01.1996
-
-Element
 Art. 4
 
-Änderung
 aufgehoben
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 7a
 
 eingefügt
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 Abs. 1
 
 geändert
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 Abs. 2
 
 geändert
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 Abs. 3
 
 geändert
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 Abs. 4
 
 geändert
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 Abs. 5
-
-geändert
-
-20.06.1995
-
-01.01.1999
-
-Art. 8 Abs. 6
-
-eingefügt
-
-20.06.1995
-
-01.01.1999
-
-Art. 9 Abs. 1
-
-geändert
-
-20.06.1995
-
-01.01.1998
-
-Art. 9 Abs. 2
-
-geändert
-
-20.06.1995
-
-01.01.1998
-
-Art. 9 Abs. 3
-
-geändert
-
-20.06.1995
-
-01.01.1999
-
-Art. 9 Abs. 4
-
-wieder in Kraft
-
-20.06.1995
-
-01.01.1999
-
-Art. 9 Abs. 5
-
-eingefügt
-
-20.06.1995
-
-01.01.1999
-
-Art. 9 Abs. 6
-
-eingefügt
-
-20.06.1995
-
-01.01.1999
-
-Art. 9a
-
-aufgehoben
-
-20.06.1995
-
-01.01.1996
-
-Art. 10 Abs. 2
-
-geändert
-
-20.06.1995
-
-01.01.1996
-
-Art. 10 Abs. 3
-
-aufgehoben
-
-20.06.1995
-
-01.01.1996
-
-Art. 18a
-
-eingefügt
-
-Quelle Publikation
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-15
-
-172.4
-Beschluss
-20.06.1995
-
-Inkrafttreten
-01.01.1996
-
-Element
-Art. 19a
-
-Änderung
-eingefügt
-
-20.06.1995
-
-01.01.1996
-
-Art. 20
-
-aufgehoben
-
-20.06.1995
-
-01.01.1996
-
-Art. 21
-
-totalrevidiert
-
-20.06.1995
-
-01.01.1996
-
-Art. 22
-
-aufgehoben
-
-20.06.1995
-
-01.01.1996
-
-Art. 23
-
-aufgehoben
-
-20.06.1995
-
-01.01.1996
-
-Art. 24
-
-aufgehoben
-
-20.06.1995
-
-01.01.1996
-
-Art. 27a
-
-eingefügt
-
-20.06.1995
-
-01.01.1996
-
-Art. 29 Abs. 3
-
-eingefügt
-
-20.06.1995
-
-01.01.1996
-
-Art. 30 Abs. 2
-
-eingefügt
-
-20.06.1995
-
-01.01.1996
-
-Art. 30a
-
-eingefügt
-
-20.06.1995
-
-01.01.1996
-
-Art. 32
-
-totalrevidiert
-
-20.06.1995
-
-01.01.1996
-
-Art. A1-1
-
-totalrevidiert
-
-20.06.1995
-
-01.01.1996
-
-Art. A2-1
-
-totalrevidiert
-
-12.10.2006
-
-01.01.2007
-
-Art. 17
-
-aufgehoben
-
-11.09.2008
-
-01.01.2009
-
-Art. 2 Abs. 1, e)
-
-geändert
-
-11.09.2008
-
-01.01.2009
-
-Art. 19a Abs. 1
-
-geändert
-
-11.09.2008
-
-01.01.2009
-
-Art. 20
-
-wieder in Kraft
-
-11.09.2008
-
-01.01.2009
-
-Art. 21
-
-totalrevidiert
-
-11.09.2008
-
-01.01.2009
-
-Titel A2
-
-aufgehoben
-
-11.09.2008
-
-01.01.2009
-
-Art. A2-1
-
-aufgehoben
-
-19.11.2010
-
-01.07.2011
-
-Art. 13 Abs. 1
 
 geändert
 
 16
 
 Quelle Publikation
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 2007 f 54, 423
-| d 54, 435
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 48/2010,
-26/2011
+RO/AGS 1982 f 65 | d 67
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+
+172.4
+Beschluss Inkrafttreten Element
+20.06.1995 01.01.1999
+Art. 8 Abs. 6
+20.06.1995 01.01.1999
+20.06.1995 01.01.1998
+20.06.1995 01.01.1998
+20.06.1995 01.01.1999
+20.06.1995 01.01.1999
+20.06.1995 01.01.1999
+20.06.1995 01.01.1999
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+20.06.1995 01.01.1996
+12.10.2006 01.01.2007
+11.09.2008
+11.09.2008
+11.09.2008
+11.09.2008
+11.09.2008
+11.09.2008
+
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Änderung
+eingefügt
+
+Quelle Publikation
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9 Abs. 1
+geändert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9 Abs. 2
+geändert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9 Abs. 3
+geändert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9 Abs. 4
+wieder in Kraft RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9 Abs. 5
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9 Abs. 6
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 9a
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 10 Abs. 2
+geändert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 10 Abs. 3
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 18a
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 19a
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 20
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 21
+totalrevidiert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 22
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 23
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 24
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 27a
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 29 Abs. 3
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 30 Abs. 2
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 30a
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 32
+totalrevidiert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. A1-1
+totalrevidiert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. A2-1
+totalrevidiert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+Art. 17
+aufgehoben
+RO/AGS 2007 f 54, 423 | d 54,
+435
+Art. 2 Abs. 1, e) geändert
+BO/Abl. 39/2008, 41/2008
+Art. 19a Abs. 1 geändert
+BO/Abl. 39/2008, 41/2008
+Art. 20
+wieder in Kraft BO/Abl. 39/2008, 41/2008
+Art. 21
+totalrevidiert
+BO/Abl. 39/2008, 41/2008
+Titel A2
+aufgehoben
+BO/Abl. 39/2008, 41/2008
+Art. A2-1
+aufgehoben
+BO/Abl. 39/2008, 41/2008
+
+17
 
 172.4
 Beschluss
 19.11.2010
+19.11.2010
+19.11.2010
+19.11.2010
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+14.12.2018
+
+18
 
 Inkrafttreten
 01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
+Art. 13 Abs. 1
 Art. 27
+Art. 28
+Art. 30 Abs. 2
+Titel 5
+Art. 26a
+Art. 26b
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
+Art. 26g
+Art. 26h
+Art. 27a Abs. 1
 
 Änderung
+geändert
 aufgehoben
-
-19.11.2010
-
-01.07.2011
-
-Art. 28
-
 aufgehoben
-
-19.11.2010
-
-01.07.2011
-
-Art. 30 Abs. 2
-
 aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 Quelle Publikation
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 48/2010,
-26/2011
-
-17
+BO/Abl. 48/2010, 26/2011
+BO/Abl. 48/2010, 26/2011
+BO/Abl. 48/2010, 26/2011
+BO/Abl. 48/2010, 26/2011
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
+RO/AGS 2019-105, 2019-106
 
 172.4
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-12.11.1982
-
-Inkrafttreten
-01.01.1983
-
-Änderung
-Erstfassung
-
 Art. 1 Abs. 1
 
-20.06.1995
-
-01.01.1999
-
+Beschluss Inkrafttreten Änderung
+12.11.1982 01.01.1983
+Erstfassung
+20.06.1995 01.01.1999
 geändert
 
 Art. 2 Abs. 1
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, b)
-
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1999
+20.06.1990 01.09.1990
+Art. 2 Abs. 1, b) 20.06.1990 01.09.1990
+Art. 2 Abs. 1, b) 20.06.1995 01.01.1999
 
 geändert
 geändert
 geändert
 
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1996
+Art. 2 Abs. 1, c) 20.06.1990 01.09.1990
+Art. 2 Abs. 1, d) 20.06.1990 01.09.1990
+Art. 2 Abs. 1, e) 20.06.1995 01.01.1996
 
 geändert
 geändert
 geändert
 
 Art. 2 Abs. 1, e)
-
-11.09.2008
-
-01.01.2009
-
-geändert
-
 Art. 2 Abs. 3
 Art. 3 Abs. 1
-
-20.06.1990
-18.11.1988
-
-01.09.1990
-01.01.1989
-
-geändert
-geändert
-
 Art. 3 Abs. 1
 
+11.09.2008
+20.06.1990
+18.11.1988
 20.06.1995
 
+01.01.2009
+01.09.1990
+01.01.1989
 01.01.1996
 
+geändert
+geändert
+geändert
 geändert
 
 Art. 3 Abs. 2
-
-18.11.1988
-
-01.01.1989
-
-eingefügt
-
 Art. 3 Abs. 3
 
-20.06.1995
+18.11.1988 01.01.1989
+20.06.1995 01.01.1996
 
-01.01.1996
-
+eingefügt
 eingefügt
 
 Art. 4
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 aufgehoben
 
@@ -1651,11 +1480,6 @@ Art. 7a
 20.06.1990
 20.06.1995
 
-01.09.1990
-01.09.1990
-01.09.1990
-01.01.1996
-
 geändert
 geändert
 geändert
@@ -1664,111 +1488,39 @@ eingefügt
 Art. 8
 Art. 8 Abs. 1
 
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1999
+20.06.1990 01.09.1990
+20.06.1995 01.01.1999
 
 totalrevidiert
 geändert
 
 Art. 8 Abs. 2
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 geändert
 
 Art. 8 Abs. 3
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 geändert
 
 Art. 8 Abs. 4
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 geändert
 
-18
-
-Quelle Publikation
-RO/AGS 1982 f 65 | d
-67
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1990 f 57 | 58
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-172.4
-Element
 Art. 8 Abs. 5
 
-Beschluss
-20.06.1995
+20.06.1995 01.01.1999
 
-Inkrafttreten
-01.01.1999
-
-Änderung
 geändert
 
 Art. 8 Abs. 6
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 eingefügt
 
@@ -1776,13 +1528,9 @@ Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 1
 
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1999
+20.06.1990 01.09.1990
+20.06.1990 01.09.1990
+20.06.1995 01.01.1999
 
 Titel geändert
 geändert
@@ -1791,11 +1539,8 @@ geändert
 Art. 9 Abs. 2
 Art. 9 Abs. 2
 
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1998
+20.06.1990 01.09.1990
+20.06.1995 01.01.1998
 
 geändert
 geändert
@@ -1803,452 +1548,321 @@ geändert
 Art. 9 Abs. 3
 Art. 9 Abs. 3
 
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1998
+20.06.1990 01.09.1990
+20.06.1995 01.01.1998
 
 geändert
 geändert
 
 Art. 9 Abs. 4
-Art. 9 Abs. 4
 
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1999
-
-aufgehoben
-wieder in Kraft
-
-Art. 9 Abs. 5
-
-20.06.1995
-
-01.01.1999
-
-eingefügt
-
-Art. 9 Abs. 6
-
-20.06.1995
-
-01.01.1999
-
-eingefügt
-
-Art. 9a
-Art. 9a
-
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1999
-
-eingefügt
-aufgehoben
-
-Art. 9b
-Art. 10
-Art. 10 Abs. 2
-
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1996
-
-eingefügt
-totalrevidiert
-geändert
-
-Art. 10 Abs. 3
-
-20.06.1995
-
-01.01.1996
+20.06.1990 01.09.1990
 
 aufgehoben
 
-Art. 13 Abs. 1
-
-19.11.2010
-
-01.07.2011
-
-geändert
-
-Art. 14
-
-18.11.1988
-
-01.01.1989
-
-totalrevidiert
-
-Art. 17
-
-12.10.2006
-
-01.01.2007
-
-aufgehoben
-
-Art. 18a
-
-20.06.1995
-
+01.09.1990
+01.09.1990
+01.09.1990
 01.01.1996
-
-eingefügt
-
-Art. 19a
-
-20.06.1995
-
-01.01.1996
-
-eingefügt
-
-Art. 19a Abs. 1
-
-11.09.2008
-
-01.01.2009
-
-geändert
 
 Quelle Publikation
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
+RO/AGS 1982 f 65 | d 67
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
 RO/AGS 1990 f 57 | 58
 RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
 RO/AGS 1990 f 57 | 58
 RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 2007 f 54, 423
-| d 54, 435
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
+RO/AGS 1990 f 57 | 58
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
 
 19
 
 172.4
 Element
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 9 Abs. 6
+Art. 9a
+Art. 9a
+Art. 9b
+Art. 10
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 13 Abs. 1
+Art. 14
+Art. 17
+Art. 18a
+Art. 19a
+Art. 19a Abs. 1
 Art. 20
-
-Beschluss
-20.06.1995
-
-Inkrafttreten
-01.01.1996
-
-Änderung
-aufgehoben
-
 Art. 20
-
-11.09.2008
-
-01.01.2009
-
-wieder in Kraft
-
 Art. 20 Abs. 1
-
-12.11.1993
-
-01.01.1994
-
-geändert
-
 Art. 21
-
-20.06.1995
-
-01.01.1996
-
-totalrevidiert
-
 Art. 21
-
-11.09.2008
-
-01.01.2009
-
-totalrevidiert
-
 Art. 22
-
-20.06.1995
-
-01.01.1996
-
-aufgehoben
-
 Art. 23
-
-20.06.1995
-
-01.01.1996
-
-aufgehoben
-
 Art. 24
-
-20.06.1995
-
-01.01.1996
-
-aufgehoben
-
+Titel 5
+Art. 26a
+Art. 26b
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
+Art. 26g
+Art. 26h
 Art. 27
-
-19.11.2010
-
-01.07.2011
-
-aufgehoben
-
 Art. 27a
-
-20.06.1995
-
-01.01.1996
-
-eingefügt
-
+Art. 27a Abs. 1
 Art. 28
-
-19.11.2010
-
-01.07.2011
-
-aufgehoben
-
 Art. 29 Abs. 3
-
-20.06.1995
-
-01.01.1996
-
-eingefügt
-
+Art. 30 Abs. 2
 Art. 30 Abs. 2
 
-20.06.1995
+20
 
-01.01.1996
-
+Beschluss Inkrafttreten Änderung
+Quelle Publikation
+20.06.1995 01.01.1999
+wieder in Kraft RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1999
 eingefügt
-
-Art. 30 Abs. 2
-
-19.11.2010
-
-01.07.2011
-
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1999
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1990 01.09.1990
+eingefügt
+RO/AGS 1990 f 57 | 58
+20.06.1995 01.01.1999
 aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1990 01.09.1990
+eingefügt
+RO/AGS 1990 f 57 | 58
+20.06.1990 01.09.1990
+totalrevidiert
+RO/AGS 1990 f 57 | 58
+20.06.1995 01.01.1996
+geändert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1996
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+19.11.2010 01.07.2011
+geändert
+BO/Abl. 48/2010, 26/2011
+18.11.1988 01.01.1989
+totalrevidiert
+RO/AGS 1988 f 107 | d 103
+12.10.2006 01.01.2007
+aufgehoben
+RO/AGS 2007 f 54, 423 | d 54,
+435
+20.06.1995 01.01.1996
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1996
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+11.09.2008 01.01.2009
+geändert
+BO/Abl. 39/2008, 41/2008
+20.06.1995 01.01.1996
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+11.09.2008 01.01.2009
+wieder in Kraft BO/Abl. 39/2008, 41/2008
+12.11.1993 01.01.1994
+geändert
+RO/AGS 1993 f 33 | d 38
+20.06.1995 01.01.1996
+totalrevidiert
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+11.09.2008 01.01.2009
+totalrevidiert
+BO/Abl. 39/2008, 41/2008
+20.06.1995 01.01.1996
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1996
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1996
+aufgehoben
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+14.12.2018 01.01.2020
+geändert
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+14.12.2018 01.01.2020
+eingefügt
+RO/AGS 2019-105, 2019-106
+19.11.2010 01.07.2011
+aufgehoben
+BO/Abl. 48/2010, 26/2011
+20.06.1995 01.01.1996
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+14.12.2018 01.01.2020
+geändert
+RO/AGS 2019-105, 2019-106
+19.11.2010 01.07.2011
+aufgehoben
+BO/Abl. 48/2010, 26/2011
+20.06.1995 01.01.1996
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+20.06.1995 01.01.1996
+eingefügt
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+19.11.2010 01.07.2011
+aufgehoben
+BO/Abl. 48/2010, 26/2011
 
+172.4
+Element
 Art. 30a
 
-20.06.1995
-
-01.01.1996
-
+Beschluss Inkrafttreten Änderung
+20.06.1995 01.01.1996
 eingefügt
 
 Art. 31
-
-12.11.1993
-
-01.01.1994
-
-aufgehoben
-
 Art. 31 Abs. 1
 Art. 32
 
-20.06.1990
-20.06.1995
+12.11.1993 01.01.1994
+20.06.1990 01.09.1990
+20.06.1995 01.01.1996
 
-01.09.1990
-01.01.1996
-
+aufgehoben
 geändert
 totalrevidiert
 
 Art. A1-1
+Art. A1-1
+Art. A1-1
 
-18.11.1988
-
-01.01.1989
+18.11.1988 01.01.1989
+20.06.1990 01.09.1990
+20.06.1995 01.01.1996
 
 totalrevidiert
-
-Art. A1-1
-Art. A1-1
-
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1996
-
 totalrevidiert
 totalrevidiert
 
 Titel A2
+Art. A2-1
+Art. A2-1
 
-11.09.2008
-
-01.01.2009
+11.09.2008 01.01.2009
+12.11.1993 01.01.1994
+20.06.1995 01.01.1996
 
 aufgehoben
-
-Art. A2-1
-
-12.11.1993
-
-01.01.1994
-
 totalrevidiert
-
-20
-
-Quelle Publikation
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1993 f 33 | d
-38
-
-172.4
-Element
-Art. A2-1
-
-Beschluss
-20.06.1995
-
-Inkrafttreten
-01.01.1996
-
-Änderung
 totalrevidiert
 
 Art. A2-1
 
-11.09.2008
-
-01.01.2009
+11.09.2008 01.01.2009
 
 aufgehoben
 
 Quelle Publikation
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+RO/AGS 1988 f 107 | d 103
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1995 f 34, 171 | d 36,
+176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
 
 21

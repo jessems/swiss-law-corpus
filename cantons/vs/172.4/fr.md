@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/97050/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Loi
 fixant le traitement des employés de l'Etat du
 Valais
-du 12.11.1982 (état 01.07.2011)
+du 12.11.1982 (état 01.01.2020)
 vu les articles 41 alinéa 1 lettre d et 42 de la Constitution cantonale;
-vu l'article 23 de la loi fixant le statut des fonctionnaires et employés de
-l'Etat du Valais (Loi sur le statut des fonctionnaires);
+vu l'article 23 de la loi fixant le statut des fonctionnaires et employés de l'Etat
+du Valais (Loi sur le statut des fonctionnaires);
 sur la proposition du Conseil d'Etat,
 ordonne:
 
@@ -27,8 +27,8 @@ Art. 1
 Champ d'application
 
 La présente loi régit, sous réserve de dispositions spéciales, le traitement
-de tous les employés titulaires de l'une des fonctions énumérées dans l'organigramme de l'administration cantonale, des établissements de l'Etat et
-du personnel administratif des tribunaux. *
+de tous les employés titulaires de l'une des fonctions énumérées dans l'organigramme de l'administration cantonale, des établissements de l'Etat et du
+personnel administratif des tribunaux. *
 1
 
 2 Traitement des employés
@@ -64,8 +64,7 @@ prorata de cet engagement.
 
 Le cumul des traitements est interdit. Il n'est pas servi de supplément à
 l'employé qui est appelé, pour une raison quelconque, à fournir une activité
-dans plusieurs services de l'administration cantonale. Demeure réservé
-l'octroi d'une indemnité à fixer par le Conseil d'Etat, si cette activité a un caractère provisoire. *
+dans plusieurs services de l'administration cantonale. Demeure réservé l'octroi d'une indemnité à fixer par le Conseil d'Etat, si cette activité a un carac tère provisoire. *
 3
 
 Art. 3
@@ -79,8 +78,9 @@ fait partie intégrante de la présente loi (annexe 1). *
 Le Conseil d'Etat peut, à l'intérieur de cette échelle, instituer des demiclasses, lorsque cette mesure répond à des besoins structurels manifestes. *
 2
 
-Si le marché du travail le demande, et la situation financière et économique du canton le permet, le Conseil d'Etat peut, par voie d'ordonnance,
-augmenter d'une manière adéquate le traitement de base jusqu'à un maximum de 5 pour cent. *
+Si le marché du travail le demande, et la situation financière et économique
+du canton le permet, le Conseil d'Etat peut, par voie d'ordonnance, augmenter d'une manière adéquate le traitement de base jusqu'à un maximum de 5
+pour cent. *
 3
 
 Art. 4 *
@@ -91,8 +91,9 @@ Art. 5
 
 Classement et nouvelle évaluation d'une fonction existante
 
-Chaque fonction est classée dans une chaîne de fonctions selon son degré de difficulté. Les modalités d'application de cette classification sont
-fixées dans un règlement d'exécution du Conseil d'Etat. *
+Chaque fonction est classée dans une chaîne de fonctions selon son degré
+de difficulté. Les modalités d'application de cette classification sont fixées
+dans un règlement d'exécution du Conseil d'Etat. *
 1
 
 La classification se détermine selon la formation et l'expérience requises,
@@ -102,17 +103,16 @@ les exigences intellectuelles, la responsabilité liée à la fonction, les exig
 Une nouvelle évaluation est établie, si les éléments déterminant le classement d'une fonction existante se modifient de façon notable. *
 3
 
-2
-
-172.4
 Art. 6
 
 Compétences pour le classement des fonctions
 
-Le Conseil d'Etat range les nouvelles fonctions ainsi que celles faisant
-l'objet d'une nouvelle évaluation, dans les classes de traitement correspondantes, sur le préavis de la commission de classification.
+Le Conseil d'Etat range les nouvelles fonctions ainsi que celles faisant l'objet d'une nouvelle évaluation, dans les classes de traitement correspondantes, sur le préavis de la commission de classification.
 1
 
+2
+
+172.4
 Art. 7
 
 Commission de classification
@@ -125,7 +125,6 @@ membres et a la composition suivante:
 a)
 b)
 c)
-
 d)
 e)
 
@@ -160,17 +159,15 @@ Art. 8 *
 
 Augmentation progressive liée à la prestation
 
-La différence entre le traitement minimal et le traitement maximal est de
-40 pour cent. *
+La différence entre le traitement minimal et le traitement maximal est de 40
+pour cent. *
 1
 
 Chaque année, le Conseil d'Etat attribue à l'employé, dans la mesure où
-ses prestations et son comportement le justifient, une augmentation pouvant aller jusqu'à 3 pour cent. *
+ses prestations et son comportement le justifient, une augmentation pouvant
+aller jusqu'à 3 pour cent. *
 2
 
-3
-
-172.4
 Par voie d'ordonnance, le Conseil d'Etat peut prévoir que cette évolution
 n'intervienne qu'après épuisement des paliers d'attente. *
 3
@@ -182,8 +179,11 @@ Lors de toute nouvelle classification, l'employé conserve en principe, les
 augmentations acquises. *
 5
 
+3
+
+172.4
 En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat
-peut appliquer au barème de l'alinéa 2 un coefficient de 0.6 à 1.4. Sauf décision contraire, le coefficient déterminant est 1. *
+peut appliquer au barème de l'alinéa 2 un coefficient de 0.6 à 1.4. Sauf déci sion contraire, le coefficient déterminant est 1. *
 6
 
 Art. 9
@@ -191,7 +191,7 @@ Art. 9
 Prime de performance *
 
 Une fois le traitement maximum atteint, l'employé peut bénéficier d'une
-prime de performance sur la base de ses prestations et de son comporte ment (qualification). *
+prime de performance sur la base de ses prestations et de son comportement (qualification). *
 1
 
 Les prestations et le comportement de l'empoyé sont évalués notamment
@@ -228,11 +228,8 @@ L'attribution de la prime de performance évaluée chaque année ne constitue pa
 
 Art. 9a *
 
-4
-
 …
 
-172.4
 Art. 9b *
 
 Droit à la prime de performance
@@ -245,6 +242,9 @@ Les modalités d'application de la prime de performance sont fixées dans
 un règlement d'exécution du Conseil d'Etat.
 2
 
+4
+
+172.4
 Art. 10 *
 1
 
@@ -252,7 +252,7 @@ Treizième salaire
 
 En sus de son traitement annuel, l'employé a droit à un treizième salaire.
 
-Ce dernier est égal au douzième du traitement annuel composé du traitement de base et de l'augmentation progressive. Il est versé au mois de décembre. *
+Ce dernier est égal au douzième du traitement annuel composé du traitement de base et de l'augmentation progressive. Il est versé au mois de dé cembre. *
 2
 
 3
@@ -267,8 +267,8 @@ Art. 11
 
 Imputation des prestations en nature - Appartement de service
 
-Les imputations des prestations en nature sont fixées par le Conseil
-d'Etat. Les normes de l'AVS sont applicables à ce sujet.
+Les imputations des prestations en nature sont fixées par le Conseil d'Etat.
+Les normes de l'AVS sont applicables à ce sujet.
 1
 
 L'employé au bénéfice d'un appartement de service s'acquitte d'une location conforme aux conditions du marché.
@@ -287,9 +287,10 @@ Les absences pour cause de maladie doivent être justifiées par une déclaratio
 1
 
 Il n'y a pas de réduction de traitement pour l'employé en activité au moins
-depuis trois ans si la maladie dure douze mois au plus, samedis, dimanches et jours fériés compris. Ce laps de temps écoulé, le traitement est
-réduit de la moitié et versé encore pendant trois mois. Dès un an et trois
-mois ou treize mois et demi, il n'est plus servi de rétribution.
+depuis trois ans si la maladie dure douze mois au plus, samedis, dimanches
+et jours fériés compris. Ce laps de temps écoulé, le traitement est réduit de
+la moitié et versé encore pendant trois mois. Dès un an et trois mois ou
+treize mois et demi, il n'est plus servi de rétribution.
 2
 
 3
@@ -297,14 +298,10 @@ mois ou treize mois et demi, il n'est plus servi de rétribution.
 Pour tous les autres cas, une indemnité inférieure est fixée comme il suit:
 
 a)
-
-la première année: rétribution totale pendant six mois;
-5
-
-172.4
 b)
 c)
 
+la première année: rétribution totale pendant six mois;
 la deuxième année: pendant huit mois;
 la troisième année: pendant douze mois.
 
@@ -312,6 +309,9 @@ Après la fin des prestations salariales prévues dans les alinéas 2 et 3, les
 dispositions correspondantes de la caisse de prévoyance sont applicables.
 4
 
+5
+
+172.4
 Art. 13
 
 Traitement versé en cas d'accident
@@ -331,15 +331,17 @@ des 50 pour cent de son traitement, les prestations de l'assurance accident
 lui sont acquises jusqu'à concurrence de son traitement intégral. Le bénéficiaire des prestations servies par l'assurance militaire ou l'assurance invalidité est considéré comme employé assuré obligatoirement.
 3
 
-En cas de faute grave de l'employé sinistré, celui-ci ne touche aucun traitement et perçoit directement les indemnités d'assurance, s'il est assuré
-obligatoirement; s'il n'est pas assuré obligatoirement, les prestations versées au titre de l'article 12 peuvent être réduites par le Conseil d'Etat.
+En cas de faute grave de l'employé sinistré, celui-ci ne touche aucun traitement et perçoit directement les indemnités d'assurance, s'il est assuré obligatoirement; s'il n'est pas assuré obligatoirement, les prestations versées au
+titre de l'article 12 peuvent être réduites par le Conseil d'Etat.
 4
 
-Quand un employé est victime d'un accident, l'Etat est subrogé d'office
-aux prétentions de celui-ci à l'encontre du tiers responsable ou de la compagnie d'assurance couvrant le risque jusqu'à concurrence des prestations
-directes (traitements, allocations diverses, etc.) ou indirectes (part d'employeur aux caisses de prévoyance, au livret d'épargne, à l'AVS, à l'AI et à
-l'APG, etc.) ainsi que les indemnités qu'il sert à l'employé durant l'incapacité
-de travail. Ces dispositions sont également applicables aux cas de maladie.
+Quand un employé est victime d'un accident, l'Etat est subrogé d'office aux
+prétentions de celui-ci à l'encontre du tiers responsable ou de la compagnie
+d'assurance couvrant le risque jusqu'à concurrence des prestations directes
+(traitements, allocations diverses, etc.) ou indirectes (part d'employeur aux
+caisses de prévoyance, au livret d'épargne, à l'AVS, à l'AI et à l'APG, etc.)
+ainsi que les indemnités qu'il sert à l'employé durant l'incapacité de travail.
+Ces dispositions sont également applicables aux cas de maladie.
 5
 
 Art. 14 *
@@ -355,9 +357,6 @@ Si les rapports de service cessent au moment de l'accouchement, le droit
 au traitement court pendant huit semaines au maximum.
 2
 
-6
-
-172.4
 Si les rapports de service cessent dans les six mois qui suivent l'accouchement, le droit au traitement sera réduit prorata temporis.
 3
 
@@ -365,38 +364,39 @@ En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité 
 Conseil d'Etat règle les dispositions d'application.
 4
 
+6
+
+172.4
 Art. 15
 
 Traitement versé en cas de service militaire et de protection civile
 
-En temps de paix, l'Etat doit le traitement entier à l'employé durant son
-absence pour l'accomplissement d'un service militaire et de protection civile
+En temps de paix, l'Etat doit le traitement entier à l'employé durant son ab sence pour l'accomplissement d'un service militaire et de protection civile
 obligatoire ou non s'il est depuis plus d'une année au service de l'Etat.
 1
 
-Les indemnités pour perte de gain servies par la Caisse cantonale de
-compensation reviennent toutefois à l'Etat.
+Les indemnités pour perte de gain servies par la Caisse cantonale de compensation reviennent toutefois à l'Etat.
 2
 
-En cas de service militaire de plus d'un mois dans l'année, et si la durée
-de l'engagement est inférieure à une année, l'employé reçoit le traitement
-au prorata de son activité. Dans ce cas, l'indemnité servie par la Caisse
-cantonale de compensation reste acquise à l'employé jusqu'à concurrence
-de son traitement entier.
+En cas de service militaire de plus d'un mois dans l'année, et si la durée de
+l'engagement est inférieure à une année, l'employé reçoit le traitement au
+prorata de son activité. Dans ce cas, l'indemnité servie par la Caisse cantonale de compensation reste acquise à l'employé jusqu'à concurrence de son
+traitement entier.
 3
 
-L'employé est tenu de remettre à l'administration des finances la carte
-d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de chaque service obligatoire ou non.
+L'employé est tenu de remettre à l'administration des finances la carte d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de
+chaque service obligatoire ou non.
 4
 
-En temps de service actif, le Conseil d'Etat édicte des prescriptions spé ciales.
+En temps de service actif, le Conseil d'Etat édicte des prescriptions spéciales.
 5
 
 Art. 16
 
 Réduction de traitement
 
-Le Département des finances opère, après audition de l'employé concerné, les réductions qui s'imposent sur le traitement des employés qui ne se
+Le Département des finances opère, après audition de l'employé concerné,
+les réductions qui s'imposent sur le traitement des employés qui ne se
 conforment pas aux dispositions en tant qu'elles concernent les avis de
 congé, de service extérieur, de maladie ou de service militaire.
 1
@@ -413,9 +413,6 @@ Le droit au traitement prend naissance le jour de l'entrée en fonctions et
 s'éteint le jour de la cessation des rapports de service.
 1
 
-7
-
-172.4
 Art. 18a * Indemnité en capital
 Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement par
 l'Etat d'une indemnité en capital aux employés qui prennent une retraite anticipée.
@@ -424,18 +421,20 @@ l'Etat d'une indemnité en capital aux employés qui prennent une retraite antic
 Le montant de cette indemnité ne pourra dépasser celui du traitement annuel assuré.
 2
 
+7
+
+172.4
 Art. 19
 
 Prestations aux survivants
 
-Lorsqu'un employé, soutien de famille, décède pendant qu'il est au service de l'Etat, le traitement est versé à sa famille pendant trois mois sous
-déduction des prestations de la Caisse de prévoyance.
+Lorsqu'un employé, soutien de famille, décède pendant qu'il est au service
+de l'Etat, le traitement est versé à sa famille pendant trois mois sous déduc tion des prestations de la Caisse de prévoyance.
 1
 
 Art. 19a * Renchérissement
-Les éléments du traitement, à l'exception des allocations sociales et des
-indemnités, sont adaptés au renchérissement une fois par an, le 1 er janvier,
-sur la base de l'indice suisse des prix à la consommation du mois de décembre précédent. *
+Les éléments du traitement, à l'exception des allocations sociales et des indemnités, sont adaptés au renchérissement une fois par an, le 1 er janvier,
+sur la base de l'indice suisse des prix à la consommation du mois de dé cembre précédent. *
 1
 
 Si la situation du ménage financier de l'Etat l'exige, le Conseil d'Etat peut
@@ -456,18 +455,15 @@ Les allocations familiales sont régies par les dispositions de la législation
 fédérale et cantonale, spéciale. *
 1
 
-8
-
-172.4
 Art. 21 *
 
 Allocation sociale pour enfant incapable d'exercer une activité
 lucrative
 
 L'employé reçoit une allocation sociale pour l'enfant âgé de plus de 20 ans
-révolus et donnant droit à la déduction pour personne nécessiteuse au
-sens de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre
-1990 sur l'impôt fédéral direct.
+révolus et donnant droit à la déduction pour personne nécessiteuse au sens
+de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur
+l'impôt fédéral direct.
 1
 
 Le montant de cette allocation correspond à celui de l'allocation pour enfant prévue par la législation cantonale sur les allocations familiales.
@@ -481,6 +477,9 @@ Art. 23 *
 
 …
 
+8
+
+172.4
 Art. 24 *
 
 …
@@ -490,18 +489,17 @@ Art. 25
 
 Frais de déplacements
 
-Les frais afférents au service extérieur d'un employé lui donnent droit à
-des indemnités de déplacements. Les modalités d'application sont fixées
-par arrêté spécial du Conseil d'Etat, les associations de personnel entendues.
+Les frais afférents au service extérieur d'un employé lui donnent droit à des
+indemnités de déplacements. Les modalités d'application sont fixées par arrêté spécial du Conseil d'Etat, les associations de personnel entendues.
 1
 
 Art. 26
 
 Autres indemnités
 
-Le Conseil d'Etat édicte les dispositions concernant le paiement des indemnités, en particulier pour les heures supplémentaires, service de nuit,
-de dimanche et de piquet, à verser aux employés qui sont tenus, de par
-leur fonction, à de telles prestations.
+Le Conseil d'Etat édicte les dispositions concernant le paiement des indemnités, en particulier pour les heures supplémentaires, service de nuit, de
+dimanche et de piquet, à verser aux employés qui sont tenus, de par leur
+fonction, à de telles prestations.
 1
 
 Les indemnités sont accordées seulement si elles ne sont pas déjà prises
@@ -509,25 +507,132 @@ en considération dans le traitement de base. Elles ne sont notamment pas
 allouées pour des tâches supplémentaires qui sont de nature temporaire.
 2
 
+5 Prévoyance professionnelle *
+Art. 26a * Prévoyance professionnelle
+Le personnel régi par la présente loi est assuré contre les conséquences
+économiques de la vieillesse, de l’invalidité et du décès auprès de CPVAL.
+1
+
+Demeurent réservées les dispositions légales spéciales ainsi que les dispositions transitoires prévues dans la loi régissant la Caisse de prévoyance
+du Canton du Valais CPVAL.
+2
+
+Art. 26b * Traitement déterminant
+Le traitement annuel déterminant des employés rémunérés au mois est représenté par le traitement de base, les parts d’expérience, les augmentations progressives liées à la prestation et la prime de performance jusqu’à
+un maximum de 5 pour cent. Le 13e salaire et les gratifications éventuelles
+ne sont pas assurés.
+1
+
 9
 
 172.4
-5 Durée du travail
+Le traitement annuel déterminant des employés non rémunérés au mois
+est représenté par le traitement brut servi. Le 13 e salaire et les gratifications
+éventuelles ne sont pas assurés.
+2
+
+Art. 26c * Traitement assuré
+Le traitement assuré est égal au traitement déterminant réduit d’un montant de coordination.
+1
+
+Le montant de coordination est égal à 15 pour cent du traitement déterminant.
+2
+
+Le traitement assuré sert de base à la détermination des cotisations et des
+prestations. Pour les employés non rémunérés au mois, les cotisations sont
+calculées sur la base du traitement brut servi diminué d’un montant de coordination de 15 pour cent. Pour ces derniers, le traitement assuré annuel correspond au cumul des traitements bruts servis au cours des 12 derniers
+mois, diminué du facteur de coordination. Cette disposition est applicable
+par analogie aux éléments variables du traitement, à l’exclusion des primes
+de performance.
+3
+
+Le traitement assuré est adapté à chaque modification du traitement déterminant.
+4
+
+5
+
+Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance.
+
+Art. 26d * Age de référence de la retraite
+L'âge de référence pour la retraite de tous les employés correspond à l’âge
+de retraite légal AVS.
+1
+
+Pour le personnel des établissements pénitentiaires et de la police cantonale, l’âge de référence correspond à l’âge de retraite légal AVS avec une
+anticipation de 2 ans.
+2
+
+Art. 26e * Age de la retraite flexible
+L’Etat du Valais donne la possibilité à ses employés d’avoir un âge flexible
+de retraite entre 58 et 70 ans.
+1
+
+Le Conseil d’Etat peut fixer par voie d’ordonnance les mesures d’accompagnement liées à l’introduction de l’âge de la retraite flexible.
+2
+
+10
+
+172.4
+Art. 26f *
+
+Début de l’affiliation possible à l’institution de prévoyance
+
+Le Conseil d’Etat détermine, par voie d’ordonnance, à partir de quand au
+plus tôt le personnel peut être assuré auprès de son institution de prévoyance professionnelle.
+1
+
+Art. 26g * Financement de la prévoyance
+Les cotisations patronales pour la prévoyance vieillesse, l’assurance risque
+et la couverture des frais administratifs de CPVAL représentent globalement
+au moins 13 pour cent et au plus 15,5 pour cent de la masse salariale assu rable. Leur montant est déterminé en fonction de la part de 57 pour cent du
+financement des cotisations à charge de l’Etat du Valais, de la structure des
+risques et de la structure des âges des employés, des perspectives de rendement à long terme, de la modification du taux d’intérêt technique et des
+taux de conversion ainsi que de la situation économique de l’Etat du Valais.
+1
+
+Les assurés de la CPO peuvent choisir au minimum entre 3 modèles
+d'épargne différents. Ils peuvent améliorer leurs bonifications de vieillesse
+grâce à des cotisations d'épargne plus élevées. Les cotisations d'épargne
+supplémentaires sont exclusivement à la charge de l'employé.
+1bis
+
+Pour le personnel des établissements pénitentiaires et de la police cantonale, le taux mentionné à l’alinéa 1 est au moins de 14 pour cent et au plus
+16,5 pour cent.
+2
+
+Art. 26h * Rentes pont AVS et leur financement
+Une rente pont AVS est prévue pour les cas où la retraite est prise avant
+l’âge de référence de la retraite.
+1
+
+La limite maximale globale de la rente pont AVS, déterminante pour la part
+de financement par l’employeur au sens de l’alinéa 3, correspond, pour une
+durée d’affiliation d’au moins 20 ans auprès de CPVAL, à 3 rentes annuelles
+maximales AVS pour tous les employés, à l’exception du personnel des établissements pénitentiaires et de la police cantonale pour lequel la limite correspond à 5 rentes annuelles maximales de l’AVS.
+2
+
+Dans cette limite, le financement de la rente pont AVS est assumé de ma nière paritaire à raison de 50 pour cent par l’employeur et de 50 pour cent
+par l’employé.
+3
+
 Art. 27 *
 
 …
 
+11
+
+172.4
 Art. 27a * Réduction d'activité
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour
-l'employé de réduire, à sa demande, son taux d'activité de 20 pour cent au
-maximum dans les cinq ans précédant l'âge de la retraite statutaire.
+Par voie d'ordonnance, le Conseil d'Etat prévoit la possibilité et les conditions, notamment la durée maximale, pour l'employé de réduire, à sa demande, son taux d'activité de 20 pour cent au maximum, dès le début de
+l’âge flexible de retraite, anticipé de deux ans pour le personnel des établissements pénitentiaires et de la police cantonale. *
 1
 
 2
 
 Cette réduction entraîne une diminution correspondante du traitement.
 
-L'Etat prend à sa charge au moins le versement des cotisations de prévoyance professionnelle de l'employeur afférentes à la part d'activité réduite, et permettant de maintenir le traitement assuré à son niveau antérieur.
+L'Etat prend à sa charge au moins le versement des cotisations de prévoyance professionnelle de l'employeur afférentes à la part d'activité réduite,
+et permettant de maintenir le traitement assuré à son niveau antérieur.
 3
 
 6 Vacances
@@ -543,30 +648,31 @@ Jours chômés
 
 Outre les jours fériés cantonaux, sont considérés comme jours fériés:
 
-Vendredi-Saint, lundi de Pâques, 1er mai (demi-journée), lundi de Pentecôte, 1er Août, veille de Noël (demi-journée), le 26 décembre ou le premier
-jour ouvrable qui suit la fête de Noël, ainsi que la veille du Nouvel-An (demijournée).
+Vendredi-Saint, lundi de Pâques, 1er mai (demi-journée), lundi de Pentecôte,
+1er Août, veille de Noël (demi-journée), le 26 décembre ou le premier jour
+ouvrable qui suit la fête de Noël, ainsi que la veille du Nouvel-An (demi-journée).
 2
 
 Le Conseil d'Etat établit les directives pour les congés spéciaux.
 
-Le Conseil d'Etat peut accorder aux employés jusqu'à quatre jours chômés supplémentaires. Cette mesure peut être assortie d'incidences salariales. *
+Le Conseil d'Etat peut accorder aux employés jusqu'à quatre jours chômés
+supplémentaires. Cette mesure peut être assortie d'incidences salariales. *
 3
 
-10
-
-172.4
 7 Dispositions transitoires et finales
 Art. 30
 
 Abrogation du droit antérieur
 
-Avec l'entrée en vigueur de la présente loi sont abrogées toutes les dispositions cantonales contraires, en particulier celles du règlement fixant le
-statut des fonctionnaires, employés et ouvriers de l'Etat du Valais du 19
-avril 1968 avec toutes ses modifications et ses dispositions d'application
-ainsi que le règlement concernant le traitement des fonctionnaires du 19
-mai 1976.
+Avec l'entrée en vigueur de la présente loi sont abrogées toutes les dispositions cantonales contraires, en particulier celles du règlement fixant le statut des fonctionnaires, employés et ouvriers de l'Etat du Valais du 19 avril
+1968 avec toutes ses modifications et ses dispositions d'application ainsi
+que le règlement concernant le traitement des fonctionnaires du 19 mai
+1976.
 1
 
+12
+
+172.4
 2
 
 …*
@@ -576,7 +682,7 @@ Art. 30a * Treizième salaire
 
 Le versement du dernier sixième du treizième salaire est suspendu.
 
-Par voie de décision, le Grand Conseil peut lever cette mesure si la situation du ménage financier de l'Etat le permet.
+Par voie de décision, le Grand Conseil peut lever cette mesure si la situa tion du ménage financier de l'Etat le permet.
 2
 
 Art. 31 *
@@ -633,15 +739,6 @@ Fr. 87'192
 
 Fr. 122'069
 
-11
-
-172.4
-Classe
-
-Minimum
-
-Maximum
-
 2
 
 Fr. 84'324
@@ -683,6 +780,15 @@ Fr. 99'880
 Fr. 68'998
 
 Fr. 96'597
+
+13
+
+172.4
+Classe
+
+Minimum
+
+Maximum
 
 9
 
@@ -804,15 +910,6 @@ Fr. 31'039
 
 Fr. 43'455
 
-12
-
-172.4
-Classe
-
-Minimum
-
-Maximum
-
 26
 
 Fr. 29'589
@@ -822,76 +919,63 @@ Fr. 41'425
 A2 … *
 Art. A2-1 * …
 
-13
+14
 
 172.4
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-12.11.1982
-
-Entrée en
-vigueur
-01.01.1983
-
+Adoption
+Entrée en vigueur Elément
+12.11.1982 01.01.1983
 Acte législatif
-
-18.11.1988
-
-01.01.1989
-
+18.11.1988 01.01.1989
 Art. 3 al. 1
 
-première
-version
+Modification
+première version
 modifié
 
-18.11.1988
-
-01.01.1989
+18.11.1988 01.01.1989
 
 Art. 3 al. 2
 
 introduit
 
-18.11.1988
-
-01.01.1989
+18.11.1988 01.01.1989
 
 Art. 14
 
-18.11.1988
+révisé totalement
 
-01.01.1989
+18.11.1988 01.01.1989
 
 Art. A1-1
 
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
+révisé totalement
 
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+20.06.1990
+12.11.1993
+12.11.1993
+12.11.1993
+20.06.1995
 
 Art. 2 al. 1
 Art. 2 al. 1, b)
@@ -902,25 +986,6 @@ Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 3
 Art. 8
-
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-20.06.1990
-
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-01.09.1990
-
 Art. 9
 Art. 9 al. 1
 Art. 9 al. 2
@@ -929,26 +994,13 @@ Art. 9 al. 4
 Art. 9a
 Art. 9b
 Art. 10
-
-20.06.1990
-20.06.1990
-
-01.09.1990
-01.09.1990
-
 Art. 31 al. 1
 Art. A1-1
-
-12.11.1993
-
-01.01.1994
-
 Art. 20 al. 1
+Art. 31
+Art. A2-1
+Art. 1 al. 1
 
-révisé
-totalement
-révisé
-totalement
 modifié
 modifié
 modifié
@@ -957,8 +1009,7 @@ modifié
 modifié
 modifié
 modifié
-révisé
-totalement
+révisé totalement
 titre modifié
 modifié
 modifié
@@ -966,618 +1017,492 @@ modifié
 abrogé
 introduit
 introduit
-révisé
-totalement
+révisé totalement
 modifié
-révisé
-totalement
+révisé totalement
 modifié
-
-RO/AGS 1982 f 65 | d
-67
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-
-12.11.1993
-
-01.01.1994
-
-Art. 31
-
 abrogé
+révisé totalement
+modifié
 
-12.11.1993
-
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
+01.09.1990
 01.01.1994
-
-Art. A2-1
-
-20.06.1995
-
+01.01.1994
+01.01.1994
 01.01.1999
 
-Art. 1 al. 1
+20.06.1995 01.01.1999
 
-révisé
-totalement
-modifié
+Art. 2 al. 1, b) modifié
 
-20.06.1995
+20.06.1995 01.01.1996
 
-01.01.1999
+Art. 2 al. 1, e) modifié
 
-Art. 2 al. 1, b)
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 2 al. 1, e)
-
-modifié
-
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 3 al. 1
 
 modifié
 
-14
-
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-172.4
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-20.06.1995
-
-Entrée en
-vigueur
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 3 al. 3
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 4
 
 abrogé
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 7a
 
 introduit
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 al. 1
 
 modifié
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 al. 2
 
 modifié
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 al. 3
 
 modifié
 
-20.06.1995
+Source publication
+RO/AGS 1982 f 65 | d 67
+RO/AGS 1988 f 107 | d
+103
+RO/AGS 1988 f 107 | d
+103
+RO/AGS 1988 f 107 | d
+103
+RO/AGS 1988 f 107 | d
+103
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
 
-01.01.1999
+15
 
+172.4
+Adoption
+Entrée en vigueur Elément
+20.06.1995 01.01.1999
 Art. 8 al. 4
 
+Modification
 modifié
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 al. 5
 
 modifié
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 al. 6
 
 introduit
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 9 al. 1
 
 modifié
 
-20.06.1995
-
-01.01.1998
+20.06.1995 01.01.1998
 
 Art. 9 al. 2
 
 modifié
 
-20.06.1995
-
-01.01.1998
+20.06.1995 01.01.1998
 
 Art. 9 al. 3
 
 modifié
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 9 al. 4
 
-remis en
-vigueur
+remis en vigueur
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 9 al. 5
 
 introduit
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 9 al. 6
 
 introduit
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 9a
 
 abrogé
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 10 al. 2
 
 modifié
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 10 al. 3
 
 abrogé
 
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-15
-
-172.4
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-20.06.1995
-
-Entrée en
-vigueur
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 18a
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 19a
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 20
 
 abrogé
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 21
 
-révisé
-totalement
+révisé totalement
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 22
 
 abrogé
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 23
 
 abrogé
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 24
 
 abrogé
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 27a
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 29 al. 3
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 30 al. 2
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 30a
 
 introduit
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. 32
 
-révisé
-totalement
+révisé totalement
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. A1-1
 
-révisé
-totalement
+révisé totalement
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 Art. A2-1
 
-révisé
-totalement
+révisé totalement
 
-12.10.2006
-
-01.01.2007
+12.10.2006 01.01.2007
 
 Art. 17
 
 abrogé
 
-11.09.2008
+11.09.2008 01.01.2009
+11.09.2008 01.01.2009
 
-01.01.2009
-
-Art. 2 al. 1, e)
-
-modifié
-
-11.09.2008
-
-01.01.2009
-
-Art. 19a al. 1
-
-modifié
-
-11.09.2008
-
-01.01.2009
-
-Art. 20
-
-11.09.2008
-
-01.01.2009
-
-Art. 21
-
-11.09.2008
-
-01.01.2009
-
-Titre A2
-
-remis en
-vigueur
-révisé
-totalement
-abrogé
-
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 2007 f 54, 423
-| d 54, 435
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
+Art. 2 al. 1, e) modifié
+Art. 19a al. 1 modifié
 
 16
 
+Source publication
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 2007 f 54, 423 | d
+54, 435
+BO/Abl. 39/2008, 41/2008
+BO/Abl. 39/2008, 41/2008
+
 172.4
-Décision
+Adoption
+11.09.2008
+11.09.2008
+11.09.2008
+11.09.2008
+19.11.2010
+19.11.2010
+19.11.2010
+19.11.2010
+14.12.2018
+
+Entrée en vigueur
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2020
 
 Elément
+Art. 20
+Art. 21
+Titre A2
+Art. A2-1
+Art. 13 al. 1
+Art. 27
+Art. 28
+Art. 30 al. 2
+Titre 5
 
 Modification
-
-Source publication
-
-11.09.2008
-
-Entrée en
-vigueur
-01.01.2009
-
-Art. A2-1
-
+remis en vigueur
+révisé totalement
 abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
 
-19.11.2010
+14.12.2018 01.01.2020
 
-01.07.2011
+Art. 26a
 
-Art. 13 al. 1
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26b
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26c
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26d
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26e
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26f
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26g
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 26h
+
+introduit
+
+14.12.2018 01.01.2020
+
+Art. 27a al. 1
 
 modifié
 
-19.11.2010
-
-01.07.2011
-
-Art. 27
-
-abrogé
-
-19.11.2010
-
-01.07.2011
-
-Art. 28
-
-abrogé
-
-19.11.2010
-
-01.07.2011
-
-Art. 30 al. 2
-
-abrogé
-
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 48/2010,
-26/2011
+Source publication
+BO/Abl. 39/2008, 41/2008
+BO/Abl. 39/2008, 41/2008
+BO/Abl. 39/2008, 41/2008
+BO/Abl. 39/2008, 41/2008
+BO/Abl. 48/2010, 26/2011
+BO/Abl. 48/2010, 26/2011
+BO/Abl. 48/2010, 26/2011
+BO/Abl. 48/2010, 26/2011
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
 
 17
 
@@ -1585,106 +1510,43 @@ BO/Abl. 48/2010,
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
+Art. 1 al. 1
 
-12.11.1982
-
-Entrée en
-vigueur
-01.01.1983
-
-Modification
-
-Source publication
-
-01.01.1999
-
-première
-version
+Adoption
+Entrée en vigueur Modification
+12.11.1982 01.01.1983
+première version
+20.06.1995 01.01.1999
 modifié
 
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1999
-
-modifié
-modifié
-modifié
-
-Art. 2 al. 1, c)
-Art. 2 al. 1, d)
-Art. 2 al. 1, e)
-
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1996
-
-modifié
-modifié
-modifié
-
-Art. 2 al. 1, e)
-
-11.09.2008
-
-01.01.2009
-
-modifié
-
+Art. 2 al. 1
+20.06.1990 01.09.1990
+Art. 2 al. 1, b) 20.06.1990 01.09.1990
+Art. 2 al. 1, b) 20.06.1995 01.01.1999
+Art. 2 al. 1, c) 20.06.1990 01.09.1990
+Art. 2 al. 1, d) 20.06.1990 01.09.1990
+Art. 2 al. 1, e) 20.06.1995 01.01.1996
+Art. 2 al. 1, e) 11.09.2008 01.01.2009
 Art. 2 al. 3
+20.06.1990 01.09.1990
+Art. 3 al. 1
+18.11.1988 01.01.1989
 Art. 3 al. 1
 
-20.06.1990
-18.11.1988
-
-01.09.1990
-01.01.1989
-
-modifié
-modifié
-
-Art. 3 al. 1
-
-20.06.1995
-
-01.01.1996
-
-modifié
+20.06.1995 01.01.1996
 
 Art. 3 al. 2
 
-18.11.1988
-
-01.01.1989
-
-introduit
+18.11.1988 01.01.1989
 
 Art. 3 al. 3
 
-20.06.1995
-
-01.01.1996
-
-introduit
+20.06.1995 01.01.1996
 
 Art. 4
 
-20.06.1995
-
-01.01.1996
-
-abrogé
+20.06.1995 01.01.1996
 
 Art. 5 al. 1
 Art. 5 al. 2
@@ -1696,644 +1558,481 @@ Art. 7a
 20.06.1990
 20.06.1995
 
-01.09.1990
-01.09.1990
-01.09.1990
-01.01.1996
-
-modifié
-modifié
-modifié
-introduit
-
 Art. 8
-
-20.06.1990
-
-01.09.1990
-
 Art. 8 al. 1
 
-20.06.1995
-
-01.01.1999
-
-révisé
-totalement
-modifié
-
-RO/AGS 1982 f 65 | d
-67
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1990 f 57 | 58
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-
-Art. 1 al. 1
-
-20.06.1995
-
-Art. 2 al. 1
-Art. 2 al. 1, b)
-Art. 2 al. 1, b)
+20.06.1990 01.09.1990
+20.06.1995 01.01.1999
 
 Art. 8 al. 2
 
-20.06.1995
-
-01.01.1999
-
-modifié
+20.06.1995 01.01.1999
 
 Art. 8 al. 3
 
-20.06.1995
-
-01.01.1999
-
-modifié
+20.06.1995 01.01.1999
 
 Art. 8 al. 4
 
-20.06.1995
-
-01.01.1999
-
-modifié
-
-18
-
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-172.4
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-20.06.1995
-
-Entrée en
-vigueur
-01.01.1999
+20.06.1995 01.01.1999
 
 Art. 8 al. 5
 
-modifié
+20.06.1995 01.01.1999
 
 Art. 8 al. 6
 
-20.06.1995
-
-01.01.1999
-
-introduit
+20.06.1995 01.01.1999
 
 Art. 9
 Art. 9 al. 1
 Art. 9 al. 1
 
-20.06.1990
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.09.1990
-01.01.1999
-
-titre modifié
-modifié
-modifié
+20.06.1990 01.09.1990
+20.06.1990 01.09.1990
+20.06.1995 01.01.1999
 
 Art. 9 al. 2
 Art. 9 al. 2
 
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1998
-
-modifié
-modifié
+20.06.1990 01.09.1990
+20.06.1995 01.01.1998
 
 Art. 9 al. 3
 Art. 9 al. 3
 
-20.06.1990
-20.06.1995
+20.06.1990 01.09.1990
+20.06.1995 01.01.1998
+
+18
 
 01.09.1990
-01.01.1998
-
-modifié
-modifié
-
-Art. 9 al. 4
-Art. 9 al. 4
-
-20.06.1990
-20.06.1995
-
 01.09.1990
-01.01.1999
+01.09.1990
+01.01.1996
 
+Source publication
+RO/AGS 1982 f 65 | d 67
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+BO/Abl. 39/2008, 41/2008
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1988 f 107 | d
+103
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+introduit
+RO/AGS 1988 f 107 | d
+103
+introduit
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
 abrogé
-remis en
-vigueur
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1990 f 57 | 58
+introduit
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+révisé totalement RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+introduit
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+titre modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+modifié
+RO/AGS 1990 f 57 | 58
+modifié
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+
+172.4
+Elément
+Art. 9 al. 4
+Art. 9 al. 4
+
+Adoption
+Entrée en vigueur Modification
+20.06.1990 01.09.1990
+abrogé
+20.06.1995 01.01.1999
+remis en vigueur
 
 Art. 9 al. 5
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 introduit
 
 Art. 9 al. 6
 
-20.06.1995
-
-01.01.1999
+20.06.1995 01.01.1999
 
 introduit
 
 Art. 9a
 Art. 9a
 
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1999
+20.06.1990 01.09.1990
+20.06.1995 01.01.1999
 
 introduit
 abrogé
 
 Art. 9b
 Art. 10
-
-20.06.1990
-20.06.1990
-
-01.09.1990
-01.09.1990
-
 Art. 10 al. 2
 
-20.06.1995
-
-01.01.1996
+20.06.1990 01.09.1990
+20.06.1990 01.09.1990
+20.06.1995 01.01.1996
 
 introduit
-révisé
-totalement
+révisé totalement
 modifié
-
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1990 f 57 | 58
-RO/AGS 1990 f 57 | 58
 
 Art. 10 al. 3
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 abrogé
 
 Art. 13 al. 1
-
-19.11.2010
-
-01.07.2011
-
-modifié
-
 Art. 14
 
-18.11.1988
+19.11.2010 01.07.2011
+18.11.1988 01.01.1989
 
-01.01.1989
+modifié
+révisé totalement
 
 Art. 17
 
-12.10.2006
+12.10.2006 01.01.2007
 
-01.01.2007
-
-révisé
-totalement
 abrogé
 
 Art. 18a
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 introduit
 
 Art. 19a
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 introduit
-
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1988 f 107 | d
-103
-RO/AGS 2007 f 54, 423
-| d 54, 435
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-
-19
-
-172.4
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-11.09.2008
-
-Entrée en
-vigueur
-01.01.2009
 
 Art. 19a al. 1
 Art. 20
 
+11.09.2008 01.01.2009
+20.06.1995 01.01.1996
+
 modifié
-
-20.06.1995
-
-01.01.1996
-
 abrogé
 
 Art. 20
-
-11.09.2008
-
-01.01.2009
-
 Art. 20 al. 1
+Art. 21
 
-12.11.1993
+11.09.2008 01.01.2009
+12.11.1993 01.01.1994
+20.06.1995 01.01.1996
 
-01.01.1994
-
-remis en
-vigueur
+remis en vigueur
 modifié
+révisé totalement
 
 Art. 21
-
-20.06.1995
-
-01.01.1996
-
-révisé
-totalement
-
-Art. 21
-
-11.09.2008
-
-01.01.2009
-
 Art. 22
 
-20.06.1995
+11.09.2008 01.01.2009
+20.06.1995 01.01.1996
 
-01.01.1996
-
-révisé
-totalement
+révisé totalement
 abrogé
 
 Art. 23
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 abrogé
 
 Art. 24
 
-20.06.1995
-
-01.01.1996
+20.06.1995 01.01.1996
 
 abrogé
 
-Art. 27
+Titre 5
 
-19.11.2010
-
-01.07.2011
-
-abrogé
-
-Art. 27a
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 28
-
-19.11.2010
-
-01.07.2011
-
-abrogé
-
-Art. 29 al. 3
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 30 al. 2
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 30 al. 2
-
-19.11.2010
-
-01.07.2011
-
-abrogé
-
-Art. 30a
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 31
-
-12.11.1993
-
-01.01.1994
-
-abrogé
-
-Art. 31 al. 1
-Art. 32
-
-20.06.1990
-20.06.1995
-
-01.09.1990
-01.01.1996
+14.12.2018 01.01.2020
 
 modifié
-révisé
-totalement
 
-Art. A1-1
+Art. 26a
 
-18.11.1988
+14.12.2018 01.01.2020
 
-01.01.1989
+introduit
 
-Art. A1-1
+Art. 26b
 
-20.06.1990
+14.12.2018 01.01.2020
 
-01.09.1990
+introduit
 
-Art. A1-1
+Art. 26c
 
-20.06.1995
+14.12.2018 01.01.2020
 
-01.01.1996
+introduit
 
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
+Art. 26d
 
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-RO/AGS 1993 f 33 | d
-38
+14.12.2018 01.01.2020
+
+introduit
+
+Art. 26e
+
+14.12.2018 01.01.2020
+
+introduit
+
+Art. 26f
+
+14.12.2018 01.01.2020
+
+introduit
+
+Art. 26g
+
+14.12.2018 01.01.2020
+
+introduit
+
+Source publication
 RO/AGS 1990 f 57 | 58
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1990 f 57 | 58
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 48/2010, 26/2011
 RO/AGS 1988 f 107 | d
 103
-RO/AGS 1990 f 57 | 58
+RO/AGS 2007 f 54, 423 | d
+54, 435
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
+RO/AGS 2019-105, 2019106
 
-20
-
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
+19
 
 172.4
 Elément
+Art. 26h
 
-Décision
+Adoption
+Entrée en vigueur Modification
+14.12.2018 01.01.2020
+introduit
 
-Modification
+Art. 27
+Art. 27a
 
-Source publication
+19.11.2010 01.07.2011
+20.06.1995 01.01.1996
 
-11.09.2008
+abrogé
+introduit
 
-Entrée en
-vigueur
-01.01.2009
+Art. 27a al. 1
+
+14.12.2018 01.01.2020
+
+modifié
+
+Art. 28
+Art. 29 al. 3
+
+19.11.2010 01.07.2011
+20.06.1995 01.01.1996
+
+abrogé
+introduit
+
+Art. 30 al. 2
+
+20.06.1995 01.01.1996
+
+introduit
+
+Art. 30 al. 2
+Art. 30a
+
+19.11.2010 01.07.2011
+20.06.1995 01.01.1996
+
+abrogé
+introduit
+
+Art. 31
+Art. 31 al. 1
+Art. 32
+
+12.11.1993 01.01.1994
+20.06.1990 01.09.1990
+20.06.1995 01.01.1996
+
+abrogé
+modifié
+révisé totalement
+
+Art. A1-1
+
+18.11.1988 01.01.1989
+
+révisé totalement
+
+Art. A1-1
+Art. A1-1
+
+20.06.1990 01.09.1990
+20.06.1995 01.01.1996
+
+révisé totalement
+révisé totalement
 
 Titre A2
 Art. A2-1
+Art. A2-1
+
+11.09.2008 01.01.2009
+12.11.1993 01.01.1994
+20.06.1995 01.01.1996
 
 abrogé
-
-12.11.1993
-
-01.01.1994
+révisé totalement
+révisé totalement
 
 Art. A2-1
 
-20.06.1995
-
-01.01.1996
-
-révisé
-totalement
-révisé
-totalement
-
-Art. A2-1
-
-11.09.2008
-
-01.01.2009
-
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1995 f 34, 171
-| d 36, 176, 1998 313 f |
-d 341
-BO/Abl. 39/2008,
-41/2008
+11.09.2008 01.01.2009
 
 abrogé
 
-21
+20
+
+Source publication
+RO/AGS 2019-105, 2019106
+BO/Abl. 48/2010, 26/2011
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 2019-105, 2019106
+BO/Abl. 48/2010, 26/2011
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 48/2010, 26/2011
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+RO/AGS 1988 f 107 | d
+103
+RO/AGS 1990 f 57 | 58
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
+RO/AGS 1993 f 33 | d 38
+RO/AGS 1995 f 34, 171 | d
+36, 176, 1998 313 f | d 341
+BO/Abl. 39/2008, 41/2008
