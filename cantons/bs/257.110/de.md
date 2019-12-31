@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2019-02-07"
-source: "https://www.lexfind.ch/tolv/12143/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/186118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,136 +15,117 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 7. Februar 2019)
+Vom 21. Dezember 2010 (Stand 1. Januar 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen
-Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober
-2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der
-Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober
-2010 2),
+gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
-
 § 1
 
 Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen
 
-Die Kantonspolizei führt das polizeiliche Ermittlungsverfahren bei
-den ihr im Anhang 1 zugewiesenen Vergehen.
+Die Kantonspolizei führt das polizeiliche Ermittlungsverfahren bei den ihr im Anhang 1 zugewiese nen Vergehen.
 2
-Alle übrigen Vergehen werden von der Staatsanwaltschaft verfolgt.
-Die Staatsanwaltschaft kann Verwaltungsbehörden mit Ermittlungsbefugnis zur Durchführung des polizeilichen Ermittlungsverfahrens
-bei Vergehen einsetzen, soweit Straftaten in deren Aufgabenbereich
-begangen werden. Aufsicht und Weisungsbefugnis verbleiben bei der
-Staatsanwaltschaft.
+Alle übrigen Vergehen werden von der Staatsanwaltschaft verfolgt. Die Staatsanwaltschaft kann Ver waltungsbehörden mit Ermittlungsbefugnis zur Durchführung des polizeilichen Ermittlungsverfahrens
+bei Vergehen einsetzen, soweit Straftaten in deren Aufgabenbereich begangen werden. Aufsicht und
+Weisungsbefugnis verbleiben bei der Staatsanwaltschaft.
 1
 
 § 2
 
 Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen
 
-Die Staatsanwaltschaft, die Kantonspolizei und die Verwaltungsbehörden mit Ermittlungsbefugnis führen das polizeiliche Ermittlungsverfahren bei den ihnen im Anhang 2 zugewiesenen Übertretungen.
+Die Staatsanwaltschaft, die Kantonspolizei und die Verwaltungsbehörden mit Ermittlungsbefugnis
+führen das polizeiliche Ermittlungsverfahren bei den ihnen im Anhang 2 zugewiesenen Übertretungen.
 2
-Übertretungen, die nicht in den Aufgabenbereich der Staatsanwaltschaft oder einer Verwaltungsbehörde mit Ermittlungsbefugnis fallen,
-werden von der Kantonspolizei verfolgt.
+Übertretungen, die nicht in den Aufgabenbereich der Staatsanwaltschaft oder einer Verwaltungsbehörde mit Ermittlungsbefugnis fallen, werden von der Kantonspolizei verfolgt.
 3
-Die Vorsteherinnen und die Vorsteher der Departemente legen in
-einem Reglement 3) fest, welche Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen.
+Die Vorsteherinnen und die Vorsteher der Departemente legen in einem Reglement 3) fest, welche
+Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen.
 1
 
-1)
-2)
-3)
-
-SR 312.0.
-SG 257.100.
-§ 2 Abs. 3: Reglement über die Zuständigkeit der Bereiche Recht, Bevölkerungsdienste und Migration sowie Rettung zur Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen vom 18. 2. 2014. Dieses Reglement kann unter http://www.jsd.bs.ch/dokumente.htm eingesehen werden.
-
-1
-
-257.110
 § 2a 4)
 
-Strafprozess / Rechtshilfe / Opferhilfe
+Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei von Jugendlichen begangenen Vergehen und Übertretungen
 
-Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei von Jugendlichen begangenen
-Vergehen und Übertretungen
-
-Die Bestimmungen zur Verfolgung von Jugendlichen gemäss
-§ 2 Abs. 2 des Gesetzes über die Einführung der Schweizerischen Jugendstrafprozessordnung bleiben vorbehalten.
+Die Bestimmungen zur Verfolgung von Jugendlichen gemäss § 2 Abs. 2 des Gesetzes über die Einführung der Schweizerischen Jugendstrafprozessordnung bleiben vorbehalten.
 2
-Kantonspolizei und Verwaltungsbehörden mit Ermittlungsbefugnis
-sind nur in den in Anhang 3 zugewiesenen oder auf Einzelverfügun gen der Jugendanwaltschaft in anderen Fällen gemäss Anhängen 1
-und 2 zur Durchführung des polizeilichen Ermittlungsverfahrens zuständig.
+Kantonspolizei und Verwaltungsbehörden mit Ermittlungsbefugnis sind nur in den in Anhang 3 zugewiesenen oder auf Einzelverfügungen der Jugendanwaltschaft in anderen Fällen gemäss Anhängen
+1 und 2 zur Durchführung des polizeilichen Ermittlungsverfahrens zuständig.
 1
 
 § 3
 
 Kompetenzen der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis
 
-Die Verwaltungsbehörden mit Ermittlungsbefugnis führen das polizeiliche Ermittlungsverfahren nach den Bestimmungen der Art. 306
-und 307 StPO.
-2
-Die Mitarbeitenden der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis haben die Kompetenz, beschuldigte Personen und Auskunftspersonen einzuvernehmen. Sie sind ausserdem
-befugt, Zeuginnen und Zeugen einzuvernehmen, sofern sie im Einzelfall über eine Ermächtigung einer Staatsanwältin oder eines Staatsanwaltes beziehungsweise einer Jugendanwältin oder eines Jugendanwaltes verfügen.
+Die Verwaltungsbehörden mit Ermittlungsbefugnis führen das polizeiliche Ermittlungsverfahren
+nach den Bestimmungen der Art. 306 und 307 StPO.
 1
+
+1)
+2)
+3)
+
+4)
+
+SR 312.0.
+SG 257.100.
+§ 2 Abs. 3: Reglement über die Zuständigkeit der Bereiche Recht, Bevölkerungsdienste und Migration sowie Rettung zur Durchführung des poli zeilichen Ermittlungsverfahrens bei Übertretungen vom 18. 2. 2014. Dieses Reglement kann unter http://www.jsd.bs.ch/dokumente.htm eingesehen werden.
+Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+
+1
+
+Ermittlungsverfahren: Verordnung
+
+257.110
+
+Die Mitarbeitenden der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis haben
+die Kompetenz, beschuldigte Personen und Auskunftspersonen einzuvernehmen. Sie sind ausserdem
+befugt, Zeuginnen und Zeugen einzuvernehmen, sofern sie im Einzelfall über eine Ermächtigung einer
+Staatsanwältin oder eines Staatsanwaltes beziehungsweise einer Jugendanwältin oder eines Jugendanwaltes verfügen.
+2
 
 § 4
 
 Zweck des polizeilichen Ermittlungsverfahrens
 
-Die Kantonspolizei und die Verwaltungsbehörden mit Ermittlungsbefugnis klären den Sachverhalt tatsächlich und rechtlich soweit ab,
-dass das Vorverfahren nach der Überweisung mit Antrag ohne weiteres mit Einstellung, Strafbefehl oder Anklage durch die Staatsanwaltschaft abgeschlossen werden kann.
+Die Kantonspolizei und die Verwaltungsbehörden mit Ermittlungsbefugnis klären den Sachverhalt
+tatsächlich und rechtlich soweit ab, dass das Vorverfahren nach der Überweisung mit Antrag ohne
+weiteres mit Einstellung, Strafbefehl oder Anklage durch die Staatsanwaltschaft abgeschlossen werden
+kann.
 2
-Ist eine Anklage oder der Erlass eines Strafbefehls zu erwarten, klären sie die persönlichen Verhältnisse der beschuldigten Person soweit
-notwendig ab.
+Ist eine Anklage oder der Erlass eines Strafbefehls zu erwarten, klären sie die persönlichen Verhältnisse der beschuldigten Person soweit notwendig ab.
 1
 
 § 5
 
 Überweisung mit Antrag
 
-Die Kantonspolizei und die Verwaltungsbehörden mit Ermittlungsbefugnis überweisen das Verfahren nach Abschluss der Ermittlungen
-an die Staatsanwaltschaft. Vorbehalten bleibt Art. 307 Abs. 4 StPO.
+Die Kantonspolizei und die Verwaltungsbehörden mit Ermittlungsbefugnis überweisen das Verfahren nach Abschluss der Ermittlungen an die Staatsanwaltschaft. Vorbehalten bleibt Art. 307 Abs. 4
+StPO.
 2
 Die Überweisung mit Antrag enthält:
 a)
 die Personalien der beschuldigten Person;
-b)
-die Angabe der Straftatbestände und der anwendbaren Gesetzesbestimmungen;
+b) die Angabe der Straftatbestände und der anwendbaren Gesetzesbestimmungen;
 c)
-die Beschreibung der vorgeworfenen Taten, namentlich Ort,
-Zeit, Art und Folgen der Tatausführung;
-d)
-die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermögenswerte;
-1
-
-4)
-
-2
-
-Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-
-Ermittlungsverfahren: Verordnung
-
-257.110
-
+die Beschreibung der vorgeworfenen Taten, namentlich Ort, Zeit, Art und Folgen der Tatausführung;
+d) die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermögenswerte;
 e)
-
-den Antrag, das Verfahren einzustellen, einen Strafbefehl zu
-erlassen oder Anklage zu erheben;
+den Antrag, das Verfahren einzustellen, einen Strafbefehl zu erlassen oder Anklage zu erhe ben;
 f)
 den allfälligen Antrag zu den Sanktionen;
-g)
-die Aufstellung über die Verfahrenskosten.
+g) die Aufstellung über die Verfahrenskosten.
+1
+
+Die Überweisung mit Antrag ist der beschuldigten Person durch die überweisende Strafverfolgungsbehörde anzukündigen.
 3
-Die Überweisung mit Antrag ist der beschuldigten Person durch die
-überweisende Strafverfolgungsbehörde anzukündigen.
 
 Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt
+wird die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember
 1997 aufgehoben.
 
-3
+2
 
 Ermittlungsverfahren: Verordnung
 
@@ -228,7 +209,7 @@ Anhang 2 257.110
 
 Ermittlungsverfahren: Verordnung
 
-Anhang 21)
+Anhang 2 1)
 Zuständigkeit für die Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen
 Erlass
 
@@ -262,6 +243,12 @@ VEP (SR 142.203)
 
 JSD, WSU
 
+AsylG (SR 142.31)
+
+116 lit. a
+
+JSD
+
 ZStV (SR 211.112.2)
 
 91
@@ -278,7 +265,7 @@ UWG (SR 241)
 
 24
 
-WSU
+JSD, WSU
 
 ZPO (SR 272)
 
@@ -326,7 +313,7 @@ NHG (SR 451)
 
 24a
 
-BVD
+JSD, BVD
 
 TSchG (SR 455)
 
@@ -362,11 +349,9 @@ Alkoholgesetz (SR 680)
 
 BVD, JSD
 
-Bundeserlasse
-AIG (SR 142.20)
+SVG (SR 741.01) und zugehörige Verordnungen (SR 741.11 ff.)
 
-SVG (SR 741.01) und zugehörige Verord- Übertretungen
-nungen (SR 741.11 ff.)
+Übertretungen
 
 BVD, JSD, GWK, EZV
 
@@ -383,13 +368,37 @@ Eisenbahngesetz 86 (EGB, SR 742.101)
 JSD, Transportunternehmungen der öffentlichen Hand
 (wie BVB und die SBB)
 
+Nationalstrassenabgabegesetz (NSAG,
+SR 741.71)
+
+14
+
+JSD
+
 PBG (SR 745.1)
 
 57 Abs. 3 und 4
 
-Transportunternehmungen der
-öffentlichen Hand (wie die
-BVB und die SBB)
+Transportunternehmungen
+der öffentlichen Hand (wie
+die BVB und die SBB)
+
+Bundeserlasse
+AIG (SR 142.20)
+
+1)
+
+Anhang in der Fassung des RRB vom 17. 12. 2019 ( in Kraft seit 1. 1. 2020).
+1
+
+Anhang 2 257.110
+
+Ermittlungsverfahren: Verordnung
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
 
 BSG (SR 747.201)
 
@@ -402,21 +411,6 @@ FMedG (SR 810.11)
 37
 
 GD
-
-1)
-
-Anhang in der Fassung des RRB vom 29. 1. 2019 ( in Kraft seit 7. 2. 2019).
-1
-
-Anhang 2 257.110
-
-Ermittlungsverfahren: Verordnung
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
 
 GUMG (SR 810.12)
 
@@ -450,7 +444,11 @@ GD
 
 BetmG (SR 812.121)
 
-19a, 19c, 21 Abs. 2 und 22
+19a,
+
+JSD, Stawa
+
+19c, 21 Abs. 2 und 22
 
 Stawa
 
@@ -468,10 +466,11 @@ JSD, GD
 
 USG (SR 814.01)
 
-61 lit. a, b, c, d, e, f, g, h, i, k, l, m
-und o
+61 Abs. 1 lit. a, b, c, d, e, f, g, h, i,
+k, l, m und o
 
-WSU, GD (§ 61 lit. d und e)
+WSU, GD (61 lit. d und e),
+JSD (61 Abs. 1 lit. a und k)
 
 Gewässerschutzgesetz (SR 814.20)
 
@@ -490,6 +489,13 @@ Epidemiengesetz (SR 818.101)
 83
 
 GD
+
+BG zum Schutz vor Passivrauchen
+(SR 818.31)
+
+5
+
+JSD, BVD
 
 BG über die Produktesicherheit
 (PrSG, SR 930.11)
@@ -583,8 +589,8 @@ BGS (SR 935.51)
 131
 
 JSD, unter Vorbehalt der
-Zuständigkeit der ESBK (Art.
-134 BGS)
+Zuständigkeit der ESBK
+(Art. 134 BGS)
 
 PsyG (SR 935.81)
 
@@ -604,17 +610,28 @@ JSD
 
 JSD
 
-Waldgesetz (SR 921.0)
-
 43
 
-WSU
+JSD, WSU, Revierförsterinnen und Revierförster, Kreisforstingenieurin oder Kreisforstingenieur, Kantonsforstingenieurin oder Kantonsforstingenieur
+
+Waldgesetz (SR 921.0)
+
+2
+
+Anhang 2 257.110
+
+Ermittlungsverfahren: Verordnung
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
 
 Fischereigesetz (SR 923.0)
 
 17
 
-WSU
+JSD, WSU
 
 BG über das Messwesen (SR 941.20)
 
@@ -627,19 +644,7 @@ BG über das Gewerbe der Reisenden
 
 14
 
-PD
-
-2
-
-Anhang 2 257.110
-
-Ermittlungsverfahren: Verordnung
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
+JSD, PD
 
 Kantonale Erlasse
 Gesetz betreffend das Aufenthaltswesen 282)
@@ -766,10 +771,6 @@ und Demonstrationen
 
 JSD
 
-40 Ordnung und Sicherheit bei Versammlungen
-
-JSD
-
 Das Gesetz betreffend das Aufenthaltswesen vom 16. 9. 1998 ist aufgehoben.
 Massgebend ist jetzt § 14 des Gesetzes über Niederlassung und Aufenthalt (NAG) vom 11. 1. 2017.
 3
@@ -777,12 +778,9 @@ Massgebend ist jetzt § 14 des Gesetzes über Niederlassung und Aufenthalt (NAG)
 Anhang 2 257.110
 
 Ermittlungsverfahren: Verordnung
+40 Ordnung und Sicherheit bei Versammlungen
 
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
+JSD
 
 41 Öffentliche Veranstaltungen
 
@@ -919,22 +917,14 @@ WSU
 
 PD
 
+74 Ganten
+
+Appellationsgericht (Verfolgung durch die Zivilgerichtsschreiberei)
 4
 
 Anhang 2 257.110
 
 Ermittlungsverfahren: Verordnung
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
-74 Ganten
-
-Appellationsgericht (Verfolgung durch die Zivilgerichtsschreiberei)
-
 75 Handel mit Wertgegenständen
 
 JSD
@@ -1070,21 +1060,9 @@ GD
 
 Friedhofordnung (SG 390.110)
 
-BVD
-
 80
 
-5
-
-Anhang 2 257.110
-
-Ermittlungsverfahren: Verordnung
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
+BVD
 
 Verordnung betreffend Messen und
 Märkte in der Stadt Basel (SG 562.320)
@@ -1111,13 +1089,24 @@ Spielcasinogesetz (SG 569.300)
 
 JSD
 
+5
+
+Anhang 2 257.110
+
+Ermittlungsverfahren: Verordnung
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
+
 Gesetz betreffend den Vollzug des Bun- 18
 desgesetzes über die baulichen Massnahmen im Zivilschutz (SG 576.200)
 
 JSD
 
 Gesetz betreffend die Erhebung einer
-Gast-taxe (SG 650.400)
+Gasttaxe (SG 650.400)
 
 15
 
@@ -1250,18 +1239,6 @@ Gemeinde Riehen
 
 Kommunale Erlasse
 
-6
-
-Anhang 2 257.110
-
-Ermittlungsverfahren: Verordnung
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
 Reglement über die Strassenreinigung in 9
 der Gemeinde Riehen (RiE 727.200)
 
@@ -1273,6 +1250,17 @@ die Ableitung von Abwassern
 (RiE 750.100)
 
 Gemeinde Riehen
+
+6
+
+Anhang 2 257.110
+
+Ermittlungsverfahren: Verordnung
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
 
 Wässerungsordnung für den Aubach und 7
 das Immenbächlein (RiE 771.200)
