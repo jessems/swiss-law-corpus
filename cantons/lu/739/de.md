@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "739"
 title: "Reklameverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/739/versions/2616/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/739/versions/3533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11369"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reklameverordnung
 
-vom 03.06.1997 (Stand 01.01.2016)
+vom 03.06.1997 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -110,7 +110,7 @@ beschliesst:
 
 ###### § 11 \* Entscheid
 
-<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^6], nach dem Weggesetz vom 23. Oktober 1990[^7] und nach dem Wasserbaugesetz vom 30. Januar 1979[^8] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^9].
+<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^6], nach dem Weggesetz vom 23. Oktober 1990[^7] und nach dem Wasserbaugesetz vom 17. Juni 2019[^8] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^9]. \*
 
 <sup>2</sup> Soweit die Bewilligungsbehörde in den ausdrücklich vorgesehenen Fällen Ausnahmen von den Vorschriften dieser Verordnung oder von den bundesrechtlichen Vorschriften bewilligen will, hat sie dies in der Bewilligung, nötigenfalls mit Bedingungen und Auflagen, ausdrücklich festzuhalten.
 
@@ -254,6 +254,7 @@ G 1997 149
 | § 8 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 10 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 216 |
 | § 11 | 23.03.2004 | 01.04.2004 | geändert | G 2004 216 |
+| § 11 Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
 | § 11 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 15 Abs. 1, d . | 10.02.2006 | 01.03.2006 | aufgehoben | G 2006 34 |
 | § 15 Abs. 2 | 10.02.2006 | 01.03.2006 | geändert | G 2006 34 |
@@ -290,6 +291,7 @@ G 1997 149
 | 01.02.2011 | 15.02.2011 | § 6 | geändert | G 2011 74 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | G 2015 346 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 2 | eingefügt | G 2015 346 |
+| 15.10.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-044 |
 
 [^1]: SR 741.01
 [^2]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
