@@ -5,137 +5,71 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/812"
 title: "Ordonnance du 21 novembre 2012 sur les normes comptables reconnues (ONCR)"
 short: "ONCR"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-812-20150101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-812-20200101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les normes comptables reconnues
-
 221.432
+
+Ordonnance<br>sur les normes comptables reconnues
 
 (ONCR)
-du 21 novembre 2012 (Etat le 1er janvier 2015)
+
+du 21 novembre 2012 (État le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 962a, al. 5, du code des obligations (CO)1,
-vu l’art. 6b, al. 1 et 2, de la loi fédérale du 8 novembre 1934 sur les banques2,
-l’art. 16, al. 2, de la loi fédérale du 24 mars 1995 sur les bourses3
-et l’art. 87 de la loi fédérale du 23 juin 2006 sur les placements collectifs4,
+
+vu l’art. 962*a*, al. 5, du code des obligations (CO)[^1], <br>vu l’art. 6*b*, al. 1 et 2, de la loi du 8 novembre 1934 sur les banques[^2], <br>vu l’art. 48 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^3], <br>vu l’art. 87 de la loi du 23 juin 2006 sur les placements collectifs[^4],[^5]
+
 arrête:
 
-Art. 1
+###### Art. 1 Normes comptables reconnues
 
-Normes comptables reconnues
+<sup>1</sup>
 
-1 Les normes comptables ci-après sont réputées reconnues pour les entreprises qui
+Les normes comptables ci-après sont réputées reconnues pour les entreprises qui doivent tenir une comptabilité et présenter des comptes conformément à l’art. 957 CO:
 
-doivent tenir une comptabilité et présenter des comptes conformément à l’art. 957
-CO:
-a.
+- a. les «*International Financial Reporting Standards* (IFRS)» de l’*International Accounting Standards Board* (IASB)[^6];
+- b. l’«*International Financial Reporting Standard for Small and Medium-sized Entities* (IFRS for SMEs)» de l’IASB;
+- c. les «Recommandations relatives à la présentation des comptes (Swiss GAAP RPC)» de la Fondation pour les recommandations relatives à la présentation des comptes[^7];
+- d. les «*United States Generally Accepted Accounting Principles* (US GAAP)» du *Financial Accounting Standards Board*[^8];
+- e. les «*International Public Sector Accounting Standards*» (IPSAS) de *l’Inter**national Public Sector Accounting Standards Board*[^9].
 
-les «International Financial Reporting Standards (IFRS)» de l’International
-Accounting Standards Board (IASB)5;
+<sup>2</sup> L’organisme qui édite la norme détermine les versions linguistiques autorisées.
 
-b.
+###### Art. 2 Prescriptions de la FINMA en matière d’établissement des comptes
 
-l’«International Financial Reporting Standard for Small and Medium-sized
-Entities (IFRS for SMEs)» de l’IASB;
+<sup>1</sup> Les prescriptions de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en matière d’établissement des comptes pour les banques et les maisons de titres (art. 25 à 42 de l’ordonnance du 30 avril 2014 sur les banques[^10]) équivalent à une norme comptable reconnue pour les banques au sens de la loi du 8 novembre 1934 sur les banques et pour les maisons de titres au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers.[^11]
 
-c.
+<sup>2</sup> Les prescriptions de la FINMA en matière de placements collectifs de capitaux (art. 91 LPCC) équivalent à une norme comptable reconnue pour les placements collectifs de capitaux au sens de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)[^12].
 
-les «Recommandations relatives à la présentation des comptes (Swiss GAAP
-RPC)» de la Fondation pour les recommandations relatives à la présentation
-des comptes6;
-
-d.
-
-les «United States Generally Accepted Accounting Principles (US GAAP)»
-du Financial Accounting Standards Board7;
-
-e.
-
-les «International Public Sector Accounting Standards» (IPSAS) de l’International Public Sector Accounting Standards Board8.
-
-2 L’organisme qui édite la norme détermine les versions linguistiques autorisées.
-
-RO 2012 6709
-1
-RS 220
-2
-RS 952.0
-3
-RS 954.1
-4
-RS 951.31
-5
-www.ifrs.org
-6
-www.fer.ch
-7
-www.fasb.org
-8
-www.ifac.org/public-sector
-
-1
-
-221.432
-Art. 2
-
-Dispositions complémentaires et d’exécution du CO
-
-Prescriptions de la FINMA en matière d’établissement des comptes
-
-1 Les prescriptions en matière d’établissement des comptes pour les banques et les
-
-négociants en valeurs mobilières (art. 25 à 42 de l’O du 30 avril 2014 sur les banques9) de l’Autorité fédérale de surveillance des marchés financiers (FINMA) équivalent à une norme comptable reconnue pour les banques conformément à la loi du
-8 novembre 1934 sur les banques et pour les négociants en valeurs mobilières
-conformément à la loi du 24 mars 1995 sur les bourses.10
-2 Les prescriptions de la FINMA en matière de placements collectifs de capitaux
-
-(art. 91 LPCC) équivalent à une norme comptable reconnue pour les placements
-collectifs de capitaux au sens de la loi fédérale du 23 juin 2006 sur les placements
-collectifs de capitaux (LPCC)11.
-Art. 3
-
-Modification du droit en vigueur
+###### Art. 3 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 4
 
-Entrée en vigueur
+###### Art. 4 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2013.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
 
-9
-10
-11
-
-2
-
-RS 952.02
-Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-RS 951.31
-
-Normes comptables reconnues. O
-
-221.432
 Annexe
+
 (art. 3)
 
-Modification du droit en vigueur
-…12
+# Modification du droit en vigueur
 
-12
+...[^13]
 
-La mod. peut être consultée au RO 2012 6709.
-
-3
-
-221.432
-
-4
-
-Dispositions complémentaires et d’exécution du CO
+[^1]: RS 220
+[^2]: RS 952.0
+[^3]: RS 954.1
+[^4]: RS 951.31
+[^5]: Nouvelle teneur selon l’annexe 1 ch. II 2 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^6]: www.ifrs.org
+[^7]: www.fer.ch
+[^8]: www.fasb.org
+[^9]: www.ifac.org/public-sector
+[^10]: RS 952.01
+[^11]: Nouvelle teneur selon l’annexe 1 ch. II 2 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^12]: RS 951.31
+[^13]: La mod. peut être consultée au RO 2012 6709.
