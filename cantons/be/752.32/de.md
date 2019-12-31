@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.32"
 title: "Wasserversorgungsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/106861/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/106862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20282"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 752.32
 
 Wasserversorgungsgesetz (WVG)
-vom 11.11.1996 (Stand 01.01.2003)
+vom 11.11.1996 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 20 und 21 des Bundesgesetzes vom 24. Januar 1991 über
@@ -103,16 +103,14 @@ Beiträge
 Beiträge an Wasserversorgungen aus dem Wasserfonds werden unter den
 Voraussetzungen gemäss Artikel 5a geleistet an
 a
-b
+b*
 c
 d
 e
 f
-g
 
 die Erstellung, Erneuerung und Erweiterung aller Wasserversorgungsanlagen, ohne die Leitungen und Hydranten in den Versorgungsgebieten,
-die Hälfte der Kosten von Transportleitungen in den Versorgungsgebieten,
-die gleichzeitig der Versorgung dienen,
+die Hälfte der Kosten für die Erstellung und Erweiterung von Transportleitungen in den Versorgungsgebieten, die gleichzeitig der Versorgung dienen,
 Studien, Konzepte und hydrogeologische Untersuchungen, soweit der
 Kanton diese nicht selbst durchführt,
 die Übernahme privater beitragsberechtigter Anlagen gemäss Buchstaben
@@ -120,45 +118,61 @@ a und b,
 den Einkauf in bestehende Wasserversorgungsanlagen,
 Vorfinanzierungen von Leistungsreserven, für die noch keine Trägerschaft
 zur Verfügung steht,
-die Beteiligung an Wasserversorgungen zur Sicherstellung nachträglicher
-Beitritte,
 
 3
 
 752.32
 
-h
+g
 
-die Ausscheidung von Grundwasser- und Quellschutzzonen und den Erwerb dinglicher Rechte.
+die Beteiligung an Wasserversorgungen zur Sicherstellung nachträglicher
+Beitritte,
+h * die Ausscheidung von Grundwasser- und Quellschutzzonen und den Erwerb dinglicher Rechte,
+i * organisatorische Massnahmen zur Gründung oder Erweiterung von regionalen Wasserversorgungen.
+2
+Unter Vorbehalt von Absatz 3 werden an die Erneuerung von Transportleitungen keine Beiträge geleistet. *
+3
 
+Wasserversorgungen mit ausserordentlich hohen Werterhaltungskosten erhalten angemessene Beiträge an die Erneuerung von Transportleitungen. Das
+Nähere regelt der Regierungsrat durch Verordnung. *
+4
+
+Beitragsgesuche sind vor Baubeginn einzureichen. Auf verspätet eingereichte
+Beitragsgesuche wird nicht eingetreten. Der Regierungsrat kann einen späteren Zeitpunkt für Beitragsgesuche vorsehen, insbesondere für Beitragsgesuche, die dringende Sanierungsarbeiten betreffen. *
 Art. 5a *
 2 Voraussetzungen
 1
 Beiträge werden ausgerichtet, wenn
-a
+a*
 
-der Beitragssatz gemäss Artikel 5b Absatz 1 mindestens 25 Prozent beträgt,
-b
-das Projekt auf einer zweckmässigen Planung beruht, dem Stand der
-Technik entspricht und wirtschaftlich ist,
-c
-die geplanten Erweiterungen oder Änderungen eigener Anlagen an Stelle
-einer Zusammenarbeit mit andern Wasserversorgungen notwendig sind,
-d
-die Mitsprache des Kantons beim Bau gewährleistet ist und
+der Beitragssatz gemäss Artikel 5b Absatz 1a die durch Verordnung bestimmte Mindesthöhe erreicht,
+b * das Projekt auf einer genehmigten Generellen Wasserversorgungsplanung beruht, dem Stand der Technik entspricht und wirtschaftlich ist,
+c * die geplante Erstellung, Erneuerung oder Erweiterung eigener Anlagen an
+Stelle einer Zusammenarbeit mit anderen Wasserversorgungen notwendig ist,
+d * die Mitsprache des Kantons bei der Projektierung und beim Bau
+gewährleistet ist und
 e
 die nötigen Fondsmittel vorhanden sind.
 2
 Unabhängig vom Mindestbeitragssatz gemäss Absatz 1 Buchstabe a werden
-Beiträge ausgerichtet an
-a
-b
+Beiträge ausgerichtet an *
+a*
+b*
+c*
+d*
 
-die generelle Wasserversorgungsplanung,
-Anlagen, die neuen oder der Erweiterung von bestehenden zwischengemeindlichen Zusammenschlüssen der Wasserversorgungen dienen,
-c
-besonders kostspielige oder für die Beurteilung des Grundwasservorkommens wichtige hydrogeologische Untersuchungen.
+die Generelle Wasserversorgungsplanung,
+Anlagen, die neuen oder der Erweiterung von bestehenden regionalen
+Wasserversorgungen dienen,
+besonders kostspielige oder für die Beurteilung des Grundwasservorkommens wichtige hydrogeologische Untersuchungen,
+Massnahmen gemäss Artikel 5 Absatz 1 Buchstabe i.
+
+752.32
+
+4
+
 3
+
 Aus dem Wasserfonds finanziert wird zudem die Mehrwertsteuer, die auf den
 Abgaben erhoben und von den Abgabepflichtigen geschuldet wird. *
 4
@@ -166,96 +180,61 @@ Abgaben erhoben und von den Abgabepflichtigen geschuldet wird. *
 Die durch die Verwaltung verursachten Kosten gehen zu Lasten des Wasserfonds.
 5
 
-Die Artikel 21 bis 27 des Staatsbeitragsgesetzes 1)vom 16. September 1992
-über die Sicherung des Beitragszweckes sind sinngemäss anwendbar.
+Die Artikel 21 bis 27 des Staatsbeitragsgesetzes vom 16. September 1992
+(StBG)1) über die Sicherung des Beitragszwecks sind sinngemäss anwendbar. *
 Art. 5b *
-3 Bemessung
 1
-Der Beitragssatz an die anrechenbaren Kosten wird in Abhängigkeit der jährlichen Werterhaltungskosten und der versorgten ständigen und nicht ständigen
-Einwohner in den einzelnen Wasserversorgungen gemäss nachfolgender Tabelle bestimmt:
-Jährliche Werterhaltungskosten pro
-Einwohner (Fr./Einwohner und Jahr)
+…*
 
-Beitragssatz in Prozent
+3 Bemessung
 
-über 100
+1a
 
-50
-
-1)
-
-BSG 641.1
-
-752.32
-
-4
-
-Jährliche Werterhaltungskosten pro
-Einwohner (Fr./Einwohner und Jahr)
-
-Beitragssatz in Prozent
-
-91 bis 100
-
-45
-
-81 bis 90
-
-40
-
-71 bis 80
-
-35
-
-61 bis 70
-
-30
-
-41 bis 60
-
-25
-
-21 bis 40
-
-20
-
-11 bis 20
-
-15
-
-bis 10
-
-10
-
+Der Beitragssatz an die anrechenbaren Kosten richtet sich nach den jährlichen Werterhaltungskosten im Verhältnis zur Anzahl der versorgten ständigen
+und nicht ständigen Einwohnerinnen und Einwohner. Er ist umso grösser, je
+höher diese Werterhaltungskosten sind. *
 2
 
 Die Werterhaltungskosten ergeben sich aus dem Beschaffungswert der gemäss der Generellen Wasserversorgungsplanung wieder zu beschaffenden
 und neu zu erstellenden Anlagen, multipliziert mit der gemittelten Erneuerungsrate.
-3
+2a
 
+Bei der Berechnung der Werterhaltungskosten gemäss Absatz 2 wird *
+
+a
+
+der Beschaffungswert der Leitungen und Hydranten in den Versorgungsgebieten nicht berücksichtigt,
+b
+der Beschaffungswert der Transportleitungen in den Versorgungsgebieten, die gleichzeitig der Versorgung dienen, nur zur Hälfte berücksichtigt.
+3
 Erstreckt sich eine Wasserversorgung über mehrere Gemeinden oder innerhalb einer Gemeinde über mehrere Ortschaften, ergibt sich der Beitragssatz
 aus dem gewogenen Mittel der einzelnen Beitragssätze und Werterhaltungskosten.
 4
 
 Ein Zuschlag von höchstens 15 Prozent zum ordentlichen Beitragssatz kann
 ausgerichtet werden
-a
-
-bei Anlagen, die im Verhältnis zu ihrer Leistungfähigkeit besonders aufwändig sind,
+a*
 b
-bei ungünstigen hydrogeologischen Verhältnissen oder anderen Standortnachteilen,
-c
-zur Förderung von gemeinsamen Anlagen mehrerer Wasserversorgungen.
-5
-Aus dem Wasserfonds können die Aufgaben gemäss Artikel 3 Buchstaben d
-bis g vollständig finanziert werden.
-6
+c*
+1)
 
-Das Nähere regelt der Regierungsrat durch Verordnung.
+bei Anlagen, die im Verhältnis zu ihrer Leistungsfähigkeit besonders aufwändig sind,
+bei ungünstigen hydrogeologischen Verhältnissen oder anderen Standortnachteilen,
+bei Anlagen, die neuen oder der Erweiterung von bestehenden regionalen
+Wasserversorgungen dienen.
+
+BSG 641.1
 
 5
 
 752.32
+
+5
+
+Aus dem Wasserfonds können die Aufgaben gemäss Artikel 3 Absatz 1 Buchstaben d bis g vollständig finanziert werden. *
+6
+
+Das Nähere regelt der Regierungsrat durch Verordnung.
 
 Art. 5c *
 4 Höchstansätze
@@ -272,6 +251,10 @@ nicht übersteigen.
 
 Beitragsgesuche nach Absatz 2 sind unter Mitwirkung der zuständigen Stelle
 der BVE von der zuständigen Stelle der Volkswirtschaftsdirektion zu behandeln.
+Art. 5d *
+5 Anwendbares Recht
+1
+Gesuche um Beiträge aus dem Wasserfonds werden nach dem Recht beurteilt, das zum Zeitpunkt der Zusicherung gilt.
 
 3 Organisation und Finanzierung der Wasserversorgungen
 Art. 6
@@ -284,29 +267,25 @@ Die Gemeinden können diese Aufgabe anderen öffentlich- oder privatrechtlichen 
 Pflichten den Gemeinden gleichgestellt.
 3
 
-Zu gemeinsamen Wasserversorgungen können sich zusammenschliessen
-
 a
+b
 
+Zu gemeinsamen Wasserversorgungen können sich zusammenschliessen
 die Gemeinden als Gemeindeverbände oder geeignete privatrechtliche
 Organisationen,
-b
 die andern Wasserversorgungen in geeigneten privatrechtlichen Organisationen.
-4
-Bei privatrechtlichen Organisationen, deren Mitgliedschaft nicht an den
-Wasserbezug gebunden ist, dürfen Private insgesamt nicht über die Stimmenmehrheit verfügen. *
-5
-
-Die Wasserversorgungen können untereinander Wasserlieferungs- oder Beteiligungsverträge abschliessen.1)
-
-1)
-
-Entspricht dem bisherigen Absatz 4
 
 752.32
 
 6
 
+4
+
+Bei privatrechtlichen Organisationen, deren Mitgliedschaft nicht an den
+Wasserbezug gebunden ist, dürfen Private insgesamt nicht über die Stimmenmehrheit verfügen. *
+5
+
+Die Wasserversorgungen können untereinander Wasserlieferungs- oder Beteiligungsverträge abschliessen.1)
 6
 
 Die Organisationsgrundlagen von Gemeindeverbänden und von privatrechtlichen Organisationen sowie die Verträge zum Erstellen und Betreiben von Anlagen regionaler Bedeutung bedürfen zu ihrer Gültigkeit der Genehmigung durch
@@ -344,20 +323,21 @@ die geschlossenen Siedlungsgebiete ausserhalb der Bauzonen.
 2
 Die Anordnung und die Dimensionierung der Anlagen tragen den Nutzungsplänen Rechnung und ermöglichen mit zumutbarem Aufwand den Anschluss
 an die Wasserversorgung.
-Art. 10
-Eigenwirtschaftlichkeit
-1
-Die Wasserversorgung, einschliesslich der Bereitstellung des Wassers für den
-Hydrantenlöschschutz, muss finanziell selbsttragend sein.
-
+1)
 2)
 
+Entspricht dem bisherigen Absatz 4
 Entspricht dem bisherigen Absatz 5
 
 7
 
 752.32
 
+Art. 10
+Eigenwirtschaftlichkeit
+1
+Die Wasserversorgung, einschliesslich der Bereitstellung des Wassers für den
+Hydrantenlöschschutz, muss finanziell selbsttragend sein.
 Art. 11
 Gebühren und Beiträge
 1
@@ -396,16 +376,16 @@ und Unterhaltsarbeiten.
 
 Die Wasserversorgungen sind nicht verpflichtet, einzelnen Wasserbezügerinnen und -bezügern grössere Brauchwassermengen abzugeben, wenn dies mit
 zusätzlichen Aufwendungen verbunden ist, die von allen übrigen Wasserbezügerinnen und -bezügern mitgetragen werden müssen.
-Art. 15
-Bezugspflicht
-1
-Besteht eine Wasserversorgung gemäss Artikel 6, müssen alle Grundeigentümerinnen und -eigentümer im Versorgungsgebiet das Trinkwasser aus deren
-Anlage beziehen. Die Bezugspflicht besteht auch für Brauchwasser, soweit dieses Trinkwasserqualität aufweisen muss.
 
 752.32
 
 8
 
+Art. 15
+Bezugspflicht
+1
+Besteht eine Wasserversorgung gemäss Artikel 6, müssen alle Grundeigentümerinnen und -eigentümer im Versorgungsgebiet das Trinkwasser aus deren
+Anlage beziehen. Die Bezugspflicht besteht auch für Brauchwasser, soweit dieses Trinkwasserqualität aufweisen muss.
 2
 
 Keine Bezugspflicht besteht bei Gebäuden, die im Zeitpunkt der Erschliessung bereits aus andern Anlagen mit Trinkwasser versorgt werden, das den
@@ -440,23 +420,21 @@ das Wasser an diese Wasserversorgungen zu kostendeckenden Leistungs- und Arbeits
 Bei konzessionspflichtigen Wassergewinnungsanlagen setzt die Konzessionsbehörde nach Rücksprache mit den Wasserlieferanten die Wasserlieferungspflicht an benachbarte Wasserversorgungen und die zugehörigen Bedingungen
 fest.
 
+9
+
+752.32
+
 6 Planung, Bau und Betrieb der Wasserversorgungsanlagen
 Art. 18
 Generelle Wasserversorgungsplanung
 1
 Den Wasserversorgungen obliegt für ihr erschliessungs- und versorgungspflichtiges Gebiet, unter Berücksichtigung der regionalen Wasserversorgungsplanungen,
 a
-b
 
 die Erstellung und periodische Überarbeitung der Generellen Wasserversorgungsplanung (GWP),
+b
 die Sicherstellung der Trinkwasserversorgung in Notlagen.
-
-9
-
-752.32
-
 2
-
 Die GWP ist bei der Aufstellung des Erschliessungsprogramms nach Baugesetz zu berücksichtigen.
 3
 
@@ -496,6 +474,11 @@ lassen.
 3
 
 Die zuständige Stelle der BVE scheidet für den vorsorglichen Schutz ungenutzter Quellen und Grundwasservorkommen Schutzareale aus.
+
+752.32
+
+10
+
 4
 
 Die genehmigten Schutzzonen und Schutzareale sind in den Zonenplänen
@@ -508,11 +491,7 @@ Art. 21
 2 Sicherung von öffentlichen Leitungen
 1
 Die Wasserversorgungen können die Durchleitungsrechte für öffentliche Leitungen durch eine Überbauungsordnung öffentlichrechtlich sichern.
-
-752.32
 2
-
-10
 
 Den öffentlichen Leitungen gleichgestellt sind
 
@@ -550,6 +529,10 @@ erstrecken, führt anstelle der Gemeinde die zuständige Stelle der BVE das Verf
 
 Gegen den Beschluss kann bei der BVE Beschwerde geführt werden.
 
+11
+
+752.32
+
 Art. 23
 Erstellung der Anlagen
 1
@@ -564,11 +547,6 @@ Art. 24
 Betrieb
 1
 Die Wasserversorgungen halten die Anlagen in betriebssicherem Zustand.
-
-11
-
-752.32
-
 2
 
 Die Wasserversorgungen erfassen ständig das Wasserdargebot und die
@@ -614,6 +592,11 @@ Beschaffung von schwerem Material nach den Bundesvorschriften.
 
 Sie erstellt den kantonalen Wasserversorgungsatlas und führt ihn periodisch
 nach.
+
+752.32
+
+12
+
 Art. 27
 Aufgaben der Wasserversorgungen
 1
@@ -627,11 +610,6 @@ Bauliche und organisatorische Massnahmen
 1
 Die Wasserversorgungen treffen für ihren Aufgabenbereich die notwendigen
 baulichen und organisatorischen Massnahmen im Sinne der Bundesvorschriften.
-
-752.32
-
-12
-
 Art. 29
 Aufgaben der Gemeinden
 1
@@ -664,6 +642,10 @@ den Bestimmungen des Koordinationsgesetzes und des Verwaltungsrechtspflegegesetz
 Für Entschädigungsansprüche aus formeller oder materieller Enteignung, die
 sich auf dieses Gesetz stützen, gilt die kantonale Gesetzgebung über die Enteignung.
 
+13
+
+752.32
+
 9 Schlussbestimmungen
 Art. 33
 Aufhebung eines Erlasses
@@ -675,14 +657,8 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-13
-
-752.32
-
-T1 Übergangsbestimmung zur Änderung vom 7.6.2001 *
-Art. T1-1 *
-1
-Gesuche um Beiträge aus dem Wasserfonds werden nach dem Recht beurteilt, das im Zeitpunkt der vollständigen Gesuchseinreichung gilt.
+T1 … *
+Art. T1-1 * …
 
 Bern, 11. November 1996
 
@@ -716,6 +692,31 @@ Beschluss
 07.06.2001
 25.03.2002
 25.03.2002
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 
 Inkrafttreten
 01.06.1997
@@ -730,6 +731,31 @@ Inkrafttreten
 01.01.2002
 01.01.2003
 01.01.2003
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -744,6 +770,31 @@ Titel T1
 Art. T1-1
 Art. 6 Abs. 1
 Art. 29 Abs. 2
+Art. 5 Abs. 1, b
+Art. 5 Abs. 1, h
+Art. 5 Abs. 1, i
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5a Abs. 1, a
+Art. 5a Abs. 1, b
+Art. 5a Abs. 1, c
+Art. 5a Abs. 1, d
+Art. 5a Abs. 2
+Art. 5a Abs. 2, a
+Art. 5a Abs. 2, b
+Art. 5a Abs. 2, c
+Art. 5a Abs. 2, d
+Art. 5a Abs. 5
+Art. 5b Abs. 1
+Art. 5b Abs. 1a
+Art. 5b Abs. 2a
+Art. 5b Abs. 4, a
+Art. 5b Abs. 4, c
+Art. 5b Abs. 5
+Art. 5d
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -758,6 +809,31 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 97-40
@@ -772,6 +848,31 @@ BAG-Fundstelle
 01-88
 02-67
 02-67
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 
 15
 
@@ -782,48 +883,126 @@ Element
 Erlass
 Art. 4
 Art. 5
+Art. 5 Abs. 1, b
+Art. 5 Abs. 1, h
+Art. 5 Abs. 1, i
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
 Art. 5a
+Art. 5a Abs. 1, a
+Art. 5a Abs. 1, b
+Art. 5a Abs. 1, c
+Art. 5a Abs. 1, d
+Art. 5a Abs. 2
+Art. 5a Abs. 2, a
+Art. 5a Abs. 2, b
+Art. 5a Abs. 2, c
+Art. 5a Abs. 2, d
 Art. 5a Abs. 3
+Art. 5a Abs. 5
 Art. 5b
+Art. 5b Abs. 1
+Art. 5b Abs. 1a
+Art. 5b Abs. 2a
+Art. 5b Abs. 4, a
+Art. 5b Abs. 4, c
+Art. 5b Abs. 5
 Art. 5c
+Art. 5d
 Art. 6 Abs. 1
 Art. 6 Abs. 4
 Art. 29 Abs. 2
 Titel T1
+Titel T1
+Art. T1-1
 Art. T1-1
 
 Beschluss
 11.11.1996
 07.06.2001
 07.06.2001
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 07.06.2001
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 07.06.2001
+11.06.2019
 07.06.2001
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 07.06.2001
+11.06.2019
 25.03.2002
 07.06.2001
 25.03.2002
 07.06.2001
+11.06.2019
 07.06.2001
+11.06.2019
 
 Inkrafttreten
 01.06.1997
 01.01.2002
 01.01.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2001
+01.01.2020
 01.01.2002
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2002
+01.01.2020
 01.01.2003
 01.01.2002
 01.01.2003
 01.01.2002
+01.01.2020
 01.01.2002
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -831,19 +1010,66 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
 97-40
 01-88
 01-88
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 01-88
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 01-88
+19-072
 01-88
+19-072
+19-072
+19-072
+19-072
+19-072
+19-072
 01-88
+19-072
 02-67
 01-88
 02-67
 01-88
+19-072
 01-88
+19-072
