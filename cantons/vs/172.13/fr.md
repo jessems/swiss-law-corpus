@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/1607/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur la prévoyance professionnelle des magistrats \*
 
-du 23.06.1999 (état 01.01.2015)
+du 23.06.1999 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -36,6 +36,40 @@ ordonne:
 <sup>2</sup> … \*
 
 <sup>3</sup> … \*
+
+###### Art. 2a \* Traitement déterminant
+
+<sup>1</sup> Le traitement annuel déterminant des magistrats rémunérés au mois est représenté par le traitement de base et les éventuelles parts d’expérience. Le 13<sup>e</sup> salaire et les gratifications éventuelles ne sont pas assurés.
+
+<sup>2</sup> Le traitement annuel déterminant des magistrats non rémunérés au mois est représenté par le traitement brut servi. Le 13<sup>e</sup> salaire et les gratifications éventuelles ne sont pas assurées.
+
+###### Art. 2b \* Traitement assuré
+
+<sup>1</sup> Le traitement assuré est égal au traitement déterminant réduit d’un montant de coordination.
+
+<sup>2</sup> Le montant de coordination est égal à 15 pour cent du traitement déterminant.
+
+<sup>3</sup> Le traitement assuré sert de base à la détermination des cotisations et des prestations. Pour les magistrats non rémunérés au mois, les cotisations sont calculées sur la base du traitement brut servi diminué d’un montant de coordination de 15 pour cent. Pour ces derniers, le traitement assuré annuel correspond au cumul des traitements bruts servis au cours des 12 derniers mois, diminué du facteur de coordination. Cette disposition est applicable par analogie aux éléments variables du traitement.
+
+<sup>4</sup> Le traitement assuré est adapté à chaque modification du traitement déterminant.
+
+<sup>5</sup> Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance.
+
+###### Art. 2c \* Age de référence de la retraite
+
+<sup>1</sup> L'âge de référence pour la retraite de tous les magistrats correspond à l’âge de retraite légal AVS.
+
+###### Art. 2d \* Age de la retraite flexible
+
+<sup>1</sup> Les magistrats ont la possibilité d’avoir un âge flexible de retraite entre 58 et 70 ans.
+
+<sup>2</sup> Au-delà de l’âge légal AVS, l’accord de l’autorité compétente est nécessaire, par analogie aux dispositions régissant le personnel de l’administration cantonale.
+
+###### Art. 2e \* Financement de la prévoyance
+
+<sup>1</sup> Les cotisations patronales pour la prévoyance vieillesse, l’assurance risque et la couverture des frais administratifs de CPVAL représentent globalement au moins 12 pour cent et au plus 14,5 pour cent de la masse salariale assurable. Leur montant est déterminé en fonction de la part de 57 pour cent du financement des cotisations à charge de l’Etat du Valais, de la structure des risques et de la structure des âges des assurés, des perspectives de rendement à long terme, de la modification du taux d’intérêt technique et des taux de conversion ainsi que de la situation économique de l’Etat du Valais.
+
+<sup>2</sup> Les assurés de la CPO peuvent choisir au minimum entre 3 modèles d'épargne différents. Ils peuvent améliorer leurs bonifications de vieillesse grâce à des cotisations d'épargne plus élevées. Les cotisations d'épargne supplémentaires sont exclusivement à la charge de l'employé.
 
 ###### Art. 3 \* Conseillers d'Etat a) Généralités et droit transitoire
 
@@ -170,6 +204,11 @@ RCV RO/AGS 1999 f 385 | d 391
 | 12.06.2014 | 01.01.2015 | Art. T1-1 | introduit | BO/Abl. 27/2014, 51/2014 |
 | 12.06.2014 | 01.01.2015 | Titre A1 | introduit | BO/Abl. 27/2014, 51/2014 |
 | 12.06.2014 | 01.01.2015 | Art. A1-1 | introduit | BO/Abl. 27/2014, 51/2014 |
+| 14.12.2018 | 01.01.2020 | Art. 2a | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2b | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2c | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2d | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2e | introduit | RO/AGS 2019-105, 2019-106 |
 
 # Tableau des modifications par disposition
 
@@ -182,6 +221,11 @@ RCV RO/AGS 1999 f 385 | d 391
 | Art. 2 al. 2 | 12.06.2014 | 01.01.2015 | abrogé | BO/Abl. 27/2014, 51/2014 |
 | Art. 2 al. 3 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 38/2010, 52/2010 |
 | Art. 2 al. 3 | 12.06.2014 | 01.01.2015 | abrogé | BO/Abl. 27/2014, 51/2014 |
+| Art. 2a | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 2b | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 2c | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 2d | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 2e | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
 | Art. 3 | 12.06.2014 | 01.01.2015 | révisé totalement | BO/Abl. 27/2014, 51/2014 |
 | Art. 3 al. 3 | 12.06.2014 | 01.01.2015 | abrogé | BO/Abl. 27/2014, 51/2014 |
 | Art. 3 al. 4 | 12.06.2014 | 01.01.2015 | abrogé | BO/Abl. 27/2014, 51/2014 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/1607/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die berufliche Vorsorge der Magistraten \*
 
-vom 23.06.1999 (Stand 01.01.2015)
+vom 23.06.1999 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -36,6 +36,40 @@ verordnet:
 <sup>2</sup> … \*
 
 <sup>3</sup> … \*
+
+###### Art. 2a \* Massgebendes Gehalt
+
+<sup>1</sup> Das massgebende Jahresgehalt der monatlich entlöhnten Magistraten besteht aus dem Grundgehalt und den allfälligen Erfahrungsanteilen. Der 13. Monatslohn und allfällige Gratifikationen sind nicht versichert.
+
+<sup>2</sup> Das massgebende Jahresgehalt der nicht monatlich entlöhnten Magistraten besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn und allfällige Gratifikationen sind nicht versichert.
+
+###### Art. 2b \* Versichertes Gehalt
+
+<sup>1</sup> Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich eines Koordinationsbetrages.
+
+<sup>2</sup> Der Koordinationsbetrag entspricht 15 Prozent des massgebenden Gehaltes.
+
+<sup>3</sup> Das versicherte Gehalt dient als Basis für die Festlegung der Beiträge und Leistungen. Für die nicht monatlich entlöhnten Magistraten werden die Beiträge auf Basis des ausbezahlten Bruttogehalts abzüglich eines Koordinationsbetrages von 15 Prozent berechnet. Für letztere entspricht das versicherte Jahresgehalt der Kumulation der ausbezahlten Bruttogehälter der letzten 12 Monate, abzüglich des Koordinationsfaktors. Diese Bestimmung findet analoge Anwendung auf die variablen Bestandteile des Gehalts.
+
+<sup>4</sup> Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts angepasst.
+
+<sup>5</sup> Der Staatsrat erlässt mittels Verordnung die notwendigen Ausführungsbestimmungen.
+
+###### Art. 2c \* Referenzrentenalter
+
+<sup>1</sup> Das Referenzrentenalter für sämtliche Magistraten entspricht dem gesetzlichen AHV-Rentenalter.
+
+###### Art. 2d \* Flexibles Rentenalter
+
+<sup>1</sup> Die Magistraten verfügen über die Möglichkeit eines flexiblen Rentenalters zwischen 58 und 70 Jahren.
+
+<sup>2</sup> Nach Eintritt des gesetzlichen AHV-Rentenalters ist, in analoger Anwendung der Bestimmungen zum Personal der Kantonsverwaltung, die Zustimmung der zuständigen Behörde erforderlich.
+
+###### Art. 2e \* Finanzierung der Vorsorge
+
+<sup>1</sup> Die Arbeitgeberbeiträge für die Altersvorsorge, die Risikoversicherung und die Deckung der administrativen Kosten der PKWAL machen insgesamt mindestens 12 Prozent und höchstens 14,5 Prozent der versicherbaren Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der Altersstruktur der Versicherten, den langfristigen Ertragsaussichten, der Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie der Wirtschaftslage des Staates Wallis.
+
+<sup>2</sup> Die Versicherten der OPK erhalten die Möglichkeit, aus mindestens drei verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
 
 ###### Art. 3 \* Staatsräte a) Allgemeines und Übergangsbestimmungen
 
@@ -170,6 +204,11 @@ CSW RO/AGS 1999 f 385 | d 391
 | 12.06.2014 | 01.01.2015 | Art. T1-1 | eingefügt | BO/Abl. 27/2014, 51/2014 |
 | 12.06.2014 | 01.01.2015 | Titel A1 | eingefügt | BO/Abl. 27/2014, 51/2014 |
 | 12.06.2014 | 01.01.2015 | Art. A1-1 | eingefügt | BO/Abl. 27/2014, 51/2014 |
+| 14.12.2018 | 01.01.2020 | Art. 2a | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2b | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2c | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2d | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 2e | eingefügt | RO/AGS 2019-105, 2019-106 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,6 +221,11 @@ CSW RO/AGS 1999 f 385 | d 391
 | Art. 2 Abs. 2 | 12.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 27/2014, 51/2014 |
 | Art. 2 Abs. 3 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 38/2010, 52/2010 |
 | Art. 2 Abs. 3 | 12.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 27/2014, 51/2014 |
+| Art. 2a | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 2b | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 2c | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 2d | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 2e | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
 | Art. 3 | 12.06.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 27/2014, 51/2014 |
 | Art. 3 Abs. 3 | 12.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 27/2014, 51/2014 |
 | Art. 3 Abs. 4 | 12.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 27/2014, 51/2014 |
