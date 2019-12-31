@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/131167/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/131171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2019)
+vom 24.10.2007 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
@@ -177,8 +177,8 @@ Busswil bei Melchnau, Dürrenroth (bis spätestens 31.12.2009), Eriswil, Farnern
 Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp,
 Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach,
 Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen,
-Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg,
-Wynau, Wyssachen. *
+Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau,
+Wyssachen. *
 Art. A1-3 * Regionale Verkehrskonferenz Emmental (RVK 3) / Regionalkonferenz Emmental
 1
 Gemeinden der RVK 3 / Regionalkonferenz Emmental:
@@ -231,15 +231,16 @@ Bremgarten bei Bern, Brenzikofen (spätestens ab 1.1.2010) 4), Clavaleyres,
 Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (spätestens ab 1.1.2010) 5), Gerzensee, Grosshöchstetten (spätestens ab 1.1.2010) 6), Guggisberg, Gurbrü, Häutligen (spätestens ab
 1.1.2010)7), Herbligen (spätestens ab 1.1.2010)8), Hindelbank (bis spätestens
 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried
-(bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010) 9), Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010) 10), Laupen,
-Linden (spätestens ab 1.1.2010)11), Lohnstorf (spätestens ab 1.1.2010) 12),
-Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010)13), Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei
-Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010) 14), Niedermuhlern,
-Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 15), Oberhünigen (spätestens ab 1.1.2010)16), Oberthal (spätestens ab 1.1.2010)17), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen,
+(bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010)9), Krauchthal (bis spätestens 31.12.2009),
+Kriechenwil, Landiswil (spätestens ab 1.1.2010)10), Laupen, Linden (spätestens
+ab 1.1.2010)11), Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010) 12),
+Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri
+bei Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010) 13), Niedermuhlern, Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 14), Oberhünigen (spätestens ab 1.1.2010)15), Oberthal (spätestens ab 1.1.2010) 16), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen,
 Rüeggisberg, Rümligen, Rüschegg, Schüpfen (bis spätestens 31.12.2009),
-Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE),
-Walkringen (spätestens ab 1.1.2010)18), Wichtrach, Wiggiswil, Wileroltigen,
-Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 19), Zollikofen, Zuzwil
+Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald
+(BE), Walkringen (spätestens ab 1.1.2010) 17), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 18), Zollikofen,
+Zuzwil (BE). *
+
 1)
 
 bisher: RVK Emmental
@@ -263,7 +264,7 @@ bisher: RVK Emmental
 11)
 bisher: RVK Emmental
 12)
-bisher RVKOberland West
+bisher: RVK Emmental
 13)
 bisher: RVK Emmental
 14)
@@ -276,21 +277,21 @@ bisher: RVK Emmental
 bisher: RVK Emmental
 18)
 bisher: RVK Emmental
-19)
-bisher: RVK Emmental
 2)
 
 7
 
 762.413
 
-(BE). *
 Art. A1-5 * Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
 1
 Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West:
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni,
 Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
-Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Lohnstorf (bis spätestens 31.12.2009), Noflen (bis spätestens 31.12.2009), Oberhofen am Thunersee, Oberlangenegg, Oberwil im Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg.
+Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im
+Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Seftigen,
+Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE),
+Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
 Art. A1-6 * Regionale Verkehrskonferenz Oberland Ost (RVK 6) / Regionalkonferenz Oberland Ost
 1
 Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost:
@@ -333,6 +334,9 @@ Beschluss
 16.11.2016
 22.11.2017
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
 
 Inkrafttreten
 01.01.2008
@@ -358,6 +362,9 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -383,9 +390,15 @@ Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-4 Abs. 1
+Art. A1-5 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -433,6 +446,9 @@ BAG-Fundstelle
 16-082
 17-063
 18-101
+19-068
+19-068
+19-068
 
 9
 
@@ -450,6 +466,7 @@ Art. A1-2
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1
 Art. A1-3
 Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
@@ -461,7 +478,9 @@ Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1
 Art. A1-5
+Art. A1-5 Abs. 1
 Art. A1-6
 
 Beschluss
@@ -475,6 +494,7 @@ Beschluss
 15.10.2008
 11.11.2009
 28.10.2015
+06.11.2019
 06.11.2013
 15.10.2008
 28.10.2015
@@ -486,7 +506,9 @@ Beschluss
 16.11.2016
 22.11.2017
 28.11.2018
+06.11.2019
 06.11.2013
+06.11.2019
 06.11.2013
 
 Inkrafttreten
@@ -500,6 +522,7 @@ Inkrafttreten
 01.01.2009
 01.01.2010
 01.01.2016
+01.01.2020
 01.01.2014
 01.01.2010
 01.01.2016
@@ -511,11 +534,16 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -550,6 +578,7 @@ BAG-Fundstelle
 08-115
 09-142
 15-89
+19-068
 13-98
 08-115
 15-89
@@ -561,5 +590,7 @@ BAG-Fundstelle
 16-082
 17-063
 18-101
+19-068
 13-98
+19-068
 13-98
