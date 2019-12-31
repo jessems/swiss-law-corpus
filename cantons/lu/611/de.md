@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/51959/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/51960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ Nr. 611
 Verordnung
 über den Finanzausgleich
 (FAV)
-vom 3. Dezember 2002 (Stand 1. Januar 2019)
+vom 3. Dezember 2002 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
-1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 20021,
+1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 17a Absatz 2, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002 1,
 auf Antrag des Finanzdepartementes, *
 beschliesst:
 
@@ -56,15 +56,14 @@ Nr. 611
 § 2
 
 Wirkungsbericht
-Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet.
-Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner
-Gemeinden ist bei der Erarbeitung miteinzubeziehen. *
+Spätestens im Jahr 2024 wird dem Kantonsrat Bericht erstattet. Danach wird alle sechs
+Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen. *
 1
 
 2
 
 Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs
-ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
+ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Sechsjahresperiode. *
 3
 
 Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die Entwicklung der kommunalen und regionalen Disparitäten im Kanton.
@@ -78,9 +77,8 @@ Bei der Berechnung des Ressourcenpotenzials werden die Nettovermögenserträge g
 
 2
 
-Das Finanzdepartement überprüft die richtige Verbuchung der für die Berechnung des
-Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese
-nach Rücksprache mit der Gemeinde ausgeführt. *
+Das Departementssekretariat des Finanzdepartementes überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind
+Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt. *
 3
 
 Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. *
@@ -114,20 +112,16 @@ Berechnung und Verteilung
 Für die Berechnung des topografischen Lastenausgleichs werden die Bevölkerungszahl
 (mittlere Wohnbevölkerung) gemäss Verordnung über die Bevölkerungsstatistik vom
 22. November 20113, die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet)
-gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft, die Länge der Güter- und Gemeindestrassen und die Länge der Fliessgewässer
-nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt.
+gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft und die Länge der Güter- und Gemeindestrassen nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt. *
 1
 
 2
 
 Die für den topografischen Lastenausgleich zur Verfügung stehenden Mittel werden
 ausgerichtet:
-a.
-zu 50 Prozent für die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet),
-b.
-zu 40 Prozent für die Güter- und Gemeindestrassen,
-c.
-zu 10 Prozent für die Fliessgewässer ohne Seen.
+a. * zu 55 Prozent für die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet),
+b. * zu 45 Prozent für die Güter- und Gemeindestrassen.
+c. * …
 3
 Die landwirtschaftlich genutzte Fläche nach Absatz 2a wird nach den Erschwerniszonen gemäss landwirtschaftlichem Produktionskataster des Bundesamtes für Landwirtschaft wie folgt gewichtet:
 a.
@@ -178,10 +172,7 @@ pro Einwohner und dem kantonalen Mittel, multipliziert mit der Bevölkerungszahl
 Gemeinde.
 5
 
-Für Fliessgewässer nach Absatz 2c werden Beiträge an Gemeinden ausgerichtet, deren
-Fliessgewässerlänge pro Einwohner das kantonale Mittel um mehr als 50 Prozent übersteigt. Die Anteile der einzelnen Gemeinden am Gesamtbetrag nach Absatz 2c bemessen
-sich nach der positiven Differenz zwischen der Fliessgewässerlänge pro Einwohner und
-150 Prozent des kantonalen Mittels, multipliziert mit der Bevölkerungszahl.
+…*
 
 3.2 Soziodemografischer Lastenausgleich
 § 6
@@ -204,16 +195,11 @@ positiven Differenz zwischen der mit dem Index der Schülerintensität gewichtet
 der ungewichteten Bevölkerungszahl. *
 4
 
-Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 100 Prozent
-übersteigt und deren Ressourcenindex höchstens 100 Prozent beträgt.
+Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 110 Prozent
+übersteigt. *
 5
 
-Den anspruchsberechtigten Gemeinden mit einem Ressourcenindex zwischen 90 und
-100 Prozent werden die Beiträge im Bildungslastenausgleich linear um 0 bis 100 Prozent gekürzt.
-
-Nr. 611
-
-5
+…*
 
 § 7*
 
@@ -223,6 +209,10 @@ Betrag wird zu einem Drittel an jene Gemeinden entrichtet, deren Anteil der Wohn
 hat, das kantonale Mittel übersteigt, und zu zwei Dritteln an jene Gemeinden, deren Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat, das kantonale Mittel
 übersteigt.
 1
+
+Nr. 611
+
+5
 
 2
 
@@ -240,8 +230,8 @@ nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichteten B
 
 Lasten aus der Infrastruktur
 Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird an
-Gemeinden ausgerichtet, die eine hohe Arbeitsplatzdichte oder eine hohe Bebauungsdichte haben. Trifft beides zu, werden der Gemeinde beide Beträge ausgerichtet. Drei
-Viertel des für den Infrastrukturlastenausgleich zur Verfügung stehenden Betrages werden für den Ausgleichsbeitrag Arbeitsplatzdichte, ein Viertel wird für den Ausgleichsbeitrag Bebauungsdichte verwendet. *
+Gemeinden ausgerichtet, die eine hohe Arbeitsplatzdichte oder eine hohe Bebauungsdichte haben. Trifft beides zu, werden der Gemeinde beide Beträge ausgerichtet. 30 Prozent des für den Infrastrukturlastenausgleich zur Verfügung stehenden Betrages werden
+für den Ausgleichsbeitrag Arbeitsplatzdichte, 70 Prozent für den Ausgleichsbeitrag Bebauungsdichte verwendet. *
 1
 
 2
@@ -259,10 +249,6 @@ Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der 
 Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 100 Punkten übersteigen. Die Anteile der einzelnen Gemeinden nach Absatz 1 bemessen sich
 nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichteten Bevölkerungszahl und der ungewichteten Bevölkerungszahl. *
 
-6
-
-Nr. 611
-
 3.3 Finanzierung des Lastenausgleichs
 § 9
 
@@ -270,6 +256,10 @@ Teuerungsbedingte Anpassung
 Für die teuerungsbedingte Anpassung der Mittel für den topografischen und den soziodemografischen Lastenausgleich nach § 11 des Gesetzes gilt jeweils der Stand des
 Landesindexes der Konsumentenpreise vom November des zweiten Jahres vor dem Bezugsjahr verglichen mit jenem vom November des dritten Jahres vor dem Bezugsjahr.
 1
+
+6
+
+Nr. 611
 
 4 Besondere Beiträge *
 4.1 Fonds
@@ -299,10 +289,6 @@ Dauer wirksam und nachhaltig gestärkt werden. In der Regel soll an eine Gemeind
 einmal ein Sonderbeitrag ausgerichtet werden.
 1
 
-Nr. 611
-
-7
-
 § 13 *
 
 Beiträge an Gemeindefusionen
@@ -321,6 +307,11 @@ der Bevölkerung und die voraussichtlichen Projektkosten zu enthalten. Die anrec
 
 Die anrechenbaren Kosten eines beitragsberechtigten Projekts nach § 13e des Gesetzes
 sind auf den effektiven Zusatzaufwand begrenzt.
+
+Nr. 611
+
+7
+
 3
 
 Anrechenbar sind die direkten Kosten, die den Gemeinden durch die Planung und die
@@ -357,10 +348,6 @@ i.
 Änderung dieser Verordnung durch den Regierungsrat.
 1
 
-8
-
-Nr. 611
-
 § 15
 1
 2
@@ -377,6 +364,10 @@ insbesondere auch jene, die an den Disparitätenabbau bezahlt, angemessen berüc
 
 Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 
+8
+
+Nr. 611
+
 5a ... *
 5a.1 ... *
 § 16 *
@@ -387,6 +378,24 @@ Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 § 17 *
 
 …
+
+5b Festsetzung der jährlichen
+Finanzausgleichsleistungen *
+§ 17a *
+
+Nachträgliche Korrektur
+Die Finanzausgleichsleistungen werden nachträglich korrigiert, wenn der Fehler bei einer Gemeinde mehr als 5 Franken pro Einwohner oder Einwohnerin und im Total mindestens 10 000 Franken entspricht (Erheblichkeitsgrenze).
+1
+
+2
+
+Die Finanzausgleichsleistungen werden auf den nächstmöglichen Zeitpunkt korrigiert.
+Nötigenfalls kann die Korrektur auf mehrere Jahre erstreckt werden.
+3
+
+Die Korrektur erfolgt, indem für jede Gemeinde die Finanzausgleichsleistung mit den
+korrekten Daten neu berechnet und die Differenz zur verfügten Leistung festgestellt
+wird. Die Differenz wird mit der nächsten jährlichen Finanzausgleichsleistung verrechnet.
 
 6 Besitzstandwahrung bei Gemeindefusionen *
 § 18 *
@@ -399,6 +408,8 @@ Differenzbetrag wird der fusionierten Gemeinde als voller Besitzstand nach § 23
 2
 
 Der volle Besitzstandbetrag bleibt während der Dauer der Besitzstandwahrung unverändert. *
+
+Nr. 611
 3
 
 …*
@@ -414,8 +425,6 @@ Der volle Besitzstandbetrag bleibt während der Dauer der Besitzstandwahrung unv
 6
 
 …*
-
-Nr. 611
 
 7 Inkrafttreten
 § 19
@@ -434,22 +443,34 @@ Nr. 611
 Element
 Erlass
 Ingress
+Ingress
 §1
 § 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
 § 3 Abs. 1
+§ 3 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
 § 3 Abs. 3
 §4
 §5
+§ 5 Abs. 1
+§ 5 Abs. 2, a.
+§ 5 Abs. 2, b.
+§ 5 Abs. 2, c.
+§ 5 Abs. 5
 § 6 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 3
+§ 6 Abs. 4
+§ 6 Abs. 5
 §7
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 2, b.
@@ -472,46 +493,47 @@ Titel 5a.1
 § 16
 Titel 5a.2
 § 17
+Titel 5b
+§ 17a
 Titel 6
 § 18
 § 18 Abs. 1
 § 18 Abs. 2
 § 18 Abs. 3
 § 18 Abs. 4
-§ 18 Abs. 5
-§ 18 Abs. 6
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 3
-Anhang 3
-Anhang 4
-Anhang 4
-Anhang 5
-Anhang 5
-Anhang 6
-Anhang 6
 
 Beschlussdatum
 03.12.2002
 23.05.2014
+28.05.2019
 06.12.2011
 24.11.2015
 23.05.2014
 24.11.2015
 27.11.2018
 20.11.2007
+28.05.2019
+28.05.2019
 07.02.2012
 07.04.2014
+28.05.2019
 06.12.2011
 24.11.2015
 07.02.2012
 07.02.2012
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
 07.02.2012
 10.06.2003
 07.02.2012
+28.05.2019
+28.05.2019
 07.02.2012
 07.02.2012
+28.05.2019
 07.02.2012
 06.11.2018
 18.03.2008
@@ -533,46 +555,47 @@ Beschlussdatum
 07.02.2012
 07.02.2012
 07.02.2012
+28.05.2019
+28.05.2019
 07.02.2012
 07.02.2012
 06.11.2018
 06.11.2018
 06.11.2018
 06.11.2018
-06.11.2018
-06.11.2018
-07.02.2012
-07.02.2012
-06.11.2018
-07.02.2012
-06.11.2018
-07.02.2012
-06.11.2018
-07.02.2012
-06.11.2018
-07.02.2012
-07.04.2014
 
 Inkrafttreten
 01.01.2003
 01.06.2014
+01.01.2020
 01.01.2012
 01.01.2016
 01.06.2014
 01.01.2016
 01.01.2019
 01.12.2007
+01.01.2020
+01.01.2020
 01.01.2013
 01.07.2014
+01.01.2020
 01.01.2012
 01.01.2016
 01.01.2013
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2013
 01.01.2003
 01.01.2013
+01.01.2020
+01.01.2020
 01.01.2013
 01.01.2013
+01.01.2020
 01.01.2013
 01.12.2018
 01.01.2009
@@ -594,25 +617,14 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2020
+01.01.2020
 01.01.2013
 01.01.2013
 01.12.2018
 01.12.2018
 01.12.2018
 01.12.2018
-01.12.2018
-01.12.2018
-01.01.2013
-01.01.2013
-01.12.2018
-01.01.2013
-01.12.2018
-01.01.2013
-01.12.2018
-01.01.2013
-01.12.2018
-01.01.2013
-01.07.2014
 
 Änderung
 Erstfassung
@@ -621,80 +633,93 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
 
 Fundstelle G
 G 2002 558
 G 2014 265
+G 2019-019
 G 2011 380
 G 2015 341
 G 2014 265
 G 2015 341
 G 2018-098
 G 2007 380
+G 2019-019
+G 2019-019
 G 2012 17
 G 2014 181
+G 2019-019
 G 2011 380
 G 2015 341
 G 2012 17
 G 2012 17
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
 G 2012 17
 G 2003 215
 G 2012 17
+G 2019-019
+G 2019-019
 G 2012 17
 G 2012 17
+G 2019-019
 G 2012 17
 G 2018-068
 G 2008 124
@@ -716,29 +741,115 @@ G 2012 17
 G 2012 17
 G 2012.17
 G 2012 17
+G 2019-019
+G 2019-019
 G 2012 17
 G 2012 17
 G 2018-068
 G 2018-068
 G 2018-068
 G 2018-068
-G 2018-068
-G 2018-068
-G 2012 17
-G 2012 17
-G 2018-068
-G 2012 17
-G 2018-068
-G 2012 17
-G 2018-068
-G 2012 17
-G 2018-068
-G 2012 17
-G 2014 181
 
 Nr. 611
+Element
+§ 18 Abs. 5
+§ 18 Abs. 6
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 6
+Anhang 6
+Anhang 6
 
 11
+Beschlussdatum
+06.11.2018
+06.11.2018
+07.02.2012
+07.02.2012
+06.11.2018
+28.05.2019
+07.02.2012
+06.11.2018
+28.05.2019
+07.02.2012
+06.11.2018
+07.02.2012
+06.11.2018
+28.05.2019
+07.02.2012
+07.04.2014
+28.05.2019
+
+Inkrafttreten
+01.12.2018
+01.12.2018
+01.01.2013
+01.01.2013
+01.12.2018
+01.01.2020
+01.01.2013
+01.12.2018
+01.01.2020
+01.01.2013
+01.12.2018
+01.01.2013
+01.12.2018
+01.01.2020
+01.01.2013
+01.07.2014
+01.01.2020
+
+Änderung
+aufgehoben
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
+G 2018-068
+G 2018-068
+G 2012 17
+G 2012 17
+G 2018-068
+G 2019-019
+G 2012 17
+G 2018-068
+G 2019-019
+G 2012 17
+G 2018-068
+G 2012 17
+G 2018-068
+G 2019-019
+G 2012 17
+G 2014 181
+G 2019-019
+
+12
+
+Nr. 611
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -801,6 +912,7 @@ Beschlussdatum
 06.11.2018
 06.11.2018
 27.11.2018
+28.05.2019
 
 Inkrafttreten
 01.01.2003
@@ -862,6 +974,7 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -923,6 +1036,7 @@ Anhang 3
 Anhang 4
 Anhang 5
 § 1 Abs. 3
+Ingress
 
 Änderung
 Erstfassung
@@ -984,6 +1098,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2002 558
@@ -1045,10 +1160,104 @@ G 2018-068
 G 2018-068
 G 2018-068
 G 2018-098
-
-12
+G 2019-019
 
 Nr. 611
+Beschlussdatum
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+
+13
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 2, a.
+§ 5 Abs. 2, b.
+§ 5 Abs. 2, c.
+§ 5 Abs. 5
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 8 Abs. 1
+Titel 5b
+§ 17a
+Anhang 2
+Anhang 3
+Anhang 5
+Anhang 6
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
+G 2019-019
 
 Nr. 611-A1
 
@@ -1093,37 +1302,35 @@ Mindestausstattung der
 Gemeinde i in Prozent
 
 Anhang 2
+(Stand 01.01.2020)
+
 Topografischer Lastenausgleich (§ 5)
-𝑛
-𝑀𝑊𝐵
-𝑇𝑍
-𝐻𝑍
-𝐵𝑍1
-𝐵𝑍2
-𝐵𝑍3
-𝐵𝑍4
-𝐿𝐹
+𝑛𝑛
 
-𝐺𝐿𝐹
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
+𝑇𝑇𝑇𝑇𝑖𝑖
 
-𝐺𝐿𝐹𝐷
+𝐻𝐻𝐻𝐻𝑖𝑖
 
-𝐺𝐿𝐹𝐷
+𝐵𝐵𝐵𝐵1𝑖𝑖
+𝐵𝐵𝐵𝐵2𝑖𝑖
+𝐵𝐵𝐵𝐵3𝑖𝑖
+𝐵𝐵𝐵𝐵4𝑖𝑖
+𝐿𝐿𝐿𝐿𝑖𝑖
 
-𝑀𝐺𝐿𝐹
-𝐿1
-𝑊1
-𝐿2
-𝑊2
-𝐺1
-𝐹𝐺
-𝐺𝑆
+𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖
+𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖
+𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝐺
+𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
+𝐿𝐿1𝑖𝑖
+𝑊𝑊1𝑖𝑖
+𝐿𝐿2𝑖𝑖
+𝑊𝑊2𝑖𝑖
+𝐺𝐺1𝑖𝑖
+𝐹𝐹𝐹𝐹𝑖𝑖
+𝐺𝐺𝐺𝐺𝑖𝑖
 
-𝐺𝑆𝐷
-
-𝐺𝑆𝐷
-
-(Stand 01.12.2018)
+𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖
 
 = Anzahl Gemeinden
 mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ
@@ -1147,29 +1354,33 @@ landwirtschaftlich genutzte Fläche in der Bergzone 3 der Gemeinde i
 landwirtschaftlich genutzte Fläche in der Bergzone 4 der Gemeinde i
 =
 (gemäss landwirtschaftlichem Produktionskataster)
-= 𝑇𝑍 + 𝐻𝑍 + 𝐵𝑍1 + 𝐵𝑍2 + 𝐵𝑍3 + 𝐵𝑍4
+= 𝑇𝑇𝑇𝑇𝑖𝑖 + 𝐻𝐻𝐻𝐻𝑖𝑖 + 𝐵𝐵𝐵𝐵1𝑖𝑖 + 𝐵𝐵𝐵𝐵2𝑖𝑖 + 𝐵𝐵𝐵𝐵3𝑖𝑖 + 𝐵𝐵𝐵𝐵4𝑖𝑖
 Total landwirtschaftlich genutzte Fläche ungewichtet in der Gemeinde i
 (ohne Sömmerungsgebiet; gemäss landwirtschaftlichem Produktionskataster)
-= 𝐻𝑍 ∗ 1.5 + 𝐵𝑍1 ∗ 1.7 + 𝐵𝑍2 ∗ 1.725 + 𝐵𝑍3 ∗ 1.75 + 𝐵𝑍4 ∗ 1.775
+= 𝐻𝐻𝐻𝐻𝑖𝑖 ∗ 1.5 + 𝐵𝐵𝐵𝐵1𝑖𝑖 ∗ 1.7 + 𝐵𝐵𝐵𝐵2𝑖𝑖 ∗ 1.725 + 𝐵𝐵𝐵𝐵3𝑖𝑖 ∗ 1.75 + 𝐵𝐵𝐵𝐵4𝑖𝑖 ∗ 1.775
 Total landwirtschaftlich genutzte Fläche gewichtet in der Gemeinde i
 (ohne Sömmerungsgebiet; gemäss landwirtschaftlichem Produktionskataster)
 gewichtete landwirtschaftlich
-𝐺𝐿𝐹
+𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖
 =
-= genutzte Fläche pro Einwohner/in
-𝑀𝑊𝐵
+=
+genutzte Fläche pro Einwohner/in
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
 in der Gemeinde i
+𝑛𝑛
 gewichtete landwirtschaftlich
-∑ 𝐺𝐿𝐹
+∑𝑖𝑖=1 𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖
 =
-= genutzte Fläche pro Einwohner/in
-∑ 𝑀𝑊𝐵
+=
+genutzte Fläche pro Einwohner/in
+∑𝑛𝑛𝑖𝑖=1 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
 im Kantonsmittel
+𝐵𝐵𝐵𝐵−3
 für den topografischen
-= 𝐺𝐿𝐹𝐷 − 𝐺𝐿𝐹𝐷 ∗ 𝑀𝑊𝐵
+= �𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖 − 𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝐺� ∗ 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
 Lastenausgleich massgebende
 =
-wenn 𝐺𝐿𝐹𝐷 > 𝐺𝐿𝐹𝐷
+wenn 𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖 > 𝐺𝐺𝐺𝐺𝐺𝐺𝐺𝐺
 gewichtete landwirtschaftlich
 sonst 0
 genutzte Fläche in der Gemeinde i
@@ -1179,136 +1390,92 @@ genutzte Fläche in der Gemeinde i
 = Länge der Güterstrassen Waldwirtschaft 2. Klasse in der Gemeinde i
 = Länge der Gemeindestrassen 1. Klasse in der Gemeinde i
 Verhältnis zwischen gewichteter und
-𝐺𝐿𝐹
+𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖
 ungewichteter landwirtschaftlich
 =
 =
 genutzter Fläche der Gemeinde i
-𝐿𝐹
+𝐿𝐿𝐿𝐿𝑖𝑖
 (Flächengewicht)
-= ⌊(𝐿1 + 𝐿2 + 𝐺1 ) + 0.1 ∗ (𝑊1 + 𝑊2 )⌋ ∗ 𝐹𝐺
+= ⌊(𝐿𝐿1𝑖𝑖 + 𝐿𝐿2𝑖𝑖 + 𝐺𝐺1𝑖𝑖 ) + 0.1 ∗ (𝑊𝑊1𝑖𝑖 + 𝑊𝑊2𝑖𝑖 )⌋ ∗ 𝐹𝐹𝐹𝐹𝑖𝑖
 Summe der zweifach gewichteten Längen der Güterstrassen 1. und 2. Klasse und
 der Gemeindestrassen 1. Klasse in der Gemeinde i
-zweifach gewichtete Länge der Güter𝐺𝑆
+zweifach gewichtete Länge der Güter𝐺𝐺𝐺𝐺𝑖𝑖
 =
 = und Gemeindestrassen pro Einwohner/in
-𝑀𝑊𝐵
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
 in der Gemeinde i
-zweifach gewichtete Länge der Güter∑ 𝐺𝑆
-=
-= und Gemeindestrassen pro Einwohner/in
-∑ 𝑀𝑊𝐵
+
+𝑇𝑇𝑇𝑇𝑇𝑇
+
+zweifach gewichtete Länge der Güterund Gemeindestrassen pro Einwohner/in
+∑𝑛𝑛𝑖𝑖=1 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
 für die Gemeinden insgesamt
-
-𝑀𝐺𝑆
-
-=
-
-𝐺𝑊
-
-=
-
-𝐺𝑊𝐷
-
-=
-
-𝐺𝑊𝐷
-
-=
-
-𝑀𝐺𝑊
-
-=
-
-𝑇𝐿𝐴
-
-=
-
-𝐵𝑆𝑇𝐿𝐴
-
-=
-
-𝐵𝑆𝑇𝐿𝐴
-
-=
-
+𝐵𝐵𝐵𝐵−3
 für den topografischen Lastenausgleich
+= �𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖 − 𝐺𝐺𝐺𝐺𝐺𝐺� ∗ 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
 massgebende zweifach gewichtete
 =
-wenn 𝐺𝑆𝐷 > 𝐺𝑆𝐷
+wenn 𝐺𝐺𝐺𝐺𝐺𝐺𝑖𝑖 > 𝐺𝐺𝐺𝐺𝐺𝐺
 Länge der Güter- und
 sonst 0
 Gemeindestrassen der Gemeinde i
-Länge der Fliessgewässer in der Gemeinde i
-𝐺𝑊
-Länge der Fliessgewässer pro
-=
-Einwohner/in in der Gemeinde i
-𝑀𝑊𝐵
-Länge der Fliessgewässer pro
-∑ 𝐺𝑊
-= Einwohner/in für die Gemeinden
-∑ 𝑀𝑊𝐵
-insgesamt
-für den topografischen
-𝐺𝑊𝐷 − 1.5 ∗ 𝐺𝑊𝐷 ∗ 𝑀𝑊𝐵
-Lastenausgleich massgebende
-=
-wenn 𝐺𝑊𝐷 > 1.5 ∗ 𝐺𝑊𝐷
-gewichtete Länge der
-sonst 0
-Fliessgewässer der Gemeinde i
 Gesamtdotierung topografischer Lastenausgleich in Franken im Bezugsjahr BJ
+=
 (für die Gemeinden insgesamt)
-Besitzstandwahrung der Gemeinde i im topografischen Lastenausgleich
-𝐺𝑆𝐷 − 𝐺𝑆𝐷 ∗ 𝑀𝑊𝐵
+= Besitzstandwahrung der Gemeinde i im topografischen Lastenausgleich
 
-𝐵𝑆𝑇𝐿𝐴
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵
 
-𝑇𝐿𝐴𝐹
-
-= 0.5 ∗ (𝑇𝐿𝐴 − 𝐵𝑆𝑇𝐿𝐴)
-
-𝑇𝐿𝐴𝐹
-
-= 𝑇𝐿𝐴𝐹 ∗
-
-𝑇𝐿𝐴𝑆
-
-= 0.4 ∗ (𝑇𝐿𝐴 − 𝐵𝑆𝑇𝐿𝐴)
-
-𝑇𝐿𝐴𝑆
-
-= 𝑇𝐿𝐴𝑆 ∗
-
-𝑇𝐿𝐴𝐺
-
-= 0.1 ∗ (𝑇𝐿𝐴 − 𝐵𝑆𝑇𝐿𝐴)
-
-𝑇𝐿𝐴𝐺
-
-= 𝑇𝐿𝐴𝐺 ∗
-
-𝑇𝐿𝐴
+= � 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 
 =
 
-𝑀𝐺𝐿𝐹
-∑ 𝑀𝐺𝐿𝐹
+𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇
 
-𝑀𝐺𝑆
-∑ 𝑀𝐺𝑆
-
-𝑀𝐺𝑊
-∑ 𝑀𝐺𝑊
+= 0.55 ∗ (𝑇𝑇𝑇𝑇𝑇𝑇 − 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵)
 
 =
 
-=
+𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑖𝑖
+
+= 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 ∗
+
+𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇
+
+= 0.45 ∗ (𝑇𝑇𝑇𝑇𝑇𝑇 − 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵)
+
+𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑖𝑖
+
+= 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 ∗
+
+𝐺𝐺𝐺𝐺𝐺𝐺
+
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
+
+𝑇𝑇𝑇𝑇𝑇𝑇𝑖𝑖
+
+∑𝑛𝑛𝑖𝑖=1 𝐺𝐺𝐺𝐺𝑖𝑖
 
 =
 
+𝑛𝑛
+
 =
+
+𝑖𝑖=1
+
+=
+
+𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
+𝑛𝑛
+∑𝑖𝑖=1 𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
+
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
+𝑛𝑛
+∑𝑖𝑖=1 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
 
 =
 
@@ -1334,142 +1501,136 @@ verteilen ist
 topografischer Lastenausgleich nach der
 gewichteten Länge der Güter- und
 Gemeindestrassen der Gemeinde i
-gesprochener Kredit in Franken für jenen
-Teil des topografischen Lastenausgleichs,
-der im Bezugsjahr nach der gewichteten
-Länge der Fliessgewässer zu verteilen ist
-topografischer Lastenausgleich nach der
-gewichteten Länge der Fliessgewässer der
-Gemeinde i
 
-𝑇𝐿𝐴𝐹 + 𝑇𝐿𝐴𝑆 + 𝑇𝐿𝐴𝐺 + 𝐵𝑆𝑇𝐿𝐴
+𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑖𝑖 + 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑖𝑖 + 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 topografischer Lastenausgleich für die Gemeinde i
 
 Anhang 3
+(Stand 01.01.2020)
 
 Bildungslastenausgleich (§ 6)
-𝑛
-𝑆𝑊𝐵
-
-(Stand 01.12.2018)
+𝑛𝑛
 
 = Anzahl Gemeinden
-=
+5
+
+𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
 
 1
-∗
+𝐵𝐵𝐵𝐵−𝑗𝑗
+= ∗ �� 𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+�
 3
 
-𝑆𝑊𝐵
+𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+
+1
+𝐵𝐵𝐵𝐵−𝑗𝑗
+�
+= ∗ �� 𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+3
+
+𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+
+1
+𝐵𝐵𝐵𝐵−𝑗𝑗
+�
+= ∗ �� 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+3
+
+𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆
+
+𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+𝐵𝐵𝐵𝐵𝑖𝑖
+𝐵𝐵𝐵𝐵𝑖𝑖
+𝐵𝐵𝐵𝐵𝐵𝐵
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵
+𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
+
+𝑗𝑗=3
 
 ständige Wohnbevölkerung der Gemeinde i am Jahresende im Durchschnitt
 des fünften bis dritten Jahres vor dem Bezugsjahr BJ (gemäss Verordnung
 über die Bevölkerungsstatistik)
-𝑆𝐶𝐻
+4
 
-=
-
-1
-∗
-3
-
-𝑆𝐶𝐻
+𝑗𝑗=2
 
 Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der
 Gemeinde i und Besuch einer öffentlichen Schule im Kanton Luzern am
 Stichtag der eidgenössischen Statistik der Lernenden im Durchschnitt des
 vierten bis zweiten Jahres vor dem Bezugsjahr BJ
-𝑆𝐶𝐻𝐴𝐾
+5
 
-𝑅𝐼
-𝑆𝐼𝑁𝑇
-𝑆𝐼𝑁𝑇
-𝑆𝐼𝑁𝑇𝐼
-
-𝐵𝐺
-
-𝐵𝐵
-
-𝐵𝐿𝐴
-𝐵𝑆𝐵𝐿𝐴
-𝐵𝑆𝐵𝐿𝐴
-
-=
-
-1
-∗
-3
-
-𝑆𝐶𝐻𝐴𝐾
+𝑗𝑗=3
 
 Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der
 Gemeinde i und Besuch einer öffentlichen Schule ausserhalb des Kantons
 Luzern im Durchschnitt der Schuljahre mit Beginn drei, vier und fünf Jahre vor
 dem Bezugsjahr BJ gemäss Abrechnung der Regionalen Schulabkommen
 Nordwestschweiz und Zentralschweiz
-Ressourcenindex der Gemeinde i im Durchschnitt des fünften bis dritten
-=
-Jahres vor dem Bezugsjahr BJ
-𝑆𝐶𝐻 + 𝑆𝐶𝐻𝐴𝐾
+𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖 + 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
 Schülerintensität der
 ∗ 100
 =
 =
 Gemeinde i
-𝑆𝑊𝐵
-∑ (𝑆𝐶𝐻 + 𝑆𝐶𝐻𝐴𝐾 )
+𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+𝑛𝑛
+∑𝑖𝑖=𝑖𝑖(𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖 + 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖 )
 Schülerintensität im
 =
-=
 ∗ 100
+=
+𝑛𝑛
 Kantonsmittel
-∑ 𝑆𝑊𝐵
-𝑆𝐼𝑁𝑇
+∑𝑖𝑖=𝑖𝑖 𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
 Index der Schülerintensität
 =
 ∗ 100
 =
 der Gemeinde i
-𝑆𝐼𝑁𝑇
+𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆
 mit dem Index der
 1
 Schülerintensität gewichtete
+= 𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖 ∗ 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖 ∗
 =
-= 𝑆𝑊𝐵 ∗ 𝑆𝐼𝑁𝑇𝐼 ∗
 ständige Wohnbevölkerung
 100
 der Gemeinde i
-𝐵𝐺 − 𝑆𝑊𝐵
-= ausgleichsberechtigte
+𝐵𝐵𝐵𝐵𝑖𝑖 − 𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖
+ausgleichsberechtigte
 =
-wenn 𝑅𝐼 ≤ 90 und 𝑆𝐼𝑁𝑇𝐼 > 100
+=
+wenn 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑖𝑖 > 110
 Wohnbevölkerung für
-(𝐵𝐺 − 𝑆𝑊𝐵 ) ∗ (1 − (𝑅𝐼 − 90)/10)
-=
-= Bildungslastenausgleich
-wenn 90 < 𝑅𝐼 < 100 und 𝑆𝐼𝑁𝑇𝐼 > 100
-der Gemeinde i
+Bildungslastenausgleich
 = sonst 0
-=
+= der Gemeinde i
 Gesamtdotierung Bildungslastenausgleich in Franken im Bezugsjahr BJ
 =
 (für die Gemeinden insgesamt)
 = Besitzstandwahrung der Gemeinde i im Bildungslastenausgleich
+𝑛𝑛
 Summe aller
-=
+= � 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 = Besitzstandwahrungen im
-𝐵𝑆𝐵𝐿𝐴
 Bildungslastenausgleich
+𝑖𝑖=1
+= (𝑩𝑩𝑩𝑩𝑩𝑩 − 𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩) ∗
 
-𝐵𝐿𝐴
-
-= (𝐵𝐿𝐴 − 𝐵𝑆𝐵𝐿𝐴) ∗
-
-𝐵𝐵
-+ 𝐵𝑆𝐵𝐿𝐴
-∑ 𝐵𝐵
+𝑩𝑩𝑩𝑩𝒊𝒊
++ 𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝒊𝒊
+𝒏𝒏
+∑𝒊𝒊=𝟏𝟏 𝑩𝑩𝑩𝑩𝒊𝒊
 
 Bildungslastenausgleich für die Gemeinde i
+
 Der Wohnort der Schülerinnen und Schüler entspricht in der Regel dem zivilrechtlichen
 Wohnsitz. Bei Pflegekindverhältnissen oder bei Heimaufenthalten ist gemäss § 5 der
 Verordnung zum Gesetz über die Volksschulbildung die Aufenthaltsgemeinde der
@@ -1711,10 +1872,9 @@ im Soziallastenausgleich
 Soziallastenausgleich für die Gemeinde i
 
 Anhang 5
-(Stand 01.12.2018)
+(Stand 01.01.2020)
 
 Infrastrukturlastenausgleich (§ 8)
-
 = Anzahl Gemeinden
 mittlere Wohnbevölkerung der Gemeinde i (gemäss Verordnung über
 =
@@ -1739,62 +1899,81 @@ gemäss eidgenössischer Gebäude- und Wohnungsstatistik (GWS) im
 = Jahr JGWS; die Definition von "Wohngebäude" und "Geschoss" richtet
 sich nach dem Merkmalskatalog zum eidgenössischen Gebäude- und
 Wohnungsregister
-𝐵𝐸𝑆
+𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 Arbeitsplatzdichte
-∗ 100
 =
 =
+𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽 ∗ 100
 der Gemeinde i
-𝑀𝑊𝐵
+𝑀𝑀𝑀𝑀𝑀𝑀
 
-𝑛
-𝑀𝑊𝐵
-𝑀𝑊𝐵
+𝑛𝑛
 
-𝐵𝐸𝑆
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
 
-𝑊𝐺
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+𝑊𝑊𝑊𝑊𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
 
-𝑊𝐺4
-
-𝐴𝐷
-𝐴𝐷
+𝑊𝑊𝑊𝑊4𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+𝐴𝐴𝐴𝐴𝑖𝑖
 
 =
 
-𝐴𝐷𝐼
+𝐴𝐴𝐴𝐴
 
 =
 
-𝐵𝐷
+𝐴𝐴𝐴𝐴𝐴𝐴𝑖𝑖
+𝐵𝐵𝐵𝐵𝑖𝑖
+
+𝐵𝐵𝐵𝐵
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 
 =
-
-𝐵𝐷
-
+=
 =
 
-𝐵𝐷𝐼
+𝑖𝑖
+𝑛𝑛
+∑𝑖𝑖=1 𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽 ∗ 100
+𝑛𝑛
+∑𝑖𝑖=1
+𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
 
-=
+𝐴𝐴𝐴𝐴𝑖𝑖
+𝐴𝐴𝐴𝐴
 
-∑
+∗ 100
 
-𝐵𝐸𝑆
+𝑊𝑊𝑊𝑊4𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
 
-∑
+∗ 100
+𝑊𝑊𝑊𝑊𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+∑𝑛𝑛𝑖𝑖=1 𝑊𝑊𝑊𝑊4𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+∗ 100
+∑𝑛𝑛𝑖𝑖=1 𝑊𝑊𝑊𝑊𝑖𝑖𝐽𝐽𝐽𝐽𝐽𝐽𝐽𝐽
+𝐵𝐵𝐵𝐵𝑖𝑖
+𝐵𝐵𝐵𝐵
 
-𝑀𝑊𝐵
+∗ 100
 
-𝐴𝐷
-𝐴𝐷
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 
-𝑊𝐺
-∑ 𝑊𝐺4
-𝐵𝐷
-𝐵𝐷
+= 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3 ∗ 𝐴𝐴𝐴𝐴𝐴𝐴𝑖𝑖 ∗
 
-𝑊𝐺
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
+
+= 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3 ∗ 𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖 ∗
+
+1
+100
+
+1
+100
 
 =
 
@@ -1804,44 +1983,6 @@ im Kantonsmittel
 Index Arbeitsplatzdichte
 = der Gemeinde i
 (Kantonsmittel = 100)
-
-∗ 100
-
-𝑊𝐺4
-
-∑
-
-∗ 100
-
-∗ 100
-∗ 100
-
-∗ 100
-
-𝐵𝐺𝐴𝐷
-
-= 𝑀𝑊𝐵
-
-∗ 𝐴𝐷𝐼 ∗
-
-1
-100
-
-𝐵𝐺𝐵𝐷
-
-= 𝑀𝑊𝐵
-
-∗ 𝐵𝐷𝐼 ∗
-
-1
-100
-
-𝐵𝐵𝐴𝐷
-
-= 𝐵𝐺𝐴𝐷 − 𝑀𝑊𝐵
-wenn 𝐵𝐺𝐴𝐷 ≥ 𝑀𝑊𝐵
-sonst 0
-
 =
 
 Bebauungsdichte
@@ -1865,18 +2006,22 @@ Bebauungsdichte gewichtete
 =
 mittlere Wohnbevölkerung der
 Gemeinde i
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
+
+= 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖 − 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
+
+= 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖 − 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
+
+𝐼𝐼𝐼𝐼𝐼𝐼
+
+= Bezugsjahr BJ
+
 ausgleichsberechtigte
-= Wohnbevölkerung der
-Gemeinde i für
-
-𝐵𝐵𝐵𝐷
-
-= 𝐵𝐺𝐵𝐷 − 𝑀𝑊𝐵
-wenn 𝐵𝐺𝐵𝐷 ≥ 𝑀𝑊𝐵
-sonst 0
-
-𝐼𝐿𝐴
-
+Wohnbevölkerung der
+= Gemeinde i für
 Infrastrukturlastenausgleich
 Arbeitsplatzdichte
 ausgleichsberechtigte
@@ -1885,61 +2030,113 @@ Wohnbevölkerung der
 Infrastrukturlastenausgleich
 Bebauungsdichte
 
+𝐵𝐵𝐵𝐵−3
+
+wenn 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖 ≥ 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖
+sonst 0
+
+wenn 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖 ≥ 𝑀𝑀𝑀𝑀𝑀𝑀𝑖𝑖𝐵𝐵𝐵𝐵−3
+sonst 0
+
 Gesamtdotierung Infrastrukturlastenausgleich in Franken im
-
-= Bezugsjahr BJ
-
 (für die Gemeinden insgesamt)
-𝐵𝑆𝐼𝐿𝐴
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 
 = Besitzstandwahrung der Gemeinde i im Infrastrukturlastenausgleich
 
-𝐵𝑆𝐼𝐿𝐴
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵
 
-=
+= �
 
-𝐼𝐿𝐴
+𝐼𝐼𝐼𝐼𝐼𝐼𝑖𝑖
 
-= (𝐼𝐿𝐴 − 𝐵𝑆𝐼𝐿𝐴) ∗ 3 ∗
+= (𝑰𝑰𝑰𝑰𝑰𝑰 − 𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩) ∗ � 𝟑𝟑 ∗
+
+𝑛𝑛
 
 Summe aller
 = Besitzstandwahrungen im
 Infrastrukturlastenausgleich
 
-𝐵𝑆𝐼𝐿𝐴
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑖𝑖
 
-𝐵𝐵𝐴𝐷
-1
-𝐵𝐵𝐵𝐷
-+ ∗
-4 ∑ 𝐵𝐵𝐴𝐷 4 ∑ 𝐵𝐵𝐵𝐷
+𝑖𝑖=1
+
+𝟏𝟏𝟏𝟏
+
+𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝒊𝒊
+𝟕𝟕
+𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝒊𝒊
++
+∗ 𝒏𝒏
+� + 𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝒊𝒊
+𝒏𝒏
+∑𝒊𝒊=𝟏𝟏 𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝒊𝒊 𝟏𝟏𝟏𝟏 ∑𝒊𝒊=𝟏𝟏 𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝑩𝒊𝒊
 
 Infrastrukturlastenausgleich für die Gemeinde i
 
-+ 𝐵𝑆𝐼𝐿𝐴
-
-Nr. 611-A6
-
-1
 Anhang 6
-(Stand 01.07.2014)
+(Stand 01.01.2020)
 
 Berechnung der Nettovermögenserträge (§ 3 Abs. 1)
 a. Nettovermögenserträge ohne Gewinn aus der Veräusserung von Anlagen des
 Finanzvermögens
-Die Nettovermögenserträge umfassen die Vermögenserträge (Artenkonto 42) abzüglich
-der Buchgewinne (Artenkonto 424), des Aufwandes der Dienststellen 941 bis 949, ohne
-die Artenkonti 32, 38 und 396 und der Passivzinsen (Artenkonto 32) und zuzüglich des
-Ertrages der Dienststellen 941 bis 949, ohne die Artenkonti 42, 48 und 496.
+Die Nettovermögenserträge umfassen nach Harmonisiertem Rechnungslegungsmodell 1
+(HRM1) die Vermögenserträge (Artenkonto 42) abzüglich der Buchgewinne (Artenkonto 424), des Aufwandes der Dienststellen 941 bis 949, ohne die Artenkonti 32, 38 und
+396 und der Passivzinsen (Artenkonto 32) und zuzüglich des Ertrages der Dienststellen
+941 bis 949, ohne die Artenkonti 42, 48 und 496.
+Die Nettovermögenserträge umfassen nach Harmonisiertem Rechnungslegungsmodell 2
+(HRM2):
+die Sachgruppe
+44 (Finanzertrag)
+zuzüglich des Sachkontos
+4840 (geldwirksamer ausserordentlicher Finanzertrag)
+ohne die Sachgruppen
+441 (realisierte Gewinne auf Finanzvermögen),
+444 (Wertberichtigungen auf Finanzvermögen)
+und ohne die Sachkonti
+4472 (Vergütung für kurzfristige Benützung von
+Liegenschaften im Verwaltungsvermögen),
+4490 (Wertaufholung Sachanlagen und immaterielle Anlagen im Verwaltungsvermögen),
+4495 (übriger Finanzertrag geldunwirksam).
+abzüglich der Sachgruppe
+34 (Finanzaufwand)
+abzüglich des Sachkontos
+3840 (geldwirksamer ausserordentlicher Finanzaufwand)
+ohne die Sachgruppen
+341 (realisierte Kursverluste)
+344 (Wertberichtigungen auf Anlagen des Finanzvermögens)
+zuzüglich des Ertrags der Funktion 963 (Ertrag von Liegenschaften des Finanzvermögens)
+ohne die Sachgruppen
+44 (Finanzertrag),
+45 (Entnahmen aus Fonds und Spezialfinanzierungen),
+489 (Entnahmen aus dem Eigenkapital),
+494 (kalkulatorische Zinsen und Finanzertrag),
+498 (Übertragungen) und
+ohne das Sachkonto
+4840 (geldwirksamer ausserordentlicher Finanzertrag)
+
+abzüglich des Aufwands der Funktion 963 (Aufwand von Liegenschaften des Finanzvermögens)
+ohne die Sachgruppen
+34 (Finanzaufwand),
+35 (Einlagen in Fonds und Spezialfinanzierungen),
+387 (ausserplanmässige Wertberichtigungen),
+389 (Zins und Amortisation LUPK-Darlehen),
+394 (kalkulatorische Zinsen und Finanzaufwand),
+398 (Übertragungen) und
+ohne das Sachkonto
+3840 (geldwirksamer ausserordentlicher Finanzaufwand).
 b. Gewinne aus der Veräusserung von Liegenschaften des Finanzvermögens
 Für die Berechnung gelten die Regeln der Grundstückgewinnsteuer. Die Gemeinde hat
-die Veräusserung von Liegenschaften des Finanzvermögens dem Finanzdepartement zu
-melden. Aufgrund der Handänderungsmeldung des Grundbuchamtes erhält die Gemeinde vom Finanzdepartement ein Erhebungsformular. Gestützt auf die Deklaration der
-Gemeinde setzt das Finanzdepartement den massgebenden Gewinn im Erhebungsformular fest. Die deklarierten Werte sind von der Gemeinde zu dokumentieren. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
+die Veräusserung von Liegenschaften des Finanzvermögens dem Departementssekretariat des Finanzdepartementes zu melden. Aufgrund der Handänderungsmeldung des
+Grundbuchamtes erhält die Gemeinde vom Departementssekretariat des Finanzdepartementes ein Erhebungsformular. Gestützt auf die Deklaration der Gemeinde setzt das
+Departementssekretariat des Finanzdepartementes den massgebenden Gewinn im Erhebungsformular fest. Die deklarierten Werte sind von der Gemeinde zu dokumentieren.
+Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 c. Gewinne aus der Veräusserung übriger Anlagen des Finanzvermögens
-Die Gemeinde hat dem Finanzdepartement die Veräusserung übriger Anlagen des
-Finanzvermögens zu melden. Das Finanzdepartement stellt der Gemeinde anschliessend
-ein Erhebungsformular zu, in welches diese insbesondere den Kaufpreis und den Veräusserungswert der Anlagen einträgt. Die im Zusammenhang mit dem Verkauf von Dritten in Rechnung gestellten Kosten werden vom Veräusserungswert abgezogen. Die
-deklarierten Werte sind von der Gemeinde zu dokumentieren. Sind Korrekturen nötig,
-werden diese nach Rücksprache mit der Gemeinde ausgeführt.
+Die Gemeinde hat dem Departementssekretariat des Finanzdepartementes die Veräusserung übriger Anlagen des Finanzvermögens zu melden. Das Departementssekretariat des
+Finanzdepartementes stellt der Gemeinde anschliessend ein Erhebungsformular zu, in
+welches diese insbesondere den Kaufpreis und den Veräusserungswert der Anlagen einträgt. Die im Zusammenhang mit dem Verkauf von Dritten in Rechnung gestellten Kosten werden vom Veräusserungswert abgezogen. Die deklarierten Werte sind von der
+Gemeinde zu dokumentieren. Sind Korrekturen nötig, werden diese nach Rücksprache
+mit der Gemeinde ausgeführt.
 Die Gewinne aus der Veräusserung von Liegenschaften und Anlagen des Finanzvermögens werden zu 50 Prozent zu den Nettovermögenserträgen gerechnet.
