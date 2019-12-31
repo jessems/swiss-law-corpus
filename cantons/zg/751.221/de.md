@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.221"
 title: "Verordnung über die Gebühren im Strassenverkehr"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1776/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/2021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20262"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren im Strassenverkehr
 
-Vom 13. Dezember 2005 (Stand 1. Januar 2018)
+Vom 13. Dezember 2005 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -28,7 +28,7 @@ beschliesst:
 <sup>1</sup>
 
 - 1.1 Bearbeitung eines Ausweisgesuchs generell: Fr. 50.–
-- 1.2. Duplikat von Ausweisen in Papierformat: Fr. 40.–
+- 1.2. \* Duplikat von Ausweisen in Papierformat: Fr. 30.–
 - 1.3. Verlängerung von Ausweisen: Fr. 25.–
 - 1.4. \* Parkkarte für Gehbehinderte:
   -  Erstmalige Ausstellung: Fr. 50.–
@@ -42,7 +42,7 @@ beschliesst:
 <sup>1</sup>
 
 - 2.1. Lernfahrbewilligung ohne Lernfahrausweis: Fr. 50.–
-- 2.2. Ausstellung eines Lernfahrausweises: Fr. 80.–
+- 2.2. \* Ausstellung eines Lernfahrausweises: Fr. 60.–
 - 2.3. Änderung im Lernfahrausweis: Fr. 25.–
 - 2.4. Bewilligung zum Ablegen der Führerprüfung in einem anderen Kanton: Fr. 35.–
 
@@ -60,7 +60,9 @@ beschliesst:
 
 <sup>1</sup>
 
-- 4.1. \* Ausstellung (gilt für alle Arten): Fr. 45.–
+- 4.1. \* Ausstellung:
+  -  Motorfahrrad: Fr. 35.–
+  -  alle anderen Arten: Fr. 40.–
 - 4.2. Wiedereinlösung eines deponierten Kontrollschildes: Fr. 35.–
 - 4.3. Änderungen im Fahrzeugausweis: Fr. 25.–
 - 4.4. Versicherungswechsel: Fr. 35.–
@@ -97,6 +99,7 @@ beschliesst:
 - 5.20. Mitteilung Aussetzen der Haftpflichtversicherung: Fr. 35.–
 - 5.21. Übrige, nicht ausdrücklich erwähnte Verfügungen und Dienstleistungen aller Art: Fr. 50.– bis Fr. 400.–
 - 5.22. \* Rückzug eines Betreibungsbegehrens: Fr. 30.–
+- 5.23 \* Gebührenfrei ist die Übertragung der Kontrollschilder im Todesfall auf die überlebende Ehegattin/den überlebenden Ehegatten bzw. die überlebende registrierte Partnerin/den überlebenden registrierten Partner.
 
 # 2. B. Prüfungsgebühren
 
@@ -238,26 +241,38 @@ GS 28, 571
 | 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.4. | aufgehoben | GS 31, 667 |
 | 25.08.2015 | 01.01.2016 | Ziff. 6 Abs. 1, 6.1., b) | geändert | GS 2015/055 |
 | 12.12.2017 | 01.01.2018 | Ziff. 5 Abs. 1, 5.19. | aufgehoben | GS 2017/078 |
+| 26.11.2019 | 01.01.2020 | Ziff. 1 Abs. 1, 1.2. | geändert | GS 2019/062 |
+| 26.11.2019 | 01.01.2020 | Ziff. 2 Abs. 1, 2.2. | geändert | GS 2019/062 |
+| 26.11.2019 | 01.01.2020 | Ziff. 4 Abs. 1, 4.1. | geändert | GS 2019/062 |
+| 26.11.2019 | 01.01.2020 | Ziff. 4 Abs. 1, 4.1., a) | eingefügt | GS 2019/062 |
+| 26.11.2019 | 01.01.2020 | Ziff. 4 Abs. 1, 4.1., b) | eingefügt | GS 2019/062 |
+| 26.11.2019 | 01.01.2020 | Ziff. 5 Abs. 1, 5.23 | eingefügt | GS 2019/062 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2005 | 01.01.2006 | Erstfassung | GS 28, 571 |
+| Ziff. 1 Abs. 1, 1.2. | 26.11.2019 | 01.01.2020 | geändert | GS 2019/062 |
 | Ziff. 1 Abs. 1, 1.4. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 1 Abs. 1, 1.4., a) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 1 Abs. 1, 1.4., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 1 Abs. 1, 1.5 | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 2 Abs. 1, 2.2. | 26.11.2019 | 01.01.2020 | geändert | GS 2019/062 |
 | Ziff. 3 Abs. 1, 3.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 3 Abs. 1, 3.2. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 3 Abs. 1, 3.3. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 4 Abs. 1, 4.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 4 Abs. 1, 4.1. | 26.11.2019 | 01.01.2020 | geändert | GS 2019/062 |
+| Ziff. 4 Abs. 1, 4.1., a) | 26.11.2019 | 01.01.2020 | eingefügt | GS 2019/062 |
+| Ziff. 4 Abs. 1, 4.1., b) | 26.11.2019 | 01.01.2020 | eingefügt | GS 2019/062 |
 | Ziff. 4 Abs. 1, 4.5. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 4 Abs. 1, 4.5., a) | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
 | Ziff. 4 Abs. 1, 4.5., b) | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
 | Ziff. 5 Abs. 1, 5.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 5 Abs. 1, 5.19. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017/078 |
 | Ziff. 5 Abs. 1, 5.22. | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 5 Abs. 1, 5.23 | 26.11.2019 | 01.01.2020 | eingefügt | GS 2019/062 |
 | Ziff. 6 Abs. 1, 6.1., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 6 Abs. 1, 6.1., b) | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
 | Ziff. 6 Abs. 1, 6.6., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
