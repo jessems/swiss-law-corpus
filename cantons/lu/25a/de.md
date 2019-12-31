@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/62225/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/62228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2019)
+vom 27. November 2009 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -34,8 +34,7 @@ Nachführung des kantonalen Gebäude- und Wohnungsregisters
 Folgende Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 10 Absatz 3 des Registergesetzes zur Nachführung des kantonalen Gebäude- und Wohnungsregisters:
 a.
 die Baubewilligungsbehörden der Gemeinden,
-b.
-die für die Geoinformation zuständige kantonale Stelle,
+b. * die Dienststelle Raum und Wirtschaft,
 c.
 die Gebäudeversicherung Luzern3.
 1
@@ -125,7 +124,7 @@ Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die i
 6
 
 Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz,
-insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 1990 4, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen. *
+insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 19904, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen. *
 
 § 5
 
@@ -199,6 +198,7 @@ Nr. 25a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 1, b.
 § 3a
 § 4 Abs. 6
 § 7a
@@ -208,13 +208,17 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 
 Beschlussdatum
 27.11.2009
+10.12.2019
 27.11.2018
 01.02.2011
 27.11.2018
@@ -224,13 +228,17 @@ Beschlussdatum
 14.03.2017
 21.11.2017
 11.12.2018
+10.12.2019
 11.11.2014
 11.12.2018
+10.12.2019
 11.11.2014
 11.12.2018
+10.12.2019
 
 Inkrafttreten
 01.01.2010
+01.01.2020
 01.01.2019
 01.03.2011
 01.01.2019
@@ -240,13 +248,17 @@ Inkrafttreten
 01.04.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2015
 01.01.2019
+01.01.2020
 01.01.2015
 01.01.2019
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 geändert
 eingefügt
@@ -259,10 +271,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
 G 2009 431
+G 2019-074
 G 2018-098
 G 2011 56
 G 2018-098
@@ -272,10 +288,13 @@ G 2016-53
 G 2017-049
 G 2017-106
 G 2018-101
+G 2019-074
 G 2014 374
 G 2018-101
+G 2019-074
 G 2014 374
 G 2018-101
+G 2019-074
 
 6
 
@@ -297,6 +316,10 @@ Beschlussdatum
 11.12.2018
 11.12.2018
 11.12.2018
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
 
 Inkrafttreten
 01.01.2010
@@ -313,6 +336,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -326,6 +353,10 @@ Anhang 1
 Anhang 1
 § 3a
 § 7a
+Anhang 1
+Anhang 2
+Anhang 3
+§ 2 Abs. 1, b.
 Anhang 1
 Anhang 2
 Anhang 3
@@ -345,6 +376,10 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2009 431
@@ -361,9 +396,13 @@ G 2018-098
 G 2018-101
 G 2018-101
 G 2018-101
+G 2019-074
+G 2019-074
+G 2019-074
+G 2019-074
 
 Anhang 1
-(Stand 01.01.2019)
+(Stand 01.01.2020)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -851,8 +890,6 @@ X
 
 – = keine Berechtigung
 
-1
-
 X = Berechtigung
 
 A1-2 Ereignisgruppen
@@ -925,16 +962,14 @@ Wechsel Massnahme Kindes- und Erwachsenenschutz
 
 G
 
-2
-
 Spezial
 
 Konfessionswechsel
 
 A1-3 Zugriffsberechtigung Stellen
-Merkmalsgruppe
-
 Stellen
+
+Merkmalsgruppe
 
 Identifikatoren
 AHVN EGID EWID
@@ -1077,6 +1112,7 @@ X
 X
 
 Lustat Statistik Luzern
+
 Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
@@ -1167,14 +1203,6 @@ X
 
 –
 
-KT
-
-X
-
-X
-
-X
-
 DS Berufs- und Weiterbildung: Fachstelle Stipendien
 
 M2
@@ -1182,6 +1210,19 @@ M2
 X
 
 –
+
+Bildungs- und Kulturdepartement
+DS Volksschulbildung
+
+Finanzdepartement
+
+KT
+
+X
+
+X
+
+X
 
 –
 
@@ -1201,10 +1242,6 @@ X
 
 X
 
-Bildungs- und Kulturdepartement
-DS Volksschulbildung
-
-Finanzdepartement
 DS Finanzen
 
 M5
@@ -1219,11 +1256,11 @@ A, B, E
 
 KT
 
-–
+X
 
-–
+X
 
-–
+X
 
 DS Steuern
 
@@ -1264,6 +1301,26 @@ X
 X
 
 X
+
+DS Lebensmittelkontrolle und Verbraucherschutz
+
+M7
+
+–
+
+–
+
+–
+
+–
+
+KT
+
+–
+
+–
+
+–
 
 Veterinärdienst
 
@@ -1306,6 +1363,8 @@ X
 X
 
 DS Soziales und Gesellschaft
+DS Soziales und Gesellschaft: Alter und
+Existenzsicherung
 
 M4
 
@@ -1325,8 +1384,6 @@ KT
 
 –
 
-DS Soziales und Gesellschaft: Sozialhilfe
-
 M4
 
 –
@@ -1334,6 +1391,8 @@ M4
 –
 
 –
+
+B, C, D, E
 
 KT
 
@@ -1343,25 +1402,23 @@ X
 
 –
 
-DS Soziales und Gesellschaft: Soziale Einrichtungen
+DS Soziales und Gesellschaft: Finanzen und Services
 
 M4
 
+–
+
+–
+
+DS Soziales und Gesellschaft: Rechtsdienst
+
+Gesundheits- und Sozialdepartement
+
 X
 
 –
 
 –
-
-KT
-
-X
-
-–
-
-–
-
-DS Soziales und Gesellschaft: Opferhilfe
 
 M6
 
@@ -1371,7 +1428,6 @@ M6
 
 –
 
-B, C, D, E
 A, B, D,
 E, F
 B, E
@@ -1683,8 +1739,6 @@ X
 X
 
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
-DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
-Bewährungsdienste
 
 M7
 
@@ -1704,6 +1758,17 @@ X
 
 X
 
+Justiz- und Sicherheitsdepartement
+Departementssekretariat: Anlaufstelle
+Bedrohungsmanagement
+
+KT
+
+X
+
+DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
+Bewährungsdienste
+
 M2
 
 –
@@ -1721,16 +1786,6 @@ X
 X
 
 –
-
-Gesundheits- und Sozialdepartement
-
-Justiz- und Sicherheitsdepartement
-Departementssekretariat: Anlaufstelle
-Bedrohungsmanagement
-
-3
-
-Staatsanwaltschaft
 
 M5
 M2
@@ -1758,8 +1813,6 @@ X
 
 –
 X
-
-Gebäudeversicherung Luzern
 
 M7
 
@@ -1880,7 +1933,8 @@ KT
 –
 
 DS Handelsregister und Staatsarchiv: Handelsregister
-
+Staatsanwaltschaft
+Gebäudeversicherung Luzern
 Gerichte
 
 – = keine Berechtigung
@@ -1897,15 +1951,14 @@ X = Berechtigung
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
-4
-
 Anhang 2
-(Stand 01.01.2019)
+(Stand 01.01.2020)
 
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister
 (§ 10 Registergesetz, § 4 Registerverordnung)
 A2-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
+Politische Gemeinde
 
 Merkmalsgruppen
 M1
@@ -1932,7 +1985,17 @@ X
 
 X
 
-Referenzpunkt des Gebäudes (Gebäudekoordinaten)
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -1946,8 +2009,6 @@ X
 
 X
 
-Kantonale, kommunale Gebäudenummer
-
 X
 
 X
@@ -1960,77 +2021,26 @@ X
 
 X
 
-Adresse des Gebäudes
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Name des Gebäudes
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Angaben zu den Gebäudeeingängen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Grundbuchkreis und Parzellennummer
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Statistische Zone, Quartiere (infrakommunale Einheiten)
-
-X
-
-X
-
-–
-
-–
-
-–
-
-–
-
+Gebäude
+Gebäudenummer des Kantons oder der Gemeinde
+Adressierungsangaben nach Artikel 26a und 26b der Verordnung
+über die geografischen Namen (GeoNV)
+Referenz zu den Grundstücken
+Zugehörigkeit zu statistischen Zonen, Quartieren und weiteren
+infrakommunalen Einheiten
 Gebäudestatus
+
+X
+
+X
+
+–
+
+–
+
+–
+
+–
 
 X
 
@@ -2058,7 +2068,7 @@ X
 
 X
 
-Baujahr/Bauperiode
+Baudatum/Bauperiode und Abbruchdatum/Abbruchperiode
 
 X
 
@@ -2072,7 +2082,7 @@ X
 
 X
 
-Renovationsjahr/Renovationsperiode
+Gebäudedimensionen (Flächen, Volumen)
 
 X
 
@@ -2086,7 +2096,7 @@ X
 
 X
 
-Abbruchjahr
+Gebäudestruktur (Anzahl Stockwerke, separate Wohnräume)
 
 X
 
@@ -2100,107 +2110,7 @@ X
 
 X
 
-Gebäudefläche
-
-X
-
-X
-
-X
-
-X
-
-X
-
-–
-
-Anzahl Geschosse
-
-X
-
-X
-
-X
-
-X
-
-X
-
-–
-
-Anzahl Wohnungen
-
-X
-
-X
-
-X
-
-X
-
-–
-
-Anzahl separate Räume
-
-X
-
-X
-
-X
-X
-
-–
-
-X
-
-–
-
-Heizungsart
-
-X
-
-X
-
-X
-
-–
-
-–
-
-–
-
-Energieträger der Heizung
-
-X
-
-X
-
-X
-
-–
-
-–
-
-–
-–
-
-Gemeindenummer und -name des Bundesamts für Statistik
-
-Gebäude
-
-Warmwasserversorgung
-
-X
-
-X
-
-X
-
-–
-
-–
-
-Energieträger für Warmwasser
+gebäudetechnische Hauptinstallationen (Heizsystem, Schutzraum)
 
 X
 
@@ -2256,21 +2166,11 @@ X
 
 –
 
-Kantonale, kommunale Wohnungsnummer
-
 X
 
 X
 
 X
-
-X
-
-–
-
-–
-
-Verbindung zum Gebäudeeingang
 
 X
 
@@ -2284,21 +2184,17 @@ X
 
 –
 
-Stockwerk
-
-X
-
-X
-
-X
-
-X
+–
 
 –
 
 –
 
-Lage auf dem Stockwerk
+Wohnungen
+Wohnungsnummer des Kantons oder der Gemeinde
+Referenz zu den Grundstücken bei Wohnungen im
+Stockwerkeigentum
+Lokalisierung der Wohnung im Gebäude
 
 X
 
@@ -2308,9 +2204,9 @@ X
 
 X
 
-–
+X
 
-–
+X
 
 Wohnungsstatus
 
@@ -2322,11 +2218,11 @@ X
 
 X
 
-–
+X
 
-–
+X
 
-Baujahr
+Baudatum/Bauperiode und Abbruchdatum/Abbruchperiode
 
 X
 
@@ -2340,7 +2236,10 @@ X
 
 –
 
-Abbruchjahr
+Nutzungsart der Wohnung
+Nutzungseinschränkung der Wohnung (im Sinn des
+Zweitwohnungsgesetzes, ZWG)
+Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig)
 
 X
 
@@ -2354,7 +2253,17 @@ X
 
 –
 
-Nutzungsart der Wohnung (dauernd/zeitweise bewohnt)
+X
+
+–
+
+–
+
+–
+
+–
+
+–
 
 X
 
@@ -2368,35 +2277,7 @@ X
 
 –
 
-Anzahl Zimmer
-
-X
-
-X
-
-X
-
-X
-
-–
-
-–
-
-Fläche
-
-X
-
-X
-
-X
-
-X
-
-–
-
-–
-
-Fixe Kocheinrichtung in der Wohnung
+Wohnungsdimensionen (Fläche)
 
 X
 
@@ -2424,7 +2305,21 @@ X
 
 –
 
-Angaben zu Bauprojekten
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Bauprojekte
+Bauprojektidentifikator des BFS (EPROID)
+Politische Gemeinde
 
 X
 
@@ -2438,7 +2333,7 @@ X
 
 –
 
-Angaben zur Baustatistik
+Referenz zu den Grundstücken
 
 X
 
@@ -2452,13 +2347,119 @@ X
 
 –
 
-Wohnungen
+Beschreibung des Bauprojekts
 
-Bauprojekte und Baustatistik
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Bauherrschaft
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Art der Arbeiten
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Projektkosten
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Projektstatus (Stand Bauverfahren)
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Typ der Ausnahmebewilligung
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Anzahl Gebäude des Bauprojekts
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Anzahl Wohnungen des Bauprojekts
+
+X
+
+–
+
+–
+
+–
+
+–
+
+–
 
 – = keine Berechtigung
-
-1
 
 X = Berechtigung
 
@@ -2493,8 +2494,6 @@ Löschen einer fehlerfassten Wohnung
 Nutzungsänderung einer Wohnung
 
 C
-
-2
 
 Bauprojekte
 
@@ -2585,6 +2584,7 @@ X
 X
 
 Lustat Statistik Luzern
+
 Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
@@ -2688,7 +2688,7 @@ M5
 
 X
 
-–
+X
 
 –
 
@@ -2720,7 +2720,7 @@ M6
 
 X
 
-–
+X
 
 A
 
@@ -2802,6 +2802,24 @@ X
 
 –
 
+DS Asyl- und Flüchtlingswesen: Stab
+
+M4
+
+X
+
+X
+
+–
+
+KT
+
+X
+
+–
+
+–
+
 Luzerner Polizei
 
 M4
@@ -2844,7 +2862,7 @@ M4
 
 X
 
-–
+X
 
 A
 
@@ -2963,20 +2981,20 @@ X = Berechtigung
 (1) Merkmalsgruppe gemäss Anhang A2-1
 (2) Eidgenössischer Gebäudeidentifikator
 (3) Eidgenössischer Wohnungsidentifikator
-(4) Bezug von Ereignismeldungengemäss Anhang A2-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
+(4) Bezug von Ereignismeldungen gemäss Anhang A2-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
 (5) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
 (6) Historie: Berechtigung, bisherige Verläufe eines Gebäudes oder einer Wohnung auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (7) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
-3
-
 Anhang 3
-(Stand 01.01.2019)
+(Stand 01.01.2020)
+
 Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister
 (§ 11 Registergesetz, § 4 Registerverordnung)
 A3-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
+Gemeindenummer und -name des Bundesamts für Statistik
 
 Merkmalsgruppen
 M1
@@ -2999,6 +3017,7 @@ X
 
 X
 
+Unternehmen
 Name des Unternehmens
 
 X
@@ -3155,7 +3174,7 @@ X
 
 –
 
-Datum des Eintrags/der Löschung im Handelsregister
+Datum des Eintrags / der Löschung im Handelsregister
 
 X
 
@@ -3203,6 +3222,7 @@ X
 
 –
 
+Örtliche Einheiten (Arbeitsstätten)
 Name des Betriebs
 
 X
@@ -3322,13 +3342,6 @@ X
 X
 
 X
-–
-
-Gemeindenummer und -name des Bundesamts für Statistik
-
-Unternehmen
-
-Örtliche Einheiten (Arbeitsstätten)
 
 Saisonale Tätigkeit
 
@@ -3337,6 +3350,8 @@ X
 X
 
 X
+
+–
 
 –
 
@@ -3404,21 +3419,15 @@ X
 
 – = keine Berechtigung
 
-1
-
 X = Berechtigung
 
-A3-2
-
-Ereignisgruppen
-
+A3-2 Ereignisgruppen
 Ereignisgruppen
 A
 
 Unternehmen
 
 Ereignisse
-
 Zugang
 Abgang
 Andere Mutation
@@ -3439,20 +3448,20 @@ Namensänderung
 
 C
 
-2
-
 Übrige
 
 Änderung statistischer und technischer Merkmale
 
-A3-3
-
-Zugriffsberechtigung Stellen
+A3-3 Zugriffsberechtigung Stellen
 Merkmalsgruppe
 
 Stellen
 Lustat Statistik Luzern
+
 Zentrale Statistikstelle und registerführende Stelle
+
+Gemeinden
+Einwohnerkontrolle, Steueramt
 
 Identifikatoren
 ENTID BURID EGID
@@ -3517,9 +3526,6 @@ X
 
 X
 
-Gemeinden
-Einwohnerkontrolle, Steueramt
-
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
 DS Landwirtschaft und Wald
@@ -3542,7 +3548,7 @@ X
 
 X
 
-DS Raum und Wirtschaft (rawi):Raumentwicklung
+DS Raum und Wirtschaft (rawi): Raumentwicklung
 
 M3
 
@@ -3562,7 +3568,7 @@ X
 
 X
 
-DS rawi:Baubewilligungen
+DS rawi: Baubewilligungen
 
 M3
 
@@ -3582,7 +3588,7 @@ KT
 
 –
 
-DS rawi:Geoinformation
+DS rawi: Geoinformation
 
 M5
 
@@ -3656,23 +3662,33 @@ X
 
 Finanzdepartement
 DS Steuern
+DS Finanzen
 
+M3
 M3
 
 X
+X
 
+X
 X
 
 –
+X
 
+A, B
 A, B
 
 KT
+KT
 
 –
-
 X
 
+X
+X
+
+X
 X
 
 DS Gesundheit und Sport
@@ -3697,7 +3713,7 @@ X
 
 DS Lebensmittelkontrolle und Verbraucherschutz
 
-M4
+M2
 
 X
 
@@ -3709,7 +3725,7 @@ A, B
 
 KT
 
-–
+X
 
 X
 
@@ -3916,6 +3932,26 @@ X
 
 X
 
+Staatsanwaltschaft
+
+M3
+
+X
+
+X
+
+X
+
+A, B
+
+KT
+
+X
+
+X
+
+X
+
 Gerichte
 Kantonsgericht
 
@@ -3989,10 +4025,8 @@ X = Berechtigung
 (2) Unternehmensidentifikator, Handelsregisteridentifikator
 (3) BUR-Nummer: Betriebsidentifikator der örtlichen Einheit im Betriebs- und Unternehmensregister (BUR)
 (4) Eidgenössischer Gebäudeidentifikator
-(5) Bezug von Ereignismeldungengemäss Anhang A3-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
+(5) Bezug von Ereignismeldungen gemäss Anhang A3-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
 (6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
 (7) Historie: Berechtigung, bisherige Verläufe eines Unternehmens oder Betriebs auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
-
-3
