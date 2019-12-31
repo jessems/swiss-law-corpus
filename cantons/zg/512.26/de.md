@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/1700/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/2026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Kostenersatz für polizeiliche Leistungen
 
-Vom 11. Dezember 2007 (Stand 1. Januar 2018)
+Vom 11. Dezember 2007 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -90,6 +90,13 @@ beschliesst:
 - c) die Begleitung zu medizinischen Abklärungen und Polizeigewahrsam für jede begleitete und in Gewahrsam genommene Person Fr. 780.–;
 - d) die Betreuung und Begleitung Unmündiger, deren Obhutsberechtigte den fürsorglichen Pflichten nicht nachkommen, die Stundenpauschale pro eingesetzte Person.
 
+###### § 3e \* Pauschalen für den Polizeiaufwand bei Zwangsmassnahmen in Betreibungs- und Konkursverfahren
+
+<sup>1</sup> Die Polizei verrechnet pro Auftrag für
+
+- a) das Zustellen von Unterlagen an Schuldnerinnen und Schuldner Fr. 30.–;
+- b) das Zuführen von Schuldnerinnen und Schuldnern an Betreibungs- oder Konkursämter Fr. 60.–.
+
 ###### § 4 Teuerung
 
 <sup>1</sup> Die Stunden- und die Aufwandpauschalen basieren auf dem Landesindex der Konsumentenpreise Stand August 2007: 101.0 Punkte, Basis Dezember 2005 = 100 Punkte. \*
@@ -151,6 +158,7 @@ GS 29, 549
 | 28.11.2017 | 01.01.2018 | § 3d | eingefügt | GS 2017/074 |
 | 28.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017/074 |
 | 28.11.2017 | 01.01.2018 | § 4 Abs. 2 | geändert | GS 2017/074 |
+| 09.07.2019 | 01.01.2020 | § 3e | eingefügt | GS 2019/067 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -179,6 +187,7 @@ GS 29, 549
 | § 3b | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
 | § 3c | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
 | § 3d | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
+| § 3e | 09.07.2019 | 01.01.2020 | eingefügt | GS 2019/067 |
 | § 4 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/074 |
 | § 4 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/074 |
 
