@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "314.11"
 title: "Verordnung zum Gesetz über die Beteiligungen (Public Corporate Governance)"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180667/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/222359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32083"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Beteiligungen (Public Corporate
 Governance) (PCGV)
-Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+Vom 12. Dezember 2017 (Stand 1. Januar 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 11 des Gesetzes vom 15. Juni 20172) über die Beteiligungen (Public Corporate Governance, PCGG),
 beschliesst:
-
 1 Aufgaben und Zuständigkeiten
 § 1
 Regierungsrat
@@ -45,8 +44,7 @@ a.
 Vorbereitung der Geschäfte des Regierungsrats, insbesondere im Zusammenhang mit:
 1.
 der Eigentümerstrategie;
-2.
-einer Leistungsvereinbarung;
+2. * …
 3.
 dem Wahlbeschluss;
 4.
@@ -120,9 +118,9 @@ Verfahrenspartei involviert ist.
 
 GS 2017.078
 
-3
-
 314.11
+
+3
 
 § 5
 Kommunikation gegenüber Dritten
@@ -169,47 +167,21 @@ Eigentümergespräch.
 3
 Der Kanton überprüft die Eigentümerstrategie mindestens alle 4 Jahre.
 
+3 Leistungsvereinbarung
+§ 10 *
+
+…
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.078
 
-4
-
 314.11
 
-3 Leistungsvereinbarung
-§ 10
-Begriff und Inhalt
-1
-Bestellt der Kanton bei der Beteiligung zu entschädigende, genau spezifizierte und quantifizierte Leistungen, schliesst er mit ihr eine Leistungsvereinbarung
-ab.
-2
-Die Leistungsvereinbarung beschreibt die zu erfüllende öffentliche Aufgabe
-hinsichtlich:
-a.
-Menge, Qualität und Preis der Leistungen;
-b.
-Zeit und Dauer des Auftrags;
-c.
-Modalitäten der Abgeltungen;
-d.
-Verantwortlichkeiten der Vertragsparteien;
-e.
-Auflagen und Bedingungen;
-f.
-Folgen bei Schlecht- oder Nichterfüllung;
-g.
-Berichterstattung.
-§ 11
-Dauer und Überprüfung
-1
-Leistungsvereinbarungen sind grundsätzlich mehrjährig auszugestalten und
-zu befristen.
-2
-Bei Bedarf wird die Leistungsvereinbarung in eine mehrjährige Rahmenleis tungsvereinbarung und eine 1-jährige Jahresleistungsvereinbarung aufgeteilt.
-3
-Der Kanton prüft periodisch die Notwendigkeit des Leistungseinkaufs und die
-Effizienz der anbietenden Institution.
+4
+§ 11 *
+
+…
 
 4 Eigentümergespräch
 § 12
@@ -224,16 +196,7 @@ Steuerung der Beteiligung erforderlich.
 Seitens Kanton nehmen die zuständige Direktion und die Koordinationsstelle
 Beteiligungen und seitens Beteiligung je 1 Vertretung des strategischen Führungsorgans und der Geschäftsleitung teil.
 4
-Kanton und Beteiligung können im Fall von wichtigen Ereignissen und Ent wicklungen kurzfristig zusätzliche Gespräche einberufen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.078
-
-5
-
-314.11
-
+Kanton und Beteiligung können im Fall von wichtigen Ereignissen und Entwicklungen kurzfristig zusätzliche Gespräche einberufen.
 § 13
 Inhalt
 1
@@ -265,7 +228,16 @@ Ausschüttungsplanung.
 Risikoerfassung
 1
 Für die Erfassung der Risiken im Kanton gilt die Verordnung vom 9. April
-20131) über das Risikomanagement.
+20134) über das Risikomanagement.
+4) GS 38.0098, SGS 140.16
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.078
+
+5
+
+314.11
 
 6 Berichterstattung im Kanton
 § 15
@@ -274,18 +246,7 @@ Berichterstattung im Kanton
 Der Kanton verfasst einmal pro Jahr einen Beteiligungsbericht über sämtliche
 Beteiligungen.
 2
-Für jede Beteiligung besteht ein mindestens jährlich aktualisiertes Faktenblatt,
-das die wichtigsten Fakten pro Beteiligung aufführt.
-
-1) GS 38.0098, SGS 140.16
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.078
-
-6
-
-314.11
+Für jede Beteiligung besteht ein mindestens jährlich aktualisiertes Faktenblatt, das die wichtigsten Fakten pro Beteiligung aufführt.
 
 7 Besetzung des strategischen Führungsorgans
 § 16
@@ -300,9 +261,9 @@ PCGG.
 § 17
 Anforderungsprofil
 1
-Soweit dem Kanton Wahlbefugnisse oder Vorschlagsrechte zustehen, besteht
-für die betreffende Beteiligung ein spezifisches Anforderungsprofil für das einzelne Mitglied des strategischen Führungsorgans, für das Präsidium sowie für
-das Gremium als Ganzes.
+Soweit dem Kanton Wahlbefugnisse oder Vorschlagsrechte zustehen, besteht für die betreffende Beteiligung ein spezifisches Anforderungsprofil für das
+einzelne Mitglied des strategischen Führungsorgans, für das Präsidium sowie
+für das Gremium als Ganzes.
 2
 Die Beteiligung entwirft die Anforderungsprofile unter Beachtung folgender
 Vorgaben:
@@ -325,9 +286,18 @@ h.
 Vielfalt und Interdisziplinarität;
 i.
 kein Rollenkonflikt, insbesondere keine Aufgaben beim Kanton als Regulator.
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.078
+
+6
+
+314.11
+
 Die Anforderungsprofile werden vor jeder Erneuerungswahl (Ersatzwahl oder
 Gesamterneuerungswahl) auf Aktualität überprüft und bei Bedarf überarbeitet.
+3
+
 § 18
 Mandatierung der Kantonsvertretung
 1
@@ -336,14 +306,6 @@ Kantonsvertretungen unterzeichnen im Hinblick auf ihre Wahl einen Mandatsvertrag
 Der Mandatsvertrag kommt mit dem Wahlbeschluss des Regierungsrates zustande.
 3
 Bei Ausnahmen im Sinne von § 7 Abs. 2 PCGG gilt das bestehende Arbeitsoder Amtsverhältnis als Mandat.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.078
-
-7
-
-314.11
-
 § 19
 Pflichten der Kantonsvertretung
 1
@@ -380,10 +342,10 @@ GS 2017.078
 
 314.11
 
-8
+7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -402,6 +364,36 @@ Erlass
 Erstfassung
 
 GS 2017.078
+
+17.12.2019
+
+01.01.2020
+
+§ 2 Abs. 2, lit. a., 2.
+
+aufgehoben
+
+GS 2019.082
+
+17.12.2019
+
+01.01.2020
+
+§ 10
+
+aufgehoben
+
+GS 2019.082
+
+17.12.2019
+
+01.01.2020
+
+§ 11
+
+aufgehoben
+
+GS 2019.082
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -409,12 +401,12 @@ GS 2017.078
 
 314.11
 
-9
+8
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -431,6 +423,36 @@ Erlass
 Erstfassung
 
 GS 2017.078
+
+§ 2 Abs. 2, lit. a., 2.
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+GS 2019.082
+
+§ 10
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+GS 2019.082
+
+§ 11
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+GS 2019.082
 
 * Änderungstabellen am Schluss des Erlasses
 
