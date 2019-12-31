@@ -3,196 +3,103 @@ jurisdiction: "AI"
 number: "836.010"
 title: "Verordnung über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2148/de"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/836.010/versions/2146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/764"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 836.010
 
 Verordnung über die Familienzulagen
+
 (FZV)
-vom 20. Oktober 2008 (Stand 1. Januar 2009)
+
+vom 20.10.2008 (Stand 01.01.2020)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 5 Abs. 2 und Art. 8 des Gesetzes vom 27. April 2008 über
-die Familienzulagen (FZG) und Art. 27 Abs. 1 der Kantonsverfassung vom
-24. Wintermonat 1872,
+
+gestützt auf Art. 5 Abs. 2 und Art. 8 des Gesetzes vom 27. April 2008 über die Familienzulagen (FZG) und Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Aufsicht
+###### Art. 1 Aufsicht
 
-Die Standeskommission übt die Aufsicht über die Familienausgleichskassen aus.
-1
+<sup>1</sup> Die Standeskommission übt die Aufsicht über die Familienausgleichskassen aus.
 
-Sie nimmt die Registrierungen von Durchführungsstellen nach Art. 14 lit. c
-des Bundesgesetzes über die Familienzulagen (FamZG) vom 24. März 2006
-entgegen.
-2
+<sup>2</sup> Sie nimmt die Registrierungen von Durchführungsstellen nach Art. 14 lit. c des Bundesgesetzes über die Familienzulagen (FamZG) vom 24. März 2006 entgegen.
 
-Sie überwacht die gesamte Geschäftsführung der kantonalen Familienausgleichskasse und erlässt das Geschäftsreglement.
-3
+<sup>3</sup> Sie überwacht die gesamte Geschäftsführung der kantonalen Familienausgleichskasse und erlässt das Geschäftsreglement.
 
-4
+<sup>4</sup> Sie erstattet dem Grossen Rat jährlich Bericht.
 
-Sie erstattet dem Grossen Rat jährlich Bericht.
+###### Art. 2 Kassenrevision und Arbeitgeberkontrolle
 
-Art. 2
-1
+<sup>1</sup> Die Familienausgleichskassen sind jährlich zu revidieren.
 
-Kassenrevision und Arbeitgeberkontrolle
+<sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu überprüfen.
 
-Die Familienausgleichskassen sind jährlich zu revidieren.
+<sup>3</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 über die Kassenrevisionen und die Arbeitgeberkontrollen sind anwendbar.
 
-Die den Familienausgleichskassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu überprüfen.
-2
+###### Art. 3 Auskünfte
 
-Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 über die Kassenrevisionen und die Arbeitgeberkontrollen sind anwendbar.
-3
+<sup>1</sup> Die Verwaltungs- und Rechtspflegebehörden des Kantons und die Bezirke sind verpflichtet, den Organen der Familienausgleichskassen die zur Durchführung des Gesetzes über die Familienzulagen erforderlichen Auskünfte kostenlos zu erteilen.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 4 Auskunfts- und Meldepflicht
 
-836.010
-Art. 3
+<sup>1</sup> Wer Zulagen beansprucht oder bezieht oder als Arbeitgeber der Zulagenordnung für Arbeitnehmende unterstellt ist, muss
 
-Kanton Appenzell Innerrhoden
-Auskünfte
+- a) den Durchführungsstellen über die massgebenden Verhältnisse wahrheitsgetreu und vollständig Auskunft erteilen;
+- b) den Durchführungsstellen Tatsachen, die den Anspruch auf Zulagen oder deren Berechtigung verändern, melden.
 
-Die Verwaltungs- und Rechtspflegebehörden des Kantons und die Bezirke
-sind verpflichtet, den Organen der Familienausgleichskassen die zur Durchführung des Gesetzes über die Familienzulagen erforderlichen Auskünfte
-kostenlos zu erteilen.
-1
+###### Art. 4a \* Höhe der Familienzulagen
 
-Art. 4
+<sup>1</sup> Die Kinder- und die Ausbildungszulage liegen je Fr. 30.-- pro Monat und Kind über den Mindestansätzen gemäss der Bundesgesetzgebung.
 
-Auskunfts- und Meldepflicht
+# II. Kantonale Familienausgleichskasse
 
-Wer Zulagen beansprucht oder bezieht oder als Arbeitgeber der Zulagenordnung für Arbeitnehmende unterstellt ist, muss
-1
+###### Art. 5 Kassenvorsteher
 
-a)
-b)
+<sup>1</sup> Der Kassenvorsteher ist das geschäftsführende Organ der kantonalen Familienausgleichskasse. Er ist für die Geschäftsführung gegenüber der Standeskommission verantwortlich.
 
-den Durchführungsstellen über die massgebenden Verhältnisse
-wahrheitsgetreu und vollständig Auskunft erteilen;
-den Durchführungsstellen Tatsachen, die den Anspruch auf Zulagen
-oder deren Berechtigung verändern, melden.
+###### Art. 6 Kasse
 
-II. Kantonale Familienausgleichskasse
-Art. 5
+<sup>1</sup> Für die Verwaltung der kantonalen Familienausgleichskasse wird eine eigenständige Rechnung geführt. Die Jahresrechnung ist zusammen mit dem Jahresbericht der Standeskommission zuhanden des Grossen Rates vorzulegen.
 
-Kassenvorsteher
+###### Art. 7 Anmeldung
 
-Der Kassenvorsteher ist das geschäftsführende Organ der kantonalen Familienausgleichskasse. Er ist für die Geschäftsführung gegenüber der Standeskommission verantwortlich.
-1
+<sup>1</sup> Der Anspruch auf Kinderzulagen ist bei der kantonalen Familienausgleichskasse mit dem vorgeschriebenen Formular (Meldeschein) geltend zu machen.
 
-Art. 6
+###### Art. 8 Verwaltungskosten
 
-Kasse
+<sup>1</sup> Die kantonale Familienausgleichskasse hat der kantonalen AHV-Ausgleichskasse die aus dem Vollzug der Familienzulagengesetzgebung entstehenden Verwaltungskosten zu vergüten.
 
-Für die Verwaltung der kantonalen Familienausgleichskasse wird eine
-eigenständige Rechnung geführt. Die Jahresrechnung ist zusammen mit
-dem Jahresbericht der Standeskommission zuhanden des Grossen Rates
-vorzulegen.
-1
+<sup>2</sup> Die Verwaltungskosten der kantonalen Familienausgleichskasse werden gestützt auf Art. 7 FZG gemäss dem jeweiligen Anteil der ausgerichteten Familienzulagen am gesamten Familienzulagenvolumen aufgeteilt auf die Arbeitgeber einerseits sowie den Kanton für die Nichterwerbstätigen andererseits.
 
-Art. 7
+###### Art. 9 Kantonsbeitrag
 
-Anmeldung
+<sup>1</sup> Der Kantonsbeitrag wird jährlich aufgrund der Vorjahreszahlen ausgerichtet.
 
-Der Anspruch auf Kinderzulagen ist bei der kantonalen Familienausgleichskasse mit dem vorgeschriebenen Formular (Meldeschein) geltend zu machen.
-1
+# III. Schlussbestimmung
 
-2
+###### Art. 10 Inkrafttreten
 
-Kanton Appenzell Innerrhoden
-Art. 8
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 2009 in Kraft.
 
-836.010
+cGS -
 
-Verwaltungskosten
+# Änderungstabelle – Nach Beschluss
 
-Die kantonale Familienausgleichskasse hat der kantonalen AHV-Ausgleichskasse die aus dem Vollzug der Familienzulagengesetzgebung entstehenden Verwaltungskosten zu vergüten.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 20.10.2008 | 01.01.2009 | Erlass | Erstfassung | - |
+| 21.10.2019 | 01.01.2020 | Art. 4a | eingefügt | 2019-35 |
 
-Die Verwaltungskosten der kantonalen Familienausgleichskasse werden
-gestützt auf Art. 7 FZG gemäss dem jeweiligen Anteil der ausgerichteten Familienzulagen am gesamten Familienzulagenvolumen aufgeteilt auf die
-Arbeitgeber einerseits sowie den Kanton für die Nichterwerbstätigen andererseits.
-2
+# Änderungstabelle – Nach Artikel
 
-Art. 9
-
-Kantonsbeitrag
-
-Der Kantonsbeitrag wird jährlich aufgrund der Vorjahreszahlen ausgerichtet.
-1
-
-III. Schlussbestimmung
-Art. 10
-
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 2009 in Kraft.
-1
-
-3
-
-836.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-20.10.2008
-
-01.01.2009
-
-Erlass
-
-Erstfassung
-
--
-
-4
-
-836.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-20.10.2008
-
-01.01.2009
-
-Erstfassung
-
--
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 20.10.2008 | 01.01.2009 | Erstfassung | - |
+| Art. 4a | 21.10.2019 | 01.01.2020 | eingefügt | 2019-35 |
