@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/46107/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/46108/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza cantonale sulla protezione della natura e del
 paesaggio (OCNP)
-del 18 aprile 2011 (stato 1 dicembre 2012)
+del 18 aprile 2011 (stato 1 gennaio 2020)
 
 emanata dal Governo il 18 aprile 2011
 visto l'art. 45 della Costituzione cantonale1)
@@ -41,7 +41,7 @@ paesaggio vengono nominati dal Governo per un periodo di carica di quattro anni.
 La Commissione è composta da al massimo nove membri.
 2
 Per la composizione della Commissione bisogna considerare i diversi settori di
-competenza conformemente all'articolo 1 della legge cantonale sulla protezione della natura e del paesaggio 2).
+competenza conformemente all'articolo 1 della legge cantonale sulla protezione della natura e del paesaggio2).
 
 1)
 2)
@@ -99,13 +99,12 @@ nella stessa regione.
 2
 Le domande di stanziamento di mezzi per misure compensative vanno indirizzate
 al servizio specializzato.
-
 2
 
 496.100
 3
 
-Il servizio specializzato esamina le domande presentate. La competenza per la concessione di mezzi si conforma all'articolo 21. *
+Il servizio specializzato esamina le domande presentate. La competenza per la con cessione di mezzi si conforma all'articolo 21. *
 
 2.2. PROTEZIONE DELLA NATURA
 2.2.1. Protezione dei biotopi
@@ -133,7 +132,7 @@ possibile le superfici per l'avvicendamento delle colture vanno protette.
 Le domande di stanziamento di mezzi per misure compensative vanno indirizzate
 all'ufficio specializzato.
 3
-Il servizio specializzato esamina le domande presentate. La competenza per la concessione di mezzi si conforma all'articolo 21. *
+Il servizio specializzato esamina le domande presentate. La competenza per la con cessione di mezzi si conforma all'articolo 21. *
 Art. 9
 Siepi e boschetti campestri
 1
@@ -227,7 +226,7 @@ Domande
 Le domande di sussidio vanno inoltrate al competente servizio specializzato prima
 dell'inizio di eventuali lavori o provvedimenti, corredate della documentazione richiesta.
 2
-I lavori e i provvedimenti possono essere avviati solo dopo la decisione dell'autori tà competente concernente i sussidi.
+I lavori e i provvedimenti possono essere avviati solo dopo la decisione dell'autorità competente concernente i sussidi.
 3
 In casi urgenti l'autorità competente per la concessione dei sussidi può autorizzare
 l'inizio anticipato dei lavori. Questa autorizzazione non dà alcun diritto alla concessione di sussidi.
@@ -282,13 +281,15 @@ del sussidio federale.
 2
 Un sussidio cantonale viene concesso solo se i comuni il cui territorio è incluso nel
 parco partecipano finanziariamente alle spese in misura adeguata.
-3
-L'ammontare del sussidio cantonale, nonché i dettagli della concessione dei sussidi
-vengono disciplinati nel quadro di un accordo di prestazioni con l'ente responsabile
-del parco.
+
 6
 
 496.100
+3
+
+L'ammontare del sussidio cantonale, nonché i dettagli della concessione dei sussidi
+vengono disciplinati nel quadro di un accordo di prestazioni con l'ente responsabile
+del parco.
 Art. 24
 
 3. Provvedimenti di protezione del paesaggio
@@ -310,7 +311,7 @@ Sono considerate computabili le spese che risultano direttamente dalla conservaz
 Art. 25
 b) spese di acquisto
 1
-Il sussidio cantonale all'acquisto di edifici di importanza nazionale degni di protezione ammonta al massimo al 20 per cento del prezzo d'acquisto dell'oggetto secondo la stima ufficiale.
+Il sussidio cantonale all'acquisto di edifici di importanza nazionale degni di protezione ammonta al massimo al 20 per cento del prezzo d'acquisto dell'oggetto secon do la stima ufficiale.
 Art. 26
 c) luoghi di ritrovamenti archeologici
 1
@@ -330,7 +331,6 @@ I sussidi cantonali a progetti di ricerca e a provvedimenti per sensibilizzare l
 3
 I sussidi cantonali a progetti di ricerca dipendono di regola dalle possibilità finanziarie del richiedente, nonché dalle prestazioni dei comuni e di altri enti e istituzioni
 di diritto pubblico.
-
 7
 
 496.100
@@ -361,20 +361,20 @@ Il versamento finale avviene dopo l'esame del conteggio finale e previa presenta
 5. Disposizioni penali
 Art. 30
 
-Procedura di multa disciplinare
-1. Principio
+Procedura di multa disciplinare secondo il diritto cantonale
+1. Principio *
 1
-Le contravvenzioni alle disposizioni cantonali sulla protezione dei funghi possono
-essere punite nella procedura di multa disciplinare secondo la legge d'applicazione
-del Codice di diritto processuale penale svizzero (LACPP) del 16 giugno 2010 1).
+Le contravvenzioni alle disposizioni cantonali sulla protezione dei funghi e delle
+piante possono essere punite nella procedura di multa disciplinare secondo la legge
+d'applicazione del Codice di diritto processuale penale svizzero (LACPP) del 16 giugno 20101). *
 2
-L'ammontare delle multe è elencato nell'appendice 3.
+L'ammontare delle multe è elencato nell'appendice 3. *
 Art. 31
 2. Organi competenti
 1
 Sono autorizzati a riscuotere multe disciplinari gli organi della polizia, del servizio
 forestale, della vigilanza sulla caccia e sulla pesca, delle guardie di confine, nonché i
-sorveglianti ausiliari per la protezione delle piante e dei funghi.
+sorveglianti ausiliari per la protezione delle piante e dei funghi. *
 Art. 32
 3. Rifiuto e denuncia
 1
@@ -397,12 +397,18 @@ L'autore può pagare la multa immediatamente o entro trenta giorni.
 2
 In caso di pagamento immediato viene rilasciata una ricevuta.
 3
-Se l'autore non paga la multa immediatamente, gli viene concesso un periodo di riflessione di trenta giorni a partire dal momento della fatturazione. In caso di paga mento entro il termine, il modulo compilato della multa deve essere distrutto. In
-caso contrario va avviata la procedura penale dinanzi alle autorità amministrative.
+Se l'autore non paga la multa immediatamente, gli viene concesso un periodo di riflessione di trenta giorni a partire dal momento della fatturazione. In caso di paga mento entro il termine, il modulo compilato della multa deve essere distrutto. In caso
+contrario va avviata la procedura penale dinanzi alle autorità amministrative.
 Art. 34
 5. Moduli
 1
 I moduli per la procedura di multa disciplinare devono contenere almeno le indicazioni secondo l'appendice 4.
+Art. 34a *
+Procedura di multa disciplinare secondo il diritto federale
+1
+Gli organi indicati nell'articolo 31 sono competenti per la riscossione di multe disciplinari secondo quanto previsto dalla legislazione federale in materia di multe disciplinari1).
+2
+La procedura si conforma alla legge federale sulle multe disciplinari 2).
 
 6. Disposizioni finali
 Art. 35
@@ -410,34 +416,44 @@ Abrogazione del diritto previgente
 1
 Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
 a)
-disposizioni di attuazione dell'ordinanza sulla protezione della natura e del patrimonio culturale del 16 dicembre 19851);
+disposizioni di attuazione dell'ordinanza sulla protezione della natura e del patrimonio culturale del 16 dicembre 19853);
 b)
 ordinanza sulla protezione dei funghi (Ordinanza protezione funghi, OPF) del
-9 dicembre 19962);
+9 dicembre 19964);
 c)
 regolamento per i sorveglianti ausiliari al servizio della protezione delle piante
-e dei funghi del 7 luglio 19753);
+e dei funghi del 7 luglio 19755);
 d)
-regolamento per il versamento di sussidi alle misure della protezione della natura e dei beni culturali del 19 febbraio 19914).
-Art. 36
-Entrata in vigore
-1
-La presente ordinanza entra in vigore insieme alla legge cantonale sulla protezione
-della natura e del paesaggio 5).
+regolamento per il versamento di sussidi alle misure della protezione della natura e dei beni culturali del 19 febbraio 19916).
 
 1)
 2)
 3)
 4)
 5)
+6)
 
+RS 741.03; RS 741.031
+RS 741.03
 AGS 1985, 1587
 AGS 1996, 3786
 AGS 1975, 849
 AGS 1991, 2747
-1° maggio 2011
 
 9
+
+496.100
+Art. 36
+Entrata in vigore
+1
+La presente ordinanza entra in vigore insieme alla legge cantonale sulla protezione
+della natura e del paesaggio5).
+
+5)
+
+10
+
+1° maggio 2011
 
 496.100
 
@@ -451,8 +467,12 @@ Decisione
 25.09.2012
 25.09.2012
 25.09.2012
-
-10
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
 
 Entrata in vigore
 01.05.2011
@@ -463,6 +483,12 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
@@ -473,6 +499,12 @@ Art. 4 cpv. 3
 Art. 6 cpv. 3
 Art. 7 cpv. 4
 Art. 8 cpv. 3
+Art. 30
+Art. 30 cpv. 1
+Art. 30 cpv. 2
+Art. 31 cpv. 1
+Art. 34a
+Allegato 3
 
 Cambiamento
 prima versione
@@ -483,9 +515,22 @@ modifica
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+nome e contenuto modificati
 
 Rimando AGS
--
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+
+11
 
 496.100
 
@@ -499,6 +544,14 @@ Art. 8 cpv. 3
 Art. 12 cpv. 1
 Art. 12 cpv. 3
 Art. 12 cpv. 5
+Art. 30
+Art. 30 cpv. 1
+Art. 30 cpv. 2
+Art. 31 cpv. 1
+Art. 34a
+Allegato 3
+
+12
 
 Decisione
 18.04.2011
@@ -509,6 +562,12 @@ Decisione
 05.07.2011
 05.07.2011
 05.07.2011
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
 
 Entrata in vigore
 01.05.2011
@@ -519,6 +578,12 @@ Entrata in vigore
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Cambiamento
 prima versione
@@ -529,11 +594,20 @@ modifica
 modifica
 modifica
 introduzione
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+nome e contenuto modificati
 
 Rimando AGS
--
-
-11
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
 
 496.100-A1
 
@@ -651,15 +725,20 @@ Chiocciola
 
 496.100-A3
 
-Appendice 3: Elenco delle multe per infrazioni alle
-disposizioni sulla protezione dei funghi (art. 30 cpv. 2)
-(stato 1° dicembre 2012)
+Appendice 3: elenco delle multe in caso di contravvenzioni
+alle disposizioni sulla protezione dei funghi e delle piante
+(art. 30 cpv. 2)
+(Stato 1° gennaio 2020)
 
-1. Raccolta di funghi in aree di protezione dei funghi
+1.
+
+Contravvenzioni alle disposizioni sulla protezione dei funghi
+
+1.1. Raccolta di funghi in aree di protezione dei funghi
 400.–
-2. Raccolta di funghi durante il periodo in cui vige il divieto
+1.2. Raccolta di funghi durante il periodo in cui vige il divieto
 200.–
-3. Superamento della quantità ammessa:
+1.3. Superamento della quantità ammessa:
 fino a 1/2 kg
 50.–
 fino a 1 kg
@@ -674,13 +753,28 @@ fino a 5 kg
 500.–
 In caso di superamento della limitazione quantitativa di oltre 5 kg, gli organi
 responsabili avviano la procedura penale dinanzi alle autorità amministrative.
-4. Raccolta in gruppi di oltre 3 persone, ciascuno
+1.4. Raccolta in gruppi di oltre 3 persone, ciascuno
 100.–
-5. Utilizzo di rastrelli, zappe e altri arnesi
+1.5. Utilizzo di rastrelli, zappe e altri arnesi
 200.–
-6. Distruzione volontaria di funghi
+1.6. Distruzione volontaria di funghi
 200.–
+
+2.
+
+Contravvenzioni alle disposizioni di protezione delle piante
+
+2.1. Cogliere, scavare e strappare senza autorizzazione non più di cinque piante in
+zone di protezione della flora (art. 21 cpv. 1 LCNP1)
+400.–
+2.2. Raccogliere, dissotterrare, sradicare, trasportare, offrire in vendita, vendere,
+acquistare o distruggere senza autorizzazione non più di cinque piante selvatiche conformemente all'appendice 2
+100.–
 Se è soddisfatta più di una fattispecie, le multe vengono cumulate.
+
+1
+
+CSC 496.000
 
 1
 
