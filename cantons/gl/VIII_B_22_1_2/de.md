@@ -3,20 +3,20 @@ jurisdiction: "GL"
 number: "VIII B/22/1/2"
 title: "Statuten für den Abwasserverband Glarnerland"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/33751/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6864"
 format: "pdf"
 ---
 
 VIII B/22/1/2
 Statuten für den Abwasserverband Glarnerland
-Vom 12. Juni 2012 (Stand 1. Januar 2016)
+Vom 12. Juni 2012 (Stand 1. Januar 2020)
 
 Der Abwasserverband Glarnerland,
-gestützt auf Artikel 3 Absatz 2 des Einführungsgesetzes zum Bundesgesetz
-über den Gewässerschutz1) sowie der Vereinbarung über Bau und Betrieb
-der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom
+gestützt auf Artikel 3 des Einführungsgesetzes zum Bundesgesetz über den
+Schutz der Gewässer1) sowie der Vereinbarung über Bau und Betrieb der
+gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom
 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus2), *
 erlässt:
 
@@ -25,10 +25,12 @@ Art. 1
 
 Mitgliedgemeinden, Name und Rechtspersönlichkeit
 
-Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen und
-Schänis bilden unter dem Namen «Abwasserverband Glarnerland (AVG)»
-(nachfolgend Verband genannt) einen Zweckverband mit eigener Rechtspersönlichkeit gemäss Artikel 3 Absatz 2 des Einführungsgesetzes des Kantons
-Glarus zum Bundesgesetz über den Gewässerschutz sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus.
+Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen, Schänis
+und Quarten bilden unter dem Namen «Abwasserverband Glarnerland
+(AVG)» (nachfolgend Verband genannt) einen Zweckverband mit eigener
+Rechtspersönlichkeit gemäss Artikel 3 Absatz 1 des Einführungsgesetzes
+des Kantons Glarus zum Bundesgesetz über den Schutz der Gewässer sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen
+und Glarus. *
 1
 
 Art. 2
@@ -99,8 +101,8 @@ Art. 6
 
 Zusammensetzung
 
-Die Delegiertenversammlung setzt sich aus insgesamt 15 Vertretern der
-Mitgliedgemeinden zusammen.
+Die Delegiertenversammlung setzt sich aus insgesamt 21 Vertretern der
+Mitgliedgemeinden zusammen. *
 2
 Jede Mitgliedgemeinde hat Anrecht auf mindestens einen Delegierten.
 3
@@ -128,28 +130,24 @@ Befugnisse
 
 Die Delegiertenversammlung ist zuständig für:
 a.
-die Wahl des Präsidenten des Verbandes sowie der übrigen Mitglieder
-der Vorsteherschaft des Verbandes. Die Mitglieder der Vorsteherschaft
-müssen einer Mitgliedgemeinde angehören. Mitglieder der Delegiertenversammlung, die in die Vorsteherschaft gewählt werden, verlieren
-ihre Eigenschaft als Delegierte;
+die Wahl des Präsidenten des Verbandes sowie der übrigen Mitglieder der Vorsteherschaft des Verbandes. Die Mitglieder der Vorsteherschaft müssen einer Mitgliedgemeinde angehören. Mitglieder der Delegiertenversammlung, die in die Vorsteherschaft
+gewählt werden, verlieren ihre Eigenschaft als Delegierte;
 b.
-die Wahl des Aktuars und des Rechnungsführers des Verbandes und
-der Stimmenzähler; Aktuar und Rechnungsführer müssen nicht einer
-Mitgliedgemeinde angehören;
+die Wahl des Aktuars und des Rechnungsführers des Verbandes
+und der Stimmenzähler; Aktuar und Rechnungsführer müssen
+nicht einer Mitgliedgemeinde angehören;
 c.
 die Wahl der Revisionsstelle;
 d.
-die Aufsicht über die Verwaltung des Verbandes sowie über den Bau,
-Unterhalt und Betrieb der Anlagen;
+die Aufsicht über die Verwaltung des Verbandes sowie über den
+Bau, Unterhalt und Betrieb der Anlagen;
 e.
 die Festsetzung des Voranschlages (Budget);
-f.
-die Beschlussfassung über neue einmalige Ausgaben für den gleichen
-Zweck und für Zusatzkredite bis zum Bruttobetrag von 2 Millionen
-Franken;
+f. *
+die Beschlussfassung über neue einmalige Ausgaben für den gleichen Zweck und für Zusatzkredite bis zum Bruttobetrag von 3 Millionen Franken;
 g.
-die Beschlussfassung über neue wiederkehrende Ausgaben für den
-gleichen Zweck bis zum Betrag von 100’000 Franken im Jahr;
+die Beschlussfassung über neue wiederkehrende Ausgaben für
+den gleichen Zweck bis zum Betrag von 100’000 Franken im Jahr;
 h.
 die Genehmigung der Jahresrechnung und den Bericht der Revisionsstelle;
 i.
@@ -157,18 +155,21 @@ die Genehmigung des Protokolls der Delegiertenversammlung;
 k.
 die Begutachtung sämtlicher Vorlagen und Anträge an die Mitgliedgemeinden;
 l.
-die Anpassung der Statuten gemäss Artikel 42 Absatz 2 und die Antragstellung über Abänderung der Statuten zuhanden der Mitgliedgemeinden;
-m. den Erlass des Mitarbeiterreglements des Verbandes;
+die Anpassung der Statuten gemäss Artikel 42 Absatz 2 und die
+Antragstellung über Abänderung der Statuten zuhanden der Mitgliedgemeinden;
+m.
+den Erlass des Mitarbeiterreglements des Verbandes;
 n.
-Beschlüsse betreffend die Genehmigung, Änderung oder Kündigung
-von Verträgen mit andern Körperschaften oder mit privaten Personen
-über die Aufgaben des Verbandes;
+Beschlüsse betreffend die Genehmigung, Änderung oder Kündigung von Verträgen mit andern Körperschaften oder mit privaten
+Personen über die Aufgaben des Verbandes;
 o.
 die Festsetzung der Berechnungsgrundlagen für den Betriebskostenverteiler;
 p.
 die Festsetzung von Taggeldern, festen Vergütungen und Entschädigungen an die Mitglieder der Verbandsorgane;
 q.
-jedes weitere Geschäft, das aufgrund der Gesetzgebung oder der vorliegenden Statuten der Delegiertenversammlung vorbehalten ist.
+jedes weitere Geschäft, das aufgrund der Gesetzgebung oder der
+vorliegenden Statuten der Delegiertenversammlung vorbehalten
+ist.
 1
 
 Art. 9
@@ -180,16 +181,15 @@ a.
 jährlich mindestens einmal bis spätestens Ende Juni;
 b.
 auf Antrag der Vorsteherschaft binnen zwei Monaten;
-c.
-auf Verlangen einer Mitgliedgemeinde binnen vier Monaten.
 1
 
 3
 
 VIII B/22/1/2
-Die Delegierten haben mindestens 14 Tage vor der Delegiertenversammlung im Besitze der Einladung und der Traktandenliste zu sein.
+c.
+auf Verlangen einer Mitgliedgemeinde binnen vier Monaten.
 2
-
+Die Delegierten haben mindestens 14 Tage vor der Delegiertenversammlung im Besitze der Einladung und der Traktandenliste zu sein.
 Art. 10
 
 Beschlussfassung
@@ -212,7 +212,8 @@ Art. 11
 
 Zusammensetzung
 
-Die Vorsteherschaft besteht aus dem Präsidenten und sechs weiteren Mitgliedern. Die Gemeinden Weesen, Amden und Schänis des Kantons St. Gallen haben zusammen Anspruch auf mindestens einen Sitz.
+Die Vorsteherschaft besteht aus dem Präsidenten und sieben weiteren Mitgliedern. Die Gemeinden Weesen, Amden, Schänis und Quarten des
+Kantons St. Gallen haben zusammen Anspruch auf mindestens zwei Sitze. *
 2
 Die Vorsteherschaft ist Ausführungs- und Vollzugsorgan.
 3
@@ -232,59 +233,56 @@ Der Vorsteherschaft obliegen namentlich:
 a.
 das Erteilen von Projektierungs- und Bauleitungsaufträgen;
 b.
-die Aufsicht über die Projektierungen, deren Genehmigung sowie der
-Verkehr mit den Projektverfassern und den Behörden;
+die Aufsicht über die Projektierungen, deren Genehmigung sowie
+der Verkehr mit den Projektverfassern und den Behörden;
 c.
-der freihändige oder zwangsrechtliche Erwerb von Grund und Rechten
-unter Vorbehalt der Genehmigung der Delegiertenversammlung;
+der freihändige oder zwangsrechtliche Erwerb von Grund und
+Rechten unter Vorbehalt der Genehmigung der Delegiertenversammlung;
 d.
 die Vergebung von Arbeiten und Lieferungen;
 e.
-die Überwachung der Bauausführung im Rahmen des Projektes und
-der Kredite;
+die Überwachung der Bauausführung im Rahmen des Projektes
+und der Kredite;
 f.
 die Verabschiedung der Baurechnung zuhanden der Delegiertenversammlung;
 g.
 der Erlass der weiteren Reglemente und Vorschriften;
-h.
-das Leiten und Überwachen des Betriebes;
 1
 
 4
 
 VIII B/22/1/2
+h.
 i.
 
 k.
 l.
 
-m.
+m. *
 n.
 o.
 p.
 q.
 r.
 s.
-
-das Erteilen von Bewilligungen und Festsetzen der Bedingungen für
-Anschlüsse gemeindeeigener Zuleitungskanäle, direkter Schmutzwasseranschlüsse Privater (Art. 28 Abs. 2) und dergleichen an die Verbandsanlagen;
-die Erhebung von gerichtlichen Klagen und Erledigung derartiger Prozesse durch Abstand oder Vergleich;
-die Beschlussfassung über Ausgaben ausserhalb des Voranschlages,
-welche die zwingende Folge von Bestimmungen dieser Statuten, besonderer Beschlüsse der Delegiertenversammlung, gesetzlicher Vorschriften oder richterlicher Urteile sind;
-die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 250’000 Franken nicht
-übersteigen, ausgenommen Buchstabe l hievor;
-die Beschlussfassung über neue, jährlich wiederkehrende Ausgaben
-bis 50’000 Franken im Einzelfalle, ausgenommen Besoldungen;
-die Anstellung, Entschädigung und Aufsicht des Personals im Rahmen
-des Mitarbeiterreglements;
-die Verwaltung des Verbandsvermögens;
-die Ausführung der Beschlüsse der Delegiertenversammlung;
-die Vorbereitung der Delegiertenversammlung und deren Geschäfte
-wie Voranschlag, Finanzplan, Jahresrechnung, Geschäftsbericht;
-die Genehmigung der Protokolle der Vorsteherschaft.
-
 Art. 13
 
+das Leiten und Überwachen des Betriebes;
+das Erteilen von Bewilligungen und Festsetzen der Bedingungen
+für Anschlüsse gemeindeeigener Zuleitungskanäle, direkter
+Schmutzwasseranschlüsse Privater (Art. 28 Abs. 2) und dergleichen an die Verbandsanlagen;
+die Erhebung von gerichtlichen Klagen und Erledigung derartiger
+Prozesse durch Abstand oder Vergleich;
+die Beschlussfassung über Ausgaben ausserhalb des Voranschlages, welche die zwingende Folge von Bestimmungen dieser Statuten, besonderer Beschlüsse der Delegiertenversammlung, gesetzlicher Vorschriften oder richterlicher Urteile sind;
+die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 500’000 Franken
+nicht übersteigen, ausgenommen Buchstabe l hievor;
+die Beschlussfassung über neue, jährlich wiederkehrende Ausgaben bis 50’000 Franken im Einzelfalle, ausgenommen Besoldungen;
+die Anstellung, Entschädigung und Aufsicht des Personals im
+Rahmen des Mitarbeiterreglements;
+die Verwaltung des Verbandsvermögens;
+die Ausführung der Beschlüsse der Delegiertenversammlung;
+die Vorbereitung der Delegiertenversammlung und deren Geschäfte wie Voranschlag, Finanzplan, Jahresrechnung, Geschäftsbericht;
+die Genehmigung der Protokolle der Vorsteherschaft.
 Beschlussfassung
 
 Die Vorsteherschaft ist beschlussfähig, wenn nebst dem Vorsitzenden mindestens die Hälfte der Mitglieder anwesend sind. Die Beschlüsse werden
@@ -307,6 +305,9 @@ Betriebsleitung
 Die technische Leitung der Anlage obliegt dem Betriebsleiter, dessen Aufgaben und Kompetenzen in einer Dienst- und Betriebsanweisung umschrieben sind.
 1
 
+5
+
+VIII B/22/1/2
 2.3. Revisionsstelle
 Art. 16
 1
@@ -314,9 +315,7 @@ Art. 16
 Zusammensetzung
 
 Die Revisionsstelle ist eine zur Revision zugelassene Treuhandgesellschaft.
-5
 
-VIII B/22/1/2
 Art. 17
 
 Aufgabe
@@ -360,6 +359,9 @@ Ein in die Befugnisse der Mitgliedgemeinden fallender Beschluss gilt als
 gültig zustande gekommen, wenn er die Zustimmung der zuständigen Organe von zwei Dritteln der Mitgliedgemeinden gefunden hat. Derartige Beschlüsse sind auch für die nicht zustimmenden Mitgliedgemeinden verbindlich.
 1
 
+6
+
+VIII B/22/1/2
 4. Bau und Erneuerung der Anlagen
 Art. 22
 
@@ -370,9 +372,6 @@ aufgrund eines von den Mitgliedgemeinden bzw. der Delegiertenversammlung genehmi
 der von den Aufsichtsbehörden vorgeschriebenen Ergänzungen und Änderungen.
 1
 
-6
-
-VIII B/22/1/2
 Art. 23
 
 Dimensionierung des Verbandskanals
@@ -406,15 +405,20 @@ Ausführung
 Mit der Vergebung von Lieferungen und Arbeiten sowie dem Bau von Verbandsanlagen darf erst begonnen werden, wenn folgende Voraussetzungen
 erfüllt sind:
 a.
-die Bewilligung des Baukredites, je nach Kreditkompetenz durch die
-Vorsteherschaft, die Delegierten oder die Mitgliedgemeinden;
+die Bewilligung des Baukredites, je nach Kreditkompetenz durch
+die Vorsteherschaft, die Delegierten oder die Mitgliedgemeinden;
 b.
 die Genehmigung des allgemeinen Bauprojektes durch die Aufsichtsbehörde;
 c.
 die Erteilung der Baubewilligung durch die zuständigen Stellen;
-d.
-die Sicherstellung der Finanzierung.
 1
+
+7
+
+VIII B/22/1/2
+d.
+
+die Sicherstellung der Finanzierung.
 
 5. Betrieb der Anlage
 Art. 26
@@ -422,17 +426,13 @@ Art. 26
 Allgemeine Betriebsgrundsätze
 
 Die von den Gemeinden und den Direktanschlüssen in die Verbandsanlagen eingeleiteten Abwässer müssen den gesetzlichen Vorschriften entsprechen.
-1
-
-7
-
-VIII B/22/1/2
+2
 Die Anlagen sind entsprechend den eidgenössischen und kantonalen Vorschriften über den Gewässer- und Umweltschutz zu betreiben und zu unterhalten.
 3
 Alle vermeidbaren lästigen Einwirkungen auf die Umgebung müssen mittels angemessenen Massnahmen verhindert werden; insbesondere ist der
 Verbandskanal so zu verlegen, zu bauen, zu unterhalten und zu erneuern,
 dass die nutzbaren Grundwasservorkommen nicht beeinträchtigt werden.
-2
+1
 
 Art. 27
 
@@ -467,16 +467,15 @@ dieser Statuten und der Betriebsvorschriften sowie wegen Verletzung der
 Sorgfaltspflicht entsteht. Der Rückgriff der Mitgliedgemeinde auf den Verursacher bleibt vorbehalten.
 1
 
+8
+
+VIII B/22/1/2
 Art. 30
 
 Verteilung der Jahreskosten, Messung der Abwassermengen
 
-Die Jahreskosten für die ARA und den Verbandskanal werden auf die Mit gliedgemeinden nach Massgabe der von ihnen jährlich zugeleiteten Abwassermengen inkl. Verschmutzungszuschlag verteilt.
-1
-
-8
-
-VIII B/22/1/2
+Die Jahreskosten für die ARA und den Verbandskanal werden auf die Mitgliedgemeinden nach Massgabe der von ihnen jährlich zugeleiteten Abwassermengen inkl. Verschmutzungszuschlag verteilt.
+2
 Als Jahreskosten gelten alle Netto-Aufwendungen des Abwasserverbandes
 im Rechnungsjahr für Betrieb und Unterhalt der Anlagen, für die Verwaltung
 sowie für den Kapitaldienst, d.h. für die Abschreibungen des Finanz- und
@@ -495,7 +494,7 @@ Die Betriebskosten für die Direktanschliesser werden der zuständigen Mitgliedg
 7
 Für die Zuleitung von besonders stark verschmutzten Abwässern kann die
 Vorsteherschaft die tatsächlichen Mehraufwendungen der betreffenden Mitgliedgemeinde zusätzlich belasten.
-2
+1
 
 6. Rechtsverhältnisse an den Anlagen
 Art. 31
@@ -513,6 +512,9 @@ Die Zuleitungskanäle der Verbandsmitglieder und von Privaten zu den Anlagen des
 Sie sorgen für den Bau und Unterhalt dieser Kanäle.
 1
 
+9
+
+VIII B/22/1/2
 7. Verbandshaushalt und Rechnungswesen
 Art. 33
 
@@ -524,9 +526,6 @@ Zwecke hat die Vorsteherschaft in Zusammenarbeit mit dem Rechnungsführer einen 
 Beschluss der Vorsteherschaft für das nächste Betriebsjahr geändert werden kann.
 1
 
-9
-
-VIII B/22/1/2
 Art. 34
 
 Rechnungsjahr, Fälligkeit der Beiträge
@@ -564,6 +563,9 @@ Der Austritt einer Gemeinde aus dem Verband kann unter Beachtung einer
 Kündigungsfrist von fünf Jahren erfolgen. Die Genehmigung der jeweils zuständigen Stellen bleibt vorbehalten.
 1
 
+10
+
+VIII B/22/1/2
 Art. 38
 
 Abgeltung
@@ -573,9 +575,6 @@ so hat die ausscheidende Mitgliedgemeinde eine entsprechende Austrittsentschädi
 von Artikel 40 Absatz 2 dieser Statuten festgelegt wird.
 1
 
-10
-
-VIII B/22/1/2
 Art. 39
 
 Auflösung des Verbandes
@@ -609,6 +608,9 @@ nichts enthalten, was den Vorschriften des Abwasserverbandes Glarnerland
 widerspricht.
 1
 
+11
+
+VIII B/22/1/2
 Art. 42
 
 Statutenänderungen
@@ -620,16 +622,13 @@ Anpassungen der Statuten, die ausschliesslich durch den Zusammenschluss von Mitg
 Delegiertenversammlung.
 1
 
-11
-
-VIII B/22/1/2
 Art. 43
 
 Inkrafttreten
 
 Diese Statuten treten mit der Annahme durch die zuständigen Organe der
-Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2013 in Kraft. Sie ersetzen diejenigen
-vom 5. Oktober 2010.
+Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2020 in Kraft. Sie ersetzen diejenigen
+vom 12. Juni 2012. *
 1
 
 Art. 44
@@ -688,6 +687,76 @@ geändert
 
 SBE 2018 01
 
+18.06.2019
+
+01.01.2020
+
+Ingress
+
+geändert
+
+SBE 2020 13
+
+18.06.2019
+
+01.01.2020
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2020 13
+
+18.06.2019
+
+01.01.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2020 13
+
+18.06.2019
+
+01.01.2020
+
+Art. 8 Abs. 1, f.
+
+geändert
+
+SBE 2020 13
+
+18.06.2019
+
+01.01.2020
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2020 13
+
+18.06.2019
+
+01.01.2020
+
+Art. 12 Abs. 1, m.
+
+geändert
+
+SBE 2020 13
+
+18.06.2019
+
+01.01.2020
+
+Art. 43 Abs. 1
+
+geändert
+
+SBE 2020 13
+
 13
 
 VIII B/22/1/2
@@ -713,6 +782,26 @@ geändert
 
 SBE 2018 01
 
+Ingress
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
+
+Art. 1 Abs. 1
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
+
 Art. 3 Abs. 1
 
 13.07.2016
@@ -732,5 +821,55 @@ Art. 3 Abs. 2
 geändert
 
 SBE 2018 01
+
+Art. 6 Abs. 1
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
+
+Art. 8 Abs. 1, f.
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
+
+Art. 11 Abs. 1
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
+
+Art. 12 Abs. 1, m.
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
+
+Art. 43 Abs. 1
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 13
 
 14
