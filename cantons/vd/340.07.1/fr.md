@@ -1,632 +1,512 @@
 ---
 jurisdiction: "VD"
 number: "340.07.1"
-title: "RÈGLEMENT sur le droit disciplinaire applicable aux détenus avant jugement et aux condamnés"
+title: "RÈGLEMENT sur le droit disciplinaire applicable aux personnes détenues avant jugement et condamnées"
 lang: "fr"
-version: "2007-10-05"
-source: "https://www.lexfind.ch/tolv/134927/fr"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.07.1?id=6f307310-44bc-45ca-a618-958792089663"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24168"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 05.10.2007 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 19.12.2019
-
 RÈGLEMENT
-340.07.1
-sur le droit disciplinaire applicable aux détenus avant
-jugement et aux condamnés
+
+sur le droit disciplinaire applicable aux personnes détenues avant jugement et condamnées
+
 (RDD)
-du 26 septembre 2007
+
+du 30 octobre 2019
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 91 du Code pénal suisse [A]
-vu la loi du 4 juillet 2006 sur l'exécution des condamnations pénales (LEP) [B]
-vu la loi du 7 novembre 2006 sur l'exécution de la détention avant jugement (LEDJ) [C]
-vu le préavis du Département de l'intérieur
+
+vu l'article 91 du Code pénal suisse[^1]
+
+vu l'article 235 alinéa 5 du Code de procédure pénale suisse[^2]
+
+vu l'article 19 du Concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (C- EPMCL)[^3]
+
+vu la loi du 4 juillet 2006 sur l'exécution des condamnations pénales (LEP)[^4]
+
+vu la loi du 7 novembre 2006 sur l'exécution de la détention avant jugement (LEDJ)[^5]
+
+vu le préavis du Département des institutions et de la sécurité
 
 arrête
-[A] Code pénal suisse du 21.12.1937 (RS 311.0)
 
-[B] Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
+# Chapitre I Dispositions générales
 
-[C] Loi du 07.11.2006 sur l'exécution de la détention avant jugement ( BLV 312.07)
+## Section I Objet et champ d'application
 
-Chapitre I
+###### Art. 1 Objet
 
-Dispositions générales
+<sup>1</sup> Le présent règlement régit le droit disciplinaire applicable en matière d'exécution de détention avant jugement et d'exécution de peines et de mesures.
 
-Section I
+<sup>2</sup> Le droit disciplinaire contribue à assurer le respect des règles applicables durant la détention et à garantir l'ordre et la sécurité dans l'établissement de détention.
 
-Objet et champ d'application
+<sup>3</sup> Toute désignation de personne, de statut ou de fonction dans le présent règlement vise indifféremment un homme ou une femme.
 
-Art. 1
+###### Art. 2 Champ d'application
 
-Objet
+<sup>1</sup> Le présent règlement est applicable à toute personne détenue placée dans les établissements de détention avant jugement et les établissements d'exécution de peines et de mesures pour adultes et jeunes adultes du canton de Vaud.
 
-1 Le présent règlement régit le droit disciplinaire applicable en matière d'exécution de détention avant
+<sup>2</sup> Il est également applicable aux personnes détenues:
 
-jugement et d'exécution de peines et de mesures.
+- a. placées momentanément dans des structures non pénitentiaires intra ou extra-cantonales, sous réserve de l'article 8 ;
+- b. évadées d'un établissement pénitentiaire hors canton et n'ayant fait l'objet d'aucune procédure disciplinaire dans l'établissement pénitentiaire où l'événement a eu lieu, sous réserve de l'article 8.
 
-Art. 2
+## Section II Principes
 
-Champ d'application
+###### Art. 3 Subsidiarité de la sanction disciplinaire
 
-1 Le présent règlement est applicable aux détenus avant jugement et aux condamnés placés dans les
+<sup>1</sup> Les établissements pénitentiaires s'efforcent d'utiliser les mécanismes de dialogue préalablement à toute procédure disciplinaire.
 
-établissements de détention avant jugement et les établissements d'exécution de peines et de
-mesures du canton de Vaud.
+###### Art. 4 Proportionnalité
 
-Section II
-Art. 3
+<sup>1</sup> La sanction doit être proportionnée au comportement fautif de la personne détenue et tenir compte notamment de la nature et de la gravité de l'infraction disciplinaire, ainsi que des antécédents.
 
-Principes
-Objectif
+<sup>2</sup> Elle doit être adaptée à la situation personnelle de la personne détenue et de nature à avoir sur elle un effet éducatif.
 
-1 Le droit disciplinaire contribue à assurer le respect des règles applicables durant la détention et à
+###### Art. 5 Exhaustivité
 
-garantir l'ordre et la sécurité dans les établissements pénitentiaires ainsi que la sécurité publique.
+<sup>1</sup> Aucun autre acte que ceux visés aux articles 22 à 38 du présent règlement n'est constitutif d'une infraction disciplinaire.
 
-1
+<sup>2</sup> Aucune autre sanction que celles visées aux articles 39 à 45 du présent règlement ne peut être prononcée.
 
-Art. 4
+###### Art. 6 Prohibition de la double sanction
 
-Restriction
+<sup>1</sup> Aucune personne détenue ne peut être sanctionnée en raison d'un acte pour lequel elle a déjà été sanctionnée par décision entrée en force et prononcée conformément au présent règlement.
 
-1 La procédure disciplinaire est un mécanisme de dernier recours.
-2 Préalablement à toute procédure disciplinaire, les établissements pénitentiaires s'efforcent d'utiliser
+<sup>2</sup> Les sanctions disciplinaires sont ordonnées sans préjudice d'éventuelles poursuites pénales.
 
-les mécanismes de dialogue et de médiation pour résoudre leurs différends avec les détenus avant
-jugement et les condamnés (ci-après : détenus) de même que les disputes entre ces derniers.
+###### Art. 7 Concours d'infractions disciplinaires
 
-Art. 5
+<sup>1</sup> Lorsque par un seul ou plusieurs actes, une personne détenue encourt plusieurs sanctions disciplinaires, l'autorité compétente au sens de l'article 11 ci-après peut :
 
-Exhaustivité
+- a. prononcer à son encontre l'une des sanctions disciplinaires prévues pour l'infraction disciplinaire la plus grave ;
+- b. cumuler deux sanctions disciplinaires énumérées aux articles 39 à 45.
 
-1 Aucun autre acte que ceux visés aux articles 29 à 43 du présent règlement n'est constitutif d'une
+<sup>2</sup> Lorsque deux sanctions d'un genre différent sont combinées entre elles en application de l'alinéa 1 lettre b, le maximum légal visé pour l'infraction concernée est divisé par deux pour chaque genre de sanction.
 
-infraction disciplinaire.
+###### Art. 8 Prescription et exécution retardée
 
-2 Aucune autre sanction que celles visées aux articles 21 à 26 du présent règlement ne peut être
+<sup>1</sup> La poursuite d'une infraction disciplinaire se prescrit par trois mois dès la découverte de l'infraction.
 
-prononcée.
+<sup>2</sup> Le droit de prononcer une sanction se prescrit par six mois, dès la commission de l'infraction disciplinaire, sous réserve de l'alinéa 3.
 
-Art. 6
+<sup>3</sup> En cas d'évasion, les sanctions disciplinaires peuvent être prononcées au plus tard dans les trente jours suivant le retour de la personne détenue dans un établissement de détention vaudois. Le droit de prononcer une sanction se prescrit dans ce cas par deux ans.
 
-Prohibition de la double sanction
+<sup>4</sup> Le droit de faire exécuter une sanction se prescrit par six mois dès le lendemain de la notification de la décision de sanction disciplinaire.
 
-1 Aucun détenu ne peut être sanctionné deux fois pour les mêmes actes ou la même conduite.
+<sup>5</sup> Lorsqu'une sanction est prononcée contre une personne détenue placée momentanément dans les structures non pénitentiaires de prise en charge des personnes détenues, celle-ci exécute sa sanction à sa réintégration dans un établissement de détention du canton de Vaud, sous réserve du délai fixé à l'alinéa 4.
 
-Art. 7
+###### Art. 9 Participation
 
-Concours d'infractions disciplinaires
+<sup>1</sup> La complicité et l'instigation sont punissables.
 
-1 Lorsque par sa conduite, par un seul ou plusieurs actes, un détenu encourt plusieurs sanctions
+<sup>2</sup> La peine maximale encourue est la même que celle qu'encourt l'auteur principal.
 
-disciplinaires, l'autorité compétente prononce à son encontre l'une des sanctions disciplinaires prévues
-pour l'infraction disciplinaire la plus grave.
+###### Art. 10 Tentative
 
-Art. 8
+<sup>1</sup> 1 La tentative est punissable.
 
-Critères de choix
+<sup>2</sup> La peine maximale encourue est la même que celle prévue pour l'infraction achevée.
 
-1 La sanction doit être adaptée à la situation du détenu fautif et de nature à avoir sur lui un effet
+###### Art. 11 Autorité compétente
 
-éducatif.
+<sup>1</sup> Le directeur de l'établissement est l'autorité compétente pour conduire la procédure et pour prononcer une sanction disciplinaire.
 
-Art. 9
+<sup>2</sup> Lorsque la personne détenue est momentanément placée dans une structure non pénitentiaire au sens de l'article 2, alinéa 2, lettre a, le directeur de l'établissement auquel elle est attribuée est compétent.
 
-Proportionnalité
+<sup>3</sup> Le directeur de piquet est compétent pour conduire la procédure et prononcer une sanction disciplinaire en cas d'absence du directeur de l'établissement.
 
-1 La sévérité de la sanction doit être proportionnée à la gravité de l'infraction.
+<sup>4</sup> Le directeur peut déléguer à un cadre rattaché au directeur de l'établissement la conduite de la procédure, y compris l'audition de la personne détenue et de témoins, ainsi que la décision de placement préventif aux arrêts ou de consignation immédiate en cellule.
 
-Art. 10
+<sup>5</sup> En cas d'infraction disciplinaire commise à l'encontre du directeur d'un établissement, le directeur de piquet ou, en cas de conflit d'intérêts, un directeur désigné par le chef du Service pénitentiaire, conduit la procédure et rend une décision disciplinaire.
 
-Limite temporelle
+## Section III Procédure
 
-1 Les sanctions disciplinaires ne peuvent être prononcées pour une durée supérieure à celle qui est
+###### Art. 12 Rapport
 
-fixée pour chacune d'entre elles, conformément aux articles 29 à 43 du présent règlement.
+<sup>1</sup> Sous réserve des faits réglés au moyen des mécanismes de dialogue conformément à l'article 3, tout événement susceptible de constituer une infraction disciplinaire doit être porté par écrit, au plus tard dans un délai de sept jours, à la connaissance du directeur de l'établissement.
 
-Art. 11
+<sup>2</sup> Le rapport contient un exposé objectif et précis des faits susceptibles de constituer l'infraction disciplinaire.
 
-Poursuites pénales
+###### Art. 13 Ouverture de la procédure
 
-1 Les sanctions disciplinaires sont ordonnées sans préjudice d'éventuelles poursuites pénales.
+<sup>1</sup> Le directeur informe la personne détenue par écrit de l'ouverture de la procédure ainsi que du jour de son audition, au plus tard dans un délai de cinq jours après réception du rapport.
 
-Art. 12
+###### Art. 14 Jonction de causes
 
-Autorité compétente
+<sup>1</sup> Si, après l'ouverture d'une procédure disciplinaire, d'autres faits susceptibles de constituer une infraction disciplinaire concernant la personne détenue parviennent à la connaissance du directeur de l'établissement, ce dernier joint en principe les causes.
 
-1 Le directeur de l'établissement dans lequel le détenu est placé est compétent pour prononcer une
+###### Art. 15 Placement préventif aux arrêts ou consignation immédiate en cellule
 
-sanction disciplinaire.
+<sup>1</sup> Le directeur de l'établissement peut, à titre préventif et sans attendre l'audition, décider du placement de la personne détenue aux arrêts ou de la consignation immédiate en cellule, si cette mesure est propre à préserver l'ordre et la sécurité au sein de l'établissement.
 
-2
+<sup>2</sup> La durée du placement ou de la consignation est limitée au strict nécessaire et ne peut en aucun cas excéder 48 heures.
 
-Section III
-Art. 13
+<sup>3</sup> La durée du placement ou de la consignation est imputée sur celle de la sanction à subir.
 
-Procédure
-Information
+###### Art. 16 Droit d'être entendu
 
-1 Tout fait susceptible de constituer une faute disciplinaire de même que toute allégation y relative
+<sup>1</sup> Lorsqu'il a communiqué à la personne détenue l'ouverture de la procédure disciplinaire, le directeur conduit celle-ci sans délai et procède à toute mesure d'instruction utile.
 
-doivent être rapidement portés à la connaissance du directeur de l'établissement dans lequel le détenu
-est placé.
+<sup>2</sup> Il procède à l'audition de la personne détenue concernée, au plus tard le premier jour ouvrable suivant la communication de l'ouverture de la procédure disciplinaire, à moins que la personne détenue ait renoncé à ce droit par écrit.
 
-Art. 14
+<sup>3</sup> Les auditions doivent être consignées dans un procès-verbal. L'audition de la personne détenue concernée est signée par cette dernière. En cas de refus, il en est fait mention au procès-verbal.
 
-Enquête
+<sup>4</sup> Le directeur donne suite aux moyens de preuve, notamment l'audition de témoins, dont l'instruction est requise par la personne détenue concernée dans la mesure où ceux-ci ne paraissent pas d'emblée dénués de pertinence.
 
-1 Le directeur de l'établissement diligente sans délai une enquête. Dans le cadre de celle-ci, le directeur
+###### Art. 17 Langue
 
-ou, par délégation, un cadre désigné par ledit directeur, procède à toute mesure d'instruction utile.
-2 Il est dressé un procès-verbal de tous les actes d'instruction auxquels il est procédé.
+<sup>1</sup> Le directeur peut faire appel à un interprète en cas de nécessité, notamment lorsque la personne détenue ne comprend pas la langue dans laquelle se déroule l'audition ou n'est pas en mesure de s'exprimer dans cette langue.
 
-Art. 15
+###### Art. 18 Avis médical
 
-Médiation
+<sup>1</sup> Le directeur de l'établissement peut solliciter l'avis du service médical sur l'aptitude de la personne détenue à subir la sanction une fois celle-ci prononcée.
 
-1 Dans le cas où, à l'issue de l'enquête, il apparaît que la médiation est de nature à résoudre l'affaire, le
+<sup>2</sup> Si une procédure disciplinaire est menée à l'encontre d'une personne détenue en unité psychiatrique, l'avis du service médical est obligatoirement demandé, quelle que soit la nature de la sanction envisagée.
 
-directeur de l'établissement peut requérir celle-ci en faisant appel au collaborateur du Service
-pénitentiaire spécialement désigné à cet effet par la direction dudit service.
+###### Art. 19 Décision
 
-2 Le médiateur convoque les parties en litige, en rappelant le caractère volontaire de leur participation.
-3 Lorsqu'il estime sa mission achevée, le médiateur porte à la connaissance du directeur de
+<sup>1</sup> La décision ordonnant une sanction disciplinaire est communiquée par écrit par le directeur de l'établissement à la personne détenue.
 
-l'établissement le résultat de la médiation. Si celle-ci a abouti, il lui communique les termes de l'accord
-intervenu entre les parties. Dans le cas contraire, il en constate l'échec.
+<sup>2</sup> Elle doit, au minimum, contenir :
 
-Art. 16
+- a. un exposé des faits ;
+- b. les bases légales sur lesquelles elle se fonde ;
+- c. une brève motivation ;
+- d. la nature de la sanction prononcée ;
+- e. pour les sanctions visées aux articles 40 à 42, l'indication de l'étendue de la sanction ;
+- f. la durée de la sanction prononcée ;
+- g. le cas échéant, l'indication du sursis, de sa durée et des conditions de sa révocation;
+- h. l'indication des voies et délai de recours.
 
-Moyens de défense
+<sup>3</sup> Une copie de la décision disciplinaire est adressée sans délai à l'autorité dont la personne détenue dépend et, lorsqu'un placement aux arrêts a été prononcé, également au service médical.
 
-1 Lorsque le directeur de l'établissement décide d'engager des poursuites disciplinaires, le détenu doit
+###### Art. 20 Recours
 
-être informé rapidement, dans une langue qu'il comprend, de la nature des accusations portées contre
-lui ainsi que du jour et de l'heure de l'audition.
-2 Le temps et les moyens suffisants doivent être accordés au détenu afin de lui permettre de préparer
+<sup>1</sup> Les décisions disciplinaires peuvent faire l'objet d'un recours auprès du chef du Service pénitentiaire, dans un délai de trois jours dès leur notification.
 
-sa défense.
+<sup>2</sup> Le recours doit être motivé, daté et signé. Il doit être rédigé dans la langue officielle du canton. Exceptionnellement, une simple déclaration de recours peut être admise, notamment lorsque la personne détenue ne maîtrise pas suffisamment le français. Dans tous les cas, la déclaration de recours doit être motivée dans le délai supplémentaire qui sera imparti par l'autorité de recours.
 
-3 A ce titre, le détenu peut solliciter l'audition de témoins et soumettre une liste de questions à leur
+<sup>3</sup> Le recours n'a pas d'effet suspensif, sous réserve d'une décision contraire de l'autorité de recours.
 
-poser. Les témoins sont entendus par le directeur de l'établissement ou, en cas de délégation, par un
-cadre désigné par ledit directeur, hors la présence du détenu.
+<sup>4</sup> En cas d'admission du recours, la décision est communiquée à l'autorité de placement.
 
-Art. 17
+###### Art. 21 Renvoi aux règles de la procédure administrative
 
-Placement préventif aux arrêts
+<sup>1</sup> Pour le surplus, les dispositions de la loi du 28 octobre 2008, sur la procédure administrative[^6], sont applicables.
 
-1 Le directeur de l'établissement ou, en cas de délégation, un cadre désigné par ledit directeur peut, à
+# Chapitre II Dispositions spéciales
 
-titre préventif et sans attendre l'audition, décider du placement du détenu aux arrêts si cette mesure
-est l'unique moyen de mettre fin à la faute ou de préserver l'ordre de l'établissement.
+## Section I Les infractions disciplinaires
 
-2 Sa durée est limitée au strict nécessaire et ne peut excéder celle fixée à l'article 18 alinéa 1 du présent
+###### Art. 22 Atteinte à l'intégrité physique
 
-règlement.
+<sup>1</sup> La personne détenue qui aura exercé des violences physiques à l'encontre de toute autre personne sera sanctionnée :
 
-3 La durée du placement s'impute sur celle de la sanction à subir.
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- d. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours,
+- e. de la consignation en cellule jusqu'à 20 jours, ou
+- f. des arrêts jusqu'à 30 jours.
 
-3
+###### Art. 23 Atteinte à l'intégrité sexuelle
 
-Art. 18
+<sup>1</sup> La personne détenue qui aura porté atteinte à l'intégrité sexuelle de toute autre personne sera sanctionnée :
 
-Audition
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- d. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours,
+- e. de la consignation en cellule jusqu'à 20 jours, ou
+- f. des arrêts jusqu'à 30 jours.
 
-1 Le détenu est entendu par le directeur de l'établissement ou, en cas de délégation, par un cadre
+###### Art. 24 Mise en danger
 
-désigné par ledit directeur, dans les 48 heures ou, le cas échéant, le premier jour ouvrable suivant le
-moment où le détenu a été informé de la nature des accusations portées contre lui.
-2 Le détenu présente ses explications écrites ou orales.
-3 S'il ne comprend pas la langue dans laquelle se déroule l'audition, n'est pas en mesure de s'exprimer
+<sup>1</sup> La personne détenue qui aura intentionnellement commis un acte de nature à mettre en danger la sécurité d'autrui sera sanctionnée :
 
-dans cette langue ou s'il est physiquement incapable de s'exprimer, ses explications sont présentées
-par l'intermédiaire d'un interprète désigné par la direction de l'établissement.
-4 Il est dressé un procès-verbal de l'audition.
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- d. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 30 jours,
+- e. de la consignation en cellule jusqu'à 20 jours, ou
+- f. des arrêts jusqu'à 30 jours.
 
-Art. 19
+###### Art. 25 Evasion
 
-Avis médical
+<sup>1</sup> La personne détenue qui se sera évadée, aura effectué des actes préparatoires en vue d'une évasion, aura participé à une évasion ou à une tentative d'évasion, de son lieu de détention ou durant un transfert, ou ne sera pas rentrée d'une sortie, sera sanctionnée des arrêts jusqu'à 30 jours.
 
-1 Quelle que soit la nature de la sanction envisagée, le directeur de l'établissement sollicite l'avis du
+###### Art. 26 Actions collectives
 
-service médical avant de rendre une décision à l'encontre des détenus souffrant de troubles
-psychiques.
+<sup>1</sup> La personne détenue qui aura participé à toute action collective de nature à compromettre la sécurité de l'établissement ou à en perturber l'ordre, sera sanctionnée :
 
-Art. 20
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 30 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- e. de suppression temporaire, complète ou partielle des relations avec le monde extérieur jusqu'à 90 jours,
+- f. de la consignation en cellule jusqu'à 20 jours, ou
+- g. des arrêts jusqu'à 30 jours.
 
-Décision
+###### Art. 27 Atteinte à l'honneur
 
-1 La décision ordonnant une sanction disciplinaire est communiquée au détenu par écrit.
-2 Elle doit, au minimum, contenir :
+<sup>1</sup> La personne détenue qui aura proféré des insultes ou tenu des propos diffamatoires ou calomnieux ou fait des gestes outrageants à l'encontre d'autrui ou qui, de toute autre manière, l'aura attaqué dans son honneur, sera sanctionnée :
 
-a.
+- a. de l'avertissement,
+- b. de l'amende
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 30 jours,
+- e. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 60 jours,
+- f. de la consignation en cellule jusqu'à 10 jours, ou
+- g. des arrêts jusqu'à 10 jours.
 
-un exposé des faits ;
+###### Art. 28 Atteinte à la liberté
 
-b.
+<sup>1</sup> La personne détenue qui, par la menace, la violence ou toute autre entrave à la liberté, aura obligé toute autre personne à faire, à ne pas faire ou à laisser faire un acte ou aura obtenu un engagement, une renonciation, la remise d'un bien quelconque ou l'aura empêchée d'agir, sera sanctionnée :
 
-les dispositions légales et réglementaires sur lesquelles elle se fonde ;
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 30 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 30 jours,
+- e. de la consignation en cellule jusqu'à 20 jours, ou
+- f. des arrêts jusqu'à 30 jours.
 
-c.
+###### Art. 29 Menaces
 
-une brève motivation ;
+<sup>1</sup> La personne détenue qui aura menacé autrui de manière physique ou verbale, sera sanctionnée :
 
-d.
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 30 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 30 jours,
+- e. de la consignation en cellule jusqu'à 20 jours, ou
+- f. des arrêts jusqu'à 20 jours.
 
-l'indication de la nature de la sanction prononcée ;
+###### Art. 30 Fraude et trafic
 
-e.
+<sup>1</sup> La personne détenue qui aura fabriqué ou détenu des substances ou des objets dangereux, illicites ou prohibés, ou se sera livrée à un trafic ou des tractations portant sur de telles substances ou objets sera sanctionnée :
 
-pour les sanctions visées aux articles 22 à 24, l'indication de l'étendue de la sanction ;
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 30 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 60 jours,
+- e. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 60 jours,
+- f. de la consignation en cellule jusqu'à 20 jours, ou
+- g. des arrêts jusqu'à 20 jours.
 
-f.
+<sup>2</sup> Les produits ou objets dangereux, illicites ou prohibés sont confisqués par le directeur de l'établissement.
 
-hors le cas de l'avertissement, l'indication de la durée de la sanction prononcée ;
+<sup>3</sup> Les objets ou produits illicites sont transmis à la police, ou, à défaut, détruits.
 
-g.
+<sup>4</sup> Les objets ou produits licites mais prohibés selon les règles internes de l'établissement sont inventoriés au sens de l'article 11 du règlement du 28 novembre 2018 sur le statut des personnes détenues placées en établissement de détention avant jugement (RSDAJ)[^7], respectivement de l'article 10 du règlement du 16 août 2017 sur le statut des personnes condamnées exécutant une peine privative de liberté ou une mesure (RSPC)[^8], pour autant que la personne détenue puisse en expliquer la provenance. A défaut, ils subissent le sort des objets ou produits illicites.
 
-le cas échéant, l'indication du sursis ;
+###### Art. 31 Consommation de produits prohibés
 
-h.
+<sup>1</sup> La personne détenue qui aura consommé de l'alcool, des produits stupéfiants ou des médicaments non prescrits médicalement ou pris non conformément à la prescription médicale, sera sanctionnée :
 
-l'indication des voie et délai de recours.
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours,
+- d. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 10 jours,
+- e. de la consignation en cellule jusqu'à 10 jours, ou
+- f. des arrêts jusqu'à 10 jours.
 
-3 L'établissement pénitentiaire adresse sans délai une copie de la décision au service médical ainsi
+###### Art. 32 Dommages à la propriété
 
-qu'à l'autorité dont le détenu dépend.
+<sup>1</sup> La personne détenue qui aura intentionnellement causé un dommage aux locaux ou au matériel affecté à l'établissement, ou à tout autre objet appartenant à autrui, sera sanctionnée :
 
-4
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 30 jours,
+- d. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 30 jours,
+- e. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 30 jours,
+- f. de la consignation en cellule jusqu'à 20 jours, ou
+- g. des arrêts jusqu'à 20 jours.
 
-Chapitre II
+###### Art. 33 Actes contraires aux moeurs
 
-Dispositions spéciales
+<sup>1</sup> La personne détenue qui aura imposé à la vue d'autrui des actes obscènes ou susceptibles d'offenser la pudeur ou qui aura montré en public ou offert à une personne qui n'en voulait pas des objets ou des représentations pornographiques, sera sanctionnée :
 
-Section I
+- a. de l'avertissement,
+- b. de l'amende
+- c. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- d. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours,
+- e. de la consignation en cellule jusqu'à 20 jours, ou
+- f. des arrêts jusqu'à 20 jours.
 
-Les différentes sanctions disciplinaires
+###### Art. 34 Atteinte au patrimoine
 
-Art. 21
+<sup>1</sup> La personne détenue qui aura commis un vol ou toute autre atteinte à la propriété d'autrui sera sanctionnée :
 
-L'avertissement
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 20 jours,
+- d. de la suppression temporaire, complète ou partielle des relations avec le monde extérieur jusqu'à 20 jours,
+- e. de la suppression temporaire, complète ou partielle des activités de loisirs jusqu'à 20 jours,
+- f. de la consignation en cellule jusqu'à 20 jours, ou
+- g. des arrêts jusqu'à 20 jours.
 
-1 L'avertissement indique au détenu que son comportement est constitutif d'une infraction disciplinaire
+###### Art. 35 Refus d'obtempérer
 
-et l'informe qu'en cas de nouvelle infraction disciplinaire, une autre sanction sera prononcée à son
-encontre.
-2 Il ne peut être prononcé qu'en cas de première infraction disciplinaire ou d'infraction de peu de
+<sup>1</sup> La personne détenue qui aura refusé d'obtempérer aux injonctions du personnel ou des intervenants de prise en charge sera sanctionnée :
 
-gravité.
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- e. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours,
+- f. de la consignation en cellule jusqu'à 10 jours, ou
+- g. des arrêts jusqu'à 10 jours.
 
-Art. 22
+###### Art. 36 Plainte abusive
 
-La suppression temporaire, complète ou partielle, de la possibilité de disposer de
-ressources financières
+<sup>1</sup> La personne détenue qui aura déposé une plainte manifestement abusive sera sanctionnée:
 
-1 La suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources
+- a. de l'amende,
+- b. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours,
+- c. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 60 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 60 jours, ou
+- e. de la consignation en cellule jusqu'à 10 jours.
 
-financières consiste en un blocage, complet ou partiel, pendant une période déterminée, du compte
-disponible ou du compte personnel du détenu.
-2 Le blocage du compte ne s'applique ni à l'achat de biens de première nécessité, ni au téléphone, ni à
+###### Art. 37 Communication irrégulière
 
-l'expédition de la correspondance.
+<sup>1</sup> La personne détenue qui aura communiqué irrégulièrement avec autrui, notamment par le biais de téléphone portable, sera sanctionnée :
 
-3 La durée maximale de cette sanction est de 90 jours.
+- a. de l'avertissement,
+- b. de l'amende,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours,
+- d. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 30 jours,
+- e. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 30 jours,
+- f. de la consignation en cellule jusqu'à 10 jours.
 
-Art. 23
+###### Art. 38 Inobservation des règlements et directives
 
-La suppression temporaire, complète ou partielle, des activités de loisirs
+<sup>1</sup> La personne détenue qui aura contrevenu aux règlements et aux directives qui lui sont applicables sera sanctionnée :
 
-1 La suppression temporaire, complète ou partielle, des activités de loisirs a pour effet de priver,
+- a. de l'avertissement,
+- b. de l'amende jusqu'à 10 jours,
+- c. de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours,
+- d. de la suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours,
+- e. de la suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours,
+- f. de la consignation en cellule jusqu'à 10 jours, ou
+- g. des arrêts jusqu'à 10 jours.
 
-complètement ou partiellement, durant une période déterminée, un détenu de la possibilité de
-participer aux activités physiques et récréatives proposées par l'établissement dans lequel il est placé,
-d'accéder aux installations mises en place par ledit établissement (bibliothèque, par exemple) et
-d'utiliser le matériel mis à disposition ou autorisé par ce dernier (radio, télévision, ordinateur
-notamment).
-2 La sanction ne s'applique pas à la promenade.
-3 La durée maximale de cette sanction est de 90 jours.
+## Section II Les différentes sanctions disciplinaires
 
-Art. 24
+###### Art. 39 L'avertissement
 
-La suppression temporaire, complète ou partielle, des relations avec le monde
-extérieur
+<sup>1</sup> L'avertissement indique à la personne détenue que son comportement est constitutif d'une infraction disciplinaire et l'informe qu'en cas de nouvelle infraction disciplinaire, une autre sanction pourra être prononcée à son encontre.
 
-1 La suppression temporaire, complète ou partielle, des relations avec le monde extérieur a pour effet
+<sup>2</sup> Il ne peut être prononcé qu'en cas de première infraction disciplinaire ou d'infraction de peu de gravité.
 
-de priver, complètement ou partiellement, durant une période déterminée, un détenu de la possibilité,
-notamment, de recevoir des visites ordinaires et familiales, de bénéficier de rencontres privées, de
-recevoir et d'envoyer de la correspondance, de téléphoner, de recevoir des colis et d'obtenir des
-autorisations de sortie.
+###### Art. 40 La suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
 
-5
+<sup>1</sup> La suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières consiste en un blocage, complet ou partiel, pendant une période déterminée, des comptes de la personne détenue, à l'exception des comptes réservé et bloqué.
 
-2 La sanction ne s'applique ni aux visites des avocats, des représentants des Eglises et communautés
+<sup>2</sup> Le blocage du compte ne s'applique ni à l'achat de biens de première nécessité, ni au téléphone, ni à l'expédition de la correspondance.
 
-religieuses et des fonctionnaires consulaires, ni à la correspondance échangée entre le détenu et les
-tribunaux, le Service pénitentiaire, l'Office d'exécution des peines, les avocats, les agents d'affaires
-brevetés, les consulats et les ambassades, ni aux téléphones du détenu à ces mêmes personnes ou
-autorités, ni à l'exercice des droits politiques.
-3 La durée maximale de cette sanction est de 90 jours.
+<sup>3</sup> La durée maximale de cette sanction est de 30 jours.
 
-Art. 25
+###### Art. 41 La suppression temporaire, complète ou partielle, des activités de loisirs
 
-L'amende
+<sup>1</sup> La suppression temporaire, complète ou partielle, des activités de loisirs a pour effet de priver, complètement ou partiellement, durant une période déterminée, une personne détenue de la possibilité de participer aux activités physiques et récréatives, d'accéder aux installations mises en place et d'utiliser le matériel mis à disposition ou autorisé. La sanction ne s'applique pas à la promenade.
 
-1 L'amende est prononcée en nombre de jours.
-2 Un jour d'amende équivaut à un jour de rémunération, d'indemnité équitable ou d'indemnité-chômage.
-3 Lorsque le détenu ne perçoit ni rémunération ni indemnité équitable ni indemnité-chômage, la valeur
+<sup>2</sup> La durée maximale de cette sanction est de 90 jours.
 
-du jour d'amende est fixée, selon la situation personnelle et économique dudit détenu, entre CHF 5.- et
-CHF 30.-.
-4 Le montant correspondant au nombre de jours d'amende prononcés est prélevé par l'établissement
+###### Art. 42 La suppression temporaire, complète ou partielle, des relations avec le monde extérieur
 
-sur le compte disponible ou le compte personnel du détenu, après échéance du délai de recours.
-5 La durée maximale de cette sanction est de 30 jours.
+<sup>1</sup> La suppression temporaire, complète ou partielle, des relations avec le monde extérieur a pour effet de priver, complètement ou partiellement, durant une période déterminée, une personne détenue de la possibilité de recevoir les visites auxquelles elle a droit selon son régime de détention, de recevoir et d'envoyer de la correspondance, de téléphoner, de recevoir des colis et d'obtenir des autorisations de sortie.
 
-Art. 26
+<sup>2</sup> La durée maximale de cette sanction est de 90 jours.
 
-Les arrêts
+###### Art. 43 L'amende
 
-1 Les arrêts consistent dans le placement du détenu dans une cellule prévue à cet effet.
-2 La sanction emporte pendant toute sa durée la privation de contact avec les autres détenus, de toutes
+<sup>1</sup> Le montant de l'amende est fixé à Frs 500.- maximum.
 
-les activités et des relations avec l'extérieur. Le détenu porte les vêtements qui lui sont fournis ou ceux
-qu'il est autorisé à porter. Dès le deuxième jour, il a la possibilité de se doucher selon la disposition du
-règlement qui lui est applicable. En fonction du comportement du détenu, l'établissement peut lui
-fournir de la lecture et du matériel nécessaire à l'écriture.
-3 A l'exception du premier jour, le détenu conserve le droit à la promenade. Celle-ci se déroule dans un
+<sup>2</sup> Lorsque la personne détenue ne perçoit ni rémunération ni indemnité équitable, le montant de l'amende est fixé, selon sa situation personnelle et économique.
 
-lieu prévu à cet effet.
+<sup>3</sup> Le montant de l'amende est prélevé par l'établissement sur le compte disponible de la personne détenue.
 
-4 Le détenu conserve le droit de recevoir les visites des avocats et fonctionnaires consulaires,
+###### Art. 44 Les arrêts
 
-d'échanger de la correspondance avec les tribunaux, le Service pénitentiaire, l'Office d'exécution des
-peines, les avocats, les agents d'affaires brevetés, les consulats et les ambassades et d'exercer ses
-droits politiques.
-5 Le détenu bénéficie d'une visite médicale ou infirmière une fois par jour.
-6 La durée maximale de cette sanction est de 30 jours.
+<sup>1</sup> Les arrêts consistent dans le placement pour une durée déterminée de la personne détenue dans une cellule prévue à cet effet.
 
-Section II
-Art. 27
+<sup>2</sup> Dans ce cas, ils impliquent pendant toute leur durée :
 
-Sursis, suspension, fractionnement et dispense
-Sursis
+- a. la privation de contact avec les autres personnes détenues, de toutes les activités et des relations avec l'extérieur ;
+- b. le port des vêtements fournis ou autorisés ;
+- c. la mise à disposition de matériel nécessaire à l'écriture, sauf si cela représente un danger pour la sécurité de la personne détenue ou celle d'autrui ;
+- d. la possibilité que l'établissement fournisse de la lecture, en fonction du comportement de la personne détenue.
 
-1 Le directeur de l'établissement accorde le sursis à l'exécution de la sanction lorsque la menace de
+<sup>3</sup> La personne détenue bénéficie d'une visite médicale ou infirmière au moins une fois par jour.
 
-ladite sanction paraît suffisante pour détourner le détenu de la commission d'une nouvelle infraction
-disciplinaire.
-6
+<sup>4</sup> La durée maximale de cette sanction est de 30 jours.
 
-2 Le directeur de l'établissement peut accorder un sursis partiel à l'exécution de la sanction afin de tenir
+###### Art. 45 Consignation en cellule
 
-compte de façon appropriée de la faute du détenu.
+<sup>1</sup> La consignation en cellule consiste en un placement d'une durée déterminée de la personne détenue dans sa cellule.
 
-3 Lorsque le bénéfice du sursis est octroyé, un délai de suspension de la sanction est fixé ; ce délai ne
+<sup>2</sup> Elle implique pendant toute sa durée :
 
-peut excéder six mois. L'attention du détenu doit être attirée sur les conséquences du sursis, telles
-qu'elles sont réglées par le présent article.
+- a. la privation de toutes les activités et des relations avec l'extérieur. La personne détenue peut néanmoins échanger de la correspondance avec ses proches, sous réserve d'abus manifeste ou de motifs sécuritaires ;
+- b. la privation de toute activité lucrative ainsi que de toute compensation, sous quelque forme que ce soit, du manque à gagner qui en découle.
 
-4 Si, durant le délai d'épreuve, le détenu commet une nouvelle infraction disciplinaire donnant lieu à une
+<sup>3</sup> L'accès à la télévision ou à d'autres divertissements durant la période de consignation en cellule peut être restreint ou supprimé par le directeur, qui tient compte du comportement fautif, de la situation personnelle et des antécédents de la personne détenue.
 
-sanction, le sursis est, sauf décision contraire du directeur de l'établissement, révoqué de plein droit. La
-première sanction est alors exécutée cumulativement avec la seconde.
-5 Toutefois, lorsque les deux sanctions sont de même nature, leur durée cumulée ne peut excéder la
+<sup>4</sup> La durée maximale de cette sanction est de 20 jours.
 
-limite du maximum prévu, pour la faute la plus grave, par les articles 29 à 43 à du présent règlement.
-6 Si, durant le délai d'épreuve, le détenu n'a commis aucune infraction disciplinaire donnant lieu à une
+###### Art. 46 Droits intangibles
 
-sanction, la sanction assortie du sursis n'est pas exécutée.
+<sup>1</sup> Quelle que soit la sanction disciplinaire prononcée, la personne détenue conserve le droit de recevoir les visites et d'échanger de la correspondance avec les autorités pénales, l'autorité de placement, le Service pénitentiaire, son avocat, son curateur, les autorités de surveillance, les fonctionnaires des ambassades et consulats, les représentants des Eglises et communautés religieuses attitrés et autorisés et d'exercer ses droits civiques.
 
-Art. 28
+<sup>2</sup> La personne sanctionnée garde en tous les cas le droit de se promener une heure par jour, à l'air libre, le cas échéant dans un endroit spécifique de l'établissement.
 
-Suspension, fractionnement et dispense
+<sup>3</sup> En cas de placement en cellule d'arrêts ou de consignation en cellule, la personne détenue conserve le droit de se doucher dès le deuxième jour d'exécution de la sanction.
 
-1 Le directeur de l'établissement suspend, après le prononcé de la sanction et sur indication du service
+## Section III Sursis, suspension, fractionnement et dispense
 
-médical, l'exécution de celle-ci lorsqu'elle est de nature à affecter l'état de santé physique ou psychique
-du détenu.
-2 Le directeur de l'établissement peut, après le prononcé de la sanction, décider d'en suspendre ou d'en
+###### Art. 47 Sursis
 
-fractionner l'exécution, soit à l'occasion d'un jour férié, soit en raison de la bonne conduite de
-l'intéressé ou pour lui permettre de suivre un traitement ou une formation professionnelle.
+<sup>1</sup> Le directeur de l'établissement accorde le sursis à l'exécution de la sanction lorsque la menace de ladite sanction paraît suffisante pour détourner la personne détenue de la commission d'une nouvelle infraction disciplinaire.
 
-3 Le directeur de l'établissement peut, pour les motifs visés à l'alinéa 2 du présent article, après le
+<sup>2</sup> Le directeur de l'établissement peut accorder un sursis partiel à l'exécution de la sanction afin de tenir compte de façon appropriée de la faute de la personne détenue.
 
-prononcé de la sanction, dispenser le détenu de tout ou partie de son exécution.
+<sup>3</sup> Lorsque le bénéfice du sursis est octroyé, un délai d'épreuve est fixé ; ce délai est compris entre quinze jours et six mois. L'attention de la personne détenue doit être attirée sur les conséquences du sursis, telles qu'elles sont réglées par le présent article.
 
-Section III
-Art. 29
+<sup>4</sup> Si, durant le délai d'épreuve, la personne détenue commet une nouvelle infraction disciplinaire donnant lieu à une sanction, le sursis est, sauf décision contraire du directeur de l'établissement, révoqué de plein droit. La première sanction est alors exécutée cumulativement avec la seconde.
 
-Les infractions disciplinaires
-Atteintes à l'intégrité physique
+<sup>5</sup> Toutefois, lorsque les deux sanctions sont de même nature, leur durée cumulée ne peut excéder la limite du maximum prévu, pour la faute la plus grave, par les articles 22 à 38 du présent règlement.
 
-1 Le détenu qui aura exercé des violences physiques à l'encontre d'un codétenu, d'un membre du
+<sup>6</sup> Si, durant le délai d'épreuve, la personne détenue n'a commis aucune infraction disciplinaire donnant lieu à une sanction, la sanction assortie du sursis n'est pas exécutée.
 
-personnel de l'établissement ou d'une personne en mission ou en visite dans l'établissement sera
-sanctionné de l'avertissement, ou de l'amende jusqu'à 30 jours, ou de la suppression temporaire,
-complète ou partielle, des activités de loisirs jusqu'à 90 jours, ou de la suppression temporaire,
-complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours, ou des arrêts
-jusqu'à 30 jours.
+###### Art. 48 Suspension, fractionnement et dispense
 
-Art. 30
+<sup>1</sup> Le directeur de l'établissement suspend l'exécution de la sanction, après son prononcé et sur indication du service médical, lorsqu'elle est de nature à affecter de manière importante l'état de santé physique ou psychique de la personne détenue.
 
-Mise en danger
+<sup>2</sup> Lorsque la contre-indication médicale à l'exécution de la sanction disparaît, cette dernière est reprise.
 
-1 Le détenu qui aura intentionnellement commis un acte de nature à mettre en danger la sécurité
+<sup>3</sup> Le directeur de l'établissement peut, après le prononcé de la sanction, décider d'en suspendre ou d'en fractionner l'exécution, à l'occasion d'un jour férié, en raison de la bonne conduite de l'intéressé ou pour lui permettre de suivre un traitement ou une formation professionnelle.
 
-d'autrui sera sanctionné de l'avertissement, ou de l'amende jusqu'à 30 jours, ou de la suppression
-temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours, ou de la suppression
-temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
-jusqu'à 30 jours, ou des arrêts jusqu'à 30 jours.
+<sup>4</sup> Le directeur de l'établissement peut, pour les motifs visés à l'alinéa 3, après le prononcé de la sanction, dispenser la personne détenue de tout ou partie de son exécution.
 
-7
+# Chapitre III Dispositions finales
 
-Art. 31
+###### Art. 49 Abrogation
 
-Evasion
+<sup>1</sup> Le règlement du 26 septembre 2007 sur le droit disciplinaire applicable aux détenus avant jugement et aux condamnés (RDD) est abrogé.
 
-1 Le détenu qui se sera évadé, aura tenté de s'évader, aura effectué des actes préparatoires, aura
+###### Art. 50 Entrée en vigueur
 
-participé à une évasion ou à une tentative d'évasion, ou ne sera pas rentré d'un congé sera sanctionné
-des arrêts jusqu'à 30 jours.
+<sup>1</sup> Le Département des institutions et de la sécurité est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2020.
 
-Art. 32
-
-Actions collectives
-
-1 Le détenu qui aura participé à toute action collective de nature à compromettre la sécurité de
-
-l'établissement ou à perturber l'ordre de ce dernier sera sanctionné de l'avertissement, de l'amende
-jusqu'à 30 jours, ou de la suppression temporaire, complète ou partielle, de la possibilité de disposer de
-ressources financières jusqu'à 30 jours, ou de la suppression temporaire, complète ou partielle, des
-activités de loisirs jusqu'à 90 jours, ou de suppression temporaire, complète ou partielle des relations
-avec le monde extérieur jusqu'à 90 jours, ou des arrêts jusqu'à 30 jours.
-
-Art. 33
-
-Atteintes à l'honneur
-
-1 Le détenu qui aura proféré des insultes ou aura tenu des propos outrageants à l'encontre d'un
-
-membre du personnel de l'établissement, d'une personne en mission ou en visite au sein de
-l'établissement ou d'un codétenu ou qui, de toute autre manière, aura attaqué les personnes précitées
-dans leur honneur sera sanctionné de l'avertissement, ou de l'amende jusqu'à 10 jours, ou de la
-suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
-jusqu'à 10 jours, ou de la suppression temporaire, complète ou partielle, des activités de loisirs
-jusqu'à 30 jours, ou de la suppression temporaire, complète ou partielle, des relations avec le monde
-extérieur jusqu'à 60 jours, ou des arrêts jusqu'à 10 jours.
-
-Art. 34
-
-Atteintes à la liberté
-
-1 Le détenu qui aura obtenu ou tenté d'obtenir par menace de violences ou contrainte un engagement
-
-ou une renonciation ou la remise d'un bien quelconque sera sanctionné de l'avertissement, ou de
-l'amende jusqu'à 30 jours, ou de la suppression temporaire, complète ou partielle, de la possibilité de
-disposer de ressources financières jusqu'à 30 jours, ou de la suppression temporaire, complète ou
-partielle, des activités de loisirs jusqu'à 30 jours, ou des arrêts jusqu'à 30 jours.
-
-Art. 35
-
-Fraude et trafic
-
-1 Le détenu qui aura détenu des substances ou des objets dangereux, illicites ou prohibés, ou se sera
-
-livré à un trafic ou des tractations portant sur de tels substances ou objets avec des codétenus ou des
-personnes extérieures à l'établissement sera sanctionné de l'avertissement, ou de l'amende
-jusqu'à 30 jours, ou de la suppression temporaire, complète ou partielle, de la possibilité de disposer de
-ressources financières jusqu'à 30 jours, ou de la suppression temporaire, complète ou partielle, des
-activités de loisirs jusqu'à 60 jours, ou de la suppression temporaire, complète ou partielle, des
-relations avec le monde extérieur jusqu'à 60 jours, ou des arrêts jusqu'à 20 jours.
-
-Art. 36
-
-Consommation de produits prohibés
-
-1 Le détenu qui aura consommé de l'alcool, des produits stupéfiants ou des médicaments non prescrits
-
-médicalement ou pris non conformément à la prescription médicale sera sanctionné de
-l'avertissement, ou de l'amende jusqu'à 10 jours, ou de la suppression temporaire, complète ou
-partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours, ou des arrêts
-jusqu'à 10 jours.
-
-8
-
-Art. 37
-
-Dommages à la propriété
-
-1 Le détenu qui aura délibérément causé un dommage aux locaux ou au matériel affecté à
-
-l'établissement sera sanctionné de l'avertissement, ou de l'amende jusqu'à 30 jours, ou de la
-suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
-jusqu'à 30 jours, ou des arrêts jusqu'à 15 jours.
-
-Art. 38
-
-Actes contraires aux moeurs
-
-1 Le détenu qui aura imposé à la vue d'autrui des actes obscènes ou susceptibles d'offenser la pudeur
-
-ou qui aura montré en public ou offert à une personne qui n'en voulait pas des objets ou des
-représentations pornographiques sera sanctionné de l'avertissement, ou de l'amende jusqu'à 10 jours,
-ou de la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources
-financières jusqu'à 10 jours, ou de la suppression temporaire, complète ou partielle des relations avec
-le monde extérieur jusqu'à 60 jours, ou des arrêts jusqu'à 10 jours.
-
-Art. 39
-
-Atteintes au patrimoine
-
-1 Le détenu qui aura commis ou aura tenté de commettre un vol ou toute autre atteinte frauduleuse à la
-
-propriété d'autrui sera sanctionné de l'avertissement, ou de l'amende jusqu'à 20 jours, ou de la
-suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
-jusqu'à 20 jours, ou des arrêts jusqu'à 15 jours.
-
-Art. 40
-
-Inobservation des règlements et directives
-
-1 Le détenu qui aura de toute autre manière contrevenu au règlement ou aux directives qui lui sont
-
-applicables sera sanctionné de l'avertissement, de l'amende jusqu'à 10 jours, de la suppression
-temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
-jusqu'à 10 jours, ou de la suppression temporaire, complète ou partielle, des activités de loisirs
-jusqu'à 90 jours, ou de la suppression temporaire, complète ou partielle, des relations avec le monde
-extérieur jusqu'à 90 jours, ou des arrêts jusqu'à 10 jours.
-
-Art. 41
-
-Refus d'obtempérer
-
-1 Le détenu qui aura refusé d'obtempérer aux injonctions des membres du personnel de l'établissement
-
-sera sanctionné de l'avertissement, ou de l'amende jusqu'à 10 jours, ou de la suppression temporaire,
-complète ou partielle, de la possibilité de disposer de ressources financières jusqu'à 10 jours, ou de la
-suppression temporaire, complète ou partielle, des activités de loisirs jusqu'à 90 jours, ou de la
-suppression temporaire, complète ou partielle, des relations avec le monde extérieur jusqu'à 90 jours,
-ou des arrêts jusqu'à 10 jours.
-
-Art. 42
-
-Plainte abusive
-
-1 Le détenu qui aura déposé une plainte manifestement abusive à l'encontre d'un codétenu, d'un
-
-membre du personnel ou de la direction de l'établissement dans lequel il est placé sera sanctionné de
-l'amende jusqu'à 10 jours, ou de la suppression temporaire, complète ou partielle, de la possibilité de
-disposer de ressources financières jusqu'à 10 jours, ou de la suppression temporaire, complète ou
-partielle, des relations avec le monde extérieur jusqu'à 60 jours.
-
-9
-
-Art. 43
-
-Communication irrégulière
-
-1 Le détenu qui aura communiqué irrégulièrement avec un codétenu ou avec toute autre personne
-
-extérieure à l'établissement sera sanctionné de l'amende jusqu'à 10 jours, ou de la suppression
-temporaire, complète ou partielle, de la possibilité de disposer de ressources financières
-jusqu'à 10 jours, ou de la suppression temporaire, complète ou partielle, des relations avec le monde
-extérieur jusqu'à 30 jours.
-
-Chapitre III
-Art. 44
-
-Dispositions finales
-
-Entrée en vigueur
-
-1 Le Département de l'intérieur est chargé de l'exécution du présent règlement qui entre en vigueur
-
-le 5 octobre 2007.
-
-10
+[^1]: Code pénal suisse du 21.12.1937, RS 311.0
+[^2]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^3]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
+[^4]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
+[^5]: Loi du 07.11.2006 sur l'exécution de la détention avant jugement ( BLV 312.07)
+[^6]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^7]: Règlement du 28.11.2018 sur le statut des personnes détenues placées en établissement de détention avant jugement (BLV 340.02.5)
+[^8]: Règlement du 16.08.2017 sur le statut des personnes condamnées exécutant une peine privative de liberté ou une mesure (BLV 340.01.1)
