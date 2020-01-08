@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4643/show_as_json"
+version: "2020-01-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 1. April 2019)
+Vom 29. März 2018 (Stand 9. Januar 2020)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### § 7 Meldeverfahren (§ 27 BPV)
 
-<sup>1</sup> Für folgende Vorhaben genügt eine Meldung an das Bau- und Gastgewerbeinspektorat:
+<sup>1</sup> Für folgende Vorhaben genügt eine Meldung an das Bau- und Gastgewerbeinspektorat: \*
 
 - a) Beseitigung von Bauten und Anlagen, die nicht Gebäude oder Gebäudeteile sind;
 - b) bauliche Änderungen im Gebäudeinneren, welche nicht zu einer Veränderung der brandschutzrelevanten baulichen Massnahmen sowie bei Wohnbauten nicht zu einer Verschlechterung der Belichtung und Belüftung führen;
@@ -104,7 +104,9 @@ beschliesst:
 - g) liegende Dachflächenfenster (max. 10% der entsprechenden Dachfläche) in den mit Ziffern bezeichneten Zonen und in der Zone für Nutzungen im öffentlichen Interesse;
 - h) Solaranlagen auf Dächern in der Nummernzone, in der Zone für Nutzungen im öffentlichen Interesse, der Schonzone sowie von inventarisierten Objekten, wenn sie die Dachfläche im rechten Winkel um höchstens 20 cm überragen, von vorne und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
 - i) Sonnenstoren in Schon- und Schutzzonen;
-- j) unbeleuchtete Firmenaufschriften und Eigenreklamen bis zu einer Fläche von 0,50 m² je Betrieb in Schon- und Schutzzonen.
+- j) \* unbeleuchtete Firmenaufschriften und Eigenreklamen bis zu einer Fläche von 0,50 m² je Betrieb in Schon- und Schutzzonen;
+- k) \* Solaranlagen in der Industrie- und Gewerbezone (Zone 7);
+- l) \* aussen aufgestellte Wärmepumpen, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 100x160x70 cm nicht überschreiten.
 
 <sup>2</sup> Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bau- und Gastgewerbeinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen. Das Meldeverfahren wird abgeschlossen insbesondere mit der schriftlichen Mitteilung:
 
@@ -113,7 +115,11 @@ beschliesst:
 
 <sup>3</sup> Sollte das Vorhaben Bedingungen und Auflagen erfordern, sind diese mittels Verfügung zu eröffnen.
 
-<sup>4</sup> Die Meldeformulare sind dem Bau- und Gastgewerbeinspektorat einschliesslich der notwendigen Planunterlagen einzureichen. Sind die Voraussetzungen des Meldeverfahrens erfüllt, werden Vorhaben in der Stadt- und Dorfbild-Schutzzone sowie an Objekten im Denkmalverzeichnis der Basler Denkmalpflege, solche in der Stadt- und Dorfbild-Schonzone der zuständigen Stadt- oder Ortsbildkommission zur direkten Erledigung zugewiesen. Davon ausgenommen sind Meldungen für Solaranlagen in der Schonzone gemäss Abs. 1 lit. h hiervor.
+<sup>4</sup> Die Meldeformulare sind dem Bau- und Gastgewerbeinspektorat einschliesslich der notwendigen Planunterlagen einzureichen. \*
+
+<sup>5</sup> Sind die Voraussetzungen des Meldeverfahrens erfüllt, werden Vorhaben in der Stadt- und Dorfbild-Schutzzone sowie an Objekten im Denkmalverzeichnis der Basler Denkmalpflege, solche in der Stadt- und Dorfbild-Schutzzone der zuständigen Stadt- oder Ortsbildkommission zur direkten Erledigung zugewiesen. Davon ausgenommen sind Meldungen für Solaranlagen in der Schonzone gemäss Abs. 1 lit. h hiervor. \*
+
+<sup>6</sup> Handelt es sich um Meldungen von Wärmepumpen werden diese dem Amt für Umwelt und Energie zur direkten Erledigung zugewiesen. \*
 
 # 2.2. Ordentliches Baubewilligungsverfahren
 
@@ -191,7 +197,8 @@ beschliesst:
 - o) Sonnenstoren an Gebäuden in Nummernzonen oder in Zonen im öffentlichen Interesse, sofern sie nicht mehr als 1,50 m über Allmend ragen;
 - p) gemäss den Vorschriften von § 55 BPG in Vorgärten erstellte Velounterstände mit einer maximalen Grundfläche von 10 m² und einer maximalen Höhe von 2 m, soweit sie nicht mehr als ein Drittel der Fläche des Vorgartens bedecken und die betroffene Liegenschaft sich weder in der Stadt- oder Dorfbild-Schutzzone befindet noch im Denkmalverzeichnis aufgeführt ist;
 - q) Velounterstände mit einer maximalen Grundfläche von 10 m² und einer maximalen Höhe von 2 m innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit die betroffene Liegenschaft sich weder in der Stadt- oder Dorfbild-Schutzzone befindet noch im Denkmalverzeichnis aufgeführt ist;
-- r) Bagatelländerungen und Lageänderungen von Sendeantennen innerhalb des Toleranzbereiches gemäss der Vollzugshilfe des Bau- und Gastgewerbeinspektorates.
+- r) \* Bagatelländerungen und Lageänderungen von Sendeantennen innerhalb des Toleranzbereiches gemäss der Vollzugshilfe des Bau- und Gastgewerbeinspektorates;
+- s) \* innen aufgestellte Wärmepumpen.
 
 ## 3. Kapitel: Allgemeine Vorschriften
 
@@ -641,12 +648,30 @@ KB 25.04.2018
 | 05.03.2019 | 01.04.2019 | § 23 Abs. 3 | geändert | KB 23.03.2019 |
 | 05.03.2019 | 01.04.2019 | § 23 Abs. 4 | eingefügt | KB 23.03.2019 |
 | 05.03.2019 | 01.04.2019 | § 23 Abs. 5 | eingefügt | KB 23.03.2019 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 1 | geändert | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 1, lit. j) | geändert | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 1, lit. k) | eingefügt | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 1, lit. l) | eingefügt | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 4 | geändert | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 5 | eingefügt | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 7 Abs. 6 | eingefügt | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 14 Abs. 1, lit. r) | geändert | KB 04.01.2020 |
+| 16.12.2019 | 09.01.2020 | § 14 Abs. 1, lit. s) | eingefügt | KB 04.01.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.03.2018 | 01.05.2018 | Erstfassung | KB 25.04.2018 |
+| § 7 Abs. 1 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
+| § 7 Abs. 1, lit. j) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
+| § 7 Abs. 1, lit. k) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 7 Abs. 1, lit. l) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 7 Abs. 4 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
+| § 7 Abs. 5 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 7 Abs. 6 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 14 Abs. 1, lit. r) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
+| § 14 Abs. 1, lit. s) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 23 Abs. 2 | 05.03.2019 | 01.04.2019 | aufgehoben | KB 23.03.2019 |
 | § 23 Abs. 3 | 05.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
 | § 23 Abs. 4 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
