@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-12-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191225-it-pdf-a.pdf"
+version: "2020-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 25 dicembre 2019)
+del 18 novembre 2015 (Stato 9 gennaio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -243,14 +243,13 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 2016 3437), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 30
 gen. 2017 (RU 2017 471), del 24 mar. 2017 (RU 2017 1679), del 27 giu. 2017 (RU 2017
 3635), dell’8 ago. 2017 (RU 2017 3969), del 28 nov. 2017 (RU 2017 6511), del
-27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), del 3 ott. 2018 (RU 2018
-3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347), del
-14 feb. 2019 (RU 2019 617), del 27 feb. 2019 (RU 2019 763), del 27 mar. 2019 (RU 2019
-1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
+27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), del 21 gen. 2019 (RU 2019
+347), del 14 feb. 2019 (RU 2019 617), del 27 feb. 2019 (RU 2019 763), del 27 mar. 2019
+(RU 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019 (RU 2019 3301), del 12 nov. 2019 (RU
 2019 3535), del 14 nov. 2019 (RU 2019 3537), del 18 nov. 2019 (RU 2019 3689), del
-19 dic. 2019 (RU 2019 4727) e del 23 dic. 2019, in vigore dal 25 dic. 2109 (RU 2019
-5019).
+19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019) e del 7 gen. 2020, in
+vigore dal 9 gen. 2020 (RU 2020 35).
 
 4
 
@@ -538,10 +537,11 @@ pag. 45.
 2007/25/CE
 
 Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
-relativa a talune misure di protezione contro l’influenza aviaria ad alta
-patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29;
-modificata da ultimo dalla decisione di esecuzione (UE) 2018/1687,
-GU L 279 del 9.11.2018, pag. 36.
+relativa a talune misure di protezione contro l’influenza aviaria
+ad alta patogenicità e ai movimenti di volatili al seguito dei rispettivi
+proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29;
+modificata da ultimo dalla decisione di esecuzione (UE) 2019/2214,
+GU L 332 del 23.12.2019, pag. 166.
 
 42. Decisione
 2007/82/CE
@@ -941,16 +941,13 @@ modificato dalla decisione di esecuzione (UE) 2019/1998, GU L 310
 del 2.12.2019, pag. 35.
 
 87. ...
-88. Regolamento di
-esecuzione (UE)
-2018/659
-
+88. Regolamento
 Regolamento di esecuzione (UE) 2018/659 della Commissione, del
-12 aprile 2018, relativo alle condizioni per l’introduzione nell’Unione
+di esecuzione (UE) 12 aprile 2018, relativo alle condizioni per l’introduzione nell’Unione
+2018/659
 di equidi vivi e di sperma, ovuli ed embrioni di equidi, GU L 110 del
 30.4.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2018/1301, GU L 244 del 28.9.2018, pag 10.
-
+(UE) 2019/2147, GU L 325 del 16.12.2019, pag 99.
 89. Decisione di
 esecuzione (UE)
 2019/294
