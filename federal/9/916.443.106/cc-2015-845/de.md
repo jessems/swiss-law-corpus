@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-12-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191225-de-pdf-a.pdf"
+version: "2020-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 25. Dezember 2019)
+vom 18. November 2015 (Stand am 9. Januar 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -238,18 +238,18 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
-2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom
-30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017
-(AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 28. Nov. 2017 (AS 2017 6511),
-vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 3. Okt. 2018
-(AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347),
-vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom 27. März
-2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni 2019 (AS 2019
-1955), vom 22. Aug. 2019 (AS 2019 2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12.
-Nov. 2019 (AS 2019 3535), vom 14. Nov. 2019 (AS 2019 3537), vom 18. Nov. 2019 (AS
-2019 3689), vom 19. Dez. 2019 (AS 2019 4727) und vom 23. Dez. 2019, in Kraft seit 25.
-Dez. 2019 (AS 2019 5019).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
+(AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697),
+vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
+27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 28. Nov. 2017
+(AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
+vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom
+27. Febr. 2019 (AS 2019 763), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
+(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 22. Aug. 2019
+(AS 2019 2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019
+(AS 2019 3535), vom 14. Nov. 2019 (AS 2019 3537), vom 18. Nov. 2019
+(AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019)
+und vom 7. Jan. 2020, in Kraft seit 9. Jan. 2020 (AS 2020 35).
 
 4
 
@@ -555,9 +555,11 @@ geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
 
 Entscheidung 2007/25/EG der Kommission vom 22. Dezember 2006
 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch
-pathogene Aviäre Influenza und zur Regelung der Verbringung von
-Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
-werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/1687, ABl. L 279 vom 9.11.2018, S. 36.
+pathogene Aviäre Influenza und zur Regelung der Verbringung
+von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
+werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert
+durch Durchführungsbeschluss (EU) 2019/2214, ABl. L 332
+vom 23.12.2019, S. 166.
 
 42. Entscheidung
 2007/82/EG
@@ -960,12 +962,12 @@ vom 5.3.2018, S. 18; geändert durch Durchführungsbeschluss (EU)
 88. Durchführungsverordnung (EU)
 2018/659
 
-Durchführungsverordnung (EU) 2018/659 der Kommission vom
-12. April 2018 über die Bestimmungen für den Eingang lebender
-Equiden sowie von Sperma, Eizellen und Embryonen von Equiden in
-die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert durch
-Durchführungsverordnung (EU) 2018/1301, ABl. L 244 vom
-28.9.2018, S. 10.
+Durchführungsverordnung (EU) 2018/659 der Kommission
+vom 12. April 2018 über die Bestimmungen für den Eingang lebender
+Equiden sowie von Sperma, Eizellen und Embryonen von Equiden
+in die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert
+durch Durchführungsverordnung (EU) 2019/2147, ABl. L 325
+vom 16.12.2019, S. 99.
 
 89. Durchführungsbeschluss (EU)
 2019/294
