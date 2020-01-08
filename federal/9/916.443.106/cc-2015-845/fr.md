@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-12-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191225-fr-pdf-a.pdf"
+version: "2020-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 25 décembre 2019)
+du 18 novembre 2015 (Etat le 9 janvier 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -250,14 +250,13 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du
 30 janv. 2017 (RO 2017 471), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017
 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 28 nov. 2017 (RO 2017 6511), du
-27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 3 oct. 2018
-(RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du
-14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 27 mars 2019
+27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 21 janv. 2019 (RO 2019
+347), du 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 27 mars 2019
 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019 (RO 2019 1955), du
 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du 12 nov. 2019
 (RO 2019 3535), du 14 nov. 2019 (RO 2019 3537), du 18 nov. 2019 (RO 2019 3689), du
-19 déc. 2019 (RO 2019 4727) et du 23 déc. 2019, en vigueur depuis le 25 déc. 2019
-(RO 2019 5019).
+19 déc. 2019 (RO 2019 4727) et du 23 déc. 2019 (RO 2019 5019) et du 7 janv. 2020, en
+vigueur depuis le 9 janv. 2020 (RO 2020 35).
 
 4
 
@@ -565,7 +564,7 @@ Décision 2007/25/CE de la Commission du 22 décembre 2006 relative
 hautement pathogène et l’introduction dans la Communauté d’oiseaux
 de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007,
 p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
-2018/1687, JO L 279 du 9.11.2018, p. 36.
+2019/2214, JO L 332 du 23.12.2019, p. 166.
 
 42. Décision
 2007/82/CE
@@ -985,7 +984,7 @@ Règlement d’exécution (UE) 2018/659 de la Commission du
 12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
 vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
 30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
-(UE) 2018/1301, JO L 244 du 28.9.2018, p. 10.
+(UE) 2019/2147, JO L 325 du 16.12.2019, p. 99.
 
 89. Décision
 d’exécution (UE)
