@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convenzione internazionale del 26 ottobre 1961 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione"
 lang: "it"
-version: "2012-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20120423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20120423-it-pdf-a.pdf"
+version: "2020-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20200110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20200110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,12 +22,13 @@ Appprovata dall’Assemblea federale il 4 giugno 19922
 Strumento di adesione depositato dalla Svizzera il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 23 aprile 2012)
+(Stato 10 gennaio 2020)
 
 Gli Stati contraenti,
 animati dal desiderio di proteggere i diritti degli artisti interpreti o esecutori, dei
 produttori di fonogrammi e degli organismi di radiodiffusione,
 hanno convenuto quanto segue:
+
 Art. 1
 La protezione prevista dalla presente convenzione lascia intatta la protezione del
 diritto di autore sulle opere letterarie ed artistiche e non influisce in alcun modo su di
@@ -139,7 +140,7 @@ il fonogramma sia stato pubblicato per la prima volta in un altro Stato contraen
 il fonogramma sia stato egualmente pubblicato, entro trenta giorni dalla prima pubblicazione, in uno Stato contraente (pubblicazione simultanea), il predetto fono2
 
 Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
 
 0.231.171
 
@@ -232,7 +233,7 @@ titolare della licenza accordata dal produttore (mediante il nome, il marchio od
 4
 
 Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
 
 0.231.171
 
@@ -342,7 +343,7 @@ protezione è accordata dallo Stato contraente autore della dichiarazione,
 questo fatto non pregiudicherà in alcun modo l’estensione della protezione stessa;
 
 Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
 
 b)
 
@@ -425,11 +426,11 @@ data di deposito del proprio strumento di ratifica, di accettazione o di adesion
 
 8
 
-RS 0.231.0/.01
-RS 0.231.0/.01
+RS 0.231.0, 0.231.01
+RS 0.231.0, 0.231.01
 
 Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
 
 0.231.171
 
@@ -464,9 +465,9 @@ d’autore7 né membro dell’Unione internazionale per la protezione delle oper
 6
 7
 
-RS 0.231.0/.01
-RS 0.231.12/.15
-RS 0.231.0/.01
+RS 0.231.0, 0.231.01
+RS 0.231.12, 0.231.13, 0.231.14, 0.231.15
+RS 0.231.0, 0.231.01
 
 9
 
@@ -514,10 +515,10 @@ diverso modo per regolarla.
 
 10
 
-RS 0.231.12/.15
+RS 0.231.12, 0.231.13, 0.231.14, 0.231.15
 
 Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
 
 0.231.171
 
@@ -616,12 +617,12 @@ opere letterarie ed artistiche.
 
 12
 
+Protezione degli artisti interpreti o esecutori, dei produttori
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
+
 0.231.171
 
-Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
-
-Campo d'applicazione il 23 aprile 20129
+Campo d’applicazione il 10 gennaio 20209
 Stati partecipanti
 
 Ratifica
@@ -636,11 +637,12 @@ Argentina
 Armenia
 Australia*
 Austria*
-Azerbaigian
+Azerbaigian*
 Bahrein
 Barbados
 Belarus*
 Belgio*
+Belize
 Bolivia
 Bosnia e Erzegovina
 Brasile
@@ -654,7 +656,7 @@ Cipro
 Colombia
 Congo (Brazzaville)*
 Corea (Sud)*
-Costa Rica*
+Costa Rica
 Croazia*
 Danimarca*
 Dominica
@@ -665,7 +667,6 @@ Emirati Arabi Uniti
 Estonia*
 Figi*
 Filippine
-Finlandia*
 
 1° giugno
 22 gennaio
@@ -679,6 +680,7 @@ Finlandia*
 18 giugno
 27 febbraio
 2 luglio
+9 novembre
 24 agosto
 19 febbraio
 29 giugno
@@ -703,7 +705,6 @@ Finlandia*
 28 gennaio
 11 gennaio
 25 giugno
-21 luglio
 
 9
 
@@ -721,6 +722,7 @@ Entrata in vigore
 1983 A
 2003 A
 1999
+2018 A
 1993 A
 2009
 1965
@@ -745,7 +747,6 @@ Entrata in vigore
 2000 A
 1972 A
 1984 A
-1983
 
 1° settembre
 22 aprile
@@ -759,6 +760,7 @@ Entrata in vigore
 18 settembre
 27 maggio
 2 ottobre
+9 febbraio
 24 novembre
 19 maggio
 29 settembre
@@ -783,7 +785,6 @@ Entrata in vigore
 28 aprile
 11 aprile
 25 settembre
-21 ottobre
 
 2000
 2007
@@ -797,6 +798,7 @@ Entrata in vigore
 1983
 2003
 1999
+2019
 1993
 2009
 1965
@@ -821,9 +823,8 @@ Entrata in vigore
 2000
 1972
 1984
-1983
 
-RU 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501 e 2012 2555.
+RU 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501, 2012 2555 e 2020 267.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -840,6 +841,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Finlandia*
 Francia*
 Georgia
 Germania*
@@ -861,7 +863,7 @@ Liberia
 Liechtenstein*
 Lituania*
 Lussemburgo*
-Macedonia*
+Macedonia del Nord*
 Messico
 Moldova*
 Monaco*
@@ -876,15 +878,15 @@ Paraguay
 Perù
 Polonia*
 Portogallo
+Qatar
 Regno Unito*
 Bermuda*
 Gibilterra*
 Isola di Man*
 Romania*
 Russia*
-Saint Lucia*
-Serbia
 
+21 luglio
 3 aprile
 14 maggio
 21 luglio
@@ -921,19 +923,19 @@ Serbia
 7 maggio
 13 marzo
 17 aprile
+23 giugno
 30 marzo
 10 marzo
 20 dicembre
 28 aprile
 22 luglio
 26 febbraio
-17 maggio
-10 marzo
 
 14
 
 Entrata in vigore
 
+1983
 1987
 2004 A
 1966
@@ -970,15 +972,15 @@ Entrata in vigore
 1985 A
 1997 A
 2002 A
+2017 A
 1963
 1970
 1966
 1999
 1998 A
 2003 A
-1996 A
-2003
 
+21 ottobre
 3 luglio
 14 agosto
 21 ottobre
@@ -1015,15 +1017,15 @@ Entrata in vigore
 7 agosto
 13 giugno
 17 luglio
+23 settembre
 18 maggio
 10 giugno
 20 marzo
 28 luglio
 22 ottobre
 26 maggio
-17 agosto
-10 giugno
 
+1983
 1987
 2004
 1966
@@ -1060,19 +1062,16 @@ Entrata in vigore
 1985
 1997
 2002
+2017
 1964
 1970
 1967
 1999
 1998
 2003
-1996
-2003
-
-0.231.171
 
 Protezione degli artisti interpreti o esecutori, dei produttori
-di fonogrammi e degli organismi di radiodiffusione
+di fonogrammi e degli organismi di radiodiffusione. Conv. internazionale
 
 Stati partecipanti
 
@@ -1081,6 +1080,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Lucia*
+Serbia
 Siria
 Slovacchia*
 Slovenia*
@@ -1096,6 +1097,8 @@ Uruguay
 Venezuela
 Vietnam*
 
+17 maggio
+10 marzo
 13 febbraio
 28 maggio
 9 luglio
@@ -1111,10 +1114,12 @@ Vietnam*
 30 ottobre
 1° dicembre
 
-*
+0.231.171
 
 Entrata in vigore
 
+1996 A
+2003
 2006 A
 1993 S
 1996 A
@@ -1130,6 +1135,8 @@ Entrata in vigore
 1995 A
 2006 A
 
+17 agosto
+10 giugno
 13 maggio
 1° gennaio
 9 ottobre
@@ -1145,6 +1152,8 @@ Entrata in vigore
 30 gennaio
 1° marzo
 
+1996
+2003
 2006
 1993
 1996
@@ -1160,11 +1169,12 @@ Entrata in vigore
 1996
 2007
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, francese ed inglese, può essere consultato sul sito Internet dell'Organizzazione delle
+Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités
+des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
@@ -1178,15 +1188,16 @@ Governo svizzero dichiara che non applicherà le disposizioni dell’articolo 12
 fonogrammi il cui produttore non è cittadino di uno Stato contraente.
 Il Governo svizzero dichiara inoltre che, per quanto concerne i fonogrammi il cui
 produttore è cittadino di un altro Stato contraente, limiterà l’estensione e la durata
-della protezione prevista all’articolo 12 a quelle relative alla protezione che
-quest’ultimo Stato contraente accorda ai fonogrammi fissati per la prima volta da un
-cittadino svizzero, conformemente alle disposizioni dell’articolo 16 paragrafo 1
-comma a) iv) della convenzione.
 
 15
 
 0.231.171
 
-16
-
 Diritti d’autore
+
+della protezione prevista all’articolo 12 a quelle relative alla protezione che
+quest’ultimo Stato contraente accorda ai fonogrammi fissati per la prima volta da un
+cittadino svizzero, conformemente alle disposizioni dell’articolo 16 paragrafo 1
+comma a) iv) della convenzione.
+
+16
