@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Internationales Abkommen vom 26. Oktober 1961 über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen"
 lang: "de"
-version: "2012-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20120423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20120423-de-pdf-a.pdf"
+version: "2020-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20200110/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20200110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,13 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Beitrittsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 23. April 2012)
+(Stand am 10. Januar 2020)
 
 Die vertragsschliessenden Staaten,
 von dem Wunsche geleitet, die Rechte der ausübenden Künstler, der Hersteller von
 Tonträgern und der Sendeunternehmen zu schützen,
 haben folgendes vereinbart:
+
 Art. 1
 Der durch dieses Abkommen vorgesehene Schutz lässt den Schutz der Urheberrechte an Werken der Literatur und der Kunst unberührt und beeinträchtigt ihn in keiner
 Weise. Daher kann keine Bestimmung dieses Abkommens in einer Weise ausgelegt
@@ -46,12 +47,9 @@ Tonträger, die in seinem Gebiet erstmals festgelegt oder erstmals veröffentlic
 
 c)
 
-den Sendeunternehmen, die ihren Sitz in seinem Gebiet haben, für die
-Funksendungen, die von Sendern ausgestrahlt werden, die in seinem Gebiet
-gelegen sind.
+den Sendeunternehmen, die ihren Sitz in seinem Gebiet haben, für die Funksendungen, die von Sendern ausgestrahlt werden, die in seinem Gebiet gelegen sind.
 
 2. Die Inländerbehandlung wird nach Massgabe des in diesem Abkommen ausdrücklich gewährleisteten Schutzes und der darin ausdrücklich vorgesehenen Einschränkungen gewährt.
-
 AS 1993 2696; BBl 1989 III 477
 1
 Art. 2 Abs. 1 des BB vom 4. Juni 1992 (AS 1993 2634).
@@ -130,7 +128,7 @@ Veröffentlichung auch in einem vertragsschliessenden Staat veröffentlicht word
 2
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
 0.231.171
 
@@ -213,7 +211,7 @@ Tonträgers enthalten. Wenn schliesslich die Vervielfältigungsstücke oder ihre
 4
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
 0.231.171
 
@@ -326,7 +324,7 @@ nicht dem oder den gleichen Begünstigten gewährt wie der vertragsschliessende 
 als Unterschied im Umfang des Schutzes;
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
 b)
 
@@ -404,7 +402,7 @@ SR 0.231.0/.01
 SR 0.231.0/.01
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
 0.231.171
 
@@ -490,7 +488,7 @@ Staaten nicht eine andere Art der Regelung vereinbaren.
 SR 0.231.12/.15
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
 0.231.171
 
@@ -586,9 +584,9 @@ Internationalen Verbandes zum Schutze von Werken der Literatur und der Kunst.
 0.231.171
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
-Geltungsbereich am 23. April 20128
+Geltungsbereich am 10. Januar 20208
 Vertragsstaaten
 
 Ratifikation
@@ -602,19 +600,20 @@ Algerien*
 Andorra
 Argentinien
 Armenien
-Aserbaidschan
+Aserbaidschan*
 Australien*
 Bahrain
 Barbados
 Belarus*
 Belgien*
+Belize
 Bolivien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien*
 Burkina Faso
 Chile
-Costa Rica*
+Costa Rica
 Dänemark*
 Deutschland*
 Dominica
@@ -655,6 +654,7 @@ Italien*
 2003 B
 2. Juli
 1999
+9. November 2018 B
 24. August
 1993 B
 19. Februar
@@ -722,6 +722,8 @@ Italien*
 2003
 2. Oktober
 1999
+9. Februar
+2019
 24. November 1993
 19. Mai
 2009
@@ -767,9 +769,8 @@ Italien*
 
 8
 
-AS 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501 und 2012 2555.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501, 2012 2555 und
+2020 267. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -790,6 +791,7 @@ Japan*
 Kanada*
 Kap Verde
 Kasachstan
+Katar
 Kirgisistan
 Kolumbien
 Kongo (Brazzaville)*
@@ -802,7 +804,6 @@ Liberia
 Liechtenstein*
 Litauen*
 Luxemburg*
-Mazedonien*
 Mexiko
 Moldau*
 Monaco*
@@ -811,6 +812,7 @@ Nicaragua
 Niederlande*
 Niger*
 Nigeria*
+Nordmazedonien*
 Norwegen*
 Österreich*
 Panama
@@ -828,7 +830,6 @@ Slowakei*
 Slowenien*
 Spanien*
 St. Lucia*
-Syrien
 
 27. Oktober
 1993 B
@@ -840,6 +841,8 @@ Syrien
 1997 B
 30. März
 2012 B
+23. Juni
+2017 B
 13. Mai
 2003 B
 17. Juni
@@ -861,7 +864,6 @@ Syrien
 22. April
 1999 B
 25. November 1975 B
-2. Dezember 1997 B
 17. Februar
 1964
 5. September 1995 B
@@ -876,6 +878,7 @@ Syrien
 1963 B
 29. Juli
 1993 B
+2. Dezember 1997 B
 10. April
 1978 B
 9. März
@@ -909,8 +912,6 @@ Syrien
 1991
 17. Mai
 1996 B
-13. Februar
-2006 B
 
 27. Januar
 1994
@@ -922,6 +923,7 @@ Syrien
 1997
 30. Juni
 2012
+23. September 2017
 13. August
 2003
 17. September 1976
@@ -944,8 +946,6 @@ Syrien
 1999
 25. Februar
 1976
-2. März
-1998
 18. Mai
 1964
 5. Dezember 1995
@@ -960,6 +960,8 @@ Syrien
 1964
 29. Oktober
 1993
+2. März
+1998
 10. Juli
 1978
 9. Juni
@@ -990,15 +992,13 @@ Syrien
 14. November 1991
 17. August
 1996
-13. Mai
-2006
 
 14
 
 0.231.171
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
+und der Sendeunternehmen. Internationales Abk.
 
 Vertragsstaaten
 
@@ -1008,6 +1008,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Syrien
 Togo
 Tadschikistan
 Tschechische Republik*
@@ -1024,6 +1025,8 @@ Insel Man
 Vietnam*
 Zypern
 
+13. Februar
+2006 B
 10. März
 2003 B
 19. Februar
@@ -1051,6 +1054,7 @@ Zypern
 17. März
 2009 B
 
+13. Mai
 10. Juni
 19. Mai
 1. Januar
@@ -1067,8 +1071,7 @@ Zypern
 1. März
 17. Juni
 
-*
-
+2006
 2003
 2008
 1993
@@ -1085,11 +1088,12 @@ Zypern
 2007
 2009
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärungen
 Schweiz
@@ -1103,13 +1107,13 @@ Artikels 12 nicht anwenden wird für Tonträger, deren Hersteller nicht Angehör
 eines vertragsschliessenden Staates ist.
 Ebenso erklärt die Schweizerische Regierung hinsichtlich der Tonträger, deren
 Hersteller Angehöriger eines anderen vertragsschliessenden Staates ist, dass sie den
-Umfang und die Dauer des in Artikel 12 vorgesehenen Schutzes gemäss den Bestimmungen von Artikel 16 Absatz 1 Buchstabe a Ziffer iv des Abkommens auf den
-15
+Umfang und die Dauer des in Artikel 12 vorgesehenen Schutzes gemäss den Best15
 
 0.231.171
 
 Urheberrecht
 
+immungen von Artikel 16 Absatz 1 Buchstabe a Ziffer iv des Abkommens auf den
 Umfang und die Dauer beschränken wird, den dieser Staat den Tonträgern gewährt,
 die erstmals von einem schweizerischen Staatsangehörigen festgelegt worden sind.
 

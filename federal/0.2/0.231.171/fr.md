@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convention internationale du 26 octobre 1961 sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion"
 lang: "fr"
-version: "2012-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20120423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20120423-fr-pdf-a.pdf"
+version: "2020-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20200110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20200110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,21 +14,20 @@ Texte original
 0.231.171
 
 Convention internationale
-sur la protection des artistes interprètes
-ou exécutants, des producteurs de phonogrammes
-et des organismes de radiodiffusion
+sur la protection des artistes interprètes ou exécutants,
+des producteurs de phonogrammes et des organismes
+de radiodiffusion
 Conclue à Rome le 26 octobre 1961
 Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument d’adhésion déposé par la Suisse le 24 juin 1993
 Entrée en vigueur pour la Suisse le 24 septembre 1993
 
-(Etat le 23
-
-avril 2012)
+(Etat le 10 janvier 2020)
 
 Les Etats contractants,
 animés du désir de protéger les droits des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion,
 sont convenus de ce qui suit:
+
 Art. 1
 La protection prévue par la présente Convention laisse intacte et n’affecte en aucune
 façon la protection du droit d’auteur sur les œuvres littéraires et artistiques. En
@@ -116,9 +115,6 @@ l’exécution non fixée sur phonogramme est diffusée par une émission proté
 
 Art. 5
 1. Chaque Etat contractant accordera le traitement national aux producteurs de phonogrammes toutes les fois que l’une des conditions suivantes se trouvera remplie:
-
-2
-
 a)
 
 le producteur de phonogrammes est le ressortissant d’un autre Etat contractant (critère de la nationalité);
@@ -129,16 +125,18 @@ la première fixation du son a été réalisée dans un autre Etat contractant (
 
 c)
 
-le phonogramme a été publié pour la première fois dans un autre Etat
-contractant (critère de la publication).
-
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
-
-0.231.171
+le phonogramme a été publié pour la première fois dans un autre Etat contractant (critère de la publication).
 
 2. Lorsque la première publication a eu lieu dans un Etat non contractant mais que
 le phonogramme a également été publié, dans les trente jours suivant la première
+
+2
+
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
+
+0.231.171
+
 publication, dans un Etat contractant (publication simultanée), ce phonogramme sera
 considéré comme ayant été publié pour la première fois dans l’Etat contractant.
 3. Tout Etat contractant peut, par une notification déposée auprès du Secrétaire
@@ -186,6 +184,9 @@ c)
 à la reproduction sans leur consentement d’une fixation de leur exécution:
 (i) lorsque la première fixation a elle-même été faite sans leur consentement;
 (ii) lorsque la reproduction est faite à des fins autres que celles pour lesquelles ils ont donné leur consentement;
+(iii) lorsque la première fixation a été faite en vertu des dispositions de
+l’art. 15 et a été reproduite à des fins autres que celles visées par ces
+dispositions.
 
 3
 
@@ -193,13 +194,10 @@ c)
 
 Droit d’auteur
 
-(iii) lorsque la première fixation a été faite en vertu des dispositions de
-l’art. 15 et a été reproduite à des fins autres que celles visées par ces
-dispositions.
 2. (1) Il appartient à la législation nationale de l’Etat contractant sur le territoire
 duquel la protection est demandée de pourvoir à la protection contre la
-réémission, la fixation aux fins de radiodiffusion et la reproduction d’une telle fixation aux fins de radiodiffusion, lorsque l’artiste interprète ou exécutant
-a consenti à la radiodiffusion.
+réémission, la fixation aux fins de radiodiffusion et la reproduction d’une
+telle fixation aux fins de radiodiffusion, lorsque l’artiste interprète ou exécutant a consenti à la radiodiffusion.
 (2) Les modalités d’utilisation par les organismes de radiodiffusion des fixations
 faites aux fins d’émissions radiodiffusées seront réglées selon la législation
 nationale de l’Etat contractant sur le territoire duquel la protection est
@@ -226,16 +224,18 @@ l’étui le contenant, portent une mention constituée par le symbole (P) accom
 de l’indication de l’année de la première publication, apposée d’une manière montrant de façon nette que la protection est réservée. De plus, si les exemplaires ou leur
 étui ne permettent pas d’identifier le producteur du phonogramme ou le titulaire de
 la licence concédée par le producteur (au moyen du nom, de la marque ou de toute
+autre désignation appropriée), la mention devra comprendre également le nom du
+titulaire des droits du producteur du phonogramme. Enfin, si les exemplaires ou leur
+étui ne permettent pas d’identifier les principaux interprètes ou exécutants, la men-
+
 4
 
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
 
 0.231.171
 
-autre désignation appropriée), la mention devra comprendre également le nom du
-titulaire des droits du producteur du phonogramme. Enfin, si les exemplaires ou leur
-étui ne permettent pas d’identifier les principaux interprètes ou exécutants, la mention devra comprendre également le nom de la personne qui, dans le pays où la fixation a eu lieu, détient les droits de ces artistes.
+tion devra comprendre également le nom de la personne qui, dans le pays où la fixation a eu lieu, détient les droits de ces artistes.
 Art. 12
 Lorsqu’un phonogramme public à des fins de commerce, ou une reproduction de ce
 phonogramme, est utilisé directement pour la radiodiffusion ou pour une communication quelconque au publie, une rémunération équitable et unique sera versée par
@@ -281,18 +281,18 @@ c)
 
 la fin de l’année où l’émission a eu lieu, pour les émissions de radiodiffusion.
 
-5
-
-0.231.171
-
-Droit d’auteur
-
 Art. 15
 1. Tout Etat contractant a la faculté de prévoir dans sa législation nationale des
 exceptions à la protection garantie par la présente Convention dans les cas suivants:
 a)
 
 lorsqu’il s’agit d’une utilisation privée;
+
+5
+
+0.231.171
+
+Droit d’auteur
 
 b)
 
@@ -311,7 +311,8 @@ lorsqu’il y a utilisation uniquement à des fins d’enseignement ou de recher
 2. Sans préjudice des dispositions du par. 1 ci-dessus, tout Etat contractant a la
 faculté de prévoir dans sa législation nationale, en ce qui concerne la protection des
 artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion, des limitations de même nature que celles qui sont prévues
-dans cette législation en ce qui concerne la protection du droit d’auteur sur les œuvres littéraires et artistiques. Toutefois, des licences obligatoires ne peuvent être
+dans cette législation en ce qui concerne la protection du droit d’auteur sur les
+œuvres littéraires et artistiques. Toutefois, des licences obligatoires ne peuvent être
 instituées que dans la mesure où elles sont compatibles avec les dispositions de la
 présente Convention.
 Art. 16
@@ -344,13 +345,13 @@ b)
 en ce qui concerne l’art. 13, qu’il n’appliquera pas les dispositions de l’al. d)
 de cet article; si un Etat contractant fait une telle déclaration, les autres Etats
 contractants ne seront pas tenus d’accorder le droit prévu à l’al. d) de
+l’art. 13 aux organismes de radiodiffusion ayant leur siège social sur le territoire de cet Etat.
 
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
 
 0.231.171
 
-l’art. 13 aux organismes de radiodiffusion ayant leur siège social sur le territoire de cet Etat.
 2. Si la notification visée au paragraphe 1 du présent article est déposée à une date
 postérieure à celle du dépôt de l’instrument de ratification, d’acceptation ou
 d’adhésion, elle ne prendra effet que six mois après son dépôt.
@@ -378,16 +379,15 @@ pour cet Etat de la Convention.
 Art. 21
 La protection prévue par la présente Convention ne saurait porter atteinte à celle
 dont pourraient bénéficier autrement les artistes interprètes ou exécutants, les producteurs de phonogrammes et les organismes de radiodiffusion.
-
+Art. 22
+Les Etats contractants se réservent le droit de prendre entre eux des arrangements
+particuliers, en tant que ces arrangements conféreraient aux artistes interprètes ou
 7
 
 0.231.171
 
 Droit d’auteur
 
-Art. 22
-Les Etats contractants se réservent le droit de prendre entre eux des arrangements
-particuliers, en tant que ces arrangements conféreraient aux artistes interprètes ou
 exécutants, aux producteurs de phonogrammes ou aux organismes de radiodiffusion
 des droits plus étendus que ceux accordés par la présente Convention ou qu’ils renfermeraient d’autres dispositions non contraires à celle-ci.
 Art. 23
@@ -410,8 +410,10 @@ sixième instrument de ratification, d’acceptation ou d’adhésion.
 la date du dépôt de son instrument de ratification, d’acceptation ou d’adhésion.
 Art. 26
 1. Tout Etat contractant s’engage à prendre, conformément aux dispositions de sa
-constitution, les mesures nécessaires pour assurer l’application de la présente
-Convention.
+constitution, les mesures nécessaires pour assurer l’application de la présente Convention.
+2. Au moment du dépôt de son instrument de ratification, d’acceptation ou
+d’adhésion, tout Etat doit être en mesure, conformément à sa législation nationale,
+d’appliquer les dispositions de la présente Convention.
 
 2
 3
@@ -421,14 +423,11 @@ Convention.
 RS 0.231.0/.01
 RS 0.231.0/.01
 
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
 
 0.231.171
 
-2. Au moment du dépôt de son instrument de ratification, d’acceptation ou
-d’adhésion, tout Etat doit être en mesure, conformément à sa législation nationale,
-d’appliquer les dispositions de la présente Convention.
 Art. 27
 1. Tout Etat pourra, au moment de la ratification, de l’acceptation ou de l’adhésion,
 ou à tout moment ultérieur, déclarer par une notification adressée au Secrétaire général de l’Organisation des Nations Unies, que la présente Convention s’étendra à
@@ -453,7 +452,10 @@ membre de l’Union internationale pour la protection des œuvres littéraires e
 5. La présente Convention cesse d’être applicable à tout territoire visé à l’art. 27,
 dès le moment où ni la Convention universelle sur le droit d’auteur ni la Convention
 internationale pour la protection des œuvres littéraires et artistiques7 ne s’appliquerait plus à ce territoire.
-
+Art. 29
+1. Après que la présente Convention aura été en vigueur pendant cinq ans, tout Etat
+contractant pourra, par une notification adressée au Secrétaire général de l’Organisation des Nations Unies, demander la convocation d’une conférence à l’effet de reviser la Convention. Le Secrétaire général notifiera cette demande à tous les Etats
+contractants. Si, dans un délai de six mois à dater de la notification adressée par le
 4
 5
 6
@@ -470,10 +472,6 @@ RS 0.231.12/.15
 
 Droit d’auteur
 
-Art. 29
-1. Après que la présente Convention aura été en vigueur pendant cinq ans, tout Etat
-contractant pourra, par une notification adressée au Secrétaire général de l’Organisation des Nations Unies, demander la convocation d’une conférence à l’effet de reviser la Convention. Le Secrétaire général notifiera cette demande à tous les Etats
-contractants. Si, dans un délai de six mois à dater de la notification adressée par le
 Secrétaire général de l’Organisation des Nations Unies, la moitié au moins des Etats
 contractants lui signifient leur assentiment à cette demande, le Secrétaire général en
 informera le Directeur général du Bureau international du Travail, le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture et le
@@ -492,8 +490,7 @@ ou à l’adhésion à partir de la date d’entrée en vigueur de la nouvelle C
 b)
 
 la présente Convention demeurera en vigueur en ce qui concerne les rapports
-avec les Etats contractants qui ne deviendront pas parties à la nouvelle
-Convention.
+avec les Etats contractants qui ne deviendront pas parties à la nouvelle Convention.
 
 Art. 30
 Tout différend entre deux ou plusieurs Etats contractants concernant l’interprétation
@@ -506,23 +503,24 @@ Art. 32
 1. Il est institué un Comité intergouvernemental ayant pour mission:
 a)
 
-10
-
 d’examiner les questions relatives à l’application et au fonctionnement de la
 présente Convention;
 
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
-
 b)
-
-0.231.171
 
 de réunir les propositions et de préparer la documentation concernant
 d’éventuelles revisions de la Convention.
 
 2. Le Comité se composera de représentants des Etats contractants, choisis en tenant
 compte d’une répartition géographique équitable. Le nombre des membres du Comité sera de six si celui des Etats contractants est inférieur ou égal à douze, de neuf si
+
+10
+
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
+
+0.231.171
+
 le nombre des Etats contractants est de treize à dix-huit, et de douze si le nombre des
 Etats contractants dépasse dix-huit.
 3. Le Comité sera constitué douze mois après l’entrée en vigueur de la Convention,
@@ -554,12 +552,6 @@ Art. 34
 invités à la Conférence désignée à l’art. 23 et tout Etat membre de l’Organisation des
 Nations Unies, ainsi que le Directeur général du Bureau international du Travail, le
 Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et
-11
-
-0.231.171
-
-Droit d’auteur
-
 la culture, et le Directeur du Bureau de l’Union internationale pour la protection des
 œuvres littéraires et artistiques:
 a)
@@ -569,6 +561,12 @@ du dépôt de tout instrument de ratification, d’acceptation ou d’adhésion;
 b)
 
 de la date d’entrée en vigueur de la Convention;
+
+11
+
+0.231.171
+
+Droit d’auteur
 
 c)
 
@@ -583,9 +581,9 @@ l’art. 28.
 2. Le Secrétaire général de l’Organisation des Nations Unies informera également le
 Directeur général du Bureau international du Travail, le Directeur général de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture et le
-Directeur du Bureau de l’Union internationale pour la protection des œuvres littéraires et artistiques des demandes qui lui seront notifiées, aux termes de l’art. 29, ainsi
-que de toute communication reçue des Etats contractants au sujet de la révision de la
-présente Convention.
+Directeur du Bureau de l’Union internationale pour la protection des œuvres littéraires et artistiques des demandes qui lui seront notifiées, aux termes de l’art. 29,
+ainsi que de toute communication reçue des Etats contractants au sujet de la révision
+de la présente Convention.
 En foi de quoi les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
 Fait à Rome, le 26 octobre 1961, en un seul exemplaire en français, en anglais et en
@@ -599,12 +597,12 @@ Directeur du Bureau de l’Union internationale pour la protection des œuvres l
 
 12
 
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
 
 0.231.171
 
-Champ d’application le 23 avril 20128
+Champ d’application le 10 janvier 20208
 Etats parties
 
 Ratification
@@ -620,12 +618,13 @@ Argentine
 Arménie
 Australie*
 Autriche*
-Azerbaïdjan
+Azerbaïdjan*
 Bahreïn
 Barbade
 Bélarus*
 Belgique*
 Bolivie
+Belize
 Bosnie et Herzégovine
 Brésil
 Bulgarie*
@@ -637,7 +636,7 @@ Chypre
 Colombie
 Congo (Brazzaville)*
 Corée (Sud)*
-Costa Rica*
+Costa Rica
 Croatie*
 Danemark*
 Dominique
@@ -663,6 +662,7 @@ Finlande*
 27 février
 2 juillet
 24 août
+9 novembre
 19 février
 29 juin
 31 mai
@@ -704,6 +704,7 @@ Entrée en vigueur
 2003 A
 1999
 1993 A
+2018 A
 2009
 1965
 1995 A
@@ -741,6 +742,7 @@ Entrée en vigueur
 27 mai
 2 octobre
 24 novembre
+9 février
 19 mai
 29 septembre
 31 août
@@ -778,6 +780,7 @@ Entrée en vigueur
 2003
 1999
 1993
+2019
 2009
 1965
 1995
@@ -801,7 +804,7 @@ Entrée en vigueur
 1972
 1983
 
-RO 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501 et 2012 2555.
+RO 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501, 2012 2555, 2020 267.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -810,6 +813,8 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 0.231.171
 
 Droit d’auteur
+
+Entrée en vigueur
 
 Etats parties
 
@@ -839,7 +844,7 @@ Libéria
 Liechtenstein*
 Lituanie*
 Luxembourg*
-Macédoine*
+Macédoine du Nord*
 Mexique
 Moldova*
 Monaco*
@@ -855,13 +860,13 @@ Pérou
 Philippines
 Pologne*
 Portugal
+Qatar
 République dominicaine
 République tchèque*
 Roumanie*
 Royaume-Uni*
 Bermudes*
 Gibraltar*
-Ile de Man
 
 3 avril
 14 mai
@@ -900,6 +905,7 @@ Ile de Man
 25 juin
 13 mars
 17 avril
+23 juin
 27 octobre
 30 septembre
 22 juillet
@@ -941,6 +947,7 @@ Ile de Man
 1984 A
 1997 A
 2002 A
+2017 A
 1986 A
 1993 S
 1998 A
@@ -982,6 +989,7 @@ Ile de Man
 25 septembre
 13 juin
 17 juillet
+23 septembre
 27 janvier
 1er janvier
 22 octobre
@@ -1023,32 +1031,27 @@ Ile de Man
 1984
 1997
 2002
+2017
 1987
 1993
 1998
 
 10 mars
 20 décembre
-28 avril
 
 1970
 1966
-1999
 
 10 juin
 20 mars
-28 juillet
 
 1970
 1967
-1999
 
 14
 
-Entrée en vigueur
-
-Protection des artistes interprètes ou exécutants, des producteurs
-de phonogrammes et des organismes de radiodiffusion
+Protection des artistes interprètes ou exécutants, des producteurs de
+phonogrammes et des organismes de radiodiffusion. Conv. internationale
 
 Etats parties
 
@@ -1057,6 +1060,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Ile de Man
 Russie*
 Sainte-Lucie*
 Serbie
@@ -1073,6 +1077,7 @@ Uruguay
 Venezuela
 Vietnam*
 
+28 avril
 26 février
 17 mai
 10 mars
@@ -1095,6 +1100,7 @@ Vietnam*
 
 Entrée en vigueur
 
+1999
 2003 A
 1996 A
 2003
@@ -1111,6 +1117,7 @@ Entrée en vigueur
 1995 A
 2006 A
 
+28 juillet
 26 mai
 17 août
 10 juin
@@ -1127,6 +1134,7 @@ Entrée en vigueur
 30 janvier
 1er mars
 
+1999
 2003
 1996
 2003
@@ -1145,15 +1153,10 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-
-15
-
-0.231.171
-
-Droit d’auteur
+RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet
+des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse
@@ -1164,6 +1167,13 @@ ad art. 12
 Conformément aux dispositions du par. 1 de l’art. 16 de la convention, le Gouvernement suisse déclare qu’il n’appliquera pas les dispositions de l’art. 12 en ce qui
 concerne les phonogrammes dont le producteur n’est pas ressortissant d’un Etat
 contractant.
+
+15
+
+0.231.171
+
+Droit d’auteur
+
 Le Gouvernement suisse déclare également qu’en ce qui concerne les phonogrammes dont le producteur est ressortissant d’un autre Etat contractant, il limitera
 l’étendue et la durée de la protection prévue à l’art. 12, à celles de la protection que
 ce dernier Etat accorde aux phonogrammes fixés pour la première fois par un ressortissant suisse, conformément aux dispositions du point iv) de l’al. a) du par. 1 de
