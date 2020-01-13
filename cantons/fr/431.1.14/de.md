@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "de"
-version: "2019-03-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/5952/show_as_json"
+version: "2020-01-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/6440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "lexwork"
 ---
 
 431.1.14
 
-Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2019/20
+Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2020/21
 
-vom 12.03.2019 (Fassung in Kraft getreten am 12.03.2019)
+vom 14.01.2020 (Fassung in Kraft getreten am 14.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ In ihrer Sitzung vom 12. Oktober 2006 hat die SUK den betroffenen Universitätsk
 
 Vorbehalten bleiben die allgemeinen Zulassungsbedingungen der Universität Freiburg.
 
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 11. Februar 2019 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 25. November 2019 dieser Verordnung zugestimmt.
 
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich und Zweck
 
-<sup>1</sup> Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2019/20.
+<sup>1</sup> Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2020/21.
 
 <sup>2</sup> In ihr wird die Zulassungsbeschränkung zum Studium der Humanmedizin für ausländische Kandidatinnen und Kandidaten geregelt.
 
@@ -61,20 +61,20 @@ beschliesst:
 <sup>2</sup> Die oben stehenden Bedingungen müssen wie folgt erfüllt sein:
 
 - a) Ausländerinnen und Ausländer nach Absatz 1 Bst. a–i müssen spätestens am Tag der von swissuniversities festgelegten Anmeldefrist für das Medizinstudium im Besitz der Dokumente sein, auf denen ihre Zugangsberechtigung zum Medizinstudium beruht; der Vorbildungsausweis kann nachgereicht werden.
-- b) Flüchtlinge gemäss Absatz 1 Bst. j müssen spätestens am Tag der von swissuniversities festgelegten Anmeldefrist für das Medizinstudium in der Schweiz ein Asylgesuch gestellt haben und spätestens am 30. September 2019 Asyl erhalten haben.
+- b) Flüchtlinge gemäss Absatz 1 Bst. j müssen spätestens am Tag der von swissuniversities festgelegten Anmeldefrist für das Medizinstudium in der Schweiz ein Asylgesuch gestellt haben und spätestens am 30. September 2020 Asyl erhalten haben.
 
 <sup>3</sup> Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie eine allfällige Beschränkung aufgrund eines Eignungstests bleiben vorbehalten.
 
-2019_016
+2020_007
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 12.03.2019 | Erlass | Grunderlass | 12.03.2019 | 2019_016 |
+| 14.01.2020 | Erlass | Grunderlass | 14.01.2020 | 2020_007 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 12.03.2019 | 12.03.2019 | 2019_016 |
+| Erlass | Grunderlass | 14.01.2020 | 14.01.2020 | 2020_007 |

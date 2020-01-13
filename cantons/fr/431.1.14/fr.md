@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "fr"
-version: "2019-03-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/5952/show_as_json"
+version: "2020-01-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/6440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "lexwork"
 ---
 
 431.1.14
 
-Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2019/20
+Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2020/21
 
-du 12.03.2019 (version entrée en vigueur le 12.03.2019)
+du 14.01.2020 (version entrée en vigueur le 14.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ En sa séance du 12 octobre 2006, la CUS a recommandé aux cantons universitaire
 
 Demeurent réservées les conditions d'admission générales de l'Université de Fribourg.
 
-La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 11 février 2019.
+La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 25 novembre 2019.
 
 Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2019/20.
+<sup>1</sup> La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2020/21.
 
 <sup>2</sup> Elle règle la limitation de l'admission aux études de médecine humaine des candidats et candidates étrangers.
 
@@ -61,20 +61,20 @@ Arrête:
 <sup>2</sup> Les conditions ci-dessus doivent être remplies comme il suit:
 
 - a) les étrangers et étrangères mentionnés à l'alinéa 1 let. a à i doivent disposer des documents établissant leur droit d'accès aux études de médecine au plus tard le jour de l'échéance du délai d'inscription aux études de médecine fixé par swissuniversities; le diplôme de fin d'études peut être déposé ultérieurement;
-- b) les réfugié‑e‑s mentionnés à l'alinéa 1 let. j doivent avoir déposé une demande d'asile en Suisse au plus tard le jour de l'échéance du délai d'inscription aux études de médecine fixé par swissuniversities et avoir obtenu l'asile au plus tard le 30 septembre 2019.
+- b) les réfugié‑e‑s mentionnés à l'alinéa 1 let. j doivent avoir déposé une demande d'asile en Suisse au plus tard le jour de l'échéance du délai d'inscription aux études de médecine fixé par swissuniversities et avoir obtenu l'asile au plus tard le 30 septembre 2020.
 
 <sup>3</sup> Demeurent réservées les conditions d'admission générales de l'Université de Fribourg ainsi qu'une éventuelle limitation fondée sur un test d'aptitudes.
 
-2019_016
+2020_007
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 12.03.2019 | Acte | acte de base | 12.03.2019 | 2019_016 |
+| 14.01.2020 | Acte | acte de base | 14.01.2020 | 2020_007 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 12.03.2019 | 12.03.2019 | 2019_016 |
+| Acte | acte de base | 14.01.2020 | 14.01.2020 | 2020_007 |
