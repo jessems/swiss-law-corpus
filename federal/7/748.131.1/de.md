@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20190101-de-pdf-a.pdf"
+version: "2020-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -158,7 +158,6 @@ Infrastruktur der Luftfahrt. V
 mit Flugzeugen oder Bodenfahrzeugen, bei Starts und Landungen sowie bei An- und
 Abflügen stets gewährleistet ist.
 2 Für Flugplätze, Luftfahrthindernisse, das Vermessen des Geländes und den Bau von
-
 Flugsicherungsanlagen sind die Normen und Empfehlungen der Internationalen
 Zivilluftfahrt-Organisation (ICAO) in den Anhängen 3, 4, 10, 11, 14, 15 und 19 zum
 Übereinkommen vom 7. Dezember 1944 14 über die Internationale Zivilluftfahrt
@@ -199,6 +198,7 @@ Aufsicht des BAZL
 luftfahrtspezifischen, der betrieblichen und der baupolizeilichen Anforderungen
 sowie der Anforderungen des Umweltschutzes oder lässt sie durch Dritte überwachen.
 2 Es führt die erforderlichen Kontrollen durch oder lässt sie durch Dritte durchführen.
+
 Es trifft die notwendigen Massnahmen zur Aufrechterhaltung oder Wiederherstellung
 des rechtmässigen Zustandes.
 14
@@ -315,7 +315,6 @@ b.
 bei den übrigen Flugplätzen mit 4000 bis 10 000 Flugbewegungen pro Kalenderjahr.
 
 3 Bei Betriebsstörungen ist der Flugplatzhalter verpflichtet, diese dem Anbieter der
-
 Flugvorbereitungsanwendung sofort zu melden und die Störungen so rasch wie
 möglich zu beheben.
 4 Der Flugplatzhalter entschädigt den Anbieter der Flugvorbereitungsanwendung für
@@ -752,8 +751,8 @@ Organisation, Betrieb und Infrastruktur.
 analog zur Verordnung (EU) Nr. 139/2014 nach dem Prinzip der risiko- und leistungsbasierten Aufsicht, ob die Voraussetzungen für das Zertifikat gegeben sind. Bei
 Nichterfüllung kann das Zertifikat widerrufen werden.
 3 Für Teilbereiche, die nicht analog zur Verordnung (EU) Nr. 139/2014 geregelt
-
 werden können, gelten die Regelungen der ICAO nach Artikel 23b.
+
 Art. 2442
 
 Gesuch
@@ -1093,8 +1092,8 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 Luftfahrt
 
 2 Auf kantonales Recht gestützte Anträge sind zu berücksichtigen, soweit dadurch der
-Betrieb oder der Bau des Flugplatzes nicht übermässig behindert wird.
 
+Betrieb oder der Bau des Flugplatzes nicht übermässig behindert wird.
 Art. 27e
 
 Plangenehmigung
@@ -1140,8 +1139,8 @@ Massnahmen, die für sich allein betrachtet einer Plangenehmigung bedürften.
 
 chen, so ist eine Verlängerung der Geltungsdauer erforderlich, wenn seit rechtskräftiger Erteilung der Plangenehmigung mehr als fünf Jahre vergangen sind.
 3 Gesuche um Verlängerung der Geltungsdauer sind spätestens drei Monate vor
-
 Ablauf der Gültigkeit unter Angabe der Gründe bei der Genehmigungsbehörde einzureichen. Diese entscheidet innert einem Monat.
+
 Art. 27g
 
 Vollzug
@@ -1335,9 +1334,7 @@ Ernennung, Zulassung und Widerruf
 1 Der Flugplatzhalter ernennt einen Flugplatzleiter oder eine Flugplatzleiterin. Er
 
 meldet die ernannte Person dem BAZL.
-2 Das BAZL erteilt die Zulassung, wenn die betreffende Person über die zur Wahr-
-
-nehmung ihrer Aufgaben erforderlichen Fähigkeiten und die nötige Ausbildung
+2 Das BAZL erteilt die Zulassung, wenn die betreffende Person über die zur Wahrnehmung ihrer Aufgaben erforderlichen Fähigkeiten und die nötige Ausbildung
 verfügt.71
 3 Es kann die Zulassung widerrufen, wenn die betreffende Person ihre Pflichten
 
@@ -1408,9 +1405,9 @@ Meldepflicht
 rübergehende Änderungen der Betriebsbereitschaft des Flugplatzes unverzüglich
 schriftlich mit.
 2 Er oder sie meldet dem BAZL ohne Verzug ausserordentliche Vorkommnisse sowie
-
 sicherheitsrelevante Vorfälle auf dem Flugplatz, welche einen Unterbruch oder eine
 Einschränkung des Betriebes zur Folge haben.
+
 Art. 29g
 
 Befehlsgewalt
@@ -1418,13 +1415,9 @@ Befehlsgewalt
 1 Alle Personen auf dem Flugplatz haben die Anweisungen des Flugplatzleiters oder
 
 der Flugplatzleiterin zu befolgen.
-2 Er oder sie überwacht die Einhaltung der Bestimmungen in den allgemeinen luft-
-
-rechtlichen Erlassen, in der Betriebskonzession oder Betriebsbewilligung und im
+2 Er oder sie überwacht die Einhaltung der Bestimmungen in den allgemeinen luftrechtlichen Erlassen, in der Betriebskonzession oder Betriebsbewilligung und im
 Betriebsreglement sowie die Einhaltung der besonderen Anordnungen des BAZL.
-3 Er oder sie sorgt dafür, dass dem BAZL Verstösse gegen die luftrechtlichen Vor-
-
-schriften sofort schriftlich gemeldet werden.
+3 Er oder sie sorgt dafür, dass dem BAZL Verstösse gegen die luftrechtlichen Vorschriften sofort schriftlich gemeldet werden.
 4 Bei schwerwiegenden Verstössen gegen die luftrechtlichen Vorschriften ist der
 
 Flugplatzleiter oder die Flugplatzleiterin ermächtigt, Fehlbaren die fliegerischen
@@ -1453,7 +1446,6 @@ Besatzungen und die Bordpapiere in- und ausländischer Luftfahrzeuge stichproben
 gemäss den Anordnungen des BAZL zu überprüfen.
 
 2 Er oder sie verweigert den Abflug, wenn eine Besatzung oder ein Luftfahrzeug nicht
-
 über die erforderlichen gültigen Ausweise oder Bordpapiere verfügt oder wenn bei
 einem Luftfahrzeug ein technischer Mangel besteht.
 3 Vorfälle nach Absatz 2 meldet der Flugplatzleiter oder die Flugplatzleiterin dem
@@ -1511,9 +1503,8 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 
 Luftfahrt
 
-2 Die Plangenehmigung wird im Einvernehmen mit dem Eidgenössischen Departe-
+2 Die Plangenehmigung wird im Einvernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) erteilt.
 
-ment für Verteidigung, Bevölkerungsschutz und Sport (VBS) erteilt.
 Art. 30b76
 
 Häufige zivile Mitbenützung eines Militärflugplatzes
@@ -1525,9 +1516,7 @@ Mitbenutzerin (ziviler Flugplatzhalter) abzuschliessen.
 2 Der zivile Flugplatzhalter ist verpflichtet, für die häufige zivile Benützung ein
 
 Betriebsreglement zu erstellen. Das Betriebsreglement und dessen spätere Änderungen bedürfen der Genehmigung durch das BAZL; dieses entscheidet im Einvernehmen mit dem VBS.
-3 Die Bestimmungen über die Betriebsreglemente für zivile Flugplätze finden An-
-
-wendung.
+3 Die Bestimmungen über die Betriebsreglemente für zivile Flugplätze finden Anwendung.
 4 Im Gesuch um Genehmigung des Betriebsreglements weist der zivile Flugplatz-
 
 halter gegenüber dem BAZL aus, inwiefern die militärische Infrastruktur nicht in
@@ -1641,9 +1630,8 @@ den Vorschriften der Artikel 39a und 39b eingeschränkt.
 3 Die Flugbetriebsunternehmen üben bei der Planung von Flügen zwischen 22 und 06
 
 Uhr grösste Zurückhaltung.
-4 Die Anzahl der Starts und der Landungen zwischen 22 und 06 Uhr sowie die ein-
+4 Die Anzahl der Starts und der Landungen zwischen 22 und 06 Uhr sowie die eingesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
 
-gesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
 Art. 39a81
 
 Einschränkungen für gewerbsmässige Flüge bei den
@@ -1742,7 +1730,6 @@ Starts und Landungen von Staatsluftfahrzeugen, die vom BAZL bewilligt
 wurden.
 
 2 Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen
-
 Ausnahmen von den Vorschriften nach Artikel 39 Absätze 1 und 2 gewähren. Er
 meldet diese Ausnahmen dem BAZL.
 3 Das BAZL kann vorübergehend Starts und Landungen von Luftfahrzeugen zwi-
@@ -1759,7 +1746,6 @@ für Messflüge auf den Landesflughäfen Genf und Zürich, sofern sich diese
 nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.86
 
 4 Das BAZL informiert die Öffentlichkeit und das Bundesamt für Umwelt über die
-
 gemäss Absatz 3 bewilligten Nachtflüge.87
 
 83
@@ -1876,7 +1862,7 @@ Nachführen und Verwalten von deren Daten. Das Bundesamt für Landestopografie
 wird zu den Verhandlungen über die Vereinbarungen beigezogen.
 Art. 59102
 
-Kantonale Meldestellen
+Kantonale Kontaktstellen
 
 Die Kantone bezeichnen Kontaktstellen zur Unterstützung des BAZL bei der Erhebung und Prüfung von Daten zu Luftfahrthindernissen.
 96
@@ -1938,14 +1924,13 @@ sende Genehmigung.
 3 Bei Flughäfen genehmigt das BAZL bei gegebenen Voraussetzungen den Hinder-
 
 nisbegrenzungsflächen-Kataster in Form eines Entscheids im Hinblick auf die Erstellung oder Änderung des Sicherheitszonenplans.
-4 Das
-
-BAZL stellt den genehmigten Hindernisbegrenzungsflächen-Kataster eines
+4 Das BAZL stellt den genehmigten Hindernisbegrenzungsflächen-Kataster eines
 Flugfeldes den Kantonen und Gemeinden zu. Diese tragen dem Kataster in ihrer
 Richt- und Nutzungsplanung Rechnung und orientieren die Eigentümer von nach
 Artikel 63 bewilligungspflichtigen Objekten sowie die kantonale Kontaktstelle.
+5 Der Flugplatzhalter überprüft den Kataster periodisch, übermittelt die Prüfungs-
 
-5 Der Flugplatzhalter überprüft den Kataster periodisch, übermittelt die Prüfungsergebnisse dem BAZL und beantragt diesem die nötigen Änderungen. Auf
+ergebnisse dem BAZL und beantragt diesem die nötigen Änderungen. Auf
 IFR-Flugplätzen erfolgt die Überprüfung mindestens alle fünf Jahre, auf den übrigen
 Flugplätzen mindestens alle zehn Jahre.
 6 Das UVEK kann die Einzelheiten regeln.
@@ -2096,13 +2081,10 @@ c.
 
 ob und gegebenenfalls welche Sicherheitsmassnahmen zu treffen sind, namentlich Projektänderungen, Publikationen, Markierungen oder Befeuerungen.
 
-2 Das
-
-BAZL kann die Bewilligung befristen. Eine Verlängerung ist spätestens
+2 Das BAZL kann die Bewilligung befristen. Eine Verlängerung ist spätestens
 30 Tage vor Ablauf der Befristung beim BAZL zu beantragen. Bei unbefristeten
 Bewilligungen prüft das BAZL regelmässig, ob die Voraussetzungen der Bewilligung
 eingehalten sind, und verfügt wenn nötig zusätzliche Auflagen.
-
 3 Das BAZL stellt der kantonalen Kontaktstelle eine Kopie der Verfügung zu.
 4 Vor Eintritt der Rechtskraft der Verfügung des BAZL darf mit der Errichtung oder
 
@@ -2159,8 +2141,8 @@ Zwingende Markierungen und Befeuerungen
 Anhang 2 genannten Voraussetzungen die dort aufgeführten Markierungen und
 Befeuerungen anbringen.
 2 Anlässlich der Registrierung bei der nationalen Datenerfassungsschnittstelle wird
-der Eigentümer auf diese Verpflichtung hingewiesen.
 
+der Eigentümer auf diese Verpflichtung hingewiesen.
 Art. 65c
 
 Besonders gefährliche Hindernisse
@@ -2222,9 +2204,10 @@ Abbruch und Abmeldung von Luftfahrthindernissen
 
 Stilllegung abzubrechen und vom Eigentümer schriftlich beim BAZL oder über die
 nationale Datenerfassungsschnittstelle abzumelden.
-2 Luftfahrthindernisse, die für eine begrenzte Zeit erstellt werden, sind auf den
-verfügten Zeitpunkt hin abzubrechen und abzumelden.
+2 Luftfahrthindernisse,
 
+die für eine begrenzte Zeit erstellt werden, sind auf den
+verfügten Zeitpunkt hin abzubrechen und abzumelden.
 Art. 69120
 
 Veräusserung oder Beseitigung von Luftfahrthindernissen
@@ -2477,9 +2460,9 @@ Luftfahrt
 
 dieser Verordnung hängig sind, werden nach neuem Recht weitergeführt.
 2 In Umnutzungsverfahren für ehemalige Militärflugplätze sind Stellungnahmen des
-
 Kantons und der betroffenen Bundesstellen sowie die öffentliche Auflage in jedem
 Fall nachzuholen.
+
 Art. 74d132
 
 Übergangsbestimmung zur Änderung vom 21. Oktober 2015
