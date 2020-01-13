@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA)"
 short: "OSIA"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20190101-fr-pdf-a.pdf"
+version: "2020-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
