@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "de"
-version: "2019-03-12"
-source: "https://www.lexfind.ch/tolv/32326/de"
+version: "2020-01-14"
+source: "https://www.lexfind.ch/tolv/182456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
 
 431.1.14
 Verordnung über die Zulassung ausländischer
-Kandidatinnen und Kandidaten zum Medizinstudium an
-der Universität Freiburg im akademischen Jahr 2019/20
-vom 12.03.2019 (Fassung in Kraft getreten am 12.03.2019)
+Kandidatinnen und Kandidaten zum Medizinstudium
+an der Universität Freiburg im akademischen Jahr 2020/21
+vom 14.01.2020 (Fassung in Kraft getreten am 14.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
@@ -30,19 +30,21 @@ In ihrer Sitzung vom 12. Oktober 2006 hat die SUK den betroffenen Universitätsk
 Kandidatinnen und Kandidaten zum Medizinstudium in der Kantonsgesetzgebung zu verankern. Dieses Vorgehen wird beibehalten.
 Vorbehalten bleiben die allgemeinen Zulassungsbedingungen der Universität
 Freiburg.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 11. Februar
-2019 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 25. November 2019 dieser Verordnung zugestimmt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 
 1
 
+Universität, Zulassung der Ausländer zum Medizinstudium – V
+
 431.1.14
+
 Art. 1
 Geltungsbereich und Zweck
 1
-Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2019/20.
+Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2020/21.
 2
 In ihr wird die Zulassungsbeschränkung zum Studium der Humanmedizin
 für ausländische Kandidatinnen und Kandidaten geregelt.
@@ -71,8 +73,11 @@ schweizerischen Arbeitsbewilligung sind;
 
 2
 
-431.1.14
+Universität, Zulassung der Ausländer zum Medizinstudium – V
+
 h)
+
+431.1.14
 
 Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die:
 1.
@@ -95,17 +100,20 @@ a) Ausländerinnen und Ausländer nach Absatz 1 Bst. a–i müssen spätestens a
 Medizinstudium im Besitz der Dokumente sein, auf denen ihre Zugangsberechtigung zum Medizinstudium beruht; der Vorbildungsausweis kann nachgereicht werden.
 b) Flüchtlinge gemäss Absatz 1 Bst. j müssen spätestens am Tag der von
 swissuniversities festgelegten Anmeldefrist für das Medizinstudium in
-der Schweiz ein Asylgesuch gestellt haben und spätestens am 30. September 2019 Asyl erhalten haben.
+der Schweiz ein Asylgesuch gestellt haben und spätestens am 30. September 2020 Asyl erhalten haben.
 3
 Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
 eine allfällige Beschränkung aufgrund eines Eignungstests bleiben vorbehalten.
 
 3
 
+Universität, Zulassung der Ausländer zum Medizinstudium – V
+
 431.1.14
+
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-12.03.2019
+14.01.2020
 
 Berührtes Element
 Erlass
@@ -114,8 +122,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.03.2019
-2019_016
+14.01.2020
+2020_007
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -125,10 +133,10 @@ Erlass
 Grunderlass
 
 Beschluss
-12.03.2019
+14.01.2020
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.03.2019
-2019_016
+14.01.2020
+2020_007

@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "fr"
-version: "2019-03-12"
-source: "https://www.lexfind.ch/tolv/32326/fr"
+version: "2020-01-14"
+source: "https://www.lexfind.ch/tolv/182456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
 
 431.1.14
-Ordonnance concernant l'admission des candidats et
-candidates étrangers aux études de médecine à l'Université
-de Fribourg pour l'année académique 2019/20
-du 12.03.2019 (version entrée en vigueur le 12.03.2019)
+Ordonnance concernant l'admission des candidats
+et candidates étrangers aux études de médecine
+à l'Université de Fribourg pour l'année académique 2020/21
+du 14.01.2020 (version entrée en vigueur le 14.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -32,7 +32,7 @@ maintenu.
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 11 février 2019.
+l'Université de Fribourg, en sa séance du 25 novembre 2019.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
 
@@ -40,10 +40,13 @@ Arrête:
 Art. 1
 Champ d'application et but
 1
-La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2019/20.
+La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2020/21.
 1
 
+Université, admission des étrangers aux études de médecine – O
+
 431.1.14
+
 Elle règle la limitation de l'admission aux études de médecine humaine des
 candidats et candidates étrangers.
 2
@@ -83,8 +86,11 @@ et le règlement de la CDIP du 16 janvier 1995 sur la reconnaissance des certifi
 
 2
 
-431.1.14
+Université, admission des étrangers aux études de médecine – O
+
 2.
+
+431.1.14
 
 un certificat fédéral de maturité professionnelle ou un certificat de
 maturité spécialisée reconnu au niveau suisse, complété par un
@@ -105,7 +111,7 @@ de médecine fixé par swissuniversities; le diplôme de fin d'études peut
 b) les réfugié-e-s mentionnés à l'alinéa 1 let. j doivent avoir déposé une
 demande d'asile en Suisse au plus tard le jour de l'échéance du délai
 d'inscription aux études de médecine fixé par swissuniversities et avoir
-obtenu l'asile au plus tard le 30 septembre 2019.
+obtenu l'asile au plus tard le 30 septembre 2020.
 3
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg ainsi qu'une éventuelle limitation fondée sur un test d'aptitudes.
@@ -113,12 +119,14 @@ Fribourg ainsi qu'une éventuelle limitation fondée sur un test d'aptitudes.
 3
 
 431.1.14
+
+Université, admission des étrangers aux études de médecine – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-12.03.2019
+14.01.2020
 
 Acte
 
@@ -128,17 +136,17 @@ acte de base
 
 Entrée en
 vigueur
-12.03.2019
+14.01.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-12.03.2019
+14.01.2020
 
 Source (ROF depuis 2002)
 
-2019_016
+2020_007
 
 Tableau des modifications – Par article
 Elément touché
@@ -149,8 +157,8 @@ modification
 acte de base
 
 Adoption
-12.03.2019
+14.01.2020
 
 4
 
-2019_016
+2020_007
