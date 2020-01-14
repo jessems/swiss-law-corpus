@@ -4,563 +4,275 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire de médicaments"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-351-20190701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20200115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-351-20200115-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance du DEFR
-sur le stockage obligatoire de médicaments
-
 531.215.311
 
-du 20 mai 2019 (Etat le 1er juillet 2019)
+Ordonnance du DEFR<br>sur le stockage obligatoire de médicaments
+
+du 20 mai 2019 (Etat le 15 janvier 2020)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
-vu l’art. 4, al. 1, de l’ordonnance du 10 mai 2017 sur le stockage obligatoire
-de médicaments1,
+
+vu l’art. 4, al. 1, de l’ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments[^1],
+
 arrête:
 
-Art. 1
-
-Marchandises stockées
+###### Art. 1 Marchandises stockées
 
 Les marchandises listées dans l’annexe 1 font l’objet d’un stockage obligatoire.
-Art. 2
 
-Libération de l’obligation de contracter
+###### Art. 2 Libération de l’obligation de contracter
 
-L’Office fédéral pour l’approvisionnement économique du pays (OFAE) peut
-exempter une personne astreinte au stockage de l’obligation de contracter (art. 2,
-al. 3, de l’ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments) si
-elle met sur le marché, par année civile, des médicaments en quantité inférieure à
-celle fixée à l’annexe 2.
-Art. 3
+L’Office fédéral pour l’approvisionnement économique du pays (OFAE) peut exempter une personne astreinte au stockage de l’obligation de contracter (art. 2, al. 3, de l’ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments) si elle met sur le marché, par année civile, des médicaments en quantité inférieure à celle fixée à l’annexe 2.
 
-Qualité des stocks
+###### Art. 3 Qualité desstocks
 
-La qualité des médicaments stockés doit satisfaire en permanence aux dispositions
-de la législation fédérale sur les médicaments et dispositifs médicaux.
-Art. 4
+La qualité des médicaments stockés doit satisfaire en permanence aux dispositions de la législation fédérale sur les médicaments et dispositifs médicaux.
 
-Anti-infectieux à usage humain
+###### Art. 4 Anti-infectieux à usage humain
 
-1 Le volume total des réserves obligatoires de produits listés dans l’annexe 1, ch. 1,
+<sup>1</sup> Le volume total des réserves obligatoires de produits listés dans l’annexe 1, ch. 1, doit permettre de couvrir les besoins moyens de la population suisse pendant 3 mois.
 
-doit permettre de couvrir les besoins moyens de la population suisse pendant 3 mois.
-2 Les médicaments listés dans l’annexe 1, ch. 1, sont à stocker en formule dosée,
+<sup>1bis</sup> Pour l’immunoglobuline humaine aspécifique (J06BA), le volume total des réserves obligatoires doit permettre de couvrir les besoins moyens de la population suisse pendant 2 mois.[^2]
 
-prête à l’emploi. Pour chaque forme galénique et dosage d’un produit, l’assortiment
-des réserves doit être proportionnel aux quantités mises sur le marché.
-3 La quantité totale de principes actifs anti-infectieux contenus dans les réserves
+<sup>2</sup> Les médicaments listés dans l’annexe 1, ch. 1, sont à stocker en formule dosée, prête à l’emploi. Pour chaque forme galénique et dosage d’un produit, l’assortiment des réserves doit être proportionnel aux quantités mises sur le marché.
 
-obligatoires et visés dans l’annexe 1, ch. 2, est ventilée comme suit:
-a.
+<sup>3</sup>
 
-730 kg de doxycycline;
+La quantité totale de principes actifs anti-infectieux contenus dans les réserves obligatoires et visés dans l’annexe 1, ch. 2, est ventilée comme suit:
 
-b.
+- a. 730 kg de doxycycline;
+- b. 2650 kg de ceftriaxone;
+- c. 1300 kg de gentamycine.
 
-2650 kg de ceftriaxone;
+###### Art. 5 Quantités à stocker d’inhibiteurs de la neuraminidase à usage humain
 
-c.
+La quantité totale d’inhibiteurs de neuraminidase en stock, listés dans l’annexe 1, ch. 3, est ventilée comme suit:
 
-1300 kg de gentamycine.
+- a. 23 000 000 gélules de Tamiflu® à 75 mg;
+- b. 850 000 gélules de Tamiflu® à 45 mg;
+- c. 3 000 000 gélules de Tamiflu® à 30 mg;
+- d. 1300 kg du principe actif oseltamivir.
 
-RO 2019 1911
-1
-RS 531.215.31
+###### Art. 6 Quantités à stocker d’analgésiques puissants, d’opiacés et de vaccins à usage humain
 
-1
+<sup>1</sup>
 
-531.215.311
-Art. 5
+La quantité totale de médicaments en stock, listés dans l’annexe 1, ch. 4 et 5, doit couvrir les besoins moyens de la population suisse pour la durée suivante:
 
-Approvisionnement économique
+- a. analgésiques puissants et opiacés: 3 mois;
+- b. vaccins: 4 mois.
 
-Quantités à stocker d’inhibiteurs de la neuraminidase à usage
-humain
+<sup>2</sup> Le stockage se fait en formule dosée, prête à l’emploi. Pour chaque forme galénique et dosage d’un produit, l’assortiment des réserves doit être proportionnel aux quantités mises sur le marché.
 
-La quantité totale d’inhibiteurs de neuraminidase en stock, listés dans l’annexe 1,
-ch. 3, est ventilée comme suit:
-a.
+###### Art. 6a[^3] Quantités à stocker d’autres médicaments à usage humain
 
-23 000 000 gélules de Tamiflu® à 75 mg;
+<sup>1</sup>
 
-b.
+Les quantités totales de médicaments stockés, listés à l’annexe 1, ch. 5*a*, doivent couvrir les besoins moyens de la population suisse pour la durée suivante:
 
-850 000 gélules de Tamiflu® à 45 mg;
+- a. adrénaline: 3 mois;
+- b. ocytocine: 3 mois;
+- c. produits de contraste au baryum pour radiographie: 3 mois;
+- d. produits de contraste pour échographie: 3 mois.
 
-c.
+<sup>2</sup> Le stockage se fait en formule dosée, prête à l’emploi. Pour chaque forme galénique et dosage d’un produit, l’assortiment des réserves doit être proportionnel aux quantités mises sur le marché.
 
-3 000 000 gélules de Tamiflu® à 30 mg;
+###### Art. 7 Quantités à stocker d’anti-infectieux à usage vétérinaire
 
-d.
+<sup>1</sup> Le volume total des réserves obligatoires de produits listés dans l’annexe 1, ch. 6, doit permettre de couvrir les besoins moyens en anti-infectieux pendant 2 mois.
 
-1300 kg du principe actif oseltamivir.
+<sup>2</sup> Ces produits sont à stocker en formule dosée, prête à l’emploi ou sous forme de principes actifs.
 
-Art. 6
+###### Art. 8 Stockage de produits sous la forme de principes actifs
 
-Quantités à stocker d’analgésiques puissants, d’opiacés et de vaccins
-à usage humain
+<sup>1</sup> En accord avec la coopérative Helvecura (Helvecura), l’OFAE peut convenir avec les personnes astreintes au stockage et produisant leurs médicaments entièrement en Suisse qu’elles stockent des principes actifs.
 
-1 La quantité totale de médicaments en stock, listés dans l’annexe 1, ch. 4 et 5, doit
+<sup>2</sup> Les personnes astreintes au stockage doivent prouver que leurs principes actifs peuvent être directement transformés en Suisse.
 
-couvrir les besoins moyens de la population suisse pour la durée suivante:
-a.
+###### Art. 9 Bases de calcul
 
-analgésiques puissants et opiacés: 3 mois;
+<sup>1</sup> Helvecura fixe les quantités à stocker pour chaque propriétaire, proportionnellement à la quantité totale, en fonction des quantités qu’il a mises sur le marché suisse l’année civile précédente.
 
-b.
+<sup>2</sup> Dans des cas justifiés, pour fixer les quantités à stocker, Helvecura peut partir des quantités moyennes mises sur le marché suisse les trois années précédentes, de la consommation nette durant l’année en cours, extrapolée sur un an, ou des ventes prévues dans l’année.
 
-vaccins: 4 mois.
+<sup>3</sup> Helvecura liste, au moins une fois par trimestre, les quantités de médicaments mises sur le marché par les fabricants et les négociants.
 
-2 Le stockage se fait en formule dosée, prête à l’emploi. Pour chaque forme galé-
+<sup>4</sup> Elle met ses calculs à jour au moins tous les douze mois.
 
-nique et dosage d’un produit, l’assortiment des réserves doit être proportionnel aux
-quantités mises sur le marché.
-Art. 7
+###### Art. 10 Découvert dans les stocks obligatoires
 
-Quantités à stocker d’anti-infectieux à usage vétérinaire
+<sup>1</sup> Afin de combler à court terme une pénurie, l’OFAE peut autoriser un découvert provisoire, pour chaque catégorie de produits visée aux art. 4 à 7, représentant au maximum 20 % de la quantité totale stockée.
 
-1 Le volume total des réserves obligatoires de produits listés dans l’annexe 1, ch. 6,
+<sup>2</sup> Après avoir consulté Helvecura, l’OFAE peut autoriser exceptionnellement un propriétaire à avoir un découvert provisoire dans ses stocks obligatoires.
 
-doit permettre de couvrir les besoins moyens en anti-infectieux pendant 2 mois.
-2 Ces produits sont à stocker en formule dosée, prête à l’emploi ou sous forme de
+<sup>3</sup> Le contrat de stockage obligatoire doit être modifié en conséquence.
 
-principes actifs.
-Art. 8
+###### Art. 11 Stockage obligatoire par délégation ou en commun
 
-Stockage de produits sous la forme de principes actifs
+<sup>1</sup> Excepté pour les réserves de médicaments listés dans l’annexe 1, ch. 2, un propriétaire peut procéder au transfert, p~~a~~r catégorie de produits, des deux tiers au maximum des quantités totales fixées pour ses réserves, au titre du stockage obligatoire par délégation ou en commun.
 
-1 En accord avec la coopérative Helvecura (Helvecura), l’OFAE peut convenir avec
+<sup>2</sup> La création et l’organisation d’une société de stockage obligatoire en commun requièrent l’accord préalable de l’OFAE.
 
-les personnes astreintes au stockage et produisant leurs médicaments entièrement en
-Suisse qu’elles stockent des principes actifs.
-2 Les personnes astreintes au stockage doivent prouver que leurs principes actifs
+###### Art. 12 Exécution de l’ordonnance et modification de l’annexe
 
-peuvent être directement transformés en Suisse.
-Art. 9
+<sup>1</sup> L’OFAE exécute la présente ordonnance.
 
-Bases de calcul
+<sup>2</sup> Il peut modifier les annexes après avoir consulté le domaine produits thérapeutiques et Helvecura.
 
-1 Helvecura fixe les quantités à stocker pour chaque propriétaire, proportionnelle-
+###### Art. 13 Entrée en vigueur
 
-ment à la quantité totale, en fonction des quantités qu’il a mises sur le marché suisse
-l’année civile précédente.
-2 Dans des cas justifiés, pour fixer les quantités à stocker, Helvecura peut partir des
-
-quantités moyennes mises sur le marché suisse les trois années précédentes, de la
-consommation nette durant l’année en cours, extrapolée sur un an, ou des ventes
-prévues dans l’année.
-2
-
-Stockage obligatoire de médicaments. O du DEFR
-
-531.215.311
-
-3 Helvecura liste, au moins une fois par trimestre, les quantités de médicaments
-
-mises sur le marché par les fabricants et les négociants.
-4 Elle met ses calculs à jour au moins tous les douze mois.
-
-Art. 10
-
-Découvert dans les stocks obligatoires
-
-1 Afin de combler à court terme une pénurie, l’OFAE peut autoriser un découvert
-
-provisoire, pour chaque catégorie de produits visée aux art. 4 à 7, représentant au
-maximum 20 % de la quantité totale stockée.
-2 Après avoir consulté Helvecura, l’OFAE peut autoriser exceptionnellement un
-
-propriétaire à avoir un découvert provisoire dans ses stocks obligatoires.
-3 Le contrat de stockage obligatoire doit être modifié en conséquence.
-
-Art. 11
-
-Stockage obligatoire par délégation ou en commun
-
-1 Excepté pour les réserves de médicaments listés dans l’annexe 1, ch. 2, un proprié-
-
-taire peut procéder au transfert, par catégorie de produits, des deux tiers au maximum des quantités totales fixées pour ses réserves, au titre du stockage obligatoire
-par délégation ou en commun.
-2 La création et l’organisation d’une société de stockage obligatoire en commun
-
-requièrent l’accord préalable de l’OFAE.
-Art. 12
-
-Exécution de l’ordonnance et modification de l’annexe
-
-1 L’OFAE exécute la présente ordonnance.
-2 Il peut modifier les annexes après avoir consulté le domaine produits thérapeu-
-
-tiques et Helvecura.
-Art. 13
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2019.
-
-3
-
-531.215.311
-
-Approvisionnement économique
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2019.
 
 Annexe 1
+
 (art. 1)
 
-Marchandises visées à l’art. 1
-1
-
-Anti-infectieux à usage humain prêts à l’emploi
-
-Code ATC2
-
-Désignation de la marchandise
-
-A07A
-J01A
-J01C
-J01D
-J01E
-J01F
-J01G
-J01M
-J01X
-J02A
-J04A
-
-anti-infectieux intestinaux
-tétracyclines
-antibiotiques au bêta-lactame, pénicillines
-autres antibiotiques au bêta-lactame
-sulfamides et triméthoprime
-macrolides, lincosamides et streptogramines
-antibiotiques aminosides
-quinolones
-autres antibiotiques
-antifongiques à usage systémique
-médicaments pour traiter la tuberculose
-
-2
-
-Anti-infectieux à usage humain sous forme de principe actif
-
-Code ATC
-
-Désignation de la marchandise
-
-J01AA02
-J01DD04
-J01GB03
-
-doxycycline
-ceftriaxone
-gentamicine
-
-3
-
-Inhibiteurs de la neuraminidase à usage humain
-
-Code ATC
-
-Désignation de la marchandise
-
-J05AH02
-
-Oseltamivir (principe actif)
-
-2
-
-4
-
-Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être
-consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS
-pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante:
-www.whocc.no > ATC/DDD Index.
-
-Stockage obligatoire de médicaments. O du DEFR
-
-4
-
-531.215.311
-
-Analgésiques et opiacés puissants à usage humain
-
-Code ATC
-
-Désignation de la marchandise
-
-N02AA01
-N02AA03
-N02AA04
-N02AA05
-N02AA51
-N02AA55
-N02AB02
-N02AB03
-N02AB52
-N02AB72
-N02AC52
-N02AG01
-N02AG03
-N02AG04
-N07BC02
-
-morphine
-hydromorphone
-nicomorphine
-oxycodone
-morphine en associations
-oxycodone en associations
-péthidine
-fentanyl
-péthidine, associations sans psycholeptiques
-péthidine associations avec psycholeptiques
-méthadone, associations sans psycholeptiques
-morphine et antispasmodiques
-péthidine et antispasmodiques
-hydromorphone et antispasmodiques
-méthadone
-
-5
-
-Vaccins à usage humain
-
-Code ATC
-
-Désignation de la marchandise
-
-J07AG
-J07AH07
-
-vaccins contre l’haemophilus influenzae B
-méningocoque C, antigène polysaccharidique purifié,
-conjugué
-méningocoques A, C, Y, W-135, antigènes polysaccharidiques tétravalents conjugués et purifiés
-vaccins contre la coqueluche
-pneumocoques, antigène polysaccharidique purifié,
-conjugué
-vaccins contre le tétanos
-vaccins contre l’hépatite
-vaccins contre la rougeole
-vaccins poliomyélitiques (associations aux di/té/co
-ou HiB cf. J07CA)
-vaccins contre la rage
-varicelle, vivant atténué
-vaccins contre les virus du papillome humain
-vaccins bactériens et viraux combinés
-
-J07AH08
-J07AJ
-J07AL02
-J07AM
-J07BC
-J07BD
-J07BF
-J07BG
-J07BK01
-J07BM
-J07CA
-
-5
-
-531.215.311
-
-6
-
-Approvisionnement économique
-
-Anti-infectieux en médecine vétérinaire
-
-Code ATCvet3
-
-Désignation de la marchandise
-
-QA07A
-
-QA07AA01
-QA07AA10
-QA07AA51
-QA07AB03
-QA07AB20
-
-néomycine
-colistine
-néomycine en associations
-sulfaguanidine
-sulfamides en associations
-
-QG51A
-
-QG51AA01
-QG51AA02
-QG51AA04
-QG51AA05
-
-oxytétracycline
-tétracycline
-gentamicine
-céfapirine
-
-QJ01A
-
-tétracyclines
-
-QJ01B
-
-amphénicols
-
-QJ01C
-
-antibiotiques au bêta-lactame, pénicillines
-
-QJ01D
-
-autres antibiotiques au bêta-lactame
-
-QJ01E
-
-sulfamides et triméthoprimes
-
-QJ01F
-
-macrolides et lincosamides
-
-QJ01G
-
-aminosides
-
-QJ01M
-
-quinolones
-
-QJ01R
-
-associations d’antibiotiques et d’agents chimiothérapeutiques
-
-QJ01X
-
-QJ01XQ01
-QJ01XQ02
-
-tiamuline
-valnémuline
-
-QJ51C
-
-antibiotiques au bêta-lactame, pénicillines à usage
-intramammaire
-
-QJ51D
-
-autres antibiotiques au bêta-lactame à usage intramammaire
-
-QJ51R
-
-associations d’antibiotiques à usage intramammaire
-
-3
-
-6
-
-Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for
-veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur
-le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques
-pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
-
-531.215.311
-
-Stockage obligatoire de médicaments. O du DEFR
+# Marchandises visées à l’art. 1
+
+## 1 Anti-infectieux à usage humain en formule dosée, prête à l’emploi
+
+| Code ATC[^4] | Désignation de la marchandise |
+|---|---|
+| A07A | anti-infectieux intestinaux |
+| J01A | tétracyclines |
+| J01C | antibiotiques au bêta-lactame, pénicillines |
+| J01D | autres antibiotiques au bêta-lactame |
+| J01E | sulfamides et triméthoprime |
+| J01F | macrolides, lincosamides et streptogramines |
+| J01G | antibiotiques aminosides |
+| J01M | quinolones |
+| J01X | autres antibiotiques |
+| J02A | antifongiques à usage systémique |
+| J04A | antituberculeux |
+| J06BA02 | immunoglobulines humaines, aspécifiques, intravasculaires |
+| J06BB01 | immunoglobuline anti-D |
+| J06BB02 | immunoglobuline antitétanique |
+| J06BB04 | immunoglobuline anti-hépatite B |
+| J06BB05 | immunoglobuline antirabique |
+
+## 2 Anti-infectieux à usage humain sous forme de principe actif
+
+| Code ATC | Désignation de la marchandise |
+|---|---|
+| J01AA02 | doxycycline |
+| J01DD04 | ceftriaxone |
+| J01GB03 | gentamicine |
+
+## 3 Inhibiteurs de la neuraminidase à usage humain
+
+| Code ATC | Désignation de la marchandise |
+|---|---|
+| J05AH02 | Oseltamivir (principe actif) |
+
+## 4 Analgésiques et opiacés puissants à usage humain
+
+| Code ATC | Désignation de la marchandise |
+|---|---|
+| N02AA01 | morphine |
+| N02AA03 | hydromorphone |
+| N02AA04 | nicomorphine |
+| N02AA05 | oxycodone |
+| N02AA51 | morphine en associations |
+| N02AA55 | oxycodone en associations |
+| N02AB02 | péthidine |
+| N02AB03 | fentanyl |
+| N02AB52 | péthidine, associations sans psycholeptiques |
+| N02AB72 | péthidine associations avec psycholeptiques |
+| N02AC52 | méthadone, associations sans psycholeptiques |
+| N02AG01 | morphine et antispasmodiques |
+| N02AG03 | péthidine et antispasmodiques |
+| N02AG04 | hydromorphone et antispasmodiques |
+| N07BC02 | méthadone |
+
+## 5 Vaccins à usage humain
+
+| Code ATC | Désignation de la marchandise |
+|---|---|
+| J07AG | vaccins contre l’haemophilus influenzae B |
+| J07AH07 | méningocoque C, antigène polysaccharidique purifié, conjugué |
+| J07AH08 | méningocoques A, C, Y, W-135, antigènes polysaccharidiques tétravalents, conjugués et purifiés |
+| J07AJ | vaccins contre la coqueluche |
+| J07AL02 | pneumocoques, antigène polysaccharidique purifié, conjugué |
+| J07AM | vaccins contre le tétanos |
+| J07BA01 | MEVE, inactivé, virus entier |
+| J07BC | vaccins contre l’hépatite |
+| J07BD | vaccins contre la rougeole |
+| J07BF | vaccins poliomyélitiques (associés aux di/té/co ou HiB cf. J07CA) |
+| J07BG | vaccins contre la rage |
+| J07BK01 | varicelle, vivant atténué |
+| J07BM | vaccins contre les virus du papillome humain |
+| J07CA | vaccins bactériens et viraux combinés |
+
+## 5a Autres médicaments à usage humain
+
+| Code ATC | Désignation de la marchandise | Remarque |
+|---|---|---|
+| C01CA24 | adrénaline | seringues préremplies |
+| H01BB02 | ocytocine | formes parentérales |
+| V08BA | produits de contraste au baryum pour radiographie |  |
+| V08DA | produits de contraste pour échographie |  |
+
+## 6 Anti-infectieux en médecine vétérinaire
+
+| Code ATCvet<sup>[^5]</sup> |  | Désignation de la marchandise |
+|---|---|---|
+| QA07A | QA07AA01 | néomycine |
+|  | QA07AA10 | colistine |
+|  | QA07AA51 | néomycine en associations |
+|  | QA07AB03 | sulfaguanidine |
+|  | QA07AB20 | sulfamides en associations |
+| QG51A | QG51AA01 | oxytétracycline |
+|  | QG51AA02 | tétracycline |
+|  | QG51AA04 | gentamicine |
+|  | QG51AA05 | céfapirine |
+| QJ01A |  | tétracyclines |
+| QJ01B |  | amphénicols |
+| QJ01C |  | antibiotiques au bêta-lactame, pénicillines |
+| QJ01D |  | autres antibiotiques au bêta-lactame |
+| QJ01E |  | sulfamides et triméthoprimes |
+| QJ01F |  | macrolides et lincosamides |
+| QJ01G |  | aminosides |
+| QJ01M |  | quinolones |
+| QJ01R |  | associations d’antibiotiques et d’agents chimiothérapeutiques |
+| QJ01X | QJ01XQ01 | tiamuline |
+|  | QJ01XQ02 | valnémuline |
+| QJ51C |  | antibiotiques au bêta-lactame, pénicillines à usage intramammaire |
+| QJ51D |  | autres antibiotiques au bêta-lactame à usage intramammaire |
+| QJ51R |  | associations d’antibiotiques à usage intramammaire |
 
 Annexe 2
+
 (art. 2)
 
-Exemption de l’obligation de passer un contrat de stockage
-1
+# Exemption de l’obligation de passer un contrat de stockage
 
-Médicaments à usage humain prêts à l’emploi
+## 1 Médicaments à usage humain prêts à l’emploi
 
-Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met
-sur le marché, par année civile, moins de 5000 doses journalières définies4 d’un
-certain médicament (somme de tous les dosages et des formes de vente galéniques).
+Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, moins de 5000 doses journalières définies[^6] d’un certain médicament (somme de tous les dosages et des formes de vente galéniques).
 
-2
+## 2 Anti-infectieux en médecine vétérinaire
 
-Anti-infectieux en médecine vétérinaire
+Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, des principes actifs en quantités inférieures à celles listées ci-dessous:
 
-Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met
-sur le marché, par année civile, des principes actifs en quantités inférieures à celles
-listées ci-dessous:
-Forme
-Famille de principe actif
+| Forme Famille de principe actif | Traitement individuel kilogramme | Traitement du cheptel: (prémélange médicamenteux) kilogramme |
+|---|---|---|
+| 1000/2000 – bêta-lactames | 50 | 200 |
+| 3000 – chloramphénicols | 20 | – |
+| 4000 – tétracyclines | 20 | 200 |
+| 5000 – macrolides | 10 | 200 |
+| 9XXX – autres antibiotiques | 10 | 25 |
+| 9500 – aminoglucosides | 5 | 25 |
+| 9900 – quinolones | 50 | 25 |
+| 11000 – sulfamides / triméthoprimes | 10 | 25 |
 
-1000/2000 – bêta-lactames
-3000 – chloramphénicols
-
-4
-
-Traitement individuel
-kilogramme
-
-Traitement du cheptel:
-(prémélange médicamenteux)
-kilogramme
-
-50
-
-200
-
-20
-
-–
-
-4000 – tétracyclines
-
-20
-
-200
-
-5000 – macrolides
-
-10
-
-200
-
-9XXX – autres antibiotiques
-
-10
-
-25
-
-9500 – aminoglucosides
-
-5
-
-25
-
-9900 – quinolones
-
-50
-
-25
-
-11000 – sulfamides / triméthoprimes
-
-10
-
-25
-
-La dose journalière définie est fixée par l’OMS dans sa liste de DDD (Defined Daily
-Dose). Elle se trouve sur le site de l’OMS Collaborating Centre for Drug Statistics
-Methodology à l’adresse suivante: www.whocc.no/atc_ddd_index/.
-
-7
-
-531.215.311
-
-8
-
-Approvisionnement économique
+[^1]: RS 531.215.31
+[^2]: Introduit par le ch. I de l’O du DEFR du 4 déc. 2019, en vigueur depuis le 15 janv. 2020 (RO 2019 4759).
+[^3]: Introduit par le ch. I de l’O du DEFR du 4 déc. 2019, en vigueur depuis le 15 janv. 2020 (RO 2019 4759).
+[^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
+[^5]: Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
+[^6]: La dose journalière définie est fixée par l’OMS dans sa liste de DDD (Defined Daily Dose). Elle se trouve sur le site de l’OMS Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/atc_ddd_index/.
