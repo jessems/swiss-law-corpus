@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2019-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20191105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20191105-fr-pdf-a.pdf"
+version: "2020-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 20162
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 5 novembre 2019)
+(Etat le 15 janvier 2020)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -1854,6 +1854,8 @@ e) sphygmomanomètres.
 
 2020
 
+Deuxième partie: produits soumis au par. 3 de l’art. 4
+
 5
 
 32
@@ -1864,7 +1866,6 @@ Les cosmétiques, savons et crèmes qui contiennent du mercure sous forme de con
 
 Mercure. Conv. de Minamata
 
-Deuxième partie: produits soumis au par. 3 de l’art. 4
 Produits contenant
 du mercure ajouté
 
@@ -2123,12 +2124,11 @@ Annexe D
 Liste des sources ponctuelles d’émissions atmosphériques
 de mercure et de composés du mercure
 Catégorie de sources ponctuelles:
+–
 
 6
 
 38
-
-–
 
 centrales électriques alimentées au charbon;
 
@@ -2342,7 +2342,7 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 2 août 20197
+Champ d’application le 15 janvier 20207
 États parties
 
 Ratification
@@ -2368,7 +2368,12 @@ Chili
 Chine
 Hong Kong
 Macao
+Colombie
+Comores
+Congo (Brazzaville)
+Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark a
@@ -2382,11 +2387,6 @@ Eswatini
 Finlande
 France
 Gabon
-Gambie
-Ghana
-Guinée
-Guinée-Bissau
-Guyana
 
 2 mai
 29 avril
@@ -2408,7 +2408,12 @@ Guyana
 31 août
 31 août
 31 août
+26 août
+23 juillet
+6 août
+22 novembre
 19 janvier
+1er octobre
 25 septembre
 30 janvier
 18 mai
@@ -2421,11 +2426,6 @@ Guyana
 6 novembre
 1er juin
 15 juin
-24 septembre
-7 novembre
-23 mars
-21 octobre
-22 octobre
 24 septembre
 
 7
@@ -2454,7 +2454,12 @@ Entrée en vigueur
 2016
 2016
 2016
+2019
+2019
+2019
+2019
 2017
+2019
 2017
 2018 A
 2017
@@ -2467,11 +2472,6 @@ Entrée en vigueur
 2013
 2017
 2017
-2014
-2016
-2017
-2014
-2018
 2014
 
 16 août
@@ -2494,7 +2494,12 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+24 novembre
+21 octobre
+4 novembre
+20 février
 16 août
+30 décembre
 24 décembre
 30 avril
 16 août
@@ -2508,11 +2513,6 @@ Entrée en vigueur
 30 août
 13 septembre
 16 août
-16 août
-16 août
-16 août
-20 janvier
-16 août
 
 2017
 2019
@@ -2534,7 +2534,12 @@ Entrée en vigueur
 2017
 2017
 2017
+2019
+2019
+2019
+2020
 2017
+2019
 2017
 2018
 2017
@@ -2548,13 +2553,8 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2017
-2017
-2019
-2017
 
-RO 2017 3917 5133, 2018 1353 3439, 2019 967 2557.
+RO 2017 3917 5133, 2018 1353 3439, 2019 967 2557, 2020 347.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2567,6 +2567,12 @@ Mercure. Conv. de Minamata
 Ratification
 Adhésion (A)
 
+Gambie
+Ghana
+Guinée
+Guinée-Bissau
+Guinée équatoriale
+Guyana
 Honduras
 Hongrie
 Îles Marshall
@@ -2606,13 +2612,13 @@ Palaos
 Palestine
 Panama
 Paraguay
-Pays-Bas* b
-Pérou*
-Portugal
-République dominicaine
-République tchèque*
-Roumanie
 
+7 novembre
+23 mars
+21 octobre
+22 octobre
+24 décembre
+24 septembre
 22 mars
 18 mai
 29 janvier
@@ -2652,15 +2658,15 @@ Roumanie
 18 mars
 29 septembre
 26 juin
-18 mai
-21 janvier
-28 août
-20 mars
-19 juin
-18 mai
 
 Entrée en vigueur
 
+2016
+2017
+2014
+2018
+2019 A
+2014
 2017
 2017
 2019 A
@@ -2700,13 +2706,13 @@ Entrée en vigueur
 2019 A
 2015
 2018
-2017
-2016
-2018 A
-2018
-2017
-2017
 
+16 août
+16 août
+16 août
+20 janvier
+23 mars
+16 août
 16 août
 16 août
 29 avril
@@ -2746,15 +2752,15 @@ Entrée en vigueur
 16 juin
 16 août
 24 septembre
-16 août
-16 août
-26 novembre
-18 juin
-17 septembre
-16 août
 
 2017
 2017
+2017
+2019
+2020
+2017
+2017
+2017
 2019
 2018
 2017
@@ -2792,12 +2798,6 @@ Entrée en vigueur
 2019
 2017
 2018
-2017
-2017
-2018
-2018
-2017
-2017
 45
 
 0.814.82
@@ -2809,6 +2809,12 @@ Protection de l’équilibre écologique
 Ratification
 Adhésion (A)
 
+Pays-Bas* b
+Pérou*
+Portugal
+République dominicaine
+République tchèque*
+Roumanie
 Royaume-Uni
 Rwanda
 Sainte-Lucie
@@ -2837,6 +2843,12 @@ Vanuatu
 Vietnam
 Zambie
 
+18 mai
+21 janvier
+28 août
+20 mars
+19 juin
+18 mai
 23 mars
 29 juin
 23 janvier
@@ -2867,6 +2879,12 @@ Zambie
 
 Entrée en vigueur
 
+2017
+2016
+2018 A
+2018
+2017
+2017
 2018
 2017 A
 2019 A
@@ -2895,6 +2913,12 @@ Entrée en vigueur
 2017
 2016
 
+16 août
+16 août
+26 novembre
+18 juin
+17 septembre
+16 août
 21 juin
 27 septembre
 23 avril
@@ -2923,6 +2947,12 @@ Entrée en vigueur
 21 septembre
 16 août
 
+2017
+2017
+2018
+2018
+2017
+2017
 2018
 2017
 2019
