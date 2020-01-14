@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2019-06-22"
-source: "https://www.lexfind.ch/tolv/179615/fr"
+version: "2020-01-15"
+source: "https://www.lexfind.ch/tolv/190471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ F 1 07.01
 
 Tableau historique
 du 28 octobre 2009
-(Entrée en vigueur : 1 er janvier 2010)
+(Entrée en vigueur : 1er janvier 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009;
@@ -82,7 +82,7 @@ b) règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2
 c) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'application; (13)
 d) règlement sur les bains publics, du 12 avril 1929; (13)
 e) loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, et son règlement d'exécution; (13)
-f) règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air, du 9 février 1989; (13)
+f) règlement régissant le dispositif d’urgence en cas de pics de pollution atmosphérique, du 6 novembre 2019; (16)
 g) règlement sur le service cantonal de la fourrière des véhicules, du 29 septembre 1986; (13)
 h) loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et son règlement d’exécution, du 28 octobre 2015; (13)
 i) loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004; (13)
@@ -90,11 +90,11 @@ j) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, e
 k) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003; (13)
 l) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application; (13)
 m) loi sur l'énergie, du 18 septembre 1986; (13)
+
 n) règlement d’application de la loi sur la police rurale, du 25 avril 2018; (14)
 o) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (13)
 p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (13)
 q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires; (13)
-
 r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019. (15)
 Art. 9 (7) Droit fédéral
 1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
@@ -188,6 +188,7 @@ Entrée en vigueur
 20.12.2017
 25.04.2018
 29.05.2019
+06.11.2019
 
 01.06.2010
 30.08.2011
@@ -204,6 +205,7 @@ Entrée en vigueur
 01.01.2018
 01.05.2018
 22.06.2019
+15.01.2020
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -221,3 +223,4 @@ Modifications :
 13. n.t. : 8/a, 8/b; a. : 8/c (d. : 8/d-s >> 8/c-q)
 14. n.t. : 8/n
 15. n. : 8/r
+16. n.t. : 8/f
