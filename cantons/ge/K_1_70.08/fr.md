@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/173085/fr"
+version: "2020-01-15"
+source: "https://www.lexfind.ch/tolv/199865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -94,6 +94,7 @@ chargés par la suite d'exécuter les mesures ainsi que des communes ou des asso
 l'élaboration du plan directeur cantonal de l'aménagement du territoire et des plans directeurs de la mobilité ainsi que dans le cadre de la conception cantonale de l'énergie et de son
 plan directeur.
 5 Il contrôle et coordonne la mise en œuvre des mesures de la stratégie globale de protection de l'air et de son plan de mesures OPair.
+
 6 Les départements et services de l'administration cantonale ainsi que les établissements de droit public chargés de l'exécution du plan de mesures OPair (art. 32, al. 1, lettre g, de
 l'ordonnance fédérale) fournissent annuellement au comité de pilotage les bilans de la mise en œuvre des mesures dont ils ont la charge.
 7 Le comité de pilotage se réunit aussi souvent que nécessaire mais au moins 2 fois par an sur convocation de son président.
@@ -175,6 +176,7 @@ dioxyde d'azote et les particules fines sont assainies dans un délai de 3 ans.
 
 Section 3 Autorités compétentes
 Art. 14(8) Installations stationnaires destinées au chauffage
+
 1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de l’air, du bruit et des rayonnements non ionisants.
 2 Le contrôle de la limitation préventive des émissions des installations stationnaires existantes ou nouvelles destinées au chauffage des locaux d'une puissance calorifique :
 a) inférieure ou égale à 1 MW est du ressort des maîtres ramoneurs officiels, conformément aux articles 30 et suivants du règlement d'application de la loi sur le ramonage et les
@@ -183,7 +185,6 @@ b) supérieure à 1 MW est du ressort du service de l’air, du bruit et des ray
 3 L'assainissement des installations stationnaires existantes ou nouvelles destinées au chauffage des locaux est du ressort du service de l’air, du bruit et des rayonnements non
 ionisants.
 Art. 15(5) Installations stationnaires des entreprises
-
 1 Le service de l'air, du bruit et des rayonnements non ionisants est compétent pour l'exécution de l'ordonnance fédérale en ce qui concerne les installations stationnaires des
 entreprises, comprenant les installations de chauffage et les installations de production de chaleur industrielle, nouvelles et existantes.
 Formulaire d'auto-évaluation
@@ -231,26 +232,9 @@ Art. 21 Mesures contre les immissions excessives
 S'il est établi ou à prévoir que des installations stationnaires, des véhicules et/ou des infrastructures destinées au transport, en dépit de la limitation préventive des émissions,
 provoquent des immissions excessives, le comité de pilotage élabore à l'attention du Conseil d'Etat un plan de mesures au sens des articles 31 et suivants de l'ordonnance fédérale.
 
-Chapitre VII Mesures d'interdiction temporaire
-Art. 22 Mesure d'interdiction temporaire des feux en plein air
-1 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
-(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent à au moins 3 stations de mesure de la pollution de l'air situées sur le territoire d'au moins 2 cantons romands, et qu'une
-situation météorologique stable est prévue pour les 3 prochains jours, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département chargé de la
-protection de l'environnement.
-2 Le service de l’air, du bruit et des rayonnements non ionisants (3) est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à
-d'autres services.
-Art. 23 Mesure d'interdiction temporaire d'utiliser des machines de chantier non conformes aux prescriptions de l'ordonnance fédérale
-1 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 150 microgrammes par mètre cube
-(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent à au moins 3 stations de mesure de la pollution de l'air situées sur le territoire d'au moins 2 cantons romands, et qu'une
-situation météorologique stable est prévue pour les 3 prochains jours, une interdiction temporaire d'utiliser des machines de chantier ne répondant pas aux normes d’émissions fixées
-au chiffre 3 de l'annexe 4 de l'ordonnance fédérale sur l'ensemble des chantiers du canton est prononcée par arrêté du département chargé de la protection de l'environnement.
-2 Sont concernées les machines de chantier dont la puissance est supérieure ou égale à 37 kW.
-3 Le service de l’air, du bruit et des rayonnements non ionisants (3) est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à
-d'autres services.
-
-Chapitre VIII Procédures administratives
+Chapitre VII(11) Procédures administratives
 Section 1 Mesures administratives et sanctions
-Art. 24 Mesures administratives
+Art. 22(11) Mesures administratives
 1 Les autorités compétentes notifient aux intéressés les mesures nécessaires à l'application des législations fédérale et cantonale et du présent règlement.
 2 Elles fixent un délai pour leur exécution, à moins qu'elles n'invoquent un danger imminent.
 3 Dans le cadre de leurs activités relevant de la mise en œuvre du présent règlement, les services compétents peuvent ordonner notamment les mesures suivantes :
@@ -258,29 +242,29 @@ a) l'assainissement ou la mise en conformité d'une installation;
 b) la réduction de l'activité, l'arrêt de l'activité pendant l'assainissement, le démontage ou la mise hors service définitive d'une installation;
 c) la surveillance d'une installation;
 d) la remise d'informations ou de données.
-Art. 25 Travaux d'office
+Art. 23(11) Travaux d'office
 1 En cas d'urgence, et afin d'assurer la mise en œuvre du présent règlement et des législations fédérale et cantonale dont il émane, les autorités compétentes peuvent entreprendre
 d'office les mesures qui n'ont pas été exécutées dans les 24 heures qui suivent leur notification.
 2 Toutefois, en cas de danger imminent, ces autorités peuvent prendre immédiatement les mesures nécessaires. Elles en informent les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours.
-Art. 26 Réfection des travaux
+Art. 24(11) Réfection des travaux
 Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et dans les règles de l'art doivent être refaits sur demande de l'autorité compétente ou être, au besoin,
 exécutés d'office.
-Art. 27 Sanctions
+Art. 25(11) Sanctions
 1 Les autorités compétentes dénoncent les infractions qu'elles constatent et infligent les amendes qui relèvent de leur compétence.
-
 2 Les services du département chargé de l'environnement appliquent les articles 18 et 19 de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre
 1997.
 
 Section 2 Recouvrement des frais
-Art. 28 Emoluments
+
+Art. 26(11) Emoluments
 1 Les autorités compétentes peuvent percevoir un émolument pour les décisions, prestations et mesures découlant du présent règlement.
 2 Le Conseil d'Etat arrête le tarif des émoluments par voie de règlements séparés.
-Art. 29 Frais des travaux d'office
+Art. 27(11) Frais des travaux d'office
 1 Les frais résultant de l'exécution de travaux d'office sont mis à la charge des intéressés par la notification d'un bordereau par les départements respectifs des autorités compétentes.
 2 Ce bordereau peut être frappé d'un recours, conformément aux dispositions du présent règlement.
 3 La créance des départements est productive d'intérêts au taux de 5% l'an à partir de la notification du bordereau.
-Art. 30 Poursuites
+Art. 28(11) Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende, ainsi que les bordereaux
 définitifs relatifs aux frais des travaux d'office, aux émoluments administratifs, sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour
 dettes et la faillite, du 11 avril 1889.
@@ -289,14 +273,14 @@ conformément aux dispositions de la loi fédérale sur la poursuite pour dettes
 3 Les poursuites sont exercées dans le canton quel que soit le domicile du débiteur.
 
 Section 3 Voie de recours
-Art. 31 Recours
+Art. 29(11) Recours
 Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance dans sa composition telle que prévue
 par la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
-Chapitre IX Dispositions finales et transitoires
-Art. 32 Clause abrogatoire
+Chapitre VIII(11) Dispositions finales et transitoires
+Art. 30(11) Clause abrogatoire
 Le règlement sur la protection de l'air, du 19 juin 2002, est abrogé.
-Art. 33 Entrée en vigueur
+Art. 31(11) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -320,6 +304,11 @@ Modifications :
 des rayonnements non ionisants » : 1/b, 6/1, 6/2, chap. IV, art. 7 (note), 7/1, 7/2, 9, 10/1, 10/2, 10/3, 12/1, 14/1, 14/3, 14/4b, 14/5, 15/1, 15/2, 15/3, 16, 17/3, 18/1, 20/1, 20/2,
 22/2, 23/3
 4. n.t. : 6/1, 8, 10/1 phr. 1, 10/2 phr. 1
+
+06.06.2012 13.06.2012
+31.10.2012 07.11.2012
+07.11.2012 14.11.2012
+
 5. n. : (d. : 4°cons. >> 5°cons.) 4°cons.,
 (d. : 3/b-e >> 3/c-f) 3/b, 7/2i, 7/2j, 7/2k;
 n.t. : 3/a, 6/1, 7/2a, 7/2b, 15, 17/1, 17/2 phr. 1, 20/1;
@@ -329,16 +318,15 @@ a. : 17/3
 8. n.t. : 14
 9. n.t. : 8
 10. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+11. a. : chap. VII (d. : chap. VIII-IX >> chap. VII-VIII), 22, 23 ( d. : 24-33 >> 22‑31)
 
-06.06.2012 13.06.2012
-31.10.2012 07.11.2012
-07.11.2012 14.11.2012
+04.12.2013 01.06.2014
 
 19.12.2012 01.01.2013
-04.12.2013 01.06.2014
 
 16.04.2014 23.04.2014
 15.05.2014 15.05.2014
 25.02.2015 04.03.2015
 15.06.2016 01.07.2016
 15.11.2018 15.11.2018
+06.11.2019 15.01.2020
