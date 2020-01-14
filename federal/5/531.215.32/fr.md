@@ -4,529 +4,257 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2017-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20171211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20171211-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20200115/fr/xml/fedlex-data-admin-ch-eli-cc-2015-544-20200115-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le bureau de notification
-pour les médicaments vitaux à usage humain
-
 531.215.32
 
-du 12 août 2015 (Etat le 11 décembre 2017)
+Ordonnance<br>sur le bureau de notification<br>pour les médicaments vitaux à usage humain
+
+du 12 août 2015 (Etat le 15 janvier 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 57, al. 1, de la loi du 17 juin 2016 sur l’approvisionnement du pays1,2
+
+vu l’art. 57, al. 1, de la loi du 17 juin 2016 sur l’approvisionnement du pays[^1],[^2]
+
 arrête:
 
-Art. 1
+###### Art. 1 Principes
 
-Principes
+<sup>1</sup> Le domaine produits thérapeutiques de l’Approvisionnement économique du pays dirige un bureau de notification pour garantir l’approvisionnement du pays en médicaments vitaux à usage humain.
 
-1 Le domaine produits thérapeutiques de l’Approvisionnement économique du pays
+<sup>2</sup>
 
-dirige un bureau de notification pour garantir l’approvisionnement du pays en médicaments vitaux à usage humain.
-2 Sont réputés vitaux les médicaments à usage humain autorisés par l’Institut suisse
+Sont réputés vitaux les médicaments à usage humain autorisés par l’Institut suisse des produits thérapeutiques:
 
-des produits thérapeutiques:
-a.
+- a. qui ne sont pas ou guère substituables, et
+- b. dont l’absence prolongée aurait de graves conséquences sanitaires.
 
-qui ne sont pas ou guère substituables, et
+<sup>3</sup> Le bureau de notification collabore avec les autorités sanitaires de la Confédération et des cantons.
 
-b.
+###### Art. 2 Tâches du bureau de notification
 
-dont l’absence prolongée aurait de graves conséquences sanitaires.
+<sup>1</sup>
 
-3 Le bureau de notification collabore avec les autorités sanitaires de la Confédération
+Le bureau de notification assume les tâches suivantes:
 
-et des cantons.
-Art. 2
+- a. il gère un système de traitement de données requis pour les déclarations obligatoires de pénurie ou de rupture de stock touchant des médicaments vitaux à usage humain;
+- b. il réceptionne les déclarations des personnes tenues de notifier puis traite ces informations;
+- c. il exploite les données et adresse régulièrement des rapports au Conseil fédéral;
+- d.
+  il informe les autorités sanitaires des cantons et de la Confédération ainsi que les fournisseurs de prestations suivants, énumérés à l’art. 35, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^3]:
+  - 1. les médecins,
+  - 2. les pharmaciens,
+  - 3. les sages-femmes,
+  - 4. les personnes prodiguant des soins sur prescription ou sur mandat médical ainsi que les organisations qui les emploient,
+  - 5. les hôpitaux,
+  - 6. les maisons de naissance,
+  - 7. les établissements médico-sociaux,
+  - 8. les institutions de soins ambulatoires dispensés par des médecins;
+- e. il peut étudier les pénuries et les ruptures de stock.
 
-Tâches du bureau de notification
+<sup>2</sup> Le domaine produits thérapeutiques analyse les déclarations reçues concernant des pénuries et des ruptures de stock.
 
-1 Le bureau de notification assume les tâches suivantes:
+<sup>3</sup>
 
-a.
+Il soutient les autorités sanitaires des cantons et de la Confédération ainsi que les fournisseurs de prestations concernés:
 
-il gère un système de traitement de données requis pour les déclarations
-obligatoires de pénurie ou de rupture de stock touchant des médicaments
-vitaux à usage humain;
+- a. en les informant sur d’autres principes actifs et sur des possibilités de substitution;
+- b.
+  en faisant des recommandations afin:
+  - 1. de limiter l’usage de médicaments à usage humain à certaines indications ou à certaines populations de patients,
+  - 2. d’importer des médicaments à usage humain non autorisés en Suisse, mais provenant d’un pays doté d’un contrôle similaire des médicaments.
 
-b.
+<sup>4</sup> Il épaule l’Institut suisse des produits thérapeutiques en recommandant d’approuver les demandes faites par tout titulaire d’une autorisation pour mettre sur le marché, pour une durée limitée, des médicaments identiques à usage humain dans un emballage étranger.
 
-il réceptionne les déclarations des personnes tenues de notifier puis traite ces
-informations;
+<sup>5</sup> Il peut constituer des comités d’experts pour assumer les tâches visées aux al. 2 à 4.
 
-c.
+###### Art. 3 Obligation de notifier
 
-il exploite les données et adresse régulièrement des rapports au Conseil fédéral;
+<sup>1</sup> Sont tenus de notifier les titulaires d’autorisations qui mettent sur le marché des médicaments à usage humain contenant un des principes actifs mentionnés en annexe.
 
-d.
+<sup>2</sup>
 
-il informe les autorités sanitaires des cantons et de la Confédération ainsi
-que les fournisseurs de prestations suivants, énumérés à l’art. 35, al. 2, de la
-loi fédérale du 18 mars 1994 sur l’assurance-maladie3:
-1. les médecins,
+Les informations suivantes doivent être communiquées au bureau de notification:
 
-RO 2015 2895
-1
-RS 531
-2
-Nouvelle teneur selon le ch. I 1 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3179).
-3
-RS 832.10
+- a. toute pénurie ou rupture de stock qui durera vraisemblablement plus de quatorze jours pour un certain dosage d’une forme galénique;
+- b. toute pénurie qui se profile ou toute rupture de stock qui est prévue, dont la durée devrait dépasser les quatorze jours, pour un certain dosage d’une forme galénique.
 
-1
+<sup>3</sup> En notifiant une pénurie ou une rupture de stocks, il faut aussi signaler à partir de quand les dosages concernés pourront être livrés ou pourront vraisemblablement l’être.
 
-531.215.32
+<sup>4</sup> Il ne faut pas notifier une pénurie ou une rupture de stock si elle concerne seulement une taille d’emballage d’une forme galénique donnée et si on peut la remplacer par une autre taille.
 
-Approvisionnement économique
+<sup>5</sup> Toute pénurie ou rupture de stock doit être notifiée dans les cinq jours à compter du moment où l’on en a eu connaissance.
 
-2.
-3.
-4.
+<sup>6</sup> Si les cantons, les hôpitaux, les médecins, les pharmaciens ou les grossistes constatent une pénurie ou une rupture de stock, ils peuvent la signaler au bureau de notification. Le titulaire d’une autorisation concerné doit au préalable confirmer cette pénurie ou rupture de stock.
 
-les pharmaciens,
-les sages-femmes,
-les personnes prodiguant des soins sur prescription ou sur mandat
-médical ainsi que les organisations qui les emploient,
-les hôpitaux,
-les maisons de naissance,
-les établissements médico-sociaux,
-les institutions de soins ambulatoires dispensés par des médecins;
+###### Art. 4 Contenu et forme de la notification
 
-5.
-6.
-7.
-8.
-e.
+<sup>1</sup> Une notification doit contenir toutes les informations requises pour évaluer la pénurie.
 
-il peut étudier les pénuries et les ruptures de stock.
+<sup>2</sup>
 
-2 Le domaine produits thérapeutiques analyse les déclarations reçues concernant des
+Il faut notifier notamment:
 
-pénuries et des ruptures de stock.
-3 Il soutient les autorités sanitaires des cantons et de la Confédération ainsi que les
+- a. le nom et l’adresse de la personne tenue de notifier en vertu de l’art. 3, al. 1, ainsi que le nom de l’interlocuteur;
+- b. le numéro d’autorisation et le code article international (*Global Trade Item Number*, GTIN) du médicament à usage humain;
+- c. la désignation exacte du médicament à usage humain, y compris le principe actif, la forme galénique, le dosage et la taille de l’emballage;
+- d. les faits, y compris leurs causes, les services concernés en Suisse et à l’étranger, le niveau actuel des stocks et les ventes escomptées, la description devant être aussi précise que possible;
+- e. s’il existe des médicaments équivalents en Suisse ou à l’étranger;
+- f. le début ainsi que la durée et l’ampleur probables de la pénurie ou de la rupture de stock;
+- g. les mesures déjà prises ou prévues par le titulaire d’une autorisation concerné, à décrire en détail.
 
-fournisseurs de prestations concernés:
-a.
+<sup>3</sup> Il faut utiliser à cet effet le formulaire fourni par le bureau de notification.
 
-en les informant sur d’autres principes actifs et sur des possibilités de substitution;
+###### Art. 5 Accès au système de traitement des données
 
-b.
+Ont accès, par procédure d’appel, au système de traitement des données géré par le bureau de notification:
 
-en faisant des recommandations afin:
-1. de limiter l’usage de médicaments à usage humain à certaines indications ou à certaines populations de patients,
-2. d’importer des médicaments à usage humain non autorisés en Suisse,
-mais provenant d’un pays doté d’un contrôle similaire des médicaments.
+- a. les organes du domaine produits thérapeutiques;
+- b. le conseiller à la protection des données de l’Office fédéral pour l’approvisionnement économique du pays, pour qu’il assume ses fonctions de contrôle;
+- c. les personnes chargées de l’exploitation et de la maintenance du système.
 
-4 Il épaule l’Institut suisse des produits thérapeutiques en recommandant d’approu-
+###### Art. 6 Communication de données
 
-ver les demandes faites par tout titulaire d’une autorisation pour mettre sur le marché, pour une durée limitée, des médicaments identiques à usage humain dans un
-emballage étranger.
-5 Il peut constituer des comités d’experts pour assumer les tâches visées aux al. 2
+<sup>1</sup> Toute communication de données est illicite, sous réserve des al. 2 et 3.
 
-à 4.
-Art. 3
+<sup>2</sup> Le bureau de notification peut communiquer des données à une autorité sanitaire, cantonale ou fédérale, si elle les requiert pour remplir son mandat légal.
 
-Obligation de notifier
+<sup>3</sup> Il peut communiquer des données à des tiers s’ils les utilisent exclusivement à des fins scientifiques.
 
-1 Sont tenus de notifier les titulaires d’autorisations qui mettent sur le marché des
+<sup>4</sup> Il anonymise les données avant de les communiquer à des tiers et veille à ce qu’elles ne leur permettent pas de remonter à un secret de fabrication ou d’affaires.
 
-médicaments à usage humain contenant un des principes actifs mentionnés en annexe.
-2 Les informations suivantes doivent être communiquées au bureau de notification:
+###### Art. 7 Durée de conservation et destruction des données
 
-a.
+Les données enregistrées dans le système de traitement sont conservées pendant au moins dix ans à compter de leur saisie. Les entrées sont détruites individuellement au bout de quinze ans au plus tard.
 
-toute pénurie ou rupture de stock qui durera vraisemblablement plus de quatorze jours pour un certain dosage d’une forme galénique;
+###### Art. 8 Sécurité des données
 
-b.
+<sup>1</sup> Le domaine produits thérapeutiques fixe, dans un règlement sur le traitement des données, les mesures organisationnelles et techniques requises pour empêcher tout traitement illicite des données et pour garantir une journalisation automatique du traitement des données.
 
-toute pénurie qui se profile ou toute rupture de stock qui est prévue, dont la
-durée devrait dépasser les quatorze jours, pour un certain dosage d’une
-forme galénique.
+<sup>2</sup> En outre, l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4] et l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^5] sont applicables.
 
-3 En notifiant une pénurie ou une rupture de stocks, il faut aussi signaler à partir de
-
-quand les dosages concernés pourront être livrés ou pourront vraisemblablement
-l’être.
-2
-
-Bureau de notification pour les médicaments vitaux à usage humain. O
-
-531.215.32
-
-4 Il ne faut pas notifier une pénurie ou une rupture de stock si elle concerne seule-
-
-ment une taille d’emballage d’une forme galénique donnée et si on peut la remplacer
-par une autre taille.
-5 Toute pénurie ou rupture de stock doit être notifiée dans les cinq jours à compter
-
-du moment où l’on en a eu connaissance.
-6 Si les cantons, les hôpitaux, les médecins, les pharmaciens ou les grossistes consta-
-
-tent une pénurie ou une rupture de stock, ils peuvent la signaler au bureau de notification. Le titulaire d’une autorisation concerné doit au préalable confirmer cette
-pénurie ou rupture de stock.
-Art. 4
-
-Contenu et forme de la notification
-
-1 Une notification doit contenir toutes les informations requises pour évaluer la
-
-pénurie.
-2 Il faut notifier notamment:
-
-a.
-
-le nom et l’adresse de la personne tenue de notifier en vertu de l’art. 3, al. 1,
-ainsi que le nom de l’interlocuteur;
-
-b.
-
-le numéro d’autorisation et le code article international (Global Trade Item
-Number, GTIN) du médicament à usage humain;
-
-c.
-
-la désignation exacte du médicament à usage humain, y compris le principe
-actif, la forme galénique, le dosage et la taille de l’emballage;
-
-d.
-
-les faits, y compris leurs causes, les services concernés en Suisse et à
-l’étranger, le niveau actuel des stocks et les ventes escomptées, la description devant être aussi précise que possible;
-
-e.
-
-s’il existe des médicaments équivalents en Suisse ou à l’étranger;
-
-f.
-
-le début ainsi que la durée et l’ampleur probables de la pénurie ou de la rupture de stock;
-
-g.
-
-les mesures déjà prises ou prévues par le titulaire d’une autorisation concerné, à décrire en détail.
-
-3 Il faut utiliser à cet effet le formulaire fourni par le bureau de notification.
-
-Art. 5
-
-Accès au système de traitement des données
-
-Ont accès, par procédure d’appel, au système de traitement des données géré par le
-bureau de notification:
-a.
-
-les organes du domaine produits thérapeutiques;
-
-b.
-
-le conseiller à la protection des données de l’Office fédéral pour l’approvisionnement économique du pays, pour qu’il assume ses fonctions de contrôle;
-
-c.
-
-les personnes chargées de l’exploitation et de la maintenance du système.
-
-3
-
-531.215.32
-Art. 6
-
-Approvisionnement économique
-
-Communication de données
-
-1 Toute communication de données est illicite, sous réserve des al. 2 et 3.
-2 Le bureau de notification peut communiquer des données à une autorité sanitaire,
-
-cantonale ou fédérale, si elle les requiert pour remplir son mandat légal.
-3 Il peut communiquer des données à des tiers s’ils les utilisent exclusivement à des
-
-fins scientifiques.
-4 Il anonymise les données avant de les communiquer à des tiers et veille à ce
-
-qu’elles ne leur permettent pas de remonter à un secret de fabrication ou d’affaires.
-Art. 7
-
-Durée de conservation et destruction des données
-
-Les données enregistrées dans le système de traitement sont conservées pendant au
-moins dix ans à compter de leur saisie. Les entrées sont détruites individuellement
-au bout de quinze ans au plus tard.
-Art. 8
-
-Sécurité des données
-
-1 Le domaine produits thérapeutiques fixe, dans un règlement sur le traitement des
-
-données, les mesures organisationnelles et techniques requises pour empêcher tout
-traitement illicite des données et pour garantir une journalisation automatique du
-traitement des données.
-2 En outre, l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
-
-des données4 et l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale5 sont applicables.
-Art. 9
-
-Financement
+###### Art. 9 Financement
 
 La Confédération finance le bureau de notification.
-Art. 10
 
-Exécution
+###### Art. 10 Exécution
 
-1 Le domaine produits thérapeutiques exécute la présente ordonnance.
-2 Le Service sanitaire coordonné exploite le système de traitement des données et en
+<sup>1</sup> Le domaine produits thérapeutiques exécute la présente ordonnance.
 
-assure la maintenance. Ce système fait lui-même partie du système d’information et
-d’intervention du Service sanitaire coordonné. Le domaine produits thérapeutiques
-édicte un règlement sur le traitement des données ainsi que des directives concernant
-la surveillance du système de traitement des données.
+<sup>2</sup> Le Service sanitaire coordonné exploite le système de traitement des données et en assure la maintenance. Ce système fait lui-même partie du système d’information et d’intervention du Service sanitaire coordonné. Le domaine produits thérapeutiques édicte un règlement sur le traitement des données ainsi que des directives concernant la surveillance du système de traitement des données.
 
-4
-5
+###### Art. 11 Modification de l’annexe
 
-4
+Le Département fédéral de l’économie, de la formation et de la recherche peut modifier l’annexe après consultation des cantons, des milieux économiques concernés et des établissements sanitaires.
 
-RS 235.11
-RS 172.010.58
+###### Art. 12 Entrée en vigueur
 
-Bureau de notification pour les médicaments vitaux à usage humain. O
+La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2015.
 
-Art. 11
+Annexe
 
-531.215.32
-
-Modification de l’annexe
-
-Le Département fédéral de l’économie, de la formation et de la recherche peut
-modifier l’annexe après consultation des cantons, des milieux économiques concernés et des établissements sanitaires.
-Art. 12
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2015.
-
-5
-
-531.215.32
-
-Approvisionnement économique
-
-Annexe6
 (art. 3, al. 1)
 
-Liste des principes actifs
-Code ATC7
+# Liste des principes actifs
 
-Principe actif
+| Code ATC<sup>[^6]2</sup> | Principe actif | Remarque |
+|---|---|---|
+| A07A | anti-infectieux intestinaux |  |
+| A09AA02 | enzymes multiples (lipase, protéase, etc.) |  |
+| A10A | insulines et analogues |  |
+| A12CC02 | sulfate de magnésium | formes parentérales |
+| B02BD | hémostatiques |  |
+| B02AA02 | acide tranexamique | formes parentérales |
+| C01CA02 | isoprénaline |  |
+| C01CA24 | adrénaline |  |
+| C07AB02 | métoprolol | formes parentérales |
+| C07AG01 | labétalol |  |
+| G02AD05 | sulprostone |  |
+| H01AA02 | tétracosactide |  |
+| H01BA02 | desmopressine | formes parentérales |
+| H01BB02 | ocytocine | formes parentérales |
+| H01BB03 | carbétocine |  |
+| J01 | antibiotiques à usage systémique | sans J01Z |
+| J02 | antifongiques à usage systémique |  |
+| J04A | antituberculeux |  |
+| J05AB06 | ganciclovir |  |
+| J05AB14 | valganciclovir |  |
+| J05AD01 | foscarnet |  |
+| J05AH02 | oseltamivir |  |
+| J06BA01 | immunoglobulines humaines, aspécifiques, extravasculaires |  |
+| J06BA02 | immunoglobulines humaines, aspécifiques, <br>intravasculaires |  |
+| J06BB01 | immunoglobuline anti-D |  |
+| J06BB02 | immunoglobuline antitétanique |  |
+| J06BB03 | immunoglobuline contre <br>la varicelle et le zona |  |
+| J06BB04 | immunoglobuline anti-hépatite B |  |
+| J06BB05 | immunoglobuline antirabique |  |
+| J07 | vaccins |  |
+| L01AA02 | chlorambucil |  |
+| L01AA03 | melphalan |  |
+| L01AX04 | dacarbazine |  |
+| L01BA01 | méthotrexate |  |
+| L01BB02 | mercaptopurine |  |
+| L01BB03 | tioguanine |  |
+| L01BB05 | fludarabine |  |
+| L01BC01 | cytarabine |  |
+| L01BC05 | gemcitabine |  |
+| L01DB01 | doxorubicine |  |
+| L01DB03 | épirubicine |  |
+| L01DB07 | mitoxantrone |  |
+| L01DC01 | bléomycine |  |
+| L01XA01 | cisplatine |  |
+| L01XA02 | carboplatine |  |
+| L01XX01 | amsacrine |  |
+| L01XX19 | irinotécan |  |
+| L04AA04 | immunoglobuline antithymocytes (lapin) |  |
+| L04AA13 | léflunomide |  |
+| L04AC02 | basiliximab |  |
+| L04AB06 | golimumab |  |
+| L04AX01 | azathioprine | formes orales |
+| M03AB01 | suxaméthonium |  |
+| M03AC09 | rocuronium |  |
+| M03CA01 | dantrolène |  |
+| N01AB07 | desflurane |  |
+| N01AF03 | thiopental |  |
+| N01AH | anesthésique opioïde | formes parentérales |
+| N01AX03 | kétamine |  |
+| N01AX10 | propofol |  |
+| N01BB02 | lidocaïne | formes parentérales |
+| N01BB03 | mépivacaïne |  |
+| N01BB04 | prilocaïne |  |
+| N02AA01 | morphine |  |
+| N02AA03 | hydromorphone |  |
+| N02AA05 | oxycodone |  |
+| N02AA55 | oxycodone et naloxone |  |
+| N02AB02 | péthidine |  |
+| N02AB03 | fentanyl |  |
+| N03AX18 | lacosamide |  |
+| N05BA01 | diazépam | formes parentérales <br>et gouttes |
+| N05BA06 | lorazépam | formes parentérale |
+| N07BC02 | méthadone |  |
+| R03CC02 | salbutamol | formes parentérales |
+| R03CC05 | hexoprénaline |  |
+| S01AD03 | aciclovir | pommade ophtalmique |
+| S01JA01 | fluorescéine | collyre |
+| V03AB14 | protamine |  |
+| V03AB35 | sugammadex |  |
+| V03AF03 | folinate de calcium/acide folinique |  |
+| V03AE02 | sévélamer |  |
+| V03AE03 | carbonate de lanthane III |  |
+| V03AE05 | complexe d’oxyhydroxyde de fer(III), <br>de saccharose et d’amidon |  |
+| V03AE07 | acétate de calcium |  |
+| V08AA | produits de contraste radiographiques, <br>hyperosmolaires, hydrosolubles, néphrotropes |  |
+| V08AB | produits de contraste radiographiques, <br>hypo-osmolaires, hydrosolubles, néphrotropes |  |
+| V08BA | produits de contraste au baryum pour radiographie |  |
+| V08CA | produits de contraste paramagnétiques |  |
+| V08DA | produits de contraste pour échographie |  |
 
-A07A
-A12CC02
-B02BD
-C01CA02
-C01CA24
-C07AB02
-C07AG01
-C08CA05
-H01AA02
-H01BB02
-H01BB03
-J01
-J02
-J04A
-J05AB06
-J05AB14
-J05AD01
-J05AH02
-J06BB04
-J07
-L01AA02
-L01AA03
-L01AX04
-L01BA01
-L01BB02
-L01BB03
-L01BB05
-L01BC01
-L01BC05
-L01DB01
-L01DB03
-L01DB07
-L01DC01
-L01XA01
-L01XA02
-L01XX01
-L01XX19
-L04AA04
-L04AA13
-L04AC02
-L04AB06
-
-anti-infectieux intestinaux
-sulfate de magnésium
-hémostatiques
-isoprénaline
-adrénaline
-métoprolol
-labétalol
-nifédipine
-tétracosactide
-oxytocine
-carbétocine
-antibiotiques à usage systémique
-antifongiques à usage systémique
-antituberculeux
-ganciclovir
-valganciclovir
-foscarnet
-oseltamivir
-immunoglobuline anti-hépatite B
-tous les principes actifs contenus dans vaccins
-chlorambucil
-melphalan
-dacarbazine
-méthotrexate
-mercaptopurine
-tioguanine
-fludarabine
-cytarabine
-gemcitabine
-doxorubicine
-épirubicine
-mitoxantrone
-bléomycine
-cisplatine
-carboplatine
-amsacrine
-irinotécan
-immunoglobuline anti-thymocytes (lapin)
-léflunomide
-basiliximab
-golimumab
-
-6
-7
-
-6
-
-Remarque
-
-formes parentérales
-
-formes parentérales
-
-formes parentérales
-sauf J01Z
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 13 nov. 2017, en vigueur depuis le
-11 déc. 2017 (RO 2017 6661).
-Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic
-Chemical Classification System) peuvent être consultés dans la version anglaise officielle
-sur le site du Collaborating Centre for Drug Statistics Methodology de l’Organisation
-mondiale de la santé (OMS), à l’adresse suivante: www.whocc.no > ATC/DDD Index. La
-répartition des produits suit l’attribution des Codes ATC de l’Institut suisse des produits
-thérapeutiques.
-
-531.215.32
-
-Bureau de notification pour les médicaments vitaux à usage humain. O
-
-Code ATC
-
-Principe actif
-
-Remarque
-
-L04AX01
-M03AB01
-M03AC04
-M03AC09
-M03CA01
-N01AB07
-N01AF03
-N01AH
-N01AX03
-N01AX10
-N01BB02
-N01BB03
-N01BB04
-N02AA01
-N02AA03
-N02AA04
-N02AA05
-N02AA55
-N02AB02
-N02AB03
-N07BC02
-N03AX18
-N05BA01
-
-azathioprine
-suxaméthonium
-atracurium
-rocuronium
-dantrolène
-desflurane
-thiopental
-fentanyl et dérivés
-kétamine
-propofol
-lidocaïne
-mépivacaïne
-prilocaïne
-morphine
-hydromorphone
-nicomorphine
-oxycodone
-oxycodone avec naloxone
-péthidine
-fentanyl
-méthadone
-lacosamide
-diazépam
-
-formes orales
-
-N05BA06
-R03CC02
-R03CC05
-S01AD03
-S01JA01
-V03AB14
-V03AB35
-V03AF03
-V08AB05
-V08CA02
-
-lorazépam
-salbutamol
-hexoprénaline
-aciclovir
-fluorescéine
-protamine
-sugammadex
-folinate de calcium / acide folinique
-iopromide
-acide gadotérique
-
-formes parentérales
-formes parentérales
-
-formes parentérales et
-gouttes
-formes parentérales
-formes parentérales
-pommade ophtalmique
-collyre
-
-7
-
-531.215.32
-
-8
-
-Approvisionnement économique
+[^1]: RS 531
+[^2]: Nouvelle teneur selon le ch. I 1 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017 (RO 2017 3179).
+[^3]: RS 832.10
+[^4]: RS 235.11
+[^5]: RS 172.010.58
+[^6]: 2 Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques.
