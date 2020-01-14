@@ -4,329 +4,173 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-312-20170601-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20200115/it/xml/fedlex-data-admin-ch-eli-cc-2017-312-20200115-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la costituzione di scorte obbligatorie
-di medicamenti
-
 531.215.31
 
-del 10 maggio 2017 (Stato 1° giugno 2017)
+Ordinanza<br>concernente la costituzione di scorte obbligatorie<br>di medicamenti
+
+del 10 maggio 2017 (Stato 15 gennaio 2020)
 
 Il Consiglio federale svizzero,
-visti gli articoli 7 capoverso 1, 8 capoverso 2, 57 capoverso 1 e 60 capoverso 2
-della legge del 17 giugno 20161 sull’approvvigionamento del Paese (LAP),
+
+visti gli articoli 7 capoverso 1, 8 capoverso 2, 57 capoverso 1 e 60 capoverso 2 <br>della legge del 17 giugno 2016<sup>[^1]</sup> sull’approvvigionamento del Paese (LAP),
+
 ordina:
 
-Art. 1
+###### Art. 1 Principio
 
-Principio
+Le merci menzionate in allegato sottostanno alla costituzione di scorte obbligatorie per garantire l’approvvigionamento del Paese in medicamenti.
 
-Le merci menzionate in allegato sottostanno alla costituzione di scorte obbligatorie
-per garantire l’approvvigionamento del Paese in medicamenti.
-Art. 2
+###### Art. 2 Obbligo di costituire scorte
 
-Obbligo di costituire scorte
+<sup>1</sup> Sottostà all’obbligo di costituire scorte chi, in qualità di commerciante o di produttore, immette in commercio per la prima volta sul territorio svizzero i medicamenti menzionati in allegato.
 
-1 Sottostà all’obbligo di costituire scorte chi, in qualità di commerciante o di produt-
+<sup>2</sup> Per territorio svizzero s’intende il territorio della Confederazione, comprese le enclavi doganali estere, ma senza le enclavi doganali svizzere.
 
-tore, immette in commercio per la prima volta sul territorio svizzero i medicamenti
-menzionati in allegato.
-2 Per territorio svizzero s’intende il territorio della Confederazione, comprese le
+<sup>3</sup> L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) può esonerare dall’obbligo di concludere un contratto le persone soggette all’obbligo di costituire scorte che si impegnano a fornire alla cooperativa Helvecura (Helvecura) le stesse prestazioni finanziarie che deriverebbero da un corrispondente contratto per la costituzione di scorte obbligatorie.
 
-enclavi doganali estere, ma senza le enclavi doganali svizzere.
-3 L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) può
+###### Art. 3 Obblighi di notifica
 
-esonerare dall’obbligo di concludere un contratto le persone soggette all’obbligo di
-costituire scorte che si impegnano a fornire alla cooperativa Helvecura (Helvecura)
-le stesse prestazioni finanziarie che deriverebbero da un corrispondente contratto per
-la costituzione di scorte obbligatorie.
-Art. 3
+<sup>1</sup> Le persone soggette all’obbligo di costituire scorte che immettono in commercio per la prima volta sul territorio svizzero i medicamenti menzionati in allegato devono informarne immediatamente Helvecura.
 
-Obblighi di notifica
+<sup>2</sup> Devono notificare periodicamente a Helvecura il tipo e il quantitativo delle merci immesse in commercio. L’UFAE emana le necessarie istruzioni.
 
-1 Le persone soggette all’obbligo di costituire scorte che immettono in commercio
+<sup>3</sup> In vista della conclusione, della modifica o dell’annullamento di un contratto per la costituzione di scorte obbligatorie, Helvecura informa l’UFAE del contenuto delle notifiche di cui al capoverso 2.
 
-per la prima volta sul territorio svizzero i medicamenti menzionati in allegato devono informarne immediatamente Helvecura.
-2 Devono notificare periodicamente a Helvecura il tipo e il quantitativo delle merci
+###### Art. 4 Volume delle scorte obbligatorie e requisiti relativi alla qualità delle merci depositate
 
-immesse in commercio. L’UFAE emana le necessarie istruzioni.
-3 In vista della conclusione, della modifica o dell’annullamento di un contratto per la
+<sup>1</sup>
 
-costituzione di scorte obbligatorie, Helvecura informa l’UFAE del contenuto delle
-notifiche di cui al capoverso 2.
+Dopo aver consultato le cerchie economiche interessate, il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) stabilisce:
 
-RU 2017 3173
-1
-RS 531
+- a. le merci per le quali devono essere costituite scorte obbligatorie;
+- b. il volume delle scorte obbligatorie e i requisiti relativi alla qualità delle merci depositate;
+- c. gli elementi che permettono di calcolare l’entità delle scorte obbligatorie per ogni proprietario;
+- d. l’entità della costituzione di scorte obbligatorie da parte di terzi e in comune.
 
-1
+<sup>2</sup> Per costituzione di scorte obbligatorie da parte di terzi si intende il trasferimento a un terzo, da parte del proprietario di una scorta, del proprio obbligo di costituire scorte.
 
-531.215.31
-Art. 4
+<sup>3</sup> Per costituzione di scorte obbligatorie in comune si intende il trasferimento del proprio obbligo di costituire scorte, da parte del proprietario di una scorta, a una società la cui attività principale consiste nel costituire e gestire scorte obbligatorie su mandato di un’organizzazione incaricata di costituire scorte obbligatorie (art. 16 cpv. 1 LAP).
 
-Approvvigionamento economico
+###### Art. 5 Collaborazione tra le autorità
 
-Volume delle scorte obbligatorie e requisiti relativi alla qualità
-delle merci depositate
+L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici trasmettono all’UFAE, su richiesta, le informazioni di cui dispongono sull’importazione di merci di cui all’articolo 1.
 
-1 Dopo aver consultato le cerchie economiche interessate, il Dipartimento federale
+###### Art. 6 Controlli
 
-dell’economia, della formazione e della ricerca (DEFR) stabilisce:
-a.
+<sup>1</sup> Il controllo delle scorte obbligatorie spetta a Helvecura. L’UFAE emana le necessarie istruzioni.
 
-le merci per le quali devono essere costituite scorte obbligatorie;
+<sup>2</sup> L’UFAE controlla le scorte obbligatorie costituite in comune e a tale scopo fa capo a specialisti di Helvecura.
 
-b.
+###### Art. 7 Composizione delle controversie
 
-il volume delle scorte obbligatorie e i requisiti relativi alla qualità delle merci depositate;
+In caso di controversie l’UFAE stabilisce mediante decisione, fondandosi sulle dichiarazioni di Helvecura:
 
-c.
+- a. l’obbligo o meno di concludere un contratto per la costituzione di scorte obbligatorie;
+- b. il momento in cui deve essere costituita la scorta obbligatoria;
+- c. la cessazione dell’obbligo di costituire scorte.
 
-gli elementi che permettono di calcolare l’entità delle scorte obbligatorie per
-ogni proprietario;
+###### Art. 8 Esecuzione dell’ordinanza e modifica dell’allegato
 
-d.
+<sup>1</sup> L’UFAE esegue la presente ordinanza.
 
-l’entità della costituzione di scorte obbligatorie da parte di terzi e in comune.
+<sup>2</sup> Il DEFR può modificare l’allegato dopo aver consultato le cerchie economiche interessate.
 
-2 Per costituzione di scorte obbligatorie da parte di terzi si intende il trasferimento a
+###### Art. 9 Abrogazione di un altro atto normativo
 
-un terzo, da parte del proprietario di una scorta, del proprio obbligo di costituire
-scorte.
-3 Per costituzione di scorte obbligatorie in comune si intende il trasferimento del
+L’ordinanza del 6 luglio 1983[^2] concernente la costituzione di scorte obbligatorie di medicamenti è abrogata.
 
-proprio obbligo di costituire scorte, da parte del proprietario di una scorta, a una
-società la cui attività principale consiste nel costituire e gestire scorte obbligatorie su
-mandato di un’organizzazione incaricata di costituire scorte obbligatorie (art. 16
-cpv. 1 LAP).
-Art. 5
-
-Collaborazione tra le autorità
-
-L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici trasmettono all’UFAE, su richiesta, le informazioni di cui dispongono
-sull’importazione di merci di cui all’articolo 1.
-Art. 6
-
-Controlli
-
-1 Il controllo delle scorte obbligatorie spetta a Helvecura. L’UFAE emana le neces-
-
-sarie istruzioni.
-2 L’UFAE controlla le scorte obbligatorie costituite in comune e a tale scopo fa capo
-
-a specialisti di Helvecura.
-Art. 7
-
-Composizione delle controversie
-
-In caso di controversie l’UFAE stabilisce mediante decisione, fondandosi sulle
-dichiarazioni di Helvecura:
-a.
-
-l’obbligo o meno di concludere un contratto per la costituzione di scorte obbligatorie;
-
-b.
-
-il momento in cui deve essere costituita la scorta obbligatoria;
-
-c.
-
-la cessazione dell’obbligo di costituire scorte.
-
-Art. 8
-
-Esecuzione dell’ordinanza e modifica dell’allegato
-
-1 L’UFAE esegue la presente ordinanza.
-
-2
-
-Costituzione di scorte obbligatorie di medicamenti. O
-
-531.215.31
-
-2 Il DEFR può modificare l’allegato dopo aver consultato le cerchie economiche
-
-interessate.
-Art. 9
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza del 6 luglio 19832 concernente la costituzione di scorte obbligatorie di
-medicamenti è abrogata.
-Art. 10
-
-Entrata in vigore
+###### Art. 10 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2017.
 
-2
-
-[RU 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
-
-3
-
-531.215.31
-
-Approvvigionamento economico
-
 Allegato
+
 (art. 1)
 
-Medicamenti che sottostanno all’obbligo di costituire scorte:
-1
+# Medicamenti che sottostanno all’obbligo di costituire scorte:
 
-Antinfettivi
+## 1 Antinfettivi
 
-Codice ATC3
+| Codice ATC<sup>[^3]2</sup> | Designazione della merce |
+|---|---|
+| A07A | antinfettivi intestinali |
+| J01 | antibiotici per uso sistemico |
+| J02 | antimicotici per uso sistemico |
+| J04A | medicamenti per il trattamento della tubercolosi |
+| J06BA02 | immunoglobuline umane normali, per somministrazione intravascolare |
+| J06BB01 | immunoglobulina anti-D |
+| J06BB02 | immunoglobulina antitetanica |
+| J06BB04 | immunoglobulina antiepatite B |
+| J06BB05 | immunoglobulina antirabica |
 
-Designazione della merce
+| Codice ATCvet<sup>[^4]3</sup> | Designazione della merce |
+|---|---|
+| QA07A | antinfettivi intestinali |
+| QG51 | antinfettivi e antisettici per uso intrauterino |
+| QJ01 | antibatterici per uso sistemico |
+| QJ51 | antibatterici per uso intramammario |
+| QP51 | antiprotozoari |
 
-A07A
-J01
-J02
-J04A
+## 2 Virostatici
 
-antinfettivi intestinali
-antibiotici per uso sistemico
-antimicotici per uso sistemico
-medicamenti per il trattamento della tubercolosi
+| Codice ATC | Designazione della merce |
+|---|---|
+| J05AH | inibitori della neuramidasi |
 
-Codice ATCvet4
+## 3 Analgesici e oppiacei potenti
 
-Designazione della merce
+| Codice ATC | Designazione della merce |
+|---|---|
+| N02AA01 | morfina |
+| N02AA03 | idromorfone |
+| N02AA04 | nicomorfina |
+| N02AA05 | ossicodone |
+| N02AA51 | morfina, combinazioni |
+| N02AA55 | ossicodone, combinazioni |
+| N02AB02 | petidina |
+| N02AB03 | fentanile |
+| N02AB52 | petidina, combinazioni senza psicofarmaci |
+| N02AB72 | petidina, combinazioni con psicofarmaci |
+| N02AC52 | metadone, combinazioni senza psicofarmaci |
+| N02AG01 | morfina e spasmolitici |
+| N02AG03 | petidina e spasmolitici |
+| N02AG04 | idromorfone e spasmolitici |
+| N07BC02 | metadone |
 
-QA07A
-QG51
-QJ01
-QJ51
-QP51
+## 4 Vaccini
 
-antinfettivi intestinali
-antinfettivi e antisettici per uso intrauterino
-antibatterici per uso sistemico
-antibatterici per uso intramammario
-antiprotozoari
+| Codice ATC | Designazione della merce |
+|---|---|
+| J07AG | vaccino contro l’*Haemophilus influenzae* di tipo B |
+| J07AH07 | meningococco C, antigene polisaccaridico purificato, coniugato |
+| J07AH08 | meningococco A, C, Y, W-135, antigene polisaccaridico tetravalente coniugato e purificato |
+| J07AJ | vaccino contro la pertosse |
+| J07AL02 | pneumococco, antigene polisaccaridico purificato, coniugato |
+| J07AM | vaccino contro il tetano |
+| J07BA01 | vaccino contro la meningoencefalite da zecche, a virus intero inattivato |
+| J07BC | vaccino contro l’epatite |
+| J07BD | vaccino contro il morbillo |
+| J07BF | vaccino contro la poliomielite <br>(combinazioni con Di‑Ter-Per o Hib, vedere J07CA) |
+| J07BG | vaccino contro la rabbia |
+| J07BK01 | vaccino contro la varicella, vivo attenuato |
+| J07BM | vaccino contro il virus del papilloma umano |
+| J07CA | vaccini virali e batterici combinati |
 
-2
+## 5 Altri medicamenti della medicina umana
 
-Virostatici
+| Codice ATC | Designazione della merce | Osservazione |
+|---|---|---|
+| C01CA24 | adrenalina | siringhe pronte all’uso |
+| H01BB02 | ossitocina | forme parenterali |
+| V08BA | mezzi di contrasto radiologici contenenti solfato di bario |  |
+| V08DA | mezzi di contrasto per ultrasonologia |  |
 
-Codice ATC
-
-Designazione della merce
-
-J05AH
-
-inibitori della neuramidasi
-
-3
-
-4
-
-4
-
-Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere
-consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre
-for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
-Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary
-medicinal products) può essere consultato in inglese (versione ufficiale) sul sito
-dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo:
-www.whocc.no/ATCvet > ATCvet Index.
-
-Costituzione di scorte obbligatorie di medicamenti. O
-
-3
-
-531.215.31
-
-Analgesici e oppiacei potenti
-
-Codice ATC
-
-Designazione della merce
-
-N02AA01
-N02AA03
-N02AA04
-N02AA05
-N02AA51
-N02AA55
-N02AB02
-N02AB03
-N02AB52
-N02AB72
-N02AC52
-N02AG01
-N02AG03
-N02AG04
-N07BC02
-
-morfina
-idromorfone
-nicomorfina
-ossicodone
-morfina, combinazioni
-ossicodone, combinazioni
-petidina
-fentanile
-petidina, combinazioni senza psicofarmaci
-petidina, combinazioni con psicofarmaci
-metadone, combinazioni senza psicofarmaci
-morfina e spasmolitici
-petidina e spasmolitici
-idromorfone e spasmolitici
-metadone
-
-4
-
-Vaccini
-
-Codice ATC
-
-Designazione della merce
-
-J07AG
-J07AH07
-
-vaccino contro l’Haemophilus influenzae di tipo B
-meningococco C, antigene polisaccaridico purificato,
-coniugato
-meningococco A, C, Y, W-135, antigene polisaccaridico tetravalente coniugato e purificato
-vaccino contro la pertosse
-pneumococchi, antigene polisaccaridico purificato,
-coniugato
-vaccino contro il tetano
-vaccino contro l’epatite
-vaccino contro il morbillo
-vaccino contro la poliomielite (combinazioni con
-Di-Ter-Per o Hib, vedere J07CA)
-vaccino contro la rabbia
-vaccino contro la varicella, vivo attenuato
-vaccino contro il virus del papilloma umano
-vaccini virali e batterici combinati
-
-J07AH08
-J07AJ
-J07AL02
-J07AM
-J07BC
-J07BD
-J07BF
-J07BG
-J07BK01
-J07BM
-J07CA
-
-5
-
-531.215.31
-
-6
-
-Approvvigionamento economico
+[^1]: RS 531
+[^2]: [RU 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
+[^3]: 2 Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
+[^4]: 3 Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no/ATCvet > ATCvet Index.
