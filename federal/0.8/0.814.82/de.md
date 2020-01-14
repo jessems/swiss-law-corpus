@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2019-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20191105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20191105-de-pdf-a.pdf"
+version: "2020-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 20162
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 5. November 2019)
+(Stand am 15. Januar 2020)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -2296,7 +2296,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 2. August 20199
+Geltungsbereich am 15. Januar 20209
 Vertragsstaaten
 
 Ratifikation
@@ -2306,6 +2306,7 @@ Inkrafttreten
 
 Afghanistan
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien*
 Armenien*
 Benin
@@ -2320,6 +2321,7 @@ China
 Hongkong
 Macau
 Costa Rica
+Côte d’Ivoire
 Dänemark a
 Deutschland*
 Dominikanische Republik
@@ -2341,12 +2343,11 @@ Honduras
 Indien*
 Indonesien
 Iran*
-Irland
-Island
 
 2. Mai
 2017 B
 23. September 2016 B
+24. Dezember 2019 B
 25. September 2017
 13. Dezember 2017
 7. November 2016
@@ -2372,6 +2373,8 @@ Island
 2016
 19. Januar
 2017
+1. Oktober
+2019
 18. Mai
 2017
 15. September 2017
@@ -2407,15 +2410,13 @@ Island
 22. September 2017
 16. Juni
 2017
-18. März
-2019
-3. Mai
-2018 B
 
 16. August
 2017
 16. August
 2017
+23. März
+2020
 24. Dezember 2017
 13. März
 2018
@@ -2441,6 +2442,7 @@ Island
 2017
 16. August
 2017
+30. Dezember 2019
 16. August
 2017
 14. Dezember 2017
@@ -2476,16 +2478,12 @@ Island
 16. September 2018
 21. Dezember 2017
 14. September 2017
-16. Juni
-2019
-1. August
-2018
 
 9
 
-AS 2017 3917 5133, 2018 1353 3439, 2019 967 2557.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3917 5133, 2018 1353 3439, 2019 967 2557 und 2020 347.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2500,11 +2498,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Irland
+Island
 Jamaika*
 Japan
 Jordanien
 Kanada*
 Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
@@ -2539,13 +2543,11 @@ Panama
 Paraguay
 Peru*
 Portugal
-Ruanda
-Rumänien
-Sambia
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien
 
+18. März
+2019
+3. Mai
+2018 B
 19. Juli
 2017
 2. Februar
@@ -2555,6 +2557,13 @@ Saudi-Arabien
 2017
 28. Juli
 2017 B
+26. August
+2019
+23. Juli
+2019
+6. August
+2019
+22. November 2019
 25. September 2017
 30. Januar
 2018 B
@@ -2612,18 +2621,11 @@ Saudi-Arabien
 2016
 28. August
 2018 B
-29. Juni
-2017 B
-18. Mai
-2017
-11. März
-2016
-24. September 2015
-30. August
-2018 B
-27. Februar
-2019 B
 
+16. Juni
+2019
+1. August
+2018
 17. Oktober
 2017
 16. August
@@ -2634,6 +2636,12 @@ Saudi-Arabien
 2017
 26. Oktober
 2017
+24. November 2019
+21. Oktober
+2019
+4. November 2019
+20. Februar
+2020
 24. Dezember 2017
 30. April
 2018
@@ -2689,16 +2697,6 @@ Saudi-Arabien
 16. August
 2017
 26. November 2018
-27. September 2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
-28. November 2018
-28. Mai
-2019
 
 48
 
@@ -2713,6 +2711,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Sambia
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -2741,6 +2745,17 @@ Vereinigtes Königreich
 Vereinigte Staaten*
 Vietnam
 
+29. Juni
+2017 B
+18. Mai
+2017
+11. März
+2016
+24. September 2015
+30. August
+2018 B
+27. Februar
+2019 B
 18. Mai
 2017
 25. Mai
@@ -2791,6 +2806,16 @@ Vietnam
 23. Juni
 2017
 
+27. September 2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
+28. November 2018
+28. Mai
+2019
 16. August
 2017
 16. August
