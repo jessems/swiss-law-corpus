@@ -4,537 +4,261 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale"
 lang: "it"
-version: "2017-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20171211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20171211-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20200115/it/xml/fedlex-data-admin-ch-eli-cc-2015-544-20200115-it-xml-1.xml"
+format: "akn"
 ---
 
 531.215.32
-Ordinanza
-sul centro di notifica per i medicamenti a uso umano
-d’importanza vitale
-del 12 agosto 2015 (Stato 11 dicembre 2017)
+
+Ordinanza<br>sul centro di notifica per i medicamenti a uso umano d’importanza vitale
+
+del 12 agosto 2015 (Stato 15 gennaio 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 57 capoverso 1 della legge del 17 giugno 20161
-sull’approvvigionamento del Paese,2
+
+visto l’articolo 57 capoverso 1 della legge del 17 giugno 2016[^1] sull’approvvigionamento del Paese,[^2]
+
 ordina:
 
-Art. 1
+###### Art. 1 Principi
 
-Principi
+<sup>1</sup> Per garantire l’approvvigionamento del Paese con medicamenti a uso umano d’importanza vitale il settore specializzato Agenti terapeutici[^3] dell’organizzazione dell’approvvigionamento economico del Paese gestisce un centro di notifica.
 
-1 Per
+<sup>2</sup>
 
-garantire l’approvvigionamento del Paese con medicamenti a uso umano
-d’importanza vitale il settore specializzato Agenti terapeutici3 dell’organizzazione
-dell’approvvigionamento economico del Paese gestisce un centro di notifica.
-2 Sono
+Sono considerati d’importanza vitale i medicamenti a uso umano omologati dall’Istituto svizzero per gli agenti terapeutici:
 
-considerati d’importanza vitale i medicamenti a uso umano omologati
-dall’Istituto svizzero per gli agenti terapeutici:
-a.
+- a. non sostituibili o sostituibili solo in parte; e
+- b. la cui carenza per un lungo periodo avrebbe gravi conseguenze sanitarie.
 
-non sostituibili o sostituibili solo in parte; e
+<sup>3</sup> Il centro di notifica collabora con le autorità sanitarie della Confederazione e dei Cantoni.
 
-b.
+###### Art. 2 Compiti del centro di notifica
 
-la cui carenza per un lungo periodo avrebbe gravi conseguenze sanitarie.
+<sup>1</sup>
 
-3 Il centro di notifica collabora con le autorità sanitarie della Confederazione e dei
+Il centro di notifica svolge i seguenti compiti:
 
-Cantoni.
-Art. 2
+- a. gestisce un sistema di trattamento dei dati concernenti le difficoltà di approvvigionamento e le interruzioni di forniture di medicamenti a uso umano d’importanza vitale oggetto di notifica;
+- b. riceve ed elabora le notifiche delle persone soggette all’obbligo di notifica;
+- c. analizza i dati notificati e riferisce periodicamente al Consiglio federale;
+- d.
+  informa le autorità sanitarie dei Cantoni e della Confederazione nonché i seguenti fornitori di prestazioni di cui all’articolo 35 capoverso 2 della legge federale del 18 marzo 1994<sup>[^4]</sup> sull’assicurazione malattie:
+  - 1. i medici,
+  - 2. i farmacisti,
+  - 3. le levatrici,
+  - 4. le persone dispensanti cure previa prescrizione o indicazione medica e le organizzazioni che le occupano,
+  - 5. gli ospedali,
+  - 6. le case per partorienti,
+  - 7. le case di cura,
+  - 8. gli istituti che dispensano cure ambulatoriali effettuate da medici;
+- e. può valutare le difficoltà di approvvigionamento e le interruzioni delle forniture.
 
-Compiti del centro di notifica
+<sup>2</sup> Il settore specializzato Agenti terapeutici analizza le notifiche pervenute concernenti le difficoltà di approvvigionamento e le interruzioni delle forniture.
 
-1 Il centro di notifica svolge i seguenti compiti:
+<sup>3</sup>
 
-a.
+Coadiuva le autorità sanitarie dei Cantoni e della Confederazione, come pure i fornitori di prestazioni interessati:
 
-gestisce un sistema di trattamento dei dati concernenti le difficoltà di approvvigionamento e le interruzioni di forniture di medicamenti a uso umano
-d’importanza vitale oggetto di notifica;
+- a. informando su principi attivi alternativi e su eventuali possibilità di sostituzione;
+- b.
+  emanando raccomandazioni:
+  - 1. relative alla limitazione d’impiego di medicamenti a uso umano in presenza di determinate indicazioni o per determinate categorie di pazienti,
+  - 2. relative all’introduzione di medicamenti a uso umano non omologati in Svizzera da un Paese in cui vige un controllo degli agenti terapeutici equiparabile a quello svizzero.
 
-b.
+<sup>4</sup> Coadiuva l’Istituto svizzero per gli agenti terapeutici emanando raccomandazioni inerenti all’approvazione delle domande dei titolari di omologazioni relative all’immissione in commercio temporanea di medicamenti a uso umano identici realizzati all’estero.
 
-riceve ed elabora le notifiche delle persone soggette all’obbligo di notifica;
+<sup>5</sup> Ai fini dell’assunzione dei compiti di cui ai capoversi 2–4 può formare comitati di esperti.
 
-c.
+###### Art. 3 Obbligo di notifica
 
-analizza i dati notificati e riferisce periodicamente al Consiglio federale;
+<sup>1</sup> Sono soggetti all’obbligo di notifica i titolari di omologazioni che immettono in commercio medicamenti a uso umano contenenti uno dei principi attivi elencati nell’allegato.
 
-d.
+<sup>2</sup>
 
-informa le autorità sanitarie dei Cantoni e della Confederazione nonché i
-seguenti fornitori di prestazioni di cui all’articolo 35 capoverso 2 della legge
-federale del 18 marzo 19944 sull’assicurazione malattie:
-1. i medici,
+Al centro di notifica vanno notificate:
 
-RU 2015 2895
-1
-RS 531
-2
-Nuovo testo giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
-(RU 2017 3179).
-3
-Nuova espr. giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
-(RU 2017 3179). Di detta mod. é tenuto conto in tutto il presente testo.
-4
-RS 832.10
+- a. le difficoltà di approvvigionamento o le interruzioni delle forniture concernenti un determinato dosaggio di una forma galenica, di durata presumibilmente superiore a 14 giorni;
+- b. le difficoltà di approvvigionamento prevedibili o le interruzioni delle forniture previste concernenti un determinato dosaggio di una forma galenica, di durata superiore a 14 giorni.
 
-1
+<sup>3</sup> All’atto della notifica di una difficoltà di approvvigionamento o di un’interruzione delle forniture occorre anche indicare quando i dosaggi interessati saranno nuovamente disponibili o si presume che potranno essere nuovamente disponibili.
 
-531.215.32
+<sup>4</sup> Non devono essere notificate le difficoltà di approvvigionamento o le interruzioni delle forniture concernenti soltanto le confezioni di una certa grandezza di una determinata forma galenica, sostituibili con confezioni di un’altra grandezza.
 
-Approvvigionamento economico
+<sup>5</sup> Le notifiche vanno effettuate entro cinque giorni lavorativi a decorrere da quando si viene a conoscenza della difficoltà di approvvigionamento o dell’interruzione delle forniture.
 
-2.
-3.
-4.
+<sup>6</sup> I Cantoni, gli ospedali, i medici, i farmacisti o i grossisti che constatano una difficoltà di approvvigionamento o un’interruzione delle forniture possono informarne il centro di notifica. La difficoltà di approvvigionamento o l’interruzione delle forniture deve essere stata precedentemente confermata dal titolare di omologazione interessato.
 
-i farmacisti,
-le levatrici,
-le persone dispensanti cure previa prescrizione o indicazione medica e
-le organizzazioni che le occupano,
-gli ospedali,
-le case per partorienti,
-le case di cura,
-gli istituti che dispensano cure ambulatoriali effettuate da medici;
+###### Art. 4 Contenuto e forma della notifica
 
-5.
-6.
-7.
-8.
-e.
+<sup>1</sup> Le notifiche comprendono tutte le informazioni necessarie per valutare la difficoltà della situazione.
 
-può valutare le difficoltà di approvvigionamento e le interruzioni delle forniture.
+<sup>2</sup>
 
-2 Il settore specializzato Agenti terapeutici analizza le notifiche pervenute concer-
+In particolare vanno notificati:
 
-nenti le difficoltà di approvvigionamento e le interruzioni delle forniture.
-3 Coadiuva le autorità sanitarie dei Cantoni e della Confederazione, come pure i
+- a. il nome e l’indirizzo della persona soggetta all’obbligo di notifica secondo l’articolo 3 capoverso 1 nonché il nome della persona di riferimento;
+- b. il numero di omologazione e il codice di articolo di validità internazionale (*Global Trade Item Number*, GTIN) del medicamento a uso umano;
+- c. la denominazione esatta del medicamento a uso umano, comprendente il principio attivo, la forma galenica, il dosaggio e la grandezza della confezione;
+- d. una descrizione per quanto possibile precisa della situazione, comprendente le cause, le sedi coinvolte in Svizzera e all’estero, la disponibilità di scorte e lo smercio previsto;
+- e. l’indicazione di un’eventuale alternativa equivalente, disponibile in Svizzera o all’estero;
+- f. l’inizio, la durata presumibile e l’entità probabile della difficoltà di approvvigionamento o dell’interruzione delle forniture;
+- g. una descrizione dettagliata delle misure adottate e previste dal titolare di omologazione interessato.
 
-fornitori di prestazioni interessati:
-a.
+<sup>3</sup> Per la notifica si utilizza il modulo messo a disposizione dal centro di notifica.
 
-informando su principi attivi alternativi e su eventuali possibilità di sostituzione;
+###### Art. 5 Accesso al sistema di trattamento dei dati
 
-b.
+Nel quadro della procedura di richiamo hanno accesso al sistema di trattamento dei dati del centro di notifica:
 
-emanando raccomandazioni:
-1. relative alla limitazione d’impiego di medicamenti a uso umano in presenza di determinate indicazioni o per determinate categorie di pazienti,
-2. relative all’introduzione di medicamenti a uso umano non omologati in
-Svizzera da un Paese in cui vige un controllo degli agenti terapeutici
-equiparabile a quello svizzero.
+- a. gli organi del settore specializzato Agenti terapeutici;
+- b. il consulente per la protezione dei dati dell’Ufficio federale per l’approvvigionamento economico del Paese, ai fini dell’adempimento dei suoi compiti di controllo;
+- c. le persone responsabili della gestione e della manutenzione del sistema.
 
-4 Coadiuva l’Istituto svizzero per gli agenti terapeutici emanando raccomandazioni
+###### Art. 6 Trasmissione di dati
 
-inerenti all’approvazione delle domande dei titolari di omologazioni relative
-all’immissione in commercio temporanea di medicamenti a uso umano identici
-realizzati all’estero.
-5 Ai fini dell’assunzione dei compiti di cui ai capoversi 2–4 può formare comitati di
+<sup>1</sup> La trasmissione di dati non è ammessa; sono fatti salvi i capoversi 2 e 3.
 
-esperti.
-Art. 3
+<sup>2</sup> Il centro di notifica può trasmettere dati alle autorità sanitarie dei Cantoni o della Confederazione se queste necessitano di tali dati ai fini dell’adempimento del loro mandato legale.
 
-Obbligo di notifica
+<sup>3</sup> Il centro di notifica può trasmettere dati a terzi se tali dati vengono utilizzati esclusivamente a scopi scientifici.
 
-1 Sono soggetti all’obbligo di notifica i titolari di omologazioni che immettono in
+<sup>4</sup> Il centro di notifica rende anonimi i dati prima di trasmetterli a terzi e assicura che i dati non permettano di risalire a segreti di fabbricazione o segreti d’affari.
 
-commercio medicamenti a uso umano contenenti uno dei principi attivi elencati
-nell’allegato.
-2 Al centro di notifica vanno notificate:
+###### Art. 7 Durata di conservazione dei dati e cancellazione dei dati
 
-2
+I dati registrati nel sistema di trattamento vengono conservati per almeno dieci anni a decorrere dalla loro registrazione. I dati registrati sono cancellati singolarmente al più tardi 15 anni dopo la loro registrazione.
 
-a.
+###### Art. 8 Sicurezza dei dati
 
-le difficoltà di approvvigionamento o le interruzioni delle forniture concernenti un determinato dosaggio di una forma galenica, di durata presumibilmente superiore a 14 giorni;
+<sup>1</sup> Il settore specializzato Agenti terapeutici disciplina in un apposito regolamento le misure organizzative e tecniche necessarie per impedire il trattamento non autorizzato dei dati e per garantire l’aggiornamento automatico del trattamento dei dati.
 
-b.
+<sup>2</sup> Per il resto si applicano l’ordinanza del 14 giugno 1993[^5] relativa alla legge federale sulla protezione dei dati e l’ordinanza del 9 dicembre 2011[^6] sull’informatica nell’Amministrazione federale.
 
-le difficoltà di approvvigionamento prevedibili o le interruzioni delle forniture previste concernenti un determinato dosaggio di una forma galenica, di
-durata superiore a 14 giorni.
-
-Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
-
-531.215.32
-
-3 All’atto della notifica di una difficoltà di approvvigionamento o di un’interruzione
-
-delle forniture occorre anche indicare quando i dosaggi interessati saranno nuovamente disponibili o si presume che potranno essere nuovamente disponibili.
-4 Non devono essere notificate le difficoltà di approvvigionamento o le interruzioni
-
-delle forniture concernenti soltanto le confezioni di una certa grandezza di una
-determinata forma galenica, sostituibili con confezioni di un’altra grandezza.
-5 Le notifiche vanno effettuate entro cinque giorni lavorativi a decorrere da quando
-
-si viene a conoscenza della difficoltà di approvvigionamento o dell’interruzione
-delle forniture.
-6 I Cantoni, gli ospedali, i medici, i farmacisti o i grossisti che constatano una diffi-
-
-coltà di approvvigionamento o un’interruzione delle forniture possono informarne il
-centro di notifica. La difficoltà di approvvigionamento o l’interruzione delle forniture deve essere stata precedentemente confermata dal titolare di omologazione
-interessato.
-Art. 4
-
-Contenuto e forma della notifica
-
-1 Le notifiche comprendono tutte le informazioni necessarie per valutare la difficoltà
-
-della situazione.
-2 In particolare vanno notificati:
-
-a.
-
-il nome e l’indirizzo della persona soggetta all’obbligo di notifica secondo
-l’articolo 3 capoverso 1 nonché il nome della persona di riferimento;
-
-b.
-
-il numero di omologazione e il codice di articolo di validità internazionale
-(Global Trade Item Number, GTIN) del medicamento a uso umano;
-
-c.
-
-la denominazione esatta del medicamento a uso umano, comprendente il
-principio attivo, la forma galenica, il dosaggio e la grandezza della confezione;
-
-d.
-
-una descrizione per quanto possibile precisa della situazione, comprendente
-le cause, le sedi coinvolte in Svizzera e all’estero, la disponibilità di scorte e
-lo smercio previsto;
-
-e.
-
-l’indicazione di un’eventuale alternativa equivalente, disponibile in Svizzera
-o all’estero;
-
-f.
-
-l’inizio, la durata presumibile e l’entità probabile della difficoltà di approvvigionamento o dell’interruzione delle forniture;
-
-g.
-
-una descrizione dettagliata delle misure adottate e previste dal titolare di
-omologazione interessato.
-
-3 Per la notifica si utilizza il modulo messo a disposizione dal centro di notifica.
-
-Art. 5
-
-Accesso al sistema di trattamento dei dati
-
-Nel quadro della procedura di richiamo hanno accesso al sistema di trattamento dei
-dati del centro di notifica:
-a.
-
-gli organi del settore specializzato Agenti terapeutici;
-3
-
-531.215.32
-
-Approvvigionamento economico
-
-b.
-
-il consulente per la protezione dei dati dell’Ufficio federale per l’approvvigionamento economico del Paese, ai fini dell’adempimento dei suoi compiti
-di controllo;
-
-c.
-
-le persone responsabili della gestione e della manutenzione del sistema.
-
-Art. 6
-
-Trasmissione di dati
-
-1 La trasmissione di dati non è ammessa; sono fatti salvi i capoversi 2 e 3.
-2 Il centro di notifica può trasmettere dati alle autorità sanitarie dei Cantoni o della
-
-Confederazione se queste necessitano di tali dati ai fini dell’adempimento del loro
-mandato legale.
-3 Il centro di notifica può trasmettere dati a terzi se tali dati vengono utilizzati esclu-
-
-sivamente a scopi scientifici.
-4 Il centro di notifica rende anonimi i dati prima di trasmetterli a terzi e assicura che
-
-i dati non permettano di risalire a segreti di fabbricazione o segreti d’affari.
-Art. 7
-
-Durata di conservazione dei dati e cancellazione dei dati
-
-I dati registrati nel sistema di trattamento vengono conservati per almeno dieci anni
-a decorrere dalla loro registrazione. I dati registrati sono cancellati singolarmente al
-più tardi 15 anni dopo la loro registrazione.
-Art. 8
-
-Sicurezza dei dati
-
-1 Il settore specializzato Agenti terapeutici disciplina in un apposito regolamento le
-
-misure organizzative e tecniche necessarie per impedire il trattamento non autorizzato dei dati e per garantire l’aggiornamento automatico del trattamento dei dati.
-2 Per il resto si applicano l’ordinanza del 14 giugno 19935 relativa alla legge federale
-
-sulla protezione dei dati e l’ordinanza del 9 dicembre 20116 sull’informatica
-nell’Amministrazione federale.
-Art. 9
-
-Finanziamento
+###### Art. 9 Finanziamento
 
 Il centro di notifica è finanziato dalla Confederazione.
-Art. 10
 
-Esecuzione
+###### Art. 10 Esecuzione
 
-1 L’esecuzione della presente ordinanza spetta al settore specializzato Agenti tera-
+<sup>1</sup> L’esecuzione della presente ordinanza spetta al settore specializzato Agenti terapeutici.
 
-peutici.
-2 Il Servizio sanitario coordinato gestisce il sistema di trattamento dei dati e provve-
+<sup>2</sup> Il Servizio sanitario coordinato gestisce il sistema di trattamento dei dati e provvede alla sua manutenzione. Il sistema di trattamento dei dati fa parte del Sistema d’informazione e d’impiego del Servizio sanitario coordinato. Il settore specializzato Agenti terapeutici emana un regolamento per il trattamento dei dati nonché direttive concernenti la vigilanza sul sistema di trattamento dei dati.
 
-de alla sua manutenzione. Il sistema di trattamento dei dati fa parte del Sistema
-d’informazione e d’impiego del Servizio sanitario coordinato. Il settore specializzato
-
-5
-6
-
-4
-
-RS 235.11
-RS 172.010.58
-
-Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
-
-531.215.32
-
-Agenti terapeutici emana un regolamento per il trattamento dei dati nonché direttive
-concernenti la vigilanza sul sistema di trattamento dei dati.
-Art. 11
-
-Modifica dell’allegato
+###### Art. 11 Modifica dell’allegato
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca può modificare l’allegato previa consultazione dei Cantoni, delle cerchie economiche interessate e delle organizzazioni del settore sanitario.
-Art. 12
 
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2015.
 
-5
+Allegato
 
-531.215.32
-
-Approvvigionamento economico
-
-Allegato7
 (art. 3 cpv. 1)
 
-Lista dei principi attivi
-Codice ATC8
+# Lista dei principi attivi
 
-Principio attivo
+| Codice ATC<sup>[^7]2</sup> | Principio attivo | Osservazioni |
+|---|---|---|
+| A07A | antinfettivi intestinali |  |
+| A09AA02 | polienzimi (lipasi, proteasi, ecc.) |  |
+| A10A | insuline e analoghi |  |
+| A12CC02 | magnesio solfato | forma parenterale |
+| B02BD | fattori della coagulazione del sangue |  |
+| B02AA02 | acido tranexamico | forma parenterale |
+| C01CA02 | isoprenalina |  |
+| C01CA24 | adrenalina |  |
+| C07AB02 | metoprololo | forma parenterale |
+| C07AG01 | labetalolo |  |
+| G02AD05 | sulprostone |  |
+| H01AA02 | tetracosactide |  |
+| H01BA02 | desmopressina | forma parenterale |
+| H01BB02 | ossitocina | forma parenterale |
+| H01BB03 | carbetocina |  |
+| J01 | antibiotici per uso sistemico | senza J01Z |
+| J02 | antimicotici per uso sistemico |  |
+| J04A | medicamenti per il trattamento della tubercolosi |  |
+| J05AB06 | ganciclovir |  |
+| J05AB14 | valganciclovir |  |
+| J05AD01 | foscarnet |  |
+| J05AH02 | oseltamivir |  |
+| J06BA01 | immunoglobuline umane <br>normali per somministrazione extravascolare |  |
+| J06BA02 | immunoglobuline umane <br>normali per somministrazione intravascolare |  |
+| J06BB01 | immunoglobulina anti-D |  |
+| J06BB02 | immunoglobulina antitetanica |  |
+| J06BB03 | immunoglobulina <br>antivaricella/zoster |  |
+| J06BB04 | immunoglobulina antiepatite B |  |
+| J06BB05 | immunoglobulina antirabica |  |
 
-A07A
-A12CC02
-B02BD
-C01CA02
-C01CA24
-C07AB02
-C07AG01
-C08CA05
-H01AA02
-H01BB02
-H01BB03
-J01
-J02
-J04A
-J05AB06
-J05AB14
-J05AD01
-J05AH02
-J06BB04
-J07
-L01AA02
-L01AA03
-L01AX04
-L01BA01
-L01BB02
-L01BB03
-L01BB05
-L01BC01
-L01BC05
-L01DB01
-L01DB03
-L01DB07
-L01DC01
-L01XA01
-L01XA02
-L01XX01
-L01XX19
-L04AA04
-L04AA13
-L04AC02
-L04AB06
-L04AX01
+| Codice ATC | Principio attivo | Osservazioni |
+|---|---|---|
+| J07 | vaccinivaccini |  |
+| L01AA02 | clorambucile |  |
+| L01AA03 | melfalan |  |
+| L01AX04 | decarbazina |  |
+| L01BA01 | metotressato |  |
+| L01BB02 | mercaptopurina |  |
+| L01BB03 | tioguanina |  |
+| L01BB05 | fludarabina |  |
+| L01BC01 | citarabina |  |
+| L01BC05 | gemcitabina |  |
+| L01DB01 | doxorubicina |  |
+| L01DB03 | epirubicina |  |
+| L01DB07 | mitoxantrone |  |
+| L01DC01 | bleomicina |  |
+| L01XA01 | cisplatino |  |
+| L01XA02 | carboplatino |  |
+| L01XX01 | amsacrina |  |
+| L01XX19 | irinotecan |  |
+| L04AA04 | immunoglobulina antimonocitaria (coniglio) |  |
+| L04AA13 | leflunomide |  |
+| L04AC02 | basiliximab |  |
+| L04AB06 | golimumab |  |
+| L04AX01 | azatioprina | forma perorale |
+| M03AB01 | suxamethonium |  |
+| M03AC09 | rocuronio |  |
+| M03CA01 | dantrolene |  |
+| N01AB07 | desflurano |  |
+| N01AF03 | thiopental |  |
+| N01AH | anestetici oppioidi | forma parenterale |
+| N01AX03 | ketamina |  |
+| N01AX10 | propofol |  |
+| N01BB02 | lidocaina | forma parenterale |
+| N01BB03 | mepivacaina |  |
+| N01BB04 | prilocaina |  |
+| N02AA01 | morfina |  |
+| N02AA03 | idromorfone |  |
+| N02AA05 | ossicodone |  |
+| N02AA55 | ossicodone e naloxone |  |
+| N02AB02 | petidina |  |
+| N02AB03 | fentanile |  |
+| N03AX18 | lacosamide |  |
+| N05BA01 | diazepam | forma parenterale e gocce |
+| N05BA06 | lorazepam | forma parenterale |
+| N07BC02 | metadone |  |
+| R03CC02 | salbutamolo | forma parenterale |
+| R03CC05 | exoprenalina |  |
+| S01AD03 | aciclovir | pomata oftalmica |
+| S01JA01 | fluorescina | collirio |
+| V03AB14 | protamina |  |
+| V03AB35 | sugammadex |  |
+| V03AF03 | calcio folinato/acido folinico |  |
+| V03AE02 | sevelamer |  |
+| V03AE03 | lantanio carbonato |  |
+| V03AE05 | ossidrossido sucroferrico |  |
+| V03AE07 | calcio acetato |  |
+| V08AA | mezzi di contrasto radiologici, idrosolubili, nefrotropici, ad alta osmolarità |  |
+| V08AB | mezzi di contrasto radiologici, idrosolubili, nefrotropici, a bassa osmolarità |  |
+| V08BA | mezzi di contrasto radiologici <br>contenenti solfato di bario |  |
+| V08CA | mezzi di contrasto paramagnetici |  |
+| V08DA | mezzi di contrasto per ultrasonologia |  |
 
-antinfettivi intestinali
-magnesio solfato
-fattori della coagulazione del sangue
-isoprenalina
-adrenalina
-metoprololo
-labetalolo
-nifedipina
-tetracosactide
-ossitocina
-carbetocina
-antibiotici per uso sistemico
-antimicotici per uso sistemico
-medicamenti per il trattamento della tubercolosi
-ganciclovir
-valganciclovir
-foscarnet
-oseltamivir
-immunoglobulina antiepatite B
-tutti i principi attivi contenuti nei vaccini
-clorambucile
-melfalan
-decarbazina
-metotressato
-mercaptopurina
-tioguanina
-fludarabina
-citarabina
-gemcitabina
-doxorubicina
-epirubicina
-mitoxantrone
-bleomicina
-cisplatino
-carboplatino
-amsacrina
-irinotecan
-Immunoglobulina antimonocitaria (coniglio)
-leflunomide
-basiliximab
-golimumab
-azatioprina
-
-7
-8
-
-6
-
-Osservazioni
-
-forma parenterale
-
-forma galenica parenterale
-
-forma galenica parenterale
-senza J01Z
-
-forma perorale
-
-Nuovo testo giusta il n. I dell’O del DEFR del 13 nov. 2017, in vigore dall'11 dic. 2017
-(RU 2017 6661).
-Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical
-Classification System») può essere consultato nella versione ufficiale inglese sul sito Internet del Collaborating Centre for Drug Statistics Methodology dell’Organizzazione
-mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici.
-
-Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
-
-Codice ATC
-
-Principio attivo
-
-M03AB01
-M03AC04
-M03AC09
-M03CA01
-N01AB07
-N01AF03
-N01AH
-N01AX03
-N01AX10
-N01BB02
-N01BB03
-N01BB04
-N02AA01
-N02AA03
-N02AA04
-N02AA05
-N02AA55
-N02AB02
-N02AB03
-N07BC02
-N03AX18
-N05BA01
-
-suxamethonium
-atracurio
-rocuronio
-dantrolene
-desflurano
-tiopentale
-fentanile e derivati
-ketamina
-propofol
-lidocaina
-mepivacaina
-prilocaina
-morfina
-idromorfone
-nicomorfina
-ossicodone
-ossicodone e naloxone
-petidina
-fentanile
-metadone
-lacosamide
-diazepam
-
-N05BA06
-R03CC02
-R03CC05
-S01AD03
-S01JA01
-V03AB14
-V03AB35
-V03AF03
-V08AB05
-V08CA02
-
-lorazepam
-salbutamolo
-exoprenalina
-aciclovir
-fluorescina
-protamina
-sugammadex
-calcio folinato/acido folinico
-iopromide
-acido gadoterico
-
-531.215.32
-
-Osservazioni
-
-forma parenterale
-forma parenterale
-
-forma galenica parenterale
-e gocce
-forma galenica parenterale
-forma galenica parenterale
-pomata oftalmica
-collirio
-
-7
-
-531.215.32
-
-8
-
-Approvvigionamento economico
+[^1]: RS 531
+[^2]: Nuovo testo giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179).
+[^3]: Nuova espr. giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179). Di detta mod. é tenuto conto in tutto il presente testo.
+[^4]: RS 832.10
+[^5]: RS 235.11
+[^6]: RS 172.010.58
+[^7]: 2 Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical Classification System») può essere consultato nella versione ufficiale inglese sul sito Internet del «Collaborating Centre for Drug Statistics Methodology» dell’Organizzazione mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici.
