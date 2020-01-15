@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200101-de-pdf-a.pdf"
+version: "2020-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 1. Januar 2020)
+vom 18. Dezember 2017 (Stand am 16. Januar 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -30,6 +30,7 @@ Zweck und Gegenstand
 1 Diese Verordnung soll die Verschleppung der Afrikanischen Schweinepest verhin-
 
 dern.4
+
 2 Sie regelt die Einfuhr der folgenden Tiere und Tierprodukte aus Mitgliedstaaten
 
 der Europäischen Union (EU), Island und Norwegen:5
@@ -75,11 +76,10 @@ SR 817.190
 
 Landwirtschaftliche Produktion
 
-3 Sie
-
-regelt die Durchfuhr von freilebenden Wildschweinen sowie die Ausfuhr
+3 Sie regelt die Durchfuhr von freilebenden Wildschweinen sowie die Ausfuhr
 solcher Tiere in Mitgliedstaaten der Europäischen Union, nach Island und nach
 Norwegen.7
+
 Verbot der Einfuhr
 
 Art. 28
@@ -120,12 +120,12 @@ Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni
 (AS 2018 2327).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
-Fassung gemäss Ziff. I der V des BLV vom 30. Dez. 2019, in Kraft seit 1. Jan. 2020
-(AS 2019 5067).
+Fassung gemäss Ziff. I der V des BLV vom 14. Jan. 2020, in Kraft seit 16. Jan. 2020
+(AS 2020 149).
 Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit
 tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest
 in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
-2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/2169, ABl. L 328 vom 18.12.2019, S. 97.
+2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/15, ABl. L 6 vom 10.1.2020, S. 114.
 Richtlinie 2002/60/EG des Rates vom 27. Juni 2002 zur Festlegung von besonderen
 Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Änderungen
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
@@ -255,8 +255,8 @@ vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen
 zur Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/2169, ABl. L 328
-vom 18.12.2019, S. 97.
+durch Durchführungsbeschluss (EU) 2020/15, ABl. L 6 vom
+10.1.2020, S. 114.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -287,8 +287,8 @@ Griechenland
 24
 
 Fassung gemäss Ziff. II der V des BLV vom 27. Aug. 2019 (AS 2019 2665). Bereinigt
-gemäss Ziff. II der V des BLV vom 30. Dez. 2019, in Kraft seit 1. Jan. 2020
-(AS 2019 5067).
+gemäss Ziff. II der V des BLV vom 14. Jan. 2020, in Kraft seit 16. Jan. 2020
+(AS 2020 149).
 
 5
 
