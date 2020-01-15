@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200101-fr-pdf-a.pdf"
+version: "2020-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200116-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 1er janvier 2020)
+du 18 décembre 2017 (Etat le 16 janvier 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -77,13 +77,15 @@ Production agricole
 3 Elle règle le transit de sangliers vivant dans la nature ainsi que l’exportation vers
 
 les États membres de l’UE, la Norvège et l’Islande.7
-Interdiction d’importer
 
 Art. 28
+
+Interdiction d’importer
 
 1 Il est interdit d’importer les animaux et produits animaux visés à l’art. 1, al. 2, en
 
 provenance des zones ci-après des États membres concernés:
+
 a.9 zones réglementées dans la décision d’exécution 2014/709/UE10 considérées
 à risque élevé par rapport à l’introduction de la peste porcine africaine;
 b.
@@ -94,6 +96,7 @@ base de la directive 2002/60/CE11.
 2 Il est interdit d’importer des sangliers vivants en provenance de l’entier du terri-
 
 toire des États membres de l’UE, de Norvège et d’Islande.12
+
 Art. 313
 
 États membres et zones concernés
@@ -128,13 +131,13 @@ Introduit par le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis l
 (RO 2018 2327).
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le
 19 oct. 2018 (RO 2018 3455).
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 30 déc. 2019, en vigueur depuis le
-1er janv. 2020 (RO 2019 5067).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 14 janv. 2020, en vigueur depuis le
+16 janv. 2020 (RO 2020 149).
 Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant
 des mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États
 membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
-p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2019/2169, JO L 328
-du 18.12.2019, p. 97.
+p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2020/15, JO L 6
+du 10.1.2020, p. 114.
 Directive 2002/60/CE du Conseil du 27 juin 2002 établissant des dispositions spécifiques
 pour la lutte contre la peste porcine africaine et modifiant la directive 92/119/CEE, en ce
 qui concerne la maladie de Teschen et la peste porcine africaine, JO L 192 du 20.7.2002,
@@ -247,7 +250,7 @@ Décision d’exécution 2014/709/UE de la Commission du
 la peste porcine africaine dans certains États membres et abrogeant
 la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
 p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2019/2169, JO L 328 du 18.12.2019, p. 97
+(UE) 2020/15, JO L 6 du 10. 1.2020, p. 114
 
 L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction
 du virus de la peste porcine africaine:
@@ -283,8 +286,8 @@ Hongrie
 4
 
 Nouvelle teneur selon le ch. II de l’O de l’OSAV du 27 août 2019 (RO 2019 2665). Mise
-à jour par le ch. II de l’O de l’OSAV du 30 déc. 2019, en vigueur depuis le 1er janv. 2020
-(RO 2019 5067).
+à jour par le ch. II de l’O de l’OSAV du 14 janv. 2020, en vigueur depuis le 16 janv. 2020
+(RO 2020 149).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
