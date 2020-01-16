@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/115337/it"
+version: "2020-01-17"
+source: "https://www.lexfind.ch/tolv/182298/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -2071,6 +2071,7 @@ Capo guardie caccia e pesca
 Collaboratore/trice tecnico/a
 Capo circondario guarda caccia e pesca
 Guarda caccia e pesca
+Segretario/a II
 DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA MOBILITÀ
 Direttore/trice Divisione dello sviluppo territoriale e della mobilità
 Aggiunto/a al/alla direttore/trice II
@@ -2143,6 +2144,7 @@ FD
 9
 6
 5
+4
 
 FD *
 
@@ -2166,6 +2168,7 @@ FD
 3
 
 173.310
+
 Sezione dello sviluppo territoriale
 Ufficio del piano direttore
 Ufficio della pianificazione locale
@@ -2239,7 +2242,6 @@ Capo area II
 Capo ufficio III
 Capo ufficio V
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
 FD
 FD
@@ -2317,11 +2319,11 @@ FD
 12
 10
 10
-9
 
 15
 
 173.310
+Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
@@ -2393,10 +2395,10 @@ Ufficio di statistica
 Capo ufficio II
 Responsabile di settore
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
 16
 
+9
 9
 7
 6
@@ -2479,9 +2481,9 @@ FD
 13
 11
 10
-9
 
 173.310
+Collaboratore/trice scientifico/a II
 Bibliotecario/a I
 Segretario/a II
 Ufficio dell’energia
@@ -2554,8 +2556,8 @@ Ufficio degli stipendi e delle assicurazioni
 Ufficio dello sviluppo manageriale
 Ufficio del medico del personale
 Medico del personale responsabile
-Medico del personale
 
+9
 6
 4
 FD
@@ -2625,11 +2627,11 @@ FD
 FD
 
 16
-16
 
 17
 
 173.310
+Medico del personale
 Capo sezione I
 Capo area IV
 Capo ufficio III
@@ -2704,7 +2706,6 @@ Commissario (Divisione contribuzioni)
 Aggiunto/a capo ufficio I
 Perito/a fiscale
 Giurista I
-Capo esattori
 
 18
 
@@ -2712,6 +2713,7 @@ FD
 FD
 FD
 
+16
 15
 12
 12
@@ -2781,9 +2783,9 @@ FD
 11
 11
 10
-10
 
 173.310
+Capo esattori
 Relationship manager I
 Relationship manager II
 Giurista II
@@ -2854,8 +2856,8 @@ Collaboratore/trice tecnico/a
 Capo azienda
 Collaboratore/trice tecnico-amministrativo/a
 Segretario/a I
-Tecnico/a agricolo/a
 
+10
 10
 9
 9
@@ -2935,11 +2937,11 @@ FD
 7
 7
 5
-4
 
 19
 
 173.310
+Tecnico/a agricolo/a
 Segretario/a II
 Operaio/a specialista
 Operaio/a
@@ -3000,6 +3002,7 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+4
 4
 3
 2
@@ -3079,7 +3082,6 @@ Ispettore/trice giurista I
 Vice-cancelliere/a I
 Ispettore/trice giurista II
 Vice-cancelliere/a II
-Relationship manager III
 
 20
 
@@ -3093,14 +3095,15 @@ FD
 11
 10
 10
-7
 
 173.310
+Relationship manager III
 Bibliotecario/a I
 Segretario/a delle camere
 Capo servizio III
 Segretario/a II
 
+7
 6
 6
 6
@@ -3215,7 +3218,6 @@ Art. 3
 Riservata la norma dell’art. 2, il regolamento concernente le funzioni e le classificazioni dei
 dipendenti dello Stato del 24 febbraio 2016 è abrogato.
 Entrata in vigore
-
 21
 
 173.310
@@ -3225,6 +3227,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441.
+142, 317, 386, 398 e 441; BU 2020, 16.
 
 22
