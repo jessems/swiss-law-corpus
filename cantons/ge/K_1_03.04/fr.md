@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département chargé de la santé"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/178800/fr"
+version: "2020-01-18"
+source: "https://www.lexfind.ch/tolv/190678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ K 1 03.04
 
 Tableau historique
 du 22 août 2006
-(Entrée en vigueur : 1 er septembre 2006)
+(Entrée en vigueur : 1er septembre 2006)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 4, alinéa 6, de la loi sur la santé, du 7 avril 2006, (16)
@@ -51,8 +51,9 @@ b) autorisation d'exploiter une institution de santé (y compris l’inspection)
 200 fr.(24)
 
 c) procréation médicalement assistée :
-1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la
-cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée (ci-après : le règlement)
+1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou
+de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée
+(ci-après : le règlement)
 
 400 fr.
 
@@ -66,8 +67,7 @@ cession de sperme, au sens de l'article 3 du règlement d'application de la loi 
 
 d) autorisations diverses en fonction du temps consacré
 
-100 à
-1 500 fr.
+100 à 1 500 fr.
 
 e) dépôt de dossiers de patients auprès du médecin cantonal :
 1° dossiers en ordre
@@ -78,8 +78,8 @@ e) dépôt de dossiers de patients auprès du médecin cantonal :
 
 5 000 fr.
 
-Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et contre
-remboursement selon le tarif postal effectif.(1)
+Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et
+contre remboursement selon le tarif postal effectif.(1)
 f) inspections de tout lieu de pratique :
 par heure d'inspection et par inspecteur
 
@@ -101,11 +101,9 @@ i) pièces délivrées en vertu des dispositions légales tant fédérales que c
 150 fr.
 
 j) attestation d'inscription (pratique complémentaire, technicien-dentiste)
-
-400 fr.(4)
-
 k) carnet à souches d'ordonnances pour stupéfiants (par série de 5 pièces à la fois), le carnet
 
+400 fr.(4)
 25 fr.(5)
 
 l) émoluments divers :
@@ -137,7 +135,6 @@ l) émoluments divers :
 
 m) autorisation de pratiquer des expériences sur animaux vivants, y compris les renouvellements et les prolongations :
 facturation en fonction du temps consacré à la prestation selon le barême suivant :
-
 1° intervention d'un vétérinaire
 
 160 fr.
@@ -155,6 +152,10 @@ n) événements de divertissement de grande affluence :
 2° par heure d’intervention lors de mesures non déployées
 
 150 fr.(14)
+
+o) examen d’une requête et autorisation d’acquisition, de mise en service et d’utilisation d’un équipement médico-technique lourd
+
+1 800 fr. (25)
 
 Art. 2 (24) Service du pharmacien cantonal
 Le département chargé de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
@@ -372,11 +373,11 @@ carte)
 
 2005
 8° intervention du service et enquête en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la protection des
+animaux, du 16 décembre 2005, au-delà de 2 heures d'intervention, taxation selon le barème horaire (lettre g)
+9° inspection en lien avec la législation sur la protection des animaux selon le barème horaire (lettre g)
 
 220 fr.
 
-animaux, du 16 décembre 2005, au-delà de 2 heures d'intervention, taxation selon le barème horaire (lettre g)
-9° inspection en lien avec la législation sur la protection des animaux selon le barème horaire (lettre g)
 10° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de certificat
 
 11° carnet d'attestation de réussite concernant la formation théorique et pratique pour les chiens
@@ -505,11 +506,11 @@ a) examen des protocoles sans financement externe :
 
 5° travaux de bachelor/master
 6° travaux spéciaux
+b) examen des protocoles avec financement partiel :
 
 100 à 500 fr.
 200 fr. par heure
 
-b) examen des protocoles avec financement partiel :
 1° procédures ordinaires
 
 1 200 à 3 500 fr.
@@ -603,21 +604,6 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 11. n. : 3A
 12. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
-13. n.t. : 3A/1
-14. n. : 1/n
-15. n.t. : 1/a 2°, 2/1a 2°
-16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
-17. n. : (d. : 2/1h-m >> 2/1i-n) 2/1h
-18. n.t. : 3/1f 15°
-19. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
-20. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
-21. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
-22. n.t. : 3A
-23. n.t. : 3A/1d
-24. n.t. : 1/a, 1/b, 2
 
 13.12.2006
 27.06.2007
@@ -653,22 +639,42 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 01.01.2014
 15.02.2014
 
+13. n.t. : 3A/1
+14. n. : 1/n
+
 22.04.2015
 28.10.2015
+
+29.04.2015
+01.01.2016
+
+15. n.t. : 1/a 2°, 2/1a 2°
+16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
+
 16.03.2016
 18.05.2016
+
+23.03.2016
+25.05.2016
+
+17. n. : (d. : 2/1h-m >> 2/1i-n) 2/1h
+18. n.t. : 3/1f 15°
+19. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
+
 24.08.2016
 14.12.2016
 04.09.2018
 
-29.04.2015
-01.01.2016
-23.03.2016
-25.05.2016
 31.08.2016
 21.12.2016
 04.09.2018
 
+20. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
+21. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
+
 14.05.2019
 
 14.05.2019
@@ -676,6 +682,10 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 03.09.2019
 
 03.09.2019
+
+22. n.t. : 3A
+23. n.t. : 3A/1d
+24. n.t. : 1/a, 1/b, 2
 
 25.09.2019
 16.10.2019
@@ -684,5 +694,11 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 02.10.2019
 23.10.2019
 01.01.2020
+
+25. n. : 1/o
+
+15.01.2020
+
+18.01.2020
 
 Modifications :
