@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2019-08-28"
-source: "https://www.lexfind.ch/tolv/179790/fr"
+version: "2020-01-18"
+source: "https://www.lexfind.ch/tolv/190201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ A 2 20.01
 
 Tableau historique
 du 10 mars 2010
-(Entrée en vigueur : 1 er juin 2010)
+(Entrée en vigueur : 1er juin 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les commissions officielles, du 18 septembre 2009 (ci-après : la loi),
@@ -95,11 +95,13 @@ mm) la commission cantonale d’éthique de la recherche;
 nn) la commission de contrôle du fonds des épizooties;
 oo) la commission consultative en matière de gestion des chiens;
 pp) la commission cantonale pour la protection des animaux;
-qq) la commission cantonale pour les expériences sur les animaux.
+qq) la commission cantonale pour les expériences sur les animaux;
+rr) la commission cantonale d’évaluation des équipements médico-techniques lourds. (51)
 Art. 5 (44) Département du territoire
 Dépendent du département du territoire :
 a) le conseil du développement durable;
 b) la commission consultative cantonale pour l'aménagement du territoire;
+
 c) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire;
 d) la commission d'urbanisme;
 e) la commission d'architecture;
@@ -109,7 +111,6 @@ h) la commission consultative tripartite chargée d'établir des recommandations
 à la LGZD, à la LGL ou à la LUP;
 i) la commission consultative sur les questions énergétiques;
 j) la commission du standard énergétique;
-
 k) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
 l) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
 m) la commission des monuments, de la nature et des sites;
@@ -185,6 +186,7 @@ alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
+
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
@@ -197,7 +199,6 @@ Le département auquel la commission est rattachée pourvoit aux besoins en mati
 Art. 17 Délégation de tâches
 La commission peut désigner des rapporteurs pour l'instruction de questions particulières et entendre des experts lorsque c’est nécessaire.
 Art. 18 Dates des séances et convocation
-
 1 Les dates des séances sont en règle générale fixées avant la fin de l’année pour l’ensemble de l’année suivante.
 2 Sauf circonstances exceptionnelles, la convocation est envoyée au plus tard 10 jours avant la date qui a été fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des pièces nécessaires.
@@ -261,6 +262,7 @@ La correction d’examens écrits respectivement la participation comme juré à
 Art. 27 Calcul de la durée
 1 Les heures de séance et, cas échéant, les tâches extraordinaires, sont arrêtées à l’heure près suivant la règle d’arrondi à l’unité supérieure ou inférieure selon que l’heure
 commencée dépasse ou non 30 minutes.
+
 2 La première heure de séance entamée compte pour une heure entière.
 Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
@@ -277,7 +279,6 @@ indemnités et les aides financières, du 15 décembre 2005, pour autant que l�
 Chapitre V Information du public
 Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
-
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
 leur réception.
 Art. 32 Chancellerie d’Etat et départements
@@ -318,6 +319,28 @@ Entrée en vigueur
 
 01.06.2010
 
+1. n. : 7/k
+2. n.t. : 3/c
+3. n. : (d. : 24/5 >> 24/6) 24/5;
+a. : 6/k (d. : 6/l-w >> 6/k-v)
+4. n. : 3/y
+5. a. : 4/j, 4/k
+6. n. : 8/t; n.t. : 8/s
+7. a. : 4/v
+8. a. : 4/w
+9. n. : (d. : 24/6 >> 24/7) 24/6
+10. n. : 3/z
+11. n. : 6/w, 6/x, 6/y, 6/z;
+n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1, 6 (note), 6 phr. 1;
+a. : 4/x, 4/y, 4/z, 4/aa
+12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
+a. : 6/a, 6/b, 6/c, 6/d, 6/j
+13. n. : 5/k
+14. a. : 3/h
+15. n. : 8/u; a. : 7/j
+16. n. : 8/v, 24/3d, ( d. : 24/5-7 >> 24/6-8) 24/5
+17. n. : 3/aa, 3/bb
+
 19.05.2010
 09.06.2010
 24.11.2010
@@ -353,134 +376,159 @@ Entrée en vigueur
 12.12.2012
 12.12.2012
 20.03.2013
-26.06.2013
-24.07.2013
-27.11.2013
-04.12.2013
-15.01.2014
-26.02.2014
-05.03.2014
-19.03.2014
-14.01.2015
-01.04.2015
-01.04.2015
-29.04.2015
-13.05.2015
-15.05.2015
-17.06.2015
-28.10.2015
-16.12.2015
-18.05.2016
-29.06.2016
 
 29.08.2012
 01.01.2013
 19.12.2012
 01.01.2013
 27.03.2013
+
+18. n. : 4/kk
+
+26.06.2013
+
 03.07.2013
+
+19. n. : 8/w
+20. n. : 6/za
+
+24.07.2013
+27.11.2013
+
 01.01.2013
 04.12.2013
+
+21. n. : 8/x, (d. : 24/8 >> 24/9) 24/8
+22. n. : 3/cc
+23. n. : 12A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
+
+04.12.2013
+15.01.2014
+26.02.2014
+
 01.01.2014
 22.01.2014
 05.03.2014
+
+24. n.t. : 1/d
+25. n. : (d. : 24/9 >> 24/10) 24/9
+
+05.03.2014
+19.03.2014
+
 12.03.2014
 26.03.2014
+
+26. a. : 6/m
+27. n.t. : 3/e
+
+14.01.2015
+01.04.2015
+
 01.01.2015
 08.04.2015
+
+28. a. : 4/h
+29. n. : 5/o
+
+01.04.2015
+29.04.2015
+
 08.04.2015
 06.05.2015
+
+30. n. : 3/w
+31. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+
+13.05.2015
+15.05.2015
+
 20.05.2015
 15.05.2015
+
+32. n. : 6/v
+33. n. : 4/hh; n.t. : 4/s
+34. n.t. : 1, 3; a. : 2/d, 4/a, 4/e, 4/m, 5/f, 6/b, 6/s
+
+17.06.2015
+28.10.2015
+16.12.2015
+
 24.06.2015
 01.01.2016
 19.12.2015
+
+35. n. : 4/a
+36. n.t. : 24/4;
+a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
+
+18.05.2016
+29.06.2016
+
 25.05.2016
 06.07.2016
 
+37. n. : 4/ii, ( d. : 24/10 >> 24/11) 24/10
+38. n.t. : 3/e
+
 27.07.2016
 27.07.2016
+
+03.08.2016
+03.08.2016
+
+39. n.t. : 3/a
+40. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+
 05.10.2016
 21.02.2017
+
+12.10.2016
+21.02.2017
+
+41. n.t. : 4/u; a. : 4/t, 4/v
+42. n. : (d. : 4/n >> 4/m) 4/n
+
 21.06.2017
 13.12.2017
+
+01.07.2017
+20.12.2017
+
+43. n. : 3/t
+44. n. : 8A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
+45. n. : (d. : 24/11 >> 24/12) 24/11
+46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
+
 14.03.2018
 25.07.2018
 03.10.2018
 17.10.2018
+
+21.03.2018
+01.08.2018
+01.12.2018
+24.10.2018
+
+47. a. : 7/o, 7/p, 7/q ( d. : 7/r-z >> 7/o-w)
+48. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+49. n.t. : 4, 7
+50. n. : 2/g
+
 28.11.2018
 01.12.2018
 08.05.2019
 21.08.2019
 
-03.08.2016
-03.08.2016
-12.10.2016
-21.02.2017
-01.07.2017
-20.12.2017
-21.03.2018
-01.08.2018
-01.12.2018
-24.10.2018
 05.12.2018
 01.12.2018
 11.05.2019
 28.08.2019
 
+51. n. : 4/rr
+
+15.01.2020
+
+18.01.2020
+
 Modifications :
-1. n. : 7/k
-2. n.t. : 3/c
-3. n. : (d. : 24/5 >> 24/6) 24/5;
-a. : 6/k (d. : 6/l-w >> 6/k-v)
-4. n. : 3/y
-5. a. : 4/j, 4/k
-6. n. : 8/t; n.t. : 8/s
-7. a. : 4/v
-8. a. : 4/w
-9. n. : (d. : 24/6 >> 24/7) 24/6
-10. n. : 3/z
-11. n. : 6/w, 6/x, 6/y, 6/z;
-n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1, 6 (note), 6 phr. 1;
-a. : 4/x, 4/y, 4/z, 4/aa
-12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
-a. : 6/a, 6/b, 6/c, 6/d, 6/j
-13. n. : 5/k
-14. a. : 3/h
-15. n. : 8/u; a. : 7/j
-16. n. : 8/v, 24/3d, ( d. : 24/5-7 >> 24/6-8) 24/5
-17. n. : 3/aa, 3/bb
-18. n. : 4/kk
-19. n. : 8/w
-20. n. : 6/za
-21. n. : 8/x, (d. : 24/8 >> 24/9) 24/8
-22. n. : 3/cc
-23. n. : 12A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
-24. n.t. : 1/d
-25. n. : (d. : 24/9 >> 24/10) 24/9
-26. a. : 6/m
-27. n.t. : 3/e
-28. a. : 4/h
-29. n. : 5/o
-30. n. : 3/w
-31. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
-32. n. : 6/v
-33. n. : 4/hh; n.t. : 4/s
-34. n.t. : 1, 3; a. : 2/d, 4/a, 4/e, 4/m, 5/f, 6/b, 6/s
-35. n. : 4/a
-36. n.t. : 24/4;
-a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
-37. n. : 4/ii, ( d. : 24/10 >> 24/11) 24/10
-38. n.t. : 3/e
-39. n.t. : 3/a
-40. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
-41. n.t. : 4/u; a. : 4/t, 4/v
-42. n. : (d. : 4/n >> 4/m) 4/n
-43. n. : 3/t
-44. n. : 8A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
-45. n. : (d. : 24/11 >> 24/12) 24/11
-46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
-47. a. : 7/o, 7/p, 7/q ( d. : 7/r-z >> 7/o-w)
-48. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
-49. n.t. : 4, 7
-50. n. : 2/g
