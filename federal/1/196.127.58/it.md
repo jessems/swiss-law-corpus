@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto della Tunisia (O-Tunisia)"
 lang: "it"
-version: "2019-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20190119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20190119-it-pdf-a.pdf"
+version: "2020-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20200119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20200119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto della Tunisia
 (O-Tunisia)
-del 25 maggio 2016 (Stato 19 gennaio 2019)
+del 25 maggio 2016 (Stato 19 gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -74,21 +74,24 @@ Entrata in vigore e validità
 2 La validità della presente ordinanza è prorogata fino al 18 gennaio 2018.2
 3 La validità della presente ordinanza è prorogata fino al 18 gennaio 2019.3
 4 La validità della presente ordinanza è prorogata fino al 18 gennaio 2020.4
+5 La validità della presente ordinanza è prorogata fino al 18 gennaio 2021.5
 
 2
 3
 4
+5
 
 2
 
 Introdotto dal n. I dell’O del 9 dic. 2016, in vigore il 19 gen. 2017 (RU 2016 4821).
 Introdotto dal n. I dell’O del 20 dic. 2017, in vigore il 19 gen. 2018 (RU 2018 5).
 Introdotto dal n. I dell’O del 19 dic. 2018, in vigore il 19 gen. 2019 (RU 2019 11).
+Introdotto dal n. I dell’O del 13 dic. 2019, in vigore il 19 gen. 2020 (RU 2020 1).
 
 O-Tunisia
 
 196.127.58
-Allegato5
+Allegato6
 (art. 1)
 
 Persone politicamente esposte all’estero e persone a loro vicine i
@@ -155,7 +158,7 @@ di nazionalità tunisina, nato il 13 agosto 1960 a Tunisi,
 figlio di Meherzia GHEDIRA, coniugato con Ghazoua
 BEN ALI
 
-5
+6
 
 Aggiornato dai n. I delle O del DFAE del 21 dic. 2016 (RU 2017 1) e del 16 gen. 2018,
 in vigore dal 21 feb. 2018 (RU 2018 559).

@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Tunesien (Tunesien-Verordnung)"
 lang: "de"
-version: "2019-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20190119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20190119-de-pdf-a.pdf"
+version: "2020-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20200119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20200119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit Tunesien
 196.127.58
 
 (Tunesien-Verordnung)
-vom 25. Mai 2016 (Stand am 19. Januar 2019)
+vom 25. Mai 2016 (Stand am 19. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
@@ -74,10 +74,12 @@ Inkrafttreten und Geltungsdauer
 2 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2018 verlängert.2
 3 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2019 verlängert.3
 4 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2020 verlängert.4
+5 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2021 verlängert.5
 
 2
 3
 4
+5
 
 2
 
@@ -87,11 +89,13 @@ Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit. 19. Jan. 2018
 (AS 2018 5).
 Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit. 19. Jan. 2019
 (AS 2019 11).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit. 19. Jan. 2020
+(AS 2020 1).
 
 Tunesien-Verordnung
 
 196.127.58
-Anhang5
+Anhang6
 (Art. 1)
 
 Ausländische politisch exponierte Personen und ihnen
@@ -164,7 +168,7 @@ Slim ben Mohamed Salah ben Ahmed ZARROUK
 tunesischer Nationalität, geboren am 13. August 1960
 in Tunis, Sohn von Meherzia GHEDIRA
 
-5
+6
 
 Bereinigt gemäss Ziff. I der V des EDA vom 21. Dez. 2016 (AS 2017 1) und vom
 16. Jan. 2018, in Kraft seit 21. Febr. 2018 (AS 2018 559).
