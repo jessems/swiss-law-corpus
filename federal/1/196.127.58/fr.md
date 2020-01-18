@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de la Tunisie (O-Tunisie)"
 lang: "fr"
-version: "2019-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20190119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20190119-fr-pdf-a.pdf"
+version: "2020-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20200119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20200119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de la Tunisie
 (O-Tunisie)
-du 25 mai 2016 (Etat le 19 janvier 2019)
+du 25 mai 2016 (Etat le 19 janvier 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 3, et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -79,10 +79,14 @@ jusqu’au 18 janvier 2017.
 4 La durée de validité de la présente ordonnance est prolongée jusqu’au 18 janvier
 
 2020.4
+5 La durée de validité de la présente ordonnance est prolongée jusqu’au 18 janvier
+
+2021.5
 
 2
 3
 4
+5
 
 2
 
@@ -92,11 +96,13 @@ Introduit par le ch. I de l’O du 20 déc. 2017, en vigueur depuis le 19 janv. 
 (RO 2018 5).
 Introduit par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 19 janv. 2019
 (RO 2019 11).
+Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 19 janv. 2020
+(RO 2020 1).
 
 O-Tunisie
 
 196.127.58
-Annexe5
+Annexe6
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et proches
@@ -161,7 +167,7 @@ Slim ben Mohamed Salah ben Ahmed ZARROUK
 de nationalité tunisienne, né le 13 août 1960 à Tunis,
 fils de Meherzia GHEDIRA
 
-5
+6
 
 Mise à jour selon le ch. I de l’O du DFAE du 21 déc. 2016 (RO 2017 1) et du 16 janv.
 2018, en vigueur depuis le 21 févr. 2018 (RO 2018 559).
