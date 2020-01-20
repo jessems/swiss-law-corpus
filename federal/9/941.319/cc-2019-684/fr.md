@@ -5,656 +5,264 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/684"
 title: "Ordonnance du 6 novembre 2019 réglant la perception d’émoluments et de taxes de surveillance par le contrôle des métaux précieux (OEmol-CMP)"
 short: "OEmol-CMP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/684/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-684-20200101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/684/20200121/fr/xml/fedlex-data-admin-ch-eli-cc-2019-684-20200121-fr-xml-1.xml"
+format: "akn"
 ---
 
 941.319
-Ordonnance
-sur les émoluments pour le contrôle des métaux précieux
+
+Ordonnance<br>sur les émoluments pour le contrôle des métaux précieux
+
 (OEmol-CMP)
-du 6 novembre 2019 (Etat le 1er janvier 2020)
+
+du 6 novembre 2019 (Etat le 21 janvier 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 18, al. 1, 19, 34, al. 2, et 37, al. 3, de la loi du 20 juin 1933 sur le contrôle
-des métaux précieux (LCMP)1,
-vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration2,
+
+vu les art. 18, al. 1, 19, 34, al. 2, et 37, al. 3, de la loi du 20 juin 1933 sur le contrôle des métaux précieux (LCMP)[^1], <br>vu l’art. 46*a*de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+La présente ordonnance régit les émoluments du contrôle des métaux précieux, à savoir:
 
-Objet
+- a. les émoluments requis pour les prestations de service et décisions du Bureau central du contrôle des métaux précieux (ci-après «bureau central») ainsi que des bureaux de contrôle fédéraux et cantonaux;
+- b. les émoluments requis pour les déterminations de titre effectuées par les essayeurs du commerce selon l’art. 41 LCMP;
+- c. les rétrocessions pour les prestations du bureau central.
 
-La présente ordonnance régit les émoluments du contrôle des métaux précieux, à
-savoir:
-a.
+###### Art. 2 Régime des émoluments
 
-les émoluments requis pour les prestations de service et décisions du Bureau
-central du contrôle des métaux précieux (ci-après «bureau central») ainsi que
-des bureaux de contrôle fédéraux et cantonaux;
+Quiconque sollicite une prestation de service ou une décision au sens de l’art. 1, let. a, est tenu d’acquitter un émolument.
 
-b.
+###### Art. 3 Applicabilité de l’ordonnance générale sur les émoluments
 
-les émoluments requis pour les déterminations de titre effectuées par les essayeurs du commerce selon l’art. 41 LCMP;
+Pour autant que la présente ordonnance ne contienne pas de prescriptions particulières, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^3] sont applicables.
 
-c.
+###### Art. 4 Tarifs
 
-les rétrocessions pour les prestations du bureau central.
+<sup>1</sup> Les émoluments sont calculés selon les tarifs fixés dans l’annexe.
 
-Art. 2
+<sup>2</sup> Les émoluments requis pour les prestations de service et les décisions pour lesquelles aucun tarif n’est fixé dans l’annexe sont calculés en fonction du temps consacré (art. 14).
 
-Régime des émoluments
+<sup>3</sup> Les tarifs doivent être adaptés périodiquement aux prestations effectivement fournies ainsi qu’à l’évolution de la technique.
 
-Quiconque sollicite une prestation de service ou une décision au sens de l’art. 1, let.
-a, est tenu d’acquitter un émolument.
-Art. 3
+# Section 2 Contrôle et poinçonnement officiels
 
-Applicabilité de l’ordonnance générale sur les émoluments
+###### Art. 5 Principes
 
-Pour autant que la présente ordonnance ne contienne pas de prescriptions particulières, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments3 sont applicables.
-Art. 4
+Les émoluments pour le poinçonnement officiel suisse de boîtes de montres et d’autres ouvrages en métaux précieux ou d’ouvrages multimétaux se composent de:
 
-Tarifs
+- a. l’émolument pour l’évaluation de la conformité;
+- b. l’émolument pour l’apposition du poinçon.
 
-1 Les émoluments sont calculés selon les tarifs fixés dans l’annexe.
+###### Art. 6 Émolument pour l’évaluation de la conformité
 
-RO 2019 3771
-1
-RS 941.31
-2
-RS 172.010
-3
-RS 172.041.1
+<sup>1</sup> L’évaluation de la conformité de boîtes de montres et d’autres ouvrages en métaux précieux ou d’ouvrages multimétaux est soumise aux tarifs fixés dans l’annexe.
 
-1
+<sup>2</sup> Pour les ouvrages composés de plusieurs métaux précieux, les émoluments applicables à chaque métal précieux sont cumulés.
 
-941.319
+<sup>3</sup> Par matière certifiée, on entend les métaux précieux et alliages de métaux précieux dont le titre, avant la mise en fabrication des ouvrages, est attesté par un certificat d’analyse ou une attestation de conformité établis ou reconnus par un des bureaux mentionnés à l’art. 1, let. a.
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+###### Art. 7 Émolument pour l’apposition du poinçon
 
-2 Les émoluments requis pour les prestations de service et les décisions pour les-
+<sup>1</sup> L’apposition du poinçon sur des boîtes de montres en métaux précieux et des boîtes de montres multimétaux ou sur d’autres ouvrages est soumise aux tarifs fixés dans l’annexe.
 
-quelles aucun tarif n’est fixé dans l’annexe sont calculés en fonction du temps consacré (art. 14).
-3 Les tarifs doivent être adaptés périodiquement aux prestations effectivement four-
+<sup>2</sup>
 
-nies ainsi qu’à l’évolution de la technique.
+Par poinçon simple, on entend:
 
-Section 2
+- a. le poinçon officiel suisse, ou
+- b. le poinçon international au sens de la Convention du 15 novembre 1972 sur le contrôle et le poinçonnement des ouvrages en métaux précieux[^4].
 
-Contrôle et poinçonnement officiels
+<sup>3</sup> Par poinçon double, on entend le poinçon suisse combiné au poinçon international. Le poinçon double est apposé en une seule fois. Lorsque le poinçonnement est effectué par le fabricant lui-même, le tarif pour poinçon double est appliqué même si les deux poinçons sont apposés séparément.
 
-Art. 5
+###### Art. 8 Émolument de prise en charge
 
-Principes
+<sup>1</sup> Les séries de moins de dix ouvrages présentées au poinçonnement officiel sont soumises à l’émolument de prise en charge fixé dans l’annexe.
 
-Les émoluments pour le poinçonnement officiel suisse de boîtes de montres et
-d’autres ouvrages en métaux précieux ou d’ouvrages multimétaux se composent de:
-a.
+<sup>2</sup> L’émolument de prise en charge n’est pas prélevé lorsque les poinçons officiels sont apposés par le requérant lui-même.
 
-l’émolument pour l’évaluation de la conformité;
+###### Art. 9 Contrats conclus dans le cadre du poinçonnement officiel
 
-b.
+<sup>1</sup>
 
-l’émolument pour l’apposition du poinçon.
+En vue de la conclusion d’un contrat au sens de l’art. 97, l’al. 2, et 117*a*, al. 3, de l’ordonnance du 8 mai 1934 sur le contrôle des métaux précieux (OCMP)[^5], les tarifs fixés dans l’annexe sont applicables:
 
-Art. 6
+- a. à l’ouverture du dossier et à l’examen de la demande;
+- b. aux audits réalisés pendant la durée du contrat visé à l’art. 97 OCMP ou dans l’optique du renouvellement de ce dernier;
+- c. à l’audit complémentaire réalisé en cas de demande portant sur la conclusion d’un contrat fondé sur l’art. 117*a* OCMP.
 
-Émolument pour l’évaluation de la conformité
+<sup>2</sup> Les émoluments visés à l’al. 1 sont dus avant la conclusion ou le renouvellement du contrat.
 
-1 L’évaluation de la conformité de boîtes de montres et d’autres ouvrages en métaux
+<sup>3</sup> L’émolument applicable à la surveillance réalisée sur place en vertu de l’art. 117*a*, al. 2, OCMP est déterminé en fonction du temps consacré (art. 14).
 
-précieux ou d’ouvrages multimétaux est soumise aux tarifs fixés dans l’annexe.
-2 Pour les ouvrages composés de plusieurs métaux précieux, les émoluments appli-
+<sup>4</sup> Le bureau central prélève un émolument annuel selon le tarif fixé dans l’annexe pour la reconnaissance de fournisseurs et de laboratoires en ce qui concerne la matière certifiée.
 
-cables à chaque métal précieux sont cumulés.
-3 Par matière certifiée, on entend les métaux précieux et alliages de métaux précieux
+# Section 3 Émolument pour la détermination du titre
 
-dont le titre, avant la mise en fabrication des ouvrages, est attesté par un certificat
-d’analyse ou une attestation de conformité établis ou reconnus par un des bureaux
-mentionnés à l’art. 1, let. a.
-Art. 7
+###### Art. 10 Détermination du titre sur échantillons
 
-Émolument pour l’apposition du poinçon
+<sup>1</sup> Par échantillon, on entend un ouvrage, une pièce ou tout type de prélèvement d’une seule et même matière qui ne correspond ni à un lot ni à produit de la fonte.
 
-1 L’apposition du poinçon sur des boîtes de montres en métaux précieux et des
+<sup>2</sup> La détermination du titre sur échantillons est soumise aux tarifs fixés dans l’annexe.
 
-boîtes de montres multimétaux ou sur d’autres ouvrages est soumise aux tarifs fixés
-dans l’annexe.
-2 Par poinçon simple, on entend:
+<sup>3</sup> L’émolument couvre le nombre d’analyses nécessaires à la détermination du titre d’un échantillon.
 
-a.
+<sup>4</sup> Par détermination du titre simplifiée, on entend les analyses d’évaluation de la conformité du titre légal réalisées sur un seul métal.
 
-le poinçon officiel suisse, ou
+<sup>5</sup> Pour les analyses d’arbitrage, l’émolument pour la détermination du titre est multiplié par deux.
 
-b.
+<sup>6</sup> Pour les déterminations de titre qui ne peuvent pas être effectuées au moyen de méthodes de contrôle standardisées, les émoluments sont calculés en fonction du temps consacré.
 
-le poinçon international au sens de la Convention du 15 novembre 1972 sur
-le contrôle et le poinçonnement des ouvrages en métaux précieux4.
+###### Art. 11 Détermination du titre des produits de la fonte
 
-3 Par poinçon double, on entend le poinçon suisse combiné au poinçon international.
+<sup>1</sup> La détermination du titre des produits de la fonte est soumise aux émoluments fixés dans l’annexe.
 
-Le poinçon double est apposé en une seule fois. Lorsque le poinçonnement est
-effectué par le fabricant lui-même, le tarif pour poinçon double est appliqué même si
-les deux poinçons sont apposés séparément.
+<sup>2</sup> L’échantillonnage et le marquage de chaque produit de la fonte sont soumis à un émolument supplémentaire fixé dans l’annexe.
 
-4
+###### Art. 12 Émoluments pour la mise sous forme analysable
 
-2
+La mise sous forme analysable de matières, solutions, sels et autres matériaux qui requièrent une désagrégation physico-chimique préalable en raison de leur nature est soumise à des émoluments fixés dans l’annexe qui s’ajoutent aux émoluments prévus aux art. 10 et 11.
 
-RS 0.941.31
+# Section 4 Autres émoluments forfaitaires
 
-Émoluments pour le contrôle des métaux précieux. O
+###### Art. 13
 
-Art. 8
+<sup>1</sup>
 
-941.319
+D’autres émoluments forfaitaires sont prélevés pour:
 
-Émolument de prise en charge
+- a. les autorisations;
+- b. l’enregistrement des poinçons de maître;
+- c. l’obtention d’un diplôme fédéral;
+- d. la surveillance courante des essayeurs du commerce, des fondeurs et des bureaux de contrôle cantonaux;
+- e. les cours destinés aux essayeurs-jurés travaillant dans le secteur industriel ou dans les bureaux de contrôle cantonaux;
+- f. l’évaluation de la conformité des nouveaux revêtements et matériaux.
 
-1 Les séries de moins de dix ouvrages présentées au poinçonnement officiel sont
+<sup>2</sup> Les émoluments sont calculés selon les tarifs fixés dans l’annexe.
 
-soumises à l’émolument de prise en charge fixé dans l’annexe.
-2 L’émolument de prise en charge n’est pas prélevé lorsque les poinçons officiels
-sont apposés par le requérant lui-même.
+# Section 5 Tarif horaire
 
-Art. 9
+###### Art. 14
 
-Contrats conclus dans le cadre du poinçonnement officiel
+<sup>1</sup> Les prestations de service, en particulier les expertises, et les décisions pour lesquelles aucun montant n’est fixé sont soumises à un tarif horaire de 90 à 135 francs.
 
-1 En vue de la conclusion d’un contrat au sens de l’art. 97, l’al. 2, et 117a, al. 3, de
+<sup>2</sup> Dans le cadre de la fourchette prévue à l’al. 1, l’émolument est fixé en fonction des connaissances professionnelles requises.
 
-l’ordonnance du 8 mai 1934 sur le contrôle des métaux précieux (OCMP)5, les tarifs
-fixés dans l’annexe sont applicables:
-a.
+<sup>3</sup> Les heures peuvent être fractionnées en quarts d’heure. Les fractions de quarts d’heure comptent comme des quarts d’heure entiers.
 
-à l’ouverture du dossier et à l’examen de la demande;
+# Section 6 Rétrocessions pour les des prestations du bureau central
 
-b.
+###### Art. 15
 
-aux audits réalisés pendant la durée du contrat visé à l’art. 97 OCMP ou dans
-l’optique du renouvellement de ce dernier;
+<sup>1</sup> Les bureaux de contrôle cantonaux versent chaque année une rétrocession au bureau central.
 
-c.
+<sup>2</sup> La rétrocession annuelle comprend un montant fixe et une composante variable dépendant du chiffre d’affaires brut résultant des émoluments prélevés en vertu des art. 5 à 9.
 
-à l’audit complémentaire réalisé en cas de demande portant sur la conclusion
-d’un contrat fondé sur l’art. 117a OCMP.
+<sup>3</sup> La rétrocession est définie dans une convention de prestations administrative.
 
-2 Les émoluments visés à l’al. 1 sont dus avant la conclusion ou le renouvellement
+# Section 7 Dispositions finales
 
-du contrat.
-L’émolument applicable à la surveillance réalisée sur place en vertu de l’art. 117a,
-al. 2, OCMP est déterminé en fonction du temps consacré (art. 14).
+###### Art. 16 Abrogation du droit en vigueur
 
-3
+L’ordonnance du 17 août 2005 sur les taxes du contrôle des métaux précieux[^6] est abrogée.
 
-4 Le bureau central prélève un émolument annuel selon le tarif fixé dans l’annexe
+###### Art. 17 Modification du droit en vigueur
 
-pour la reconnaissance de fournisseurs et de laboratoires en ce qui concerne la
-matière certifiée.
+...[^7]
 
-Section 3
+###### Art. 18 Entrée en vigueur
 
-Émolument pour la détermination du titre
-
-Art. 10
-
-Détermination du titre sur échantillons
-
-1 Par échantillon, on entend un ouvrage, une pièce ou tout type de prélèvement d’une
-
-seule et même matière qui ne correspond ni à un lot ni à produit de la fonte.
-2 La
-
-détermination du titre sur échantillons est soumise aux tarifs fixés dans
-l’annexe.
-
-3 L’émolument couvre le nombre d’analyses nécessaires à la détermination du titre
-
-d’un échantillon.
-4 Par détermination du titre simplifiée, on entend les analyses d’évaluation de la
-
-conformité du titre légal réalisées sur un seul métal.
-5 Pour les analyses d’arbitrage, l’émolument pour la détermination du titre est multi-
-
-plié par deux.
-
-5
-
-RS 941.311
-
-3
-
-941.319
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-6 Pour les déterminations de titre qui ne peuvent pas être effectuées au moyen de
-
-méthodes de contrôle standardisées, les émoluments sont calculés en fonction du
-temps consacré.
-Art. 11
-
-Détermination du titre des produits de la fonte
-
-1 La détermination du titre des produits de la fonte est soumise aux émoluments
-
-fixés dans l’annexe.
-2 L’échantillonnage et le marquage de chaque produit de la fonte sont soumis à un
-émolument supplémentaire fixé dans l’annexe.
-
-Art. 12
-
-Émoluments pour la mise sous forme analysable
-
-La mise sous forme analysable de matières, solutions, sels et autres matériaux qui
-requièrent une désagrégation physico-chimique préalable en raison de leur nature est
-soumise à des émoluments fixés dans l’annexe qui s’ajoutent aux émoluments prévus aux art. 10 et 11.
-
-Section 4
-
-Autres émoluments forfaitaires
-
-Art. 13
-1 D’autres émoluments forfaitaires sont prélevés pour:
-
-a.
-
-les autorisations;
-
-b.
-
-l’enregistrement des poinçons de maître;
-
-c.
-
-l’obtention d’un diplôme fédéral;
-
-d.
-
-la surveillance courante des essayeurs du commerce, des fondeurs et des bureaux de contrôle cantonaux;
-
-e.
-
-les cours destinés aux essayeurs-jurés travaillant dans le secteur industriel ou
-dans les bureaux de contrôle cantonaux;
-
-f.
-
-l’évaluation de la conformité des nouveaux revêtements et matériaux.
-
-2 Les émoluments sont calculés selon les tarifs fixés dans l’annexe.
-
-Section 5
-
-Tarif horaire
-
-Art. 14
-1 Les prestations de service, en particulier les expertises, et les décisions pour les-
-
-quelles aucun montant n’est fixé sont soumises à un tarif horaire de 90 à 135 francs.
-2 Dans le cadre de la fourchette prévue à l’al. 1, l’émolument est fixé en fonction des
-
-connaissances professionnelles requises.
-
-4
-
-Émoluments pour le contrôle des métaux précieux. O
-
-941.319
-
-3 Les heures peuvent être fractionnées en quarts d’heure. Les fractions de quarts
-
-d’heure comptent comme des quarts d’heure entiers.
-
-Section 6
-
-Rétrocessions pour les des prestations du bureau central
-
-Art. 15
-1 Les bureaux de contrôle cantonaux versent chaque année une rétrocession au
-bureau central.
-2 La rétrocession annuelle comprend un montant fixe et une composante variable
-
-dépendant du chiffre d’affaires brut résultant des émoluments prélevés en vertu des
-art. 5 à 9.
-3 La rétrocession est définie dans une convention de prestations administrative.
-
-Section 7
-
-Dispositions finales
-
-Art. 16
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 17 août 2005 sur les taxes du contrôle des métaux précieux6 est
-abrogée.
-Art. 17
-
-Modification du droit en vigueur
-
-...7
-Art. 18
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2020.
-
-6
-7
-
-[RO 2005 4317, 2010 2219]
-La mod. peut être consultée au RO 2019 3771.
-
-5
-
-941.319
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+## La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 
 Annexe
 
-1. Évaluation de la conformité (art. 6), par ouvrage en or, argent,
-platine ou palladium:
-fr.
-
-1.1
-
-matière certifiée
-
-1.30
-
-1.2
-
-matière non certifiée
-
-1.90
-
-2. Apposition du poinçon (art. 7)
-Taxe
-
-Par poinçon simple
-
-Par poinçon double
-
-Mécanique
-fr.
-
-Laser
-fr.
-
-Mécanique
-fr.
-
-Laser
-fr.
-
-2.1
-
-par le bureau de contrôle
-
-1.00
-
-3.00
-
-1.30
-
-3.80
-
-2.2
-
-par le fabricant
-
-0.80
-
-0.80
-
-1.10
-
-1.10
-
-3. Émolument de prise en charge (art. 8)
-fr.
-
-Émolument perçu pour les séries de moins de dix ouvrages
-
-20.–
-
-4. Contrats conclus dans le cadre du poinçonnement officiel
-(art. 9, al. 1 et 5)
-fr.
-
-4.1
-
-Émolument unique pour l’ouverture du dossier
-
-500.–
-
-4.2
-
-Émolument supplémentaire pour la réalisation d’audits
-
-2000.–
-
-4.3
-
-Émolument unique pour les audits complémentaires réalisés
-sur la base de l’art. 117a OCMP
-
-250.–
-
-Émolument annuel pour la reconnaissance de fournisseurs et
-de laboratoires en ce qui concerne la matière certifiée
-
-2000.–
-
-4.4
-
-6
-
-941.319
-
-Émoluments pour le contrôle des métaux précieux. O
-
-5. Détermination du titre sur échantillons (art. 10)
-Or
-fr.
-
-Argent
-fr.
-
-Platine
-fr.
-
-Palladium
-fr.
-
-5.1
-
-Émolument pour la détermination du
-titre simplifiée
-80.–
-
-55.–
-
-170.–
-
-170.–
-
-5.2
-
-Émolument pour la détermination du
-titre
-105.–
-
-80.–
-
-210.–
-
-210.–
-
-6. Détermination du titre des produits de la fonte (art. 11)
-
-6.1
-
-Émolument pour la détermination
-du titre
-
-Or
-fr.
-
-Argent
-fr.
-
-Platine
-fr.
-
-Palladium
-fr.
-
-105.–
-
-80.–
-
-210.–
-
-210.–
-fr.
-
-6.2
-
-Émolument pour l’échantillonnage et le marquage des produits
-de la fonte
-
-50.–
-
-7. Mise sous forme analysable (art. 12)
-Émolument
-par lot
-échantillonné
-fr.
-
-7.1
-
-Émolument pour la désagrégation par fonte au plomb (ou un autre
-métal) de matières déjà riblées
-300.–
-
-7.2
-
-Émolument pour solutions et sels propres
-
-100.–
-
-7.3
-
-Émolument pour solutions et sels sales, normalement destinés
-à l’affinage ou à la récupération
-
-300.–
-
-Émolument pour la désagrégation de matières non citées
-dans ce tableau
-
-120.–
-
-7.4
-
-7
-
-941.319
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-8. Émoluments forfaitaires (art. 13)
-fr.
-
-8.1
-8.2
-8.3
-
-Patente de fondeur avec marque de fondeur, octroi
-ou renouvellement
-
-1000.–
-
-Émolument unique d’octroi d’une marque de fondeur supplémentaire
-
-200.–
-
-Autorisation individuelle de fondeur avec marque individuelle
-de fondeur, octroi ou renouvellement
-
-200.–
-
-8.4
-
-Émolument unique d’octroi de l’autorisation d’exercer la profession
-1500.–
-d’essayeur du commerce
-
-8.5
-
-Enregistrement ou renouvellement d’un poinçon de maître individuel
-
-800.–
-
-Enregistrement ou renouvellement d’un poinçon de maître
-collectif:
-1. par marque et
-2. par participant
-
-800.–
-200.–
-
-Modification ou radiation des patentes, des autorisations
-ou des poinçons visés aux ch. 8.1 à 8.6
-
-–.–
-
-Émolument d’inscription à l’examen de diplôme fédéral
-d’essayeuse-jurée ou d’essayeur-juré
-
-150.–
-
-8.9
-
-Octroi du diplôme fédéral d’essayeuse-jurée ou d’essayeur-juré
-
-600.–
-
-8.10
-
-Émoluments annuels pour la surveillance courante:
-1 des essayeurs du commerce, incluant le cas échéant les activités de fondeur
-5000.–
-2 des fondeurs
-1000.–
-3 des bureaux de contrôle cantonaux
-5000.–
-
-8.11
-
-Émolument pour le cours destiné aux essayeurs-jurés actifs dans
-le secteur industriel ou des bureaux de contrôle cantonaux,
-par personne et par jour
-
-8.6
-
-8.7
-8.8
-
-8.12
-
-8
-
-Les émoluments dus pour l’évaluation de la conformité des nouveaux revêtements et matériaux sont déterminés en fonction
-du travail effectif.
-
-500.–
+# 1. Évaluation de la conformité (art. 6), par ouvrage en or, argent, platine ou palladium:
+
+|  | fr. |
+|---|---|
+| 1.1 matière certifiée | 1.30 |
+| 1.2 matière non certifiée | 1.90 |
+
+# 2. Apposition du poinçon (art. 7)
+
+| Taxe | Par poinçon simple |  | Par poinçon double |  |
+|---|---|---|---|---|
+|  | Mécanique<br>fr. | Laser<br>fr. | Mécanique<br>fr. | Laser<br>fr. |
+| 2.1 par le bureau de contrôle | 1.00 | 3.00 | 1.30 | 3.80 |
+| 2.2 par le fabricant | 0.80 | 0.80 | 1.10 | 1.10 |
+
+# 3. Émolument de prise en charge (art. 8)
+
+|  | fr. |
+|---|---|
+| [tab]Émolument perçu pour les séries de moins de dix ouvrages | 20.– |
+
+# 4. Contrats conclus dans le cadre du poinçonnement officiel (art. 9, al. 1 et 5)
+
+|  | fr. |
+|---|---|
+| 4.1 Émolument unique pour l’ouverture du dossier | 500.– |
+| 4.2 Émolument supplémentaire pour la réalisation d’audits | 2000.– |
+| 4.3 Émolument unique pour les audits complémentaires réalisés sur la base de l’art. 117*a* OCMP | 250.– |
+| 4.4 Émolument annuel pour la reconnaissance de fournisseurs et de laboratoires en ce qui concerne la matière certifiée | 2000.– |
+
+# 5. Détermination du titre sur échantillons (art. 10)
+
+|  | Or<br>fr. | Argent<br>fr. | Platine<br>fr. | Palladium<br>fr. |
+|---|---|---|---|---|
+| 5.1 Émolument pour la détermination du titre simplifiée | 80.– | 55.– | 170.– | 170.– |
+| 5.2 Émolument pour la détermination du titre | 105.– | 80.– | 210.– | 210.– |
+
+# 6. Détermination du titre des produits de la fonte (art. 11)
+
+|  | Or<br>fr. | Argent<br>fr. | Platine<br>fr. | Palladium<br>fr. |
+|---|---|---|---|---|
+| 6.1 Émolument pour la détermination du titre | 105.– | 80.– | 210.– | 210.– |
+
+|  | fr. |
+|---|---|
+| 6.2 Émolument pour l’échantillonnage et le marquage des produits de la fonte | 50.– |
+
+# 7. Mise sous forme analysable (art. 12)
+
+|  | Émolument par lot échantillonné<br>fr. |
+|---|---|
+| 7.1 Émolument pour la désagrégation par fonte au plomb (ou un autre métal) de matières déjà riblées | 300.– |
+| 7.2 Émolument pour solutions et sels propres | 100.– |
+| 7.3 Émolument pour solutions et sels sales, normalement destinés à l’affinage ou à la récupération | 300.– |
+| 7.4 Émolument pour la désagrégation de matières non citées dans ce tableau | 120.– |
+
+# 8. Émoluments forfaitaires (art. 13)
+
+|  | fr. |
+|---|---|
+| 8.1 Patente de fondeur avec marque de fondeur, octroi ou renouvellement | 1000.– |
+| 8.2 Émolument unique d’octroi d’une marque de fondeur supplémentaire | 200.– |
+| 8.3 Autorisation individuelle de fondeur avec marque individuelle de fondeur, octroi ou renouvellement | 200.– |
+| 8.4 Émolument unique d’octroi de l’autorisation d’exercer la profession d’essayeur du commerce | 1500.– |
+| 8.5 Enregistrement ou renouvellement d’un poinçon de maître individuel | 800.– |
+| 8.6 Enregistrement ou renouvellement d’un poinçon de maître <br>collectif: |  |
+| 1. par marque et | 800.– |
+| 2. par participant | 200.– |
+| 8.7 Modification ou radiation des patentes, des autorisations ou des poinçons visés aux ch. 8.1 à 8.6 | –.– |
+| 8.8 Émolument d’inscription à l’examen de diplôme fédéral d’essayeuse‑jurée ou d’essayeur-juré | 150.– |
+| 8.9 Octroi du diplôme fédéral d’essayeuse-jurée ou d’essayeur-juré | 600.– |
+| 8.10 Émoluments annuels pour la surveillance courante: |  |
+| 1 des essayeurs du commerce, incluant le cas échéant les activités de fondeur | 5000.– |
+| 2 des fondeurs | 1000.– |
+| 3 des bureaux de contrôle cantonaux | 5000.– |
+| 8.11 Émolument pour le cours destiné aux essayeurs-jurés actifs dans le secteur industriel ou des bureaux de contrôle cantonaux, par personne et par jour | 500.– |
+| 8.12 Les émoluments dus pour l’évaluation de la conformité des nouveaux revêtements et matériaux sont déterminés en fonction du travail effectif. |  |
+
+[^1]: RS 941.31
+[^2]: RS 172.010
+[^3]: RS 172.041.1
+[^4]: RS 0.941.31
+[^5]: RS 941.311
+[^6]: [RO 2005 4317, 2010 2219]
+[^7]: La mod. peut être consultée au RO 2019 3771.
