@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2019-01-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20190102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20190102-de-pdf-a.pdf"
+version: "2020-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20200123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20200123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -29,7 +29,7 @@ In Kraft getreten am 16. Oktober 1995
 Änderungen angenommen am 25. September 2015
 In Kraft getreten am 14. September 2017
 
-(Stand am 2. Januar 2019)
+(Stand am 23. Januar 2020)
 
 Präambel
 Die Vertragsparteien
@@ -2024,7 +2024,7 @@ Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
 
-Geltungsbereich des Übereinkommens am 20. Oktober 20165
+Geltungsbereich des Übereinkommens am 23. Januar 20205
 Vertragsstaaten
 
 Ratifikation
@@ -2037,6 +2037,7 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Armenien
 Aserbaidschan
 Australien*
 Belarus
@@ -2060,17 +2061,18 @@ Lettland*
 Litauen
 Luxemburg
 Malaysia*
-Mazedonien
 Moldau
 Montenegro
 Neuseeland*
 Niederlande
+Nigeria
+Nordmazedonien
 Norwegen
-Österreich*
-Polen*
 
 5. Dezember 2012 B
 6. September 2011 B
+1. März
+2018 B
 15. April
 2002 B
 25. Februar
@@ -2111,24 +2113,24 @@ Polen*
 1971 B
 3. Februar
 2006 B
-1. April
-1998 N
 21. September 2016 B
 23. Oktober
 2006 N
 27. November 2001 B
 30. Juni
 1960
+18. Oktober
+2018 B
+1. April
+1998 N
 3. Februar
 1975 B
-12. März
-1971 B
-12. Januar
-1979 B
 
 3. Februar
 2013
 5. November 2011
+30. April
+2018
 14. Juni
 2002
 25. April
@@ -2168,7 +2170,6 @@ Polen*
 12. Dezember 1971
 4. April
 2006
-17. November 1991
 20. November 2016
 3. Juni
 2006
@@ -2176,17 +2177,17 @@ Polen*
 2002
 29. August
 1960
+17. Dezember 2018
+17. November 1991
 4. April
 1975
-11. Mai
-1971
-13. März
-1979
 
 5
 
 AS 1973 1468, 1977 767, 1980 673, 1987 1185, 1996 2170, 2005 1235, 2007 4401,
-2010 4213, 2011 891, 2014 891, 2016 3693. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2010 4213, 2011 891, 2014 891, 2016 3693, 2020 495.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2204,6 +2205,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Österreich*
+Polen*
 Portugal
 Rumänien*
 Russland*
@@ -2223,6 +2226,10 @@ Ukraine*
 Ungarn*
 Vereinigtes Königreich
 
+12. März
+1971 B
+12. Januar
+1979 B
 29. Januar
 1980 B
 23. Dezember 1976 B
@@ -2254,6 +2261,8 @@ Vereinigtes Königreich
 15. Januar
 1963 B
 
+11. Mai
+13. März
 29. März
 21. Februar
 17. Februar
@@ -2273,6 +2282,8 @@ Vereinigtes Königreich
 2. Juli
 16. März
 
+1971
+1979
 1980
 1977
 1987
@@ -2295,7 +2306,9 @@ Vereinigtes Königreich
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
 
 48
 
@@ -2334,7 +2347,7 @@ der Vereinten Nationen eingesehen werden:
 www.unece.org/trans/main/wp29/wp29regs.html
 Der Geltungsbereich ist auf der Internetseite der Vereinten Nationen einsehbar:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(AS 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793, 2019 477).
+(AS 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793, 2019 477, 2020 495).
 
 49
 
@@ -3005,5 +3018,27 @@ Strassenverkehr
 Reglement Nr. 147 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von mechanischen Verbindungseinrichtungen für landwirtschaftliche Fahrzeugkombinationen
 Angewendet durch die Schweiz seit dem 2. Januar 2019
+
+Reglement Nr. 148 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Lichtsignaleinrichtungen
+für Motorfahrzeuge und ihre Anhänger
+Angewendet durch die Schweiz seit dem 15. November 2019
+
+Reglement Nr. 149 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Fahrbahnbeleuchtungseinrichtungen für Motorfahrzeuge
+Angewendet durch die Schweiz seit dem 15. November 2019
+
+Reglement Nr. 150 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von retroreflektierenden Einrichtungen für Motorfahrzeuge und ihre Anhänger
+Angewendet durch die Schweiz seit dem 15. November 2019
+
+Reglement Nr. 151 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihres Totwinkel-Assistenzsystems zur Erkennung von Fahrrädern
+Angewendet durch die Schweiz seit dem 15. November 2019
+
+Reglement Nr. 152 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen
+M1 und N1 hinsichtlich ihres Notbrems-Assistenzsystems (AEBS)
+Angewendet durch die Schweiz seit dem 22. Januar 2020
 
 68
