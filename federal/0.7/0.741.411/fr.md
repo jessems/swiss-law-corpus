@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2019-01-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20190102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20190102-fr-pdf-a.pdf"
+version: "2020-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20200123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20200123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -29,9 +29,9 @@ Entrés en vigueur le 16 octobre 1995
 Amendements adoptés le 25 septembre 2015
 Entrés en vigueur le 14 septembre 2017
 
-(Etat le 2
+(Etat le 23
 
-janvier 2019)
+janvier 2020)
 
 Préambule
 Les Parties contractantes,
@@ -2167,8 +2167,8 @@ confidentialité.
 
 Circulation routière
 
-Champ d’application de l’accord le 20 octobre 20165
-Etats parties
+Champ d’application de l’accord le 23 janvier 20205
+États parties
 
 Ratification
 Adhésion (A)
@@ -2183,6 +2183,7 @@ Entrée en vigueur
 Afrique du Sud*
 Albanie
 Allemagne*
+Arménie
 Australie*
 Autriche*
 Azerbaïdjan
@@ -2193,7 +2194,7 @@ Bulgarie*
 Corée (Sud)*
 Croatie
 Danemark*
-Egypte
+Égypte
 Espagne*
 Estonie*
 Finlande
@@ -2207,18 +2208,18 @@ Kazakhstan
 Lettonie*
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malaisie*
 Moldova
 Monténégro
+Nigéria
 Norvège
 Nouvelle-Zélande*
-Pays-Bas
-Pologne*
 
 18 avril
 6 septembre
 29 novembre
+1er mars
 25 février
 12 mars
 15 avril
@@ -2247,14 +2248,14 @@ Pologne*
 3 février
 21 septembre
 23 octobre
+18 octobre
 3 février
 27 novembre
-30 juin
-12 janvier
 
 17 juin
 5 novembre
 28 janvier
+30 avril
 25 avril
 11 mai
 14 juin
@@ -2283,10 +2284,9 @@ Pologne*
 4 avril
 20 novembre
 3 juin
+17 décembre
 4 avril
 26 janvier
-29 août
-13 mars
 
 5
 
@@ -2295,6 +2295,7 @@ Pologne*
 2001 A
 2011 A
 1965
+2018 A
 2000 A
 1971 A
 2002 A
@@ -2323,14 +2324,14 @@ Pologne*
 2006 A
 2016 A
 2006 S
+2018 A
 1975 A
 2001 A
-1960
-1979 A
 
 2001
 2011
 1966
+2018
 2000
 1971
 2002
@@ -2359,13 +2360,12 @@ Pologne*
 2006
 2016
 2006
+2018
 1975
 2002
-1960
-1979
 
-RO 1973 1475, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401,
-2010 4213, 2011 891, 2014 891, 2016 3693.
+RO 1973 1468, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401,
+2010 4213, 2011 891, 2014 891, 2016 3693, 2020 495.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2374,7 +2374,9 @@ véhicules à roues et aux équipements et pièces susceptibles d’être monté
 ou utilisés sur des véhicules à roues et conditions de reconnaissance réciproque
 des homologations délivrées conformément à ces Règlements. Ac.
 
-Etats parties
+0.741.411
+
+États parties
 
 Ratification
 Adhésion (A)
@@ -2384,6 +2386,10 @@ Signature sans
 réserve de ratification
 (Si)
 
+Entrée en vigueur
+
+Pays-Bas
+Pologne*
 Portugal
 République tchèque
 Roumanie*
@@ -2401,6 +2407,8 @@ Turquie*
 Ukraine*
 Union européenne (UE)*
 
+30 juin
+12 janvier
 29 janvier
 2 juin
 23 décembre
@@ -2418,27 +2426,8 @@ Union européenne (UE)*
 1er mai
 23 janvier
 
-0.741.411
-
-Entrée en vigueur
-
-1980 A
-1993 S
-1976 A
-1963 A
-1986 A
-2015 A
-2001 S
-1993 S
-1992 S
-1959 A
-1973 A
-2006 A
-2007 A
-1995 A
-2000 A
-1998 A
-
+29 août
+13 mars
 29 mars
 1er janvier
 21 février
@@ -2456,6 +2445,27 @@ Entrée en vigueur
 30 juin
 24 mars
 
+1960
+1979 A
+1980 A
+1993 S
+1976 A
+1963 A
+1986 A
+2015 A
+2001 S
+1993 S
+1992 S
+1959 A
+1973 A
+2006 A
+2007 A
+1995 A
+2000 A
+1998 A
+
+1960
+1979
 1980
 1993
 1977
@@ -2475,8 +2485,10 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne ou être consulté en anglais à l’adresse du site Internet des Nations Unies: www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 47
 
@@ -2507,17 +2519,18 @@ Mis en application par la Suisse le 2 février 1996
 Règlement no 5 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs scellés («sealed beam») pour véhicules automobiles émettant un faisceau-croisement asymétrique européen ou un faisceau-route ou les deux faisceaux
 Mis en application par la Suisse le 2 février 1996
-
 6
 
 48
 
-Le texte et le champ d’application des R suivants ne sont pas publiés au RO. Le texte peut
-être obtenu auprès de l’Office fédéral des routes, 3003 Berne, ou consulté à l’adresse du
-site Internet des Nations Unies: www.unece.org/trans/main/wp29/wp29regs.html.
+Le texte et le champ d’application des règlements suivants ne sont pas publiés au RO.
+Le texte peut être obtenu auprès de l’Office fédéral des routes, 3003 Berne, ou consulté à
+l’adresse du site Internet des Nations Unies:
+www.unece.org/trans/main/wp29/wp29regs.html
 Le champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(RO 2005 3765, 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793, 2019 477).
+(RO 2005 3765, 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793, 2019 477,
+2020 495).
 
 Adoption de Règlements techniques harmonisés de l’ONU applicables aux
 véhicules à roues et aux équipements et pièces susceptibles d’être montés
@@ -3200,10 +3213,36 @@ Prescriptions uniformes relatives à l’homologation des pièces mécaniques
 d’attelage des ensembles de véhicules agricoles
 Mis en application par la Suisse le 2 janvier 2019
 
+Règlement no 148 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des dispositifs (feux)
+de signalisation lumineuse pour les véhicules à moteur et leurs remorques
+Mis en application par la Suisse le 15 novembre 2019
+
+Règlement no 149 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des dispositifs (feux)
+et systèmes d’éclairage de la route pour les véhicules à moteur
+Mis en application par la Suisse le 15 novembre 2019
+
+Règlement no 150 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des dispositifs et marquages
+rétroréfléchissants pour les véhicules à moteur et leurs remorques
+Mis en application par la Suisse le 15 novembre 2019
+
+Règlement no 151 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur
+en ce qui concerne le système de surveillance de l’angle mort pour la détection
+des vélos
+Mis en application par la Suisse le 15 novembre 2019
+
 67
 
 0.741.411
 
-68
-
 Circulation routière
+
+Règlement no 152 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules des catégories
+M1 et N1 en ce qui concerne leur système actif de freinage d’urgence
+Mis en application par la Suisse le 22 janvier 2020
+
+68
