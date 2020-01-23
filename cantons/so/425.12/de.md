@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "425.12"
 title: "Organisationsreglement der Evangelisch-Reformierten Bezirkssynode Solothurn der Reformierten Kirchen Bern-Jura-Solothurn"
 lang: "de"
-version: "2016-09-09"
-source: "https://www.lexfind.ch/tolv/78676/de"
+version: "2020-01-24"
+source: "https://www.lexfind.ch/tolv/182432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15800"
 format: "pdf"
 ---
@@ -14,14 +14,16 @@ Organisationsreglement der
 Evangelisch-Reformierten Bezirkssynode
 Solothurn der Reformierten Kirchen
 Bern-Jura-Solothurn
-Vom 25. November 2003 (Stand 9. September 2016)
+Vom 25. November 2003 (Stand 24. Januar 2020)
 
-Gestützt auf die Zweckverbandsstatuten im Sinne von § 166 ff. des Gemeindegesetzes des Kantons Solothurn vom 16. Februar 19921) wird
+Gestützt auf die Zweckverbandsstatuten im Sinne von § 166 ff. des
+Gemeindegesetzes des Kantons Solothurn vom 16. Februar 1992 1) wird
 beschlossen:
 
 1. Allgemeine Bestimmungen2)
 § 1
 Name und Sitz
+1
 Unter dem Namen "Bezirkssynode Solothurn der Reformierten Kirchen
 Bern-Jura-Solothurn" besteht ein öffentlich-rechtlicher Zweckverband (im
 Folgenden "Bezirkssynode" genannt) im Sinne der §§ 166 ff. des Solothurnischen Gemeindegesetzes vom 16. Februar 1992.
@@ -30,10 +32,9 @@ Dabei handelt es sich um einen kirchlichen Bezirk im Sinne von Art. 150a
 der Kirchenordnung vom 11. September 1990 des Synodalverbandes BernJura-Solothurn.
 3
 Die Bezirkssynode hat eigene Rechtspersönlichkeit und ist von unbeschränkter Dauer. Der Sitz der Berzirkssynode befindet sich in Solothurn.
-1
-
 § 2
 Zweck
+1
 Der Zusammenschluss zur Bezirkssynode hat zum Zweck, das kirchliche
 Leben und die christliche Gemeinschaft innerhalb des Bezirks zu fördern.
 2
@@ -43,7 +44,6 @@ die Beteiligung an den Aufgaben in der Gesamtkirche. Zu diesem Zweck
 kann die Bezirkssynode eigenes Personal anstellen und insbesondere mit
 der Evangelisch-Reformierten Kirche Kanton Solothurn Vereinbarungen
 treffen.
-1
 
 1)
 2)
@@ -60,7 +60,8 @@ GS 98, 327
 425.12
 § 3
 Mitgliedschaft
-Mitglieder der Bezirkssynode sind die folgenden acht EvangelischReformierten Kirchgemeinden (im Folgenden "Verbandsgemeinden" genannt):
+1
+Mitglieder der Bezirkssynode sind die folgenden acht Evangelisch-Reformierten Kirchgemeinden (im Folgenden "Verbandsgemeinden" genannt):
 a)
 Aetingen-Mühledorf;
 b)
@@ -77,16 +78,13 @@ g)
 Oberwil (BE und SO);
 h)
 Solothurn.
-
-1
-
 § 4
 Bekanntmachungen
+1
 Die von der Bezirkssynode ausgehenden Bekanntmachungen sind in den
 amtlichen Publikationsorganen der Verbandsgemeinden zu veröffentlichen, soweit dies die Bezirkssynode für notwendig erachtet.
 2
 Die Mitteilungen an die Verbandsgemeinden erfolgen schriftlich.
-1
 
 2. Organisation
 § 5
@@ -116,35 +114,35 @@ Gewählten der Bezirkssynode schriftlich mitzuteilen.
 Die Amtsperiode der Gewählten dauert vier Jahre und stimmt mit derjenigen der Gemeindekommissionen überein.
 § 7
 Zustimmung zu Beschlüssen der Bezirkssynode
-Beschlüsse der Bezirkssynode über eine Änderung dieses Organisationsreglements, sofern nicht gemäss § 170 GG Einstimmigkeit erforderlich ist,
-bedürfen zu ihrer Gültigkeit der Zustimmung von zwei Dritteln der Verbandsgemeinden.
-
 1
+Beschlüsse der Bezirkssynode über eine Änderung dieses Organisationsreglements, sofern nicht gemäss § 170 GG Einstimmigkeit erforderlich ist, bedürfen zu ihrer Gültigkeit der Zustimmung von zwei Dritteln der Verbandsgemeinden.
 
 2
 
 425.12
-Verbandsgemeinden, die nicht binnen vier Monaten seit der Eröffnung
-des Beschlusses ihre Stellungnahme bekannt geben, gelten als zustimmend.
-
 2
 
+Verbandsgemeinden, die nicht binnen vier Monaten seit der Eröffnung
+des Beschlusses ihre Stellungnahme bekannt geben, gelten als zustimmend.
 § 8
 Einsichtsrecht
-Die von den Verbandsgemeinden in die Verbandsorgane gewählten Personen dürfen die Akten der Bezirkssynode einsehen.
 1
-
+Die von den Verbandsgemeinden in die Verbandsorgane gewählten Personen dürfen die Akten der Bezirkssynode einsehen.
 § 9
 Politische Rechte der Stimmberechtigten
 1
-Den Stimmberechtigten stehen mit Ausnahme der obligatorischen Urnenwahlen und Abstimmungen die gleichen politischen Rechte zu wie bei
-der ausserordentlichen Gemeindeorganisation (Initiativrecht gemäss
+Den Stimmberechtigten stehen mit Ausnahme der obligatorischen Urnenwahlen und Abstimmungen die gleichen politischen Rechte zu wie bei der
+ausserordentlichen
+Gemeindeorganisation
+(Initiativrecht
+gemäss
 §§ 77 ff GG; fakultatives Referendum gemäss § 86 GG).
 2
 Die Bernischen Einwohner und Einwohnerinnen von Messen und Oberwil
 gelten ebenfalls als stimm- und wahlberechtigt im Sinne von Absatz 1.
 § 10
 Fakultatives Referendum
+1
 Mindestens 1'000 Stimmberechtigte in den Verbandsgemeinden oder vier
 Verbandsgemeinden können verlangen, dass über Beschlüsse der Bezirkssynode in Sachfragen, die nicht der Urnenabstimmung entzogen sind, an
 der Urne abgestimmt wird.
@@ -156,19 +154,14 @@ b)
 Beschlüsse, deren Inhalt ausschliesslich durch die Rechtsordnung
 oder durch vertragliche Verpflichtungen bestimmt sind;
 c)
-Beschlüsse, welche Ausgaben, Verpflichtungen oder Einnahmenreduktionen zur Folge haben, die einmalig vorkommend (nicht gebundene Ausgaben) die Höhe von insgesamt 50'000 Franken und
-jährlich wiederkehrend die Höhe von 5'000 Franken nicht übersteigen;
+Beschlüsse, welche Ausgaben, Verpflichtungen oder Einnahmenreduktionen zur Folge haben, die einmalig vorkommend (nicht gebundene Ausgaben) die Höhe von insgesamt 50'000 Franken und jährlich wiederkehrend die Höhe von 5'000 Franken nicht übersteigen;
 d)
 Reglemente.
-
-1
-
 § 11
 Initiative
+1
 Mindestens 1'000 Stimmberechtigte in den Verbandsgemeinden oder vier
 Verbandsgemeinden können der Bezirkssynode Vorschläge über Angelegenheiten unterbreiten, die dem fakultativen Referendum unterstehen.
-
-1
 
 2.2. Die Bezirkssynode
 § 12
@@ -178,17 +171,19 @@ Jede Verbandsgemeinde delegiert die Präsidenten und Präsidentinnen
 oder die Vizepräsidenten und Vizepräsidentinnen der Verbandsgemeinden
 und die Mitglieder der bernischen Kirchensynode im Bezirk als Bezirkssynodale. Die Mitglieder der Bernischen Kirchensynode gelten als Bezirkssynodale von Amtes wegen.
 2
-Pfarrer und Pfarrerinnen sowie Sozial-Diakonische Mitarbeiter und Mitarbeiterinnen delegieren je einen Vertreter oder eine Vertreterin des Bezirkspfarrvereins und der Sozial-Diakonischen Mitarbeiter und Mitarbeiterinnen des Bezirks. Diese Vertretungen haben beratende Stimme.
+Pfarrer und Pfarrerinnen sowie Sozial-Diakonische Mitarbeiter und Mitarbeiterinnen delegieren je einen Vertreter oder eine Vertreterin des Bezirkspfarrvereins und der Sozial-Diakonischen Mitarbeiter und Mitarbeiterinnen
+des Bezirks. Diese Vertretungen haben beratende Stimme.
+
 3
 
 425.12
 3
+
 Medienberatungsstelle, Spital-, Psychiatrie- und Gefangenenseelsorge
 und der/die Unterrichtsverantwortliche haben beratende Stimme.
 4
 Auf Einladung der Bezirkssynode können Delegationen anderer Behörden mit beratender Stimme teilnehmen, beispielsweise des Synodalrates
 der Reformierten Kirchen Bern-Jura-Solothurn.
-
 § 13
 Einberufung
 1
@@ -206,16 +201,14 @@ c)
 auf Antrag von mindestens vier Bezirkssynodalen.
 § 14
 Wahlbefugnisse
+1
 Die Bezirkssynode wählt auf die in § 6 Absatz 3 genannte Amtsperiode
 den Vorstand, den Präsidenten oder die Präsidentin, den Vizepräsidenten
 oder die Vizepräsidentin, den Verwalter oder die Verwalterin sowie den
-Verantwortlichen oder die Verantwortliche für den Finanzausgleich der
-Bezirkssynode, wobei die Vorstandsmitglieder nicht gleichzeitig Bezirkssynodale sein dürfen, mit Ausnahme der beiden erstgenannten Funktionäre
+Verantwortlichen oder die Verantwortliche für den Finanzausgleich der Bezirkssynode, wobei die Vorstandsmitglieder nicht gleichzeitig Bezirkssynodale sein dürfen, mit Ausnahme der beiden erstgenannten Funktionäre
 und Funktionärinnen, die Synodale sein können.
 2
 Die Bezirkssynode wählt ferner auf die gleiche Amtsperiode drei Rechnungsrevisoren oder Rechnungsrevisorinnen.
-1
-
 § 15
 Weitere Zuständigkeiten
 1
@@ -228,8 +221,7 @@ Bezirkssynode;
 c)
 Genehmigung des Jahresberichtes des Vorstandes;
 d)
-Bewilligung neuer einmaliger (nicht gebundener) Ausgaben von
-insgesamt über 10'000 Franken;
+Bewilligung neuer einmaliger (nicht gebundener) Ausgaben von insgesamt über 10'000 Franken;
 e)
 Bewilligung neuer jährlich wiederkehrender Ausgaben von über
 2'000 Franken;
@@ -315,15 +307,14 @@ BGS 131.71.
 425.12
 § 19
 Einberufung
+1
 Der Präsident oder die Präsidentin beruft den Vorstand nach Bedarf oder
 auf schriftliches Begehren von wenigstens vier Vorstandsmitgliedern ein.
 2
 Die Einladung ist den Vorstandsmitgliedern unter Angabe der Verhandlungsgegenstände mindestens sieben Tage im Voraus zuzustellen.
-
-1
-
 § 20
 Zuständigkeit
+1
 Der Vorstand leitet die Bezirkssynode.
 2
 In die Zuständigkeit des Vorstandes fallen insbesondere:
@@ -365,46 +356,44 @@ Leitung der Sitzungen des Vorstandes und der Bezirkssynode;
 c)
 Weitere Geschäfte, die der Vorstand an den Präsidenten oder an die
 Präsidentin delegiert.
-1
-
 § 21
 Beschlussfassung
+1
 Der Vorstand ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 2
 Für die Beschlussfassung findet § 17 sinngemäss Anwendung.
-
-1
-
 § 22
 Vertretung der Bezirkssynode
+1
 Der Vorstand vertritt die Bezirkssynode nach aussen.
 2
 Der Präsident oder die Präsidentin, der Vizepräsident oder die Vizepräsidentin, der Verwalter oder die Verwalterin, der Verantwortliche oder die
 Verantwortliche für den Finanzausgleich zeichnen einzeln.
 
-1
-
 6
 
 425.12
+
 2.4. Die Rechnungsrevisoren und Rechnungsrevisorinnen
+
 § 23
 Wahl
-Die Bezirkssynode wählt drei Rechnungsrevisoren oder Rechnungsrevisorinnen, die in der Bezirkssynode keine andere Funktion ausüben dürfen.
-
 1
-
+Die Bezirkssynode Solothurn wählt drei Rechnungsrevisoren oder Rechnungsrevisorinnen (Rechungsprüfungskommission), die in der Bezirkssynode keine andere Funktion ausüben dürfen.*
+2
+Die Bezirkssynode kann eine aussenstehende Kontrollstelle einsetzen, die
+mitwirkt oder anstelle der Rechnungsprüfungskommission amtet. Die Bezirkssynode bestimmt jeweils für längstens die Dauer einer Amtsperiode
+die Konrollstelle.*
 § 24
 Zuständigkeit
-Die Rechnungsrevisoren und Rechnungsrevisorinnen prüfen die Jahresrechnung und die Kostenverteilung unter den Verbandsgemeinden und
-erstatten dem Vorstand zu Handen der Bezirkssynode schriftlich Bericht
-und Antrag, der von allen drei Revisoren oder Revisorinnen unterzeichnet
-werden muss.
 1
+Das Rechnungsprüfungsorgan prüft die Jahresrechnung und die Kostenverteilung unter den Verbandsgemeinden und erstattet dem Vorstand zu
+Handen der Bezirkssynode schriftlich Bericht und Antrag, der vom Rechnungsprüfungsorgan unterzeichnet werden muss.*
 
 3. Finanzen
 § 25
 Grundsatz
+1
 Zur Bestreitung der Ausgaben zur Durchführung seiner Aufgaben und für
 seine Verwaltung dienen der Bezirkssynode folgende Mittel:
 a)
@@ -412,30 +401,24 @@ Beiträge der Verbandsgemeinden (§ 26);
 b)
 Beiträge des Synodalverbandes Bern-Jura-Solothurn (§ 27);
 c)
-Beiträge der in § 65 lit. c des Gesetzes über den direkten Finanzausgleich (Finanzausgleichsgesetz) vom 2. Dezember 19841) vorgesehenen Evangelisch-Reformierten Kantonalorganisation (§ 28);
+Beiträge der in § 65 lit. c des Gesetzes über den direkten Finanzausgleich (Finanzausgleichsgesetz) vom 2. Dezember 1984 1) vorgesehenen Evangelisch-Reformierten Kantonalorganisation (§ 28);
 d)
 Zuwendungen, Geschenke oder Kollekten.
-
-1
-
 § 26
 Beiträge der Verbandsgemeinden
+1
 Zur Teilfinanzierung seiner Aufgaben kann die Bezirkssynode Beiträge
 von den ihr zugehörigen Verbandsgemeinden erheben. Diese Beiträge
 werden auf der Grundlage des kantonalen Verteilschlüssels des Solothurnischen Gesetzes über den direkten Finanzausgleich (Finanzausgleichsgesetz)
-vom 2. Dezember 19842) berechnet. Die Bezirkssynode setzt jährlich auf
-Antrag des Vorstandes die Höhe ihrer Beiträge zu Handen des Voranschlages fest.
-
-1
-
+vom 2. Dezember 19842) berechnet. Die Bezirkssynode setzt jährlich auf Antrag des Vorstandes die Höhe ihrer Beiträge zu Handen des Voranschlages
+fest.
 § 27
 Beiträge des Synodalverbandes Bern-Jura-Solothurn
+1
 Eine weitere Teilfinanzierung der Aufgaben der Bezirkssynode erfolgt
 durch Beiträge des Synodalverbandes Bern-Jura-Solothurn auf Gesuch hin,
 und zwar gemäss Artikel 11 des Reglementes über die kirchlichen Bezirke
 vom 9. Juni 1999.
-
-1
 
 1)
 2)
@@ -448,11 +431,10 @@ BGS 131.71.
 425.12
 § 28
 Beiträge der Kantonalorganisation gemäss § 65 lit. c FAG
-Einen weiteren Anteil zur Finanzierung seiner Aufgaben erhält die Bezirkssynode von der in § 65 lit. c des Gesetzes über den direkten Finanzausgleich (Finanzausgleichsgesetz) vom 2. Dezember 19841) vorgesehenen
+1
+Einen weiteren Anteil zur Finanzierung seiner Aufgaben erhält die Bezirkssynode von der in § 65 lit. c des Gesetzes über den direkten Finanzausgleich (Finanzausgleichsgesetz) vom 2. Dezember 1984 1) vorgesehenen
 Evangelisch-Reformierten Kantonalorganisation. Dieser Beitrag wird durch
 den Verbandsrat festgesetzt und richtet sich nach der Zahl der Gemeindeglieder (kantonaler Verteilschlüssel).
-
-1
 
 4. Staatsaufsicht und Streitigkeiten
 § 29
@@ -463,8 +445,8 @@ Kantons Solothurn aus. Sie ist dieselbe wie über eine Gemeinde (§§ 206 ff
 GG).
 § 30
 Beschwerderecht
-Beschlüsse der Bezirkssynode und des Vorstandes können beim Regierungsrat mittels Beschwerde angefochten werden. Die Beschwerdefrist
-beträgt zehn Tage.
+1
+Beschlüsse der Bezirkssynode und des Vorstandes können beim Regierungsrat mittels Beschwerde angefochten werden. Die Beschwerdefrist beträgt zehn Tage.
 2
 Bei Beschwerden an den Regierungsrat (§ 199 GG) ist das Departement
 für Bildung und Kultur (Abteilung Kirchenwesen) instruierendes Departement.
@@ -475,9 +457,6 @@ in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
 4
 Für innerkirchliche Angelegenheiten ist der Synodalrat der Reformierten
 Kirchen Bern-Jura-Solothurn zuständig.
-
-1
-
 § 31
 
 Vermögensrechtliche Streitigkeiten zwischen Bezirkssynode und
@@ -493,13 +472,11 @@ Departement (Departement für Bildung und Kultur).
 5. Wahlen in die Bernische Kirchensynode
 § 32
 Wahlen in die Bernische Kirchensynode
+1
 Die Bezirkssynode Solothurn bildet vier Wahlkreise mit folgender Sitzverteilung:
 a)
 Bucheggberg (Kirchgemeinden Aetingen-Mühledorf, Lüsslingen,
 Messen und Oberwil): zwei Sitze;
-
-1
-
 1)
 2)
 3)
@@ -526,41 +503,36 @@ Die Kirchgemeinde Biberist-Gerlafingen und die Kirchgemeinde Wasseramt schlagen 
 4
 Im Übrigen gelten die Bestimmungen der Übereinkunft zwischen den
 Ständen Bern und Solothurn über die kirchlichen Verhältnisse in den Evangelisch-Reformierten Kirchgemeinden des Bucheggberges und der Bezirke
-Solothurn, Lebern und Kriegstetten vom 23. Dezember 19581), die Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Bern vom
+Solothurn, Lebern und Kriegstetten vom 23. Dezember 1958 1), die Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Bern vom
 19. März 1946 sowie die einschlägigen Bestimmungen, insbesondere jene
-des solothurnischen Gesetzes über die politischen Rechte vom 22. September 19962) über die Stimmberechtigung und Wählbarkeit. Für die bernischen Gebiete der gemischten Kirchgemeinden Messen und Oberwil b.
-Büren gelten die bernischen Stimmberechtigungs- und Wählbarkeitsregelungen.*
+des solothurnischen Gesetzes über die politischen Rechte vom 22. September 19962) über die Stimmberechtigung und Wählbarkeit. Für die bernischen Gebiete der gemischten Kirchgemeinden Messen und Oberwil b. Büren gelten die bernischen Stimmberechtigungs- und Wählbarkeitsregelungen.*
 
 6. Haftung, Auflösung und Liquidation der
 Bezirkssynode
 § 33
 Haftung für Schulden der Bezirkssynode
+1
 Für die Verbindlichkeit der Bezirkssynode haftet primär das Vermögen
 der Bezirkssynode.
 2
 Soweit dieses nicht ausreicht, haben die Verbandsgemeinden im Sinne
 von § 26 dieses Organisationsreglementes Nachzahlungen zu leisten.
-
-1
-
 § 34
 Austritt
+1
 Eine Verbandsgemeinde kann unter Beachtung einer fünfjährigen Kündigungsfrist und mit Genehmigung des Regierungsrates auf das Ende eines
 Rechnungsjahres aus der Bezirkssynode austreten.
 2
-Die austretende Gemeinde verliert jeden Anspruch am Vermögen der
-Bezirkssynode. Ihre Haftung für bestehende Verbindlichkeiten der Bezirkssynode bleibt während fünf Jahren weiterbestehen.
-1
-
+Die austretende Gemeinde verliert jeden Anspruch am Vermögen der Bezirkssynode. Ihre Haftung für bestehende Verbindlichkeiten der Bezirkssynode bleibt während fünf Jahren weiterbestehen.
 § 35
 Auflösung der Bezirkssynode
+1
 Die Bezirkssynode kann auf Antrag der Bezirkssynode aufgelöst werden,
 wenn es
 a)
 alle Verbandsgemeinden einzeln beschliessen oder
 b)
 die Mehrheit der Verbandsgemeinden beschliesst und der Regierungsrat bewilligt, sofern die Aufgaben der Bezirkssynode bedeutungslos geworden sind und ebenso gut und wirtschaftlich ohne Bezirkssynode erfüllt werden können.
-1
 
 1)
 2)
@@ -571,13 +543,12 @@ BGS 113.111.
 9
 
 425.12
+2
+
 Im Falle der Auflösung des Zweckverbandes infolge Austritt einer oder
 mehrerer Kirchgemeinden oder auf Grund eines Beschlusses gemäss Absatz
 1 konstituieren sich die acht Kirchgemeinden neu im Sinne von Artikel 6
 des Reglementes über die kirchlichen Bezirke vom 10. November 1999.
-
-2
-
 § 36
 Liquidation des Vermögens
 1
@@ -588,23 +559,19 @@ Organisationsreglementes.
 7. Übergangs- und Schlussbestimmungen
 § 37
 Ergänzendes Recht
+1
 Als ergänzendes Recht finden die Bestimmungen des solothurnischen
 Gemeindegesetzes sinngemäss Anwendung.
-
-1
-
 § 38
 Änderung des Organisationsreglementes
+1
 Für die Änderung des Organisationsreglementes gelten die Erfordernisse
 von § 7 dieses Organisationsreglementes, sofern nicht gemäss § 170 GG
 Einstimmigkeit erforderlich ist.
 2
-Änderungen der Sitzverteilung im Sinne von § 32 dieses Organisationsreglementes müssen nicht im Rahmen einer Änderung des Organisationsreglementes erfolgen, sondern gemäss der Übereinkunft zwischen den
-Ständen Bern und Solothurn über die kirchlichen Verhältnisse in den Evangelisch-Reformierten Kirchgemeinden des Bucheggberges und der Bezirke
-Solothurn, Lebern und Kriegstetten vom 23. Dezember 19581) und gemäss
-Anordnung des Synodalrates der Reformierten Kirchen Bern-JuraSolothurn.
-1
-
+Änderungen der Sitzverteilung im Sinne von § 32 dieses Organisationsreglementes müssen nicht im Rahmen einer Änderung des Organisationsreglementes erfolgen, sondern gemäss der Übereinkunft zwischen den Ständen Bern und Solothurn über die kirchlichen Verhältnisse in den Evangelisch-Reformierten Kirchgemeinden des Bucheggberges und der Bezirke
+Solothurn, Lebern und Kriegstetten vom 23. Dezember 1958 1) und gemäss
+Anordnung des Synodalrates der Reformierten Kirchen Bern-Jura-Solothurn.
 § 39
 Aufhebung geltenden Rechts
 1
@@ -612,6 +579,11 @@ Mit Inkrafttreten dieses Organisationsreglementes wird das Reglement
 über die Organisation der Zusammenarbeit unter den Kirchgemeinden des
 kirchlichen Bezirks Solothurn (Bezirksreglement) vom 29. Oktober 2001
 aufgehoben.
+§ 40
+Inkrafttreten des Organisationsreglementes
+1
+Dieses Organisationsreglement tritt nach der Annahme durch die Verbandsgemeinden und nach der Genehmigung durch den Regierungsrat des
+Kantons Solothurn am 1. Oktober 2003 in Kraft.
 
 1)
 
@@ -620,11 +592,6 @@ aufgehoben.
 BGS 425.131.
 
 425.12
-§ 40
-Inkrafttreten des Organisationsreglementes
-1
-Dieses Organisationsreglement tritt nach der Annahme durch die Verbandsgemeinden und nach der Genehmigung durch den Regierungsrat des
-Kantons Solothurn am 1. Oktober 2003 in Kraft.
 Beschlossen durch die Gemeindeversammlungen der folgenden acht Evangelisch-Reformierten Kirchgemeinden (Verbandsgemeinden):
 Aetingen-Mühledorf, am 27. November 2002;
 Biberist-Gerlafingen, am 3. Dezember 2002;
@@ -646,6 +613,9 @@ Beschluss
 09.11.2015
 09.11.2015
 09.11.2015
+12.11.2018
+12.11.2018
+12.11.2018
 
 12
 
@@ -655,6 +625,9 @@ Inkrafttreten
 09.09.2016
 09.09.2016
 09.09.2016
+24.01.2020
+24.01.2020
+24.01.2020
 
 Element
 § 3 Abs. 1, c)
@@ -662,12 +635,18 @@ Element
 § 32 Abs. 1, b)
 § 32 Abs. 3
 § 32 Abs. 4
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 24 Abs. 1
 
 Änderung
 geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 
 GS Fundstelle
@@ -676,12 +655,18 @@ GS 2016, 26
 GS 2016, 26
 GS 2016, 26
 GS 2016, 26
+GS 2018, 37
+GS 2018, 37
+GS 2018, 37
 
 425.12
 * Änderungstabelle - Nach Artikel
 Element
 § 3 Abs. 1, c)
 § 20 Abs. 2, l)
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 24 Abs. 1
 § 32 Abs. 1, b)
 § 32 Abs. 3
 § 32 Abs. 4
@@ -689,6 +674,9 @@ Element
 Beschluss
 09.11.2015
 09.11.2015
+12.11.2018
+12.11.2018
+12.11.2018
 09.11.2015
 09.11.2015
 09.11.2015
@@ -696,6 +684,9 @@ Beschluss
 Inkrafttreten
 09.09.2016
 09.09.2016
+24.01.2020
+24.01.2020
+24.01.2020
 09.09.2016
 09.09.2016
 09.09.2016
@@ -704,12 +695,18 @@ Inkrafttreten
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 
 GS Fundstelle
 GS 2016, 26
 GS 2016, 26
+GS 2018, 37
+GS 2018, 37
+GS 2018, 37
 GS 2016, 26
 GS 2016, 26
 GS 2016, 26
