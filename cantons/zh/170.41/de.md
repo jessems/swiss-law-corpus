@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.41"
 title: "Verordnung über die Information und den Datenschutz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/170.41-099.html"
+version: "2020-01-24"
+source: "https://zh.odat.ch/cc/170.41-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23589"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -263,10 +263,11 @@ Bearbeiten mehrere öffentliche Organe Personendaten desselben Informationsbesta
 
 ###### § 28 Koordinationsstelle IDG
 
-<sup>1</sup> Die Staatskanzlei betreibt für die kantonale Verwaltung im Sinne von § 1 Abs. 3 eine Koordinationsstelle IDG. Die Koordinationsstelle
+<sup>1</sup> Die Staatskanzlei betreibt für die kantonale Verwaltung im Sinne von § 1 Abs. 3 eine Koordinationsstelle IDG. Die Koordinationsstelle[^6]
 
-- a. unterstützt die öffentlichen Organe bei Umsetzung und Vollzug des IDG, insbesondere im Bereich der Informationstätigkeit von Amtes wegen und auf Gesuch,
-- b. fördert die Information und die Weiterbildung der Mitarbeitenden im Bereich des IDG.
+- a. unterstützt die öffentlichen Organe bei Umsetzung und Vollzug des Öffentlichkeitsprinzips gemäss IDG,
+- b. fördert die Information und die Weiterbildung der Mitarbeitenden im Bereich des Öffentlichkeitsprinzips gemäss IDG,
+- c. nimmt Gesuche um Einsichtnahme in Protokolle des Regierungsrates entgegen, die innert 20 Jahren nach Abschluss des entsprechenden Protokolljahrgangs gestellt werden.
 
 <sup>2</sup> Die Koordinationsstelle arbeitet bei der Erfüllung ihrer Aufgaben mit der oder dem Beauftragten für den Datenschutz zusammen.
 
@@ -308,13 +309,13 @@ Will das öffentliche Organ einer Empfehlung der oder des Beauftragten für den 
 
 # 7. Abschnitt: Rechtsschutz und Gebühren
 
-###### § 34 Stellungnahme bei Rekursen
+###### § 34[^6] Stellungnahme bei Rekursen
 
-In verwaltungsinternen Rechtsmittelverfahren gegen kantonale Anordnungen, die sich auf das IDG oder diese Verordnung stützen, ist die Koordinationsstelle IDG zur Stellungnahme einzuladen.
+In verwaltungsinternen Rechtsmittelverfahren gegen kantonale Anordnungen, die das Öffentlichkeitsprinzip gemäss IDG oder dieser Verordnung zum Gegenstand haben, ist die Koordinationsstelle IDG zur Stellungnahme einzuladen.
 
 ###### § 35 Gebühren
 
-<sup>1</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^6] und der Gebührenordnung der Gemeinden.[^7]
+<sup>1</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^7] und der Gebührenordnung der Gemeinden.[^8]
 
 <sup>2</sup> Die Gebühren für die Gewährung des Informationszugangs richten sich nach dem Anhang zu dieser Verordnung.
 
@@ -360,14 +361,13 @@ Arbeitsaufwand für die Prüfung und die Vorbereitung von amtlichen Dokumenten
 
 - pro Stunde
   - 100. — Teilnahme am Informationszugang
-- pro Stunde
-  - 100.
-- —
+- pro Stunde 100.—
 
 [^1]: OS 63, 319; Begründung siehe ABl 2008, 916.
 [^2]: LS 170.4.
 [^3]: LS 172.11.
 [^4]: SR 235.11.
 [^5]: SR 235.13.
-[^6]: LS 682.
-[^7]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 311; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^6]: Fassung gemäss RRB vom 23. Oktober 2019 (OS 75, 4; ABl 2019-12-13). In Kraft seit 1. Januar 2020.
+[^7]: LS 682.
+[^8]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 311; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
