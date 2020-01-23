@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.1"
 title: "Gesetz über den Umweltschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94515/de"
+version: "2020-01-24"
+source: "https://www.lexfind.ch/tolv/188378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18746"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Umweltschutz
 (kUSG)
-vom 18.11.2010 (Stand 01.01.2014)
+vom 18.11.2010 (Stand 24.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Umweltschutz vom 7. Oktober
@@ -800,6 +800,12 @@ Kostenanteil die Gemeinde. Nebst den Abgeltungen des Bundes leistet der
 Kanton an die Gemeinde einen Beitrag von 40 Prozent an den anrechenbaren Kosten. Die Massnahmen zur Untersuchung, Überwachung und Sanierung richten sich nach den gesetzlichen Anforderungen des Bundes.
 5
 
+Wenn es sich bei den Verursachern um Schiessvereine handelt, die
+einen interkommunalen Schiesstand betreiben oder Schiessübungen darin
+organisieren und als zahlungsunfähig eingestuft werden, so wird deren
+Kostenanteil von den Gemeinden übernommen, in denen die Schiessvereine ihre Sitze haben. *
+5bis
+
 Die Beträge werden anhand einer Prioritätenliste geleistet, die das Departement erstellt.
 6
 
@@ -840,6 +846,9 @@ landwirtschaftlich und des forstwirtschaftlich genutzten Bodens obliegen der
 für die Landwirtschaft bzw. der für die Forstwirtschaft zuständigen Dienststelle.
 3
 
+16
+
+814.1
 Art. 52
 
 Weitergehende Massnahmen
@@ -848,9 +857,6 @@ Weitergehende Massnahmen für gefährdeten oder belasteten Boden im
 Sinne des Bundesrechts beschliesst der Staatsrat.
 1
 
-16
-
-814.1
 2.10 Umgang mit Organismen in der Umwelt und in geschlossenen
 Systemen
 Art. 53
@@ -894,7 +900,6 @@ sie auf Anzeige der Dienststelle hin gefällt hat, zuzustellen. *
 3
 
 Vorbehalten bleiben Verstösse gegen die kommunalen Vorschriften.
-
 17
 
 814.1
@@ -1168,6 +1173,14 @@ Art. 55a
 
 eingefügt
 
+12.12.2019
+
+24.01.2020
+
+Art. 48 Abs. 5bis
+
+eingefügt
+
 Quelle Publikation
 BO/Abl 48/2010,
 17/2011
@@ -1219,6 +1232,7 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2020-039
 
 19
 
@@ -1389,12 +1403,16 @@ Art. 40
 
 totalrevidiert
 
+Art. 48 Abs. 5
 Art. 50
 
+12.12.2019
 16.05.2013
 
+24.01.2020
 01.01.2014
 
+eingefügt
 aufgehoben
 
 Art. 54 Abs. 1
@@ -1428,6 +1446,8 @@ Art. 55a
 01.01.2014
 
 eingefügt
+
+bis
 
 20
 
@@ -1472,6 +1492,7 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2020-039
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
@@ -1482,3 +1503,7 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+
+814.1
+
+21

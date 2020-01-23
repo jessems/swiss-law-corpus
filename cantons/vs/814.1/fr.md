@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.1"
 title: "Gesetz über den Umweltschutz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94515/fr"
+version: "2020-01-24"
+source: "https://www.lexfind.ch/tolv/188378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18746"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la protection de l'environnement
 (LcPE)
-du 18.11.2010 (état 01.01.2014)
+du 18.11.2010 (état 24.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 et
@@ -817,6 +817,10 @@ canton participe à la part communale de ces frais, par une subvention de
 40 pour cent des coûts imputables. Les mesures d'investigation, de surveillance et d'assainissement respectent les exigences fédérales.
 5
 
+La part des coûts à la charge des sociétés de tir responsables et exploitant un stand de tir intercommunal ou organisant des tirs incombe, au prorata, aux communes sur le territoire desquelles les sociétés de tir ont leur
+siège, lorsqu’elles sont considérées comme insolvables. *
+5bis
+
 Les montants sont attribués en fonction d'une liste de priorités établie par
 le département.
 6
@@ -858,6 +862,9 @@ utilisés à des fins agricoles et sylvicoles incombent au service en charge de
 l'agriculture, respectivement au service en charge des forêts.
 3
 
+16
+
+814.1
 Art. 52
 
 Mesures complémentaires
@@ -866,9 +873,6 @@ Les mesures complémentaires pour les sols menacés ou dégradés, au
 sens de la loi fédérale, sont arrêtées par le Conseil d'Etat.
 1
 
-16
-
-814.1
 2.10 Utilisation d'organismes dans l'environnement ou en milieu
 confiné
 Art. 53
@@ -914,13 +918,13 @@ rendue suite à sa dénonciation. *
 
 Demeurent réservées les infractions de droit communal.
 
+17
+
+814.1
 Art. 55a * Police
 Les polices cantonale et municipale prêtent leur aide aux autorités chargées de l’application de la présente loi qui le demandent.
 1
 
-17
-
-814.1
 En particulier, elles enquêtent, de leur propre initiative, sur des infractions
 de leur propre initiative ainsi que sur mandat des autorités.
 2
@@ -1186,6 +1190,14 @@ Art. 55a
 
 introduit
 
+12.12.2019
+
+24.01.2020
+
+Art. 48 al. 5bis
+
+introduit
+
 BO/Abl 48/2010,
 17/2011
 BO/Abl. 36/2013,
@@ -1236,6 +1248,7 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2020-039
 
 19
 
@@ -1394,20 +1407,19 @@ Art. 27 al. 3
 
 modifié
 
-Art. 40
-
 16.05.2013
 
 01.01.2014
 
-Art. 50
-
+12.12.2019
 16.05.2013
 
+24.01.2020
 01.01.2014
 
 révisé
 totalement
+introduit
 abrogé
 
 Art. 54 al. 1
@@ -1482,6 +1494,7 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2020-039
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
@@ -1503,7 +1516,13 @@ Art. 4 al. 4
 
 Art. 5
 
+Art. 40
+Art. 48 al. 5
+Art. 50
+
 20
+
+bis
 
 814.1
 
