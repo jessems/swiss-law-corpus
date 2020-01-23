@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.1"
 title: "Gesetz über den Umweltschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/814.1/versions/1096/show_as_json"
+version: "2020-01-24"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.1/versions/2655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Umweltschutz
 
 (kUSG)
 
-vom 18.11.2010 (Stand 01.01.2014)
+vom 18.11.2010 (Stand 24.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -403,6 +403,8 @@ verordnet:[^1]
 
 <sup>5</sup> Wenn der Verursacher unbekannt oder zahlungsunfähig ist, trägt dessen Kostenanteil die Gemeinde. Nebst den Abgeltungen des Bundes leistet der Kanton an die Gemeinde einen Beitrag von 40 Prozent an den anrechenbaren Kosten. Die Massnahmen zur Untersuchung, Überwachung und Sanierung richten sich nach den gesetzlichen Anforderungen des Bundes.
 
+<sup>5<sup>bis</sup></sup> Wenn es sich bei den Verursachern um Schiessvereine handelt, die einen interkommunalen Schiesstand betreiben oder Schiessübungen darin organisieren und als zahlungsunfähig eingestuft werden, so wird deren Kostenanteil von den Gemeinden übernommen, in denen die Schiessvereine ihre Sitze haben. \*
+
 <sup>6</sup> Die Beträge werden anhand einer Prioritätenliste geleistet, die das Departement erstellt.
 
 ###### Art. 49 Kantonaler Fonds für Voruntersuchungen
@@ -514,6 +516,7 @@ CSW BO/Abl 48/2010, 17/2011
 | 16.05.2013 | 01.01.2014 | Art. 55 Abs. 1 | geändert | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 55 Abs. 2 | geändert | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 55a | eingefügt | BO/Abl. 36/2013, 52/2013 |
+| 12.12.2019 | 24.01.2020 | Art. 48 Abs. 5<sup>bis</sup> | eingefügt | RO/AGS 2020-039 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -539,6 +542,7 @@ CSW BO/Abl 48/2010, 17/2011
 | Art. 27 Abs. 2 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 27 Abs. 3 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 40 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
+| Art. 48 Abs. 5<sup>bis</sup> | 12.12.2019 | 24.01.2020 | eingefügt | RO/AGS 2020-039 |
 | Art. 50 | 16.05.2013 | 01.01.2014 | aufgehoben | BO/Abl. 36/2013, 52/2013 |
 | Art. 54 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 55 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
