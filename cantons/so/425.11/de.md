@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "425.11"
 title: "Ordnung des Verbandes der Evangelisch-Reformierten Synoden des Kantons Solothurn"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/75850/de"
+version: "2020-01-24"
+source: "https://www.lexfind.ch/tolv/182431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15133"
 format: "pdf"
 ---
@@ -12,12 +12,13 @@ format: "pdf"
 425.11
 Ordnung des Verbandes der EvangelischReformierten Synoden des Kantons
 Solothurn
-Vom 9. November 2002 (Stand 1. Oktober 2003)
+Vom 9. November 2002 (Stand 24. Januar 2020)
 
-Die Delegiertenversammlung der Bezirkssynode Solothurn der Reformierten Kirchen Bern-Jura-Solothurn
-gestützt auf § 54 Absatz 2 und 56 Absatz 1 der Verfassung des Kantons
-Solothurn (KV) vom 8. Juni 19861) und § 164 Absatz 1 Buchstabe b des Gemeindegesetzes (GG) vom 16. Februar 19922)
-beschliesst:
+Die Synode der Evangelisch-Reformierten Kirche Kanton Solothurn und die
+Bezirkssynode Solothurn der Reformierten Kirchen Bern-Jura-Solothurn
+gestützt auf § 31 Absatz 3 des Gesetzes über den Finanzausgleich der
+Kirchgemeinden (FIAG KG) vom 19. März 20191)*
+beschliessen:
 
 1. Allgemeines
 § 1
@@ -48,10 +49,8 @@ Die Synoden verpflichten sich, diese Ordnung zu beachten und die sich
 daraus ergebenden Rechte und Pflichten zu erfüllen.
 
 1)
-2)
 
-BGS 111.1.
-BGS 131.1.
+BGS 131.74.
 
 1
 
@@ -93,6 +92,9 @@ Wahlen
 1
 Die Mitglieder der Rechnungsprüfungskommission werden von ihren
 Synoden gewählt.
+2
+Wird in einer Synode eine aussenstehende Kontrollstelle eingesetzt, die
+anstelle der Rechnungsprüfungskommission amtet, sind zwei Kontrollstellenmitglieder als Mitglieder der Rechnungsprüfungskommission des Verbandes zu wählen.*
 § 10
 Aufgaben
 1
@@ -159,8 +161,59 @@ nach Genehmigung durch den Regierungsrat des Kantons Solothurn rückwirkend auf 
 
 1
 
-Von der Delegiertenversammlung der Bezirkssynode Solothurn der Reformierten Kirchen Bern-Jura-Solothurn am 20. November 2002 beschlossen.
+Von der Synode der Evangelisch-Reformierten Kirche Kanton Solothurn am
+9. November 2002 und von der Delegiertenversammlung der Bezirkssynode
+Solothurn der Reformierten Kirchen Bern-Jura-Solothurn am 20. November
+2002 beschlossen.
 Vom Regierungsrat des Kantons Solothurn am 25. November 2003 genehmigt.
 Publiziert im Amtsblatt vom 5. Dezember 2003.
 
 4
+
+425.11
+* Änderungstabelle - Nach Beschluss
+Beschluss
+12.11.2018
+12.11.2018
+
+Inkrafttreten
+24.01.2020
+24.01.2020
+
+Element
+Ingress
+§ 9 Abs. 2
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2018, 38
+GS 2018, 38
+
+5
+
+425.11
+* Änderungstabelle - Nach Artikel
+Element
+Ingress
+§ 9 Abs. 2
+
+6
+
+Beschluss
+12.11.2018
+12.11.2018
+
+Inkrafttreten
+24.01.2020
+24.01.2020
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2018, 38
+GS 2018, 38
