@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/102081/de"
+version: "2020-01-25"
+source: "https://www.lexfind.ch/tolv/243218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
-Vom 7. August 1984 (Stand 1. Januar 2016)
+Vom 7. August 1984 (Stand 25. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 18 des Gesetzes über Ausbildungsbeiträge vom 3. Mai 19841),
@@ -61,8 +61,8 @@ Der Bewerber hat jährlich sowie bei Beginn einer neuen Ausbildungsstufe
 auf dem amtlichen Formular zusammen mit den erforderlichen Unterlagen
 ein Gesuch an die Stipendienstelle einzureichen. Die Beschaffung der verlangten Unterlagen ist Sache des Bewerbers. *
 3
-Die Anmeldungen sind bis spätestens vier Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die Auszahlung nur noch für den Rest
-des laufenden Ausbildungsjahres. *
+Die Anmeldungen sind bis spätestens vier Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die Auszahlung nur noch für den
+Rest des laufenden Ausbildungsjahres. *
 4
 …*
 § 5
@@ -86,8 +86,9 @@ Ausbildungsjahres, für das sie bestimmt sind, abgerufen werden, verfallen.
 § 7*
 Beitragsbegrenzung
 1
-Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal
-Fr. 15 000.– für Ledige bzw. Fr. 21 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern. *
+Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal 16 000.–
+für Ledige bzw. Fr. 21 000.– für Verheiratete, Personen in eingetragener
+Partnerschaft sowie Alleinstehende mit Kindern. *
 2
 Ein Darlehen beträgt maximal Fr. 8 000.– pro Jahr bzw. Fr. 40 000.– für
 die gesamte Ausbildung.
@@ -124,9 +125,8 @@ a) die Berufsmatura;
 b) das Masterstudium an Hochschulen als Fortsetzung eines Bachelorstudiums;
 c) eine Ausbildung, die weniger als drei Semester dauert;
 d) eine Ausbildung, die nach einem längeren Unterbruch zur Erfüllung
-von Familienpflichten dem Wiedereinstieg dient, oder die auf äusseren
-Umständen wie Krankheit, Invalidität oder Arbeitslosigkeit beruht, soweit nicht Leistungen der Sozial-, Kranken- und Unfallversicherung
-oder anderer Dritter erbracht werden.
+von Familienpflichten dem Wiedereinstieg dient, oder die auf äusseren Umständen wie Krankheit, Invalidität oder Arbeitslosigkeit
+beruht, soweit nicht Leistungen der Sozial-, Kranken- und Unfallversicherung oder anderer Dritter erbracht werden.
 3
 Für eine zweite Hochschul- oder Fachhochschulausbildung sind nur Darlehen, in den Fällen von Abs. 2 Bst. d auch Stipendien möglich.
 4
@@ -156,9 +156,7 @@ weiterer fünf Jahre zurückbezahlt sein muss. *
 3
 In Härtefällen kann die Direktion für Bildung und Kultur die Rückzahlungsfrist erstrecken oder auf eine Rückzahlung verzichten. Bis zu einer
 Höhe von Fr. 5’000.– entscheidet die Direktion für Bildung und Kultur
-selbst über den Verzicht. Bei Beträgen über Fr. 5’000.– bedarf der Entscheid
-der schriftlichen Zustimmung der Finanzdirektion, sofern kein Verlustschein
-vorliegt. *
+selbst über den Verzicht. Bei Beträgen über Fr. 5’000.– bedarf der Entscheid der schriftlichen Zustimmung der Finanzdirektion, sofern kein Verlustschein vorliegt. *
 § 10 *
 Anerkannte Ausbildungen
 1
@@ -174,7 +172,6 @@ b) * Kategorie B: Berufslehren in Lehrwerkstätten, Vollzeitberufsschulen
 c) Kategorie C: Berufsmatura nach Berufsausbildung und Maturitätsschulen für Erwachsene, medizinische und therapeutische Ausbildungen (Physiotherapie, Aktivierungstherapie, Ergotherapie, Ernährungsberatung, Naturheilkunde, Homöopathie, etc.), berufliche Weiterbildung (Zusatzqualifikationen, Vorbereitungslehrgänge auf eidgenössische Berufsprüfungen oder höhere Fachprüfungen, Lehrgänge an anerkannten höheren Fachschulen, etc.)
 d) Kategorie D: Diplomstudiengänge an Pädagogischen Hochschulen,
 Fachhochschulen und Universitäten
-
 4
 
 416.211
@@ -186,7 +183,8 @@ Fachprüfungen nicht beitragsberechtigt.
 3
 Die Direktion für Bildung und Kultur kann weitere Ausbildungen anerkennen, wenn das Ausbildungsziel und die -inhalte sowie die Anforderungen
 und das Aufnahmeverfahren klar strukturiert und umschrieben sind. Die
-Ausbildung muss mindestens 200 Lektionen umfassen und von einem Berufsverband anerkannt sein. Die Zuteilung in die entsprechende Ausbildungskategorie ist Sache der Direktion für Bildung und Kultur. *
+Ausbildung muss mindestens 200 Lektionen umfassen und von einem
+Berufsverband anerkannt sein. Die Zuteilung in die entsprechende Ausbildungskategorie ist Sache der Direktion für Bildung und Kultur. *
 § 11
 Ordentliche Ausbildungsdauer
 1
@@ -233,7 +231,6 @@ e) Bewerbervermögen: 100 %
 7. *
 
 8. *
-
 9. *
 
 6
@@ -248,10 +245,9 @@ b) Bewerbereinkommen während der Ausbildungszeit: 100 %
 c) Einkommen des Ehegatten: 100 %
 d) Elternvermögen: 15 % nach Abzug des Freibetrages gemäss
 § 13 Ziff. 2
-e) Bewerbervermögen: 100 %. War der Bewerber bis zu Beginn der
-Ausbildung, für die er ein Stipendium beantragt, während mindestens 4 Jahren erwerbstätig, so kann die Direktion für Bildung
-und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen und familiären Verhältnisse
-von einem fiktiven höheren Vermögen ausgehen.
+e) Bewerbervermögen: 100 %. War der Bewerber bis zu Beginn
+der Ausbildung, für die er ein Stipendium beantragt, während
+mindestens 4 Jahren erwerbstätig, so kann die Direktion für Bildung und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen und familiären Verhältnisse von einem fiktiven höheren Vermögen ausgehen.
 f)
 Vermögen des Ehegatten: 80 %
 Sofern die Eltern geschieden sind oder getrennt leben, sind in der Regel die finanziellen Verhältnisse des Inhabers der elterlichen Sorge
@@ -269,8 +265,8 @@ Bücher, Exkursionen)
 b) Lebenshaltungskosten (Verpflegung und Wohnen ausserhalb des
 Elternhauses, Reisekosten)
 Besondere persönliche Verhältnisse des Bewerbers können ausnahmsweise berücksichtigt werden, sofern sie wesentliche, unabwendbare finanzielle Belastungen darstellen.
-Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten finden sinngemäss Anwendung auf eingetragene Partnerinnen und
-Partner.
+Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten finden sinngemäss Anwendung auf eingetragene Partnerinnen
+und Partner.
 
 416.211
 § 13
@@ -299,9 +295,8 @@ abgezogen werden.
 b) Jeder volle Teil von Fr. 5000.– des Restbetrages bis
 Fr. 300 000.– ergibt einen Minuspunkt; über Fr. 300 000.– ergibt
 jeder volle Teil von Fr. 5000.– zwei Minuspunkte.
-c) Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in die
-Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt
-einen Minuspunkt.
+c) Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in
+die Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt einen Minuspunkt.
 
 7
 
@@ -333,7 +328,9 @@ a) * Für die ausgewiesenen Reisekosten wird pro Fr. 300.– 1 Pluspunkt gerechn
 Pluspunkte gewährt. Für jede weitere Mittagsverpflegung wird
 zusätzlich 1 Pluspunkt angerechnet (maximal 6 Punkte). Für Internatsaufenthalt wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 30 Punkte). Auswärtiges Wohnen inkl. Verpflegung wird
 pauschal mit folgenden Punktebeträgen berücksichtigt: Kategorie A 150 Punkte; Kategorie B 87 Punkte; Kategorie C 55 Punkte; Kategorie D 49 Punkte.
-b) * Verheiratete Bewerber oder in eingetragener Partnerschaft lebende Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.
+b) * Verheiratete Bewerber oder in eingetragener Partnerschaft
+lebende Bewerber mit Kindern oder alleinstehende Bewerber mit
+Kindern erhalten einen Zuschlag von 10 Punkten.
 c) * Die Punkte für auswärtiges Wohnen werden nur gewährt, wenn
 sie nachgewiesen sind. Bei verheirateten oder in eingetragener
 Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.
@@ -365,11 +362,11 @@ Die neuen Bestimmungen gelten jeweils ab Beginn des der Inkraftsetzung
 folgenden Ausbildungsjahres bzw. Kurses.
 3
 Mit dem Inkrafttreten dieser Verordnung werden das Geschäftsreglement
-für die Stipendienkommission des Kantons Zug vom 3. September 1963 1)
-sowie die Richtlinien über die Ausrichtung von Stipendien und Studiendarlehen vom 30. Juni 19812) aufgehoben.
+für die Stipendienkommission des Kantons Zug vom 3. September 1963 2)
+sowie die Richtlinien über die Ausrichtung von Stipendien und Studiendarlehen vom 30. Juni 19813) aufgehoben.
 
-1)
 2)
+3)
 
 GS 18, 479
 GS 22, 245 und 427
@@ -576,19 +573,23 @@ Beschluss
 24.01.2012
 27.11.2012
 01.12.2015
+21.01.2020
 
 Inkrafttreten
 01.03.2012
 01.01.2013
 01.01.2016
+25.01.2020
 
 Element
 § 9 Abs. 3
 § 12 Abs. 1, 4.
 § 9 Abs. 1
+§ 7 Abs. 1
 
 Änderung
 eingefügt
+geändert
 geändert
 geändert
 
@@ -596,6 +597,7 @@ GS Fundstelle
 GS 31, 395
 GS 31, 687
 GS 2015/058
+GS 2020/006
 
 11
 
@@ -611,6 +613,7 @@ Erlass
 § 4 Abs. 3
 § 4 Abs. 4
 §7
+§ 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 3
 § 7 Abs. 5
@@ -638,7 +641,6 @@ Erlass
 § 13 Abs. 1, 4b.
 § 13 Abs. 1, 4b.
 § 13 Abs. 1, 4b., a)
-§ 13 Abs. 1, 4b., b)
 
 12
 
@@ -652,6 +654,7 @@ Beschluss
 24.09.2002
 27.08.1991
 07.07.2009
+21.01.2020
 24.09.2002
 12.12.2006
 12.12.2006
@@ -678,7 +681,6 @@ Beschluss
 27.08.1991
 23.04.2002
 07.07.2009
-02.10.2007
 
 Inkrafttreten
 01.07.1984
@@ -690,6 +692,7 @@ Inkrafttreten
 01.08.2002
 27.08.1991
 01.08.2009
+25.01.2020
 01.08.2002
 01.01.2007
 01.01.2007
@@ -716,7 +719,6 @@ Inkrafttreten
 27.08.1991
 01.08.2002
 01.08.2009
-01.01.2008
 
 Änderung
 Erstfassung
@@ -734,6 +736,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -744,7 +747,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -766,6 +768,7 @@ GS 27, 511
 GS 27, 511
 GS 23, 777
 GS 30, 223
+GS 2020/006
 GS 27, 511
 GS 28, 937
 GS 28, 937
@@ -792,30 +795,34 @@ GS 23, 777
 GS 23, 777
 GS 27, 369
 GS 30, 223
-GS 29, 349
 
 416.211
 Element
+§ 13 Abs. 1, 4b., b)
 § 13 Abs. 1, 4b., c)
 § 14
 § 15 Abs. 1
 
 Beschluss
 02.10.2007
+02.10.2007
 24.06.1986
 12.12.2006
 
 Inkrafttreten
+01.01.2008
 01.01.2008
 24.06.1986
 01.01.2007
 
 Änderung
 geändert
+geändert
 Titel geändert
 geändert
 
 GS Fundstelle
+GS 29, 349
 GS 29, 349
 GS 22, 765
 GS 28, 937
