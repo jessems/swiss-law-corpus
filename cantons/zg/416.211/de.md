@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/1498/show_as_json"
+version: "2020-01-25"
+source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/2073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
-Vom 7. August 1984 (Stand 1. Januar 2016)
+Vom 7. August 1984 (Stand 25. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 ###### § 7 \* Beitragsbegrenzung
 
-<sup>1</sup> Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal Fr. 15 000.– für Ledige bzw. Fr. 21 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern. \*
+<sup>1</sup> Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal 16 000.– für Ledige bzw. Fr. 21 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern. \*
 
 <sup>2</sup> Ein Darlehen beträgt maximal Fr. 8 000.– pro Jahr bzw. Fr. 40 000.– für die gesamte Ausbildung.
 
@@ -262,6 +262,7 @@ GS 22, 501
 | 24.01.2012 | 01.03.2012 | § 9 Abs. 3 | eingefügt | GS 31, 395 |
 | 27.11.2012 | 01.01.2013 | § 12 Abs. 1, 4. | geändert | GS 31, 687 |
 | 01.12.2015 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2015/058 |
+| 21.01.2020 | 25.01.2020 | § 7 Abs. 1 | geändert | GS 2020/006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -276,6 +277,7 @@ GS 22, 501
 | § 4 Abs. 4 | 24.09.2002 | 01.08.2002 | aufgehoben | GS 27, 511 |
 | § 7 | 27.08.1991 | 27.08.1991 | totalrevidiert | GS 23, 777 |
 | § 7 Abs. 1 | 07.07.2009 | 01.08.2009 | geändert | GS 30, 223 |
+| § 7 Abs. 1 | 21.01.2020 | 25.01.2020 | geändert | GS 2020/006 |
 | § 7 Abs. 3 | 24.09.2002 | 01.08.2002 | geändert | GS 27, 511 |
 | § 7 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 8 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
