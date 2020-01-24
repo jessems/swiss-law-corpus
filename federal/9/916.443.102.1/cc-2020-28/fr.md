@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200118-fr-pdf-a.pdf"
+version: "2020-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 18 janvier 2020)
+du 16 janvier 2020 (Etat le 25 janvier 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -110,14 +110,14 @@ dans certains États membres de l’Union européenne. O de l’OSAV
 
 916.443.102.1
 
-Annexe
+Annexe7
 (art. 1 à 3)
 
 États membres et zones concernés
 1
 
-Zones de protection et zones de surveillance dans les États
-membres de l’UE concernés
+Zones de protection et zones de surveillance dans
+les États membres de l’UE concernés
 
 Les États membres de l’UE concernés ainsi que les zones de protection et les zones
 de surveillance sont inscrits dans la décision d’exécution suivante:
@@ -126,13 +126,15 @@ Acte législatif de l’UE
 Titre et date de publication du texte législatif et de l’acte modificateur
 
 Décision d’exécution
-(UE) 2020/10
+(UE) 2020/47
 
-Décision d’exécution (UE) 2020/10 de la Commission du 7 janvier
-2020 concernant certaines mesures de protection provisoires motivées
-par la détection de l’influenza aviaire hautement pathogène de soustype H5N8 en Pologne, version du JO L 5 du 9.1.2020, p. 1.
+Décision d’exécution (UE) 2020/47 de la Commission du
+20 janvier 2020 concernant des mesures de protection motivées par la
+détection de l’influenza aviaire hautement pathogène de sous-type
+H5N8 dans certains États membres, version du JO L 16 du 21.1.2020,
+p. 31.
 
-Dans son annexe, la décision d’exécution (UE) 2020/10 énumère les zones de protection et les zones de surveillance comme suit:
+Dans son annexe, la décision d’exécution (UE) 2020/470 énumère les zones de protection et les zones de surveillance comme suit:
 Partie A
 
 Zones de protection
@@ -146,8 +148,16 @@ Zones de surveillance
 États membres de l’UE concernés
 
 Les zones de protection et les zones de surveillance inscrites dans la décision
-d’exécution (UE) 2020/10 ont été délimitées dans l’État membre de l’UE suivant:
+d’exécution (UE) 2020/47 ont été délimitées dans les États membres de l’UE suivants:
+Hongrie
 Pologne
+Roumanie
+Slovaquie
+
+7
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 janv 2020, en vigueur depuis le
+25 janv. 2020 (RO 2020 255).
 
 3
 
