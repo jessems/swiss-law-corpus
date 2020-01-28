@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/60460/fr"
+version: "2020-01-29"
+source: "https://www.lexfind.ch/tolv/188078/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-er
-1 janvier 2019
+29 janvier 2020
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -76,14 +75,9 @@ tâches.
 
 Les services peuvent se subdiviser en offices ou autres unités administratives.
 
-o
-
-FO 2013 N 31
-1)
-RSN 152.100
-2)
-er
-Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1 mars 2015
+FO 2013 No 31
+1) RSN 152.100
+2) Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1 er mars 2015
 
 1
 
@@ -168,11 +162,8 @@ l'objet de règlements particuliers.
 
 2
 
-er
-
-Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
-er
-Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017
 
 152.100.0
 CHAPITRE 3
@@ -218,30 +209,21 @@ l) règlement d'organisation du Département de l'économie, du 10 décembre
 m) arrêté instituant le Département de l'économie comme autorité cantonale
 inférieure de surveillance des offices des poursuites et des faillites, du 25
 mai 200517) (RSN 152.100.040);
+
 5)
 
 FO 2005 N° 40
 FO 2013 N° 22
-7)
-FO 2013 N° 22
-8)
-FO 2013 N° 25
-9)
-FO 2006 N° 15
-10)
-FO 2005 N° 40
-11)
-FO 2005 N° 40
-12)
-FO 2010 N° 12
-13)
-FO 2006 N° 19
-14)
-FO 2005 N° 40
-15)
-FO 2005 N° 40
-16)
-FO 2007 N° 96
+7) FO 2013 N° 22
+8) FO 2013 N° 25
+9) FO 2006 N° 15
+10) FO 2005 N° 40
+11) FO 2005 N° 40
+12) FO 2010 N° 12
+13) FO 2006 N° 19
+14) FO 2005 N° 40
+15) FO 2005 N° 40
+16) FO 2007 N° 96
 6)
 
 3
@@ -280,10 +262,8 @@ neuchâteloise.
 
 FO 2005 N° 40
 FO 2005 N° 40
-19)
-FO 2006 N° 80
-20)
-FO 2007 N° 14
+19) FO 2006 N° 80
+20) FO 2007 N° 14
 18)
 
 4
@@ -293,7 +273,7 @@ ANNEXE
 NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
 DÈS LE 1ER AOÛT 2013
 Composition des départements et de la chancellerie d'Etat
-Département des finances et de la santé (DFS)
+Département des finances et de la santé (DFS)21)
 Secrétariat général
 Office d'organisation
 Service financier
@@ -308,16 +288,18 @@ Office de l'impôt anticipé
 Office de l'impôt à la source
 Office de perception
 Service de la santé publique
-Office de la surveillance, de la prévention des maladies et de la promotion de la santé
-Office des prestataires ambulatoires
-Office des hôpitaux et des institutions psychiatriques
-Office du maintien à domicile et de l'hébergement
+Médecin cantonal-e
+Pharmacien-ne cantonal-e
+Office de la promotion de la santé et de la prévention (OPSP)
+Office des prestataires ambulatoires (OPAM)
+Office des hôpitaux et des institutions psychiatriques (OHIP)
+Office du maintien à domicile et de l'hébergement (OMDH)
 Service des bâtiments
 Office du logement
 Service informatique de l'Entité neuchâteloise
 Service des communes
 
-Département de la justice, de la sécurité et de la culture (DJSC)21)
+Département de la justice, de la sécurité et de la culture (DJSC)22)
 Secrétariat général
 Service de la justice
 Secteur administration, contrôle et gestion, Secteur créances judiciaires, Secteur frais
@@ -329,21 +311,21 @@ Etablissement d'exécution des peines de Bellevue
 Etablissements pénitentiaires des Montagnes neuchâteloises
 Service de probation
 Service d’accompagnement et d’hébergement de l’adulte (SAHA)
-Service des poursuites et faillites
-Office des poursuites
-Office des faillites
-Police neuchâteloise
 21)
+22)
 
+Teneur selon A du 29 janvier 2020 (FO 2020 N° 5) avec effet immédiat
 Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat, A du 19
-er
-novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre 2014 et A du 30 mai
-er
-2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er septembre 2014 et A du 30 mai
+2017 (FO 2017 N° 22) avec effet au 1er juin 2017
 
 5
 
 152.100.0
+Service des poursuites et faillites
+Office des poursuites
+Office des faillites
+Police neuchâteloise
 Service de la sécurité civile et militaire
 Service de la culture
 Office du patrimoine et de l'archéologie
@@ -352,7 +334,7 @@ Service des sports
 Service des ressources humaines
 Service juridique
 
-Département de l'éducation et de la famille (DEF)22)
+Département de l'éducation et de la famille (DEF)23)
 Secrétariat général
 Caisse de remplacement
 Centre d'accompagnement et de prévention pour les professionnels des
@@ -375,7 +357,7 @@ Office des structures d'accueil extrafamilial et des institutions d’éducation
 (OSAE)
 
 Département
-(DDTE)23)
+(DDTE)24)
 
 du
 
@@ -399,30 +381,25 @@ Office de l'entretien
 Service de l'énergie et de l'environnement
 Service de la faune, des forêts et de la nature
 Service de l'agriculture
-Office de l'approvisionnement économique du pays
-Office des améliorations foncières
-Office de l'équipement agricole
-Evologia
+Office des améliorations structurelles
 Office des paiements directs
-Office phytosanitaire
-Office des vins et des produits du terroir
-Station viticole et encavage de l'Etat
-22)
 23)
+24)
 
 6
 
-er
-
-Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017
 Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
-(approbation par la Confédération en date du 30 décembre 2015)
+(approbation par la Confédération en date du 30 décembre 2015) et A du 8 avril 2020 (FO
+2020 N° 15) avec effet rétroactif au 1er janvier 2020
 
 152.100.0
+Office de la viticulture et de l’agroécologie
+Evologia
 Service de la consommation et des affaires vétérinaires
 Service de la géomatique et du registre foncier
 
-Département de l'économie et de l'action sociale (DEAS) 24)
+Département de l'économie et de l'action sociale (DEAS) 25)
 Secrétariat général
 Office de conciliation en matière du travail
 Service de l'économie
@@ -448,14 +425,9 @@ Chancellerie d'Etat
 Office des relations extérieures et de la communication
 Service d'achat, de logistique et des imprimés
 
-24)
+25)
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1
-er
-décembre 2018 (FO 2018 N° 51) avec effet au 1 janvier 2019
-
-er
-
-mai 2017 et A du 19
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 19
+décembre 2018 (FO 2018 N° 51) avec effet au 1er janvier 2019
 
 7
