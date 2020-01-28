@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2019-12-18"
-source: "https://www.lexfind.ch/tolv/179901/fr"
+version: "2020-01-29"
+source: "https://www.lexfind.ch/tolv/199606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -100,11 +100,11 @@ d) les moins-values réalisées lors d'aliénations d'immeubles au titre d'appor
 une loi sont amorties sur la durée appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(12)
 Art. 7A (2) Information financière liée aux dérogations
 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
+
 a) l'incidence de la dérogation à la norme IPSAS 39 se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert). (8)
 Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se
 fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
 b) l'incidence de la dérogation aux normes IPSAS 23 et 29, évaluée selon les modalités définies à l'article 8, alinéa 2. Les autres entités sont également tenues de mentionner
-
 l'incidence de cette dérogation dans leurs états financiers;(6)
 c) l'incidence de la dérogation à la norme IPSAS 17, selon les moins‑values non comptabilisées l'année en cours. (6)
 
@@ -176,6 +176,7 @@ sur les indemnités et les aides financières, du 15 décembre 2005, est équiva
 des obligations, applicables par analogie à titre de droit cantonal supplétif.
 2 Une disposition cantonale ou fédérale, de même qu'une demande expresse du département de tutelle, peuvent régler la durée du mandat de l’organe de révision.
 Art. 17(9) Plan financier des entités consolidées
+
 1 Les entités faisant partie du périmètre de consolidation transmettent au département des finances et des ressources humaines ainsi qu'au département chargé de leur surveillance, au
 minimum une fois par année, leur plan financier à moyen terme, approuvé par leurs organes compétents.
 2 Le département chargé de la surveillance de l'entité peut fixer à cette dernière un délai de transmission du plan financier à moyen terme, approuvé par les organes compétents.
@@ -183,7 +184,6 @@ minimum une fois par année, leur plan financier à moyen terme, approuvé par l
 4 Il revient au département chargé de la surveillance de l'entité concernée de s'assurer de cette cohérence.
 
 Chapitre V(3) Organisation et compétences
-
 Art. 18 Bouclement des comptes
 1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31 décembre.
 2 Le département des finances et des ressources humaines (7) édicte chaque année un calendrier de bouclement se déroulant sur plusieurs mois et visant à renforcer la fiabilité des
@@ -221,32 +221,47 @@ Méthode de consolidation
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
+
 Intégration globale
+
 2 Hôpitaux universitaires de Genève (HUG)
+
 Intégration globale
+
 3 Aéroport international de Genève (AIG)
+
 Intégration globale
+
 4 Transports publics genevois (TPG)
+
 Intégration globale
+
 5 Université de Genève (UNIGE)
+
 Intégration globale
+
 6 Hospice général (HG)
+
 Intégration globale
+
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
+
 Intégration globale
+
 Fondations de droit public
 8 Etablissements publics pour l’intégration (EPI)
+
+Intégration globale(12)
+
 9 Fondation des parkings (FdP)
 
 Intégration globale(12)
-Intégration globale(12)
 
 10 Fondation pour les terrains industriels de Genève (FTI)
-11 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
 
 Intégration globale(12)
-Intégration globale(12)
 
+11 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) Intégration globale(12)
 Fondations immobilières de droit public
 12 Fondation HBM Camille Martin
 
@@ -293,69 +308,124 @@ Libellé
 Statut au 01.01.2019 (12)
 
 1 Présentation des états financiers
+
 Publiée, en vigueur
+
 2 Tableau des flux de trésorerie
+
 Publiée, en vigueur
+
 3 Méthodes comptables, changements d'estimations comptables et erreurs
+
 Publiée, en vigueur
+
 4 Effets des variations des cours des monnaies étrangères
+
 Publiée, en vigueur
+
 5 Coûts d'emprunts
+
 Publiée, en vigueur
+
 6 (6)
 7 (6)
 8 (6)
 9 Produit des opérations avec contrepartie directe
+
 Publiée, en vigueur
+
 10 Information financière dans les économies hyperinflationnistes
+
 Publiée, en vigueur
+
 11 Contrats de construction
+
 Publiée, en vigueur
+
 12 Stocks
+
 Publiée, en vigueur
+
 13 Contrats de location
+
 Publiée, en vigueur
+
 14 Evénements postérieurs à la date de reporting
+
 Publiée, en vigueur
+
 15 –
+
 –
+
 16 Immeubles de placement
+
 Publiée, en vigueur
+
 17 Immobilisations corporelles
+
 Publiée, en vigueur
+
 18 Information sectorielle
+
 Publiée, en vigueur
+
 19 Provisions, passifs éventuels et actifs éventuels
+
 Publiée, en vigueur
+
 20 Information relative aux parties liées
+
 Publiée, en vigueur
+
 21 Dépréciation d'actifs non générateurs de trésorerie
+
 Publiée, en vigueur
-22 Présentation d'informations financières sur le secteur des administrations publiques
-Publiée, en vigueur
+
+22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
+
 Publiée, en vigueur
+
 24 Présentation de l'information budgétaire dans les états financiers
+
 Publiée, en vigueur
+
 25(8)
 26 Dépréciation d'actifs générateurs de trésorerie
+
 Publiée, en vigueur
+
 27 Agriculture
+
 Publiée, en vigueur
+
 28 Instruments financiers : présentation
+
 Publiée, en vigueur
+
 29 Instruments financiers : comptabilisation et évaluation
+
 Publiée, en vigueur
+
 30 Instruments financiers : information à fournir
+
 Publiée, en vigueur
+
 31 Immobilisations incorporelles
+
 Publiée, en vigueur
+
 32 Accords de concession de services : concédant
+
 Publiée, en vigueur
+
 33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
-34 Etats financiers individuels
 
 Publiée, en vigueur (6)
+
+34 Etats financiers individuels
+
 Publiée, en vigueur (6)
 
 35 Etats financiers consolidés
@@ -363,21 +433,27 @@ Publiée, en vigueur (6)
 Publiée, en vigueur (6)
 
 36 Participations dans les sociétés associées et les entreprises conjointes
+
+Publiée, en vigueur (6)
+
 37 Accords conjoints
 
 Publiée, en vigueur (6)
-Publiée, en vigueur (6)
 
 38 Informations à fournir sur les participations dans d'autres entités
-39 Avantages du personnel
 
 Publiée, en vigueur (6)
+
+39 Avantages du personnel
+
 Publiée, en vigueur (8)
 
 40 Regroupements d'entreprises dans le secteur public
-41 Instruments financiers
 
 Publiée, en vigueur (12)
+
+41 Instruments financiers
+
 Publiée, non en vigueur (non applicable par anticipation) (8)
 
 42 Avantages sociaux
@@ -388,24 +464,38 @@ Annexe III Référentiels comptables applicables aux entités
 N°
 
 Entités
-Etablissements de droit public
 
 Référentiel comptable
 
+Etablissements de droit public
 1 Services industriels de Genève (SIG)
+
 IFRS
+
 2 Hôpitaux universitaires de Genève (HUG)
+
 IPSAS*
+
 3 Aéroport international de Genève (AIG)
+
 IFRS
+
 4 Transports publics genevois (TPG)
+
 IPSAS*
+
 5 Université de Genève (UNIGE)
+
 IPSAS*
+
 6 Hospice général (HG)
+
 IPSAS*
+
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
+
 IPSAS*
+
 Fondations de droit public
 8 Etablissements publics pour l'intégration (EPI)
 
@@ -417,21 +507,20 @@ IPSAS*(12)
 
 10 Fondation pour les terrains industriels de Genève (FTI)
 
-IFRS(12)
+IFRS (12)
 
-11 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-
-IPSAS*(12)
-
+11 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*(12)
 Fondations immobilières de droit public
 12 Fondation HBM Camille Martin
 
 IPSAS*(12)
 
 13 Fondation HBM Emma Kammacher
-14 Fondation HBM Jean Dutoit
 
 IPSAS*(12)
+
+14 Fondation HBM Jean Dutoit
+
 IPSAS*(12)
 
 15 Fondation HBM Emile Dupont
@@ -457,6 +546,7 @@ IPSAS*(12)
 IFRS pour les PME (12)
 
 IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement (6)
+
 Annexe IV(3) Fonds affectés et financements spéciaux gérés au bilan dans une comptabilité distincte
 N°
 
@@ -528,6 +618,11 @@ Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC), du 13 oct
 M 5 10
 Loi sur les forêts (LForêts), du 20 mai 1999 (11)
 
+12 Fonds de compensation pour les arbres
+
+M 5 15
+Loi sur la biodiversité (LBio), du 14 septembre 2012 (13)
+
 RSG
 
 Intitulé
@@ -579,13 +674,30 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 
 03.04.2019
 19.06.2019
-18.09.2019
-11.12.2019
 
 10.04.2019
 19.06.2019
+
+11. n. : annexe IV (ch. 11)
+
+18.09.2019
+
 01.10.2019
+
+12. n. : (d. : annexe I (tableau A, ch. 8-18) >> annexe I (tableau A, ch. 9-19)) annexe I (tableau A, ch. 8), annexe II (ch. 42), ( d. : annexe III (ch. 8-18) >> annexe III
+(ch. 9-19)) annexe III (ch. 8);
+n.t. : 6/1, 6/2, annexe II (barre de titre, ch. 40);
+a. : 7/b (d. : 7/c-e >> 7/b-d)
+
+11.12.2019
+
 18.12.2019
+
+13. n. : annexe IV (ch. 12)
+
+22.01.2020
+
+29.01 2020
 
 Modifications :
 
@@ -604,8 +716,3 @@ n.t. : 6/1, 6/2, 7/a, 7A/a phr. 1, annexe II (barre de titre, ch. 39);
 a. : annexe II (ch. 25)
 9. n.t. : 17
 10. n.t. : rectification selon 7C/1, B 2 05 (21/2b)
-11. n. : annexe IV (ch. 11)
-12. n. : (d. : annexe I (tableau A, ch. 8-18) >> annexe I (tableau A, ch. 9-19)) annexe I (tableau A, ch. 8), annexe II (ch. 42), ( d. : annexe III (ch. 8-18) >> annexe III
-(ch. 9-19)) annexe III (ch. 8);
-n.t. : 6/1, 6/2, annexe II (barre de titre, ch. 40);
-a. : 7/b (d. : 7/c-e >> 7/b-d)
