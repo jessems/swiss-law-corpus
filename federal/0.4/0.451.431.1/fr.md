@@ -2,751 +2,321 @@
 jurisdiction: "CH"
 sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
-title: "Protocole additionnel de Nagoya - Kuala Lumpur du 15 octobre 2010 sur la responsabilité et la réparation relatif au Protocole de Cartagena sur la prévention des risques biotechnologiques"
+title: "Protocole additionnel de Nagoya  Kuala Lumpur du 15 octobre 2010 sur la responsabilité et la réparation relatif au Protocole de Cartagena sur la prévention des risques biotechnologiques"
 lang: "fr"
-version: "2018-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20180305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-122-20180305-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20200129/fr/xml/fedlex-data-admin-ch-eli-cc-2018-122-20200129-fr-xml-1.xml"
+format: "akn"
 ---
 
 0.451.431.1
+
+RO **2018** 883; FF **2013** 5975
+
 Texte original
 
-Protocole additionnel de Nagoya – Kuala Lumpur
-sur la responsabilité et la réparation relatif
-au Protocole de Cartagena sur la prévention
-des risques biotechnologiques
+Protocole additionnel de Nagoya – Kuala Lumpur<br>sur la responsabilité et la réparation relatif<br>au Protocole de Cartagena sur la prévention<br>des risques biotechnologiques
+
 Conclu à Nagoya le 15 octobre 2010
-Approuvé par l’Assemblée fédérale le 20 juillet 20141
+
+Approuvé par l’Assemblée fédérale le 20 juillet 2014[^1]
+
 Instrument de ratification déposé par la Suisse le 27 octobre 2014
+
 Entré en vigueur pour la Suisse le 5 mars 2018
 
-(Etat le 5
-
-mars 2018)
+(Etat le 29 janvier 2020)
 
 Les Parties au présent Protocole additionnel,
-étant Parties au Protocole de Cartagena sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique2, dénommé ci-après «le
-Protocole»,
-tenant compte du Principe 13 de la Déclaration de Rio sur l’environnement et le
-développement,
-réaffirmant l’approche de précaution contenue dans le Principe 15 de la Déclaration
-de Rio sur l’environnement et le développement,
-reconnaissant la nécessité de prévoir en cas de dommage ou de probabilité suffisante
-de dommage des mesures d’intervention appropriées, dans le respect du Protocole,
+
+étant Parties au Protocole de Cartagena sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique[^2], dénommé ci-après «le Protocole»,
+
+tenant compte du Principe 13 de la Déclaration de Rio sur l’environnement et le développement,
+
+réaffirmant l’approche de précaution contenue dans le Principe 15 de la Déclaration de Rio sur l’environnement et le développement,
+
+reconnaissant la nécessité de prévoir en cas de dommage ou de probabilité suffisante de dommage des mesures d’intervention appropriées, dans le respect du Protocole,
+
 rappelant l’art. 27 du Protocole,
+
 sont convenues de ce qui suit:
 
-Art. 1
+###### Art. 1 Objectif
 
-Objectif
+L’objectif du présent Protocole additionnel est de contribuer à la conservation et à l’utilisation durable de la diversité biologique, compte tenu également des risques pour la santé humaine, en établissant des règles et procédures internationales en matière de responsabilité et de réparation relatives aux organismes vivants modifiés.
 
-L’objectif du présent Protocole additionnel est de contribuer à la conservation et à
-l’utilisation durable de la diversité biologique, compte tenu également des risques
-pour la santé humaine, en établissant des règles et procédures internationales en
-matière de responsabilité et de réparation relatives aux organismes vivants modifiés.
+###### Art. 2 Définition des termes
 
-RO 2018 883; FF 2013 5975
-1
-RO 2018 881
-2
-RS 0.451.431
+<sup>1.</sup> Les termes définis à l’art. 2 de la Convention sur la diversité biologique[^3], dénommée ci-après «la Convention», et à l’art. 3 du Protocole s’appliquent au présent Protocole additionnel.
 
-1
+<sup>2.</sup>
 
-0.451.431.1
-Art. 2
+En outre, aux fins du présent Protocole additionnel:
 
-Protection de la nature, du paysage et des animaux
+- a) «Conférence des Parties siégeant en tant que réunion des Parties au Protocole» s’entend de la Conférence des Parties à la Convention siégeant en tant que réunion des Parties au Protocole;
+- b)
+  «Dommage» s’entend d’un effet défavorable sur la conservation et l’utilisation durable de la diversité biologique, en tenant compte des risques pour la santé humaine, qui:
+  - (i) est mesurable ou autrement observable en tenant compte, lorsque cette information existe, des conditions initiales établies scientifiquement et reconnues par l’autorité compétente, compte tenu de toute autre variation d’origine naturelle et anthropique, et
+  - (ii) est significatif au sens donné dans le par. 3 ci-après;
+- c) «Opérateur» s’entend de toute personne qui contrôle directement ou indirectement l’organisme vivant modifié et qui pourrait, selon le cas et tel que déterminé par le droit interne, inclure, entre autres, le titulaire du permis, la personne qui a mis l’organisme vivant modifié sur le marché, le concepteur, le producteur, l’auteur de la notification, l’exportateur, l’importateur, le transporteur ou le fournisseur;
+- d)
+  «Mesures d’intervention» s’entend des mesures raisonnables prises pour:
+  - (i) prévenir, minimiser, confiner, atténuer ou autrement éviter le dommage, selon qu’il convient;
+  - (ii)
+    restaurer la diversité biologique en prenant des mesures dans l’ordre de préférence suivant:
+    - a. restauration de la diversité biologique aux conditions qui existaient avant que le dommage soit survenu, ou leur équivalent le plus proche; et quand l’autorité compétente détermine que cela n’est pas possible,
+    - b. restauration par, entre autres, le remplacement de la perte de diversité biologique par d’autres éléments constitutifs de celle-ci, que le type d’utilisation en soit identique ou non, au même emplacement ou, selon qu’il convient, à un autre.
 
-Définition des termes
+<sup>3.</sup>
 
-1. Les termes définis à l’art. 2 de la Convention sur la diversité biologique3, dénommée ci-après «la Convention», et à l’art. 3 du Protocole s’appliquent au présent
-Protocole additionnel.
-2. En outre, aux fins du présent Protocole additionnel:
-a)
+Le caractère «significatif» d’un effet défavorable est déterminé sur la base de facteurs tels que:
 
-«Conférence des Parties siégeant en tant que réunion des Parties au Protocole» s’entend de la Conférence des Parties à la Convention siégeant en tant
-que réunion des Parties au Protocole;
+- a) la modification à long terme ou permanente, c’est-à-dire ne pouvant se corriger de manière naturelle dans un délai raisonnable;
+- b) l’ampleur des modifications qualitatives ou quantitatives qui nuisent aux éléments constitutifs de la diversité biologique;
+- c) la réduction de la capacité qu’ont les éléments constitutifs de la diversité biologique de fournir des biens et des services;
+- d) l’ampleur de tout effet défavorable sur la santé humaine dans le contexte du Protocole.
 
-b)
+###### Art. 3 Champ d’application
 
-«Dommage» s’entend d’un effet défavorable sur la conservation et l’utilisation durable de la diversité biologique, en tenant compte des risques pour
-la santé humaine, qui:
-(i) est mesurable ou autrement observable en tenant compte, lorsque cette
-information existe, des conditions initiales établies scientifiquement et
-reconnues par l’autorité compétente, compte tenu de toute autre variation d’origine naturelle et anthropique, et
-(ii) est significatif au sens donné dans le par. 3 ci-après;
+<sup>1.</sup>
 
-c)
+Le présent Protocole additionnel s’applique au dommage résultant d’organismes vivants modifiés trouvant leurs origines dans un mouvement transfrontière. Les organismes vivants modifiés visés sont ceux:
 
-«Opérateur» s’entend de toute personne qui contrôle directement ou indirectement l’organisme vivant modifié et qui pourrait, selon le cas et tel que
-déterminé par le droit interne, inclure, entre autres, le titulaire du permis, la
-personne qui a mis l’organisme vivant modifié sur le marché, le concepteur,
-le producteur, l’auteur de la notification, l’exportateur, l’importateur, le
-transporteur ou le fournisseur;
+- a) destinés à être utilisés directement pour l’alimentation humaine ou animale, ou à être transformés;
+- b) destinés à être utilisés en milieu confiné;
+- c) destinés à être introduits intentionnellement dans l’environnement.
 
-d)
+<sup>2.</sup> S’agissant des mouvements transfrontières intentionnels, le présent Protocole additionnel s’applique au dommage résultant de toute utilisation autorisée des organismes vivants modifiés mentionnés au par. 1.
 
-«Mesures d’intervention» s’entend des mesures raisonnables prises pour:
-(i) prévenir, minimiser, confiner, atténuer ou autrement éviter le dommage,
-selon qu’il convient;
-(ii) restaurer la diversité biologique en prenant des mesures dans l’ordre de
-préférence suivant:
-a. restauration de la diversité biologique aux conditions qui existaient
-avant que le dommage soit survenu, ou leur équivalent le plus
-proche; et quand l’autorité compétente détermine que cela n’est
-pas possible,
-b. restauration par, entre autres, le remplacement de la perte de
-diversité biologique par d’autres éléments constitutifs de celle-ci,
-que le type d’utilisation en soit identique ou non, au même emplacement ou, selon qu’il convient, à un autre.
+<sup>3.</sup> Le présent Protocole additionnel s’applique également au dommage résultant de mouvements transfrontières non intentionnels prévus à l’art. 17 du Protocole ainsi qu’au dommage résultant de mouvements transfrontières illicites prévus à l’art. 25 du Protocole.
 
-3. Le caractère «significatif» d’un effet défavorable est déterminé sur la base de
-facteurs tels que:
+<sup>4.</sup> Le présent Protocole additionnel s’applique au dommage résultant d’un mouvement transfrontière d’organismes vivants modifiés qui a débuté après l’entrée en vigueur du présent Protocole additionnel pour la Partie vers la juridiction de laquelle a eu lieu le mouvement transfrontière.
 
-3
+<sup>5.</sup> Le présent Protocole additionnel s’applique au dommage survenu dans des zones situées dans les limites de la juridiction nationale des Parties.
 
-2
+<sup>6.</sup> Les Parties peuvent utiliser les critères définis par leur droit interne pour traiter le dommage survenant dans les limites de leur juridiction nationale.
 
-a)
+<sup>7.</sup> Le droit interne mettant en oeuvre le présent Protocole additionnel s’applique également au dommage résultant des mouvements transfrontières d’organismes vivants modifiés en provenance de pays non Parties.
 
-la modification à long terme ou permanente, c’est-à-dire ne pouvant se corriger de manière naturelle dans un délai raisonnable;
+###### Art. 4 Lien de causalité
 
-b)
+Un lien de causalité est établi entre le dommage et l’organisme vivant modifié en question et ce, conformément au droit interne.
 
-l’ampleur des modifications qualitatives ou quantitatives qui nuisent aux
-éléments constitutifs de la diversité biologique;
+###### Art. 5 Mesures d’intervention
 
-RS 0.451.43
+<sup>1.</sup>
 
-Responsabilité et réparation. Prot. add. de Nagoya – Kuala Lumpur
+Lorsqu’un dommage s’est produit, les Parties exigent, sous réserve des conditions imposées par l’autorité compétente, que le ou les opérateurs appropriés:
 
-0.451.431.1
+- a) informent immédiatement l’autorité compétente;
+- b) évaluent le dommage, et
+- c) prennent les mesures d’intervention appropriées.
 
-c)
+<sup>2.</sup>
 
-la réduction de la capacité qu’ont les éléments constitutifs de la diversité
-biologique de fournir des biens et des services;
+L’autorité compétente:
 
-d)
+- a) identifie l’opérateur qui a causé le dommage;
+- b) évalue le dommage, et
+- c) détermine les mesures d’intervention que devrait prendre l’opérateur.
 
-l’ampleur de tout effet défavorable sur la santé humaine dans le contexte du
-Protocole.
+<sup>3.</sup> Lorsque des informations pertinentes, y compris les informations scientifiques disponibles ou les informations dont dispose le Centre d’échange pour la prévention des risques biotechnologiques, indiquent qu’il existe une probabilité suffisante de survenance de dommage si des mesures d’intervention ne sont pas prises en temps utile, l’opérateur est tenu de prendre des mesures d’intervention appropriées afin d’éviter ce dommage.
 
-Art. 3
+<sup>4.</sup> L’autorité compétente peut prendre les mesures d’intervention appropriées, y compris en particulier lorsque l’opérateur ne l’a pas fait.
 
-Champ d’application
+<sup>5.</sup> L’autorité compétente a le droit de recouvrer auprès de l’opérateur les coûts liés à l’évaluation du dommage et à la prise de toute mesure d’intervention appropriée ainsi que les coûts et dépenses accessoires y afférents. Les Parties peuvent prévoir dans leur droit interne des situations dans lesquelles l’opérateur peut ne pas être tenu de supporter ces coûts et dépenses.
 
-1. Le présent Protocole additionnel s’applique au dommage résultant d’organismes
-vivants modifiés trouvant leurs origines dans un mouvement transfrontière. Les
-organismes vivants modifiés visés sont ceux:
-a)
+<sup>6.</sup> Les décisions de l’autorité compétente qui exigent de l’opérateur qu’il prenne des mesures d’intervention devraient être motivées. Ces décisions devraient être notifiées à l’opérateur. Le droit interne prévoit l’existence de recours, y compris la possibilité d’une révision administrative ou judiciaire de ces décisions. L’autorité compétente informe également l’opérateur des recours disponibles, conformément au droit interne. L’utilisation de tels recours n’empêche pas l’autorité compétente de prendre des mesures d’intervention dans les circonstances appropriées, sauf indication contraire prévue par le droit interne.
 
-destinés à être utilisés directement pour l’alimentation humaine ou animale,
-ou à être transformés;
+<sup>7.</sup> En appliquant cet article et afin de définir les mesures d’intervention spécifiques que l’autorité compétente prendra ou exigera, les Parties peuvent, le cas échéant, déterminer si les mesures d’intervention sont déjà prévues par le droit interne sur la responsabilité civile.
 
-b)
+<sup>8.</sup> Les mesures d’intervention sont mises en œuvre conformément au droit interne.
 
-destinés à être utilisés en milieu confiné;
+###### Art. 6 Exemptions
 
-c)
+<sup>1.</sup>
 
-destinés à être introduits intentionnellement dans l’environnement.
+Les Parties peuvent prévoir, dans leur droit interne, les exemptions suivantes:
 
-2. S’agissant des mouvements transfrontières intentionnels, le présent Protocole
-additionnel s’applique au dommage résultant de toute utilisation autorisée des organismes vivants modifiés mentionnés au par. 1.
-3. Le présent Protocole additionnel s’applique également au dommage résultant de
-mouvements transfrontières non intentionnels prévus à l’art. 17 du Protocole ainsi
-qu’au dommage résultant de mouvements transfrontières illicites prévus à l’art. 25
-du Protocole.
-4. Le présent Protocole additionnel s’applique au dommage résultant d’un mouvement transfrontière d’organismes vivants modifiés qui a débuté après l’entrée en
-vigueur du présent Protocole additionnel pour la Partie vers la juridiction de laquelle
-a eu lieu le mouvement transfrontière.
-5. Le présent Protocole additionnel s’applique au dommage survenu dans des zones
-situées dans les limites de la juridiction nationale des Parties.
-6. Les Parties peuvent utiliser les critères définis par leur droit interne pour traiter le
-dommage survenant dans les limites de leur juridiction nationale.
-7. Le droit interne mettant en oeuvre le présent Protocole additionnel s’applique
-également au dommage résultant des mouvements transfrontières d’organismes
-vivants modifiés en provenance de pays non Parties.
-Art. 4
+- a) cas fortuit ou force majeure, et
+- b) conflit armé ou troubles civils.
 
-Lien de causalité
+<sup>2.</sup> Les Parties peuvent prévoir, dans leur droit interne, les autres exemptions ou mesures d’atténuation qu’elles jugent appropriées.
 
-Un lien de causalité est établi entre le dommage et l’organisme vivant modifié en
-question et ce, conformément au droit interne.
-Art. 5
-
-Mesures d’intervention
-
-1. Lorsqu’un dommage s’est produit, les Parties exigent, sous réserve des conditions
-imposées par l’autorité compétente, que le ou les opérateurs appropriés:
-a)
-
-informent immédiatement l’autorité compétente;
-
-3
-
-0.451.431.1
-
-Protection de la nature, du paysage et des animaux
-
-b)
-
-évaluent le dommage, et
-
-c)
-
-prennent les mesures d’intervention appropriées.
-
-2. L’autorité compétente:
-a)
-
-identifie l’opérateur qui a causé le dommage;
-
-b)
-
-évalue le dommage, et
-
-c)
-
-détermine les mesures d’intervention que devrait prendre l’opérateur.
-
-3. Lorsque des informations pertinentes, y compris les informations scientifiques
-disponibles ou les informations dont dispose le Centre d’échange pour la prévention
-des risques biotechnologiques, indiquent qu’il existe une probabilité suffisante de
-survenance de dommage si des mesures d’intervention ne sont pas prises en temps
-utile, l’opérateur est tenu de prendre des mesures d’intervention appropriées afin
-d’éviter ce dommage.
-4. L’autorité compétente peut prendre les mesures d’intervention appropriées, y
-compris en particulier lorsque l’opérateur ne l’a pas fait.
-5. L’autorité compétente a le droit de recouvrer auprès de l’opérateur les coûts liés à
-l’évaluation du dommage et à la prise de toute mesure d’intervention appropriée
-ainsi que les coûts et dépenses accessoires y afférents. Les Parties peuvent prévoir
-dans leur droit interne des situations dans lesquelles l’opérateur peut ne pas être tenu
-de supporter ces coûts et dépenses.
-6. Les décisions de l’autorité compétente qui exigent de l’opérateur qu’il prenne des
-mesures d’intervention devraient être motivées. Ces décisions devraient être notifiées à l’opérateur. Le droit interne prévoit l’existence de recours, y compris la
-possibilité d’une révision administrative ou judiciaire de ces décisions. L’autorité
-compétente informe également l’opérateur des recours disponibles, conformément
-au droit interne. L’utilisation de tels recours n’empêche pas l’autorité compétente de
-prendre des mesures d’intervention dans les circonstances appropriées, sauf indication contraire prévue par le droit interne.
-7. En appliquant cet article et afin de définir les mesures d’intervention spécifiques
-que l’autorité compétente prendra ou exigera, les Parties peuvent, le cas échéant,
-déterminer si les mesures d’intervention sont déjà prévues par le droit interne sur la
-responsabilité civile.
-8. Les mesures d’intervention sont mises en œuvre conformément au droit interne.
-Art. 6
-
-Exemptions
-
-1. Les Parties peuvent prévoir, dans leur droit interne, les exemptions suivantes:
-a)
-
-cas fortuit ou force majeure, et
-
-b)
-
-conflit armé ou troubles civils.
-
-2. Les Parties peuvent prévoir, dans leur droit interne, les autres exemptions ou
-mesures d’atténuation qu’elles jugent appropriées.
-
-4
-
-Responsabilité et réparation. Prot. add. de Nagoya – Kuala Lumpur
-
-Art. 7
-
-0.451.431.1
-
-Délais
+###### Art. 7 Délais
 
 Les Parties peuvent prévoir, dans leur droit interne:
-a)
 
-des délais relatifs et/ou absolus y compris en ce qui concerne les mesures
-d’intervention, et
+- a) des délais relatifs et/ou absolus y compris en ce qui concerne les mesures d’intervention, et
+- b) le début de la période à laquelle un délai s’applique.
 
-b)
+###### Art. 8 Limites financières
 
-le début de la période à laquelle un délai s’applique.
+Les Parties peuvent prévoir, dans leur droit interne, des limites financières pour le recouvrement des coûts et dépenses liés aux mesures d’intervention.
 
-Art. 8
+###### Art. 9 Droit de recours
 
-Limites financières
+Le présent Protocole additionnel ne limite ni ne restreint aucun des droits de recours ou d’indemnisation dont peut disposer un opérateur à l’endroit de toute autre personne.
 
-Les Parties peuvent prévoir, dans leur droit interne, des limites financières pour le
-recouvrement des coûts et dépenses liés aux mesures d’intervention.
-Art. 9
+###### Art. 10 Garantie financière
 
-Droit de recours
+<sup>1.</sup> Les Parties se réservent le droit de prévoir des dispositions de garantie financière dans leur droit interne.
 
-Le présent Protocole additionnel ne limite ni ne restreint aucun des droits de recours
-ou d’indemnisation dont peut disposer un opérateur à l’endroit de toute autre personne.
-Art. 10
+<sup>2.</sup> Les Parties exercent le droit mentionné au par. 1 ci-dessus conformément à leurs droits et obligations prévus dans le droit international, compte tenu des trois derniers paragraphes du préambule du Protocole.
 
-Garantie financière
+<sup>3.</sup>
 
-1. Les Parties se réservent le droit de prévoir des dispositions de garantie financière
-dans leur droit interne.
-2. Les Parties exercent le droit mentionné au par. 1 ci-dessus conformément à leurs
-droits et obligations prévus dans le droit international, compte tenu des trois derniers
-paragraphes du préambule du Protocole.
-3. La première réunion de la Conférence des Parties siégeant en tant que réunion
-des Parties au Protocole après l’entrée en vigueur du Protocole additionnel
-demandera au Secrétaire exécutif d’entreprendre une étude complète abordant entre
-autres:
-a)
+La première réunion de la Conférence des Parties siégeant en tant que réunion des Parties au Protocole après l’entrée en vigueur du Protocole additionnel demandera au Secrétaire exécutif d’entreprendre une étude complète abordant entre autres:
 
-les modalités de mécanismes de garantie financière;
+- a) les modalités de mécanismes de garantie financière;
+- b) une évaluation des impacts environnementaux, économiques et sociaux de tels mécanismes, en particulier sur les pays en développement, et
+- c) l’identification des organismes appropriés pour fournir la garantie financière.
 
-b)
+###### Art. 11 Responsabilité des États pour des faits internationalement illicites
 
-une évaluation des impacts environnementaux, économiques et sociaux de
-tels mécanismes, en particulier sur les pays en développement, et
+Le présent Protocole additionnel ne porte pas atteinte aux droits et obligations des États relevant des règles du droit international général qui visent la responsabilité des États pour des faits internationalement illicites.
 
-c)
+###### Art. 12 Application et lien avec la responsabilité civile
 
-l’identification des organismes appropriés pour fournir la garantie financière.
+<sup>1.</sup>
 
-Art. 11
+Les Parties prévoient, dans leur droit interne, des règles et procédures propres à remédier au dommage. Pour s’acquitter de cette obligation, elles prévoient des mesures d’intervention conformes au présent Protocole additionnel et peuvent s’il y a lieu:
 
-Responsabilité des Etats pour des faits internationalement illicites
+- a) appliquer leur droit interne existant, y compris, le cas échéant, des règles et procédures générales applicables à la responsabilité civile;
+- b) appliquer ou élaborer des règles et procédures de responsabilité civile conçues spécifiquement à cet effet, ou
+- c) appliquer ou élaborer une combinaison des deux.
 
-Le présent Protocole additionnel ne porte pas atteinte aux droits et obligations des
-Etats relevant des règles du droit international général qui visent la responsabilité
-des États pour des faits internationalement illicites.
-Art. 12
+<sup>2.</sup>
 
-Application et lien avec la responsabilité civile
+Les Parties, en vue de prévoir dans leur droit interne des règles et procédures adéquates relatives à la responsabilité civile en cas de préjudice matériel ou personnel associé au dommage tel que défini à l’al. b) du par. 2 de l’art. 2:
 
-1. Les Parties prévoient, dans leur droit interne, des règles et procédures propres à
-remédier au dommage. Pour s’acquitter de cette obligation, elles prévoient des
-mesures d’intervention conformes au présent Protocole additionnel et peuvent s’il y
-a lieu:
-5
+- a) continuent d’appliquer leur droit général existant sur la responsabilité civile;
+- b) élaborent et appliquent ou continuent d’appliquer leur droit sur la responsabilité civile spécifiquement à cet effet, ou
+- c) élaborent et appliquent ou continuent d’appliquer une combinaison des deux.
 
-0.451.431.1
+<sup>3.</sup>
 
-Protection de la nature, du paysage et des animaux
+Dans l’élaboration de leur droit sur la responsabilité civile dont mention est faite aux al. b) ou c) des par. 1 ou 2 ci-dessus, les Parties abordent, selon qu’il convient, les éléments suivants entre autres:
 
-a)
+- a) le dommage;
+- b) la norme de responsabilité, y compris la responsabilité objective ou la responsabilité pour faute;
+- c) la canalisation de la responsabilité, le cas échéant;
+- d) le droit de recours.
 
-appliquer leur droit interne existant, y compris, le cas échéant, des règles et
-procédures générales applicables à la responsabilité civile;
+###### Art. 13 Évaluation et examen
 
-b)
+La Conférence des Parties siégeant en tant que réunion des Parties au Protocole effectue un examen de l’efficacité du présent Protocole additionnel cinq ans après son entrée en vigueur puis ensuite tous les cinq ans, à condition que les informations nécessaires à cet examen aient été fournies par les Parties. Cet examen est effectué dans le contexte de l’évaluation et de l’examen du Protocole comme précisé à l’art. 35 du Protocole, à moins que les Parties au présent Protocole additionnel n’en décident autrement. Le premier examen devra comprendre un examen de l’efficacité des art. 10 et 12.
 
-appliquer ou élaborer des règles et procédures de responsabilité civile conçues spécifiquement à cet effet, ou
+###### Art. 14 Conférence des Parties siégeant en tant que réunion <br>des Parties au Protocole
 
-c)
+<sup>1.</sup> Sous réserve du par. 2 de l’art. 32 de la Convention[^4], la Conférence des Parties siégeant en tant que réunion des Parties au Protocole sert de réunion des Parties au présent Protocole additionnel.
 
-appliquer ou élaborer une combinaison des deux.
+<sup>2.</sup> La Conférence des Parties siégeant en tant que réunion des Parties au Protocole suit l’application du présent Protocole additionnel et prend, dans le cadre de son mandat, les décisions nécessaires pour en favoriser une application effective. Elle s’acquitte des fonctions qui lui sont assignées par le présent Protocole additionnel et, *mutatis mutandis*, de celles qui lui sont assignées par les al. a) et f) du par. 4 de l’art. 29 du Protocole.
 
-2. Les Parties, en vue de prévoir dans leur droit interne des règles et procédures
-adéquates relatives à la responsabilité civile en cas de préjudice matériel ou personnel associé au dommage tel que défini à l’al. b) du par. 2 de l’art. 2:
-a)
+###### Art. 15 Secrétariat
 
-continuent d’appliquer leur droit général existant sur la responsabilité civile;
+Le Secrétariat établi en vertu de l’art. 24 de la Convention[^5] fait fonction de secrétariat du présent Protocole additionnel.
 
-b)
+###### Art. 16 Relations avec la Convention et le Protocole
 
-élaborent et appliquent ou continuent d’appliquer leur droit sur la responsabilité civile spécifiquement à cet effet, ou
+<sup>1.</sup> Le présent Protocole additionnel complète le Protocole, et ne modifie ni amende le Protocole.
 
-c)
+<sup>2.</sup> Le présent Protocole additionnel ne porte pas atteinte aux droits et aux obligations des Parties au présent Protocole additionnel en vertu de la Convention[^6] et du Protocole.
 
-élaborent et appliquent ou continuent d’appliquer une combinaison des deux.
+<sup>3.</sup> Sauf disposition contraire dans le présent Protocole additionnel, les dispositions de la Convention et du Protocole s’appliquent, *mutatis mutandis*, au présent Protocole additionnel.
 
-3. Dans l’élaboration de leur droit sur la responsabilité civile dont mention est faite
-aux al. b) ou c) des par. 1 ou 2 ci-dessus, les Parties abordent, selon qu’il convient,
-les éléments suivants entre autres:
-a)
+<sup>4.</sup> Sous réserve du par. 3 ci-dessus, le présent Protocole additionnel ne porte pas atteinte aux droits et obligations d’une Partie en vertu du droit international.
 
-le dommage;
+###### Art. 17 Signature
 
-b)
+Le présent Protocole additionnel est ouvert à la signature des Parties au Protocole au Siège de l’Organisation des Nations Unies à New York du 7 mars 2011 au 6 mars 2012.
 
-la norme de responsabilité, y compris la responsabilité objective ou la responsabilité pour faute;
+###### Art. 18 Entrée en vigueur
 
-c)
+<sup>1.</sup> Le présent Protocole additionnel entre en vigueur le quatre-vingt-dixième jour suivant la date de dépôt du quarantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion par les États ou les organisations régionales d’intégration économique qui sont Parties au Protocole.
 
-la canalisation de la responsabilité, le cas échéant;
+<sup>2.</sup> Le présent Protocole additionnel entre en vigueur pour un État ou une organisation régionale d’intégration économique qui le ratifie, l’accepte, l’approuve ou y adhère après le dépôt du quarantième instrument mentionné au par. 1 ci-dessus, soit le quatre-vingtdixième jour après la date de dépôt par cet État ou par cette organisation régionale d’intégration économique de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à la date à laquelle le Protocole entre en vigueur pour cet État ou pour cette organisation régionale d’intégration économique, la date la plus tardive étant retenue.
 
-d)
+<sup>3.</sup> Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme venant s’ajouter aux instruments déjà déposés par les États membres de ladite organisation.
 
-le droit de recours.
-
-Art. 13
-
-Évaluation et examen
-
-La Conférence des Parties siégeant en tant que réunion des Parties au Protocole
-effectue un examen de l’efficacité du présent Protocole additionnel cinq ans après
-son entrée en vigueur puis ensuite tous les cinq ans, à condition que les informations
-nécessaires à cet examen aient été fournies par les Parties. Cet examen est effectué
-dans le contexte de l’évaluation et de l’examen du Protocole comme précisé à
-l’art. 35 du Protocole, à moins que les Parties au présent Protocole additionnel n’en
-décident autrement. Le premier examen devra comprendre un examen de l’efficacité
-des art. 10 et 12.
-Art. 14
-
-Conférence des Parties siégeant en tant que réunion
-des Parties au Protocole
-
-1. Sous réserve du par. 2 de l’art. 32 de la Convention4, la Conférence des Parties
-siégeant en tant que réunion des Parties au Protocole sert de réunion des Parties au
-présent Protocole additionnel.
-2. La Conférence des Parties siégeant en tant que réunion des Parties au Protocole
-suit l’application du présent Protocole additionnel et prend, dans le cadre de son
-mandat, les décisions nécessaires pour en favoriser une application effective. Elle
-4
-
-6
-
-RS 0.451.43
-
-Responsabilité et réparation. Prot. add. de Nagoya – Kuala Lumpur
-
-0.451.431.1
-
-s’acquitte des fonctions qui lui sont assignées par le présent Protocole additionnel et,
-mutatis mutandis, de celles qui lui sont assignées par les al. a) et f) du par. 4 de
-l’art. 29 du Protocole.
-Art. 15
-
-Secrétariat
-
-Le Secrétariat établi en vertu de l’art. 24 de la Convention5 fait fonction de secrétariat du présent Protocole additionnel.
-Art. 16
-
-Relations avec la Convention et le Protocole
-
-1. Le présent Protocole additionnel complète le Protocole, et ne modifie ni amende
-le Protocole.
-2. Le présent Protocole additionnel ne porte pas atteinte aux droits et aux obligations des Parties au présent Protocole additionnel en vertu de la Convention6 et du
-Protocole.
-3. Sauf disposition contraire dans le présent Protocole additionnel, les dispositions
-de la Convention et du Protocole s’appliquent, mutatis mutandis, au présent Protocole additionnel.
-4. Sous réserve du par. 3 ci-dessus, le présent Protocole additionnel ne porte pas
-atteinte aux droits et obligations d’une Partie en vertu du droit international.
-Art. 17
-
-Signature
-
-Le présent Protocole additionnel est ouvert à la signature des Parties au Protocole au
-Siège de l’Organisation des Nations Unies à New York du 7 mars 2011 au 6 mars
-2012.
-Art. 18
-
-Entrée en vigueur
-
-1. Le présent Protocole additionnel entre en vigueur le quatre-vingt-dixième jour
-suivant la date de dépôt du quarantième instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion par les États ou les organisations régionales d’intégration économique qui sont Parties au Protocole.
-2. Le présent Protocole additionnel entre en vigueur pour un État ou une organisation régionale d’intégration économique qui le ratifie, l’accepte, l’approuve ou y
-adhère après le dépôt du quarantième instrument mentionné au par. 1 ci-dessus, soit
-le quatre-vingtdixième jour après la date de dépôt par cet État ou par cette organisation régionale d’intégration économique de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à la date à laquelle le Protocole entre en
-vigueur pour cet État ou pour cette organisation régionale d’intégration économique,
-la date la plus tardive étant retenue.
-
-5
-6
-
-RS 0.451.43
-RS 0.451.43
-
-7
-
-0.451.431.1
-
-Protection de la nature, du paysage et des animaux
-
-3. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme venant s’ajouter
-aux instruments déjà déposés par les États membres de ladite organisation.
-Art. 19
-
-Réserves
+###### Art. 19 Réserves
 
 Aucune réserve ne peut être faite au présent Protocole additionnel.
-Art. 20
 
-Dénonciation
+###### Art. 20 Dénonciation
 
-1. A l’expiration d’un délai de deux ans à compter de la date d’entrée en vigueur du
-présent Protocole additionnel à l’égard d’une Partie, cette Partie peut dénoncer le
-présent Protocole additionnel par notification écrite au Dépositaire.
-2. Cette dénonciation prend effet à l’expiration d’un délai d’un an à compter de la
-date de sa réception par le Dépositaire, ou à toute date ultérieure qui pourra être
-spécifiée dans ladite notification.
-3. Toute partie qui dénonce le Protocole conformément à l’art. 39 du Protocole est
-considérée comme ayant également dénoncé le présent Protocole additionnel.
-Art. 21
+<sup>1.</sup> À l’expiration d’un délai de deux ans à compter de la date d’entrée en vigueur du présent Protocole additionnel à l’égard d’une Partie, cette Partie peut dénoncer le présent Protocole additionnel par notification écrite au Dépositaire.
 
-Textes faisant foi
+<sup>2.</sup> Cette dénonciation prend effet à l’expiration d’un délai d’un an à compter de la date de sa réception par le Dépositaire, ou à toute date ultérieure qui pourra être spécifiée dans ladite notification.
 
-L’original du présent Protocole additionnel, dont les textes anglais, arabe, chinois,
-espagnol, français et russe font également foi, sera déposé auprès du Secrétaire
-général de l’Organisation des Nations Unies.
-En foi de quoi les soussignés, à ce dûment habilités, ont signé le présent Protocole
-additionnel.
+<sup>3.</sup> Toute partie qui dénonce le Protocole conformément à l’art. 39 du Protocole est considérée comme ayant également dénoncé le présent Protocole additionnel.
+
+###### Art. 21 Textes faisant foi
+
+L’original du présent Protocole additionnel, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies.
+
+*En foi de quoi*les soussignés, à ce dûment habilités, ont signé le présent Protocole additionnel.
+
 Fait à Nagoya le quinzième jour du mois d’octobre de l’an deux mil dix.
+
 (Suivent les signatures)
 
-8
+Champ d’application le 29 janvier 2020
 
-0.451.431.1
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Albanie | 29 janvier | 2013 A | 5 mars | 2018 |
+| Allemagne | 27 août | 2013 | 5 mars | 2018 |
+| Bulgarie | 6 décembre | 2012 | 5 mars | 2018 |
+| Burkina Faso | 4 octobre | 2013 A | 5 mars | 2018 |
+| Cambodge | 30 août | 2013 A | 5 mars | 2018 |
+| Congo (Brazzaville) | 16 mai | 2016 A | 5 mars | 2018 |
+| Congo (Kinshasa) | 4 octobre | 2017 A | 5 mars | 2018 |
+| Corée (Nord) | 1<sup>er</sup> octobre | 2019 A | 30 décembre | 2019 |
+| Croatie | 6 septembre | 2019 A | 5 décembre | 2019 |
+| Cuba | 26 avril | 2017 A | 5 mars | 2018 |
+| Danemark <sup>a</sup> | 25 février | 2015 | 5 mars | 2018 |
+| Émirats arabes unis | 12 septembre | 2014 A | 5 mars | 2018 |
+| Espagne | 4 décembre | 2012 | 5 mars | 2018 |
+| Estonie | 6 février | 2015 A | 5 mars | 2018 |
+| Eswatini | 21 septembre | 2016 A | 5 mars | 2018 |
+| Finlande | 25 avril | 2014 | 5 mars | 2018 |
+| France | 1<sup>er</sup> octobre | 2019 | 30 décembre | 2019 |
+| Guinée-Bissau | 24 septembre | 2013 | 5 mars | 2018 |
+| Hongrie | 9 décembre | 2013 | 5 mars | 2018 |
+| Inde | 19 décembre | 2014 | 5 mars | 2018 |
+| Irlande | 14 janvier | 2013 | 5 mars | 2018 |
+| Italie | 9 avril | 2019 | 8 juillet | 2019 |
+| Japon | 5 décembre | 2017 | 5 mars | 2018 |
+| Lettonie | 30 novembre | 2011 | 5 mars | 2018 |
+| Libéria | 17 août | 2015 A | 5 mars | 2018 |
+| Lituanie | 6 décembre | 2012 | 5 mars | 2018 |
+| Luxembourg | 14 mai | 2013 | 5 mars | 2018 |
+| Mali | 23 juin | 2016 A | 5 mars | 2018 |
+| Mexique | 26 septembre | 2012 | 5 mars | 2018 |
+| Moldova | 30 juillet | 2018 | 28 octobre | 2018 |
+| Mongolie | 21 mai | 2013 | 5 mars | 2018 |
+| Norvège | 1<sup>er</sup> novembre | 2012 A | 5 mars | 2018 |
+| Ouganda | 25 juin | 2014 A | 5 mars | 2018 |
+| Pays-Bas <sup>b</sup> | 30 décembre | 2013 | 5 mars | 2018 |
+| Roumanie | 4 octobre | 2013 | 5 mars | 2018 |
+| Royaume-Uni | 17 mars | 2015 | 5 mars | 2018 |
+| République centrafricaine | 15 juin | 2017 | 5 mars | 2018 |
+| République tchèque | 13 février | 2012 | 5 mars | 2018 |
+| Slovaquie | 28 avril | 2015 | 5 mars | 2018 |
+| Slovénie | 8 mai | 2014 | 5 mars | 2018 |
+| Suisse | 27 octobre | 2014 | 5 mars | 2018 |
+| Suède | 12 octobre | 2012 | 5 mars | 2018 |
+| Syrie | 5 novembre | 2012 A | 5 mars | 2018 |
+| Togo | 8 février | 2016 | 5 mars | 2018 |
+| Union européenne* | 21 mars | 2013 | 5 mars | 2018 |
+| Venezuela | 10 octobre | 2018 A | 8 janvier | 2019 |
+| Vietnam | 23 avril | 2014 A | 5 mars | 2018 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique ni au Groënland ni aux îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-Responsabilité et réparation. Prot. add. de Nagoya – Kuala Lumpur
-
-Champ d’application le 22 janvier 20187
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Albanie
-Allemagne
-Bulgarie
-Burkina Faso
-Cambodge
-Congo (Brazzaville)
-Congo (Kinshasa)
-Cuba
-Danemarka
-Emirats arabes unis
-Espagne
-Estonie
-Finlande
-Guinée-Bissau
-Hongrie
-Inde
-Irlande
-Japon
-Lettonie
-Libéria
-Lituanie
-Luxembourg
-Mali
-Mexique
-Mongolie
-Norvège
-Ouganda
-Pays-Basb
-Roumanie
-Royaume-Uni
-République centrafricaine
-République tchèque
-Slovaquie
-Slovénie
-Suisse
-Suède
-
-29 janvier
-27 août
-6 décembre
-4 octobre
-30 août
-16 mai
-4 octobre
-26 avril
-25 février
-12 septembre
-4 décembre
-6 février
-25 avril
-24 septembre
-9 décembre
-19 décembre
-14 janvier
-5 décembre
-30 novembre
-17 août
-6 décembre
-14 mai
-23 juin
-26 septembre
-21 mai
-1er novembre
-25 juin
-30 décembre
-4 octobre
-17 mars
-15 juin
-13 février
-28 avril
-8 mai
-27 octobre
-12 octobre
-
-7
-
-Entrée en vigueur
-
-2013 A
-2013
-2012
-2013 A
-2013 A
-2016 A
-2017 A
-2017 A
-2015
-2014 A
-2012
-2015 A
-2014
-2013
-2013
-2014
-2013
-2017
-2011
-2015 A
-2012
-2013
-2016 A
-2012
-2013
-2012 A
-2014 A
-2013
-2013
-2015
-2017
-2012
-2015
-2014
-2014
-2012
-
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-9
-
-0.451.431.1
-
-Protection de la nature, du paysage et des animaux
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Swaziland
-Syrie
-Togo
-Union européenne*
-Vietnam
-
-21 septembre
-5 novembre
-8 février
-21 mars
-23 avril
-
-Entrée en vigueur
-
-2016 A
-2012 A
-2016
-2013
-2014 A
-
-5 mars
-5 mars
-5 mars
-5 mars
-5 mars
-
-2018
-2018
-2018
-2018
-2018
-
-* Réserves et déclarations
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
-réserves et déclarations de la Suisse. Les textes en français et en anglais pourront être
-consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-a Le Protocole ne s’applique ni au Groënland ni aux îles Féroé.
-b Pour le Royaume en Europe.
-
-10
+[^1]: RO 2018 881
+[^2]: RS 0.451.431
+[^3]: RS 0.451.43
+[^4]: RS 0.451.43
+[^5]: RS 0.451.43
+[^6]: RS 0.451.43
