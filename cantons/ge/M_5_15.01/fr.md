@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/180167/fr"
+version: "2020-01-29"
+source: "https://www.lexfind.ch/tolv/190832/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -90,12 +90,12 @@ Art. 11 Contrats « corridors biologiques »
 1 L’office cantonal(5), en collaboration avec les acteurs concernés, définit les enjeux transfrontaliers en relation avec les continuums et corridors biologiques.
 2 Il élabore les contrats « corridors biologiques » avec ses partenaires transfrontaliers, en particulier avec les structures du groupement local de coopération transfrontalière du Grand
 Genève, afin d'identifier les mesures à mettre en œuvre, pour une période de 5 ans.
+
 3 Il assure la coordination des contrats et le suivi des mesures.
 4 La signature de ces contrats au nom de la République et canton de Genève est déléguée par le Conseil d'Etat au conseiller d'Etat représentant le département chargé de la nature et
 du paysage.
 5 Peuvent être parties à ces contrats :
 a) la République et canton de Genève;
-
 b) les communes;
 c) les associations;
 d) les établissements de droit public;
@@ -139,9 +139,7 @@ Chapitre V Fonds en faveur de la biodiversité
 Art. 17 Modalités d'octroi des financements
 1 Le fonds en faveur de la biodiversité assure la traçabilité des montants versés et redistribués, en particulier les financements fédéraux prévus à l'article 11, alinéa 1, lettres b et e, de
 la loi.
-2 L'article 18A du règlement sur la conservation de la végétation arborée, du 27 octobre 1999, régit les contributions et subventions prévues à l'article 11, alinéa 1, lettre d, et alinéa 2,
-lettre g, de la loi.
-3 Les mesures compensatoires ne peuvent être financées par le présent règlement.
+2 Les mesures compensatoires ne peuvent être financées par le présent règlement. (6)
 Art. 18 Critères
 L’office cantonal (5) définit, en collaboration avec la commission, les critères d'octroi des financements et élabore, au besoin, des directives en la matière, qui sont rendues publiques.
 Art. 19 Réserve
@@ -180,12 +178,14 @@ R d'application de la loi sur la biodiversité
 15.06.2016
 04.09.2018
 18.02.2019
+22.01.2020
 
 15.05.2014
 17.05.2016
 01.07.2016
 04.09.2018
 18.02.2019
+29.01.2020
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/4)
@@ -193,3 +193,4 @@ Modifications :
 3. n.t. : 20/4
 4. n.t. : rectification selon 7C/1, B 2 05 (14/2a, 15/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 2/1 phr. 1, 3, 4/1, 4/4, 5/2h, 5/3, 6 phr. 1, 7/1, 9/2, 10/1, 11/1, 12/1, 14/1, 14/2 phr. 1, 16/1, 16/3, 18, 20/1, 20/4)
+6. a. : 17/2 (d. : 17/3 >> 17/2)
