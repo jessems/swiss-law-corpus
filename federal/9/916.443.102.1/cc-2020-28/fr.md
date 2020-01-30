@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200125-fr-pdf-a.pdf"
+version: "2020-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 25 janvier 2020)
+du 16 janvier 2020 (Etat le 31 janvier 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -53,18 +53,16 @@ RS 916.40
 2
 RS 916.443.11
 3
-Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police
-sanitaire régissant la production, la transformation, la distribution et l’introduction des
-produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003,
+Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003,
 p. 11; modifiée en dernier lieu par la directive 2013/20/UE, JO L 158 du 10.6.2013,
 p. 234
 
 1
 
 916.443.102.1
-
-Production agricole
-
+Mesures
+destinées à prévenir l’introduction de l’influenza aviaire présente
+dans certains États membres de l’Union européenne. O de l’OSAV
 a.
 
 proviennent des zones de protection, si l’importateur peut établir que les
@@ -95,15 +93,14 @@ La présente ordonnance entre en vigueur le 18 janvier 20206.
 5
 6
 
-2
-
-Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures
-communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE,
-JO L 10 du 14 janvier 2006, p. 16; modifiée en dernier lieu par la décision d’exécution
-(UE) 2018/662, JO L 110 du 30.4.2018, p. 134
+Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10
+du 14 janvier 2006, p. 16; modifiée en dernier lieu par la décision d’exécution (UE)
+2018/662, JO L 110 du 30.4.2018, p. 134
 RO 2016 3883, 2017 2545 5243, 2019 2951
 Publication urgente du 17 janvier 2020 au sens de l’art 7, al. 3, de la loi du 18 juin 2004
 sur les publications officielles (RS 170.512)
+
+2
 
 Mesures destinées à prévenir l’introduction de l’influenza aviaire présente
 dans certains États membres de l’Union européenne. O de l’OSAV
@@ -116,8 +113,8 @@ Annexe7
 États membres et zones concernés
 1
 
-Zones de protection et zones de surveillance dans
-les États membres de l’UE concernés
+Zones de protection et zones de surveillance dans les États
+membres de l’UE concernés
 
 Les États membres de l’UE concernés ainsi que les zones de protection et les zones
 de surveillance sont inscrits dans la décision d’exécution suivante:
@@ -129,12 +126,12 @@ Décision d’exécution
 (UE) 2020/47
 
 Décision d’exécution (UE) 2020/47 de la Commission du
-20 janvier 2020 concernant des mesures de protection motivées par la
-détection de l’influenza aviaire hautement pathogène de sous-type
-H5N8 dans certains États membres, version du JO L 16 du 21.1.2020,
-p. 31.
+20 janvier 2020 concernant des mesures de protection motivées
+par la détection de l’influenza aviaire hautement pathogène de soustype H5N8 dans certains États membres, JO L 16 du 21.1.2020, p. 31;
+modifiée par la décision d’exécution (UE) 2020/114, JO L 21
+du 27.1.2020, p. 20
 
-Dans son annexe, la décision d’exécution (UE) 2020/470 énumère les zones de protection et les zones de surveillance comme suit:
+Dans son annexe, la décision d’exécution (UE) 2020/47 énumère les zones de protection et les zones de surveillance comme suit:
 Partie A
 
 Zones de protection
@@ -153,16 +150,18 @@ Hongrie
 Pologne
 Roumanie
 Slovaquie
+Tchéquie
 
 7
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 janv 2020, en vigueur depuis le
-25 janv. 2020 (RO 2020 255).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 29 janv. 2020, en vigueur depuis le
+31 janv. 2020 (RO 2020 357).
 
 3
 
 916.443.102.1
+Mesures
+destinées à prévenir l’introduction de l’influenza aviaire présente
+dans certains États membres de l’Union européenne. O de l’OSAV
 
 4
-
-Production agricole
