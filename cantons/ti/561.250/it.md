@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Regolamento concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2019-04-05"
-source: "https://www.lexfind.ch/tolv/111741/it"
+version: "2020-01-31"
+source: "https://www.lexfind.ch/tolv/182532/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
@@ -65,24 +65,34 @@ carrello completo (26 transenne), al giorno
 fr. 200.–
 – in caso di uso prolungato possono essere applicate tariffe
 speciali secondo accordi particolari.
-b) Tasse di cancelleria
+b) Tasse di cancelleria2
 –
 tassa per il rilascio dell’autorizzazione per l’organizzazione
-di lotterie, tombole, pesche di beneficienza, ruote della
-fortuna, riffe e giochi analoghi
+di lotterie, tombole, pesche di beneficienza, ruote
+della fortuna, riffe e giochi analoghi
 fr. 30.–
 –
 tassa per il rilascio di autorizzazioni in ambito di agenzie di
 sicurezza private
 fr. 30.–
 –
-tassa per il dissequestro di armi non soggette a permesso
-di acquisto
+tassa per il dissequestro di armi non soggette a permesso di
+Acquisto
 fr. 50.–
 –
-tassa per il rilascio dell’autorizzazione per la chiusura strade fr. 60.–
+tassa per il rilascio dell’autorizzazione per la chiusura strade
+fr. 60.–
+–
 tassa per la decisione di divieto di accedere ad una
 determinata area in ambito di manifestazioni sportive
+fr. 150.–
+–
+tassa per la decisione dell’obbligo di presentarsi in ambito di
+manifestazioni sportive
+fr. 150.–
+–
+tassa per la decisione del fermo preventivo di polizia in ambito
+di manifestazioni sportive
 fr. 150.–
 –
 tassa per notifica dell’esercizio della prostituzione (LProst)
@@ -101,30 +111,31 @@ fr. 3.–
 tassa forfettaria per invio di un rapporto di polizia online
 fr. 30.–
 –
-rilascio copia del formulario «incidente della circolazione
-per il quale non si è proceduto all’accertamento dei fatti»,
-tassa unica
+rilascio copia del formulario «incidente della circolazione per
+il quale non si è proceduto all’accertamento dei fatti», tassa
+unica
 fr. 10.–
-–
-fax, per ogni pagina inviata:
-– in Svizzera
-fr. 1.–
-– all’estero
-fr. 2.–
-– e-mail
-fr. 1.–
-c) Interventi di polizia
 1
+2
 
 Art. modificato dal R 3.4.2019; in vigore dal 5.4.2019 - BU 2019, 129 e 142.
+Lett. modificata dal R 29.1.2020; in vigore dal 31.1.2020 - BU 2020, 25.
 1
 
 561.250
 –
+fax, per ogni pagina inviata:
+–
+in Svizzera
+–
+all’estero
+–
+e-mail
+c) Interventi di polizia
+–
 scorte e sorveglianze per trasporti, manifestazioni e simili:
 –
 tassa base
-fr. 60.–
 –
 costi del personale, dei veicoli e del materiale come alla lett. a)
 Per manifestazioni senza scopo di lucro può essere
@@ -133,14 +144,12 @@ Servizio d’ordine o di circolazione in occasione di manifestazioni
 private, sportive, commerciali o altro:
 –
 tassa base
-fr. 60.–
 –
 costi del personale, dei veicoli e del materiale come alla lett. a)
 Intervento di polizia per accompagnamento di minori, in stato
 alterato, al domicilio
 –
 tassa base
-fr. 60.–
 –
 costi del personale, dei veicoli e del materiale come alla lett. a)
 –
@@ -149,21 +158,17 @@ Altri interventi di polizia straordinari e ingiustificati possono essere
 fatturati secondo gli stessi criteri:
 –
 tassa base
-fr. 60.–
 –
 costi del personale, dei veicoli e del materiale come alla lett. a)
 d) Allarmi collegati alla polizia
 Allarmi direttamente collegati con la polizia:
 –
 tassa mensile d’abbonamento
-fr. 60.–
 –
 intervento per falso allarme, tassa base
-fr. 200.–
 –
 dal quinto falso allarme in un anno, supplemento progressivo
 per ogni intervento di
-fr. 60.–
 Altri allarmi:
 –
 gli altri allarmi, segnatamente quelli per i quali organizzazioni
@@ -175,66 +180,93 @@ e) Accertamenti
 Prestazioni tecniche particolari di Polizia scientifica:
 –
 allestimento ritratti segnaletici identikit
-fr. 200.–
 –
 ricerca punzonatura su metallo
-fr. 150.–
 –
 ricerca polvere da sparo, per ogni mano
-fr. 100.–
 –
 ricerca tracce biologiche:
-– test indicativi (Peroxtesmo, Hemastix, Phosphatesmo ecc.) fr. 100.–
+– test indicativi (Peroxtesmo, Hemastix, Phosphatesmo ecc.)
 – test di conferma (OBTI-test, PSA ecc.)
-fr. 200.–
 –
 esame e rilievo della falsificazione o contraffazione di un
 documento di identità
-fr. 200.–
 –
 ricerca di tracce latenti su documenti (ESDA)
-fr. 100.–
 –
 test per accertamento preliminare stupefacenti
-fr. 100.–
 –
 test per ricerca stupefacenti nell’urina
-fr. 150.–
 –
-test indicativo per ricerche sostanze acceleranti (per analisi) fr. 100.–
+test indicativo per ricerche sostanze acceleranti (per analisi)
 –
 rilievi Luminol/Bluestar
-fr. 500.–
 –
 allestimento sex-kit
-fr. 500.–
 Altri accertamenti:
 –
 preparazione di esche tradizionali
-fr. 100.–
 –
 identificazione indirizzo IP assegnato univocamente
-fr. 9.–
 –
 identificazione indirizzo IP non assegnato univocamente
 (NAT)
-fr. 200.–
 –
 identificazione n. telefonici (per ogni n. richiesto)
-fr. 9.–
 –
 spazio memoria utilizzato per salvare dati (ogni terabyte)
-fr. 100.–
 –
 accertamento con etilometro precursore (quando positivo)
-fr. 30.–
 –
 accertamento con etilometro probatorio (quando positivo)
-fr. 100.–
 –
-accertamento uso stupefacenti (DrugWipe) quando positivo fr. 60.–
+accertamento uso stupefacenti (DrugWipe) quando positivo
 –
 rilevamento delle impronte digitali per procedure
+2
+
+fr.
+fr.
+fr.
+
+1.–
+2.–
+1.–
+
+fr. 60.–
+
+fr. 60.–
+
+fr. 60.–
+
+fr. 60.–
+
+fr. 60.–
+fr. 200.–
+fr. 60.–
+
+fr. 200.–
+fr. 150.–
+fr. 100.–
+fr. 100.–
+fr. 200.–
+fr. 200.–
+fr. 100.–
+fr. 100.–
+fr. 150.–
+fr. 100.–
+fr. 500.–
+fr. 500.–
+fr. 100.–
+fr. 9.–
+fr. 200.–
+fr. 9.–
+fr. 100.–
+fr. 30.–
+fr. 100.–
+fr. 60.–
+
+561.250
 amministrative e private, compresi certificazione e rilascio
 delle copie
 fr. 100.–
@@ -243,9 +275,6 @@ Sono calcolate le spese effettive più:
 –
 una tassa base
 fr. 100.–
-2
-
-561.250
 –
 le tasse di cancelleria come alla lett. b)
 g) Allestimento documentazioni
@@ -367,30 +396,29 @@ Cancellazione dati da dispositivi elettronici:
 –
 cancellazione completa dal dispositivo
 fr. 120.–
-–
-cancellazione selettiva dal dispositivo
-fr. 600.–
-k) Prestazioni varie dipendenti da libero impegno contrattuale
-Prestazioni di selezione:
-–
-organizzazione e gestione delle procedure di selezione
-Costi effettivi
-Prestazioni di formazione:
 3
 
 561.250
 –
+cancellazione selettiva dal dispositivo
+k) Prestazioni varie dipendenti da libero impegno contrattuale
+Prestazioni di selezione:
 –
+organizzazione e gestione delle procedure di selezione
+Prestazioni di formazione:
 –
-
 organizzazione e gestione della formazione per aspiranti
 agenti di polizia, assistenti e ausiliari di polizia
+–
 organizzazione e gestione di corsi di perfezionamento
 e specializzazione per agenti di polizia
+–
 organizzazione e gestione di ogni altro corso a favore
 di terzi, o per partecipazione, da parte di terzi, a corsi
 organizzati dalla polizia
 
+fr. 600.–
+Costi effettivi
 Costi effettivi
 Costi effettivi
 Costi effettivi
