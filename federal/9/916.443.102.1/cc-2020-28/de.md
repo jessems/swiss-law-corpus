@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200125-de-pdf-a.pdf"
+version: "2020-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200131-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 25. Januar 2020)
+vom 16. Januar 2020 (Stand am 31. Januar 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -112,16 +112,18 @@ Schutzzonen und Überwachungszonen in den betroffenen
 Mitgliedstaaten der EU
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen und
-Überwachungszonen werden im folgenden Durchführungsbeschluss festgelegt:
+Überwachungszonen werden im folgenden Durchführungsbeschluss festgelegt
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission vom
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission
 (EU) 2020/47
-20. Januar 2020 betreffend Massnahmen zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps H5N8 in bestimmten
-Mitgliedstaaten, Fassung gemäss ABl. L 16 vom 21.1.2020, S. 31.
+vom 20. Januar 2020 betreffend Massnahmen zum Schutz vor der
+hochpathogenen Aviären Influenza des Subtyps H5N8 in bestimmten Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31; geändert durch
+Durchführungsbeschluss (EU) 2020/114, ABl. L 21 vom 27.1.2020,
+S. 20.
 
 Der Durchführungsbeschluss (EU) 2020/47 listet im Anhang die Schutzzonen und
 Überwachungszonen folgendermassen auf:
@@ -141,12 +143,13 @@ In folgenden Mitgliedstaaten der EU bestehen Schutzzonen und Überwachungszonen 
 Polen
 Rumänien
 Slowakei
+Tschechien
 Ungarn
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 23. Jan. 2020, in Kraft seit 25. Jan. 2020
-(AS 2020 255).
+Fassung gemäss Ziff. I der V des BLV vom 29. Jan. 2020, in Kraft seit 31. Jan. 2020
+(AS 2020 357).
 
 3
 
