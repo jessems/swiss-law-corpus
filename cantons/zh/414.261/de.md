@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.261"
 title: "Hochschulordnung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/414.261-060.html"
+version: "2020-02-01"
+source: "https://zh.odat.ch/cc/414.261-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23542"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,7 +36,7 @@ Die Hochschulleitung erlässt Vorgaben für die interne Qualitätssicherung und 
 
 ###### § 4 Leistungsauftrag
 
-<sup>1</sup> Zum Leistungsauftrag der Hochschule gehören die Bereiche Lehre (Aus- und Weiterbildung), Forschung (anwendungsorientierte Forschung und Entwicklung), künstlerische Produktion sowie Dienstleistungen und Wissens- und Technologietransfer (WTT).
+<sup>1</sup> Zum Leistungsauftrag der Hochschule gehören die Bereiche Lehre, Weiterbildung, Forschung und Entwicklung, künstlerische Produktion sowie Dienstleistungen und Wissens- und Technologietransfer (WTT).[^3]
 
 <sup>2</sup> Der Leistungsauftrag wird innerhalb der Departemente gemäss übergeordneter hochschulinterner und externer Vorgaben erbracht, soweit dies nicht durch andere Stellen innerhalb der Hochschule erfolgt.
 
@@ -46,34 +46,32 @@ Die Hochschulleitung erlässt Vorgaben für die interne Qualitätssicherung und 
 
 <sup>2</sup> Die Hochschulleitung ist im Rahmen ihrer finanziellen Kompetenzen für den Abschluss von Verträgen mit Partnerhochschulen zuständig.
 
-<sup>3</sup> Die Departemente und die Institute können Vereinbarungen mit anderen Institutionen direkt abschliessen und sich an Netzwerken als Partner beteiligen, soweit dies gemäss den Kompetenzordnungen vorgesehen ist.
+<sup>3</sup> Die Departemente und die Verwaltungsdirektion können Vereinbarungen mit anderen Institutionen direkt abschliessen und sich an Netzwerken als Partner beteiligen, soweit dies gemäss den Kompetenzordnungen vorgesehen ist.[^3]
 
-###### § 6 Organe und Gremien der Hochschule
+###### § 6[^3] Organe der Hochschule
 
-Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rektor, die Hochschulleitung und die Hochschulversammlung (Vertretung aller Angehörigen).
+Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rektor, die Hochschulleitung, die Departementsleiterinnen und Departementsleiter sowie die Hochschulversammlung (Vertretung aller Angehörigen).
 
-###### § 7 Struktur der Hochschule
+###### § 7[^3] Struktur der Hochschule
 
-<sup>1</sup> Die Hochschule ist in das Rektorat, die Departemente, die Verwaltung und die Support-Services aufgeteilt.
+<sup>1</sup> Die Hochschule ist in das Rektorat, die Departemente, die Verwaltung und die Dossiers aufgeteilt.
 
-<sup>2</sup> Dem Rektorat sind insbesondere die Stabsstelle, die Internationale Koordination, die Kommunikation, das Büro für Gleichstellung und der Rechtsdienst unterstellt.
+<sup>2</sup> Die dem Rektorat unterstellten Einheiten werden in einer Geschäftsordnung festgehalten; diese ist von der Hochschulleitung zu genehmigen.
 
 <sup>3</sup> Es bestehen folgende Departemente mit den dazugehörenden Studiengängen, Instituten und weiteren Einheiten:
 
 - Departement Darstellende Künste und Film,
 - Departement Design,
-- Departement Kulturanalysen und -vermittlung,
-- Departement Kunst und Medien,
+- Departement Kulturanalysen und Vermittlung,
+- Departement Fine Arts,
 - Departement Musik.
 
-<sup>4</sup> Die Verwaltung besteht aus folgenden Abteilungen: Finanzen, Personal, Hochschuladministration, Business Applications.
+<sup>4</sup> Die der Verwaltung unterstellten Abteilungen werden in einer Geschäftsordnung festgehalten; diese ist von der Hochschulleitung zu genehmigen.
 
-<sup>5</sup> Support-Services bestehen in den folgenden Bereichen:
+<sup>5</sup> Die Dossiers
 
-- Informationstechnologiezentrum,
-- Medien- und Informationszentrum (Bibliothek),
-- Facility Management,
-- Produktionszentrum.
+- betreuen Querschnittaufgaben für die gesamte ZHdK und nehmen koordinierende Funktionen wahr,
+- leisten konzeptionell-strategische und operative Arbeit; sie führen Projekte durch.
 
 ###### § 8 Aufgaben
 
@@ -87,7 +85,7 @@ Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rek
 
 <sup>5</sup> Die Verwaltung erbringt zentrale Dienstleistungen für die Gesamthochschule. Sie stellt das Instrumentarium für die Bewirtschaftung der Ressourcen zur Verfügung.
 
-<sup>6</sup> Die Support-Services erfüllen ihre Aufgaben gemäss den Vorgaben der Mitglieder der Hochschulleitung.
+<sup>6</sup> ...[^4]
 
 ###### § 9 Anstellung und Führung des Personals
 
@@ -95,11 +93,11 @@ Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rek
 
 <sup>2</sup> Die Hochschulleitung erlässt Grundsätze zur Personalführung.
 
-<sup>3</sup> Die Aufgaben, Verantwortungen und Pflichten des Personals werden in Pflichtenheften und Stellenbeschreibungen festgelegt. Konkretisierungen sowie zusätzliche Aufgaben und Tätigkeiten sind in den Leistungsvereinbarungen oder den Zielvereinbarungen festzuhalten.
+<sup>3</sup> Die Aufgaben, Verantwortungen und Pflichten des Personals werden in Pflichtenheften und Stellenbeschreibungen festgelegt. Konkretisierungen der Tätigkeiten sowie Spezialaufgaben sind in den Leistungsvereinbarungen oder Zielvereinbarungen festzuhalten.[^3]
 
 ###### § 10 Finanzen
 
-<sup>1</sup> Die Hochschule erbringt ihren Leistungsauftrag im Rahmen des Entwicklungs- und Finanzplans und ihres Globalbudgets.
+<sup>1</sup> Die Hochschule erfüllt ihren Leistungsauftrag im Rahmen des Entwicklungs- und Finanzplans und ihres Globalbudgets.[^3]
 
 <sup>2</sup> Der Finanzhaushalt und die Rechnungsführung richten sich nach den kantonalen Bestimmungen.
 
@@ -107,9 +105,8 @@ Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rek
 
 ###### § 11 Mitwirkung
 
-<sup>1</sup> Das Recht auf Mitwirkung umfasst insbesondere die Rechte
+<sup>1</sup> Das Recht auf Mitwirkung umfasst insbesondere die Rechte – auf Vernehmlassung,
 
-- auf Vernehmlassung,
 - auf Antrag und
 - auf Mitwirkung in Gremien.
 
@@ -121,19 +118,17 @@ Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rek
 - Mittelbaurat,
 - Personalrat.
 
-<sup>3</sup> Mit Ausnahme der Hochschulversammlung vertreten die Mitwirkungsgremien die spezifischen Interessen ihrer Personalgruppen.
+<sup>3</sup> Die Mitwirkungsgremien vertreten ihre spezifischen Interessen.[^3]
 
-<sup>4</sup> Die Mitwirkungsgremien sowie die Hochschulversammlung erlassen Geschäftsordnungen, die von der Hochschulleitung zu genehmigen sind.
+<sup>4</sup> Die Mitwirkungsgremien erlassen Geschäftsordnungen, die von der Hochschulleitung zu genehmigen sind.[^3]
 
-###### § 12 Kommunikation
+###### § 12[^3] Kommunikation
 
 <sup>1</sup> Die Grundsätze der Kommunikation sind im Kommunikationskonzept festgelegt, das von der Hochschulleitung erlassen wird.
 
 <sup>2</sup> Die Rektorin oder der Rektor verantwortet die Kommunikation der Gesamthochschule.
 
-<sup>3</sup> Die interne Kommunikation erfolgt durch die Linienverantwortlichen und wird unterstützt mit den Instrumentarien der Kommunikationsabteilung.
-
-<sup>4</sup> Die Verantwortung für die fachsbereichsorientierte Kommunikation und die Marketingkommunikation liegt bei den Departementen im Rahmen der Vorgaben zum Corporate Identity und Corporate Design.
+<sup>3</sup> Die interne Kommunikation erfolgt durch die Linienverantwortlichen und wird von der Hochschulkommunikation unterstützt.
 
 ###### § 13 Inkraftsetzung
 
@@ -141,3 +136,5 @@ Diese Hochschulordnung tritt nach der Genehmigung durch den Fachhochschulrat am 
 
 [^1]: OS 63, 78. Vom Fachhochschulrat genehmigt am 26. Februar 2008.
 [^2]: LS 414.10.
+[^3]: Fassung gemäss B vom 6. November 2019 (OS 75, 120; ABl 2020-01-24). In Kraft seit 1. Februar 2020.
+[^4]: Aufgehoben durch B vom 6. November 2019 (OS 75, 120; ABl 2020-01-24). In Kraft seit 1. Februar 2020.
