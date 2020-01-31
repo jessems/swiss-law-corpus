@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45866/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 500.010
 
 Verordnung zum Gesundheitsgesetz (VOzGesG)
-Vom 20. Juni 2017 (Stand 1. Januar 2018)
+Vom 20. Juni 2017 (Stand 1. Februar 2020)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 20. Juni 2017
 
 1. Zuständigkeiten und Aufgaben
@@ -24,6 +24,8 @@ Kanton
 Für die im Gesundheitsgesetz dem Kanton übertragenen Aufgaben ist das Gesundheitsamt zuständig, soweit diese Aufgaben nicht einem andern Amt übertragen sind.
 Das Gesundheitsamt ist auch für die Mitteilung der vom Bundesrecht vorgegebenen
 Daten an das Medizinalberuferegister, das Psychologieberuferegister und das nationale Register für Gesundheitsfachpersonen (NAREG) zuständig.
+1bis
+Die Regierung kann die Aufgaben gemäss Artikel 5 Absatz 1 Litera a, Litera b und Litera h des Gesundheitsgesetzes2) Dritten übertragen. *
 2
 Die Gesundheitsförderung und Prävention im Schulbereich obliegt:
 a)
@@ -43,21 +45,22 @@ Gemeinden
 Die Gemeinden haben:
 a)
 eine für die Gesundheitsförderung und Prävention auf Gemeinde- und Schulstufe zuständige Stelle zu bezeichnen;
-b)
-bei der Erfüllung der ihnen obliegenden Aufgaben auf gesundheitsverträgliche
-Lösungen zu achten.
-
 1)
+2)
 
 BR 110.100
+BR 500.000
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 500.010
-2
+b)
 
+bei der Erfüllung der ihnen obliegenden Aufgaben auf gesundheitsverträgliche
+Lösungen zu achten.
+2
 Sanitätsdienstliche Konzepte bei Veranstaltungen mit erhöhtem Risiko für Leib und
 Leben sind gemäss den Richtlinien des Interverbandes für Rettungswesen (IVR) zu
 erstellen und mit dem Rettungsdienst der entsprechenden Spitalregion abzustimmen.
@@ -74,11 +77,12 @@ Das vollständige Gesuch zur Erteilung einer Berufsausübungsbewilligung ist sp�
 Art. 4
 Berufsausübung unter fachlicher Verantwortung
 1
-Gesundheitsfachpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung über ihre Tätigkeit wahrge nommen wird:
+Gesundheitsfachpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung über ihre Tätigkeit wahrgenommen wird:
 a)
 bei Ärztinnen und Ärzten von einer Person, die über einen Facharzttitel in
 dem Fachgebiet verfügt, in dem sie die Verantwortung für die Tätigkeit für
 eine Ärztin oder einen Arzt übernimmt;
+abis) * bei Psychotherapeutinnen und Psychotherapeuten, die in Betrieben des Gesundheitswesens tätig sind, von einer Ärztin oder einem Arzt mit dem Facharzttitel Psychiatrie und Psychotherapie;
 b)
 bei den übrigen Gesundheitsfachpersonen von einer Person des gleichen
 Berufs.
@@ -94,7 +98,6 @@ Ohne Bewilligung zulässige Tätigkeiten
 1
 Die Atlaslogie und die Craniosacraltherapie gelten nicht als Manipulationen an der
 Wirbelsäule und sind somit ohne Bewilligung zulässige Tätigkeiten.
-
 2
 
 500.010
@@ -126,8 +129,7 @@ a)
 Impfung gegen Grippe;
 b)
 Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
-c)
-Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch eine Ärztin oder einen Arzt erfolgt ist.
+c) * alle Folgeimpfungen gemäss Schweizerischem Impfplan.
 3
 Apothekerinnen und Apotheker, die impfen möchten, müssen sich vorgängig mit
 dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker melden.
@@ -146,6 +148,7 @@ Betreuung. Die Liste enthält die Berufe der Fach- und Assistenzpersonen.
 Für die Ausübung von pflegerischen Verrichtungen haben die Personen, welche
 über ein ausländisches Diplom verfügen, dieses durch das Schweizerische Rote
 Kreuz anerkennen zu lassen.
+
 3
 
 500.010
@@ -241,6 +244,8 @@ g)
 über die für die Pflege und Betreuung der Bewohnerinnen und Bewohner notwendigen Einrichtungen, Geräte und Hilfsmittel verfügen;
 h)
 ein prozessorientiertes Qualitätsmanagement einsetzen und zertifiziert sind.
+2
+Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen. *
 
 5
 
@@ -265,6 +270,8 @@ Betreuung über einen Abschluss als Pflegefachfrau beziehungsweise Pflegefachman
 Die Betriebe erfüllen die quantitativen Anforderungen in personeller Hinsicht,
 wenn der Sollstellenplan des Gesundheitsamtes für eine angemessene Pflege und
 Betreuung der Bewohnerinnen und Bewohner erfüllt wird.
+3
+Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen. *
 Art. 19
 Ausbildung
 1
@@ -291,27 +298,23 @@ sie über ein Betriebs- sowie ein Pflege- und Betreuungskonzept verfügen;
 b)
 die Administration an Werktagen zu den Bürozeiten während mindestens fünf
 Stunden telefonisch erreichbar ist;
-c)
-für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst rund um die Uhr bereitgestellt werden kann;
-d)
-eine diplomierte Pflegefachperson während den Pflegezeiten dem zur Pflege
-eingesetzten Personal für die Anleitung und Begleitung zur Verfügung steht.
+c) * für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst durch eine Pflegefachperson FH oder HF rund um die Uhr bereitgestellt werden kann;
 
 6
 
 500.010
+d) * eine Pflegefachperson FH oder HF während den Pflegezeiten dem zur Pflege
+eingesetzten Personal für die Anleitung und Begleitung zur Verfügung steht.
+2
+Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen. *
 Art. 21
 Personelle Anforderungen
 1
 Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in
 personeller Hinsicht, wenn:
-a)
-die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung über eine
-vom Gesundheitsamt anerkannte Weiterbildung verfügt;
-b)
-die Einsatzleiterin oder der Einsatzleiter über ein eidgenössisches Diplom als
-Pflegefachperson, eine Weiterbildung in Personalführung sowie eine Schulung
-zur Abklärung des Bedarfs an Pflege und Betreuung nachweist.
+a) * die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung über eine
+vom Gesundheitsamt anerkannte Weiterbildung verfügt.
+b) * …
 2
 Das Gesundheitsamt kann bei den Weiterbildungserfordernissen befristete Ausnahmen gewähren.
 Art. 22
@@ -327,7 +330,7 @@ Studierende der Höheren Fachschule Pflege (HF Pflege) im Umfang eines
 Sechzigstels des effektiven Personalbestandes für Pflege und Betreuung für
 die ersten zwei Lehrjahre auszubilden.
 2
-Das Gesundheitsamt kann Ausnahmen vorsehen.
+Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen. *
 
 4.5. GEWERBSMÄSSIGER KRANKEN- UND
 VERUNFALLTENTRANSPORT
@@ -341,6 +344,10 @@ wenn er berufsmässig und gegen Entgelt erfolgt.
 3
 Die freie Arzt- und Spitalwahl gilt als berücksichtigt, wenn die kranke oder verun fallte Person einer anderen Organisation übergeben wird, die den Transport zur
 gewünschten Ärztin beziehungsweise zum gewünschten Arzt oder Spital durchführt.
+
+7
+
+500.010
 Art. 24
 Bewilligungsvoraussetzungen
 1
@@ -349,16 +356,10 @@ folgende Voraussetzungen erfüllt:
 a)
 die Anforderungen an eine fachlich qualifizierte Personenrettung sind erfüllt
 und die notwendige Rettungsausrüstung ist vorhanden;
-
-7
-
-500.010
 b)
-c)
-
 die Einsatzbereitschaft ist sichergestellt;
+c)
 das Personal verfügt über die notwendige Aus-, Fort- und Weiterbildung.
-
 Art. 25
 Bewilligung
 1
@@ -390,19 +391,18 @@ kann;
 c)
 Leichen mit unbekannter oder unklarer Identität.
 
+8
+
+500.010
 5.2. GESUNDHEITSFACHPERSONEN
 Art. 28
 Fortbildung
 1
-Die Dauer und der Umfang der Fortbildung der im Gesundheitsgesetz der Bewilli gungspflicht unterstellten Berufe werden im Anhang zur Verordnung festgelegt. Die
+Die Dauer und der Umfang der Fortbildung der im Gesundheitsgesetz der Bewilligungspflicht unterstellten Berufe werden im Anhang zur Verordnung festgelegt. Die
 Standesorganisationen beziehungsweise die Berufsverbände sind vor der Festlegung
 anzuhören.
 2
 Das Gesundheitsamt kann die Standesorganisationen beziehungsweise die Berufsverbände mit der Kontrolle der Einhaltung der Dauer und des Umfangs der berufsspezifischen Fortbildungsanforderungen beauftragen.
-
-8
-
-500.010
 Art. 29
 Berufshaftpflichtversicherung
 1
@@ -432,6 +432,9 @@ Obhuts- und Schutzpflichten
 Die Obhuts- und Schutzpflichten verpflichten die Betriebe des Gesundheitswesens,
 die Patientinnen und Patienten durch geeignete, auf das individuelle Gefährdungspotential abgestimmte Massnahmen vor Schaden zu bewahren.
 
+9
+
+500.010
 6. Rechte der Patientinnen und Patienten
 Art. 33
 Seelsorge
@@ -449,9 +452,6 @@ Die ganzheitliche Betreuung beinhaltet die umfassende Berücksichtigung aller
 Aspekte des unheilbar kranken Menschen unter Beachtung seiner Lebensbedingungen, seiner Vorstellung von Krankheit und Gesundheit sowie seiner Wünsche, am
 Behandlungsprozess teilzunehmen oder sich in ihm passiv zu verhalten.
 
-9
-
-500.010
 7. Verhütung und Bekämpfung übertragbarer Krankheiten des
 Menschen
 Art. 35
@@ -467,18 +467,73 @@ Bekämpfung übertragbarer Krankheiten zugewiesenen Aufgaben.
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.06.2017
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
 
 Inkrafttreten
 01.01.2018
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
 
 Element
 Erlass
+Art. 1 Abs. 1bis
+Art. 4 Abs. 1, abis)
+Art. 9 Abs. 2, c)
+Art. 17 Abs. 2
+Art. 18 Abs. 3
+Art. 20 Abs. 1, c)
+Art. 20 Abs. 1, d)
+Art. 20 Abs. 2
+Art. 21 Abs. 1, a)
+Art. 21 Abs. 1, b)
+Art. 22 Abs. 2
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
 
 AGS Fundstelle
 2017-024
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
 
 11
 
@@ -487,17 +542,72 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1bis
+Art. 4 Abs. 1, abis)
+Art. 9 Abs. 2, c)
+Art. 17 Abs. 2
+Art. 18 Abs. 3
+Art. 20 Abs. 1, c)
+Art. 20 Abs. 1, d)
+Art. 20 Abs. 2
+Art. 21 Abs. 1, a)
+Art. 21 Abs. 1, b)
+Art. 22 Abs. 2
 
 12
 
 Beschluss
 20.06.2017
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
 
 Inkrafttreten
 01.01.2018
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
 
 AGS Fundstelle
 2017-024
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
