@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "531.11"
 title: "Verordnung zum Einführungsgesetz betreffend Zivilschutz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/531.11/versions/1866/show_as_json"
+version: "2020-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/531.11/versions/2068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20834"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz betreffend Zivilschutz
 
-Vom 28. Juni 2011 (Stand 1. Januar 2019)
+Vom 28. Juni 2011 (Stand 1. Februar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -236,13 +236,13 @@ beschliesst:
 
 <sup>1</sup> Das Amt führt ein Verzeichnis über alle Schutzräume in den Gemeinden und deren bauliche Daten für eine Belegung im Ereignisfall.
 
-<sup>2</sup> Dazu erfasst es mittels Daten aus dem Geo-Informationssystems Zug (GIS Zug)
+<sup>2</sup> Dazu erfasst es mittels Daten aus dem Geoinformationssystem des Kantons Zug (GIS Kanton Zug) \*
 
 - a) die Lage der Schutzräume samt Koordinaten;
 - b) Grundstücknummer, Strassennamen und Hausnummer;
 - c) Assekuranznummer, Gebäudebezeichnung und Gebäudeart samt Baujahr;
 - d) Anzahl Schutzplätze;
-- e) die Grundstückfläche aus der amtlichen Vermessung;
+- e) \* die Grundstücksfläche aus der amtlichen Vermessung;
 - f) die Grundnutzung aus den Zonenplänen.
 
 <sup>3</sup> Massgebend sind zudem die Bestimmungen aus dem Bundesgesetz über Geoinformation (GeoIG)[^9], der zugehörigen Verordnung (GeoIV)[^10], der Verordnung über die amtliche Vermessung (VAV)[^11] sowie der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (GWR-VO)[^12].
@@ -394,6 +394,8 @@ GS 31, 155
 | 16.01.2018 | 01.01.2019 | § 30 Abs. 1, b), 2. | geändert | GS 2018/052 |
 | 16.01.2018 | 01.01.2019 | § 34 Abs. 1 | aufgehoben | GS 2018/052 |
 | 16.01.2018 | 01.01.2019 | § 34 Abs. 2 | aufgehoben | GS 2018/052 |
+| 14.01.2020 | 01.02.2020 | § 25 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 25 Abs. 2, e) | geändert | GS 2020/001 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -412,6 +414,8 @@ GS 31, 155
 | § 11 Abs. 1 | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
 | § 13 | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
 | § 19 Abs. 2 | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 25 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 25 Abs. 2, e) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 30 Abs. 1, a), 1. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
 | § 30 Abs. 1, a), 2. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
 | § 30 Abs. 1, b), 1. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
