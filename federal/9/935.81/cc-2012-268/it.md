@@ -5,1035 +5,530 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Legge federale del 18 marzo 2011 sulle professioni psicologiche (LPPsi)"
 short: "LPPsi"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20180101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20200201/it/xml/fedlex-data-admin-ch-eli-cc-2012-268-20200201-it-xml-6.xml"
+format: "akn"
 ---
 
-Legge federale
-sulle professioni psicologiche
-
 935.81
+
+Legge federale<br>sulle professioni psicologiche
 
 (LPPsi)
-del 18 marzo 2011 (Stato 1° gennaio 2018)
+
+del 18 marzo 2011 (Stato 1° febbraio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 95 capoverso 1 e 97 capoverso 1 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 30 settembre 20092,
+
+visti gli articoli 95 capoverso 1, 97 capoverso 1 e 117*a* capoverso 2 lettera a della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 30 settembre 2009[^3],
+
 decreta:
 
-Capitolo 1: Scopo e oggetto
-Art. 1
-1 La presente legge si prefigge di:
+# Capitolo 1: Scopo e oggetto
 
-a.
+###### Art. 1
 
-proteggere la salute;
+<sup>1</sup>
 
-b.
+La presente legge si prefigge di:
 
-proteggere da inganni e raggiri le persone che ricorrono a prestazioni nel settore della psicologia.
+- a. proteggere la salute;
+- b. proteggere da inganni e raggiri le persone che ricorrono a prestazioni nel settore della psicologia.
 
-2 A tal fine disciplina:
+<sup>2</sup>
 
-a.
+A tal fine disciplina:
 
-i diplomi in psicologia rilasciati da scuole universitarie svizzere riconosciuti
-conformemente alla presente legge;
+- a. i diplomi in psicologia rilasciati da scuole universitarie svizzere riconosciuti conformemente alla presente legge;
+- b. le esigenze in materia di perfezionamento;
+- c. le condizioni per ottenere un titolo federale di perfezionamento;
+- d. l’accreditamento periodico dei cicli di perfezionamento;
+- e. il riconoscimento dei diplomi e dei titoli di perfezionamento esteri;
+- f. le esigenze che lo psicoterapeuta deve adempiere per esercitare la psicoterapia …[^4] sotto la propria responsabilità professionale;
+- g. le condizioni per l’impiego di denominazioni professionali protette e titoli federali di perfezionamento.
 
-b.
+<sup>3</sup> Per i titolari di un diploma federale in medicina umana, il perfezionamento in psicoterapia e l’esercizio della professione in tale settore sono retti dalla legge del 23 giugno 2006[^5] sulle professioni mediche.
 
-le esigenze in materia di perfezionamento;
+# Capitolo 2: Diploma di una scuola universitaria e denominazione professionale
 
-c.
+###### Art. 2 Diplomi di scuole universitarie svizzere riconosciuti
 
-le condizioni per ottenere un titolo federale di perfezionamento;
+Sono riconosciuti conformemente alla presente legge i diplomi di master, le licenze e i diplomi in psicologia rilasciati da una scuola universitaria svizzera che ha diritto ai sussidi secondo la legge dell’8 ottobre 1999[^6] sull’aiuto alle università o è accreditata secondo la legge del 6 ottobre 1995[^7] sulle scuole universitarie professionali.
 
-d.
+###### Art. 3 Riconoscimento di diplomi esteri
 
-l’accreditamento periodico dei cicli di perfezionamento;
+<sup>1</sup>
 
-e.
+Un diploma estero in psicologia è riconosciuto se la sua equivalenza con un diploma di una scuola universitaria svizzera riconosciuto conformemente alla presente legge:
 
-il riconoscimento dei diplomi e dei titoli di perfezionamento esteri;
+- a. è prevista da un accordo sul reciproco riconoscimento concluso con lo Stato interessato o con un’organizzazione sovrastatale; o
+- b. è dimostrata nel singolo caso.
 
-f.
+<sup>2</sup> Il diploma estero riconosciuto ha in Svizzera i medesimi effetti di un diploma di una scuola universitaria svizzera riconosciuto conformemente alla presente legge.
 
-le esigenze che lo psicoterapeuta deve adempiere per esercitare la psicoterapia nel settore privato sotto la propria responsabilità professionale;
+<sup>3</sup> Il riconoscimento è di competenza della Commissione delle professioni psicologiche.
 
-g.
+<sup>4</sup> Se non riconosce un diploma estero, la Commissione delle professioni psicologiche decide le condizioni che devono essere adempiute per soddisfare i requisiti stabiliti dalla presente legge per l’ammissione al perfezionamento o l’impiego delle denominazioni professionali.
 
-le condizioni per l’impiego di denominazioni professionali protette e titoli
-federali di perfezionamento.
+###### Art. 4 Denominazione professionale di psicologo
 
-3 Per i titolari di un diploma federale in medicina umana, il perfezionamento in
+Chiunque abbia conseguito un diploma in psicologia riconosciuto conformemente alla presente legge può utilizzare la denominazione professionale di psicologo o psicologa.
 
-psicoterapia e l’esercizio della professione in tale settore sono retti dalla legge del
-23 giugno 20063 sulle professioni mediche.
+# Capitolo 3: Ottenimento di un titolo federale di perfezionamento
 
-RU 2012 1929
-1
-RS 101
-2
-FF 2009 6005
-3
-RS 811.11
+## Sezione 1: Obiettivi e durata
 
-1
+###### Art. 5 Obiettivi
 
-935.81
+<sup>1</sup> Il perfezionamento estende e approfondisce le conoscenze, le capacità e la competenza sociale acquisite durante la formazione dispensata in una scuola universitaria, affinché i diplomati possano esercitare la loro attività nel corrispondente settore specialistico della psicologia sotto la propria responsabilità. Tiene conto degli aspetti specialistici e professionali e si fonda sulle conoscenze scientifiche attuali nel settore.
 
-Servizi
+<sup>2</sup>
 
-Capitolo 2:
-Diploma di una scuola universitaria e denominazione professionale
-Art. 2
+Nell’ambito del settore prescelto, il perfezionamento conferisce alle persone che l’hanno assolto la capacità di:
 
-Diplomi di scuole universitarie svizzere riconosciuti
+- a. impiegare conoscenze, metodi e tecniche scientifiche attuali;
+- b. riflettere in maniera sistematica sull’attività professionale e sulle sue conseguenze, segnatamente in base ad adeguate conoscenze delle condizioni specifiche, dei limiti professionali e delle fonti d’errore metodologiche;
+- c. collaborare con i colleghi di lavoro in Svizzera e all’estero, nonché a comunicare e cooperare in un quadro interdisciplinare;
+- d. affrontare la propria attività con senso critico nel contesto sociale, giuridico ed etico in cui si iscrive;
+- e. valutare correttamente i problemi e lo stato psichico dei loro clienti e pazienti e applicare o raccomandare misure adeguate;
+- f. coinvolgere le istituzioni sociali e sanitarie nelle attività di consulenza, accompagnamento e trattamento dei loro clienti e pazienti, nonché considerare le condizioni quadro giuridiche e sociali;
+- g. gestire i mezzi disponibili in maniera economica;
+- h. agire in modo riflessivo e autonomo anche in situazioni critiche.
 
-Sono riconosciuti conformemente alla presente legge i diplomi di master, le licenze
-e i diplomi in psicologia rilasciati da una scuola universitaria svizzera che ha diritto
-ai sussidi secondo la legge dell’8 ottobre 19994 sull’aiuto alle università o è accreditata secondo la legge del 6 ottobre 19955 sulle scuole universitarie professionali.
-Art. 3
+###### Art. 6 Durata
 
-Riconoscimento di diplomi esteri
+<sup>1</sup> Il perfezionamento dura da un minimo di due anni a un massimo di sei.
 
-1 Un
+<sup>2</sup> In caso di perfezionamento a tempo parziale, la durata si protrae proporzionalmente.
 
-diploma estero in psicologia è riconosciuto se la sua equivalenza con un
-diploma di una scuola universitaria svizzera riconosciuto conformemente alla presente legge:
-a.
+<sup>3</sup> Il Consiglio federale determina la durata del perfezionamento per i diversi titoli di perfezionamento. Anziché stabilirne la durata, può determinare l’entità della prestazione da fornire nell’ambito del perfezionamento, segnatamente può fissare il numero di punti di credito di perfezionamento richiesti.
 
-è prevista da un accordo sul reciproco riconoscimento concluso con lo Stato
-interessato o con un’organizzazione sovrastatale; o
+## Sezione 2: Ammissione, riconoscimento e denominazione professionale
 
-b.
+###### Art. 7 Ammissione
 
-è dimostrata nel singolo caso.
+<sup>1</sup> Sono ammesse ai cicli di perfezionamento accreditati le persone con un diploma in psicologia riconosciuto conformemente alla presente legge.
 
-2 Il diploma estero riconosciuto ha in Svizzera i medesimi effetti di un diploma di
+<sup>2</sup> Chi vuole seguire un ciclo di perfezionamento accreditato in psicoterapia deve inoltre aver compiuto una formazione di base comprendente una prestazione di studio sufficiente in psicologia clinica e psicopatologia.
 
-una scuola universitaria svizzera riconosciuto conformemente alla presente legge.
-3 Il riconoscimento è di competenza della Commissione delle professioni psicologi-
+<sup>3</sup> L’ammissione non può essere subordinata all’appartenenza a un’associazione professionale.
 
-che.
-4 Se non riconosce un diploma estero, la Commissione delle professioni psicologiche
+<sup>4</sup> Non sussiste alcun diritto a un posto di perfezionamento.
 
-decide le condizioni che devono essere adempiute per soddisfare i requisiti stabiliti
-dalla presente legge per l’ammissione al perfezionamento o l’impiego delle denominazioni professionali.
-Art. 4
+###### Art. 8 Titoli federali di perfezionamento
 
-Denominazione professionale di psicologo
+<sup>1</sup>
 
-Chiunque abbia conseguito un diploma in psicologia riconosciuto conformemente
-alla presente legge può utilizzare la denominazione professionale di psicologo o
-psicologa.
+I titoli federali di perfezionamento possono essere ottenuti nei seguenti settori della psicologia:
 
-Capitolo 3: Ottenimento di un titolo federale di perfezionamento
-Sezione 1: Obiettivi e durata
-Art. 5
+- a. psicoterapia;
+- b. psicologia dell’età evolutiva;
+- c. psicologia clinica;
+- d. neuropsicologia.
+- e. psicologia della salute.
 
-Obiettivi
+<sup>2</sup> Sentita la Commissione delle professioni psicologiche, il Consiglio federale può prevedere titoli federali di perfezionamento in altri settori della psicologia con un’importanza diretta per la salute.
 
-1 Il perfezionamento estende e approfondisce le conoscenze, le capacità e la compe-
+<sup>3</sup> I titoli federali di perfezionamento sono rilasciati dall’organizzazione responsabile del corrispondente ciclo di perfezionamento accreditato.
 
-tenza sociale acquisite durante la formazione dispensata in una scuola universitaria,
-affinché i diplomati possano esercitare la loro attività nel corrispondente settore
-specialistico della psicologia sotto la propria responsabilità. Tiene conto degli aspetti
-4
-5
+<sup>4</sup> Tali titoli sono firmati da un rappresentante della Confederazione e da un rappresentante dell’organizzazione responsabile del perfezionamento.
 
-2
+###### Art. 9 Riconoscimento di titoli esteri di perfezionamento
 
-RS 414.20
-RS 414.71
+<sup>1</sup>
 
-Professioni psicologiche. LF
+Un titolo estero di perfezionamento è riconosciuto se la sua equivalenza con un titolo federale di perfezionamento:
 
-935.81
+- a. è prevista da un accordo sul reciproco riconoscimento concluso con lo Stato interessato o con un’organizzazione sovrastatale; o
+- b. è dimostrata nel singolo caso.
 
-specialistici e professionali e si fonda sulle conoscenze scientifiche attuali nel settore.
-2 Nell’ambito del settore prescelto, il perfezionamento conferisce alle persone che
+<sup>2</sup> Un titolo estero di perfezionamento riconosciuto ha in Svizzera i medesimi effetti del corrispondente titolo federale di perfezionamento.
 
-l’hanno assolto la capacità di:
-a.
+<sup>3</sup> Il riconoscimento è di competenza della Commissione federale delle professioni psicologiche.
 
-impiegare conoscenze, metodi e tecniche scientifiche attuali;
+<sup>4</sup> Se non riconosce un titolo estero di perfezionamento, la Commissione delle professioni psicologiche decide le condizioni che devono essere adempiute per l’ottenimento del corrispondente titolo federale di perfezionamento.
 
-b.
+###### Art. 10 Impiego del titolo di perfezionamento nella denominazione professionale
 
-riflettere in maniera sistematica sull’attività professionale e sulle sue conseguenze, segnatamente in base ad adeguate conoscenze delle condizioni specifiche, dei limiti professionali e delle fonti d’errore metodologiche;
+Il Consiglio federale disciplina il modo in cui il titolo federale di perfezionamento può essere utilizzato nella denominazione professionale. Sente dapprima la Commissione delle professioni psicologiche.
 
-c.
+# Capitolo 4: Accreditamento di cicli di perfezionamento
 
-collaborare con i colleghi di lavoro in Svizzera e all’estero, nonché a comunicare e cooperare in un quadro interdisciplinare;
+## Sezione 1: Principio
 
-d.
+###### Art. 11 Scopo dell’accreditamento
 
-affrontare la propria attività con senso critico nel contesto sociale, giuridico
-ed etico in cui si iscrive;
+<sup>1</sup> L’accreditamento si prefigge di verificare se i cicli di perfezionamento permettono alle persone che li seguono di raggiungere gli obiettivi della presente legge.
 
-e.
+<sup>2</sup> Esso comprende la verifica della qualità delle strutture, dei processi e dei risultati.
 
-valutare correttamente i problemi e lo stato psichico dei loro clienti e
-pazienti e applicare o raccomandare misure adeguate;
+###### Art. 12 Obbligo di accreditamento
 
-f.
+I cicli di perfezionamento finalizzati all’ottenimento di un titolo di perfezionamento federale devono essere accreditati conformemente alla presente legge.
 
-coinvolgere le istituzioni sociali e sanitarie nelle attività di consulenza,
-accompagnamento e trattamento dei loro clienti e pazienti, nonché considerare le condizioni quadro giuridiche e sociali;
+## Sezione 2: Criteri di accreditamento
 
-g.
+###### Art. 13
 
-gestire i mezzi disponibili in maniera economica;
+<sup>1</sup>
 
-h.
+Un ciclo di perfezionamento è accreditato se:
 
-agire in modo riflessivo e autonomo anche in situazioni critiche.
+- a. si svolge sotto la responsabilità di un’organizzazione professionale nazionale, di una scuola universitaria o di un’altra organizzazione idonea (organizzazione responsabile);
+- b. consente alle persone che lo frequentano di raggiungere gli obiettivi di perfezionamento di cui all’articolo 5;
+- c. è impostato sulla formazione in psicologia dispensata da una scuola universitaria;
+- d. prevede un’adeguata valutazione delle conoscenze e delle capacità delle persone che lo frequentano;
+- e. comprende sia l’insegnamento teorico sia la sua applicazione pratica;
+- f. richiede dalle persone che lo frequentano collaborazione personale e assunzione di responsabilità;
+- g. l’organizzazione responsabile dispone di un’istanza indipendente e imparziale che statuisce secondo una procedura equa sui ricorsi delle persone che frequentano un perfezionamento.
 
-Art. 6
+<sup>2</sup> Sentite le organizzazioni responsabili, il Consiglio federale può emanare disposizioni che concretizzano il criterio di accreditamento di cui al capoverso 1 lettera b.
 
-Durata
+## Sezione 3: Procedura
 
-1 Il perfezionamento dura da un minimo di due anni a un massimo di sei.
-2 In caso di perfezionamento a tempo parziale, la durata si protrae proporzional-
+###### Art. 14 Domanda e autovalutazione
 
-mente.
-3 Il Consiglio federale determina la durata del perfezionamento per i diversi titoli di
+<sup>1</sup> L’organizzazione responsabile presenta la domanda di accreditamento del ciclo di perfezionamento all’autorità di accreditamento (art. 34).
 
-perfezionamento. Anziché stabilirne la durata, può determinare l’entità della prestazione da fornire nell’ambito del perfezionamento, segnatamente può fissare il
-numero di punti di credito di perfezionamento richiesti.
+<sup>2</sup> La domanda deve essere corredata di un rapporto sull’adempimento dei criteri di accreditamento (rapporto di autovalutazione).
 
-Sezione 2: Ammissione, riconoscimento e denominazione professionale
-Art. 7
+###### Art. 15 Valutazione da parte di terzi
 
-Ammissione
+<sup>1</sup> L’organo di accreditamento istituisce una commissione peritale incaricata di esaminare il ciclo di perfezionamento. La commissione è composta di specialisti svizzeri ed esteri riconosciuti.
 
-1 Sono ammesse ai cicli di perfezionamento accreditati le persone con un diploma in
+<sup>2</sup> La commissione peritale completa con indagini proprie il rapporto di autovalutazione del richiedente.
 
-psicologia riconosciuto conformemente alla presente legge.
-2 Chi vuole seguire un ciclo di perfezionamento accreditato in psicoterapia deve
+<sup>3</sup> Essa sottopone all’organo di accreditamento una proposta di accreditamento motivata.
 
-inoltre aver compiuto una formazione di base comprendente una prestazione di
-studio sufficiente in psicologia clinica e psicopatologia.
+<sup>4</sup>
 
-3
+L’organo di accreditamento può:
 
-935.81
+- a. rinviare la proposta di accreditamento alla commissione peritale per ulteriore elaborazione; o
+- b. se necessario, trasmettere per decisione all’autorità di accreditamento la proposta della commissione peritale corredata di una proposta e un rapporto supplementari.
 
-Servizi
+###### Art. 16 Decisione di accreditamento
 
-3 L’ammissione non può essere subordinata all’appartenenza a un’associazione pro-
+<sup>1</sup> Sentita la Commissione delle professioni psicologiche, l’autorità di accreditamento statuisce sulla proposta di accreditamento.
 
-fessionale.
-4 Non sussiste alcun diritto a un posto di perfezionamento.
+<sup>2</sup> Essa può vincolare l’accreditamento a oneri.
 
-Art. 8
-
-Titoli federali di perfezionamento
-
-1 I titoli federali di perfezionamento possono essere ottenuti nei seguenti settori della
-
-psicologia:
-a.
-
-psicoterapia;
-
-b.
-
-psicologia dell’età evolutiva;
-
-c.
-
-psicologia clinica;
-
-d.
-
-neuropsicologia.
-
-e.
-
-psicologia della salute.
-
-2 Sentita la Commissione delle professioni psicologiche, il Consiglio federale può
-
-prevedere titoli federali di perfezionamento in altri settori della psicologia con
-un’importanza diretta per la salute.
-3 I titoli federali di perfezionamento sono rilasciati dall’organizzazione responsabile
-
-del corrispondente ciclo di perfezionamento accreditato.
-4 Tali titoli sono firmati da un rappresentante della Confederazione e da un rappre-
-
-sentante dell’organizzazione responsabile del perfezionamento.
-Art. 9
-
-Riconoscimento di titoli esteri di perfezionamento
-
-1 Un titolo estero di perfezionamento è riconosciuto se la sua equivalenza con un
-
-titolo federale di perfezionamento:
-a.
-
-è prevista da un accordo sul reciproco riconoscimento concluso con lo Stato
-interessato o con un’organizzazione sovrastatale; o
-
-b.
-
-è dimostrata nel singolo caso.
-
-2 Un titolo estero di perfezionamento riconosciuto ha in Svizzera i medesimi effetti
-
-del corrispondente titolo federale di perfezionamento.
-3 Il riconoscimento è di competenza della Commissione federale delle professioni
-
-psicologiche.
-4 Se non riconosce un titolo estero di perfezionamento, la Commissione delle profes-
-
-sioni psicologiche decide le condizioni che devono essere adempiute per l’ottenimento del corrispondente titolo federale di perfezionamento.
-Art. 10
-
-Impiego del titolo di perfezionamento nella denominazione
-professionale
-
-Il Consiglio federale disciplina il modo in cui il titolo federale di perfezionamento
-può essere utilizzato nella denominazione professionale. Sente dapprima la Commissione delle professioni psicologiche.
-4
-
-Professioni psicologiche. LF
-
-935.81
-
-Capitolo 4: Accreditamento di cicli di perfezionamento
-Sezione 1: Principio
-Art. 11
-
-Scopo dell’accreditamento
-
-1 L’accreditamento si prefigge di verificare se i cicli di perfezionamento permettono
-
-alle persone che li seguono di raggiungere gli obiettivi della presente legge.
-2 Esso comprende la verifica della qualità delle strutture, dei processi e dei risultati.
-
-Art. 12
-
-Obbligo di accreditamento
-
-I cicli di perfezionamento finalizzati all’ottenimento di un titolo di perfezionamento
-federale devono essere accreditati conformemente alla presente legge.
-
-Sezione 2: Criteri di accreditamento
-Art. 13
-1 Un ciclo di perfezionamento è accreditato se:
-
-a.
-
-si svolge sotto la responsabilità di un’organizzazione professionale nazionale, di una scuola universitaria o di un’altra organizzazione idonea (organizzazione responsabile);
-
-b.
-
-consente alle persone che lo frequentano di raggiungere gli obiettivi di perfezionamento di cui all’articolo 5;
-
-c.
-
-è impostato sulla formazione in psicologia dispensata da una scuola universitaria;
-
-d.
-
-prevede un’adeguata valutazione delle conoscenze e delle capacità delle persone che lo frequentano;
-
-e.
-
-comprende sia l’insegnamento teorico sia la sua applicazione pratica;
-
-f.
-
-richiede dalle persone che lo frequentano collaborazione personale e assunzione di responsabilità;
-
-g.
-
-l’organizzazione responsabile dispone di un’istanza indipendente e imparziale che statuisce secondo una procedura equa sui ricorsi delle persone che
-frequentano un perfezionamento.
-
-2 Sentite le organizzazioni responsabili, il Consiglio federale può emanare disposi-
-
-zioni che concretizzano il criterio di accreditamento di cui al capoverso 1 lettera b.
-
-5
-
-935.81
-
-Servizi
-
-Sezione 3: Procedura
-Art. 14
-
-Domanda e autovalutazione
-
-1 L’organizzazione responsabile presenta la domanda di accreditamento del ciclo di
-
-perfezionamento all’autorità di accreditamento (art. 34).
-2 La domanda deve essere corredata di un rapporto sull’adempimento dei criteri di
-
-accreditamento (rapporto di autovalutazione).
-Art. 15
-
-Valutazione da parte di terzi
-
-1 L’organo di accreditamento istituisce una commissione peritale incaricata di esa-
-
-minare il ciclo di perfezionamento. La commissione è composta di specialisti svizzeri ed esteri riconosciuti.
-2 La commissione peritale completa con indagini proprie il rapporto di autovaluta-
-
-zione del richiedente.
-3 Essa sottopone all’organo di accreditamento una proposta di accreditamento moti-
-
-vata.
-4 L’organo di accreditamento può:
-
-a.
-
-rinviare la proposta di accreditamento alla commissione peritale per ulteriore
-elaborazione; o
-
-b.
-
-se necessario, trasmettere per decisione all’autorità di accreditamento la proposta della commissione peritale corredata di una proposta e un rapporto
-supplementari.
-
-Art. 16
-
-Decisione di accreditamento
-
-1 Sentita la Commissione delle professioni psicologiche, l’autorità di accreditamento
-
-statuisce sulla proposta di accreditamento.
-2 Essa può vincolare l’accreditamento a oneri.
-
-Art. 17
-
-Periodo di validità
+###### Art. 17 Periodo di validità
 
 L’accreditamento è valido per sette anni al massimo.
-Art. 18
 
-Oneri e revoca
+###### Art. 18 Oneri e revoca
 
-1 Se l’accreditamento è vincolato a oneri, l’organizzazione responsabile del ciclo di
+<sup>1</sup> Se l’accreditamento è vincolato a oneri, l’organizzazione responsabile del ciclo di perfezionamento deve dimostrare, entro il termine stabilito nella decisione di accreditamento, che gli oneri sono adempiuti.
 
-perfezionamento deve dimostrare, entro il termine stabilito nella decisione di accreditamento, che gli oneri sono adempiuti.
-2 In caso di adempimento parziale degli oneri, l’autorità di accreditamento può
-imporre nuovi oneri.
-3 Se gli oneri non sono adempiuti e l’inadempienza pregiudica gravemente il rispetto
+<sup>2</sup> In caso di adempimento parziale degli oneri, l’autorità di accreditamento può imporre nuovi oneri.
 
-dei criteri di accreditamento, l’autorità di accreditamento può revocare l’accreditamento su proposta dell’organo di accreditamento.
-6
+<sup>3</sup> Se gli oneri non sono adempiuti e l’inadempienza pregiudica gravemente il rispetto dei criteri di accreditamento, l’autorità di accreditamento può revocare l’accreditamento su proposta dell’organo di accreditamento.
 
-Professioni psicologiche. LF
+###### Art. 19 Modifica di un ciclo di perfezionamento accreditato
 
-Art. 19
+<sup>1</sup> Ogni modifica sostanziale del contenuto o dell’impostazione di un ciclo di perfezionamento accreditato necessita di un nuovo accreditamento.
 
-935.81
+<sup>2</sup> Ogni altra modifica del contenuto o dell’impostazione di un ciclo di perfezionamento accreditato deve essere previamente comunicata all’autorità di accreditamento.
 
-Modifica di un ciclo di perfezionamento accreditato
+<sup>3</sup> Se la modifica è contraria ai criteri di accreditamento, l’autorità di accreditamento competente può imporre oneri.
 
-1 Ogni modifica sostanziale del contenuto o dell’impostazione di un ciclo di perfe-
+###### Art. 20 Informazioni
 
-zionamento accreditato necessita di un nuovo accreditamento.
-2 Ogni altra modifica del contenuto o dell’impostazione di un ciclo di perfeziona-
+<sup>1</sup> L’autorità di accreditamento può in ogni momento chiedere all’organizzazione responsabile del ciclo di perfezionamento di fornire le informazioni o i documenti necessari e eseguire ispezioni presso l’organizzazione medesima.
 
-mento accreditato deve essere previamente comunicata all’autorità di accreditamento.
-3 Se la modifica è contraria ai criteri di accreditamento, l’autorità di accreditamento
+<sup>2</sup> Se accerta un comportamento contrario ai criteri di accreditamento, essa può imporre oneri.
 
-competente può imporre oneri.
-Art. 20
+###### Art. 21 Finanziamento dell’accreditamento
 
-Informazioni
+Le spese per l’accreditamento di un ciclo di perfezionamento sono finanziate con gli emolumenti a carico del richiedente.
 
-1 L’autorità di accreditamento può in ogni momento chiedere all’organizzazione
+# Capitolo 5: Esercizio della professione di psicoterapeuta
 
-responsabile del ciclo di perfezionamento di fornire le informazioni o i documenti
-necessari e eseguire ispezioni presso l’organizzazione medesima.
-2 Se
+###### Art. 22 Obbligo di autorizzazione
 
-accerta un comportamento contrario ai criteri di accreditamento, essa può
-imporre oneri.
-Art. 21
+<sup>1</sup> Chi intende esercitare la psicoterapia sotto la propria responsabilità professionale deve chiedere l’autorizzazione del Cantone sul cui territorio intende esercitare.
 
-Finanziamento dell’accreditamento
+<sup>2</sup> …[^8]
 
-Le spese per l’accreditamento di un ciclo di perfezionamento sono finanziate con gli
-emolumenti a carico del richiedente.
+###### Art. 23[^9] Obbligo di annunciarsi
 
-Capitolo 5: Esercizio della professione di psicoterapeuta
-Art. 22
+<sup>1</sup> I titolari di qualifiche professionali acquisite all’estero che possono avvalersi dell’allegato III dell’Accordo del 21 giugno 1999[^10] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone o dell’allegato K della Convenzione del 4 gennaio 1960[^11] istitutiva dell’Associazione europea di libero scambio (AELS), possono esercitare senza autorizzazione la loro professione di psicoterapeuta in qualità di prestatori di servizi sotto la propria responsabilità professionale. Devono annunciarsi seguendo la procedura prevista dalla legge federale del 14 dicembre 2012[^12] sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate. L’autorità cantonale competente iscrive l’annuncio nel registro.[^13]
 
-Obbligo di autorizzazione
+<sup>2</sup> I titolari di un’autorizzazione cantonale possono esercitare in un altro Cantone la psicoterapia, sotto la propria responsabilità professionale, durante un periodo non superiore a 90 giorni per anno civile, senza essere tenuti a chiedere un’autorizzazione di tale Cantone. Le restrizioni e gli oneri legati all’autorizzazione di cui sono titolari si applicano pure a tale attività. Essi devono annunciarsi all’autorità cantonale competente. Quest’ultima iscrive l’annuncio nel registro.[^14]
 
-1 Chi intende esercitare la psicoterapia nel settore privato sotto la propria responsabi-
+###### Art. 24 Condizioni d’autorizzazione
 
-lità professionale deve chiedere l’autorizzazione del Cantone sul cui territorio
-intende esercitare.
-2 Non esercita la psicoterapia nel settore privato chi la esercita alle dipendenze di
+<sup>1</sup>
 
-Cantoni o Comuni.
-Art. 236
+L’autorizzazione di esercitare la professione è rilasciata se il richiedente:
 
-Obbligo di annunciarsi
+- a. possiede un titolo federale di perfezionamento o un titolo estero di perfezionamento riconosciuto in psicoterapia;
+- b. è degno di fiducia e offre la garanzia, dal profilo fisico e psichico, di un esercizio ineccepibile della professione;
+- c.[^15] padroneggia una lingua ufficiale del Cantone per il quale richiede l’autorizzazione.
 
-1I
+<sup>2</sup> Chi dispone dell’autorizzazione di esercitare la professione secondo la presente legge, adempie in linea di massima le condizioni per il rilascio dell’autorizzazione in un altro Cantone.
 
-titolari di un’autorizzazione cantonale possono esercitare la psicoterapia nel
-settore privato sotto la propria responsabilità professionale in un altro Cantone senza
-chiederne l’autorizzazione per un periodo massimo di 90 giorni per anno civile. Le
-restrizioni e gli oneri legati all’autorizzazione di cui sono titolari si applicano pure a
-tale attività. Essi devono annunciarsi all’autorità cantonale competente. Quest’ultima
-iscrive l’annuncio nel registro.
+###### Art. 25[^16] Restrizione dell’autorizzazione e oneri
 
-6
+I Cantoni possono prevedere che l’autorizzazione di esercitare la professione sia vincolata a determinate restrizioni di natura professionale, temporale o geografica, oppure a oneri, sempre che sia necessario per garantire un’assistenza psicoterapeutica di qualità elevata.
 
-Nuovo testo giusta l’art. 8 n. 2 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni
-regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
-
-7
-
-935.81
-
-Servizi
-
-2 I titolari di qualifiche professionali acquisite all’estero che possono avvalersi del-
-
-l’allegato III dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera, da
-una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
-circolazione delle persone o dell’allegato K della Convenzione del 4 gennaio 19608
-istitutiva dell’Associazione europea di libero scambio (AELS), possono esercitare
-senza autorizzazione la loro professione di psicoterapeuta in qualità di prestatori di
-servizi. Devono annunciarsi seguendo la procedura prevista dalla legge federale del
-14 dicembre 20129 sull’obbligo di dichiarazione e sulla verifica delle qualifiche
-professionali dei prestatori di servizi in professioni regolamentate. L’autorità cantonale competente iscrive l’annuncio nel registro.
-Art. 24
-
-Condizioni d’autorizzazione
-
-1 L’autorizzazione di esercitare la professione è rilasciata se il richiedente:
-
-a.
-
-possiede un titolo federale di perfezionamento o un titolo estero di perfezionamento riconosciuto in psicoterapia;
-
-b.
-
-è degno di fiducia e offre la garanzia, dal profilo fisico e psichico, di un
-esercizio ineccepibile della professione;
-
-c.
-
-padroneggia una lingua nazionale.
-
-2 Chi dispone dell’autorizzazione di esercitare la professione secondo la presente
-
-legge, adempie in linea di massima le condizioni per il rilascio dell’autorizzazione in
-un altro Cantone.
-Art. 25
-
-Restrizione dell’autorizzazione e oneri
-
-I Cantoni possono prevedere che l’autorizzazione di esercitare la professione sia
-vincolata a determinate restrizioni di natura tecnica, temporale o geografica, oppure
-a oneri, sempre che sia necessario per garantire un’assistenza psicoterapeutica di
-qualità elevata.
-Art. 26
-
-Revoca dell’autorizzazione
+###### Art. 26 Revoca dell’autorizzazione
 
 L’autorizzazione è revocata se le sue condizioni non sono più adempiute o se emergono fatti in base ai quali essa avrebbe dovuto essere rifiutata.
-Art. 27
 
-Obblighi professionali
+###### Art. 27 Obblighi professionali
 
-Chi esercita la psicoterapia nel settore privato sotto la propria responsabilità professionale deve osservare i seguenti obblighi professionali:
-a.
+Chi esercita la psicoterapia sotto la propria responsabilità professionale deve osservare i seguenti obblighi professionali:[^17]
 
-7
-8
-9
+- a. esercitare la professione in modo accurato e coscienzioso; rispettare i limiti delle competenze acquisite nell’ambito della formazione e del perfezionamento;
+- b. approfondire, estendere e migliorare le proprie competenze mediante l’aggiornamento permanente;
+- c. tutelare i diritti dei propri clienti e pazienti;
+- d. praticare esclusivamente una pubblicità oggettiva e corrispondente all’interesse generale, non ingannevole né invadente;
+- e. osservare il segreto professionale conformemente alle prescrizioni pertinenti;
+- f.[^18] concludere un’assicurazione di responsabilità civile professionale commisurata al genere e all’entità dei rischi connessi alla propria attività o dimostrare di aver concluso una simile assicurazione, a meno che l’esercizio dell’attività non sia disciplinato dal diritto in materia di responsabilità dello Stato.
 
-8
+###### Art. 28 Autorità cantonale di vigilanza
 
-esercitare la professione in modo accurato e coscienzioso; rispettare i limiti
-delle competenze acquisite nell’ambito della formazione e del perfezionamento;
+<sup>1</sup> Ogni Cantone designa un’autorità incaricata di vigilare sulle persone che esercitano, sul suo territorio, la psicoterapia sotto la propria responsabilità professionale.
 
-RS 0.142.112.681
-RS 0.632.31
-RS 935.01
+<sup>2</sup> L’autorità di vigilanza prende le misure necessarie a fare osservare gli obblighi professionali.
 
-Professioni psicologiche. LF
+###### Art. 29 Assistenza amministrativa
 
-b.
+Le autorità giudiziarie e amministrative cantonali e le autorità federali annunciano senza indugio alla competente autorità di vigilanza cantonale i fatti che potrebbero costituire una violazione degli obblighi professionali.
 
-935.81
+###### Art. 30 Misure disciplinari
 
-approfondire, estendere e migliorare le proprie competenze mediante
-l’aggiornamento permanente;
+<sup>1</sup>
 
-c.
+In caso di violazione degli obblighi professionali, delle prescrizioni della presente legge o delle sue disposizioni d’esecuzione, l’autorità di vigilanza può ordinare le seguenti misure disciplinari:
 
-tutelare i diritti dei propri clienti e pazienti;
+- a. un avvertimento;
+- b. un ammonimento;
+- c. una multa fino a 20 000 franchi;
+- d. un divieto di durata limitata a sei anni al massimo di esercitare la professione sotto la propria responsabilità professionale;
+- e. un divieto definitivo di esercitare la professione sotto la propria responsabilità professionale.
 
-d.
+<sup>2</sup> Per la violazione dell’obbligo professionale di cui all’articolo 27 lettera b possono essere pronunciate soltanto le misure disciplinari previste nel capoverso 1 lettere a–c.
 
-praticare esclusivamente una pubblicità oggettiva e corrispondente all’interesse generale, non ingannevole né invadente;
+<sup>3</sup> Il divieto di esercitare la professione sotto la propria responsabilità professionale può essere cumulato con la multa.
 
-e.
+<sup>4</sup> Durante il procedimento disciplinare, l’autorità di vigilanza può imporre restrizioni all’autorizzazione di esercitare la professione, vincolarla a oneri o sospenderla provvisoriamente.
 
-osservare il segreto professionale conformemente alle prescrizioni pertinenti;
+<sup>5</sup> Sono fatte salve le disposizioni penali.
 
-f.
+###### Art. 31 Procedimento disciplinare in un altro Cantone
 
-concludere un’assicurazione di responsabilità civile professionale commisurata al genere e all’entità dei rischi o fornire una garanzia finanziaria equivalente.
+<sup>1</sup> L’autorità di vigilanza di un Cantone che avvia un procedimento disciplinare contro il titolare di un’autorizzazione rilasciata da un altro Cantone ne informa l’autorità di vigilanza del Cantone in questione.
 
-Art. 28
+<sup>2</sup> Se intende vietare al titolare di un’autorizzazione rilasciata da un altro Cantone di esercitare la professione sotto la propria responsabilità professionale, essa sente l’autorità di vigilanza del Cantone in questione.
 
-Autorità cantonale di vigilanza
+###### Art. 32 Effetti del divieto di esercitare la professione
 
-1 Ogni Cantone designa un’autorità incaricata di vigilare sulle persone che esercita-
+<sup>1</sup> Il divieto di esercitare la professione si applica su tutto il territorio svizzero.
 
-no, sul suo territorio, la psicoterapia nel settore privato sotto la propria responsabilità
-professionale.
-2 L’autorità di vigilanza prende le misure necessarie a fare osservare gli obblighi
+<sup>2</sup> Esso invalida ogni autorizzazione di esercitare la professione sotto la propria responsabilità professionale.
 
-professionali.
-Art. 29
+###### Art. 33 Prescrizione
 
-Assistenza amministrativa
+<sup>1</sup> Il perseguimento disciplinare si prescrive in due anni a decorrere dalla data in cui l’autorità di vigilanza ha avuto conoscenza dei fatti contestati.
 
-Le autorità giudiziarie e amministrative cantonali e le autorità federali annunciano
-senza indugio alla competente autorità di vigilanza cantonale i fatti che potrebbero
-costituire una violazione degli obblighi professionali.
-Art. 30
+<sup>2</sup> Ogni atto d’inchiesta o atto processuale intrapreso dall’autorità di vigilanza, dall’autorità di perseguimento penale o dal giudice[^19] in merito ai fatti contestati interrompe il decorso della prescrizione.
 
-Misure disciplinari
+<sup>3</sup> Il perseguimento disciplinare si prescrive in ogni caso in dieci anni a decorrere dai fatti contestati.
 
-1 In caso di violazione degli obblighi professionali, delle prescrizioni della presente
+<sup>4</sup> Qualora la violazione degli obblighi professionali costituisca reato, è applicabile il termine di prescrizione più lungo previsto dal diritto penale.
 
-legge o delle sue disposizioni d’esecuzione, l’autorità di vigilanza può ordinare le
-seguenti misure disciplinari:
-a.
+<sup>5</sup> L’autorità di vigilanza può anche prendere in considerazione fatti caduti in prescrizione qualora si tratti di valutare i rischi per la salute pubblica dovuti a una persona oggetto di un procedimento disciplinare.
 
-un avvertimento;
+# Capitolo 6: Organizzazione
 
-b.
+## Sezione 1: Accreditamento
 
-un ammonimento;
+###### Art. 34 Autorità di accreditamento
 
-c.
+<sup>1</sup> Il Dipartimento federale dell’interno (DFI) è competente per l’accreditamento di cicli di perfezionamento finalizzati all’ottenimento di un titolo federale di perfezionamento.
 
-una multa fino a 20 000 franchi;
+<sup>2</sup> Il DFI tiene l’elenco dei cicli di perfezionamento accreditati.
 
-d.
+###### Art. 35 Organo di accreditamento
 
-un divieto di durata limitata a sei anni al massimo di esercitare la professione
-nel settore privato sotto la propria responsabilità professionale;
+Il Consiglio federale designa un organo incaricato di esaminare le domande di accreditamento presentate dalle organizzazioni responsabili dei cicli di perfezionamento.
 
-e.
+## Sezione 2: Commissione delle professioni psicologiche
 
-un divieto definitivo di esercitare la professione nel settore privato sotto la
-propria responsabilità professionale.
+###### Art. 36 Composizione e organizzazione
 
-2 Per la violazione dell’obbligo professionale di cui all’articolo 27 lettera b pos-
+<sup>1</sup> Il Consiglio federale istituisce una Commissione delle professioni psicologiche e ne nomina i membri.
 
-sono essere pronunciate soltanto le misure disciplinari previste nel capoverso 1 lettere a–c.
-3 Il divieto di esercitare la professione nel settore privato sotto la propria responsabi-
+<sup>2</sup> Esso provvede affinché vi siano adeguatamente rappresentati le cerchie scientifiche, le scuole universitarie, i Cantoni e le cerchie professionali interessate.
 
-lità professionale può essere cumulato con la multa.
+<sup>3</sup> La Commissione delle professioni psicologiche dispone di una segreteria.
 
-9
+<sup>4</sup> La Commissione emana un regolamento interno; vi disciplina segnatamente la procedura di decisione. Il regolamento interno deve essere sottoposto per approvazione al DFI.
 
-935.81
+###### Art. 37 Compiti e competenze
 
-Servizi
+<sup>1</sup>
 
-4 Durante il procedimento disciplinare, l’autorità di vigilanza può imporre restrizioni
+La Commissione delle professioni psicologiche ha i compiti e le competenze seguenti:
 
-all’autorizzazione di esercitare la professione, vincolarla a oneri o sospenderla provvisoriamente.
-5 Sono fatte salve le disposizioni penali.
+- a. prestare consulenza al Consiglio federale e al DFI per le questioni relative all’applicazione della presente legge;
+- b. decidere sul riconoscimento dei diplomi e dei titoli di perfezionamento esteri;
+- c. esprimere un parere sulle proposte di introduzione di titoli federali di perfezionamento;
+- d. esprimere un parere sulle proposte di accreditamento;
+- e. esprimere un parere in merito alle denominazioni professionali dei titolari di titoli federali di perfezionamento;
+- f. riferire regolarmente al DFI.
 
-Art. 31
+<sup>2</sup> Il Consiglio federale può attribuirle altri compiti.
 
-Procedimento disciplinare in un altro Cantone
+<sup>3</sup> La Commissione delle professioni psicologiche può trattare dati personali per quanto necessario all’adempimento dei suoi compiti.
 
-1 L’autorità
+## Sezione 3: Registro
 
-di vigilanza di un Cantone che avvia un procedimento disciplinare
-contro il titolare di un’autorizzazione rilasciata da un altro Cantone ne informa
-l’autorità di vigilanza del Cantone in questione.
-
-2 Se intende vietare al titolare di un’autorizzazione rilasciata da un altro Cantone di
-
-esercitare la professione nel settore privato sotto la propria responsabilità professionale, essa sente l’autorità di vigilanza del Cantone in questione.
-Art. 32
-
-Effetti del divieto di esercitare la professione
-
-1 Il divieto di esercitare la professione si applica su tutto il territorio svizzero.
-2 Esso invalida ogni autorizzazione di esercitare la professione nel settore privato
-sotto la propria responsabilità professionale.
-
-Art. 33
-
-Prescrizione
-
-1 Il perseguimento disciplinare si prescrive in due anni a decorrere dalla data in cui
-
-l’autorità di vigilanza ha avuto conoscenza dei fatti contestati.
-2 Ogni
-
-atto d’inchiesta o atto processuale intrapreso dall’autorità di vigilanza,
-dall’autorità di perseguimento penale o dal giudice10 in merito ai fatti contestati
-interrompe il decorso della prescrizione.
-
-3 Il perseguimento disciplinare si prescrive in ogni caso in dieci anni a decorrere dai
-fatti contestati.
-4 Qualora la violazione degli obblighi professionali costituisca reato, è applicabile il
-
-termine di prescrizione più lungo previsto dal diritto penale.
-5 L’autorità di vigilanza può anche prendere in considerazione fatti caduti in prescri-
-
-zione qualora si tratti di valutare i rischi per la salute pubblica dovuti a una persona
-oggetto di un procedimento disciplinare.
-
-10
-
-10
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-Professioni psicologiche. LF
-
-935.81
-
-Capitolo 6: Organizzazione
-Sezione 1: Accreditamento
-Art. 34
-
-Autorità di accreditamento
-
-1 Il Dipartimento federale dell’interno (DFI) è competente per l’accreditamento di
-
-cicli di perfezionamento finalizzati all’ottenimento di un titolo federale di perfezionamento.
-2 Il DFI tiene l’elenco dei cicli di perfezionamento accreditati.
-
-Art. 35
-
-Organo di accreditamento
-
-Il Consiglio federale designa un organo incaricato di esaminare le domande di
-accreditamento presentate dalle organizzazioni responsabili dei cicli di perfezionamento.
-
-Sezione 2: Commissione delle professioni psicologiche
-Art. 36
-
-Composizione e organizzazione
-
-1 Il Consiglio federale istituisce una Commissione delle professioni psicologiche e
-
-ne nomina i membri.
-2 Esso provvede affinché vi siano adeguatamente rappresentati le cerchie scientifi-
-
-che, le scuole universitarie, i Cantoni e le cerchie professionali interessate.
-3 La Commissione delle professioni psicologiche dispone di una segreteria.
-4 La Commissione emana un regolamento interno; vi disciplina segnatamente la
-
-procedura di decisione. Il regolamento interno deve essere sottoposto per approvazione al DFI.
-Art. 37
-
-Compiti e competenze
-
-1 La
-
-Commissione delle professioni psicologiche ha i compiti e le competenze
-seguenti:
-a.
-
-prestare consulenza al Consiglio federale e al DFI per le questioni relative
-all’applicazione della presente legge;
-
-b.
-
-decidere sul riconoscimento dei diplomi e dei titoli di perfezionamento
-esteri;
-
-c.
-
-esprimere un parere sulle proposte di introduzione di titoli federali di perfezionamento;
-
-d.
-
-esprimere un parere sulle proposte di accreditamento;
-
-e.
-
-esprimere un parere in merito alle denominazioni professionali dei titolari di
-titoli federali di perfezionamento;
-
-f.
-
-riferire regolarmente al DFI.
-11
-
-935.81
-
-Servizi
-
-2 Il Consiglio federale può attribuirle altri compiti.
-3 La
-
-Commissione delle professioni psicologiche può trattare dati personali per
-quanto necessario all’adempimento dei suoi compiti.
-
-Sezione 3: Registro
-Art. 38
-
-Competenza
+###### Art. 38 Competenza
 
 Il DFI tiene un registro:
-a.
 
-dei titolari di un titolo federale di perfezionamento o di un titolo estero di
-perfezionamento riconosciuto;
+- a. dei titolari di un titolo federale di perfezionamento o di un titolo estero di perfezionamento riconosciuto;
+- b. dei titolari di un’autorizzazione di esercitare la psicoterapia;
+- c. delle persone che si sono annunciate conformemente all’articolo 23.
 
-b.
+###### Art. 39 Scopo
 
-dei titolari di un’autorizzazione di esercitare la psicoterapia nel settore privato;
+<sup>1</sup>
 
-c.
+Il registro ha lo scopo di:
 
-delle persone che si sono annunciate conformemente all’articolo 23.
+- a. informare e tutelare i pazienti e i clienti;
+- b. garantire la qualità;
+- c. fornire dati statistici; e
+- d. informare i servizi esteri.
 
-Art. 39
+<sup>2</sup> È inoltre inteso a semplificare le procedure necessarie per il rilascio dell’autorizzazione di esercitare la professione.
 
-Scopo
+###### Art. 40 Contenuto
 
-1 Il registro ha lo scopo di:
+<sup>1</sup> Il registro contiene i dati necessari al conseguimento dello scopo. Vi rientrano anche dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c della legge federale del 19 giugno 1992[^20] sulla protezione dei dati.
 
-a.
+<sup>2</sup> Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel registro e sul loro trattamento.
 
-informare e tutelare i pazienti e i clienti;
+###### Art. 41 Obbligo di notifica
 
-b.
+<sup>1</sup> Le autorità cantonali competenti notificano senza indugio al DFI ogni rilascio, rifiuto o modifica di un’autorizzazione di esercitare la psicoterapia, segnatamente qualsiasi restrizione all’esercizio della professione, come pure qualsiasi misura disciplinare.
 
-garantire la qualità;
+<sup>2</sup> Le organizzazioni responsabili di un ciclo di perfezionamento notificano ogni rilascio di titoli federali di perfezionamento.
 
-c.
+###### Art. 42[^21] Comunicazione dei dati
 
-fornire dati statistici; e
+<sup>1</sup> I dati relativi a misure disciplinari come pure i motivi di rifiuto o revoca di un’autorizzazione secondo l’articolo 26 sono a disposizione esclusivamente delle autorità competenti per il rilascio dell’autorizzazione all’esercizio della professione e delle autorità di vigilanza.
 
-d.
+<sup>2</sup> Su richiesta l’UFSP comunica alle autorità cui compete un procedimento disciplinare in corso i dati relativi alle restrizioni soppresse e ai divieti temporanei di esercitare la professione ai quali è apposta la menzione «cancellato».
 
-informare i servizi esteri.
+<sup>3</sup> Tutti gli altri dati sono liberamente consultabili in rete.
 
-2 È inoltre inteso a semplificare le procedure necessarie per il rilascio dell’autoriz-
+<sup>4</sup> Il Consiglio federale può prevedere che determinati dati siano accessibili soltanto su domanda, se l’interesse della sanità pubblica non richiede che siano pubblicamente accessibili in rete.
 
-zazione di esercitare la professione.
-Art. 40
+###### Art. 43 Cancellazione ed eliminazione di iscrizioni nel registro
 
-Contenuto
+<sup>1</sup> L’iscrizione di una restrizione è eliminata dal registro cinque anni dopo la sua soppressione.
 
-1 Il registro contiene i dati necessari al conseguimento dello scopo. Vi rientrano
+<sup>2</sup> L’iscrizione di avvertimenti, ammonimenti e multe è eliminata dal registro cinque anni dopo la pronuncia della misura.
 
-anche dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c
-della legge federale del 19 giugno 199211 sulla protezione dei dati.
-2 Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel
+<sup>3</sup> Il divieto temporaneo di esercitare la professione è annullato nel registro con la menzione «cancellato» dieci anni dopo la sua soppressione.
 
-registro e sul loro trattamento.
-Art. 41
+<sup>4</sup> Tutte le iscrizioni relative a una persona sono eliminate dal registro non appena un’autorità ne annuncia il decesso. I dati, anonimizzati, possono in seguito essere utilizzati a fini statistici.[^22]
 
-Obbligo di notifica
+# Capitolo 7: Tutela giurisdizionale e disposizioni penali
 
-1 Le autorità cantonali competenti notificano senza indugio al DFI ogni rilascio,
+###### Art. 44 Tutela giurisdizionale
 
-rifiuto o modifica di un’autorizzazione di esercitare la psicoterapia nel settore privato, segnatamente qualsiasi restrizione all’esercizio della professione, come pure
-qualsiasi misura disciplinare.
-2 Le
+<sup>1</sup>
 
-organizzazioni responsabili di un ciclo di perfezionamento notificano ogni
-rilascio di titoli federali di perfezionamento.
+Se non sono autorità cantonali, le organizzazioni responsabili di cicli di perfezionamento accreditati prendono decisioni ai sensi della legge federale del 20 dicembre 1968[^23] sulla procedura amministrativa su:
 
-11
+- a. la computabilità delle prestazioni di formazione e dei periodi di perfezionamento;
+- b. l’ammissione ai cicli di perfezionamento accreditati;
+- c. il superamento di esami;
+- d. il rilascio di titoli di perfezionamento.
 
-12
+<sup>2</sup> Per il rimanente si applicano le disposizioni generali sull’amministrazione della giustizia federale.
 
-RS 235.1
+###### Art. 45 Abuso di titoli e di denominazioni professionali
 
-Professioni psicologiche. LF
+<sup>1</sup>
 
-Art. 42
+È punito con la multa chi nei suoi documenti commerciali, nelle sue comunicazioni di ogni genere o in altri documenti destinati ai rapporti d’affari:
 
-935.81
+- a. si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titolare di un diploma in psicologia riconosciuto conformemente alla presente legge (art. 2 e 3);
+- b. pretende di possedere, senza averlo legittimamente acquisito, un titolo federale di perfezionamento o un titolo estero di perfezionamento riconosciuto conformemente alla presente legge;
+- c. utilizza un titolo o una denominazione che induce a credere erroneamente che egli abbia portato a termine un perfezionamento accreditato conformemente alla presente legge.
 
-Comunicazione dei dati
+<sup>2</sup> Il perseguimento penale spetta ai Cantoni.
 
-1 I dati contenuti nel registro sono consultabili in rete.
-2 Di massima i dati sono accessibili al pubblico; i dati relativi a misure disciplinari, a
+# Capitolo 8: Disposizioni finali
 
-restrizioni soppresse, come pure ai motivi di revoca o rifiuto di un’autorizzazione di
-cui all’articolo 26 sono a disposizione esclusivamente delle autorità competenti per
-il rilascio dell’autorizzazione di esercitare la professione.
-Art. 43
-
-Cancellazione ed eliminazione di iscrizioni nel registro
-
-1 L’iscrizione di una restrizione è eliminata dal registro cinque anni dopo la sua
-
-soppressione.
-2 L’iscrizione di avvertimenti, ammonimenti e multe è eliminata dal registro cinque
-
-anni dopo la pronuncia della misura.
-3 Il divieto temporaneo di esercitare la professione è annullato nel registro con la
-
-menzione «cancellato» dieci anni dopo la sua soppressione.
-4 Tutte le iscrizioni relative a una persona sono eliminate dal registro non appena
-
-un’autorità ne annuncia il decesso. I dati, anonimizzati, possono in seguito essere
-utilizzati a fini statistici.12
-
-Capitolo 7: Tutela giurisdizionale e disposizioni penali
-Art. 44
-
-Tutela giurisdizionale
-
-1 Se non sono autorità cantonali, le organizzazioni responsabili di cicli di perfezio-
-
-namento accreditati prendono decisioni ai sensi della legge federale del 20 dicembre
-196813 sulla procedura amministrativa su:
-a.
-
-la computabilità delle prestazioni di formazione e dei periodi di perfezionamento;
-
-b.
-
-l’ammissione ai cicli di perfezionamento accreditati;
-
-c.
-
-il superamento di esami;
-
-d.
-
-il rilascio di titoli di perfezionamento.
-
-2 Per il rimanente si applicano le disposizioni generali sull’amministrazione della
-
-giustizia federale.
-Art. 45
-
-Abuso di titoli e di denominazioni professionali
-
-1 È punito con la multa chi nei suoi documenti commerciali, nelle sue comunicazioni
-
-di ogni genere o in altri documenti destinati ai rapporti d’affari:
-
-12
-13
-
-Nuovo testo giusta il n. II 2 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018
-(RU 2015 5081, 2017 2703; FF 2013 5363).
-RS 172.021
-
-13
-
-935.81
-
-Servizi
-
-a.
-
-si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titolare di un diploma in psicologia riconosciuto conformemente alla presente
-legge (art. 2 e 3);
-
-b.
-
-pretende di possedere, senza averlo legittimamente acquisito, un titolo federale di perfezionamento o un titolo estero di perfezionamento riconosciuto
-conformemente alla presente legge;
-
-c.
-
-utilizza un titolo o una denominazione che induce a credere erroneamente
-che egli abbia portato a termine un perfezionamento accreditato conformemente alla presente legge.
-
-2 Il perseguimento penale spetta ai Cantoni.
-
-Capitolo 8: Disposizioni finali
-Art. 46
-
-Vigilanza
+###### Art. 46 Vigilanza
 
 Il Consiglio federale vigila sull’esecuzione della presente legge.
-Art. 47
 
-Esecuzione
+###### Art. 47 Esecuzione
 
 Il Consiglio federale emana le disposizioni esecutive.
-Art. 48
 
-Modifica del diritto vigente
+###### Art. 48 Modifica del diritto vigente
 
-…14
-Art. 49
+…[^24]
 
-Disposizioni transitorie
+###### Art. 49 Disposizioni transitorie
 
-1 Sentita la Commissione delle professioni psicologiche, il Consiglio federale redige
+<sup>1</sup> Sentita la Commissione delle professioni psicologiche, il Consiglio federale redige un elenco dei cicli di perfezionamento in .che sono considerati accreditati provvisoriamente per cinque anni a decorrere dall’entrata in vigore della presente legge. I titoli acquisiti in questi cicli di perfezionamento sono considerati titoli federali.
 
-un elenco dei cicli di perfezionamento in psicoterapia che sono considerati accreditati provvisoriamente per cinque anni a decorrere dall’entrata in vigore della presente legge. I titoli acquisiti in questi cicli di perfezionamento sono considerati titoli
-federali.
-2 I titoli di perfezionamento acquisiti prima dell’entrata in vigore della presente
+<sup>2</sup> I titoli di perfezionamento acquisiti prima dell’entrata in vigore della presente legge nei perfezionamenti che figurano nell’elenco redatto dal Consiglio federale secondo il capoverso 1 sono considerati titoli federali.
 
-legge nei perfezionamenti che figurano nell’elenco redatto dal Consiglio federale
-secondo il capoverso 1 sono considerati titoli federali.
-3 Le autorizzazioni di esercitare la psicoterapia liberamente o nel settore privato
+<sup>3</sup> Le autorizzazioni di esercitare la psicoterapia liberamente o sotto la propria responsabilità professionale, rilasciate secondo il diritto cantonale prima dell’entrata in vigore della presente legge, conservano la loro validità nel relativo Cantone.
 
-sotto la propria responsabilità professionale, rilasciate secondo il diritto cantonale
-prima dell’entrata in vigore della presente legge, conservano la loro validità nel
-relativo Cantone.
-4 Le persone che prima dell’entrata in vigore della presente legge secondo il diritto
+<sup>4</sup> Le persone che prima dell’entrata in vigore della presente legge secondo il diritto cantonale non necessitavano di un’autorizzazione per esercitare la psicoterapia sotto la propria responsabilità professionale sono tenute a disporre di un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente legge.
 
-cantonale non necessitavano di un’autorizzazione per esercitare la psicoterapia nel
-settore privato sotto la propria responsabilità professionale sono tenute a disporre di
-14
+###### Art. 49a[^25] Disposizioni transitorie della modifica del 30 settembre 2016
 
-14
+<sup>1</sup> Le autorizzazioni all’esercizio della psicoterapia alle dipendenze dei Cantoni e dei Comuni sotto la propria responsabilità professionale, rilasciate secondo il diritto cantonale prima dell’entrata in vigore della presente modifica, conservano la loro validità nel relativo Cantone.
 
-Le mod. possono essere consultate alla RU 2012 1929.
+<sup>2</sup> Chi prima dell’entrata in vigore della presente modifica esercitava la propria attività sotto la propria responsabilità professionale alle dipendenze dei Cantoni e dei Comuni e, secondo il diritto cantonale, non necessitava di un’autorizzazione per l’esercizio di tale professione, deve disporre di un’autorizzazione secondo la presente legge entro cinque anni dall’entrata in vigore della presente modifica.
 
-Professioni psicologiche. LF
+###### Art. 50 Referendum ed entrata in vigore
 
-935.81
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente
-legge.
-Art. 50
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Referendum ed entrata in vigore
+Data dell’entrata in vigore:[^26] 1° aprile 2013<br>art. 36 e 37: 1° maggio 2012<br>art. 38 a 43:[^27] 1° agosto 2016
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore:15 1° aprile 2013
-art. 36 e 37: 1° maggio 2012
-art. 38 a 43:16 1° agosto 2016
-
-15
-16
-
-O del 15 mar. 2013 (RU 2013 915).
-O del 6 lug. 2016 (RU 2016 2601).
-
-15
-
-935.81
-
-16
-
-Servizi
+[^1]: RS 101
+[^2]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^3]: FF 2009 6005
+[^4]: Espr. stralciata giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125). Di detto stralcio é tenuto conto in tutto il presente testo.
+[^5]: RS 811.11
+[^6]: [RU 2000 948; 2003 187 all. n. II 3; 2004 2013; 2007 5779 n. II 5; 2008 307, 3437 n. II 18; 2011 5871; 2012 3655 n. I 10. RU 2014 4103 all. n. I 1]. Vedi ora la LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
+[^7]: [RU 1996 2588; 2002 953; 2005 4635; 2006 2197 all. n. 37; 2012 3655 n. I 11. RU 2014 4103 all. n. I 2]. Vedi ora la LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
+[^8]: Abrogato dall’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, con effetto dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^9]: Nuovo testo giusta l’art. 8 n. 2 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
+[^10]: RS 0.142.112.681
+[^11]: RS 0.632.31
+[^12]: RS 935.01
+[^13]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^14]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^15]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^16]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^17]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^18]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^19]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^20]: RS 235.1
+[^21]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^22]: Nuovo testo giusta il n. II 2 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081; 2017 2703; FF 2013 5363).
+[^23]: RS 172.021
+[^24]: Le mod. possono essere consultate alla RU 2012 1929.
+[^25]: Introdotto dal’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^26]: O del 15 mar. 2013 (RU 2013 915).
+[^27]: O del 6 lug. 2016 (RU 2016 2601).

@@ -5,1061 +5,531 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-268-20200201-fr-xml-6.xml"
+format: "akn"
 ---
 
 935.81
-Loi fédérale
-sur les professions relevant du domaine de la psychologie*
+
+Loi fédérale<br>sur les professions relevant du domaine de la psychologie<sup>[^1]*</sup>
+
 (Loi sur les professions de la psychologie, LPsy)
-du 18 mars 2011 (Etat le 1er janvier 2018)
+
+du 18 mars 2011 (État le 1<sup>er</sup> février 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 95, al. 1, et 97, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 30 septembre 20092,
+
+vu les art. 95, al. 1, 97, al. 1, et 117*a*, al. 2, let. a, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 30 septembre 2009[^4],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Buts et objet
 
-Buts et objet
+###### Art. 1
 
-Art. 1
-1 La présente loi vise les buts suivants:
+<sup>1</sup>
 
-a.
+La présente loi vise les buts suivants:
 
-garantir la protection de la santé;
+- a. garantir la protection de la santé;
+- b. protéger les personnes qui recourent à des prestations dans le domaine de la psychologie contre les actes visant à les tromper et à les induire en erreur.
 
-b.
+<sup>2</sup>
 
-protéger les personnes qui recourent à des prestations dans le domaine de la
-psychologie contre les actes visant à les tromper et à les induire en erreur.
+À cette fin, elle règle:
 
-2 A cette fin, elle règle:
+- a. les diplômes en psychologie délivrés par des hautes écoles suisses qui sont reconnus en vertu de la présente loi;
+- b. les exigences liées à la formation postgrade;
+- c. les conditions d’obtention d’un titre postgrade fédéral;
+- d. l’accréditation périodique des filières de formation postgrade;
+- e. la reconnaissance de diplômes et de titres postgrades étrangers;
+- f. les exigences liées à l’exercice de la profession de psychothérapeute …[^5], sous sa propre responsabilité professionnelle;
+- g. les conditions d’utilisation des dénominations professionnelles protégées et des titres postgrades fédéraux.
 
-a.
+<sup>3</sup> La formation postgrade en psychothérapie et l’exercice de la profession dans ce domaine sont régis, pour les titulaires d’un diplôme fédéral en médecine humaine, par la loi du 23 juin 2006 sur les professions médicales[^6].
 
-les diplômes en psychologie délivrés par des hautes écoles suisses qui sont
-reconnus en vertu de la présente loi;
+# Chapitre 2 Diplômes des hautes écoles et dénomination professionnelle
 
-b.
+###### Art. 2 Diplômes des hautes écoles suisses reconnus
 
-les exigences liées à la formation postgrade;
+Sont reconnus en vertu de la présente loi les masters, licences et diplômes en psychologie délivrés par une haute école suisse ayant droit aux subventions au sens de la loi du 8 octobre 1999 sur l’aide aux universités[^7] ou par une haute école suisse accréditée au sens de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^8].
 
-c.
+###### Art. 3 Reconnaissance de diplômes étrangers
 
-les conditions d’obtention d’un titre postgrade fédéral;
+<sup>1</sup>
 
-d.
+Un diplôme en psychologie étranger est reconnu si son équivalence avec un diplôme d’une haute école suisse reconnu en vertu de la présente loi est établie selon l’un des critères suivants:
 
-l’accréditation périodique des filières de formation postgrade;
+- a. elle est prévue dans un traité sur la reconnaissance réciproque conclu avec l’État concerné ou avec une organisation supranationale;
+- b. elle est prouvée dans le cas d’espèce.
 
-e.
+<sup>2</sup> Les diplômes étrangers reconnus déploient en Suisse les mêmes effets que les diplômes des hautes écoles suisses reconnus par la présente loi.
 
-la reconnaissance de diplômes et de titres postgrades étrangers;
+<sup>3</sup> La reconnaissance des diplômes étrangers relève de la compétence de la Commission des professions de la psychologie (commission).
 
-f.
+<sup>4</sup> Si la commission ne reconnaît pas un diplôme étranger, elle fixe les conditions auxquelles doit satisfaire le requérant pour remplir les exigences fixées dans la présente loi pour l’admission à la formation postgrade ou l’utilisation des dénominations professionnelles.
 
-les exigences liées à l’exercice de la profession de psychothérapeute à titre
-d’activité économique privée, sous sa propre responsabilité professionnelle;
+###### Art. 4 Dénomination professionnelle de psychologue
 
-g.
+La personne qui a obtenu un diplôme en psychologie reconnu conformément à la présente loi peut faire usage de la dénomination de psychologue.
 
-les conditions d’utilisation des dénominations professionnelles protégées et
-des titres postgrades fédéraux.
+# Chapitre 3 Formation postgrade permettant d’obtenir un titre postgrade fédéral
 
-3 La formation postgrade en psychothérapie et l’exercice de la profession dans ce
+## Section 1 Objectifs et durée
 
-domaine sont régis, pour les titulaires d’un diplôme fédéral en médecine humaine,
-par la loi du 23 juin 2006 sur les professions médicales3.
+###### Art. 5 Objectifs
 
-RO 2012 1929
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2009 6235
-3
-RS 811.11
+<sup>1</sup> La formation postgrade doit étendre et approfondir les connaissances, les capacités et les compétences sociales acquises lors de la formation dispensée par une haute école de telle sorte que les personnes qui l’ont suivie soient à même d’exercer leur activité dans un domaine spécialisé de la psychologie sous leur propre responsabilité. Elle doit tenir compte des aspects spécifiques à la spécialité et à l’activité considérées et se baser sur les dernières connaissances scientifiques existant dans le domaine.
 
-1
+<sup>2</sup>
 
-935.81
+La formation postgrade permet aux personnes qui l’ont suivie d’acquérir dans le domaine choisi notamment les compétences suivantes:
 
-Services
+- a. utiliser les dernières connaissances, méthodes et techniques scientifiques;
+- b. réfléchir avec méthode à l’activité professionnelle et aux effets qu’elle engendre, notamment sur la base des connaissances appropriées concernant les conditions spécifiques, les limites professionnelles et les sources d’erreur d’ordre méthodologique;
+- c. collaborer avec des collègues en Suisse et à l’étranger, communiquer et coopérer dans un cadre interdisciplinaire;
+- d. analyser leur activité de manière critique dans le contexte social, juridique et éthique dans lequel elle s’inscrit;
+- e. évaluer correctement la situation et l’état psychique de leurs clients et de leurs patients et appliquer ou recommander des mesures appropriées;
+- f. intégrer les institutions du système social et sanitaire dans les activités de conseil, le suivi et le traitement de leurs clients et de leurs patients en tenant compte du cadre juridique et social;
+- g. utiliser économiquement les ressources disponibles;
+- h. agir de manière réfléchie et autonome, même dans les situations critiques.
 
-Chapitre 2
-Diplômes des hautes écoles et dénomination professionnelle
-Art. 2
+###### Art. 6 Durée
 
-Diplômes des hautes écoles suisses reconnus
+<sup>1</sup> La formation postgrade dure au moins deux ans et au plus six ans.
 
-Sont reconnus en vertu de la présente loi les masters, licences et diplômes en psychologie délivrés par une haute école suisse ayant droit aux subventions au sens de
-la loi du 8 octobre 1999 sur l’aide aux universités4 ou par une haute école suisse
-accréditée au sens de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées5.
-Art. 3
+<sup>2</sup> En cas de formation postgrade à temps partiel, la durée est prolongée en conséquence.
 
-Reconnaissance de diplômes étrangers
+<sup>3</sup> Le Conseil fédéral fixe la durée de la formation postgrade pour les différents titres postgrades. Au lieu d’en fixer la durée, il peut déterminer l’étendue de la formation à suivre, notamment en fixant le nombre de crédits de formation postgrade requis.
 
-1 Un
+## Section 2 Admission, reconnaissance et dénomination professionnelle
 
-diplôme en psychologie étranger est reconnu si son équivalence avec un
-diplôme d’une haute école suisse reconnu en vertu de la présente loi est établie selon
-l’un des critères suivants:
-a.
+###### Art. 7 Admission
 
-elle est prévue dans un traité sur la reconnaissance réciproque conclu avec
-l’Etat concerné ou avec une organisation supranationale;
+<sup>1</sup> Les titulaires d’un diplôme en psychologie reconnu conformément à la présente loi peuvent suivre une formation postgrade accréditée.
 
-b.
+<sup>2</sup> Toute personne qui veut suivre une formation postgrade accréditée en psychothérapie doit en outre avoir suivi une formation de base comportant une prestation d’études suffisante en psychologie clinique et en psychopathologie.
 
-elle est prouvée dans le cas d’espèce.
+<sup>3</sup> L’admission à une formation postgrade ne peut être subordonnée à l’appartenance à une association professionnelle.
 
-2 Les diplômes étrangers reconnus déploient en Suisse les mêmes effets que les
+<sup>4</sup> Nul ne peut faire valoir un droit à une place de formation postgrade.
 
-diplômes des hautes écoles suisses reconnus par la présente loi.
-3 La reconnaissance des diplômes étrangers relève de la compétence de la Commis-
+###### Art. 8 Titres postgrades fédéraux
 
-sion des professions de la psychologie (commission).
-4 Si la commission ne reconnaît pas un diplôme étranger, elle fixe les conditions
+<sup>1</sup>
 
-auxquelles doit satisfaire le requérant pour remplir les exigences fixées dans la
-présente loi pour l’admission à la formation postgrade ou l’utilisation des dénominations professionnelles.
-Art. 4
+Un titre postgrade fédéral peut être obtenu dans les domaines suivants de la psychologie:
 
-Dénomination professionnelle de psychologue
+- a. psychothérapie;
+- b. psychologie des enfants et des adolescents;
+- c. psychologie clinique;
+- d. neuropsychologie;
+- e. psychologie de la santé.
 
-La personne qui a obtenu un diplôme en psychologie reconnu conformément à la
-présente loi peut faire usage de la dénomination de psychologue.
+<sup>2</sup> Le Conseil fédéral peut, après consultation de la commission, prévoir des titres postgrades fédéraux pour d’autres domaines de la psychologie ayant un rapport direct avec la santé.
 
-Chapitre 3
-Formation postgrade permettant d’obtenir un titre postgrade fédéral
-Section 1
-Objectifs et durée
-Art. 5
+<sup>3</sup> Les titres postgrades fédéraux sont délivrés par l’organisation responsable de la filière de formation postgrade accréditée correspondante.
 
-Objectifs
+<sup>4</sup> Ils sont signés par un représentant de la Confédération et un représentant de l’organisation responsable de la formation postgrade.
 
-1 La formation postgrade doit étendre et approfondir les connaissances, les capacités
+###### Art. 9 Reconnaissance de titres postgrades étrangers
 
-et les compétences sociales acquises lors de la formation dispensée par une haute
-école de telle sorte que les personnes qui l’ont suivie soient à même d’exercer leur
-4
-5
+<sup>1</sup>
 
-2
+Un titre postgrade étranger est reconnu si son équivalence avec un titre postgrade fédéral est établie selon l’un des critères suivants:
 
-RS 414.20
-RS 414.71
+- a. elle est prévue dans un traité sur la reconnaissance réciproque conclu avec l’État concerné ou avec une organisation supranationale;
+- b. elle est prouvée dans le cas d’espèce.
 
-L sur les professions de la psychologie
+<sup>2</sup> Un titre postgrade étranger reconnu déploie en Suisse les mêmes effets que le titre postgrade fédéral correspondant.
 
-935.81
+<sup>3</sup> La reconnaissance relève de la compétence de la commission.
 
-activité dans un domaine spécialisé de la psychologie sous leur propre responsabilité. Elle doit tenir compte des aspects spécifiques à la spécialité et à l’activité considérées et se baser sur les dernières connaissances scientifiques existant dans le
-domaine.
-2 La formation postgrade permet aux personnes qui l’ont suivie d’acquérir dans le
+<sup>4</sup> Si la commission ne reconnaît pas un titre postgrade étranger, elle fixe les conditions auxquelles doit satisfaire le requérant pour obtenir le titre postgrade fédéral correspondant.
 
-domaine choisi notamment les compétences suivantes:
-a.
+###### Art. 10 Utilisation du titre postgrade dans la dénomination professionnelle
 
-utiliser les dernières connaissances, méthodes et techniques scientifiques;
+Le Conseil fédéral règle la manière dont les titres postgrades fédéraux peuvent être utilisés dans la dénomination professionnelle. Il consulte au préalable la commission.
 
-b.
+# Chapitre 4 Accréditation des filières de formation postgrade
 
-réfléchir avec méthode à l’activité professionnelle et aux effets qu’elle
-engendre, notamment sur la base des connaissances appropriées concernant
-les conditions spécifiques, les limites professionnelles et les sources d’erreur
-d’ordre méthodologique;
+## Section 1 Principe
 
-c.
+###### Art. 11 But de l’accréditation
 
-collaborer avec des collègues en Suisse et à l’étranger, communiquer et coopérer dans un cadre interdisciplinaire;
+<sup>1</sup> L’accréditation a pour but de vérifier si les filières de formation postgrade permettent aux personnes en formation d’atteindre les objectifs fixés dans la présente loi.
 
-d.
+<sup>2</sup> Elle comprend le contrôle de la qualité des structures, des processus et des résultats.
 
-analyser leur activité de manière critique dans le contexte social, juridique et
-éthique dans lequel elle s’inscrit;
+###### Art. 12 Accréditation obligatoire
 
-e.
+Les filières de formation postgrade menant à l’obtention d’un titre postgrade fédéral doivent être accréditées conformément à la présente loi.
 
-évaluer correctement la situation et l’état psychique de leurs clients et de
-leurs patients et appliquer ou recommander des mesures appropriées;
+## Section 2 Critères d’accréditation
 
-f.
+###### Art. 13
 
-intégrer les institutions du système social et sanitaire dans les activités de
-conseil, le suivi et le traitement de leurs clients et de leurs patients en tenant
-compte du cadre juridique et social;
+<sup>1</sup>
 
-g.
+Une filière de formation postgrade est accréditée aux conditions suivantes:
 
-utiliser économiquement les ressources disponibles;
+- a. elle est sous la responsabilité d’une association professionnelle nationale, d’une haute école ou d’une autre organisation appropriée (organisation responsable);
+- b. elle permet aux personnes en formation d’atteindre les objectifs de la formation postgrade fixés à l’art. 5;
+- c. elle se fonde sur la formation en psychologie dispensée par une haute école;
+- d. elle prévoit une évaluation appropriée des connaissances et des capacités des personnes en formation;
+- e. elle comprend un enseignement théorique et une formation pratique;
+- f. elle requiert des personnes en formation qu’elles fournissent une contribution personnelle et qu’elles assument des responsabilités;
+- g. l’organisation responsable dispose d’une instance indépendante et impartiale chargée de statuer, selon une procédure équitable, sur les recours des personnes en formation.
 
-h.
+<sup>2</sup> Le Conseil fédéral peut édicter, après avoir consulté les organisations responsables, des dispositions qui concrétisent le critère d’accréditation visé à l’al. 1, let. b.
 
-agir de manière réfléchie et autonome, même dans les situations critiques.
+## Section 3 Procédure
 
-Art. 6
+###### Art. 14 Demande et autoévaluation
 
-Durée
+<sup>1</sup> L’organisation responsable adresse la demande d’accréditation d’une filière de formation postgrade à l’instance d’accréditation (art. 34).
 
-1 La formation postgrade dure au moins deux ans et au plus six ans.
-2 En cas de formation postgrade à temps partiel, la durée est prolongée en consé-
+<sup>2</sup> Elle joint à sa demande un rapport qui atteste le respect des critères d’accréditation (rapport d’autoévaluation).
 
-quence.
-3 Le Conseil fédéral fixe la durée de la formation postgrade pour les différents titres
+###### Art. 15 Évaluation externe
 
-postgrades. Au lieu d’en fixer la durée, il peut déterminer l’étendue de la formation à
-suivre, notamment en fixant le nombre de crédits de formation postgrade requis.
+<sup>1</sup> L’organe d’accréditation institue une commission d’experts chargée d’examiner la filière de formation postgrade. Cette commission se compose de spécialistes suisses et étrangers reconnus.
 
-Section 2
-Admission, reconnaissance et dénomination professionnelle
-Art. 7
+<sup>2</sup> La commission d’experts complète le rapport d’autoévaluation du requérant par ses propres analyses.
 
-Admission
+<sup>3</sup> Elle soumet une requête d’accréditation motivée à l’organe d’accréditation.
 
-1 Les titulaires d’un diplôme en psychologie reconnu conformément à la présente loi
+<sup>4</sup>
 
-peuvent suivre une formation postgrade accréditée.
-2 Toute personne qui veut suivre une formation postgrade accréditée en psychothé-
+L’organe d’accréditation peut:
 
-rapie doit en outre avoir suivi une formation de base comportant une prestation
-d’études suffisante en psychologie clinique et en psychopathologie.
-3
+- a. renvoyer la requête d’accréditation à la commission d’experts pour un traitement plus approfondi;
+- b. si nécessaire, transmettre la requête de la commission d’experts pour décision à l’instance d’accréditation avec une requête et un rapport complémentaires.
 
-935.81
+###### Art. 16 Décision d’accréditation
 
-Services
+<sup>1</sup> L’instance d’accréditation statue sur la requête d’accréditation après avoir consulté la commission.
 
-3 L’admission à une formation postgrade ne peut être subordonnée à l’appartenance
+<sup>2</sup> Elle peut assortir l’accréditation de charges.
 
-à une association professionnelle.
-4 Nul ne peut faire valoir un droit à une place de formation postgrade.
-
-Art. 8
-
-Titres postgrades fédéraux
-
-1 Un titre postgrade fédéral peut être obtenu dans les domaines suivants de la psy-
-
-chologie:
-a.
-
-psychothérapie;
-
-b.
-
-psychologie des enfants et des adolescents;
-
-c.
-
-psychologie clinique;
-
-d.
-
-neuropsychologie;
-
-e.
-
-psychologie de la santé.
-
-2 Le Conseil fédéral peut, après consultation de la commission, prévoir des titres
-
-postgrades fédéraux pour d’autres domaines de la psychologie ayant un rapport
-direct avec la santé.
-3 Les titres postgrades fédéraux sont délivrés par l’organisation responsable de la
-
-filière de formation postgrade accréditée correspondante.
-4 Ils
-
-sont signés par un représentant de la Confédération et un représentant de
-l’organisation responsable de la formation postgrade.
-Art. 9
-
-Reconnaissance de titres postgrades étrangers
-
-1 Un titre postgrade étranger est reconnu si son équivalence avec un titre postgrade
-
-fédéral est établie selon l’un des critères suivants:
-a.
-
-elle est prévue dans un traité sur la reconnaissance réciproque conclu avec
-l’Etat concerné ou avec une organisation supranationale;
-
-b.
-
-elle est prouvée dans le cas d’espèce.
-
-2 Un titre postgrade étranger reconnu déploie en Suisse les mêmes effets que le titre
-
-postgrade fédéral correspondant.
-3 La reconnaissance relève de la compétence de la commission.
-4 Si la commission ne reconnaît pas un titre postgrade étranger, elle fixe les condi-
-
-tions auxquelles doit satisfaire le requérant pour obtenir le titre postgrade fédéral
-correspondant.
-Art. 10
-
-Utilisation du titre postgrade dans la dénomination professionnelle
-
-Le Conseil fédéral règle la manière dont les titres postgrades fédéraux peuvent être
-utilisés dans la dénomination professionnelle. Il consulte au préalable la commission.
-
-4
-
-L sur les professions de la psychologie
-
-Chapitre 4
-Section 1
-
-Accréditation des filières de formation postgrade
-Principe
-
-Art. 11
-
-But de l’accréditation
-
-935.81
-
-1 L’accréditation a pour but de vérifier si les filières de formation postgrade permet-
-
-tent aux personnes en formation d’atteindre les objectifs fixés dans la présente loi.
-2 Elle comprend le contrôle de la qualité des structures, des processus et des résul-
-
-tats.
-Art. 12
-
-Accréditation obligatoire
-
-Les filières de formation postgrade menant à l’obtention d’un titre postgrade fédéral
-doivent être accréditées conformément à la présente loi.
-
-Section 2
-
-Critères d’accréditation
-
-Art. 13
-1 Une filière de formation postgrade est accréditée aux conditions suivantes:
-
-a.
-
-elle est sous la responsabilité d’une association professionnelle nationale,
-d’une haute école ou d’une autre organisation appropriée (organisation responsable);
-
-b.
-
-elle permet aux personnes en formation d’atteindre les objectifs de la formation postgrade fixés à l’art. 5;
-
-c.
-
-elle se fonde sur la formation en psychologie dispensée par une haute école;
-
-d.
-
-elle prévoit une évaluation appropriée des connaissances et des capacités des
-personnes en formation;
-
-e.
-
-elle comprend un enseignement théorique et une formation pratique;
-
-f.
-
-elle requiert des personnes en formation qu’elles fournissent une contribution personnelle et qu’elles assument des responsabilités;
-
-g.
-
-l’organisation responsable dispose d’une instance indépendante et impartiale
-chargée de statuer, selon une procédure équitable, sur les recours des personnes en formation.
-
-2 Le Conseil fédéral peut édicter, après avoir consulté les organisations responsables,
-
-des dispositions qui concrétisent le critère d’accréditation visé à l’al. 1, let. b.
-
-5
-
-935.81
-
-Services
-
-Section 3
-
-Procédure
-
-Art. 14
-
-Demande et autoévaluation
-
-1 L’organisation responsable adresse la demande d’accréditation d’une filière de for-
-
-mation postgrade à l’instance d’accréditation (art. 34).
-2 Elle joint à sa demande un rapport qui atteste le respect des critères d’accréditation
-
-(rapport d’autoévaluation).
-Art. 15
-
-Evaluation externe
-
-1 L’organe d’accréditation institue une commission d’experts chargée d’examiner la
-
-filière de formation postgrade. Cette commission se compose de spécialistes suisses
-et étrangers reconnus.
-2 La commission d’experts complète le rapport d’autoévaluation du requérant par ses
-
-propres analyses.
-3 Elle soumet une requête d’accréditation motivée à l’organe d’accréditation.
-4 L’organe d’accréditation peut:
-
-a.
-
-renvoyer la requête d’accréditation à la commission d’experts pour un traitement plus approfondi;
-
-b.
-
-si nécessaire, transmettre la requête de la commission d’experts pour décision à l’instance d’accréditation avec une requête et un rapport complémentaires.
-
-Art. 16
-
-Décision d’accréditation
-
-1 L’instance d’accréditation statue sur la requête d’accréditation après avoir consulté
-
-la commission.
-2 Elle peut assortir l’accréditation de charges.
-
-Art. 17
-
-Durée de validité
+###### Art. 17 Durée de validité
 
 La durée de validité de l’accréditation est de sept ans au plus.
-Art. 18
 
-Charges et révocation
+###### Art. 18 Charges et révocation
 
-1 Si l’accréditation est assortie de charges, l’organisation responsable de la filière de
+<sup>1</sup> Si l’accréditation est assortie de charges, l’organisation responsable de la filière de formation postgrade doit prouver l’exécution des charges dans le délai fixé par la décision d’accréditation.
 
-formation postgrade doit prouver l’exécution des charges dans le délai fixé par la
-décision d’accréditation.
-2 Si les charges ne sont exécutées que partiellement, l’instance d’accréditation peut
+<sup>2</sup> Si les charges ne sont exécutées que partiellement, l’instance d’accréditation peut en imposer de nouvelles.
 
-en imposer de nouvelles.
-3 Si la non-exécution des charges remet gravement en cause le respect des critères
+<sup>3</sup> Si la non-exécution des charges remet gravement en cause le respect des critères d’accréditation, l’instance d’accréditation, à la requête de l’organe d’accréditation, peut révoquer l’accréditation.
 
-d’accréditation, l’instance d’accréditation, à la requête de l’organe d’accréditation,
-peut révoquer l’accréditation.
+###### Art. 19 Modification d’une filière de formation postgrade accréditée
 
-6
+<sup>1</sup> Toute modification fondamentale du contenu ou de la structure d’une filière de formation postgrade accréditée requiert une nouvelle accréditation.
 
-L sur les professions de la psychologie
+<sup>2</sup> Toute autre modification du contenu ou de la structure d’une filière de formation postgrade accréditée doit au préalable être portée à la connaissance de l’instance d’accréditation.
 
-Art. 19
+<sup>3</sup> Si la modification ne respecte pas les critères d’accréditation, l’instance d’accréditation peut imposer des charges.
 
-935.81
+###### Art. 20 Informations
 
-Modification d’une filière de formation postgrade accréditée
+<sup>1</sup> L’instance d’accréditation peut à tout moment exiger des organisations responsables des filières de formation postgrade qu’elles lui fournissent les renseignements ou documents nécessaires; elle peut également effectuer des inspections chez elles.
 
-1 Toute modification fondamentale du contenu ou de la structure d’une filière de
+<sup>2</sup> Si elle constate un comportement qui ne respecte pas les critères d’accréditation, elle peut imposer des charges.
 
-formation postgrade accréditée requiert une nouvelle accréditation.
-2 Toute autre modification du contenu ou de la structure d’une filière de formation
-postgrade accréditée doit au préalable être portée à la connaissance de l’instance
-d’accréditation.
-3 Si la modification ne respecte pas les critères d’accréditation, l’instance d’accré-
+###### Art. 21 Financement de l’accréditation
 
-ditation peut imposer des charges.
-Art. 20
+L’accréditation des filières de formation postgrade est financée par des émoluments à la charge des requérants.
 
-Informations
+# Chapitre 5 Exercice de la profession de psychothérapeute
 
-1 L’instance d’accréditation peut à tout moment exiger des organisations respon-
+###### Art. 22 Régime de l’autorisation
 
-sables des filières de formation postgrade qu’elles lui fournissent les renseignements
-ou documents nécessaires; elle peut également effectuer des inspections chez elles.
-2 Si elle constate un comportement qui ne respecte pas les critères d’accréditation,
+<sup>1</sup> Pour exercer sa profession sous sa propre responsabilité professionnelle, le psychothérapeute doit avoir obtenu une autorisation du canton sur le territoire duquel il exerce.
 
-elle peut imposer des charges.
-Art. 21
+<sup>2</sup> …[^9]
 
-Financement de l’accréditation
+###### Art. 23[^10] Obligation de s’annoncer
 
-L’accréditation des filières de formation postgrade est financée par des émoluments
-à la charge des requérants.
+<sup>1</sup> Les titulaires de qualifications professionnelles étrangères qui peuvent se prévaloir de l’annexe III de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^11] ou de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^12] peuvent exercer sans autorisation, sous leur propre responsabilité professionnelle, une profession relevant du domaine de la psychothérapie en qualité de prestataires de services. Ils doivent s’annoncer selon la procédure instaurée par la loi fédérale du 14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications[^13]. L’autorité cantonale compétente inscrit la déclaration au registre.
 
-Chapitre 5
+<sup>2</sup> Les titulaires d’une autorisation cantonale ont le droit d’exercer la psychothérapie sous leur propre responsabilité professionnelle dans un autre canton, pendant 90 jours au plus par année civile, sans devoir requérir une autorisation de ce canton. Les restrictions et les charges liées à leur autorisation s’appliquent aussi à cette activité. Ces personnes doivent s’annoncer auprès de l’autorité cantonale compétente. Celle-ci inscrit l’annonce au registre.
 
-Exercice de la profession de psychothérapeute
+###### Art. 24 Conditions requises pour l’octroi de l’autorisation
 
-Art. 22
+<sup>1</sup>
 
-Régime de l’autorisation
+L’autorisation de pratiquer est octroyée au requérant qui remplit les conditions suivantes:
 
-1 Pour exercer sa profession au titre d’une activité économique privée sous sa propre
+- a. posséder un titre postgrade fédéral ou un titre postgrade étranger reconnu en psychothérapie;
+- b. être digne de confiance et présenter tant physiquement que psychiquement les garanties nécessaires à un exercice irréprochable de la profession;
+- c.[^14] maîtriser une langue officielle du canton pour lequel l’autorisation est demandée.
 
-responsabilité professionnelle, le psychothérapeute doit avoir obtenu une autorisation du canton sur le territoire duquel il exerce.
-2 L’exercice de la profession de psychothérapeute dans une administration cantonale
+<sup>2</sup> Toute personne titulaire d’une autorisation de pratiquer délivrée conformément à la présente loi est présumée remplir les conditions requises pour l’octroi d’une autorisation dans un autre canton.
 
-ou communale n’est pas considéré comme une activité économique privée.
-Art. 236
+###### Art. 25 Restrictions à l’autorisation et charges
 
-Obligation de déclarer
+Le canton peut prévoir que l’autorisation de pratiquer est soumise à des restrictions professionnelles, temporelles ou géographiques ainsi qu’à des charges pour autant que ces restrictions et ces charges soient nécessaires pour garantir des soins psychothérapeutiques de qualité.
 
-1 Les titulaires d’une autorisation cantonale ont le droit d’exercer la psychothérapie à
+###### Art. 26[^15] Retrait de l’autorisation
 
-titre d’activité économique privée sous leur propre responsabilité professionnelle
-dans un autre canton pendant 90 jours au plus par année civile sans devoir requérir
-une autorisation de ce canton. Les restrictions et les charges liées à leur autorisation
-s’appliquent aussi à cette activité. Ces personnes doivent déclarer leur activité à
-l’autorité cantonale compétente. Celle-ci inscrit l’annonce au registre.
-6
+L’autorisation est retirée si les conditions de son octroi ne sont plus remplies ou si l’autorité compétente constate, après l’octroi de l’autorisation, des faits sur la base desquels celle-ci n’aurait pas dû être délivrée.
 
-Nouvelle teneur selon l’art. 8 ch. 2 de la LF du 14 déc. 2012 portant sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+###### Art. 27 Devoirs professionnels
 
-7
+Les personnes exerçant la psychothérapie sous leur propre responsabilité professionnelle doivent observer les devoirs professionnels suivants:[^16]
 
-935.81
+- a. exercer leur activité avec soin et conscience professionnelle et respecter les limites des compétences qu’elles ont acquises dans le cadre de leur formation de base et de leur formation postgrade;
+- b. approfondir, développer et améliorer leurs compétences par une formation continue;
+- c. respecter les droits de leurs clients et de leurs patients;
+- d. s’abstenir de toute publicité qui n’est pas objective, ne répond pas à l’intérêt général,induit en erreur ou est importune;
+- e. observer le secret professionnel conformément aux dispositions applicables;
+- f.[^17] conclure une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l’étendue des risques liés à leur activité ou disposer d’une telle assurance, sauf si leur activité est régie par le droit de la responsabilité étatique.
 
-Services
+###### Art. 28 Autorité cantonale de surveillance
 
-2 Les titulaires de qualifications professionnelles étrangères qui peuvent se prévaloir
+<sup>1</sup> Chaque canton désigne une autorité chargée de la surveillance des personnes exerçant la psychothérapie sous leur propre responsabilité professionnelle sur son territoire.
 
-de l’annexe III de l’accord du 21 juin 1999 entre la Confédération suisse d’une part,
-et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes7, ou de l’annexe K de la Convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange (AELE)8 peuvent exercer sans autorisation une profession relevant du domaine de la psychothérapie à titre de prestataires
-de services. Ils doivent s’annoncer selon la procédure instaurée par la loi fédérale du
-14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer
-leurs qualifications professionnelles dans le cadre des professions réglementées et
-sur la vérification de ces qualifications9. L’autorité cantonale compétente inscrit la
-déclaration au registre.
-Art. 24
+<sup>2</sup> L’autorité de surveillance prend les mesures nécessaires pour que les psychothérapeutes respectent leurs devoirs professionnels.
 
-Conditions requises pour l’octroi de l’autorisation
+###### Art. 29 Assistance administrative
 
-1 L’autorisation de pratiquer est octroyée au requérant qui remplit les conditions
+Les autorités judiciaires ou administratives cantonales et les autorités fédérales annoncent sans retard à l’autorité cantonale de surveillance compétente les faits susceptibles de constituer une violation des devoirs professionnels.
 
-suivantes:
-a.
+###### Art. 30 Mesures disciplinaires
 
-posséder un titre postgrade fédéral ou un titre postgrade étranger reconnu en
-psychothérapie;
+<sup>1</sup>
 
-b.
+En cas de violation des devoirs professionnels, des dispositions de la présente loi ou de ses dispositions d’exécution, l’autorité de surveillance peut prononcer les mesures disciplinaires suivantes:
 
-être digne de confiance et présenter tant physiquement que psychiquement
-les garanties nécessaires à un exercice irréprochable de la profession;
+- a. un avertissement;
+- b. un blâme;
+- c. une amende de 20 000 francs au plus;
+- d. une interdiction pour le psychothérapeute d’exercer la psychothérapie sous sa propre responsabilité professionnelle pendant six ans au plus;
+- e. une interdiction définitive pour le psychothérapeute d’exercer la psychothérapie sous sa propre responsabilité professionnelle.
 
-c.
+<sup>2</sup> En cas de violation du devoir professionnel énoncé à l’art. 27, let. b, seules peuvent être prononcées les mesures disciplinaires visées à l’al. 1, let. a à c.
 
-maîtriser une langue nationale.
+<sup>3</sup> L’amende peut être prononcée en plus de l’interdiction d’exercer la psychothérapie, sous sa propre responsabilité professionnelle.
 
-2 Toute personne titulaire d’une autorisation de pratiquer délivrée conformément à la
+<sup>4</sup> Pendant la procédure disciplinaire, l’autorité de surveillance peut restreindre l’autorisation de pratiquer, l’assortir de charges ou la retirer provisoirement.
 
-présente loi est présumée remplir les conditions requises pour l’octroi d’une autorisation dans un autre canton.
-Art. 25
+<sup>5</sup> Les dispositions pénales sont réservées.
 
-Restrictions à l’autorisation et charges
+###### Art. 31 Procédure disciplinaire dans un autre canton
 
-Le canton peut prévoir que l’autorisation de pratiquer est soumise à des restrictions
-professionnelles, temporelles ou géographiques ainsi qu’à des charges pour autant
-que ces restrictions et ces charges soient nécessaires pour garantir des soins psychothérapeutiques de qualité.
-Art. 26
+<sup>1</sup> Si l’autorité de surveillance d’un canton ouvre une procédure disciplinaire contre le titulaire d’une autorisation délivrée par un autre canton, elle en informe l’autorité de surveillance de ce canton.
 
-Retrait de l’autorisation
+<sup>2</sup> Si elle envisage d’interdire au titulaire d’une autorisation délivrée par un autre canton d’exercer sa profession sous sa propre responsabilité professionnelle, elle consulte l’autorité de surveillance de ce canton.
 
-L’autorisation est retirée si les conditions de l’octroi ne sont plus remplies ou si
-l’autorité compétente constate, sur la base d’événements survenus après l’octroi de
-l’autorisation, que celle-ci n’aurait pas dû être délivrée.
-Art. 27
+###### Art. 32 Effets de l’interdiction de pratiquer
 
-Devoirs professionnels
+<sup>1</sup> L’interdiction de pratiquer est applicable sur tout le territoire suisse.
 
-Les personnes exerçant la psychothérapie à titre d’activité économique privée sous
-leur propre responsabilité professionnelle doivent observer les devoirs professionnels suivants:
-7
-8
-9
+<sup>2</sup> Elle rend caduque toute autorisation d’exercer la psychothérapie sous sa propre responsabilité professionnelle.
 
-8
+###### Art. 33 Prescription
 
-RS 0.142.112.681
-RS 0.632.31
-RS 935.01
+<sup>1</sup> La poursuite disciplinaire se prescrit par deux ans à compter de la date à laquelle l’autorité de surveillance a eu connaissance des faits.
 
-L sur les professions de la psychologie
+<sup>2</sup> Tout acte d’instruction ou de procédure que l’autorité de surveillance, une autorité de poursuite pénale ou un tribunal opère en rapport avec les faits incriminés entraîne une interruption du délai de prescription.
 
-935.81
+<sup>3</sup> La poursuite disciplinaire se prescrit dans tous les cas par dix ans à compter de la commission del’acte.
 
-a.
+<sup>4</sup> Si la violation des devoirs professionnels constitue un acte réprimé par le droit pénal, le délai de prescription plus long prévu par le droit pénal est applicable.
 
-exercer leur activité avec soin et conscience professionnelle et respecter les
-limites des compétences qu’elles ont acquises dans le cadre de leur formation de base et de leur formation postgrade;
+<sup>5</sup> L’autorité de surveillance peut tenir compte de faits prescrits pour évaluer les risques auxquels la santé publique est exposée en raison du comportement d’une personne qui fait l’objet d’une procédure disciplinaire.
 
-b.
+# Chapitre 6 Organisation
 
-approfondir, développer et améliorer leurs compétences par une formation
-continue;
+## Section 1 Accréditation
 
-c.
+###### Art. 34 Instance d’accréditation
 
-respecter les droits de leurs clients et de leurs patients;
+<sup>1</sup> L’accréditation des filières de formation postgrade menant à l’obtention d’un titre fédéral relève de la compétence du Département fédéral de l’intérieur (DFI).
 
-d.
+<sup>2</sup> Le DFI tient la liste des filières de formation postgrade accréditées.
 
-s’abstenir de toute publicité qui n’est pas objective, ne répond pas à l’intérêt
-général,induit en erreur ou est importune;
-
-e.
-
-observer le secret professionnel conformément aux dispositions applicables;
-
-f.
-
-conclure une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l’étendue des risques ou fournir une garantie
-financière comparable.
-
-Art. 28
-
-Autorité cantonale de surveillance
-
-1 Chaque
-
-canton désigne une autorité chargée de la surveillance des personnes
-exerçant la psychothérapie à titre d’activité économique privée sous leur propre
-responsabilité professionnelle sur son territoire.
-
-2 L’autorité de surveillance prend les mesures nécessaires pour que les psychothéra-
-
-peutes respectent leurs devoirs professionnels.
-Art. 29
-
-Assistance administrative
-
-Les autorités judiciaires ou administratives cantonales et les autorités fédérales
-annoncent sans retard à l’autorité cantonale de surveillance compétente les faits
-susceptibles de constituer une violation des devoirs professionnels.
-Art. 30
-
-Mesures disciplinaires
-
-1 En cas de violation des devoirs professionnels, des dispositions de la présente loi
-
-ou de ses dispositions d’exécution, l’autorité de surveillance peut prononcer les
-mesures disciplinaires suivantes:
-a.
-
-un avertissement;
-
-b.
-
-un blâme;
-
-c.
-
-une amende de 20 000 francs au plus;
-
-d.
-
-une interdiction pour le psychothérapeute d’exercer la psychothérapie à titre
-d’activité économique privée sous sa propre responsabilité professionnelle
-pendant six ans au plus;
-
-e.
-
-une interdiction définitive pour le psychothérapeute d’exercer la psychothérapie à titre d’activité économique privée sous sa propre responsabilité professionnelle.
-
-2 En cas de violation du devoir professionnel énoncé à l’art. 27, let. b, seules peuvent
-
-être prononcées les mesures disciplinaires visées à l’al. 1, let. a à c.
-9
-
-935.81
-
-Services
-
-3 L’amende peut être prononcée en plus de l’interdiction d’exercer la psychothérapie
-à titre d’activité économique privée, sous sa propre responsabilité professionnelle.
-4 Pendant
-
-la procédure disciplinaire, l’autorité de surveillance peut restreindre
-l’autorisation de pratiquer, l’assortir de charges ou la retirer provisoirement.
-
-5 Les dispositions pénales sont réservées.
-
-Art. 31
-
-Procédure disciplinaire dans un autre canton
-
-1 Si l’autorité de surveillance d’un canton ouvre une procédure disciplinaire contre le
-
-titulaire d’une autorisation délivrée par un autre canton, elle en informe l’autorité de
-surveillance de ce canton.
-2 Si elle envisage d’interdire au titulaire d’une autorisation délivrée par un autre
-
-canton d’exercer sa profession à titre d’activité économique privée sous sa propre
-responsabilité professionnelle, elle consulte l’autorité de surveillance de ce canton.
-Art. 32
-
-Effets de l’interdiction de pratiquer
-
-1 L’interdiction de pratiquer est applicable sur tout le territoire suisse.
-2 Elle rend caduque toute autorisation d’exercer la psychothérapie à titre d’activité
-
-économique privée sous sa propre responsabilité professionnelle.
-Art. 33
-
-Prescription
-
-1 La poursuite disciplinaire se prescrit par deux ans à compter de la date à laquelle
-
-l’autorité de surveillance a eu connaissance des faits.
-2 Tout acte d’instruction ou de procédure que l’autorité de surveillance, une autorité
-
-de poursuite pénale ou un tribunal opère en rapport avec les faits incriminés entraîne
-une interruption du délai de prescription.
-3 La poursuite disciplinaire se prescrit dans tous les cas par dix ans à compter de la
-
-commission del’acte.
-4 Si la violation des devoirs professionnels constitue un acte réprimé par le droit
-
-pénal, le délai de prescription plus long prévu par le droit pénal est applicable.
-5 L’autorité de surveillance peut tenir compte de faits prescrits pour évaluer les
-
-risques auxquels la santé publique est exposée en raison du comportement d’une
-personne qui fait l’objet d’une procédure disciplinaire.
-
-Chapitre 6
-Section 1
-
-Organisation
-Accréditation
-
-Art. 34
-
-Instance d’accréditation
-
-1 L’accréditation des filières de formation postgrade menant à l’obtention d’un titre
-
-fédéral relève de la compétence du Département fédéral de l’intérieur (DFI).
-10
-
-L sur les professions de la psychologie
-
-935.81
-
-2 Le DFI tient la liste des filières de formation postgrade accréditées.
-
-Art. 35
-
-Organe d’accréditation
+###### Art. 35 Organe d’accréditation
 
 Le Conseil fédéral désigne un organe chargé d’examiner les demandes d’accréditation déposées par les organisations responsables de filières de formation postgrade.
 
-Section 2
+## Section 2 Commission des professions de la psychologie
 
-Commission des professions de la psychologie
+###### Art. 36 Composition et organisation
 
-Art. 36
+<sup>1</sup> Le Conseil fédéral institue une Commission des professions de la psychologie et en nomme les membres.
 
-Composition et organisation
+<sup>2</sup> Il veille à une représentation appropriée des milieux scientifiques, des hautes écoles, des cantons et des milieux professionnels concernés.
 
-1 Le Conseil fédéral institue une Commission des professions de la psychologie et en
+<sup>3</sup> La commission dispose d’un secrétariat.
 
-nomme les membres.
-2 Il
+<sup>4</sup> Elle se dote d’un règlement, qui fixe notamment la procédure de décision. Le règlement est soumis à l’approbation du DFI.
 
-veille à une représentation appropriée des milieux scientifiques, des hautes
-écoles, des cantons et des milieux professionnels concernés.
+###### Art. 37 Tâches et compétences
 
-3 La commission dispose d’un secrétariat.
-4 Elle se dote d’un règlement, qui fixe notamment la procédure de décision. Le
+<sup>1</sup>
 
-règlement est soumis à l’approbation du DFI.
-Art. 37
+La commission a les tâches et les compétences suivantes:
 
-Tâches et compétences
+- a. conseiller le Conseil fédéral et le DFI sur les questions liées à l’application de la présente loi;
+- b. statuer sur la reconnaissance de diplômes et de titres postgrades étrangers;
+- c. rendre des avis sur les propositions de nouveaux titres postgrades fédéraux;
+- d. rendre des avis sur les requêtes d’accréditation;
+- e. rendre des avis sur les dénominations professionnelles des titulaires de titres postgrades fédéraux;
+- f. rédiger régulièrement des rapports destinés au DFI.
 
-1 La commission a les tâches et les compétences suivantes:
+<sup>2</sup> Le Conseil fédéral peut confier d’autres tâches à la commission.
 
-a.
+<sup>3</sup> La commission peut traiter des données personnelles pour autant que l’accomplissement de ses tâches le requière.
 
-conseiller le Conseil fédéral et le DFI sur les questions liées à l’application
-de la présente loi;
+## Section 3 Registre
 
-b.
-
-statuer sur la reconnaissance de diplômes et de titres postgrades étrangers;
-
-c.
-
-rendre des avis sur les propositions de nouveaux titres postgrades fédéraux;
-
-d.
-
-rendre des avis sur les requêtes d’accréditation;
-
-e.
-
-rendre des avis sur les dénominations professionnelles des titulaires de titres
-postgrades fédéraux;
-
-f.
-
-rédiger régulièrement des rapports destinés au DFI.
-
-2 Le Conseil fédéral peut confier d’autres tâches à la commission.
-3 La commission peut traiter des données personnelles pour autant que l’accomplis-
-
-sement de ses tâches le requière.
-
-Section 3
-
-Registre
-
-Art. 38
-
-Compétence
+###### Art. 38 Compétence
 
 Le DFI tient un registre dans lequel figurent:
-a.
 
-les titulaires d’un titre postgrade fédéral ou d’un titre postgrade étranger
-reconnu;
-11
+- a. les titulaires d’un titre postgrade fédéral ou d’un titre postgrade étranger reconnu;
+- b. les titulaires d’une autorisation d’exercer la psychothérapie;
+- c. les personnes qui ont déclaré leur activité conformément à l’art. 23.
 
-935.81
+###### Art. 39 Buts
 
-Services
+<sup>1</sup>
 
-b.
+Les buts du registre sont les suivants:
 
-les titulaires d’une autorisation d’exercer la psychothérapie à titre d’activité
-économique privée;
+- a. information et protection des patients et des clients;
+- b. assurance qualité;
+- c. établissement de statistiques;
+- d. information de services étrangers.
 
-c.
+<sup>2</sup> Le registre vise par ailleurs à simplifier les procédures nécessaires à l’octroi des autorisations de pratiquer.
 
-les personnes qui ont déclaré leur activité conformément à l’art. 23.
+###### Art. 40 Contenu
 
-Art. 39
+<sup>1</sup> Le registre contient les données nécessaires à la poursuite des buts fixés. Les données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^18] en font partie.
 
-Buts
+<sup>2</sup> Le Conseil fédéral édicte des dispositions sur les données personnelles contenues dans le registre et sur les modalités de leur traitement.
 
-1 Les buts du registre sont les suivants:
+###### Art. 41 Obligation d’annoncer
 
-a.
+<sup>1</sup> Les autorités cantonales compétentes annoncent sans retard au DFI tout octroi ou refus d’une autorisation d’exercer la psychothérapie ainsi que toute modification de l’autorisation, notamment toute restriction à l’exercice de la profession et toute mesure disciplinaire.
 
-information et protection des patients et des clients;
+<sup>2</sup> Les organisations responsables d’une filière de formation postgrade annoncent tout octroi d’un titre postgrade fédéral.
 
-b.
+###### Art. 42[^19] Communication de données
 
-assurance qualité;
+<sup>1</sup> Les données concernant les mesures disciplinaires ainsi que les raisons du refus de l’autorisation ou de son retrait en vertu de l’art. 26 ne peuvent être consultées que par les autorités chargées d’octroyer les autorisations de pratiquer et par les autorités de surveillance.
 
-c.
+<sup>2</sup> L’OFSP communique aux autorités chargées des procédures disciplinaires en cours, à leur demande, des renseignements sur les données concernant les restrictions levées et les interdictions temporaires de pratiquer signalées par la mention «radié».
 
-établissement de statistiques;
+<sup>3</sup> Toutes les autres données sont accessibles au public en ligne.
 
-d.
+<sup>4</sup> Le Conseil fédéral peut prévoir que certaines données sont accessibles uniquement sur demande s’il n’est pas dans l’intérêt de la santé publique qu’elles soient accessibles au public en ligne.
 
-information de services étrangers.
+###### Art. 43 Radiation et élimination d’inscriptions
 
-2 Le registre vise par ailleurs à simplifier les procédures nécessaires à l’octroi des
+<sup>1</sup> Les restrictions sont éliminées du registre cinq ans après leur levée.
 
-autorisations de pratiquer.
-Art. 40
+<sup>2</sup> Les avertissements, blâmes et amendes sont éliminées du registre cinq ans après le prononcé de la mesure disciplinaire concernée.
 
-Contenu
+<sup>3</sup> L’inscription dans le registre d’une interdiction temporaire de pratiquer est complétée, dix ans après la levée de la mesure disciplinaire en question, par la mention «radié».
 
-1 Le registre contient les données nécessaires à la poursuite des buts fixés. Les
+<sup>4</sup> Toutes les inscriptions relatives à une personne sont éliminées du registre dès qu’une autorité annonce son décès. Les données peuvent être ensuite utilisées à des fins statistiques sous une forme anonymisée.[^20]
 
-données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la
-protection des données10 en font partie.
-2 Le Conseil fédéral édicte des dispositions sur les données personnelles contenues
+# Chapitre 7 Voies de droit et dispositions pénales
 
-dans le registre et sur les modalités de leur traitement.
-Art. 41
+###### Art. 44 Voies de droit
 
-Obligation d’annoncer
+<sup>1</sup>
 
-1 Les autorités cantonales compétentes annoncent sans retard au DFI tout octroi ou
+Pour autant qu’elles ne soient pas des autorités cantonales, les organisations responsables des filières de formation postgrade accréditées, se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^21], prennent des décisions portant sur les points suivants:
 
-refus d’une autorisation d’exercer la psychothérapie à titre d’activité économique
-privée ainsi que toute modification de l’autorisation, notamment toute restriction à
-l’exercice de la profession et toute mesure disciplinaire.
-2 Les organisations responsables d’une filière de formation postgrade annoncent tout
+- a. la validation d’acquis et de périodes de formation postgrade;
+- b. l’admission à des filières de formation postgrade accréditées;
+- c. la réussite d’examens;
+- d. l’octroi de titres postgrades.
 
-octroi d’un titre postgrade fédéral.
-Art. 42
+<sup>2</sup> Au surplus, les dispositions générales de la procédure fédérale sont applicables.
 
-Communication de données
+###### Art. 45 Usurpation de titres et de dénominations
 
-1 Les données contenues dans le registre peuvent être consultées en ligne.
-2 Les données du registre sont publiques, à l’exception des données relatives aux
+<sup>1</sup>
 
-mesures disciplinaires et aux restrictions levées ainsi qu’aux motifs du retrait ou du
-refus de l’autorisation visés à l’art. 26, qui ne peuvent être consultées que par les
-autorités chargées de l’octroi des autorisations de pratiquer.
-Art. 43
+Est punie d’une amende toute personne qui, dans ses documents professionnels, dans des annonces de quelque nature que ce soit ou dans tout autre document destiné à ses relations d’affaires usurpe un titre ou une dénomination comme suit:
 
-Radiation et élimination d’inscriptions
+- a. se dit psychologue ou utilise une autre dénomination faisant croire à tort qu’elle a obtenu un diplôme reconnu en vertu de la présente loi (art. 2 et 3);
+- b. prétend être titulaire d’un titre postgrade fédéral ou d’un titre postgrade étranger reconnu régi par la présente loi alors qu’elle ne l’a pas obtenu régulièrement;
+- c. utilise un titre ou une dénomination faisant croire à tort qu’elle a terminé une formation postgrade accréditée régie par la présente loi.
 
-1 Les restrictions sont éliminées du registre cinq ans après leur levée.
+<sup>2</sup> La poursuite pénale incombe aux cantons.
 
-10
+# Chapitre 8 Dispositions finales
 
-12
-
-RS 235.1
-
-L sur les professions de la psychologie
-
-935.81
-
-2 Les avertissements, blâmes et amendes sont éliminées du registre cinq ans après le
-
-prononcé de la mesure disciplinaire concernée.
-3 L’inscription dans le registre d’une interdiction temporaire de pratiquer est com-
-
-plétée, dix ans après la levée de la mesure disciplinaire en question, par la mention
-«radié».
-4 Toutes les inscriptions relatives à une personne sont éliminées du registre dès
-
-qu’une autorité annonce son décès. Les données peuvent être ensuite utilisées à des
-fins statistiques sous une forme anonymisée.11
-
-Chapitre 7
-
-Voies de droit et dispositions pénales
-
-Art. 44
-
-Voies de droit
-
-1 Pour autant qu’elles ne soient pas des autorités cantonales, les organisations res-
-
-ponsables des filières de formation postgrade accréditées, se conformant à la loi
-fédérale du 20 décembre 1968 sur la procédure administrative12, prennent des décisions portant sur les points suivants:
-a.
-
-la validation d’acquis et de périodes de formation postgrade;
-
-b.
-
-l’admission à des filières de formation postgrade accréditées;
-
-c.
-
-la réussite d’examens;
-
-d.
-
-l’octroi de titres postgrades.
-
-2 Au surplus, les dispositions générales de la procédure fédérale sont applicables.
-
-Art. 45
-
-Usurpation de titres et de dénominations
-
-1 Est punie d’une amende toute personne qui, dans ses documents professionnels,
-
-dans des annonces de quelque nature que ce soit ou dans tout autre document destiné
-à ses relations d’affaires usurpe un titre ou une dénomination comme suit:
-a.
-
-se dit psychologue ou utilise une autre dénomination faisant croire à tort
-qu’elle a obtenu un diplôme reconnu en vertu de la présente loi (art. 2 et 3);
-
-b.
-
-prétend être titulaire d’un titre postgrade fédéral ou d’un titre postgrade
-étranger reconnu régi par la présente loi alors qu’elle ne l’a pas obtenu régulièrement;
-
-c.
-
-utilise un titre ou une dénomination faisant croire à tort qu’elle a terminé une
-formation postgrade accréditée régie par la présente loi.
-
-2 La poursuite pénale incombe aux cantons.
-
-11
-12
-
-Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2015, en vigueur depuis le
-1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-RS 172.021
-
-13
-
-935.81
-
-Services
-
-Chapitre 8
-
-Dispositions finales
-
-Art. 46
-
-Surveillance
+###### Art. 46 Surveillance
 
 Le Conseil fédéral surveille l’exécution de la présente loi.
-Art. 47
 
-Exécution
+###### Art. 47 Exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
-Art. 48
 
-Modification du droit en vigueur
+###### Art. 48 Modification du droit en vigueur
 
 Les actes mentionnés ci-après sont modifiés comme suit:
-…13
-Art. 49
 
-Dispositions transitoires
+…[^22]
 
-1 Le Conseil fédéral établit, après consultation de la commission, une liste des fi-
+###### Art. 49 Dispositions transitoires
 
-lières de formation postgrade en psychothérapie accréditées à titre provisoire pour
-une durée de cinq ans à compter de l’entrée en vigueur de la présente loi. Les titres
-obtenus dans le cadre de ces filières ont valeur de titres fédéraux.
-2 Les titres postgrades obtenus avant l’entrée en vigueur de la présente loi au terme
+<sup>1</sup> Le Conseil fédéral établit, après consultation de la commission, une liste des filières de formation postgrade en psychothérapie accréditées à titre provisoire pour une durée de cinq ans à compter de l’entrée en vigueur de la présente loi. Les titres obtenus dans le cadre de ces filières ont valeur de titres fédéraux.
 
-d’une formation postgrade figurant sur la liste établie par le Conseil fédéral conformément à l’al. 1 ont valeur de titres fédéraux.
-3 Les
+<sup>2</sup> Les titres postgrades obtenus avant l’entrée en vigueur de la présente loi au terme d’une formation postgrade figurant sur la liste établie par le Conseil fédéral conformément à l’al. 1 ont valeur de titres fédéraux.
 
-autorisations d’exercer la psychothérapie à titre indépendant ou à titre
-d’activité économique privée sous sa propre responsabilité professionnelle qui ont
-été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la
-présente loi conservent leur validité dans le canton en question.
+<sup>3</sup> Les autorisations d’exercer la psychothérapie à titre indépendant ou sous sa propre responsabilité professionnelle qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente loi conservent leur validité dans le canton en question.
 
-4 Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin
+<sup>4</sup> Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer la psychothérapie sous leur propre responsabilité professionnelle doivent être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.[^23]
 
-d’autorisation, en vertu du droit cantonal, pour exercer la psychothérapie à titre
-d’activité économique privée sous leur propre responsabilité professionnelle devront
-être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en
-vigueur de la présente loi.
-Art. 50
+###### Art. 49a[^24] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
-Référendum et entrée en vigueur
+<sup>1</sup> Les autorisations d’exercer la psychothérapie sous sa propre responsabilité professionnelle dans un service public cantonal ou communal qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente modification conservent leur validité dans le canton en question.
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+<sup>2</sup> Les personnes qui, avant l’entrée en vigueur de la présente modification, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer leur profession sous leur propre responsabilité professionnelle dans un service public cantonal ou communal doivent être titulaires d’une autorisation au sens de la présente loi au plus tard cinq ans après l’entrée en vigueur de la présente modification.
 
-Date de l’entrée en vigueur:14 1er avril 2013
-Art. 36 et 37: 1er mai 2012.
-Art. 38 à 43:15 1er août 2016.
-13
-14
-15
+###### Art. 50 Référendum et entrée en vigueur
 
-14
+<sup>1</sup> La présente loi est sujette au référendum.
 
-Les mod. peuvent être consultées au RO 2012 1929.
-O du 15 mars 2013 (RO 2013 915)
-O du 6 juil. 2016 (RO 2016 2601)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur:[^25] 1<sup>er</sup> avril 2013<br>Art. 36 et 37: 1<sup>er</sup> mai 2012.<br>Art. 38 à 43:[^26] 1<sup>er</sup> août 2016.
+
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^4]: FF 2009 6235
+[^5]: Expression supprimée par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 811.11
+[^7]: [RO 2000 948; 2003 187 annexe ch. II 3; 2004 2013; 2007 5779 ch. II 5; 2008 307, 3437 ch. II 18; 2011 5871; 2012 3655 ch. I 10. RO 2014 4103 annexe ch. I 1]. Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles (RS 414.20).
+[^8]: [RO 1996 2588; 2002 953; 2005 4635; 2006 2197 annexe ch. 37; 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]. Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles (RS 414.20).
+[^9]: Abrogé par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, avec effet au 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^10]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^11]: RS 0.142.112.681
+[^12]: RS 0.632.31
+[^13]: RS 935.01
+[^14]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^15]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^16]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^17]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^18]: RS 235.1
+[^19]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^20]: Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081; 2017 2703; FF 2013 5583).
+[^21]: RS 172.021
+[^22]: Les mod. peuvent être consultées au RO 2012 1929.
+[^23]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^24]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^25]: O du 15 mars 2013 (RO 2013 915)
+[^26]: O du 6 juil. 2016 (RO 2016 2601)
