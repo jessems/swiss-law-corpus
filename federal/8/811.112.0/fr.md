@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l'exercice des professions médicales universitaires (Ordonnance sur les professions médicales, OPMéd)"
 short: "OPMéd"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20180101-fr-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20200201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20200201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les diplômes, la formation universitaire,
 la formation postgrade et l’exercice des professions
 médicales universitaires
 (Ordonnance sur les professions médicales, OPMéd)1
-du 27 juin 2007 (Etat le 1er janvier 2018)
+du 27 juin 2007 (Etat le 1er février 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2 et 3, 18, al. 3, 25, al. 2, 33, al. 3, 33a, al. 4, 35, al. 1, 36, al. 3, 39,
@@ -36,10 +36,15 @@ Octroi des diplômes fédéraux
 1 Les diplômes fédéraux pour les professions médicales universitaires sont délivrés
 
 par l’Office fédéral de la santé publique (OFSP).
+
 2 Les diplômes fédéraux sont signés par le chef du Département fédéral de l’intérieur
 
 (DFI) et par le président de la commission d’examen.
-3 Les diplômes sont établis sous la forme d’un document et d’une carte (carte plastifiée).
+
+3 Les diplômes sont établis sous la forme d’un document et d’une carte (carte plasti-
+
+fiée).
+
 4 En cas de perte du diplôme ou de modification de l’état civil, il n’est pas délivré de
 
 nouveau diplôme. Un duplicata ou un fac-similé peut être demandé au secrétariat de
@@ -102,8 +107,8 @@ Reconnaissance des diplômes et des titres postgrades délivrés par
 des Etats membres de l’UE ou de l’AELE
 
 1 Les diplômes et les titres postgrades étrangers reconnus, délivrés par des Etats
-membres de l’UE ou de l’AELE, sont déterminés par:
 
+membres de l’UE ou de l’AELE, sont déterminés par:
 a.
 
 l’annexe III de l’accord du 21 juin 1999 sur la libre circulation des personnes7;
@@ -149,20 +154,19 @@ Introduite par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv.
 (RO 2010 5419).
 RS 0.142.112.681
 RS 0.632.31
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2421).
+Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le 1er
+sept. 2013 (RO 2013 2421).
 Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 2705).
-Abrogés par le ch. 2 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des prestataires
-de services de déclarer leurs qualifications professionnelles dans le cadre des professions
-réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
+Abrogés par l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de
+services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
 (RO 2013 2421).
 Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 2705).
 
 O sur les professions médicales
+
+811.112.0
 
 a.
 
@@ -179,8 +183,6 @@ aux diplômes visés à l’art. 33a, al. 2, let. a, LPMéd;
 d.
 
 aux diplômes vérifiés visés à l’art. 35, al. 1, LPMéd;
-
-811.112.0
 
 e.
 
@@ -328,6 +330,7 @@ exigences de qualité prévues par la LPMéd. Pour ce faire, il compare les stan
 internationaux aux standards que l’Agence suisse d’accréditation, visée à l’art. 22 de
 la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes
 écoles16, a élaborés conformément à la LPMéd.17
+
 2 Le contrôle a lieu tous les sept ans au moins.
 
 16
@@ -336,8 +339,7 @@ la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes
 4
 
 RS 414.20
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 12 nov. 2014 (Encouragement et
-coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
 
 O sur les professions médicales
 
@@ -419,8 +421,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5419).
 RS 414.20
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 12 nov. 2014 (Encouragement et
-coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
 
 5
 
@@ -431,13 +432,16 @@ Professions médicales
 2 L’organisation responsable de la formation postgrade doit déposer la demande
 
 d’accréditation au plus tard deux ans avant la fin de la durée de validité de l’accréditation.24
+
 3 …25
 4 Dès que la demande d’accréditation a été faite, l’organe d’accréditation procède à
 
 l’évaluation externe.
+
 5 Les décisions d’accréditation, les rapports des experts et ceux de l’organe d’accré-
 
 ditation sont rendus publics en ligne par l’instance d’accréditation.
+
 6 Le DFI édicte des standards de qualité qui concrétisent le critère d’accréditation au
 
 sens de l’art. 25, al. 1, let. b LPMéd dans une ordonnance.
@@ -460,10 +464,10 @@ Art. 11b
 Exception relative aux connaissances linguistiques selon l’art. 33a
 LPMéd
 
-1 Les membres des professions médicales universitaires peuvent exercer temporai-
+1 Les membres des professions médicales universitaires peuvent exercer leur profession temporairement sous surveillance professionnelle, sans prouver qu’ils disposent
+des connaissances linguistiques visées à l’art. 11a si les conditions suivantes sont
+réunies:27
 
-rement dans le service public ou à titre d’activité économique privée, sous surveillance professionnelle, sans prouver qu’ils disposent des connaissances linguistiques
-visées à l’art. 11a si les conditions suivantes sont réunies:
 a.
 
 la garantie des soins prodigués aux patients l’exige;
@@ -480,10 +484,10 @@ la sécurité du patient est garantie.
 2 Ces personnes doivent dans un délai d’un an prouver qu’elles disposent des con-
 
 naissances linguistiques nécessaires.
-
 24
 25
 26
+27
 
 6
 
@@ -492,6 +496,8 @@ Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er
 Abrogé par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4651).
 Introduite par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 2705).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020
+(RO 2020 49).
 
 O sur les professions médicales
 
@@ -526,7 +532,7 @@ question.
 une profession médicale universitaire sont considérées en principe comme suffisantes pour l’inscription. En cas de doute, la MEBEKO peut exiger un preuve de la
 maîtrise de la langue.
 
-Section 3b27
+Section 3b28
 Exigences minimales relatives à la formation sanctionnée
 par un diplôme visé à l’art. 33a, al. 2, let. a, LPMéd
 Art. 11d
@@ -534,7 +540,7 @@ Un diplôme acquis à l’étranger qui autorise, dans le pays où il a été d�
 professionnelle, ne peut être inscrit dans le registre des professions médicales que
 s’il repose sur une formation satisfaisant aux exigences minimales suivantes:
 
-27
+28
 
 a.
 
@@ -585,12 +591,11 @@ Dénomination professionnelle
 
 de la profession de médecin, de médecin-dentiste, de pharmacien, de chiropraticien
 ou de vétérinaire. Les diplômes étrangers reconnus sont, quant à eux, désignés selon
-la description contenue dans la directive 2005/36/CE28. Ils peuvent également être
-utilisés dans l’énoncé et la langue nationale du pays qui les a délivrés, avec la mention du pays de provenance.29
-2 Les
-
-titres postgrades fédéraux et les titres postgrades étrangers reconnus sont
+la description contenue dans la directive 2005/36/CE29. Ils peuvent également être
+utilisés dans l’énoncé et la langue nationale du pays qui les a délivrés, avec la mention du pays de provenance.30
+2 Les titres postgrades fédéraux et les titres postgrades étrangers reconnus sont
 utilisés dans les dénominations figurant aux annexes suivantes:
+
 a.
 
 pour la profession de médecin: annexe 1;
@@ -605,33 +610,36 @@ pour la profession de chiropraticien: annexe 3;
 
 d.
 
-pour la profession de pharmacien: annexe 3a.30
+pour la profession de pharmacien: annexe 3a.31
 
 2bis Ils peuvent également être utilisés en association avec un synonyme usuel, pour
+
 autant que celui-ci ne prête pas à confusion. Les titres postgrades étrangers reconnus
 peuvent également être utilisés dans l’énoncé et dans la langue nationale du pays qui
-les a délivrés, avec la mention du pays de provenance.31
+les a délivrés, avec la mention du pays de provenance.32
+
 3 Les diplômes et les titres de formation postgrade étrangers qui n’ont pas été recon-
 
-nus selon la directive 2005/36/CE ne peuvent être utilisés pour désigner la profession.32
+nus selon la directive 2005/36/CE ne peuvent être utilisés pour désigner la profession.33
+
 4 Les personnes visées à l’art. 36, al. 3, LPMéd peuvent utiliser leur diplôme et leur
 
 titre postgrade dans l’énoncé et dans la langue nationale du pays qui les leur a délivrés, s’ils mentionnent le pays de provenance et joignent une traduction dans l’une
 des langues nationales de la Suisse.
-5 Les cantons prennent les mesures nécessaires.
-28
 
+5 Les cantons prennent les mesures nécessaires.
 29
+
 30
 31
 32
+33
 
 8
 
 Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la
 reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en
-vertu de l’annexe III, section A, chiffre 1, de l’Accord sur la libre circulation des
-personnes (RS 0.142.112.681).
+vertu de l’annexe III, section A, chiffre 1, de l’Accord sur la libre circulation des personnes (RS 0.142.112.681).
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4651).
 Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
@@ -645,27 +653,24 @@ O sur les professions médicales
 
 811.112.0
 
-Art. 1333
+Art. 1334
 Art. 14
 
 Exercice de la profession pour les titulaires de diplômes et
 de titres postgrades délivrés par des Etats non membres de l’UE
-ou de l’AELE34
+ou de l’AELE35
 
-1 Conformément à l’art. 36, al. 3, LPMéd, les titulaires d’un diplôme ou d’un titre
-postgrade délivré par un Etat avec lequel la Suisse n’a pas conclu d’accord de reconnaissance mutuelle peuvent exercer leur profession à titre d’activité économique
-privée sous leur propre responsabilité professionnelle dans les deux cas suivants:
+1 Les personnes visées à l’art. 36, al. 3, LPMéd, titulaires d’un diplôme ou d’un titre
 
+postgrade délivré par un État avec lequel la Suisse n’a pas conclu d’accord de reconnaissance mutuelle peuvent exercer leur profession sous leur propre responsabilité professionnelle:
 a.
 
-lorsqu’il s’agit de personnes qui enseignent dans une filière d’études ou de
-formation postgrade accréditée et qui exercent leur profession à titre d’activité économique privée sous leur propre responsabilité professionnelle dans
-l’hôpital où elles enseignent; ou
+si elles enseignent dans une filière d’études ou de formation postgrade accréditée et exercent leur profession sous leur propre responsabilité professionnelle dans l’hôpital où elles enseignent, ou
 
 b.
 
-lorsqu’il s’agit de personnes qui exercent leur profession dans une région où
-il est prouvé que l’offre de soins médicaux est insuffisante.35
+si elles exercent leur profession dans une région où il est établi que l’offre de
+soins médicaux est insuffisante.36
 
 2 Pour prouver l’équivalence professionnelle et institutionnelle, les personnes men-
 
@@ -683,27 +688,24 @@ Emoluments
 Art. 15
 1 Les émoluments sont fixés à l’annexe 5.
 2 Lorsque des émoluments sont prévus, leur montant est calculé en fonction du
-
 temps consacré. Le tarif horaire va de 90 francs à 200 francs d’après la fonction de
 la personne en charge du dossier.
-3 Dans
+3 Dans des cas justifiés, l’autorité compétente peut exiger une avance sur frais ap-
 
-des cas justifiés, l’autorité compétente peut exiger une avance sur frais
-appropriée.
-
-33
+propriée.
 
 34
-35
 
-Abrogé par le ch. 2 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des prestataires de
-services de déclarer leurs qualifications professionnelles dans le cadre des professions
-réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
+35
+36
+
+Abrogé par l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de
+services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
 (RO 2013 2421).
 Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 2705).
-Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 2705).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020
+(RO 2020 49).
 
 9
 
@@ -713,7 +715,7 @@ Professions médicales
 
 4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
 
-ments36 sont applicables, à moins que la présente ordonnance n’en dispose autrement.
+ments37 sont applicables, à moins que la présente ordonnance n’en dispose autrement.
 
 Section 6
 
@@ -724,46 +726,44 @@ Art. 16
 Abrogation du droit en vigueur
 
 L’ordonnance du 17 octobre 2001 sur la formation postgrade et la reconnaissance
-des diplômes et des titres postgrades des professions médicales37 est abrogée.
+des diplômes et des titres postgrades des professions médicales38 est abrogée.
 Art. 17
 
 Modification du droit en vigueur
 
-…38
+…39
 Art. 18
 
 Dispositions transitoires
 
-1 à 8 …39
+1 à 8 …40
 9 Le premier examen intercantonal réussi en chiropratique équivaut, pour l’admis-
 
 sion à la formation postgrade au sens de l’art. 19, al, 1, LPMéd, à un diplôme fédéral
 correspondant.
-Art. 18a40
+Art. 18a41
 
 Dispositions transitoires concernant la modification du
 17 novembre 2010
 
-1 …41
+1 …42
 2 Les personnes ayant obtenu un titre postgrade fédéral en médecine générale ou en
-
 médecine interne avant l’entrée en vigueur de la modification du 17 novembre 2010
 de la présente ordonnance peuvent soit continuer à l’utiliser, soit obtenir le nouveau
 titre postgrade fédéral en médecine interne générale sur demande et sans conditions.
-3 …42
+3 …43
 4 Les personnes ayant obtenu, avant la création des titres postgrades fédéraux en
-
 pharmacie d’officine ou hospitalière, un titre postgrade de droit privé correspondant,
 peuvent utiliser la dénomination de pharmacien spécialiste en pharmacie d’officine
 ou hospitalière.
 
-36
 37
 38
 39
 40
 41
 42
+43
 
 10
 
@@ -778,7 +778,7 @@ Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er janv. 2018 (RO 2
 
 O sur les professions médicales
 
-Art. 18b43
+Art. 18b44
 
 811.112.0
 
@@ -813,6 +813,7 @@ titulaires d’un titre postgrade de droit privé en pharmacie d’hôpital.
 3 Les titres postgrades fédéraux en chirurgie vasculaire ou thoracique ne peuvent être
 
 décernés qu’après accréditation de la filière de formation postgrade correspondante.
+
 4 Sont exemptées de la preuve visée à l’art. 11c et des émoluments visés au ch. 3b de
 
 l’annexe 5 les personnes suivantes déjà inscrites dans le registre des professions
@@ -820,8 +821,7 @@ médicales au moment de l’entrée en vigueur de la modification du 5 avril 201
 a.
 
 les titulaires de diplômes et de titres postgrades fédéraux, concernant
-l’inscription de la langue dans laquelle ils ont étudié puis obtenu leurs
-diplômes ou titres postgrades; et
+l’inscription de la langue dans laquelle ils ont étudié puis obtenu leurs diplômes ou titres postgrades; et
 
 b.
 
@@ -835,7 +835,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2007.
 
-43
+44
 
 Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 2705).
@@ -846,12 +846,12 @@ Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2
 
 Professions médicales
 
-Annexe 144
+Annexe 145
 (art. 2, al. 1, let. a et b et art. 10)
 
 Formation postgrade des médecins
 1. Domaines de formation postgrade et durée de la formation selon
-l’art. 25 de la directive 2005/36/CE45
+l’art. 25 de la directive 2005/36/CE46
 anesthésiologie
 
 5 ans
@@ -944,9 +944,9 @@ chirurgie orale et maxillo-faciale
 
 6 ans
 
-44
-
 45
+
+46
 
 12
 
@@ -1063,12 +1063,12 @@ chirurgie thoracique
 
 Professions médicales
 
-Annexe 246
+Annexe 247
 (art. 2, al. 1, let. c et art. 10)
 
 Formation postgrade des médecin-dentistes
 1. Domaines de formation postgrade et durée de la formation selon
-l’art. 35 de la directive 2005/36/CE47
+l’art. 35 de la directive 2005/36/CE48
 orthodontie
 
 4 ans
@@ -1086,8 +1086,8 @@ médecine dentaire reconstructive
 
 3 ans
 
-46
 47
+48
 
 14
 
@@ -1099,16 +1099,16 @@ Cf. note bas de page relative à l’annexe 1, ch. 1.
 
 O sur les professions médicales
 
-Annexe 348
+Annexe 349
 (art. 2, al. 1, let. d et art. 10)
 
 Formation postgrade des chiropracticiens
 Domaines de formation postgrade et durée de la formation en
-chiropratique selon les art. 10 à 15 de la directive 2005/36/CE49
+chiropratique selon les art. 10 à 15 de la directive 2005/36/CE50
 chiropratique spécialisée
 
-48
 49
+50
 
 2½ ans
 
@@ -1122,12 +1122,12 @@ Cf. note bas de page relative à l’annexe 1, ch. 1.
 
 Professions médicales
 
-Annexe 3a50
+Annexe 3a51
 (art. 2, al. 1, let. e et art. 10)
 
 Formation postgrade des pharmaciens
 Domaines de formation postgrade et durée de la formation
-en pharmacie selon les art. 10 à 15 de la directive 2005/36/CE51
+en pharmacie selon les art. 10 à 15 de la directive 2005/36/CE52
 Pharmacie d’officine
 
 2 ans
@@ -1136,9 +1136,9 @@ Pharmacie hospitalière
 
 3 ans
 
-50
-
 51
+
+52
 
 16
 
@@ -1154,9 +1154,9 @@ en vertu de l’annexe III, section A, ch. 1, de l’Ac. sur la libre circulatio
 
 O sur les professions médicales
 
-Annexe 452
+Annexe 453
 
-52
+53
 
 Abrogée par le ch. II al. 3 de l’O du 28 nov. 2014, avec effet au 1er janv. 2015
 (RO 2014 4651).
@@ -1167,7 +1167,7 @@ Abrogée par le ch. II al. 3 de l’O du 28 nov. 2014, avec effet au 1er janv. 2
 
 Professions médicales
 
-Annexe 553
+Annexe 554
 (art. 15)
 
 Emoluments
@@ -1215,7 +1215,6 @@ b. …
 c. duplicata
 d. fac-similé
 
-800 à 1000
 150
 500
 
@@ -1228,8 +1227,7 @@ b. renouvellement de la déclaration
 150
 
 3b. le contrôle des connaissances linguistiques existantes et
-leur inscription dans le registre des professions médicales
-selon l’art 11c
+leur inscription dans le registre des professions médicales selon l’art 11c
 
 50 à 100
 
@@ -1238,9 +1236,11 @@ les diplômes et les titres postgrades fédéraux
 
 150
 
-53
+54
 
 18
+
+800 à 1000
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 nov. 2008 concernant les examens LPMéd (RO 2008 6007).Mise à jour selon le ch. II al. 1 des O du 28 nov. 2014
 (RO 2014 4651) et du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
