@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.15"
 title: "LOI sur le service de défense contre l'incendie et de secours"
 lang: "fr"
-version: "2014-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/320e457f-b6e5-4c3a-922e-483b48aea4ea/html"
+version: "2020-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/abe4e711-0d76-4c33-95a4-7c5997ab00af/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32164"
 format: "portal-html"
 ---
@@ -37,7 +37,12 @@ décrète
 
 <sup>2</sup> Par secours, on entend l'ensemble des moyens et des mesures permettant de porter secours en cas de sinistre causé notamment par le feu ou les éléments naturels, en particulier de mettre en sécurité les personnes et les animaux en difficulté, de sauvegarder les biens immobiliers et mobiliers et de diminuer les atteintes à l'environnement.
 
-<sup>3</sup> Par standard de sécurité cantonal, on entend les exigences déterminant les moyens à mettre en œuvre pour les premières interventions en matière de défense contre l'incendie et de secours, destinées à garantir une efficacité uniforme sur l'ensemble du territoire cantonal. Sur la base du standard de sécurité cantonal, le canton est divisé en secteurs d'intervention.
+<sup>3</sup> Par standard de sécurité cantonal, on entend :
+
+- a. les exigences déterminant les moyens à mettre en œuvre pour les premières interventions en matière de défense contre l'incendie et de secours, destinées à garantir une efficacité uniforme sur l'ensemble du territoire cantonal (ci-après : standard de sécurité SDIS) ;
+- b. les exigences déterminant les moyens à mettre en œuvre pour les missions en matière de lutte contre les pollutions et les événements impliquant des hydrocarbures, des produits chimiques ou radioactifs ou d'autres éléments relevant de la sécurité biologique (ci-après : standard de sécurité ABC).
+
+<sup>4</sup> Sur la base des standards de sécurité SDIS et ABC, le canton est divisé en secteurs d'intervention.
 
 # Titre II Autorités compétentes
 
@@ -45,13 +50,13 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat exerce la haute surveillance sur la défense contre l'incendie et les secours dans le canton.
 
-<sup>2</sup> Il définit le standard de sécurité cantonal et en fixe les critères par voie d'arrêté[^3] .
+<sup>2</sup> Il définit les standards de sécurité SDIS et ABC et en fixe les critères par voie d'arrêté.
 
 <sup>3</sup> Il conclut les accords intercantonaux de collaboration ou de regroupement en matière de défense incendie et de secours.
 
-###### Art. 3a Département[^4]
+###### Art. 3a Département[^3]
 
-<sup>1</sup> Le département en charge de la protection de l'environnement et de la protection des eaux (ci-après : le département) est compétent en matière de prévention et de lutte contre les cas accidentels de pollution, notamment par les hydrocarbures, les produits chimiques ou les produits radioactifs (ci-après : les cas de pollution).
+<sup>1</sup> Le département en charge de la protection de l'environnement et de la protection des eaux (ci-après : le département)[^4] est compétent en matière de prévention et de lutte contre les cas accidentels de pollution, notamment par les hydrocarbures, les produits chimiques ou les produits radioactifs (ci-après : les cas de pollution).
 
 ###### Art. 4 Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud[^5]
 
@@ -59,7 +64,7 @@ décrète
 
 <sup>2</sup> L'ECA organise, gère et exploite un centre de traitement des alarmes (CTA) pour l'ensemble du territoire cantonal.
 
-<sup>3</sup> L'ECA fixe, en partenariat avec les communes, les périmètres des secteurs d'intervention des services de défense contre l'incendie et de secours (SDIS), sur la base du standard de sécurité cantonal.
+<sup>3</sup> L'ECA fixe, en partenariat avec les communes, les périmètres des secteurs d'intervention des services de défense contre l'incendie et de secours (SDIS), sur la base du standard de sécurité SDIS.
 
 <sup>4</sup> L'ECA établit les normes concernant les effectifs, les équipements, matériel et véhicules, les réseaux d'alarme, les réseaux radios, les réseaux d'eau d'extinction et les installations de défense contre l'incendie. Il établit les consignes d'intervention et surveille le bon déroulement des interventions.
 
@@ -75,7 +80,7 @@ décrète
 
 ###### Art. 5 Commission consultative en matière de défense incendie et de secours[^6]
 
-<sup>1</sup> Au début de chaque législature, le Conseil d'Etat nomme une commission consultative en matière de défense incendie et de secours composée de cinq à neuf membres rééligibles.
+<sup>1</sup> Au début de chaque législature, le Conseil d'Etat nomme une commission consultative en matière de défense incendie et de secours composée de cinq à dix membres rééligibles.
 
 <sup>2</sup> La commission donne son avis sur les projets de prescription en matière de défense contre l'incendie et de secours ou sur toute autre question que le Conseil d'Etat ou le chef de département estime opportun de lui soumettre.
 
@@ -87,8 +92,8 @@ décrète
 
 <sup>2</sup> Les communes ont les attributions suivantes :
 
-- a. l'incorporation des sapeurs-pompiers ; elles prennent à cet égard toute mesure nécessaire pour que le SDIS couvrant leur territoire soit suffisamment doté en personnel au regard du standard de sécurité cantonal ;
-- b. la gestion et l'entretien des équipements, du matériel, des véhicules et des locaux nécessaires au service selon le standard de sécurité cantonal ;
+- a. l'incorporation des sapeurs-pompiers ; elles prennent à cet égard toute mesure nécessaire pour que le SDIS couvrant leur territoire soit suffisamment doté en personnel au regard des standards de sécurité SDIS et ABC ;
+- b. la gestion et l'entretien des équipements, du matériel, des véhicules et des locaux nécessaires au service selon les standards de sécurité SDIS et ABC ;
 - c. la prise des mesures nécessaires pour que chaque sapeur-pompier :
   - puisse être mis sur pied rapidement par l'intermédiaire du CTA,
   - soit correctement équipé et instruit,
@@ -100,15 +105,15 @@ décrète
 
 ###### Art. 7 Sécurité[^9]
 
-<sup>1</sup> Dans le cadre des compétences qui leur sont attribuées, les communes sont responsables sur leur territoire du respect des exigences fixées par le standard de sécurité cantonal.
+<sup>1</sup> Dans le cadre des compétences qui leur sont attribuées, les communes sont responsables sur leur territoire du respect des exigences fixées par les standards de sécurité SDIS et ABC.
 
 ###### Art. 8 Regroupement[^10]
 
-<sup>1</sup> Pour assurer le respect des exigences découlant du standard de sécurité cantonal, les communes du canton collaborent pour créer et exploiter des SDIS régionaux, et accomplissent ensemble les tâches découlant du service de défense contre l'incendie et de secours.
+<sup>1</sup> Pour assurer le respect des exigences découlant du standard de sécurité SDIS, les communes du canton collaborent pour créer et exploiter des SDIS régionaux, et accomplissent ensemble les tâches découlant du SDIS.
 
-<sup>2</sup> Les regroupements communaux en SDIS régionaux doivent être conformes aux périmètres des secteurs d'intervention. Pour autant que les exigences contenues dans le standard de sécurité cantonal soient respectées, le Conseil d'Etat peut autoriser une commune à se regrouper avec les communes d'un autre secteur.
+<sup>2</sup> Les regroupements communaux en SDIS régionaux doivent être conformes aux périmètres des secteurs d'intervention. Pour autant que les exigences contenues dans le standard de sécurité SDIS soient respectées, le Conseil d'Etat peut autoriser une commune à se regrouper avec les communes d'un autre secteur.
 
-<sup>3</sup> Pour assurer le respect des exigences découlant du standard de sécurité cantonal, le Conseil d'Etat peut ordonner aux communes de collaborer ou ordonner à une organisation régionale d'intégrer une commune.
+<sup>3</sup> Pour assurer le respect des exigences découlant du standard de sécurité SDIS, le Conseil d'Etat peut ordonner aux communes de collaborer ou ordonner à une organisation régionale d'intégrer une commune.
 
 # Titre IV Structure et organisation des sdis
 
@@ -184,15 +189,15 @@ décrète
 
 <sup>2</sup> Jusqu'à l'arrivée des secours et en cas de besoin après leur arrivée, toute personne se trouvant sur place ou qui en est requise a l'obligation de coopérer à l'intervention.
 
-<sup>3</sup> Celui qui, notamment en violant les obligations définies aux alinéas 1 et 2 ci-dessus, entrave l'action des services de défense contre l'incendie et de secours est passible de l'amende. La poursuite a lieu conformément à la loi sur les contraventions du 18 novembre 1969 (LContr) .
+<sup>3</sup> Celui qui, notamment en violant les obligations définies aux alinéas 1 et 2 ci-dessus, entrave l'action des services de défense contre l'incendie et de secours est passible de l'amende. La poursuite a lieu conformément à la loi sur les contraventions du 18 novembre 1969 (LContr)[^14] .
 
 <sup>4</sup> Dès leur arrivée, les sapeurs-pompiers et les personnes qui collaborent à l'intervention peuvent prendre toutes les mesures commandées par les circonstances. Ils sont habilités notamment à requérir le concours de tiers, à pénétrer sur des biens-fonds publics ou privés ou en interdire l'accès, à réquisitionner du matériel, des véhicules, des engins ou des aéronefs, des locaux ou des établissements publics.
 
 # Titre VII Charges et financement
 
-###### Art. 20 Coûts de fonctionnement[^14]
+###### Art. 20 Coûts de fonctionnement[^15]
 
-<sup>1</sup> Le financement des SDIS est assuré par l'ECA dans les limites de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (LAIEN)[^15] . Dans les limites de la LAIEN également, l'ECA couvre les dépenses nécessaires au respect du standard de sécurité cantonal.
+<sup>1</sup> Le financement des SDIS est assuré par l'ECA dans les limites de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (LAIEN)[^16]. Dans les limites de la LAIEN également, l'ECA couvre les dépenses nécessaires au respect du standard de sécurité SDIS.
 
 <sup>2</sup> Les dépenses non prises en charge par l'ECA ou non couvertes par d'autres recettes sont supportées par les communes.
 
@@ -202,15 +207,15 @@ décrète
 
 <sup>1</sup> Les communes peuvent demander aux propriétaires de bâtiments isolés ou de groupes de bâtiments isolés ou dont la défense incendie nécessite des besoins en eau exceptionnels de contribuer dans une mesure convenable au surcroît de dépenses occasionné par les équipements faits exclusivement pour la protection de leurs biens.
 
-###### Art. 22 Frais d'intervention[^16]
+###### Art. 22 Frais d'intervention[^17]
 
 <sup>1</sup> Les sapeurs-pompiers interviennent en principe gratuitement.
 
 <sup>2</sup> Toutefois, les communes ont le droit d'exiger le remboursement des frais occasionnés par les interventions effectuées suite à un sinistre résultant d'un délit intentionnel, d'un dol, d'une négligence grave, ou qui ont été occasionnés par un accident de la circulation ou impliquant un véhicule ou un autre moyen de transport ou encore par un feu de véhicule ou de tout autre moyen de transport.
 
-<sup>3</sup> En outre, les communes peuvent faire supporter une partie des frais d'intervention aux personnes en faveur desquelles ou à cause desquelles les sapeurs-pompiers ont fourni une prestation particulière. Les frais imputés à ce titre doivent faire l'objet de dispositions d'un règlement communal ou intercommunal. Le Conseil d'Etat fixe par voie réglementaire[^17] les seuils maximaux à respecter en la matière.
+<sup>3</sup> En outre, les communes peuvent faire supporter une partie des frais d'intervention aux personnes en faveur desquelles ou à cause desquelles les sapeurs-pompiers ont fourni une prestation particulière. Les frais imputés à ce titre doivent faire l'objet de dispositions d'un règlement communal ou intercommunal. Le Conseil d'Etat fixe par voie réglementaire les seuils maximaux à respecter en la matière.
 
-<sup>4</sup> Les communes peuvent également exiger des propriétaires ou exploitants de locaux protégés par une installation automatique de protection contre l'incendie qu'ils participent aux frais d'intervention ou de mise sur pied des sapeurs-pompiers résultant du déclenchement intempestif du système d'alarme. Les frais imputés à ce titre doivent faire l'objet de dispositions d'un règlement communal ou intercommunal. Le Conseil d'Etat fixe par voie réglementaire les seuils maximaux à respecter en la matière.
+<sup>4</sup> Les communes peuvent faire supporter aux propriétaires ou exploitants de locaux protégés par une installation automatique de protection contre l'incendie les frais d'intervention ou de mise sur pied des sapeurs-pompiers résultant du déclenchement intempestif du système d'alarme. Le Conseil d'Etat fixe par voie réglementaire le montant forfaitaire des frais perçus et les cas d'exception.
 
 ###### Art. 22a Subventions aux SDIS en matière de lutte contre les cas de pollution[^18]
 
@@ -251,23 +256,23 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 3; entrée en vigueur au 01.02.2020; Introduction Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Al. 4; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Al. 3, c; entrée en vigueur au 01.01.2025; Modification Al. 4; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^2]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 2; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^3]: Arrêté du 15.12.2010 sur le standard de sécurité cantonal en matière de service de défense contre l'incendie et de secours (BLV 963.15.5)
-[^4]: Historique: Modif. 1 du 06.05.2014 (Introduction Art. 3a; entrée en vigueur au 01.09.2014) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^5]: Historique: Modif. 1 du 06.05.2014 (Introduction Al. 8,9; entrée en vigueur au 01.09.2014) / Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 3; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 8-9; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^6]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^7]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 2, a-b; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 2, a-b; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
+[^2]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 2; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
+[^3]: Historique: Modif. 1 du 06.05.2014 (Introduction Art. 3a; entrée en vigueur au 01.09.2014) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 1 du 06.05.2014 (Introduction Al. 8,9; entrée en vigueur au 01.09.2014) / Modif. 2 du 26.11.2019 (Modification Al. 3; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 8-9; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
+[^6]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 1; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
+[^7]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 2, a-b; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 2, a-b; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
 [^8]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^9]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^10]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 1-3; entrée en vigueur au 01.02.2020)
+[^9]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 1; entrée en vigueur au 01.02.2020) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
+[^10]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 1-3; entrée en vigueur au 01.02.2020)
 [^11]: Règlement du 15.12.2010 d'application de la loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15.1)
 [^12]: Historique: Modif. 1 du 06.05.2014 (Introduction Art. 15a; entrée en vigueur au 01.09.2014) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1-3; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
 [^13]: Historique: Modif. 1 du 06.05.2014 (Modification Al. 4; entrée en vigueur au 01.09.2014) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^14]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020)
-[^15]: Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (BLV 963.41)
-[^16]: Historique: Modif. 2 du 26.11.2019 (Introduction Art. 2, Al. 3, a-b; entrée en vigueur au 01.02.2020; Introduction Art. 2, Al. 4; entrée en vigueur au 01.02.2020; Modification Al. 4; entrée en vigueur au 01.02.2020)
-[^17]: Règlement du 19.05.1999 sur la participation aux frais de prévention et de défense contre l'incendie et les éléments naturels (BLV 963.41.3)
+[^14]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^15]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 1; entrée en vigueur au 01.02.2020)
+[^16]: Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (BLV 963.41)
+[^17]: Historique: Modif. 2 du 26.11.2019 (Modification Al. 4; entrée en vigueur au 01.02.2020)
 [^18]: Historique: Modif. 1 du 06.05.2014 (Introduction Art. 22a; entrée en vigueur au 01.09.2014) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1-4; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
 [^19]: Historique: Modif. 1 du 06.05.2014 (Introduction Art. 22b; entrée en vigueur au 01.09.2014) / Modif. 3 du 01.10.2024 (Introduction Art. 2, Al. 3, c; entrée en vigueur au 01.01.2025; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 22c; entrée en vigueur au 01.01.2025; Introduction Art. 22d; entrée en vigueur au 01.01.2025)
-[^20]: Voir l'organigramme de l'Etat de Vaud
-[^21]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^20]: Arrêté du 15.12.2010 sur le standard de sécurité cantonal en matière de service de défense contre l'incendie et de secours (BLV 963.15.5)
+[^21]: Règlement du 19.05.1999 sur la participation aux frais de prévention et de défense contre l'incendie et les éléments naturels (BLV 963.41.3)
