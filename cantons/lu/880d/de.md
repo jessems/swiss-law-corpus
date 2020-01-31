@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880d"
 title: "Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/880d/versions/3402/show_as_json"
+version: "2020-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/880d/versions/3559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11937"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)
 
-vom 18.03.2019 (Stand 01.01.2019)
+vom 18.03.2019 (Stand 01.02.2020)
 
 Der Verwaltungsrat des Sozialversicherungszentrums (WAS) des Kantons Luzern,
 
@@ -41,8 +41,8 @@ beschliesst:
 
 <sup>2</sup> Der Verwaltungsrat sieht folgende ständigen Kommissionen vor:
 
-- a. Finanz- und Anlagekommission,
-- b. Riskmanagement.
+- a. \* Finanzen und Riskmanagement,
+- b. \* Informatik, Personal und Changemanagement.
 
 <sup>3</sup> Der Verwaltungsrat kann weitere ständige Kommissionen bestellen.
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>2</sup> Sie beraten die Geschäfte vor, machen oder veranlassen die notwendigen Abklärungen, erstatten dem Verwaltungsrat Bericht und geben Empfehlungen ab oder stellen Antrag.
 
-<sup>3</sup> Die Finanzkommission hat insbesondere die Budgets, Jahresrechnungen und Jahresberichte gemäss § 7 Absatz 2 SoVZG vorzuberaten.
+<sup>3</sup> Die Kommission Finanzen und Riskmanagement hat insbesondere die Budgets, Jahresrechnungen und Jahresberichte gemäss § 7 Absatz 2 SoVZG vorzuberaten. \*
 
 ###### § 6 Kompetenzen
 
@@ -120,12 +120,18 @@ G 2019-015
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 18.03.2019 | 01.01.2019 | Erstfassung | G 2019-015 |
+| § 3 Abs. 2, a. | 06.02.2020 | 01.02.2020 | geändert | G 2020-016 |
+| § 3 Abs. 2, b. | 06.02.2020 | 01.02.2020 | geändert | G 2020-016 |
+| § 5 Abs. 3 | 06.02.2020 | 01.02.2020 | geändert | G 2020-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 18.03.2019 | 01.01.2019 | Erlass | Erstfassung | G 2019-015 |
+| 06.02.2020 | 01.02.2020 | § 3 Abs. 2, a. | geändert | G 2020-016 |
+| 06.02.2020 | 01.02.2020 | § 3 Abs. 2, b. | geändert | G 2020-016 |
+| 06.02.2020 | 01.02.2020 | § 5 Abs. 3 | geändert | G 2020-016 |
 
 [^1]: SRL Nr. 880
 [^2]: SRL Nr. 880b
