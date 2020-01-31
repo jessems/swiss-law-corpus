@@ -3,28 +3,22 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/631.11-079.html"
+version: "2020-02-01"
+source: "https://zh.odat.ch/cc/631.11-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum Steuergesetz
+Verordnung zum Steuergesetz (StV)[^1]
 
-(vom 1. April 1998)[^1]
+(vom 1. April 1998)[^2]
 
 # Erster Teil: Staatssteuern
 
 ## Erster Abschnitt: Besteuerung nach dem Aufwand
 
-###### § 1 Besteuerung nach dem Aufwand
-
-<sup>1</sup> Bei der Besteuerung nach dem Aufwand werden ein dem Aufwand entsprechendes Einkommen und ein ebensolches Vermögen festgelegt.
-
-<sup>2</sup> Bei der Festlegung des dem Aufwand entsprechenden Einkommens findet die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer vom 15. März 1993[^2] sinngemässe Anwendung.
-
-<sup>3</sup> Das dem Aufwand entsprechende Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden Einkommens festgelegt; es entspricht mindestens dem Gesamtbetrag, der sich aus den in § 13 Abs. 3 Steuergesetz (StG[^3]) erwähnten Vermögenswerten ergibt.
+###### § 1[^3]
 
 ## Zweiter Abschnitt: Verfahrensgrundsätze
 
@@ -57,25 +51,27 @@ Bei Verfügungen treten die gesetzlich mit ihrer Nichtbeachtung verbundenen Rech
 
 <sup>1</sup> Zeugen werden zur Wahrheit ermahnt und auf die Straffolgen des falschen Zeugnisses aufmerksam gemacht.
 
-<sup>2</sup> Sie werden unter sinngemässer Anwendung der Bestimmungen der ZPO[^4] einvernommen. Vorbehalten bleibt § 249 StG[^3].[^5]
+<sup>2</sup> Sie werden unter sinngemässer Anwendung der Bestimmungen der ZPO[^4] einvernommen. Vorbehalten bleibt § 249 StG[^5].[^6]
 
 <sup>3</sup> Den Parteien ist Gelegenheit zu geben, der Zeugeneinvernahme beizuwohnen.
 
-###### § 7[^5] 2. Beizug von Sachverständigen
+###### § 7[^6] 2. Beizug von Sachverständigen
 
-Soweit die Steuerbehörden Sachverständige beiziehen, finden die Art. 183–188 ZPO[^4] sinngemässe Anwendung. Für den Ausstand ist § 119 StG[^3] zu beachten.
+Soweit die Steuerbehörden Sachverständige beiziehen, finden die Art. 183–188 ZPO[^4] sinngemässe Anwendung. Für den Ausstand ist § 119 StG zu beachten.
 
 ### C. Form und Zustellung von Verfügungen und Entscheiden
 
-###### § 8 1. Formelle Anforderungen
+###### § 8[^1] 1. Formelle Anforderungen
 
-<sup>1</sup> Aufforderungen und Mahnungen zur Einreichung einer Steuererklärung sowie Steuerrechnungen und Zahlungsaufforderungen können durch Formular erfolgen und bedürfen keiner Unterschrift. Auflagen, Einschätzungs- und Einspracheentscheide sowie Entscheide über die Festsetzung der interkommunalen Ausscheidungsgrundlagen können ebenfalls ohne Unterschrift eröffnet werden.[^6]
-
-<sup>2</sup> Andere Verfügungen sowie Entscheide werden vom handelnden Beamten oder Behördemitglied oder vom Sekretär oder Protokollführer der Behörde unterzeichnet.
+Verfügungen und Entscheide bedürfen keiner Unterschrift. Sie können schriftlich oder elektronisch eröffnet werden.
 
 ###### § 9 2. Zustellung
 
-<sup>1</sup> Die Zustellung von Verfügungen und Entscheiden gilt als vollzogen, wenn sie an den Adressaten selbst oder an ein zu seiner Haushaltung gehörendes erwachsenes Familienmitglied oder an eine Person mit Postvollmacht erfolgt und von diesen Personen für den Adressaten entgegengenommen wird.
+<sup>1</sup> Die Zustellung gilt als vollzogen, wenn die Verfügung oder der Entscheid[^1]
+
+- a. dem Adressaten tatsächlich ausgehändigt worden ist,
+- b. von einem zum Haushalt des Adressaten gehörenden erwachsenen Familienmitglied oder von einer Person mit Postvollmacht für den Adressaten entgegengenommen worden ist oder
+- c. in den Briefkasten oder das Postfach des Adressaten gelegt oder auf andere Weise in dessen Herrschaftsbereich gelangt ist.
 
 <sup>2</sup> Wird die Zustellung einer eingeschriebenen Sendung vom Adressaten schuldhaft verhindert, gilt sie als am letzten Tag der von der Post angesetzten Abholungsfrist erfolgt.
 
@@ -127,15 +123,15 @@ Eingaben an eine unzuständige Amtsstelle werden von Amtes wegen an die zuständ
 
 ###### § 17 2. Gutachten im Einschätzungsverfahren
 
-Ist es für die Beurteilung eines bestimmten Sachverhaltes, wie etwa für eine Bewertung, unerlässlich, dass ein Gutachten eines Sachverständigen eingeholt wird, und unterlässt es der Steuerpflichtige trotz Mahnung, ein solches Gutachten einzureichen, können ihm ausnahmsweise gestützt auf § 132 Abs. 2 Satz 2 StG[^3] die Kosten für einen Sachverständigen auferlegt werden.
+Ist es für die Beurteilung eines bestimmten Sachverhaltes, wie etwa für eine Bewertung, unerlässlich, dass ein Gutachten eines Sachverständigen eingeholt wird, und unterlässt es der Steuerpflichtige trotz Mahnung, ein solches Gutachten einzureichen, können ihm ausnahmsweise gestützt auf § 132 Abs. 2 Satz 2 StG die Kosten für einen Sachverständigen auferlegt werden.
 
 ###### § 18 3. Einsprache gegen eine Einschätzung nach pflichtgemässem Ermessen
 
-Gestützt auf § 142 Abs. 2 Satz 2 StG[^3] werden insbesondere die Kosten des Einspracheverfahrens dem Steuerpflichtigen auferlegt, wenn sich die Einsprache gegen eine Einschätzung oder Schätzung nach pflichtgemässem Ermessen richtet, die wegen schuldhafter Verletzung von Verfahrenspflichten vorgenommen werden musste.
+Gestützt auf § 142 Abs. 2 Satz 2 StG werden insbesondere die Kosten des Einspracheverfahrens dem Steuerpflichtigen auferlegt, wenn sich die Einsprache gegen eine Einschätzung oder Schätzung nach pflichtgemässem Ermessen richtet, die wegen schuldhafter Verletzung von Verfahrenspflichten vorgenommen werden musste.
 
 ###### § 19 4. Rekursverfahren betreffend Schlussrechnung, Zahlungserleichterung und Steuererlass
 
-In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1 StG[^3] können dem unterliegenden Rekurrenten die Kosten auferlegt werden.
+In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1 StG können dem unterliegenden Rekurrenten die Kosten auferlegt werden.
 
 ###### § 20 5. Schriftliche Auskünfte
 
@@ -147,7 +143,7 @@ In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1 StG[^3] können de
 
 <sup>2</sup> Die Staatsgebühr beträgt, vorbehältlich von § 22, zwischen Fr. 100 und Fr. 3500. Sie richtet sich nach Umfang und Bedeutung des Verfahrens.
 
-<sup>3</sup> Soweit gestützt auf § 132 Abs. 2 Satz 2 StG[^3] Kosten auferlegt werden können, werden nur die Barauslagen berechnet.
+<sup>3</sup> Soweit gestützt auf § 132 Abs. 2 Satz 2 StG Kosten auferlegt werden können, werden nur die Barauslagen berechnet.
 
 ###### § 22 b. Staatsgebühr für Strafbescheide
 
@@ -206,10 +202,10 @@ Die Steuerbehörden melden strafbare Handlungen, die sie in Ausübung ihres Amte
 
 <sup>1</sup> Das Gemeindesteueramt legt in jedem Kalenderjahr für alle Fälle, in denen die Gemeinde als Einschätzungsgemeinde in Betracht kommt, ein Staatssteuerregister über alle sicher oder mutmasslich steuerpflichtigen Personen an.
 
-<sup>2</sup> In das Register werden eingetragen:
+<sup>2</sup> In das Register werden eingetragen:[^1]
 
-- a. natürliche Personen, die zu Beginn der Steuerperiode in der Gemeinde steuerpflichtig sind. Später in die Steuerpflicht eintretende natürliche Personen werden nachgetragen,
-- b. juristische Personen, die zu Beginn der Steuerperiode in der Gemeinde steuerpflichtig sind und deren Steuerperiode im Kalenderjahr endet. Nach dem 1. Januar in die Steuerpflicht eintretende juristische Personen werden nachgetragen; sie werden später jedoch in das Register des nachfolgenden Kalenderjahres übertragen, wenn das Geschäftsjahr erst im folgenden Kalenderjahr endet.
+- a. natürliche Personen, die am Ende der Steuerperiode in der Gemeinde steuerpflichtig sind oder im Zeitpunkt der Fälligkeit einer Kapitalleistung gemäss § 37 StG in der Gemeinde ihren Wohnsitz haben,
+- b. juristische Personen, die am Ende der Steuerperiode in der Gemeinde steuerpflichtig sind.
 
 ###### § 30 2. Taxationsregister
 
@@ -221,13 +217,9 @@ Die Gemeindesteuerämter haben dem kantonalen Steueramt die von diesem zu bestim
 
 ### B. Das Steuererklärungsverfahren
 
-###### § 32 1. Aufforderung zur Einreichung der Steuererklärung
+###### § 32[^1] 1. Aufforderung zur Einreichung der Steuererklärung
 
-<sup>1</sup> Das Steuererklärungsverfahren wird durch eine vom kantonalen Steueramt formulierte öffentliche Aufforderung zur Einreichung der Steuererklärung eingeleitet.
-
-<sup>2</sup> Die Veröffentlichung erfolgt im kantonalen Amtsblatt durch das kantonale Steueramt, in den Publikationsorganen der Gemeinden durch die Gemeindesteuerämter.
-
-<sup>3</sup> Haben mehrere Gemeinden das gleiche Publikationsorgan, erfolgt die Veröffentlichung durch eine gemeinsame Anzeige.
+Das kantonale Steueramt veröffentlicht jährlich eine allgemeine Aufforderung zur Einreichung der Steuererklärung im kantonalen Amtsblatt.
 
 ###### § 33 2. Zustellung der Steuererklärungsformulare – a. Allgemeine Regel
 
@@ -237,11 +229,11 @@ Die Gemeindesteuerämter haben dem kantonalen Steueramt die von diesem zu bestim
 
 ###### § 34 b. Volljährigkeit
 
-Steuerpflichtigen natürlichen Personen wird erstmals bis Ende Januar des Kalenderjahres, in dem sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode zugestellt. Vorbehalten bleibt § 52 Abs. 1 Satz 2 StG[^3].
+Steuerpflichtigen natürlichen Personen wird erstmals bis Ende Januar des Kalenderjahres, in dem sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode zugestellt. Vorbehalten bleibt § 52 Abs. 1 Satz 2 StG.
 
-###### § 35 c. Heirat
+###### § 35[^1] c. Heirat
 
-Zur Vornahme der ersten gemeinsamen Einschätzung nach der Heirat für die auf diese folgende Steuerperiode wird den Ehegatten erstmals im übernächsten Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt.
+Zur Vornahme der gemeinsamen Einschätzung für die Steuerperiode, in der die Heirat erfolgte, wird den Ehegatten erstmals im folgenden Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt.
 
 ###### § 36 d. Scheidung oder Trennung
 
@@ -259,7 +251,7 @@ Wer kein Steuererklärungsformular erhält, hat ein solches zu verlangen.
 
 ###### § 39 4. Fristerstreckung
 
-<sup>1</sup> Gesuche um Erstreckung der Frist zur Einreichung der Steuererklärung sind vor Ablauf der Frist mit schriftlicher Begründung dem Gemeindesteueramt einzureichen.
+<sup>1</sup> Gesuche um Erstreckung der Frist zur Einreichung der Steuererklärung sind vor Ablauf der Frist dem zuständigen Steueramt einzureichen.[^1]
 
 <sup>2</sup> Bei Verweigerung der Fristerstreckung steht dem Steuerpflichtigen die Aufsichtsbeschwerde an die Finanzdirektion zu.
 
@@ -321,7 +313,7 @@ Das Gemeindesteueramt legt das Bezugsregister an.
 
 ###### § 49 1. Verfalltag
 
-<sup>1</sup> Als Verfalltag im Sinn von § 174 Abs. 1 lit. b StG[^3] gilt für die Staatssteuer:
+<sup>1</sup> Als Verfalltag im Sinn von § 174 Abs. 1 lit. b StG gilt für die Staatssteuer:
 
 - a. wenn die Steuerpflicht schon vor dem 1. Januar bestanden hat, der 30. September in der Steuerperiode, bei vom Kalenderjahr abweichenden Steuerperioden der 30. September im Kalenderjahr, in dem die Steuerperiode endet,
 - b. bei Beginn der Steuerpflicht nach dem 31. Dezember des Vorjahres der 30. September gemäss lit. a, sofern bis zum 30. Juni eine provisorische Rechnung zugestellt wird; in den übrigen Fällen verschiebt sich der Verfalltag auf den 1. Januar des folgenden Kalenderjahres,
@@ -335,25 +327,27 @@ Das Gemeindesteueramt legt das Bezugsregister an.
 
 <sup>2</sup> Die Gemeinden können den in der provisorischen Rechnung ausgewiesenen Betrag auch in sieben Raten per 30. Juni, 31. Juli, 31. August, 30. September, 31. Oktober, 30. November und 31. Dezember beziehen.
 
-<sup>3</sup> Soweit die Bezahlung des gesamten, in der provisorischen Rechnung ausgewiesenen Betrags bis zum 30. Juni erfolgt, kann in Anwendung der Zinsregelung gemäss § 174 Abs. 1 StG[^3] ein Skonto gewährt werden.
+<sup>3</sup> ...[^3]
 
-###### § 51 3. Schlussrechnung mit Einschluss der Abrechnung über die Zinsen
+###### § 51[^1] 3. Schlussrechnung mit Einschluss der Abrechnung über die Zinsen
 
 <sup>1</sup> Mit der Schlussrechnung wird auch über die Zinsen abgerechnet.
 
 <sup>2</sup> Wird die Einschätzung in einem Rechtsmittelverfahren geändert, erfolgt eine neue Schlussrechnung, wobei auch die Zinsen neu berechnet werden.
 
-<sup>3</sup> Die Schlussrechnung ist innert 30 Tagen nach Zustellung zu begleichen. Bei verspäteten Zahlungen können in Anwendung von § 174 Abs. 1 StG[^3] Zinsen nachbezogen werden.
+<sup>3</sup> Die Schlussrechnung ist innert 30 Tagen nach Zustellung zu begleichen. Bei verspäteten Zahlungen können in Anwendung von § 174 Abs. 1 StG Verzugszinsen erhoben werden.
 
-###### § 52 4. Nachsteuern
+<sup>4</sup> Verzugszinsen sind auch geschuldet, wenn Rechtsmittel erhoben, Ratenzahlungen bewilligt oder Steuern gestundet worden sind.
 
-Nachsteuern sind ab dem Verfalltag der jeweiligen Steuerperiode zu verzinsen.
+###### § 52[^1] 4. Nachsteuern
+
+Nachsteuern sind ab dem Verfalltag der jeweiligen Steuerperiode zu verzinsen. § 51 gilt sinngemäss.
 
 ### C. Nicht periodische Steuern
 
 ###### § 53 1. Fälligkeit und Zahlungsfrist
 
-<sup>1</sup> Vorbehältlich der besonderen Bestimmungen für die Grundsteuern werden nicht periodische Steuern (Kapitalleistungen aus Vorsorge, ergänzende Vermögenssteuer, gesonderte Besteuerung von Kapital- und Aufwertungsgewinnen, Auflösung von Arbeitsbeschaffungsreserven) mit der Zustellung der definitiven, auf der Einschätzung beruhenden Steuerrechnung fällig.
+<sup>1</sup> Vorbehältlich der besonderen Bestimmungen für die Grundsteuern werden nicht periodische Steuern (Kapitalleistungen aus Vorsorge gemäss § 37 StG, Liquidationsgewinne gemäss § 37 b StG, ergänzende Vermögenssteuern gemäss § 41 StG) mit der Zustellung der definitiven, auf der Einschätzung beruhenden Steuerrechnung fällig.[^1]
 
 <sup>2</sup> Die Zahlungsfrist beträgt 30 Tage nach Eintritt der Fälligkeit. Allfällige Rechtsmittelverfahren hemmen die Zahlungsfrist nicht.
 
@@ -362,6 +356,10 @@ Nachsteuern sind ab dem Verfalltag der jeweiligen Steuerperiode zu verzinsen.
 <sup>1</sup> Für verspätete Zahlungen werden Verzugszinsen erhoben.
 
 <sup>2</sup> Auf Zahlungen vor Eintritt der Fälligkeit sowie auf Steuerrückerstattungen werden Vergütungszinsen berechnet.
+
+<sup>3</sup> Verzugszinsen sind auch geschuldet, wenn Rechtsmittel erhoben, Ratenzahlungen bewilligt oder Steuern gestundet worden sind.[^8]
+
+<sup>4</sup> Nachsteuern sind ab dem Ende des massgebenden Kalenderjahres zu verzinsen.[^8]
 
 ### D. Abrechnung
 
@@ -379,19 +377,19 @@ Zahlungen für Staats- und Gemeindesteuern werden anteilmässig auf Staat und Ge
 
 Missachtet eine Gemeinde trotz Mahnung die Bezugsvorschriften, kann die Finanzdirektion rückständige Arbeiten auf Kosten der Gemeinde durch das kantonale Steueramt ausführen lassen.
 
-### E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte[^8]
+### E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte[^9]
 
-###### § 57a[^8] Verteilung der Steuern
+###### § 57a[^9] Verteilung der Steuern
 
-Die Steuern, die von den AHV-Ausgleichskassen im vereinfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit[^9] bezogen und an das kantonale Steueramt abgeliefert werden, werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 1994[^10]
+Die Steuern, die von den AHV-Ausgleichskassen im vereinfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit[^10] bezogen und an das kantonale Steueramt abgeliefert werden, werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 1994[^11]
 
 auf Kanton und Gemeinden aufgeteilt.
 
 ## Fünfter Abschnitt: Das Inventar
 
-###### § 58 1. Todesfallmeldung
+###### § 58[^1] 1. Todesfallmeldung
 
-Das Zivilstandsamt meldet den Todesfall dem Gemeindesteueramt. Dieses leitet die Todesfallmeldung an das kantonale Steueramt sowie in den Fällen, in denen eine andere Gemeinde als Einschätzungsgemeinde in Betracht kommt, an das Steueramt dieser Gemeinde weiter.
+Das Zivilstandsamt meldet den Todesfall der Einwohnerkontrolle der Gemeinde. Diese informiert das Gemeindesteueramt über den Todesfall. Das Gemeindesteueramt informiert das kantonale Steueramt und, falls eine andere Gemeinde als Einschätzungsgemeinde in Betracht kommt, deren Steueramt über den Todesfall.
 
 ###### § 59 2. Bewilligungspflicht für Verfügungen über das zu inventierende Vermögen
 
@@ -413,7 +411,7 @@ Das kantonale Steueramt setzt die für die Todesfallmeldung und für die Inventa
 
 <sup>3</sup> Mit dem Inventar sind dem kantonalen Steueramt alle zur Prüfung nötigen Belege einzureichen.
 
-###### § 63[^11] 6. Inventare der Kindes- und Erwachsenenschutzbehörden oder der Gerichte
+###### § 63[^12] 6. Inventare der Kindes- und Erwachsenenschutzbehörden oder der Gerichte
 
 Stellt das kommunale oder kantonale Steueramt fest, dass ein durch die Kindes- und Erwachsenenschutzbehörde oder das Gericht angeordnetes Inventar unvollständig ist, macht es der Behörde oder dem Gericht Mitteilung.
 
@@ -437,7 +435,7 @@ Die Kirchensteuern werden in der Steuerrechnung gesondert ausgewiesen.
 
 ###### § 67 1. Melde- und Auskunftspflichten der Notariate und Grundbuchämter
 
-<sup>1</sup> Die Notariate und Grundbuchämter melden den Gemeindesteuerämtern jede öffentliche Beurkundung eines auf die Übereignung einer Liegenschaft gerichteten Vertrages, jede Handänderung sowie jede Errichtung einer Dienstbarkeit oder Anmerkung einer öffentlich-rechtlichen Eigentumsbeschränkung, sofern sie gegen Entgelt von mehr als Fr. 2000 erfolgt.
+<sup>1</sup> Die Notariate und Grundbuchämter melden dem kantonalen Steueramt und den Gemeindesteuerämtern jede öffentliche Beurkundung eines auf die Übereignung einer Liegenschaft gerichteten Vertrages, jede Handänderung sowie jede Errichtung oder Aufhebung einer Dienstbarkeit oder Anmerkung einer öffentlich-rechtlichen Eigentumsbeschränkung, sofern sie gegen Entgelt von mehr als Fr. 2000 erfolgt.[^1]
 
 <sup>2</sup> Auf besonderes Verlangen ist auch hinsichtlich früherer Beurkundungen, Handänderungen und ihnen gleichgestellter Rechtsgeschäfte Auskunft zu erteilen.
 
@@ -447,7 +445,7 @@ Die Kirchensteuern werden in der Steuerrechnung gesondert ausgewiesen.
 
 Das gesetzliche Pfandrecht für die Grundsteuern erstreckt sich auch auf die Zinsen gemäss §§ 71 und 72.
 
-###### § 69[^6] 3. Pflicht zur Information über das gesetzliche Grundpfandrecht
+###### § 69[^13] 3. Pflicht zur Information über das gesetzliche Grundpfandrecht
 
 <sup>1</sup> Die Notariate und Grundbuchämter machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundsteuern aufmerksam. Insbesondere erwähnen sie, dass das Grundstück des Erwerbers allenfalls für sämtliche Grundsteuern haftet
 
@@ -460,7 +458,7 @@ Das gesetzliche Pfandrecht für die Grundsteuern erstreckt sich auch auf die Zin
 
 <sup>4</sup> Die Notariate und Grundbuchämter übergeben dem Erwerber auf dessen Verlangen das amtliche Formular für Auskünfte. Die Gemeindesteuerämter sind dem Erwerber zur Auskunft verpflichtet.
 
-<sup>5</sup> Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Notare sind verpflichtet, eine Sicherstellung auf Verlangen entgegenzunehmen.
+<sup>5</sup> Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen. Die Notare und Gemeindesteuerämter sind verpflichtet, eine Sicherstellung auf Verlangen entgegenzunehmen.[^1]
 
 ###### § 70 4. Steuererklärungsformular für die Grundstückgewinnsteuer
 
@@ -470,15 +468,15 @@ Die Notariate und Grundbuchämter übergeben bei einer Handänderung oder einem 
 
 <sup>1</sup> Die Grundstückgewinnsteuer verfällt am 90. Tag nach der zivilrechtlichen oder wirtschaftlichen Handänderung. Ab dem 91. Tag werden Zinsen erhoben.
 
-<sup>2</sup> Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG[^3] sind jedoch nicht zu verzinsen.
+<sup>2</sup> Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG sind jedoch nicht zu verzinsen.
 
-###### § 72[^12]
+###### § 72[^14]
 
 ###### § 73 6. Mitteilungspflicht der Grundsteuerbehörden
 
 Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt von allen Entscheiden, einschliesslich der Einspracheentscheide und Strafbescheide, für jeden Steuerpflichtigen je eine Ausfertigung zu.
 
-###### § 74[^12]
+###### § 74[^14]
 
 # Dritter Teil: Steuerstrafrecht
 
@@ -488,13 +486,13 @@ Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt 
 
 <sup>2</sup> Alle übrigen Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
 
-<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^13]
+<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^15]
 
 <sup>4</sup> Für verspätete Zahlungen werden Verzugszinsen erhoben. Auf vorzeitige Zahlungen sowie auf Rückerstattungen werden Vergütungszinsen berechnet.
 
 ###### § 76 2. Strafanzeige wegen Steuervergehen
 
-<sup>1</sup> Besteht nach den Feststellungen einer Steuerbehörde der begründete Verdacht, dass ein Steuervergehen begangen worden ist, sind die Akten der Strafuntersuchungsbehörde zu überweisen.
+<sup>1</sup> Ergibt sich für eine Steuerbehörde der begründete Verdacht, dass ein Steuervergehen begangen worden ist, überweist sie die sachdienlichen Unterlagen mit einer begründeten Anzeige an die Strafuntersuchungsbehörde.[^1]
 
 <sup>2</sup> Bezieht sich die strafbare Handlung gleichzeitig auf Staats- und Gemeindesteuern, erstattet das kantonale Steueramt die Strafanzeige und vertritt die Geschädigten im Strafverfahren.
 
@@ -504,13 +502,7 @@ Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt 
 
 ## Erster Abschnitt: Wechsel der zeitlichen Bemessung
 
-###### § 77 1. Separate Jahressteuer
-
-Der Bezug der separaten Jahressteuer gemäss §§ 275 und 278 StG[^3] richtet sich nach den §§ 53 und 54.
-
-###### § 78 2. Steueranrechnung im Falle einer Überlappung bei juristischen Personen
-
-Die Anrechnung in den Fällen, in denen die Übergangsperiode in das Steuerjahr 1998 zurückreicht, gemäss § 276 Abs. 2 StG[^3] setzt voraus, dass die Einschätzung für dieses Steuerjahr rechtskräftig ist; sie erfolgt in der Regel ohne Verzinsung in der Schlussrechnung.
+§§ 77 und 78.[^3]
 
 ## Zweiter Abschnitt: Übergangsbestimmungen
 
@@ -522,16 +514,19 @@ Die im Zeitpunkt des Inkrafttretens des neuen Rechts hängigen Verfahren werden 
 
 Die Verordnung tritt am 1. Januar 1999 in Kraft. Auf den gleichen Zeitpunkt wird die Vollziehungsverordnung zum Steuergesetz vom 26. November 1951 aufgehoben.
 
-[^1]: OS 54, 526.
-[^2]: SR 642.123.
-[^3]: LS 631.1.
+[^1]: Fassung gemäss RRB vom 20. November 2019 (OS 75, 24; ABl 2019-11-29). In Kraft seit 1. Februar 2020.
+[^2]: OS 54, 526.
+[^3]: Aufgehoben durch RRB vom 20. November 2019 (OS 75, 24; ABl 2019-11-29). In Kraft seit 1. Februar 2020.
 [^4]: SR 272.
-[^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 805; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^6]: Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit 1. Januar 2001.
+[^5]: LS 631.1.
+[^6]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 805; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^7]: Aufgehoben durch RRB vom 2. Februar 2011 (OS 66, 329; ABl 2011, 392). In Kraft seit 1. Juni 2011.
-[^8]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^9]: SR 822.41.
-[^10]: LS 631.41.
-[^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 613; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^12]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^13]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^8]: Eingefügt durch RRB vom 20. November 2019 (OS 75, 24; ABl 2019-11-29). In Kraft seit 1. Februar 2020.
+[^9]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^10]: SR 822.41.
+[^11]: LS 631.41.
+[^12]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 613; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^13]: Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit 1. Januar 2001.
+[^14]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^15]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^16]: Obsolet.
