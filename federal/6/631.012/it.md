@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200101-it-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2020)
+del 4 aprile 2007 (Stato 1° febbraio 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -223,8 +223,9 @@ Consegna di merci intatte fruenti di agevolazioni doganali
 1 Per ogni consegna di merci intatte nel territorio doganale occorre apporre sui
 
 documenti di vendita e fornitura la riserva d’impiego secondo l’allegato 2.
-2 Chiunque non utilizza le merci consegnate intatte conformemente all’impegno
+2 Chiunque non utilizza le
 
+merci consegnate intatte conformemente all’impegno
 d’impiego del beneficiario o alla riserva d’impiego deve inoltrare alla DGD una
 nuova dichiarazione doganale.
 
@@ -348,9 +349,9 @@ RS 916.112.231
 Ordinamento generale delle dogane
 
 2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
-
 successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
 documenti:
+
 a.
 
 gli originali delle decisioni d’imposizione concernenti le singole materie
@@ -369,8 +370,8 @@ una ricapitolazione dei quantitativi, secondo il genere di foraggio, fabbricati
 o venduti.
 
 3 Se la domanda non soddisfa le esigenze, la DGD assegna al richiedente un breve
-termine per completarla.
 
+termine per completarla.
 Art. 16
 
 Computo della quantità che dà diritto alla restituzione
@@ -398,9 +399,9 @@ per il computo secondo la statistica di vendita: le quote delle materie prime
 utilizzate conformemente alla formula di produzione (ricetta).
 
 4 Per il computo secondo il controllo della fabbricazione la DGD può prendere in
+
 considerazione la perdita comprovata dovuta alla fabbricazione, mentre per il computo secondo la statistica di vendita può prendere in considerazione, in assenza di
 una prova specifica, una perdita del quattro per cento al massimo.
-
 Art. 17
 
 Prova dell’impiego
@@ -486,8 +487,8 @@ motivi di qualità, dopo l’imposizione per un determinato scopo d’impiego no
 possono più essere utilizzate per lo scopo per il quale erano state tassate, senza colpa
 della persona abilitata a disporne.
 2 Sono escluse le merci per le quali viene versata una prestazione assicurativa o una
-
 controprestazione equivalente.
+
 Art. 20
 
 Domanda di restituzione
@@ -555,8 +556,8 @@ merci in uscita:
 del materiale, dei documenti di vendita e fornitura e simili.
 
 3 Dal registro si deve poter desumere in qualsiasi momento la scorta di merci fruenti
-
 di agevolazioni doganali.
+
 Art. 24
 
 Cambiamento dell’iscrizione della ditta
@@ -773,7 +774,8 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del 19 nov. 2019 (RU 2019
-3745) e dell’O del DFF del 9 ago. 2019, in vigore dal 1° gen. 2020 (RU 2019 2569).
+3745), dell’O del DFF del 9 ago. 2019 (RU 2019 2569) e della DGD del 23 gen. 2020, in
+vigore dal 1° feb. 2020 (RU 2020 261).
 
 11
 
@@ -1237,7 +1239,7 @@ per usi tecnici
 
 50 29
 
-60 39
+90 27
 
 90 27
 
@@ -1259,7 +1261,7 @@ Fonio (Digitaria spp.)
 
 Quinoa (Chenopodium quinoa)
 
-Triticale
+Altri cereali
 
 Altri cereali
 
@@ -1285,11 +1287,11 @@ esente
 
 1.50
 
-5.50
+5.––
 
-5.50
+5.––
 
-5.50
+5.––
 
 5.50
 
@@ -1339,12 +1341,6 @@ per usi tecnici
 
 4.50
 
-40.—
-
-per usi tecnici
-
-40.—
-
 1103.
 1103.
 1103.
@@ -1393,6 +1389,8 @@ segala, di frumento segalato o di
 triticale
 Agglomerati in forma di altri cereali
 
+per usi tecnici
+
 per l’alimentazione
 umana, senza residui per il
 foraggiamento
@@ -1434,7 +1432,8 @@ peso lordo
 10.—
 4.50
 10.—
-
+40.—
+40.—
 10.—
 10.—
 10.—
@@ -1574,7 +1573,7 @@ peso lordo
 —.35
 
 10.—
-10.80
+10.20
 
 10.—
 10.—
@@ -3294,6 +3293,12 @@ di 1,5 m al massimo, anche in fasci, di spazzole e pennelli,
 misti con altre fibre
 scope e spolverini
 
+10.—
+
+Lamelle di polipropilene fibrillate
+
+—.50
+
 5402.
 5402.
 5402.
@@ -3332,8 +3337,6 @@ scope e spolverini
 90 00
 10 00
 
-Lamelle di polipropilene fibrillate
-
 Impiego
 
 per la fabbricazione
@@ -3352,8 +3355,6 @@ Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-10.—
-
 —.50
 55.—
 —.10
@@ -3366,7 +3367,6 @@ peso lordo
 10.—
 30.—
 
-—.50
 —.10
 
 31
