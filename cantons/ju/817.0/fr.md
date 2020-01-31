@@ -1,388 +1,211 @@
 ---
 jurisdiction: "JU"
 number: "817.0"
-title: "Loi portant introduction de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels"
+title: "Loi portant introduction de la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (LiLDAl)"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/49034/fr"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9253"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-817.0
+Loi portant introduction de la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (LiLDAl)[^1]
 
-Loi
-portant introduction de la loi fédérale du 9 octobre 1992 sur
-les denrées alimentaires et les objets usuels
 du 26 mars 2014
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 39 et suivants, 50 et 53 de la loi fédérale du 9 octobre 1992 sur
-les denrées alimentaires et les objets usuels (LDAl)1),
-vu les articles 25, alinéa 1, 28 et 52 de la Constitution cantonale 2),
+
+vu les articles 47 et suivants, 66 et 69 de la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (LDAl)[^2],[^3]
+
+vu les articles 25, alinéa 1, 28 et 52 de la Constitution cantonale[^4],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-But
+# SECTION 1 : Dispositions générales
 
-Article premier La présente loi définit les modalités d'application de la
-législation fédérale sur les denrées alimentaires et les objets usuels.
-
-Terminologie
+###### Article premier But
 
-Art. 2 1 Les termes utilisés dans la présente loi pour désigner des personnes
-s'appliquent indifféremment aux femmes et aux hommes.
-2 Dans les dispositions qui suivent, le terme "denrées alimentaires" englobe à
-
-la fois les denrées alimentaires et les objets usuels au sens de la législation
-fédérale.
-SECTION 2 : Compétences et organisation
-Gouvernement
-
-Art. 3 1 Le Gouvernement nomme le chimiste cantonal et le vétérinaire
-cantonal.
-2
-
-Sous réserve des compétences du Parlement, il peut conclure des
-conventions avec d'autres cantons.
-3 Il peut confier à d'autres cantons certaines tâches liées à l'exécution de la
-
-législation sur les denrées alimentaires. Il peut également accepter d'exécuter
-de telles tâches en faveur d'autres cantons.
-
-1
-
-817.0
-
-Département
-
-Art. 4 Le Département de la Santé, des Affaires sociales, du Personnel et
-des Communes (dénommé ci-après : "le Département") veille à l'exécution de
-la législation fédérale et cantonale.
-
-Service de la
-consommation et
-des affaires
-vétérinaires
-
-Art. 5 1 Le contrôle des denrées alimentaires incombe au Service de la
-consommation et des affaires vétérinaires. Il est effectué sous la direction du
-chimiste cantonal et du vétérinaire cantonal.
-2 Le
-
-Service de la consommation et des affaires vétérinaires analyse les
-échantillons prélevés ou soumis sous la responsabilité du chimiste cantonal,
-qui peut confier l'exécution de ces analyses à d'autres laboratoires agréés.
-Chimiste
-cantonal,
-inspecteurs et
-contrôleurs
+La présente loi définit les modalités d'application de la législation fédérale sur les denrées alimentaires et les objets usuels.
 
-Art. 6 1 Le chimiste cantonal exécute et coordonne toutes les tâches qui lui
-incombent en vertu de la législation sur les denrées alimentaires.
-2
+###### Art. 2 Terminologie
 
-Il peut édicter des directives d'ordre administratif, technique ou
-d'organisation.
-3
+<sup>1</sup> Les termes utilisés dans la présente loi pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Les inspecteurs et les contrôleurs des denrées alimentaires sont
-subordonnés au chimiste cantonal et le secondent dans sa tâche.
-Vétérinaire
-cantonal
+<sup>2</sup> Dans les dispositions qui suivent, le terme "denrées alimentaires" englobe à la fois les denrées alimentaires et les objets usuels au sens de la législation fédérale.
 
-Art. 7 1 Le vétérinaire cantonal dirige le contrôle des conditions de détention
-des animaux; il surveille et coordonne l'inspection des animaux avant et après
-l'abattage, de même que la manipulation de la viande dans les locaux
-d'abattage et les locaux de découpage qui leur sont attenants.
-2
-
-Le vétérinaire cantonal surveille et coordonne l'activité des vétérinaires
-officiels et des auxiliaires officiels.
-3 Il est également responsable du contrôle de la viande et des préparations de
+# SECTION 2 : Compétences et organisation
 
-viande destinées à l'exportation ou au transit.
-4
-
-Le vétérinaire cantonal peut édicter des directives d'ordre administratif,
-technique ou d'organisation.
-Collaboration
-
-1 Le chimiste cantonal et le vétérinaire cantonal s'assistent
-Art. 8
-mutuellement en cas de besoin, en particulier lors du contrôle de denrées
-alimentaires d'origine animale.
-2 Ils coordonnent la prise d'échantillons.
-
-2
-
-817.0
-
-Laboratoire
-spécialisé
-
-Art. 9 1 Le laboratoire d'analyse des denrées alimentaires est une section du
-Service de la consommation et des affaires vétérinaires. Il analyse les
-échantillons prélevés ou soumis selon les indications du chimiste cantonal,
-des inspecteurs et des contrôleurs des denrées alimentaires; il peut effectuer
-des analyses à la demande de tiers.
-2
-
-Sous réserve des compétences du Parlement, le Gouvernement peut
-conclure des conventions avec d'autres cantons dans le but de confier les
-analyses à un autre laboratoire spécialisé accrédité ou d'exploiter un
-laboratoire en commun.
-Contrôle de l'eau
-potable
-
-Art. 10 1 Le chimiste cantonal surveille le contrôle de l'eau potable qui
-incombe aux distributeurs d'eau, notamment aux communes et aux syndicats
-de communes.
-2 Les attributions de l'Office de l'environnement demeurent réservées.
-
-Contrôle des
-champignons
-
-Art. 11 1 Les communes peuvent instituer un contrôle des champignons et
-nommer un contrôleur qualifié; elles peuvent se regrouper à cet effet.
-2
-
-Le Canton participe aux frais de formation et de formation continue des
-contrôleurs officiels des champignons désignés par les communes; il peut
-participer également aux frais de contrôle.
-Entraide
-administrative
-
-Art. 12 Les autorités administratives cantonales et communales sont tenues
-de fournir tout renseignement utile requis par une autorité chargée du
-contrôle des denrées alimentaires.
-SECTION 3 : Mesures
-
-Principe
-
-Art. 13 Sous réserve des dispositions du droit fédéral, l'activité des autorités
-de contrôle et de surveillance est régie par le Code de procédure
-administrative3).
-
-Mesures de
-protection de la
-santé
-
-Art. 14 1 Le chimiste cantonal peut ordonner les mesures nécessaires à la
-protection de la santé, en particulier le séquestre des marchandises
-contestées lorsque des contrôles révèlent qu'une valeur limite est dépassée.
-
-3
-
-817.0
-
-2 Le vétérinaire cantonal peut ordonner les mesures de protection de la santé
-
-dans sa sphère de contrôle; il en informe le chimiste cantonal. Les
-vétérinaires officiels et les auxiliaires officiels peuvent en faire de même en
-avisant le vétérinaire cantonal des mesures prises.
-3
+###### Art. 3 Gouvernement
 
-Le chimiste cantonal, les inspecteurs des denrées alimentaires et le
-vétérinaire cantonal sont compétents pour ordonner la fermeture immédiate
-d'une entreprise soumise à contrôle si les conditions qui y règnent présentent
-un danger direct et important pour la santé publique.
-4 Les mesures de protection de la santé sont portées à la connaissance du
-
-médecin cantonal.
-Avertissement
+<sup>1</sup> Le Gouvernement nomme le chimiste cantonal et le vétérinaire cantonal.
 
-Art. 15 Le chimiste cantonal, les inspecteurs et les contrôleurs des denrées
-alimentaires, ainsi que le vétérinaire cantonal sont seuls compétents pour
-infliger un avertissement au responsable d'une infraction aux prescriptions du
-droit des denrées alimentaires.
+<sup>2</sup> Sous réserve des compétences du Parlement, il peut conclure des conventions avec d'autres cantons.
 
-Constats,
-dénonciations
-
-Art. 16 1 Le chimiste cantonal, le vétérinaire cantonal, les inspecteurs et les
-contrôleurs des denrées alimentaires, les vétérinaires officiels et les
-auxiliaires officiels ont qualité d'agent de la police judiciaire; ils peuvent
-procéder, en cette qualité, aux constats officiels.
-2
-
-Le chimiste cantonal et le vétérinaire cantonal peuvent dénoncer au
-Ministère public les infractions aux prescriptions du droit des denrées
-alimentaires.
-Mise en garde
-publique
-
-Art. 17 1 Le chimiste cantonal et le vétérinaire cantonal informent le public
-lorsque des denrées alimentaires présentant un danger pour la santé ont été
-distribuées à un nombre indéterminé de consommateurs.
-2 Ils peuvent émettre des recommandations.
-3 Lorsque la population de plusieurs cantons est menacée, les autorités de
-
-contrôle en informent sans délai la Confédération.
-Publicité
-
-Art. 18 L'utilisation à des fins publicitaires des rapports d'analyses ou
-d'inspection des organes de contrôle est interdite, sauf autorisation expresse
-du chimiste cantonal ou du vétérinaire cantonal.
-
-4
+<sup>3</sup> Il peut confier à d'autres cantons certaines tâches liées à l'exécution de la législation sur les denrées alimentaires. Il peut également accepter d'exécuter de telles tâches en faveur d'autres cantons.
 
-817.0
+###### Art. 4[^3] Département
 
-SECTION 4 : Qualifications professionnelles, formation continue
-Qualifications
-professionnelles
+Le département auquel est rattaché le Service de la consommation et des affaires vétérinaires veille à l'exécution de la législation fédérale et cantonale.
 
-Art. 19 Le Gouvernement veille à ce que les personnes chargées du
-contrôle des denrées alimentaires remplissent les exigences posées par le
-droit fédéral pour les fonctions qui leur sont assignées.
+###### Art. 5 Service de la consommation et des affaires vétérinaires
 
-Formation
-continue
-
-Art. 20 Le chimiste cantonal et le vétérinaire cantonal arrêtent les
-programmes de formation continue des personnes chargées du contrôle.
-SECTION 5 : Financement
-
-Prise en charge
-des frais
+<sup>1</sup> Le contrôle des denrées alimentaires incombe au Service de la consommation et des affaires vétérinaires. Il est effectué sous la direction du chimiste cantonal et du vétérinaire cantonal.
 
-Art. 21 1 L'Etat supporte les frais engendrés par le contrôle des denrées
-alimentaires exécuté par le Service de la consommation et des affaires
-vétérinaires.
-2
+<sup>2</sup> Le Service de la consommation et des affaires vétérinaires peut confier l'analyse d'échantillons prélevés à des laboratoires agréés.[^3]
 
-En matière de contrôle des viandes, après déduction des émoluments
-perçus, l'ordonnance portant exécution de la législation fédérale sur
-l'abattage d'animaux et le contrôle des viandes4) s'applique.
-3 Les contrôleurs des champignons sont rétribués par la commune.
+###### Art. 6 Chimiste cantonal, inspecteurs et contrôleurs
 
-Emoluments
+<sup>1</sup> Le chimiste cantonal exécute la législation fédérale et cantonale dans le domaine des denrées alimentaires. En particulier, il dirige le prélèvement des échantillons. Il est autonome dans l'exercice des tâches qui lui sont attribuées.[^3]
 
-Art. 22 1 Sauf disposition contraire du droit fédéral, le contrôle des denrées
-alimentaires est exempt d'émolument.
-2 Des émoluments sont toutefois perçus pour :
+<sup>2</sup> Il peut édicter des directives d'ordre administratif, technique ou d'organisation.
 
-a) l'inspection des animaux avant et après l'abattage;
-b) le contrôle des établissements de découpe;
-c) les contrôles ayant donné lieu à contestation;
-d) les prestations et contrôles spéciaux, non effectués d'office et ayant
-occasionné plus de travail que les contrôles habituels;
-e) les autorisations;
-f) les analyses effectuées à la demande de tiers.
-3 Les analyses et inspections relevant du chimiste cantonal sont facturées au
+<sup>3</sup> Les inspecteurs et les contrôleurs des denrées alimentaires sont subordonnés au chimiste cantonal et le secondent dans sa tâche.
 
-tarif élaboré par l'Association des chimistes cantonaux suisses.
-4
+###### Art. 7[^3] Vétérinaire cantonal
 
-Pour le surplus, les émoluments sont fixés par le décret sur les
-émoluments5).
+<sup>1</sup> Le vétérinaire cantonal exécute la législation fédérale sur les denrées alimentaires dans le domaine de la production primaire des denrées alimentaire d'origine animale et de l'abattage. En particulier, il dirige le contrôle des conditions de détention des animaux destinés à la production de denrées alimentaires; il surveille et coordonne l'inspection des animaux avant et après l'abattage, de même que la manipulation de la viande dans les locaux d'abattage et les locaux de découpage qui leur sont attenants. Il est autonome dans l'exercice des tâches qui lui sont attribuées.
 
-5
+<sup>2</sup> Le vétérinaire cantonal surveille et coordonne l'activité des vétérinaires officiels, des auxiliaires officiels et vétérinaires non officiels.
 
-817.0
+<sup>3</sup> Il peut édicter des directives d'ordre administratif, technique ou d'organisation.
 
-SECTION 6 : Dispositions pénales et voies de droit
-Poursuite pénale
+<sup>4</sup> Au surplus, l'inspection des animaux avant l'abattage et l'inspection de la viande après l'abattage sont régies par l'ordonnance du 24 avril 2012 portant exécution de la législation fédérale sur l'abattage d'animaux et le contrôle des viandes[^5].
 
-Art. 23 1 Le Ministère public poursuit d'office les infractions aux prescriptions
-du droit des denrées alimentaires.
-2 La procédure est régie par le Code de procédure pénale suisse6).
+###### Art. 8 Collaboration
 
-Opposition
+<sup>1</sup> Le chimiste cantonal et le vétérinaire cantonal s'assistent mutuellement en cas de besoin, en particulier lors du contrôle de denrées alimentaires d'origine animale.
 
-Art. 24 1 Les décisions des autorités de contrôle des denrées alimentaires
-sont sujettes à opposition au sens des articles 94 et suivants du Code de
-procédure administrative3).
-2 Ne sont pas sujets à opposition :
+<sup>2</sup> Ils coordonnent la prise d'échantillons.
 
-a) les décisions d'exécution;
-b) le séquestre de marchandises contestées (art. 30 LDAI);
-c) les mesures provisionnelles urgentes;
-d) la décision sur le retrait de l'effet suspensif;
-e) les autres décisions et actes non soumis à opposition en vertu du Code
-de procédure administrative3).
-3 Le délai d'opposition est de cinq jours.
+###### Art. 9 et 10[^6]
 
-Recours
+###### Art. 11 Contrôle des champignons
 
-Art. 25 1 Les décisions sur opposition et les décisions non sujettes à
-opposition sont susceptibles de recours à la Cour administrative du Tribunal
-cantonal.
-2 Le délai de recours contre les décisions relevant du contrôle alimentaire
+<sup>1</sup> Les communes peuvent instituer un contrôle des champignons et nommer un contrôleur qualifié; elles peuvent se regrouper à cet effet.
 
-(art. 24, 28 à 30 LDAl) est de dix jours.
-3 Le délai de recours contre les décisions prises dans le cadre de l'inspection
+<sup>2</sup> Le Canton participe aux frais de formation et de formation continue des contrôleurs officiels des champignons désignés par les communes; il peut participer également aux frais de contrôle.
 
-des animaux avant et après abattage (art. 26, 28 et 30 LDAl) est de cinq
-jours.
-Effet suspensif
-et mesures
-provisionnelles
+###### Art. 12 Entraide administrative
 
-Art. 26 1 Les autorités de décision ou de recours peuvent retirer l'effet
-suspensif à une opposition ou à un recours.
-2 Si l'effet suspensif est accordé à une opposition ou à un recours, l'autorité
+Les autorités administratives cantonales et communales sont tenues de fournir tout renseignement utile requis par une autorité chargée du contrôle des denrées alimentaires.
 
-de décision ou de recours prend les mesures provisionnelles nécessaires.
+# SECTION 3 : Mesures
 
-6
+###### Art. 13 Principe
 
-817.0
+Sous réserve des dispositions du droit fédéral, l'activité des autorités de contrôle et de surveillance est régie par le Code de procédure administrative[^7].
 
-SECTION 7 : Disposition transitoire
-Art. 27 Les procédures pendantes au moment de l'entrée en vigueur de la
-présente loi restent soumises à l'ancienne loi.
-SECTION 8 : Dispositions finales
-Droit d'exécution
+###### Art. 14 Mesures de protection de la santé
 
-Art. 28 1 Le Gouvernement édicte les ordonnances d'exécution de la
-présente loi et fixe, au besoin, les émoluments prévus par celle-ci.
-2
+<sup>1</sup> Le chimiste cantonal peut ordonner les mesures nécessaires à la protection de la santé, en particulier le séquestre des marchandises contestées lorsque des contrôles révèlent qu'une valeur limite est dépassée. Les inspecteurs et les contrôleurs des denrées alimentaires peuvent en faire de même; ils avisent le chimiste cantonal des mesures prises.[^3]
 
-Sont notamment réglées, par voie d'ordonnance, la surveillance des
-établissements d'abattage ainsi que l'organisation du contrôle des viandes et
-contrôle des animaux avant abattage.
-Abrogation
+<sup>2</sup> Le vétérinaire cantonal peut ordonner les mesures de protection de la santé dans sa sphère de contrôle; il en informe le chimiste cantonal. Les vétérinaires officiels et les auxiliaires officiels peuvent en faire de même en avisant le vétérinaire cantonal des mesures prises.
 
-Art. 29 La loi du 22 septembre 1999 portant introduction de la loi fédérale du
-9 octobre 1992 sur les denrées alimentaires et les objets usuels est abrogée.
+<sup>3</sup> Le chimiste cantonal, les inspecteurs des denrées alimentaires, les contrôleurs des denrées alimentaires et le vétérinaire cantonal sont compétents pour ordonner la fermeture immédiate d'une entreprise soumise à contrôle si les conditions qui y règnent présentent un danger direct et important pour la santé publique.[^3]
 
-Référendum
+<sup>4</sup> Les mesures de protection de la santé sont portées à la connaissance du médecin cantonal.
 
-Art. 30 La présente loi est soumise au référendum facultatif.
+###### Art. 15 et 16[^6]
 
-Entrée en
-vigueur
+###### Art. 17 Mise en garde publique
 
-Art. 31 Le Gouvernement fixe l'entrée en vigueur7) de la présente loi.
+<sup>1</sup> Le chimiste cantonal et le vétérinaire cantonal informent le public lorsque des denrées alimentaires présentant un danger pour la santé ont été distribuées à un nombre indéterminé de consommateurs.
+
+<sup>2</sup> Ils peuvent émettre des recommandations.
+
+<sup>3</sup> Lorsque la population de plusieurs cantons est menacée, les autorités de contrôle en informent sans délai la Confédération.
+
+###### Art. 18[^6]
+
+# SECTION 4 : Qualifications professionnelles, formation continue
+
+###### Art. 19 Qualifications professionnelles
+
+Le Gouvernement veille à ce que les personnes chargées du contrôle des denrées alimentaires remplissent les exigences posées par le droit fédéral pour les fonctions qui leur sont assignées.
+
+###### Art. 20 Formation continue
+
+Le chimiste cantonal et le vétérinaire cantonal arrêtent les programmes de formation continue des personnes chargées du contrôle.
+
+# SECTION 5 : Financement
+
+###### Art. 21 Prise en charge des frais
+
+<sup>1</sup> L'Etat supporte les frais engendrés par le contrôle des denrées alimentaires exécuté par le Service de la consommation et des affaires vétérinaires.
+
+<sup>2</sup> En matière de contrôle des viandes, après déduction des émoluments perçus, l'ordonnance portant exécution de la législation fédérale sur l'abattage d'animaux et le contrôle des viandes[^5] s'applique.
+
+<sup>3</sup> Les contrôleurs des champignons sont rétribués par la commune.
+
+###### Art. 22[^3] Emoluments
+
+<sup>1</sup> Les émoluments perçus pour les actes énumérés à l'article 58, alinéa 2, de la loi fédérale sur les denrées alimentaires et les objets usuels[^2] sont fixés conformément au décret fixant les émoluments de l'administration cantonale[^8].
+
+<sup>2</sup> Sont réservées les analyses et inspections relevant du chimiste cantonal, qui sont facturées au tarif élaboré par l'Association des chimistes cantonaux suisses.
+
+# SECTION 6 : Dispositions pénales et voies de droit
+
+###### Art. 23[^3] Poursuite pénale
+
+<sup>1</sup> Le chimiste cantonal, le vétérinaire cantonal, les inspecteurs et les contrôleurs des denrées alimentaires, les vétérinaires officiels et les auxiliaires officiels ont qualité d'agent de la police judiciaire, ils peuvent procéder, en cette qualité, aux constats officiels.
+
+<sup>2</sup> Le chimiste cantonal et le vétérinaire cantonal peuvent dénoncer au Ministère public les infractions aux prescriptions du droit des denrées alimentaires. Sont réservées les infractions aux prescriptions sur l'importation, l'exportation et le transit.
+
+<sup>3</sup> La procédure est régie par le Code de procédure pénale suisse[^9].
+
+###### Art. 24[^3] Voies de droit
+
+<sup>1</sup> Les décisions en matière de denrées alimentaires sont sujettes à opposition puis à recours devant la Cour administrative.
+
+<sup>2</sup> Conformément à l'article 70 de la loi fédérale sur les denrées alimentaires et les objets usuels[^2], le délai d'opposition est de 10 jours et le délai de recours contre les décisions sur opposition est de 30 jours.
+
+<sup>3</sup> Pour le surplus, la procédure est régie par le Code de procédure administrative[^7].
+
+###### Art. 25[^6]
+
+###### Art. 26 Effet suspensif et mesures provisionnelles
+
+<sup>1</sup> Les autorités de décision ou de recours peuvent retirer l'effet suspensif à une opposition ou à un recours.
+
+<sup>2</sup> Si l'effet suspensif est accordé à une opposition ou à un recours, l'autorité de décision ou de recours prend les mesures provisionnelles nécessaires.
+
+# SECTION 7 : Disposition transitoire
+
+###### Art. 27
+
+Les procédures pendantes au moment de l'entrée en vigueur de la présente loi restent soumises à l'ancienne loi.
+
+# SECTION 8 : Dispositions finales
+
+###### Art. 28 Droit d'exécution
+
+<sup>1</sup> Le Gouvernement édicte les ordonnances d'exécution de la présente loi et fixe, au besoin, les émoluments prévus par celle-ci.
+
+<sup>2</sup> Sont notamment réglées, par voie d'ordonnance, la surveillance des établissements d'abattage ainsi que l'organisation du contrôle des viandes et contrôle des animaux avant abattage.
+
+###### Art. 29 Abrogation
+
+La loi du 22 septembre 1999 portant introduction de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels est abrogée.
+
+###### Art. 30 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 31 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^10] de la présente loi.
+
 Delémont, le 26 mars 2014
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Gabriel Willemin
-Le secrétaire : Jean-Baptiste Maître
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Gabriel Willemin Le secrétaire : Jean-Baptiste Maître
 
-1)
-2)
-3)
-
-RS 817.0
-RSJU 101
-RSJU 175.1
-
-7
-
-817.0
-
-4)
-5)
-6)
-7)
-
-RSJU 817.190
-RSJU 176.21
-RS 312.0
-1er juillet 2014
-
-8
+[^1]: Nouvelle teneur du titre selon le ch. I de la loi du 31 octobre 2019, en vigueur depuis le 1er février 2020
+[^2]: RS 817.0
+[^3]: Nouvelle teneur selon le ch. I de la loi du 31 octobre 2019, en vigueur depuis le 1er février 2020
+[^4]: RSJU 101
+[^5]: RSJU 817.190
+[^6]: Abrogé(s) par le ch. I de la loi du 31 octobre 2019, en vigueur depuis le 1er février 2020
+[^7]: RSJU 175.1
+[^8]: RSJU 176.21
+[^9]: RS 312.0
+[^10]: 1er juillet 2014
