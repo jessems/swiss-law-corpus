@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711"
 title: "Verordnung über Geoinformation im Kanton Zug"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.711/versions/1899/show_as_json"
+version: "2020-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.711/versions/2067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21500"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über Geoinformation im Kanton Zug
 
 (Geoinformationsverordnung, GeoIV-ZG)
 
-Vom 18. Dezember 2012 (Stand 1. Januar 2019)
+Vom 18. Dezember 2012 (Stand 1. Februar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf die §§ 4, 6, 7, 8, 10, 14, 16, 17, 24, 25, 30, 34, 36 des Gesetzes über Geoinformation im Kanton Zug (GeoIG-ZG, Geoinformationsgesetz) vom 29. März 2012[^1],
+gestützt auf die §§ 4, 7, 8, 10, 14, 16, 17, 18, 24, 25, 30, 34, 44 des Gesetzes über Geoinformation im Kanton Zug (GeoIG-ZG, Geoinformationsgesetz) vom 29. März 2012[^1], \*
 
 beschliesst:
 
@@ -27,18 +27,18 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für die Geobasisdaten des Bundesrechts, die von kantonalen oder kommunalen Fachstellen bewirtschaftet werden und für die Geobasisdaten gemäss GeoIG-ZG.
+<sup>1</sup> Der Geltungsbereich dieser Verordnung richtet sich nach § 2 GeoIG-ZG. \*
 
-<sup>2</sup> Sie gilt auch für Geodaten, die gestützt auf § 2 Abs. 2 GeoIG-ZG bewirtschaftet werden.
+<sup>2</sup> … \*
 
 ###### § 2 Fachstellen
 
 <sup>1</sup> Die Fachstellen
 
 - a) sind zuständig für das Modellieren, Erheben und Nachführen der Geobasisdaten;
-- b) bestimmen die Modalitäten der Historisierung, die Auswertung der Geobasisdaten des GIS Zug und die in Geodiensten darzustellenden Inhalte;
+- b) \* bestimmen die Modalitäten der Historisierung;
 - c) sorgen für die Aktualität der bewirtschafteten Geobasisdaten;
-- d) entscheiden über den Zugang nach den §§ 16 bis 20;
+- d) \* entscheiden über den Zugang zu Geobasisdaten;
 - e) bestimmen über die Geobasisdaten in ihrem Sachbereich, soweit keine abweichende Regelung besteht.
 
 ###### § 3 Amt für Informatik und Organisation
@@ -47,51 +47,65 @@ beschliesst:
 
 <sup>2</sup> Die Informatikverordnung (ITV) vom 29. Juni 2004[^2] bleibt vorbehalten.
 
-###### § 4 Amt für Grundbuch und Geoinformation (AGG) \*
+###### § 4 Amt für Grundbuch und Geoinformation \*
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist das Kompetenzzentrum für Geoinformation und Geomatik. Es \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation ist das Kompetenzzentrum für Geoinformation und Geomatik. Es: \*
 
-- a) verwaltet die Geobasisdaten des GIS Zug;
+- a) \* ist für das GIS Kanton Zug zuständig;
 - b) beschafft die notwendigen Referenzdaten;
-- c) sorgt für die Datenhaltung, die Koordination und die Verfügbarkeit der Geobasisdaten;
-- d) sorgt für die Weiterentwicklung des GIS Zug;
+- c) \* sorgt für die Datenhaltung, die Koordination und die Verfügbarkeit der Geobasisdaten im GIS Kanton Zug;
+- d) \* sorgt für die Weiterentwicklung des GIS Kanton Zug;
 - e) berät die Fachstellen.
 
-<sup>2</sup> Es koordiniert die Geodaten des Kantons und der Gemeinden und ist Ansprechstelle für technische Fragen in Zusammenhang mit dem Betrieb des GIS Zug.
+<sup>2</sup> Es ist Ansprechstelle für Fragen in Zusammenhang mit dem GIS Kanton Zug. \*
 
 ###### § 5 Staatsarchiv
 
 <sup>1</sup> Das Staatsarchiv ist zuständig für die Archivierung der Geobasisdaten.
 
-<sup>2</sup> Es erstellt nach Anhörung des Amts für Grundbuch und Geoinformation (AGG) das Archivierungskonzept gemäss Art. 16 Abs. 2 der Geoinformationsverordnung[^3] und erlässt Weisungen für dessen Umsetzung. \*
+<sup>2</sup> Es erstellt nach Anhörung des Amts für Grundbuch und Geoinformation das Archivierungskonzept gemäss Art. 16 Abs. 2 der Geoinformationsverordnung[^3] und erlässt Weisungen für dessen Umsetzung. \*
 
-###### § 6 GIS-Konferenz
+###### § 6 GIS-Kommission \*
 
-<sup>1</sup> Der Regierungsrat setzt eine GIS-Konferenz ein.
+<sup>1</sup> Die Direktion des Innern setzt eine GIS-Kommission ein. \*
 
-<sup>2</sup> Die GIS-Konferenz berät alle strategischen Geschäfte im GIS-Bereich.
+<sup>2</sup> Die GIS-Kommission berät alle strategischen Geschäfte im GIS-Bereich. \*
 
-<sup>3</sup> Sie setzt sich zusammen aus den Leiterinnen und Leitern der kantonalen Fachstellen, welche in erheblichem Mass am GIS Zug beteiligt sind, sowie mindestens drei Vertreterinnen bzw. Vertretern von kommunalen Fachstellen.
+<sup>3</sup> Sie setzt sich zusammen aus: \*
 
-<sup>4</sup> Die Leiterin bzw. der Leiter des Amts für Grundbuch und Geoinformation (AGG) hat den Vorsitz. \*
+- a) \* der Leiterin bzw. dem Leiter des Amts für Grundbuch und Geoinformation;
+- b) \* der Leiterin bzw. dem Leiter der Abteilung Geoinformation des Amts für Grundbuch und Geoinformation;
+- c) \* mindestens 3 bis maximal 6 GIS-Fachkräften der kantonalen Fachstellen, welche zuständige Stellen für Geobasisdaten gemäss Anhang 1 und 2 dieser Verordnung sind;
+- d) \* maximal zwei Vertreterinnen bzw. Vertretern von kommunalen Fachstellen, wobei eine dieser Vertretungen die Gemeinden an ein von ihnen beauftragtes Werk delegieren können;
+- e) \* der Leiterin bzw. dem Leiter des Amts für Informatik und Organisation bei Bedarf und mit beratender Stimme.
 
-<sup>5</sup> Die Leiterin bzw. der Leiter der GIS-Fachstelle nimmt mit beratender Stimme an der GIS-Konferenz teil.
+<sup>4</sup> Die Leiterin bzw. der Leiter des Amts für Grundbuch und Geoinformation hat den Vorsitz. \*
 
-<sup>6</sup> Das Amt für Grundbuch und Geoinformation (AGG) führt das Sekretariat der GIS-Konferenz. \*
+<sup>5</sup> … \*
 
-###### § 7 GIS-Fachgruppe
+<sup>6</sup> Das Amt für Grundbuch und Geoinformation führt das Sekretariat der GIS-Kommission. \*
 
-<sup>1</sup> Die Direktion des Innern setzt eine GIS-Fachgruppe ein, die den Erfahrungsaustausch pflegt
+###### § 7 GIS-Board \*
 
-<sup>2</sup> Die GIS-Fachgruppe setzt sich zusammen aus GIS-Fachkräften des Amts für Grundbuch und Geoinformation (AGG) und der kantonalen Fachstellen, GIS-Fachkräften von freiwillig angeschlossenen Partnerorganisationen (Dritte) sowie mindestens drei Vertreterinnen bzw. Vertretern der kommunalen Fachstellen. \*
+<sup>1</sup> Die Direktion des Innern setzt ein GIS-Board, bestehend aus GIS-Info und Projektgruppen ein. \*
 
-<sup>3</sup> Die Leiterin bzw. der Leiter der Abteilung GIS-Fachstelle hat den Vorsitz.
+<sup>2</sup> Die GIS-Info setzt sich zusammen aus: \*
 
-<sup>4</sup> Die GIS-Fachstelle führt das Sekretariat der GIS-Fachgruppe.
+- a) \* GIS-Fachkräften des Amts für Grundbuch und Geoinformation;
+- b) \* GIS-Fachkräften der kantonalen Fachstellen;
+- c) \* Vertreterinnen bzw. Vertretern der kommunalen Fachstellen.
+
+<sup>3</sup> Die Leiterin bzw. der Leiter der Abteilung Geoinformation des Amts für Grundbuch und Geoinformation hat den Vorsitz der GIS-Info. Die kantonalen und kommunalen Fachstellen melden der oder dem Vorsitzenden die an der GIS-Info teilnehmenden GIS-Fachkräfte. \*
+
+<sup>4</sup> Die Abteilung Geoinformation des Amts für Grundbuch und Geoinformation führt das Sekretariat der GIS-Info. \*
+
+<sup>5</sup> Die Projektgruppen werden projektspezifisch von der GIS-Kommission eingesetzt. \*
 
 ###### § 8 Zusammenarbeit mit Behörden
 
-<sup>1</sup> Die Zusammenarbeit mit den Gemeinden erfolgt im Rahmen der GIS-Konferenz, der GIS-Fachgruppe sowie anlässlich der in der Regel jährlich stattfindenden GIS-Tagung.
+<sup>1</sup> Die Zusammenarbeit mit den Gemeinden erfolgt im Rahmen der GIS-Kommission und des GIS-Boards. \*
+
+<sup>1a</sup> Jede Gemeinde bestimmt eine Ansprechperson für GIS-Angelegenheiten. \*
 
 <sup>2</sup> Die Zusammenarbeit mit anderen Kantonen und dem Bund erfolgt über die gesamtschweizerischen Fachgremien.
 
@@ -115,39 +129,35 @@ beschliesst:
 - h) Historisierungspflicht und
 - i) eineindeutiger alphanumerischer Identifikator.
 
-<sup>3</sup> Die Fachstelle teilt dem Amt für Grundbuch und Geoinformation (AGG) vor Inkrafttreten der entsprechenden Rechtsgrundlage die neuen oder aufzuhebenden Geobasisdaten sowie Änderungen der Angaben zu bestehenden Geobasisdaten mit, die Auswirkungen auf die Anhänge 1 oder 2 haben. \*
+<sup>3</sup> Die Fachstelle teilt dem Amt für Grundbuch und Geoinformation vor Inkrafttreten der entsprechenden Rechtsgrundlage die neuen oder aufzuhebenden Geobasisdaten sowie Änderungen der Angaben zu bestehenden Geobasisdaten mit, die Auswirkungen auf die Anhänge 1 oder 2 haben. \*
 
-<sup>4</sup> Die Gemeinden führen einen Katalog der Geobasisdaten des kommunalen Rechts. Sie teilen die Erstellung und die Änderungen dem Amt für Grundbuch und Geoinformation (AGG) mit. \*
+<sup>4</sup> Die Gemeinden führen einen Katalog der Geobasisdaten des kommunalen Rechts. Sie teilen die Erstellung und die Änderungen dem Amt für Grundbuch und Geoinformation mit. \*
 
 ## 2.2. Datenaufbereitung und -bereitstellung
 
 ###### § 10 Verbindliche Normen
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) bezeichnet unter Mitwirkung der Fachstellen die für die Geobasisdaten und deren Metadaten verbindlichen Normen. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation bezeichnet unter Mitwirkung der Fachstellen die für die Geobasisdaten und deren Metadaten verbindlichen Normen. \*
 
 <sup>2</sup> Es berücksichtigt dabei den Stand der Technik und die Normierungen auf nationaler Ebene.
 
 ###### § 11 Geodatenmodelle und Darstellungsmodelle
 
-<sup>1</sup> Die Fachstelle beschreibt unter Mitwirkung des Amts für Grundbuch und Geoinformation (AGG) die Datenmodelle und die Darstellungsmodelle sowie die Geometadaten der Geobasisdaten. \*
+<sup>1</sup> Die Fachstelle beschreibt unter Mitwirkung des Amts für Grundbuch und Geoinformation die Datenmodelle und die Darstellungsmodelle sowie die Geometadaten der Geobasisdaten. \*
 
 <sup>2</sup> Die Bestimmungen der Geoinformationsverordnung betreffend die Geodatenmodelle[^4] und die Darstellungsmodelle[^5] sowie die Geometadaten[^6] finden sinngemäss Anwendung. \*
 
-<sup>3</sup> Die minimalen Geodatenmodelle und Darstellungsmodelle des Bundes sind zu beachten.
+<sup>3</sup> … \*
 
 <sup>4</sup> Eineindeutige Identifikatoren des Bundes sind bei der Beschreibung der Datenmodelle verbindlich.
 
 <sup>5</sup> Die Abgrenzung eigentümerverbindlicher Geobasisdaten, deren Flächenabgrenzung sich mit den Grundstücksgrenzen deckt, erfolgt auf der Grundlage der Informationsebene Liegenschaften der amtlichen Vermessung. \*
 
-###### § 12 Geodatenmodelle und Darstellungsmodelle für kommunale Geobasisdaten
+###### § 12 \* …
 
-<sup>1</sup> Die zuständige kantonale Fachstelle legt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten des kommunalen Rechts so fest, dass der Datentransfer in das GIS Zug hergestellt werden kann. Das Amt für Grundbuch und Geoinformation (AGG) ist beratend beizuziehen. \*
+## 2.3. Historisierung und Verfügbarkeit \*
 
-## 2.3. Nachführung und Verfügbarkeit
-
-###### § 13 Nachführung
-
-<sup>1</sup> Geobasisdaten sind aktuell zu halten.
+###### § 13 \* …
 
 ###### § 14 Historisierung
 
@@ -157,149 +167,91 @@ beschliesst:
 
 <sup>1</sup> Geobasisdaten sind in ihrem Bestand und in ihrer Qualität zu erhalten.
 
-<sup>2</sup> Sie sind regelmässig im System zu sichern und in einem Datenformat zu speichern, das die Lesbarkeit auch bei veränderter Technologie ermöglicht.
+<sup>2</sup> Sie sind regelmässig zu sichern und in einem Datenformat zu speichern, das die Lesbarkeit auch bei veränderter Technologie ermöglicht. \*
 
-## 2.4. Zugang und Nutzung
+## 2.4. Zugang, Nutzung und Datenabgabe \*
 
 ###### § 16 Zugangsberechtigungsstufen
 
-<sup>1</sup> Die Geobasisdaten werden im Anhang 2 den Zugangsberechtigungsstufen A, B und C gemäss der Geoinformationsverordnung[^8] zugewiesen.
+<sup>1</sup> Die Geobasisdaten werden im Anhang 2 den Zugangsberechtigungsstufen A, B und C gemäss der Geoinformationsverordnung[^8] zugewiesen. \*
 
-###### § 17 Nutzungsarten
+###### § 17 \* …
 
-<sup>1</sup> Die Geobasisdaten können für den Eigengebrauch oder die gewerbliche Nutzung im Sinne der Geoinformationsverordnung[^9] verwendet werden.
+###### § 18 \* …
 
-<sup>2</sup> Das Kopieren, Vervielfältigen oder Drucken auf Papier oder elektronischem Datenträger in einer Auflage unter 100 Exemplaren gilt als Eigengebrauch.
+###### § 19 Einwilligung zur Nutzung \*
 
-###### § 18 Voraussetzungen für die Einwilligung zur Nutzung
-
-<sup>1</sup> Die Einwilligung zur Nutzung für den Eigengebrauch setzt voraus, dass
-
-- a) die Zugangsberechtigungsstufe dies zulässt und
-- b) die Nutzerin oder der Nutzer erklärt, dass die Nutzung ausschliesslich dem Eigengebrauch dient.
-
-<sup>2</sup> Die Einwilligung zur gewerblichen Nutzung setzt voraus, dass
-
-- a) die Zugangsberechtigungsstufe dies zulässt;
-- b) die Nutzerin oder der Nutzer registriert ist oder einen Dauernutzungsvertrag abgeschlossen hat;
-- c) die Nutzerin oder der Nutzer den Zweck, die Intensität und die Dauer der gewerblichen Nutzung bekannt gegeben hat;
-- d) die Gebühr festgelegt ist und
-- e) die Daten der Zugangsberechtigungsstufe B auch Dritten zugänglich gemacht werden dürfen, an welche die Weitergabe vorgesehen ist.
-
-###### § 19 Erteilen oder Verweigern der Einwilligung
-
-<sup>1</sup> Die Einwilligung zur Nutzung erfolgt durch die Abgabe der gewünschten Geobasisdaten.
+<sup>1</sup> Die Nutzung der Geobasisdaten setzt eine Einwilligung voraus. Die Einwilligung erfolgt durch die Abgabe der gewünschten Geobasisdaten. \*
 
 <sup>2</sup> Beim Bezug über einen Geodienst wird die Zugangsberechtigung durch technische Massnahmen geprüft.
 
-<sup>3</sup> Die Fachstelle verweigert den Zugang und die Datenabgabe in Form einer Verfügung, wenn eine Einwilligungsvoraussetzung fehlt oder wenn die Datenbezügerin oder der Datenbezüger mit der Bezahlung früherer Lieferungen in Verzug ist.
+<sup>3</sup> Die Fachstelle verweigert den Zugang und die Datenabgabe in Form einer Verfügung, wenn Gründe gemäss Art. 21–24 GeoIV vorliegen, die den Zugang zu den Geobasisdaten nicht zulassen. \*
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Geoinformationsverordnung[^10] sinngemäss.
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Geoinformationsverordnung[^9] sinngemäss.
 
 ###### § 20 Ort und Art der Datenabgabe
 
-<sup>1</sup> Geobasisdaten können beim Amt für Grundbuch und Geoinformation (AGG) bezogen oder über das GIS Zug abgerufen werden. \*
+<sup>1</sup> Geobasisdaten können beim Amt für Grundbuch und Geoinformation bezogen oder über das GIS Kanton Zug abgerufen werden. § 30 Abs. 2 und 3 GeoIG-ZG bleiben vorbehalten. \*
 
-<sup>2</sup> Geobasisdaten der Zugangsberechtigungsstufe A sind im GIS Zug über einen Darstellungsdienst zugänglich, die im Anhang 2 bezeichneten Geobasisdaten auch über einen Download-Dienst.
+<sup>2</sup> Geobasisdaten der Zugangsberechtigungsstufe A sind im GIS Kanton Zug über einen öffentlichen, die der Zugangsberechtigungsstufe B über einen geschützten Darstellungsdienst zugänglich. Die über einen Download-Dienst verfügbaren Geobasisdaten sind im Anhang 2 entsprechend bezeichnet. \*
 
-<sup>3</sup> Die §§ 50 und 53 bleiben vorbehalten.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Fachstellen legen die Modalitäten der Abgabe ihrer eigenen Geobasisdaten selbstständig fest.
+<sup>4</sup> … \*
 
 ###### § 21 Mindestanforderungen bei der Datenabgabe
 
 <sup>1</sup> Bei der Datenabgabe sind das Abgabedatum und das Datum der letzten Nachführung auf dem Dokument oder in einer anderen geeigneten Form zu erwähnen.
 
-<sup>2</sup> Auf Antrag werden auch weitere Informationen abgegeben, beispielsweise zur Datenqualität, Vollständigkeit oder Verbindlichkeit der Datensätze.
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Direktion des Innern legt die Nutzungsbestimmungen fest. Sie berücksichtigt dabei die Interessen der Fachstellen. Die Nutzungsbestimmungen sind Bestandteil der Datenabgabe. \*
 
 ###### § 22 Datenaustausch unter Behörden
 
-<sup>1</sup> Geobasisdaten, die kantonale Entscheide abbilden, sind von der Fachstelle dem Amt für Grundbuch und Geoinformation (AGG) in digitaler Form und gemäss den Vorgaben der Datenmodelle einzureichen. \*
+<sup>1</sup> Geobasisdaten, die kantonale Entscheide abbilden, sind von der Fachstelle dem Amt für Grundbuch und Geoinformation in digitaler Form und gemäss den Vorgaben der Datenmodelle einzureichen. \*
 
-<sup>2</sup> Für den Datenaustausch mit Behörden des Bundes und der Kantone gelten sinngemäss die Bestimmungen der Geoinformationsverordnung[^11].
+<sup>2</sup> Für den Datenaustausch mit Behörden des Bundes und der Kantone gelten sinngemäss die Bestimmungen der Geoinformationsverordnung[^10].
 
-# 3. Gewerbliche Tätigkeiten der kantonalen Fachstellen
+# 3. Gewerbliche Tätigkeiten der Fachstellen \*
 
 ###### § 23 Gewerbliche Leistungen im GIS-Bereich
 
-<sup>1</sup> Die Geodaten des GIS Zug und Auswertungen aus diesen Daten werden von den kantonalen und kommunalen Fachstellen angeboten.
+<sup>1</sup> Auswertungen aus Geobasisdaten können von den zuständigen Fachstellen angeboten werden. \*
 
-<sup>2</sup> Die Fachstellen können das Amt für Grundbuch und Geoinformation (AGG) beauftragen, Produkte anzubieten, die aus Verknüpfungen von Geobasisdaten bestehen. \*
+<sup>2</sup> … \*
 
 ###### § 24 Gewerbliche Leistungen im Vermessungsbereich
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) führt Aufträge Dritter in den Bereichen der allgemeinen Vermessung, der vermessungstechnischen Baukontrolle und der Spezialvermessung aus. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation führt Aufträge Dritter in den Bereichen der allgemeinen Vermessung, der vermessungstechnischen Baukontrolle und der Spezialvermessung aus. \*
 
 ###### § 25 Gewerbliche Tätigkeit für nichtkommerzielle Zwecke
 
-<sup>1</sup> Eine Tätigkeit nach § 13 Abs. 5 GeoIG-ZG liegt namentlich vor bei der Datenabgabe für Forschung, Sportveranstaltungen oder kulturelle Anlässe, bei denen die Datenbezügerin bzw. der Datenbezüger keine gewinnorientierte Tätigkeit mit den Daten ausübt.
+<sup>1</sup> Nichtkommerzielle Zwecke gemäss § 13 Abs. 5 GeoIG-ZG sind namentlich Forschung, Sportveranstaltungen oder kulturelle Anlässe, bei denen die Bezügerin bzw. der Bezüger der Geoinformationen keine gewinnorientierte Tätigkeit mit den Geoinformationen ausübt. \*
 
-<sup>2</sup> Der Datenbezug ist kostenlos.
+<sup>2</sup> … \*
 
-# 4. Geoinformationssysteme
+# 4. Öffentlich-rechtliche Eigentumsbeschränkungen \*
 
-## 4.1. GIS Zug
+## 4.1. … \*
 
-###### § 26 Geobasisdaten des kommunalen Rechts
+###### § 26 \* …
 
-<sup>1</sup> Die von den Gemeinden angebotenen Geobasisdaten des kommunalen Rechts werden in das GIS Zug aufgenommen, wenn sie den minimalen Geodatenmodellen und Darstellungsmodellen entsprechen.
+###### § 27 \* …
 
-###### § 27 Werkinformationen
+###### § 28 \* …
 
-<sup>1</sup> Werkinformationen nach § 14 Abs. 3 GeoIG-ZG werden in das GIS Zug aufgenommen, wenn sie den Geodatenmodellen und den Darstellungsmodellen entsprechen.
+###### § 29 \* …
 
-###### § 28 Systemverknüpfungen
+## 4.2. … \*
 
-<sup>1</sup> Verknüpfungen des GIS Zug mit Informationssystemen der Gemeinden, des Bundes oder Dritter (Fremdsysteme) werden zugelassen, wenn
+###### § 30 \* …
 
-- a) die Bestimmungen dieser Verordnung über den Zugang und die Nutzung (§§ 16ff.) durch technische Mittel eingehalten werden;
-- b) sie mit den Anforderungen der Geodatenmodelle und Darstellungsmodelle vereinbar sind und namentlich die Inhalte des GIS Zug nicht verändern oder löschen können;
-- c) die zu verknüpfenden Systeme allgemein zugängliche Informationen verwalten;
-- d) die Verknüpfung den Informationsgehalt im GIS Zug erhöht und
-- e) \* ein Dauernutzungsvertrag mit dem Amt für Grundbuch und Geoinformation (AGG) abgeschlossen ist.
+###### § 31 \* …
 
-<sup>2</sup> Sind nicht alle Voraussetzungen erfüllt, kann die Zustimmung für eine teilweise Verknüpfung erteilt werden.
+###### § 32 \* …
 
-<sup>3</sup> Die Verknüpfungen des GIS Zug sind im Anhang 4 festgehalten.
-
-###### § 29 Kostentragung bei Verknüpfungen
-
-<sup>1</sup> Die Kosten für die Einrichtung von Schnittstellen zwischen den Inhalten des GIS Zug und Fremdsystemen trägt der Kanton.
-
-<sup>2</sup> Die Kostentragung für die technischen Einrichtungen der übrigen Verknüpfungen mit dem GIS Zug wird aufgrund der Interessenlage mit dem Amt für Grundbuch und Geoinformation (AGG) vereinbart. \*
-
-<sup>3</sup> Die Gebühren für den Datenbezug richten sich nach der für die Fachstelle massgebenden Gebührenordnung.
-
-## 4.2. Leitungskataster
-
-###### § 30 Inhalt des Leitungskatasters
-
-<sup>1</sup> Der Leitungskataster umfasst die Leitungen und Anlagen der Grob- und Feinerschliessung.
-
-<sup>2</sup> Gegenstand des Leitungskatasters sind Leitungen und Anlagen für:
-
-- a) Wasser (inkl. Sonderbauwerke, Schächte, Kontrollschächte und Wasserkammern);
-- b) Abwasser (inkl. Sonderbauwerke, Schächte, Kontrollschächte und Leitungen im überkommunalen Netz);
-- c) Elektrizität;
-- d) Gas, mit Ausnahme der Anlagen, die dem Bundesgesetz vom 4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG[^12]) unterstellt sind;
-- e) Kommunikation und
-- f) Fernwärme.
-
-<sup>3</sup> Die Gemeinde kann weitere Leitungen im Leitungskataster darstellen und Werkleitungsinformationen aufnehmen.
-
-###### § 31 Aufnahme in das GIS Zug
-
-<sup>1</sup> Die Gemeinde integriert die Geobasisdaten des Leitungskatasters durch Datentransfer und regelmässige Nachlieferung in das GIS Zug oder ermöglicht deren Verknüpfung mit der eigenen Datenbank oder mit der Datenbank der Werkeigentümerin oder des Werkeigentümers.
-
-<sup>2</sup> Werkeigentümerin bzw. Werkeigentümer machen der Gemeinde die Leitungsdaten in digitaler Form zugänglich.
-
-###### § 32 Bescheinigung
-
-<sup>1</sup> Die Fachstelle der Gemeinde oder das Werk bescheinigen auf Antrag, dass die im Auszug aus dem Leitungskataster wiedergegebenen Daten dem mit Datum bezeichneten Stand des Katasters entsprechen.
-
-<sup>2</sup> Wer Auszüge mittels Download-Dienst bezieht, kann die Übereinstimmung mit dem Katasterinhalt nachträglich bescheinigen lassen.
-
-## 4.3. Öffentlich-rechtliche Eigentumsbeschränkungen
+## 4.3. … \*
 
 ###### § 33 Anmerkungen im Grundbuch
 
@@ -307,13 +259,29 @@ beschliesst:
 
 <sup>2</sup> Das Amt für Grundbuch und Geoinformation (AGG) teilt die Anmerkungstatbestände und deren Änderungen der zuständigen Bundesbehörde mit. \*
 
+###### § 33a \* Zuständigkeiten der verantwortlichen Stelle für den ÖREB-Kataster
+
+<sup>1</sup> Die verantwortliche Stelle für den ÖREB-Kataster erlässt insbesondere die für die Bereitstellung, Prüfung und Abgabe der Daten notwendigen Regelungen. Sie stellt dabei die Mitwirkung der für die Geobasisdaten zuständigen Stellen sicher.
+
+<sup>2</sup> Die jährliche Berichterstattung über die Verwendung der Bundesbeiträge gemäss Art. 22 ÖREBKV[^11] erfolgt durch die für den Kataster verantwortliche Stelle.
+
+###### § 33b \* Weiterer Inhalt des ÖREB-Katasters
+
+<sup>1</sup> Weitere eigentümerverbindliche Geobasisdaten nach kantonalem Recht gemäss § 19 Abs. 2 GeoIG-ZG[^12] sind im Anhang 2 dieser Verordnung bezeichnet.
+
+###### § 33c \* Finanzierung des ÖREB-Katasters
+
+<sup>1</sup> Die Kosten für Aufbau und Betrieb des ÖREB-Katasters werden durch den Kanton getragen.
+
+<sup>2</sup> Die Kosten für die Bereitstellung der Daten gemäss Art. 5 ÖREBKV gehen zulasten der jeweiligen Fachstelle.
+
 # 5. Amtliche Vermessung
 
 ## 5.1. Zuständigkeiten
 
-###### § 34 Amt für Grundbuch und Geoinformation (AGG) \*
+###### § 34 Amt für Grundbuch und Geoinformation \*
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation \*
 
 - a) organisiert und leitet die amtliche Vermessung;
 - b) führt die periodische Nachführung durch;
@@ -362,17 +330,19 @@ beschliesst:
 
 <sup>1</sup> Ändert das Flächenmass von Liegenschaften oder von flächenmässig ausgeschiedenen selbständigen und dauernden Rechten ohne Grenzveränderung, ist das neue Mass im Grundbuch einzutragen.
 
-<sup>2</sup> Das Amt für Grundbuch und Geoinformation (AGG) teilt das alte und neue Flächenmass den Grundeigentümerinnen und -eigentümern von Grundstücken im Sinne von Art. 655 ZGB[^14] mit. \*
+<sup>2</sup> Das Amt für Grundbuch und Geoinformation teilt das alte und neue Flächenmass den Grundeigentümerinnen und -eigentümern von Grundstücken im Sinne von Art. 655 ZGB[^14] mit. \*
 
 ## 5.3. Genehmigungsverfahren bei Erneuerungen und Grenzänderungen von Amtes wegen
 
-###### § 39 Einspracheverfahren
+###### § 39 Rechtsmittelverfahren \*
 
-<sup>1</sup> Wer durch Grenzänderungen in seinen Rechten berührt ist, kann beim Amt für Grundbuch und Geoinformation (AGG) innert 30 Tagen Einsprache erheben. \*
+<sup>1</sup> Wer durch Grenzänderungen in seinen Rechten berührt ist, kann beim Amt für Grundbuch und Geoinformation innert 20 Tagen Einsprache erheben. \*
 
-<sup>2</sup> Das Amt für Grundbuch und Geoinformation (AGG) leitet die Einspracheverhandlung. Dazu lädt es die Einsprechenden und die mit der Vermessung beauftragte Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer ein. \*
+<sup>2</sup> Das Amt für Grundbuch und Geoinformation leitet die Einspracheverhandlung. Dazu lädt es die Einsprechenden und die mit der Vermessung beauftragte Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer ein. \*
 
 <sup>3</sup> Es hält das Verhandlungsergebnis fest und eröffnet es den Parteien.
+
+<sup>4</sup> Der Entscheid des Amts für Grundbuch und Geoinformation kann bei der Direktion des Innern innert 20 Tagen nach der Mitteilung mit Beschwerde angefochten werden. \*
 
 ###### § 40 Genehmigung und Anerkennung
 
@@ -387,7 +357,7 @@ beschliesst:
 
 ###### § 41 Zuständigkeiten
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist zuständig für den Unterhalt und die Nachführung der Lagefixpunkte 2, der Höhenfixpunkte 2, der Informationsebene Höhen, der besonderen Kantonsgrenzzeichen und des Basisplans der amtlichen Vermessung. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation ist zuständig für den Unterhalt und die Nachführung der Lagefixpunkte 2, der Höhenfixpunkte 2, der Informationsebene Höhen, der besonderen Kantonsgrenzzeichen und des Basisplans der amtlichen Vermessung. \*
 
 <sup>2</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer ist für den Unterhalt und die laufende Nachführung der übrigen Bestandteile der amtlichen Vermessung gemäss Leistungsvereinbarung zuständig.
 
@@ -402,10 +372,10 @@ beschliesst:
 - a) die Umsetzung der in Auftrag gegebenen Grenzänderungen, einschliesslich des Anbringens und der Rekonstruktion der Grenzzeichen;
 - b) die Nachführung der geänderten Bodenbedeckung und der Einzelobjekte, wie namentlich die Gebäudeänderungen, ausgenommen die Objekte der periodischen Nachführung;
 - c) die Änderungen in den Informationsebenen Nomenklatur, Rohrleitungen, Gebäudeadressen und administrative Einteilung (Art. 7 Technische Verordnung des VBS über die amtliche Vermessung[^16]);
-- d) \* die Nachführung der Fixpunkte der Kategorie 3 mit Bericht gemäss den Vorgaben des Amts für Grundbuch und Geoinformation (AGG);
+- d) \* die Nachführung der Fixpunkte der Kategorie 3 mit Bericht gemäss den Vorgaben des Amts für Grundbuch und Geoinformation;
 - e) der Unterhalt und die Sicherung der Bestandteile der amtlichen Vermessung;
 - f) die Übernahme und Abgabe der numerischen Daten über die amtliche Vermessungsschnittstelle (AVS/INTERLIS);
-- g) \* die Übermittlung des Mutationsplans und der Mutationstabelle sowie der Grundstückbeschreibung über die Datenschnittstelle Amtliche Vermessung-Grundbuch (Art. 11 Technische Verordnung des EJPD und des VBS über das Grundbuch[^17]) an das Amt für Grundbuch und Geoinformation (AGG);
+- g) \* die Übermittlung des Mutationsplans und der Mutationstabelle sowie der Grundstückbeschreibung über die Schnittstelle für den Datenaustausch zwischen der amtlichen Vermessung und dem Grundbuch (AVGBS) (Art. 11 Technische Verordnung des EJPD und des VBS über das Grundbuch[^17]) an das Amt für Grundbuch und Geoinformation;
 - h) die Meldung der Grenzänderungen, die nach Ablauf der Frist nach § 46 nicht vollzogen sind, sowie aller ausgeführten Rückmutationen an die Vermessungsaufsicht.
 
 <sup>3</sup> Die Nachführungsgeometerin bzw. der Nachführungsgeometer überwacht und leitet diese Arbeiten persönlich und sorgt für eine fristgerechte Arbeitsausführung.
@@ -416,9 +386,9 @@ beschliesst:
 
 <sup>2</sup> Aus der kantonalen Verwaltung melden:
 
-- a) das Amt für Wald und Wild: Waldfeststellungen, Rodungen, Aufforstungen und Änderungen im Waldwegnetz;
+- a) \* das Amt für Wald und Wild: Waldfeststellungen, definitive Rodungen und deren Realersatz, Änderungen im Waldwegnetz sowie temporäre Rodungen in Kiesabbaugebieten;
 - b) das Tiefbauamt: Bauliche Veränderungen an öffentlichen Gewässern und Kantonsstrassen;
-- c) \* das Amt für Grundbuch und Geoinformation (AGG): Eintragungen von Grenzmutationen im Grundbuch.
+- c) \* das Amt für Grundbuch und Geoinformation: Eintragungen von Grenzmutationen im Grundbuch.
 
 <sup>3</sup> Die Gemeinden melden:
 
@@ -428,9 +398,11 @@ beschliesst:
 - d) die Vergabe der eidgenössischen Identifikatoren für Gebäude (EGID) und Gebäudeeingang (EDID);
 - e) die Gebäudeadressen und die Anzahl und Lage der Gebäudeeingänge, sobald diese bekannt sind.
 
+<sup>4</sup> Das Amt für Raum und Verkehr meldet dem Amt für Grundbuch und Geoinformation nach Eintritt der Rechtskraft jene Zonenplanänderungen, welche Bauzonengrenzen betreffen. \*
+
 ###### § 44 Daten der Gebäudeversicherung
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ergänzt aufgrund der Daten der Gebäudeversicherung Zug die Angaben im Grundbuch und stellt die Daten der zuständigen Nachführungsgeometerin bzw. dem Nachführungsgeometer zu. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation ergänzt aufgrund der Daten der Gebäudeversicherung Zug die Angaben im Grundbuch und stellt die Daten der zuständigen Nachführungsgeometerin bzw. dem Nachführungsgeometer zu. \*
 
 ###### § 45 Nachführungsfristen
 
@@ -438,9 +410,9 @@ beschliesst:
 
 ###### § 46 Rückmutationen
 
-<sup>1</sup> Werden Grenzänderungen nicht innert einem Jahr nach der Erstellung der Mutationsurkunde zur Grundbucheintragung angemeldet, kann die Mutation von der Vermessungsaufsicht für ungültig erklärt werden. Die Grundeigentümerin oder der Grundeigentümer ist vorgängig anzuhören.
+<sup>1</sup> Werden Grenzänderungen nicht innert einem Jahr nach der Erstellung der Mutationsurkunde zur Grundbucheintragung angemeldet, setzt das Amt für Grundbuch und Geoinformation unter Androhung der Rückmutation eine Frist von drei Monaten zur Erledigung. Nach deren unbenutzten Ablauf erteilt das Amt für Grundbuch und Geoinformation der Nachführungsgeometerin oder dem Nachführungsgeometer den Auftrag zur Rückmutation der Grenzänderung. \*
 
-<sup>2</sup> Die Kosten der Rückmutation trägt diejenige Person, die den Mutationsauftrag erteilt hat.
+<sup>2</sup> Die Kosten der Rückmutation trägt diejenige Person, die den ursprünglichen Mutationsauftrag erteilt hat. \*
 
 ###### § 47 Verwaltung und Sicherung der Daten, Akten und Verzeichnisse
 
@@ -466,27 +438,23 @@ beschliesst:
 
 <sup>1</sup> Die Nachführungsgeometerin bzw. der Nachführungsgeometer stellt der kostenpflichtigen Person die Entschädigungsforderung nach Abschluss der Arbeiten umgehend in Rechnung.
 
-<sup>2</sup> Wird die Forderung bestritten oder die Rechnung nicht bezahlt, überweist sie oder er die Unterlagen dem Amt für Grundbuch und Geoinformation (AGG) zur Rechnungstellung in der Form einer Verfügung. \*
+<sup>2</sup> Wird die Forderung bestritten oder die Rechnung nicht bezahlt, überweist sie oder er die Unterlagen dem Amt für Grundbuch und Geoinformation zur Rechnungstellung in der Form einer Verfügung. \*
 
-<sup>3</sup> Gegen die Verfügung kann beim Amt für Grundbuch und Geoinformation (AGG) Einsprache erhoben werden. \*
+<sup>3</sup> Gegen die Verfügung kann beim Amt für Grundbuch und Geoinformation Einsprache erhoben werden. \*
 
 ## 5.5. Besondere Bestimmungen zur Datenabgabe
 
 ###### § 50 Basisplan
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist Abgabestelle für den Basisplan der amtlichen Vermessung. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation ist Abgabestelle für den Basisplan der amtlichen Vermessung. \*
 
 ###### § 51 Datenabgabe über WMS und WFS
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) stellt den Interessierten Darstellungsdienste in Form von Web Map Services (WMS) und Web Feature Services (WFS) zur Verfügung. Es kann Dritte mit dieser Aufgabe betrauen. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation stellt für die Daten der amtlichen Vermessung einen Darstellungsdienst in Form eines Web Map Services (WMS) und einen Downloaddienst in Form eines Web Feature Services (WFS) zur Verfügung. Es kann Dritte mit dieser Aufgabe betrauen. \*
 
-###### § 52 Beglaubigung
+###### § 52 \* …
 
-<sup>1</sup> Die Beglaubigung von Auszügen aus der amtlichen Vermessung richtet sich nach § 30 Abs. 3 GeoIG-ZG.
-
-###### § 53 Dauernutzungsvertrag
-
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) kann mit Nutzerinnen oder Nutzern, die jederzeit und unbeschränkt Geobasisdaten der amtlichen Vermessung aus einer bestimmten Fläche nutzen wollen, einen Dauernutzungsvertrag abschliessen. \*
+###### § 53 \* …
 
 # 6. Gebühren
 
@@ -494,26 +462,19 @@ beschliesst:
 
 ###### § 54 Zuständigkeiten
 
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) erhebt die Gebühren für den Zugang und die Nutzung von Geobasisdaten, soweit diese beim Amt oder über das GIS Zug bezogen werden. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation erhebt die Gebühren für die Abgabe von Geobasisdaten, soweit diese beim Amt bezogen werden. \*
 
-<sup>2</sup> Die Fachstellen erheben die Gebühren für den Zugang und die Nutzung ihrer Geobasisdaten sowie für die Verweigerung der Einwilligung zum Zugang und für den Entscheid im nachträglichen Einwilligungsverfahren.
+<sup>2</sup> Die Fachstellen erheben die Gebühren für die Abgabe ihrer Geobasisdaten, soweit diese bei den Fachstellen bezogen werden, sowie für die Verweigerung der Einwilligung zum Zugang und für den Entscheid im nachträglichen Einwilligungsverfahren. \*
 
-## 6.2. Verwaltungs- und Nutzungsgebühren
+## 6.2. Bearbeitungsgebühren und Auslagen \*
 
-###### § 55 Gebührenfreiheit
-
-<sup>1</sup> Der Austausch von Geodaten inklusive Geobasisdaten innerhalb der Kantonsverwaltung, mit den Gemeindeverwaltungen, mit den Bundesbehörden und mit Dritten, die öffentliche Aufgaben erfüllen, sowie der Austausch unter den Gemeinden sind gebührenfrei.
-
-<sup>2</sup> Mit Ausnahme von Daten der amtlichen Vermessung sind gebührenfrei die Nutzung:
-
-- a) von Geodiensten in der Form von WMS und WFS,
-- b) \* bei Bestellungen ab dem Onlinedatenshop.
+###### § 55 \* …
 
 ###### § 56 Bearbeitungsgebühr
 
-<sup>1</sup> Die Gebühr für die Bearbeitung eines Gesuches richtet sich nach dem Zeitaufwand und beträgt Fr. 180.– pro Stunde.
+<sup>1</sup> Die Bearbeitungsgebühr für das manuelle Aufbereiten von analogen oder digitalen Daten richtet sich nach dem Zeitaufwand und beträgt Fr. 180.– pro Stunde. \*
 
-<sup>2</sup> Die erste Viertelstunde ist gebührenfrei, jede weitere angebrochene Viertelstunde wird in Rechnung gestellt.
+<sup>2</sup> … \*
 
 ###### § 57 Gebühren für den Zugang zu Geobasisdaten
 
@@ -526,11 +487,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 58 Gebühren für die Nutzung von Geobasisdaten
-
-<sup>1</sup> Die Gebühr beträgt mindestens Fr. 100.– pro Bestellung von analogen oder digitalen Daten, die manuell aufbereitet werden. § 37 GeoIG-ZG bleibt vorbehalten.
-
-<sup>2</sup> Die Gebühr nach § 56 wird zusätzlich in Rechnung gestellt.
+###### § 58 \* …
 
 ###### § 59 Gebühren beim Verwaltungszwang
 
@@ -538,23 +495,17 @@ beschliesst:
 
 ###### § 60 Material- und Transportkosten
 
-<sup>1</sup> Materialaufwand wird nach den Gestehungskosten in Rechnung gestellt.
+<sup>1</sup> Es werden die effektiven Kosten für Material und Transport in Rechnung gestellt. \*
 
-<sup>2</sup> Für den Transport werden die effektiven Kosten in Rechnung gestellt.
+<sup>2</sup> … \*
 
-## 6.3. Gebühren für die Nutzung von Daten der amtlichen Vermessung
+## 6.3. Gebühren für den Bezug von Daten der amtlichen Vermessung \*
 
-###### § 61 Daten in numerischer Form (Vektordaten)
+###### § 61 \* …
 
-<sup>1</sup> Die Gebühr für den Eigengebrauch beträgt für Informationen sämtlicher Datenebenen pro Beitragszone und Hektare:
+###### § 62 Daten in grafischer Form \*
 
-- a) in der Beitragszone I (Bauzone): Fr. 120.–;
-- b) in der Beitragszone II (Nichtbauzone Talgebiet): Fr. 15.–;
-- c) in der Beitragszone III (Nichtbauzone Berggebiet): Fr. 10.–.
-
-###### § 62 Daten in grafischer Form und Einzelpunkte
-
-<sup>1</sup> Die Gebühr für den Bezug von Daten in grafischer Form (Plankopien, Ausdrucke) und Einzelpunkten, die auf Grundlagen der amtlichen Vermessung basieren, beträgt:
+<sup>1</sup> Die Gebühr für den Bezug von Daten in grafischer Form (Plankopien, Ausdrucke), die auf Grundlagen der amtlichen Vermessung basieren, beträgt: \*
 
 | Planformat | Planfläche | Gebühr in Fr. |
 |---|---|---|
@@ -567,54 +518,21 @@ beschliesst:
 
 <sup>2</sup> Die Gebühr für die Beglaubigung von Auszügen der amtlichen Vermessung richtet sich nach der Verordnung über die amtliche Vermessung[^18] und nach der Technischen Verordnung des VBS über die amtliche Vermessung[^19].
 
-<sup>3</sup> Die Gebühr für den Bezug einzelner Koordinaten von Fixpunkten (mit oder ohne Höhen), Grenzpunkten oder Situationspunkten beträgt Fr. 5.– pro Punkt, mindestens jedoch Fr. 50.–.
+<sup>3</sup> … \*
 
-###### § 63 Daten im Rasterformat
+###### § 63 \* …
 
-<sup>1</sup> Die Gebühr für den Bezug von Daten im Rasterformat, die auf der Grundlage der amtlichen Vermessung basieren, beträgt Fr. 2.– pro Million Bildpunkte (Pixel).
+###### § 64 \* …
 
-<sup>2</sup> Beim Bezug digitaler Daten des Orthophotos ist eine Grundgebühr von Fr. 4.– pro Million Bildpunkte (Pixel) geschuldet, mindestens jedoch Fr. 50.–.
+###### § 65 \* …
 
-###### § 64 Bezug von Darstellungsdiensten in Form von WMS und WFS
+###### § 66 \* …
 
-<sup>1</sup> Nutzerinnen und Nutzer von Darstellungsdiensten in der Form von WMS und WFS entrichten eine einmalige Gebühr von Fr. 1'000.–, zuzüglich die nach § 65 Abs. 1 berechnete Gebühr für die Nutzung in den Folgejahren.
-
-###### § 65 Dauernutzung
-
-<sup>1</sup> Nutzerinnen und Nutzer mit Dauernutzungsverträgen nach § 53 schulden beim ersten Bezug die Gebühr nach § 61. In den Folgejahren werden auf die Gebühr Rabatte mit folgenden Faktoren gewährt:
-
-- a) in der Beitragszone I (Bauzone): 0.04
-- b) in den Beitragszonen II und III (Nichtbauzone Tal- und Berggebiet): 0.03
-
-<sup>2</sup> Die Bearbeitungsgebühr nach § 56 wird zusätzlich in Rechnung gestellt.
-
-<sup>3</sup> Die Gebühren für den einzelnen Datenbezug nach § 58 Abs. 1 werden nicht erhoben.
-
-###### § 66 Gewerbliche Nutzung von Geodaten in numerischer Form
-
-<sup>1</sup> Bei gewerblicher Nutzung wird die Gebühr nach § 61 mit dem Faktor 2.0 multipliziert.
-
-<sup>2</sup> Sollen Geobasisdaten erheblich umgearbeitet oder gefiltert werden, kann das Amt für Grundbuch und Geoinformation (AGG) auf Gesuch hin einen speziellen Rabattfaktor gewähren. \*
-
-###### § 67 Teilbezug von Daten in numerischer Form
-
-<sup>1</sup> Beim Bezug von Daten aus einzelnen Informationsebenen werden auf die Gebühr nach § 61 Rabatte mit folgenden Faktoren gewährt:
-
-- a) für die Informationsebenen administrative Einteilung, Fixpunkte, Hoheitsgrenzen: 0.2
-- b) für die Informationsebenen Liegenschaften und Nomenklatur: 0.3
-- c) für die Informationsebenen Gebäude/Gebäudeadressen: 0.2
-- d) für die Informationsebene Bodenbedeckung (ohne Gebäude)/Einzelobjekte/RL: 0.2
-- e) für die Informationsebene Höhen: 0.1
-
-<sup>2</sup> Bei jedem Teilbezug werden die Geobasisdaten der Informationsebenen administrative Einteilung, Fixpunkte und Hoheitsgrenzen zusätzlich abgegeben und es wird eine nach Abs. 1 Bst. a berechnete Gebühr in Rechnung gestellt.
+###### § 67 \* …
 
 # 7. Übergangs- und Schlussbestimmungen
 
-###### § 68 Wechsel des Bezugsrahmens
-
-<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) bereitet den Wechsel des Bezugsrahmens für die Georeferenzdaten vor und stellt alle nötigen technischen Hilfsmittel bereit. Die direkt Betroffenen sowie die Nachführungsgeometerin oder der Nachführungsgeometer werden über den Wechsel frühzeitig informiert und erhalten technische Unterstützung. \*
-
-<sup>2</sup> Die Direktion des Innern beschliesst den Zeitpunkt des Wechsels des Lagebezugsrahmens.
+###### § 68 \* …
 
 ###### § 69 Aufhebung bisherigen Rechts
 
@@ -628,11 +546,11 @@ beschliesst:
 
 ###### § 71 Übergangsbestimmung
 
-<sup>1</sup> Die im GIS Zug dargestellten Geobasisdaten des kommunalen Rechts müssen innert fünf Jahren nach der Mitteilung der minimalen Geodatenmodelle an diese angepasst werden.
+<sup>1</sup> Die Geobasisdaten des kantonalen Rechts müssen innert fünf Jahren nach Mitteilung der Geodatenmodelle an diese angepasst werden. \*
 
 <sup>2</sup> Solange die Daten in Papierform bewirtschaftet werden, erfolgt die Historisierung nach den Vorgaben der Geschäftsablage. Erfolgt die Datenhaltung in digitaler Form, muss der Rückgriff auf die Papierform innert nützlicher Frist gewährleistet sein.
 
-<sup>3</sup> Die kantonale Koordinationsstelle nach § 46 PBG[^24] benachrichtigt die Fachstellen, wenn bei einem Grundstück eine bewilligungspflichtige Änderung stattfindet. Die Fachstelle hat die Abklärungen und Anmeldung nach § 44 Abs. 5 GeoIG-ZG vorzunehmen. \*
+<sup>3</sup> … \*
 
 ###### § 72 Inkrafttreten \*
 
@@ -691,57 +609,301 @@ GS 31, 719
 | 02.10.2018 | 01.01.2019 | § 54 Abs. 1 | geändert | GS 2018/060 |
 | 02.10.2018 | 01.01.2019 | § 66 Abs. 2 | geändert | GS 2018/060 |
 | 02.10.2018 | 01.01.2019 | § 68 Abs. 1 | geändert | GS 2018/060 |
+| 14.01.2020 | 01.02.2020 | Ingress | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 1 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 1 Abs. 2 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 2 Abs. 1, b) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 2 Abs. 1, d) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 4 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 4 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 4 Abs. 1, a) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 4 Abs. 1, c) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 4 Abs. 1, d) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 4 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 5 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 3 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 3, a) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 3, b) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 3, c) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 3, d) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 3, e) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 4 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 5 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 6 Abs. 6 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 2, a) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 2, b) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 2, c) | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 3 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 4 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 7 Abs. 5 | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 8 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 8 Abs. 1a | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 9 Abs. 3 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 9 Abs. 4 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 10 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 11 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 11 Abs. 3 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 12 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 2.3. | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 13 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 15 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 2.4. | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 16 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 17 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 18 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 19 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 19 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 19 Abs. 3 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 20 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 20 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 20 Abs. 3 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 20 Abs. 4 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 21 Abs. 2 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 21 Abs. 3 | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 22 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 3. | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 23 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 23 Abs. 2 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 24 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 25 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 25 Abs. 2 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 4. | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 4.1. | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 26 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 27 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 28 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 29 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 4.2. | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 30 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 31 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 32 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 4.3. | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 33a | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 33b | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 33c | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 34 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 34 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 38 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 39 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 39 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 39 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 39 Abs. 4 | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 41 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 42 Abs. 2, d) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 42 Abs. 2, g) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 43 Abs. 2, a) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 43 Abs. 2, c) | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 43 Abs. 4 | eingefügt | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 44 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 46 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 46 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 49 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 49 Abs. 3 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 50 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 51 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 52 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 53 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 54 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 54 Abs. 2 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 6.2. | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 55 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 56 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 56 Abs. 2 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 58 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 60 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 60 Abs. 2 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | Titel 6.3. | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 61 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 62 | Titel geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 62 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 62 Abs. 3 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 63 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 64 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 65 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 66 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 67 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 68 | aufgehoben | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 71 Abs. 1 | geändert | GS 2020/001 |
+| 14.01.2020 | 01.02.2020 | § 71 Abs. 3 | aufgehoben | GS 2020/001 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2012 | 01.01.2013 | Erstfassung | GS 31, 719 |
+| Ingress | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 1 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 1 Abs. 2 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 2 Abs. 1, b) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 2 Abs. 1, d) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 3 Abs. 1 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 4 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
+| § 4 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
 | § 4 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 4 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 4 Abs. 1, a) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 4 Abs. 1, c) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 4 Abs. 1, d) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 4 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 5 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 5 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 6 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
+| § 6 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 6 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 6 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 6 Abs. 3, a) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 6 Abs. 3, b) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 6 Abs. 3, c) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 6 Abs. 3, d) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 6 Abs. 3, e) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
 | § 6 Abs. 4 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 6 Abs. 4 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 6 Abs. 5 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 6 Abs. 6 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 6 Abs. 6 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 7 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
+| § 7 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 7 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 7 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 7 Abs. 2, a) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 7 Abs. 2, b) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 7 Abs. 2, c) | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 7 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 7 Abs. 4 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 7 Abs. 5 | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 8 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 8 Abs. 1a | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
 | § 9 Abs. 3 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 9 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 9 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 9 Abs. 4 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 9 Abs. 4 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 10 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 10 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 11 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 11 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 11 Abs. 2 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 11 Abs. 3 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 11 Abs. 5 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 12 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 12 Abs. 1 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 12 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| Titel 2.3. | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 13 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 15 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| Titel 2.4. | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 16 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 17 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 18 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 19 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
+| § 19 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 19 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 20 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 20 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 20 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 20 Abs. 3 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 20 Abs. 4 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 21 Abs. 2 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 21 Abs. 3 | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
 | § 22 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 22 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| Titel 3. | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 23 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 23 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 23 Abs. 2 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 24 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 24 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 25 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 25 Abs. 2 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| Titel 4. | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| Titel 4.1. | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 26 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 27 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 28 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 28 Abs. 1, e) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 29 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 29 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| Titel 4.2. | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 30 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 31 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 32 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| Titel 4.3. | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 33 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 33a | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 33b | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
+| § 33c | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
 | § 34 | 26.08.2014 | 30.08.2014 | Titel geändert | GS 2014/046 |
 | § 34 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
+| § 34 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
 | § 34 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 34 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 38 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 38 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 39 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
 | § 39 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 39 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 39 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 39 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 39 Abs. 4 | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
 | § 41 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 41 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 42 Abs. 2, d) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 42 Abs. 2, d) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 42 Abs. 2, g) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 42 Abs. 2, g) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 43 Abs. 2, a) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 43 Abs. 2, c) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 43 Abs. 2, c) | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 43 Abs. 4 | 14.01.2020 | 01.02.2020 | eingefügt | GS 2020/001 |
 | § 44 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 44 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 46 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 46 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 49 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 49 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 49 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 49 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 50 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 50 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 51 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 51 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 52 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 53 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 53 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 54 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 54 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 54 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| Titel 6.2. | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 55 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 55 Abs. 2, b) | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 56 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 56 Abs. 2 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 57 Abs. 3 | 26.08.2014 | 30.08.2014 | aufgehoben | GS 2014/046 |
+| § 58 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 60 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 60 Abs. 2 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| Titel 6.3. | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 61 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 62 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/001 |
+| § 62 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
+| § 62 Abs. 3 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 63 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 64 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 65 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 66 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 66 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 67 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
+| § 68 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 68 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 71 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/001 |
 | § 71 Abs. 3 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 71 Abs. 3 | 14.01.2020 | 01.02.2020 | aufgehoben | GS 2020/001 |
 | § 72 | 26.08.2014 | 30.08.2014 | Titel geändert | GS 2014/046 |
 
 [^1]: BGS 215.71
@@ -751,11 +913,11 @@ GS 31, 719
 [^5]: SR 510.620, Art. 11
 [^6]: SR 510.620, Art. 17, 18, 19
 [^7]: SR 510.620
-[^8]: SR 510.620, Art. 21, 24
-[^9]: SR 510.620, Art. 2 Bst. d und e, Art. 28
-[^10]: SR 510.620
-[^11]: SR 510.620, Art. 37, 38, 39, 40
-[^12]: SR 746.1
+[^8]: SR 510.620, Art. 21–24
+[^9]: SR 510.620
+[^10]: SR 510.620, Art. 37, 38, 39, 40
+[^11]: SR 510.622.4
+[^12]: BGS 215.71
 [^13]: SR 211.432.2
 [^14]: SR 210
 [^15]: SR 211.432.2
@@ -767,4 +929,3 @@ GS 31, 719
 [^21]: GS 25, 149 (BGS 215.315)
 [^22]: GS 26, 471 (BGS 153.3)
 [^23]: Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedruckt.
-[^24]: BGS 721.11
