@@ -4,968 +4,347 @@ sr: "935.816.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/409"
 title: "Verordnung vom 6. Juli 2016 über das Psychologieberuferegister (Registerverordnung PsyG)"
 lang: "de"
-version: "2018-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20180523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20180523-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2016-409-20200201-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung
-über das Psychologieberuferegister
-
 935.816.3
+
+Verordnung<br>über das Psychologieberuferegister
 
 (Registerverordnung PsyG)
-vom 6. Juli 2016 (Stand am 23. Mai 2018)
+
+vom 6. Juli 2016 (Stand am 1. Februar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 40 Absatz 2 des Psychologieberufegesetzes vom
-18. März 20111 (PsyG),
+
+gestützt auf Artikel 40 Absatz 2 des Psychologieberufegesetzes vom 18. März 2011[^1] (PsyG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung regelt den Betrieb, den Inhalt und die Nutzung des Psycholo-
+<sup>1</sup> Diese Verordnung regelt den Betrieb, den Inhalt und die Nutzung des Psychologieberuferegisters.
 
-gieberuferegisters.
-2 Das Psychologieberuferegister enthält Daten über:
+<sup>2</sup>
 
-a.
+Das Psychologieberuferegister enthält Daten über:
 
-die Inhaberinnen und Inhaber eidgenössischer und anerkannter ausländischer
-Weiterbildungstitel in den Fachgebieten nach Artikel 8 PsyG;
+- a. die Inhaberinnen und Inhaber eidgenössischer und anerkannter ausländischer Weiterbildungstitel in den Fachgebieten nach Artikel 8 PsyG;
+- b.[^2] die Inhaberinnen und Inhaber einer Bewilligung zur Ausübung der Psychotherapie in eigener fachlicher Verantwortung;
+- c. die Personen, die sich nach Artikel 23 PsyG gemeldet haben.
 
-b.
+###### Art. 2 Verantwortliche Behörde
 
-die Inhaberinnen und Inhaber einer Bewilligung zur privatwirtschaftlichen
-Ausübung der Psychotherapie in eigener fachlicher Verantwortung;
+<sup>1</sup> Das Bundesamt für Gesundheit (BAG) betreibt das Psychologieberuferegister.
 
-c.
+<sup>2</sup> Es koordiniert die Datenlieferungen, insbesondere diejenigen der für die Erteilung der Berufsausübungsbewilligungen zuständigen kantonalen Stellen.
 
-die Personen, die sich nach Artikel 23 PsyG gemeldet haben.
+<sup>3</sup> Es erteilt die individuellen Bearbeitungs- und Zugriffsrechte für das Psychologieberuferegister.
 
-Art. 2
+# 2. Abschnitt: Daten, Datenlieferung und -eintragung
 
-Verantwortliche Behörde
+###### Art. 3 Inhalt des Registers
 
-1 Das Bundesamt für Gesundheit (BAG) betreibt das Psychologieberuferegister.
-2 Es koordiniert die Datenlieferungen, insbesondere diejenigen der für die Erteilung
+<sup>1</sup>
 
-der Berufsausübungsbewilligungen zuständigen kantonalen Stellen.
-3 Es erteilt die individuellen Bearbeitungs- und Zugriffsrechte für das Psychologie-
+Das Psychologieberuferegister enthält zu den Inhaberinnen und Inhabern eidgenössischer und anerkannter ausländischer Weiterbildungstitel in den Fachgebieten nach Artikel 8 PsyG die folgenden Daten:
 
-beruferegister.
+- a. Name und Vornamen, frühere Namen;
+- b. Geburtsdatum und Geschlecht;
+- c. Korrespondenzsprache;
+- d. Nationalitäten;
+- e. Personen-Identifikationsnummer (GLN[^3]);
+- f. anerkannter Hochschulabschluss in Psychologie mit Land und Datum der Ausstellung;
+- g.[^4] eidgenössische Weiterbildungstitel mit Ort und Datum der Ausstellung sowie der Bezeichnung des Weiterbildungsganges und der für diesen verantwortlichen Organisation;
+- h.[^5] anerkannte ausländische Weiterbildungstitel mit Land und Datum der Erteilung des Weiterbildungstitels, der Bezeichnung des Weiterbildungsganges und der für diesen verantwortlichen Organisation sowie dem Datum der Anerkennung durch die Psychologieberufekommission (PsyKo);
+- i. Unternehmens-Identifikationsnummer (UID);
+- j. Todesdatum.
 
-2. Abschnitt: Daten, Datenlieferung und -eintragung
-Art. 3
+<sup>2</sup>
 
-Inhalt des Registers
+Zu den Inhaberinnen und Inhabern einer Bewilligung zur Ausübung der Psychotherapie in eigener fachlicher Verantwortung enthält es:[^6]
 
-1 Das Psychologieberuferegister enthält zu den Inhaberinnen und Inhabern eidge-
+- a. die Daten nach Absatz 1;
+- b.
+  einen der beiden Bewilligungsstatus:
+  - 1. erteilt,
+  - 2. keine Bewilligung;
+- c.[^7] die Kantone, welche die Bewilligung erteilt haben (Bewilligungskantone), mit dem Datum der Erteilung und gegebenenfalls der Befristung der Bewilligung;
+- d. die Grundlage der Bewilligungserteilung nach Artikel 24 oder 49 Absatz 3 PsyG;
+- e. die Praxisadressen, Telefonnummern und E-Mail-Adressen;
+- f. die Sprachkompetenzen nach Artikel 24 Absatz 1 Buchstabe c PsyG;
+- g. die Einschränkungen der Bewilligung und Auflagen nach Artikel 25 PsyG mit Datum und deren Beschreibung;
+- h. die Verweigerung der Bewilligung oder deren Entzug nach Artikel 26 PsyG mit Datum;
+- i. die aufgehobenen Einschränkungen der Bewilligung mit Datum der Aufhebung;
+- j. die Begründung für die Verweigerung oder den Entzug der Berufsausübungsbewilligung;
+- k. die Disziplinarmassnahmen nach Artikel 30 PsyG mit Begründung und Datum.
 
-nössischer und anerkannter ausländischer Weiterbildungstitel in den Fachgebieten
-nach Artikel 8 PsyG die folgenden Daten:
-AS 2016 2603
-1
-SR 935.81
+<sup>3</sup>
 
-1
+Das Psychologieberuferegister enthält zu 90-Tage-Dienstleistungserbringerinnen und -erbringern nach Artikel 23 PsyG:
 
-935.816.3
-a.
+- a. die Daten nach den Absätzen 1 Buchstaben a–f und 2 Buchstabe k;
+- b. die Kantone, in denen sich die betreffende Person gemeldet hat, mit Datum der Meldung;
+- c. nachgeprüfte Weiterbildungstitel mit Ausstellungsdatum, Ort und Land der Erteilung des Weiterbildungstitels sowie Datum der Nachprüfungsbescheinigung durch die PsyKo.
 
-Name und Vornamen, frühere Namen;
+###### Art. 4 BAG
 
-b.
+<sup>1</sup>
 
-Geburtsdatum und Geschlecht;
+Das BAG trägt ins Psychologieberuferegister ein:
 
-Dienstleistungsgewerbe
+- a. zu den Inhaberinnen und Inhabern eidgenössischer Weiterbildungstitel in den Fachgebieten nach Artikel 8 PsyG: die Daten nach Artikel 3 Absatz 1 Buchstaben a–g und j;
+- b.[^8] zu den Inhaberinnen und Inhabern einer Bewilligung zur Ausübung der Psychotherapie in eigener fachlicher Verantwortung: die Angabe, ob besonders schützenswerte Personendaten nach Artikel 6 Absatz 2 vorhanden sind.
 
-c.
+<sup>2</sup> Es legt die besonders schützenswerten Personendaten nach Artikel 6 Absatz 2 in einem vom restlichen Psychologieberuferegister getrennten, sicheren Bereich ab.
 
-Korrespondenzsprache;
+###### Art. 5 Psychologieberufekommission
 
-d.
+Die PsyKo trägt im Psychologieberuferegister ein:[^9]
 
-Nationalitäten;
+- a. zu den Inhaberinnen und Inhabern von anerkannten ausländischen Weiterbildungstiteln: die Daten nach Artikel 3 Absatz 1 Buchstaben a–f und h; und
+- b.[^10] zu den nach Artikel 23 Absatz 1 PsyG gemeldeten Personen: die Daten nach Artikel 3 Absätze 1 Buchstaben a–e und 3 Buchstabe c.
 
-e.
+###### Art. 6 Kantone
 
-Personen-Identifikationsnummer (GLN2);
+<sup>1</sup>
 
-f.
+Die zuständigen kantonalen Behörden tragen ins Psychologieberuferegister ein:
 
-anerkannter Hochschulabschluss in Psychologie mit Land und Datum der
-Ausstellung;
+- a. zu den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung: die Daten nach Artikel 3 Absatz 2 Buchstaben b–h;
+- b.[^11] zu den 90-Tage-Dienstleistungserbringerinnen und -erbringern nach Artikel 23 PsyG: das Datum der Meldung.
 
-g.
+<sup>2</sup>
 
-eidgenössische Weiterbildungstitel mit Ort und Datum der Ausstellung;
+Sie melden dem BAG ohne Verzug folgende besonders schützenswerte Personendaten betreffend in eigener fachlicher Verantwortung tätige Psychotherapeutinnen und -therapeuten:[^12]
 
-h.
-
-anerkannte ausländische Weiterbildungstitel mit Land und Datum der Erteilung des Weiterbildungstitels sowie Datum der Anerkennung durch die Psychologieberufekommission (PsyKo);
-
-i.
-
-Unternehmens-Identifikationsnummer (UID);
-
-j.
-
-Todesdatum.
-
-2 Zu den Inhaberinnen und Inhabern einer Bewilligung zur Ausübung der privatwirt-
-
-schaftlichen Psychotherapie in eigener fachlicher Verantwortung enthält es:
-
-2
-
-2
-
-a.
-
-die Daten nach Absatz 1;
-
-b.
-
-einen der beiden Bewilligungsstatus:
-1. erteilt,
-2. keine Bewilligung;
-
-c.
-
-die Kantone, welche die Bewilligungen erteilt haben (Bewilligungskantone),
-mit Datum der Bewilligungserteilung;
-
-d.
-
-die Grundlage der Bewilligungserteilung nach Artikel 24 oder 49 Absatz 3
-PsyG;
-
-e.
-
-die Praxisadressen, Telefonnummern und E-Mail-Adressen;
-
-f.
-
-die Sprachkompetenzen nach Artikel 24 Absatz 1 Buchstabe c PsyG;
-
-g.
-
-die Einschränkungen der Bewilligung und Auflagen nach Artikel 25 PsyG
-mit Datum und deren Beschreibung;
-
-h.
-
-die Verweigerung der Bewilligung oder deren Entzug nach Artikel 26 PsyG
-mit Datum;
-
-i.
-
-die aufgehobenen Einschränkungen der Bewilligung mit Datum der Aufhebung;
-
-j.
-
-die Begründung für die Verweigerung oder den Entzug der Berufsausübungsbewilligung;
-
-k.
-
-die Disziplinarmassnahmen nach Artikel 30 PsyG mit Begründung und Datum.
-
-GLN steht für Global Location Number
-
-Registerverordnung PsyG
-
-935.816.3
-
-3 Das
-
-Psychologieberuferegister enthält zu 90-Tage-Dienstleistungserbringerinnen
-und -erbringern nach Artikel 23 PsyG:
-a.
-
-die Daten nach den Absätzen 1 Buchstaben a–f und 2 Buchstabe k;
-
-b.
-
-die Kantone, in denen sich die betreffende Person gemeldet hat, mit Datum
-der Meldung;
-
-c.
-
-nachgeprüfte Weiterbildungstitel mit Ausstellungsdatum, Ort und Land der
-Erteilung des Weiterbildungstitels sowie Datum der Nachprüfungsbescheinigung durch die PsyKo.
-
-Art. 4
-
-BAG
-
-1 Das BAG trägt ins Psychologieberuferegister ein:
-
-a.
-
-zu den Inhaberinnen und Inhabern eidgenössischer Weiterbildungstitel in
-den Fachgebieten nach Artikel 8 PsyG: die Daten nach Artikel 3 Absatz 1
-Buchstaben a–g und j;
-
-b.
-
-zu den Inhaberinnen und Inhabern einer Bewilligung zur Ausübung der privatwirtschaftlichen Psychotherapie in eigener fachlicher Verantwortung: die
-Angabe, ob besonders schützenswerte Personendaten nach Artikel 6 Absatz
-2 vorhanden sind.
-
-2 Es legt die besonders schützenswerten Personendaten nach Artikel 6 Absatz 2 in
-einem vom restlichen Psychologieberuferegister getrennten, sicheren Bereich ab.
-
-Art. 5
-
-Psychologieberufekommission
-
-Die PsyKo trägt im Psychologieberuferegister ein:
-a.
-
-zu den Inhaberinnen und Inhabern von anerkannten ausländischen Weiterbildungstiteln: die Daten nach Artikel 3 Absatz 1 Buchstaben a–f und h; und
-
-b.
-
-zu den nach Artikel 23 Absatz 2 PsyG gemeldeten Personen: die Daten nach
-Artikel 3 Absätze 1 Buchstaben a–e und 3 Buchstabe c.
-
-Art. 6
-
-Kantone
-
-1 Die zuständigen kantonalen Behörden tragen ins Psychologieberuferegister ein:
-
-a.
-
-zu den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung: die
-Daten nach Artikel 3 Absatz 2 Buchstaben b–h;
-
-b.
-
-zu den 90-Tage-Dienstleistungserbringerinnen und -erbringern nach Artikel 23 Absatz 2 PsyG: das Datum der Meldung.
-
-2 Sie melden dem BAG ohne Verzug folgende besonders schützenswerte Personen-
-
-daten betreffend privatwirtschaftlich in eigener fachlicher Verantwortung tätige
-Psychotherapeutinnen und -therapeuten:
-a.
-
-die aufgehobenen Einschränkungen der Bewilligung mit Datum der Aufhebung;
-
-3
-
-935.816.3
-b.
-
-Dienstleistungsgewerbe
-
-die Begründung für die Verweigerung oder den Entzug der Berufsausübungsbewilligung mit Datum;
-
-c.
-
-Verwarnungen mit Begründung und Datum;
-
-d.
-
-Verweise mit Begründung und Datum;
-
-e.
-
-die Erteilung von Bussen mit Begründung und Datum sowie die Höhe der
-Busse;
-
-f.
-
-befristete Verbote der privatwirtschaftlichen Berufsausübung in eigener
-fachlicher Verantwortung mit Begründung und Datum von Beginn und Ende;
-
-g.
-
-definitive Verbote der privatwirtschaftlichen Berufsausübung in eigener
-fachlicher Verantwortung mit Begründung und Datum.
-
-Art. 7
-
-Bundesamt für Statistik
+- a. die aufgehobenen Einschränkungen der Bewilligung mit Datum der Aufhebung;
+- b. die Begründung für die Verweigerung oder den Entzug der Berufsausübungsbewilligung mit Datum;
+- c. Verwarnungen mit Begründung und Datum;
+- d. Verweise mit Begründung und Datum;
+- e. die Erteilung von Bussen mit Begründung und Datum sowie die Höhe der Busse;
+- f.[^13] befristete Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Begründung und Datum des Entscheids sowie Beginn und Ende des Verbots;
+- g.[^14] definitive Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Begründung und Datum des Entscheids.
+
+###### Art. 7 Bundesamt für Statistik
 
 Das Bundesamt für Statistik (BFS) trägt zu den im Psychologieberuferegister eingetragenen Personen, die ein eigenes Unternehmen führen, die UID ein.
-Art. 8
 
-Weiterbildungsorganisationen
+###### Art. 8 Weiterbildungsorganisationen
 
 Die Weiterbildungsorganisationen liefern dem BAG die Daten nach Artikel 3 Absatz 1 Buchstaben a–d sowie f und g:
-a.
 
-zu den Inhaberinnen und Inhabern eines als eidgenössisch geltenden Weiterbildungstitels in Psychotherapie nach Artikel 49 Absätze 1 und 2 PsyG;
+- a. zu den Inhaberinnen und Inhabern eines als eidgenössisch geltenden Weiterbildungstitels in Psychotherapie nach Artikel 49 Absätze 1 und 2 PsyG;
+- b. zu den Inhaberinnen und Inhabern eines eidgenössischen Weiterbildungstitels in den Fachgebieten nach Artikel 8 PsyG.
 
-b.
+# 3. Abschnitt: Qualität, Bekanntgabe, Nutzung und Änderung der Daten
 
-zu den Inhaberinnen und Inhabern eines eidgenössischen Weiterbildungstitels in den Fachgebieten nach Artikel 8 PsyG.
+###### Art. 9 Datenqualität
 
-3. Abschnitt: Qualität, Bekanntgabe, Nutzung und Änderung der Daten
-Art. 9
+<sup>1</sup> Das Eidgenössische Departement des Innern kann die Anforderungen an die Qualität und das Format der zu liefernden Daten festlegen.
 
-Datenqualität
+<sup>2</sup> Die Datenlieferantinnen und -lieferanten stellen sicher, dass die Daten im eigenen Zuständigkeitsbereich vorschriftsgemäss bearbeitet werden.
 
-1 Das Eidgenössische Departement des Innern kann die Anforderungen an die Quali-
+<sup>3</sup> Sie stellen insbesondere sicher, dass nur richtige und vollständige Daten ins Psychologieberuferegister eingetragen oder der zuständigen Stelle geliefert oder gemeldet werden.
 
-tät und das Format der zu liefernden Daten festlegen.
-2 Die Datenlieferantinnen und -lieferanten stellen sicher, dass die Daten im eigenen
+###### Art. 10 Bekanntgabe der öffentlich zugänglichen Daten
 
-Zuständigkeitsbereich vorschriftsgemäss bearbeitet werden.
-3 Sie stellen insbesondere sicher, dass nur richtige und vollständige Daten ins Psy-
+<sup>1</sup> Die öffentlich zugänglichen Daten sind über das Internet oder auf Anfrage hin zugänglich.
 
-chologieberuferegister eingetragen oder der zuständigen Stelle geliefert oder gemeldet werden.
-Art. 10
+<sup>2</sup> Die Daten, die nur auf Anfrage hin öffentlich zugänglich sind, sind in Anhang 1 als solche gekennzeichnet.
 
-Bekanntgabe der öffentlich zugänglichen Daten
+###### Art. 11 Zugang über eine Standardschnittstelle
 
-1 Die öffentlich zugänglichen Daten sind über das Internet oder auf Anfrage hin
+<sup>1</sup>
 
-zugänglich.
+Das BAG ermöglicht den folgenden Nutzerinnen und Nutzern den Zugang zu den öffentlich zugänglichen Daten über eine Standardschnittstelle:
 
-4
+- a. den Datenlieferantinnen und -lieferanten;
+- b. öffentlichen und privaten Stellen, die mit der Durchführung von gesetzlichen Aufgaben betraut sind oder eine Aufgabe im öffentlichen Interesse nachweisen können.
 
-Registerverordnung PsyG
+<sup>2</sup> Die Datenlieferantinnen und -lieferanten erhalten über die Standardschnittstelle nur zu denjenigen Daten Zugang, die zur Erfüllung ihrer Aufgaben im Rahmen des PsyG erforderlich sind.
 
-935.816.3
+<sup>3</sup> Öffentliche und private Stellen erhalten über die Standardschnittstelle nur Zugang zu denjenigen Daten, die zur Erfüllung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag gewährt.[^15]
 
-2 Die Daten, die nur auf Anfrage hin öffentlich zugänglich sind, sind in Anhang 1 als
-solche gekennzeichnet.
+<sup>4</sup> Das BAG veröffentlicht im Internet eine Liste der Stellen nach Absatz 1 Buchstabe b, die Zugang über die Standardschnittstelle haben.
 
-Art. 11
+###### Art. 12 Verwendung der Daten zu statistischen Zwecken und zu Forschungszwecken
 
-Zugang über eine Standardschnittstelle
+<sup>1</sup>
 
-1 Das BAG ermöglicht den folgenden Nutzerinnen und Nutzern den Zugang zu den
+Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem Psychologieberuferegister zur Verfügung:
 
-öffentlich zugänglichen Daten über eine Standardschnittstelle:
-a.
+- a. dem BFS jährlich und kostenlos für statistische Zwecke;
+- b. öffentlichen und privaten Stellen in anonymisierter Form zu Forschungszwecken, soweit ein öffentliches Interesse am Forschungsvorhaben nachgewiesen ist und die Daten für das Forschungsvorhaben erforderlich sind.
 
-den Datenlieferantinnen und -lieferanten;
+<sup>2</sup> Es stellt den Stellen nach Absatz 1 Buchstabe b die Daten nur auf schriftlichen Antrag hin zur Verfügung.[^16]
 
-b.
+###### Art. 13 Bekanntgabe besonders schützenswerter Personendaten an kantonale Behörden
 
-öffentlichen und privaten Stellen, die mit der Durchführung von gesetzlichen
-Aufgaben betraut sind oder eine Aufgabe im öffentlichen Interesse nachweisen können.
+<sup>1</sup> Die für die Erteilung von Berufsausübungsbewilligungen zuständigen kantonalen Behörden können elektronisch Auskunft über besonders schützenswerte Personendaten nach Artikel 6 Absatz 2 beantragen.
 
-2 Die Datenlieferantinnen und -lieferanten erhalten über die Standardschnittstelle nur
-zu denjenigen Daten Zugang, die zur Erfüllung ihrer Aufgaben im Rahmen des
-PsyG erforderlich sind.
-3 Die öffentlichen und privaten Stellen erhalten über die Standardschnittstelle nur zu
+<sup>2</sup> Das BAG gibt der kantonalen Behörde die besonders schützenswerten Personendaten nach Artikel 6 Absatz 2 über eine sichere Verbindung bekannt.
 
-denjenigen Daten Zugang, die zur Erfüllung ihrer Aufgaben erforderlich sind. Der
-Zugang wird nur auf schriftlichen Antrag hin und gegen Gebühr gewährt.
-4 Das BAG veröffentlicht im Internet eine Liste der Stellen nach Absatz 1 Buch-
+###### Art. 14 Bekanntgabe besonders schützenswerter Personendaten an die betroffene Person
 
-stabe b, die Zugang über die Standardschnittstelle haben.
-Art. 12
+<sup>1</sup> Jede im Register eingetragene Person kann beim BAG schriftlich oder elektronisch Auskunft über Einträge von besonders schützenswerten Personendaten nach Artikel 6 Absatz 2 zu ihrer Person beantragen.
 
-Verwendung der Daten zu statistischen Zwecken und
-zu Forschungszwecken
+<sup>2</sup> Für die elektronische Auskunft muss sie beim BAG einen Benutzernamen und ein Passwort beantragen.
 
-1 Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem
+<sup>3</sup> Das BAG gibt der betroffenen Person die besonders schützenswerten Personendaten nach Artikel 6 Absatz 2 zu ihrer Person über eine sichere Verbindung bekannt.
 
-Psychologieberuferegister zur Verfügung:
-a.
+###### Art. 15 Änderung von Daten
 
-dem BFS jährlich und kostenlos für statistische Zwecke;
+<sup>1</sup> Das BAG, die PsyKo, die Kantone und das BFS sind verantwortlich für die Änderung der Daten, die sie nach den Artikeln 4, 5 und 6 Absatz 1 sowie Artikel 7 in das Psychologieberuferegister eingetragen haben.
 
-b.
+<sup>2</sup> Die Kantone stellen dem BAG elektronisch Antrag auf Änderung der Daten, die sie nach Artikel 6 Absatz 2 gemeldet haben.
 
-öffentlichen und privaten Stellen in anonymisierter Form zu Forschungszwecken, soweit ein öffentliches Interesse am Forschungsvorhaben nachgewiesen ist und die Daten für das Forschungsvorhaben erforderlich sind.
+<sup>3</sup> Weiterbildungsorganisationen stellen dem BAG elektronisch Antrag auf Änderung der Daten, die sie nach Artikel 8 geliefert haben.
 
-2 Es stellt den Stellen nach Absatz 1 Buchstabe b die Daten nur auf schriftlichen
+<sup>4</sup> Sämtliche Änderungen werden protokolliert.
 
-Antrag hin und gegen Gebühr zur Verfügung.
-Art. 13
+###### Art. 16 Änderungsantrag durch betroffene Personen
 
-Bekanntgabe besonders schützenswerter Personendaten
-an kantonale Behörden
+<sup>1</sup> Die eingetragenen Personen können elektronisch Antrag auf Änderung der sie betreffenden falschen oder fehlenden Angaben stellen.
 
-1 Die für die Erteilung von Berufsausübungsbewilligungen zuständigen kantonalen
+<sup>2</sup> Sie müssen dazu beim BAG einen Benutzernamen und ein Passwort beantragen.
 
-Behörden können elektronisch Auskunft über besonders schützenswerte Personendaten nach Artikel 6 Absatz 2 beantragen.
-2 Das BAG gibt der kantonalen Behörde die besonders schützenswerten Personen-
+###### Art. 17 Löschung und Entfernung von Eintragungen im Psychologieberuferegister
 
-daten nach Artikel 6 Absatz 2 über eine sichere Verbindung bekannt.
+<sup>1</sup> Die Eintragungen im Psychologieberuferegister werden nach Artikel 43 PsyG gelöscht oder entfernt und anonymisiert.
 
-5
+<sup>2</sup> Das BAG trifft die Massnahmen, die notwendig sind, um die fristgerechte Datenlöschung und -entfernung sicherzustellen.
 
-935.816.3
-Art. 14
+# 4. Abschnitt: Kosten und Gebühren
 
-Dienstleistungsgewerbe
+###### Art. 18 Kostenaufteilung
 
-Bekanntgabe besonders schützenswerter Personendaten
-an die betroffene Person
+<sup>1</sup> Das BAG stellt die Programmierung, den Betrieb sowie die Weiterentwicklung des Psychologieberuferegisters sicher.
 
-1 Jede im Register eingetragene Person kann beim BAG schriftlich oder elektronisch
+<sup>2</sup> Es trägt die nicht durch Gebühren gedeckten Kosten.
 
-Auskunft über Einträge von besonders schützenswerten Personendaten nach Artikel 6 Absatz 2 zu ihrer Person beantragen.
-2 Für die elektronische Auskunft muss sie beim BAG einen Benutzernamen und ein
+<sup>3</sup> Die Kosten der Anbindung und der Anpassungen an die Standardschnittstelle nach Artikel 11 gehen zulasten der Nutzerinnen und Nutzer.
 
-Passwort beantragen.
-3 Das BAG gibt der betroffenen Person die besonders schützenswerten Personen-
+###### Art. 19 Gebühren
 
-daten nach Artikel 6 Absatz 2 zu ihrer Person über eine sichere Verbindung bekannt.
-Art. 15
+<sup>1</sup>
 
-Änderung von Daten
+Von Nutzerinnen und Nutzern der Standardschnittstelle nach Artikel 11 Absatz 1 Buchstabe b werden je nach Aufwand folgende Gebühren erhoben:
 
-1 Das BAG, die PsyKo, die Kantone und das BFS sind verantwortlich für die Ände-
+- a.[^17] eine einmalige Gebühr von maximal 2000 Franken: für den Beratungsaufwand, für die Programmierung der Standardschnittstelle, das Zertifikat sowie die Schulung der Nutzerinnen und Nutzer; und
+- b. eine jährliche Gebühr von maximal 5000 Franken: für den Support, die Zertifikatserneuerung, die erweiterte Serverkapazität sowie für die Qualitätssicherung der Daten.
 
-rung der Daten, die sie nach den Artikeln 4, 5 und 6 Absatz 1 sowie Artikel 7 in das
-Psychologieberuferegister eingetragen haben.
-2 Die Kantone stellen dem BAG elektronisch Antrag auf Änderung der Daten, die
+<sup>2</sup> Von der Gebührenpflicht befreit sind Nutzerinnen und Nutzer, die gleichzeitig Datenlieferantinnen und -lieferanten sind.
 
-sie nach Artikel 6 Absatz 2 gemeldet haben.
-3 Weiterbildungsorganisationen stellen dem BAG elektronisch Antrag auf Änderung
+<sup>2bis</sup> Für die Bearbeitung des Antrags und die Erstellung von Verfügungen nach Artikel 11 Absatz 3 wird eine Gebühr nach Aufwand erhoben.[^18]
 
-der Daten, die sie nach Artikel 8 geliefert haben.
-4 Sämtliche Änderungen werden protokolliert.
+<sup>3</sup> Die Gebühren für die Nutzung der Daten nach Artikel 12 Absatz 1 Buchstabe b richten sich nach dem Aufwand, der für die Anonymisierung und Aufbereitung der Daten entsteht.
 
-Art. 16
+<sup>3bis</sup> Wo sich die Gebühr nach Aufwand bemisst, beträgt der Stundenansatz je nach Funktionsstufe der ausführenden Person 90–200 Franken.[^19]
 
-Änderungsantrag durch betroffene Personen
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^20].
 
-1 Die eingetragenen Personen können elektronisch Antrag auf Änderung der sie
+# 5. Abschnitt: Datensicherheit
 
-betreffenden falschen oder fehlenden Angaben stellen.
-2 Sie müssen dazu beim BAG einen Benutzernamen und ein Passwort beantragen.
+###### Art. 20
 
-Art. 17
+Alle am Psychologieberuferegister beteiligten Stellen treffen die organisatorischen und technischen Massnahmen, die nach den datenschutzrechtlichen Bestimmungen erforderlich sind, damit ihre Daten vor Verlust und gegen jegliche unbefugte Bearbeitung und Kenntnisnahme oder gegen Entwendung geschützt sind.
 
-Löschung und Entfernung von Eintragungen
-im Psychologieberuferegister
+# 6. Abschnitt: Schlussbestimmungen
 
-1 Die
+###### Art. 21[^21]
 
-Eintragungen im Psychologieberuferegister werden nach Artikel 43 PsyG
-gelöscht oder entfernt und anonymisiert.
-
-2 Das BAG trifft die Massnahmen, die notwendig sind, um die fristgerechte Datenlöschung und -entfernung sicherzustellen.
-
-4. Abschnitt: Kosten und Gebühren
-Art. 18
-
-Kostenaufteilung
-
-1 Das BAG stellt die Programmierung, den Betrieb sowie die Weiterentwicklung des
-
-Psychologieberuferegisters sicher.
-2 Es trägt die nicht durch Gebühren gedeckten Kosten.
-
-6
-
-Registerverordnung PsyG
-
-935.816.3
-
-3 Die Kosten der Anbindung und der Anpassungen an die Standardschnittstelle nach
-
-Artikel 11 gehen zulasten der Nutzerinnen und Nutzer.
-Art. 19
-
-Gebühren
-
-1 Von Nutzerinnen und Nutzern der Standardschnittstelle nach Artikel 11 Absatz 1
-
-Buchstabe b werden je nach Aufwand folgende Gebühren erhoben:
-a.
-
-eine einmalige Gebühr von maximal 3000 Franken: für die Antragsbearbeitung und den Beratungsaufwand für die Programmierung der Standardschnittstelle, das Zertifikat sowie die Schulung der Nutzerinnen und Nutzer;
-und
-
-b.
-
-eine jährliche Gebühr von maximal 5000 Franken: für den Support, die Zertifikatserneuerung, die erweiterte Serverkapazität sowie für die Qualitätssicherung der Daten.
-
-2 Von der Gebührenpflicht befreit sind Nutzerinnen und Nutzer, die gleichzeitig
-
-Datenlieferantinnen und -lieferanten sind.
-3 Die Gebühren für die Nutzung der Daten nach Artikel 12 Absatz 1 Buchstabe b
-
-richten sich nach dem Aufwand, der für die Anonymisierung und Aufbereitung der
-Daten entsteht.
-4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-
-8. September 20043.
-
-5. Abschnitt: Datensicherheit
-Art. 20
-Alle am Psychologieberuferegister beteiligten Stellen treffen die organisatorischen
-und technischen Massnahmen, die nach den datenschutzrechtlichen Bestimmungen
-erforderlich sind, damit ihre Daten vor Verlust und gegen jegliche unbefugte Bearbeitung und Kenntnisnahme oder gegen Entwendung geschützt sind.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 21
-
-Übergangsbestimmungen
-
-Die Öffentlichkeit erhält spätestens ein Jahr nach Inkrafttreten dieser Verordnung
-Zugang zum Psychologieberuferegister.
-Art. 22
-
-Inkrafttreten
+###### Art. 22 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2016 in Kraft.
 
-3
+Anhang
 
-SR 172.041.1
-
-7
-
-935.816.3
-
-Dienstleistungsgewerbe
-
-Anhang 14
 (Art. 3–8 und 10–17)
 
-Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
-Daten im Psychologieberuferegister
-
-Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
-Öff.
-
-BAG
-
-Kantone
-
-PsyKo
-
-WB-Org
-
-EP
-
-BFS
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-A
-A
-A
-A
-A
-A
-A
-L
-A
-
-L
-L
-L
-L
-L
-L
-L
-L
-C
-
-A
-A
-A
-A
-A
-A
-A
-L
-C
-
-B, E
-B, E
-B, E
-B, E
-B, E
-B, E
-L
-L
-C
-
-E
-E
-E
-E
-E
-E
-E
-E
-
-G
-G
-G
-G
-G
-G
-G
-A
-G
-
-L
-
-A
-
-L
-
-L
-
-B, E
-
-E
-
-G
-
-L
-
-L
-
-L
-
-A
-
-L
-
-E
-
-G
-
-L
-
-A
-
-L
-
-L
-
-B, E
-
-E
-
-G
-
-Personenstammdaten
-Name und Vorname(n)
-frühere Name(n)*
-Geburtsdatum
-Geschlecht
-Korrespondenzsprache*
-Nationalität(en)
-Personen-Identifikationsnr.(GLN)
-Unternehmens-Identifikationsnr. (UID)
-Todesdatum*
-Daten zum Aus- und Weiterbildungsabschluss
-anerkannter inländischer Hochschulabschluss in Psychologie
-mit Datum und Ort der Ausstellung
-anerkannter ausländischer Hochschulabschluss in Psychologie
-mit Datum und Land der Ausstellung
-Eidg. Weiterbildungstitel mit Datum und Ort der Ausstellung
-4
-
-8
-
-Die Berichtigung vom 23. Mai 2018 betrifft nur den französischen Text (AS 2018 2135).
-
-935.816.3
-
-Registerverordnung PsyG
-
-Daten im Psychologieberuferegister
-
-anerkannter ausl. Weiterbildungstitel mit Land und Datum und
-Datum der Anerkennung PsyKo
-
-Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
-Öff.
-
-BAG
-
-Kantone
-
-PsyKo
-
-WB-Org
-
-EP
-
-BFS
-
-L
-
-L
-
-L
-
-A
-
-L
-
-E
-
-G
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-L
-L
-
-L
-L
-
-A
-L
-
-L
-A
-
-L
-L
-
-E
-E
-
-G
-G
-
-L
-
-L
-
-L
-
-A
-
-L
-
-E
-
-G
-
-A, F
-
-C, D, E
-
-Daten zu den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
-Bewilligungsstatus
-Bewilligungskanton(e) und Datum der Bewilligungserteilung
-Grundlage der Bewilligungserteilung
-Praxisadresse, Telefonnummer(n) und E-Mailadresse
-Sprachkompetenzen
-Einschränkungen der Bewilligung
-Auflagen
-Beschreibung von Einschränkungen und Auflagen*
-Entzug der Bewilligung
-Verweigerung der Bewilligung
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-Daten zu den 90-Tage-Dienstleistungserbringerinnen und -erbringerinnen
-Meldungskanton(e) und Datum der Meldung
-nachgeprüfter ausländischer Weiterbildungstitel mit Datum und
-Land der Ausstellung
-Datum der Nachprüfung durch die PsyKo
-Besonders schützenswerte Daten**
-aufgehobene Einschränkungen der Bewilligung mit Datum
-der Aufhebung
-
-9
-
-D, E
-
-935.816.3
-
-Dienstleistungsgewerbe
-
-Daten im Psychologieberuferegister
-
-Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
-Öff.
-
-Begründung für den Entzug der Berufsausübungsbewilligung
-mit Datum
-Begründung für die Verweigerung der Berufsausübungsbewilligung mit Datum
-Angabe, ob Disziplinarmassnahmen vorliegen
-Verwarnung mit Begründung und Datum
-Verweise mit Begründung und Datum
-Erteilung von Bussen mit Datum, Begründung und Bussenhöhe
-Befristete Verbote der Berufsausübung mit Datum von Beginn
-und Ende sowie Begründung
-Definitives Verbot der Berufsausübung mit Datum und Begründung
-
-BAG
-
-Kantone
-
-PsyKo
-
-WB-Org
-
-A, F
-
-C, D, E
-
-D, E
-
-A, F
-
-C, D, E
-
-D, E
-
-A
-A, F
-A, F
-A, F
-A, F
-
-C, D, E
-C, D, E
-C, D, E
-C, D, E
-C, D, E
-
-D, E
-D, E
-D, E
-D, E
-D, E
-
-A, F
-
-C, D, E
-
-D, E
-
-Rechte und Pflichten
-
-Datenlieferantinnen und -lieferanten / Datennutzerinnen und -nutzer
-
-A
-B
-C
-D
-E
-F
-G
-L
-Leer
-
-Daten eintragen, ändern und löschen
-Daten liefern
-Daten melden
-Antrag auf Einsicht stellen
-Änderungsantrag stellen
-Bekanntgabe besonders schützenswerter Daten auf Antrag
-Kostenlose Nutzung der Daten
-Lesen
-Keine Rechte und/oder Pflichten
-
-Öff.
-Öffentlichkeit
-BAG
-Bundesamt für Gesundheit
-Kantone Kantone
-PsyKo Psychologieberufekommission
-WB-Org Weiterbildungsorganisationen
-EP
-Eingetragene Person
-BFS
-Bundesamt für Statistik
-
-*
-**
-
-Nicht im Internet veröffentlicht
-Nicht öffentlich zugängliche Daten
-
-10
-
-EP
-
-BFS
+# Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
+
+| Daten im Psychologieberuferegister |  |  |  | Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  | Öff. | BAG | Kantone | PsyKo | WB-Org | EP | BFS |
+| Personenstammdaten |  |  |  |  |  |  |  |
+| Name und Vorname(n) | L | A | L | A | B, E | E | G |
+| frühere Name(n)* | L | A | L | A | B, E | E | G |
+| Geburtsdatum* | L | A | L | A | B, E | E | G |
+| Jahrgang | L | A | L | A | B, E | E | G |
+| Geschlecht | L | A | L | A | B, E | E | G |
+| Korrespondenzsprache* | L | A | L | A | B, E | E | G |
+| Nationalität(en) | L | A | L | A | B, E | E | G |
+| Personen-Identifikationsnr. (GLN) | L | A | L | A | L | E | G |
+| Unternehmens-Identifikationsnr. (UID) | L | L | L | L | L | E | A |
+| Todesdatum* |  | A | C | C | C |  | G |
+| Daten zum Aus- und Weiterbildungsabschluss |  |  |  |  |  |  |  |
+| anerkannter inländischer Hochschulabschluss in Psychologie mit Datum und Ort der Ausstellung | L | A | L | L | B, E | E | G |
+| anerkannter ausländischer Hochschulabschluss in Psychologie mit Datum und Land der Ausstellung | L | L | L | A | L | E | G |
+| Eidg. Weiterbildungstitel mit Datum und Ort der Ausstellung; Bezeichnung des Weiterbildungsganges und dessen verantwortliche Organisation | L | A | L | L | B, E | E | G |
+| anerkannter ausl. Weiterbildungstitel mit Land und Datum, Bezeichnung des Weiterbildungsganges und dessen verantwortliche Organisation sowie Datum der Anerkennung PsyKo | L | L | L | A | L | E | G |
+| Daten zu den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung |  |  |  |  |  |  |  |
+| Bewilligungsstatus | L | L | A | L | L | E | G |
+| Bewilligungskanton(e) mit Datum der Erteilung und gegebenenfalls der Befristung der Bewilligung | L | L | A | L | L | E | G |
+| Grundlage der Bewilligungserteilung | L | L | A | L | L | E | G |
+| Praxisadresse, Telefonnummer(n) und E-Mail-Adresse | L | L | A | L | L | E | G |
+| Sprachkompetenzen | L | L | A | L | L | E | G |
+| Einschränkungen der Bewilligung | L | L | A | L | L | E | G |
+| Auflagen | L | L | A | L | L | E | G |
+| Beschreibung von Einschränkungen und Auflagen* | L | L | A | L | L | E | G |
+| Entzug der Bewilligung | L | L | A | L | L | E | G |
+| Verweigerung der Bewilligung | L | L | A | L | L | E | G |
+| Daten zu den 90-Tage-Dienstleistungserbringerinnen und -erbringerinnen |  |  |  |  |  |  |  |
+| Meldungskanton(e) und Datum der Meldung | L | L | A | L | L | E | G |
+| nachgeprüfter ausländischer Weiterbildungstitel mit Datum und Land der Ausstellung | L | L | L | A | L | E | G |
+| Datum der Nachprüfung durch die PsyKo | L | L | L | A | L | E | G |
+| Besonders schützenswerte Daten** |  |  |  |  |  |  |  |
+| aufgehobene Einschränkungen der Bewilligung mit Datum der Aufhebung |  | A, F | C, D, E |  |  | D, E |  |
+| Begründung für den Entzug der Berufsausübungsbewilligung mit Datum |  | A, F | C, D, E |  |  | D, E |  |
+| Begründung für die Verweigerung der Berufsausübungsbewilligung mit Datum |  | A, F | C, D, E |  |  | D, E |  |
+| Angabe, ob Disziplinarmassnahmen vorliegen |  | A | C, D, E |  |  | D, E |  |
+| Verwarnung mit Begründung und Datum |  | A, F | C, D, E |  |  | D, E |  |
+| Verweise mit Begründung und Datum |  | A, F | C, D, E |  |  | D, E |  |
+| Erteilung von Bussen mit Datum, Begründung und Bussenhöhe |  | A, F | C, D, E |  |  | D, E |  |
+| Befristete Verbote der Berufsausübung mit Datum von Beginn und Ende sowie Begründung |  | A, F | C, D, E |  |  | D, E |  |
+| Definitives Verbot der Berufsausübung mit Datum und Begründung |  | A, F | C, D, E |  |  | D, E |  |
+
+| Rechte und Pflichten | Datenlieferantinnen und -lieferanten / Datennutzerinnen und -nutzer |
+|---|---|
+| A Daten eintragen, ändern und löschen | Öff. Öffentlichkeit |
+| B Daten liefern | BAG Bundesamt für Gesundheit |
+| C Daten melden | Kantone Kantone |
+| D Antrag auf Einsicht stellen | PsyKo Psychologieberufekommission |
+| E Änderungsantrag stellen | WB-Org Weiterbildungsorganisationen |
+| F Bekanntgabe besonders schützenswerter Daten auf Antrag | EP Eingetragene Person |
+| G Kostenlose Nutzung der Daten | BFS Bundesamt für Statistik |
+| L Lesen | [tab] |
+| Leer Keine Rechte und/oder Pflichten | [tab] |
+| * Nicht im Internet veröffentlicht |  |
+| ** Nicht öffentlich zugängliche Daten |  |
+
+[^1]: SR 935.81
+[^2]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^3]: GLN steht für Global Location Number
+[^4]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^5]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^6]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^7]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^8]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^9]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^10]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^11]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^12]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^13]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^14]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^15]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^16]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^17]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^18]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^19]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 131).
+[^20]: SR 172.041.1
+[^21]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 131).
