@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182468/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2020)
+vom 4. Januar 2011 (Stand 1. Februar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -391,6 +391,7 @@ Vollzugsbeginn
 
 141.41
 Bestimmung
+Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
@@ -411,8 +412,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-102
 2013-016
 2016-055
 2017-008
@@ -424,6 +427,7 @@ nGS-Fundstelle
 2019-089
 
 Erlassdatum
+10.12.2019
 08.10.2013
 17.05.2016
 22.11.2016
@@ -435,6 +439,7 @@ Erlassdatum
 03.12.2019
 
 Vollzugsbeginn
+01.02.2020
 01.11.2013
 01.06.2016
 01.01.2017
@@ -473,15 +478,14 @@ geändert
 Artikeltitel geändert
 geändert
 eingefügt
-Artikeltitel geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
+2015-042
 2015-019
 2015-020
 2016-001
@@ -586,24 +590,23 @@ Art. 5
 
 05.12.2017
 05.12.2017
-05.12.2017
 
-01.01.2018
 01.01.2018
 01.01.2018
 
 Art. 5, Abs. 1, b)
 Art. 5a
-Art. 6
 
-2018-001
 2018-001
 2018-001
 
 5
 
 141.41
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+05.12.2017
+01.01.2018
+Art. 6
 05.12.2017
 05.12.2017
 05.12.2017
@@ -622,11 +625,11 @@ Erlassdatum
 18.06.2019
 18.06.2019
 03.12.2019
+10.12.2019
 07.01.2020
 
 6
 
-Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
@@ -645,9 +648,9 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.01.2020
+01.02.2020
 01.01.2020
 
-Bestimmung
 Art. 6, Abs. 1
 Art. 6a
 Anhang 2
@@ -666,11 +669,14 @@ Anhang 7
 Anhang 3
 Anhang 3
 Anhang 8
+Anhang 6
 Anhang 7
 
 Änderungstyp
+Artikeltitel geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -694,6 +700,7 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
+2018-001
 2018-017
 2018-001
 2018-001
@@ -708,6 +715,7 @@ nGS-Fundstelle
 2019-048
 2019-047
 2019-089
+2019-102
 2020-004
 
 141.41
@@ -5691,9 +5699,23 @@ Leiterin oder Leiter
 des Amtes für
 Wasser und Energie
 und Leiterin oder
-Leiter des Rechtsdienstes des Tiefbauamtes
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
 
-BD.A.297
+BD.A.28.018
+
+Baudepartement
+
+Entscheid über Einsprachen bei Vorhaben an kantonalen Gewässern
+
+Art. 31 des Wasserbaugesetzes in Verbindung mit Art. 2
+Abs. 2 der Wasserbauverordnung
+
+Leiterin oder
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
+
+BD.A.299
 
 Baudepartement
 
@@ -5712,7 +5734,7 @@ Leiter der Abteilung Wasserbau des
 Amtes für Wasser
 und Energie
 
-BD.A.307
+BD.A.309
 
 Baudepartement
 
@@ -5733,9 +5755,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.30.018
-
-Baudepartement
+BD.A.30.0110 Baudepartement
 
 Genehmigung von
 Vereinbarungen
@@ -5757,9 +5777,7 @@ oder Leiter des
 Rechtsdienstes des
 Amtes für Umwelt
 
-BD.A.317
-
-Baudepartement
+BD.A.319
 
 Genehmigung
 des generellen
@@ -5774,7 +5792,34 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.327
+7
+8
+9
+10
+
+Baudepartement
+
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+Eingefügt durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BD.A.3211
 
 Baudepartement
 
@@ -5796,28 +5841,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-7
-8
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.A.339
+BD.A.3311
 
 Baudepartement
 
@@ -5833,7 +5857,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.349
+BD.A.3411
 
 Baudepartement
 
@@ -5851,7 +5875,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3510
+BD.A.3512
 
 Baudepartement
 
@@ -5872,11 +5896,11 @@ Leiterin oder
 Leiter des Amtes
 für Wasser und
 Energie und
-Leiterin oder
-Leiter der Abteilung
+Leiterin oder Leiter
+der Abteilung
 Wasserkraft
 
-BD.A.369
+BD.A.3611
 
 Baudepartement
 
@@ -5891,7 +5915,7 @@ für Wasser und
 nutzung
 Energie
 
-BD.A.379
+BD.A.3711
 
 Baudepartement
 
@@ -5904,7 +5928,7 @@ für Wasser und
 nutzung
 Energie
 
-BD.A.389
+BD.A.3811
 
 Baudepartement
 
@@ -5916,37 +5940,8 @@ Art. 20 Abs. 1 des
 Gesetzes über die
 Gewässernutzung
 
-BD.A.399
-
-Baudepartement
-
-Zustimmung
-zur Übertragung
-einer Verleihung
-
-Art. 23 des Gesetzes Leiterin oder
-über die Gewässer- Leiter des Amtes
-für Wasser und
-nutzung
-Energie
-
-BD.A.409
-
-Baudepartement
-
-Anerkennung von
-ohne Verleihung
-betriebenen
-Nutzungsanlagen
-
-Art. 51 des Gesetzes Leiterin oder
-über die Gewässer- Leiter des Amtes
-für Wasser und
-nutzung
-Energie
-
-9
-10
+11
+12
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
@@ -5971,6 +5966,39 @@ Umschreibung
 
 Grundlage
 
+BD.A.3913
+
+Baudepartement
+
+Zustimmung
+zur Übertragung
+einer Verleihung
+
+Art. 23 des Gesetzes Leiterin oder
+über die Gewässer- Leiter des Amtes
+für Wasser und
+nutzung
+Energie
+
+BD.A.4013
+
+Baudepartement
+
+Anerkennung von
+ohne Verleihung
+betriebenen
+Nutzungsanlagen
+
+Art. 51 des Gesetzes Leiterin oder
+über die Gewässer- Leiter des Amtes
+für Wasser und
+nutzung
+Energie
+
+BD.A.4113
+
+Baudepartement
+
 Ausübung
 der Rechte eines
 Klägers bei
@@ -5993,7 +6021,7 @@ sowie Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.41.0112 Baudepartement
+BD.A.41.0114 Baudepartement
 
 Herausgabe
 amtlicher Akten
@@ -6012,7 +6040,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.01.0113 Amt für Raumentwicklung
+BD.B.01.0115 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen über
@@ -6031,7 +6059,25 @@ Leiterin oder
 Leiter Abteilung
 Ortsplanung
 
-BD.B.01.0213 Amt für Raumentwicklung
+13
+14
+15
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BD.B.01.0216 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen
@@ -6048,29 +6094,7 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BD.A.4111
-
-11
-12
-13
-
-Baudepartement
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-BD.B.01.02.01 Amt für Raum14
+BD.B.01.02.01 Amt für Raum16
 entwicklung
 und Geo­information
 
@@ -6121,7 +6145,7 @@ für Raument­
 wicklung und
 Geoinforma­tion
 
-BD.B.01.0514 Amt für Raum- Vorprüfung
+BD.B.01.0517 Amt für Raum- Vorprüfung
 kommunaler
 ent­wicklung
 Nutzungspläne
@@ -6135,7 +6159,7 @@ Baugesetz
 Kreisplanerin oder
 Kreisplaner
 
-BD.B.01.0614 Amt für Raum- Genehmigung
+BD.B.01.0617 Amt für Raum- Genehmigung
 kommunaler
 entwicklung
 Nutzungspläne
@@ -6152,7 +6176,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0714 Amt für Raumentwicklung
+BD.B.01.0717 Amt für Raumentwicklung
 und Geoinformation
 
 Art. 3 Bst. c der
@@ -6174,16 +6198,18 @@ Nr.
 Amt für Raumentwicklung
 und Geoinformation
 
-BD.B.01.0414 Amt für Raumentwicklung
+BD.B.01.0417 Amt für Raumentwicklung
 und Geoinformation
 
-14
+16
+17
 
 Rekursvernehmlassungen in Rechtsmittelverfahren
 betreffend Genehmigungsverfahren
 von kommunalen
 Nutzungsplänen
 
+Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
@@ -6201,7 +6227,7 @@ Umschreibung
 
 Grundlage
 
-BD.B.01.0815 Amt für Raumentwicklung
+BD.B.01.0818 Amt für Raumentwicklung
 und Geoinformation
 
 Veranlagung und
@@ -6223,7 +6249,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0915 Amt für Raumentwicklung
+BD.B.01.0918 Amt für Raumentwicklung
 und Geoinformation
 
 Zustimmungen zu
@@ -6243,7 +6269,7 @@ Leiterin oder Leiter
 der Abteilung
 Ortsplanung
 
-BD.B.02.0116 …
+BD.B.02.0119 …
 
 …
 
@@ -6251,7 +6277,7 @@ BD.B.02.0116 …
 
 …
 
-BD.B.02.0216 …
+BD.B.02.0219 …
 
 …
 
@@ -6259,7 +6285,7 @@ BD.B.02.0216 …
 
 …
 
-BD.B.02.0316 …
+BD.B.02.0319 …
 
 …
 
@@ -6302,12 +6328,12 @@ Umwelt
 
 Tiefbauamt
 
-BD.B.03.0117 Amt für
+BD.B.03.0120 Amt für
 Umwelt
 
-15
-16
-17
+18
+19
+20
 
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
@@ -6328,7 +6354,7 @@ Umschreibung
 
 Grundlage
 
-BD.B.03.0218 Amt für
+BD.B.03.0221 Amt für
 Umwelt
 
 Stellungnahmen
@@ -6349,25 +6375,26 @@ sowie Leiterin oder
 Leiter der Sektion
 UVP und Planbeurteilung
 
-BD.B.03.0319 Amt für
+BD.B.03.0322 Amt für
 Umwelt
 
 Entscheid über
 Einsprachen
 
-Art. 1 ff. des
-Gesetzes über
-Verfahrenskoordination in Bausachen in Verbindung mit Anhang 1
-Ziff. 1.3 der
-Verordnung über
-Verfahrenskoordination und Fristen
-in Bausachen
+Art. 131 ff. des
+Planungs- und
+Baugesetzes in
+Verbindung mit
+Anhang 2 Ziff. 1.3
+der Verordnung
+zum Planungs- und
+Baugesetz
 
 Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0119 Amt für Wasser
+BD.B.04.0123 Amt für Wasser
 und Energie
 
 Verfügungen sowie
@@ -6386,25 +6413,26 @@ Abteilungsleiterin
 oder
 Abteilungsleiter
 
-BD.B.04.0219 Amt für Wasser
+BD.B.04.0222 Amt für Wasser
 und Energie
 
 Entscheid über
 Einsprachen
 
-Art. 1 ff. des
-Gesetzes über
-Verfahrenskoordination in Bausachen in Verbindung mit Anhang 1
-Ziff. 1.3 der
-Verordnung über
-Verfahrenskoordination und Fristen
-in Bausachen
+Art. 131 ff. des
+Planungs- und
+Baugesetzes in
+Verbindung mit
+Anhang 2 Ziff. 1.3
+der Verordnung
+zum Planungs- und
+Baugesetz
 
 Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0319 Amt für Wasser
+BD.B.04.0323 Amt für Wasser
 und Energie
 
 Abschluss der
@@ -6418,10 +6446,12 @@ der Abteilung
 Rhein und
 Hydrometrie
 
-18
-19
+21
+22
+23
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 
 141.41
@@ -6439,7 +6469,7 @@ Umschreibung
 
 Grundlage
 
-BD.B.04.0420 Amt für Wasser
+BD.B.04.0424 Amt für Wasser
 und Energie
 
 Sondernutzungs­
@@ -6461,7 +6491,7 @@ Leiterin oder
 Leiter der Abteilung
 Wasserbau
 
-BD.B.04.0520 Amt für Wasser
+BD.B.04.0524 Amt für Wasser
 und Energie
 
 Bewilligungen für
@@ -6484,7 +6514,7 @@ Leiterin oder
 Leiter der Abteilung
 Wasserbau
 
-BD.B.04.0621 Amt für Wasser
+BD.B.04.0625 Amt für Wasser
 und Energie
 
 Zustimmungen im
@@ -6499,8 +6529,8 @@ Leiterin oder Leiter
 der Abteilung
 Naturgefahren
 
-20
-21
+24
+25
 
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
