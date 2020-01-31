@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/10159/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/184182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. Januar 2020)
+Vom 14. November 2017 (Stand 1. Februar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
 beschliesst:
 
@@ -53,8 +53,8 @@ Eigenkapital per Jahresende.
 Die Abtragung des Fehlbetrags des Eigenkapitals erfolgt ab dem 1. AFP-Jahr
 und wird als Aufwand in den AFP eingestellt.
 
-1) GS 29.276, SGS 100
-2) GS 2017.063, SGS 310
+1) SGS 100
+2) SGS 310
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -106,8 +106,8 @@ Internes Kontrollsystem (§ 14 FHG)
 1
 Das interne Kontrollsystem umfasst regulatorische, organisatorische und
 technische Massnahmen.
-1) GS 35.0929, SGS 140.31
-2) GS 38.0098, SGS 140.16
+1) SGS 140.31
+2) SGS 140.16
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -125,9 +125,9 @@ und die Überwachung des Kontrollsystems in ihren Zuständigkeitsbereichen.
 § 8
 Aufgaben und Indikatoren (§ 17 Abs. 1 Bst. c FHG)
 1
-Pro Organisationseinheit gemäss § 21 Absätze 2 und 3 FHG sowie pro Fonds
-gemäss Anhang II werden je 2 bis 6 Aufgaben aufgelistet, welche mindestens
-80% der Gesamtausgaben der Organisationseinheit ausmachen.
+Pro Organisationseinheit gemäss § 21 Abs. 2 und 3 FHG sowie pro Fonds
+gemäss Anhang II werden je 2–6 Aufgaben aufgelistet, welche mindestens
+80 % der Gesamtausgaben der Organisationseinheit ausmachen.
 2
 Jeder Aufgabe ist mindestens 1 für die Steuerung der Kosten und Leistungen
 relevanter Indikator zuzuweisen. Dieser bildet die Entwicklung des Umfangs,
@@ -181,7 +181,7 @@ erforderlichen Änderungen der Rechtsgrundlagen samt deren Umsetzungszeitplan vo
 3
 Die übrigen kantonalen Behörden setzen die beschlossenen Vorgaben im
 Rahmen ihres übergeordneten Auftrags um und wirken am Verfahren gemäss
-Absatz 2 mit.
+Abs. 2 mit.
 § 12
 Überweisung (§ 18 Abs. 1 FHG)
 1
@@ -208,7 +208,7 @@ Ausgaben, die sich aus Verträgen jeglicher Art sowie aus Gerichtsurteilen
 ergeben;
 c.
 Ausgaben, für welche die Voraussetzungen einer Kreditüberschreitung
-gemäss § 26 Absatz 1 Buchstaben a und b FHG erfüllt sind;
+gemäss § 26 Abs. 1 Bst. a und b FHG erfüllt sind;
 d.
 weitere Ausgaben, wenn ohne ihre Tätigung gegen den Grundsatz der
 wirtschaftlichen Haushaltsführung oder gegen den Grundsatz von Treu
@@ -233,9 +233,8 @@ Nachtragskredit (§ 25 FHG)
 Der Regierungsrat beantragt dem Landrat die Nachtragskredite jeweils nach
 dem 1. und nach dem 2. Quartal in einer Sammelvorlage.
 2
-Die Vorsteherinnen und Vorsteher der kantonalen Behörden gemäss § 2 Absatz 2 Buchstaben c-h FHG melden der Finanz- und Kirchendirektion die
-Nachtragskreditbegehren mit den Angaben gemäss § 18 innert der von ihr
-angegebenen Frist.
+Die Vorsteherinnen und Vorsteher der kantonalen Behörden gemäss
+§ 2 Abs. 2 Bst. c–h FHG melden der Finanz- und Kirchendirektion die Nachtragskreditbegehren mit den Angaben gemäss § 18 innert der von ihr angegebenen Frist.
 3
 Die Finanz- und Kirchendirektion ist zuständig für den Antrag an den Regierungsrat für die Verabschiedung der Sammelvorlage an den Landrat und unterbreitet ihm alle von den Direktionen und der Landeskanzlei gemeldeten Nachtragskreditbegehren und alle von den kantonalen Behörden gemäss
 § 2 Abs. 2 Bst. e–h FHG gestellten Nachtragskreditanträge. *
@@ -247,7 +246,7 @@ Nachtragskreditanträge (§ 25 FHG)
 1
 Ein Nachtragskreditantrag umfasst mindestens folgende Angaben:
 a.
-sachlich betroffene Dienststelle oder kleinere Organisationseinheit gemäss § 21 Absatz 3 FHG,
+sachlich betroffene Dienststelle oder kleinere Organisationseinheit gemäss § 21 Abs. 3 FHG,
 b.
 Kontierungsobjekt und Kontonummer,
 c.
@@ -292,9 +291,9 @@ Kreditüberschreitungsanträge (§ 26 FHG)
 1
 Ein Kreditüberschreitungsantrag umfasst mindestens folgende Angaben:
 a.
-Begründung gemäss § 26 Absatz 1 FHG,
+Begründung gemäss § 26 Abs. 1 FHG,
 b.
-sachlich betroffene Dienststelle oder kleinere Organisationseinheit gemäss § 21 Absatz 3 FHG,
+sachlich betroffene Dienststelle oder kleinere Organisationseinheit gemäss § 21 Abs. 3 FHG,
 c.
 Kontierungsobjekt und Kontonummer,
 d.
@@ -308,8 +307,8 @@ geprüfte oder bereits vorgenommene Kompensationen,
 h.
 allfällige Veränderung der Leistung.
 2
-Kreditüberschreitungsanträge, die mit der Geringfügigkeit gemäss § 26 Absatz 1 Buchstabe c FHG begründet sind, können bewilligt werden, wenn sie
-weniger als CHF 200‘000 und weniger als 10% des jeweiligen Budgetkredits
+Kreditüberschreitungsanträge, die mit der Geringfügigkeit gemäss
+§ 26 Abs. 1 Bst. c FHG begründet sind, können bewilligt werden, wenn sie weniger als CHF 200‘000.– und weniger als 10 % des jeweiligen Budgetkredits
 betragen.
 § 21
 Kreditübertragung (§ 27 Abs. 2 FHG)
@@ -319,7 +318,7 @@ Die Finanz- und Kirchendirektion ist zuständig für den Antrag an den Regierung
 Die Vorsteherinnen und Vorsteher der kantonalen Behörden gemäss
 § 2 Abs. 2 Bst. c und d FHG melden der Finanz- und Kirchendirektion die Kreditübertragungsbegehren innert der von ihr angegebenen Frist. *
 3
-Kreditübertragungsanträge, die weniger als CHF 50‘000 betragen, werden
+Kreditübertragungsanträge, die weniger als CHF 50‘000.– betragen, werden
 nicht bewilligt. *
 § 21a *
 
@@ -353,8 +352,8 @@ Stellenpläne
 Der Regierungsrat erlässt jährlich einen Stellenplan und legt darin die Personalstellen der Direktionen und der Landeskanzlei in Vollzeitstellenäquivalenten
 fest. Er ergänzt ihn mit den Personalstellen, die vom Landrat beschlossen worden sind.
 2
-Die kantonalen Behörden gemäss § 2 Absatz 2 Buchstaben e-h FHG erlassen für ihren Bereich jährlich einen Stellenplan im Sinne von Absatz 1. Sie
-bringen ihre Stellenpläne dem Regierungsrat zur Kenntnis.
+Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. e–h FHG erlassen für ihren
+Bereich jährlich einen Stellenplan im Sinne von Abs. 1. Sie bringen ihre Stellenpläne dem Regierungsrat zur Kenntnis.
 3
 Die Stellenpläne korrespondieren mit den Budgetkrediten für den Personalaufwand.
 4
@@ -377,7 +376,7 @@ die Kreditüberschreitungsbegehren der sachlich betroffenen Direktionen,
 d.
 verwaltungsinterne Massnahmen zum Finanzhaushalt.
 3
-Der Steuerungsbericht III umfasst die Elemente gemäss Absatz 2 ohne Buchstabe b.
+Der Steuerungsbericht III umfasst die Elemente gemäss Abs. 2 ohne Bst. b.
 4
 Die Steuerungsberichte werden von der Finanz- und Kirchendirektion erstellt.
 Die kantonalen Behörden liefern ihr die Texte und Zahlen in der vorgesehenen
@@ -388,7 +387,9 @@ Regierungsrat.
 § 24
 Jahresbericht (§ 28 FHG)
 1
-Die kantonalen Behörden gemäss § 2 Absatz 2 Buchstaben c-h FHG unterbreiten ihre Angaben für den Jahresbericht des Regierungsrats jeweils bis spätestens Ende Februar der Finanz- und Kirchendirektion.
+Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG unterbreiten ihre
+Angaben für den Jahresbericht des Regierungsrats jeweils bis spätestens
+Ende Februar der Finanz- und Kirchendirektion.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -404,7 +405,10 @@ spätestens Ende April dem Regierungsrat zur Verabschiedung an den Landrat.
 § 25
 Leistungsaufträge (§ 29 FHG)
 1
-Die Leistungsaufträge sowie deren wesentlichen Änderungen sind dem Regierungsrat zur Kenntnis zu bringen.
+Der Regierungsrat regelt die Ausgestaltung der Leistungsaufträge in einem
+Konzept. *
+2
+Die Leistungsaufträge werden jährlich auf ihre Aktualität überprüft und bei Bedarf angepasst. *
 § 26
 Intern zu verrechnende Leistungen (§ 30 FHG)
 1
@@ -419,7 +423,7 @@ auf deren Aktualität und beantragt dem Regierungsrat die notwendigen Anpassunge
 4
 Leistungen, welche nicht im Leistungskatalog festgehalten sind, dürfen nur im
 Einverständnis der zu belastenden Organisationseinheit intern verrechnet werden. Sie müssen vom Leistungsbezüger nachgefragt worden sein und einen
-Mindestwert von CHF 10‘000 pro Jahr erreichen.
+Mindestwert von CHF 10‘000.– pro Jahr erreichen.
 5
 Die zu verrechnenden Leistungen werden nach marktüblichen Konditionen
 bewertet.
@@ -438,14 +442,7 @@ der Leistung besteht;
 b.
 als Abrechnungsbasis für eine Refinanzierung lediglich die Finanzbuchhaltung zulässig ist;
 c. * die Leistung eine Spezialfinanzierung oder einen Fonds betrifft.
-§ 28
 
-Weiterbelastung von IT-Leistungen sowie von Materialbezügen
-bei der Schul- und Büromaterialverwaltung (§ 30 FHG)
-1
-Aufwendungen für Server, Storage und Clients (IT-Arbeitsplätze) für den
-Betrieb bestehender Arbeitsplätze belastet die Finanz- und Kirchendirektion
-der leistungsbeziehenden Dienststelle über die Finanzbuchhaltung weiter. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -454,13 +451,20 @@ GS 2017.064
 
 310.11
 
-2
+§ 28
 
+Weiterbelastung von IT-Leistungen sowie von Materialbezügen
+bei der Schul- und Büromaterialverwaltung (§ 30 FHG)
+1
+Aufwendungen für Server, Storage und Clients (IT-Arbeitsplätze) für den
+Betrieb bestehender Arbeitsplätze belastet die Finanz- und Kirchendirektion
+der leistungsbeziehenden Dienststelle über die Finanzbuchhaltung weiter. *
+2
 Für die Weiterbelastung von IT-Leistungen werden die externen Aufwendungen für Hardware, Software, Wartung und Dienstleistungen Dritter gemäss
 Service Level Agreement zwischen der Zentralen Informatik und der jeweiligen
 Dienststelle berücksichtigt.
 3
-Für die Weiterbelastung von Materialbezügen bei der Schul- und Büromaterialverwaltung gilt Absatz 1 sinngemäss.
+Für die Weiterbelastung von Materialbezügen bei der Schul- und Büromaterialverwaltung gilt Abs. 1 sinngemäss.
 4
 Die Weiterbelastungen erfolgen zu Einkaufspreisen.
 § 29
@@ -491,12 +495,6 @@ Die Finanz- und Kirchendirektion nimmt die Umlagen der Konzerngemeinkosten vor, 
 5
 Die Finanz- und Kirchendirektion bestimmt den kalkulatorischen Zinssatz.
 
-3 Ausgaben
-3.1 Allgemeine Bestimmungen
-§ 31
-Neue und gebundene Ausgaben (§ 34 FHG)
-1
-Umfasst ein Vorhaben neue und gebundene Ausgaben, bedürfen diese getrennter Bewilligungen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -505,8 +503,13 @@ GS 2017.064
 
 310.11
 
+3 Ausgaben
+3.1 Allgemeine Bestimmungen
+§ 31
+Neue und gebundene Ausgaben (§ 34 FHG)
+1
+Umfasst ein Vorhaben neue und gebundene Ausgaben, bedürfen diese getrennter Bewilligungen.
 2
-
 Ist für neue und gebundene Ausgaben dasselbe Organ für die Bewilligung zuständig, erfolgt diese im gleichen Beschluss.
 3
 Sind für die neue und die gebundene Ausgabe verschiedene Organe für die
@@ -547,18 +550,6 @@ Antrag auf Ausgabenbewilligung (§ 38 Abs. 1 und 2 FHG)
 Der Antrag auf eine Ausgabenbewilligung an den Landrat oder an den Regierungsrat enthält:
 a.
 die Rechtsgrundlage der Ausgabe;
-b.
-die rechtliche Qualifikation der Ausgabe (neu oder gebunden);
-c.
-das Profit-Center, das Kontierungsobjekt und die Kontonummer;
-d.
-den massgeblichen Ausgabenbetrag gemäss § 36 FHG;
-e.
-die voraussichtlich jährlich anfallenden Beträge;
-f.
-die Einnahmen, sofern Beiträge Dritter feststehen oder erwartet werden;
-g.
-die Folgekosten;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -567,9 +558,21 @@ GS 2017.064
 
 310.11
 
+b.
+c.
+d.
+e.
+f.
+g.
 h.
 i.
 
+die rechtliche Qualifikation der Ausgabe (neu oder gebunden);
+das Profit-Center, das Kontierungsobjekt und die Kontonummer;
+den massgeblichen Ausgabenbetrag gemäss § 36 FHG;
+die voraussichtlich jährlich anfallenden Beträge;
+die Einnahmen, sofern Beiträge Dritter feststehen oder erwartet werden;
+die Folgekosten;
 die Schätzung der Eigenleistungen;
 die Angabe der Übereinstimmung mit dem Stellenplan oder der Abweichung davon;
 die Angabe der Übereinstimmung mit dem Aufgaben- und Finanzplan
@@ -590,7 +593,7 @@ n.
 Erhöhung der Ausgabenbewilligung (§ 39 Abs. 1 FHG)
 1
 Der Antrag auf Erhöhung einer Ausgabenbewilligung an den Landrat oder an
-den Regierungsrat enthält die Angaben analog zu § 35 Absatz 1 sowie den Erhöhungsbetrag und die Begründung für die Erhöhung.
+den Regierungsrat enthält die Angaben analog zu § 35 Abs. 1 sowie den Erhöhungsbetrag und die Begründung für die Erhöhung.
 § 37
 Teuerungsbedingte Mehrausgaben (§ 39 Abs. 3 FHG)
 1
@@ -610,29 +613,29 @@ Allgemeine Zuständigkeiten der Direktionen und der Landeskanzlei (§ 38 Abs. 3 
 Die Direktionen und die Landeskanzlei sind zuständig für die Bewilligung:
 a.
 von einmaligen, neuen und gebundenen Ausgaben
-bis CHF 300‘000;
-b.
-von einmaligen, neuen und gebundenen Ausgaben für
-hoch- oder tiefbaubezogene Konzepte, Vorstudien,
-Projektierungen oder Realisierungen
-bis CHF 500‘000;
-c.
-von wiederkehrenden, neuen und gebundenen Ausgaben
-bis CHF
-100'000.
-2
-Bei Sammelrechnungen, die aus Beiträgen für einzelne, gleichartige und voneinander unabhängige Verpflichtungen bestehen, richtet sich die Bewilligungszuständigkeit in der Regel nach derjenigen für die einzelne Verpflichtung.
+bis CHF 300‘000.–;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 12
-3
 
 310.11
 
-Vorbehalten bleibt § 42.
+b.
 
+von einmaligen, neuen und gebundenen Ausgaben für
+hoch- oder tiefbaubezogene Konzepte, Vorstudien,
+Projektierungen oder Realisierungen
+bis CHF 500‘000.–;
+c.
+von wiederkehrenden, neuen und gebundenen Ausgaben
+bis CHF
+100'000.–.
+2
+Bei Sammelrechnungen, die aus Beiträgen für einzelne, gleichartige und voneinander unabhängige Verpflichtungen bestehen, richtet sich die Bewilligungszuständigkeit in der Regel nach derjenigen für die einzelne Verpflichtung.
+3
+Vorbehalten bleibt § 42.
 § 39
 
 Besondere Zuständigkeiten der Direktionen und der Landeskanzlei (§ 38 Abs. 3 FHG)
@@ -648,12 +651,14 @@ d.
 für die Beiträge an die Landeskirchen,
 e.
 für den Steueranteil der Landeskirchen,
-f. * aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen,
-g. * an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenen,
 *
-h.
-an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden,
-i. * für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
+f.
+aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen,
+g. * an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenen,
+h. * an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden,
+*
+i.
+für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
 Projekte der Schweizerischen Steuerkonferenz (SSK).
 2
 Die Volkswirtschafts- und Gesundheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben für:
@@ -661,20 +666,15 @@ a.
 die Investitionsbeiträge für Alters- und Pflegeheime,
 b.
 die stationären Aufenthalte in Spitälern und Kliniken,
-c. * den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen,
-d. * die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
-e. * die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus (SGS 842.15).
-3
-Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
-zuständig für die Bewilligung der gebundenen Ausgaben für:
-a.
-die Gebäudeversicherungsprämien,
-b.
-die Beiträge für die Verbundabonnemente,
+*
 c.
-die FABI-Pauschale,
-d. * die Abgeltung der grenzüberschreitenden öV-Kosten,
-
+den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen,
+*
+d.
+die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
+*
+e.
+die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus (SGS 842.15).
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -683,9 +683,20 @@ GS 2017.064
 
 310.11
 
-e. *
+3
 
-die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
+Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
+zuständig für die Bewilligung der gebundenen Ausgaben für:
+a.
+die Gebäudeversicherungsprämien,
+b.
+die Beiträge für die Verbundabonnemente,
+c.
+die FABI-Pauschale,
+*
+d.
+die Abgeltung der grenzüberschreitenden öV-Kosten,
+e. * die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
 Planungsnachteilen gemäss Gesetz über die Abgeltung von Planungsmehrwerten.
 4
 Die Sicherheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für
@@ -721,21 +732,12 @@ Zahlungsanweisung (§ 37 Abs. 1 FHG)
 Folgende Ausgaben gelten durch die Zahlungsanweisung der finanziellen
 Prüferin oder des finanziellen Prüfer als bewilligt:
 a.
-Ausgaben gemäss § 39 nach Massgabe des direktionsinternen Reglements gemäss § 48 Absatz 2 Buchstabe a;
+Ausgaben gemäss § 39 nach Massgabe des direktionsinternen Reglements gemäss § 48 Abs. 2 Bst. a;
 b.
 Personalausgaben;
 c.
 Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
 sowie für alle damit verbundenen Kosten;
-d. * Ausgaben bis CHF 20‘000 pro Geschäftsfall;
-e.
-Ausgaben für Energiekosten;
-f.
-Ausgaben für Steuern, Gebühren und Zinsen;
-g.
-Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten;
-h.
-Ausgaben für das Betriebs- und Verbrauchsmaterial;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -744,13 +746,20 @@ GS 2017.064
 
 310.11
 
-i. *
-j. *
-k. *
+d. *
+e.
+f.
+g.
 
-Ausgaben für Porti;
-Ausgaben für interkantonale Konferenzen;
-Ausgaben für die Bewältigung von Katastrophen, Notlagen oder schweren Mangellagen;
+Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
+Ausgaben für Energiekosten;
+Ausgaben für Steuern, Gebühren und Zinsen;
+Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten;
+h.
+Ausgaben für das Betriebs- und Verbrauchsmaterial;
+i. * Ausgaben für Porti;
+j. * Ausgaben für interkantonale Konferenzen;
+k. * Ausgaben für die Bewältigung von Katastrophen, Notlagen oder schweren Mangellagen;
 l. * Ausgaben für die Bewältigung von akut drohenden oder eingetretenen Ereignissen, die Personen oder Tiere an Leben oder Gesundheit gefährden
 oder die Schäden an der Umwelt bewirken.
 2
@@ -762,7 +771,8 @@ Die Zuständigkeit für die Ausgabenbewilligung für die Realisierung einer
 Hoch- oder Tiefbaute richtet sich nach der Summe der Ausgaben für die Reali sierung und der bewilligten Ausgaben für Konzepte, Vorstudien und Projektierung.
 2
 Erhebliche Änderungen am Projekt gegenüber demjenigen, wofür die Ausgabe bewilligt worden ist, bedürfen im Falle von Mehrkosten der Erhöhung der
-Ausgabenbewilligung des Organs gemäss Absatz 1. Im Falle von Minderkosten dürfen die eingesparten Mittel nicht ausgegeben werden.
+Ausgabenbewilligung des Organs gemäss Abs. 1. Im Falle von Minderkosten
+dürfen die eingesparten Mittel nicht ausgegeben werden.
 § 43
 
 Rahmenausgabenbewilligung für den Unterhalt von Bauwerken
@@ -779,13 +789,6 @@ Vorhabens dem Landrat vorzulegen. *
 …*
 3
 Die Abrechnungen über die vom Regierungsrat bewilligten einmaligen Ausgaben sind ihm innert 1 Jahr seit Abschluss des Vorhabens vorzulegen.
-4
-Keiner Abrechnung bedürfen:
-a.
-bewilligte wiederkehrende Ausgaben,
-b. * bewilligte gebundene Ausgaben,
-c. * Umwandlungen von Finanz- in Verwaltungsvermögen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -794,6 +797,13 @@ GS 2017.064
 
 310.11
 
+4
+
+Keiner Abrechnung bedürfen:
+a.
+bewilligte wiederkehrende Ausgaben,
+b. * bewilligte gebundene Ausgaben,
+c. * Umwandlungen von Finanz- in Verwaltungsvermögen.
 § 45
 Abrechnungen, Inhalt (§ 41 Abs. 2-4 FHG)
 1
@@ -827,9 +837,8 @@ Die Bau- und Umweltschutzdirektion unterbreitet dem Regierungsrat einmal
 jährlich eine Sammelvorlage zuhanden des Landrats über die Abrechnung von
 Ausgaben, die vom Landrat oder vom Volk bewilligt worden sind.
 2
-Die kantonalen Behörden gemäss § 2 Absatz 2 Buchstaben c-h FHG stellen
-der Bau- und Umweltschutzdirektion die Angaben für die Sammelvorlage innert
-der von ihr gesetzten Frist zu.
+Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG stellen der Bauund Umweltschutzdirektion die Angaben für die Sammelvorlage innert der von
+ihr gesetzten Frist zu.
 3
 Sie unterbreiten dem Regierungsrat Sammelabrechnungen über die Ausgaben, die in ihrem Bereich vom Regierungsrat bewilligt worden sind. Die Finanzund Kirchendirektion regelt die zeitliche Koordination.
 § 47
@@ -841,12 +850,6 @@ Vom Landrat und vom Regierungsrat bewilligte wiederkehrende Ausgaben
 sind mindestens alle 4 Jahre zu überprüfen. *
 2
 Über das Ergebnis der Überprüfung ist dem Regierungsrat Bericht zu erstatten. *
-§ 48
-Reglemente (§ 38 Abs. 3 FHG)
-1
-Die Direktionen und die Landeskanzlei regeln ihre internen Zuständigkeiten
-für die Ausgabenbewilligungen je in einem Reglement.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -855,8 +858,12 @@ GS 2017.064
 
 310.11
 
+§ 48
+Reglemente (§ 38 Abs. 3 FHG)
+1
+Die Direktionen und die Landeskanzlei regeln ihre internen Zuständigkeiten
+für die Ausgabenbewilligungen je in einem Reglement.
 2
-
 Sie können darin zudem:
 a.
 regeln, welche ihrer Ausgabenbewilligungen gemäss § 39 in Form der
@@ -879,17 +886,17 @@ Die Wirtschaftlichkeit wird untersucht:
 a.
 anhand einer Gegenüberstellung von Kosten und Nutzen, letzterer, sofern möglich, quantifiziert;
 b.
-bei Investitionsvorhaben über CHF 5 Millionen anhand des Ergebnisses
-einer Nutzwertanalyse;
+bei Investitionsvorhaben über CHF 5 Mio. anhand des Ergebnisses einer
+Nutzwertanalyse;
 c.
 bei Bauinvestitionen anhand einer zweckdienlichen Investitionsrechnung
 unter Einbezug der Lebenszykluskosten;
 d.
-bei Bauinvestitionen über CHF 5 Millionen zusätzlich anhand einer Risikobeurteilung;
+bei Bauinvestitionen über CHF 5 Mio. zusätzlich anhand einer Risikobeurteilung;
 e.
 bei Mietlösungen anhand des Ergebnisses von Vergleichen mit Kaufoder anderen Finanzierungsvarianten.
 4
-Erweist sich die Anwendung eines der Elemente gemäss Absatz 3 als nicht
+Erweist sich die Anwendung eines der Elemente gemäss Abs. 3 als nicht
 sinnvoll, kann darauf verzichtet werden. Der Verzicht ist zu begründen.
 § 50
 
@@ -900,11 +907,6 @@ Bei Anträgen an den Regierungsrat für Bewilligungen von gebundenen Ausgaben ka
 werden.
 2
 Der Verzicht ist zu begründen.
-§ 51
-Vorgehen (§ 8 Abs. 2 FHG)
-1
-Die Wirtschaftlichkeitsrechnung wird von der fachlich zuständigen Dienststelle
-erstellt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -914,8 +916,12 @@ GS 2017.064
 
 310.11
 
+§ 51
+Vorgehen (§ 8 Abs. 2 FHG)
+1
+Die Wirtschaftlichkeitsrechnung wird von der fachlich zuständigen Dienststelle
+erstellt.
 2
-
 Die Prüfung der Wirtschaftlichkeit insbesondere hinsichtlich Varianten hat bereits ab einer möglichst frühen Phase eines Vorhabens zu erfolgen.
 3
 Muss eine Erhöhung der Ausgabenbewilligung beantragt werden, so sind in
@@ -987,7 +993,7 @@ Aktivierungen in das Verwaltungsvermögen erfolgen über Ausgaben und Einnahmen 
 Aktiviert werden:
 a.
 Sachanlagen, die in rechtlichem oder wirtschaftlichem Eigentum des
-Kantons stehen, wenn ihr Wert CHF 300‘000 übersteigt;
+Kantons stehen, wenn ihr Wert CHF 300‘000.– übersteigt;
 b.
 Investitionen, die durch Finanzierungsleasing finanziert werden.
 3
@@ -1005,15 +1011,15 @@ FHG)
 1
 Für die Bewirtschaftung des Vermögens und der Schulden gilt die Verordnung vom 15. Dezember 20151) über Vermögens- und Schuldenbewirtschaftung.
 
-5 Zahlungsverkehr Kanton-Gemeinden (§ 63 Abs. 3 FHG)
+5 Zahlungsverkehr Kanton–Gemeinden (§ 63 Abs. 3 FHG)
 § 60
 Geltungsbereich
 1
-Die §§ 60-64 gelten für den Zahlungsverkehr zwischen dem Kanton und den
+Die §§ 60–64 gelten für den Zahlungsverkehr zwischen dem Kanton und den
 Einwohnergemeinden im Bereich unübertragbarer Aufgaben («allgemeiner
 Zahlungsverkehr»).
 
-1) GS 2015.086, SGS 310.12
+1) SGS 310.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1089,7 +1095,7 @@ c.
 Führung eines Mahnwesens.
 2
 Die Verwaltungseinheit, die die Verfügungen vorbereitet, ist für die Einhaltung
-der Grundsätze gemäss Absatz 1 verantwortlich.
+der Grundsätze gemäss Abs. 1 verantwortlich.
 § 66
 Grundsätze für die Abgabe von Baurechten
 1
@@ -1105,7 +1111,7 @@ bei Vorliegen eines öffentlichen Interesses (z.B. sozialer
 Wohnungsbau)
 100 Jahre.
 2
-Der Baurechtszinsbetrag ist auf der Basis von 80% des marktüblichen Verkehrswertes des unbebauten Landes festzulegen.
+Der Baurechtszinsbetrag ist auf der Basis von 80 % des marktüblichen Verkehrswertes des unbebauten Landes festzulegen.
 3
 Der Baurechtszins richtet sich nach den marktüblichen Bedingungen, er entspricht jedoch mindestens dem Satz für die 1. Hypothek der Basellandschaftlichen Kantonalbank für die entsprechende Nutzung.
 4
@@ -1149,7 +1155,7 @@ GS 2017.064
 d.
 
 Fonds zur Förderung des Wohnungsbaus gemäss Gesetz vom 29. Januar 19905) über die Wohnbau- und Eigentumsförderung;
-Wirtschaftsförderungsfonds gemäss Gesetz vom 19. April 2007 6)zur Förderung der Wirtschaft (Wirtschaftsförderungsgesetz);
+Wirtschaftsförderungsfonds gemäss Gesetz vom 19. April 2007 6) zur Förderung der Wirtschaft (Wirtschaftsförderungsgesetz);
 Fischhegefonds gemäss Fischereigesetz vom 11. Februar 1999 7);
 Tierseuchenkasse gemäss Landwirtschaftsgesetz Basel-Landschaft (LG
 BL) vom 8. Januar 19988);
@@ -1164,12 +1170,12 @@ h.
 
 i.
 
-5) GS 30.393, SGS 842
-6) GS 36.0140, SGS 501
-7) GS 33.0710, SGS 530
-8) GS 33.0073, SGS 510
-9) GS 35.0217, SGS 731.11
-10) GS 38.0134, SGS 548
+5) SGS 842
+6) SGS 501; heute: Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz).
+7) SGS 530
+8) SGS 510
+9) SGS 731.11
+10) SGS 548
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1687,6 +1693,26 @@ Name und Inhalt geändert
 
 GS 2019.071
 
+04.02.2020
+
+01.02.2020
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2020.013
+
+04.02.2020
+
+01.02.2020
+
+§ 25 Abs. 2
+
+eingefügt
+
+GS 2020.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -1825,6 +1851,26 @@ GS 2019.071
 geändert
 
 GS 2018.084
+
+§ 25 Abs. 1
+
+04.02.2020
+
+01.02.2020
+
+geändert
+
+GS 2020.013
+
+§ 25 Abs. 2
+
+04.02.2020
+
+01.02.2020
+
+eingefügt
+
+GS 2020.013
 
 § 27 Abs. 2, lit. c.
 
@@ -2066,6 +2112,23 @@ eingefügt
 
 GS 2018.084
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 41 Abs. 1, lit. l.
 
 18.12.2018
@@ -2085,23 +2148,6 @@ GS 2018.084
 geändert
 
 GS 2018.084
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 44 Abs. 2
 
