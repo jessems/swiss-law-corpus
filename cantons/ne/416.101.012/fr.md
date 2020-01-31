@@ -1,112 +1,105 @@
 ---
 jurisdiction: "NE"
 number: "416.101.012"
-title: "Règlement concernant les décharges temporaires et partielles d'enseignement des professeurs et professeures ordinaires et extraordinaires"
+title: "Règlement concernant les décharges partielles d'enseignement des professeurs et professeures ordinaires"
 lang: "fr"
-version: "2011-09-26"
-source: "https://www.lexfind.ch/tolv/64301/fr"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/184012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12313"
 format: "pdf"
 ---
 
 416.101.012
-26
-septembre
-2011
+20
+janvier
+2020
 
 Règlement
-concernant les décharges temporaires et partielles
-d’enseignement des professeurs et professeures
-ordinaires et extraordinaires
+concernant les décharges partielles d’enseignement des
+professeurs et professeures ordinaires
+
+État au
+1er février 2020
 
 Le rectorat,
-vu l’article 17, alinéa 1, de la loi sur l'Université (LU), du 5 novembre 20021),
+vu l’article 50 de la loi sur l’Université de Neuchâtel (LUNE), du 2 novembre
+20161) ;
+vu l’article 58, alinéa 3 des Statuts de l’Université, du 3 mai 20182) ;
+arrête :
 
-Objet
+Principe
 
-Article premier Des décharges temporaires et partielles d’enseignement
-peuvent être accordées aux professeurs et professeures ordinaires et
-extraordinaires chargés de tâches particulières dans le cadre de l’exercice de
-leurs fonctions.
+Article premier Le rectorat peut accorder une décharge temporaire et
+partielle d’enseignement aux professeurs et professeures ordinaires chargé-es de tâches particulières dans le cadre de l’exercice de leurs fonctions.
 
 Conditions
 
-Art. 2 Ces décharges partielles d’enseignement peuvent notamment être
-accordées aux professeurs et professeures ordinaires et extraordinaires, dans
-les situations suivantes:
-a) réalisation d’un projet scientifique compétitif ou;
-b) préparation ou direction d’un projet de recherche important (par exemple
-NCCR) ou;
-c) responsabilité d’un mandat important de représentation (ONU, Conseil de
-l’Europe, etc.) ou;
-d) la décharge est financée par un organisme externe.
+Art. 2 La décharge peut être accordée notamment dans les situations
+suivantes :
+a) préparation ou direction d’un projet de recherche important (par exemple
+NCCR, ERC) ;
+b) réalisation d’un mandat important de représentation au niveau cantonal,
+fédéral ou international.
 
 Critères
+d’appréciation
 
-Art. 3 Pour se prononcer en faveur ou non d’une décharge, le rectorat tient
-compte:
-a) de l’intérêt de l’institution à la réalisation du projet;
-b) du rayonnement des recherches en cours pour l’institution;
+Art. 3 Le rectorat se prononce sur la décharge en tenant compte :
+a) de l’intérêt de l’institution à la réalisation du projet ou du mandat ;
+b) du rayonnement des recherches en cours pour l’institution ;
 c) de l’importance de l’investissement du professeur ou de la professeure en
-faveur de son Institut, de sa Faculté ou de l’Université.
+faveur de son Institut, de sa Faculté ou de l’Université ;
+d) du financement de la décharge par un tiers.
 
-Durée et ampleur
+Modalités de la
+décharge
 
-Art. 4 1Une décharge d’enseignement est en principe accordée pour un
+Art. 4 1La décharge d’enseignement est accordée en principe pour un
 semestre au minimum.
 2
 
 La durée de la décharge est limitée dans le temps. Son renouvellement fait
 l’objet d’une nouvelle demande.
+Sauf exception, la décharge n’excède pas la moitié de la charge horaire
+hebdomadaire d’enseignement.
 3
 
-En principe, elle n’excède pas la moitié de la charge hebdomadaire
-d’enseignement.
-Demande
+Procédure
 
-Art. 5 La demande est motivée. Elle indique notamment les modalités de
-remplacement prévues et les moyens à disposition pour financer la décharge.
-o
+Art. 5 1La personne sollicitant une décharge adresse au décanat de sa
+faculté une demande motivée, indiquant notamment les modalités de
 
-FO 2011 N 40
-1)
-RSN 416.10
+FO 2020 No 5
+1) RSN 416.100
+2) RSN 416.450
 
 1
 
 416.101.012
-Procédure
-
-Art. 6 1Sauf cas exceptionnel, la demande est adressée au décanat au moins
-six mois avant le début prévu de la décharge, pour préavis.
+remplacement prévues et les moyens à disposition pour financer la décharge,
+en principe six mois avant le début prévu de celle-ci.
 2
 
-La demande est également soumise au Conseil des professeurs pour
-préavis.
+Le décanat soumet la demande au Conseil des professeurs pour préavis puis
+transmet la demande au rectorat avec sa prise de position.
 3
 
-Le rectorat statue sur la demande après qu’il a rencontré la personne
-concernée.
-Dispositions
-transitoires
-
-Art. 7 1Les décharges d’enseignement accordées avant l’entrée en vigueur
-du présent règlement seront traitées selon le présent règlement, en cas de
-demande de renouvellement.
-2
-
-Les décharges d’enseignement accordées avant l’entrée en vigueur du
-présent règlement et qui n’auraient pas été limitées dans le temps seront
-réexaminées au sens du présent règlement. Le rectorat statuera sur leur durée
-maximale.
+Le rectorat statue sur la demande après avoir rencontré la personne
+requérante.
 Entrée en vigueur
 et publication
 
-Art. 8 Le présent règlement entre en vigueur immédiatement.
-Conformément à l’art. 24 al. 1 lettre b RGOU, le Conseil de l’Université s’est
-prononcé favorablement sur le présent règlement, lors de sa séance du 13
-septembre 2011.
-Le présent règlement sera publié dans la Feuille officielle et inséré au recueil
-de la législation neuchâteloise.
+Art. 6 1Le présent règlement entre en vigueur le 1er février 2020 et abroge le
+règlement concernant les décharges temporaires et partielles d’enseignement
+des professeurs et professeures ordinaires et extraordinaires, du 26 septembre
+20113).
+2
+
+Il sera publié dans la Feuille officielle et inséré au recueil de la législation
+neuchâteloise.
+
+3)
 
 2
+
+FO 2011 No 40
