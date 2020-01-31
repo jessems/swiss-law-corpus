@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/129064/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -13,42 +13,42 @@ Bauverfahrensverordnung (BVV)
 
 700.6
 
-Bauverfahrensverordnung (BVV)23
+Bauverfahrensverordnung (BVV)25
 (vom 3. Dezember 1997)1
 Der Regierungsrat beschliesst:
 
 I. Bewilligungspflicht
-§ 1. Keiner baurechtlichen Bewilligung bedürfen in Bauzonen42: Befreiung
+§ 1. Keiner baurechtlichen Bewilligung bedürfen in Bauzonen44: Befreiung
 a. Bauten und Anlagen, deren Gesamthöhe nicht mehr als 2,5 m A. Tatbestände
 beträgt und die eine Bodenfläche von höchstens 6 m2 überlagern;
 sie sind jedoch bewilligungspflichtig in Kernzonen, im Geltungsbereich einer anderen Schutzanordnung oder eines Ortsbild- oder
 Denkmalschutzinventars und im Bereich von Verkehrsbaulinien,
-b.19 Beseitigen von inneren Trennwänden zwischen Wohnräumen oder
+b.21 Beseitigen von inneren Trennwänden zwischen Wohnräumen oder
 Verändern von Öffnungen in solchen Wänden,
-c.19 Baubaracken, Bauinstallationen und Baureklametafeln für eine
+c.21 Baubaracken, Bauinstallationen und Baureklametafeln für eine
 bestimmte Baustelle und für die Dauer der Bauausführung,
 d. Geländeveränderungen, die nicht im Zusammenhang mit anderen
 bewilligungspflichtigen Bauten und Anlagen stehen und weder
 1,0 m Höhe noch 500 m2 Fläche überschreiten,
 e. Mauern und geschlossene Einfriedigungen bis zu einer Höhe von
 0,8 m sowie offene Einfriedigungen,
-f.42 nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer
+f.44 nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer
 Fläche von ½ m2 je Betrieb; solche Anlagen sind jedoch bewilligungspflichtig in Kernzonen und im Geltungsbereich einer anderen Schutzanordnung oder eines Ortsbild- oder Denkmalschutzinventars,
-g.19 nach aussen nicht in Erscheinung tretende Ausrüstungen baurechtlich untergeordneter Bedeutung, wie Lichtanlagen, Bade-,
+g.21 nach aussen nicht in Erscheinung tretende Ausrüstungen baurechtlich untergeordneter Bedeutung, wie Lichtanlagen, Bade-,
 Wasch- und Abortanlagen, Wasser- und Elektrizitätsanschlüsse
 sowie Fallrohre, Schneefänge und untergeordnete Lüftungsaufsätze üblicher Konstruktion,
 h. Werk- und Lagerplätze in Industriezonen, soweit sie nicht mehr
 als 1/5 der vermarkten Grundstücksfläche belegen,
-42
+44
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 1
 
 700.6
-i.22
+i.24
 
-k.40
+k.42
 B. Tragweite
 
 Bauverfahrensverordnung (BVV)
@@ -64,12 +64,12 @@ oder eines Ortsbild- oder Denkmalschutzinventars.
 § 2. 1 Die Befreiung erstreckt sich auf die Pflicht zur Einreichung
 eines Baugesuches sowie zur Aussteckung und zur öffentlichen Bekanntmachung des Bauvorhabens.
 2 Die Befreiung von der Bewilligungspflicht entbindet nicht von
-der Pflicht, die Vorschriften des materiellen Rechts einzuhalten.19
+der Pflicht, die Vorschriften des materiellen Rechts einzuhalten.21
 
-II. Meldepflicht38
+II. Meldepflicht40
 A. Tatbestände
 
-§ 2 a.38 Der Meldepflicht unterliegen:
+§ 2 a.40 Der Meldepflicht unterliegen:
 a. Solaranlagen auf Dächern in Bau- und Landwirtschaftszonen, soweit
 sie nach Art. 32 a der Raumplanungsverordnung vom 28. Juni 2000
 (RPV)10 genügend angepasst sind; solche Anlagen sind jedoch bewilligungspflichtig in Kernzonen, im Geltungsbereich einer anderen Schutzanordnung oder eines Ortsbild- oder überkommunalen
@@ -79,7 +79,7 @@ angepasst sind.
 
 B. Tragweite
 
-§ 2 b.38 1 Meldepflichtige Bauvorhaben müssen nicht ausgesteckt
+§ 2 b.40 1 Meldepflichtige Bauvorhaben müssen nicht ausgesteckt
 und öffentlich bekannt gemacht werden.
 2 Die Meldung entbindet nicht von der Pflicht, die Vorschriften des
 materiellen Rechts einzuhalten.
@@ -87,7 +87,7 @@ materiellen Rechts einzuhalten.
 C. Einzureichende
 Unterlagen
 
-§ 2 c.38 Mit der Meldung sind folgende Unterlagen einzureichen:
+§ 2 c.40 Mit der Meldung sind folgende Unterlagen einzureichen:
 Situationsplan im Massstab 1 : 500 oder 1 : 1000 mit rot eingetragener Solaranlage im selben Massstab,
 Darstellung (Skizze, Plan oder Foto) der Dachaufsicht,
 Darstellung (Skizze, Plan oder Foto) der Giebelfassade,
@@ -107,17 +107,17 @@ Bauverfahrensverordnung (BVV)
 e. Produktbeschrieb des Herstellers der Solaranlage und Abbildungen der zum Einsatz kommenden Module und Anlagenteile,
 f. Orientierungsplan gemäss Brandschutzmerkblatt «Solaranlagen»
 der Vereinigung Kantonaler Feuerversicherungen.
-§ 2 d.38 1 Die Meldung ist zu datieren, von der Bauherrschaft und D. Form und
+§ 2 d.40 1 Die Meldung ist zu datieren, von der Bauherrschaft und D. Form und
 den für das Projekt Verantwortlichen zu unterzeichnen und spätestens Frist
 30 Tage vor Baubeginn bei der örtlichen Baubehörde mit den Unterlagen einzureichen.
 2 Das Projekt darf ausgeführt werden, wenn die örtliche Baubehörde
 nicht innert 30 Tagen nach Eingang der Meldung schriftlich mitteilt,
 dass ein Bewilligungsverfahren durchgeführt werden muss.
 
-III.41 Baugesuch
+III.43 Baugesuch
 § 3. 1 Mit dem Baugesuch sind in der Regel folgende Pläne ein- Gesuchsunterlagen
 zureichen:
-34
+36
 a. Situationsplan in Form eines aktuellen Katasterplans gemäss amt- A. Pläne
 licher Vermessung oder eines anderen Plans gleichen Inhalts und I. Art und Inhalt
 gleicher Darstellung. Der Situationsplan gibt Aufschluss über die
@@ -130,7 +130,7 @@ massgeblichen Daten und den Darstellungsnormen der amtlichen
 Vermessung ist durch die Nachführungsstelle der amtlichen Vermessung bestätigen zu lassen. Eine Beglaubigung im Sinne von
 Art. 37 Abs. 1 der Verordnung über die amtliche Vermessung
 vom 18. November 19929 ist nicht erforderlich.
-b.43 Grundrisse aller Geschosse sowie die baurechtlich wesentlichen
+b.45 Grundrisse aller Geschosse sowie die baurechtlich wesentlichen
 Schnitte im Massstab 1: 100 mit auf die Meereshöhe bezogenen
 Höhenkoten, wobei eingetragen sein müssen:
 – die Mauern und Wände samt Öffnungen und Türen,
@@ -139,7 +139,7 @@ Höhenkoten, wobei eingetragen sein müssen:
 – die Dachaufbauten und Dacheinschnitte,
 – die Treppen- und Gangbreiten,
 – die Boden- und Fensterflächen sowie die lichten Höhen,
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 3
 
@@ -153,9 +153,9 @@ Bauverfahrensverordnung (BVV)
 die Nutzweise und die Zweckbestimmung der Räume,
 die Ausrüstungen, wie Heiz- und Feuereinrichtungen, sanitäre
 Einrichtungen, Beförderungsanlagen, Klima- und Ventilationsanlagen sowie Feuerschutzeinrichtungen, soweit sie baurechtlich von Bedeutung sind,
-c.43 Fassadenzeichnungen im Massstab 1: 100 mit Angaben des massgebenden und gestalteten Terrains, allfälliger Niveaulinien sowie
+c.45 Fassadenzeichnungen im Massstab 1: 100 mit Angaben des massgebenden und gestalteten Terrains, allfälliger Niveaulinien sowie
 der auf die Meereshöhe bezogenen Höhenkoten,
-d.43 Umgebungsplan im Massstab 1: 200 oder 1: 100 mit Angaben über
+d.45 Umgebungsplan im Massstab 1: 200 oder 1: 100 mit Angaben über
 die Höhen des massgebenden und gestalteten Terrains sowie die
 Gestaltung und Nutzweise des Umschwunges, soweit diese nicht
 aus einem anderen Plan genau ersichtlich sind.
@@ -164,7 +164,7 @@ Bauvorhabens nötigen Angaben enthalten.
 II. Gestaltung
 
 § 4. 1 Im Situationsplan nach § 3 Abs. 1 lit. a sind bleibende Bauten und Anlagen schwarz, Neu- und Umbauten rot, abzubrechende
-Teile gelb darzustellen.28
+Teile gelb darzustellen.30
 2 In den Grundrissen, Schnitten und Fassadenzeichnungen sind
 Neubauten schwarz darzustellen. Bei Umbauten sind bleibende Bauteile schwarz, neue rot und abzubrechende gelb wiederzugeben.
 3 Bei Zweckänderungen ist in den Grundrissen die neue Zweckbestimmung rot und die ursprüngliche gelb zu unterstreichen.
@@ -183,27 +183,24 @@ oder eine allfällige andere Beschränkung, nötigenfalls mit planlicher Erläut
 c. Angaben über die äusseren Materialien und Farben,
 d. Plan über die Liegenschaftenentwässerung,
 e. Berechnung der erforderlichen und zulässigen Fahrzeugabstellplätze,
-
+f.
+Nachweis der Energiebedarfsdeckung (§ 10 a EnG8),
+g. Lärmgutachten,
+h. Emissionserklärung sowie Pläne und Angaben über Abluftanlagen,
 4
 
 Bauverfahrensverordnung (BVV)
 
-f.
-g.
-h.
 i.
 j.
 k.
 l.
 m.
 
-n.24
+n.26
 
 700.6
 
-Nachweis der Energiebedarfsdeckung (§ 10 a EnG8),
-Lärmgutachten,
-Emissionserklärung sowie Pläne und Angaben über Abluftanlagen,
 allfällige weitere nach Spezialgesetzen erforderliche Unterlagen,
 Umweltverträglichkeitsbericht,
 Begründung für allfällige Ausnahmegesuche,
@@ -212,74 +209,75 @@ schriftlicher Nachweis der Berechtigung zur Einreichung des Baugesuches, wenn di
 nicht alleinverfügungsberechtigt sind,
 aktuelle Fotos des Zustands des Baugrundstücks, der unmittelbaren Umgebung des Bauvorhabens und von bestehenden Bauten und Anlagen.
 
-§ 6. Das Baugesuch sowie sämtliche Unterlagen sind zu datieren, C. Form und
-von den Gesuchstellenden oder ihren Bevollmächtigten sowie den für Anzahl
-das Projekt Verantwortlichen zu unterzeichnen und für die örtliche
-Baubehörde mindestens dreifach einzureichen. Für jede weitere Stelle,
-die eine Beurteilung vorzunehmen hat, ist eine zusätzliche Ausfertigung der benötigten Unterlagen beizufügen.
+§ 6.50 1 Das Baugesuch und die Gesuchsunterlagen können über C. Einreichung
+die elektronische Plattform für Baugesuche eingereicht werden.
+I. elektronisch
+2 Folgende Unterlagen sind zweifach in Papierform bei der örtlichen
+Baubehörde einzureichen:
+a. die datierte und von den Gesuchstellenden oder ihren Bevollmächtigten sowie den für das Projekt Verantwortlichen unterzeichnete
+Eingabequittung,
+b. das Baugesuch,
+c. sämtliche Gesuchsunterlagen.
+3 Massgebend sind die Papierdokumente.
+§ 6 a.49 1 Wird auf die elektronische Einreichung verzichtet, sind II. in Papierform
+das Baugesuch und die Gesuchsunterlagen zu datieren sowie von den
+Gesuchstellenden oder deren Bevollmächtigten und den für das Projekt
+Verantwortlichen zu unterzeichnen.
+2 Das Baugesuch und die Gesuchsunterlagen sind in vierfacher Ausfertigung bei der örtlichen Baubehörde einzureichen. Es ist ausschliesslich das Baugesuchsformular des Kantons Zürich zu verwenden.
 
-IV.41 Zuständigkeiten und Koordination
+IV.43 Zuständigkeiten und Koordination
 § 7. 1 Die im Anhang zu dieser Verordnung genannten Vorhaben Ergänzungen
 bedürfen neben oder anstelle der baurechtlichen Bewilligung der ört- zur Grundlichen Baubehörde (§ 318 PBG2) der Beurteilung (Bewilligung, Kon- ordnung
 zession oder Genehmigung) anderer, namentlich kantonaler Stellen.
 2 Die besonderen Bestimmungen des Wasser- und Strassenrechts
-über das Verfahren und die Zuständigkeiten bleiben vorbehalten.24
-§ 8. 1 Die für die Koordination verantwortliche Stelle sorgt bei Vor- Koordinationshaben, die durch mehrere Stellen zu prüfen sind, für die ausreichende pflicht
-formelle und materielle Koordination der Beurteilungen, für widerspruchsfreie Entscheide und für einheitliche Rechtsmittelbelehrungen.25
-2 Nicht der Koordinationspflicht unterliegen die im Anhang bezeichneten Beurteilungen, die für die Zulässigkeit des Vorhabens an sich
-nicht erheblich sind. Solche Nebenbewilligungen können ergänzenden
-Verfahren vorbehalten werden.19
+über das Verfahren und die Zuständigkeiten bleiben vorbehalten.26
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 5
 
 700.6
-Verantwortliche Behörden
 
 Bauverfahrensverordnung (BVV)
 
+Koordinationspflicht
+
+§ 8. 1 Die für die Koordination verantwortliche Stelle sorgt bei Vorhaben, die durch mehrere Stellen zu prüfen sind, für die ausreichende
+formelle und materielle Koordination der Beurteilungen, für widerspruchsfreie Entscheide und für einheitliche Rechtsmittelbelehrungen.27
+2 Nicht der Koordinationspflicht unterliegen die im Anhang bezeichneten Beurteilungen, die für die Zulässigkeit des Vorhabens an sich
+nicht erheblich sind. Solche Nebenbewilligungen können ergänzenden
+Verfahren vorbehalten werden.21
+
+Verantwortliche Behörden
+
 § 9. 1 Die für die Koordination verantwortliche Stelle ist
-im Regelfall die örtliche Baubehörde,
-bei Vorhaben, die einer Umweltverträglichkeitsprüfung bedürfen, die im massgeblichen Verfahren zuständige Behörde,
-c.19 bei Vorhaben, die keine Bewilligung der örtlichen Baubehörde
+a. im Regelfall die örtliche Baubehörde,
+b. bei Vorhaben, die einer Umweltverträglichkeitsprüfung bedürfen, die im massgeblichen Verfahren zuständige Behörde,
+c.21 bei Vorhaben, die keine Bewilligung der örtlichen Baubehörde
 benötigen, die kantonale Leitstelle.
 2 Muss ein Vorhaben durch mehrere kantonale Stellen beurteilt
-werden, sorgt die kantonale Leitstelle für die Koordination der kantonalen Verfahren und Entscheide.25
-a.
-b.
-
-Einreichung
-der Baugesuche
-
-§ 10.25 Gesuche für Vorhaben, die einer baurechtlichen Bewilligung der örtlichen Baubehörde bedürfen, sind bei dieser einzureichen.
-Die übrigen Gesuche sind bei der kantonalen Leitstelle einzureichen.
+werden, sorgt die kantonale Leitstelle für die Koordination der kantonalen Verfahren und Entscheide.27
+§ 10.51
 
 Vorprüfung im
 Allgemeinen
 
 § 11. 1 Das örtliche Bauamt prüft unverzüglich nach Eingang eines
 Baugesuches summarisch, ob die Unterlagen den Anforderungen entsprechen. Es weist offensichtlich mangelhafte Gesuche zurück. Diese
-werden nicht an andere Stellen weitergeleitet, und die Vorprüfungsfrist gemäss § 313 PBG2 beginnt nicht zu laufen.25
-2 Das örtliche Bauamt stellt gleichzeitig fest, ob und welche Beurteilungen kantonaler Stellen erforderlich sind, nimmt zum Bauvorhaben Stellung und leitet das Gesuch mit den Unterlagen in der
-nötigen Anzahl sofort an die kantonale Leitstelle weiter.25
+werden nicht an andere Stellen weitergeleitet, und die Vorprüfungsfrist gemäss § 313 PBG2 beginnt nicht zu laufen.27
+2 Das örtliche Bauamt stellt gleichzeitig fest, ob und welche Beurteilungen kantonaler Stellen erforderlich sind, nimmt zum Bauvorhaben
+Stellung und leitet das Gesuch mit den Gesuchsunterlagen unverzüglich
+an die kantonale Leitstelle weiter. Es verweist auf die massgebenden
+Ziffern gemäss Anhang dieser Verordnung. Elektronisch eingereichte
+Baugesuche leitet es elektronisch weiter.50
 3 Das örtliche Bauamt und die kantonalen Stellen prüfen, ob die
 Unterlagen für den Entscheid ausreichen. Falls weitere Unterlagen erforderlich sind, teilen die kantonalen Stellen dies unter Orientierung
 der kantonalen Leitstelle dem örtlichen Bauamt so rechtzeitig mit, dass
 dieses die Gesuchstellenden innert der Frist von drei Wochen seit der
 Einreichung des Gesuches gesamthaft zu den nötigen Ergänzungen
-auffordern kann. Die nachträglich eingereichten Unterlagen unterliegen erneut der Vorprüfung.19
+auffordern kann. Die nachträglich eingereichten Unterlagen unterliegen erneut der Vorprüfung.21
 4 Die Behandlungsfrist gemäss § 319 PBG2 beginnt mit dem Abschluss der Vorprüfung durch sämtliche Stellen, spätestens mit Ablauf
-der Vorprüfungsfrist von drei Wochen.19
-5 Ausnahmsweise können ergänzende Unterlagen nachträglich verlangt werden, wenn dies für die Beurteilung des Vorhabens erforderlich und mit den Anforderungen an die öffentliche Auflage (§ 314
-PBG2) vereinbar ist.
-
-Koordination
-und Eröffnung
-der Entscheide
-
-§ 12. 1 Die Leitstelle führt die der Koordination unterliegenden
-Entscheide aller kantonaler Stellen in der Regel in einer einzigen Verfügung zusammen.25
+der Vorprüfungsfrist von drei Wochen.21
 
 6
 
@@ -287,37 +285,37 @@ Bauverfahrensverordnung (BVV)
 
 700.6
 
-2 Die kantonalen Entscheide werden der örtlichen Baubehörde
-überwiesen, welche sie zusammen mit ihrem eigenen Beschluss eröffnet. Ist keine Bewilligung der örtlichen Baubehörde nötig, erfolgt die
-Eröffnung durch die kantonale Leitstelle.25
-3 Stellt das örtliche Bauamt oder eines der beantragenden kantonalen Ämter fest, dass dem Vorhaben klare Hindernisse entgegenstehen,
-die sich nicht mit Auflagen oder Bedingungen beheben lassen, teilt es
-dies unter Orientierung der weiteren Stellen unverzüglich den Gesuchstellenden mit. Ziehen diese das Gesuch nicht zurück oder bestehen
-sie nicht auf einer vollständigen Behandlung, wird einstweilen nur der
-ablehnende Einzelentscheid eröffnet. Die weiteren Stellen sistieren
-das Verfahren, bis die Gesuchstellenden die Wiederaufnahme verlangen oder das Gesuch zurückziehen.
+5 Ausnahmsweise können ergänzende Unterlagen nachträglich verlangt werden, wenn dies für die Beurteilung des Vorhabens erforderlich und mit den Anforderungen an die öffentliche Auflage (§ 314
+PBG2) vereinbar ist.
 
-V.41 Anzeigeverfahren
+§ 12.50 1 Die Leitstelle führt die der Koordination unterliegenden Koordination
+Entscheide aller kantonaler Stellen in der Regel in einer einzigen Ver- und Eröffnung
+der Entscheide
+fügung zusammen.27
+1. Grundsatz
+2 Die kantonalen Entscheide werden der örtlichen Baubehörde überwiesen, die sie zusammen mit ihrem eigenen Beschluss eröffnet.
+3 Die Eröffnung der baurechtlichen Entscheide erfolgt durch postalische Zustellung.
+§ 12 a.49 1 Stellt das örtliche Bauamt oder ein kantonales Amt, das 2. Eröffnung
+eine Beurteilung vornehmen muss, klare Hindernisse fest, die dem Vor- eines Einzelhaben entgegenstehen und sich nicht mit Nebenbestimmungen beheben entscheids
+lassen, teilt es dies den Gesuchstellenden unverzüglich mit. Es informiert die weiteren Stellen.
+2 Das örtliche Bauamt eröffnet vorab den ablehnenden Einzelentscheid, wenn die Gesuchstellenden
+a. das Gesuch nicht zurückziehen,
+b. keine vollständige Behandlung verlangen.
+3 Die weiteren Stellen sistieren das Verfahren, bis die Gesuchstellenden die Wiederaufnahme verlangen oder das Gesuch zurückziehen.
+
+V.43 Anzeigeverfahren
 § 13. 1 Für Bauvorhaben von untergeordneter Bedeutung, durch Grundsatz
 welche keine zum Rekurs berechtigenden Interessen Dritter berührt
-werden, wird anstelle des ordentlichen Verfahrens das Anzeigeverfahren angewendet.19
-2 Beim Anzeigeverfahren entfallen die Aussteckung und die öffentliche Bekanntmachung. Die Behandlungsfrist beträgt 30 Tage. Das Bauvorhaben gilt als bewilligt, wenn keine der zuständigen Behörden innert
-dieser Frist eine andere Anordnung trifft.19
+werden, wird anstelle des ordentlichen Verfahrens das Anzeigeverfahren angewendet.21
+2 Beim Anzeigeverfahren entfallen die Aussteckung und die öffentliche Bekanntmachung. Die Behandlungsfrist beträgt 30 Tage.50
 3 Die Gesuchstellenden können anstelle des Anzeigeverfahrens die
 Durchführung des ordentlichen Verfahrens verlangen.
 § 14. Das Anzeigeverfahren findet namentlich Anwendung auf: Voraussetzungen
 a. Vordächer,
-1. Untergeordb.43 Balkone, Nischen, rückspringende und vorspringende Gebäude- nete Bedeutung
+1. Untergeordb.45 Balkone, Nischen, rückspringende und vorspringende Gebäude- nete Bedeutung
 teile,
-c. Dachkamine und andere kleinere technisch bedingte Dachaufbauten,
-d. Dachflächenfenster, Dachaufbauten, wie Lukarnen, Gauben und
-dergleichen, sowie Dacheinschnitte, sofern sie zusammen mit den
-bereits bestehenden nicht mehr als 1/20 der betreffenden Dachfläche beanspruchen; ausgenommen sind Vorhaben in Kernzonen
-und Quartiererhaltungszonen,
-e. unwesentliche Verkleinerungen des Gebäudegrundrisses und des
-Baukubus,
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 7
 
@@ -325,8 +323,16 @@ Baukubus,
 
 Bauverfahrensverordnung (BVV)
 
-f.
+c.
 
+Dachkamine und andere kleinere technisch bedingte Dachaufbauten,
+d. Dachflächenfenster, Dachaufbauten, wie Lukarnen, Gauben und
+dergleichen, sowie Dacheinschnitte, sofern sie zusammen mit den
+bereits bestehenden nicht mehr als 1/20 der betreffenden Dachfläche beanspruchen; ausgenommen sind Vorhaben in Kernzonen
+und Quartiererhaltungszonen,
+e. unwesentliche Verkleinerungen des Gebäudegrundrisses und des
+Baukubus,
+f.
 die Veränderung einzelner Fassadenöffnungen, insbesondere von
 Türen und Fenstern,
 g. das Verschieben oder Einziehen innerer Trennwände,
@@ -336,29 +342,35 @@ Einrichtung und Umbau von Heizungen sowie Öltanks für das
 bediente Gebäude,
 j.
 Empfangsantennen, soweit bewilligungspflichtig (§ 1 lit. i),
-k.39 Solaranlagen in Bauzonen gemäss § 48 Abs. 2 lit. b–f PBG2, soweit
+k.41 Solaranlagen in Bauzonen gemäss § 48 Abs. 2 lit. b–f PBG2, soweit
 nicht meldepflichtig (§ 2 a),
 l.
 offene, nicht gewerbliche Schwimmbäder,
-m.42 Gartenhäuser und Schöpfe gemäss § 18 Abs. 1 der Verordnung
+m.44 Gartenhäuser und Schöpfe gemäss § 18 Abs. 1 der Verordnung
 über die Verschärfung oder die Milderung von Bauvorschriften
 für besondere Bauten und Anlagen vom 26. August 19815, soweit
 bewilligungspflichtig (§ 1 lit. a),
 n. Reklameeinrichtungen, soweit bewilligungspflichtig (§ 1 lit. f), ausser in Kernzonen,
-43
-o. Mauern und geschlossene Einfriedigungen von nicht mehr als
+o.45 Mauern und geschlossene Einfriedigungen von nicht mehr als
 1,5 m Höhe ab massgebendem Terrain,
 p. die Unterteilung von Grundstücken gemäss § 309 lit. e PBG2.
 2. Interessen
 Dritter
 
-§ 15.19 1 Das örtliche Bauamt beurteilt, ob keine zum Rekurs
+§ 15.21 1 Das örtliche Bauamt beurteilt, ob keine zum Rekurs
 berechtigenden Interessen Dritter berührt werden und daher auf die
 Aussteckung und die öffentliche Bekanntmachung verzichtet werden
 kann.
 2 Das Anzeigeverfahren wird gleichwohl durchgeführt, sofern die
 Gesuchstellenden das Einverständnis der offensichtlich zum Rekurs
 berechtigten Dritten schriftlich nachweisen.
+
+8
+
+Bauverfahrensverordnung (BVV)
+
+700.6
+
 3 In Zweifelsfällen wird das Vorhaben öffentlich bekannt gemacht,
 sobald die aufzulegenden Unterlagen vollständig sind. Werden innert
 der Auflagefrist Zustellbegehren gemäss § 315 PBG2 gestellt, findet
@@ -367,46 +379,31 @@ Bauamt die Gesuchstellenden und die kantonale Leitstelle entweder
 über die Zustellbegehren oder über die Behandlung des Vorhabens im
 Anzeigeverfahren. Die Behandlungsfrist von 30 Tagen beginnt in diesem Fall am dritten Tag nach Ablauf der Auflagefrist.
 
-Unterlagen
+§ 16. 1 Die Unterlagen gemäss §§ 3 und 5 sind soweit einzurei- Unterlagen
 und Vorprüfung
-
-§ 16. 1 Die Unterlagen gemäss §§ 3 und 5 sind soweit einzureichen, als sie zur Beurteilung des Vorhabens erforderlich sind.
+chen, als sie zur Beurteilung des Vorhabens erforderlich sind.
 2 Auf die Vorprüfung ist § 11 Abs. 1 und 2 sinngemäss anzuwenden.
-
-8
-
-Bauverfahrensverordnung (BVV)
-
-700.6
-
 § 17. 1 Wird der Entscheid von der örtlichen Baubehörde nicht Eingangssofort getroffen oder ist sie nicht allein zuständig, bestätigt sie den Ein- bestätigung
 gang des Gesuches, sobald die Unterlagen vollständig sind.
 2 Mit der Eingangsbestätigung wird den Gesuchstellenden und den
 weiteren Stellen das Datum bekannt gegeben, an welchem die Behandlungsfrist von 30 Tagen endet.
-§ 18. 1 Die zum Entscheid zuständigen Stellen können das An- Abschluss
+§ 18.50 1 Die zum Entscheid zuständigen Stellen können das An- Abschluss
 des Anzeigezeigeverfahren abschliessen mit
 verfahrens
 a. der schriftlichen Mitteilung, dass dem Vorhaben in ihrem Zuständigkeitsbereich nichts entgegenstehe,
-b. einer gleichlautenden Verfügung, in der Bedingungen und Auflagen sowie Behandlungsgebühren festgesetzt werden,
+b. einer gleichlautenden Verfügung, in der Nebenbestimmungen sowie Behandlungsgebühren festgesetzt werden,
 c. der Verfügung, dass die Voraussetzungen für das Anzeigeverfahren nicht erfüllt seien und das Baugesuch aus diesem Grunde in das
 ordentliche Verfahren verwiesen werde,
 d. der Verfügung, dass die Bewilligung verweigert wird.
 2 Auf die Koordination und die Eröffnung der Entscheide ist § 12
 Abs. 1 und 2 sinngemäss anwendbar.
-3 Erlässt keine der zuständigen Stellen innert der Behandlungsfrist
-von 30 Tagen eine Verfügung, darf das angezeigte Vorhaben ausgeführt
-werden.
 
-VI.41 Beschleunigte kantonale Beurteilungen18
-§ 19.25 1 Für die im Anhang zu dieser Verordnung besonders Abgekürzte
+VI.43 Beschleunigte kantonale Beurteilungen20
+§ 19.27 1 Für die im Anhang zu dieser Verordnung besonders Abgekürzte
 bezeichneten Beurteilungen kantonaler Stellen gilt eine abgekürzte BehandlungsBehandlungsfrist von 30 Tagen auch für Vorhaben, die keiner Bewil- frist
 ligung der örtlichen Baubehörde bedürfen oder im ordentlichen Verfahren behandelt werden.
-2 In diesen Fällen gibt die kantonale Leitstelle den Gesuchstellenden und der örtlichen Baubehörde das Datum bekannt, an welchem
-die Behandlungsfrist endet.
-3 Bei Vorhaben, die einen besonderen Untersuchungsaufwand erfordern, kann die zum Entscheid zuständige Stelle innert der Behandlungsfrist von 30 Tagen anordnen, dass die kantonale Beurteilung
-innert der Fristen für das ordentliche Verfahren erfolgt. Die beantragende Stelle orientiert die kantonale Leitstelle und die örtliche Baubehörde bzw., falls diese nicht am Verfahren beteiligt ist, die Gesuchstellenden darüber.
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 9
 
@@ -414,53 +411,89 @@ innert der Fristen für das ordentliche Verfahren erfolgt. Die beantragende Stel
 
 Bauverfahrensverordnung (BVV)
 
-VII.41 Verschiedene Bestimmungen19
-Gültigkeitsdauer der Baubewilligungen
+2 In diesen Fällen gibt die kantonale Leitstelle den Gesuchstellenden und der örtlichen Baubehörde das Datum bekannt, an welchem
+die Behandlungsfrist endet.
+3 Bei Vorhaben, die einen besonderen Untersuchungsaufwand erfordern, kann die zum Entscheid zuständige Stelle innert der Behandlungsfrist von 30 Tagen anordnen, dass die kantonale Beurteilung
+innert der Fristen für das ordentliche Verfahren erfolgt. Die beantragende Stelle orientiert die kantonale Leitstelle und die örtliche Baubehörde bzw., falls diese nicht am Verfahren beteiligt ist, die Gesuchstellenden darüber.
 
-§ 20. 1 Als baurechtliche Bewilligungen, deren Datum gemäss
-§ 322 PBG2 für die Gültigkeitsdauer massgeblich ist, gelten alle Bewilligungen und Genehmigungen, die nach dem Planungs- und Baugesetz
-Voraussetzung für den Baubeginn sind.
-2 Ergeht im Anzeigeverfahren innert der Behandlungsfrist keine
-Anordnung, gilt der letzte Tag dieser Frist als Datum der Bewilligung.
+VII. Elektronische Plattform für Baugesuche49
+Applikation
+für die
+elektronische
+Einreichung
 
-Betriebe
-mit Schwertransporten
+§ 19 a.49 1 Die Baudirektion stellt den am Baubewilligungsverfahren Beteiligten eine Applikation zur elektronischen Einreichung des
+Baugesuchs zur Verfügung und trägt die Verantwortung für deren Betrieb.
+2 Die Applikation stellt über eine standardisierte Schnittstelle (eCH0211) die Anbindung der Bauverwaltungsapplikationen der Gemeinden,
+der Geschäftskontrolle des Kantons sowie anderer im Bewilligungsverfahren benötigter Fachapplikationen sicher.
+3 Die Gemeinden können die Einreichung von Baugesuchen über die
+elektronische Plattform anbieten.
 
-§ 21. 1 Will die Standortgemeinde bei Betrieben für Schwertransporte (§ 227 PBG2) die Genehmigung des Tiefbauamts31 vorbehalten,
-hat sie ihr dies rechtzeitig mitzuteilen, damit die Genehmigung zusammen mit der Bewilligung eröffnet werden kann.
-2 Begehrt eine andere Gemeinde die Genehmigung der kommunalen baurechtlichen Bewilligung durch das Tiefbauamt31, hat sie dies bei
-ihr unter Orientierung der Standortgemeinde innert der Frist nach
-§ 315 PBG2 schriftlich zu verlangen.
+Speicherung
+der Baugesuchsdaten
 
-Vorentscheide
+§ 19 b.49 Die Baudirektion speichert die auf der elektronischen
+Plattform erfassten und elektronisch übermittelten Baugesuchsdaten
+auf einem von ihr oder in ihrem Auftrag betriebenen Server.
 
-§ 22. Die Bestimmungen über die Vorprüfung von Gesuchsunterlagen (§ 313 PBG2) und über die Behandlungsfristen (§ 319 PBG2) gelten auch für Vorentscheidgesuche.
+Datenschutz
+und Informationssicherheit
 
-Meldungen
-über die Bauausführung
-
-§ 23. 1 Als wesentliche Zwischenstände im Sinne von § 327 PBG2
-gelten die Erstellung des Schnurgerüstes, die Fertigstellung der Kanalisations-Grundleitungen, die Rohbauvollendung und die Bezugsbereitschaft.
-2 Die zuständige Baubehörde kann die Meldung weiterer Zwischenstände anordnen oder auf Meldungen verzichten, wenn die Umstände
-es rechtfertigen.
-
-Baukontrollen
-
-§ 24. 1 Die Ergebnisse der Baukontrollen sind schriftlich festzuhalten.
-2 Das örtliche Bauamt zieht die weiteren Stellen, die Bewilligungen
-zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen bei.
-
-VIII.41 Inkraftsetzung19
-Inkrafttreten
-
-§ 25. Diese Verordnung tritt am 1. Januar 1998 in Kraft. Auf den
-gleichen Zeitpunkt wird die Verordnung über das baurechtliche Verfahren vom 19. April 1978 aufgehoben.
+§ 19 c.49 1 Die Baudirektion trifft die erforderlichen Massnahmen,
+dass
+a. die elektronische Plattform eine hohe Verfügbarkeit aufweist,
+b. kein Datenverlust entsteht,
+c. die sich auf der elektronischen Plattform befindenden Daten nicht
+unrechtmässig eingesehen, verändert oder gelöscht werden können,
+d. bis zur Löschung des Baugesuchs auf der elektronischen Plattform
+nachvollzogen werden kann, welche Personen welche Daten in welchem Zeitpunkt bearbeitet haben.
+2 Der Bauentscheid ist für die Gesuchstellenden, ihre Bevollmächtigten, die für das Projekt Verantwortlichen und Dritte, die gemäss § 315
+PBG um dessen Zustellung ersucht haben, über die elektronische Plattform jeweils erst einsehbar, wenn er postalisch zugestellt wurde.
 
 10
 
 Bauverfahrensverordnung (BVV)
 
 700.6
+
+3 Zum Zeitpunkt der Archivierung des Baugesuchs löscht die Gemeinde die Daten desselben auf der elektronischen Plattform.
+
+VIII.50 Verschiedene Bestimmungen21
+§ 20. 1 Als baurechtliche Bewilligungen, deren Datum gemäss Gültigkeits§ 322 PBG2 für die Gültigkeitsdauer massgeblich ist, gelten alle Bewil- dauer der Bauligungen und Genehmigungen, die nach dem Planungs- und Baugesetz bewilligungen
+Voraussetzung für den Baubeginn sind.
+2 Ergeht im Anzeigeverfahren innert der Behandlungsfrist keine
+Anordnung, gilt der letzte Tag dieser Frist als Datum der Bewilligung.
+§ 21. 1 Will die Standortgemeinde bei Betrieben für Schwertrans- Betriebe
+porte (§ 227 PBG2) die Genehmigung des Tiefbauamts33 vorbehalten, mit Schwerhat sie ihr dies rechtzeitig mitzuteilen, damit die Genehmigung zusam- transporten
+men mit der Bewilligung eröffnet werden kann.
+2 Begehrt eine andere Gemeinde die Genehmigung der kommunalen baurechtlichen Bewilligung durch das Tiefbauamt33, hat sie dies bei
+ihr unter Orientierung der Standortgemeinde innert der Frist nach
+§ 315 PBG2 schriftlich zu verlangen.
+§ 22. Die Bestimmungen über die Vorprüfung von Gesuchsunter- Vorentscheide
+lagen (§ 313 PBG2) und über die Behandlungsfristen (§ 319 PBG2) gelten auch für Vorentscheidgesuche.
+§ 23. 1 Als wesentliche Zwischenstände im Sinne von § 327 PBG2 Meldungen
+gelten die Erstellung des Schnurgerüstes, die Fertigstellung der Kana- über die Baulisations-Grundleitungen, die Rohbauvollendung und die Bezugsbereit- ausführung
+schaft.
+2 Die zuständige Baubehörde kann die Meldung weiterer Zwischenstände anordnen oder auf Meldungen verzichten, wenn die Umstände
+es rechtfertigen.
+§ 24. 1 Die Ergebnisse der Baukontrollen sind schriftlich festzu- Baukontrollen
+halten.
+2 Das örtliche Bauamt zieht die weiteren Stellen, die Bewilligungen
+zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen bei.
+
+1. 4. 20 - 108
+
+11
+
+700.6
+
+Bauverfahrensverordnung (BVV)
+
+IX.50 Inkraftsetzung21
+Inkrafttreten
+
+§ 25. Diese Verordnung tritt am 1. Januar 1998 in Kraft. Auf den
+gleichen Zeitpunkt wird die Verordnung über das baurechtliche Verfahren vom 19. April 1978 aufgehoben.
 
 Übergangsbestimmung zur Änderung vom 27. Juni 2012
 (OS 67, 389)
@@ -489,68 +522,9 @@ LS 700.1.
 15 SR 814.41.
 16 SR 814.911.
 17 SR 814.912.
-18 Eingefügt durch RRB vom 5. Mai 1999 (OS 55, 238). In Kraft seit 1. Januar 2000.
-19 Fassung gemäss RRB vom 5. Mai 1999 (OS 55, 238). In Kraft seit 1. Januar 2000.
-20 Fassung gemäss RRB vom 13. September 2000 (OS 56, 306). In Kraft seit 1. Oktober 2000.
-21 Eingefügt durch RRB vom 13. März 2002 (OS 57, 154). In Kraft seit 1. Mai 2002.
-22 Fassung gemäss RRB vom 11. Februar 2004 (OS 59, 67). In Kraft seit 1. März
-2004.
-23 Fassung gemäss RRB vom 30. März 2005 (OS 60, 136). In Kraft seit 1. Juli 2005.
-24 Eingefügt durch RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
-25 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
+18 SR 822.11.
+19 SR 822.114.
 2
-
-1. 10. 19 - 106
-
-11
-
-700.6
-
-26
-
-Bauverfahrensverordnung (BVV)
-
-Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 317; ABl 2006, 1062). In Kraft
-seit 15. Mai 2006.
-27 Fassung gemäss RRB vom 12. Dezember 2007 (OS 63, 1; ABl 2007, 2376). In
-Kraft seit 1. April 2008.
-28 Fassung gemäss RRB vom 31. März 2009 (OS 64, 133; ABl 2009, 550). In Kraft
-seit 1. Juli 2009.
-29 Eingefügt durch RRB vom 19. Mai 2010 (OS 65, 290; ABl 2010, 1127). In
-Kraft seit 1. Juli 2010.
-30 Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 290; ABl 2010, 1127). In Kraft
-seit 1. Juli 2010.
-31 Fassung gemäss RRB vom 24. August 2011 (OS 66, 596; ABl 2011, 2320). In
-Kraft seit 1. November 2011.
-32 Eingefügt durch RRB vom 6. September 2011 (OS 66, 808; ABl 2011, 2502).
-In Kraft seit 1. Dezember 2011.
-33 Fassung gemäss RRB vom 6. September 2011 (OS 66, 808; ABl 2011, 2502). In
-Kraft seit 1. Dezember 2011.
-34 Fassung gemäss RRB vom 27. Juni 2012 (OS 67, 389; ABl 2012-07-13). In
-Kraft seit 1. November 2012.
-35 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 238; ABl 2013-06-07). In Kraft
-seit 1. August 2013.
-36 Eingefügt durch RRB vom 18. September 2013 (OS 68, 427; ABl 2013-10-04).
-In Kraft seit 1. Januar 2014.
-37 Fassung gemäss RRB vom 18. September 2013 (OS 68, 427; ABl 2013-10-04).
-In Kraft seit 1. Januar 2014.
-38 Eingefügt durch RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
-Kraft seit 1. November 2015 (ABl 2015-09-25).
-39 Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
-Kraft seit 1. November 2015 (ABl 2015-09-25).
-40 Aufgehoben durch RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
-Kraft seit 1. November 2015 (ABl 2015-09-25).
-41 Nummerierung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-0515). In Kraft seit 1. November 2015 (ABl 2015-09-25).
-42 Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
-Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
-43 Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 93; ABl 2016-05-27). In Kraft
-seit 1. März 2017.
-44 Fassung gemäss RRB vom 4. April 2018 (OS 73, 187; ABl 2018-04-20). In Kraft
-seit 1. Juni 2018.
-45 Fassung gemäss RRB vom 14. März 2018 (OS 73, 183; ABl 2018-03-23). In Kraft
-seit 1. Juli 2018.
-46 Fassung gemäss RRB vom 10. Juli 2019 (OS 74, 504; ABl 2019-07-19). In Kraft
-seit 1. Oktober 2019.
 
 12
 
@@ -558,21 +532,96 @@ Bauverfahrensverordnung (BVV)
 
 700.6
 
-Anhang zur Bauverfahrensverordnung19
-Erforderliche Beurteilungen durch kantonale Stellen (§§ 7, 8 und 19)30
+20
+
+Eingefügt durch RRB vom 5. Mai 1999 (OS 55, 238). In Kraft seit 1. Januar 2000.
+Fassung gemäss RRB vom 5. Mai 1999 (OS 55, 238). In Kraft seit 1. Januar 2000.
+22 Fassung gemäss RRB vom 13. September 2000 (OS 56, 306). In Kraft seit 1. Oktober 2000.
+23 Eingefügt durch RRB vom 13. März 2002 (OS 57, 154). In Kraft seit 1. Mai 2002.
+24 Fassung gemäss RRB vom 11. Februar 2004 (OS 59, 67). In Kraft seit 1. März
+2004.
+25 Fassung gemäss RRB vom 30. März 2005 (OS 60, 136). In Kraft seit 1. Juli 2005.
+26 Eingefügt durch RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
+27 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
+28 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 317; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
+29 Fassung gemäss RRB vom 12. Dezember 2007 (OS 63, 1; ABl 2007, 2376). In
+Kraft seit 1. April 2008.
+30 Fassung gemäss RRB vom 31. März 2009 (OS 64, 133; ABl 2009, 550). In Kraft
+seit 1. Juli 2009.
+31 Eingefügt durch RRB vom 19. Mai 2010 (OS 65, 290; ABl 2010, 1127). In
+Kraft seit 1. Juli 2010.
+32 Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 290; ABl 2010, 1127). In Kraft
+seit 1. Juli 2010.
+33 Fassung gemäss RRB vom 24. August 2011 (OS 66, 596; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
+34 Eingefügt durch RRB vom 6. September 2011 (OS 66, 808; ABl 2011, 2502).
+In Kraft seit 1. Dezember 2011.
+35 Fassung gemäss RRB vom 6. September 2011 (OS 66, 808; ABl 2011, 2502). In
+Kraft seit 1. Dezember 2011.
+36 Fassung gemäss RRB vom 27. Juni 2012 (OS 67, 389; ABl 2012-07-13). In
+Kraft seit 1. November 2012.
+37 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 238; ABl 2013-06-07). In Kraft
+seit 1. August 2013.
+38 Eingefügt durch RRB vom 18. September 2013 (OS 68, 427; ABl 2013-10-04).
+In Kraft seit 1. Januar 2014.
+39 Fassung gemäss RRB vom 18. September 2013 (OS 68, 427; ABl 2013-10-04).
+In Kraft seit 1. Januar 2014.
+40 Eingefügt durch RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
+Kraft seit 1. November 2015 (ABl 2015-09-25).
+41 Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
+Kraft seit 1. November 2015 (ABl 2015-09-25).
+42 Aufgehoben durch RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
+Kraft seit 1. November 2015 (ABl 2015-09-25).
+43 Nummerierung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-0515). In Kraft seit 1. November 2015 (ABl 2015-09-25).
+44 Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
+Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
+21
+
+1. 4. 20 - 108
+
+13
+
+700.6
+45
+
+Bauverfahrensverordnung (BVV)
+
+Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 93; ABl 2016-05-27). In Kraft
+seit 1. März 2017.
+46 Fassung gemäss RRB vom 4. April 2018 (OS 73, 187; ABl 2018-04-20). In Kraft
+seit 1. Juni 2018.
+47 Fassung gemäss RRB vom 14. März 2018 (OS 73, 183; ABl 2018-03-23). In Kraft
+seit 1. Juli 2018.
+48 Fassung gemäss RRB vom 10. Juli 2019 (OS 74, 504; ABl 2019-07-19). In Kraft
+seit 1. Oktober 2019.
+49 Eingefügt durch RRB vom 20. November 2019 (OS 75, 27; ABl 2019-11-29).
+In Kraft seit 1. Februar 2020.
+50 Fassung gemäss RRB vom 20. November 2019 (OS 75, 27; ABl 2019-11-29). In
+Kraft seit 1. Februar 2020.
+51 Aufgehoben durch RRB vom 20. November 2019 (OS 75, 27; ABl 2019-1129). In Kraft seit 1. Februar 2020.
+
+14
+
+Bauverfahrensverordnung (BVV)
+
+700.6
+
+Anhang zur Bauverfahrensverordnung21
+Erforderliche Beurteilungen durch kantonale Stellen (§§ 7, 8 und 19)32
 a. In der nachstehenden Tabelle sind aufgeführt:
 Spalte 1:
 die Besonderheiten, bei deren Vorliegen die Erstellung oder Änderung von Bauten und Anlagen neben
 oder an Stelle der baurechtlichen Bewilligung der örtlichen Baubehörde einer Beurteilung (Bewilligung,
 Konzession oder Genehmigung) weiterer, kantonaler
 Stellen (§ 318 PBG2; § 7 BVV) bedarf;
-30
+32
 Spalte 2:
 die beantragenden Stellen mit folgenden Kurzbezeichnungen:
 AFV Amt für Verkehr (Volkswirtschaftsdirektion)
 ALN Amt für Landschaft und Natur
 (Baudirektion)
-ARE31 Amt für Raumentwicklung (Baudirektion)
+ARE33 Amt für Raumentwicklung (Baudirektion)
 AWA Amt für Wirtschaft und Arbeit
 (Volkswirtschaftsdirektion)
 AWEL Amt für Abfall, Wasser, Energie und Luft
@@ -592,26 +641,26 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
-13
+15
 
 700.6
 
 Bauverfahrensverordnung (BVV)
 
-c.31 Auf die Bewilligung von Reklamen an Strassen ist diese Verordnung nur anwendbar, wenn weitere Beurteilungen durch kantonale Stellen gemäss diesem Anhang erforderlich sind. Andernfalls
-erfolgt die Koordination mit der verkehrspolizeilichen Bewilligung
-der Kantonspolizei (Nationalstrassen sowie kantonale Autobahnen und Autostrassen) unmittelbar durch die örtliche Baubehörde.
-Gesuche für Baureklamen an Strassen sind ausschliesslich durch die
+c.33 Auf die Bewilligung von Reklamen an Strassen ist diese Verordnung nur anwendbar, wenn weitere Beurteilungen durch kantonale
+Stellen gemäss diesem Anhang erforderlich sind. Andernfalls erfolgt die Koordination mit der verkehrspolizeilichen Bewilligung
+der Kantonspolizei (Nationalstrassen sowie kantonale Autobahnen
+und Autostrassen) unmittelbar durch die örtliche Baubehörde. Gesuche für Baureklamen an Strassen sind ausschliesslich durch die
 Gemeinde bzw. die Kantonspolizei zu prüfen; deren Verfügungen
 werden den Gesuchstellenden von diesen Stellen selbst eröffnet.
-d. Gesuche für Bauvorhaben, die der Prüfung durch die kantonale
+d.50 Gesuche für Bauvorhaben, die der Prüfung durch die kantonale
 Feuerpolizei oder das kantonale Amt für Militär und Zivilschutz
-unterliegen, unterbreitet das örtliche Bauamt diesen Stellen ausserhalb des in dieser Verordnung geregelten Verfahrens. Es koordiniert die feuerpolizeilichen und die zivilschutzrechtlichen Auflagen mit den übrigen erforderlichen Bewilligungen und macht sie
-zum Bestandteil der kommunalen Bewilligung.
+unterliegen, unterbreitet das örtliche Bauamt diesen Stellen ausserhalb des in dieser Verordnung geregelten Verfahrens. Es koordiniert die feuerpolizeilichen und die zivilschutzrechtlichen Nebenbestimmungen mit den übrigen erforderlichen Bewilligungen und
+macht sie zum Bestandteil der kommunalen Bewilligung.
 
-14
+16
 
 700.6
 
@@ -624,14 +673,14 @@ Stelle
 
 1.
 
-Bauten und Anlagen in besonderer Lage25
+Bauten und Anlagen in besonderer Lage27
 
 1.1
 
 an Staatsstrassen und Nationalstrassen
 1.1.1 an bestehenden oder geplanten Staatsstrassen AFV
 und an Routen für Ausnahmetransporte
-(Baupolizei)30
+(Baupolizei)32
 (ausserhalb der Städte Zürich und Winterthur)
 bezüglich der Übereinstimmung mit den
 Vorschriften über die
@@ -648,28 +697,28 @@ strassenpolizeilichen Beurteilung)
 1.1.2 innerhalb von Projektierungszonen oder
 AFV
 Baulinien für Nationalstrassen
-(Baupolizei)30
-31
+(Baupolizei)32
+33
 1.1.3 mit Beanspruchung von kantonalem
 TBA
 öffentlichem Grund
 (Fachstelle)
 ausserhalb der Bauzonen
 (raumplanungsrechtliche Bewilligung)
-1.2.131 in Landwirtschafts-, Freihalte- und
+1.2.133 in Landwirtschafts-, Freihalte- und
 ARE
 Reservezonen (unter Vorbehalt
 (Fachstelle)
 von 1.2.3 und 1.2.4)
 1.2.2 im Wald oder im Bereich einer RodungsALN
 bewilligung (vor der Festsetzung einer
-(Fachstelle)20
+(Fachstelle)22
 Nutzungszone)
-1.2.326 in Naturschutzgebieten, im Nahbereich von
+1.2.328 in Naturschutzgebieten, im Nahbereich von
 ALN
 Ufervegetation und im Bereich von Lebens(Fachstelle)
 räumen geschützter Pflanzen und Tiere
-1.2.442 in Erholungszonen, wenn das Vorhaben
+1.2.444 in Erholungszonen, wenn das Vorhaben
 ARE
 nicht dem Zonenzweck entspricht
 (Fachstelle)
@@ -686,19 +735,19 @@ Schutzanordnung oder im Geltungsbereich
 eines überkommunalen Inventars betreffend
 1.4.1.1 – Naturschutz (inkl. Bundesinventare der
 ALN
-Hoch- und Flachmoore und der Auengebiete) (Fachstelle)20
+Hoch- und Flachmoore und der Auengebiete) (Fachstelle)22
 1.4.1.2 – Landschaftsschutz im Geltungsbereich
 ARE
 einer überkommunalen Schutzanordnung
 (Fachstelle)
 
-1.245
+1.247
 
-1.345
+1.347
 
-1.431
+1.433
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 Zum Entscheid
 zuständige Stelle
@@ -709,24 +758,24 @@ zuständige Stelle
 §
 19
 
-AFV30
+AFV32
 
 x
 
-AFV30
+AFV32
 
 x
 
 TBA
 
 ARE
-ALN20
+ALN22
 ALN
 ARE
 
 ALN
 
-ALN20
+ALN22
 
 x
 
@@ -734,7 +783,7 @@ ARE
 
 x
 
-15
+17
 
 700.6
 
@@ -764,7 +813,7 @@ ARE
 ARE
 (Fachstelle)
 ALN
-(Fachstelle)20
+(Fachstelle)22
 
 ARE
 
@@ -783,23 +832,23 @@ x
 
 1.5
 
-1.631
+1.633
 
 im Nahbereich von Ufervegetation und
 im Bereich von Lebensräumen geschützter
 Pflanzen und Tiere, soweit bekannt
 in Bezug auf Grundwasser
-1.5.131 in einer Grundwasserschutzzone, sofern
+1.5.133 in einer Grundwasserschutzzone, sofern
 kein Schutzzonenreglement vorliegt oder
 das Schutzzonenreglement eine kantonale
 Bewilligung vorschreibt, oder in einem
 Grundwasserschutzareal
-1.5.239 Nutzung von Grund-, Quell- und Drainagewasser (wasserrechtliches Konzessionsverfahren)
-1.5.333 unter dem höchsten Grundwasserspiegel im
+1.5.241 Nutzung von Grund-, Quell- und Drainagewasser (wasserrechtliches Konzessionsverfahren)
+1.5.335 unter dem höchsten Grundwasserspiegel im
 Gewässerschutzbereich Au (einschliesslich
 diesbezügliche temporäre Grundwasserabsenkungen)
 in Bezug auf Oberflächengewässer
-1.6.133 im Gewässerraum bzw. im Uferstreifen nach
+1.6.135 im Gewässerraum bzw. im Uferstreifen nach
 den Übergangsbestimmungen vom 4. Mai
 2011 der Gewässerschutzverordnung vom
 28. Oktober 199813, auf Grundstücken, die an
@@ -823,7 +872,7 @@ Vorhaben auf Konzessionsland (Zürichsee)
 
 in einem Hochwassergefahrenbereich
 
-16
+18
 
 §
 8
@@ -832,7 +881,7 @@ in einem Hochwassergefahrenbereich
 19
 
 ARE
-ALN20
+ALN22
 
 AWEL
 (Fachstelle)
@@ -890,20 +939,20 @@ x
 Bauverfahrensverordnung (BVV)
 Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
-1.733 in Bezug auf belastete Standorte
+1.735 in Bezug auf belastete Standorte
 1.7.1 in einem Perimeter gemäss Kataster der
 belasteten Standorte
-1.7.244 auf einem Baugrundstück mit Pflanzenbeständen von asiatischen Knötericharten
+1.7.246 auf einem Baugrundstück mit Pflanzenbeständen von asiatischen Knötericharten
 oder Essigbaum gemäss Art. 15 Abs. 3 der
 Freisetzungsverordnung vom 10. September
 200816
-1.838 in Bezug auf Bodeneingriffe ausserhalb der Bauzonen
+1.840 in Bezug auf Bodeneingriffe ausserhalb der Bauzonen
 Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 (durch Bauten und Anlagen)
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 2
 
@@ -933,7 +982,7 @@ AWEL
 
 ARE
 
-17
+19
 
 §
 8
@@ -955,14 +1004,14 @@ zuständige Stelle
 §
 8
 
-Abwasserentsorgung und wassergefährdende Flüssigkeiten31
+Abwasserentsorgung und wassergefährdende Flüssigkeiten33
 
 2.
-33
+35
 
 2.1
 
-2.231
+2.233
 
 Bauten und Anlagen für die Abwasserentsorgung
 und Einleitungen in Oberflächengewässer
@@ -982,11 +1031,11 @@ Bauten und Anlagen mit Versickerungen
 2.2.1 von verschmutztem Abwasser
 2.2.2
 
-2.331
-2.435
+2.333
+2.437
 
-2.531
-2.631
+2.533
+2.633
 
 von nicht verschmutztem Abwasser
 aus Industrie und Gewerbebetrieben
@@ -1010,7 +1059,7 @@ Flüssigkeiten
 Häusliche Abwasserentsorgung mittels einer KleinAbwasserreinigungsanlage oder durch Abtransport
 auf eine zentrale Abwasserreinigungsanlage
 
-18
+20
 
 AWEL
 (Fachstelle)
@@ -1108,9 +1157,9 @@ geänderten)
 in den Städten Zürich und Winterthur
 – Eisenbahnanlagen
 
-3.245
+3.247
 
-3.331
+3.333
 
 4.
 
@@ -1118,9 +1167,9 @@ in den Städten Zürich und Winterthur
 8
 
 AWA
-(Fachstelle)20
+(Fachstelle)22
 
-AWA20
+AWA22
 
 TBA
 (Fachstelle)
@@ -1137,9 +1186,9 @@ TBA
 x
 
 Bauten und Anlagen mit besonderen Problemen hinsichtlich Luftreinhaltung
-und Energie25
+und Energie27
 
-4.146 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV14 der
+4.148 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV14 der
 Industrie, des Gewerbes und der Landwirtschaft
 (ausserhalb der Städte Zürich und Winterthur)
 mit erheblichen Auswirkungen bezüglich ihrer
@@ -1154,17 +1203,17 @@ Luftreinhaltung, wie Anlagen folgender Bereiche:
 Darunter fallen nicht Gaststätten, Betriebe der
 Holzbearbeitung, farbanwendende Betriebe
 und Druckereien.
-4.233 Grossfeuerungsanlagen (über 1000 kW
+4.235 Grossfeuerungsanlagen (über 1000 kW
 Feuerungswärmeleistung), stationäre Verbrennungsmotoren, Feststofffeuerungen
 mit einer Feuerungswärmeleistung über 70 kW
 und Anlagen für das Verbrennen von Abfällen
 (ausserhalb der Städte Zürich und Winterthur)
 bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung und bezüglich
 § 30 a Abs. 2 und § 48 BBV I4
-4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
+4.333 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
 §
 19
@@ -1185,7 +1234,7 @@ ALN)
 
 ARE
 
-19
+21
 
 *
 
@@ -1218,45 +1267,47 @@ AWA
 §
 19
 
-Diverses39
+Diverses41
 
 5.
-22
+50
 
 5.1
 
-5.231
+5.233
 
-Industrielle Betriebe, die dem Plangenehmigungsverfahren unterstehen, bezüglich ihrer Übereinstimmung mit den Bauvorschriften des Arbeitsgesetzes
-5.1.1 Betriebe der kantonalen Verwaltung und
-Betriebe, die der Verordnung über den
-Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV) unterstehen
-5.1.2 Übrige Betriebe ausserhalb der Städte
-Zürich und Winterthur
+Betriebe
+5.1.1 Betriebe, die gemäss Art. 7 und 8
+des Arbeitsgesetzes vom 13. März 196418
+in Verbindung mit Art. 1 Abs. 2 der
+Verordnung 4 zum Arbeitsgesetz vom
+18. August 199319 dem Plangenehmigungsverfahren unterstehen
+5.1.2 Übrige Betriebe, die Arbeitnehmende
+beschäftigen
 Kiesabbau (gewässerschutzrechtliche Bewilligung)
 
-5.331 Abfallanlagen
+5.333 Abfallanlagen
 5.3.1 Kompostieranlagen mit einer Behandlungskapazität von mehr als 100 t pro Jahr
 5.3.2 andere Abfallanlagen mit einer Behandlungskapazität von mehr als 1000 t pro Jahr
 5.4 Entgegennahme von Sonderabfällen
-5.535 Erdwärmenutzung
+5.537 Erdwärmenutzung
 5.5.1 Erdsonden
 5.5.2
 
 Wärmekörbe, Erdregister, Energiepfähle
 
-5.631 Sondierbohrungen und Pumpversuche
-5.729 Seilbahnen wie Stand- und Luftseilbahnen, Schräglifte und Skilifte, die im Zusammenhang mit einem
+5.633 Sondierbohrungen und Pumpversuche
+5.731 Seilbahnen wie Stand- und Luftseilbahnen, Schräglifte und Skilifte, die im Zusammenhang mit einem
 anderen Gesuch stehen und dem kantonalen
 Bewilligungsverfahren nach dem Bundesgesetz
 vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung11 unterstehen, bezüglich Publikationen
 und Auflageverfahren, Aussteckung und Eröffnung
 der Bewilligung
-5.832 Betriebe, die aufgrund des Umgangs mit
+5.834 Betriebe, die aufgrund des Umgangs mit
 gentechnisch veränderten oder pathogenen
 Organismen der Einschliessungsverordnung17
 unterstehen
-5.932 Erstellung von Wasserversorgungsanlagen
+5.934 Erstellung von Wasserversorgungsanlagen
 5.9.1 Staatsbeitragsberechtigte Wasserversorgungsanlagen von regionaler und überregionaler
 Bedeutung
 5.9.2 Reservoire
@@ -1264,7 +1315,9 @@ Bedeutung
 
 Anlagen, die nicht dem Generellen Wasserversorgungsprojekt entsprechen
 
-20
+5.1051
+
+22
 
 AWEL
 
@@ -1339,26 +1392,15 @@ Stelle
 Zum Entscheid
 zuständige Stelle
 
-5.1036 Bauten oder Anlagen, die gemäss Art. 63 der
-Verordnung über die Infrastruktur der Luftfahrt
-(SR 748.131.1) als Luftfahrthindernis bewilligungspflichtig sind, einschliesslich temporärer
-Einrichtungen wie Baukrane usw.
-5.1138 Bauten und Anlagen, die nicht ganz oder
+5.1140 Bauten und Anlagen, die nicht ganz oder
 überwiegend dem Flugplatzbetrieb dienen
 (Nebenanlagen), innerhalb des Perimeters
 für Flugplätze
-5.1238 Luftfahrtspezifische Infrastrukturbauten
+5.1240 Luftfahrtspezifische Infrastrukturbauten
 von untergeordneter Bedeutung ausserhalb
 von Flugplätzen nach Aussenlandeverordnung
 vom 14. Mai 201412
 
-Flughafen
-Zürich AG,
-Abteilung
-Zonenschutz
-
-BAZL
-
 AFV (Stab)
 
 AFV/
@@ -1369,9 +1411,9 @@ AFV (Stab)
 AFV/
 (BAZL)
 
-1. 10. 19 - 106
+1. 4. 20 - 108
 
-21
+23
 
 §
 8
