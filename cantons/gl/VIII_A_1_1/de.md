@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/38138/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII A/1/1
 Gesetz über das Gesundheitswesen *
 (Gesundheitsgesetz, GesG)
-Vom 6. Mai 2007 (Stand 1. Juli 2019)
+Vom 6. Mai 2007 (Stand 1. Februar 2020)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -490,10 +490,7 @@ a.
 Spitäler, psychiatrische Kliniken und Rehabilitationskliniken;
 b.
 Heime, in denen Menschen regelmässig gepflegt werden;
-c.
-Einrichtungen zur ambulanten Gesundheitsversorgung, einschliesslich
-der spitalexternen Krankenpflege, ab einer durch den Regierungsrat zu
-bestimmenden Grösse;
+c. * Organisationen der Hilfe und Pflege zu Hause;
 d.
 Rettungsdienste;
 e.
@@ -505,6 +502,10 @@ Von der Bewilligung ausgenommen sind eigene Angebote des Kantons sowie vom Kanto
 3
 Die Bewilligung wird erteilt, wenn die medizinische Betreuung sichergestellt ist, die Räumlichkeiten und Einrichtungen zweckmässig sind und eine
 einwandfreie Betriebsführung gewährleistet ist. *
+3a
+Der Betrieb bezeichnet pro Fachbereich eine fachverantwortliche Person,
+welche über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügt. Sie übernimmt die fachliche Verantwortung und Aufsicht
+für die ihr unterstellten Personen. Die Bestimmungen von Artikel 30a und Artikel 31 gelten sinngemäss. *
 4
 Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Einrichtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und
 Weiterbildungen zur Verfügung stellt.
@@ -536,16 +537,21 @@ Der Regierungsrat kann Organisations- und Qualitätsvorschriften für sämtliche
 von Fachorganisationen für verbindlich erklären.
 1
 
+Art. 24a * Auskündigung
+Die Verwendung von Bezeichnungen oder Begriffsteilen wie Spital, Klinik
+und dergleichen ist den bewilligten Einrichtungen vorbehalten.
+1
+
 5. Berufe im Gesundheitswesen
 5.1. Berufsausübungsbewilligung
 Art. 25
 
 Bewilligungspflicht
 
-Einer Bewilligung des Departements bedarf, wer bei privatwirtschaftlicher
-Berufsausübung in eigener fachlicher Verantwortung (Art. 29 Abs. 1): *
-a.
-den Titel eines medizinischen Berufes gemäss Artikel 26 verwendet;
+Einer Bewilligung des Departements bedarf, wer in eigener fachlicher Ver antwortung (Art. 29 Abs. 1): *
+a. * ……
+a1. * Krankheiten, Verletzungen oder sonstige Störungen der psychischen
+und physischen Gesundheit feststellt, behandelt oder diesen vorbeugt;
 b.
 medizinische Leistungen zu Lasten der Sozialversicherung erbringt;
 c.
@@ -562,15 +568,9 @@ h.
 übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt
 oder behandelt.
 2
-Wer sonst ausserhalb einer Einrichtung gemäss Artikel 23 eine Tätigkeit
-gemäss Absatz 1 Buchstaben b–h ausübt, bedarf hierfür einer Bewilligung
-des Departementes, wenn: *
-a. * die Ausübung des betreffenden Berufes einen Hochschulabschluss auf
-Lizentiats- oder Masterstufe voraussetzt und
-b. * die Tätigkeit länger als ein Jahr dauert.
-c. * ……
+…… *
 3
-Tätigkeiten gemäss Absatz 2 von bis zu einem Jahr sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden. *
+…… *
 1
 
 10
@@ -591,41 +591,41 @@ berücksichtigt.
 
 Art. 27
 
-Bewilligungsvoraussetzungen im Allgemeinen
+Erteilung, Einschränkung und Entzug der Bewilligung *
 
 Die Erteilung einer Berufsausübungsbewilligung setzt nebst der Erfüllung
-der fachlichen Anforderungen voraus, dass die gesuchstellende Person
-a.
-handlungsfähig ist;
-b.
-einen guten Leumund hat;
-c.
-nicht an einer körperlichen oder geistigen Krankheit leidet, die ihr die
-Berufsausübung verunmöglicht;
-d. * über eine geeignete Infrastruktur und
+der fachlichen Anforderungen voraus, dass die gesuchstellende Person: *
+a. * ……
+b. * vertrauenswürdig ist;
+c. * physisch und psychisch Gewähr für eine einwandfreie Berufsausübung
+bietet; und
+d. * ……
 e. * über ausreichende Kenntnisse der deutschen Sprache verfügt.
 2
-Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
-Namentlich kann sie zeitlich, örtlich oder fachlich beschränkt werden.
+Die Bewilligung kann mit Einschränkungen fachlicher, zeitlicher oder räumlicher Art oder mit Auflagen verbunden werden. *
+2a
+Sie wird entzogen, wenn die Voraussetzungen nach Absatz 1 nicht mehr
+erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer
+sie hätte verweigert werden müssen. *
 3
-Berufsausübungsbewilligungen gemäss dieser Bestimmung und deren
-Entzüge gemäss Artikel 39 werden im Amtsblatt veröffentlicht.
+…… *
 1
 
-Art. 28
+Art. 28 *
 
-Bewilligungsvoraussetzungen bei universitären Medizinalberufen und beim Psychotherapieberuf *
+…… *
 
-Die Bewilligung zur Ausübung eines universitären Medizinalberufes oder
-des Psychotherapieberufes wird unter den Voraussetzungen des eidgenössischen Medizinalberufegesetzes respektive des eidgenössischen Psychologieberufegesetzes erteilt, sofern die gesuchstellende Person im Besitze des
-Schweizer Bürgerrechts oder des Niederlassungsrechts in der Schweiz ist. *
+5.2. Berufsausübung
+Art. 29
+
+Berufsausübung in eigener fachlicher Verantwortung; Stellvertretung *
+
+In eigener fachlicher Verantwortung tätig sind Personen, die keiner fachlichen Aufsicht unterstehen. *
 2
-Ausländern ohne Niederlassungsrecht in der Schweiz kann unter den gleichen fachlichen Voraussetzungen die Berufsausübungsbewilligung erteilt
-werden, wenn die Gesundheitsversorgung nicht durch Inhaber von Bewilligungen gemäss Absatz 1 sichergestellt werden kann. Vorbehalten bleiben
-weitergehende Bewilligungsansprüche aufgrund von Bundesrecht oder
-Staatsvertragsrecht.
+…… *
 3
-Das Departement kann bei Vorliegen besonderer Umstände Ausnahmebewilligungen erteilen.
+Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die
+Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden. *
 1
 
 1)
@@ -635,62 +635,58 @@ GS VIII A/3/1
 11
 
 VIII A/1/1
-5.2. Berufsausübung
-Art. 29
-
-Privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung; Stellvertretung *
-
-Privatwirtschaftlich in eigener fachlicher Verantwortung übt den Beruf aus,
-wer einer privaten Erwerbstätigkeit nachgeht, ohne einer weisungsbefugten
-Aufsicht unterstellt zu sein. *
-2
-Personen gemäss Absatz 1 haben die bewilligte Tätigkeit persönlich und
-grundsätzlich unmittelbar am Patienten auszuüben. Sie dürfen nur solche
-Tätigkeiten ausüben, für die sie die Bewilligung erhalten haben und nur jene
-Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind
-und die nicht ihre persönliche Berufsausübung erfordern. *
-3
-Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die
-Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden. *
-1
-
 Art. 30 *
 
 ……
 
+Art. 30a * Übernahme der fachlichen Verantwortung und Aufsicht
+Wer über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügt, kann die fachliche Verantwortung und Aufsicht für Personen, die in derselben Einrichtung tätig sind und demselben Beruf angehören, übernehmen.
+2
+Der Bewilligungsinhaber hat sicherzustellen, dass die unter Aufsicht täti gen Personen über ihrem Tätigkeitsgebiet entsprechende fachliche Qualifikationen verfügen.
+3
+Die Übernahme der fachlichen Verantwortung und Aufsicht hat der Bewilligungsinhaber vorgängig gegenüber der zuständigen kantonalen Verwaltungsbehörde zu bestätigen.
+4
+Der Bewilligungsinhaber ist gegenüber der zuständigen kantonalen Verwaltungsbehörde über die Personen, für welche er die fachliche Verantwortung
+und Aufsicht übernommen hat, auskunftspflichtig.
+1
+
 Art. 31
 
-Pflichten im Allgemeinen
+Berufspflichten *
 
-Inhaber einer Berufsausübungsbewilligung sind verpflichtet,
-a.
-ihren Beruf sorgfältig und den berufsethischen Richtlinien entsprechend auszuüben;
+Bewilligungsinhaber sind verpflichtet: *
+a. * ihren Beruf sorgfältig sowie gewissenhaft auszuüben und sich an die
+Grenzen der Kompetenzen, die sie im Rahmen ihrer Aus-, Weiter- und
+Fortbildung erworben haben, zu halten;
 b.
 die Aufzeichnungspflicht gemäss Artikel 32 zu erfüllen;
-c.
-die erforderliche Weiter- und Fortbildung zu betreiben;
-d.
-nach Massgabe der Artikel 40 ff. die Rechte der Patienten zu achten;
-e.
-sich an die Grenzen ihrer Kompetenzen zu halten.
+c. * ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten im Interesse
+der Qualitätssicherung durch lebenslange Fortbildung zu vertiefen, zu
+erweitern und zu verbessern;
+d. * die Rechte der Patienten zu achten;
+e. * ……
+f. * nur Werbung zu machen, die objektiv ist, dem öffentlichen Bedürfnis
+entspricht und weder irreführend noch aufdringlich ist;
+g. * über eine ausreichende Berufshaftpflichtversicherung zu verfügen, es
+sei denn, die Ausübung ihrer Tätigkeit unterliegt dem Staatshaftungsrecht;
+h. * bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe
+ausschliesslich die Interessen der Patienten zu wahren und unabhängig von finanziellen Vorteilen zu handeln.
+2
+Die Pflichten nach Absatz 1 gelten sinngemäss auch für Personen, die unter fachlicher Verantwortung und Aufsicht eines Bewilligungsinhabers tätig
+sind. Der Bewilligungsinhaber ist verpflichtet, für die Einhaltung dieser
+Pflichten durch die unter seiner fachlichen Verantwortung und Aufsicht tätigen Personen zu sorgen. *
 1
 
-Art. 31a * Berufspflichten gemäss Medizinal- und Psychologieberufegesetz; Anwendung auf die Berufsausübung gemäss Artikel 25 Absatz 2 *
-Die Bestimmungen der eidgenössischen Gesetzgebung über die
-Berufspflichten bleiben vorbehalten. Sie gelangen sinngemäss auch für jene
-Personen zur Anwendung, die ihren Beruf gemäss Artikel 25 Absatz 2 ausüben. *
-1
+Art. 31a * …… *
+12
 
+VIII A/1/1
 Art. 32
 
 Aufzeichnungspflicht
 
 Bewilligungsinhaber gemäss Artikel 25 Absatz 1 sind verpflichtet, über jeden Patienten eine Patientendokumentation anzulegen. In dieser sind insbesondere die Anamnese, die Diagnose, die vorgeschlagenen und die tatsächlich durchgeführten Massnahmen zu vermerken. *
-1
-
-12
-
-VIII A/1/1
+2
 Das Dossier kann elektronisch geführt werden, wenn Gewähr für die Einhaltung des Datenschutzes besteht und jede Änderung sowie ihr Urheber
 identifizierbar bleibt.
 3
@@ -706,7 +702,7 @@ Stirbt eine Person mit einer Berufsausübungsbewilligung, so gelangen die
 von ihr geführten Dossiers unter die Verantwortung des Kantonsarztes.
 6
 Die Absätze 1–4 gelten für Einrichtungen gemäss Artikel 23 Absatz 1 sinngemäss. *
-2
+1
 
 Art. 33
 
@@ -730,20 +726,21 @@ Art. 34
 
 Notfalldienst
 
-Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind. *
+Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchsta be a tätig sind. *
 2
 Die Pflichtigen sorgen gemeinsam für eine zweckmässige Organisation des
 Notfalldienstes; sie können Ausnahmen von der Notfalldienstpflicht vorsehen.
-3
-Die Ärztinnen und Ärzte koordinieren den Notfalldienst mit dem Kantonsspital. *
-4
-Das Departement regelt den Notfalldienst, wenn dieser nicht anderweitig
-sichergestellt ist. *
 1
 
 13
 
 VIII A/1/1
+Die Ärztinnen und Ärzte koordinieren den Notfalldienst mit dem Kantonsspital. *
+4
+Das Departement regelt den Notfalldienst, wenn dieser nicht anderweitig
+sichergestellt ist. *
+3
+
 Art. 34a * Ersatzabgabe
 Personen gemäss Artikel 34 können gegen die Auferlegung einer Ersatzabgabe von der Notfalldienstpflicht generell oder im Einzelfall befreit werden.
 2
@@ -785,21 +782,21 @@ aussergewöhnliche Todesfälle, die sie im Rahmen ihrer Berufstätigkeit festges
 2
 Sie sind verpflichtet, die KESB zu benachrichtigen, wenn ihnen Missstände
 zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kindesschutzes erfordern. *
-3
-Sie sind im Weiteren befugt, ohne Rücksicht auf das Berufsgeheimnis, der
-Polizei Wahrnehmungen zu melden, die auf Gewaltbereitschaft gegen Dritte
-oder auf einen Gesetzesverstoss zum Nachteil von Menschen und Tieren
-schliessen lassen. Namentlich betrifft dies Verbrechen oder Vergehen gegen
-Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlich keit. *
 1
 
 14
 
 VIII A/1/1
+Sie sind im Weiteren befugt, ohne Rücksicht auf das Berufsgeheimnis, der
+Polizei Wahrnehmungen zu melden, die auf Gewaltbereitschaft gegen Dritte
+oder auf einen Gesetzesverstoss zum Nachteil von Menschen und Tieren
+schliessen lassen. Namentlich betrifft dies Verbrechen oder Vergehen gegen
+Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlich keit. *
+3bis
 Sie sind ferner vom Berufsgeheimnis befreit, soweit es um die Durchsetzung von Forderungen aus dem Behandlungsverhältnis geht. *
 4
 Vorbehalten bleiben die spezialrechtlichen Meldepflichten.
-3bis
+3
 
 Art. 36
 
@@ -819,10 +816,13 @@ Anforderungen an weitere gewerbliche Tätigkeiten
 Der Regierungsrat kann Vorschriften über die hygienischen Anforderungen
 an gewerbsmässige Körper- und Schönheitspflege, an die Ausübung nicht
 bewilligungspflichtiger Berufe des Gesundheitswesens und ähnliche Tätigkeiten erlassen.
+2
+Personen, die einen Beruf der gewerbsmässigen Körper- und Schönheitspflege oder einen nicht bewilligungspflichten Beruf des Gesundheitswesens
+ausüben, dürfen keine irreführenden oder unwahren Auskündigungen machen. Insbesondere dürfen sie keine Titel oder Berufsbezeichnungen verwenden, die zu Täuschung über ihre Ausbildung oder ihre Kompetenzen Anlass geben können. *
 1
 
-5.3. Erlöschen der Bewilligung, Bewilligungsentzug und
-Berufsausübungsverbot
+5.3. Erlöschen der Bewilligung, Disziplinarmassnahmen und
+Tätigkeitsverbot *
 Art. 38
 
 Erlöschen der Berufsausübungsbewilligung
@@ -834,35 +834,39 @@ Stellt ein Bewilligungsinhaber seine Tätigkeit ganz oder vorübergehend ein,
 hat er dies dem Departement zu melden.
 1
 
-Art. 39
+Art. 39 *
 
-Voraussetzungen des Bewilligungsentzugs und des Berufsausübungsverbots
-
-Das Departement kann eine Berufsausübungsbewilligung entziehen oder
-jemandem eine nicht bewilligungspflichtige Heiltätigkeit untersagen, wenn
-a.
-die zur Erteilung einer Berufsausübungsbewilligung notwendigen Voraussetzungen weggefallen sind oder nachträglich Verweigerungsgründe bekannt werden;
-b.
-die betreffende Person durch ihre Tätigkeit die öffentliche Gesundheit
-gefährdet;
-c.
-die persönliche Vertrauenswürdigkeit zur Ausübung des betreffenden
-Berufes fehlt oder verloren gegangen ist;
-d.
-schwerwiegende Verstösse gegen dieses Gesetz vorliegen;
-e.
-schwerwiegende Verstösse gegen andere Gesetze vorliegen, soweit
-die Gesundheit der Patienten davon betroffen ist;
-1
+……
 
 15
 
 VIII A/1/1
-f.
+Art. 39a * Disziplinarmassnahmen
+Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder
+der Ausführungsbestimmungen zu diesem Gesetz kann das Departement:
+a.
+eine Verwarnung aussprechen;
+b.
+einen Verweis erteilen;
+c.
+eine Busse bis 20 000 Franken aussprechen;
+d.
+die Berufsausübung für längstens sechs Jahre befristet verbieten; oder
+e.
+die Berufsausübung definitiv verbieten.
 2
+Eine Busse kann zusätzlich zu einem Berufsausübungsverbot angeordnet
+werden.
+3
+Nötigenfalls kann das Departement die Berufsausübung während des Disziplinarverfahrens einschränken, mit Auflagen versehen oder verbieten.
+1
 
-wiederholte missbräuchliche Rechnungsstellung vorliegt.
-Der Regierungsrat regelt die Einzelheiten.
+Art. 39b * Verbot oder Einschränkung von nicht bewilligungspflichtigen
+Tätigkeiten
+Sofern durch die Ausübung von Tätigkeiten nach Artikel 37 Absatz 1 eine
+allgemeine Gesundheitsgefährdung entsteht, kann das Departement die
+Ausübung der entsprechenden Tätigkeit verbieten oder einschränken.
+1
 
 6. Rechtsstellung der Patienten
 Art. 40 *
@@ -896,7 +900,15 @@ sind mit der gebotenen Sorgfalt, rechtzeitig sowie in verständlicher und geeign
 Die Patienteninformationen umfassen namentlich:
 a.
 den Befund;
-b.
+1
+
+1)
+
+16
+
+GS VIII E/21/3
+
+VIII A/1/1
 die Art, den Zweck, die Risiken und die Alternativen der in Frage kommenden diagnostischen oder therapeutischen Massnahmen;
 c.
 die Folgen einer Unterlassung derartiger Massnahmen;
@@ -905,7 +917,7 @@ die Übernahme der Kosten durch die Versicherung.
 3
 Muss in einem Notfall eine genügende Information ausbleiben, wird sie so
 bald als möglich nachgeholt. Die Aufklärungspflicht bleibt auch bei Zwangsmassnahmen gemäss Artikel 49 bestehen.
-1
+b.
 
 Art. 43
 
@@ -916,15 +928,7 @@ Die Patienten, beziehungsweise ihre Vertreter, können ihre Patientendokumentati
 Sie können im Weiteren verlangen, dass die Patientendokumentation an
 eine andere Person mit einer Berufsausübungsbewilligung im Sinne dieses
 Gesetzes weitergeleitet wird. Sie können die Weitergabe auch untersagen.
-1
-
-1)
-
-16
-
-GS VIII E/21/3
-
-VIII A/1/1
+3
 Das Einsichtsrecht besteht nicht für
 a.
 persönliche Notizen der behandelnden Personen für den Eigengebrauch, soweit sie nicht unmittelbare diagnostische oder therapeutische Massnahmen betreffen und nicht von anderen Personen eingesehen werden können;
@@ -935,7 +939,7 @@ für Daten, die Dritte betreffen und dem Berufsgeheimnis unterstehen.
 4
 Das Einsichtsrecht steht soweit nötig auch Personen zu, die die Patienten
 gesetzlich oder vertraglich vertreten.
-3
+1
 
 Art. 44
 
@@ -956,6 +960,9 @@ Vorbehalten bleiben gesetzliche Bestimmungen betreffend Anzeige-,
 Melde- und Zeugnispflichten oder -rechte.
 1
 
+17
+
+VIII A/1/1
 Art. 45
 
 Zustimmung zur Behandlung im Allgemeinen
@@ -975,14 +982,10 @@ Zustimmung zur Behandlung bei nicht urteilsfähigen Patienten
 
 Ist der Patient nicht urteilsfähig, so bedarf es für Massnahmen gemäss Artikel 45 Absatz 1 der Zustimmung des gesetzlichen Vertreters. Verweigert
 dieser die Zustimmung, so kann die behandelnde Person an die KESB gelangen, die über die Zustimmung entscheidet. *
-1
-
-17
-
-VIII A/1/1
+2
 Haben nicht urteilsfähige Patienten keine gesetzliche Vertretung, entscheiden die behandelnden Ärzte in deren Interesse und entsprechend deren
 mutmasslichem Willen. Wenn möglich werden die nächsten Bezugspersonen angehört. In Notfällen wird die Einwilligung vermutet.
-2
+1
 
 Art. 47
 
@@ -1010,7 +1013,11 @@ Art. 49
 Fürsorgerische Unterbringung und Zwangsbehandlung *
 
 Zwangsmassnahmen im Sinne dieses Gesetzes sind Massnahmen, die gegen den Willen oder gegen den Widerstand der betroffenen Person erfolgen.
-2
+1
+
+18
+
+VIII A/1/1
 Die fürsorgerische Unterbringung richtet sich nach der entsprechenden
 Bundes- und kantonalen Gesetzgebung (Art. 429 ZGB; Art. 66a EG ZGB). *
 3
@@ -1036,16 +1043,14 @@ Zwangsmassnahmen sind umgehend zu dokumentieren. *
 …… *
 7
 …… *
-1
+2
 
-18
-
-VIII A/1/1
 Art. 50
 
 Sterben
 
 Sterbende haben Anrecht auf angemessene Behandlung und Begleitung.
+2
 Den nächsten Bezugspersonen werden eine würdevolle Sterbebegleitung
 und ein würdevolles Abschiednehmen von Verstorbenen ermöglicht.
 3
@@ -1054,7 +1059,6 @@ Die bewilligungspflichtigen Einrichtungen der Gesundheitsversorgung
 eine Behandlung, Pflege und Betreuung anzubieten, die nicht Heilung,
 sondern umfassende Linderung nach dem jeweiligen Stand der Erkenntnisse zum Ziel haben. *
 1
-2
 
 Art. 51
 
@@ -1074,10 +1078,14 @@ Die gesetzliche Vertretung und die nächsten Bezugspersonen können Einsicht in 
 
 Art. 51a * Transplantationen von Organen, Gewebe und Zellen
 Das Departement ernennt einen lokalen Koordinator am Kantonsspital gemäss Artikel 56 Absatz 3 des eidgenössischen Transplantationsgesetzes.
-2
+1
+
+19
+
+VIII A/1/1
 Der Regierungsrat bezeichnet die unabhängige Instanz, die zuständig ist,
 ausnahmsweise der Entnahme von regenerierbarem Gewebe oder regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zuzustimmen. Er regelt das Verfahren.
-1
+2
 
 Art. 52
 
@@ -1090,9 +1098,6 @@ Behörden oder einer privaten Fachorganisation übertragen, soweit dies das
 Bundesrecht zulässt.
 1
 
-19
-
-VIII A/1/1
 7. Heil- und Betäubungsmittel
 Art. 53
 
@@ -1133,11 +1138,19 @@ Bestattungswesen *
 Die Gemeinden stellen Friedhöfe zur Bestattung der im Gemeindegebiet
 wohnhaft gewesenen Personen bereit. Sie können Friedhöfe gemeinsam
 führen oder andere Formen der Zusammenarbeit vereinbaren.
-2
+1
+
+1)
+
+20
+
+GS VIII A/4/1
+
+VIII A/1/1
 Die Benutzung der Friedhöfe steht den Angehörigen aller Glaubensrichtungen offen. *
 3
 Die Bestattungskosten gehen zulasten der Gemeinde, falls die Nachlassenschaft nachweislich nicht in der Lage ist, für die Kosten aufzukommen. *
-1
+2
 
 Art. 59 *
 
@@ -1147,29 +1160,28 @@ Art. 60 *
 
 ……
 
-1)
-
-20
-
-GS VIII A/4/1
-
-VIII A/1/1
 9. Schlussbestimmungen *
 Art. 61
 
-Busse
+Strafbestimmungen *
 
-Wer vorsätzlich oder fahrlässig
-a.
-eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ohne Bewilligung ausübt, ein Berufsausübungsverbot missachtet oder dabei Hilfe
-leistet;
-b.
-als Inhaber einer nach diesem Gesetz ausgestellten Bewilligung seine
-Befugnisse überschreitet oder gegen seine beruflichen Pflichten verstösst oder
-c.
-sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
-oder zugehöriger Ausführungserlasse zuwiderhandelt wird, soweit
-nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+Mit Busse wird bestraft, wer: *
+a. * eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen
+bewilligungspflichtigen Betrieb ohne Bewilligung oder aufgrund einer
+durch unwahre Angaben erwirkten Bewilligung ausübt beziehungsweise betreibt;
+b. * ……
+c. * ……
+d. * für eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder
+einen bewilligungspflichtigen Betrieb wirbt, ohne dass die entsprechende Berufsausübungs- beziehungsweise Betriebsbewilligung vorliegt;
+e. * eine nicht bewilligungspflichtige Tätigkeit nach Artikel 37 Absatz 1 in
+einer Weise bekannt macht, die zu Täuschungen Anlass geben könnte;
+f. * eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder einer Einschränkung ausübt.
+2
+In Fällen, in denen Verfehlungen eines Betriebs keiner natürlichen Person
+innerhalb des Betriebs zugerechnet werden können, ist subsidiär der Betrieb
+strafbar. *
+3
+Versuch und Gehilfenschaft sind strafbar. *
 1
 
 Art. 62
@@ -1180,6 +1192,9 @@ Der Regierungsrat kann durch Verordnung für die Erfüllung bestimmter Auf
 gaben durch Verwaltungsorgane, wie Kontrollen, Beratungen oder Auskunftserteilungen, die Erhebung von Gebühren vorsehen. Die Gebührenhöhe richtet sich nach dem Fach- und dem Zeitaufwand.
 1
 
+21
+
+VIII A/1/1
 Art. 63
 
 Rechtsschutz
@@ -1199,19 +1214,11 @@ Gegen die Anordnung von Zwangsmassnahmen gemäss Artikel 49 kann
 unmittelbar Beschwerde beim Verwaltungsgericht erhoben werden. Bei notfallmässig durchgeführten Zwangsmassnahmen kann mittels Beschwerde
 die nachträgliche Überprüfung durch das Verwaltungsgericht verlangt werden; die Beschwerdefrist beginnt nach Wegfall der Zwangsmassnahme zu
 laufen. *
-1
-
-1)
-
-GS III G/1
-
-21
-
-VIII A/1/1
+5
 Gegen Entscheide betreffend Beiträge, auf welche das Gesetz oder das
 Ausführungsrecht keinen Anspruch verankert, ist die Beschwerde an das
 Verwaltungsgericht ausgeschlossen. *
-5
+1
 
 Art. 64
 
@@ -1243,15 +1250,22 @@ Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es
 gestaffelt in Kraft setzen.
 1
 
+1)
+
+22
+
+GS III G/1
+
+VIII A/1/1
 Datum des Inkrafttretens:1) 1. Juli 2008; bereits per 1. Januar 2008 die Bestimmungen über die Patientenrechte (Art. 40–52); erst per 1. Januar 2011
 die Bestimmungen über die Spitex (Art. 5 Bst. c, 19), bis zu diesem Datum
 bleiben die Artikel 31a–31c bisher in Kraft.
 
 1)
 
-22
-
 B des RR vom 18. Dezember 2007
+
+23
 
 VIII A/1/1
 
@@ -1636,7 +1650,7 @@ eingefügt
 
 SBE 2014 28
 
-23
+24
 
 VIII A/1/1
 Beschluss
@@ -2059,7 +2073,7 @@ geändert
 
 SBE 2014 28
 
-24
+25
 
 VIII A/1/1
 Beschluss
@@ -2482,7 +2496,7 @@ eingefügt
 
 SBE 2019 17
 
-25
+26
 
 VIII A/1/1
 Beschluss
@@ -2535,7 +2549,510 @@ geändert
 
 SBE 2019 17
 
-26
+05.05.2019
+
+01.02.2020
+
+Art. 23 Abs. 1, c.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 23 Abs. 3a
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 24a
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 25 Abs. 1
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 25 Abs. 1, a.
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 25 Abs. 1, a1.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 25 Abs. 2
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 25 Abs. 3
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 1
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 1, a.
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 1, b.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 1, c.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 1, d.
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 2
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 2a
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 27 Abs. 3
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 28
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 29
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 29 Abs. 1
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 29 Abs. 2
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 30a
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, a.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, c.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, d.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, e.
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, f.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, g.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 1, h.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31 Abs. 2
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 31a
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 34 Abs. 1
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 37 Abs. 2
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Titel 5.3.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 39
+
+aufgehoben
+
+SBE 2020 01
+
+27
+
+VIII A/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+05.05.2019
+
+01.02.2020
+
+Art. 39a
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 39b
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1, a.
+
+geändert
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1, b.
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1, c.
+
+aufgehoben
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1, d.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1, e.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 1, f.
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 2
+
+eingefügt
+
+SBE 2020 01
+
+05.05.2019
+
+01.02.2020
+
+Art. 61 Abs. 3
+
+eingefügt
+
+SBE 2020 01
+
+28
 
 VIII A/1/1
 
@@ -2920,7 +3437,7 @@ geändert
 
 SBE 2014 28
 
-27
+29
 
 VIII A/1/1
 Element
@@ -3093,6 +3610,16 @@ eingefügt
 
 SBE 2019 17
 
+Art. 23 Abs. 1, c.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
 Art. 23 Abs. 3
 
 04.05.2014
@@ -3102,6 +3629,26 @@ Art. 23 Abs. 3
 geändert
 
 SBE 2014 28
+
+Art. 23 Abs. 3a
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 24a
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
 
 Art. 25 Abs. 1
 
@@ -3113,6 +3660,36 @@ geändert
 
 SBE 2017 33
 
+Art. 25 Abs. 1
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 25 Abs. 1, a.
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 25 Abs. 1, a1.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
 Art. 25 Abs. 2
 
 04.05.2014
@@ -3122,6 +3699,16 @@ Art. 25 Abs. 2
 geändert
 
 SBE 2017 33
+
+Art. 25 Abs. 2
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
 
 Art. 25 Abs. 2, a.
 
@@ -3163,6 +3750,66 @@ geändert
 
 SBE 2017 33
 
+Art. 25 Abs. 3
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 27
+
+05.05.2019
+
+01.02.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+Art. 27 Abs. 1
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 27 Abs. 1, a.
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 27 Abs. 1, b.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 27 Abs. 1, c.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
 Art. 27 Abs. 1, d.
 
 04.05.2014
@@ -3173,6 +3820,16 @@ geändert
 
 SBE 2017 33
 
+Art. 27 Abs. 1, d.
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
 Art. 27 Abs. 1, e.
 
 04.05.2014
@@ -3182,6 +3839,49 @@ Art. 27 Abs. 1, e.
 eingefügt
 
 SBE 2017 33
+
+Art. 27 Abs. 2
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 27 Abs. 2a
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+30
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 27 Abs. 3
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
 
 Art. 28
 
@@ -3202,6 +3902,16 @@ Art. 28
 Sachüberschrift geänd.
 
 SBE 2014 28
+
+Art. 28
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
 
 Art. 28 Abs. 1
 
@@ -3233,7 +3943,37 @@ Sachüberschrift geänd.
 
 SBE 2017 33
 
+Art. 29
+
+05.05.2019
+
+01.02.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
 Art. 29 Abs. 1
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 29 Abs. 1
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 29 Abs. 2
 
 04.05.2014
 
@@ -3245,13 +3985,13 @@ SBE 2017 33
 
 Art. 29 Abs. 2
 
-04.05.2014
+05.05.2019
 
-01.01.2018
+01.02.2020
 
-geändert
+aufgehoben
 
-SBE 2017 33
+SBE 2020 01
 
 Art. 29 Abs. 3
 
@@ -3273,6 +4013,116 @@ aufgehoben
 
 SBE 2017 33
 
+Art. 30a
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 31
+
+05.05.2019
+
+01.02.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+Art. 31 Abs. 1
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 31 Abs. 1, a.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 31 Abs. 1, c.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 31 Abs. 1, d.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 31 Abs. 1, e.
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 31 Abs. 1, f.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 31 Abs. 1, g.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 31 Abs. 1, h.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 31 Abs. 2
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
 Art. 31a
 
 03.05.2009
@@ -3292,6 +4142,16 @@ Art. 31a
 Sachüberschrift geänd.
 
 SBE 2014 28
+
+Art. 31a
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
 
 Art. 31a Abs. 1
 
@@ -3343,19 +4203,6 @@ geändert
 
 SBE XII/4 300
 
-28
-
-VIII A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 34 Abs. 1
 
 04.05.2014
@@ -3365,6 +4212,16 @@ Art. 34 Abs. 1
 geändert
 
 SBE 2014 28
+
+Art. 34 Abs. 1
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
 
 Art. 34 Abs. 3
 
@@ -3426,6 +4283,19 @@ eingefügt
 
 SBE 2019 17
 
+31
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 35 Abs. 2
 
 06.05.2012
@@ -3455,6 +4325,56 @@ Art. 35 Abs. 3bis
 eingefügt
 
 SBE 2014 28
+
+Art. 37 Abs. 2
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Titel 5.3.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 39
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 39a
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 39b
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
 
 Art. 40
 
@@ -3716,6 +4636,119 @@ geändert
 
 SBE 2019 17
 
+Art. 61
+
+05.05.2019
+
+01.02.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 01
+
+Art. 61 Abs. 1
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 61 Abs. 1, a.
+
+05.05.2019
+
+01.02.2020
+
+geändert
+
+SBE 2020 01
+
+Art. 61 Abs. 1, b.
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 61 Abs. 1, c.
+
+05.05.2019
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 01
+
+Art. 61 Abs. 1, d.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 61 Abs. 1, e.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+32
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 61 Abs. 1, f.
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 61 Abs. 2
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
+Art. 61 Abs. 3
+
+05.05.2019
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 01
+
 Art. 63 Abs. 2
 
 03.05.2009
@@ -3766,19 +4799,6 @@ geändert
 
 SBE X/7 519
 
-29
-
-VIII A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 63 Abs. 4
 
 03.05.2009
@@ -3819,4 +4839,4 @@ geändert
 
 SBE 2019 17
 
-30
+33
