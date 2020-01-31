@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "45.11"
 title: "Ausführungsreglement zum Gesetz über die Erwachsenenbildung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22994/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5230"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 45.11
 Ausführungsreglement zum Gesetz über die
 Erwachsenenbildung (ErBR)
-vom 08.02.1999 (Fassung in Kraft getreten am 01.01.2003)
+vom 08.02.1999 (Fassung in Kraft getreten am 01.02.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 21. November 1997 über die Erwachsenenbildung (ErBG);
@@ -26,13 +26,11 @@ Unterstützung der Tätigkeiten im Bereich der Erwachsenenbildung
 Art. 1
 Beitragsberechtigte Tätigkeiten der Erwachsenenbildung
 1
-Der Staat unterstützt die Tätigkeiten der Erwachsenenbildung; dazu gehören alle Massnahmen, die es Personen ermöglichen, ihre Grundschulung zu
-ergänzen, ihre Ausbildung fortzusetzen, ihre Kenntnisse auf dem neuesten
-Stand zu halten oder sich neue Fähigkeiten anzueignen. Er unterstützt in
-erster Linie Bildungstätigkeiten wie Gruppenkurse und Vortragszyklen.
+Der Staat unterstützt die Tätigkeiten der Erwachsenenbildung; dazu gehören
+alle Massnahmen, die es Personen ermöglichen, ihre Grundschulung zu ergänzen, ihre Ausbildung fortzusetzen, ihre Kenntnisse auf dem neuesten
+Stand zu halten oder sich neue Fähigkeiten anzueignen. Er unterstützt in erster Linie Bildungstätigkeiten wie Gruppenkurse und Vortragszyklen.
 2
-An folgende Tätigkeiten kann keine Unterstützung des Staates gewährt
-werden:
+An folgende Tätigkeiten kann keine Unterstützung des Staates gewährt werden:
 a) Bildungsgänge, die durch die Gesetze über die obligatorische und
 nachobligatorische Schulzeit geregelt werden, einschliesslich Hochschulunterricht;
 b) Kurse im Rahmen der Arbeitslosenversicherung;
@@ -56,20 +54,18 @@ Die Beiträge des Staates können in Form eines ordentlichen oder ausserordentli
 Stiftung oder einer anderen neuen Institution gewährt werden.
 2
 Ein ordentlicher Beitrag wird gewährt, wenn die Veranstaltung, für die er
-beantragt wird, jährlich stattfindet oder wenn es sich dabei um eine regel mässige Tätigkeit der gesuchstellenden Institution (die Gesuchstellerin)
-handelt.
+beantragt wird, jährlich stattfindet oder wenn es sich dabei um eine regelmässige Tätigkeit der gesuchstellenden Institution (die Gesuchstellerin) handelt.
 3
 Dieses Reglement verleiht kein Recht auf die Gewährung eines Beitrags
 oder einer Starthilfe.
 4
-Eine doppelte Beitragsleistung des Staates für die gleiche Tätigkeit ist
-nicht möglich.
+Eine doppelte Beitragsleistung des Staates für die gleiche Tätigkeit ist nicht
+möglich.
 Art. 3
 Bedingungen der Beitragsgewährung
 1
 Die Gesuchstellerin und die Teilnehmerinnen und Teilnehmer tragen im
-Rahmen ihrer finanziellen Möglichkeiten zum überwiegenden Teil an die
-Finanzierung der Tätigkeit im Bereich der Erwachsenenbildung bei.
+Rahmen ihrer finanziellen Möglichkeiten zum überwiegenden Teil an die Finanzierung der Tätigkeit im Bereich der Erwachsenenbildung bei.
 2
 Die Gesuchstellerin muss insbesondere Schritte unternommen haben, um
 ihre Tätigkeit zu mindestens 50 % selber zu finanzieren, und erste entsprechende Resultate erzielt haben. Unter besonderen Umständen kann ausnahmsweise von dieser Bedingung abgewichen werden.
@@ -79,33 +75,36 @@ der folgenden Voraussetzungen erfüllt sein:
 a) Es muss eine Beziehung zwischen der Institution oder dem geplanten
 Programm und dem Kanton Freiburg bestehen.
 b) Es muss gewährleistet sein, dass Personen, die im Kanton Freiburg
-wohnhaft sind, an Programmen auf nationaler oder internationaler
-Ebene beteiligt sind.
+wohnhaft sind, an Programmen auf nationaler oder internationaler Ebene beteiligt sind.
 c) Die Tätigkeit muss von nationaler Bedeutung sein, und von ihr kann
 eine fördernde Wirkung auf die Erwachsenenbildung im Kanton Freiburg erwartet werden.
 Art. 4
 Beitragsgesuche
 1
-Die Beitragsgesuche müssen bis spätestens zwei Monate vor Beginn der
-geplanten Tätigkeit der Direktion für Erziehung, Kultur und Sport (die Direktion) eingereicht werden. Die Direktion kann es ablehnen, auf verspätet
-eingereichte Gesuche einzutreten.
+Die Beitragsgesuche müssen bis spätestens zwei Monate vor Beginn der geplanten Tätigkeit der Direktion für Erziehung, Kultur und Sport (die Direktion) eingereicht werden. Die Direktion kann es ablehnen, auf verspätet eingereichte Gesuche einzutreten.
 
 2
 
 45.11
 
 Erwachsenenbildung – R
+
+Dem Gesuch muss eine Darstellung der vorgesehenen Bildungstätigkeit und
+ein ausreichend detaillierter Voranschlag beigelegt werden. Die Gesuchstellerin ist verpflichtet, auf Verlangen alle erforderlichen weiteren Auskünfte und
+Beweisstücke vorzulegen.
 2
 
-Dem Gesuch muss eine Darstellung der vorgesehenen Bildungstätigkeit
-und ein ausreichend detaillierter Voranschlag beigelegt werden. Die Gesuchstellerin ist verpflichtet, auf Verlangen alle erforderlichen weiteren
-Auskünfte und Beweisstücke vorzulegen.
 Art. 5
 Zuständige Behörde
 1
-Der Entscheid über die Gewährung des beantragten Beitrags und über dessen Höhe liegt in der Zuständigkeit der Direktion.
+Das Amt für Berufsberatung und Erwachsenenbildung entscheidet über die
+Gewährung von Subventionen bis zu einem Betrag von unter 40'000 Franken.
 2
-Über die Gewährung eines Beitrags, von mehr als 20'000 Franken entscheidet der Staatsrat.
+Für Entscheide über die Gewährung von Subventionen in der Höhe von
+40'000 bis 80'000 Franken ist die Direktion zuständig.
+3
+Über die Gewährung eines Beitrags von über 80'000 Franken entscheidet
+der Staatsrat.
 Art. 6
 Leistungsvertrag
 1
@@ -119,15 +118,16 @@ Er kann mit einer öffentlichen oder privaten Institution abgeschlossen werden o
 4
 Der Leistungsvertrag kann erneuert werden.
 5
-Der Abschluss eines Leistungsvertrags, dessen Betrag 50'000 Franken
-übersteigt, ist Sache des Staatsrats.
+Der Abschluss eines Leistungsvertrags, dessen Betrag 50'000 Franken übersteigt, ist Sache des Staatsrats.
 Art. 7
 Kontrolle über die Qualität der Leistungen
 1
 Die Direktion übt eine Kontrolle über die Qualität der Leistungen aus. Sie
-kann dazu aussenstehende Fachpersonen beiziehen; diese können entschädigt werden.
+kann dazu aussenstehende Fachpersonen beiziehen; diese können entschädigt
+werden.
 2
-Die Kontrolle über die Qualität der Leistungen erfolgt über eine qualitati ve und quantitative Evaluation.
+Die Kontrolle über die Qualität der Leistungen erfolgt über eine qualitative
+und quantitative Evaluation.
 2
 
 Förderung der Erwachsenenbildung
@@ -139,13 +139,11 @@ Die Kurse für Erwachsenenbildnerinnen und Erwachsenenbildner werden
 aufgrund einer Evaluation des bestehenden Bedarfs organisiert.
 2
 Der Staat sorgt dafür, dass sich die vorgeschlagenen Kurse in das bestehende Kursangebot auf regionaler oder nationaler Ebene einfügen.
-
 3
 
 45.11
 
 Erwachsenenbildung – R
-3
 
 Der Staat bezieht sich auf die von der Schweizerischen Konferenz der
 kantonalen Erziehungsdirektoren (EDK) erlassenen Empfehlungen über die
@@ -157,18 +155,21 @@ werden.
 Die Beteiligung des Staates an den Kursen für Erwachsenenbildnerinnen
 und Erwachsenenbildner darf 50 % der Gesamtkosten nicht übersteigen.
 6
-Die Evaluation der Ausbildung im Hinblick auf eine staatliche Anerken nung kann einer Fachperson übertragen werden.
+Die Evaluation der Ausbildung im Hinblick auf eine staatliche Anerkennung kann einer Fachperson übertragen werden.
+3
+
 Art. 9
 Förderpreis – Häufigkeit und Preissumme
 1
-Die Direktion verleiht alle zwei Jahre einen Förderpreis für Erwachsenen bildung, der mit 3000 Franken dotiert ist.
+Die Direktion verleiht alle zwei Jahre einen Förderpreis für Erwachsenenbildung, der mit 3000 Franken dotiert ist.
 Art. 10
 Förderpreis – Preisträger
 1
 Der Preis wird an eine Person, eine Personengruppe oder eine privat- oder
 öffentlich-rechtliche Institution verliehen, welche die Erwachsenenbildung
-im Kanton in bedeutender Weise gefördert hat; ausgenommen sind kantonale Institutionen. Hat die Preisträgerin oder der Preisträger nicht im Kanton
-Freiburg gewirkt, so muss sie oder er in einer engen Beziehung zur Entwicklung der Erwachsenenbildung im Kanton stehen.
+im Kanton in bedeutender Weise gefördert hat; ausgenommen sind kantonale
+Institutionen. Hat die Preisträgerin oder der Preisträger nicht im Kanton Freiburg gewirkt, so muss sie oder er in einer engen Beziehung zur Entwicklung
+der Erwachsenenbildung im Kanton stehen.
 Art. 11
 Förderpreis – Zweck
 1
@@ -182,32 +183,35 @@ c) jeder andere eigenständige oder bedeutende Beitrag.
 Art. 12
 Förderpreis – Verfahren
 1
-Der Förderpreis wird zusammen mit den Bedingungen im Amtsblatt ange kündigt.
+Der Förderpreis wird zusammen mit den Bedingungen im Amtsblatt angekündigt.
 2
-Preisanwärterinnen und Preisanwärter (Personen oder Institutionen) können sich selber bewerben oder von einer Drittperson vorgeschlagen werden.
+Preisanwärterinnen und Preisanwärter (Personen oder Institutionen) können
+sich selber bewerben oder von einer Drittperson vorgeschlagen werden.
 
 4
 
 45.11
 
 Erwachsenenbildung – R
+
+Die Mitglieder der Kommission für Erwachsenenbildung (die Kommission)
+können ebenfalls Vorschläge unterbreiten.
 3
 
-Die Mitglieder der Kommission für Erwachsenenbildung (die Kommission) können ebenfalls Vorschläge unterbreiten.
 Art. 13
 Förderpreis – Unvereinbarkeit
 1
-Die Kommissionsmitglieder können nicht für den Preis vorgeschlagen
-werden.
+Die Kommissionsmitglieder können nicht für den Preis vorgeschlagen werden.
 Art. 14
 Förderpreis – Vorschlag der Kommission
 1
-Nach der Prüfung der Bewerbungen bestimmt die Kommission mit einfacher Mehrheit der Stimmen die Preisträgerin oder den Preisträger und
-schlägt sie oder ihn dem Staatsrat vor. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+Nach der Prüfung der Bewerbungen bestimmt die Kommission mit einfacher Mehrheit der Stimmen die Preisträgerin oder den Preisträger und schlägt
+sie oder ihn dem Staatsrat vor. Bei Stimmengleichheit hat die Präsidentin
+oder der Präsident den Stichentscheid.
 Art. 15
 Förderpreis – Verleihung
 1
-Der Preis wird von der Direktion an einer Veranstaltung für Erwachsenen bildung verliehen.
+Der Preis wird von der Direktion an einer Veranstaltung für Erwachsenenbildung verliehen.
 Art. 16
 Bereitstellung der Infrastrukturen
 1
@@ -215,10 +219,7 @@ Damit staatliche und kommunale Infrastrukturen für Tätigkeiten der Erwachsenen
 ein begründetes Gesuch eingereicht werden.
 2
 Die Vorschriften über die Bereitstellung bestimmter öffentlicher Infrastrukturen an Drittpersonen sind anwendbar.
-3
-
-Behörden
-
+3 Behörden
 Art. 17
 Direktion
 1
@@ -231,19 +232,20 @@ Das Amt für Berufsberatung und Erwachsenenbildung ist mit der Erarbeitung, der 
 Art. 19
 Kommission – Zusammensetzung
 1
-Die Kommission besteht aus zwei Personen für Vorsitz und Vizevorsitz sowie neun bis elf weiteren Mitgliedern. Eine Vertreterin oder ein Vertreter
-der Direktion nimmt mit beratender Stimme an den Sitzungen teil.
+Die Kommission besteht aus zwei Personen für Vorsitz und Vizevorsitz sowie neun bis elf weiteren Mitgliedern. Eine Vertreterin oder ein Vertreter der
+Direktion nimmt mit beratender Stimme an den Sitzungen teil.
 
 5
 
 45.11
 
 Erwachsenenbildung – R
-2
 
 Die Zusammensetzung der Kommission nimmt auf die Vertretung der öffentlichen Institutionen, der Dachverbände und der von der Erwachsenenbildung betroffenen Organisationen Rücksicht. Sie trägt der Vielfalt der kulturellen regionalen Identitäten Rechnung und sorgt für eine ausgewogene Vertretung beider Geschlechter.
 3
 Das Sekretariat wird von der Direktion besorgt.
+2
+
 Art. 20
 Kommission – Arbeitsweise
 1
@@ -254,18 +256,16 @@ werden, wenn drei Mitglieder es verlangen.
 Sie ist nur beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 Die Verhandlungen werden in einem Protokoll festgehalten.
 3
-Sie trifft ihre Entscheidungen mit der Mehrheit der anwesenden Mitglieder. Die Präsidentin oder der Präsident ist stimmberechtigt; bei Stimmen gleichheit hat sie oder er den Stichentscheid. Auf Verlangen eines Mitglieds
-wird geheim abgestimmt.
+Sie trifft ihre Entscheidungen mit der Mehrheit der anwesenden Mitglieder.
+Die Präsidentin oder der Präsident ist stimmberechtigt; bei Stimmengleichheit hat sie oder er den Stichentscheid. Auf Verlangen eines Mitglieds wird
+geheim abgestimmt.
 4
 Die Kommission entscheidet aufgrund der eingereichten Unterlagen. Sie
 kann ausnahmsweise die Gesuchstellerin anhören.
 5
 Die Kommission kann der Direktion vorschlagen, ein Mandat zur Prüfung
 von Fragen im Zusammenhang mit ihrem Zuständigkeitsbereich zu erteilen.
-4
-
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 Art. 21
 Aufhebung bisherigen Rechts
 1
@@ -285,47 +285,67 @@ aufgenommen und im Sonderdruck herausgegeben.
 45.11
 
 Erwachsenenbildung – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 08.02.1999
 14.11.2002
 14.11.2002
 14.11.2002
+11.02.2020
+11.02.2020
+11.02.2020
 
 Berührtes Element
 Erlass
 Art. 4
 Art. 17
 Art. 18
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.04.1999
 01.01.2003
 01.01.2003
 01.01.2003
+01.02.2020
+01.02.2020
+01.02.2020
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 36 / d 37
 2002_120
 2002_120
 2002_120
+2020_019
+2020_019
+2020_019
 
 Inkrafttreten
 01.04.1999
 01.01.2003
+01.02.2020
+01.02.2020
+01.02.2020
 01.01.2003
 01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 36 / d 37
 2002_120
+2020_019
+2020_019
+2020_019
 2002_120
 2002_120
 
@@ -333,6 +353,9 @@ BL/AGS 1999 f 36 / d 37
 Berührtes Element
 Erlass
 Art. 4
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 17
 Art. 18
 
@@ -341,10 +364,16 @@ Grunderlass
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
 
 Beschluss
 08.02.1999
 14.11.2002
+11.02.2020
+11.02.2020
+11.02.2020
 14.11.2002
 14.11.2002
 

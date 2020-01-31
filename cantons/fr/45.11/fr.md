@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "45.11"
 title: "Ausführungsreglement zum Gesetz über die Erwachsenenbildung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22994/fr"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5230"
 format: "pdf"
 ---
 
 45.11
 Règlement sur la formation des adultes (RFAd)
-du 08.02.1999 (version entrée en vigueur le 01.01.2003)
+du 08.02.1999 (version entrée en vigueur le 01.02.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 21 novembre 1997 sur la formation des adultes (LFAd);
@@ -19,20 +19,16 @@ Sur la proposition de la Direction de l'instruction publique et des affaires
 culturelles,
 
 Arrête:
-1
-
-Soutien des activités de formation des adultes
-
+1 Soutien des activités de formation des adultes
 Art. 1
 Activités subventionnables de formation des adultes
 1
-L'Etat soutient les activités de formation des adultes, qui comprennent
-l'ensemble des mesures permettant aux personnes de compléter leur scolari té initiale, de poursuivre leur formation, de maintenir à jour leurs connais sances et d'acquérir des compétences nouvelles. Il soutient de manière prioritaire les activités de formation telles que les cours collectifs et les cycles
-de conférences.
+L'Etat soutient les activités de formation des adultes, qui comprennent l'ensemble des mesures permettant aux personnes de compléter leur scolarité initiale, de poursuivre leur formation, de maintenir à jour leurs connaissances et
+d'acquérir des compétences nouvelles. Il soutient de manière prioritaire les
+activités de formation telles que les cours collectifs et les cycles de conférences.
 2
 Le soutien de l'Etat ne peut être accordé aux activités suivantes:
-a) les voies de formation couvertes par les lois relatives à la scolarité
-obligatoire et postobligatoire, y compris l'enseignement supérieur;
+a) les voies de formation couvertes par les lois relatives à la scolarité obligatoire et postobligatoire, y compris l'enseignement supérieur;
 b) les cours organisés dans le cadre de l'assurance-chômage;
 c) les cours qui relèvent du strict perfectionnement professionnel;
 d) les cours et les activités qui relèvent traditionnellement du domaine de
@@ -50,60 +46,66 @@ d'une fondation ou d'une autre institution nouvelle.
 45.11
 
 Formation des adultes – R
-2
 
-Une subvention ordinaire est accordée lorsque la manifestation pour la quelle elle est demandée a lieu chaque année ou que l'activité de l'institu tion requérante (ci-après: la requérante) est régulière.
+Une subvention ordinaire est accordée lorsque la manifestation pour laquelle elle est demandée a lieu chaque année ou que l'activité de l'institution
+requérante (ci-après: la requérante) est régulière.
 3
 Le présent règlement ne confère pas de droit à l'obtention d'une subvention
 ou d'aide de départ.
 4
 Il ne peut y avoir de double subventionnement de la part de l'Etat pour la
 même activité.
+2
+
 Art. 3
 Conditions d'octroi
 1
-La requérante, les participants et les participantes contribuent financière ment de manière prépondérante aux activités de formation selon leur capa cité financière.
+La requérante, les participants et les participantes contribuent financièrement de manière prépondérante aux activités de formation selon leur capacité
+financière.
 2
 La requérante doit notamment avoir accompli des démarches et obtenu des
 résultats en vue d'assurer elle-même 50 % au moins du financement de son
-activité. Pour tenir compte de circonstances particulières, il peut être excep tionnellement dérogé à cette exigence.
+activité. Pour tenir compte de circonstances particulières, il peut être exceptionnellement dérogé à cette exigence.
 3
-Pour les activités dépassant le cadre cantonal, l'une des conditions suivantes doit être remplie:
+Pour les activités dépassant le cadre cantonal, l'une des conditions suivantes
+doit être remplie:
 a) une relation de l'institution ou du programme envisagé avec le canton
 de Fribourg doit exister;
-b) une participation de personnes domiciliées dans le canton de Fribourg
-à des programmes offerts sur le plan national ou international doit être
+b) une participation de personnes domiciliées dans le canton de Fribourg à
+des programmes offerts sur le plan national ou international doit être
 garantie;
 c) l'activité doit être d'importance nationale et l'on peut en attendre un effet bénéfique pour la formation des adultes dans le canton de Fribourg.
 Art. 4
 Demandes de subvention
 1
 Les demandes de subvention doivent être adressées à la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction), au plus
-tard deux mois avant le début de l'activité envisagée. La Direction peut re fuser d'entrer en matière sur des demandes tardives.
+tard deux mois avant le début de l'activité envisagée. La Direction peut refuser d'entrer en matière sur des demandes tardives.
 2
-La demande doit être accompagnée d'une présentation de l'activité de formation envisagée et d'un budget suffisamment détaillé. La requérante a
-l'obligation de fournir, sur demande, tous les autres renseignements et
-pièces justificatives nécessaires.
-Art. 5
-Autorité compétente
-1
-La Direction est compétente pour décider de l'octroi de la subvention de mandée et du montant de celle-ci.
+La demande doit être accompagnée d'une présentation de l'activité de formation envisagée et d'un budget suffisamment détaillé. La requérante a l'obligation de fournir, sur demande, tous les autres renseignements et pièces justificatives nécessaires.
+
 2
 
 45.11
 
 Formation des adultes – R
-2
 
-L'octroi d'une subvention dont le montant est supérieur à 20'000 francs relève du Conseil d'Etat.
+Art. 5
+Autorité compétente
+1
+Le Service de l'orientation professionnelle et de la formation des adultes est
+compétent pour décider de l'octroi de subventions dont le montant est inférieur à 40'000 francs.
+2
+La Direction est compétente pour décider de l'octroi de subventions dont le
+montant se situe entre 40'000 et 80'000 francs.
+3
+L'octroi d'une subvention dont le montant est supérieur à 80'000 francs relève de la compétence du Conseil d'Etat.
 Art. 6
 Contrat de prestations
 1
-Le contrat de prestations est établi en fonction des besoins en formation
-estimés par la Direction; celle-ci peut, au besoin, solliciter l'avis de la Com mission.
+Le contrat de prestations est établi en fonction des besoins en formation estimés par la Direction; celle-ci peut, au besoin, solliciter l'avis de la Commis sion.
 2
-Il définit les obligations de l'organisme mandataire et les engagements de
-la mandante.
+Il définit les obligations de l'organisme mandataire et les engagements de la
+mandante.
 3
 Il peut être conclu avec un organisme public ou privé ou faire l'objet d'une
 mise au concours.
@@ -133,22 +135,23 @@ d'une évaluation des besoins existants.
 L'Etat veille à ce que les cours proposés s'intègrent dans l'offre de cours
 existant sur le plan intercantonal ou national.
 3
-L'Etat se réfère aux recommandations édictées par la Conférence des di recteurs de l'instruction publique en matière de reconnaissance des diplômes
-de formateurs et formatrices d'adultes.
-4
-Les cours peuvent être organisés en collaboration avec des institutions pu bliques ou privées, notamment dans le cadre d'accords intercantonaux.
-5
-La participation de l'Etat aux cours de formateurs et formatrices d'adultes
-ne peut excéder 50 % des frais totaux.
-6
-L'évaluation de la formation en vue d'une reconnaissance étatique peut
-être confiée à un expert ou à une experte.
+L'Etat se réfère aux recommandations édictées par la Conférence des directeurs de l'instruction publique en matière de reconnaissance des diplômes de
+formateurs et formatrices d'adultes.
 
 3
 
 45.11
 
 Formation des adultes – R
+
+Les cours peuvent être organisés en collaboration avec des institutions publiques ou privées, notamment dans le cadre d'accords intercantonaux.
+5
+La participation de l'Etat aux cours de formateurs et formatrices d'adultes ne
+peut excéder 50 % des frais totaux.
+6
+L'évaluation de la formation en vue d'une reconnaissance étatique peut être
+confiée à un expert ou à une experte.
+4
 
 Art. 9
 Prix d'encouragement – Périodicité et montant
@@ -157,17 +160,17 @@ La Direction octroie, tous les deux ans, un prix d'encouragement à la formation
 Art. 10
 Prix d'encouragement – Lauréat ou lauréate
 1
-Le prix est attribué à une personne, un groupe de personnes ou une institu tion de droit privé ou public, à l'exception toutefois d'institutions canto nales, ayant contribué de manière significative au développement de la formation des adultes dans le canton. Si le candidat ou la candidate n'a pas œuvré dans le canton de Fribourg, il ou elle doit avoir une relation étroite avec
-le développement de la formation des adultes dans le canton.
+Le prix est attribué à une personne, un groupe de personnes ou une institution de droit privé ou public, à l'exception toutefois d'institutions cantonales,
+ayant contribué de manière significative au développement de la formation
+des adultes dans le canton. Si le candidat ou la candidate n'a pas œuvré dans
+le canton de Fribourg, il ou elle doit avoir une relation étroite avec le développement de la formation des adultes dans le canton.
 Art. 11
 Prix d'encouragement – Buts
 1
 Le prix d'encouragement peut récompenser:
 a) l'œuvre et l'engagement global en faveur de la formation des adultes
 dans le canton;
-b) la conception et l'élaboration d'un projet susceptible d'augmenter la
-qualité des activités de formation des adultes ou de contribuer à son
-développement;
+b) la conception et l'élaboration d'un projet susceptible d'augmenter la qualité des activités de formation des adultes ou de contribuer à son développement;
 c) toute autre contribution originale et significative.
 Art. 12
 Prix d'encouragement – Procédure
@@ -184,18 +187,18 @@ Art. 13
 Prix d'encouragement – Incompatibilité
 1
 Les membres de la Commission ne peuvent pas être proposés pour l'attribution du prix.
-Art. 14
-Prix d'encouragement – Proposition de la Commission
-1
-Après avoir examiné les candidatures, la Commission désigne à la majori té simple des suffrages exprimés le lauréat ou la lauréate qu'elle propose au
-Conseil d'Etat. En cas d'égalité des voix, le président ou la présidente départage.
-
 4
 
 45.11
 
 Formation des adultes – R
 
+Art. 14
+Prix d'encouragement – Proposition de la Commission
+1
+Après avoir examiné les candidatures, la Commission désigne à la majorité
+simple des suffrages exprimés le lauréat ou la lauréate qu'elle propose au
+Conseil d'Etat. En cas d'égalité des voix, le président ou la présidente départage.
 Art. 15
 Prix d'encouragement – Attribution
 1
@@ -204,11 +207,10 @@ formation des adultes.
 Art. 16
 Mise à disposition des infrastructures
 1
-La mise à disposition des infrastructures pour les activités de formation
-par l'Etat et les communes doit faire l'objet d'une demande préalable motivée.
+La mise à disposition des infrastructures pour les activités de formation par
+l'Etat et les communes doit faire l'objet d'une demande préalable motivée.
 2
-Les prescriptions relatives à la mise à la disposition de tiers de certaines
-infrastructures publiques sont applicables.
+Les prescriptions relatives à la mise à la disposition de tiers de certaines in frastructures publiques sont applicables.
 3
 
 Autorités
@@ -221,46 +223,44 @@ Confédération.
 Art. 18
 Service
 1
-Le Service de l'orientation professionnelle et de la formation des adultes
-est chargé d'élaborer, de coordonner et de diffuser l'information.
+Le Service de l'orientation professionnelle et de la formation des adultes est
+chargé d'élaborer, de coordonner et de diffuser l'information.
 Art. 19
 Commission – Composition
 1
-La Commission est composée de deux personnes assurant la présidence et
-la vice-présidence et de neuf à onze autres membres. Un ou une délégué-e
-de la Direction assiste aux séances avec voix consultative.
+La Commission est composée de deux personnes assurant la présidence et la
+vice-présidence et de neuf à onze autres membres. Un ou une délégué-e de la
+Direction assiste aux séances avec voix consultative.
 2
-La composition de la Commission tient compte de la représentation des
-collectivités publiques, des associations faîtières et des organisations
-concernées par la formation des adultes. Elle respecte la diversité des identités culturelles régionales et assure une représentation équitable des deux
-sexes.
+La composition de la Commission tient compte de la représentation des collectivités publiques, des associations faîtières et des organisations concernées
+par la formation des adultes. Elle respecte la diversité des identités culturelles
+régionales et assure une représentation équitable des deux sexes.
 3
 Le secrétariat de la Commission est assuré par la Direction.
-Art. 20
-Commission – Fonctionnement
-1
-La Commission se réunit au moins deux fois par an et aussi souvent que
-son président ou sa présidente l'estime nécessaire. Elle doit être convoquée
-si trois membres en font la demande.
-2
-Elle ne peut prendre de décision que si la majorité de ses membres est pré sente. Les délibérations font l'objet d'un procès-verbal.
 
 5
 
 45.11
 
 Formation des adultes – R
-3
 
-Elle prend ses décisions à la majorité des membres présents. Le président
-ou la présidente peut voter; en cas d'égalité des voix, il ou elle départage. A
-la demande d'un membre, le vote a lieu au bulletin secret.
+Art. 20
+Commission – Fonctionnement
+1
+La Commission se réunit au moins deux fois par an et aussi souvent que son
+président ou sa présidente l'estime nécessaire. Elle doit être convoquée si
+trois membres en font la demande.
+2
+Elle ne peut prendre de décision que si la majorité de ses membres est présente. Les délibérations font l'objet d'un procès-verbal.
+3
+Elle prend ses décisions à la majorité des membres présents. Le président ou
+la présidente peut voter; en cas d'égalité des voix, il ou elle départage. A la
+demande d'un membre, le vote a lieu au bulletin secret.
 4
-La Commission statue sur pièces. Elle peut, à titre exceptionnel, entendre
-un requérant ou une requérante.
+La Commission statue sur pièces. Elle peut, à titre exceptionnel, entendre un
+requérant ou une requérante.
 5
-La Commission peut proposer à la Direction de donner un mandat pour
-étudier des questions liées à son domaine de compétence.
+La Commission peut proposer à la Direction de donner un mandat pour étudier des questions liées à son domaine de compétence.
 4
 
 Dispositions finales
@@ -269,8 +269,8 @@ Art. 21
 Abrogations
 1
 Sont abrogés:
-a) l'arrêté du 19 mars 1985 instituant une commission de la formation
-des adultes (RSF 45.12);
+a) l'arrêté du 19 mars 1985 instituant une commission de la formation des
+adultes (RSF 45.12);
 b) l'arrêté du 30 mai 1995 instituant un prix d'encouragement à la formation des adultes (RSF 45.13).
 Art. 22
 Entrée en vigueur et publication
@@ -284,7 +284,6 @@ Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 45.11
 
 Formation des adultes – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -294,11 +293,17 @@ Elément touché
 14.11.2002
 14.11.2002
 14.11.2002
+11.02.2020
+11.02.2020
+11.02.2020
 
 Acte
 Art. 4
 Art. 17
 Art. 18
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
 
 Type de
 modification
@@ -306,6 +311,9 @@ acte de base
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -313,6 +321,9 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2003
+01.02.2020
+01.02.2020
+01.02.2020
 
 Source (ROF depuis 2002)
 
@@ -320,6 +331,9 @@ Entrée en
 vigueur
 01.04.1999
 01.01.2003
+01.02.2020
+01.02.2020
+01.02.2020
 01.01.2003
 01.01.2003
 
@@ -329,11 +343,17 @@ BL/AGS 1999 f 36 / d 37
 2002_120
 2002_120
 2002_120
+2020_019
+2020_019
+2020_019
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
 Art. 17
 Art. 18
 
@@ -343,10 +363,16 @@ acte de base
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
 
 Adoption
 08.02.1999
 14.11.2002
+11.02.2020
+11.02.2020
+11.02.2020
 14.11.2002
 14.11.2002
 
@@ -354,5 +380,8 @@ Adoption
 
 BL/AGS 1999 f 36 / d 37
 2002_120
+2020_019
+2020_019
+2020_019
 2002_120
 2002_120
