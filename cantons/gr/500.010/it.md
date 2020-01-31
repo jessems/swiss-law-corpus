@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45866/it"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182761/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sanitaria (OLSan)
-del 20 giugno 2017 (stato 1 gennaio 2018)
+del 20 giugno 2017 (stato 1 febbraio 2020)
 
 emanata dal Governo il 20 giugno 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -22,7 +22,9 @@ Art. 1
 Cantone
 1
 La competenza per i compiti che la legge sanitaria ha attribuito al Cantone spetta
-all'Ufficio dell'igiene pubblica, nella misura in cui tali compiti non sono stati attribuiti a un altro ufficio. L'Ufficio dell'igiene pubblica è altresì competente per la comunicazione dei dati previsti dal diritto federale al registro delle professioni mediche, al registro delle professioni psicologiche e al registro nazionale delle professioni sanitarie (NAREG).
+all'Ufficio dell'igiene pubblica, nella misura in cui tali compiti non sono stati attribuiti a un altro ufficio. L'Ufficio dell'igiene pubblica è altresì competente per la co municazione dei dati previsti dal diritto federale al registro delle professioni mediche, al registro delle professioni psicologiche e al registro nazionale delle professioni sanitarie (NAREG).
+1bis
+Il Governo può attribuire a terzi i compiti conformemente all'articolo 5 capoverso 1 lettera a, lettera b e lettera h della legge sanitaria2). *
 2
 La promozione della salute e la prevenzione in ambito scolastico competono:
 a)
@@ -37,24 +39,26 @@ La prevenzione secondaria e terziaria delle dipendenze compete all'Ufficio del s
 La protezione della salute ai sensi della legislazione sul lavoro e della legislazione
 in materia di assicurazione contro gli infortuni compete all'Ufficio per l'industria,
 arti e mestieri e lavoro, nella misura in cui concerne il Cantone.
-Art. 2
-Comuni
-1
-I comuni devono:
-a)
-designare un ufficio competente per la promozione della salute e la prevenzione a livello comunale e scolastico;
+
 1)
+2)
 
 CSC 110.100
+CSC 500.000
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 500.010
+Art. 2
+Comuni
+1
+I comuni devono:
+a)
+designare un ufficio competente per la promozione della salute e la prevenzio ne a livello comunale e scolastico;
 b)
-
-tenere conto di soluzioni compatibili con la salute nell'adempimento dei com piti loro spettanti.
+tenere conto di soluzioni compatibili con la salute nell'adempimento dei compiti loro spettanti.
 2
 I piani per il servizio sanitario in caso di manifestazioni che presentano un elevato
 rischio per l'incolumità e per la vita devono essere allestiti in conformità alle direttive dell'Interassociazione di salvataggio (IAS) e devono essere coordinati con il servizio ambulanza della corrispondente regione ospedaliera. I piani devono essere
@@ -80,6 +84,7 @@ per l'attività da loro svolta viene assunta da un terzo:
 a)
 in caso di medici da una persona in possesso di un titolo di medico specialista
 nel settore in cui essa si assume la responsabilità per l'attività di un medico;
+abis) * nel caso di psicoterapeuti attivi presso aziende del settore sanitario da un medico in possesso di un titolo di medico specialista in psichiatria e psicoterapia;
 b)
 nel caso di altri professionisti della salute da una persona che esercita la stessa
 professione.
@@ -89,14 +94,14 @@ Art. 5
 Cura di familiari
 1
 La persona bisognosa di cure decide autonomamente se una persona le è vicina.
-Art. 6
-Attività ammesse senza autorizzazione
-1
-L'atlaslogia e la terapia craniosacrale non sono considerate manipolazioni della colonna vertebrale e sono quindi attività ammesse senza autorizzazione.
 
 2
 
 500.010
+Art. 6
+Attività ammesse senza autorizzazione
+1
+L'atlaslogia e la terapia craniosacrale non sono considerate manipolazioni della colonna vertebrale e sono quindi attività ammesse senza autorizzazione.
 Art. 7
 Attività non ammesse senza autorizzazione
 1
@@ -129,9 +134,7 @@ a)
 vaccinazione contro l'influenza;
 b)
 vaccinazione contro la meningoencefalite verno-estiva (MEVE);
-c)
-richiamo dei vaccini contro l'epatite A, l'epatite B e del vaccino combinato
-contro l'epatite A e B, se la prima vaccinazione è stata effettuata da un medico.
+c) * tutti i richiami dei vaccini conformemente al calendario vaccinale svizzero.
 3
 I farmacisti che desiderano effettuare vaccinazioni devono previamente annunciarsi
 al farmacista cantonale utilizzando il modulo previsto a tale scopo.
@@ -143,15 +146,15 @@ Cure infermieristiche
 1
 Le cure infermieristiche possono essere prestate soltanto da infermieri diplomati e
 da ausiliari di cure del settore cura e assistenza.
-2
-L'Ufficio dell'igiene pubblica tiene un elenco delle professioni del settore cura e assistenza. L'elenco comprende le professioni del personale diplomato e del personale
-ausiliario.
 
 3
 
 500.010
-3
+2
 
+L'Ufficio dell'igiene pubblica tiene un elenco delle professioni del settore cura e assistenza. L'elenco comprende le professioni del personale diplomato e del personale
+ausiliario.
+3
 Per praticare cure infermieristiche, le persone in possesso di un diploma estero de vono farlo riconoscere dalla Croce Rossa Svizzera.
 
 4.2. OSPEDALI, CLINICHE E CASE PER PARTORIENTI
@@ -193,15 +196,14 @@ l'accesso al pronto soccorso, all'ambulatorio e all'accettazione pazienti è seg
 d)
 la supplenza per la direzione del settore medico, del settore delle cure e del
 settore terapeutico è disciplinata per iscritto;
-e)
-in ogni divisione ospedaliera o reparto occupato da pazienti è presente 24 ore
-su 24 un infermiere diplomato o un operatore sociosanitario.
-
 4
 
 500.010
-2
+e)
 
+in ogni divisione ospedaliera o reparto occupato da pazienti è presente 24 ore
+su 24 un infermiere diplomato o un operatore sociosanitario.
+2
 Negli ospedali, il servizio di pronto soccorso deve inoltre essere raggiungibile
 24 ore su 24.
 Art. 14
@@ -246,17 +248,18 @@ e)
 dispongono di un farmacista consulente;
 f)
 impiegano 24 ore su 24 personale di cura e di assistenza specializzato;
-g)
-dispongono delle infrastrutture, degli apparecchi e degli strumenti necessari
-per la cura e l'assistenza degli ospiti;
 
 5
 
 500.010
+g)
+
+dispongono delle infrastrutture, degli apparecchi e degli strumenti necessari
+per la cura e l'assistenza degli ospiti;
 h)
-
 adottano un sistema di gestione della qualità orientato ai processi e sono certificati.
-
+2
+In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni. *
 Art. 18
 Requisiti relativi al personale
 1
@@ -277,6 +280,8 @@ dispone di un diploma di infermiere diplomato SUP oppure di infermiere diplomato
 Le aziende soddisfano i requisiti quantitativi dal punto di vista del personale, se è
 soddisfatto l'organico ideale previsto dall'Ufficio dell'igiene pubblica per una cura e
 un'assistenza adeguate degli ospiti.
+3
+In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni. *
 Art. 19
 Formazione
 1
@@ -300,29 +305,28 @@ I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto di v
 dell'esercizio se:
 a)
 dispongono di un concetto d'esercizio, nonché di un concetto di cura e assistenza;
-b)
-nei giorni lavorativi, durante gli orari d'ufficio, l'amministrazione è reperibile
-telefonicamente per almeno cinque ore;
-c)
-può essere messo a disposizione in tempi brevi un servizio di picchetto 24 ore
-su 24 per gli utenti per i quali vi è da attendersi il sopravvenire di una situazione di crisi;
+
 6
 
 500.010
-d)
+b)
 
-durante gli orari di cura ordinari, il personale impiegato per la cura ha a disposizione un infermiere diplomato che lo istruisce e lo segue.
-
+nei giorni lavorativi, durante gli orari d'ufficio, l'amministrazione è reperibile
+telefonicamente per almeno cinque ore;
+c) * per gli utenti per i quali vi è da attendersi il sopravvenire di una situazione di
+crisi può essere messo a disposizione in tempi brevi un servizio di picchetto
+24 ore su 24 da parte di un infermiere diplomato SUP o SSS;
+d) * durante gli orari di cura ordinari, il personale impiegato per la cura ha a disposizione un infermiere diplomato SUP o SSS che lo istruisce e lo segue.
+2
+In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni. *
 Art. 21
 Requisiti relativi al personale
 1
 I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto di vista del
 personale se:
-a)
-il responsabile del settore cura e assistenza dispone di un perfezionamento
-professionale riconosciuto dall'Ufficio dell'igiene pubblica;
-b)
-il capo intervento fornisce prova del possesso di un diploma federale di infermiere, di un attestato di un perfezionamento professionale in gestione del personale, nonché di una formazione per la verifica del bisogno di cura e assistenza.
+a) * il responsabile del settore cura e assistenza dispone di un perfezionamento
+professionale riconosciuto dall'Ufficio dell'igiene pubblica.
+b) * …
 2
 L'Ufficio dell'igiene pubblica può concedere eccezioni limitate nel tempo per quanto riguarda i requisiti concernenti il perfezionamento professionale.
 Art. 22
@@ -337,7 +341,7 @@ formare studenti della scuola specializzata superiore in cure infermieristiche
 (SSS cure) nei primi due anni di tirocinio in misura di un sessantesimo del
 loro effettivo di personale di cura e assistenza.
 2
-L'Ufficio dell'igiene pubblica può prevedere eccezioni.
+In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni. *
 
 4.5. TRASPORTO A SCOPO PROFESSIONALE DI MALATI E
 INFORTUNATI
@@ -460,7 +464,7 @@ umano
 Art. 35
 Autorità esecutiva
 1
-L'Ufficio dell'igiene pubblica esegue i compiti attribuiti al Cantone dalla legislazione federale per la lotta contro le malattie trasmissibili dell'essere umano.
+L'Ufficio dell'igiene pubblica esegue i compiti attribuiti al Cantone dalla legislazio ne federale per la lotta contro le malattie trasmissibili dell'essere umano.
 
 10
 
@@ -469,18 +473,73 @@ L'Ufficio dell'igiene pubblica esegue i compiti attribuiti al Cantone dalla legi
 Tabella modifiche - Secondo decisione
 Decisione
 20.06.2017
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
 
 Entrata in vigore
 01.01.2018
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
 
 Elemento
 atto normativo
+Art. 1 cpv. 1bis
+Art. 4 cpv. 1, abis)
+Art. 9 cpv. 2, c)
+Art. 17 cpv. 2
+Art. 18 cpv. 3
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 1, d)
+Art. 20 cpv. 2
+Art. 21 cpv. 1, a)
+Art. 21 cpv. 1, b)
+Art. 22 cpv. 2
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+modifica
 
 Rimando AGS
 2017-024
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
 
 11
 
@@ -489,17 +548,72 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1bis
+Art. 4 cpv. 1, abis)
+Art. 9 cpv. 2, c)
+Art. 17 cpv. 2
+Art. 18 cpv. 3
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 1, d)
+Art. 20 cpv. 2
+Art. 21 cpv. 1, a)
+Art. 21 cpv. 1, b)
+Art. 22 cpv. 2
 
 12
 
 Decisione
 20.06.2017
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
+10.02.2020
 
 Entrata in vigore
 01.01.2018
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+modifica
 
 Rimando AGS
 2017-024
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
