@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "161.110"
 title: "Dekret über die Einteilung des Kantons Schaffhausen in Wahlkreise für die Wahl des Kantonsrates und die Zahl der in diesen Wahlkreisen zu wählenden Mitglieder"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/73343/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14505"
 format: "pdf"
 ---
@@ -27,25 +27,26 @@ beschliesst als Dekret:
 Die Zahl der Vertreterinnen und Vertreter der einzelnen Wahlkreise
 wird im Verhältnis der vom Volkswirtschaftsdepartement herausgegebenen ständigen Bevölkerungszahl per Ende des zweiten der
 Kantonsratswahl vorangehenden Jahres festgelegt.
-§2
+§ 2 2)
 1 Der Kanton Schaffhausen wird für die Wahl des Kantonsrates in
 folgende sechs Wahlkreise eingeteilt:
 
 1. Wahlkreis Schaffhausen
 umfassend die Stadt Schaffhausen
+2. Wahlkreis Klettgau
+umfassend die Gemeinden Hallau, Beggingen,
+Beringen, Gächlingen, Löhningen, Neunkirch,
+Oberhallau, Schleitheim, Siblingen, Trasadingen
+und Wilchingen
 
 Einwohnerzahl
-35'977
-
-2. Wahlkreis Klettgau
-umfassend die Gemeinden Hallau, Beggingen, Beringen, Gächlingen, Löhningen, Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen und Wilchingen
-
-16'428
+36'617
+17'452
 
 Amtsblatt 2016, S. 331
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2020
 
 1
 
@@ -54,33 +55,29 @@ Schaffhauser Rechtsbuch 1997
 Dekret Einteilung Wahlkreise für die Wahl des KR
 
 3. Wahlkreis Neuhausen
-umfassend die Gemeinde Neuhausen
-am Rheinfall
+umfassend die Gemeinde Neuhausen am Rheinfall
 
-10'318
+10'507
 
 4. Wahlkreis Reiat
-umfassend die Gemeinden Thayngen,
-Bargen, Büttenhardt, Dörflingen,
-Lohn, Merishausen und Stetten
+umfassend die Gemeinden Thayngen, Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen und Stetten
 
-9'765
+10'191
 
 5. Wahlkreis Stein
-umfassend die Gemeinden Stein am
-Rhein, Buch, Hemishofen und Ramsen
+umfassend die Gemeinden Stein am Rhein, Buch,
+Hemishofen und Ramsen
 
-5'504
+5'665
 
 6. Wahlkreis Buchberg-Rüdlingen
-umfassend die Gemeinden Buchberg
-und Rüdlingen
+umfassend die Gemeinden Buchberg und Rüdlingen
 
-1'587
+1'617
 
 Total
 
-79'579
+82'049
 
 2 Bei den aus mehreren Gemeinden bestehenden Wahlkreisen gilt
 die erstgenannte Gemeinde als Hauptort.
@@ -92,10 +89,10 @@ im betreffenden Wahlkreis zu vergeben sind.
 2 Der Zuteilungs-Divisor wird so festgelegt, dass beim Verfahren
 nach Abs. 1 genau 60 Sitze vergeben werden.
 
-§4
+§ 4 2)
 Die 60 Sitze des Kantonsrates werden gestützt auf das Verfahren
 gemäss § 3 wie folgt auf die Wahlkreise verteilt:
-Zuteilungs-Divisor: 1'312
+Zuteilungs-Divisor: 1'370
 
 2
 
@@ -104,18 +101,32 @@ Quotient
 Sitze
 
 1. Wahlkreis Schaffhausen
-Wohnbevölkerung: 35'977
+Wohnbevölkerung: 36'617
 
-= 27,421
+= 26,728
 
 27 Sitze
 
 2. Wahlkreis Klettgau
-Wohnbevölkerung: 16'428
+Wohnbevölkerung: 17'452
 
-= 12,521
+= 12,739
 
 13 Sitze
+
+3. Wahlkreis Neuhausen
+Wohnbevölkerung: 10'507
+
+= 7,670
+
+8 Sitze
+
+4. Wahlkreis Reiat
+Wohnbevölkerung: 10'191
+
+= 7,439
+
+7 Sitze
 
 Schaffhauser Rechtsbuch 1997
 
@@ -123,38 +134,20 @@ Dekret Einteilung Wahlkreise für die Wahl des KR
 
 161.110
 
-3. Wahlkreis Neuhausen
-Wohnbevölkerung: 10'318
-
-= 7,864
-
-8 Sitze
-
-4. Wahlkreis Reiat
-Wohnbevölkerung:
-
-9'765
-
-= 7,443
-
-7 Sitze
-
 5. Wahlkreis Stein
-Wohnbevölkerung:
+Wohnbevölkerung: 5'665
 
-5'504
-
-= 4,195
+= 4,135
 
 4 Sitze
 
-= 1,210
+6. Wahlkreis Buchberg-Rüdlingen
+Wohnbevölkerung: 1'617
+
+= 1,180
 
 1 Sitz
 
-6. Wahlkreis Buchberg-Rüdlingen
-Wohnbevölkerung:
-1'587
 Total
 
 60 Sitze
@@ -162,16 +155,17 @@ Total
 II.
 Dieses Dekret tritt am 1. März 2016 in Kraft.
 Es ersetzt das gleichnamige Dekret vom 24. November 2003.
-3
-Es ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+3 Es ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 1
 2
 
 Fussnoten:
 1) Amtsblatt 2016, S. 331.
+2) Fassung gemäss KRB vom 13. Januar 2020, in Kraft getreten am
+1. Februar 2020 (Amtsblatt 2020, S. 102).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2020
 
 3
