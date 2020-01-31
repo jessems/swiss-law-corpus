@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20190101-fr-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20200201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20200201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’encouragement du sport et de l’activité physique
 (Ordonnance sur l’encouragement du sport, OESp)
-du 23 mai 2012 (Etat le 1er janvier 2019)
+du 23 mai 2012 (Etat le 1er février 2020)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 juin 2011 sur l’encouragement du sport (LESp)1,
@@ -73,9 +73,7 @@ e.
 
 Sport et activité physique
 
-de préparer les moniteurs de sport à leurs tâches de cadres J+S en leur
-offrant une formation spécifique, une formation continue adaptée à leurs
-besoins et un suivi dans l’exercice de leur fonction.
+de préparer les moniteurs de sport à leurs tâches de cadres J+S en leur offrant une formation spécifique, une formation continue adaptée à leurs besoins et un suivi dans l’exercice de leur fonction.
 
 2 A des fins d’intégration sociale ou de santé publique, pour réaliser l’égalité entre
 
@@ -175,8 +173,7 @@ Demande d’admission d’un sport
 
 1 Les fédérations sportives peuvent demander à l’OFSPO d’admettre un sport dans
 
-J+S. L’OFSPO peut l’admettre provisoirement, pour 3 ans. Au terme de cette
-période, le DDPS décide définitivement de l’admission.
+J+S. L’OFSPO peut l’admettre provisoirement, pour 3 ans. Au terme de cette période, le DDPS décide définitivement de l’admission.
 2 Ne sont pas admis:
 
 a.
@@ -190,8 +187,7 @@ k.o.;
 
 c.
 
-les sports qui comportent un risque considérable pour les participants,
-notamment les sports visés à l’art. 1, al. 2, let. c à e de la loi fédérale du
+les sports qui comportent un risque considérable pour les participants, notamment les sports visés à l’art. 1, al. 2, let. c à e de la loi fédérale du
 17 décembre 2010 sur les guides de montagne et les organisateurs d’autres
 activités à risque5.
 
@@ -227,9 +223,8 @@ ou aux jeunes d’acquérir et d’appliquer des habiletés dans un ou plusieurs
 sports J+S de manière régulière, ciblée et dirigée au sein d’un groupe stable;
 b.
 
-les offres J+S du GU 2 sont des offres au sens de la let. a; leur régularité
-dépend toutefois des conditions extérieures, notamment du vent, de l’eau ou
-de la neige;
+les offres J+S du GU 2 sont des offres au sens de la let. a; leur régularité dépend toutefois des conditions extérieures, notamment du vent, de l’eau ou de
+la neige;
 
 c.8 les offres J+S du GU 3 sont des offres proposées par des fédérations ou des
 associations de jeunesse qui amènent les enfants ou les jeunes, dans le cadre
@@ -706,8 +701,7 @@ Réduction et refus de subventions
 versement:
 a.
 
-si l’organisateur, ses organes ou ses cadres J+S dérogent aux obligations
-définies dans la loi, dans la présente ordonnance ou dans les dispositions
+si l’organisateur, ses organes ou ses cadres J+S dérogent aux obligations définies dans la loi, dans la présente ordonnance ou dans les dispositions
 d’exécution en découlant;
 
 b.
@@ -992,7 +986,7 @@ c.
 d.
 
 à satisfaire aux obligations relevant de l’éthique et de la sécurité dans le
-sport.
+sport;
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 3701).
@@ -1003,9 +997,15 @@ O sur l’encouragement du sport
 
 415.01
 
+e.30 à soutenir la réalisation d’entraînements et de compétitions ayant lieu dans
+des installations sportives d’importance nationale.
 4 L’OFSPO peut fournir directement aux fédérations sportives nationales les presta-
 
 tions qui leur sont destinées; il peut conclure des contrats de prestations avec elles.
+5 Les subventions fédérales visant à soutenir la réalisation d’entraînements et de
+
+compétitions ayant lieu dans des installations sportives d’importance nationale sont
+calculées en fonction de l’utilisation effective desdites installations.31
 
 Chapitre 5
 
@@ -1064,6 +1064,20 @@ Aides financières à la construction d’installations sportives
 1 Les aides financières à la construction d’installations sportives comprennent les
 
 aides financières destinées à la construction de nouvelles installations sportives ou à
+30
+31
+
+Introduite par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020
+(RO 2020 17).
+Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020
+(RO 2020 17).
+
+15
+
+415.01
+
+Sport et activité physique
+
 l’extension d’installations fixes existantes. Elles peuvent atteindre au maximum
 40 % des coûts considérés.
 2 La Confédération peut octroyer des aides pour financer l’acquisition d’installations
@@ -1079,12 +1093,8 @@ l’installation satisfait aux conditions mentionnées à l’art. 43;
 b.
 
 sa construction et son exploitation à long terme sont financièrement assurées;
-15
 
-415.01
 c.
-
-Sport et activité physique
 
 son utilisation à long terme est garantie contractuellement par au moins une
 fédération sportive nationale.
@@ -1114,7 +1124,7 @@ Dispositions générales
 
 Art. 46
 
-Education physique
+Éducation physique
 
 L’éducation physique permet d’acquérir et de développer, dans le cadre du mandat
 général d’éducation et de formation, des capacités et des habiletés sportives.
@@ -1129,8 +1139,14 @@ compte de l’éducation physique.
 
 ment par la Confédération et les cantons.
 
+16
+
+O sur l’encouragement du sport
+
+415.01
+
 Section 2
-Education physique à l’école obligatoire et
+Éducation physique à l’école obligatoire et
 au degré secondaire supérieur
 Art. 48
 
@@ -1142,13 +1158,7 @@ secondaire I dont la fréquentation est rendue obligatoire par la législation c
 2 Sont réputées écoles du degré secondaire II les écoles du degré secondaire supé-
 
 rieur, notamment les gymnases et les écoles de maturité spécialisée.
-16
-
-O sur l’encouragement du sport
-
 Art. 49
-
-415.01
 
 Nombre de leçons
 
@@ -1171,13 +1181,13 @@ disposent d’un plan d’études spécifique au degré scolaire concerné. L’
 
 Section 3
 
-Education physique dans les écoles professionnelles
+Éducation physique dans les écoles professionnelles
 
 Art. 51
 
 Régime obligatoire
 
-En vertu de la loi fédérale du 13 décembre 2002 sur la formation professionnelle30,
+En vertu de la loi fédérale du 13 décembre 2002 sur la formation professionnelle32,
 l’enseignement régulier de l’éducation physique est obligatoire pour les formations
 professionnelles d’une durée de 2 à 4 ans.
 Art. 52
@@ -1185,6 +1195,8 @@ Art. 52
 Nombre de leçons
 
 1 Pour la formation initiale en entreprise, l’éducation physique est répartie sur:
+
+32
 
 a.
 
@@ -1194,24 +1206,7 @@ b.
 
 pour une formation scolaire comptant plus de 520 leçons annuelles de culture générale et de formation professionnelle: 80 leçons au moins.
 
-2 Pour
-
-la formation initiale en école, l’éducation physique comprend au moins
-80 leçons par année scolaire.
-
-3 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)31 fixe
-le nombre de leçons dans les ordonnances sur la formation professionnelle initiale.
-4 Les plans d’études école fixent la répartition des leçons. 4 leçons de sport par jour
-
-au maximum sont imputables aux chiffres minimums fixés aux al. 1 et 2.
-
-30
-31
-
 RS 412.10
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
 
 17
 
@@ -1219,6 +1214,16 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 
 
 Sport et activité physique
 
+2 Pour
+
+la formation initiale en école, l’éducation physique comprend au moins
+80 leçons par année scolaire.
+
+3 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)33 fixe
+le nombre de leçons dans les ordonnances sur la formation professionnelle initiale.
+4 Les plans d’études école fixent la répartition des leçons. 4 leçons de sport par jour
+
+au maximum sont imputables aux chiffres minimums fixés aux al. 1 et 2.
 Art. 53
 
 Plan d’études cadre et plans d’études pour le sport
@@ -1261,6 +1266,10 @@ Membres de la HEFSM
 
 1 Les membres de la HEFSM sont:
 
+33
+
+18
+
 a.
 
 le recteur;
@@ -1276,6 +1285,14 @@ les membres du corps enseignant;
 d.
 
 les collaborateurs scientifiques;
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+O sur l’encouragement du sport
+
+415.01
 
 e.
 
@@ -1296,13 +1313,6 @@ gement spéciales du personnel de la haute école.
 3 Les collaborateurs auxquels l’OFSPO octroie, dans le cadre de leur engagement,
 
 du temps de travail pour la rédaction d’une thèse, sont soumis au code des obligations.
-
-18
-
-O sur l’encouragement du sport
-
-415.01
-
 4 Lorsque du temps de travail est accordé à un collaborateur soumis à un contrat de
 droit public pour rédiger une thèse de doctorat, un accord prévoyant la dissolution de
 son contrat et la conclusion d’un contrat de travail régi par le code des obligations
@@ -1354,6 +1364,12 @@ Prestations de services
 
 La HEFSM fournit des prestations de services en sciences du sport.
 
+19
+
+415.01
+
+Sport et activité physique
+
 Section 2
 
 Filières d’études et de formation
@@ -1369,12 +1385,6 @@ d’un test d’aptitude.
 
 candidature.
 3 Le DDPS fixe les conditions et la procédure d’admission.
-
-19
-
-415.01
-
-Sport et activité physique
 
 Art. 61
 
@@ -1394,7 +1404,7 @@ Filières d’études bachelor et master
 
 professionnelle dans le domaine du sport. Elles comprennent une prestation d’études
 de 180 points ECTS, conformément aux directives de Bologne du 4 décembre
-200332.
+200334.
 2 Les filières d’études master s’inscrivent dans le prolongement des études bachelor
 
 de la HEFSM. Elles comprennent une prestation d’études de 90 à 120 points ECTS,
@@ -1421,6 +1431,18 @@ reste protégé. Les titulaires de ce titre ont également le droit de porter le
 6 Le DDPS règle l’orientation des études, les exigences liées aux diplômes et la
 
 durée des études.
+
+34
+
+20
+
+[RO 2004 3003, 2006 1071, 2008 3603. RO 2015 1627 art. 9]. Voir actuellement les
+Directives de Bologne du 18 mai 2015 (RS 414.205.1).
+
+O sur l’encouragement du sport
+
+415.01
+
 7 L’OFSPO peut édicter des prescriptions sur l’organisation des filières d’études, le
 
 contenu des différentes filières d’études et la réalisation des évaluations de compétence.
@@ -1435,17 +1457,6 @@ spécialisation]), un diplôme de formation postgrade (Diploma of Advanced Studi
 in [désignation de la spécialisation]) ou un diplôme de master postgrade (Master of
 Advanced Studies in [désignation de la spécialisation]).
 2 Sont admises aux filières postgrades les personnes diplômées d’une haute école.
-32
-
-20
-
-[RO 2004 3003, 2006 1071, 2008 3603. RO 2015 1627 art. 9]. Voir actuellement les
-Directives de Bologne du 18 mai 2015 (RS 414.205.1).
-
-O sur l’encouragement du sport
-
-415.01
-
 3 Les étudiants qui ne sont pas diplômés d’une haute école peuvent être admis aux
 
 filières postgrades s’ils fournissent d’une autre manière la preuve de leur aptitude à
@@ -1460,7 +1471,7 @@ Notification des qualifications par une décision
 
 tion de compétences, l’OFSPO rend à sa demande une décision pour autant que les
 conditions fixées à l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative33 soient remplies.
+administrative35 soient remplies.
 2 La direction des études explique au préalable les résultats à l’étudiant.
 3 Les qualifications de fin d’études de bachelor et de master ainsi que des autres
 formations sont notifiées par une décision.
@@ -1494,6 +1505,8 @@ enfreignent le règlement intérieur de l’OFSPO.
 
 2 Les mesures disciplinaires sont:
 
+35
+
 a.
 
 le blâme;
@@ -1505,8 +1518,14 @@ le blâme avec menace d’exclusion des cours et des examens;
 c.
 
 l’exclusion des cours et des examens pour le semestre concerné;
+RS 172.021
 
+21
+
+415.01
 d.
+
+Sport et activité physique
 
 l’exclusion des études.
 
@@ -1527,17 +1546,8 @@ let. d.
 4 La personne concernée a en particulier le droit:
 
 a.
-33
 
 de consulter les documents;
-
-RS 172.021
-
-21
-
-415.01
-
-Sport et activité physique
 
 b.
 
@@ -1562,7 +1572,7 @@ Généralités
 1 L’OFSPO participe à la planification et la coordination de la politique en matière
 
 de recherche selon la loi du 7 octobre 1983 sur l’encouragement de la recherche et
-de l’innovation34.
+de l’innovation36.
 2 Il élabore un plan de recherche pour une durée de 4 ans. Le plan tient compte de la
 
 stratégie de recherche de la HEFSM.
@@ -1583,6 +1593,19 @@ Subventions de recherche
 1 Le DDPS peut, sur demande et dans le cadre des crédits alloués, octroyer des
 
 subventions à des instituts de recherche publics ou privés pour la réalisation de
+36
+
+22
+
+[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99, 2000
+1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651, 2011 4497
+ch. I 1, 2012 3655 ch. I 13, 2013 2639. RO 2013 4425 art. 57 al. 1]. Voir actuellement la
+LF du 14 déc. 2012 (RS 420.1).
+
+O sur l’encouragement du sport
+
+415.01
+
 projets de recherche qui ont un rapport étroit avec des questions actuelles de la
 politique du sport et de l’encouragement du sport.
 2 Les subventions sont en général allouées pour 3 ans au maximum et s’élèvent à
@@ -1598,17 +1621,6 @@ Statistiques
 L’OFSPO peut, en complément des statistiques de l’Office fédéral de la statistique,
 réaliser ou faire réaliser des enquêtes et des études statistiques sur le sport.
 
-34
-
-22
-
-[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99, 2000
-1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651, 2011 4497
-ch. I 1, 2012 3655 ch. I 13, 2013 2639. RO 2013 4425 art. 57 al. 1]. Voir actuellement la
-LF du 14 déc. 2012 (RS 420.1).
-
-O sur l’encouragement du sport
-
 Titre 3
 
 Sport de compétition
@@ -1616,8 +1628,6 @@ Sport de compétition
 Art. 71
 
 Mesures d’encouragement
-
-415.01
 
 1 L’OFSPO encourage le sport d’élite et la relève dans le sport de compétition en
 
@@ -1664,6 +1674,11 @@ montant imputable.
 a.
 
 de l’importance de la manifestation;
+23
+
+415.01
+
+Sport et activité physique
 
 b.
 
@@ -1685,17 +1700,11 @@ verser une contribution financière plus élevée.
 
 des congrès de sport internationaux.
 
-23
-
-415.01
-
-Sport et activité physique
-
 Titre 4
 Chapitre 1
 
-Ethique et sécurité35
-Dopage36
+Éthique et sécurité37
+Dopage38
 
 Art. 73
 
@@ -1725,6 +1734,11 @@ Produits et méthodes interdits
 
 1 Les produits interdits au sens de l’art. 19, al. 3, LESp sont:
 
+37
+38
+
+24
+
 a.
 
 les substances qui figurent en annexe;
@@ -1741,6 +1755,15 @@ d.
 
 les préparations qui contiennent ces substances.
 
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent,
+en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+Introduit par le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent, en
+vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+
+O sur l’encouragement du sport
+
+415.01
+
 2 Les méthodes interdites au sens de l’art. 19, al. 3, LESp, sont les méthodes énumé-
 
 rées en annexe.
@@ -1756,27 +1779,14 @@ fin de la compétition, pendant le temps nécessaire à l’exécution des contr
 
 a.
 
-35
-36
-
-24
-
-par la fédération faîtière du sport suisse et par les fédérations qui lui sont
-affiliées ainsi que par leurs sous-fédérations et associations;
-
-Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent,
-en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-Introduit par le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent, en
-vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-
-O sur l’encouragement du sport
+par la fédération faîtière du sport suisse et par les fédérations qui lui sont affiliées ainsi que par leurs sous-fédérations et associations;
 
 b.
-Art. 76
-
-415.01
 
 en vertu des dispositions d’une fédération internationale ou nationale.
+
+Art. 76
+
 Exigences auxquelles doivent répondre les contrôles antidopage
 
 1 L’agence nationale de lutte contre le dopage établit chaque année une planification
@@ -1826,6 +1836,12 @@ aux normes internationales.
 3 L’autorité chargée du contrôle antidopage signale immédiatement les contrôles
 
 positifs aux instances suivantes:
+25
+
+415.01
+
+Sport et activité physique
+
 a.
 
 l’autorité disciplinaire de la fédération compétente, en lui demandant
@@ -1833,8 +1849,7 @@ d’engager une procédure disciplinaire; et
 
 b.
 
-l’autorité de poursuite pénale compétente, en lui faisant parvenir tous les
-documents nécessaires.
+l’autorité de poursuite pénale compétente, en lui faisant parvenir tous les documents nécessaires.
 
 Art. 78
 
@@ -1845,12 +1860,6 @@ poursuite pénale
 
 d’infraction à l’art. 22 LESp transmettent à l’agence nationale de lutte contre le
 dopage les informations suivantes:
-25
-
-415.01
-
-Sport et activité physique
-
 a.
 
 l’identité (nom, prénom, adresse, date de naissance, nationalité) de la personne inculpée;
@@ -1861,8 +1870,7 @@ le sport et la discipline;
 
 c.
 
-l’identité (nom, prénom, adresse, date de naissance, nationalité) de l’entraîneur, des médecins et des autres personnes qui encadrent la personne
-inculpée;
+l’identité (nom, prénom, adresse, date de naissance, nationalité) de l’entraîneur, des médecins et des autres personnes qui encadrent la personne inculpée;
 
 d.
 
@@ -1883,9 +1891,7 @@ son entrée en vigueur;
 
 h.
 
-les décisions des autorités judiciaires et des autorités de poursuite pénale
-nécessaires, en vertu de l’art. 23, al. 3, LESp, au maintien des droits des
-parties, ainsi que les motifs correspondants;
+les décisions des autorités judiciaires et des autorités de poursuite pénale nécessaires, en vertu de l’art. 23, al. 3, LESp, au maintien des droits des parties, ainsi que les motifs correspondants;
 
 i.
 
@@ -1902,11 +1908,22 @@ b.
 
 elles ne compromettent pas l’instruction pénale.
 
-Chapitre 237 Manipulation de compétitions sportives
+Chapitre 239 Manipulation de compétitions sportives
 Art. 78a
 1 L’OFSPO participe à la coordination des mesures de lutte contre la manipulation
 
 de compétitions sportives.
+39
+
+26
+
+Introduit par le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent, en
+vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+
+O sur l’encouragement du sport
+
+415.01
+
 2 Il adopte les mesures nécessaires dans son domaine de compétence, notamment en
 
 matière de formation, de prévention et de conseil.
@@ -1917,24 +1934,10 @@ de procédures visant à lutter contre la manipulation de compétitions sportive
 organisations sportives doivent en particulier:
 a.
 
-37
-
-26
-
 interdire à leurs membres:
 1. de participer à des paris sportifs ayant pour objet les compétitions
 qu’elles organisent,
-
-Introduit par le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent, en
-vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-
-O sur l’encouragement du sport
-
-2.
-
-415.01
-
-de tirer profit d’informations privilégiées et de diffuser de telles informations;
+2. de tirer profit d’informations privilégiées et de diffuser de telles informations;
 
 b.
 
@@ -1948,7 +1951,7 @@ veiller à ce que les juges et les arbitres qui interviennent dans une compétit
 4 L’OFSPO peut supprimer ou réduire les aides financières octroyées aux organisa-
 
 tions sportives qui violent leurs obligations d’informer au sens de l’art. 64, al. 2, de
-la loi du 29 septembre 2017 sur les jeux d’argent38.
+la loi du 29 septembre 2017 sur les jeux d’argent40.
 
 Titre 5
 
@@ -1958,18 +1961,33 @@ Art. 79
 
 Procédure pour le versement d’aides financières
 
-Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions39 sont applicables.
+Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions41 sont applicables.
 Art. 80
 
-Emoluments et prix pour les prestations de l’OFSPO
+Émoluments et prix pour les prestations de l’OFSPO
 
-1 …40
+1 …42
 2 Des émoluments permettant de couvrir les frais doivent être perçus pour les filières
 postgrades visées à l’art. 63.
 3 L’OFSPO publie une liste de prix pour les prestations commerciales courantes.
 4 Il est habilité à ne pas fournir de nouvelles prestations en cas de retard de paiement
 
 des émoluments.
+
+40
+41
+42
+
+RS 935.51
+RS 616.1
+Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du
+sport, avec effet au 1er janv. 2018 (RO 2017 6601).
+
+27
+
+415.01
+
+Sport et activité physique
 
 Titre 6
 
@@ -1982,47 +2000,28 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-38
-39
-40
-41
-
-l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports41;
-
-RS 935.51
-RS 616.1
-Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du
-sport, avec effet au 1er janv. 2018 (RO 2017 6601).
-[RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
-2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3,
-2011 5227 ch. I 4.2]
-
-27
-
-415.01
-
-Sport et activité physique
+l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports43;
 
 2.
 
 l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des
-sports dans les écoles professionnelles42;
+sports dans les écoles professionnelles44;
 
 3.
 
 l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation
-physique dans les universités43;
+physique dans les universités45;
 
 4.
 
 l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter
-lors des contrôles antidopage44.
+lors des contrôles antidopage46.
 
 Art. 82
 
 Modification du droit en vigueur
 
-…45
+…47
 Art. 83
 
 Dispositions transitoires
@@ -2035,35 +2034,31 @@ droit.
 2 Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente
 
 ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut conclure avec les organisateurs des conventions portant sur un soutien forfaitaire. Ces
-conventions sont valables au plus tard jusqu’au 30 septembre 201446.
+conventions sont valables au plus tard jusqu’au 30 septembre 201448.
 3 Le plan d’études cadre au sens de l’art. 53 doit être établi dans les 2 ans suivant
 
 l’entrée en vigueur de la présente ordonnance. Les plans d’études pour le sport
 doivent être établis dans les 2 ans suivant l’entrée en vigueur du plan d’études cadre.
-Art. 83a47
+Art. 83a49
 
 Disposition transitoire relative à la modification du 20 août 2014
 
 Les conventions visées à l’art. 83, al. 2, sont valables au plus tard jusqu’au
 31 décembre 2015.
-Art. 83b48
-
-Disposition transitoire relative à la modification
-du 11 septembre 2015
-
-Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre 2019 au plus
-tard.
-
-42
 43
+
 44
 45
 46
 47
 48
+49
 
 28
 
+[RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
+2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3,
+2011 5227 ch. I 4.2]
 [RO 1976 1403, 1998 1822 art. 24 al. 1 let. e]
 [RO 1987 1464, 1996 2243 ch I 22 3021]
 [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
@@ -2071,18 +2066,28 @@ Les mod. peuvent être consultées au RO 2012 3967
 Voir aussi l’art. 83a.
 Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014
 (RO 2014 2841).
-Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 3701).
 
 O sur l’encouragement du sport
 
-Art. 84
+Art. 83b50
 
 415.01
+
+Disposition transitoire relative à la modification
+du 11 septembre 2015
+
+Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre 2019 au plus
+tard.
+Art. 84
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
+
+50
+
+Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 3701).
 
 29
 
