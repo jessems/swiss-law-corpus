@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200101-de-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
