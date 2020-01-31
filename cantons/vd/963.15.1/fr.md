@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.15.1"
 title: "RÈGLEMENT d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e6bef476-f4b2-4d26-b17e-29559966b77c/html"
+version: "2020-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/963.15.1?id=7dbafd45-12e5-4673-903e-6b52ff842df8"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21260"
 format: "portal-html"
 ---
@@ -35,7 +35,7 @@ arrête
 
 ###### Art. 2[^2]
 
-<sup>1</sup> L'arrêté du Conseil d'Etat sur le standard de sécurité cantonal[^3] au sens de l'article 2, alinéa 3 LSDIS[^1] fixe pour tout le territoire cantonal les exigences minimales à respecter par les services de défense contre l'incendie et de secours (SDIS) en matière de première intervention, en fonction des critères suivants :
+<sup>1</sup> L'arrêté du Conseil d'Etat sur le standard de sécurité cantonal au sens de l'article 2, alinéa 3, lettre a LSDIS[^1] (ci-après : standard de sécurité SDIS) fixe pour tout le territoire cantonal les exigences minimales à respecter pour les services de défense contre l'incendie et de secours (SDIS) en matière de première intervention, en fonction des critères suivants :
 
 - a. moyens d'intervention ;
 - b. composition de l'effectif d'intervention ;
@@ -43,17 +43,19 @@ arrête
 - d. délais d'intervention ;
 - e. respect des objectifs de protection.
 
-###### Art. 3 Secteurs d'intervention[^4]
+###### Art. 3 Secteurs d'intervention[^3]
 
-<sup>1</sup> Sur la base des délais d'intervention fixés par le standard de sécurité cantonal, l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA) délimite les périmètres des secteurs d'intervention en partenariat avec les communes.
+<sup>1</sup> Sur la base des délais d'intervention fixés par le standard de sécurité SDIS, l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA) délimite les périmètres des secteurs d'intervention en partenariat avec les communes.
 
 # Chapitre III Autorités
 
-###### Art. 4 Commission consultative[^5]
+###### Art. 4 Commission consultative[^4]
 
 <sup>1</sup> En nommant la commission consultative en matière de défense incendie et de secours (CCDIS) au sens de l'article 5 LSDIS[^1] , le Conseil d'Etat veille à une représentation proportionnée des communes, des sapeurs-pompiers et de l'ECA.
 
 <sup>2</sup> La Fédération vaudoise des sapeurs-pompiers est membre de cette commission.
+
+<sup>3</sup> Le Conseil d'Etat nomme un représentant du département en charge de la protection de l'environnement[^5] au sein de la commission.
 
 ###### Art. 5 Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA)
 
@@ -75,7 +77,7 @@ arrête
 - b. la structure et l'organisation de l'état-major du SDIS ;
 - c. les conditions et modalités d'incorporation, ainsi que les dispositions en matière disciplinaire, notamment en ce qui concerne l'exclusion du corps, le retrait d'une fonction ou d'un commandement ;
 - d. le tarif des prestations particulières au sens de l'article 22, alinéa 3 LSDIS[^1] et de l'article 34, alinéa 1 du présent règlement ;
-- e. le tarif des frais d'intervention résultant du déclenchement intempestif d'un système d'alarme prévu à l'article 22, alinéa 4 LSDIS et de l'article 33 du présent règlement.
+- e. ...
 
 ###### Art. 7
 
@@ -158,7 +160,7 @@ arrête
 
 <sup>1</sup> Les détachements de premier secours (DPS) au sens de l'article 11 LSDIS[^1] sont constitués de sapeurs-pompiers au bénéfice d'une formation de base adéquate et d'une formation complémentaire en matière de première intervention, choisis en fonction de leurs capacités, de leur motivation et de leur disponibilité à être engagés en cas d'intervention.
 
-<sup>2</sup> Les DPS sont organisés en un ou plusieurs sites opérationnels. L'ECA détermine le nombre et l'emplacement des sites opérationnels nécessaires au respect du standard de sécurité cantonal, en fonction des secteurs d'intervention des SDIS et des risques. Au minimum un site opérationnel est mis en place pour chaque secteur d'intervention.
+<sup>2</sup> Les DPS sont organisés en un ou plusieurs sites opérationnels. L'ECA détermine le nombre et l'emplacement des sites opérationnels nécessaires au respect du standard de sécurité SDIS, en fonction des secteurs d'intervention des SDIS et des risques. Au minimum un site opérationnel est mis en place pour chaque secteur d'intervention.
 
 <sup>3</sup> Les sites opérationnels sont répartis en plusieurs catégories fixées par l'ECA, en fonction des missions attribuées.
 
@@ -196,9 +198,9 @@ arrête
 
 <sup>4</sup> Ils doivent en tout temps être prêts à être engagés et doivent notamment être rendus opérationnels sans retard après chaque exercice et chaque intervention.
 
-###### Art. 22[^8]
+###### Art. 22 Conduite des interventions[^8]
 
-<sup>1</sup> L'ECA met à disposition du SDIS les équipements, matériel et véhicules nécessaires au respect du standard de sécurité cantonal. Il veille au renouvellement et à l'entretien des équipements, matériel et véhicules nécessaires. Il établit un plan de renouvellement et de maintenance en collaboration avec les communes.
+<sup>1</sup> L'ECA met à disposition du SDIS les équipements, matériel et véhicules nécessaires au respect du standard de sécurité SDIS. Il veille au renouvellement et à l'entretien des équipements, matériel et véhicules nécessaires. Il établit un plan de renouvellement et de maintenance en collaboration avec les communes.
 
 ###### Art. 23 Incorporation et règles de service
 
@@ -265,11 +267,15 @@ arrête
 
 ###### Art. 33 Système d'alarme automatique[^9]
 
-<sup>1</sup> Les montants suivants peuvent être facturés en application de l'article 22, alinéa 4 LSDIS[^1] :
+<sup>1</sup> Les frais d'intervention ou de mise sur pied des sapeurs-pompiers résultant du déclenchement intempestif d'un système de protection contre l'incendie sont facturés à raison d'un forfait de 1'000 fr. par alarme.
 
-- a. 400.00 fr. au maximum par alarme lorsqu'il s'agit de la première alarme survenue durant l'année civile en cours ;
-- b. 800.00 fr. au maximum par alarme pour la deuxième alarme survenue dans l'année civile en cours ;
-- c. 1'200.00 fr. au maximum par alarme dès la troisième alarme survenue dans l'année civile en cours.
+- a. ...
+- b. ...
+- c. ...
+
+<sup>2</sup> Le montant précité est mis à la charge du propriétaire ou de l'exploitant des locaux protégés et recouvré par la commune ou l'entité intercommunale conformément à l'article 22, alinéa 4 LSDIS.
+
+<sup>3</sup> Le montant forfaitaire précité peut être exceptionnellement réduit ou supprimé dans le cas où le propriétaire ou l'exploitant des locaux protégés met à disposition et libère de leurs obligations professionnelles des collaborateurs, afin qu'ils puissent exercer leur activité de sapeurs-pompiers volontaires pendant leurs heures de travail.
 
 ###### Art. 34 Prestations particulières
 
@@ -301,12 +307,12 @@ arrête
 <sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
 
 [^1]: Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15)
-[^2]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020; Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
-[^3]: Arrêté du 15.12.2010 sur le standard de sécurité cantonal en matière de service de défense contre l'incendie et de secours (BLV 963.15.5)
-[^4]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020; Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
-[^5]: Historique: Modif. 1 du 14.11.2018 (Introduction Al. 3; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
-[^6]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Abrogation Al. 1, e; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
-[^7]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Modification Al. 2; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
-[^8]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Modification tArt; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
-[^9]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020; Abrogation Al. 1, a-c; entrée en vigueur au 01.02.2020; Introduction Al. 2-3; entrée en vigueur au 01.02.2020)
-[^10]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020)
+[^3]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020)
+[^4]: Historique: Modif. 1 du 14.11.2018 (Introduction Al. 3; entrée en vigueur au 01.02.2020)
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Historique: Modif. 1 du 14.11.2018 (Abrogation Al. 1, e; entrée en vigueur au 01.02.2020)
+[^7]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 2; entrée en vigueur au 01.02.2020)
+[^8]: Historique: Modif. 1 du 14.11.2018 (Modification tArt; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020)
+[^9]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020; Abrogation Al. 1, a-c; entrée en vigueur au 01.02.2020; Introduction Al. 2-3; entrée en vigueur au 01.02.2020)
+[^10]: Arrêté du 15.12.2010 sur le standard de sécurité cantonal en matière de service de défense contre l'incendie et de secours (BLV 963.15.5)
