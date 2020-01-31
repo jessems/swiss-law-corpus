@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordinanza del 27 giugno 2007 sui diplomi, la formazione, il perfezionamento e l'esercizio della professione nelle professioni mediche universitarie (Ordinanza sulle professioni mediche, OPMed)"
 short: "OPMed"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20180101-it-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20200201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20200201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui diplomi, la formazione, il perfezionamento e
 l’esercizio della professione nelle professioni mediche
 universitarie
 (Ordinanza sulle professioni mediche, OPMed)1
-del 27 giugno 2007 (Stato 1° gennaio 2018)
+del 27 giugno 2007 (Stato 1° febbraio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoversi 2 e 3, 18 capoverso 3, 25 capoverso 2, 33 capoverso 3, 33a
@@ -44,6 +44,7 @@ dente della commissione d’esame competente.
 dello stato civile. Può essere richiesto un duplicato o un facsimile al segretariato della
 Commissione delle professioni mediche (MEBEKO), sezione «Formazione». Il
 duplicato e il facsimile recano la firma del direttore dell’UFSP.5.
+
 Art. 2
 
 Titoli federali di perfezionamento
@@ -129,6 +130,8 @@ Banca dati della MEBEKO
 
 1 La MEBEKO iscrive in una banca dati i dati rilevanti che riguardano:
 
+a.
+
 6
 7
 8
@@ -141,8 +144,6 @@ Banca dati della MEBEKO
 13
 
 2
-
-a.
 
 i diplomi federali di cui all’articolo 5 capoverso 1 LPMed;
 
@@ -163,12 +164,13 @@ Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotta dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
 RS 0.142.112.681
 RS 0.632.31
-Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
-Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
-Abrogati dal n. 2 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla
+Nuovo testo giusta l’all. 2 n. 2 dell’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla
 verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate,
-con effetto dal 1° set. 2013 (RU 2013 2421).
+in vigore dal 1° set. 2013 (RU 2013 2421).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
+Abrogati dall’all. 2 n. 2 dell’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla verifica
+delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con
+effetto dal 1° set. 2013 (RU 2013 2421).
 Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
 
 O sulle professioni mediche
@@ -329,8 +331,8 @@ sulla promozione e sul coordinamento del settore universitario svizzero.18
 4
 
 RS 414.20
-Nuovo testo giusta il n. 3 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014
+Nuovo testo giusta l’all. n. 3 dell’O del 12 nov. 2014 concernente la L sulla promozione e
+sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014
 4137).
 
 O sulle professioni mediche
@@ -403,9 +405,9 @@ Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
 Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5419).
 RS 414.20
-Nuovo testo giusta il n. 3 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014
-4137).
+Nuovo testo giusta l’all. n. 3 dell’O del 12 nov. 2014 concernente la L sulla promozione e
+sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4137).
 
 5
 
@@ -417,13 +419,16 @@ Professioni mediche
 
 accreditamento al più tardi due anni prima della scadenza del periodo di validità
 dell’accreditamento.25
+
 3 ...26
 4 L’organo di accreditamento avvia la valutazione esterna non appena riceve la
 
 domanda di accreditamento.
+
 5 Le decisioni di accreditamento, i rapporti peritali e i rapporti dell’organo di accre-
 
 ditamento sono pubblicati in rete dall’istanza di accreditamento.
+
 6 Per concretizzare il criterio di accreditamento di cui all’articolo 25 capoverso 1
 
 lettera b LPMed, il DFI definisce gli standard di qualità in un’ordinanza.
@@ -446,10 +451,9 @@ Eccezione concernente le conoscenze linguistiche secondo
 l’articolo 33a LPMed
 
 1 Le persone che esercitano una professione medica universitaria possono esercitare
+temporaneamente la loro professione sotto sorveglianza specialistica senza provare di
+possedere le conoscenze linguistiche secondo l’articolo 11a, se:28
 
-temporaneamente la loro professione nel settore pubblico o in quello privato sotto
-sorveglianza specialistica senza provare di possedere le conoscenze linguistiche
-secondo l’articolo 11a, se:
 a.
 
 ciò s’impone per assicurare l’assistenza ai pazienti;
@@ -470,12 +474,15 @@ entro un anno.
 25
 26
 27
+28
 
 6
 
 Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
 Abrogato dal n. I dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4651).
 Introdotta dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020
+(RU 2020 49).
 
 O sulle professioni mediche
 
@@ -509,7 +516,7 @@ principale della persona che esercita una professione medica universitaria siano
 sufficienti ai fini dell’iscrizione. In caso di dubbio, la MEBEKO può esigere una
 prova della padronanza della lingua.
 
-Sezione 3b:28
+Sezione 3b:29
 Esigenze minime relative alla formazione finalizzata all’ottenimento
 di un diploma secondo l’articolo 33a capoverso 2 lettera a LPMed
 Art. 11d
@@ -518,7 +525,7 @@ all’esercizio di una professione medica universitaria sotto vigilanza professi
 secondo la LPMed è iscritto nel registro delle professioni mediche solo se si fonda su
 una formazione che soddisfa le seguenti esigenze minime:
 
-28
+29
 
 a.
 
@@ -564,9 +571,9 @@ Designazione della professione
 1 Per le professioni di medico, medico-dentista, farmacista, chiropratico o veterinario
 
 il titolo professionale è determinato secondo il testo ufficiale dei diplomi federali e il
-testo dei diplomi esteri riconosciuti conformemente alla direttiva 2005/36/CE29. I
+testo dei diplomi esteri riconosciuti conformemente alla direttiva 2005/36/CE30. I
 diplomi esteri riconosciuti possono essere usati anche nel tenore e nella lingua
-nazionale dello Stato che li ha rilasciati, con menzione del Paese d’origine.30
+nazionale dello Stato che li ha rilasciati, con menzione del Paese d’origine.31
 2 I titoli federali di perfezionamento e quelli esteri riconosciuti devono essere usati
 nelle designazioni elencate nei seguenti allegati:
 
@@ -584,28 +591,28 @@ allegato 3 per la professione di chiropratico;
 
 d.
 
-allegato 3a per la professione di farmacista.31
+allegato 3a per la professione di farmacista.32
 
 2bis Possono anche essere usati sinonimi correnti, purché non diano adito a malintesi. I
+
 titoli di perfezionamento esteri riconosciuti possono essere utilizzati anche nel tenore
 e nella lingua nazionale dello Stato che li ha rilasciati, con menzione del Paese
-d’origine.32
+d’origine.33
+
 3 I diplomi e i titoli di perfezionamento esteri non riconosciuti conformemente alla
-
-direttiva 2005/36/CE non possono essere utilizzati per designare la professione.33
+direttiva 2005/36/CE non possono essere utilizzati per designare la professione.34
 4 Le persone di cui all’articolo 36 capoverso 3 LPMed possono usare il loro diploma e
-
 il loro titolo di perfezionamento nel tenore e nella lingua nazionale dello Stato che li
 ha rilasciati, con menzione del Paese d’origine e una traduzione in una lingua
 nazionale svizzera.
 5 I Cantoni adottano i provvedimenti necessari.
 
-29
-
 30
+
 31
 32
 33
+34
 
 8
 
@@ -625,55 +632,56 @@ O sulle professioni mediche
 
 811.112.0
 
-Art. 1334
+Art. 1335
 Art. 14
 
 Esercizio della professione per titolari di diplomi e titoli
 di perfezionamento rilasciati da Stati non membri dell’UE
-e da Stati non membri dell’AELS35
+e da Stati non membri dell’AELS36
 
 1 Le persone di cui all’articolo 36 capoverso 3 LPMed con un diploma o un titolo di
 
 perfezionamento rilasciato da uno Stato con cui la Svizzera non ha concluso un
-accordo sul riconoscimento reciproco possono esercitare la loro professione nel
-settore privato sotto la propria responsabilità professionale se:
+accordo sul riconoscimento reciproco possono esercitare la loro professione sotto la
+propria responsabilità professionale se:
 a.
 
-insegnano in un ospedale nell’ambito di un ciclo di studio o di perfezionamento accreditato ed esercitano la loro professione in tale ospedale nel settore
-privato sotto la propria responsabilità professionale; oppure
+insegnano in un ospedale nell’ambito di un ciclo di studio o di perfezionamento accreditato ed esercitano la loro professione in tale ospedale sotto la
+propria responsabilità professionale; oppure
 
 b.
 
-esercitano la loro professione in una regione in cui è comprovato un insufficiente approvvigionamento di cure medico-sanitarie.36
+esercitano la loro professione in una regione in cui è comprovato un insufficiente approvvigionamento di cure medico-sanitarie.37
 
 2 Per provare l’equivalenza professionale e istituzionale, le persone di cui all’articolo
-
 36 capoverso 3 LPMed presentano alla competente autorità cantonale di vigilanza un
 attestato di equivalenza della MEBEKO per il loro diploma o titolo di perfezionamento.
-3 L’autorizzazione si estende unicamente all’attività concreta esercitata in un determinato ospedale o studio medico.
+3 L’autorizzazione si estende unicamente all’attività concreta esercitata in un deter-
+
+minato ospedale o studio medico.
 
 Sezione 5: Emolumenti
 Art. 15
 1 Gli emolumenti sono disciplinati nell’allegato 5.
 2 Laddove è fissato un quadro tariffario, l’emolumento si calcola in funzione del
+
 tempo impiegato. La tariffa oraria oscilla da 90 a 200 franchi secondo la funzione
 esercitata dalla persona che esegue il lavoro.
 3 In casi motivati, l’autorità che decide può chiedere un congruo anticipo delle spese.
-4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
-
-zioni dell’ordinanza generale dell’8 settembre 200437 sugli emolumenti.
-
-34
+4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200438 sugli emolumenti.
 
 35
+
 36
 37
+38
 
-Abrogato dal n. 2 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla
+Abrogato dall’all. 2 n. 2 dell’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla
 verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate,
 con effetto dal 1° set. 2013 (RU 2013 2421).
 Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
-Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020
+(RU 2020 49).
 RS 172.041.1
 
 9
@@ -687,39 +695,41 @@ Art. 16
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 ottobre 2001 38 sul perfezionamento e sul riconoscimento dei
+L’ordinanza del 17 ottobre 2001 39 sul perfezionamento e sul riconoscimento dei
 diplomi e dei titoli di perfezionamento delle professioni mediche è abrogata.
 Art. 17
 
 Modifica del diritto vigente
 
-...39
+...40
 Art. 18
 
 Disposizioni transitorie
 
-1 a 8 …40
+1 a 8 ...41
 9 Per l’ammissione al perfezionamento conformemente all’articolo 19 capoverso 1
 
 LPMed, il superamento del primo esame intercantonale in chiropratica equivale al
 conseguimento di un diploma federale corrispondente.
-Art. 18a41
+Art. 18a42
 
 Disposizioni transitorie della modifica del 17 novembre 2010
 
-1 ...42
+1 ...43
 2 Le persone che hanno conseguito un titolo federale di perfezionamento in medicina
 
 generale o interna prima dell’entrata in vigore della modifica del 17 novembre 2010
 possono continuare a usare il titolo federale di perfezionamento precedente oppure
 conseguire, su domanda, il nuovo titolo federale di perfezionamento in medicina
 interna generale, senza alcuna condizione.
-3 ...43
+3 ...44
+
 4 Le persone che hanno conseguito un titolo di perfezionamento di diritto privato in
 
 farmacia d’officina o d’ospedale prima dell’istituzione dei titoli federali di perfezionamento corrispondenti possono utilizzare la designazione di farmacista specialista in
 farmacia d’officina o d’ospedale.
-Art. 18b44
+
+Art. 18b45
 
 Disposizioni transitorie della modifica del 5 aprile 2017
 
@@ -730,13 +740,13 @@ della professione di farmacista e che fino a tale data non avevano conseguito un
 federale di perfezionamento possono, nei tre anni successivi all’entrata in vigore di
 tale modifica, richiedere un titolo federale di perfezionamento in farmacia d’officina,
 purché:
-38
 39
 40
 41
 42
 43
 44
+45
 
 10
 
@@ -777,10 +787,10 @@ d’ospedale.
 possono essere rilasciati solo dopo l’accreditamento dei cicli di perfezionamento
 corrispondenti.
 4 Sono esonerati dall’obbligo di fornire la prova di cui all’articolo 11c e dall’obbligo
+
 di pagare gli emolumenti di cui al numero 3b dell’allegato 5, se al momento
 dell’entrata in vigore della modifica del 5 aprile 2017 erano già iscritti nel registro
 delle professioni mediche:
-
 a.
 
 i titolari di diplomi e di titoli di perfezionamento federali, per l’iscrizione delle
@@ -804,12 +814,12 @@ La presente ordinanza entra in vigore il 1° settembre 2007.
 
 Professioni mediche
 
-Allegato 145
+Allegato 146
 (art. 2 cpv. 1 lett. a e b nonché art. 10)
 
 Perfezionamento dei medici
 1. Specializzazioni e relativa durata secondo l’articolo 25 della direttiva
-2005/36/CE46
+2005/36/CE47
 anestesiologia
 
 5 anni
@@ -902,9 +912,9 @@ chirurgia oro-maxillo-facciale
 
 6 anni
 
-45
-
 46
+
+47
 
 12
 
@@ -1021,12 +1031,12 @@ chirurgia toracica
 
 Professioni mediche
 
-Allegato 247
+Allegato 248
 (art. 2 cpv. 1 lett. c e art. 10)
 
 Perfezionamento del medico-dentista
 1. Specializzazioni e relativa durata secondo l’articolo 35 della direttiva
-2005/36/CE48
+2005/36/CE49
 ortodonzia
 
 4 anni
@@ -1044,8 +1054,8 @@ medicina dentaria ricostruttiva
 
 3 anni
 
-47
 48
+49
 
 14
 
@@ -1056,16 +1066,16 @@ Cfr. nota a piè di pagina relativa all’all. 1 n. 1.
 O sulle professioni mediche
 
 811.112.0
-Allegato 349
+Allegato 350
 (art. 2 cpv. 1 lett. d e art. 10)
 
 Perfezionamento dei chiropratici
 Specializzazione e relativa durata in chiropratica secondo gli articoli
-10–15 della direttiva 2005/36/CE50
+10–15 della direttiva 2005/36/CE51
 chiropratica specialistica
 
-49
 50
+51
 
 2½ anni
 
@@ -1079,19 +1089,19 @@ Cfr. nota a piè di pagina relativa all’all. 1 n. 1.
 
 Professioni mediche
 
-Allegato 3a51
+Allegato 3a52
 (art. 2 cpv. 1 lett. e nonché art. 10)
 
 Perfezionamento dei farmacisti
 Specializzazioni e relativa durata in farmacia secondo gli articoli 10–15
-della direttiva 2005/36/CE52
-2 anni
+della direttiva 2005/36/CE53
 farmacia d’officina
+2 anni
 farmacia d’ospedale
 3 anni
 
-51
 52
+53
 
 16
 
@@ -1105,9 +1115,9 @@ secondo l’allegato III Sezione A dell’Accordo di libero scambio (RS 0.142.11
 
 O sulle professioni mediche
 
-Allegato 453
+Allegato 454
 
-53
+54
 
 Abrogato dal n. II cpv. 3 dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015
 (RU 2014 4651).
@@ -1118,7 +1128,7 @@ Abrogato dal n. II cpv. 3 dell’O del 28 nov. 2014, con effetto dal 1° gen. 20
 
 Professioni mediche
 
-Allegato 554
+Allegato 555
 (art. 15)
 
 Emolumenti
@@ -1159,8 +1169,8 @@ della MEBEKO secondo l’articolo 33a capoverso 2 LPMed
 
 3. Per il riconoscimento di titoli di perfezionamento esteri e l’iscrizione
 nella banca dati della MEBEKO::
-a. procedura secondo l’articolo 21 capoverso 1 LPMed
 800–1000
+a. procedura secondo l’articolo 21 capoverso 1 LPMed
 b. ...
 c. duplicato
 150
@@ -1177,13 +1187,13 @@ e la loro iscrizione nel registro delle professioni mediche secondo
 l’articolo 11c
 50–100
 
-54
+55
 
 18
 
-Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 nov. 2008 sugli esami LPMed (RU 2008
-6007). Aggiornato dai n. II cpv. 1 delle O del 28 nov. 2014 (RU 2014 4651) e del 5 apr.
-2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
+Nuovo testo giusta l’all. 2 n. 2 dell’O del 26 nov. 2008 sugli esami LPMed (RU 2008 6007).
+Aggiornato dai n. II cpv. 1 delle O del 28 nov. 2014 (RU 2014 4651) e del 5 apr. 2017, in
+vigore dal 1° gen. 2018 (RU 2017 2705).
 
 811.112.0
 
