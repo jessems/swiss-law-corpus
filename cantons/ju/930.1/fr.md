@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "930.1"
 title: "Loi sur les activités économiques"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/48315/fr"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9103"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 930.1
 
 Loi
-sur les activités économiques
+sur les activités économiques (LAEco)23)
 du 26 septembre 2007
 
 Le Parlement de la République et Canton du Jura,
@@ -147,14 +147,14 @@ Procédure
 Art. 8 La requête en obtention d'une autorisation doit être adressée à
 l'autorité communale du lieu où est sise l'exploitation, 60 jours avant le début
 de cette activité. Cette autorité procède aux constatations nécessaires et
-transmet la requête sans tarder, avec son préavis, au Service des arts et
-métiers et du travail.
+transmet la requête sans tarder, avec son préavis, au Service de l'économie
+et de l'emploi26).
 
 Décision
 
-Art. 9 1 Sous réserve de dispositions spéciales, le Service des arts et
-métiers et du travail octroie les autorisations au sens de la présente loi et en
-fixe les conditions.
+Art. 9 1 Sous réserve de dispositions spéciales, le Service de l'économie et
+de l'emploi26) octroie les autorisations au sens de la présente loi et en fixe
+les conditions.
 2
 
 Il est également l'autorité compétente au sens de l'article 13, alinéa 1,
@@ -162,15 +162,18 @@ lettres a et b de l'ordonnance fédérale du 10 novembre 1999 sur l'activité à
 titre professionnel de mandataire visant à la conclusion d'un mariage ou à
 l'établissement d'un partenariat stable entre des personnes venant de
 l'étranger ou s'y rendant7).
-3
+2bis Lors de l'octroi d'une autorisation de pratiquer le commerce itinérant à
 
-La Police cantonale octroie les autorisations de pratiquer le commerce
-itinérant aux personnes domiciliées à l'étranger ainsi que les autorisations
-au sens de la loi fédérale sur les armes6).
+une personne domiciliée à l'étranger, il informe systématiquement la Police
+cantonale.24)
 
 3
 
 930.1
+
+3 La Police cantonale octroie les autorisations au sens de la loi fédérale sur
+
+les armes6).25)
 4
 
 Le Gouvernement peut déléguer, par voie d'ordonnance, à une autre
@@ -185,7 +188,7 @@ modification ou l'utilisation d'une construction relative à une activité soumi
 2 Dans le cadre de la procédure coordonnée en matière d’octroi du permis
 
 de construire conformément à la loi sur les constructions et l’aménagement
-du territoire8), le Service des arts et métiers et du travail formule ses
+du territoire8), le Service de l'économie et de l'emploi26) formule ses
 remarques en matière de protection des travailleurs; il délivre les
 autorisations spéciales.
 L’autorisation au sens de la présente loi fait partie intégrante de la
@@ -447,8 +450,8 @@ TITRE SEPTIEME : Autorité de surveillance
 Autorité de
 surveillance
 
-Art. 31 Le Service des arts et métiers et du travail surveille l'application de
-la présente loi et de ses dispositions d'exécution, pour autant que la
+Art. 31 Le Service de l'économie et de l'emploi26) surveille l'application de la
+présente loi et de ses dispositions d'exécution, pour autant que la
 surveillance ne soit pas exercée par une autre autorité.
 
 Surveillance
@@ -496,8 +499,8 @@ service.
 Emoluments
 
 Art. 34 1 Le Parlement fixe, par voie de décret, un tarif-cadre concernant les
-décisions rendues par le Service des arts et métiers et du travail et le
-contrôle des activités soumises à la présente loi.
+décisions rendues par le Service de l'économie et de l'emploi26) et le contrôle
+des activités soumises à la présente loi.
 2
 
 L'autorité chargée de l'octroi des autorisations fixe le montant de
@@ -589,7 +592,7 @@ Art. 47 La présente loi est soumise au référendum facultatif.
 Entrée en
 vigueur
 
-Art. 48 Le Gouvernement fixe la date d'entrée en vigueur 15) de la présente
+Art. 48 Le Gouvernement fixe la date d'entrée en vigueur15) de la présente
 loi.
 Delémont, le 26 septembre 2007
 
@@ -626,10 +629,18 @@ suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011(RSJU 271.1)
 2012
 18) RS 210
 19) Introduit(e) par le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1 er août 2013
-20) Nouvelle teneur selon le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1er août
+20) Nouvelle teneur selon le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1 er août
 2013
 21) Introduite par le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1 er janvier 2014
 22) RS 935.91
+23) Nouvelle teneur du titre selon le ch. I de la loi du 30 octobre 2019, en vigueur depuis le
+1er février 2020
+24) Introduit par le ch. I de la loi du 30 octobre 2019, en vigueur depuis le 1er février 2020
+25) Nouvelle teneur selon le ch. I de la loi du 30 octobre 2019, en vigueur depuis le
+1er février 2020
+26) Nouvelle dénomination selon les articles 36 et suivants du décret d'organisation du
+Gouvernement et de l'administration cantonale du 25 octobre 1990, en vigueur depuis le
+1er juin 2015
 2)
 
 12
