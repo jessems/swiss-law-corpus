@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.111"
 title: "Verordnung über die Aargauische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/3623/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/193701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1077"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 453.111
 
 Verordnung
-über die Aargauische Maturitätsschule für Erwachsene
-Vom 9. September 1991 (Stand 1. August 2017)
+über die Aargauische Maturitätsschule für Erwachsene *
+(V AME)
+Vom 9. September 1991 (Stand 1. Februar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 3, 34
@@ -32,15 +33,13 @@ beide Geschlechter.
 Die Ausbildung gliedert sich in einen Grundkurs von einem Semester und in einen
 Aufbaukurs von sechs Semestern.
 2
-Sie umfasst Grundlagen-, Schwerpunkt- und Ergänzungsfächer gemäss dem Reglement über die Anerkennung von gymnasialen Maturitätsausweisen sowie die obligatorischen Fächer. Das konkrete Fächerangebot und die Anzahl Wochenlektionen sind
-in der Stundentafel im Anhang festgelegt. *
+Sie umfasst Grundlagen-, Schwerpunkt- und Ergänzungsfächer gemäss dem Reglement über die Anerkennung von gymnasialen Maturitätsausweisen sowie die obligatorischen Fächer. Die Anhänge regeln die Stundentafeln und die Lehrpläne. *
 § 2
 Unterricht
 1
 Der Unterricht findet in der Regel am Mittwoch und am Samstag statt. *
 2
 Im Verlauf der Ausbildung wird mindestens eine Studienwoche durchgeführt. *
-
 1)
 2)
 
@@ -48,7 +47,7 @@ SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 13 S. 600
+Bd. 13 S. 600
 
 1
 
@@ -75,8 +74,7 @@ Die Studierenden haben ein Studiengeld von Fr. 1'000.– pro Semester zu bezahle
 § 6
 Schularzt
 1
-Ein vom Regierungsrat bestellter Schularzt berät den Rektor und die Studierenden
-in Fragen der Gesundheit.
+Ein vom Regierungsrat bestellter Schularzt berät die Schulleitung und die Studierenden in Fragen der Gesundheit. *
 
 2. Studierende
 § 7
@@ -88,7 +86,8 @@ Voraussetzungen für die Aufnahme in die Aargauische Maturitätsschule für Erwa
 In Ausnahmefällen ist der Eintritt nach vollendetem 19. Lebensjahr möglich. Die
 Arbeit im Haushalt wird der Berufsarbeit gleichgestellt.
 2
-Vor dem Eintritt findet ein Aufnahmegespräch durch den Rektor statt. Das Aufnah megespräch hat beratenden Charakter.
+Vor dem Eintritt kann ein Aufnahmegespräch durch die Schulleitung stattfinden.
+Das Aufnahmegespräch hat beratenden Charakter. *
 3
 Eintritte sind nur auf Semesteranfang möglich.
 § 8
@@ -96,7 +95,7 @@ b) Eintritt in den Grundkurs *
 1
 Der Eintritt in den Grundkurs erfolgt ohne Aufnahmeprüfung. *
 2
-Die Rektorin oder der Rektor entscheidet über die Aufnahme. Bei zu vielen Anmeldungen können Kandidierende zurückgestellt werden. *
+Die Schulleitung entscheidet über die Aufnahme. Bei zu vielen Anmeldungen können Kandidierende zurückgestellt werden. *
 
 2
 
@@ -106,15 +105,14 @@ c) Eintritt in den Aufbaukurs *
 1
 Der Eintritt in den Aufbaukurs kann höchstens bis zum Beginn des 3. Aufbausemesters erfolgen. *
 2
-Der Kandidat lässt sich vom Rektor darüber beraten, welches Semester seinem
-Ausbildungsstand entspricht.
+Die Kandidierenden lassen sich von der Schulleitung darüber beraten, welches Semester ihrem Ausbildungsstand entspricht. *
 3
 …*
 4
 Der Übertritt erfolgt prüfungsfrei ins entsprechende Semester aus Maturitätsschulen des Zweiten Bildungsweges mit eidgenössischer Anerkennung oder mit gleichem
 Lehrmaterial.
 5
-Die Rektorin oder der Rektor entscheidet über die Aufnahme. *
+Die Schulleitung entscheidet über die Aufnahme. *
 § 10 *
 
 …
@@ -139,23 +137,22 @@ zählt, sind ausgeschlossen. *
 § 13
 Urlaub
 1
-Der Rektor kann den Studierenden aus wichtigen Gründen Urlaub gewähren.
+Die Schulleitung kann den Studierenden aus wichtigen Gründen Urlaub gewähren. *
 § 14
 Absenzen
 1
-Über Absenzen ist der Fachlehrer zu informieren.
+Über Absenzen ist die Fachlehrperson zu informieren. *
 2
 In jeder Klasse wird von einer beziehungsweise einem Studierenden eine Absenzenliste geführt. Diese wird von Fachlehrpersonen am Ende einer Stunde visiert. *
-§ 15
-Austritt
-1
-Die Studierenden können jederzeit aus der Schule austreten.
 
 3
 
 453.111
+§ 15
+Austritt
+1
+Die Studierenden können jederzeit aus der Schule austreten.
 2
-
 Beim Austritt während des Semesters werden Semesterbeitrag und Schulgeld nicht
 zurückerstattet. *
 3
@@ -166,7 +163,7 @@ Disziplinarwesen und Rechtsmittel richten sich nach dem Mittelschuldekret.
 § 17
 Vertreter der Studierenden
 1
-Die Studierenden einer Klasse wählen auf die Dauer eines Schuljahres einen Klassensprecher, der die Klasse gegenüber der Lehrerschaft und dem Rektor vertritt.
+Die Studierenden einer Klasse wählen auf die Dauer eines Schuljahres eine Klas sensprecherin oder einen Klassensprecher, welche oder welcher die Klasse gegenüber der Lehrerschaft und der Schulleitung vertritt. *
 2
 Die Klassensprecherinnen und Klassensprecher treffen sich zu regelmässigen Sitzungen mit der Schulleitung. *
 
@@ -194,16 +191,17 @@ Die Klassensprecherinnen und Klassensprecher treffen sich zu regelmässigen Sitz
 1
 In Bezug auf die Organe der Aargauischen Maturitätsschule für Erwachsene gelten
 die einschlägigen Bestimmungen der Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai 2010 1).
-§ 24 *
 1)
 
 4
 
-…
-
 SAR 423.121
 
 453.111
+§ 24 *
+
+…
+
 § 25 *
 
 …
@@ -247,10 +245,11 @@ SAR 423.121
 Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1992 in Kraft.
-§ 35 * Übergangsbestimmung
+§ 35 *
 1
-Für die Anstellungsverhältnisse der Hauptlehrkräfte, die über den Zeitpunkt der Inkraftsetzung dieser Verordnungsänderung (15. Februar 1995) weiterbestehen, ist bis
-zum Ablauf der laufenden Amtsperiode das bisherige Recht weiterhin anwendbar.
+…*
+
+Übergangsbestimmung
 
 5
 
@@ -413,16 +412,49 @@ Anhang 2
 03.05.2017
 03.05.2017
 03.05.2017
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
 
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
+01.02.2020
 
 Ingress
 § 5 Abs. 1
 Anhang 1
 Anhang 1a
+Erlasstitel
+§ 1a Abs. 2
+§ 6 Abs. 1
+§ 7 Abs. 2
+§ 8 Abs. 2
+§ 9 Abs. 2
+§ 9 Abs. 5
+§ 13 Abs. 1
+§ 14 Abs. 1
+§ 17 Abs. 1
+§ 35 Abs. 1
 
 Änderung
 eingefügt
@@ -474,88 +506,148 @@ geändert
 geändert
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
-AGS Bd. 14 S. 696
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2005 S. 285
-AGS 2008 S. 167
-AGS 2008 S. 167
-AGS 2008 S. 167
-AGS 2008 S. 167
-AGS 2008 S. 167
-AGS 2010 S. 190
-AGS 2010 S. 190
-AGS 2010 S. 190
-AGS 2010 S. 190
-AGS 2010 S. 190
-AGS 2010 S. 190
-AGS 2013/3-22
-AGS 2013/3-22
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
+Bd. 14 S. 696
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+1998 S. 47
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2005 S. 285
+2008 S. 167
+2008 S. 167
+2008 S. 167
+2008 S. 167
+2008 S. 167
+2010 S. 190
+2010 S. 190
+2010 S. 190
+2010 S. 190
+2010 S. 190
+2010 S. 190
+2013/3-22
+2013/3-22
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
+2019/3-16
 
 7
+
+453.111
+Beschluss
+15.05.2019
+15.05.2019
+15.05.2019
+
+8
+
+Inkrafttreten
+01.02.2020
+01.02.2020
+01.02.2020
+
+Element
+Anhang 1a
+Anhang 1b
+Anhang 2
+
+Änderung
+Inhalt geändert
+eingefügt
+Inhalt geändert
+
+AGS Fundstelle
+2019/3-16
+2019/3-16
+2019/3-16
 
 453.111
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlasstitel
 Ingress
 Ingress
 § 1a
+§ 1a Abs. 2
 § 1a Abs. 2
 § 2 Abs. 1
 § 2 Abs. 2
 §4
 §5
 § 5 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 2
 §8
 § 8 Abs. 1
 § 8 Abs. 2
+§ 8 Abs. 2
 §9
 § 9 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 3
+§ 9 Abs. 5
 § 9 Abs. 5
 § 10
 § 11
 § 12 Abs. 2
 § 12 Abs. 3
+§ 13 Abs. 1
+§ 14 Abs. 1
 § 14 Abs. 2
 § 15 Abs. 2
 § 15 Abs. 3
 § 16
+§ 17 Abs. 1
 § 17 Abs. 2
 § 18
 § 19
@@ -577,38 +669,48 @@ Titel 4.3.
 § 32
 § 33
 § 35
+§ 35 Abs. 1
 Anhang 1
 Anhang 1a
 Anhang 1a
-Anhang 2
-
-8
+Anhang 1a
+Anhang 1b
 
 Beschluss
+15.05.2019
 19.05.2010
 03.05.2017
 07.01.1998
 19.05.2010
+15.05.2019
 07.01.1998
 07.01.1998
 14.05.2008
 11.05.2005
 03.05.2017
+15.05.2019
+15.05.2019
 07.01.1998
 07.01.1998
+14.05.2008
+15.05.2019
+07.01.1998
+07.01.1998
+15.05.2019
+19.05.2010
+14.05.2008
+15.05.2019
+19.05.2010
+07.01.1998
+07.01.1998
+07.01.1998
+15.05.2019
+15.05.2019
 14.05.2008
 07.01.1998
 07.01.1998
 19.05.2010
-14.05.2008
-19.05.2010
-07.01.1998
-07.01.1998
-07.01.1998
-14.05.2008
-07.01.1998
-07.01.1998
-19.05.2010
+15.05.2019
 14.05.2008
 13.10.2004
 13.10.2004
@@ -630,36 +732,48 @@ Beschluss
 13.10.2004
 13.10.2004
 19.10.1994
+15.05.2019
 03.05.2017
 10.04.2013
 03.05.2017
-10.04.2013
+15.05.2019
+15.05.2019
 
 Inkrafttreten
+01.02.2020
 01.08.2010
 01.08.2017
 16.02.1998
 01.08.2010
+01.02.2020
 16.02.1998
 16.02.1998
 01.08.2008
 01.08.2005
 01.08.2017
+01.02.2020
+01.02.2020
 16.02.1998
 16.02.1998
+01.08.2008
+01.02.2020
+16.02.1998
+16.02.1998
+01.02.2020
+01.08.2010
+01.08.2008
+01.02.2020
+01.08.2010
+16.02.1998
+16.02.1998
+16.02.1998
+01.02.2020
+01.02.2020
 01.08.2008
 16.02.1998
 16.02.1998
 01.08.2010
-01.08.2008
-01.08.2010
-16.02.1998
-16.02.1998
-16.02.1998
-01.08.2008
-16.02.1998
-16.02.1998
-01.08.2010
+01.02.2020
 01.08.2008
 01.01.2005
 01.01.2005
@@ -681,36 +795,48 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 15.02.1995
+01.02.2020
 01.08.2017
 01.08.2013
 01.08.2017
-01.08.2013
+01.02.2020
+01.02.2020
 
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
-aufgehoben
 geändert
 aufgehoben
-totalrevidiert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -732,64 +858,108 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 aufgehoben
 eingefügt
 Inhalt geändert
-Name und Inhalt geändert
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2010 S. 190
-AGS 2017/5-21
-AGS 1998 S. 47
-AGS 2010 S. 190
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 2008 S. 167
-AGS 2005 S. 285
-AGS 2017/5-21
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 2008 S. 167
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 2010 S. 190
-AGS 2008 S. 167
-AGS 2010 S. 190
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 2008 S. 167
-AGS 1998 S. 47
-AGS 1998 S. 47
-AGS 2010 S. 190
-AGS 2008 S. 167
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2010 S. 190
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS 2004 S. 274
-AGS Bd. 14 S. 696
-AGS 2017/5-21
-AGS 2013/3-22
-AGS 2017/5-21
-AGS 2013/3-22
+2019/3-16
+2010 S. 190
+2017/5-21
+1998 S. 47
+2010 S. 190
+2019/3-16
+1998 S. 47
+1998 S. 47
+2008 S. 167
+2005 S. 285
+2017/5-21
+2019/3-16
+2019/3-16
+1998 S. 47
+1998 S. 47
+2008 S. 167
+2019/3-16
+1998 S. 47
+1998 S. 47
+2019/3-16
+2010 S. 190
+2008 S. 167
+2019/3-16
+2010 S. 190
+1998 S. 47
+1998 S. 47
+1998 S. 47
+2019/3-16
+2019/3-16
+2008 S. 167
+1998 S. 47
+1998 S. 47
+2010 S. 190
+2019/3-16
+2008 S. 167
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2010 S. 190
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+2004 S. 274
+Bd. 14 S. 696
+2019/3-16
+2017/5-21
+2013/3-22
+2017/5-21
+2019/3-16
+2019/3-16
+
+9
 
 453.111
-Anhang 1a 1 (Stand 1. August 2017)
+Element
+Anhang 2
+
+Beschluss
+10.04.2013
+
+Inkrafttreten
+01.08.2013
+
+Anhang 2
+
+15.05.2019
+
+01.02.2020
+
+10
+
+Änderung
+Name und Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+2013/3-22
+2019/3-16
+
+453.111
+Anhang 1a 1 (Stand 1. Februar 2020)
+Dieser Anhang gilt für die Studierenden, die den Lehrgang vor Februar 2020 begonnen haben.
+
 1. Stundentafel
 Aargauische Maturitätsschule für Erwachsene
 
@@ -797,8 +967,7 @@ Grundlagenfächer
 1
 Deutsch
 2
-Französisch oder
-Italienisch
+Französisch oder Italienisch
 3
 Englisch
 4
@@ -817,9 +986,10 @@ Geografie
 Gestalten
 11 Schwerpunktfach
 Latein
-Span. oder Ital. oder
-Franz.
-Physik und Anwendungen der Mathematik
+Spanisch oder Italienisch
+oder Französisch
+Physik und Anwendungen
+der Mathematik
 Wirtschaft und Recht
 
 1)
@@ -960,29 +1130,12 @@ VI.
 
 2
 
-Anhang 1a zur Verordnung über die Aargauische Maturitätsschule für Erwachsene vom
-9. September 1991 (SAR 453.111)
+Anhang 1a zur Verordnung über die Aargauische Maturitätsschule für Erwachsene (V AME)
+vom 9. September 1991 (SAR 453.111)
 
 1
 
 453.111
-12 Ergänzungsfach
-Geschichte
-Geografie
-Biologie
-Chemie
-13 Maturaarbeit
-Obligatorische Fächer
-14
-Einführung Wirtschaft/ Recht
-15
-Fächerübergreifender
-Kurs
-16
-Obligatorische PPP 1)
-17
-Arbeitstechnik
-
 GK
 
 I.
@@ -997,6 +1150,12 @@ V.
 
 VI.
 
+12 Ergänzungsfach
+Geschichte
+Geografie
+Biologie
+Chemie
+
 -
 
 -
@@ -1019,6 +1178,8 @@ VI.
 2
 2
 2
+
+13 Maturaarbeit
 
 -
 
@@ -1079,23 +1240,338 @@ VI.
 
 *
 -
+
+Obligatorische Fächer
+14
+Einführung Wirtschaft/ Recht
+15
+Fächerübergreifender
+Kurs
+16
+Obligatorische PPP 1)
+17
+Arbeitstechnik
 
 1 Studienwoche (48 Stunden verteilt auf 4 Semester)
 1)
 
 Philosophie/Pädagogik/Psychologie
 * Veranstaltungen der PPP
-** Für die Fertigstellung und Besprechung der am Ende des 2. Aufbausemesters
-zu verfassenden Semesterarbeit stehen im 3. Aufbausemester 7 Lektionen zur
-Verfügung.
+** Für die Fertigstellung und Besprechung der am Ende des 2. Aufbausemesters zu
+verfassenden Semesterarbeit stehen im 3. Aufbausemester 7 Lektionen zur Verfügung.
 
 2
 
-Anhang 2*)
+453.111
+Anhang 1b * (Stand 1. Februar 2020)
 
-SAR 453.111
+1. Stundentafel
+Aargauische Maturitätsschule für Erwachsene
+GK
 
-AGS 2013/3-22
+1.
+
+2.
+
+1
+1
+1
+2
+1
+1
+1
+1
+-
+
+2
+1
+1
+2
+1
+1
+1
+1
+1
+2
+
+1
+1
+1
+2
+1
+1
+1
+1
+1
+2
+
+1
+1
+
+1
+1
+
+1
+1
+
+-
+
+1
+
+-
+
+12 Ergänzungsfach
+Geschichte
+Geografie
+Biologie
+Chemie
+13 Maturaarbeit
+
+Grundlagenfächer
+1
+Deutsch
+2
+Französisch oder Italienisch
+3
+Englisch
+4
+Mathematik
+5
+Biologie
+6
+Chemie
+7
+Physik
+8
+Geschichte
+9
+Geografie
+10 Bildnerisches Gestalten
+11 Schwerpunktfach
+Latein
+Spanisch oder Italienisch oder
+Französisch
+Physik und Anwendungen der
+Mathematik
+Wirtschaft und Recht
+
+*
+
+3.
+4.
+Semester
+
+5.
+
+6.
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+-
+
+2
+2
+2
+2
+-
+
+2
+2
+2
+2
+-
+
+1
+1
+
+1
+1
+
+2
+2
+
+2
+2
+
+-
+
+2
+
+2
+
+2
+
+2
+
+-
+
+-
+
+2
+
+2
+
+2
+
+2
+
+-
+
+-
+
+-
+
+-
+
+1
+1
+1
+1
+
+1
+1
+1
+1
+
+2
+2
+2
+2
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1
+
+1
+
+2
+1
+1
+1
+1
+1
+2
+1
+1
+3)
+
+Anhang 1b zur Verordnung über die Aargauische Maturitätsschule für Erwachsene (V AME)
+vom 9. September 1991 (SAR 453.111)
+
+1
+
+453.111
+
+Obligatorische Fächer
+14
+Einführung Wirtschaft/
+Recht
+15
+Informatik
+16
+Fächerübergreifender
+Kurs
+17
+Obligatorische PPP 1)
+18
+Arbeitstechnik
+Anzahl Wochenlektionen
+
+GK
+
+1.
+
+2.
+
+3.
+4.
+Semester
+
+5.
+
+6.
+
+-
+
+1
+
+1
+
+-
+
+-
+
+-
+
+-
+
+1
+-
+
+1
+-
+
+2
+1
+
+1
+
+-
+
+-
+
+-
+
+1
+13
+
+18
+
+18
+
+1
+19
+
+1
+20
+
+2)
+
+2)
+
+21
+
+25
+
+1 Studienwoche (48 Stunden verteilt auf 4 Semester)
+1)
+2)
+3)
+
+2
+
+Philosophie/Pädagogik/Psychologie
+Veranstaltungen der PPP
+Für die Fertigstellung und Besprechung der am Ende des 2. Aufbausemesters zu verfassenden Semesterarbeit stehen im 3. Aufbausemester 7 Lektionen zur Verfügung.
+
+453.111
+
+Anhang 2
 
 Aargauische Maturitätsschule für Erwachsene
 
@@ -1104,10 +1580,8 @@ für
 Erwachsene
 
 Lehrpläne
-
-*)
-
-Dieser Anhang gilt für Schülerinnen und Schüler, die den Maturitätslehrgang im Schuljahr 2013/14 beginnen.
+März 2013
+(Aktualisierung März 2019)
 
 Lehrplan für das Grundlagenfach Deutsch
 Stundendotation
@@ -6831,8 +7305,8 @@ Charakterisierung von Reinstoffen
 Löslichkeit, Schmelztemperatur,
 Siedetemperatur…
 Konzept der kleinsten Teilchen
-•
 erklären, dass es für jeden Stoff
+•
 - Stoffe und ihre Eigenschaften
 kleinste Teilchen gibt und diese die
 - Reinstoffe, Gemische,
@@ -14926,3 +15400,307 @@ Finanzierung
 kantonaler_lehrplan_ame_wir_v18_20121114.doc
 
 Seite 16
+
+LEHRPLAN FÜR DAS OBLIGATORISCHES FACH INFORMATIK AN DER
+AARGAUISCHEN MATURITÄTSSCHULE FÜR ERWACHSENE1
+
+Im Gegensatz zu den Tagesmittelschulen beträgt die Stundendotation nicht 3 Jahreslektionen, sondern
+4 Semesterlektionen (2 Jahreslektionen). Die Lerngebiete werden so aufgesplittet, dass maximale Synergien mit anderen Fächern möglich sind. Im Grundkurs soll exemplarisch anhand der Such- und Sortieralgorithmen ein erster Zugang zum Lerngebiet Algorithmen und Programmierung gezeigt werden.
+Dieses wird später eingesetzt, um praktisch im Internet effiziente Suchen und Recherchen durchführen
+zu können.
+Um der verminderten Lektionenmenge Rechnung zu tragen, werden folgende Massnahmen umgesetzt:
+- Der Bereich 3. Systeme, Vernetzung und Sicherheit, Abschnitt 3.3 Verschlüsselung, wird nur kurz
+und oberflächlich thematisiert. Dies, weil der komplexe mathematische Hintergrund noch nicht erarbeitet und begriffen werden kann. Das Thema wird für Studierende mit Schwerpunktfach Physik und
+Anwendungen der Mathematik später nochmals aufgenommen.
+- Der Bereich 3. Systeme, Vernetzung und Sicherheit, Abschnitt 3.4 Sicherheit, wird nur kurz thematisiert. Dies, weil unsere erwachsenen Studierenden in der Arbeitswelt intergiert sind, und von dieser
+Stelle resp. von Berufslehren oder anderen Ausbildungen Vorwissen haben und davon profitieren
+können.
+- Der Bereich 5. Aspekte der Informationsgesellschaft, Abschnitt 5.2 Kollaboration, wird weggelassen.
+Verantwortlich dafür sind Zeitgründe (weniger Lektionen), logistische Gründe (nur 2 Schultage), die
+Studierenden kommen aus verschiedenen Ecken des Kantons) und Berufsgründe (verschiedene
+Kollaborationsformen auch im Zusammenhang mit Informatik treffen erwachsene Studierende, die
+in der Arbeitswelt integriert sind, an ihrem Arbeitsplatz an). Aus diesem Grund wurde auch die entsprechende übergeordnete Sozialkompetenz (Lösungen in Gruppen erarbeiten) weggelassen. Stattdessen wurde der Punkt Lösungen unter Einbezug der aktuellen rechtlichen und gesellschaftlichen
+Situation des modernen Kommunikationszeitalters entwickeln und hinterfragen formuliert, um an die
+Erfahrungen der Studierenden anzuknüpfen.
+- Der Bereich 2. Daten, Information, Wissen, Abschnitt 2.3 Datenbanken, wird nur passiv gezeigt. Im
+bestehenden Zeitrahmen ist es nicht realistisch, dass aktiv eine Datenbankabfragesprache gelernt
+und eingesetzt wird.
+- Auf Grund der Anregungen aus dem Validierungsprozess wurden einzelne Punkte als Wahloptionen
+markiert. Davon soll jeweils mindestens eine Option umgesetzt werden. Da die überfachlichen Kompetenzen anhand von verschiedenen Lerngebieten erarbeitet werden können, ist diese Reduktion
+unbedenklich. Im Sinn von ‘Less is more’ werden so zwar weniger Gebiete, diese dafür fundierter
+erarbeitet.
+
+1 Dieser Lehrplanteil für das Fach Informatik (obligatorisches Fach) gilt für Studierende, die den Grundkurs ab
+
+Februar 2020 beziehungsweise das Aufbaustudium ab Schuljahr 2020/21 beginnen.
+
+1
+
+LEHRPLAN OBLIGATORISCHES FACH INFORMATIK
+A. STUNDENDOTATION
+Semester
+Wochenstunden
+
+1
+1
+
+2
+1
+
+3
+2
+
+4
+0
+
+5
+0
+
+6
+0
+
+7
+0
+
+B. DIDAKTISCHE KONZEPTION
+(1) Beitrag des Faches zur gymnasialen Bildung, allgemeine Bildungsziele
+Im Kern beruht die Informatik auf der Erkenntnis, dass jegliche Information in Form von digitalen Daten
+repräsentiert und mithilfe programmierbarer Automaten beliebig manipuliert und weiterverarbeitet werden kann. Aufgrund der Allgemeingültigkeit dieser Grundidee und der Allgegenwärtigkeit digitaler Geräte ist es nicht verwunderlich, dass die Informatik zunehmend in allen Bereichen des Lebens sowie in
+allen wissenschaftlichen Fachrichtungen Einzug hält. Im obligatorischen Fach Informatik wird ein grundlegendes Verständnis der automatischen Verarbeitung digitaler Information vermittelt. Dies erlaubt es,
+Charakteristika und Stellenwert der Informatik zu erkennen und einzuordnen sowie Einsatzmöglichkeiten der Informatik zu nutzen als auch technisch und ethisch zu beurteilen.
+Im obligatorischen Fach Informatik kommt dem Programmieren ein zentraler Stellenwert zu. Indem die
+Studierenden den Computer als programmierbaren Automaten kennen lernen, erlangen sie praktische
+Fähigkeiten in Planung und algorithmischer Problemlösung. Sie erfahren Modellierung und Simulation
+als wissenschaftliche Methode neben Theorie und Experiment. Dadurch fördert der Informatikunterricht
+universelle Kompetenzen wie systematische Problemlösungsstrategien, strukturiertes Denken und präzises Arbeiten, lässt aber auch Raum für Kreativität und eröffnet neue Gestaltungsmöglichkeiten. Diese
+praktischen Erfahrungen bilden zudem die Basis für vertiefte Einblicke in die technischen Hintergründe
+der modernen Informationsgesellschaft, beispielsweise die Repräsentation und Verwaltung digitaler Daten, den Zusammenhang zwischen Hardware und Software, die Kommunikation zwischen digitalen Geräten, die digitale Modellbildung und die Organisation und Absicherung vernetzter Systeme. Einsicht in
+deren Zusammenspiel bildet die Voraussetzung für verantwortungsvollen Einsatz.
+Diese Kenntnisse vermitteln einerseits die Kompetenz, existierende Softwarelösungen effektiv, aber
+auch kritisch zu nutzen, und ermöglichen andererseits eine fundierte Beurteilung von Chancen und Gefahren digitaler Technologien. Der Informatikunterricht leistet damit einen wichtigen Beitrag sowohl zur
+allgemeinen Studierfähigkeit als auch zur Gesellschaftsreife.
+
+(2) Beitrag des Fachs zu den überfachlichen Kompetenzen
+Das obligatorische Grundlagenfach Informatik fördert besonders
+Reflexive Fähigkeit
+-
+
+Strukturiert denken
+Mit unterschiedlichen Abstraktionsebenen umgehen
+Eigene Lösungswege formal beschreiben und kritisch analysieren
+Erkennen, welche Vorteile und Schwierigkeiten exaktes Arbeiten mit sich bringt
+
+Sozialkompetenz
+-
+
+Bereit sein, Problemstellungen von verschiedenen Seiten zu betrachten und kritisch zu beurteilen
+Lösungen unter Einbezug der aktuellen rechtlichen und gesellschaftlichen Situation des modernen
+Kommunikationszeitalters entwickeln und hinterfragen
+
+Sprachkompetenz
+-
+
+Natürliche Sprache in eine formale Sprache übersetzen und umgekehrt
+Sachverhalte und Abläufe präzise beschreiben
+
+2
+
+Interessen
+-
+
+Informatikmittel nicht nur anwenden, sondern auch verstehen wollen
+Informatiklösungen kritisch beurteilen und hinterfragen
+Ausdauer, Sorgfalt und Kreativität bei der Erarbeitung von Lösungen zeigen
+Teile der Wirklichkeit in einem digitalen Modell abbilden
+Sich mit Automatisierungsprojekten auseinandersetzen
+
+IKT-Kompetenzen
+-
+
+Sich in Informatikanwendungen selbständig und rasch zurechtfinden
+Ursachen von Problemen und Fehlern systematisch und zielgerichtet eruieren
+
+3
+
+C. SEMESTER-LEHRPLÄNE
+Grundkurs
+1. Lerngebiet: Systeme, Vernetzung und Sicherheit
+Grobinhalte
+
+
+
+
+
+
+
+
+
+Fachliche Kompetenzen
+
+Die Studierenden können
+Aufbau eines Computers
+ die Architektur eines Computers und die wichKomponenten des Computers und
+tigsten Komponenten und Schnittstellen bederen Funktionsweise
+schreiben.
+Wahloption 1: Was ist ein
+ das Zusammenspiel zwischen Hardware, BeBetriebssystem?
+triebssystem und Anwendungsprogrammen erklären (Wahloption 1).
+Lokale Netzwerke
+Internet
+ eine einfache Netzwerkumgebung skizzieren.
+Wahloption 2: Grundlagen der
+ das Zusammenspiel von Netzwerken erklären.
+Verschlüsselung
+ die Übermittlung und Adressierung von Daten
+in Computernetzwerken beschreiben.
+Wahloption 3: Passwörter und
+
+Verschlüsselungsmethoden erkennen und verZertifikate
+wenden (Wahloption 2).
+Sicherheitsaspekte im Umgang mit
+ die Sicherheit von Verschlüsselungsverfahren
+Computern
+und Passwörtern einschätzen (Wahloption 3).
+
+
+Sicherheitsrisiken erkennen und erklären.
+
+2. Lerngebiet: Daten, Information, Wissen
+Grobinhalte
+
+
+
+
+Zahlensysteme
+ASCII - Code
+EAN und andere Codes
+
+Fachliche Kompetenzen
+Die Studierenden können
+ Zahlen- und Zeichendarstellungen erklären und
+einfache Umwandlungen durchführen.
+ Den Unterschied von Codierung und Komprimierung erklären.
+ Verschiedene Codes erklären.
+
+3. Lerngebiet: Algorithmen und Programmieren
+Grobinhalte
+
+
+
+
+Wahloption 1: Suchalgorithmen
+Wahloption 2: Sortieralgorithmen
+Suche mittels Suchmaschine, die
+logische Vernüpfungen erlaubt
+
+Fachliche Kompetenzen
+Die Studierenden können
+ Verschiedene Suchalgorithmen erklären
+(Wahloption 1).
+ Verschiedene Sortieralgorithmen erklären
+(Wahloption 2).
+ Bedeutung von Suchen und Sortieren in unserer Informationsgesellschaft erfassen.
+ Theoretisches Wissen in der praktischen Situation der Recherche und Suche im Internet anwenden.
+ Logische Operatoren in einer Suchmaschine
+anwenden.
+
+4
+
+1. Aufbausemester
+1. Lerngebiet: Daten, Informationen, Wissen
+Grobinhalte
+
+
+
+
+Daten und Informationen
+Code, Syntax und Semantik
+Dateiformate
+
+Fachliche Kompetenzen
+Die Studierenden können
+ digitale und analoge Datenverarbeitung unterscheiden.
+ Information und Daten voneinander abgrenzen.
+ Code, Syntax, Semantik voneinander abgrenzen.
+ verschiedene Dateiformate anhand einfacher
+Beispiele erklären.
+
+2. Lerngebiet: Modellierung und Simulation
+Grobinhalte
+
+
+
+Modelle aus verschiedenen
+Disziplinen
+Verschiedene Simulationen
+
+Fachliche Kompetenzen
+Die Studierenden können
+ Unterschiede und Beziehungen zwischen
+der Wirklichkeit und ihren Modellen erklären.
+ einfache Simulationen durchführen und die
+Ergebnisse interpretieren.
+
+Querverweise: Verschiedene Modellierungen aus Wirtschaft, Biologie, Geographie, Physik.
+
+3. Lerngebiet: Aspekte der Informationsgesellschaft
+Grobinhalte
+
+
+
+
+Rechtslage im Internet
+Wahloption 1: Datenschutz
+Wahloption 2: Datennutzung
+
+Fachliche Kompetenzen
+Die Studierenden können
+ Grenzen, Chancen und Risiken der
+Automatisierung einschätzen.
+ Grenzen, Chancen und Risiken der
+heutigen Informationsgesellschaft
+erkennen und einschätzen.
+ Verschiedener Rechtslagen im Internet
+bewusst sein (Copyright, Datennutzung,
+etc.).
+ wichtige Datennutzungs-Rechte und deren
+Grenzen verstehen, Datenschutz-Rechte
+einfordern (Wahloption 1).
+ Interessen der Gesellschaft, aber auch von
+kommerziellen Akteuren und von
+Kriminellen im Internet bewerten und darauf
+reagieren (Wahloption 2).
+
+5
+
+2. Aufbausemester
+Lerngebiet: Algorithmen und Programmieren
+Grobinhalte
+
+
+
+
+Kenntnis einer Programmiersprache,
+deren Struktur und Syntax
+Kenntnis von Datenstrukturen
+Verschiedene Algorithmen
+
+Fachliche Kompetenzen
+Die Studierenden können
+ die wesentlichen Strukturelemente einer
+Programmiersprache einsetzen.
+ modular programmieren.
+ syntaktische und semantische Fehler in
+einem Programm erkennen und korrigieren.
+ elementare und strukturierte Datentypen
+einsetzen.
+ für einfache Probleme geeignete
+Datenstrukturen verwenden.
+ einen Algorithmus auf verschiedene Arten
+beschreiben.
+ einfache Algorithmen interpretieren.
+ Lösungen für einfache Probleme aus verschiedenen Anwendungsgebieten mit eigenen Algorithmen formulieren.
+
+Querverweise: Die gewählten Programme und Codefragmente sollen aus verschiedenen Disziplinen stammen.
+
+6
