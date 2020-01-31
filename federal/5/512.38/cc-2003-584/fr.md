@@ -5,691 +5,348 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2003-584-20200201-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-concernant le sport militaire1
-
 512.38
 
-du 29 octobre 2003 (Etat le 1er janvier 2018)
+Ordonnance<br>concernant le sport militaire**[^1]**
+
+du 29 octobre 2003 (Etat le 1<sup>er</sup> février 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 16, al. 2, let. c, et 30, al. 1, de la loi du 17 juin 2011
-sur l’encouragement du sport2,
-vu les art. 41, al. 3, 51, al. 4, 62, al. 3, et 150, al. 1, de la loi du 3 février 1995
-sur l’armée3,4
+
+vu les art. 16, al. 2, let. c, et 30, al. 1, de la loi du 17 juin 2011<br>sur l’encouragement du sport[^2],<br>vu les art. 41, al. 3, 51, al. 4, 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée[^3],[^4]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1[^5] Sport militaire pour les militaires
 
-Art. 15
+<sup>1</sup> Le sport militaire vise à encourager les qualités physiques et militaires ainsi que l’esprit de camaraderie des militaires.
 
-Sport militaire pour les militaires
+<sup>2</sup> A cet effet, la troupe organise ou participe à des cours et à des concours.
 
-1 Le sport militaire vise à encourager les qualités physiques et militaires ainsi que
+###### Art. 2[^6] Service militaire visant à améliorer les performances des sportifs d’élite
 
-l’esprit de camaraderie des militaires.
-2 A cet effet, la troupe organise ou participe à des cours et à des concours.
+Le service militaire doit offrir aux sportifs d’élite la possibilité d’améliorer leurs performances.
 
-Art. 26
+###### Art. 3 Compétence
 
-Service militaire visant à améliorer les performances
-des sportifs d’élite
+<sup>1</sup> Les cours et les concours hors du service de la troupe relèvent de la compétence du Groupement Défense.
 
-Le service militaire doit offrir aux sportifs d’élite la possibilité d’améliorer leurs
-performances.
-Art. 3
+<sup>2</sup> Le Groupement Défense est responsable des services militaires visant à améliorer les performances des sportifs d’élite. L’Office fédéral du sport conseille et soutient le Groupement Défense dans le domaine sportif.[^7]
 
-Compétence
+# Chapitre 2 Cours et concours hors du service
 
-1 Les cours et les concours hors du service de la troupe relèvent de la compétence du
+## Section 1 Championnats de l’armée et concours de tir de l’armée
 
-Groupement Défense.
-2 Le Groupement Défense est responsable des services militaires visant à améliorer
+###### Art. 4 Organisation
 
-les performances des sportifs d’élite. L’Office fédéral du sport conseille et soutient
-le Groupement Défense dans le domaine sportif.7
-RO 2003 4019
-1
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-2
-RS 415.0
-3
-RS 510.10
-4
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7493).
-5
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-6
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-7
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
+<sup>1</sup> Le Groupement Défense peut organiser chaque année des championnats de l’armée.
 
-1
+<sup>2</sup> Le concours de tir de l’armée a lieu dans le cadre de la Fête fédérale de tir.
 
-512.38
+<sup>3</sup> Le Groupement Défense désigne les commandants.
 
-Instruction militaire
+###### Art. 5[^8] Participation
 
-Chapitre 2
-Section 1
+<sup>1</sup> Peuvent participer aux concours: les militaires, les anciens militaires et les membres du Corps des gardes-frontière.
 
-Cours et concours hors du service
-Championnats de l’armée et concours de tir de l’armée
+<sup>2</sup> Lors de la publication, des contingents peuvent être attribués à chaque groupe de participants.
 
-Art. 4
+<sup>3</sup> La participation est possible au plus jusqu’à l’âge de 65 ans révolus.[^9]
 
-Organisation
+###### Art. 5a[^10]
 
-1 Le
-
-Groupement Défense peut organiser chaque année des championnats de
-l’armée.
-
-2 Le concours de tir de l’armée a lieu dans le cadre de la Fête fédérale de tir.
-3 Le Groupement Défense désigne les commandants.
-
-Art. 58
-
-Participation
-
-1 Peuvent
-
-participer aux concours: les militaires, les anciens militaires et les
-membres du Corps des gardes-frontière.
-
-2 Lors de la publication, des contingents peuvent être attribués à chaque groupe de
-
-participants.
-3 La participation est possible au plus jusqu’à l’âge de 65 ans révolus.9
-
-Art. 5a10
-Art. 6
-
-Frais d’organisation
+###### Art. 6 Frais d’organisation
 
 Le décompte des frais d’organisation doit être établi dans le cadre des crédits budgétisés et accordés.
 
-Section 2
+## Section 2 Conseil International du Sport Militaire[^11]
 
-Conseil International du Sport Militaire11
+###### Art. 7 Activités du CISM
 
-Art. 7
+<sup>1</sup> La Suisse, en sa qualité de membre du Conseil International du Sport Militaire (CISM), participe aux concours de cette organisation.[^12]
 
-Activités du CISM
+<sup>2</sup> Des cours d’entraînement peuvent être organisés pour préparer les concours du CISM.
 
-1 La Suisse, en sa qualité de membre du Conseil International du Sport Militaire
+<sup>3</sup> Le Groupement Défense désigne le chef de délégation et nomme les délégués suisses ainsi que les représentants dans les différents comités et commissions.
 
-(CISM), participe aux concours de cette organisation.12
-2 Des cours d’entraînement peuvent être organisés pour préparer les concours du
+<sup>4</sup> …[^13]
 
-CISM.
-
-8
-9
-10
-11
-12
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2667).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 2667). Abrogé par le ch. I de l’O du
-21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-
-512.38
-
-Sport militaire. O
-
-3 Le Groupement Défense désigne le chef de délégation et nomme les délégués suis-
-
-ses ainsi que les représentants dans les différents comités et commissions.
-4 …13
-
-Art. 8
-
-Organisation de concours du CISM en Suisse
+###### Art. 8 Organisation de concours du CISM en Suisse
 
 L’organisation de concours du CISM en Suisse doit se faire conformément aux dispositions de ce dernier relatives aux concours.
 
-Section 3
+## Section 3 Concours internationaux de l’armée
 
-Concours internationaux de l’armée
-
-Art. 9
-
-Grandes manifestations internationales de sport militaire
+###### Art. 9 Grandes manifestations internationales de sport militaire
 
 Sont reconnues comme grandes manifestations internationales de sport militaire:
-a.
 
-Patrouille des Glaciers (PDG);
+- a. Patrouille des Glaciers (PDG);
+- b.[^14] …
+- c. Swiss Tank Challenge (STC);
+- d. Swiss Air Force Competition (SAFC).
 
-b.14 …
-c.
-
-Swiss Tank Challenge (STC);
-
-d.
-
-Swiss Air Force Competition (SAFC).
-
-Art. 10
-
-Organisation
+###### Art. 10 Organisation
 
 Le Groupement Défense désigne les organisateurs.
-Art. 11
 
-Participation
+###### Art. 11 Participation
 
-1 Les grandes manifestations internationales de sport militaire sont ouvertes à tous
+<sup>1</sup> Les grandes manifestations internationales de sport militaire sont ouvertes à tous les militaires.[^15]
 
-les militaires.15
-2 Les
+<sup>2</sup> Les organisateurs peuvent former des catégories d’invités pour les militaires d’armées étrangères, pour d’anciens militaires, pour les membres du Corps des gardes-frontière et ceux des corps de police.
 
-organisateurs peuvent former des catégories d’invités pour les militaires
-d’armées étrangères, pour d’anciens militaires, pour les membres du Corps des gardes-frontière et ceux des corps de police.
+<sup>2bis</sup> En outre, des concurrents civils peuvent être admis à la PDG. Sont également réputés concurrents civils, dès l’âge de 65 ans révolus, les militaires, les militaires d’armées étrangères, les anciens militaires, les membres du Corps des gardes-frontière et ceux des corps de police.[^16]
 
-3 Lors de la publication, des contingents peuvent être attribués à chaque groupe de
+<sup>3</sup> Lors de la publication, des contingents peuvent être attribués à chaque groupe de participants.[^17]
 
-participants.16
-4 La participation est possible au plus jusqu’à l’âge de 65 ans révolus.17
+<sup>4</sup> La participation est possible au plus jusqu’à l’âge de 65 ans révolus. Cette limite d’âge n’est pas applicable aux concurrents civils de la PDG.[^18]
 
-13
-14
-15
-16
-17
-
-Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-
-3
-
-512.38
-Art. 12
-
-Instruction militaire
-
-Frais d’organisation
+###### Art. 12 Frais d’organisation
 
 Le décompte des frais d’organisation doit être établi dans le cadre des crédits budgétisés et accordés.
-Art. 13
 
-Participation de délégations d’armées étrangères
+###### Art. 13 Participation de délégations d’armées étrangères
 
-Le Groupement Défense décide, dans le cadre des crédits autorisés, de l’invitation
-de délégations d’armée étrangères à des concours en Suisse.
-Art. 14
+Le Groupement Défense décide, dans le cadre des crédits autorisés, de l’invitation de délégations d’armée étrangères à des concours en Suisse.
 
-Participation à des concours d’armées étrangères
+###### Art. 14 Participation à des concours d’armées étrangères
 
-1 Le Groupement Défense décide, dans le cadre des crédits autorisés, de la partici-
+<sup>1</sup> Le Groupement Défense décide, dans le cadre des crédits autorisés, de la participation de délégations de l’armée à des concours d’armées étrangères.
 
-pation de délégations de l’armée à des concours d’armées étrangères.
-2 …18
+<sup>2</sup> …[^19]
 
-Section 4
+## Section 4 Cours de sport militaire facultatifs
 
-Cours de sport militaire facultatifs
+###### Art. 15 Organisation
 
-Art. 15
+<sup>1</sup> Le Groupement Défense peut organiser des cours de sport militaire facultatifs d’été et d’hiver. Les dates de ces cours sont publiées chaque année au tableau des cours.
 
-Organisation
+<sup>2</sup> Ces cours sont destinés à l’amélioration des conditions générales et à l’enseignement des connaissances des techniques de sport actuelles. L’instruction se fait sous les formes pratique et théorique.
 
-1 Le Groupement Défense peut organiser des cours de sport militaire facultatifs d’été
+<sup>3</sup> Les cours durent cinq jours au maximum, les cours de cadres deux jours au plus.
 
-et d’hiver. Les dates de ces cours sont publiées chaque année au tableau des cours.
-2 Ces cours sont destinés à l’amélioration des conditions générales et à l’enseigne-
+###### Art. 16 Participants
 
-ment des connaissances des techniques de sport actuelles. L’instruction se fait sous
-les formes pratique et théorique.
-3 Les cours durent cinq jours au maximum, les cours de cadres deux jours au plus.
+<sup>1</sup> Les cours de sport militaire sont ouverts à tous les militaires.
 
-Art. 16
+<sup>2</sup> Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans révolus peuvent également être admis en participant aux frais.[^20]
 
-Participants
+<sup>3</sup> …[^21]
 
-1 Les cours de sport militaire sont ouverts à tous les militaires.
-2 Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans
+<sup>4</sup> La participation à un cours de sport militaire d’été et à un cours de sport militaire d’hiver est autorisée, avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par année.
 
-révolus peuvent également être admis en participant aux frais.19
-3 …20
-4 La participation à un cours de sport militaire d’été et à un cours de sport militaire
+## Section 5 Cours alpins facultatifs
 
-d’hiver est autorisée, avec toutefois un maximum de deux cours facultatifs, au sens
-des art. 15 et 17, par année.
+###### Art. 17 Organisation
 
-18
-19
-20
+<sup>1</sup> Le Centre de compétences du Service alpin de l’armée peut organiser des cours alpins d’été facultatifs et des cours alpins d’hiver facultatifs. Les dates de ces cours sont publiées chaque année au tableau des cours.
 
-4
+<sup>2</sup> Il inculque, dans ses cours, des parties de l’instruction alpine. L’instruction doit s’effectuer sous les formes pratique et théorique.
 
-Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+<sup>3</sup> Les cours durent cinq jours au maximum, les cours de cadres deux jours au plus.
 
-512.38
+###### Art. 18 Participation
 
-Sport militaire. O
+<sup>1</sup> Les cours sont ouverts à tous les militaires qui disposent de l’instruction militaire adéquate.
 
-Section 5
+<sup>2</sup> Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans révolus peuvent également être admis en participant aux frais.[^22]
 
-Cours alpins facultatifs
+<sup>3</sup> …[^23]
 
-Art. 17
+<sup>4</sup> La participation à un cours alpin d’été et à un cours alpin d’hiver est autorisée, avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par année.
 
-Organisation
+## Section 6 Concours militaires aux fêtes cantonales de tir
 
-1 Le Centre de compétences du Service alpin de l’armée peut organiser des cours
+###### Art. 19 Organisation
 
-alpins d’été facultatifs et des cours alpins d’hiver facultatifs. Les dates de ces cours
-sont publiées chaque année au tableau des cours.
-2 Il inculque, dans ses cours, des parties de l’instruction alpine. L’instruction doit
+Des concours militaires peuvent être organisés dans le cadre de fêtes cantonales de tir.
 
-s’effectuer sous les formes pratique et théorique.
-3 Les cours durent cinq jours au maximum, les cours de cadres deux jours au plus.
-
-Art. 18
-
-Participation
-
-1 Les cours sont ouverts à tous les militaires qui disposent de l’instruction militaire
-
-adéquate.
-2 Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans
-
-révolus peuvent également être admis en participant aux frais.21
-3 …22
-4 La participation à un cours alpin d’été et à un cours alpin d’hiver est autorisée,
-
-avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par
-année.
-
-Section 6
-
-Concours militaires aux fêtes cantonales de tir
-
-Art. 19
-
-Organisation
-
-Des concours militaires peuvent être organisés dans le cadre de fêtes cantonales de
-tir.
-Art. 2023
-
-Participation
+###### Art. 20[^24] Participation
 
 La participation est possible au plus jusqu’à l’âge de 65 ans révolus.
-Art. 21
 
-Subvention de la Confédération
+###### Art. 21 Subvention de la Confédération
 
-La Confédération verse, dans le cadre des crédits autorisés, une subvention de dix
-francs pour la subsistance de chaque militaire participant.
+La Confédération verse, dans le cadre des crédits autorisés, une subvention de dix francs pour la subsistance de chaque militaire participant.
 
-21
-22
-23
+## Section 7 Personnel nécessaire à l’organisation des cours et des concours
 
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
+###### Art. 22 Recrutement des commissaires et du personnel de service
 
-5
+<sup>1</sup> Il faut engager des militaires comme commissaires et comme personnel de service dans les cours et dans les concours. Ils peuvent accomplir ce service également sur base facultative.
 
-512.38
+<sup>2</sup> D’anciens militaires âgés de moins de 65 ans révolus peuvent, au besoin, être engagés comme commissaires volontaires ou comme personnel de service.[^25]
 
-Instruction militaire
+###### Art. 23 Conditions-cadres pour les commissaires et pour le personnel de service
 
-Section 7
-Personnel nécessaire à l’organisation des cours et des concours
-Art. 22
+<sup>1</sup> Si les commissaires et le personnel de service engagés pour l’organisation proviennent d’une troupe en service qui assure leur subsistance, seule l’indemnité de pension réduite pour quatre jours au maximum peut être décomptée.
 
-Recrutement des commissaires et du personnel de service
+<sup>2</sup> Lorsque des unités de troupe entières, des corps de troupe ou des écoles sont engagés pour l’organisation de concours, la subsistance des militaires concernés doit être assurée par la cuisine de troupe.
 
-1 Il faut engager des militaires comme commissaires et comme personnel de service
+## Section 8 Solde, imputation, matériel et assurance[^26]
 
-dans les cours et dans les concours. Ils peuvent accomplir ce service également sur
-base facultative.
-2 D’anciens militaires âgés de moins de 65 ans révolus peuvent, au besoin, être
+###### Art. 23a[^27] Solde et imputation
 
-engagés comme commissaires volontaires ou comme personnel de service.24
-Art. 23
+<sup>1</sup> Les militaires qui participent à des activités visées au présent chapitre dans le cadre d’un service d’instruction de base ou d’un service de perfectionnement de la troupe touchent une solde pour les jours correspondants.
 
-Conditions-cadres pour les commissaires et pour le personnel
-de service
+<sup>2</sup> Les autres militaires qui participent à des activités visées au présent chapitre touchent dix jours de solde au plus par année. La participation au concours de tir de l’armée ou à des concours militaires lors de fêtes cantonales de tir ne donne droit à aucune solde.
 
-1 Si les commissaires et le personnel de service engagés pour l’organisation provien-
+<sup>3</sup> Les jours donnant droit à une solde sont imputés aux services d’instruction obligatoires des militaires qui n’ont pas encore accompli la durée totale des services d’instruction, dans la mesure où ces jours ne sont pas effectués dans le cadre d’un service volontaire.
 
-nent d’une troupe en service qui assure leur subsistance, seule l’indemnité de pension réduite pour quatre jours au maximum peut être décomptée.
-2 Lorsque des unités de troupe entières, des corps de troupe ou des écoles sont enga-
+<sup>4</sup>
 
-gés pour l’organisation de concours, la subsistance des militaires concernés doit être
-assurée par la cuisine de troupe.
+Ne peuvent prétendre à aucune solde:
 
-Section 8
+- a. les anciens militaires;
+- b. les autres participants.
 
-Solde, imputation, matériel et assurance25
+###### Art. 24 Matériel de l’armée
 
-Art. 23a26
+<sup>1</sup> Le matériel de l’armée nécessaire à l’organisation des cours ou des concours est mis gratuitement par l’armée à la disposition des organisateurs.
 
-Solde et imputation
+<sup>2</sup> Le Groupement Défense décide de la remise de matériel pour les grandes manifestations internationales de sport militaire.
 
-1 Les militaires qui participent à des activités visées au présent chapitre dans le cadre
+###### Art. 25 Matériel privé
 
-d’un service d’instruction de base ou d’un service de perfectionnement de la troupe
-touchent une solde pour les jours correspondants.
-2 Les autres militaires qui participent à des activités visées au présent chapitre tou-
+<sup>1</sup> Aucune indemnité n’est versée pour le matériel privé utilisé lors de cours et de concours.
 
-chent dix jours de solde au plus par année. La participation au concours de tir de
-l’armée ou à des concours militaires lors de fêtes cantonales de tir ne donne droit à
-aucune solde.
-3 Les jours donnant droit à une solde sont imputés aux services d’instruction obliga-
+<sup>2</sup> La perte, le remplacement et la réparation de pièces d’équipement de sport ou de concours privées et d’autre matériel privé sont à la charge du propriétaire.
 
-toires des militaires qui n’ont pas encore accompli la durée totale des services
-d’instruction, dans la mesure où ces jours ne sont pas effectués dans le cadre d’un
-service volontaire.
-4 Ne peuvent prétendre à aucune solde:
+###### Art. 26 Assurance militaire
 
-a.
-24
-25
-26
+Quiconque en tant que militaire ou ancien militaire participe ou prend part aux activités hors du service au sens de la présente ordonnance est assuré dans les limites de la loi fédérale du 19 juin 1992 sur l’assurance militaire[^28].
 
-6
+###### Art. 27 Assurance-accidents
 
-les anciens militaires;
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
+Le Groupement Défense, en accord avec l’Administration fédérale des finances, conclut une assurance-accidents pour les personnes qui ne sont pas assurées par l’assurance militaire et qui ont la permission de participer à des activités hors du service au sens de la présente ordonnance.
 
-512.38
+# Chapitre 2a[^29] Sport d’élite au service militaire
 
-Sport militaire. O
+###### Art. 27a Sélection
 
-b.
+<sup>1</sup> Le Département fédéral de la défense, de la protection de la population et des sports définit les critères sportifs en vue de la sélection comme soldat de sport ou soldat CISM. Pour ce faire, il consulte au préalable la fédération faîtière du sport suisse et les fédérations sportives nationales concernées.
 
-les autres participants.
+<sup>2</sup> Le Groupement Défense décide de la sélection des soldats de sport et des soldats CISM sur proposition des fédérations sportives nationales concernées.
 
-Art. 24
+###### Art. 27b Services militaires
 
-Matériel de l’armée
+<sup>1</sup> Les soldats de sport peuvent accomplir l’école de recrues pour sportifs d’élite.
 
-1 Le matériel de l’armée nécessaire à l’organisation des cours ou des concours est
+<sup>2</sup>
 
-mis gratuitement par l’armée à la disposition des organisateurs.
-2 Le Groupement Défense décide de la remise de matériel pour les grandes mani-
+Les soldats de sport et les soldats CISM, ainsi que les militaires engagés comme entraîneurs, accompagnateurs ou fonctionnaires au profit de ceux-ci peuvent chaque année:[^30]
 
-festations internationales de sport militaire.
-Art. 25
+- a. consacrer au plus 30 jours de service militaire soldés et imputés sur les services d’instruction obligatoires à la pratique du sport d’élite dans le cadre de services de perfectionnement de la troupe;
+- b. accomplir en outre un maximum de 100 jours de service militaire soldés mais non imputés sur les services d’instruction obligatoires.
 
-Matériel privé
+<sup>3</sup> Les al. 1 et 2 ne s’appliquent pas aux soldats de sport ni aux soldats CISM engagés comme militaires contractuels.
 
-1 Aucune indemnité n’est versée pour le matériel privé utilisé lors de cours et de
+<sup>4</sup> Les militaires incorporés dans l’état-major du Centre de compétences du sport dans l’armée ou dans l’état-major spécialisé Sport peuvent être convoqués pour accomplir leurs cours de répétition à la journée.[^31]
 
-concours.
-2 La perte, le remplacement et la réparation de pièces d’équipement de sport ou de
+<sup>5</sup> Le service militaire est accompli sans arme.[^32]
 
-concours privées et d’autre matériel privé sont à la charge du propriétaire.
-Art. 26
+###### Art. 27c Entraînement et concours
 
-Assurance militaire
+Dans le cadre des services militaires visés à l’art. 27*b* ou de l’engagement en qualité de militaire contractuel, il est possible:
 
-Quiconque en tant que militaire ou ancien militaire participe ou prend part aux activités hors du service au sens de la présente ordonnance est assuré dans les limites de
-la loi fédérale du 19 juin 1992 sur l’assurance militaire27.
-Art. 27
+- a. pour les soldats de sport, d’effectuer des jours de préparation en vue de concours internationaux (par ex. Jeux olympiques, championnats du monde et d’Europe) et de participer à ces concours;
+- b. pour les soldats CISM, d’effectuer des cours d’entraînement en vue de concours CISM et de participer à ces concours.
 
-Assurance-accidents
+###### Art. 27d[^33] Attribution ou affectation
 
-Le Groupement Défense, en accord avec l’Administration fédérale des finances,
-conclut une assurance-accidents pour les personnes qui ne sont pas assurées par
-l’assurance militaire et qui ont la permission de participer à des activités hors du
-service au sens de la présente ordonnance.
+<sup>1</sup>
 
-Chapitre 2a28
-Art. 27a
+Peut, à sa demande, être attribuée ou affectée à l’armée en qualité d’entraîneur, d’accompagnateur ou de fonctionnaire au profit de soldats de sport ou de soldats CISM, la personne qui:
 
-Sport d’élite au service militaire
+- a. a suivi une formation prescrite par sa fédération sportive nationale;
+- b. est reconnue par sa fédération sportive nationale et est supposée exercer cette fonction à long terme.
 
-Sélection
+<sup>2</sup>
 
-1 Le Département fédéral de la défense, de la protection de la population et des
+Les personnes attribuées ou affectées conformément à l’al. 1:
 
-sports définit les critères sportifs en vue de la sélection comme soldat de sport ou
-soldat CISM. Pour ce faire, il consulte au préalable la fédération faîtière du sport
-suisse et les fédérations sportives nationales concernées.
-2 Le Groupement Défense décide de la sélection des soldats de sport et des soldats
-
-CISM sur proposition des fédérations sportives nationales concernées.
-Art. 27b
-
-Services militaires
-
-1 Les soldats de sport peuvent accomplir l’école de recrues pour sportifs d’élite.
-27
-28
-
-RS 833.1
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-
-7
-
-512.38
-
-Instruction militaire
-
-2 Les soldats de sport et les soldats CISM, ainsi que les militaires engagés comme
-
-entraîneurs, accompagnateurs ou fonctionnaires au profit de ceux-ci peuvent chaque
-année:29
-a.
-
-consacrer au plus 30 jours de service militaire soldés et imputés sur les services d’instruction obligatoires à la pratique du sport d’élite dans le cadre de
-services de perfectionnement de la troupe;
-
-b.
-
-accomplir en outre un maximum de 100 jours de service militaire soldés
-mais non imputés sur les services d’instruction obligatoires.
-
-3 Les al. 1 et 2 ne s’appliquent pas aux soldats de sport ni aux soldats CISM engagés
-
-comme militaires contractuels.
-4 Les militaires incorporés dans l’état-major du Centre de compétences du sport dans
-
-l’armée ou dans l’état-major spécialisé Sport peuvent être convoqués pour accomplir
-leurs cours de répétition à la journée.30
-5 Le service militaire est accompli sans arme.31
-
-Art. 27c
-
-Entraînement et concours
-
-Dans le cadre des services militaires visés à l’art. 27b ou de l’engagement en qualité
-de militaire contractuel, il est possible:
-a.
-
-pour les soldats de sport, d’effectuer des jours de préparation en vue de concours internationaux (par ex. Jeux olympiques, championnats du monde et
-d’Europe) et de participer à ces concours;
-
-b.
-
-pour les soldats CISM, d’effectuer des cours d’entraînement en vue de concours CISM et de participer à ces concours.
-
-Art. 27d32
-
-Attribution ou affectation
-
-1 Peut, à sa demande, être attribuée ou affectée à l’armée en qualité d’entraîneur,
-
-d’accompagnateur ou de fonctionnaire au profit de soldats de sport ou de soldats
-CISM, la personne qui:
-a.
-
-a suivi une formation prescrite par sa fédération sportive nationale;
-
-b.
-
-est reconnue par sa fédération sportive nationale et est supposée exercer
-cette fonction à long terme.
-
-2 Les personnes attribuées ou affectées conformément à l’al. 1:
-
-a.
-
-29
-30
-31
-32
-
-8
-
-accomplissent un service militaire sans arme;
-
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7493).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7493).
-Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7493).
-Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7493).
-
-512.38
-
-Sport militaire. O
-
-b.
-
-suivent une instruction de base militaire minimale;
-
-c.
-
-sont promues au grade de soldat à l’issue de cette instruction dans la mesure
-où elles ne revêtent pas déjà un grade militaire suisse;
-
-d.
-
-ne peuvent recevoir ni une proposition pour la prise d’un grade supérieur ni
-une promotion, mais peuvent au besoin être nommées officiers spécialistes;
-
-e.
-
-peuvent, au plus tard jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 65 ans, accomplir chaque année un maximum de 100 jours de
-service militaire soldés.
-
-Chapitre 3
-
-Dispositions finales
-
-Art. 2833
-Art. 29
-
-Exécution
-
-1 Le Groupement Défense est chargé de l’exécution de la présente ordonnance et
-
-d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
-a.
-
-l’activité des cours d’entraînement et des concours des cadres et des concurrents dans les diverses disciplines du CISM;
-
-b.
-
-l’invitation de délégations d’armées étrangères et le décompte des coûts
-imputables;
-
-c.
-
-la participation à des concours d’armées étrangères, la sélection, la délégation et le décompte des coûts imputables;
-
-d.
-
-l’organisation et la participation à des concours militaires lors de fêtes cantonales de tir;
-
-e.34 …
-2 Il désigne un service central responsable de:
-
-a.
-
-gérer les besoins en cours et concours hors du service de la troupe;
-
-b.
-
-faire respecter les prescriptions relatives à la solde et à l’imputation des
-cours et des concours hors du service de la troupe aux services d’instruction
-obligatoires.35
-
-3 Il remet au chef de l’armée un rapport annuel sur les cours et les concours hors du
-
-service de la troupe, dans lequel il évalue les besoins de l’armée en la matière et le
-profit qu’elle en retire.36
-33
-34
-35
-36
-
-Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
-totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-
-9
-
-512.38
-Art. 30
-
-Instruction militaire
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe37 est
-abrogée.
-Art. 31
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2004.
-
-37
-
-10
-
-[RO 1996 1026, 1999 1295]
+- a. accomplissent un service militaire sans arme;
+- b. suivent une instruction de base militaire minimale;
+- c. sont promues au grade de soldat à l’issue de cette instruction dans la mesure où elles ne revêtent pas déjà un grade militaire suisse;
+- d. ne peuvent recevoir ni une proposition pour la prise d’un grade supérieur ni une promotion, mais peuvent au besoin être nommées officiers spécialistes;
+- e. peuvent, au plus tard jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 65 ans, accomplir chaque année un maximum de 100 jours de service militaire soldés.
+
+# Chapitre 3 Dispositions finales
+
+###### Art. 28[^34]
+
+###### Art. 29 Exécution
+
+<sup>1</sup>
+
+Le Groupement Défense est chargé de l’exécution de la présente ordonnance et d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
+
+- a. l’activité des cours d’entraînement et des concours des cadres et des concurrents dans les diverses disciplines du CISM;
+- b. l’invitation de délégations d’armées étrangères et le décompte des coûts imputables;
+- c. la participation à des concours d’armées étrangères, la sélection, la délégation et le décompte des coûts imputables;
+- d. l’organisation et la participation à des concours militaires lors de fêtes cantonales de tir;
+- e.[^35] …
+
+<sup>2</sup>
+
+Il désigne un service central responsable de:
+
+- a. gérer les besoins en cours et concours hors du service de la troupe;
+- b. faire respecter les prescriptions relatives à la solde et à l’imputation des cours et des concours hors du service de la troupe aux services d’instruction obligatoires.[^36]
+
+<sup>3</sup> Il remet au chef de l’armée un rapport annuel sur les cours et les concours hors du service de la troupe, dans lequel il évalue les besoins de l’armée en la matière et le profit qu’elle en retire.[^37]
+
+###### Art. 30 Abrogation du droit en vigueur
+
+L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe[^38] est abrogée.
+
+###### Art. 31 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
+
+[^1]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^2]: RS 415.0
+[^3]: RS 510.10
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^7]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2667).
+[^9]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^10]: Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 2667). Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^13]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^14]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^16]: Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
+[^17]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^18]: Introduit par le ch. I de l’O du 21 août 2013 (RO 2013 2761). Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
+[^19]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^21]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^23]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^27]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^28]: RS 833.1
+[^29]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^32]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^33]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^34]: Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^35]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^36]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^37]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^38]: [RO 1996 1026, 1999 1295]
