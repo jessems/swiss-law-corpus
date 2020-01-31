@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/2624/show_as_json"
+version: "2020-02-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/2770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion, die Maturitätsprüfung und die Erlangung der
 
 (VPAME)
 
-Vom 07.01.1998 (Stand 01.08.2018)
+Vom 07.01.1998 (Stand 01.02.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Promotionsgrundlagen
 
-<sup>1</sup> Für die Beförderung vom Grundkurs in den Aufbaukurs sind die Leistungen in den Grundlagenfächern, für die Beförderung vom ersten ins zweite Jahr des Aufbaukurses sind die Leistungen in den Grundlagenfächern, im obligatorischen Fach Einführung in Wirtschaft und Recht und im fächerübergreifenden Kurs (zweites Aufbausemester) massgebend. \*
+<sup>1</sup> Für die Beförderung vom Grundkurs in den Aufbaukurs sind die Leistungen in den Grundlagenfächern und im obligatorischen Fach Informatik massgebend. Für die Beförderung vom ersten ins zweite Jahr des Aufbaukurses sind die Leistungen in den Grundlagenfächern, in den obligatorischen Fächern Einführung in Wirtschaft und Recht sowie Informatik und im fächerübergreifenden Kurs (zweites Aufbausemester) massgebend. \*
 
 <sup>2</sup> Für die Beförderung vom zweiten ins dritte Jahr des Aufbaukurses sind die Leistungen in den Grundlagenfächern, im Schwerpunktfach, im Ergänzungsfach, im Fach Philosophie/Pädagogik/Psychologie, im fächerübergreifenden Kurs (drittes Semester) und im Bildnerischen Gestalten (drittes Semester) massgebend. \*
 
@@ -60,9 +60,9 @@ beschliesst:
 
 <sup>1</sup> Der Grundkurs kann repetiert werden.
 
-<sup>2</sup> Im Aufbaukurs ist grundsätzlich eine Repetition möglich. Beim Vorliegen besonderer Umstände kann auf Gesuch hin durch die Rektorin bzw. den Rektor eine zweite Repetition bewilligt werden.
+<sup>2</sup> Im Aufbaukurs ist grundsätzlich eine Repetition möglich. Beim Vorliegen besonderer Umstände kann auf Gesuch hin durch die Schulleitung eine zweite Repetition bewilligt werden. \*
 
-<sup>3</sup> Aus- und Wiedereintritt in das gleiche oder in ein unteres Semester gilt grundsätzlich als Repetition. Über Ausnahmen beim Vorliegen besonderer Umstände entscheidet die Rektorin bzw. der Rektor.
+<sup>3</sup> Aus- und Wiedereintritt in das gleiche oder in ein unteres Semester gilt grundsätzlich als Repetition. Über Ausnahmen beim Vorliegen besonderer Umstände entscheidet die Schulleitung. \*
 
 <sup>4</sup> Bei Nichtbestehen der Maturität im ersten Versuch kann das dritte Jahr des Aufbaukurses in jedem Fall repetiert werden.
 
@@ -189,9 +189,11 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Für die vor Februar 2009 gebildeten Klassen gilt, mit Ausnahme der Bestimmungen zur Maturaarbeit, betreffend Promotion, Maturitätsprüfung und Erlangung der Maturität das bisherige Recht. Für Repetenten des Maturitätsjahrganges 2008 gelten die Bestimmungen des bisherigen Rechts. Für Studierende des Maturitätsjahrganges 2009 und 2010, die die Maturität nicht bestehen, gelten neben dem bisherigen Recht die Bestimmungen für das Bestehen der Maturaarbeit. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Für Studierende, die den Lehrgang vor Februar 2009 begonnen haben, gilt hinsichtlich der Wiederholung der Maturaarbeit im Falle des Nichtbestehens der Maturität das bisherige Recht. \*
+<sup>4</sup> … \*
+
+<sup>5</sup> Für Studierende, die den Lehrgang vor Februar 2020 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
 
 Aarau, 7. Januar 1998
 
@@ -257,6 +259,12 @@ Pfirter
 | 09.05.2018 | 01.08.2018 | § 12 | Titel geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 12 Abs. 1 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 12 Abs. 2 | aufgehoben | 2018/4-18 |
+| 15.05.2019 | 01.02.2020 | § 3 Abs. 1 | geändert | 2019/3-16 |
+| 15.05.2019 | 01.02.2020 | § 5 Abs. 2 | geändert | 2019/3-16 |
+| 15.05.2019 | 01.02.2020 | § 5 Abs. 3 | geändert | 2019/3-16 |
+| 15.05.2019 | 01.02.2020 | § 24 Abs. 3 | aufgehoben | 2019/3-16 |
+| 15.05.2019 | 01.02.2020 | § 24 Abs. 4 | aufgehoben | 2019/3-16 |
+| 15.05.2019 | 01.02.2020 | § 24 Abs. 5 | eingefügt | 2019/3-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -268,8 +276,11 @@ Pfirter
 | § 1 | 19.05.2010 | 01.08.2010 | Titel geändert | 2010 S. 194 |
 | § 1 Abs. 4 | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 194 |
 | § 3 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
+| § 3 Abs. 1 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
 | § 3 Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
 | § 3 Abs. 3 | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 167 |
+| § 5 Abs. 2 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
+| § 5 Abs. 3 | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
 | § 6 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 464 |
 | § 7 | 19.05.2010 | 01.08.2010 | aufgehoben | 2010 S. 194 |
 | § 8 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 73 |
@@ -305,7 +316,10 @@ Pfirter
 | § 24 Abs. 1 | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 167 |
 | § 24 Abs. 2 | 14.05.2008 | 01.08.2008 | aufgehoben | 2008 S. 167 |
 | § 24 Abs. 3 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 167 |
+| § 24 Abs. 3 | 15.05.2019 | 01.02.2020 | aufgehoben | 2019/3-16 |
 | § 24 Abs. 4 | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 194 |
+| § 24 Abs. 4 | 15.05.2019 | 01.02.2020 | aufgehoben | 2019/3-16 |
+| § 24 Abs. 5 | 15.05.2019 | 01.02.2020 | eingefügt | 2019/3-16 |
 
 [^1]: SAR 423.120
 [^2]: SAR 423.152
