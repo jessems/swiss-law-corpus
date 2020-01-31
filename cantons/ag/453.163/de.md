@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/2260/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/193703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2019)
+Vom 21. Mai 2003 (Stand 1. Februar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) sowie die §§ 34
@@ -48,7 +48,7 @@ SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2003 S. 144
+2003 S. 144
 
 1
 
@@ -90,7 +90,7 @@ Die Kosten für die Lehrmittel tragen die Studierenden.
 Ergänzendes Recht
 1
 Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden Bestimmungen der Verordnung über die Aargauische Maturitätsschule für Erwachsene
-vom 9. September 1991 1) anwendbar.
+(V AME) vom 9. September 1991 1) anwendbar. *
 § 7
 Aufhebung bisherigen Rechts
 1
@@ -149,6 +149,7 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+15.05.2019
 
 4
 
@@ -176,6 +177,7 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.02.2020
 01.08.2019
 01.08.2019
 
@@ -203,6 +205,7 @@ Ingress
 §3
 § 3 Abs. 1
 § 4 Abs. 2
+§ 6 Abs. 1
 Anhang 1
 Anhang 2
 
@@ -230,35 +233,37 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 
 AGS Fundstelle
-AGS 2006 S. 53
-AGS 2006 S. 53
-AGS 2006 S. 53
-AGS 2006 S. 53
-AGS 2010 S. 193
-AGS 2015/2-3
-AGS 2015/2-3
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
+2006 S. 53
+2006 S. 53
+2006 S. 53
+2006 S. 53
+2010 S. 193
+2015/2-03
+2015/2-03
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-16
+2019/3-14
+2019/3-14
 
 453.163
 
@@ -287,6 +292,7 @@ Ingress
 § 5 Abs. 2
 § 5 Abs. 2
 §6
+§ 6 Abs. 1
 Anhang 1
 Anhang 2
 
@@ -316,6 +322,7 @@ Beschluss
 05.07.2006
 15.05.2019
 15.05.2019
+15.05.2019
 
 Inkrafttreten
 01.08.2010
@@ -341,6 +348,7 @@ Inkrafttreten
 01.08.2015
 01.08.2017
 01.09.2006
+01.02.2020
 01.08.2019
 01.08.2019
 
@@ -368,35 +376,37 @@ geändert
 geändert
 aufgehoben
 totalrevidiert
+geändert
 aufgehoben
 eingefügt
 
 AGS Fundstelle
-AGS 2010 S. 193
-AGS 2017/5-21
-AGS 2006 S. 53
-AGS 2018/4-18
-AGS 2006 S. 53
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2006 S. 53
-AGS 2019/3-14
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2017/5-21
-AGS 2015/2-3
-AGS 2017/5-21
-AGS 2015/2-3
-AGS 2017/5-21
-AGS 2006 S. 53
-AGS 2019/3-14
-AGS 2019/3-14
+2010 S. 193
+2017/5-21
+2006 S. 53
+2018/4-18
+2006 S. 53
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2006 S. 53
+2019/3-14
+2018/4-18
+2019/3-14
+2019/3-14
+2017/5-21
+2015/2-03
+2017/5-21
+2015/2-03
+2017/5-21
+2006 S. 53
+2019/3-16
+2019/3-14
+2019/3-14
 
 5
 
