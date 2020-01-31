@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Verordnung vom 25. Mai 2016 über den Gütertransport durch Bahn- und Schifffahrtsunternehmen (Gütertransportverordnung, GüTV)"
 short: "GüTV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20170101-de-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20200201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20200201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schifffahrtsunternehmen
 742.411
 
 (Gütertransportverordnung, GüTV)
-vom 25. Mai 2016 (Stand am 1. Januar 2017)
+vom 25. Mai 2016 (Stand am 1. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 5 Absatz 1, 6 Absatz 2, 14 Absatz 3,
@@ -283,14 +283,13 @@ bei Hafenanlagen: höchstens 50 Prozent der anrechenbaren Kosten.
 2 Das BAV legt die Höhe des Investitionsbeitrags aufgrund der Kriterien nach Arti-
 
 kel 8 Absatz 3 GüTG im Einzelfall fest.
+3 Die Höchstbeiträge nach Absatz 1 können nur erreicht werden, wenn die Anlage:
 
 4
 
 Gütertransportverordnung
 
 742.411
-
-3 Die Höchstbeiträge nach Absatz 1 können nur erreicht werden, wenn die Anlage:
 
 a.
 
@@ -379,15 +378,14 @@ einen Situationsplan.
 4 Das Gesuch für ein Projekt mit einem Investitionsvolumen von über fünf Millionen
 
 Franken muss folgende Unterlagen enthalten:
+a.
+
+die Unterlagen nach Absatz 3 Buchstaben b-e;
 5
 
 742.411
 
 Eisenbahnen
-
-a.
-
-die Unterlagen nach Absatz 3 Buchstaben b-e;
 
 b.
 
@@ -583,37 +581,27 @@ Art. 18
 
 Befristung der Betriebsbeiträge
 
-1 Die Betriebsbeiträge des Bundes sind auf folgende Höchstdauern befristet:
+1 Die Betriebsbeiträge des Bundes für Leistungen im alpenquerenden kombinierten
 
-a.
+Verkehr sind bis Ende 2026 befristet.6
+2 Der Bund kann sich bis Ende 2027 an Bestellungen der Kantone im Güterverkehr
 
-für Leistungen im alpenquerenden kombinierten Verkehr: bis Ende 2023;
-
-b.
-
-für Leistungen im Einzelwagenladungsverkehr: bis Ende 2018;
-
-c.
-
-für Leistungen im nicht alpenquerenden kombinierten Verkehr: bis Ende
-2018;
-
-d.
-
-für Leistungen im Güterverkehr auf Schmalspurbahnen: bis Ende 2016.
-
-2 Der Bund kann sich nach Ablauf dieser Fristen längstens bis Ende 2027 an Bestel-
-
-lungen der Kantone im Güterverkehr auf dem Schmal- und Normalspurnetz beteiligen.
+auf dem Schmal- und Normalspurnetz beteiligen.7
 3 Er kann neue Angebote des Gütertransports auf der Schiene längstens bis Ende
 
 2027 fördern.
 
 5
+6
+7
 
 8
 
 SR 745.16
+Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Febr. 2020
+(AS 2019 4379).
+Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Febr. 2020
+(AS 2019 4379).
 
 Gütertransportverordnung
 
@@ -721,7 +709,7 @@ schen Neuerung, die praktischen Resultate und den tatsächlichen Nutzen für den
 Gütertransport auf der Schiene.
 2 Die Inhalte des Berichts gelten nicht als Berufs-, Geschäfts- oder Fabrikations-
 
-geheimnis im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 20046.
+geheimnis im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 20048.
 
 5. Abschnitt:
 Investitions- und Betriebsbeiträge an den Transport begleiteter
@@ -732,7 +720,7 @@ Art. 24
 begleiteter Motorfahrzeuge (Autoverlad), so werden Investitionsbeiträge als unverzinsliche, rückzahlbare Darlehen oder als A-Fonds-perdu-Beiträge gewährt.
 2 Das Bestell- und Beitragsverfahren für die Ausrichtung der Betriebsbeiträge richtet
 
-sich nach den Artikeln 16–23 ARPV7.
+sich nach den Artikeln 16–23 ARPV9.
 
 6. Abschnitt:
 Anschlussgewährung, Planung und Bau von Anschlussgleisen
@@ -754,8 +742,8 @@ Die Infrastrukturbetreiberin und der direkte Anschliesser vereinbaren in einem
 Anschlussvertrag die Aufgaben und Zuständigkeiten namentlich bezüglich Bau,
 Betrieb, Instandhaltung und Rückbau der Anschlussvorrichtung.
 
-6
-7
+8
+9
 
 10
 
@@ -822,13 +810,13 @@ Nähe von Anschlussgleisen, sofern diese Bauten und Anlagen den sicheren Betrieb
 der Anschlussgleise beeinträchtigen könnten.
 2 Nicht dieser Prüfung unterliegen Baugesuche für Bauten und Anlagen nach Arti-
 
-kel 1a der Verordnung vom 2. Februar 20008 über das Plangenehmigungsverfahren
+kel 1a der Verordnung vom 2. Februar 200010 über das Plangenehmigungsverfahren
 für Eisenbahnen (VPVE).
 3 Die zur Prüfung einzureichenden Unterlagen bestimmen sich nach Artikel 3 Ab-
 
 sätze 1 und 2 VPVE.
 
-8
+10
 
 SR 742.142.1
 
@@ -864,7 +852,7 @@ Betriebsbewilligung
 1 Die Erteilung der Betriebsbewilligung ist dem BAV spätestens drei Monate vor der
 
 geplanten Inbetriebnahme des Anschlussgleises zu beantragen. Für die einzureichenden Unterlagen gilt Artikel 8 der Eisenbahnverordnung vom 23. November
-19839 (EBV).
+198311 (EBV).
 2 Das BAV kann die Bewilligung entziehen, wenn ein sicherer Betrieb des An-
 
 schlussgleises, insbesondere wegen mangelhaften Unterhalts, nicht mehr gewährleistet ist.
@@ -884,15 +872,15 @@ gewährleisten.
 
 müssen darin insbesondere das Tragen der persönlichen Schutzausrüstung
 sowie die erforderlichen Massnahmen bei Ereignissen nach den Artikeln 15 und 16
-der Verordnung vom 17. Dezember 201410 über die Sicherheitsuntersuchung von
+der Verordnung vom 17. Dezember 201412 über die Sicherheitsuntersuchung von
 Zwischenfällen im Verkehrswesen vorschreiben.
 
 3 Anschliesser, die Fahrten selber durchführen, müssen die für einen sicheren Be-
 
 trieb auf dem Anschlussgleis notwendigen Betriebsvorschriften erlassen.
 
-9
-10
+11
+12
 
 12
 
@@ -907,7 +895,7 @@ Gütertransportverordnung
 
 Monate vor der beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen
 Aufsichtstätigkeit zur Verfügung stellen. Betriebsvorschriften, die von den gestützt
-auf Artikel 17 Absatz 3 EBG11 vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV
+auf Artikel 17 Absatz 3 EBG13 vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV
 zur Genehmigung zu unterbreiten.
 Art. 34
 
@@ -928,7 +916,7 @@ periodisch zu überprüfen.
 
 4 Für Personen, die auf Anschlussgleisen Triebfahrzeuge führen oder sicherheitsre-
 
-levante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 200912 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom
+levante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 200914 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom
 UVEK erlassenen Ausführungsbestimmungen.
 Art. 35
 
@@ -936,7 +924,7 @@ Fahrzeuge
 
 1 Für Fahrzeuge, die nur auf Anschlussgleisen verkehren, gelten die gestützt auf
 
-Artikel 81 EBV13 vom UVEK erlassenen Ausführungsbestimmungen.
+Artikel 81 EBV15 vom UVEK erlassenen Ausführungsbestimmungen.
 2 Diese Fahrzeuge bedürfen keiner Betriebsbewilligung.
 
 8. Abschnitt:
@@ -951,11 +939,12 @@ wichtige Rechtsgüter abzuwenden.
 
 sowie den Sicherheitsbestimmungen bewilligen, wenn der Gesuchsteller nachweist,
 dass:
-
-11
-12
+a.
 13
+14
+15
 
+der gleiche Grad an Sicherheit gewährleistet ist; oder
 SR 742.101
 SR 742.141.2
 SR 742.141.1
@@ -963,14 +952,9 @@ SR 742.141.1
 13
 
 742.411
+b.
 
 Eisenbahnen
-
-a.
-
-der gleiche Grad an Sicherheit gewährleistet ist; oder
-
-b.
 
 kein inakzeptables Risiko entsteht und alle verhältnismässigen risikoreduzierenden Massnahmen ergriffen werden.
 
@@ -992,7 +976,7 @@ die Sicherheit erfordert.
 
 3 Bei elektrischen Anlagen gilt der Anschliesser als Betriebsinhaber im Sinne von
 
-Artikel 46 EBV14.
+Artikel 46 EBV16.
 Art. 38
 
 Haftpflichtversicherung
@@ -1017,7 +1001,7 @@ insbesondere über die von den Anschliessern mitzuteilenden Angaben.
 den Betrieb von Anschlussgleisen durch.
 3 Es kann Aufsichtstätigkeiten Dritten übertragen.
 
-14
+16
 
 14
 
@@ -1094,24 +1078,24 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 4. November 200915 über die Förderung des Bahngüterverkehrs;
+Verordnung vom 4. November 200917 über die Förderung des Bahngüterverkehrs;
 
 2.
 
-Verordnung vom 26. Februar 199216 über die Anschlussgleise;
+Verordnung vom 26. Februar 199218 über die Anschlussgleise;
 
 3.
 
-Gütertransportverordnung vom 4. November 200917.
+Gütertransportverordnung vom 4. November 200919.
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…18
+…20
 
-15
-16
 17
 18
+19
+20
 
 16
 
