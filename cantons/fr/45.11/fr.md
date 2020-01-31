@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "45.11"
 title: "Ausführungsreglement zum Gesetz über die Erwachsenenbildung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/5225/show_as_json"
+version: "2020-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/6455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la formation des adultes
 
 (RFAd)
 
-du 08.02.1999 (version entrée en vigueur le 01.01.2003)
+du 08.02.1999 (version entrée en vigueur le 01.02.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -70,9 +70,11 @@ Arrête:
 
 ###### Art. 5 Autorité compétente
 
-<sup>1</sup> La Direction est compétente pour décider de l'octroi de la subvention demandée et du montant de celle-ci.
+<sup>1</sup> Le Service de l'orientation professionnelle et de la formation des adultes est compétent pour décider de l'octroi de subventions dont le montant est inférieur à 40'000 francs.
 
-<sup>2</sup> L'octroi d'une subvention dont le montant est supérieur à 20'000 francs relève du Conseil d'Etat.
+<sup>2</sup> La Direction est compétente pour décider de l'octroi de subventions dont le montant se situe entre 40'000 et 80'000 francs.
+
+<sup>3</sup> L'octroi d'une subvention dont le montant est supérieur à 80'000 francs relève de la compétence du Conseil d'Etat.
 
 ###### Art. 6 Contrat de prestations
 
@@ -205,6 +207,9 @@ BL/AGS 1999 f 36 / d 37
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 17 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 18 | modifié | 01.01.2003 | 2002_120 |
+| 11.02.2020 | Art. 5 al. 1 | modifié | 01.02.2020 | 2020_019 |
+| 11.02.2020 | Art. 5 al. 2 | modifié | 01.02.2020 | 2020_019 |
+| 11.02.2020 | Art. 5 al. 3 | introduit | 01.02.2020 | 2020_019 |
 
 # Tableau des modifications – Par article
 
@@ -212,5 +217,8 @@ BL/AGS 1999 f 36 / d 37
 |---|---|---|---|---|
 | Acte | acte de base | 08.02.1999 | 01.04.1999 | BL/AGS 1999 f 36 / d 37 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 al. 1 | modifié | 11.02.2020 | 01.02.2020 | 2020_019 |
+| Art. 5 al. 2 | modifié | 11.02.2020 | 01.02.2020 | 2020_019 |
+| Art. 5 al. 3 | introduit | 11.02.2020 | 01.02.2020 | 2020_019 |
 | Art. 17 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |

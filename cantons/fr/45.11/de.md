@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "45.11"
 title: "Ausführungsreglement zum Gesetz über die Erwachsenenbildung"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/5225/show_as_json"
+version: "2020-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/6455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die Erwachsenenbildung
 
 (ErBR)
 
-vom 08.02.1999 (Fassung in Kraft getreten am 01.01.2003)
+vom 08.02.1999 (Fassung in Kraft getreten am 01.02.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -70,9 +70,11 @@ beschliesst:
 
 ###### Art. 5 Zuständige Behörde
 
-<sup>1</sup> Der Entscheid über die Gewährung des beantragten Beitrags und über dessen Höhe liegt in der Zuständigkeit der Direktion.
+<sup>1</sup> Das Amt für Berufsberatung und Erwachsenenbildung entscheidet über die Gewährung von Subventionen bis zu einem Betrag von unter 40'000 Franken.
 
-<sup>2</sup> Über die Gewährung eines Beitrags, von mehr als 20'000 Franken entscheidet der Staatsrat.
+<sup>2</sup> Für Entscheide über die Gewährung von Subventionen in der Höhe von 40'000 bis 80'000 Franken ist die Direktion zuständig.
+
+<sup>3</sup> Über die Gewährung eines Beitrags von über 80'000 Franken entscheidet der Staatsrat.
 
 ###### Art. 6 Leistungsvertrag
 
@@ -205,6 +207,9 @@ BL/AGS 1999 f 36 / d 37
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 17 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 18 | geändert | 01.01.2003 | 2002_120 |
+| 11.02.2020 | Art. 5 Abs. 1 | geändert | 01.02.2020 | 2020_019 |
+| 11.02.2020 | Art. 5 Abs. 2 | geändert | 01.02.2020 | 2020_019 |
+| 11.02.2020 | Art. 5 Abs. 3 | eingefügt | 01.02.2020 | 2020_019 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -212,5 +217,8 @@ BL/AGS 1999 f 36 / d 37
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.02.1999 | 01.04.1999 | BL/AGS 1999 f 36 / d 37 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 Abs. 1 | geändert | 11.02.2020 | 01.02.2020 | 2020_019 |
+| Art. 5 Abs. 2 | geändert | 11.02.2020 | 01.02.2020 | 2020_019 |
+| Art. 5 Abs. 3 | eingefügt | 11.02.2020 | 01.02.2020 | 2020_019 |
 | Art. 17 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
