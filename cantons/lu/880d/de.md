@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880d"
 title: "Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/62864/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/184180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11937"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 Verantwortlichkeiten der Kommissionen des
 Verwaltungsrates des Sozialversicherungszentrums
 (WAS)
-vom 18. März 2019 (Stand 1. Januar 2019)
+vom 18. März 2019 (Stand 1. Februar 2020)
 
 Der Verwaltungsrat des Sozialversicherungszentrums (WAS) des Kantons Luzern,
 gestützt auf § 7 Absatz 2 des Gesetzes über das Sozialversicherungszentrum (SoVZG)
@@ -40,7 +40,6 @@ Die Kommissionen tragen zur Förderung und Weiterentwicklung des Sozialversicher
 
 Die Arbeiten erfolgen im Rahmen der Rechte und Pflichten des Verwaltungsrates und
 unter Einhaltung der rechtlichen Grundlagen.
-
 1
 2
 
@@ -68,10 +67,8 @@ Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mit
 2
 
 Der Verwaltungsrat sieht folgende ständigen Kommissionen vor:
-a.
-Finanz- und Anlagekommission,
-b.
-Riskmanagement.
+a. * Finanzen und Riskmanagement,
+b. * Informatik, Personal und Changemanagement.
 3
 Der Verwaltungsrat kann weitere ständige Kommissionen bestellen.
 4
@@ -114,7 +111,6 @@ das Sozialversicherungszentrum (SoVZG) vom 10. September 20184.
 
 Sie beraten die Geschäfte vor, machen oder veranlassen die notwendigen Abklärungen,
 erstatten dem Verwaltungsrat Bericht und geben Empfehlungen ab oder stellen Antrag.
-
 3
 4
 
@@ -127,7 +123,7 @@ Nr. 880d
 
 3
 
-Die Finanzkommission hat insbesondere die Budgets, Jahresrechnungen und Jahresberichte gemäss § 7 Absatz 2 SoVZG vorzuberaten.
+Die Kommission Finanzen und Riskmanagement hat insbesondere die Budgets, Jahresrechnungen und Jahresberichte gemäss § 7 Absatz 2 SoVZG vorzuberaten. *
 
 § 6
 
@@ -219,18 +215,33 @@ Nr. 880d
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 2, a.
+§ 3 Abs. 2, b.
+§ 5 Abs. 3
 
 Beschlussdatum
 18.03.2019
+06.02.2020
+06.02.2020
+06.02.2020
 
 Inkrafttreten
 01.01.2019
+01.02.2020
+01.02.2020
+01.02.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2019-015
+G 2020-016
+G 2020-016
+G 2020-016
 
 6
 
@@ -239,15 +250,30 @@ Nr. 880d
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 18.03.2019
+06.02.2020
+06.02.2020
+06.02.2020
 
 Inkrafttreten
 01.01.2019
+01.02.2020
+01.02.2020
+01.02.2020
 
 Element
 Erlass
+§ 3 Abs. 2, a.
+§ 3 Abs. 2, b.
+§ 5 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2019-015
+G 2020-016
+G 2020-016
+G 2020-016
