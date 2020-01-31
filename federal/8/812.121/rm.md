@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Lescha federala dals 3 d'october 1951 davart ils narcotics e las substanzas psicotropas (Lescha da narcotics, LNarc)"
 short: "LNarc"
 lang: "rm"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20200101/rm/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20200101-rm-xml.xml"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20200201/rm/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20200201-rm-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart ils narcotics e las substanzas psicotropas
 
 (Lescha da narcotics, LNarc)**[^1]**
 
-dals 3 d’october 1951 (versiun dal 1. da schaner 2020)
+dals 3 d’october 1951 (versiun dal 1. da favrer 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -277,7 +277,7 @@ Ils suandants narcotics na dastgan betg vegnir cultivads, importads, producids u
 
 ###### Art. 10
 
-<sup>1</sup> Ils medis ed ils veterinaris che pratitgeschan lur professiun independentamain en il senn da la Lescha dals 23 da zercladur 2006[^51] davart las professiuns medicalas han il dretg da prescriver narcotics.[^52]
+<sup>1</sup> Ils medis ed ils veterinaris che pratitgeschan lur professiun en atgna responsabladad professiunala en il senn da la Lescha dals 23 da zercladur 2006[^51] davart las professiuns medicalas han il dretg da prescriver narcotics.[^52]
 
 <sup>2</sup> Ils medis ed ils veterinaris esters ch’èn autorisads – sin basa da cunvegnas internaziunalas – da pratitgar lur professiun en ils territoris da cunfin da la Svizra pon utilisar e prescriver narcotics necessaris; ils recepts correspundents ston vegnir ademplids d’ina apoteca dal territori da cunfin respectiv.
 
@@ -656,7 +656,7 @@ Data da l’entrada en vigur: 1. da zercladur 1952[^123]
 [^49]: Integrà tras la cifra I da la LF dals 18 da dec. 1968 (AS 1970 9 13; BBl 1968 I 737). Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^50]: Abolì tras la cifra II 1 da la LF dals 20 da mars 2015, cun effect dapi il 1. da schan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
 [^51]: SR 811.11
-[^52]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^52]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 30 da sett. 2016 davart las professiuns da sanadad, en vigur dapi il 1. da favr. 2020 (AS 2020 57; BBl 2015 8715).
 [^53]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^54]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^55]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
