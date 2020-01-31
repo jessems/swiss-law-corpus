@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordinanza del 23 maggio 2012 sulla promozione dello sport e dell'attività fisica (Ordinanza sulla promozione dello sport, OPSpo)"
 short: "OPSpo"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20190101-it-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20200201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20200201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.01
 
 (Ordinanza sulla promozione dello sport, OPSpo)
-del 23 maggio 2012 (Stato 1° gennaio 2019)
+del 23 maggio 2012 (Stato 1° febbraio 2020)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 17 giugno 20111 sulla promozione dello sport e
@@ -52,7 +52,7 @@ c.
 
 sostenere lo sviluppo e la realizzazione dei giovani sotto gli aspetti pedagogico, sociale e della salute;
 
-d.3 …
+d.3 ...
 RU 2012 3967
 1
 RS 415.0
@@ -151,7 +151,7 @@ etici riconosciuti.
 
 sport (DDPS) stabilisce le discipline sportive G+S. L’UFSPO può definirle più
 precisamente, designando le varie specialità che le compongono.
-4 …4
+4 ...4
 
 Art. 7
 
@@ -238,8 +238,8 @@ le offerte G+S del GU 6 sono le offerte proposte da Cantoni, Comuni, federazioni
 scarsa importanza,
 2. per misure di incentivazione particolari secondo l’articolo 22 capoverso 4;
 
-g.9 …
-2 …10
+g.9 ...
+2 ...10
 
 Art. 9
 
@@ -363,7 +363,7 @@ b.
 
 coach G+S;
 
-c.14 …
+c.14 ...
 d.
 
 esperto G+S.
@@ -390,6 +390,7 @@ quale quadro.
 2 L’UFSPO definisce la struttura della formazione e del perfezionamento e mette a
 
 disposizione programmi quadro di formazione per le singole offerte della formazione dei quadri.
+3 Esso può:
 
 11
 12
@@ -411,8 +412,6 @@ Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (R
 O sulla promozione dello sport
 
 415.01
-
-3 Esso può:
 
 a.
 
@@ -546,16 +545,15 @@ l’UFSPO stabilisce i contributi nel singolo caso.
 4 In occasione di manifestazioni particolari, come competizioni internazionali per
 
 l’assegnazione di un titolo, l’UFSPO può concedere contributi straordinari a determinate offerte di sport per bambini e giovani anche se esse non soddisfano le condizioni specifiche di cui all’articolo 8 capoversi 1 e 2.
+5 Gli organi che accordano l’autorizzazione sono:
 
 8
 
 O sulla promozione dello sport
 
-415.01
-
-5 Gli organi che accordano l’autorizzazione sono:
-
 a.
+
+415.01
 
 per le offerte dei GU 1, 2, 3 e 5 e per le offerte dei Comuni nel GU 4:
 l’autorità cantonale competente per l’attuazione di G+S del Cantone in cui
@@ -586,7 +584,7 @@ c.
 dal gruppo di utenti;
 
 cbis.19 dalla disciplina sportiva;
-d.20 …
+d.20 ...
 2 Per le discipline sportive soggette a particolari disposizioni di sicurezza o in cui si
 
 devono impiegare monitori particolarmente qualificati possono essere versati contributi supplementari. Il DDPS stabilisce tali discipline.
@@ -600,7 +598,7 @@ b.
 
 offerte G+S con la partecipazione di bambini e giovani disabili.
 
-4 …21
+4 ...21
 5 Il DDPS stabilisce l’entità dei contributi e li adegua periodicamente al rincaro.
 
 Art. 24
@@ -612,8 +610,9 @@ Entità dei contributi per i coach G+S
 G+S e ammontano al massimo al 10 per cento della somma complessiva.
 2 Contributi supplementari ai sensi dell’articolo 23 capoversi 2 e 3 non sono consi-
 
-derati nel calcolo della somma complessiva. …22
+derati nel calcolo della somma complessiva. ...22
 3 Il DDPS stabilisce l’entità dei contributi.
+
 18
 19
 20
@@ -704,7 +703,7 @@ formazione dei quadri e offrire prestazioni in natura.
 4 Può concedere ai partecipanti ai corsi di formazione e perfezionamento agevola-
 
 zioni di viaggio con i mezzi di trasporto pubblici.
-5 …23
+5 ...23
 
 Sezione 8: Ulteriori disposizioni organizzative
 Art. 29
@@ -923,15 +922,22 @@ bbis.28 all’elaborazione di programmi per la promozione delle giovani leve e d
 sport di punta;
 c.
 
-al sostegno dello sport giovanile di competizione e dello sport di punta; e
+al sostegno dello sport giovanile di competizione e dello sport di punta;
 
 d.
 
-all’attuazione degli obblighi assunti nel settore dello sport corretto e sicuro.
+all’attuazione degli obblighi assunti nel settore dello sport corretto e sicuro;
+e
 
+e.29 al sostegno dello svolgimento di allenamenti e competizioni presso impianti
+sportivi di importanza nazionale.
 4 L’UFSPO può fornire direttamente prestazioni destinate alle federazioni sportive
 
 nazionali e stipulare con esse contratti di prestazione.
+5 I contributi federali destinati al sostegno dello svolgimento di allenamenti e com-
+
+petizioni presso impianti sportivi di importanza nazionale sono calcolati in base
+all’uso effettivo di tali impianti.30
 
 Capitolo 5: Impianti sportivi
 Art. 42
@@ -941,11 +947,21 @@ Concezione degli impianti sportivi di importanza nazionale
 1 L’UFSPO aggiorna almeno ogni quattro anni la Concezione degli impianti sportivi
 
 di importanza nazionale (CISIN), in collaborazione con gli uffici federali interessati.
-2 La concezione indica:
-
 28
+29
+30
 
 14
+
+Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6589).
+Introdotta dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 17).
+Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 17).
+
+O sulla promozione dello sport
+
+415.01
+
+2 La concezione indica:
 
 a.
 
@@ -961,10 +977,6 @@ le esigenze delle federazioni sportive nazionali in termini di impianti per le
 attività di allenamento e le competizioni, quali risultano dai rispettivi piani
 direttivi;
 
-Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6589).
-
-O sulla promozione dello sport
-
 d.
 
 le priorità nella realizzazione e le conseguenze in termini di finanze;
@@ -972,8 +984,6 @@ le priorità nella realizzazione e le conseguenze in termini di finanze;
 e.
 
 stadio della realizzazione.
-
-415.01
 
 3 Le eventuali risorse per la concessione di aiuti finanziari sono richieste al Parla-
 
@@ -1027,19 +1037,18 @@ corsi di Macolin e di Tenero a condizione che essi siano destinati essenzialment
 all’uso da parte di una o più federazioni nazionali.
 6 Non sono concessi aiuti finanziari destinati all’esercizio degli impianti.
 
+15
+
+415.01
 Art. 45
+
+Sport e attività fisica
 
 Servizio degli impianti sportivi
 
 L’UFSPO gestisce un servizio degli impianti sportivi che elabora raccomandazioni
 concernenti la progettazione, la costruzione, l’attrezzatura e l’esercizio di impianti
 sportivi e offre consulenza in materia a terzi.
-
-15
-
-415.01
-
-Sport e attività fisica
 
 Titolo 2: Formazione e ricerca
 Capitolo 1: Sport nella scuola
@@ -1090,18 +1099,18 @@ almeno tre lezioni settimanali di educazione fisica.
 
 fisica per anno scolastico. Le lezioni devono essere ripartite in maniera regolare nel
 corso di tutto l’anno scolastico.
+16
+
+O sulla promozione dello sport
+
 Art. 50
+
+415.01
 
 Programma d’insegnamento
 
 I Cantoni provvedono affinché vi sia a disposizione degli insegnanti di educazione
 fisica un programma d’insegnamento per lo sport specifico per ciascun livello scolastico. L’UFSPO elabora a tal proposito raccomandazioni riguardo ai contenuti.
-
-16
-
-O sulla promozione dello sport
-
-415.01
 
 Sezione 3:
 Insegnamento dell’educazione fisica nelle scuole professionali di base
@@ -1110,7 +1119,7 @@ Art. 51
 Obbligatorietà
 
 Per gli apprendisti che frequentano una formazione professionale di base della
-durata da due a quattro anni secondo la legge federale del 13 dicembre 200229 sulla
+durata da due a quattro anni secondo la legge federale del 13 dicembre 200231 sulla
 formazione professionale, l’insegnamento regolare dell’educazione fisica nelle
 scuole professionali di base è obbligatorio.
 Art. 52
@@ -1134,7 +1143,7 @@ fisica oltre a detto insegnamento.
 
 la formazione di base a impostazione scolastica l’insegnamento dell’educazione fisica comprende almeno 80 lezioni per anno scolastico.
 
-3 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)30
+3 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)32
 
 stabilisce il numero delle lezioni nelle ordinanze relative alla formazione professionale di base.
 4 I programmi d’istituto disciplinano la ripartizione delle lezioni. Ai fini del volume
@@ -1149,15 +1158,9 @@ per l’educazione fisica
 1 Dopo aver consultato l’UFSPO, la SEFRI emana un programma quadro d’insegna-
 
 mento dell’educazione fisica durante la formazione professionale di base.
-2 Sulla base del programma quadro d’insegnamento le scuole professionali di base
 
-elaborano un programma d’insegnamento per l’educazione fisica.
-3 I Cantoni verificano la qualità dei programmi d’insegnamento dell’educazione
-
-fisica e la loro attuazione.
-
-29
-30
+31
+32
 
 RS 412.10
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -1167,9 +1170,16 @@ con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il present
 17
 
 415.01
-Art. 54
 
 Sport e attività fisica
+
+2 Sulla base del programma quadro d’insegnamento le scuole professionali di base
+
+elaborano un programma d’insegnamento per l’educazione fisica.
+3 I Cantoni verificano la qualità dei programmi d’insegnamento dell’educazione
+
+fisica e la loro attuazione.
+Art. 54
 
 Qualifica degli apprendisti
 
@@ -1234,17 +1244,16 @@ Codice delle obbligazioni.
 una tesi di dottorato hanno un rapporto di impiego di diritto pubblico, con essi deve
 essere concluso preliminarmente un accordo con cui si scioglie il rapporto di lavoro
 di diritto pubblico e se ne conclude uno secondo il Codice delle obbligazioni.
-5 Gli studenti possono organizzarsi in un’associazione studentesca e designarla come
-
-loro interlocutore comune nei confronti della SUFSM.
-
 18
 
 O sulla promozione dello sport
 
-Art. 57
-
 415.01
+
+5 Gli studenti possono organizzarsi in un’associazione studentesca e designarla come
+
+loro interlocutore comune nei confronti della SUFSM.
+Art. 57
 
 Insegnamento
 
@@ -1314,7 +1323,6 @@ verifiche delle competenze presso la SUFSM.
 
 dell’iscrizione alla valutazione delle attitudini o alla procedura di candidatura non
 erano domiciliati in Svizzera.
-
 19
 
 415.01
@@ -1328,7 +1336,7 @@ Cicli di studi di bachelor e di master nel campo dello sport
 1 I cicli di studi di bachelor preparano gli studenti all’esercizio di un’attività profes-
 
 sionale nel campo dello sport. Essi comprendono prestazioni di studio corrispondenti
-a 180 crediti ECTS conformemente alle Direttive di Bologna del 4 dicembre 200331.
+a 180 crediti ECTS conformemente alle Direttive di Bologna del 4 dicembre 200333.
 2 I cicli di studi di master si basano sui cicli di studi di bachelor. Comprendono
 
 prestazioni di studio corrispondenti a 90–120 crediti ECTS conformemente alle
@@ -1375,7 +1383,7 @@ sitario.
 ammessi se sono in grado di comprovare in altro modo la loro idoneità alla frequenza.
 4 Il DDPS disciplina il volume dei cicli di studi.
 
-31
+33
 
 20
 
@@ -1393,7 +1401,7 @@ Decisione relativa alle qualifiche
 1 Se uno studente contesta lo svolgimento o la valutazione delle verifiche delle
 
 competenze, qualora siano soddisfatte le condizioni di cui all’articolo 5 della legge
-federale del 20 dicembre 196832 sulla procedura amministrativa, su sua richiesta
+federale del 20 dicembre 196834 sulla procedura amministrativa, su sua richiesta
 l’UFSPO emana una decisione in merito.
 2 In precedenza la direzione degli studi illustra allo studente i risultati.
 3 Le valutazioni finali dei cicli di studi di bachelor e di master o delle altre forma-
@@ -1474,7 +1482,7 @@ farsi assistere o rappresentare.
 5 La decisione relativa a una misura disciplinare deve essere notificata per scritto,
 
 deve essere motivata e contenere l’indicazione dei rimedi giuridici.
-32
+34
 
 RS 172.021
 
@@ -1491,7 +1499,7 @@ In generale
 
 1 L’UFSPO partecipa alla pianificazione e al coordinamento in materia di politica
 
-della ricerca conformemente alla legge del 7 ottobre 198333 sulla promozione della
+della ricerca conformemente alla legge del 7 ottobre 198335 sulla promozione della
 ricerca e dell’innovazione.
 2 Elabora un piano direttore della ricerca per un periodo di quattro anni. Tale piano
 
@@ -1529,7 +1537,7 @@ Statistiche
 A complemento delle statistiche dell’Ufficio federale di statistica l’UFSPO può
 eseguire o far eseguire rilevamenti e indagini di carattere statistico sullo sport.
 
-33
+35
 
 22
 
@@ -1622,8 +1630,8 @@ analogia i capoversi 1 lettere a e b nonché 2 e 3.
 
 Sport e attività fisica
 
-Titolo 4: Correttezza e sicurezza34
-Capitolo 1: Doping35
+Titolo 4: Correttezza e sicurezza36
+Capitolo 1: Doping37
 Art. 73
 
 Agenzia nazionale antidoping
@@ -1684,17 +1692,17 @@ controlli.
 
 a.
 
-34
-35
+36
+37
 
 24
 
 organizzate dall’associazione mantello dello sport svizzero, dalle federazioni
 ad essa affiliate e dalle loro federazioni locali e società sportive; o
 
-Nuovo testo giusta il n. II 1 dell’all. 2 all’O del 7 nov. 2018 sui giochi in denaro, in vigore
-dal 1° gen. 2019 (RU 2018 5155).
-Introdotto dal n. II 1 dell’all. 2 all’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal
+Nuovo testo giusta l’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
+1° gen. 2019 (RU 2018 5155).
+Introdotto dall’all. 2 n. II 1 dell’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal
 1° gen. 2019 (RU 2018 5155).
 
 O sulla promozione dello sport
@@ -1833,7 +1841,7 @@ b.
 
 non si compromette lo scopo dell’inchiesta penale.
 
-Capitolo 2:36 Manipolazione delle competizioni nello sport
+Capitolo 2:38 Manipolazione delle competizioni nello sport
 Art. 78a
 1 L’UFSPO partecipa al coordinamento delle misure per combattere la manipola-
 
@@ -1841,22 +1849,21 @@ zione di competizioni sportive.
 2 Adotta le misure necessarie nel suo settore di competenza, in particolare in materia
 
 di formazione, prevenzione e consulenza.
+3 Concede aiuti finanziari soltanto a organizzazioni sportive che nel loro ambito
 
-36
+dispongono di regole e procedure adeguate ai rischi che consentono di lottare contro
+la manipolazione di competizioni sportive. L’organizzazione sportiva deve in particolare:
+38
 
 26
 
-Introdotto dal n. II 1 dell’all. 2 all’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
+Introdotto dall’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
 1° gen. 2019 (RU 2018 5155).
 
 O sulla promozione dello sport
 
 415.01
 
-3 Concede aiuti finanziari soltanto a organizzazioni sportive che nel loro ambito
-
-dispongono di regole e procedure adeguate ai rischi che consentono di lottare contro
-la manipolazione di competizioni sportive. L’organizzazione sportiva deve in particolare:
 a.
 
 vietare ai suoi membri di:
@@ -1875,7 +1882,7 @@ nominati il più tardi possibile.
 4 L’UFSPO può sopprimere o ridurre gli aiuti finanziari alle organizzazioni sportive
 
 qualora queste ultime violino gli obblighi di comunicazione secondo l’articolo 64
-capoverso 2 della legge federale del 29 settembre 201737 sui giochi in denaro.
+capoverso 2 della legge federale del 29 settembre 201739 sui giochi in denaro.
 
 Titolo 5 : Esecuzione
 Art. 79
@@ -1883,13 +1890,13 @@ Art. 79
 Procedura per il versamento degli aiuti finanziari
 
 Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le disposizioni
-derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199038 sugli aiuti finanziari e
+derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199040 sugli aiuti finanziari e
 le indennità.
 Art. 80
 
 Emolumenti e prezzi per le prestazioni dell’UFSPO
 
-1 …39
+1 ...41
 2 Per i cicli di perfezionamento di cui all’articolo 63 sono riscossi emolumenti
 
 calcolati in modo da coprire le spese.
@@ -1900,9 +1907,9 @@ larmente.
 
 debitori ulteriori prestazioni fino all’avvenuto completo pagamento.
 
-37
-38
 39
+40
+41
 
 RS 935.51
 RS 616.1
@@ -1923,27 +1930,27 @@ Diritto previgente: abrogazione
 Sono abrogate le seguenti ordinanze:
 1.
 
-ordinanza del 21 ottobre 198740 sul promovimento della ginnastica e dello
+ordinanza del 21 ottobre 198742 sul promovimento della ginnastica e dello
 sport;
 
 2.
 
-ordinanza del 14 giugno 197641 sull’educazione fisica nelle scuole professionali;
+ordinanza del 14 giugno 197643 sull’educazione fisica nelle scuole professionali;
 
 3.
 
-ordinanza del 21 ottobre 198742 sulla preparazione dei maestri di ginnastica
+ordinanza del 21 ottobre 198744 sulla preparazione dei maestri di ginnastica
 e sport nelle università;
 
 4.
 
-ordinanza del 17 ottobre 200143 sui requisiti minimi per l’esecuzione di controlli antidoping.
+ordinanza del 17 ottobre 200145 sui requisiti minimi per l’esecuzione di controlli antidoping.
 
 Art. 82
 
 Modifica del diritto vigente
 
-…44
+…46
 Art. 83
 
 Disposizioni transitorie
@@ -1956,26 +1963,26 @@ ordinanza vengono portate a termine e conteggiate secondo il diritto anteriore.
 
 ordinanza vengono svolte secondo le nuove disposizioni. L’UFSPO può stipulare
 con gli organizzatori accordi per un sostegno forfettario. Questi accordi sono validi
-fino al 30 settembre 2014 al più tardi.45
+fino al 30 settembre 2014 al più tardi.47
 3 Il programma quadro d’insegnamento secondo l’articolo 53 deve essere emanato
 
 entro due anni dall’entrata in vigore della presente ordinanza. I programmi d’insegnamento dell’educazione fisica devono essere emanati entro due anni dall’entrata
 in vigore del programma quadro.
-Art. 83a46
+Art. 83a48
 
 Disposizione transitoria della modifica del 20 agosto 2014
 
 Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2015 al
 più tardi.
 
-40
-
-41
 42
+
 43
 44
 45
 46
+47
+48
 
 28
 
@@ -1991,7 +1998,7 @@ Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2
 
 O sulla promozione dello sport
 
-Art. 83b47
+Art. 83b49
 
 415.01
 
@@ -2005,7 +2012,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-47
+49
 
 Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (RU 2015 3701).
 
