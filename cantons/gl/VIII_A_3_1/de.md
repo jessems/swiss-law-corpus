@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/38418/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/194178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7542"
 format: "pdf"
 ---
@@ -13,15 +13,13 @@ VIII A/3/1
 Verordnung über Berufe und Einrichtungen der
 Gesundheitsversorgung *
 (Gesundheitsberufeverordnung, GesBV)
-Vom 12. August 2008 (Stand 1. Juli 2018)
+Vom 12. August 2008 (Stand 1. Februar 2020)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung, die Artikel 23,
-24, 26 und 36 des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen
-(Gesundheitsgesetz, GesG)1), Artikel 35 des Einführungsgesetzes vom 6. Mai
-2012 zum Tierschutzgesetz und Tierseuchengesetz (Kantonales Tierschutzund Tierseuchengesetz, EG zum TSchG und TSG) 2) die Interkantonale Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen (Interkantonale Vereinbarung)3), das Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) 4) sowie das
-Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz,
-PsyG)5), *
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1), Artikel 23, 24,
+26, 30a und 36 des Gesundheitsgesetzes2), Artikel 35 des Kantonalen Tierschutz- und Tierseuchengesetzes 3), die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen (Interkantonale Vereinbarung) 4),
+das Medizinalberufegesetz 5), das Psychologieberufegesetz6) sowie das Gesundheitsberufegesetz7), *
 erlässt:
 
 1. Allgemeine Bestimmungen
@@ -30,11 +28,15 @@ Art. 1
 Gegenstand *
 
 Diese Verordnung regelt:
-a. * die bewilligungspflichtigen Berufe des Gesundheitswesens und deren
-Tätigkeitsbereich;
-b. * die berufsspezifischen Bewilligungsvoraussetzungen;
-c. * ……
-d. * die Rechte und Pflichten des Bewilligungsinhabers oder der Bewilligungsinhaberin;
+a. *
+die bewilligungspflichtigen Berufe des Gesundheitswesens und
+deren Tätigkeitsbereich;
+b. *
+die berufsspezifischen Bewilligungsvoraussetzungen;
+c. *
+……
+d. *
+die Rechte und Pflichten des Bewilligungsinhabers oder der Bewilligungsinhaberin;
 e.
 die bewilligungspflichtigen Einrichtungen.
 2
@@ -43,53 +45,72 @@ zugehörigen Regelungen im Anhang ist integrierender Bestandteil dieser
 Verordnung.
 1
 
+Art. 1a *
+
+Vollzugsbehörden
+
+Zuständiges Departement ist das Departement Finanzen und Gesundheit
+(Departement). Es ist die kantonale Aufsichtsbehörde im Sinne von Artikel 41 des Medizinalberufegesetzes, Artikel 28 des Psychologieberufegesetzes, Artikel 17 des Gesundheitsberufegesetzes sowie Artikel 12b der Interkantonalen Vereinbarung. *
+1
+
 1)
 2)
 3)
 4)
 5)
+6)
+7)
 
+GS I A/1/1
 GS VIII A/1/1
 GS IV G/3/2
 GS IV B/1/12/2
 SR 811.11
 SR 935.81
+SR 811.21
 
 SBE XI/1 9
 
 1
 
 VIII A/3/1
-Art. 1a *
-
-Vollzugsbehörden
-
-Zuständiges Departement ist das Departement Finanzen und Gesundheit
-(Departement). Es ist die kantonale Aufsichtsbehörde im Sinne von Artikel 41 des Medizinalberufegesetzes, Artikel 28 des Psychologieberufegesetzes sowie Artikel 12b der Interkantonalen Vereinbarung.
-2
 Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Gesundheit (Hauptabteilung). Sie ist insbesondere zuständig für:
 a.
 die Überwachung des Bewilligungswesens;
-b.
-die Vorbereitung von Bewilligungen oder Ablehnungen sowie die Führung des diesbezüglichen Schriftenverkehrs;
+b. *
+die Erteilung von Bewilligungen sowie die Führung des diesbezüglichen Schriftenverkehrs;
 c.
 das Ausstellen von Bescheinigungen;
 d.
 die Aktualisierung der bundes- und kantonalen Beruferegister;
 e.
 die Entgegennahme von Meldungen.
-1
+2
 
 Art. 2
 
 Meldepflicht
 
-Der Bewilligungsinhaber oder die Bewilligungsinhaberin meldet dem Departement jede Tatsache, die für die Bewilligung von Belang ist. Dazu gehören namentlich: *
-a. * die Aufnahme und Verlegung der Tätigkeit unter Angabe des
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin meldet der Hauptabteilung jede Tatsache, die für die Bewilligung von Belang ist. Dazu gehö ren namentlich: *
+a. *
+die Aufnahme und Verlegung der Tätigkeit unter Angabe des
 Standortes;
-b. * die Ausübung der Tätigkeit an mehr als einem Standort;
-c. * die Änderung der Personalien oder der Wohnadresse;
-d. * die Aufgabe der Tätigkeit.
+b. *
+die Ausübung der Tätigkeit an mehr als einem Standort;
+c. *
+die Änderung der Personalien oder der Wohnadresse;
+d. *
+die Aufgabe der Tätigkeit.
+2
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin, welcher bzw. welche die fachliche Verantwortung und Aufsicht für Personen übernimmt, die
+in derselben Einrichtung tätig sind und demselben Beruf angehören, meldet
+der Hauptabteilung vorgängig die Übernahme und die Beendigung der fachlichen Verantwortung und Aufsicht. Vorbehalten bleibt Absatz 4. *
+3
+Die Übernahme der fachlichen Verantwortung und Aufsicht bleibt bestehen, bis die Hauptabteilung dem Bewilligungsinhaber oder der Bewilligungsinhaberin deren Beendigung bestätigt. *
+4
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin, welcher bzw. welche in einer Einrichtung gemäss Artikel 23 des Gesundheitsgesetzes tätig
+ist, meldet der Hauptabteilung jährlich bis am 31. Januar die Personen, welche im Vorjahr unter seiner bzw. ihrer fachlichen Verantwortung und Aufsicht
+in der Einrichtung tätig waren. *
 1
 
 2. Berufsausübungsbewilligung
@@ -97,47 +118,59 @@ Art. 3
 
 Erteilung der Bewilligung
 
-Eine Berufsausübungsbewilligung erhält, wer die in den Artikeln 27 bzw. 28
-des Gesundheitsgesetzes aufgeführten Voraussetzungen und die in dieser
-Verordnung geregelten berufsspezifischen Voraussetzungen erfüllt. *
+Eine Berufsausübungsbewilligung erhält, wer die in Artikel 27 des Gesundheitsgesetzes aufgeführten Voraussetzungen und die in dieser Verordnung
+geregelten berufsspezifischen Voraussetzungen erfüllt. *
 2
 Die berufsspezifischen Bewilligungsvoraussetzungen werden für die einzelnen Berufe im Verzeichnis der bewilligungspflichtigen Gesundheitsberufe
 (Anhang) geregelt.
 3
 Die Berufsausübungsbewilligung kann nur einer natürlichen Person erteilt
 werden.
-4
-Die bundesrechtlichen Bestimmungen bleiben vorbehalten. *
-1
-
-Art. 4
-
-Gesuchsunterlagen im Allgemeinen
-
-Mit dem Gesuch um Erteilung der Berufsausübungsbewilligung sind folgende Unterlagen einzureichen:
-a. * die im Anhang vorgeschriebenen Nachweise über die beruflichen Qualifikationen (Diplome und Zeugnisse);
 1
 
 2
 
 VIII A/3/1
-b. * ……
-c. * Auszug aus dem Zentralstrafregister und bei Personen, die sich zum
-Zeitpunkt der Gesuchstellung weniger als fünf Jahre in der Schweiz
-aufgehalten haben, zusätzlich ein gleichwertiges Dokument des früheren Aufenthaltstaates;
-d. * soweit vorhanden Berufsausübungsbewilligungen aus anderen Kantonen inklusive Bestätigung des Kantons, dass die Tätigkeit zu keinen
-Beanstandungen Anlass gab (Unbedenklichkeitserklärung);
-e. * Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, welche eine einwandfreie Berufsausübung verunmöglichen (ärztliches Attest);
-f. * Nachweis über das Vorhandensein einer geeigneten Infrastruktur;
-g. * Nachweis einer ausreichenden Berufshaftpflichtversicherung;
-h. * Kopie des Passes oder der Identitätskarte;
-i. * Lebenslauf;
-k. * Handlungsfähigkeitszeugnis;
-l. * Nachweis über das Vorhandensein ausreichender Kenntnisse der
+4
+
+Die bundesrechtlichen Bestimmungen bleiben vorbehalten. *
+
+Art. 4
+
+Gesuchsunterlagen im Allgemeinen
+
+Mit dem Gesuch um Erteilung der Berufsausübungsbewilligung sind unter
+Vorbehalt von Artikel 6 folgende Unterlagen einzureichen: *
+a. *
+die im Anhang vorgeschriebenen Nachweise über die beruflichen
+Qualifikationen (Diplome und Zeugnisse);
+b. *
+……
+c. *
+Auszug aus dem Zentralstrafregister und bei Personen, die sich
+zum Zeitpunkt der Gesuchstellung weniger als fünf Jahre in der
+Schweiz aufgehalten haben, zusätzlich ein gleichwertiges Dokument des früheren Aufenthaltstaates;
+d. *
+……
+e. *
+Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, welche eine einwandfreie Berufsausübung verunmöglichen (ärztliches Attest);
+f. *
+……
+g. *
+Nachweis einer ausreichenden Berufshaftpflichtversicherung;
+h. *
+Kopie des Passes oder der Identitätskarte;
+i. *
+Lebenslauf;
+k. *
+……
+l. *
+Nachweis über das Vorhandensein ausreichender Kenntnisse der
 deutschen Sprache gemäss Artikel 4a.
 2
-Beabsichtigt die gesuchstellende Person die Ausübung der bewilligungspflichtigen Tätigkeit unter Aufsicht, hat sie zusätzlich eine Bestätigung der
-Übernahme der fachlichen Verantwortung durch die aufsichtspflichtige Person einzureichen. *
+…… *
+1
+
 Art. 4a *
 
 Ausreichende Kenntnisse der deutschen Sprache
@@ -148,82 +181,65 @@ spontan und fliessend äussern können.
 2
 Die Sprachkenntnisse können nachgewiesen werden mit:
 a.
-einem international anerkannten Sprachdiplom mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen, das nicht älter als sechs Jahre ist;
+einem international anerkannten Sprachdiplom mit Sprachniveau
+mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen, das nicht älter als sechs Jahre ist;
 b.
 einem in deutscher Sprache erworbenen Aus- oder Weiterbildungsabschluss des entsprechenden Gesundheitsberufes;
 c.
-Arbeitserfahrung im deutschsprachigen Raum im entsprechenden Gesundheitsberuf von drei Jahren innerhalb der letzten zehn Jahre.
+Arbeitserfahrung im deutschsprachigen Raum im entsprechenden
+Gesundheitsberuf von drei Jahren innerhalb der letzten zehn Jahre.
 3
-In Ausnahmefällen kann das Departement einen anderen als in Absatz 2
-vorgesehenen Nachweis akzeptieren.
-1
-
-Art. 5
-
-Gleichwertigkeit von Fähigkeitsausweisen
-
-Das Departement kann im Einzelfall andere als die im Anhang zu dieser
-Verordnung aufgeführten Fähigkeitsausweise als genügend anerkennen,
-wenn diese eine gleichwertige Ausbildung gewährleisten.
+In Ausnahmefällen kann die Hauptabteilung einen anderen als in Absatz 2
+vorgesehenen Nachweis akzeptieren. *
 1
 
 3
 
 VIII A/3/1
+Art. 5
+
+Gleichwertigkeit von Fähigkeitsausweisen
+
+Die Hauptabteilung kann bei Berufen, die einzig nach kantonalem Recht
+bewilligungspflichtig sind, im Einzelfall andere als die im Anhang zu dieser
+Verordnung aufgeführten Fähigkeitsausweise als genügend anerkennen,
+wenn diese eine gleichwertige Ausbildung gewährleisten. *
+2
 Bei ausländischen Fähigkeitsausweisen wird der Nachweis der Gleichwertigkeit der Ausbildung durch die Anerkennung seitens der vom Bund oder
 den Kantonen dafür bezeichneten Stellen erbracht.
 3
 Bei Berufen, bei denen keine vom Bund oder den Kantonen bezeichnete
-Stelle besteht, entscheidet über die Gleichwertigkeit der ausländischen Ausbildung das Departement.
+Stelle besteht, entscheidet über die Gleichwertigkeit der ausländischen Ausbildung die Hauptabteilung. *
 4
 Den Unterlagen, die nicht in der kantonalen Amtssprache abgefasst sind,
 ist neben dem Urtext eine beglaubigte Übersetzung beizufügen.
-2
+1
 
 Art. 6
 
 Bewilligung eines anderen Kantons
 
-Bei Personen, die im Besitze der Berufsausübungsbewilligung eines anderen Kantons sind, entscheidet das Departement nach Massgabe des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt1) über die Anerkennung der Bewilligung oder den anderweitigen Erwerb der erforderlichen
-Kenntnisse. *
+Bei Personen, die im Besitze der Berufsausübungsbewilligung eines anderen Kantons sind, entscheidet die Hauptabteilung nach Massgabe des Binnenmarktgesetzes1) über die Anerkennung der Bewilligung oder den anderweitigen Erwerb der erforderlichen Kenntnisse. *
+2
+Personen gemäss Absatz 1 haben für die Erteilung der Berufsausübungsbewilligung im Kanton Glarus folgende Unterlagen einzureichen: *
+a.
+ausgefülltes Gesuchsformular;
+b.
+Berufsausübungsbewilligung des Herkunftskantons bzw. Erstbewilligung;
+c.
+Nachweis über das Vorhandensein ausreichender Kenntnisse der
+deutschen Sprache gemäss Artikel 4a, sofern die gesuchstellende
+Person keine Bewilligung eines Kantons vorweisen kann, in welchem Deutsch als Amtssprache gesprochen wird.
+3
+Eine Rücküberprüfung der Bewilligungsvoraussetzungen bei der gesuchstellenden Person oder dem Herkunftskanton ist in Ausnahmefällen zulässig,
+sofern Anhaltspunkte dafür vorliegen, dass die Bewilligungsvoraussetzungen nicht mehr erfüllt oder die Bewilligung auf einer falschen Anwendung
+des Bundesrechts beruht. *
 1
 
-Art. 7
-
-Berufsausübung unter Aufsicht *
+Art. 7 *
 
 …… *
-Unter Aufsicht ist tätig, wer: *
-a.
-als Medizinalperson, Psychotherapeutin oder Psychotherapeut eine
-Weiterbildung im Hinblick auf einen eidgenössischen Weiterbildungstitel absolviert;
-b.
-als Osteopathin oder Osteopath die für die Zulassung zur interkantonalen Prüfung geforderte praktische Berufserfahrung sammelt;
-c.
-noch nicht über die im Anhang geforderte praktische Berufserfahrung
-zur Erlangung einer Berufsausübungsbewilligung in eigener fachlicher
-Verantwortung verfügt.
-1b
-Die fachliche Verantwortung für das Handeln der unter Aufsicht tätigen
-Person liegt bei der aufsichtspflichtigen Person. *
-2
-Die aufsichtspflichtige Person hat sich zu vergewissern, dass die unter Aufsicht tätige Person die übertragenen Verrichtungen beherrscht. Sie ist
-in der Regel persönlich anwesend. *
-3
-Die aufsichtspflichtige Person hat die Übernahme der fachlichen Verantwortung gegenüber dem Departement gemäss Artikel 4 Absatz 2 zu bestätigen, sofern die unter Aufsicht tätige Person unter die Bewilligungspflicht
-nach Artikel 25 Absatz 2 oder unter die Meldepflicht nach Artikel 25 Absatz 3
-des Gesundheitsgesetzes fällt. *
-1
 
-1a
-
-1)
-
-4
-
-SR 943.02
-
-VIII A/3/1
 Art. 8
 
 Verfall der Berufsausübungsbewilligung
@@ -232,6 +248,13 @@ Eine Berufsausübungsbewilligung verfällt, wenn die Berufstätigkeit innert
 sechs Monaten nach Bewilligungserteilung nicht aufgenommen wird. Vorbehalten bleiben die in Artikel 38 des Gesundheitsgesetzes ausgeführten Erlöschensgründe.
 1
 
+1)
+
+4
+
+SR 943.02
+
+VIII A/3/1
 3. Räumlichkeiten, Stellvertretung und Assistenz
 Art. 9
 
@@ -250,51 +273,28 @@ Wer eine Berufsausübungsbewilligung besitzt, ist berechtigt, sich bei vorüberg
 oder aus anderen wichtigen Gründen vertreten zu lassen; zulässig ist auch
 eine vorübergehende Vertretung im Todesfall.
 2
-Als Vertretung sind Personen zugelassen, die über eine vergleichbare Ausbildung verfügen. Die Bestimmungen in Artikel 25 Absatz 2 des Gesundheitsgesetzes bleiben vorbehalten.
+Als Vertretung sind Personen zugelassen, die über eine vergleichbare Ausbildung verfügen. *
 3
 Die Verantwortung liegt bei der vertretenen Person bzw. im Falle des Todes bei der Hauptabteilung . *
 4
-Die Stellvertretung ist vorgängig der Hauptabteilung zu melden. *
+Wer sich länger als für drei aufeinander folgende Monate vertreten lässt,
+hat dies vorgängig der Hauptabteilung mitzuteilen. Die vertretende Person
+muss die Anforderungen an eine Berufsausübung in eigener fachlicher Verantwortung erfüllen und ist gegenüber der Aufsichtsbehörde verantwortlich. *
 1
 
-Art. 11
+Art. 11 *
 
-Assistenz
-
-Wer eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung besitzt, ist berechtigt, Assistentinnen oder Assistenten zu beschäftigen. *
-2
-…… *
-3
-Artikel 7 gilt sinngemäss.
-1
+……
 
 4. Betriebsbewilligung *
-Art. 12
+Art. 12 *
 
-Einrichtungen zur ambulanten Gesundheitsversorgung *
-
-Einrichtungen zur ambulanten Gesundheitsversorgung bedürfen einer Bewilligung, wenn sie einen Stellenetat von insgesamt 500 Vollzeitäquivalenten
-von Berufspersonen gemäss dem Verzeichnis der bewilligungspflichtigen
-Gesundheitsberufe im Anhang überschreiten.
-2
-Die teilstationäre Gesundheitsversorgung wird unter die ambulante Gesundheitsversorgung subsumiert.
-1
-
-5
-
-VIII A/3/1
 …… *
-…… *
-5
-…… *
-3
-4
 
 Art. 12a * Bewilligungserteilung
 Betriebsbewilligungen werden erteilt, wenn:
-a.
-die fachliche Leitung die Voraussetzung zur Berufsausübung in eigener fachlicher Verantwortung gemäss den Bestimmungen des Verzeichnisses der bewilligungspflichtigen Gesundheitsberufe im Anhang
-erfüllt;
+a. *
+die fachverantwortlichen Personen über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügen;
 b.
 Artikel 23 Absatz 3 des Gesundheitsgesetzes erfüllt ist.
 2
@@ -302,6 +302,9 @@ Die Bewilligung wird befristet auf zehn Jahre ausgestellt und auf Gesuch
 hin erneuert, wenn die Voraussetzungen fortbestehen.
 1
 
+5
+
+VIII A/3/1
 5. Vollzug und Gebühren *
 Art. 13
 
@@ -316,14 +319,15 @@ Einrichtungen zu schliessen sowie die Beseitigung unerlaubter Behandlungs- und A
 Art. 13a * Gebühren
 Es werden folgende Gebühren erhoben:
 a.
-für die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung für Medizinalpersonen:
+für die Bewilligung zur Berufsausübung in eigener
+fachlicher Verantwortung für Medizinalpersonen:
 800 Fr.;
 b.
-für die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung für die übrigen bewilligungspflichtigen Berufe des Gesundheitswesens:
+für die Bewilligung zur Berufsausübung in eigener
+fachlicher Verantwortung für die übrigen bewilligungspflichtigen Berufe des Gesundheitswesens:
 600 Fr.;
-c.
-für die Bewilligung zur Berufsausübung unter Aufsicht:
-400 Fr.;
+c. *
+……
 d.
 für die erstmalige Betriebsbewilligung:
 1000 Fr.;
@@ -336,6 +340,9 @@ für die Ausstellung von Bescheinigungen:
 g.
 für das Vornehmen von Mutationen (je nach Aufwand):
 100–300 Fr.
+1a
+Für Personen, die im Besitze der Berufsausübungsbewilligung eines anderen Kantons sind, ist die Bewilligung zur Berufsausübung im Kanton Glarus
+kostenlos. *
 2
 Die Hauptabteilung kann auf die Erhebung von Mutationsgebühren
 (Abs. 1 Bst. g) verzichten, wenn es sich um einen geringfügigen Aufwand
@@ -344,9 +351,6 @@ handelt.
 Sie kann ausserordentliche Aufwände zusätzlich verrechnen.
 1
 
-6
-
-VIII A/3/1
 6. Übergangs- und Schlussbestimmungen
 Art. 14
 
@@ -363,6 +367,9 @@ der Qualifikation entbinden, wenn eine lang dauernde praktische Berufsausübung 
 Im Übrigen gelten die Vorschriften dieser Verordnung.
 1
 
+6
+
+VIII A/3/1
 Art. 15
 
 Neu der Bewilligungspflicht unterstellte Tätigkeiten und Einrichtungen
@@ -390,11 +397,7 @@ Art. 15a * Übergangsbestimmungen zur Änderung vom 19. Dezember
 2017
 Personen, die bei Inkrafttreten der vorliegenden Änderung im Besitz einer
 kantonalen Bewilligung zur selbstständigen Berufsausübung sind, sind weiterhin berechtigt, ihren Beruf privatwirtschaftlich in eigener fachlicher Verantwortung auszuüben.
-1
-
-7
-
-VIII A/3/1
+2
 Personen, die bei Inkrafttreten der vorliegenden Änderung ihren Beruf privatwirtschaftlich in eigener fachlicher Verantwortung ausüben, nach bisherigem Recht nicht selbstständig waren und im Besitz einer kantonalen Bewilligung zur unselbstständigen Berufsausübung sind, dürfen ihren Beruf weiterhin privatwirtschaftlich in eigener fachlicher Verantwortung ausüben, sofern
 sie die entsprechenden Bewilligungsvoraussetzungen erfüllen.
 3
@@ -403,7 +406,19 @@ Bewilligung brauchten, dürfen ihren Beruf noch während längstens fünf
 Jahren ohne Bewilligung ausüben.
 4
 Personen, die bereits vor Inkrafttreten dieser Änderung über eine Berufsausübungsbewilligung verfügten, müssen keinen Nachweis über das Vorhandensein ausreichender Kenntnisse der deutschen Sprache gemäss Artikel 4a erbringen.
+1
+
+7
+
+VIII A/3/1
+Art. 15b * Übergangsbestimmung zur Änderung vom 21. Januar 2020
+Bewilligungsinhaberinnen und Bewilligungsinhaber, die bei Inkrafttreten
+der vorliegenden Änderung die fachliche Verantwortung und Aufsicht über
+eine Person gemäss Artikel 30a des Gesundheitsgesetzes wahrnehmen, haben die Übernahme der fachlichen Verantwortung und Aufsicht bis spätestens am 30. Juni 2020 der Hauptabteilung zu bestätigen.
 2
+Einrichtungen müssen spätestens fünf Jahre nach dem Inkrafttreten von
+Artikel 23 Absatz 3a des Gesundheitsgesetzes fachverantwortliche Personen bezeichnen, welche über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügen.
+1
 
 Art. 16
 1
@@ -416,186 +431,181 @@ A1. Anhang: Verzeichnis der bewilligungspflichtigen
 Gesundheitsberufe (Art. 26 Gesundheitsgesetz) *
 Art. A1-1
 (Es sind die Berufsbezeichnungen und die notwendigen beruflichen Qualifikationen, sodann Bestimmungen zum Tätigkeitsgebiet und besondere Berufsausübungsbestimmungen aufgeführt.) *
-a. * Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekommission (MEBEKO) als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
-b. * Ärztin oder Arzt: 1. eidg. Diplom oder ein von der MEBEKO als gleich wertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
-c. * ……
-d. * Chiropraktorin oder Chiropraktor: 1. eidg. Diplom oder ein von der MEBEKO als gleichwertig anerkanntes ausländisches Diplom und 2. eidg.
-Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
+a. *
+Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekommission (MEBEKO) als gleichwertig anerkanntes
+ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von
+der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel. Mit Bewilligung der Hauptabteilung sind Apothekerinnen und Apotheker, die über eine genügende fachliche Ausund Weiterbildung verfügen, befugt, ohne ärztliche Verschreibung
+an gesunden Personen ab 16 Jahren Impfungen gegen Grippe,
+Impfungen gegen Frühsommer-Meningoenzephalitis (FSME) und
+Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B,
+wenn die erste Impfung durch einen Arzt erfolgt ist, vorzunehmen;
+b. *
+Ärztin oder Arzt: 1. eidg. Diplom oder ein von der MEBEKO als
+gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
+c. *
+……
+d. *
+Chiropraktorin oder Chiropraktor: 1. eidg. Diplom oder ein von der
+MEBEKO als gleichwertig anerkanntes ausländisches Diplom und
+2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
 1
 
 8
 
 VIII A/3/1
-e. * Dentalhygienikerin oder Dentalhygieniker: eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Dentalhygienikerin HF oder dipl. Dentalhygieniker HF) oder ein vom Schweizerischen Roten Kreuz (SRK) als
-gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die
-Fachperson betreibt dentalhygienische Diagnostik, berät Patientinnen
-und Patienten bezüglich Mundhygiene und Prophylaxe und weiterem
-Behandlungsbedarf. – Dentalhygienische Leistungen, welche über den
-vorliegenden Tätigkeitsbereich hinausgehen, insbesondere parodontaltherapeutische Leistungen, dürfen von der Fachperson nur auf Verordnung einer Zahnärztin oder eines Zahnarztes beziehungsweise einer Ärztin oder eines Arztes erbracht werden und nur soweit, als diese
-Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen. –
-Die Behandlung von medizinischen Risikopatientinnen oder -patienten
-sowie die Durchführung von Leitungs-, Lokal- oder Oberflächenanästhesie sind der Fachperson grundsätzlich untersagt. Ausnahmebewilligungen für Lokal- und Oberflächenanästhesieanwendungen sind beim
-Departement einzuholen;
-f. * Drogistin oder Drogist: eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Drogistin HF oder dipl. Drogist HF) oder ein vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) als gleichwertig
-anerkannter ausländischer Ausbildungsabschluss. Die Fachperson
-führt als verantwortliche Leitung eine Drogerie;
-g. * Ergotherapeutin oder Ergotherapeut: 1. eidg. anerkanntes Fachhochschuldiplom (dipl. Ergotherapeutin FH oder dipl. Ergotherapeut FH)
-oder ein vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit unter Aufsicht
-bei einer Ergotherapeutin oder einem Ergotherapeuten mit Berufsausübungsbewilligung, in einer Arztpraxis, in einem Spital oder einer Organisation der Ergotherapie unter der Leitung einer Ergotherapeutin
-oder eines Ergotherapeuten, welche oder welcher die Voraussetzungen von Artikel 48 Krankenversicherungsverordnung (KVV)1) erfüllt. Die
-Fachperson führt nach ärztlicher Anordnung Leistungen gemäss Artikel 6 Krankenpflege-Leistungsverordnung (KLV) 2) an Kranken, Verunfallten oder Behinderten durch;
+e. *
+
+f. *
+
+g. *
+
+h. *
+
+i. *
+k. *
 
 1)
 2)
 
-SR 832.102
-SR 832.112.31
+Dentalhygienikerin oder Dentalhygieniker: eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Dentalhygienikerin HF oder
+dipl. Dentalhygieniker HF) oder ein vom Schweizerischen Roten
+Kreuz (SRK) als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson betreibt dentalhygienische Diagnostik, berät Patientinnen und Patienten bezüglich Mundhygiene
+und Prophylaxe und weiterem Behandlungsbedarf. – Dentalhygienische Leistungen, welche über den vorliegenden Tätigkeitsbereich hinausgehen, insbesondere parodontaltherapeutische Leistungen, dürfen von der Fachperson nur auf Verordnung einer
+Zahnärztin oder eines Zahnarztes beziehungsweise einer Ärztin
+oder eines Arztes erbracht werden und nur soweit, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen. –
+Die Behandlung von medizinischen Risikopatientinnen oder -patienten sowie die Durchführung von Leitungs-, Lokal- oder Oberflächenanästhesie sind der Fachperson grundsätzlich untersagt.
+Ausnahmebewilligungen für Lokal- und Oberflächenanästhesieanwendungen sind bei der Hauptabteilung einzuholen;
+Drogistin oder Drogist: eidg. anerkanntes Diplom einer höheren
+Fachschule (dipl. Drogistin HF oder dipl. Drogist HF) oder ein vom
+Staatssekretariat für Bildung, Forschung und Innovation (SBFI) als
+gleichwertig anerkannter ausländischer Ausbildungsabschluss.
+Die Fachperson führt als verantwortliche Leitung eine Drogerie;
+Ergotherapeutin oder Ergotherapeut: Bachelor of Science in Ergotherapie FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung1) anerkannter ausländischer Bildungsabschluss
+oder ein gleichgestellter inländischer Bildungsabschluss. Die
+berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung2);
+Ernährungsberaterin oder Ernährungsberater: Bachelor of Science
+in Ernährung und Diätetik FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach
+der Gesundheitsberufekompetenzverordnung;
+……
+Hebamme oder Entbindungspfleger: Bachelor of Science in Hebamme FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung anerkannter ausländischer Bildungsabschluss oder
+ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
+
+SR 811.214
+SR 811.212
 
 9
 
 VIII A/3/1
-h. * Ernährungsberaterin oder Ernährungsberater: 1. eidg. anerkanntes
-Fachhochschuldiplom (dipl. Ernährungsberaterin FH oder dipl. Ernährungsberater FH) oder ein vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit unter Aufsicht bei einer Ernährungsberaterin oder einem Ernährungsberater mit Berufsausübungsbewilligung, in einer Arztpraxis, in
-einer öffentlichen oder privaten Organisation unter der Leitung einer
-Ernährungsberaterin oder eines Ernährungsberaters, welche oder welcher die Voraussetzungen von Artikel 50a KVV erfüllt. Die Fachperson
-berät auf ärztliche Verordnung Patientinnen und Patienten mit in Artikel 9b KLV genannten Krankheiten;
-i. * ……
-k. * Hebamme oder Entbindungspfleger: 1. eidg. anerkanntes Fachhochschuldiplom (dipl. Hebamme FH oder dipl. Entbindungspfleger FH)
-oder ein vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit unter Aufsicht
-bei einer Hebamme oder einem Entbindungspfleger mit Berufsausübungsbewilligung oder in der geburtshilflichen Abteilung eines Spitals
-oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme
-oder eines Entbindungspflegers, welche bzw. welcher die Voraussetzungen von Artikel 45 KVV erfüllt. Die Hebamme bzw. der Entbindungspfleger berät und überwacht Schwangere, bereitet sie auf die
-Geburt vor, leitet Geburten und pflegt Wöchnerinnen und Neugeborene. Andere Tätigkeiten, insbesondere die Untersuchungen bei gynäkologischen Krankheiten, sind ihr bzw. ihm untersagt. Die Hebamme
-bzw. der Entbindungspfleger ist verpflichtet, bei Komplikationen eine
-Ärztin oder einen Arzt beizuziehen. In Notfällen kann die Fachperson
-die Schwangere, die Wöchnerin und deren Kind in ein Spital einweisen. – Sie meldet aussergewöhnliche Befunde bei Mutter oder Kind
-unverzüglich der Ärztin oder dem Arzt. – Bei Totgeburten (nach der
-24. Schwangerschaftswoche) ist der Kantonsarzt oder die Kantonsärztin zu benachrichtigen. Der Totenschein ist durch den diensthabenden
-Notfallarzt oder die diensthabende Notfallärztin auszustellen;
+l. *
 
 10
 
-VIII A/3/1
-l. *
+Heilpraktikerin oder Heilpraktiker: 1. Ausweis über eidg. oder
+kantonal anerkanntes Diplom der Fachrichtung: Homöopathie
+oder traditionelle chinesische Medizin (TCM) oder traditionelle europäische Naturheilkunde (TEN) oder Ayurveda; 2. Die Hauptabteilung kann gemäss den Artikeln 5, 6 und 15 anderen Antragstellenden die Bewilligung erteilen. Die Bewilligung wird insbesondere erteilt, wenn sich die gesuchstellende Person über Folgendes ausweist: für die Fachrichtung Homöopathie: die erfolgreiche Absolvierung der nationalen Homöopathieprüfung des Vereins Schweizer Homöopathie Prüfung (shp); für die Fachrichtung TCM: die erfolgreiche Absolvierung der nationalen TCM–Prüfung der Schweizerischen Berufsorganisation für traditionelle chinesische Medizin
+(SBO–TCM); für den Fachbereich TEN: die erfolgreiche Absolvierung der entsprechenden Prüfung mit Schwerpunkt TEN, nach den
+Vorgaben der Anerkennungskommission der Naturärztevereinigung der Schweiz (NVS). Die Fachperson berät und behandelt Personen mit Gesundheitsstörungen auf der Basis insbesondere folgender Verfahren: Phytotherapie; Naturheilverfahren sowie physikalische Anwendungen (Licht, Wasser, Luft, Erde, Kälte, Bewegung und Ruhe); Diäten; homöopathische Beratung und Behandlung. – Die Ausübung der Akupunktur ist zulässig, wenn die Fachperson über die nötigen Kenntnisse verfügt. Wurden im Bewilligungsverfahren nur Prüfungsnachweise für Teilbereiche vorgelegt,
+ist die Berufsausübungsbewilligung auf diese Teilbereiche zu beschränken. Wenn der Zustand der Patientin oder des Patienten
+eine ärztliche Abklärung erfordert, ist eine Ärztin oder ein Arzt beizuziehen. – In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist sofort der Kantonsarzt
+oder die Kantonsärztin zu benachrichtigen. Die Anwendung und
+Abgabe von Heilmitteln richtet sich nach der eidg. Heilmittelgesetzgebung und dem Gesundheitsgesetz sowie der zugehörigen
+Vollzugsverordnung. – Der Fachperson untersagt sind insbesondere: chirurgische Verrichtungen; geburtshilfliche Verrichtungen;
+Injektionen; Blutentnahmen; Manipulationen an der Wirbelsäule;
+Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer, meldepflichtiger Krankheiten. – Die
+Verwendung der Berufsbezeichnung Naturärztin oder Naturarzt
+oder sonstiger irreführender Berufsbezeichnungen ist untersagt;
 
-Heilpraktikerin oder Heilpraktiker: Ausweis über 1. eidg. oder kantonal
-anerkanntes Diplom der Fachrichtung: Homöopathie oder traditionelle
-chinesische Medzin (TCM) oder traditionelle europäische Naturheilkunde (TEN) oder Ayurveda; 2. Das Departement kann gemäss den Artikeln 5, 6 und 15 anderen Antragstellenden die Bewilligung erteilen. Die
-Bewilligung wird insbesondere erteilt, wenn sich die gesuchstellende
-Person über Folgendes ausweist: für die Fachrichtung Homöopathie:
-die erfolgreiche Absolvierung der nationalen Homöopathieprüfung des
-Vereins Schweizer Homöopathie Prüfung (shp); für die Fachrichtung
-TCM: die erfolgreiche Absolvierung der nationalen TCM–Prüfung der
-Schweizerischen Berufsorganisation für traditionelle chinesische Medizin (SBO–TCM); für den Fachbereich TEN: die erfolgreiche Absolvierung der entsprechenden Prüfung mit Schwerpunkt TEN, nach den
-Vorgaben der Anerkennungskommission der Naturärztevereinigung
-der Schweiz (NVS). Die Fachperson berät und behandelt Personen mit
-Gesundheitsstörungen auf der Basis insbesondere folgender Verfahren: Phytotherapie; Naturheilverfahren sowie physikalische Anwendungen (Licht, Wasser, Luft, Erde, Kälte, Bewegung und Ruhe); Diäten; homöopathische Beratung und Behandlung. – Die Ausübung der Akupunktur ist zulässig, wenn die Fachperson über die nötigen Kenntnisse
-verfügt. Wurden im Bewilligungsverfahren nur Prüfungsnachweise für
-Teilbereiche vorgelegt, ist die Berufsausübungsbewilligung auf diese
-Teilbereiche zu beschränken. Wenn der Zustand der Patientin oder
-des Patienten eine ärztliche Abklärung erfordert, ist eine Ärztin oder
-ein Arzt beizuziehen. – In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist sofort der Kantonsarzt oder die Kantonsärztin zu benachrichtigen. Die Anwendung
-und Abgabe von Heilmitteln richtet sich nach der eidg. Heilmittelgesetzgebung und dem Gesundheitsgesetz sowie der zugehörigen
-Vollzugsverordnung. – Der Fachperson untersagt sind insbesondere:
-chirurgische Verrichtungen; geburtshilfliche Verrichtungen; Injektionen;
-Blutentnahmen; Manipulationen an der Wirbelsäule; Elektrotherapien
-sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer, meldepflichtiger Krankheiten. – Die Verwendung der Berufsbezeichnung Naturärztin oder Naturarzt oder sonstiger irreführender
-Berufsbezeichnungen ist untersagt;
+VIII A/3/1
+m. *
+
+n. *
+
+n1. *
+
+o.–p. *
+q. *
+
+r. *
+
+Logopädin oder Logopäde: 1. von der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren (EDK) anerkannter Ausbildungsabschluss (dipl. Logopädin EDK oder dipl. Logopäde EDK)
+oder ein von der EDK als gleichwertig anerkannter ausländischer
+Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit in
+klinischer Logopädie mit überwiegender Erfahrung im Erwachsenenbereich, wovon mindestens ein Jahr in einem Spital unter fachärztlicher Leitung und in Begleitung eines Logopäden oder
+einer Logopädin, welche oder welcher die Voraussetzungen von
+Artikel 50 KVV erfüllt; ein Jahr kann unter entsprechender fachärztlicher Leitung und in Begleitung einer Logopädin oder eines Logopäden mit Berufsausübungsbewilligung in einer Facharztpraxis
+absolviert werden. Die Fachperson führt auf ärztliche Anordnung
+hin Behandlungen von Patienten mit Störungen der Sprache, der
+Artikulation, der Stimme oder des Redeflusses gemäss den Bestimmungen von Artikel 10 KLV durch;
+Medizinische Masseurin oder medizinischer Masseur: Abschluss
+einer Berufsprüfung mit eidg. Fachausweis (medizinische Masseurin mit eidg. Fachausweis oder medizinischer Masseur mit eidg.
+Fachausweis) oder ein vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson führt nach ärztlicher Anordnung passive physikalische Therapien durch. Die
+Krankheitsdiagnostik ist ihr untersagt;
+Optometristin oder Optometrist: Bachelor of Science in Optometrie FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung anerkannter ausländischer Bildungsabschluss oder ein
+gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
+……
+Osteopathin oder Osteopath: Master of Science in Osteopathie FH
+oder ein gemäss der Gesundheitsberufeanerkennungsverordnung
+anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen
+Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
+Pflegefachfrau oder Pflegefachmann: Bachelor of Science in Pflege FH/UH, dipl. Pflegefachfrau HF und dipl. Pflegefachmann HF
+oder ein gemäss der Gesundheitsberufeanerkennungsverordnung
+anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen
+Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
 
 11
 
 VIII A/3/1
-m. * Logopädin oder Logopäde: 1. von der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren (EDK) anerkannter Ausbildungsabschluss (dipl. Logopädin EDK oder dipl. Logopäde EDK) oder ein von
-der EDK als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit in klinischer Logopädie
-mit überwiegender Erfahrung im Erwachsenenbereich, wovon mindestens ein Jahr in einem Spital unter fachärztlicher Leitung und in Begleitung eines Logopäden oder einer Logopädin, welche oder welcher die
-Voraussetzungen von Artikel 50 KVV erfüllt; ein Jahr kann unter entsprechender fachärztlicher Leitung und in Begleitung einer Logopädin
-oder eines Logopäden mit Berufsausübungsbewilligung in einer Facharztpraxis absolviert werden. Die Fachperson führt auf ärztliche Anordnung hin Behandlungen von Patienten mit Störungen der Sprache, der
-Artikulation, der Stimme oder des Redeflusses gemäss den Bestimmungen von Artikel 10 KLV durch;
-n. * Medizinische Masseurin oder medizinischer Masseur: Abschluss einer
-Berufsprüfung mit eidg. Fachausweis (medizinische Masseurin mit
-eidg. Fachausweis oder medizinischer Masseur mit eidg. Fachausweis)
-oder ein vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson führt nach ärztlicher Anordnung passive physikalische Therapien durch. Die Krankheitsdiagnostik ist ihr
-untersagt;
-n1. * Optometristin oder Optometrist: Abschluss einer höheren Fachprüfung
-mit eidg. Diplom (eidg. dipl. Augenoptikerin oder eidg. dipl. Augenoptiker), eidg. anerkanntes Fachhochschuldiplom (dipl. Optometristin FH
-oder dipl. Optometrist FH) oder ein vom SBFI als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson ist zur
-selbstständigen Brillenglasbestimmung und Anpassung von Kontaktlinsen sowie zur Durchführung von Funktionstests (optometrische
-Messungen) berechtigt. Die Fachperson muss eine vorgängige fachärztliche Untersuchung empfehlen, wenn sie krankhafte Augenveränderungen feststellt oder vermutet;
-o. * ……
-p. * ……
+s. *
+
+t. *
 
 12
 
-VIII A/3/1
-q. * Osteopathin oder Osteopath: interkantonales Diplom der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) oder ein von der GDK als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson behandelt Einschränkungen der Beweglichkeit und funktionelle Störungen des Organismus
-mit Hilfe osteopathischer Techniken und Manipulationen. Die Fachperson darf auf dem Fachgebiet der Osteopathie Patientinnen und Patienten selbstständig oder auf ärztliche Überweisung hin behandeln. Sie
-ist befugt, osteopathische Diagnosen zu stellen. Wenn der Zustand der
-Patientin oder des Patienten eine ärztliche Abklärung erfordert, ist ein
-Arzt oder eine Ärztin beizuziehen. – Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten;
-r. * Pflegefachfrau oder Pflegefachmann: 1. eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Pflegefachfrau HF oder dipl. Pflegefach mann HF), eidg. anerkanntes Fachhochschuldiplom (dipl. Pflegefachfrau FH oder dipl. Pflegefachmann FH) oder ein vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit bei einer Pflegefachperson mit Berufsausübungsbewilligung oder in einem Spital oder einer Organisation der
-Krankenpflege und Hilfe zu Hause unter der Leitung einer Pflegefachperson mit Berufsausübungsbewilligung. – Die Bewilligung wird entsprechend der nachgewiesenen Aus- und Weiterbildung für einen bestimmten Tätigkeitsbereich ausgestellt. Die Pflegefachperson sorgt für
-die Gesundheits- und Krankenpflege. Sie berät Eltern bei der Pflege,
-Ernährung und Erziehung von Säuglingen und Kleinkindern. – Diagnostische und therapeutische Vorrichtungen dürfen nur nach Anordnung
-einer Ärztin oder eines Arztes ausgeführt werden;
-
-13
-
-VIII A/3/1
-s. * Physiotherapeutin oder Physiotherapeut: 1. eidg. anerkanntes Fachhochschuldiplom (dipl. Physiotherapeutin FH oder dipl. Physiotherapeut FH) oder ein vom SRK als gleichwertig anerkannter ausländischer
-Ausbildungsabschluss und 2. zweijährige praktische Tätigkeit unter
-Aufsicht bei einer Physiotherapeutin oder einem Physiotherapeuten
-mit Berufsausübungsbewilligung, in einer Arztpraxis, in einem Spital
-oder einer Organisation der Physiotherapie mit Betriebsbewilligung unter der Leitung einer Physiotherapeutin oder eines Physiotherapeuten,
-welche oder welcher die Voraussetzungen von Artikel 47 KVV erfüllt.
-Die Fachperson führt nach ärztlicher Anordnung Leistungen gemäss
-Artikel 5 KLV mit Hilfe physiotherapeutischer Techniken und Manipulationen an Kranken, Verunfallten oder Behinderten durch. – Sie kann
-nach physiotherapeutischer Diagnosestellung auch selbstständig
-arbeiten. Wenn der Zustand der Patientin oder des Patienten eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen. Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen und Blutentnahmen, sowie die Behandlung von
-Geschlechtskrankheiten und anderer übertragbarer Krankheiten;
-
-14
-
-VIII A/3/1
-t. *
-
+Physiotherapeutin oder Physiotherapeut: Bachelor of Science in
+Physiotherapie FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss.
+Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
 Podologin oder Podologe: eidg. Fähigkeitszeugnis (Podologin EFZ
-oder Podologe EFZ), eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Podologin HF oder dipl. Podologe HF) oder ein vom SRK
-als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die
-Fachperson behandelt Hühneraugen, Schwielen, Verhornungen und
-Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel. Sie bringt am Fuss Wund- und Druckverbände an und betreibt
-Fussmassage und Fussgymnastik. Sie darf Fussstützen abgeben, die
-als Heilvorrichtungen registriert sind. Als podologische Handlungen
-gelten insbesondere: die podologische Befundaufnahme respektive
-die Aufnahme der patientenspezifischen Daten; die unblutige Behandlung krankhafter Haut und Nagelveränderungen an den Füssen sowie
-deformierte und eingewachsene Nägel, Mykosen- und Psoriasisnägel,
-Clavi, Hyperkeratosen, Rhagaden, Warzen und oberflächliche Hautnekrosen; das Anbringen von Wund-, Okklusiv-, Schutz- und Entlastungsverbänden; das Erkennen von Risikopatienten sowie deren Beratung zur Verhinderung von Spätkomplikationen; die therapeutische Nagelprothetik; das Anfertigen von Orthesen zur Korrektur oder Druckschutzentlastung; die Orthonyxie; die Durchführung von Fuss- und Unterschenkelmassagen sowie therapeutische Fussgymnastik; das Anwenden und Abgeben von Fussbandagen, -einlagen, -stützen und
-Kompressionsstrümpfen; die Abgabe von orthopädischen Hilfsmitteln.
-Der Fachperson untersagt sind insbesondere chirurgische Eingriffe.
-Das selbstständige Erbringen von Leistungen für Risikogruppen, das
-Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen
-ist Bewilligungsinhaberinnen und Bewilligungsinhabern vorbehalten,
-welche über ein eidg. anerkanntes Diplom einer höheren Fachschule
-(dipl. Podologin HF oder dipl. Podologe HF) oder einen vom SRK als
-gleichwertig anerkannten ausländischen Ausbildungsabschluss verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der
-Risikogruppen des Schweizerischen Podologen-Verbands;
-u. * Psychotherapeutin oder Psychotherapeut: 1. Master-, Lizentiats- oder
-Diplomabschluss einer nach Artikel 2 PsyG anerkannten inländischen
-Hochschule in Psychologie oder ein von der Psychologieberufekommission (PsyKo) als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. eidg. Weiterbildungstitel in Psychotherapie
-oder ein von der PsyKo als gleichwertig anerkannter Weiterbildungstitel. Die Fachperson behandelt nach eigener Diagnose seelische Krankheiten und Verhaltensstörungen, bei denen Psychotherapie fachlich
-angezeigt ist. – Sie ist verpflichtet, eine Ärztin oder einen Arzt beizuziehen, wenn der Zustand der Patientin oder des Patienten ärztliche Abklärung oder Behandlung erfordert. – Die Fachperson ist nicht berechtigt, Heilmittel zu verordnen oder abzugeben;
-15
+oder Podologe EFZ), eidg. anerkanntes Diplom einer höheren
+Fachschule (dipl. Podologin HF oder dipl. Podologe HF) oder ein
+vom SRK als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson behandelt Hühneraugen, Schwielen,
+Verhornungen und Warzen an den Füssen sowie verformte oder
+eingewachsene Zehennägel. Sie bringt am Fuss Wund- und
+Druckverbände an und betreibt Fussmassage und Fussgymnastik.
+Sie darf Fussstützen abgeben, die als Heilvorrichtungen registriert
+sind. Als podologische Handlungen gelten insbesondere: die podologische Befundaufnahme respektive die Aufnahme der patientenspezifischen Daten; die unblutige Behandlung krankhafter Haut
+und Nagelveränderungen an den Füssen sowie deformierte und
+eingewachsene Nägel, Mykosen- und Psoriasisnägel, Clavi, Hyperkeratosen, Rhagaden, Warzen und oberflächliche Hautnekrosen; das Anbringen von Wund-, Okklusiv-, Schutz- und Entlastungsverbänden; das Erkennen von Risikopatienten sowie deren
+Beratung zur Verhinderung von Spätkomplikationen; die therapeutische Nagelprothetik; das Anfertigen von Orthesen zur Korrektur
+oder Druckschutzentlastung; die Orthonyxie; die Durchführung
+von Fuss- und Unterschenkelmassagen sowie therapeutische
+Fussgymnastik; das Anwenden und Abgeben von Fussbandagen,
+-einlagen, -stützen und Kompressionsstrümpfen; die Abgabe von
+orthopädischen Hilfsmitteln. Der Fachperson untersagt sind insbesondere chirurgische Eingriffe. Das selbstständige Erbringen von
+Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und Bewilligungsinhabern vorbehalten, welche über
+ein eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Podologin HF oder dipl. Podologe HF) oder einen vom SRK als
+gleichwertig anerkannten ausländischen Ausbildungsabschluss
+verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands;
 
 VIII A/3/1
-v. * Tierärztin oder Tierarzt: eidg. Diplom oder ein von der MEBEKO als
-gleichwertig anerkanntes ausländisches Diplom;
-w. * Zahnärztin oder Zahnarzt: eidg. Diplom oder ein von der MEBEKO als
-gleichwertig anerkanntes ausländisches Diplom.
+u. *
+
+Psychotherapeutin oder Psychotherapeut: 1. Master-, Lizentiatsoder Diplomabschluss einer nach Artikel 2 PsyG anerkannten inländischen Hochschule in Psychologie oder ein von der Psychologieberufekommission (PsyKo) als gleichwertig anerkannter ausländischer Ausbildungsabschluss und 2. eidg. Weiterbildungstitel in
+Psychotherapie oder ein von der PsyKo als gleichwertig anerkannter Weiterbildungstitel. Die Fachperson behandelt nach eigener
+Diagnose seelische Krankheiten und Verhaltensstörungen, bei denen Psychotherapie fachlich angezeigt ist. – Sie ist verpflichtet,
+eine Ärztin oder einen Arzt beizuziehen, wenn der Zustand der Pa tientin oder des Patienten ärztliche Abklärung oder Behandlung
+erfordert. – Die Fachperson ist nicht berechtigt, Heilmittel zu verordnen oder abzugeben;
+v. *
+Tierärztin oder Tierarzt: eidg. Diplom oder ein von der MEBEKO
+als gleichwertig anerkanntes ausländisches Diplom;
+w. *
+Zahnärztin oder Zahnarzt: eidg. Diplom oder ein von der MEBEKO
+als gleichwertig anerkanntes ausländisches Diplom.
 2
 Der zulässige Tätigkeitsbereich richtet sich grundsätzlich nach den in der
 Aus- und Weiterbildung erworbenen Fähigkeiten. *
 
-16
+13
 
 VIII A/3/1
 
@@ -980,7 +990,7 @@ aufgehoben
 
 SBE 2017 34
 
-17
+14
 
 VIII A/3/1
 Beschluss
@@ -1403,7 +1413,7 @@ geändert
 
 SBE 2017 34
 
-18
+15
 
 VIII A/3/1
 Beschluss
@@ -1486,7 +1496,410 @@ geändert
 
 SBE 2018 15
 
-19
+21.01.2020
+
+01.02.2020
+
+Ingress
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 1a Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 1a Abs. 2, b.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 2 Abs. 2
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 2 Abs. 3
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 2 Abs. 4
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 4 Abs. 1, d.
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 4 Abs. 1, f.
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 4 Abs. 1, k.
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 4 Abs. 2
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 4a Abs. 3
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 6 Abs. 2
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 6 Abs. 3
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 7
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 10 Abs. 2
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 10 Abs. 4
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 11
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 12
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 12a Abs. 1, a.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 13a Abs. 1, c.
+
+aufgehoben
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 13a Abs. 1a
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. 15b
+
+eingefügt
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, a.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, e.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, g.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, h.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, k.
+
+geändert
+
+SBE 2020 02
+
+16
+
+VIII A/3/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, l.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, n1.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, q.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, r.
+
+geändert
+
+SBE 2020 02
+
+21.01.2020
+
+01.02.2020
+
+Art. A1-1 Abs. 1, s.
+
+geändert
+
+SBE 2020 02
+
+17
 
 VIII A/3/1
 
@@ -1520,6 +1933,16 @@ Ingress
 geändert
 
 SBE 2017 34
+
+Ingress
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. 1
 
@@ -1581,6 +2004,26 @@ eingefügt
 
 SBE 2017 34
 
+Art. 1a Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
+Art. 1a Abs. 2, b.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. 2 Abs. 1
 
 19.12.2017
@@ -1590,6 +2033,16 @@ Art. 2 Abs. 1
 geändert
 
 SBE 2017 34
+
+Art. 2 Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. 2 Abs. 1, a.
 
@@ -1631,6 +2084,36 @@ eingefügt
 
 SBE 2017 34
 
+Art. 2 Abs. 2
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
+
+Art. 2 Abs. 3
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
+
+Art. 2 Abs. 4
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
+
 Art. 3 Abs. 1
 
 19.12.2017
@@ -1641,6 +2124,16 @@ geändert
 
 SBE 2017 34
 
+Art. 3 Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. 3 Abs. 4
 
 19.12.2017
@@ -1650,6 +2143,16 @@ Art. 3 Abs. 4
 geändert
 
 SBE 2017 34
+
+Art. 4 Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. 4 Abs. 1, a.
 
@@ -1691,6 +2194,16 @@ geändert
 
 SBE 2017 34
 
+Art. 4 Abs. 1, d.
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
+
 Art. 4 Abs. 1, e.
 
 19.12.2017
@@ -1710,6 +2223,16 @@ Art. 4 Abs. 1, f.
 geändert
 
 SBE 2017 34
+
+Art. 4 Abs. 1, f.
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
 
 Art. 4 Abs. 1, g.
 
@@ -1751,6 +2274,29 @@ eingefügt
 
 SBE 2017 34
 
+Art. 4 Abs. 1, k.
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
+
+18
+
+VIII A/3/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 4 Abs. 1, l.
 
 19.12.2017
@@ -1771,6 +2317,16 @@ eingefügt
 
 SBE 2017 34
 
+Art. 4 Abs. 2
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
+
 Art. 4a
 
 19.12.2017
@@ -1780,6 +2336,36 @@ Art. 4a
 eingefügt
 
 SBE 2017 34
+
+Art. 4a Abs. 3
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
+Art. 5 Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
+Art. 5 Abs. 3
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. 6 Abs. 1
 
@@ -1791,6 +2377,36 @@ geändert
 
 SBE 2017 34
 
+Art. 6 Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
+Art. 6 Abs. 2
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
+
+Art. 6 Abs. 3
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
+
 Art. 7
 
 19.12.2017
@@ -1800,6 +2416,16 @@ Art. 7
 Sachüberschrift geänd.
 
 SBE 2017 34
+
+Art. 7
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
 
 Art. 7 Abs. 1
 
@@ -1861,6 +2487,16 @@ aufgehoben
 
 SBE 2017 34
 
+Art. 10 Abs. 2
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. 10 Abs. 3
 
 19.12.2017
@@ -1871,19 +2507,6 @@ geändert
 
 SBE 2017 34
 
-20
-
-VIII A/3/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 10 Abs. 4
 
 19.12.2017
@@ -1893,6 +2516,26 @@ Art. 10 Abs. 4
 geändert
 
 SBE 2017 34
+
+Art. 10 Abs. 4
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
+Art. 11
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
 
 Art. 11 Abs. 1
 
@@ -1934,6 +2577,16 @@ Sachüberschrift geänd.
 
 SBE 2017 34
 
+Art. 12
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
+
 Art. 12 Abs. 3
 
 19.12.2017
@@ -1973,6 +2626,16 @@ Art. 12a
 eingefügt
 
 SBE 2017 34
+
+Art. 12a Abs. 1, a.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Titel 5.
 
@@ -2024,6 +2687,39 @@ eingefügt
 
 SBE 2017 34
 
+Art. 13a Abs. 1, c.
+
+21.01.2020
+
+01.02.2020
+
+aufgehoben
+
+SBE 2020 02
+
+Art. 13a Abs. 1a
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
+
+19
+
+VIII A/3/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 15a
 
 19.12.2017
@@ -2033,6 +2729,16 @@ Art. 15a
 eingefügt
 
 SBE 2017 34
+
+Art. 15b
+
+21.01.2020
+
+01.02.2020
+
+eingefügt
+
+SBE 2020 02
 
 Titel A1.
 
@@ -2054,6 +2760,16 @@ geändert
 
 SBE 2017 34
 
+Art. A1-1 Abs. 1
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. A1-1 Abs. 1, a.
 
 19.12.2017
@@ -2063,6 +2779,16 @@ Art. A1-1 Abs. 1, a.
 geändert
 
 SBE 2017 34
+
+Art. A1-1 Abs. 1, a.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. A1-1 Abs. 1, b.
 
@@ -2124,6 +2850,16 @@ geändert
 
 SBE 2018 15
 
+Art. A1-1 Abs. 1, e.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. A1-1 Abs. 1, f.
 
 19.12.2017
@@ -2144,6 +2880,16 @@ geändert
 
 SBE 2017 34
 
+Art. A1-1 Abs. 1, g.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. A1-1 Abs. 1, h.
 
 19.12.2017
@@ -2153,6 +2899,16 @@ Art. A1-1 Abs. 1, h.
 geändert
 
 SBE 2017 34
+
+Art. A1-1 Abs. 1, h.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. A1-1 Abs. 1, i.
 
@@ -2184,6 +2940,16 @@ geändert
 
 SBE 2017 34
 
+Art. A1-1 Abs. 1, k.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. A1-1 Abs. 1, l.
 
 19.12.2017
@@ -2193,6 +2959,16 @@ Art. A1-1 Abs. 1, l.
 geändert
 
 SBE 2017 34
+
+Art. A1-1 Abs. 1, l.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. A1-1 Abs. 1, m.
 
@@ -2233,6 +3009,16 @@ Art. A1-1 Abs. 1, n1.
 eingefügt
 
 SBE 2017 34
+
+Art. A1-1 Abs. 1, n1.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
 
 Art. A1-1 Abs. 1, o.
 
@@ -2284,6 +3070,16 @@ geändert
 
 SBE 2017 34
 
+Art. A1-1 Abs. 1, q.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. A1-1 Abs. 1, r.
 
 19.12.2017
@@ -2294,18 +3090,15 @@ geändert
 
 SBE 2017 34
 
-21
+Art. A1-1 Abs. 1, r.
 
-VIII A/3/1
-Element
+21.01.2020
 
-Beschluss
+01.02.2020
 
-Inkrafttreten
+geändert
 
-Änderung
-
-SBE Fundstelle
+SBE 2020 02
 
 Art. A1-1 Abs. 1, s.
 
@@ -2317,6 +3110,16 @@ geändert
 
 SBE 2017 34
 
+Art. A1-1 Abs. 1, s.
+
+21.01.2020
+
+01.02.2020
+
+geändert
+
+SBE 2020 02
+
 Art. A1-1 Abs. 1, t.
 
 19.12.2017
@@ -2326,6 +3129,19 @@ Art. A1-1 Abs. 1, t.
 geändert
 
 SBE 2017 34
+
+20
+
+VIII A/3/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. A1-1 Abs. 1, t.
 
@@ -2377,4 +3193,4 @@ eingefügt
 
 SBE 2017 34
 
-22
+21
