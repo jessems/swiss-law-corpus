@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200101-fr-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2020)
+du 4 avril 2007 (Etat le 1er février 2020)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -205,10 +205,10 @@ munir ses documents de vente et de livraison de la réserve d’emploi visée à
 l’art. 8.
 
 3 Lors de l’introduction de marchandises dans le territoire douanier, le bénéficiaire
+
 doit figurer dans la déclaration en douane en tant que destinataire, avec son numéro
 d’engagement, à l’adresse de l’entreposeur ou du transformateur, si des marchandises bénéficiant d’allégements douaniers sont d’abord amenées sur son ordre à un
 tiers pour entreposage ou transformation.
-
 Art. 7
 
 Preuve de l’emploi
@@ -231,7 +231,6 @@ Remise en l’état de marchandises bénéficiant
 d’allégements douaniers
 
 1 Lors de toute remise en l’état de marchandises bénéficiant d’allégements douaniers
-
 sur le territoire douanier, les documents de vente et de livraison doivent être munis
 de la réserve d’emploi figurant dans l’annexe 2.
 2 Quiconque utilise des marchandises bénéficiant d’allégements douaniers qui lui ont
@@ -409,10 +408,10 @@ pour le calcul fondé sur la statistique des ventes: les quotes-parts de matièr
 premières utilisées selon la formule de fabrication (recette).
 
 4 Dans le calcul fondé sur le contrôle de fabrication, la DGD peut prendre en compte
-
 la perte de production dûment étayée; dans le calcul fondé sur la statistique des
 ventes, elle peut prendre en compte sans preuve particulière une perte de production
 de 4 % au maximum.
+
 Art. 17
 
 Preuve de l’emploi
@@ -498,7 +497,6 @@ droit au remboursement les marchandises bénéficiant d’allégements
 douaniers qui, après avoir été taxées en vue d’un emploi déterminé, ne peuvent plus
 être utilisées conformément à l’emploi déclaré pour des raisons de qualité et sans
 qu’il y ait faute de la personne habilitée à en disposer.
-
 2 Font exception les marchandises pour lesquelles une prestation d’assurance ou une
 
 indemnité de même valeur est fournie.
@@ -803,7 +801,9 @@ Mise à jour par le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oc
 (RO 2016 4031) et du 28 oct. 2016 (RO 2016 4033), de l’O de la DGD du 11 nov. 2016
 (RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
 (RO 2017 6665), le ch. I des O de la DGD du 4 déc. 2018 (RO 2018 4947) et du
-19 nov. 2019 (RO 2019 3745), et le ch. I de l’O du DFF du 9 août 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2569).
+19 nov. 2019 (RO 2019 3745), le ch. I de l’O du DFF du 9 août 2019 (RO 2019 2569) et
+le ch. I de l’O de la DGD du 23 janv. 2020, en vigueur depuis le 1er fév. 2020
+(RO 2020 261).
 
 11
 
@@ -1332,13 +1332,13 @@ exempt
 
 1.50
 
-5.50
+5.––
+
+5.––
 
 5.50
 
-5.50
-
-5.50
+5.––
 
 20.—
 20.—
@@ -1485,10 +1485,10 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+40.—
 10.—
 4.50
 10.—
-40.—
 
 10.—
 10.—
@@ -1635,7 +1635,7 @@ Fr. par 100 kg
 brut
 
 10.—
-10.80
+10.20
 
 10.—
 10.—
@@ -1825,55 +1825,6 @@ bovine, ovine ou caprine
 pour la fabrication de
 graisses alimentaires
 
-1503.
-
-1504.
-
-1506.
-1507.
-
-1507.
-
-1507.
-
-1508.
-
-10 91
-10 99
-90 91
-90 99
-00 91
-00 99
-10 98
-10 99
-20 91
-20 99
-30 91
-30 99
-00 91
-00 99
-10 90
-90 18
-90 19
-90 98
-90 99
-10 90
-90 18
-90 19
-90 98
-90 99
-90 98
-
-10 90
-90 18
-90 19
-90 98
-90 99
-
-Taux du droit
-Fr. par 100 kg
-brut
-
 8.15
 
 Stéarine solaire, huile de saindoux,
@@ -1927,8 +1878,57 @@ pour usages techniques
 
 133.15
 
+1503.
+
+1504.
+
+1506.
+1507.
+
+1507.
+
+1507.
+
+1508.
+
+10 91
+10 99
+90 91
+90 99
+00 91
+00 99
+10 98
+10 99
+20 91
+20 99
+30 91
+30 99
+00 91
+00 99
+10 90
+90 18
+90 19
+90 98
+90 99
+10 90
+90 18
+90 19
+90 98
+90 99
+90 98
+
+10 90
+90 18
+90 19
+90 98
+90 99
+
 Huile d’arachide et ses fractions,
 même raffinées, mais non chimiquement modifiées
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 1.—
 
