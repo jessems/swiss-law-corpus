@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20190101-de-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20200201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20200201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung, SpoFöV)
-vom 23. Mai 2012 (Stand am 1. Januar 2019)
+vom 23. Mai 2012 (Stand am 1. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Sportförderungsgesetz vom 17. Juni 20111 (SpoFöG),
@@ -645,7 +645,7 @@ Umfang der Beiträge für J+S-Coaches
 Durchführung der J+S-Angebote. Sie beträgt höchstens 10 Prozent der Gesamtsumme.
 2 Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Ge-
 
-samtsumme nicht berücksichtig. …22
+samtsumme nicht berücksichtigt. …22
 3 Das VBS legt den Umfang der Beiträge fest.
 4 Keine Beiträge werden ausgerichtet, wenn Angestellte einer kantonalen Amtsstelle
 für J+S oder des BASPO die J+S-Coach-Funktion im Rahmen ihrer dienstlichen
@@ -955,16 +955,20 @@ bbis.28 zur Erarbeitung von Konzepten für die Nachwuchs- und Spitzensportförde
 c.
 
 zur Unterstützung des leistungsorientierten Nachwuchs- und Spitzensports;
-und
 
 d.
 
 zur Umsetzung der Verpflichtungen im Bereich des fairen und sicheren
-Sports.
+Sports; und
 
+e.29 zur Unterstützung der Durchführung von Trainings und Wettkämpfen auf
+Sportanlagen von nationaler Bedeutung.
 4 Das BASPO kann Leistungen, die für die nationalen Sportverbände bestimmt sind,
 
 diesen direkt ausrichten und mit ihnen Leistungsverträge abschliessen.
+5 Die Bundesbeiträge zur Unterstützung der Durchführung von Trainings und Wett-
+
+kämpfen auf Sportanlagen von nationaler Bedeutung bemessen sich nach der effektiven Nutzung solcher Anlagen.30
 
 5. Kapitel: Sportanlagen
 Art. 42
@@ -1009,6 +1013,23 @@ sie als Sportanlage von nationaler Bedeutung gilt.
 2 Das BASPO erstellt einen Katalog der bestehenden Sportanlagen von nationaler
 
 Bedeutung und klärt den Bedarf für weitere Sportanlagen dieser Kategorie ab.
+28
+29
+30
+
+Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6589).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 17).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 17).
+
+15
+
+415.01
+
+Sport und Bewegung
+
 Art. 44
 
 Finanzhilfen an den Bau von Sportanlagen
@@ -1017,17 +1038,6 @@ Finanzhilfen an den Bau von Sportanlagen
 
 Finanzhilfen an den Bau von Sportanlagen umfassen Finanzhilfen an die
 Erstellung neuer und an die Erweiterung bestehender fester Sportanlagen. Sie betragen maximal 40 Prozent der anrechenbaren Kosten.
-
-28
-
-Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6589).
-
-15
-
-415.01
-
-Sport und Bewegung
 
 2 Der Bund kann Finanzhilfen an die Anschaffung nicht ortsfester Anlagen leisten,
 
@@ -1135,7 +1145,7 @@ Art. 51
 
 Obligatorium
 
-Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 200229 ist der regelmässige Sportunterricht
+Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 200231 ist der regelmässige Sportunterricht
 an den Berufsfachschulen obligatorisch.
 Art. 52
 
@@ -1145,7 +1155,7 @@ Umfang
 
 a.
 
-29
+31
 
 bei schulischem Unterricht von weniger als 520 Jahreslektionen allgemeinbildendenden und berufskundlichen Unterrichts: zusätzlich zu diesem Unterricht mindestens 40 Jahreslektionen Sportunterricht;
 
@@ -1166,7 +1176,7 @@ mindestens 80 Jahreslektionen Sportunterricht.
 mindestens 80 Lektionen.
 3 Das
 
-Staatsekretariat für Bildung, Forschung und Innovation (SBFI)30 legt die
+Staatsekretariat für Bildung, Forschung und Innovation (SBFI)32 legt die
 Anzahl Lektionen in den Verordnungen über die beruflichen Grundbildungen fest.
 4 Die Schullehrpläne regeln die Verteilung der Lektionen. Pro Tag werden höchstens
 
@@ -1207,7 +1217,7 @@ Hochschulangehörige
 
 1 Angehörige der EHSM sind:
 
-30
+32
 
 18
 
@@ -1345,7 +1355,7 @@ Bachelor- und Masterstudiengänge Sport
 1 Die Bachelor-Studiengänge bereiten die Studierenden auf eine berufliche Tätigkeit
 
 im Bereich Sport vor. Sie umfassen eine Studienleistung von 180 Kreditpunkten
-nach den Bologna-Richtlinien vom 4. Dezember 200331.
+nach den Bologna-Richtlinien vom 4. Dezember 200333.
 2 Die Masterstudiengänge bauen auf den Bachelor-Studiengängen der EHSM auf.
 
 Sie umfassen eine Studienleistung von 90–120 Kreditpunkten nach den BolognaRichtlinien.
@@ -1371,7 +1381,7 @@ führen.
 
 Abschlüsse und die Studiendauer.
 
-31
+33
 
 20
 
@@ -1408,7 +1418,7 @@ Verfügung von Qualifikationen
 
 eines Kompetenznachweises nicht einverstanden, so erlässt das BASPO auf ihr oder
 sein Verlangen eine Verfügung, sofern die Voraussetzungen von Artikel 5 des
-Verwaltungsverfahrensgesetzes vom 20. Dezember 196832 erfüllt sind.
+Verwaltungsverfahrensgesetzes vom 20. Dezember 196834 erfüllt sind.
 2 Die Studienleitung erläutert der oder dem Studierenden die Ergebnisse vorgängig.
 3 Die
 
@@ -1443,7 +1453,7 @@ die Hausordnung des BASPO verletzen.
 
 2 Disziplinarmassnahmen sind:
 
-32
+34
 
 a.
 
@@ -1510,7 +1520,7 @@ Allgemeines
 
 1 Das BASPO beteiligt sich an der forschungspolitischen Planung und Koordination
 
-nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198333.
+nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198335.
 2 Es erarbeitet ein Forschungskonzept für eine Dauer von jeweils vier Jahren. Das
 
 Konzept berücksichtigt die Forschungsstrategie der EHSM.
@@ -1527,7 +1537,7 @@ Das BASPO kann im Rahmen der bewilligten Kredite öffentlichen oder privaten
 Forschungsinstitutionen Aufträge erteilen, die dem Zweck und der Ausrichtung der
 sportwissenschaftlichen Forschung des Bundes dienen.
 
-33
+35
 
 22
 
@@ -1642,8 +1652,8 @@ die Kostenbeteiligung höher sein.
 
 Buchstaben a und b sowie 2 und 3 sinngemäss.
 
-4. Titel: Fairness und Sicherheit34
-1. Kapitel: Doping35
+4. Titel: Fairness und Sicherheit36
+1. Kapitel: Doping37
 Art. 73
 
 Nationale Agentur zur Bekämpfung von Doping
@@ -1665,8 +1675,8 @@ schaft in internationalen Organisationen gehören nicht zum Auftrag.
 5 Das BASPO beaufsichtigt die Institution bei der Wahrnehmung der ihr übertrage-
 
 nen Aufgaben. Bei Streitigkeiten aus dem Leistungsvertrag erlässt es eine Verfügung.
-34
-35
+36
+37
 
 24
 
@@ -1857,7 +1867,7 @@ der Zweck der Strafuntersuchung nicht gefährdet wird.
 
 415.01
 
-2. Kapitel:36 Manipulation von Sportwettkämpfen
+2. Kapitel:38 Manipulation von Sportwettkämpfen
 Art. 78a
 1 Das BASPO beteiligt sich an der Koordination der Massnahmen zur Bekämpfung
 
@@ -1890,7 +1900,7 @@ und Kampfrichter sowie Schiedsrichterinnen und Schiedsrichter zum spätestmögli
 
 BASPO kann Finanzhilfen an Sportorganisationen streichen oder kürzen,
 wenn diese ihre Meldepflichten nach Artikel 64 Absatz 2 des Geldspielgesetzes vom
-29. September 201737 verletzen.
+29. September 201739 verletzen.
 
 5. Titel: Vollzug
 Art. 79
@@ -1899,12 +1909,12 @@ Verfahren zur Ausrichtung von Finanzhilfen
 
 Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie
 abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die
-Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199038
+Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199040
 anwendbar.
 
-36
-37
 38
+39
+40
 
 Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
 seit 1. Jan. 2019 (AS 2018 5155).
@@ -1921,7 +1931,7 @@ Art. 80
 
 Gebühren und Preise für Leistungen des BASPO
 
-1 …39
+1 …41
 2 Für Weiterbildungsstudiengänge nach Artikel 63 werden kostendeckende Gebüh-
 
 ren erhoben.
@@ -1942,27 +1952,27 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 21. Oktober 198740 über die Förderung von Turnen und
+Verordnung vom 21. Oktober 198742 über die Förderung von Turnen und
 Sport;
 
 2.
 
-Verordnung vom 14. Juni 197641 über Turnen und Sport an Berufsschulen;
+Verordnung vom 14. Juni 197643 über Turnen und Sport an Berufsschulen;
 
 3.
 
-Verordnung vom 21. Oktober 198742 über die Turn- und Sportlehrerausbildung an Hochschulen;
+Verordnung vom 21. Oktober 198744 über die Turn- und Sportlehrerausbildung an Hochschulen;
 
 4.
 
-Verordnung vom 17. Oktober 200143 über die Mindestanforderungen bei der
+Verordnung vom 17. Oktober 200145 über die Mindestanforderungen bei der
 Durchführung von Dopingkontrollen.
 
 Art. 82
 
 Änderung bisherigen Rechts
 
-…44
+…46
 Art. 83
 
 Übergangsbestimmungen
@@ -1974,13 +1984,13 @@ haben, werden nach bisherigem Recht zu Ende geführt und abgerechnet.
 2 J+S-Angebote der NG 7, die bei Inkraftsetzung dieser Verordnung bereits begon-
 
 nen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen
-39
-40
-
 41
 42
+
 43
 44
+45
+46
 
 28
 
@@ -1999,18 +2009,18 @@ Sportförderungsverordnung
 415.01
 
 über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben
-Gültigkeit bis längstens zum 30. September 201445.
+Gültigkeit bis längstens zum 30. September 201447.
 3 Der Rahmenlehrplan nach Artikel 53 ist innert zwei Jahren nach Inkrafttreten
 
 dieser Verordnung zu erlassen. Die Lehrpläne Sport sind innert zwei Jahren nach
 Inkrafttreten des Rahmenlehrplans zu erlassen.
-Art. 83a46
+Art. 83a48
 
 Übergangsbestimmung zur Änderung vom 20. August 2014
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember
 2015 gültig.
-Art. 83b47
+Art. 83b49
 
 Übergangbestimmung zur Änderung vom 11. September 2015
 
@@ -2022,9 +2032,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-45
-46
 47
+48
+49
 
 S. auch: Art. 83a.
 Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
