@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45866/rm"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182761/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinaziun tar la lescha da sanadad (OtLSan)
-dals 20-06-2017 (versiun dals 01-01-2018)
+dals 20-06-2017 (versiun dals 01-02-2020)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 20 da zercladur 2017
@@ -27,6 +27,9 @@ L'uffizi da sanadad è er cumpetent per communitgar al register davart las profe
 medicalas, al register davart las professiuns psicologicas ed al register naziunal
 davart las persunas spezialisadas dal sectur da sanadad (NAREG) las datas
 prescrittas dal dretg federal.
+1bis
+La Regenza po surdar a terzas persunas las incumbensas tenor
+l'artitgel 5 alinea 1 litera a, litera b e litera h da la Lescha da sanadad2). *
 2
 La promoziun da la sanadad e la prevenziun en il sectur da scola èn chaussa:
 a)
@@ -44,6 +47,18 @@ servetsch social.
 La protecziun da la sanadad en il senn da la legislaziun da lavur e da la legislaziun
 davart l'assicuranza d'accidents è – uschenavant ch'ella pertutga il chantun – chaussa
 da l'uffizi per industria, mastergn e lavur.
+
+1)
+2)
+
+DG 110.100
+DG 500.000
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+500.010
 Art. 2
 Vischnancas
 1
@@ -51,17 +66,7 @@ Las vischnancas han:
 a)
 da designar in post ch'è cumpetent per la promoziun da la sanadad e per la
 prevenziun sin plaun communal e sin plaun da la scola;
-1)
-
-DG 110.100
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-500.010
 b)
-
 ademplind lur incumbensas, d'observar soluziuns che tegnan quint da la
 sanadad.
 2
@@ -92,12 +97,19 @@ a)
 en cas da medias e medis: d'ina persuna che ha in titel da media spezialista u
 medi spezialist en il sectur spezial, en il qual ella surpiglia la responsabladad
 per l'activitad per ina media u in medi;
+abis) * en cas da psicoterapeutas e psicoterapeuts che lavuran en manaschis dal sectur
+da sanadad: d'ina media u d'in medi cun in titel da medi spezialist en
+psichiatria ed en psicoterapia;
 b)
 en cas da las autras persunas spezialisadas dal sectur da sanadad: d'ina persuna
 da la medema professiun.
 2
 La persuna che surpiglia la responsabladad sto ultra da quai posseder ina
 permissiun per pratitgar la professiun en il chantun.
+
+2
+
+500.010
 Art. 5
 Tgira da confamigliaras e confamigliars
 1
@@ -108,10 +120,6 @@ Activitads admessas senza permissiun
 1
 L'atlaslogia e la terapia craniosacrala na valan betg sco manipulaziuns vi da la
 spina dorsala ed èn perquai activitads ch'èn admessas senza permissiun.
-
-2
-
-500.010
 Art. 7
 Activitads betg admessas senza permissiun
 1
@@ -146,13 +154,14 @@ a)
 vaccinaziun cunter la grippa;
 b)
 vaccinaziun cunter encefalitis da zeccas (FSME);
-c)
-vaccinaziuns consecutivas cunter hepatitis A, hepatitis B e hepatitis A e B,
-sche l'emprima vaccinaziun è vegnida fatga d'ina media u d'in medi.
+c) * tut las vaccinaziuns consecutivas tenor il Plan da vaccinaziun svizzer.
 3
 Apotecras ed apotechers che vulessan vaccinar, ston s'annunziar ordavant tar
 l'apotecra chantunala u l'apotecher chantunal cun il formular previs per quest intent.
 
+3
+
+500.010
 4. Manaschis dal sectur da sanadad
 4.1. PREMISSAS GENERALAS
 Art. 10
@@ -167,9 +176,7 @@ persunas d'assistenza.
 3
 Per far lavurs da tgira ston las persunas che possedan in diplom ester laschar
 renconuscher quel da la crusch cotschna svizra.
-3
 
-500.010
 4.2. OSPITALS, CLINICAS E CHASAS DA PARTURIR
 Art. 11
 Pretensiuns quantitativas
@@ -199,6 +206,10 @@ correspundenta per pratitgar la professiun en il chantun.
 Il perfecziunament da las medias spezialistas e dals medis spezialists che lavuran
 en l'ospital sto correspunder a l'urden da perfecziunament da l'institut svizzer per la
 furmaziun supplementara medicala.
+
+4
+
+500.010
 Art. 13
 Pretensiuns manaschialas
 1
@@ -222,10 +233,6 @@ persuna spezialisada dal sectur da sanadad.
 2
 En ospitals sto ultra da quai il servetsch d'urgenza esser cuntanschibel da tuttas
 uras.
-
-4
-
-500.010
 Art. 14
 Rapport da qualitad
 1
@@ -253,6 +260,10 @@ envers las localitads ed ils implants al liber sco er envers las staziuns per pe
 cun demenza en chasas da tgira.
 2
 L'uffizi da sanadad po permetter excepziuns da cas a cas.
+
+5
+
+500.010
 Art. 17
 Pretensiuns manaschialas
 1
@@ -279,10 +290,8 @@ assistenza da las abitantas e dals abitants;
 h)
 applitgeschan in manaschament da qualitad orientà al process ed èn
 certifitgads.
-
-5
-
-500.010
+2
+L'Uffizi da sanadad po permetter excepziuns da cas a cas. *
 Art. 18
 Pretensiuns persunalas
 1
@@ -305,6 +314,8 @@ sco tgirunza u tgirunz SSS.
 Ils manaschis adempleschan las pretensiuns quantitativas areguard il persunal,
 sch'il plan da plazzas previs da l'uffizi da sanadad per ina tgira ed assistenza
 adequata da las abitantas e dals abitants vegn ademplì.
+3
+L'Uffizi da sanadad po permetter excepziuns da cas a cas. *
 Art. 19
 Scolaziun
 1
@@ -313,7 +324,12 @@ a)
 emprendistas ed emprendists che frequentan la scolaziun sco spezialista u
 spezialist da sanadad, en la dimensiun d'in 20avel dal dumber da persunal ch'è
 necessari per ina tgira ed assistenza adequata;
+
+6
+
+500.010
 b)
+
 studentas e students da la scola spezialisada superiura da tgira (SSS-tgira) en
 la dimensiun d'in 60avel dal dumber da persunal ch'è necessari per ina tgira ed
 assistenza adequata.
@@ -331,29 +347,23 @@ els han in concept da gestiun sco er in concept da tgira ed assistenza;
 b)
 l'administraziun è cuntanschibla per telefon ils lavurdis durant almain 5 uras
 entaifer las uras da biro usitadas;
-c)
-els pon metter a disposiziun a curta vista in servetsch da pichet da 24 uras per
+c) * els pon metter a disposiziun a curta vista in servetsch da pichet da 24 uras per
 clientas e clients, tar las qualas ed ils quals i sto vegnir fatg quint cun ina
-situaziun da crisa;
-d)
-ina tgirunza diplomada u in tgirunz diplomà stat a disposiziun per instruir e
-per accumpagnar il persunal che lavura en la tgira durant ils temps da tgira.
-
-6
-
-500.010
+situaziun da crisa. Quest servetsch da pichet vegn ademplì d'ina tgirunza
+diplomada SAS u SSS ubain d'in tgirunz diplomà SAS u SSS;
+d) * ina tgirunza diplomada SAS u SSS ubain in tgirunz diplomà SAS u SSS stat a
+disposiziun per instruir e per accumpagnar il persunal che lavura en la tgira
+durant ils temps da tgira.
+2
+L'Uffizi da sanadad po permetter excepziuns da cas a cas. *
 Art. 21
 Pretensiuns persunalas
 1
 Ils servetschs da la tgira ed assistenza a chasa adempleschan las pretensiuns
 areguard il persunal, sche:
-a)
-la manadra u il manader dal sectur da la tgira ed assistenza posseda ina
-furmaziun supplementara ch'è renconuschida da l'uffizi da sanadad;
-b)
-la manadra u il manader d'acziun ha in diplom federal sco tgirunza u tgirunz,
-cumprova d'avair fatg ina furmaziun supplementara per manar il persunal sco
-er ina scolaziun per sclerir il basegn da tgira ed assistenza.
+a) * la manadra u il manader dal sectur da la tgira ed assistenza posseda ina
+furmaziun supplementara ch'è renconuschida da l'Uffizi da sanadad.
+b) * …
 2
 Per las pretensiuns envers la furmaziun supplementara po l'uffizi da sanadad
 conceder excepziuns per in temp limità.
@@ -371,8 +381,10 @@ durant ils emprims 2 onns d'emprendissadi studentas e students da la scola
 spezialisada superiura da tgira (SSS-tgira) en la dimensiun d'in 60avel dal
 dumber da persunal effectiv da la tgira ed assistenza.
 2
-L'uffizi da sanadad po prevair excepziuns.
+L'Uffizi da sanadad po permetter excepziuns da cas a cas. *
+7
 
+500.010
 4.5. TRANSPORT COMMERZIAL DA PERSUNAS
 MALSAUNAS E DISGRAZIADAS
 Art. 23
@@ -388,10 +400,6 @@ fatg da professiun e cunter indemnisaziun.
 La libra tscherna dal medi e da l'ospital vala sco resguardada, sche la persuna
 malsauna u disgraziada vegn surdada ad in'autra organisaziun che la transporta tar la
 media giavischada u tar il medi giavischà ubain tar l'ospital giavischà.
-
-7
-
-500.010
 Art. 24
 Premissas per la permissiun
 1
@@ -423,6 +431,10 @@ Interess da las pazientas e dals pazients
 1
 L'obligaziun da defender ils interess da las pazientas e dals pazients sa referescha a
 l'aspect da la sanadad.
+
+8
+
+500.010
 Art. 27
 Obligaziun d'annunziar cas da mort
 1
@@ -437,9 +449,6 @@ segirezza suffizienta che mo ina malsogna saja il motiv da la mort;
 c)
 baras d'ina identitad betg enconuschenta u betg clera.
 
-8
-
-500.010
 5.2. PERSUNAS SPEZIALISADAS DAL SECTUR DA
 SANADAD
 Art. 28
@@ -475,6 +484,9 @@ durant la notg (da las 20.00 a las 07.00) entaifer 10 minutas dapi l'alarm.
 Per il servetsch dentistic d'urgenza sto il lieu da staziunament vegnir tschernì
 uschia, ch'in tractament en la pratica po vegnir fatg entaifer 1 ura.
 
+9
+
+500.010
 5.3. MANASCHIS DAL SECTUR DA SANADAD
 Art. 31
 Ospitals publics
@@ -488,9 +500,6 @@ Las obligaziuns da quità e da protecziun obligheschan ils manaschis dal sectur 
 sanadad da preservar las pazientas ed ils pazients da donns, e quai cun mesiras
 adattadas che tegnan quint dal potenzial da periclitaziun individual.
 
-9
-
-500.010
 6. Dretgs da las pazientas e dals pazients
 Art. 33
 Assistenza spirituala
@@ -523,18 +532,73 @@ cumbat cunter malsognas transmissiblas attribuescha al chantun.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 20-06-2017
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
 
 Entrada en vigur
 01-01-2018
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
 
 Element
 relasch
+Art. 1 al. 1bis
+Art. 4 al. 1, abis)
+Art. 9 al. 2, c)
+Art. 17 al. 2
+Art. 18 al. 3
+Art. 20 al. 1, c)
+Art. 20 al. 1, d)
+Art. 20 al. 2
+Art. 21 al. 1, a)
+Art. 21 al. 1, b)
+Art. 22 al. 2
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada
+integraziun
+midada
+aboliziun
+midada
 
 Publicaziun en la CUL
 2017-024
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
 
 11
 
@@ -543,17 +607,72 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1bis
+Art. 4 al. 1, abis)
+Art. 9 al. 2, c)
+Art. 17 al. 2
+Art. 18 al. 3
+Art. 20 al. 1, c)
+Art. 20 al. 1, d)
+Art. 20 al. 2
+Art. 21 al. 1, a)
+Art. 21 al. 1, b)
+Art. 22 al. 2
 
 12
 
 Conclus
 20-06-2017
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
+10-02-2020
 
 Entrada en vigur
 01-01-2018
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
+01-02-2020
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada
+integraziun
+midada
+aboliziun
+midada
 
 Publicaziun en la CUL
 2017-024
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
+2020-002
