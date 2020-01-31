@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/2559/show_as_json"
+version: "2020-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/2562/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2018)
+Vom 06.06.2002 (Stand 01.02.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -628,6 +628,32 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Der Kanton kann weitere Hochschul- und Fachhochschulverträge abschliessen und selber zusätzliche Fachhochschulen führen.
 
+###### § 53a \* Akkreditierung sowie Bezeichnungs- und Titelschutz im Hochschulbereich
+
+<sup>1</sup> Institutionen des Hochschulbereichs, die über einen Standort oder einen Sitz im Kanton Basel-Landschaft verfügen, müssen gemäss Bundesgesetzgebung akkreditiert sein.
+
+<sup>2</sup> Als Institutionen des Hochschulbereichs gelten die Bezeichnungen gemäss Art. 62 Abs. 1 des Bundesgesetzes vom 30. September 2011[^5] über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) sowie insbesondere die folgenden, namentlich genannten und davon abgeleiteten Bezeichnungen in einer Landessprache oder in einer anderen Sprache:
+
+- a. Hochschule,
+- b. Akademie,
+- c. Technikum,
+- d. Fakultät.
+
+<sup>3</sup> Die Bezeichnung Akademie wird ohne Akkreditierung zugelassen, wenn aus einer Ergänzung klar hervorgeht, dass es sich bei der so bezeichneten Institution eindeutig nicht um eine Einrichtung handelt, an der akademische Grade erworben werden können.
+
+<sup>4</sup> Die Titel der Absolventinnen und Absolventen von Institutionen des Hochschulbereichs gemäss Abs. 2 sind geschützt.
+
+###### § 53b \* Strafbestimmungen
+
+<sup>1</sup> Wer ohne Akkreditierung gemäss § 53a Abs. 1 als Bildungsanbieter für eine Institution oder eine Aktivität eine Bezeichnung gemäss § 53a Abs. 2 verwendet, wird bestraft:
+
+- a. mit Busse bis zu CHF 200‘000.– bei Vorsatz;
+- b. mit Busse bis zu CHF 100‘000.– bei Fahrlässigkeit.
+
+<sup>2</sup> Wer ohne Akkreditierung gemäss § 53a Abs. 1 als Bildungsanbieter einen Bachelor, einen Master, einen Doktor- oder Professorentitel verleiht, wird mit Busse bis zu CHF 100‘000.– bestraft.
+
+<sup>3</sup> Nicht bestraft gemäss Abs. 1 und 2 wird, wer bis spätestens 1 Jahr nach Inkrafttreten dieses Paragrafen ein Akkreditierungsgesuch gemäss Bundesgesetzgebung gestellt hat und solange dieses nicht rechtskräftig abgelehnt worden ist.
+
 ## 2.11 Erwachsenenbildung
 
 ###### § 54 Ziel
@@ -701,7 +727,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion betreibt zur Planung und Verwaltung der unterrichtsbezogenen Organisation der einzelnen Schulen im Rahmen der kantonalen Vorgaben für die öffentlichen Schulen des Kantons Basel-Landschaft die auf Informationstechnologie gestützte Schuladministrationslösung (SAL).
 
-<sup>2</sup> Die SAL bezieht Stammdaten aus dem kantonalen Personenregister sowie aus dem Personalinformationssystem gemäss § 10b des Personalgesetzes vom 25. September 1997[^5], die der eindeutigen Identifikation einer Person dienen.
+<sup>2</sup> Die SAL bezieht Stammdaten aus dem kantonalen Personenregister sowie aus dem Personalinformationssystem gemäss § 10b des Personalgesetzes vom 25. September 1997[^6], die der eindeutigen Identifikation einer Person dienen.
 
 <sup>3</sup> Der Anschluss der Schulen in kantonaler Trägerschaft an die SAL erfolgt auf der Grundlage von Weisungen der Bildungs-, Kultur- und Sportdirektion gegenüber den Schulen.
 
@@ -720,13 +746,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 59c \* Grundsätze der Datenbearbeitung
 
-<sup>1</sup> Für die eindeutige Identifikation von in der SAL registrierten Personen wird die Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung verwendet.
+<sup>1</sup> Für die eindeutige Identifikation von in der SAL registrierten Personen wird die Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung verwendet.
 
-<sup>2</sup> Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes[^7] sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
+<sup>2</sup> Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes[^8] sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
 
 ###### § 59d \* Bearbeitung
 
-<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^8] erfüllt sind.
+<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^9] erfüllt sind.
 
 <sup>2</sup> Als berechtigte Stellen gelten:
 
@@ -1100,7 +1126,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - a. Er genehmigt die Zielsetzungen von Bildungskonzepten, welche Inhalt und Gliederung des kantonalen Bildungssystems oder den bisherigen Bildungsauftrag einzelner Schularten grundlegend verändern.
 - b. Er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine definitive Regelung überführt werden.
 - c. Er nimmt aufgrund eines diesbezüglichen Berichts des Regierungsrats alle 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung.
-- d. \* Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^9]
+- d. \* Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^10]
 - e. Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest und beschliesst über deren Angebote der Speziellen Förderung.
 
 # 5 Disziplinar- und Beschwerdewesen
@@ -1173,7 +1199,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 - a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich nach der Beitragsgewährung des Bundes richten; vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 - b. an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-- c. \* an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^10] definierten Ansätzen.
+- c. \* an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^11] definierten Ansätzen.
 - d. \* …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
@@ -1182,7 +1208,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - b. an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
 - c. an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung der Ausbildung dienen.
 
-<sup>3</sup> Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen und Fort- und Weiterbildungsveranstaltungen sowie an interkantonale Einrichtungen und Veranstaltungen ausrichten.
+<sup>3</sup> Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen ausrichten für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen, an Fort- und Weiterbildungsveranstaltungen, an Massnahmen zur Lehrstellenförderung und zur Steigerung der Attraktivität der Berufsbildung sowie an interkantonale Einrichtungen und Veranstaltungen. \*
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
@@ -1270,15 +1296,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 103 Änderung des Personalgesetzes
 
-<sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^11] wird wie folgt geändert: ...[^12]
+<sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^12] wird wie folgt geändert: ...[^13]
 
 ###### § 104 Änderung des Verwaltungsverfahrensgesetzes
 
-<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^13] wird wie folgt geändert: ...[^14]
+<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^14] wird wie folgt geändert: ...[^15]
 
 ###### § 105 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^15] wird wie folgt geändert: ...[^16]
+<sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^16] wird wie folgt geändert: ...[^17]
 
 ## 7.2 Aufhebung bisherigen Rechts
 
@@ -1286,10 +1312,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Es werden folgende Gesetze aufgehoben:
 
-- a. Schulgesetz vom 26. April 1979[^17];
-- b. Gesetz über die Berufsbildung vom 10. Juni 1985[^18];
-- c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^19];
-- d. Dekret zum Schulgesetz vom 3. Dezember 1979[^20].
+- a. Schulgesetz vom 26. April 1979[^18];
+- b. Gesetz über die Berufsbildung vom 10. Juni 1985[^19];
+- c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^20];
+- d. Dekret zum Schulgesetz vom 3. Dezember 1979[^21].
 
 ## 7.3 Übergangsbestimmungen
 
@@ -1313,7 +1339,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 108 Klassengrössen
 
-<sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^21] weitergeführt werden.
+<sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^22] weitergeführt werden.
 
 ###### § 109 Unterrichtszeiten
 
@@ -1337,7 +1363,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen neu gebildeten Sekundarschulen zuständig.
 
-<sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^22] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
+<sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^23] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
 
 ###### § 112 Bildungsrat
 
@@ -1445,13 +1471,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 113 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^23] in Kraft.
+<sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^24] in Kraft.
 
 GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6453)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6508)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1628,6 +1654,11 @@ GS 34.0637
 | 17.05.2018 | 01.08.2018 | § 64 Abs. 1, Bst. b. | geändert | GS 2018.055 |
 | 17.05.2018 | 01.08.2018 | § 69 Abs. 1, Bst. d. | geändert | GS 2018.055 |
 | 17.05.2018 | 01.08.2018 | Anhang 1 | Inhalt geändert | GS 2018.055 |
+| 13.12.2018 | 01.10.2019 | § 98 Abs. 3 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
+| 31.10.2019 | 01.02.2020 | § 53a | eingefügt | GS 2020.002 |
+| 31.10.2019 | 01.02.2020 | § 53b | eingefügt | GS 2020.002 |
+| 31.10.2019 | 01.02.2020 | Anhang 1 | Inhalt geändert | GS 2020.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1723,6 +1754,8 @@ GS 34.0637
 | § 53 Abs. 1, Bst. a.<sup>bis</sup> | 11.09.2008 | 01.01.2008 | eingefügt | GS 36.848 |
 | § 53 Abs. 1, Bst. a.<sup>ter</sup> | 11.09.2008 | 01.01.2008 | eingefügt | GS 36.848 |
 | § 53 Abs. 1, Bst. c. | 13.12.2006 | 01.01.2007 | geändert | GS 36.88 |
+| § 53a | 31.10.2019 | 01.02.2020 | eingefügt | GS 2020.002 |
+| § 53b | 31.10.2019 | 01.02.2020 | eingefügt | GS 2020.002 |
 | § 57 Abs. 1<sup>bis</sup> | 19.04.2018 | 01.08.2018 | eingefügt | GS 2018.053 |
 | § 59 Abs. 2, Bst. f. | 11.09.2008 | 01.01.2008 | geändert | GS 36.848 |
 | Titel 3.1<sup>bis</sup> | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
@@ -1755,6 +1788,7 @@ GS 34.0637
 | § 98 | 11.09.2008 | 01.01.2008 | totalrevidiert | GS 36.848 |
 | § 98 Abs. 1, Bst. c. | 25.06.2015 | 01.08.2015 | geändert | GS 2015.056 |
 | § 98 Abs. 1, Bst. d. | 25.06.2015 | 01.08.2015 | aufgehoben | GS 2015.056 |
+| § 98 Abs. 3 | 13.12.2018 | 01.10.2019 | geändert | GS 2019.015 |
 | § 100 Abs. 2 | 11.09.2008 | 01.08.2009 | geändert | GS 36.873 |
 | § 100 Abs. 2 | 06.04.2017 | 01.08.2017 | geändert | GS 2017.066 |
 | § 102 | 10.02.2011 | 01.08.2011 | totalrevidiert | GS 37.505 |
@@ -1804,27 +1838,30 @@ GS 34.0637
 | Anhang 1 | 13.12.2017 | 01.08.2018 | Inhalt geändert | GS 2018.054 |
 | Anhang 1 | 19.04.2018 | 01.08.2018 | Inhalt geändert | GS 2018.053 |
 | Anhang 1 | 17.05.2018 | 01.08.2018 | Inhalt geändert | GS 2018.055 |
+| Anhang 1 | 13.12.2018 | 01.10.2019 | Inhalt geändert | GS 2019.015 |
+| Anhang 1 | 31.10.2019 | 01.02.2020 | Inhalt geändert | GS 2020.002 |
 
 [^1]: In der Volksabstimmung vom 22. September 2002 angenommen.
 [^2]: GS 2016.076, SGS 852
 [^3]: GS 2016.076, SGS 852
 [^4]: GS 37.174, SGS 642.1
-[^5]: GS 32.1008, SGS 150
-[^6]: SR 831.10
-[^7]: GS 37.1165, SGS 162
+[^5]: SR 414.20
+[^6]: GS 32.1008, SGS 150
+[^7]: SR 831.10
 [^8]: GS 37.1165, SGS 162
-[^9]: GS 37.0174, SGS 642.1
-[^10]: GS 36.0854, SGS 681.22
-[^11]: GS 32.1008, SGS 150
-[^12]: GS 34.666
-[^13]: GS 29.677, SGS 175
-[^14]: GS 34.666
-[^15]: GS 24.293, SGS 180
-[^16]: GS 34.666
-[^17]: GS 27.169, SGS 640
-[^18]: GS 29.124, SGS 681
-[^19]: GS 26.112, SGS 664
-[^20]: GS 27.245, SGS 640.1
-[^21]: GS 27.169
+[^9]: GS 37.1165, SGS 162
+[^10]: GS 37.0174, SGS 642.1
+[^11]: GS 36.0854, SGS 681.22
+[^12]: GS 32.1008, SGS 150
+[^13]: GS 34.666
+[^14]: GS 29.677, SGS 175
+[^15]: GS 34.666
+[^16]: GS 24.293, SGS 180
+[^17]: GS 34.666
+[^18]: GS 27.169, SGS 640
+[^19]: GS 29.124, SGS 681
+[^20]: GS 26.112, SGS 664
+[^21]: GS 27.245, SGS 640.1
 [^22]: GS 27.169
-[^23]: 1. August 2003.
+[^23]: GS 27.169
+[^24]: 1. August 2003.
