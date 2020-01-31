@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39839/rm"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182530/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun per promover il svilup economic en il chantun
 Grischun (OSE, ordinaziun per il svilup economic)
-dals 22-12-2015 (versiun dals 01-01-2016)
+dals 22-12-2015 (versiun dals 01-02-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 32 al. 1 da la
 lescha per promover il svilup economic en il chantun Grischun 2)
@@ -198,6 +198,9 @@ e)
 il proceder tranter las vischnancas participadas è accordà.
 3
 Ils centers regiunals èn definids en la planisaziun directiva.
+4
+Per realisar agens projects po il chantun fundar in purtader ensemen cun terzas
+persunas u sa participar ad in tal e surdar l'incumbensa a quest purtader. *
 Art. 14
 Instituziuns responsablas regiunalas
 1
@@ -229,16 +232,16 @@ ellas èn per regla accessiblas a la publicitad.
 Il project correspunda ad in basegn da l'economia generala, sch'el ultra da quai:
 a)
 rinforza il svilup economic grazia a sia attracziun e grazia a ses effect;
-b)
-ha il potenzial per stgaffir plazzas da lavur da l'economia privata sco er per
-augmentar la valurisaziun per lung d'ina chadaina da creaziun da valur;
-c)
-è d'in niz economic per differentas interpresas precedentas e posteriuras; ed
 4
 
 932.160
+b)
+c)
 d)
 
+ha il potenzial per stgaffir plazzas da lavur da l'economia privata sco er per
+augmentar la valurisaziun per lung d'ina chadaina da creaziun da valur;
+è d'in niz economic per differentas interpresas precedentas e posteriuras; ed
 è d'in niz economic spezial per l'economia regiunala.
 
 Art. 16
@@ -296,16 +299,16 @@ a)
 il project è nizzaivel per l'economia publica u innovativ;
 b)
 il project resguarda las infrastructuras existentas;
-c)
-las atgnas prestaziuns pretendiblas èn vegnidas furnidas ed eventualas
-prestaziuns da terzas persunas èn exauridas;
-d)
-in concept da gestiun è avant maun; e
 5
 
 932.160
+c)
+d)
 e)
 
+las atgnas prestaziuns pretendiblas èn vegnidas furnidas ed eventualas
+prestaziuns da terzas persunas èn exauridas;
+in concept da gestiun è avant maun; e
 la supportabladad economica dal project è inditgada.
 
 Art. 20
@@ -389,37 +392,47 @@ questas interpresas èn d'impurtanza regiunala.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 22-12-2015
+10-12-2019
 
 8
 
 Entrada en vigur
 01-01-2016
+01-02-2020
 
 Element
 relasch
+Art. 13 al. 4
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
 2015-057
+2019-032
 
 932.160
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 13 al. 4
 
 Conclus
 22-12-2015
+10-12-2019
 
 Entrada en vigur
 01-01-2016
+01-02-2020
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
 2015-057
+2019-032
 
 9

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39839/it"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182530/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza sulla promozione dello sviluppo economico nei
 Grigioni (OSE, Ordinanza sullo sviluppo economico)
-del 22 dicembre 2015 (stato 1 gennaio 2016)
+del 22 dicembre 2015 (stato 1 febbraio 2020)
 
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 32 cpv. 1 della legge sulla
-promozione dello sviluppo economico nei Grigioni 2)
+promozione dello sviluppo economico nei Grigioni2)
 emanata dal Governo il 22 dicembre 2015
 
 1. Disposizioni generali
@@ -24,7 +24,7 @@ Art. 1
 Competenze
 1
 Il Dipartimento dell'economia pubblica e socialità (Dipartimento) e l'Ufficio
-dell'economia e del turismo (Ufficio) sono competenti per la promozione dello svi luppo economico.
+dell'economia e del turismo (Ufficio) sono competenti per la promozione dello sviluppo economico.
 2
 Le domande di prestazioni promozionali devono essere inoltrate all'Ufficio insieme
 a tutta la documentazione necessaria per la valutazione.
@@ -192,6 +192,8 @@ e)
 la procedura è stata coordinata tra i comuni interessati.
 3
 I centri regionali sono definiti nella pianificazione direttrice.
+4
+Per l'attuazione di progetti propri, il Cantone può costituire un ente responsabile in sieme a terzi o partecipare a un tale ente e delegare il compito a quest'ultimo. *
 Art. 14
 Enti responsabili regionali
 1
@@ -222,7 +224,7 @@ Il progetto risponde a un'esigenza di tutta l'economia se inoltre:
 a)
 grazie al suo effetto e alla sua efficacia rafforza lo sviluppo economico;
 b)
-presenta un potenziale per la creazione di posti di lavoro nell'economia priva ta, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
+presenta un potenziale per la creazione di posti di lavoro nell'economia privata, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
 c)
 porta un beneficio economico per diverse imprese a monte e a valle della catena; e se
 d)
@@ -241,7 +243,7 @@ sono contenuti nella Concezione degli impianti sportivi di importanza nazionale 
 b)
 vengono sostenuti dalla Confederazione; e se
 c)
-corrispondono ai principi della Concezione degli impianti sportivi di impor tanza cantonale (CISIC).
+corrispondono ai principi della Concezione degli impianti sportivi di importanza cantonale (CISIC).
 2
 Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi
 di importanza cantonale o regionale se questi sono contenuti nella Concezione degli
@@ -365,37 +367,47 @@ tali imprese sono di importanza regionale.
 Tabella modifiche - Secondo decisione
 Decisione
 22.12.2015
+10.12.2019
 
 8
 
 Entrata in vigore
 01.01.2016
+01.02.2020
 
 Elemento
 atto normativo
+Art. 13 cpv. 4
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
 2015-057
+2019-032
 
 932.160
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 13 cpv. 4
 
 Decisione
 22.12.2015
+10.12.2019
 
 Entrata in vigore
 01.01.2016
+01.02.2020
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
 2015-057
+2019-032
 
 9
