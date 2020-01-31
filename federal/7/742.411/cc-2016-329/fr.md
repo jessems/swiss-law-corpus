@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordonnance du 25 mai 2016 sur le transport de marchandises par des entreprises de chemin de fer et de navigation (Ordonnance sur le transport de marchandises, OTM)"
 short: "OTM"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20170101-fr-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20200201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20200201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des entreprises de chemin de fer et de navigation
 742.411
 
 (Ordonnance sur le transport de marchandises, OTM)
-du 25 mai 2016 (Etat le 1er janvier 2017)
+du 25 mai 2016 (Etat le 1er février 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 5, al. 1, 6, al. 2, 14, al. 3, 18, al. 4, 19, al. 4, 20, al. 3,
@@ -67,8 +67,7 @@ Définitions
 On entend par:
 a.
 
-transport combiné: le transport ferroviaire de conteneurs, de camions,
-accompagnés ou non, de trains routiers, d’ensembles articulés, de re-
+transport combiné: le transport ferroviaire de conteneurs, de camions, accompagnés ou non, de trains routiers, d’ensembles articulés, de remorques,
 
 RO 2016 1859
 1
@@ -84,10 +83,9 @@ RS 740.1
 
 Chemins de fer
 
-morques, de semi-remorques et de structures amovibles (caisses mobiles), le
-transbordement entre le transport routier ou le transport sur le Rhin et le
-transport ferroviaire se faisant sans changement de contenant (conteneur,
-semi-remorque, caisse mobile, conteneur universel ou camion) et étant facilité par des équipements et des appareils spéciaux;
+de semi-remorques et de structures amovibles (caisses mobiles), le transbordement entre le transport routier ou le transport sur le Rhin et le transport
+ferroviaire se faisant sans changement de contenant (conteneur, semiremorque, caisse mobile, conteneur universel ou camion) et étant facilité par
+des équipements et des appareils spéciaux;
 b.
 
 ITTC: les équipements et les appareils de transbordement fixes, y compris
@@ -112,8 +110,7 @@ mise à la terre, ainsi que les signaux, y compris leur intégration à l’inst
 e.
 
 trafic par wagons complets isolés: le transport ferroviaire de marchandises
-dans des wagons, isolés ou groupés, avec au moins un mouvement de
-manœuvre.
+dans des wagons, isolés ou groupés, avec au moins un mouvement de manœuvre.
 
 Art. 3
 
@@ -211,9 +208,8 @@ et du calcul des prix, que lesdits tiers obtiennent l’accès à l’installati
 
 c.
 
-en publiant les conditions fondamentales de l’accès, de l’attribution des
-capacités, de la fourniture de prestations de service et de la procédure ainsi
-que les prix;
+en publiant les conditions fondamentales de l’accès, de l’attribution des capacités, de la fourniture de prestations de service et de la procédure ainsi que
+les prix;
 
 d.
 
@@ -325,8 +321,7 @@ base des critères visés à l’art. 8, al. 3, LTM.
 
 a.
 
-satisfait à la conception relative au transport ferroviaire de marchandises
-visée à l’art. 3 LTM;
+satisfait à la conception relative au transport ferroviaire de marchandises visée à l’art. 3 LTM;
 
 b.
 
@@ -378,16 +373,18 @@ c.
 
 autres projets.
 
-5
-
-742.411
 Art. 10
-
-Chemins de fer
 
 Demande
 
 1 La demande de contributions d’investissement doit être présentée à l’OFT.
+
+5
+
+742.411
+
+Chemins de fer
+
 2 Dans la mesure où un projet concerne une ITTC et une voie de raccordement, ces
 
 dernières sont considérées comme des objets sectoriels pour lesquels une demande
@@ -456,8 +453,7 @@ notamment le taux de la contribution, les coûts imputables et le montant maxima
 l’aide financière.
 2 Lorsque les contributions d’investissement sont supérieures à cinq millions de
 
-francs, il décide de l’allocation en accord avec l’Administration fédérale des
-finances (AFF).
+francs, il décide de l’allocation en accord avec l’Administration fédérale des finances (AFF).
 3 En règle générale, le délai fixé pour le début des travaux est de trois ans à compter
 de l’entrée en force de la décision d’allocation. L’allocation de contribution est
 caduque si le requérant ne commence pas les travaux de construction dans le délai
@@ -638,32 +634,12 @@ Art. 18
 
 Fin du versement des contributions d’exploitation
 
-1 La Confédération verse des contributions d’exploitation pour une durée détermi-
+1 La Confédération verse des contributions d’exploitation pour les prestations de
 
-née, soit:
-a.
+transport combiné à travers les Alpes jusqu’à fin 2026.6
+2 Elle peut participer jusqu’à fin 2027 aux commandes cantonales de transport de
 
-jusqu’à fin 2023 pour les prestations de transport combiné à travers les
-Alpes;
-
-b.
-
-jusqu’à fin 2018 pour les prestations de trafic par wagons complets isolés;
-
-c.
-
-jusqu’à fin 2018 pour les prestations de transport combiné ne traversant pas
-les Alpes;
-
-d.
-
-jusqu’à fin 2016 pour les prestations de transport de marchandises sur voie
-étroite.
-
-2 Passé ces échéances, elle peut participer au plus tard jusqu’à fin 2027 aux com-
-
-mandes cantonales de transport de marchandises sur les réseaux à voie étroite et
-normale.
+marchandises sur les réseaux à voie étroite et normale.7
 3 Elle peut encourager de nouvelles offres de transport ferroviaire de marchandises
 
 jusqu’à fin 2027 au plus tard.
@@ -697,14 +673,10 @@ Coûts imputables
 1 Sont notamment imputables les coûts d’établissement de projets et d’acquisition
 
 ainsi que les charges propres indispensables, liées au projet.
-
-9
-
-742.411
-
-Chemins de fer
-
 2 Ne sont pas imputables les coûts:
+
+6
+7
 
 a.
 
@@ -714,7 +686,17 @@ b.
 
 de recherche fondamentale liée aux innovations techniques.
 
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er fév. 2020
+(RO 2019 4379).
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er fév. 2020
+(RO 2019 4379).
+
+9
+
+742.411
 Art. 21
+
+Chemins de fer
 
 Demande
 
@@ -773,9 +755,9 @@ marchandises.
 2 Le
 
 contenu du rapport n’est pas considéré comme un secret professionnel,
-d’affaires ou de fabrication au sens de la loi du 17 décembre 2004 sur la transparence6.
+d’affaires ou de fabrication au sens de la loi du 17 décembre 2004 sur la transparence8.
 
-6
+8
 
 10
 
@@ -796,7 +778,7 @@ des automobiles), les contributions d’investissement sont allouées en tant qu
 sans intérêt remboursable, ou à fonds perdus.
 2 La procédure de commande et de demande de contribution d’exploitation est régie
 
-par les art. 16 à 23 OITRV7.
+par les art. 16 à 23 OITRV9.
 
 Section 6
 Octroi du raccordement, planification et construction de voies
@@ -829,7 +811,7 @@ de raccordement doit être adapté en conséquence.
 
 résiliant le contrat de raccordement un an à l’avance, que:
 
-7
+9
 
 a.
 
@@ -888,7 +870,7 @@ l’exploitation des voies de raccordement.
 2 Ne sont pas soumises à cette vérification les demandes d’autorisation de construire
 
 qui portent sur les constructions et les installations visées à l’art. 1a de l’ordonnance
-du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires (OPAPIF)8.
+du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires (OPAPIF)10.
 3 Les documents à présenter en vue de la vérification sont mentionnés à l’art. 3, al. 1
 
 et 2, OPAPIF.
@@ -900,7 +882,7 @@ encore exiger du requérant des attestations et des rapports d’examen d’expe
 
 dans les six mois qui suivent la réception de l’intégralité des documents.
 
-8
+10
 
 12
 
@@ -932,7 +914,7 @@ Autorisation d’exploiter
 
 plus tard trois mois avant la mise en service prévue des voies de raccordement. Les
 documents à présenter sont régis par l’art. 8 de l’ordonnance du 23 novembre 1983
-sur les chemins de fer (OCF)9.
+sur les chemins de fer (OCF)11.
 2 L’OFT peut retirer l’autorisation lorsqu’une exploitation sûre des voies de raccor-
 
 dement n’est plus garantie, en particulier du fait d’un entretien défectueux.
@@ -952,7 +934,7 @@ perturbation.
 
 que les mesures à prendre en cas d’événement conformément aux art. 15 et 16 de
 l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident
-dans le domaine des transports10.
+dans le domaine des transports12.
 3 Les
 
 raccordés qui exécutent eux-mêmes des courses édictent les prescriptions
@@ -963,12 +945,12 @@ d’exploitation nécessaires à une exploitation sûre sur la voie de raccordem
 plus tard trois mois avant la mise en vigueur prévue, à la disposition de l’OFT en
 vue de son activité de surveillance. Les prescriptions d’exploitation qui dérogent aux
 prescriptions de circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3,
-LCdF11 doivent être présentées à l’OFT pour approbation au plus tard trois mois
+LCdF13 doivent être présentées à l’OFT pour approbation au plus tard trois mois
 avant la mise en vigueur prévue.
 
-9
-10
 11
+12
+13
 
 RS 742.141.1
 RS 742.161
@@ -997,14 +979,14 @@ personnel.
 
 déterminantes pour la sécurité sur les voies de raccordement sont soumises aux
 dispositions d’exécution, édictées par le DETEC, de l’ordonnance du 4 novembre
-2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire12.
+2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire14.
 Art. 35
 
 Véhicules
 
 1 Les véhicules qui circulent uniquement sur des voies de raccordement sont soumis
 
-aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF13.
+aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF15.
 2 Ces véhicules ne sont pas soumis au régime de l’autorisation d’exploiter.
 
 Section 8
@@ -1019,8 +1001,8 @@ choses ou des droits importants.
 
 tives à la technique, à l’exploitation ou à la sécurité lorsque le requérant prouve:
 
-12
-13
+14
+15
 
 14
 
@@ -1056,7 +1038,7 @@ nouvelles connaissances, conditions-cadre ou prescriptions, dans la mesure où l
 sécurité l’exige.
 3 En ce qui concerne les installations électriques, le raccordé est considéré comme
 
-l’exploitant conformément à l’art. 46 OCF14.
+l’exploitant conformément à l’art. 46 OCF16.
 Art. 38
 
 Assurance responsabilité civile
@@ -1094,7 +1076,7 @@ Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées en annexe.
 
-14
+16
 
 RS 742.141.1
 
@@ -1165,24 +1147,24 @@ Sont abrogées:
 1.
 
 l’ordonnance du 4 novembre 2009 sur la promotion du transport ferroviaire
-de marchandises15;
+de marchandises17;
 
 2.
 
-l’ordonnance du 26 février 1992 sur les voies de raccordement16;
+l’ordonnance du 26 février 1992 sur les voies de raccordement18;
 
 3.
 
-l’ordonnance du 4 novembre 2009 sur le transport de marchandises17.
+l’ordonnance du 4 novembre 2009 sur le transport de marchandises19.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…18
+…20
 
-15
-16
 17
 18
+19
+20
 
 [RO 2009 5953]
 [RO 1992 573, 1994 10 ch. I 4, 2000 741 art. 10 ch. 3, 2009 6013]
