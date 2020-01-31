@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2938/show_as_json"
+version: "2020-02-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.01.2019)
+Vom 10.04.2013 (Stand 01.02.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -133,7 +133,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport ist zuständig für \*
 
-- a) \* Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen respektive der Rektorin oder des Rektors der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
+- a) \* Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen sowie der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
 - b) \* …
 - c) \* Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai 2017[^17].
 
@@ -244,6 +244,7 @@ Grünenfelder
 | 17.01.2018 | 01.03.2018 | § 12 Abs. 1, lit. h) | eingefügt | 2018/1-11 |
 | 29.08.2018 | 01.11.2018 | § 5 Abs. 1, lit. h) | geändert | 2018/6-06 |
 | 05.09.2018 | 01.01.2019 | § 1 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2018/6-08 |
+| 15.05.2019 | 01.02.2020 | § 11 Abs. 1, lit. a) | geändert | 2019/3-16 |
 | 11.11.2020 | 01.01.2019 | § 2 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2020/15-24 |
 
 # Änderungstabelle - Nach Paragraph
@@ -261,6 +262,7 @@ Grünenfelder
 | § 10 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | aufgehoben | 2018/1-11 |
 | § 11 Abs. 1 | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
+| § 11 Abs. 1, lit. a) | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
 | § 11 Abs. 1, lit. b) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1, lit. b) | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
 | § 11 Abs. 1, lit. b) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
