@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/6352/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrats
 (Delegationsverordnung, DelV)
-Vom 10. April 2013 (Stand 1. Januar 2019)
+Vom 10. April 2013 (Stand 1. Februar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
@@ -24,8 +24,7 @@ beschliesst:
 1. Kompetenz zur Behandlung erstinstanzlicher Angelegenheiten
 § 1
 Zuständigkeit des Departements Volkswirtschaft und Inneres
-1
-Das Departement Volkswirtschaft und Inneres ist zuständig für
+1 Das Departement Volkswirtschaft und Inneres ist zuständig für
 a)
 die Genehmigung der Gemeindeordnungen,
 b)
@@ -77,8 +76,7 @@ o) * die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung d
 VIACAR AG.
 § 2
 Zuständigkeit des Departements Bildung, Kultur und Sport
-1
-Das Departement Bildung, Kultur und Sport ist zuständig für
+1 Das Departement Bildung, Kultur und Sport ist zuständig für
 a)
 den Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und Einrichtungen sozialer Art,
 b)
@@ -89,14 +87,14 @@ c)
 die Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule
 für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung
 der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-d)
-die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
 
 2
 
 153.113
-e)
+d)
 
+die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
+e)
 den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum
 an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz
 (VKG) vom 4. November 2009 1) sowie den Entscheid über die Anfertigung
@@ -106,8 +104,7 @@ die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes v
 g) * …
 § 3
 Zuständigkeit des Departements Finanzen und Ressourcen
-1
-Das Departement Finanzen und Ressourcen ist zuständig für
+1 Das Departement Finanzen und Ressourcen ist zuständig für
 a)
 die Vertretung des Kantons an Eigentümerversammlungen, soweit diese nicht
 anderweitig delegiert ist,
@@ -115,7 +112,7 @@ b)
 die Genehmigung von Projektkostenabrechnungen von Bauprojekten im Bereich Hochbau.
 § 4
 Zuständigkeit des Departements Gesundheit und Soziales
-Das Departement Gesundheit und Soziales ist zuständig für
+1 Das Departement Gesundheit und Soziales ist zuständig für
 a)
 die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG und der
 Psychiatrischen Dienste Aargau AG,
@@ -123,12 +120,9 @@ b)
 die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 3); dagegen
 kann Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53
 KVG). Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom KVG der Genehmigungsbehörde übertragenen Aufgaben.
-1
-
 § 5
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
-1
-Das Departement Bau, Verkehr und Umwelt ist zuständig für
+1 Das Departement Bau, Verkehr und Umwelt ist zuständig für
 a)
 die Genehmigung von Abrechnungen über die Verkehrsinfrastruktur des Aufgabenbereichs 640 (Spezialfinanzierung Strassenrechnung),
 b)
@@ -136,7 +130,6 @@ Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässeru
 c)
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und
 Landschaftsschutz (NLD) vom 26. Februar 1985 5),
-
 1)
 2)
 3)
@@ -177,16 +170,13 @@ j)
 die Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen.
 § 6
 Weitere Zuständigkeiten
-1
-Das sachzuständige Departement wählt Mitglieder in bestehende regierungsrätliche
+1 Das sachzuständige Departement wählt Mitglieder in bestehende regierungsrätliche
 Kommissionen mit beratender Funktion und setzt Kommissionen gemäss § 34
 Abs. 3 des Organisationsgesetzes ein.
-2
-Das sachzuständige Departement kann mit Zustimmung der Staatskanzlei Beiträge
+2 Das sachzuständige Departement kann mit Zustimmung der Staatskanzlei Beiträge
 zulasten der Kompetenzsumme des Regierungsrats bis zum Betrag von Fr. 20'000.–
 gewähren.
-3
-Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung
+3 Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung
 gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März
 1992 6).
 1)
@@ -206,35 +196,29 @@ SAR 751.100
 SAR 131.100
 
 153.113
-4
+4 Der Kantonale Führungsstab (KFS) ist zuständig für das Stellen von Hilfsbegehren
 
-Der Kantonale Führungsstab (KFS) ist zuständig für das Stellen von Hilfsbegehren
 für militärische Katastrophenhilfe an die Armee.
 § 7
 Uneinigkeit bei zustimmungsbedürftigen Geschäften
-1
-Können sich die Departemente bei den zustimmungsbedürftigen Geschäften nicht
+1 Können sich die Departemente bei den zustimmungsbedürftigen Geschäften nicht
 einigen, entscheidet der Regierungsrat.
 § 8
 Behandlung von Aufsichtsanzeigen
-1
-Das Departement behandelt Aufsichtsanzeigen, die sich gegen Ämter und Abteilungen eines Departements beziehungsweise gegen untergeordnete Organisationseinheiten richten, in seinem Zuständigkeitsbereich. Ist die Aufsichtsanzeige an mehrere Mitglieder des Regierungsrats gerichtet, sorgt das sachzuständige Departement
+1 Das Departement behandelt Aufsichtsanzeigen, die sich gegen Ämter und Abteilungen eines Departements beziehungsweise gegen untergeordnete Organisationseinheiten richten, in seinem Zuständigkeitsbereich. Ist die Aufsichtsanzeige an mehrere Mitglieder des Regierungsrats gerichtet, sorgt das sachzuständige Departement
 für die Koordination der Beantwortung und stellt den betroffenen Regierungsratsmitgliedern das Antwortschreiben in Kopie zu.
 
 2. Kompetenz zur Beurteilung von Einwendungen und
 Beschwerden
 § 9
 Allgemeines
-1
-In den nachfolgenden Fällen (§§ 10–13) delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Einwendungen und Beschwerden an die Departemente.
-2
-Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet, bleibt es bei der Zuständigkeit des Regierungsrats.
-3
-Soweit die Departemente nachfolgend erstinstanzlich zuständig sind, verzichtet der
+1 In den nachfolgenden Fällen (§§ 10–13) delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Einwendungen und Beschwerden an die Departemente.
+2 Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet, bleibt es bei der Zuständigkeit des Regierungsrats.
+3 Soweit die Departemente nachfolgend erstinstanzlich zuständig sind, verzichtet der
 Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz.
 § 10
 Zuständigkeit des Departements Volkswirtschaft und Inneres
-Das Departement Volkswirtschaft und Inneres ist zuständig für
+1 Das Departement Volkswirtschaft und Inneres ist zuständig für
 a)
 Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die
 Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1),
@@ -246,7 +230,6 @@ Beschwerden gegen Verfügungen der Grundbuchämter,
 d)
 Beschwerden gegen Verfügungen des Strassenverkehrsamts,
 e) * …
-1
 
 1)
 2)
@@ -272,17 +255,16 @@ im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallver
 
 § 11
 Zuständigkeit des Departements Bildung, Kultur und Sport
-1
-Das Departement Bildung, Kultur und Sport ist zuständig für *
-a) * Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen respektive der Rektorin oder des Rektors der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
+1 Das Departement Bildung, Kultur und Sport ist zuständig für *
+a) * Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen sowie
+der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
 b) * …
 c) * Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden
 gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste)
 vom 3. Mai 2017 2).
 § 12
 Zuständigkeit des Departements Gesundheit und Soziales
-1
-Das Departement Gesundheit und Soziales ist zuständig für
+1 Das Departement Gesundheit und Soziales ist zuständig für
 a)
 Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der
 Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
@@ -318,10 +300,9 @@ h) * Beschwerden gegen Entscheide letztinstanzlicher kommunaler Behörden, der
 Wirteprüfungskommission und des Amts für Verbraucherschutz (AVS) im
 Vollzugsbereich der kantonalen Gesetzgebung über das Gastgewerbe und den
 Kleinhandel mit alkoholhaltigen Getränken.
-
 § 13
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
-Das Departement Bau, Verkehr und Umwelt ist zuständig für
+1 Das Departement Bau, Verkehr und Umwelt ist zuständig für
 a)
 Beschwerden gegen Entscheide der Gemeinderäte
 1.
@@ -348,12 +329,9 @@ Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer
 Bewilligung,
 2.
 Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
-1
-
 § 14
 Instruktion und Entscheidfällung in nicht delegierten Bereichen
-1
-Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
+1 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
 gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
 
 1)
@@ -363,51 +341,46 @@ SAR 991.100
 7
 
 153.113
-2
+2 Folgende Entscheide sind an die Departemente delegiert:
 
-Folgende Entscheide sind an die Departemente delegiert:
 a)
+b)
+c)
+d)
+e)
+
+f)
+
 Erklärung des Verzichts auf den Entscheid, wenn die Beschwerdeführenden
 einer Sprungbeschwerde zustimmen,
-b)
 Fällung eines Nichteintretensentscheids bei Nichtbezahlung des Kostenvorschusses,
-c)
 Erteilung der Zustimmung zur Wiedererwägung,
-d)
 Fällung eines Teil- oder Zwischenentscheids,
-e)
 Fällung eines Entscheids bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs sowie Verlegung der
 Verfahrens- und Parteikosten,
-f)
 Festlegung der Höhe der Parteikosten.
 
 3. Weitere Bestimmungen
 § 15
 Rückdelegation delegierter Angelegenheiten
-1
-In begründeten Einzelfällen, namentlich bei besonderer politischer Tragweite, bei
+1 In begründeten Einzelfällen, namentlich bei besonderer politischer Tragweite, bei
 besonderer Bedeutung oder in Fällen mit grosser präjudizierender Wirkung, kann
 eine delegierte Angelegenheit dem Regierungsrat zum Entscheid unterbreitet werden. Die Verfahrensinstruktion erfolgt durch das sachzuständige Departement.
-2
-Ist die Departementsleitung in einer Angelegenheit vorbefasst, fällt der Regierungsrat den Entscheid. Die Verfahrensinstruktion erfolgt durch den Rechtsdienst
+2 Ist die Departementsleitung in einer Angelegenheit vorbefasst, fällt der Regierungsrat den Entscheid. Die Verfahrensinstruktion erfolgt durch den Rechtsdienst
 des Regierungsrats.
 § 16
 Erstatten von Vernehmlassungen an Rechtsmittelinstanzen
-1
-Das sachzuständige Departement erstattet Vernehmlassungen an Rechtsmittelinstanzen, wenn es das jeweilige Verfahren instruiert hat beziehungsweise wenn es
+1 Das sachzuständige Departement erstattet Vernehmlassungen an Rechtsmittelinstanzen, wenn es das jeweilige Verfahren instruiert hat beziehungsweise wenn es
 den vorgängigen Entscheid gefällt und der Regierungsrat diesen Entscheid im
 Rechtsmittelverfahren geschützt hat.
-2
-§ 15 Abs. 1 gilt sinngemäss.
+2 § 15 Abs. 1 gilt sinngemäss.
 § 16a * Verfahrensbeteiligung
-Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
-1
+1 Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
 
 4. Übergangs- und Schlussbestimmungen
 § 17
 Übergangsbestimmung
-1
-Im Zeitpunkt des Inkrafttretens hängige Verfahren werden nach der bisherigen
+1 Im Zeitpunkt des Inkrafttretens hängige Verfahren werden nach der bisherigen
 Zuständigkeitsordnung zu Ende geführt.
 
 8
@@ -415,9 +388,7 @@ Zuständigkeitsordnung zu Ende geführt.
 153.113
 § 18
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2013 in Kraft.
-
-1
+1 Diese Verordnung tritt am 1. August 2013 in Kraft.
 
 Aarau, 10. April 2013
 
@@ -453,6 +424,7 @@ Beschluss
 17.01.2018
 29.08.2018
 05.09.2018
+15.05.2019
 
 10
 
@@ -477,6 +449,7 @@ Inkrafttreten
 01.03.2018
 01.11.2018
 01.01.2019
+01.02.2020
 
 Element
 § 2 Abs. 1, lit. g)
@@ -499,6 +472,7 @@ Element
 § 12 Abs. 1, lit. h)
 § 5 Abs. 1, lit. h)
 § 1 Abs. 1, lit. bbis)
+§ 11 Abs. 1, lit. a)
 
 Änderung
 eingefügt
@@ -521,6 +495,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2013/7-6
@@ -543,6 +518,7 @@ AGS 2018/1-11
 AGS 2018/1-11
 AGS 2018/6-6
 AGS 2018/6-8
+AGS 2019/3-16
 
 153.113
 
@@ -556,6 +532,7 @@ Element
 § 5 Abs. 1, lit. h)
 § 10 Abs. 1, lit. e)
 § 11 Abs. 1
+§ 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. b)
 § 11 Abs. 1, lit. b)
@@ -579,6 +556,7 @@ Beschluss
 17.01.2018
 10.04.2013
 10.04.2013
+15.05.2019
 10.04.2013
 03.05.2017
 27.09.2017
@@ -601,6 +579,7 @@ Inkrafttreten
 01.03.2018
 01.01.2014
 01.01.2014
+01.02.2020
 01.01.2014
 01.01.2018
 01.01.2018
@@ -623,6 +602,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -645,6 +625,7 @@ AGS 2018/6-6
 AGS 2018/1-11
 AGS 2013/7-6
 AGS 2013/7-6
+AGS 2019/3-16
 AGS 2013/7-6
 AGS 2017/8-3
 AGS 2017/9-15
