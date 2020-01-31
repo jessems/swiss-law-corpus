@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200101-de-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Meldung von Beobachtungen übertragbarer
 Krankheiten des Menschen
-vom 1. Dezember 2015 (Stand am 1. Januar 2020)
+vom 1. Dezember 2015 (Stand am 1. Februar 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 20151 (EpV),
@@ -50,9 +50,8 @@ Art. 2
 Meldungen von klinischen Befunden
 
 1 Die zu meldenden klinischen Befunde sind in Anhang 1 aufgeführt.
-2 Meldepflichtige Personen müssen zusätzlich zu den Angaben nach Absatz 1 Fol-
+2 Meldepflichtige Personen müssen zusätzlich zu den Angaben nach Absatz 1 Folgendes zu ihrer Person übermitteln:
 
-gendes zu ihrer Person übermitteln:
 a.
 
 Vorname und Name;
@@ -154,9 +153,7 @@ Art. 5a2
 Meldungen von epidemiologischen Befunden
 
 1 Die zu meldenden epidemiologischen Befunde sind in Anhang 5 aufgeführt.
-2 Meldepflichtige Personen müssen zusätzlich zu den Angaben nach Absatz 1 Fol-
-
-gendes zu ihrer Person übermitteln:
+2 Meldepflichtige Personen müssen zusätzlich zu den Angaben nach Absatz 1 Folgendes zu ihrer Person übermitteln:
 
 2
 
@@ -182,8 +179,8 @@ V des EDI
 818.101.126
 
 3 Meldepflichtige Institutionen müssen zusätzlich zu den Angaben nach Absatz 1
-
 Folgendes übermitteln:
+
 a.
 
 Bezeichnung der Institution, gegebenenfalls der Abteilung und der Funktion
@@ -271,8 +268,8 @@ Zeitpunkt der Meldung
 
 kriterien nach Anhang 1, 2, 3 oder 5 erfüllt sind.5
 2 Sie muss auch gemeldet werden, wenn einzelne Angaben zur Beobachtung oder
-
 zur Person fehlen. Fehlende Angaben sind so rasch als möglich nachzumelden.
+
 Art. 106
 
 Meldefristen
@@ -308,9 +305,7 @@ gemeldet werden, in dem die betroffene Person ihren Wohnsitz hat oder sich aufh�
 Ist der Wohnsitz oder Aufenthaltsort der betroffenen Person unbekannt, so muss der
 Befund der Kantonsärztin oder dem Kantonsarzt des Kantons gemeldet werden, in
 dem die meldepflichtige Beobachtung gemacht wurde.
-2 Anhang 1 legt fest, welche klinischen Befunde zusätzlich direkt dem BAG gemel-
-
-det werden müssen.
+2 Anhang 1 legt fest, welche klinischen Befunde zusätzlich direkt dem BAG gemeldet werden müssen.
 3 Elektronische Meldungen müssen ausschliesslich an das BAG gerichtet werden;
 
 dieses leitet sie unverzüglich an die Kantonsärztinnen und Kantonsärzte weiter.
@@ -339,7 +334,6 @@ V des EDI
 818.101.126
 
 2 Laboranalytische Befunde aufgrund von Umweltproben müssen dem BAG und
-
 gleichzeitig der Kantonsärztin oder dem Kantonsarzt des Kantons gemeldet werden,
 in dem die Probe entnommen wurde.
 3 Elektronische Meldungen laboranalytischer Befunde müssen ausschliesslich an das
@@ -374,12 +368,11 @@ für die öffentliche Gesundheit hinweisen
 Gefahr für die öffentliche Gesundheit hinweist, so informiert sie oder er den Betreiber einer Hafenanlage. Der Betreiber der Hafenanlage leitet die Meldung an die
 zuständige Kantonsärztin oder den zuständigen Kantonsarzt weiter. Diese oder
 dieser informiert das BAG.
-2 Macht die Führerin oder der Führer eines Luftfahrzeugs im internationalen ge-
-
-werbsmässigen Luftverkehr eine Beobachtung, die auf eine Gefahr für die öffentliche Gesundheit hinweist, so informiert sie oder er den Flugsicherungsdienst. Der
+2 Macht die Führerin oder der Führer eines Luftfahrzeugs im internationalen gewerbsmässigen Luftverkehr eine Beobachtung, die auf eine Gefahr für die öffentliche Gesundheit hinweist, so informiert sie oder er den Flugsicherungsdienst. Der
 Flugsicherungsdienst leitet die Meldung an den Flughafenhalter sowie die zuständige Flughafengrenzärztin oder den zuständigen Flughafengrenzarzt weiter. Diese
 oder dieser informiert das BAG. Dieses informiert die zuständige Kantonsärztin oder
 den zuständigen Kantonsarzt.
+
 Art. 15
 
 Meldemittel
@@ -445,8 +438,8 @@ Meldekriterien
 1 Häufung
 von klinischen Befunden*
 
-Krankheits- oder Todes24 Stunfälle, die
-den
+Krankheits- oder Todes24 Stunden
+fälle, die
 – das zu erwartende
 Ausmass für den betreffenden Zeitraum oder
 Ort übersteigen, und
@@ -483,8 +476,9 @@ veranlasste Labordiagnostik
 Verlauf
 Exposition
 Massnahmen
-Name und Adresse der Institution, falls eine solche betroffen
-ist.
+Name und Adresse der
+Institution, falls eine solche
+betroffen ist.
 
 Angaben zur betroffenen
 Person
@@ -504,7 +498,8 @@ oder nicht innert
 24 Stunden meldepflichtig sind.
 
 Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
-10. Nov. 2017 (AS 2017 6671) und Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3583).
+10. Nov. 2017 (AS 2017 6671), Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2019 (AS 2019 3583) und Ziff. I der V des EDI vom 29. Jan. 2020, in Kraft seit
+1. Febr. 2020 (AS 2020 359).
 
 818.101.126
 
@@ -514,76 +509,21 @@ Beobachtung
 
 Meldekriterien
 
-Meldefrist,
-spezifisches
-Meldemittel
-
-Angaben zur meldepflichtigen Beobachtung
-
 2 Aussergewöhnlicher
 klinischer
 Befund*
 
-Klinischer Befund oder
-Todesfall, der
-– auf eine ungewöhnliche
-oder unerwartete übertragbare Krankheit
-schliessen lässt (Erreger,
-Schweregrad)**, und
-– Massnahmen zum
-Schutz der öffentlichen
-Gesundheit erfordern
-könnten.
-
-2 Stunden,
-telefonisch
-
-–
-–
-–
-–
-–
-–
-
-Diagnose und Manifestation
-– Vorname, Name,
-veranlasste Labordiagnostik
-Adresse und TeleVerlauf
-fonnummer; gegeExposition
-benenfalls AufentMassnahmen
-haltsort
-Name und Adresse der Institu- – Geburtsdatum,
-tion, falls eine solche betroffen
-Geschlecht, Staatsist.
-angehörigkeit
-
 3 Aids
-
-Erfüllte klinische Kriterien* 1 Woche
-
-–
-–
-–
-–
-–
-
-– Vornamenscode,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-– Herkunftsland
 
 10
 
 9
 
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-– Massnahmen
+Meldefrist,
+spezifisches
+Meldemittel
+
+Angaben zur meldepflichtigen Beobachtung
 
 Angaben zur betroffenen
 Person
@@ -594,6 +534,31 @@ direkt an das
 BAG
 
 Bemerkungen
+
+Klinischer Befund oder
+2 Stunden,
+Todesfall, der
+telefonisch
+– auf eine ungewöhnliche
+oder unerwartete übertragbare Krankheit
+schliessen lässt (Erreger,
+Schweregrad)**, und
+– Massnahmen zum
+Schutz der öffentlichen
+Gesundheit erfordern
+könnten.
+
+–
+–
+–
+–
+–
+–
+
+– Vorname, Name,
+Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
+– Geburtsdatum,
+Geschlecht, Staatsangehörigkeit
 
 Ja
 
@@ -606,11 +571,42 @@ Krankheitserreger sind
 die erforderlichen Verpackungs- und Versandbestimmungen zu
 beachten.
 
+Erfüllte klinische Kriterien* 1 Woche
+
+–
+–
+–
+–
+–
+
 Nein
 
 * gemäss der Europäischen Falldefinition für
 Aids (Entscheidung
 2002/253/EG10).
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Verlauf
+Exposition
+Massnahmen
+Name und Adresse der
+Institution, falls eine solche
+betroffen ist.
+
+Diagnose und Manifestation
+– Vornamenscode,
+veranlasste Labordiagnostik
+Wohnort
+Verlauf
+– Geburtsdatum,
+Exposition
+Geschlecht, StaatsZugehörigkeit zu einer
+angehörigkeit
+Personengruppe mit erhöhtem – Herkunftsland
+Infektionsrisiko
+– Risikoverhalten oder Risikofaktoren
+– Massnahmen
 
 Entscheidung 2002/253/EG der Kommission vom 19. März 2002 zur Festlegung von Falldefinitionen für die Meldung übertragbarer Krankheiten an das Gemeinschaftsnetz gemäss der Entscheidung Nr. 2119/98/EG des Europäischen Parlaments und des Rates, ABl. L 86 vom 3.4.2002, S. 44; zuletzt geändert durch
 Durchführungsbeschluss 2012/506/EU, ABl. L 262 vom 27.9.2012, S. 1.
@@ -622,6 +618,20 @@ Krankheitsbekämpfung
 Beobachtung
 
 Meldekriterien
+
+4 Anthrax
+
+2 Stunden,
+Klinischer Verdacht und
+Rücksprache mit Fachärztin telefonisch
+oder Facharzt für Infektiologie und
+Veranlassung einer erregerspezifischen Labordiagnostik*
+
+5 Botulismus
+
+5a Brucellose
+
+10
 
 Meldefrist,
 spezifisches
@@ -638,16 +648,6 @@ direkt an das
 BAG
 
 Bemerkungen
-
-4 Anthrax
-
-Klinischer Verdacht und
-Rücksprache mit Fachärztin
-oder Facharzt für Infektiologie und
-Veranlassung einer erregerspezifischen Labordiagnostik*
-
-2 Stunden,
-telefonisch
 
 –
 –
@@ -674,23 +674,13 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-5 Botulismus
-
 Klinischer Verdacht und
 Verabreichung des Antitoxins
 
-2 Stunden,
-telefonisch
-
-–
-–
-–
-–
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Exposition
-Massnahmen
+2 Stunden, – Diagnose und Manifestation
+telefonisch – veranlasste Labordiagnostik
+– Exposition
+– Massnahmen
 
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
@@ -708,6 +698,14 @@ Befund
 
 1 Woche
 
+– Initialen des Vorund Nachnamens,
+Wohnort
+– Geburtsdatum,
+Geschlecht, Staatsangehörigkeit
+– berufliche Tätigkeit
+
+Nein
+
 –
 –
 –
@@ -719,18 +717,6 @@ veranlasste Labordiagnostik
 Verlauf
 Exposition
 Risikoverhalten oder Risikofaktoren
-
-– Initialen des Vorund Nachnamens,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-– berufliche Tätigkeit
-
-Nein
-
-5a Brucellose
-
-10
 
 Proben sind an eines der
 vom BAG empfohlenen
@@ -751,16 +737,6 @@ Meldemittel
 
 Angaben zur meldepflichtigen Beobachtung
 
-Angaben zur betroffenen
-Person
-
-Meldung
-zusätzlich
-direkt an das
-BAG
-
-Bemerkungen
-
 6 Carbapenemase
 bildende
 Enterobacteriaceae
@@ -776,35 +752,12 @@ Befund*
 –
 –
 
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-– Massnahmen
-
-– Initialen des Vorund Nachnamens,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-– berufliche Tätigkeit
-
-Nein
-
-* Nicht melden: positive
-Befunde derselben Spezies bei derselben Patientin bzw. bei demselben Patienten nach
-erfolgter Erstmeldung
-(Verlaufskontrollen)
-
 7 Chikunguna-Fieber
 
 Positiver laboranalytischer
 Befund
 
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
@@ -826,9 +779,7 @@ Nein
 Positiver laboranalytischer
 Befund
 
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
@@ -852,6 +803,38 @@ Nein
 
 11
 
+Angaben zur betroffenen
+Person
+
+– Initialen des VorDiagnose und Manifestation
+und Nachnamens,
+veranlasste Labordiagnostik
+Wohnort
+Verlauf
+– Geburtsdatum,
+Exposition
+Geschlecht, StaatsZugehörigkeit zu einer
+angehörigkeit
+Personengruppe mit erhöhtem
+– berufliche Tätigkeit
+Infektionsrisiko
+– Risikoverhalten oder Risikofaktoren
+– Massnahmen
+
+Meldung
+zusätzlich
+direkt an das
+BAG
+
+Bemerkungen
+
+Nein
+
+* Nicht melden: positive
+Befunde derselben Spezies bei derselben Patientin bzw. bei demselben Patienten nach
+erfolgter Erstmeldung
+(Verlaufskontrollen)
+
 818.101.126
 
 Krankheitsbekämpfung
@@ -866,16 +849,6 @@ Meldemittel
 
 Angaben zur meldepflichtigen Beobachtung
 
-Angaben zur betroffenen
-Person
-
-Meldung
-zusätzlich
-direkt an das
-BAG
-
-Bemerkungen
-
 9 Creutzfeldt- Klinischer Verdacht auf
 Jakobeine Form von CreutzfeldtKrankheit
 Jakob-Krankheit (CJK)*
@@ -888,18 +861,55 @@ Jakob-Krankheit (CJK)*
 –
 –
 
+10 DengueFieber
+
+24 Stunden –
+–
+–
+–
+
+11
+
+12
+
+Positiver laboranalytischer
+Befund
+
+Siehe Fussnote zu Ziff. 3.
+
+Angaben zur betroffenen
+Person
+
+Diagnose und Manifestation
+– Vorname, Name,
+veranlasste Labordiagnostik
+Adresse und TeleVerlauf
+fonnummer
+Exposition
+– Geburtsdatum,
+Zugehörigkeit zu einer
+Geschlecht, StaatsPersonengruppe mit erhöhtem
+angehörigkeit
+Infektionsrisiko
+– Risikoverhalten oder Risikofaktoren
+– Massnahmen
+
 Diagnose und Manifestation
 veranlasste Labordiagnostik
 Verlauf
 Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-– Massnahmen
 
 – Vorname, Name,
-Adresse und Telefonnummer
+Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 – Geburtsdatum,
 Geschlecht, Staatsangehörigkeit
+
+Meldung
+zusätzlich
+direkt an das
+BAG
+
+Bemerkungen
 
 Nein
 
@@ -915,35 +925,7 @@ Bei Verdacht auf vCJK
 sind Proben oder Leichen an das vom BAG
 bezeichnete Referenzzentrum zu senden.
 
-10 DengueFieber
-
-24 Stunden
-
-–
-–
-–
-–
-
-– Vorname, Name,
-Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-
 Nein
-
-11
-
-12
-
-Positiver laboranalytischer
-Befund
-
-Siehe Fussnote zu Ziff. 3.
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
 
 818.101.126
 
@@ -974,8 +956,8 @@ direkt an das
 BAG
 
 Klinischer Verdacht und
-24 StunVeranlassung einer erreger- den
-spezifischen Labordiagnostik oder positiver laboranalytischer Befund
+24 Stunden
+Veranlassung einer erregerspezifischen Labordiagnostik oder positiver laboranalytischer Befund
 
 –
 –
@@ -1001,7 +983,8 @@ Geschlecht, Staatsangehörigkeit
 Nein
 
 Klinischer Verdacht und
-Rücksprache mit Fachärztin
+2 Stunden,
+Rücksprache mit Fachärztin telefonisch
 oder Facharzt für Infektiologie und
 Veranlassung einer erregerspezifischen Labordiagnostik*
 
@@ -1017,9 +1000,6 @@ Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 Geschlecht, Staatsangehörigkeit
 
 Ja
-
-2 Stunden,
-telefonisch
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -1072,25 +1052,33 @@ VTEC)
 Positiver laboranalytischer
 Befund
 
-24 Stunden
-
+24 Stunden –
 –
 –
 –
 –
-–
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Risikoverhalten oder Risikofaktoren
 
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 – Geburtsdatum,
 Geschlecht, Staatsangehörigkeit
 – berufliche Tätigkeit
+
+Nein
+
+Diagnose und Manifestation
+– Initialen des Vorveranlasste Labordiagnostik
+und Nachnamens,
+Verlauf
+Wohnort
+Exposition
+– Geburtsdatum,
+Impfstatus
+Geschlecht, StaatsZugehörigkeit zu einer
+angehörigkeit,
+Personengruppe mit erhöhtem – berufliche Tätigkeit
+Infektionsrisiko
+– Risikoverhalten oder Risikofaktoren
 
 Nein
 
@@ -1101,45 +1089,13 @@ MeningoEnzephalitis
 
 1 Woche
 
-–
-–
-–
-–
-–
-–
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Impfstatus
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-
-– Initialen des Vorund Nachnamens,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit,
-– berufliche Tätigkeit
-
-Nein
-
 15 Gelbfieber
 
-24 Stunden
-
+24 Stunden –
 –
 –
 –
 –
-–
-
-– Vorname, Name,
-Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-
-Ja
 
 14
 
@@ -1152,7 +1108,27 @@ Diagnose und Manifestation
 veranlasste Labordiagnostik
 Verlauf
 Exposition
+Risikoverhalten oder Risikofaktoren
+
+–
+–
+–
+–
+–
+–
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Verlauf
+Exposition
 Impfstatus
+
+– Vorname, Name,
+Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
+– Geburtsdatum,
+Geschlecht, Staatsangehörigkeit
+
+Ja
 
 Bemerkungen
 
@@ -1280,46 +1256,17 @@ Meldefrist,
 spezifisches
 Meldemittel
 
-Angaben zur meldepflichtigen Beobachtung
-
-Angaben zur betroffenen
-Person
-
-Meldung
-zusätzlich
-direkt an das
-BAG
-
 19 Hepatitis A
 
 Positiver laboranalytischer
 Befund
 
-24 Stunden
-
+24 Stunden –
 –
 –
 –
 –
 –
-–
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Impfstatus
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-– Massnahmen
-
-– Vorname, Name,
-Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-– berufliche Tätigkeit
-
-Nein
 
 20 Hepatitis B
 
@@ -1332,12 +1279,55 @@ melden*
 
 1 Woche
 
+16
+
+Angaben zur meldepflichtigen Beobachtung
+
+Angaben zur betroffenen
+Person
+
+Meldung
+zusätzlich
+direkt an das
+BAG
+
+Diagnose und Manifestation
+– Vorname, Name,
+veranlasste Labordiagnostik
+Adresse und TeleVerlauf
+fonnummer; gegeExposition
+benenfalls AufentImpfstatus
+haltsort
+Zugehörigkeit zu einer
+– Geburtsdatum,
+Personengruppe mit erhöhtem
+Geschlecht, StaatsInfektionsrisiko
+angehörigkeit
+– Risikoverhalten oder Risiko- – berufliche Tätigkeit
+faktoren
+– Massnahmen
+
+Nein
+
 –
 –
 –
 –
 –
 –
+
+Nein
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Verlauf
+Exposition
+Impfstatus
+Zugehörigkeit zu einer
+Personengruppe mit erhöhtem
+Infektionsrisiko
+– Risikoverhalten oder Risikofaktoren
+– Massnahmen
 
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
@@ -1345,19 +1335,6 @@ Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 Geschlecht, Staatsangehörigkeit
 – berufliche Tätigkeit
 – Herkunftsland
-
-Nein
-
-16
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Impfstatus
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-– Massnahmen
 
 Bemerkungen
 
@@ -1406,15 +1383,6 @@ melden*
 –
 –
 
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Impfstatus
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-– Massnahmen
-
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 – Geburtsdatum,
@@ -1427,12 +1395,7 @@ Nein
 * falls noch keine Meldung zum klinischen
 Befund vorliegt.
 
-21a Hepatitis E Positiver laboranalytischer
-Befund*
-
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
@@ -1448,7 +1411,21 @@ Nein
 
 * bei einer PCR-Analyse
 
+21a Hepatitis E Positiver laboranalytischer
+Befund*
+
 17
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Verlauf
+Exposition
+Impfstatus
+Zugehörigkeit zu einer
+Personengruppe mit erhöhtem
+Infektionsrisiko
+– Risikoverhalten oder Risikofaktoren
+– Massnahmen
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -1471,16 +1448,6 @@ Meldemittel
 
 Angaben zur meldepflichtigen Beobachtung
 
-Angaben zur betroffenen
-Person
-
-Meldung
-zusätzlich
-direkt an das
-BAG
-
-Bemerkungen
-
 22 HIVInfektion
 
 Bestätigter positiver laboranalytischer Befund*
@@ -1493,19 +1460,39 @@ Bestätigter positiver laboranalytischer Befund*
 –
 –
 
+23 Influenza A
+HxNy
+(neuer Subtyp)
+
+Klinischer Verdacht* und
+2 Stunden,
+Rücksprache mit Fachärztin telefonisch
+oder Facharzt für Infektiologie und
+Veranlassung einer erregerspezifischen Labordiagnostik**
+
+18
+
+Meldung
+zusätzlich
+direkt an das
+BAG
+
+Bemerkungen
+
 Diagnose und Manifestation
+– Vornamenscode,
 veranlasste Labordiagnostik
+Wohnort
 Verlauf
+– Geburtsdatum,
 Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
+Geschlecht, StaatsZugehörigkeit zu einer
+angehörigkeit
+Personengruppe mit erhöhtem
+Infektionsrisiko
 – Risikoverhalten oder Risikofaktoren
 – Massnahmen
 – laboranalytischer Befund*
-
-– Vornamenscode,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
 
 Nein
 
@@ -1515,28 +1502,10 @@ BAG (Laborbefund mit
 Viruslast und Resistenz), dazu Anzahl
 CD4-T-Zellen
 
-23 Influenza A
-HxNy
-(neuer Subtyp)
-
-Klinischer Verdacht* und
-Rücksprache mit Fachärztin
-oder Facharzt für Infektiologie und
-Veranlassung einer erregerspezifischen Labordiagnostik**
-
-2 Stunden,
-telefonisch
-
 –
 –
 –
 –
-
-– Vorname, Name,
-Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-– berufliche Tätigkeit
 
 Ja
 
@@ -1549,12 +1518,19 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-18
-
 Diagnose und Manifestation
 veranlasste Labordiagnostik
 Exposition
 Massnahmen
+
+Angaben zur betroffenen
+Person
+
+– Vorname, Name,
+Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
+– Geburtsdatum,
+Geschlecht, Staatsangehörigkeit
+– berufliche Tätigkeit
 
 818.101.126
 
@@ -1563,6 +1539,12 @@ Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
 Beobachtung
 
 Meldekriterien
+
+24 KrimKongoFieber
+
+25 LassaFieber
+
+19
 
 Meldefrist,
 spezifisches
@@ -1580,15 +1562,11 @@ BAG
 
 Bemerkungen
 
-24 KrimKongoFieber
-
+2 Stunden,
 Klinischer Verdacht und
-Rücksprache mit Fachärztin
+Rücksprache mit Fachärztin telefonisch
 oder Facharzt für Infektiologie und
 Veranlassung einer erregerspezifischen Labordiagnostik*
-
-2 Stunden,
-telefonisch
 
 –
 –
@@ -1618,15 +1596,11 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-25 LassaFieber
-
 Klinischer Verdacht und
-Rücksprache mit Fachärztin
+2 Stunden,
+Rücksprache mit Fachärztin telefonisch
 oder Facharzt für Infektiologie und
 Veranlassung einer erregerspezifischen Labordiagnostik*
-
-2 Stunden,
-telefonisch
 
 –
 –
@@ -1655,8 +1629,6 @@ einzuhalten.
 unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
-
-19
 
 818.101.126
 
@@ -1692,13 +1664,6 @@ Befund
 –
 –
 
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Risikoverhalten oder Risikofaktoren
-– laboranalytischer Befund*
-
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 – Geburtsdatum,
@@ -1714,25 +1679,23 @@ durchgeführt wurde.
 Positiver laboranalytischer
 Befund
 
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
 –
 
 Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-
 – Vorname, Name,
-Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
+veranlasste Labordiagnostik
+Adresse und TeleVerlauf
+fonnummer; gegeExposition
+benenfalls AufentZugehörigkeit zu einer
+haltsort
+Personengruppe mit erhöhtem – Geburtsdatum,
+Infektionsrisiko
+Geschlecht, Staats– Risikoverhalten oder Risikoangehörigkeit
+faktoren
 
 Nein
 
@@ -1749,13 +1712,6 @@ Befund
 –
 –
 
-– Initialen des Vor–
-und Nachnamens,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-– Herkunftsland
-
 Nein
 
 20
@@ -1766,7 +1722,22 @@ Diagnose und Manifestation
 veranlasste Labordiagnostik
 Verlauf
 Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
+Risikoverhalten oder Risikofaktoren
+– laboranalytischer Befund*
+
+Diagnose und Manifestation
+– Initialen des Vor–
+veranlasste Labordiagnostik
+und Nachnamens,
+Verlauf
+Wohnort
+Exposition
+– Geburtsdatum,
+Zugehörigkeit zu einer
+Geschlecht, StaatsPersonengruppe mit erhöhtem
+angehörigkeit
+Infektionsrisiko
+– Herkunftsland
 – laboranalytischer Befund*
 
 * falls Test im Praxislabor
@@ -1779,6 +1750,25 @@ Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
 Beobachtung
 
 Meldekriterien
+
+29 MarburgFieber
+
+2 Stunden,
+Klinischer Verdacht und
+Rücksprache mit Fachärztin telefonisch
+oder Facharzt für Infektiologie und
+Veranlassung einer erregerspezifischen Labordiagnostik*
+
+30 Masern
+
+Klinischer Verdacht aufgrund Trias*:
+1. Fieber,
+2. makulopapulöses
+Exanthem,
+3. Husten, Rhinitis oder
+Konjunktivitis
+
+21
 
 Meldefrist,
 spezifisches
@@ -1795,16 +1785,6 @@ direkt an das
 BAG
 
 Bemerkungen
-
-29 MarburgFieber
-
-Klinischer Verdacht und
-Rücksprache mit Fachärztin
-oder Facharzt für Infektiologie und
-Veranlassung einer erregerspezifischen Labordiagnostik*
-
-2 Stunden,
-telefonisch
 
 –
 –
@@ -1834,18 +1814,7 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-30 Masern
-
-Klinischer Verdacht aufgrund Trias*:
-1. Fieber,
-2. makulopapulöses
-Exanthem,
-3. Husten, Rhinitis oder
-Konjunktivitis
-
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
@@ -1876,8 +1845,6 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-21
-
 818.101.126
 
 Krankheitsbekämpfung
@@ -1901,8 +1868,8 @@ BAG
 Bemerkungen
 
 Klinischer Verdacht und
-24 StunVeranlassung einer erreger- den
-spezifischen Labordiagnostik* **
+24 Stunden
+Veranlassung einer erregerspezifischen Labordiagnostik* **
 
 –
 –
@@ -1935,8 +1902,8 @@ bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytisch
 Befundes.
 
 32 MERSKlinischer Verdacht* und
-24 StunCoronavirus Veranlassung einer erreger- den
-spezifischen Labordiagnostik und
+24 Stunden
+Coronavirus Veranlassung einer erregerspezifischen Labordiagnostik und
 Epidemiologischer Zusammenhang**
 
 –
@@ -1985,6 +1952,50 @@ Meldefrist,
 spezifisches
 Meldemittel
 
+32a Neuartiges Coronavirus
+(2019-nCoV)
+
+Klinischer Verdacht* und
+Veranlassung einer
+erregerspezifischen
+Labordiagnostik und
+Epidemiologischer
+Zusammenhang**
+
+2 Stunden, – Diagnose und Manifestation
+telefonisch – veranlasste Labordiagnostik
+– Exposition
+– Massnahmen
+
+33 Pest
+
+Klinischer Verdacht und
+2 Stunden,
+Rücksprache mit Fachärztin telefonisch
+oder Facharzt für Infektiologie und
+Veranlassung einer erregerspezifischen Labordiagnostik*
+
+–
+–
+–
+–
+
+34 PneumokokkenErkrankung,
+invasive
+
+Positiver laboranalytischer
+Befund*
+
+–
+–
+–
+–
+–
+
+23
+
+1 Woche
+
 Angaben zur meldepflichtigen Beobachtung
 
 Angaben zur betroffenen
@@ -1997,20 +2008,26 @@ BAG
 
 Bemerkungen
 
-33 Pest
+– Vorname, Name,
+Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
+– Geburtsdatum,
+Geschlecht,
+Staatsangehörigkeit
+– berufliche Tätigkeit
 
-Klinischer Verdacht und
-Rücksprache mit Fachärztin
-oder Facharzt für Infektiologie und
-Veranlassung einer erregerspezifischen Labordiagnostik*
+Ja
 
-2 Stunden,
-telefonisch
-
-–
-–
-–
-–
+Proben sind an das vom
+BAG bezeichnete Referenzzentrum zu senden.
+* oder bei fehlender,
+unspezifischer Klinik
+bzw. einem Zufallsbefund: spätestens bei
+Vorliegen des positiven
+laboranalytischen
+Befundes.
+** Kriterien werden
+in Abhängigkeit der
+Epidemie definiert.
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -2031,19 +2048,6 @@ BAG bezeichnete Referenzzentrum zu senden.
 unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
-
-34 PneumokokkenErkrankung, invasive
-
-Positiver laboranalytischer
-Befund*
-
-1 Woche
-
-–
-–
-–
-–
-–
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -2062,15 +2066,43 @@ Nein
 sterilem Material wie
 Blut, Liquor, Gelenkflüssigkeit; kein Urin.
 
+818.101.126
+
+Krankheitsbekämpfung
+
+Beobachtung
+
+Meldekriterien
+
 35 Pocken
 
+2 Stunden,
 Klinischer Verdacht und
-Rücksprache mit Fachärztin
+Rücksprache mit Fachärztin telefonisch
 oder Facharzt für Infektiologie und
 Veranlassung einer erregerspezifischen Labordiagnostik*
 
-2 Stunden,
-telefonisch
+36 Poliomyelitis
+
+37 Röteln
+
+24
+
+Meldefrist,
+spezifisches
+Meldemittel
+
+Angaben zur meldepflichtigen Beobachtung
+
+Angaben zur betroffenen
+Person
+
+Meldung
+zusätzlich
+direkt an das
+BAG
+
+Bemerkungen
 
 –
 –
@@ -2099,39 +2131,9 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-23
-
-818.101.126
-
-Krankheitsbekämpfung
-
-Beobachtung
-
-Meldekriterien
-
-Meldefrist,
-spezifisches
-Meldemittel
-
-Angaben zur meldepflichtigen Beobachtung
-
-Angaben zur betroffenen
-Person
-
-Meldung
-zusätzlich
-direkt an das
-BAG
-
-Bemerkungen
-
-36 Poliomyelitis
-
 Klinischer Verdacht*
 
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
@@ -2159,14 +2161,10 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-37 Röteln
-
 Positiver laboranalytischer
 Befund
 
-24 Stunden
-
-–
+24 Stunden –
 –
 –
 –
@@ -2193,8 +2191,6 @@ ein vom BAG bezeichnetes
 Referenzzentrum gesendet
 werden.
 
-24
-
 818.101.126
 
 Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
@@ -2203,9 +2199,7 @@ Beobachtung
 
 Meldekriterien
 
-Meldefrist,
-spezifisches
-Meldemittel
+38 SARS
 
 Angaben zur meldepflichtigen Beobachtung
 
@@ -2219,26 +2213,17 @@ BAG
 
 Bemerkungen
 
-38 SARS
-
 Klinischer Verdacht und
-Rücksprache mit Fachärztin
+2 Stunden,
+Rücksprache mit Fachärztin telefonisch
 oder Facharzt für Infektiologie und
 Veranlassung einer erregerspezifischen Labordiagnostik, und
 Epidemiologischer Zusammenhang* **
 
-2 Stunden,
-telefonisch
-
 –
 –
 –
 –
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Exposition
-Massnahmen
 
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
@@ -2277,17 +2262,18 @@ Behandlung der Syphilis
 –
 
 Diagnose und Manifestation
-veranlasste Labordiagnostik
+– Initialen des Vorveranlasste Labordiagnostik
+und Nachnamens,
 Verlauf
+Wohnort
 Exposition
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
+– Geburtsdatum,
+Zugehörigkeit zu einer
+Geschlecht, StaatsPersonengruppe mit erhöhtem
+angehörigkeit
+Infektionsrisiko
 – Risikoverhalten oder Risikofaktoren
 – Massnahmen
-
-– Initialen des Vorund Nachnamens,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
 
 Nein
 
@@ -2305,19 +2291,28 @@ Klinische Diagnose
 –
 –
 
-– Initialen des Vorund Nachnamens,
-Wohnort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-
 Nein
 
 25
+
+Meldefrist,
+spezifisches
+Meldemittel
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Exposition
+Massnahmen
 
 Diagnose und Manifestation
 Verlauf
 Exposition
 Impfstatus
+
+– Initialen des Vorund Nachnamens,
+Wohnort
+– Geburtsdatum,
+Geschlecht, Staatsangehörigkeit
 
 818.101.126
 
@@ -2351,12 +2346,6 @@ Befund
 –
 –
 
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Risikoverhalten oder Risikofaktoren
-
 – Initialen des Vorund Nachnamens,
 Wohnort
 – Geburtsdatum,
@@ -2367,35 +2356,40 @@ Nein
 
 42 Tollwut
 
-24 Stunden
-
+24 Stunden –
 –
 –
 –
 –
 –
-–
-
-Diagnose und Manifestation
-veranlasste Labordiagnostik
-Verlauf
-Exposition
-Impfstatus
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
-– Risikoverhalten oder Risikofaktoren
-
-– Vorname, Name,
-Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
-– Geburtsdatum,
-Geschlecht, Staatsangehörigkeit
-
-Ja
 
 26
 
 Meldekriterien
 
 Klinischer Verdacht*
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Verlauf
+Exposition
+Risikoverhalten oder Risikofaktoren
+
+Diagnose und Manifestation
+– Vorname, Name,
+veranlasste Labordiagnostik
+Adresse und TeleVerlauf
+fonnummer; gegeExposition
+benenfalls AufentImpfstatus
+haltsort
+Zugehörigkeit zu einer
+– Geburtsdatum,
+Personengruppe mit erhöhtem
+Geschlecht, StaatsInfektionsrisiko
+angehörigkeit
+– Risikoverhalten oder Risikofaktoren
+
+Ja
 
 Bemerkungen
 
@@ -2490,20 +2484,6 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-45 Typhus
-Positiver laboranalytischer
-abdominalis Befund
-/ Paratyphus
-
-24 Stunden
-
-–
-–
-–
-–
-–
-–
-
 – Vorname, Name,
 Adresse und Telefonnummer
 – Geburtsdatum,
@@ -2512,7 +2492,19 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
+45 Typhus
+Positiver laboranalytischer
+abdominalis Befund
+/ Paratyphus
+
 27
+
+24 Stunden –
+–
+–
+–
+–
+–
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -2567,17 +2559,6 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-47 Zika-Fieber Positiver laboranalytischer
-Befund
-
-24 Stunden
-
-–
-–
-–
-–
-–
-
 Diagnose und Manifestation
 veranlasste Labordiagnostik
 Verlauf
@@ -2593,7 +2574,16 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
+47 Zika-Fieber Positiver laboranalytischer
+Befund
+
 28
+
+24 Stunden –
+–
+–
+–
+–
 
 Bemerkungen
 
@@ -2829,8 +2819,8 @@ laboranalytischer Befund
 Bemerkungen
 
 Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
-10. Nov. 2017 (AS 2017 6671), vom 15. Nov. 2018 (AS 2018 5073) und Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2020, in Kraft seit 1. Jan. 2019
-(AS 2019 3583).
+10. Nov. 2017 (AS 2017 6671), vom 15. Nov. 2018 (AS 2018 5073), Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2020 (AS 2019 3583) und Ziff. I der V des EDI
+vom 29. Jan. 2020, in Kraft seit 1. Febr. 2020 (AS 2020 359).
 
 818.101.126
 
@@ -2899,14 +2889,13 @@ Positiver Befund
 24 Stunden
 
 – Resultat mit
+– Initialen des Vor- und
 Interpretation:
+Nachnamens, Wohnort
 Spezies
+– Geburtsdatum, Geschlecht
 – Untersuchung:
 Material, Methode
-
-– Initialen des Vor- und
-Nachnamens, Wohnort
-– Geburtsdatum, Geschlecht
 
 Isolate sind nach
 Aufforderung
@@ -2918,13 +2907,12 @@ Negativer Befund*
 1 Woche
 
 – Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
 – Initialen des Vor- und
+Interpretation
 Nachnamens, Wohnort
+– Untersuchung:
 – Geburtsdatum, Geschlecht
+Material, Methode
 
 32
 
@@ -2988,14 +2976,12 @@ Positiver Befund
 24 Stunden
 
 – Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
 – Vorname, Name und
+Interpretation
 Adresse; gegebenenfalls
+– Untersuchung:
 Aufenthaltsort
-– Geburtsdatum, Geschlecht
+Material, Methode – Geburtsdatum, Geschlecht
 
 Proben sind nach
 Aufforderung
@@ -3117,14 +3103,13 @@ Positiver Befund*
 1 Woche
 
 – Resultat mit
+– Initialen des Vor- und
 Interpretation:
-Nachweis IgMPhase II und IgGPhase II
+Nachnamens, Wohnort
+Nachweis IgM– Geburtsdatum, Geschlecht
+Phase II und IgGPhase II
 – Untersuchung:
 Material, Methode
-
-– Initialen des Vor- und
-Nachnamens, Wohnort
-– Geburtsdatum, Geschlecht
 
 Proben sind nach
 * Zu melden sind
@@ -3139,19 +3124,32 @@ Negativer Befund**
 1 Woche
 
 – Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
 – Initialen des Vor- und
+Interpretation
 Nachnamens, Wohnort
+– Untersuchung:
 – Geburtsdatum, Geschlecht
+Material, Methode
 
 ** Nur auf Anfrage des BAG im
 Hinblick auf
 epidemiologische Abklärungen.
 
+Positiver Befund
+
+24 Stunden
+
+– Resultat mit
+– Vorname, Name und
+Interpretation
+Adresse; gegebenenfalls
+– Untersuchung:
+Aufenthaltsort
+Material, Methode – Geburtsdatum, Geschlecht
+
 11 Coxiella burnetii
+
+12 Dengue-Virus
 
 34
 
@@ -3164,6 +3162,11 @@ Bemerkungen
 Abklärungen
 zum Immunstatus.
 
+Proben sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
+
 818.101.126
 
 Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
@@ -3173,34 +3176,6 @@ Beobachtung
 Meldekriterien
 
 Meldefrist
-
-Angaben zum laboranalytischen Befund
-
-Angaben zur betroffenen Person
-
-Weiterleitung von
-Proben
-
-12 Dengue-Virus
-
-Positiver Befund
-
-24 Stunden
-
-– Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Proben sind nach
-Aufforderung
-durch das BAG an
-das Referenzzentrum weiterzuleiten.
 
 13 Ebola-Virus
 
@@ -3217,11 +3192,6 @@ Interpretation
 – Untersuchung:
 Material, Methode
 
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
 Negativer Befund*
 
 14 Escherichia coli,
@@ -3230,9 +3200,21 @@ enterohämorrhagische
 (EHEC, VTEC oder
 STEC)
 
-Negativer Befund*
+15 Francisella tularensis
 
 35
+
+Angaben zum laboranalytischen Befund
+
+Angaben zur betroffenen Person
+
+Weiterleitung von
+Proben
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
 
 * Proben sind
 ausschliesslich
@@ -3250,11 +3232,13 @@ Aufenthaltsort
 – Vorname, Name und
 Interpretation:
 Adresse; gegebenenfalls
-Aufenthaltsort
 Serotyp, Toxintyp
-– Geburtsdatum, Geschlecht
+Aufenthaltsort
 – Untersuchung:
+– Geburtsdatum, Geschlecht
 Material, Methode
+
+Negativer Befund*
 
 1 Woche
 
@@ -3268,6 +3252,19 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
+Positiver Befund
+
+1 Woche
+
+– Resultat mit
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Initialen des Vor- und
+Nachnamens, Wohnort
+– Geburtsdatum, Geschlecht
+
 Bemerkungen
 
 Ausgewählte
@@ -3278,6 +3275,10 @@ das Referenzzentrum weiterzuleiten.
 * Nur auf Anfrage des BAG im
 Hinblick auf
 epidemiologische Abklärungen.
+Proben sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 818.101.126
 
@@ -3295,26 +3296,6 @@ Angaben zur betroffenen Person
 
 Weiterleitung von
 Proben
-
-15 Francisella tularensis
-
-Positiver Befund
-
-1 Woche
-
-– Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Initialen des Vor- und
-Nachnamens, Wohnort
-– Geburtsdatum, Geschlecht
-
-Proben sind nach
-Aufforderung
-durch das BAG an
-das Referenzzentrum weiterzuleiten.
 
 16 Gelbfieber-Virus
 
@@ -3379,17 +3360,37 @@ Typ, falls bekannt – Geburtsdatum, Geschlecht
 – Untersuchung:
 Material, Methode
 
+* nur von normalerweise sterilem Material
+wie Blut, Liquor, Gelenkflüssigkeit; kein
+Urin.
+
+19 Hepatitis-A-Virus
+
+Positiver Befund*
+
+24 Stunden
+
+– Resultat mit
+Interpretation
+– Untersuchung:
+Material, Methode
+
+* Nicht melden:
+Abklärungen
+zum Immunstatus.
+
 36
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
 
 Bemerkungen
 
 * Nur auf Anfrage des BAG im
 Hinblick auf
 epidemiologische Abklärungen.
-
-* nur von normalerweise sterilem Material
-wie Blut, Liquor, Gelenkflüssigkeit; kein
-Urin.
 
 818.101.126
 
@@ -3404,26 +3405,6 @@ Meldefrist
 Angaben zum laboranalytischen Befund
 
 Angaben zur betroffenen Person
-
-19 Hepatitis-A-Virus
-
-Positiver Befund*
-
-24 Stunden
-
-– Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-* Nicht melden:
-Abklärungen
-zum Immunstatus.
 
 Negativer Befund**
 
@@ -3496,10 +3477,26 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
+Negativer Befund**
+
+1 Woche
+
+– Resultat mit
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
 37
 
 Weiterleitung von
 Proben
+
+Bemerkungen
 
 Proben sind nach
 Aufforderung
@@ -3507,8 +3504,9 @@ durch das BAG an
 das vom BAG
 bezeichnete Referenzzentrum
 weiterzuleiten.
-
-Bemerkungen
+** Nur auf Anfrage des BAG im
+Hinblick auf
+epidemiologische Abklärungen.
 
 818.101.126
 
@@ -3524,23 +3522,8 @@ Angaben zum laboranalytischen Befund
 
 Angaben zur betroffenen Person
 
-Negativer Befund**
-
-1 Woche
-
-– Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-** Nur auf Anfrage des BAG im
-Hinblick auf
-epidemiologische Abklärungen.
+Weiterleitung von
+Proben
 
 22 HI-Virus
 
@@ -3587,6 +3570,10 @@ Nachnamens, Wohnort
 Nachweis durch
 AntigenSchnelltest.
 
+24 Influenza-A-Virus des Positiver Befund
+Typs HxNy (neuer
+Subtyp mit pandemischem Potenzial)
+
 2 Stunden, – Resultat mit
 telefonisch
 Interpretation
@@ -3597,33 +3584,6 @@ Material, Methode
 Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
-
-24 Influenza-A-Virus des Positiver Befund
-Typs HxNy (neuer
-Subtyp mit pandemischem Potenzial)
-
-38
-
-Weiterleitung von
-Proben
-
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
-weiterzuleiten.
-
-Bemerkungen
-
-818.101.126
-
-Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
-
-Beobachtung
-
-25 Krim-Kongo-Virus
-
-Meldekriterien
-
-Meldefrist
 
 Negativer Befund
 
@@ -3645,6 +3605,49 @@ telefonisch
 Interpretation
 – Untersuchung:
 Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+25 Krim-Kongo-Virus
+
+38
+
+Bemerkungen
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
+
+* Proben sind
+ausschliesslich
+durch das vom
+BAG bezeichnete Referenz-
+
+818.101.126
+
+Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
+
+Beobachtung
+
+26 Lassa-Virus
+
+27 Legionella spp.
+
+39
+
+Meldekriterien
+
+Meldefrist
+
+Angaben zum laboranalytischen Befund
+
+Angaben zur betroffenen Person
+
+Negativer Befund*
+
 2 Stunden, – Resultat mit
 telefonisch
 Interpretation
@@ -3656,20 +3659,7 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-Negativer Befund*
-
-26 Lassa-Virus
-
-39
-
-Angaben zum laboranalytischen Befund
-
-Angaben zur betroffenen Person
-
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
+zentrum zu analysieren.
 
 Positiver Befund*
 
@@ -3697,20 +3687,48 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
+* Proben sind
+ausschliesslich
+durch das vom
+BAG bezeichnete Referenzzentrum zu analysieren.
+
+Positiver Befund
+
+1 Woche
+
+– Resultat mit
+– Vorname, Name und AdresInterpretation:
+se; gegebenenfalls AufentTyp, falls bekannt
+haltsort
+– Geburtsdatum, Geschlecht
+– Untersuchung:
+Material, Methode
+
+Negativer Befund*
+
+1 Woche
+
+– Resultat mit
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
 Weiterleitung von
 Proben
 
 Bemerkungen
 
-* Proben sind
-ausschliesslich
-durch das vom
-BAG bezeichnete Referenzzentrum zu analysieren.
-
-* Proben sind
-ausschliesslich
-durch das vom
-BAG bezeichnete Referenzzentrum zu analysieren.
+Isolate sind an
+das vom BAG
+bezeichnete
+Referenzzentrum
+weiterzuleiten.
+* Nur auf Anfrage des BAG im
+Hinblick auf
+epidemiologische Abklärungen.
 
 818.101.126
 
@@ -3723,29 +3741,6 @@ Meldekriterien
 Meldefrist
 
 Angaben zum laboranalytischen Befund
-
-27 Legionella spp.
-
-Positiver Befund
-
-1 Woche
-
-– Resultat mit
-– Vorname, Name und AdresInterpretation:
-se; gegebenenfalls AufentTyp, falls bekannt
-haltsort
-– Untersuchung:
-– Geburtsdatum, Geschlecht
-Material, Methode
-
-Negativer Befund*
-
-1 Woche
-
-– Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
 
 24 Stunden
 
@@ -3768,15 +3763,11 @@ Material, Methode
 
 Positiver Befund*
 
-2 Stunden, – Resultat mit
-telefonisch
-Interpretation
-– Untersuchung:
-Material, Methode
-
 28 Listeria monocytogene Positiver Befund
 
 29 Marburg-Virus
+
+30 Masernvirus
 
 40
 
@@ -3799,51 +3790,17 @@ weiterzuleiten.
 * Nur auf Anfrage des BAG im
 Hinblick auf
 epidemiologische Abklärungen.
-Isolate sind an
-das vom BAG
-bezeichnete
-Referenzzentrum
-weiterzuleiten.
 
-– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-* Nur auf Anfrage des BAG im
-Hinblick auf
-epidemiologische Abklärungen.
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
 
 – Vorname, Name und
 Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
-
-* Proben sind
-ausschliesslich
-durch das vom
-BAG bezeichnete Referenz-
-
-818.101.126
-
-Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
-
-Beobachtung
-
-30 Masernvirus
-
-31 MERS-Coronavirus
-
-41
-
-Meldekriterien
-
-Meldefrist
-
-Angaben zum laboranalytischen Befund
-
-Angaben zur betroffenen Person
-
-Weiterleitung von
-Proben
 
 Negativer Befund*
 
@@ -3858,19 +3815,59 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
+* Proben sind
+ausschliesslich
+durch das vom
+BAG bezeichnete Referenzzentrum zu analysieren.
+
 Positiver Befund*
 
 24 Stunden
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
 
 – Resultat mit
 Interpretation
 – Untersuchung:
 Material, Methode
 
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
+Proben mit PCRpositivem Befund
+sind an das vom
+BAG bezeichnete
+Referenzzentrum
+weiterzuleiten.
+
+* Nicht melden:
+Abklärungen
+zum Immunstatus.
+
+818.101.126
+
+Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
+
+Beobachtung
+
+31 MERS-Coronavirus
+
+31a Neuartiges
+Coronavirus
+(2019-nCoV)
+
+41
+
+Meldekriterien
+
+Meldefrist
+
+Angaben zum laboranalytischen Befund
+
+Angaben zur betroffenen Person
+
+Weiterleitung von
+Proben
 
 Negativer Befundbei
 PCR-Analyse
@@ -3921,19 +3918,47 @@ Proben sind an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
-Bemerkungen
+Positiver Befund
 
-zentrum zu analysieren.
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
 
-Proben mit PCRpositivem Befund
-sind an das vom
-BAG bezeichnete
-Referenzzentrum
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind
+an das vom BAG
+bezeichnete Referenzzentrum
 weiterzuleiten.
 
-* Nicht melden:
-Abklärungen
-zum Immunstatus.
+Negativer Befund*
+
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind
+an das vom BAG
+bezeichnete Referenzzentrum
+weiterzuleiten.
+
+Bemerkungen
+
+* Kriterien
+werden in Abhängigkeit der
+Epidemie definiert.
 
 818.101.126
 
@@ -3989,7 +4014,8 @@ und Rifampicin
 sind die Resultate
 der erweiterten
 Resistenzprüfung
-ebenfalls zu melden.
+ebenfalls zu
+melden.
 
 33 Neisseria gonorrhoeae
 
