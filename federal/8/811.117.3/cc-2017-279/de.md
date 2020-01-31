@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Verordnung vom 5. April 2017 über das Register der universitären Medizinalberufe (Registerverordnung MedBG)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-279-20180101-de-pdf-a.pdf"
+version: "2020-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20200201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-279-20200201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Register der universitären Medizinalberufe
 (Registerverordnung MedBG)
-vom 5. April 2017 (Stand am 1. Januar 2018)
+vom 5. April 2017 (Stand am 1. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 51 Absatz 5 des Medizinalberufegesetzes vom 23. Juni 20061
@@ -28,6 +28,7 @@ Gegenstand
 1 Diese Verordnung regelt den Betrieb, den Inhalt und die Nutzung des Registers
 
 über die universitären Medizinalberufe (Medizinalberuferegister).
+
 2 Das Medizinalberuferegister enthält Daten zu den Personen der folgenden universi-
 
 tären Medizinalberufe (Medizinalpersonen):
@@ -59,9 +60,8 @@ Verantwortliche Behörde
 2 Es koordiniert seine Tätigkeiten mit den Datenlieferantinnen und -lieferanten des
 
 Medizinalberuferegisters sowie mit den Nutzerinnen und Nutzern der Standardschnittstelle.
-3 Es erteilt die individuellen Bearbeitungs- und Zugriffsrechte für das Medizinal-
 
-beruferegister.
+3 Es erteilt die individuellen Bearbeitungs- und Zugriffsrechte für das Medizinalberuferegister.
 
 AS 2017 2725
 1
@@ -95,14 +95,11 @@ d.
 
 vorhandene Sprachkenntnisse;
 
-e.
-
-Heimatorte und Nationalitäten;
-
+e.2 Nationalitäten;
 f.
 
 Versichertennummer nach Artikel 50e Absatz 1 des Bundesgesetzes vom
-20. Dezember 19462 über die Alters- und Hinterlassenenversicherung;
+20. Dezember 19463 über die Alters- und Hinterlassenenversicherung;
 
 g.
 
@@ -130,7 +127,7 @@ Diplome nach Artikel 33a Absatz 2 Buchstabe a MedBG mit Ausstellungsdatum, Ort u
 
 l.
 
-Personen-Identifikationsnummer (GLN3).
+Personen-Identifikationsnummer (GLN4).
 
 Art. 4
 
@@ -140,6 +137,7 @@ BAG
 
 2
 3
+4
 
 2
 
@@ -152,19 +150,23 @@ b.
 den Vermerk «gelöscht» nach Artikel 54 Absatz 3 MedBG sowie das Datum
 des Vermerks;
 
-c.
-
-das Todesdatum.
-
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
 SR 831.10
 GLN steht für Global Location Number
 
 Registerverordnung MedBG
 
+c.
+
 811.117.3
 
+das Todesdatum.
+
 2 Es legt die besonders schützenswerten Personendaten nach Artikel 7 Absatz 6 in
+
 einem vom restlichen Medizinalberuferegister getrennten sicheren Bereich ab.
+
 3 Es entfernt und löscht Registereinträge nach den Bestimmungen von Artikel 54
 MedBG.
 
@@ -175,7 +177,7 @@ Weiterbildungsorganisationen
 1 Die
 
 für die Weiterbildung der universitären Medizinalberufe verantwortlichen
-Organisationen (Weiterbildungsorganisationen) tragen die eidgenössischen Weiterbildungstitel nach den Anhängen 1–3a der Verordnung vom 27. Juni 20074 über
+Organisationen (Weiterbildungsorganisationen) tragen die eidgenössischen Weiterbildungstitel nach den Anhängen 1–3a der Verordnung vom 27. Juni 20075 über
 Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären
 Medizinalberufen mit Datum und Ort der Erteilung des Weiterbildungstitels in das
 Medizinalberuferegister ein.
@@ -185,7 +187,7 @@ ist zuständig für die Eintragung:
 a.
 
 der privatrechtlichen Weiterbildungsqualifikationen, die für die Abrechnung
-von Leistungen nach dem Bundesgesetz vom 18. März 19945 über die Krankenversicherung benötigt werden; und
+von Leistungen nach dem Bundesgesetz vom 18. März 19946 über die Krankenversicherung benötigt werden; und
 
 b.
 
@@ -201,30 +203,22 @@ Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) trägt in das
 Medizinalberuferegister ein:
+
+5
+6
+7
+8
+
 a.
 
 die Fähigkeitszeugnisse «leitende amtliche Tierärztin» oder «leitender amtlicher Tierarzt» sowie «amtliche Tierärztin» oder «amtlicher Tierarzt» nach
-Artikel 1 Buchstaben b und c der Verordnung vom 16. November 20116
+Artikel 1 Buchstaben b und c der Verordnung vom 16. November 20117
 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen;
 
 b.
 
 das Fertigkeitszeugnis «fachtechnisch verantwortliche Tierärztin» oder
-«fachtechnisch verantwortlicher Tierarzt» nach Artikel 20 der Tierarzneimittelverordnung vom 18. August 20047.
-
-Art. 7
-
-Kantone
-
-1 Die zuständigen kantonalen Behörden tragen folgende Daten betreffend die pri-
-
-vatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung in das
-Medizinalberuferegister ein:
-
-4
-5
-6
-7
+«fachtechnisch verantwortlicher Tierarzt» nach Artikel 20 der Tierarzneimittelverordnung vom 18. August 20048.
 
 SR 811.112.0
 SR 832.10
@@ -234,9 +228,16 @@ SR 812.212.27
 3
 
 811.117.3
+Art. 7
 
 Medizinalberufe
 
+Kantone
+
+1 Die zuständigen kantonalen Behörden tragen zu den Medizinalpersonen folgende
+
+Daten betreffend die Berufsausübung in eigener fachlicher Verantwortung in das
+Medizinalberuferegister ein:9
 a.
 
 den Kanton, der die Berufsausübungsbewilligung erteilt hat (Bewilligungskanton);
@@ -272,7 +273,7 @@ die Angabe, ob eine Medizinalperson zur Selbstdispensation von Arzneimitteln nac
 h.
 
 die Angabe, ob eine Medizinalperson zur Selbstdispensation nach Artikel 66
-Absatz 2 der Betäubungsmittelkontrollverordnung vom 25. Mai 20118
+Absatz 2 der Betäubungsmittelkontrollverordnung vom 25. Mai 201110
 (BetmKV) berechtigt ist oder nicht;
 
 i.
@@ -296,18 +297,26 @@ und deren Beschreibung mit Datum und allfälliger Befristung der Einschränkunge
 m. die Verweigerung der Bewilligung oder deren Entzug mit Datum des Entscheids.
 2 Sie können zudem folgende Angaben eintragen:
 
-8
-
-4
-
 a.
 
 das Datum einer Befristung der Berufsausübungsbewilligung;
 
-b.
+b.11 die Namen der Praxis oder des Betriebs, Telefonnummern und E-MailAdressen;
+9
+10
+11
 
-die Namen der Praxis oder des Betriebs, Telefonnummern, Faxnummern und
-E-Mail-Adressen;
+4
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+SR 812.121.1
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+
+Registerverordnung MedBG
+
+811.117.3
 
 c.
 
@@ -322,15 +331,7 @@ e.
 
 Bemerkungen zur Selbstdispensation nach Absatz 1 Buchstabe g.
 
-SR 812.121.1
-
-Registerverordnung MedBG
-
-811.117.3
-
-3 Sie können auch die entsprechenden Angaben nach den Absätzen 1 und 2 der nach
-
-kantonalem Recht bewilligungspflichtigen Medizinalpersonen eintragen.
+3 …12
 4 Sie
 
 tragen zu den 90-Tage-Dienstleistungserbringerinnen und -erbringern nach
@@ -352,11 +353,8 @@ d.
 
 die Angaben nach den Absätzen 1 Buchstaben e und g–k sowie 6 Buchstaben c–g.
 
-5 Sie
-
-können zu den 90-Tage-Dienstleistungserbringerinnen und -erbringern das
+5 Sie können zu den 90-Tage-Dienstleistungserbringerinnen und -erbringern das
 Start- und das Enddatum der Dienstleistungen sowie die Daten nach Absatz 2 Buchstaben b, d und e eintragen.
-
 6 Sie melden dem BAG ohne Verzug folgende besonders schützenswerte Personen-
 
 daten:
@@ -381,22 +379,31 @@ e.
 die Erteilung von Bussen mit Grund und Datum des Entscheids sowie die
 Höhe der Busse;
 
-f.
+f.13 befristete Verbote der Berufsausübung in eigener fachlicher Verantwortung
+mit Grund und Datum des Entscheids sowie Beginn und Ende des Verbots;
+g.14 definitive Verbote der Berufsausübung in eigener fachlicher Verantwortung
+mit Grund und Datum des Entscheids;
 
-befristete Verbote der privatwirtschaftlichen Berufsausübung in eigener
-fachlicher Verantwortung mit Grund und Datum von Beginn und Ende;
+12
+13
+14
 
-g.
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020
+(AS 2020 51).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
 
-definitive Verbote der privatwirtschaftlichen Berufsausübung in eigener
-fachlicher Verantwortung mit Grund und Datum;
+5
 
+811.117.3
 h.
 
+Medizinalberufe
+
 die Disziplinarmassnahmen nach Artikel 52 Absatz 1 Buchstabe b MedBG,
-die sie gestützt auf kantonales Recht gegen die dem vorliegenden Gesetz
-unterstehenden Medizinalpersonen anordnen, mit Grund und Datum des
-Entscheids.
+die sie gestützt auf kantonales Recht gegen die dem vorliegenden Gesetz unterstehenden Medizinalpersonen anordnen, mit Grund und Datum des Entscheids.
 
 7 Sie melden dem BAG ohne Verzug das Todesdatum einer Medizinalperson.
 
@@ -407,12 +414,6 @@ Bundesamt für Statistik
 Das Bundesamt für Statistik (BFS) trägt die UID der Einzelunternehmen in das
 Medizinalberuferegister ein.
 
-5
-
-811.117.3
-
-Medizinalberufe
-
 3. Abschnitt: Qualität, Bekanntgabe, Nutzung und Änderung der Daten
 Art. 9
 
@@ -421,6 +422,7 @@ Datenqualität
 1 Die Datenlieferantinnen und -lieferanten stellen sicher, dass die Daten im eigenen
 
 Zuständigkeitsbereich vorschriftsgemäss bearbeitet werden.
+
 2 Sie stellen insbesondere sicher, dass nur richtige und vollständige Daten ins Medi-
 
 zinalberuferegister eingetragen oder der zuständigen Stelle gemeldet werden.
@@ -431,6 +433,7 @@ Bekanntgabe der öffentlich zugänglichen Daten
 1 Die öffentlich zugänglichen Daten sind über das Internet oder auf Anfrage hin
 
 zugänglich.
+
 2 Die Daten, die nur auf Anfrage hin öffentlich zugänglich sind, sind in Anhang 1 als
 
 solche gekennzeichnet.
@@ -460,8 +463,16 @@ die Erfüllung ihrer Aufgaben im Rahmen des MedBG erforderlich sind.
 
 3 Öffentliche und private Stellen erhalten über die Standardschnittstelle nur Zugang
 
-zu Daten, die Medizinalberufe in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag
-und gegen Gebühr gewährt.
+zu Daten, die Medizinalberufe in ihrem Aufgabengebiet betreffen und für die Erfül-
+
+6
+
+Registerverordnung MedBG
+
+811.117.3
+
+lung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag
+gewährt.15
 4 Das BAG veröffentlicht im Internet eine Liste der Stellen nach Absatz 1 Buch-
 
 stabe b, denen der Zugang über die Standardschnittstelle gewährt wurde.
@@ -470,12 +481,9 @@ Art. 12
 Verwendung der Daten zu statistischen Zwecken und
 zu Forschungszwecken
 
-1 Das BAG stellt den folgenden Stellen kostenlos die öffentlich zugänglichen Daten
+1 Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem
 
-aus dem Medizinalberuferegister zur Verfügung:
-
-6
-
+Medizinalberuferegister zur Verfügung:16
 a.
 
 dem BFS: für statistische Zwecke;
@@ -486,10 +494,6 @@ den öffentlichen und privaten Stellen in anonymisierter Form: zu Forschungszwec
 nachgewiesen ist und die Daten für das Forschungsvorhaben erforderlich
 sind.
 
-Registerverordnung MedBG
-
-811.117.3
-
 2 Es stellt dem BFS die Daten jährlich zur Verfügung, den Stellen nach Absatz 1
 
 Buchstabe b hingegen nur auf schriftlichen Antrag.
@@ -499,10 +503,8 @@ Bekanntgabe besonders schützenswerter Personendaten
 an die zuständigen Behörden
 
 1 Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach
-
 Artikel 53 Absatz 2 MedBG muss elektronisch innerhalb des Medizinalberuferegisters gestellt werden.
 2 Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach
-
 Artikel 53 Absatz 2bis MedBG kann in Papierform oder per E-Mail gestellt werden.
 3 Das BAG gibt den zuständigen Behörden die beantragten besonders schützenswer-
 
@@ -519,11 +521,24 @@ nach Artikel 7 Absatz 6 zu ihrer Person beantragen.
 2 Will sie den Antrag elektronisch stellen, so muss sie beim BAG einen Benutzer-
 
 namen und ein Passwort beantragen.
-3 Das BAG gibt der betroffenen Medizinalperson die beantragten besonders schüt-
 
-zenswerten Personendaten nach Artikel 7 Absatz 6 über eine sichere Verbindung
+3 Das BAG gibt der betroffenen Medizinalperson die beantragten besonders schützenswerten Personendaten nach Artikel 7 Absatz 6 über eine sichere Verbindung
 bekannt.
+
+15
+16
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+
+7
+
+811.117.3
 Art. 15
+
+Medizinalberufe
 
 Änderung von Daten
 
@@ -531,6 +546,7 @@ Art. 15
 
 Daten, die sie nach den Artikeln 3–8 in das Medizinalberuferegister eingetragen
 haben.
+
 2 Die
 
 Änderungsanträge von Dritten müssen von den Datenlieferantinnen und
@@ -545,15 +561,10 @@ Berichtigungsantrag durch betroffene Medizinalpersonen
 1 Jede im Medizinalberuferegister eingetragene Medizinalperson kann Antrag auf
 
 Berichtigung der sie betreffenden Daten stellen.
+
 2 Will sie den Antrag elektronisch stellen, so muss sie beim BAG einen Benutzer-
 
 namen und ein Passwort beantragen.
-
-7
-
-811.117.3
-
-Medizinalberufe
 
 4. Abschnitt: Kosten und Gebühren
 Art. 17
@@ -567,6 +578,7 @@ Medizinalberuferegisters sicher.
 3 Die Kosten für die Anbindung und die Anpassungen an die technische Schnittstel-
 
 le, die für den Eintrag der Daten zur Verfügung steht, gehen zulasten der berechtigten Datenlieferantinnen und -lieferanten.
+
 4 Die Kosten für die Anbindung und die Anpassungen an die Standardschnittstelle
 
 nach Artikel 11 gehen zulasten der berechtigten Datenlieferantinnen und -lieferanten
@@ -575,24 +587,39 @@ Art. 18
 
 Gebühren
 
-1 Von
+1 Von den Nutzerinnen und Nutzern der Standardschnittstelle nach Artikel 11 Ab-
 
-den Nutzerinnen und Nutzern der Standardschnittstelle nach Artikel 11
-Absatz 1 Buchstabe b werden je nach Aufwand folgende Gebühren erhoben:
-a.
+satz 1 Buchstabe b werden je nach Aufwand folgende Gebühren erhoben:
 
-eine einmalige Gebühr von maximal 3000 Franken für die Antragsbearbeitung und den Beratungsaufwand für die Programmierung der Standardschnittstelle, das Zertifikat sowie die Schulung der Nutzerinnen und Nutzer;
-
+a.17 eine einmalige Gebühr von maximal 2000 Franken für den Beratungsaufwand, für die Programmierung der Standardschnittstelle, das Zertifikat sowie die Schulung der Nutzerinnen und Nutzer;
 b.
 
+17
+
+8
+
 eine jährliche Gebühr von maximal 5000 Franken für den Support, die Zertifikatserneuerung, die erweiterte Serverkapazität sowie für die Qualitätssicherung der Daten.
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+
+Registerverordnung MedBG
+
+811.117.3
 
 2 Von der Gebührenpflicht befreit sind Nutzerinnen und Nutzer der Standardschnitt-
 
 stelle nach Artikel 11 Absatz 1 Buchstabe a.
+
+2bis Für die Bearbeitung des Antrags und die Erstellung von Verfügungen nach
+Artikel 11 Absatz 3 wird eine Gebühr nach Aufwand erhoben.18
+2ter Wo sich die Gebühr nach Aufwand bemisst, beträgt der Stundenansatz je nach
+
+Funktionsstufe der ausführenden Person 90–200 Franken.19
+
 3 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 20049.
+8. September 200420.
 
 5. Abschnitt: Datensicherheit
 Art. 19
@@ -600,38 +627,33 @@ Alle am Medizinalberuferegister beteiligten Stellen treffen die organisatorische
 technischen Massnahmen, die nach den datenschutzrechtlichen Bestimmungen
 erforderlich sind, damit ihre Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder Entwendung geschützt sind.
 
-9
-
-8
-
-SR 172.041.1
-
-Registerverordnung MedBG
-
-811.117.3
-
 6. Abschnitt: Schlussbestimmungen
 Art. 20
 
 Aufhebung eines anderen Erlasses
 
-Die Registerverordnung MedBG vom 15. Oktober 200810 wird aufgehoben.
-Art. 21
-
-Übergangsbestimmung
-
-Die Pflicht der Kantone, nach Artikel 7 Absatz 1 Buchstabe f einzutragen, ob es sich
-bei der Praxis oder dem Betrieb um ein Einzelunternehmen handelt oder nicht, gilt
-ab dem 1. Januar 2020. Bis zu diesem Zeitpunkt ist dieser Eintrag fakultativ.
+Die Registerverordnung MedBG vom 15. Oktober 200821 wird aufgehoben.
+Art. 2122
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-10
+18
+19
+20
+21
+22
 
+Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020
+(AS 2020 51).
+SR 172.041.1
 [AS 2008 4743, 2014 4657]
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020
+(AS 2020 51).
 
 9
 
@@ -639,10 +661,10 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 Medizinalberufe
 
-Anhang 1
+Anhang 123
 (Art. 3–8, 10–16)
 
-Rechte und Pflichten der Datenlieferantinnen und -lieferanten
+Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
 1
 
 Inhalt und Zugriff:
@@ -662,7 +684,7 @@ Eintragen, ändern, löschen, lesen (die mit * gekennzeichneten Datenfelder werd
 Lesen
 Öffentlich zugänglich im Abrufverfahren (Internet: www.medreg.admin.ch)
 Öffentlich zugänglich auf Anfrage
-Besonders schützenswerte Personendaten
+Melden via eine sichere Verbindung besonders schützenswerten Personendaten nach Art. 7 Abs. 6, elektronischer Antrag auf Auskunft nach Art. 13 Abs. 1
 Kein Zugriff
 Obligatorischer Inhalt
 Fakultativer Inhalt
@@ -679,8 +701,7 @@ SSO
 ChiroSuisse
 GST
 BFS
-BLV
-Kantone
+23
 
 10
 
@@ -692,44 +713,17 @@ Schweizerische Zahnärzte-Gesellschaft
 Schweizerische Chiropraktoren-Gesellschaft
 Gesellschaft Schweizerischer Tierärztinnen und Tierärzte
 Bundesamt für Statistik
-Bundesamt für Lebensmittelsicherheit und Veterinärwesen
-Die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht zuständigen Behörden
+
+Bereinigt gemäss Ziff. II der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
 
 811.117.3
 
 Registerverordnung MedBG
 
-MEBEKO
-
-BAG
-
-FMH/SIWF
-
-pharmaSuisse
-
-SSO
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen
+Die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht zuständigen Behörden
 
 ChiroSuisse
-
-GST
-
-Kantone
-
-BFS
-
-BLV
-
-Personenstammdaten:
-
-1.1
-
-Personen-Identifikationsnummer (GLN)
-
-X
-
-I
-
-A
 
 A
 
@@ -748,15 +742,6 @@ B
 C
 
 C
-
-1.2
-
-Unternehmensidentifikationsnummer (UID) für
-Einzelunternehmen
-
-X
-
-I
 
 C
 
@@ -862,11 +847,13 @@ B
 
 B
 
-1.6
+1.5bis
 
-Geschlecht
+Jahrgang
 
 X
+
+I
 
 A
 
@@ -887,6 +874,16 @@ B
 B
 
 B
+
+I
+
+Personenstammdaten:
+
+1.6
+
+Geschlecht
+
+X
 
 1.7
 
@@ -894,111 +891,7 @@ Korrespondenzsprache
 
 X
 
-O
-
-A
-
-A*
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A*
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-O
-
-A
-
-A*
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A*
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A*
-
-C
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+1.8
 
 Sprachkenntnisse
 
@@ -1006,153 +899,181 @@ X
 
 1.9
 
-Heimatorte
-
-X
-
-1.10
-
-Nationalitäten
-
-X
-
-1.11
-
-Versichertennummer der AHV
-
-X
-
-1.12
-
-Todesdatum
-
-X
+…
 
 11
 
-I
+BLV
+
+A
 
 I
 
+BFS
+
 I
 
-O
+X
 
-Besonders schützenswerte Daten
+Kantone
+
+X
+
+Unternehmensidentifikationsnummer (UID) für Einzelunternehmen
+
+GST
+
+Personen-Identifikationsnummer (GLN)
+
+1.2
 
 1
 
-1.8
+SSO
 
-Öffentlich zugängliche Daten (auf
-Anfrage)
+BAG
 
-Verantwortlicher Datenlieferant
-
-Öffentlich zugänglich via Abrufverfahren (Internet)
-
-Inhalt und Zugriff
+1.1
 
 Inhalt
 
+MEBEKO
+
+pharmaSuisse
+
+Verantwortlicher Datenlieferant
+
+FMH/SIWF
+
+Inhalt und Zugriff
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
 Datenfelder Medizinalberuferegister
 
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+BLV
+Kantone
+
+O
+I
+
+A
+
+A*
+
 B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A*
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A*
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
 B
 
 811.117.3
 
 Medizinalberufe
 
-MEBEKO
+Todesdatum
 
-BAG
-
-FMH/SIWF
-
-pharmaSuisse
-
-SSO
-
-ChiroSuisse
-
-GST
-
-Kantone
-
-BFS
-
-BLV
+2
 
 Daten zu den Diplomen:
 
 2.1
 
-Eidgenössische Diplome mit Ausstellungsdatum des
-Diploms
+Eidgenössische Diplome mit Ausstellungsdatum des Diploms
 
 X
-
-I
-
-A
-
-A*
-
-C
-
-C
-
-C
-
-C
-
-C
-
-B
-
-C
-
-C
 
 2.2
 
-Anerkannte ausländische Diplome mit Ausstellungsdatum
-des Diploms sowie Datum der Anerkennung durch die
-Schweiz
-
-X
-
-I
-
-A
-
-A*
-
-C
-
-C
-
-C
-
-C
-
-C
-
-B
-
-C
-
-C
+Anerkannte ausländische Diplome mit Ausstellungsdatum des
+Diploms sowie Datum der Anerkennung durch die Schweiz
 
 2.3
 
-Gleichwertigkeitsbescheinigungen für Diplome nach Art. 36
-Abs. 3 MedBG mit Ausstellungsdatum des Diploms sowie
-Datum der Gleichwertigkeitsbescheinigung durch die
-Schweiz
+B
+
+B
+
+B
+
+B
+
+B
 
 X
+
+A
+
+A*
+
+X
+
+C
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
 
 I
 
@@ -1168,9 +1089,31 @@ C
 
 C
 
+X
+
+I
+
+A
+
+A*
+
 C
 
-B
+C
+
+C
+
+Gleichwertigkeitsbescheinigungen für Diplome nach Art. 36
+Abs. 3 MedBG mit Ausstellungsdatum des Diploms sowie
+Datum der Gleichwertigkeitsbescheinigung durch die Schweiz
+
+X
+
+I
+
+A
+
+A*
 
 C
 
@@ -1191,20 +1134,6 @@ A*
 
 C
 
-C
-
-C
-
-C
-
-C
-
-B
-
-C
-
-C
-
 2.5
 
 Diplome nach Art. 33a Abs. 2 Bst. a MedBG mit Ausstellungsdatum und Datum des Registereintrags
@@ -1217,22 +1146,6 @@ A
 
 A*
 
-C
-
-C
-
-C
-
-C
-
-C
-
-B
-
-C
-
-C
-
 2.6
 
 Ort der Diplomerteilung
@@ -1243,6 +1156,87 @@ A
 
 A*
 
+12
+
+O
+
+BLV
+
+A*
+
+BFS
+
+A
+
+Kantone
+
+GST
+
+1.12
+
+ChiroSuisse
+
+Versichertennummer der AHV
+
+SSO
+
+1.11
+
+pharmaSuisse
+
+I
+
+FMH/SIWF
+
+X
+
+BAG
+
+Nationalitäten
+
+MEBEKO
+
+1.10
+
+Verantwortlicher Datenlieferant
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+Inhalt und Zugriff
+
+Inhalt
+
+Datenfelder Medizinalberuferegister
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+C
+
+B
+
+C
+
+C
+
+C
+
+C
+
+B
+
 C
 
 C
@@ -1259,11 +1253,103 @@ C
 
 C
 
-2.7
+C
+
+C
+
+C
+
+C
+
+B
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+B
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+B
+
+C
+
+C
+
+B
+
+811.117.3
+
+Registerverordnung MedBG
+
+pharmaSuisse
+
+SSO
+
+ChiroSuisse
+
+GST
+
+Kantone
+
+BFS
+
+BLV
+
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+FMH/SIWF
+
+Daten zur Weiterbildung:
+
+I
+
+BAG
+
+3
+
+X
+
+Verantwortlicher Datenlieferant
+
+MEBEKO
 
 Land der Diplomerteilung
 
-X
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+2.7
+
+Inhalt und Zugriff
+
+Inhalt
+
+Datenfelder Medizinalberuferegister
 
 A
 
@@ -1285,31 +1371,15 @@ C
 
 C
 
-O
+3.1
+
+Eidgenössischer Weiterbildungstitel mit Ausstellungsdatum
+
+X
+
 I
 
-Besonders schützenswerte Daten
-
-2
-
-12
-
-Öffentlich zugängliche Daten (auf
-Anfrage)
-
-Verantwortlicher Datenlieferant
-
-Öffentlich zugänglich via Abrufverfahren (Internet)
-
-Inhalt und Zugriff
-
-Inhalt
-
-Datenfelder Medizinalberuferegister
-
-811.117.3
-
-Registerverordnung MedBG
+C
 
 B
 
@@ -1328,6 +1398,16 @@ B
 C
 
 C
+
+3.2
+
+Anerkannter ausländischer Weiterbildungstitel nach Art. 21
+Abs. 1 MedBG mit Ausstellungsdatum sowie Datum der
+Anerkennung durch die Schweiz
+
+X
+
+I
 
 A
 
@@ -1441,8 +1521,6 @@ Land der Erteilung des Weiterbildungstitels
 
 X
 
-I
-
 A
 
 A*
@@ -1463,10 +1541,39 @@ C
 
 C
 
+13
+
+O
+I
+
+811.117.3
+
+Medizinalberufe
+
+BAG
+
+FMH/SIWF
+
+pharmaSuisse
+
+SSO
+
+ChiroSuisse
+
+GST
+
+Kantone
+
+BFS
+
+BLV
+
 3.7
 
-Fähigkeitszeugnisse «amtlicher Tierarzt/amtliche Tierärztin», «leitender amtlicher Tierarzt/leitende amtliche Tierärztin» sowie Fertigkeitszeugnis «fachtechnisch verantwortliche Tierärztin/fachtechnisch verantwortlicher Tierarzt»
-mit Datum der Erteilung
+Fähigkeitszeugnisse «amtlicher Tierarzt/amtliche Tierärztin»,
+«leitender amtlicher Tierarzt/leitende amtliche Tierärztin»
+sowie Fertigkeitszeugnis «fachtechnisch verantwortliche Tierärztin/fachtechnisch verantwortlicher Tierarzt» mit Datum der
+Erteilung
 
 X
 
@@ -1494,8 +1601,7 @@ A
 
 3.8
 
-Privatrechtliche Fähigkeitsausweise nach Anhang 2,
-Datum der Erteilung
+Privatrechtliche Fähigkeitsausweise nach Anhang 2, Datum der Erteilung
 
 X
 
@@ -1520,92 +1626,6 @@ B
 C
 
 C
-
-13
-
-BLV
-
-ChiroSuisse
-
-C
-
-I
-
-BFS
-
-SSO
-
-I
-
-X
-
-Kantone
-
-pharmaSuisse
-
-X
-
-Anerkannter ausländischer Weiterbildungstitel nach Art. 21
-Abs. 1 MedBG mit Ausstellungsdatum sowie Datum der
-Anerkennung durch die Schweiz
-
-GST
-
-FMH/SIWF
-
-Eidgenössischer Weiterbildungstitel mit Ausstellungsdatum
-
-3.2
-
-3
-
-MEBEKO
-
-3.1
-
-Inhalt
-
-BAG
-
-Besonders schützenswerte Daten
-
-Verantwortlicher Datenlieferant
-
-Öffentlich zugängliche Daten (auf
-Anfrage)
-
-Inhalt und Zugriff
-Öffentlich zugänglich via Abrufverfahren (Internet)
-
-Datenfelder Medizinalberuferegister
-
-Daten zur Weiterbildung:
-
-O
-
-811.117.3
-
-Öffentlich zugänglich via Abrufverfahren (Internet)
-
-MEBEKO
-
-BAG
-
-FMH/SIWF
-
-pharmaSuisse
-
-SSO
-
-ChiroSuisse
-
-GST
-
-Kantone
-
-BFS
-
-BLV
 
 3.9
 
@@ -1781,10 +1801,49 @@ C
 
 B
 
+14
+
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+MEBEKO
+
+Verantwortlicher Datenlieferant
+
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+Inhalt und Zugriff
+
+Inhalt
+
+Datenfelder Medizinalberuferegister
+
+811.117.3
+
+Registerverordnung MedBG
+
+BAG
+
+FMH/SIWF
+
+pharmaSuisse
+
+SSO
+
+ChiroSuisse
+
+GST
+
+Kantone
+
+BFS
+
+BLV
+
 4.3
 
-Status der Berufsausübungsbewilligung (erteilt, keine
-Bewilligung), mit Datum des Entscheids
+Status der Berufsausübungsbewilligung (erteilt, keine Bewilligung), mit Datum des Entscheids
 
 X
 
@@ -1891,74 +1950,14 @@ B
 
 B
 
-14
-
-Verantwortlicher Datenlieferant
-
-O
-I
-
-Besonders schützenswerte Daten
-
-Inhalt und Zugriff
-Öffentlich zugängliche Daten (auf
-Anfrage)
-
-Datenfelder Medizinalberuferegister
-
-Inhalt
-
-Medizinalberufe
-
-811.117.3
-
-Registerverordnung MedBG
-
-O
-
-BAG
-
-FMH/SIWF
-
-pharmaSuisse
-
-SSO
-
-ChiroSuisse
-
-GST
-
-Kantone
-
-BFS
-
-BLV
-
-O
-
-Besonders schützenswerte Daten
-
-X
-
-Öffentlich zugängliche Daten (auf
-Anfrage)
+4.7
 
 Angabe, ob es sich um ein Einzelunternehmen handelt oder
 nicht
 
-Verantwortlicher Datenlieferant
+X
 
-MEBEKO
-
-4.7
-
-Öffentlich zugänglich via Abrufverfahren (Internet)
-
-Inhalt und Zugriff
-
-Inhalt
-
-Datenfelder Medizinalberuferegister
+O
 
 C
 
@@ -1985,6 +1984,8 @@ B
 Rechtsform der juristischen Person
 
 Y
+
+O
 
 C
 
@@ -2062,13 +2063,13 @@ B
 
 B
 
-I
-
 4.11
 
-Praxis- oder Betriebstelefon- und Faxnummern
+Praxis- oder Betriebstelefonnummern
 
 Y
+
+I
 
 C
 
@@ -2090,7 +2091,50 @@ B
 
 B
 
-4.12
+15
+
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+MEBEKO
+
+Verantwortlicher Datenlieferant
+
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+Inhalt und Zugriff
+
+Inhalt
+
+Datenfelder Medizinalberuferegister
+
+O
+I
+
+811.117.3
+
+Medizinalberufe
+
+Inhalt und Zugriff
+
+BAG
+
+FMH/SIWF
+
+pharmaSuisse
+
+SSO
+
+ChiroSuisse
+
+GST
+
+Kantone
+
+BFS
+
+BLV
 
 E-Mail-Adressen
 
@@ -2123,7 +2167,7 @@ B
 Berechtigung zur Abrechnung von Leistungen zulasten der
 obligatorischen Krankenpflegeversicherung
 
-Y11
+Y24
 
 O
 
@@ -2254,18 +2298,33 @@ C
 
 B
 
-11
+4.18
 
-15
+Fachliche, zeitliche oder räumliche Einschränkungen
+mit Datum des Entscheids und Angabe einer allfälligen
+Befristung
 
-I
+X
 
-I
-O
+C
 
-Diese Information betrifft alle Medizinalpersonen nach MedBG ausser die Tierärztinnen und Tierärzte.
+B
 
-811.117.3
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+C
 
 4.19
 
@@ -2273,12 +2332,204 @@ Beschreibung der Einschränkungen
 
 X
 
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+C
+
 4.20
 
-Auflagen mit Datum des Entscheids und Angabe einer
-allfälligen Befristung
+Auflagen mit Datum des Entscheids und Angabe einer allfälligen Befristung
 
 X
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+C
+
+Inhalt
+
+MEBEKO
+
+Verantwortlicher Datenlieferant
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+Datenfelder Medizinalberuferegister
+
+4.12
+
+24
+
+16
+
+I
+
+I
+O
+I
+
+O
+I
+
+Diese Information betrifft alle Medizinalpersonen nach MedBG ausser die Tierärztinnen und Tierärzte.
+
+811.117.3
+
+Registerverordnung MedBG
+
+MEBEKO
+
+BAG
+
+FMH/SIWF
+
+pharmaSuisse
+
+SSO
+
+ChiroSuisse
+
+GST
+
+Kantone
+
+BFS
+
+BLV
+
+Verantwortlicher Datenlieferant
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
+
+Inhalt und Zugriff
+
+Inhalt
+
+Datenfelder Medizinalberuferegister
+
+O
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+C
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+C
+
+I
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+B
+
+I
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+B
 
 4.21
 
@@ -2298,11 +2549,10 @@ Daten zu den 90-Tage-Dienstleistungserbringerinnen und -erbringern:
 
 5.1
 
-Meldungen von Dienstleistungserbringerinnen und erbringern nach Art. 35 MedBG
+Meldungen von Dienstleistungserbringerinnen und -erbringern
+nach Art. 35 MedBG
 
 X
-
-I
 
 5.2
 
@@ -2318,11 +2568,53 @@ Start- und Enddatum der Dienstleistung
 
 Y
 
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+B
+
 5.4
 
 Tatsache, dass eine Dienstleistungserbringerin/ein Dienstleistungserbringer die 90 Tage im Kalenderjahr ausgeschöpft hat
 
 X
+
+I
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+B
 
 5.5
 
@@ -2330,238 +2622,6 @@ Praxis- bzw. Betriebsnamen
 
 Y
 
-16
-
-O
-
-BAG
-
-FMH/SIWF
-
-pharmaSuisse
-
-SSO
-
-ChiroSuisse
-
-GST
-
-Kantone
-
-BFS
-
-BLV
-
-I
-
-MEBEKO
-
-X
-
-Besonders schützenswerte Daten
-
-Fachliche, zeitliche oder räumliche Einschränkungen
-mit Datum des Entscheids und Angabe einer allfälligen
-Befristung
-
-Verantwortlicher Datenlieferant
-
-Öffentlich zugängliche Daten (auf
-Anfrage)
-
-Inhalt und Zugriff
-Öffentlich zugänglich via Abrufverfahren (Internet)
-
-4.18
-
-Datenfelder Medizinalberuferegister
-
-Inhalt
-
-Medizinalberufe
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-C
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-C
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-C
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-C
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-C
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-B
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-B
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-B
-
-I
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-B
-
 I
 
 C
@@ -2583,16 +2643,6 @@ A
 B
 
 B
-
-I
-O
-I
-
-O
-
-811.117.3
-
-Öffentlich zugänglich via Abrufverfahren (Internet)
 
 5.6
 
@@ -2602,6 +2652,26 @@ X
 
 I
 
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
 5.7
 
 Praxis- oder Betriebstelefon- und Faxnummern
@@ -2610,40 +2680,61 @@ Y
 
 I
 
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
 5.8
 
 E-Mail-Adressen
 
 Y
 
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+17
+
 O
 
-5.9
+O
 
-Berechtigung zur Abrechnung von Leistungen zulasten
-der obligatorischen Krankenpflegeversicherung
+811.117.3
 
-Y12
-
-5.10
-
-Berechtigung zur Selbstdispensation von Arzneimitteln
-
-X
-
-5.11
-
-Bemerkungen zur Selbstdispensation von Arzneimitteln
-
-Y
-
-5.12
-
-Umfang der Berechtigung über den Verkehr mit den Betäubungsmitteln
-
-X
-
-5.13
+Medizinalberufe
 
 Allfällige Bemerkungen zum Umfang der Berechtigung
 über den Verkehr mit den Betäubungsmitteln
@@ -2661,8 +2752,6 @@ nach Art. 7 Abs. 6 (ja/nein)
 
 X
 
-S
-
 A
 
 B
@@ -2674,111 +2763,85 @@ Datum des Vermerks
 
 X
 
-S
-
 A
 
 B
 
-12
+6.3
 
-17
+Aufgehobene Einschränkungen mit Datum der Aufhebung
+
+X
+
+C
+
+S
+
+18
 
 SR 832.112.31
 
-Verantwortlicher Datenlieferant
+BLV
 
-MEBEKO
-
-BAG
-
-FMH/SIWF
-
-pharmaSuisse
-
-SSO
-
-ChiroSuisse
-
-GST
-
-Kantone
+5.13
 
 BFS
 
-BLV
+X
 
-Besonders schützenswerte Daten
+Kantone
+
+Y
+
+Umfang der Berechtigung über den Verkehr mit den Betäubungsmitteln
+
+GST
+
+Bemerkungen zur Selbstdispensation von Arzneimitteln
+
+5.12
+
+ChiroSuisse
+
+5.11
+
+SSO
+
+X
+
+pharmaSuisse
+
+Berechtigung zur Selbstdispensation von Arzneimitteln
+
+FMH/SIWF
+
+5.10
+
+BAG
+
+Y25
+
+MEBEKO
+
+Berechtigung zur Abrechnung von Leistungen zulasten
+der obligatorischen Krankenpflegeversicherung
+
+25
+
+Verantwortlicher Datenlieferant
+Öffentlich zugängliche
+Daten (auf Anfrage)
+
+5.9
+
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
 
 Inhalt und Zugriff
-Öffentlich zugängliche Daten (auf
-Anfrage)
-
-Datenfelder Medizinalberuferegister
 
 Inhalt
 
-Registerverordnung MedBG
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
+Datenfelder Medizinalberuferegister
 
 O
 
@@ -2819,79 +2882,88 @@ B
 A
 
 B
-
-B
-
-O
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
-
-B
-
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-C
 
 B
 
 I
-
+O
 I
 O
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+B
+
+C
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+C
+
+B
 
 811.117.3
 
-Medizinalberufe
+Registerverordnung MedBG
+
+6.4
+
+Gründe für die Verweigerung der Bewilligung oder deren
+Entzug
+
+X
+
+C
+
+S
 
 6.5
 
@@ -2899,11 +2971,9 @@ Verwarnung mit Grund und Datum des Entscheids
 
 X
 
-S
-
 C
 
-A/C
+S
 
 6.6
 
@@ -2911,11 +2981,9 @@ Verweis mit Grund und Datum des Entscheids
 
 X
 
-S
-
 C
 
-A/C
+S
 
 6.7
 
@@ -2924,39 +2992,32 @@ der Busse
 
 X
 
-S
-
 C
 
-A/C
+S
 
 6.8
 
-Befristetes Verbot der privatwirtschaftlichen Ausübung des
-Berufs in eigener fachlicher Verantwortung mit Grund und
-Datum des Entscheids
+Befristetes Verbot der Berufsausübung in eigener fachlicher
+Verantwortung mit Grund und Datum des Entscheids sowie
+von Beginn und Ende des Verbots
 
 X
 
-S
-
 C
 
-A/C
+S
 
 6.9
 
-Definitives Verbot der privatwirtschaftlichen Ausübung des
-Berufs in eigener fachlicher Verantwortung mit Grund und
-Datum des Entscheids
+Definitives Verbot der Berufsausübung in eigener fachlicher
+Verantwortung mit Grund und Datum des Entscheids
 
 X
 
-S
-
 C
 
-A/C
+S
 
 6.10
 
@@ -2966,67 +3027,38 @@ Entscheids
 
 X
 
-S
-
 C
 
-A/C
+S
+
+19
 
 BLV
 
-A/C
-
 BFS
-
-C
 
 Kantone
 
-S
-
 GST
-
-X
 
 ChiroSuisse
 
-Die Gründe für die Verweigerung der Bewilligung oder
-deren Entzug nach Art. 38 MedBG
-
 SSO
-
-6.4
 
 pharmaSuisse
 
-A/C
-
 FMH/SIWF
-
-A
 
 BAG
 
-S
-
 MEBEKO
 
-X
-
-18
-
 Verantwortlicher Datenlieferant
-Besonders schützenswerte Daten
+Öffentlich zugängliche
+Daten (auf Anfrage)
 
-Aufgehobene Einschränkungen nach Art. 37 MedBG
-mit Datum der Aufhebung
-
-Öffentlich zugängliche Daten (auf
-Anfrage)
-
-6.3
-
-Öffentlich zugänglich via Abrufverfahren (Internet)
+Öffentlich zugänglich via
+Abrufverfahren (Internet)
 
 Inhalt und Zugriff
 
@@ -3034,18 +3066,21 @@ Inhalt
 
 Datenfelder Medizinalberuferegister
 
-Registerverordnung MedBG
-
 811.117.3
+
+Medizinalberufe
+
 Anhang 2
 (Art. 5 Abs. 2)
 
 Privatrechtliche Weiterbildungsqualifikationen
 nach der Krankenpflege-Leistungsverordnung
-vom 29. September 199513
+vom 29. September 199526
 Folgende privatrechtlichen Fähigkeitsausweise des SIWF in Humanmedizin berechtigen zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung:
 
-13
+26
+
+20
 
 –
 
@@ -3076,11 +3111,3 @@ Hüftsonographie nach Graf beim Neugeborenen und Säugling (SGUM)
 Schwangerschaftsultraschall (SGUM)
 
 SR 832.112.31
-
-19
-
-811.117.3
-
-20
-
-Medizinalberufe
