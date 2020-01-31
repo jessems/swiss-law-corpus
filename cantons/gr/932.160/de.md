@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39839/de"
+version: "2020-02-01"
+source: "https://www.lexfind.ch/tolv/182530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung über die Förderung der wirtschaftlichen
 Entwicklung in Graubünden (VWE,
 Wirtschaftsentwicklungsverordnung)
-Vom 22. Dezember 2015 (Stand 1. Januar 2016)
+Vom 22. Dezember 2015 (Stand 1. Februar 2020)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 32 Abs. 1 des Gesetzes
 über die Förderung der wirtschaftlichen Entwicklung in Graubünden 2)
@@ -27,7 +27,7 @@ Zuständigkeiten
 Zuständig für die Förderung der wirtschaftlichen Entwicklung sind das Departement für Volkswirtschaft und Soziales (Departement) und das Amt für Wirtschaft
 und Tourismus (Amt).
 2
-Gesuche um Förderleistungen sind dem Amt mit allen zur Beurteilung notwendi gen Unterlagen einzureichen.
+Gesuche um Förderleistungen sind dem Amt mit allen zur Beurteilung notwendigen Unterlagen einzureichen.
 Art. 2
 Darlehen
 1
@@ -186,6 +186,10 @@ e)
 das Vorgehen unter den beteiligten Gemeinden abgestimmt ist.
 3
 Regionale Zentren sind in der Richtplanung bezeichnet.
+4
+Zur Durchführung eigener Vorhaben kann der Kanton zusammen mit Dritten eine
+Trägerschaft gründen oder sich an einer solchen beteiligen und die Aufgabe dieser
+Trägerschaft übertragen. *
 Art. 14
 Regionale Trägerschaften
 1
@@ -214,17 +218,17 @@ sie in der Regel für die Öffentlichkeit zugänglich sind.
 Das Vorhaben entspricht einem gesamtwirtschaftlichen Bedürfnis, wenn es überdies:
 a)
 in seiner Ausstrahlung und Wirkung die wirtschaftliche Entwicklung stärkt;
-b)
-Potenzial zur Schaffung von privatwirtschaftlichen Arbeitsplätzen sowie zur
-Steigerung der Wertschöpfung entlang einer Wertschöpfungskette hat;
-c)
-für verschiedene vor- und nachgelagerte Unternehmen von wirtschaftlichem
-Nutzen ist; und
 4
 
 932.160
+b)
+c)
 d)
 
+Potenzial zur Schaffung von privatwirtschaftlichen Arbeitsplätzen sowie zur
+Steigerung der Wertschöpfung entlang einer Wertschöpfungskette hat;
+für verschiedene vor- und nachgelagerte Unternehmen von wirtschaftlichem
+Nutzen ist; und
 für die Regionalwirtschaft von besonderem volkswirtschaftlichem Nutzen ist.
 
 Art. 16
@@ -269,6 +273,10 @@ b)
 die zumutbaren Eigenleistungen erbracht und mögliche Drittleistungen ausgeschöpft sind; und
 c)
 die betriebswirtschaftliche Tragbarkeit aufgezeigt ist.
+
+5
+
+932.160
 Art. 19
 3. Andere touristische Infrastrukturen
 1
@@ -280,15 +288,10 @@ b)
 das Vorhaben bestehende Infrastrukturen berücksichtigt;
 c)
 die zumutbaren Eigenleistungen erbracht und mögliche Drittleistungen ausgeschöpft sind;
-5
-
-932.160
 d)
-e)
-
 ein Betriebskonzept vorliegt; und
+e)
 die betriebswirtschaftliche Tragbarkeit des Vorhabens aufgezeigt ist.
-
 Art. 20
 Veranstaltungen
 1
@@ -328,14 +331,14 @@ Standortpromotion
 1
 Beiträge können an Vorhaben zur Bewerbung des Wirtschafts- und Wohnstandorts
 Graubünden gewährt werden.
-Art. 24
-Regionenmarke
-1
-Die Übertragung der Markenführung auf einen Dritten erfolgt mittels eines Leis tungsauftrags des Departements.
 
 6
 
 932.160
+Art. 24
+Regionenmarke
+1
+Die Übertragung der Markenführung auf einen Dritten erfolgt mittels eines Leistungsauftrags des Departements.
 Art. 25
 Kooperationen
 1
@@ -363,37 +366,47 @@ diese Unternehmen von regionaler Bedeutung sind.
 Änderungstabelle - Nach Beschluss
 Beschluss
 22.12.2015
+10.12.2019
 
 8
 
 Inkrafttreten
 01.01.2016
+01.02.2020
 
 Element
 Erlass
+Art. 13 Abs. 4
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
 2015-057
+2019-032
 
 932.160
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 13 Abs. 4
 
 Beschluss
 22.12.2015
+10.12.2019
 
 Inkrafttreten
 01.01.2016
+01.02.2020
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
 2015-057
+2019-032
 
 9
