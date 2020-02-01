@@ -4,8 +4,8 @@ sr: "142.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20190101-en-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20200202/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20200202-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on the Central Visa Information System and
 the National Visa System
 (Visa Information System Ordinance, VISO)
-of 18 December 2013 (Status as of 1 January 2019)
+of 18 December 2013 (Status as of 2 February 2020)
 
 The Swiss Federal Council,
 on the basis of Article 109e of the Foreign Nationals and Integration Act
@@ -191,6 +191,7 @@ Data processing by external service providers
 
 external service provider that has been assigned tasks in connection with the visa
 procedure.
+
 2 The external service provider shall record the personal data in compliance with the
 
 provisions of Annex X of Regulation (EC) No 810/20099 (Visa Code) and shall pass
@@ -205,7 +206,6 @@ authorities shall record the data specified in Annex 2 in in ORBIS accordance wi
 Articles 8–14 of the EU VIS Regulation14; the data in Category I must be recorded
 first and thereafter, depending on the course of the procedure, the data in Categories
 II–VI.15
-
 6
 7
 8
@@ -223,9 +223,10 @@ Inserted by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 
 Inserted by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
 Regulation (EC) No 810/2009 of the European Parliament and of the Council of
 13 July 2009 establishing a Community Code on Visas (Visa Code), OJ L 243 of
-15.9.2009, p. 1; last amended by Regulation (EC) No 610/2013, OJ L 182 of 29.6.2013,
-p. 1.
-Amended by No I of the O of 5 April 2017, in force since 1 May 2017 (AS 2017 2551).
+15.9.2009, p. 1; last amended by Regulation (EC) 2019/1155, OJ L 188 of 12.7.2019, p.
+25.
+Amended by Annex No 2 of the O of 14 Aug. 2019, in force since 2 Feb. 2020
+(AS 2019 2633).
 Amended by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
 See footnote to Art. 5b para. 2.
 Term in accordance with No I of the O of 5 April 2017, in force since 1 May 2017
@@ -359,7 +360,8 @@ the whereabouts of such persons,
 6. the authority responsible for operating the automated fingerprint identification system (AFIS): in order to identify persons under Article 102
 paragraph 1 FNIA,
 
-SR 361.0
+[AS 2008 5013, 2009 6937 Annex 4 No II 15, 2011 1031 Annex 3 No 4, 2014 3789
+No I 4. AS 2016 3931 Annex 2 No I]. See now the RIPOL O of 26 Oct. 2016 (SR 361.0).
 
 5
 
@@ -443,7 +445,7 @@ n.24
 
 in order to identify persons in connection with customs investigations;
 
-…
+...
 
 2 The access rights are regulated in Annex 2.
 
@@ -629,6 +631,7 @@ and expiry date.
 3 The consultation under paragraph 2 may be carried out in combination with current
 
 nationality or nationality at birth.
+
 4 If the search produces a hit, the authority may under Article 20 paragraph 2 EU
 
 VIS Regulation consult the data in categories I–VII in accordance with Annex 3.
@@ -771,6 +774,7 @@ the C-VIS data with a statement of the grounds to fedpol OC in paper form or ele
 The fedpol OC shall process the application immediately and verify subsequently
 whether the requirements under Article 20 have been met and whether it is actually
 an urgent exceptional case. Retrospective verification must be carried out immediately after the application is processed.
+
 3 Fedpol set out the modalities of the procedure in processing regulations.
 
 Art. 20
@@ -1187,10 +1191,12 @@ based on the data recorded in ORBIS.
 3 On request, it may provide authorities, private individuals or organisations with
 
 additional statistics that they require.
+
 4 In consultation with the Swiss Federal Statistical Office, it may also compile
 
 statistics on the C-VIS. The access rights for this purpose are specified in Annex 3
 adopted.
+
 5 The statistics may not permit conclusions to be drawn as to the persons concerned.
 
 Art. 36
@@ -1201,6 +1207,7 @@ Advice on data protection
 
 with the data protection regulations. He or she shall coordinate with the federal
 offices involved so that they fulfil their duties under paragraph 2.53
+
 2 The data protection advisers to the federal offices involved shall in their particular
 
 field ensure:
@@ -1234,10 +1241,12 @@ the limits of their respective responsibilities and coordinate supervision of th
 2 The FDPIC shall work with the European Data Protection Commissioner in ful-
 
 filling his duties; he is the national contact person for such matters.
+
 3 He is the national authority under Article 41 paragraph 1 EU VIS Regulation54 and
 
 Articles 8 paragraph 5 and 11 EU VIS Decision55. He is responsible for fulfilling the
 duties set out in these articles.
+
 52
 53
 54
@@ -1506,11 +1515,7 @@ Central Compensation Office
 
 22
 
-142.512
-
-Visa Information System-Ordinance
-
-Type of data field
+23
 
 I. Data relating to the application
 Application number
@@ -1533,371 +1538,377 @@ Number of document
 Date of issue and expiry
 Place and date of application
 
-23
+Type of data field
 
-SEM
-I
+Visa Information System-Ordinance
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
 
 SEM
 II
 
+A
+B
+
+SEM
+I
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+B
+
 MIGRA
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+B
 
 BORP
 O
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
 CAPO
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
 
 CRO
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
 Fedpol
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
 
 NDB
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
 FAC
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+B
 
 RA
 Per St
 
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+B
+
 RA Loc
 St
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+B
 
 FDF
 A
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
 CCO
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
 
 FOJ
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
 FTA
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
 
 FCA
 
-A
-B
-
-A
-A
-
-A
-B
-
-A
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-B
-
-A
-B
-
-A
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
 142.512
 
-Migration
+24
 
-Type of data field
+Current occupation and employer;
+for students: name the educational
+institution
+For minors: surname and first name
+of the person with parental custody
+or of guardian
+Applicant's photograph
+Applicant's fingerprints
 
 Host or guarantor (surnames,
 forenames, address); if company or
@@ -1914,466 +1925,344 @@ Planned date of entry to and exit
 from the Schengen area
 Schengen state of first entry
 Applicant's home address
-Current occupation and employer;
-for students: name the educational
-institution
-For minors: surname and first name
-of the person with parental custody
-or of guardian
-Applicant's photograph
-Applicant's fingerprints
-
-24
-
-SEM
-I
-
-SEM
-II
-
-MIGRA
-
-BORP
-O
-
-CAPO
-
-CRO
-
-Fedpol
-
-NDB
-
-FAC
-
-RA
-Per St
-
-RA Loc
-St
-
-FDF
-A
-
-CCO
-
-FOJ
-
-FTA
-
-FCA
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-
-B
-B
-
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-142.512
-
-Visa Information System-Ordinance
 
 Type of data field
 
-SEM
-I
+Migration
+
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+
+B
 
 SEM
 II
 
+SEM
+I
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
+B
+
 MIGRA
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
+B
 
 BORP
 O
 
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 CAPO
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
 
 CRO
 
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 Fedpol
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
 
 NDB
 
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 FAC
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
+B
 
 RA
 Per St
 
+B
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
+B
+
 RA Loc
 St
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
+B
 
 FDF
 A
 
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 CCO
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
 
 FOJ
 
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 FTA
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
 
 FCA
 
-B
-B
-B
-B
+142.512
 
 A
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
 A
 A
 A
@@ -2381,7 +2270,35 @@ A
 
 B
 
-A
+B
+B
+B
+
+B
+
+25
+
+69
+
+See footnote to Art. 6 para. 1.
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+
+B
 
 B
 
@@ -2390,35 +2307,7 @@ B
 A
 
 A
-
 A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
 A
 
 A
@@ -2428,29 +2317,14 @@ A
 A
 
 A
-
-B
-
+A
+A
 A
 
-B
+CAPO
 
 A
-
 A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
 A
 
 A
@@ -2460,86 +2334,33 @@ A
 A
 
 A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-
 A
 A
 A
 
-B
-B
-B
-
-B
-B
-B
+CRO
 
 A
 A
 A
 
 A
+
 A
+
 A
 
 A
 A
 A
+A
+
+Fedpol
 
 A
 A
 A
-
 A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
 
 A
 
@@ -2547,29 +2368,13 @@ B
 
 B
 
-A
-
-A
-
-A
-
-A
-
-A
-
+B
+B
+B
 B
 
-A
-
-B
-
-A
-
-A
-
-A
-
-A
+BORP
+O
 
 III. Data in the event of non-continuation of verification of the application
 Status information: discontinued
@@ -2602,53 +2407,34 @@ A
 A
 
 A
-A
-A
-A
 
-A
-A
-A
-A
-
-A
-A
-A
-A
+B
 
 B
 B
 B
 B
 
+MIGRA
+
+A
+
 A
 A
 A
 A
+
+SEM
+II
 
 B
 B
 B
 B
 
-A
-A
-A
-A
+SEM
+I
 
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
 A
 
 II. Data for issue of visa
@@ -2668,109 +2454,236 @@ Visa issued on separate form
 (yes/no)
 Visa vignette completed by hand
 
-69
-
-25
-
-See footnote to Art. 6 para. 1.
-
-142.512
-
-Migration
-
 Type of data field
 
-SEM
-I
+Visa Information System-Ordinance
 
-SEM
-II
+A
+A
+A
+A
 
-MIGRA
+A
 
-BORP
-O
+A
+A
+A
 
-CAPO
+A
 
-CRO
+A
 
-Fedpol
+A
+
+A
+A
+A
+A
 
 NDB
 
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
 FAC
+
+B
+B
+B
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+B
 
 RA
 Per St
 
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
 RA Loc
 St
+
+B
+B
+B
+B
+
+B
+
+A
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+B
 
 FDF
 A
 
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
 CCO
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
 
 FOJ
 
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
 FTA
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
 
 FCA
 
-A
-A
+142.512
+
+SEM
+I
 
 B
 B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
 B
 B
 B
@@ -2779,160 +2692,45 @@ A
 A
 A
 
-A
-A
-A
+MIGRA
 
 A
 A
-A
 
-A
-A
-A
+SEM
+II
 
-A
-A
-A
+26
 
+VI. Data in the event of extension of a visa
+Status information: extended
 B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-verifying the application
-IV. Data in the event of denial of the visa
-Status information: rejected
-B
-On behalf of another Schengen
-B
-state
 Place and date of decision
 B
 Responsible authority and location
 B
-Reasons for denial
+Commencement and expiry date of
+B
+the extension
+Visa vignette number of the exB
+tended visa
+B
+B
+B
+B
 B
 
+A
+A
+A
+A
+A
+
 V. Data in the event of cancellation or revocation of a visa
-Status information: cancelled,
 B
 A
 B
+Status information: cancelled,
 revoked
 Place and date of decision
 B
@@ -2950,550 +2748,402 @@ Reasons for cancellation or revocaB
 A
 B
 tion
-VI. Data in the event of extension of a visa
-Status information: extended
+
+IV. Data in the event of denial of the visa
+Status information: rejected
 B
+On behalf of another Schengen
+B
+state
 Place and date of decision
 B
 Responsible authority and location
 B
-Commencement and expiry date of
-B
-the extension
-Visa vignette number of the exB
-tended visa
-
-26
-
-A
-A
-A
-A
-
-B
-B
-B
+Reasons for denial
 B
 
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-142.512
-
-Visa Information System-Ordinance
+verifying the application
 
 Type of data field
 
-Extended duration of the permitted
-stay
-Area into which the visa holder
-may travel where the extended visa
-is valid for different territory from
-the original visa
-Category of the extended visa
-Reasons for the extension
-Other
-Linked application data files
-(relatives: spouse, children)
-Linked application data files
-(group)
-Successive application data files
-from the applicant
+Migration
 
-SEM
-I
+B
 
-SEM
-II
+A
 
-MIGRA
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+
+A
+A
+
+CAPO
+
+B
+
+B
+B
+B
+
+B
+B
 
 BORP
 O
 
-CAPO
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
 
 CRO
 
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
 Fedpol
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
 
 NDB
 
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
 FAC
+
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+
+B
+B
+B
+
+B
+B
 
 RA
 Per St
 
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
 RA Loc
 St
+
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+
+B
+B
+B
+
+B
+B
 
 FDF
 A
 
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
 CCO
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
 
 FOJ
 
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
 FTA
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
 
 FCA
 
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
+142.512
 
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
+27
 
-A
-
-A
-
-A
-
 B
-
 B
-
 B
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
-
 B
 
 A
-
 A
-
 A
-
 A
-
 A
 
 B
 
 B
-
-B
-
-A
-
-A
-
-A
 
 A
 
-A
-
 B
 
 B
-
-A
-
-A
-
-A
-
-A
-
-A
 
 B
 
 B
-
 B
-
-A
-
-A
-
-A
-
-A
-
-A
 
 B
 
 B
 
-A
+MIGRA
 
 A
 
 A
 
 A
-
 A
 
 B
-
 B
 
 B
-
-A
-
-A
-
-A
 
 A
 
-A
-A
-A
-
-B
-B
-B
-
-B
-B
 B
 
 A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
 
 A
-A
-A
-
-B
-B
-B
 
-B
 B
-B
 
-B
 B
-B
-
-A
-A
-A
 
-A
-A
-A
-
-A
-A
-A
+SEM
+II
 
-A
-A
-A
+SEM
+I
 
 VII. Useful data for the Swiss authorities
 Date of issue of guarantee bond
 B
 (letter of undertaking)
-B
 Personal details and occupation of
+B
 family members
 Relationship with citizens of
 B
@@ -3505,13 +3155,530 @@ B
 Guarantee bond (yes/no)
 B
 
-27
+Other
+Linked application data files
+(relatives: spouse, children)
+Linked application data files
+(group)
+Successive application data files
+from the applicant
+
+Extended duration of the permitted
+stay
+Area into which the visa holder
+may travel where the extended visa
+is valid for different territory from
+the original visa
+Category of the extended visa
+Reasons for the extension
+
+Type of data field
+
+Visa Information System-Ordinance
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+BORP
+O
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+CAPO
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+CRO
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+Fedpol
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+NDB
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+FAC
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+RA
+Per St
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+A
+
+A
+
+A
+
+RA Loc
+St
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+FDF
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+CCO
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+FOJ
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+FTA
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+FCA
 
 142.512
 
-Migration
+28
 
-Type of data field
+70
+
+A
+
+B
+B
+B
+B
+
+B
+
+A
+A
+A
+
+SEM
+II
+
+B
+B
+B
+
+SEM
+I
+
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+MIGRA
+
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+BORP
+O
+
+A
+
+A
+A
+A
+
+CAPO
+
+A
+
+A
+A
+A
+
+CRO
+
+A
+
+A
+A
+A
+
+Fedpol
+
+A
+
+A
+A
+A
+
+NDB
+
+A
+
+A
+A
+A
+
+FAC
+
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+RA
+Per St
+
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+
+RA Loc
+St
+
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+FDF
+A
+
+A
+
+A
+A
+A
+
+CCO
+
+A
+
+A
+A
+A
+
+FOJ
+
+A
+
+A
+A
+A
+
+FTA
+
+A
+
+A
+A
+A
+
+FCA
+
+142.512
+
+These Annexes (Documents relating to the applicant, remarks) are available in PDF format and are replaced by an e-dossier as soon as all the documents have
+been scanned.
 
 Temporary exception notice
 ZEMIS personal ID
@@ -3524,176 +3691,9 @@ Data from the SIS, RIPOL and the
 ASF-SLTD
 Visa charges and expenses
 
-70
+Type of data field
 
-28
-
-SEM
-I
-
-SEM
-II
-
-MIGRA
-
-BORP
-O
-
-CAPO
-
-CRO
-
-Fedpol
-
-NDB
-
-FAC
-
-RA
-Per St
-
-RA Loc
-St
-
-FDF
-A
-
-CCO
-
-FOJ
-
-FTA
-
-FCA
-
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-These Annexes (Documents relating to the applicant, remarks) are available in PDF format and are replaced by an e-dossier as soon as all the documents have
-been scanned.
+Migration
 
 142.512
 
@@ -3771,12 +3771,11 @@ visa authorities to which related powers have been delegated
 
 29
 
-142.512
+30
 
-Migration
+71
 
-C-VIS
-Type of data field
+See footnote to Art. 15 para. 1.
 
 I. Data in the application
 Application number
@@ -3795,76 +3794,94 @@ Type of travel documents
 Issuing authority
 Number of document
 Date of issue and expiry
-71
 
-30
+Type of data field
 
-See footnote to Art. 15 para. 1.
+C-VIS
+
+Migration
+
+A
+
+A
+
+A
+A
 
 SEM I
 statistics
 
 A
 A
-
 A
-
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 
 SEM II
 Visa
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
 A
 A
 A
 A
 
-SEM III
-asylum
+A
 
-SEM IV
-asylum
+Asylum
+procedure
 
 Application
 of EU Dublin
 Ordinance71
 
-Asylum
-procedure
-
 A
 
+SEM IV
+asylum
+
+SEM III
+asylum
+
 A
-
-A*
-A*
-A*
-A*
-A*
-A*
-A*
-A*
-
-A*
-A*
-A*
-A*
-A*
-A*
-A*
-A*
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -3876,44 +3893,62 @@ as visa
 issuing
 authorities
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A1
+A
+A1
+
 BORPO
 border
 check
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A1
-A
-A1
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
 RA
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 FDFA
 
@@ -3929,36 +3964,20 @@ A
 A
 A
 A
-A
-A
-A
-A
 
+A1
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+A1
 
 CAPO
 on Swiss
 sovereign
 territory
 
-A1
 A
-A1
+A
+A
+A
 A
 A
 A
@@ -3975,28 +3994,9 @@ A
 fedpol
 OC
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
 142.512
 
-Visa Information System-Ordinance
-
-Type of data field
+31
 
 Place and date of application
 Host and/or guarantor (surnames, forenames,
@@ -4022,7 +4022,84 @@ Entry not applicable, as taking fingerprints is not
 required
 Fingerprints taken yes/no
 
-31
+Type of data field
+
+Visa Information System-Ordinance
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+Asylum
+procedure
+
+Application
+of EU Dublin
+Ordinance
+
+MIGRA and
+BORPO
+as visa
+issuing
+authorities
+
+A
+A
+
+SEM IV
+asylum
+
+SEM III
+asylum
+
+A
+A
+
+SEM II
+Visa
+
+A
+A
+A
+
+A
+
+A
+
+A
 
 SEM I
 statistics
@@ -4033,175 +4110,83 @@ A
 
 A
 
-SEM II
-Visa
+A
+A
+A
 
-SEM III
-asylum
-
-SEM IV
-asylum
-
-Application
-of EU Dublin
-Ordinance
-
-Asylum
-procedure
-
-MIGRA and
-BORPO
-as visa
-issuing
-authorities
-
-BORPO
-border
-check
-
+A
+A
 A
 A
 
 A
 A
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
+BORPO
+border
+check
 
 RA
 
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
 FDFA
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
 
 CAPO
 on Swiss
@@ -4209,15 +4194,32 @@ sovereign
 territory
 
 A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
 
 fedpol
 OC
 
 142.512
 
-Migration
+32
 
-Type of data field
+72
+
+See footnote to Art. 6 para. 1.
 
 II. Data for issue of visa
 Status information: either visa issued or procedure
@@ -4238,30 +4240,96 @@ Visa issued on separate form (yes/no)
 Visa vignette completed by hand
 Duration of stay permitted by visa
 
-72
+Type of data field
 
-32
+Migration
 
-See footnote to Art. 6 para. 1.
+A
 
-SEM I
-statistics
+A
+A
+A
+A
+A
+A
 
-SEM II
-Visa
+A
 
-SEM III
-asylum
+A
+A
+A
+A
+A
 
-SEM IV
-asylum
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+Asylum
+procedure
 
 Application
 of EU Dublin
 Ordinance
 
-Asylum
-procedure
+A
+
+SEM IV
+asylum
+
+SEM III
+asylum
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+SEM II
+Visa
+
+A
+
+SEM I
+statistics
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
 
 MIGRA and
 BORPO
@@ -4269,202 +4337,164 @@ as visa
 issuing
 authorities
 
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
 BORPO
 border
 check
 
 RA
 
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
 FDFA
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
 
 CAPO
 on Swiss
 sovereign
 territory
 
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
 fedpol
 OC
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
 142.512
-
-Visa Information System-Ordinance
-
-Type of data field
 
 SEM I
 statistics
 
 SEM II
 Visa
-
-SEM III
-asylum
-
-SEM IV
-asylum
+Asylum
+procedure
 
 Application
 of EU Dublin
 Ordinance
 
-Asylum
-procedure
+A
+A
+A
+
+A
+
+33
+
+V. Data in the event of cancellation or revocation of a visa
+Status information: cancelled, revoked
+A
+On behalf of another Schengen state (which?)
+Authority and location
+A
+Place and date of decision
+A
+
+IV. Data in the event of denial of the visa
+Status information: denied
+On behalf of another Schengen state (which?)
+Authority and location
+Place and date of decision
+Reasons for denial
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+SEM IV
+asylum
+
+SEM III
+asylum
 
 III. Data in the event of non-continuation of verification of the application
 Status information: discontinued
@@ -4480,39 +4510,23 @@ A
 A
 Schengen state responsible for verifying the appliA
 cation
-IV. Data in the event of denial of the visa
-Status information: denied
-On behalf of another Schengen state (which?)
-Authority and location
-Place and date of decision
-Reasons for denial
+
+Type of data field
+
+Visa Information System-Ordinance
 
 A
 A
 A
 A
 
-V. Data in the event of cancellation or revocation of a visa
-Status information: cancelled, revoked
-A
-On behalf of another Schengen state (which?)
-Authority and location
-A
-Place and date of decision
-A
-
-33
-
-A
-A
-A
-A
 A
 A
 A
 A
 A
 
+A
 A
 A
 A
@@ -4524,13 +4538,81 @@ as visa
 issuing
 authorities
 
+A
+A
+A
+A
+
+A1
+A1
+A1
+A1
+A1
+
+A1
+A1
+A1
+A1
+A1
+
 BORPO
 border
 check
 
 RA
 
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
 FDFA
+
+A
+A
+A
+A
+
+A1
+A1
+A1
+A1
+A1
+
+A1
+A1
+A1
+A1
+A1
 
 CAPO
 on Swiss
@@ -4541,93 +4623,8 @@ A
 A
 A
 A
-A
-
-A1
-A1
-A1
-A1
-A1
 
 A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A1
-A1
-A1
-A1
-A1
-
-A
-A
-A
-A
-A
-
-A1
-A1
-A1
-A1
-A1
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A1
-A1
-A1
-A1
-A1
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
 A
 A
 A
@@ -4638,15 +4635,15 @@ OC
 
 142.512
 
-Migration
+34
 
-Type of data field
+VII. Links between applications
+Linked application data files (relatives: spouse,
+children)
+Linked application data files (group)
+Successive application data files from the the
+applicant
 
-SEM I
-statistics
-
-Reasons for the cancellation or the revocation
-(must be entered by hand)
 VI. Data in the event of extension of a visa
 Status information: extended
 On behalf of another Schengen state (which?)
@@ -4660,35 +4657,77 @@ the extended visa is valid for different territory
 from the original visa
 Category of the extended visa
 Reasons for the extension
-VII. Links between applications
-Linked application data files (relatives: spouse,
-children)
-Linked application data files (group)
-Successive application data files from the the
-applicant
 
-34
+Reasons for the cancellation or the revocation
+(must be entered by hand)
+
+Type of data field
+
+Migration
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+SEM I
+statistics
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
 
 SEM II
 Visa
 
-SEM IV
-asylum
+A2
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A2
+
+Asylum
+procedure
 
 Application
 of EU Dublin
 Ordinance
 
 A
-
-A
-
-A
-
-A
-A
-A
-
 A
 
 A
@@ -4701,19 +4740,9 @@ A
 A
 
 A
-A
 
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
+SEM IV
+asylum
 
 SEM III
 asylum
@@ -4721,8 +4750,21 @@ asylum
 A
 A
 
-Asylum
-procedure
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
 
 MIGRA and
 BORPO
@@ -4730,155 +4772,115 @@ as visa
 issuing
 authorities
 
+A
+A1
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
 BORPO
 border
 check
 
 A
-
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A2
 
 RA
 
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
 FDFA
+
+A
+A1
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
 
 CAPO
 on Swiss
 sovereign
 territory
 
-A2
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 A
 
 A
-A1
+A
+A
+A
+A
+A
+A
+A
 
 A
-A
-
-A
-A
-
-A
-A1
 
 fedpol
 OC
 
-A
+142.512
 
 Visa Information System-Ordinance
 
@@ -4887,7 +4889,7 @@ Annex 4
 (Art. 39)
 
 Amendment of another enactment
-…73
+...73
 
 73
 
