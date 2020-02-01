@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20190601-fr-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20200202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20200202-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 15 août 2018 (Etat le 1er juin 2019)
+du 15 août 2018 (Etat le 2 février 2020)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)1,
@@ -39,21 +39,18 @@ n’en disposent pas autrement.
 3 Les AAS sont mentionnés à l’annexe 1.
 4 L’ordonnance régit également la compétence de conclure des traités de portée
 
-mineure en relation avec les règlements (UE) no 514/20142 et (UE) no 515/20143.
-Art. 2
-
-Définitions
-
-On entend par:
+mineure en relation avec les règlements suivants de l’UE:
 a.
 
-court séjour: un séjour dans l’espace Schengen n’excédant pas 90 jours sur
-toute période de 180 jours;
+règlement (UE) no 514/20142;
 
 b.
 
-long séjour: un séjour dans l’espace Schengen excédant 90 jours sur toute
-période de 180 jours;
+règlement (UE) no 515/20143;
+
+c.
+
+règlement (CE) no 810/2009 (code des visas)4.5
 
 RO 2018 3087
 1
@@ -70,17 +67,39 @@ Règlement (UE) no 515/2014 du Parlement européen et du Conseil du 16 avril 201
 portant création, dans le cadre du Fonds pour la sécurité intérieure, de l’instrument de
 soutien financier dans le domaine des frontières extérieures et des visas et abrogeant la
 décision no 574/2007/CE, version du JO L 150 du 20.5.2014, p. 143.
+4
+Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009
+établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009,
+p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 188 du 12.7.2019,
+p. 25.
+5
+Nouvelle teneur selon le ch. I de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020
+(RO 2019 2633).
 
 1
 
 142.204
+Art. 2
 
 Migration
+
+Définitions
+
+On entend par:
+a.
+
+court séjour: un séjour dans l’espace Schengen n’excédant pas 90 jours sur
+toute période de 180 jours;
+
+b.
+
+long séjour: un séjour dans l’espace Schengen excédant 90 jours sur toute
+période de 180 jours;
 
 c.
 
 transit aéroportuaire: un passage par la zone internationale de transit des
-aéroports des États liés par l’un des AAS4 (États Schengen);
+aéroports des États liés par l’un des AAS6 (États Schengen);
 
 d.
 
@@ -114,20 +133,26 @@ Conditions d’entrée pour un court séjour
 
 1 Les conditions d’entrée pour un court séjour sont régies par l’art. 6 du code fron-
 
-tières Schengen5.
-2 Les moyens de subsistance visés à l’art. 6, par. 1, let. c, du code frontières Schen-
-
-gen sont notamment réputés suffisants s’il est garanti que l’étranger ne fera pas
+tières Schengen7.
+2 Les moyens de subsistance visés à l’art. 6, par. 1, let. c, du code frontières Schengen sont notamment réputés suffisants s’il est garanti que l’étranger ne fera pas
 appel à l’aide sociale pendant son séjour dans l’espace Schengen.
-3 Peuvent être acceptés comme preuves de moyens de subsistance suffisants (art. 14
 
-à 18):
-
-4
-5
+6
+7
 
 2
 
+Les accords d’association à Schengen sont mentionnés à l’annexe 1.
+Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les
+personnes (code frontières Schengen), version du JO L 77 du 23.3.2016, p. 1.
+
+Entrée et octroi de visas. O
+
+142.204
+
+3 Peuvent être acceptés comme preuves de moyens de subsistance suffisants (art. 14
+
+à 18):
 a.
 
 de l’argent en espèces;
@@ -144,19 +169,11 @@ d.
 
 une autre garantie.
 
-Les accords d’association à Schengen sont mentionnés à l’annexe 1.
-Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les
-personnes (code frontières Schengen), version du JO L 77 du 23.3.2016, p. 1.
-
-Entrée et octroi de visas. O
-
-142.204
-
 4 Dans les limites de leurs compétences, le Département fédéral des affaires étran-
 
 gères (DFAE) et le Secrétariat d’État aux migrations (SEM) peuvent, pour des
 motifs humanitaires, pour sauvegarder des intérêts nationaux ou en raison
-d’obligations internationales (art. 25 du code des visas6), accorder l’entrée en Suisse
+d’obligations internationales (art. 25 du code des visas8), accorder l’entrée en Suisse
 pour un court séjour aux ressortissants de pays tiers qui:
 a.
 
@@ -169,15 +186,15 @@ ont fait l’objet d’une objection d’un ou plusieurs États Schengen dans le
 cadre de la consultation Schengen (art. 22 du code des visas).
 
 5 Les personnes soumises à l’obligation de visa autorisées à entrer en Suisse en vertu
-de l’al. 4 reçoivent un visa dont la validité territoriale est limitée à la Suisse.
 
+de l’al. 4 reçoivent un visa dont la validité territoriale est limitée à la Suisse.
 Art. 4
 
 Conditions d’entrée pour un long séjour
 
 1 Pour un long séjour, l’étranger doit remplir, outre les conditions requises à l’art. 6,
 
-par. 1, let. a, d et e, du code frontières Schengen7, les conditions d’entrée suivantes:
+par. 1, let. a, d et e, du code frontières Schengen9, les conditions d’entrée suivantes:
 a.
 
 il doit, si nécessaire, avoir obtenu un visa de long séjour au sens de l’art. 9;
@@ -197,9 +214,8 @@ Conditions de transit aéroportuaire
 
 Pour un transit aéroportuaire, l’étranger doit remplir les conditions suivantes:
 
-6
-
-7
+8
+9
 
 a.
 
@@ -219,6 +235,15 @@ d.
 
 avoir un billet d’avion lui permettant de poursuivre son voyage jusqu’à destination et avoir effectué les réservations nécessaires;
 
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+Cf. note de bas de page relative à l’art. 3, al. 1.
+
+3
+
+142.204
+
+Migration
+
 e.
 
 ne pas être signalé aux fins de non-admission dans le Système d’information
@@ -228,17 +253,7 @@ f.
 
 ne pas être considéré comme une menace pour l’ordre public, la sécurité intérieure, la santé publique ou les relations internationales de la Suisse.
 
-Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009
-établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009,
-p. 1.
-Cf. note de bas de page relative à l’art. 3, al. 1.
-
-3
-
-142.204
 Art. 6
-
-Migration
 
 Document de voyage
 
@@ -293,20 +308,14 @@ retour de ses ressortissants;
 d.
 
 le document présente les éléments de sécurité requis conformément aux critères internationaux; sont notamment applicables les normes figurant à
-l’annexe 9 de la Convention du 7 décembre 1944 relative à l’aviation internationale8.
+l’annexe 9 de la Convention du 7 décembre 1944 relative à l’aviation internationale10.
 
 5 Le SEM peut, dans des cas dûment justifiés, reconnaître des documents de voyage
 
 en dérogation à l’al. 4. Il peut notamment le faire lorsqu’un État a délivré un document de voyage à une personne séjournant légalement dans cet État sans pour autant
 en être ressortissante.
-Art. 7
 
-Exceptions à l’obligation du document de voyage
-
-Le SEM peut, dans des cas dûment justifiés, autoriser des exceptions à l’obligation
-du document de voyage, notamment pour des motifs humanitaires ou pour sauvegarder des intérêts nationaux.
-
-8
+10
 
 4
 
@@ -314,33 +323,39 @@ RS 0.748.0
 
 Entrée et octroi de visas. O
 
-Art. 8
+Art. 7
 
 142.204
 
+Exceptions à l’obligation du document de voyage
+
+Le SEM peut, dans des cas dûment justifiés, autoriser des exceptions à l’obligation
+du document de voyage, notamment pour des motifs humanitaires ou pour sauvegarder des intérêts nationaux.
+Art. 8
+
 Obligation de visa pour un court séjour
 
-1 Les ressortissants des États énumérés à l’annexe I du règlement (UE) 2018/18069
+1 Les ressortissants des États énumérés à l’annexe I du règlement (UE) 2018/180611
 
-sont soumis à l’obligation de visa de court séjour.10
+sont soumis à l’obligation de visa de court séjour.12
 2 Sont libérées de l’obligation de visa de court séjour, en dérogation à l’al. 1, les
+
 personnes suivantes:
 
-9
-
-10
 11
-12
 
+12
 13
 14
+
 15
+16
 
 a.
 
 les titulaires d’un document de voyage valable et reconnu, ainsi que d’un visa de long séjour ou d’un titre de séjour en cours de validité délivré par un
 État Schengen (art. 6, par. 1, let. b, et 39, par. 1, let. a, du code frontières
-Schengen11);
+Schengen13);
 
 b.
 
@@ -361,23 +376,15 @@ e.
 les écoliers en provenance d’un État non-membre de l’Union européenne
 (UE) ou de l’Association européenne de libre-échange (AELE) qui sont domiciliés dans un État membre de l’UE ou de l’AELE, pour autant que leurs
 noms figurent sur la liste des écoliers délivrée ou authentifiée par les autorités compétentes de l’État concerné, conformément à la décision
-94/795/JAI12;
+94/795/JAI14;
 
 f.
 
 les titulaires d’un titre de voyage pour réfugiés valable délivré par un État
 membre de l’UE ou de l’AELE conformément à l’accord du 15 octobre 1946
-concernant la délivrance d’un titre de voyage à des réfugiés13 relevant de la
-compétence du Comité intergouvernemental pour les réfugiés ou à la Convention du 28 juillet 1951 relative au statut des réfugiés14, pour autant qu’ils
+concernant la délivrance d’un titre de voyage à des réfugiés15 relevant de la
+compétence du Comité intergouvernemental pour les réfugiés ou à la Convention du 28 juillet 1951 relative au statut des réfugiés16, pour autant qu’ils
 séjournent dans cet État;
-
-g.
-
-les titulaires d’un titre de voyage pour apatrides valable délivré par un État
-membre de l’UE ou de l’AELE, pour autant qu’ils séjournent dans cet État,
-conformément à la Convention du 28 septembre 1954 relative au statut des
-apatrides15.
-
 Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018
 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour
 franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, version du JO L 303 du 28.11.2018, p. 1.
@@ -389,18 +396,23 @@ Conseil sur la base de l’article K.3 paragraphe 2 point b) du traité sur l’
 en ce qui concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant dans un État membre (94/795/JAI), version du JO L 327 du 19.12.1994, p. 1.
 RS 0.142.37
 RS 0.142.30
-RS 0.142.40
 
 5
 
 142.204
+g.
 
 Migration
+
+les titulaires d’un titre de voyage pour apatrides valable délivré par un État
+membre de l’UE ou de l’AELE, pour autant qu’ils séjournent dans cet État,
+conformément à la Convention du 28 septembre 1954 relative au statut des
+apatrides17.
 
 3 Les ressortissants des États et des autres entités territoriales énumérés à l’annexe II
 
 du règlement (UE) 2018/1806, ainsi que les groupes de citoyens britanniques énumérés au point 3 de cette annexe, ne sont pas soumis à l’obligation de visa de court
-séjour.16
+séjour.18
 4 En dérogation à l’al. 3, les séjours en vue de l’exercice d’une activité lucrative sont
 
 soumis aux règles suivantes:
@@ -435,8 +447,25 @@ sexe ou l’aménagement ou l’entretien paysager.
 
 Suisse est informée de la conclusion d’un accord sur la levée de l’obligation de visa
 entre l’UE et l’un des États ou l’une des entités territoriales énumérés à l’annexe II
-du règlement (UE) 2018/1806.17
+du règlement (UE) 2018/1806.19
+
+17
+18
+19
+
+6
+
+RS 0.142.40
+Nouvelle teneur selon le ch. I de l’O du 16 janv. 2019, en vigueur depuis le 15 fév. 2019
+(RO 2019 431).
+Nouvelle teneur selon le ch. I de l’O du 16 janv. 2019, en vigueur depuis le 15 fév. 2019
+(RO 2019 431).
+
+Entrée et octroi de visas. O
+
 Art. 9
+
+142.204
 
 Obligation de visa pour un long séjour
 
@@ -447,21 +476,7 @@ l’UE ni de l’AELE sont soumis à l’obligation de visa de long séjour.
 
 ressortissants des États suivants: Andorre, Brunei Darussalam, Cité du Vatican,
 Japon, Malaisie, Monaco, Nouvelle-Zélande, Saint-Marin et Singapour.
-16
-17
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 16 janv. 2019, en vigueur depuis le 15 fév. 2019
-(RO 2019 431).
-Nouvelle teneur selon le ch. I de l’O du 16 janv. 2019, en vigueur depuis le 15 fév. 2019
-(RO 2019 431).
-
-Entrée et octroi de visas. O
-
 Art. 10
-
-142.204
 
 Obligation de visa de transit aéroportuaire
 
@@ -472,7 +487,7 @@ libérés de l’obligation de visa de transit aéroportuaire dans la mesure où
 
 a.
 
-les ressortissants des États mentionnés dans l’annexe IV du code des visas18
+les ressortissants des États mentionnés dans l’annexe IV du code des visas20
 (art. 3, par. 1, du code des visas);
 
 b.
@@ -493,24 +508,42 @@ a.
 les titulaires d’un titre de séjour en cours de validité, délivré par un État
 membre de l’UE ou de l’AELE;
 
-b.
+b.21 les ressortissants d’un État qui n’est membre ni de l’UE ni de l’AELE titulaires de l’un des titres de séjour suivants:
+1. titre de séjour en cours de validité délivré par Andorre, le Canada, les
+États-Unis, le Japon ou Saint-Marin, conformément à l’annexe V du
+code des visas, et garantissant à son titulaire un droit de réadmission inconditionnel,
+2. titre de séjour en cours de validité pour un pays ou territoire d’outremer des Pays-Bas (Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius et Saba);
+c.22 les ressortissants d’un État qui n’est membre ni de l’UE ni de l’AELE titulaires d’un visa valable pour l’un des États ci-après:
+1. État membre de l’UE qui ne reprend pas le code des visas ou qui
+n’applique pas encore l’intégralité de ses dispositions,
+20
+21
+22
 
-les ressortissants d’un État qui n’est membre ni de l’UE ni de l’AELE, titulaires d’un titre de séjour en cours de validité délivré par Andorre, le Canada, les États-Unis d’Amérique, le Japon ou Saint-Marin, conformément à la
-liste figurant à l’annexe V du code des visas;
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+Nouvelle teneur selon le ch. I de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020
+(RO 2019 2633).
+Nouvelle teneur selon le ch. I de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020
+(RO 2019 2633).
 
-c.
+7
 
-les ressortissants d’un État qui n’est membre ni de l’UE, ni de l’AELE, titulaires d’un visa en cours de validité pour un État de l’UE ou de l’AELE, ou
-pour le Canada, les États-Unis d’Amérique ou le Japon; si ces ressortissants
-effectuent leur voyage de retour après expiration dudit visa, la dérogation à
-l’obligation du visa n’est applicable que s’ils reviennent du pays qui a octroyé le visa;
+142.204
+2.
+3.
+
+Migration
+
+Canada, États-Unis ou Japon,
+pays ou territoire d’outre-mer des Pays-Bas (Aruba, Curaçao, Sint
+Maarten, Bonaire, Sint Eustatius et Saba);
 
 d.
 
 les membres de la famille de ressortissants d’un État membre de l’UE visés à
 l’annexe I, art. 3, de l’Accord du 21 juin 1999 entre la Confédération suisse,
 d’une part, et la Communauté européenne et ses États membres, d’autre part,
-sur la libre circulation des personnes (accord sur la libre circulation des personnes)19;
+sur la libre circulation des personnes (accord sur la libre circulation des personnes)23;
 
 e.
 
@@ -520,24 +553,14 @@ des États mentionnés à l’al. 2;
 f.
 
 les membres d’équipage des avions qui sont ressortissants d’un État partie à
-la Convention du 7 décembre 1944 relative à l’aviation civile internationale20.
+la Convention du 7 décembre 1944 relative à l’aviation civile internationale24.
 
+4bis Si les personnes visées à l’al. 4, let. c, effectuent leur voyage de retour après
+
+l’expiration de leur visa, l’exemption de l’obligation de visa n’est applicable que
+s’ils reviennent de l’État qui l’a délivré.25
 5 Les passagers d’aéronefs libérés de l’obligation de visa en vertu des art. 8 et 9 sont
-
 également libérés de l’obligation de visa de transit aéroportuaire.
-18
-19
-20
-
-Cf. note de bas de page relative à l’art. 3, al. 4.
-RS 0.142.112.681
-RS 0.748.0
-
-7
-
-142.204
-
-Migration
 
 Section 3
 
@@ -562,7 +585,7 @@ Application des dispositions du code des visas
 
 1 Les procédures et conditions d’octroi des visas de court séjour et de transit aéro-
 
-portuaire sont régies par les dispositions du titre III (art. 4 à 36) du code des visas21.
+portuaire sont régies par les dispositions du titre III (art. 4 à 36) du code des visas26.
 2 Ces dispositions sont complétées par les art. 13 à 19.
 
 Art. 13
@@ -571,7 +594,26 @@ Empreintes digitales
 
 1 Les empreintes digitales des demandeurs d’un visa de court séjour sont relevées
 
-selon l’ordonnance VIS du 18 décembre 201322.
+selon l’ordonnance VIS du 18 décembre 201327.
+23
+24
+25
+26
+27
+
+8
+
+RS 0.142.112.681
+RS 0.748.0
+Introduit par le ch. I de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020
+(RO 2019 2633).
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+RS 142.512
+
+Entrée et octroi de visas. O
+
+142.204
+
 2 Elles peuvent en outre être utilisées pour établir l’identité du demandeur confor-
 
 mément à l’art. 102, al. 1, LEI.
@@ -587,16 +629,9 @@ ou morale solvable qui a son domicile ou son siège en Suisse. Le consentement �
 du conjoint des personnes physiques mariées est requis. Les partenaires enregistrés
 sont également soumis à cette réglementation.
 2 Lorsqu’un étranger ne peut se prévaloir de l’accord sur la libre circulation des
-
-personnes23, les organes de contrôle à la frontière peuvent exiger une déclaration de
+personnes28, les organes de contrôle à la frontière peuvent exiger une déclaration de
 prise en charge.
 3 Peuvent se porter garant:
-
-21
-22
-23
-
-8
 
 a.
 
@@ -611,15 +646,7 @@ c.
 
 les personnes morales inscrites au registre du commerce.
 
-Cf. note de bas de page relative à l’art. 3, al. 4.
-RS 142.512
-RS 0.142.112.681
-
-Entrée et octroi de visas. O
-
 Art. 15
-
-142.204
 
 Étendue de la prise en charge
 
@@ -641,10 +668,8 @@ les frais de retour.
 
 2 La déclaration de prise en charge est irrévocable.
 3 L’engagement commence à courir à la date d’entrée dans l’espace Schengen et
-
 prend fin douze mois après cette date.
 4 Le remboursement des frais non couverts nés pendant la durée de l’engagement
-
 peut être exigé pendant cinq ans.
 5 Le montant de la garantie est fixé à 30 000 francs pour toute personne voyageant à
 
@@ -656,6 +681,17 @@ Procédure de déclaration de prise en charge
 1 L’instance cantonale ou communale compétente contrôle la déclaration de prise en
 
 charge.
+
+28
+
+RS 0.142.112.681
+
+9
+
+142.204
+
+Migration
+
 2 Elle peut, pour de justes motifs, au cas par cas, donner des renseignements concer-
 
 nant la déclaration de prise en charge aux autorités concernées, notamment aux
@@ -666,7 +702,7 @@ Assurance médicale de voyage
 
 1 Les demandeurs d’un visa de court séjour doivent prouver qu’ils sont titulaires
 
-d’une assurance médicale de voyage au sens de l’art. 15 du code des visas24.
+d’une assurance médicale de voyage au sens de l’art. 15 du code des visas29.
 2 Sont libérés de l’obligation de souscrire une assurance médicale de voyage:
 
 a.
@@ -687,22 +723,13 @@ Autres garanties
 L’étranger peut, avec l’assentiment des autorités compétentes en matière d’autorisation, apporter la preuve qu’il dispose des moyens de subsistance suffisants
 (art. 3, al. 2) au moyen d’une garantie bancaire établie par une banque suisse ou
 d’autres garanties similaires.
-24
-
-Cf. note de bas de page relative à l’art. 3, al. 4.
-
-9
-
-142.204
 Art. 19
-
-Migration
 
 Émolument de visa
 
 Pour le traitement d’une demande de visa de court séjour ou de transit aéroportuaire,
-un émolument est perçu conformément à l’art. 16 du code des visas25 et au tarif des
-émoluments LEI du 24 octobre 2007 (Oem-LEI)26.
+un émolument est perçu conformément à l’art. 16 du code des visas30 et au tarif des
+émoluments LEI du 24 octobre 2007 (Oem-LEI)31.
 Art. 20
 
 Délégation de tâches dans le cadre de la procédure de visa
@@ -714,9 +741,16 @@ l’art. 98b LEI le sont uniquement à des prestataires de services externes qui
 
 DFAE conclut une convention avec les prestataires de services chargés
 d’effectuer certaines tâches dans le cadre de la procédure de visa, conformément à
-l’art. 43, par. 2, et à l’annexe X du code des visas27.
+l’art. 43, par. 2, et à l’annexe X du code des visas32.
 
 3 Il appartient au DFAE:
+
+29
+30
+31
+32
+
+10
 
 a.
 
@@ -726,6 +760,15 @@ b.
 
 de vérifier le respect des conditions et modalités fixées dans la convention
 visée à l’al. 2;
+
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+RS 142.209
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+
+Entrée et octroi de visas. O
+
+142.204
 
 c.
 
@@ -745,28 +788,15 @@ de garantir que les données transmises par voie électronique aux représentati
 
 des États Schengen, partager le même prestataire de services. Dans ce cas, les tâches
 visées à l’al. 3 sont effectuées en collaboration.
-5 Les prestataires de services externes peuvent percevoir des émoluments pour leurs
+5 Les prestataires de services externes peuvent percevoir pour leurs services, en plus
 
-services, en plus des émoluments usuels pour l’octroi du visa, selon le principe de la
-couverture des frais effectifs. Conformément à l’art. 17, par. 4, du code des visas,
-l’émolument prélevé ne peut dépasser la moitié de l’émolument perçu pour
-l’établissement du visa.
+des émoluments usuels pour l’octroi du visa, les émoluments prévus à l’art. 17,
+par. 4, 4bis et 4ter, du code des visas, selon le principe de la couverture des frais
+effectifs.33
 6 Conformément à l’art. 42 du code des visas, les consuls honoraires peuvent égale-
 
 ment accomplir tout ou partie des tâches prévues à l’art. 43, par. 6, du code des
 visas.
-
-25
-26
-27
-
-10
-
-Cf. note de bas de page relative à l’art. 3, al. 4.
-RS 142.209
-Cf. note de bas de page relative à l’art. 3, al. 4.
-
-Entrée et octroi de visas. O
 
 Section 4
 
@@ -775,8 +805,6 @@ Visa de long séjour
 Art. 21
 
 Octroi d’un visa de long séjour
-
-142.204
 
 1 Un visa de long séjour est octroyé dans les cas suivants:
 
@@ -795,6 +823,9 @@ entrée en Suisse selon l’art. 4, al. 2;
 
 2 Un visa de retour est octroyé:
 
+33
+34
+
 a.
 
 si la personne remplit les conditions de séjour en Suisse mais ne dispose
@@ -808,9 +839,18 @@ l’art. 17, al. 2, LEI, ou
 c.
 
 si les conditions visées aux art. 7 et 9 de l’ordonnance du 14 novembre 2012
-sur l’établissement de documents de voyage pour étrangers28 sont remplies.
+sur l’établissement de documents de voyage pour étrangers34 sont remplies.
 
+Nouvelle teneur selon le ch. I de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020
+(RO 2019 2633).
+RS 143.5
+
+11
+
+142.204
 Art. 22
+
+Migration
 
 Compétence territoriale des représentations suisses à l’étranger
 
@@ -843,17 +883,7 @@ d’autres vérifications.
 
 Le SEM peut cependant dans des circonstances exceptionnelles renoncer à cette
 obligation.
-
-28
-
-RS 143.5
-
-11
-
-142.204
 Art. 24
-
-Migration
 
 Documents à joindre à la demande de visa de long séjour
 
@@ -864,7 +894,7 @@ Art. 25
 Émolument de visa
 
 Pour le traitement d’une demande de visa de long séjour, un émolument est perçu
-conformément à l’Oem-LEI29.
+conformément à l’Oem-LEI35.
 Art. 26
 
 Empreintes digitales
@@ -883,13 +913,21 @@ Art. 27
 Durée de validité du visa de long séjour
 
 1 La durée de validité d’un visa de long séjour est de 90 jours au plus.
-2 En dérogation à l’al. 1 et conformément à l’art. 18, par. 2, de la Convention d’ap-
+35
 
-plication de l’accord de Schengen30, un visa de long séjour d’une durée de validité
+12
+
+RS 142.209
+
+Entrée et octroi de visas. O
+
+142.204
+
+2 En dérogation à l’al. 1 et conformément à l’art. 18, par. 2, de la Convention d’application de l’accord de Schengen36, un visa de long séjour d’une durée de validité
 de 120 jours peut être octroyé aux étrangers qui exercent une activité lucrative en
 Suisse durant un total de quatre mois au maximum sur une période de douze mois
 (art. 19, al. 4, let. a, de l’O du 24 oct. 2007 relative à l’admission, au séjour et à
-l’exercice d’une activité lucrative31).
+l’exercice d’une activité lucrative37).
 
 Section 5
 
@@ -899,31 +937,9 @@ Art. 28
 
 Franchissement de la frontière
 
-L’entrée en Suisse et la sortie de Suisse sont régies par le code frontières Schengen32. Sont réservées les dispositions de la loi du 18 mars 2005 sur les douanes33 et
+L’entrée en Suisse et la sortie de Suisse sont régies par le code frontières Schengen38. Sont réservées les dispositions de la loi du 18 mars 2005 sur les douanes39 et
 les dispositions d’exécution y relatives.
-
-29
-30
-
-31
-32
-33
-
-12
-
-RS 142.209
-Convention d’application de l’Accord de Schengen du 14 juin 1985 entre les gouvernements des États de l’Union économique Benelux, de la République fédérale d’Allemagne
-et de la République française relatif à la suppression graduelle des contrôles aux frontières
-communes; JO L 239 du 22.9.2000 p. 19.
-RS 142.201
-Cf. note de bas de page relative à l’art. 3, al. 1.
-RS 631.0
-
-Entrée et octroi de visas. O
-
 Art. 29
-
-142.204
 
 Frontières extérieures Schengen
 
@@ -934,7 +950,7 @@ l’Office fédéral de l’aviation civile, les frontières extérieures Scheng
 2 Les contrôles d’identité aux frontières extérieures Schengen à l’entrée en Suisse et
 
 à la sortie de Suisse par les voies terrestre et aérienne sont régis par l’art. 8 et
-l’annexe VI, ch. 1 et 2, du code frontières Schengen34.
+l’annexe VI, ch. 1 et 2, du code frontières Schengen40.
 3 L’entrée
 
 par un aérodrome qui n’est pas désigné comme frontière extérieure
@@ -944,7 +960,7 @@ Art. 30
 
 Réintroduction des contrôles aux frontières intérieures
 
-1 Lorsque les conditions prévues à l’art. 25, par. 1, du code frontières Schengen35
+1 Lorsque les conditions prévues à l’art. 25, par. 1, du code frontières Schengen41
 
 sont remplies, le Conseil fédéral décide de la réintroduction des contrôles aux frontières intérieures.
 2 En cas d’urgence, le DFJP ordonne les mesures immédiates nécessaires en vue de
@@ -953,7 +969,30 @@ réintroduire les contrôles aux frontières. Il en informe aussitôt le Conseil
 3 Les contrôles aux frontières intérieures sont exécutés par le Corps des gardes-
 
 frontière (Cgfr) en accord avec les cantons frontaliers.
+
+36
+
+37
+38
+39
+40
+41
+
+Convention d’application de l’Accord de Schengen du 14 juin 1985 entre les gouvernements des États de l’Union économique Benelux, de la République fédérale d’Allemagne
+et de la République française relatif à la suppression graduelle des contrôles aux frontières
+communes; JO L 239 du 22.9.2000 p. 19.
+RS 142.201
+Cf. note de bas de page relative à l’art. 3, al. 1.
+RS 631.0
+Cf. note de bas de page relative à l’art. 3, al. 1.
+Cf. note de bas de page relative à l’art. 3, al. 1.
+
+13
+
+142.204
 Art. 31
+
+Migration
 
 Compétence pour le contrôle des personnes
 
@@ -964,27 +1003,11 @@ rieures et intérieures.
 
 mène cette activité soit dans le cadre de ses tâches ordinaires, soit en application des
 accords conclus entre le Département fédéral des finances et les cantons (art. 9, al. 2,
-LEI et art. 97 de la loi du 18 mars 2005 sur les douanes36).
-3 …37
+LEI et art. 97 de la loi du 18 mars 2005 sur les douanes42).
+3 ...43
 4 Les cantons peuvent habiliter le Cgfr à rendre et à notifier la décision de renvoi
 
 visée à l’art. 64, al. 1, let. a et b, LEI.
-
-34
-35
-36
-37
-
-Cf. note de bas de page relative à l’art. 3, al. 1.
-Cf. note de bas de page relative à l’art. 3, al. 1.
-RS 631.0
-Abrogé par le ch. I de l’O du 1er mai 2019, avec effet au 1er juin 2019 (RO 2019 1435).
-
-13
-
-142.204
-
-Migration
 
 Section 6
 Devoir de diligence et de prise en charge incombant aux entreprises
@@ -1030,9 +1053,21 @@ d.
 taires:
 a.
 
+42
+43
+
+14
+
 lorsque la liaison de transport présente un risque migratoire important, ou
 
+RS 631.0
+Abrogé par le ch. I de l’O du 1er mai 2019, avec effet au 1er juin 2019 (RO 2019 1435).
+
+Entrée et octroi de visas. O
+
 b.
+
+142.204
 
 lorsque le nombre de personnes qui ne disposent pas d’un document de
 voyage, d’un visa ou d’un titre de séjour requis lors de l’entrée dans l’espace
@@ -1049,9 +1084,6 @@ Modalités de la coopération
 1 Les modalités de la coopération au sens de l’art. 94, al. 1, LEI comprennent no-
 
 tamment:
-
-14
-
 a.
 
 la collaboration du SEM à la formation et au perfectionnement professionnels concernant les dispositions légales applicables et les méthodes visant à
@@ -1061,10 +1093,6 @@ et titres de séjour requis;
 b.
 
 les conseils du SEM en matière de prévention et d’identification de falsifications de pièces d’identité et de visas;
-
-Entrée et octroi de visas. O
-
-142.204
 
 c.
 
@@ -1089,30 +1117,13 @@ Autorités compétentes
 Art. 34
 
 Conclusion de traités internationaux liés au système d’entrée
-et de sortie et au Fonds pour la sécurité intérieure38
+et de sortie et au Fonds pour la sécurité intérieure44
 
 1 Le SEM est compétent pour conclure des traités internationaux en vue de la reprise
 
-d’actes d’exécution que la Commission européenne a édictés aux fins du développement et de la mise en œuvre technique du système d’entrée et de sortie conformément à l’art. 36 du règlement (UE) 2017/222639, pour autant que ces traités soient
-de portée mineure au sens de l’art. 7a de la loi du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration (LOGA)40.
-2 Il est compétent pour conclure des traités internationaux en vue de la reprise
-
-d’actes d’exécution de la Commission européenne qui concernent les procédures de
-compte rendu sur le soutien opérationnel dans le cadre des programmes nationaux
-des États Schengen et sont édictés sur la base de l’art. 10, par. 6, et de l’art. 11,
-par. 6, du règlement (UE) no 515/201441, pour autant que ces traités soient de portée
-mineure au sens de l’art. 7a LOGA.
-2bis Il est compétent pour conclure des traités internationaux en vue de la reprise
-d’actes délégués de la Commission européenne qui concernent la mise en place d’un
-programme de développement de systèmes informatiques permettant la gestion des
-flux migratoires aux frontières extérieures Schengen et qui sont édictés sur la base
-
-38
-39
-
-40
-41
+d’actes d’exécution que la Commission européenne a édictés aux fins du développement et de la mise en œuvre technique du système d’entrée et de sortie conformément à l’art. 36 du règlement (UE) 2017/222645, pour autant que ces traités soient
+44
+45
 
 Nouvelle teneur selon le ch. I de l’O du 13 févr. 2019, en vigueur depuis le 1er avr. 2019
 (RO 2019 907).
@@ -1122,8 +1133,6 @@ tiers qui franchissent les frontières extérieures des États membres et portan
 des conditions d’accès à l’EES à des fins répressives, et modifiant la convention
 d’application de l’accord de Schengen et les règlements (CE) no 767/2008 et (UE)
 no 1077/2011, JO L 327 du 9.12.2017, p. 20.
-RS 172.010
-Cf. note de bas de page relative à l’art. 1, al. 4.
 
 15
 
@@ -1131,13 +1140,25 @@ Cf. note de bas de page relative à l’art. 1, al. 4.
 
 Migration
 
+de portée mineure au sens de l’art. 7a de la loi du 21 mars 1997 sur l’organisation du
+gouvernement et de l’administration (LOGA)46.
+2 Il est compétent pour conclure des traités internationaux en vue de la reprise
+d’actes d’exécution de la Commission européenne qui concernent les procédures de
+compte rendu sur le soutien opérationnel dans le cadre des programmes nationaux
+des États Schengen et sont édictés sur la base de l’art. 10, par. 6, et de l’art. 11,
+par. 6, du règlement (UE) no 515/201447, pour autant que ces traités soient de portée
+mineure au sens de l’art. 7a LOGA.
+2bis Il est compétent pour conclure des traités internationaux en vue de la reprise
+d’actes délégués de la Commission européenne qui concernent la mise en place d’un
+programme de développement de systèmes informatiques permettant la gestion des
+flux migratoires aux frontières extérieures Schengen et qui sont édictés sur la base
 de l’art. 5, par. 5, let. b, et des art. 15 et 17 du règlement (UE) no 515/2014, pour
-autant que ces traités soient de portée mineure au sens de l’art. 7a LOGA.42
+autant que ces traités soient de portée mineure au sens de l’art. 7a LOGA.48
 3 Il est compétent pour conclure des traités internationaux en vue de la reprise
-
 d’actes délégués ou d’actes d’exécution de la Commission européenne relatifs au
-règlement (UE) no 514/201443, pour autant que ces traités soient de portée mineure
-au sens de l’art. 7a LOGA, et qu’ils concernent:44
+règlement (UE) no 514/201449, pour autant que ces traités soient de portée mineure
+au sens de l’art. 7a LOGA, et qu’ils concernent:50
+
 a.
 
 le signalement des irrégularités financières et qu’ils soient édictés sur la base
@@ -1159,40 +1180,27 @@ les conditions et les modalités auxquelles doit satisfaire le système
 d’échange électronique de données et qu’ils soient édictés sur la base de
 l’art. 24, par. 5, du règlement (UE) no 514/2014;
 
-dbis.45 les conditions minimales pour la désignation des autorités responsables en
+dbis.51 les conditions minimales pour la désignation des autorités responsables en
 ce qui concerne l’environnement interne, les activités de contrôle,
 l’information et la communication, ainsi que le suivi, de même que les règles
 relatives aux procédures concernant la désignation ou visant à y mettre un
 terme, et qu’ils soient édictés sur la base de l’art. 26, par. 4, let. a, du règlement (UE) no 514/2014;
-dter.46 les règles relatives à la supervision des autorités responsables, ainsi que la
-procédure de réexamen de leur désignation, et qu’ils soient édictés sur la
-base de l’art. 26, par. 4, let. b, du règlement (UE) no 514/2014;
-dquater.47 les obligations des autorités responsables en ce qui concerne
-l’intervention publique et la teneur de leurs responsabilités en matière de
-gestion et de contrôle et qu’ils soient édictés sur la base de l’art. 26, par. 4,
-let. c, du règlement (UE) no 514/2014;
-e.
 
-42
-43
-44
-45
 46
 47
+48
+49
+50
+51
 
 16
 
-les procédures et les règles nécessaires pour parvenir à une application uniforme des contrôles exercés par les autorités responsables et qu’ils soient
-édictés sur la base de l’art. 27, par. 5, du règlement (UE) no 514/2014;
-
+RS 172.010
+Cf. note de bas de page relative à l’art. 1, al. 4, let. b.
 Introduit par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
 (RO 2019 153).
-Cf. note de bas de page relative à l’art. 1, al. 4.
+Cf. note de bas de page relative à l’art. 1, al. 4, let. a.
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
-(RO 2019 153).
-Introduite par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
-(RO 2019 153).
-Introduite par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
 (RO 2019 153).
 Introduite par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
 (RO 2019 153).
@@ -1200,6 +1208,18 @@ Introduite par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév
 Entrée et octroi de visas. O
 
 142.204
+
+dter.52 les règles relatives à la supervision des autorités responsables, ainsi que la
+procédure de réexamen de leur désignation, et qu’ils soient édictés sur la
+base de l’art. 26, par. 4, let. b, du règlement (UE) no 514/2014;
+dquater.53 les obligations des autorités responsables en ce qui concerne
+l’intervention publique et la teneur de leurs responsabilités en matière de
+gestion et de contrôle et qu’ils soient édictés sur la base de l’art. 26, par. 4,
+let. c, du règlement (UE) no 514/2014;
+e.
+
+les procédures et les règles nécessaires pour parvenir à une application uniforme des contrôles exercés par les autorités responsables et qu’ils soient
+édictés sur la base de l’art. 27, par. 5, du règlement (UE) no 514/2014;
 
 f.
 
@@ -1230,7 +1250,7 @@ j.
 les modèles selon lesquels les rapports annuels et finaux de mise en œuvre
 sont rédigés et qu’ils soient édictés sur la base de l’art. 54, par. 8, du règlement (UE) no 514/2014.
 
-Art. 34a48
+Art. 34a54
 
 Conclusion de traités internationaux liés au système européen
 d’autorisation et d’information concernant les voyages
@@ -1238,15 +1258,32 @@ d’autorisation et d’information concernant les voyages
 1 Le SEM est compétent pour conclure des traités internationaux en vue de la reprise
 
 d’actes d’exécution de la Commission européenne relatifs au règlement (UE)
-2018/124049, pour autant que les actes d’exécution soient édictés sur la base des
+2018/124055, pour autant que les actes d’exécution soient édictés sur la base des
 articles et paragraphes suivants du règlement (UE) 2018/1240, que ces traités soient
-de portée mineure au sens de l’art. 7a LOGA50 et qu’ils concernent les domaines
+de portée mineure au sens de l’art. 7a LOGA56 et qu’ils concernent les domaines
 suivants:
+52
+53
+54
+55
 
-48
-49
+56
 
-50
+Introduite par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
+(RO 2019 153).
+Introduite par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 1er fév. 2019
+(RO 2019 153).
+Introduit par le ch. I de l’O du 13 févr. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 907).
+Règlement (UE) 2018/1240 du 12 septembre 2018 portant création d’un système européen d’information et d’autorisation concernant les voyages (ETIAS) et modifiant les règlements (UE) no 1077/2011, (UE) no 515/2014, (UE) 2016/399, (UE) 2016/1624 et (UE)
+2017/2226, version du JO L 236 du 19.9.2018, p. 1
+RS 172.010
+
+17
+
+142.204
+
+Migration
 
 a.
 
@@ -1273,17 +1310,6 @@ fonctionnement (art. 27, par. 5);
 e.
 
 les exigences en matière de risques (art. 33, par. 3);
-Introduit par le ch. I de l’O du 13 févr. 2019, en vigueur depuis le 1er avr. 2019
-(RO 2019 907).
-Règlement (UE) 2018/1240 du 12 septembre 2018 portant création d’un système européen d’information et d’autorisation concernant les voyages (ETIAS) et modifiant les règlements (UE) no 1077/2011, (UE) no 515/2014, (UE) 2016/399, (UE) 2016/1624 et (UE)
-2017/2226, version du JO L 236 du 19.9.2018, p. 1
-RS 172.010
-
-17
-
-142.204
-
-Migration
 
 f.
 
@@ -1321,6 +1347,9 @@ le plan type de sécurité et le plan type de continuité des activités et de r
 m. les mesures nécessaires au développement et à la mise en œuvre technique
 du système central ETIAS, des interfaces uniformes nationales, de l’infrastructure de communication et du portail pour les transporteurs (art. 73,
 par. 3, let. b);
+
+18
+
 n.
 
 le dispositif et les procédures de contrôle de qualité des données dans le système central ETIAS ainsi que les exigences relatives au respect de la qualité
@@ -1340,15 +1369,16 @@ q.
 
 les spécifications de la solution technique permettant de générer les statistiques (art. 92, par. 8).
 
+Entrée et octroi de visas. O
+
+142.204
+
 2 Le SEM est compétent pour conclure des traités internationaux en vue de la reprise
 
 d’actes délégués de la Commission européenne relatifs au règlement (UE)
 2018/1240, pour autant que les actes délégués soient édictés sur la base des articles
 et paragraphes suivants du règlement (UE) 2018/1240, que ces traités soient de
 portée mineure au sens de l’art. 7a LOGA et qu’ils concernent les domaines suivants:
-
-18
-
 a.
 
 les exigences du service de comptes sécurisés permettant aux demandeurs de
@@ -1371,10 +1401,6 @@ e.
 
 les méthodes et la procédure de paiement des droits d’autorisation de voyage
 ainsi que la modification du montant de ces droits (art. 18, par. 4);
-
-Entrée et octroi de visas. O
-
-142.204
 
 f.
 
@@ -1415,11 +1441,53 @@ la prolongation de la période durant laquelle l’utilisation de l’ETIAS est 
 m. la prolongation de la période de franchise (art. 83, par. 3);
 n.
 
-Art. 35
-
 la définition précise du soutien financier auquel peuvent prétendre les États
 Schengen pour les dépenses afférentes à la personnalisation et à l’automatisation des vérifications aux frontières en vue de mettre en œuvre l’ETIAS
 (art. 85, par. 3).
+
+19
+
+142.204
+Art. 34b57
+
+Migration
+
+Conclusion de traités internationaux liés au code des visas
+
+Le SEM est compétent pour conclure des traités internationaux en vue de la reprise
+d’actes d’exécution de la Commission européenne relatifs au code des visas58, pour
+autant que ces traités soient de portée mineure au sens de l’art. 7a LOGA59 et pour
+autant que les actes d’exécution soient édictés sur la base des articles et paragraphes
+suivants du code des visas et qu’ils concernent les domaines suivants:
+a.
+
+l’adoption d’une liste harmonisée des documents justificatifs à utiliser dans
+chaque arrondissement consulaire (art. 14, par. 5bis);
+
+b.
+
+les conditions applicables à la délivrance des visas à entrées multiples dans
+chaque arrondissement consulaire concerné (art. 24, par. 2quinquies);
+
+c.
+
+les règles applicables pour remplir la vignette-visa (art. 27, par. 1);
+
+d.
+
+les modalités d’apposition de la vignette-visa (art. 29, par. 1bis);
+
+e.
+
+les instructions opérationnelles relatives à la délivrance aux marins de visas
+aux frontières extérieures de Schengen (art. 36, par. 2bis);
+
+f.
+
+les instructions relatives à l’application pratique du code des visas (art. 51).
+
+Art. 35
+
 Secrétariat d’État aux migrations
 
 1 Le SEM est compétent pour autoriser ou refuser l’entrée en Suisse. Sont réservées
@@ -1430,6 +1498,13 @@ selon l’art. 39.
 3 Il a compétence pour toutes les tâches non dévolues à d’autres instances fédérales,
 
 notamment pour les tâches suivantes:
+
+57
+58
+59
+
+20
+
 a.
 
 édicter les directives en matière de visas et de contrôle à la frontière, dans la
@@ -1446,11 +1521,6 @@ procéder à des analyses de situation sur les migrations illégales, pour perme
 frontières extérieures de l’espace Schengen et des mesures de substitution
 nationales aux frontières intérieures; coopérer à cet effet avec des autorités et
 des organisations intéressées de Suisse et de l’étranger;
-19
-
-142.204
-
-Migration
 
 d.
 
@@ -1461,8 +1531,16 @@ e.
 
 établir des rapports sur les visas octroyés ou refusés ainsi que des statistiques
 en matière de visas;
+Introduit par le ch. I de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020
+(RO 2019 2633).
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+RS 172.010
+
+Entrée et octroi de visas. O
 
 f.
+
+142.204
 
 développer la stratégie suisse pour une gestion intégrée des frontières en collaboration avec les autorités fédérales et cantonales.
 
@@ -1503,14 +1581,13 @@ c.
 
 les personnes qui jouissent de privilèges, d’immunités et de facilités en vertu
 du droit international ou conformément à l’art. 2, al. 2, de la loi du 22 juin
-2007 sur l’État hôte51.
+2007 sur l’État hôte60.
 
 2 Il est compétent pour les prolongations de visas de court séjour et de transit aéro-
 
 portuaire octroyés au titre de l’al. 1. Cette compétence peut être déléguée aux cantons.
-3 Le DFAE édicte les directives en matière de visas dans son domaine de compé-
+3 Le DFAE édicte les directives en matière de visas dans son domaine de compétence.
 
-tence.
 Art. 39
 
 Autorités cantonales de migration
@@ -1518,18 +1595,9 @@ Autorités cantonales de migration
 1 Les autorités cantonales de migration sont compétentes en matière d’octroi de visas
 
 lorsque le séjour est soumis à autorisation cantonale.
-
-51
-
-20
-
-RS 192.12
-
-Entrée et octroi de visas. O
-
-142.204
-
 2 Elles sont compétentes pour:
+
+60
 
 a.
 
@@ -1539,7 +1607,14 @@ b.
 
 prolonger les visas de court séjour, au nom du SEM et du DFAE.
 
+RS 192.12
+
+21
+
+142.204
 Art. 40
+
+Migration
 
 Surveillance
 
@@ -1578,7 +1653,7 @@ e.
 
 le Service de renseignement de la Confédération.
 
-2 Lorsqu’un État Schengen demande une consultation (art. 22 du code des visas52),
+2 Lorsqu’un État Schengen demande une consultation (art. 22 du code des visas61),
 
 la représentation à l’étranger compétente envoie la demande de visa au SEM. Celuici la transmet à l’autorité étrangère compétente. La procédure est régie par l’art. 22
 du code des visas.
@@ -1592,32 +1667,34 @@ Représentation dans le cadre de la procédure d’octroi du visa
 1 La représentation dans le cadre de la procédure d’octroi des visas entre les repré-
 
 sentations à l’étranger des États Schengen est régie par les art. 5, al. 4, et 8 du code
-des visas53. Sont réservés les accords bilatéraux particuliers.
+des visas62. Sont réservés les accords bilatéraux particuliers.
 2 Le DFAE peut, en accord avec le DFJP, conclure avec les États Schengen des
 
 accords portant sur la représentation réciproque dans le cadre de la procédure
 d’octroi de visas. Il tient compte des obligations découlant du droit international
 ainsi que de l’ensemble des relations que la Suisse entretient avec les États concernés.
-
-52
-53
-
-Cf. note de bas de page relative à l’art. 3, al. 4.
-Cf. note de bas de page relative à l’art. 3, al. 4.
-
-21
-
-142.204
 Art. 43
-
-Migration
 
 Coopération consulaire sur place
 
 Dans le cadre de la procédure d’octroi des visas, la coopération consulaire entre les
 représentations à l’étranger des États Schengen est régie par l’art. 48 du code des
-visas54.
+visas63.
+61
+62
+63
+
+22
+
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+
+Entrée et octroi de visas. O
+
 Art. 44
+
+142.204
 
 Coopération entre les autorités suisses compétentes
 
@@ -1645,8 +1722,8 @@ Suisse;
 b.
 
 les données personnelles des participants sont contrôlées au moyen du système de recherches informatisées de police (RIPOL) visé à l’art. 1 de
-l’ordonnance RIPOL du 26 octobre 201655 et du SIS, conformément à
-l’ordonnance N-SIS du 8 mars 201356.
+l’ordonnance RIPOL du 26 octobre 201664 et du SIS, conformément à
+l’ordonnance N-SIS du 8 mars 201365.
 
 3 Si la personne concernée fait l’objet d’un signalement dans le RIPOL ou le SIS,
 
@@ -1658,30 +1735,20 @@ Participation au contrôle automatisé à la frontière
 
 1 Peuvent seules prendre part au contrôle automatisé à la frontière les personnes qui:
 
-54
-55
-56
-57
-
-22
+64
+65
+66
+67
+68
 
 a.
 
 ont la nationalité suisse ou peuvent se prévaloir des dispositions de l’accord
-sur la libre circulation des personnes57;
+sur la libre circulation des personnes66;
 
 b.
 
 sont majeures;
-
-Cf. note de bas de page relative à l’art. 3, al. 4.
-RS 361.0
-RS 362.0
-RS 0.142.112.681
-
-Entrée et octroi de visas. O
-
-142.204
 
 c.
 
@@ -1691,7 +1758,19 @@ SIS, et
 d.
 
 ne font l’objet ni d’un signalement dans le RIPOL ou le SIS ni d’une mesure
-d’éloignement ou d’une expulsion au sens des art. 66a ou 66abis du code pénal58 ou 49a ou 49abis du code pénal militaire du 13 juin 192759.
+d’éloignement ou d’une expulsion au sens des art. 66a ou 66abis du code pénal67 ou 49a ou 49abis du code pénal militaire du 13 juin 192768.
+
+RS 361.0
+RS 362.0
+RS 0.142.112.681
+RS 311.0
+RS 321.0
+
+23
+
+142.204
+
+Migration
 
 2 La participation au contrôle automatisé à la frontière requiert un enregistrement
 
@@ -1735,9 +1814,6 @@ destiné à traiter les données relatives aux personnes enregistrées en vue du
 automatisé à la frontière.
 2 Les données suivantes peuvent être traitées dans le système d’information:
 
-58
-59
-
 a.
 
 le nom;
@@ -1766,15 +1842,6 @@ g.
 
 l’état civil;
 
-RS 311.0
-RS 321.0
-
-23
-
-142.204
-
-Migration
-
 h.
 
 l’adresse;
@@ -1795,12 +1862,18 @@ l’habilitation à prendre part au contrôle automatisé à la frontière.
 
 gnés les résultats de l’examen des conditions de participation effectué au moment de
 l’enregistrement.
-4 Les personnes qui se font enregistrer en vue de participer au contrôle automatisé à
+24
 
+Entrée et octroi de visas. O
+
+142.204
+
+4 Les personnes qui se font enregistrer en vue de participer au contrôle automatisé à
 la frontière doivent donner leur accord écrit pour que leurs données personnelles
 soient traitées. Avant l’enregistrement, elles doivent être informées du maître du
 fichier du système d’information, de la finalité du traitement des données et des
 différentes catégories de destinataires de ces données.
+
 Art. 49
 
 Communication de données
@@ -1810,9 +1883,9 @@ Communication de données
 faisant l’objet d’un signalement ou dont le passeport est signalé dans le RIPOL ou le
 SIS peuvent être communiquées à l’autorité qui a diffusé le signalement.
 2 L’autorité responsable du contrôle à la frontière peut informer l’exploitant de
-
 l’aéroport ou un tiers mandaté par lui quelles sont les personnes enregistrées dans le
 système d’information de l’art. 48.
+
 Art. 50
 
 Responsabilité et effacement des données
@@ -1843,22 +1916,24 @@ Droits des personnes concernées
 personnes concernées, notamment celui d’obtenir des renseignements, de faire
 rectifier des données ou de les faire effacer, sont régis par la loi cantonale sur la
 protection des données applicable à l’aéroport.
-
-24
-
-Entrée et octroi de visas. O
-
-142.204
-
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la loi fédérale du 19 juin 1992 sur la protection des données
-(LPD)60 est applicable.
+(LPD)69 est applicable.
 3 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
-
 identité et présenter une demande écrite à l’autorité responsable du contrôle à la
 frontière.
+
+69
+
+RS 235.1
+
+25
+
+142.204
 Art. 52
+
+Migration
 
 Sécurité des données
 
@@ -1869,12 +1944,12 @@ l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la sécurité des données est régie par l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données61, les dispositions relatives à la sécurité informatique prévues par l’ordonnance du 9 décembre 2011 sur
-l’informatique dans l’administration fédérale62, ainsi que par les recommandations
+1993 relative à la loi fédérale sur la protection des données70, les dispositions relatives à la sécurité informatique prévues par l’ordonnance du 9 décembre 2011 sur
+l’informatique dans l’administration fédérale71, ainsi que par les recommandations
 de l’Unité de pilotage informatique de la Confédération.
 3 Les autorités compétentes prennent, dans leurs domaines respectifs, les mesures
-
 organisationnelles et techniques propres à assurer la sécurité des données personnelles.
+
 Art. 53
 
 Statistique et analyse
@@ -1885,7 +1960,7 @@ données contenues dans le système d’information est régi par la loi cantona
 protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
-de protection adéquat, la LPD63 est applicable.
+de protection adéquat, la LPD72 est applicable.
 3 Les données doivent être traitées de manière à exclure toute identification de la
 
 personne concernée.
@@ -1901,28 +1976,20 @@ Système de reconnaissance des visages
 Les autorités chargées du contrôle à la frontière peuvent utiliser comme moyen
 technique de reconnaissance prévu à l’art. 103, al. 1, LEI, un système de reconnaissance des visages. Celui-ci fonctionne selon un principe biométrique permettant de
 mesurer le visage des personnes arrivant à l’aéroport.
-60
-61
-62
-63
-
-RS 235.1
-RS 235.11
-RS 172.010.58
-RS 235.1
-
-25
-
-142.204
 Art. 55
-
-Migration
 
 Contenu du système de reconnaissance des visages
 
 1 Sont saisies et enregistrées dans le système de reconnaissance des visages les
 
 données suivantes:
+
+70
+71
+72
+
+26
+
 a.
 
 une photographie faciale (photo initiale);
@@ -1934,6 +2001,13 @@ le nom, les prénoms et les noms d’emprunt de la personne concernée;
 c.
 
 la date de naissance;
+RS 235.11
+RS 172.010.58
+RS 235.1
+
+Entrée et octroi de visas. O
+
+142.204
 
 d.
 
@@ -1996,13 +2070,7 @@ des éléments du visage et compare les informations ainsi recueillies avec les 
 2 Si les données biométriques concordent, le système de reconnaissance des visages
 
 affiche les données visées à l’art. 55, al. 1.
-26
-
-Entrée et octroi de visas. O
-
 Art. 59
-
-142.204
 
 Communication de données à d’autres services
 
@@ -2016,6 +2084,11 @@ le SEM;
 b.
 
 les autorités cantonales de migration;
+27
+
+142.204
+
+Migration
 
 c.
 
@@ -2032,10 +2105,9 @@ Effacement des données
 
 d’une procédure relevant du droit de l’asile et des étrangers en cours elles sont
 effacées dès l’entrée en force de la décision ou dès la suspension de la procédure.
-3 La photographie réalisée lors de la consultation des données en vue d’une compa-
-
-raison avec la photographie initiale, et les données biométriques y relatives doivent
+3 La photographie réalisée lors de la consultation des données en vue d’une comparaison avec la photographie initiale, et les données biométriques y relatives doivent
 être détruites immédiatement après la consultation des données.
+
 Art. 61
 
 Responsabilité
@@ -2068,13 +2140,7 @@ les autorités responsables du contrôle à la frontière, conclure avec des Ét
 
 seillers en matière de documents sont autorisés à mener sur le territoire de l’autre
 État, la manière dont ils doivent s’annoncer et le statut qu’ils occupent.
-
-27
-
-142.204
 Art. 64
-
-Migration
 
 Collaboration
 
@@ -2083,7 +2149,13 @@ conseillers en matière de documents et la Direction consulaire du DFAE (DC) se
 mettent d’accord sur les modalités de la collaboration, notamment:
 a.
 
+28
+
 les modalités du détachement de conseillers suisses en matière de documents;
+
+Entrée et octroi de visas. O
+
+142.204
 
 b.
 
@@ -2101,14 +2173,12 @@ Recours aux services de conseillers suisses en matière de documents
 à l’étranger
 
 1 Le SEM fixe les lieux et la durée d’engagement des conseillers suisses en matière
-
 de documents en accord avec les autorités responsables du contrôle à la frontière qui
 les détachent et la DC.
-2 La DC peut, d’un commun accord avec le SEM et l’autorité responsable du con-
-
-trôle à la frontière qui détache des conseillers en matière de documents, conclure des
+2 La DC peut, d’un commun accord avec le SEM et l’autorité responsable du contrôle à la frontière qui détache des conseillers en matière de documents, conclure des
 conventions avec des autorités étrangères détachant des conseillers concernant la
 coopération opérationnelle au lieu d’engagement. Les conventions pourront notamment porter sur:
+
 a.
 
 la fixation d’objectifs communs;
@@ -2139,9 +2209,6 @@ les autorités suisses responsables du contrôle à la frontière et le DFAE.
 la frontière, conclure avec les autorités étrangères détachant des conseillers des
 conventions concernant la coopération opérationnelle au lieu d’engagement. Les
 conventions peuvent notamment porter sur:
-
-28
-
 a.
 
 la fixation d’objectifs communs;
@@ -2151,11 +2218,7 @@ b.
 la réglementation relative au comportement à adopter, à l’engagement et aux
 compétences requises;
 
-Entrée et octroi de visas. O
-
 c.
-
-142.204
 
 la réglementation relative à la formation mutuelle sur un lieu d’engagement.
 
@@ -2163,6 +2226,12 @@ la réglementation relative à la formation mutuelle sur un lieu d’engagement.
 
 en matière de documents détachés en Suisse ressortit aux autorités responsables du
 contrôle à la frontière au lieu d’engagement.
+
+29
+
+142.204
+
+Migration
 
 Section 12
 
@@ -2175,7 +2244,7 @@ Court séjour et transit aéroportuaire
 1 Les décisions de refus, d’annulation, d’abrogation d’un visa de court séjour ou de
 
 transit aéroportuaire sont rendues au nom du SEM (art. 35) ou du DFAE (art. 38) au
-moyen du formulaire type figurant à l’annexe VI du code des visas64.
+moyen du formulaire type figurant à l’annexe VI du code des visas73.
 2 Lorsque l’entrée en Suisse est refusée à l’aéroport, le SEM rend une décision
 
 susceptible de recours conformément à l’art. 65, al. 2, LEI.
@@ -2201,40 +2270,34 @@ Art. 69
 
 Abrogation et modification d’autres actes
 
-1 L’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas65 est abrogée.
+1 L’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas74 est abrogée.
 2 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…66
+...75
 Art. 70
 
 Disposition transitoire
 
 Le nouveau droit s’applique aux procédures pendantes à la date d’entrée en vigueur
 de la présente ordonnance.
-
-64
-65
-
-66
-
-Cf. note de bas de page relative à l’art. 3, al. 4.
-[RO 2008 5541 6273 ch. III, 2009 5097 6937 annexe 4 ch. II 6, 2010 1205 5763 5767,
-2011 3317, 2012 3817 4891, 2013 2733, 2014 1393, 2015 1849 ch. I 2 1867 3035 3723
-4237 ch. III, 2016 1283 3721, 2017 563 ch. I 21683 2549 3273]
-Les mod. peuvent être consultées au RO 2018 3087.
-
-29
-
-142.204
 Art. 71
-
-Migration
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 septembre 2018.
 
+73
+74
+
+75
+
 30
+
+Cf. note de bas de page relative à l’art. 1, al. 4, let. c.
+[RO 2008 5441 6273 ch. III, 2009 5097 6937 annexe 4 ch. II 6, 2010 1205 5763 5767,
+2011 3317, 2012 3817 4891, 2013 2733, 2014 1393, 2015 1849 ch. I 2 1867 3035 3723
+4237 ch. III, 2016 1283 3721, 2017 563 ch. I 21683 2549 3273]
+Les mod. peuvent être consultées au RO 2018 3087.
 
 Entrée et octroi de visas. O
 
@@ -2245,23 +2308,23 @@ Annexe 1
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-67
-68
-69
-70
-71
-72
+76
+77
+78
+79
+80
+81
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre67;
+suisse à la mise en œuvre76;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs68;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs77;
 
 c.
 
@@ -2269,7 +2332,7 @@ Arrangement du 22 septembre 2011 entre l’Union européenne et la République
 d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui
 assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs
 dans le domaine de la mise en œuvre, de l’application et du développement de
-l’acquis de Schengen69;
+l’acquis de Schengen78;
 
 d.
 
@@ -2277,18 +2340,18 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège70;
+d’asile introduite en Suisse, en Islande ou en Norvège79;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne71;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne80;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen72.
+développement de l’acquis de Schengen81.
 
 RS 0.362.31
 RS 0.362.1
@@ -2303,7 +2366,7 @@ RS 0.362.311
 
 Migration
 
-Annexe 273
+Annexe 282
 (art. 8, al. 4, let. a)
 
 États et collectivités territoriales dont les ressortissants sont
@@ -2319,7 +2382,7 @@ Serbie
 Taïwan (Taipei chinois)
 Ukraine
 
-73
+82
 
 32
 
