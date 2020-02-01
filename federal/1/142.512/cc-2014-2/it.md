@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinanza del 18 dicembre 2013 sul sistema centrale d'informazione visti e sul sistema nazionale d'informazione visti (Ordinanza VIS, OVIS)"
 short: "OVIS"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20190101-it-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20200202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20200202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sul sistema nazionale d’informazione visti
 142.512
 
 (Ordinanza VIS, OVIS)
-del 18 dicembre 2013 (Stato 1° gennaio 2019)
+del 18 dicembre 2013 (Stato 2 febbraio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 109e della legge federale del 16 dicembre 20051 sugli stranieri e la
@@ -197,8 +197,7 @@ visto, a un fornitore di servizi esterno incaricato di svolgere compiti nell’a
 della procedura di rilascio del visto.
 2 Il fornitore di servizi esterno registra i dati personali conformemente alle disposi-
 
-zioni dell’allegato X del Regolamento (CE) n. 810/20099 (codice dei visti) e li
-trasmette all’autorità competente per i visti.10
+zioni dell’allegato X del regolamento (CE) n. 810/20099 (codice dei visti) e li trasmette all’autorità competente per i visti.10
 Art. 6
 
 Registrazione dei dati in ORBIS da parte delle autorità competenti
@@ -221,12 +220,12 @@ articoli 8–14 del regolamento VIS UE14, i dati menzionati nell’allegato 2, i
 
 Introdotto dal n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
 Introdotto dal n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-Regolamento CE n. 810/2009 del Parlamento europeo e del Consiglio del 13 luglio 2009
+Regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 lug. 2009,
 che istituisce un codice comunitario dei visti (codice dei visti), GU L 243 del 15.9.2009,
-pag. 1; modificato da ultimo dal Regolamento (UE) n. 610/2013, GU L 182 del
-29.6.2013, pag. 1.
-Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017
-(RU 2017 2551).
+pag. 1; modificato da ultimo dal regolamento (UE) 2019/1155, GU L 188 del 12.7.2019,
+pag. 25.
+Nuovo testo giusta l’all. n. 2 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019
+(RU 2019 2633).
 Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3047).
 Nuova espr. giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017
@@ -360,16 +359,13 @@ Centrale operativa: per l’identificazione delle persone in relazione con i
 compiti nel settore dello scambio intercantonale e internazionale delle
 informazioni di polizia e per l’esame delle misure di respingimento
 destinate a salvaguardare la sicurezza interna ed esterna della Svizzera,
-4. i servizi competenti della Polizia giudiziaria federale:
-RS 361.0
+[RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4.
+RU 2016 3931 all. 2 n. I] . Vedi ora l’O del del 26 ott. 2016 (RS 361.0).
 
 5
 
 142.512
-
-Migrazione
-
-–
+4.
 
 5.
 6.
@@ -378,11 +374,13 @@ Migrazione
 19
 20
 21
-22
 
 6
 
-per l’identificazione delle persone nell’ambito dell’assistenza
+Migrazione
+
+i servizi competenti della Polizia giudiziaria federale:
+– per l’identificazione delle persone nell’ambito dell’assistenza
 amministrativa e giudiziaria, nell’ambito degli incarichi della polizia di sicurezza e della polizia giudiziaria nonché nell’ambito dello
 scambio intercantonale e internazionale delle informazioni di polizia
 – per la verifica dell’idoneità di una persona a beneficiare di un
@@ -424,17 +422,18 @@ e degli adulti;
 j.
 
 il Servizio delle attività informative della Confederazione: per l’esame delle
-misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 199722
-sulle misure per la salvaguardia della sicurezza interna;
+misure di respingimento per la salvaguardia della sicurezza interna ed ester-
+
 RS 955.0
 RS 351.1
 RS 211.222.32
-RS 120
-
-O VIS
 
 142.512
 
+O VIS
+
+na della Svizzera conformemente alla legge federale del 21 marzo 199722
+sulle misure per la salvaguardia della sicurezza interna;
 k.
 
 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStrI;
@@ -468,6 +467,7 @@ Art. 11
 compiti assegnati loro:
 a.
 
+22
 23
 24
 
@@ -478,9 +478,7 @@ loro compiti legati al settore dei visti,
 domande d’asilo nei Centri di registrazione e procedura: al fine di
 determinare lo Stato Dublino responsabile per l’esame di una domanda
 d’asilo,
-3. l’Ambito direzionale Asilo: in vista dell’esame delle domande d’asilo
-in merito alle quali la Svizzera è chiamata a decidere,
-
+RS 120
 Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 4567).
 Abrogato dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019
@@ -489,10 +487,13 @@ Abrogato dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019
 7
 
 142.512
+3.
 4.
 
 Migrazione
 
+l’Ambito direzionale Asilo: in vista dell’esame delle domande d’asilo
+in merito alle quali la Svizzera è chiamata a decidere,
 il Servizio delle statistiche: per effettuare le statistiche sui visti conformemente all’articolo 17 del regolamento VIS UE25;
 
 b.
@@ -542,20 +543,14 @@ dell’emanazione delle decisioni
 1 La consultazione del C-VIS ai fini dell’esame delle domande di visto e delle rela-
 
 tive decisioni è effettuata conformemente all’articolo 15 paragrafo 2 del regolamento VIS UE26, in base a uno o più dei dati seguenti:
+a.
 
 25
 26
 
 8
 
-a.
-
 numero della domanda;
-
-b.
-
-nome, cognome, cognome alla nascita (cognome anteriore), sesso nonché
-data, luogo e Paese di nascita;
 
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
@@ -563,6 +558,11 @@ Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 O VIS
 
 142.512
+
+b.
+
+nome, cognome, cognome alla nascita (cognome anteriore), sesso nonché
+data, luogo e Paese di nascita;
 
 c.
 
@@ -610,7 +610,17 @@ VIS UE.
 
 di cui al capoverso 2 conformemente all’articolo 19 paragrafo 2 del regolamento
 VIS UE.
+
+27
+
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+
+9
+
+142.512
 Art. 14
+
+Migrazione
 
 Consultazione ai fini dell’identificazione
 
@@ -619,18 +629,8 @@ Consultazione ai fini dell’identificazione
 nel C-VIS, conformemente all’articolo 20 paragrafo 1 del regolamento VIS UE28,
 se:
 a.
-27
-28
 
 la verifica del titolare di un visto secondo l’articolo 13 non dà esito;
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-
-9
-
-142.512
-
-Migrazione
 
 b.
 
@@ -680,23 +680,15 @@ conformemente all’articolo 21 paragrafo 2 del regolamento VIS UE30.
 4 Possono essere consultate unicamente le domande correlate a motivo dell’apparte-
 
 nenza dei richiedenti alla medesima famiglia.
-Art. 16
 
-Consultazione al fine di esaminare una domanda d’asilo
-
-1 La consultazione del C-VIS al fine di esaminare una domanda d’asilo è effettuata
-
-in base alle impronte digitali del richiedente l’asilo.
-2 Se la consultazione in base alle impronte digitali non dà esito o se le impronte
-
-digitali non sono utilizzabili, può essere effettuata una consultazione secondo la
-procedura di cui all’articolo 14 capoversi 2 e 3.
+28
 29
 
 30
 
 10
 
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Regolamento (UE) n. 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente
 per l’esame di una domanda di protezione internazionale presentata in uno degli Stati
@@ -708,6 +700,17 @@ Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 
 O VIS
 
+Art. 16
+
+Consultazione al fine di esaminare una domanda d’asilo
+
+1 La consultazione del C-VIS al fine di esaminare una domanda d’asilo è effettuata
+
+in base alle impronte digitali del richiedente l’asilo.
+2 Se la consultazione in base alle impronte digitali non dà esito o se le impronte
+
+digitali non sono utilizzabili, può essere effettuata una consultazione secondo la
+procedura di cui all’articolo 14 capoversi 2 e 3.
 3 Se la consultazione dà un risultato positivo e se è stato rilasciato un visto, i dati
 
 delle categorie I, II e V–VII menzionati nell’allegato 3 possono essere consultati
@@ -729,7 +732,6 @@ colo 109a capoverso 3 lettere a–c LStrI:
 
 31
 32
-33
 
 a.
 
@@ -754,7 +756,18 @@ c.
 presso il Ministero pubblico della Confederazione:
 1. il servizio giuridico: per eseguire le decisioni prese dalla Corte penale
 del Tribunale penale federale, in particolare in applicazione dell’articolo 82 capoverso 1 dell’ordinanza del 24 ottobre 200732 sull’ammissione, il soggiorno e l’attività lucrativa (OASA),
-2. il centro di competenze Assistenza giudiziaria internazionale (ECI),
+
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+RS 142.201
+
+11
+
+142.512
+2.
+
+Migrazione
+
+il centro di competenze Assistenza giudiziaria internazionale (ECI),
 Protezione dello Stato, Terrorismo/Criminalità economica (Berna),
 Criminalità economica/Criminalità organizzata, Riciclaggio di denaro
 (sedi distaccate di Losanna, Lugano e Zurigo): per la lotta contro i
@@ -762,16 +775,7 @@ crimini e delitti internazionali e il perseguimento dei reati sottoposti alla
 giurisdizione federale secondo gli articoli 336 e 337 del Codice
 penale33.
 
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-RS 142.201
-RS 311.0
-
-11
-
-142.512
 Art. 18
-
-Migrazione
 
 Autorità cantonali e comunali autorizzate a chiedere dati
 
@@ -809,6 +813,12 @@ Art. 20
 Condizioni per l’ottenimento dei dati
 
 La CO fedpol verifica:
+
+33
+34
+
+12
+
 a.
 
 se i dati sono necessari alla prevenzione, all’individuazione o all’investigazione dei reati di cui all’articolo 286 capoverso 2 lettera a del Codice di procedura penale (CPP)34;
@@ -822,6 +832,13 @@ c.
 se vi sono motivi ragionevoli di ritenere che la trasmissione dei dati contribuirà in maniera significativa alla prevenzione, all’individuazione o
 all’investigazione dei reati di cui all’articolo 286 capoverso 2 lettera a CPP.
 
+RS 311.0
+RS 312.0
+
+142.512
+
+O VIS
+
 Art. 21
 
 Consultazione e trasmissione dei dati
@@ -833,22 +850,6 @@ conformemente ai diritti di accesso definiti all’allegato 3.
 2 Se la consultazione dà un risultato positivo, la CO fedpol trasmette all’autorità in
 
 modo sicuro i dati di cui all’articolo 5 paragrafo 3 della decisione VIS UE.
-34
-35
-
-12
-
-RS 312.0
-Decisione 2008/633/GAI del Consiglio, del 23 giu. 2008, relativa all’accesso per la
-consultazione al sistema di informazione visti (VIS) da parte delle autorità designate degli
-Stati membri e di Europol ai fini della prevenzione, dell’individuazione e
-dell’investigazione di reati di terrorismo e altri reati gravi, nella versione della GU L 218
-del 13.8.2008, pag. 129.
-
-142.512
-
-O VIS
-
 Art. 22
 
 Scambio di dati con Stati dell’UE nei cui confronti non è entrato in
@@ -872,6 +873,13 @@ Consultazione di altre banche dati
 
 Al deposito di una domanda di visto, l’autorità competente per i visti consulta sistematicamente, tramite ORBIS, sempreché sia autorizzata ad accedervi, le banche dati
 seguenti:
+
+35
+
+36
+37
+38
+
 a.
 
 il sistema d’informazione centrale sulla migrazione (SIMIC) previsto
@@ -885,6 +893,21 @@ c.
 
 il sistema d’informazione Schengen (SIS) previsto dall’ordinanza N-SIS
 dell’8 marzo 201339;
+Decisione 2008/633/GAI del Consiglio, del 23 giu. 2008, relativa all’accesso per la
+consultazione al sistema di informazione visti (VIS) da parte delle autorità designate degli
+Stati membri e di Europol ai fini della prevenzione, dell’individuazione e
+dell’investigazione di reati di terrorismo e altri reati gravi, nella versione della GU L 218
+del 13.8.2008, pag. 129.
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+RS 142.513
+[RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4.
+RU 2016 3931 all. 2 n. I] . Vedi ora l’O del del 26 ott. 2016 (RS 361.0).
+
+13
+
+142.512
+
+Migrazione
 
 d.40 la banca dati sui documenti di viaggio rubati gestita dall’organizzazione
 internazionale di polizia criminale Interpol (sistema ASF–SLTD) prevista
@@ -896,29 +919,6 @@ VIS Mail
 Le autorità federali e cantonali competenti per i visti, nonché le autorità comunali
 cui tali competenze sono state delegate, possono utilizzare VIS Mail per comunicare
 i tipi d’informazione seguenti:
-
-36
-37
-38
-39
-40
-41
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-RS 142.513
-[RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4.
-RU 2016 3931 all. 2 n. I] . Vedi ora l’O del del 26 ott. 2016 (RS 361.0).
-RS 362.0
-Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
-(RU 2015 3047).
-RS 366.1
-
-13
-
-142.512
-
-Migrazione
-
 a.
 
 i messaggi connessi alla cooperazione consolare concernenti la domanda di
@@ -955,13 +955,29 @@ Art. 26
 Conservazione dei dati in ORBIS
 
 1 I dati di ORBIS sono conservati al massimo cinque anni.
-2 Il termine inizia a decorrere:
 
+39
+40
+41
 42
 43
 44
 
 14
+
+RS 362.0
+Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3047).
+RS 366.1
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+Introdotta dal n. I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
+Introdotta dal n. I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
+
+142.512
+
+O VIS
+
+2 Il termine inizia a decorrere:
 
 a.
 
@@ -980,14 +996,6 @@ d.
 
 dalla data della decisione dell’autorità competente per i visti, in caso di
 rifiuto, annullamento o revoca di un visto.
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-Introdotta dal n. I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
-Introdotta dal n. I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
-
-142.512
-
-O VIS
 
 Art. 27
 
@@ -1034,18 +1042,7 @@ per una durata limitata al trattamento del caso in esame, conformemente all’ar
 2 Le autorità di cui agli articoli 17 e 18 sono tenute a distruggere immediatamente i
 dati che hanno ottenuto dalla CO fedpol, a meno che siano necessari ai fini della
 decisione VIS UE46. I dati sono distrutti non appena cessano di essere utili.
-3 L’utilizzo di dati non conforme ai capoversi 1 e 2 costituisce un utilizzo fraudolento di dati ai sensi dell’articolo 120d LStrI.
 
-Art. 30
-
-Comunicazione di dati a Stati terzi o a organizzazioni internazionali
-
-1 I dati del C-VIS non possono essere comunicati a uno Stato terzo né a un’organiz-
-
-zazione internazionale.
-2 In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono
-
-essere comunicati a uno Stato terzo o a un’organizzazione internazionale ai sensi
 45
 46
 
@@ -1058,6 +1055,18 @@ Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
 
 Migrazione
 
+3 L’utilizzo di dati non conforme ai capoversi 1 e 2 costituisce un utilizzo fraudolento di dati ai sensi dell’articolo 120d LStrI.
+
+Art. 30
+
+Comunicazione di dati a Stati terzi o a organizzazioni internazionali
+
+1 I dati del C-VIS non possono essere comunicati a uno Stato terzo né a un’organiz-
+
+zazione internazionale.
+2 In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono
+
+essere comunicati a uno Stato terzo o a un’organizzazione internazionale ai sensi
 dell’allegato del regolamento VIS UE47 per dimostrare l’identità di un cittadino di
 uno Stato terzo, anche ai fini del ritorno, se sono adempite le condizioni
 dell’articolo 31 del regolamento VIS UE:
@@ -1111,6 +1120,16 @@ domanda. La SEM informa l’interessato della trasmissione della domanda.
 6 Conferma per scritto e senza indugio all’interessato tutte le rettifiche o cancellazi-
 
 oni di dati. Se non è disposto a rettificare o cancellare i dati, indica per quali motivi.
+47
+
+16
+
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+
+142.512
+
+O VIS
+
 Art. 32
 
 Obbligo d’informare
@@ -1118,11 +1137,6 @@ Obbligo d’informare
 1 Al momento di rilevare i dati biometrici e personali del richiedente, questi è infor-
 
 mato per scritto:
-
-47
-
-16
-
 a.
 
 dell’identità del detentore della collezione;
@@ -1134,11 +1148,6 @@ delle finalità del trattamento dei dati in ORBIS e nel C-VIS;
 c.
 
 delle categorie di destinatari dei dati;
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-
-142.512
-
-O VIS
 
 d.
 
@@ -1174,6 +1183,12 @@ Art. 34
 Sicurezza dei dati
 
 La sicurezza dei dati è retta da:
+
+48
+49
+50
+51
+
 a.
 
 l’ordinanza del 14 giugno 199349 relativa alla legge federale sulla protezione
@@ -1187,23 +1202,6 @@ c.
 
 le Istruzioni del Consiglio informatico della Confederazione (CIC) del
 27 settembre 200451 sulla sicurezza informatica nell’Amministrazione federale.
-
-Art. 35
-
-Statistiche
-
-1 Per l’adempimento dei suoi compiti legali, la SEM allestisce statistiche periodiche
-
-sulla base dei dati contenuti in ORBIS.
-2 Pubblica le statistiche più importanti.
-3 Su richiesta, può mettere a disposizione di autorità nonché di persone private od
-
-organizzazioni i dati statistici complementari di cui necessitano.
-48
-49
-50
-51
-
 RS 170.32
 RS 235.11
 RS 172.010.58
@@ -1214,10 +1212,22 @@ informatica
 17
 
 142.512
+Art. 35
 
 Migrazione
 
-4 In collaborazione con l’Ufficio federale di statistica può parimenti allestire statistiche concernenti il C-VIS. Gli accessi a tal fine sono retti dall’allegato 3.
+Statistiche
+
+1 Per l’adempimento dei suoi compiti legali, la SEM allestisce statistiche periodiche
+
+sulla base dei dati contenuti in ORBIS.
+2 Pubblica le statistiche più importanti.
+3 Su richiesta, può mettere a disposizione di autorità nonché di persone private od
+
+organizzazioni i dati statistici complementari di cui necessitano.
+4 In collaborazione con l’Ufficio federale di statistica può parimenti allestire statisti-
+
+che concernenti il C-VIS. Gli accessi a tal fine sono retti dall’allegato 3.
 5 In nessun caso le statistiche devono consentire di trarre conclusioni nei confronti
 
 degli interessati.
@@ -1268,17 +1278,9 @@ protezione dei dati; per quest’ultimo funge da referente nazionale.
 VIS UE53 e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE54. Gli incombono i
 compiti definiti in tali articoli.
 
-Capitolo 6: Disposizioni finali
-Art. 38
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza VIS del 6 luglio 201155 è abrogata.
-
 52
 53
 54
-55
 
 18
 
@@ -1286,12 +1288,17 @@ Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 201
 (RU 2015 3047).
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
-[RU 2011 3861 4379 4451]
 
 142.512
 
 O VIS
 
+Capitolo 6: Disposizioni finali
+Art. 38
+
+Abrogazione di un altro atto normativo
+
+L’ordinanza VIS del 6 luglio 201155 è abrogata.
 Art. 39
 
 Modifica di un altro atto normativo
@@ -1302,6 +1309,10 @@ Art. 40
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2014.
+
+55
+
+[RU 2011 3861 4379 4451]
 
 19
 
@@ -1924,7 +1935,7 @@ A
 
 142.512
 
-Ordinanza VIS
+O VIS
 
 Campi di dati
 
@@ -2831,7 +2842,7 @@ A
 
 142.512
 
-Ordinanza VIS
+O VIS
 
 Campi di dati
 
@@ -3427,7 +3438,7 @@ Allegati in formato pdf (documenti del richiedente il visto, note) che dopo la s
 
 142.512
 
-Ordinanza VIS
+O VIS
 
 Campi di dati
 
@@ -3555,7 +3566,7 @@ Collaboratore specialista in materia d’asilo
 
 142.512
 
-Ordinanza VIS
+O VIS
 
 C-VIS
 Campi di dati
@@ -3958,7 +3969,7 @@ A
 
 142.512
 
-Ordinanza VIS
+O VIS
 
 Campi di dati
 
@@ -4402,7 +4413,7 @@ asilo
 
 142.512
 
-Ordinanza VIS
+O VIS
 
 Campi di dati
 
@@ -4793,7 +4804,7 @@ CO fedpol
 
 A
 
-Ordinanza VIS
+O VIS
 
 142.512
 Allegato 4
@@ -4804,12 +4815,12 @@ Modifica di un altro atto normativo
 
 70
 
-37
-
 Le mod. possono essere consultate alla RU 2014 3.
 
-Migrazione
+37
+
+142.512
 
 38
 
-142.512
+Migrazione
