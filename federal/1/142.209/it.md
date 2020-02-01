@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20191101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20191101-it-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sugli stranieri e la loro integrazione
 142.209
 
 (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)
-del 24 ottobre 2007 (Stato 1° novembre 2019)
+del 24 ottobre 2007 (Stato 2 febbraio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 123 capoverso 2 legge federale del 16 dicembre 20051 sugli stranieri
@@ -65,7 +65,7 @@ RS 0.142.112.681
 5
 RS 0.632.31
 6
-Nuovo testo giusta l’all. dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
 (RU 2013 3683).
 7
 RS 172.041.1
@@ -411,10 +411,10 @@ EUR
 
 a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza
 del 15 agosto 201816 concernente l’entrata e il rilascio del visto
-b. per un visto per bambini di età tra i sei e i dodici anni
+b. per un visto per bambini di età tra i sei e i 12 anni
 
-60
-35. 17
+80
+40. 17
 
 2 Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in
 
@@ -427,7 +427,7 @@ della Svizzera; o
 
 b.
 
-per motivi umanitari.18
+per motivi umanitari o per ossequiare obblighi internazionali.18
 
 3 …19
 4 Sono fatti salvi gli emolumenti previsti da accordi internazionali.
@@ -478,10 +478,10 @@ pubblica;
 6
 
 RS 142.204
-Nuovo testo giusta l’art. 69 cpv. 2 n. 2 dell’O del 15 ago. 2018 concernente l’entrata e il
-rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
-Nuovo testo giusta il n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
+Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019
+(RU 2019 2633).
+Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019
+(RU 2019 2633).
 Abrogato dal n. II dell’O del 12 mar. 2010, con effetto dal 5 apr. 2010 (RU 2010 1205).
 RS 192.12
 Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a

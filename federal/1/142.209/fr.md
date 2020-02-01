@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20191101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20191101-fr-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200202-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la loi sur les étrangers et l’intégration
 142.209
 
 (Tarif des émoluments LEI, Oem-LEI)
-du 24 octobre 2007 (Etat le 1er novembre 2019)
+du 24 octobre 2007 (Etat le 2 février 2020)
 
 Le Conseil fédéral,
 vu l’art. 123, al. 2, de la loi fédérale du 16 décembre 2005 sur les étrangers et
@@ -432,27 +432,32 @@ depuis le 12 déc. 2008 (RO 2008 5421).
 
 Migration
 
-Euro
+Euros
 
-a. pour toute demande de visa au sens des art. 8 à 10 de l’ordonnance
+a.
+
+pour toute demande de visa au sens des art. 8 à 10 de l’ordonnance
 du 15 août 2018 sur l’entrée et l’octroi de visas15
-b. pour un visa pour enfant de 6 ans et plus mais de moins de 12 ans
 
-60
-35.16
+b.
 
-2 Le SEM ou le DFAE, dans le cadre de sa compétence en matière de visa, peut,
+pour un visa pour enfant âgé de 6 à 12 ans
+
+80
+40.16
+
+2 Le SEM ou le DFAE, dans le cadre de sa compétence en matière de visas, peuvent,
 
 dans certains cas, réduire ou supprimer les émoluments:
 a.
 
 afin de protéger des intérêts culturels ou sportifs, des intérêts en matière de
-politique extérieure, de politique du développement ou d’autres domaines
-d’intérêt public essentiels pour la Suisse, ou
+politique extérieure, des intérêts en matière de politique de développement
+ou d’autres domaines d’intérêt public essentiels pour la Suisse, ou
 
 b.
 
-pour des raisons humanitaires.17
+pour des raisons humanitaires ou en raison d’obligations internationales.17
 
 3 …18
 4 Sont réservés les émoluments prévus dans les accords internationaux.
@@ -499,14 +504,14 @@ chercheurs ressortissants de pays tiers pour lesquels la recommandation
 2005/761/CE20 est applicable;
 
 RS 142.204
-Nouvelle teneur selon l’art. 69 al. 2 ch. 2 de l’O du 15 août 2018 sur l’entrée et l’octroi de
-visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
-Nouvelle teneur selon le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010
-(RO 2010 1205).
+Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév.
+2020 (RO 2019 2633).
+Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév.
+2020 (RO 2019 2633).
 Abrogé par le ch. II de l’O du 12 mars 2010, avec effet au 5 avr. 2010 (RO 2010 1205).
 RS 192.12
 Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
-la délivrance par les Etats membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la
+la délivrance par les États membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la
 Communauté (JO L 289 du 3.11.2005, p. 23).
 
 Tarif des émoluments LEI

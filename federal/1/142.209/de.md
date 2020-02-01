@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Verordnung vom 24. Oktober 2007 über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)"
 short: "GebV-AIG"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20191101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20191101-de-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Ausländer- und Integrationsgesetz
 142.209
 
 (Gebührenverordnung AIG, GebV-AIG)
-vom 24. Oktober 2007 (Stand am 1. November 2019)
+vom 24. Oktober 2007 (Stand am 2. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 123 Absatz 2 des Ausländer- und Integrationsgesetzes vom
@@ -380,13 +380,19 @@ Gebühren
 1 Die
 
 Gebühr beträgt einen Betrag in Schweizer Franken, der folgenden EuroBeträgen entspricht:
+EUR
 
+a.
 11
 
 12
 13
 14
 15
+
+für Visumgesuche nach den Artikeln 8–10 der Verordnung vom
+
+80
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
@@ -405,30 +411,25 @@ seit 12. Dez. 2008 (AS 2008 5421).
 
 Migration
 
-EUR
-
-a.
+15. August 201816 über die Einreise und die Visumerteilung
 b.
 
-für Visumgesuche nach den Artikeln 8–10 der Verordnung vom
-15. August 201816 über die Einreise und die Visumerteilung
 für ein Visum für Kinder im Alter zwischen 6 und 12 Jahren
 
-60
-35.17
+EUR
 
-2 Das SEM oder das EDA, im Rahmen seiner Zuständigkeiten im Bereich Visa,
+4017
 
-kann in Einzelfällen die Visumgebühr herabsetzen oder erlassen, wenn dies:
+2 Das SEM oder das EDA, im Rahmen seiner Zuständigkeit im Bereich Visa, kann
+
+in Einzelfällen die Visumgebühr herabsetzen oder erlassen, wenn:
 a.
 
-der Förderung kultureller oder sportlicher Interessen oder aussenpolitischer,
-entwicklungspolitischer und sonstiger erheblicher öffentlicher Interessen der
-Schweiz dient; oder
+dies der Förderung kultureller oder sportlicher Interessen oder aussenpolitischer, entwicklungspolitischer und sonstiger erheblicher öffentlicher Interessen der Schweiz dient; oder
 
 b.
 
-humanitäre Gründe hat.18
+humanitäre Gründe oder internationale Verpflichtungen bestehen.18
 
 3 …19
 4 Vorbehalten bleiben Visumgebühren, die in internationalen Abkommen festgelegt
@@ -477,10 +478,10 @@ Forscherinnen und Forschern aus Drittstaaten, für welche die Empfehlung
 2005/761/EG21 gilt;
 
 SR 142.204
-Fassung gemäss Art. 69 Abs. 2 Ziff. 2 der V vom 15. Aug. 2018 über die Einreise und
-Visumerteilung, in Kraft seit 15. Sept. 2018 (AS 2018 3087).
-Fassung gemäss Ziff. II der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
+Fassung gemäss Anhang Ziff. 1 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
+(AS 2019 2633).
+Fassung gemäss Anhang Ziff. 1 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
+(AS 2019 2633).
 Aufgehoben durch Ziff. II der V vom 12. März 2010, mit Wirkung seit 5. April 2010
 (AS 2010 1205).
 SR 192.12
