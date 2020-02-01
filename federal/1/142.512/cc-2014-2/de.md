@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20190101-de-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20200202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20200202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ das nationale Visumsystem
 142.512
 
 (Visa-Informationssystem-Verordnung, VISV)
-vom 18. Dezember 2013 (Stand am 1. Januar 2019)
+vom 18. Dezember 2013 (Stand am 2. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 109e des Ausländer- und Integrationsgesetzes vom
@@ -214,12 +214,12 @@ Eingefügt durch Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3047).
 Eingefügt durch Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3047).
-Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom
-13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom
-15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 610/2013, ABl. L 182 vom
-29.6.2013, S. 1.
-Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Mai 2017
-(AS 2017 2551).
+Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli
+2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009,
+S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 188 vom 12.7.2019,
+S. 25.
+Fassung gemäss Anhang Ziff. 2 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
+(AS 2019 2633).
 Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3047).
 Siehe Fussnote zu Art. 5b Abs. 2.
@@ -343,13 +343,16 @@ nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AIG,
 der Kontrolle der RIPOL-Erfassung nach der RIPOL-Verordnung vom
 15. Oktober 200818,
 3. die Dienststellen, die für den internationalen Schriftverkehr zuständig
-sind, und die Einsatzzentrale: zur Personenidentifikation in den Bereichen des interkantonalen und internationalen polizeilichen Nachrichtenaustausches sowie zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz,
+sind, und die Einsatzzentrale: zur Personenidentifikation in den Bereichen des interkantonalen und internationalen polizeilichen Nachrich-
 
-SR 361.0
+[AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789
+Ziff. I 4. AS 2016 3931 Anhang 2 Ziff. I]. Siehe heute: die RIPOL-Verordnung vom
+26. Okt. 2016 (SR 361.0).
 
 5
 
 142.512
+
 4.
 
 5.
@@ -359,12 +362,12 @@ SR 361.0
 19
 20
 21
-22
 
 6
 
 Migration
 
+tenaustausches sowie zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz,
 die zuständigen Dienststellen der Bundeskriminalpolizei:
 – zur Personenidentifikation im Zusammenhang mit der Amts- und
 Rechtshilfe, bei sicherheits- und gerichtspolizeilichen Aufgaben
@@ -407,17 +410,16 @@ j.
 
 der Nachrichtendienst des Bundes: zur Prüfung von Fernhaltemassnahmen
 zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem
-Bundesgesetz vom 21. März 199722 über Massnahmen zur Wahrung der inneren Sicherheit;
 
 SR 955.0
 SR 351.1
 SR 211.222.32
-SR 120
 
 Visa-Informationssystem-Verordnung
 
 142.512
 
+Bundesgesetz vom 21. März 199722 über Massnahmen zur Wahrung der inneren Sicherheit;
 k.
 
 das Bundesverwaltungsgericht: für die Instruktion von Beschwerden nach
@@ -452,9 +454,9 @@ Art. 11
 online Daten des C-VIS abfragen:
 a.
 
+22
 23
 24
-25
 
 beim SEM:
 1. die Abteilung Einreise und die Abteilung Zulassung Aufenthalt: zur Erfüllung ihrer Aufgaben im Visumbereich,
@@ -462,19 +464,21 @@ beim SEM:
 zuständigen Dublin-Staates,
 3. der Direktionsbereich Asyl: zur Prüfung von Asylgesuchen, über die
 die Schweiz entscheiden muss,
-4. der Statistikdienst: zur Erstellung von Visastatistiken nach Artikel 17
-der EU-VIS-Verordnung25;
+SR 120
 Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 4567).
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019
 (AS 2018 4567).
-Siehe Fussnote zu Art. 2 Bst. a.
 
 7
 
 142.512
+4.
 
 Migration
+
+der Statistikdienst: zur Erstellung von Visastatistiken nach Artikel 17
+der EU-VIS-Verordnung25;
 
 b.
 
@@ -522,6 +526,7 @@ Abfrage zur Prüfung von Visumgesuchen und für Visumentscheide
 erfolgt nach Artikel 15 Absatz 2 der EU-VIS-Verordnung26 anhand eines oder
 mehrerer der folgenden Daten:
 
+25
 26
 
 8
@@ -535,6 +540,13 @@ b.
 Vorname, Nachname, Geburtsname (früherer Nachname), Geschlecht sowie
 Datum, Ort und Land der Geburt;
 
+Siehe Fussnote zu Art. 2 Bst. a.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
 c.
 
 Art und Nummer des Reisedokuments, ausstellende Behörde, Ausstellungsdatum und Ablauf der Gültigkeit;
@@ -543,15 +555,9 @@ d.
 
 Vorname, Nachname und Adresse der natürlichen Person oder Name und
 Adresse der juristischen Person, die die Einladung ausgesprochen hat oder
-
-Siehe Fussnote zu Art. 2 Bst. a.
-
-Visa-Informationssystem-Verordnung
-
-142.512
-
 die verpflichtet ist, die Kosten für den Lebensunterhalt der Visumgesuchstellerin oder des Visumgesuchstellers während des Aufenthalts zu tragen, sowie Vorname, Nachname und Adresse der Kontaktperson der juristischen
 Person;
+
 e.
 
 Fingerabdrücke;
@@ -600,6 +606,15 @@ Artikel 20 Absatz 1 der EU-VIS-Verordnung28 durchgeführt werden, wenn:
 27
 28
 
+Siehe Fussnote zu Art. 2 Bst. a.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+9
+
+142.512
+
+Migration
+
 a.
 
 die Überprüfung einer Visuminhaberin oder eines Visuminhabers nach Artikel 13 nicht erfolgreich war;
@@ -609,15 +624,7 @@ b.
 Zweifel an der Identität der Visuminhaberin oder des Visuminhabers oder an
 der Echtheit des Visums oder des Reisedokuments bestehen;
 
-Siehe Fussnote zu Art. 2 Bst. a.
-Siehe Fussnote zu Art. 2 Bst. a.
-
-9
-
-142.512
 c.
-
-Migration
 
 die Identität einer Person ohne Visum überprüft werden muss.
 
@@ -666,10 +673,6 @@ Abfrage zur Prüfung von Asylgesuchen
 1 Die Abfrage des C-VIS zur Prüfung eines Asylgesuchs erfolgt anhand der Finger-
 
 abdrücke der asylsuchenden Person.
-2 Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese
-
-nicht genutzt werden, so kann eine Abfrage gemäss dem Verfahren nach Artikel 14
-Absätze 2 und 3 durchgeführt werden.
 
 29
 
@@ -686,6 +689,10 @@ Visa-Informationssystem-Verordnung
 
 142.512
 
+2 Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese
+
+nicht genutzt werden, so kann eine Abfrage gemäss dem Verfahren nach Artikel 14
+Absätze 2 und 3 durchgeführt werden.
 3 Ergibt die Abfrage einen Treffer und wurde ein Visum erteilt, so können nach
 
 Artikel 22 Absatz 2 der EU-VIS-Verordnung31 die Daten der Kategorien I, II und
@@ -703,7 +710,6 @@ Die folgenden Bundesbehörden können im Sinne von Artikel 109a Absatz 3 Buchsta
 
 31
 32
-33
 
 a.
 
@@ -731,11 +737,8 @@ Bundesstrafgerichts, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordn
 2. die Bereiche Internationale Rechtshilfe, Staatsschutz, Terrorismus und
 Wirtschaftskriminalität in Bern sowie die Bereiche Wirtschaftskriminalität, Organisiertes Verbrechen und Geldwäscherei der Zweigstellen in
 Lausanne, Lugano und Zürich: zur Bekämpfung internationaler Verbrechen und Vergehen sowie zur Verfolgung von Delikten, die nach den
-Artikeln 336 und 337 des Strafgesetzbuches33 der Bundesgerichtsbarkeit unterstehen.
-
 Siehe Fussnote zu Art. 2 Bst. a.
 SR 142.201
-SR 311.0
 
 11
 
@@ -743,6 +746,7 @@ SR 311.0
 
 Migration
 
+Artikeln 336 und 337 des Strafgesetzbuches33 der Bundesgerichtsbarkeit unterstehen.
 Art. 18
 
 Kantonale und kommunale Behörden, die Daten beantragen können
@@ -805,18 +809,16 @@ Abfrage und Übermittlung der Daten
 des C-VIS ab. Die Abfrage darf ausschliesslich anhand der in Artikel 5 Absatz 2 des
 Beschlusses 2008/633/JI35 (EU-VIS-Beschluss) festgelegten Daten und gemäss den
 in Anhang 3 festgelegten Abfrageberechtigungen durchgeführt werden.
-
+33
 34
 35
 
 12
 
+SR 311.0
 SR 312.0
 Beschluss 2008/633/JI des Rates vom 23. Juni 2008 über den Zugang der benannten
 Behörden der Mitgliedstaaten und von Europol zum Visa-Informationssystem (VIS) für
-Datenabfragen zum Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer
-und sonstiger schwerwiegender Straftaten, Fassung gemäss ABl. L 218 vom 13.8.2008,
-S. 129.
 
 Visa-Informationssystem-Verordnung
 
@@ -872,6 +874,9 @@ d.40 in der Interpol-Datenbank für gestohlene und verlorene Dokumente (ASFSLTD)
 40
 41
 
+Datenabfragen zum Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer
+und sonstiger schwerwiegender Straftaten, Fassung gemäss ABl. L 218 vom 13.8.2008,
+S. 129.
 Siehe Fussnote zu Art. 2 Bst. a.
 SR 142.513
 [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789
@@ -1014,6 +1019,9 @@ Speicherung der Daten aus dem C-VIS
 ORBIS, im Informationssystem RUMACA des Grenzwachtkorps oder in entsprechenden Informationssystemen der kantonalen Polizeibehörden gespeichert werden,
 wenn die Speicherung im Einzelfall erforderlich ist und solange der betreffende Fall
 bearbeitet wird.
+2 Die Behörden nach den Artikeln 17 und 18 müssen die von der EZ fedpol erhalte-
+
+nen Daten unverzüglich vernichten, ausser wenn sich diese für die Zwecke des EU-
 
 46
 
@@ -1025,9 +1033,7 @@ Siehe Fussnote zu Art. 2 Bst. a.
 
 Migration
 
-2 Die Behörden nach den Artikeln 17 und 18 müssen die von der EZ fedpol erhalte-
-
-nen Daten unverzüglich vernichten, ausser wenn sich diese für die Zwecke des EUVIS-Beschlusses47 als erforderlich erweisen. Sie müssen die Daten vernichten,
+VIS-Beschlusses47 als erforderlich erweisen. Sie müssen die Daten vernichten,
 sobald diese nicht mehr erforderlich sind.
 3 Jede Verwendung von Daten, die den Absätzen 1 und 2 widerspricht, gilt als
 
@@ -1085,6 +1091,10 @@ ausweisen und ein schriftliches Gesuch beim SEM einreichen.
 
 Daten im ORBIS erfasst hat, oder mit dem Staat, der die Daten ans C-VIS übermittelt hat.
 3 Es registriert die Auskunftsgesuche.
+4 Macht
+
+eine Person ihr Recht auf Berichtigung oder Löschung von Daten des
+C-VIS geltend, die nicht von schweizerischen Behörden erfasst wurden, so muss das
 
 47
 48
@@ -1098,13 +1108,8 @@ Visa-Informationssystem-Verordnung
 
 142.512
 
-4 Macht
-
-eine Person ihr Recht auf Berichtigung oder Löschung von Daten des
-C-VIS geltend, die nicht von schweizerischen Behörden erfasst wurden, so muss das
 SEM mit dem Staat, der die Daten erfasst hat, innerhalb von 14 Tagen Kontakt
 aufnehmen und muss ihm das Gesuch übermitteln. Das SEM unterrichtet die betroffene Person über die Übermittlung des Gesuchs.
-
 5 Es bearbeitet Auskunfts-, Berichtigungs- und Löschungsgesuche unverzüglich.
 6 Es bestätigt der betroffenen Person unverzüglich schriftlich, dass es die Daten
 
@@ -1153,6 +1158,15 @@ Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet
 sich nach dem Verantwortlichkeitsgesetz vom 14. März 195849, insbesondere nach
 dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
 
+3. Abschnitt:
+Datensicherheit, Datenschutzberatung und Aufsicht über
+die Datenbearbeitung
+Art. 34
+
+Datensicherheit
+
+Die Datensicherheit richtet sich nach:
+
 49
 
 SR 170.32
@@ -1163,14 +1177,6 @@ SR 170.32
 
 Migration
 
-3. Abschnitt:
-Datensicherheit, Datenschutzberatung und Aufsicht über
-die Datenbearbeitung
-Art. 34
-
-Datensicherheit
-
-Die Datensicherheit richtet sich nach:
 a.
 
 der Verordnung vom 14. Juni 199350 zum Bundesgesetz über den Datenschutz;
@@ -1236,6 +1242,11 @@ d.
 
 die rasche Behebung von Mängeln;
 
+e.
+
+die Meldung des Koordinationsbedarfs an die Datenschutzberaterin oder den
+Datenschutzberater des EJPD.
+
 SR 235.11
 SR 172.010.58
 Abrufbar unter: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen >
@@ -1245,14 +1256,9 @@ Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 
 Visa-Informationssystem-Verordnung
 
-e.
+Art. 37
 
 142.512
-
-die Meldung des Koordinationsbedarfs an die Datenschutzberaterin oder den
-Datenschutzberater des EJPD.
-
-Art. 37
 
 Aufsicht über die Datenbearbeitung
 
