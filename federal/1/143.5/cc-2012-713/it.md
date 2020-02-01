@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20190601-it-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20200202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20200202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di viaggio per stranieri
 143.5
 
 (ODV)
-del 14 novembre 2012 (Stato 1° giugno 2019)
+del 14 novembre 2012 (Stato 2 febbraio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 59a capoverso 2, 59b capoverso 3 e 111 capoverso 6 della
@@ -1623,68 +1623,100 @@ Allegato 240
 (art. 23 cpv. 2 e 3)
 
 Emolumenti per documenti di viaggio e per il visto di ritorno
+1
 
-Minori
-Adulti
+Emolumento per il rilascio di un documento di viaggio secondo l’articolo 1
+capoverso 1 lettere a e b:
 
-Rilascio di un documento di viaggio
-secondo l’art. 1 cpv. 1
-lett. a e b
+1.1
 
-Registrazione di un
-visto di ritorno
+persone minori di 18 anni
+
+35.–
+
+1.2
+
+persone a partire dai 18 anni
+
+115.–
+
+2
+
+Emolumento per il rilascio di un visto di ritorno:
+
+2.1
+
+bambini minori di sei anni (art. 13 dell’O del 24 ott. 200741 sugli
+emolumenti LStrI)
 
 CHF
 
 EUR
 
-Emolumento per la
-perdita del documento
-per documento
-secondo l’art. 1 cpv. 1
-lett. a e b
+Esente da
+emolumento
+
+2.2
+
+bambini di età tra i sei e i 12 anni
+
+40.–
+
+2.3
+
+persone a partire dai 13 anni
+
+80.–
+
+3
+
+Emolumento in caso di perdita del documento di viaggio, per ogni
+documento secondo l’art. 1 cpv. 1 lett. a e b
+
 CHF
 
-35.–*
-115.–
-
-gratis**
-60.–
-
-100.–
 100.–
 
-* Minori di 18 anni
-** Rilascio del visto esente da emolumento (art. 13 dell’O del 24 ottobre 2007 sugli emolumenti LStrI; RS 142.209)
+4
 
 Altri emolumenti
+
+4.1
+
 Emolumento per la ricezione della domanda
-(riscosso dal Cantone):
 
 25.–
-a persona
 
-Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 settembre 2004 sugli emolumenti;
-RS 172.041.1):
+4.2
+
+Emolumento per la notifica di una decisione di rifiuto della domanda
+(art. 2 dell’O generale dell’8 set. 200442 sugli emolumenti)
+
 150.–
 
 40
+41
+42
 
 16
 
-Nuovo testo giusta il n. II dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
-(RU 2018 3129).
+Nuovo testo giusta l’all. n. 3 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020
+(RU 2019 2633).
+RS 142.209
+RS 172.041.1
+
+CHF
 
 143.5
 
 Rilascio di documenti di viaggio per stranieri. O
 
-Allegato 341
+Allegato 343
 (art. 23 cpv. 4)
 
 Ripartizione degli emolumenti tra Confederazione e Cantoni
-Documenti di viaggio
-e visti di ritorno
+Documenti di viaggio e
+visti di ritorno
 
 Confederazione
 
@@ -1698,45 +1730,68 @@ documento di viaggio
 Ricezione della
 domanda
 
-Quota per la produzione
-CHF
+Quota per
+la produzione
 
-Quota della Confederazione in
-senso stretto
-CHF
+Quota della Confederazione in senso stretto
 
 Rilevamento dei
 dati biometrici
 Quota parte
 del centro
 
-CHF
-
-CHF
-
 Titolo di viaggio per rifugiati / passaporto per stranieri
-Minori
+Persone minori
+di 18 anni
 
-45.90
+CHF 45.90
 
 –
 
-25.–
+CHF 25.–
 
-20.–
+CHF 20.–
 
 Adulti
 
-45.90
+CHF 45.90
 
-49.10
+CHF 49.10
 
-25.–
+CHF 25.–
 
-20.–
+CHF 20.–
 
-Visto di ritorno senza dati biometrici
-Minori
+Bambini minori
+di sei anni
+
+Esente da
+emolumento
+
+–
+
+–
+
+Bambini di età tra
+i sei e i 12 anni
+
+EUR 40.–
+
+CHF 25.–
+
+–
+
+Persone a partire dai
+13 anni
+
+EUR 80.–
+
+CHF 25.–
+
+–
+
+Bambini minori
+di sei anni
 
 –
 
@@ -1744,39 +1799,38 @@ Minori
 
 –
 
-Adulti
-
-60 euro
-
-25.–
-
-–
-
-Minori
-
-–
-
-–
-
-–
-
-Adulti
+Bambini di età tra
+i sei e i 12 anni
 
 Importo
-residuo42
+residuo44
 
-25.–
+–
 
-20.–
+CHF 20.–
+
+Persone a partire dai
+13 anni
+
+Importo
+residuo45
+
+CHF 25.–
+
+CHF 20.–
+
+Visto di ritorno senza dati biometrici
 
 Visto di ritorno con dati biometrici
 
-41
-42
+43
+44
+45
 
-Nuovo testo giusta il n. II dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
-(RU 2018 3129).
-I 20 franchi versati al Cantone sono dedotti dai 60 euro prelevati per il visto.
+Nuovo testo giusta l’all. n. 3 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020
+(RU 2019 2633).
+I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
+I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
 
 17
 
@@ -1789,9 +1843,9 @@ Allegato 4
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…43
+…46
 
-43
+46
 
 18
 
