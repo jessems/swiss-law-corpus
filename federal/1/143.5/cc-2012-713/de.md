@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20190601-de-pdf-a.pdf"
+version: "2020-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20200202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20200202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für ausländische Personen
 143.5
 
 (RDV)
-vom 14. November 2012 (Stand am 1. Juni 2019)
+vom 14. November 2012 (Stand am 2. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 59a Absatz 2, 59b Absatz 3 und 111 Absatz 6 des
@@ -126,8 +126,6 @@ Reiseausweis für Flüchtlinge
 
 1 Anspruch auf einen Reiseausweis für Flüchtlinge hat:
 
-a.
-
 11
 12
 
@@ -138,8 +136,14 @@ a.
 
 2
 
+a.
+
 eine ausländische Person im Sinne von Artikel 59 Absatz 2 Buchstabe a
 AIG;
+
+b.
+
+eine ausländische Person, die von einem anderen Staat nach dem Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als Flücht-
 
 Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1475).
 Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dez. 2004 über Normen für Sicherheitsmerkmale und biometrische Daten in von den Mitgliedstaaten ausgestellten Pässen
@@ -154,13 +158,10 @@ Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 
 Ausstellung von Reisedokumenten für ausländische Personen. V
 
-b.
-
 143.5
 
-eine ausländische Person, die von einem anderen Staat nach dem Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als Flüchtling anerkannt wurde, sofern der Übergang der Verantwortung für Flüchtlinge nach Artikel 2 der Europäischen Vereinbarung vom 16. Oktober 198016
+ling anerkannt wurde, sofern der Übergang der Verantwortung für Flüchtlinge nach Artikel 2 der Europäischen Vereinbarung vom 16. Oktober 198016
 über den Übergang der Verantwortung für Flüchtlinge stattgefunden hat.
-
 2 Im Reiseausweis für Flüchtlinge wird die Staatsangehörigkeit oder die Staaten-
 
 losigkeit vermerkt.
@@ -201,6 +202,7 @@ Einer ausländischen Person kann für den Vollzug der Weg- oder Ausweisung oder
 der Landesverweisung ein Reiseersatzdokument ausgestellt werden, wenn dieses die
 Rückführung in den Heimat- oder Herkunftsstaat ermöglicht und ein anderes Reisedokument für die fristgemässe Ausreise nicht oder nicht mehr beschafft werden
 kann.
+
 16
 17
 18
@@ -530,6 +532,11 @@ Gründen, die nicht nur vorübergehender Art sind, unmöglich ist.
 
 sind, nicht erfasst werden, wird ein Reisedokument ausgestellt, dessen Gültigkeitsdauer maximal zwölf Monate beträgt. Eine verkürzte Gültigkeitsdauer hat keinen
 Einfluss auf die Höhe der Gebühren.
+Art. 17
+
+Rückgabe und Annullierung von Reisedokumenten
+
+1 Zurückgegebene Reisedokumente werden vom SEM unbrauchbar gemacht.
 
 27
 28
@@ -557,13 +564,8 @@ Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 
 Ausstellung von Reisedokumenten für ausländische Personen. V
 
-Art. 17
-
 143.5
 
-Rückgabe und Annullierung von Reisedokumenten
-
-1 Zurückgegebene Reisedokumente werden vom SEM unbrauchbar gemacht.
 2 Sie können der Inhaberin oder dem Inhaber oder, falls diese oder dieser verstorben
 
 ist, den Angehörigen auf Wunsch überlassen werden.
@@ -1638,55 +1640,86 @@ Anhang 241
 (Art. 23 Abs. 2 und 3)
 
 Gebühren für Reisedokumente und Rückreisevisa
+1
 
-Kinder
-Erwachsene
+Gebühr für die Ausstellung eines Reisedokuments nach Artikel 1 Absatz 1
+Buchstaben a und b:
 
-Ausstellung Reisedokument gemäss
-Art. 1 Abs. 1 Bst. a
-und b
-CHF
+1.1
 
-Eintragung eines
-Rückreisevisums
-EUR
+für Personen unter 18 Jahren
 
-Verlustgebühr pro
-Dokument gemäss
-Art. 1 Abs. 1 Bst. a
-und b
-CHF
+35.–
 
-35.–*
+1.2
+
+für Personen ab 18 Jahren
+
 115.–
 
-gratis**
-60.–
+2
+
+Gebühr für die Erteilung eines Rückreisevisums:
+
+2.1
+
+für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG
+vom 24. Okt. 200742)
+
+2.2
+
+für Personen zwischen 6 und 12 Jahren
+
+40.–
+
+2.3
+
+für Personen ab 13 Jahren
+
+80.–
+
+CHF
+
+EUR
+
+gebührenfrei
+
+CHF
+
+3
+
+Verlustgebühr für ein Reisedokument nach Artikel 1 Absatz 1
+Buchstaben a und b
 
 100.–
-100.–
 
-* Kinder unter 18 Jahren
-** gebührenfreie Visumerteilung (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007;
-SR 142.209)
+4
 
 Andere Gebühren
+
+4.1
+
 Gebühr für die Entgegennahme des Gesuchs
-(Inkasso durch Kanton):
 
 25.–
-pro Person
 
-Gebühr für die Zustellung einer Ablehnungsverfügung
-(Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004;
-SR 172.041.1):
+4.2
+
+Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der
+Allgemeinen Gebührenverordnung vom 8. Sept. 200443)
 
 150.–
 
 41
+42
+43
 
-Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
-(AS 2018 3129).
+CHF
+
+Fassung gemäss Anhang Ziff. 3 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
+(AS 2019 2633).
+SR 142.209
+SR 172.041.1
 
 17
 
@@ -1694,7 +1727,7 @@ Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 
 Ausweisschriften
 
-Anhang 342
+Anhang 344
 (Art. 23 Abs. 4)
 
 Gebührenaufteilung zwischen Bund und Kantonen
@@ -1702,7 +1735,6 @@ Reisedokumente und Rückrei- Bund
 sevisa
 Ausfertigungsstelle
 Anteil Produktion
-CHF
 
 Zuständige kantonale Behörde
 SEM (EJPD)
@@ -1710,57 +1742,59 @@ SEM (EJPD)
 Entgegennahme
 des Gesuchs
 
+Bundesanteil i. e. S.
+
 Biometrische
 Erfassung
-
-Bundesanteil i. e. S.
-CHF
-
-CHF
-
 Anteil Zentrum
-CHF
 
 Reiseausweis für Flüchtlinge / Pass für eine ausländische Person
-Kinder
-
-45.90
+Kinder und Jugendliche unter 18 Jahren CHF 45.90
 
 –
 
-25.–
+CHF 25.–
 
-20.–
+CHF 20.–
 
 Erwachsene
 
-45.90
+CHF 49.10
 
-49.10
+CHF 25.–
 
-25.–
+CHF 20.–
 
-20.–
+–
+
+–
+
+CHF 45.90
 
 Rückreisevisa ohne biometrische Daten
-Kinder
+Kinder unter 6 Jahren
+
+gebührenfrei
+
+Personen zwischen
+6 und 12 Jahren
+
+EUR 40.–
+
+CHF 25.–
 
 –
 
-–
+Personen ab 13 Jahren
 
-–
+EUR 80.–
 
-Erwachsene
-
-60 Euro
-
-25.–
+CHF 25.–
 
 –
 
 Rückreisevisa mit biometrischen Daten
-Kinder
+Kinder unter 6 Jahren
 
 –
 
@@ -1768,22 +1802,33 @@ Kinder
 
 –
 
-Erwachsene
+Personen zwischen
+6 und 12 Jahren
 
-Restbetrag43
+Restbetrag45
 
-25.–
+–
 
-20.–
+CHF 20.–
 
-42
-43
+Personen ab 13 Jahren
+
+Restbetrag46
+
+CHF 25.–
+
+CHF 20.–
+
+44
+45
+46
 
 18
 
-Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
-(AS 2018 3129).
-60 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+Fassung gemäss Anhang Ziff. 3 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
+(AS 2019 2633).
+40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
 
 Ausstellung von Reisedokumenten für ausländische Personen. V
 
@@ -1793,9 +1838,9 @@ Anhang 4
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…44
+…47
 
-44
+47
 
 Die Änderungen können unter AS 2012 6049 konsultiert werden.
 
