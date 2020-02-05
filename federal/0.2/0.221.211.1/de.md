@@ -4,1924 +4,870 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2018-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20180209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20180209-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20200206/de/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20200206-de-xml-1.xml"
+format: "akn"
 ---
+
+0.221.211.1
+
+AS **1991** 307; BBl **1989** I 745
 
 Übersetzung
 
-0.221.211.1
+Übereinkommen der Vereinten Nationen <br>über Verträge über den internationalen Warenkauf
 
-Übereinkommen der Vereinten Nationen
-über Verträge über den internationalen Warenkauf
 Abgeschlossen in Wien am 11. April 1980
-Von der Bundesversammlung genehmigt am 6. Oktober 19891
+
+Von der Bundesversammlung genehmigt am 6. Oktober 1989[^1]
+
 Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
+
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 9. Februar 2018)
+(Stand am 6. Februar 2020)
 
 Die Vertragsstaaten dieses Übereinkommens,
-im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten
-Ausserordentlichen Tagung der Generalversammlung der Vereinten Nationen über
-die Errichtung einer neuen Weltwirtschaftsordnung angenommen worden sind,
-in der Erwägung, dass die Entwicklung des internationalen Handels auf der Grundlage der Gleichberechtigung und des gegenseitigen Nutzens ein wichtiges Element
-zur Förderung freundschaftlicher Beziehungen zwischen den Staaten ist,
-in der Meinung, dass die Annahme einheitlicher Bestimmungen, die auf Verträge
-über den internationalen Warenkauf Anwendung finden und die verschiedenen
-Gesellschafts-, Wirtschafts- und Rechtsordnungen berücksichtigen, dazu beitragen
-würde, die rechtlichen Hindernisse im internationalen Handel zu beseitigen und
-seine Entwicklung zu fördern,
+
+im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten Ausserordentlichen Tagung der Generalversammlung der Vereinten Nationen über die Errichtung einer neuen Weltwirtschaftsordnung angenommen worden sind,
+
+in der Erwägung, dass die Entwicklung des internationalen Handels auf der Grundlage der Gleichberechtigung und des gegenseitigen Nutzens ein wichtiges Element zur Förderung freundschaftlicher Beziehungen zwischen den Staaten ist,
+
+in der Meinung, dass die Annahme einheitlicher Bestimmungen, die auf Verträge über den internationalen Warenkauf Anwendung finden und die verschiedenen Gesellschafts-, Wirtschafts- und Rechtsordnungen berücksichtigen, dazu beitragen würde, die rechtlichen Hindernisse im internationalen Handel zu beseitigen und seine Entwicklung zu fördern,
+
 haben folgendes vereinbart:
 
-Teil I
-Anwendungsbereich und allgemeine Bestimmungen
-Kapitel I
-Anwendungsbereich
-Art. 1
-1 Dieses Übereinkommen ist auf Kaufverträge über Waren zwischen Parteien anzu-
+# Teil I Anwendungsbereich und allgemeine Bestimmungen
 
-wenden, die ihre Niederlassung in verschiedenen Staaten haben
-a)
+## Kapitel I Anwendungsbereich
 
-wenn diese Staaten Vertragsstaaten sind oder
+###### Art. 1
 
-b)
+<sup>1</sup> Dieses Übereinkommen ist auf Kaufverträge über Waren zwischen Parteien anzuwenden, die ihre Niederlassung in verschiedenen Staaten haben
 
-wenn die Regeln des internationalen Privatrechts zur Anwendung des Rechts
-eines Vertragsstaates führen.
+- a) wenn diese Staaten Vertragsstaaten sind oder
+- b) wenn die Regeln des internationalen Privatrechts zur Anwendung des Rechts eines Vertragsstaates führen.
 
-2 Die Tatsache, dass die Parteien ihre Niederlassung in verschiedenen Staaten haben,
+<sup>2</sup> Die Tatsache, dass die Parteien ihre Niederlassung in verschiedenen Staaten haben, wird nicht berücksichtigt, wenn sie sich nicht aus dem Vertrag, aus früheren Geschäftsbeziehungen oder aus Verhandlungen oder Auskünften ergibt, die vor oder bei Vertragsabschluss zwischen den Parteien geführt oder von ihnen erteilt worden sind.
 
-wird nicht berücksichtigt, wenn sie sich nicht aus dem Vertrag, aus früheren Geschäftsbeziehungen oder aus Verhandlungen oder Auskünften ergibt, die vor oder
+<sup>3</sup> Bei Anwendung dieses Übereinkommens wird weder berücksichtigt, welche Staatsangehörigkeit die Parteien haben, noch ob sie Kaufleute oder Nichtkaufleute sind oder ob der Vertrag handelsrechtlicher oder zivilrechtlicher Art ist.
 
-AS 1991 307; BBl 1989 I 745
-1
-AS 1991 306
+###### Art. 2
 
-1
-
-0.221.211.1
-
-Obligationenrecht
-
-bei Vertragsabschluss zwischen den Parteien geführt oder von ihnen erteilt worden
-sind.
-3 Bei
-
-Anwendung dieses Übereinkommens wird weder berücksichtigt, welche
-Staatsangehörigkeit die Parteien haben, noch ob sie Kaufleute oder Nichtkaufleute
-sind oder ob der Vertrag handelsrechtlicher oder zivilrechtlicher Art ist.
-Art. 2
 Dieses Übereinkommen findet keine Anwendung auf den Kauf
-a)
 
-von Ware für den persönlichen Gebrauch oder den Gebrauch in der Familie
-oder im Haushalt, es sei denn, dass der Verkäufer vor oder bei Vertragsabschluss weder wusste noch wissen musste, dass die Ware für einen solchen Gebrauch gekauft wurde;
+- a) von Ware für den persönlichen Gebrauch oder den Gebrauch in der Familie oder im Haushalt, es sei denn, dass der Verkäufer vor oder bei Vertragsabschluss weder wusste noch wissen musste, dass die Ware für einen solchen Gebrauch gekauft wurde;
+- b) bei Versteigerungen;
+- c) aufgrund von Zwangsvollstreckungs- oder anderen gerichtlichen Massnahmen;
+- d) von Wertpapieren oder Zahlungsmitteln;
+- e) von Seeschiffen, Binnenschiffen, Luftkissenfahrzeugen oder Luftfahrzeugen;
+- f) von elektrischer Energie.
 
-b)
+###### Art. 3
 
-bei Versteigerungen;
+<sup>1</sup> Den Kaufverträgen stehen Verträge über die Lieferung herzustellender oder zu erzeugender Ware gleich, es sei denn, dass der Besteller einen wesentlichen Teil der für die Herstellung oder Erzeugung notwendigen Stoffe selbst zu liefern hat.
 
-c)
+<sup>2</sup> Dieses Übereinkommen ist auf Verträge nicht anzuwenden, bei denen der überwiegende Teil der Pflichten der Partei, welche die Ware liefert, in der Ausführung von Arbeiten oder anderen Dienstleistungen besteht.
 
-aufgrund von Zwangsvollstreckungs- oder anderen gerichtlichen Massnahmen;
+###### Art. 4
 
-d)
+Dieses Übereinkommen regelt ausschliesslich den Abschluss des Kaufvertrages und die aus ihm erwachsenden Rechte und Pflichten des Verkäufers und des Käufers. Soweit in diesem Übereinkommen nicht ausdrücklich etwas anderes bestimmt ist, betrifft es insbesondere nicht
 
-von Wertpapieren oder Zahlungsmitteln;
+- a) die Gültigkeit des Vertrages oder einzelner Vertragsbestimmungen oder die Gültigkeit von Handelsbräuchen;
+- b) die Wirkungen, die der Vertrag auf das Eigentum an der verkauften Ware haben kann.
 
-e)
+###### Art. 5
 
-von Seeschiffen, Binnenschiffen, Luftkissenfahrzeugen oder Luftfahrzeugen;
+Dieses Übereinkommen findet keine Anwendung auf die Haftung des Verkäufers für den durch die Ware verursachten Tod oder die Körperverletzung einer Person.
 
-f)
+###### Art. 6
 
-von elektrischer Energie.
+Die Parteien können die Anwendung dieses Übereinkommens ausschliessen oder, vorbehaltlich des Artikels 12, von seinen Bestimmungen abweichen oder deren Wirkung ändern.
 
-Art. 3
-1 Den Kaufverträgen stehen Verträge über die Lieferung herzustellender oder zu
+## Kapitel II Allgemeine Bestimmungen
 
-erzeugender Ware gleich, es sei denn, dass der Besteller einen wesentlichen Teil der
-für die Herstellung oder Erzeugung notwendigen Stoffe selbst zu liefern hat.
-2 Dieses Übereinkommen ist auf Verträge nicht anzuwenden, bei denen der über-
+###### Art. 7
 
-wiegende Teil der Pflichten der Partei, welche die Ware liefert, in der Ausführung
-von Arbeiten oder anderen Dienstleistungen besteht.
-Art. 4
-Dieses Übereinkommen regelt ausschliesslich den Abschluss des Kaufvertrages und
-die aus ihm erwachsenden Rechte und Pflichten des Verkäufers und des Käufers.
-Soweit in diesem Übereinkommen nicht ausdrücklich etwas anderes bestimmt ist,
-betrifft es insbesondere nicht
-a)
+<sup>1</sup> Bei der Auslegung dieses Übereinkommens sind sein internationaler Charakter und die Notwendigkeit zu berücksichtigen, seine einheitliche Anwendung und die Wahrung des guten Glaubens im internationalen Handel zu fördern.
 
-die Gültigkeit des Vertrages oder einzelner Vertragsbestimmungen oder die
-Gültigkeit von Handelsbräuchen;
+<sup>2</sup> Fragen, die in diesem Übereinkommen geregelte Gegenstände betreffen, aber in diesem Übereinkommen nicht ausdrücklich entschieden werden, sind nach den allgemeinen Grundsätzen, die diesem Übereinkommen zugrunde liegen, oder mangels solcher Grundsätze nach dem Recht zu entscheiden, das nach den Regeln des internationalen Privatrechts anzuwenden ist.
 
-b)
+###### Art. 8
 
-die Wirkungen, die der Vertrag auf das Eigentum an der verkauften Ware
-haben kann.
+<sup>1</sup> Für die Zwecke dieses Übereinkommens sind Erklärungen und das sonstige Verhalten einer Partei nach deren Willen auszulegen, wenn die andere Partei diesen Willen kannte oder darüber nicht in Unkenntnis sein konnte.
 
-Art. 5
-Dieses Übereinkommen findet keine Anwendung auf die Haftung des Verkäufers für
-den durch die Ware verursachten Tod oder die Körperverletzung einer Person.
-2
+<sup>2</sup> Ist Absatz 1 nicht anwendbar, so sind Erklärungen und das sonstige Verhalten einer Partei so auszulegen, wie eine vernünftige Person in gleicher Stellung wie die andere Partei sie unter den gleichen Umständen aufgefasst hätte.
 
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
+<sup>3</sup> Um den Willen einer Partei oder die Auffassung festzustellen, die eine vernünftige Person gehabt hätte, sind alle erheblichen Umstände zu berücksichtigen, insbesondere die Verhandlungen zwischen den Parteien, die zwischen ihnen entstandenen Gepflogenheiten, die Handelsbräuche und das spätere Verhalten der Parteien.
 
-0.221.211.1
+###### Art. 9
 
-Art. 6
-Die Parteien können die Anwendung dieses Übereinkommens ausschliessen oder,
-vorbehaltlich des Artikels 12, von seinen Bestimmungen abweichen oder deren
-Wirkung ändern.
+<sup>1</sup> Die Parteien sind an die Handelsbräuche, mit denen sie sich einverstanden erklärt haben, und an die Gepflogenheiten gebunden, die zwischen ihnen entstanden sind.
 
-Kapitel II
-Allgemeine Bestimmungen
-Art. 7
-1 Bei der Auslegung dieses Übereinkommens sind sein internationaler Charakter und
+<sup>2</sup> Haben die Parteien nichts anderes vereinbart, so wird angenommen, dass sie sich in ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Handel den Parteien von Verträgen dieser Art in dem betreffenden Geschäftszweig weithin bekannt sind und von ihnen regelmässig beachtet werden.
 
-die Notwendigkeit zu berücksichtigen, seine einheitliche Anwendung und die Wahrung des guten Glaubens im internationalen Handel zu fördern.
-2 Fragen, die in diesem Übereinkommen geregelte Gegenstände betreffen, aber in
+###### Art. 10
 
-diesem Übereinkommen nicht ausdrücklich entschieden werden, sind nach den
-allgemeinen Grundsätzen, die diesem Übereinkommen zugrunde liegen, oder mangels solcher Grundsätze nach dem Recht zu entscheiden, das nach den Regeln des
-internationalen Privatrechts anzuwenden ist.
-Art. 8
-1 Für die Zwecke dieses Übereinkommens sind Erklärungen und das sonstige Ver-
-
-halten einer Partei nach deren Willen auszulegen, wenn die andere Partei diesen
-Willen kannte oder darüber nicht in Unkenntnis sein konnte.
-2 Ist Absatz 1 nicht anwendbar, so sind Erklärungen und das sonstige Verhalten
-
-einer Partei so auszulegen, wie eine vernünftige Person in gleicher Stellung wie die
-andere Partei sie unter den gleichen Umständen aufgefasst hätte.
-3 Um den Willen einer Partei oder die Auffassung festzustellen, die eine vernünftige
-
-Person gehabt hätte, sind alle erheblichen Umstände zu berücksichtigen, insbesondere die Verhandlungen zwischen den Parteien, die zwischen ihnen entstandenen
-Gepflogenheiten, die Handelsbräuche und das spätere Verhalten der Parteien.
-Art. 9
-1 Die Parteien sind an die Handelsbräuche, mit denen sie sich einverstanden erklärt
-
-haben, und an die Gepflogenheiten gebunden, die zwischen ihnen entstanden sind.
-2 Haben die Parteien nichts anderes vereinbart, so wird angenommen, dass sie sich in
-
-ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Handel den Parteien von Verträgen dieser Art in dem betreffenden Geschäftszweig
-weithin bekannt sind und von ihnen regelmässig beachtet werden.
-
-3
-
-0.221.211.1
-
-Obligationenrecht
-
-Art. 10
 Für die Zwecke dieses Übereinkommens ist,
-a)
 
-falls eine Partei mehr als eine Niederlassung hat, die Niederlassung massgebend, die unter Berücksichtigung der vor oder bei Vertragsabschluss den
-Parteien bekannten oder von ihnen in Betracht gezogenen Umstände die
-engste Beziehung zu dem Vertrag und zu seiner Erfüllung hat;
+- a) falls eine Partei mehr als eine Niederlassung hat, die Niederlassung massgebend, die unter Berücksichtigung der vor oder bei Vertragsabschluss den Parteien bekannten oder von ihnen in Betracht gezogenen Umstände die engste Beziehung zu dem Vertrag und zu seiner Erfüllung hat;
+- b) falls eine Partei keine Niederlassung hat, ihr gewöhnlicher Aufenthalt massgebend.
 
-b)
+###### Art. 11
 
-falls eine Partei keine Niederlassung hat, ihr gewöhnlicher Aufenthalt massgebend.
+Der Kaufvertrag braucht nicht schriftlich geschlossen oder nachgewiesen zu werden und unterliegt auch sonst keinen Formvorschriften. Er kann auf jede Weise bewiesen werden, auch durch Zeugen.
 
-Art. 11
-Der Kaufvertrag braucht nicht schriftlich geschlossen oder nachgewiesen zu werden
-und unterliegt auch sonst keinen Formvorschriften. Er kann auf jede Weise bewiesen
-werden, auch durch Zeugen.
-Art. 12
-Die Bestimmungen der Artikel 11 und 29 oder des Teils II dieses Übereinkommens,
-die für den Abschluss eines Kaufvertrages, seine Änderung oder Aufhebung durch
-Vereinbarung oder für ein Angebot, eine Annahme oder eine sonstige Willenserklärung eine andere als die schriftliche Form gestatten, gelten nicht, wenn eine Partei
-ihre Niederlassung in einem Vertragsstaat hat, der eine Erklärung nach Artikel 96
-abgegeben hat. Die Parteien dürfen von dem vorliegenden Artikel weder abweichen
-noch seine Wirkung ändern.
-Art. 13
-Für die Zwecke dieses Übereinkommens umfasst der Ausdruck «schriftlich» auch
-Mitteilungen durch Telegramm oder Fernschreiben.
+###### Art. 12
 
-Teil II
-Abschluss des Vertrages
-Art. 14
-1 Der an eine oder mehrere bestimmte Personen gerichtete Vorschlag zum Abschluss
+Die Bestimmungen der Artikel 11 und 29 oder des Teils II dieses Übereinkommens, die für den Abschluss eines Kaufvertrages, seine Änderung oder Aufhebung durch Vereinbarung oder für ein Angebot, eine Annahme oder eine sonstige Willenserklärung eine andere als die schriftliche Form gestatten, gelten nicht, wenn eine Partei ihre Niederlassung in einem Vertragsstaat hat, der eine Erklärung nach Artikel 96 abgegeben hat. Die Parteien dürfen von dem vorliegenden Artikel weder abweichen noch seine Wirkung ändern.
 
-eines Vertrages stellt ein Angebot dar, wenn er bestimmt genug ist und den Willen
-des Anbietenden zum Ausdruck bringt, im Falle der Annahme gebunden zu sein. Ein
-Vorschlag ist bestimmt genug, wenn er die Ware bezeichnet und ausdrücklich oder
-stillschweigend die Menge und den Preis festsetzt oder deren Festsetzung ermöglicht.
-2 Ein Vorschlag, der nicht an eine oder mehrere bestimmte Personen gerichtet ist,
+###### Art. 13
 
-gilt nur als Einladung zu einem Angebot, wenn nicht die Person, die den Vorschlag
-macht, das Gegenteil deutlich zum Ausdruck bringt.
+Für die Zwecke dieses Übereinkommens umfasst der Ausdruck «schriftlich» auch Mitteilungen durch Telegramm oder Fernschreiben.
 
-4
+# Teil II Abschluss des Vertrages
 
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
+###### Art. 14
 
-0.221.211.1
+<sup>1</sup> Der an eine oder mehrere bestimmte Personen gerichtete Vorschlag zum Abschluss eines Vertrages stellt ein Angebot dar, wenn er bestimmt genug ist und den Willen des Anbietenden zum Ausdruck bringt, im Falle der Annahme gebunden zu sein. Ein Vorschlag ist bestimmt genug, wenn er die Ware bezeichnet und ausdrücklich oder stillschweigend die Menge und den Preis festsetzt oder deren Festsetzung ermöglicht.
 
-Art. 15
-1 Ein Angebot wird wirksam, sobald es dem Empfänger zugeht.
-2 Ein Angebot kann, selbst wenn es unwiderruflich ist, zurückgenommen werden,
+<sup>2</sup> Ein Vorschlag, der nicht an eine oder mehrere bestimmte Personen gerichtet ist, gilt nur als Einladung zu einem Angebot, wenn nicht die Person, die den Vorschlag macht, das Gegenteil deutlich zum Ausdruck bringt.
 
-wenn die Rücknahmeerklärung dem Empfänger vor oder gleichzeitig mit dem Angebot zugeht.
-Art. 16
-1 Bis zum Abschluss des Vertrages kann ein Angebot widerrufen werden, wenn der
+###### Art. 15
 
-Widerruf dem Empfänger zugeht, bevor dieser eine Annahmeerklärung abgesandt
-hat.
-2 Ein Angebot kann jedoch nicht widerrufen werden,
+<sup>1</sup> Ein Angebot wird wirksam, sobald es dem Empfänger zugeht.
 
-a)
+<sup>2</sup> Ein Angebot kann, selbst wenn es unwiderruflich ist, zurückgenommen werden, wenn die Rücknahmeerklärung dem Empfänger vor oder gleichzeitig mit dem Angebot zugeht.
 
-wenn es durch Bestimmung einer festen Frist zur Annahme oder auf andere
-Weise zum Ausdruck bringt, dass es unwiderruflich ist, oder
+###### Art. 16
 
-b)
+<sup>1</sup> Bis zum Abschluss des Vertrages kann ein Angebot widerrufen werden, wenn der Widerruf dem Empfänger zugeht, bevor dieser eine Annahmeerklärung abgesandt hat.
 
-wenn der Empfänger vernünftigerweise darauf vertrauen konnte, dass das
-Angebot unwiderruflich ist, und er im Vertrauen auf das Angebot gehandelt
-hat.
+<sup>2</sup> Ein Angebot kann jedoch nicht widerrufen werden,
 
-Art. 17
-Ein Angebot erlischt, selbst wenn es unwiderruflich ist, sobald dem Anbietenden
-eine Ablehnung zugeht.
-Art. 18
-1 Eine Erklärung oder ein sonstiges Verhalten des Empfängers, das eine Zustim-
+- a) wenn es durch Bestimmung einer festen Frist zur Annahme oder auf andere Weise zum Ausdruck bringt, dass es unwiderruflich ist, oder
+- b) wenn der Empfänger vernünftigerweise darauf vertrauen konnte, dass das Angebot unwiderruflich ist, und er im Vertrauen auf das Angebot gehandelt hat.
 
-mung zum Angebot ausdrückt, stellt eine Annahme dar. Schweigen oder Untätigkeit
-allein stellen keine Annahme dar.
-2 Die Annahme eines Angebots wird wirksam, sobald die Äusserung der Zustim-
+###### Art. 17
 
-mung dem Anbietenden zugeht. Sie wird nicht wirksam, wenn die Äusserung der
-Zustimmung dem Anbietenden nicht innerhalb der von ihm gesetzten Frist oder, bei
-Fehlen einer solchen Frist, innerhalb einer angemessenen Frist zugeht; dabei sind die
-Umstände des Geschäfts einschliesslich der Schnelligkeit der vom Anbietenden
-gewählten Übermittlungsart zu berücksichtigen. Ein mündliches Angebot muss
-sofort angenommen werden, wenn sich aus den Umständen nichts anderes ergibt.
-3 Äussert jedoch der Empfänger aufgrund des Angebots, der zwischen den Parteien
+Ein Angebot erlischt, selbst wenn es unwiderruflich ist, sobald dem Anbietenden eine Ablehnung zugeht.
 
-entstandenen Gepflogenheiten oder der Handelsbräuche seine Zustimmung durch
-eine Handlung, die sich zum Beispiel auf die Absendung der Ware oder die Bezahlung des Preises bezieht, ohne den Anbietenden davon zu unterrichten, so ist die
-Annahme zum Zeitpunkt der Handlung wirksam, sofern diese innerhalb der in
-Absatz 2 vorgeschriebenen Frist vorgenommen wird.
+###### Art. 18
 
-5
+<sup>1</sup> Eine Erklärung oder ein sonstiges Verhalten des Empfängers, das eine Zustimmung zum Angebot ausdrückt, stellt eine Annahme dar. Schweigen oder Untätigkeit allein stellen keine Annahme dar.
 
-0.221.211.1
+<sup>2</sup> Die Annahme eines Angebots wird wirksam, sobald die Äusserung der Zustimmung dem Anbietenden zugeht. Sie wird nicht wirksam, wenn die Äusserung der Zustimmung dem Anbietenden nicht innerhalb der von ihm gesetzten Frist oder, bei Fehlen einer solchen Frist, innerhalb einer angemessenen Frist zugeht; dabei sind die Umstände des Geschäfts einschliesslich der Schnelligkeit der vom Anbietenden gewählten Übermittlungsart zu berücksichtigen. Ein mündliches Angebot muss sofort angenommen werden, wenn sich aus den Umständen nichts anderes ergibt.
 
-Obligationenrecht
+<sup>3</sup> Äussert jedoch der Empfänger aufgrund des Angebots, der zwischen den Parteien entstandenen Gepflogenheiten oder der Handelsbräuche seine Zustimmung durch eine Handlung, die sich zum Beispiel auf die Absendung der Ware oder die Bezahlung des Preises bezieht, ohne den Anbietenden davon zu unterrichten, so ist die Annahme zum Zeitpunkt der Handlung wirksam, sofern diese innerhalb der in Absatz 2 vorgeschriebenen Frist vorgenommen wird.
 
-Art. 19
-1 Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzun-
+###### Art. 19
 
-gen, Einschränkungen oder sonstige Änderungen enthält, ist eine Ablehnung des
-Angebotes und stellt ein Gegenangebot dar.
-2 Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzun-
+<sup>1</sup> Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzungen, Einschränkungen oder sonstige Änderungen enthält, ist eine Ablehnung des Angebotes und stellt ein Gegenangebot dar.
 
-gen oder Abweichungen enthält, welche die Bedingungen des Angebots nicht wesentlich ändern, stellt jedoch eine Annahme dar, wenn der Anbietende das Fehlen
-der Übereinstimmung nicht unverzüglich mündlich beanstandet oder eine entsprechende Mitteilung absendet. Unterlässt er dies, so bilden die Bedingungen des
-Angebots mit den in der Annahme enthaltenen Änderungen den Vertragsinhalt.
-3 Ergänzungen oder Abweichungen, die sich insbesondere auf Preis, Bezahlung,
+<sup>2</sup> Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzungen oder Abweichungen enthält, welche die Bedingungen des Angebots nicht wesentlich ändern, stellt jedoch eine Annahme dar, wenn der Anbietende das Fehlen der Übereinstimmung nicht unverzüglich mündlich beanstandet oder eine entsprechende Mitteilung absendet. Unterlässt er dies, so bilden die Bedingungen des Angebots mit den in der Annahme enthaltenen Änderungen den Vertragsinhalt.
 
-Qualität und Menge der Ware, auf Ort und Zeit der Lieferung, auf den Umfang der
-Haftung der einen Partei gegenüber der anderen oder auf die Beilegung von Streitigkeiten beziehen, werden so angesehen, als änderten sie die Bedingungen des Angebots wesentlich.
-Art. 20
-1 Eine vom Anbietenden in einem Telegramm oder einem Brief gesetzte Annahme-
+<sup>3</sup> Ergänzungen oder Abweichungen, die sich insbesondere auf Preis, Bezahlung, Qualität und Menge der Ware, auf Ort und Zeit der Lieferung, auf den Umfang der Haftung der einen Partei gegenüber der anderen oder auf die Beilegung von Streitigkeiten beziehen, werden so angesehen, als änderten sie die Bedingungen des Angebots wesentlich.
 
-frist beginnt mit Aufgabe des Telegramms oder mit dem im Brief angegebenen
-Datum oder, wenn kein Datum angegeben ist, mit dem auf dem Umschlag angegebenen Datum zu laufen. Eine vom Anbietenden telefonisch, durch Fernschreiben
-oder eine andere sofortige Übermittlungsart gesetzte Annahmefrist beginnt zu laufen, sobald das Angebot dem Empfänger zugeht.
-2 Gesetzliche Feiertage oder arbeitsfreie Tage, die in die Laufzeit der Annahmefrist
+###### Art. 20
 
-fallen, werden bei der Fristberechnung mitgezählt. Kann jedoch die Mitteilung der
-Annahme am letzten Tag der Frist nicht an die Anschrift des Anbietenden zugestellt
-werden, weil dieser Tag am Ort der Niederlassung des Anbietenden auf einen gesetzlichen Feiertag oder arbeitsfreien Tag fällt, so verlängert sich die Frist bis zum
-ersten darauf folgenden Arbeitstag.
-Art. 21
-1 Eine verspätete Annahme ist dennoch als Annahme wirksam, wenn der Anbietende
+<sup>1</sup> Eine vom Anbietenden in einem Telegramm oder einem Brief gesetzte Annahmefrist beginnt mit Aufgabe des Telegramms oder mit dem im Brief angegebenen Datum oder, wenn kein Datum angegeben ist, mit dem auf dem Umschlag angegebenen Datum zu laufen. Eine vom Anbietenden telefonisch, durch Fernschreiben oder eine andere sofortige Übermittlungsart gesetzte Annahmefrist beginnt zu laufen, sobald das Angebot dem Empfänger zugeht.
 
-unverzüglich den Annehmenden in diesem Sinne mündlich unterrichtet oder eine
-entsprechende schriftliche Mitteilung absendet.
-2 Ergibt sich aus dem eine verspätete Annahme enthaltenden Brief oder anderen
+<sup>2</sup> Gesetzliche Feiertage oder arbeitsfreie Tage, die in die Laufzeit der Annahmefrist fallen, werden bei der Fristberechnung mitgezählt. Kann jedoch die Mitteilung der Annahme am letzten Tag der Frist nicht an die Anschrift des Anbietenden zugestellt werden, weil dieser Tag am Ort der Niederlassung des Anbietenden auf einen gesetzlichen Feiertag oder arbeitsfreien Tag fällt, so verlängert sich die Frist bis zum ersten darauf folgenden Arbeitstag.
 
-Schriftstück, dass die Mitteilung nach den Umständen, unter denen sie abgesandt
-worden ist, bei normaler Beförderung dem Anbietenden rechtzeitig zugegangen
-wäre, so ist die verspätete Annahme als Annahme wirksam, wenn der Anbietende
-nicht unverzüglich den Annehmenden mündlich davon unterrichtet, dass er sein
-Angebot als erloschen betrachtet, oder eine entsprechende schriftliche Mitteilung
-absendet.
+###### Art. 21
 
-6
+<sup>1</sup> Eine verspätete Annahme ist dennoch als Annahme wirksam, wenn der Anbietende unverzüglich den Annehmenden in diesem Sinne mündlich unterrichtet oder eine entsprechende schriftliche Mitteilung absendet.
 
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
+<sup>2</sup> Ergibt sich aus dem eine verspätete Annahme enthaltenden Brief oder anderen Schriftstück, dass die Mitteilung nach den Umständen, unter denen sie abgesandt worden ist, bei normaler Beförderung dem Anbietenden rechtzeitig zugegangen wäre, so ist die verspätete Annahme als Annahme wirksam, wenn der Anbietende nicht unverzüglich den Annehmenden mündlich davon unterrichtet, dass er sein Angebot als erloschen betrachtet, oder eine entsprechende schriftliche Mitteilung absendet.
 
-0.221.211.1
+###### Art. 22
 
-Art. 22
-Eine Annahme kann zurückgenommen werden, wenn die Rücknahmeerklärung dem
-Anbietenden vor oder in dem Zeitpunkt zugeht, in dem die Annahme wirksam
-geworden wäre.
-Art. 23
-Ein Vertrag ist in dem Zeitpunkt geschlossen, in dem die Annahme eines Angebots
-nach diesem Übereinkommen wirksam wird.
-Art. 24
-Für die Zwecke dieses Teils des Übereinkommens «geht» ein Angebot, eine Annahmeerklärung oder sonstige Willenserklärung dem Empfänger «zu», wenn sie ihm
-mündlich gemacht wird oder wenn sie auf anderem Weg ihm persönlich, an seiner
-Niederlassung oder Postanschrift oder, wenn diese fehlen, an seinem gewöhnlichen
-Aufenthaltsort zugestellt wird.
+Eine Annahme kann zurückgenommen werden, wenn die Rücknahmeerklärung dem Anbietenden vor oder in dem Zeitpunkt zugeht, in dem die Annahme wirksam geworden wäre.
 
-Teil III
-Warenkauf
-Kapitel I
-Allgemeine Bestimmungen
-Art. 25
-Eine von einer Partei begangene Vertragsverletzung ist wesentlich, wenn sie für die
-andere Partei solchen Nachteil zur Folge hat, dass ihr im wesentlichen entgeht, was
-sie nach dem Vertrag hätte erwarten dürfen, es sei denn, dass die vertragsbrüchige
-Partei diese Folge nicht vorausgesehen hat und eine vernünftige Person in gleicher
-Stellung diese Folge unter den gleichen Umständen auch nicht vorausgesehen hätte.
-Art. 26
-Eine Erklärung, dass der Vertrag aufgehoben wird, ist nur wirksam, wenn sie der
-anderen Partei mitgeteilt wird.
-Art. 27
-Soweit in diesem Teil des Übereinkommens nicht ausdrücklich etwas anderes bestimmt wird, nimmt bei einer Anzeige, Aufforderung oder sonstigen Mitteilung, die
-eine Partei gemäss diesem Teil mit den nach den Umständen geeigneten Mitteln
-macht, eine Verzögerung oder ein Irrtum bei der Übermittlung der Mitteilung oder
-deren Nichteintreffen dieser Partei nicht das Recht, sich auf die Mitteilung zu berufen.
+###### Art. 23
 
-7
+Ein Vertrag ist in dem Zeitpunkt geschlossen, in dem die Annahme eines Angebots nach diesem Übereinkommen wirksam wird.
 
-0.221.211.1
+###### Art. 24
 
-Obligationenrecht
+Für die Zwecke dieses Teils des Übereinkommens «geht» ein Angebot, eine Annahmeerklärung oder sonstige Willenserklärung dem Empfänger «zu», wenn sie ihm mündlich gemacht wird oder wenn sie auf anderem Weg ihm persönlich, an seiner Niederlassung oder Postanschrift oder, wenn diese fehlen, an seinem gewöhnlichen Aufenthaltsort zugestellt wird.
 
-Art. 28
-Ist eine Partei nach diesem Übereinkommen berechtigt, von der anderen Partei die
-Erfüllung einer Verpflichtung zu verlangen, so braucht ein Gericht eine Entscheidung auf Erfüllung in Natur nur zu fällen, wenn es dies auch nach seinem eigenen
-Recht bei gleichartigen Kaufverträgen täte, die nicht unter dieses Übereinkommen
-fallen.
-Art. 29
-1 Ein Vertrag kann durch blosse Vereinbarung der Parteien geändert oder aufgeho-
+# Teil III Warenkauf
 
-ben werden.
-2 Enthält ein schriftlicher Vertrag eine Bestimmung, wonach jede Änderung oder
+## Kapitel I Allgemeine Bestimmungen
 
-Aufhebung durch Vereinbarung schriftlich zu erfolgen hat, so darf er nicht auf
-andere Weise geändert oder aufgehoben werden. Eine Partei kann jedoch aufgrund
-ihres Verhaltens davon ausgeschlossen sein, sich auf eine solche Bestimmung zu
-berufen, soweit die andere Partei sich auf dieses Verhalten verlassen hat.
+###### Art. 25
 
-Kapitel II
-Pflichten des Verkäufers
-Art. 30
-Der Verkäufer ist nach Massgabe des Vertrages und dieses Übereinkommens verpflichtet, die Ware zu liefern, die sie betreffenden Dokumente zu übergeben und das
-Eigentum an der Ware zu übertragen.
+Eine von einer Partei begangene Vertragsverletzung ist wesentlich, wenn sie für die andere Partei solchen Nachteil zur Folge hat, dass ihr im wesentlichen entgeht, was sie nach dem Vertrag hätte erwarten dürfen, es sei denn, dass die vertragsbrüchige Partei diese Folge nicht vorausgesehen hat und eine vernünftige Person in gleicher Stellung diese Folge unter den gleichen Umständen auch nicht vorausgesehen hätte.
 
-Abschnitt I
-Lieferung der Ware und Übergabe der Dokumente
-Art. 31
-Hat der Verkäufer die Ware nicht an einem anderen bestimmten Ort zu liefern, so
-besteht seine Lieferpflicht in folgendem:
+###### Art. 26
 
-8
+Eine Erklärung, dass der Vertrag aufgehoben wird, ist nur wirksam, wenn sie der anderen Partei mitgeteilt wird.
 
-a)
+###### Art. 27
 
-Erfordert der Kaufvertrag eine Beförderung der Ware, so hat sie der Verkäufer dem ersten Beförderer zur Übermittlung an den Käufer zu übergeben;
+Soweit in diesem Teil des Übereinkommens nicht ausdrücklich etwas anderes bestimmt wird, nimmt bei einer Anzeige, Aufforderung oder sonstigen Mitteilung, die eine Partei gemäss diesem Teil mit den nach den Umständen geeigneten Mitteln macht, eine Verzögerung oder ein Irrtum bei der Übermittlung der Mitteilung oder deren Nichteintreffen dieser Partei nicht das Recht, sich auf die Mitteilung zu berufen.
 
-b)
+###### Art. 28
 
-bezieht sich der Vertrag in Fällen, die nicht unter Buchstabe a fallen, auf bestimmte Ware oder auf gattungsmässig bezeichnete Ware, die aus einem bestimmten Bestand zu entnehmen ist, oder auf herzustellende oder zu erzeugende Ware und wussten die Parteien bei Vertragsabschluss, dass die Ware
-sich an einem bestimmten Ort befand oder dort herzustellen oder zu erzeugen war, so hat der Verkäufer die Ware dem Käufer an diesem Ort zur Verfügung zu stellen;
+Ist eine Partei nach diesem Übereinkommen berechtigt, von der anderen Partei die Erfüllung einer Verpflichtung zu verlangen, so braucht ein Gericht eine Entscheidung auf Erfüllung in Natur nur zu fällen, wenn es dies auch nach seinem eigenen Recht bei gleichartigen Kaufverträgen täte, die nicht unter dieses Übereinkommen fallen.
 
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
+###### Art. 29
 
-c)
+<sup>1</sup> Ein Vertrag kann durch blosse Vereinbarung der Parteien geändert oder aufgehoben werden.
 
-0.221.211.1
+<sup>2</sup> Enthält ein schriftlicher Vertrag eine Bestimmung, wonach jede Änderung oder Aufhebung durch Vereinbarung schriftlich zu erfolgen hat, so darf er nicht auf andere Weise geändert oder aufgehoben werden. Eine Partei kann jedoch aufgrund ihres Verhaltens davon ausgeschlossen sein, sich auf eine solche Bestimmung zu berufen, soweit die andere Partei sich auf dieses Verhalten verlassen hat.
 
-in den anderen Fällen hat der Verkäufer die Ware dem Käufer an dem Ort
-zur Verfügung zu stellen, an dem der Verkäufer bei Vertragsabschluss seine
-Niederlassung hatte.
+## Kapitel II Pflichten des Verkäufers
 
-Art. 32
-1 Übergibt der Verkäufer nach dem Vertrag oder diesem Übereinkommen die Ware
+###### Art. 30
 
-einem Beförderer und ist die Ware nicht deutlich durch daran angebrachte Kennzeichen oder durch Beförderungsdokumente oder auf andere Weise dem Vertrag zugeordnet, so hat der Verkäufer dem Käufer die Versendung anzuzeigen und dabei die
-Ware im einzelnen zu bezeichnen.
-2 Hat der Verkäufer für die Beförderung der Ware zu sorgen, so hat er die Verträge
+Der Verkäufer ist nach Massgabe des Vertrages und dieses Übereinkommens verpflichtet, die Ware zu liefern, die sie betreffenden Dokumente zu übergeben und das Eigentum an der Ware zu übertragen.
 
-zu schliessen, die zur Beförderung an den festgesetzten Ort mit den nach den Umständen angemessenen Beförderungsmitteln und zu den für solche Beförderungen
-üblichen Bedingungen erforderlich sind.
-3 Ist der Verkäufer nicht zum Abschluss einer Transportversicherung verpflichtet, so
+### Abschnitt I Lieferung der Ware und Übergabe der Dokumente
 
-hat er dem Käufer auf dessen Verlangen alle ihm verfügbaren, zum Abschluss einer
-solchen Versicherung erforderlichen Auskünfte zu erteilen.
-Art. 33
+###### Art. 31
+
+Hat der Verkäufer die Ware nicht an einem anderen bestimmten Ort zu liefern, so besteht seine Lieferpflicht in folgendem:
+
+- a) Erfordert der Kaufvertrag eine Beförderung der Ware, so hat sie der Verkäufer dem ersten Beförderer zur Übermittlung an den Käufer zu übergeben;
+- b) bezieht sich der Vertrag in Fällen, die nicht unter Buchstabe a fallen, auf bestimmte Ware oder auf gattungsmässig bezeichnete Ware, die aus einem bestimmten Bestand zu entnehmen ist, oder auf herzustellende oder zu erzeugende Ware und wussten die Parteien bei Vertragsabschluss, dass die Ware sich an einem bestimmten Ort befand oder dort herzustellen oder zu erzeugen war, so hat der Verkäufer die Ware dem Käufer an diesem Ort zur Verfügung zu stellen;
+- c) in den anderen Fällen hat der Verkäufer die Ware dem Käufer an dem Ort zur Verfügung zu stellen, an dem der Verkäufer bei Vertragsabschluss seine Niederlassung hatte.
+
+###### Art. 32
+
+<sup>1</sup> Übergibt der Verkäufer nach dem Vertrag oder diesem Übereinkommen die Ware einem Beförderer und ist die Ware nicht deutlich durch daran angebrachte Kennzeichen oder durch Beförderungsdokumente oder auf andere Weise dem Vertrag zugeordnet, so hat der Verkäufer dem Käufer die Versendung anzuzeigen und dabei die Ware im einzelnen zu bezeichnen.
+
+<sup>2</sup> Hat der Verkäufer für die Beförderung der Ware zu sorgen, so hat er die Verträge zu schliessen, die zur Beförderung an den festgesetzten Ort mit den nach den Umständen angemessenen Beförderungsmitteln und zu den für solche Beförderungen üblichen Bedingungen erforderlich sind.
+
+<sup>3</sup> Ist der Verkäufer nicht zum Abschluss einer Transportversicherung verpflichtet, so hat er dem Käufer auf dessen Verlangen alle ihm verfügbaren, zum Abschluss einer solchen Versicherung erforderlichen Auskünfte zu erteilen.
+
+###### Art. 33
+
 Der Verkäufer hat die Ware zu liefern:
-a)
 
-wenn ein Zeitpunkt im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt werden kann, zu diesem Zeitpunkt;
+- a) wenn ein Zeitpunkt im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt werden kann, zu diesem Zeitpunkt;
+- b) wenn ein Zeitraum im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt werden kann, jederzeit innerhalb dieses Zeitraums, sofern sich nicht aus den Umständen ergibt, dass der Käufer den Zeitpunkt zu wählen hat, oder
+- c) in allen anderen Fällen innerhalb einer angemessenen Frist nach Vertragsabschluss.
 
-b)
+###### Art. 34
 
-wenn ein Zeitraum im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt werden kann, jederzeit innerhalb dieses Zeitraums, sofern sich nicht
-aus den Umständen ergibt, dass der Käufer den Zeitpunkt zu wählen hat, oder
+Hat der Verkäufer Dokumente zu übergeben, die sich auf die Ware beziehen, so hat er sie zu dem Zeitpunkt, an dem Ort und in der Form zu übergeben, die im Vertrag vorgesehen sind. Hat der Verkäufer die Dokumente bereits vorher übergeben, so kann er bis zu dem für die Übergabe vorgesehenen Zeitpunkt jede Vertragswidrigkeit der Dokumente beheben, wenn die Ausübung dieses Rechts dem Käufer nicht unzumutbare Unannehmlichkeiten oder unverhältnismässige Kosten verursacht. Der Käufer behält jedoch das Recht, Schadenersatz nach diesem Übereinkommen zu verlangen.
 
-c)
+### Abschnitt II Vertragsmässigkeit der Ware und Rechte oder Ansprüche Dritter
 
-in allen anderen Fällen innerhalb einer angemessenen Frist nach Vertragsabschluss.
+###### Art. 35
 
-Art. 34
-Hat der Verkäufer Dokumente zu übergeben, die sich auf die Ware beziehen, so hat
-er sie zu dem Zeitpunkt, an dem Ort und in der Form zu übergeben, die im Vertrag
-vorgesehen sind. Hat der Verkäufer die Dokumente bereits vorher übergeben, so
-kann er bis zu dem für die Übergabe vorgesehenen Zeitpunkt jede Vertragswidrigkeit der Dokumente beheben, wenn die Ausübung dieses Rechts dem Käufer nicht
-unzumutbare Unannehmlichkeiten oder unverhältnismässige Kosten verursacht. Der
-Käufer behält jedoch das Recht, Schadenersatz nach diesem Übereinkommen zu
-verlangen.
+<sup>1</sup> Der Verkäufer hat Ware zu liefern, die in Menge, Qualität und Art sowie hinsichtlich Verpackung oder Behältnis den Anforderungen des Vertrages entspricht.
 
-9
+<sup>2</sup>
 
-0.221.211.1
+Haben die Parteien nichts anderes vereinbart, so entspricht die Ware dem Vertrag nur:
 
-Obligationenrecht
+- a) wenn sie sich für die Zwecke eignet, für die Ware der gleichen Art gewöhnlich gebraucht wird;
+- b) wenn sie sich für einen bestimmten Zweck eignet, der dem Verkäufer bei Vertragsabschluss ausdrücklich oder auf andere Weise zur Kenntnis gebracht wurde, sofern sich nicht aus den Umständen ergibt, dass der Käufer auf die Sachkenntnis und das Urteilsvermögen des Verkäufers nicht vertraute oder vernünftigerweise nicht vertrauen konnte;
+- c) wenn sie die Eigenschaften einer Ware besitzt, die der Verkäufer dem Käufer als Probe oder Muster vorgelegt hat;
+- d) wenn sie in der für Ware dieser Art üblichen Weise oder, falls es eine solche Weise nicht gibt, in einer für die Erhaltung und den Schutz der Ware angemessenen Weise verpackt ist.
 
-Abschnitt II
-Vertragsmässigkeit der Ware und Rechte oder Ansprüche Dritter
-Art. 35
-1 Der Verkäufer hat Ware zu liefern, die in Menge, Qualität und Art sowie hinsicht-
+<sup>3</sup> Der Verkäufer haftet nach Absatz 2 Buchstaben a-d nicht für eine Vertragswidrigkeit der Ware, wenn der Käufer bei Vertragsabschluss diese Vertragswidrigkeit kannte oder darüber nicht in Unkenntnis sein konnte.
 
-lich Verpackung oder Behältnis den Anforderungen des Vertrages entspricht.
-2 Haben die Parteien nichts anderes vereinbart, so entspricht die Ware dem Vertrag
+###### Art. 36
 
-nur:
-a)
+<sup>1</sup> Der Verkäufer haftet nach dem Vertrag und diesem Übereinkommen für eine Vertragswidrigkeit, die im Zeitpunkt des Überganges der Gefahr auf den Käufer besteht, auch wenn die Vertragswidrigkeit erst nach diesem Zeitpunkt offenbar wird.
 
-wenn sie sich für die Zwecke eignet, für die Ware der gleichen Art gewöhnlich gebraucht wird;
+<sup>2</sup> Der Verkäufer haftet auch für eine Vertragswidrigkeit, die nach dem in Absatz 1 angegebenen Zeitpunkt eintritt und auf die Verletzung einer seiner Pflichten zurückzuführen ist, einschliesslich der Verletzung einer Garantie dafür, dass die Ware für eine bestimmte Zeit für den üblichen Zweck oder für einen bestimmten Zweck geeignet bleiben oder besondere Eigenschaften oder Merkmale behalten wird.
 
-b)
+###### Art. 37
 
-wenn sie sich für einen bestimmten Zweck eignet, der dem Verkäufer bei
-Vertragsabschluss ausdrücklich oder auf andere Weise zur Kenntnis gebracht wurde, sofern sich nicht aus den Umständen ergibt, dass der Käufer
-auf die Sachkenntnis und das Urteilsvermögen des Verkäufers nicht vertraute oder vernünftigerweise nicht vertrauen konnte;
+Bei vorzeitiger Lieferung der Ware behält der Verkäufer bis zu dem für die Lieferung festgesetzten Zeitpunkt das Recht, fehlende Teile nachzuliefern, eine fehlende Menge auszugleichen, für nicht vertragsgemässe Ware Ersatz zu liefern oder die Vertragswidrigkeit der gelieferten Ware zu beheben, wenn die Ausübung dieses Rechts dem Käufer nicht unzumutbare Unannehmlichkeiten oder unverhältnismässige Kosten verursacht. Der Käufer behält jedoch das Recht, Schadenersatz nach diesem Übereinkommen zu verlangen.
 
-c)
+###### Art. 38
 
-wenn sie die Eigenschaften einer Ware besitzt, die der Verkäufer dem Käufer als Probe oder Muster vorgelegt hat;
+<sup>1</sup> Der Käufer hat die Ware innerhalb einer so kurzen Frist zu untersuchen oder untersuchen zu lassen, wie es die Umstände erlauben.
 
-d)
+<sup>2</sup> Erfordert der Vertrag eine Beförderung der Ware, so kann die Untersuchung bis nach dem Eintreffen der Ware am Bestimmungsort aufgeschoben werden.
 
-wenn sie in der für Ware dieser Art üblichen Weise oder, falls es eine solche
-Weise nicht gibt, in einer für die Erhaltung und den Schutz der Ware angemessenen Weise verpackt ist.
+<sup>3</sup> Wird die Ware vom Käufer umgeleitet oder von ihm weiterversandt, ohne dass er ausreichend Gelegenheit hatte, sie zu untersuchen, und kannte der Verkäufer bei Vertragsabschluss die Möglichkeit einer solchen Umleitung oder Weiterversendung oder musste er sie kennen, so kann die Untersuchung bis nach dem Eintreffen der Ware an ihrem neuen Bestimmungsort aufgeschoben werden.
 
-3 Der Verkäufer haftet nach Absatz 2 Buchstaben a-d nicht für eine Vertragswidrig-
+###### Art. 39
 
-keit der Ware, wenn der Käufer bei Vertragsabschluss diese Vertragswidrigkeit
-kannte oder darüber nicht in Unkenntnis sein konnte.
-Art. 36
-1 Der
+<sup>1</sup> Der Käufer verliert das Recht, sich auf eine Vertragswidrigkeit der Ware zu berufen, wenn er sie dem Verkäufer nicht innerhalb einer angemessenen Frist nach dem Zeitpunkt, in dem er sie festgestellt hat oder hätte feststellen müssen, anzeigt und dabei die Art der Vertragswidrigkeit genau bezeichnet.
 
-Verkäufer haftet nach dem Vertrag und diesem Übereinkommen für eine
-Vertragswidrigkeit, die im Zeitpunkt des Überganges der Gefahr auf den Käufer
-besteht, auch wenn die Vertragswidrigkeit erst nach diesem Zeitpunkt offenbar wird.
+<sup>2</sup> Der Käufer verliert in jedem Fall das Recht, sich auf die Vertragswidrigkeit der Ware zu berufen, wenn er sie nicht spätestens innerhalb von zwei Jahren, nachdem ihm die Ware tatsächlich übergeben worden ist, dem Verkäufer anzeigt, es sei denn, dass diese Frist mit einer vertraglichen Garantiefrist unvereinbar ist.
 
-2 Der Verkäufer haftet auch für eine Vertragswidrigkeit, die nach dem in Absatz 1
+###### Art. 40
 
-angegebenen Zeitpunkt eintritt und auf die Verletzung einer seiner Pflichten zurückzuführen ist, einschliesslich der Verletzung einer Garantie dafür, dass die Ware für
-eine bestimmte Zeit für den üblichen Zweck oder für einen bestimmten Zweck
-geeignet bleiben oder besondere Eigenschaften oder Merkmale behalten wird.
-Art. 37
-Bei vorzeitiger Lieferung der Ware behält der Verkäufer bis zu dem für die Lieferung festgesetzten Zeitpunkt das Recht, fehlende Teile nachzuliefern, eine fehlende
-Menge auszugleichen, für nicht vertragsgemässe Ware Ersatz zu liefern oder die
-Vertragswidrigkeit der gelieferten Ware zu beheben, wenn die Ausübung dieses
-Rechts dem Käufer nicht unzumutbare Unannehmlichkeiten oder unverhältnismässige Kosten verursacht. Der Käufer behält jedoch das Recht, Schadenersatz nach
-diesem Übereinkommen zu verlangen.
-10
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Art. 38
-1 Der Käufer hat die Ware innerhalb einer so kurzen Frist zu untersuchen oder
-
-untersuchen zu lassen, wie es die Umstände erlauben.
-2 Erfordert der Vertrag eine Beförderung der Ware, so kann die Untersuchung bis
-
-nach dem Eintreffen der Ware am Bestimmungsort aufgeschoben werden.
-3 Wird die Ware vom Käufer umgeleitet oder von ihm weiterversandt, ohne dass er
-
-ausreichend Gelegenheit hatte, sie zu untersuchen, und kannte der Verkäufer bei
-Vertragsabschluss die Möglichkeit einer solchen Umleitung oder Weiterversendung
-oder musste er sie kennen, so kann die Untersuchung bis nach dem Eintreffen der
-Ware an ihrem neuen Bestimmungsort aufgeschoben werden.
-Art. 39
-1 Der Käufer verliert das Recht, sich auf eine Vertragswidrigkeit der Ware zu beru-
-
-fen, wenn er sie dem Verkäufer nicht innerhalb einer angemessenen Frist nach dem
-Zeitpunkt, in dem er sie festgestellt hat oder hätte feststellen müssen, anzeigt und
-dabei die Art der Vertragswidrigkeit genau bezeichnet.
-2 Der Käufer verliert in jedem Fall das Recht, sich auf die Vertragswidrigkeit der
-Ware zu berufen, wenn er sie nicht spätestens innerhalb von zwei Jahren, nachdem
-ihm die Ware tatsächlich übergeben worden ist, dem Verkäufer anzeigt, es sei denn,
-dass diese Frist mit einer vertraglichen Garantiefrist unvereinbar ist.
-
-Art. 40
 Der Verkäufer kann sich auf die Artikel 38 und 39 nicht berufen, wenn die Vertragswidrigkeit auf Tatsachen beruht, die er kannte oder über die er nicht in Unkenntnis sein konnte und die er dem Käufer nicht offenbart hat.
-Art. 41
-Der Verkäufer hat Ware zu liefern, die frei von Rechten oder Ansprüchen Dritter ist,
-es sei denn, dass der Käufer eingewilligt hat, die mit einem solchen Recht oder
-Anspruch belastete Ware anzunehmen. Beruhen jedoch solche Rechte oder Ansprüche auf gewerblichem oder anderem geistigem Eigentum, so regelt Artikel 42 die
-Verpflichtung des Verkäufers.
-Art. 42
-1 Der Verkäufer hat Ware zu liefern, die frei von Rechten oder Ansprüchen Dritter
 
-ist, die auf gewerblichem oder anderem geistigen Eigentum beruhen und die der
-Verkäufer bei Vertragsabschluss kannte oder über die er nicht in Unkenntnis sein
-konnte, vorausgesetzt, das Recht oder der Anspruch beruht auf gewerblichem oder
-anderem geistigen Eigentum:
+###### Art. 41
 
-11
+Der Verkäufer hat Ware zu liefern, die frei von Rechten oder Ansprüchen Dritter ist, es sei denn, dass der Käufer eingewilligt hat, die mit einem solchen Recht oder Anspruch belastete Ware anzunehmen. Beruhen jedoch solche Rechte oder Ansprüche auf gewerblichem oder anderem geistigem Eigentum, so regelt Artikel 42 die Verpflichtung des Verkäufers.
 
-0.221.211.1
+###### Art. 42
 
-Obligationenrecht
+<sup>1</sup>
 
-a)
+Der Verkäufer hat Ware zu liefern, die frei von Rechten oder Ansprüchen Dritter ist, die auf gewerblichem oder anderem geistigen Eigentum beruhen und die der Verkäufer bei Vertragsabschluss kannte oder über die er nicht in Unkenntnis sein konnte, vorausgesetzt, das Recht oder der Anspruch beruht auf gewerblichem oder anderem geistigen Eigentum:
 
-nach dem Recht des Staates, in dem die Ware weiterverkauft oder in dem sie
-in anderer Weise verwendet wird oder verwendet werden soll, wenn die Parteien bei Vertragsabschluss in Betracht gezogen haben, dass die Ware dort
-weiterverkauft oder verwendet wird, oder
+- a) nach dem Recht des Staates, in dem die Ware weiterverkauft oder in dem sie in anderer Weise verwendet wird oder verwendet werden soll, wenn die Parteien bei Vertragsabschluss in Betracht gezogen haben, dass die Ware dort weiterverkauft oder verwendet wird, oder
+- b) in jedem anderen Falle nach dem Recht des Staates, in dem der Käufer seine Niederlassung hat.
 
-b)
+<sup>2</sup>
 
-in jedem anderen Falle nach dem Recht des Staates, in dem der Käufer seine
-Niederlassung hat.
+Die Verpflichtung des Verkäufers nach Absatz 1 erstreckt sich nicht auf Fälle:
 
-2 Die Verpflichtung des Verkäufers nach Absatz 1 erstreckt sich nicht auf Fälle:
+- a) in denen der Käufer im Zeitpunkt des Vertragsabschlusses das Recht oder den Anspruch kannte oder darüber nicht in Unkenntnis sein konnte, oder
+- b) in denen das Recht oder der Anspruch sich daraus ergibt, dass der Verkäufer sich nach technischen Zeichnungen, Entwürfen, Formeln oder sonstigen Angaben gerichtet hat, die der Käufer zur Verfügung gestellt hat.
 
-a)
+###### Art. 43
 
-in denen der Käufer im Zeitpunkt des Vertragsabschlusses das Recht oder
-den Anspruch kannte oder darüber nicht in Unkenntnis sein konnte, oder
+<sup>1</sup> Der Käufer kann sich auf die Artikel 41 oder 42 nicht berufen, wenn er dem Verkäufer das Recht oder den Anspruch des Dritten nicht innerhalb einer angemessenen Frist nach dem Zeitpunkt, von dem an er davon Kenntnis hatte oder haben musste, anzeigt und dabei genau bezeichnet, welcher Art das Recht oder der Anspruch des Dritten ist.
 
-b)
+<sup>2</sup> Der Verkäufer kann sich nicht auf Absatz 1 berufen, wenn er das Recht oder den Anspruch des Dritten und seine Art kannte.
 
-in denen das Recht oder der Anspruch sich daraus ergibt, dass der Verkäufer
-sich nach technischen Zeichnungen, Entwürfen, Formeln oder sonstigen Angaben gerichtet hat, die der Käufer zur Verfügung gestellt hat.
+###### Art. 44
 
-Art. 43
-1 Der Käufer kann sich auf die Artikel 41 oder 42 nicht berufen, wenn er dem Ver-
+Ungeachtet der Artikel 39 Absatz 1 und 43 Absatz 1 kann der Käufer den Preis nach Artikel 50 herabsetzen oder Schadenersatz, ausser für entgangenen Gewinn, verlangen, wenn er eine vernünftige Entschuldigung dafür hat, dass er die erforderliche Anzeige unterlassen hat.
 
-käufer das Recht oder den Anspruch des Dritten nicht innerhalb einer angemessenen
-Frist nach dem Zeitpunkt, von dem an er davon Kenntnis hatte oder haben musste,
-anzeigt und dabei genau bezeichnet, welcher Art das Recht oder der Anspruch des
-Dritten ist.
-2 Der Verkäufer kann sich nicht auf Absatz 1 berufen, wenn er das Recht oder den
+### Abschnitt III Rechte des Käufers wegen Vertragsverletzung durch den Verkäufer
 
-Anspruch des Dritten und seine Art kannte.
-Art. 44
-Ungeachtet der Artikel 39 Absatz 1 und 43 Absatz 1 kann der Käufer den Preis nach
-Artikel 50 herabsetzen oder Schadenersatz, ausser für entgangenen Gewinn, verlangen, wenn er eine vernünftige Entschuldigung dafür hat, dass er die erforderliche
-Anzeige unterlassen hat.
+###### Art. 45
 
-Abschnitt III
-Rechte des Käufers wegen Vertragsverletzung durch den Verkäufer
-Art. 45
-1 Erfüllt der Verkäufer eine seiner Pflichten nach dem Vertrag oder diesem Überein-
+<sup>1</sup> Erfüllt der Verkäufer eine seiner Pflichten nach dem Vertrag oder diesem Übereinkommen nicht, so kann der Käufer
 
-kommen nicht, so kann der Käufer
-a)
+- a) die in den Artikeln 46-52 vorgesehenen Rechte ausüben;
+- b) Schadenersatz nach den Artikeln 74-77 verlangen.
 
-die in den Artikeln 46-52 vorgesehenen Rechte ausüben;
+<sup>2</sup> Der Käufer verliert das Recht, Schadenersatz zu verlangen, nicht dadurch, dass er andere Rechte ausübt.
 
-b)
+<sup>3</sup> Übt der Käufer ein Recht wegen Vertragsverletzung aus, so darf ein Gericht oder Schiedsgericht dem Verkäufer keine zusätzliche Frist gewähren.
 
-Schadenersatz nach den Artikeln 74-77 verlangen.
+###### Art. 46
 
-2 Der Käufer verliert das Recht, Schadenersatz zu verlangen, nicht dadurch, dass er
+<sup>1</sup> Der Käufer kann vom Verkäufer Erfüllung seiner Pflichten verlangen, es sei denn, dass der Käufer ein Recht ausgeübt hat, das mit diesem Verlangen unvereinbar ist.
 
-andere Rechte ausübt.
-3 Übt der Käufer ein Recht wegen Vertragsverletzung aus, so darf ein Gericht oder
+<sup>2</sup> Ist die Ware nicht vertragsgemäss, so kann der Käufer Ersatzlieferung nur verlangen, wenn die Vertragswidrigkeit eine wesentliche Vertragsverletzung darstellt und die Ersatzlieferung entweder zusammen mit einer Anzeige nach Artikel 39 oder innerhalb einer angemessenen Frist danach verlangt wird.
 
-Schiedsgericht dem Verkäufer keine zusätzliche Frist gewähren.
-12
+<sup>3</sup> Ist die Ware nicht vertragsgemäss, so kann der Käufer den Verkäufer auffordern, die Vertragswidrigkeit durch Nachbesserung zu beheben, es sei denn, dass dies unter Berücksichtigung aller Umstände unzumutbar ist. Nachbesserung muss entweder zusammen mit einer Anzeige nach Artikel 39 oder innerhalb einer angemessenen Frist danach verlangt werden.
 
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
+###### Art. 47
 
-0.221.211.1
+<sup>1</sup> Der Käufer kann dem Verkäufer eine angemessene Nachfrist zur Erfüllung seiner Pflichten setzen.
 
-Art. 46
-1 Der Käufer kann vom Verkäufer Erfüllung seiner Pflichten verlangen, es sei denn,
+<sup>2</sup> Der Käufer kann vor Ablauf dieser Frist kein Recht wegen Vertragsverletzung ausüben, ausser wenn er vom Verkäufer die Anzeige erhalten hat, dass dieser seine Pflichten nicht innerhalb der so gesetzten Frist erfüllen wird. Der Käufer behält jedoch das Recht, Schadenersatz wegen verspäteter Erfüllung zu verlangen.
 
-dass der Käufer ein Recht ausgeübt hat, das mit diesem Verlangen unvereinbar ist.
-2 Ist die Ware nicht vertragsgemäss, so kann der Käufer Ersatzlieferung nur verlan-
+###### Art. 48
 
-gen, wenn die Vertragswidrigkeit eine wesentliche Vertragsverletzung darstellt und
-die Ersatzlieferung entweder zusammen mit einer Anzeige nach Artikel 39 oder
-innerhalb einer angemessenen Frist danach verlangt wird.
-3 Ist die Ware nicht vertragsgemäss, so kann der Käufer den Verkäufer auffordern,
+<sup>1</sup> Vorbehaltlich des Artikels 49 kann der Verkäufer einen Mangel in der Erfüllung seiner Pflichten auch nach dem Liefertermin auf eigene Kosten beheben, wenn dies keine unzumutbare Verzögerung nach sich zieht und dem Käufer weder unzumutbare Unannehmlichkeiten noch Ungewissheit über die Erstattung seiner Auslagen durch den Verkäufer verursacht. Der Käufer behält jedoch das Recht, Schadenersatz nach diesem Übereinkommen zu verlangen.
 
-die Vertragswidrigkeit durch Nachbesserung zu beheben, es sei denn, dass dies unter
-Berücksichtigung aller Umstände unzumutbar ist. Nachbesserung muss entweder
-zusammen mit einer Anzeige nach Artikel 39 oder innerhalb einer angemessenen
-Frist danach verlangt werden.
-Art. 47
-1 Der Käufer kann dem Verkäufer eine angemessene Nachfrist zur Erfüllung seiner
+<sup>2</sup> Fordert der Verkäufer den Käufer auf, ihm mitzuteilen, ob er die Erfüllung annehmen will, und entspricht der Käufer der Aufforderung nicht innerhalb einer angemessenen Frist, so kann der Verkäufer innerhalb der in seiner Aufforderung angegebenen Frist erfüllen. Der Käufer kann vor Ablauf dieser Frist kein Recht ausüben, das mit der Erfüllung durch den Verkäufer unvereinbar ist.
 
-Pflichten setzen.
-2 Der Käufer kann vor Ablauf dieser Frist kein Recht wegen Vertragsverletzung
+<sup>3</sup> Zeigt der Verkäufer dem Käufer an, dass er innerhalb einer bestimmten Frist erfüllen wird, so wird vermutet, dass die Anzeige eine Aufforderung an den Käufer nach Absatz 2 enthält, seine Entscheidung mitzuteilen.
 
-ausüben, ausser wenn er vom Verkäufer die Anzeige erhalten hat, dass dieser seine
-Pflichten nicht innerhalb der so gesetzten Frist erfüllen wird. Der Käufer behält
-jedoch das Recht, Schadenersatz wegen verspäteter Erfüllung zu verlangen.
-Art. 48
-1 Vorbehaltlich des Artikels 49 kann der Verkäufer einen Mangel in der Erfüllung
+<sup>4</sup> Eine Aufforderung oder Anzeige des Verkäufers nach den Absätzen 2 oder 3 ist nur wirksam, wenn der Käufer sie erhalten hat.
 
-seiner Pflichten auch nach dem Liefertermin auf eigene Kosten beheben, wenn dies
-keine unzumutbare Verzögerung nach sich zieht und dem Käufer weder unzumutbare Unannehmlichkeiten noch Ungewissheit über die Erstattung seiner Auslagen
-durch den Verkäufer verursacht. Der Käufer behält jedoch das Recht, Schadenersatz
-nach diesem Übereinkommen zu verlangen.
-2 Fordert der Verkäufer den Käufer auf, ihm mitzuteilen, ob er die Erfüllung anneh-
+###### Art. 49
 
-men will, und entspricht der Käufer der Aufforderung nicht innerhalb einer angemessenen Frist, so kann der Verkäufer innerhalb der in seiner Aufforderung angegebenen Frist erfüllen. Der Käufer kann vor Ablauf dieser Frist kein Recht ausüben,
-das mit der Erfüllung durch den Verkäufer unvereinbar ist.
-3 Zeigt der Verkäufer dem Käufer an, dass er innerhalb einer bestimmten Frist
+<sup>1</sup> Der Käufer kann die Aufhebung des Vertrages erklären,
 
-erfüllen wird, so wird vermutet, dass die Anzeige eine Aufforderung an den Käufer
-nach Absatz 2 enthält, seine Entscheidung mitzuteilen.
-4 Eine Aufforderung oder Anzeige des Verkäufers nach den Absätzen 2 oder 3 ist
+- a) wenn die Nichterfüllung einer dem Verkäufer nach dem Vertrag oder diesem Übereinkommen obliegenden Pflicht eine wesentliche Vertragsverletzung darstellt, oder
+- b) wenn im Falle der Nichtlieferung der Verkäufer die Ware nicht innerhalb der vom Käufer nach Artikel 47 Absatz 1 gesetzten Nachfrist liefert oder wenn er erklärt, dass er nicht innerhalb der so gesetzten Frist liefern wird.
 
-nur wirksam, wenn der Käufer sie erhalten hat.
+<sup>2</sup> Hat der Verkäufer die Ware geliefert, so verliert jedoch der Käufer sein Recht, die Aufhebung des Vertrages zu erklären, wenn er
 
-13
+- a) im Falle der verspäteten Lieferung die Aufhebung nicht innerhalb einer angemessenen Frist erklärt, nachdem er erfahren hat, dass die Lieferung erfolgt ist, oder
+- b) im Falle einer anderen Vertragsverletzung als verspäteter Lieferung die Aufhebung nicht innerhalb einer angemessenen Frist erklärt,
+  - i) nachdem er die Vertragsverletzung kannte oder kennen musste,
+  - ii) nachdem eine vom Käufer nach Artikel 47 Absatz 1 gesetzte Nachfrist abgelaufen ist oder nachdem der Verkäufer erklärt hat, dass er seine Pflichten nicht innerhalb der Nachfrist erfüllen wird, oder
+  - iii) nachdem eine vom Verkäufer nach Artikel 48 Absatz 2 gesetzte Frist abgelaufen ist oder nachdem der Käufer erklärt hat, dass er die Erfüllung nicht annehmen wird.
 
-0.221.211.1
+###### Art. 50
 
-Obligationenrecht
+Ist die Ware nicht vertragsgemäss, so kann der Käufer unabhängig davon, ob der Kaufpreis bereits gezahlt worden ist oder nicht, den Preis in dem Verhältnis herabsetzen, in dem der Wert, den die tatsächlich gelieferte Ware im Zeitpunkt der Lieferung hatte, zu dem Wert steht, den vertragsgemässe Ware zu diesem Zeitpunkt gehabt hätte. Behebt jedoch der Verkäufer nach den Artikeln 37 oder 48 einen Mangel in der Erfüllung seiner Pflichten oder weigert sich der Käufer, Erfüllung durch den Verkäufer nach den genannten Artikeln anzunehmen, so kann der Käufer den Preis nicht herabsetzen.
 
-Art. 49
-1 Der Käufer kann die Aufhebung des Vertrages erklären,
+###### Art. 51
 
-a)
+<sup>1</sup> Liefert der Verkäufer nur einen Teil der Ware oder ist nur ein Teil der gelieferten Ware vertragsgemäss, so gelten für den Teil, der fehlt oder der nicht vertragsgemäss ist, die Artikel 46-50.
 
-wenn die Nichterfüllung einer dem Verkäufer nach dem Vertrag oder diesem
-Übereinkommen obliegenden Pflicht eine wesentliche Vertragsverletzung
-darstellt, oder
+<sup>2</sup> Der Käufer kann nur dann die Aufhebung des gesamten Vertrages erklären, wenn die unvollständige oder nicht vertragsgemässe Lieferung eine wesentliche Vertragsverletzung darstellt.
 
-b)
+###### Art. 52
 
-wenn im Falle der Nichtlieferung der Verkäufer die Ware nicht innerhalb der
-vom Käufer nach Artikel 47 Absatz 1 gesetzten Nachfrist liefert oder wenn
-er erklärt, dass er nicht innerhalb der so gesetzten Frist liefern wird.
+<sup>1</sup> Liefert der Verkäufer die Ware vor dem festgesetzten Zeitpunkt, so steht es dem Käufer frei, sie anzunehmen oder die Annahme zu verweigern.
 
-2 Hat der Verkäufer die Ware geliefert, so verliert jedoch der Käufer sein Recht, die
+<sup>2</sup> Liefert der Verkäufer eine grössere als die vereinbarte Menge, so kann der Käufer die zuviel gelieferte Menge annehmen oder ihre Annahme verweigern. Nimmt der Käufer die zuviel gelieferte Menge ganz oder teilweise an, so hat er sie entsprechend dem vertraglichen Preis zu bezahlen.
 
-Aufhebung des Vertrages zu erklären, wenn er
-a)
+## Kapitel III Pflichten des Käufers
 
-im Falle der verspäteten Lieferung die Aufhebung nicht innerhalb einer angemessenen Frist erklärt, nachdem er erfahren hat, dass die Lieferung erfolgt
-ist, oder
+###### Art. 53
 
-b)
-
-im Falle einer anderen Vertragsverletzung als verspäteter Lieferung die Aufhebung nicht innerhalb einer angemessenen Frist erklärt,
-i) nachdem er die Vertragsverletzung kannte oder kennen musste,
-ii) nachdem eine vom Käufer nach Artikel 47 Absatz 1 gesetzte Nachfrist
-abgelaufen ist oder nachdem der Verkäufer erklärt hat, dass er seine
-Pflichten nicht innerhalb der Nachfrist erfüllen wird, oder
-iii) nachdem eine vom Verkäufer nach Artikel 48 Absatz 2 gesetzte Frist
-abgelaufen ist oder nachdem der Käufer erklärt hat, dass er die Erfüllung nicht annehmen wird.
-
-Art. 50
-Ist die Ware nicht vertragsgemäss, so kann der Käufer unabhängig davon, ob der
-Kaufpreis bereits gezahlt worden ist oder nicht, den Preis in dem Verhältnis herabsetzen, in dem der Wert, den die tatsächlich gelieferte Ware im Zeitpunkt der Lieferung hatte, zu dem Wert steht, den vertragsgemässe Ware zu diesem Zeitpunkt
-gehabt hätte. Behebt jedoch der Verkäufer nach den Artikeln 37 oder 48 einen
-Mangel in der Erfüllung seiner Pflichten oder weigert sich der Käufer, Erfüllung
-durch den Verkäufer nach den genannten Artikeln anzunehmen, so kann der Käufer
-den Preis nicht herabsetzen.
-Art. 51
-1 Liefert der Verkäufer nur einen Teil der Ware oder ist nur ein Teil der gelieferten
-
-Ware vertragsgemäss, so gelten für den Teil, der fehlt oder der nicht vertragsgemäss
-ist, die Artikel 46-50.
-2 Der Käufer kann nur dann die Aufhebung des gesamten Vertrages erklären, wenn
-
-die unvollständige oder nicht vertragsgemässe Lieferung eine wesentliche Vertragsverletzung darstellt.
-
-14
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Art. 52
-1 Liefert der Verkäufer die Ware vor dem festgesetzten Zeitpunkt, so steht es dem
-
-Käufer frei, sie anzunehmen oder die Annahme zu verweigern.
-2 Liefert der Verkäufer eine grössere als die vereinbarte Menge, so kann der Käufer
-
-die zuviel gelieferte Menge annehmen oder ihre Annahme verweigern. Nimmt der
-Käufer die zuviel gelieferte Menge ganz oder teilweise an, so hat er sie entsprechend
-dem vertraglichen Preis zu bezahlen.
-
-Kapitel III
-Pflichten des Käufers
-Art. 53
 Der Käufer ist nach Massgabe des Vertrages und dieses Übereinkommens verpflichtet, den Kaufpreis zu zahlen und die Ware anzunehmen.
 
-Abschnitt I
-Zahlung des Kaufpreises
-Art. 54
-Zur Pflicht des Käufers, den Kaufpreis zu zahlen, gehört es auch, die Massnahmen
-zu treffen und die Formalitäten zu erfüllen, die nach Vertrag oder Gesetz erforderlich sind, damit Zahlung geleistet werden kann.
-Art. 55
-Ist ein Vertrag gültig geschlossen worden, ohne dass er den Kaufpreis ausdrücklich
-oder stillschweigend festsetzt oder dessen Festsetzung ermöglicht, so wird mangels
-gegenteiliger Anhaltspunkte vermutet, dass die Parteien sich stillschweigend auf den
-Kaufpreis bezogen haben, der bei Vertragsabschluss allgemein für derartige Ware
-berechnet wurde, die in dem betreffenden Geschäftszweig unter vergleichbaren
-Umständen verkauft wurde.
-Art. 56
-Ist der Kaufpreis nach dem Gewicht der Ware festgesetzt, so bestimmt er sich im
-Zweifel nach dem Nettogewicht.
-Art. 57
-1 Ist der Käufer nicht verpflichtet, den Kaufpreis an einem anderen bestimmten Ort
+### Abschnitt I Zahlung des Kaufpreises
 
-zu zahlen, so hat er ihn dem Verkäufer wie folgt zu zahlen:
+###### Art. 54
 
-15
+Zur Pflicht des Käufers, den Kaufpreis zu zahlen, gehört es auch, die Massnahmen zu treffen und die Formalitäten zu erfüllen, die nach Vertrag oder Gesetz erforderlich sind, damit Zahlung geleistet werden kann.
 
-0.221.211.1
+###### Art. 55
 
-Obligationenrecht
+Ist ein Vertrag gültig geschlossen worden, ohne dass er den Kaufpreis ausdrücklich oder stillschweigend festsetzt oder dessen Festsetzung ermöglicht, so wird mangels gegenteiliger Anhaltspunkte vermutet, dass die Parteien sich stillschweigend auf den Kaufpreis bezogen haben, der bei Vertragsabschluss allgemein für derartige Ware berechnet wurde, die in dem betreffenden Geschäftszweig unter vergleichbaren Umständen verkauft wurde.
 
-a)
+###### Art. 56
 
-am Ort der Niederlassung des Verkäufers oder,
+Ist der Kaufpreis nach dem Gewicht der Ware festgesetzt, so bestimmt er sich im Zweifel nach dem Nettogewicht.
 
-b)
+###### Art. 57
 
-wenn die Zahlung gegen Übergabe der Ware oder von Dokumenten zu leisten ist, an dem Ort, an dem die Übergabe stattfindet.
+<sup>1</sup>
 
-2 Der
+Ist der Käufer nicht verpflichtet, den Kaufpreis an einem anderen bestimmten Ort zu zahlen, so hat er ihn dem Verkäufer wie folgt zu zahlen:
 
-Verkäufer hat alle mit der Zahlung zusammenhängenden Mehrkosten zu
-tragen, die durch einen Wechsel seiner Niederlassung nach Vertragsschluss entstehen.
-Art. 58
+- a) am Ort der Niederlassung des Verkäufers oder,
+- b) wenn die Zahlung gegen Übergabe der Ware oder von Dokumenten zu leisten ist, an dem Ort, an dem die Übergabe stattfindet.
 
-1 Ist der Käufer nicht verpflichtet, den Kaufpreis zu einer bestimmten Zeit zu zahlen,
+<sup>2</sup> Der Verkäufer hat alle mit der Zahlung zusammenhängenden Mehrkosten zu tragen, die durch einen Wechsel seiner Niederlassung nach Vertragsschluss entstehen.
 
-so hat er den Preis zu zahlen, sobald ihm der Verkäufer entweder die Ware oder die
-Dokumente, die zur Verfügung darüber berechtigen, nach dem Vertrag und diesem
-Übereinkommen zur Verfügung gestellt hat. Der Verkäufer kann die Übergabe der
-Ware oder der Dokumente von der Zahlung abhängig machen.
-2 Erfordert der Vertrag eine Beförderung der Ware, so kann der Verkäufer sie mit
+###### Art. 58
 
-der Massgabe versenden, dass die Ware oder die Dokumente, die zur Verfügung
-darüber berechtigen, dem Käufer nur gegen Zahlung des Kaufpreises zu übergeben
-sind.
-3 Der Käufer ist nicht verpflichtet, den Kaufpreis zu zahlen, bevor er Gelegenheit
+<sup>1</sup> Ist der Käufer nicht verpflichtet, den Kaufpreis zu einer bestimmten Zeit zu zahlen, so hat er den Preis zu zahlen, sobald ihm der Verkäufer entweder die Ware oder die Dokumente, die zur Verfügung darüber berechtigen, nach dem Vertrag und diesem Übereinkommen zur Verfügung gestellt hat. Der Verkäufer kann die Übergabe der Ware oder der Dokumente von der Zahlung abhängig machen.
 
-gehabt hat, die Ware zu untersuchen, es sei denn, die von den Parteien vereinbarten
-Lieferungs- oder Zahlungsmodalitäten bieten hierzu keine Gelegenheit.
-Art. 59
-Der Käufer hat den Kaufpreis zu dem Zeitpunkt, der in dem Vertrag festgesetzt oder
-nach dem Vertrag und diesem Übereinkommen bestimmbar ist, zu zahlen, ohne dass
-es einer Aufforderung oder der Einhaltung von Formalitäten seitens des Verkäufers
-bedarf.
+<sup>2</sup> Erfordert der Vertrag eine Beförderung der Ware, so kann der Verkäufer sie mit der Massgabe versenden, dass die Ware oder die Dokumente, die zur Verfügung darüber berechtigen, dem Käufer nur gegen Zahlung des Kaufpreises zu übergeben sind.
 
-Abschnitt II
-Annahme
-Art. 60
+<sup>3</sup> Der Käufer ist nicht verpflichtet, den Kaufpreis zu zahlen, bevor er Gelegenheit gehabt hat, die Ware zu untersuchen, es sei denn, die von den Parteien vereinbarten Lieferungs- oder Zahlungsmodalitäten bieten hierzu keine Gelegenheit.
+
+###### Art. 59
+
+Der Käufer hat den Kaufpreis zu dem Zeitpunkt, der in dem Vertrag festgesetzt oder nach dem Vertrag und diesem Übereinkommen bestimmbar ist, zu zahlen, ohne dass es einer Aufforderung oder der Einhaltung von Formalitäten seitens des Verkäufers bedarf.
+
+### Abschnitt II Annahme
+
+###### Art. 60
+
 Die Pflicht des Käufers zur Annahme besteht darin:
 
-16
+- a) alle Handlungen vorzunehmen, die vernünftigerweise von ihm erwartet werden können, damit dem Verkäufer die Lieferung ermöglicht wird und
+- b) die Ware zu übernehmen.
 
-a)
+### Abschnitt III Rechte des Verkäufers wegen Vertragsverletzung durch den Käufer
 
-alle Handlungen vorzunehmen, die vernünftigerweise von ihm erwartet werden können, damit dem Verkäufer die Lieferung ermöglicht wird und
+###### Art. 61
 
-b)
+<sup>1</sup>
 
-die Ware zu übernehmen.
+Erfüllt der Käufer eine seiner Pflichten nach dem Vertrag oder diesem Übereinkommen nicht, so kann der Verkäufer:
 
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
+- a) die in den Artikeln 62-65 vorgesehenen Rechte ausüben;
+- b) Schadenersatz nach den Artikeln 74-77 verlangen.
 
-0.221.211.1
+<sup>2</sup> Der Verkäufer verliert das Recht, Schadenersatz zu verlangen, nicht dadurch, dass er andere Rechte ausübt.
 
-Abschnitt III
-Rechte des Verkäufers wegen Vertragsverletzung durch den Käufer
-Art. 61
-1 Erfüllt der Käufer eine seiner Pflichten nach dem Vertrag oder diesem Überein-
+<sup>3</sup> Übt der Verkäufer ein Recht wegen Vertragsverletzung aus, so darf ein Gericht oder Schiedsgericht dem Käufer keine zusätzliche Frist gewähren.
 
-kommen nicht, so kann der Verkäufer:
-a)
+###### Art. 62
 
-die in den Artikeln 62-65 vorgesehenen Rechte ausüben;
+Der Verkäufer kann vom Käufer verlangen, dass er den Kaufpreis zahlt, die Ware annimmt sowie seine sonstigen Pflichten erfüllt, es sei denn, dass der Verkäufer ein Recht ausgeübt hat, das mit diesem Verlangen unvereinbar ist.
 
-b)
+###### Art. 63
 
-Schadenersatz nach den Artikeln 74-77 verlangen.
+<sup>1</sup> Der Verkäufer kann dem Käufer eine angemessene Nachfrist zur Erfüllung seiner Pflichten setzen.
 
-2 Der Verkäufer verliert das Recht, Schadenersatz zu verlangen, nicht dadurch, dass
+<sup>2</sup> Der Verkäufer kann vor Ablauf dieser Frist kein Recht wegen Vertragsverletzung ausüben, ausser wenn er vom Käufer die Anzeige erhalten hat, dass dieser seine Pflichten nicht innerhalb der so gesetzten Frist erfüllen wird. Der Verkäufer verliert dadurch jedoch nicht das Recht, Schadenersatz wegen verspäteter Erfüllung zu verlangen.
 
-er andere Rechte ausübt.
-3 Übt der Verkäufer ein Recht wegen Vertragsverletzung aus, so darf ein Gericht
+###### Art. 64
 
-oder Schiedsgericht dem Käufer keine zusätzliche Frist gewähren.
-Art. 62
-Der Verkäufer kann vom Käufer verlangen, dass er den Kaufpreis zahlt, die Ware
-annimmt sowie seine sonstigen Pflichten erfüllt, es sei denn, dass der Verkäufer ein
-Recht ausgeübt hat, das mit diesem Verlangen unvereinbar ist.
-Art. 63
-1 Der Verkäufer kann dem Käufer eine angemessene Nachfrist zur Erfüllung seiner
+<sup>1</sup>
 
-Pflichten setzen.
-2 Der Verkäufer kann vor Ablauf dieser Frist kein Recht wegen Vertragsverletzung
+Der Verkäufer kann die Aufhebung des Vertrages erklären:
 
-ausüben, ausser wenn er vom Käufer die Anzeige erhalten hat, dass dieser seine
-Pflichten nicht innerhalb der so gesetzten Frist erfüllen wird. Der Verkäufer verliert
-dadurch jedoch nicht das Recht, Schadenersatz wegen verspäteter Erfüllung zu
-verlangen.
-Art. 64
-1 Der Verkäufer kann die Aufhebung des Vertrages erklären:
+- a) wenn die Nichterfüllung einer dem Käufer nach dem Vertrag oder diesem Übereinkommen obliegenden Pflicht eine wesentliche Vertragsverletzung darstellt, oder
+- b) wenn der Käufer nicht innerhalb der vom Verkäufer nach Artikel 63 Absatz 1 gesetzten Nachfrist seine Pflicht zur Zahlung des Kaufpreises oder zur Annahme der Ware erfüllt oder wenn er erklärt, dass er dies nicht innerhalb der so gesetzten Frist tun wird.
 
-a)
+<sup>2</sup>
 
-wenn die Nichterfüllung einer dem Käufer nach dem Vertrag oder diesem
-Übereinkommen obliegenden Pflicht eine wesentliche Vertragsverletzung
-darstellt, oder
-
-b)
+Hat der Käufer den Kaufpreis gezahlt, so verliert Jedoch der Verkäufer sein Recht, die Aufhebung des Vertrages zu erklären, wenn er:
 
-wenn der Käufer nicht innerhalb der vom Verkäufer nach Artikel 63 Absatz
-1 gesetzten Nachfrist seine Pflicht zur Zahlung des Kaufpreises oder zur
-Annahme der Ware erfüllt oder wenn er erklärt, dass er dies nicht innerhalb
-der so gesetzten Frist tun wird.
+- a) im Falle verspäteter Erfüllung durch den Käufer die Aufhebung nicht erklärt, bevor er erfahren hat, dass erfüllt worden ist, oder
+- b)
+  im Falle einer anderen Vertragsverletzung als verspäteter Erfüllung durch den Käufer die Aufhebung nicht innerhalb einer angemessenen Zeit erklärt:
+  - i) nachdem der Verkäufer die Vertragsverletzung kannte oder kennen musste, oder
+  - ii) nachdem eine vom Verkäufer nach Artikel 63 Absatz 1 gesetzte Nachfrist abgelaufen ist, oder nachdem der Käufer erklärt hat, dass er seine Pflichten nicht innerhalb der Nachfrist erfüllen wird.
 
-2 Hat der Käufer den Kaufpreis gezahlt, so verliert Jedoch der Verkäufer sein Recht,
+###### Art. 65
 
-die Aufhebung des Vertrages zu erklären, wenn er:
-a)
+<sup>1</sup> Hat der Käufer nach dem Vertrag die Form, die Masse oder andere Merkmale der Ware näher zu spezifizieren und nimmt er diese Spezifizierung nicht zu dem vereinbarten Zeitpunkt oder innerhalb einer angemessenen Frist nach Eingang einer Aufforderung durch den Verkäufer vor, so kann der Verkäufer unbeschadet aller ihm zustehenden sonstigen Rechte die Spezifizierung nach den Bedürfnissen des Käufers, soweit ihm diese bekannt sind, selbst vornehmen.
 
-im Falle verspäteter Erfüllung durch den Käufer die Aufhebung nicht erklärt,
-bevor er erfahren hat, dass erfüllt worden ist, oder
-17
+<sup>2</sup> Nimmt der Verkäufer die Spezifizierung selbst vor, so hat er dem Käufer deren Einzelheiten mitzuteilen und ihm eine angemessene Frist zu setzen, innerhalb derer der Käufer eine abweichende Spezifizierung vornehmen kann. Macht der Käufer nach Eingang einer solchen Mitteilung von dieser Möglichkeit innerhalb der so gesetzten Frist keinen Gebrauch, so ist die vom Verkäufer vorgenommene Spezifizierung verbindlich.
 
-0.221.211.1
-b)
+## Kapitel IV Übergang der Gefahr
 
-Obligationenrecht
+###### Art. 66
 
-im Falle einer anderen Vertragsverletzung als verspäteter Erfüllung durch
-den Käufer die Aufhebung nicht innerhalb einer angemessenen Zeit erklärt:
-i) nachdem der Verkäufer die Vertragsverletzung kannte oder kennen
-musste, oder
-ii) nachdem eine vom Verkäufer nach Artikel 63 Absatz 1 gesetzte Nachfrist abgelaufen ist, oder nachdem der Käufer erklärt hat, dass er seine
-Pflichten nicht innerhalb der Nachfrist erfüllen wird.
+Untergang oder Beschädigung der Ware nach Übergang der Gefahr auf den Käufer befreit diesen nicht von der Pflicht, den Kaufpreis zu zahlen, es sei denn, dass der Untergang oder die Beschädigung auf eine Handlung oder Unterlassung des Verkäufers zurückzuführen ist.
 
-Art. 65
-1 Hat der Käufer nach dem Vertrag die Form, die Masse oder andere Merkmale der
+###### Art. 67
 
-Ware näher zu spezifizieren und nimmt er diese Spezifizierung nicht zu dem vereinbarten Zeitpunkt oder innerhalb einer angemessenen Frist nach Eingang einer Aufforderung durch den Verkäufer vor, so kann der Verkäufer unbeschadet aller ihm
-zustehenden sonstigen Rechte die Spezifizierung nach den Bedürfnissen des Käufers, soweit ihm diese bekannt sind, selbst vornehmen.
-2 Nimmt der Verkäufer die Spezifizierung selbst vor, so hat er dem Käufer deren
+<sup>1</sup> Erfordert der Kaufvertrag eine Beförderung der Ware und ist der Verkäufer nicht verpflichtet, sie an einem bestimmten Ort zu übergeben, so geht die Gefahr auf den Käufer über, sobald die Ware gemäss dem Kaufvertrag dem ersten Beförderer zur Übermittlung an den Käufer übergeben wird. Hat der Verkäufer dem Beförderer die Ware an einem bestimmten Ort zu übergeben, so geht die Gefahr erst auf den Käufer über, wenn die Ware dem Beförderer an diesem Ort übergeben wird. Ist der Verkäufer befugt, die Dokumente, die zur Verfügung über die Ware berechtigen, zurückzubehalten, so hat dies keinen Einfluss auf den Übergang der Gefahr.
 
-Einzelheiten mitzuteilen und ihm eine angemessene Frist zu setzen, innerhalb derer
-der Käufer eine abweichende Spezifizierung vornehmen kann. Macht der Käufer
-nach Eingang einer solchen Mitteilung von dieser Möglichkeit innerhalb der so
-gesetzten Frist keinen Gebrauch, so ist die vom Verkäufer vorgenommene Spezifizierung verbindlich.
+<sup>2</sup> Die Gefahr geht jedoch erst auf den Käufer über, wenn die Ware eindeutig dem Vertrag zugeordnet ist, sei es durch an der Ware angebrachte Kennzeichen, durch Beförderungsdokumente, durch eine Anzeige an den Käufer oder auf andere Weise.
 
-Kapitel IV
-Übergang der Gefahr
-Art. 66
-Untergang oder Beschädigung der Ware nach Übergang der Gefahr auf den Käufer
-befreit diesen nicht von der Pflicht, den Kaufpreis zu zahlen, es sei denn, dass der
-Untergang oder die Beschädigung auf eine Handlung oder Unterlassung des Verkäufers zurückzuführen ist.
-Art. 67
-1 Erfordert der Kaufvertrag eine Beförderung der Ware und ist der Verkäufer nicht
-
-verpflichtet, sie an einem bestimmten Ort zu übergeben, so geht die Gefahr auf den
-Käufer über, sobald die Ware gemäss dem Kaufvertrag dem ersten Beförderer zur
-Übermittlung an den Käufer übergeben wird. Hat der Verkäufer dem Beförderer die
-Ware an einem bestimmten Ort zu übergeben, so geht die Gefahr erst auf den Käufer
-über, wenn die Ware dem Beförderer an diesem Ort übergeben wird. Ist der Verkäufer befugt, die Dokumente, die zur Verfügung über die Ware berechtigen, zurückzubehalten, so hat dies keinen Einfluss auf den Übergang der Gefahr.
-2 Die Gefahr geht jedoch erst auf den Käufer über, wenn die Ware eindeutig dem
-
-Vertrag zugeordnet ist, sei es durch an der Ware angebrachte Kennzeichen, durch
-Beförderungsdokumente, durch eine Anzeige an den Käufer oder auf andere Weise.
-18
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Art. 68
-Wird Ware, die sich auf dem Transport befindet, verkauft, so geht die Gefahr im
-Zeitpunkt des Vertragsabschlusses auf den Käufer über. Die Gefahr wird jedoch
-bereits im Zeitpunkt der Übergabe der Ware an den Beförderer, der die Dokumente
-über den Beförderungsvertrag ausgestellt hat, von dem Käufer übernommen, falls
-die Umstände diesen Schluss nahe legen. Wenn dagegen der Verkäufer bei Abschluss des Kaufvertrages wusste oder wissen musste, dass die Ware untergegangen
-oder beschädigt war und er dies dem Käufer nicht offenbart hat, geht der Untergang
-oder die Beschädigung zu Lasten des Verkäufers.
-Art. 69
-1 In den durch die Artikel 67 und 68 nicht geregelten Fällen geht die Gefahr auf den
-
-Käufer über, sobald er die Ware übernimmt oder, wenn er sie nicht rechtzeitig
-übernimmt, in dem Zeitpunkt, in dem ihm die Ware zur Verfügung gestellt wird und
-er durch Nichtannahme eine Vertragsverletzung begeht.
-2 Hat jedoch der Käufer die Ware an einem anderen Ort als einer Niederlassung des
-
-Verkäufers zu übernehmen, so geht die Gefahr über, sobald die Lieferung fällig ist
-und der Käufer Kenntnis davon hat, dass ihm die Ware an diesem Ort zur Verfügung
-steht.
-3 Betrifft der Vertrag Ware, die noch nicht individualisiert ist, so gilt sie erst dann als
-dem Käufer zur Verfügung gestellt, wenn sie eindeutig dem Vertrag zugeordnet
-worden ist.
-
-Art. 70
-Hat der Verkäufer eine wesentliche Vertragsverletzung begangen, so berühren die
-Artikel 67, 68 und 69 nicht die dem Käufer wegen einer solchen Verletzung zustehenden Rechte.
-
-Kapitel V
-Gemeinsame Bestimmungen über die Pflichten des Verkäufers und des
-Käufers
-Abschnitt I
-Vorweggenommene Vertragsverletzung und Verträge über aufeinander
-folgende Lieferungen
-Art. 71
-1 Eine Partei kann die Erfüllung ihrer Pflichten aussetzen, wenn sich nach Vertrags-
-
-abschluss herausstellt, dass die andere Partei einen wesentlichen Teil ihrer Pflichten
-nicht erfüllen wird:
-
-19
-
-0.221.211.1
-
-Obligationenrecht
-
-a)
-
-wegen eines schwerwiegenden Mangels ihrer Fähigkeit, den Vertrag zu erfüllen, oder ihrer Zahlungsfähigkeit oder
-
-b)
-
-wegen ihres Verhaltens bei der Vorbereitung der Erfüllung oder bei der Erfüllung des Vertrages.
-
-2 Hat der Verkäufer die Ware bereits abgesandt, bevor sich die in Absatz 1 bezeich-
-
-neten Gründe herausstellen, so kann er sich der Übergabe der Ware an den Käufer
-widersetzen, selbst wenn der Käufer ein Dokument hat, das ihn berechtigt, die Ware
-zu erlangen. Der vorliegende Absatz betrifft nur die Rechte auf die Ware im Verhältnis zwischen Käufer und Verkäufer.
-3 Setzt eine Partei vor oder nach der Absendung der Ware die Erfüllung aus, so hat
-
-sie dies der anderen Partei sofort anzuzeigen; sie hat die Erfüllung fortzusetzen,
-wenn die andere Partei für die Erfüllung ihrer Pflichten ausreichende Sicherheit
-bietet.
-Art. 72
-1 Ist schon vor dem für die Vertragserfüllung festgesetzten Zeitpunkt offensichtlich,
-
-dass eine Partei eine wesentliche Vertragsverletzung begehen wird, so kann die
-andere Partei die Aufhebung des Vertrages erklären.
-2 Wenn es die Zeit erlaubt und es nach den Umständen vernünftig ist, hat die Partei,
-
-welche die Aufhebung des Vertrages erklären will, dies der anderen Partei anzuzeigen, um ihr zu ermöglichen, für die Erfüllung ihrer Pflichten ausreichende Sicherheit
-zu bieten.
-3 Absatz 2 ist nicht anzuwenden, wenn die andere Partei erklärt hat, dass sie ihre
-
-Pflichten nicht erfüllen wird.
-Art. 73
-1 Sieht ein Vertrag aufeinander folgende Lieferungen von Ware vor und begeht eine
-
-Partei durch Nichterfüllung einer eine Teillieferung betreffenden Pflicht eine wesentliche Vertragsverletzung in Bezug auf diese Teillieferung, so kann die andere
-Partei die Aufhebung des Vertrages in Bezug auf diese Teillieferung erklären.
-2 Gibt die Nichterfüllung einer eine Teillieferung betreffenden Pflicht durch eine der
-
-Parteien der anderen Partei triftigen Grund zu der Annahme, dass eine wesentliche
-Vertragsverletzung in Bezug auf künftige Teillieferungen zu erwarten ist, so kann
-die andere Partei innerhalb angemessener Frist die Aufhebung des Vertrages für die
-Zukunft erklären.
-3 Ein Käufer, der den Vertrag in Bezug auf eine Lieferung als aufgehoben erklärt,
-
-kann gleichzeitig die Aufhebung des Vertrages in Bezug auf bereits erhaltene Lieferungen oder in Bezug auf künftige Lieferungen erklären, wenn diese Lieferungen
-wegen des zwischen ihnen bestehenden Zusammenhangs nicht mehr für den Zweck
-verwendet werden können, den die Parteien im Zeitpunkt des Vertragsabschlusses in
-Betracht gezogen haben.
-
-20
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Abschnitt II
-Schadenersatz
-Art. 74
-Als Schadenersatz für die durch eine Partei begangene Vertragsverletzung ist der der
-anderen Partei infolge der Vertragsverletzung entstandene Verlust, einschliesslich
-des entgangenen Gewinns, zu ersetzen. Dieser Schadenersatz darf jedoch den Verlust nicht übersteigen, den die vertragsbrüchige Partei bei Vertragsabschluss als
-mögliche Folge der Vertragsverletzung vorausgesehen hat oder unter Berücksichtigung der Umstände, die sie kannte oder kennen musste, hätte voraussehen müssen.
-Art. 75
-Ist der Vertrag aufgehoben und hat der Käufer einen Deckungskauf oder der Verkäufer einen Deckungsverkauf in angemessener Weise und innerhalb eines angemessenen Zeitraums nach der Aufhebung vorgenommen, so kann die Partei, die Schadenersatz verlangt, den Unterschied zwischen dem im Vertrag vereinbarten Preis und
-dem Preis des Deckungskaufs oder des Deckungsverkaufs sowie jeden weiteren
-Schadenersatz nach Artikel 74 verlangen.
-Art. 76
-1 Ist der Vertrag aufgehoben und hat die Ware einen Marktpreis, so kann die Scha-
-
-denersatz verlangende Partei, wenn sie keinen Deckungskauf oder Deckungsverkauf
-nach Artikel 75 vorgenommen hat, den Unterschied zwischen dem im Vertrag
-vereinbarten Preis und dem Marktpreis zur Zeit der Aufhebung sowie jeden weiteren
-Schadenersatz nach Artikel 74 verlangen. Hat jedoch die Partei, die Schadenersatz
-verlangt, den Vertrag aufgehoben, nachdem sie die Ware übernommen hat, so gilt
-der Marktpreis zur Zeit der Übernahme und nicht der Marktpreis zur Zeit der Aufhebung.
-2 Als Marktpreis im Sinne von Absatz 1 ist massgebend der Marktpreis, der an dem
-
-Ort gilt, an dem die Lieferung der Ware hätte erfolgen sollen, oder, wenn dort ein
-Marktpreis nicht besteht, der an einem angemessenen Ersatzort geltende Marktpreis;
-dabei sind Unterschiede in den Kosten der Beförderung der Ware zu berücksichtigen.
-Art. 77
-Die Partei, die sich auf eine Vertragsverletzung beruft, hat alle den Umständen nach
-angemessenen Massnahmen zur Verringerung des aus der Vertragsverletzung folgenden Verlusts, einschliesslich des entgangenen Gewinns, zu treffen. Versäumt sie
-dies, so kann die vertragsbrüchige Partei Herabsetzung des Schadenersatzes in Höhe
-des Betrags verlangen, um den der Verlust hätte verringert werden sollen.
-
-21
-
-0.221.211.1
-
-Obligationenrecht
-
-Abschnitt III
-Zinsen
-Art. 78
-Versäumt eine Partei, den Kaufpreis oder einen anderen fälligen Betrag zu zahlen, so
-hat die andere Partei für diese Beträge Anspruch auf Zinsen, unbeschadet eines
-Schadenersatzanspruchs nach Artikel 74.
-
-Abschnitt IV
-Befreiungen
-Art. 79
-1 Eine Partei hat für die Nichterfüllung einer ihrer Pflichten nicht einzustehen, wenn
-
-sie beweist, dass die Nichterfüllung auf einem ausserhalb ihres Einflussbereichs
-liegenden Hinderungsgrund beruht und dass von ihr vernünftigerweise nicht erwartet
-werden konnte, den Hinderungsgrund bei Vertragsabschluss in Betracht zu ziehen
-oder den Hinderungsgrund oder seine Folgen zu vermeiden oder zu überwinden.
-2 Beruht die Nichterfüllung einer Partei auf der Nichterfüllung durch einen Dritten,
-
-dessen sie sich zur völligen oder teilweisen Vertragserfüllung bedient, so ist diese
-Partei von der Haftung nur befreit:
-a)
-
-wenn sie nach Absatz 1 befreit ist und
-
-b)
-
-wenn der Dritte selbst ebenfalls nach Absatz 1 befreit wäre, sofern Absatz 1
-auf ihn Anwendung fände.
-
-3 Die in diesem Artikel vorgesehene Befreiung gilt für die Zeit, während der der
-
-Hinderungsgrund besteht.
-4 Die Partei, die nicht erfüllt, hat den Hinderungsgrund und seine Auswirkung auf
-
-ihre Fähigkeit zu erfüllen, der anderen Partei mitzuteilen. Erhält die andere Partei die
-Mitteilung nicht innerhalb einer angemessenen Frist, nachdem die nicht erfüllende
-Partei den Hinderungsgrund kannte oder kennen musste, so haftet sie für den aus
-diesem Nichterhalt entstehenden Schaden.
-5 Dieser Artikel hindert die Parteien nicht, ein anderes als das Recht auszuüben,
-
-Schadenersatz nach diesem Übereinkommen zu verlangen.
-Art. 80
-Eine Partei kann sich auf die Nichterfüllung von Pflichten durch die andere Partei
-nicht berufen, soweit diese Nichterfüllung durch ihre Handlung oder Unterlassung
-verursacht wurde.
-
-22
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Abschnitt V
-Wirkungen der Aufhebung
-Art. 81
-1 Die Aufhebung des Vertrages befreit beide Parteien von ihren Vertragspflichten,
-
-mit Ausnahme etwaiger Schadenersatzpflichten. Die Aufhebung berührt nicht Bestimmungen des Vertrages über die Beilegung von Streitigkeiten oder sonstige Bestimmungen des Vertrages, welche die Rechte und Pflichten der Parteien nach Vertragsaufhebung regeln.
-2 Hat eine Partei den Vertrag ganz oder teilweise erfüllt, so kann sie ihre Leistung
-
-von der anderen Partei zurückfordern. Sind beide Parteien zur Rückgabe verpflichtet, so sind die Leistungen Zug um Zug zurückzugeben.
-Art. 82
-1 Der Käufer verliert das Recht, die Aufhebung des Vertrages zu erklären oder vom
-
-Verkäufer Ersatzlieferung zu verlangen, wenn es ihm unmöglich ist, die Ware im
-wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat.
-2 Absatz 1 findet keine Anwendung:
-
-a)
-
-wenn die Unmöglichkeit, die Ware zurückzugeben oder sie im wesentlichen
-in dem Zustand zurückzugeben, in dem der Käufer sie erhalten hat, nicht auf
-einer Handlung oder Unterlassung des Käufers beruht;
-
-b)
-
-wenn die Ware ganz oder teilweise infolge der in Artikel 38 vorgesehenen
-Untersuchung untergegangen oder verschlechtert worden ist, oder
-
-c)
-
-wenn der Käufer die Ware ganz oder teilweise im normalen Geschäftsverkehr verkauft oder der normalen Verwendung entsprechend verbraucht oder
-verändert hat, bevor er die Vertragswidrigkeit entdeckt hat oder hätte entdecken müssen.
-
-Art. 83
+###### Art. 68
+
+Wird Ware, die sich auf dem Transport befindet, verkauft, so geht die Gefahr im Zeitpunkt des Vertragsabschlusses auf den Käufer über. Die Gefahr wird jedoch bereits im Zeitpunkt der Übergabe der Ware an den Beförderer, der die Dokumente über den Beförderungsvertrag ausgestellt hat, von dem Käufer übernommen, falls die Umstände diesen Schluss nahe legen. Wenn dagegen der Verkäufer bei Abschluss des Kaufvertrages wusste oder wissen musste, dass die Ware untergegangen oder beschädigt war und er dies dem Käufer nicht offenbart hat, geht der Untergang oder die Beschädigung zu Lasten des Verkäufers.
+
+###### Art. 69
+
+<sup>1</sup> In den durch die Artikel 67 und 68 nicht geregelten Fällen geht die Gefahr auf den Käufer über, sobald er die Ware übernimmt oder, wenn er sie nicht rechtzeitig übernimmt, in dem Zeitpunkt, in dem ihm die Ware zur Verfügung gestellt wird und er durch Nichtannahme eine Vertragsverletzung begeht.
+
+<sup>2</sup> Hat jedoch der Käufer die Ware an einem anderen Ort als einer Niederlassung des Verkäufers zu übernehmen, so geht die Gefahr über, sobald die Lieferung fällig ist und der Käufer Kenntnis davon hat, dass ihm die Ware an diesem Ort zur Verfügung steht.
+
+<sup>3</sup> Betrifft der Vertrag Ware, die noch nicht individualisiert ist, so gilt sie erst dann als dem Käufer zur Verfügung gestellt, wenn sie eindeutig dem Vertrag zugeordnet worden ist.
+
+###### Art. 70
+
+Hat der Verkäufer eine wesentliche Vertragsverletzung begangen, so berühren die Artikel 67, 68 und 69 nicht die dem Käufer wegen einer solchen Verletzung zustehenden Rechte.
+
+## Kapitel V Gemeinsame Bestimmungen über die Pflichten des Verkäufers und des Käufers
+
+### Abschnitt I Vorweggenommene Vertragsverletzung und Verträge über aufeinander folgende Lieferungen
+
+###### Art. 71
+
+<sup>1</sup>
+
+Eine Partei kann die Erfüllung ihrer Pflichten aussetzen, wenn sich nach Vertragsabschluss herausstellt, dass die andere Partei einen wesentlichen Teil ihrer Pflichten nicht erfüllen wird:
+
+- a) wegen eines schwerwiegenden Mangels ihrer Fähigkeit, den Vertrag zu erfüllen, oder ihrer Zahlungsfähigkeit oder
+- b) wegen ihres Verhaltens bei der Vorbereitung der Erfüllung oder bei der Erfüllung des Vertrages.
+
+<sup>2</sup> Hat der Verkäufer die Ware bereits abgesandt, bevor sich die in Absatz 1 bezeichneten Gründe herausstellen, so kann er sich der Übergabe der Ware an den Käufer widersetzen, selbst wenn der Käufer ein Dokument hat, das ihn berechtigt, die Ware zu erlangen. Der vorliegende Absatz betrifft nur die Rechte auf die Ware im Verhältnis zwischen Käufer und Verkäufer.
+
+<sup>3</sup> Setzt eine Partei vor oder nach der Absendung der Ware die Erfüllung aus, so hat sie dies der anderen Partei sofort anzuzeigen; sie hat die Erfüllung fortzusetzen, wenn die andere Partei für die Erfüllung ihrer Pflichten ausreichende Sicherheit bietet.
+
+###### Art. 72
+
+<sup>1</sup> Ist schon vor dem für die Vertragserfüllung festgesetzten Zeitpunkt offensichtlich, dass eine Partei eine wesentliche Vertragsverletzung begehen wird, so kann die andere Partei die Aufhebung des Vertrages erklären.
+
+<sup>2</sup> Wenn es die Zeit erlaubt und es nach den Umständen vernünftig ist, hat die Partei, welche die Aufhebung des Vertrages erklären will, dies der anderen Partei anzuzeigen, um ihr zu ermöglichen, für die Erfüllung ihrer Pflichten ausreichende Sicherheit zu bieten.
+
+<sup>3</sup> Absatz 2 ist nicht anzuwenden, wenn die andere Partei erklärt hat, dass sie ihre Pflichten nicht erfüllen wird.
+
+###### Art. 73
+
+<sup>1</sup> Sieht ein Vertrag aufeinander folgende Lieferungen von Ware vor und begeht eine Partei durch Nichterfüllung einer eine Teillieferung betreffenden Pflicht eine wesentliche Vertragsverletzung in Bezug auf diese Teillieferung, so kann die andere Partei die Aufhebung des Vertrages in Bezug auf diese Teillieferung erklären.
+
+<sup>2</sup> Gibt die Nichterfüllung einer eine Teillieferung betreffenden Pflicht durch eine der Parteien der anderen Partei triftigen Grund zu der Annahme, dass eine wesentliche Vertragsverletzung in Bezug auf künftige Teillieferungen zu erwarten ist, so kann die andere Partei innerhalb angemessener Frist die Aufhebung des Vertrages für die Zukunft erklären.
+
+<sup>3</sup> Ein Käufer, der den Vertrag in Bezug auf eine Lieferung als aufgehoben erklärt, kann gleichzeitig die Aufhebung des Vertrages in Bezug auf bereits erhaltene Lieferungen oder in Bezug auf künftige Lieferungen erklären, wenn diese Lieferungen wegen des zwischen ihnen bestehenden Zusammenhangs nicht mehr für den Zweck verwendet werden können, den die Parteien im Zeitpunkt des Vertragsabschlusses in Betracht gezogen haben.
+
+### Abschnitt II Schadenersatz
+
+###### Art. 74
+
+Als Schadenersatz für die durch eine Partei begangene Vertragsverletzung ist der der anderen Partei infolge der Vertragsverletzung entstandene Verlust, einschliesslich des entgangenen Gewinns, zu ersetzen. Dieser Schadenersatz darf jedoch den Verlust nicht übersteigen, den die vertragsbrüchige Partei bei Vertragsabschluss als mögliche Folge der Vertragsverletzung vorausgesehen hat oder unter Berücksichtigung der Umstände, die sie kannte oder kennen musste, hätte voraussehen müssen.
+
+###### Art. 75
+
+Ist der Vertrag aufgehoben und hat der Käufer einen Deckungskauf oder der Verkäufer einen Deckungsverkauf in angemessener Weise und innerhalb eines angemessenen Zeitraums nach der Aufhebung vorgenommen, so kann die Partei, die Schadenersatz verlangt, den Unterschied zwischen dem im Vertrag vereinbarten Preis und dem Preis des Deckungskaufs oder des Deckungsverkaufs sowie jeden weiteren Schadenersatz nach Artikel 74 verlangen.
+
+###### Art. 76
+
+<sup>1</sup> Ist der Vertrag aufgehoben und hat die Ware einen Marktpreis, so kann die Schadenersatz verlangende Partei, wenn sie keinen Deckungskauf oder Deckungsverkauf nach Artikel 75 vorgenommen hat, den Unterschied zwischen dem im Vertrag vereinbarten Preis und dem Marktpreis zur Zeit der Aufhebung sowie jeden weiteren Schadenersatz nach Artikel 74 verlangen. Hat jedoch die Partei, die Schadenersatz verlangt, den Vertrag aufgehoben, nachdem sie die Ware übernommen hat, so gilt der Marktpreis zur Zeit der Übernahme und nicht der Marktpreis zur Zeit der Aufhebung.
+
+<sup>2</sup> Als Marktpreis im Sinne von Absatz 1 ist massgebend der Marktpreis, der an dem Ort gilt, an dem die Lieferung der Ware hätte erfolgen sollen, oder, wenn dort ein Marktpreis nicht besteht, der an einem angemessenen Ersatzort geltende Marktpreis; dabei sind Unterschiede in den Kosten der Beförderung der Ware zu berücksichtigen.
+
+###### Art. 77
+
+Die Partei, die sich auf eine Vertragsverletzung beruft, hat alle den Umständen nach angemessenen Massnahmen zur Verringerung des aus der Vertragsverletzung folgenden Verlusts, einschliesslich des entgangenen Gewinns, zu treffen. Versäumt sie dies, so kann die vertragsbrüchige Partei Herabsetzung des Schadenersatzes in Höhe des Betrags verlangen, um den der Verlust hätte verringert werden sollen.
+
+### Abschnitt III Zinsen
+
+###### Art. 78
+
+Versäumt eine Partei, den Kaufpreis oder einen anderen fälligen Betrag zu zahlen, so hat die andere Partei für diese Beträge Anspruch auf Zinsen, unbeschadet eines Schadenersatzanspruchs nach Artikel 74.
+
+### Abschnitt IV Befreiungen
+
+###### Art. 79
+
+<sup>1</sup> Eine Partei hat für die Nichterfüllung einer ihrer Pflichten nicht einzustehen, wenn sie beweist, dass die Nichterfüllung auf einem ausserhalb ihres Einflussbereichs liegenden Hinderungsgrund beruht und dass von ihr vernünftigerweise nicht erwartet werden konnte, den Hinderungsgrund bei Vertragsabschluss in Betracht zu ziehen oder den Hinderungsgrund oder seine Folgen zu vermeiden oder zu überwinden.
+
+<sup>2</sup>
+
+Beruht die Nichterfüllung einer Partei auf der Nichterfüllung durch einen Dritten, dessen sie sich zur völligen oder teilweisen Vertragserfüllung bedient, so ist diese Partei von der Haftung nur befreit:
+
+- a) wenn sie nach Absatz 1 befreit ist und
+- b) wenn der Dritte selbst ebenfalls nach Absatz 1 befreit wäre, sofern Absatz 1 auf ihn Anwendung fände.
+
+<sup>3</sup> Die in diesem Artikel vorgesehene Befreiung gilt für die Zeit, während der der Hinderungsgrund besteht.
+
+<sup>4</sup> Die Partei, die nicht erfüllt, hat den Hinderungsgrund und seine Auswirkung auf ihre Fähigkeit zu erfüllen, der anderen Partei mitzuteilen. Erhält die andere Partei die Mitteilung nicht innerhalb einer angemessenen Frist, nachdem die nicht erfüllende Partei den Hinderungsgrund kannte oder kennen musste, so haftet sie für den aus diesem Nichterhalt entstehenden Schaden.
+
+<sup>5</sup> Dieser Artikel hindert die Parteien nicht, ein anderes als das Recht auszuüben, Schadenersatz nach diesem Übereinkommen zu verlangen.
+
+###### Art. 80
+
+Eine Partei kann sich auf die Nichterfüllung von Pflichten durch die andere Partei nicht berufen, soweit diese Nichterfüllung durch ihre Handlung oder Unterlassung verursacht wurde.
+
+### Abschnitt V Wirkungen der Aufhebung
+
+###### Art. 81
+
+<sup>1</sup> Die Aufhebung des Vertrages befreit beide Parteien von ihren Vertragspflichten, mit Ausnahme etwaiger Schadenersatzpflichten. Die Aufhebung berührt nicht Bestimmungen des Vertrages über die Beilegung von Streitigkeiten oder sonstige Bestimmungen des Vertrages, welche die Rechte und Pflichten der Parteien nach Vertragsaufhebung regeln.
+
+<sup>2</sup> Hat eine Partei den Vertrag ganz oder teilweise erfüllt, so kann sie ihre Leistung von der anderen Partei zurückfordern. Sind beide Parteien zur Rückgabe verpflichtet, so sind die Leistungen Zug um Zug zurückzugeben.
+
+###### Art. 82
+
+<sup>1</sup> Der Käufer verliert das Recht, die Aufhebung des Vertrages zu erklären oder vom Verkäufer Ersatzlieferung zu verlangen, wenn es ihm unmöglich ist, die Ware im wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat.
+
+<sup>2</sup>
+
+Absatz 1 findet keine Anwendung:
+
+- a) wenn die Unmöglichkeit, die Ware zurückzugeben oder sie im wesentlichen in dem Zustand zurückzugeben, in dem der Käufer sie erhalten hat, nicht auf einer Handlung oder Unterlassung des Käufers beruht;
+- b) wenn die Ware ganz oder teilweise infolge der in Artikel 38 vorgesehenen Untersuchung untergegangen oder verschlechtert worden ist, oder
+- c) wenn der Käufer die Ware ganz oder teilweise im normalen Geschäftsverkehr verkauft oder der normalen Verwendung entsprechend verbraucht oder verändert hat, bevor er die Vertragswidrigkeit entdeckt hat oder hätte entdecken müssen.
+
+###### Art. 83
+
 Der Käufer, der nach Artikel 82 das Recht verloren hat, die Aufhebung des Vertrages zu erklären oder vom Verkäufer Ersatzlieferung zu verlangen, behält alle anderen Rechte, die ihm nach dem Vertrag und diesem Übereinkommen zustehen.
-Art. 84
-1 Hat der Verkäufer den Kaufpreis zurückzuzahlen, so hat er ausserdem vom Tag der
-
-Zahlung an auf den Betrag Zinsen zu zahlen.
-2 Der Käufer schuldet dem Verkäufer den Gegenwert aller Vorteile, die er aus der
-
-Ware oder einem Teil der Ware gezogen hat:
-a)
-
-wenn er die Ware ganz oder teilweise zurückgeben muss oder
-
-23
 
-0.221.211.1
-b)
+###### Art. 84
 
-Obligationenrecht
+<sup>1</sup> Hat der Verkäufer den Kaufpreis zurückzuzahlen, so hat er ausserdem vom Tag der Zahlung an auf den Betrag Zinsen zu zahlen.
 
-wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben,
-in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
+<sup>2</sup>
 
-Abschnitt VI
-Erhaltung der Ware
-Art. 85
-Nimmt der Käufer die Ware nicht rechtzeitig an oder versäumt er, falls Zahlung des
-Kaufpreises und Lieferung der Ware Zug um Zug erfolgen sollen, den Kaufpreis zu
-zahlen, und hat der Verkäufer die Ware dennoch in Besitz oder ist er sonst in der
-Lage, über sie zu verfügen, so hat der Verkäufer die den Umständen angemessenen
-Massnahmen zu ihrer Erhaltung zu treffen. Er ist berechtigt, die Ware zurückzubehalten, bis ihm der Käufer seine angemessenen Aufwendungen erstattet hat.
-Art. 86
-1 Hat der Käufer die Ware empfangen und beabsichtigt er, ein nach dem Vertrag
+Der Käufer schuldet dem Verkäufer den Gegenwert aller Vorteile, die er aus der Ware oder einem Teil der Ware gezogen hat:
 
-oder diesem Übereinkommen bestehendes Zurückweisungsrecht auszuüben, so hat
-er die den Umständen angemessenen Massnahmen zu ihrer Erhaltung zu treffen. Er
-ist berechtigt, die Ware zurückzubehalten, bis ihm der Verkäufer seine angemessenen Aufwendungen erstattet hat.
-2 Ist
-
-die dem Käufer zugesandte Ware ihm am Bestimmungsort zur Verfügung
-gestellt worden und übt er das Recht aus, sie zurückzuweisen, so hat er sie für Rechnung des Verkäufers in Besitz zu nehmen, sofern dies ohne Zahlung des Kaufpreises
-und ohne unzumutbare Unannehmlichkeiten oder unverhältnismässige Kosten
-möglich ist. Dieser Absatz ist nicht anzuwenden, wenn der Verkäufer oder eine
-Person, die befugt ist, die Ware für Rechnung des Verkäufers in Obhut zu nehmen,
-am Bestimmungsort anwesend ist. Nimmt der Käufer die Ware nach diesem Absatz
-in Besitz, so werden seine Rechte und Pflichten durch Absatz 1 geregelt.
-Art. 87
-Eine Partei, die Massnahmen zur Erhaltung der Ware zu treffen hat, kann die Ware
-auf Kosten der anderen Partei in den Lagerräumen eines Dritten einlagern, sofern
-daraus keine unverhältnismässigen Kosten entstehen.
-Art. 88
-
-1 Eine Partei, die nach den Artikeln 85 oder 86 zur Erhaltung der Ware verpflichtet
-
-ist, kann sie auf jede geeignete Weise verkaufen, wenn die andere Partei die Inbesitznahme oder die Rücknahme der Ware oder die Zahlung des Kaufpreises oder der
-Erhaltungskosten ungebührlich hinauszögert, vorausgesetzt, dass sie der anderen
-Partei ihre Verkaufsabsicht rechtzeitig angezeigt hat.
-
-24
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-2 Ist die Ware einer raschen Verschlechterung ausgesetzt oder würde ihre Erhaltung
+- a) wenn er die Ware ganz oder teilweise zurückgeben muss oder
+- b) wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
 
-unverhältnismässige Kosten verursachen, so hat die Partei, der nach den Artikeln 85
-oder 86 die Erhaltung der Ware obliegt, sich in angemessener Weise um ihren Verkauf zu bemühen. Soweit möglich hat sie der anderen Partei ihre Verkaufsabsicht
-anzuzeigen.
-3 Hat eine Partei die Ware verkauft, so kann sie aus dem Erlös des Verkaufs den
-
-Betrag behalten, der den angemessenen Kosten der Erhaltung und des Verkaufs der
-Ware entspricht. Den Überschuss schuldet sie der anderen Partei.
-
-Teil IV
-Schlussbestimmungen
-Art. 89
-Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses
-Übereinkommens bestimmt.
-Art. 90
-Dieses Übereinkommen geht bereits geschlossenen oder in Zukunft zu schliessenden
-internationalen Vereinbarungen, die Bestimmungen über in diesem Übereinkommen
-geregelte Gegenstände enthalten, nicht vor, sofern die Parteien ihre Niederlassung in
-Vertragsstaaten einer solchen Vereinbarung haben.
-Art. 91
-1 Dieses Übereinkommen liegt in der Schlusssitzung der Konferenz der Vereinten
-
-Nationen über Verträge über den internationalen Warenkauf zur Unterzeichnung auf
-und liegt dann bis 30. September 1981 am Sitz der Vereinten Nationen in New York
-für alle Staaten zur Unterzeichnung auf.
-2 Dieses
-
-Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
-durch die Unterzeichnerstaaten.
-
-3 Dieses Übereinkommen steht allen Staaten, die nicht Unterzeichnerstaaten sind,
-
-von dem Tag an zum Beitritt offen, an dem es zur Unterzeichnung aufgelegt wird.
-4 Die Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunden werden beim
-
-Generalsekretär der Vereinten Nationen hinterlegt.
-Art. 92
-1 Ein Vertragsstaat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
-
-Genehmigung oder dem Beitritt erklären, dass Teil II dieses Übereinkommens für
-ihn nicht verbindlich ist oder dass Teil III dieses Übereinkommens für ihn nicht
-verbindlich ist.
-
-25
-
-0.221.211.1
-
-Obligationenrecht
-
-2 Ein Vertragsstaat, der eine Erklärung nach Absatz 1 zu Teil II oder Teil III dieses
-
-Übereinkommens abgegeben hat, ist hinsichtlich solcher Gegenstände, die durch den
-Teil geregelt werden, auf den sich die Erklärung bezieht, nicht als Vertragsstaat im
-Sinne des Artikels 1 Absatz 1 zu betrachten.
-Art. 93
-1 Ein Vertragsstaat, der zwei oder mehr Gebietseinheiten umfasst, in denen nach
-
-seiner Verfassung auf die in diesem Übereinkommen geregelten Gegenstände unterschiedliche Rechtsordnungen angewendet werden, kann bei der Unterzeichnung, der
-Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass dieses
-Übereinkommen sich auf alle seine Gebietseinheiten oder nur auf eine oder mehrere
-derselben erstreckt; er kann seine Erklärung jederzeit durch eine neue Erklärung
-ändern.
-2 Die Erklärungen sind dem Depositar zu notifizieren und haben ausdrücklich anzu-
-
-geben, auf welche Gebietseinheiten das Übereinkommen sich erstreckt.
-3 Erstreckt sich das Übereinkommen aufgrund einer Erklärung nach diesem Artikel
-
-auf eine oder mehrere, jedoch nicht auf alle Gebietseinheiten eines Vertragsstaats
-und liegt die Niederlassung einer Partei in diesem Staat, so wird diese Niederlassung
-im Sinne dieses Übereinkommens nur dann als in einem Vertragsstaat gelegen
-betrachtet, wenn sie in einer Gebietseinheit liegt, auf die sich das Übereinkommen
-erstreckt.
-4 Gibt ein Vertragsstaat keine Erklärung nach Absatz 1 ab, so erstreckt sich dieses
-
-Übereinkommen auf alle Gebietseinheiten dieses Staates.
-Art. 94
-1 Zwei oder mehr Vertragsstaaten, welche gleiche oder einander sehr nahe kommen-
-
-de Rechtsvorschriften für Gegenstände haben, die in diesem Übereinkommen geregelt werden, können jederzeit erklären, dass das Übereinkommen auf Kaufverträge
-und ihren Abschluss keine Anwendung findet, wenn die Parteien ihre Niederlassung
-in diesen Staaten haben. Solche Erklärungen können als gemeinsame oder als aufeinander bezogene einseitige Erklärungen abgegeben werden.
-2 Hat ein Vertragsstaat für Gegenstände, die in diesem Übereinkommen geregelt
-
-werden, Rechtsvorschriften, die denen eines oder mehrerer Nichtvertragsstaaten
-gleich sind oder sehr nahe kommen, so kann er jederzeit erklären, dass das Übereinkommen auf Kaufverträge oder ihren Abschluss keine Anwendung findet, wenn die
-Parteien ihre Niederlassung in diesen Staaten haben.
-3 Wird ein Staat, auf den sich eine Erklärung nach Absatz 2 bezieht, Vertragsstaat,
-
-so hat die Erklärung von dem Tag an, an dem das Übereinkommen für den neuen
-Vertragsstaat in Kraft tritt, die Wirkung einer nach Absatz 1 abgegebenen Erklärung,
-vorausgesetzt, dass der neue Vertragsstaat sich einer solchen Erklärung anschliesst
-oder eine darauf bezogene einseitige Erklärung abgibt.
-
-26
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Art. 95
-Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass Artikel 1 Absatz 1 Buchstabe b für ihn
-nicht verbindlich ist.
-Art. 96
-Ein Vertragsstaat, nach dessen Rechtsvorschriften Kaufverträge schriftlich zu
-schliessen oder nachzuweisen sind, kann jederzeit eine Erklärung nach Artikel 12
-abgeben, dass die Bestimmungen der Artikel 11 und 29 oder des Teils 11 dieses
-Übereinkommens, die für den Abschluss eines Kaufvertrages, seine Änderung oder
-Aufhebung durch Vereinbarung oder für ein Angebot, eine Annahme oder eine
-sonstige Willenserklärung eine andere als die schriftliche Form gestatten, nicht
-gelten, wenn eine Partei ihre Niederlassung in diesem Staat hat.
-Art. 97
-1 Erklärungen, die nach diesem Übereinkommen bei der Unterzeichnung abgegeben
-
-werden, bedürfen der Bestätigung bei der Ratifikation, Annahme oder Genehmigung.
-2 Erklärungen und Bestätigungen von Erklärungen bedürfen der Schriftform und
-
-sind dem Depositar zu notifizieren.
-3 Eine Erklärung wird gleichzeitig mit dem Inkrafttreten dieses Übereinkommens für
-
-den betreffenden Staat wirksam. Eine Erklärung, die dem Depositar nach diesem
-Inkrafttreten notifiziert wird, tritt jedoch am ersten Tag des Monats in Kraft, der auf
-einen Zeitabschnitt von sechs Monaten nach ihrem Eingang beim Depositar folgt.
-Aufeinander bezogene einseitige Erklärungen nach Artikel 94 werden am ersten Tag
-des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang
-der letzten Erklärung beim Depositar folgt.
-4 Ein Staat, der eine Erklärung nach diesem Übereinkommen abgibt, kann sie jeder-
-
-zeit durch eine an den Depositar gerichtete schriftliche Notifikation zurücknehmen.
-Eine solche Rücknahme wird am ersten Tag des Monats wirksam, der auf einen
-Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Depositar
-folgt.
-5 Die Rücknahme einer nach Artikel 94 abgegebenen Erklärung macht eine von
-
-einem anderen Staat nach Artikel 94 abgegebene, darauf bezogene Erklärung von
-dem Tag an unwirksam, an dem die Rücknahme wirksam wird.
-Art. 98
-Vorbehalte sind nur zulässig, soweit sie in diesem Übereinkommen ausdrücklich für
-zulässig erklärt werden.
-
-27
-
-0.221.211.1
-
-Obligationenrecht
-
-Art. 99
-1 Vorbehaltlich des Absatzes 6 tritt dieses Übereinkommen am ersten Tag des Mo-
-
-nats in Kraft, der auf einen Zeitabschnitt von zwölf Monaten nach Hinterlegung der
-zehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einschliesslich einer Urkunde, die eine nach Artikel 92 abgegebene Erklärung enthält,
-folgt.
-2 Wenn ein Staat dieses Übereinkommen nach Hinterlegung der zehnten Ratifikati-
-
-ons-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt dieses Übereinkommen mit Ausnahme des ausgeschlossenen Teils für diesen Staat vorbehaltlich des Absatzes 6 am ersten Tag des Monats
-in Kraft, der auf einen Zeitabschnitt von zwölf Monaten nach Hinterlegung seiner
-Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde folgt.
-3 Ein Staat, der dieses Übereinkommen ratifiziert, annimmt, genehmigt oder ihm
-
-beitritt und Vertragsstaat des Haager Übereinkommens vom 1. Juli 1964 zur Einführung eines Einheitlichen Gesetzes über den Abschluss von internationalen Kaufverträgen über bewegliche Sachen (Haager Abschlussübereinkommen von 1964) oder
-des Haager Übereinkommens vom 1. Juli 1964 zur Einführung eines Einheitlichen
-Gesetzes über den internationalen Kauf beweglicher Sachen (Haager Kaufrechtsübereinkommen von 1964) ist, kündigt gleichzeitig das Haager Kaufrechtsübereinkommen von 1964 oder das Haager Abschlussübereinkommen von 1964 oder gegebenenfalls beide Übereinkommen, indem er der Regierung der Niederlande die
-Kündigung notifiziert.
-4 Ein Vertragsstaat des Haager Kaufrechtsübereinkommens von 1964, der das vor-
-
-liegende Übereinkommen ratifiziert, annimmt, genehmigt oder ihm beitritt und nach
-Artikel 92 erklärt oder erklärt hat, dass Teil II dieses Übereinkommens für ihn nicht
-verbindlich ist, kündigt bei der Ratifikation, der Annahme, der Genehmigung oder
-dem Beitritt das Haager Kaufrechtsübereinkommen von 1964, indem er der Regierung der Niederlande die Kündigung notifiziert.
-5 Ein Vertragsstaat des Haager Abschlussübereinkommens von 1964, der das vorlie-
-
-gende Übereinkommen ratifiziert, annimmt, genehmigt oder ihm beitritt und nach
-Artikel 92 erklärt oder erklärt hat, dass Teil III dieses Übereinkommens für ihn nicht
-verbindlich ist, kündigt bei der Ratifikation, der Annahme, der Genehmigung oder
-dem Beitritt das Haager Abschlussübereinkommen von 1964, indem er der Regierung der Niederlande die Kündigung notifiziert.
-6 Für die Zwecke dieses Artikels werden Ratifikationen, Annahmen, Genehmigun-
-
-gen und Beitritte bezüglich dieses Übereinkommens, die von Vertragsstaaten des
-Haager Abschlussübereinkommens von 1964 oder des Haager Kaufrechtsübereinkommens von 1964 vorgenommen werden, erst wirksam, nachdem die erforderlichen Kündigungen durch diese Staaten bezüglich der genannten Übereinkommen
-selbst wirksam geworden sind. Der Depositar dieses Übereinkommens setzt sich mit
-der Regierung der Niederlande als Depositar der Übereinkommen von 1964 in
-Verbindung, um die hierfür notwendige Koordinierung sicherzustellen.
-
-28
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-0.221.211.1
-
-Art. 100
-1 Dieses Übereinkommen findet auf den Abschluss eines Vertrages nur Anwendung,
-
-wenn das Angebot zum Vertragsabschluss an oder nach dem Tag gemacht wird, an
-dem das Übereinkommen für die in Artikel 1 Absatz 1 Buchstabe a genannten
-Vertragsstaaten oder den in Artikel 1 Absatz 1 Buchstabe b genannten Vertragsstaat
-in Kraft tritt.
-2 Dieses Übereinkommen findet nur auf Verträge Anwendung, die an oder nach dem
-
-Tag geschlossen werden, an dem das Übereinkommen für die in Artikel 1 Absatz 1
-Buchstabe a genannten Vertragsstaaten oder den in Artikel 1 Absatz 1 Buchstabe b
-genannten Vertragsstaat in Kraft tritt.
-Art. 101
-1 Ein Vertragsstaat kann dieses Übereinkommen oder dessen Teil II oder Teil III
-
-durch eine an den Depositar gerichtete schriftliche Notifikation kündigen.
-2 Eine Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeit-
-
-abschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt.
-Ist in der Notifikation eine längere Kündigungsfrist angegeben, so wird die Kündigung nach Ablauf dieser längeren Frist nach Eingang der Notifikation beim Depositar wirksam.
-Geschehen zu Wien, am 11. April 1980 in einer Urschrift in arabischer, chinesischer,
-englischer, französischer, russischer und spanischer Sprache, wobei jeder Wortlaut
-gleichermassen verbindlich ist.
-Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
-befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+### Abschnitt VI Erhaltung der Ware
+
+###### Art. 85
+
+Nimmt der Käufer die Ware nicht rechtzeitig an oder versäumt er, falls Zahlung des Kaufpreises und Lieferung der Ware Zug um Zug erfolgen sollen, den Kaufpreis zu zahlen, und hat der Verkäufer die Ware dennoch in Besitz oder ist er sonst in der Lage, über sie zu verfügen, so hat der Verkäufer die den Umständen angemessenen Massnahmen zu ihrer Erhaltung zu treffen. Er ist berechtigt, die Ware zurückzubehalten, bis ihm der Käufer seine angemessenen Aufwendungen erstattet hat.
+
+###### Art. 86
+
+<sup>1</sup> Hat der Käufer die Ware empfangen und beabsichtigt er, ein nach dem Vertrag oder diesem Übereinkommen bestehendes Zurückweisungsrecht auszuüben, so hat er die den Umständen angemessenen Massnahmen zu ihrer Erhaltung zu treffen. Er ist berechtigt, die Ware zurückzubehalten, bis ihm der Verkäufer seine angemessenen Aufwendungen erstattet hat.
+
+<sup>2</sup> Ist die dem Käufer zugesandte Ware ihm am Bestimmungsort zur Verfügung gestellt worden und übt er das Recht aus, sie zurückzuweisen, so hat er sie für Rechnung des Verkäufers in Besitz zu nehmen, sofern dies ohne Zahlung des Kaufpreises und ohne unzumutbare Unannehmlichkeiten oder unverhältnismässige Kosten möglich ist. Dieser Absatz ist nicht anzuwenden, wenn der Verkäufer oder eine Person, die befugt ist, die Ware für Rechnung des Verkäufers in Obhut zu nehmen, am Bestimmungsort anwesend ist. Nimmt der Käufer die Ware nach diesem Absatz in Besitz, so werden seine Rechte und Pflichten durch Absatz 1 geregelt.
+
+###### Art. 87
+
+Eine Partei, die Massnahmen zur Erhaltung der Ware zu treffen hat, kann die Ware auf Kosten der anderen Partei in den Lagerräumen eines Dritten einlagern, sofern daraus keine unverhältnismässigen Kosten entstehen.
+
+###### Art. 88
+
+<sup>1</sup> Eine Partei, die nach den Artikeln 85 oder 86 zur Erhaltung der Ware verpflichtet ist, kann sie auf jede geeignete Weise verkaufen, wenn die andere Partei die Inbesitznahme oder die Rücknahme der Ware oder die Zahlung des Kaufpreises oder der Erhaltungskosten ungebührlich hinauszögert, vorausgesetzt, dass sie der anderen Partei ihre Verkaufsabsicht rechtzeitig angezeigt hat.
+
+<sup>2</sup> Ist die Ware einer raschen Verschlechterung ausgesetzt oder würde ihre Erhaltung unverhältnismässige Kosten verursachen, so hat die Partei, der nach den Artikeln 85 oder 86 die Erhaltung der Ware obliegt, sich in angemessener Weise um ihren Verkauf zu bemühen. Soweit möglich hat sie der anderen Partei ihre Verkaufsabsicht anzuzeigen.
+
+<sup>3</sup> Hat eine Partei die Ware verkauft, so kann sie aus dem Erlös des Verkaufs den Betrag behalten, der den angemessenen Kosten der Erhaltung und des Verkaufs der Ware entspricht. Den Überschuss schuldet sie der anderen Partei.
+
+# Teil IV Schlussbestimmungen
+
+###### Art. 89
+
+Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses Übereinkommens bestimmt.
+
+###### Art. 90
+
+Dieses Übereinkommen geht bereits geschlossenen oder in Zukunft zu schliessenden internationalen Vereinbarungen, die Bestimmungen über in diesem Übereinkommen geregelte Gegenstände enthalten, nicht vor, sofern die Parteien ihre Niederlassung in Vertragsstaaten einer solchen Vereinbarung haben.
+
+###### Art. 91
+
+<sup>1</sup> Dieses Übereinkommen liegt in der Schlusssitzung der Konferenz der Vereinten Nationen über Verträge über den internationalen Warenkauf zur Unterzeichnung auf und liegt dann bis 30. September 1981 am Sitz der Vereinten Nationen in New York für alle Staaten zur Unterzeichnung auf.
+
+<sup>2</sup> Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch die Unterzeichnerstaaten.
+
+<sup>3</sup> Dieses Übereinkommen steht allen Staaten, die nicht Unterzeichnerstaaten sind, von dem Tag an zum Beitritt offen, an dem es zur Unterzeichnung aufgelegt wird.
+
+<sup>4</sup> Die Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt.
+
+###### Art. 92
+
+<sup>1</sup> Ein Vertragsstaat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass Teil II dieses Übereinkommens für ihn nicht verbindlich ist oder dass Teil III dieses Übereinkommens für ihn nicht verbindlich ist.
+
+<sup>2</sup> Ein Vertragsstaat, der eine Erklärung nach Absatz 1 zu Teil II oder Teil III dieses Übereinkommens abgegeben hat, ist hinsichtlich solcher Gegenstände, die durch den Teil geregelt werden, auf den sich die Erklärung bezieht, nicht als Vertragsstaat im Sinne des Artikels 1 Absatz 1 zu betrachten.
+
+###### Art. 93
+
+<sup>1</sup> Ein Vertragsstaat, der zwei oder mehr Gebietseinheiten umfasst, in denen nach seiner Verfassung auf die in diesem Übereinkommen geregelten Gegenstände unterschiedliche Rechtsordnungen angewendet werden, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass dieses Übereinkommen sich auf alle seine Gebietseinheiten oder nur auf eine oder mehrere derselben erstreckt; er kann seine Erklärung jederzeit durch eine neue Erklärung ändern.
+
+<sup>2</sup> Die Erklärungen sind dem Depositar zu notifizieren und haben ausdrücklich anzugeben, auf welche Gebietseinheiten das Übereinkommen sich erstreckt.
+
+<sup>3</sup> Erstreckt sich das Übereinkommen aufgrund einer Erklärung nach diesem Artikel auf eine oder mehrere, jedoch nicht auf alle Gebietseinheiten eines Vertragsstaats und liegt die Niederlassung einer Partei in diesem Staat, so wird diese Niederlassung im Sinne dieses Übereinkommens nur dann als in einem Vertragsstaat gelegen betrachtet, wenn sie in einer Gebietseinheit liegt, auf die sich das Übereinkommen erstreckt.
+
+<sup>4</sup> Gibt ein Vertragsstaat keine Erklärung nach Absatz 1 ab, so erstreckt sich dieses Übereinkommen auf alle Gebietseinheiten dieses Staates.
+
+###### Art. 94
+
+<sup>1</sup> Zwei oder mehr Vertragsstaaten, welche gleiche oder einander sehr nahe kommende Rechtsvorschriften für Gegenstände haben, die in diesem Übereinkommen geregelt werden, können jederzeit erklären, dass das Übereinkommen auf Kaufverträge und ihren Abschluss keine Anwendung findet, wenn die Parteien ihre Niederlassung in diesen Staaten haben. Solche Erklärungen können als gemeinsame oder als aufeinander bezogene einseitige Erklärungen abgegeben werden.
+
+<sup>2</sup> Hat ein Vertragsstaat für Gegenstände, die in diesem Übereinkommen geregelt werden, Rechtsvorschriften, die denen eines oder mehrerer Nichtvertragsstaaten gleich sind oder sehr nahe kommen, so kann er jederzeit erklären, dass das Übereinkommen auf Kaufverträge oder ihren Abschluss keine Anwendung findet, wenn die Parteien ihre Niederlassung in diesen Staaten haben.
+
+<sup>3</sup> Wird ein Staat, auf den sich eine Erklärung nach Absatz 2 bezieht, Vertragsstaat, so hat die Erklärung von dem Tag an, an dem das Übereinkommen für den neuen Vertragsstaat in Kraft tritt, die Wirkung einer nach Absatz 1 abgegebenen Erklärung, vorausgesetzt, dass der neue Vertragsstaat sich einer solchen Erklärung anschliesst oder eine darauf bezogene einseitige Erklärung abgibt.
+
+###### Art. 95
+
+Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass Artikel 1 Absatz 1 Buchstabe b für ihn nicht verbindlich ist.
+
+###### Art. 96
+
+Ein Vertragsstaat, nach dessen Rechtsvorschriften Kaufverträge schriftlich zu schliessen oder nachzuweisen sind, kann jederzeit eine Erklärung nach Artikel 12 abgeben, dass die Bestimmungen der Artikel 11 und 29 oder des Teils II dieses Übereinkommens, die für den Abschluss eines Kaufvertrages, seine Änderung oder Aufhebung durch Vereinbarung oder für ein Angebot, eine Annahme oder eine sonstige Willenserklärung eine andere als die schriftliche Form gestatten, nicht gelten, wenn eine Partei ihre Niederlassung in diesem Staat hat.
+
+###### Art. 97
+
+<sup>1</sup> Erklärungen, die nach diesem Übereinkommen bei der Unterzeichnung abgegeben werden, bedürfen der Bestätigung bei der Ratifikation, Annahme oder Genehmigung.
+
+<sup>2</sup> Erklärungen und Bestätigungen von Erklärungen bedürfen der Schriftform und sind dem Depositar zu notifizieren.
+
+<sup>3</sup> Eine Erklärung wird gleichzeitig mit dem Inkrafttreten dieses Übereinkommens für den betreffenden Staat wirksam. Eine Erklärung, die dem Depositar nach diesem Inkrafttreten notifiziert wird, tritt jedoch am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von sechs Monaten nach ihrem Eingang beim Depositar folgt. Aufeinander bezogene einseitige Erklärungen nach Artikel 94 werden am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der letzten Erklärung beim Depositar folgt.
+
+<sup>4</sup> Ein Staat, der eine Erklärung nach diesem Übereinkommen abgibt, kann sie jederzeit durch eine an den Depositar gerichtete schriftliche Notifikation zurücknehmen. Eine solche Rücknahme wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Depositar folgt.
+
+<sup>5</sup> Die Rücknahme einer nach Artikel 94 abgegebenen Erklärung macht eine von einem anderen Staat nach Artikel 94 abgegebene, darauf bezogene Erklärung von dem Tag an unwirksam, an dem die Rücknahme wirksam wird.
+
+###### Art. 98
+
+Vorbehalte sind nur zulässig, soweit sie in diesem Übereinkommen ausdrücklich für zulässig erklärt werden.
+
+###### Art. 99
+
+<sup>1</sup> Vorbehaltlich des Absatzes 6 tritt dieses Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von zwölf Monaten nach Hinterlegung der zehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einschliesslich einer Urkunde, die eine nach Artikel 92 abgegebene Erklärung enthält, folgt.
+
+<sup>2</sup> Wenn ein Staat dieses Übereinkommen nach Hinterlegung der zehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt dieses Übereinkommen mit Ausnahme des ausgeschlossenen Teils für diesen Staat vorbehaltlich des Absatzes 6 am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von zwölf Monaten nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde folgt.
+
+<sup>3</sup> Ein Staat, der dieses Übereinkommen ratifiziert, annimmt, genehmigt oder ihm beitritt und Vertragsstaat des Haager Übereinkommens vom 1. Juli 1964 zur Einführung eines Einheitlichen Gesetzes über den Abschluss von internationalen Kaufverträgen über bewegliche Sachen (Haager Abschlussübereinkommen von 1964) oder des Haager Übereinkommens vom 1. Juli 1964 zur Einführung eines Einheitlichen Gesetzes über den internationalen Kauf beweglicher Sachen (Haager Kaufrechtsübereinkommen von 1964) ist, kündigt gleichzeitig das Haager Kaufrechtsübereinkommen von 1964 oder das Haager Abschlussübereinkommen von 1964 oder gegebenenfalls beide Übereinkommen, indem er der Regierung der Niederlande die Kündigung notifiziert.
+
+<sup>4</sup> Ein Vertragsstaat des Haager Kaufrechtsübereinkommens von 1964, der das vorliegende Übereinkommen ratifiziert, annimmt, genehmigt oder ihm beitritt und nach Artikel 92 erklärt oder erklärt hat, dass Teil II dieses Übereinkommens für ihn nicht verbindlich ist, kündigt bei der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt das Haager Kaufrechtsübereinkommen von 1964, indem er der Regierung der Niederlande die Kündigung notifiziert.
+
+<sup>5</sup> Ein Vertragsstaat des Haager Abschlussübereinkommens von 1964, der das vorliegende Übereinkommen ratifiziert, annimmt, genehmigt oder ihm beitritt und nach Artikel 92 erklärt oder erklärt hat, dass Teil III dieses Übereinkommens für ihn nicht verbindlich ist, kündigt bei der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt das Haager Abschlussübereinkommen von 1964, indem er der Regierung der Niederlande die Kündigung notifiziert.
+
+<sup>6</sup> Für die Zwecke dieses Artikels werden Ratifikationen, Annahmen, Genehmigungen und Beitritte bezüglich dieses Übereinkommens, die von Vertragsstaaten des Haager Abschlussübereinkommens von 1964 oder des Haager Kaufrechtsübereinkommens von 1964 vorgenommen werden, erst wirksam, nachdem die erforderlichen Kündigungen durch diese Staaten bezüglich der genannten Übereinkommen selbst wirksam geworden sind. Der Depositar dieses Übereinkommens setzt sich mit der Regierung der Niederlande als Depositar der Übereinkommen von 1964 in Verbindung, um die hierfür notwendige Koordinierung sicherzustellen.
+
+###### Art. 100
+
+<sup>1</sup> Dieses Übereinkommen findet auf den Abschluss eines Vertrages nur Anwendung, wenn das Angebot zum Vertragsabschluss an oder nach dem Tag gemacht wird, an dem das Übereinkommen für die in Artikel 1 Absatz 1 Buchstabe a genannten Vertragsstaaten oder den in Artikel 1 Absatz 1 Buchstabe b genannten Vertragsstaat in Kraft tritt.
+
+<sup>2</sup> Dieses Übereinkommen findet nur auf Verträge Anwendung, die an oder nach dem Tag geschlossen werden, an dem das Übereinkommen für die in Artikel 1 Absatz 1 Buchstabe a genannten Vertragsstaaten oder den in Artikel 1 Absatz 1 Buchstabe b genannten Vertragsstaat in Kraft tritt.
+
+###### Art. 101
+
+<sup>1</sup> Ein Vertragsstaat kann dieses Übereinkommen oder dessen Teil II oder Teil III durch eine an den Depositar gerichtete schriftliche Notifikation kündigen.
+
+<sup>2</sup> Eine Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt. Ist in der Notifikation eine längere Kündigungsfrist angegeben, so wird die Kündigung nach Ablauf dieser längeren Frist nach Eingang der Notifikation beim Depositar wirksam.
+
+Geschehen zu Wien, am 11. April 1980 in einer Urschrift in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
+
+*Zu Urkund dessen* haben die unterzeichneten, hierzu von ihren Regierungen gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+
 (Es folgen die Unterschriften)
 
-29
+Geltungsbereich am 6. Februar 2020
 
-0.221.211.1
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Ägypten | 6. Dezember | 1982 B | 1. Januar | 1988 |
+| Albanien | 13. Mai | 2009 B | 1. Juni | 2010 |
+| Argentinien* | 19. Juli | 1983 B | 1. Januar | 1988 |
+| Armenien* | 2. Dezember | 2008 B | 1. Januar | 2010 |
+| Aserbaidschan<sup>*</sup> | 3. Mai | 2016 B | 1. Juni | 2017 |
+| Australien* | 17. März | 1988 B | 1. April | 1989 |
+| Australische Aussenbesitzungen mit Ausnahme der Weihnachts-<br> insel, der Kokos-Inseln <br> (Keeling) und der Ashmore- und Cartier-Inseln | 17. März | 1988 | 1. April | 1989 |
+| Bundesstaaten Australiens und <br> Territorien Australiens auf dem <br> Kontinent | 17. März | 1988 | 1. April | 1989 |
+| Bahrain | 25. September | 2013 B | 1. Oktober | 2014 |
+| Belarus* | 9. Oktober | 1989 B | 1. November | 1990 |
+| Belgien | 31. Oktober | 1996 B | 1. November | 1997 |
+| Benin | 29. Juli | 2011 B | 1. August | 2012 |
+| Bosnien und Herzegowina | 12. Januar | 1994 N | 6. März | 1992 |
+| Brasilien | 4. März | 2013 B | 1. April | 2014 |
+| Bulgarien | 9. Juli | 1990 B | 1. August | 1991 |
+| Burundi | 4. September | 1998 B | 1. Oktober | 1999 |
+| Chile* | 7. Februar | 1990 | 1. März | 1991 |
+| China* | 11. Dezember | 1986 | 1. Januar | 1988 |
+| Costa Rica | 12. Juli | 2017 B | 1. August | 2018 |
+| Dänemark* | 14. Februar | 1989 | 1. März | 1990 |
+| Deutschland* | 21. Dezember | 1989 | 1. Januar | 1991 |
+| Dominikanische Republik | 7. Juni | 2010 B | 1. Juli | 2011 |
+| Ecuador | 27. Januar | 1992 B | 1. Februar | 1993 |
+| El Salvador | 27. November | 2006 B | 1. Dezember | 2007 |
+| Estland* | 20. September | 1993 B | 1. Oktober | 1994 |
+| Fidschi | 7. Juni | 2017 B | 1. Juli | 2018 |
+| Finnland* | 15. Dezember | 1987 | 1. Januar | 1989 |
+| Frankreich | 6. August | 1982 | 1. Januar | 1988 |
+| Gabun | 15. Dezember | 2004 B | 1. Januar | 2006 |
+| Georgien | 16. August | 1994 B | 1. September | 1995 |
+| Griechenland | 12. Januar | 1998 B | 1. Februar | 1999 |
+| Guatemala | 11. Dezember | 2019 B | 1. Januar | 2021 |
+| Guinea | 23. Januar | 1991 B | 1. Februar | 1992 |
+| Guyana | 25. September | 2014 B | 1. Oktober | 2015 |
+| Honduras | 10. Oktober | 2002 B | 1. November | 2003 |
+| Irak | 5. März | 1990 B | 1. April | 1991 |
+| Island* | 10. Mai | 2001 B | 1. Juni | 2002 |
+| Israel* | 22. Januar | 2002 B | 1. Februar | 2003 |
+| Italien | 11. Dezember | 1986 | 1. Januar | 1988 |
+| Japan | 1. Juli | 2008 B | 1. August | 2009 |
+| Kamerun | 11. Oktober | 2017 B | 1. November | 2018 |
+| Kanada* | 23. April | 1991 B | 1. Mai | 1992 |
+| Kirgisistan | 11. Mai | 1999 B | 1. Juni | 2000 |
+| Kolumbien | 10. Juli | 2001 B | 1. August | 2002 |
+| Kongo (Kinshasa) | 11. Juni | 2014 B | 1. Juli | 2015 |
+| Korea (Nord-)* | 27. März | 2019 B | 1. April | 2020 |
+| Korea (Süd-) | 17. Februar | 2004 B | 1. März | 2005 |
+| Kroatien | 8. Juni | 1998 N | 8. Oktober | 1991 |
+| Kuba | 2. November | 1994 B | 1. Dezember | 1995 |
+| Laos* | 24. September | 2019 B | 1. Oktober | 2020 |
+| Lesotho | 18. Juni | 1981 | 1. Januar | 1988 |
+| Lettland | 31. Juli | 1997 B | 1. August | 1998 |
+| Libanon | 21. November | 2008 B | 1. Dezember | 2009 |
+| Liberia | 16. September | 2005 B | 1. Oktober | 2006 |
+| Liechtenstein | 30. April | 2019 B | 1. Mai | 2020 |
+| Litauen | 18. Januar | 1995 B | 1. Februar | 1996 |
+| Luxemburg | 30. Januar | 1997 B | 1. Februar | 1998 |
+| Madagaskar | 24. September | 2014 B | 1. Oktober | 2015 |
+| Mauretanien | 20. August | 1999 B | 1. September | 2000 |
+| Mexiko | 29. Dezember | 1987 B | 1. Januar | 1989 |
+| Moldau | 13. Oktober | 1994 B | 1. November | 1995 |
+| Mongolei | 31. Dezember | 1997 B | 1. Januar | 1999 |
+| Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
+| Neuseeland* | 22. September | 1994 B | 1. Oktober | 1995 |
+| Niederlande | 13. Dezember | 1990 | 1. Januar | 1992 |
+| Aruba | 13. Dezember | 1990 | 1. Januar | 1992 |
+| Nordmazedonien | 22. November | 2006 N | 17. November | 1991 |
+| Norwegen* | 20. Juli | 1988 | 1. August | 1989 |
+| Österreich | 29. Dezember | 1987 | 1. Januar | 1989 |
+| Palästina | 29. Dezember | 2017 B | 1. Januar | 2019 |
+| Paraguay* | 13. Januar | 2006 B | 1. Februar | 2007 |
+| Peru | 25. März | 1999 B | 1. April | 2000 |
+| Polen | 19. Mai | 1995 | 1. Juni | 1996 |
+| Rumänien | 22. Mai | 1991 B | 1. Juni | 1992 |
+| Russland* | 16. August | 1990 B | 1. September | 1991 |
+| Sambia | 6. Juni | 1986 B | 1. Januar | 1988 |
+| San Marino | 22. Februar | 2012 B | 1. März | 2013 |
+| Schweden* | 15. Dezember | 1987 | 1. Januar | 1989 |
+| Schweiz | 21. Februar | 1990 B | 1. März | 1991 |
+| Serbien | 12. März | 2001 N | 27. April | 1992 |
+| Singapur* | 16. Februar | 1995 | 1. März | 1996 |
+| Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
+| Slowenien | 7. Januar | 1994 N | 25. Juni | 1991 |
+| Spanien | 24. Juli | 1990 B | 1. August | 1991 |
+| [tab]St. Vincent und die Grenadinen* | 12. September | 2000 B | 1. Oktober | 2001 |
+| Syrien | 19. Oktober | 1982 B | 1. Januar | 1988 |
+| Tschechische Republik | 30. September | 1993 N | 1. Januar | 1993 |
+| Türkei | 7. Juli | 2010 B | 1. August | 2011 |
+| Uganda | 12. Februar | 1992 B | 1. März | 1993 |
+| Ukraine* | 3. Januar | 1990 B | 1. Februar | 1991 |
+| Ungarn | 16. Juni | 1983 | 1. Januar | 1988 |
+| Uruguay | 25. Januar | 1999 B | 1. Februar | 2000 |
+| Usbekistan | 27. November | 1996 B | 1. Dezember | 1997 |
+| Vereinigte Staaten* | 11. Dezember | 1986 | 1. Januar | 1988 |
+| Vietnam<sup>*</sup> | 18. Dezember | 2015 B | 1. Januar | 2017 |
+| Zypern | 7. März | 2005 B | 1. April | 2006 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
-Obligationenrecht
-
-Geltungsbereich am 9. Februar 20182
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Ägypten
-6. Dezember 1982 B
-Albanien
-13. Mai
-2009 B
-Argentinien*
-19. Juli
-1983 B
-Armenien*
-2. Dezember 2008 B
-Aserbaidschan*
-3. Mai
-2016 B
-Australien*
-17. März
-1988 B
-Australische Aussenbesitzungen
-mit Ausnahme der Weihnachtsinsel, der Kokos-Inseln
-(Keeling) und der Ashmore- und
-Cartier-Inseln
-17. März
-1988
-Bundesstaaten Australiens und
-Territorien Australiens auf dem
-Kontinent
-17. März
-1988
-Bahrain
-25. September 2013 B
-Belarus*
-9. Oktober
-1989 B
-Belgien
-31. Oktober
-1996 B
-Benin
-29. Juli
-2011 B
-Bosnien und Herzegowina
-12. Januar
-1994 N
-Brasilien
-4. März
-2013 B
-Bulgarien
-9. Juli
-1990 B
-Burundi
-4. September 1998 B
-Chile*
-7. Februar
-1990
-China*
-11. Dezember 1986
-Costa Rica
-12. Juli
-2017 B
-Dänemark*
-14. Februar
-1989
-Deutschland*
-21. Dezember 1989
-Dominikanische Republik
-7. Juni
-2010 B
-Ecuador
-27. Januar
-1992 B
-El Salvador
-27. November 2006 B
-Estland*
-20. September 1993 B
-Fidschi
-7. Juni
-2017 B
-Finnland*
-15. Dezember 1987
-Frankreich
-6. August
-1982
-Gabun
-15. Dezember 2004 B
-Georgien
-16. August
-1994 B
-Griechenland
-12. Januar
-1998 B
-Guinea
-23. Januar
-1991 B
-2
-
-30
-
-Inkrafttreten
-
-1. Januar
-1. Juni
-1. Januar
-1. Januar
-1. Juni
-1. April
-
-1988
-2010
-1988
-2010
-2017
-1989
-
-1. April
-
-1989
-
-1. April
-1989
-1. Oktober
-2014
-1. November 1990
-1. November 1997
-1. August
-2012
-6. März
-1992
-1. April
-2014
-1. August
-1991
-1. Oktober
-1999
-1. März
-1991
-1. Januar
-1988
-1. August
-2018
-1. März
-1990
-1. Januar
-1991
-1. Juli
-2011
-1. Februar
-1993
-1. Dezember 2007
-1. Oktober
-1994
-1. Juli
-2018
-1. Januar
-1989
-1. Januar
-1988
-1. Januar
-2006
-1. September 1995
-1. Februar
-1999
-1. Februar
-1992
-
-AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
-2014 2153, 2016 2891 und 2018 877. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-0.221.211.1
-
-Verträge über den internationalen Warenkauf. Übereink. der
-Vereinten Nationen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Guyana
-Honduras
-Irak
-Island*
-Israel
-Italien
-Japan
-Kamerun
-Kanada*
-Kirgisistan
-Kolumbien
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuba
-Lesotho
-Lettland
-Libanon
-Liberia
-Litauen
-Luxemburg
-Madagaskar
-Mauretanien
-Mazedonien
-Mexiko
-Moldau
-Mongolei
-Montenegro
-Neuseeland*
-Niederlande
-Aruba
-Norwegen*
-Österreich
-Palästina
-Paraguay*
-Peru
-Polen
-Rumänien
-Russland*
-Sambia
-San Marino
-Schweden*
-Schweiz
-
-25. September 2014 B
-10. Oktober
-2002 B
-5. März
-1990 B
-10. Mai
-2001 B
-22. Januar
-2002 B
-11. Dezember 1986
-1. Juli
-2008 B
-11. Oktober
-2017 B
-23. April
-1991 B
-11. Mai
-1999 B
-10. Juli
-2001 B
-11. Juni
-2014 B
-17. Februar
-2004 B
-8. Juni
-1998 N
-2. November 1994 B
-18. Juni
-1981
-31. Juli
-1997 B
-21. November 2008 B
-16. September 2005 B
-18. Januar
-1995 B
-30. Januar
-1997 B
-24. September 2014 B
-20. August
-1999 B
-22. November 2006 N
-29. Dezember 1987 B
-13. Oktober
-1994 B
-31. Dezember 1997 B
-23. Oktober
-2006 N
-22. September 1994 B
-13. Dezember 1990
-13. Dezember 1990
-20. Juli
-1988
-29. Dezember 1987
-29. Dezember 2017 B
-13. Januar
-2006 B
-25. März
-1999 B
-19. Mai
-1995
-22. Mai
-1991 B
-16. August
-1990 B
-6. Juni
-1986 B
-22. Februar
-2012 B
-15. Dezember 1987
-21. Februar
-1990 B
-
-1. Oktober
-2015
-1. November 2003
-1. April
-1991
-1. Juni
-2002
-1. Februar
-2003
-1. Januar
-1988
-1. August
-2009
-1. November 2018
-1. Mai
-1992
-1. Juni
-2000
-1. August
-2002
-1. Juli
-2015
-1. März
-2005
-8. Oktober
-1991
-1. Dezember 1995
-1. Januar
-1988
-1. August
-1998
-1. Dezember 2009
-1. Oktober
-2006
-1. Februar
-1996
-1. Februar
-1998
-1. Oktober
-2015
-1. September 2000
-17. November 1991
-1. Januar
-1989
-1. November 1995
-1. Januar
-1999
-3. Juni
-2006
-1. Oktober
-1995
-1. Januar
-1992
-1. Januar
-1992
-1. August
-1989
-1. Januar
-1989
-1. Januar
-2019
-1. Februar
-2007
-1. April
-2000
-1. Juni
-1996
-1. Juni
-1992
-1. September 1991
-1. Januar
-1988
-1. März
-2013
-1. Januar
-1989
-1. März
-1991
-31
-
-0.221.211.1
-
-Obligationenrecht
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Serbien
-Singapur*
-Slowakei*
-Slowenien
-Spanien
-St. Vincent und die Grenadinen*
-Syrien
-Tschechische Republik
-Türkei
-Uganda
-Ukraine*
-Ungarn
-Uruguay
-Usbekistan
-Vereinigte Staaten*
-Vietnam*
-Zypern
-
-12. März
-2001 N
-16. Februar
-1995
-28. Mai
-1993 N
-7. Januar
-1994 N
-24. Juli
-1990 B
-12. September 2000 B
-19. Oktober
-1982 B
-30. September 1993 N
-7. Juli
-2010 B
-12. Februar
-1992 B
-3. Januar
-1990 B
-16. Juni
-1983
-25. Januar
-1999 B
-27. November 1996 B
-11. Dezember 1986
-18. Dezember 2015 B
-7. März
-2005 B
-
-27. April
-1992
-1. März
-1996
-1. Januar
-1993
-25. Juni
-1991
-1. August
-1991
-1. Oktober
-2001
-1. Januar
-1988
-1. Januar
-1993
-1. August
-2011
-1. März
-1993
-1. Februar
-1991
-1. Januar
-1988
-1. Februar
-2000
-1. Dezember 1997
-1. Januar
-1988
-1. Januar
-2017
-1. April
-2006
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-32
+[^1]: AS 1991 306
