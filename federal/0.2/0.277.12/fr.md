@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2018-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20180110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20180110-fr-pdf-a.pdf"
+version: "2020-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20200207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20200207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,27 +21,27 @@ Approuvée par l’Assemblée fédérale le 2 mars 19651
 Instrument de ratification déposé par la Suisse le 1er juin 1965
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 10 janvier 2018)
+(Etat le 7 février 2020)
 
 Art. I
-1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un Etat autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
-ne sont pas considérées comme sentences nationales dans l’Etat où leur reconnaissance et leur exécution sont demandées.
+1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un État autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
+ne sont pas considérées comme sentences nationales dans l’État où leur reconnaissance et leur exécution sont demandées.
 2. On entend par «sentences arbitrales» non seulement les sentences rendues par des
 arbitres nommés pour des cas déterminés, mais également celles qui sont rendues
 par des organes d’arbitrage permanents auxquels les parties se sont soumises.
 3. Au moment de signer ou de ratifier la présente Convention, d’y adhérer ou de
-faire la notification d’extension prévue à l’article X, tout Etat pourra, sur la base de
+faire la notification d’extension prévue à l’article X, tout État pourra, sur la base de
 la réciprocité, déclarer qu’il appliquera la Convention à la reconnaissance et à
-l’exécution des seules sentences rendues sur le territoire d’un autre Etat contractant.
+l’exécution des seules sentences rendues sur le territoire d’un autre État contractant.
 Il pourra également déclarer qu’il appliquera la Convention uniquement aux différends issus de rapports de droit, contractuels ou non contractuels, qui sont considérés
 comme commerciaux par sa loi nationale.
 Art. II
-1. Chacun des Etats contractants reconnaît la convention écrite par laquelle les parties s’obligent à soumettre à un arbitrage tous les différends ou certains des différends qui se sont élevés ou pourraient s’élever entre elles au sujet d’un rapport de
+1. Chacun des États contractants reconnaît la convention écrite par laquelle les parties s’obligent à soumettre à un arbitrage tous les différends ou certains des différends qui se sont élevés ou pourraient s’élever entre elles au sujet d’un rapport de
 droit déterminé, contractuel ou non contractuel, portant sur une question susceptible
 d’être réglée par voie d’arbitrage.
 2. On entend par «convention écrite» une clause compromissoire insérée dans un
 contrat, ou un compromis, signés par les parties ou contenus dans un échange de lettres ou de télégrammes.
-3. Le tribunal d’un Etat contractant, saisi d’un litige sur une question au sujet de laquelle les parties ont conclu une convention au sens du présent article, renverra les
+3. Le tribunal d’un État contractant, saisi d’un litige sur une question au sujet de laquelle les parties ont conclu une convention au sens du présent article, renverra les
 RO 1965 799; FF 1964 II 625
 1
 RO 1965 797
@@ -54,7 +54,7 @@ Sentences arbitrales
 
 parties à l’arbitrage, à la demande de l’une d’elles, à moins qu’il ne constate que ladite convention est caduque, inopérante ou non susceptible d’être appliquée.
 Art. III
-Chacun des Etats contractants reconnaîtra l’autorité d’une sentence arbitrale et accordera l’exécution de cette sentence conformément aux règles de procédure suivies
+Chacun des États contractants reconnaîtra l’autorité d’une sentence arbitrale et accordera l’exécution de cette sentence conformément aux règles de procédure suivies
 dans le territoire où la sentence est invoquée, aux conditions établies dans les articles
 suivants. Il ne sera pas imposé, pour la reconnaissance ou l’exécution des sentences
 arbitrales auxquelles s’applique la présente Convention, de conditions sensiblement
@@ -90,12 +90,12 @@ que les parties à la convention visée à l’article II étaient, en vertu de 
 elles applicable, frappées d’une incapacité, ou que ladite convention n’est
 pas valable en vertu de la loi à laquelle les parties l’ont subordonnée ou, à
 défaut d’une indication à cet égard, en vertu de la loi du pays où la sentence
-a été rendue; ou
+a été rendue, ou
 
 b.
 
 que la partie contre laquelle la sentence est invoquée n’a pas été dûment informée de la désignation de l’arbitre ou de la procédure d’arbitrage, ou qu’il
-lui a été impossible, pour une autre raison, de faire valoir ses moyens; ou
+lui a été impossible, pour une autre raison, de faire valoir ses moyens, ou
 
 c.
 
@@ -108,12 +108,12 @@ Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 0.277.12
 
 trait à des questions non soumises à l’arbitrage, les premières pourront être
-reconnues et exécutées; ou
+reconnues et exécutées, ou
 d.
 
 que la constitution du tribunal arbitral ou la procédure d’arbitrage n’a pas été
 conforme à la convention des parties, ou, à défaut de convention, qu’elle n’a
-pas été conforme à la loi du pays où l’arbitrage a eu lieu; ou
+pas été conforme à la loi du pays où l’arbitrage a eu lieu, ou
 
 e.
 
@@ -125,7 +125,7 @@ d’après la loi duquel, la sentence a été rendue.
 a.
 
 que, d’après la loi de ces pays, l’objet du différend n’est pas susceptible
-d’être réglé par voie d’arbitrage; ou
+d’être réglé par voie d’arbitrage, ou
 
 b.
 
@@ -140,17 +140,17 @@ peut aussi, à la requête de la partie qui demande l’exécution de la sentenc
 à l’autre partie de fournir des sûretés convenables.
 Art. VII
 1. Les dispositions de la présente Convention ne portent pas atteinte à la validité des
-accords multilatéraux ou bilatéraux conclus par les Etats contractants en matière de
+accords multilatéraux ou bilatéraux conclus par les États contractants en matière de
 reconnaissance et d’exécution des sentences arbitrales et ne privent aucune partie
 intéressée du droit qu’elle pourrait avoir de se prévaloir d’une sentence arbitrale de
 la manière et dans la mesure admise par la législation ou les traités du pays où la
 sentence est invoquée.
 2. Le Protocole de Genève de 19232 relatif aux clauses d’arbitrage et la Convention
 de Genève de 19273 pour l’exécution des sentences arbitrales étrangères cesseront de
-produire leurs effets entre les Etats contractants du jour, et dans la mesure, où ceuxci deviendront liés par la présente Convention.
+produire leurs effets entre les États contractants du jour, et dans la mesure, où ceuxci deviendront liés par la présente Convention.
 Art. VIII
 1. La présente Convention est ouverte jusqu’au 31 décembre 1958 à la signature de
-tout Etat Membre des Nations Unies, ainsi que de tout autre Etat qui est, ou deviendra par la suite, membre d’une ou plusieurs institutions spécialisées des Nations
+tout État Membre des Nations Unies, ainsi que de tout autre État qui est, ou deviendra par la suite, membre d’une ou plusieurs institutions spécialisées des Nations
 
 2
 3
@@ -169,24 +169,24 @@ par l’Assemblée générale des Nations Unies.
 2. La présente Convention doit être ratifiée et les instruments de ratification déposés
 auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. IX
-1. Tous les Etats visés à l’article VIII peuvent adhérer à la présente Convention.
+1. Tous les États visés à l’article VIII peuvent adhérer à la présente Convention.
 2. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
 général de l’Organisation des Nations Unies.
 Art. X
-1. Tout Etat pourra, au moment de la signature, de la ratification ou de l’adhésion,
+1. Tout État pourra, au moment de la signature, de la ratification ou de l’adhésion,
 déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il
 représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration produira ses effets au moment de l’entrée en vigueur de la Convention pour
-ledit Etat.
+ledit État.
 2. Par la suite, toute extension de cette nature se fera par notification adressée au Secrétaire général de l’Organisation des Nations Unies et produira ses effets à partir du
 quatre-vingt-dixième jour qui suivra la date à laquelle le Secrétaire général de
-l’Organisation des Nations Unis aura reçu la notification, ou à la date d’entrée en vigueur de la Convention pour ledit Etat si cette dernière date est postérieure.
+l’Organisation des Nations Unis aura reçu la notification, ou à la date d’entrée en vigueur de la Convention pour ledit État si cette dernière date est postérieure.
 3. En ce qui concerne les territoires auxquels la présente Convention ne s’applique
-pas à la date de la signature, de la ratification ou de l’adhésion, chaque Etat intéressé
+pas à la date de la signature, de la ratification ou de l’adhésion, chaque État intéressé
 examinera la possibilité de prendre les mesures voulues pour étendre la Convention
 à ces territoires, sous réserve le cas échéant, lorsque des motifs constitutionnels
 l’exigeront, de l’assentiment des gouvernements de ces territoires.
 Art. XI
-Les dispositions ci-après s’appliqueront aux Etats fédératifs ou non unitaires:
+Les dispositions ci-après s’appliqueront aux États fédératifs ou non unitaires:
 
 4
 
@@ -196,14 +196,14 @@ a.
 
 en ce qui concerne les articles de la présente Convention qui relèvent de la
 compétence législative du pouvoir fédéral, les obligations du gouvernement
-fédéral seront les mêmes que celles des Etats contractants qui ne sont pas des
-Etats fédératifs;
+fédéral seront les mêmes que celles des États contractants qui ne sont pas des
+États fédératifs;
 
 b.
 
 en ce qui concerne les articles de la présente Convention qui relèvent de la
-compétence législative de chacun des Etats ou provinces constituants, qui ne
-sont pas, en vertu du système constitutionnel de la fédération, tenus de prendre des mesures législatives, le gouvernement fédéral portera le plus tôt possible, et avec son avis favorable, lesdits articles à la connaissance des autorités compétentes des Etats ou provinces constituants;
+compétence législative de chacun des États ou provinces constituants, qui ne
+sont pas, en vertu du système constitutionnel de la fédération, tenus de prendre des mesures législatives, le gouvernement fédéral portera le plus tôt possible, et avec son avis favorable, lesdits articles à la connaissance des autorités compétentes des États ou provinces constituants;
 
 RS 0.193.501
 
@@ -213,7 +213,7 @@ c.
 
 0.277.12
 
-un Etat fédératif partie à la présente Convention communiquera, à la demande de tout autre Etat contractant qui lui aura été transmise par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, un exposé
+un État fédératif partie à la présente Convention communiquera, à la demande de tout autre État contractant qui lui aura été transmise par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, un exposé
 de la législation et des pratiques en vigueur dans la fédération et ses unités
 constituantes, en ce qui concerne telle ou telle disposition de la Convention,
 indiquant la mesure dans laquelle effet a été donné, par une action législative
@@ -222,24 +222,24 @@ ou autre, à ladite disposition.
 Art. XII
 1. La présente Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra
 la date du dépôt du troisième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt
-du troisième instrument de ratification ou d’adhésion, elle entrera en vigueur le quatre-vingt-dixième jour qui suivra la date du dépôt par cet Etat de son instrument de
+2. Pour chacun des États qui ratifieront la Convention ou y adhéreront après le dépôt
+du troisième instrument de ratification ou d’adhésion, elle entrera en vigueur le quatre-vingt-dixième jour qui suivra la date du dépôt par cet État de son instrument de
 ratification ou d’adhésion.
 Art. XIII
-1. Tout Etat contractant pourra dénoncer la présente Convention par notification
+1. Tout État contractant pourra dénoncer la présente Convention par notification
 écrite adressée au Secrétaire général de l’Organisation des Nations Unies. La dénonciation prendra effet un an après la date où le Secrétaire général de l’Organisation
 des Nations Unies aura reçu la notification.
-2. Tout Etat qui aura fait une déclaration ou une notification conformément à l’article X pourra notifier ultérieurement au Secrétaire général de l’Organisation des Nations Unies que la Convention cessera de s’appliquer au territoire en question un an
+2. Tout État qui aura fait une déclaration ou une notification conformément à l’article X pourra notifier ultérieurement au Secrétaire général de l’Organisation des Nations Unies que la Convention cessera de s’appliquer au territoire en question un an
 après la date à laquelle le Secrétaire général aura reçu cette notification.
 3. La présente Convention demeurera applicable aux sentences arbitrales au sujet
 desquelles une procédure de reconnaissance ou d’exécution aura été entamée avant
 l’entrée en vigueur de la dénonciation.
 Art. XIV
-Un Etat contractant ne peut se réclamer des dispositions de la présente Convention
-contre d’autres Etats contractants que dans la mesure où il est lui-même tenu
+Un État contractant ne peut se réclamer des dispositions de la présente Convention
+contre d’autres États contractants que dans la mesure où il est lui-même tenu
 d’appliquer cette Convention.
 Art. XV
-Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats
+Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les États
 visés à l’article VIII:
 a.
 
@@ -270,7 +270,7 @@ les dénonciations et notifications visées à l’article XIII.
 Art. XVI
 1. La présente Convention, dont les textes anglais, chinois, espagnol, français et
 russe font également foi, sera déposée dans les archives de l’Organisation des Nations Unies.
-2. Le Secrétaire général de l’Organisation des Nations Unies remettra une copie certifiée conforme de la présente Convention aux Etats visés à l’article VIII.
+2. Le Secrétaire général de l’Organisation des Nations Unies remettra une copie certifiée conforme de la présente Convention aux États visés à l’article VIII.
 (Suivent les signatures)
 
 6
@@ -279,8 +279,8 @@ Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
 0.277.12
 
-Champ d’application le 10 janvier 20185
-Etats parties
+Champ d’application le 7 février 20205
+États parties
 
 Ratification
 Adhésion (A)
@@ -308,10 +308,10 @@ Barbade*
 Bélarus*
 Belgique*
 Bénin
+Bhoutan*
 Bolivie
 Bosnie et Herzégovine*
 Botswana*
-Bhoutan*
 Brésil
 Brunéi*
 Bulgarie*
@@ -320,6 +320,7 @@ Burundi*
 Cambodge
 Cameroun
 Canada*
+Cap-Vert
 Chili
 
 30 novembre
@@ -343,10 +344,10 @@ Chili
 15 novembre
 18 août
 16 mai
+25 septembre
 28 avril
 1er septembre
 20 décembre
-25 septembre
 7 juin
 25 juillet
 10 octobre
@@ -355,6 +356,7 @@ Chili
 5 janvier
 19 février
 12 mai
+22 mars
 4 septembre
 
 5
@@ -382,10 +384,10 @@ Entrée en vigueur
 1960
 1975
 1974 A
+2014 A
 1995 A
 1993 S
 1971 A
-2014 A
 2002 A
 1996 A
 1961
@@ -394,6 +396,7 @@ Entrée en vigueur
 1960 A
 1988 A
 1986 A
+2018 A
 1975 A
 
 28 février
@@ -417,10 +420,10 @@ Entrée en vigueur
 13 février
 16 novembre
 14 août
+24 décembre
 27 juillet
 6 mars
 19 mars
-24 décembre
 5 septembre
 23 octobre
 8 janvier
@@ -429,6 +432,7 @@ Entrée en vigueur
 4 avril
 19 mai
 10 août
+20 juin
 3 décembre
 
 2005
@@ -452,10 +456,10 @@ Entrée en vigueur
 1961
 1975
 1974
+2014
 1995
 1992
 1972
-2014
 2002
 1996
 1962
@@ -464,11 +468,12 @@ Entrée en vigueur
 1960
 1988
 1986
+2018
 1975
 
-RO 1976 617, 1977 151, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983 1192,
-1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889,
-2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751, RO 2018 287.
+RO 1965 799, 1976 617, 1977 151, 1978 71, 1979 720, 1980 377, 1982 258 1940,
+1983 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439,
+2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751, 2018 287, 2020 487.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -476,7 +481,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.277.12
 
-Etats parties
+États parties
 
 Sentences arbitrales
 
@@ -508,40 +513,39 @@ Danemark*
 22 décembre
 Groenland
 12 novembre
-Iles Féroé
+Îles Féroé
 12 novembre
 Djibouti
 14 juin
 Dominique
 28 octobre
-Egypte
+Égypte
 9 mars
 El Salvador
 26 février
-Emirats arabes unis
+Émirats arabes unis
 21 août
-Equateur*
+Équateur*
 3 janvier
 Espagne
 12 mai
 Estonie
 30 août
-Etats-Unis*
+États-Unis*
 30 septembre
 Tous les territoires dont les
-Etats-Unis assument les relations
+États-Unis assument les relations
 internationales
 3 novembre
 Fidji
 27 septembre
-Iles Cook
+Îles Cook
 12 janvier
 Finlande
 19 janvier
 France*
 26 juin
-Tous les territoires de la
-République française
+Tous les territoires de la République française
 26 juin
 Gabon
 15 décembre
@@ -563,7 +567,7 @@ Honduras
 3 octobre
 Hongrie*
 5 mars
-Iles Marshall
+Îles Marshall
 21 décembre
 8
 
@@ -708,7 +712,7 @@ succession (S)
 
 Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -737,9 +741,10 @@ Libéria
 Liechtenstein*
 Lituanie*
 Luxembourg*
-Macédoine
+Macédoine du Nord
 Madagascar*
 Malaisie*
+Maldives
 Mali
 Malte*
 Maroc*
@@ -758,7 +763,6 @@ Niger
 Nigéria*
 Norvège*
 Nouvelle-Zélande*
-Oman
 
 13 juillet
 7 octobre
@@ -785,6 +789,7 @@ Oman
 10 mars
 16 juillet
 5 novembre
+17 septembre
 8 septembre
 22 juin
 12 février
@@ -803,7 +808,6 @@ Oman
 17 mars
 14 mars
 6 janvier
-25 février
 
 0.277.12
 
@@ -834,6 +838,7 @@ Entrée en vigueur
 1994 S
 1962 A
 1985 A
+2019 A
 1994 A
 2000 A
 1959 A
@@ -852,7 +857,6 @@ Entrée en vigueur
 1970 A
 1961 A
 1983 A
-1999 A
 
 11 octobre
 5 janvier
@@ -879,6 +883,7 @@ Entrée en vigueur
 17 novembre
 14 octobre
 3 février
+16 décembre
 7 décembre
 20 septembre
 7 juin
@@ -897,7 +902,6 @@ Entrée en vigueur
 15 juin
 12 juin
 6 avril
-26 mai
 
 1960
 1982
@@ -924,6 +928,7 @@ Entrée en vigueur
 1991
 1962
 1986
+2019
 1994
 2000
 1959
@@ -942,7 +947,6 @@ Entrée en vigueur
 1970
 1961
 1983
-1999
 9
 
 0.277.12
@@ -951,18 +955,20 @@ Sentences arbitrales
 
 Entrée en vigueur
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Oman
 Ouganda*
 Ouzbékistan
 Pakistan*
 Palestine
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
 Curaçao
@@ -976,16 +982,16 @@ Portugal*
 Qatar
 République centrafricaine*
 République dominicaine
-République tchèque
+République tchèque*
 Roumanie*
 Royaume-Uni*
-Bermudes
-Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
+Bermudes*
+Gibraltar*
+Guernesey*
+Île de Man*
+Îles Cayman*
+Îles Vierges britanniques
 Jersey
-Iles Vierges britanniques
 Rwanda
 Russie*
 Saint-Marin
@@ -994,47 +1000,53 @@ Saint-Vincent-et-les Grenadines*
 Sao Tomé-et-Principe
 Sénégal
 Serbie*
+Seychelles*
 Singapour*
 Slovaquie*
 Slovénie
+Soudan
 Sri Lanka
-Suède
-Suisse
-Syrie
-Tadjikistan*
 
+25 février
 12 février
 7 février
 14 juillet
 2 janvier
 10 octobre
+17 juillet
 8 octobre
 24 avril
 24 avril
 
+1999 A
 1992 A
 1996 A
 2005
 2015 A
 1984 A
+2019 A
 1997 A
 1964
 1964
 
+26 mai
 12 mai
 7 mai
 12 octobre
 2 avril
 8 janvier
+15 octobre
 6 janvier
 23 juillet
 23 juillet
 
+1999
 1992
 1996
 2005
 2015
 1985
+2019
 1998
 1964
 1964
@@ -1056,8 +1068,8 @@ Tadjikistan*
 19 avril
 22 février
 26 novembre
-28 mai
 24 février
+28 mai
 31 octobre
 24 août
 17 mai
@@ -1066,14 +1078,12 @@ Tadjikistan*
 20 novembre
 17 octobre
 12 mars
+3 février
 21 août
 28 mai
 6 juillet
+26 mars
 9 avril
-28 janvier
-1er juin
-9 mars
-14 août
 
 1964
 1964
@@ -1092,8 +1102,8 @@ Tadjikistan*
 1985 A
 1979 A
 1980 A
-2002
 2014
+2002
 2008 A
 1960
 1979 A
@@ -1102,14 +1112,12 @@ Tadjikistan*
 2012 A
 1994 A
 2001 S
+2020 A
 1986 A
 1993 S
 1992 S
+2018 A
 1962
-1972
-1965
-1959 A
-2012 A
 
 23 juillet
 23 juillet
@@ -1128,8 +1136,8 @@ Tadjikistan*
 18 juillet
 23 mai
 24 février
-28 mai
 25 mai
+28 mai
 29 janvier
 22 novembre
 15 août
@@ -1138,14 +1146,12 @@ Tadjikistan*
 18 février
 15 janvier
 27 avril
+3 mai
 19 novembre
 1er janvier
 25 juin
+24 juin
 8 juillet
-27 avril
-30 août
-7 juin
-12 novembre
 
 1964
 1964
@@ -1164,8 +1170,8 @@ Tadjikistan*
 1985
 1979
 1981
-2002
 2014
+2002
 2009
 1960
 1979
@@ -1174,26 +1180,28 @@ Tadjikistan*
 2013
 1995
 1992
+2020
 1986
 1993
 1991
+2018
 1962
-1972
-1965
-1959
-2012
 
 10
 
 Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse
+Syrie
+Tadjikistan*
 Tanzanie*
 Thaïlande
 Trinité-et-Tobago*
@@ -1206,6 +1214,10 @@ Vietnam*
 Zambie
 Zimbabwe
 
+28 janvier
+1er juin
+9 mars
+14 août
 13 octobre
 21 décembre
 14 février
@@ -1222,6 +1234,10 @@ Zimbabwe
 
 Entrée en vigueur
 
+1972
+1965
+1959 A
+2012 A
 1964 A
 1959 A
 1966 A
@@ -1234,6 +1250,10 @@ Entrée en vigueur
 2002 A
 1994 A
 
+27 avril
+30 août
+7 juin
+12 novembre
 11 janvier
 20 mars
 15 mai
@@ -1246,6 +1266,10 @@ Entrée en vigueur
 12 juin
 28 décembre
 
+1972
+1965
+1959
+2012
 1965
 1960
 1966
@@ -1260,10 +1284,11 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections, à l’exception des objections de la Suisse, ne sont
-pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse
-du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 
 11
 

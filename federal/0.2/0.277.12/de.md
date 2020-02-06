@@ -4,12 +4,12 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2018-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20180110/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20180110-de-pdf-a.pdf"
+version: "2020-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20200207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20200207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.277.12
 
@@ -17,11 +17,11 @@ format: "pdf"
 über die Anerkennung und Vollstreckung ausländischer
 Schiedssprüche
 Abgeschlossen in New York am 10. Juni 1958
-Von der Bundesversammlung genehmigt am 2. März 19652
+Von der Bundesversammlung genehmigt am 2. März 19651
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 10. Januar 2018)
+(Stand am 7. Februar 2020)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -45,12 +45,11 @@ bestimmten Rechtsverhältnis, sei es vertraglicher oder nichtvertraglicher Art, 
 entstanden sind oder etwa künftig entstehen, einem schiedsrichterlichen Verfahren
 zu unterwerfen, sofern der Gegenstand des Streites auf schiedsrichterlichem Wege
 geregelt werden kann.
+2. Unter einer «schriftlichen Vereinbarung» ist eine Schiedsklausel in einem Vertrag
+oder eine Schiedsabrede zu verstehen, sofern der Vertrag oder die Schiedsabrede
 
 AS 1965 795; BBl 1964 II 605
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 1965 793
 
 1
@@ -59,8 +58,6 @@ AS 1965 793
 
 Schiedssprüche
 
-2. Unter einer «schriftlichen Vereinbarung» ist eine Schiedsklausel in einem Vertrag
-oder eine Schiedsabrede zu verstehen, sofern der Vertrag oder die Schiedsabrede
 von den Parteien unterzeichnet oder in Briefen oder Telegrammen enthalten ist, die
 sie gewechselt haben.
 3. Wird ein Gericht eines Vertragsstaates wegen eines Streitgegenstandes angerufen,
@@ -94,21 +91,20 @@ Art. V
 1. Die Anerkennung und Vollstreckung des Schiedsspruches darf auf Antrag der
 Partei, gegen die er geltend gemacht wird, nur versagt werden, wenn diese Partei der
 zuständigen Behörde des Landes, in dem die Anerkennung und Vollstreckung nachgesucht wird, den Beweis erbringt.
+a.
 
 2
+
+dass die Parteien, die eine Vereinbarung im Sinne des Artikels II geschlossen haben, nach dem Recht, das für sie persönlich massgebend ist, in irgendeiner Hinsicht hierzu nicht fähig waren, oder dass die Vereinbarung nach
+dem Recht, dem die Parteien sie unterstellt haben, oder, falls die Parteien
 
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereink.
 
 0.277.12
 
-a.
-
-dass die Parteien, die eine Vereinbarung im Sinne des Artikels II geschlossen haben, nach dem Recht, das für sie persönlich massgebend ist, in irgendeiner Hinsicht hierzu nicht fähig waren, oder dass die Vereinbarung nach
-dem Recht, dem die Parteien sie unterstellt haben, oder, falls die Parteien
 hierüber nichts bestimmt haben, nach dem Recht des Landes, in dem der
 Schiedsspruch ergangen ist, ungültig ist, oder
-
 b.
 
 dass die Partei, gegen die der Schiedsspruch geltend gemacht wird, von der
@@ -158,6 +154,7 @@ ein Antrag gestellt worden, den Schiedsspruch aufzuheben oder ihn in seinen Wirk
 über den Antrag, die Vollstreckung zuzulassen, aussetzen; sie kann aber auch auf
 Antrag der Partei, welche die Vollstreckung des Schiedsspruches begehrt, der andern
 Partei auferlegen, angemessene Sicherheit zu leisten.
+
 3
 
 0.277.12
@@ -170,12 +167,12 @@ oder zweiseitiger Verträge, welche die Vertragsstaaten über die Anerkennung un
 Vollstreckung von Schiedssprüchen geschlossen haben, unberührt und nehmen keiner beteiligten Partei das Recht, sich auf einen Schiedsspruch nach Massgabe des
 innerstaatlichen Rechts oder der Verträge des Landes, in dem er geltend gemacht
 wird, zu berufen.
-2. Das Genfer Protokoll über die Schiedsklauseln von 19233 und das Genfer Abkommen zur Vollstreckung ausländischer Schiedssprüche von 19274 treten zwischen
+2. Das Genfer Protokoll über die Schiedsklauseln von 19232 und das Genfer Abkommen zur Vollstreckung ausländischer Schiedssprüche von 19273 treten zwischen
 den Vertragsstaaten in dem Zeitpunkt und in dem Ausmass ausser Kraft, in dem dieses Übereinkommen für sie verbindlich wird.
 Art. VIII
 1. Dieses Übereinkommen liegt bis zum 31. Dezember 1958 zur Unterzeichnung
 durch jeden Mitgliedstaat der Vereinten Nationen sowie durch jeden anderen Staat
-auf, der Mitglied einer Spezialorganisation der Vereinten Nationen oder Vertragspartei des Statutes des Internationalen Gerichtshofes5 ist oder später wird oder an
+auf, der Mitglied einer Spezialorganisation der Vereinten Nationen oder Vertragspartei des Statutes des Internationalen Gerichtshofes4 ist oder später wird oder an
 den eine Einladung der Generalversammlung der Vereinten Nationen ergangen ist.
 2. Dieses Übereinkommen bedarf der Ratifizierung; die Ratifikationsurkunde ist bei
 dem Generalsekretär der Vereinten Nationen zu hinterlegen.
@@ -190,9 +187,9 @@ in Kraft tritt.
 Ausdehnung wird am neunzigsten Tage, nachdem die Notifikation dem Generalsekretär der Vereinten Nationen zugegangen ist oder, sofern dieses Übereinkommen
 für den in Betracht kommenden Staat später in Kraft tritt, erst in diesem Zeitpunkt
 wirksam.
+2
 3
 4
-5
 
 4
 
@@ -290,7 +287,7 @@ Vereinten Nationen hinterlegt.
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereink.
 
-Geltungsbereich am 10. Januar 20186
+Geltungsbereich am 7. Februar 20205
 Vertragsstaaten
 
 Ratifikation
@@ -333,8 +330,6 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemark*
-Färöer
 
 30. November 2004 B
 9. März
@@ -396,8 +391,6 @@ Färöer
 1987
 1. Februar
 1991 B
-22. Dezember 1972 B
-12. November 1975 B
 
 28. Februar
 2005
@@ -460,16 +453,12 @@ Färöer
 1988
 2. Mai
 1991
-22. März
-1973
-10. Februar
-1976
 
-6
+5
 
 AS 1965 795, 1976 617, 1977 152, 1978 72, 1979 720, 1980 377, 1982 258 1940,
 1983 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439,
-2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751 und 2018 287.
+2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751, 2018 287, 2020 487.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -487,6 +476,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemark*
+Färöer
 Grönland
 Deutschland* **
 Dominica
@@ -523,15 +514,15 @@ Jordanien*
 Kambodscha
 Kamerun
 Kanada*
+Kap Verde
 Kasachstan
 Katar
 Kenia*
 Kirgisistan
 Kolumbien
-Komoren
-Kongo (Kinshasa)
-Korea (Süd-)*
 
+22. Dezember 1972 B
+12. November 1975 B
 12. November 1975 B
 30. Juni
 1961
@@ -553,6 +544,10 @@ Korea (Süd-)*
 26. Juni
 1959
 
+22. März
+1973
+10. Februar
+1976
 10. Februar
 1976
 28. September 1961
@@ -616,17 +611,14 @@ Korea (Süd-)*
 1988 B
 12. Mai
 1986 B
+22. März
+2018 B
 20. November 1995 B
 30. Dezember 2002 B
 10. Februar
 1989 B
 18. Dezember 1996 B
 25. September 1979 B
-28. April
-2015 B
-5. November 2014 B
-8. Februar
-1973 B
 
 24. September 1959
 15. März
@@ -673,6 +665,8 @@ Korea (Süd-)*
 1988
 10. August
 1986
+20. Juni
+2018
 18. Februar
 1996
 30. März
@@ -682,12 +676,6 @@ Korea (Süd-)*
 18. März
 1997
 24. Dezember 1979
-27. Juli
-2015
-3. Februar
-2015
-9. Mai
-1973
 
 8
 
@@ -704,6 +692,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Komoren
+Kongo (Kinshasa)
+Korea (Süd-)*
 Kroatien
 Kuba*
 Kuwait*
@@ -717,13 +708,13 @@ Litauen*
 Luxemburg*
 Madagaskar*
 Malaysia*
+Malediven
 Mali
 Malta*
 Marokko*
 Marshallinseln
 Mauretanien
 Mauritius*
-Mazedonien
 Mexiko
 Moldau*
 Monaco*
@@ -741,13 +732,15 @@ Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria*
+Nordmazedonien
 Norwegen*
 Oman
-Österreich
-Pakistan*
-Palästina
-Panama
 
+28. April
+2015 B
+5. November 2014 B
+8. Februar
+1973 B
 26. Juli
 1993 N
 30. Dezember 1974 B
@@ -770,6 +763,7 @@ Panama
 16. Juli
 1962 B
 5. November 1985 B
+17. September 2019 B
 8. September 1994 B
 22. Juni
 2000 B
@@ -780,8 +774,6 @@ Panama
 1997 B
 19. Juni
 1996 B
-10. März
-1994 N
 14. April
 1971 B
 18. September 1998 B
@@ -805,6 +797,12 @@ Panama
 24. April
 1964
 
+27. Juli
+2015
+3. Februar
+2015
+9. Mai
+1973
 8. Oktober
 1991
 30. März
@@ -826,6 +824,7 @@ Panama
 1962
 3. Februar
 1986
+16. Dezember 2019
 7. Dezember 1994
 20. September 2000
 7. Juni
@@ -835,7 +834,6 @@ Panama
 30. April
 1997
 17. September 1996
-17. November 1991
 13. Juli
 1971
 17. Dezember 1998
@@ -862,179 +860,184 @@ Panama
 24. April
 14. Oktober
 17. März
+10. März
 14. März
 25. Februar
-2. Mai
-14. Juli
-2. Januar
-10. Oktober
 
 23. Juli
+1964
 23. Juli
+1964
 12. Januar
+1965
 15. Juni
+1970
+17. November 1991
 12. Juni
+1961
 26. Mai
-31. Juli
-12. Oktober
-2. April
-8. Januar
+1999
 
 1964
 1964
 1964 B
 1970 B
+1994 N
 1961 B
 1999 B
-1961 B
-2005
-2015 B
-1984 B
 
-1964
-1964
-1965
-1970
-1961
-1999
-1961
-2005
-2015
-1985
 9
 
 0.277.12
 
-Vertragsstaaten
-
 Schiedssprüche
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Paraguay
-8. Oktober
-1997 B
-Peru
-7. Juli
-1988 B
-Philippinen*
-6. Juli
-1967
-Polen*
-3. Oktober
-1961
-Portugal*
-18. Oktober
-1994 B
-Ruanda
-31. Oktober
-2008 B
-Rumänien*
-13. September 1961 B
-Russland*
-24. August
-1960
-Sambia
-14. März
-2002 B
-San Marino
-17. Mai
-1979 B
-São Tomé und Príncipe
-20. November 2012 B
-Saudi-Arabien*
-19. April
-1994 B
-Schweden
-28. Januar
-1972
-Schweiz
-1. Juni
-1965
-Senegal
-17. Oktober
-1994 B
-Serbien*
-12. März
-2001 N
-Simbabwe
-29. September 1994 B
-Singapur*
-21. August
-1986 B
-Slowakei*
-28. Mai
-1993 N
-Slowenien
-6. Juli
-1992 N
-Spanien
-12. Mai
-1977 B
-Sri Lanka
-9. April
-1962
-St. Vincent und die Grenadinen*
-12. September 2000 B
-Südafrika
-3. Mai
-1976 B
-Syrien
-9. März
-1959 B
-Tadschikistan*
-14. August
-2012 B
-Tansania*
-13. Oktober
-1964 B
-Thailand
-21. Dezember 1959 B
-Trinidad und Tobago*
-14. Februar
-1966 B
-Tschechische Republik*
-30. September 1993 N
-Tunesien*
-17. Juli
-1967 B
-Türkei*
-2. Juli
-1992 B
-Uganda*
-12. Februar
-1992 B
-Ukraine*
-10. Oktober
-1960
-Ungarn*
-5. März
-1962 B
-Uruguay
-30. März
-1983 B
-Usbekistan
-7. Februar
-1996 B
-Venezuela*
-8. Februar
-1995 B
-Vereinigte Arabische Emirate
-21. August
-2006 B
-Vereinigte Staaten*
-30. September 1970 B
-Alle Gebiete, deren internationale
-Beziehungen von den Vereinigten
-Staaten wahrgenommen werden 3. November 1970 B
-Vereinigtes Königreich*
-24. September 1975 B
-10
-
 Inkrafttreten
 
+Österreich
+Pakistan*
+Palästina
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen*
+Polen*
+Portugal*
+Ruanda
+Rumänien*
+Russland*
+Sambia
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien*
+Schweden
+Schweiz
+Senegal
+Serbien*
+Seychellen*
+Simbabwe
+Singapur*
+Slowakei*
+Slowenien
+Spanien
+Sri Lanka
+St. Vincent und die Grenadinen*
+Südafrika
+Sudan
+Syrien
+Tadschikistan*
+Tansania*
+Thailand
+Trinidad und Tobago*
+Tschechische Republik*
+Tunesien*
+Türkei*
+Uganda*
+Ukraine*
+Ungarn*
+Uruguay
+Usbekistan
+
+2. Mai
+1961 B
+14. Juli
+2005
+2. Januar
+2015 B
+10. Oktober
+1984 B
+17. Juli
+2019 B
+8. Oktober
+1997 B
+7. Juli
+1988 B
+6. Juli
+1967
+3. Oktober
+1961
+18. Oktober
+1994 B
+31. Oktober
+2008 B
+13. September 1961 B
+24. August
+1960
+14. März
+2002 B
+17. Mai
+1979 B
+20. November 2012 B
+19. April
+1994 B
+28. Januar
+1972
+1. Juni
+1965
+17. Oktober
+1994 B
+12. März
+2001 N
+3. Februar
+2020 B
+29. September 1994 B
+21. August
+1986 B
+28. Mai
+1993 N
+6. Juli
+1992 N
+12. Mai
+1977 B
+9. April
+1962
+12. September 2000 B
+3. Mai
+1976 B
+26. März
+2018 B
+9. März
+1959 B
+14. August
+2012 B
+13. Oktober
+1964 B
+21. Dezember 1959 B
+14. Februar
+1966 B
+30. September 1993 N
+17. Juli
+1967 B
+2. Juli
+1992 B
+12. Februar
+1992 B
+10. Oktober
+1960
+5. März
+1962 B
+30. März
+1983 B
+7. Februar
+1996 B
+
+31. Juli
+1961
+12. Oktober
+2005
+2. April
+2015
+8. Januar
+1985
+15. Oktober
+2019
 6. Januar
 1998
 5. Oktober
@@ -1065,6 +1068,8 @@ Inkrafttreten
 1995
 27. April
 1992
+3. Mai
+2020
 28. Dezember 1994
 19. November 1986
 1. Januar
@@ -1078,6 +1083,8 @@ Inkrafttreten
 11. Dezember 2000
 1. August
 1976
+24. Juni
+2018
 7. Juni
 1959
 12. November 2012
@@ -1102,13 +1109,8 @@ Inkrafttreten
 1983
 7. Mai
 1996
-9. Mai
-1995
-19. November 2006
-29. Dezember 1970
-1. Februar
-1971
-23. Dezember 1975
+
+10
 
 0.277.12
 
@@ -1121,35 +1123,54 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Venezuela*
+8. Februar
+1995 B
+Vereinigte Arabische Emirate
+21. August
+2006 B
+Vereinigte Staaten*
+30. September 1970 B
+Alle Gebiete, deren internationale
+Beziehungen von den Vereinigten
+Staaten wahrgenommen werden 3. November 1970 B
+Vereinigtes Königreich*
+24. September 1975 B
 Bermudas*
-Britische Jungferninseln
-Gibraltar*
-Guernsey*
-Insel Man*
-Jersey
-Kaimaninseln*
-Vietnam*
-Zentralafrikanische Republik*
-Zypern*
-
 14. November 1979 B
+Britische Jungferninseln
 24. Februar
 2014
+Gibraltar*
 24. September 1975 B
+Guernsey*
 19. April
 1985 B
+Insel Man*
 22. Februar
 1979 B
+Jersey
 28. Mai
 2002
+Kaimaninseln*
 26. November 1980 B
+Vietnam*
 12. September 1995 B
+Zentralafrikanische Republik*
 15. Oktober
 1962 B
+Zypern*
 29. Dezember 1980 B
 
+Inkrafttreten
+
+9. Mai
+1995
+19. November 2006
+29. Dezember 1970
+1. Februar
+1971
+23. Dezember 1975
 12. Februar
 1980
 25. Mai
@@ -1173,7 +1194,9 @@ Zypern*
 ** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
 französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
 
 11
 

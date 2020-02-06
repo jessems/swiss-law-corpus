@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2018-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20180110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20180110-it-pdf-a.pdf"
+version: "2020-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20200207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20200207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 marzo 19651
 Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
 Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 10 gennaio 2018)
+(Stato 7 febbraio 2020)
 
 Art. I
 1. La presente Convenzione si applica al riconoscimento e all’esecuzione delle sentenze arbitrali emesse, sul territorio di uno Stato diverso da quello dove sono domandati il riconoscimento e l’esecuzione, in controversie tra persone fisiche e giuridiche. Essa è parimente applicabile alle sentenze arbitrali non considerate nazionali
@@ -274,6 +274,7 @@ Art. XVI
 fanno parimente fede, sarà depositata nell’archivio dell’Organizzazione delle Nazioni Unite.
 2. Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà agli
 Stati, di cui all’articolo VIII, una copia, certificata conforme, della presente Convenzione.
+
 (Seguono le firme)
 
 6
@@ -283,7 +284,7 @@ Stati, di cui all’articolo VIII, una copia, certificata conforme, della presen
 Riconoscimento ed esecuzione delle sentenze arbitrali estere.
 Conv.
 
-Campo d’applicazione il 10 gennaio 20186
+Campo d’applicazione il 7 febbraio 20206
 Stati partecipanti
 
 Ratifica
@@ -322,11 +323,9 @@ Burundi*
 Cambogia
 Camerun
 Canada*
+Capo Verde
 Ceca, Repubblica*
 Cile
-Cina*
-Hong Kong
-Macao
 
 30 novembre
 27 giugno
@@ -359,11 +358,9 @@ Macao
 5 gennaio
 19 febbraio
 12 maggio
+22 marzo
 30 settembre
 4 settembre
-22 gennaio
-6 giugno
-19 luglio
 
 6
 
@@ -400,11 +397,9 @@ Entrata in vigore
 1960 A
 1988 A
 1986 A
+2018 A
 1993 S
 1975 A
-1987 A
-1997
-2005
 
 28 febbraio
 25 settembre
@@ -437,11 +432,9 @@ Entrata in vigore
 4 aprile
 19 maggio
 10 agosto
+20 giugno
 1° gennaio
 3 dicembre
-22 aprile
-1° luglio
-19 luglio
 
 2005
 2001
@@ -474,15 +467,13 @@ Entrata in vigore
 1960
 1988
 1986
+2018
 1993
 1975
-1987
-1997
-2005
 
 RU 1965 793, 1976 617, 1977 152, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983
 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004
-3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751 e 2018 287.
+3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751, 2018 287 e 2020 487.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -501,6 +492,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Kong
+Macao
 Cipro*
 Colombia
 Comore
@@ -541,11 +535,10 @@ Guinea
 Guyana
 Haiti
 Honduras
-India*
-Indonesia*
-Iran*
-Irlanda*
 
+22 gennaio
+6 giugno
+19 luglio
 29 dicembre
 25 settembre
 28 aprile
@@ -571,6 +564,9 @@ Irlanda*
 19 gennaio
 26 giugno
 
+1987 A
+1997
+2005
 1980 A
 1979 A
 2015 A
@@ -596,6 +592,9 @@ Irlanda*
 1962
 1959
 
+22 aprile
+1° luglio
+19 luglio
 29 marzo
 24 dicembre
 27 luglio
@@ -621,6 +620,9 @@ Irlanda*
 19 aprile
 24 settembre
 
+1987
+1997
+2005
 1981
 1979
 2015
@@ -661,10 +663,6 @@ Irlanda*
 25 settembre
 5 dicembre
 3 ottobre
-13 luglio
-7 ottobre
-15 ottobre
-12 maggio
 
 1959
 2006 A
@@ -681,10 +679,6 @@ Irlanda*
 2014 A
 1983 A
 2000 A
-1960
-1981 A
-2001 A
-1981 A
 
 24 settembre
 15 marzo
@@ -701,10 +695,6 @@ Irlanda*
 24 dicembre
 4 marzo
 1° gennaio
-11 ottobre
-5 gennaio
-13 gennaio
-10 agosto
 
 1959
 2007
@@ -721,10 +711,6 @@ Irlanda*
 2014
 1984
 2001
-1960
-1982
-2002
-1981
 
 8
 
@@ -733,8 +719,6 @@ Irlanda*
 Riconoscimento ed esecuzione delle sentenze arbitrali estere.
 Conv.
 
-Entrata in vigore
-
 Stati partecipanti
 
 Ratifica
@@ -742,6 +726,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India*
+Indonesia*
+Iran*
+Irlanda*
 Islanda
 Isole Marshall
 Israele*
@@ -758,9 +746,10 @@ Liberia
 Liechtenstein*
 Lituania*
 Lussemburgo*
-Macedonia
+Macedonia del Nord
 Madagascar*
 Malaysia*
+Maldive
 Mali
 Malta*
 Marocco*
@@ -779,13 +768,11 @@ Niger
 Nigeria*
 Norvegia*
 Nuova Zelanda*
-Oman
-Paesi Bassi*
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Sint Maarten
 
+13 luglio
+7 ottobre
+15 ottobre
+12 maggio
 24 gennaio
 21 dicembre
 5 gennaio
@@ -805,6 +792,7 @@ Sint Maarten
 10 marzo
 16 luglio
 5 novembre
+17 settembre
 8 settembre
 22 giugno
 12 febbraio
@@ -823,10 +811,13 @@ Sint Maarten
 17 marzo
 14 marzo
 6 gennaio
-25 febbraio
-24 aprile
-24 aprile
 
+Entrata in vigore
+
+1960
+1981 A
+2001 A
+1981 A
 2002 A
 2006 A
 1959
@@ -846,6 +837,7 @@ Sint Maarten
 1994 S
 1962 A
 1985 A
+2019 A
 1994 A
 2000 A
 1959 A
@@ -864,10 +856,11 @@ Sint Maarten
 1970 A
 1961 A
 1983 A
-1999 A
-1964
-1964
 
+11 ottobre
+5 gennaio
+13 gennaio
+10 agosto
 24 aprile
 21 marzo
 7 giugno
@@ -887,6 +880,7 @@ Sint Maarten
 17 novembre
 14 ottobre
 3 febbraio
+16 dicembre
 7 dicembre
 20 settembre
 7 giugno
@@ -905,10 +899,11 @@ Sint Maarten
 15 giugno
 12 giugno
 6 aprile
-26 maggio
-23 luglio
-23 luglio
 
+1960
+1982
+2002
+1981
 2002
 2007
 1959
@@ -928,6 +923,7 @@ Sint Maarten
 1991
 1962
 1986
+2019
 1994
 2000
 1959
@@ -946,21 +942,7 @@ Sint Maarten
 1970
 1961
 1983
-1999
-1964
-1964
 
-24 aprile
-24 aprile
-
-1964
-1964
-
-23 luglio
-23 luglio
-
-1964
-1964
 9
 
 0.277.12
@@ -976,9 +958,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Oman
+Paesi Bassi*
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan*
 Palestina
 Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia*
@@ -1000,6 +989,7 @@ Saint Vincent e Grenadine*
 San Marino
 Santa Sede*
 São Tomé e Príncipe
+Seicelle*
 Senegal
 Serbia*
 Singapore*
@@ -1008,22 +998,29 @@ Slovacchia*
 Slovenia
 Spagna
 Sri Lanka
-Stati Uniti*
-Tutti i territori di cui gli Stati
-Uniti garantiscono le relazioni
-internazionali
-Sudafrica
-Svezia
-Svizzera
-Tagikistan*
-Tanzania*
-Thailandia
-Trinidad e Tobago*
-Tunisia*
 
+25 febbraio
+24 aprile
+24 aprile
+
+1999 A
+1964
+1964
+
+26 maggio
+23 luglio
+23 luglio
+
+1999
+1964
+1964
+
+24 aprile
+24 aprile
 14 luglio
 2 gennaio
 10 ottobre
+17 luglio
 8 ottobre
 7 luglio
 3 ottobre
@@ -1045,6 +1042,7 @@ Tunisia*
 17 maggio
 14 maggio
 20 novembre
+3 febbraio
 17 ottobre
 12 marzo
 21 agosto
@@ -1053,11 +1051,13 @@ Tunisia*
 6 luglio
 12 maggio
 9 aprile
-30 settembre
 
+1964
+1964
 2005
 2015 A
 1984 A
+2019 A
 1997 A
 1988 A
 1961
@@ -1079,6 +1079,7 @@ Tunisia*
 1979 A
 1975 A
 2012 A
+2020 A
 1994 A
 2001 S
 1986 A
@@ -1087,11 +1088,13 @@ Tunisia*
 1992 S
 1977 A
 1962
-1970 A
 
+23 luglio
+23 luglio
 12 ottobre
 2 aprile
 8 gennaio
+15 ottobre
 6 gennaio
 5 ottobre
 1° gennaio
@@ -1113,6 +1116,7 @@ Tunisia*
 15 agosto
 12 agosto
 18 febbraio
+3 maggio
 15 gennaio
 27 aprile
 19 novembre
@@ -1121,11 +1125,13 @@ Tunisia*
 25 giugno
 10 agosto
 8 luglio
-29 dicembre
 
+1964
+1964
 2005
 2015
 1985
+2019
 1998
 1988
 1962
@@ -1147,6 +1153,7 @@ Tunisia*
 1979
 1975
 2013
+2020
 1995
 1992
 1986
@@ -1155,47 +1162,6 @@ Tunisia*
 1991
 1977
 1962
-1970
-
-3 novembre
-3 maggio
-28 gennaio
-1° giugno
-14 agosto
-13 ottobre
-21 dicembre
-14 febbraio
-17 luglio
-
-1970 A
-1976 A
-1972
-1965
-2012 A
-1964 A
-1959 A
-1966 A
-1967 A
-
-1° febbraio
-1° agosto
-27 aprile
-30 agosto
-12 novembre
-11 gennaio
-20 marzo
-15 maggio
-15 ottobre
-
-1971
-1976
-1972
-1965
-2012
-1965
-1960
-1966
-1967
 
 10
 
@@ -1204,6 +1170,8 @@ Tunisia*
 Riconoscimento ed esecuzione delle sentenze arbitrali estere.
 Conv.
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1211,6 +1179,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti*
+Tutti i territori di cui gli Stati
+Uniti garantiscono le relazioni
+internazionali
+Sudafrica
+Sudan
+Svezia
+Svizzera
+Tagikistan*
+Tanzania*
+Thailandia
+Trinidad e Tobago*
+Tunisia*
 Turchia*
 Ucraina*
 Uganda*
@@ -1222,6 +1203,24 @@ Vietnam*
 Zambia
 Zimbabwe
 
+30 settembre
+
+1970 A
+
+29 dicembre
+
+1970
+
+3 novembre
+3 maggio
+26 marzo
+28 gennaio
+1° giugno
+14 agosto
+13 ottobre
+21 dicembre
+14 febbraio
+17 luglio
 2 luglio
 10 ottobre
 12 febbraio
@@ -1233,8 +1232,16 @@ Zimbabwe
 14 marzo
 29 settembre
 
-Entrata in vigore
-
+1970 A
+1976 A
+2018 A
+1972
+1965
+2012 A
+1964 A
+1959 A
+1966 A
+1967 A
 1992 A
 1960
 1992 A
@@ -1246,6 +1253,16 @@ Entrata in vigore
 2002 A
 1994 A
 
+1° febbraio
+1° agosto
+24 giugno
+27 aprile
+30 agosto
+12 novembre
+11 gennaio
+20 marzo
+15 maggio
+15 ottobre
 30 settembre
 8 gennaio
 12 maggio
@@ -1257,6 +1274,16 @@ Entrata in vigore
 12 giugno
 28 dicembre
 
+1971
+1976
+2018
+1972
+1965
+2012
+1965
+1960
+1966
+1967
 1992
 1961
 1992
@@ -1270,10 +1297,11 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, francese ed
 inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
 
 11
 
