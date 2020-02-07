@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.03"
 title: "Règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève"
 lang: "fr"
-version: "2015-09-09"
-source: "https://www.lexfind.ch/tolv/171799/fr"
+version: "2020-02-08"
+source: "https://www.lexfind.ch/tolv/190216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31071"
 format: "pdf"
 ---
@@ -88,15 +88,19 @@ d) l’arrêté statuant sur un recours adressé au Conseil d’Etat en sa quali
 e) la prise d’un extrait de procès-verbal;
 f) l’adoption d’un règlement ou d’un projet de loi.
 Art. 10 Communication gouvernementale
+
 1 Le président veille à la cohérence de la politique de communication du Conseil d’Etat.
 2 Il exprime l’avis du conseil sur les affaires de grande importance, préside les points presse et les conférences de presse du Conseil d’Etat.
 Art. 11(4)
-
 Art. 12 Surveillance de l’administration cantonale
 Le président veille à ce que le Conseil d’Etat organise et exerce efficacement la surveillance de l’administration cantonale.
-Art. 13 Signature
-Le président signe avec le chancelier d’Etat les expéditions faites au nom du Conseil d’Etat, soit les lettres du Conseil d’Etat et les communications destinées au Grand Conseil, tels les
-projets de loi et les rapports du Conseil d’Etat.
+Art. 13(6) Signature
+1 La présidente ou le président signe avec la chancelière ou le chancelier d’Etat les expéditions faites au nom du Conseil d’Etat, soit les lettres du Conseil d’Etat et les communications
+destinées au Grand Conseil, tels les projets de loi et les rapports du Conseil d’Etat.
+2 Lorsque la présidente ou le président n'a pas pris part à la décision ou durant son absence, les expéditions sont signées en son nom par la vice-présidente ou le vice-président.
+3 Le Conseil d'Etat ou la personne qui a exercé le pouvoir provisionnel au sens de l'article 9 peut déléguer la signature de l'expédition de l'acte adopté à l'un des membres du Conseil
+d'Etat, qui signe en son nom.
+4 La vice-chancelière ou le vice-chancelier remplace la chancelière ou le chancelier en son absence pour la signature des expéditions.
 Art. 14 Représentation du Conseil d’Etat
 Le président représente le Conseil d’Etat dans le canton et à l’extérieur de celui-ci. Il peut être secondé dans cette tâche par les autres membres du Conseil d’Etat, par le chancelier
 d’Etat, par d’anciens conseillers d’Etat ou, exceptionnellement, par de hauts fonctionnaires.
@@ -151,19 +155,20 @@ Art. 22(1) Ordre du jour des séances
 sans que le débat soit suivi d'une prise de décision.
 1 Procès-verbal de la séance précédente, pour adoption.
 2 Affaires en suspens :
-2.1 Objets du Conseil d'Etat en suspens , pour examen.
-2.2 Courriers entrants en suspens , pour examen.
+2.1 Objets du Conseil d'Etat en suspens, pour examen.
+2.2 Courriers entrants en suspens, pour examen.
 3 Courriers entrants, pour validation des départements désignés rapporteurs et co-rapporteurs.
 4 Affaires urgentes, soit tout sujet devant faire impérativement l'objet d'une décision immédiate dont le degré d'urgence est évalué par le président ou la présidente du Conseil
 d'Etat, sur requête du département rapporteur.
 5 Affaires courantes et administratives, soit toute décision portant sur un objet courant, dont le contenu présente un intérêt de nature :
 – transversale ou politique et qui nécessite une information préalable des membres du Conseil d’Etat (affaire courante) ou
 – administrative et répétitive (affaire administrative).
-6 Textes législatifs et réglementaires du Conseil d'Etat, soit tout objet à caractère normatif émanant du Conseil d'Etat.
+6 Textes législatifs et réglementaires du Conseil d'Etat , soit tout objet à caractère normatif émanant du Conseil d'Etat.
 7 Grand Conseil :
 7.1 Préparation et suivi des sessions , soit l'examen de l'ordre du jour et le suivi des sessions du Grand Conseil.
 7.2 Attribution des objets parlementaires reçus , soit la validation des départements désignés rapporteurs et co-rapporteurs.
 7.3 Réponses aux objets parlementaires et rapports divers, soit toute réponse du Conseil d'Etat à un objet parlementaire et tout rapport divers destinés à être portés à l'ordre
+
 du jour du Grand Conseil.
 8 Politiques générales, soit tout sujet de nature politique ou d'intérêt général, sur lequel le Conseil d'Etat entend avoir un échange préalable à la prise de décision.
 9 Affaires protocolaires et agenda, soit examen des agendas et des sollicitations et désignation des représentations du Conseil d'Etat. (4)
@@ -177,7 +182,6 @@ Art. 24 Direction des débats
 1 Le président procède aux communications d’importance, dirige les débats et fait observer le règlement.
 2 Il veille à ce que chacun ne parle qu’à son tour, ne soit pas interrompu et ne s’écarte pas de l’objet traité.
 3 Il cherche à concilier les points de vue.
-
 Art. 25 Ordre de parole
 1 Les membres du conseil s’expriment dans l’ordre de la parole demandée et donnée par le président.
 2 En tous temps, le président peut procéder à un tour de table.
@@ -239,6 +243,7 @@ Art. 34 Organisation du Conseil d’Etat élu
 3 Ils se déterminent sur la désignation du chancelier d’Etat.
 4 Ils préparent les orientations de l’action gouvernementale de la nouvelle législature (discours de Saint-Pierre).
 5 La chancellerie d’Etat assiste le Conseil d’Etat nouvellement élu et non encore en fonction, afin qu’il dispose de toutes les facilités pour s’organiser.
+
 Art. 35(4) Séance d’installation du nouveau Conseil d’Etat
 1 Après la prestation de serment à la cathédrale de Saint-Pierre, la séance d'installation du nouveau Conseil d'Etat a lieu au plus tôt le 1 er juin, dans la salle de ses séances à l’Hôtel de
 Ville.
@@ -343,6 +348,10 @@ Entrée en vigueur
 
 09.09.2015
 
+05.02.2020
+
+08.02.2020
+
 Modifications :
 1. n.t. : 22
 2. n. : 9/3, 9/4, 9A
@@ -353,3 +362,4 @@ n.t. : 1°cons., 4/1, 9/1, 9/3, 19/1, 20/4,
 a. : 11
 5. n. : 3°cons., (d. : chap. IX >> chap. X) chap. IX, (d. : 41 >> 46) 41, ( d. : 42 >> 47) 42, 43, 44, 45;
 n.t. : 1, 46
+6. n.t. : 13
