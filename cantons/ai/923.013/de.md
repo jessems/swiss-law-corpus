@@ -1,0 +1,325 @@
+---
+jurisdiction: "AI"
+number: "923.013"
+title: "Standeskommissionsbeschluss über die Fischerei 2020"
+lang: "de"
+version: "2020-02-10"
+source: "https://www.lexfind.ch/tolv/188157/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32237"
+format: "pdf"
+---
+
+Kanton Appenzell Innerrhoden
+
+923.013
+
+Standeskommissionsbeschluss über die
+Fischerei 2020
+(StKB Fischerei)
+vom 4. Februar 2020 (Stand 10. Februar 2020)
+Die Standeskommission des Kantons Appenzell I.Rh.,
+gestütz auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
+(FischV),
+beschliesst:
+
+I. Fangzeiten
+Art. 1
+
+Fangzeiten
+
+In Fliessgewässern kann vom 11. April bis am 12. September gefischt werden.
+1
+
+In den Bergseen kann vom 11. April bis am 26. September gefischt werden.
+2
+
+Mit Wochen- und Tagespatenten kann vom 1. Mai bis am 12. September
+gefischt werden.
+3
+
+II. Mindestmasse und Fangzahlen
+Art. 2
+1
+
+Mindestmasse
+
+Die Mindestmasse für Fische betragen:
+
+a)
+b)
+c)
+d)
+e)
+
+Fliessgewässer
+Fählensee
+Sämtisersee
+Seealpsee
+Befischbare Zuflüsse Bergseen
+
+26cm
+30cm
+28cm
+24cm
+24cm
+1
+
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+923.013
+f)
+
+Kanton Appenzell Innerrhoden
+
+Abfluss Seealpsee Berggasthaus Seealpsee bis
+Wasserfall Chobel
+
+24cm
+
+Für den Amerikanischen Seesaibling (Namaycush) gelten keine Mindestmassbeschränkungen. Gefangene Amerikanische Seesaiblinge aller Grössen müssen behändigt und unverzüglich getötet werden.
+2
+
+Art. 3
+
+Fangzahlen pro Tag
+
+Mit einem Saisonpatent dürfen höchstens fünf Fische pro Tag gefangen
+werden.
+1
+
+Mit einem Wochen- und Tagespatent dürfen höchstens drei Fische pro Tag
+gefangen werden.
+2
+
+Für Amerikanische Seesaiblinge (Namaycush) bestehen keine Mengenbeschränkungen. Sie werden bei den Tagesfangzahlen nicht angerechnet.
+3
+
+III. Gebühren
+Art. 4
+
+Patentgebühren
+
+Die Gebühr für ein Saisonpatent beträgt für Personen mit Wohnsitz im
+Kanton Fr. 195.--, für Ausserkantonale Fr. 640.--.
+1
+
+Die Gebühr für ein Wochenpatent beträgt für Erwachsene Fr. 90.--, für Jugendliche Fr. 45.--.
+2
+
+Die Gebühr für ein Tagespatent an Bergseen beträgt für Erwachsene Fr.
+33.--, für Jugendliche Fr. 15.--.
+3
+
+Art. 5
+
+Kanzleigebühren
+
+Zusätzlich zu den Patentgebühren wird eine Kanzleigebühr von Fr. 5.-- erhoben.
+1
+
+2
+
+Kanton Appenzell Innerrhoden
+
+923.013
+
+IV. Schongewässer und Fliegenstrecken
+Art. 6
+1
+
+Schongewässer
+
+Als Schongewässer, in denen jeder Fischfang verboten ist, gelten:
+
+a.
+b.
+c.
+d.
+e.
+f.
+Art. 7
+
+die Schwarz und der Kronbach bis zur Kantonsgrenze mit sämtlichen
+Nebengewässern, ausser dem Wissbach;
+der Mühlelibach im Unterrain bis zur Einmündung in die Sitter;
+das Rosenbächli bis zur Einmündung in den Kaubach;
+die Sitter zwischen dem Brauereiwuhr und dem Mettlenwuhr;
+der Schwendebach zwischen dem Wasserfall Chobel und Brücke
+Blüemlisalp (Wasserauen hinter dem Berggasthaus Alpenrose);
+die Zuflüsse zum Sämtisersee.
+Fliegenstrecke
+
+Als Fliegenstrecke gilt der Schwendebach zwischen der Brücke Blüemlisalp (Wasserauen hinter dem Berggasthaus Alpenrose) und der Brücke in
+Schwende (Strasse zur Kirche).
+1
+
+V. Vollzugsbestimmungen
+Art. 8
+
+Patentausgabestelle
+
+Die Patente können während der Büroöffnungszeiten beim Bau- und Umweltdepartement bezogen oder auf der Kantonshomepage elektronisch bestellt werden.
+1
+
+Art. 9
+
+Kontrollpflicht
+
+Die gefangenen Fische dürfen während der Ausübung der Fischerei nicht
+zerlegt werden.
+1
+
+Die Patentinhaberin oder der Patentinhaber hat während der Ausübung der
+Fischerei das Fischereipatent und einen amtlichen Ausweis mitzuführen.
+2
+
+3
+
+Jede Befischung ist im Fischereipatent festzuhalten, wobei gilt:
+
+a)
+
+die Eintragung ist wahrheitsgetreu und unverzüglich mit nicht entfernbarer Schrift (Kugelschreiber, Filzstift oder Ähnliches) vorzunehmen;
+3
+
+923.013
+b)
+c)
+d)
+
+4
+
+Kanton Appenzell Innerrhoden
+
+einzutragen sind der Strecken-Code gemäss Liste im Anhang, das
+Datum, die Anfangs- und Endzeit der Befischung und bei einem Fang
+die Fangzeit, die gemessene Länge und die Fischart;
+für jeden Fisch ist eine neue Zeile zu verwenden;
+wird die Befischung unterbrochen oder die Strecke gewechselt, sind
+die entsprechenden Daten (Zeiten, Strecken-Code usw.) neu einzutragen.
+
+923.013
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+04.02.2020
+
+10.02.2020
+
+Erlass
+
+Erstfassung
+
+2020-3
+
+5
+
+923.013
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+04.02.2020
+
+10.02.2020
+
+Erstfassung
+
+2020-3
+
+6
+
+Kanton Appenzell Innerrhoden
+
+923.013-A1
+
+Anhang: Liste der Gewässercodes
+
+1
+
+Seealpsee
+
+2
+
+Sämtisersee
+
+3
+
+Fälensee
+
+4
+
+Schwendebach bis Zufluss Brüelbach
+
+5
+
+Zusammenfluss Brüelbach, Schwendebach bis Steinegger Wuhr
+
+6
+
+Steinegger Wuhr bis Brauereiwuhr
+
+7
+
+Mettlenwuhr bis Lankerbrücke
+
+8
+
+Lankerbrücke bis Listbrücke
+
+9
+
+Listbrücke bis Einmündung Rotbach
+
+10
+
+Kaubachquellen bis Einmündung Sitter
+
+11
+
+Brühlbach bis Zufluss Schwendebach
+
+12
+
+Wissbach (Schwende) und Zuflüsse bis Einmündung Sitter
+
+13
+
+Wissbach (Gonten) und Zuflüsse bis Einmündung Schwarz
+
+14
+
+Schwarz ab Bahnbrücke Neffenmoos, Bolisbach und Kronbach bis Kantonsgrenze
+
+15
+
+Bäche in Oberegg
+
+16
+
+Übrige Bäche
+
+1
