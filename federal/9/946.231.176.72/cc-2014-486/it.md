@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20191001-it-pdf-a.pdf"
+version: "2020-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20200211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20200211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 1° ottobre 2019)
+del 27 agosto 2014 (Stato 11 febbraio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -174,15 +174,11 @@ Esportazione di beni verso la Crimea e Sebastopoli
 
 vietati se tali beni sono destinati a persone fisiche, imprese od organizzazioni in
 Crimea e a Sebastopoli.
-2È
-
-vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo
+2 È vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo
 dell’edilizia e dell’ingegneria nonché mezzi finanziari o assistenza finanziaria in
 relazione a beni di cui all’allegato 1 a persone fisiche, imprese od organizzazioni in
 Crimea e a Sebastopoli.
-
 3 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie a garantire
-
 l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
 internazionali nonché il funzionamento di ospedali o strutture educative con sede in
 Crimea e a Sebastopoli.
@@ -228,11 +224,12 @@ Commercio con l’estero
 
 1bis …14
 2 L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore
+
 nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre
 anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.15
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
-
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
+
 Art. 5a16
 
 Obbligo di autorizzazione per la concessione di mutui
@@ -261,8 +258,8 @@ da banche o imprese di cui all’allegato 2.
 mutuo non supera il valore medio dei mutui concessi dal mutuante negli ultimi tre
 anni.
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
-
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
+
 Art. 617
 
 Obblighi di notifica
@@ -274,7 +271,6 @@ banche, imprese o organizzazioni di cui all’articolo 5 capoverso 1 lettere a�
 di cui all’articolo 5 capoverso 1 lettere a–c dopo il 12 novembre 2014 devono essere
 notificati alla SECO.
 2 Il commercio di strumenti finanziari emessi in Svizzera o nell’Unione europea non
-
 deve essere notificato alla SECO.
 
 14
@@ -307,11 +303,8 @@ Art. 719
 Divieto di finanziamenti, partecipazioni e servizi in Crimea e a
 Sebastopoli
 
-1 È vietato concedere mutui e crediti a imprese e organizzazioni in Crimea e a Seba-
-
-stopoli nonché partecipare alla concessione di simili mutui e crediti.
+1 È vietato concedere mutui e crediti a imprese e organizzazioni in Crimea e a Sebastopoli nonché partecipare alla concessione di simili mutui e crediti.
 2 È vietato acquisire o aumentare partecipazioni a imprese e immobili in Crimea e a
-
 Sebastopoli nonché costituire joint venture con imprese od organizzazioni in Crimea
 e a Sebastopoli.
 3 È vietato fornire servizi di investimento direttamente legati alle attività di cui ai
@@ -350,7 +343,9 @@ Obbligo di notifica per le relazioni d’affari esistenti
 
 imprese o organizzazioni di cui all’articolo 8 lettere a–c devono notificarle senza
 indugio alla SECO.
-2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazioni d’affari.
+2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle rela-
+
+zioni d’affari.
 
 18
 19
@@ -447,6 +442,7 @@ dell’art. 4 cpv. 2) non si applica agli affari concordati in via contrattuale 
 ore 18.00 del 6 marzo 2015.
 2 L’obbligo di autorizzazione di cui all’articolo 5a non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.
 3 L’estensione dei divieti di cui all’articolo 7 capoversi 1, 3 e 4 non si applica agli
+
 affari concordati in via contrattuale prima delle 18.00 del 6 marzo 2015.
 4 Il divieto di acquisire o aumentare partecipazioni a immobili e costituire joint
 
@@ -1162,10 +1158,10 @@ Motori e generatori, elettrici, esclusi i gruppi elettrogeni
 
 946.231.176.72
 
-Commercio con l’estero
-
 Voce di tariffa
 doganale
+
+Commercio con l’estero
 
 Designazione delle merci
 
@@ -1551,10 +1547,10 @@ oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica 
 / Embarghi.
 L’all. non è pubblicato né nella RU, né nella RS (RU 2014 4059 4701, 2015 809 1015
 3821, 2016 995 3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259
-5341, 2019 613 1085 e 3089). È possibile ordinarne il contenuto presso il settore Sanzioni
-della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
-economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
-Svizzera.
+5341, 2019 613 1085 3089 e 2020 449). È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
+indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica >
+Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi >
+Sanzioni della Svizzera.
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059). L’all. non è pubblicato né nella RU, né nella RS. È possibile ordinarne il
 contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
