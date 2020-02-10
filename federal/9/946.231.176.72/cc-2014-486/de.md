@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20191001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20191001-de-pdf-a.pdf"
+version: "2020-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20200211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20200211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 1. Oktober 2019)
+vom 27. August 2014 (Stand am 11. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -39,17 +39,12 @@ b.
 
 für einen militärischen Endverwender bestimmt sind.
 
-2 Die direkte oder indirekte Erbringung von Dienstleistungen, insbesondere Finanz-
-
-dienstleistungen, oder von technischer Hilfe im Zusammenhang mit Gütern und
+2 Die direkte oder indirekte Erbringung von Dienstleistungen, insbesondere Finanzdienstleistungen, oder von technischer Hilfe im Zusammenhang mit Gütern und
 Technologien nach Absatz 1 zugunsten von Unternehmen nach Anhang 4 muss dem
 SECO unverzüglich gemeldet werden.
-3 Absatz 2 ist nicht anwendbar auf Geschäfte, die für die Luft- und Raumfahrt be-
+3 Absatz 2 ist nicht anwendbar auf Geschäfte, die für die Luft- und Raumfahrt bestimmt sind.
+4 Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Parteien sowie zu dessen Gegenstand und Wert enthalten.
 
-stimmt sind.
-4 Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Par-
-
-teien sowie zu dessen Gegenstand und Wert enthalten.
 AS 2014 2803
 1
 SR 101
@@ -128,9 +123,7 @@ d.
 
 Lieferung spezialisierter schwimmender Plattformen.
 
-3 Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Par-
-
-teien sowie zu dessen Gegenstand und Wert enthalten.
+3 Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Parteien sowie zu dessen Gegenstand und Wert enthalten.
 
 8
 9
@@ -183,7 +176,6 @@ Unternehmen oder Organisationen auf der Krim und in Sewastopol sind untersagt.
 für die amtliche Tätigkeit konsularischer Vertretungen oder internationaler Organisationen sowie für Spitäler oder Bildungseinrichtungen mit Sitz auf der Krim und in
 Sewastopol erforderlich sind.
 4 Das SECO kann nach Rücksprache mit dem Eidgenössischen Departement für
-
 auswärtige Angelegenheiten Ausnahmen von den Verboten nach den Absätzen 1
 und 2 gewähren, sofern dies für die Abwendung oder Eindämmung eines Ereignisses erforderlich ist, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen, einschliesslich der Sicherheit vorhandener Infrastruktur, oder die Umwelt haben wird.
 
@@ -222,9 +214,7 @@ Unternehmen und Organisationen, die im Namen oder auf Anweisung von
 Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.13
 
 1bis …14
-2 Die Bewilligung wird erteilt, wenn durch die geplante Kapitalaufnahme der durch-
-
-schnittliche nominelle Wert der innerhalb der letzten drei Jahre ausstehenden Finanzinstrumente des jeweiligen Gesuchstellers nicht überschritten wird. Temporäre
+2 Die Bewilligung wird erteilt, wenn durch die geplante Kapitalaufnahme der durchschnittliche nominelle Wert der innerhalb der letzten drei Jahre ausstehenden Finanzinstrumente des jeweiligen Gesuchstellers nicht überschritten wird. Temporäre
 Überschreitungen im Zusammenhang mit Refinanzierungen sind gestattet.15
 3 Das SECO erteilt die Bewilligung nach Rücksprache mit den zuständigen Stellen
 
@@ -367,7 +357,6 @@ Meldepflichten für bestehende Geschäftsbeziehungen
 nehmen oder Organisationen nach Artikel 8 Buchstaben a–c unterhalten, müssen
 diese dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
-
 der Geschäftsbeziehungen enthalten.
 
 3. Abschnitt: Vollzug und Strafbestimmungen
@@ -443,7 +432,6 @@ Art. 14b27
 Verbot von Bau- und Ingenieursdienstleistungen (Ergänzung von Art. 4
 Abs. 2) ist nicht auf Geschäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr,
 vertraglich vereinbart wurden.
-
 2 Die Bewilligungspflicht nach Artikel 5a ist nicht auf Geschäfte anwendbar, die vor
 
 dem 12. November 2014, 18.00 Uhr, vertraglich vereinbart wurden.
@@ -1299,8 +1287,8 @@ Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt od
 unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 Der Anhang wird weder in der AS noch in der SR veröffentlicht (AS 2014 4059 4701,
 2015 809 1015 3821, 2016 995 3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139
-2535 3025 3259 5341, 2019 613 1085 3089). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch >
-Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2535 3025 3259 5341, 2019 613 1085 3089, 2020 449). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 Eingefügt durch Ziff. II Abs. 3 der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014
 (AS 2014 4059). Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der
 Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder

@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20191001-fr-pdf-a.pdf"
+version: "2020-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20200211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20200211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 1er octobre 2019)
+du 27 août 2014 (Etat le 11 février 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -100,10 +100,10 @@ guerre à un usage militaire au sens des art. 5 à 7a de la loi du 25 mars 1977
 sur les explosifs10.
 
 2 L’interdiction prévue à l’al. 1, let. a, ne s’applique pas aux armes de chasse et aux
-
 armes de sport visées à l’art. 10, al. 1, let. a et b, de la loi du 20 juin 1997 sur les
 armes qui sont incontestablement reconnaissables comme telles et qui, dans la même
 exécution, ne sont pas également des armes de combat.
+
 Art. 211
 
 Déclaration obligatoire pour les biens de l’industrie pétrolière
@@ -166,9 +166,9 @@ Importation de biens en provenance de Crimée et de Sébastopol
 
 quement s’ils sont assortis d’un certificat d’origine établi par les autorités ukrainiennes.
 2 Il est interdit de fournir des services financiers et de conclure des conventions
-
 d’assurance ou de réassurance en lien avec l’importation de biens originaires de
 Crimée ou de Sébastopol en l’absence d’un certificat d’origine établi par les autorités ukrainiennes.
+
 Art. 412
 
 Exportation de biens à destination de la Crimée ou de Sébastopol
@@ -205,7 +205,6 @@ Obligation d’obtenir une autorisation pour l’émission d’instruments
 financiers
 
 1 L’émission d’instruments financiers dont l’échéance est supérieure à 30 jours est
-
 soumise à autorisation lorsque l’émetteur est:
 
 12
@@ -267,7 +266,6 @@ ayant leur siège en Suisse ou dans l’Union européenne qui sont contrôlées 
 plus de 50 % par des banques ou des entreprises visées à l’annexe 2.
 
 2 L’autorisation d’octroyer un prêt est accordée lorsque le montant prévu n’excède
-
 pas la valeur moyenne des prêts versés par le bailleur de fonds au cours des trois
 années précédentes.
 3 Le SECO accorde l’autorisation après avoir consulté les services compétents du
@@ -313,8 +311,8 @@ l’art. 5, al. 1, let. a à c.
 n’est pas soumis à déclaration au SECO.
 3 Les déclarations sont effectuées à la fin de chaque mois.
 4 Les déclarations visées à l’al. 1 doivent contenir des indications détaillées sur les
-
 instruments financiers émis ou négociés, l’objet, le volume et la valeur des transactions ainsi que, le cas échéant, sur les membres du consortium.18
+
 Art. 719
 
 Interdiction de financements, de participations et de services en
@@ -380,6 +378,7 @@ Déclaration obligatoire des relations d’affaires existantes
 personnes physiques, des entreprises ou des entités visées à l’art. 8, let. a à c, sont
 tenus de les déclarer sans délai au SECO.
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur de la
+
 relation d’affaires.
 
 Section 3
@@ -602,6 +601,8 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 6 mars 2015, en vigueur depuis
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
 
+946.231.176.72
+
 No du tarif
 
 Désignation
@@ -625,8 +626,6 @@ Plomb et ouvrages en plomb
 79
 
 Zinc et ouvrages en zinc
-
-946.231.176.72
 
 80
 
@@ -1569,8 +1568,8 @@ sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contr
 l’exportation et sanctions > Sanctions / Embargos.
 Cette annexe n’est publiée ni au RO, ni au RS (2014 4059 4701, 2015 809 1015 3821,
 2016 995 3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341,
-2019 613 1085 3089). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie
-extérieure et Coopération économique > Relations économiques > Contrôles à
+2019 613 1085 3089, 2020 449). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Economie extérieure et Coopération économique > Relations économiques > Contrôles à
 l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
 Cette annexe n’est publiée ni au RO, ni au RS (RO 2014 4059). Le texte de l’annexe peut
