@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/173821/fr"
+version: "2020-02-12"
+source: "https://www.lexfind.ch/tolv/182759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -391,12 +391,12 @@ le membre du personnel remplit une
 obligation d’entretien, et qui fait
 ménage commun avec lui
 
-3 semaines par année moyennant certificat médical dès le 1 er jour (sauf pour les enfants jusqu’à 6 ans)
+3 semaines par année moyennant certificat médical dès le 1 er jour (sauf pour les enfants jusqu’à 10 ans)
 
 ou lorsque ces personnes ne font pas ménage
 commun avec l’intéressé
 
-2 semaines par année, avec retenue d’un quart du traitement (50)
+2 semaines par année, avec retenue d’un quart du traitement (52)
 
 l) déménagement (une seule fois par an)
 
@@ -451,11 +451,14 @@ des situations particulières justifiées.
 3 La demande de congé doit être présentée 3 mois à l'avance, par la voie hiérarchique, sauf circonstance particulière justifiée.
 4 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
 manière que pour les personnes en activité.
-Art. 32 Congés syndicaux
+Art. 32 Congés syndicaux et décharge syndicale (52)
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du corps enseignant mandatés par les associations
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par les associations professionnelles.
-2 Les membres du corps enseignant qui entendent bénéficier de ces congés doivent adresser leur demande à la direction de leur école au moins 10 jours à l’avance, sauf cas
-d’urgence.
+2 Les membres du corps enseignant qui entendent bénéficier de ces congés doivent transmettre leur demande, par voie de service, au moins 14 jours à l’avance, sauf cas
+d’urgence. (52)
+3 En outre, une décharge syndicale de 16 heures par tranche de 100 équivalents temps plein est accordée aux délégués syndicaux désignés par leurs organisations représentatives du
+personnel. Au besoin, les bénéficiaires de cette décharge sont désignés chaque année. Ils bénéficient de temps libérés sans préavis, hormis une information donnée à leur hiérarchie
+en principe 24 heures à l’avance.(52)
 Art. 33 Congés extraordinaires
 1 La conseillère ou le conseiller d’Etat chargé du département peut, à titre exceptionnel, accorder aux membres du corps enseignant un congé extraordinaire, sans traitement,
 n’excédant pas 2 semaines, aux conditions fixées par voie de directive.(40)
@@ -481,7 +484,6 @@ rentrée scolaire et le 31 décembre de l'année concernée.(32)
 
 Chapitre VI Remise des pièces
 Art. 34 Remise des pièces
-
 1 Le membre du personnel enseignant faisant l’objet d’une rétribution mensuelle reçoit, au moment de son engagement, un exemplaire de toute loi et tout règlement fixant le statut et la
 rémunération du personnel enseignant ainsi que les prestations sociales.
 2 Chaque membre du personnel enseignant reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche.
@@ -556,10 +558,10 @@ b) est au bénéfice des niveaux de langues requis pour l'enseignement primaire;
 c) a suivi avec succès une formation pédagogique complémentaire en emploi en vue d'exercer une activité de maîtresse ou maître dans l'enseignement primaire ou spécialisé;
 d) satisfait aux conditions prévues par l’alinéa 1, lettres b et c. (48)
 Art. 46(37) Procédure
+
 1 En principe, la nomination intervient après 2 années passées au service du département. Dans l'enseignement secondaire, elle intervient de surcroît une année scolaire après
 l'obtention du titre professionnel requis, acquis en emploi.
 2 La conseillère ou le conseiller d'Etat chargé du département adresse, s’il y a lieu, une lettre de nomination à l'intéressée ou l’intéressé. (43)
-
 Art. 47(11) Lettre de nomination
 1 La lettre de nomination mentionne notamment : (43)
 a) la fonction occupée par le fonctionnaire;
@@ -636,11 +638,11 @@ prescription est suspendue, le cas échéant, pendant la durée de l'enquête ad
 Art. 56(7) Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
+
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
-
 3° la réduction du traitement à l'intérieur de la classe de fonction;
 c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé :
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
@@ -727,7 +729,6 @@ l’occuper.(42)
 
 Chapitre VII Voies de recours
 Art. 65(16) Recours
-
 1 Dans les cas prévus par les articles 139, 140, 141, 142, alinéa 1, lettres b et c, et 144, alinéa 1, de la loi sur l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa 1,
 lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir auprès de la chambre administrative
 de la Cour de justice.(48)
@@ -811,7 +812,6 @@ Les faits sont établis conformément à la loi sur la procédure administrative
 
 Chapitre IV Fin des rapports de service
 Art. 76(43) Principe
-
 Les rapports de service d'une chargée ou d'un chargé d'enseignement ne peuvent prendre fin que dans les cas suivants :
 a) résiliation des rapports de service (art. 78);
 b) invalidité (art. 79);
@@ -890,10 +890,10 @@ Art. 85(20) Autorité d'engagement
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction générale de l’enseignement secondaire II, selon les
 directives du département. Celles-ci précisent en particulier les conditions d'engagement (titres et taux d'activité) de la maîtresse ou du maître en formation.(43)
 2 L'engagement n'est possible que pour suppléer à un manque de candidats détenteurs d'une certification reconnue complète.
+
 Art. 85A(20) Inscription avant engagement
 Lorsqu'une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
-
 prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la fonction.
 Art. 86 Nature de l'engagement
 Le contrat d'engagement est un contrat de droit public. Les maîtresses et maîtres en formation ont les mêmes droits et les mêmes devoirs que les fonctionnaires.
@@ -972,10 +972,10 @@ Art. 96 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une maîtresse ou un maître en formation n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
 2 Il ne peut être mis fin aux rapports de service que s'il s'est avéré impossible de reclasser la maîtresse ou le maître en formation dans une autre fonction.
+
 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par le département, la caisse de prévoyance et la maîtresse ou le maître en
 formation, doit être constatée par le médecin-conseil de l'Etat, à la suite d'un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou
 les médecins traitants de l'intéressé.
-
 Art. 96A(48) Démission
 La maîtresse ou le maître en formation peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois durant la première année de service, de 3 mois à
 l'avance pour la fin d'un mois ultérieurement.
@@ -1051,7 +1051,6 @@ enseignant.
 
 Chapitre III(20) Responsabilité disciplinaire et sanctions
 Art. 108 (20) Responsabilité disciplinaire pour faute
-
 1 Les maîtresses ou maîtres stagiaires en responsabilité qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une
 sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la maîtresse ou le maître stagiaire en responsabilité et sur les poursuites pénales dont elle ou il
@@ -1125,11 +1124,11 @@ Chapitre II Traitement, absence pour cause de maladie ou d’accident
 Art. 118 (20) Principe
 Le traitement est fixé par la loi sur le traitement.
 Art. 119 (20) Absence pour cause de maladie ou d’accident
+
 1 Pendant la première année de service à l'Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
-
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
@@ -1204,9 +1203,9 @@ Art. 129 (43) Autorité d'engagement
 L’engagement d’une suppléante ou d'un suppléant est du ressort de la direction générale concernée, selon les directives du département. Celles-ci précisent en particulier les
 conditions d’engagement (titres et taux d’activité) de la suppléante ou du suppléant.
 Art. 130 (20) Nature de l'engagement
+
 Le contrat d’engagement est un contrat de droit public. Les suppléantes et les suppléants ont les mêmes droits et les mêmes devoirs que les fonctionnaires.
 Art. 131 (37)
-
 Art. 132 (20) Contrat
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l'intéressée ou l'intéressé par l’autorité d’engagement.
 2 La lettre d’engagement mentionne notamment :
@@ -1284,6 +1283,7 @@ de recourir auprès de la chambre administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
+
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
@@ -1358,7 +1358,6 @@ Art. 157 (20) Fin des rapports de service
 
 Chapitre IV(20) Voie judiciaire
 Art. 158 (20) Juridiction compétente
-
 Les litiges éventuels pouvant naître entre une remplaçante ou un remplaçant et le département sont de la compétence des Tribunaux des prud’hommes.
 
 Chapitre V(20) Vacataires dans un centre de formation professionnelle
@@ -1585,3 +1584,5 @@ a. : 1A/f, 1A/g ( d. : 1A/h >> 1A/f), 40B, 125/2 ( d. : 125/3 >> 125/2)
 n.t. : 27/2
 51. n.t. : rectification selon 7C/1, B 2 05 (1B/1)
 04.09.2018 04.09.2018
+52. n. : 32/3; n.t. : 29/1k, 32 (note), 32/2
+05.02.2020 12.02.2020
