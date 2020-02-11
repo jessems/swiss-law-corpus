@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/169620/fr"
+version: "2020-02-12"
+source: "https://www.lexfind.ch/tolv/182758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -310,8 +310,7 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5
-jours (9)
+5 jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -319,71 +318,55 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10
-jours (17)
+10 jours (17)
 
-d) accueil avec hébergement de manière permanente d'un enfant de moins de 8 ans révolus, pour autant que ce dernier ne s'absente pas plus de 10 jours par mois
-
-10
-jours (33)
-
+d) accueil avec hébergement de manière permanente d'un enfant de moins de 8 ans révolus, pour autant que ce dernier ne s'absente pas plus de 10 jours 10 jours (33)
+par mois
 e) dècès du conjoint ou partenaire enregistré
 
-5
-jours (33)
+5 jours (33)
 
 f) décès d’un ascendant ou d’un descendant au 1 er degré
 
-5
+5 jours (33)
 
 g) décès d’un ascendant ou descendant au 2 e degré
 
-3
+3 jours (33)
 
 h) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2
+2 jours (33)
 
 i) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
-1
+1 jour (33)
 
 j) décès d’un frère ou d’une sœur
 
-2
-
-jours (33)
-jours (33)
-
-jours (33)
-jour (33)
-jours (33)
+2 jours (33)
 
 k) décès d’un beau-frère ou d’une belle-sœur
 
-2
-jours (33)
+2 jours (33)
 
 l) décès d’un oncle, d’une tante, d’un neveu, d’une nièce
 
-1
-jour (33)
+1 jour (33)
 
 m) décès d’une bru ou d’un gendre
 
-2
-jours (33)
+2 jours (33)
 
 n) déménagement (une seule fois par an)
 
-2
-jours (33)
+2 jours (33)
 
-o) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
-d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
+o) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
+obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
+10 ans)(36)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (33)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
-
 Art. 34 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu’elle exerce une activité régulière faisant l’objet d’une rétribution
 mensuelle.
@@ -394,6 +377,7 @@ b) au-delà du 6 e mois, à 20 semaines. (4)
 3 Le jour de l’accouchement est compté dans la période de congé maternité.
 4 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le 1 er
 jour d’absence.
+
 5 L’adoption est traitée par analogie avec la maternité pour autant qu’il s’agisse de l’adoption d’enfants qui ne soient pas âgés de plus de 10 ans.
 Art. 34A(27) Congé parental
 1 Un congé parental sans traitement, de 2 ans au maximum, par enfant, non fractionnable, peut être accordé à la mère après le congé maternité ou au père après le congé paternité. Il
@@ -404,11 +388,14 @@ se termine au plus tard la veille de l'entrée en scolarité de l'enfant.
 manière que pour les personnes en activité.
 Art. 34B(17) Congé paternité supplémentaire
 Les membres du personnel ont droit à un congé paternité de 10 jours, supplémentaire à celui prévu à l’article 33, alinéa 1, lettre c, mais sans traitement.
-Art. 35 Congés syndicaux
+Art. 35 Congés syndicaux et décharge syndicale (36)
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du personnel mandatés par les organisations syndicales et
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par ces organisations.
-2 Les membres du personnel qui entendent bénéficier de ces congés doivent transmettre leur demande, par voie de service, au secrétaire général de leur département au moins un
-mois à l’avance, sauf cas d’urgence.
+2 Les membres du personnel qui entendent bénéficier de ces congés doivent transmettre leur demande, par voie de service, au moins 14 jours à l’avance, sauf cas d’urgence. Pour le
+personnel pénitentiaire, le délai d'annonce est d'au moins 30 jours.(36)
+3 En outre, une décharge syndicale de 16 heures par tranche de 100 équivalents temps plein est accordée aux délégués syndicaux désignés par leurs organisations représentatives du
+personnel. Au besoin, les bénéficiaires de cette décharge sont désignés chaque année. Ils bénéficient de temps libérés sans préavis, hormis une information donnée à leur hiérarchie
+en principe 24 heures à l’avance.(36)
 Art. 36(15) Congés extraordinaires
 Un congé extraordinaire, sans traitement, n'excédant pas 3 mois peut être accordé.
 Art. 37 Congés sans salaire d’un an
@@ -539,13 +526,13 @@ personnes qui auront connaissance de ces résultats.
 personne concernée. Une éventuelle conservation ne saurait excéder 1 an pour un candidat non retenu.
 
 Chapitre IV Traitement
-
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
 Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
+
 3 Lorsqu’une absence a dépassé 45 jours ininterrompus pour des raisons médicales, la hiérarchie signale le cas au médecin-conseil de l’Etat. Ce dernier peut prendre contact avec le
 médecin traitant du membre du personnel et décide de toute mesure pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil de l’Etat établit une
 attestation d’aptitude, d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation. (25)
@@ -620,12 +607,12 @@ Chapitre III Assurances
 Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
-
 Chapitre I Dispositions générales
 Art. 66 Dispositions générales
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
 professionnelle, du 15 juin 2007. (12)
 2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
+
 3 Les dispositions du titre dixième du code des obligations sont applicables à titre supplétif.
 
 Chapitre II Conditions
@@ -695,12 +682,12 @@ Art. 81(7)
 Chapitre V Fin des rapports de service
 Art. 82 Résiliation des rapports de service
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
-
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
 
 Titre XI Dispositions particulières aux agents spécialisés
 Chapitre I Conditions
+
 Art. 83 Conditions
 Peut être engagée comme agent spécialisé toute personne, définie à l’article 8 de la loi, capable d’exercer ses droits civils.
 Art. 84 Durée
@@ -875,6 +862,10 @@ vigueur
 30.05.2019
 24.07.2019
 
+05.02.2020
+
+12.02.2020
+
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
 Modifications :
@@ -924,3 +915,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 35. n. : 7A, 7B, 8A, 8B, 8C, 8D;
 n.t. : 7, 8, 94;
 a. : 27/4 (d. : 27/5-6 >> 27/4-5)
+36. n. : 35/3; n.t. : 33/1o 1°, 35 (note), 35/2
