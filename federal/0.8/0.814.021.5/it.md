@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2019-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20191212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20191212-it-pdf-a.pdf"
+version: "2020-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Adottato dalla 28a riunione delle Parti a Kigali il 15 ottobre 2016
 Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 12 dicembre 2019)
+(Stato 12 febbraio 2020)
 
 Traduzione
 Art. 1
@@ -844,13 +844,13 @@ Gabon
 Germania
 Ghana
 Giappone
+Giordania
 Grecia
 Grenada
 Guinea-Bissau
 Honduras
 Irlanda
 Isole Marshall
-Kiribati
 5
 
 12
@@ -891,13 +891,13 @@ Ratifica
 14 novembre
 2 agosto
 18 dicembre
+16 ottobre
 5 ottobre
 29 maggio
 22 ottobre
 28 gennaio
 12 marzo
 15 maggio
-26 ottobre
 
 Entrata in vigore
 
@@ -935,13 +935,13 @@ Entrata in vigore
 2017
 2019
 2018
+2019
 2018
 2018
 2018
 2019
 2018
 2017
-2018
 
 18 aprile
 23 aprile
@@ -977,15 +977,15 @@ Entrata in vigore
 1° gennaio
 31 ottobre
 1° gennaio
+14 gennaio
 1° gennaio
 1° gennaio
 1° gennaio
 28 aprile
 1° gennaio
 1° gennaio
-1° gennaio
 
-RU 2018 5421, 2019 601 2255 2663 e 2020 251.
+RU 2018 5421, 2019 601 2255 2663 e 2020 251 563.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1023,7 +1023,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2019
 2019
 2019
-2019
+2020
 2019
 2019
 2019
@@ -1036,9 +1036,11 @@ Emendamento al Prot. di Montreal
 
 Stati partecipanti
 
+Kiribati
 Laos
 Lesotho
 Lettonia
+Libano
 Lituania
 Lussemburgo
 Malawi
@@ -1048,12 +1050,13 @@ Maurizio
 Messico
 Micronesia
 Montenegro
+Mozambico
 Namibia
 Niger
 Nigeria
 Niue
 Norvegia
-Nuova Zelanda
+Nuova Zelanda b
 Paesi Bassi
 Palau
 Panama
@@ -1062,6 +1065,7 @@ Perù
 Polonia
 Portogallo
 Regno Unito
+Gibilterra
 Ruanda
 Samoa
 São Tomé e Príncipe
@@ -1077,10 +1081,6 @@ Togo
 Tonga
 Trinidad e Tobago
 Tuvalu
-Uganda
-Ungheria
-Unione europea*
-Uruguay
 
 0.814.021.5
 
@@ -1088,11 +1088,15 @@ Ratifica
 
 Entrata in vigore
 
+26 ottobre
+2018
 16 novembre 2017
 7 ottobre
 2019
 17 agosto
 2018
+5 febbraio
+2020
 24 luglio
 2018
 16 novembre 2017
@@ -1107,6 +1111,8 @@ Entrata in vigore
 2017
 23 aprile
 2019
+16 gennaio
+2020
 16 maggio
 2019
 29 agosto
@@ -1130,6 +1136,8 @@ Entrata in vigore
 17 luglio
 2018
 14 novembre 2017
+18 ottobre
+2019
 23 maggio
 2017
 23 marzo
@@ -1152,15 +1160,12 @@ Entrata in vigore
 17 settembre 2018
 17 novembre 2017
 21 settembre 2017
-21 giugno
-2018
-14 settembre 2018
-27 settembre 2018
-12 settembre 2018
 
+1° gennaio
 1° gennaio
 5 gennaio
 1° gennaio
+5 maggio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1170,6 +1175,7 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 22 luglio
+15 aprile
 14 agosto
 1° gennaio
 1° gennaio
@@ -1184,6 +1190,7 @@ Entrata in vigore
 7 aprile
 1° gennaio
 1° gennaio
+18 ottobre
 1° gennaio
 1° gennaio
 2 gennaio
@@ -1199,30 +1206,12 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
 
 2019
-2020
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
 2019
 2020
 2019
+2020
 2019
 2019
 2019
@@ -1237,6 +1226,20 @@ Entrata in vigore
 2019
 2019
 2019
+2019
+2020
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2020
 2019
 2019
 2019
@@ -1255,6 +1258,10 @@ Entrata in vigore
 
 Stati partecipanti
 
+Uganda
+Ungheria
+Unione europea*
+Uruguay
 Vanuatu
 Vietnam
 
@@ -1262,17 +1269,33 @@ Protezione dell’equilibrio ecologico
 
 Ratifica
 
+21 giugno
+14 settembre
+27 settembre
+12 settembre
 20 aprile
 27 settembre
 
 Entrata in vigore
 
 2018
+2018
+2018
+2018
+2018
 2019
 
 1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
 26 dicembre
 
+2019
+2019
+2019
+2019
 2019
 2019
 
@@ -1282,6 +1305,7 @@ essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
 Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
 Sezione Trattati internazionali, 3003 Berna.
-a L’ Emendamento al Prot. di Montreal non si applica alla Groenlandia.
+a L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.
+b L’Emendamento al Protocollo di Montreal non si applica a Tokelau.
 
 14
