@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2019-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20191212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20191212-fr-pdf-a.pdf"
+version: "2020-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Adopté à la 28ème Réunion des Parties à Kigali le 15 octobre 2016
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 Entré en vigueur pour la Suisse le 1er janvier 2019
 
-(Etat le 12 décembre 2019)
+(Etat le 12 février 2020)
 
 Texte original
 Art. 1
@@ -807,7 +807,7 @@ réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obli
 
 Protection de l’équilibre écologique
 
-Champ d’application le 12 décembre 20195
+Champ d’application le 12 février 20205
 États parties
 
 Ratification
@@ -1023,7 +1023,7 @@ Entrée en vigueur
 2019
 2019
 
-RO 2018 5421, 2019 601 2255 2663, 2020 251.
+RO 2018 5421, 2019 601 2255 2663, 2020 251 563.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1036,10 +1036,12 @@ Am. au Prot. de Montréal
 
 Ratification
 
+Jordanie
 Kiribati
 Laos
 Lesotho
 Lettonie
+Liban
 Lituanie
 Luxembourg
 Malawi
@@ -1049,12 +1051,13 @@ Maurice
 Mexique
 Micronésie
 Monténégro
+Mozambique
 Namibie
 Niger
 Nigéria
 Nioué
 Norvège
-Nouvelle-Zélande
+Nouvelle-Zélande b
 Ouganda
 Palaos
 Panama
@@ -1065,6 +1068,7 @@ Pologne
 Portugal
 République tchèque
 Royaume-Uni
+Gibraltar
 Rwanda
 Samoa
 Sao Tomé-et-Principe
@@ -1077,15 +1081,13 @@ Suisse
 Suède
 Tchad
 Togo
-Tonga
-Trinité-et-Tobago
-Tuvalu
-Union européenne*
 
+16 octobre
 26 octobre
 16 novembre
 7 octobre
 17 août
+5 février
 24 juillet
 16 novembre
 21 novembre
@@ -1095,6 +1097,7 @@ Union européenne*
 25 septembre
 12 mai
 23 avril
+16 janvier
 16 mai
 29 août
 20 décembre
@@ -1111,6 +1114,7 @@ Union européenne*
 17 juillet
 27 septembre
 14 novembre
+18 octobre
 23 mai
 23 mars
 4 octobre
@@ -1123,63 +1127,61 @@ Union européenne*
 17 novembre
 26 mars
 8 mars
-17 septembre
-17 novembre
-21 septembre
-27 septembre
 
 Entrée en vigueur
 
-2018
-2017
-2019
-2018
-2018
-2017
-2017
-2017
-2017
 2019
 2018
 2017
 2019
-2019
 2018
-2018
-2018
-2017
-2019
-2018
-2017
-2018
-2018
-2018
-2019
-2019
-2018
+2020
 2018
 2017
 2017
-2018
-2019
-2018
-2019
 2017
+2017
+2019
+2018
+2017
+2019
+2020
+2019
 2018
 2018
 2018
 2017
 2019
 2018
+2017
+2018
+2018
+2018
+2019
+2019
+2018
 2018
 2017
+2019
 2017
+2018
+2019
+2018
+2019
+2017
+2018
+2018
+2018
+2017
+2019
 2018
 
+14 janvier
 1er janvier
 1er janvier
 5 janvier
 1er janvier
+5 mai
 1er janvier
 1er janvier
 1er janvier
@@ -1189,6 +1191,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 22 juillet
+15 avril
 14 août
 1er janvier
 1er janvier
@@ -1205,6 +1208,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+18 octobre
 1er janvier
 1er janvier
 2 janvier
@@ -1217,11 +1221,26 @@ Entrée en vigueur
 1er janvier
 24 juin
 1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
 
+2020
+2019
+2019
+2020
+2019
+2020
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2020
+2019
+2019
+2019
 2019
 2019
 2020
@@ -1238,26 +1257,7 @@ Entrée en vigueur
 2019
 2019
 2019
-2019
-2019
 2020
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2020
-2019
-2019
-2019
-2019
 2019
 2019
 2019
@@ -1277,21 +1277,44 @@ Protection de l’équilibre écologique
 
 Ratification
 
-Entrée en vigueur
-
+Tonga
+Trinité-et-Tobago
+Tuvalu
+Union européenne*
 Uruguay
 Vanuatu
 Vietnam
 
-12 septembre 2018
+17 septembre
+17 novembre
+21 septembre
+27 septembre
+12 septembre
 20 avril
-2018
-27 septembre 2019
+27 septembre
 
+Entrée en vigueur
+
+2018
+2017
+2017
+2018
+2018
+2018
+2019
+
+1er janvier
+1er janvier
+1er janvier
+1er janvier
 1er janvier
 1er janvier
 26 décembre
 
+2019
+2019
+2019
+2019
 2019
 2019
 2019
@@ -1303,5 +1326,6 @@ peuvent être consultés à l’adresse du site Internet des Nations Unies: http
 de la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 a L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.
+b L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou.
 
 14

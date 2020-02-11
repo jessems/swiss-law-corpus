@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2019-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20191212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20191212-de-pdf-a.pdf"
+version: "2020-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 12. Dezember 2019)
+(Stand am 12. Februar 2020)
 
 Übersetzung
 Art. 1
@@ -773,7 +773,7 @@ entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 12. Dezember 20195
+Geltungsbereich am 12. Februar 20205
 Vertragsstaaten
 
 Ratifikation
@@ -811,6 +811,7 @@ Guinea-Bissau
 Honduras
 Irland
 Japan
+Jordanien
 Kanada
 Kiribati
 Komoren
@@ -819,8 +820,6 @@ Kroatien
 Kuba
 Laos
 Lesotho
-Lettland
-Litauen
 
 18. Januar
 2019
@@ -874,6 +873,8 @@ Litauen
 12. März
 2018
 18. Dezember 2018
+16. Oktober
+2019
 3. November 2017
 26. Oktober
 2018
@@ -885,10 +886,6 @@ Litauen
 16. November 2017
 7. Oktober
 2019
-17. August
-2018
-24. Juli
-2018
 
 18. April
 2019
@@ -950,6 +947,8 @@ Litauen
 2019
 1. Januar
 2019
+14. Januar
+2020
 1. Januar
 2019
 1. Januar
@@ -965,16 +964,14 @@ Litauen
 2019
 5. Januar
 2020
-1. Januar
-2019
-1. Januar
-2019
 
 5
 
 12
 
-AS 2018 5421, 2019 601 2255 2663, 2020 254. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2018 5421, 2019 601 2255 2663, 2020 251 563.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.814.021.5
 
@@ -987,6 +984,9 @@ Ratifikation
 
 Inkrafttreten
 
+Lettland
+Libanon
+Litauen
 Luxemburg
 Malawi
 Malediven
@@ -996,8 +996,9 @@ Mauritius
 Mexiko
 Mikronesien
 Montenegro
+Mosambik
 Namibia
-Neuseeland
+Neuseeland b
 Niederlande
 Niger
 Nigeria
@@ -1028,11 +1029,13 @@ Tschad
 Tschechische Republik
 Tuvalu
 Uganda
-Ungarn
-Uruguay
-Vanuatu
-Vereinigtes Königreich
 
+17. August
+2018
+5. Februar
+2020
+24. Juli
+2018
 16. November 2017
 21. November 2017
 13. November 2017
@@ -1047,6 +1050,8 @@ Vereinigtes Königreich
 2017
 23. April
 2019
+16. Januar
+2020
 16. Mai
 2019
 3. Oktober
@@ -1097,12 +1102,13 @@ Vereinigtes Königreich
 21. September 2017
 21. Juni
 2018
-14. September 2018
-12. September 2018
-20. April
-2018
-14. November 2017
 
+1. Januar
+2019
+5. Mai
+2020
+1. Januar
+2019
 1. Januar
 2019
 1. Januar
@@ -1120,6 +1126,8 @@ Vereinigtes Königreich
 2019
 22. Juli
 2019
+15. April
+2020
 14. August
 2019
 1. Januar
@@ -1182,14 +1190,6 @@ Vereinigtes Königreich
 2019
 1. Januar
 2019
-1. Januar
-2019
-1. Januar
-2019
-1. Januar
-2019
-1. Januar
-2019
 13
 
 0.814.021.5
@@ -1202,13 +1202,35 @@ Ratifikation
 
 Inkrafttreten
 
+Ungarn
+Uruguay
+Vanuatu
+Vereinigtes Königreich
+Gibraltar
 Vietnam
 Zypern
 
+14. September 2018
+12. September 2018
+20. April
+2018
+14. November 2017
+18. Oktober
+2019
 27. September 2019
 22. Juli
 2019
 
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
+18. Oktober
+2019
 26. Dezember 2019
 20. Oktober
 2019
@@ -1217,5 +1239,6 @@ Zypern
 Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
 3003 Bern bezogen werden.
 a Die Änderung des Montrealer Protokolls gilt nicht für Grönland.
+b Die Änderung des Montrealer Protokolls gilt nicht für Tokelau.
 
 14
