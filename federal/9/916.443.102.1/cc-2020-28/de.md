@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200206-de-pdf-a.pdf"
+version: "2020-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 6. Februar 2020)
+vom 16. Januar 2020 (Stand am 13. Februar 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -118,12 +118,13 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission vom 20.
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission
 (EU) 2020/47
-Januar 2020 betreffend Massnahmen zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps H5N8 in bestimmten
-Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2020/134, ABl. L 27 vom
-31.1.2020, S. 27.
+vom 20. Januar 2020 betreffend Massnahmen zum Schutz
+vor der hochpathogenen Aviären Influenza des Subtyps H5N8
+in bestimmten Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2020/175,
+ABl. L 35 vom 7.2.2020, S. 23.
 
 Der Durchführungsbeschluss (EU) 2020/47 listet im Anhang die Schutzzonen und
 Überwachungszonen folgendermassen auf:
@@ -149,8 +150,8 @@ Ungarn
 6
 
 Fassung gemäss Ziff. I der V des BLV vom 29. Jan. 2020 (AS 2020 357). Bereinigt
-gemäss Ziff. I der V des BLV vom 4. Febr. 2020, in Kraft seit 6. Febr. 2020 (AS 2020
-401).
+gemäss Ziff. I der V des BLV vom 11. Febr. 2020, in Kraft seit 13. Febr. 2020
+(AS 2020 451).
 
 3
 
