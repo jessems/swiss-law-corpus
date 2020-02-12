@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/180378/fr"
+version: "2020-02-13"
+source: "https://www.lexfind.ch/tolv/182811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 19 mars 2015
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur l’alcool, du 21 juin 1932;
-vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 9 octobre 1992,
+vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014, (5)
 décrète ce qui suit :
 
 Titre I Dispositions générales
@@ -650,10 +650,12 @@ Entrée en vigueur
 01.03.2018
 03.09.2019
 12.09.2019
+13.09.2019
 
 19.05.2018
 03.09.2019
 01.01.2020
+13.02.2020
 
 Modifications :
 1. n. : titre IVA, 59A, 59B, 59C, 59D;
@@ -661,3 +663,4 @@ n.t. : 14
 2. n.t. : 2/1b
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1)
 4. n.t. : 2/1b
+5. n.t. : 2°cons.
