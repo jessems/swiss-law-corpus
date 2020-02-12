@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200206-fr-pdf-a.pdf"
+version: "2020-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 6 février 2020)
+du 16 janvier 2020 (Etat le 13 février 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -127,10 +127,10 @@ Décision d’exécution
 
 Décision d’exécution (UE) 2020/47 de la Commission du 20 janvier
 2020 concernant des mesures de protection motivées par la détection
-de l’influenza aviaire hautement pathogène de sous-type H5N8 dans
-certains États membres, JO L 16 du 21.1.2020, p. 31; modifiée en
-dernier lieu par la décision d’exécution (UE) 2020/134, JO L 27 du
-31.1.2020, p. 27.
+de l’influenza aviaire hautement pathogène de sous-type H5N8
+dans certains États membres, JO L 16 du 21.1.2020, p. 31; modifiée
+en dernier lieu par la décision d’exécution (UE) 2020/175, JO L 35
+du 7.2.2020, p. 23
 
 Dans son annexe, la décision d’exécution (UE) 2020/47 énumère les zones de protection et les zones de surveillance comme suit:
 Partie A
@@ -156,8 +156,8 @@ Tchéquie
 7
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 29 janv. 2020 (RO 2020 357). Mise à
-jour par le ch. I de l’O de l’OSAV du 4 fév. 2020, en vigueur depuis le 6 fév. 2020
-(RO 2020 401).
+jour par le ch. I de l’O de l’OSAV du 11 fév. 2020, en vigueur depuis le 13 fév. 2020
+(RO 2020 451).
 
 3
 
