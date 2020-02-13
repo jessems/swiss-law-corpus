@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.21"
 title: "Verordnung über die amtlichen Grundstückschätzungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/7423/de"
+version: "2020-02-14"
+source: "https://www.lexfind.ch/tolv/182754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2051"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die amtlichen Grundstückschätzungen
 (GSV)
-vom 26. Mai 2010 (Stand 1. Januar 2011)
+vom 26. Mai 2010 (Stand 14. Februar 2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 152 des Steuergesetzes vom 21. Mai 2000 1) und Art. 235a
@@ -82,7 +82,7 @@ und landwirtschaftlichen Grundstücken unterschieden.
 2
 
 Landwirtschaftliche Grundstücke sind solche, die in den Geltungsbereich
-des Bundesgesetzes über das bäuerliche Bodenrecht1) fallen.
+des Bundesgesetzes über das bäuerliche Bodenrecht2) fallen.
 3
 
 Landwirtschaftliche Grundstücke oder Teile davon, werden zum Verkehrswert geschätzt, wenn sie einem Gewerbe mit nichtlandwirtschaftlichem Charakter dienen.
@@ -124,7 +124,7 @@ Eine Neuschätzung für ein einzelnes Grundstück ist vorzunehmen:
 
 a)
 b)
-1)
+2)
 
 2
 
@@ -151,7 +151,7 @@ Der Regierungsrat kann aus besonderen Gründen eine Neuschätzung aller
 oder bestimmter Grundstücke anordnen. Besondere Gründe können beispielsweise die Schätzung von Gebäuden in Gefahrenzonen sowie Zonenplanänderungen oder markt- und volkswirtschaftliche Veränderungen sein.
 4
 
-Vorbehalten bleiben die Bestimmungen über die Anpassung oder die Bereinigung von Schätzungen nach Art. 21.
+Vorbehalten bleiben die Bestimmungen über die Anpassung oder die Bereinigung von Schätzungen nach Art. 22. *
 Art. 7
 
 Neuschätzung auf Antrag
@@ -164,24 +164,21 @@ Grundbuchamt eine Neuschätzung auf eigene Kosten beantragen.
 
 Die Gebühr bemisst sich nach Art. 20 des Gesetzes über die Verwaltungsrechtspflege2). Sie wird vom Grundbuchamt in Rechnung gestellt.
 
+1)
+2)
+
+BGBB (SR 211.412.11)
+VRPG (bGS 143.1)
+
+3
+
+621.21
+
+Ausserrhodische Gesetzessammlung
+
 II. Schätzwerte
 Art. 8
 1
-
-2)
-3)
-
-der Verkehrswert;
-der Realwert;
-der Ertragswert;
-der Mietwert.
-
-Bei landwirtschaftlichen Grundstücken werden ermittelt:
-
-a)
-b)
-
-1)
 
 Ermittlung der Schätzwerte
 
@@ -195,19 +192,22 @@ d)
 
 (2.)
 
-die Werte nach dem Bundesgesetz über das bäuerliche Bodenrecht3);
-die Belastungsgrenze.
+der Verkehrswert;
+der Realwert;
+der Ertragswert;
+der Mietwert.
 
-BGBB (SR 211.412.11)
-VRPG (bGS 143.1)
-BGBB (SR 211.412.11)
+Bei landwirtschaftlichen Grundstücken werden ermittelt:
 
-3
+a)
+b)
+c) *
 
-621.21
+die Werte nach dem Bundesgesetz über das bäuerliche Bodenrecht1);
+die Belastungsgrenze;
+der Mietwert für nichtlandwirtschaftliche Anlagen und Gebäude.
+
 Art. 9
-
-Ausserrhodische Gesetzessammlung
 
 Verkehrswert
 
@@ -219,7 +219,7 @@ rechtlichen Gegebenheiten, Nutzungsmöglichkeiten, tatsächlichen Eigenschaften,
 2
 
 Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert
-bestimmt. Wegleitend ist das Schätzerhandbuch der Schweizerischen Vereinigung Kantonaler Grundstückschätzer (SVKG).
+bestimmt. Wegleitend ist das Schätzerhandbuch der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten (SVKG). *
 Art. 10
 
 Realwert
@@ -233,6 +233,17 @@ für Umgebungsarbeiten sowie den Baunebenkosten.
 
 Ein Flächenanteil, der das übliche Mass eines zonenkonformen Landbedarfes für die baulichen Anlagen übersteigt und ohne Beeinträchtigung des
 Grundstückwertes abgetrennt und überbaut werden kann, ist nicht in die Realwertberechnung einzubeziehen. Er ist gesondert zu bewerten.
+
+1)
+
+4
+
+BGBB (SR 211.412.11)
+
+Ausserrhodische Gesetzessammlung
+
+621.21
+
 3
 
 Der Zeitwert baulicher Anlagen entspricht dem Neubauwert abzüglich eines
@@ -249,21 +260,15 @@ Bei der Berechnung sind eine angemessene Verzinsung des investierten
 Kapitals sowie die Unterhalts- und Betriebskosten für das Grundstück zu berücksichtigen.
 2
 
-Der Basiszinssatz für die Kapitalisierung wird von der Staatssteuerkommission aufgrund des Referenz-Zinssatzes des Bundes festgelegt. Er wird jährlich im vierten Quartal überprüft und bei Abweichungen um 0,5 Prozent auf
-das folgende Jahr angepasst.
+Der Basiszinssatz für die Kapitalisierung wird vom Regierungsrat aufgrund
+des Referenz-Zinssatzes des Bundes festgelegt. Er wird jährlich im vierten
+Quartal überprüft und bei Abweichungen um 0,5 Prozent auf das folgende
+Jahr angepasst. *
 3
 
 Die Grundstückschätzungsbehörde bestimmt die weiteren Elemente des
-Kapitalisierungssatzes, insbesondere die Gewichtung von Bauart, Zustand
-und Alter eines Gebäudes.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
+Kapitalisierungssatzes. *
 Art. 12
-
-621.21
 
 Ertragswert landwirtschaftlicher Grundstücke
 
@@ -286,6 +291,12 @@ Der Mietwert entspricht einer Marktmiete, welche als Miet- oder Pachtertrag erzi
 
 Für die Berechnung sind insbesondere das ortsübliche Mietzinsniveau sowie die wertbildenden Faktoren wie Lage, Bauzone, Gebäudegrösse, Beschaffenheit, Ausbaustandard und Umschwung der Liegenschaft sowie die
 darauf einwirkenden Immissionen zu berücksichtigen.
+
+5
+
+621.21
+
+Ausserrhodische Gesetzessammlung
 
 III. Organisation
 Art. 14
@@ -318,17 +329,6 @@ Der Regierungsrat bestimmt den Leiter oder die Leiterin und das Departement Fina
 
 Eine Schätzungskommission besteht in der Regel aus je einem Schätzer
 oder einer Schätzerin des Kantons und der Gemeinde. Das kantonale Mitglied leitet die Kommission.
-
-1)
-
-OrG (bGS 142.12)
-
-5
-
-621.21
-
-Ausserrhodische Gesetzessammlung
-
 4
 
 Die Schätzer und Schätzerinnen des Kantons sind sach- und baufachkundig und verfügen über eine anerkannte aufgabenbezogene Ausbildung. Die
@@ -350,6 +350,17 @@ Aufgaben der Leitung
 Der Leiter oder die Leiterin führt die Grundstückschätzungsbehörde und
 bestimmt die Schätzungskommissionen sowie deren sachliche und örtliche
 Zuständigkeit.
+
+1)
+
+6
+
+OrG (bGS 142.12)
+
+Ausserrhodische Gesetzessammlung
+
+621.21
+
 2
 
 Die Schätzung von Liegenschaften, von denen einzelne Grundstücke in einem andern Kanton liegen, legt die Leitung in Absprache mit der Schätzungsbehörde dieses Kantons fest.
@@ -370,23 +381,11 @@ Vorbereitung der Schätzung
 
 Das Grundbuchamt ermittelt den Schätzungsbedarf und liefert die erforderlichen Angaben dem zuständigen Schätzer oder der zuständigen Schätzerin
 des Kantons. Zu diesem Zweck werden die Daten aus dem elektronischen
-Grundbuch verwendet, wo es eingeführt ist. Der zu übermittelnde Datenbestand richtet sich nach Art. 3 Abs. 2 der Verordnung über die Führung des
-Grundbuchs mit elektronischer Datenverarbeitung1).
+Grundbuch verwendet, wo es eingeführt ist. Der zu übermittelnde Datenbestand richtet sich nach Art. 8 der kantonalen Grundbuchverordnung1). *
 2
 
 Der Schätzer oder die Schätzerin des Kantons plant die Schätzungstermine und lädt die Gemeindevertretung sowie den Grundeigentümer oder die
 Grundeigentümerin ein.
-
-1)
-
-6
-
-bGS 213.310
-
-Ausserrhodische Gesetzessammlung
-
-621.21
-
 3
 
 Der Grundeigentümer oder die Grundeigentümerin informiert andere am
@@ -408,7 +407,17 @@ Schätzung alleine und ortsabwesend vornehmen.
 Über die Schätzung wird ein Protokoll erstellt. Dieses enthält alle erforderlichen Angaben über die Bewertung des Grundstückes sowie die Berechnung
 der Schätzwerte und nennt die Beteiligten. Das Protokoll wird vom Schätzer
 oder der Schätzerin des Kantons unterzeichnet.
+
+1)
+
+kGBV (bGS 213.310)
+
+7
+
+621.21
 Art. 19
+
+Ausserrhodische Gesetzessammlung
 
 Mitwirkung der Grundeigentümer
 
@@ -442,13 +451,7 @@ Grundbuchamt.
 
 Das Grundbuchamt erstellt innerhalb von 14 Tagen die Verfügung und eröffnet diese zusammen mit dem Schätzungsprotokoll dem Grundeigentümer
 oder der Grundeigentümerin, der Kantonalen Steuerverwaltung sowie weiteren Parteien des Schätzungsverfahrens.
-
-7
-
-621.21
 Art. 21
-
-Ausserrhodische Gesetzessammlung
 
 Datenverwaltung
 
@@ -468,9 +471,14 @@ Die Schätzungsunterlagen können den Schätzern oder Schätzerinnen des
 Kantons, der Steuerverwaltung sowie den Grundbuchämtern elektronisch
 zur Verfügung gestellt werden.
 
+8
+
+Ausserrhodische Gesetzessammlung
+
 V. Anpassung und Bereinigung ohne Neuschätzung
 Art. 22
 
+621.21
 (5.)
 
 Voraussetzungen
@@ -495,14 +503,9 @@ Kantons und übermittelt die erforderlichen Angaben.
 Anpassungen oder Bereinigungen der Schätzwerte werden wie ordentliche
 Schätzungen protokolliert und eröffnet.
 
-8
-
-Ausserrhodische Gesetzessammlung
-
 VI. Rechtsmittel
 Art. 24
 
-621.21
 (6.)
 
 Einsprache
@@ -520,7 +523,13 @@ die Einsprache nicht eingetreten wird.
 
 Die Schätzungskommission eröffnet den Entscheid dem Grundeigentümer
 oder der Grundeigentümerin, der Kantonalen Steuerverwaltung sowie weiteren Parteien. Das Grundbuchamt erhält eine Kopie des Entscheides.
+
+9
+
+621.21
 Art. 25
+
+Ausserrhodische Gesetzessammlung
 
 Rekurs und Beschwerde
 
@@ -554,13 +563,6 @@ Verfahrenskosten
 1
 
 Im Einspracheverfahren werden keine Verfahrenskosten erhoben. Vorbehalten bleibt die mutwillige Anhebung oder Führung eines Einspracheverfahrens.
-
-9
-
-621.21
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Verfahrenskosten im Rekurs- und Beschwerdeverfahren richten sich
@@ -579,31 +581,136 @@ Laufende Rechtsmittelverfahren werden nach bisherigem Recht abgeschlossen.
 2
 
 Die Amtstätigkeit der vom Regierungsrat gewählten Schätzer oder Schätzerinnen des Kantons endet am 31. Mai 2011.
+
+1)
+
+VRPG (bGS 143.1)
+
+10
+
+Ausserrhodische Gesetzessammlung
+
 Art. 29
+
+621.21
 
 Aufhebung und Änderung bisherigen Rechts
 
 1
 
-Die Verordnung vom 3. Januar 1984 über die amtlichen Grundstückschätzungen (Steuer- und Pfandschätzungen)2) wird aufgehoben.
+Die Verordnung vom 3. Januar 1984 über die amtlichen Grundstückschätzungen (Steuer- und Pfandschätzungen)1) wird aufgehoben.
 2
 
-Die Verordnung vom 31. Mai 2005 zum Regierungs- und Verwaltungsorganisationsgesetz3) wird wie folgt geändert:4)
+Die Verordnung vom 31. Mai 2005 zum Regierungs- und Verwaltungsorganisationsgesetz2) wird wie folgt geändert:3)
 Art. 30
-1
-
-1)
 
 Inkrafttreten
 
+1
+
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-VRPG (bGS 143.1)
-bGS 621.21 (lf. Nr. 140, 427, 466, 488, 745, 930)
-3)
-Organisationsverordnung (OrV; bGS 142.121)
-4)
-Die Änderungen wurden im betreffenden Erlass eingefügt.
-2)
+1)
 
-10
+bGS 621.21 (lf. Nr. 140, 427, 466, 488, 745, 930)
+Organisationsverordnung (OrV; bGS 142.121)
+Die Änderungen wurden im betreffenden Erlass eingefügt.
+
+2)
+3)
+
+11
+
+621.21
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+
+12
+
+Inkrafttreten
+14.02.2020
+14.02.2020
+14.02.2020
+14.02.2020
+14.02.2020
+14.02.2020
+
+Element
+Art. 6 Abs. 4
+Art. 8 Abs. 2, c)
+Art. 9 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 17 Abs. 1
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+
+Ausserrhodische Gesetzessammlung
+
+621.21
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 6 Abs. 4
+Art. 8 Abs. 2, c)
+Art. 9 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 17 Abs. 1
+
+Beschluss
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+
+Inkrafttreten
+14.02.2020
+14.02.2020
+14.02.2020
+14.02.2020
+14.02.2020
+14.02.2020
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+1393 / 2020, S. 183
+
+13
