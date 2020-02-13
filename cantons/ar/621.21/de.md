@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.21"
 title: "Verordnung über die amtlichen Grundstückschätzungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.21/versions/1105/show_as_json"
+version: "2020-02-14"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.21/versions/1297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2051"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die amtlichen Grundstückschätzungen
 
 (GSV)
 
-vom 26.05.2010 (Stand 01.01.2011)
+vom 26.05.2010 (Stand 14.02.2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann aus besonderen Gründen eine Neuschätzung aller oder bestimmter Grundstücke anordnen. Besondere Gründe können beispielsweise die Schätzung von Gebäuden in Gefahrenzonen sowie Zonenplanänderungen oder markt- und volkswirtschaftliche Veränderungen sein.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen über die Anpassung oder die Bereinigung von Schätzungen nach Art. 21.
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen über die Anpassung oder die Bereinigung von Schätzungen nach Art. 22. \*
 
 ###### Art. 7 Neuschätzung auf Antrag
 
@@ -96,13 +96,14 @@ beschliesst:
 <sup>2</sup> Bei landwirtschaftlichen Grundstücken werden ermittelt:
 
 - a) die Werte nach dem Bundesgesetz über das bäuerliche Bodenrecht[^8];
-- b) die Belastungsgrenze.
+- b) die Belastungsgrenze;
+- c) \* der Mietwert für nichtlandwirtschaftliche Anlagen und Gebäude.
 
 ###### Art. 9 Verkehrswert
 
 <sup>1</sup> Der Verkehrswert eines Grundstückes entspricht dem Marktwert und wird aus der Gesamtheit aller wertbildenden Faktoren wie Land- und Bauwert, rechtlichen Gegebenheiten, Nutzungsmöglichkeiten, tatsächlichen Eigenschaften, Lage und Beschaffenheit berechnet.
 
-<sup>2</sup> Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert bestimmt. Wegleitend ist das Schätzerhandbuch der Schweizerischen Vereinigung Kantonaler Grundstückschätzer (SVKG).
+<sup>2</sup> Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert bestimmt. Wegleitend ist das Schätzerhandbuch der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten (SVKG). \*
 
 ###### Art. 10 Realwert
 
@@ -116,9 +117,9 @@ beschliesst:
 
 <sup>1</sup> Der Ertragswert entspricht dem kapitalisierten Mietwert des Grundstückes. Bei der Berechnung sind eine angemessene Verzinsung des investierten Kapitals sowie die Unterhalts- und Betriebskosten für das Grundstück zu berücksichtigen.
 
-<sup>2</sup> Der Basiszinssatz für die Kapitalisierung wird von der Staatssteuerkommission aufgrund des Referenz-Zinssatzes des Bundes festgelegt. Er wird jährlich im vierten Quartal überprüft und bei Abweichungen um 0,5 Prozent auf das folgende Jahr angepasst.
+<sup>2</sup> Der Basiszinssatz für die Kapitalisierung wird vom Regierungsrat aufgrund des Referenz-Zinssatzes des Bundes festgelegt. Er wird jährlich im vierten Quartal überprüft und bei Abweichungen um 0,5 Prozent auf das folgende Jahr angepasst. \*
 
-<sup>3</sup> Die Grundstückschätzungsbehörde bestimmt die weiteren Elemente des Kapitalisierungssatzes, insbesondere die Gewichtung von Bauart, Zustand und Alter eines Gebäudes.
+<sup>3</sup> Die Grundstückschätzungsbehörde bestimmt die weiteren Elemente des Kapitalisierungssatzes. \*
 
 ###### Art. 12 Ertragswert landwirtschaftlicher Grundstücke
 
@@ -166,7 +167,7 @@ beschliesst:
 
 ###### Art. 17 Vorbereitung der Schätzung
 
-<sup>1</sup> Das Grundbuchamt ermittelt den Schätzungsbedarf und liefert die erforderlichen Angaben dem zuständigen Schätzer oder der zuständigen Schätzerin des Kantons. Zu diesem Zweck werden die Daten aus dem elektronischen Grundbuch verwendet, wo es eingeführt ist. Der zu übermittelnde Datenbestand richtet sich nach Art. 3 Abs. 2 der Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung[^10].
+<sup>1</sup> Das Grundbuchamt ermittelt den Schätzungsbedarf und liefert die erforderlichen Angaben dem zuständigen Schätzer oder der zuständigen Schätzerin des Kantons. Zu diesem Zweck werden die Daten aus dem elektronischen Grundbuch verwendet, wo es eingeführt ist. Der zu übermittelnde Datenbestand richtet sich nach Art. 8 der kantonalen Grundbuchverordnung[^10]. \*
 
 <sup>2</sup> Der Schätzer oder die Schätzerin des Kantons plant die Schätzungstermine und lädt die Gemeindevertretung sowie den Grundeigentümer oder die Grundeigentümerin ein.
 
@@ -273,12 +274,24 @@ Lf. Nr. / Abl. 1157
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 26.05.2010 | 01.01.2011 | Erlass | Erstfassung | 1157 |
+| 11.02.2020 | 14.02.2020 | Art. 6 Abs. 4 | geändert | 1393 / 2020, S. 183 |
+| 11.02.2020 | 14.02.2020 | Art. 8 Abs. 2, c) | eingefügt | 1393 / 2020, S. 183 |
+| 11.02.2020 | 14.02.2020 | Art. 9 Abs. 2 | geändert | 1393 / 2020, S. 183 |
+| 11.02.2020 | 14.02.2020 | Art. 11 Abs. 2 | geändert | 1393 / 2020, S. 183 |
+| 11.02.2020 | 14.02.2020 | Art. 11 Abs. 3 | geändert | 1393 / 2020, S. 183 |
+| 11.02.2020 | 14.02.2020 | Art. 17 Abs. 1 | geändert | 1393 / 2020, S. 183 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 26.05.2010 | 01.01.2011 | Erstfassung | 1157 |
+| Art. 6 Abs. 4 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
+| Art. 8 Abs. 2, c) | 11.02.2020 | 14.02.2020 | eingefügt | 1393 / 2020, S. 183 |
+| Art. 9 Abs. 2 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
+| Art. 11 Abs. 2 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
+| Art. 11 Abs. 3 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
+| Art. 17 Abs. 1 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
 
 [^1]: StG (bGS 621.11)
 [^2]: EG zum ZGB (bGS 211.1)
@@ -289,7 +302,7 @@ Lf. Nr. / Abl. 1157
 [^7]: VRPG (bGS 143.1)
 [^8]: BGBB (SR 211.412.11)
 [^9]: OrG (bGS 142.12)
-[^10]: bGS 213.310
+[^10]: kGBV (bGS 213.310)
 [^11]: VRPG (bGS 143.1)
 [^12]: bGS 621.21 (lf. Nr. 140, 427, 466, 488, 745, 930)
 [^13]: Organisationsverordnung (OrV; bGS 142.121)
