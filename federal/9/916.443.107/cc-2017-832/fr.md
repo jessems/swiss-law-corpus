@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2020-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200125-fr-pdf-a.pdf"
+version: "2020-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 25 janvier 2020)
+du 18 décembre 2017 (Etat le 15 février 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -283,8 +283,8 @@ Hongrie
 4
 
 Nouvelle teneur selon le ch. II de l’O de l’OSAV du 27 août 2019 (RO 2019 2665). Mise
-à jour par le ch. II de l’O de l’OSAV du 23 janv. 2020, en vigueur depuis le 25 janv. 2020
-(RO 2020 257).
+à jour par le ch. II de l’O de l’OSAV du 23 janv. 2020 (RO 2020 257) et par le ch. I de
+l’O de l’OSAV du 13 fév. 2020, en vigueur depuis le 15 fév. 2020 (RO 2020 453).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -341,8 +341,24 @@ Aucune zone infectée selon la directive 2002/60/CE25 n’a été délimitée da
 
 Zones de protection et zones de surveillance
 
-Aucune zone de protection et de surveillance selon la directive 2002/60/CE26 n’a été
-délimitée dans les États membres de l’UE, hors des zones mentionnées au ch. 1.
+Les États membres de l’UE et les zones de protection et de surveillance selon la
+directive 2002/60/CE26 hors des zones mentionnées au ch. 1 sont inscrits dans la
+décision d’exécution suivante:
+Acte de l’UE
+
+Titre et date de publication de l’acte et dates de publication des actes modificateurs
+
+Décision d’exécution
+(UE) 2020/181
+
+Décision d’exécution (UE) 2020/181 de la Commission du 7 février
+2020 concernant certaines mesures provisoires de protection contre
+la peste porcine africaine en Grèce, version du JO L 37 du 10.2.2020
+p. 8
+
+Des zones de protection et de surveillance ont été délimitées dans l’État membre de
+l’UE suivant:
+Grèce
 
 25
 26
