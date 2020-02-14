@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2020-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200125-de-pdf-a.pdf"
+version: "2020-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 25. Januar 2020)
+vom 18. Dezember 2017 (Stand am 15. Februar 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -286,8 +286,8 @@ Griechenland
 24
 
 Fassung gemäss Ziff. II der V des BLV vom 27. Aug. 2019 (AS 2019 2665). Bereinigt
-gemäss Ziff. II der V des BLV vom 23. Jan. 2020, in Kraft seit 25. Jan. 2020
-(AS 2020 257).
+gemäss Ziff. II der V des BLV vom 23. Jan. 2020 (AS 2020 257) und Ziff. I der V des
+BLV vom 13. Febr. 2020, in Kraft seit 15. Febr. 2020 (AS 2020 453).
 
 5
 
@@ -346,8 +346,23 @@ Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
 
 Schutzzonen und Überwachungszonen
 
-Es gibt keine Mitgliedstaaten der EU mit Schutzzonen und Überwachungszonen
-nach der Richtlinie 2002/60/EG26, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Die Mitgliedstaaten der EU sowie die Schutzzonen und Überwachungszonen nach
+der Richtlinie 2002/60/EG26, die ausserhalb der unter Ziffer 1 genannten Gebiete
+liegen, sind in folgendem Durchführungsbeschluss festgelegt:
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
+mit Publikationsdaten
+
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/181 der Kommission
+(EU) 2020/181
+vom 7. Februar 2020 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der Afrikanischen Schweinepest in Griechenland,
+Fassung gemäss ABl. L 37 vom 10.2.2020 S. 8.
+
+In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
+festgelegt:
+Griechenland
 
 25
 26
