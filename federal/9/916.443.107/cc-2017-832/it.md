@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2020-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200125-it-pdf-a.pdf"
+version: "2020-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 25 gennaio 2020)
+del 18 dicembre 2017 (Stato 15 febbraio 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -277,8 +277,8 @@ Polonia
 4
 
 Nuovo testo giusta il n. II dell’O dell’USAV del 27 ago. 2019 (RU 2019 2665).
-Aggiornato dal n. II dell’O dell’USAV del 23 gen. 2020, in vigore dal 25 gen. 2020
-(RU 2020 257).
+Aggiornato dal n. II dell’O dell’USAV del 23 gen. 2020 (RU 2020 257) e dal n. I dell’O
+dell’USAV del 13 feb. 2020, in vigore dal 15 feb. 2020 (RU 2020 453).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
@@ -332,8 +332,23 @@ Non vi sono Stati membri dell’UE con zone infette secondo la direttiva
 
 Zone di protezione e zone di sorveglianza
 
-Non vi sono Stati membri dell’UE con zone di protezione e zone di sorveglianza
-secondo la direttiva 2002/60/CE26 ubicate al di fuori delle zone di cui al numero 1.
+Gli Stati membri dell’UE e le zone di protezione e zone di sorveglianza secondo la
+direttiva 2002/60/CE26 ubicate al di fuori delle zone di cui al numero 1 sono stabiliti
+nella seguente decisione di esecuzione:
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
+con date di pubblicazione
+
+Decisione di esecuzione Decisione di esecuzione 2020/181 della Commissione,
+(UE) 2020/181
+del 7 febbraio 2020 relativa ad alcuni provvedimenti cautelari
+contro la peste suina africana in Grecia, versione della GU L 37
+del 10.2.2020, pag. 8.
+
+Nel seguente Stato membro dell’UE sono stabilite zone di protezione e zone di
+sorveglianza:
+Grecia
 
 25
 26
