@@ -5,1565 +5,760 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)"
 short: "LEFin"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-801-20200101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20200218/fr/xml/fedlex-data-admin-ch-eli-cc-2018-801-20200218-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les établissements financiers
-
 954.1
 
-(LEFin)*
-du 15 juin 2018 (Etat le 1er janvier 2020)
+Loi fédérale<br>sur les établissements financiers
+
+(LEFin)[^1]*
+
+du 15 juin 2018 (Etat le 18 février 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 95 et 98, al. 1 et 2, de la Constitution1,
-vu le message du Conseil fédéral du 4 novembre 20152,
+
+vu les art. 95 et 98, al. 1 et 2, de la Constitution[^2],<br>vu le message du Conseil fédéral du 4 novembre 2015[^3],
+
 arrête:
 
-Chapitre 1
-Section 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
-Objet, but et champ d’application
+## Section 1 Objet, but et champ d’application
 
-Art. 1
+###### Art. 1 Objet et but
 
-Objet et but
+<sup>1</sup> La présente loi fixe les exigences régissant l’activité des établissements financiers.
 
-1 La présente loi fixe les exigences régissant l’activité des établissements financiers.
-2 Elle a pour but de protéger les investisseurs et les clients des établissements finan-
+<sup>2</sup> Elle a pour but de protéger les investisseurs et les clients des établissements financiers et d’assurer le bon fonctionnement du marché financier.
 
-ciers et d’assurer le bon fonctionnement du marché financier.
-Art. 2
+###### Art. 2 Champ d’application
 
-Champ d’application
+<sup>1</sup>
 
-1 Au sens de la présente loi, on entend par établissements financiers, quelle que soit
+Au sens de la présente loi, on entend par établissements financiers, quelle que soit leur forme juridique:
 
-leur forme juridique:
-a.
+- a. les gestionnaires de fortune (art. 17, al. 1);
+- b. les trustees (art. 17, al. 2);
+- c. les gestionnaires de fortune collective (art. 24);
+- d. les directions de fonds (art. 32);
+- e. les maisons de titres (art. 41).
 
-les gestionnaires de fortune (art. 17, al. 1);
+<sup>2</sup>
 
-b.
+Ne sont pas soumis à la présente loi:
 
-les trustees (art. 17, al. 2);
+- a. les personnes qui gèrent exclusivement les valeurs patrimoniales de personnes avec lesquelles elles ont des liens économiques ou familiaux;
+- b. les personnes qui gèrent exclusivement des valeurs patrimoniales dans le cadre de plans de participation des collaborateurs;
+- c. les avocats, les notaires et leurs auxiliaires, dans la mesure où l’activité est soumise au secret professionnel en vertu de l’art. 321 du code pénal[^4] ou de l’art. 13 de la loi du 23 juin 2000 sur les avocats[^5], ainsi que la personne morale sous la forme de laquelle ces personnes sont organisées;
+- d. les personnes qui gèrent un patrimoine dans le cadre d’un mandat réglementé par la loi;
+- e. la Banque nationale suisse et la Banque des règlements internationaux;
+- f. les institutions de prévoyance et autres institutions servant à la prévoyance professionnelle (institutions de prévoyance), les fondations patronales (fonds de bienfaisance patronaux), les employeurs qui gèrent la fortune de leurs propres institutions de prévoyance et les associations d’employeurs et de travailleurs qui gèrent la fortune des institutions de leur association;
+- g. les institutions des assurances sociales et les caisses de compensation;
+- h. les entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances[^6];
+- i. les institutions d’assurance de droit public visées à l’art. 67, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^7];
+- j. les banques au sens de la loi du 8 novembre 1934 sur les banques (LB)[^8].
 
-c.
+###### Art. 3 Exercice d’une activité à titre professionnel
 
-les gestionnaires de fortune collective (art. 24);
+Est considérée comme exercée à titre professionnel au sens de la présente loi toute activité économique indépendante exercée en vue d’obtenir un revenu régulier.
 
-d.
+###### Art. 4 Sociétés mères d’un groupe et sociétés du groupe significatives
 
-les directions de fonds (art. 32);
+<sup>1</sup>
 
-e.
+Sont soumises aux mesures relevant du droit de l’insolvabilité selon l’art. 67, al. 1, pour autant qu’elles ne soient pas assujetties à la compétence de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en matière de faillite dans le cadre de la surveillance des établissements individuels:
 
-les maisons de titres (art. 41).
+- a. les sociétés mères à la tête d’un groupe financier ou d’un conglomérat financier domiciliées en Suisse;
+- b. les sociétés du groupe ayant leur siège en Suisse qui remplissent des fonctions importantes pour les activités soumises à autorisation (sociétés du groupe significatives).
 
-2 Ne sont pas soumis à la présente loi:
+<sup>2</sup> Le Conseil fédéral fixe les critères permettant d’évaluer le caractère significatif.
 
-a.
+<sup>3</sup> La FINMA désigne les sociétés du groupe significatives et tient un répertoire de ces sociétés. Celui-ci est accessible au public.
 
-les personnes qui gèrent exclusivement les valeurs patrimoniales de personnes avec lesquelles elles ont des liens économiques ou familiaux;
+## Section 2 Dispositions communes
 
-b.
+###### Art. 5 Obligation d’obtenir une autorisation
 
-les personnes qui gèrent exclusivement des valeurs patrimoniales dans le
-cadre de plans de participation des collaborateurs;
+<sup>1</sup> Les établissements financiers énumérés à l’art. 2, al. 1, doivent obtenir une autorisation de la FINMA.
 
-c.
+<sup>2</sup> Ils ne peuvent s’inscrire au registre du commerce qu’après avoir reçu cette autorisation.
 
-les avocats, les notaires et leurs auxiliaires, dans la mesure où l’activité est
-soumise au secret professionnel en vertu de l’art. 321 du code pénal3 ou de
+<sup>3</sup> Les établissements financiers visés à l’art. 2, al. 1, let. c, qui sont déjà soumis, en Suisse, à une surveillance étatique équivalente sont libérés de l’obligation d’obtenir une autorisation.
 
-RO 2018 5247
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2015 8101
-3
-RS 311.0
+###### Art. 6 Système d’autorisation en cascade
 
-1
+<sup>1</sup> L’autorisation d’opérer en tant que banque au sens de la LB[^9] vaut autorisation d’opérer en tant que maison de titres, gestionnaire de fortune collective, gestionnaire de fortune ou trustee.
 
-954.1
+<sup>2</sup> L’autorisation d’opérer en tant que maison de titres vaut autorisation d’opérer en tant que gestionnaire de fortune collective, gestionnaire de fortune ou trustee.
 
-Établissements financiers
+<sup>3</sup> L’autorisation d’opérer en tant que direction de fonds vaut autorisation d’opérer en tant que gestionnaire de fortune collective ou en tant que gestionnaire de fortune.
 
-l’art. 13 de la loi du 23 juin 2000 sur les avocats4, ainsi que la personne morale sous la forme de laquelle ces personnes sont organisées;
-d.
+<sup>4</sup> L’autorisation d’opérer en tant que gestionnaire de fortune collective vaut autorisation d’opérer en tant que gestionnaire de fortune.
 
-les personnes qui gèrent un patrimoine dans le cadre d’un mandat réglementé par la loi;
+###### Art. 7 Conditions d’autorisation
 
-e.
+<sup>1</sup> Peut obtenir une autorisation quiconque remplit les conditions de la présente section et les conditions spéciales applicables aux différents établissements financiers.
 
-la Banque nationale suisse et la Banque des règlements internationaux;
+<sup>2</sup> Lors du dépôt de la demande d’autorisation, les gestionnaires de fortune et les trustees doivent apporter la preuve qu’ils sont assujettis à la surveillance d’un organisme de surveillance au sens de l’art. 43*a*de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^10].
 
-f.
+<sup>3</sup> Le Conseil fédéral peut fixer des conditions supplémentaires si cela s’avère nécessaire à la mise en œuvre de normes internationales reconnues.
 
-les institutions de prévoyance et autres institutions servant à la prévoyance
-professionnelle (institutions de prévoyance), les fondations patronales (fonds
-de bienfaisance patronaux), les employeurs qui gèrent la fortune de leurs
-propres institutions de prévoyance et les associations d’employeurs et de
-travailleurs qui gèrent la fortune des institutions de leur association;
+###### Art. 8 Modification des faits
 
-g.
+<sup>1</sup> L’établissement financier signale à la FINMA toute modification des faits déterminants pour l’octroi de l’autorisation.
 
-les institutions des assurances sociales et les caisses de compensation;
+<sup>2</sup> En cas de modifications significatives, il demande l’autorisation de la FINMA avant de poursuivre son activité.
 
-h.
+###### Art. 9 Organisation
 
-les entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances5;
+<sup>1</sup> L’établissement financier fixe des règles adéquates de gestion d’entreprise et s’organise de manière à pouvoir remplir ses obligations légales.
 
-i.
+<sup>2</sup> Il identifie, mesure, gère et surveille ses risques, y compris les risques juridiques et les risques de réputation, et veille à ce que des contrôles internes efficaces soient mis sur pied.
 
-les institutions d’assurance de droit public visées à l’art. 67, al. 1, de la loi
-fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité6;
+<sup>3</sup> Le Conseil fédéral fixe les exigences minimales applicables à l’organisation des établissements financiers en tenant compte notamment des différentes activités, de la taille des entreprises et des différents risques des établissements financiers.
 
-j.
+###### Art. 10 Lieu de la direction effective
 
-les banques au sens de la loi du 8 novembre 1934 sur les banques (LB)7.
+<sup>1</sup> La direction effective de l’établissement financier doit être en Suisse. Font exception les directives générales et les décisions relatives à la surveillance des groupes, lorsque l’établissement financier fait partie d’un groupe financier soumis à la surveillance d’autorités étrangères sur une base consolidée appropriée.
 
-Art. 3
+<sup>2</sup> Les personnes chargées de la gestion de l’établissement financier ont leur domicile en un lieu qui leur permette d’exercer la gestion effective des affaires.
 
-Exercice d’une activité à titre professionnel
+###### Art. 11 Garantie d’une activité irréprochable
 
-Est considérée comme exercée à titre professionnel au sens de la présente loi toute
-activité économique indépendante exercée en vue d’obtenir un revenu régulier.
-Art. 4
+<sup>1</sup> L’établissement financier et les personnes chargées de son administration et de sa gestion doivent présenter toutes les garanties d’une activité irréprochable.
 
-Sociétés mères d’un groupe et sociétés du groupe significatives
+<sup>2</sup> Les personnes chargées de l’administration et de la gestion de l’établissement financier doivent en outre jouir d’une bonne réputation et disposer des qualifications professionnelles requises par la fonction.
 
-1 Sont soumises aux mesures relevant du droit de l’insolvabilité selon l’art. 67, al. 1,
+<sup>3</sup> Les détenteurs d’une participation qualifiée dans un établissement financier doivent également jouir d’une bonne réputation et garantir que leur influence ne soit pas exercée au détriment d’une gestion saine et prudente de l’établissement.
 
-pour autant qu’elles ne soient pas assujetties à la compétence de l’Autorité fédérale
-de surveillance des marchés financiers (FINMA) en matière de faillite dans le cadre
-de la surveillance des établissements individuels:
-a.
+<sup>4</sup> Est réputé détenir une participation qualifiée dans un établissement financier quiconque détient, directement ou indirectement, au moins 10 % du capital ou des droits de vote ou peut, de toute autre manière, exercer une influence notable sur la gestion de l’établissement.
 
-les sociétés mères à la tête d’un groupe financier ou d’un conglomérat financier domiciliées en Suisse;
+<sup>5</sup> Toute personne qui envisage d’acquérir ou de céder, directement ou indirectement, une participation qualifiée au sens de l’al. 4 dans un établissement financier est tenue de le déclarer au préalable à la FINMA. Cette obligation de déclarer vaut également lorsqu’une personne envisage d’augmenter ou de diminuer une telle participation et que celle-ci atteint ou dépasse les seuils de 20 %, 33 % ou 50 % du capital ou des droits de vote, ou descend en dessous de ceux-ci.
 
-b.
+<sup>6</sup> L’établissement financier annonce à la FINMA les personnes qui remplissent les conditions de l’al. 5 dès qu’il en a connaissance.
 
-les sociétés du groupe ayant leur siège en Suisse qui remplissent des fonctions importantes pour les activités soumises à autorisation (sociétés du
-groupe significatives).
+<sup>7</sup> Les al. 5 et 6 ne s’appliquent pas aux gestionnaires de fortune et aux trustees.
 
-2 Le Conseil fédéral fixe les critères permettant d’évaluer le caractère significatif.
-3 La FINMA désigne les sociétés du groupe significatives et tient un répertoire de
+<sup>8</sup> Le détenteur d’une participation qualifiée dans un gestionnaire de fortune ou un trustee peut exercer la gestion de cet établissement.
 
-ces sociétés. Celui-ci est accessible au public.
+###### Art. 12 Offre au public de valeurs mobilières sur le marché primaire
 
-4
-5
-6
-7
+Quiconque opère principalement dans le domaine financier ne peut exercer les activités suivantes que s’il détient une autorisation d’exercer en tant que maison de titres en vertu de la présente loi ou en tant que banque en vertu de la LB[^11]:
 
-2
+- a. reprendre, à titre professionnel, des valeurs mobilières émises par des tiers et les offrir au public sur le marché primaire;
+- b. créer, à titre professionnel, des dérivés sous la forme de valeurs mobilières et les offrir au public sur le marché primaire.
 
-RS 935.61
-RS 961.01
-RS 831.40
-RS 952.0
+###### Art. 13 Protection contre la confusion et la tromperie
 
-Établissements financiers. LF
+<sup>1</sup> La dénomination de l’établissement financier ne doit pas prêter à confusion ou induire en erreur.
 
-Section 2
+<sup>2</sup> Seules les personnes qui disposent de l’autorisation requise peuvent faire figurer, seules ou en relation avec d’autres termes, les désignations «gestionnaire de fortune», «trustee», «gestionnaire de fortune collective», «direction de fonds» ou «maison de titres» dans leur raison sociale, dans la description de leur but social ou dans des documents professionnels. Les art. 52, al. 3, et 58, al. 3 sont réservés.
 
-Dispositions communes
+###### Art. 14 Délégation de tâches
 
-Art. 5
+<sup>1</sup> Les établissements financiers ne peuvent déléguer l’exécution d’une tâche qu’à des tiers qui disposent des capacités, des connaissances et de l’expérience requises par leur activité ainsi que des autorisations nécessaires à celle-ci. Ils instruisent et surveillent attentivement ces tiers.
 
-Obligation d’obtenir une autorisation
+<sup>2</sup> La FINMA peut subordonner la délégation de décisions de placement à une personne à l’étranger à la conclusion d’une convention de coopération et d’échange d’informations entre la FINMA et l’autorité de surveillance étrangère compétente, notamment si le droit étranger exige la conclusion d’une telle convention.
 
-954.1
-
-1 Les établissements financiers énumérés à l’art. 2, al. 1, doivent obtenir une autori-
-
-sation de la FINMA.
-2 Ils ne peuvent s’inscrire au registre du commerce qu’après avoir reçu cette autori-
-
-sation.
-3 Les établissements financiers visés à l’art. 2, al. 1, let. c, qui sont déjà soumis, en
-
-Suisse, à une surveillance étatique équivalente sont libérés de l’obligation d’obtenir
-une autorisation.
-Art. 6
-
-Système d’autorisation en cascade
-
-1 L’autorisation d’opérer en tant que banque au sens de la LB8 vaut autorisation
-
-d’opérer en tant que maison de titres, gestionnaire de fortune collective, gestionnaire
-de fortune ou trustee.
-2 L’autorisation d’opérer en tant que maison de titres vaut autorisation d’opérer en
-tant que gestionnaire de fortune collective, gestionnaire de fortune ou trustee.
-3 L’autorisation d’opérer en tant que direction de fonds vaut autorisation d’opérer en
-
-tant que gestionnaire de fortune collective ou en tant que gestionnaire de fortune.
-4 L’autorisation d’opérer en tant que gestionnaire de fortune collective vaut autorisa-
-
-tion d’opérer en tant que gestionnaire de fortune.
-Art. 7
-
-Conditions d’autorisation
-
-1 Peut obtenir une autorisation quiconque remplit les conditions de la présente sec-
-
-tion et les conditions spéciales applicables aux différents établissements financiers.
-2 Lors du dépôt de la demande d’autorisation, les gestionnaires de fortune et les
-
-trustees doivent apporter la preuve qu’ils sont assujettis à la surveillance d’un organisme de surveillance au sens de l’art. 43a de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)9.
-3 Le Conseil fédéral peut fixer des conditions supplémentaires si cela s’avère nécessaire à la mise en œuvre de normes internationales reconnues.
-
-Art. 8
-
-Modification des faits
-
-1 L’établissement financier signale à la FINMA toute modification des faits détermi-
-
-nants pour l’octroi de l’autorisation.
-2 En cas de modifications significatives, il demande l’autorisation de la FINMA
-
-avant de poursuivre son activité.
-
-8
-9
-
-RS 952.0
-RS 956.1
-
-3
-
-954.1
-Art. 9
-
-Établissements financiers
-
-Organisation
-
-1 L’établissement
-
-financier fixe des règles adéquates de gestion d’entreprise et
-s’organise de manière à pouvoir remplir ses obligations légales.
-
-2 Il identifie, mesure, gère et surveille ses risques, y compris les risques juridiques et
-
-les risques de réputation, et veille à ce que des contrôles internes efficaces soient mis
-sur pied.
-3 Le Conseil fédéral fixe les exigences minimales applicables à l’organisation des
-
-établissements financiers en tenant compte notamment des différentes activités, de la
-taille des entreprises et des différents risques des établissements financiers.
-Art. 10
-
-Lieu de la direction effective
-
-1 La direction effective de l’établissement financier doit être en Suisse. Font excep-
-
-tion les directives générales et les décisions relatives à la surveillance des groupes,
-lorsque l’établissement financier fait partie d’un groupe financier soumis à la surveillance d’autorités étrangères sur une base consolidée appropriée.
-2 Les personnes chargées de la gestion de l’établissement financier ont leur domicile
-
-en un lieu qui leur permette d’exercer la gestion effective des affaires.
-Art. 11
-
-Garantie d’une activité irréprochable
-
-1 L’établissement financier et les personnes chargées de son administration et de sa
-
-gestion doivent présenter toutes les garanties d’une activité irréprochable.
-2 Les personnes chargées de l’administration et de la gestion de l’établissement
-
-financier doivent en outre jouir d’une bonne réputation et disposer des qualifications
-professionnelles requises par la fonction.
-3 Les détenteurs d’une participation qualifiée dans un établissement financier doi-
-
-vent également jouir d’une bonne réputation et garantir que leur influence ne soit pas
-exercée au détriment d’une gestion saine et prudente de l’établissement.
-4 Est
-
-réputé détenir une participation qualifiée dans un établissement financier
-quiconque détient, directement ou indirectement, au moins 10 % du capital ou des
-droits de vote ou peut, de toute autre manière, exercer une influence notable sur la
-gestion de l’établissement.
-
-5 Toute personne qui envisage d’acquérir ou de céder, directement ou indirectement,
-
-une participation qualifiée au sens de l’al. 4 dans un établissement financier est
-tenue de le déclarer au préalable à la FINMA. Cette obligation de déclarer vaut
-également lorsqu’une personne envisage d’augmenter ou de diminuer une telle
-participation et que celle-ci atteint ou dépasse les seuils de 20 %, 33 % ou 50 % du
-capital ou des droits de vote, ou descend en dessous de ceux-ci.
-6 L’établissement financier annonce à la FINMA les personnes qui remplissent les
-
-conditions de l’al. 5 dès qu’il en a connaissance.
-7 Les al. 5 et 6 ne s’appliquent pas aux gestionnaires de fortune et aux trustees.
-
-4
-
-Établissements financiers. LF
-
-954.1
-
-8 Le détenteur d’une participation qualifiée dans un gestionnaire de fortune ou un
-
-trustee peut exercer la gestion de cet établissement.
-Art. 12
-
-Offre au public de valeurs mobilières sur le marché primaire
-
-Quiconque opère principalement dans le domaine financier ne peut exercer les
-activités suivantes que s’il détient une autorisation d’exercer en tant que maison de
-titres en vertu de la présente loi ou en tant que banque en vertu de la LB10:
-a.
-
-reprendre, à titre professionnel, des valeurs mobilières émises par des tiers et
-les offrir au public sur le marché primaire;
-
-b.
-
-créer, à titre professionnel, des dérivés sous la forme de valeurs mobilières et
-les offrir au public sur le marché primaire.
-
-Art. 13
-
-Protection contre la confusion et la tromperie
-
-1 La dénomination de l’établissement financier ne doit pas prêter à confusion ou
-
-induire en erreur.
-2 Seules les personnes qui disposent de l’autorisation requise peuvent faire figurer,
-
-seules ou en relation avec d’autres termes, les désignations «gestionnaire de fortune», «trustee», «gestionnaire de fortune collective», «direction de fonds» ou «maison de titres» dans leur raison sociale, dans la description de leur but social ou dans
-des documents professionnels. Les art. 52, al. 3, et 58, al. 3 sont réservés.
-Art. 14
-
-Délégation de tâches
-
-1 Les établissements financiers ne peuvent déléguer l’exécution d’une tâche qu’à des
-
-tiers qui disposent des capacités, des connaissances et de l’expérience requises par
-leur activité ainsi que des autorisations nécessaires à celle-ci. Ils instruisent et surveillent attentivement ces tiers.
-2 La FINMA peut subordonner la délégation de décisions de placement à une per-
-
-sonne à l’étranger à la conclusion d’une convention de coopération et d’échange
-d’informations entre la FINMA et l’autorité de surveillance étrangère compétente,
-notamment si le droit étranger exige la conclusion d’une telle convention.
-Art. 15
-
-Activité à l’étranger
+###### Art. 15 Activité à l’étranger
 
 Un établissement financier informe la FINMA au préalable lorsqu’il entend:
 
-10
+- a. fonder, acquérir ou céder une filiale, une succursale ou une représentation à l’étranger;
+- b. acquérir ou céder une participation qualifiée dans une société étrangère.
 
-a.
+###### Art. 16 Organe de médiation
 
-fonder, acquérir ou céder une filiale, une succursale ou une représentation à
-l’étranger;
+<sup>1</sup> Les établissements financiers doivent être affiliés à un organe de médiation au plus tard au moment où ils commencent leur activité.
 
-b.
+<sup>2</sup> Les dispositions du titre 5 de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^12] relatives aux organes de médiation s’appliquent par analogie.
 
-acquérir ou céder une participation qualifiée dans une société étrangère.
+# Chapitre 2 Établissements financiers
 
-RS 952.0
+## Section 1 Gestionnaires de fortune et trustees
 
-5
+###### Art. 17 Définitions
 
-954.1
+<sup>1</sup> Est réputé gestionnaire de fortune quiconque peut, sur la base d’un mandat, disposer à titre professionnel, au nom et pour le compte de clients, de leurs valeurs patrimoniales au sens de l’art. 3, let. c, ch. 1 à 4 LSFin[^13].
 
-Établissements financiers
+<sup>2</sup> Est réputé trustee quiconque, à titre professionnel, gère un patrimoine distinct ou en dispose en faveur d’un bénéficiaire ou dans un but déterminé, sur la base de l’acte constitutif d’un trust au sens de la Convention du 1<sup>er</sup> juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^14].
 
-Art. 16
+###### Art. 18 Forme juridique
 
-Organe de médiation
+<sup>1</sup>
 
-1 Les établissements financiers doivent être affiliés à un organe de médiation au plus
+Les gestionnaires de fortune et les trustees dont le siège ou le domicile est en Suisse doivent revêtir l’une des formes juridiques suivantes:
 
-tard au moment où ils commencent leur activité.
-2 Les dispositions du titre 5 de la loi fédérale du 15 juin 2018 sur les services finan-
+- a. entreprise individuelle;
+- b. société commerciale;
+- c. société coopérative.
 
-ciers (LSFin)11 relatives aux organes de médiation s’appliquent par analogie.
+<sup>2</sup> Les gestionnaires de fortune et les trustees sont tenus de s’inscrire au registre du commerce.
 
-Chapitre 2
-Section 1
+###### Art. 19 Tâches
 
-Établissements financiers
-Gestionnaires de fortune et trustees
+<sup>1</sup> Le gestionnaire de fortune gère des portefeuilles individuels.
 
-Art. 17
+<sup>2</sup> Le trustee gère le patrimoine distinct, veille au maintien de sa valeur et l’utilise conformément à son affectation.
 
-Définitions
+<sup>3</sup>
 
-1 Est réputé gestionnaire de fortune quiconque peut, sur la base d’un mandat, dispo-
+En outre, les gestionnaires de fortune et les trustees peuvent notamment fournir les services suivants:
 
-ser à titre professionnel, au nom et pour le compte de clients, de leurs valeurs patrimoniales au sens de l’art. 3, let. c, ch. 1 à 4 LSFin12.
-2 Est réputé trustee quiconque, à titre professionnel, gère un patrimoine distinct ou
+- a. le conseil en placement;
+- b. l’analyse de portefeuille;
+- c. l’offre d’instruments financiers.
 
-en dispose en faveur d’un bénéficiaire ou dans un but déterminé, sur la base de l’acte
-constitutif d’un trust au sens de la Convention du 1er juillet 1985 relative à la loi
-applicable au trust et à sa reconnaissance13.
-Art. 18
+###### Art. 20 Dirigeants qualifiés
 
-Forme juridique
+<sup>1</sup> La direction d’un gestionnaire de fortune ou d’un trustee doit être composée de deux personnes qualifiées au moins.
 
-1 Les gestionnaires de fortune et les trustees dont le siège ou le domicile est en
+<sup>2</sup> La direction peut être composée d’une seule personne qualifiée lorsque la preuve est apportée que la poursuite de l’exploitation est garantie.
 
-Suisse doivent revêtir l’une des formes juridiques suivantes:
-a.
+<sup>3</sup> Un dirigeant est réputé qualifié lorsqu’il dispose d’une formation adéquate pour exercer l’activité de gestionnaire de fortune ou de trustee et d’une expérience professionnelle suffisante dans la gestion de fortune de tiers ou dans le cadre de trusts au moment de la reprise de la direction. Le Conseil fédéral règle les modalités.
 
-entreprise individuelle;
+###### Art. 21 Gestion des risques et contrôle interne
 
-b.
+<sup>1</sup> Les gestionnaires de fortune et les trustees doivent disposer d’une gestion des risques aménagée de manière adéquate et d’un contrôle interne efficace, qui garantit notamment le respect des prescriptions légales et des prescriptions internes à l’entreprise (compliance).
 
-société commerciale;
+<sup>2</sup> Les tâches relevant de la gestion des risques et du contrôle interne peuvent être confiées à un dirigeant qualifié ou déléguées à des collaborateurs disposant des qualifications requises ou à un organe externe qualifié.
 
-c.
+<sup>3</sup> Les personnes qui assument les tâches relevant de la gestion des risques ou du contrôle interne ne peuvent pas prendre part aux activités qu’elles surveillent.
 
-société coopérative.
+###### Art. 22 Capital minimal et garanties
 
-2 Les gestionnaires de fortune et les trustees sont tenus de s’inscrire au registre du
+<sup>1</sup> Le capital minimal des gestionnaires de fortune et des trustees doit s’élever à 100 000 francs et être libéré en espèces. Il doit être maintenu en permanence.
 
-commerce.
-Art. 19
+<sup>2</sup> Les gestionnaires de fortune et les trustees doivent disposer de garanties appropriées ou conclure une assurance responsabilité civile professionnelle.
 
-Tâches
+<sup>3</sup> Le Conseil fédéral fixe des montants minimaux pour les garanties et la somme assurée de l’assurance responsabilité civile professionnelle.
 
-1 Le gestionnaire de fortune gère des portefeuilles individuels.
-2 Le trustee gère le patrimoine distinct, veille au maintien de sa valeur et l’utilise
+###### Art. 23 Fonds propres
 
-conformément à son affectation.
-3 En outre, les gestionnaires de fortune et les trustees peuvent notamment fournir les
+<sup>1</sup> Les gestionnaires de fortune et les trustees doivent disposer de fonds propres appropriés.
 
-services suivants:
+<sup>2</sup> Les fonds propres doivent s’élever constamment à au moins un quart des frais fixes des derniers comptes annuels, jusqu’à concurrence de 10 millions de francs.
 
-11
-12
-13
+## Section 2 Gestionnaires de fortune collective
 
-6
+###### Art. 24 Définition
 
-a.
+<sup>1</sup>
 
-le conseil en placement;
+Est réputé gestionnaire de fortune collective quiconque administre à titre professionnel des valeurs patrimoniales au nom et pour le compte:
 
-b.
+- a. de placements collectifs de capitaux;
+- b. d’institutions de prévoyance.
 
-l’analyse de portefeuille;
+<sup>2</sup>
 
-RS 950.1
-RS 950.1
-RS 0.221.371
+Sont toutefois réputés gestionnaires de fortune au sens de l’art. 17, al. 1:
 
-Établissements financiers. LF
+- a.
+  les gestionnaires de fortune collective au sens de l’al. 1, let. a, dont les investisseurs sont qualifiés au sens de l’art. 10, al. 3 ou 3<sup>ter</sup>, de la loi du 23 juin 2006 sur les placements collectifs[^15], et qui remplissent l’une des conditions suivantes:
+  - 1. les valeurs patrimoniales des placements collectifs qu’ils administrent, y compris celles acquises au moyen d’instruments financiers à effet de levier, n’excèdent pas 100 millions de francs au total,
+  - 2. les valeurs patrimoniales des placements collectifs qu’ils administrent n’excèdent pas 500 millions de francs au total et ne contiennent aucun instrument financier à effet de levier; les placements collectifs de capitaux n’accordent aucun droit au remboursement pendant une période de cinq ans à compter de la date de l’investissement initial;
+- b. les gestionnaires de fortune collective au sens de l’al. 1, let. b, qui administrent des valeurs patrimoniales d’institutions de prévoyance n’excédant pas 100 millions de francs au total et, dans le domaine obligatoire, 20 % des valeurs patrimoniales d’une seule institution de prévoyance.
 
-c.
+<sup>3</sup> Les gestionnaires de fortune visés à l’al. 2 peuvent demander une autorisation en qualité de gestionnaires de fortune collective, dans la mesure où une telle autorisation est requise par l’État dans lequel le placement collectif est constitué ou proposé, ou dans lequel l’institution de prévoyance est gérée. Le Conseil fédéral fixe les modalités.
 
-954.1
+###### Art. 25 Forme juridique
 
-l’offre d’instruments financiers.
+Le gestionnaire de fortune collective dont le siège est en Suisse doit revêtir la forme juridique d’une société commerciale.
 
-Art. 20
+###### Art. 26 Tâches
 
-Dirigeants qualifiés
+<sup>1</sup> Le gestionnaire de fortune collective assure la gestion de portefeuille et la gestion des risques pour les valeurs patrimoniales qui lui sont confiées.
 
-1 La direction d’un gestionnaire de fortune ou d’un trustee doit être composée de
+<sup>2</sup> Par ailleurs, le gestionnaire de fortune collective peut notamment assurer la gestion de fonds pour des placements collectifs étrangers. Lorsque le droit étranger exige une convention de coopération et d’échange d’informations entre la FINMA et les autorités de surveillance étrangères concernées par la gestion de fonds, il ne peut assurer cette gestion que si une telle convention a été conclue.
 
-deux personnes qualifiées au moins.
-2 La direction peut être composée d’une seule personne qualifiée lorsque la preuve
+<sup>3</sup> Le gestionnaire de fortune collective peut exercer également des activités administratives dans le cadre de ces tâches.
 
-est apportée que la poursuite de l’exploitation est garantie.
-3 Un dirigeant est réputé qualifié lorsqu’il dispose d’une formation adéquate pour
+###### Art. 27 Délégation de tâches
 
-exercer l’activité de gestionnaire de fortune ou de trustee et d’une expérience professionnelle suffisante dans la gestion de fortune de tiers ou dans le cadre de trusts au
-moment de la reprise de la direction. Le Conseil fédéral règle les modalités.
-Art. 21
+<sup>1</sup> Le gestionnaire de fortune collective peut déléguer certaines tâches à des tiers pour autant que ce soit dans l’intérêt d’une gestion appropriée.
 
-Gestion des risques et contrôle interne
+<sup>2</sup> Quiconque délègue la gestion de la fortune d’une institution de prévoyance ou d’un placement collectif à un gestionnaire de fortune collective demeure responsable du respect des prescriptions applicables en matière de placement.
 
-1 Les gestionnaires de fortune et les trustees doivent disposer d’une gestion des
+###### Art. 28 Capital minimal et garanties
 
-risques aménagée de manière adéquate et d’un contrôle interne efficace, qui garantit
-notamment le respect des prescriptions légales et des prescriptions internes à
-l’entreprise (compliance).
-2 Les tâches relevant de la gestion des risques et du contrôle interne peuvent être
-confiées à un dirigeant qualifié ou déléguées à des collaborateurs disposant des qualifications requises ou à un organe externe qualifié.
-3 Les personnes qui assument les tâches relevant de la gestion des risques ou du
+<sup>1</sup> Les gestionnaires de fortune collective doivent disposer du capital minimal requis. Ce capital doit être entièrement libéré.
 
-contrôle interne ne peuvent pas prendre part aux activités qu’elles surveillent.
-Art. 22
+<sup>2</sup> La FINMA peut autoriser les gestionnaires de fortune collective revêtant la forme de sociétés de personnes à fournir des garanties appropriées au lieu du capital minimal.
 
-Capital minimal et garanties
+<sup>3</sup> Le Conseil fédéral fixe le montant du capital minimal et des garanties. Il peut en outre subordonner l’octroi de l’autorisation à la conclusion d’une assurance responsabilité civile professionnelle.
 
-1 Le capital minimal des gestionnaires de fortune et des trustees doit s’élever à
+###### Art. 29 Fonds propres
 
-100 000 francs et être libéré en espèces. Il doit être maintenu en permanence.
-2 Les gestionnaires de fortune et les trustees doivent disposer de garanties appro-
+<sup>1</sup> Les gestionnaires de fortune collective doivent disposer de fonds propres appropriés.
 
-priées ou conclure une assurance responsabilité civile professionnelle.
-3 Le Conseil fédéral fixe des montants minimaux pour les garanties et la somme
+<sup>2</sup> Le Conseil fédéral fixe le montant des fonds propres en fonction de l’activité professionnelle et des risques des gestionnaires de fortune collective.
 
-assurée de l’assurance responsabilité civile professionnelle.
-Art. 23
+###### Art. 30 Surveillance des groupes et des conglomérats
 
-Fonds propres
+La FINMA peut, si les standards internationaux reconnus le prévoient, soumettre à la surveillance des groupes ou des conglomérats un groupe financier ou un conglomérat financier dominé par un gestionnaire de fortune collective.
 
-1 Les gestionnaires de fortune et les trustees doivent disposer de fonds propres
+###### Art. 31 Changement de gestionnaire de fortune collective
 
-appropriés.
-2 Les fonds propres doivent s’élever constamment à au moins un quart des frais fixes
+Le gestionnaire de fortune collective annonce au préalable la reprise de ses droits et obligations par un autre gestionnaire de fortune collective à l’autorité chargée de surveiller le placement collectif de capitaux ou l’institution de prévoyance.
 
-des derniers comptes annuels, jusqu’à concurrence de 10 millions de francs.
+## Section 3 Directions de fonds
 
-7
+###### Art. 32 Définition
 
-954.1
+Est réputé direction de fonds quiconque gère des fonds de placement pour le compte d’investisseurs, de façon indépendante et en son propre nom.
 
-Établissements financiers
+###### Art. 33 Forme juridique et organisation
 
-Section 2
+<sup>1</sup> La direction de fonds doit être une société anonyme dont le siège et l’administration principale sont en Suisse.
 
-Gestionnaires de fortune collective
+<sup>2</sup> Le capital est divisé en actions nominatives.
 
-Art. 24
+<sup>3</sup> Les personnes à la tête de la direction de fonds doivent être indépendantes de la banque dépositaire et réciproquement.
 
-Définition
+<sup>4</sup> Le but principal de la direction de fonds est la gestion de fonds de placement, laquelle englobe l’offre de parts du fonds de placement de même que la direction et l’administration de celui-ci.
 
-1 Est réputé gestionnaire de fortune collective quiconque administre à titre profes-
+###### Art. 34 Tâches
 
-sionnel des valeurs patrimoniales au nom et pour le compte:
-a.
+En plus de l’exercice des activités selon la présente loi, la direction de fonds peut notamment fournir les services suivants:
 
-de placements collectifs de capitaux;
+- a. la garde et l’administration technique de placements collectifs;
+- b. l’administration d’une société d’investissement à capital variable (SICAV).
 
-b.
+###### Art. 35 Délégation de tâches
 
-d’institutions de prévoyance.
+<sup>1</sup> La direction de fonds ne peut pas déléguer la direction du fonds de placement à des tiers. Elle peut cependant déléguer des décisions de placement et des tâches partielles à des tiers, pour autant que ce soit dans l’intérêt d’une gestion appropriée.
 
-2 Sont toutefois réputés gestionnaires de fortune au sens de l’art. 17, al. 1:
+<sup>2</sup> En ce qui concerne les parts de placements collectifs dont l’offre dans l’Union européenne est facilitée par un accord, les décisions de placement ne peuvent pas être déléguées à la banque dépositaire ou à d’autres entreprises dont les intérêts sont susceptibles d’entrer en conflit avec ceux du gestionnaire de fortune collective, de la direction ou des investisseurs.
 
-a.
+###### Art. 36 Capital minimal
 
-les gestionnaires de fortune collective au sens de l’al. 1, let. a, dont les investisseurs sont qualifiés au sens de l’art. 10, al. 3 ou 3ter, de la loi du 23 juin
-2006 sur les placements collectifs14, et qui remplissent l’une des conditions
-suivantes:
-1. les valeurs patrimoniales des placements collectifs qu’ils administrent,
-y compris celles acquises au moyen d’instruments financiers à effet de
-levier, n’excèdent pas 100 millions de francs au total,
-2. les valeurs patrimoniales des placements collectifs qu’ils administrent
-n’excèdent pas 500 millions de francs au total et ne contiennent aucun
-instrument financier à effet de levier; les placements collectifs de capitaux n’accordent aucun droit au remboursement pendant une période de
-cinq ans à compter de la date de l’investissement initial;
+<sup>1</sup> La direction de fonds doit disposer du capital minimal requis. Ce capital doit être entièrement libéré.
 
-b.
+<sup>2</sup> Le Conseil fédéral en fixe le montant.
 
-les gestionnaires de fortune collective au sens de l’al. 1, let. b, qui administrent des valeurs patrimoniales d’institutions de prévoyance n’excédant pas
-100 millions de francs au total et, dans le domaine obligatoire, 20 % des valeurs patrimoniales d’une seule institution de prévoyance.
+###### Art. 37 Fonds propres
 
-3 Les gestionnaires de fortune visés à l’al. 2 peuvent demander une autorisation en
+<sup>1</sup> La direction de fonds maintient un rapport approprié entre le montant de ses fonds propres et la fortune totale des placements collectifs qu’elle administre. Le Conseil fédéral fixe ce rapport.
 
-qualité de gestionnaires de fortune collective, dans la mesure où une telle autorisation est requise par l’État dans lequel le placement collectif est constitué ou proposé,
-ou dans lequel l’institution de prévoyance est gérée. Le Conseil fédéral fixe les
-modalités.
-Art. 25
+<sup>2</sup> La FINMA peut, dans des cas particuliers, décider d’assouplir ou de renforcer les exigences applicables aux fonds propres, dans la mesure où cela ne compromet pas le but de protection de la présente loi.
 
-Forme juridique
+<sup>3</sup> La direction de fonds ne peut pas placer les fonds propres obligatoires sous forme de parts de fonds qu’elle a émises elle-même, ni prêter ces fonds à ses actionnaires ou aux personnes physiques ou morales avec lesquelles ceux-ci ont des liens économiques ou familiaux. Le maintien de liquidités auprès de la banque dépositaire n’équivaut pas à un prêt.
 
-Le gestionnaire de fortune collective dont le siège est en Suisse doit revêtir la forme
-juridique d’une société commerciale.
-Art. 26
+###### Art. 38 Droits
 
-Tâches
+<sup>1</sup>
 
-1 Le gestionnaire de fortune collective assure la gestion de portefeuille et la gestion
+La direction de fonds a droit:
 
-des risques pour les valeurs patrimoniales qui lui sont confiées.
-2 Par ailleurs, le gestionnaire de fortune collective peut notamment assurer la gestion
+- a. aux rémunérations prévues par le contrat de fonds de placement;
+- b. à la libération des engagements contractés en exécution régulière de ses tâches;
+- c. au remboursement des frais encourus au titre de l’exécution de ces engagements.
 
-de fonds pour des placements collectifs étrangers. Lorsque le droit étranger exige
-une convention de coopération et d’échange d’informations entre la FINMA et les
-14
+<sup>2</sup> Ces prétentions sont couvertes par les moyens du fonds de placement. La responsabilité personnelle des investisseurs est exclue.
 
-8
+###### Art. 39 Changement de direction de fonds
 
-RS 951.31
+<sup>1</sup> Les droits et obligations de la direction de fonds peuvent être transférés à une autre direction de fonds.
 
-Établissements financiers. LF
+<sup>2</sup> Pour être valable, le contrat de transfert doit être passé par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte; il doit être soumis à l’accord de la banque dépositaire et à l’approbation de la FINMA.
 
-954.1
+<sup>3</sup> Avant l’approbation par la FINMA, la direction de fonds en place publie le transfert projeté dans les organes de publication du fonds.
 
-autorités de surveillance étrangères concernées par la gestion de fonds, il ne peut
-assurer cette gestion que si une telle convention a été conclue.
-3 Le gestionnaire de fortune collective peut exercer également des activités adminis-
+<sup>4</sup> Dans le cadre de la publication, les investisseurs doivent être informés de la possibilité de faire valoir, dans les 30 jours qui suivent la publication, des objections auprès de la FINMA. La procédure est régie par la loi du 20 décembre 1968 sur la procédure administrative[^16].
 
-tratives dans le cadre de ces tâches.
-Art. 27
+<sup>5</sup> La FINMA approuve le changement de direction de fonds, si les prescriptions légales sont respectées et que le maintien du fonds de placement est dans l’intérêt des investisseurs.
 
-Délégation de tâches
+<sup>6</sup> Elle publie la décision dans les organes de publication du fonds.
 
-1 Le gestionnaire de fortune collective peut déléguer certaines tâches à des tiers pour
+###### Art. 40 Distraction de la fortune collective du fonds
 
-autant que ce soit dans l’intérêt d’une gestion appropriée.
-2 Quiconque délègue la gestion de la fortune d’une institution de prévoyance ou d’un
+<sup>1</sup> Les biens et les droits appartenant au fonds de placement sont distraits au bénéfice des investisseurs en cas de faillite de la direction de fonds. Les prétentions de la direction de fonds au sens de l’art. 38 sont réservées.
 
-placement collectif à un gestionnaire de fortune collective demeure responsable du
-respect des prescriptions applicables en matière de placement.
-Art. 28
+<sup>2</sup> Les dettes de la direction de fonds ne découlant pas du contrat de fonds de placement ne peuvent pas être compensées avec des créances appartenant au fonds de placement.
 
-Capital minimal et garanties
+## Section 4 Maisons de titres
 
-1 Les gestionnaires de fortune collective doivent disposer du capital minimal requis.
-
-Ce capital doit être entièrement libéré.
-2 La FINMA peut autoriser les gestionnaires de fortune collective revêtant la forme
-
-de sociétés de personnes à fournir des garanties appropriées au lieu du capital minimal.
-3 Le Conseil fédéral fixe le montant du capital minimal et des garanties. Il peut en
-
-outre subordonner l’octroi de l’autorisation à la conclusion d’une assurance responsabilité civile professionnelle.
-Art. 29
-
-Fonds propres
-
-1 Les gestionnaires de fortune collective doivent disposer de fonds propres appro-
-
-priés.
-2 Le Conseil fédéral fixe le montant des fonds propres en fonction de l’activité
-
-professionnelle et des risques des gestionnaires de fortune collective.
-Art. 30
-
-Surveillance des groupes et des conglomérats
-
-La FINMA peut, si les standards internationaux reconnus le prévoient, soumettre à
-la surveillance des groupes ou des conglomérats un groupe financier ou un conglomérat financier dominé par un gestionnaire de fortune collective.
-Art. 31
-
-Changement de gestionnaire de fortune collective
-
-Le gestionnaire de fortune collective annonce au préalable la reprise de ses droits et
-obligations par un autre gestionnaire de fortune collective à l’autorité chargée de
-surveiller le placement collectif de capitaux ou l’institution de prévoyance.
-
-9
-
-954.1
-
-Établissements financiers
-
-Section 3
-
-Directions de fonds
-
-Art. 32
-
-Définition
-
-Est réputé direction de fonds quiconque gère des fonds de placement pour le compte
-d’investisseurs, de façon indépendante et en son propre nom.
-Art. 33
-
-Forme juridique et organisation
-
-1 La direction de fonds doit être une société anonyme dont le siège et l’administra-
-
-tion principale sont en Suisse.
-2 Le capital est divisé en actions nominatives.
-3 Les personnes à la tête de la direction de fonds doivent être indépendantes de la
-
-banque dépositaire et réciproquement.
-4 Le but principal de la direction de fonds est la gestion de fonds de placement,
-
-laquelle englobe l’offre de parts du fonds de placement de même que la direction et
-l’administration de celui-ci.
-Art. 34
-
-Tâches
-
-En plus de l’exercice des activités selon la présente loi, la direction de fonds peut
-notamment fournir les services suivants:
-a.
-
-la garde et l’administration technique de placements collectifs;
-
-b.
-
-l’administration d’une société d’investissement à capital variable (SICAV).
-
-Art. 35
-
-Délégation de tâches
-
-1 La direction de fonds ne peut pas déléguer la direction du fonds de placement à des
-
-tiers. Elle peut cependant déléguer des décisions de placement et des tâches partielles à des tiers, pour autant que ce soit dans l’intérêt d’une gestion appropriée.
-2 En ce qui concerne les parts de placements collectifs dont l’offre dans l’Union
-
-européenne est facilitée par un accord, les décisions de placement ne peuvent pas
-être déléguées à la banque dépositaire ou à d’autres entreprises dont les intérêts sont
-susceptibles d’entrer en conflit avec ceux du gestionnaire de fortune collective, de la
-direction ou des investisseurs.
-Art. 36
-
-Capital minimal
-
-1 La direction de fonds doit disposer du capital minimal requis. Ce capital doit être
-
-entièrement libéré.
-2 Le Conseil fédéral en fixe le montant.
-
-10
-
-Établissements financiers. LF
-
-Art. 37
-
-954.1
-
-Fonds propres
-
-1 La direction de fonds maintient un rapport approprié entre le montant de ses fonds
-
-propres et la fortune totale des placements collectifs qu’elle administre. Le Conseil
-fédéral fixe ce rapport.
-2 La FINMA peut, dans des cas particuliers, décider d’assouplir ou de renforcer les
-
-exigences applicables aux fonds propres, dans la mesure où cela ne compromet pas
-le but de protection de la présente loi.
-3 La direction de fonds ne peut pas placer les fonds propres obligatoires sous forme
-
-de parts de fonds qu’elle a émises elle-même, ni prêter ces fonds à ses actionnaires
-ou aux personnes physiques ou morales avec lesquelles ceux-ci ont des liens économiques ou familiaux. Le maintien de liquidités auprès de la banque dépositaire
-n’équivaut pas à un prêt.
-Art. 38
-
-Droits
-
-1 La direction de fonds a droit:
-
-a.
-
-aux rémunérations prévues par le contrat de fonds de placement;
-
-b.
-
-à la libération des engagements contractés en exécution régulière de ses
-tâches;
-
-c.
-
-au remboursement des frais encourus au titre de l’exécution de ces engagements.
-
-2 Ces prétentions sont couvertes par les moyens du fonds de placement. La respon-
-
-sabilité personnelle des investisseurs est exclue.
-Art. 39
-
-Changement de direction de fonds
-
-1 Les droits et obligations de la direction de fonds peuvent être transférés à une autre
-
-direction de fonds.
-2 Pour être valable, le contrat de transfert doit être passé par écrit ou sous toute autre
-
-forme permettant d’en établir la preuve par un texte; il doit être soumis à l’accord de
-la banque dépositaire et à l’approbation de la FINMA.
-3 Avant l’approbation par la FINMA, la direction de fonds en place publie le trans-
-
-fert projeté dans les organes de publication du fonds.
-4 Dans le cadre de la publication, les investisseurs doivent être informés de la possi-
-
-bilité de faire valoir, dans les 30 jours qui suivent la publication, des objections
-auprès de la FINMA. La procédure est régie par la loi du 20 décembre 1968 sur la
-procédure administrative15.
-5 La FINMA approuve le changement de direction de fonds, si les prescriptions
-
-légales sont respectées et que le maintien du fonds de placement est dans l’intérêt
-des investisseurs.
-6 Elle publie la décision dans les organes de publication du fonds.
-15
-
-RS 172.021
-
-11
-
-954.1
-
-Établissements financiers
-
-Art. 40
-
-Distraction de la fortune collective du fonds
-
-1 Les biens et les droits appartenant au fonds de placement sont distraits au bénéfice
-
-des investisseurs en cas de faillite de la direction de fonds. Les prétentions de la
-direction de fonds au sens de l’art. 38 sont réservées.
-2 Les dettes de la direction de fonds ne découlant pas du contrat de fonds de place-
-
-ment ne peuvent pas être compensées avec des créances appartenant au fonds de
-placement.
-
-Section 4
-
-Maisons de titres
-
-Art. 41
-
-Définition
+###### Art. 41 Définition
 
 Est réputé maison de titres quiconque, à titre professionnel:
-a.
 
-fait le commerce de valeurs mobilières en son nom propre, pour le compte
-de clients;
+- a. fait le commerce de valeurs mobilières en son nom propre, pour le compte de clients;
+- b.
+  fait le commerce de valeurs mobilières à court terme pour son propre compte, est principalement actif sur le marché financier et:
+  - 1. pourrait ainsi mettre en péril le bon fonctionnement de ce marché, ou
+  - 2. opère en tant que membre d’une plate-forme de négociation, ou
+- c. fait le commerce de valeurs mobilières à court terme pour son propre compte et propose au public, en permanence ou sur demande, un cours pour certaines valeurs mobilières (teneur de marché).
 
-b.
+###### Art. 42 Forme juridique
 
-fait le commerce de valeurs mobilières à court terme pour son propre
-compte, est principalement actif sur le marché financier et:
-1. pourrait ainsi mettre en péril le bon fonctionnement de ce marché, ou
-2. opère en tant que membre d’une plate-forme de négociation, ou
+Une maison de titres dont le siège est en Suisse doit revêtir la forme juridique d’une société commerciale.
 
-c.
+###### Art. 43 Maisons de titres en mains étrangères
 
-fait le commerce de valeurs mobilières à court terme pour son propre compte
-et propose au public, en permanence ou sur demande, un cours pour certaines valeurs mobilières (teneur de marché).
+Les dispositions de la LB[^17] concernant les banques en mains étrangères s’appliquent par analogie.
 
-Art. 42
+###### Art. 44 Tâches
 
-Forme juridique
+<sup>1</sup>
 
-Une maison de titres dont le siège est en Suisse doit revêtir la forme juridique d’une
-société commerciale.
-Art. 43
+La maison de titres peut notamment:
 
-Maisons de titres en mains étrangères
+- a. dans le cadre de ses activités selon l’art. 41, tenir elle-même ou auprès de tiers, pour les clients, des comptes servant à exécuter des transactions portant sur des valeurs mobilières;
+- b. conserver chez elle ou auprès de tiers, en son nom propre, des valeurs mobilières des clients;
+- c. prendre ferme ou à la commission, à titre professionnel, des valeurs mobilières émises par des tiers et les offrir au public sur le marché primaire;
+- d. créer elle-même des dérivés à titre professionnel et les offrir au public sur le marché primaire, pour son propre compte ou pour celui de tiers.
 
-Les dispositions de la LB16 concernant les banques en mains étrangères s’appliquent
-par analogie.
-Art. 44
+<sup>2</sup> Elle peut accepter des dépôts du public à titre professionnel dans le cadre de son activité au sens de l’al. 1, let. a.
 
-Tâches
+<sup>3</sup> Le Conseil fédéral peut édicter des prescriptions sur l’utilisation des dépôts du public.
 
-1 La maison de titres peut notamment:
+###### Art. 45 Capital minimal et garanties
 
-16
+<sup>1</sup> Les maisons de titres doivent disposer du capital minimal requis. Ce capital doit être entièrement libéré.
 
-12
+<sup>2</sup> La FINMA peut autoriser les maisons de titres revêtant la forme de sociétés de personnes à fournir des garanties appropriées au lieu du capital minimal.
 
-a.
+<sup>3</sup> Le Conseil fédéral fixe le montant du capital minimal et des garanties.
 
-dans le cadre de ses activités selon l’art. 41, tenir elle-même ou auprès de
-tiers, pour les clients, des comptes servant à exécuter des transactions portant
-sur des valeurs mobilières;
+###### Art. 46 Fonds propres, liquidités et répartition des risques
 
-b.
+<sup>1</sup> Les maisons de titres sont tenues de disposer, à titre individuel et sur une base consolidée, d’un volume adéquat de fonds propres et de liquidités.
 
-conserver chez elle ou auprès de tiers, en son nom propre, des valeurs mobilières des clients;
+<sup>2</sup> Elles doivent répartir leurs risques de façon appropriée.
 
-RS 952.0
+<sup>3</sup> Le Conseil fédéral définit les exigences relatives à la répartition des risques. Il fixe le montant des fonds propres et des liquidités en fonction du genre d’activité et des risques.
 
-Établissements financiers. LF
+<sup>4</sup> Dans des cas justifiés, la FINMA peut assouplir certaines dispositions, dans la mesure où cela ne compromet pas le but de protection de la présente loi, ou, au contraire, les renforcer.
 
-954.1
+<sup>5</sup> La FINMA peut édicter des dispositions d’exécution.
 
-c.
+###### Art. 47 Capital complémentaire
 
-prendre ferme ou à la commission, à titre professionnel, des valeurs mobilières émises par des tiers et les offrir au public sur le marché primaire;
+Les dispositions de la LB[^18] concernant le capital complémentaire s’appliquent par analogie.
 
-d.
+###### Art. 48 Établissement des comptes
 
-créer elle-même des dérivés à titre professionnel et les offrir au public sur le
-marché primaire, pour son propre compte ou pour celui de tiers.
+- [tab] Les dispositions de la LB[^19] concernant l’établissement des comptes s’appliquent par analogie.
 
-2 Elle peut accepter des dépôts du public à titre professionnel dans le cadre de son
+###### Art. 49 Surveillance des groupes et des conglomérats
 
-activité au sens de l’al. 1, let. a.
-3 Le Conseil fédéral peut édicter des prescriptions sur l’utilisation des dépôts du
+<sup>1</sup>
 
-public.
-Art. 45
+Deux ou plusieurs entreprises constituent un groupe financier dominé par la négociation de titres si les conditions suivantes sont remplies:
 
-Capital minimal et garanties
+- a. au moins une d’elles opère en tant que maison de titres;
+- b. elles sont principalement actives dans le domaine financier;
+- c. elles forment une unité économique ou il y a lieu de supposer, en raison d’autres circonstances, qu’une ou plusieurs entreprises sous surveillance individuelle sont de fait ou juridiquement tenues de prêter assistance à des sociétés du groupe.
 
-1 Les maisons de titres doivent disposer du capital minimal requis. Ce capital doit
+<sup>2</sup> Lorsqu’un groupe financier, au sens de l’al. 1, est principalement actif dans la négociation de titres et comprend au moins une société d’assurance d’une importance économique considérable, il forme un conglomérat financier dominé par la négociation de titres.
 
-être entièrement libéré.
-2 La FINMA peut autoriser les maisons de titres revêtant la forme de sociétés de
+<sup>3</sup> Les dispositions de la LB[^20] concernant les groupes financiers et les conglomérats financiers s’appliquent par analogie.
 
-personnes à fournir des garanties appropriées au lieu du capital minimal.
-3 Le Conseil fédéral fixe le montant du capital minimal et des garanties.
+###### Art. 50 Obligation d’enregistrer
 
-Art. 46
+La maison de titres enregistre les ordres et les opérations qu’elle effectue ainsi que toutes les données nécessaires au suivi et à la surveillance de son activité.
 
-Fonds propres, liquidités et répartition des risques
+###### Art. 51 Obligation de déclarer
 
-1 Les maisons de titres sont tenues de disposer, à titre individuel et sur une base
+<sup>1</sup> La maison de titres doit effectuer les déclarations nécessaires à la transparence de la négociation de titres.
 
-consolidée, d’un volume adéquat de fonds propres et de liquidités.
-2 Elles doivent répartir leurs risques de façon appropriée.
-3 Le Conseil fédéral définit les exigences relatives à la répartition des risques. Il fixe
+<sup>2</sup> La FINMA détermine le contenu, la forme et le destinataire des informations qui doivent être déclarées.
 
-le montant des fonds propres et des liquidités en fonction du genre d’activité et des
-risques.
-4 Dans des cas justifiés, la FINMA peut assouplir certaines dispositions, dans la
+<sup>3</sup> Si le but de la présente loi l’exige, le Conseil fédéral peut étendre l’obligation de déclarer selon l’al. 1 aux personnes et aux entreprises qui achètent et vendent des valeurs mobilières à titre professionnel, mais sans faire appel à une maison de titres. Les entreprises doivent faire vérifier le respect de cette obligation de déclarer par une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision (ASR) conformément à l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^21]; elles sont tenues d’informer la FINMA.
 
-mesure où cela ne compromet pas le but de protection de la présente loi, ou, au
-contraire, les renforcer.
-5 La FINMA peut édicter des dispositions d’exécution.
+## Section 5 Succursales
 
-Art. 47
+###### Art. 52 Activités soumises à autorisation
 
-Capital complémentaire
+<sup>1</sup>
 
-Les dispositions de la LB17 concernant le capital complémentaire s’appliquent par
-analogie.
-Art. 48
+Les établissements financiers ayant leur siège à l’étranger (établissements financiers étrangers) doivent solliciter l’autorisation de la FINMA pour établir une succursale en Suisse dans laquelle ils emploient des personnes qui, au nom de l’établissement financier étranger concerné, à titre professionnel et permanent, en Suisse ou depuis la Suisse:
 
-Établissement des comptes
+- a. gèrent des valeurs patrimoniales ou exercent une activité de trustee;
+- b. pratiquent la gestion de fortune pour des placements collectifs de capitaux ou des institutions de prévoyance;
+- c. négocient des valeurs mobilières;
+- d. concluent des affaires, ou
+- e. tiennent des comptes pour des clients.
 
-Les dispositions de la LB18 concernant l’établissement des comptes s’appliquent par
-analogie.
+<sup>2</sup> Les directions de fonds étrangères n’ont pas le droit d’établir une succursale en Suisse.
 
-17
-18
+<sup>3</sup> Le Conseil fédéral peut conclure des traités internationaux qui prévoient que les établissements financiers des États parties peuvent ouvrir une succursale sans requérir l’autorisation de la FINMA lorsque les deux États reconnaissent mutuellement l’équivalence des réglementations de l’activité des établissements financiers et des mesures de surveillance.
 
-RS 952.0
-RS 952.0
-
-13
-
-954.1
-
-Établissements financiers
-
-Art. 49
-
-Surveillance des groupes et des conglomérats
-
-1 Deux ou plusieurs entreprises constituent un groupe financier dominé par la négo-
-
-ciation de titres si les conditions suivantes sont remplies:
-a.
-
-au moins une d’elles opère en tant que maison de titres;
-
-b.
-
-elles sont principalement actives dans le domaine financier;
-
-c.
-
-elles forment une unité économique ou il y a lieu de supposer, en raison
-d’autres circonstances, qu’une ou plusieurs entreprises sous surveillance individuelle sont de fait ou juridiquement tenues de prêter assistance à des sociétés du groupe.
-
-2 Lorsqu’un groupe financier, au sens de l’al. 1, est principalement actif dans la
-
-négociation de titres et comprend au moins une société d’assurance d’une importance économique considérable, il forme un conglomérat financier dominé par la
-négociation de titres.
-3 Les dispositions de la LB19 concernant les groupes financiers et les conglomérats
-financiers s’appliquent par analogie.
-
-Art. 50
-
-Obligation d’enregistrer
-
-La maison de titres enregistre les ordres et les opérations qu’elle effectue ainsi que
-toutes les données nécessaires au suivi et à la surveillance de son activité.
-Art. 51
-
-Obligation de déclarer
-
-1 La maison de titres doit effectuer les déclarations nécessaires à la transparence de
-
-la négociation de titres.
-2 La FINMA détermine le contenu, la forme et le destinataire des informations qui
-
-doivent être déclarées.
-3 Si le but de la présente loi l’exige, le Conseil fédéral peut étendre l’obligation de
-
-déclarer selon l’al. 1 aux personnes et aux entreprises qui achètent et vendent des
-valeurs mobilières à titre professionnel, mais sans faire appel à une maison de titres.
-Les entreprises doivent faire vérifier le respect de cette obligation de déclarer par
-une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision (ASR) conformément à l’art. 9a, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)20; elles sont tenues d’informer la FINMA.
-
-Section 5
-
-Succursales
-
-Art. 52
-
-Activités soumises à autorisation
-
-1 Les établissements financiers ayant leur siège à l’étranger (établissements finan-
-
-ciers étrangers) doivent solliciter l’autorisation de la FINMA pour établir une suc19
-20
-
-14
-
-RS 952.0
-RS 221.302
-
-Établissements financiers. LF
-
-954.1
-
-cursale en Suisse dans laquelle ils emploient des personnes qui, au nom de l’établissement financier étranger concerné, à titre professionnel et permanent, en Suisse ou
-depuis la Suisse:
-a.
-
-gèrent des valeurs patrimoniales ou exercent une activité de trustee;
-
-b.
-
-pratiquent la gestion de fortune pour des placements collectifs de capitaux
-ou des institutions de prévoyance;
-
-c.
-
-négocient des valeurs mobilières;
-
-d.
-
-concluent des affaires, ou
-
-e.
-
-tiennent des comptes pour des clients.
-
-2 Les directions de fonds étrangères n’ont pas le droit d’établir une succursale en
-
-Suisse.
-3 Le Conseil fédéral peut conclure des traités internationaux qui prévoient que les
-
-établissements financiers des États parties peuvent ouvrir une succursale sans requérir l’autorisation de la FINMA lorsque les deux États reconnaissent mutuellement
-l’équivalence des réglementations de l’activité des établissements financiers et des
-mesures de surveillance.
-Art. 53
-
-Conditions d’autorisation
+###### Art. 53 Conditions d’autorisation
 
 La FINMA autorise un établissement financier étranger à établir une succursale si:
-a.
 
-l’établissement financier étranger:
-1. dispose d’une organisation adéquate, de ressources financières suffisantes et du personnel qualifié nécessaire pour exploiter une succursale
-en Suisse,
-2. est soumis à une surveillance appropriée qui englobe la succursale, et
-3. apporte la preuve que la raison de commerce de la succursale peut être
-inscrite au registre du commerce;
+- a.
+  l’établissement financier étranger:
+  - 1. dispose d’une organisation adéquate, de ressources financières suffisantes et du personnel qualifié nécessaire pour exploiter une succursale en Suisse,
+  - 2. est soumis à une surveillance appropriée qui englobe la succursale, et
+  - 3. apporte la preuve que la raison de commerce de la succursale peut être inscrite au registre du commerce;
+- b.
+  les autorités de surveillance étrangères compétentes:
+  - 1. ne formulent aucune objection à l’établissement d’une succursale,
+  - 2. s’engagent à informer immédiatement la FINMA s’il survient des événements de nature à mettre sérieusement en danger les intérêts des investisseurs ou des clients, et
+  - 3. fournissent à la FINMA l’assistance administrative requise;
+- c.
+  la succursale:
+  - 1. remplit les conditions fixées aux art. 9 à 11 et dispose d’un règlement définissant exactement son champ d’activité et prévoyant une organisation administrative ou d’entreprise adaptée à cette activité, et
+  - 2. remplit les conditions d’autorisation complémentaires fixées aux art. 54 à 57.
 
-b.
+###### Art. 54 Exigence de réciprocité
 
-les autorités de surveillance étrangères compétentes:
-1. ne formulent aucune objection à l’établissement d’une succursale,
-2. s’engagent à informer immédiatement la FINMA s’il survient des événements de nature à mettre sérieusement en danger les intérêts des investisseurs ou des clients, et
-3. fournissent à la FINMA l’assistance administrative requise;
+La FINMA peut subordonner l’octroi de l’autorisation d’établir une succursale en Suisse à la garantie de la réciprocité par les États dans lesquels l’établissement financier étranger ou les étrangers détenant des participations qualifiées ont leur domicile ou leur siège.
 
-c.
+###### Art. 55 Groupes financiers et conglomérats financiers
 
-la succursale:
-1. remplit les conditions fixées aux art. 9 à 11 et dispose d’un règlement
-définissant exactement son champ d’activité et prévoyant une organisation administrative ou d’entreprise adaptée à cette activité, et
-2. remplit les conditions d’autorisation complémentaires fixées aux art. 54
-à 57.
+Lorsqu’un établissement financier étranger fait partie d’un groupe financier ou d’un conglomérat financier, la FINMA peut subordonner l’octroi de l’autorisation à l’assujettissement de l’établissement à une surveillance consolidée appropriée de la part d’une autorité de surveillance étrangère.
 
-15
+###### Art. 56 Garanties
 
-954.1
-Art. 54
+Pour un gestionnaire de fortune, un trustee ou un gestionnaire de fortune collective étrangers, la FINMA peut subordonner l’octroi de l’autorisation d’établir une succursale en Suisse à la fourniture de garanties lorsque la protection des investisseurs ou des clients l’exige.
 
-Établissements financiers
-
-Exigence de réciprocité
-
-La FINMA peut subordonner l’octroi de l’autorisation d’établir une succursale en
-Suisse à la garantie de la réciprocité par les États dans lesquels l’établissement
-financier étranger ou les étrangers détenant des participations qualifiées ont leur
-domicile ou leur siège.
-Art. 55
-
-Groupes financiers et conglomérats financiers
-
-Lorsqu’un établissement financier étranger fait partie d’un groupe financier ou d’un
-conglomérat financier, la FINMA peut subordonner l’octroi de l’autorisation à
-l’assujettissement de l’établissement à une surveillance consolidée appropriée de la
-part d’une autorité de surveillance étrangère.
-Art. 56
-
-Garanties
-
-Pour un gestionnaire de fortune, un trustee ou un gestionnaire de fortune collective
-étrangers, la FINMA peut subordonner l’octroi de l’autorisation d’établir une succursale en Suisse à la fourniture de garanties lorsque la protection des investisseurs
-ou des clients l’exige.
-Art. 57
-
-Réglementation d’exception
+###### Art. 57 Réglementation d’exception
 
 Le Conseil fédéral peut prévoir d’exempter des succursales d’établissements financiers étrangers de l’obligation de respecter certaines dispositions de la présente loi.
 
-Section 6
+## Section 6 Représentations
 
-Représentations
+###### Art. 58 Activités soumises à autorisation
 
-Art. 58
+<sup>1</sup> Les établissements financiers étrangers doivent solliciter l’autorisation de la FINMA pour employer en Suisse des personnes qui, à titre professionnel et permanent, en Suisse ou depuis la Suisse, agissent pour eux d’une manière autre que celle décrite à l’art. 52, al. 1, notamment en leur transmettant des mandats de clients ou en les représentant à des fins publicitaires ou dans d’autres buts.
 
-Activités soumises à autorisation
+<sup>2</sup> Les directions de fonds étrangères n’ont pas le droit d’établir une représentation en Suisse.
 
-1 Les
+<sup>3</sup> Le Conseil fédéral peut conclure des traités internationaux qui prévoient que les établissements financiers des États parties peuvent ouvrir une représentation sans requérir l’autorisation de la FINMA lorsque les deux États reconnaissent mutuellement l’équivalence des réglementations de l’activité des établissements financiers et des mesures de surveillance.
 
-établissements financiers étrangers doivent solliciter l’autorisation de la
-FINMA pour employer en Suisse des personnes qui, à titre professionnel et permanent, en Suisse ou depuis la Suisse, agissent pour eux d’une manière autre que celle
-décrite à l’art. 52, al. 1, notamment en leur transmettant des mandats de clients ou en
-les représentant à des fins publicitaires ou dans d’autres buts.
+###### Art. 59 Conditions d’autorisation
 
-2 Les directions de fonds étrangères n’ont pas le droit d’établir une représentation en
+<sup>1</sup>
 
-Suisse.
-3 Le Conseil fédéral peut conclure des traités internationaux qui prévoient que les
+La FINMA autorise un établissement financier étranger à établir une représentation lorsque:
 
-établissements financiers des États parties peuvent ouvrir une représentation sans
-requérir l’autorisation de la FINMA lorsque les deux États reconnaissent mutuellement l’équivalence des réglementations de l’activité des établissements financiers et
-des mesures de surveillance.
-Art. 59
+- a. l’établissement financier étranger est soumis à une surveillance appropriée;
+- b. les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’établissement d’une représentation;
+- c. les personnes chargées de la direction de la représentation présentent toutes les garanties d’une activité irréprochable.
 
-Conditions d’autorisation
+<sup>2</sup> La FINMA peut subordonner l’octroi de l’autorisation à l’octroi de la réciprocité par l’État dans lequel l’établissement financier étranger a son siège.
 
-1 La FINMA autorise un établissement financier étranger à établir une représentation
+###### Art. 60 Réglementation d’exception
 
-lorsque:
-16
+Le Conseil fédéral peut prévoir d’exempter des représentations d’établissements financiers étrangers de l’obligation de respecter certaines dispositions de la présente loi.
 
-Établissements financiers. LF
+# Chapitre 3 Surveillance
 
-954.1
+###### Art. 61 Compétence
 
-a.
+<sup>1</sup> Les gestionnaires de fortune et les trustees sont assujettis à la surveillance de la FINMA, qui y associe un organisme de surveillance au sens de la LFINMA[^22]. Est réservée la surveillance consolidée exercée par la FINMA conformément aux art. 30 et 49 de la présente loi ou aux lois sur les marchés financiers au sens de l’art. 1, al. 1, LFINMA.
 
-l’établissement financier étranger est soumis à une surveillance appropriée;
+<sup>2</sup> La surveillance courante des gestionnaires de fortune et des trustees est exercée par les organismes de surveillance qui sont au bénéfice d’une autorisation de la FINMA.
 
-b.
+<sup>3</sup> Les gestionnaires de fortune collective, les directions de fonds et les maisons de titres sont assujettis à la surveillance de la FINMA.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’établissement d’une représentation;
+<sup>4</sup> À défaut d’organisme de surveillance au sens de l’al. 1, la surveillance incombe à la FINMA.
 
-c.
+###### Art. 62 Audit des gestionnaires de fortune et des trustees
 
-les personnes chargées de la direction de la représentation présentent toutes
-les garanties d’une activité irréprochable.
+<sup>1</sup> Les gestionnaires de fortune et les trustees doivent charger une société d’audit au sens de l’art. 43*k*, al. 1, LFINMA[^23] d’effectuer un audit annuel, dans la mesure où cet audit n’est pas effectué par l’organisme de surveillance lui-même.
 
-2 La FINMA peut subordonner l’octroi de l’autorisation à l’octroi de la réciprocité
+<sup>2</sup> L’organisme de surveillance peut porter la fréquence des audits à une fois tous les quatre ans au plus en fonction de l’activité de l’assujetti et des risques correspondants.
 
-par l’État dans lequel l’établissement financier étranger a son siège.
-Art. 60
+<sup>3</sup> Les années durant lesquelles aucun audit périodique n’a lieu, les gestionnaires de fortune et les trustees établissent, à l’intention de l’organisme de surveillance, un rapport sur la conformité de leurs activités avec les prescriptions légales. Ce rapport peut être remis sous une forme standardisée.
 
-Réglementation d’exception
+###### Art. 63 Audit des gestionnaires de fortune collective, des directions de fonds, des maisons de titres, des groupes financiers et des conglomérats financiers
 
-Le Conseil fédéral peut prévoir d’exempter des représentations d’établissements
-financiers étrangers de l’obligation de respecter certaines dispositions de la présente
-loi.
+<sup>1</sup>
 
-Chapitre 3
+Les gestionnaires de fortune collective, les directions de fonds, les maisons de titres, les groupes financiers et les conglomérats financiers doivent:
 
-Surveillance
+- a. charger une société d’audit agréée par l’ASR conformément à l’art. 9*a*, al. 1, LSR[^24] d’effectuer un audit annuel au sens de l’art. 24 LFINMA[^25];
+- b. faire auditer leurs comptes annuels et, le cas échéant, leurs comptes consolidés par une entreprise de révision soumise à la surveillance de l’État, conformément aux principes de la révision ordinaire inscrits dans le code des obligations (CO)[^26].
 
-Art. 61
+<sup>2</sup> La FINMA peut prévoir un intervalle de plusieurs années entre les audits au sens de l’al. 1, let. a, en fonction de l’activité de l’assujetti et des risques correspondants.
 
-Compétence
+<sup>3</sup> Les années durant lesquelles aucun audit périodique n’a lieu, les établissements financiers visés à l’al. 1 établissent, à l’intention de la FINMA, un rapport sur la conformité de leurs activités avec les prescriptions légales. Ce rapport peut être remis sous une forme standardisée.
 
-1 Les gestionnaires de fortune et les trustees sont assujettis à la surveillance de la
+<sup>4</sup> La direction de fonds mandate la même société d’audit pour elle-même et pour les fonds de placement qu’elle dirige.
 
-FINMA, qui y associe un organisme de surveillance au sens de la LFINMA21. Est
-réservée la surveillance consolidée exercée par la FINMA conformément aux art. 30
-et 49 de la présente loi ou aux lois sur les marchés financiers au sens de l’art. 1, al. 1,
-LFINMA.
-2 La surveillance courante des gestionnaires de fortune et des trustees est exercée par
+<sup>5</sup> La FINMA peut réaliser elle-même des audits directs.
 
-les organismes de surveillance qui sont au bénéfice d’une autorisation de la FINMA.
-3 Les gestionnaires de fortune collective, les directions de fonds et les maisons de
+###### Art. 64 Obligation de renseigner et d’annoncer en cas de délégation de fonctions importantes
 
-titres sont assujettis à la surveillance de la FINMA.
-4 À défaut d’organisme de surveillance au sens de l’al. 1, la surveillance incombe à
+<sup>1</sup> Lorsqu’un établissement financier délègue des fonctions importantes à d’autres personnes, l’obligation de renseigner et d’annoncer prévue à l’art. 29 LFINMA[^27] s’applique à ces personnes.
 
-la FINMA.
-Art. 62
+<sup>2</sup> La FINMA peut à tout moment effectuer des audits auprès de ces personnes.
 
-Audit des gestionnaires de fortune et des trustees
+###### Art. 65 Suspension du droit de vote
 
-1 Les gestionnaires de fortune et les trustees doivent charger une société d’audit au
+Afin d’assurer l’application de l’art. 11, al. 3 et 5, la FINMA peut suspendre l’exercice du droit de vote attaché aux actions ou parts détenues par des participants qualifiés.
 
-sens de l’art. 43k, al. 1, LFINMA22 d’effectuer un audit annuel, dans la mesure où
-cet audit n’est pas effectué par l’organisme de surveillance lui-même.
-2 L’organisme de surveillance peut porter la fréquence des audits à une fois tous les
+###### Art. 66 Liquidation
 
-quatre ans au plus en fonction de l’activité de l’assujetti et des risques correspondants.
-3 Les années durant lesquelles aucun audit périodique n’a lieu, les gestionnaires de
+<sup>1</sup> En cas de retrait de leur autorisation par la FINMA, les personnes morales, les sociétés en nom collectif et les sociétés en commandite sont dissoutes et les raisons individuelles radiées du registre du commerce.
 
-fortune et les trustees établissent, à l’intention de l’organisme de surveillance, un
+<sup>2</sup> La FINMA désigne le liquidateur et surveille son activité.
 
-21
-22
+<sup>3</sup> Les prescriptions relevant du droit de l’insolvabilité sont réservées.
 
-RS 956.1
-RS 956.1
+###### Art. 67 Mesures relevant du droit de l’insolvabilité
 
-17
+<sup>1</sup> Les dispositions de la LB[^28] concernant les mesures en cas de risque d’insolvabilité et la faillite bancaire s’appliquent par analogie aux directions de fonds et aux maisons de titres.
 
-954.1
+<sup>2</sup> Les dispositions de la LB concernant la garantie des dépôts et les avoirs en déshérence s’appliquent par analogie aux maisons de titres.
 
-Établissements financiers
+# Chapitre 4 Responsabilité et dispositions pénales
 
-rapport sur la conformité de leurs activités avec les prescriptions légales. Ce rapport
-peut être remis sous une forme standardisée.
-Art. 63
+## Section 1 Responsabilité
 
-Audit des gestionnaires de fortune collective, des directions
-de fonds, des maisons de titres, des groupes financiers et
-des conglomérats financiers
+###### Art. 68
 
-1 Les gestionnaires de fortune collective, les directions de fonds, les maisons de
+<sup>1</sup> La responsabilité des établissements financiers et de leurs organes est régie par les dispositions du CO[^29].
 
-titres, les groupes financiers et les conglomérats financiers doivent:
-a.
+<sup>2</sup> Un établissement financier qui délègue à un tiers l’exécution d’une tâche répond du dommage causé par ce dernier, à moins qu’il ne prouve avoir pris en matière de choix, d’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit répondre.
 
-charger une société d’audit agréée par l’ASR conformément à l’art. 9a, al. 1,
-LSR23 d’effectuer un audit annuel au sens de l’art. 24 LFINMA24;
+<sup>3</sup> La direction de fonds répond des actes des personnes auxquelles elle a confié des tâches au sens de l’art. 35, al. 1, comme de ses propres actes.
 
-b.
+## Section 2 Dispositions pénales
 
-faire auditer leurs comptes annuels et, le cas échéant, leurs comptes consolidés par une entreprise de révision soumise à la surveillance de l’État, conformément aux principes de la révision ordinaire inscrits dans le code des
-obligations (CO)25.
+###### Art. 69 Violation du secret professionnel
 
-2 La FINMA peut prévoir un intervalle de plusieurs années entre les audits au sens
+<sup>1</sup>
 
-de l’al. 1, let. a, en fonction de l’activité de l’assujetti et des risques correspondants.
-3 Les années durant lesquelles aucun audit périodique n’a lieu, les établissements
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-financiers visés à l’al. 1 établissent, à l’intention de la FINMA, un rapport sur la
-conformité de leurs activités avec les prescriptions légales. Ce rapport peut être
-remis sous une forme standardisée.
-4 La direction de fonds mandate la même société d’audit pour elle-même et pour les
+- a. révèle un secret qui lui a été confié ou dont il a eu connaissance en sa qualité d’organe, d’employé, de mandataire ou de liquidateur d’un établissement financier;
+- b. tente d’inciter autrui à commettre une telle violation du secret professionnel;
+- c. révèle à d’autres personnes un secret qui lui a été confié en violation de la let. a ou exploite ce secret à son profit ou au profit d’un tiers.
 
-fonds de placement qu’elle dirige.
-5 La FINMA peut réaliser elle-même des audits directs.
+<sup>2</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en agissant selon l’al. 1, let. a ou c.
 
-Art. 64
+<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-Obligation de renseigner et d’annoncer en cas de délégation
-de fonctions importantes
+<sup>4</sup> La violation du secret professionnel demeure punissable alors même que la charge, l’emploi ou l’exercice de la profession a pris fin.
 
-1 Lorsqu’un établissement financier délègue des fonctions importantes à d’autres
+<sup>5</sup> Sont réservées les dispositions de la législation fédérale et cantonale sur l’obligation de témoigner en justice et de renseigner l’autorité.
 
-personnes, l’obligation de renseigner et d’annoncer prévue à l’art. 29 LFINMA26
-s’applique à ces personnes.
-2 La FINMA peut à tout moment effectuer des audits auprès de ces personnes.
+<sup>6</sup> La poursuite et le jugement des infractions réprimées par la présente disposition incombent aux cantons.
 
-Art. 65
-
-Suspension du droit de vote
-
-Afin d’assurer l’application de l’art. 11, al. 3 et 5, la FINMA peut suspendre
-l’exercice du droit de vote attaché aux actions ou parts détenues par des participants
-qualifiés.
-
-23
-24
-25
-26
-
-18
-
-RS 221.302
-RS 956.1
-RS 220
-RS 956.1
-
-Établissements financiers. LF
-
-Art. 66
-
-954.1
-
-Liquidation
-
-1 En cas de retrait de leur autorisation par la FINMA, les personnes morales, les
-
-sociétés en nom collectif et les sociétés en commandite sont dissoutes et les raisons
-individuelles radiées du registre du commerce.
-2 La FINMA désigne le liquidateur et surveille son activité.
-3 Les prescriptions relevant du droit de l’insolvabilité sont réservées.
-
-Art. 67
-
-Mesures relevant du droit de l’insolvabilité
-
-1 Les dispositions de la LB27 concernant les mesures en cas de risque d’insolvabilité
-
-et la faillite bancaire s’appliquent par analogie aux directions de fonds et aux maisons de titres.
-2 Les dispositions de la LB concernant la garantie des dépôts et les avoirs en déshé-
-
-rence s’appliquent par analogie aux maisons de titres.
-
-Chapitre 4
-Section 1
-
-Responsabilité et dispositions pénales
-Responsabilité
-
-Art. 68
-1 La responsabilité des établissements financiers et de leurs organes est régie par les
-
-dispositions du CO28.
-2 Un établissement financier qui délègue à un tiers l’exécution d’une tâche répond
-
-du dommage causé par ce dernier, à moins qu’il ne prouve avoir pris en matière de
-choix, d’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit
-répondre.
-3 La direction de fonds répond des actes des personnes auxquelles elle a confié des
-
-tâches au sens de l’art. 35, al. 1, comme de ses propres actes.
-
-Section 2
-
-Dispositions pénales
-
-Art. 69
-
-Violation du secret professionnel
-
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque, intentionnellement:
-a.
-
-27
-28
-
-révèle un secret qui lui a été confié ou dont il a eu connaissance en sa qualité
-d’organe, d’employé, de mandataire ou de liquidateur d’un établissement financier;
-
-RS 952.0
-RS 220
-
-19
-
-954.1
-
-Établissements financiers
-
-b.
-
-tente d’inciter autrui à commettre une telle violation du secret professionnel;
-
-c.
-
-révèle à d’autres personnes un secret qui lui a été confié en violation de la
-let. a ou exploite ce secret à son profit ou au profit d’un tiers.
-
-2 Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécu-
-
-niaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en
-agissant selon l’al. 1, let. a ou c.
-3 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
-4 La violation du secret professionnel demeure punissable alors même que la charge,
-l’emploi ou l’exercice de la profession a pris fin.
-5 Sont réservées les dispositions de la législation fédérale et cantonale sur l’obliga-
-
-tion de témoigner en justice et de renseigner l’autorité.
-6 La poursuite et le jugement des infractions réprimées par la présente disposition
-
-incombent aux cantons.
-Art. 70
-
-Violation des dispositions sur la protection contre la confusion et
-la tromperie ainsi que des obligations de déclarer
+###### Art. 70 Violation des dispositions sur la protection contre la confusion et la tromperie ainsi que des obligations de déclarer
 
 Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
-a.
 
-enfreint la disposition sur la protection contre la confusion et la tromperie
-(art. 13);
+- a. enfreint la disposition sur la protection contre la confusion et la tromperie (art. 13);
+- b. ne fait pas à la FINMA les déclarations prescrites aux art. 11 et 15, ou fait des déclarations erronées ou tardives.
 
-b.
-
-ne fait pas à la FINMA les déclarations prescrites aux art. 11 et 15, ou fait
-des déclarations erronées ou tardives.
-
-Art. 71
-
-Violation des obligations d’enregistrer et de déclarer
+###### Art. 71 Violation des obligations d’enregistrer et de déclarer
 
 Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
-a.
 
-viole l’obligation d’enregistrer visée à l’art. 50;
+- a. viole l’obligation d’enregistrer visée à l’art. 50;
+- b. viole l’obligation de déclarer visée à l’art. 51.
 
-b.
+# Chapitre 5 Dispositions finales
 
-viole l’obligation de déclarer visée à l’art. 51.
-
-Chapitre 5
-
-Dispositions finales
-
-Art. 72
-
-Dispositions d’exécution
+###### Art. 72 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
-Art. 73
 
-Abrogation et modification d’autres actes
+###### Art. 73 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées dans l’annexe.
 
-20
+###### Art. 74 Dispositions transitoires
 
-Établissements financiers. LF
+<sup>1</sup> Les établissements financiers qui, au moment de l’entrée en vigueur de la présente loi, disposent d’une autorisation en vertu d’une loi sur les marchés financiers citée à l’art. 1, al. 1, LFINMA[^30] pour exercer leur activité sont dispensés d’en demander une nouvelle. Ils doivent satisfaire aux exigences de la présente loi dans le délai d’un an à compter de son entrée en vigueur.
 
-Art. 74
+<sup>2</sup> Les établissements financiers qui ne sont pas soumis à l’obligation d’obtenir une autorisation en vertu de l’ancien droit mais sont tenus d’en obtenir une en vertu de la présente loi doivent s’annoncer à la FINMA dans les six mois qui suivent l’entrée en vigueur. Ils doivent satisfaire aux exigences de la présente loi et demander une autorisation dans les trois ans à compter de l’entrée en vigueur. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation, pour autant qu’ils soient affiliés à un organisme d’autorégulation selon l’art. 24 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^31] et soumis à la surveillance de cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
 
-954.1
+<sup>3</sup> Les gestionnaires de fortune et les trustees qui débutent leur activité dans l’année suivant l’entrée en vigueur de la présente loi doivent s’annoncer sans délai auprès de la FINMA et satisfaire, dès le début de leur activité, aux conditions mises à l’octroi de l’autorisation, à l’exception de celle visée à l’art. 7, al. 2. Ils doivent, au plus tard dans l’année suivant l’autorisation par la FINMA d’un organisme de surveillance au sens de l’art. 43*a* LFINMA, s’affilier à un organisme de surveillance et demander une autorisation. Ils peuvent exercer leur activité jusqu’à ce qu’il soit statué sur l’autorisation, pour autant qu’ils soient affiliés à un organisme d’autorégulation au sens de l’art. 24 LBA et soumis à la surveillance de cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
 
-Dispositions transitoires
+<sup>4</sup> Dans certains cas, la FINMA peut prolonger les délais fixés aux al. 1 et 2.
 
-1 Les établissements financiers qui, au moment de l’entrée en vigueur de la présente
+###### Art. 74a[^32] Coordination avec la modification de la loi sur le blanchiment d’argent dans le cadre de la loi fédérale sur les jeux d’argent du 29 septembre 2017
 
-loi, disposent d’une autorisation en vertu d’une loi sur les marchés financiers citée à
-l’art. 1, al. 1, LFINMA29 pour exercer leur activité sont dispensés d’en demander
-une nouvelle. Ils doivent satisfaire aux exigences de la présente loi dans le délai d’un
-an à compter de son entrée en vigueur.
-2 Les établissements financiers qui ne sont pas soumis à l’obligation d’obtenir une
+... [^33]
 
-autorisation en vertu de l’ancien droit mais sont tenus d’en obtenir une en vertu de la
-présente loi doivent s’annoncer à la FINMA dans les six mois qui suivent l’entrée en
-vigueur. Ils doivent satisfaire aux exigences de la présente loi et demander une
-autorisation dans les trois ans à compter de l’entrée en vigueur. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation, pour autant qu’ils
-soient affiliés à un organisme d’autorégulation selon l’art. 24 de la loi fédérale du
-10 octobre 1997 sur le blanchiment d’argent (LBA)30 et soumis à la surveillance de
-cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
-3 Les gestionnaires de fortune et les trustees qui débutent leur activité dans l’année
+###### Art. 75 Référendum et entrée en vigueur
 
-suivant l’entrée en vigueur de la présente loi doivent s’annoncer sans délai auprès de
-la FINMA et satisfaire, dès le début de leur activité, aux conditions mises à l’octroi
-de l’autorisation, à l’exception de celle visée à l’art. 7, al. 2. Ils doivent, au plus tard
-dans l’année suivant l’autorisation par la FINMA d’un organisme de surveillance au
-sens de l’art. 43a LFINMA, s’affilier à un organisme de surveillance et demander
-une autorisation. Ils peuvent exercer leur activité jusqu’à ce qu’il soit statué sur
-l’autorisation, pour autant qu’ils soient affiliés à un organisme d’autorégulation au
-sens de l’art. 24 LBA et soumis à la surveillance de cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
-4 Dans certains cas, la FINMA peut prolonger les délais fixés aux al. 1 et 2.
+<sup>1</sup> La présente loi est sujette au référendum.
 
-Art. 74a31
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Coordination avec la modification de la loi sur le blanchiment
-d’argent dans le cadre de la loi fédérale sur les jeux d’argent
-du 29 septembre 2017
+<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LSFin[^34].
 
-... 32
-Art. 75
+<sup>4</sup>
 
-Référendum et entrée en vigueur
+Le Conseil fédéral peut mettre en vigueur les dispositions suivantes de manière anticipée:
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 La présente loi n’entre en vigueur qu’avec la LSFin33.
+- a. les modifications de la loi fédérale du 23 mars 2001 sur le crédit à la consommation[^35] (annexe ch. 2);
+- b. art. 9*a*, al. 4<sup>bis</sup>, LSR[^36] (annexe ch. 3);
+- c. art. 1*a*, 1*b*, 47, al. 1, let. a, et 52*a* LB[^37] (annexe ch. 14);
+- d. art. 2, al. 2, let. a, LBA[^38] (annexe ch. 15), et
+- e. art. 4, 5 et 15, al. 2, let. a, LFINMA[^39] (annexe ch. 16).
 
-29
-30
-31
-32
-33
+<sup>5</sup> L’art. 15, al. 2, let. a, LFINMA s’applique jusqu’à l’entrée en vigueur de l’art. 15, al. 2, let. a<sup>bis</sup>, LFINMA (annexe ch. 16).
 
-RS 956.1
-RS 955.0
-Introduit par l’erratum de la CdR de l’Ass. féd. du 24 sept. 2019 (RO 2019 5065).
-La disp. de coordination peut être consultée au RO 2019 5065.
-RS 950.1; FF 2018 3733
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^40]
 
-21
-
-954.1
-
-Établissements financiers
-
-4 Le Conseil fédéral peut mettre en vigueur les dispositions suivantes de manière
-
-anticipée:
-a.
-
-les modifications de la loi fédérale du 23 mars 2001 sur le crédit à la consommation34 (annexe ch. 2);
-
-b.
-
-art. 9a, al. 4bis, LSR35 (annexe ch. 3);
-
-c.
-
-art. 1a, 1b, 47, al. 1, let. a, et 52a LB36 (annexe ch. 14);
-
-d.
-
-art. 2, al. 2, let. a, LBA37 (annexe ch. 15), et
-
-e.
-
-art. 4, 5 et 15, al. 2, let. a, LFINMA38 (annexe ch. 16).
-
-5 L’art. 15, al. 2, let. a, LFINMA s’applique jusqu’à l’entrée en vigueur de l’art. 15,
-
-al. 2, let. abis, LFINMA (annexe ch. 16).
-Date de l’entrée en vigueur: 1er janvier 202039
-
-34
-35
-36
-37
-38
-39
-
-22
-
-RS 221.214.1
-RS 221.302
-RS 952.0
-RS 955.0
-RS 956.1
-O du 6 nov. 2019 (RO 2019 4631).
-
-Établissements financiers. LF
-
-954.1
 Annexe
+
 (art. 73)
 
-Abrogation et modification d’autres actes
+# Abrogation et modification d’autres actes
+
 I
-La loi du 24 mars 1995 sur les bourses40 est abrogée.
+
+La loi du 24 mars 1995 sur les bourses[^41] est abrogée.
+
 II
+
 Les actes mentionnés ci-après sont modifiés comme suit:
-...41
 
-40
+...[^42]
 
-41
-
-RO 1997 68 2044, 2005 5269 annexe ch. II 7, 2006 2197 annexe ch. 146, 2008 5207
-annexe ch. 16 6257, 2012 6679 annexe ch. 8, 2013 1103, 2014 4073 annexe ch. 6,
-2015 1535, ch. I 3 5339 annexe ch. 11
-Les mod. peuvent être consultées au RO 2018 5247.
-
-23
-
-954.1
-
-24
-
-Établissements financiers
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2015 8101
+[^4]: RS 311.0
+[^5]: RS 935.61
+[^6]: RS 961.01
+[^7]: RS 831.40
+[^8]: RS 952.0
+[^9]: RS 952.0
+[^10]: RS 956.1
+[^11]: RS 952.0
+[^12]: RS 950.1
+[^13]: RS 950.1
+[^14]: RS 0.221.371
+[^15]: RS 951.31
+[^16]: RS 172.021
+[^17]: RS 952.0
+[^18]: RS 952.0
+[^19]: RS 952.0
+[^20]: RS 952.0
+[^21]: RS 221.302
+[^22]: RS 956.1
+[^23]: RS 956.1
+[^24]: RS 221.302
+[^25]: RS 956.1
+[^26]: RS 220
+[^27]: RS 956.1
+[^28]: RS 952.0
+[^29]: RS 220
+[^30]: RS 956.1
+[^31]: RS 955.0
+[^32]: Introduit par l’erratum de la CdR de l’Ass. féd. du 24 sept. 2019 (RO 2019 5065). Erratum de la CdR de l’Ass. féd. du 31 janvier 2020, publié le 18 fév. 2020 (RO 2020 501).
+[^33]: Les disp. de coordination peuvent être consultées au RO 2019 5065 et 2020 501.
+[^34]: RS 950.1; FF 2018 3733
+[^35]: RS 221.214.1
+[^36]: RS 221.302
+[^37]: RS 952.0
+[^38]: RS 955.0
+[^39]: RS 956.1
+[^40]: O du 6 nov. 2019 (RO 2019 4631).
+[^41]: [RO 1997 68 2044, 2005 5269 annexe ch. II 7, 2006 2197 annexe ch. 146, 2008 5207 annexe ch. 16 6257, 2012 6679 annexe ch. 8, 2013 1103, 2014 4073 annexe ch. 6, 2015 1535, ch. I 3 5339 annexe ch. 11]
+[^42]: Les mod. peuvent être consultées au RO 2018 5247.
