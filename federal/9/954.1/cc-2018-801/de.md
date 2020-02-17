@@ -5,1514 +5,759 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Bundesgesetz vom 15. Juni 2018 über die Finanzinstitute (Finanzinstitutsgesetz, FINIG)"
 short: "FINIG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-801-20200101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20200218/de/xml/fedlex-data-admin-ch-eli-cc-2018-801-20200218-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Finanzinstitute
-
 954.1
+
+Bundesgesetz<br>über die Finanzinstitute
 
 (Finanzinstitutsgesetz, FINIG)
-vom 15. Juni 2018 (Stand am 1. Januar 2020)
+
+vom 15. Juni 2018 (Stand am 18. Februar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 95 und 98 Absätze 1 und 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 4. November 20152,
+
+gestützt auf die Artikel 95 und 98 Absätze 1 und 2 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 4. November 2015[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-1. Abschnitt: Gegenstand, Zweck und Geltungsbereich
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+## 1. Abschnitt: Gegenstand, Zweck und Geltungsbereich
 
-1 Dieses Gesetz regelt die Anforderungen an die Tätigkeit der Finanzinstitute.
-2 Es bezweckt den Schutz der Anlegerinnen und Anleger sowie der Kundinnen und
+###### Art. 1 Gegenstand und Zweck
 
-Kunden von Finanzinstituten und die Gewährleistung der Funktionsfähigkeit des
-Finanzmarkts.
-Art. 2
+<sup>1</sup> Dieses Gesetz regelt die Anforderungen an die Tätigkeit der Finanzinstitute.
 
-Geltungsbereich
+<sup>2</sup> Es bezweckt den Schutz der Anlegerinnen und Anleger sowie der Kundinnen und Kunden von Finanzinstituten und die Gewährleistung der Funktionsfähigkeit des Finanzmarkts.
 
-1 Finanzinstitute im Sinne dieses Gesetzes sind, unabhängig von der Rechtsform:
+###### Art. 2 Geltungsbereich
 
-a.
+<sup>1</sup>
 
-Vermögensverwalter (Art. 17 Abs. 1);
+Finanzinstitute im Sinne dieses Gesetzes sind, unabhängig von der Rechtsform:
 
-b.
+- a. Vermögensverwalter (Art. 17 Abs. 1);
+- b. Trustees (Art. 17 Abs. 2);
+- c. Verwalter von Kollektivvermögen (Art. 24);
+- d. Fondsleitungen (Art. 32);
+- e. Wertpapierhäuser (Art. 41).
 
-Trustees (Art. 17 Abs. 2);
+<sup>2</sup>
 
-c.
+Diesem Gesetz nicht unterstellt sind:
 
-Verwalter von Kollektivvermögen (Art. 24);
+- a. Personen, die ausschliesslich Vermögenswerte von mit ihnen wirtschaftlich oder familiär verbundenen Personen verwalten;
+- b. Personen, die ausschliesslich Vermögenswerte im Rahmen von Arbeitnehmerbeteiligungsplänen verwalten;
+- c. Anwältinnen und Anwälte, Notarinnen und Notare und ihre Hilfspersonen, soweit die Tätigkeit dem Berufsgeheimnis nach Artikel 321 des Strafgesetzbuches[^3] oder Artikel 13 des Anwaltsgesetzes vom 23. Juni 2000[^4] untersteht, sowie die juristische Person, in welcher diese Personen organisiert sind;
+- d. Personen, die im Rahmen eines gesetzlich geregelten Mandats Vermögen verwalten;
+- e. die Schweizerische Nationalbank und die Bank für Internationalen Zahlungsausgleich;
+- f. Vorsorgeeinrichtungen und andere Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen (Vorsorgeeinrichtungen), patronale Stiftungen (patronale Wohlfahrtsfonds), Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten sowie Arbeitgeber- und Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten;
+- g. Sozialversicherungseinrichtungen und Ausgleichskassen;
+- h. Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^5];
+- i. öffentlich-rechtliche Versicherungseinrichtungen nach Artikel 67 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge;
+- j. Banken im Sinne des Bankengesetzes vom 8. November 1934[^7] (BankG).
 
-d.
+###### Art. 3 Gewerbsmässigkeit
 
-Fondsleitungen (Art. 32);
+Gewerbsmässigkeit im Sinne dieses Gesetzes ist gegeben, wenn eine selbstständige, auf dauernden Erwerb ausgerichtete wirtschaftliche Tätigkeit vorliegt.
 
-e.
+###### Art. 4 Konzernobergesellschaften und wesentliche Gruppengesellschaften
 
-Wertpapierhäuser (Art. 41).
+<sup>1</sup>
 
-2 Diesem Gesetz nicht unterstellt sind:
+Den insolvenzrechtlichen Massnahmen nach Artikel 67 Absatz 1 unterstehen, soweit sie nicht im Rahmen der Aufsicht über das Einzelinstitut der Konkurszuständigkeit der Eidgenössischen Finanzmarktaufsicht (FINMA) unterstehen:
 
-a.
+- a. in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe oder eines Finanzkonglomerats;
+- b. diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche Gruppengesellschaften).
 
-Personen, die ausschliesslich Vermögenswerte von mit ihnen wirtschaftlich
-oder familiär verbundenen Personen verwalten;
+<sup>2</sup> Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
 
-b.
+<sup>3</sup> Die FINMA bezeichnet die wesentlichen Gruppengesellschaften und führt darüber ein Verzeichnis. Dieses ist öffentlich zugänglich.
 
-Personen, die ausschliesslich Vermögenswerte im Rahmen von Arbeitnehmerbeteiligungsplänen verwalten;
+## 2. Abschnitt: Gemeinsame Bestimmungen
 
-c.
+###### Art. 5 Bewilligungspflicht
 
-Anwältinnen und Anwälte, Notarinnen und Notare und ihre Hilfspersonen,
-soweit die Tätigkeit dem Berufsgeheimnis nach Artikel 321 des Strafgesetz-
+<sup>1</sup> Finanzinstitute nach Artikel 2 Absatz 1 benötigen eine Bewilligung der FINMA.
 
-AS 2018 5247
-1
-SR 101
-2
-BBl 2015 8901
+<sup>2</sup> Sie dürfen sich erst nach Erteilung der Bewilligung in das Handelsregister eintragen lassen.
 
-1
+<sup>3</sup> Finanzinstitute nach Artikel 2 Absatz 1 Buchstabe c, die in der Schweiz bereits einer gleichwertigen staatlichen Aufsicht unterstehen, sind von der Bewilligungspflicht befreit.
 
-954.1
+###### Art. 6 Bewilligungskaskade
 
-Finanzinstitute
+<sup>1</sup> Die Bewilligung zur Tätigkeit als Bank im Sinne des BankG[^8] ermächtigt auch zur Tätigkeit als Wertpapierhaus, als Verwalter von Kollektivvermögen, als Vermögensverwalter und als Trustee.
 
-buches3 oder Artikel 13 des Anwaltsgesetzes vom 23. Juni 20004 untersteht,
-sowie die juristische Person, in welcher diese Personen organisiert sind;
-d.
+<sup>2</sup> Die Bewilligung zur Tätigkeit als Wertpapierhaus ermächtigt auch zur Tätigkeit als Verwalter von Kollektivvermögen, als Vermögensverwalter und als Trustee.
 
-Personen, die im Rahmen eines gesetzlich geregelten Mandats Vermögen
-verwalten;
+<sup>3</sup> Die Bewilligung zur Tätigkeit als Fondsleitung ermächtigt auch zur Tätigkeit als Verwalter von Kollektivvermögen und als Vermögensverwalter.
 
-e.
+<sup>4</sup> Die Bewilligung zur Tätigkeit als Verwalter von Kollektivvermögen ermächtigt auch zur Tätigkeit als Vermögensverwalter.
 
-die Schweizerische Nationalbank und die Bank für Internationalen Zahlungsausgleich;
+###### Art. 7 Bewilligungsvoraussetzungen
 
-f.
+<sup>1</sup> Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und die für die einzelnen Finanzinstitute anwendbaren besonderen Voraussetzungen erfüllt.
 
-Vorsorgeeinrichtungen und andere Einrichtungen, die nach ihrem Zweck der
-beruflichen Vorsorge dienen (Vorsorgeeinrichtungen), patronale Stiftungen
-(patronale Wohlfahrtsfonds), Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten sowie Arbeitgeber- und Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten;
+<sup>2</sup> Vermögensverwalter und Trustees müssen mit dem Bewilligungsgesuch den Nachweis erbringen, dass sie von einer Aufsichtsorganisation nach Artikel 43*a*des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^9] (FINMAG) beaufsichtigt werden.
 
-g.
+<sup>3</sup> Der Bundesrat kann zusätzliche Bewilligungsvoraussetzungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist.
 
-Sozialversicherungseinrichtungen und Ausgleichskassen;
+###### Art. 8 Änderung der Tatsachen
 
-h.
+<sup>1</sup> Das Finanzinstitut meldet der FINMA jegliche Änderung von Tatsachen, die der Bewilligung zugrunde liegen.
 
-Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes
-vom 17. Dezember 20045;
+<sup>2</sup> Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der Tätigkeit vorgängig die Bewilligung der FINMA einzuholen.
 
-i.
+###### Art. 9 Organisation
 
-öffentlich-rechtliche Versicherungseinrichtungen nach Artikel 67 Absatz 1
-des Bundesgesetzes vom 25. Juni 19826 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge;
+<sup>1</sup> Das Finanzinstitut muss angemessene Regeln zur Unternehmensführung festlegen und so organisiert sein, dass es die gesetzlichen Pflichten erfüllen kann.
 
-j.
+<sup>2</sup> Es identifiziert, misst, steuert und überwacht seine Risiken einschliesslich der Rechts- und Reputationsrisiken und sorgt für wirksame interne Kontrollen.
 
-Banken im Sinne des Bankengesetzes vom 8. November 19347 (BankG).
+<sup>3</sup> Der Bundesrat legt die Mindestanforderungen an die Organisation der Finanzinstitute fest und trägt dabei namentlich den unterschiedlichen Geschäftstätigkeiten und Unternehmensgrössen sowie den Risiken der Finanzinstitute Rechnung.
 
-Art. 3
+###### Art. 10 Ort der Leitung
 
-Gewerbsmässigkeit
+<sup>1</sup> Das Finanzinstitut muss tatsächlich von der Schweiz aus geleitet werden. Ausgenommen sind allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern das Finanzinstitut Teil einer Finanzgruppe bildet, welche einer angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.
 
-Gewerbsmässigkeit im Sinne dieses Gesetzes ist gegeben, wenn eine selbstständige,
-auf dauernden Erwerb ausgerichtete wirtschaftliche Tätigkeit vorliegt.
-Art. 4
+<sup>2</sup> Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich aus-üben können.
 
-Konzernobergesellschaften und wesentliche Gruppengesellschaften
+###### Art. 11 Gewähr
 
-1 Den
+<sup>1</sup> Das Finanzinstitut und die mit der Verwaltung und Geschäftsführung des Finanz-instituts betrauten Personen müssen Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
 
-insolvenzrechtlichen Massnahmen nach Artikel 67 Absatz 1 unterstehen,
-soweit sie nicht im Rahmen der Aufsicht über das Einzelinstitut der Konkurszuständigkeit der Eidgenössischen Finanzmarktaufsicht (FINMA) unterstehen:
-a.
+<sup>2</sup> Die mit der Verwaltung und Geschäftsführung des Finanzinstituts betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen.
 
-in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe
-oder eines Finanzkonglomerats;
+<sup>3</sup> Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt.
 
-b.
+<sup>4</sup> Als an einem Finanzinstitut qualifiziert beteiligt gilt, wer an ihm direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen beteiligt ist oder seine Geschäftstätigkeit auf andere Weise massgebend beeinflussen kann.
 
-diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche
-Gruppengesellschaften).
+<sup>5</sup> Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einem Finanzinstitut erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden.
 
-2 Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
-3 Die FINMA bezeichnet die wesentlichen Gruppengesellschaften und führt darüber
+<sup>6</sup> Das Finanzinstitut meldet der FINMA die Personen, welche die Voraussetzungen nach Absatz 5 erfüllen, sobald es davon Kenntnis erhält.
 
-ein Verzeichnis. Dieses ist öffentlich zugänglich.
+<sup>7</sup> Ausgenommen von den Absätzen 5 und 6 sind Vermögensverwalter und Trustees.
 
-3
-4
-5
-6
-7
+<sup>8</sup> An Vermögensverwaltern und Trustees qualifiziert Beteiligten ist es gestattet, die Geschäftsführung auszuüben.
 
-2
+###### Art. 12 Öffentliches Angebot von Effekten auf dem Primärmarkt
 
-SR 311.0
-SR 935.61
-SR 961.01
-SR 831.40
-SR 952.0
+Wer hauptsächlich im Finanzbereich tätig ist, darf folgende Tätigkeiten nur ausüben, wenn er über eine Bewilligung als Wertpapierhaus nach diesem Gesetz oder als Bank nach dem BankG[^10] verfügt:
 
-Finanzinstitutsgesetz
+- a. gewerbsmässig Effekten, die von Drittpersonen ausgegeben werden, übernehmen und auf dem Primärmarkt öffentlich anbieten;
+- b. gewerbsmässig Derivate in Form von Effekten schaffen und auf dem Primärmarkt öffentlich anbieten.
 
-954.1
+###### Art. 13 Schutz vor Verwechslung und Täuschung
 
-2. Abschnitt: Gemeinsame Bestimmungen
-Art. 5
+<sup>1</sup> Die Bezeichnung des Finanzinstituts darf nicht zu Verwechslung oder Täuschung Anlass geben.
 
-Bewilligungspflicht
+<sup>2</sup> Die Bezeichnungen «Vermögensverwalter», «Trustee», «Verwalter von Kollektivvermögen», «Fondsleitung» oder «Wertpapierhaus» dürfen Personen nur dann allein oder in Wortverbindungen in der Firma, in der Umschreibung des Geschäftszwecks oder in Geschäftsunterlagen verwenden, wenn sie über die entsprechende Bewilligung verfügen. Vorbehalten bleiben die Artikel 52 Absatz 3 und 58 Absatz 3.
 
-1 Finanzinstitute nach Artikel 2 Absatz 1 benötigen eine Bewilligung der FINMA.
-2 Sie dürfen sich erst nach Erteilung der Bewilligung in das Handelsregister eintra-
+###### Art. 14 Übertragung von Aufgaben
 
-gen lassen.
-3 Finanzinstitute nach Artikel 2 Absatz 1 Buchstabe c, die in der Schweiz bereits
+<sup>1</sup> Finanzinstitute dürfen eine Aufgabe nur Dritten übertragen, die über die für diese Tätigkeit notwendigen Fähigkeiten, Kenntnisse und Erfahrungen und über die erforderlichen Bewilligungen verfügen. Sie instruieren und überwachen die beigezogenen Dritten sorgfältig.
 
-einer gleichwertigen staatlichen Aufsicht unterstehen, sind von der Bewilligungspflicht befreit.
-Art. 6
+<sup>2</sup> Die FINMA kann die Übertragung von Anlageentscheiden an eine Person im Ausland davon abhängig machen, dass zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde eine Vereinbarung über die Zusammenarbeit und den Informationsaustausch abgeschlossen wird, namentlich wenn das ausländische Recht den Abschluss einer solchen Vereinbarung verlangt.
 
-Bewilligungskaskade
-
-1 Die Bewilligung zur Tätigkeit als Bank im Sinne des BankG8 ermächtigt auch zur
-
-Tätigkeit als Wertpapierhaus, als Verwalter von Kollektivvermögen, als Vermögensverwalter und als Trustee.
-2 Die Bewilligung zur Tätigkeit als Wertpapierhaus ermächtigt auch zur Tätigkeit als
-
-Verwalter von Kollektivvermögen, als Vermögensverwalter und als Trustee.
-3 Die Bewilligung zur Tätigkeit als Fondsleitung ermächtigt auch zur Tätigkeit als
-
-Verwalter von Kollektivvermögen und als Vermögensverwalter.
-4 Die Bewilligung zur Tätigkeit als Verwalter von Kollektivvermögen ermächtigt
-
-auch zur Tätigkeit als Vermögensverwalter.
-Art. 7
-
-Bewilligungsvoraussetzungen
-
-1 Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und
-
-die für die einzelnen Finanzinstitute anwendbaren besonderen Voraussetzungen
-erfüllt.
-2 Vermögensverwalter
-
-und Trustees müssen mit dem Bewilligungsgesuch den
-Nachweis erbringen, dass sie von einer Aufsichtsorganisation nach Artikel 43a des
-Finanzmarktaufsichtsgesetzes vom 22. Juni 20079 (FINMAG) beaufsichtigt werden.
-
-3 Der Bundesrat kann zusätzliche Bewilligungsvoraussetzungen festlegen, falls dies
-
-zur Umsetzung anerkannter internationaler Standards notwendig ist.
-Art. 8
-
-Änderung der Tatsachen
-
-1 Das Finanzinstitut meldet der FINMA jegliche Änderung von Tatsachen, die der
-
-Bewilligung zugrunde liegen.
-2 Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der
-
-Tätigkeit vorgängig die Bewilligung der FINMA einzuholen.
-
-8
-9
-
-SR 952.0
-SR 956.1
-
-3
-
-954.1
-Art. 9
-
-Finanzinstitute
-
-Organisation
-
-1 Das Finanzinstitut muss angemessene Regeln zur Unternehmensführung festlegen
-
-und so organisiert sein, dass es die gesetzlichen Pflichten erfüllen kann.
-2 Es
-
-identifiziert, misst, steuert und überwacht seine Risiken einschliesslich der
-Rechts- und Reputationsrisiken und sorgt für wirksame interne Kontrollen.
-
-3 Der Bundesrat legt die Mindestanforderungen an die Organisation der Finanzinsti-
-
-tute fest und trägt dabei namentlich den unterschiedlichen Geschäftstätigkeiten und
-Unternehmensgrössen sowie den Risiken der Finanzinstitute Rechnung.
-Art. 10
-
-Ort der Leitung
-
-1 Das Finanzinstitut muss tatsächlich von der Schweiz aus geleitet werden. Ausge-
-
-nommen sind allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern das Finanzinstitut Teil einer Finanzgruppe bildet, welche einer
-angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.
-2 Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an
-
-einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können.
-Art. 11
-
-Gewähr
-
-1 Das Finanzinstitut und die mit der Verwaltung und Geschäftsführung des Finanz-
-
-instituts betrauten Personen müssen Gewähr für eine einwandfreie Geschäftstätigkeit
-bieten.
-2 Die mit der Verwaltung und Geschäftsführung des Finanzinstituts betrauten Perso-
-
-nen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen.
-3 Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten
-
-Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer
-umsichtigen und soliden Geschäftstätigkeit auswirkt.
-4 Als an einem Finanzinstitut qualifiziert beteiligt gilt, wer an ihm direkt oder indi-
-
-rekt mit mindestens 10 Prozent des Kapitals oder der Stimmen beteiligt ist oder
-seine Geschäftstätigkeit auf andere Weise massgebend beeinflussen kann.
-5 Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt
-
-eine qualifizierte Beteiligung nach Absatz 4 an einem Finanzinstitut erwirbt oder
-veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so
-vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des
-Kapitals oder der Stimmen erreicht, über- oder unterschritten werden.
-6 Das Finanzinstitut meldet der FINMA die Personen, welche die Voraussetzungen
-
-nach Absatz 5 erfüllen, sobald es davon Kenntnis erhält.
-7 Ausgenommen von den Absätzen 5 und 6 sind Vermögensverwalter und Trustees.
-
-4
-
-Finanzinstitutsgesetz
-
-954.1
-
-8 An Vermögensverwaltern und Trustees qualifiziert Beteiligten ist es gestattet, die
-
-Geschäftsführung auszuüben.
-Art. 12
-
-Öffentliches Angebot von Effekten auf dem Primärmarkt
-
-Wer hauptsächlich im Finanzbereich tätig ist, darf folgende Tätigkeiten nur ausüben,
-wenn er über eine Bewilligung als Wertpapierhaus nach diesem Gesetz oder als
-Bank nach dem BankG10 verfügt:
-a.
-
-gewerbsmässig Effekten, die von Drittpersonen ausgegeben werden, übernehmen und auf dem Primärmarkt öffentlich anbieten;
-
-b.
-
-gewerbsmässig Derivate in Form von Effekten schaffen und auf dem Primärmarkt öffentlich anbieten.
-
-Art. 13
-
-Schutz vor Verwechslung und Täuschung
-
-1 Die Bezeichnung des Finanzinstituts darf nicht zu Verwechslung oder Täuschung
-
-Anlass geben.
-2 Die Bezeichnungen «Vermögensverwalter», «Trustee», «Verwalter von Kollektiv-
-
-vermögen», «Fondsleitung» oder «Wertpapierhaus» dürfen Personen nur dann allein
-oder in Wortverbindungen in der Firma, in der Umschreibung des Geschäftszwecks
-oder in Geschäftsunterlagen verwenden, wenn sie über die entsprechende Bewilligung verfügen. Vorbehalten bleiben die Artikel 52 Absatz 3 und 58 Absatz 3.
-Art. 14
-
-Übertragung von Aufgaben
-
-1 Finanzinstitute dürfen eine Aufgabe nur Dritten übertragen, die über die für diese
-
-Tätigkeit notwendigen Fähigkeiten, Kenntnisse und Erfahrungen und über die erforderlichen Bewilligungen verfügen. Sie instruieren und überwachen die beigezogenen
-Dritten sorgfältig.
-2 Die FINMA kann die Übertragung von Anlageentscheiden an eine Person im
-
-Ausland davon abhängig machen, dass zwischen der FINMA und der zuständigen
-ausländischen Aufsichtsbehörde eine Vereinbarung über die Zusammenarbeit und
-den Informationsaustausch abgeschlossen wird, namentlich wenn das ausländische
-Recht den Abschluss einer solchen Vereinbarung verlangt.
-Art. 15
-
-Auslandgeschäft
+###### Art. 15 Auslandgeschäft
 
 Ein Finanzinstitut erstattet der FINMA Meldung, bevor es:
 
-10
+- a. im Ausland eine Tochtergesellschaft, eine Zweigniederlassung oder eine Vertretung errichtet, erwirbt oder aufgibt;
+- b. eine qualifizierte Beteiligung an einer ausländischen Gesellschaft erwirbt oder aufgibt.
 
-a.
+###### Art. 16 Ombudsstelle
 
-im Ausland eine Tochtergesellschaft, eine Zweigniederlassung oder eine
-Vertretung errichtet, erwirbt oder aufgibt;
+<sup>1</sup> Finanzinstitute müssen sich spätestens mit Aufnahme ihrer Tätigkeit einer Ombudsstelle anschliessen.
 
-b.
+<sup>2</sup> Die Bestimmungen des 5. Titels des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^11] (FIDLEG) über die Ombudsstellen gelten sinngemäss.
 
-eine qualifizierte Beteiligung an einer ausländischen Gesellschaft erwirbt
-oder aufgibt.
+# 2. Kapitel: Finanzinstitute
 
-SR 952.0
+## 1. Abschnitt: Vermögensverwalter und Trustees
 
-5
+###### Art. 17 Begriffe
 
-954.1
-Art. 16
+<sup>1</sup> Als Vermögensverwalter gilt, wer gestützt auf einen Auftrag gewerbsmässig im Namen und für Rechnung der Kundinnen und Kunden über deren Vermögenswerte im Sinne von Artikel 3 Buchstabe c Ziffern 1–4 FIDLEG[^12] verfügen kann.
 
-Finanzinstitute
+<sup>2</sup> Als Trustee gilt, wer gestützt auf die Errichtungsurkunde eines Trusts im Sinne des Übereinkommens vom 1. Juli 1985[^13] über das auf Trusts anzuwendende Recht und über ihre Anerkennung gewerbsmässig Sondervermögen zugunsten der Begünstigten oder für einen bestimmten Zweck verwaltet oder darüber verfügt.
 
-Ombudsstelle
+###### Art. 18 Rechtsform
 
-1 Finanzinstitute müssen sich spätestens mit Aufnahme ihrer Tätigkeit einer Om-
+<sup>1</sup>
 
-budsstelle anschliessen.
-2 Die Bestimmungen des 5. Titels des Finanzdienstleistungsgesetzes vom 15. Juni
+Vermögensverwalter und Trustees mit Sitz oder Wohnsitz in der Schweiz müssen eine der folgenden Rechtsformen aufweisen:
 
-201811 (FIDLEG) über die Ombudsstellen gelten sinngemäss.
+- a. Einzelunternehmen;
+- b. Handelsgesellschaft;
+- c. Genossenschaft.
 
-2. Kapitel: Finanzinstitute
-1. Abschnitt: Vermögensverwalter und Trustees
-Art. 17
+<sup>2</sup> Vermögensverwalter und Trustees sind verpflichtet, sich in das Handelsregister eintragen zu lassen.
 
-Begriffe
+###### Art. 19 Aufgaben
 
-1 Als Vermögensverwalter gilt, wer gestützt auf einen Auftrag gewerbsmässig im
+<sup>1</sup> Der Vermögensverwalter verwaltet individuelle Portfolios.
 
-Namen und für Rechnung der Kundinnen und Kunden über deren Vermögenswerte
-im Sinne von Artikel 3 Buchstabe c Ziffern 1–4 FIDLEG12 verfügen kann.
-2 Als Trustee gilt, wer gestützt auf die Errichtungsurkunde eines Trusts im Sinne des
-Übereinkommens vom 1. Juli 198513 über das auf Trusts anzuwendende Recht und
-über ihre Anerkennung gewerbsmässig Sondervermögen zugunsten der Begünstigten oder für einen bestimmten Zweck verwaltet oder darüber verfügt.
+<sup>2</sup> Der Trustee verwaltet das Sondervermögen, sorgt für dessen Werterhaltung und verwendet es zweckgebunden.
 
-Art. 18
+<sup>3</sup>
 
-Rechtsform
+Vermögensverwalter und Trustees können zusätzlich insbesondere folgende Dienstleistungen erbringen:
 
-1 Vermögensverwalter und Trustees mit Sitz oder Wohnsitz in der Schweiz müssen
+- a. Anlageberatung;
+- b. Portfolioanalyse;
+- c. Anbieten von Finanzinstrumenten.
 
-eine der folgenden Rechtsformen aufweisen:
-a.
+###### Art. 20 Qualifizierte Geschäftsführerinnen und Geschäftsführer
 
-Einzelunternehmen;
+<sup>1</sup> Die Geschäftsführung eines Vermögensverwalters oder Trustees muss aus mindestens zwei qualifizierten Personen bestehen.
 
-b.
+<sup>2</sup> Die Geschäftsführung kann aus nur einer qualifizierten Person bestehen, wenn nachgewiesen wird, dass die ordnungsgemässe Fortführung des Geschäftsbetriebs gewährleistet ist.
 
-Handelsgesellschaft;
+<sup>3</sup> Eine Person ist für die Geschäftsführung qualifiziert, wenn sie über eine der Tätigkeit des Vermögensverwalters oder Trustees angemessene Ausbildung und im Zeitpunkt der Übernahme der Geschäftsführung über eine genügende Berufserfahrung in der Vermögensverwaltung für Dritte oder im Rahmen von Trusts verfügt. Der Bundesrat regelt die Einzelheiten.
 
-c.
+###### Art. 21 Risikomanagement und interne Kontrolle
 
-Genossenschaft.
+<sup>1</sup> Vermögensverwalter und Trustees müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet *(Compliance)*.
 
-2 Vermögensverwalter und Trustees sind verpflichtet, sich in das Handelsregister
+<sup>2</sup> Die Aufgaben des Risikomanagements und der internen Kontrolle können von einer qualifizierten Geschäftsführerin oder einem qualifizierten Geschäftsführer wahrgenommen werden oder an entsprechend qualifizierte Mitarbeitende oder an eine qualifizierte externe Stelle delegiert werden.
 
-eintragen zu lassen.
-Art. 19
+<sup>3</sup> Personen, die Aufgaben des Risikomanagements oder der internen Kontrolle wahrnehmen, dürfen nicht in die Tätigkeiten eingebunden werden, die sie überwachen.
 
-Aufgaben
+###### Art. 22 Mindestkapital und Sicherheiten
 
-1 Der Vermögensverwalter verwaltet individuelle Portfolios.
-2 Der Trustee verwaltet das Sondervermögen, sorgt für dessen Werterhaltung und
+<sup>1</sup> Das Mindestkapital von Vermögensverwaltern und Trustees muss 100 000 Franken betragen und bar einbezahlt sein. Es ist dauernd einzuhalten.
 
-verwendet es zweckgebunden.
-3 Vermögensverwalter
+<sup>2</sup> Die Vermögensverwalter und Trustees müssen überdies über angemessene Sicherheiten verfügen oder eine Berufshaftpflichtversicherung abschliessen.
 
-und Trustees können zusätzlich insbesondere folgende
-Dienstleistungen erbringen:
+<sup>3</sup> Der Bundesrat legt die Mindestbeträge für die Sicherheiten und die Versicherungssumme der Berufshaftpflichtversicherung fest.
 
-11
-12
-13
+###### Art. 23 Eigenmittel
 
-6
+<sup>1</sup> Vermögensverwalter und Trustees haben über angemessene Eigenmittel zu verfügen.
 
-a.
+<sup>2</sup> Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen.
 
-Anlageberatung;
+## 2. Abschnitt: Verwalter von Kollektivvermögen
 
-b.
+###### Art. 24 Begriff
 
-Portfolioanalyse;
+<sup>1</sup>
 
-SR 950.1
-SR 950.1
-SR 0.221.371
+Als Verwalter von Kollektivvermögen gilt, wer gewerbsmässig Vermögenswerte verwaltet im Namen und für Rechnung von:
 
-Finanzinstitutsgesetz
+- a. kollektiven Kapitalanlagen;
+- b. Vorsorgeeinrichtungen.
 
-c.
-Art. 20
+<sup>2</sup>
 
-954.1
+Als Vermögensverwalter im Sinne von Artikel 17 Absatz 1 gelten:
 
-Anbieten von Finanzinstrumenten.
-Qualifizierte Geschäftsführerinnen und Geschäftsführer
+- a.
+  Verwalter von Kollektivvermögen nach Absatz 1 Buchstabe a, deren Anlegerinnen und Anleger im Sinne von Artikel 10 Absatz 3 oder 3<sup>ter</sup> des Kollektivanlagengesetzes vom 23. Juni 2006[^14] qualifiziert sind und die eine der folgenden Voraussetzungen erfüllen:
+  - 1. Die verwalteten Vermögenswerte der kollektiven Kapitalanlagen, ein-schliesslich der durch Einsatz von Finanzinstrumenten mit Hebelwirkung erworbenen Vermögenswerte, betragen insgesamt höchstens 100 Millionen Franken.
+  - 2. Die verwalteten Vermögenswerte der kollektiven Kapitalanlagen betragen insgesamt höchstens 500 Millionen Franken und enthalten keine Finanzinstrumente mit Hebelwirkung; die kollektiven Kapitalanlagen gewähren kein Anrecht auf Rückzahlung in den ersten fünf Jahren nach der Tätigung der ersten Anlage.
+- b. Verwalter von Kollektivvermögen nach Absatz 1 Buchstabe b, die Vermögenswerte von Vorsorgeeinrichtungen von insgesamt höchstens 100 Millionen Franken und im obligatorischen Bereich zudem höchstens 20 Prozent der Vermögenswerte einer einzelnen Vorsorgeeinrichtung verwalten.
 
-1 Die Geschäftsführung eines Vermögensverwalters oder Trustees muss aus mindes-
+<sup>3</sup> Vermögensverwalter nach Absatz 2 können eine Bewilligung als Verwalter von Kollektivvermögen verlangen, sofern dies vom Staat verlangt wird, in dem die kollektive Kapitalanlage gebildet oder angeboten oder die Vorsorgeeinrichtung geführt wird. Der Bundesrat regelt die Einzelheiten.
 
-tens zwei qualifizierten Personen bestehen.
-2 Die Geschäftsführung kann aus nur einer qualifizierten Person bestehen, wenn
+###### Art. 25 Rechtsform
 
-nachgewiesen wird, dass die ordnungsgemässe Fortführung des Geschäftsbetriebs
-gewährleistet ist.
-3 Eine Person ist für die Geschäftsführung qualifiziert, wenn sie über eine der Tätig-
+Der Verwalter von Kollektivvermögen mit Sitz in der Schweiz muss die Rechtsform einer Handelsgesellschaft aufweisen.
 
-keit des Vermögensverwalters oder Trustees angemessene Ausbildung und im
-Zeitpunkt der Übernahme der Geschäftsführung über eine genügende Berufserfahrung in der Vermögensverwaltung für Dritte oder im Rahmen von Trusts verfügt.
-Der Bundesrat regelt die Einzelheiten.
-Art. 21
+###### Art. 26 Aufgaben
 
-Risikomanagement und interne Kontrolle
+<sup>1</sup> Der Verwalter von Kollektivvermögen stellt für die ihm anvertrauten Vermögenswerte die Portfolioverwaltung und das Risikomanagement sicher.
 
-1 Vermögensverwalter
+<sup>2</sup> Daneben darf der Verwalter von Kollektivvermögen insbesondere das Fondsgeschäft für ausländische kollektive Kapitalanlagen ausüben. Verlangt das ausländische Recht eine Vereinbarung über Zusammenarbeit und Informationsaustausch zwischen der FINMA und den für das Fondsgeschäft relevanten ausländischen Aufsichtsbehörden, so darf er dieses Geschäft nur ausüben, wenn eine solche Vereinbarung besteht.
 
-und Trustees müssen über ein angemessen ausgestattetes
-Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance).
+<sup>3</sup> Der Verwalter von Kollektivvermögen kann im Rahmen dieser Aufgaben zusätzlich administrative Tätigkeiten ausführen.
 
-2 Die Aufgaben des Risikomanagements und der internen Kontrolle können von
+###### Art. 27 Übertragung von Aufgaben
 
-einer qualifizierten Geschäftsführerin oder einem qualifizierten Geschäftsführer
-wahrgenommen werden oder an entsprechend qualifizierte Mitarbeitende oder an
-eine qualifizierte externe Stelle delegiert werden.
-3 Personen, die Aufgaben des Risikomanagements oder der internen Kontrolle
-wahrnehmen, dürfen nicht in die Tätigkeiten eingebunden werden, die sie überwachen.
+<sup>1</sup> Der Verwalter von Kollektivvermögen kann Aufgaben Dritten übertragen, soweit dies im Interesse einer sachgerechten Verwaltung liegt.
 
-Art. 22
+<sup>2</sup> Wer die Verwaltung von Vermögen einer Vorsorgeeinrichtung oder einer kollektiven Kapitalanlage einem Verwalter von Kollektivvermögen überträgt, bleibt für die Einhaltung der jeweils anwendbaren Anlagevorschriften verantwortlich.
 
-Mindestkapital und Sicherheiten
+###### Art. 28 Mindestkapital und Sicherheiten
 
-1 Das Mindestkapital von Vermögensverwaltern und Trustees muss 100 000 Franken
+<sup>1</sup> Verwalter von Kollektivvermögen müssen über das verlangte Mindestkapital verfügen. Dieses muss vollständig einbezahlt sein.
 
-betragen und bar einbezahlt sein. Es ist dauernd einzuhalten.
-2 Die Vermögensverwalter und Trustees müssen überdies über angemessene Sicher-
+<sup>2</sup> Die FINMA kann Verwaltern von Kollektivvermögen in Form von Personengesellschaften erlauben, anstelle des Mindestkapitals angemessene Sicherheiten zu leisten.
 
-heiten verfügen oder eine Berufshaftpflichtversicherung abschliessen.
-3 Der Bundesrat legt die Mindestbeträge für die Sicherheiten und die Versicherungs-
+<sup>3</sup> Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten. Er kann zudem die Erteilung der Bewilligung vom Abschluss einer Berufshaftpflichtversicherung abhängig machen.
 
-summe der Berufshaftpflichtversicherung fest.
-Art. 23
+###### Art. 29 Eigenmittel
 
-Eigenmittel
+<sup>1</sup> Verwalter von Kollektivvermögen müssen über angemessene Eigenmittel verfügen.
 
-1 Vermögensverwalter und Trustees haben über angemessene Eigenmittel zu verfü-
+<sup>2</sup> Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit und der Risiken fest.
 
-gen.
-2 Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten
+###### Art. 30 Gruppen- und Konglomeratsaufsicht
 
-Jahresrechnung, bis höchstens 10 Millionen Franken betragen.
+Die FINMA kann, sofern dies anerkannte internationale Standards vorsehen, eine Finanzgruppe, die von einem Verwalter von Kollektivvermögen dominiert wird, oder ein Finanzkonglomerat, das von einem Verwalter von Kollektivvermögen dominiert wird, einer Gruppen- oder Konglomeratsaufsicht unterstellen.
 
-7
+###### Art. 31 Wechsel des Verwalters von Kollektivvermögen
 
-954.1
+Der Verwalter von Kollektivvermögen meldet die Übernahme seiner Rechte und Pflichten durch einen anderen Verwalter von Kollektivvermögen vorgängig der für die Aufsicht über die kollektive Kapitalanlage oder Vorsorgeeinrichtung zuständigen Aufsichtsbehörde.
 
-Finanzinstitute
+## 3. Abschnitt: Fondsleitungen
 
-2. Abschnitt: Verwalter von Kollektivvermögen
-Art. 24
+###### Art. 32 Begriff
 
-Begriff
+Als Fondsleitung gilt, wer in eigenem Namen und für Rechnung der Anlegerinnen und Anleger selbstständig Anlagefonds verwaltet.
 
-1 Als Verwalter von Kollektivvermögen gilt, wer gewerbsmässig Vermögenswerte
+###### Art. 33 Rechtsform und Organisation
 
-verwaltet im Namen und für Rechnung von:
-a.
+<sup>1</sup> Die Fondsleitung muss eine Aktiengesellschaft mit Sitz und Hauptverwaltung in der Schweiz sein.
 
-kollektiven Kapitalanlagen;
+<sup>2</sup> Das Aktienkapital ist in Namenaktien aufzuteilen.
 
-b.
+<sup>3</sup> Die geschäftsführenden Personen der Fondsleitung und der Depotbank müssen von der jeweils anderen Gesellschaft unabhängig sein.
 
-Vorsorgeeinrichtungen.
+<sup>4</sup> Hauptzweck der Fondsleitung ist die Ausübung des Fondsgeschäfts; dieses besteht aus dem Anbieten von Anteilen des Anlagefonds, dessen Leitung und dessen Verwaltung.
 
-2 Als Vermögensverwalter im Sinne von Artikel 17 Absatz 1 gelten:
+###### Art. 34 Aufgaben
 
-a.
+Neben der Ausübung der Tätigkeiten nach diesem Gesetz darf die Fondsleitung insbesondere folgende weitere Dienstleistungen erbringen:
 
-Verwalter von Kollektivvermögen nach Absatz 1 Buchstabe a, deren Anlegerinnen und Anleger im Sinne von Artikel 10 Absatz 3 oder 3ter des Kollektivanlagengesetzes vom 23. Juni 200614 qualifiziert sind und die eine der
-folgenden Voraussetzungen erfüllen:
-1. Die verwalteten Vermögenswerte der kollektiven Kapitalanlagen, einschliesslich der durch Einsatz von Finanzinstrumenten mit Hebelwirkung erworbenen Vermögenswerte, betragen insgesamt höchstens
-100 Millionen Franken.
-2. Die verwalteten Vermögenswerte der kollektiven Kapitalanlagen betragen insgesamt höchstens 500 Millionen Franken und enthalten keine
-Finanzinstrumente mit Hebelwirkung; die kollektiven Kapitalanlagen
-gewähren kein Anrecht auf Rückzahlung in den ersten fünf Jahren nach
-der Tätigung der ersten Anlage.
+- a. die Aufbewahrung und die technische Verwaltung von kollektiven Kapitalanlagen;
+- b. die Administration einer Investmentgesellschaft mit variablem Kapital (SICAV).
 
-b.
+###### Art. 35 Übertragung von Aufgaben
 
-Verwalter von Kollektivvermögen nach Absatz 1 Buchstabe b, die Vermögenswerte von Vorsorgeeinrichtungen von insgesamt höchstens 100 Millionen Franken und im obligatorischen Bereich zudem höchstens 20 Prozent
-der Vermögenswerte einer einzelnen Vorsorgeeinrichtung verwalten.
+<sup>1</sup> Die Fondsleitung darf die Leitung des Anlagefonds nicht Dritten übertragen. Sie darf jedoch Anlageentscheide sowie Teilaufgaben Dritten übertragen, soweit dies im Interesse einer sachgerechten Verwaltung liegt.
 
-3 Vermögensverwalter nach Absatz 2 können eine Bewilligung als Verwalter von
+<sup>2</sup> Für kollektive Kapitalanlagen, deren Anteile in der Europäischen Union aufgrund eines Abkommens erleichtert angeboten werden, dürfen die Anlageentscheide weder der Depotbank noch anderen Unternehmen übertragen werden, deren Interessen mit denen des Verwalters von Kollektivvermögen oder der Fondsleitung oder der Anlegerinnen und Anleger kollidieren können.
 
-Kollektivvermögen verlangen, sofern dies vom Staat verlangt wird, in dem die
-kollektive Kapitalanlage gebildet oder angeboten oder die Vorsorgeeinrichtung
-geführt wird. Der Bundesrat regelt die Einzelheiten.
-Art. 25
+###### Art. 36 Mindestkapital
 
-Rechtsform
+<sup>1</sup> Die Fondsleitung muss über das verlangte Mindestkapital verfügen. Dieses muss vollständig einbezahlt sein.
 
-Der Verwalter von Kollektivvermögen mit Sitz in der Schweiz muss die Rechtsform
-einer Handelsgesellschaft aufweisen.
-Art. 26
+<sup>2</sup> Der Bundesrat regelt die Höhe des Mindestkapitals.
 
-Aufgaben
+###### Art. 37 Eigenmittel
 
-1 Der Verwalter von Kollektivvermögen stellt für die ihm anvertrauten Vermögens-
+<sup>1</sup> Zwischen den Eigenmitteln der Fondsleitung und dem Gesamtvermögen der von ihr verwalteten kollektiven Kapitalanlagen muss ein angemessenes Verhältnis bestehen. Der Bundesrat regelt dieses Verhältnis.
 
-werte die Portfolioverwaltung und das Risikomanagement sicher.
-2 Daneben darf der Verwalter von Kollektivvermögen insbesondere das Fondsge-
+<sup>2</sup> Die FINMA kann in besonderen Fällen Erleichterungen gewähren, sofern der Schutzzweck dieses Gesetzes nicht beeinträchtigt wird, oder Verschärfungen anordnen.
 
-schäft für ausländische kollektive Kapitalanlagen ausüben. Verlangt das ausländische Recht eine Vereinbarung über Zusammenarbeit und Informationsaustausch
-14
+<sup>3</sup> Die Fondsleitung darf die vorgeschriebenen Eigenmittel weder in Fondsanteilen anlegen, die sie selber ausgegeben hat, noch ihren Aktionärinnen und Aktionären oder diesen wirtschaftlich oder familiär verbundenen natürlichen und juristischen Personen ausleihen. Das Halten flüssiger Mittel bei der Depotbank gilt nicht als Ausleihe.
 
-8
+###### Art. 38 Rechte
 
-SR 951.31
+<sup>1</sup>
 
-Finanzinstitutsgesetz
+Die Fondsleitung hat Anspruch auf:
 
-954.1
+- a. die im Fondsvertrag vorgesehenen Vergütungen;
+- b. Befreiung von den Verbindlichkeiten, die sie in richtiger Erfüllung ihrer Aufgaben eingegangen ist;
+- c. Ersatz der Aufwendungen, die sie zur Erfüllung dieser Verbindlichkeiten gemacht hat.
 
-zwischen der FINMA und den für das Fondsgeschäft relevanten ausländischen
-Aufsichtsbehörden, so darf er dieses Geschäft nur ausüben, wenn eine solche Vereinbarung besteht.
-3 Der Verwalter von Kollektivvermögen kann im Rahmen dieser Aufgaben zusätz-
+<sup>2</sup> Diese Ansprüche werden aus den Mitteln des Anlagefonds erfüllt. Die persönliche Haftung der Anlegerinnen und Anleger ist ausgeschlossen.
 
-lich administrative Tätigkeiten ausführen.
-Art. 27
+###### Art. 39 Wechsel der Fondsleitung
 
-Übertragung von Aufgaben
+<sup>1</sup> Die Rechte und Pflichten der Fondsleitung können auf eine andere Fondsleitung übertragen werden.
 
-1 Der Verwalter von Kollektivvermögen kann Aufgaben Dritten übertragen, soweit
+<sup>2</sup> Der Übertragungsvertrag bedarf zu seiner Gültigkeit der schriftlichen oder einer anderen durch Text nachweisbaren Form sowie der Zustimmung der Depotbank und der Genehmigung der FINMA.
 
-dies im Interesse einer sachgerechten Verwaltung liegt.
-2 Wer die Verwaltung von Vermögen einer Vorsorgeeinrichtung oder einer kol-
+<sup>3</sup> Die bisherige Fondsleitung gibt die geplante Übertragung vor der Genehmigung durch die FINMA in den Publikationsorganen bekannt.
 
-lektiven Kapitalanlage einem Verwalter von Kollektivvermögen überträgt, bleibt für
-die Einhaltung der jeweils anwendbaren Anlagevorschriften verantwortlich.
-Art. 28
+<sup>4</sup> In den Publikationen sind die Anlegerinnen und Anleger auf die Möglichkeit hinzuweisen, bei der FINMA innert 30 Tagen nach der Publikation Einwendungen zu erheben. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^15].
 
-Mindestkapital und Sicherheiten
+<sup>5</sup> Die FINMA genehmigt den Wechsel der Fondsleitung, wenn die gesetzlichen Vorschriften eingehalten sind und die Fortführung des Anlagefonds im Interesse der Anlegerinnen und Anleger liegt.
 
-1 Verwalter
+<sup>6</sup> Sie veröffentlicht den Entscheid in den Publikationsorganen.
 
-von Kollektivvermögen müssen über das verlangte Mindestkapital
-verfügen. Dieses muss vollständig einbezahlt sein.
+###### Art. 40 Absonderung des Fondsvermögens
 
-2 Die FINMA kann Verwaltern von Kollektivvermögen in Form von Personenge-
+<sup>1</sup> Sachen und Rechte, die zum Anlagefonds gehören, werden im Konkurs der Fondsleitung zugunsten der Anlegerinnen und Anleger abgesondert. Vorbehalten bleiben die Ansprüche der Fondsleitung nach Artikel 38.
 
-sellschaften erlauben, anstelle des Mindestkapitals angemessene Sicherheiten zu
-leisten.
-3 Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten. Er kann
+<sup>2</sup> Schulden der Fondsleitung, die sich nicht aus dem Fondsvertrag ergeben, können nicht mit Forderungen, die zum Anlagefonds gehören, verrechnet werden.
 
-zudem die Erteilung der Bewilligung vom Abschluss einer Berufshaftpflichtversicherung abhängig machen.
-Art. 29
+## 4. Abschnitt: Wertpapierhäuser
 
-Eigenmittel
-
-1 Verwalter von Kollektivvermögen müssen über angemessene Eigenmittel verfü-
-
-gen.
-2 Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit
-
-und der Risiken fest.
-Art. 30
-
-Gruppen- und Konglomeratsaufsicht
-
-Die FINMA kann, sofern dies anerkannte internationale Standards vorsehen, eine
-Finanzgruppe, die von einem Verwalter von Kollektivvermögen dominiert wird,
-oder ein Finanzkonglomerat, das von einem Verwalter von Kollektivvermögen
-dominiert wird, einer Gruppen- oder Konglomeratsaufsicht unterstellen.
-Art. 31
-
-Wechsel des Verwalters von Kollektivvermögen
-
-Der Verwalter von Kollektivvermögen meldet die Übernahme seiner Rechte und
-Pflichten durch einen anderen Verwalter von Kollektivvermögen vorgängig der für
-die Aufsicht über die kollektive Kapitalanlage oder Vorsorgeeinrichtung zuständigen
-Aufsichtsbehörde.
-
-9
-
-954.1
-
-Finanzinstitute
-
-3. Abschnitt: Fondsleitungen
-Art. 32
-
-Begriff
-
-Als Fondsleitung gilt, wer in eigenem Namen und für Rechnung der Anlegerinnen
-und Anleger selbstständig Anlagefonds verwaltet.
-Art. 33
-
-Rechtsform und Organisation
-
-1 Die Fondsleitung muss eine Aktiengesellschaft mit Sitz und Hauptverwaltung in
-
-der Schweiz sein.
-2 Das Aktienkapital ist in Namenaktien aufzuteilen.
-3 Die geschäftsführenden Personen der Fondsleitung und der Depotbank müssen von
-
-der jeweils anderen Gesellschaft unabhängig sein.
-4 Hauptzweck der Fondsleitung ist die Ausübung des Fondsgeschäfts; dieses besteht
-
-aus dem Anbieten von Anteilen des Anlagefonds, dessen Leitung und dessen Verwaltung.
-Art. 34
-
-Aufgaben
-
-Neben der Ausübung der Tätigkeiten nach diesem Gesetz darf die Fondsleitung
-insbesondere folgende weitere Dienstleistungen erbringen:
-a.
-
-die Aufbewahrung und die technische Verwaltung von kollektiven Kapitalanlagen;
-
-b.
-
-die Administration einer Investmentgesellschaft mit variablem Kapital
-(SICAV).
-
-Art. 35
-
-Übertragung von Aufgaben
-
-1 Die Fondsleitung darf die Leitung des Anlagefonds nicht Dritten übertragen. Sie
-
-darf jedoch Anlageentscheide sowie Teilaufgaben Dritten übertragen, soweit dies im
-Interesse einer sachgerechten Verwaltung liegt.
-2 Für kollektive Kapitalanlagen, deren Anteile in der Europäischen Union aufgrund
-
-eines Abkommens erleichtert angeboten werden, dürfen die Anlageentscheide weder
-der Depotbank noch anderen Unternehmen übertragen werden, deren Interessen mit
-denen des Verwalters von Kollektivvermögen oder der Fondsleitung oder der Anlegerinnen und Anleger kollidieren können.
-Art. 36
-
-Mindestkapital
-
-1 Die Fondsleitung muss über das verlangte Mindestkapital verfügen. Dieses muss
-
-vollständig einbezahlt sein.
-2 Der Bundesrat regelt die Höhe des Mindestkapitals.
-
-10
-
-Finanzinstitutsgesetz
-
-Art. 37
-
-954.1
-
-Eigenmittel
-
-1 Zwischen den Eigenmitteln der Fondsleitung und dem Gesamtvermögen der von
-
-ihr verwalteten kollektiven Kapitalanlagen muss ein angemessenes Verhältnis bestehen. Der Bundesrat regelt dieses Verhältnis.
-2 Die
-
-FINMA kann in besonderen Fällen Erleichterungen gewähren, sofern der
-Schutzzweck dieses Gesetzes nicht beeinträchtigt wird, oder Verschärfungen anordnen.
-
-3 Die Fondsleitung darf die vorgeschriebenen Eigenmittel weder in Fondsanteilen
-anlegen, die sie selber ausgegeben hat, noch ihren Aktionärinnen und Aktionären
-oder diesen wirtschaftlich oder familiär verbundenen natürlichen und juristischen
-Personen ausleihen. Das Halten flüssiger Mittel bei der Depotbank gilt nicht als
-Ausleihe.
-
-Art. 38
-
-Rechte
-
-1 Die Fondsleitung hat Anspruch auf:
-
-a.
-
-die im Fondsvertrag vorgesehenen Vergütungen;
-
-b.
-
-Befreiung von den Verbindlichkeiten, die sie in richtiger Erfüllung ihrer
-Aufgaben eingegangen ist;
-
-c.
-
-Ersatz der Aufwendungen, die sie zur Erfüllung dieser Verbindlichkeiten
-gemacht hat.
-
-2 Diese Ansprüche werden aus den Mitteln des Anlagefonds erfüllt. Die persönliche
-
-Haftung der Anlegerinnen und Anleger ist ausgeschlossen.
-Art. 39
-
-Wechsel der Fondsleitung
-
-1 Die Rechte und Pflichten der Fondsleitung können auf eine andere Fondsleitung
-
-übertragen werden.
-2 Der Übertragungsvertrag bedarf zu seiner Gültigkeit der schriftlichen oder einer
-
-anderen durch Text nachweisbaren Form sowie der Zustimmung der Depotbank und
-der Genehmigung der FINMA.
-3 Die bisherige Fondsleitung gibt die geplante Übertragung vor der Genehmigung
-
-durch die FINMA in den Publikationsorganen bekannt.
-4 In
-
-den Publikationen sind die Anlegerinnen und Anleger auf die Möglichkeit
-hinzuweisen, bei der FINMA innert 30 Tagen nach der Publikation Einwendungen
-zu erheben. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 196815.
-
-5 Die
-
-FINMA genehmigt den Wechsel der Fondsleitung, wenn die gesetzlichen
-Vorschriften eingehalten sind und die Fortführung des Anlagefonds im Interesse der
-Anlegerinnen und Anleger liegt.
-
-6 Sie veröffentlicht den Entscheid in den Publikationsorganen.
-15
-
-SR 172.021
-
-11
-
-954.1
-
-Finanzinstitute
-
-Art. 40
-
-Absonderung des Fondsvermögens
-
-1 Sachen und Rechte, die zum Anlagefonds gehören, werden im Konkurs der Fonds-
-
-leitung zugunsten der Anlegerinnen und Anleger abgesondert. Vorbehalten bleiben
-die Ansprüche der Fondsleitung nach Artikel 38.
-2 Schulden der Fondsleitung, die sich nicht aus dem Fondsvertrag ergeben, können
-
-nicht mit Forderungen, die zum Anlagefonds gehören, verrechnet werden.
-
-4. Abschnitt: Wertpapierhäuser
-Art. 41
-
-Begriff
+###### Art. 41 Begriff
 
 Als Wertpapierhaus gilt, wer gewerbsmässig:
-a.
 
-in eigenem Namen für Rechnung der Kundinnen und Kunden Effekten handelt;
+- a. in eigenem Namen für Rechnung der Kundinnen und Kunden Effekten handelt;
+- b.
+  für eigene Rechnung kurzfristig mit Effekten handelt, hauptsächlich auf dem Finanzmarkt tätig ist und:
+  - 1. dadurch die Funktionsfähigkeit des Finanzmarkts gefährden könnte, oder
+  - 2. als Mitglied eines Handelsplatzes tätig ist; oder
+- c. für eigene Rechnung kurzfristig mit Effekten handelt und öffentlich dauernd oder auf Anfrage Kurse für einzelne Effekten stellt (*Market Maker*).
 
-b.
-
-für eigene Rechnung kurzfristig mit Effekten handelt, hauptsächlich auf dem
-Finanzmarkt tätig ist und:
-1. dadurch die Funktionsfähigkeit des Finanzmarkts gefährden könnte,
-oder
-2. als Mitglied eines Handelsplatzes tätig ist; oder
-
-c.
-
-für eigene Rechnung kurzfristig mit Effekten handelt und öffentlich dauernd
-oder auf Anfrage Kurse für einzelne Effekten stellt (Market Maker).
-
-Art. 42
-
-Rechtsform
+###### Art. 42 Rechtsform
 
 Ein Wertpapierhaus mit Sitz in der Schweiz muss die Rechtsform einer Handelsgesellschaft aufweisen.
-Art. 43
 
-Ausländisch beherrschte Wertpapierhäuser
+###### Art. 43 Ausländisch beherrschte Wertpapierhäuser
 
-Die Vorschriften des BankG16 über ausländisch beherrschte Banken gelten sinngemäss.
-Art. 44
+Die Vorschriften des BankG[^16] über ausländisch beherrschte Banken gelten sinngemäss.
 
-Aufgaben
+###### Art. 44 Aufgaben
 
-1 Das Wertpapierhaus kann insbesondere:
+<sup>1</sup>
 
-16
+Das Wertpapierhaus kann insbesondere:
 
-12
+- a. im Rahmen seiner Tätigkeit nach Artikel 41 für die Kundinnen und Kunden selber oder bei Dritten Konten zur Abwicklung des Handels mit Effekten führen;
+- b. Effekten der Kundinnen und Kunden bei sich oder in eigenem Namen bei Dritten aufbewahren;
+- c. gewerbsmässig Effekten, die von Dritten ausgegeben worden sind, fest oder in Kommission übernehmen und öffentlich auf dem Primärmarkt anbieten;
+- d. gewerbsmässig selbst Derivate schaffen, die es für eigene oder fremde Rechnung öffentlich auf dem Primärmarkt anbietet.
 
-a.
+<sup>2</sup> Es darf im Umfang seiner Tätigkeit nach Absatz 1 Buchstabe a gewerbsmässig Publikumseinlagen entgegennehmen.
 
-im Rahmen seiner Tätigkeit nach Artikel 41 für die Kundinnen und Kunden
-selber oder bei Dritten Konten zur Abwicklung des Handels mit Effekten
-führen;
+<sup>3</sup> Der Bundesrat kann Vorschriften über die Verwendung von Publikumseinlagen erlassen.
 
-b.
+###### Art. 45 Mindestkapital und Sicherheiten
 
-Effekten der Kundinnen und Kunden bei sich oder in eigenem Namen bei
-Dritten aufbewahren;
+<sup>1</sup> Wertpapierhäuser müssen über das verlangte Mindestkapital verfügen. Dieses muss vollständig einbezahlt sein.
 
-SR 952.0
+<sup>2</sup> Die FINMA kann Wertpapierhäusern in Form von Personengesellschaften erlauben, anstelle des Mindestkapitals angemessene Sicherheiten zu leisten.
 
-Finanzinstitutsgesetz
+<sup>3</sup> Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten.
 
-954.1
+###### Art. 46 Eigenmittel, Liquidität und Risikoverteilung
 
-c.
+<sup>1</sup> Wertpapierhäuser müssen einzeln und auf konsolidierter Basis über angemessene Eigenmittel und Liquidität verfügen.
 
-gewerbsmässig Effekten, die von Dritten ausgegeben worden sind, fest oder
-in Kommission übernehmen und öffentlich auf dem Primärmarkt anbieten;
+<sup>2</sup> Sie müssen ihre Risiken angemessen verteilen.
 
-d.
+<sup>3</sup> Der Bundesrat regelt die Anforderungen an die Risikoverteilung. Er legt die Höhe der Eigenmittel und der Liquidität nach Massgabe der Geschäftstätigkeit und der Risiken fest.
 
-gewerbsmässig selbst Derivate schaffen, die es für eigene oder fremde
-Rechnung öffentlich auf dem Primärmarkt anbietet.
+<sup>4</sup> Die FINMA kann in begründeten Fällen Erleichterungen gewähren, sofern der Schutzzweck dieses Gesetzes nicht beeinträchtigt wird, oder Verschärfungen anordnen.
 
-2 Es darf im Umfang seiner Tätigkeit nach Absatz 1 Buchstabe a gewerbsmässig
+<sup>5</sup> Die FINMA ist ermächtigt, Ausführungsvorschriften zu erlassen.
 
-Publikumseinlagen entgegennehmen.
-3 Der Bundesrat kann Vorschriften über die Verwendung von Publikumseinlagen
+###### Art. 47 Zusätzliches Kapital
 
-erlassen.
-Art. 45
+Die Vorschriften des BankG[^17] über das zusätzliche Kapital gelten sinngemäss.
 
-Mindestkapital und Sicherheiten
+###### Art. 48 Rechnungslegung
 
-1 Wertpapierhäuser
+Die Vorschriften des BankG[^18] über die Rechnungslegung gelten sinngemäss.
 
-müssen über das verlangte Mindestkapital verfügen. Dieses
-muss vollständig einbezahlt sein.
+###### Art. 49 Gruppen- und Konglomeratsaufsicht
 
-2 Die FINMA kann Wertpapierhäusern in Form von Personengesellschaften erlau-
+<sup>1</sup>
 
-ben, anstelle des Mindestkapitals angemessene Sicherheiten zu leisten.
-3 Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten.
+Als wertpapierhausdominierte Finanzgruppe gelten zwei oder mehrere Unternehmen:
 
-Art. 46
+- a. von denen mindestens eines als Wertpapierhaus tätig ist;
+- b. die hauptsächlich im Finanzbereich tätig sind; und
+- c. die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen.
 
-Eigenmittel, Liquidität und Risikoverteilung
+<sup>2</sup> Als wertpapierhausdominiertes Finanzkonglomerat gilt eine Finanzgruppe nach Absatz 1, die hauptsächlich im Wertpapierhandelsbereich tätig ist und zu der mindestens ein Versicherungsunternehmen von erheblicher wirtschaftlicher Bedeutung gehört.
 
-1 Wertpapierhäuser müssen einzeln und auf konsolidierter Basis über angemessene
+<sup>3</sup> Die Vorschriften des BankG[^19] über Finanzgruppen und Finanzkonglomerate gelten sinngemäss.
 
-Eigenmittel und Liquidität verfügen.
-2 Sie müssen ihre Risiken angemessen verteilen.
-3 Der Bundesrat regelt die Anforderungen an die Risikoverteilung. Er legt die Höhe
+###### Art. 50 Aufzeichnungspflicht
 
-der Eigenmittel und der Liquidität nach Massgabe der Geschäftstätigkeit und der
-Risiken fest.
-4 Die FINMA kann in begründeten Fällen Erleichterungen gewähren, sofern der
+Das Wertpapierhaus muss die Aufträge und die von ihm getätigten Geschäfte mit allen Angaben aufzeichnen, die für deren Nachvollziehbarkeit und für die Beaufsichtigung seiner Tätigkeit erforderlich sind.
 
-Schutzzweck dieses Gesetzes nicht beeinträchtigt wird, oder Verschärfungen anordnen.
-5 Die FINMA ist ermächtigt, Ausführungsvorschriften zu erlassen.
+###### Art. 51 Meldepflicht
 
-Art. 47
+<sup>1</sup> Das Wertpapierhaus hat die für die Transparenz des Effektenhandels erforderlichen Meldungen zu erstatten.
 
-Zusätzliches Kapital
+<sup>2</sup> Die FINMA regelt, welche Informationen in welcher Form wem zu melden sind.
 
-Die Vorschriften des BankG17 über das zusätzliche Kapital gelten sinngemäss.
-Art. 48
+<sup>3</sup> Sofern die Erreichung des Gesetzeszweckes dies verlangt, kann der Bundesrat die Meldepflicht nach Absatz 1 auch Personen und Gesellschaften auferlegen, die Effekten gewerbsmässig, aber ohne Beizug eines Wertpapierhauses kaufen und verkaufen. Die Gesellschaften haben die Einhaltung dieser Meldepflicht durch eine von der Eidgenössischen Revisionsaufsichtsbehörde (RAB) nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^20] (RAG) zugelassene Prüfgesellschaft prüfen zu lassen und sind der FINMA zur Auskunft verpflichtet.
 
-Rechnungslegung
+## 5. Abschnitt: Zweigniederlassungen
 
-Die Vorschriften des BankG18 über die Rechnungslegung gelten sinngemäss.
+###### Art. 52 Bewilligungspflicht
 
-17
-18
+<sup>1</sup>
 
-SR 952.0
-SR 952.0
+Einer Bewilligung der FINMA bedürfen Finanzinstitute mit Sitz im Ausland (ausländische Finanzinstitute), die in der Schweiz eine Zweigniederlassung errichten wollen, in der sie Personen beschäftigen, die im Namen des betreffenden ausländischen Finanzinstituts dauernd und gewerbsmässig in der Schweiz oder von der Schweiz aus:
 
-13
+- a. Vermögenswerte verwalten oder eine Tätigkeit als Trustee ausüben;
+- b. die Vermögensverwaltung für kollektive Kapitalanlagen oder Vorsorgeeinrichtungen ausüben;
+- c. mit Effekten handeln;
+- d. Geschäfte abschliessen; oder
+- e. Kundenkonten führen.
 
-954.1
+<sup>2</sup> Ausländische Fondsleitungen dürfen in der Schweiz keine Zweigniederlassungen errichten.
 
-Finanzinstitute
+<sup>3</sup> Der Bundesrat kann Staatsverträge abschliessen, die vorsehen, dass Finanzinstitute aus den Vertragsstaaten ohne Bewilligung der FINMA eine Zweigniederlassung eröffnen können, wenn beide Vertragsseiten die jeweilige Regelung der Tätigkeit von Finanzinstituten und die Massnahmen zur Aufsicht als gleichwertig anerkennen.
 
-Art. 49
-
-Gruppen- und Konglomeratsaufsicht
-
-1 Als wertpapierhausdominierte Finanzgruppe gelten zwei oder mehrere Unterneh-
-
-men:
-a.
-
-von denen mindestens eines als Wertpapierhaus tätig ist;
-
-b.
-
-die hauptsächlich im Finanzbereich tätig sind; und
-
-c.
-
-die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind,
-Gruppengesellschaften beizustehen.
-
-2 Als
-
-wertpapierhausdominiertes Finanzkonglomerat gilt eine Finanzgruppe nach
-Absatz 1, die hauptsächlich im Wertpapierhandelsbereich tätig ist und zu der mindestens ein Versicherungsunternehmen von erheblicher wirtschaftlicher Bedeutung
-gehört.
-
-3 Die Vorschriften des BankG19 über Finanzgruppen und Finanzkonglomerate gelten
-sinngemäss.
-
-Art. 50
-
-Aufzeichnungspflicht
-
-Das Wertpapierhaus muss die Aufträge und die von ihm getätigten Geschäfte mit
-allen Angaben aufzeichnen, die für deren Nachvollziehbarkeit und für die Beaufsichtigung seiner Tätigkeit erforderlich sind.
-Art. 51
-
-Meldepflicht
-
-1 Das Wertpapierhaus hat die für die Transparenz des Effektenhandels erforderlichen
-
-Meldungen zu erstatten.
-2 Die FINMA regelt, welche Informationen in welcher Form wem zu melden sind.
-3 Sofern die Erreichung des Gesetzeszweckes dies verlangt, kann der Bundesrat die
-Meldepflicht nach Absatz 1 auch Personen und Gesellschaften auferlegen, die Effekten gewerbsmässig, aber ohne Beizug eines Wertpapierhauses kaufen und verkaufen.
-Die Gesellschaften haben die Einhaltung dieser Meldepflicht durch eine von der
-Eidgenössischen Revisionsaufsichtsbehörde (RAB) nach Artikel 9a Absatz 1 des
-Revisionsaufsichtsgesetzes vom 16. Dezember 200520 (RAG) zugelassene Prüfgesellschaft prüfen zu lassen und sind der FINMA zur Auskunft verpflichtet.
-
-5. Abschnitt: Zweigniederlassungen
-Art. 52
-
-Bewilligungspflicht
-
-1 Einer Bewilligung der FINMA bedürfen Finanzinstitute mit Sitz im Ausland (aus-
-
-ländische Finanzinstitute), die in der Schweiz eine Zweigniederlassung errichten
-19
-20
-
-14
-
-SR 952.0
-SR 221.302
-
-Finanzinstitutsgesetz
-
-954.1
-
-wollen, in der sie Personen beschäftigen, die im Namen des betreffenden ausländischen Finanzinstituts dauernd und gewerbsmässig in der Schweiz oder von der
-Schweiz aus:
-a.
-
-Vermögenswerte verwalten oder eine Tätigkeit als Trustee ausüben;
-
-b.
-
-die Vermögensverwaltung für kollektive Kapitalanlagen oder Vorsorgeeinrichtungen ausüben;
-
-c.
-
-mit Effekten handeln;
-
-d.
-
-Geschäfte abschliessen; oder
-
-e.
-
-Kundenkonten führen.
-
-2 Ausländische Fondsleitungen dürfen in der Schweiz keine Zweigniederlassungen
-
-errichten.
-3 Der Bundesrat kann Staatsverträge abschliessen, die vorsehen, dass Finanzinstitute
-
-aus den Vertragsstaaten ohne Bewilligung der FINMA eine Zweigniederlassung
-eröffnen können, wenn beide Vertragsseiten die jeweilige Regelung der Tätigkeit
-von Finanzinstituten und die Massnahmen zur Aufsicht als gleichwertig anerkennen.
-Art. 53
-
-Bewilligungsvoraussetzungen
+###### Art. 53 Bewilligungsvoraussetzungen
 
 Die FINMA erteilt dem ausländischen Finanzinstitut eine Bewilligung zur Errichtung einer Zweigniederlassung, wenn:
-a.
 
-das ausländische Finanzinstitut:
-1. hinreichend organisiert ist und über genügend finanzielle Mittel und
-qualifiziertes Personal verfügt, um in der Schweiz eine Zweigniederlassung zu betreiben,
-2. einer angemessenen Aufsicht untersteht, welche die Zweigniederlassung mit einschliesst, und
-3. nachweist, dass die Firma der Zweigniederlassung im Handelsregister
-eingetragen werden kann;
+- a.
+  das ausländische Finanzinstitut:
+  - 1. hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der Schweiz eine Zweigniederlassung zu betreiben,
+  - 2. einer angemessenen Aufsicht untersteht, welche die Zweigniederlassung mit einschliesst, und
+  - 3. nachweist, dass die Firma der Zweigniederlassung im Handelsregister eingetragen werden kann;
+- b.
+  die zuständigen ausländischen Aufsichtsbehörden:
+  - 1. keine Einwände gegen die Errichtung einer Zweigniederlassung erheben,
+  - 2. sich verpflichten, die FINMA unverzüglich zu benachrichtigen, wenn Umstände eintreten, welche die Interessen der Anlegerinnen und Anleger oder der Kundinnen und Kunden ernsthaft gefährden könnten, und
+  - 3. der FINMA Amtshilfe leisten;
+- c.
+  die Zweigniederlassung:
+  - 1. die Voraussetzungen nach den Artikeln 9–11 erfüllt und über ein Reglement verfügt, das den Geschäftskreis genau umschreibt und eine ihrer Geschäftstätigkeit entsprechende Verwaltungs- oder Betriebsorganisation vorsieht, und
+  - 2. die zusätzlichen Bewilligungsvoraussetzungen nach den Artikeln 54–57 erfüllt.
 
-b.
+###### Art. 54 Gegenrechtserfordernis
 
-die zuständigen ausländischen Aufsichtsbehörden:
-1. keine Einwände gegen die Errichtung einer Zweigniederlassung erheben,
-2. sich verpflichten, die FINMA unverzüglich zu benachrichtigen, wenn
-Umstände eintreten, welche die Interessen der Anlegerinnen und Anleger oder der Kundinnen und Kunden ernsthaft gefährden könnten, und
-3. der FINMA Amtshilfe leisten;
+Die FINMA kann die Erteilung der Bewilligung zur Errichtung einer Zweigniederlassung eines ausländischen Finanzinstituts davon abhängig machen, dass die Staaten, in denen das ausländische Finanzinstitut oder die Ausländerinnen und Ausländer mit qualifizierten Beteiligungen ihren Wohnsitz oder Sitz haben, das Gegenrecht gewährleisten.
 
-c.
-
-die Zweigniederlassung:
-1. die Voraussetzungen nach den Artikeln 9–11 erfüllt und über ein Reglement verfügt, das den Geschäftskreis genau umschreibt und eine ihrer
-Geschäftstätigkeit entsprechende Verwaltungs- oder Betriebsorganisation vorsieht, und
-2. die zusätzlichen Bewilligungsvoraussetzungen nach den Artikeln 54–57
-erfüllt.
-15
-
-954.1
-Art. 54
-
-Finanzinstitute
-
-Gegenrechtserfordernis
-
-Die FINMA kann die Erteilung der Bewilligung zur Errichtung einer Zweigniederlassung eines ausländischen Finanzinstituts davon abhängig machen, dass die Staaten, in denen das ausländische Finanzinstitut oder die Ausländerinnen und Ausländer
-mit qualifizierten Beteiligungen ihren Wohnsitz oder Sitz haben, das Gegenrecht
-gewährleisten.
-Art. 55
-
-Finanzgruppen und Finanzkonglomerate
+###### Art. 55 Finanzgruppen und Finanzkonglomerate
 
 Ist ein ausländisches Finanzinstitut Teil einer Finanzgruppe oder eines Finanzkonglomerats, so kann die FINMA die Erteilung der Bewilligung davon abhängig machen, dass es einer angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.
-Art. 56
 
-Sicherheiten
+###### Art. 56 Sicherheiten
 
-Die FINMA kann die Erteilung der Bewilligung zur Errichtung einer Zweigniederlassung eines ausländischen Vermögensverwalters, eines ausländischen Trustees
-oder eines ausländischen Verwalters von Kollektivvermögen von der Leistung einer
-Sicherheit abhängig machen, wenn der Schutz der Anlegerinnen und Anleger oder
-der Kundinnen und Kunden es erfordert.
-Art. 57
+Die FINMA kann die Erteilung der Bewilligung zur Errichtung einer Zweigniederlassung eines ausländischen Vermögensverwalters, eines ausländischen Trustees oder eines ausländischen Verwalters von Kollektivvermögen von der Leistung einer Sicherheit abhängig machen, wenn der Schutz der Anlegerinnen und Anleger oder der Kundinnen und Kunden es erfordert.
 
-Ausnahmeregelung
+###### Art. 57 Ausnahmeregelung
 
 Der Bundesrat kann vorsehen, dass Zweigniederlassungen ausländischer Finanzinstitute von der Einhaltung bestimmter Vorschriften dieses Gesetzes befreit werden.
 
-6. Abschnitt: Vertretungen
-Art. 58
+## 6. Abschnitt: Vertretungen
 
-Bewilligungspflicht
+###### Art. 58 Bewilligungspflicht
 
-1 Ausländische Finanzinstitute bedürfen einer Bewilligung der FINMA, wenn sie in
+<sup>1</sup> Ausländische Finanzinstitute bedürfen einer Bewilligung der FINMA, wenn sie in der Schweiz Personen beschäftigen, die für sie dauernd und gewerbsmässig in der Schweiz oder von der Schweiz aus in anderer Weise als nach Artikel 52 Absatz 1 tätig sind, namentlich indem diese Personen Kundenaufträge an sie weiterleiten oder sie zu Werbe- oder anderen Zwecken vertreten.
 
-der Schweiz Personen beschäftigen, die für sie dauernd und gewerbsmässig in der
-Schweiz oder von der Schweiz aus in anderer Weise als nach Artikel 52 Absatz 1
-tätig sind, namentlich indem diese Personen Kundenaufträge an sie weiterleiten oder
-sie zu Werbe- oder anderen Zwecken vertreten.
-2 Ausländische Fondsleitungen dürfen in der Schweiz keine Vertretungen errichten.
-3 Der Bundesrat kann Staatsverträge abschliessen, die vorsehen, dass Finanzinstitute
+<sup>2</sup> Ausländische Fondsleitungen dürfen in der Schweiz keine Vertretungen errichten.
 
-aus den Vertragsstaaten ohne Bewilligung der FINMA eine Vertretung eröffnen
-können, wenn beide Vertragsseiten die jeweilige Regelung der Tätigkeit von Finanzinstituten und die Massnahmen zur Aufsicht als gleichwertig anerkennen.
+<sup>3</sup> Der Bundesrat kann Staatsverträge abschliessen, die vorsehen, dass Finanzinstitute aus den Vertragsstaaten ohne Bewilligung der FINMA eine Vertretung eröffnen können, wenn beide Vertragsseiten die jeweilige Regelung der Tätigkeit von Finanzinstituten und die Massnahmen zur Aufsicht als gleichwertig anerkennen.
 
-16
+###### Art. 59 Bewilligungsvoraussetzungen
 
-Finanzinstitutsgesetz
+<sup>1</sup>
 
-Art. 59
+Die FINMA erteilt dem ausländischen Finanzinstitut eine Bewilligung zur Errichtung einer Vertretung, wenn:
 
-954.1
+- a. das ausländische Finanzinstitut einer angemessenen Aufsicht untersteht;
+- b. die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben;
+- c. die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
 
-Bewilligungsvoraussetzungen
+<sup>2</sup> Die FINMA kann die Bewilligung zusätzlich davon abhängig machen, dass der Staat, in dem das ausländische Finanzinstitut seinen Sitz hat, das Gegenrecht gewährleistet.
 
-1 Die FINMA erteilt dem ausländischen Finanzinstitut eine Bewilligung zur Errich-
+###### Art. 60 Ausnahmeregelung
 
-tung einer Vertretung, wenn:
-a.
+Der Bundesrat kann vorsehen, dass Vertretungen ausländischer Finanzinstitute von der Einhaltung bestimmter Vorschriften dieses Gesetzes befreit werden.
 
-das ausländische Finanzinstitut einer angemessenen Aufsicht untersteht;
+# 3. Kapitel: Aufsicht
 
-b.
+###### Art. 61 Zuständigkeit
 
-die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die
-Errichtung der Vertretung erheben;
+<sup>1</sup> Vermögensverwalter und Trustees werden von der FINMA unter Beizug einer Aufsichtsorganisation nach dem FINMAG[^21] beaufsichtigt. Vorbehalten bleibt die konsolidierte Aufsicht durch die FINMA nach den Artikeln 30 und 49 des vorliegende Gesetzes oder nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 FINMAG.
 
-c.
+<sup>2</sup> Die laufende Aufsichtstätigkeit über die Vermögensverwalter und Trustees wird durch Aufsichtsorganisationen wahrgenommen, die von der FINMA bewilligt sind.
 
-die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
+<sup>3</sup> Verwalter von Kollektivvermögen, Fondsleitungen und Wertpapierhäuser werden von der FINMA beaufsichtigt.
 
-2 Die FINMA kann die Bewilligung zusätzlich davon abhängig machen, dass der
+<sup>4</sup> Besteht keine Aufsichtsorganisation nach Absatz 1, so wird die Aufsicht durch die FINMA wahrgenommen.
 
-Staat, in dem das ausländische Finanzinstitut seinen Sitz hat, das Gegenrecht gewährleistet.
-Art. 60
+###### Art. 62 Prüfung der Vermögensverwalter und Trustees
 
-Ausnahmeregelung
+<sup>1</sup> Die Vermögensverwalter und die Trustees müssen eine Prüfgesellschaft nach Artikel 43k Absatz 1 FINMAG[^22] mit einer jährlichen Prüfung beauftragen, soweit diese Prüfung nicht von der betreffenden Aufsichtsorganisation selber ausgeführt wird.
 
-Der Bundesrat kann vorsehen, dass Vertretungen ausländischer Finanzinstitute von
-der Einhaltung bestimmter Vorschriften dieses Gesetzes befreit werden.
+<sup>2</sup> Die Aufsichtsorganisation kann die Prüfperiodizität unter Berücksichtigung der Tätigkeit der Beaufsichtigten und der damit verbundenen Risiken auf maximal vier Jahre erhöhen.
 
-3. Kapitel: Aufsicht
-Art. 61
+<sup>3</sup> In den Jahren, in denen keine periodische Prüfung stattfindet, erstatten die Vermögensverwalter und Trustees der Aufsichtsorganisation einen Bericht über die Konformität ihrer Geschäftstätigkeit mit den Gesetzesvorschriften. Dieser Bericht kann in standardisierter Form abgegeben werden.
 
-Zuständigkeit
+###### Art. 63 Prüfung der Verwalter von Kollektivvermögen, der Fondsleitungen, Wertpapierhäuser, Finanzgruppen und Finanzkonglomerate
 
-1 Vermögensverwalter und Trustees werden von der FINMA unter Beizug einer
+<sup>1</sup>
 
-Aufsichtsorganisation nach dem FINMAG21 beaufsichtigt. Vorbehalten bleibt die
-konsolidierte Aufsicht durch die FINMA nach den Artikeln 30 und 49 des vorliegende Gesetzes oder nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1
-FINMAG.
-2 Die laufende Aufsichtstätigkeit über die Vermögensverwalter und Trustees wird
+Die Verwalter von Kollektivvermögen, die Fondsleitungen, die Wertpapierhäuser, die Finanzgruppen und die Finanzkonglomerate müssen:
 
-durch Aufsichtsorganisationen wahrgenommen, die von der FINMA bewilligt sind.
-3 Verwalter von Kollektivvermögen, Fondsleitungen und Wertpapierhäuser werden
+- a. eine von der RAB nach Artikel 9*a* Absatz 1 RAG[^23] zugelassene Prüfgesellschaft mit einer jährlichen Prüfung nach Artikel 24 FINMAG[^24] beauftragen;
+- b. ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR)[^25] prüfen lassen.
 
-von der FINMA beaufsichtigt.
-4 Besteht keine Aufsichtsorganisation nach Absatz 1, so wird die Aufsicht durch die
+<sup>2</sup> Die FINMA kann unter Berücksichtigung der Tätigkeit der Beaufsichtigten und der damit verbundenen Risiken für die Prüfung nach Absatz 1 Buchstabe a eine mehrjährige Prüfperiodizität vorsehen.
 
-FINMA wahrgenommen.
-Art. 62
+<sup>3</sup> In den Jahren, in denen keine periodische Prüfung stattfindet, erstatten die Finanz-institute nach Absatz 1 der FINMA einen Bericht über die Konformität ihrer Geschäftstätigkeit mit den Gesetzesvorschriften. Dieser Bericht kann in standardisierter Form abgegeben werden.
 
-Prüfung der Vermögensverwalter und Trustees
+<sup>4</sup> Die Fondsleitung beauftragt für sich selbst und für die von ihr geleiteten Anlagefonds die gleiche Prüfgesellschaft.
 
-1 Die
+<sup>5</sup> Die FINMA kann selbst direkte Prüfungen durchführen.
 
-Vermögensverwalter und die Trustees müssen eine Prüfgesellschaft nach
-Artikel 43k Absatz 1 FINMAG22 mit einer jährlichen Prüfung beauftragen, soweit
-diese Prüfung nicht von der betreffenden Aufsichtsorganisation selber ausgeführt
-wird.
+###### Art. 64 Auskunfts- und Meldepflicht bei Übertragung wesentlicher Funktionen
 
-21
-22
+<sup>1</sup> Überträgt ein Finanzinstitut wesentliche Funktionen auf andere Personen, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 FINMAG[^26].
 
-SR 956.1
-SR 956.1
+<sup>2</sup> Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen.
 
-17
+###### Art. 65 Stimmrechtssuspendierung
 
-954.1
+Zur Durchsetzung von Artikel 11 Absätze 3 und 5 kann die FINMA das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden.
 
-Finanzinstitute
+###### Art. 66 Liquidation
 
-2 Die Aufsichtsorganisation kann die Prüfperiodizität unter Berücksichtigung der
+<sup>1</sup> Entzieht die FINMA einem Finanzinstitut die Bewilligung, so bewirkt dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die Auflösung und bei Einzelunternehmen die Löschung im Handelsregister.
 
-Tätigkeit der Beaufsichtigten und der damit verbundenen Risiken auf maximal vier
-Jahre erhöhen.
-3 In den Jahren, in denen keine periodische Prüfung stattfindet, erstatten die Vermö-
+<sup>2</sup> Die FINMA bezeichnet die Liquidatorin oder den Liquidator und überwacht ihre oder seine Tätigkeit.
 
-gensverwalter und Trustees der Aufsichtsorganisation einen Bericht über die Konformität ihrer Geschäftstätigkeit mit den Gesetzesvorschriften. Dieser Bericht kann
-in standardisierter Form abgegeben werden.
-Art. 63
+<sup>3</sup> Vorbehalten bleiben die insolvenzrechtlichen Vorschriften.
 
-Prüfung der Verwalter von Kollektivvermögen, der Fondsleitungen,
-Wertpapierhäuser, Finanzgruppen und Finanzkonglomerate
+###### Art. 67 Insolvenzrechtliche Massnahmen
 
-1 Die Verwalter von Kollektivvermögen, die Fondsleitungen, die Wertpapierhäuser,
+<sup>1</sup> Die Bestimmungen des BankG[^27] über die Massnahmen bei Insolvenzgefahr und den Bankenkonkurs gelten für Fondsleitungen und Wertpapierhäuser sinngemäss.
 
-die Finanzgruppen und die Finanzkonglomerate müssen:
-a.
+<sup>2</sup> Die Bestimmungen des BankG über die Einlagensicherung und die nachrichtenlosen Vermögenswerte gelten für Wertpapierhäuser sinngemäss.
 
-eine von der RAB nach Artikel 9a Absatz 1 RAG23 zugelassene Prüfgesellschaft mit einer jährlichen Prüfung nach Artikel 24 FINMAG24 beauftragen;
+# 4. Kapitel: Verantwortlichkeit und Strafbestimmungen
 
-b.
+## 1. Abschnitt: Verantwortlichkeit
 
-ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem
-staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der
-ordentlichen Revision des Obligationenrechts (OR)25 prüfen lassen.
+###### Art. 68
 
-2 Die FINMA kann unter Berücksichtigung der Tätigkeit der Beaufsichtigten und der
+<sup>1</sup> Die Verantwortlichkeit der Finanzinstitute und ihrer Organe richtet sich nach den Bestimmungen des OR[^28].
 
-damit verbundenen Risiken für die Prüfung nach Absatz 1 Buchstabe a eine mehrjährige Prüfperiodizität vorsehen.
-3 In den Jahren, in denen keine periodische Prüfung stattfindet, erstatten die Finanz-
+<sup>2</sup> Überträgt ein Finanzinstitut die Erfüllung einer Aufgabe an einen Dritten, so haftet es für den von diesem verursachten Schaden, sofern es nicht nachweist, dass es bei der Auswahl, Instruktion und Überwachung die nach den Umständen gebotene Sorgfalt angewendet hat. Der Bundesrat kann die Anforderungen an die Überwachung regeln.
 
-institute nach Absatz 1 der FINMA einen Bericht über die Konformität ihrer Geschäftstätigkeit mit den Gesetzesvorschriften. Dieser Bericht kann in standardisierter
-Form abgegeben werden.
-4 Die Fondsleitung beauftragt für sich selbst und für die von ihr geleiteten Anlage-
+<sup>3</sup> Für Handlungen der Personen, denen die Fondsleitung Aufgaben nach Artikel 35 Absatz 1 übertragen hat, haftet die Fondsleitung wie für eigenes Handeln.
 
-fonds die gleiche Prüfgesellschaft.
-5 Die FINMA kann selbst direkte Prüfungen durchführen.
+## 2. Abschnitt: Strafbestimmungen
 
-Art. 64
+###### Art. 69 Verletzung des Berufsgeheimnisses
 
-Auskunfts- und Meldepflicht bei Übertragung wesentlicher
-Funktionen
+<sup>1</sup>
 
-1 Überträgt ein Finanzinstitut wesentliche Funktionen auf andere Personen, so unter-
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-stehen diese der Auskunfts- und Meldepflicht nach Artikel 29 FINMAG26.
-2 Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen.
+- a. ein Geheimnis offenbart, das ihr oder ihm in der Eigenschaft als Organ, als Angestellte oder Angestellter, als Beauftragte oder Beauftragter oder als Liquidatorin oder Liquidator eines Finanzinstituts anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat;
+- b. zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
+- c. ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
 
-23
-24
-25
-26
+<sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.
 
-18
+<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-SR 221.302
-SR 956.1
-SR 220
-SR 956.1
+<sup>4</sup> Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 
-Finanzinstitutsgesetz
+<sup>5</sup> Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
 
-Art. 65
+<sup>6</sup> Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen den Kantonen.
 
-954.1
-
-Stimmrechtssuspendierung
-
-Zur Durchsetzung von Artikel 11 Absätze 3 und 5 kann die FINMA das Stimmrecht
-suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden.
-Art. 66
-
-Liquidation
-
-1 Entzieht die FINMA einem Finanzinstitut die Bewilligung, so bewirkt dies bei
-
-juristischen Personen und Kollektiv- und Kommanditgesellschaften die Auflösung
-und bei Einzelunternehmen die Löschung im Handelsregister.
-2 Die FINMA bezeichnet die Liquidatorin oder den Liquidator und überwacht ihre
-
-oder seine Tätigkeit.
-3 Vorbehalten bleiben die insolvenzrechtlichen Vorschriften.
-
-Art. 67
-
-Insolvenzrechtliche Massnahmen
-
-1 Die Bestimmungen des BankG27 über die Massnahmen bei Insolvenzgefahr und
-
-den Bankenkonkurs gelten für Fondsleitungen und Wertpapierhäuser sinngemäss.
-2 Die Bestimmungen des BankG über die Einlagensicherung und die nachrichten-
-
-losen Vermögenswerte gelten für Wertpapierhäuser sinngemäss.
-
-4. Kapitel: Verantwortlichkeit und Strafbestimmungen
-1. Abschnitt: Verantwortlichkeit
-Art. 68
-1 Die Verantwortlichkeit der Finanzinstitute und ihrer Organe richtet sich nach den
-
-Bestimmungen des OR28.
-2 Überträgt ein Finanzinstitut die Erfüllung einer Aufgabe an einen Dritten, so haftet
-
-es für den von diesem verursachten Schaden, sofern es nicht nachweist, dass es bei
-der Auswahl, Instruktion und Überwachung die nach den Umständen gebotene
-Sorgfalt angewendet hat. Der Bundesrat kann die Anforderungen an die Überwachung regeln.
-3 Für Handlungen der Personen, denen die Fondsleitung Aufgaben nach Artikel 35
-Absatz 1 übertragen hat, haftet die Fondsleitung wie für eigenes Handeln.
-
-27
-28
-
-SR 952.0
-SR 220
-
-19
-
-954.1
-
-Finanzinstitute
-
-2. Abschnitt: Strafbestimmungen
-Art. 69
-
-Verletzung des Berufsgeheimnisses
-
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
-
-a.
-
-ein Geheimnis offenbart, das ihr oder ihm in der Eigenschaft als Organ, als
-Angestellte oder Angestellter, als Beauftragte oder Beauftragter oder als Liquidatorin oder Liquidator eines Finanzinstituts anvertraut worden ist oder
-das sie oder er in dieser Eigenschaft wahrgenommen hat;
-
-b.
-
-zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
-
-c.
-
-ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis
-weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
-
-2 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder
-einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.
-3 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
-4 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen
-
-oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
-5 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
-
-Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
-
-den Kantonen.
-Art. 70
-
-Verletzung der Bestimmungen über den Schutz vor Verwechslung
-und Täuschung und der Meldepflichten
-
-Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
-a.
-
-gegen die Bestimmung über den Schutz vor Verwechslung und Täuschung
-(Art. 13) verstösst;
-
-b.
-
-die nach den Artikeln 11 und 15 vorgeschriebenen Meldungen an die
-FINMA nicht, falsch oder zu spät erstattet.
-
-Art. 71
-
-Verletzung von Aufzeichnungs- und Meldepflichten
+###### Art. 70 Verletzung der Bestimmungen über den Schutz vor Verwechslung und Täuschung und der Meldepflichten
 
 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
-20
+- a. gegen die Bestimmung über den Schutz vor Verwechslung und Täuschung (Art. 13) verstösst;
+- b. die nach den Artikeln 11 und 15 vorgeschriebenen Meldungen an die FINMA nicht, falsch oder zu spät erstattet.
 
-a.
+###### Art. 71 Verletzung von Aufzeichnungs- und Meldepflichten
 
-die Aufzeichnungspflicht nach Artikel 50 verletzt;
+Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
-b.
+- a. die Aufzeichnungspflicht nach Artikel 50 verletzt;
+- b. die Meldepflicht nach Artikel 51 verletzt.
 
-die Meldepflicht nach Artikel 51 verletzt.
+# 5. Kapitel: Schlussbestimmungen
 
-Finanzinstitutsgesetz
-
-954.1
-
-5. Kapitel: Schlussbestimmungen
-Art. 72
-
-Ausführungsbestimmungen
+###### Art. 72 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 73
 
-Aufhebung und Änderung anderer Erlasse
+###### Art. 73 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
-Art. 74
 
-Übergangsbestimmungen
+###### Art. 74 Übergangsbestimmungen
 
-1 Finanzinstitute, die bei Inkrafttreten dieses Gesetzes über eine Bewilligung nach
+<sup>1</sup> Finanzinstitute, die bei Inkrafttreten dieses Gesetzes über eine Bewilligung nach einem Finanzmarktgesetz nach Artikel 1 Absatz 1 FINMAG[^29] für die entsprechende Tätigkeit verfügen, bedürfen keiner neuen Bewilligung. Sie müssen die Anforderungen dieses Gesetzes innert eines Jahres ab dessen Inkrafttreten erfüllen.
 
-einem Finanzmarktgesetz nach Artikel 1 Absatz 1 FINMAG29 für die entsprechende
-Tätigkeit verfügen, bedürfen keiner neuen Bewilligung. Sie müssen die Anforderungen dieses Gesetzes innert eines Jahres ab dessen Inkrafttreten erfüllen.
-2 Finanzinstitute, die nach bisherigem Recht keiner Bewilligungspflicht unterstehen,
-die aber bei Inkrafttreten dieses Gesetzes neu einer Bewilligungspflicht unterstehen,
-melden sich innert sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA.
-Sie müssen innert dreier Jahre ab Inkrafttreten den Anforderungen dieses Gesetzes
-genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit fortführen, sofern sie einer Selbstregulierungsorganisation nach Artikel 24 des Geldwäschereigesetzes vom 10. Oktober 199730 (GwG)
-angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden
-Pflichten beaufsichtigt werden.
-3 Vermögensverwalter und Trustees, welche innerhalb eines Jahres nach dem In-
+<sup>2</sup> Finanzinstitute, die nach bisherigem Recht keiner Bewilligungspflicht unterstehen, die aber bei Inkrafttreten dieses Gesetzes neu einer Bewilligungspflicht unterstehen, melden sich innert sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA. Sie müssen innert dreier Jahre ab Inkrafttreten den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit fortführen, sofern sie einer Selbstregulierungsorganisation nach Artikel 24 des Geldwäschereigesetzes vom 10. Oktober 1997[^30] (GwG) angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden Pflichten beaufsichtigt werden.
 
-krafttreten dieses Gesetzes ihre Tätigkeit aufnehmen, müssen sich unverzüglich bei
-der FINMA melden und ab Aufnahme ihrer Tätigkeit die Bewilligungsvoraussetzungen mit Ausnahme von Artikel 7 Absatz 2 erfüllen. Spätestens ein Jahr nachdem
-die FINMA eine Aufsichtsorganisation nach Artikel 43a FINMAG bewilligt hat,
-haben sie sich einer solchen Aufsichtsorganisation anzuschliessen und ein Bewilligungsgesuch zu stellen. Bis zum Entscheid über die Bewilligung können sie ihre
-Tätigkeit ausüben, sofern sie einer Selbstregulierungsorganisation nach Artikel 24
-GwG angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden Pflichten beaufsichtigt werden.
-4 In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2
+<sup>3</sup> Vermögensverwalter und Trustees, welche innerhalb eines Jahres nach dem Inkrafttreten dieses Gesetzes ihre Tätigkeit aufnehmen, müssen sich unverzüglich bei der FINMA melden und ab Aufnahme ihrer Tätigkeit die Bewilligungsvoraussetzungen mit Ausnahme von Artikel 7 Absatz 2 erfüllen. Spätestens ein Jahr nachdem die FINMA eine Aufsichtsorganisation nach Artikel 43*a* FINMAG bewilligt hat, haben sie sich einer solchen Aufsichtsorganisation anzuschliessen und ein Bewilligungsgesuch zu stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit ausüben, sofern sie einer Selbstregulierungsorganisation nach Artikel 24 GwG angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden Pflichten beaufsichtigt werden.
 
-erstrecken.
-Art. 74a31
+<sup>4</sup> In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2 erstrecken.
 
-Koordination mit der Änderung des Geldwäschereigesetzes
-im Rahmen des Geldspielgesetzes vom 29. September 2017
+###### Art. 74a[^31] Koordination mit der Änderung des Geldwäschereigesetzes im Rahmen des Geldspielgesetzes vom 29. September 2017
 
-…32
-29
-30
-31
-32
+…[^32]
 
-SR 956.1
-SR 955.0
-Eingefügt durch Berichtigung der RedK der BVers vom 24. Sept. 2019 (AS 2019 5065).
-Die Koordinationsbestimmung kann unter AS 2019 5065 konsultiert werden.
+###### Art. 75 Referendum und Inkrafttreten
 
-21
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-954.1
-Art. 75
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Finanzinstitute
+<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FIDLEG[^33] in Kraft.
 
-Referendum und Inkrafttreten
+<sup>4</sup>
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-3 Dieses Gesetz tritt nur zusammen mit dem FIDLEG33 in Kraft.
-4 Der Bundesrat kann folgende Bestimmungen vorzeitig in Kraft setzen:
+Der Bundesrat kann folgende Bestimmungen vorzeitig in Kraft setzen:
 
-a.
+- a. Die Änderungen des Bundesgesetzes vom 23. März 2001[^34] über den Konsumkredit (Anhang Ziff. 2);
+- b. Artikel 9*a*Absatz 4<sup>bis</sup> RAG[^35] (Anhang Ziff. 3);
+- c. die Artikel 1*a*, 1*b*, 47 Absatz 1 Buchstabe a und 52*a*BankG[^36] (Anhang Ziff. 14);
+- d. Artikel 2 Absatz 2 Buchstabe a GwG[^37] (Anhang Ziff. 15);
+- e. die Artikel 4, 5 und 15 Absatz 2 Buchstabe a FINMAG[^38] (Anhang Ziff. 16).
 
-Die Änderungen des Bundesgesetzes vom 23. März 200134 über den Konsumkredit (Anhang Ziff. 2);
+<sup>5</sup> Artikel 15 Absatz 2 Buchstabe a FINMAG gilt bis zum Inkrafttreten von Artikel 15 Absatz 2 Buchstabe a<sup>bis</sup> FINMAG (Anhang Ziff. 16).
 
-b.
+Datum des Inkrafttretens: 1. Januar 2020[^39]
 
-Artikel 9a Absatz 4bis RAG35 (Anhang Ziff. 3);
-
-c.
-
-die Artikel 1a, 1b, 47 Absatz 1 Buchstabe a und 52a BankG36 (Anhang
-Ziff. 14);
-
-d.
-
-Artikel 2 Absatz 2 Buchstabe a GwG37 (Anhang Ziff. 15);
-
-e.
-
-die Artikel 4, 5 und 15 Absatz 2 Buchstabe a FINMAG38 (Anhang Ziff. 16).
-
-5 Artikel 15 Absatz 2 Buchstabe a FINMAG gilt bis zum Inkrafttreten von Arti-
-
-kel 15 Absatz 2 Buchstabe abis FINMAG (Anhang Ziff. 16).
-
-Datum des Inkrafttretens: 1. Januar 202039
-
-33
-34
-35
-36
-37
-38
-39
-
-22
-
-SR 950.1
-SR 221.214.1
-SR 221.302
-SR 952.0
-SR 955.0
-SR 956.1
-V vom 6. Nov. 2019 (AS 2019 4631).
-
-Finanzinstitutsgesetz
-
-954.1
 Anhang
+
 (Art. 73)
 
-Aufhebung und Änderung anderer Erlasse
+# Aufhebung und Änderung anderer Erlasse
+
 I
-Das Börsengesetz vom 24. März 199540 wird aufgehoben.
+
+Das Börsengesetz vom 24. März 1995[^40] wird aufgehoben.
+
 II
+
 Die folgenden Erlasse werden wie folgt geändert:
-…41
 
-40
+…[^41]
 
-41
-
-[AS 1997 68 2044, 2005 5269 Anhang Ziff. II 7, 2006 2197 Anhang Ziff. 146,
-2008 5207 Anhang Ziff. 16, 2012 6679 Anhang Ziff. 8, 2013 1103, 2014 4073 Anhang
-Ziff. 6, 2015 1535 Ziff. I 3 5339 Anhang Ziff. 11]
-Die Änderungen können unter AS 2018 5247 konsultiert werden.
-
-23
-
-954.1
-
-24
-
-Finanzinstitute
+[^1]: SR 101
+[^2]: BBl 2015 8901
+[^3]: SR 311.0
+[^4]: SR 935.61
+[^5]: SR 961.01
+[^6]: SR 831.40
+[^7]: SR 952.0
+[^8]: SR 952.0
+[^9]: SR 956.1
+[^10]: SR 952.0
+[^11]: SR 950.1
+[^12]: SR 950.1
+[^13]: SR 0.221.371
+[^14]: SR 951.31
+[^15]: SR 172.021
+[^16]: SR 952.0
+[^17]: SR 952.0
+[^18]: SR 952.0
+[^19]: SR 952.0
+[^20]: SR 221.302
+[^21]: SR 956.1
+[^22]: SR 956.1
+[^23]: SR 221.302
+[^24]: SR 956.1
+[^25]: SR 220
+[^26]: SR 956.1
+[^27]: SR 952.0
+[^28]: SR 220
+[^29]: SR 956.1
+[^30]: SR 955.0
+[^31]: Eingefügt durch Berichtigung der RedK der BVers vom 24. Sept. 2019 (AS 2019 5065).
+[^32]: Die Koordinationsbestimmungen können unter AS 2019 5065 und AS 2020 501 konsultiert werden. Berichtigung der RedK der BVers vom 31. Jan. 2020, veröffentlicht am 18. Febr. 2020 (AS 2020 501).
+[^33]: SR 950.1
+[^34]: SR 221.214.1
+[^35]: SR 221.302
+[^36]: SR 952.0
+[^37]: SR 955.0
+[^38]: SR 956.1
+[^39]: V vom 6. Nov. 2019 (AS 2019 4631).
+[^40]: [AS 1997 68 2044, 2005 5269 Anhang Ziff. II 7, 2006 2197 Anhang Ziff. 146, 2008 5207 Anhang Ziff. 16, 2012 6679 Anhang Ziff. 8, 2013 1103, 2014 4073 Anhang Ziff. 6, 2015 1535 Ziff. I 3 5339 Anhang Ziff. 11]
+[^41]: Die Änderungen können unter AS 2018 5247 konsultiert werden.
