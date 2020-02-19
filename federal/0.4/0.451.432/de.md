@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2019-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20190712/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20190712-de-pdf-a.pdf"
+version: "2020-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20200220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20200220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20141
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 12. Juli 2019)
+(Stand am 20. Februar 2020)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt2, im Folgenden als «Übereinkommen» bezeichnet;
@@ -1303,7 +1303,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 12. Juli 20195
+Geltungsbereich am 20. Februar 20205
 Vertragsstaaten
 
 Ratifikation
@@ -1343,13 +1343,13 @@ Finnland
 Frankreich*
 Gabun
 Gambia
+Ghana
+Griechenland
 Guatemala
 Guinea
 Guinea-Bissau
 Guyana
 Honduras
-Indien
-Indonesien
 
 6. Juni
 2018 B
@@ -1405,6 +1405,10 @@ Indonesien
 11. November 2011
 3. Juli
 2014 B
+8. August
+2019
+14. Februar
+2020
 18. Juni
 2014
 7. Oktober
@@ -1414,9 +1418,6 @@ Indonesien
 2014 B
 12. August
 2013
-9. Oktober
-2012
-24. September 2013
 
 4. September 2018
 12. Oktober
@@ -1473,6 +1474,9 @@ Indonesien
 2014
 12. Oktober
 2014
+6. November 2019
+14. Mai
+2020
 12. Oktober
 2014
 5. Januar
@@ -1483,15 +1487,12 @@ Indonesien
 2014
 12. Oktober
 2014
-12. Oktober
-2014
-12. Oktober
-2014
 
 5
 
 AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919
-4077, 2019 2241. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+4077, 2019 2241, 2020 617. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1506,6 +1507,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Indien
+Indonesien
 Japan
 Jordanien
 Kambodscha
@@ -1517,6 +1520,7 @@ Kirgisistan
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1548,10 +1552,10 @@ Sint Eustatius und Saba)
 Niger
 Norwegen
 Österreich
-Pakistan
-Palau
-Panama
 
+9. Oktober
+2012
+24. September 2013
 22. Mai
 2017
 10. Januar
@@ -1573,6 +1577,8 @@ Panama
 2015
 4. Februar
 2015
+1. Oktober
+2019 B
 19. Mai
 2017
 2. September 2015 B
@@ -1618,6 +1624,10 @@ Panama
 19. August
 2016
 
+12. Oktober
+2014
+12. Oktober
+2014
 20. August
 2017
 12. Oktober
@@ -1638,6 +1648,7 @@ Panama
 2015
 5. Mai
 2015
+30. Dezember 2019
 17. August
 2017
 1. Dezember 2015
@@ -1683,17 +1694,9 @@ Panama
 17. November 2016
 
 19. August
-2016
 2. Juli
-2014
 1. Oktober
-2013
 20. Juli
-2018
-23. November 2015 B
-13. Juni
-2018
-12. Dezember 2012
 
 17. November 2016
 12. Oktober
@@ -1702,13 +1705,13 @@ Panama
 2014
 18. Oktober
 2018
-21. Februar
-2016
-11. September 2018
-12. Oktober
-2014
 
 26
+
+2016
+2014
+2013
+2018
 
 Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
 der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
@@ -1722,11 +1725,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Pakistan
+Palau
+Panama
 Peru
 Philippinen
 Portugal
 Ruanda
 Rumänien
+Salomoninseln
 Sambia
 Samoa
 São Tomé und Príncipe
@@ -1746,6 +1753,7 @@ Südafrika
 Tadschikistan
 Tansania
 Togo
+Tonga
 Tschad
 Tschechische Republik
 Tuvalu
@@ -1756,9 +1764,11 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
-Vietnam
-Zentralafrikanische Republik
 
+23. November 2015 B
+13. Juni
+2018
+12. Dezember 2012
 8. Juli
 2014
 29. September 2015 B
@@ -1768,6 +1778,8 @@ Zentralafrikanische Republik
 2012
 22. Mai
 2019
+24. Oktober
+2019 B
 20. Mai
 2016 B
 20. Mai
@@ -1800,6 +1812,8 @@ Zentralafrikanische Republik
 2018 B
 10. Februar
 2016
+3. Oktober
+2019 B
 11. Oktober
 2017
 6. Mai
@@ -1819,11 +1833,12 @@ Zentralafrikanische Republik
 12. September 2014 B
 22. Februar
 2016
-23. April
-2014 B
-27. Juli
-2018
 
+21. Februar
+2016
+11. September 2018
+12. Oktober
+2014
 12. Oktober
 2014
 28. Dezember 2015
@@ -1833,6 +1848,8 @@ Zentralafrikanische Republik
 2014
 20. August
 2019
+22. Januar
+2020
 18. August
 2016
 12. Oktober
@@ -1868,6 +1885,8 @@ Zentralafrikanische Republik
 2018
 10. Mai
 2016
+1. Januar
+2020
 9. Januar
 2018
 4. August
@@ -1886,9 +1905,33 @@ Zentralafrikanische Republik
 11. Dezember 2014
 22. Mai
 2016
+
+27
+
+0.451.432
+
+Schutz von Natur, Landschaft und Tieren
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vietnam
+Zentralafrikanische Republik
+
+23. April
+27. Juli
+
+Inkrafttreten
+
+2014 B
+2018
+
 12. Oktober
-2014
 25. Oktober
+
+2014
 2018
 
 * Vorbehalte und Erklärungen.
@@ -1898,10 +1941,4 @@ Die französischen und englischen Texte können auf der Internetseite der Verein
 a Das Protokoll gilt nicht für Hongkong und Macao.
 b Das Protokoll gilt nicht für Grönland und die Färöer.
 
-27
-
-0.451.432
-
 28
-
-Schutz von Natur, Landschaft und Tieren

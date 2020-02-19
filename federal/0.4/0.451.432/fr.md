@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2019-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20190712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20190712-fr-pdf-a.pdf"
+version: "2020-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20200220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20200220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 12 juillet 2019)
+(Etat le 20 février 2020)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -662,9 +662,9 @@ règlement des différends, notamment:
 Accès aux ressources génétiques et partage juste et équitable des avantages
 découlant de leur utilisation. Prot. de Nagoya
 
-0.451.432
-
 a)
+
+0.451.432
 
 la juridiction à laquelle ils soumettront les procédures de règlement des différends;
 
@@ -1066,7 +1066,7 @@ comportent des dispositions visant à offrir des conseils ou une assistance, le 
 règlement des différends prévus à l’art. 27 de la Convention.
 Art. 31
 
-Evaluation et examen
+Évaluation et examen
 
 La Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole procède, quatre ans après l’entrée en vigueur du présent Protocole, puis ensuite
 à des intervalles déterminés par la Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole, à une évaluation de son efficacité.
@@ -1264,7 +1264,7 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 12 juillet 20195
+Champ d’application le 20 février 20205
 États parties
 
 Ratification
@@ -1278,21 +1278,22 @@ Angola
 Antigua-et-Barbuda
 Argentine*
 Autriche
+Bélarus
 Belgique*
+Bénin
 Bhoutan
+Bolivie
 Botswana
 Bulgarie
 Burkina Faso
 Burundi
-Bélarus
-Bénin
-Bolivie
 Cambodge
 Cameroun
 Chine a
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Côte d’Ivoire
 Croatie
@@ -1306,8 +1307,6 @@ Djibouti
 Espagne
 Estonie
 Eswatini
-Éthiopie
-Fidji
 
 6 juin
 10 janvier
@@ -1317,21 +1316,22 @@ Fidji
 12 décembre
 9 décembre
 20 juillet
+26 juin
 9 août
+22 janvier
 30 septembre
+6 octobre
 21 février
 11 août
 10 janvier
 3 juillet
-26 juin
-22 janvier
-6 octobre
 19 janvier
 30 novembre
 8 juin
 28 mai
 14 mai
 4 février
+1er octobre
 19 mai
 24 septembre
 2 septembre
@@ -1345,8 +1345,6 @@ Fidji
 3 juin
 19 décembre
 21 septembre
-16 novembre
-24 octobre
 
 5
 
@@ -1360,21 +1358,22 @@ Entrée en vigueur
 2016
 2016
 2018
+2014 A
 2016
+2014
 2013
+2016 A
 2013 A
 2016
 2014
 2014 A
-2014 A
-2014
-2016 A
 2015
 2016 A
 2016 A
 2013 A
 2015
 2015
+2019 A
 2017
 2013
 2015 A
@@ -1388,8 +1387,6 @@ Entrée en vigueur
 2014
 2018 A
 2016 A
-2012 A
-2012 A
 
 4 septembre
 12 octobre
@@ -1399,21 +1396,22 @@ Entrée en vigueur
 12 mars
 9 mars
 18 octobre
+12 octobre
 7 novembre
 12 octobre
+12 octobre
+4 janvier
 12 octobre
 9 novembre
 12 octobre
 12 octobre
-12 octobre
-12 octobre
-4 janvier
 19 avril
 28 février
 6 septembre
 12 octobre
 12 août
 5 mai
+30 décembre
 17 août
 12 octobre
 1er décembre
@@ -1427,8 +1425,6 @@ Entrée en vigueur
 12 octobre
 19 mars
 20 décembre
-12 octobre
-12 octobre
 
 2018
 2014
@@ -1438,12 +1434,12 @@ Entrée en vigueur
 2017
 2017
 2018
-2016
-2014
 2014
 2016
 2014
 2014
+2014
+2016
 2014
 2014
 2015
@@ -1452,6 +1448,7 @@ Entrée en vigueur
 2014
 2015
 2015
+2019
 2017
 2014
 2015
@@ -1465,11 +1462,9 @@ Entrée en vigueur
 2014
 2019
 2016
-2014
-2014
 
 RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073,
-2018 2919 4077, 2019 2241.
+2018 2919 4077, 2019 2241, 2020 617.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1484,10 +1479,14 @@ Protection de la nature, du paysage et des animaux
 Ratification
 Adhésion (A)
 
+Éthiopie
+Fidji
 Finlande
 France*
 Gabon
 Gambie
+Ghana
+Grèce
 Guatemala
 Guinée
 Guinée-Bissau
@@ -1495,6 +1494,7 @@ Guyana
 Honduras
 Hongrie
 Îles Marshall
+Îles Salomon
 Inde
 Indonésie
 Japon
@@ -1521,19 +1521,15 @@ Moldova
 Mongolie
 Mozambique
 Myanmar
-Namibie
-Népal
-Niger
-Norvège
-Ouganda
-Pakistan
-Palaos
-Panama
 
+16 novembre
+24 octobre
 3 juin
 31 août
 11 novembre
 3 juillet
+8 août
+14 février
 18 juin
 7 octobre
 24 septembre
@@ -1541,6 +1537,7 @@ Panama
 12 août
 29 avril
 10 octobre
+24 octobre
 9 octobre
 24 septembre
 22 mai
@@ -1567,23 +1564,19 @@ Panama
 21 mai
 7 juillet
 8 janvier
-15 mai
-28 décembre
-2 juillet
-1er octobre
-25 juin
-23 novembre
-13 juin
-12 décembre
 
 24
 
 Entrée en vigueur
 
+2012 A
+2012 A
 2016
 2016
 2011
 2014 A
+2019
+2020
 2014
 2014
 2013
@@ -1591,6 +1584,7 @@ Entrée en vigueur
 2013
 2014
 2014 A
+2019 A
 2012
 2013
 2017
@@ -1617,19 +1611,15 @@ Entrée en vigueur
 2013
 2014
 2014 A
-2014 A
-2018 A
-2014
-2013
-2014 A
-2015 A
-2018
-2012
 
+12 octobre
+12 octobre
 1er septembre
 29 novembre
 12 octobre
 12 octobre
+6 novembre
+14 mai
 12 octobre
 5 janvier
 12 octobre
@@ -1637,6 +1627,7 @@ Entrée en vigueur
 12 octobre
 12 octobre
 8 janvier
+22 janvier
 12 octobre
 12 octobre
 20 août
@@ -1663,19 +1654,15 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
-12 octobre
-28 mars
-12 octobre
-12 octobre
-12 octobre
-21 février
-11 septembre
-12 octobre
 
+2014
+2014
 2016
 2016
 2014
 2014
+2019
+2020
 2014
 2015
 2014
@@ -1683,6 +1670,7 @@ Entrée en vigueur
 2014
 2014
 2015
+2020
 2014
 2014
 2017
@@ -1708,14 +1696,6 @@ Entrée en vigueur
 2016
 2014
 2014
-2014
-2014
-2019
-2014
-2014
-2014
-2016
-2018
 2014
 
 Accès aux ressources génétiques et partage juste et équitable des avantages
@@ -1730,6 +1710,14 @@ Entrée en vigueur
 Ratification
 Adhésion (A)
 
+Namibie
+Népal
+Niger
+Norvège
+Ouganda
+Pakistan
+Palaos
+Panama
 Pays-Bas
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
@@ -1744,14 +1732,14 @@ Roumanie
 Royaume-Uni
 Rwanda
 Saint-Kitts-et-Nevis
-Sao Tomé-et-Principe
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
 Sierra Leone
-Soudan
 Slovaquie
+Soudan
 Suède
 Suisse
 Syrie
@@ -1759,21 +1747,52 @@ Tadjikistan
 Tanzanie
 Tchad
 Togo
+Tonga
 Tuvalu
 Union européenne*
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
-Zambie
-Zimbabwe
 
+15 mai
+28 décembre
+2 juillet
+1er octobre
+25 juin
+23 novembre
+13 juin
+12 décembre
 19 août
 
+2014 A
+2018 A
+2014
+2013
+2014 A
+2015 A
+2018
+2012
 2016
 
+12 octobre
+28 mars
+12 octobre
+12 octobre
+12 octobre
+21 février
+11 septembre
+12 octobre
 17 novembre
 
+2014
+2019
+2014
+2014
+2014
+2016
+2018
+2014
 2016
 
 19 août
@@ -1788,14 +1807,14 @@ Zimbabwe
 22 février
 20 mars
 5 septembre
-10 janvier
 20 mai
+10 janvier
 3 mars
 30 octobre
 20 avril
 1er novembre
-7 juillet
 29 décembre
+7 juillet
 8 septembre
 11 juillet
 5 avril
@@ -1803,14 +1822,13 @@ Zimbabwe
 19 janvier
 11 octobre
 10 février
+3 octobre
 28 août
 16 mai
 14 juillet
 1er juillet
 10 octobre
 23 avril
-20 mai
-1er septembre
 
 2016
 2014
@@ -1824,14 +1842,14 @@ Zimbabwe
 2016
 2012
 2018 A
-2017 A
 2014 A
+2017 A
 2016
 2018
 2012
 2016 A
-2014
 2015 A
+2014
 2016
 2014
 2013 A
@@ -1839,14 +1857,13 @@ Zimbabwe
 2018 A
 2017
 2016
+2019 A
 2018 A
 2014
 2014
 2014
 2018 A
 2014 A
-2016 A
-2017 A
 
 17 novembre
 12 octobre
@@ -1860,14 +1877,14 @@ Zimbabwe
 22 mai
 12 octobre
 4 décembre
-10 avril
 12 octobre
+10 avril
 1er juin
 28 janvier
 12 octobre
 30 janvier
-12 octobre
 28 mars
+12 octobre
 7 décembre
 12 octobre
 12 octobre
@@ -1875,14 +1892,13 @@ Zimbabwe
 19 avril
 9 janvier
 10 mai
+1er janvier
 26 novembre
 12 octobre
 12 octobre
 12 octobre
 8 janvier
 12 octobre
-18 août
-30 novembre
 
 2016
 2014
@@ -1896,14 +1912,14 @@ Zimbabwe
 2016
 2014
 2018
-2017
 2014
+2017
 2016
 2019
 2014
 2017
-2014
 2016
+2014
 2016
 2014
 2014
@@ -1911,27 +1927,45 @@ Zimbabwe
 2018
 2018
 2016
+2020
 2018
 2014
 2014
 2014
 2019
 2014
-2016
-2017
-
 25
 
 0.451.432
 
 Protection de la nature, du paysage et des animaux
 
+États parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Zambie
+Zimbabwe
+
+20 mai
+2016 A
+1er septembre 2017 A
+
+18 août
+30 novembre
+
+2016
+2017
+
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux, 3003
-Berne.
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 a Le Protocole ne s’applique pas à Hong Kong et Macao.
 b Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.
 

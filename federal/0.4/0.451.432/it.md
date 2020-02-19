@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2019-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20190712/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20190712-it-pdf-a.pdf"
+version: "2020-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20200220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20200220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20141
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 12 luglio 2019)
+(Stato 20 febbraio 2020)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica2, qui di seguito denominata «la Convenzione»;
@@ -1268,7 +1268,7 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura, del paesaggio e degli animali
 
-Campo d’applicazione il 12 luglio 20195
+Campo d’applicazione il 20 febbraio 20205
 Stati partecipanti
 
 Ratificazione
@@ -1280,10 +1280,10 @@ Angola
 Antigua e Barbuda
 Argentina*
 Austria
+Belarus
 Belgio*
 Benin
 Bhutan
-Bielorussia
 Bolivia
 Botswana
 Bulgaria
@@ -1320,10 +1320,10 @@ Filippine
 12 dicembre
 9 dicembre
 20 luglio
+26 giugno
 9 agosto
 22 gennaio
 30 settembre
-26 giugno
 6 ottobre
 21 febbraio
 11 agosto
@@ -1366,10 +1366,10 @@ Entrata in vigore
 2016
 2016
 2018
+2014 A
 2016
 2014
 2013
-2014 A
 2016 A
 2013 A
 2016
@@ -1406,8 +1406,8 @@ Entrata in vigore
 12 marzo
 9 marzo
 18 ottobre
-7 novembre
 12 ottobre
+7 novembre
 12 ottobre
 12 ottobre
 4 gennaio
@@ -1446,8 +1446,8 @@ Entrata in vigore
 2017
 2017
 2018
-2016
 2014
+2016
 2014
 2014
 2017
@@ -1481,9 +1481,9 @@ Entrata in vigore
 2015
 
 RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919
-4077 e 2019 2241.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+4077, 2019 2241 e 2020 617.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
@@ -1493,14 +1493,17 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Corea del Nord
 Finlandia
 Francia*
 Gabon
 Gambia
 Germania
+Ghana
 Giappone
 Gibuti
 Giordania
+Grecia
 Guatemala
 Guinea
 Guinea-Bissau
@@ -1534,18 +1537,18 @@ Myanmar
 Namibia
 Nepal
 Niger
-Norvegia
-Paesi Bassi
-Parte caraibica (Bonaire,
 
+1° ottobre
 3 giugno
 31 agosto
 11 novembre
 3 luglio
 21 aprile
+8 agosto
 22 maggio
 1° ottobre
 10 gennaio
+14 febbraio
 18 giugno
 7 ottobre
 24 settembre
@@ -1579,22 +1582,22 @@ Parte caraibica (Bonaire,
 15 maggio
 28 dicembre
 2 luglio
-1° ottobre
-19 agosto
-19 agosto
 
 0.451.432
 
 Entrata in vigore
 
+2019 A
 2016
 2016
 2011
 2014 A
 2016
+2019
 2017
 2015
 2012
+2020
 2014
 2014
 2013
@@ -1628,18 +1631,18 @@ Entrata in vigore
 2014 A
 2018 A
 2014
-2013
-2016
-2016
 
+30 dicembre
 1° settembre
 29 novembre
 12 ottobre
 12 ottobre
 20 luglio
+6 novembre
 20 agosto
 30 dicembre
 12 ottobre
+14 maggio
 12 ottobre
 5 gennaio
 12 ottobre
@@ -1673,18 +1676,18 @@ Entrata in vigore
 12 ottobre
 28 marzo
 12 ottobre
-12 ottobre
-17 novembre
-17 novembre
 
+2019
 2016
 2016
 2014
 2014
 2016
+2019
 2017
 2015
 2014
+2020
 2014
 2015
 2014
@@ -1718,9 +1721,6 @@ Entrata in vigore
 2014
 2019
 2014
-2014
-2016
-2016
 25
 
 0.451.432
@@ -1732,8 +1732,58 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Norvegia
+Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Pakistan
+Palau
+Panama
+Perù
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Saint Kitts e Nevis
+Salomone, Isole
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Siria
+Slovacchia
+Spagna
+Sudafrica
+Sudan
+Svezia
+Svizzera
+Tagikistan
+Tanzania
+Togo
+Tonga
+Tuvalu
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Vanuatu
+Venezuela
+
+1° ottobre
+19 agosto
+
+26
+
 Entrata in vigore
 
+2013
+2016
+
+19 agosto
+2016
 23 novembre 2015 A
 13 giugno
 2018
@@ -1751,6 +1801,8 @@ Entrata in vigore
 20 marzo
 2012
 5 settembre 2018 A
+24 ottobre
+2019 A
 20 maggio
 2014 A
 10 gennaio
@@ -1779,6 +1831,8 @@ Entrata in vigore
 2018 A
 10 febbraio
 2016
+3 ottobre
+2019 A
 28 agosto
 2018 A
 25 giugno
@@ -1793,12 +1847,14 @@ Entrata in vigore
 2014
 10 ottobre
 2018 A
-23 aprile
-2014 A
-20 maggio
-2016 A
-1° settembre 2017 A
 
+12 ottobre
+17 novembre
+
+2014
+2016
+
+17 novembre
 21 febbraio
 11 settembre
 12 ottobre
@@ -1809,6 +1865,7 @@ Entrata in vigore
 20 agosto
 12 ottobre
 4 dicembre
+22 gennaio
 12 ottobre
 10 aprile
 12 ottobre
@@ -1825,6 +1882,7 @@ Entrata in vigore
 12 ottobre
 19 aprile
 10 maggio
+1° gennaio
 26 novembre
 12 ottobre
 12 ottobre
@@ -1832,81 +1890,70 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 8 gennaio
-12 ottobre
-18 agosto
-30 novembre
 
-Sant’Eustachio e Saba)
-Pakistan
-Palau
-Panama
-Perù
-Portogallo
-Qatar
-Regno Unito
-Romania
-Ruanda
-Saint Kitts e Nevis
-Samoa
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Siria
-Slovacchia
-Spagna
-Sudafrica
-Sudan
-Svezia
-Svizzera
-Tagikistan
-Tanzania
-Togo
-Tuvalu
-Uganda
-Ungheria
-Unione europea*
-Uruguay
-Vanuatu
-Venezuela
+2016
+2016
+2018
+2014
+2014
+2017
+2017
+2016
+2019
+2014
+2018
+2020
+2014
+2017
+2014
+2016
+2019
+2017
+2014
+2016
+2014
+2014
+2014
+2016
+2014
+2014
+2018
+2016
+2020
+2018
+2014
+2014
+2014
+2014
+2014
+2019
+
+Accesso alle risorse genetiche e giusta ed equa condivisione
+dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
+
+Stati partecipanti
+
+Ratificazione
+Adesione (A)
+
+Entrata in vigore
+
 Vietnam
 Zambia
 Zimbabwe
 
-2016
-2018
-2014
-2014
-2017
-2017
-2016
-2019
-2014
-2018
-2014
-2017
-2014
-2016
-2019
-2017
-2014
-2016
-2014
-2014
-2014
-2016
-2014
-2014
-2018
-2016
-2018
-2014
-2014
-2014
-2014
-2014
-2019
+23 aprile
+2014 A
+20 maggio
+2016 A
+1° settembre 2017 A
+
+12 ottobre
+18 agosto
+30 novembre
+
 2014
 2016
 2017
@@ -1919,4 +1966,10 @@ Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (
 a Il Prot. non si applica a Hong Kong e Macao.
 b Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.
 
-26
+27
+
+0.451.432
+
+28
+
+Protezione della natura, del paesaggio e degli animali
