@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.110"
 title: "Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.110/versions/4082/show_as_json"
+version: "2020-02-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.110/versions/4815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes
 
 (NöRV)
 
-Vom 14. Februar 2017 (Stand 26. Februar 2017)
+Vom 14. Februar 2017 (Stand 20. Februar 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -411,7 +411,7 @@ Eine Zweckentfremdung ist unzulässig.
 - a) rassistische Inhalte, insbesondere wenn gezielt rassistische Ideologien verbreitet werden oder zu Hass oder Diskriminierung gegenüber Menschen anderer Hautfarbe, Ethnie oder Religion aufgefordert wird;
 - b) Geschlechter diskriminierender Inhalt;
 - c) Inhalte, welche die öffentliche Sicherheit und Ordnung gefährden können;
-- d) Werbung für alkoholische Getränke und Tabak;
+- d) \* Werbung für alkoholische Getränke, für Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten;
 - e) Werbung für sexuelle Dienstleistungen;
 - f) rechts- oder sittenwidrige Inhalte.
 
@@ -580,9 +580,11 @@ KB 25.02.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.02.2017 | 26.02.2017 | Erlass | Erstfassung | KB 25.02.2017 |
+| 11.02.2020 | 20.02.2020 | § 49 Abs. 2, lit. d) | geändert | KB 15.02.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.02.2017 | 26.02.2017 | Erstfassung | KB 25.02.2017 |
+| § 49 Abs. 2, lit. d) | 11.02.2020 | 20.02.2020 | geändert | KB 15.02.2020 |
