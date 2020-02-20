@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200213-de-pdf-a.pdf"
+version: "2020-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200221-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 13. Februar 2020)
+vom 16. Januar 2020 (Stand am 21. Februar 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -120,11 +120,10 @@ mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission
 (EU) 2020/47
-vom 20. Januar 2020 betreffend Massnahmen zum Schutz
-vor der hochpathogenen Aviären Influenza des Subtyps H5N8
-in bestimmten Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2020/175,
-ABl. L 35 vom 7.2.2020, S. 23.
+vom 20. Januar 2020 betreffend Massnahmen zum Schutz vor
+der hochpathogenen Aviären Influenza des Subtyps H5N8 in bestimmten Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31; zuletzt
+geändert durch Durchführungsbeschluss (EU) 2020/210, ABl. L 43
+vom 17.2.2020, S. 77.
 
 Der Durchführungsbeschluss (EU) 2020/47 listet im Anhang die Schutzzonen und
 Überwachungszonen folgendermassen auf:
@@ -141,17 +140,16 @@ Teil B
 Betroffene Mitgliedstaaten der EU
 
 In folgenden Mitgliedstaaten der EU bestehen Schutzzonen und Überwachungszonen nach dem Durchführungsbeschluss (EU) 2020/47:
+Deutschland
 Polen
 Rumänien
 Slowakei
-Tschechien
 Ungarn
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 29. Jan. 2020 (AS 2020 357). Bereinigt
-gemäss Ziff. I der V des BLV vom 11. Febr. 2020, in Kraft seit 13. Febr. 2020
-(AS 2020 451).
+Fassung gemäss Ziff. I der V des BLV vom 19. Febr. 2020, in Kraft seit 21. Febr. 2020
+(AS 2020 503).
 
 3
 
