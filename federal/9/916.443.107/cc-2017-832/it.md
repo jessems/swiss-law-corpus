@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2020-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200215-it-pdf-a.pdf"
+version: "2020-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200221-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 15 febbraio 2020)
+del 18 dicembre 2017 (Stato 21 febbraio 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -271,20 +271,22 @@ Estonia
 Grecia
 Lettonia
 Lituania
-Polonia
+
 24
 
 4
 
 Nuovo testo giusta il n. II dell’O dell’USAV del 27 ago. 2019 (RU 2019 2665).
-Aggiornato dal n. II dell’O dell’USAV del 23 gen. 2020 (RU 2020 257) e dal n. I dell’O
-dell’USAV del 13 feb. 2020, in vigore dal 15 feb. 2020 (RU 2020 453).
+Aggiornato dal n. II dell’O dell’USAV del 23 gen. 2020 (RU 2020 257), dai n. I delle O
+dell’USAV del 13 feb. 2020 (RU 2020 453) e del 19 feb. 2020, in vigore dal 21 feb. 2020
+(RU 2020 505).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
 
 916.443.107
 
+Polonia
 Romania
 Slovacchia
 Ungheria
@@ -340,11 +342,11 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione 2020/181 della Commissione,
-(UE) 2020/181
-del 7 febbraio 2020 relativa ad alcuni provvedimenti cautelari
-contro la peste suina africana in Grecia, versione della GU L 37
-del 10.2.2020, pag. 8.
+Decisione di esecuzione Decisione di esecuzione 2020/209 della Commissione,
+(UE) 2020/209
+del 14 febbraio 2020, relativa ad alcuni provvedimenti cautelari
+contro la peste suina africana in Grecia, versione della GU L 43
+del 17.2.2020, pag. 74.
 
 Nel seguente Stato membro dell’UE sono stabilite zone di protezione e zone di
 sorveglianza:
