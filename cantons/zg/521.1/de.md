@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "521.1"
 title: "Verordnung über die Militärverwaltung"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/521.1/versions/765/show_as_json"
+version: "2020-02-22"
+source: "https://bgs.zg.ch/api/de/texts_of_law/521.1/versions/2074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20335"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Militärverwaltung
 
-Vom 2. Dezember 2003 (Stand 1. Januar 2007)
+Vom 2. Dezember 2003 (Stand 22. Februar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 11 Abs. 2, 106 Abs. 2, 110 Abs. 2, 111 Abs. 2, 121 Abs. 1, 122, 125 Abs. 1 und 146 Abs. 1 und 2 des Bundesgesetzes über die Armee und die Militärverwaltung (Militärgesetz, MG) vom 3. Februar 1995[^1], auf Art. 198 Abs. 2 des Militärstrafgesetzes (MStG) vom 13. Juni 1927[^2] und auf Art. 95 der Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV)[^3] sowie auf § 2 Abs. 3 und § 6 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^4], \*
+gestützt auf Art. 11 Abs. 1 und 2, 121 Abs. 1, 122, 125 Abs. 1 des Bundesgesetzes über die Armee und die Militärverwaltung (Militärgesetz, MG) vom 3. Februar 1995[^1], auf Art. 15 Abs. 1 des Bundesgesetzes über die militärischen Informationssysteme (MIG) vom 3. Oktober 2008[^2], auf Art. 198 Abs. 2 des Militärstrafgesetzes (MStG) vom 13. Juni 1927[^3] und auf Art. 95 der Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV)[^4] sowie auf § 2 Abs. 3 und § 6 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^5], \*
 
 beschliesst:
 
@@ -25,7 +25,9 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Zug bildet für die Militärorganisation einen einzigen Kreis.
 
-<sup>2</sup> Der Regierungsrat ernennt die Kreiskommandantin oder den Kreiskommandanten.
+<sup>1a</sup> Der Regierungsrat kann in Armeeangelegenheiten mit dem Bund Vereinbarungen abschliessen, namentlich über die Bewirtschaftung und den Unterhalt von Armeematerial. \*
+
+<sup>2</sup> Die Sicherheitsdirektion ernennt die Kreiskommandantin oder den Kreiskommandanten. \*
 
 ###### § 2 Amt für Zivilschutz und Militär \*
 
@@ -33,11 +35,11 @@ beschliesst:
 
 <sup>2</sup> Es vollzieht die dem Kanton bundesrechtlich übertragenen Aufgaben und ist Kontaktstelle für die Wehrpflichtigen im Kanton.
 
-<sup>3</sup> Im Rahmen seiner Zuständigkeit entscheidet es über Gesuche um Dienstverschiebungen. Das Verfahren richtet sich nach der Verordnung über die Militärdienstpflicht (Art. 34 MDV[^5]).
+<sup>3</sup> … \*
 
-<sup>4</sup> Zur Unterstützung für die Erfüllung seiner Aufgaben kann es Angehörige der Armee gemäss Art. 59 MG aufbieten.
+<sup>4</sup> … \*
 
-<sup>5</sup> Es ist für die Beschaffung von Gegenständen der persönlichen Ausrüstung zuständig, soweit diese nicht vom Bund beschafft werden. Im Zeughaus sorgt es für den Unterhalt und den Ersatz der persönlichen Ausrüstung.
+<sup>5</sup> … \*
 
 ###### § 3 \* Disziplinarstrafgewalt
 
@@ -45,9 +47,11 @@ beschliesst:
 
 <sup>2</sup> Das Amt vollzieht die Arreststrafen gemäss Art. 192 Militärstrafgesetz.
 
+<sup>3</sup> Gegen Disziplinarstrafentscheide des Amts für Zivilschutz und Militär kann bei der Sicherheitsdirektion Disziplinarbeschwerde erhoben werden. \*
+
 ###### § 4 Pflichten der Einwohnerkontrollen
 
-<sup>1</sup> Die Einwohnerkontrollen stellen dem Amt für Militär die Daten der Stellungspflichtigen und die Mutationsdaten der Wehrpflichtigen elektronisch zur Verfügung.
+<sup>1</sup> Die Einwohnerkontrollen stellen dem Amt für Zivilschutz und Militär die Daten der Stellungspflichtigen und die Mutationsdaten der Wehrpflichtigen elektronisch zur Verfügung. \*
 
 ###### § 5 Schiesskommission
 
@@ -70,6 +74,14 @@ GS 27, 871
 | 26.09.2006 | 01.01.2007 | § 2 | Titel geändert | GS 28, 793 |
 | 26.09.2006 | 01.01.2007 | § 2 Abs. 1 | geändert | GS 28, 793 |
 | 26.09.2006 | 01.01.2007 | § 3 | totalrevidiert | GS 28, 793 |
+| 18.02.2020 | 22.02.2020 | Ingress | geändert | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 1 Abs. 1a | eingefügt | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 1 Abs. 2 | geändert | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 2 Abs. 3 | aufgehoben | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 2 Abs. 4 | aufgehoben | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 2 Abs. 5 | aufgehoben | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 3 Abs. 3 | eingefügt | GS 2020/007 |
+| 18.02.2020 | 22.02.2020 | § 4 Abs. 1 | geändert | GS 2020/007 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -77,13 +89,21 @@ GS 27, 871
 |---|---|---|---|---|
 | Erlass | 02.12.2003 | 01.01.2004 | Erstfassung | GS 27, 871 |
 | Ingress | 26.09.2006 | 01.01.2007 | geändert | GS 28, 793 |
+| Ingress | 18.02.2020 | 22.02.2020 | geändert | GS 2020/007 |
+| § 1 Abs. 1a | 18.02.2020 | 22.02.2020 | eingefügt | GS 2020/007 |
+| § 1 Abs. 2 | 18.02.2020 | 22.02.2020 | geändert | GS 2020/007 |
 | § 2 | 26.09.2006 | 01.01.2007 | Titel geändert | GS 28, 793 |
 | § 2 Abs. 1 | 26.09.2006 | 01.01.2007 | geändert | GS 28, 793 |
+| § 2 Abs. 3 | 18.02.2020 | 22.02.2020 | aufgehoben | GS 2020/007 |
+| § 2 Abs. 4 | 18.02.2020 | 22.02.2020 | aufgehoben | GS 2020/007 |
+| § 2 Abs. 5 | 18.02.2020 | 22.02.2020 | aufgehoben | GS 2020/007 |
 | § 3 | 26.09.2006 | 01.01.2007 | totalrevidiert | GS 28, 793 |
+| § 3 Abs. 3 | 18.02.2020 | 22.02.2020 | eingefügt | GS 2020/007 |
+| § 4 Abs. 1 | 18.02.2020 | 22.02.2020 | geändert | GS 2020/007 |
 
 [^1]: SR 510.10
-[^2]: SR 321.0
-[^3]: SR 322.2
-[^4]: BGS 153.1
-[^5]: SR 512.21
+[^2]: SR 510.91
+[^3]: SR 321.0
+[^4]: SR 322.2
+[^5]: BGS 153.1
 [^6]: GS 10, 471
