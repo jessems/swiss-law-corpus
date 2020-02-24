@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200101-de-pdf-a.pdf"
+version: "2020-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Januar 2020)
+vom 18. Mai 2005 (Stand am 25. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -139,9 +139,7 @@ Chemikalien-Risikoreduktions-Verordnung
 2. Kapitel: Umgang mit Stoffen, Zubereitungen und Gegenständen
 1. Abschnitt: Einschränkungen, Verbote und Ausnahmebewilligungen
 Art. 3
-1 Die Einschränkungen und Verbote des Umgangs mit bestimmten Stoffen, Zuberei-
-
-tungen und Gegenständen sowie die Ausnahmebewilligungen dazu sind in den
+1 Die Einschränkungen und Verbote des Umgangs mit bestimmten Stoffen, Zubereitungen und Gegenständen sowie die Ausnahmebewilligungen dazu sind in den
 Anhängen geregelt.
 2 Ausnahmebewilligungen
 
@@ -282,10 +280,10 @@ b.20 der Umgang mit Kältemitteln beim:
 nen mit einer entsprechenden Fachbewilligung oder als gleichwertig anerkannten
 Qualifikation durchgeführt werden.
 3 Das zuständige Departement regelt die Einzelheiten der Fachbewilligungen. Es
-
 kann Ausnahmen von der Bewilligungspflicht und für Fachbewilligungen für die
 Schädlingsbekämpfung mit Begasungsmitteln eine Befristung vorsehen. Bei seiner
 Regelung berücksichtigt es die Schutzziele.
+
 Art. 8
 
 Nachweis der Fachkenntnisse
@@ -330,7 +328,9 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 
 Schutz des ökologischen Gleichgewichts
 
-4 Das zuständige Departement legt fest, welche Stelle unter welchen Voraussetzungen Berufserfahrung als einer Fachbewilligung gleichwertig anerkennt.
+4 Das zuständige Departement legt fest, welche Stelle unter welchen Voraussetzun-
+
+gen Berufserfahrung als einer Fachbewilligung gleichwertig anerkennt.
 5 Die Artikel 9–11 gelten sinngemäss für:
 
 a.
@@ -384,9 +384,7 @@ Zuständigkeiten
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
 
 kation (UVEK) ist zuständig für Fachbewilligungen nach Artikel 7 Absatz 1 Buchstabe a Ziffern 1 und 4 sowie Buchstabe b.
-2 Das Eidgenössische Departement des Innern (EDI) ist zuständig für Fachbewilli-
-
-gungen nach Artikel 7 Absatz 1 Buchstabe a Ziffern 2 und 3 sowie Absatz 2.
+2 Das Eidgenössische Departement des Innern (EDI) ist zuständig für Fachbewilligungen nach Artikel 7 Absatz 1 Buchstabe a Ziffern 2 und 3 sowie Absatz 2.
 3 Das Departement legt fest:
 
 a.
@@ -397,9 +395,7 @@ b.
 
 die Dokumentationspflichten der Prüfungsstellen.
 
-4 Das Departement oder die von ihm bezeichnete Stelle bestimmt die Prüfungsstel-
-
-len, welche die Fachprüfungen abnehmen und die Fachbewilligungen ausstellen.
+4 Das Departement oder die von ihm bezeichnete Stelle bestimmt die Prüfungsstellen, welche die Fachprüfungen abnehmen und die Fachbewilligungen ausstellen.
 
 6
 
@@ -445,9 +441,8 @@ Art. 15
 1 Die zuständigen Bundesstellen können die ihnen durch diese Verordnung zugewie-
 
 senen Aufgaben und Befugnisse ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten übertragen.
-2 Soweit die Übertragung den Vollzug des Gesundheitsschutzes betrifft, ist sie ein-
+2 Soweit die Übertragung den Vollzug des Gesundheitsschutzes betrifft, ist sie eingeschränkt auf die Artikel 7–12 (Fachbewilligungen) sowie auf Informationstätigkeiten nach Artikel 28 ChemG.
 
-geschränkt auf die Artikel 7–12 (Fachbewilligungen) sowie auf Informationstätigkeiten nach Artikel 28 ChemG.
 Art. 16
 
 Besondere Vollzugsbestimmungen
@@ -491,9 +486,9 @@ Art. 17
 Stoffe, Zubereitungen oder Gegenstände den Bestimmungen dieser Verordnung
 entsprechen.26
 2 Bei Verdacht auf eine Widerhandlung sind sie berechtigt, die Ware an der Grenze
-
 zurückzuhalten und die übrigen Vollzugsbehörden nach dieser Verordnung beizuziehen. Diese nehmen die weiteren Abklärungen vor und treffen die erforderlichen
 Massnahmen.
+
 Art. 18
 
 Kontrollen
@@ -547,9 +542,7 @@ Art. 20
 Fachberatung für die Verwendung von Düngern
 und Pflanzenschutzmitteln
 
-1 Die Kantone sorgen dafür, dass für die Verwendung von Düngern und Pflanzen-
-
-schutzmitteln eine Fachberatung angeboten wird; sie sichern deren Finanzierung.
+1 Die Kantone sorgen dafür, dass für die Verwendung von Düngern und Pflanzenschutzmitteln eine Fachberatung angeboten wird; sie sichern deren Finanzierung.
 2 Sie können bestimmen, dass Personen, die Dünger oder Pflanzenschutzmittel in
 
 belasteten Gebieten beruflich oder gewerblich verwenden:
@@ -811,7 +804,6 @@ b.
 Stoffen und Zubereitungen, die persistente organische Schadstoffe nach Ziffer 3 nicht nur als unvermeidliche Verunreinigung enthalten.
 
 2 Neue Gegenstände dürfen nicht in Verkehr gebracht werden, wenn sie oder ihre
-
 Bestandteile persistente organische Schadstoffe nach Ziffer 3 nicht nur als unvermeidliche Verunreinigung enthalten.
 3 Für Perfluoroctansulfonsäure und ihre Derivate (PFOS) gilt Anhang 1.16.
 4 Für Elektro- und Elektronikgeräte, die Hexabrombiphenyl oder bromierte Diphe-
@@ -836,8 +828,8 @@ aus Altölen hergestellte Schmieröle und -fette, wenn ihr Massengehalt an
 polychlorierten Biphenylen nicht mehr als 0,0001 Prozent (1 mg/kg) beträgt.
 
 1bis Die Verbote nach Ziffer 1 Absatz 1 Buchstabe b gelten nicht für Stoffe und
-Zubereitungen, wenn:
 
+Zubereitungen, wenn:
 a.
 
 ihr Massengehalt an Alkanen C10–C13, Chlor- nicht mehr als 1 Prozent beträgt;
@@ -963,12 +955,11 @@ c.
 das erstmalige Inverkehrbringen von Dämmplatten aus extrudiertem Polystyrol, das HBCDD enthält, für die Verwendung in und an Gebäuden.
 
 2 Das Verbot nach Ziffer 1 Absatz 2 gilt nicht für Dämmplatten aus expandiertem
+
 oder extrudiertem Polystyrol für die Verwendung in und an Gebäuden, wenn die
 Dämmplatten mit HBCDD enthaltenden Abschnitten hergestellt worden sind, die bei
 der Verarbeitung von neuen Dämmplatten in und an Gebäuden anfallen.
-3 Das
-
-Bundesamt für Umwelt (BAFU) kann auf begründetes Gesuch befristete
+3 Das Bundesamt für Umwelt (BAFU) kann auf begründetes Gesuch befristete
 Ausnahmen von den Verboten nach Absatz 1 Buchstaben a und b gewähren, wenn
 die Gesuchstellerin nachweisen kann, dass für die Zubereitungen oder Gegenstände
 ein Ersatz ohne HBCDD tatsächlich nicht beschafft werden kann. Die Befristung
@@ -1006,16 +997,13 @@ nicht nur als unvermeidliche Verunreinigung enthalten.
 wenn sie oder ihre Bestandteile Stoffe nach Ziffer 3 Buchstaben a–e nicht nur als
 unvermeidliche Verunreinigung enthalten.
 3 Neue Gegenstände dürfen nicht in Verkehr gebracht werden, wenn sie oder ihre
-
 Bestandteile Stoffe nach Ziffer 3 Buchstabe f oder g nicht nur als unvermeidliche
 Verunreinigung enthalten.
 4 Für
 
 chlorierte Biphenyle und Naphthaline sowie Hexabrombiphenyl gilt Anhang 1.1.
 
-5 Für
-
-Elektro- und Elektronikgeräte, die Octabromdiphenylether enthalten, gilt
+5 Für Elektro- und Elektronikgeräte, die Octabromdiphenylether enthalten, gilt
 Anhang 2.18.
 
 2
@@ -1440,17 +1428,13 @@ die zur Einfuhr vorgesehenen ozonschichtabbauenden Stoffe aus Staaten
 eingeführt werden, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls halten.
 
 2 Für Stoffe nach Ziffer 1 Absatz 1 wird die Einfuhrbewilligung zudem nur im
-
 Rahmen der von den Vertragsparteien des Montrealer Protokolls genehmigten
 Mengen und Verwendungen erteilt.
 
 3.3.3 Grundsätze
 1 Die Einfuhrbewilligung wird als Generaleinfuhrbewilligung erteilt.
-2 Eine Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten aus-
-
-ländischen Exporteurinnen bestimmte Mengen ozonschichtabbauender Stoffe einzuführen. Sie ist persönlich und nicht übertragbar.
+2 Eine Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten ausländischen Exporteurinnen bestimmte Mengen ozonschichtabbauender Stoffe einzuführen. Sie ist persönlich und nicht übertragbar.
 3 Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über
-
 die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
 
 3.3.4 Gesuch
@@ -1488,9 +1472,7 @@ Chemikalien-Risikoreduktions-Verordnung
 
 3.3.5 Entscheid
 1 Das BAFU entscheidet über das vollständige Gesuch innerhalb von zwei Monaten.
-2 Eine
-
-Generaleinfuhrbewilligung wird jeweils für die Dauer von höchstens 18
+2 Eine Generaleinfuhrbewilligung wird jeweils für die Dauer von höchstens 18
 Monaten erteilt und auf das Ende eines Kalenderjahres befristet; sie wird mit einer
 Nummer versehen.
 
@@ -1550,7 +1532,6 @@ Schutz des ökologischen Gleichgewichts
 
 Importeurin in einem Staat, der sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls hält. Sie ist persönlich und nicht übertragbar.
 3 Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über
-
 die Erteilung und den Entzug von Ausfuhrbewilligungen.
 
 4.2.4 Gesuch
@@ -1579,7 +1560,6 @@ verlangen.
 4.2.5 Entscheid
 1 Das BAFU entscheidet über das vollständige Gesuch innerhalb von zwei Monaten.
 2 Eine Ausfuhrbewilligung wird jeweils für die Dauer von 12 Monaten erteilt; sie
-
 wird mit einer Nummer versehen.
 
 4.2.6 Pflichten bei der Ausfuhr und bei der Auslagerung
@@ -1590,7 +1570,6 @@ Nummer der Ausfuhrbewilligung angeben.
 
 fuhrbewilligung vorlegen.
 3 Bei der Auslagerung aus einem offenen Zolllager, einem Lager für Massengüter
-
 oder einem Zollfreilager muss die Lagerhalterin oder die Einlagererin die Nummer
 der Ausfuhrbewilligung in einer Bestandesaufzeichnung vermerken.
 
@@ -1601,7 +1580,6 @@ Meldepflicht über die Ein- und Ausfuhr
 Grundsätze
 
 1 Wer ozonschichtabbauende Stoffe nach Ziffer 1 Absatz 1 oder Zubereitungen nach
-
 Ziffer 1 Absatz 2 ein- oder ausführt, muss dem BAFU jährlich bis zum 31. März die
 im Vorjahr ein- oder ausgeführten Mengen melden.
 2 Die Meldungen müssen nach Stoffen und nach Verwendungszwecken aufgeschlüs-
@@ -1650,12 +1628,8 @@ Protokolls47 erlaubten Forschungs- und Analysezwecken.
 6.3
 Ausnahmebewilligungen
 6.3.1 Grundsätze
-1 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen für weitere Ver-
-
-wendungen von ozonschichtabbauenden Stoffen bewilligen.
-2 Es informiert die Kantone über die Erteilung und den Entzug von Ausnahmebewil-
-
-ligungen.
+1 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen für weitere Verwendungen von ozonschichtabbauenden Stoffen bewilligen.
+2 Es informiert die Kantone über die Erteilung und den Entzug von Ausnahmebewilligungen.
 
 6.3.2 Bewilligungsvoraussetzungen
 Eine Ausnahmebewilligung kann erteilt werden, wenn:
@@ -1717,11 +1691,8 @@ h.
 
 eine Beschreibung der durchgeführten Forschungs- und Entwicklungstätigkeiten, um auf die Verwendung des betreffenden Stoffes zu verzichten.
 
-2 Das BAFU kann weitere Angaben über den betreffenden Stoff und seine vorgese-
-
-hene Verwendung verlangen.
+2 Das BAFU kann weitere Angaben über den betreffenden Stoff und seine vorgesehene Verwendung verlangen.
 3 Gesuche nach Ziffer 6.3.3 Absatz 1 müssen mindestens 14 Monate vor Beginn des
-
 Kalenderjahres eingereicht werden, in dem die Verwendung stattfinden soll.
 
 6.3.4 Entscheid
@@ -1778,6 +1749,7 @@ Stickstofftrifluorid (CAS-Nr. 7783-54-2).
 Absatz 1, sofern sie sich in Behältern befinden, die ausschliesslich dem Transport
 oder der Lagerung dieser Zubereitungen dienen.
 3 Als regenerierte in der Luft stabile Stoffe gelten Stoffe, die durch Verwertung
+
 gebrauchter in der Luft stabiler Stoffe ohne deren chemische Veränderung hergestellt worden sind.
 
 2
@@ -1794,18 +1766,14 @@ Verbot
 
 Die Herstellung von teilhalogenierten Fluorkohlenwasserstoffen nach Ziffer 1 Buchstabe a ist verboten.
 
-3.2
-
-Ausnahme
-
-Vom Verbot nach Ziffer 3.1 ausgenommen ist die Herstellung von regenerierten
-teilhalogenierten Fluorkohlenwasserstoffen.
 48
+
 49
 50
 
 Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
-(AS 2019 1495).
+(AS 2019 1495). Die Berichtigung vom 25. Febr. 2020 betrifft nur den französischen Text
+(AS 2020 565).
 SR 0.814.021
 Die Liste der gebräuchlichsten anderen fluorhaltigen organischen Verbindungen kann
 unter www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und
@@ -1815,10 +1783,17 @@ Verfahren > in der Luft stabile Stoffe abgerufen werden.
 
 814.81
 
-4
-4.1
+3.2
 
 Schutz des ökologischen Gleichgewichts
+
+Ausnahme
+
+Vom Verbot nach Ziffer 3.1 ausgenommen ist die Herstellung von regenerierten
+teilhalogenierten Fluorkohlenwasserstoffen.
+
+4
+4.1
 
 Inverkehrbringen
 Verbot
@@ -1859,19 +1834,19 @@ verfügt.
 
 4.3.3 Grundsätze
 1 Die Einfuhrbewilligung wird als Generaleinfuhrbewilligung erteilt.
-2 Eine
-
-Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten
+2 Eine Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten
 ausländischen Exporteurinnen bestimmte Mengen teilhalogenierter Fluorkohlenwasserstoffe einzuführen. Sie ist persönlich und nicht übertragbar.
-
 3 Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über
-
 die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
+
+28
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
 
 4.3.4 Gesuch
 1 Ein Gesuch muss enthalten:
-
-28
 
 a.
 
@@ -1884,23 +1859,12 @@ die Namen und die Adressen der ausländischen Exporteurinnen;
 c.
 
 zu jedem Stoff, der eingeführt werden soll:
-
-Chemikalien-Risikoreduktions-Verordnung
-
-1.
-2.
-3.
-4.
-5.
-
-814.81
-
-den chemischen Namen nach einer international anerkannten Nomenklatur,
-die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom
+1. den chemischen Namen nach einer international anerkannten Nomenklatur,
+2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom
 9. Oktober 198651 (ZTG),
-die vorgesehene Menge in Kilogramm pro Kalenderjahr,
-seine Qualität (neu, gebraucht, regeneriert),
-die Verwendungszwecke.
+3. die vorgesehene Menge in Kilogramm pro Kalenderjahr,
+4. seine Qualität (neu, gebraucht, regeneriert),
+5. die Verwendungszwecke.
 
 2 Das BAFU kann weitere Angaben über Herkunft und Bestimmung der Stoffe
 
@@ -1935,22 +1899,10 @@ Bewilligungspflicht
 Einer Ausfuhrbewilligung des BAFU bedarf, wer teilhalogenierte Fluorkohlenwasserstoffe nach Ziffer 1 Absatz 1 Buchstabe a mit einem Bruttogewicht von mehr als
 20 kg:
 a.
-
-ausführen will; oder
-
-b.
-
-aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager in einen anderen Staat verbringen will.
-
-5.2
-
-Bewilligungsvoraussetzung
-
-Eine Ausfuhrbewilligung wird erteilt, wenn die Gesuchstellerin ein vollständiges
-Gesuch gemäss Ziffer 5.4 stellt.
-
 51
 52
+
+ausführen will; oder
 
 SR 632.10
 SR 631.0
@@ -1958,10 +1910,20 @@ SR 631.0
 29
 
 814.81
+b.
 
-5.3
+5.2
 
 Schutz des ökologischen Gleichgewichts
+
+aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager in einen anderen Staat verbringen will.
+
+Bewilligungsvoraussetzung
+
+Eine Ausfuhrbewilligung wird erteilt, wenn die Gesuchstellerin ein vollständiges
+Gesuch gemäss Ziffer 5.4 stellt.
+
+5.3
 
 Grundsätze
 
@@ -1971,7 +1933,6 @@ Grundsätze
 bestimmter Mengen teilhalogenierter Fluorkohlenwasserstoffe. Sie ist persönlich
 und nicht übertragbar.
 3 Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über
-
 die Erteilung und den Entzug von Ausfuhrbewilligungen.
 
 5.4
@@ -2002,7 +1963,6 @@ Entscheid
 
 1 Das BAFU entscheidet über das vollständige Gesuch innerhalb von zwei Monaten.
 2 Eine Ausfuhrbewilligung wird jeweils für die Dauer von 12 Monaten erteilt; sie
-
 wird mit einer Nummer versehen.
 
 5.6
@@ -2012,29 +1972,26 @@ Pflichten bei der Ausfuhr und bei der Auslagerung
 1 Die nach Artikel 26 des ZG anmeldepflichtige Person muss in der Zollanmeldung
 
 die Nummer der Ausfuhrbewilligung angeben.
-2 Bei der Zolldeklaration muss die anmeldepflichtige Person eine Kopie der Aus-
-
-fuhrbewilligung vorlegen.
+2 Bei der Zolldeklaration muss die anmeldepflichtige Person eine Kopie der Ausfuhrbewilligung vorlegen.
 3 Bei der Auslagerung aus einem offenen Zolllager, einem Lager für Massengüter
-
 oder einem Zollfreilager muss die Lagerhalterin oder die Einlagerin die Nummer der
 Ausfuhrbewilligung in einer Bestandesaufzeichnung vermerken.
 
+30
+
+Chemikalien-Risikoreduktions-Verordnung
+
 6
 6.1
+
+814.81
 
 Verwendung
 Verbot
 
 In der Luft stabile Stoffe dürfen nicht verwendet werden.
 
-30
-
-Chemikalien-Risikoreduktions-Verordnung
-
 6.2
-
-814.81
 
 Ausnahmen
 
@@ -2100,11 +2057,6 @@ b.
 die Menge und das Treibhauspotenzial der eingesetzten in der Luft stabilen
 Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten Zweck nötig ist; und
 
-c.
-
-die Emissionen von in der Luft stabilen Stoffen während des ganzen Lebenszyklus der vorgesehenen Verwendung so gering wie möglich gehalten
-werden.
-
 Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
 Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
 www.snv.ch.
@@ -2112,15 +2064,17 @@ www.snv.ch.
 31
 
 814.81
+c.
 
 Schutz des ökologischen Gleichgewichts
+
+die Emissionen von in der Luft stabilen Stoffen während des ganzen Lebenszyklus der vorgesehenen Verwendung so gering wie möglich gehalten
+werden.
 
 6.3
 Ausnahmebewilligungen
 6.3.1 Grundsätze
-1 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen für weitere Ver-
-
-wendungen von in der Luft stabilen Stoffen bewilligen.
+1 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen für weitere Verwendungen von in der Luft stabilen Stoffen bewilligen.
 2 Es informiert die Kantone über die Erteilung und den Entzug von Ausnahmebewil-
 
 ligungen.
@@ -2214,7 +2168,6 @@ durch die Branchenvereinbarung sichergestellt ist.
 Meldepflicht für Geräte und Anlagen mit Schwefelhexafluorid
 7.2.1 Grundsatz
 1 Wer ein Gerät oder eine Anlage mit mehr als 1 kg Schwefelhexafluorid in Betrieb
-
 oder ausser Betrieb nimmt, muss dies dem BAFU melden.
 2 Die Meldung muss folgende Angaben enthalten:
 
@@ -2532,6 +2485,7 @@ bestehende Verwendungen asbesthaltiger Zubereitungen und Gegenstände.
 
 Verwendung von Asbest zur Herstellung von Diaphragmen für bestehende Elektrolyseanlagen.
 3 Die Verbote nach Ziffer 2 Buchstaben b, c und d gelten bis zum 30. Juni 2025
+
 nicht für asbesthaltige Diaphragmen zur Verwendung in bestehenden Elektrolyseanlagen.
 
 37
@@ -2551,8 +2505,8 @@ Inverkehrbringen
 Verbote
 
 1 Verboten ist das Inverkehrbringen folgender Quecksilberverbindungen sowie von
-
 Zubereitungen, welche diese Quecksilberverbindungen enthalten, wenn deren Massengehalt an Quecksilber 0,01 Prozent oder mehr beträgt:
+
 a.
 
 Phenylquecksilberacetat (CAS-Nr. 62-38-4);
@@ -2637,7 +2591,6 @@ oder Quecksilberverbindungen enthalten, für eine vor dem 1. Januar 2018
 nicht bekannte Verwendung.
 
 3 Verboten ist ausserdem das Inverkehrbringen von Gegenständen, wenn sie oder
-
 ihre Bestandteile Quecksilberverbindungen nach Absatz 1 enthalten und deren
 Massengehalt an Quecksilber in den Gegenständen oder in Teilen davon 0,01 Prozent oder mehr beträgt.
 4 Für das Inverkehrbringen von Batterien, Verpackungen und Verpackungsbestand-
@@ -2653,12 +2606,9 @@ Ausnahmen
 1 Die Verbote des Inverkehrbringens von Quecksilberverbindungen nach Ziffer 1.1
 
 Absatz 1 und von Gegenständen nach Ziffer 1.1 Absatz 3 gelten nicht für Analyseund Forschungszwecke.
-2 Das
-
-Verbot des Inverkehrbringens von Messgeräten nach Ziffer 1.1 Absatz 2
+2 Das Verbot des Inverkehrbringens von Messgeräten nach Ziffer 1.1 Absatz 2
 Buchstabe a gilt nicht für Geräte, die am 1. September 2015 älter als 50 Jahre waren
 und die als Antiquitäten oder Kulturgüter angesehen werden.
-
 3 Die
 
 Verbote des Inverkehrbringens von Messgeräten nach Ziffer 1.1 Absatz 2
@@ -2722,7 +2672,6 @@ als Ersatzteile für die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtli
 Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln bestimmt sind.
 
 5 Das Verbot des Inverkehrbringens von Biozidprodukten nach Ziffer 1.1 Absatz 2
-
 Buchstabe d Ziffer 2 gilt nicht für Forschungs- und Entwicklungszwecke.
 6 Das Verbot des Inverkehrbringens nach Ziffer 1.1 Absatz 2 Buchstabe e gilt nicht
 
@@ -2809,8 +2758,8 @@ eine Beschreibung der durchgeführten Forschungs- und Entwicklungstätigkeiten, 
 Einfuhr
 1.4.1 Bewilligungspflicht
 1 Einer Bewilligung des BAFU bedarf, wer für berufliche oder gewerbliche Zwecke
-
 einführen will:
+
 a.
 
 Quecksilber (CAS-Nr. 7439-97-6);
@@ -2920,7 +2869,6 @@ eine Bescheinigung nach Ziffer 1.4.3 Buchstabe c.
 
 1.4.5 Entscheid
 1 Das BAFU entscheidet innerhalb von 30 Tagen, nachdem ihm alle erforderlichen
-
 Unterlagen vorliegen. Es versieht die Einfuhrbewilligung mit einer Nummer.
 2 Eine Einfuhrbewilligung wird jeweils für eine Dauer von höchstens 12 Monaten
 
@@ -3051,11 +2999,8 @@ Chemikalien-Risikoreduktions-Verordnung
 
 2.2.4 Entscheid
 1 Das BAFU entscheidet innerhalb von 30 Tagen, nachdem ihm alle erforderlichen
-
 Unterlagen vorliegen. Es versieht die Ausfuhrbewilligung mit einer Nummer.
-2 Eine
-
-Ausfuhrbewilligung wird für eine Dauer von höchstens 12 Monaten und
+2 Eine Ausfuhrbewilligung wird für eine Dauer von höchstens 12 Monaten und
 jeweils befristet auf das Ende eines Kalenderjahres erteilt.
 
 2.2.5 Pflichten bei der Ausfuhr
@@ -3115,9 +3060,7 @@ Schutz des ökologischen Gleichgewichts
 3.2
 Ausnahmebewilligungen
 3.2.1 Grundsatz
-1 Das BAFU kann im Einvernehmen mit dem BAG auf Gesuch hin befristete Aus-
-
-nahmen vom Verbot nach Ziffer 3.1 Buchstabe c bewilligen, falls das Quecksilber
+1 Das BAFU kann im Einvernehmen mit dem BAG auf Gesuch hin befristete Ausnahmen vom Verbot nach Ziffer 3.1 Buchstabe c bewilligen, falls das Quecksilber
 (CAS-Nr. 7439-97-6), die Quecksilberverbindung oder die quecksilberhaltige Zubereitung nicht bei der Chlor-Alkali-Elektrolyse oder bei der Herstellung von Acetaldehyd, Vinylchlorid, Natrium- oder Kalium-Methylat oder -Ethylat verwendet
 werden soll.
 2 Als erteilte Bewilligung im Sinne von Absatz 1 gilt eine Bewilligung, die gestützt
@@ -3185,9 +3128,7 @@ Chemikalien-Risikoreduktions-Verordnung
 
 berverbindungen nach Ziffer 1.1 Absatz 1 Buchstaben a–e enthalten, die vor dem
 10. Oktober 2017 erstmals in Verkehr gebracht worden sind.
-2 Die Verbote nach Ziffer 1.1 Absätze 1 Buchstabe f und 3 gelten nicht für Queck-
-
-silberverbindungen sowie für Zubereitungen und Gegenstände, welche Quecksilberverbindungen nach Ziffer 1.1 Absatz 1 Buchstabe f enthalten, die vor dem 1. Januar
+2 Die Verbote nach Ziffer 1.1 Absätze 1 Buchstabe f und 3 gelten nicht für Quecksilberverbindungen sowie für Zubereitungen und Gegenstände, welche Quecksilberverbindungen nach Ziffer 1.1 Absatz 1 Buchstabe f enthalten, die vor dem 1. Januar
 2018 erstmals in Verkehr gebracht worden sind.
 3 Das Verbot nach Ziffer 1.1 Absatz 2 Buchstabe b gilt nicht für das Inverkehrbrin-
 
@@ -3265,7 +3206,6 @@ Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksil
 Schutz des ökologischen Gleichgewichts
 
 4 Für die Entscheidung, die Pflichten bei der Ausfuhr und die Aufbewahrungspflicht
-
 gelten die Ziffern 2.2.4–2.2.6.
 5 Das UVEK kann die in Absatz 1 genannte Frist für die Herstellung von Dental-
 
@@ -3642,7 +3582,6 @@ aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und
 etwaigen Befristungen.
 
 2 Das BAG passt im Einvernehmen mit dem BAFU sowie dem SECO Absatz 1
-
 Buchstabe e an Änderungen von Anhang XVII Anlage 11 der Verordnung (EG)
 Nr. 1907/2006 an.
 3 Für krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe in
@@ -3796,7 +3735,6 @@ die breite Öffentlichkeit bestimmten flüssigen Grillanzündern muss mit folgen
 Aufschrift versehen sein: «Bereits ein kleiner Schluck Grillanzünder kann zu einer
 lebensbedrohlichen Schädigung der Lunge führen».
 3 Die Aufschrift muss in mindestens zwei Amtssprachen abgefasst, gut lesbar und
-
 dauerhaft sein.
 
 4
@@ -4094,13 +4032,10 @@ cke, in denen Trialkylzinn- oder Triarylzinnverbindungen chemisch gebunden sind.
 3
 3.1
 
-Di--oxo-di-n-butyl-stannylhydroxoboran (DBB)
+Di-µ-oxo-di-n-butyl-stannylhydroxoboran (DBB)
 Verbote
 
-1 Verboten
-
-sind das Inverkehrbringen und die Verwendung von Di--oxo-di-nbutyl-stannylhydroxoboran (DBB, CAS-Nr. 75113-37-0).
-
+1 Verboten sind das Inverkehrbringen und die Verwendung von Di-µ-oxo-di-nbutyl-stannylhydroxoboran (DBB, CAS-Nr. 75113-37-0).
 2 Verboten sind auch das Inverkehrbringen und die Verwendung von Stoffen und
 
 Zubereitungen mit einem Massengehalt von 0,1 Prozent oder mehr DBB.
@@ -4136,8 +4071,8 @@ wenn durch einen Verarbeitungsprozess Gegenstände mit einem Massengehalt von we
 enthaltende Gegenstände, die vor dem 1. Juni 2013 erstmals in Verkehr gebracht
 worden sind.
 2 Folgende Dibutylzinnverbindungen enthaltende Zubereitungen und Gegenstände
-
 dürfen noch bis zum 1. Januar 2015 in Verkehr gebracht werden:
+
 a.
 
 Ein- und Zwei-Komponenten-Raumtemperaturvulkanisierungs-Dichtungsmittel (RTV-1- und RTV-2-Dichtungsmittel);
@@ -4167,11 +4102,9 @@ f.
 im Freien befindliche Regenwasserleitungen, Regenrinnen und Anschlussteile sowie Dach- und Fassadenverkleidungsmaterial.
 
 3 Das Verbot nach Ziffer 1.2 Buchstabe b gilt nicht für Dioctylzinnverbindungen
-
 enthaltende RTV-2-Abform-Sets und Wand- und Bodenverkleidungen, die vor dem
 1. Juni 2013 erstmals in Verkehr gebracht worden sind.
 4 Das Verbot für das Inverkehrbringen nach Ziffer 2.2 Buchstabe c gilt nicht für
-
 trisubstituierte zinnorganische Verbindungen enthaltende Gegenstände, die vor dem
 1. Juni 2013 erstmals in Verkehr gebracht worden sind.
 
@@ -4213,7 +4146,6 @@ Anstrichfarben und Lacke
 100 mg/kg
 
 2 Als teerhaltige Tontauben gelten Gegenstände, die beim Schiessen als Zielobjekt in
-
 der Luft dienen und mehr als 30 mg PAK je Kilogramm101 enthalten.
 
 2
@@ -4341,7 +4273,7 @@ zur Masse der strukturell oder mikrostrukturell verschiedenartigen Bestandteile,
 b.
 
 im Falle von Textilien oder anderen beschichteten Werkstoffen: mehr als
-1 g PFOS pro Quadratmeter des beschichteten Materials.
+1 µg PFOS pro Quadratmeter des beschichteten Materials.
 
 1.3
 
@@ -4530,10 +4462,9 @@ für jene Verwendungen des betreffenden Stoffes, für die fristgerecht ein Zulas
 worden ist, über den bislang nicht entschieden worden ist.
 
 3 Auf Verlangen der Anmeldestelle gemäss Artikel 77 ChemV hat die Importeurin
-das bei der Europäischen Chemikalienagentur eingereichte Zulassungsdossier vorzulegen, soweit dieses mit zumutbarem Aufwand beschafft werden kann.
-4 Die
 
-Anmeldestelle kann im Einvernehmen mit dem Bundesamt für Umwelt
+das bei der Europäischen Chemikalienagentur eingereichte Zulassungsdossier vorzulegen, soweit dieses mit zumutbarem Aufwand beschafft werden kann.
+4 Die Anmeldestelle kann im Einvernehmen mit dem Bundesamt für Umwelt
 (BAFU), dem Bundesamt für Gesundheit (BAG) und dem SECO auf begründetes
 Gesuch weitere, befristete Ausnahmen von den Verboten nach Ziffer 1 unter Vergabe einer Nummer bewilligen (Bewilligungsnummer), wenn:
 
@@ -4563,9 +4494,12 @@ Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-4bis Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen des
+4bis Die
+
+Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen des
 BAFU, des BAG und des SECO, soweit angemessen, auf die Vorlage bestimmter
 Informationen im Sinne von Absatz 4 verzichten.
+
 5 Gesuche nach Absatz 4 sind spätestens 18 Monate vor Ablauf der Übergangsfrist
 
 gemäss Ziffer 5 Absatz 1 einzureichen. Die Anmeldestelle gewährt eine angemessene Fristerstreckung, wenn spätestens 18 Monate vor Ablauf der Übergangsfrist
@@ -4589,10 +4523,10 @@ die ablehnende Entscheidung der Europäischen Kommission.
 abweichend von Ziffer 1 die beantragten Verwendungen des betreffenden Stoffs
 sowie Zubereitungen, die diesen Stoff enthalten, zulässig.
 8 Die Anmeldestelle veröffentlicht unter Beachtung von Artikel 73 ChemV auf ihrer
+
 Website Informationen über die beantragten Verwendungen der Stoffe und setzt den
 interessierten Kreisen eine Frist, innerhalb welcher sie Informationen über Alternativstoffe oder -technologien übermitteln können.
 9 Sie führt in elektronischer Form ein öffentlich zugängliches Verzeichnis über die
-
 Bewilligungen nach Absatz 4. Das Verzeichnis enthält die folgenden Angaben:
 
 3
@@ -5367,9 +5301,7 @@ Richtlinie 2007/46/EG117 fällt.
 Verbote
 
 1 Das Inverkehrbringen von Phthalat enthaltenden Gegenständen ist verboten.
-2 Für das Inverkehrbringen von Elektro- und Elektronikgeräten, die Phthalate enthal-
-
-ten, gilt Anhang 2.18.
+2 Für das Inverkehrbringen von Elektro- und Elektronikgeräten, die Phthalate enthalten, gilt Anhang 2.18.
 
 3
 
@@ -5582,7 +5514,6 @@ CAS-Nummer
 Beschränkungen
 
 2 Das BAFU passt die Bestimmungen nach Absatz 1 Buchstabe h den Änderungen
-
 der Verordnung (EG) Nr. 648/2004 an.
 3 Die Prüf- und Analysemethoden richten sich nach den Anhängen II, III und VIII
 
@@ -5718,12 +5649,12 @@ bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozen
 beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur
 anzugeben.
 4bis Bei Textilwaschmitteln müssen der Name des Produktes sowie der Name, die
+
 Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr
 des Textilwaschmittels aus einem EWR-Mitgliedstaat können Name, Adresse und
 Telefonnummer des für das erstmalige Inverkehrbringen im EWR verantwortlichen
 Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Textilwaschmitteln im Sinne von Artikel 3 der Chemikalienverordnung
 vom 5. Juni 2015128 (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
-
 126
 127
 
@@ -5740,7 +5671,6 @@ geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
 Schutz des ökologischen Gleichgewichts
 
 5 Bei Textilwaschmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
-
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben werden.
 6 Die Angaben sind auf der Verpackung anzubringen. Wird das Textilwaschmittel
 
@@ -5769,12 +5699,9 @@ Datenblatt über Inhaltsstoffe
 
 destelle (Art. 77 ChemV) und der für den Vollzug nach Artikel 13 zuständigen
 kantonalen Behörde auf Anfrage ein Datenblatt über Inhaltsstoffe zur Verfügung.
-2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unver-
-
-züglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
+2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unverzüglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
 Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stellen.
 3 Ärzte sowie deren Hilfspersonen nach Absatz 2 müssen die ihnen zur Verfügung
-
 gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwecke
 verwenden.
 4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
@@ -5833,9 +5760,7 @@ CAS-Nummer
 
 Beschränkungen
 
-4 Das BAFU passt die Bestimmungen nach Absatz 3 den Änderungen der Verord-
-
-nung (EG) Nr. 648/2004 an.
+4 Das BAFU passt die Bestimmungen nach Absatz 3 den Änderungen der Verordnung (EG) Nr. 648/2004 an.
 5 Es kann auf begründeten Antrag weitere Ausnahmen vom Verbot nach Ziffer 2
 
 Absatz 1 Buchstabe g zulassen für Tenside, die nicht in den Anhängen V oder VI
@@ -6031,6 +5956,7 @@ CAS-Nummer
 Beschränkungen
 
 1bis Geschirrspülmittel für Maschinen, die im Haushalt verwendet werden, dürfen
+
 nicht in Verkehr gebracht werden, wenn ihr Gesamtphosphorgehalt 0.3 Gramm oder
 mehr in der Standarddosierung gemäss Ziffer 4 Absatz 1 beträgt.
 2 Das BAFU passt die Bestimmungen nach Absatz 1 Buchstabe f den Änderungen
@@ -6039,8 +5965,9 @@ der Verordnung (EG) Nr. 648/2004 an.
 3 Die Prüf- und Analysemethoden richten sich nach den Anhängen II, III und VIII
 
 der Verordnung (EG) Nr. 648/2004.
-4 Desodorierungsmittel und Lufterfrischer, die für die Verwendung in Toiletten,
+4 Desodorierungsmittel
 
+und Lufterfrischer, die für die Verwendung in Toiletten,
 Privathaushalten, Büros oder anderen öffentlich zugänglichen Innenräumen bestimmt sind, dürfen nicht in Verkehr gebracht werden, wenn ihr Massengehalt an
 1,4-Dichlorbenzol (CAS-Nr. 106-46-7) 1 Prozent oder mehr beträgt.
 5 Die Verwendung von 1,4-Dichlorbenzol für Zwecke nach Absatz 4 ist verboten.
@@ -6191,14 +6118,13 @@ bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozen
 beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur
 anzugeben.
 4bis Bei Reinigungsmitteln müssen Name sowie der Name, die Adresse und die
+
 Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Reinigungsmittels aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des
 für das erstmalige Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Reinigungsmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 5. Juni
 2015136 (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
 5 Bei Reinigungsmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
-
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben sein.
 6 Die Angaben sind auf der Verpackung anzubringen. Wird das Reinigungsmittel zur
-
 beruflichen oder gewerblichen Verwendung abgegeben, so dürfen die Angaben in
 einer anderen zweckmässigen Form (z.B. technische Datenblätter, Sicherheitsdatenblätter) vermittelt werden.
 7 Die Aufschrift muss in mindestens einer Amtssprache abgefasst, gut lesbar und
@@ -6217,7 +6143,6 @@ angegeben werden; ist die Dosierung von der Wasserhärte abhängig, so müssen
 diese Angaben um Angaben zur Dosierung bei den Gesamthärtegraden weich, mittel
 und hart ergänzt werden.
 2 Die Angaben nach Absatz 1 sind in mindestens einer Amtssprache abgefasst, gut
-
 lesbar und dauerhaft auf der Verpackung anzubringen.
 
 5
@@ -6242,12 +6167,9 @@ Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unver-
-
-züglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
+2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unverzüglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
 Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stellen.
 3 Ärzte sowie deren Hilfspersonen nach Absatz 2 müssen die ihnen zur Verfügung
-
 gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwecke
 verwenden.
 4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
@@ -6284,8 +6206,8 @@ Ausnahmen
 gungsmitteln, wenn sie im Inland nur veredelt oder anders verpackt und in vollem
 Umfang wieder ausgeführt werden.
 2 Das BAFU kann auf begründeten Antrag Ausnahmen von den Verboten nach
-
 Ziffer 2 Absatz 1 Buchstabe a gewähren, wenn:
+
 a.
 
 nach dem Stand der Technik ein Ersatz fehlt; und
@@ -6296,11 +6218,9 @@ nicht mehr von diesen Stoffen eingesetzt werden, als für den angestrebten
 Zweck nötig ist.
 
 3 Ziffer 2 Absatz 1 Buchstaben c–f gelten nicht für Tenside, die Wirkstoffe von
-
 Desinfektionsmitteln sind, welche nach der VBP138 zugelassen sind oder die Anforderungen der Medizinprodukteverordnung vom 17. Oktober 2001139 erfüllen. Für
 solche Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
 4 Das Verbot von Ziffer 2 Absatz 1 Buchstabe e gilt nicht für folgende Tenside, die
-
 im Verzeichnis von Anhang V der Verordnung (EG) Nr. 648/2004 aufgeführt sind:
 137
 138
@@ -6341,9 +6261,7 @@ industrielle Anwendungen bis zum
 – CIP-Reinigung
 – Metallreinigung
 
-5 Das BAFU passt die Bestimmungen nach Absatz 4 den Änderungen der Verord-
-
-nung (EG) Nr. 648/2004 an.
+5 Das BAFU passt die Bestimmungen nach Absatz 4 den Änderungen der Verordnung (EG) Nr. 648/2004 an.
 6 Es kann auf begründeten Antrag weitere Ausnahmen vom Verbot nach Ziffer 2
 
 Absatz 1 Buchstabe e zulassen für Tenside, die nicht in den Anhängen V oder VI der
@@ -6930,9 +6848,7 @@ Verbote
 
 enthaltenden Schutzmitteln in Anstrichfarben und Lacken sowie für Brauchwasser
 sind verboten.
-2 Für Trialkyl- oder Triarylzinnverbindungen enthaltende Schutzmittel in Anstrich-
-
-farben und Lacken sowie für Brauchwasser gelten die Bestimmungen von Anhang
+2 Für Trialkyl- oder Triarylzinnverbindungen enthaltende Schutzmittel in Anstrichfarben und Lacken sowie für Brauchwasser gelten die Bestimmungen von Anhang
 1.14.
 3 Gegenstände dürfen nicht hergestellt und in Verkehr gebracht werden, wenn sie
 
@@ -7015,12 +6931,11 @@ Die Verbote dieses Anhangs gelten nicht für das Inverkehrbringen von Biozidprod
 
 31. Dezember 2001 abgegeben worden ist und bis zum 31. Dezember 2011 einer
 Verwendung zugeführt wird.
-2 Das Verwendungsverbot von Ziffer 1.2 Absatz 2 gilt nicht für Holz, das mit Holz-
-
-schutzmitteln behandelt worden ist, welche die in Ziffer 1.3 Absatz 1 Buchstabe a
+2 Das Verwendungsverbot von Ziffer 1.2 Absatz 2 gilt nicht für Holz, das mit Holzschutzmitteln behandelt worden ist, welche die in Ziffer 1.3 Absatz 1 Buchstabe a
 genannten Anforderungen nicht erfüllen, wenn das behandelte Holz bis zum 30. Juni
 2005 abgegeben worden ist und bis zum 31. Dezember 2011 einer der folgenden
 Verwendungen zugeführt wird:
+
 a.
 
 Gleisanlagen;
@@ -7194,7 +7109,6 @@ stabe d bestockte Weiden sowie den Streifen von 3 Metern Breite entlang der Best
 sofern diese mit anderen Massnahmen, wie regelmässiges Mähen, nicht erfolgreich
 bekämpft werden können.
 3 Können im Wald Pflanzenschutzmittel nicht durch Massnahmen ersetzt werden,
-
 welche die Umwelt weniger belasten, erteilt die zuständige kantonale Behörde in
 Abweichung vom Verbot nach Ziffer 1.1 Absatz 1 Buchstabe d eine Bewilligung
 nach den Artikeln 4–6 für die Anwendung von Pflanzenschutzmitteln:
@@ -7234,9 +7148,9 @@ Wieder- oder Neuanpflanzungen, wenn dies für die Erhaltung des Waldes
 unerlässlich ist.
 
 3bis Das Bundesamt für Verkehr erteilt im Einzelfall im Einvernehmen mit dem
+
 BAFU in Abweichung vom Verbot nach Ziffer 1.1 Absatz 1 Buchstabe g eine Bewilligung für die Anwendung von Pflanzenschutzmitteln in den Zonen S2 und Sh
 von Grundwasserschutzzonen, wenn:
-
 a.
 
 die Gleisanlage in einer dichten Wanne liegt;
@@ -7293,7 +7207,6 @@ Rückgabepflicht
 oder die sie entsorgen will, einer rücknahmepflichtigen Person oder einer dafür
 vorgesehenen Sammelstelle übergeben.
 2 Kleinmengen von Pflanzenschutzmitteln müssen unentgeltlich zurückgenommen
-
 werden.
 
 105
@@ -7334,7 +7247,6 @@ Qualitätsanforderungen
 2.2.1 Organische Dünger, Recyclingdünger, ausgenommen
 mineralische Recyclingdünger, sowie Hofdünger
 1 Der Schadstoffgehalt von organischen Düngern, Recyclingdüngern, ausgenommen
-
 mineralischen Recyclingdüngern, sowie Hofdüngern darf die folgenden Grenzwerte
 nicht übersteigen:
 Schadstoff
@@ -7463,11 +7375,8 @@ Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte de
 Ziffer 2.2.1 nicht übersteigen, wobei bei einem Anteil von mehr als 5 Prozent Phosphor der Cadmiumgrenzwert von Ziffer 2.2.2 zur Anwendung gelangt.
 
 2.2.4 Mineralische Recyclingdünger
-1 Der
-
-anorganische Schadstoffgehalt von mineralischen Recyclingdüngern mit
+1 Der anorganische Schadstoffgehalt von mineralischen Recyclingdüngern mit
 zurückgewonnenem Phosphor darf die folgenden Grenzwerte nicht überschreiten:
-
 Schadstoff
 
 Grenzwert in Gramm pro Tonne Phosphor (P)
@@ -7533,9 +7442,7 @@ Indeno(1,2,3-c,d)pyren, Dibenzo(a,h)anthracen und Benzo(g,h,i)perylen
 Summe der 7 Kongeneren gemäss IRMM (Institute for Reference Materials and Measurements), IUPAC-Nr. 28, 52, 101, 118, 138, 153, 180
 I-TEQ = Internationale Toxizitätsäquivalente
 
-3 Mineralische
-
-Recyclingdünger mit zurückgewonnenem Stickstoff oder Kalium
+3 Mineralische Recyclingdünger mit zurückgewonnenem Stickstoff oder Kalium
 dürfen die Grenzwerte für Recyclingdünger nach Ziffer 2.2.1 nicht überschreiten.
 
 108
@@ -7571,7 +7478,6 @@ Beschränkungen, die nach der Gewässerschutz-, der Natur- und Heimatschutz- ode
 worden sind.
 
 2 Wer über Hofdünger verfügt, darf Recycling- und Mineraldünger nur verwenden,
-
 wenn der Hofdünger nicht ausreicht oder sich nicht eignet, um den Nährstoffbedarf
 der Pflanzen zu decken.
 3 Schadstoffeinträge in landwirtschaftlich genutzte Böden sind soweit wie möglich
@@ -7587,9 +7493,7 @@ Pflanzen den Stickstoff aufnehmen können. Erfordern besondere Bedürfnisse des
 Pflanzenbaus ausserhalb dieser Zeiten dennoch eine Düngung, so dürfen solche
 Dünger nur ausgebracht werden, wenn keine Beeinträchtigung der Gewässer zu
 befürchten ist.
-2 Flüssige Dünger dürfen nur ausgebracht werden, wenn der Boden saug- und auf-
-
-nahmefähig ist. Sie dürfen vor allem dann nicht ausgebracht werden, wenn der
+2 Flüssige Dünger dürfen nur ausgebracht werden, wenn der Boden saug- und aufnahmefähig ist. Sie dürfen vor allem dann nicht ausgebracht werden, wenn der
 Boden wassergesättigt, gefroren, schneebedeckt oder ausgetrocknet ist.
 
 3.2.2 Kompost und Gärgut
@@ -7618,7 +7522,6 @@ Schutz des ökologischen Gleichgewichts
 Abfluss dürfen mit Bewilligung der kantonalen Behörde ausserhalb von Grundwasserschutzzonen auf Futterflächen in weit abgelegenen oder verkehrstechnisch
 schlecht erschlossenen Gebieten verwendet werden.
 2 Sie dürfen nicht auf Gemüseflächen verwendet und in Güllengruben eingefüllt
-
 werden; vorbehalten bleiben ausserdem die Vorschriften nach Ziffer 3.3.
 
 3.3
@@ -7774,9 +7677,7 @@ Kohlenhydrate enthaltende Melassen aus der Zuckerherstellung und gleichwertige P
 Verwendung
 Einschränkungen
 
-1 Auftaumittel, die andere als die in Ziffer 2 genannten tauwirksamen Stoffe enthal-
-
-ten, dürfen nicht verwendet werden.
+1 Auftaumittel, die andere als die in Ziffer 2 genannten tauwirksamen Stoffe enthalten, dürfen nicht verwendet werden.
 2 Auftaumittel, die Stoffe nach Ziffer 2 Buchstaben b, c oder e enthalten, dürfen nur
 
 auf Flugplätzen verwendet werden.
@@ -7874,14 +7775,10 @@ Verbote
 
 Inverkehrbringen von damit behandelten Gegenständen durch die Herstellerin sind
 verboten.
-2 Das
-
-Inverkehrbringen von bleihaltigen Anstrichfarben und Lacken sowie das
+2 Das Inverkehrbringen von bleihaltigen Anstrichfarben und Lacken sowie das
 Inverkehrbringen von damit behandelten Gegenständen durch die Herstellerin sind
 verboten.
-
 3 Für das Inverkehrbringen von mit cadmium- oder bleihaltigen Anstrichfarben oder
-
 Lacken behandelten Verpackungen oder Verpackungsbestandteilen gilt Anhang 2.16
 Ziffer 4.
 
@@ -8070,9 +7967,7 @@ Schutz des ökologischen Gleichgewichts
 Absatz 1 Buchstaben d und e richten sich nach Anhang XVII Eintrag 50 der Verordnung (EG) Nr. 1907/2006163.
 2 Für Aerosolpackungen zur Herstellung von Schaumstoffen gilt Anhang 2.12.
 3 Für cadmiumhaltige Kunststoffverpackungen gilt Anhang 2.16 Ziffer 4.
-4 Für Spielzeuge und für Gegenstände für Säuglinge und Kleinkinder, die polyzykli-
-
-sche aromatische Kohlenwasserstoffe nach Absatz 1 Buchstabe d Nummer 2 enthalten, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016164.
+4 Für Spielzeuge und für Gegenstände für Säuglinge und Kleinkinder, die polyzyklische aromatische Kohlenwasserstoffe nach Absatz 1 Buchstabe d Nummer 2 enthalten, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016164.
 
 3
 
@@ -8183,9 +8078,7 @@ Schutz des ökologischen Gleichgewichts
 Kontakt, einschließlich Hautkontakt, mit dem Produkt vermeiden. – Das Produkt
 nicht bei ungenügender Lüftung verwenden oder Schutzmaske mit entsprechendem
 Gasfilter (Typ A1 nach EN 14387) tragen.»
-4 Die Information nach Absatz 1 und die Aufschriften nach den Absätzen 2–3 müs-
-
-sen in mindestens zwei Amtssprachen abgefasst, gut sichtbar, leserlich und unverwischbar sein.
+4 Die Information nach Absatz 1 und die Aufschriften nach den Absätzen 2–3 müssen in mindestens zwei Amtssprachen abgefasst, gut sichtbar, leserlich und unverwischbar sein.
 
 4bis
 
@@ -8301,7 +8194,6 @@ Geräte und nicht als Anlagen.
 
 die Nutzungstemperatur nicht tiefer als 0 °C liegt oder wenn keine Gefrierung auftritt.
 8 Minuskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit
-
 einer Nutzungstemperatur nicht tiefer als –25 °C.
 9 Tiefkühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit
 
@@ -8438,8 +8330,8 @@ die ein in der Luft stabiles Kältemittel mit einem Treibhauspotenzial von mehr 
 4000 enthalten, unter Vorbehalt der maximal zulässigen Treibhauspotenziale gemäss
 Ziffer 2.1 Absatz 3.
 6 Verboten ist das Inverkehrbringen von Anlagen mit luftgekühltem Verflüssiger
-
 und einer Kälteleistung von mehr als 100 kW, wenn sie:
+
 a.
 
 pro kW Kälteleistung enthalten:
@@ -8591,7 +8483,6 @@ die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung
 von Emissionen der Kältemittel getroffen worden sind.
 
 9 Das BAFU kann im Einvernehmen mit dem SECO Absatz 6 Buchstabe a und
-
 Absatz 8 Buchstabe a bei Änderungen der dort bezeichneten Normen entsprechend
 anpassen.
 
@@ -8617,8 +8508,8 @@ Besondere Kennzeichnung für die Fachleute
 
 verwendeten Kältemittel unmissverständlich auf dem Gerät oder der Anlage angeben.
 2 Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in
-
 Anhang I der Verordnung (EU) Nr. 517/2014169 aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
+
 a.
 
 167
@@ -8718,10 +8609,10 @@ Grund der Ausnahme gemäss Ziffer 2.2 Absatz 6 in Verkehr gebracht worden sind.
 Schutz des ökologischen Gleichgewichts
 
 2 Soweit dies die Sicherheit eines Kernkraftwerks oder einer anderen besonders
-
 komplexen Anlage fördert, kann eine Ausnahmebewilligung nach Anhang 2.10
 Ziffer 3.2.2 zur ChemRRV in der Fassung vom 1. Juli 2015170 verlängert werden,
 wenn:
+
 a.
 
 technische, betriebliche und wirtschaftliche Gründe die fristgerechte Einhaltung des Verbots verunmöglichen; und
@@ -8762,9 +8653,7 @@ c.
 Kälte- und Klimaanlagen, die in Motorfahrzeugen verwendet werden und
 ozonschichtabbauende oder in der Luft stabile Kältemittel enthalten.
 
-2 Bei Feststellung einer Undichtigkeit muss die Inhaberin umgehend die Instandstel-
-
-lung des Geräts oder der Anlage veranlassen.
+2 Bei Feststellung einer Undichtigkeit muss die Inhaberin umgehend die Instandstellung des Geräts oder der Anlage veranlassen.
 
 3.5
 
@@ -8776,11 +8665,10 @@ enthalten, müssen dafür sorgen, dass ein Wartungsheft geführt wird.
 2 Auf dem Wartungsheft muss der Name der Inhaberin des Gerätes oder der Anlage
 
 stehen.
-3 Im
-
-Wartungsheft muss die Fachperson, welche die Arbeiten durchführt, nach
+3 Im Wartungsheft muss die Fachperson, welche die Arbeiten durchführt, nach
 jedem Eingriff oder jeder Wartung am Gerät oder an der Anlage folgende Angaben
 eintragen:
+
 a.
 
 das Datum des Eingriffs oder der Wartung;
@@ -8907,7 +8795,6 @@ sind.
 in der Fassung vom 18. Mai 2005171 erteilt, so darf die betreffende Anlage nur noch
 bis zum 31. Dezember 2016 erstellt werden.
 3 Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten
-
 werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997172 zum
 Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (KyotoProtokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach
 Ziffer 2.3bis zur ChemRRV in der Fassung vom 10. Dezember 2010173 zulässig.
@@ -8953,9 +8840,7 @@ ozonschichtabbauende Löschmittel gelten Löschmittel, die ozonschichtabbauende 
 
 zeug (mobile Anlage) fest installierte Vorrichtung, welche das Löschmittel mittels
 eines Rohrleitungssystems zu den Stellen, an denen ein Brand bekämpft wird, verteilt.
-4 Der Umbau bestehender Anlagen ist dem Inverkehrbringen von Anlagen gleichge-
-
-stellt.
+4 Der Umbau bestehender Anlagen ist dem Inverkehrbringen von Anlagen gleichgestellt.
 5 Ein Gerät ist ein transportables Hilfsmittel zum Löschen von Bränden, welches
 
 kein fest installiertes Rohrleitungssystem aufweist.
@@ -9102,12 +8987,8 @@ ausschliesslich für eine in Ziffer 3.2 Absatz 1 genannte Verwendung einsetzt, f
 
 tabbauenden Löschmittel verlangen. Es entscheidet über das vollständige Gesuch
 innerhalb von zwei Monaten.
-5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss die Ausfuhrbewil-
-
-ligung anlässlich der Zollanmeldung vorweisen.
-6 Die
-
-Exporteurin muss die Ausfuhrbewilligung über einen Zeitpunkt von fünf
+5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss die Ausfuhrbewilligung anlässlich der Zollanmeldung vorweisen.
+6 Die Exporteurin muss die Ausfuhrbewilligung über einen Zeitpunkt von fünf
 Jahren ab der Ausfuhr des ozonschichtabbauenden Löschmittels aufbewahren.
 
 4
@@ -9389,10 +9270,10 @@ Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss
 2. H330, H331.
 
 2bis Verboten ist die Abgabe von Aerosolpackungen an die breite Öffentlichkeit,
+
 wenn sie Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und
 gemäss Anlage III der Richtlinie 67/548/EWG oder Anhang III der Verordnung
 (EG) Nr. 1272/2008 wie folgt gekennzeichnet werden müssen:
-
 1.
 
 R34, R35, R41, oder
@@ -9531,7 +9412,6 @@ Stoffe, die das Ergebnis der Russzahl-Messung bei der Ölfeuerungskontrolle
 verfälschen, wie z. B. Magnesiumverbindungen.
 
 2 Der Hinweis muss in mindestens zwei Amtssprachen abgefasst, gut lesbar und
-
 dauerhaft sein.
 
 3
@@ -9601,13 +9481,9 @@ schadstoffhaltigen Transformatoren.
 sche Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im
 Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige
 Kondensatoren mit mehr als 1 kg Gesamtgewicht verwendet werden.
-2 Haben die Kontrollorgane den Verdacht oder stellen sie fest, dass solche Konden-
-
-satoren verwendet werden, so informieren sie den Eigentümer der Installation und
+2 Haben die Kontrollorgane den Verdacht oder stellen sie fest, dass solche Kondensatoren verwendet werden, so informieren sie den Eigentümer der Installation und
 die Behörde des Kantons, auf dessen Gebiet sich die Installation befindet.
-3 Die nach Absatz 2 informierte Behörde ordnet erforderlichenfalls die Ausserbe-
-
-triebnahme oder den Ersatz der in Absatz 1 genannten Kondensatoren und deren
+3 Die nach Absatz 2 informierte Behörde ordnet erforderlichenfalls die Ausserbetriebnahme oder den Ersatz der in Absatz 1 genannten Kondensatoren und deren
 Entsorgung an.
 4 Die Kosten der in Absatz 1 genannten Überprüfung sind vom Eigentümer der
 
@@ -9636,7 +9512,6 @@ Begriffe
 Energie umwandeln und aus einer oder mehreren nicht wieder aufladbaren Zellen
 (Primärzellen) oder aus einer oder mehreren wieder aufladbaren Zellen (Akkumulatoren) bestehen.
 2 Als Fahrzeugbatterien gelten Batterien für den Anlasser, die Beleuchtung oder die
-
 Zündung von Fahrzeugen.
 3 Als Gerätebatterien gelten Batterien, die:
 
@@ -9667,7 +9542,6 @@ gewerbliche Zwecke oder für den Antrieb von Elektrofahrzeugen jeder Art bestimm
 sind sowie andere Batterien, die nicht als Gerätebatterien oder als Fahrzeugbatterien
 gelten.
 6 Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3
-
 Buchstabe a der Richtlinie 2002/96/EG192, die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
 
 2
@@ -9703,9 +9577,8 @@ nicht in Verkehr gebracht werden, wenn sie mehr als 20 mg Cadmium pro kg enthalt
 Ausnahmen
 
 1…
-2 Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für Gerätebatterien, die zur Verwen-
+2 Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für Gerätebatterien, die zur Verwendung bestimmt sind in:
 
-dung bestimmt sind in:
 a.
 
 Notsystemen und Alarmsystemen, einschliesslich Notbeleuchtungen;
@@ -9726,7 +9599,6 @@ Information
 Besondere Kennzeichnung
 
 1 Herstellerinnen von Batterien und von Fahrzeugen oder Geräten, die Batterien
-
 enthalten, müssen sicherstellen, dass auf den Batterien ein Hinweis zum Entsorgungsweg über eine getrennte Sammlung sichtbar, gut lesbar und dauerhaft angebracht ist. Auf Batterien, die mehr als 5 mg Quecksilber, mehr als 20 mg Cadmium
 oder mehr als 40 mg Blei pro kg enthalten, muss zusätzlich das chemische Zeichen
 Hg, Cd oder Pb für das betreffende Metall angegeben sein.
@@ -9758,9 +9630,7 @@ Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-5 Die Bestimmung der Kapazität nach Absatz 3 und die Gestaltung des Kennzei-
-
-chens zur Angabe der Kapazität richten sich nach den Artikeln 2–4 der Verordnung
+5 Die Bestimmung der Kapazität nach Absatz 3 und die Gestaltung des Kennzeichens zur Angabe der Kapazität richten sich nach den Artikeln 2–4 der Verordnung
 (EU) Nr. 1103/2010.
 
 4.2
@@ -9811,7 +9681,6 @@ die Fahrzeug- oder Industriebatterien abgeben, müssen in jeder
 Verkaufsstelle die Arten von Batterien, die sie dort im Sortiment führen, von Verbraucherinnen unentgeltlich zurücknehmen.
 
 3 Für die Herstellerin gelten die Pflichten nach den Absätzen 1 und 2 gegenüber
-
 Verbraucherinnen, Händlerinnen und Betreiberinnen von Sammlungen oder Sammelstellen.
 
 195
@@ -9830,10 +9699,9 @@ Schutz des ökologischen Gleichgewichts
 Vorgezogene Entsorgungsgebühr und Meldepflicht
 Gebührenpflicht
 
-1 Einer vom BAFU gemäss Ziffer 6.7 beauftragten privaten Organisation (Organisa-
-
-tion) müssen eine vorgezogene Entsorgungsgebühr (Gebühr) für die in Verkehr
+1 Einer vom BAFU gemäss Ziffer 6.7 beauftragten privaten Organisation (Organisation) müssen eine vorgezogene Entsorgungsgebühr (Gebühr) für die in Verkehr
 gebrachten Batterien (gebührenbelastete Batterien) entrichten:
+
 a.
 
 Herstellerinnen von Batterien;
@@ -9844,7 +9712,6 @@ Herstellerinnen von Fahrzeugen oder Geräten, die Batterien enthalten, wenn
 diese Batterien nicht bereits mit der Gebühr belastet sind.
 
 2 Absatz 1 Buchstabe b gilt nicht, sofern Dritte die Gebührenpflicht nach Absatz 1
-
 und die Meldepflicht nach Ziffer 6.3 Absatz 1 übernommen haben.
 3 Die
 
@@ -9868,7 +9735,6 @@ Höhe der Gebühr
 
 ten nach Ziffer 6.5. Sie beträgt mindestens 0,1 und höchstens 7 Franken je Kilogramm gebührenbelasteter Batterien, mindestens aber 0,03 Franken pro Batterie.
 2 Das UVEK legt die Höhe der Gebühr fest, überprüft sie jährlich und passt sie
-
 gegebenenfalls an.
 
 6.3
@@ -9881,14 +9747,11 @@ gebührenbelasteten Batterien nach deren Vorgaben, insbesondere mit Angabe der
 Typen und ihrer Schadstoffgehalte, melden. Die Meldung erfolgt monatlich, sofern
 die Gebührenpflichtigen mit der Organisation kein anderes zeitliches Intervall vereinbaren.
 2 Herstellerinnen, die nach Ziffer 6.1 Absatz 3 von der Gebührenpflicht befreit sind,
-
 müssen der Organisation jährlich bis zum 31. März die Menge der im Vorjahr in
 Verkehr gebrachten Batterien mit Angabe der Typen und ihrer Schadstoffgehalte
 melden. Die Organisation stellt für die Meldung Formulare in schriftlicher oder
 elektronischer Form zur Verfügung. Sie leitet dem BAFU die eingegangenen Meldungen nach dessen Vorgaben weiter.
-3 Entsorgungsunternehmen,
-
-die aufgrund einer Bewilligung nach Artikel 10 der
+3 Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der
 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen zur Entgegennahme
 von Batterien berechtigt sind, müssen der Organisation nach deren Vorgaben jähr-
 
@@ -9950,7 +9813,6 @@ ein begründetes Gesuch einreichen. Die Organisation stellt Formulare für die G
 
 sachgemäss und wirtschaftlich ausführen. Sie kann die zur Prüfung dieser Voraussetzungen notwendigen Massnahmen treffen.
 3 Die Organisation leistet Zahlungen für Tätigkeiten nach Ziffer 6.5 Buchstaben a
-
 und b nur im Rahmen der verfügbaren Mittel.
 
 6.7
@@ -9963,7 +9825,6 @@ Verwaltung und der Verwendung der Gebühr. Die Organisation selbst darf keine
 wirtschaftlichen Tätigkeiten bei Herstellung, Import, Verkauf oder Verwertung von
 Batterien ausüben.
 2 Das BAFU schliesst mit der Organisation jeweils für längstens fünf Jahre einen
-
 Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation
 
 145
@@ -9985,7 +9846,6 @@ Entsorger zu wahren.
 Zollanmeldungen sowie weitere Feststellungen im Zusammenhang mit der Ein- oder
 Ausfuhr von Batterien mitteilen.
 6 Die Organisation kann mit der Eidgenössischen Zollverwaltung die Erhebung der
-
 Gebühr bei der Einfuhr vereinbaren. In diesem Fall gilt für die Erhebung, die Fälligkeit und die Zinsen die Zollgesetzgebung.
 
 6.8
@@ -10022,9 +9882,7 @@ e.
 
 die Liste der gemäss Ziffer 6.1 Absatz 3 von der Gebührenpflicht ausgenommenen Herstellerinnen.
 
-4 Das BAFU veröffentlicht den Bericht unter Wahrung des Geschäfts- und Fabrika-
-
-tionsgeheimnisses.
+4 Das BAFU veröffentlicht den Bericht unter Wahrung des Geschäfts- und Fabrikationsgeheimnisses.
 
 6.9
 
@@ -10099,7 +9957,6 @@ und wiederaufladbare Gerätebatterien sowie für Fahrzeuge und Geräte, die solc
 Batterien enthalten, wenn sie vor dem 1. Juli 2013 erstmals in Verkehr gebracht
 worden sind.
 3 Die Gebührenpflicht nach Ziffer 6.1 gilt nicht für die vor dem 1. Januar 2012 in
-
 Verkehr gebrachten Batterien mit einem Gewicht über 5 kg.
 
 147
@@ -10162,8 +10019,8 @@ Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008197 oder nach den Kriteri
 und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43
 gemäss Anlage III der Richtlinie 67/548/EWG199 zu kennzeichnen sind.
 3 Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten,
-
 ist auf der Verpackung anzugeben:
+
 a.
 
 das Abpackdatum;
@@ -10176,7 +10033,6 @@ des Zements überschreitet.
 
 4 Absatz 3 gilt nicht für das Inverkehrbringen für Verwendungen nach Ziffer 1.2.
 5 Die Aufschriften müssen in mindestens zwei Amtssprachen abgefasst, gut lesbar
-
 und dauerhaft sein.
 
 1bis
@@ -10309,7 +10165,6 @@ Chemikalien-Risikoreduktions-Verordnung
 Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt
 werden.
 5 Für das Inverkehrbringen von Fahrzeugwerkstoffen und -bauteilen, Fahrzeugen
-
 sowie Elektro- und Elektronikgeräten und deren Ersatzteilen, die verzinkte Bestandteile enthalten, gelten die Ziffern 5, 7 Absätze 2 und 3 sowie Anhang 2.18.
 
 3bis
@@ -10332,7 +10187,6 @@ Blei und seine Verbindungen in Gegenständen
 für die breite Öffentlichkeit
 3ter.1 Begriffe
 1 Ein Gegenstand, der Blei (CAS-Nr. 7439-92-1) oder eine Bleiverbindung enthält,
-
 gilt als bleihaltig, wenn er oder ein zugänglicher Teil davon einen Massengehalt an
 Blei (in Metall) von 0,05 Prozent oder mehr aufweist.
 2 Von Kindern in den Mund genommen werden kann ein Gegenstand oder ein
@@ -10341,7 +10195,6 @@ zugänglicher Teil davon, wenn die Höhe, Länge oder Breite weniger als 5 cm be
 
 3ter.2 Verbote
 1 Das Inverkehrbringen von bleihaltigen Gegenständen, die zur Abgabe an die breite
-
 Öffentlichkeit bestimmt sind, ist verboten, wenn die Gegenstände oder zugängliche
 Teile davon unter normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen von Kindern in den Mund genommen werden können.
 2 Für
@@ -10521,7 +10374,6 @@ Verbote
 die mehr als 0.1 Massenprozent Blei, Quecksilber oder Chrom(VI) oder mehr als
 0.01 Massenprozent Cadmium je homogenem Werkstoff enthalten.
 2 Verboten ist auch das Inverkehrbringen von neuen Fahrzeugen, die Werkstoffe
-
 oder Bauteile nach Absatz 1 enthalten.
 
 5.3
@@ -10604,7 +10456,6 @@ Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und
 innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten
 Bedingungen erstmals in Verkehr gebracht werden.
 3 Das Verbot nach Ziffer 5.2 Absatz 2 gilt nicht für in der Schweiz oder in einem
-
 Mitgliedstaat der EU oder EFTA erstmals in Verkehr gebrachte Fahrzeuge, die
 Werkstoffe oder Bauteile enthalten, die nach Absatz 2 in Verkehr gebracht werden
 dürfen.
@@ -10739,9 +10590,7 @@ Elektronikgeräten dienen.
 Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann. Das Elektro- oder
 Elektronikgerät kann ohne diesen Bestandteil nicht bestimmungsgemäss funktionieren. Ein Ersatzteil dient dazu, die Funktionstüchtigkeit des Elektro- oder Elektronikgeräts wiederherzustellen oder zu verbessern, das Leistungsvermögen des Geräts zu
 erweitern oder dessen Funktionen zu aktualisieren.
-4 Homogener Werkstoff ist ein Werkstoff von durchgehend gleichförmiger Zusam-
-
-mensetzung oder ein aus verschiedenen Werkstoffen bestehender Werkstoff, der
+4 Homogener Werkstoff ist ein Werkstoff von durchgehend gleichförmiger Zusammensetzung oder ein aus verschiedenen Werkstoffen bestehender Werkstoff, der
 nicht durch mechanische Vorgänge wie Abschrauben, Schneiden, Zerkleinern,
 Mahlen oder Schleifen in einzelne Werkstoffe zerlegt oder getrennt werden kann.
 5 Als Herstellerin gilt jede natürliche oder juristische Person, die ein Elektro- oder
@@ -10768,7 +10617,6 @@ S. 8.
 Chemikalien-Risikoreduktions-Verordnung
 
 7 Als Händlerin gilt jede natürliche oder juristische Person in der Lieferkette, die ein
-
 Elektro- oder Elektronikgerät auf dem Markt bereitstellt, ausser der Herstellerin und
 Importeurin.
 8 Die Importeurin oder Händlerin, die Elektro- oder Elektronikgeräte unter ihrem
@@ -10776,7 +10624,9 @@ Importeurin.
 eigenen Namen oder ihrer eigenen Marke in Verkehr bringt oder bereits auf dem
 Markt befindliche Geräte so verändert, dass die Einhaltung der Anforderungen von
 Ziffer 2 beeinträchtigt werden kann, wird zur Herstellerin.
-9 Als Bevollmächtigte gilt jede im Inland ansässige natürliche oder juristische Person, die von einer Herstellerin schriftlich beauftragt wurde, in ihrem Namen bestimmte Aufgaben wahrzunehmen.
+9 Als Bevollmächtigte gilt jede im Inland ansässige natürliche oder juristische Per-
+
+son, die von einer Herstellerin schriftlich beauftragt wurde, in ihrem Namen bestimmte Aufgaben wahrzunehmen.
 10 Als Bereitstellung auf dem Markt gilt jede entgeltliche oder unentgeltliche Abgabe eines Elektro- oder Elektronikgeräts zum Vertrieb, Verbrauch oder zur Verwendung auf dem Markt im Rahmen einer Geschäftstätigkeit.
 11 Als Inverkehrbringen gilt die erstmalige Bereitstellung eines Elektro- oder Elektronikgeräts auf dem Markt.
 12 Als Rückruf gilt jede Massnahme, die darauf abzielt, dass die Endverbraucherin
@@ -10880,11 +10730,8 @@ Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU213 aufgef
 Vorschriften für die Wirtschaftsakteure
 Pflichten der Herstellerin
 
-1 Die
-
-Herstellerin, die ein Elektro- oder Elektronikgerät in Verkehr bringt, hat,
+1 Die Herstellerin, die ein Elektro- oder Elektronikgerät in Verkehr bringt, hat,
 vorbehältlich der Ziffern 3 und 8, zu gewährleisten, dass dieses gemäss den Anforderungen von Ziffer 2 entworfen und hergestellt wurde.
-
 2 Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss
 
 eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG214 durchführen oder sie durchführen
@@ -10915,13 +10762,11 @@ Chemikalien-Risikoreduktions-Verordnung
 
 nen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
 5 Die Herstellerin hat zu gewährleisten, dass Verfahren existieren, die sicherstellen,
-
 dass bei Serienfertigung die Anforderungen nach diesem Anhang eingehalten werden. Änderungen an der Gestaltung des Geräts oder an seinen Merkmalen sowie
 Änderungen der harmonisierten Normen oder der technischen Spezifikationen, auf
 die bei Erklärung der Konformität des Elektro- oder Elektronikgeräts verwiesen
 wird, sind angemessen zu berücksichtigen.
 6 Die Herstellerin muss die technischen Unterlagen und die Konformitätserklärung
-
 über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder
 Elektronikgeräts aufbewahren.
 7 Die Herstellerin eines Elektro- oder Elektronikgeräts muss zudem gewährleisten,
@@ -10941,7 +10786,6 @@ eine zentrale Stelle angegeben sein, unter der die Herstellerin kontaktiert
 werden kann.
 
 8 Die Herstellerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
-
 von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmassnahmen ergreifen, um sicherzustellen, dass dieses Gerät die Anforderungen nach
 diesem Anhang erfüllt, oder um es gegebenenfalls vom Markt zu nehmen oder
 zurückzurufen; sie hat unverzüglich die zuständige kantonale Behörde darüber zu
@@ -10953,12 +10797,11 @@ Händlerinnen regelmässig hierüber informieren.
 
 4.1bis Bevollmächtigte
 1 Die Herstellerin hat die Möglichkeit, schriftlich eine Bevollmächtigte zu benennen.
-
 Nicht auf eine Bevollmächtigte übertragen kann die Herstellerin die Pflichten nach
 Ziffer 4.1 Absätze 1 und 2.
 2 Eine Bevollmächtigte nimmt die Aufgaben wahr, die im Auftrag der Herstellerin
-
 festgelegt sind. Der Auftrag muss der Bevollmächtigten gestatten, mindestens folgende Aufgaben wahrzunehmen:
+
 161
 
 814.81
@@ -11006,15 +10849,12 @@ c.
 die Herstellerin die Anforderungen von Ziffer 4.1 Absatz 7 Buchstabe a erfüllt hat.
 
 3 Die Importeurin hat ihren Namen, ihren eingetragenen Handelsnamen oder ihre
-
 eingetragene Handelsmarke und ihre Kontaktanschrift entweder auf dem Elektrooder Elektronikgerät selbst oder, wenn dies nicht möglich ist, auf der Verpackung
 oder in den dem Gerät beigefügten Unterlagen anzugeben. Bei Einfuhr des Geräts
 aus einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen
 Freihandelsassoziation (EFTA) können Namen, Handelsnamen oder Handelsmarke
 und Kontaktanschrift der für das Inverkehrbringen in der EU oder EFTA verantwortlichen Wirtschaftsteilnehmerin angegeben werden.
-4 Die Importeurin muss über einen Zeitraum von zehn Jahren ab dem Inverkehrbrin-
-
-gen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung
+4 Die Importeurin muss über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung
 gemäss Artikel 13 der Richtlinie 2011/65/EU für die zuständige kantonale Behörde
 bereithalten und dafür sorgen, dass dieser Behörde auf Verlangen die technischen
 Unterlagen vorgelegt werden können.
@@ -11036,7 +10876,6 @@ snahmen ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenen
 kantonale Behörde darüber zu unterrichten, wobei sie ausführliche Angaben macht,
 insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
 7 Die Importeurin muss ein Verzeichnis der von ihr importierten nichtkonformen
-
 Elektro- und Elektronikgeräte sowie der diesbezüglichen Rückrufe und Rücknahmen
 von Elektro- und Elektronikgeräten führen und die Händlerinnen regelmässig hierüber informieren.
 
@@ -11050,12 +10889,10 @@ Sorgfalt berücksichtigen, wenn sie Elektro- oder Elektronikgeräte auf dem Mark
 bereitstellen, insbesondere indem sie überprüfen, ob die Herstellerin und die Importeurin die Anforderungen von Ziffer 4.1 Absatz 7 sowie von Ziffer 4.2 Absatz 3
 erfüllt haben.
 2 Die Händlerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
-
 Elektro- oder Elektronikgerät vorbehältlich der Ziffern 3 und 8 die Anforderungen
 von Ziffer 2 nicht erfüllt, darf dieses Gerät erst auf dem Markt bereitstellen, nachdem sichergestellt worden ist, dass dieses Gerät diese Anforderungen erfüllt; sie hat
 die Herstellerin oder die Importeurin sowie die zuständige kantonale Behörde darüber zu unterrichten.
 3 Die Händlerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
-
 von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss sicher stellen, dass die erforderlichen Korrekturmassnahmen ergriffen werden, um sicherzustellen, dass dieses Gerät die Anforderungen nach diesem Anhang erfüllt, es gegebenenfalls vom Markt zu nehmen oder
 zurückzurufen; sie hat unverzüglich die zuständige kantonale Behörde darüber zu
 unterrichten, wobei sie ausführliche Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
