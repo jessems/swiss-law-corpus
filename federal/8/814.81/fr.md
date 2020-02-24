@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200101-fr-pdf-a.pdf"
+version: "2020-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200225-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er janvier 2020)
+du 18 mai 2005 (Etat le 25 février 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -1823,7 +1823,7 @@ du ch. 1, al. 1, let. a.
 28
 
 Nouvelle teneur selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1495).
+(RO 2019 1495). Mise à jour par l’erratum du 25 fév. 2020 (RO 2020 565).
 RS 0.814.021
 La liste des autres composés organiques contenant du fluor les plus usuels peut être
 consultée sous www.bafu.admin.ch > Produits chimiques > Informations pour spécialistes
@@ -1975,7 +1975,7 @@ de grande consommation ou d’un dépôt franc de douane vers un pays tiers.
 
 Condition d’octroi de l’autorisation
 
-L’autorisation d’importation est accordée si le requérant dépose une demande complète au sens du ch. 5.4.
+L’autorisation d’exportation est accordée si le requérant dépose une demande complète au sens du ch. 5.4.
 
 5.3
 
@@ -4137,10 +4137,10 @@ O sur la réduction des risques liés aux produits chimiques
 
 814.81
 
-Di--oxo-di-n-butylstannio-hydroxyborane (DBB)
+Di-µ-oxo-di-n-butylstannio-hydroxyborane (DBB)
 Interdictions
 
-1 Il est interdit de mettre sur le marché et d’employer du di--oxo-di-n-butylstannio-
+1 Il est interdit de mettre sur le marché et d’employer du di-µ-oxo-di-n-butylstannio-
 
 hydroxyborane (DBB, no CAS 75113-37-0).
 2 Il est également interdit de mettre sur le marché et d’employer toute substance ou
@@ -4374,7 +4374,7 @@ des SPFO, ou
 b.
 
 dans le cas des textiles ou des autres matériaux enduits: si la quantité de
-SPFO dépasse 1 g par mètre carré de matériau enduit.
+SPFO dépasse 1 µg par mètre carré de matériau enduit.
 
 1.3
 
