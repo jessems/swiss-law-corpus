@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 3 05.22"
-title: "Règlement fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers indépendants de la Coopérative de soins infirmiers (CSI) et de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) en matière de soins aigus et de transition"
+title: "Règlement fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers indépendants de la Coopérative de soins infirmiers (CSI), de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) et des autres organisations d'aide et de soins à domicile en matière de soins aigus et de transition"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/180128/fr"
+version: "2020-02-26"
+source: "https://www.lexfind.ch/tolv/190631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31919"
 format: "pdf"
 ---
@@ -12,16 +12,18 @@ format: "pdf"
 Règlement fixant le tarif-cadre des prestations
 fournies par les infirmières et infirmiers
 indépendants de la Coopérative de soins
-infirmiers (CSI) et de la section genevoise de
+infirmiers (CSI), de la section genevoise de
 l'Association suisse des infirmières et infirmiers
-(ASI) en matière de soins aigus et de transition
+(ASI) et des autres organisations d'aide et de
+soins à domicile en matière de soins aigus et de
+transition(1)
 (RTCISAT)
 
 J 3 05.22
 
 Tableau historique
 du 10 janvier 2013
-(Entrée en vigueur : 1 er janvier 2012)
+(Entrée en vigueur : 1er janvier 2012)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 25a et 47 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994 (ci-après : la loi fédérale);
@@ -33,9 +35,11 @@ financement des soins;
 vu la consultation menée auprès de la Coopérative de soins infirmiers, de l’Association suisse des infirmières et infirmiers et de tarifsuisse sa;
 vu l'avis du surveillant des prix, du 31 octobre 2012,
 arrête :
-Art. 1 Objet
-Le présent règlement a pour objet de fixer, en cas de régime sans convention, le tarif des prestations de soins aigus et de transition fournies par les infirmières et infirmiers
-indépendants de la Coopérative de soins infirmiers et de la section genevoise de l’Association suisse des infirmières et infirmiers.
+Art. 1 (1) Objet
+1 Le présent règlement a pour objet de fixer, en cas de régime sans convention, le tarif des prestations de soins aigus et de transition fournies par les infirmières et infirmiers
+indépendants de la Coopérative de soins infirmiers, de la section genevoise de l'Association suisse des infirmières et infirmiers et des autres organisations d'aide et de soins à domicile.
+2 Le règlement fixant le tarif-cadre des prestations fournies par l'Institution de maintien, d'aide et de soins à domicile et Sitex SA en matière de soins aigus et de transition, du 20 avril
+2011, est réservé.
 Art. 2 Soins aigus et de transition
 Des soins aigus et de transition conformément à l'article 25a, alinéa 2, de la loi fédérale, peuvent être prescrits par des médecins d'hôpitaux si les conditions suivantes sont remplies de
 manière cumulative :
@@ -66,12 +70,15 @@ Intitulé
 J 3 05.22
 
 R fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers indépendants de la Coopérative de
-soins infirmiers (CSI) et de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) en
-matière de soins aigus et de transition
-
-Modification : néant
+soins infirmiers (CSI), de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) et des
+autres organisations d'aide et de soins à domicile en matière de soins aigus et de transition
 
 Date
 Entrée en
 d'adoption vigueur
 10.01.2013 01.01.2012
+
+Modifications :
+1. n.t. : intitulé du règlement, 1
+
+19.02.2020 26.02.2020
