@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordinanza dell'USAV del 16 gennaio 2020 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2020-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200221-it-pdf-a.pdf"
+version: "2020-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri
 dell’Unione europea
-del 16 gennaio 2020 (Stato 21 febbraio 2020)
+del 16 gennaio 2020 (Stato 27 febbraio 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -106,9 +106,8 @@ da taluni Stati membri dell’UE. O dell’USAV
 916.443.102.1
 
 Allegato6
-(art. 1–3)
 
-Stati membri e zone interessati
+(art. 1–3) Stati membri e zone interessati
 1
 
 Zone di protezione e zone di sorveglianza negli Stati membri
@@ -121,13 +120,13 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2020/47 della Commissione,
+Decisione di esecuzione Decisione di esecuzione (UE) 2020/47 della Commissione del 20
 (UE) 2020/47
-del 20 gennaio 2020, relativa a misure di protezione contro
-l’influenza aviaria ad alta patogenicità del sottotipo H5N8 in
-alcuni Stati membri, GU L 16 del 21.1.2020, pag. 31; modificata
-da ultimo dalla decisione di esecuzione (UE) 2020/210, GU L 43
-del 17.2.2020, pag. 77.
+gennaio 2020 relativa a misure di protezione contro l’influenza
+aviaria ad alta patogenicità del sottotipo H5N8 in alcuni Stati
+membri, GU L 16 del 21.1.2020, pag. 31; modificata da ultimo dalla
+decisione di esecuzione (UE) 2020/240, GU L 48 del 21.2.2020,
+pag. 12.
 
 L’allegato della decisione di esecuzione (UE) 2020/47 elenca le zone di protezione e
 le zone di sorveglianza come segue:
@@ -145,6 +144,8 @@ Stati membri dell’UE colpiti
 
 Nei seguenti Stati membri dell’UE vi sono zone di protezione e zone di sorveglianza
 secondo la decisione di esecuzione (UE) 2020/47:
+Bulgaria
+Cechia
 Germania
 Polonia
 Romania
@@ -153,8 +154,8 @@ Ungheria
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 19 feb. 2020, in vigore dal 21 feb. 2020
-(RU 2020 503).
+Nuovo testo giusta il n. I dell’O dell’USAV del 25 feb. 2020, in vigore dal 27 feb. 2020
+(RU 2020 569).
 
 3
 
