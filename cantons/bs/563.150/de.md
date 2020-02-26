@@ -3,330 +3,133 @@ jurisdiction: "BS"
 number: "563.150"
 title: "Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/17693/de"
+version: "2020-02-27"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.150/versions/4868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4087"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gastgewerbe: Prüfungsreglement
-
 563.150
 
-Reglement über den Fähigkeitsausweis und über die
-Durchführung der Wirtefachprüfung 1) (Prüfungsreglement)
-Vom 10. Mai 2005 (Stand 1. Januar 2009)
+Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement)
+
+Vom 18. Februar 2020 (Stand 27. Februar 2020)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf §§ 18 und 19 des Gesetzes über das Gastgewerbe
-(Gastgewerbegesetz) vom 15. September 2004 2),
+
+gestützt auf §§ 18 und 19 des Gesetzes über das Gastgewerbe (Gastgewerbegesetz) vom 15. September 2004[^1],
+
 beschliesst:
 
-§ 1
+###### § 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Fähigkeitsausweis zur Führung eines Beherbergungs- oder Restaurationsbetriebs wird durch das Bestehen der Wirtefachprüfung erworben.
 
-Der Fähigkeitsausweis zur Führung eines Beherbergungs- oder Restaurationsbetriebs wird durch das Bestehen der Wirtefachprüfung erworben.
-2
-Der Fähigkeitsausweis verleiht keinen Anspruch auf Bewilligungserteilung zur Führung eines entsprechenden Betriebs.
-1
+<sup>2</sup> Der Fähigkeitsausweis verleiht keinen Anspruch auf Bewilligungserteilung zur Führung eines entsprechenden Betriebs.
 
-§ 2
+###### § 2 Wirtefachprüfung
 
-Wirtekurs
+<sup>1</sup> Organisation und Abnahme der Wirtefachprüfung, einschliesslich der ergänzenden Prüfungen im Sinn von § 19 Abs. 2 des Gastgewerbegesetzes, obliegen dem Bau- und Gastgewerbeinspektorat.
 
-Der Wirteverband Basel-Stadt organisiert und führt einen Kurs zur
-Vorbereitung auf die Wirtefachprüfung durch.
-1
+<sup>2</sup> Prüferinnen und Prüfer werden vom Bau- und Gastgewerbeinspektorat bestellt.
 
-§ 3
+<sup>3</sup> Das Bau- und Gastgewerbeinspektorat bietet jährlich vier bis sechs ordentliche Prüfungstermine an.
 
-Wirtefachprüfung
+<sup>4</sup> Die vorhandenen Prüfungsplätze werden nach Datum des Einganges der vollständigen Anmeldung vergeben. Es besteht kein Rechtsanspruch auf einen bestimmten Prüfungstermin.
 
-Vorbereitung, Organisation und Abnahme der Wirtefachprüfung
-einschliesslich der ergänzenden Prüfungen im Sinn von § 19 Abs. 2
-des Gastgewerbegesetzes obliegen dem Wirteverband Basel-Stadt.
-2
-Der Wirteverband Basel-Stadt legt dem Bau- und Verkehrsdepartement eine Zusammenstellung über den Unterrichtsstoff des Wirtekurses zur Kenntnis vor.
-3
-Prüferinnen und Prüfer sowie die Prüfungsleitung werden vom
-Wirteverband Basel-Stadt bestellt und dem Bau- und Verkehrsdepartement namentlich bekannt gegeben.
-1
+<sup>5</sup> Der Kandidat oder die Kandidatin kann einen ausserordentlichen Prüfungstermin beantragen.
 
-§ 4
+###### § 3 Zulassungsbedingungen zur Wirtefachprüfung
 
-Aufsicht
+<sup>1</sup> Wer zur Wirtefachprüfung zugelassen werden will, hat beim Bau- und Gastgewerbeinspektorat ein Anmeldeformular mit einer Kopie eines gültigen amtlichen Ausweises (Pass/ID) einzureichen.
 
-Das Bau- und Verkehrsdepartement übt die Aufsicht über die
-Wirtefachprüfung aus.
-1
+<sup>2</sup> Kandidatinnen und Kandidaten müssen volljährig und urteilsfähig sein.
 
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 57 (wirksam seit 1. 1. 2009,
-publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die
-damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 3 Abs. 2
-und 3; 4 Abs. 1 und 2; 7; 13; 18).
-2)
-SG 563.100.
-1)
+###### § 4 Zulassungsbedingungen zur ergänzenden Prüfung
 
-1
+<sup>1</sup> Wer zur ergänzenden Prüfung zugelassen werden will, hat beim Bau- und Gastgewerbeinspektorat ein Anmeldeformular mit einer Kopie eines gültigen amtlichen Ausweises (Pass/ID) sowie Angaben über im Ausland erworbene Fähigkeitsausweise einzureichen.
 
-563.150
+###### § 5 Entscheid über die Zulassung zur Wirtefachprüfung
 
-Dienstleistungsgewerbe
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat entscheidet über die Zulassung der Kandidatinnen und Kandidaten zur Wirtefachprüfung. Es bestätigt den Prüfungstermin.
 
-Der Regierungsrat ernennt für diese Funktion auf Antrag des
-Bauund Verkehrsdepartements eine staatliche Delegierte oder einen
-staatlichen Delegierten.
-3
-Die oder der Delegierte gehört von Amtes wegen der Prüfungsleitung an.
-2
+<sup>2</sup> Kandidatinnen und Kandidaten müssen die Prüfungsgebühr vor Beginn der Wirtefachprüfung bezahlt haben. Kann die Kandidatin oder der Kandidat diesen Zahlungsnachweis nicht erbringen, wird sie oder er von der Prüfung ausgeschlossen.
 
-§ 5
+###### § 6 Entscheid über die Zulassung zur ergänzenden Prüfung
 
-Zulassungsbedingungen
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat entscheidet über die Zulassung der Kandidatinnen und Kandidaten zur ergänzenden Prüfung und legt den entsprechenden Prüfungsstoff fest. Es bestätigt den Prüfungstermin.
 
-Wer zur Wirtefachprüfung zugelassen werden will, hat beim Wirteverband Basel-Stadt ein entsprechendes Gesuch mit folgenden Unterlagen einzureichen:
-einen Lebenslauf, insbesondere über die vollständige Schul-, Ausund Weiterbildung sowie über die bisherige Tätigkeit im Gastgewerbe, unter Beilage der Lehr- und Arbeitszeugnisse, der Fachausweise,
-einschliesslich der Angaben über eine erfolglose Teilnahme an Wirteprüfungen in anderen Kantonen, und der Fachdiplome.
-2
-Bewerberinnen und Bewerber haben sich über eine mindestens dreijährige Tätigkeit in einem gastgewerblichen Beruf oder den Besuch
-des Wirtekurses des Wirteverbands Basel-Stadt auszuweisen.
-3
-Bewerberinnen und Bewerber, die in einem anderen Kanton die
-Wirtefachprüfung nicht bestanden haben, werden zur Prüfung im
-Kanton Basel-Stadt nur zugelassen, wenn sie den Wirtekurs des
-Wirteverbands Basel-Stadt besucht haben.
-1
+<sup>2</sup> Kandidatinnen und Kandidaten müssen die Prüfungsgebühr vor Beginn der ergänzenden Prüfung bezahlt haben. Kann die Kandidatin oder der Kandidat diesen Zahlungsnachweis nicht erbringen, wird sie oder er von der Prüfung ausgeschlossen.
 
-§ 6 3)
+###### § 7 Prüfungsstoff
 
-Entscheid über die Zulassung zur Wirtefachprüfung
+<sup>1</sup> Die Wirtefachprüfung umfasst die für die Führung eines Gastgewerbebetriebs relevanten Fächer:
 
-Der Wirteverband Basel-Stadt entscheidet über die Zulassung der
-Bewerberinnen und Bewerber zur Wirtefachprüfung und hält den
-Entscheid sowie die Bewerbungsunterlagen dem Bau- und Verkehrsdepartement zur Verfügung.
-1
+- a) Konsumentenschutz;
+- b) Arbeitnehmerschutz.
 
-§ 7
+<sup>2</sup> Geprüft wird das für die Führung eines Gastgewerbebetriebs notwendige Basiswissen. Beispielhafte Fragen werden vom Bau- und Gastgewerbeinspektorat in der Regel online zur Verfügung gestellt.
 
-Entscheid über die Zulassung zu ergänzenden Prüfungen
+<sup>3</sup> Das Fach Konsumentenschutz umfasst unter anderem die Bereiche Lebensmittelrecht, Hygiene, Jugendschutz und Schutz vor Passivrauchen.
 
-Die zuständige Verwaltungseinheit im Bauinspektorat 4) des Bauund Verkehrsdepartements entscheidet über die Zulassung der Bewerberinnen und Bewerber zu ergänzenden Prüfungen und legt den
-entsprechenden Prüfungsstoff fest.
-1
+<sup>4</sup> Das Fach Arbeitnehmerschutz umfasst unter anderem die Bereiche Arbeitsrecht, Sozialversicherungen und Landes-Gesamtarbeitsvertrag des Gastgewerbes (L-GAV).
 
-§ 8
+###### § 8 Prüfungsverlauf
 
-Prüfungsstoff
+<sup>1</sup> Die Prüfungen sind nicht öffentlich und werden in deutscher Sprache in schriftlicher Form abgenommen. Ausnahmen bleiben vorbehalten.
 
-Die Wirtefachprüfung umfasst die polizeirelevanten Fächer:
-– Gastgewerberecht
-– Lebensmittelrecht
-– Personalrecht
-1
+<sup>2</sup> Wer sich während der Prüfung unkorrekt verhält, wird von der Prüfung ausgeschlossen. Die Prüfung gilt als nicht bestanden.
 
-§ 6 in der Fassung von § 3 Ziff. 57 der Zuständigkeitsverordnung vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-4)
-§ 7: Jetzt: Bau- und Gastgewerbeinspektorat.
-3)
+###### § 9 Prüfungsbewertung
 
-2
+<sup>1</sup> Die Prüfung wird als "bestanden" oder "nicht bestanden" bewertet.
 
-Gastgewerbe: Prüfungsreglement
+<sup>2</sup> Die Prüfung gilt als "bestanden", wenn in jedem Prüfungsfach 60% aller Aufgaben korrekt gelöst wurden.
 
-563.150
+###### § 10 Mitteilung des Prüfungsergebnisses
 
-Der Wirteverband Basel-Stadt kann zusätzlich einzelne Prüfungsfragen anderer berufsspezifischer Fächer des Wirtekurses, wie zum Beispiel Arbeitssicherheit, Ausländerrecht, Bau- und Umweltrecht, Alkoholgesetz, Buchführungsvorschriften, Arbeitsrecht, LGAV, Lohnbuchhaltung, Warenberechnung oder Warenkunde in die damit zusammenhängenden Prüfungsfächer aufnehmen.
-3
-Die Prüferinnen und Prüfer haben ihre Fragen im Voraus festzulegen, die von der oder dem staatlichen Delegierten eingesehen werden. Alle Fragen stehen der oder dem Delegierten bis zum rechtskräftigen Abschluss der Prüfung zur Verfügung.
-2
+<sup>1</sup> Das Ergebnis der Prüfung wird den Kandidatinnen und Kandidaten schriftlich in einem Prüfungsentscheid mitgeteilt.
 
-§ 9
+###### § 11 Fähigkeitsausweis
 
-Prüfungsverlauf
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat stellt den Kandidatinnen und Kandidaten nach Bestehen der Prüfung einen von der Leitung der Abteilung Gastgewerbebewilligung und der Leitung des Bau- und Gastgewerbeinspektorats unterzeichneten Fähigkeitsausweis aus.
 
-Die Prüfungen sind nicht öffentlich und werden in deutscher Sprache in mündlicher oder schriftlicher Form abgenommen.
-2
-Kandidatinnen und Kandidaten, die sich während der Prüfung unkorrekt verhalten, können von der Prüfung ausgeschlossen werden.
-Die Prüfung gilt als nicht bestanden.
-1
+###### § 12 Wiederholen der Prüfung
 
-§ 10
+<sup>1</sup> Wer die Prüfung nicht besteht, kann die Prüfung am nächstmöglichen Termin wiederholen.
 
-Notengebung
+<sup>2</sup> Die Prüfung kann beliebig wiederholt werden. Das Nichtbestehen einer Prüfung in anderen Kantonen wird nicht berücksichtigt.
 
-Die Prüfungsergebnisse in den Fächern gemäss § 8 Abs. 1 werden
-durch die Noten 6–1 ausgedrückt. Noten unter 4 gelten als ungenügend. In jedem Prüfungsfach wird nur eine Note erteilt. Es gilt folgende Leistungsbeurteilung:
-1
+###### § 13 Gebühren
 
-Note Beurteilung
+<sup>1</sup> Die ordentliche Prüfungsgebühr der Wirtefachprüfung beträgt Fr. 380. Für ergänzende Prüfungen wird eine Gebühr von Fr. 190 pro Fach erhoben.
 
-Eigenschaft/Leistung
+<sup>2</sup> Beantragt eine Kandidatin oder ein Kandidat einen ausserordentlichen Prüfungstermin gemäss § 2, beträgt die Prüfungsgebühr das Doppelte der ordentlichen Gebühr.
 
-6
+<sup>3</sup> Die Gebühren für einen ausserordentlichen Prüfungstermin sind vor Beginn der Prüfung zu entrichten.
 
-ausgezeichnet vollständige Erfüllung der gestellten Aufgaben ohne Fehler
+<sup>4</sup> Die Prüfungsgebühr wird zur Hälfte zurückbezahlt, wenn die Kandidatin oder der Kandidat aus stichhaltigen Gründen die Anmeldung spätestens vier Arbeitstage vor der Prüfung schriftlich zurückgezogen hat. Bei Nichtbestehen der Prüfung findet keine Rückerstattung der Prüfungsgebühr statt.
 
-5,5
+###### § 14 Rekurs
 
-sehr gut
+<sup>1</sup> Gegen Prüfungsentscheide kann innert 10 Tagen seit Eröffnung des Prüfungsergebnisses an das Bau- und Verkehrsdepartement rekurriert werden. Innert 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen, welche die Anträge und deren Begründung mit Angabe der Beweismittel zu enthalten hat.
 
-5
+*Schlussbestimmung*
 
-gut
+Dieses Reglement ist zu publizieren; es tritt am fünften Tag nach der Publikation in Kraft. Auf den gleichen Zeitpunkt wird das Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement) vom 10. Mai 2005 aufgehoben.
 
-4,5
+KB 22.02.2020
 
-ziemlich gut
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.02.2020 | 27.02.2020 | Erlass | Erstfassung | KB 22.02.2020 |
 
-genügend
+# Änderungstabelle - Nach Artikel
 
-kleine Lücken und Fehler, den Mindestanforderungen noch entsprechend
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.02.2020 | 27.02.2020 | Erstfassung | KB 22.02.2020 |
 
-3,5
-
-ungenügend
-
-Lücken und Fehler, den Mindestanforderungen nicht entsprechend
-
-3
-
-schwach
-
-grössere Lücken und Fehler
-
-2,5
-
-sehr schwach
-
-2
-
-schlecht
-
-1,5
-
-sehr schlecht
-
-1
-
-unbrauchbar
-
-Erfüllung der gestellten Aufgaben mit nur geringfügigen Fehlern
-
-grobe Fehler, unvollständig
-
-wertlos oder nicht ausgeführt
-
-3
-
-563.150
-§ 11
-
-Dienstleistungsgewerbe
-
-Bestehen der Prüfung
-
-Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer
-gemäss § 8 Abs. 1 den Wert 4 unterschreitet.
-1
-
-§ 12
-
-Feststellung der Prüfungsergebnisse
-
-Nach Beendigung der Prüfung geben die Prüferinnen und Prüfer in
-einer von der Prüfungsleitung geführten Notensitzung die in ihrem
-Fach erzielten Ergebnisse zur Festsetzung der Gesamtnote bekannt.
-2
-Die Prüfungssitzung ist nicht öffentlich. Über die Prüfungssitzung
-wird ein Protokoll geführt, in welchem das Ergebnis der Prüfungen
-festgehalten wird und das von den Prüferinnen und Prüfern sowie von
-der oder dem staatlichen Delegierten unterzeichnet wird.
-3
-Die von den Prüferinnen und Prüfern unterzeichneten Notenblätter
-und Prüfungsarbeiten werden vom Wirteverband Basel-Stadt nach
-Ablauf der Rekursfrist beziehungsweise nach rechtskräftigem Abschluss eines Rekursverfahrens für mindestens ein Jahr archiviert.
-1
-
-§ 13
-
-Bekanntgabe des Prüfungsergebnisses
-
-Das Ergebnis der Prüfung wird den Kandidatinnen und Kandidaten
-sowie dem Bau- und Verkehrsdepartement schriftlich mitgeteilt.
-1
-
-§ 14
-
-Fähigkeitsausweis
-
-Der Wirteverband stellt den Kandidatinnen und Kandidaten nach
-Bestehen der Prüfung einen von der Präsidentin oder dem Präsidenten des Wirteverbands Basel-Stadt und der oder dem staatlichen Delegierten unterzeichneten Fähigkeitsausweis aus.
-1
-
-§ 15
-
-Wiederholung der Prüfung
-
-Haben Kandidatinnen und Kandidaten die Prüfung nicht bestanden,
-so werden sie zu einer Wiederholungsprüfung erst zugelassen, wenn
-sie in der Zwischenzeit den Wirtekurs des Wirteverbands Basel-Stadt
-besucht haben.
-2
-Die Prüfung wird nur dreimal abgenommen, wobei das Nichtbestehen einer Prüfung in anderen Kantonen dabei berücksichtigt wird.
-1
-
-§ 16
-
-Gebühren
-
-Die Prüfungsgebühr der Wirtefachprüfung beträgt CHF 300. Für ergänzende Prüfungen wird eine Gebühr von CHF 100 pro Fach erhoben.
-2
-Die Gebühren sind bei der Anmeldung zu entrichten.
-3
-Die bei der Anmeldung entrichtete Prüfungsgebühr wird zur Hälfte
-zurückbezahlt, wenn die Bewerberinnen und Bewerber aus stichhaltigen Gründen die Anmeldung spätestens zwei Tage vor der Prüfung
-zurückgezogen hat. Bei Nichtbestehen der Prüfung findet keine Rückerstattung der Prüfungsgebühr statt.
-1
-
-4
-
-Gastgewerbe: Prüfungsreglement
-
-§ 17
-
-563.150
-
-Entschädigung
-
-Die Entschädigungen der Dozentinnen und Dozenten der Wirtekurse, der Prüferinnen und Prüfer der Wirtefachprüfungen und der oder
-des staatlichen Delegierten werden vom Wirteverband Basel-Stadt
-festgelegt und ausgerichtet
-2
-Die oder der Delegierte ist in gleicher Höhe zu entschädigen wie die
-Dozentinnen und Dozenten bzw. die Prüferinnen und Prüfer.
-1
-
-§ 18
-
-Rekurs
-
-Gegen Prüfungsentscheide kann innert 10 Tagen seit Eröffnung des
-Prüfungsergebnisses an das Bau- und Verkehrsdepartement rekurriert werden. Innert 30 Tagen, vom gleichen Zeitpunkt an gerechnet,
-ist die Rekursbegründung einzureichen, welche die Anträge und deren Begründung mit Angabe der Beweismittel zu enthalten hat.
-1
-
-§ 19
-
-Schlussbestimmungen
-
-Das Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement) vom 13. Dezember
-1988 wird aufgehoben.
-2
-Dieses Reglement ist zu publizieren; es wird per 1. Juni 2005 wirksam.
-1
-
-5
+[^1]: SG 563.100
