@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "414.621"
-title: "Arrêté concernant l'indemnisation des délégués chargés de la surveillance des apprentissages"
+title: "Arrêté concernant l'indemnisation des délégué-e-s chargé-e-s de la surveillance des apprentissages"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/60077/fr"
+version: "2020-02-27"
+source: "https://www.lexfind.ch/tolv/188082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11368"
 format: "pdf"
 ---
@@ -15,24 +15,24 @@ avril
 2001
 
 Arrêté
-concernant l'indemnisation des délégués chargés de la
-surveillance des apprentissages
+concernant l'indemnisation des délégué-e-s chargé-e-s de
+la surveillance des apprentissages1)
 
 Etat au
-6 juin 2018
+27 mars 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19811);
+vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
 vu le règlement d'application de la loi cantonale sur la formation
-professionnelle, du 14 juin 19822);
+professionnelle, du 14 juin 19823);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation et de la famille3),
+l'éducation et de la famille4),
 arrête:
 
 Visites
 d'entreprises
 
-Article premier4) 1Les délégué-e-s chargé-e-s de la surveillance des
+Article premier5) 1Les délégué-e-s chargé-e-s de la surveillance des
 apprentissages (ci-après: délégué-e-s professionnel-le-s) désigné-e-s par leurs
 associations respectives, qui accompagnent le ou la responsable cantonal-e
 lors de la visite d'une entreprise en vue de la délivrance de l'autorisation de
@@ -41,55 +41,55 @@ a) une indemnité de 30 francs pour chaque heure effective consacrée à la
 visite d'une entreprise;
 b) les indemnités de subsistance et de transport prévues dans le règlement
 concernant les indemnités versées aux titulaires de fonctions publiques, du
-20 décembre 20025).
+20 décembre 20026).
 2
 
 Abrogé.
+
+Visite soutien
+
+Art. 1a7) 1Les délégué-e-s professionnel-le-s peuvent, sur demande d’une
+entreprise ayant obtenu une autorisation de former dans les 24 derniers mois,
+l’informer et l’aider dans ses démarches. Ils perçoivent, pour ces activités, les
+indemnités prévues à l’article premier, dans une limite de deux heures
+indemnisables.
 
 Visites de
 personnes en
 formation
 
-Art. 26) Les délégué-e-s professionnel-le-s qui accompagnent les conseillerère-s en formation professionnelle perçoivent:
+Art. 28) Les délégué-e-s professionnel-le-s qui accompagnent les conseillerère-s en formation professionnelle perçoivent:
 a) une indemnité de 30 francs pour chaque heure effective consacrée à la
 visite de personnes en formation, mais au maximum de 240 francs la
 journée, temps de déplacement compris;
-b) les indemnités de subsistance et de transport prévues dans le règlement
-concernant les indemnités versées aux titulaires de fonctions publiques, du
-20 décembre 2002.
 
-Titulaire d’une
-fonction publique
-
-Art. 37) 1Lorsque les visites prévues aux articles 1 et 2 sont effectuées par un
-titulaire d’une fonction publique une indemnité, au sens du présent arrêté, n’est
-o
-
-FO 2001 N 28
 1)
-RSN 414.10
-2)
-RSN 414.110
-3)
-Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-4)
-Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-5)
-RSN 152.511.2
-6)
-Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-7)
-er
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005 et A
-du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+
+Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet au 27 mars 2020
+FO 2001 No 28
+2) RSN 414.10
+3) RSN 414.110
+4) Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+5) Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+6) RSN 152.511.2
+7) Introduit par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 27 mars 2020
+8) Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
 
 1
 
 414.621
+b) les indemnités de subsistance et de transport prévues dans le règlement
+concernant les indemnités versées aux titulaires de fonctions publiques, du
+20 décembre 2002.
+Titulaire d’une
+fonction publique
+
+Art. 39) 1Lorsque les visites prévues aux articles 1 à 2 sont effectuées par un
+titulaire d’une fonction publique une indemnité, au sens du présent arrêté, n’est
 due qu’aux conditions fixées à l’article 4 de l'arrêté du Conseil d'Etat
 concernant les indemnités de présence et de déplacement des membres des
 commissions administratives, consultatives, d'examens ou d'experts, du 26
-décembre 19728).
+décembre 197210).
 2
 
 Les indemnités de subsistance et de transport sont celles prévues dans le
@@ -111,27 +111,27 @@ Cette indemnité est à la charge de la partie qui a demandé le contrôle.
 Abrogation
 
 Art. 5 Le présent arrêté abroge celui du 18 octobre 1989 concernant le même
-objet9).
+objet11).
 
 Dispositions
 finales
 
-Art. 610) 1Le Département de l'éducation et de la famille est chargé de
+Art. 612) 1Le Département de l'éducation et de la famille est chargé de
 l'application du présent arrêté qui entre en vigueur au 1er mai 2001.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
-
-RSN 152.72
-RLN XIV 327
-10)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
 9)
+
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er janvier 2005, A
+du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat et A du 1er avril 2020 (FO 2020 N° 14)
+avec effet au 27 mars 2020
+10) RSN 152.72
+11) RLN XIV 327
+12) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 2
