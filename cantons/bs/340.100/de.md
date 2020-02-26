@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/4431/show_as_json"
+version: "2020-02-27"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/4818/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3601"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-Vom 6. Dezember 2011 (Stand 1. Mai 2018)
+Vom 6. Dezember 2011 (Stand 27. Februar 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 5 Herstellung von Arzneimitteln
 
-<sup>1</sup> Die Herstellung von Arzneimitteln nach Art. 9 Abs. 2 Bst. a bis c<sup>bis</sup> HMG und Art. 6 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001 ist bewilligungspflichtig.
+<sup>1</sup> Die Herstellung von Arzneimitteln nach Art. 9 Abs. 2 Bst. a bis c<sup>bis</sup> HMG und Art. 8 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 14. November 2018 ist bewilligungspflichtig. \*
 
 <sup>2</sup> Die Herstellung von Arzneimitteln wird bewilligt, wenn:
 
@@ -108,9 +108,9 @@ beschliesst:
 
 ###### § 11 Abgabe ohne Rezept
 
-<sup>1</sup> Die Abgabe von verschreibungspflichtigen Heilmitteln ohne Rezept ist in begründeten Ausnahmefällen gestattet.
+<sup>1</sup> Die Abgabe von verschreibungspflichtigen Heilmitteln ohne Rezept richtet sich nach Art. 24 HMG. \*
 
-<sup>2</sup> Die rezeptfreie Abgabe ist zu dokumentieren und die behandelnde Fachperson ist umgehend zu informieren.
+<sup>2</sup> … \*
 
 # V. Abgabe, Anwendung und Selbstdispensationsverbot
 
@@ -120,11 +120,11 @@ beschliesst:
 
 <sup>2</sup> Im Rahmen ihrer Berufsausübung ist es neben Medizinalpersonen folgenden Fachpersonen gestattet, verschreibungspflichtige Arzneimittel anzuwenden: \*
 
-- a) Geburtshelferinnen und Geburtshelfern;
-- b) Dentalhygienikerinnen und Dentalhygienikern;
-- c) Chiropraktorinnen und Chiropraktoren;
-- d) Rettungssanitäterinnen und Rettungssanitätern;
-- e) Fachpersonen im Gebiet der nicht ärztlichen alternativ- und komplementärmedizinischen Berufe und Tätigkeiten mit einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin (Art. 27a Abs. 2 Bst. e der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 17. Oktober 2001).
+- a) \* Bachelor of Science FH in Hebamme;
+- b) \* diplomierten Dentalhygienikerinnen HF und Dentalhygienikern HF;
+- c) \* diplomierten Chiropraktorinnen und Chiropraktoren;
+- d) \* diplomierten Rettungssanitäterinnen HF und -sanitätern HF;
+- e) \* Fachpersonen im Gebiet der nicht ärztlichen alternativ- und komplementärmedizinischen Berufe und Tätigkeiten mit einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin (Art. 52 Abs. 2 Bst. e der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 21. September 2018).
 
 <sup>3</sup> Die Bewilligung zur Berufsausübung nach § 30 GesG oder die Betriebsbewilligung nach § 36 GesG beinhaltet die Bewilligung zur Anwendung von verschreibungspflichtigen Arzneimitteln durch die in Abs. 2 genannten Fachpersonen. \*
 
@@ -155,9 +155,9 @@ beschliesst:
 
 ###### § 13 Nicht verschreibungspflichtige Arzneimittel
 
-<sup>1</sup> Zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln sind Fachpersonen gemäss Art. 25 Abs. 1 HMG und 25a VAM im Rahmen ihrer Abgabekompetenz berechtigt. Das Selbstdispensationsverbot ist zu beachten.
+<sup>1</sup> Zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln sind Fachpersonen gemäss Art. 25 Abs. 1 HMG und Art. 49 VAM im Rahmen ihrer Abgabekompetenz berechtigt. Das Selbstdispensationsverbot ist zu beachten. \*
 
-<sup>2</sup> Drogisten und Drogistinnen ist die Abgabe von Arzneimitteln der Abgabekategorie C nicht gestattet.
+<sup>2</sup> … \*
 
 ###### § 14 Selbstdispensationsverbot
 
@@ -177,9 +177,9 @@ beschliesst:
 
 <sup>2</sup> Fachpersonen und Betriebe lagern keine Arzneimittel, zu deren Abgabe oder Anwendung sie nicht berechtigt sind; ausgenommen ist die Rücknahme zur fachgeregten Entsorgung.
 
-<sup>3</sup> Arzneimittel der Abgabekategorien A bis C dürfen nicht frei zugänglich sein und sind getrennt von anderen Waren aufzubewahren.
+<sup>3</sup> Arzneimittel der Abgabekategorien A bis D dürfen nicht frei zugänglich sein. \*
 
-<sup>4</sup> Arzneimittel der Abgabekategorie D dürfen in Selbstbedienung abgegeben werden, wenn die fachliche Beratung gewährleistet ist.
+<sup>4</sup> … \*
 
 # VII. Blut und Blutprodukte
 
@@ -199,9 +199,9 @@ beschliesst:
 
 <sup>1</sup> Der Versandhandel mit Arzneimitteln ist grundsätzlich untersagt (Art. 27 Abs. 1 HMG).
 
-<sup>2</sup> Die Bewilligungserteilung erfolgt nach den Voraussetzungen des Art. 27 Abs. 2 HMG und Art. 29 VAM.
+<sup>2</sup> Die Bewilligungserteilung erfolgt nach den Voraussetzungen von Art. 27 Abs. 2 HMG und Art. 55 VAM. \*
 
-<sup>3</sup> Das Gesuch für eine Bewilligung für den Versandhandel ist bei der zuständigen Behörde einzureichen. Diese informiert das Schweizerische Heilmittelinstitut (Swissmedic) über das eingegangene Gesuch (Art. 30 VAM).
+<sup>3</sup> Das Gesuch für eine Bewilligung für den Versandhandel ist bei der zuständigen Behörde einzureichen. \*
 
 <sup>4</sup> Die Bewilligungserteilung für den Versandhandel mit Tierarzneimitteln beachtet zusätzlich die Anforderungen für die Verschreibung, Abgabe und Anwendung gemäss Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.
 
@@ -223,7 +223,7 @@ beschliesst:
 
 <sup>1</sup> Die Räumlichkeiten, Einrichtungen und Ausrüstung gewährleisten zusätzlich die separate und sichere Lagerung von Chemikalien und Heilmitteln.
 
-<sup>2</sup> Die Hygienevorschriften der Art. 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI (HyV) vom 23. November 2005 gelten sinngemäss.
+<sup>2</sup> Die Hygienevorschriften der Art. 6, 9, 10, 14 und 20 der Verordnung des EDI über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) vom 16. Dezember 2016 gelten sinngemäss. \*
 
 <sup>3</sup> Die Anordnung der Räumlichkeiten und Einrichtungen gewährleistet die Aufsicht durch die fachliche Leitung oder eine Fachperson, welche dieselben Voraussetzungen wie die fachliche Leitung erfüllt.
 
@@ -312,15 +312,45 @@ KB 10.12.2011
 | 24.04.2018 | 01.05.2018 | § 21 Abs. 1 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 26 Abs. 1 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 27 Abs. 1, lit. a) | geändert | KB 28.04.2018 |
+| 18.02.2020 | 27.02.2020 | § 5 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 11 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 11 Abs. 2 | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 12 Abs. 2, lit. a) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 12 Abs. 2, lit. b) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 12 Abs. 2, lit. c) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 12 Abs. 2, lit. d) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 12 Abs. 2, lit. e) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 13 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 13 Abs. 2 | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 15 Abs. 3 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 15 Abs. 4 | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 17 Abs. 2 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 17 Abs. 3 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 27.02.2020 | § 19 Abs. 2 | geändert | KB 22.02.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| § 5 Abs. 1 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 11 Abs. 1 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 11 Abs. 2 | 18.02.2020 | 27.02.2020 | aufgehoben | KB 22.02.2020 |
 | § 12 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 12 Abs. 2, lit. a) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 12 Abs. 2, lit. b) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 12 Abs. 2, lit. c) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 12 Abs. 2, lit. d) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 12 Abs. 2, lit. e) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
 | § 12 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 12a | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
+| § 13 Abs. 1 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 13 Abs. 2 | 18.02.2020 | 27.02.2020 | aufgehoben | KB 22.02.2020 |
+| § 15 Abs. 3 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 15 Abs. 4 | 18.02.2020 | 27.02.2020 | aufgehoben | KB 22.02.2020 |
+| § 17 Abs. 2 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 17 Abs. 3 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
+| § 19 Abs. 2 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
 | § 21 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 26 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 27 Abs. 1, lit. a) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
