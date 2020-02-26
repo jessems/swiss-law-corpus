@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2019-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191115-de-pdf-a.pdf"
+version: "2020-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20200227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20200227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 15. November 2019)
+vom 8. Juni 2012 (Stand am 27. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -97,15 +97,13 @@ oder zur Verwendung in Syrien sind verboten.
 Anhang 1, die zur internen Repression benützt werden können, nach Syrien oder zur
 Verwendung in Syrien sind verboten.
 2bis Der Kauf, die Beschaffung, die Einfuhr und Durchfuhr von Rüstungsgütern aller
+
 Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
 paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, aus oder mit
 Ursprung in Syrien sind verboten.2
-3 Die
-
-Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten und technischer Beratung, die Gewährung von
+3 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten und technischer Beratung, die Gewährung von
 Finanzmitteln sowie die Bereitstellung und Vermittlung von Versicherungen und
 Rückversicherungen im Zusammenhang mit dem Kauf, dem Verkauf, der Beschaffung, der Lieferung, der Ein-, Aus- und Durchfuhr, der Herstellung oder der Verwendung von Gütern nach den Absätzen 1–2bis sind verboten.3
-
 4 Das
 
 Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
@@ -145,11 +143,10 @@ Nationen, der Europäischen Union oder des Bundes, durch Medienvertreterinnen
 und -vertreter sowie durch humanitäres Personal ist von den Verboten nach den
 Absätzen 1, 2 und 3 ausgenommen.4
 
-6 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
-
-men von den Verboten nach den Absätzen 1–3 bewilligen, sofern die betreffende
+6 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen, sofern die betreffende
 Tätigkeit die Vernichtung chemischer Waffen oder die Zerstörung von Anlagen zur
 Herstellung chemischer Waffen bezweckt.5
+
 Art. 2a6
 
 Bewilligungspflicht betreffend bestimmte Güter
@@ -168,7 +165,6 @@ von Finanzmitteln sowie die Bereitstellung und Vermittlung von Versicherungen un
 Lieferung, der Ausfuhr, der Durchfuhr, der Herstellung oder der Verwendung von Gütern nach Anhang 1a.
 
 2 Keine Bewilligung nach Absatz 1 ist erforderlich für Tätigkeiten betreffend Güter,
-
 die zum Verkauf im Einzelhandel verpackt und für den persönlichen Gebrauch
 bestimmt sind oder die zum einzelnen Gebrauch verpackt sind; für Isopropanol ist in
 jedem Fall eine Bewilligung erforderlich.
@@ -236,14 +232,13 @@ in Syrien durch öffentliche Stellen sowie Unternehmen und Organisationen, die d
 Förderung oder Raffination von Erdöl beteiligt sind, Darlehen oder Kredite zu
 gewähren. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 5 Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die an
-
 der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, zu erwerben
 oder auszuweiten und mit ihnen Jointventures zu gründen. Ausgenommen sind
 Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 6 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA zur
-
 Erfüllung humanitärer Zwecke Ausnahmen von den Verboten nach den Absätzen 1,
 2, 4 und 5 bewilligen.8
+
 Art. 4
 
 Verbote betreffend Ausrüstung und Technologie zur Erschliessung
@@ -251,7 +246,6 @@ und Förderung von Erdöl und Erdgas, zur Raffination von Erdöl und
 zur Verflüssigung von Erdgas
 
 1 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung und
-
 Technologie nach Anhang 3 an syrische Personen oder Organisationen oder zur
 Verwendung in Syrien sind verboten.
 
@@ -270,6 +264,7 @@ Massnahmen gegenüber Syrien. V
 946.231.172.7
 
 2 Es ist verboten, im Zusammenhang mit Tätigkeiten nach Absatz 1 technische Hilfe
+
 oder Vermittlungsdienste zu erbringen oder Finanzmittel bereitzustellen.
 3 Zur Erfüllung bestehender Verträge oder humanitärer Zwecke kann das SECO
 
@@ -312,7 +307,6 @@ technische Unterstützung und Finanzmittel für den Bau neuer Kraftwerke bereitz
 
 Bau neuer Kraftwerke zur Stromerzeugung beteiligt sind, zu erwerben oder auszuweiten und mit ihnen Jointventures zu gründen.
 3 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung und
-
 Technologie nach Anhang 4 zur Verwendung für den Bau von neuen Kraftwerken
 zur Stromerzeugung nach Syrien sind verboten.
 4 Die Erbringung von technischer und finanzieller Hilfe sowie die Bereitstellung von
@@ -335,9 +329,8 @@ Aussenhandel
 
 Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach
 Anhang 4 ist verboten.11
-5 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
+5 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen bewilligen:
 
-men bewilligen:
 a.
 
 von den Verboten nach den Absätzen 2–4 zur Erfüllung bestehender Verträge;
@@ -366,11 +359,10 @@ Verwendung von Gütern nach Absatz 1 sind verboten.
 
 deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum Abhören
 des Telefonverkehrs oder des Internets zu erbringen.
-4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
-
-men von den Verboten nach den Absätzen 1 und 2 bewilligen, sofern die betroffenen
+4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen, sofern die betroffenen
 Güter und Dienstleistungen nicht zur Überwachung und zum Abhören des Internets
 und des Telefonverkehrs benützt werden.
+
 Art. 7
 
 Verbote betreffend Banknoten und Münzen
@@ -473,9 +465,7 @@ Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 trolle der natürlichen Personen, Unternehmen oder Organisationen nach Anhang 7
 befinden, sind gesperrt.
-2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
-
-nehmen und Organisationen Gelder zu überweisen oder diesen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen. Das
+2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder diesen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen. Das
 Verbot gilt nicht für den Kauf und den Transport von Erdölprodukten für Zwecke
 nach Artikel 3 Absatz 3 Buchstabe b.15
 2bis Das SECO kann Ausnahmen von dem Verbot nach Absatz 2 bewilligen für
@@ -561,9 +551,9 @@ die Erfüllung von Handelsverträgen, sofern die Zahlung nicht zu einer nach
 dieser Verordnung verbotenen Aktivität beiträgt.
 
 5 Das SECO bewilligt Ausnahmen nach den Absätzen 3 und 4 nach Rücksprache mit
-
 den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements
 (EFD).
+
 Art. 11
 
 Verbote betreffend die Europäische Investitionsbank
@@ -801,11 +791,9 @@ Kontrolle und Vollzug
 
 9, 10–14 und 16.
 2 Das Bundesamt für Zivilluftfahrt überwacht den Vollzug der Massnahmen nach
-
 Artikel 15.
 3 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 17.
 4 Das Bundesamt für Kultur überwacht den Vollzug der Zwangsmassnahmen nach
-
 Artikel 9a.
 5 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 6 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
@@ -1602,14 +1590,15 @@ seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersu
 2. «Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von
 Daten aus Bohrung und Förderung zum Zwecke der Bewertung der physischen
 Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
-3. «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und
--verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
 
 27
 
 946.231.172.7
 
 Aussenhandel
+
+3. «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und
+-verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
 
 1. E. Technologie
 1. Für die «Entwicklung», «Herstellung» und «Verwendung» der von den Nummern 1.A.01 bis 1.A.11 erfassten Ausrüstung «unverzichtbare» «Technologie».
@@ -1648,8 +1637,6 @@ konstruierte Bestandteile hierfür.
 besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
 9. Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin,
 Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
-10. Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile
-hierfür.
 
 28
 
@@ -1657,6 +1644,8 @@ Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
+10. Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile
+hierfür.
 11. Raffinerien zur C5-C6-Isomerisierung und Raffinerien zur Alkylierung von
 leichten Olefinen zwecks Verbesserung des Oktanindex von Kohlenwasserstoffschnitten.
 12. Pumpen, besonders konstruiert zur Beförderung von Rohöl und Kraftstoffen mit
@@ -1695,14 +1684,14 @@ besonders konstruiert zur Beförderung von Kohlenwasserstoffen und Injektionsfl�
 18. Flexible Hochdruck-Rohrleitungen für Über- und Unterwasseranwendungen.
 19. Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders konstruierte Bestandteile hierfür.
 
-2. B. Prüf- und Inspektionsgeräte
-1. Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
 29
 
 946.231.172.7
 
 Aussenhandel
 
+2. B. Prüf- und Inspektionsgeräte
+1. Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
 2. Schnittstellen-Kontrollsysteme, besonders konstruiert zur Kontrolle und Optimierung der Entsalzung.
 
 2. C. Materialien
@@ -1741,16 +1730,17 @@ Dazu zählen Ethyl-Tert-Butylether (ETBE) (CAS 637-92-3) und Methyl-Tert-Butylet
 
 2. E. Technologie
 1. «Technologie» zur Aufbereitung und Reinigung von Roh-Erdgas (Dehydratisierung, Gasaufbereitung, Beseitigung von Verunreinigungen).
-2. «Technologie» zur Verflüssigung von Erdgas, einschliesslich der zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdgasverflüssigungsanlagen unverzichtbaren «Technologie».
-3. «Technologie» zur Verschiffung von verflüssigtem Erdgas.
-4. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
-zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
+
 30
 
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
+2. «Technologie» zur Verflüssigung von Erdgas, einschliesslich der zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdgasverflüssigungsanlagen unverzichtbaren «Technologie».
+3. «Technologie» zur Verschiffung von verflüssigtem Erdgas.
+4. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
+zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
 5. «Technologie» zur Lagerung von Rohöl und Kraftstoffen.
 6. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
 Raffinerien «unverzichtbar» ist, wie etwa:
@@ -1976,9 +1966,9 @@ Finanzsanktionen richten
 Der Anhang wird weder in der AS noch in der SR veröffentlicht (AS 2013 255 583 1369
 3675, 2014 1891 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433
 3811 4147 4493, 2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201
-2561 3087). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003
-Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen >
-Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2561 3087, 2020 571). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg
+36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft &
+Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen gegenüber Syrien. V
 
