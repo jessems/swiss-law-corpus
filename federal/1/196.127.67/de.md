@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2019-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190925-de-pdf-a.pdf"
+version: "2020-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20200228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20200228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit der Ukraine
 196.127.67
 
 (Ukraine-Verordnung)
-vom 25. Mai 2016 (Stand am 25. September 2019)
+vom 25. Mai 2016 (Stand am 28. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151 über
@@ -73,10 +73,12 @@ Inkrafttreten und Geltungsdauer
 2 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2018 verlängert.2
 3 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2019 verlängert.3
 4 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2020 verlängert.4
+5 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2021 verlängert.5
 
 2
 3
 4
+5
 
 2
 
@@ -86,11 +88,13 @@ Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit 28. Febr. 2018
 (AS 2018 563).
 Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 28. Febr. 2019
 (AS 2019 13).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 28. Febr. 2020
+(AS 2020 3).
 
 Ukraine-Verordnung
 
 196.127.67
-Anhang5
+Anhang6
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
@@ -120,7 +124,7 @@ Werchowna Rada (ukrainisches Parlament)
 Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959, ehemaliger stellvertretender Innenminister
 Dmytro Volodymyrovych TABACHNYK, geboren am 28. November 1963, ehemaliger Minister für Bildung und Wissenschaft
 
-5
+6
 
 Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929), der Berichtigung vom 22. Nov. 2016 (AS 2016 4141), Ziff. I der V des EDA vom 21. Dez. 2016
 (AS 2017 603), vom 16. Jan. 2018 (AS 2018 565), vom 12. Febr. 2019 (AS 2019 623)
