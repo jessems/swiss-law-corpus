@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2019-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190925-it-pdf-a.pdf"
+version: "2020-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20200228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20200228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Ucraina
 (O-Ucraina)
-del 25 maggio 2016 (Stato 25 settembre 2019)
+del 25 maggio 2016 (Stato 28 febbraio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -51,6 +51,10 @@ un procedimento e di una promozione dell’accusa in relazione a inchieste penal
 sulle persone politicamente esposte all’estero o sulle persone a loro vicine citate
 nell’allegato.
 
+3 Il Dipartimento federale delle finanze informa spontaneamente il DFAE dell’aper-
+
+tura di un procedimento, del suo abbandono, dell’ordine di sanzioni e della trasmissione degli atti secondo gli articoli 25–29 LVP.
+
 RU 2016 1827
 1
 RS 196.1
@@ -58,13 +62,9 @@ RS 196.1
 1
 
 196.127.67
+Art. 4
 
 Averi di provenienza illecita
-
-3 Il Dipartimento federale delle finanze informa spontaneamente il DFAE dell’aper-
-
-tura di un procedimento, del suo abbandono, dell’ordine di sanzioni e della trasmissione degli atti secondo gli articoli 25–29 LVP.
-Art. 4
 
 Entrata in vigore e validità
 
@@ -74,21 +74,24 @@ Entrata in vigore e validità
 2 La validità della presente ordinanza è prorogata fino al 27 febbraio 2018.2
 3 La validità della presente ordinanza è prorogata fino al 27 febbraio 2019.3
 4 La validità della presente ordinanza è prorogata fino al 27 febbraio 2020.4
+5 La validità della presente ordinanza è prorogata fino al 27 febbraio 2021.5
 
 2
 3
 4
+5
 
 2
 
 Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 28 feb. 2017 (RU 2016 4823).
 Introdotto dal n. I dell’O del 20 dic. 2017, in vigore dal 28 feb. 2018 (RU 2018 563).
 Introdotto dal n. I dell’O del 19 dic. 2018, in vigore dal 28 feb. 2019 (RU 2019 13).
+Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 28 feb. 2020 (RU 2020 3).
 
 O-Ucraina
 
 196.127.67
-Allegato5
+Allegato6
 (art. 1)
 
 Persone politicamente esposte all’estero e persone loro vicine i
@@ -119,7 +122,7 @@ dell’interno
 Dmytro Volodymyrovych TABACHNYK, nato il 28 novembre 1963, ex ministro
 dell’istruzione e della scienza
 
-5
+6
 
 Aggiornato dai n. I delle O del DFAE del 27 lug. 2016 (RU 2016 2929), del 21 dic. 2016
 (RU 2017 603), del 16 gen. 2018 (RU 2018 565), del 12 feb. 2019 (RU 2019 623) e del
