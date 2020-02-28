@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "753.11"
 title: "Verordnung über die Gebühren im Schiffsverkehr"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/753.11/versions/810/show_as_json"
+version: "2020-02-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.11/versions/2076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20514"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren im Schiffsverkehr
 
-Vom 13. Dezember 2005 (Stand 1. Januar 2006)
+Vom 13. Dezember 2005 (Stand 29. Februar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -37,7 +37,7 @@ beschliesst:
 - 2. Änderung im Schiffsausweis: Fr. 25.–
 - 3. Duplikat: Fr. 40.–
 - 4. Versicherungswechsel: Fr. 35.–
-- 5. Schiffsausweis für Bootbaugewerbe und gewerbsmässigen Handel mit Schiffen und Schiffsmotoren, jährlich: Fr. 300.–
+- 5. \* …
 - 6. Eintrag «Halterwechsel verboten»: Fr. 40.–
 - 7. In Schiffsführer- und Schiffsausweisen sind gebührenfrei
   -  die Einträge von Adressänderungen
@@ -97,7 +97,7 @@ beschliesst:
 
 <sup>1</sup> Verfahrenskosten nach Aufwand: Fr. 150.– bis Fr. 700.–
 
-<sup>2</sup> Polizeiauftrag zum Einzug des Schiffsführerausweises: Fr. 150.–
+<sup>2</sup> … \*
 
 ###### § 6
 
@@ -110,12 +110,16 @@ GS 28, 579
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 13.12.2005 | 01.01.2006 | Erlass | Erstfassung | GS 28, 579 |
+| 18.02.2020 | 29.02.2020 | § 1 Abs. 2, 5. | aufgehoben | GS 2020/009 |
+| 18.02.2020 | 29.02.2020 | § 5 Abs. 2 | aufgehoben | GS 2020/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2005 | 01.01.2006 | Erstfassung | GS 28, 579 |
+| § 1 Abs. 2, 5. | 18.02.2020 | 29.02.2020 | aufgehoben | GS 2020/009 |
+| § 5 Abs. 2 | 18.02.2020 | 29.02.2020 | aufgehoben | GS 2020/009 |
 
 [^1]: BGS 753.1
 [^2]: GS 24, 31
