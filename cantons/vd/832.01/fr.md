@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/14142998-9568-48bc-a259-c044f93fd31d/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c36de555-01cf-40f4-9d30-23efb931b3f7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "portal-html"
 ---
@@ -42,6 +42,10 @@ décrète
 <sup>1</sup> Le département en charge de la santé et de l'action sociale (ci-après : le département) est l'autorité compétente pour exécuter la loi.
 
 <sup>2</sup> Il exerce ses missions par l'intermédiaire du service en charge des assurances sociales auquel est rattaché administrativement l'Office vaudois de l'assurance-maladie (OVAM).
+
+<sup>2bis</sup> Le département, par sa Direction en charge des assurances sociales peut confier l'octroi des prestations au sens de la présente loi à la Caisse cantonale de compensation AVS (ci-après : la Caisse).
+
+<sup>2ter</sup> Le département, par sa Direction en charge des assurances sociales, service en charge des assurances sociales, peut aussi conclure des conventions avec d'autres instances reconnues pour leur confier l'exécution de certaines tâches prévues par la loi.
 
 <sup>3</sup> Le règlement précise les modalités et fixe l'organisation.
 
@@ -88,7 +92,7 @@ décrète
 
 ###### Art. 6b Echange de données[^12]
 
-<sup>1</sup> L'OVAM met en place un dispositif d'échange de données avec les assureurs en matière de subsides aux primes de l'assurance obligatoire des soins et du non-paiement des primes et des participations aux coûts, conformément aux articles 64a, alinéa 8 et 65, alinéa 2 LAMal .
+<sup>1</sup> L'OVAM met en place un dispositif d'échange de données avec les assureurs en matière de subsides aux primes de l'assurance obligatoire des soins et du non-paiement des primes et des participations aux coûts, conformément aux articles 64a, alinéa 8 et 65, alinéa 2 LAMal[^1] .
 
 ###### Art. 7 Dissolution d'un assureur
 
