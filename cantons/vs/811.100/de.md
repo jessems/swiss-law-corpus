@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2018-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2459/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ausübung und Beaufsichtigung der Gesundheitsberufe
 
-vom 18.03.2009 (Stand 01.10.2018)
+vom 18.03.2009 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -237,7 +237,7 @@ verordnet:
 
 <sup>3</sup> Die diplomierten Optiker, die Optometristen sind einzig berechtigt, die Brillengläser, die für eine Sehkorrektur bestimmt sind und die von einem Augenarzt, einem diplomierten Optiker oder einem Optometrist verschrieben wurden, zu formen und abzugeben.
 
-<sup>4</sup> Jedes Optikergeschäft muss der Verantwortung eines diplomierten Optikers, eines Optometrists oder eines Optikers unterstellt sein, der über eine Bewilligung des Departements verfügt. Der Name des Verantwortlichen ist leserlich auf der Türe oder im Schaufenster des Geschäfts aufzuführen.
+<sup>4</sup> Jedes Optikergeschäft muss der Verantwortung eines diplomierten Optikers, eines Optometrists oder eines Optikers unterstellt sein, der über eine Bewilligung des Departements verfügt. Der Name des Verantwortlichen ist leserlich auf der Türe oder im Schaufenster des Geschäfts aufzuführen. Für mindestens 80 Prozent der Öffnungszeiten des Geschäfts muss ein Bereitschaftsdienst durch eine oder mehrere qualifizierte Personen gewährleistet sein. Eine qualifizierte Person ist ein diplomierter Optiker, Optometrist oder Optiker. \*
 
 ###### Art. 26a \* Osteopathen
 
@@ -446,6 +446,7 @@ CSW BO/Abl. 18/2009
 | 25.10.2017 | 01.01.2018 | Art. 49 Abs. 3 | eingefügt | BO/Abl. 44/2017 |
 | 25.10.2017 | 01.01.2018 | Art. 49 Abs. 4 | eingefügt | BO/Abl. 44/2017 |
 | 08.08.2018 | 01.10.2018 | Art. 16a | eingefügt | BO/Abl. 33/2018 |
+| 20.11.2019 | 01.03.2020 | Art. 26 Abs. 4 | geändert | RO/AGS 2019-104 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -460,6 +461,7 @@ CSW BO/Abl. 18/2009
 | Art. 21 Abs. 2 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 24 Abs. 1 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 26 | 18.12.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 52/2013 |
+| Art. 26 Abs. 4 | 20.11.2019 | 01.03.2020 | geändert | RO/AGS 2019-104 |
 | Art. 26a | 16.12.2010 | 01.01.2011 | eingefügt | BO/Abl. 2/2011 |
 | Art. 27 Abs. 1 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 27 Abs. 2 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
