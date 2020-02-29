@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.32.1"
 title: "Gesetz über das Trinkwasser"
 lang: "fr"
-version: "2014-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.32.1/versions/5515/show_as_json"
+version: "2020-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.32.1/versions/7604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4340"
 format: "lexwork"
 ---
@@ -15,21 +15,23 @@ Loi sur l'eau potable
 
 (LEP)
 
-du 06.10.2011 (version entrée en vigueur le 01.05.2014)
+du 06.10.2011 (version entrée en vigueur le 01.03.2020)
 
 Le Grand Conseil du canton de Fribourg
 
 Vu les articles 58, 75 et 77 de la Constitution du canton de Fribourg du 16 mai 2004;
 
-Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (LDAl) et ses ordonnances d'exécution;
+Vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (LDAl) et ses ordonnances d'exécution;
 
-Vu la loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (LAP);
+Vu la loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (LAP);
 
 Vu l'ordonnance fédérale du 20 novembre 1991 sur la garantie de l'approvisionnement en eau potable en temps de crise (OAEC);
 
+Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et son ordonnance d'exécution du 28 octobre 1998 (OEaux);
+
 Vu la loi du 18 décembre 2009 sur les eaux (LCEaux);
 
-Vu la loi du 13 juin 2007 sur la sécurité alimentaire;
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire (LSAl);
 
 Vu le message du Conseil d'Etat du 5 juillet 2011;
 
@@ -65,7 +67,7 @@ Décrète:
 - b) aux ouvrages de captage ou de traitement, de transport, de stockage et de distribution d'eau potable (ci-après: infrastructures d'eau potable);
 - c) aux appareils, installations et procédés de traitement ou de conditionnement de l'eau potable à l'intérieur de bâtiments (ci-après: installations techniques).
 
-<sup>2</sup> La législation spéciale, en particulier en matière de protection des eaux et d'aménagement des cours d'eau, sur l'aménagement du territoire et les constructions ainsi que sur la police du feu et la protection contre les éléments naturels, est réservée.
+<sup>2</sup> La législation spéciale, en particulier en matière de protection des eaux et d'aménagement des cours d'eau, sur l'aménagement du territoire et les constructions ainsi que sur l'assurance immobilière, la prévention et les secours en matière de feu et d'éléments naturels est réservée.
 
 ###### Art. 3 Répartition des tâches
 
@@ -123,7 +125,7 @@ Décrète:
 - d) les ressources locales en eau potable susceptibles d'être mises en valeur;
 - e) les mesures nécessaires en temps de crise.
 
-<sup>4</sup> La procédure d'approbation des plans directeurs communaux est applicable par analogie au PIEP. Celui-ci est approuvé par la Direction chargée du contrôle des denrées alimentaires[^1].
+<sup>4</sup> La procédure d'approbation des plans directeurs communaux est applicable par analogie au PIEP. Celui-ci est approuvé par la Direction chargée de la gestion des eaux[^1].
 
 <sup>5</sup> Lors de son exécution, le PIEP peut faire l'objet de modifications secondaires, sans nouvelle procédure d'approbation.
 
@@ -141,23 +143,33 @@ Décrète:
 - d) il prend toute mesure utile pour assurer la collaboration intercantonale;
 - e) il fixe le tarif des émoluments.
 
-###### Art. 10 Direction chargée du contrôle des denrées alimentaires
+###### Art. 10 Directions compétentes
 
-<sup>1</sup> La Direction chargée du contrôle des denrées alimentaires[^2] (ci-après: la Direction) accomplit toutes les tâches découlant de la présente loi et de la législation fédérale qui ne sont pas expressément confiées à un autre organe d'exécution.
+<sup>1</sup> La Direction chargée de la gestion des eaux[^2] (ci-après: la Direction) est la direction principalement responsable de la mise en œuvre de la législation fédérale et cantonale sur l'eau potable; elle accomplit toutes les tâches découlant de cette législation qui ne sont pas expressément confiées à une autre autorité.
 
-###### Art. 11 Service chargé du contrôle des denrées alimentaires
+<sup>2</sup> Toutefois, les tâches en rapport avec la qualité de l'eau potable et celles qui découlent de la législation fédérale sur les denrées alimentaires et les objets usuels incombent à la Direction chargée du contrôle des denrées alimentaires[^3].
 
-<sup>1</sup> Le service chargé du contrôle des denrées alimentaires[^3] (ci-après: le Service) assure en particulier la coordination des tâches en lien avec la distribution de l'eau potable. Il accomplit en particulier les tâches suivantes:
+###### Art. 11 Service chargé de la gestion des eaux
+
+<sup>1</sup> Le service chargé de la gestion des eaux[^4] (ci-après: le Service) assure en particulier la coordination des tâches en lien avec la planification de la distribution de l'eau potable. Il accomplit notamment les tâches suivantes:
 
 - a) il élabore le PSIEau et veille à sa mise à jour;
 - b) il donne les préavis requis par la législation sur l'aménagement du territoire et les constructions pour les infrastructures d'eau potable et dans le cadre de l'élaboration des PIEP;
-- c) il veille au respect des exigences fixées par la législation fédérale sur les denrées alimentaires et les objets usuels;
-- d) il planifie les mesures à mettre en œuvre en temps de crise, en collaboration avec le service chargé de la protection de la population[^4]);
-- e) il participe aux travaux de la Commission consultative pour la gestion des eaux.
+- c) il planifie les mesures à mettre en œuvre en temps de crise, en collaboration avec le service chargé de la protection de la population[^5].
+- d) …
+- e) …
+
+###### Art. 11a Service chargé du contrôle des denrées alimentaires
+
+<sup>1</sup> Le service chargé du contrôle des denrées alimentaires[^6] accomplit les tâches suivantes:
+
+- a) il veille au respect des exigences fixées par la législation fédérale sur les denrées alimentaires et les objets usuels;
+- b) il effectue les analyses et les inspections des réseaux d'eau potable;
+- c) il donne les préavis requis par la législation sur l'aménagement du territoire et les constructions pour les infrastructures d'eau potable.
 
 ###### Art. 12 Service chargé de la protection de la population
 
-<sup>1</sup> Le service chargé de la protection de la population[^5] accomplit les tâches suivantes:
+<sup>1</sup> Le service chargé de la protection de la population[^7] accomplit les tâches suivantes:
 
 - a) il participe à l'élaboration du PSIEau;
 - b) il planifie les mesures à mettre en œuvre en temps de crise, en collaboration avec le Service;
@@ -238,38 +250,44 @@ Décrète:
 
 <sup>1</sup> Les communes veillent à ce que la qualité de l'eau potable distribuée sur leur territoire réponde aux exigences de la législation fédérale sur les denrées alimentaires.
 
-<sup>2</sup> Elles procèdent d'office à des contrôles périodiques dans le cadre de l'exécution de leurs obligations d'autocontrôle. A cet effet, elles fournissent régulièrement des échantillons au Service aux fins d'analyse.
+<sup>2</sup> Elles procèdent d'office à des contrôles périodiques dans le cadre de l'exécution de leurs obligations d'autocontrôle. A cet effet, elles fournissent régulièrement des échantillons au service chargé du contrôle des denrées alimentaires[^8] aux fins d'analyse.
 
 ###### Art. 23 Qualité – Résultat des analyses et frais
 
-<sup>1</sup> Le résultat des analyses est communiqué par le Service aux distributeurs concernés.
+<sup>1</sup> Le service chargé du contrôle des denrées alimentaires:
 
-<sup>2</sup> S'il le juge nécessaire, le Service prescrit les mesures à prendre.
+- a) communique aux distributeurs concernés le résultat des analyses;
+- b) prescrit, s'il le juge nécessaire, les mesures à prendre;
+- c) facture ses prestations selon une ordonnance spécifique.
 
-<sup>3</sup> Le Service facture ses prestations selon une ordonnance spécifique.
+<sup>2</sup> …
+
+<sup>3</sup> …
 
 ###### Art. 24 Qualité – Eau souillée
 
-<sup>1</sup> Lorsqu'il est constaté que l'eau destinée à la consommation est souillée ou présente des anomalies, le distributeur informe immédiatement les autorités communales concernées ainsi que le Service et prend toutes les mesures utiles.
+<sup>1</sup> Lorsqu'il est constaté que l'eau destinée à la consommation est souillée ou présente des anomalies, le distributeur informe immédiatement les autorités communales concernées ainsi que le service chargé du contrôle des denrées alimentaires et prend toutes les mesures utiles.
 
 <sup>2</sup> Le distributeur informe en outre immédiatement tous les autres distributeurs éventuellement concernés.
 
 ###### Art. 25 Cas de nécessité
 
-<sup>1</sup> Le Service peut exceptionnellement autoriser la distribution temporaire d'une eau de secours ne répondant pas aux exigences de la législation fédérale sur les denrées alimentaires.
+<sup>1</sup> Le service chargé du contrôle des denrées alimentaires peut exceptionnellement autoriser la distribution temporaire d'une eau de secours ne répondant pas aux exigences de la législation fédérale sur les denrées alimentaires.
 
 <sup>2</sup> Il peut le faire aux conditions suivantes:
 
 - a) en cas de pénurie d'eau potable rendant impossible le recours à l'article 18;
 - b) à la demande des communes concernées.
 
-<sup>3</sup> Le Service fixe les conditions d'utilisation de cette eau.
+<sup>3</sup> Il fixe les conditions d'utilisation de cette eau.
 
 ###### Art. 26 Dossier des eaux potables
 
-<sup>1</sup> Les communes établissent et tiennent à jour, à leurs frais, le dossier des eaux potables. Chaque mise à jour doit être communiquée au Service.
+<sup>1</sup> Les communes établissent et tiennent à jour, à leurs frais, le dossier des eaux potables.
 
-<sup>2</sup> Le dossier contient, en particulier, les documents d'autocontrôle et le cadastre du réseau de distribution. Le règlement d'exécution détermine les modalités de l'établissement de ce dossier.
+<sup>2</sup> Le dossier contient, en particulier, les documents d'autocontrôle et le cadastre du réseau de distribution. Chaque mise à jour doit être communiquée aux services concernés.
+
+<sup>3</sup> Le règlement d'exécution détermine les modalités de l'établissement de ce dossier et de la communication de ses mises à jour aux services concernés.
 
 ### 2.2.3 Financement des coûts d'infrastructures d'eau potable
 
@@ -314,10 +332,10 @@ Décrète:
 
 <sup>1</sup> La taxe de base annuelle sert au financement:
 
-- a) des frais fixes (amortissement des dettes, intérêts) et ensuite du maintien de la valeur des infrastructures d'eau potable;
+- a) des frais fixes relatifs au maintien de la valeur des infrastructures d'eau potable (amortissement, intérêt et financement spécial);
 - b) des infrastructures d'eau potable (équipement de base) à réaliser selon le PIEP.
 
-<sup>2</sup> Pour les infrastructures d'eau potable existantes, la taxe est d'abord calculée en fonction de leur durée de vie et ensuite de leur valeur actuelle de remplacement fondées sur le PIEP.
+<sup>2</sup> Pour les infrastructures d'eau potable existantes, la taxe est calculée en fonction de leur durée de vie et de leur valeur actuelle de remplacement fondées sur le PIEP.
 
 <sup>3</sup> Pour les infrastructures d'eau potable à réaliser, la taxe est calculée sur la base de la planification prévue par le PIEP, de manière à permettre une couverture des coûts de construction.
 
@@ -353,13 +371,13 @@ Décrète:
 
 ###### Art. 38 Opposition
 
-<sup>1</sup> Conformément au droit fédéral, les décisions concernant les mesures prises en vertu des articles 28 à 30 LDAl sont sujettes à opposition auprès de l'autorité de décision, dans les cinq jours dès leur communication (art. 55 al. 1 LDAl).
+<sup>1</sup> Conformément au droit fédéral, les décisions concernant les mesures prises en vertu des articles 34 à 36 LDAl sont sujettes à opposition auprès de l'autorité de décision, dans les dix jours dès leur communication.
 
-<sup>2</sup> L'opposition est écrite; elle est brièvement motivée et contient les conclusions de l'opposant.
+<sup>2</sup> L'opposition est écrite; elle est brièvement motivée et contient les conclusions de l'opposant ou de l'opposante.
 
 ###### Art. 39 Recours
 
-<sup>1</sup> Conformément au droit fédéral, le délai de recours contre les décisions ayant trait à des mesures relevant du contrôle des denrées alimentaires est de dix jours (art. 55 al. 2 LDAl).
+<sup>1</sup> Conformément au droit fédéral, le délai de recours contre les décisions ayant trait à des mesures relevant du contrôle des denrées alimentaires est de trente jours.
 
 <sup>2</sup> Pour le surplus, le code de procédure et de juridiction administrative est applicable.
 
@@ -391,7 +409,7 @@ Décrète:
 
 <sup>1</sup> Les communes disposent d'un délai de quatre ans dès l'entrée en vigueur de la présente loi pour élaborer un projet de PIEP et le communiquer au Service.
 
-<sup>2</sup> Sur la base des projets de PIEP, l'Etat établit le PSIEau dans le délai de six ans dès l'entrée en vigueur de la présente loi.
+<sup>2</sup> Sur la base des projets de PIEP, l'Etat établit le PSIEau dans le délai de huit ans dès l'entrée en vigueur de la présente loi.
 
 <sup>3</sup> Les communes disposent d'un délai de deux ans dès l'approbation du PSIEau pour adopter un PIEP conforme à la planification cantonale.
 
@@ -425,7 +443,7 @@ Décrète:
 
 <sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
-<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^6]
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^9]
 
 2011_102
 
@@ -439,21 +457,88 @@ Décrète:
 | 18.12.2012 | Section 2.2.2 | modifié | 01.01.2013 | 2012_130 |
 | 18.12.2012 | Art. 21 | modifié | 01.01.2013 | 2012_130 |
 | 08.04.2014 | Art. 23 | modifié | 01.05.2014 | 2014_038 |
+| 04.02.2020 | Préambule | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 2 al. 2 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 8 al. 4 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 10 | titre modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 10 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 10 al. 2 | introduit | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 | titre modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 al. 1, c) | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 al. 1, d) | abrogé | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 al. 1, e) | abrogé | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11a | introduit | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 12 al. 1, b) | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 22 al. 2 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 al. 1, a) | introduit | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 al. 1, b) | introduit | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 al. 1, c) | introduit | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 al. 2 | abrogé | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 al. 3 | abrogé | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 24 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 25 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 25 al. 3 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 26 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 26 al. 2 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 26 al. 3 | introduit | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 32 al. 1, a) | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 32 al. 2 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 38 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 38 al. 2 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 39 al. 1 | modifié | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 44 al. 2 | modifié | 01.03.2020 | 2020_015 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.10.2011 | 01.07.2012 | 2011_102 |
+| Préambule | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 2 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 2 al. 2 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 8 al. 4 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 10 | titre modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 10 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 10 al. 2 | introduit | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 | titre modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 al. 1, c) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 al. 1, d) | abrogé | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 al. 1, e) | abrogé | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11a | introduit | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 12 al. 1, b) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Section 2.2.2 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
 | Art. 21 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 22 al. 2 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 23 | modifié | 08.04.2014 | 01.05.2014 | 2014_038 |
+| Art. 23 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 al. 1, a) | introduit | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 al. 1, b) | introduit | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 al. 1, c) | introduit | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 al. 2 | abrogé | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 al. 3 | abrogé | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 24 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 25 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 25 al. 3 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 26 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 26 al. 2 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 26 al. 3 | introduit | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 32 al. 1, a) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 32 al. 2 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 35 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 38 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 38 al. 2 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 39 al. 1 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 44 al. 2 | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 
-[^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^3]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
-[^4]: Actuellement: Service de la protection de la population et des affaires militaires.
+[^1]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
+[^2]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
+[^3]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^4]: Actuellement: Service de l'environnement.
 [^5]: Actuellement: Service de la protection de la population et des affaires militaires.
-[^6]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2012 (ACE 29.11.2011).
+[^6]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
+[^7]: Actuellement: Service de la protection de la population et des affaires militaires.
+[^8]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
+[^9]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2012 (ACE 29.11.2011).

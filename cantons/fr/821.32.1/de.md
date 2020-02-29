@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.32.1"
 title: "Gesetz über das Trinkwasser"
 lang: "de"
-version: "2014-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.32.1/versions/5515/show_as_json"
+version: "2020-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.32.1/versions/7604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4340"
 format: "lexwork"
 ---
@@ -15,21 +15,23 @@ Gesetz über das Trinkwasser
 
 (TWG)
 
-vom 06.10.2011 (Fassung in Kraft getreten am 01.05.2014)
+vom 06.10.2011 (Fassung in Kraft getreten am 01.03.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
 gestützt auf die Artikel 58, 75 und 77 der Verfassung des Kantons Freiburg vom 16. Mai 2004;
 
-gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG) und seine Ausführungsverordnungen;
+gestützt auf das Bundesgesetz vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (LMG) und die dazugehörigen Ausführungsverordnungen;
 
-gestützt auf das Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (LVG);
+gestützt auf das Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (LVG);
 
 gestützt auf die Bundesverordnung vom 20. November 1991 über die Sicherstellung der Trinkwasserversorgung in Notlagen (VTN);
 
+gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (GSchG) und die Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV);
+
 gestützt auf das Gewässergesetz vom 18. Dezember 2009 (GewG);
 
-gestützt auf das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit;
+gestützt auf das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit (LMSG);
 
 nach Einsicht in die Botschaft des Staatsrats vom 5. Juli 2011;
 
@@ -65,13 +67,13 @@ beschliesst:
 - b) Anlagen zur Fassung oder Aufbereitung, zum Transport, zur Speicherung und zur Verteilung des Trinkwassers (Trinkwasserinfrastrukturen);
 - c) Apparate, Einrichtungen und Verfahren zur Behandlung oder Aufbereitung von Trinkwasser im Innern von Häusern (technische Installationen).
 
-<sup>2</sup> Die Spezialgesetzgebung, insbesondere im Bereich des Gewässerschutzes und des Wasserbaus, der Raumplanung und des Baus sowie der Feuerpolizei und des Schutzes gegen Elementarschäden, bleibt vorbehalten.
+<sup>2</sup> Die Spezialgesetzgebung, insbesondere im Bereich des Gewässerschutzes und des Wasserbaus, der Raumplanung und des Baus sowie der Gebäudeversicherung, der Prävention und der Hilfeleistungen bei Brand und Elementarschäden, bleibt vorbehalten.
 
 ###### Art. 3 Aufgabenteilung
 
 <sup>1</sup> Für die Aufgaben im Zusammenhang mit dem Trinkwasser sind die Gemeinden zuständig.
 
-<sup>2</sup> Der Staat nimmt Aufsichts-, Kontroll-, Koordinations- und Sensibilisierungsaufgaben war.
+<sup>2</sup> Der Staat nimmt Aufsichts-, Kontroll-, Koordinations- und Sensibilisierungsaufgaben wahr.
 
 ## 1.2 Wasserversorgung und Eigentum an den Trinkwasserinfrastrukturen
 
@@ -123,7 +125,7 @@ beschliesst:
 - d) die lokalen Trinkwasserressourcen, die sich zur Nutzung eignen;
 - e) die notwendigen Massnahmen in Notlagen.
 
-<sup>4</sup> Das Genehmigungsverfahren für die Gemeinderichtpläne ist sinngemäss auf den PTWI anwendbar. Dieser wird von der für die Lebensmittelkontrolle zuständigen Direktion[^1] genehmigt.
+<sup>4</sup> Das Genehmigungsverfahren für die Gemeinderichtpläne ist sinngemäss auf den PTWI anwendbar. Dieser wird von der für die Gewässerbewirtschaftung zuständigen Direktion[^1] genehmigt.
 
 <sup>5</sup> Während der Umsetzung können am PTWI sekundäre Änderungen vorgenommen werden, ohne dass ein neues Genehmigungsverfahren nötig ist.
 
@@ -141,26 +143,36 @@ beschliesst:
 - d) Er ergreift alle zur Gewährleistung der interkantonalen Zusammenarbeit notwendigen Massnahmen.
 - e) Er legt den Gebührentarif fest.
 
-###### Art. 10 Für die Lebensmittelkontrolle zuständige Direktion
+###### Art. 10 Zuständige Direktionen
 
-<sup>1</sup> Die für die Lebensmittelkontrolle zuständige Direktion[^2] (die Direktion) erfüllt alle Aufgaben, die sich aus diesem Gesetz oder aus der Bundesgesetzgebung ergeben und die nicht ausdrücklich einem anderen Vollzugsorgan übertragen wurden.
+<sup>1</sup> Die für die Gewässerbewirtschaftung zuständige Direktion[^2] (die Direktion) ist die für die Umsetzung der Bundes- und kantonalen Gesetzgebung über das Trinkwasser hauptverantwortliche Direktion; sie erfüllt alle Aufgaben, die sich aus dieser Gesetzgebung ergeben und die nicht ausdrücklich einer anderen Behörde übertragen wurden.
 
-###### Art. 11 Für die Lebensmittelkontrolle zuständiges Amt
+<sup>2</sup> Die Aufgaben in Zusammenhang mit der Qualität des Trinkwassers und diejenigen, die sich aus der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände ergeben, obliegen jedoch der für die Lebensmittelkontrolle zuständigen Direktion[^3].
 
-<sup>1</sup> Das für die Lebensmittelkontrolle zuständige Amt[^3] (das Amt) gewährleistet insbesondere die Koordination der Aufgaben im Zusammenhang mit der Trinkwasserversorgung. Es erfüllt namentlich die folgenden Aufgaben:
+###### Art. 11 Für die Gewässerbewirtschaftung zuständiges Amt
+
+<sup>1</sup> Das für die Gewässerbewirtschaftung zuständige Amt[^4] (das Amt) gewährleistet insbesondere die Koordination der Aufgaben im Zusammenhang mit der Planung der Trinkwasserversorgung. Es erfüllt namentlich die folgenden Aufgaben:
 
 - a) Es arbeitet den STWI aus und sorgt für dessen Nachführung.
 - b) Es erstellt einerseits die Gutachten für die Trinkwasserinfrastrukturen, die von der Raumplanungs- und Baugesetzgebung vorgeschrieben sind, und andererseits die Gutachten im Rahmen der Ausarbeitung des PTWI.
-- c) Es sorgt für die Einhaltung der in der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände festgelegten Anforderungen.
-- d) Es plant die Massnahmen in Notlagen in Zusammenarbeit mit dem für den Bevölkerungsschutz zuständigen Amt[^4].
-- e) Es beteiligt sich an den Arbeiten der beratenden Gewässerbewirtschaftungskommission.
+- c) Es plant die Massnahmen in Notlagen in Zusammenarbeit mit dem für den Bevölkerungsschutz zuständigen Amt[^5].
+- d) …
+- e) …
+
+###### Art. 11a Für die Lebensmittelkontrolle zuständiges Amt
+
+<sup>1</sup> Das für die Lebensmittelkontrolle zuständige Amt[^6] erfüllt die folgenden Aufgaben:
+
+- a) Es sorgt für die Einhaltung der in der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände festgelegten Anforderungen.
+- b) Es nimmt die Analysen und Inspektionen der Trinkwassernetze vor.
+- c) Es erstellt die Gutachten für die Trinkwasserinfrastrukturen, die von der Raumplanungs- und Baugesetzgebung vorgeschrieben sind.
 
 ###### Art. 12 Für den Bevölkerungsschutz zuständiges Amt
 
-<sup>1</sup> Das für den Bevölkerungsschutz zuständige Amt[^5] erfüllt die folgenden Aufgaben:
+<sup>1</sup> Das für den Bevölkerungsschutz zuständige Amt[^7] erfüllt die folgenden Aufgaben:
 
 - a) Es wirkt bei der Ausarbeitung des STWI mit.
-- b) Es plant die Massnahmen für Notlagen in Zusammenarbeit mit dem Amt.
+- b) Es plant die Massnahmen in Notlagen in Zusammenarbeit mit dem Amt.
 - c) Es ordnet die in Notlagen erforderlichen Massnahmen über das kantonale Führungsorgan an.
 
 ## 2.2 Gemeinden
@@ -238,38 +250,44 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass die Qualität des auf ihrem Gebiet verteilten Trinkwassers den Anforderungen der Bundesgesetzgebung über Lebensmittel entspricht.
 
-<sup>2</sup> Sie führen im Rahmen ihrer Pflicht zur Selbstkontrolle von Amtes wegen regelmässige Kontrollen durch. Zu diesem Zweck liefern sie dem Amt regelmässig Proben zur Analyse.
+<sup>2</sup> Sie führen im Rahmen ihrer Pflicht zur Selbstkontrolle von Amtes wegen regelmässige Kontrollen durch. Zu diesem Zweck liefern sie dem für die Lebensmittelkontrolle zuständigen Amt[^8] regelmässig Proben zur Analyse.
 
 ###### Art. 23 Qualität – Ergebnisse der Analysen und Kosten
 
-<sup>1</sup> Die Ergebnisse der Analysen werden den betreffenden Verteilern vom Amt mitgeteilt.
+<sup>1</sup> Das für die Lebensmittelkontrolle zuständige Amt:
 
-<sup>2</sup> Falls notwendig ordnet das Amt Massnahmen an.
+- a) teilt die Ergebnisse der Analysen den betreffenden Verteilern mit;
+- b) ordnet falls notwendig Massnahmen an;
+- c) stellt seine Leistungen nach einer besonderen Verordnung in Rechnung.
 
-<sup>3</sup> Das Amt stellt seine Leistungen nach einer besonderen Verordnung in Rechnung.
+<sup>2</sup> …
+
+<sup>3</sup> …
 
 ###### Art. 24 Qualität – Trinkwasserverschmutzung
 
-<sup>1</sup> Wird eine Verschmutzung oder eine anormale Beschaffenheit des Trinkwassers festgestellt, so hat der Verteiler sofort die Gemeindebehörden und das Amt in Kenntnis zu setzen und die notwendigen Massnahmen einzuleiten.
+<sup>1</sup> Wird eine Verschmutzung oder eine anormale Beschaffenheit des Trinkwassers festgestellt, so hat der Verteiler sofort die Gemeindebehörden und das für die Lebensmittelkontrolle zuständige Amt in Kenntnis zu setzen und die notwendigen Massnahmen einzuleiten.
 
 <sup>2</sup> Der Verteiler informiert ausserdem sofort alle übrigen möglicherweise betroffenen Verteiler.
 
 ###### Art. 25 Notfälle
 
-<sup>1</sup> Das Amt kann ausnahmsweise die vorübergehende Verteilung von Notwasser bewilligen, das den Anforderungen der Bundesgesetzgebung über Lebensmittel nicht entspricht.
+<sup>1</sup> Das für die Lebensmittelkontrolle zuständige Amt kann ausnahmsweise die vorübergehende Verteilung von Notwasser bewilligen, das den Anforderungen der Bundesgesetzgebung über Lebensmittel nicht entspricht.
 
 <sup>2</sup> Dazu müssen folgende Voraussetzungen erfüllt sein:
 
 - a) Es herrscht ein solcher Trinkwassermangel, dass Artikel 18 nicht angewendet werden kann.
 - b) Die betroffenen Gemeinden haben ein Gesuch gestellt.
 
-<sup>3</sup> Das Amt legt die Bedingungen für die Verwendung dieses Wassers fest.
+<sup>3</sup> Es legt die Bedingungen für die Verwendung dieses Wassers fest.
 
 ###### Art. 26 Trinkwasserdossier
 
-<sup>1</sup> Die Gemeinden erstellen auf ihre eigenen Kosten ein Trinkwasserdossier und führen es nach. Jede Nachführung muss dem Amt mitgeteilt werden.
+<sup>1</sup> Die Gemeinden erstellen auf ihre eigenen Kosten ein Trinkwasserdossier und führen es nach.
 
-<sup>2</sup> Das Dossier enthält insbesondere die Dokumente der Selbstkontrolle und den Kataster des Leitungsnetzes. Das Ausführungsreglement regelt die Modalitäten für die Erstellung des Dossiers.
+<sup>2</sup> Das Dossier enthält insbesondere die Dokumente der Selbstkontrolle und den Kataster des Leitungsnetzes. Jede Nachführung muss den betroffenen Ämtern mitgeteilt werden.
+
+<sup>3</sup> Im Ausführungsreglement werden die Modalitäten für die Erstellung des Dossiers und für die Mitteilung seiner Nachführungen an die betroffenen Ämter festgelegt.
 
 ### 2.2.3 Finanzierung der Trinkwasserinfrastrukturen
 
@@ -314,7 +332,7 @@ beschliesst:
 
 <sup>1</sup> Die jährliche Grundgebühr dient der Finanzierung:
 
-- a) der Fixkosten (Schuldentilgung, Zinsen) und der später anfallenden Kosten für den Werterhalt der Trinkwasserinfrastrukturen;
+- a) der Fixkosten für den Werterhalt der Trinkwasserinfrastrukturen (Abschreibung, Zinsen und Spezialfinanzierung);
 - b) der Kosten für die im PTWI vorgesehenen Trinkwasserinfrastrukturen (Groberschliessung).
 
 <sup>2</sup> Bei bestehenden Trinkwasserinfrastrukturen wird die Gebühr aufgrund ihrer Lebensdauer und des gegenwärtigen Ersatzwertes gemäss PTWI berechnet.
@@ -353,13 +371,13 @@ beschliesst:
 
 ###### Art. 38 Einsprache
 
-<sup>1</sup> Verfügungen über Massnahmen, die aufgrund der Artikel 28–30 LMG ergriffen werden, können gemäss Bundesrecht innert fünf Tagen nach ihrer Eröffnung bei der verfügenden Behörde mit Einsprache angefochten werden (Art. 55 Abs. 1 LMG).
+<sup>1</sup> Verfügungen über Massnahmen, die aufgrund der Artikel 34–36 LMG ergriffen werden, können gemäss Bundesrecht innert zehn Tagen nach ihrer Eröffnung bei der verfügenden Behörde mit Einsprache angefochten werden.
 
-<sup>2</sup> Die Einsprache ist schriftlich; sie wird kurz begründet und enthält die Begehren des Einsprechers.
+<sup>2</sup> Die Einsprache ist schriftlich; sie wird kurz begründet und enthält die Begehren der Einsprecherin oder des Einsprechers.
 
 ###### Art. 39 Beschwerde
 
-<sup>1</sup> Für Beschwerden gegen Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle beträgt die Beschwerdefrist gemäss Bundesrecht zehn Tage (Art. 55 Abs. 2 LMG).
+<sup>1</sup> Für Beschwerden gegen Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle beträgt die Beschwerdefrist gemäss Bundesrecht dreissig Tage.
 
 <sup>2</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 
@@ -391,7 +409,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden verfügen über eine Frist von vier Jahren nach Inkrafttreten dieses Gesetzes, um einen Entwurf des PTWI auszuarbeiten und ihn dem Amt zu übermitteln.
 
-<sup>2</sup> Der Staat erstellt die STWI innerhalb von sechs Jahren nach Inkrafttreten dieses Gesetzes gestützt auf die PTWI-Entwürfe.
+<sup>2</sup> Der Staat erstellt die STWI innerhalb von acht Jahren nach Inkrafttreten dieses Gesetzes gestützt auf die PTWI-Entwürfe.
 
 <sup>3</sup> Die Gemeinden verfügen über eine Frist von zwei Jahren nach der Genehmigung der STWI, um einen PTWI zu verabschieden, der mit der Kantonsplanung vereinbar ist.
 
@@ -425,7 +443,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
-<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^6]
+<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^9]
 
 2011_102
 
@@ -439,21 +457,88 @@ beschliesst:
 | 18.12.2012 | Abschnitt 2.2.2 | geändert | 01.01.2013 | 2012_130 |
 | 18.12.2012 | Art. 21 | geändert | 01.01.2013 | 2012_130 |
 | 08.04.2014 | Art. 23 | geändert | 01.05.2014 | 2014_038 |
+| 04.02.2020 | Ingress | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 2 Abs. 2 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 8 Abs. 4 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 10 | Titel geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 10 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 10 Abs. 2 | eingefügt | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 | Titel geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 Abs. 1, c) | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 Abs. 1, d) | aufgehoben | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11 Abs. 1, e) | aufgehoben | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 11a | eingefügt | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 12 Abs. 1, b) | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 22 Abs. 2 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 Abs. 1, a) | eingefügt | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 Abs. 1, b) | eingefügt | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 Abs. 1, c) | eingefügt | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 Abs. 2 | aufgehoben | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 23 Abs. 3 | aufgehoben | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 24 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 25 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 25 Abs. 3 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 26 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 26 Abs. 2 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 26 Abs. 3 | eingefügt | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 32 Abs. 1, a) | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 32 Abs. 2 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 38 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 38 Abs. 2 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 39 Abs. 1 | geändert | 01.03.2020 | 2020_015 |
+| 04.02.2020 | Art. 44 Abs. 2 | geändert | 01.03.2020 | 2020_015 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.10.2011 | 01.07.2012 | 2011_102 |
+| Ingress | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 2 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 2 Abs. 2 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 8 Abs. 4 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 10 | Titel geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 10 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 10 Abs. 2 | eingefügt | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 | Titel geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 Abs. 1, c) | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 Abs. 1, d) | aufgehoben | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11 Abs. 1, e) | aufgehoben | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 11a | eingefügt | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 12 Abs. 1, b) | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Abschnitt 2.2.2 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
 | Art. 21 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 22 Abs. 2 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 23 | geändert | 08.04.2014 | 01.05.2014 | 2014_038 |
+| Art. 23 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 Abs. 1, a) | eingefügt | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 Abs. 1, b) | eingefügt | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 Abs. 1, c) | eingefügt | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 Abs. 2 | aufgehoben | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 23 Abs. 3 | aufgehoben | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 24 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 25 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 25 Abs. 3 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 26 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 26 Abs. 2 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 26 Abs. 3 | eingefügt | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 32 Abs. 1, a) | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 32 Abs. 2 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 35 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 38 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 38 Abs. 2 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 39 Abs. 1 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 44 Abs. 2 | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 
-[^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^3]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
-[^4]: Heute: Amt für Bevölkerungsschutz und Militär.
+[^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
+[^2]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
+[^3]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^4]: Heute: Amt für Umwelt.
 [^5]: Heute: Amt für Bevölkerungsschutz und Militär.
-[^6]: Datum des Inkrafttretens: 1. Juli 2012 (StRB 29.11.2011).
+[^6]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
+[^7]: Heute: Amt für Bevölkerungsschutz und Militär.
+[^8]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
+[^9]: Datum des Inkrafttretens: 1. Juli 2012 (StRB 29.11.2011).
