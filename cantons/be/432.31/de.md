@@ -3,393 +3,236 @@ jurisdiction: "BE"
 number: "432.31"
 title: "Musikschulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133220/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/253703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23729"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-432.31
-
 Musikschulgesetz (MSG)
-vom 08.06.2011 (Stand 01.01.2012)
+
+vom 08.06.2011 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 42 und 43 der Kantonsverfassung 1), auf Antrag des
-Regierungsrates,
+
+in Ausführung von Artikel 42 und 43 der Kantonsverfassung[^1], auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Gegenstand
-1
-Dieses Gesetz regelt die Förderung des Musikschulunterrichts für Kinder, Jugendliche und junge Erwachsene.
-Art. 2
-Ziele
-1
-Dieses Gesetz schafft die Voraussetzungen dafür, dass
-a
+# 1 Allgemeines
 
-musikalisch interessierte Kinder, Jugendliche und junge Erwachsene das
-Spielen eines Instruments, den Gesang oder das gemeinsame Musizieren
-erlernen können,
-b
-die Musikschülerinnen und Musikschüler aktiv am Musikleben ihrer Region teilnehmen können,
-c
-die musikalische Begabung und damit verbunden die Bildung einer ganzheitlichen Persönlichkeit der Musikschülerinnen und Musikschüler unterstützt werden,
-d
-musikalisch besonders begabte Musikschülerinnen und Musikschüler unterstützt werden und
-e
-die engere Zusammenarbeit der Musikschulen mit der Volksschule, den
-Schulen der Sekundarstufe II und Musikinstitutionen gefördert wird.
-2
-Der Musikschulunterricht ergänzt und vertieft den Musikunterricht der Volksschule und der Schulen der Sekundarstufe II.
-Art. 3
-Massnahmen
-1
-Die Ziele dieses Gesetzes werden insbesondere durch Anerkennung der Musikschulen und Gewähren von Beiträgen erreicht.
-1)
+###### Art. 1 Gegenstand
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-11-115
+<sup>1</sup> Dieses Gesetz regelt die Förderung des Musikschulunterrichts für Kinder, Jugendliche und junge Erwachsene.
 
-432.31
+###### Art. 2 Ziele
 
-2
+<sup>1</sup> Dieses Gesetz schafft die Voraussetzungen dafür, dass
 
-Art. 4
-Aufgaben von Kanton und Gemeinden
-1
-Der Kanton anerkennt die Musikschulen und leistet Beiträge an den Musikschulunterricht gemäss den nachfolgenden Bestimmungen.
-2
+- a musikalisch interessierte Kinder, Jugendliche und junge Erwachsene das Spielen eines Instruments, den Gesang oder das gemeinsame Musizieren erlernen können,
+- b die Musikschülerinnen und Musikschüler aktiv am Musikleben ihrer Region teilnehmen können,
+- c die musikalische Begabung und damit verbunden die Bildung einer ganzheitlichen Persönlichkeit der Musikschülerinnen und Musikschüler unterstützt werden,
+- d musikalisch besonders begabte Musikschülerinnen und Musikschüler unterstützt werden und
+- e die engere Zusammenarbeit der Musikschulen mit der Volksschule, den Schulen der Sekundarstufe II und Musikinstitutionen gefördert wird.
 
-Die Gemeinden leisten Beiträge an den Musikschulunterricht gemäss den
-nachfolgenden Bestimmungen.
-Art. 5
-Verband der Musikschulen
-1
-Die anerkannten Musikschulen schliessen sich als Verein zum Verband der
-Musikschulen zusammen.
-2
+<sup>2</sup> Der Musikschulunterricht ergänzt und vertieft den Musikunterricht der Volksschule und der Schulen der Sekundarstufe II.
 
-Der Verband der Musikschulen unterstützt den Kanton bei folgenden Aufgaben:
-a
-b
-c
+###### Art. 3 Massnahmen
 
-Qualitätssicherung der Musikschulen,
-Weiterbildung der Musikschullehrkräfte und Schulleitungen und
-Abrechnung der Kantonsbeiträge an den Musikschulunterricht.
-3
-Er regelt durch Reglement
-a
+<sup>1</sup> Die Ziele dieses Gesetzes werden insbesondere durch Anerkennung der Musikschulen und Gewähren von Beiträgen erreicht.
 
-die Zulassung zum Musikschulunterricht, der mit Beiträgen unterstützt
-wird,
-b
-die Anforderungen an die Qualitätssicherung in den Musikschulen,
-c
-die Evaluation und
-d
-die Weiterbildung.
-4
-Er überwacht die Einhaltung seines Reglements und meldet dem Kanton allfällige Verstösse.
-5
+###### Art. 4 Aufgaben von Kanton und Gemeinden
 
-Er unterstützt die Zusammenarbeit zwischen der Volksschule und den Musikschulen.
+<sup>1</sup> Der Kanton anerkennt die Musikschulen und leistet Beiträge an den Musikschulunterricht gemäss den nachfolgenden Bestimmungen.
 
-2 Anerkennung von Musikschulen, Personalrecht
-Art. 6
-Anerkennung von Musikschulen
-1
-Der Kanton anerkennt eine Musikschule, sofern diese die folgenden Voraussetzungen kumulativ erfüllt:
-a
-b
-c
-d
+<sup>2</sup> Die Gemeinden leisten Beiträge an den Musikschulunterricht gemäss den nachfolgenden Bestimmungen.
 
-Die Musikschule steht der gesamten Kantonsbevölkerung offen.
-Sie verfügt über ein vielseitiges Angebot.
-Sie hält das Reglement des Verbands der Musikschulen über die Zulassung zum Musikschulunterricht, die Qualität und Evaluation der Musikschulen sowie die Weiterbildung ein.
-Mindestens eine Gemeinde arbeitet mit der Musikschule zusammen und
-hat mit ihr einen Leistungsvertrag abgeschlossen.
+###### Art. 5 Verband der Musikschulen
 
-3
+<sup>1</sup> Die anerkannten Musikschulen schliessen sich als Verein zum Verband der Musikschulen zusammen.
 
-432.31
+<sup>2</sup> Der Verband der Musikschulen unterstützt den Kanton bei folgenden Aufgaben:
 
-e
+- a Qualitätssicherung der Musikschulen,
+- b Weiterbildung der Musikschullehrkräfte und Schulleitungen und
+- c Abrechnung der Kantonsbeiträge an den Musikschulunterricht.
 
-Die Musikschule hält die Bestimmungen über die Anstellung der Lehrkräfte und der Schulleitung gemäss dieser Gesetzgebung ein.
-f
-Sie ist Mitglied des Verbands der Musikschulen.
-2
-Der Kanton hört den Verband der Musikschulen vor dem Entscheid über die
-Anerkennung an.
-3
+<sup>3</sup> Er regelt durch Reglement
 
-Die Anerkennung gilt für fünf Jahre.
+- a die Zulassung zum Musikschulunterricht, der mit Beiträgen unterstützt wird,
+- b die Anforderungen an die Qualitätssicherung in den Musikschulen,
+- c die Evaluation und
+- d die Weiterbildung.
 
-Art. 7
-Leistungsverträge
-1
-Im Leistungsvertrag gemäss Artikel 6 Absatz 1 Buchstabe d sind die Zusammenarbeit der Musikschule mit der Gemeinde oder den Gemeinden, die zu erbringenden Leistungen, die damit verbundenen Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten zu regeln.
-Art. 8
-Anstellung von Lehrkräften und Schulleitungen
-1
-Die Musikschulen stellen die Lehrkräfte und Schulleitungen mit einem privatrechtlichen Vertrag an.
-2
+<sup>4</sup> Er überwacht die Einhaltung seines Reglements und meldet dem Kanton allfällige Verstösse.
 
-Für die Anstellung der Lehrkräfte und Schulleitungen an den Musikschulen regelt der Regierungsrat durch Verordnung die Grundsätze über
-a
-b
-c
-d
+<sup>5</sup> Er unterstützt die Zusammenarbeit zwischen der Volksschule und den Musikschulen.
 
-das Gehalt und das Gehaltssystem,
-die Bemessung der Arbeitszeit,
-den Berufsauftrag der Lehrkräfte sowie
-die Kündigungsgründe, -fristen und -termine.
+# 2 Anerkennung von Musikschulen, Personalrecht
 
-3 Beiträge
-Art. 9
-Grundsatz
-1
-Der Kanton und die Gemeinden unterstützen die anerkannten Musikschulen
-mit Beiträgen an Unterrichtseinheiten, die besucht werden durch zugelassene
-Musikschülerinnen und Musikschüler ab Eintritt in den Kindergarten bis zum
-vollendeten 20. Altersjahr bzw. bis zum vollendeten 25. Altersjahr, wenn sie
-sich noch in Ausbildung befinden.
-2
+###### Art. 6 Anerkennung von Musikschulen
 
-a
-b
-c
+<sup>1</sup> Der Kanton anerkennt eine Musikschule, sofern diese die folgenden Voraussetzungen kumulativ erfüllt:
 
-Zum mit Beiträgen unterstützten Musikschulunterricht wird zugelassen, wer
-musikalisch interessiert ist,
-für den Besuch des Musikschulunterrichts motiviert ist und
-die Voraussetzungen mitbringt, dem Musikschulunterricht zu folgen, die
-Unterrichtsinhalte umzusetzen und entsprechende Fortschritte zu erzielen.
+- a Die Musikschule steht der gesamten Kantonsbevölkerung offen.
+- b Sie verfügt über ein vielseitiges Angebot.
+- c Sie hält das Reglement des Verbands der Musikschulen über die Zulassung zum Musikschulunterricht, die Qualität und Evaluation der Musikschulen sowie die Weiterbildung ein.
+- d Mindestens eine Gemeinde arbeitet mit der Musikschule zusammen und hat mit ihr einen Leistungsvertrag abgeschlossen.
+- e Die Musikschule hält die Bestimmungen über die Anstellung der Lehrkräfte und der Schulleitung gemäss dieser Gesetzgebung ein.
+- f Sie ist Mitglied des Verbands der Musikschulen.
 
-432.31
+<sup>2</sup> Der Kanton hört den Verband der Musikschulen vor dem Entscheid über die Anerkennung an.
 
-4
+<sup>3</sup> Die Anerkennung gilt für fünf Jahre.
 
-3
+###### Art. 7 Leistungsverträge
 
-Das Reglement des Verbands für Musikschulen regelt das Nähere zur Zulassung zum mit Beiträgen unterstützten Musikschulunterricht.
-Art. 10
-Kantonsbeiträge
-1
-Die Beiträge des Kantons betragen 30 Prozent der durch die Lehrkräfte und
-Schulleitungen verursachten und an die Unterrichtseinheiten gemäss Artikel 9
-anrechenbaren Personalkosten einer Musikschule.
-2
+<sup>1</sup> Im Leistungsvertrag gemäss Artikel 6 Absatz 1 Buchstabe d sind die Zusammenarbeit der Musikschule mit der Gemeinde oder den Gemeinden, die zu erbringenden Leistungen, die damit verbundenen Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten zu regeln.
 
-Die Personalkosten umfassen
+###### Art. 8 Anstellung von Lehrkräften und Schulleitungen
 
-a
+<sup>1</sup> Die Musikschulen stellen die Lehrkräfte und Schulleitungen mit einem privatrechtlichen Vertrag an.
 
-die Bruttolöhne (inkl. 13. Monatsgehalt, Treueprämien, Familien- und
-Betreuungszulagen),
-b
-die Arbeitgeberbeiträge an die Sozialversicherungen sowie
-c
-die Arbeitgeberbeiträge an die berufliche Vorsorge (ohne freiwillige
-Einkaufsbeiträge).
-3
-Zur Erhaltung eines ausgeglichenen Finanzhaushalts kann der Kanton die
-Beiträge plafonieren. Die Beiträge an die Musikschulen werden dabei anteilsmässig gekürzt.
-Art. 11
-Gemeindebeiträge
-1
-Die Gemeinde unterstützt die anerkannten Musikschulen mit Beiträgen an
-Unterrichtseinheiten gemäss Artikel 9 für Musikschülerinnen und Musikschüler
-mit zivilrechtlichem Wohnsitz in der Gemeinde. Vorbehalten bleiben die Absätze 2 und 3.
-2
+<sup>2</sup> Für die Anstellung der Lehrkräfte und Schulleitungen an den Musikschulen regelt der Regierungsrat durch Verordnung die Grundsätze über
 
-Die Gemeinde kann ihre Beiträge auf den Unterrichtsbesuch in einer von ihr
-bezeichneten Musikschule oder in mehreren von ihr bezeichneten Musikschulen beschränken.
-3
+- a das Gehalt und das Gehaltssystem,
+- b die Bemessung der Arbeitszeit,
+- c den Berufsauftrag der Lehrkräfte sowie
+- d die Kündigungsgründe, -fristen und -termine.
 
-Sie hat den Beitrag an eine von ihr nicht bezeichnete Musikschule zu leisten,
-wenn im Einzelfall ein wichtiger Grund für den Unterrichtsbesuch in dieser Musikschule besteht. Im Streitfall erlässt die Gemeinde eine Verfügung.
-4
+# 3 Beiträge
 
-Der Beitrag der Gemeinde an die Personalkosten pro Unterrichtseinheit ist
-mindestens gleich hoch wie der Kantonsbeitrag.
-5
+###### Art. 9 Grundsatz
 
-Zusätzlich beteiligt sich die Gemeinde anteilmässig an den Betriebs- und Infrastrukturkosten der Musikschulen.
-Art. 12
-Entschädigung des Verbands der Musikschulen
-1
-Der Kanton regelt in einem Leistungsvertrag mit dem Verband der Musikschulen die Entschädigung für die Erfüllung der Aufgaben gemäss Artikel 5.
+<sup>1</sup> Der Kanton und die Gemeinden unterstützen die anerkannten Musikschulen mit Beiträgen an Unterrichtseinheiten, die besucht werden durch zugelassene Musikschülerinnen und Musikschüler ab Eintritt in den Kindergarten bis zum vollendeten 20. Altersjahr bzw. bis zum vollendeten 25. Altersjahr, wenn sie sich noch in Ausbildung befinden.
 
-5
+<sup>2</sup> Zum mit Beiträgen unterstützten Musikschulunterricht wird zugelassen, wer
 
-432.31
+- a musikalisch interessiert ist,
+- b für den Besuch des Musikschulunterrichts motiviert ist und
+- c die Voraussetzungen mitbringt, dem Musikschulunterricht zu folgen, die Unterrichtsinhalte umzusetzen und entsprechende Fortschritte zu erzielen.
 
-2
+<sup>3</sup> Das Reglement des Verbands für Musikschulen regelt das Nähere zur Zulassung zum mit Beiträgen unterstützten Musikschulunterricht.
 
-Die Höhe der Entschädigung deckt die Kosten, die sich bei einer ordnungsgemässen, effizienten und wirkungsvollen Erfüllung der Aufgabe ergeben. Es wird
-eine Pauschale ausgerichtet.
-Art. 13
-Weitere Beiträge
-1
-Der Kanton kann weitere Beiträge ausrichten, um die Ziele dieses Gesetzes
-zu erreichen.
+###### Art. 10 Kantonsbeiträge
 
-4 Beitragskürzung und Widerruf der Anerkennung
-Art. 14
-1
-Der Kanton kann die Kantonsbeiträge kürzen oder die Anerkennung einer Musikschule während der Geltungsdauer widerrufen, wenn die Anerkennungsvoraussetzungen nicht eingehalten werden.
+<sup>1</sup> Die Beiträge des Kantons betragen 30 Prozent der durch die Lehrkräfte und Schulleitungen verursachten und an die Unterrichtseinheiten gemäss Artikel 9 anrechenbaren Personalkosten einer Musikschule.
 
-5 Vollzug
-Art. 15
-Ausführungsbestimmungen
-1
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Bestimmungen.
-2
+<sup>2</sup> Die Personalkosten umfassen
 
-Er regelt durch Verordnung das Nähere
+- a die Bruttolöhne (inkl. 13. Monatsgehalt, Treueprämien, Familien- und Betreuungszulagen),
+- b die Arbeitgeberbeiträge an die Sozialversicherungen sowie
+- c die Arbeitgeberbeiträge an die berufliche Vorsorge (ohne freiwillige Einkaufsbeiträge).
 
-a
-b
-c
-d
-e
+<sup>3</sup> Zur Erhaltung eines ausgeglichenen Finanzhaushalts kann der Kanton die Beiträge plafonieren. Die Beiträge an die Musikschulen werden dabei anteilsmässig gekürzt.
 
-zu den Voraussetzungen der Anerkennung der Musikschulen,
-zur Anstellung der Lehrkräfte und Schulleitungen,
-zur Organisation des Verbands der Musikschulen,
-zu den Aufgaben gemäss Artikel 5 und
-zum Abrechnungsverfahren.
-3
-Er kann seine Befugnisse nach Absatz 2 Buchstabe d und e ganz oder teilweise der Erziehungsdirektion übertragen.
-Art. 16
-Zuständige Stellen
-1
-Die zuständige Stelle der Erziehungsdirektion vollzieht dieses Gesetz und seine Ausführungsbestimmungen.
-2
+###### Art. 11 Gemeindebeiträge
 
-Sie verfügt die Beiträge des Kantons an die einzelnen Musikschulen und die
-Entschädigung des Verbands der Musikschulen.
-3
+<sup>1</sup> Die Gemeinde unterstützt die anerkannten Musikschulen mit Beiträgen an Unterrichtseinheiten gemäss Artikel 9 für Musikschülerinnen und Musikschüler mit zivilrechtlichem Wohnsitz in der Gemeinde. Vorbehalten bleiben die Absätze 2 und 3.
 
-Über weitere Beiträge des Kantons verfügt das zur Bewilligung der Ausgabe
-befugte Organ.
-4
+<sup>2</sup> Die Gemeinde kann ihre Beiträge auf den Unterrichtsbesuch in einer von ihr bezeichneten Musikschule oder in mehreren von ihr bezeichneten Musikschulen beschränken.
 
-Über eine allfällige Plafonierung der Kantonsbeiträge an die Musikschulen beschliesst der Regierungsrat.
+<sup>3</sup> Sie hat den Beitrag an eine von ihr nicht bezeichnete Musikschule zu leisten, wenn im Einzelfall ein wichtiger Grund für den Unterrichtsbesuch in dieser Musikschule besteht. Im Streitfall erlässt die Gemeinde eine Verfügung.
 
-432.31
+<sup>4</sup> Der Beitrag der Gemeinde an die Personalkosten pro Unterrichtseinheit ist mindestens gleich hoch wie der Kantonsbeitrag.
 
-6
+<sup>5</sup> Zusätzlich beteiligt sich die Gemeinde anteilmässig an den Betriebs- und Infrastrukturkosten der Musikschulen.
 
-6 Übergangs- und Schlussbestimmungen
-Art. 17
-Beitragsberechtigung
-1
-Der Musikschulbesuch von Kindern und jungen Erwachsenen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes noch nicht in den Kindergarten eingetreten sind bzw. das 25. Altersjahr bereits vollendet haben, wird mit Beiträgen
-gemäss dem bisherigen Recht unterstützt bis am 31. Juli 2012.
-Art. 18
-Verband der Musikschulen
-1
-Die Vertragsdauer des Leistungsvertrags zwischen dem Kanton und dem Verband der Musikschulen gemäss Artikel 12 und damit auch die Aufgaben und
-die Entschädigung des Verbands der Musikschulen nach diesem Gesetz beginnen am 1. Februar 2013.
-2
+###### Art. 12 Entschädigung des Verbands der Musikschulen
 
-Der Verband der Musikschulen erlässt das Reglement gemäss Artikel 5 auf
-den 1. Februar 2013.
-Art. 19
-Zulassungsvoraussetzungen
-1
-Die Zulassungsvoraussetzungen nach diesem Gesetz werden erstmals auf
-den 1. August 2013 angewandt.
+<sup>1</sup> Der Kanton regelt in einem Leistungsvertrag mit dem Verband der Musikschulen die Entschädigung für die Erfüllung der Aufgaben gemäss Artikel 5.
 
-7
+<sup>2</sup> Die Höhe der Entschädigung deckt die Kosten, die sich bei einer ordnungsgemässen, effizienten und wirkungsvollen Erfüllung der Aufgabe ergeben. Es wird eine Pauschale ausgerichtet.
 
-432.31
+###### Art. 13 Weitere Beiträge
 
-Art. 20
-Anerkennung der Musikschulen
-1
-Um die Anerkennung nach diesem Gesetz muss erstmals auf den 1. August
-2014 ersucht werden. Die Anerkennung der Musikschulen nach dem bisherigen Recht verlängert sich bis zum 31. Juli 2014.
-Art. 21
-Änderung von Erlassen
-1
-Folgende Erlasse werden geändert:
-1.
-2.
+<sup>1</sup> Der Kanton kann weitere Beiträge ausrichten, um die Ziele dieses Gesetzes zu erreichen.
 
-Kulturförderungsgesetz vom 11. Februar 1975 (KFG) 1):
-Staatsbeitragsgesetz vom 16. September 1992 (StBG)2):
+# 4 Beitragskürzung und Widerruf der Anerkennung
 
-Art. 22
-Aufhebung eines Erlasses
-1
-Das Dekret vom 24. November 1983 über Musikschulen und Konservatorien
-(Musikschuldekret, MSD) wird aufgehoben (BSG 423.413).
-Art. 23
-Inkrafttreten
-1
-Dieses Gesetz tritt am 1. Januar 2012 in Kraft.
+###### Art. 14
 
-Bern, 8. Juni 2011
+<sup>1</sup> Der Kanton kann die Kantonsbeiträge kürzen oder die Anerkennung einer Musikschule während der Geltungsdauer widerrufen, wenn die Anerkennungsvoraussetzungen nicht eingehalten werden.
 
-1)
-2)
+# 5 Vollzug
 
-Im Namen des Grossen Rates
-Der Präsident: Giauque
-Die Vizestaatsschreiberin: Aeschmann
+###### Art. 15 Ausführungsbestimmungen
 
-Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12.6.2012, BSG 423.11
-BSG 641.1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-432.31
+<sup>2</sup> Er regelt durch Verordnung das Nähere
 
-8
+- a zu den Voraussetzungen der Anerkennung der Musikschulen,
+- b zur Anstellung der Lehrkräfte und Schulleitungen,
+- c zur Organisation des Verbands der Musikschulen,
+- d zu den Aufgaben gemäss Artikel 5 und
+- e zum Abrechnungsverfahren.
+
+<sup>3</sup> Er kann seine Befugnisse nach Absatz 2 Buchstabe d und e ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. \*
+
+###### Art. 16 Zuständige Stellen
+
+<sup>1</sup> Die zuständige Stelle der Bildungs- und Kulturdirektion vollzieht dieses Gesetz und seine Ausführungsbestimmungen. \*
+
+<sup>2</sup> Sie verfügt die Beiträge des Kantons an die einzelnen Musikschulen und die Entschädigung des Verbands der Musikschulen.
+
+<sup>3</sup> Über weitere Beiträge des Kantons verfügt das zur Bewilligung der Ausgabe befugte Organ.
+
+<sup>4</sup> Über eine allfällige Plafonierung der Kantonsbeiträge an die Musikschulen beschliesst der Regierungsrat.
+
+# 6 Übergangs- und Schlussbestimmungen
+
+###### Art. 17 Beitragsberechtigung
+
+<sup>1</sup> Der Musikschulbesuch von Kindern und jungen Erwachsenen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes noch nicht in den Kindergarten eingetreten sind bzw. das 25. Altersjahr bereits vollendet haben, wird mit Beiträgen gemäss dem bisherigen Recht unterstützt bis am 31. Juli 2012.
+
+###### Art. 18 Verband der Musikschulen
+
+<sup>1</sup> Die Vertragsdauer des Leistungsvertrags zwischen dem Kanton und dem Verband der Musikschulen gemäss Artikel 12 und damit auch die Aufgaben und die Entschädigung des Verbands der Musikschulen nach diesem Gesetz beginnen am 1. Februar 2013.
+
+<sup>2</sup> Der Verband der Musikschulen erlässt das Reglement gemäss Artikel 5 auf den 1. Februar 2013.
+
+###### Art. 19 Zulassungsvoraussetzungen
+
+<sup>1</sup> Die Zulassungsvoraussetzungen nach diesem Gesetz werden erstmals auf den 1. August 2013 angewandt.
+
+###### Art. 20 Anerkennung der Musikschulen
+
+<sup>1</sup> Um die Anerkennung nach diesem Gesetz muss erstmals auf den 1. August 2014 ersucht werden. Die Anerkennung der Musikschulen nach dem bisherigen Recht verlängert sich bis zum 31. Juli 2014.
+
+###### Art. 21 Änderung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden geändert:
+
+- 1. Kulturförderungsgesetz vom 11. Februar 1975 (KFG)[^2]:
+- 2. Staatsbeitragsgesetz vom 16. September 1992 (StBG)[^3]:
+
+###### Art. 22 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Dekret vom 24. November 1983 über Musikschulen und Konservatorien (Musikschuldekret, MSD) wird aufgehoben (BSG 423.413).
+
+###### Art. 23 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2012 in Kraft.
+
+Bern, 8. Juni 2011 Im Namen des Grossen Rates Der Präsident: Giauque Die Vizestaatsschreiberin: Aeschmann
 
 Änderungstabelle - nach Beschluss
-Beschluss
-08.06.2011
 
-Inkrafttreten
-01.01.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-115
-
-9
-
-432.31
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 08.06.2011 | 01.01.2012 | Erlass | Erstfassung | 11-115 |
+| 29.01.2020 | 01.03.2020 | Art. 15 Abs. 3 | geändert | 20-015 |
+| 29.01.2020 | 01.03.2020 | Art. 16 Abs. 1 | geändert | 20-015 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-08.06.2011
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.06.2011 | 01.01.2012 | Erstfassung | 11-115 |
+| Art. 15 Abs. 3 | 29.01.2020 | 01.03.2020 | geändert | 20-015 |
+| Art. 16 Abs. 1 | 29.01.2020 | 01.03.2020 | geändert | 20-015 |
 
-Inkrafttreten
-01.01.2012
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-115
+[^1]: BSG 101.1
+[^2]: Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12.6.2012, BSG 423.11
+[^3]: BSG 641.1
