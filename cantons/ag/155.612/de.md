@@ -1,21 +1,19 @@
 ---
 jurisdiction: "AG"
 number: "155.612"
-title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
+title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/2547/show_as_json"
+version: "2020-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/2898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "lexwork"
 ---
 
 155.612
 
-Reglement<br>der Justizleitung über die Anzahl der übrigen Richterinnen und Richter
+Reglement<br>der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen) \*
 
-(nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)
-
-Vom 07.06.2012 (Stand 01.01.2018)
+Vom 07.06.2012 (Stand 01.03.2020)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -122,7 +120,7 @@ beschliesst:
 | Kreis XIII, Bezirk: Muri | 3 |
 | Kreis XIV, Bezirk: Rheinfelden | 3–6 |
 | Kreis XV, Bezirk: Zofingen | 2–4 \* |
-| Kreis XVI, Bezirk: Zofingen | 3 |
+| Kreis XVI, Bezirk: Zofingen | 2–4 \* |
 | Kreis XVII, Bezirk: Zurzach[^4] | 3–4 |
 
 ###### § 8 Rücktritt beziehungsweise Verzicht auf Kandidatur zur Wiederwahl
@@ -185,12 +183,15 @@ Urs Hodel
 | 11.01.2016 | 01.03.2016 | § 7 Abs. 1, Tabelle, "Kreis XV, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2016/1-10 |
 | 19.02.2016 | 01.05.2016 | § 3 Abs. 3 | geändert | 2016/2-13 |
 | 23.10.2017 | 01.01.2018 | § 7 Abs. 1, Tabelle, "Kreis I, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2017/9-20 |
+| 09.12.2019 | 01.03.2020 | Erlasstitel | geändert | 2020/1-09 |
+| 09.12.2019 | 01.03.2020 | § 7 Abs. 1, Tabelle, "Kreis XVI, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2020/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2012 | 01.01.2013 | Erstfassung | 2012/6-08 |
+| Erlasstitel | 09.12.2019 | 01.03.2020 | geändert | 2020/1-09 |
 | Ingress | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 1 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 2 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
@@ -198,6 +199,7 @@ Urs Hodel
 | § 3 Abs. 3 | 19.02.2016 | 01.05.2016 | geändert | 2016/2-13 |
 | § 7 Abs. 1, Tabelle, "Kreis I, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 23.10.2017 | 01.01.2018 | geändert | 2017/9-20 |
 | § 7 Abs. 1, Tabelle, "Kreis XV, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 11.01.2016 | 01.03.2016 | geändert | 2016/1-10 |
+| § 7 Abs. 1, Tabelle, "Kreis XVI, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 09.12.2019 | 01.03.2020 | geändert | 2020/1-09 |
 
 [^1]: SAR 155.200
 [^2]: Die Zuständigkeit ausserhalb der normalen Arbeitszeit wird durch einen Pikettplan geregelt, der der Justizleitung zur Genehmigung vorgelegt wird.
