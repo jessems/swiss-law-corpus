@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "132.07"
-title: "Arrêté concernant les émoluments perçus en application de la loi fédérale sur les étrangers"
+title: "Arrêté concernant les émoluments perçus en application de la loi fédérale sur les étrangers et l'intégration"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/55722/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/184004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10497"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ mai
 
 Arrêté
 concernant les émoluments perçus en application de la loi
-fédérale sur les étrangers (Aem-LEtr)
+fédérale sur les étrangers et l’intégration (Aem-LEI)1)
 
 Etat au
-5 mai 2018
+1er mars 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et
@@ -28,29 +28,31 @@ circulation des personnes (accord sur la libre circulation des personnes;
 ALCP), ainsi que la Convention du 4 janvier 1960 instituant l’Association
 européenne de Libre-Echange (Convention instituant l’AELE) et les accords
 d'association à Schengen;
-vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 20051);
+vu la loi fédérale sur les étrangers et l’intégration (LEI), du 16 décembre
+20052);
 vu l’ordonnance fédérale sur les émoluments perçus en application de la loi sur
-les étrangers (Tarif sur les émoluments LEtr, Oem-LEtr), du 24 octobre 20072);
+les étrangers et l’intégration (Tarif sur les émoluments LEI, Oem-LEI), du 24
+octobre 20073);
 vu l'ordonnance sur l’établissement de documents de voyage pour étrangers
-(ODV), du 14 novembre 20123);
-vu la loi concernant les émoluments, du 10 novembre 19204);
+(ODV), du 14 novembre 20124);
+vu la loi concernant les émoluments, du 10 novembre 19205);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
 But
 
-Article premier5) 1Le présent arrêté fixe les émoluments et les débours
+Article premier6) 1Le présent arrêté fixe les émoluments et les débours
 perçus par le service des migrations pour les décisions et prestations fournies
-en application de la LEtr et de l'ALCP, ainsi que de la Convention instituant
+en application de la LEI et de l'ALCP, ainsi que de la Convention instituant
 l’AELE et des accords d’association à Schengen.
 2
 
 En dérogation à l'alinéa 1, le service de la justice perçoit l'émolument lié au
 relevé et à la saisie des données biométriques.
-3
-
 Demeurent réservés les émoluments perçus pour l’octroi d’autorisations en
 matière de main-d'œuvre étrangère.
+3
+
 Emoluments
 a) assujettissement
 
@@ -60,34 +62,29 @@ tenue d'acquitter un émolument. Les débours sont calculés à part.
 
 Les personnes ayant présenté une demande en faveur d'un ressortissant
 étranger en répondent solidairement avec ce dernier.
-3
 
-Lorsque plusieurs personnes requièrent ensemble une même prestation, leur
-responsabilité est solidaire.
-
-o
-
-FO 2009 N 19
 1)
-RS 142.20
-2)
-RS 142.209
-3)
-RS 143.5; teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
-4)
-RSN 152.150
-5)
-er
-Teneur selon A du 16 mars 2011 (FO 2011 N° 11) avec effet rétroactif au 1 mars 2011 et A
-er
-du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre 2014
+
+Teneur selon A du 17 février 2020 (FO 2020 N° 8) avec effet au 1 er mars 2020
+FO 2009 No 19
+2) Teneur selon A du 17 février 2020 (FO 2020 N° 8) avec effet au 1 er mars 2020 ; RS 142.20
+3) Teneur selon A du 17 février 2020 (FO 2020 N° 8) avec effet au 1 er mars 2020 ; RS 142.209
+4) RS 143.5; teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
+5) RSN 152.150
+6) Teneur selon A du 16 mars 2011 (FO 2011 N° 11) avec effet rétroactif au 1 er mars 2011, A
+du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er septembre 2014 et A du
+17 février 2020 (FO 2020 N° 8) avec effet au 1 er mars 2020
 
 1
 
 132.07
+3
+
+Lorsque plusieurs personnes requièrent ensemble une même prestation, leur
+responsabilité est solidaire.
 b) calcul
 
-Art. 36) 1Lorsqu'un émolument comprend un minimum et un maximum, il est
+Art. 37) 1Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé en fonction du temps consacré.
 2
 
@@ -118,16 +115,17 @@ sur présentation d'une demande motivée.
 Répartition des
 émoluments Etatcommunes
 
-Art. 67) 1Après déduction de l'émolument pour le traitement des données
-dans le système d'information central sur la migration (SYMIC) dû à l'Office
-fédéral des migrations, les communes de domicile ont droit au tiers du produit
-des émoluments perçus conformément à l'article 9, lettres b à h et j.
+Art. 68) 1Après déduction de l’émolument pour le traitement des données
+dans le système d’information central sur la migration (SYMIC) dû au
+Secrétariat d’État aux migrations (SEM), les communes de domicile ont droit
+au tiers du produit des émoluments perçus conformément à l’article 9, lettres b
+à h et j.
 2
 
 L'alinéa 1 ne s'applique pas aux émoluments liés à la procédure d'autorisation
 perçus pour les musiciens, les artistes et les artistes de cabarets ne pouvant
 pas se prévaloir de l'ALCP ou de la Convention instituant l'AELE.
-Art. 78)
+Art. 79)
 Débours
 
 Art. 8 1Sont réputés débours les frais supplémentaires afférents à une
@@ -141,13 +139,29 @@ aux traducteurs et aux interprètes;
 Les frais de port, de téléphone ou de fax sont facturés selon les frais effectifs
 et les photocopies au tarif de un franc par page.
 Emoluments
-a) lié à la
+a) liés à la
 procédure
 d'autorisation
 
-Art. 99) 1Les émoluments perçus par le service des migrations sont les
+Art. 910) 1Les émoluments perçus par le service des migrations sont les
 suivants:
 Fr.
+
+7)
+
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
+du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
+8) Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011, A
+du 1er décembre 2014 (FO 2014 N° 49) avec effet au 1 er janvier 2015 et A du 17 février 2020
+(FO 2020 N° 8) avec effet au 1er mars 2020
+9) Abrogé par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011
+10) Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011, A
+du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat et A du 17 février 2020 (FO 2020 N° 8)
+avec effet au 1er mars 2020
+
+2
+
+132.07
 a) autorisation habilitant à délivrer un visa ou une assurance
 d’autorisation ............................................................................
 
@@ -159,30 +173,10 @@ frontalière, ou son renouvellement............................................
 95.–
 
 c) autorisation de prise d'emploi, de changement de canton, de
-place ou de profession (décisions internes) ..............................
+place ou de profession .............................................................
 
 95.–
 
-6)
-
-7)
-
-8)
-9)
-
-2
-
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
-du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
-er
-er
-du 1 décembre 2014 (FO 2014 N° 49) avec effet au 1 janvier 2015
-Abrogé par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
-du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
-
-132.07
 d) autorisation d’établissement .....................................................
 
 95.–
@@ -202,7 +196,8 @@ Suisse demeure valable (garantie de retour) ............................
 
 65.–
 
-h) examen de toute autre modification d'un titre de séjour ............
+h) examen, saisie et traitement dans le SYMIC de toute autre
+modification du contenu d’un titre de séjour ..............................
 
 40.–
 
@@ -210,33 +205,31 @@ i) établissement d'un duplicata de titre de séjour .........................
 
 40.–
 
-j) changement d’adresse dans le système d’information central
-sur la migration (SYMIC) ..........................................................
+j) tout changement dans le SYMIC n’impliquant pas de
+remplacement du titre de séjour, en particulier changement
+d’adresse..................................................................................
 
-25.–
+30.–
 
 k) demande d'un extrait du casier judiciaire ..................................
 
 25.–
 
-l) dépôt d'une demande de documents de voyage.......................
+l) émolument pour la réception de la demande d’un document
+de voyage ou d’un visa de retour de la compétence du
+Secrétariat d'Etat aux migrations (SEM) ...................................
 
 25.–
 
-m) traitement de demande visant à l’obtention de documents de
-voyage et de visas de retour pour étrangers délivrés par
-l’Office fédéral des migrations ..................................................
-
-20.–
-
+m) abrogée
 n) abrogée
 o) abrogée
 2
 
 Abrogé.
 
-b) lié à
-Art. 9a10) Les émoluments liés à l'établissement et à la production de titres de
+b) liés à
+Art. 9a11) Les émoluments liés à l'établissement et à la production de titres de
 l'établissement
 séjour s'élèvent à:
 et la production
@@ -254,12 +247,34 @@ titre de séjour non biométrique ..............................................
 
 10.–
 
-c) lié à la saisie
-des données
-biométriques
+c) liés au relevé et Art. 9b12) Les émoluments liés au relevé et à la saisie des données pour les
+à la saisie des
+titres de séjour s’élèvent à:
+données
 
-Art. 9b11) L'émolument lié au relevé et à la saisie des données biométriques
-s'élève à 20 francs.
+Fr.
+a)
+
+données nécessaires au titre de séjour biométrique ...............
+
+20.–
+
+11)
+
+Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et
+modifié par A du 17 février 2020 (FO 2020 N° 8) avec effet au 1 er mars 2020
+12) Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011,
+modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat et A du 17 février 2020
+(FO 2020 N° 8) avec effet au 1er mars 2020
+
+3
+
+132.07
+b)
+
+photographie et signature destinées au titre de séjour non
+biométrique ............................................................................
+15.–
 
 Mineurs
 célibataires ne
@@ -269,24 +284,12 @@ l'ALCP ou de la
 Convention
 instituant l'AELE
 
-Art. 9c12) Les ressortissants étrangers, célibataires et âgés de moins de 18
-ans, qui ne peuvent pas se prévaloir de l'ALCP ou de la Convention instituant
-l'AELE, paient un émolument correspondant à la moitié des émoluments
-prévus à l'article 9, lettres a à k.
+Art. 9c13) Les ressortissants étrangers, célibataires et âgés de moins de 18
+ans, qui ne peuvent pas se prévaloir de l’ALCP ou de la Convention instituant
+l’AELE, paient un émolument correspondant à la moitié des émoluments
+prévus à l’article 9, lettres a à i, et 20 francs pour les prestations visées à
+l’article 9, lettres j et k.
 
-10)
-
-Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011
-Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et
-modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
-12)
-Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et
-modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
-11)
-
-3
-
-132.07
 Personnes
 pouvant se
 prévaloir de
@@ -294,55 +297,71 @@ l'ALCP ou de la
 Convention
 instituant l'AELE
 
-Art. 1013) 1Les ressortissants d’un Etat partie à l’ALCP ou d’un Etat membre
+Art. 1014) 1Les ressortissants d’un Etat partie à l’ALCP ou d’un Etat membre
 de l’AELE paient un émolument de 65 francs pour l’ensemble des prestations
-liées, d’une part, à la procédure d’autorisation (art. 9, let. a, b, c ou e) et,
-d'autre part, à l'établissement et à la production de titres de séjour (art. 9a, let.
-b).
-2
-
-Abrogé.
-
-3
-
+liées à la procédure d’autorisation (art. 9, let. a, b, c ou e), à l'établissement et
+à la production du titre de séjour (art. 9a, let. b) et au relevé et à la saisie de la
+photo et de la signature destinées au titre de séjour non biométrique (art. 9b,
+let. b).
 Les ressortissants d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE,
 célibataires et âgés de moins de 18 ans, paient un émolument de:
-- 30 francs pour l'ensemble des prestations liées, d'une part, aux procédures
-d'autorisation (art. 9, let. a à i) et, d'autre part, à l'établissement et à la
-production du titre de séjour (art. 9a, let. b);
-- 12 francs 50 pour les prestations visées à l'article 9, lettres j et k.
+2
+
+- 30 francs pour l’ensemble des prestations liées à la procédure d’autorisation
+(art. 9, let. a à i), à l’établissement et à la production du titre de séjour (art.
+9a, let. b) et au relevé et à la saisie de la photo et de la signature destinées
+au titre de séjour non biométrique (art. 9b, let. b);
+- 20 francs pour les prestations visées à l’article 9, lettres j et k.
 Travailleurs
-Art. 10a14) 1Les travailleurs détachés pour une durée supérieure à 90 jours
+Art. 10a15) 1Les travailleurs détachés pour une durée supérieure à 90 jours
 détachés pour une
 ouvrables sur une année civile par une entreprise établie dans un Etat partie à
 durée de plus de
 90 jours ouvrables l’ALCP ou un Etat membre de l’AELE paient un émolument de 65 francs pour
 sur une année
-l’ensemble des prestations liées, d’une part, à la procédure d’autorisation (art.
+l’ensemble des prestations liées à la procédure d’autorisation (art. 9, let. a, b, c
 civile
-9, let. a, b, c ou e) et, d'autre part, à l'établissement et à la production de titres
+ou e), à l'établissement et à la production du titre de séjour (art. 9a, let. b) et au
 
-de séjour (art. 9a, let. b).
+relevé et à la saisie de la photo et de la signature destinées au titre de séjour
+non biométrique (art. 9b, let. b).
 2
 
-Les travailleurs, célibataires et âgés de moins de 18 ans, détachés pour une
+Les travailleurs, célibataires et âgées de moins de 18 ans, détachés pour une
 durée supérieure à 90 jours ouvrables sur une année civile par une entreprise
 établie dans un Etat partie à l’ALCP ou un Etat membre de l’AELE paient un
 émolument de:
-- 30 francs pour l'ensemble des prestations liées, d'une part, aux procédures
-d'autorisation (art. 9, let. a à i) et, d'autre part, à l'établissement et à la
-production du titre de séjour (art. 9a, let. b);
-- 12 francs 50 pour les prestations visées à l'article 9, lettres j et k.
+- 30 francs pour l’ensemble des prestations liées aux procédures
+d’autorisation (art. 9, let. a à i), à l’établissement et à la production du titre
+de séjour (art. 9a, let. b) et au relevé et à la saisie de la photo et de la
+signature destinées au titre de séjour non biométrique (art. 9b, let. b).
+- 20 francs pour les prestations visées à l’article 9, lettres j et k.
+
+13)
+
+Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011,
+modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat et A du 17 février 2020
+(FO 2020 N° 8) avec effet au 1er mars 2020
+14) Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
+du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 er décembre 2013 et A du 17 février
+2020 (FO 2020 N° 8) avec effet au 1er mars 2020
+15) Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011,
+modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 er décembre 2013 et
+A du 17 février 2020 (FO 2020 N° 8) avec effet au 1er mars 2020
+
+4
+
+132.07
 Assurance
 d'autorisation
 
-Art. 10b15) Si un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre
+Art. 10b16) Si un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre
 de l’AELE ou un travailleur détaché pour une durée supérieure à 90 jours
 ouvrables sur une année civile par une entreprise établie dans un Etat partie à
 l’ALCP ou un Etat membre de l’AELE produit une assurance d’autorisation (art.
 9, let. a), aucun émolument supplémentaire n'est prélevé.
 
-Droit de demeurer Art. 10c16) 1Les ressortissants d’un Etat qui n’est ni partie à l’ALCP, ni
+Droit de demeurer Art. 10c17) 1Les ressortissants d’un Etat qui n’est ni partie à l’ALCP, ni
 Membres Etat tiers membre de l’AELE, membres de la famille d’un ressortissant d’un Etat partie à
 de la famille d'un
 ressortissant d'un l’ALCP ou d’un Etat membre de l’AELE, ayant obtenu un droit de demeurer au
@@ -351,48 +370,30 @@ Etat partie de
 l'ALCP ou membre la Convention instituant l’AELE, paient un émolument de 65 francs pour
 de l'AELE
 
-l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en
-vertu de l’article 9, let. b ou e, et, d’autre part, à l’établissement et à la
-production de titres de séjour (art. 9a, let. a et 9b).
-
-13)
-
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
-er
-du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 décembre 2013
-14)
-Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et
-er
-modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 décembre 2013
-15)
-Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et
-er
-modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 décembre 2013
-16)
-er
-Introduit par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 décembre 2013
-
-4
-
-132.07
+l’ensemble des prestations liées à la procédure d’autorisation (art. 9, let. b ou
+e), à l’établissement et à la production du titre de séjour (art. 9a, let. a) et au
+relevé et à la saisie des données nécessaires au titre de séjour biométrique
+(art. 9b, let. a).
 2
 
-Pour les personnes précitées, célibataires et âgées de moins de 18 ans,
-l'émolument est de 30 francs pour l’ensemble des prestations liées, d’une part,
-à la procédure d’autorisation en vertu de l’article 9, lettre b ou e, et, d’autre
-part, à l’établissement et à la production de titres de séjour (art. 9a, let. a et
-9b).
+Les personnes précitées, célibataires et âgées de moins de 18 ans, paient un
+émolument de:
+- 30 francs pour l’ensemble des prestations liées à la procédure d’autorisation
+(art. 9, let. b ou e), à l’établissement et à la production du titre de séjour (art.
+9a, let. a) et au relevé et à la saisie des données nécessaires au titre de
+séjour biométrique (art. 9b, let. a);
+- 20 francs pour les prestations visées à l’article 9, lettres j et k.
 Emoluments de
 groupe
 
-Art. 10d17) Pour les décisions et les prestations concernant plus de douze
+Art. 10d18) Pour les décisions et les prestations concernant plus de douze
 personnes réunies, un émolument de groupe est perçu. Il s’élève au plus au
 montant correspondant à douze émoluments visés aux articles 9, let. a - k, 9c,
 10, 10a et 10c.
 
 Autres décisions
 
-Art. 1118) 1Pour les autres décisions ou prestations du service des migrations,
+Art. 1119) 1Pour les autres décisions ou prestations du service des migrations,
 les émoluments suivants sont perçus:
 Fr.
 a) refus d'une autorisation ............................................................ 100.– à 400.–
@@ -405,6 +406,20 @@ d) refus de renouvellement ou de prolongation d’une autorisation
 ou décision de renvoi................................................................ 100.– à 400.–
 e) décision de reconsidération ...................................................... 100.– à 400.–
 f) suspension provisoire de la décision de renvoi ......................... 100.–
+16)
+
+Introduit par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et
+modifié par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 er décembre 2013
+17) Introduit par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1er décembre 2013 et
+modifié par et A du 17 février 2020 (FO 2020 N° 8) avec effet au 1er mars 2020
+18) Introduit par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 er décembre 2013
+19) Teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat, A du 2 mai 2018 (FO
+2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018 et A du
+25 juin 2018 (FO 2018 N° 26) avec effet rétroactif au 5 mai 2018
+
+5
+
+132.07
 g) refus d’octroi du délai pendant lequel l’autorisation
 d’établissement d’un étranger séjournant hors de Suisse
 demeure valable ......................................................................
@@ -447,31 +462,19 @@ Abrogé.
 
 Droit fédéral
 
-Art. 12 Pour le surplus, l'ordonnance fédérale sur les émoluments perçus en
-application de la loi sur les étrangers est applicable.
+Art. 1220) Pour le surplus, l’ordonnance fédérale sur les émoluments perçus
+en application de la loi fédérale sur les étrangers et l’intégration (Oem-LEI) est
+applicable.
 
-17)
-18)
-
-er
-
-Introduit par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 décembre 2013
-Teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat, A du 2 mai 2018 (FO
-2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018 et A du
-25 juin 2018 (FO 2018 N° 26) avec effet rétroactif au 5 mai 2018
-
-5
-
-132.07
 Exécution
 
-Art. 1319) Le Département de l'économie et de l'action sociale est chargé de
+Art. 1321) Le Département de l'économie et de l'action sociale est chargé de
 l'exécution du présent arrêté.
 
 Abrogation
 
 Art. 14 L'arrêté fixant les taxes perçues en matière de police des étrangers,
-du 18 décembre 200220), est abrogé.
+du 18 décembre 200222), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -488,13 +491,13 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-19)
+20)
 
+Teneur selon A du 17 février 2020 (FO 2020 N° 8) avec effet au 1er mars 2020
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-20)
-FO 2002 N° 97
+(FO 2013 N° 31), avec effet au 1er août 2013.
+22) FO 2002 N° 97
+21)
 
 6
