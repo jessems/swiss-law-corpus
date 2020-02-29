@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/183273/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/200335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.11.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 25.02.2021
 
 RÈGLEMENT
 organique du Tribunal cantonal
@@ -21,9 +21,8 @@ organique du Tribunal cantonal
 du 13 novembre 2007
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 vu les articles 71 et 122 de la loi d'organisation judiciaire du 12 décembre 1979 (LOJV) [A]
-
 arrête
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 1
 
@@ -68,7 +67,7 @@ du président de la Chambre des avocats et de son suppléant (art. 12 LPAv [C] )
 
 b.
 
-du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg [D] ) ;
+du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg[D] ) ;
 
 c.
 
@@ -87,13 +86,11 @@ décembre 1980 sur les dossiers de police judiciaire [E] ) ;
 e.
 
 des trois membres de l'organe de conciliation et d'arbitrage prévu par la loi du 12 novembre 2001 sur
-le personnel de l'Etat de Vaud (art. 53 LPers-VD) [F] .
+le personnel de l'Etat de Vaud (art. 53 LPers-VD)[F] .
 [C] Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
-
-[D] Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
+[D] Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
 [E] Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
-
-[F] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[F] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 3
 
@@ -158,8 +155,7 @@ Président et vice-président du Tribunal cantonal
 
 1 Le président et le vice-président du Tribunal cantonal sont élus, parmi les juges à plein temps, sur une
 
-base volontaire, indépendamment de l'ancienneté. Ils sont rééligibles (art. 70 LOJV [A] ).
-
+base volontaire, indépendamment de l'ancienneté. Ils sont rééligibles (art. 70 LOJV[A] ).
 5
 8
 
@@ -168,7 +164,7 @@ Modifié par le règlement du 08.12.2015 entré en vigueur le 01.01.2016
 
 2
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Section II
 Art. 5
@@ -192,7 +188,7 @@ Art. 6
 
 a.
 
-sur les récusations (art. 50, al. 2 CPC[H] , 4a, al. 2 LVCPP [I] , 8a, al. 3, 5 et 7 CDPJ [J] , 22 LVLP [K] , 9 ss
+sur les récusations (art. 50, al. 2 CPC[H] , 4a, al. 2 LVCPP [I] , 8a, al. 3, 5 et 7 CDPJ [J] , 22 LVLP[K] , 9 ss
 LPA-VD [G] ) ;
 
 b.
@@ -202,22 +198,19 @@ sur la récusation du président de la Chambre des avocats ou de la Chambre du s
 
 c.
 
-sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg [D] ) ;
+sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg[D] ) ;
 
 d.
 
 sur l'interdiction de la représentation professionnelle à une personne pour de justes motifs
 (art. 44 LVLP).
 [C] Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
-
-[D] Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
+[D] Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
 [G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
 [H] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [I] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 [J] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-[K] Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
+[K] Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
 
 poursuite pour dettes et la faillite (BLV 280.05)
 
@@ -227,23 +220,21 @@ Art. 7
 Président du Tribunal cantonal
 Attributions juridictionnelles 5
 
-1 Outre ses compétences administratives (art. 39 RAOJ [L] ), le président du Tribunal cantonal est
+1 Outre ses compétences administratives (art. 39 RAOJ [B] ), le président du Tribunal cantonal est
 
 compétent pour :
 a.
 
-2
-5
-8
-10
-
 transmettre les demandes d'entraide judiciaire adressées à une autorité de la Confédération, d'un
-autre canton ou d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC) ;
+autre canton ou d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC[H]) ;
 
 Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
 Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+8
 Modifié par le règlement du 08.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 07.11.2017 entré en vigueur le 01.01.2018
+10 Modifié par le règlement du 07.11.2017 entré en vigueur le 01.01.2018
+2
+5
 
 3
 
@@ -262,7 +253,8 @@ d.
 
 2…
 
-[L] Règlement du 13.11.2007 d'administration de l'ordre judiciaire (BLV 173.01.3)
+[B] Règlement du 07.07.1992 d'administration de l'ordre judiciaire (BLV 173.01.3)
+[H] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Section IV
 
@@ -270,9 +262,9 @@ Cours et sections
 
 Art. 8
 1 Les cours et sections ont les compétences que les lois, décrets, arrêtés ou règlements leur attribuent.
-2 A défaut, la Cour plénière désigne la cour, section ou organe compétent (art. 71 LOJV [A] ).
+2 A défaut, la Cour plénière désigne la cour, section ou organe compétent (art. 71 LOJV[A] ).
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 9
 1 Les juges sont attribués à une ou plusieurs cours ou sections.
@@ -296,22 +288,22 @@ Art. 11
 2 En cas de besoin, le président de chaque cour ou section fait appel aux juges suppléants y rattachés.
 
 Art. 12
-1 Sauf disposition contraire, chaque cour ou section siège à trois juges (art. 67, al. 1 LOJV [A] ). Dans
+1 Sauf disposition contraire, chaque cour ou section siège à trois juges (art. 67, al. 1 LOJV[A] ). Dans
 
 tous les cas, elle ne comprend pas plus d'un juge cantonal suppléant.
+
+4
 
 2 En règle générale, les membres de chaque cour ou section, à l'exception du président, fonctionnent à
 
 tour de rôle comme juge rapporteur.
-
-4
 
 3 Sauf disposition contraire, les présidents de cour ou de section peuvent décider de siéger à cinq
 
 membres pour juger une cause importante ou de principe.
 4 Sont réservés les articles 27 et suivants.
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 13
 
@@ -358,37 +350,35 @@ Art. 16
 
 d) Préséance 5
 
-1 Le rang des juges cantonaux selon l'article 60 LOJV [A] détermine :
+1 Le rang des juges cantonaux selon l'article 60 LOJV[A] détermine :
+
+a.
 
 2
 5
 
-a.
-
 l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections
 (art. 9) et dans la désignation de la composition de la cour figurant en tête d'un jugement ou d'un
 arrêt (art. 238, al. 1, litt. a CPC[H] ) ;
-
-b.
-
-l'ordre des places et l'ordre de la délibération (art. 63) en Cour plénière.
 
 Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
 Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
 
 5
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+b.
 
+l'ordre des places et l'ordre de la délibération (art. 63) en Cour plénière.
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 [H] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 17
 
 Cour d'appel pénale 5
 
-1 La Cour d'appel pénale exerce les attributions prévues à l'article 79 LOJV [A] .
+1 La Cour d'appel pénale exerce les attributions prévues à l'article 79 LOJV[A] .
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 18
 
@@ -396,7 +386,7 @@ Chambre des recours civile 5, 9
 
 1 La Chambre des recours civile prononce sur les recours formés en application de l'article 319 CPC[H] ,
 
-ceux énumérés à l'article 73 LOJV [A] , ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ [J] ).
+ceux énumérés à l'article 73 LOJV[A] , ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ [J] ).
 2 ...
 
 3 Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en
@@ -409,17 +399,15 @@ registre du commerce (art. 85 LOJV, 7 de la loi sur le registre du commerce) ;
 b.
 
 registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant
-l'engagement du bétail et la tenue des registres[M] ) ;
+l'engagement du bétail et la tenue des registres[L] ) ;
 
 c.
 
 ...
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 [H] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [J] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-[M] Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres (BLV
+[L] Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres (BLV
 
 211.45.1)
 
@@ -441,7 +429,7 @@ Chambre des curatelles 1, 4, 5, 6
 
 1 La Chambre des curatelles est l'autorité de surveillance et de recours en matière de protection de
 
-l'adulte et de l'enfant (art. 76 LOJV [N] ).
+l'adulte et de l'enfant (art. 76 LOJV[A] ).
 
 5
 9
@@ -462,12 +450,11 @@ Modifié par le règlement du 18.12.2012 entré en vigueur le 01.01.2013
 1bis En matière d'enlèvement international d'enfants, la Chambre des curatelles est l'instance cantonale
 
 judiciaire unique chargée d'ordonner la procédure de retour d'enfants et des mesures de protection
-(art.7 LF-EEA) [O] .
+(art.7 LF-EEA) [M] .
 2 ...
 
-[N] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-
-[O] Loi fédérale du 21.12.2007 sur l’enlèvement international d’enfants et les Conventions de La
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[M] Loi fédérale du 21.12.2007 sur l’enlèvement international d’enfants et les Conventions de La
 
 Haye sur la protection des enfants et des adultes (RS 211.222.32)
 
@@ -475,9 +462,9 @@ Art. 23
 
 Cour civile
 
-1 La Cour civile exerce les attributions que désigne l'article 74 LOJV [A] .
+1 La Cour civile exerce les attributions que désigne l'article 74 LOJV[A] .
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 24
 
@@ -493,14 +480,14 @@ Art. 25
 
 Cour des poursuites et faillites
 
-1 La Cour des poursuites et faillites a les attributions que désigne l'article 75 LOJV [A] .
+1 La Cour des poursuites et faillites a les attributions que désigne l'article 75 LOJV[A] .
 2 A ce titre, elle est autorité de surveillance et de recours en matière de registre des pactes de réserve
 
 de propriété (art. 21 de l'ordonnance du 19 décembre 1910 concernant l'inscription des pactes de
-réserve de propriété [P] ).
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+réserve de propriété [N] ).
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
-[P] Ordonnance du 19.12.1910 concernant l'inscription des pactes de réserve de propriété (RS
+[N] Ordonnance du 19.12.1910 concernant l'inscription des pactes de réserve de propriété (RS
 
 211.413.1)
 
@@ -508,15 +495,15 @@ Art. 26
 
 Chambre des recours pénale 5, 7, 9
 
-1 La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV[Q]
+1 La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV[A]
 
 ; elle statue en outre
 sur les recours contre les décisions rendues par l'Office d'exécution des peines, contre les décisions
 rendues sur recours par le Service pénitentiaire, contre les décisions rendues par le Tribunal des
 mesures de contrainte en vertu de la loi d'application dans le Canton de Vaud de la législation fédérale
-sur les étrangers (art. 25 al. 3 et 30 LVLEtr[R] ) ainsi que sur tout recours au Tribunal cantonal en
+sur les étrangers (art. 25 al. 3 et 30 LVLEtr[O] ) ainsi que sur tout recours au Tribunal cantonal en
 matière pénale qui ne relève pas de la compétence d'une autre section.
-2 Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP [S] ).
+2 Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP[I] ).
 
 5
 7
@@ -528,13 +515,11 @@ Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
 
 7
 
-[Q] Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
-
-[R] Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[I] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[O] Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
 
 séjour et l'établissement des étrangers (BLV 142.11)
-
-[S] Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
 Art. 26bis
 
@@ -542,11 +527,11 @@ Président de la Chambre des recours pénale 9
 
 1 Le président de la Chambre des recours pénale exerce la haute surveillance sur les conditions de la
 
-détention et sur l'existence des raisons qui la justifient (art. 19 LVLEtr[R] ).
+détention et sur l'existence des raisons qui la justifient (art. 19 LVLEtr[O] ).
 
 2 Il est également l'autorité de réclamation au sens des articles 27 et 34 LVLEtr.
 
-[R] Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
+[O] Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
 
 séjour et l'établissement des étrangers (BLV 142.11)
 
@@ -588,6 +573,9 @@ Deuxième Cour de droit administratif et public
 
 1 La deuxième Cour de droit administratif et public connaît des recours dans les domaines suivants :
 
+9
+2
+
 -
 
 impôts et taxes (FI) ;
@@ -600,23 +588,20 @@ estimation fiscale des immeubles (EF) ;
 
 marchés publics (MP).
 
-Art. 30
-
-Troisième Cour de droit administratif et public 9
-
-1 La troisième Cour de droit administratif et public connaît des recours dans les domaines suivants :
-
-9
-2
-
 Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
 Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
 
 8
 
+Art. 30
+
+Troisième Cour de droit administratif et public 9, 12
+
+1 La troisième Cour de droit administratif et public connaît des recours dans les domaines suivants :
+
 -
 
-mesures administratives prises en application du titre deuxième de la LCR (CR)[T] ;
+mesures administratives prises en application du titre deuxième de la LCR (CR)[P] ;
 
 -
 
@@ -625,7 +610,7 @@ action sociale (PS) ;
 -
 
 séjour et établissement des étrangers, y compris les assignations à résidence et les interdictions de
-périmètre (art. 13 et 14 LVLEtr[R] ) ainsi que la mise en oeuvre des expulsions judiciaires et les
+périmètre (art. 13 et 14 LVLEtr[O] ) ainsi que la mise en oeuvre des expulsions judiciaires et les
 décisions sur leur report (art. 3 al. 1 ch. 3ter LVLEtr) (PE) ;
 
 -
@@ -640,11 +625,15 @@ décisions incidentes du juge instructeur (RE).
 
 à une autre autorité (GE).
 
-[R] Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
+3 Un juge de la troisième Cour de droit administratif et public statue sur les demandes d'observation au
+
+sens de l'article 39e LASV[Q] (PS).
+
+[O] Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
 
 séjour et l'établissement des étrangers (BLV 142.11)
-
-[T] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+[P] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+[Q] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 31
 
@@ -679,6 +668,15 @@ b.
 
 lorsqu'elle est appelée à trancher essentiellement des questions juridiques complexes.
 
+Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
+Modifié par le règlement du 25.02.2020 entré en vigueur le 01.03.2020
+11 Modifié par le règlement du 24.09.2019 entré en vigueur le 01.11.2019
+9
+
+12
+
+9
+
 2 Elle statue à deux juges et un assesseur ou un juge et deux assesseurs dans les autres cas. Le choix
 
 entre ces deux types de composition tient compte des critères suivants :
@@ -694,11 +692,6 @@ degré de complexité des questions juridiques à résoudre.
 4 Les assesseurs ayant la même spécialité sont désignés à tour de rôle, sous réserve de leur
 
 disponibilité.
-11
-
-Modifié par le règlement du 24.09.2019 entré en vigueur le 01.11.2019
-
-9
 
 Art. 34
 
@@ -754,6 +747,13 @@ b) Composition 2
 
 deux assesseurs, en fonction de la nécessité de connaissances techniques ou scientifiques, du degré
 de complexité de l'affaire ou de l'importance des questions juridiques à résoudre.
+
+2
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+
+10
+
 2 Un juge de la Cour des assurances sociales statue en tant que juge unique dans les causes
 
 mentionnées aux articles 94, alinéa 1 et 111, alinéa 1 LPA-VD [G] .
@@ -764,12 +764,6 @@ mentionnées aux articles 94, alinéa 1 et 111, alinéa 1 LPA-VD [G] .
 notifiées séparément, dans les cas prévus à l'article 74, alinéa 4 LPA-VD, applicable par renvoi de
 l'article 99 LPA-VD.
 [G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-2
-
-Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
-
-10
 
 Art. 38
 
@@ -784,10 +778,10 @@ Art. 39
 
 Cour d'appel civile 5
 
-1 La Cour d'appel civile exerce les attributions que lui confère l'article 84 LOJV [A] .
+1 La Cour d'appel civile exerce les attributions que lui confère l'article 84 LOJV[A] .
 2 ...
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 40
 
@@ -815,6 +809,15 @@ Greffe
 11
 
 1 Le greffe est au service des cours et sections du Tribunal cantonal.
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+11 Modifié par le règlement du 24.09.2019 entré en vigueur le 01.11.2019
+2
+5
+
+11
+
 2 Le greffe procède à la répartition des affaires entre les juges selon un tour de rôle qui tient compte du
 
 taux d'activité des juges de la cour.
@@ -835,17 +838,6 @@ absences telles que maladies, vacances, etc.;
 distribution selon le genre (homme/femme) en fonction de la nature du litige.
 
 4 Les cas connexes sont en principe traités par la même composition.
-
-2
-5
-11
-
-Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
-Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
-Modifié par le règlement du 24.09.2019 entré en vigueur le 01.11.2019
-
-11
-
 5 Si un membre d'une cour doit siéger dans une autre cour, le président de celle-ci le désigne après
 
 l'avoir consulté, cela en accord avec le président de la cour à laquelle il appartient.
@@ -882,6 +874,8 @@ avocats et de la Chambre des agents d'affaires brevetés.
 Art. 47
 1 Le premier greffier du Tribunal cantonal est responsable de la bibliothèque.
 
+12
+
 Chapitre II
 
 Procédure
@@ -891,12 +885,10 @@ Section I
 Dispositions communes
 
 Art. 48
-1 Si la loi ou le règlement n'en dispose pas autrement, l'ordre d'élection (art. 60 LOJV [A] ) détermine le
+1 Si la loi ou le règlement n'en dispose pas autrement, l'ordre d'élection (art. 60 LOJV[A] ) détermine le
 
 tour de rôle des juges, notamment dans les délibérations et les suppléances.
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-
-12
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Art. 49
 1 Toute cour ou section qui, à l'occasion d'une affaire qui lui est soumise, constate un manquement
@@ -936,6 +928,12 @@ ultérieur.
 Art. 54
 1 Les discussions et délibérations à huis clos sont tenues secrètes.
 
+5
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+
+13
+
 Section III
 
 Cour plénière
@@ -946,12 +944,6 @@ Art. 55
 
 Art. 56
 1 La cour siège à huis clos, sauf pour les assermentations.
-
-5
-
-Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
-
-13
 
 Art. 57
 1 Les dossiers des affaires soumises à la Cour plénière sont préalablement mis en circulation, sauf en
@@ -989,6 +981,8 @@ Quorum
 
 1 La Cour plénière délibère valablement lorsque la majorité des membres au moins sont présents.
 
+14
+
 Art. 65
 
 Mode de décision
@@ -1004,14 +998,11 @@ Mode de nomination
 
 1 Les nominations ont lieu au scrutin secret et à la majorité absolue des suffrages.
 2 Pour déterminer la majorité absolue, les bulletins blancs sont comptés.
-
-14
-
 3 Si, après deux tours de scrutin, il n'y a pas de majorité absolue, la Cour plénière surseoit à la
 
-nomination et procède selon l'article 25, alinéa 2 LOJV [A] .
+nomination et procède selon l'article 25, alinéa 2 LOJV[A] .
 
-[A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
 Section IV
 Art. 67
@@ -1053,6 +1044,14 @@ président, d'office ou sur réquisition, réunit tous les renseignements néces
 Art. 73
 1 La Chambre statue toujours à huis clos.
 
+5
+6
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 18.12.2012 entré en vigueur le 01.01.2013
+
+15
+
 Art. 74
 
 …5
@@ -1073,16 +1072,6 @@ Cour de droit administratif et public et Cour des assurances sociales 2
 
 publique si le juge instructeur a fixé des débats (art. 97 LPA-VD [G] ). Elles délibèrent à huis clos.
 [G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-5
-6
-2
-
-Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
-Modifié par le règlement du 18.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
-
-15
 
 Section V
 
@@ -1112,6 +1101,16 @@ communiqués d'office aux parties, dans toute leur teneur.
 Art. 80
 1 Les procès-verbaux et jugements ou arrêts sont classés en onglets ou registres.
 
+5
+2
+9
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
+
+16
+
 Chapitre III
 Art. 81
 
@@ -1123,28 +1122,18 @@ Art. 81a
 
 Disposition transitoire
 
-1 La Cour de cassation pénale et le Tribunal d'accusation, tels que régis par les articles 17 et 26 ROTC
+1 La Cour de cassation pénale et le Tribunal d'accusation, tels que régis par les articles 17 et 26 ROTC[R]
 
 dans leur teneur en vigueur jusqu'au 31 décembre 2010, restent compétents pour statuer sur les
-recours soumis au Code de procédure pénale du 12 septembre 1967 (CPP-VD [S] ).
+recours soumis au Code de procédure pénale du 12 septembre 1967 (CPP-VD[I] ).
 
 2 La première et la seconde Chambre des recours, telles que régies par les articles 18 à 20 ROTC dans
 
 leur teneur en vigueur jusqu'au 31 décembre 2010, restent compétentes pour statuer sur les recours
-soumis au Code de procédure civile du 14 décembre 1966 (CPC-VD[H] ).
-[H] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-[S] Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-
-9
-2
-5
-
-Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
-Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
-Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
-
-16
+soumis au Code de procédure civile du 14 décembre 1966 (CPC-VD[J] ).
+[I] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[J] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[R] Règlement organique du Tribunal cantonal du 13.11.2007 ( BLV 173.31.1)
 
 Chapitre IV
 
@@ -1153,5 +1142,11 @@ Disposition finale
 Art. 82
 1 Le présent règlement entre en vigueur le 1er janvier 2008.
 2 Il abroge le règlement organique du Tribunal cantonal du 7 juillet 1992.
+
+2
+5
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
 
 17
