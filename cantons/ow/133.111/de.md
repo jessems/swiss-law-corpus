@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/65693/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. Mai 2018)
+vom 4. Juni 2002 (Stand 1. März 2020)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -36,8 +36,8 @@ Protokoll und offizielle Anlässe,
 4.
 Amtsblatt,
 5. * Ausweisschriften und Beglaubigungen,
-6.
-Weibel- und Kurierdienste;
+6. * Weibel- und Kurierdienste,
+7. * Schutz des Wappens, der Fahne und der anderen Hoheitszeichen des Kantons;
 b.
 Rechtsdienst:
 1.
@@ -49,12 +49,7 @@ Gesetzessammlung und Gesetzestechnik,
 Beschwerdeinstruktion,
 4.
 Wahlen und Abstimmungen (Durchführung);
-c.
-Staatsarchiv:
-1.
-Archivierung der Unterlagen und archivische Information und
-Dokumentation von Kantonsrat, Regierungsrat und kantonaler
-Verwaltung sowie (teilweise) der Gerichte,
+
 1)
 
 GDB 133.11
@@ -62,11 +57,17 @@ GDB 133.11
 OGS 2002, 33
 
 133.111
-2.
+c.
 
+Staatsarchiv:
+1.
+Archivierung der Unterlagen und archivische Information und
+Dokumentation von Kantonsrat, Regierungsrat und kantonaler
+Verwaltung sowie (teilweise) der Gerichte,
+2.
 Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften,
-3.
-Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen Körperschaften und Privaten;
+3. * Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen Körperschaften und Privaten,
+4. * Führung des Wappenregisters;
 d.
 Finanzkontrolle:
 1.
@@ -104,15 +105,14 @@ Dem Finanzdepartement (FD) sind folgende Aufgabenbereiche zugeteilt:
 a. * Departementssekretariat:
 1. * …
 2. * E-Government;
-b.
-Personalamt:
-1. * Personalwesen u.a. mit: Personaladministration und -rekrutierung, Personalrecht, Personalinformation, Personalentwicklung, Lehrlinge, Personenversicherungen, berufliche Vorsorge,
-
 2
 
 133.111
-2.
+b.
 
+Personalamt:
+1. * Personalwesen u.a. mit: Personaladministration und -rekrutierung, Personalrecht, Personalinformation, Personalentwicklung, Lehrlinge, Personenversicherungen, berufliche Vorsorge,
+2.
 Verwaltungsorganisation mit: Führungsstruktur und -instrumente, Organisationsentwicklung;
 c.
 Finanzverwaltung:
@@ -159,12 +159,14 @@ Kranken- und Unfallversicherung,
 9.
 Bewilligungen für Berufe der Gesundheitspflege,
 10. Bestattungen,
-11. Tierschutz,
-12. Kontrolle Lebensmittel und Gebrauchsgegenstände (eingeschlossen Tierhaltung und Schlachtung, Laboratorium),
-
 3
 
 133.111
+11.
+12.
+
+Tierschutz,
+Kontrolle Lebensmittel und Gebrauchsgegenstände (eingeschlossen Tierhaltung und Schlachtung, Laboratorium),
 13. * Tierseuchenbekämpfung (eingeschlossen Viehhandel, Hundehaltung), Fleischhygiene,
 14. * Prämienverbilligung in der Krankenversicherung.
 2
@@ -209,35 +211,27 @@ Bürgerrecht,
 10. * Aufsicht über Gemeinden, Korporationen, Teilsamen und Alpgenossenschaften, Flurgenossenschaften (ohne technische
 Aufsicht) und Wasserversorgungsgenossenschaften (ohne
 technische Aufsicht), ohne Wuhrgenossenschaften,
-11. * Zivilrecht mit: zivilrechtliche Verhältnisse (Zivilstand, Namensänderung), Schlichtungswesen (unter Vorbehalt der Aufsicht
-durch das Obergericht),
 4
 
 133.111
-
-c. *
-
-d. *
-e. *
-f.
-
-g. *
-
+11. * Zivilrecht mit: zivilrechtliche Verhältnisse (Zivilstand, Namensänderung), Schlichtungswesen (unter Vorbehalt der Aufsicht
+durch das Obergericht),
 12. Einwohnerkontrolle,
 13. * Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht
 durch das Obergericht),
 14. öffentliche Versteigerung,
 15. Sekretariat Steuerrekurskommission,
 16. * Opferhilfe (Entschädigung und Genugtuung);
-Kantonspolizei:
+c. * Kantonspolizei:
 1.
 Kantonspolizei mit: Kriminal- sowie Verkehrs- und Sicherheitspolizei, Handel mit Waffen, Munition und Sprengstoffen,
 2. * Militär und Bevölkerungsschutz mit: Koordination der Partnerorganisationen im Bevölkerungsschutz, Militärverwaltung (mit
 Kreiskommando, Wehrpflichtersatz, Zeughausverwaltung), Zivilschutz; Feuerwehr, Feuerpolizei (Massnahmen bei erhöhter
 Brandgefahr), Feuerwehrkasse;
 3. * Straf- und Massnahmenvollzug, Bewährungshilfe, Gefängnisverwaltung,
-…
-…
+d. * …
+e. * …
+f.
 Sozialamt:
 1. * Sozialhilfe mit: Koordination privater und öffentlicher sozialer
 Tätigkeiten, Aufsicht über die öffentliche Sozialhilfe, Beiträge
@@ -252,14 +246,15 @@ Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekind
 Betreuung für Asylsuchende und Flüchtlinge,
 8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
 7. * …
-Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
+
+5
+
+133.111
+g. * Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
 1.
 Strafverfolgung,
 2.
 häusliche Gewalt;
-5
-
-133.111
 2
 
 Dem Sicherheits- und Justizdepartement sind zugewiesen: *
@@ -304,17 +299,19 @@ Statistik,
 8. * Grundstückerwerb durch Personen im Ausland,
 9. * Grundbuch und Vermessung,
 10. * GIS-Koordination, Landinformationssystem,
-11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
-Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen,
-Angebotsbestellungen und -vereinbarungen, Fahrplanwesen,
-Tarifverbund;
+
 6
 
 133.111
+
 c.
 
 d.
 
+11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
+Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen,
+Angebotsbestellungen und -vereinbarungen, Fahrplanwesen,
+Tarifverbund;
 Amt für Arbeit:
 1.
 Arbeitsrecht, Arbeitsmarkt,
@@ -343,17 +340,15 @@ Agrarpolitik,
 2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie, Tierund Gewässerschutz in der Landwirtschaft, Bodenschutz in der
 Landwirtschaft, Hauswirtschaft (Beratung im ländlichen Raum),
 3. * Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
+7
+
+133.111
 4. * …
 5.
 Bodenrecht und Pachtrecht,
 6.
 Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
-
-7
-
-133.111
 7.
-
 Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und
 quantitativer Gewässerschutz, Bodenschutz, umweltgefährdende Stoffe, Organismen,
 8.
@@ -398,6 +393,10 @@ Logopädischer Dienst,
 Lehrerinnen- und Lehrerberatung,
 8.
 Kantonsschule, Mittelschulen;
+
+8
+
+133.111
 c. * Amt für Berufsbildung:
 1.
 Lehraufsicht,
@@ -407,9 +406,6 @@ berufliche Grundausbildung, Berufsmaturität,
 berufsorientierte und allgemeine Weiterbildung,
 4.
 Berufs- und Weiterbildungsberatung;
-8
-
-133.111
 d. * Amt für Kultur und Sport:
 1.
 Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie,
@@ -452,19 +448,18 @@ Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben);
 c. * Amt für Wald und Landschaft:
 1.
 Waldentwicklung,
-2.
-Waldnutzung und Waldpflege,
-3.
-Strukturverbesserungen,
-4.
-Aus- und Weiterbildung des Forstpersonals, Beratung der
-Waldeigentümer,
-
 9
 
 133.111
-5.
+2.
+3.
+4.
 
+Waldnutzung und Waldpflege,
+Strukturverbesserungen,
+Aus- und Weiterbildung des Forstpersonals, Beratung der
+Waldeigentümer,
+5.
 Förderungsmassnahmen (forstliche Beiträge und Investitionskredite),
 6.
 Forstschutz, Vollzug Stoffverordnung, Bodenschutz im Wald,
@@ -576,7 +571,8 @@ seit 1. Januar 2014 (OGS 2013, 28),
 - Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS
 2016, 56),
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
-- Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7)
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
+- Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2)
 
 13
 
@@ -1583,6 +1579,38 @@ OGS 2018, 7
 
 01.05.2018
 
+eingefügt
+
+OGS 2018, 7
+
+01.03.2020
+
+01.03.2020
+
+geändert
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
+eingefügt
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
+geändert
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
 Art. 3 Abs. 1,
 b., 8.
 Art. 2 Abs. 1,
@@ -1613,10 +1641,18 @@ Art. 4 Abs. 1,
 d., 9.
 Art. 4 Abs. 1,
 d., 10.
+Art. 1 Abs. 1,
+a., 6.
+Art. 1 Abs. 1,
+a., 7.
+Art. 1 Abs. 1, c.,
+3.
+Art. 1 Abs. 1, c.,
+4.
 
 eingefügt
 
-OGS 2018, 7
+OGS 2020, 2
 
 18
 
@@ -1638,6 +1674,14 @@ Art. 1 Abs. 1,
 a., 2.
 Art. 1 Abs. 1,
 a., 5.
+Art. 1 Abs. 1,
+a., 6.
+Art. 1 Abs. 1,
+a., 7.
+Art. 1 Abs. 1, c.,
+3.
+Art. 1 Abs. 1, c.,
+4.
 Art. 1 Abs. 1,
 d., 4.
 Art. 1 Abs. 1, e.
@@ -1663,14 +1707,6 @@ d., 3.
 Art. 2 Abs. 1, e.
 Art. 2 Abs. 1,
 e., 1.
-Art. 2 Abs. 1,
-e., 13.
-Art. 2 Abs. 1,
-e., 14.
-Art. 2 Abs. 2
-Art. 2 Abs. 2
-Art. 3
-Art. 3 Abs. 1
 
 04.06.2002
 10.06.2008
@@ -1691,6 +1727,38 @@ OGS 2008, 49
 geändert
 
 OGS 2008, 49
+
+01.03.2020
+
+01.03.2020
+
+geändert
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
+eingefügt
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
+geändert
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
+eingefügt
+
+OGS 2020, 2
 
 10.06.2008
 
@@ -1792,42 +1860,6 @@ geändert
 OGS 2008, 49
 OGS 2010, 96
 
-13.03.2012
-
-01.07.2012
-
-geändert
-
-OGS 2012, 24
-
-13.03.2012
-
-01.07.2012
-
-eingefügt
-
-OGS 2012, 24
-
-18.10.2005
-10.06.2008
-10.06.2008
-10.06.2008
-
-01.01.2006
-01.07.2008
-01.07.2008
-01.07.2008
-
-geändert
-geändert
-Titel geändert
-geändert
-
-OGS 2005, 70
-OGS 2008, 49
-OGS 2008, 49
-OGS 2008, 49
-
 19
 
 133.111
@@ -1842,6 +1874,14 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 2 Abs. 1,
+e., 13.
+Art. 2 Abs. 1,
+e., 14.
+Art. 2 Abs. 2
+Art. 2 Abs. 2
+Art. 3
+Art. 3 Abs. 1
 Art. 3 Abs. 1,
 a., 1.
 Art. 3 Abs. 1,
@@ -1876,20 +1916,45 @@ Art. 3 Abs. 1, c.,
 2.
 Art. 3 Abs. 1, c.,
 2.
-Art. 3 Abs. 1, c.,
-2.
-Art. 3 Abs. 1, c.,
-3.
-Art. 3 Abs. 1, d.
-Art. 3 Abs. 1, e.
-Art. 3 Abs. 1, e.
 
-10.06.2008
+13.03.2012
 
-01.07.2008
+01.07.2012
 
 geändert
 
+OGS 2012, 24
+
+13.03.2012
+
+01.07.2012
+
+eingefügt
+
+OGS 2012, 24
+
+18.10.2005
+10.06.2008
+10.06.2008
+10.06.2008
+10.06.2008
+
+01.01.2006
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2008
+
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+OGS 2005, 70
+OGS 2008, 49
+OGS 2008, 49
+OGS 2008, 49
 OGS 2008, 49
 
 11.08.2009
@@ -2020,38 +2085,6 @@ geändert
 
 OGS 2008, 49
 
-02.12.2008
-
-01.01.2009
-
-geändert
-
-OGS 2008, 103
-
-25.10.2016
-
-01.11.2016
-
-eingefügt
-
-OGS 2016, 56
-
-16.06.2003
-21.09.2004
-10.06.2008
-
-01.06.2003
-01.01.2005
-01.07.2008
-
-aufgehoben
-geändert
-aufgehoben
-
-OGS 2003, 23
-OGs 2004, 57
-OGS 2008, 49
-
 20
 
 133.111
@@ -2066,6 +2099,13 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 3 Abs. 1, c.,
+2.
+Art. 3 Abs. 1, c.,
+3.
+Art. 3 Abs. 1, d.
+Art. 3 Abs. 1, e.
+Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, f.,
 1.
 Art. 3 Abs. 1, f.,
@@ -2100,21 +2140,41 @@ Art. 4 Abs. 1,
 a., 4.
 Art. 4 Abs. 1,
 b., 5.
-Art. 4 Abs. 1,
-b., 7.
-Art. 4 Abs. 1,
-b., 7.
-Art. 4 Abs. 1,
-b., 8.
-Art. 4 Abs. 1,
-b., 9.
 
-26.06.2012
+02.12.2008
 
-01.01.2013
+01.01.2009
 
 geändert
 
+OGS 2008, 103
+
+25.10.2016
+
+01.11.2016
+
+eingefügt
+
+OGS 2016, 56
+
+16.06.2003
+21.09.2004
+10.06.2008
+26.06.2012
+
+01.06.2003
+01.01.2005
+01.07.2008
+01.01.2013
+
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+OGS 2003, 23
+OGs 2004, 57
+OGS 2008, 49
 OGS 2012, 48
 
 21.09.2004
@@ -2245,38 +2305,6 @@ aufgehoben
 
 OGS 2008, 49
 
-18.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 70
-
-10.06.2008
-
-01.07.2008
-
-geändert
-
-OGS 2008, 49
-
-18.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 70
-
-18.10.2005
-
-01.01.2006
-
-eingefügt
-
-OGS 2005, 70
-
 21
 
 133.111
@@ -2291,6 +2319,14 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 4 Abs. 1,
+b., 7.
+Art. 4 Abs. 1,
+b., 7.
+Art. 4 Abs. 1,
+b., 8.
+Art. 4 Abs. 1,
+b., 9.
 Art. 4 Abs. 1,
 b., 10.
 Art. 4 Abs. 1,
@@ -2325,13 +2361,38 @@ Art. 5 Abs. 1, b.
 Art. 5 Abs. 1,
 b., 1.
 Art. 5 Abs. 1, c.
-Art. 5 Abs. 1, d.
-Art. 5 Abs. 1, e.
-Art. 6
-Art. 6 Abs. 1, a.
-Art. 6 Abs. 1, a.
-Art. 6 Abs. 1,
-a., 1.
+
+18.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 70
+
+10.06.2008
+
+01.07.2008
+
+geändert
+
+OGS 2008, 49
+
+18.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 70
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+OGS 2005, 70
 
 18.10.2005
 
@@ -2466,36 +2527,12 @@ OGS 2010, 5
 OGS 2008, 49
 
 09.02.2010
-09.02.2010
-09.02.2010
-21.09.2004
-18.10.2005
-10.06.2008
-14.12.2010
 
 01.07.2010
-01.07.2010
-01.07.2010
-01.01.2005
-01.01.2006
-01.07.2008
-01.01.2011
 
 geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-aufgehoben
 
 OGS 2010, 5
-OGS 2010, 5
-OGS 2010, 5
-OGS 2004, 57
-OGS 2005, 70
-OGS 2008, 49
-OGS 2010, 96
 
 22
 
@@ -2511,6 +2548,13 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 5 Abs. 1, d.
+Art. 5 Abs. 1, e.
+Art. 6
+Art. 6 Abs. 1, a.
+Art. 6 Abs. 1, a.
+Art. 6 Abs. 1,
+a., 1.
 Art. 6 Abs. 1,
 a., 2.
 Art. 6 Abs. 1,
@@ -2541,6 +2585,34 @@ Art. 6 Abs. 1,
 d., 6.
 Art. 6 Abs. 1,
 d., 7.
+
+09.02.2010
+09.02.2010
+21.09.2004
+18.10.2005
+10.06.2008
+14.12.2010
+
+01.07.2010
+01.07.2010
+01.01.2005
+01.01.2006
+01.07.2008
+01.01.2011
+
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+aufgehoben
+
+OGS 2010, 5
+OGS 2010, 5
+OGS 2004, 57
+OGS 2005, 70
+OGS 2008, 49
+OGS 2010, 96
 
 20.10.2009
 
