@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/183683/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/211204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2015 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2020 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 21.12.2021
 
 RÈGLEMENT
 850.61.1
@@ -22,7 +22,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées
 (LAIH)[A]
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 [A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
 
@@ -36,10 +35,14 @@ Champ d'application
 
 1 Le présent règlement fixe les modalités d'application de la loi sur les mesures d'aide et d'intégration
 
-pour personnes handicapées (ci-après : la loi), en précisant notamment la nature, les conditions et le
+pour personnes handicapées (ci-après : la loi[A]), en précisant notamment la nature, les conditions et le
 financement des prestations prévues par cette loi, ainsi que leur surveillance par le département en
 charge des affaires sociales (ci-après : le département).
 2 Les dispositions légales de droit fédéral en la matière sont réservées.
+
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
 
 Art. 2
 
@@ -58,11 +61,11 @@ intercantonale relative aux institutions sociales[B] .
 sociales et de l'hébergement veillent à coordonner leurs subventions en faveur de l'intégration sociale
 des personnes en situation de handicap, dans le respect des programmes dont ils sont responsables et
 qu'ils veillent à promouvoir.
+1
+
 [B] Aux termes de l'article 10 de la convention intercantonale relative aux institutions sociales :
 
 "chaque canton contractant désigne un office de liaison"
-
-1
 
 Art. 3
 
@@ -135,12 +138,11 @@ les prestations socio-thérapeutiques, individuelles ou de groupes.
 
 bénéficiaire, en fonction de ses besoins et, le cas échéant, en application des prescriptions médicales
 dont il fait l'objet. Elle comprend également les interventions de prévention.
+2
+
 3 Les établissements socio-éducatifs peuvent s'appuyer sur l'offre de prestations sociales et médicales
 
 externe, afin de maintenir et favoriser les liens avec les réseaux d'accompagnement externes.
-
-2
-
 4 D'autres prestations peuvent être reconnues par le département.
 
 Art. 7
@@ -212,11 +214,11 @@ sa problématique, un salaire inférieur au revenu d'insertion et que les presta
 ne permettent pas d'atteindre ce montant minimum. La demande d'indemnisation doit être présentée
 préalablement chaque année au département.
 
+3
+
 3 Le département peut déléguer la délivrance de ces prestations à un organisme, un atelier, un centre
 
 de jour ou une institution.
-
-3
 
 Art. 11
 
@@ -308,6 +310,8 @@ d.
 
 les prestations fournies ;
 
+4
+
 e.
 
 les conditions financières ;
@@ -315,8 +319,6 @@ les conditions financières ;
 f.
 
 l'organisation de la structure ;
-
-4
 
 g.
 
@@ -399,11 +401,11 @@ Renouvellement de l'autorisation
 
 dirigeant de l'établissement concerné dans un délai de six mois précédant l'échéance de l'autorisation
 en vigueur.
+5
+
 2 Le département précise les informations qui doivent lui être fournies pour le renouvellement de
 
 l'autorisation.
-
-5
 
 3 Toute modification de la capacité d'accueil, toute modification du but et tout projet de transformation
 
@@ -419,7 +421,10 @@ condition de délivrance de l'autorisation n'est plus remplie. Dans ce cas, il i
 l'établissement socio-éducatif remédie à la situation.
 2 Au terme du délai imparti, si l'établissement socio-éducatif n'a pas démontré qu'il remplit à nouveau
 
-toutes les conditions posées par la loi, le département notifie une décision de retrait de l'autorisation.
+toutes les conditions posées par la loi[A], le département notifie une décision de retrait de l'autorisation.
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
 
 Art. 19
 
@@ -475,6 +480,8 @@ f.
 
 attestation de l'Office des poursuites du lieu de domicile de moins de 3 mois.
 
+6
+
 3 La personne concernée par la demande d'autorisation de diriger est tenue de transmettre tout
 
 renseignement ou justificatif nécessaire au traitement de la demande d'autorisation.
@@ -482,8 +489,6 @@ renseignement ou justificatif nécessaire au traitement de la demande d'autorisa
 [A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
 
 BLV 850.61)
-
-6
 
 Art. 22
 
@@ -549,6 +554,8 @@ délivrées aux bénéficiaires.
 
 égard.
 
+7
+
 Art. 27
 
 Objet de la surveillance
@@ -558,8 +565,6 @@ Objet de la surveillance
 a.
 
 l'organisation de la structure et de sa direction ;
-
-7
 
 b.
 
@@ -637,6 +642,8 @@ d.
 
 l'affectation des dons et réserves.
 
+8
+
 Art. 29
 
 Modalités de la surveillance de la qualité et de la sécurité
@@ -648,8 +655,6 @@ principe une fois par an.
 2 Le département est habilité à procéder sans préavis à l'inspection des établissements, notamment
 
 lorsque l'efficacité du contrôle en dépend.
-
-8
 
 3 Si la présence de la direction est requise lors de l'inspection, le service l'en informe au préalable.
 
@@ -695,42 +700,48 @@ Aide individuelle
 
 Art. 32
 
-Aide individuelle - modalités
+Aide individuelle - modalités 1
 
 1 La personne souhaitant être accueillie en établissement socio-éducatif dépose auprès du
 
 département une demande d'aide individuelle, dans laquelle elle détaillera l'ensemble de ses dépenses
 et ressources (revenu et fortune).
+1bis La décision d'aide individuelle est prise pour l'année en cours sur la base du prix journalier de
+
+l'établissement et de la contribution personnelle du bénéficiaire telle que définie à l'article 33 du
+présent règlement. Elle est révisée chaque année.
+
 2 La personne concernée autorise le département à vérifier l'exactitude des données fournies. La
 
 confidentialité des données est garantie.
+
+1
+
+Modifié par le règlement du 18.11.2020 entré en vigueur le 01.03.2020
+
+9
 
 3 Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives du service.
 
 Art. 33
 
-Contribution personnelle (art. 39 LAIH)
+Contribution personnelle (art. 39 LAIH) 1
 
 a) Calcul
 
-1 La contribution personnelle est calculée :
+1 Sont notamment pris en compte pour le calcul de la contribution personnelle, les éléments de fortune
 
+et de revenus suivants :
 a.
 
-en tenant compte du revenu déterminant unifié (RDU) au sens de la loi du 9 novembre 2010 sur
-l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation (ciaprès : LHPS)[C] et de son règlement d'application du 30 mai 2012 (ci-après : RLHPS)[D] pour toutes
-les personnes qui ne sont pas au bénéfice de prestations complémentaires AVS/AI ;
+...
 
 b.
 
-en tenant compte des éléments suivants, sous déduction d'un montant fixé par le département pour
-les dépenses personnelles de la personne au bénéfice de prestations complémentaires :
-
-9
-
+...
 1.
 
-un pourcentage du salaire selon le barème établi par le département ;
+un pourcentage du salaire ;
 
 2.
 
@@ -750,53 +761,30 @@ autres rentes ;
 
 6.
 
-forfait éventuel des caisses maladie ;
+...
 
 7.
 
-montant correspondant à celui déduit par les prestations complémentaires en raison de la
-fortune mobilière ;
+rendement de la fortune mobilière et immobilière ;
 
 8.
 
 totalité des autres ressources.
 
-2 Les directives du service précisent les modalités de calcul en cas de fortune immobilière.
-3 La contribution personnelle s'élève au maximum au montant du prix de revient journalier.
-4 Le montant pour frais personnels et besoins inhérents à la personne est déterminé par les directives
+2 Pour le surplus, le département précise par voie de directives les modalités de calcul et les montants
 
-du service.
+admis.
 
-[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-[D] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
+3 La contribution personnelle s'élève au maximum au montant fixé dans la directive de la DGCS.
+4 ...
 
 Art. 34
 
-b) Revenu déterminant unifié (RDU)
+Revenu déterminant 1
 
-1 Les décisions d'aide individuelle sont prises pour l'année en cours sur la base de la situation
-
-personnelle et financière au sens des principes de la LHPS[C] et des articles 5 et 6 du RLHPS[D] .
-2 Elles sont révisées chaque année.
-3 En présence d'une situation financière réelle s'écartant de 3 % de la dernière décision de taxation
-
-définitive disponible ou des déclarations précédentes du requérant, le département se fonde sur cette
-situation et calcule le revenu déterminant sur la base des pièces justificatives, conformément au
-RLHPS.
-[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-[D] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
+1 ...
+2 ...
+3 ...
 
 Art. 35
 
@@ -806,11 +794,14 @@ Placement hors canton
 
 pas de répondre aux besoins du bénéficiaire ou s'avèrent moins adaptées ou lorsque le placement est
 approprié au vue des liens étroits que celui-ci entretient hors canton.
-10
-
 2 Une demande doit être présentée au département, qui se détermine avant toute admission, en tenant
 
 compte de l'indication posée par le dispositif cantonal d'indication, selon l'article 37 RLAIH.
+1
+
+Modifié par le règlement du 18.11.2020 entré en vigueur le 01.03.2020
+
+10
 
 Section II
 Art. 36
@@ -854,10 +845,10 @@ d'indication et de suivi, ainsi que les procédures d'urgence.
 
 4 Afin de garantir le principe instauré à l'article 2 de la loi fédérale sur les institutions destinées à
 
-promouvoir l'intégration des personnes invalides (LIPPI)[E] , le département peut soumettre à accord
+promouvoir l'intégration des personnes invalides (LIPPI)[C] , le département peut soumettre à accord
 préalable l'accès à une prestation d'hébergement dans un établissement socio-éducatif vaudois d'une
 personne non domiciliée sur son territoire.
-[E] Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des
+[C] Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des
 
 personnes invalides (RS 831.26)
 
@@ -1036,7 +1027,7 @@ fournies et la spécificité de la structure d'accueil, selon les directives du 
 
 Art. 44
 
-Traitement des excédents de charges et de produits des établissements socioéducatifs – Excédents de produits (art. 43b LAIH)[F]
+Traitement des excédents de charges et de produits des établissements socioéducatifs – Excédents de produits (art. 43b LAIH)[D]
 
 1 Les excédents de produits reconnus par le département dépassant 3 % du total des charges nettes
 
@@ -1063,7 +1054,7 @@ département.
 L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2018 (Voir arrêté
 du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à
 l'article 44 du RLAIH, RL 850.61.1).
-[F] Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de
+[D] Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de
 
 réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur
 les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
@@ -1095,9 +1086,9 @@ partie du déficit.
 
 l'établissement socio-éducatif.
 
-4 Les directives du département précisent les autres modalités.
-
 14
+
+4 Les directives du département précisent les autres modalités.
 
 Art. 46
 
