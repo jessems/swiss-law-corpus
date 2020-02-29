@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/5454/show_as_json"
+version: "2020-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewässergesetz
 
 (GewG)
 
-vom 18.12.2009 (Fassung in Kraft getreten am 01.01.2013)
+vom 18.12.2009 (Fassung in Kraft getreten am 01.03.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -408,7 +408,7 @@ beschliesst:
 
 <sup>1</sup> Die jährliche Grundgebühr dient der Finanzierung:
 
-- a) der Fixkosten (Schuldentilgung und Zinsen) und der später anfallenden Kosten für den Werterhalt der Abwasseranlagen;
+- a) der Fixkosten für den Werterhalt der Abwasseranlagen (Abschreibung, Zinsen und Spezialfinanzierung);
 - b) der Kosten für die im GEP vorgesehenen Abwasseranlagen (Groberschliessung).
 
 <sup>2</sup> Bei bestehenden Abwasseranlagen wird die Gebühr aufgrund ihrer Lebensdauer und des aktuellen Ersatzwertes gemäss GEP berechnet.
@@ -647,15 +647,17 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 31.05.2010 | Art. 61 | geändert | 01.01.2011 | 2010_066 |
 | 08.09.2011 | Art. 56 | geändert | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 56 | geändert | 01.01.2013 | 2012_016 |
+| 04.02.2020 | Art. 42 Abs. 1, a) | geändert | 01.03.2020 | 2020_015 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 42 Abs. 1, a) | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 56 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 56 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 61 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^2]: Datum des Inkrafttretens: 1. Januar 2011 (StRB 23.2.2010).

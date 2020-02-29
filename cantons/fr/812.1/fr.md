@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/5454/show_as_json"
+version: "2020-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les eaux
 
 (LCEaux)
 
-du 18.12.2009 (version entrée en vigueur le 01.01.2013)
+du 18.12.2009 (version entrée en vigueur le 01.03.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -408,7 +408,7 @@ Décrète:
 
 <sup>1</sup> La taxe de base annuelle sert à couvrir:
 
-- a) les frais fixes (amortissement des dettes, intérêts) et ensuite le maintien de la valeur des installations d'évacuation et d'épuration des eaux;
+- a) les frais fixes relatifs au maintien de la valeur des installations d'évacuation et d'épuration des eaux (amortissement, intérêt et financement spécial);
 - b) les coûts pour les installations d'évacuation et d'épuration des eaux (équipement de base) à réaliser selon le PGEE.
 
 <sup>2</sup> Pour les installations d'évacuation et d'épuration des eaux existantes, elle est calculée en fonction de leur durée de vie et de leur valeur actuelle de remplacement fondées sur le PGEE.
@@ -647,15 +647,17 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 31.05.2010 | Art. 61 | modifié | 01.01.2011 | 2010_066 |
 | 08.09.2011 | Art. 56 | modifié | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 56 | modifié | 01.01.2013 | 2012_016 |
+| 04.02.2020 | Art. 42 al. 1, a) | modifié | 01.03.2020 | 2020_015 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 42 al. 1, a) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 56 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 56 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 61 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+[^1]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2011 (ACE 23.2.2010).
