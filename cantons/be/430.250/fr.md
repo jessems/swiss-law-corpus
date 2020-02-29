@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/117008/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/209852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le statut du corps enseignant * (LSE)
-du 20.01.1993 (état au 01.08.2017)
+du 20.01.1993 (état au 01.03.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -26,12 +26,10 @@ Art. 1
 Objet, droit complémentaire *
 1
 La présente loi définit le statut des enseignants et des enseignantes des
-classes et établissements visés à l’article 2 et fixe les principes présidant au
-financement. *
+classes et établissements visés à l’article 2 et fixe les principes présidant au financement. *
 2
 
-La législation cantonale sur le personnel s’applique pour autant que la
-présente loi, ses dispositions d’exécution ou la législation spéciale ne prévoient
+La législation cantonale sur le personnel s’applique pour autant que la présente loi, ses dispositions d’exécution ou la législation spéciale ne prévoient
 pas de dispositions. *
 Art. 2
 Champ d'application général *
@@ -46,10 +44,8 @@ f* …
 g * des écoles professionnelles cantonales ou subventionnées par le canton;
 h * des écoles supérieures cantonales.
 2
-Elle s’applique également au corps enseignant et à d’autres personnes
-exerçant des fonctions au sein de la direction d’un établissement scolaire ou
-dans des projets ayant trait à l’école. Au surplus, le Conseil-exécutif définit les
-fonctions et les tâches spéciales assumées dans l’intérêt de l’école auxquelles
+Elle s’applique également au corps enseignant et à d’autres personnes exerçant des fonctions au sein de la direction d’un établissement scolaire ou dans
+des projets ayant trait à l’école. Au surplus, le Conseil-exécutif définit les fonctions et les tâches spéciales assumées dans l’intérêt de l’école auxquelles
 s’applique la présente loi. Elle ne s’applique pas au personnel exclusivement
 administratif ou technique des écoles. *
 * Tableaux des modifications à la fin du document
@@ -61,16 +57,12 @@ administratif ou technique des écoles. *
 
 3
 
-Si des circonstances particulières l'exigent, la législation spéciale peut
-soumettre partiellement ou intégralement d'autres établissements scolaires,
+Si des circonstances particulières l'exigent, la législation spéciale peut soumettre partiellement ou intégralement d'autres établissements scolaires,
 d'autres types d'école, d'autres institutions de formation ou d'autres catégories
 d'enseignants et d'enseignantes à la présente loi.
 4
 
-Exceptionnellement, le Conseil-exécutif peut édicter des dispositions
-dérogatoires pour certaines écoles. Il peut soumettre celles-ci partiellement ou
-intégralement à la législation cantonale sur le personnel ou au Code des
-obligations. *
+Exceptionnellement, le Conseil-exécutif peut édicter des dispositions dérogatoires pour certaines écoles. Il peut soumettre celles-ci partiellement ou intégralement à la législation cantonale sur le personnel ou au Code des obligations. *
 5
 
 Le canton définit souverainement les conditions d'emploi du corps enseignant
@@ -78,9 +70,7 @@ en tenant compte des besoins des communes. *
 Art. 2a *
 Champ d’application des articles 23a à 23d
 1
-Les articles 23a à 23d s’appliquent aux personnes qui dispensent,
-accompagnent ou surveillent l’enseignement ou qui accomplissent des tâches
-de direction ou d’encadrement dans
+Les articles 23a à 23d s’appliquent aux personnes qui dispensent, accompagnent ou surveillent l’enseignement ou qui accomplissent des tâches de direction ou d’encadrement dans
 a
 b
 c
@@ -91,8 +81,7 @@ g
 
 les établissements publics ou privés de la scolarité obligatoire,
 les écoles spécialisées cantonales ou autorisées par le canton,
-les modules d’école à journée continue des établissements publics ou
-privés de la scolarité obligatoire,
+les modules d’école à journée continue des établissements publics ou privés de la scolarité obligatoire,
 les écoles de musique reconnues par le canton,
 les écoles moyennes cantonales ou privées délivrant des titres reconnus,
 les écoles professionnelles cantonales ou privées,
@@ -101,8 +90,7 @@ les écoles supérieures cantonales ou subventionnées par le canton.
 Art. 3
 Principe
 1
-Les conditions d'emploi doivent être de nature à attirer et fidéliser les
-enseignants et enseignantes présentant les aptitudes requises.
+Les conditions d'emploi doivent être de nature à attirer et fidéliser les enseignants et enseignantes présentant les aptitudes requises.
 2
 
 Les enseignants et les enseignantes sont placés sur un pied d'égalité.
@@ -110,8 +98,7 @@ Les enseignants et les enseignantes sont placés sur un pied d'égalité.
 2 Naissance, durée et fin des rapports de travail
 Art. 4
 
-Décision d’engagement, durée de l’engagement et degré
-d’occupation *
+Décision d’engagement, durée de l’engagement et degré d’occupation *
 1
 Les enseignants et les enseignantes sont engagés par décision dans les
 conditions définies par le droit public. *
@@ -132,19 +119,16 @@ de leçons.
 Art. 5
 Conditions d'engagement
 1
-Les autorités d’engagement engagent dans la mesure du possible des
-enseignants et des enseignantes titulaires d’un diplôme reconnu par la
-législation ou par l’autorité compétente. *
+Les autorités d’engagement engagent dans la mesure du possible des enseignants et des enseignantes titulaires d’un diplôme reconnu par la législation ou
+par l’autorité compétente. *
 2
 
 Si l’enseignant ou l’enseignante engagée ne satisfait pas aux exigences de
-l’alinéa 1, l’engagement est en règle générale assorti de la condition que le
-diplôme requis soit obtenu dans un délai raisonnable. *
+l’alinéa 1, l’engagement est en règle générale assorti de la condition que le diplôme requis soit obtenu dans un délai raisonnable. *
 Art. 6
 Mise au concours des postes à repourvoir
 1
-En règle générale, les fonctions qui doivent être exercées pour une durée
-supérieure à un an sont mises au concours. *
+En règle générale, les fonctions qui doivent être exercées pour une durée supérieure à un an sont mises au concours. *
 2
 
 Avant de repourvoir une fonction, il faut s’assurer qu’elle ne peut pas être
@@ -163,8 +147,7 @@ compétence à la direction de l’école par voie d’acte législatif. *
 
 Pour le corps enseignant de l’Ecole cantonale de langue française et de
 l’école pour enfants hospitalisés de l’Hôpital de l’Ile, le Conseil-exécutif désigne
-la commission scolaire, la direction d’école ou le service compétent de la
-Direction de l’instruction publique comme autorité d’engagement. *
+la commission scolaire, la direction d’école ou le service compétent de la Direction de l’instruction publique et de la culture comme autorité d’engagement. *
 Art. 8
 Attribution d’autres tâches ou d’autres fonctions *
 1
@@ -218,13 +201,10 @@ La Direction compétente s’efforce de trouver un engagement acceptable à la
 personne concernée.
 3
 
-Le Conseil-exécutif fixe par voie d’ordonnance les détails de la résiliation
-intervenant à la suite d’une réorganisation.
+Le Conseil-exécutif fixe par voie d’ordonnance les détails de la résiliation intervenant à la suite d’une réorganisation.
 Art. 10b * 2. Corps enseignant des communes
 1
-Le placement du corps enseignant de l’école obligatoire s’effectue en
-collaboration avec les communes. A l’invitation de la Direction compétente, les
-autorités d’engagement sont tenues de convier à un entretien d’embauche les
+Le placement du corps enseignant de l’école obligatoire s’effectue en collaboration avec les communes. A l’invitation de la Direction compétente, les autorités d’engagement sont tenues de convier à un entretien d’embauche les
 membres du corps enseignant concernés par un licenciement. *
 
 1)
@@ -243,9 +223,8 @@ Art. 10c * 3. Droit à des prestations de rente et à une indemnité de départ
 Les enseignants et les enseignantes qui ont été licenciés sans faute de leur
 part conformément à l’article 10a ont droit à une rente spéciale correspondant
 au montant de la rente d’invalidité de la caisse de pension auprès de laquelle
-ils sont assurés, pour autant qu’ils aient atteint l’âge de 56 ans à la date de
-résiliation de l’engagement et qu’ils aient travaillé plus de 16 ans dans des
-écoles au service du canton.
+ils sont assurés, pour autant qu’ils aient atteint l’âge de 56 ans à la date de résiliation de l’engagement et qu’ils aient travaillé plus de 16 ans dans des écoles
+au service du canton.
 2
 
 La rente visée à l’alinéa 1 est éventuellement complétée par des rentes pour
@@ -258,23 +237,18 @@ et le financement des prestations supplémentaires des caisses de pension, les
 articles 33 à 36 LPers s’appliquent par analogie.1)
 4
 
-Conformément à la législation sur le personnel, les enseignants et les
-enseignantes qui ne remplissent pas les conditions visées à l’alinéa 1 ont droit
-à une indemnité de départ conformément à la législation sur le personnel.
+Conformément à la législation sur le personnel, les enseignants et les enseignantes qui ne remplissent pas les conditions visées à l’alinéa 1 ont droit à une
+indemnité de départ conformément à la législation sur le personnel.
 Art. 10d * 4. Compensation des charges *
 1
-Le remboursement des prestations versées par les institutions de
-prévoyance, les dépenses engagées pour les indemnités et les charges
-correspondant aux mesures d’accompagnement sont soumis à la
-compensation des charges, dans la mesure où les dépenses du canton sont
-occasionnées par des enseignants et des enseignantes de l’école obligatoire. *
+Le remboursement des prestations versées par les institutions de prévoyance, les dépenses engagées pour les indemnités et les charges correspondant aux mesures d’accompagnement sont soumis à la compensation des
+charges, dans la mesure où les dépenses du canton sont occasionnées par
+des enseignants et des enseignantes de l’école obligatoire. *
 2
 
 Si un enseignant ou une enseignante concernée par une réorganisation ne
-peut être placée à un poste acceptable principalement en raison du
-signalement trop tardif de son cas par l’autorité d’engagement, la Direction
-compétente peut obliger l’organe responsable de l’école à rembourser au
-canton tout ou partie d’une éventuelle rente spéciale ou indemnité de départ. *
+peut être placée à un poste acceptable principalement en raison du signalement trop tardif de son cas par l’autorité d’engagement, la Direction compétente peut obliger l’organe responsable de l’école à rembourser au canton tout
+ou partie d’une éventuelle rente spéciale ou indemnité de départ. *
 Art. 10e * Convention de départ
 1
 L'article 27a LPers2) ne s'applique pas aux rapports de travail des membres
@@ -310,12 +284,10 @@ Art. 11a *
 Art. 12
 Composantes du traitement *
 1
-Le traitement se compose du traitement de base et d’une composante
-déterminée individuellement. *
+Le traitement se compose du traitement de base et d’une composante déterminée individuellement. *
 2
 
-Le montant du traitement de base se calcule selon la classe de traitement
-déterminante pour la fonction. *
+Le montant du traitement de base se calcule selon la classe de traitement déterminante pour la fonction. *
 3
 
 La composante individuelle du traitement représente au maximum 57,75 pour
@@ -326,9 +298,8 @@ Le nombre de classes de traitement et les traitements de base sont fixés en
 annexe de la présente loi. *
 2
 
-Les montants sont des traitements annuels pour un travail à plein temps et
-incluent le 13e mois de traitement. Ils sont adaptés en fonction de la
-progression générale des traitements octroyée. *
+Les montants sont des traitements annuels pour un travail à plein temps et incluent le 13e mois de traitement. Ils sont adaptés en fonction de la progression
+générale des traitements octroyée. *
 Art. 12b * Echelons préliminaires et échelons de traitement *
 1
 Le Conseil-exécutif détermine par voie d’ordonnance le nombre et la valeur
@@ -354,73 +325,61 @@ ne peuvent pas être réglées par l’attribution d’une classe de traitement.
 Art. 13
 Traitement de départ *
 1
-Le traitement de départ correspond au traitement de base de la classe de
-traitement prévue pour la fonction concernée. *
+Le traitement de départ correspond au traitement de base de la classe de traitement prévue pour la fonction concernée. *
 2
 
 La composante individuelle du traitement est définie en tenant équitablement
-compte de l’expérience acquise dans l’enseignement et en dehors de
-l’enseignement ainsi que des formations continues attestées, pour autant
-qu’elles puissent être utilisées pour l’exercice de la fonction concernée. *
+compte de l’expérience acquise dans l’enseignement et en dehors de l’enseignement ainsi que des formations continues attestées, pour autant qu’elles
+puissent être utilisées pour l’exercice de la fonction concernée. *
 3
 
 Si les exigences en matière de formation ne sont pas satisfaites, le traitement
 de départ peut être fixé à un niveau inférieur au traitement de base. *
 4
 
-Le Conseil-exécutif règle les détails par voie d’ordonnance. Il peut fixer le
-traitement de départ en fonction de critères supplémentaires, en particulier
-pour garantir l’enseignement, en cas de pénurie d’enseignants et
-d’enseignantes ou pour recruter des spécialistes. *
+Le Conseil-exécutif règle les détails par voie d’ordonnance. Il peut fixer le traitement de départ en fonction de critères supplémentaires, en particulier pour
+garantir l’enseignement, en cas de pénurie d’enseignants et d’enseignantes ou
+pour recruter des spécialistes. *
 Art. 14
 Progression individuelle du traitement *
 1
-La progression du traitement dépend de l’expérience acquise dans
-l’enseignement et d’une éventuelle évaluation des prestations et du
-comportement. *
+La progression du traitement dépend de l’expérience acquise dans l’enseignement et d’une éventuelle évaluation des prestations et du comportement. *
 2
 
 Une formation continue utile à l’exercice de la fonction peut être prise en
-compte et donner lieu à l’imputation d’échelons de traitement
-supplémentaires. *
+compte et donner lieu à l’imputation d’échelons de traitement supplémentaires. *
 3
 
-Le Conseil-exécutif fixe chaque année la part de la masse salariale qui est
-affectée à la progression des traitements et détermine le nombre d’échelons de
+Le Conseil-exécutif fixe chaque année la part de la masse salariale qui est affectée à la progression des traitements et détermine le nombre d’échelons de
 traitement qui correspondent à une année d’activité complète, après avoir
-consulté les associations de personnel. La part est fixée de sorte que les
-objectifs du système salarial puissent être atteints. *
+consulté les associations de personnel. La part est fixée de sorte que les objectifs du système salarial puissent être atteints. *
 4
 
 En cas de situation financière exceptionnelle, cette part peut être réduite. Les
-moyens correspondant au minimum à la progression salariale pouvant être
-financée dans le cadre de la masse salariale inscrite au budget approuvé sont
+moyens correspondant au minimum à la progression salariale pouvant être financée dans le cadre de la masse salariale inscrite au budget approuvé sont
 toutefois garantis. *
 5
 
-Le Conseil-exécutif peut en outre réserver des moyens dans le but de
-combler des retards salariaux. *
-
-430.250
+Le Conseil-exécutif peut en outre réserver des moyens dans le but de combler des retards salariaux. *
 6
 
-8
+1)
 
 Il n’existe pas de droit à la progression du traitement. 1)
+Ancien alinéa 3
+
+430.250
+
+8
 
 Art. 14a *
 
 Progression du traitement exceptionnelle de certaines catégories
 du corps enseignant ou fonctions
 1
-Le Conseil-exécutif peut arrêter une progression individuelle du traitement
-exceptionnelle pour certaines catégories du corps enseignant ou fonctions,
+Le Conseil-exécutif peut arrêter une progression individuelle du traitement exceptionnelle pour certaines catégories du corps enseignant ou fonctions,
 lorsque des circonstances particulières l'exigent.
-Art. 15 *
-
-…
-
-Art. 16 *
+Art. 15–16 *
 
 …
 
@@ -429,8 +388,7 @@ Art. 17 *
 Mandat du corps enseignant *
 1
 Le corps enseignant est investi dans le cadre de son temps de travail annuel
-d’un mandat décrit par les objectifs de formation, la législation relative aux
-institutions de formation concernées et le projet d’établissement de l’école.
+d’un mandat décrit par les objectifs de formation, la législation relative aux institutions de formation concernées et le projet d’établissement de l’école.
 2
 
 a
@@ -447,8 +405,7 @@ la formation continue.
 
 Art. 17a *
 
-Formation continue, formation présentant un intérêt pour le
-canton *
+Formation continue, formation présentant un intérêt pour le canton *
 1
 Le Conseil-exécutif règle les détails concernant la formation continue par voie
 d’ordonnance. Il édicte notamment des dispositions concernant la participation
@@ -457,34 +414,18 @@ financière du canton à la formation continue.
 
 Le service compétent de la Direction compétente peut accorder un congé
 payé aux enseignants et aux enseignantes de tous les degrés qui souhaitent
-suivre une formation continue présentant un intérêt professionnel et qui ont
-enseigné pendant un certain nombre d’années.
+suivre une formation continue présentant un intérêt professionnel et qui ont enseigné pendant un certain nombre d’années.
 3
 
 Le Conseil-exécutif peut prévoir des congés payés pour les formations qui
 présentent un intérêt pour le canton. *
-Art. 18 *
-1)
+Art. 18–21 *
 
 …
-
-Ancien alinéa 3
 
 9
 
 430.250
-
-Art. 19 *
-
-…
-
-Art. 20 *
-
-…
-
-Art. 21 *
-
-…
 
 Art. 22
 Responsabilité
@@ -507,18 +448,22 @@ Art. 22a *
 5.1 Surveillance *
 Art. 23
 1
-Les enseignants et enseignantes remplissent leurs fonctions en toute
-indépendance dans les limites fixées par la loi.
+Les enseignants et enseignantes remplissent leurs fonctions en toute indépendance dans les limites fixées par la loi.
 2
 
-Ils sont placés sous la surveillance de l’autorité d’engagement désignée à
-l’article 7. *
+Ils sont placés sous la surveillance de l’autorité d’engagement désignée à l’article 7. *
 3
 
-L'autorité visée au 2e alinéa peut adresser une réprimande écrite aux
-enseignants et enseignantes qui manquent intentionnellement ou par
-négligence à leurs obligations ou dont le comportement risque de
-compromettre la réputation et la considération dont jouit l'école.
+L'autorité visée au 2e alinéa peut adresser une réprimande écrite aux enseignants et enseignantes qui manquent intentionnellement ou par négligence à
+leurs obligations ou dont le comportement risque de compromettre la réputation et la considération dont jouit l'école.
+
+5.2 Retrait du droit d’enseigner *
+Art. 23a * Conditions et effets juridiques
+1
+La Direction compétente peut retirer le droit d’enseigner à une personne si
+son comportement menace ou viole l’intégrité psychique ou physique des
+élèves ou si sa crédibilité ou son aptitude à enseigner sont considérablement
+altérées d’une autre façon.
 
 1)
 2)
@@ -539,18 +484,10 @@ loi sur les publications officielles.
 
 10
 
-5.2 Retrait du droit d’enseigner *
-Art. 23a * Conditions et effets juridiques
-1
-La Direction compétente peut retirer le droit d’enseigner à une personne si
-son comportement menace ou viole l’intégrité psychique ou physique des
-élèves ou si sa crédibilité ou son aptitude à enseigner sont considérablement
-altérées d’une autre façon.
 2
 
-Les personnes auxquelles a été retiré le droit d’enseigner ne sont pas
-autorisées à exercer les activités ci-après dans une école ou l’une des
-institutions énoncées à l’article 2a:
+Les personnes auxquelles a été retiré le droit d’enseigner ne sont pas autorisées à exercer les activités ci-après dans une école ou l’une des institutions
+énoncées à l’article 2a:
 a
 b
 
@@ -562,8 +499,8 @@ conclus en dépit du retrait du droit d’enseigner sont nuls.
 4
 
 Les brevets ou diplômes délivrés dans le canton de Berne sont déposés à la
-Direction de l’instruction publique pendant la durée du retrait du droit
-d’enseigner.
+Direction de l'instruction publique et de la culture pendant la durée du retrait du
+droit d’enseigner. *
 Art. 23b * Obligation et droit de signalement
 1
 Dès qu’ils disposent de renseignement probants pouvant donner lieu à un
@@ -573,47 +510,44 @@ autorités communales ou cantonales sont autorisées à communiquer de tels
 faits.
 2
 
-Si une personne est poursuivie pénalement pour un crime ou un délit
-susceptible d’altérer sa crédibilité, les autorités pénales le signalent à la
-Direction compétente comme suit:
+Si une personne est poursuivie pénalement pour un crime ou un délit susceptible d’altérer sa crédibilité, les autorités pénales le signalent à la Direction
+compétente comme suit:
 a
 
-le Ministère public signale l’ouverture d’une enquête pénale et le
-prononcé d’une ordonnance pénale;
+le Ministère public signale l’ouverture d’une enquête pénale et le prononcé d’une ordonnance pénale;
 b
 le tribunal compétent signale le jugement pénal rendu.
 3
-La Direction compétente est autorisée à consulter les dossiers des
-procédures pénales qui la concernent, au stade de l’instruction ou du
-jugement. Elle informe l’autorité d’engagement compétente ou l’organe
-compétent pour l’engagement de l’existence de rapports et de signalements
-visés aux alinéas 1 et 2.
-
-11
-
-430.250
-
+La Direction compétente est autorisée à consulter les dossiers des procédures pénales qui la concernent, au stade de l’instruction ou du jugement. Elle
+informe l’autorité d’engagement compétente ou l’organe compétent pour l’engagement de l’existence de rapports et de signalements visés aux alinéas 1 et
+2.
 Art. 23c * Obligation et droit d’informer
 1
 La Direction compétente
 a
 
 b
-c
-d
 
 signale à la Conférence suisse des directeurs cantonaux de l’instruction
 publique (CDIP) les personnes auxquelles a été retiré le droit d’enseigner
 afin de faire inscrire celles-ci dans la liste intercantonale des membres du
 corps enseignant auxquels a été retiré le droit d’enseigner;
 communique le retrait au canton qui a délivré le brevet ou le diplôme;
-communique le retrait aux services responsables du versement des
-traitements des Directions compétentes;
+
+11
+
+430.250
+
+c
+
+communique le retrait aux services responsables du versement des traitements des Directions compétentes;
 informe, sur demande écrite, les écoles privées de l’éventuelle inscription
 d’une personne sur la liste intercantonale de la CDIP des membres du
 corps enseignant auxquels a été retiré le droit d’enseigner à condition que
 celles-ci prouvent y avoir un intérêt légitime et que la demande concerne
 une personne déterminée.
+
+d
 
 Art. 23d *
 
@@ -630,19 +564,10 @@ Art. 24
 Canton et communes
 1. Compensation des charges *
 1
-Les traitements, les allocations, les avantages et les cotisations de
-l'employeur aux assurances sociales occasionnés par l'exécution de la
-présente loi dans le dans le domaine de la scolarité obligatoire et durant la
-première année de la formation gymnasiale, y compris les frais entraînés par le
-paiement centralisé des traitements par le canton, sont répartis entre le canton
-et les communes dans le cadre d'un système de compensation des charges
-conformément à la loi sur la péréquation financière et la compensation des
-charges. *
-2
-
-…*
-
-3
+Les traitements, les allocations, les avantages et les cotisations de l'employeur aux assurances sociales occasionnés par l'exécution de la présente loi
+dans le dans le domaine de la scolarité obligatoire et durant la première année
+de la formation gymnasiale, y compris les frais entraînés par le paiement centralisé des traitements par le canton, sont répartis entre le canton et les communes dans le cadre d'un système de compensation des charges conformément à la loi sur la péréquation financière et la compensation des charges. *
+2–3
 
 …*
 
@@ -651,37 +576,32 @@ charges. *
 Le personnel nécessaire pour mener à bien la compensation des charges
 n'est pas soumis au système de la gestion des postes applicable au personnel
 cantonal. *
-
-430.250
 Art. 24a *
 
-12
 …
 
 Art. 24b * Canton
 1
-Les traitements, les allocations et les cotisations de l'employeur aux
-assurances sociales du corps enseignant des écoles cantonales du degré
-secondaire II et du degré tertiaire sont financés par le canton après déduction
-des éventuelles subventions fédérales. *
+Les traitements, les allocations et les cotisations de l'employeur aux assurances sociales du corps enseignant des écoles cantonales du degré secondaire II et du degré tertiaire sont financés par le canton après déduction des
+éventuelles subventions fédérales. *
+
+430.250
+
+12
+
 2
 
-Dans la mesure où elles ont droit à des subventions, les écoles privées
-d'enseignement général du degré secondaire II et les écoles privées du degré
-tertiaire sont régies par la législation spéciale. *
+Dans la mesure où elles ont droit à des subventions, les écoles privées d'enseignement général du degré secondaire II et les écoles privées du degré tertiaire sont régies par la législation spéciale. *
 3
 
 Après déduction des subventions fédérales, des contributions propres et
-d'autres recettes, le canton finance les traitements, les allocations et les
-cotisations de l'employeur aux assurances sociales du corps enseignant des
-écoles et institutions non cantonales du degré secondaire II conformément à la
-législation sur la formation et l'orientation professionnelles. *
+d'autres recettes, le canton finance les traitements, les allocations et les cotisations de l'employeur aux assurances sociales du corps enseignant des écoles
+et institutions non cantonales du degré secondaire II conformément à la législation sur la formation et l'orientation professionnelles. *
 
 7 Procédure
 Art. 25
 1
-Un recours peut être formé auprès de laDirection compétente contre les
-décisions relatives aux engagements conformes à la présente loi. *
+Un recours peut être formé auprès de laDirection compétente contre les décisions relatives aux engagements conformes à la présente loi. *
 2
 
 Au surplus, l’article 108 LPers1) est applicable.2) *
@@ -695,8 +615,7 @@ Art. 26
 Prétentions de nature pécuniaire
 1
 Après avoir entendu le service compétent de la Direction des finances, l'office
-compétent statue sur les prétentions de nature pécuniaire fondées sur la
-présente loi ou sur ses dispositions d'exécution. *
+compétent statue sur les prétentions de nature pécuniaire fondées sur la présente loi ou sur ses dispositions d'exécution. *
 Art. 26a *
 
 …
@@ -704,39 +623,40 @@ Art. 26a *
 Art. 27 *
 Ordonnances du Conseil-exécutif
 1
-Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la
-présente loi.
+Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la présente loi.
+2
+
+Le Conseil-exécutif règle par voie d'ordonnance en particulier *
+
+1.
+2.
+3.
+4.
 1)
 2)
 
+les tâches des personnes investies des fonctions visées à l'article 2, alinéa 2,
+les conditions d'engagement,
+la mise au concours des postes,
+la désignation des autorités d'engagement,
 RSB 153.01
 Rectifié par la Commission de rédaction le 25 novembre 2005 en application de l’article 25 de la
 loi sur les publications officielles.
 
 13
-2
 
 430.250
 
-Le Conseil-exécutif règle par voie d'ordonnance en particulier *
+5.
+6.
 
-1.
-
-les tâches des personnes investies des fonctions visées à l'article 2,
-alinéa 2,
-2. les conditions d'engagement,
-3. la mise au concours des postes,
-4. la désignation des autorités d'engagement,
-5. les modalités de détail en cas de résiliation à la suite d'une réorganisation,
-6. les modalités de détail concernant le champ d'application du système
-salarial et de la prévoyance professionnelle,
+les modalités de détail en cas de résiliation à la suite d'une réorganisation,
+les modalités de détail concernant le champ d'application du système salarial et de la prévoyance professionnelle,
 7. l'attribution des fonctions aux classes de traitement,
-8. le nombre et la valeur des échelons préliminaires et des échelons de
-traitement,
+8. le nombre et la valeur des échelons préliminaires et des échelons de traitement,
 9. * le traitement de départ, la progression individuelle des traitements ainsi
 que les conditions préalables à la fixation d'échelons préliminaires et à
-l'attribution d'échelons de traitement et le cas échéant d'échelons de
-performance,
+l'attribution d'échelons de traitement et le cas échéant d'échelons de performance,
 10. la réduction du traitement pour cause de perception parallèle d'un revenu
 provenant d'une activité lucrative, d'un revenu acquis en compensation ou
 de prestations d'assurance,
@@ -758,19 +678,16 @@ des leçons données et des autres tâches accomplies,
 25. les mandats d'enseignement spéciaux,
 26. la compétence des autorités pour l'exécution de la présente loi.
 3
-Il peut, en tout ou partie, déléguer les compétences de réglementation à la
-Direction compétente. *
-
-430.250
-
-14
-
+Il peut, en tout ou partie, déléguer les compétences de réglementation à la Direction compétente. *
 4
 
 Par voie d'ordonnance, il peut réglementer les critères et la procédure d'une
 évaluation systématique de la performance du corps enseignant, fixer l'ampleur
-de la part du salaire liée à la performance et définir les fonctions dont le
-traitement ne comporte pas de telle part. *
+de la part du salaire liée à la performance et définir les fonctions dont le traitement ne comporte pas de telle part. *
+
+430.250
+
+14
 
 9 Dispositions transitoires et dispositions finales
 Art. 28 *
@@ -808,6 +725,8 @@ Les textes législatifs ci-après sont modifiés:
 4.
 5.
 6.
+7.
+8.
 1)
 
 2)
@@ -816,12 +735,19 @@ Les textes législatifs ci-après sont modifiés:
 5)
 6)
 
+7)
+
+8)
+
 Loi du 17 avril 1966 sur la formation du corps enseignant 1)
 Loi du 23 novembre 1983 sur les jardins d'enfants2)
-Loi du 19 mars 1992 sur l'école obligatoire 3)
+Loi du 19 mars 1992 sur l'école obligatoire3)
 Loi du 3 mars 1957 sur les écoles moyennes4)
 Loi du 17 février 1986 sur l'Ecole du degré diplôme 5)
 Loi du 9 novembre 1981 sur la formation professionnelle 6)
+Loi du 12 février 1990 sur les écoles d'ingénieurs, les écoles techniques
+et les écoles supérieures spécialisées (Loi sur les écoles d'ingénieurs) 7)
+Loi du 20 mai 1973 sur les communes8)
 Abrogée par L du 8.9.2004 sur la Haute école pédagogique germanophone (LHEP); RSB
 436.91
 Abrogée par la modification du 21.3.2012 sur l'école obligatoire (LEO); RSB 432.210
@@ -830,29 +756,24 @@ Abrogée, actuellement L du 27.3.2007 sur les écoles moyennes (LEM); RSB 433.12
 Abrogée par L du 27.3.2007 sur les écoles moyennes (LEM); RSB 433.12
 Abrogée; actuellement L du 14.6.2005 sur la formation professionnelle, la formation continue et
 l'orientation professionnelle (LFOP), RSB 435.11
+Abrogée par L cantonale du 6.11.1996 sur les hautes écoles spécialisées; abrogée par L du
+19.6.2003 sur la Haute école spécialisée bernoise (LHESB); RSB 435.411
+Abrogée par L du 16.3.1998 sur les communes; RSB 170.11
 
 15
 
 430.250
 
-7.
-
-Loi du 12 février 1990 sur les écoles d'ingénieurs, les écoles techniques
-et les écoles supérieures spécialisées (Loi sur les écoles d'ingénieurs) 1)
-Loi du 20 mai 1973 sur les communes2)
-
-8.
-
 Art. 33
 Abrogation d'un texte législatif
 1
-La loi du 1er juillet 1973 sur les traitements des membres du corps enseignant
+er
+La loi du 1 juillet 1973 sur les traitements des membres du corps enseignant
 est abrogée.
 Art. 34
 Entrée en vigueur
 1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi. Il
-précise dans l'arrêté d'entrée en vigueur les articles de la loi sur les traitements
+Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi. Il précise dans l'arrêté d'entrée en vigueur les articles de la loi sur les traitements
 des membres du corps enseignant qui sont abrogés.
 2
 
@@ -865,38 +786,25 @@ Les articles 22c et 27a LPers, l'article 15, 2 e alinéa LSE, l'article 52, 4e a
 LH et l'article 139b, 3e alinéa LOS sont en vigueur jusqu'au 31 décembre 2002.
 Art. T1-2 *
 1
-Les collaboratrices et les collaborateurs qui, avant le 31 décembre 2002,
-pouvaient prétendre au versement d'une rente de raccordement de la CPB
-conformément à l'article 27a LPers continuent de la toucher conformément aux
-principes applicables au versement des prestations de la CPB.
+Les collaboratrices et les collaborateurs qui, avant le 31 décembre 2002, pouvaient prétendre au versement d'une rente de raccordement de la CPB conformément à l'article 27a LPers continuent de la toucher conformément aux principes applicables au versement des prestations de la CPB.
 2
 
 Les prestations accordées en vertu des réglementations spéciales édictées
 en application de l'article 15, 2e alinéa LSE continuent d'être versées selon les
 mêmes conditions après le 31 décembre 2002.
 
-1)
-
-2)
-
-Abrogée par L cantonale du 6.11.1996 sur les hautes écoles spécialisées; abrogée par L du
-19.6.2003 sur la Haute école spécialisée bernoise (LHESB); RSB 435.411
-Abrogée par L du 16.3.1998 sur les communes; RSB 170.11
+T2 Disposition transitoire de la modification du 13.06.2000 *
+Art. T2-1 *
+1
+Le montant du découvert de la réserve mathématique de la Caisse d'assurance du corps enseignant bernois au 31 décembre 1999 est totalement payé
+par le canton d'ici le 30 novembre 2010. La dette correspondante est inscrite
+pour la première fois au bilan 2000 du canton. Le Grand Conseil règle par voie
+de décret la compétence de fixer les modalités de paiement, la rémunération
+de la dette ainsi que le maintien de l'équilibre financier de la Caisse.
 
 430.250
 
 16
-
-T2 Disposition transitoire de la modification du 13.06.2000 *
-Art. T2-1 *
-1
-Le montant du découvert de la réserve mathématique de la Caisse
-d'assurance du corps enseignant bernois au 31 décembre 1999 est totalement
-payé par le canton d'ici le 30 novembre 2010. La dette correspondante est
-inscrite pour la première fois au bilan 2000 du canton. Le Grand Conseil règle
-par voie de décret la compétence de fixer les modalités de paiement, la
-rémunération de la dette ainsi que le maintien de l'équilibre financier de la
-Caisse.
 
 T3 Dispositions transitoires de la modification du 07.06.2000 (ROB
 00-138) *
@@ -908,33 +816,18 @@ de la clé de répartition ayant porté, dès le 1 er janvier 1998, la part comm
 de 66,67 pour cent aux 67,88 pour cent indiqués à l'article 24 ne peut excéder
 par commune une augmentation de 15 pour cent ou une diminution de 30 pour
 cent par rapport à la moyenne de toutes les communes. Les variations des
-charges ne se situant pas dans cette fourchette sont imputées dans la
-répartition des charges avec la part communale. Cette réglementation
-s'applique jusqu'à l'entrée en vigueur de la nouvelle loi sur la péréquation
-financière et la péréquation des charges, mais au plus tard jusqu'au 31
-décembre 2004.
+charges ne se situant pas dans cette fourchette sont imputées dans la répartition des charges avec la part communale. Cette réglementation s'applique jusqu'à l'entrée en vigueur de la nouvelle loi sur la péréquation financière et la péréquation des charges, mais au plus tard jusqu'au 31 décembre 2004.
 2
 
-Jusqu'à l'abrogation de l'article 21 de la loi du 19 mars 1992 sur l'école
-obligatoire (LEO), les dispositions de l'article 24 s'appliquent aussi aux classes
-de perfectionnement.
+Jusqu'à l'abrogation de l'article 21 de la loi du 19 mars 1992 sur l'école obligatoire (LEO), les dispositions de l'article 24 s'appliquent aussi aux classes de
+perfectionnement.
 
 T4 Dispositions transitoires de la modification du 25.09.2005 *
 Art. T4-1 *
 1
 L'engagement de personnes qui assument des fonctions dans la formation
-continue du corps enseignant et qui étaient engagées jusqu'ici selon la
-législation sur le statut du personnel enseignant est régi par cette législation
-jusqu'à l'entrée en vigueur de la loi du 8 septembre 2004 sur la Haute école
-pédagogique germanophone (LHEP)1).
-1)
-
-RSB 436.91
-
-17
-
-430.250
-
+continue du corps enseignant et qui étaient engagées jusqu'ici selon la législation sur le statut du personnel enseignant est régi par cette législation jusqu'à
+l'entrée en vigueur de la loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LHEP)1).
 2
 
 L'engagement de personnes qui assument des fonctions dans le domaine du
@@ -945,8 +838,19 @@ le personnel à partir de l'entrée en vigueur de la présente modification.
 
 Les enseignants et les enseignantes qui n'ont pas encore atteint la classe
 prévue conformément à l'article 21 du décret du 8 septembre 1994 sur le statut
-du personnel enseignant (DSE)1) voient leurtraitement complètement ajusté
+du personnel enseignant (DSE)2) voient leurtraitement complètement ajusté
 d'ici à l'entrée en vigueur de la présente disposition.
+
+1)
+2)
+
+RSB 436.91
+RSB 430.250.1
+
+17
+
+430.250
+
 4
 
 1.
@@ -958,13 +862,12 @@ d'ici à l'entrée en vigueur de la présente disposition.
 Les enseignants et les enseignantes qui ont, avant l'entrée en vigueur de
 la présente modification, acquis des droits conformes à l'article 30 LSE
 selon son ancienne teneur ou à l'article 75, alinéa 1, lettre e de la loi du 19
-mars 1992 sur l'école obligatoire (LEO) 2) en bénéficient jusqu'au 31 juillet
+mars 1992 sur l'école obligatoire (LEO) 3) en bénéficient jusqu'au 31 juillet
 2015.
 La réduction annuelle maximale du traitement brut due à l'abrogation d'un
 ou de plusieurs droits acquis s'élève à 8000 francs.
 Si la réduction annuelle du traitement brut dépasse au total le montant
-maximal fixé au chiffre 2, elle est répartie sur une ou deux années
-supplémentaires.
+maximal fixé au chiffre 2, elle est répartie sur une ou deux années supplémentaires.
 Si la réduction annuelle du traitement brut dépasse au total 5000 francs
 par année et si l'enseignant ou l'enseignante concernée est âgée de plus
 de 60 ans le 1er août 2015, le traitement actuel assuré au 31 juillet 2015
@@ -979,22 +882,12 @@ a
 
 b
 
-1)
-2)
-
 Les rapports de travail des enseignants et enseignantes qui, en vertu de
-l'ancien droit, disposent des compétences d'enseignement et des
-compétences spécialisées nécessaires pour le degré d'enseignement
-considéré sont maintenus sans modification.
+l'ancien droit, disposent des compétences d'enseignement et des compétences spécialisées nécessaires pour le degré d'enseignement considéré
+sont maintenus sans modification.
 La durée des rapports de travail conclus pour une durée déterminée en
 vertu de l'ancien droit n'est pas prise en compte pour le calcul de la durée
 maximale visée à l'article 16a, alinéa 2 LPers.
-RSB 430.250.1
-RSB 432.210
-
-430.250
-
-18
 
 A1 Annexe 1: Traitement de base par classe de traitement au 1er
 août 2006 (art.12a, al. 1)
@@ -1008,6 +901,18 @@ Traitement de base en francs
 1
 
 53'854
+
+3)
+
+RSB 432.210
+
+430.250
+
+18
+
+Classe de traitement
+
+Traitement de base en francs
 
 2
 
@@ -1081,14 +986,6 @@ Traitement de base en francs
 
 108'439
 
-19
-
-430.250
-
-Classe de traitement
-
-Traitement de base en francs
-
 20
 
 111'472
@@ -1109,6 +1006,14 @@ Traitement de base en francs
 
 123'602
 
+19
+
+430.250
+
+Classe de traitement
+
+Traitement de base en francs
+
 25
 
 126'634
@@ -1119,10 +1024,6 @@ Au nom du Grand Conseil,
 la présidente: Struchen
 le secrétaire général: Trees
 
-430.250
-
-20
-
 ACE n° 3050 du 25 août 1993:
 1. La loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) entre
 en vigueur comme suit:
@@ -1132,25 +1033,24 @@ b le 1er août 1994:les articles 1er à 3, 4, 1er et 2e alinéas, 5 à 11, 14 à
 23, 25, 26, 27 (excepté le 1er al., lit. a à c de l'art. 27), 28, 29, 32, chiffres 1 à 3,
 chiffre 4 (sauf les art. 58, 59, 80), chiffre 5, chiffre 6 (art. 63 uniquement),
 chiffre 7 (sauf l'art. 13) et chiffre 8;
-c à une date ultérieure: les autres articles par nouvel arrêté du Conseilexécutif.
-2. La loi du 1er juillet 1973 sur les traitements des membres du corps
-enseignant est abrogée comme suit:
+c à une date ultérieure: les autres articles par nouvel arrêté du Conseil-exécutif.
+2. La loi du 1er juillet 1973 sur les traitements des membres du corps enseignant est abrogée comme suit:
 a le 1er août 1993: l'article 10;
 b le 1er août 1994: les articles 2, 3, alinéas 2 à 4, 8, 9, 13 à 16, 21, lettres a et
 d;
-c à une date ultérieure: les autres articles par nouvel arrêté du Conseilexécutif.
+c à une date ultérieure: les autres articles par nouvel arrêté du Conseil-exécutif.
 ACE n° 3961 du 21 décembre 1994:
 a Les articles premier, 3 à 11, 13, 14, 19 et 21 entrent en vigueur le 1 er août
 1995. Pendant l'année scolaire 1995/96, ces articles s'appliqueront aux seules
 fonctions de direction et d'administration exercées dans un jardin d'enfants ou
 dans un établissement d'enseignement de la scolarité obligatoire.
-b Tous les autres articles entrent en vigueur le 1er août 1996.
+b Tous les autres articles entrent en vigueur le 1 er août 1996.
 Le décret du 15 novembre 1972 sur les traitements du corps enseignant est
 abrogé le 1er août 1996.
 
-21
-
 430.250
+
+20
 
 Tableau des modifications par date de décision
 Décision
@@ -1196,8 +1096,7 @@ Décision
 27.11.2000
 27.11.2000
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1993
 01.04.2000
 01.08.1997
@@ -1372,17 +1271,16 @@ abrogé
 01-48
 01-48
 
-430.250
+21
 Décision
 
-22
+430.250
 
 27.11.2000
 14.12.2004
 25.09.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2002
 01.06.2005
 01.08.2007
@@ -1477,8 +1375,7 @@ Référence ROB
 
 Art. 24a
 Art. 15
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 1
 Art. 1 al. 1
 Art. 1 al. 2
@@ -1610,7 +1507,7 @@ modifié
 07-53
 07-53
 
-23
+430.250
 Décision
 25.09.2005
 25.09.2005
@@ -1657,9 +1554,8 @@ Décision
 29.10.2008
 21.03.2012
 
-430.250
-Entrée en
-vigueur
+22
+Entrée en vigueur
 01.08.2007
 01.08.2007
 01.08.2007
@@ -1846,7 +1742,7 @@ abrogé
 08-123
 12-61
 
-430.250
+23
 Décision
 21.03.2012
 21.03.2012
@@ -1893,9 +1789,8 @@ Décision
 09.09.2013
 09.09.2013
 
-24
-Entrée en
-vigueur
+430.250
+Entrée en vigueur
 01.08.2013
 01.08.2013
 01.08.2013
@@ -2082,7 +1977,7 @@ titre modifié
 14-24
 14-24
 
-25
+430.250
 Décision
 09.09.2013
 09.09.2013
@@ -2094,10 +1989,11 @@ Décision
 18.05.2014
 18.05.2014
 10.06.2014
+29.01.2020
+29.01.2020
 
-430.250
-Entrée en
-vigueur
+24
+Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2014
@@ -2108,6 +2004,8 @@ vigueur
 01.01.2015
 01.01.2015
 01.08.2017
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -2125,6 +2023,8 @@ Art. 15
 Art. 27 al. 2
 Art. 27 al. 2, 19.
 Art. 24 al. 1
+Art. 7 al. 3
+Art. 23a al. 4
 
 modifié
 modifié
@@ -2135,6 +2035,8 @@ modifié
 abrogé
 modifié
 abrogé
+modifié
+modifié
 modifié
 
 14-24
@@ -2147,10 +2049,12 @@ modifié
 14-74
 14-74
 15-12
+20-015
+20-015
+
+25
 
 430.250
-
-26
 
 Tableau des modifications par disposition
 Elément
@@ -2164,14 +2068,12 @@ Référence ROB
 20.01.1993
 25.09.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1993
 01.08.2007
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 1
 Art. 1 al. 1
 Art. 1 al. 2
@@ -2373,14 +2275,15 @@ modifié
 07-53
 12-61
 
-27
-
 430.250
+
+26
 
 Elément
 
 Décision
 
+Art. 7 al. 3
 Art. 7 al. 3
 Art. 7 al. 3
 Art. 8
@@ -2424,10 +2327,10 @@ Art. 13
 Art. 13 al. 1
 Art. 13 al. 1
 Art. 13 al. 2
-Art. 13 al. 2
 
 29.01.2008
 21.03.2012
+29.01.2020
 25.09.2005
 25.09.2005
 25.09.2005
@@ -2469,12 +2372,11 @@ Art. 13 al. 2
 20.01.1999
 25.09.2005
 20.01.1999
-25.09.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2013
+01.03.2020
 01.08.2007
 01.08.2007
 01.08.2007
@@ -2516,12 +2418,12 @@ vigueur
 01.08.1999
 01.08.2007
 01.08.1999
-01.08.2007
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 titre modifié
@@ -2565,10 +2467,10 @@ titre modifié
 modifié
 modifié
 introduit
-modifié
 
 08-75
 12-61
+20-015
 07-53
 07-53
 07-53
@@ -2610,16 +2512,16 @@ modifié
 99-64
 07-53
 99-64
-07-53
+
+27
 
 430.250
-
-28
 
 Elément
 
 Décision
 
+Art. 13 al. 2
 Art. 13 al. 3
 Art. 13 al. 4
 Art. 13 al. 4
@@ -2661,10 +2563,10 @@ Art. 23 al. 2
 Art. 23 al. 2
 Titre 5.2
 Art. 23a
+Art. 23a al. 4
 Art. 23b
-Art. 23c
-Art. 23d
 
+25.09.2005
 25.09.2005
 25.09.2005
 09.09.2013
@@ -2706,12 +2608,11 @@ Art. 23d
 29.01.2008
 09.09.2013
 09.09.2013
-09.09.2013
-09.09.2013
+29.01.2020
 09.09.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.08.2007
 01.08.2007
 01.08.2007
 01.08.2014
@@ -2753,14 +2654,14 @@ vigueur
 01.08.2008
 01.08.2014
 01.08.2014
-01.08.2014
-01.08.2014
+01.03.2020
 01.08.2014
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 introduit
 modifié
@@ -2802,10 +2703,10 @@ modifié
 modifié
 introduit
 introduit
-introduit
-introduit
+modifié
 introduit
 
+07-53
 07-53
 07-53
 14-24
@@ -2847,18 +2748,19 @@ introduit
 08-75
 14-24
 14-24
+20-015
 14-24
-14-24
-14-24
-
-29
 
 430.250
+
+28
 
 Elément
 
 Décision
 
+Art. 23c
+Art. 23d
 Art. 24
 Art. 24
 Art. 24 al. 1
@@ -2901,9 +2803,9 @@ Art. 28
 Art. 30
 Art. 30
 Titre T1
-Art. T1-1
-Art. T1-2
 
+09.09.2013
+09.09.2013
 07.06.2000
 09.09.2013
 07.06.2000
@@ -2946,11 +2848,10 @@ Art. T1-2
 07.06.2000
 25.09.2005
 19.11.1998
-19.11.1998
-19.11.1998
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.08.2014
+01.08.2014
 01.01.2001
 01.08.2014
 01.01.2001
@@ -2993,13 +2894,13 @@ vigueur
 01.08.2001
 01.08.2007
 01.07.1999
-01.07.1999
-01.07.1999
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
 titre modifié
 titre modifié
 modifié
@@ -3041,10 +2942,10 @@ modifié
 abrogé
 modifié
 abrogé
-introduit
-introduit
 introduit
 
+14-24
+14-24
 00-138
 14-24
 00-138
@@ -3087,17 +2988,17 @@ introduit
 00-137
 07-53
 99-35
-99-35
-99-35
+
+29
 
 430.250
-
-30
 
 Elément
 
 Décision
 
+Art. T1-1
+Art. T1-2
 Titre T2
 Art. T2-1
 Titre T3
@@ -3109,6 +3010,8 @@ Art. T5-1
 Art. A1-1
 Art. A1-1
 
+19.11.1998
+19.11.1998
 13.06.2000
 13.06.2000
 07.06.2000
@@ -3120,8 +3023,9 @@ Art. A1-1
 25.09.2005
 29.11.2006
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.07.1999
+01.07.1999
 01.12.2000
 01.12.2000
 01.01.2001
@@ -3145,9 +3049,13 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
 modifié
 
+99-35
+99-35
 00-118
 00-118
 00-138

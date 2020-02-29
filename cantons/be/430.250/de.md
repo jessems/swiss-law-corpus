@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/117008/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/209852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Anstellung der Lehrkräfte * (LAG)
-vom 20.01.1993 (Stand 01.08.2017)
+vom 20.01.1993 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -146,7 +146,8 @@ Für die Lehrkräfte der Volksschulen ist die Schulkommission Anstellungsbehörd
 3
 
 Für die Lehrkräfte der kantonalen Schule französischer Sprache und der Patientenschule im Inselspital bezeichnet der Regierungsrat die Schulkommission,
-die Schulleitung oder die zuständige Stelle der Erziehungsdirektion als Anstellungsbehörde. *
+die Schulleitung oder die zuständige Stelle der Bildungs- und Kulturdirektion
+als Anstellungsbehörde. *
 Art. 8
 Übernahme anderer Aufgaben und Funktionen *
 1
@@ -175,7 +176,7 @@ zulässig.2) *
 3
 
 Nach Ablauf der Probezeit kann die Lehrkraft ihr Anstellungsverhältnis unter
-Wahrung einer Frist von dreiMonaten auf das Ende eines Schulsemesters auflösen. *
+Wahrung einer Frist von drei Monaten auf das Ende eines Schulsemesters auflösen. *
 4
 
 Wenn das Wohl der Schule es verlangt, insbesondere wenn eine Gefährdung
@@ -200,8 +201,8 @@ Der Regierungsrat regelt die Einzelheiten der Auflösung infolge von Reorganisat
 Art. 10b * 2. Lehrkräfte der Gemeinden
 1
 Für Lehrkräfte der Volksschule erfolgt die Stellenvermittlung in Zusammenarbeit mit den Gemeinden. Die Anstellungsbehörden sind verpflichtet, von der
-Entlassung betroffene Lehrkräfte auf Aufforderung der zuständigen Direktion zu
-einem Vorstellungsgespräch einzuladen. *
+Entlassung betroffene Lehrkräfte auf Aufforderung der zuständigen Direktion
+zu einem Vorstellungsgespräch einzuladen. *
 Art. 10c * 3. Anspruch auf Rentenleistungen und Abgangsentschädigung
 1
 Lehrkräfte, die gemäss Artikel 10a unverschuldet entlassen worden sind, haben Anspruch auf eine Sonderrente in der Höhe der Invalidenrente der Pensionskasse, bei der sie versichert sind, sofern sie zumZeitpunkt der Auflösung
@@ -358,7 +359,7 @@ Ausserordentlicher Gehaltsaufstieg für einzelne Lehrkräftekategorien oder Funk
 Der Regierungsrat kann ausnahmsweise für einzelne Lehrkräftekategorien
 oder Funktionen einen ausserordentlichen Gehaltsaufstieg beschliessen, wenn
 es die besonderen Verhältnisse erfordern.
-Art. 15 *
+Art. 15–16 *
 1)
 
 …
@@ -366,10 +367,8 @@ Art. 15 *
 Entspricht dem bisherigen Absatz 3
 
 430.250
-Art. 16 *
 
 8
-…
 
 4 Rechte und Pflichten
 Art. 17 *
@@ -401,19 +400,7 @@ nach einer bestimmten Anzahl von Dienstjahren bezahlten Urlaub für berufsbezoge
 
 Der Regierungsrat kann bezahlte Urlaube vorsehen für Ausbildungen, die im
 Interesse des Kantons sind. *
-Art. 18 *
-
-…
-
-Art. 19 *
-
-…
-
-Art. 20 *
-
-…
-
-Art. 21 *
+Art. 18–21 *
 
 …
 
@@ -421,17 +408,6 @@ Art. 22
 Haftung
 1
 Ist der Kanton Träger der Schule, richtet sich die Verantwortlichkeit nach Artikel 100 PG1).2) *
-
-1)
-2)
-
-BSG 153.01
-Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
-
-9
-
-430.250
-
 2
 
 Für die übrigen Träger richtet sich die Verantwortlichkeit nach Artikel 101
@@ -441,8 +417,23 @@ PG.3) *
 In allen Fällen finden die Artikel 102 bis 105 PG Anwendung. 4) *
 
 Art. 22a *
+1)
+2)
+
+3)
+
+4)
 
 …
+
+BSG 153.01
+Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+
+9
+
+430.250
 
 5 Aufsicht und Entzug der Unterrichtsberechtigung *
 5.1 Aufsicht *
@@ -478,22 +469,16 @@ entzogener Unterrichtsberechtigung begründet werden, sind nichtig.
 4
 
 Eine im Kanton Bern erteilte Patent- oder Diplomurkunde ist für die Dauer des
-Entzugs bei der zuständigen Direktion zu hinterlegen.
-3)
-
-4)
-
-Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
-Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+Entzugs bei der zuständigen Direktion zu hinterlegen. *
+Art. 23b * Meldepflichten und Melderechte
+1
+Haben die für die Anstellung zuständigen Behörden und Organe ernsthafte
+Hinweise, die Anlass zur Überprüfung der Unterrichtsberechtigung geben können, sind sie verpflichtet, der zuständigen Direktion Bericht zu erstatten. Andere kommunale und kantonale Behörden sind zur Meldung berechtigt.
 
 430.250
 
 10
 
-Art. 23b * Meldepflichten und Melderechte
-1
-Haben die für die Anstellung zuständigen Behörden und Organe ernsthafte
-Hinweise, die Anlass zur Überprüfung der Unterrichtsberechtigung geben können, sind sie verpflichtet, der zuständigen Direktion Bericht zu erstatten. Andere kommunale und kantonale Behörden sind zur Meldung berechtigt.
 2
 
 Wird eine Person wegen eines Verbrechens oder Vergehens, das ihre Vertrauenswürdigkeit beeinträchtigen kann, strafrechtlich verfolgt, erstatten die
@@ -541,11 +526,7 @@ Die Gehälter, Zulagen, Vergünstigungen und Arbeitgeberbeiträge an die Sozialv
 Volksschule und im ersten Jahr des gymnasialen Bildungsgangs anfallen, einschliesslich der Kosten für die zentrale Auszahlung der Gehälter durch den
 Kanton, werden im Rahmen eines Lastenausgleichssystems nach dem Gesetz
 über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden aufgeteilt. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -577,16 +558,17 @@ Art. 25
 1
 Gegen Verfügungen über Anstellungsverhältnisse nach diesem Gesetz kann
 bei der zuständigen Direktion Beschwerde geführt werden. *
-
-430.250
-
-12
-
 2
 
-Im Übrigen gilt Artikel 108 PG.1) *
+1)
 
+Im Übrigen gilt Artikel 108 PG.1) *
+Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+
+430.250
 3
+
+12
 
 …*
 
@@ -614,17 +596,6 @@ Der Regierungsrat regelt durch Verordnung insbesondere: *
 4.
 5.
 6.
-7.
-8.
-9. *
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-1)
 
 die Aufgaben von Personen mit Funktionen gemäss Artikel 2 Absatz 2,
 die Anstellungsvoraussetzungen,
@@ -632,29 +603,27 @@ die Stellenausschreibung,
 die Bezeichnung der Anstellungsbehörden,
 das Nähere zur Auflösung infolge von Reorganisation,
 das Nähere zum Geltungsbereich des Gehaltssystems und der beruflichen Vorsorge,
-die Zuordnung der Funktionen zu den Gehaltsklassen,
-die Anzahl und den Wert der Vor- und Gehaltsstufen,
-das Anfangsgehalt, den individuellen Gehaltsaufstieg sowie die Voraussetzungen, unter denen Vorstufen festgelegt sowie Gehalts- und allenfalls
+7. die Zuordnung der Funktionen zu den Gehaltsklassen,
+8. die Anzahl und den Wert der Vor- und Gehaltsstufen,
+9. * das Anfangsgehalt, den individuellen Gehaltsaufstieg sowie die Voraussetzungen, unter denen Vorstufen festgelegt sowie Gehalts- und allenfalls
 Leistungsstufen angerechnet werden,
-die Kürzung des Gehalts wegen gleichzeitigen Bezugs von Erwerbs- oder
+10. die Kürzung des Gehalts wegen gleichzeitigen Bezugs von Erwerbs- oder
 Ersatzeinkommen oder von Leistungen aus Versicherungen,
-die Festlegung der Jahresarbeitzeit sowie der Beschäftigungsgrade auf
+11. die Festlegung der Jahresarbeitzeit sowie der Beschäftigungsgrade auf
 Grund des erteilten Unterrichts und der übrigen Aufgaben,
-die besonderen Entschädigungen,
-die Zulagen, die Treueprämie und andere Prämien,
-die Auszahlung von Leistungen aus vermögensrechtlichen Ansprüchen,
-die Finanzaufsicht und das Rechnungswesen,
-den maximalen Beschäftigungsgrad der Lehrkräfte,
-
-Durch die Redaktionskommission am 25. November 2005 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+12. die besonderen Entschädigungen,
+13. die Zulagen, die Treueprämie und andere Prämien,
+14. die Auszahlung von Leistungen aus vermögensrechtlichen Ansprüchen,
+15. die Finanzaufsicht und das Rechnungswesen,
+16. den maximalen Beschäftigungsgrad der Lehrkräfte,
+17. die Altersentlastung,
+18. * Massnahmen für Berufseinsteigerinnen und -einsteiger,
+19. * …
 
 13
 
 430.250
 
-17. die Altersentlastung,
-18. * Massnahmen für Berufseinsteigerinnen und -einsteiger,
-19. * …
 20. die Urlaube und anderen Abwesenheiten,
 21. die Gehaltszahlung bei Krankheit, Urlaub und Geburt,
 22. die Entschädigung für Fahrkosten und andere Spesen,
@@ -681,7 +650,8 @@ Bestehende Anstellungsverhältnisse werden ab Inkrafttreten dieses Gesetzes
 nach neuem Recht weitergeführt.
 2
 
-Nach altem Recht definitiv auf Amtsdauer gewählte Lehrkräfte gelten als unbefristet angestellt. Das Anstellungsverhältnis kann unter dem Vorbehalt des altersbedingten Rücktrittes nicht vor Ende der laufenden Amtsperiode aufgelöst
+Nach altem Recht definitiv auf Amtsdauer gewählte Lehrkräfte gelten als unbefristet angestellt. Das Anstellungsverhältnis kann unter dem Vorbehalt des
+altersbedingten Rücktrittes nicht vor Ende der laufenden Amtsperiode aufgelöst
 werden.
 Art. 30 *
 
@@ -692,16 +662,19 @@ Gemeindereglemente
 1
 Gemeindereglemente sind innerhalb von fünf Jahren nach Inkrafttreten der
 Bestimmungen dieses Gesetzes anzupassen.
-
-430.250
-
-14
-
 Art. 32
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
+
+1)
+
+Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen1):
+Aufgehoben durch G vom 8.9.2004 über die deutschsprachige Pädagogische Hochschule; BSG
+436.91
+
+430.250
 2.
 3.
 4.
@@ -710,13 +683,14 @@ Folgende Erlasse werden geändert:
 7.
 8.
 
-Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen1):
+14
+
 Kindergartengesetz vom 23. November 19832):
 Volksschulgesetz vom 19. März 19923):
 Gesetz vom 3. März 1957 über die Mittelschulen4) :
 Diplommittelschulgesetz vom 17. Februar 19865):
 Gesetz vom 9. November 1981 über die Berufsbildung 6):
-Gesetz vom 12. Februar 1990 über die Ingenieurschulen, Technikerschulen und Höheren Fachschulen (Ingenieurschulgesetz) 7):
+Gesetz vom 12. Februar 1990 über die Ingenieurschulen, Technikerschulen und Höheren Fachschulen (Ingenieurschulgesetz)7):
 Gemeindegesetz vom 20. Mai 19738):
 
 Art. 33
@@ -738,8 +712,10 @@ Art. T1-1 * Befristung
 Die Artikel 22c und 27a PG, Artikel 15 Absatz 2 LAG, Artikel 52 Absatz 4 des
 SpG und Artikel 139b Absatz 3 des FüG treten am 31. Dezember 2002 ohne
 weiteres ausser Kraft.
-
-1)
+Art. T1-2 *
+1
+Mitarbeiterinnen und Mitarbeitern, die vor dem 31. Dezember 2002 gegenüber der BPK einen Anspruch auf eine Überbrückungsrente nach Artikel 27a
+PG erworben haben, wird diese Rente weiterhin nach den BPK-Leistungsgrundsätzen ausgerichtet.
 
 2)
 
@@ -751,8 +727,6 @@ weiteres ausser Kraft.
 7)
 8)
 
-Aufgehoben durch G vom 8.9.2004 über die deutschsprachige Pädagogische Hochschule; BSG
-436.91
 Aufgehoben durch Änderung vom 21.3.2012 des Volksschulgesetzes, BSG 432.210; BAG 12–
 61
 BSG 432.210
@@ -766,10 +740,6 @@ Aufgehoben durch Gemeindegesetz vom 16.3.1998; BSG 170.11
 
 430.250
 
-Art. T1-2 *
-1
-Mitarbeiterinnen und Mitarbeitern, die vor dem 31. Dezember 2002 gegenüber der BPK einen Anspruch auf eine Überbrückungsrente nach Artikel 27a
-PG erworben haben, wird diese Rente weiterhin nach den BPK-Leistungsgrundsätzen ausgerichtet.
 2
 
 Laufende Leistungen, welche aufgrund der gestützt auf Artikel 15 Absatz 2
@@ -791,29 +761,33 @@ Die Mehrbelastung der Gemeinden ab 1. Januar 1998 auf Grund der Erhöhung des La
 67,88 Prozent abzüglich die wegfallenden Gemeindebeiträge für Gymnasien
 und Ingenieurschulen darf für die einzelne Gemeinde nicht mehr als plus 15
 Prozent bzw. minus 30 Prozent vom Durchschnitt aller Gemeinden abweichen.
-Mehr- bzw. Minderbelastungen, die diese Bandbreite überschreiten, werden mit
-dem Anteil der Gemeinden in der Lastenverteilung verrechnet. Diese Übergangsbestimmung gilt bis zum Inkrafttreten der neuen Finanz- und Lastenausgleichsgesetzgebung, längstens bis am 31. Dezember 2004.
+Mehr- bzw. Minderbelastungen, die diese Bandbreite überschreiten, werden
+mit dem Anteil der Gemeinden in der Lastenverteilung verrechnet. Diese Übergangsbestimmung gilt bis zum Inkrafttreten der neuen Finanz- und Lastenausgleichsgesetzgebung, längstens bis am 31. Dezember 2004.
 2
 
 Bis zur Aufhebung von Artikel 21 des Volksschulgesetzes vom 19. März 1992
 gelten die Bestimmungen von Artikel 24 auch für die Weiterbildungsklassen.
 
+T4 Übergangsbestimmungen der Änderung vom 25.09.2005 *
+Art. T4-1 *
+1
+Das Anstellungsverhältnis von Personen, welche Funktionen in der Lehrerfortbildung wahrnehmen und bisher nach der Lehreranstellungsgesetzgebung
+angestellt waren, richtet sich bis zum Inkrafttreten des Gesetzes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG)
+nach der Lehreranstellungsgesetzgebung.
+
 430.250
 
 16
 
-T4 Übergangsbestimmungen der Änderung vom 25.09.2005 *
-Art. T4-1 *
-1
-Das Anstellungsverhältnis von Personen, welche Funktionen in der Lehrerfortbildung wahrnehmen und bisher nach der Lehreranstellungsgesetzgebung angestellt waren, richtet sich bis zum Inkrafttreten des Gesetzes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG) nach
-der Lehreranstellungsgesetzgebung.
 2
 
-Das Anstellungsverhältnis von Personen, welche Funktionen in der Schulberatung wahrnehmen und bisher nach der Lehreranstellungsgesetzgebung angestellt waren, richtet sich ab dem Inkrafttreten dieser Änderung nach den Bestimmungen der Personalgesetzgebung.
+Das Anstellungsverhältnis von Personen, welche Funktionen in der Schulberatung wahrnehmen und bisher nach der Lehreranstellungsgesetzgebung
+angestellt waren, richtet sich ab dem Inkrafttreten dieser Änderung nach den
+Bestimmungen der Personalgesetzgebung.
 3
 
 Lehrkräften, welche auf Grund von Artikel 21 des Dekrets vom 8. September
-1994 über die Anstellung der Lehrkräfte (LAD) die ihnen zustehende Einstu fung noch nicht erreicht haben, wird die verbleibende Gehaltsanpassung auf
+1994 über die Anstellung der Lehrkräfte (LAD) die ihnen zustehende Einstufung noch nicht erreicht haben, wird die verbleibende Gehaltsanpassung auf
 das Inkrafttreten dieser Bestimmung hin voll gewährt.
 4
 
@@ -838,16 +812,10 @@ Art. T5-1 *
 1
 Für Personen, die dem LAG unterstehen, gilt:
 a
+b
 
 Bestehende Anstellungsverhältnisse von Lehrkräften, die nach bisherigem
 Recht die stufengerechte Lehr- und Fachkompetenz erfüllten, werden unverändert weitergeführt.
-
-17
-
-430.250
-
-b
-
 Die Dauer von nach bisherigem Recht befristet abgeschlossenen Anstellungsverhältnissen wird bei der Berechnung der höchstens zulässigen
 Dauer gemäss Artikel 16a Absatz 2 PG nicht berücksichtigt.
 
@@ -855,6 +823,10 @@ A1 Anhang 1: Grundgehalt für die einzelnen Gehaltsklassen per 1.
 August 2006 (Art. 12a Abs. 1)
 Art. A1-1 *
 1
+
+17
+
+430.250
 
 Gehaltsklasse
 
@@ -928,14 +900,6 @@ Grundgehalt in CHF
 
 102'374
 
-430.250
-
-18
-
-Gehaltsklasse
-
-Grundgehalt in CHF
-
 18
 
 105'407
@@ -960,6 +924,14 @@ Grundgehalt in CHF
 
 120'569
 
+430.250
+
+18
+
+Gehaltsklasse
+
+Grundgehalt in CHF
+
 24
 
 123'602
@@ -974,18 +946,13 @@ Im Namen des Grossen Rates
 Die Präsidentin: Struchen
 Der Generalsekretär: Trees
 
-19
-
-430.250
-
 RRB Nr. 3050 vom 25. August 1993:
 1. Das Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG)
 wird wie folgt in Kraft gesetzt:
 a auf den 1. August 1993: die Artikel 20 und 31 (Anpassung der Gemeindereglemente bis Beginn des Schuljahres 1998/99);
-b auf den 1. August 1994: die Artikel 1 bis 3, 4 Absätze 1 und 2, 5 bis 11, 14 bis
-19, 21 bis 23, 25, 26, 27 (ohne Art. 27 Abs. 1, Bst. a bis c), 28, 29, 32 Ziffern 1
-bis 3, Ziffer 4 (ohne Art. 58, 59, 80), Ziffer 5, Ziffer 6 (nur Art. 63), Ziffer 7 (ohne
-Art. 13) und Ziffer 8;
+b auf den 1. August 1994: die Artikel 1 bis 3, 4 Absätze 1 und 2, 5 bis 11, 14
+bis 19, 21 bis 23, 25, 26, 27 (ohne Art. 27 Abs. 1, Bst. a bis c), 28, 29, 32 Ziffern 1 bis 3, Ziffer 4 (ohne Art. 58, 59, 80), Ziffer 5, Ziffer 6 (nur Art. 63), Ziffer 7
+(ohne Art. 13) und Ziffer 8;
 c zu einem späteren Zeitpunkt: mit separatem Regierungsratsbeschluss die
 übrigen Artikel.
 2. Das Gesetz vom 1. Juli 1973 über die Lehrerbesoldungen wird wie folgt ausser Kraft gesetzt:
@@ -995,14 +962,13 @@ Buchstaben a und d;
 c zu einem späteren Zeitpunkt: mit separatem Regierungsratsbeschluss die
 übrigen Artikel.
 RRB 3961 vom 21. Dezember 1994
-a Artikel 12 und 30 werden auf den 1. August 1995 in Kraft gesetzt. Diese Artikel gelten für das Schuljahr 1995/96 nur für die Schulleitungs- und
--administrationsfunktionen im Bereich Kindergarten und Volksschule;
+a Artikel 12 und 30 werden auf den 1. August 1995 in Kraft gesetzt. Diese Artikel gelten für das Schuljahr 1995/96 nur für die Schulleitungs- und administrationsfunktionen im Bereich Kindergarten und Volksschule;
 b Alle übrigen Artikel werden auf den 1. August 1996 in Kraft gesetzt.
 Das Gesetz vom 1. Juli 1973 über die Lehrerbesoldungen wird auf den 1. August 1996 ausser Kraft gesetzt.
 
-430.250
+19
 
-20
+430.250
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1225,7 +1191,7 @@ BAG-Fundstelle
 01-48
 01-48
 
-21
+430.250
 Beschluss
 14.12.2004
 25.09.2005
@@ -1273,7 +1239,7 @@ Beschluss
 25.09.2005
 25.09.2005
 
-430.250
+20
 Inkrafttreten
 01.06.2005
 01.08.2007
@@ -1462,7 +1428,7 @@ BAG-Fundstelle
 07-53
 07-53
 
-430.250
+21
 Beschluss
 25.09.2005
 25.09.2005
@@ -1510,7 +1476,7 @@ Beschluss
 21.03.2012
 21.03.2012
 
-22
+430.250
 Inkrafttreten
 01.08.2007
 01.08.2007
@@ -1699,7 +1665,7 @@ BAG-Fundstelle
 12-61
 12-61
 
-23
+430.250
 Beschluss
 21.03.2012
 21.03.2012
@@ -1747,7 +1713,7 @@ Beschluss
 09.09.2013
 09.09.2013
 
-430.250
+22
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -1936,21 +1902,25 @@ BAG-Fundstelle
 14-24
 14-24
 
-430.250
+23
 Beschluss
 20.03.2014
 18.05.2014
 18.05.2014
 18.05.2014
 10.06.2014
+29.01.2020
+29.01.2020
 
-24
+430.250
 Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.08.2017
+01.03.2020
+01.03.2020
 
 Element
 Art. 2 Abs. 1, h
@@ -1958,12 +1928,16 @@ Art. 15
 Art. 27 Abs. 2
 Art. 27 Abs. 2, 19.
 Art. 24 Abs. 1
+Art. 7 Abs. 3
+Art. 23a Abs. 4
 
 Änderung
 geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -1972,10 +1946,12 @@ BAG-Fundstelle
 14-74
 14-74
 15-12
-
-25
+20-015
+20-015
 
 430.250
+
+24
 
 Änderungstabelle - nach Artikel
 Element
@@ -2198,8 +2174,9 @@ BAG-Fundstelle
 08-75
 12-61
 
-430.250
+25
 Element
+Art. 7 Abs. 3
 Art. 8
 Art. 8 Abs. 1
 Art. 10 Abs. 1
@@ -2244,10 +2221,10 @@ Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 13 Abs. 4
-Art. 13 Abs. 4
 
-26
+430.250
 Beschluss
+29.01.2020
 25.09.2005
 25.09.2005
 25.09.2005
@@ -2292,9 +2269,9 @@ Beschluss
 25.09.2005
 25.09.2005
 25.09.2005
-09.09.2013
 
 Inkrafttreten
+01.03.2020
 01.08.2007
 01.08.2007
 01.08.2007
@@ -2339,9 +2316,9 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
-01.08.2014
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -2386,9 +2363,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
 
 BAG-Fundstelle
+20-015
 07-53
 07-53
 07-53
@@ -2433,10 +2410,10 @@ BAG-Fundstelle
 07-53
 07-53
 07-53
-14-24
 
-27
+430.250
 Element
+Art. 13 Abs. 4
 Art. 14
 Art. 14
 Art. 14 Abs. 1
@@ -2475,16 +2452,16 @@ Art. 23 Abs. 2
 Art. 23 Abs. 2
 Titel 5.2
 Art. 23a
+Art. 23a Abs. 4
 Art. 23b
 Art. 23c
 Art. 23d
 Art. 24
 Art. 24
-Art. 24 Abs. 1
-Art. 24 Abs. 1
 
-430.250
+26
 Beschluss
+09.09.2013
 20.01.1999
 25.09.2005
 20.01.1999
@@ -2523,15 +2500,15 @@ Beschluss
 29.01.2008
 09.09.2013
 09.09.2013
+29.01.2020
 09.09.2013
 09.09.2013
 09.09.2013
 07.06.2000
 09.09.2013
-07.06.2000
-27.11.2000
 
 Inkrafttreten
+01.08.2014
 01.08.1999
 01.08.2007
 01.08.1999
@@ -2570,15 +2547,15 @@ Inkrafttreten
 01.08.2008
 01.08.2014
 01.08.2014
+01.03.2020
 01.08.2014
 01.08.2014
 01.08.2014
 01.01.2001
 01.08.2014
-01.01.2001
-01.01.2002
 
 Änderung
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -2617,15 +2594,15 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 Titel geändert
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+14-24
 99-64
 07-53
 99-64
@@ -2664,16 +2641,17 @@ BAG-Fundstelle
 08-75
 14-24
 14-24
+20-015
 14-24
 14-24
 14-24
 00-138
 14-24
-00-138
-01-48
 
-430.250
+27
 Element
+Art. 24 Abs. 1
+Art. 24 Abs. 1
 Art. 24 Abs. 1
 Art. 24 Abs. 1
 Art. 24 Abs. 1
@@ -2717,11 +2695,11 @@ Art. T1-2
 Titel T2
 Art. T2-1
 Titel T3
-Art. T3-1
-Titel T4
 
-28
+430.250
 Beschluss
+07.06.2000
+27.11.2000
 02.04.2008
 21.03.2012
 10.06.2014
@@ -2765,10 +2743,10 @@ Beschluss
 13.06.2000
 13.06.2000
 07.06.2000
-07.06.2000
-25.09.2005
 
 Inkrafttreten
+01.01.2001
+01.01.2002
 01.01.2009
 01.08.2013
 01.08.2017
@@ -2812,14 +2790,14 @@ Inkrafttreten
 01.12.2000
 01.12.2000
 01.01.2001
-01.01.2001
-01.08.2007
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -2837,24 +2815,22 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 eingefügt
 geändert
 aufgehoben
 geändert
 aufgehoben
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2863,6 +2839,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+00-138
+01-48
 08-108
 12-61
 15-12
@@ -2906,19 +2884,21 @@ BAG-Fundstelle
 00-118
 00-118
 00-138
-00-138
-07-53
 
-29
+430.250
 Element
+Art. T3-1
+Titel T4
 Art. T4-1
 Titel T5
 Art. T5-1
 Art. A1-1
 Art. A1-1
 
-430.250
+28
 Beschluss
+07.06.2000
+25.09.2005
 25.09.2005
 09.09.2013
 09.09.2013
@@ -2926,6 +2906,8 @@ Beschluss
 29.11.2006
 
 Inkrafttreten
+01.01.2001
+01.08.2007
 01.08.2007
 01.08.2014
 01.08.2014
@@ -2936,10 +2918,14 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 
 BAG-Fundstelle
+00-138
+07-53
 07-53
 14-24
 14-24
