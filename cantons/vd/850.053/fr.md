@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.053"
 title: "LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2019-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad767629-ce7c-4657-8338-0b52f98a40cd/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2ce408ee-e002-429a-b5bc-f1bd02b09ec5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24269"
 format: "portal-html"
 ---
@@ -207,7 +207,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 - c. elles n'ont pas droit à des indemnités de chômage ou ont épuisé leur droit à de telles indemnités ;
 - d. ...
-- e. leurs dépenses reconnues et revenus déterminants, y compris les normes de fortunes, sont inférieurs aux limites imposées par la LPC pour ouvrir le droit à des prestations complémentaires à l'AVS et à l'AI ;
+- e. leurs dépenses reconnues et revenus déterminants, y compris les normes de fortunes, sont inférieurs aux limites imposées par la LPC[^7] pour ouvrir le droit à des prestations complémentaires à l'AVS et à l'AI ;
 - f. elles n'ont pas fait valoir leur droit à une rente de vieillesse anticipée au sens de la LASV ou elles ont déposé une demande de rente anticipée et sont dans l'attente de la décision d'octroi, respectivement du versement de la rente anticipée ; les prestations de la rente-pont accordées à ce titre sont considérées comme avance et doivent être restituées par le bénéficiaire conformément à l'article 28, alinéa 1 bis.
 
 <sup>2</sup> Le droit aux prestations cantonales de la rente-pont n'est pas ouvert aux personnes qui atteignent l'âge de la retraite anticipée au sens de la LAVS, et dont la situation financière est telle que l'autorité peut anticiper qu'elles pourront prétendre à des prestations complémentaires au sens de la LPC[^7] si elles exercent leur droit à une rente de vieillesse à l'âge ordinaire prévu par la LAVS.
@@ -324,7 +324,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 - a. une contribution de l'Etat à laquelle les communes participent conformément à l'article 26 ;
 - b. des cotisations à charge des employeurs assujettis à la loi du 23 septembre 2008 d'application de la loi fédérale sur les allocations familiales et sur les prestations cantonales en faveur de la famille (LVLAFam)[^28] , y compris les employeurs agricoles assujettis au titre de l'article 4 de cette loi, qui sont tenus de payer des cotisations au sens de l'article 12 LAVS[^13] ;
 - c. des cotisations à charge des salariés assujettis à la LVLAFam, dont l'employeur n'est pas tenu de payer des cotisations au sens de l'article 6 LAVS ;
-- d. des cotisations à charge des indépendants assujettis à la loi fédérale sur les allocations familiales dans l'agriculture[^29] ou à la LAFam, pour leur revenu provenant d'une activité agricole et non-agricole ;
+- d. des cotisations à charge des indépendants assujettis à la loi fédérale sur les allocations familiales dans l'agriculture[^29] ou à la LAFam[^3], pour leur revenu provenant d'une activité agricole et non-agricole ;
 - e. des cotisations à la charge des salariés travaillant au service d'un employeur, au sens de la lettre b, qui sont tenus de payer des cotisations au sens de l'article 5 LAVS.
 
 <sup>2</sup> Les cotisations des personnes visées à l'alinéa 1, lettres b à e sont affectées au financement des PC Familles octroyées aux personnes qui exercent une activité lucrative.
@@ -387,6 +387,8 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 <sup>1</sup> Le Conseil d'Etat, sur proposition du département, constitue un Comité pour l'octroi de prestations ponctuelles, et en assure la surveillance.
 
 <sup>2</sup> Le Comité est rattaché administrativement au département, qui en assure la présidence.
+
+<sup>2bis</sup> Le secrétariat du Comité est assuré par le service, qui peut confier l'exécution des tâches administratives à la Caisse.
 
 <sup>3</sup> Le Comité comprend 5 à 7 membres dont un représentant des organisations patronales, un représentant des organisations syndicales et un représentant d'organisation de soutien aux familles.
 
@@ -456,17 +458,17 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>4bis</sup> Les réclamations et les recours n'ont pas d'effet suspensif, sauf décision contraire de l'autorité de réclamation ou de recours.
 
-<sup>5</sup> Au surplus, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative s'appliquent.
+<sup>5</sup> Au surplus, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative[^42] s'appliquent.
 
 # Section V Dispositions transitoires et finales
 
-###### Art. 30a Dispositions transitoires de la loi du 11.12.2012[^42]
+###### Art. 30a Dispositions transitoires de la loi du 11.12.2012[^43]
 
 <sup>1</sup> Lorsque les cotisations prélevées au titre de l'article 23 de la loi n'ont pas été affectées dans leur totalité dans l'année en cours, le Conseil d'Etat peut attribuer une part de cet excédent à des mesures d'insertion professionnelles pour familles. Cette mesure est valable pour les cotisations perçues du 1er janvier 2012 au 31 décembre 2015.
 
 <sup>2</sup> La part de cotisation affectée ne peut dépasser le 5% de l'ensemble des cotisations prélevées dans l'année civile.
 
-###### Art. 30b Dispositions transitoires de la loi du 08.12.2015[^43] – Période transitoire
+###### Art. 30b Dispositions transitoires de la loi du 08.12.2015[^44] – Période transitoire
 
 <sup>1</sup> Durant l'année qui suit l'entrée en vigueur de la loi, la Caisse exécute les tâches prévues par l'article 20a, alinéa 2, lettres a à c, tant que celles-ci n'ont pas été déléguées à des organes décisionnels décentralisés ou à des agences d'assurances sociales.
 
@@ -519,9 +521,9 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 [^39]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 28a; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Introduction Al. 3; entrée en vigueur au 01.03.2019)
 [^40]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^41]: Historique: Modif. 3 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Abrogation Al. 2-4; entrée en vigueur au 01.01.2016; Introduction Al. 4bis; entrée en vigueur au 01.01.2016) / Modif. 5 du 14.12.2016 (Modification Al. 2-4; entrée en vigueur au 01.01.2017) / Modif. 6 du 11.12.2018 (Modification Al. 1-4; entrée en vigueur au 01.03.2019)
-[^42]: Correspond à l'article 2 de la loi modifiante du 11.12.2012
-[^43]: Correspond à l'article 2 de la loi modifiante du 08.12.2015
-[^44]: Code civil suisse du 10 décembre 1907, RS 210
-[^45]: Voir l'organigramme de l'Etat de Vaud
-[^46]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
-[^47]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^42]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^43]: Correspond à l'article 2 de la loi modifiante du 11.12.2012
+[^44]: Correspond à l'article 2 de la loi modifiante du 08.12.2015
+[^45]: Code civil suisse du 10 décembre 1907, RS 210
+[^46]: Voir l'organigramme de l'Etat de Vaud
+[^47]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
