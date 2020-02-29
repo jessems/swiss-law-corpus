@@ -1,105 +1,140 @@
 ---
 jurisdiction: "OW"
 number: "830.111"
-title: "Ausführungsbestimmungen über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung"
+title: "Ausführungsbestimmungen über die Führung des Kantonsspitals"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/830.111/versions/1056/show_as_json"
+version: "2020-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/830.111/versions/1414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13302"
 format: "lexwork"
 ---
 
 830.111
 
-Ausführungsbestimmungen<br>über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung
+Ausführungsbestimmungen<br>über die Führung des Kantonsspitals
 
-vom 13.01.2004 (Stand 01.01.2016)
+vom 21.01.2020 (Stand 01.03.2020)
 
-Der Regierungsrat des Kantons Obwalden,
+Der Regierungsrat des Obwalden,
 
-gestützt auf Artikel 23 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015[^1], \*
+gestützt auf Artikel 8 Absatz 1 Buchstabe g, Artikel 23 Absatz 3 sowie Artikel 80 des Gesundheitsgesetzes vom 3. Dezember 2015[^1],
 
 beschliesst:
 
-###### Art. 1 Zweck
+# 1. Spitalrat
 
-<sup>1</sup> Diese Ausführungsbestimmungen stellen sicher, dass das Kantonsspital seinen Handlungsspielraum im Sinne von New Public Management (NPM) wahrnehmen kann und anderseits die Gesundheitsgesetzgebung und die Finanzhaushaltsverordnung (FHV)[^2] eingehalten werden.
+###### Art. 1 Wahl und Vorschlagsrecht
 
-###### Art. 2 Kredit \*
+<sup>1</sup> Der Regierungsrat wählt in der Regel im Quartal vor Beginn der neuen Amtsdauer die Mitglieder des Spitalrats und bestimmt das Präsidium. Im Übrigen konstituiert sich der Spitalrat selbst.
 
-<sup>1</sup> Der leistungsbezogene Kredit setzt sich zusammen aus der fallabhängigen Entschädigung der stationären Behandlungskosten gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG)[^3] und einer fixen Entschädigung für gemeinwirtschaftliche Leistungen (GWL) und wird zusammen mit dem Leistungsauftrag festgelegt. \*
+<sup>2</sup> Dem Spitalrat steht das Vorschlagsrecht zu. Die Wahlvorschläge des Spitalrats sind spätestens vier Monate vor Beginn der neuen Amtsdauer dem Finanzdepartement einzureichen.
 
-<sup>2</sup> Ein Zusatzkredit des vom Kantonsrat für das betreffende Jahr gesprochenen leistungsbezogenen Kredits ist nur möglich, wenn der Leistungsauftrag geändert wird (neue oder wesentlich erweiterte Aufgabenstellungen, neue Finanzierungsgrundlagen). \*
+###### Art. 2 Rücktritt, Ersatzwahl und Abberufung
 
-###### Art. 3 Investitionen
+<sup>1</sup> Rücktritte auf das Ende eines Amtsjahrs sind in der Regel bis Ende November des Vorjahrs dem Regierungsrat schriftlich bekannt zu geben. Liegen gesundheitliche oder andere wichtige Gründe vor, so kann der Regierungsrat einen vorzeitigen Rücktritt während des Amtsjahrs bewilligen.
 
-<sup>1</sup> Die Investitionen des Kantonsspitals werden durch das Kantonsspital nach den Vorgaben der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) vom 3. Juli 2002[^4] aktiviert. \*
+<sup>2</sup> Während der Amtsdauer nötige Ersatzwahlen erfolgen für den Rest der Amtsdauer.
 
-<sup>2</sup> Gemäss Art. 33 FHV ist ein Nachtragskredit für Investitionen einzuholen, wenn die Investitionspauschale nicht ausreicht, um die dringend notwendigen, vorgesehenen Investitionen zu tätigen. Es liegt in der Befugnis des Regierungsrates, begründete Überschreitungen bis Fr. 20 000.– zu Lasten der Investitionspauschale zu bewilligen.
+<sup>3</sup> Der Regierungsrat kann ein Mitglied oder das Präsidium vom Amt abberufen, sofern es die Voraussetzungen für dessen Ausübung nicht mehr erfüllt, eine schwere Verfehlung begangen hat oder andere wichtige Gründe vorliegen.
 
-###### Art. 4 \* …
+<sup>4</sup> Ein Antrag des Spitalrats zur Abberufung eines Mitglieds oder des Präsidiums bedarf einer einfachen Mehrheit aller Mitglieder des Spitalrats.
 
-###### Art. 5 Rechnungslegung
+###### Art. 3 Zusammensetzung des Spitalrats
 
-<sup>1</sup> Die Rechnungslegung und insbesondere die Finanzbuchhaltung des Kantonsspitals richten sich im Grundsatz nach der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) vom 3. Juli 2002[^5] sowie den Vorgaben des Branchenverbandes der öffentlichen und privaten Spitäler der Schweiz (H+). \*
+<sup>1</sup> Bei der Wahl des Spitalrats achtet der Regierungsrat darauf, dass dessen Mitglieder aufgrund ihrer Erfahrung sowie Fach-, Sozial- und Persönlichkeitskompetenz Gewähr für eine einwandfreie Geschäftstätigkeit bieten. Er berücksichtigt dabei insbesondere Branchenkenntnisse, Fachkenntnisse und fachliche Vertretungen.
 
-<sup>2</sup> Kontenplan und Kostenrechnung können durch das Kantonsspital den betrieblichen Bedürfnissen entsprechend festgelegt werden.
+<sup>2</sup> Es wird eine angemessene Vertretung beider Geschlechter angestrebt.
 
-<sup>3</sup> Der Spitalrat legt die Grundsätze des Rechnungswesens fest (interne Abläufe wie z.B. Umsetzung, Ausgabenkompetenzen, Verbuchungen usw.). \*
+<sup>3</sup> Der Regierungsrat kann eine Person als Beisitz ohne Stimmrecht in den Spitalrat delegieren.
 
-###### Art. 6 Finanzkontrolle
+###### Art. 4 Festlegung des Anforderungsprofils
 
-<sup>1</sup> Die Finanzkontrolle nimmt das Einsichtsrecht im Rahmen der fachlich unabhängigen Aufsichtstätigkeit gemäss Art. 52 FHV wahr.
+<sup>1</sup> Der Regierungsrat legt das Anforderungsprofil für die Mitglieder und das Präsidium des Spitalrats fest.
+
+<sup>2</sup> Interessenkonflikte der Spitalratsmitglieder sind zu vermeiden und jederzeit offen zu legen.
+
+###### Art. 5 Entschädigung
+
+<sup>1</sup> Der Regierungsrat genehmigt die Art und Höhe der Entschädigung der Mitglieder und des Präsidiums des Spitalrats.
+
+<sup>2</sup> Der Spitalrat reicht in der Regel seinen Genehmigungsantrag für die vorgesehene Entschädigung innerhalb des ersten Semesters der neuen Amtsdauer dem Regierungsrat ein.
+
+# 2. Finanzierung des Kantonsspitals
+
+###### Art. 6 Finanzierung
+
+<sup>1</sup> Die Finanzierung setzt sich zusammen aus der fallabhängigen Abgeltung der stationären Behandlungskosten gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG)[^2] und einem jährlich festzulegenden fixen Beitrag für gemeinwirtschaftliche Leistungen (GWL) und wird zusammen mit dem Leistungsauftrag festgelegt.
+
+###### Art. 7 Investitionen
+
+<sup>1</sup> Die Investitionen des Kantonsspitals werden durch das Kantonsspital nach den Vorgaben der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) vom 3. Juli 2002[^3] aktiviert und richten sich im Weiteren an den Vorgaben des Branchenverbands der Spitäler H+.
+
+# 3. Rechenschaftsbericht, Jahresrechnung, Revision
+
+###### Art. 8 Inhalt des Rechenschaftsberichts
+
+<sup>1</sup> Der Rechenschaftsbericht hat die Anforderungen gemäss Art. 663b ff. des Schweizerischen Obligationenrechtes[^4] zu erfüllen. Er hat zudem detaillierte Informationen zur „Corporate Governance“ zu beinhalten. Dazu gehören Angaben
+
+- a. zum Spitalrat;
+- b. zur Spitaldirektion;
+- c. zur Spitalleitung;
+
+insbesondere bezüglich Interessenbindungen, Amtsdauer, Ausschüsse, Befugnisse, Informations- und Kontrollinstrumente sowie Entschädigungen.
+
+###### Art. 9 Ordnungsmässige Rechnungslegung
+
+<sup>1</sup> Der Einzelabschluss ist nach den Grundsätzen ordnungsmässiger Rechnungslegung so aufzustellen, dass die Vermögens-, Finanz- und Ertragslage des Kantonsspitals zuverlässig beurteilt werden kann und ein den tatsächlichen Verhältnissen entsprechendes Bild vermittelt. Die Rechnungslegung richtet sich nach den bundesgesetzlichen Vorgaben und den Empfehlungen des Branchenverbands der Spitäler H+. Abweichungen sind offenzulegen und zu begründen.
+
+<sup>2</sup> Der Spitalrat legt die Grundsätze des Rechnungswesens fest (interne Abläufe wie z.B. Umsetzung, Ausgabenkompetenzen, Verbuchungen usw.).
+
+###### Art. 10 Finanzkontrolle
+
+<sup>1</sup> Die Finanzkontrolle nimmt das Einsichtsrecht im Rahmen der fachlich unabhängigen Aufsichtstätigkeit gemäss Art. 78 FHG[^5] wahr.
 
 <sup>2</sup> Sämtliche Berichte der gewählten Revisionsstelle des Kantonsspitals stehen der Finanzkontrolle zur Verfügung.
 
-<sup>3</sup> Gemäss Art. 53b Abs. 2 FHV unterrichtet die Finanzkontrolle bei Beanstandungen von erheblicher Bedeutung den zuständigen Departementsvorsteher oder die zuständige Departementsvorsteherin sowie das Finanzdepartement.
+<sup>3</sup> Gemäss Art. 87 Abs. 2 FHG unterrichtet die Finanzkontrolle bei Beanstandungen von erheblicher Bedeutung das Finanzdepartement.
 
-###### Art. 7 Inkrafttreten
+# 4. Informationspflicht des Kantonsspitals
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend ab 1. Januar 2004 in Kraft.
+###### Art. 11 Informationspflicht
 
-**Informationen zum Erlass**
+<sup>1</sup> Nach Abschluss des Rechnungsjahrs informiert der Spitalrat den Regierungsrat anlässlich einer gemeinsamen Sitzung über den Geschäftsverlauf des Kantonsspitals.
 
-Ursprüngliche Fundstelle: OGS 2004, 8
+<sup>2</sup> Als ergänzende Unterlagen zur Geschäftsvorbereitung werden der externe und der interne Revisionsbericht der Revisionsstelle beigebracht.
 
-geändert durch
+<sup>3</sup> Über die weitergehende Verwendung der entsprechenden Unterlagen entscheidet der Regierungsrat.
 
-- Nachtrag vom 18. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011 (OGS 2011, 5),
-- Nachtrag vom 15. März 2016, in Kraft rückwirkend seit 1. Januar 2016 (OGS 2016, 19)
+###### Art. 12 Grundlagen des Regierungsrats und des Kantonsrats
 
-OGS 2004, 8
+<sup>1</sup> Der Regierungsrat nimmt seine Aufgaben auf der Grundlage des Rechenschaftsberichts, des Revisionstestats der externen Revisionsstelle sowie der ergänzenden Informationen des Spitalrats wahr.
+
+<sup>2</sup> Er erstattet dem Kantonsrat in der Regel bis Ende Mai Bericht und Antrag auf Genehmigung des Rechenschaftsberichts und der Jahresrechnung des Kantonsspitals, unter Beilage des externen Revisionsberichts.
+
+**Informationen zum Erlass:**
+
+Ursprüngliche Fundstelle: OGS 2020, 1
+
+Aufgehobene Erlasse:
+
+AB über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung vom 13. Januar 2004 (OGS 2004, 8, OGS 2011, 5, OGS 2016, 19)
+
+OGS 2020, 1
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 13.01.2004 | 01.01.2004 | Erlass | Erstfassung | OGS 2004, 8 |
-| 18.01.2011 | 01.01.2011 | Art. 3 Abs. 1 | geändert | OGS 2011, 5 |
-| 18.01.2011 | 01.01.2011 | Art. 5 Abs. 1 | geändert | OGS 2011, 5 |
-| 15.03.2016 | 01.01.2016 | Ingress | geändert | OGS 2016, 19 |
-| 15.03.2016 | 01.01.2016 | Art. 2 | Titel geändert | OGS 2016, 19 |
-| 15.03.2016 | 01.01.2016 | Art. 2 Abs. 1 | geändert | OGS 2016, 19 |
-| 15.03.2016 | 01.01.2016 | Art. 2 Abs. 2 | geändert | OGS 2016, 19 |
-| 15.03.2016 | 01.01.2016 | Art. 4 | aufgehoben | OGS 2016, 19 |
-| 15.03.2016 | 01.01.2016 | Art. 5 Abs. 3 | geändert | OGS 2016, 19 |
+| 21.01.2020 | 01.03.2020 | Erlass | Erstfassung | OGS 2020, 1 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 13.01.2004 | 01.01.2004 | Erstfassung | OGS 2004, 8 |
-| Ingress | 15.03.2016 | 01.01.2016 | geändert | OGS 2016, 19 |
-| Art. 2 | 15.03.2016 | 01.01.2016 | Titel geändert | OGS 2016, 19 |
-| Art. 2 Abs. 1 | 15.03.2016 | 01.01.2016 | geändert | OGS 2016, 19 |
-| Art. 2 Abs. 2 | 15.03.2016 | 01.01.2016 | geändert | OGS 2016, 19 |
-| Art. 3 Abs. 1 | 18.01.2011 | 01.01.2011 | geändert | OGS 2011, 5 |
-| Art. 4 | 15.03.2016 | 01.01.2016 | aufgehoben | OGS 2016, 19 |
-| Art. 5 Abs. 1 | 18.01.2011 | 01.01.2011 | geändert | OGS 2011, 5 |
-| Art. 5 Abs. 3 | 15.03.2016 | 01.01.2016 | geändert | OGS 2016, 19 |
+| Erlass | 21.01.2020 | 01.03.2020 | Erstfassung | OGS 2020, 1 |
 
 [^1]: GDB 810.1
-[^2]: OGS 1989, 61, OGS 1993, 93, OGS 1997, 51, OGS 1999, 120, OGS 2005, 29, OGS 2005, 84, OGS 2007, 13, OGS 2008, 99; heute: Finanzhaushaltsgesetz, GDB 610.1
-[^3]: SR 832.10
-[^4]: SR 832.104
-[^5]: SR 832.104
+[^2]: SR 832.10
+[^3]: SR 832.104
+[^4]: SR 220
+[^5]: GDB 610.1
