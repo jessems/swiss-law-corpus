@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2018-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2459/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'exercice des professions de la santé et leur surveillance
 
-du 18.03.2009 (état 01.10.2018)
+du 18.03.2009 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -237,7 +237,7 @@ ordonne:
 
 <sup>3</sup> Seuls les opticiens diplômés, les optométristes et les opticiens sont autorisés à façonner et à délivrer les verres de lunettes destinés à une correction optique prescrite par un médecin ophtalmologue, un opticien diplômé ou un optométriste.
 
-<sup>4</sup> Chaque commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé, d'un optométriste ou d'un opticien autorisé par le département. Le nom du responsable doit être inscrit lisiblement sur la porte ou la devanture du commerce.
+<sup>4</sup> Chaque commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé, d'un optométriste ou d'un opticien autorisé par le département. Le nom du responsable doit être inscrit lisiblement sur la porte ou la devanture du commerce. Une permanence doit être garantie durant 80 pour cent au minimum des heures d’ouverture du commerce par une ou des personnes qualifiées. Par personne qualifiée, on entend opticien diplômé, optométriste ou opticien autorisé. \*
 
 ###### Art. 26a \* Ostéopathes
 
@@ -446,6 +446,7 @@ RCV BO/Abl. 18/2009
 | 25.10.2017 | 01.01.2018 | Art. 49 al. 3 | introduit | BO/Abl. 44/2017 |
 | 25.10.2017 | 01.01.2018 | Art. 49 al. 4 | introduit | BO/Abl. 44/2017 |
 | 08.08.2018 | 01.10.2018 | Art. 16a | introduit | BO/Abl. 33/2018 |
+| 20.11.2019 | 01.03.2020 | Art. 26 al. 4 | modifié | RO/AGS 2019-104 |
 
 # Tableau des modifications par disposition
 
@@ -460,6 +461,7 @@ RCV BO/Abl. 18/2009
 | Art. 21 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 24 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 26 | 18.12.2013 | 01.01.2014 | révisé totalement | BO/Abl. 52/2013 |
+| Art. 26 al. 4 | 20.11.2019 | 01.03.2020 | modifié | RO/AGS 2019-104 |
 | Art. 26a | 16.12.2010 | 01.01.2011 | introduit | BO/Abl. 2/2011 |
 | Art. 27 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 27 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
