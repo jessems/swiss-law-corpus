@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.103"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.103/versions/1733/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.103/versions/2638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19552"
 format: "lexwork"
 ---
@@ -13,23 +13,23 @@ format: "lexwork"
 
 Verordnung<br>über die Berufs-, Studien- und Laufbahnberatung
 
-vom 19.12.2012 (Stand 01.09.2012)
+vom 19.12.2012 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
 
-eingesehen die Artikel 49 bis 51 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002;
+eingesehen die Artikel 49 bis 51 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG);
 
-eingesehen den Artikel 55 der Verordnung des Bundes über die Berufsbildung vom 19. November 2003;
+eingesehen den Artikel 55 der Verordnung des Bundes über die Berufsbildung vom 19. November 2003 (BBV);
 
-eingesehen die Artikel 14, 17 und 21 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008;
+eingesehen die Artikel 14, 17 und 21 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
 
-eingesehen die Artikel 52, 53 und 55 des Gesetzes über die Orientierungsschule vom 10. September 2009;
+eingesehen die Artikel 52, 53 und 55 des Gesetzes über die Orientierungsschule vom 10. September 2009 (GOS);
 
 eingesehen den Artikel 5 Absatz 3 Buchstabe a Ziffer 7 der Verordnung über die Direktionen der obligatorischen Schulen einschliesslich des Kindergartens vom 20. Juni 2012;
 
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 verordnet:
 
@@ -93,7 +93,7 @@ verordnet:
 
 <sup>4</sup> Die Jugendlichen erstellen in Zusammenarbeit mit der Klassenlehrperson, den Eltern und falls nötig mit der Beratungsperson in der Mitte des zweiten OS-Jahres eine Bilanz ihrer Berufswahl.
 
-<sup>5</sup> Das Departement, welches für Erziehung zuständig ist, (nachfolgend: das Departement) erlässt Weisungen zu den Massnahmen betreffend der Berufswahl in der OS.
+<sup>5</sup> Das für die Bildung zuständige Departement (nachfolgend: das Departement) erlässt Weisungen zu den Massnahmen betreffend der Berufswahl in der OS. \*
 
 ## 2.2 Schule
 
@@ -197,7 +197,7 @@ verordnet:
 
 ###### Art. 14 Grundangebot
 
-<sup>1</sup> Die Ämter organisieren ihre Tätigkeiten im Bereich des Grundangebotes in erster Linie, um den Bedürfnissen der Jugendlichen zu entsprechen, die die öffentlichen und privaten Schulen der Sekundarstufe I und die Schulen für Berufsvorbereitung besuchen.
+<sup>1</sup> Die Ämter organisieren ihre Tätigkeiten im Bereich des Grundangebots in erster Linie, um den Bedürfnissen der Jugendlichen zu entsprechen, die die öffentlichen Schulen der Sekundarstufe I und die Schulen zur Berufsvorbereitung besuchen. \*
 
 <sup>2</sup> Das Grundangebot der Ämter richtet sich ebenfalls an:
 
@@ -208,7 +208,7 @@ verordnet:
 
 ###### Art. 15 Erweiterte Dienstleistungen
 
-<sup>1</sup> Die erweiterten Dienstleistungen der Ämter richten sich an die Partner der interinstitutionellen Zusammenarbeit und der damit verbundenen Institutionen, an die Unternehmen, an die Privatschulen und an jede Einzelperson oder Organisation, die nicht zu den Kategorien nach Artikel 14 gehören.
+<sup>1</sup> Die erweiterten Dienstleistungen der Ämter für spezifische Benutzergruppen richten sich an die Partner der interinstitutionellen Zusammenarbeit und der damit verbundenen Institutionen, an die Unternehmen, an die Privatschulen und an jede Organisation, die nicht zu den Kategorien nach Artikel 14 gehören. \*
 
 <sup>2</sup> Die Ämter berücksichtigen die Anfragen dieses Zielpublikums in der Organisation der erweiterten Dienstleistungen, um der Nachfrage entsprechen können.
 
@@ -237,7 +237,7 @@ verordnet:
 
 ###### Art. 18 Aufteilung der Mittel für das Grundangebot in den BIZ
 
-<sup>1</sup> L’office répartit les ressources en conseillers attribuées à chaque CIO sur la base d’un modèle qui prend en compte la population desservie et ses besoins d’orientation ainsi que le contexte socio-économique régional.
+<sup>1</sup> Das Amt teilt die Personal-Ressourcen, die jedem BIZ zugeteilt werden, aufgrund eines Modells auf, welches die bediente Bevölkerung und deren Beratungsbedürfnisse sowie das regionale sozioökonomische Umfeld berücksichtigt.
 
 <sup>2</sup> Das notwendige administrative Personal und Begleitpersonal wird je nach Anzahl der Beratungspersonen des BIZ bestimmt.
 
@@ -250,7 +250,7 @@ verordnet:
 - a) sie einer besonderen Nachfrage entsprechen, für die angepasste Dienstleistungen zugunsten einer bestimmten Gruppe geschaffen werden müssen, oder
 - b) sie von der Beratungsperson eine zusätzliche Mehrarbeit erfordern (namentlich Erstellen von Portfolios, detaillierte Kompetenzbilanzen, schriftliche Dokumente wie Berichte und Gutachten).
 
-<sup>2</sup> Das erweiterte Angebot kann sowohl subventionierte Angebote im öffentlichen Interesse als auch nicht subventionierte Angebote für Unternehmen und Einzelpersonen, unter Berücksichtigung der Möglichkeiten des Marktes, einschliessen.
+<sup>2</sup> Das erweiterte Angebot kann sowohl subventionierte Angebote im öffentlichen Interesse als auch nicht subventionierte Angebote für spezifische Benutzergruppen, unter Berücksichtigung der Möglichkeiten des Marktes, einschliessen. \*
 
 ###### Art. 20 Subventionierte Angebote im öffentlichen Interesse
 
@@ -258,7 +258,7 @@ verordnet:
 
 <sup>2</sup> Der Auftrag oder die Vereinbarung wird vom Staatsrat gemäss den Bestimmungen über die finanziellen Kompetenzen genehmigt.
 
-<sup>3</sup> Die Partner der kantonalen interinstitutionellen Zusammenarbeit (IV, RAV, SMZ, SUVA und Stiftung Sucht Wallis) gehören zu den in erster Linie betroffenen Organen.
+<sup>3</sup> Die Partner der kantonalen interinstitutionellen Zusammenarbeit gehören zu den in erster Linie betroffenen Organen. \*
 
 <sup>4</sup> Die übrigen gemeinnützigen Organe und Einrichtungen, die in den Genuss von subventionierten erweiterten Dienstleistungen im öffentlichen Interesse kommen möchten, richten ein Gesuch an das Departement. Die erweiterten Dienstleitungen im öffentlichen Interesse umfassen namentlich:
 
@@ -268,9 +268,9 @@ verordnet:
 - d) Kurse für Lehrpersonen und Berufsbildner im Betrieb;
 - e) Beratungsdienstleistungen für subventionierte private Schulen und Institutionen.
 
-###### Art. 21 Kostenpflichtige Angebote für Benutzergruppen
+###### Art. 21 Kostenpflichtige Angebote für spezifische Benutzergruppen \*
 
-<sup>1</sup> Die kostenpflichtigen erweiterten Dienstleistungen für Benutzergruppen bilden Gegenstand eines Leistungsauftrags mit einem Unternehmen oder einer Organisation.
+<sup>1</sup> Die kostenpflichtigen erweiterten Dienstleistungen für spezifische Benutzergruppen bilden Gegenstand eines Leistungsauftrags mit einem Unternehmen oder einer Organisation. \*
 
 <sup>2</sup> Sie umfassen namentlich:
 
@@ -281,16 +281,7 @@ verordnet:
 
 <sup>3</sup> Betriebe, die Lernende ausbilden, können je nach den budgetären Möglichkeiten der Ämter in den Genuss von Vorzugstarifen kommen.
 
-###### Art. 22 Kostenpflichtige Angebote für Einzelpersonen
-
-<sup>1</sup> Die kostenpflichtigen erweiterten Dienstleistungen für die gesamte Öffentlichkeit werden im Angebot der Ämter festgehalten.
-
-<sup>2</sup> Sie umfassen namentlich:
-
-- a) die Beratungsgespräche in den BIZ für Personen, die nicht zu den Kategorien nach Artikel 30 Absatz 3 gehören;
-- b) die detaillierten Kompetenzbilanzen oder Laufbahnberatungen mit Tests und schriftlichen Berichten.
-
-<sup>3</sup> Eine progressive Tarifikation, welche sich nach dem Einkommen richtet, wird in einem Beschluss des Staatsrats festgehalten.
+###### Art. 22 \* …
 
 ###### Art. 23 Personal für die kostenpflichtigen erweiterten Leistungen
 
@@ -375,17 +366,13 @@ verordnet:
 
 ###### Art. 30 Finanzierung
 
-<sup>1</sup> Die Ämter bieten Personen, die im Kanton Wallis wohnhaft sind, in den Bereichen nach den Artikeln 12 und 13 dieser Verordnung ein kostenloses Grundangebot an. Sie können auch kostenpflichtige erweiterte Dienstleistungen anbieten.
+<sup>1</sup> Die Ämter bieten Personen, die im Kanton Wallis wohnhaft sind, in den Bereichen nach Artikeln 12 und 13 dieser Verordnung ein kostenloses Grundangebot an. Sie können auch kostenpflichtige erweiterte Dienstleistungen für spezifische Benutzergruppen anbieten. \*
 
-<sup>2</sup> Die Informationsdienstleistungen über Berufe, Ausbildungsgänge und Weiterbildungsmöglichkeiten sind für die Begünstigten nach Artikel 14 kostenlos. Dasselbe gilt für Dienstleistungen im Zusammenhang mit persönlicher Beratung für alle Jugendlichen, die eine öffentliche oder private Schule der Sekundarstufe besuchen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Dienstleistungen im Zusammenhang mit persönlicher Beratung für Erwachsene und Jugendliche, die keine öffentliche Schule besuchen, werden im Rahmen der interinstitutionellen Zusammenarbeit für die berufliche Eingliederung über die Budgets der betreffenden Departemente finanziert, sofern die Person mindestens zu einer der folgenden Kategorien gehört:
+<sup>3</sup> … \*
 
-- a) Personen, die kein Diplom der Sekundarstufe II erreichten;
-- b) junge Erwachsene bis 25 Jahre, die sich in einer Übergangsphase zwischen Erstausbildung und Erwerbsleben befinden;
-- c) Erwachsene, die wieder in die Arbeitswelt zurückkehren möchten, nachdem sie eine gewisse Zeit der Erziehung ihrer Kinder gewidmet haben.
-
-<sup>4</sup> Für Erwachsene und junge Erwachsene, die keine öffentliche Schule besuchen und die nicht mindestens zu einer Kategorie nach Absatz 3 gehören, bilden die Dienstleistungen der persönlichen Beratung Teil des kostenpflichtigen erweiterten Angebots.
+<sup>4</sup> … \*
 
 <sup>5</sup> Die übrigen Dienstleistungen, die zu den kostenpflichtigen erweiterten Angeboten gehören, werden in den Artikeln 19 bis 22 umschrieben.
 
@@ -408,9 +395,35 @@ CSW BO/Abl. 2/2013
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 19.12.2012 | 01.09.2012 | Erlass | Erstfassung | BO/Abl. 2/2013 |
+| 18.03.2020 | 01.03.2020 | Ingress | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 6 Abs. 5 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 14 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 15 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 19 Abs. 2 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 20 Abs. 3 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 21 | Titel geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 21 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 22 | aufgehoben | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 2 | aufgehoben | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 3 | aufgehoben | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 4 | aufgehoben | RO/AGS 2020-033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 19.12.2012 | 01.09.2012 | Erstfassung | BO/Abl. 2/2013 |
+| Ingress | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 6 Abs. 5 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 14 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 15 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 19 Abs. 2 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 20 Abs. 3 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 21 | 18.03.2020 | 01.03.2020 | Titel geändert | RO/AGS 2020-033 |
+| Art. 21 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 22 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
+| Art. 30 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 30 Abs. 2 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
+| Art. 30 Abs. 3 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
+| Art. 30 Abs. 4 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
