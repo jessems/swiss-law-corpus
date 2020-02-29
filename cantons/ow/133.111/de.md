@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2018-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1285/show_as_json"
+version: "2020-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.05.2018)
+vom 04.06.2002 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -33,7 +33,8 @@ beschliesst:
   -  Protokoll und offizielle Anlässe,
   -  Amtsblatt,
   -  Ausweisschriften und Beglaubigungen,
-  -  Weibel- und Kurierdienste;
+  -  Weibel- und Kurierdienste,
+  -  Schutz des Wappens, der Fahne und der anderen Hoheitszeichen des Kantons;
 - b. Rechtsdienst:
   -  Rechtsberatung und -vertretung von Regierungsrat und Kantonsrat,
   -  Gesetzessammlung und Gesetzestechnik,
@@ -42,7 +43,8 @@ beschliesst:
 - c. Staatsarchiv:
   -  Archivierung der Unterlagen und archivische Information und Dokumentation von Kantonsrat, Regierungsrat und kantonaler Verwaltung sowie (teilweise) der Gerichte,
   -  Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften,
-  -  Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen Körperschaften und Privaten;
+  -  Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen Körperschaften und Privaten,
+  -  Führung des Wappenregisters;
 - d. Finanzkontrolle:
   -  Organ der allgemeinen Finanzaufsicht von Kantonsrat, Regierungsrat und Gerichte,
   -  Buchprüfung und Revisionen,
@@ -320,7 +322,8 @@ geändert durch:
 - Ausführungsbestimmungen zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 21. Mai 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 28),
 - Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS 2016, 56),
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
-- Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7)
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
+- Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2)
 
 OGS 2002, 33
 
@@ -440,6 +443,10 @@ OGS 2002, 33
 | 10.04.2018 | 01.05.2018 | Art. 2 Abs. 1, d., 2. | geändert | OGS 2018, 7 |
 | 10.04.2018 | 01.05.2018 | Art. 4 Abs. 1, d., 9. | geändert | OGS 2018, 7 |
 | 10.04.2018 | 01.05.2018 | Art. 4 Abs. 1, d., 10. | eingefügt | OGS 2018, 7 |
+| 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, a., 6. | geändert | OGS 2020, 2 |
+| 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, a., 7. | eingefügt | OGS 2020, 2 |
+| 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, c., 3. | geändert | OGS 2020, 2 |
+| 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, c., 4. | eingefügt | OGS 2020, 2 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -448,6 +455,10 @@ OGS 2002, 33
 | Erlass | 04.06.2002 | 01.07.2002 | Erstfassung | OGS 2002, 33 |
 | Art. 1 Abs. 1, a., 2. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 1 Abs. 1, a., 5. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 1 Abs. 1, a., 6. | 01.03.2020 | 01.03.2020 | geändert | OGS 2020, 2 |
+| Art. 1 Abs. 1, a., 7. | 01.03.2020 | 01.03.2020 | eingefügt | OGS 2020, 2 |
+| Art. 1 Abs. 1, c., 3. | 01.03.2020 | 01.03.2020 | geändert | OGS 2020, 2 |
+| Art. 1 Abs. 1, c., 4. | 01.03.2020 | 01.03.2020 | eingefügt | OGS 2020, 2 |
 | Art. 1 Abs. 1, d., 4. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 1 Abs. 1, e. | 11.08.2009 | 01.07.2009 | eingefügt | OGS 2009, 41 |
 | Art. 1 Abs. 2 | 12.08.2008 | 01.11.2008 | eingefügt | OGS 2008, 74 |
