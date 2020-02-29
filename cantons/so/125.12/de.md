@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4736/show_as_json"
+version: "2020-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.01.2018)
+Vom 13.03.1977 (Stand 01.03.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -69,11 +69,12 @@ beschliesst:
 
 <sup>2</sup> Ein Schlichtungsverfahren vor dem Friedensrichter findet nicht statt:
 
-- a) bei einer Streitgenossenschaft;
+- a)\* …
 - b) wenn der Staat oder eine Gemeinde Partei ist;
 - c) bei Klagen nach Artikel 961 und 975 des Schweizerischen Zivilgesetzbuches (ZGB);
 - d) bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht;
 - e) bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995.
+- f)\* bei Klagen über Kinderbelange in familienrechtlichen Angelegenheiten sowie bei Klagen über Unterhalt und Unterstützungspflicht;
 
 <sup>3</sup> Er beurteilt die weiteren Fälle, die ihm durch Gesetz zugewiesen werden.
 
@@ -1401,6 +1402,8 @@ GS 87, 195
 | 05.07.2017 | 01.01.2018 | § 56 Abs. 1, b) | geändert | GS 2017, 36 |
 | 05.07.2017 | 01.01.2018 | § 56 Abs. 1, c) | geändert | GS 2017, 36 |
 | 05.07.2017 | 01.01.2018 | § 56 Abs. 3<sup>bis</sup> | eingefügt | GS 2017, 36 |
+| 05.11.2019 | 01.03.2020 | § 5 Abs. 2, a) | aufgehoben | GS 2019, 45 |
+| 05.11.2019 | 01.03.2020 | § 5 Abs. 2, f) | eingefügt | GS 2019, 45 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1415,6 +1418,8 @@ GS 87, 195
 | § 4 Abs. 3<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 4 | 12.11.2014 | 01.03.2015 | aufgehoben | GS 2014, 63 |
 | § 5 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+| § 5 Abs. 2, a) | 05.11.2019 | 01.03.2020 | aufgehoben | GS 2019, 45 |
+| § 5 Abs. 2, f) | 05.11.2019 | 01.03.2020 | eingefügt | GS 2019, 45 |
 | § 6 Abs. 1 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 6 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 6 Abs. 2 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
