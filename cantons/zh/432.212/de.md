@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "432.212"
 title: "Bibliotheksordnung der Zentralbibliothek Zürich"
 lang: "de"
-version: "2013-07-01"
-source: "https://zh.odat.ch/cc/432.212-085.html"
+version: "2020-03-01"
+source: "https://zh.odat.ch/cc/432.212-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22134"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Bibliotheksordnung der Zentralbibliothek Zürich
 
 Die Bibliothekskommission der Zentralbibliothek Zürich,
 
-gestützt auf § 9 Abs. 4 des Vertrages zwischen dem Kanton Zürich und der Stadt Zürich betreffend die Errichtung einer Zentralbibliothek als öffentliche Stiftung vom 26. November/16. Dezember 1910[^2],
+gestützt auf § 9 Abs. 4 des Vertrages zwischen dem Kanton Zürich und der Stadt Zürich betreffend die Errichtung einer Zentralbibliothek als öffentliche Stiftung vom 26. November / 16. Dezember 1910[^2],
 
 beschliesst:
 
@@ -30,13 +30,13 @@ beschliesst:
 
 ###### § 2
 
-Die Bibliothekskommission wählt für eine Amtsdauer von vier Jahren eine Präsidentin/einen Präsidenten und eine Vizepräsidentin / einen Vizepräsidenten. Aktuar/in ist die/der Direktor/in, Protokollführer/in die/der Vizedirektor/in.
+Die Bibliothekskommission wählt für eine Amtsdauer von vier Jahren eine Präsidentin / einen Präsidenten und eine Vizepräsidentin / einen Vizepräsidenten. Aktuar/in ist die/der Direktor/in, Protokollführer/in die/der Vizedirektor/in.
 
 ###### § 3
 
 <sup>1</sup> Die Bibliothekskommission tritt zwei Mal jährlich zu ordentlichen Stiftungsratssitzungen zusammen. Bei Bedarf können der/die Präsident/in oder drei stimmberechtigte Mitglieder zusätzlich ausserordentliche Sitzungen verlangen. Die Einladung zu einer Stiftungsratssitzung hat mindestens 10 Tage vor derselben zu erfolgen.
 
-<sup>2</sup> Sie ist beschlussfähig bei Anwesenheit der Hälfte der stimmberechtigten Mitglieder. Die Beschlüsse werden mit einfachem Mehr gefasst. Bei Stimmengleichheit entscheidet die Präsidentin/der Präsident.
+<sup>2</sup> Sie ist beschlussfähig bei Anwesenheit der Hälfte der stimmberechtigten Mitglieder. Die Beschlüsse werden mit einfachem Mehr gefasst. Bei Stimmengleichheit entscheidet die Präsidentin / der Präsident.
 
 <sup>3</sup> Zirkularbeschlüsse sind zulässig. Sie bedürfen zu ihrer Gültigkeit der Zustimmung aller stimmberechtigten Mitglieder.
 
@@ -44,7 +44,7 @@ Die Bibliothekskommission wählt für eine Amtsdauer von vier Jahren eine Präsi
 
 <sup>1</sup> Die Bibliothekskommission ist das strategische Führungsgremium der Bibliothek. Sie nimmt die unmittelbare Aufsicht über die Bibliothek wahr.
 
-<sup>2</sup> Sie vertritt diese gegenüber den Stiftern und nach aussen, soweit dies nicht der Direktorin/dem Direktor zufällt.
+<sup>2</sup> Sie vertritt diese gegenüber den Stiftern und nach aussen, soweit dies nicht der Direktorin/ dem Direktor zufällt.
 
 <sup>3</sup> Sie stellt die Grundsätze fest, nach denen die Bibliothek geführt werden soll, und entscheidet über deren Angelegenheiten gemäss den Bestimmungen des Stiftungsvertrages, der Statuten und der Bibliotheksordnung.
 
@@ -62,32 +62,34 @@ Ihr steht im Einzelnen zu:
 
 ###### § 6
 
-Die Bibliothekskommission bestellt:
+<sup>1</sup> Die Bibliothekskommission bestellt:
 
 - a. zur Überwachung des Finanz- und Rechnungswesens eine Rechnungskommission von drei Personen, wovon mindestens zwei Personen ordentliche Mitglieder der Bibliothekskommission sein müssen; die Rechnungskommission prüft aufgrund des Berichts einer anerkannten Revisionsstelle die Rechnung und stellt bezüglich Rechnung und Globalbudget Antrag an die Bibliothekskommission,
 - b. zur Behandlung besonderer Geschäfte nach Bedarf weitere Subkommissionen.
+
+<sup>2</sup> Die Präsidentin oder der Präsident bestimmt für jeden Rekurs gemäss § 5 lit. d ein stimmberechtigtes Mitglied der Bibliothekskommission als Referentin oder Referenten. Für die Instruktion des Rekursverfahrens ist das Hochschulamt der Bildungsdirektion des Kantons Zürich zuständig.[^3]
 
 # II. Personal und Leitung
 
 ###### § 7
 
-<sup>1</sup> Das Personal besteht aus der Direktorin/dem Direktor und der Vizedirektorin/dem Vizedirektor, welche die Bibliotheksleitung bilden, sowie dem weiteren Personal gemäss einem grundsätzlich von der Bibliothekskommission erlassenen Stellenplan.
+<sup>1</sup> Das Personal besteht aus der Direktorin/ dem Direktor und der Vizedirektorin / dem Vizedirektor, welche die Bibliotheksleitung bilden, sowie dem weiteren Personal gemäss einem grundsätzlich von der Bibliothekskommission erlassenen Stellenplan.
 
 <sup>2</sup> Budgetneutrale Stellenplananpassungen können unter Beachtung der kantonalen Vorgaben und bis maximal Lohnklasse 23 von der Bibliotheksleitung vorgenommen werden.
 
-<sup>3</sup> Vorgesetzte/r der Direktorin / des Direktors ist die Präsidentin / der Präsident der Bibliothekskommission. Vorgesetzte/r des Vizedirektors/der Vizedirektorin ist die Direktorin /der Direktor.
+<sup>3</sup> Vorgesetzte/r der Direktorin / des Direktors ist die Präsidentin / der Präsident der Bibliothekskommission. Vorgesetzte/r des Vizedirektors / der Vizedirektorin ist die Direktorin / der Direktor.
 
 <sup>4</sup> Das weitere Personal der Zentralbibliothek wird von der Bibliotheksleitung angestellt.
 
 ###### § 8
 
-<sup>1</sup> Der Direktorin/ dem Direktor steht die operative und fachliche Leitung der Bibliothek zu. Die Vizedirektorin /der Vizedirektor ist ihre/seine Stellvertretung, mit der sie/er alle wesentlichen Geschäfte regelmässig bespricht.
+<sup>1</sup> Der Direktorin / dem Direktor steht die operative und fachliche Leitung der Bibliothek zu. Die Vizedirektorin / der Vizedirektor ist ihre/seine Stellvertretung, mit der sie/er alle wesentlichen Geschäfte regelmässig bespricht.
 
 <sup>2</sup> Die Direktorin / der Direktor ist für alle weiteren Belange der Bibliothek zuständig, die nicht einem anderen Organ zugewiesen wurden.
 
 ###### § 9
 
-Die Direktorin/der Direktor vertritt innerhalb ihrer/seiner Befugnisse die Bibliothek nach aussen und gegenüber der Bibliothekskommission und deren Organen.
+Die Direktorin / der Direktor vertritt innerhalb ihrer/seiner Befugnisse die Bibliothek nach aussen und gegenüber der Bibliothekskommission und deren Organen.
 
 # III. Finanz- und Rechnungswesen
 
@@ -116,8 +118,9 @@ Für die Anschaffungen der Medien ist nach folgenden Gesichtspunkten vorzugehen:
 
 ###### § 13
 
-Die Bibliothekskommission setzt den Zeitpunkt fest, an dem die vorstehende Bibliotheksordnung in Kraft treten[^3] soll.
+Die Bibliothekskommission setzt den Zeitpunkt fest, an dem die vorstehende Bibliotheksordnung in Kraft treten[^4] soll.
 
 [^1]: OS 69, 211; Begründung siehe ABl 2013-11-01.
 [^2]: LS 432.21.
-[^3]: Inkrafttreten: 1. Juli 2013 (ABl 2014-03-14).
+[^3]: Eingefügt durch B vom 15. November 2019 (OS 75, 65; ABl 2019-11-29). In Kraft seit 1. März 2020.
+[^4]: Inkrafttreten: 1. Juli 2013 (ABl 2014-03-14).
