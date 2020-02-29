@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.18"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le transport de choses pour compte de tiers"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180212/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/190598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31942"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ compte de tiers(1)
 J 1 50.18
 
 Tableau historique
-du 26 novembre 2013 (a)
-(Entrée en vigueur : 1 er janvier 2014)
+du 26 novembre 2013(a)
+(Entrée en vigueur : 1er janvier 2014)
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -84,15 +84,15 @@ emballeurs et magasiniers
 d) Déménageurs et manœuvres sans permis de conduire de véhicule léger, coursiers et autres livreurs
 – à l’engagement
 
-3 480 fr.
+3 560 fr.
 
 – après 1 an d’activité dans l’entreprise
 
-3 680 fr.
+3 765 fr.
 
 – après 4 ans d’expérience dans le domaine des transports
 
-4 030 fr.
+4 122 fr. (3)
 
 e) Apprentis CFC conducteurs poids lourd
 – 1 re année
@@ -193,9 +193,14 @@ Entrée en vigueur
 01.01.2016
 01.01.2018
 
+26.02.2020
+
+01.03.2020
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 Modifications :
 1. n.t. : intitulé du CTT, 1/1, 2/1, 2/2, 2/4, annexe
 2. n. : 1bis, 2/1f, 2bis;
 n.t. : préambule, 1/2, 2/1c, 2/1e, 2/4;
 a. : annexe (paragraphe 3)
+3. n.t. : 2/1d
