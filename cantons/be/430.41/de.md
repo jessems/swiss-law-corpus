@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.41"
 title: "Verordnung über den schulärztlichen Dienst"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/116084/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/202009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21211"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 
 Verordnung
 über den schulärztlichen Dienst (SDV)
-vom 08.06.1994 (Stand 01.01.2014)
+vom 08.06.1994 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 Absatz 2 des Volksschulgesetzes vom 19. März 1992
 (VSG)1), Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG) 2), Artikel
 59 Absatz 1 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)3), Artikel 11 und 38 Absatz 2 des
 Bundesgesetzes vom 18. Dezember 1970 über die Bekämpfung übertragbarer
-Krankheiten des Menschen (Epidemiengesetz) 4), Artikel 6 und 19 des Bundesgesetzes vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose 5)
+Krankheiten des Menschen (Epidemiengesetz)4), Artikel 6 und 19 des Bundesgesetzes vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose 5)
 sowie Artikel 4a Absatz 1 des Gesundheitsgesetzes vom 2. Dezember 1984
 (GesG)6),
 auf Antrag der Gesundheits- und Fürsorgedirektion sowie der Erziehungsdirektion,
@@ -290,17 +290,13 @@ durch den Beruf angezeigte Untersuchungen, diese können die Wirbelsäule, die B
 SR 412.10
 
 430.41
-3
+3–4
 
-…*
-
-4
+6
 
 …*
 
 Art. 14 *
-
-6
 
 …
 
@@ -374,7 +370,8 @@ und Schulärzte, die im Besitz einer Berufsausübungsbewilligung für den
 Kanton Bern sind. *
 2
 
-Sie meldet die Namen der Schulärztinnen und Schulärzte der Gesundheitsund Fürsorgedirektion.
+Sie meldet die Namen der Schulärztinnen und Schulärzte der Gesundheits-,
+Sozial- und Integrationsdirektion. *
 3
 
 …*
@@ -395,8 +392,7 @@ Sie verkehren in medizinischen Fragen direkt mit dem Kantonsarztamt. *
 Art. 21
 3. Beizug von Fachpersonen
 1
-Schulärztinnen und Schulärzte können Aufgaben, insbesondere medizinisch-technische Untersuchungen (namentlich der Augen, des Gehörs, des
-Blutdrucks), Abklärungen bei Läusebefall unter ihrer Verantwortung an Fachpersonen, wie Krankenpflegepersonal, übertragen.
+Schulärztinnen und Schulärzte können Aufgaben, insbesondere medizinischtechnische Untersuchungen (namentlich der Augen, des Gehörs, des Blutdrucks), Abklärungen bei Läusebefall unter ihrer Verantwortung an Fachpersonen, wie Krankenpflegepersonal, übertragen.
 
 430.41
 
@@ -415,7 +411,7 @@ Fortbildungstagung teilzunehmen. *
 Art. 23
 Institutionen
 1
-Die Gesundheits- und Fürsorgedirektion kann öffentliche oder private Institutionen mit Aufgaben zur Bekämpfung übertragbarer Krankheiten betrauen.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann öffentliche oder private Institutionen mit Aufgaben zur Bekämpfung übertragbarer Krankheiten betrauen. *
 Art. 24
 Berufsgeheimnis
 1
@@ -428,21 +424,22 @@ Sie sind gegenüber den Datenschutzaufsichtsstellen auskunftspflichtig (Art.
 Art. 25
 Weisungen
 1
-Die Gesundheits- und Fürsorgedirektion erlässt im Einvernehmen mit der Erziehungsdirektion und nach Anhören der kantonalen Kommission (Art. 29) Weisungen für den schulärztlichen Dienst. *
+Die Gesundheits-, Sozial- und Integrationsdirektion erlässt im Einvernehmen
+mit der Bildungs- und Kulturdirektion und nach Anhören der kantonalen Kommission (Art. 29) Weisungen für den schulärztlichen Dienst. *
 2
 
-Die Verwendung der von der Gesundheits- und Fürsorgedirektion herausgegebenen Formulare ist obligatorisch.
+Die Verwendung der von der Gesundheits-, Sozial- und Integrationsdirektion
+herausgegebenen Formulare ist obligatorisch. *
 Art. 26
 Gesundheitskarte
 1
 Die Schulärztin oder der Schularzt führt für jede Schülerin und jeden Schüler
-eine von der Gesundheits- und Fürsorgedirektion herausgegebene Gesundheitskarte, in die sie bzw. er die Ergebnisse ihrer bzw. seiner Erhebungen und
-Untersuchungen oder die Bestätigung gemäss Artikel 8 Absatz 2 sowie das wesentliche ihrer bzw. seiner Beratungen einträgt.
+eine von der Gesundheits-, Sozial- und Integrationsdirektion herausgegebene
+Gesundheitskarte, in die sie bzw. er die Ergebnisse ihrer bzw. seiner Erhebungen und Untersuchungen oder die Bestätigung gemäss Artikel 8 Absatz 2 sowie das wesentliche ihrer bzw. seiner Beratungen einträgt. *
 2
 
 Bei einem Schulwechsel überweist die bisherige Schulärztin bzw. der bisherige Schularzt die Gesundheitskarte der neuen Schulärztin bzw. dem neuen
 Schularzt.
-
 1)
 
 BSG 152.04
@@ -474,12 +471,16 @@ Die zuständigen Direktionen wachen durch ihre Organe darüber, dass die
 Schulbehörden ihren Pflichten nachkommen.
 2
 
-Die Gesundheits- und Fürsorgedirektion führt im Einvernehmen mit der Erziehungsdirektion die Oberaufsicht über den schulärztlichen Dienst. *
+Die Gesundheits-, Sozial- und Integrationsdirektion führt im Einvernehmen mit
+der Bildungs- und Kulturdirektion die Oberaufsicht über den schulärztlichen
+Dienst. *
 Art. 29
 Kommission
 1
-Die Gesundheits- und Fürsorgedirektion bestellt in Absprache mit der Erziehungsdirektion eine ihr unterstellte kantonale Kommission für den schulärztlichen Dienst als beratendes Organ, die fünf bis sieben Mitglieder umfasst und
-in der die Erziehungsdirektion vertreten sein muss. *
+Die Gesundheits-, Sozial- und Integrationsdirektion bestellt in Absprache mit
+der Bildungs- und Kulturdirektion eine ihr unterstellte kantonale Kommission für
+den schulärztlichen Dienst als beratendes Organ, die fünf bis sieben Mitglieder
+umfasst und in der die Bildungs- und Kulturdirektion vertreten sein muss. *
 2
 
 Die Kommission begutachtet Fragen des schulärztlichen Dienstes, die ihr von
@@ -839,6 +840,13 @@ Beschluss
 22.05.2013
 22.05.2013
 22.05.2013
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 430.41
 Inkrafttreten
@@ -855,6 +863,13 @@ Inkrafttreten
 01.08.2013
 01.01.2014
 01.01.2014
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Art. 11 Abs. 2, d
@@ -870,6 +885,13 @@ Art. 19 Abs. 3
 Art. 29 Abs. 1
 Art. 31
 Art. A1-1
+Art. 19 Abs. 2
+Art. 23 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 28 Abs. 2
+Art. 29 Abs. 1
 
 Änderung
 geändert
@@ -882,6 +904,13 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -900,6 +929,13 @@ BAG-Fundstelle
 13-51
 13-51
 13-51
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
 
 430.41
 
@@ -948,7 +984,7 @@ Art. 18
 Art. 18 Abs. 2
 Art. 19
 Art. 19 Abs. 1
-Art. 19 Abs. 3
+Art. 19 Abs. 2
 
 Beschluss
 08.06.1994
@@ -992,7 +1028,7 @@ Beschluss
 29.10.1997
 22.05.2013
 22.05.2013
-22.05.2013
+29.01.2020
 
 Inkrafttreten
 01.08.1994
@@ -1036,7 +1072,7 @@ Inkrafttreten
 01.01.1998
 01.08.2013
 01.08.2013
-01.08.2013
+01.03.2020
 
 Änderung
 Erstfassung
@@ -1080,7 +1116,7 @@ Titel geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
+geändert
 
 BAG-Fundstelle
 94-54
@@ -1124,15 +1160,22 @@ BAG-Fundstelle
 97-99
 13-51
 13-51
-13-51
+20-015
 
 15
 Element
+Art. 19 Abs. 3
 Art. 20 Abs. 3
 Art. 22 Abs. 1
 Art. 22 Abs. 2
+Art. 23 Abs. 1
 Art. 25 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
 Art. 28 Abs. 2
+Art. 28 Abs. 2
+Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 31
 Art. 31
@@ -1144,12 +1187,19 @@ Art. A1-1
 
 430.41
 Beschluss
-29.10.1997
-29.10.1997
-29.10.1997
-09.11.2005
-09.11.2005
 22.05.2013
+29.10.1997
+29.10.1997
+29.10.1997
+29.01.2020
+09.11.2005
+29.01.2020
+29.01.2020
+29.01.2020
+09.11.2005
+29.01.2020
+22.05.2013
+29.01.2020
 28.05.2003
 22.05.2013
 23.02.2005
@@ -1159,12 +1209,19 @@ Beschluss
 22.05.2013
 
 Inkrafttreten
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.2006
-01.01.2006
 01.08.2013
+01.01.1998
+01.01.1998
+01.01.1998
+01.03.2020
+01.01.2006
+01.03.2020
+01.03.2020
+01.03.2020
+01.01.2006
+01.03.2020
+01.08.2013
+01.03.2020
 01.05.2003
 01.01.2014
 01.11.2004
@@ -1174,6 +1231,13 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1189,12 +1253,19 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
-97-99
-97-99
-97-99
-05-136
-05-136
 13-51
+97-99
+97-99
+97-99
+20-015
+05-136
+20-015
+20-015
+20-015
+05-136
+20-015
+13-51
+20-015
 03-63
 13-51
 05-21

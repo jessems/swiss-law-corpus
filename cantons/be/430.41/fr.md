@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.41"
 title: "Verordnung über den schulärztlichen Dienst"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/116084/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/202009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21211"
 format: "pdf"
 ---
@@ -15,18 +15,15 @@ format: "pdf"
 
 Ordonnance
 concernant le service médical scolaire (OSMS)
-du 08.06.1994 (état au 01.01.2014)
+du 08.06.1994 (état au 01.03.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59, alinéa 2 de la loi du 19 mars 1992 sur l’école obligatoire (LEO) 1),
 l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) 2), l’article
-59, alinéa 1 de la loi du 14 juin 2005 sur la formation professionnelle, la
-formation continue et l’orientation professionnelle (LFOP) 3), les articles 11 et
-38, alinéa 2 de la loi fédérale du 18 décembre 1970 sur la lutte contre les
-maladies transmissibles de l’homme (loi sur les épidémies) 4), les articles 6 et
-19 de la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose 5), ainsi
-que l’article 4a, alinéa 1 de la loi du 2 décembre 1984 sur la santé publique
-(LSP)6),
+59, alinéa 1 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP) 3), les articles 11 et 38, alinéa 2 de la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies
+transmissibles de l’homme (loi sur les épidémies) 4), les articles 6 et 19 de la loi
+fédérale du 13 juin 1928 sur la lutte contre la tuberculose 5), ainsi que l’article
+4a, alinéa 1 de la loi du 2 décembre 1984 sur la santé publique (LSP) 6),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale
 et de la Direction de l'instruction publique,
 arrête:
@@ -42,7 +39,7 @@ c*
 d*
 e*
 f*
-
+g*
 1)
 
 …
@@ -50,9 +47,9 @@ aux écoles publiques et privées de la scolarité obligatoire,
 aux écoles cantonales de maturité,
 …
 aux écoles cantonales de maturité spécialisée,
-aux écoles professionnelles subordonnées à la LFOP et aux cours
-intercantonaux spécialisés organisés dans le canton de Berne à l'intention
-des apprentis et des apprenties,
+aux écoles professionnelles subordonnées à la LFOP et aux cours intercantonaux spécialisés organisés dans le canton de Berne à l'intention des
+apprentis et des apprenties,
+…
 
 RSB 432.210
 RSB 433.12
@@ -72,15 +69,13 @@ RSB 811.01
 
 2
 
-g* …
 2
-Elle s'applique également, à l'exception de son article 5, 2e alinéa, lettre d
-(entretien particulier), aux autres
+
+Elle s'applique également, à l'exception de son article 5, 2e alinéa, lettre d (entretien particulier), aux autres
 a
 b
 
-foyers scolaires, internats dotés d'une école et foyers scolaires
-spécialisés reconnus par l'assurance-invalidité,
+foyers scolaires, internats dotés d'une école et foyers scolaires spécialisés reconnus par l'assurance-invalidité,
 écoles et institutions publiques et privées de l'enseignement secondaire
 du deuxième degré.
 
@@ -106,8 +101,7 @@ désigné par la commune,
 pour les écoles cantonales de maturité, les écoles cantonales de maturité
 spécialisée et les écoles professionnelles soumises à la LFOP, la direction
 d’école,
-pour les autres écoles ou institutions au sens de l’article 1, l’organe
-responsable.
+pour les autres écoles ou institutions au sens de l’article 1, l’organe responsable.
 
 2 Institution et tâches du service médical scolaire
 2.1 Dispositions générales
@@ -121,14 +115,20 @@ Tâches du service médical scolaire
 1
 Le service médical scolaire contrôle les conditions d’hygiène régnant dans les
 écoles et les institutions, et en particulier l’état de santé des élèves.
-
-3
 2
 
-430.41
-Il est en outre chargé des tâches suivantes:
-
 a
+
+Il est en outre chargé des tâches suivantes:
+prendre les mesures prescrites ou indiquées de prévention et de lutte
+1. contre les maladies transmissibles, y compris par des campagnes de
+vaccination,
+
+3
+
+430.41
+2.
+3.
 
 b
 
@@ -140,40 +140,25 @@ f
 g
 h
 
-prendre les mesures prescrites ou indiquées de prévention et de lutte
-1. contre les maladies transmissibles, y compris par des campagnes de
-vaccination,
-2. contre les autres maladies,
-3. contre les accidents, ainsi que contre d’autres atteintes à la santé, et
+contre les autres maladies,
+contre les accidents, ainsi que contre d’autres atteintes à la santé, et
 plus particulièrement celles dues à l’activité professionnelle;
-conseiller les élèves, les parents, le corps enseignant de l’école
-obligatoire, la direction de l'école, l'autorité scolaire et les entreprises
-d'apprentissage dans les questions relevant de l'éducation à la santé, de
-la médecine sociale et préventive et de la médecine du travail;
+conseiller les élèves, les parents, le corps enseignant de l’école obligatoire, la direction de l'école, l'autorité scolaire et les entreprises d'appren tissage dans les questions relevant de l'éducation à la santé, de la médecine sociale et préventive et de la médecine du travail;
 visiter les écoles avant de procéder aux examens médicaux scolaires;
-se tenir à la disposition des élèves qui souhaitent avoir un entretien
-particulier et veiller, en collaboration avec l'autorité scolaire, à ce que les
+se tenir à la disposition des élèves qui souhaitent avoir un entretien particulier et veiller, en collaboration avec l'autorité scolaire, à ce que les
 élèves aient connaissance de cette possibilité;
-examiner et conseiller les élèves chez qui des troubles de la santé, du
-développement ou du comportement se manifestent, à la demande de
-l'autorité scolaire et avec le consentement du représentant légal ou de la
-représentante légale; en cas de présomption fondée de maltraitance, le
+examiner et conseiller les élèves chez qui des troubles de la santé, du développement ou du comportement se manifestent, à la demande de l'autorité scolaire et avec le consentement du représentant légal ou de la re présentante légale; en cas de présomption fondée de maltraitance, le
 consentement n'est pas requis;
-participer éventuellement à des manifestations sur la santé et à des
-projets de promotion de la santé de l’école obligatoire;
+participer éventuellement à des manifestations sur la santé et à des projets de promotion de la santé de l’école obligatoire;
 rédiger des rapports et des propositions concernant les élèves dans les
 cas prévus par la législation sur l'école obligatoire;
-veiller à ce que les installations et équipements des écoles, des
-institutions, des foyers, des jardins d'enfants et des entreprises
-d'apprentissage répondent aux exigences de l'hygiène (du travail) et à ce
-que leurs usagers ne soient pas exposés à des influences nocives du
-milieu ambiant.
+veiller à ce que les installations et équipements des écoles, des institutions, des foyers, des jardins d'enfants et des entreprises d'apprentissage
+répondent aux exigences de l'hygiène (du travail) et à ce que leurs usa gers ne soient pas exposés à des influences nocives du milieu ambiant.
 
 Art. 6
 Collaboration avec d'autres institutions
 1
-Les communes et les autorités scolaires veillent à établir la collaboration
-indispensable entre le service médical scolaire et les autres institutions de la
+Les communes et les autorités scolaires veillent à établir la collaboration indispensable entre le service médical scolaire et les autres institutions de la
 santé et de l'instruction publiques.
 
 2.2 Examens
@@ -181,23 +166,21 @@ Art. 7 *
 
 …
 
+Art. 8
+Examen obligatoire
+1
+Les élèves sont tenus de se soumettre aux examens médicaux scolaires prévus par les articles 10 à 12. *
+2
+
+Sont exemptés de cet examen les élèves ayant préalablement fourni une attestation médicale prouvant qu'ils ont subi le même examen à leurs frais. *
+
 430.41
 
 4
 
-Art. 8
-Examen obligatoire
-1
-Les élèves sont tenus de se soumettre aux examens médicaux scolaires
-prévus par les articles 10 à 12. *
-2
-
-Sont exemptés de cet examen les élèves ayant préalablement fourni une
-attestation médicale prouvant qu'ils ont subi le même examen à leurs frais. *
 3
 
-Lorsque la durée de la formation est inférieure ou égale à un an, aucun
-examen médical n’est requis. *
+Lorsque la durée de la formation est inférieure ou égale à un an, aucun examen médical n’est requis. *
 4
 
 L’autorité scolaire avise le service médical scolaire de l'arrivée de nouveaux
@@ -212,10 +195,8 @@ sa représentante légale.
 Art. 10
 Premier examen médical
 1
-Les enfants sont soumis à un premier examen médical pendant le premier
-semestre de la deuxième année d’école enfantine, ou dans le courant de leur
-premier semestre à l’école primaire quand ils n’ont pas suivi la deuxième
-année d’école enfantine. *
+Les enfants sont soumis à un premier examen médical pendant le premier semestre de la deuxième année d’école enfantine, ou dans le courant de leur
+premier semestre à l’école primaire quand ils n’ont pas suivi la deuxième année d’école enfantine. *
 2
 
 Cet examen consiste notamment à
@@ -228,12 +209,10 @@ e*
 
 dresser une anamnèse avec les parents, à l'aide d'un questionnaire ou
 lors d'un entretien;
-contrôler les vaccinations et le cas échéant en recommander ou en
-exécuter (avec le consentement du représentant légal ou de la
-représentante légale);
+contrôler les vaccinations et le cas échéant en recommander ou en exécuter (avec le consentement du représentant légal ou de la représentante
+légale);
 examiner la vue et l'ouïe (audiométrie);
-dépister les handicaps scolaires, en particulier en ce qui concerne la
-mobilité, le langage et le développement;
+dépister les handicaps scolaires, en particulier en ce qui concerne la mobilité, le langage et le développement;
 mesurer la taille et le poids.
 
 Art. 11
@@ -241,28 +220,29 @@ Deuxième examen médical
 1
 Le deuxième examen médical a lieu dans le courant de la quatrième année
 d’école primaire. *
-
-5
 2
-
-430.41
-Cet examen consiste notamment à
 
 a
 b
 c
-d*
-e*
 
+Cet examen consiste notamment à
 dresser une anamnèse avec les parents, à l'aide d'un questionnaire ou
 lors d'un entretien;
-contrôler les vaccinations et le cas échéant en recommander ou en
-exécuter (avec le consentement du représentant légal ou de la
-représentante légale);
+contrôler les vaccinations et le cas échéant en recommander ou en exécuter (avec le consentement du représentant légal ou de la représentante
+légale);
 examiner la vue et l'ouïe (audiométrie);
-examiner l’appareil locomoteur, en particulier en ce qui concerne la
-scoliose, la symétrie du bassin et l’attitude;
+
+5
+
+430.41
+
+d*
+
+examiner l’appareil locomoteur, en particulier en ce qui concerne la scoliose, la symétrie du bassin et l’attitude;
 mesurer la taille et le poids.
+
+e*
 
 Art. 12
 Troisième examen médical
@@ -280,13 +260,10 @@ c
 d
 e*
 
-s’entretenir avec l’adolescent ou l’adolescente sur sa santé et son
-comportement en matière de santé, sur la base d’un questionnaire rempli
-par celui-ci ou celle-ci;
-contrôler les vaccinations et le cas échéant en recommander ou en
-exécuter (avec le consentement de l'adolescent ou de l'adolescente
-capable de discernement et de son représentant légal ou de sa
-représentante légale);
+s’entretenir avec l’adolescent ou l’adolescente sur sa santé et son comportement en matière de santé, sur la base d’un questionnaire rempli par
+celui-ci ou celle-ci;
+contrôler les vaccinations et le cas échéant en recommander ou en exécuter (avec le consentement de l'adolescent ou de l'adolescente capable
+de discernement et de son représentant légal ou de sa représentante légale);
 examiner la vue et l'ouïe (audiométrie);
 mesurer la pression artérielle en vue de déceler toute hypertension;
 mesurer la taille et le poids.
@@ -301,97 +278,76 @@ subir un examen médical facultatif. *
 Cet examen consiste notamment à
 
 a
-b*
-
-c
-d
 
 dresser une anamnèse à l'aide d'un questionnaire qui doit être rempli par
 l'adolescent ou l'adolescente;
-contrôler les vaccinations et, le cas échéant, en recommander ou en
-exécuter (avec le consentement de l'adolescent ou de l'adolescente
-capable de discernement et de son représentant légal ou de sa
-représentante légale);
+b * contrôler les vaccinations et, le cas échéant, en recommander ou en exécuter (avec le consentement de l'adolescent ou de l'adolescente capable
+de discernement et de son représentant légal ou de sa représentante légale);
+c
 examiner la vue et l'ouïe (audiométrie);
+d
 mesurer la pression artérielle en vue de déceler toute hypertension;
+e
+procéder à tout examen indiqué en raison de la profession apprise; cet
+examen peut porter sur la colonne vertébrale, les jambes et les pieds, le
+système nerveux et la peau.
+3–4
+…*
+Art. 14 *
+
+…
 
 430.41
 
 6
 
-e
-
-procéder à tout examen indiqué en raison de la profession apprise; cet
-examen peut porter sur la colonne vertébrale, les jambes et les pieds, le
-système nerveux et la peau.
-3
-…*
-4
-
-…*
-
-Art. 14 *
-
-…
-
 Art. 15
 
-Coopération des organes scolaires et des entreprises
-d'apprentissage
+Coopération des organes scolaires et des entreprises d'apprentissage
 1
 Les examens au sens des articles 8 à 14 peuvent être exécutés pendant les
 heures d'école ou de travail.
 2
 
-La direction de l'école ou du foyer, le corps enseignant de la scolarité
-obligatoire et les entreprises d'apprentissage sont tenus d'assister le service
-médical scolaire dans la préparation et l'exécution des examens et d'accorder
-aux élèves le temps nécessaire. *
+La direction de l'école ou du foyer, le corps enseignant de la scolarité obligatoire et les entreprises d'apprentissage sont tenus d'assister le service médical
+scolaire dans la préparation et l'exécution des examens et d'accorder aux
+élèves le temps nécessaire. *
 3
 
-Les personnes et les entreprises mentionnées au 2 e alinéa sont également
-tenues de signaler au médecin scolaire les éventuelles atteintes à la santé des
-élèves lorsqu'elles comportent un risque pour des tiers et de le ou la
-renseigner, à sa demande et dans des cas fondés, sur le développement et les
-éventuels problèmes de certains élèves.
+Les personnes et les entreprises mentionnées au 2e alinéa sont également tenues de signaler au médecin scolaire les éventuelles atteintes à la santé des
+élèves lorsqu'elles comportent un risque pour des tiers et de le ou la renseigner, à sa demande et dans des cas fondés, sur le développement et les éventuels problèmes de certains élèves.
 
 2.3 Mesures médicales
 Art. 16
 Traitement ou examen complémentaire
 1
 Si l'examen médical révèle qu'un traitement ou un examen complémentaire
-est nécessaire, le service médical scolaire le recommande à la personne
-intéressée, à son représentant légal ou à sa représentante légale.
+est nécessaire, le service médical scolaire le recommande à la personne intéressée, à son représentant légal ou à sa représentante légale.
 2
 
 Le choix du ou de la spécialiste procédant à ce traitement ou à cet examen
 est libre.
 3
 
-Si la personne intéressée ou son représentant légal ou sa représentante
-légale et le service médical scolaire le demandent, le corps enseignant et les
-entreprises d'apprentissage sont tenus de collaborer à l'exécution du
-traitement.
+Si la personne intéressée ou son représentant légal ou sa représentante légale et le service médical scolaire le demandent, le corps enseignant et les entreprises d'apprentissage sont tenus de collaborer à l'exécution du traitement.
+Art. 17
+Mesures générales de protection
+1
+Si des mesures se révèlent nécessaires pour protéger les élèves et les autres
+personnes travaillant à l'école, le médecin scolaire le signale à l'autorité scolaire, dans le respect du secret médical.
+2
+
+Si des mesures se révèlent indispensables pour protéger d'autres personnes
+occupées dans l'entreprise d'apprentissage, le médecin scolaire en avise l'autorité communale de police sanitaire, dans le respect du secret médical.
+3
+
+Les autorités prennent les mesures proposées par le médecin scolaire et
+contrôlent leur exécution.
 
 7
 
 430.41
 
-Art. 17
-Mesures générales de protection
-1
-Si des mesures se révèlent nécessaires pour protéger les élèves et les autres
-personnes travaillant à l'école, le médecin scolaire le signale à l'autorité
-scolaire, dans le respect du secret médical.
-2
-
-Si des mesures se révèlent indispensables pour protéger d'autres personnes
-occupées dans l'entreprise d'apprentissage, le médecin scolaire en avise
-l'autorité communale de police sanitaire, dans le respect du secret médical.
-3
-
-Les autorités prennent les mesures proposées par le médecin scolaire et
-contrôlent leur exécution.
 Art. 18
 Autres mesures et avis *
 1
@@ -400,8 +356,7 @@ mesures sont soumis aux législations fédérale et cantonale sur les épidémie
 et la tuberculose.
 2
 
-L'Office du médecin cantonal doit être averti si les décisions du médecin
-scolaire ou du médecin traitant ne peuvent être exécutées. *
+L'Office du médecin cantonal doit être averti si les décisions du médecin scolaire ou du médecin traitant ne peuvent être exécutées. *
 
 3 Organisation
 Art. 19
@@ -413,8 +368,8 @@ L’autorité scolaire nomme un ou plusieurs médecins scolaires titulaires d’
 autorisation d’exercer dans le canton de Berne. *
 2
 
-Elle communique le nom des médecins scolaires à la Direction de la santé
-publique et de la prévoyance sociale.
+Elle communique le nom des médecins scolaires à la Direction de la santé,
+des affaires sociales et de l'intégration. *
 3
 
 …*
@@ -423,20 +378,14 @@ Art. 20
 2. Statut
 1
 L'autorité scolaire fait appel aux médecins scolaires et les consulte dès
-qu'une affaire relevant de la compétence du service médical scolaire est à
-traiter.
+qu'une affaire relevant de la compétence du service médical scolaire est à traiter.
 2
-3
 
 Les médecins scolaires sont habilités à faire des propositions.
 
-Dans les questions médicales, ils traitent directement avec l'Office du
-médecin cantonal. *
+3
 
-430.41
-
-8
-
+Dans les questions médicales, ils traitent directement avec l'Office du médecin cantonal. *
 Art. 21
 3. Recours à du personnel qualifié
 1
@@ -447,26 +396,25 @@ les examens requis en cas d'invasion de poux.
 Art. 22
 4. Formation
 1
-Au cours des deux premières années de leur activité au sein du service
-médical scolaire, les médecins scolaires sont tenus de participer au cours
-d'introduction organisé par l'Office du médecin cantonal. *
+Au cours des deux premières années de leur activité au sein du service médical scolaire, les médecins scolaires sont tenus de participer au cours d'introduction organisé par l'Office du médecin cantonal. *
 2
 
-Les médecins scolaires sont tenus de prendre part à la journée de
-perfectionnement organisée chaque année par l'Office du médecin cantonal. *
+Les médecins scolaires sont tenus de prendre part à la journée de perfectionnement organisée chaque année par l'Office du médecin cantonal. *
+
+430.41
+
+8
+
 Art. 23
 Institutions
 1
-La Direction de la santé publique et de la prévoyance sociale peut confier des
-tâches nécessaires à la lutte contre les maladies transmissibles à des
-institutions publiques ou privées.
+La Direction de la santé, des affaires sociales et de l'intégration peut confier
+des tâches nécessaires à la lutte contre les maladies transmissibles à des institutions publiques ou privées. *
 Art. 24
 Secret médical
 1
-Les personnes travaillant au service médical scolaire sont tenues de
-respecter le secret médical vis-à-vis de l'autorité scolaire, de la direction de
-l'école ou du foyer et du corps enseignant, à moins d'en être libérées
-expressément.
+Les personnes travaillant au service médical scolaire sont tenues de respecter le secret médical vis-à-vis de l'autorité scolaire, de la direction de l'école ou
+du foyer et du corps enseignant, à moins d'en être libérées expressément.
 2
 
 Elles sont tenues de renseigner les autorités de surveillance déléguées à la
@@ -474,30 +422,19 @@ protection des données (art. 35, 2e al. de la loi sur la protection des donnée
 Art. 25
 Directives
 1
-La Direction de la santé publique et de la prévoyance sociale édicte des
-directives concernant le service médical scolaire d'entente avec la Direction de
-l’instruction publique et après avoir entendu la commission cantonale (art.
-29). *
+La Direction de la santé, des affaires sociales et de l'intégration édicte des directives concernant le service médical scolaire d'entente avec la Direction de
+l’instruction publique et de la culture et après avoir entendu la commission cantonale (art. 29). *
 2
 
-L'utilisation des formulaires imprimés par la Direction de la santé publique et
-de la prévoyance sociale est obligatoire.
-
-1)
-
-RSB 152.04
-
-9
-
-430.41
-
+L'utilisation des formulaires imprimés par la Direction de la santé, des affaires
+sociales et de l'intégration est obligatoire. *
 Art. 26
 Fiche de santé
 1
 Le médecin scolaire tient pour chaque élève une fiche de santé fournie par la
-Direction de la santé publique et de la prévoyance sociale dans laquelle il
+Direction de la santé, des affaires sociales et de l'intégration dans laquelle il
 consigne les résultats de ses examens ou l'attestation prévue à l'article 8, 2e
-alinéa ainsi que l'essentiel de ses entretiens.
+alinéa ainsi que l'essentiel de ses entretiens. *
 2
 
 Lorsqu'un élève change d'école, le médecin scolaire envoie sa fiche de santé
@@ -512,62 +449,62 @@ Droit d'accès et de consultation
 Le droit d'accéder aux données du service médical scolaire et le droit de les
 consulter sont accordés
 a
+
+1)
+
+aux élèves capables de discernement concernant les informations contenues dans leur dossier, généralement à partir de l'âge de douze ans;
+RSB 152.04
+
+9
+
+430.41
+
 b
 
-aux élèves capables de discernement concernant les informations
-contenues dans leur dossier, généralement à partir de l'âge de douze ans;
 aux représentants légaux dans la mesure où leur droit n'est pas contraire
 aux intérêts de l'élève.
 
 Art. 28
 Surveillance
 1
-Les Directions compétentes chargent leurs organes de veiller à ce que les
-autorités scolaires s'acquittent de leurs tâches.
+Les Directions compétentes chargent leurs organes de veiller à ce que les autorités scolaires s'acquittent de leurs tâches.
 2
 
-La Direction de la santé publique et de la prévoyance sociale exerce la haute
-surveillance sur le service médical scolaire de concert avec la Direction de
-l’instruction publique. *
+La Direction de la santé, des affaires sociales et de l'intégration exerce la
+haute surveillance sur le service médical scolaire de concert avec la Direction
+de l’instruction publique et de la culture. *
 Art. 29
 Commission
 1
-D’entente avec la Direction de l’instruction publique, la Direction de la santé
-publique et de la prévoyance sociale institue comme organe consultatif une
-commission cantonale pour le service médical scolaire composée de cinq à
-sept membres, qui lui est subordonnée. La Direction de l’instruction publique y
-est représentée. *
+D’entente avec la Direction de l’instruction publique et de la culture, la Direction de la santé, des affaires sociales et de l'intégration institue comme organe
+consultatif une commission cantonale pour le service médical scolaire composée de cinq à sept membres, qui lui est subordonnée. La Direction de l’instruction publique et de la culture y est représentée. *
 2
 
 La commission livre des expertises sur les questions concernant le service
 médical scolaire qui lui sont soumises par les organes de surveillance (art. 28).
 3
 
-Elle peut de son propre chef proposer des mesures à la Direction
-compétente.
-
-430.41
-
-10
+Elle peut de son propre chef proposer des mesures à la Direction compétente.
 
 4 Voies de droit
 Art. 30
 1
 Les décisions rendues dans le domaine du service médical scolaire peuvent
-faire l'objet d'un recours écrit et motivé, dans les 30 jours à compter de la
-notification, conformément aux dispositions déterminantes pour l'école ou
-l'institution en question.
+faire l'objet d'un recours écrit et motivé, dans les 30 jours à compter de la notification, conformément aux dispositions déterminantes pour l'école ou l'institution en question.
 2
 
-La procédure de recours est régie par les dispositions de la loi sur la
-procédure et la juridiction administratives.
+La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction administratives.
 
 5 Dispositions financières
 Art. 31 *
 Rétribution
 1
-Les médecins scolaires sont rétribués pour leurs prestations selon le tarif
-figurant à l’annexe 1.
+Les médecins scolaires sont rétribués pour leurs prestations selon le tarif figurant à l’annexe 1.
+
+430.41
+
+10
+
 2
 
 Les prestations des services médicaux scolaires pour les écoles cantonales
@@ -576,9 +513,7 @@ l’annexe 1. *
 Art. 32
 Prise en charge des frais
 1
-Les frais du service médical scolaire sont pris en charge par l'organe
-responsable de l'école ou de l'institution, à l'exception des frais de
-vaccinations. *
+Les frais du service médical scolaire sont pris en charge par l'organe responsable de l'école ou de l'institution, à l'exception des frais de vaccinations. *
 2
 
 Ils sont compris dans la participation aux frais d'écolage que la commune de
@@ -598,11 +533,6 @@ Conservation des dossiers
 1
 Les dossiers médicaux scolaires conservés par l'école ou l'institution en vertu
 de l'ancien droit le sont jusqu'à l'écoulement du délai de conservation.
-
-11
-
-430.41
-
 Art. 36
 Abrogation d'un texte législatif
 1
@@ -616,12 +546,44 @@ La présente ordonnance entre en vigueur le 1er août 1994.
 A1 Annexe 1 à l'article 31
 Art. A1-1 *
 1
-Les médecins scolaires sont rétribués pour leurs prestations selon le tarif
-suivant:
+Les médecins scolaires sont rétribués pour leurs prestations selon le tarif suivant:
 1.
 
 2.
+
+Forfait annuel par classe (groupe d'élèves recevant l'enseignement dans
+la même salle, quelle que soit leur année de scolarité) pour laquelle ils ont
+été nommés, couvrant les prestations administratives et organisationnelles
+CHF 25
+Examen scolaire selon les articles 8, alinéas 4 à 13, remplissage des formulaires requis et visite préalable de l'école, par élève:
+CHF 55
+
+11
+
+430.41
+
 3.
+
+Lutte contre les poux, la rougeole, la pandémie de grippe, la tuberculose
+et les méningocoques, par 15 minutes:
+CHF 55
+Cours sur les questions relevant de la lutte contre les épidémies et la tuberculose (préparation comprise), par 15 minutes:
+CHF 110
+Examen visant à décider de l'admission à un enseignement spécialisé,
+dans une classe spéciale ou d'une autre scolarisation, à la demande du
+corps enseignant de l'école obligatoire, de l'autorité scolaire, d'un représentant légal ou d'une représentante légale, par 15 minutes:
+CHF 55
+Examen au sens de l'article 5, alinéa 2 lettre e, à la demande de l'autorité
+scolaire, par 15 minutes:
+CHF 55
+Entretien particulier au sens de l'article 5, alinéa 2, lettre d, par 15 minutes:
+CHF 55
+Participation à des manifestations sur la santé et à des projets de promotion de la santé de l'école obligatoire, en particulier à des cours (préparation comprise), par 15 minutes:
+CHF 110
+Par kilomètre à partir du troisième kilomètre, seul le trajet aller pouvant
+être facturé:
+CHF 5
+
 4.
 5.
 
@@ -630,55 +592,15 @@ suivant:
 8.
 9.
 
-Forfait annuel par classe (groupe d'élèves recevant l'enseignement dans
-la même salle, quelle que soit leur année de scolarité) pour laquelle ils ont
-été
-nommés,
-couvrant
-les
-prestations
-administratives
-et
-organisationnelles
-CHF 25
-Examen scolaire selon les articles 8, alinéas 4 à 13, remplissage des
-formulaires requis et visite préalable de l'école, par élève:
-CHF 55
-Lutte contre les poux, la rougeole, la pandémie de grippe, la tuberculose
-et les méningocoques, par 15 minutes:
-CHF 55
-Cours sur les questions relevant de la lutte contre les épidémies et la
-tuberculose (préparation comprise), par 15 minutes:
-CHF 110
-Examen visant à décider de l'admission à un enseignement spécialisé,
-dans une classe spéciale ou d'une autre scolarisation, à la demande du
-corps enseignant de l'école obligatoire, de l'autorité scolaire, d'un
-représentant légal ou d'une représentante légale, par 15 minutes: CHF 55
-Examen au sens de l'article 5, alinéa 2 lettre e, à la demande de l'autorité
-scolaire, par 15 minutes:
-CHF 55
-Entretien particulier au sens de l'article 5, alinéa 2, lettre d, par 15
-minutes:
-CHF 55
-Participation à des manifestations sur la santé et à des projets de
-promotion de la santé de l'école obligatoire, en particulier à des cours
-(préparation comprise), par 15 minutes:
-CHF 110
-Par kilomètre à partir du troisième kilomètre, seul le trajet aller pouvant
-être facturé:
-CHF 5
-
-430.41
 Berne, 8 juin 1994
 
-12
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-13
-
 430.41
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -724,8 +646,7 @@ Décision
 22.05.2013
 22.05.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1994
 01.08.1996
 01.08.1996
@@ -900,7 +821,7 @@ introduit
 13-51
 13-51
 
-430.41
+13
 Décision
 22.05.2013
 22.05.2013
@@ -916,10 +837,16 @@ Décision
 22.05.2013
 22.05.2013
 22.05.2013
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
-14
-Entrée en
-vigueur
+430.41
+Entrée en vigueur
 01.08.2013
 01.08.2013
 01.08.2013
@@ -934,6 +861,13 @@ vigueur
 01.08.2013
 01.01.2014
 01.01.2014
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -955,6 +889,13 @@ Art. 19 al. 3
 Art. 29 al. 1
 Art. 31
 Art. A1-1
+Art. 19 al. 2
+Art. 23 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 26 al. 1
+Art. 28 al. 2
+Art. 29 al. 1
 
 modifié
 modifié
@@ -970,6 +911,13 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 13-51
 13-51
@@ -985,10 +933,17 @@ modifié
 13-51
 13-51
 13-51
-
-15
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
 
 430.41
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -1079,8 +1034,7 @@ Art. 19 al. 1
 22.05.2013
 22.05.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1994
 01.08.2013
 01.08.2013
@@ -1211,20 +1165,27 @@ modifié
 13-51
 13-51
 
-430.41
+15
 
-16
+430.41
 
 Elément
 
 Décision
 
+Art. 19 al. 2
 Art. 19 al. 3
 Art. 20 al. 3
 Art. 22 al. 1
 Art. 22 al. 2
+Art. 23 al. 1
 Art. 25 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 26 al. 1
 Art. 28 al. 2
+Art. 28 al. 2
+Art. 29 al. 1
 Art. 29 al. 1
 Art. 31
 Art. 31
@@ -1234,13 +1195,20 @@ Art. 33 al. 1
 Art. 34
 Art. A1-1
 
+29.01.2020
 22.05.2013
 29.10.1997
 29.10.1997
 29.10.1997
+29.01.2020
 09.11.2005
+29.01.2020
+29.01.2020
+29.01.2020
 09.11.2005
+29.01.2020
 22.05.2013
+29.01.2020
 28.05.2003
 22.05.2013
 23.02.2005
@@ -1249,15 +1217,21 @@ Art. A1-1
 29.05.1996
 22.05.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.03.2020
 01.08.2013
 01.01.1998
 01.01.1998
 01.01.1998
+01.03.2020
 01.01.2006
+01.03.2020
+01.03.2020
+01.03.2020
 01.01.2006
+01.03.2020
 01.08.2013
+01.03.2020
 01.05.2003
 01.01.2014
 01.11.2004
@@ -1270,7 +1244,14 @@ Modification
 
 Référence ROB
 
+modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1285,13 +1266,20 @@ abrogé
 abrogé
 modifié
 
+20-015
 13-51
 97-99
 97-99
 97-99
+20-015
 05-136
+20-015
+20-015
+20-015
 05-136
+20-015
 13-51
+20-015
 03-63
 13-51
 05-21
