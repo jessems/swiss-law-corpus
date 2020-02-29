@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/4500/show_as_json"
+version: "2020-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/4822/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. Mai 2018)
+Vom 21. September 2011 (Stand 1. März 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -271,17 +271,17 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten besondere Vorschriften erlassen.
 
-## V.4. Berufspflichten für universitäre Medizinalpersonen und Psychotherapeutinnen und Psychotherapeuten \*
+## V.4. Berufspflichten für universitäre Medizinalpersonen, Psychotherapeutinnen und Psychotherapeuten sowie Gesundheitsfachpersonen nach dem Bundesgesetz über die Gesundheitsberufe \*
 
 ###### § 24
 
-<sup>1</sup> Für universitäre Medizinalpersonen sowie Psychotherapeutinnen und Psychotherapeuten gelten Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006 und Art. 27 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011. \*
+<sup>1</sup> Für universitäre Medizinalpersonen, Psychotherapeutinnen und Psychotherapeuten sowie Gesundheitsfachpersonen nach dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG) vom 30. September 2016 gelten Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006, Art. 27 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011 und Art. 16 GesBG. \*
 
 ## V.5. Notfalldienst
 
 ###### § 25
 
-<sup>1</sup> Privatwirtschaftlich in eigener fachlicher Verantwortung sowie in ambulanten Einrichtungen oder Apotheken privatwirtschaftlich unter fachlicher Aufsicht tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte sind verpflichtet, Notfalldienst zu leisten. Ausgenommen sind in Spitälern tätige universitäre Medizinalpersonen. \*
+<sup>1</sup> In eigener fachlicher Verantwortung sowie in ambulanten Einrichtungen oder Apotheken unter fachlicher Aufsicht tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte sind verpflichtet, Notfalldienst zu leisten. Ausgenommen sind in Spitälern tätige universitäre Medizinalpersonen. \*
 
 <sup>2</sup> Die Notfalldienste sind durch die Berufsverbände zu organisieren. Ist der Notfalldienst ungenügend, verfügt das zuständige Departement die erforderlichen Massnahmen.
 
@@ -308,12 +308,15 @@ beschliesst:
 
 <sup>2</sup> Die Einwilligung zur Erteilung von erforderlichen medizinischen Angaben an Weiterbehandelnde und an nächste Angehörige wird vermutet.
 
-<sup>3</sup> Auskünfte an die Strafuntersuchungs- und Strafverfolgungsbehörden dürfen erteilt werden, sofern der Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht: \*
+<sup>3</sup> Auskünfte an die Strafbehörden dürfen erteilt werden, sofern der Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht: \*
 
 - a) Tötungsdelikte;
+- a<sup>bis</sup>) \* qualifizierte einfache Körperverletzung;
 - b) schwere Körperverletzung;
 - b<sup>bis</sup>) \* Verstümmelung weiblicher Genitalien;
 - c) Aussetzung und Gefährdung des Lebens;
+- c<sup>bis</sup>) \* Raufhandel und Angriff;
+- c<sup>ter</sup>) \* Verabreichen gesundheitsgefährdender Stoffe an Kinder;
 - d) Unterlassung der Nothilfe;
 - e) Raub;
 - f) Erpressung;
@@ -321,6 +324,7 @@ beschliesst:
 - h) Freiheitsberaubung und Entführung;
 - i) Geiselnahme;
 - j) strafbare Handlungen gegen die sexuelle Integrität;
+- j<sup>bis</sup>) \* Brandstiftung und Verursachung einer Explosion;
 - k) Verbreiten menschlicher Krankheiten.
 
 <sup>4</sup> Von der Schweigepflicht gegenüber den zuständigen Behörden, einer Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen der erforderlichen Angaben befreit, wer zur Durchsetzung oder Abwehr von Forderungen den Rechtsweg beschreiten muss.
@@ -349,14 +353,15 @@ beschliesst:
 
 ###### § 30 Bewilligungspflicht
 
-<sup>1</sup> Die Ausübung der folgenden Berufe und Tätigkeiten bedarf einer Bewilligung des zuständigen Departements: \*
+<sup>1</sup> Die Ausübung der folgenden Berufe und Tätigkeiten in eigener fachlicher Verantwortung bedarf einer Bewilligung des zuständigen Departements: \*
 
-- a) \* privatwirtschaftlich in eigener fachlicher Verantwortung ausgeübte universitäre Medizinalberufe gemäss Art. 2 MedBG;
-- a<sup>bis</sup>) \* privatwirtschaftlich in eigener fachlicher Verantwortung ausgeübte Psychologieberufe gemäss PsyG;
-- b) \* selbstständig ausgeübte Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Gesundheits- und Krankenpflege, Zahntechnik, Zahnprothetik, Geburtshilfe sowie des Rettungswesens;
-- c) \* selbstständiges Führen eines medizinischen Laboratoriums;
-- d) \* selbstständig ausgeübte nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
-- e) \* Erbringen von selbstständig ausgeübten medizinischen Ferndienstleistungen vom Kanton Basel-Stadt aus.
+- a) \* universitäre Medizinalberufe gemäss Art. 2 MedBG;
+- a<sup>bis</sup>) \* Psychologieberufe gemäss PsyG;
+- a<sup>ter</sup>) \* Gesundheitsberufe gemäss GesBG;
+- b) \* Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Logopädie, medizinische Massage, Podologie, Zahntechnik, Zahnprothetik sowie des Rettungswesens;
+- c) \* Führen eines medizinischen Laboratoriums;
+- d) \* nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
+- e) \* Erbringen von medizinischen Ferndienstleistungen vom Kanton Basel-Stadt aus.
 
 <sup>2</sup> Der Regierungsrat kann einzelne Berufe und Tätigkeiten von der Bewilligungspflicht befreien.
 
@@ -372,7 +377,7 @@ beschliesst:
 - b) vertrauenswürdig ist;
 - c) physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
 - c<sup>bis</sup>) \* vorbehältlich anderer bundesrechtlicher Regelungen über die notwendigen Kenntnisse der deutschen Sprache verfügt;
-- d) \* nachweist, dass die privatwirtschaftlich unter fachlicher Aufsicht oder unselbstständig tätigen Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis c<sup>bis</sup> erfüllen.
+- d) \* nachweist, dass die unter fachlicher Aufsicht tätigen Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis c<sup>bis</sup> erfüllen.
 
 <sup>2</sup> Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten besondere Vorschriften erlassen.
 
@@ -403,7 +408,7 @@ beschliesst:
 
 ###### § 35 Meldepflicht
 
-<sup>1</sup> Personen mit universitären Medizinalberufen oder Psychologieberufen haben sich vor Aufnahme der Tätigkeit im Sinne von Art. 35 Abs. 2 MedBG oder Art. 23 Abs. 1 PsyG im Kanton Basel-Stadt beim zuständigen Departement zu melden. \*
+<sup>1</sup> Personen mit universitären Medizinalberufen, Psychologieberufen oder Gesundheitsberufen nach GesBG haben sich vor Aufnahme der Tätigkeit im Sinne von Art. 35 Abs. 2 MedBG, Art. 23 Abs. 2 PsyG oder Art. 15 Abs. 2 GesBG im Kanton Basel-Stadt beim zuständigen Departement zu melden. \*
 
 ## VI.2. Betriebe
 
@@ -538,7 +543,7 @@ eine Betriebsbewilligung.
 
 ###### § 52
 
-<sup>1</sup> Selbstständig tätige Geburtshelferinnen und Geburtshelfer, ambulante Einrichtungen der Geburtshilfe oder Geburtshäuser haben Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von ihnen geleitete ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen. \*
+<sup>1</sup> In eigener fachlicher Verantwortung tätige Geburtshelferinnen und Geburtshelfer, ambulante Einrichtungen der Geburtshilfe oder Geburtshäuser haben Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von ihnen geleitete ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen. \*
 
 <sup>2</sup> Entschädigungen für ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen und Riehen betreffen, werden von diesen ausgerichtet. \*
 
@@ -718,6 +723,10 @@ eine Betriebsbewilligung.
 
 <sup>2</sup> Sie sind innert fünf Jahren nach Wirksamkeit dieses Gesetzes dessen Erfordernissen anzupassen.
 
+###### § 69a \*
+
+<sup>1</sup> Für die Bewilligungspflicht von Berufen und Tätigkeiten in eigener fachlicher Verantwortung gemäss § 30 gelten die Übergangsbestimmungen gemäss Art. 34 GesBG.
+
 ## XI.3. Aufhebung bisherigen Rechts
 
 ###### § 70
@@ -791,6 +800,26 @@ KB 24.09.2011
 | 06.12.2017 | 01.05.2018 | § 60 Abs. 2 | eingefügt | KB 09.12.2017 |
 | 06.12.2017 | 01.05.2018 | § 60 Abs. 3 | eingefügt | KB 09.12.2017 |
 | 06.12.2017 | 01.05.2018 | § 63 Abs. 1, lit. c) | geändert | KB 09.12.2017 |
+| 11.12.2019 | 01.03.2020 | Titel V.4. | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 24 Abs. 1 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 25 Abs. 1 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 27 Abs. 3 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 27 Abs. 3, lit. a<sup>bis</sup>) | eingefügt | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 27 Abs. 3, lit. c<sup>bis</sup>) | eingefügt | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 27 Abs. 3, lit. c<sup>ter</sup>) | eingefügt | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 27 Abs. 3, lit. j<sup>bis</sup>) | eingefügt | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. a) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. a<sup>bis</sup>) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. a<sup>ter</sup>) | eingefügt | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. b) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. c) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. d) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 30 Abs. 1, lit. e) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 32 Abs. 1, lit. d) | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 35 Abs. 1 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 52 Abs. 1 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.03.2020 | § 69a | eingefügt | KB 14.12.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -812,33 +841,52 @@ KB 24.09.2011
 | Titel V.3. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 23 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | Titel V.4. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| Titel V.4. | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 24 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 24 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 25 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 25 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 25 Abs. 3 | 19.12.2013 | 01.01.2013 | geändert | - |
 | § 25 Abs. 4 | 19.12.2013 | 01.01.2013 | eingefügt | - |
 | § 27 Abs. 3 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 27 Abs. 3 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
+| § 27 Abs. 3, lit. a<sup>bis</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
 | § 27 Abs. 3, lit. b<sup>bis</sup>) | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 27 Abs. 3, lit. c<sup>bis</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
+| § 27 Abs. 3, lit. c<sup>ter</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
+| § 27 Abs. 3, lit. j<sup>bis</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
 | § 27 Abs. 5 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | Titel VI.1. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 30 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 30 Abs. 1, lit. a) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. a) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 30 Abs. 1, lit. a<sup>bis</sup>) | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 30 Abs. 1, lit. a<sup>bis</sup>) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
+| § 30 Abs. 1, lit. a<sup>ter</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
 | § 30 Abs. 1, lit. b) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. b) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 30 Abs. 1, lit. c) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. c) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 30 Abs. 1, lit. d) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. d) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 30 Abs. 1, lit. e) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. e) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 31 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 32 Abs. 1, lit. c<sup>bis</sup>) | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 32 Abs. 1, lit. d) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 32 Abs. 1, lit. d) | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 33 Abs. 2, lit. b) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 33 Abs. 2, lit. e) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 35 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 35 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 43 | 06.12.2017 | 01.05.2018 | Titel geändert | KB 09.12.2017 |
 | § 43 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | Titel VII.2. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 51 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 51a | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 52 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 52 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 52 Abs. 2 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 60 Abs. 2 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 60 Abs. 3 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
@@ -847,6 +895,7 @@ KB 24.09.2011
 | Titel X.2. | 10.12.2014 | 10.05.2015 | geändert | - |
 | § 67 Abs. 1 | 10.12.2014 | 10.05.2015 | geändert | - |
 | § 67 Abs. 2 | 10.12.2014 | 10.05.2015 | eingefügt | - |
+| § 69a | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
