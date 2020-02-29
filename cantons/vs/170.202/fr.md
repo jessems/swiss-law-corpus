@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.202"
 title: "Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "fr"
-version: "2015-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/170.202/versions/2297/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.202/versions/2642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>d'exécution de la loi sur l'information du public, la protection 
 
 (RELIPDA)
 
-du 16.12.2010 (état 01.10.2015)
+du 16.12.2010 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -277,6 +277,18 @@ décide:
 
 <sup>4</sup> Elles rédigent des recommandations pour la gestion des documents et des archives des autres autorités.
 
+###### Art. 31a \* Autorités communales et bourgeoisiales
+
+<sup>1</sup> Sur la base des recommandations des Archives cantonales, les autorités communales et bourgeoisiales organisent de manière efficiente la gestion de leurs documents et de leurs archives.
+
+<sup>2</sup> Les autorités communales et bourgeoisiales peuvent confier la gestion et la conservation de leurs archives de plus de 50 ans aux Archives cantonales sous la forme d’un dépôt.
+
+<sup>3</sup> Le dépôt des archives communales et bourgeoisiales fait l’objet d’un contrat de reprise, qui est conclu pour une durée minimale de 30 ans, renouvelable.
+
+<sup>4</sup> Le dépôt des archives communales et bourgeoisiales est, pour les documents sur support physique, gratuit. Les Archives cantonales peuvent, par contre, faire payer des frais pour la gestion des données et des documents électroniques.
+
+<sup>5</sup> Les Archives cantonales assurent la responsabilité de la conservation et de la communication des archives communales et bourgeoisiales confiées en dépôt. Le traitement des fonds déposés reste à la charge des communes municipales et bourgeoisiales, auxquelles les Archives cantonales peuvent apporter conseil et soutien.
+
 # 7 Dispositions finales
 
 ###### Art. 32 Abrogation du droit en vigueur
@@ -301,6 +313,7 @@ RCV BO/Abl. 51/2010
 | 16.09.2015 | 01.10.2015 | Art. 17 al. 1 | modifié | BO/Abl. 39/2015 |
 | 16.09.2015 | 01.10.2015 | Art. 17 al. 1, a) | abrogé | BO/Abl. 39/2015 |
 | 16.09.2015 | 01.10.2015 | Art. 17 al. 1, b) | abrogé | BO/Abl. 39/2015 |
+| 04.03.2020 | 01.03.2020 | Art. 31a | introduit | RO/AGS 2020-036 |
 
 # Tableau des modifications par disposition
 
@@ -310,4 +323,5 @@ RCV BO/Abl. 51/2010
 | Art. 17 al. 1 | 16.09.2015 | 01.10.2015 | modifié | BO/Abl. 39/2015 |
 | Art. 17 al. 1, a) | 16.09.2015 | 01.10.2015 | abrogé | BO/Abl. 39/2015 |
 | Art. 17 al. 1, b) | 16.09.2015 | 01.10.2015 | abrogé | BO/Abl. 39/2015 |
+| Art. 31a | 04.03.2020 | 01.03.2020 | introduit | RO/AGS 2020-036 |
 | Art. 32 al. 1, b) | 10.11.2010 | 19.11.2010 | abrogé | BO/Abl. 46/2010 |
