@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/110893/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Gesetz
 über den Finanz- und Lastenausgleich (FILAG)
-vom 27.11.2000 (Stand 01.08.2017)
+vom 27.11.2000 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 113 Absatz 3 der Kantonsverfassung1),
+in Ausführung von Artikel 113 Absatz 3 der Kantonsverfassung 1),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -147,7 +147,7 @@ sparsam erfüllen können. Sie wird durch den Kanton finanziert.
 Anspruch auf eine Mindestausstattung haben Gemeinden, welche nach dem
 Disparitätenabbau einen HEI unter einer bestimmten Mindesthöhe aufweisen.
 Der Regierungsrat legt die für den Vollzug massgebende Mindesthöhe des HEI
-in der Bandbreite von 75 bis 90 fest. Die Mindestausstattung gleicht die Differenz des HEI einer Gemeinde zur festgelegten Mindesthöhe aus.
+in der Bandbreite von 75 bis 90 fest. Die Mindestausstattung gleicht die Diffe renz des HEI einer Gemeinde zur festgelegten Mindesthöhe aus.
 
 631.1
 3
@@ -360,9 +360,9 @@ Absatz 2 sind sinngemäss anwendbar.
 Die Gemeinden übernehmen die nach Abzug der Kantonsanteile gemäss Absatz 3 und 4 verbleibenden Aufwendungen.
 Art. 24a * 2 Ausnahmeregelung
 1
-Die Erziehungsdirektion kann für Gemeinden, welche durch die Volksschule
-finanziell besonders belastet sind, einen höheren Kantonsanteil festlegen.
-
+Die Bildungs- und Kulturdirektion kann für Gemeinden, welche durch die
+Volksschule finanziell besonders belastet sind, einen höheren Kantonsanteil
+festlegen. *
 1)
 2)
 
@@ -392,7 +392,7 @@ Die dabei durch den Kanton zusätzlich übernommenen Aufwendungen werden in die 
 5
 
 Der Regierungsrat kann die Befugnisse gemäss Absatz 2 durch Verordnung
-an die Erziehungsdirektion übertragen.
+an die Bildungs- und Kulturdirektion übertragen. *
 Art. 24b * 3 Schulbesuch in einer anderen Gemeinde
 1
 Besucht ein Kind die Volksschule nicht in der Gemeinde, in der es seinen zivilrechtlichen Wohnsitz hat, so hat die Wohnsitzgemeinde der Schulortsgemeinde einen Gehaltskostenbeitrag und einen Beitrag für den Schulbetrieb und
@@ -1041,7 +1041,7 @@ ausserdienstliche Schiesswesen5):
 Steuergesetz (StG)6):
 Gesetz vom 6. Juni 1982 über See- und Flussufer7):
 Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen 8):
-Gesetz vom 16. September 1993 über den öffentlichen Verkehr9):
+Gesetz vom 16. September 1993 über den öffentlichen Verkehr 9):
 Gesundheitsgesetz vom 2. Dezember 198410):
 Gesetz vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe
 (Spitalgesetz, SpG)11):
@@ -1151,7 +1151,8 @@ Eintretens dem Lastenausgleich gemäss Artikel 29b FILAG angerechnet.
 
 Die Lastenverschiebung zwischen Kanton und Gemeinden aufgrund einer
 neuen Aufgabenteilung im Erwachsenen- und Kindesschutzrecht wird ab dem
-Zeitpunkt ihres Eintretens dem Lastenausgleich gemäss Artikel 29b FILAG angerechnet.
+Zeitpunkt ihres Eintretens dem Lastenausgleich gemäss Artikel 29b FILAG
+angerechnet.
 6
 
 Die maximale Mehrbelastung einer Gemeinde aufgrund der Wirkung dieser
@@ -1200,7 +1201,8 @@ Sofern im Jahr des Inkrafttretens dieser Änderung die Veränderung der Steueran
 des Voranschlags zuständig.
 14
 
-Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen keine Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz
+Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen
+keine Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz
 aufgenommen.
 
 Bern, 10. Juni 2014
@@ -1484,6 +1486,8 @@ Beschluss
 10.06.2014
 10.06.2014
 10.06.2014
+29.01.2020
+29.01.2020
 
 631.1
 Inkrafttreten
@@ -1517,8 +1521,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 01.08.2012
+01.01.2012
 01.08.2013
 01.08.2013
 01.01.2013
@@ -1529,6 +1533,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.03.2020
+01.03.2020
 
 Element
 Art. 22
@@ -1573,6 +1579,8 @@ Art. 24c Abs. 1
 Art. 24c Abs. 2
 Art. 24c Abs. 3
 Art. 24c Abs. 4
+Art. 24a Abs. 1
+Art. 24a Abs. 5
 
 Änderung
 geändert
@@ -1613,6 +1621,8 @@ geändert
 geändert
 eingefügt
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1661,6 +1671,8 @@ BAG-Fundstelle
 15-12
 15-12
 15-12
+20-015
+20-015
 
 631.1
 
@@ -1700,6 +1712,8 @@ Art. 24
 Art. 24
 Art. 24 Abs. 1
 Art. 24a
+Art. 24a Abs. 1
+Art. 24a Abs. 5
 Art. 24b
 Art. 24b Abs. 1
 Art. 24c
@@ -1708,8 +1722,6 @@ Art. 24c Abs. 1
 Art. 24c Abs. 2
 Art. 24c Abs. 3
 Art. 24c Abs. 4
-Art. 24d
-Art. 24e
 
 Beschluss
 27.11.2000
@@ -1744,6 +1756,8 @@ Beschluss
 21.03.2012
 29.01.2008
 01.02.2011
+29.01.2020
+29.01.2020
 01.02.2011
 21.03.2012
 01.02.2011
@@ -1752,8 +1766,6 @@ Beschluss
 10.06.2014
 10.06.2014
 10.06.2014
-01.02.2011
-01.02.2011
 
 Inkrafttreten
 01.10.2001
@@ -1788,6 +1800,8 @@ Inkrafttreten
 01.08.2013
 01.08.2008
 01.08.2012
+01.03.2020
+01.03.2020
 01.08.2012
 01.08.2013
 01.08.2012
@@ -1796,8 +1810,6 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2012
-01.08.2012
 
 Änderung
 Erstfassung
@@ -1832,6 +1844,8 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1840,8 +1854,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 01-48
@@ -1876,6 +1888,8 @@ BAG-Fundstelle
 12-61
 08-75
 11-105
+20-015
+20-015
 11-105
 12-61
 11-105
@@ -1884,11 +1898,11 @@ BAG-Fundstelle
 15-12
 15-12
 15-12
-11-105
-11-105
 
 27
 Element
+Art. 24d
+Art. 24e
 Art. 24f
 Art. 25
 Art. 25 Abs. 1
@@ -1935,6 +1949,8 @@ Anhang 1
 631.1
 Beschluss
 01.02.2011
+01.02.2011
+01.02.2011
 25.06.2003
 25.06.2003
 28.11.2006
@@ -1978,6 +1994,8 @@ Beschluss
 01.02.2011
 
 Inkrafttreten
+01.08.2012
+01.08.2012
 01.08.2012
 01.07.2004
 01.07.2004
@@ -2023,6 +2041,8 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 aufgehoben
@@ -2066,6 +2086,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-105
+11-105
 11-105
 04-25
 04-25
