@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/93635/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application du code de procédure pénale
 suisse
 (LACPP)
-du 11.02.2009 (état 01.01.2018)
+du 11.02.2009 (état 01.03.2020)
 
 Le Grand Conseil du canton du Valais
 vu l'article 445 du code de procédure pénale suisse (CPP);
@@ -471,15 +471,16 @@ Lorsque le prévenu en fait la demande lors de l'audition par la police, l'autor
 1
 
 Tout avocat inscrit au registre cantonal des avocats ou au tableau public
-des avocats des Etats membres de l'Union européenne est tenu d'assurer
-un service de permanence décidé par l'autorité de surveillance des avocats.
+des avocats des Etats membres de l’Union européenne ou de l'Association
+européenne de libre échange est tenu d’assurer un service de permanence
+décidé par l’autorité de surveillance administrative des avocats. *
 2
 
 L'Etat garantit à l'avocat de la première heure le paiement de ses honoraires au tarif de l'assistance judiciaire pour sa première intervention
 lorsque la partie qu'il a assistée se révèle insolvable.
 3
 
-L'autorité de surveillance des avocats communique aux autorités les coordonnées des avocats de permanence.
+L'autorité de surveillance administrative des avocats communique aux autorités les coordonnées des avocats de permanence. *
 4
 
 4 Moyens de preuve
@@ -1062,6 +1063,22 @@ Art. 34a
 
 introduit
 
+09.05.2019
+
+01.03.2020
+
+Art. 23 al. 2
+
+modifié
+
+09.05.2019
+
+01.03.2020
+
+Art. 23 al. 4
+
+modifié
+
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 39/2012,
@@ -1094,6 +1111,10 @@ BO/Abl. 49/2016,
 49/2017
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
 
 18
 
@@ -1138,14 +1159,30 @@ Art. 11
 
 01.01.2013
 
+Art. 23 al. 2
+
+09.05.2019
+
+01.03.2020
+
+révisé
+totalement
+modifié
+
+Art. 23 al. 4
+
+09.05.2019
+
+01.03.2020
+
+modifié
+
 Art. 27 al. 2, a)
 
 11.11.2016
 
 01.01.2018
 
-révisé
-totalement
 modifié
 
 Art. 27 al. 3
@@ -1238,6 +1275,10 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
 BO/Abl. 49/2016,
 49/2017
 BO/Abl. 49/2016,

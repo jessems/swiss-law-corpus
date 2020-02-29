@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/93635/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung
 (EGStPO)
-vom 11.02.2009 (Stand 01.01.2018)
+vom 11.02.2009 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 445 der Schweizerischen Strafprozessordnung (StPO);
@@ -454,8 +454,9 @@ zum frei gewählten Anwalt oder gegebenenfalls zum anwaltlichen Bereitschaftsdie
 
 312.0
 Alle im kantonalen Register oder im öffentlichen Register der Staaten der
-europäischen Union eingetragenen Anwälte sind gehalten, einen Bereitschaftsdienst, der von der Aufsichtsbehörde über die Anwälte beschlossen
-wird, zu gewährleisten.
+Europäischen Union oder der Europäischen Freihandelsassoziation eingetragenen Anwälte sind gehalten, einen Bereitschaftsdienst, der von der
+administrativen Aufsichtsbehörde über die Anwälte beschlossen wird, zu
+gewährleisten. *
 2
 
 Der Staat garantiert dem Anwalt der ersten Stunde die Bezahlung seines
@@ -463,7 +464,8 @@ Honorars zum Tarif des unentgeltlichen Rechtsbeistandes für seinen ersten
 Einsatz, wenn sich die verbeiständete Partei als zahlungsunfähig erweist.
 3
 
-Die Aufsichtsbehörde über die Anwälte teilt den Behörden die Kontaktdaten der diensthabenden Anwälte mit.
+Die administrative Aufsichtsbehörde über die Anwälte teilt den Behörden
+die Kontaktdaten der diensthabenden Anwälte mit. *
 4
 
 4 Beweismittel
@@ -495,6 +497,9 @@ Sachverständigen herausgeben, an welche die Untersuchungsbehörden
 und die Gerichte gelangen können.
 1
 
+9
+
+312.0
 5 Zwangsmassnahmen
 Art. 27
 
@@ -504,9 +509,6 @@ Insoweit das Bundesrecht die Polizei zur Vornahme von Zwangsmassnahmen berechtig
 Sinne von Artikel 4 des vorliegenden Gesetzes zu.
 1
 
-9
-
-312.0
 Allerdings ist ausschliesslich der Dienstoffizier des Kommandos der
 Kantonspolizei zuständig für:
 2
@@ -547,6 +549,9 @@ des Kantons oder in einer entsprechenden Anstalt ausserhalb des Kantons
 unterbringt. *
 1
 
+10
+
+312.0
 Wenn es medizinisch notwendig ist, kann sie den inhaftierten Beschuldigten in einem Spital oder in einer psychiatrischen Klinik unterbringen. Gegebenenfalls informiert sie die Verfahrensleitung. *
 2
 
@@ -555,9 +560,6 @@ die Disziplinarmittel sowie die Aufsicht über die Haftanstalten werden durch
 die Spezialgesetzgebung am Ort der Institution geregelt. *
 3
 
-10
-
-312.0
 Der Staatsrat erlässt in einer Verordnung die Bestimmungen zur Rechtsordnung in der Untersuchungshaft in den Anstalten des Kantons und zu
 den Kosten der Untersuchungshaft. *
 4
@@ -602,6 +604,9 @@ Die Ärzte sind verpflichtet, aussergewöhnliche Todesfälle unverzüglich
 den Strafbehörden zu melden.
 1
 
+11
+
+312.0
 Art. 33
 
 DNA-Profil
@@ -615,9 +620,6 @@ Die für die Zustimmung der Löschung zuständige Gerichtsbehörde im Sinne des 
 welche als letzte kantonale Instanz entschieden hat.
 2
 
-11
-
-312.0
 Art. 34
 
 Geheime Überwachungsmassnahmen
@@ -643,8 +645,11 @@ treffen.
 
 2
 
+12
+
 Die Sonderregelungen der Spezialgesetzgebung bleiben vorbehalten.
 
+312.0
 Art. 36
 
 Einstellung, Nichteintreten und Sistierung
@@ -662,9 +667,6 @@ Das Genehmigungsverfahren ist in einem internen Reglement oder durch
 Weisungen geregelt.
 2
 
-12
-
-312.0
 7 Besondere Verfahren
 Art. 37
 1
@@ -697,6 +699,10 @@ Für kantonalrechtliche Übertretungen ist das anwendbare Verfahren geregelt dur
 a) * die Schweizerische Strafprozessordnung vor einer richterlichen Behörde;
 b) * das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vor einer Verwaltungsbehörde; vorbehalten bleibt die
 Schweizerische Strafprozessordnung im Bereich der Zwangsmassnahmen.
+
+13
+
+312.0
 Art. 39
 
 Nachträgliche Entscheide
@@ -719,9 +725,6 @@ das Beschwerdeverfahren gegen Entscheide des Straf- und Massnahmenvollzugsrichte
 das Berufungsverfahren, wenn der nachträgliche Entscheid anlässlich
 eines berufungsfähigen erstinstanzlichen Urteils ergeht.
 
-13
-
-312.0
 8 Rechtsmittel
 Art. 40
 
@@ -752,6 +755,9 @@ Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen
 und ihrer Amtsträger bleibt vorbehalten.
 2
 
+14
+
+312.0
 Art. 42
 
 Rückerstattung der Verfahrenskosten
@@ -766,9 +772,6 @@ Kantons an der Untersuchung entstandenen ausserordentlichen Kosten zu
 verlangen.
 2
 
-14
-
-312.0
 10 Schlussbestimmungen
 Art. 43
 
@@ -806,6 +809,9 @@ der Präsident der Beschwerdebehörde oder der Berufungsinstanz,
 wenn es um die Beurteilung einer Anfechtung geht;
 das Straf- und Massnahmenvollzugsgericht, der den Strafbefehl erlassende Oberstaatsanwalt, Staatsanwalt oder Substitut, oder das gemäss den Bestimmungen des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch für den Straf- und Massnahmenvollzug zuständige Departement, wenn es um den Vollzug eines Urteils geht.
 
+15
+
+312.0
 Art. 45
 1
 
@@ -816,14 +822,10 @@ Das kantonale Recht über den Strafprozess wird wie folgt angepasst:
 a)
 b)
 
-die dem Untersuchungsrichter zugewiesenen Zuständigkeiten obliegen dem Oberstaatsanwalt, dem Staatsanwalt oder dem Substitut;
-die Beschwerde- und Berufungsmittel beziehen sich auf die Beschwerde und die Berufung im Sinne der Schweizerischen Strafprozessordnung;
-
-15
-
-312.0
 c)
 
+die dem Untersuchungsrichter zugewiesenen Zuständigkeiten obliegen dem Oberstaatsanwalt, dem Staatsanwalt oder dem Substitut;
+die Beschwerde- und Berufungsmittel beziehen sich auf die Beschwerde und die Berufung im Sinne der Schweizerischen Strafprozessordnung;
 jeder Verweis auf die kantonale Strafprozessordnung bezieht sich auf
 die entsprechende Bestimmung der Schweizerischen Strafprozessordnung.
 
@@ -872,6 +874,9 @@ Die Verordnung zum Gesetz über die Kantonspolizei vom 1. Oktober 1986
 wird geändert.
 8
 
+16
+
+312.0
 Art. 48
 
 Schlussbestimmungen
@@ -880,16 +885,11 @@ Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben, name
 1
 
 a)
-
-16
-
-die Strafprozessordnung des Kantons Wallis vom 22. Februar 1962;
-
-312.0
 b)
 
 2
 
+die Strafprozessordnung des Kantons Wallis vom 22. Februar 1962;
 das Gesetz betreffend den Beitritt des Kantons Wallis zum Konkordat
 über die Rechtshilfe und die interkantonale Zusammenarbeit in
 Strafsachen vom 11. November 1993.
@@ -1041,6 +1041,22 @@ Art. 34a
 
 eingefügt
 
+09.05.2019
+
+01.03.2020
+
+Art. 23 Abs. 2
+
+geändert
+
+09.05.2019
+
+01.03.2020
+
+Art. 23 Abs. 4
+
+geändert
+
 18
 
 Quelle Publikation
@@ -1076,6 +1092,10 @@ BO/Abl. 49/2016,
 49/2017
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
 
 312.0
 
@@ -1123,6 +1143,22 @@ Art. 11
 01.01.2013
 
 totalrevidiert
+
+Art. 23 Abs. 2
+
+09.05.2019
+
+01.03.2020
+
+geändert
+
+Art. 23 Abs. 4
+
+09.05.2019
+
+01.03.2020
+
+geändert
 
 Art. 27 Abs. 2, a)
 
@@ -1223,6 +1259,10 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
 BO/Abl. 49/2016,
 49/2017
 BO/Abl. 49/2016,
