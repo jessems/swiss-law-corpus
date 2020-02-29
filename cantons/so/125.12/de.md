@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/77443/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 125.12
 Gesetz über die Gerichtsorganisation
 (GO)
-Vom 13. März 1977 (Stand 1. Januar 2018)
+Vom 13. März 1977 (Stand 1. März 2020)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 41 der Verfassung des Kantons Solothurn (KV) vom
@@ -91,8 +91,8 @@ Der Friedensrichter ist die zuständige Schlichtungsbehörde gemäss Artikel
 alle Parteien in derselben Gemeinde wohnen oder ihren Sitz haben.
 2
 Ein Schlichtungsverfahren vor dem Friedensrichter findet nicht statt:
-a)
-bei einer Streitgenossenschaft;
+a)*
+…
 b)
 wenn der Staat oder eine Gemeinde Partei ist;
 c)
@@ -102,6 +102,8 @@ bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus
 e)
 bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März
 1995.
+f)*
+bei Klagen über Kinderbelange in familienrechtlichen Angelegenheiten sowie bei Klagen über Unterhalt und Unterstützungspflicht;
 3
 Er beurteilt die weiteren Fälle, die ihm durch Gesetz zugewiesen werden.
 § 6
@@ -110,6 +112,7 @@ b) in Strafsachen
 2
 Der Friedensrichter ahndet mit Strafbefehl die Übertretungen des Gemeindestrafrechts und kann Bussen bis zum Höchstbetrag von 300 Franken
 sowie Ersatzfreiheitsstrafen (Art. 106 Abs. 2 Schweizerisches Strafgesetzbuch (StGB) vom 21. Dezember 19373)) bis zu 5 Tagen aussprechen.*
+
 1
 
 1)
@@ -1132,13 +1135,14 @@ In der Strafuntersuchung wegen Übertretungen hat der Untersuchungsbeamte die gl
 19
 
 125.12
-3
 In Vorverfahren wegen Verbrechen oder Vergehen kann der Staatsanwalt
 den Untersuchungsbeamten mit der Durchführung von Einvernahmen,
 dem Erlass entsprechender Vorladungen, dem Beizug von Akten sowie
 dem Einholen von Berichten beauftragen. Der Untersuchungsbeamte hat
 dann die gleichen Befugnisse wie der Staatsanwalt. Die Nichtanhandnahme, Eröffnung, Sistierung und Einstellung des Verfahrens, die weiteren
 Zwangsmassnahmen, der Erlass von Strafbefehlen sowie die Anklageerhebung bleiben jedoch dem Staatsanwalt vorbehalten.*
+
+3
 
 § 77*
 
@@ -2927,6 +2931,8 @@ Inkrafttreten
 05.07.2017
 05.07.2017
 05.07.2017
+05.11.2019
+05.11.2019
 
 01.10.2017
 01.10.2017
@@ -2935,6 +2941,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2020
+01.03.2020
 
 Element
 § 47 Abs. 3
@@ -2960,6 +2968,8 @@ b)
 § 56 Abs. 1, b)
 § 56 Abs. 1, c)
 § 56 Abs. 3bis
+§ 5 Abs. 2, a)
+§ 5 Abs. 2, f)
 
 Änderung
 geändert
@@ -3002,6 +3012,8 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+eingefügt
 
 GS 2017, 25
 GS 2017, 25
@@ -3010,6 +3022,8 @@ GS 2017, 36
 GS 2017, 36
 GS 2017, 36
 GS 2017, 36
+GS 2019, 45
+GS 2019, 45
 
 37
 
@@ -3024,6 +3038,8 @@ Element
 § 4 Abs. 3bis
 § 4 Abs. 4
 §5
+§ 5 Abs. 2, a)
+§ 5 Abs. 2, f)
 § 6 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 2
@@ -3063,8 +3079,6 @@ Titel 3.7.
 § 19
 § 20
 § 20 Abs. 1
-§ 20 Abs. 2
-Titel 3.8.
 
 38
 
@@ -3077,6 +3091,8 @@ Beschluss
 10.03.2010
 12.11.2014
 10.03.2010
+05.11.2019
+05.11.2019
 10.03.2010
 10.03.2010
 05.07.2017
@@ -3099,6 +3115,8 @@ Inkrafttreten
 01.01.2011
 01.03.2015
 01.01.2011
+01.03.2020
+01.03.2020
 01.01.2011
 01.01.2011
 01.01.2018
@@ -3122,6 +3140,8 @@ eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
+eingefügt
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -3138,6 +3158,8 @@ GS Fundstelle
 GS 2015, 60
 GS 2014, 63
 GS 2014, 63
+GS 2019, 45
+GS 2019, 45
 GS 2017, 36
 -
 
@@ -3167,8 +3189,6 @@ GS 2017, 36
 05.11.2003
 05.11.2003
 10.03.2010
-10.03.2010
-10.03.2010
 
 01.01.2011
 01.03.2015
@@ -3196,8 +3216,6 @@ GS 2017, 36
 01.08.2005
 01.08.2005
 01.01.2011
-01.01.2011
-01.01.2011
 
 geändert
 geändert
@@ -3225,8 +3243,6 @@ geändert
 totalrevidiert
 totalrevidiert
 geändert
-aufgehoben
-aufgehoben
 
 GS 2014, 63
 GS 2017, 36
@@ -3238,6 +3254,8 @@ GS 2014, 63
 
 125.12
 Element
+§ 20 Abs. 2
+Titel 3.8.
 § 21
 § 22
 § 23 Abs. 1
@@ -3290,10 +3308,10 @@ Titel 3.10.
 § 43
 Titel 3.11.
 § 44
-§ 45
-§ 46
 
 Beschluss
+10.03.2010
+10.03.2010
 10.03.2010
 07.03.1993
 23.06.2004
@@ -3311,6 +3329,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2011
+01.01.2011
+01.01.2011
 01.08.1993
 01.08.2005
 01.08.2005
@@ -3326,6 +3346,8 @@ Inkrafttreten
 01.08.2005
 
 Änderung
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -3424,8 +3446,6 @@ GS 2015, 60
 02.12.1990
 05.11.2003
 05.11.2003
-05.11.2003
-05.11.2003
 
 01.01.2011
 01.01.2011
@@ -3446,8 +3466,6 @@ GS 2015, 60
 01.04.1991
 01.04.1991
 01.04.1991
-01.08.2005
-01.08.2005
 01.08.2005
 01.08.2005
 
@@ -3472,8 +3490,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
 
 -
 
@@ -3481,6 +3497,8 @@ aufgehoben
 
 125.12
 Element
+§ 45
+§ 46
 § 47 Abs. 1
 § 47 Abs. 2
 § 47 Abs. 3
@@ -3532,12 +3550,12 @@ Titel 3.16.
 § 59bis
 § 59ter
 § 59quater
-Titel 3bis.
-Titel 3bis.1.
 
 40
 
 Beschluss
+05.11.2003
+05.11.2003
 23.06.2004
 23.06.2004
 12.11.2014
@@ -3551,6 +3569,8 @@ Beschluss
 Inkrafttreten
 01.08.2005
 01.08.2005
+01.08.2005
+01.08.2005
 01.03.2015
 01.08.1994
 01.08.1994
@@ -3560,6 +3580,8 @@ Inkrafttreten
 01.01.2010
 
 Änderung
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -3663,8 +3685,6 @@ GS 2014, 63
 23.06.2004
 23.06.2004
 23.06.2004
-23.06.2004
-23.06.2004
 
 01.03.2015
 01.01.1988
@@ -3687,8 +3707,6 @@ GS 2014, 63
 01.08.2005
 01.08.2005
 01.08.2005
-01.08.2005
-01.08.2005
 
 geändert
 eingefügt
@@ -3711,8 +3729,6 @@ aufgehoben
 totalrevidiert
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
 
 GS 2014, 63
 GS 2012, 84
@@ -3729,6 +3745,8 @@ GS 2012, 84
 
 125.12
 Element
+Titel 3bis.
+Titel 3bis.1.
 § 60bis
 § 60ter
 § 60ter Abs. 3
@@ -3781,10 +3799,10 @@ Titel 5.2.
 § 78
 § 79
 § 80
-§ 81
-§ 82
 
 Beschluss
+23.06.2004
+23.06.2004
 23.06.2004
 23.06.2004
 10.03.2010
@@ -3795,12 +3813,16 @@ Beschluss
 Inkrafttreten
 01.08.2005
 01.08.2005
+01.08.2005
+01.08.2005
 01.01.2011
 01.08.2005
 01.09.2011
 01.09.2011
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -3857,8 +3879,6 @@ GS 9, 2011
 05.11.2003
 05.11.2003
 05.11.2003
-05.11.2003
-05.11.2003
 
 01.08.2005
 01.08.2005
@@ -3905,8 +3925,6 @@ GS 9, 2011
 01.08.2005
 01.08.2005
 01.08.2005
-01.08.2005
-01.08.2005
 
 eingefügt
 eingefügt
@@ -3953,8 +3971,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-totalrevidiert
 
 GS 2014, 63
 -
@@ -3963,6 +3979,8 @@ GS 2014, 63
 
 125.12
 Element
+§ 81
+§ 82
 § 82 Abs. 3
 § 83
 Titel 6.2.
@@ -3980,6 +3998,8 @@ Titel 6bis.
 § 88
 
 Beschluss
+05.11.2003
+05.11.2003
 10.03.2010
 10.03.2010
 05.11.2003
@@ -3997,6 +4017,8 @@ Beschluss
 23.06.2004
 
 Inkrafttreten
+01.08.2005
+01.08.2005
 01.01.2011
 01.01.2011
 01.08.2005
@@ -4048,7 +4070,6 @@ Titel 11.
 § 104
 § 104
 § 105
-§ 105bis
 
 05.11.2003
 05.11.2003
@@ -4084,7 +4105,6 @@ Titel 11.
 05.11.2003
 05.11.2003
 23.06.2004
-23.06.2004
 
 42
 
@@ -4114,6 +4134,8 @@ GS Fundstelle
 01.01.2011
 
 Änderung
+aufgehoben
+totalrevidiert
 geändert
 totalrevidiert
 aufgehoben
@@ -4165,7 +4187,6 @@ aufgehoben
 01.08.2005
 01.08.2005
 01.08.2005
-01.08.2005
 
 geändert
 geändert
@@ -4180,7 +4201,6 @@ geändert
 aufgehoben
 aufgehoben
 totalrevidiert
-eingefügt
 
 -
 
@@ -4190,6 +4210,7 @@ GS 2012, 8
 
 125.12
 Element
+§ 105bis
 § 105bis Abs.
 1bis
 § 106 Abs. 1
@@ -4216,12 +4237,15 @@ Titel 11.4.
 § 122quater
 
 Beschluss
+23.06.2004
 12.11.2014
 
 Inkrafttreten
+01.08.2005
 01.03.2015
 
 Änderung
+eingefügt
 eingefügt
 
 GS Fundstelle
