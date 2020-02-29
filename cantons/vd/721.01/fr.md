@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "721.01"
 title: "LOI sur la police des eaux dépendant du domaine public"
 lang: "fr"
-version: "2012-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c127f8e1-65dd-46c9-a0e9-1a3f27af32e4/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/89deb519-d268-42a9-9854-f5b5615f3c7f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19706"
 format: "portal-html"
 ---
@@ -131,7 +131,7 @@ décrète
 
 ###### Art. 3 Autorités ; service spécialisé[^14]
 
-<sup>1</sup> Le département en charge de l'environnement (ci-après : le département) exerce, sous la haute surveillance du Conseil d'Etat, la police des eaux publiques, avec le concours des municipalités dont les compétences sont fixées par la présente loi et par son règlement d'exécution[^15] .
+<sup>1</sup> Le département en charge de l'environnement (ci-après : le département)[^15] exerce, sous la haute surveillance du Conseil d'Etat, la police des eaux publiques, avec le concours des municipalités dont les compétences sont fixées par la présente loi et par son règlement d'exécution[^16] .
 
 <sup>2</sup> Le service exerce la police des eaux et la surveillance en matière d'aménagement des eaux, de renaturation et d'entretien de l'espace cours d'eau.
 
@@ -147,9 +147,9 @@ décrète
 
 <sup>1</sup> La surveillance et l'entretien des lacs et cours d'eau sont organisés par le Conseil d'Etat; il subdivise le canton en secteurs dont il fixe le nombre et l'étendue.
 
-<sup>2</sup> A la tête de chacun d'eux est placé un chef de secteur des lacs et cours d'eau dont les tâches sont définies par le règlement[^15] .
+<sup>2</sup> A la tête de chacun d'eux est placé un chef de secteur des lacs et cours d'eau dont les tâches sont définies par le règlement[^16] .
 
-###### Art. 5 Compétences[^16]
+###### Art. 5 Compétences[^17]
 
 <sup>1</sup> La surveillance et l'entretien des cours d'eau incombent:
 
@@ -161,7 +161,7 @@ décrète
 - a. au département ou aux entreprises de correction fluviale, pour les cours d'eau corrigés ;
 - b. aux communes ou aux entreprises de correction fluviale, pour les cours d'eau non corrigés.
 
-###### Art. 6 Mesure d'urgence[^17]
+###### Art. 6 Mesure d'urgence[^18]
 
 <sup>1</sup> En cas d'urgence, les municipalités prennent les mesures de sécurité commandées par les circonstances et en avisent immédiatement le chef du secteur ou, à son défaut, le département.
 
@@ -171,7 +171,7 @@ décrète
 
 <sup>1</sup> Les propriétaires riverains sont tenus d'aviser immédiatement la municipalité compétente de toute dégradation du cours d'eau ou de ses berges. S'il s'agit d'un cours d'eau corrigé, la municipalité en informe immédiatement le chef de secteur.
 
-###### Art. 8 Police[^18]
+###### Art. 8 Police[^19]
 
 <sup>1</sup> Les municipalités veillent, dans tous les cas, à l'application des dispositions de police concernant les lacs et cours d'eau.
 
@@ -186,7 +186,7 @@ décrète
 
 <sup>2</sup> A l'échéance du délai fixé, elle peut ordonner l'exécution du travail aux frais du propriétaire.
 
-###### Art. 10 Boisement[^19]
+###### Art. 10 Boisement[^20]
 
 <sup>1</sup> Les terrains boisés protégeant les rives ne peuvent être soustraits à leur destination sans l'autorisation du département.
 
@@ -204,7 +204,7 @@ décrète
 - d. d'anticiper sur le domaine public par des labours ou de toute autre manière et de laisser circuler ou pâturer le bétail sur les talus ou autres terrains incorporés au domaine public des eaux;
 - e. de toucher aux bornes-limites, appareils ou repères officiels.
 
-###### Art. 12 Travaux soumis à autorisation ; régime ; modalités de l'autorisation[^20]
+###### Art. 12 Travaux soumis à autorisation ; régime ; modalités de l'autorisation[^21]
 
 <sup>1</sup> Sont subordonnés à l'autorisation préalable du département :
 
@@ -224,27 +224,27 @@ décrète
 
 <sup>4</sup> Si la sécurité hydraulique le justifie, le service peut octroyer une subvention aux entreprises de correction fluviale, aux communes, aux groupements de communes, aux personnes physiques et aux personnes morales, à titre d'aides financières, sous forme de prestations pécuniaires, afin de participer au financement de l'entretien des ouvrages de franchissement autorisés. Les articles 30 à 31 sont applicables par analogie, sous réserve de la durée maximale pour laquelle la subvention est octroyée qui est de 5 ans, sauf pour les entreprises de correction fluviale.
 
-<sup>5</sup> Demeure réservée la publication prévue par la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage (LPN)[^21] , la loi fédérale du 21 juin 1991 sur la pêche (LFSP)[^22] , la loi fédérale du 4 octobre 1991 sur les forêts (LFo)[^23] .
+<sup>5</sup> Demeure réservée la publication prévue par la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage (LPN)[^22] , la loi fédérale du 21 juin 1991 sur la pêche (LFSP)[^23] , la loi fédérale du 4 octobre 1991 sur les forêts (LFo)[^24] .
 
-###### Art. 12a Autorisation de déversement ou d'infiltration d'eaux claires[^24]
+###### Art. 12a Autorisation de déversement ou d'infiltration d'eaux claires[^25]
 
 <sup>1</sup> Le déversement d'eaux claires dans les cours d'eau ou leur infiltration dans le sous-sol est soumise à l'autorisation du département.
 
 <sup>2</sup> La procédure est fixée par les articles 121 à 123 de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^7] pour les travaux soumis à autorisation de construire. Tous autres travaux modifiant les conditions hydrologiques naturelles autorisés ou prévus dans le cadre de procédures distinctes sont soumis aux dispositions du premier alinéa et de l'article 12b de la présente loi.
 
-###### Art. 12b Conditions de l'autorisation[^25]
+###### Art. 12b Conditions de l'autorisation[^26]
 
-<sup>1</sup> Les eaux claires provenant de l'étanchéification de surface sont en principe réinfiltrées dans le sous-sol. Si ces eaux ne peuvent être réinfiltrées pour des raisons hydrogéologiques impérieuses, elles peuvent être évacuées par le réseau des canalisations publiques prévu par l'article 21 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution[^26] .
+<sup>1</sup> Les eaux claires provenant de l'étanchéification de surface sont en principe réinfiltrées dans le sous-sol. Si ces eaux ne peuvent être réinfiltrées pour des raisons hydrogéologiques impérieuses, elles peuvent être évacuées par le réseau des canalisations publiques prévu par l'article 21 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution[^27] .
 
 <sup>2</sup> L'autorisation de déversement des eaux claires par des canalisations dans un cours d'eau est délivrée à la condition que le cours d'eau puisse supporter l'augmentation de débit compte tenu des déversements existants à l'amont et des conditions d'écoulement à l'aval.
 
 <sup>3</sup> Le département fixe les modalités d'évacuation. Il peut notamment imposer la création de bassins de rétention ou de zones inondables.
 
-###### Art. 12c Assainissement hydraulique[^27]
+###### Art. 12c Assainissement hydraulique[^28]
 
 <sup>1</sup> Lorsqu'un cours d'eau n'est plus en mesure d'absorber les débits qui lui sont restitués par des canalisations d'eaux claires existantes, le département peut imposer la réduction de ces déversements. Ces mesures d'amélioration de déversements existants ne peuvent intervenir que si le cours d'eau subit de graves dommages, génère des risques d'inondations ou fait courir des dangers aux ouvrages tels que notamment ponts, voûtages, barrages.
 
-###### Art. 12d Echelles à poissons[^28]
+###### Art. 12d Echelles à poissons[^29]
 
 <sup>1</sup> Pour la protection du poisson, le service peut octroyer des subventions aux entreprises de correction fluviale, aux communes, aux groupements de communes, aux personnes physiques et aux personnes morales, à titre d'aides financières, sous forme de prestations pécuniaires, pour participer au financement de l'aménagement et de l'entretien des échelles à poissons. Les articles 30 à 31 sont applicables par analogie, sous réserve de :
 
@@ -277,9 +277,9 @@ décrète
 
 # Chapitre II Corrections fluviales
 
-## Section I Entreprises de correction fluviale[^29]
+## Section I Entreprises de correction fluviale[^30]
 
-###### Art. 17 Objet[^30]
+###### Art. 17 Objet[^31]
 
 <sup>1</sup> Les corrections fluviales sont exécutées par des entreprises constituées conformément aux articles 19 et 20 ci-après. Elles ont pour objet:
 
@@ -288,7 +288,7 @@ décrète
 - c. la reconstruction de tout ou partie d'un ouvrage de correction détruit dans un cours d'eau ou fraction de cours d'eau;
 - d. la revitalisation d'un cours d'eau ou d'un tronçon de cours d'eau corrigé ou non corrigé.
 
-###### Art. 18 Projet[^31]
+###### Art. 18 Projet[^32]
 
 <sup>1</sup> Lorsque le département constate la nécessité de la correction d'un cours d'eau, il en établit le projet en collaboration avec les communes intéressées et le soumet à une enquête publique de 20 jours au greffe municipal de chaque commune sise dans le périmètre intéressé au sens de l'article 33.
 
@@ -296,19 +296,19 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 19 Constitution de l'entreprise[^32]
+###### Art. 19 Constitution de l'entreprise[^33]
 
 <sup>1</sup> L'entreprise de correction fluviale est constituée par un arrêté du Conseil d'Etat qui peut déléguer sa compétence au chef du département pour les objets de moindre importance tels que définis par le règlement d'application.
 
 <sup>2</sup> Elle est dotée de la personnalité morale. Elle est exonérée de tous impôts cantonaux et communaux.
 
-<sup>3</sup> La loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents[^33] est applicable par analogie aux dommages causés par l'entreprise.
+<sup>3</sup> La loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents[^34] est applicable par analogie aux dommages causés par l'entreprise.
 
 ###### Art. 20 Groupement de corrections
 
 <sup>1</sup> Lorsque plusieurs corrections fluviales doivent être exécutées dans la même contrée, elles peuvent être groupées en une seule entreprise. Les comptabilités sont distinctes les unes des autres.
 
-###### Art. 21 Travaux urgents[^34]
+###### Art. 21 Travaux urgents[^35]
 
 <sup>1</sup> Le service peut faire exécuter les travaux partiels de correction qu'il juge urgents et indispensables pour la protection d'une route, d'un pont, d'une place publique, d'habitations, de propriétés menacés ou de personnes menacées par les eaux.
 
@@ -324,15 +324,15 @@ décrète
 
 <sup>2</sup> Après avoir été reconnus par le département, les municipalités entendues, les chaussées et ponts communaux sont remis aux autorités communales qui pourvoient à leur entretien.
 
-<sup>3</sup> Après déduction des subventions, les ponts des routes cantonales sont soumis, en ce qui concerne leurs frais de construction et d'entretien, aux dispositions de la loi sur les routes[^35] .
+<sup>3</sup> Après déduction des subventions, les ponts des routes cantonales sont soumis, en ce qui concerne leurs frais de construction et d'entretien, aux dispositions de la loi sur les routes[^36] .
 
-###### Art. 23[^36]
+###### Art. 23[^37]
 
-<sup>1</sup> Lorsqu'un cours d'eau constitue la limite du territoire communal et que sa correction entraîne un déplacement du milieu de son lit, une nouvelle limite territoriale est fixée conformément aux dispositions de la loi sur les communes[^37] .
+<sup>1</sup> Lorsqu'un cours d'eau constitue la limite du territoire communal et que sa correction entraîne un déplacement du milieu de son lit, une nouvelle limite territoriale est fixée conformément aux dispositions de la loi sur les communes[^38] .
 
 ## Section II Commission exécutive
 
-###### Art. 24 Composition[^38]
+###### Art. 24 Composition[^39]
 
 <sup>1</sup> Les entreprises de correction fluviale sont administrées par une commission exécutive de 3 à 5 membres désignés par le chef du département.
 
@@ -345,17 +345,17 @@ décrète
 - a. l'administration générale de l'entreprise et sa gestion financière;
 - b. l'entretien des travaux jusqu'à leur reconnaissance définitive.
 
-###### Art. 26 Emprunt[^39]
+###### Art. 26 Emprunt[^40]
 
 <sup>1</sup> Toute entreprise de correction fluviale peut contracter, sous la garantie de l'Etat, l'emprunt nécessaire à l'exécution des travaux, dans les limites fixées par la décision de l'autorité ayant constitué l'entreprise de correction fluviale.
 
 <sup>2</sup> La garantie est donnée dans le cadre de la décision de l'autorité ayant constitué l'entreprise de correction fluviale, à titre d'indemnités. Elle s'élève, en principe, au montant subventionné par l'Etat. Les articles 30 et 31 sont applicables par analogie.
 
-###### Art. 27 Expropriation[^40]
+###### Art. 27 Expropriation[^41]
 
 <sup>1</sup> Toute entreprise fluviale a le droit d'exproprier les immeubles et droits nécessaires à l'exécution de ses travaux. L'expropriation est régie:
 
-- a. par la loi fédérale sur l'expropriation[^41] pour les cas visés par la loi fédérale sur la police des eaux[^42] ;
+- a. par la loi fédérale sur l'expropriation[^42] pour les cas visés par la loi fédérale sur la police des eaux[^43] ;
 - b. par la loi vaudoise sur l'expropriation pour cause d'intérêt public pour tous les autres cas.
 
 ###### Art. 28 Direction des travaux
@@ -364,7 +364,7 @@ décrète
 
 <sup>2</sup> Si l'importance de l'entreprise le justifie, le Conseil d'Etat peut confier cette tâche à un ingénieur-résident.
 
-###### Art. 29 Liquidation de l'entreprise[^43]
+###### Art. 29 Liquidation de l'entreprise[^44]
 
 <sup>1</sup> L'autorité ayant constitué l'entreprise de correction fluviale :
 
@@ -375,9 +375,11 @@ décrète
 
 ## Section III Financement
 
-###### Art. 30 Subvention[^44]
+###### Art. 30 Subvention[^45]
 
-<sup>1</sup> Le service octroie une subvention aux entreprises de correction fluviale, à titre d'indemnités, sous forme de prestations financières, afin de participer au financement de leurs tâches. Le taux de cette subvention est de 40 % du montant total des dépenses.
+<sup>1</sup> Le service octroie une subvention aux entreprises de correction fluviale, à titre d'indemnités, sous forme de prestations financières, afin de participer au financement de leurs tâches. La subvention couvre la totalité du périmètre intéressé au sens de l'article 33.
+
+<sup>1bis</sup> Le taux de cette subvention est de 60 % du montant total des dépenses.
 
 <sup>2</sup> …
 
@@ -389,7 +391,7 @@ décrète
 
 <sup>6</sup> En cas de subventions versées suite à des mesures ou à des travaux entrepris en urgence, la demande de subvention est adressée au service dès que le montant des dépenses est chiffrable de manière à ce que la décision d'octroi puisse être rendue. Dans les cas de minime importance, cette procédure est remplacée par l'accord du chef du secteur.
 
-###### Art. 30a Suivi et contrôle[^45]
+###### Art. 30a Suivi et contrôle[^46]
 
 <sup>1</sup> Le service effectue le suivi et le contrôle des subventions qu'il octroie.
 
@@ -397,28 +399,28 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat définit les règles applicables au suivi et au contrôle des subventions.
 
-###### Art. 30b Obligation de renseigner[^46]
+###### Art. 30b Obligation de renseigner[^47]
 
-<sup>1</sup> L'entreprise de correction fluviale est soumise à l'obligation de renseigner, conformément à l'article 19 de la loi sur les subventions[^47] .
+<sup>1</sup> L'entreprise de correction fluviale est soumise à l'obligation de renseigner, conformément à l'article 19 de la loi sur les subventions[^48] .
 
-###### Art. 30c Suppression ou réduction[^48]
+###### Art. 30c Suppression ou réduction[^49]
 
-<sup>1</sup> Le service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions des articles 29 à 31 de la loi sur les subventions[^47] .
+<sup>1</sup> Le service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions des articles 29 à 31 de la loi sur les subventions[^48] .
 
-###### Art. 31 Subvention complémentaire[^49]
+###### Art. 31 ...[^50]
 
-<sup>1</sup> Le service octroie une subvention complémentaire aux entreprises de correction fluviale, à titre d'indemnités, sous forme de prestations pécuniaires, afin de participer au financement de leurs tâches. Cette subvention couvre la causalité amont ainsi que la causalité et les avantages avals existants en dehors du périmètre intéressé au sens de l'article 33.
+<sup>1</sup> ...
 
-<sup>2</sup> Le taux moyen de cette subvention est calculé sur le montant total des dépenses, sur la base du taux attribué à chaque commune intéressée en fonction :
+<sup>2</sup> ...
 
-- a. de la participation financière aux travaux qui est établie conformément aux articles 35 et suivants et qui lui incombe avant déduction des subventions ;
-- b. de sa capacité financière.
+- a. ...
+- b. ...
 
-<sup>3</sup> Le règlement d'application[^15] définit un barème fixant le taux de subventionnement des communes selon leur capacité financière.
+<sup>3</sup> ...
 
-<sup>4</sup> Les articles 30, alinéas 4 à 6 et 30a à 30d sont applicables par analogie.
+<sup>4</sup> ...
 
-###### Art. 32 Contribution du périmètre[^50]
+###### Art. 32 Contribution du périmètre[^51]
 
 <sup>1</sup> Les dépenses de l'entreprise qui ne sont pas couvertes par les subventions de l'Etat et de la Confédération sont supportées par le périmètre intéressé.
 
@@ -426,7 +428,7 @@ décrète
 
 ## Section IV Périmètre intéressé
 
-###### Art. 33 Définition[^51]
+###### Art. 33 Définition[^52]
 
 <sup>1</sup> Le périmètre intéressé comprend le territoire des communes sur lequel sont réalisés les travaux de correction fluviale et les échanges de parcelles y relatifs.
 
@@ -435,6 +437,11 @@ décrète
 - a. retirent un avantage direct ou indirect des travaux de correction fluviale, notamment par la suppression du danger des inondations ou des éboulements, par l'assainissement du sol ou par l'augmentation de sa valeur;
 - b. augmentent les frais des travaux de correction fluviale ou les frais d'entretien des ouvrages de correction fluviale;
 - c. subissent un inconvénient direct ou indirect des travaux de correction fluviale, notamment par la création de zones inondables.
+
+<sup>3</sup> Le périmètre intéressé comprend exceptionnellement le territoire d'autres communes que celles prévues à l'alinéa 1, si celles-là retirent un avantage important des travaux de correction fluviale :
+
+- a. par la baisse du niveau de danger ou ;
+- b. par l'assainissement du sol conduisant à rendre ou maintenir un terrain constructible.
 
 ###### Art. 34 Commission de classification
 
@@ -480,7 +487,7 @@ décrète
 
 <sup>1</sup> La cote de participation de chaque bien s'établit en multipliant la valeur d'estimation par le coefficient et en répartissant la dépense proportionnellement à ces produits.
 
-###### Art. 40 Part de la commune[^52]
+###### Art. 40 Part de la commune[^53]
 
 <sup>1</sup> Toute commune intéressée à une entreprise régie par la présente loi doit prendre à sa charge, pour cause d'utilité publique, la moitié au moins de la participation financière aux travaux qui est établie conformément aux articles 35 et suivants et qui lui incombe après déduction des subventions. Cette participation est déterminée par la décision de l'autorité ayant constitué l'entreprise de correction fluviale.
 
@@ -511,19 +518,19 @@ décrète
 
 <sup>3</sup> Le département statue sur la recevabilité de la demande. Si celle-ci est admise, le Conseil d'Etat charge une commission de classification ad hoc de statuer sur le fond.
 
-<sup>4</sup> Les règles de la procédure sont fixées pour le surplus par le règlement d'application[^15] de la présente loi.
+<sup>4</sup> Les règles de la procédure sont fixées pour le surplus par le règlement d'application[^16] de la présente loi.
 
 ## Section V Dispositions diverses
 
-###### Art. 44 Hypothèque légale[^53]
+###### Art. 44 Hypothèque légale[^54]
 
-<sup>1</sup> Les contributions périmétriques dues pour les travaux prévus aux articles 17, 48 et 49 de la présente loi sont garanties par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^54] .
+<sup>1</sup> Les contributions périmétriques dues pour les travaux prévus aux articles 17, 48 et 49 de la présente loi sont garanties par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^55] .
 
 <sup>2</sup> Pour les contributions prévues à l'article 17 précité, la durée de l'hypothèque légale est de vingt ans.
 
 <sup>3</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition du département ou de la municipalité indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie du tableau de répartition certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
-<sup>4</sup> Les bordereaux de contribution ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^55] .
+<sup>4</sup> Les bordereaux de contribution ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^56] .
 
 ###### Art. 45 Avance des communes
 
@@ -531,9 +538,9 @@ décrète
 
 <sup>2</sup> S'il s'agit de travaux d'améliorations foncières en cours, la direction du syndicat intéressé en est avisée.
 
-###### Art. 46 Travaux demandés par les syndicats d'améliorations foncières[^56]
+###### Art. 46 Travaux demandés par les syndicats d'améliorations foncières[^57]
 
-<sup>1</sup> Si des travaux de correction fluviale, au sens de l'article premier de la présente loi, sont demandés par un syndicat d'améliorations foncières ou si de tels travaux doivent être exécutés en corrélation avec un remaniement parcellaire, la participation incombant au périmètre, déduction faite de la contribution communale, au sens de l'article 40, est supportée par le syndicat d'améliorations foncières. Elle est répartie entre les propriétaires par la commission de classification de ce syndicat, conformément aux critères de la loi sur les améliorations foncières[^57] .
+<sup>1</sup> Si des travaux de correction fluviale, au sens de l'article premier de la présente loi, sont demandés par un syndicat d'améliorations foncières ou si de tels travaux doivent être exécutés en corrélation avec un remaniement parcellaire, la participation incombant au périmètre, déduction faite de la contribution communale, au sens de l'article 40, est supportée par le syndicat d'améliorations foncières. Elle est répartie entre les propriétaires par la commission de classification de ce syndicat, conformément aux critères de la loi sur les améliorations foncières[^58] .
 
 ###### Art. 47 Travaux antérieurs
 
@@ -541,13 +548,13 @@ décrète
 
 <sup>2</sup> Le département décide si et dans quelle mesure il peut être fait droit à cette demande.
 
-## Section VI Correction et revitalisation par le département et les communes[^58]
+## Section VI Correction et revitalisation par le département et les communes[^59]
 
-###### Art. 47a Correction et revitalisation des cours d'eau corrigés[^59]
+###### Art. 47a Correction et revitalisation des cours d'eau corrigés[^60]
 
 <sup>1</sup> Les frais de correction et de revitalisation des cours d'eau corrigés réalisés par le département sont entièrement supportés par l'Etat, sauf situation exceptionnelle où les articles 30 et 31 sont applicables par analogie.
 
-###### Art. 47b Correction et revitalisation des cours d'eau non corrigés[^60]
+###### Art. 47b Correction et revitalisation des cours d'eau non corrigés[^61]
 
 <sup>1</sup> Sur requête des communes ou des groupements de communes intéressées, le service leur octroie une subvention, à titre d'indemnité, sous forme de prestations pécuniaires, afin de participer au financement de leurs tâches de correction et de revitalisation des cours d'eau non corrigés. Les articles 30 et 31 sont applicables par analogie, sous réserve de la durée maximale pour laquelle la subvention est octroyée qui est de 5 ans.
 
@@ -555,11 +562,11 @@ décrète
 
 # Chapitre III Entretien
 
-###### Art. 48 Cours d'eau corrigé[^61]
+###### Art. 48 Cours d'eau corrigé[^62]
 
 <sup>1</sup> Les frais d'entretien des cours d'eau corrigés sont entièrement supportés par l'Etat.
 
-###### Art. 49 Cours d'eau non corrigés[^62]
+###### Art. 49 Cours d'eau non corrigés[^63]
 
 <sup>1</sup> Sur requête des communes ou des groupements de communes intéressées, le service leur octroie une subvention, à titre d'indemnités, sous forme de prestations pécuniaires, afin de participer au financement de leurs tâches d'entretien des cours d'eau non corrigés. Les articles 30 et 31 sont applicables par analogie, sous réserve de la durée maximale pour laquelle la subvention est octroyée qui est de 5 ans.
 
@@ -571,19 +578,19 @@ décrète
 
 ###### Art. 50 …
 
-###### Art. 51 Contraventions[^63]
+###### Art. 51 Contraventions[^64]
 
 <sup>1</sup> Les contraventions à la présente loi sont réprimées par une amende jusqu'à CHF 20'000.-. En cas de récidive, le maximum de l'amende est porté à CHF 30'000.-.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur la répression des contraventions[^64] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur la répression des contraventions[^65] .
 
 <sup>3</sup> Les condamnations prononcées sont sans préjudice de l'obligation du contrevenant d'effectuer la réparation du dommage causé et, en cas d'inexécution, du droit de l'Etat de la faire exécuter aux frais du contrevenant.
 
-###### Art. 52 …[^65]
+###### Art. 52 …[^66]
 
-###### Art. 53 …[^66]
+###### Art. 53 …[^67]
 
-###### Art. 53a Dispositions transitoires de la loi du 09.09.2003[^67]
+###### Art. 53a Dispositions transitoires de la loi du 09.09.2003[^68]
 
 <sup>1</sup> La présente loi ne s'applique pas aux entreprises de correction fluviale constituées avant le 1er octobre 2003.
 
@@ -615,58 +622,58 @@ décrète
 [^12]: Historique: Modif. 11 du 18.11.2008 (Introduction Art. 2g; entrée en vigueur au 01.02.2009)
 [^13]: Historique: Modif. 11 du 18.11.2008 (Introduction Art. 2h; entrée en vigueur au 01.02.2009) / Modif. 13 du 28.08.2012 (Modification Al. 1,5; entrée en vigueur au 01.11.2012)
 [^14]: Historique: Modif. 11 du 18.11.2008 (Modification Al. t; entrée en vigueur au 01.02.2009; Introduction Al. 2-6; entrée en vigueur au 01.02.2009) / Modif. 13 du 28.08.2012 (Modification Al. 1,2; entrée en vigueur au 01.11.2012)
-[^15]: Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
-[^16]: Historique: Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
+[^15]: Voir l'organigramme de l'Etat de Vaud
+[^16]: Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
 [^17]: Historique: Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
-[^18]: Historique: Modif. 5 du 27.05.1975 (Abrogation Al. 2; entrée en vigueur au 10.06.1975)
-[^19]: Historique: Modif. 10 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^20]: Historique: Modif. 9 du 09.09.2003 (Introduction Al. 4; entrée en vigueur au 01.01.2004) / Modif. 11 du 18.11.2008 (Modification Al. t,1; entrée en vigueur au 01.02.2009; Introduction Al. 1bis, 1ter, 5; entrée en vigueur au 01.02.2009) / Modif. 13 du 28.08.2012 (Modification Al. 4; entrée en vigueur au 01.11.2012)
-[^21]: Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
-[^22]: Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
-[^23]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-[^24]: Historique: Modif. 7 du 13.12.1989 (Introduction Art. 12a; entrée en vigueur au 01.04.1990)
-[^25]: Historique: Modif. 7 du 13.12.1989 (Introduction Art. 12b; entrée en vigueur au 01.04.1990)
-[^26]: Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[^27]: Historique: Modif. 7 du 13.12.1989 (Introduction Art. 12c; entrée en vigueur au 01.04.1990)
-[^28]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 12d; entrée en vigueur au 01.11.2012)
-[^29]: Historique: Modif. 13 du 28.08.2012 (Modification ; entrée en vigueur au 01.11.2012)
-[^30]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1 a-c; entrée en vigueur au 01.01.2004; Introduction Al. 1 d; entrée en vigueur au 01.01.2004)
-[^31]: Historique: Modif. 8 du 21.06.1993 (Modification Art. 18; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Al. 1,2; entrée en vigueur au 01.01.2004; Abrogation Al. 3; entrée en vigueur au 01.01.2004)
-[^32]: Historique: Modif. 4 du 28.02.1968 (Modification Al. 1; entrée en vigueur au 01.01.1968) / Modif. 8 du 21.06.1993 (Modification Al. 1,3; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
-[^33]: Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents (BLV 170.11)
-[^34]: Historique: Modif. 13 du 28.08.2012 (Modification Al. 1,2; entrée en vigueur au 01.11.2012)
-[^35]: Loi du 10.12.1991 sur les routes (BLV 725.01)
-[^36]: Historique: Modif. 5 du 27.05.1975 (Modification Art. 23; entrée en vigueur au 10.06.1975)
-[^37]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^38]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004; Abrogation Al. 2; entrée en vigueur au 01.01.2004)
-[^39]: Historique: Modif. 9 du 09.09.2003 (Modification Art. 26; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
-[^40]: Historique: Modif. 1 du 26.05.1958 (Modification Art. 27; entrée en vigueur au 03.06.1958)
-[^41]: Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
-[^42]: Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)
-[^43]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004; Abrogation Al. 2; entrée en vigueur au 01.01.2004)
-[^44]: Historique: Modif. 8 du 21.06.1993 (Modification Al. 1; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004; Abrogation Al. 2,3; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Modification Al. t,1; entrée en vigueur au 01.11.2012; Introduction Al. 4-6; entrée en vigueur au 01.11.2012) / Modif. 14 du 11.12.2019 (Modification Al. 1; entrée en vigueur au 01.03.2020; Introduction Al. 1bis; entrée en vigueur au 01.03.2020; Introduction Art. 33, Al. 3; entrée en vigueur au 01.03.2020)
-[^45]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 30a; entrée en vigueur au 01.11.2012)
-[^46]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 30b; entrée en vigueur au 01.11.2012)
-[^47]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^48]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 30c; entrée en vigueur au 01.11.2012)
-[^49]: Historique: Modif. 8 du 21.06.1993 (Modification Al. 1; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Art. 31; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Modification Al. t,1,2; entrée en vigueur au 01.11.2012; Introduction Al. 4; entrée en vigueur au 01.11.2012) / Modif. 14 du 11.12.2019 (Introduction Art. 30, Al. 1bis; entrée en vigueur au 01.03.2020; Abrogation tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-4; entrée en vigueur au 01.03.2020; Introduction Art. 33, Al. 3; entrée en vigueur au 01.03.2020)
-[^50]: Historique: Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
-[^51]: Historique: Modif. 9 du 09.09.2003 (Modification Art. 33; entrée en vigueur au 01.01.2004) / Modif. 14 du 11.12.2019 (Introduction Art. 30, Al. 1bis; entrée en vigueur au 01.03.2020; Introduction Al. 3; entrée en vigueur au 01.03.2020)
-[^52]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
-[^53]: Historique: Modif. 3 du 27.02.1963 (Modification Art. 44; entrée en vigueur au 01.04.1963) / Modif. 12 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^54]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^55]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^56]: Historique: Modif. 2 du 29.11.1961 (Modification Art. 46; entrée en vigueur au 01.01.1962)
-[^57]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^58]: Historique: Modif. 13 du 28.08.2012 (Introduction ; entrée en vigueur au 01.11.2012)
-[^59]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 47a; entrée en vigueur au 01.11.2012)
-[^60]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 47b; entrée en vigueur au 01.11.2012)
-[^61]: Historique: Modif. 6 du 23.11.1982 (Modification Art. 48; entrée en vigueur au 01.01.1983)
-[^62]: Historique: Modif. 4 du 28.02.1968 (Modification Al. 1; entrée en vigueur au 01.01.1968) / Modif. 9 du 09.09.2003 (Modification Art. 49; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Al. 3; entrée en vigueur au 01.11.2012) / Modif. 15 du 17.12.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 1bis; entrée en vigueur au 01.01.2026)
-[^63]: Historique: Modif. 11 du 18.11.2008 (Modification Al. 1; entrée en vigueur au 01.02.2009)
-[^64]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^65]: Historique: Modif. 12 du 16.12.2009 (Abrogation Art. 52; entrée en vigueur au 01.01.2011)
-[^66]: Historique: Modif. 3 du 27.02.1963 (Abrogation Art. 53; entrée en vigueur au 01.04.1963)
-[^67]: Correspond aux articles 2 et 4 de la loi modifiante du 09.09.2003
-[^68]: Voir l'organigramme de l'Etat de Vaud
-[^69]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^18]: Historique: Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
+[^19]: Historique: Modif. 5 du 27.05.1975 (Abrogation Al. 2; entrée en vigueur au 10.06.1975)
+[^20]: Historique: Modif. 10 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^21]: Historique: Modif. 9 du 09.09.2003 (Introduction Al. 4; entrée en vigueur au 01.01.2004) / Modif. 11 du 18.11.2008 (Modification Al. t,1; entrée en vigueur au 01.02.2009; Introduction Al. 1bis, 1ter, 5; entrée en vigueur au 01.02.2009) / Modif. 13 du 28.08.2012 (Modification Al. 4; entrée en vigueur au 01.11.2012)
+[^22]: Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
+[^23]: Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+[^24]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
+[^25]: Historique: Modif. 7 du 13.12.1989 (Introduction Art. 12a; entrée en vigueur au 01.04.1990)
+[^26]: Historique: Modif. 7 du 13.12.1989 (Introduction Art. 12b; entrée en vigueur au 01.04.1990)
+[^27]: Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[^28]: Historique: Modif. 7 du 13.12.1989 (Introduction Art. 12c; entrée en vigueur au 01.04.1990)
+[^29]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 12d; entrée en vigueur au 01.11.2012)
+[^30]: Historique: Modif. 13 du 28.08.2012 (Modification ; entrée en vigueur au 01.11.2012)
+[^31]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1 a-c; entrée en vigueur au 01.01.2004; Introduction Al. 1 d; entrée en vigueur au 01.01.2004)
+[^32]: Historique: Modif. 8 du 21.06.1993 (Modification Art. 18; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Al. 1,2; entrée en vigueur au 01.01.2004; Abrogation Al. 3; entrée en vigueur au 01.01.2004)
+[^33]: Historique: Modif. 4 du 28.02.1968 (Modification Al. 1; entrée en vigueur au 01.01.1968) / Modif. 8 du 21.06.1993 (Modification Al. 1,3; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
+[^34]: Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents (BLV 170.11)
+[^35]: Historique: Modif. 13 du 28.08.2012 (Modification Al. 1,2; entrée en vigueur au 01.11.2012)
+[^36]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^37]: Historique: Modif. 5 du 27.05.1975 (Modification Art. 23; entrée en vigueur au 10.06.1975)
+[^38]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^39]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004; Abrogation Al. 2; entrée en vigueur au 01.01.2004)
+[^40]: Historique: Modif. 9 du 09.09.2003 (Modification Art. 26; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
+[^41]: Historique: Modif. 1 du 26.05.1958 (Modification Art. 27; entrée en vigueur au 03.06.1958)
+[^42]: Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
+[^43]: Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)
+[^44]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004; Abrogation Al. 2; entrée en vigueur au 01.01.2004)
+[^45]: Historique: Modif. 8 du 21.06.1993 (Modification Al. 1; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004; Abrogation Al. 2,3; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Modification Al. t,1; entrée en vigueur au 01.11.2012; Introduction Al. 4-6; entrée en vigueur au 01.11.2012) / Modif. 14 du 11.12.2019 (Modification Al. 1; entrée en vigueur au 01.03.2020; Introduction Al. 1bis; entrée en vigueur au 01.03.2020)
+[^46]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 30a; entrée en vigueur au 01.11.2012)
+[^47]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 30b; entrée en vigueur au 01.11.2012)
+[^48]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^49]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 30c; entrée en vigueur au 01.11.2012)
+[^50]: Historique: Modif. 8 du 21.06.1993 (Modification Al. 1; entrée en vigueur au 31.08.1993) / Modif. 9 du 09.09.2003 (Modification Art. 31; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Modification Al. t,1,2; entrée en vigueur au 01.11.2012; Introduction Al. 4; entrée en vigueur au 01.11.2012) / Modif. 14 du 11.12.2019 (Abrogation tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-4; entrée en vigueur au 01.03.2020)
+[^51]: Historique: Modif. 13 du 28.08.2012 (Introduction Al. 2; entrée en vigueur au 01.11.2012)
+[^52]: Historique: Modif. 9 du 09.09.2003 (Modification Art. 33; entrée en vigueur au 01.01.2004) / Modif. 14 du 11.12.2019 (Introduction Al. 3; entrée en vigueur au 01.03.2020)
+[^53]: Historique: Modif. 9 du 09.09.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
+[^54]: Historique: Modif. 3 du 27.02.1963 (Modification Art. 44; entrée en vigueur au 01.04.1963) / Modif. 12 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^55]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^56]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^57]: Historique: Modif. 2 du 29.11.1961 (Modification Art. 46; entrée en vigueur au 01.01.1962)
+[^58]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^59]: Historique: Modif. 13 du 28.08.2012 (Introduction ; entrée en vigueur au 01.11.2012)
+[^60]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 47a; entrée en vigueur au 01.11.2012)
+[^61]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 47b; entrée en vigueur au 01.11.2012)
+[^62]: Historique: Modif. 6 du 23.11.1982 (Modification Art. 48; entrée en vigueur au 01.01.1983)
+[^63]: Historique: Modif. 4 du 28.02.1968 (Modification Al. 1; entrée en vigueur au 01.01.1968) / Modif. 9 du 09.09.2003 (Modification Art. 49; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Al. 3; entrée en vigueur au 01.11.2012) / Modif. 15 du 17.12.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 1bis; entrée en vigueur au 01.01.2026)
+[^64]: Historique: Modif. 11 du 18.11.2008 (Modification Al. 1; entrée en vigueur au 01.02.2009)
+[^65]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^66]: Historique: Modif. 12 du 16.12.2009 (Abrogation Art. 52; entrée en vigueur au 01.01.2011)
+[^67]: Historique: Modif. 3 du 27.02.1963 (Abrogation Art. 53; entrée en vigueur au 01.04.1963)
+[^68]: Correspond aux articles 2 et 4 de la loi modifiante du 09.09.2003
+[^69]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
