@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200201-fr-pdf-a.pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er février 2020)
+du 4 avril 2007 (Etat le 1er mars 2020)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -800,10 +800,10 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093).
 Mise à jour par le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
 (RO 2016 4031) et du 28 oct. 2016 (RO 2016 4033), de l’O de la DGD du 11 nov. 2016
 (RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
-(RO 2017 6665), le ch. I des O de la DGD du 4 déc. 2018 (RO 2018 4947) et du
-19 nov. 2019 (RO 2019 3745), le ch. I de l’O du DFF du 9 août 2019 (RO 2019 2569) et
-le ch. I de l’O de la DGD du 23 janv. 2020, en vigueur depuis le 1er fév. 2020
-(RO 2020 261).
+(RO 2017 6665), le ch. I de l’O de la DGD du 4 déc. 2018 (RO 2018 4947), ), le ch. I de
+l’O du DFF du 9 août 2019 (RO 2019 2569), le ch. I de l’O du DFF du 19 nov. 2019
+(RO 2019 3745) et le ch. I de l’O de la DGD du 21 fév. 2020, en vigueur depuis le 1er
+mars 2020 (RO 2020 511).
 
 11
 
@@ -1332,13 +1332,13 @@ exempt
 
 1.50
 
-5.––
-
-5.––
+5.50
 
 5.50
 
-5.––
+5.50
+
+5.50
 
 20.—
 20.—
@@ -1535,19 +1535,6 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour dégraissage partiel
-pour l’alimentation
-humaine
-pour l’alimentation
-humaine, mais pas
-pour dégraissage partiel
-pour usages techniques
 
 —.35
 
@@ -1612,6 +1599,20 @@ Malt, torréfié, non concassé
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour dégraissage partiel
+pour l’alimentation
+humaine
+pour l’alimentation
+humaine, mais pas
+pour dégraissage partiel
+pour usages techniques
+
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
 pour la fabrication de
 denrées alimentaires avec
 résidus pour
@@ -1635,7 +1636,7 @@ Fr. par 100 kg
 brut
 
 10.—
-10.20
+11.40
 
 10.—
 10.—
