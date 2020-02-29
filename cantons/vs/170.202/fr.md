@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.202"
 title: "Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/100912/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/185696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19677"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ d'exécution de la loi sur l'information du
 public, la protection des données et
 l'archivage
 (RELIPDA)
-du 16.12.2010 (état 01.10.2015)
+du 16.12.2010 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -560,6 +560,31 @@ des archives des autres autorités.
 10
 
 170.202
+Art. 31a * Autorités communales et bourgeoisiales
+Sur la base des recommandations des Archives cantonales, les autorités
+communales et bourgeoisiales organisent de manière efficiente la gestion
+de leurs documents et de leurs archives.
+1
+
+Les autorités communales et bourgeoisiales peuvent confier la gestion et
+la conservation de leurs archives de plus de 50 ans aux Archives cantonales sous la forme d’un dépôt.
+2
+
+Le dépôt des archives communales et bourgeoisiales fait l’objet d’un
+contrat de reprise, qui est conclu pour une durée minimale de 30 ans, renouvelable.
+3
+
+Le dépôt des archives communales et bourgeoisiales est, pour les documents sur support physique, gratuit. Les Archives cantonales peuvent, par
+contre, faire payer des frais pour la gestion des données et des documents
+électroniques.
+4
+
+Les Archives cantonales assurent la responsabilité de la conservation et
+de la communication des archives communales et bourgeoisiales confiées
+en dépôt. Le traitement des fonds déposés reste à la charge des communes municipales et bourgeoisiales, auxquelles les Archives cantonales
+peuvent apporter conseil et soutien.
+5
+
 7 Dispositions finales
 Art. 32
 1
@@ -607,16 +632,19 @@ BO/Abl. 51/2010
 16.09.2015
 16.09.2015
 16.09.2015
+04.03.2020
 
 19.11.2010
 01.10.2015
 01.10.2015
 01.10.2015
+01.03.2020
 
 Art. 32 al. 1, b)
 Art. 17 al. 1
 Art. 17 al. 1, a)
 Art. 17 al. 1, b)
+Art. 31a
 
 première
 version
@@ -624,6 +652,7 @@ abrogé
 modifié
 abrogé
 abrogé
+introduit
 
 12
 
@@ -631,6 +660,7 @@ BO/Abl. 46/2010
 BO/Abl. 39/2015
 BO/Abl. 39/2015
 BO/Abl. 39/2015
+RO/AGS 2020-036
 
 170.202
 
@@ -650,16 +680,19 @@ vigueur
 Art. 17 al. 1
 Art. 17 al. 1, a)
 Art. 17 al. 1, b)
+Art. 31a
 Art. 32 al. 1, b)
 
 16.09.2015
 16.09.2015
 16.09.2015
+04.03.2020
 10.11.2010
 
 01.10.2015
 01.10.2015
 01.10.2015
+01.03.2020
 19.11.2010
 
 Modification
@@ -671,12 +704,14 @@ version
 modifié
 abrogé
 abrogé
+introduit
 abrogé
 
 BO/Abl. 51/2010
 BO/Abl. 39/2015
 BO/Abl. 39/2015
 BO/Abl. 39/2015
+RO/AGS 2020-036
 BO/Abl. 46/2010
 
 13

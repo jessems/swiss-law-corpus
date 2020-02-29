@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.202"
 title: "Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/100912/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/185696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19677"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die
 Information der Öffentlichkeit, den
 Datenschutz und die Archivierung
 (ARGIDA)
-vom 16.12.2010 (Stand 01.10.2015)
+vom 16.12.2010 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -549,6 +549,31 @@ der Kantonsbehörden, insbesondere in Form einer Wegleitung für die Dokumentenv
 Es verfasst Empfehlungen für die Verwaltung der Dokumente und Archivalien der übrigen Behörden.
 4
 
+Art. 31a * Einwohner- und Burgerbehörden
+Auf der Grundlage der Empfehlungen des Staatsarchivs organisieren die
+Einwohner- und Burgerbehörden eine effiziente Dokumentenverwaltung
+und Archivierung.
+1
+
+Die Einwohner- und Burgerbehörden können die Verwaltung und Aufbewahrung ihrer mehr als 50 Jahre alten Archive dem Staatsarchiv in Form eines Depositums übertragen.
+2
+
+Das Depositum der Gemeindearchive ist Gegenstand eines Depositumvertrages, der über eine Dauer von mindestens 30 Jahre abgeschlossen
+wird und verlängert werden kann.
+3
+
+Das Depositum der Gemeindearchive ist für Dokumente auf einem physischen Medium kostenlos. Das Staatsarchiv kann jedoch Gebühren für die
+Verwaltung elektronischer Daten und Dokumente erheben.
+4
+
+Das Staatsarchiv ist für die Aufbewahrung und Vermittlung der ihm anvertrauten Gemeindearchive zuständig. Die Erschliessung der Archive obliegt
+weiterhin den Einwohner- und Burgergemeinden, denen das Staatsarchiv
+Wallis beratend und unterstützend zur Seite steht.
+5
+
+11
+
+170.202
 7 Schlussbestimmungen
 Art. 32
 1
@@ -568,7 +593,7 @@ Inkrafttreten
 Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um gleichzeitig mit dem Gesetz in Kraft zu treten.
 1
 
-11
+12
 
 170.202
 
@@ -579,8 +604,7 @@ Beschluss
 16.09.2015
 16.09.2015
 16.09.2015
-
-12
+04.03.2020
 
 Inkrafttreten
 01.01.2011
@@ -588,6 +612,7 @@ Inkrafttreten
 01.10.2015
 01.10.2015
 01.10.2015
+01.03.2020
 
 Element
 Erlass
@@ -595,6 +620,7 @@ Art. 32 Abs. 1, b)
 Art. 17 Abs. 1
 Art. 17 Abs. 1, a)
 Art. 17 Abs. 1, b)
+Art. 31a
 
 Änderung
 Erstfassung
@@ -602,6 +628,7 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 
 Quelle Publikation
 BO/Abl. 51/2010
@@ -609,6 +636,9 @@ BO/Abl. 46/2010
 BO/Abl. 39/2015
 BO/Abl. 39/2015
 BO/Abl. 39/2015
+RO/AGS 2020-036
+
+13
 
 170.202
 
@@ -618,13 +648,17 @@ Erlass
 Art. 17 Abs. 1
 Art. 17 Abs. 1, a)
 Art. 17 Abs. 1, b)
+Art. 31a
 Art. 32 Abs. 1, b)
+
+14
 
 Beschluss
 16.12.2010
 16.09.2015
 16.09.2015
 16.09.2015
+04.03.2020
 10.11.2010
 
 Inkrafttreten
@@ -632,6 +666,7 @@ Inkrafttreten
 01.10.2015
 01.10.2015
 01.10.2015
+01.03.2020
 19.11.2010
 
 Änderung
@@ -639,6 +674,7 @@ Erstfassung
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 aufgehoben
 
 Quelle Publikation
@@ -646,6 +682,5 @@ BO/Abl. 51/2010
 BO/Abl. 39/2015
 BO/Abl. 39/2015
 BO/Abl. 39/2015
+RO/AGS 2020-036
 BO/Abl. 46/2010
-
-13
