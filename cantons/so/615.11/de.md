@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2019-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4860/show_as_json"
+version: "2020-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.10.2019)
+Vom 08.03.2016 (Stand 01.03.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -766,7 +766,7 @@ beschliesst:
 - b) Befreiung eines Notars von der Schweigepflicht
 - c) Löschung der Ermächtigung zur Ausübung des Notariats
 - d) Entgegennahme der Notariatsakten zur Aufbewahrung
-- e) Eintragung eines Notars im Schweizerischen Register der Urkundspersonen, pro Kalenderjahr (auch angebrochenes)
+- e)\* Eintragung und Löschung eines Notars im Schweizerischen Register der Urkundspersonen
 
 ###### § 95 Begnadigung
 
@@ -1463,21 +1463,23 @@ beschliesst:
 
 ## 3.5. Friedensrichter
 
-###### § 152 Gebühren
+###### § 152\* …
+
+###### § 152<sup>bis</sup>\* Gebühren
 
 <sup>1</sup> Die Friedensrichter erheben folgende Gebühren:
 
-- a) Partei- oder Zeugenvorladung
-- b) Verhandlungen
-  -  bei einer Verhandlungsdauer bis eine halbe Stunde
-  -  bei einer längeren Verhandlungsdauer
-- c) Protokollierung eines Urteils oder eines Vergleichs
-- d) Erlass eines Strafbefehls oder einer Einstellungsverfügung
-- e) Durchführung einer Steigerung von anderen Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von Waren, pro Stunde
-- f) Anzeige an den Verkäufer oder an eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^64]
-- g) Bescheinigungen, Abschriften und Auszüge, pro Seite
+- a) Pauschalgebühren als Schlichtungsbehörde in Zivilsachen:
+  -  Bei Erledigung der Streitsache durch Klageanerkennung, Vergleich oder Klagerückzug oder bei Ausstellung einer Klagebewilligung
+  -  Für einen Urteilsvorschlag oder Entscheid
+- b) Gebühren in Strafsachen: Für den Erlass eines Strafbefehls oder einer Einstellungsverfügung
+- c) Gebühren für andere Tätigkeiten:
+  -  Durchführung einer Steigerung von anderen Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von Waren, pro Stunde
+  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^64]
 
-<sup>2</sup> Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen für die Zustellung (Gebühr des Weibels und Porti) verlangen.
+<sup>2</sup> Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
+
+<sup>3</sup> Die Gebühren fliessen in die Gemeindekasse.
 
 ###### § 153 Kostenvorschuss
 
@@ -1642,6 +1644,9 @@ GS 2016, 8
 | 07.05.2019 | 01.10.2019 | § 52 Abs. 1, g) | aufgehoben | GS 2019, 15 |
 | 07.05.2019 | 01.10.2019 | § 62 Abs. 1, a) | geändert | GS 2019, 15 |
 | 07.05.2019 | 01.10.2019 | § 72 Abs. 1 | geändert | GS 2019, 15 |
+| 05.11.2019 | 01.03.2020 | § 94 Abs. 1, e) | geändert | GS 2019, 46 |
+| 05.11.2019 | 01.03.2020 | § 152 | aufgehoben | GS 2019, 46 |
+| 05.11.2019 | 01.03.2020 | § 152<sup>bis</sup> | eingefügt | GS 2019, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1693,6 +1698,7 @@ GS 2016, 8
 | § 62 Abs. 1, a) | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 72 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 86<sup>bis</sup> | 19.12.2018 | 01.09.2019 | eingefügt | GS 2018, 35 |
+| § 94 Abs. 1, e) | 05.11.2019 | 01.03.2020 | geändert | GS 2019, 46 |
 | Titel 2.2.16.<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 99<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 99<sup>ter</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
@@ -1719,6 +1725,8 @@ GS 2016, 8
 | Titel 3.1<sup>bis</sup>. | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
 | § 143<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
 | Titel 3.4. | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 37 |
+| § 152 | 05.11.2019 | 01.03.2020 | aufgehoben | GS 2019, 46 |
+| § 152<sup>bis</sup> | 05.11.2019 | 01.03.2020 | eingefügt | GS 2019, 46 |
 | § 159 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 37 |
 
 [^1]: BGS 111.1.
