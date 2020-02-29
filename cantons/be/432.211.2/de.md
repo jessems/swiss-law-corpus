@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/131470/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.08.2019)
+vom 28.05.2008 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -156,8 +156,9 @@ Massnahmen oder besonderen Betreuungsanforderungen können bis zum eineinhalbfac
 Bei der Berechnung des lastenausgleichsberechtigten Betrags werden höchstens die Normlohnkosten für acht Stunden pro Tag und 195 Tage pro Jahr abgegolten. *
 4
 
-Die Erziehungsdirektion kann die Normlohnkosten für die Betreuung jeweils
-auf Schuljahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
+Die Bildungs- und Kulturdirektion kann die Normlohnkosten für die Betreuung
+jeweils auf Schuljahresbeginn im Umfang der vom Regierungsrat für das
+Kantonspersonal beschlossenen Anhebung der Gehälter anpassen. *
 Art. 9
 Anmelde- und Abrechnungsverfahren
 1
@@ -179,8 +180,9 @@ von der Gemeinde erwirtschafteten Elterngebühren für die Betreuung von den
 Normlohnkosten abgezogen. *
 4
 
-Die zuständige Stelle der Erziehungsdirektion zahlt den Gemeinden den lastenausgleichsberechtigten Betrag in zwei Raten pro Schuljahr aus, wobei die
-Auszahlung der ersten Rate höchstens 80% des eingereichten Budgets beträgt.
+Die zuständige Stelle der Bildungs- und Kulturdirektion zahlt den Gemeinden
+den lastenausgleichsberechtigten Betrag in zwei Raten pro Schuljahr aus, wobei die Auszahlung der ersten Rate höchstens 80% des eingereichten Budgets
+beträgt. *
 
 8 Gebühren
 Art. 10
@@ -303,8 +305,8 @@ Die Gebühr für eine Betreuungsstunde wird linear zwischen dem Minimalund dem M
 Einbezug allfälliger Abzüge festgelegt.
 5
 
-Die Erziehungsdirektion kann die Gebühren jeweils auf Schuljahresbeginn im
-gleichen Umfang wie die Normlohnkosten gemäss Artikel 8 Absatz 4 anpassen.
+Die Bildungs- und Kulturdirektion kann die Gebühren jeweils auf Schuljahresbeginn im gleichen Umfang wie die Normlohnkosten gemäss Artikel 8 Absatz 4
+anpassen. *
 Art. 16
 Berechnungsformel
 1
@@ -624,6 +626,10 @@ Beschluss
 13.02.2019
 13.02.2019
 13.02.2019
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 432.211.2
 Inkrafttreten
@@ -661,6 +667,10 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Art. 15 Abs. 3
@@ -697,6 +707,10 @@ Art. 14 Abs. 1, d
 Art. 15 Abs. 3
 Titel T1
 Art. T1-1
+Art. 8 Abs. 4
+Art. 9 Abs. 1
+Art. 9 Abs. 4
+Art. 15 Abs. 5
 
 Änderung
 geändert
@@ -733,6 +747,10 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-015
@@ -769,6 +787,10 @@ BAG-Fundstelle
 19-009
 19-009
 19-009
+20-015
+20-015
+20-015
+20-015
 
 432.211.2
 
@@ -793,8 +815,11 @@ Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 3
+Art. 9 Abs. 4
 Art. 11 Abs. 3
 Art. 12
 Art. 12 Abs. 3
@@ -813,9 +838,6 @@ Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
-Art. 14 Abs. 1, c
-Art. 14 Abs. 1, c
-Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 
@@ -837,8 +859,11 @@ Beschluss
 08.02.2019
 18.01.2012
 18.01.2012
+29.01.2020
 18.01.2012
+29.01.2020
 18.01.2012
+29.01.2020
 18.01.2012
 18.01.2012
 13.02.2019
@@ -859,9 +884,6 @@ Beschluss
 13.02.2019
 18.01.2012
 20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
 
 Inkrafttreten
 01.08.2008
@@ -881,8 +903,11 @@ Inkrafttreten
 01.08.2019
 01.08.2012
 01.08.2012
+01.03.2020
 01.08.2012
+01.03.2020
 01.08.2012
+01.03.2020
 01.08.2012
 01.08.2012
 01.04.2019
@@ -903,9 +928,6 @@ Inkrafttreten
 01.04.2019
 01.08.2012
 01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
 
 Änderung
 Erstfassung
@@ -926,7 +948,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -947,9 +972,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 08-64
@@ -969,8 +991,11 @@ BAG-Fundstelle
 19-008
 12-20
 12-20
+20-015
 12-20
+20-015
 12-20
+20-015
 12-20
 12-20
 19-009
@@ -991,12 +1016,12 @@ BAG-Fundstelle
 19-009
 12-20
 14-30
-16-015
-17-016
-18-022
 
 11
 Element
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, d
@@ -1027,6 +1052,7 @@ Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
+Art. 15 Abs. 5
 Art. 18 Abs. 1
 Titel T1
 Art. T1-1
@@ -1034,6 +1060,9 @@ Anhang 1
 
 432.211.2
 Beschluss
+29.01.2016
+06.02.2017
+30.01.2018
 13.02.2019
 18.01.2012
 20.02.2014
@@ -1064,12 +1093,16 @@ Beschluss
 06.02.2017
 30.01.2018
 13.02.2019
+29.01.2020
 18.01.2012
 13.02.2019
 13.02.2019
 18.01.2012
 
 Inkrafttreten
+01.08.2016
+01.08.2017
+01.08.2018
 01.04.2019
 01.08.2012
 01.08.2014
@@ -1100,6 +1133,7 @@ Inkrafttreten
 01.08.2017
 01.08.2018
 01.04.2019
+01.03.2020
 01.08.2012
 01.04.2019
 01.04.2019
@@ -1107,7 +1141,11 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1142,6 +1180,9 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+16-015
+17-016
+18-022
 19-009
 12-20
 14-30
@@ -1172,6 +1213,7 @@ BAG-Fundstelle
 17-016
 18-022
 19-009
+20-015
 12-20
 19-009
 19-009
