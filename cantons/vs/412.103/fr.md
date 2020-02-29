@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.103"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/100122/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/184221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19552"
 format: "pdf"
 ---
@@ -14,20 +14,20 @@ format: "pdf"
 Ordonnance
 sur l'orientation scolaire, professionnelle et de
 carrière
-du 19.12.2012 (état 01.09.2012)
+du 19.12.2012 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 alinéa 2 de la Constitution cantonale;
 vu les articles 49 à 51 de la loi fédérale sur la formation professionnelle du
-13 décembre 2002;
+13 décembre 2002 (LFPr);
 vu l’article 55 de l’ordonnance fédérale sur la formation professionnelle du
-19 novembre 2003;
-vu les articles 14, 17 et 21 de la loi d’application de la loi fédérale sur la formation professionnelle du 13 juin 2008;
-vu les articles 52, 53 et 55 de la loi sur le cycle d’orientation du 10 septembre 2009;
+19 novembre 2003 (OFPr);
+vu les articles 14, 17 et 21 de la loi d’application de la loi fédérale sur la formation professionnelle du 13 juin 2008 (LALFPr);
+vu les articles 52, 53 et 55 de la loi sur le cycle d’orientation du 10 septembre 2009 (LCO);
 vu l’article 5 alinéa 3 lettre a chiffre 7 de l’ordonnance sur la direction des
 écoles de la scolarité obligatoire, y compris l’école enfantine du 20 juin
 2012;
-sur la proposition du Département de l’éducation, de la culture et du sport,
+sur la proposition du Département en charge de la formation, *
 ordonne:
 
 1 Dispositions générales
@@ -167,8 +167,8 @@ parents et, en cas de besoin, avec le conseiller en orientation.
 3
 
 412.103
-Le Département en charge de l’éducation (ci-après: Département) édicte
-des directives relatives aux mesures d’orientation au CO.
+Le Département en charge de la formation (ci-après: Département) édicte
+des directives relatives aux mesures d’orientation au CO. *
 5
 
 2.2 Ecole
@@ -415,8 +415,7 @@ Prestations de base
 
 Les offices organisent prioritairement leurs activités concernant leurs
 prestations de base pour répondre aux besoins des élèves fréquentant les
-écoles publiques et privées du secondaire du premier degré et les écoles
-pré-professionnelles.
+écoles publiques du secondaire du premier degré et les écoles pré-professionnelles. *
 1
 
 2
@@ -439,9 +438,9 @@ Art. 15
 
 Prestations élargies
 
-Les prestations élargies des offices s’adressent aux partenaires de la collaboration inter institutionnelle et des institutions liées, aux entreprises, aux
-écoles privées et à tout autre particulier ou organisation ne figurant pas
-dans les catégories mentionnées à l’article précédent.
+Les prestations élargies des offices concernant des groupes spécifiques
+d’usagers s’adressent aux partenaires de la collaboration inter institutionnelle et des institutions liées, aux entreprises, aux écoles privées et à toute
+organisation ne figurant pas dans les catégories mentionnées à l’article précédent. *
 1
 
 Les offices tiennent compte des demandes de ces publics cibles dans l’organisation de leurs prestations élargies afin de répondre aux demandes.
@@ -541,7 +540,7 @@ qu'elles nécessitent de la part de l'orientation un travail supplémentaire con
 compétences détaillés, production de documents écrits tels que rapports ou expertises).
 
 L'offre élargie peut inclure des offres d'intérêt public subventionnées, ainsi
-que des offres destinées aux entreprises ou aux individus, non subventionnées et tenant compte des possibilités du marché.
+que des offres destinées à des groupes spécifiques d’usagers, non subventionnées et tenant compte des possibilités du marché. *
 2
 
 Art. 20
@@ -557,27 +556,27 @@ Le contrat, respectivement la convention, est ratifié par le Conseil d’Etat
 conformément aux dispositions relatives aux compétences financières.
 2
 
-Les partenaires de la collaboration inter institutionnelle cantonale (AI,
-ORP, CMS, CNA et Fondation Addiction Valais) font partie des organismes
-prioritairement concernés.
+Les partenaires de la collaboration inter institutionnelle cantonale font partie des organismes prioritairement concernés. *
 3
 
-10
-
-412.103
 Les autres organismes ou institutions d’utilité publique désirant bénéficier
 des prestations élargies d’intérêt public subventionnées adressent une demande au Département. Les prestations élargies d’intérêt public
 concernent notamment:
 4
 
 a)
+
+10
+
+les cours et consultations pour demandeurs d'emploi ou chômeurs
+suivis par les ORP;
+
+412.103
 b)
 c)
 d)
 e)
 
-les cours et consultations pour demandeurs d'emploi ou chômeurs
-suivis par les ORP;
 l'encadrement dans la recherche d'emploi;
 les évaluations de compétences;
 les cours pour enseignants ou formateurs en entreprise;
@@ -585,10 +584,10 @@ les prestations d'orientation pour écoles ou institutions privées subventionn�
 
 Art. 21
 
-Offres payantes destinées à des groupes d'usagers
+Offres payantes destinées à des groupes spécifiques d'usagers *
 
-Les prestations élargies payantes destinées à des groupes d’usagers font
-l’objet d’un contrat de prestations avec une entreprise ou une organisation.
+Les prestations élargies payantes destinées à des groupes spécifiques d’usagers font l’objet d’un contrat de prestations avec une entreprise
+ou une organisation. *
 1
 
 2
@@ -611,32 +610,10 @@ prestations d'orientation pour des écoles privées non subventionnées.
 Les entreprises formant des apprentis peuvent bénéficier de tarifs préférentiels selon les disponibilités budgétaires des offices.
 3
 
-Art. 22
+Art. 22 *
 
-Offres payantes destinées aux individus
+…
 
-Les prestations élargies payantes destinées à l’ensemble du public sont
-définies dans l’offre des offices.
-1
-
-2
-
-Elles concernent notamment:
-
-a)
-b)
-
-les consultations d'orientation fournies dans les CIO pour des personnes n'appartenant pas aux catégories citées à l'article 30 alinéa 3;
-les bilans d'orientation ou de compétences détaillés avec passation
-de tests et rapports écrits.
-
-La tarification progressive basée sur les revenus est fixée par arrêté du
-Conseil d’Etat.
-3
-
-11
-
-412.103
 Art. 23
 
 Personnel pour les prestations élargies payantes
@@ -645,6 +622,9 @@ Les ressources en personnel nécessaires pour les prestations élargies
 payantes sont définies en fonction des mandats attribués à chaque CIO.
 1
 
+11
+
+412.103
 4 Organisation, personnel, coordination et financement de
 l'orientation
 4.1 Organisation et attributions
@@ -669,6 +649,8 @@ b)
 
 2
 
+Attributions des offices
+
 les permanences pour les écoles publiques du secondaire du premier
 et du deuxième degrés;
 les Centres d'Information et d'Orientation (ci-après: les CIO), situés
@@ -683,10 +665,6 @@ c)
 d)
 e)
 
-12
-
-Attributions des offices
-
 à l'accomplissement des missions légales en matière d'orientation;
 à la répartition des ressources et la gestion du personnel;
 à l'établissement du budget et la gestion financière, dans les limites
@@ -695,7 +673,6 @@ aux synergies nécessaires entre les permanences dans les écoles et
 les CIO;
 à la coordination intra- et intercantonale.
 
-412.103
 4.2 Personnel de l'orientation et permanences décentralisées
 Art. 26
 
@@ -705,6 +682,9 @@ Le personnel des offices, comprenant notamment les conseillers en orientation sc
 du Valais.
 1
 
+12
+
+412.103
 Les conseillers doivent justifier d’une formation et d’une expérience professionnelle définies dans les loi et ordonnance fédérales sur la formation
 professionnelle ou reconnues équivalentes par le Conseil d’Etat.
 2
@@ -750,9 +730,6 @@ deuxième degré général et professionnel;
 le nombre et la localisation géographique des établissements scolaires;
 le contexte socio-économique régional.
 
-13
-
-412.103
 Art. 28
 
 Equipement des permanences décentralisées
@@ -770,6 +747,9 @@ le téléphone, une liaison internet à haut débit.
 L’entretien du mobilier et les frais de communication téléphoniques et d’internet sont à charge de l’école, respectivement des communes pour le secondaire du premier degré.
 2
 
+13
+
+412.103
 Le matériel technique (tests, documentation), le matériel de bureau
 consommable (papier, toner, classeurs) ainsi que l’équipement informatique
 sont à charge des offices.
@@ -802,9 +782,6 @@ la transition entre l’école obligatoire et les filières de formation du seco
 monde du travail.
 3
 
-14
-
-412.103
 4.4 Financement
 Art. 30
 
@@ -812,37 +789,24 @@ Financement
 
 Les offices d’orientation offrent aux personnes domiciliées dans le canton
 du Valais des prestations de base gratuites dans les domaines définis aux
-articles 12 et 13 de la présente ordonnance. Ils peuvent également proposer des prestations élargies payantes.
+articles 12 et 13 de la présente ordonnance. Ils peuvent également proposer des prestations élargies payantes à des groupes spécifiques d’usagers. *
 1
 
-Les prestations d’information sur les métiers, sur les filières scolaires et
-les possibilités de formation continue pour les bénéficiaires cités à l’article
-14 sont gratuites. Il en va de même pour les prestations liées au conseil
-personnalisé d’orientation pour tous les étudiants fréquentant une école publique ou privée des degrés secondaire.
 2
 
-Les prestations liées au conseil personnalisé d’orientation pour les adultes
-et les jeunes ne fréquentant pas une école publique sont financées dans le
-cadre de la collaboration inter institutionnelle pour l’insertion professionnelle, sur les budgets des Départements concernés, à condition que la personne appartienne à l’une, au moins, des catégories suivantes:
+…*
+
 3
 
-a)
-b)
-c)
+…*
 
-personne n'ayant pas obtenu de diplôme du secondaire du deuxième
-degré;
-jeune adulte jusqu'à 25 ans se trouvant dans une phase de transition
-entre une première formation et la vie active;
-adulte souhaitant réintégrer le monde du travail après une période
-consacrée à l'éducation de ses enfants.
-
-Pour les adultes et jeunes adultes ne fréquentant pas une école publique
-et ne faisant pas partie de l’une au moins des catégories citées à l’alinéa 3
-ci-dessus, les prestations liées au conseil personnalisé d’orientation font
-partie de l’offre élargie payante.
 4
 
+…*
+
+14
+
+412.103
 Les autres prestations faisant partie des offres élargies payantes sont définies aux articles 19 à 22.
 5
 
@@ -855,9 +819,6 @@ prennent en charge les frais relatifs aux locaux et à l’équipement des CIO
 situés sur leur territoire.
 1
 
-15
-
-412.103
 5 Dispositions finales
 Art. 32
 
@@ -870,17 +831,12 @@ Le règlement sur l’orientation scolaire et professionnelle du 20 février
 La présente ordonnance est publiée au Bulletin officiel pour entrer en vigueur à la rentrée scolaire 2012-2013.
 2
 
-16
+15
 
 412.103
 
 Tableau des modifications par date de décision
 Décision
-19.12.2012
-
-Entrée en
-vigueur
-01.09.2012
 
 Elément
 
@@ -888,14 +844,89 @@ Modification
 
 Source publication
 
-Acte législatif
+19.12.2012
 
-première
-version
+Entrée en
+vigueur
+01.09.2012
+
+Acte législatif
 
 BO/Abl. 2/2013
 
-17
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+Préambule
+Art. 6 al. 5
+Art. 14 al. 1
+Art. 15 al. 1
+Art. 19 al. 2
+Art. 20 al. 3
+Art. 21
+Art. 21 al. 1
+Art. 22
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 30 al. 4
+
+première
+version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+
+16
+
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
 
 412.103
 
@@ -908,11 +939,51 @@ Acte législatif
 
 19.12.2012
 
-18
-
 Entrée en
 vigueur
 01.09.2012
+
+Préambule
+Art. 6 al. 5
+Art. 14 al. 1
+Art. 15 al. 1
+Art. 19 al. 2
+Art. 20 al. 3
+Art. 21
+Art. 21 al. 1
+Art. 22
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 30 al. 4
+
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Modification
 
@@ -920,5 +991,33 @@ Source publication
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
 
 BO/Abl. 2/2013
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+
+17

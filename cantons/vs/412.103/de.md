@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.103"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/100122/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/184221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19552"
 format: "pdf"
 ---
@@ -14,17 +14,17 @@ format: "pdf"
 Verordnung
 über die Berufs-, Studien- und
 Laufbahnberatung
-vom 19.12.2012 (Stand 01.09.2012)
+vom 19.12.2012 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
-eingesehen die Artikel 49 bis 51 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002;
-eingesehen den Artikel 55 der Verordnung des Bundes über die Berufsbildung vom 19. November 2003;
-eingesehen die Artikel 14, 17 und 21 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008;
-eingesehen die Artikel 52, 53 und 55 des Gesetzes über die Orientierungsschule vom 10. September 2009;
+eingesehen die Artikel 49 bis 51 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG);
+eingesehen den Artikel 55 der Verordnung des Bundes über die Berufsbildung vom 19. November 2003 (BBV);
+eingesehen die Artikel 14, 17 und 21 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
+eingesehen die Artikel 52, 53 und 55 des Gesetzes über die Orientierungsschule vom 10. September 2009 (GOS);
 eingesehen den Artikel 5 Absatz 3 Buchstabe a Ziffer 7 der Verordnung
 über die Direktionen der obligatorischen Schulen einschliesslich des Kindergartens vom 20. Juni 2012;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -162,9 +162,8 @@ den Eltern und falls nötig mit der Beratungsperson in der Mitte des zweiten
 OS-Jahres eine Bilanz ihrer Berufswahl.
 4
 
-Das Departement, welches für Erziehung zuständig ist, (nachfolgend: das
-Departement) erlässt Weisungen zu den Massnahmen betreffend der
-Berufswahl in der OS.
+Das für die Bildung zuständige Departement (nachfolgend: das Departement) erlässt Weisungen zu den Massnahmen betreffend der Berufswahl in
+der OS. *
 5
 
 2.2 Schule
@@ -404,10 +403,9 @@ Art. 14
 
 Grundangebot
 
-Die Ämter organisieren ihre Tätigkeiten im Bereich des Grundangebotes
-in erster Linie, um den Bedürfnissen der Jugendlichen zu entsprechen, die
-die öffentlichen und privaten Schulen der Sekundarstufe I und die Schulen
-für Berufsvorbereitung besuchen.
+Die Ämter organisieren ihre Tätigkeiten im Bereich des Grundangebots in
+erster Linie, um den Bedürfnissen der Jugendlichen zu entsprechen, die die
+öffentlichen Schulen der Sekundarstufe I und die Schulen zur Berufsvorbereitung besuchen. *
 1
 
 2
@@ -432,9 +430,8 @@ Art. 15
 
 Erweiterte Dienstleistungen
 
-Die erweiterten Dienstleistungen der Ämter richten sich an die Partner der
-interinstitutionellen Zusammenarbeit und der damit verbundenen Institutionen, an die Unternehmen, an die Privatschulen und an jede Einzelperson
-oder Organisation, die nicht zu den Kategorien nach Artikel 14 gehören.
+Die erweiterten Dienstleistungen der Ämter für spezifische Benutzergruppen richten sich an die Partner der interinstitutionellen Zusammenarbeit
+und der damit verbundenen Institutionen, an die Unternehmen, an die Privatschulen und an jede Organisation, die nicht zu den Kategorien nach Artikel 14 gehören. *
 1
 
 Die Ämter berücksichtigen die Anfragen dieses Zielpublikums in der Organisation der erweiterten Dienstleistungen, um der Nachfrage entsprechen
@@ -507,8 +504,9 @@ Art. 18
 
 Aufteilung der Mittel für das Grundangebot in den BIZ
 
-L’office répartit les ressources en conseillers attribuées à chaque CIO sur
-la base d’un modèle qui prend en compte la population desservie et ses besoins d’orientation ainsi que le contexte socio-économique régional.
+Das Amt teilt die Personal-Ressourcen, die jedem BIZ zugeteilt werden,
+aufgrund eines Modells auf, welches die bediente Bevölkerung und deren
+Beratungsbedürfnisse sowie das regionale sozioökonomische Umfeld berücksichtigt.
 1
 
 Das notwendige administrative Personal und Begleitpersonal wird je nach
@@ -537,8 +535,8 @@ sie von der Beratungsperson eine zusätzliche Mehrarbeit erfordern
 schriftliche Dokumente wie Berichte und Gutachten).
 
 412.103
-Das erweiterte Angebot kann sowohl subventionierte Angebote im öffentlichen Interesse als auch nicht subventionierte Angebote für Unternehmen
-und Einzelpersonen, unter Berücksichtigung der Möglichkeiten des Marktes, einschliessen.
+Das erweiterte Angebot kann sowohl subventionierte Angebote im öffentlichen Interesse als auch nicht subventionierte Angebote für spezifische Benutzergruppen, unter Berücksichtigung der Möglichkeiten des Marktes,
+einschliessen. *
 2
 
 Art. 20
@@ -551,9 +549,8 @@ Die erweiterten Dienstleistungen im öffentlichen Interesse bilden Gegenstand ei
 Der Auftrag oder die Vereinbarung wird vom Staatsrat gemäss den Bestimmungen über die finanziellen Kompetenzen genehmigt.
 2
 
-Die Partner der kantonalen interinstitutionellen Zusammenarbeit (IV, RAV,
-SMZ, SUVA und Stiftung Sucht Wallis) gehören zu den in erster Linie
-betroffenen Organen.
+Die Partner der kantonalen interinstitutionellen Zusammenarbeit gehören
+zu den in erster Linie betroffenen Organen. *
 3
 
 Die übrigen gemeinnützigen Organe und Einrichtungen, die in den Genuss von subventionierten erweiterten Dienstleistungen im öffentlichen Interesse kommen möchten, richten ein Gesuch an das Departement. Die erweiterten Dienstleitungen im öffentlichen Interesse umfassen namentlich:
@@ -574,11 +571,9 @@ Beratungsdienstleistungen für subventionierte private Schulen und Institutionen
 
 Art. 21
 
-Kostenpflichtige Angebote für Benutzergruppen
+Kostenpflichtige Angebote für spezifische Benutzergruppen *
 
-Die kostenpflichtigen erweiterten Dienstleistungen für Benutzergruppen
-bilden Gegenstand eines Leistungsauftrags mit einem Unternehmen oder
-einer Organisation.
+Die kostenpflichtigen erweiterten Dienstleistungen für spezifische Benutzergruppen bilden Gegenstand eines Leistungsauftrags mit einem Unternehmen oder einer Organisation. *
 1
 
 2
@@ -593,6 +588,7 @@ c)
 detaillierte Kompetenzbilanzen;
 Kurse zu Themen im Zusammenhang mit der beruflichen Eingliederung oder dem Verbleib am Arbeitsplatz (zum Beispiel Laufbahnfragen, Motivation, Stressbewältigung, Konfliktbewältigung);
 Beratungsaufträge für Institutionen und Unternehmen;
+
 11
 
 412.103
@@ -604,28 +600,9 @@ und Institutionen.
 Betriebe, die Lernende ausbilden, können je nach den budgetären Möglichkeiten der Ämter in den Genuss von Vorzugstarifen kommen.
 3
 
-Art. 22
+Art. 22 *
 
-Kostenpflichtige Angebote für Einzelpersonen
-
-Die kostenpflichtigen erweiterten Dienstleistungen für die gesamte Öffentlichkeit werden im Angebot der Ämter festgehalten.
-1
-
-2
-
-Sie umfassen namentlich:
-
-a)
-b)
-
-die Beratungsgespräche in den BIZ für Personen, die nicht zu den
-Kategorien nach Artikel 30 Absatz 3 gehören;
-die detaillierten Kompetenzbilanzen oder Laufbahnberatungen mit
-Tests und schriftlichen Berichten.
-
-Eine progressive Tarifikation, welche sich nach dem Einkommen richtet,
-wird in einem Beschluss des Staatsrats festgehalten.
-3
+…
 
 Art. 23
 
@@ -650,9 +627,6 @@ Kantons, eines in Brig für das Oberwallis und das andere in Sitten für das
 französischsprachige Wallis.
 2
 
-12
-
-412.103
 Art. 25
 1
 
@@ -662,8 +636,6 @@ a)
 b)
 2
 
-Zuständigkeiten der Ämter
-
 die Beratungsstellen für die öffentlichen Schulen der Sekundarstufen I
 und II;
 die BIZ in den sozioökonomischen Regionen Monthey, Martigny, Sitten, Siders und Brig, die der gesamte Bevölkerung offenstehen.
@@ -672,12 +644,19 @@ Jedes Amt sorgt namentlich für:
 
 a)
 b)
+
+12
+
+Zuständigkeiten der Ämter
+
+die Erfüllung der gesetzlichen Aufgaben der Berufsberatung;
+die Aufteilung der Mittel und das Personalmanagement;
+
+412.103
 c)
 d)
 e)
 
-die Erfüllung der gesetzlichen Aufgaben der Berufsberatung;
-die Aufteilung der Mittel und das Personalmanagement;
 das Erstellen des Budgets und die Finanzverwaltung innerhalb der
 Kompetenzen, die vom Staatsrat gewährt werden;
 die nötigen Synergien zwischen den Beratungsdiensten in den Schulen und den BIZ;
@@ -714,9 +693,6 @@ indem sie in Arbeitsgruppen und Koordinationssitzungen mit der Direktion des Amt
 der die Jugendlichen in den bedienten Schulen anwesend sind, Praktika oder Betriebsbesuche machen;
 indem sie Weiterbildungskurse, die mit diesen Zielen organisiert werden, besuchen.
 
-13
-
-412.103
 Art. 27
 
 Aufteilung der Mittel für die dezentralen Beratungsstellen
@@ -732,11 +708,15 @@ es folgende Punkte:
 
 a)
 b)
-c)
-d)
 
 die Anzahl der in jeder OS eingeschriebenen Jugendlichen;
 die Anzahl Jugendlicher, die die öffentlichen Schule der allgemeinbildenden und der berufsbildenden Sekundarstufe II besuchen;
+13
+
+412.103
+c)
+d)
+
 die Zahl und die geografische Situierung der Schulen;
 das sozioökonomische Umfeld in der Region.
 
@@ -776,9 +756,6 @@ Koordination
 Die Ämter des Oberwallis und des französischsprachigen Wallis koordinieren ihre Tätigkeiten und sorgen auch für die interkantonale Koordination.
 1
 
-14
-
-412.103
 Die Ämter arbeiten mit den übrigen Dienststellen des Staates, die von ihren Tätigkeiten betroffen sind, der öffentlichen Hand und den Partnern zusammen, die von der Berufs- und Laufbahnwahl betroffen sind.
 2
 
@@ -788,46 +765,35 @@ zu bieten, damit sie den Übergang zwischen obligatorischer Schule und der
 allgemeinbildenden und berufsbildenden Sekunderstufe II sowie den Übergang in die Arbeitswelt schaffen.
 3
 
+14
+
+412.103
 4.4 Finanzierung
 Art. 30
 
 Finanzierung
 
 Die Ämter bieten Personen, die im Kanton Wallis wohnhaft sind, in den
-Bereichen nach den Artikeln 12 und 13 dieser Verordnung ein kostenloses
-Grundangebot an. Sie können auch kostenpflichtige erweiterte Dienstleistungen anbieten.
+Bereichen nach Artikeln 12 und 13 dieser Verordnung ein kostenloses
+Grundangebot an. Sie können auch kostenpflichtige erweiterte Dienstleistungen für spezifische Benutzergruppen anbieten. *
 1
 
-Die Informationsdienstleistungen über Berufe, Ausbildungsgänge und Weiterbildungsmöglichkeiten sind für die Begünstigten nach Artikel 14 kostenlos. Dasselbe gilt für Dienstleistungen im Zusammenhang mit persönlicher
-Beratung für alle Jugendlichen, die eine öffentliche oder private Schule der
-Sekundarstufe besuchen.
 2
 
-Die Dienstleistungen im Zusammenhang mit persönlicher Beratung für Erwachsene und Jugendliche, die keine öffentliche Schule besuchen, werden
-im Rahmen der interinstitutionellen Zusammenarbeit für die berufliche Eingliederung über die Budgets der betreffenden Departemente finanziert, sofern die Person mindestens zu einer der folgenden Kategorien gehört:
+…*
+
 3
 
-a)
-b)
-c)
+…*
 
-Personen, die kein Diplom der Sekundarstufe II erreichten;
-junge Erwachsene bis 25 Jahre, die sich in einer Übergangsphase
-zwischen Erstausbildung und Erwerbsleben befinden;
-Erwachsene, die wieder in die Arbeitswelt zurückkehren möchten,
-nachdem sie eine gewisse Zeit der Erziehung ihrer Kinder gewidmet
-haben.
-
-Für Erwachsene und junge Erwachsene, die keine öffentliche Schule besuchen und die nicht mindestens zu einer Kategorie nach Absatz 3 gehören, bilden die Dienstleistungen der persönlichen Beratung Teil des kostenpflichtigen erweiterten Angebots.
 4
+
+…*
 
 Die übrigen Dienstleistungen, die zu den kostenpflichtigen erweiterten
 Angeboten gehören, werden in den Artikeln 19 bis 22 umschrieben.
 5
 
-15
-
-412.103
 Art. 31
 
 Finanzielle Beteiligung an den BIZ
@@ -850,44 +816,174 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und tritt auf den Beginn
 des Schuljahres 2012-2013 in Kraft.
 2
 
-16
+15
 
 412.103
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.12.2012
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+
+16
 
 Inkrafttreten
 01.09.2012
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Erlass
+Ingress
+Art. 6 Abs. 5
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 3
+Art. 21
+Art. 21 Abs. 1
+Art. 22
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 4
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 2/2013
-
-17
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
 
 412.103
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-18
+Ingress
+Art. 6 Abs. 5
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 3
+Art. 21
+Art. 21 Abs. 1
+Art. 22
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 4
 
 Beschluss
 19.12.2012
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
 
 Inkrafttreten
 01.09.2012
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 2/2013
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+RO/AGS 2020-033
+
+17
