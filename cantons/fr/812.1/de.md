@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/20026/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/220413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Gewässergesetz (GewG)
-vom 18.12.2009 (Fassung in Kraft getreten am 01.01.2013)
+vom 18.12.2009 (Fassung in Kraft getreten am 01.03.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der
@@ -20,7 +20,8 @@ Gewässer (GSchG) und die Gewässerschutzverordnung vom 28. Oktober
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über den Wasserbau
 (WBG) und die Verordnung vom 2. November 1994 über den Wasserbau
 (WBV);
-gestützt auf die Artikel 71 Abs. 1, 73 Abs. 1 und 2, 75 und 77 der Verfassung des Kantons Freiburg vom 16. Mai 2004;
+gestützt auf die Artikel 71 Abs. 1, 73 Abs. 1 und 2, 75 und 77 der Verfassung
+des Kantons Freiburg vom 16. Mai 2004;
 nach Einsicht in die Botschaft des Staatsrats vom 7. Juli 2009;
 auf Antrag dieser Behörde,
 
@@ -43,23 +44,22 @@ Art. 2
 Gewässerbewirtschaftung
 1
 Als Gewässerbewirtschaftung gelten alle Massnahmen, die den Schutz der
-ober- und unterirdischen Gewässer, den Schutz der Wasservorkommen sowie die Nutzung der Gewässer und den Wasserbau an Fliessgewässern und
-Seen betreffen.
+ober- und unterirdischen Gewässer, den Schutz der Wasservorkommen sowie
+die Nutzung der Gewässer und den Wasserbau an Fliessgewässern und Seen
+betreffen.
 2
 Die Gewässerbewirtschaftung muss gesamtheitlich, wirtschaftlich und effizient sein sowie den Schutz der Gewässer langfristig sicherstellen.
-
 1
 
 812.1
 
 Gewässergesetz
+
+Die Gewässer werden im Rahmen von Einzugsgebieten bewirtschaftet. Die
+Perimeter der Einzugsgebiete werden vom Staatsrat im Einvernehmen mit
+den zuständigen Behörden festgelegt, namentlich mit denjenigen der Nachbarkantone, wenn das Einzugsgebiet über die Kantonsgrenze hinaus reicht.
 3
 
-Die Gewässer werden im Rahmen von Einzugsgebieten bewirtschaftet.
-Die Perimeter der Einzugsgebiete werden vom Staatsrat im Einvernehmen
-mit den zuständigen Behörden festgelegt, namentlich mit denjenigen der
-Nachbarkantone, wenn das Einzugsgebiet über die Kantonsgrenze hinaus
-reicht.
 Art. 3
 Kantonale Planung
 1
@@ -69,36 +69,37 @@ und die Sachpläne der Gewässerbewirtschaftung; diese umfassen:
 a) die Ableitung und Reinigung des Abwassers;
 b) den Schutz der oberirdischen Gewässer;
 c) den Schutz der unterirdischen Gewässer und den Schutz der Wasservorkommen;
-d) die Entnahmen aus öffentlichen Gewässern und die übrigen Nutzungen des Wassers;
+d) die Entnahmen aus öffentlichen Gewässern und die übrigen Nutzungen
+des Wassers;
 e) den Wasserbau und den Unterhalt der Fliessgewässer und Seen.
 2
 In den Grundlagen und in den Sachplänen werden festgelegt:
-a) die allgemeinen Ziele und Grundsätze der Gewässerbewirtschaftung
-für den gesamten Kanton und für jedes einzelne Einzugsgebiet;
+a) die allgemeinen Ziele und Grundsätze der Gewässerbewirtschaftung für
+den gesamten Kanton und für jedes einzelne Einzugsgebiet;
 b) die Handlungsprioritäten;
 c) die regional und lokal einzusetzenden Mittel.
 3
-Der verbindliche Inhalt der Grundlagen und Sachpläne, insbesondere derjenige nach Absatz 2, wird in den kantonalen Richtplan integriert. Dabei
-wird das für diesen Richtplan vorgesehene Verfahren angewandt.
+Der verbindliche Inhalt der Grundlagen und Sachpläne, insbesondere derjenige nach Absatz 2, wird in den kantonalen Richtplan integriert. Dabei wird
+das für diesen Richtplan vorgesehene Verfahren angewandt.
 4
-Die Planung wird überprüft, wenn sich die Situation merklich verändert
-hat, mindestens aber alle 10 Jahre.
+Die Planung wird überprüft, wenn sich die Situation merklich verändert hat,
+mindestens aber alle 10 Jahre.
 Art. 4
 Richtplan des Einzugsgebiets
 1
 Der Richtplan des Einzugsgebiets konkretisiert auf der Ebene des Einzugsgebiets die allgemeinen Ziele und Grundsätze des kantonalen Richtplans. Er
 definiert und koordiniert die erforderlichen Massnahmen.
 2
-Der Richtplan legt die Fristen für den Vollzug, die erforderlichen finanzi ellen Mittel und die für den Vollzug verantwortlichen Stellen fest.
+Der Richtplan legt die Fristen für den Vollzug, die erforderlichen finanziellen Mittel und die für den Vollzug verantwortlichen Stellen fest.
 3
 Der Richtplan wird von den Gemeinden erstellt, die sich im Perimeter des
 betroffenen Einzugsgebiets befinden. Kommen die Gemeinden dieser Aufgabe nicht nach, so wird der Richtplan von der in Artikel 7 bezeichneten Direktion zu Lasten der betroffenen Gemeinden erstellt.
+
 2
 
 812.1
 
 Gewässergesetz
-4
 
 Das Genehmigungsverfahren für den regionalen Richtplan im Bereich der
 Raumplanung gilt sinngemäss für den Richtplan der Einzugsgebiete.
@@ -108,6 +109,8 @@ hat, mindestens aber alle 10 Jahre.
 6
 Er beinhaltet auch den regionalen Entwässerungsplan (REP) nach Artikel 4
 GSchV.
+4
+
 Art. 5
 Aufsicht
 1
@@ -126,12 +129,13 @@ Der Staatsrat hat folgende Aufgaben:
 a) Er hat die Oberaufsicht über die Gewässer und die Wasserbaupolizei.
 b) Er erlässt das Ausführungsreglement.
 c) Er verteilt die Aufgaben auf die staatlichen Vollzugsorgane.
-d) Er ergreift alle zur Gewährleistung der interkantonalen Zusammenarbeit notwendigen Massnahmen.
+d) Er ergreift alle zur Gewährleistung der interkantonalen Zusammenarbeit
+notwendigen Massnahmen.
 e) Er ernennt die Gewässerbewirtschaftungskommission und legt deren
 Organisation fest.
 f)
-Er übt die übrigen Befugnisse aus, die ihm durch dieses Gesetz und
-das Ausführungsreglement übertragen werden.
+Er übt die übrigen Befugnisse aus, die ihm durch dieses Gesetz und das
+Ausführungsreglement übertragen werden.
 Art. 7
 Zuständige Direktion
 1
@@ -144,38 +148,38 @@ Beratende Gewässerbewirtschaftungskommission
 Für die Gewässerbewirtschaftung wird eine Kommission eingesetzt.
 1)
 
-Heute: Raumplanungs-, Umwelt- und Baudirektion.
+Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 
 3
 
 812.1
 
 Gewässergesetz
-2
 
-Sie untersucht die allgemeinen Probleme der Gewässerbewirtschaftung
-und die damit zusammenhängenden Koordinationsmassnahmen; sie nimmt
-Stellung zu den ihr unterbreiteten Geschäften und arbeitet Vorschläge aus.
+Sie untersucht die allgemeinen Probleme der Gewässerbewirtschaftung und
+die damit zusammenhängenden Koordinationsmassnahmen; sie nimmt Stellung zu den ihr unterbreiteten Geschäften und arbeitet Vorschläge aus.
 3
 Sie setzt sich aus Vertreterinnen und Vertretern des Staats, des Freiburger
 Gemeindeverbands, der Abwasserverbände und der von der Gewässerbewirtschaftung betroffenen Kreise zusammen.
+2
+
 Art. 9
 Gemeinden
 1
 Die Gemeinden haben folgende Aufgaben:
-a) Sie führen die Aufgaben aus, die ihnen vom Gesetz, vom Ausführungsreglement und vom Richtplan des Einzugsgebiets übertragen
-werden.
+a) Sie führen die Aufgaben aus, die ihnen vom Gesetz, vom Ausführungsreglement und vom Richtplan des Einzugsgebiets übertragen werden.
 b) Sie arbeiten im Bereich der Gewässerbewirtschaftung zusammen.
 c) Sie üben die Aufsicht über die Fliessgewässer auf ihrem Gebiet aus.
 d) Sie sorgen für einen angemessenen Schutz der Wasservorkommen.
 e) Sie geben sich die für die Gewässerbewirtschaftung notwendigen Reglemente.
 f)
 Sie unterstützen die kantonalen Behörden auf deren Verlangen.
-g) Sie überwachen den Vollzug des Gesetzes auf ihrem Gebiet und zei gen jeden Verstoss der für das Strafverfahren zuständigen Behörde an.
+g) Sie überwachen den Vollzug des Gesetzes auf ihrem Gebiet und zeigen
+jeden Verstoss der für das Strafverfahren zuständigen Behörde an.
 2
 Die Gemeinden eines Einzugsgebiets schliessen sich für die Erfüllung der
-ihnen übertragenen Aufgaben entsprechend der in der Gesetzgebung über
-die Gemeinden vorgesehenen interkommunalen Zusammenarbeit zusammen.
+ihnen übertragenen Aufgaben entsprechend der in der Gesetzgebung über die
+Gemeinden vorgesehenen interkommunalen Zusammenarbeit zusammen.
 3
 Die Gemeinden konsultieren die zuständige Dienststelle, bevor sie Studien
 oder Arbeiten in Angriff nehmen; sie können diese jederzeit um Rat fragen.
@@ -194,16 +198,15 @@ werden; die erste Priorität kommt der Trinkwasserversorgung zu.
 b) Die gemeinschaftliche Nutzung bereits genutzter Wasservorkommen
 wird begünstigt.
 c) Es muss ein möglichst natürlicher Wasserhaushalt erhalten bleiben.
+d) Im Gewässer ist ein ausgeglichener Geschiebehaushalt sicherzustellen.
 4
 
 812.1
 
 Gewässergesetz
 
-d)
 e)
 
-Im Gewässer ist ein ausgeglichener Geschiebehaushalt sicherzustellen.
 Die öffentlichen Wasservorkommen müssen langfristig bewahrt werden.
 
 Art. 11
@@ -213,16 +216,16 @@ Der Staat erstellt einen Sachplan der Wasserentnahmen aus öffentlichen
 Gewässern (Art. 3 Abs. 1 Bst. d) mit folgendem Mindestinhalt:
 a) Inventar der öffentlichen Wasservorkommen und der Wasserversorgungsanlagen (Art. 58 Abs. 2 GSchG und Art. 13 Abs. 1 des Gesetzes
 vom 4. Februar 1972 über die öffentlichen Sachen);
-b) Vorschriften über die möglichen Entnahmen, im Besonderen über deren Bewirtschaftung, Verwendungszweck und gemeinschaftliche Nutzung.
+b) Vorschriften über die möglichen Entnahmen, im Besonderen über deren
+Bewirtschaftung, Verwendungszweck und gemeinschaftliche Nutzung.
 Art. 12
 Genereller Entwässerungsplan (GEP)
 1
-Jede Gemeinde erstellt für ihr Gebiet – in Übereinstimmung mit dem
-Richtplan des Einzugsgebiets – einen Generellen Entwässerungsplan (Art. 5
+Jede Gemeinde erstellt für ihr Gebiet – in Übereinstimmung mit dem Richtplan des Einzugsgebiets – einen Generellen Entwässerungsplan (Art. 5
 GSchV). Sie sorgt dafür, dass dieser auf den Ortsplan abgestimmt ist.
 2
-Der GEP legt insbesondere fest, welche Abwasseranlagen mit welcher
-Priorität verwirklicht werden müssen. Die Gemeinde überträgt diese Vorgaben in ihr Erschliessungsprogramm.
+Der GEP legt insbesondere fest, welche Abwasseranlagen mit welcher Priorität verwirklicht werden müssen. Die Gemeinde überträgt diese Vorgaben in
+ihr Erschliessungsprogramm.
 3
 Das Genehmigungsverfahren für die Gemeinderichtpläne gilt sinngemäss
 für den GEP. Bevor der Plan in die Vernehmlassung gegeben wird, unterbreitet die Gemeinde ihn der zuständigen Dienststelle zur Vorprüfung.
@@ -233,8 +236,8 @@ Art. 13
 Wassergefährdende Stoffe
 1
 Der Staat stellt sicher, dass die Anlagen für die Lagerung, den Umschlag
-und die Beförderung von wassergefährdenden Stoffen sowie die übrigen
-erdverlegten Tanks nach den Regeln der Kunst gebaut, kontrolliert, unterhalten und betrieben werden.
+und die Beförderung von wassergefährdenden Stoffen sowie die übrigen erdverlegten Tanks nach den Regeln der Kunst gebaut, kontrolliert, unterhalten
+und betrieben werden.
 2
 Im Ausführungsreglement werden die Vollzugsmodalitäten festgelegt.
 Art. 14
@@ -243,19 +246,19 @@ Sanierung von Anlagen und Einrichtungen (Art. 15 GSchG)
 Die Anlagen und Einrichtungen, deren Abwasser nicht den Vorgaben der
 Bundesgesetzgebung über den Schutz der Gewässer entspricht (Art. 16
 GSchG), müssen saniert werden.
-
+2
+Der Staat kann die Sanierung von Anlagen und Einrichtungen anordnen,
+wenn das Abwasser den Vorfluter zu verschmutzen droht oder wenn es die
+Sammelkläranlage stark belastet.
 5
 
 812.1
 
 Gewässergesetz
-2
-
-Der Staat kann die Sanierung von Anlagen und Einrichtungen anordnen,
-wenn das Abwasser den Vorfluter zu verschmutzen droht oder wenn es die
-Sammelkläranlage stark belastet.
 3
+
 Das Verfahren wird im Ausführungsreglement festgelegt.
+
 Art. 15
 Gewässerschutzbereiche – Abgrenzung
 1
@@ -266,24 +269,22 @@ Art. 16
 Gewässerschutzbereiche – Massnahmen der Landwirtschaft und
 Abgeltung
 1
-Die Gewässerschutzmassnahmen, die die Landwirtschaft treffen muss,
-werden im Ausführungsreglement festgelegt und sind Gegenstand von Vereinbarungen (Art. 62a GSchG). Kommt keine Vereinbarung zustande, so
-kann der Staat die Massnahmen zu den gleichen Bedingungen mit Verfügung durchsetzen.
+Die Gewässerschutzmassnahmen, die die Landwirtschaft treffen muss, werden im Ausführungsreglement festgelegt und sind Gegenstand von Vereinbarungen (Art. 62a GSchG). Kommt keine Vereinbarung zustande, so kann der
+Staat die Massnahmen zu den gleichen Bedingungen mit Verfügung durchsetzen.
 2
 Die Höhe der Abgeltung für die Massnahmen der Landwirtschaft richtet
 sich nach dem Bundesrecht (Art. 62a GSchG).
 3
 Die Differenz zwischen den anrechenbaren Kosten und der Abgeltung des
 Bundes wird je zur Hälfte vom Staat und von der Inhaberschaft der
-Grundwasserfassung getragen. Der Staat schuldet seinen Anteil nur, wenn
-die Abgeltung des Bundes garantiert ist.
+Grundwasserfassung getragen. Der Staat schuldet seinen Anteil nur, wenn die
+Abgeltung des Bundes garantiert ist.
 Art. 17
 Grundwasserschutzzonen – Abgrenzung und Einschränkungen
 1
 Die Inhaberinnen und Inhaber von Grundwasserfassungen oder -anreicherungsanlagen von öffentlichem Interesse erstellen den Grundwasserschutzzonenplan und das dazugehörige Reglement (Art. 20 GSchG).
 2
-In den Grundwasserschutzzonen sind insbesondere Erdsonden, die dem
-Boden Wärme entziehen, verboten.
+In den Grundwasserschutzzonen sind insbesondere Erdsonden, die dem Boden Wärme entziehen, verboten.
 3
 In einer Grundwasserschutzzone dürfen keine neuen Arbeitszonen ausgeschieden werden.
 Art. 18
@@ -293,28 +294,26 @@ Das Genehmigungsverfahren für die Zonennutzungspläne und deren Reglemente gilt
 2
 Nach Abschluss des Verfahrens werden die Schutzzonen zur Information in
 den Zonennutzungsplan übertragen.
-
+Art. 19
+Grundwasserschutzzonen – Kontrolle
+1
+Die Inhaberinnen und Inhaber von Grundwasserfassungen oder -anreicherungsanlagen stellen sicher, dass der Plan und das Reglement der
+Grundwasserschutzzonen beachtet werden.
 6
 
 812.1
 
 Gewässergesetz
 
-Art. 19
-Grundwasserschutzzonen – Kontrolle
-1
-Die Inhaberinnen und Inhaber von Grundwasserfassungen oder -anreicherungsanlagen stellen sicher, dass der Plan und das Reglement der
-Grundwasserschutzzonen beachtet werden.
 Art. 20
 Grundwasserschutzareale
 1
 Der Staat erstellt die Pläne der Grundwasserschutzareale (Art. 21 Abs. 1
 GSchG).
 2
-Das Genehmigungsverfahren für die kantonalen Nutzungspläne nach Artikel 22 RPBG gilt sinngemäss für die Grundwasserschutzareale. Nach Abschluss des Verfahrens werden die Areale zur Information in den Zonennut zungsplan übertragen.
+Das Genehmigungsverfahren für die kantonalen Nutzungspläne nach Artikel 22 RPBG gilt sinngemäss für die Grundwasserschutzareale. Nach Abschluss des Verfahrens werden die Areale zur Information in den Zonennutzungsplan übertragen.
 3
-Die vom Staat getragenen Kosten für die Erstellung des Plans und die all fälligen Entschädigungen von Eigentumsbeschränkungen werden auf die
-späteren Inhaberinnen und Inhaber der Grundwasserfassungen oder -anreicherungsanlagen überwälzt (Art. 21 Abs. 2 GSchG).
+Die vom Staat getragenen Kosten für die Erstellung des Plans und die allfälligen Entschädigungen von Eigentumsbeschränkungen werden auf die späteren Inhaberinnen und Inhaber der Grundwasserfassungen oder -anreicherungsanlagen überwälzt (Art. 21 Abs. 2 GSchG).
 4
 In einem Grundwasserschutzareal dürfen keine neuen Arbeitszonen ausgeschieden werden.
 Art. 21
@@ -330,19 +329,11 @@ Planung und Arbeiten
 Art. 22
 Grundsätze
 1
-Der Wasserbau an Fliessgewässern und Seen hat den Hochwasserschutz
-und die Revitalisierung zum Ziel.
+Der Wasserbau an Fliessgewässern und Seen hat den Hochwasserschutz und
+die Revitalisierung zum Ziel.
 2
-Dieses Ziel wird in erster Linie über Unterhalts- und raumplanerische
-Massnahmen verfolgt; bauliche Massnahmen werden nach den Artikeln 37
-GSchG sowie 3 und 4 WBG und nur wenn nötig durchgeführt.
-
-7
-
-812.1
-
-Gewässergesetz
-
+Dieses Ziel wird in erster Linie über Unterhalts- und raumplanerische Massnahmen verfolgt; bauliche Massnahmen werden nach den Artikeln 37 GSchG
+sowie 3 und 4 WBG und nur wenn nötig durchgeführt.
 Art. 23
 Revitalisierung
 1
@@ -351,12 +342,24 @@ a) Bei natürlichen oder naturnahen Gewässerverläufen wird auf Eingriffe
 verzichtet.
 b) Fliessgewässerabschnitte mit natürlichem oder naturnahem Verlauf
 werden geschützt.
-c) Wo immer es technisch möglich und wirtschaftlich tragbar ist, werden
+
+7
+
+812.1
+
+Gewässergesetz
+
+c)
+
+d)
+
+Wo immer es technisch möglich und wirtschaftlich tragbar ist, werden
 die Voraussetzungen für einen natürlichen Verlauf der Fliessgewässer
 und für naturnahe Biotope wiederhergestellt, indem namentlich eingedolte Wasserläufe offen gelegt werden.
-d) Wo immer es technisch möglich und wirtschaftlich tragbar ist, werden
-die Ufer so umgestaltet, dass sie ihre natürlichen Funktionen wieder
-erfüllen können; dabei wird der minimale Raumbedarf der Fliessgewässer berücksichtigt.
+Wo immer es technisch möglich und wirtschaftlich tragbar ist, werden
+die Ufer so umgestaltet, dass sie ihre natürlichen Funktionen wieder erfüllen können; dabei wird der minimale Raumbedarf der Fliessgewässer
+berücksichtigt.
+
 Art. 24
 Fliessgewässer, Seen und ihre Ufer
 1
@@ -367,42 +370,39 @@ Minimaler Raumbedarf von Fliessgewässern
 Der minimale Raumbedarf von Fliessgewässern dient dem Schutz vor
 Hochwasser und der Gewährleistung der natürlichen Funktionen des Gewässers. Er wird vom Staat festgelegt.
 2
-Ist der minimale Raumbedarf eines Fliessgewässers nicht festgelegt, so
-wird er von der zuständigen Dienststelle fallweise für die ihr unterbreiteten
+Ist der minimale Raumbedarf eines Fliessgewässers nicht festgelegt, so wird
+er von der zuständigen Dienststelle fallweise für die ihr unterbreiteten
 Projekte bestimmt. Wird er nicht festgelegt, so beträgt er 20 Meter ab dem
 mittleren Hochwasserstand.
 3
 Bauten müssen einen Mindestabstand von 4 Metern zur Grenzlinie des minimalen Raumbedarfs einhalten.
 4
-Der minimale Raumbedarf wird über den Zonennutzungsplan als Schutzzone definiert. Andernfalls ist er Gegenstand einer besonderen Schutzmassnahme. Es gilt das Genehmigungsverfahren für die Zonennutzungspläne
-und deren Reglemente.
+Der minimale Raumbedarf wird über den Zonennutzungsplan als Schutzzone definiert. Andernfalls ist er Gegenstand einer besonderen Schutzmassnahme. Es gilt das Genehmigungsverfahren für die Zonennutzungspläne und deren Reglemente.
 5
-Innerhalb des minimalen Raumbedarfs sind weder Materiallagerungen
-noch Änderungen des natürlichen Geländes zulässig.
+Innerhalb des minimalen Raumbedarfs sind weder Materiallagerungen noch
+Änderungen des natürlichen Geländes zulässig.
 6
 Wanderwege und Zufahrten für die Landwirtschaft sind innerhalb des minimalen Raumbedarfs zulässig.
+7
+Zwischen der Grenzlinie des minimalen Raumbedarfs und dem Bauabstand
+sind leichte Umgebungsarbeiten erlaubt, sofern der Durchgang nicht behindert wird.
+Art. 26
+Frühwarndienst
+1
+Die Gemeinden, die einer Gefahr ausgesetzt sind, organisieren einen Frühwarndienst, um den Schutz der Personen und wichtiger Sachwerte vor den
+Gefahren des Wassers sicherzustellen (Art. 24 WBV).
 
 8
 
 812.1
 
 Gewässergesetz
-7
 
-Zwischen der Grenzlinie des minimalen Raumbedarfs und dem Bauabstand sind leichte Umgebungsarbeiten erlaubt, sofern der Durchgang nicht
-behindert wird.
-Art. 26
-Frühwarndienst
-1
-Die Gemeinden, die einer Gefahr ausgesetzt sind, organisieren einen Frühwarndienst, um den Schutz der Personen und wichtiger Sachwerte vor den
-Gefahren des Wassers sicherzustellen (Art. 24 WBV).
 Art. 27
 Arbeiten – Ausführung
 1
-Die Ausbau-, Instandsetzungs- und Unterhaltsarbeiten, die im Richtplan
-des Einzugsgebiets vorgesehen sind, werden von den Gemeinden dieses
-Einzugsgebiets ausgeführt. Sind solche Arbeiten in einem Bodenverbesserungsperimeter vorgesehen, können sie einem Gemeindeverband oder einer
-Bodenverbesserungskörperschaft übertragen werden.
+Die Ausbau-, Instandsetzungs- und Unterhaltsarbeiten, die im Richtplan des
+Einzugsgebiets vorgesehen sind, werden von den Gemeinden dieses Einzugsgebiets ausgeführt. Sind solche Arbeiten in einem Bodenverbesserungsperimeter vorgesehen, können sie einem Gemeindeverband oder einer Bodenverbesserungskörperschaft übertragen werden.
 2
 Schwemmholz auf natürlichen Seen, das die Schifffahrt gefährden könnte,
 wird vom Staat entfernt.
@@ -415,7 +415,8 @@ Bauten oder Anlagen ausgeführt.
 Art. 28
 Arbeiten – Aufsicht
 1
-Arbeiten, für die der Bund oder der Staat Subventionen zahlt, werden unter der Oberaufsicht der zuständigen Dienststelle ausgeführt.
+Arbeiten, für die der Bund oder der Staat Subventionen zahlt, werden unter
+der Oberaufsicht der zuständigen Dienststelle ausgeführt.
 Art. 29
 Arbeiten – Verfahren
 1
@@ -423,10 +424,21 @@ Wasserbauarbeiten sind dem Baubewilligungsverfahren unterstellt.
 Art. 30
 Arbeiten – Dringliche Massnahmen
 1
-Bei einer unmittelbaren Gefahr trifft die Gemeinde die dringlichen Massnahmen, die angesichts der Umstände nötig sind. Sie benachrichtigt sofort
-die zuständige Dienststelle und gegebenenfalls den betreffenden Gemeindeverband.
+Bei einer unmittelbaren Gefahr trifft die Gemeinde die dringlichen Massnahmen, die angesichts der Umstände nötig sind. Sie benachrichtigt sofort die
+zuständige Dienststelle und gegebenenfalls den betreffenden Gemeindeverband.
 2
 Die Kosten für die dringlichen Massnahmen werden von der Gemeinde getragen, können aber von ihr ganz oder teilweise auf die betroffenen Eigentümer überwälzt werden.
+Art. 31
+Arbeiten – Nutzung fremder Grundstücke
+1
+Die Eigentümerinnen und Eigentümer von anstossenden Grundstücken und
+andere Betroffene müssen ihre Grundstücke für die erforderlichen Arbeiten
+zur Verfügung stellen, namentlich wenn Material herbeigeführt, entfernt oder
+vorübergehend gelagert werden soll.
+2
+Im Streitfall entscheidet die Direktion nach Anhörung der Parteien.
+3
+Nach Abschluss der Arbeiten muss der ursprüngliche Zustand der Örtlichkeiten so weit möglich wiederhergestellt werden.
 
 9
 
@@ -434,38 +446,30 @@ Die Kosten für die dringlichen Massnahmen werden von der Gemeinde getragen, kö
 
 Gewässergesetz
 
-Art. 31
-Arbeiten – Nutzung fremder Grundstücke
-1
-Die Eigentümerinnen und Eigentümer von anstossenden Grundstücken und
-andere Betroffene müssen ihre Grundstücke für die erforderlichen Arbeiten
-zur Verfügung stellen, namentlich wenn Material herbeigeführt, entfernt
-oder vorübergehend gelagert werden soll.
-2
-Im Streitfall entscheidet die Direktion nach Anhörung der Parteien.
-3
-Nach Abschluss der Arbeiten muss der ursprüngliche Zustand der Örtlichkeiten so weit möglich wiederhergestellt werden.
-4
 Die geschädigten Personen können innerhalb von sechs Monaten nach Beendigung der Arbeiten auf dem betroffenen Grundstück Schadenersatz beantragen. Kommt keine Einigung zustande, so legt der Enteignungsrichter die
 Entschädigung fest.
+4
+
 Art. 32
 Landerwerb – Form
 1
-Die öffentlichen Urkunden über Eigentumsübertragungen, die für Wasserbauarbeiten an Fliessgewässern nötig sind, können von der amtlichen Geometerin oder vom amtlichen Geometer in der von der Gesetzgebung über
-die amtliche Vermessung vorgesehenen Form angefertigt werden.
+Die öffentlichen Urkunden über Eigentumsübertragungen, die für Wasserbauarbeiten an Fliessgewässern nötig sind, können von der amtlichen Geometerin oder vom amtlichen Geometer in der von der Gesetzgebung über die
+amtliche Vermessung vorgesehenen Form angefertigt werden.
 2
-Die Eigentumsübertragungen nach diesem Artikel sind von Grundbuchund Handänderungsgebühren befreit.
+Die Eigentumsübertragungen nach diesem Artikel sind von Grundbuch- und
+Handänderungsgebühren befreit.
 Art. 33
 Landerwerb – Anmerkung
 1
-Die provisorische schriftliche Vereinbarung zwischen der Eigentümerschaft und dem Gemeinwesen über den Landerwerb für Wasserbauarbeiten
-kann im Grundbuch angemerkt werden.
+Die provisorische schriftliche Vereinbarung zwischen der Eigentümerschaft
+und dem Gemeinwesen über den Landerwerb für Wasserbauarbeiten kann im
+Grundbuch angemerkt werden.
 2
 Die Anmerkung wird auf Anmeldung des Gemeinwesens vorgenommen.
 Der Anmeldung ist eine Kopie der Vereinbarung beizufügen.
 3
-Bei der Eintragung des Eigentumsübergangs löscht die Verwalterin oder
-der Verwalter des Grundbuchs die Anmerkung von Amtes wegen.
+Bei der Eintragung des Eigentumsübergangs löscht die Verwalterin oder der
+Verwalter des Grundbuchs die Anmerkung von Amtes wegen.
 4.2
 
 Wasserbaupolizei
@@ -474,46 +478,41 @@ Art. 34
 Verbote
 1
 Es ist untersagt:
-a) in Seen und Fliessgewässern und an deren Ufern Material und Gegen stände abzulagern oder sonst wie den freien Abfluss des Wassers zu
-behindern;
+a) in Seen und Fliessgewässern und an deren Ufern Material und Gegenstände abzulagern oder sonst wie den freien Abfluss des Wassers zu behindern;
 b) Bauten, Standort- und Kontrollmarkierungen sowie Messeinrichtungen
 zu beschädigen;
+c) die Ufer zu beschädigen oder die Ufervegetation zu beeinträchtigen;
+d) das Ufer oder das Bett des Fliessgewässers zu befahren, es sei denn,
+dies sei für Ausbau- und Unterhaltsarbeiten unabdingbar;
+e) die Schifffahrt oder den freien Durchgang auf den öffentlichen Sachen
+durch Arbeiten oder sonst wie zu behindern.
+
 10
 
 812.1
 
 Gewässergesetz
 
-c)
-d)
-e)
-
-die Ufer zu beschädigen oder die Ufervegetation zu beeinträchtigen;
-das Ufer oder das Bett des Fliessgewässers zu befahren, es sei denn,
-dies sei für Ausbau- und Unterhaltsarbeiten unabdingbar;
-die Schifffahrt oder den freien Durchgang auf den öffentlichen Sachen
-durch Arbeiten oder sonst wie zu behindern.
-
 Art. 35
 Massnahmen
 1
-Der Staat kann anordnen, dass Bauten, Anlagen und Lager, die ohne Bewilligung erstellt wurden, beseitigt werden und der ursprüngliche Zustand
-wiederhergestellt wird; die fehlbare Person trägt die entstehenden Kosten.
+Der Staat kann anordnen, dass Bauten, Anlagen und Lager, die ohne Bewilligung erstellt wurden, beseitigt werden und der ursprüngliche Zustand wiederhergestellt wird; die fehlbare Person trägt die entstehenden Kosten.
 2
 Werden Bauten und Anlagen ihrem ursprünglichen Zweck entfremdet oder
 könnte ihr mangelhafter Unterhalt dem Wasserlauf schaden, so kann der
 Staat anordnen, dass sie auf Kosten der Eigentümerin oder des Eigentümers
 abgebrochen oder instand gesetzt werden.
 3
-Werden teilweise oder vollständige Umleitungen von Fliessgewässern
-nicht mehr zweckgemäss genutzt, so kann der Staat anordnen, dass sie aufgehoben und die Örtlichkeiten instand gestellt werden und dass der Wasserlauf nötigenfalls an seinem alten Ort wiederhergestellt wird.
+Werden teilweise oder vollständige Umleitungen von Fliessgewässern nicht
+mehr zweckgemäss genutzt, so kann der Staat anordnen, dass sie aufgehoben
+und die Örtlichkeiten instand gestellt werden und dass der Wasserlauf nötigenfalls an seinem alten Ort wiederhergestellt wird.
 Art. 36
 Materialgewinnung aus öffentlichen Gewässern
 1
 Wer aus öffentlichen Gewässern Material gewinnen will, braucht eine Bewilligung nach Artikel 44 GSchG und Artikel 21 Abs. 1 des Gesetzes vom
 4. Februar 1972 über die öffentlichen Sachen.
 2
-Die Bewilligung wird befristet. Es besteht kein Anspruch auf Materialge winnung.
+Die Bewilligung wird befristet. Es besteht kein Anspruch auf Materialgewinnung.
 3
 Die Materialgewinnung muss durch ein höheres Allgemeininteresse gerechtfertigt sein, besonders um:
 a) einen normalen Abfluss des Wassers, den Schutz des anliegenden Geländes und die Erhaltung der Staubecken und des nutzbaren
@@ -523,53 +522,52 @@ Interesses auszuführen.
 4
 Der Staat sorgt dafür, dass in den Wasserläufen ein ausgeglichener Geschiebehaushalt sichergestellt ist.
 5
-Das entnommene Material muss in erster Linie wieder in Wasserlaufab schnitte mit einem Geschiebedefizit eingeführt werden, sofern das technisch
+Das entnommene Material muss in erster Linie wieder in Wasserlaufabschnitte mit einem Geschiebedefizit eingeführt werden, sofern das technisch
 machbar und wirtschaftlich tragbar ist.
 6
 Der Staatsrat setzt die Abgabe für die Materialgewinnung aus öffentlichen
 Gewässern fest.
+7
+Die Erträge aus Materialverkäufen werden nach Abzug der Abgaben und
+der Gewinnungskosten für die im betreffenden Richtplan des Einzugsgebiets
+vorgesehenen Wasserbau-, Revitalisierungs- und Unterhaltsarbeiten an
+Wasserläufen verwendet.
+
 11
 
 812.1
 
 Gewässergesetz
-7
 
-Die Erträge aus Materialverkäufen werden nach Abzug der Abgaben und
-der Gewinnungskosten für die im betreffenden Richtplan des Einzugsgebiets vorgesehenen Wasserbau-, Revitalisierungs- und Unterhaltsarbeiten an
-Wasserläufen verwendet.
-4.3
-
-Bauwerke für die konzessionierte Schifffahrt
-
+4.3 Bauwerke für die konzessionierte Schifffahrt
 Art. 37
 Bau- und Erhaltungspflicht
 1
 Die Häfen und Anlegestellen, die von Schiffen eines konzessionierten
-Schifffahrtsunternehmens benützt werden, werden von der Standortgemeinde gebaut, instand gestellt und unterhalten.
+Schifffahrtsunternehmens benützt werden, werden von der Standortgemeinde
+gebaut, instand gestellt und unterhalten.
 2
 Die Molen, Dämme, Bauwerke und Arbeiten zur Sicherung der Schiffbarkeit der Wasserwege sind den Häfen gleichgestellt.
 3
-Die interkantonalen Vereinbarungen über die Erneuerung und die Erhal tung der Bauwerke der II. Juragewässerkorrektion bleiben vorbehalten.
+Die interkantonalen Vereinbarungen über die Erneuerung und die Erhaltung
+der Bauwerke der II. Juragewässerkorrektion bleiben vorbehalten.
 4
 Das Bundesrecht über die Binnenschifffahrt bleibt vorbehalten.
 5
-5.1
 
 Finanzierung
-Schutz der Gewässer und der Wasservorkommen
 
+5.1 Schutz der Gewässer und der Wasservorkommen
 Art. 38
 Aufgaben des Staats
 1
 Der Staat finanziert die kantonalen Aufgaben im Bereich der Gewässerbewirtschaftung. Dazu zählen insbesondere:
-a) die wissenschaftlichen, technischen und finanztechnischen Studien,
-die für die Gewässerbewirtschaftung nötig sind;
-b) die für die Festlegung der Grundwasserschutzareale erforderlichen
-Studien und die daraus abgeleiteten Massnahmen;
-c) die Studien, die für die Festlegung der Gewässerschutzbereiche Ao
-und Au und der Zuströmbereiche Zo und Zu erforderlich sind, sowie
-die daraus abgeleiteten Massnahmen, für die der Staat zuständig ist;
+a) die wissenschaftlichen, technischen und finanztechnischen Studien, die
+für die Gewässerbewirtschaftung nötig sind;
+b) die für die Festlegung der Grundwasserschutzareale erforderlichen Studien und die daraus abgeleiteten Massnahmen;
+c) die Studien, die für die Festlegung der Gewässerschutzbereiche Ao und
+Au und der Zuströmbereiche Zo und Zu erforderlich sind, sowie die
+daraus abgeleiteten Massnahmen, für die der Staat zuständig ist;
 d) die Überwachung des Zustands der ober- und unterirdischen Gewässer;
 e) die Information, Schulung und Beratung.
 Art. 39
@@ -577,38 +575,38 @@ Aufgaben des Einzugsgebiets
 1
 Die Gemeinden des Einzugsgebiets finanzieren:
 a) die Ausarbeitung des Richtplans des Einzugsgebiets;
+b) den Aufbau der Strukturen, die für die Verwaltung des Richtplans des
+Einzugsgebiets nötig sind;
+c) die Schulung der Personen, die auf interkommunaler, kommunaler oder
+betrieblicher Ebene für die Gewässerbewirtschaftung verantwortlich
+sind;
+
 12
 
 812.1
 
 Gewässergesetz
 
-b)
+d)
 
-den Aufbau der Strukturen, die für die Verwaltung des Richtplans des
-Einzugsgebiets nötig sind;
-c) die Schulung der Personen, die auf interkommunaler, kommunaler
-oder betrieblicher Ebene für die Gewässerbewirtschaftung verantwortlich sind;
-d) die Messkampagnen, mit denen in Gewässern die Wirksamkeit der
+die Messkampagnen, mit denen in Gewässern die Wirksamkeit der
 Massnahmen bestimmt wird, die gemäss dem Richtplan des Einzugsgebiets getroffen wurden.
 2
 Hierfür können sie einen Fonds einrichten, der durch eine Abwasserabgabe
-von höchstens 5 Rappen pro Kubikmeter konsumiertes Wasser gespeist
-wird.
+von höchstens 5 Rappen pro Kubikmeter konsumiertes Wasser gespeist wird.
 3
 Die Abgabe wird bei den Trinkwasserverbraucherinnen und -verbrauchern
 eingezogen.
 Art. 40
 Gemeindegebühren – Grundsatz
 1
-Die Gemeinden erheben bei den Eigentümerinnen und Eigentümern, den
-Inhaberinnen und Inhabern von Baurechten und den Nutzniesserinnen und
+Die Gemeinden erheben bei den Eigentümerinnen und Eigentümern, den Inhaberinnen und Inhabern von Baurechten und den Nutzniesserinnen und
 Nutzniessern von bebauten und unbebauten Grundstücken Gebühren, wobei
 sie die Verwendung der Grundstücke und Gebäude sowie die Art und die
 Menge des erzeugten Abwassers angemessen berücksichtigen.
 2
-Die Gemeindegebühren dienen dazu, die Kosten für die kommunalen Abwasseranlagen zu decken; ferner decken sie den Anteil der Gemeinde an
-den Kosten für interkommunale Anlagen dieser Art.
+Die Gemeindegebühren dienen dazu, die Kosten für die kommunalen Abwasseranlagen zu decken; ferner decken sie den Anteil der Gemeinde an den
+Kosten für interkommunale Anlagen dieser Art.
 3
 Es werden folgende Gebühren erhoben:
 a) Anschlussgebühr und Vorzugslast;
@@ -622,36 +620,40 @@ Abwasseranlagen zu decken.
 2
 Bei bebauten Grundstücken wird der ganze Betrag erhoben.
 3
-Bei landwirtschaftlich genutzten Grundstücken in einer Bauzone, die teil weise überbaut ist, können die Gemeinden die Anschlussgebühr für die Gebäude, die zu einem landwirtschaftlichen Betrieb gehören, aufgrund einer
+Bei landwirtschaftlich genutzten Grundstücken in einer Bauzone, die teilweise überbaut ist, können die Gemeinden die Anschlussgebühr für die Gebäude, die zu einem landwirtschaftlichen Betrieb gehören, aufgrund einer
 theoretischen Fläche berechnen, sofern die Berücksichtigung des gesamten
 Grundstücks zu einer untragbaren Belastung führen würde.
-
-13
-
-812.1
-
-Gewässergesetz
 4
-
 Bei nicht überbauten, jedoch anschliessbaren Grundstücken wird eine Vorzugslast erhoben, die höchstens 70 % der Anschlussgebühr beträgt.
 Art. 42
 Gemeindegebühren – Jährliche Grundgebühr
 1
 Die jährliche Grundgebühr dient der Finanzierung:
-a) der Fixkosten (Schuldentilgung und Zinsen) und der später anfallenden Kosten für den Werterhalt der Abwasseranlagen;
-b) der Kosten für die im GEP vorgesehenen Abwasseranlagen (Groberschliessung).
+a) der Fixkosten für den Werterhalt der Abwasseranlagen (Abschreibung,
+Zinsen und Spezialfinanzierung);
+13
+
+812.1
+
+Gewässergesetz
+
+b)
+
+der Kosten für die im GEP vorgesehenen Abwasseranlagen (Groberschliessung).
 2
 Bei bestehenden Abwasseranlagen wird die Gebühr aufgrund ihrer Lebensdauer und des aktuellen Ersatzwertes gemäss GEP berechnet.
 3
-Für die Abwasseranlagen, die noch gebaut werden müssen, wird die Gebühr aufgrund der im GEP vorgesehenen Planung bestimmt; sie muss so
-festgelegt werden, dass die Baukosten gedeckt werden können.
+Für die Abwasseranlagen, die noch gebaut werden müssen, wird die Gebühr
+aufgrund der im GEP vorgesehenen Planung bestimmt; sie muss so festgelegt
+werden, dass die Baukosten gedeckt werden können.
 4
-Die Gebühr dient ausschliesslich der Finanzierung der Aufwendungen
-nach Absatz 1; die Beträge nach den Absätzen 2 und 3 müssen zu mindestens 60 % gedeckt sein.
+Die Gebühr dient ausschliesslich der Finanzierung der Aufwendungen nach
+Absatz 1; die Beträge nach den Absätzen 2 und 3 müssen zu mindestens
+60 % gedeckt sein.
 Art. 43
 Gemeindegebühren – Betriebsgebühr
 1
-Die Betriebsgebühr dient dazu, den Betrieb und den Unterhalt der öffentli chen Abwasseranlagen zu finanzieren.
+Die Betriebsgebühr dient dazu, den Betrieb und den Unterhalt der öffentlichen Abwasseranlagen zu finanzieren.
 Art. 44
 Reglement
 1
@@ -669,9 +671,16 @@ Die Kosten der Grundlagenbeschaffung nach Artikel 27 WBV werden vom
 Staat getragen.
 2
 Die Kosten der Ausbau-, Instandsetzungs- und Unterhaltsarbeiten gehen zu
-Lasten der betroffenen Gemeinde. Diese kann von den betroffenen Drittper sonen eine Beteiligung verlangen.
+Lasten der betroffenen Gemeinde. Diese kann von den betroffenen Drittpersonen eine Beteiligung verlangen.
 3
 Die Kosten der Arbeiten nach Artikel 27 Abs. 3 und 4 werden von der Betreiberin oder vom Betreiber des künstlichen Sees getragen.
+Art. 46
+Beteiligung von Drittpersonen
+1
+Von einer Drittperson kann eine finanzielle Beteiligung verlangt werden,
+wenn die Ausbau-, Instandsetzungs- und Unterhaltsarbeiten:
+a) ihr einen besonderen Vorteil verschaffen, oder
+b) erforderlich oder teurer werden, weil sich Bauten oder Anlagen in einem ordnungswidrigen Abstand von einem Fliessgewässer oder See befinden, oder
 
 14
 
@@ -679,31 +688,27 @@ Die Kosten der Arbeiten nach Artikel 27 Abs. 3 und 4 werden von der Betreiberin 
 
 Gewässergesetz
 
-Art. 46
-Beteiligung von Drittpersonen
-1
-Von einer Drittperson kann eine finanzielle Beteiligung verlangt werden,
-wenn die Ausbau-, Instandsetzungs- und Unterhaltsarbeiten:
-a) ihr einen besonderen Vorteil verschaffen, oder
-b) erforderlich oder teurer werden, weil sich Bauten oder Anlagen in einem ordnungswidrigen Abstand von einem Fliessgewässer oder See
-befinden, oder
-c) wegen einer Änderung der Abflussverhältnisse im Zusammenhang mit
+c)
+
+wegen einer Änderung der Abflussverhältnisse im Zusammenhang mit
 einem Grundstück, einer Baute oder einer Anlage erforderlich werden.
 2
-Das in den Artikeln 102 und 103 RPBG festgelegte Verfahren gilt sinnge mäss.
+Das in den Artikeln 102 und 103 RPBG festgelegte Verfahren gilt sinngemäss.
 Art. 47
 Subventionen: Grundsätze
 1
 Die im Richtplan des Einzugsgebiets vorgesehenen oder als Folge von Naturgewalten notwendigen Ausbau-, Instandsetzungs- und Unterhaltsarbeiten
 können subventioniert werden. Der Staatsrat legt die Bedingungen für die
-Gewährung einer solchen Subvention sowie den Höchstsatz fest. Die Subvention umfasst den Anteil des Staats und die Beiträge, die der Staat im
-Rahmen der Programmvereinbarungen mit dem Bund erhält.
+Gewährung einer solchen Subvention sowie den Höchstsatz fest. Die Subvention umfasst den Anteil des Staats und die Beiträge, die der Staat im Rahmen
+der Programmvereinbarungen mit dem Bund erhält.
 2
-Der Gesamtbetrag der von der öffentlichen Hand gewährten Beiträge für
-ein bestimmtes Objekt darf 80 % der anrechenbaren Ausgaben nicht übersteigen. Die Spezialgesetzgebung und der Artikel 23 Abs. 2 des Subventionsgesetzes vom 17. November 1999 (SubG) bleiben vorbehalten.
+Der Gesamtbetrag der von der öffentlichen Hand gewährten Beiträge für ein
+bestimmtes Objekt darf 80 % der anrechenbaren Ausgaben nicht übersteigen.
+Die Spezialgesetzgebung und der Artikel 23 Abs. 2 des Subventionsgesetzes
+vom 17. November 1999 (SubG) bleiben vorbehalten.
 3
-Wenn die Kosten der Ausbau- und Instandsetzungsarbeiten im Verhältnis
-zu den Schutzgütern unverhältnismässig hoch sind, wird keine Subvention
+Wenn die Kosten der Ausbau- und Instandsetzungsarbeiten im Verhältnis zu
+den Schutzgütern unverhältnismässig hoch sind, wird keine Subvention
 gewährt; die Revitalisierungsarbeiten und Notfallmassnahmen werden dabei
 nicht berücksichtigt.
 4
@@ -712,9 +717,16 @@ Art. 48
 
 Zusätzliche Subventionen – Wild- und Gebirgsbäche sowie Bodenverbesserungsarbeiten
 1
-Für Ausbau- und Instandsetzungsarbeiten kann eine zusätzliche Subventi on gewährt werden:
+Für Ausbau- und Instandsetzungsarbeiten kann eine zusätzliche Subvention
+gewährt werden:
 a) bei Wild- oder Gebirgsbächen;
 b) beim Erwerb und Aufteilen von Grundstücken im Rahmen eines Bodenverbesserungsprojekts.
+Art. 49
+
+Zusätzliche Subventionen – Revitalisierungs- und Unterhaltsarbeiten
+1
+Eine zusätzliche Subvention kann gewährt werden:
+a) für die im Richtplan des Einzugsgebiets vorgesehenen prioritären Revitalisierungsarbeiten; der Satz wird entsprechend der ökologischen Bedeutung der Arbeiten festgelegt;
 
 15
 
@@ -722,14 +734,10 @@ b) beim Erwerb und Aufteilen von Grundstücken im Rahmen eines Bodenverbesserung
 
 Gewässergesetz
 
-Art. 49
+b)
 
-Zusätzliche Subventionen – Revitalisierungs- und Unterhaltsarbeiten
-1
-Eine zusätzliche Subvention kann gewährt werden:
-a) für die im Richtplan des Einzugsgebiets vorgesehenen prioritären Revitalisierungsarbeiten; der Satz wird entsprechend der ökologischen
-Bedeutung der Arbeiten festgelegt;
-b) für Unterhaltsarbeiten an naturnahen oder revitalisierten Fliessgewässern, sofern diese Arbeiten gemäss einem von der zuständigen Dienststelle genehmigten Unterhaltsplan ausgeführt werden.
+für Unterhaltsarbeiten an naturnahen oder revitalisierten Fliessgewässern, sofern diese Arbeiten gemäss einem von der zuständigen Dienststelle genehmigten Unterhaltsplan ausgeführt werden.
+
 Art. 50
 Mindestkosten
 1
@@ -739,9 +747,8 @@ Art. 51
 Anrechenbare Kosten
 1
 Die für die Berechnung der Subvention zu berücksichtigenden Ausgaben
-beinhalten insbesondere die Kosten für die Planungsarbeiten, den Erwerb
-von Grundstücken, die Ausführung der Arbeiten, die Vermessung und die
-Vermarkung.
+beinhalten insbesondere die Kosten für die Planungsarbeiten, den Erwerb von
+Grundstücken, die Ausführung der Arbeiten, die Vermessung und die Vermarkung.
 2
 Die Beteiligungen Dritter nach Artikel 46 werden vom anrechenbaren Betrag abgezogen.
 Art. 52
@@ -749,11 +756,9 @@ Dringliche Arbeiten
 1
 In Fällen höherer Gewalt kann der Staatsrat für die Finanzierung der dringlichen Arbeiten einen Vorschuss gewähren.
 2
-Der Vorschuss darf den voraussichtlichen Betrag der kantonalen Subvention nicht überschreiten.
-5.3
-
-Bauwerke für die konzessionierte Schifffahrt
-
+Der Vorschuss darf den voraussichtlichen Betrag der kantonalen Subvention
+nicht überschreiten.
+5.3 Bauwerke für die konzessionierte Schifffahrt
 Art. 53
 Kosten
 1
@@ -765,6 +770,10 @@ einen besonderen Vorteil dar, so wird eine finanzielle Beteiligung verlangt.
 Diese Beteiligung wird aufgrund der entstehenden Vorteile festgelegt. Der
 Perimeter und die anwendbaren Kriterien werden im Ausführungsreglement
 geregelt.
+Art. 54
+Subventionen
+1
+Der Staat kann die Bau-, Erneuerungs- und Instandsetzungsarbeiten subventionieren. Der Beitragssatz wird durch das Ausführungsreglement festgesetzt.
 
 16
 
@@ -772,10 +781,6 @@ geregelt.
 
 Gewässergesetz
 
-Art. 54
-Subventionen
-1
-Der Staat kann die Bau-, Erneuerungs- und Instandsetzungsarbeiten subventionieren. Der Beitragssatz wird durch das Ausführungsreglement festgesetzt.
 6
 
 Vollzug
@@ -792,8 +797,7 @@ nötig wurde, werden von der Verursacherin oder vom Verursacher getragen
 Bei mehreren Verursacherinnen und Verursachern werden die Kosten im
 Verhältnis ihrer Verantwortung aufgeteilt.
 3
-Sind die Verursacherinnen und Verursacher unbekannt oder zahlungsunfähig, so werden die Kosten je zur Hälfte vom Staat und von der Gemeinde
-getragen, auf deren Gebiet der Schaden verursacht wurde.
+Sind die Verursacherinnen und Verursacher unbekannt oder zahlungsunfähig, so werden die Kosten je zur Hälfte vom Staat und von der Gemeinde getragen, auf deren Gebiet der Schaden verursacht wurde.
 4
 Das Vorschuss- und Inkassoverfahren wird im Ausführungsreglement näher
 geregelt.
@@ -802,64 +806,65 @@ Die Kosten werden auf der Basis des vom Staatsrat festgelegten Tarifs berechnet.
 Art. 56
 Gesetzliches Grundpfandrecht
 1
-Die in diesem Gesetz oder einem Gemeindereglement vorgesehenen Gebühren, Abgaben, Steuern, Beiträge und Kosten werden durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
+Die in diesem Gesetz oder einem Gemeindereglement vorgesehenen Gebühren, Abgaben, Steuern, Beiträge und Kosten werden durch ein gesetzliches
+Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 Art. 57
 Gebühren
 1
-Für die Bewilligungen, Kontrollen, Analysen und übrigen Leistungen, die
-in diesem Gesetz und in den entsprechenden Ausführungsbestimmungen
-vorgesehen sind, werden Gebühren erhoben.
+Für die Bewilligungen, Kontrollen, Analysen und übrigen Leistungen, die in
+diesem Gesetz und in den entsprechenden Ausführungsbestimmungen vorgesehen sind, werden Gebühren erhoben.
 2
-Die Höhe der kantonalen Gebühren wird vom Staatsrat festgelegt, diejenige der Gemeindegebühren von der Gemeinde.
+Die Höhe der kantonalen Gebühren wird vom Staatsrat festgelegt, diejenige
+der Gemeindegebühren von der Gemeinde.
 Art. 58
 Zugang zu Daten
 1
 Die für den Vollzug dieses Gesetzes notwendigen Personendaten werden
 der zuständigen Dienststelle zur Verfügung gestellt. Werden diese Daten
 elektronisch verarbeitet, so können sie über ein elektronisches Abrufverfahren zur Verfügung gestellt werden.
+2
+Im Ausführungsreglement wird festgelegt, welche Daten zur Verfügung gestellt und welche Instanzen mit der Übermittlung beauftragt werden.
+
 17
 
 812.1
 
 Gewässergesetz
-2
 
-Im Ausführungsreglement wird festgelegt, welche Daten zur Verfügung
-gestellt und welche Instanzen mit der Übermittlung beauftragt werden.
 Art. 59
 Enteignung
 1
-Folgende Werke und Massnahmen entsprechen einem öffentlichen Interesse im Sinne des Gesetzes über die Enteignung:
+Folgende Werke und Massnahmen entsprechen einem öffentlichen Interesse
+im Sinne des Gesetzes über die Enteignung:
 a) die Anlagen und Einrichtungen, die dem Gewässerschutz, der Ableitung oder der Reinigung des Abwassers dienen;
 b) die Grundwasserschutzareale und -zonen sowie die besonders gefährdeten Gewässerschutzbereiche;
 c) der Ausbau und die Revitalisierung von Fliessgewässern.
 Art. 60
 Ausführungsreglement
 1
-Das Ausführungsreglement legt die Vorschriften fest, die für die Umsetzung dieses Gesetzes und des Bundesrechts notwendig sind.
+Das Ausführungsreglement legt die Vorschriften fest, die für die Umsetzung
+dieses Gesetzes und des Bundesrechts notwendig sind.
 2
-Es kann die Anwendung bestimmter Normen, Richtlinien und Empfehlun gen vorschreiben, die den Schutz und den Ausbau von Gewässern betreffen
+Es kann die Anwendung bestimmter Normen, Richtlinien und Empfehlungen vorschreiben, die den Schutz und den Ausbau von Gewässern betreffen
 und von Fachorganen verfasst wurden. Zu diesen Fachorganen gehören namentlich:
 a) der Verband Schweizer Abwasser- und Gewässerschutzfachleute
 (VSA);
 b) der Schweizerische Ingenieur- und Architektenverein (SIA).
 3
 Es kann die Ausarbeitung von Richtlinien und Empfehlungen der zuständigen Dienststelle übertragen.
-7
-
-Strafbestimmungen
-
+7 Strafbestimmungen
 Art. 61
 1
 Mit Busse wird bestraft, wer:
 a) den in den Plänen und Reglementen der Grundwasserschutzzonen festgelegten Bestimmungen zuwiderhandelt (Art. 17);
-b) die Arbeiten an Ufern von künstlichen Seen nicht ausführt (Art. 27
-Abs. 3);
+b) die Arbeiten an Ufern von künstlichen Seen nicht ausführt (Art. 27 Abs.
+3);
 c) die Arbeiten, die infolge von Bauten oder Anlagen an Fliessgewässern
 oder Seen nötig sind, nicht ausführt (Art. 27 Abs. 4);
 d) gegen Verbote der Wasserbaupolizei verstösst (Art. 34);
 e) ohne Bewilligung Material aus öffentlichen Gewässern gewinnt (Art.
 36 Abs. 1);
+
 18
 
 812.1
@@ -881,8 +886,9 @@ Die Strafbestimmungen des Bundesrechts bleiben vorbehalten.
 Art. 62
 Fristen
 1
-Die kantonale Planung (Art. 3) muss innert 4 Jahren nach dem Inkrafttreten dieses Gesetzes erstellt werden; innerhalb derselben Frist legt der Staatsrat die Perimeter der Einzugsgebiete fest und müssen sich die Gemeinden
-gemäss Artikel 9 Abs. 2 zusammenschliessen.
+Die kantonale Planung (Art. 3) muss innert 4 Jahren nach dem Inkrafttreten
+dieses Gesetzes erstellt werden; innerhalb derselben Frist legt der Staatsrat
+die Perimeter der Einzugsgebiete fest und müssen sich die Gemeinden gemäss Artikel 9 Abs. 2 zusammenschliessen.
 2
 Der Richtplan des Einzugsgebiets (Art. 4) muss innert 5 Jahren nach der
 Genehmigung der kantonalen Planung in die Vernehmlassung gegeben werden.
@@ -890,17 +896,18 @@ Genehmigung der kantonalen Planung in die Vernehmlassung gegeben werden.
 Das Gemeindereglement (Art. 9 Abs. 1 Bst. e) muss innert 3 Jahren nach
 dem Inkrafttreten dieses Gesetzes erstellt werden.
 4
-Der GEP (Art. 12) muss innert 2 Jahren nach dem Inkrafttreten dieses Ge setzes erstellt werden.
+Der GEP (Art. 12) muss innert 2 Jahren nach dem Inkrafttreten dieses Gesetzes erstellt werden.
 5
-Der Plan und das Reglement der Grundwasserschutzzonen (Art. 17) müssen innert 3 Jahren nach dem Inkrafttreten dieses Gesetzes erstellt werden.
-Im Unterlassungsfall lässt die Direktion diese Arbeiten auf Kosten der Inhaberin oder des Inhabers ausführen.
+Der Plan und das Reglement der Grundwasserschutzzonen (Art. 17) müssen
+innert 3 Jahren nach dem Inkrafttreten dieses Gesetzes erstellt werden. Im
+Unterlassungsfall lässt die Direktion diese Arbeiten auf Kosten der Inhaberin
+oder des Inhabers ausführen.
 Art. 63
 Subventionen
 1
 Anspruch auf staatliche Subventionen geben nur die generellen Entwässerungspläne (GEP) sowie die vom Bund subventionierten Abwasseranlagen.
 2
-Stichtag für die Bestimmung des Beitragssatzes ist der Tag, an dem das
-Gesuch um eine Bundessubvention eingereicht wurde.
+Stichtag für die Bestimmung des Beitragssatzes ist der Tag, an dem das Gesuch um eine Bundessubvention eingereicht wurde.
 3
 Die Beitragsverfügungen für Wasserbauprojekte, die nach altem Recht getroffen wurden, bleiben gültig, doch müssen die Bauarbeiten innerhalb der
 Frist beendet werden, die in der Verfügung festgelegt ist.
@@ -916,14 +923,14 @@ Pflichten werden von den betroffenen Gemeinden übernommen.
 812.1
 
 Gewässergesetz
-2
 
-Wasserbauunternehmen, die wichtige Wasserbauarbeiten durchführen,
-werden nach Abschluss dieser Arbeiten aufgelöst.
+Wasserbauunternehmen, die wichtige Wasserbauarbeiten durchführen, werden nach Abschluss dieser Arbeiten aufgelöst.
 3
 In jedem Fall werden die Wasserbauunternehmen 10 Jahre nach dem Inkrafttreten dieses Gesetzes aufgelöst.
 4
 Die Gemeinden können diese Aufgaben im Rahmen eines Gemeindeverbands übernehmen, wenn das Wasserbauunternehmen für ein gemeindeübergreifendes Gebiet zuständig war. Die Tabelle der Beitragssätze des Wasserbauunternehmens bleibt auch für den Gemeindeverband gültig. Das Reglement regelt die Beiträge der Eigentümerschaft.
+2
+
 Art. 65
 Änderung bisherigen Rechts – Anwendung des Zivilgesetzbuchs
 1
@@ -965,8 +972,8 @@ Gewässergesetz
 
 c)
 
-das Dekret vom 4. November 1976 über die Anwendung von Artikel
-42 des Gesetzes vom 26. November 1975 über den Wasserbau (SGF
+das Dekret vom 4. November 1976 über die Anwendung von Artikel 42
+des Gesetzes vom 26. November 1975 über den Wasserbau (SGF
 743.0.14).
 
 Art. 70
@@ -974,8 +981,8 @@ Inkrafttreten und Referendum
 1
 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 2)
 2
-Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-dem Finanzreferendum.
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem
+Finanzreferendum.
 
 Genehmigung
 Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
@@ -989,46 +996,52 @@ Datum des Inkrafttretens: 1. Januar 2011 (StRB 23.2.2010).
 812.1
 
 Gewässergesetz
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 18.12.2009
 31.05.2010
 08.09.2011
 10.02.2012
+04.02.2020
 
 Berührtes Element
 Erlass
 Art. 61
 Art. 56
 Art. 56
+Art. 42 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2012
 01.01.2013
+01.03.2020
 
 Quelle (ASF seit 2002)
 2010_004
 2010_066
 2011_107
 2012_016
+2020_015
 
 Inkrafttreten
 01.01.2011
+01.03.2020
 01.01.2012
 01.01.2013
 01.01.2011
 
 Quelle (ASF seit 2002)
 2010_004
+2020_015
 2011_107
 2012_016
 2010_066
@@ -1036,6 +1049,7 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 42 Abs. 1, a)
 Art. 56
 Art. 56
 Art. 61
@@ -1045,9 +1059,11 @@ Grunderlass
 geändert
 geändert
 geändert
+geändert
 
 Beschluss
 18.12.2009
+04.02.2020
 08.09.2011
 10.02.2012
 31.05.2010
