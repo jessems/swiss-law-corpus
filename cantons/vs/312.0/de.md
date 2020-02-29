@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2367/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EGStPO)
 
-vom 11.02.2009 (Stand 01.01.2018)
+vom 11.02.2009 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -242,11 +242,11 @@ verordnet:
 
 <sup>1</sup> Wenn der Beschuldigte anlässlich der Anhörung durch die Polizei darum nachsucht, nimmt die mit der Untersuchung beauftragte Behörde Kontakt zum frei gewählten Anwalt oder gegebenenfalls zum anwaltlichen Bereitschaftsdienst auf.
 
-<sup>2</sup> Alle im kantonalen Register oder im öffentlichen Register der Staaten der europäischen Union eingetragenen Anwälte sind gehalten, einen Bereitschaftsdienst, der von der Aufsichtsbehörde über die Anwälte beschlossen wird, zu gewährleisten.
+<sup>2</sup> Alle im kantonalen Register oder im öffentlichen Register der Staaten der Europäischen Union oder der Europäischen Freihandelsassoziation eingetragenen Anwälte sind gehalten, einen Bereitschaftsdienst, der von der administrativen Aufsichtsbehörde über die Anwälte beschlossen wird, zu gewährleisten. \*
 
 <sup>3</sup> Der Staat garantiert dem Anwalt der ersten Stunde die Bezahlung seines Honorars zum Tarif des unentgeltlichen Rechtsbeistandes für seinen ersten Einsatz, wenn sich die verbeiständete Partei als zahlungsunfähig erweist.
 
-<sup>4</sup> Die Aufsichtsbehörde über die Anwälte teilt den Behörden die Kontaktdaten der diensthabenden Anwälte mit.
+<sup>4</sup> Die administrative Aufsichtsbehörde über die Anwälte teilt den Behörden die Kontaktdaten der diensthabenden Anwälte mit. \*
 
 # 4 Beweismittel
 
@@ -479,6 +479,8 @@ CSW BO/Abl. 13/2009, 26/2010
 | 11.11.2016 | 01.01.2018 | Art. 27 Abs. 2, a) | geändert | BO/Abl. 49/2016, 49/2017 |
 | 11.11.2016 | 01.01.2018 | Art. 27 Abs. 3 | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | 11.11.2016 | 01.01.2018 | Art. 34a | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| 09.05.2019 | 01.03.2020 | Art. 23 Abs. 2 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 23 Abs. 4 | geändert | RO/AGS 2019-077, 2019-078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -489,6 +491,8 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 2 Abs. 2 | 13.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012, 52/2012 |
 | Titel 2.3 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012, 52/2012 |
+| Art. 23 Abs. 2 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 23 Abs. 4 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
 | Art. 27 Abs. 2, a) | 11.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 49/2017 |
 | Art. 27 Abs. 3 | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | Art. 29 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
