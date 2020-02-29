@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2020-02-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2939/show_as_json"
+version: "2020-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2940/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.02.2020)
+Vom 10.04.2013 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -86,7 +86,8 @@ beschliesst:
 - g) die Bewilligung von Verpflichtungskrediten bis Fr. 3 Mio. für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^12],
 - h) \* die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG und der Axpo Holding AG,
 - i) die Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle, bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-- j) die Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen.
+- j) \* die Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen,
+- k) \* den Entscheid über die Ausrichtung von Beiträgen aus der kantonalen Spezialfinanzierung Mehrwertabgabe gemäss § 28f des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^13].
 
 ###### § 6 Weitere Zuständigkeiten
 
@@ -94,7 +95,7 @@ beschliesst:
 
 <sup>2</sup> Das sachzuständige Departement kann mit Zustimmung der Staatskanzlei Beiträge zulasten der Kompetenzsumme des Regierungsrats bis zum Betrag von Fr. 20'000.– gewähren.
 
-<sup>3</sup> Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^13].
+<sup>3</sup> Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^14].
 
 <sup>4</sup> Der Kantonale Führungsstab (KFS) ist zuständig für das Stellen von Hilfsbegehren für militärische Katastrophenhilfe an die Armee.
 
@@ -120,13 +121,13 @@ beschliesst:
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres ist zuständig für
 
-- a) Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^14],
-- b) Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^15],
+- a) Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^15],
+- b) Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^16],
 - c) Beschwerden gegen Verfügungen der Grundbuchämter,
 - d) Beschwerden gegen Verfügungen des Strassenverkehrsamts,
 - e) \* …
 - f) Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
-- g) Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003[^16],
+- g) Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003[^17],
 - h) Beschwerden gegen Verfügungen des Amts für Wirtschaft und Arbeit (AWA) im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
 
 ###### § 11 Zuständigkeit des Departements Bildung, Kultur und Sport
@@ -135,7 +136,7 @@ beschliesst:
 
 - a) \* Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen sowie der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
 - b) \* …
-- c) \* Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai 2017[^17].
+- c) \* Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai 2017[^18].
 
 ###### § 12 Zuständigkeit des Departements Gesundheit und Soziales
 
@@ -144,7 +145,7 @@ beschliesst:
 - a) Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
 - b) Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
 - c) \* …
-- d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^18],
+- d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^19],
 - e) Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
 - f) \* Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
 - g) \* Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete,
@@ -157,7 +158,7 @@ beschliesst:
 - a) Beschwerden gegen Entscheide der Gemeinderäte
   -  in Anwendung der Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung,
   -  in Anwendung der Gewässerschutzgesetzgebung,
-  -  über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^19],
+  -  über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^20],
   -  über Verkehrsbeschränkungen und -anordnungen,
 - b) den Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 1 Mio. sowie den Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1 Mio.; der Regierungsrat bleibt zuständig, sofern in Fällen der gleichzeitigen Erteilung des Enteignungsrechts die betroffenen Grundeigentümerinnen und Grundeigentümer Einwendungen gegen die Enteignung vorgebracht haben,
 - c) Beschwerden gegen Verfügungen der Kreisforstämter im Vollzugsbereich der Waldgesetzgebung über
@@ -245,6 +246,8 @@ Grünenfelder
 | 29.08.2018 | 01.11.2018 | § 5 Abs. 1, lit. h) | geändert | 2018/6-06 |
 | 05.09.2018 | 01.01.2019 | § 1 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2018/6-08 |
 | 15.05.2019 | 01.02.2020 | § 11 Abs. 1, lit. a) | geändert | 2019/3-16 |
+| 15.01.2020 | 01.03.2020 | § 5 Abs. 1, lit. j) | geändert | 2020/1-10 |
+| 15.01.2020 | 01.03.2020 | § 5 Abs. 1, lit. k) | eingefügt | 2020/1-10 |
 | 11.11.2020 | 01.01.2019 | § 2 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2020/15-24 |
 
 # Änderungstabelle - Nach Paragraph
@@ -259,6 +262,8 @@ Grünenfelder
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 2 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 5 Abs. 1, lit. h) | 29.08.2018 | 01.11.2018 | geändert | 2018/6-06 |
+| § 5 Abs. 1, lit. j) | 15.01.2020 | 01.03.2020 | geändert | 2020/1-10 |
+| § 5 Abs. 1, lit. k) | 15.01.2020 | 01.03.2020 | eingefügt | 2020/1-10 |
 | § 10 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | aufgehoben | 2018/1-11 |
 | § 11 Abs. 1 | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
@@ -287,10 +292,11 @@ Grünenfelder
 [^10]: SAR 787.350
 [^11]: SAR 761.530
 [^12]: SAR 751.100
-[^13]: SAR 131.100
-[^14]: SAR 171.100
-[^15]: SAR 661.710
-[^16]: SAR 253.111
-[^17]: SAR 405.112
-[^18]: SAR 851.211
-[^19]: SAR 991.100
+[^13]: SAR 713.100
+[^14]: SAR 131.100
+[^15]: SAR 171.100
+[^16]: SAR 661.710
+[^17]: SAR 253.111
+[^18]: SAR 405.112
+[^19]: SAR 851.211
+[^20]: SAR 991.100
