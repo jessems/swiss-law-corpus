@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "782.11"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/15141/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/221914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3585"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 782.11
 
 Kantonale Gewässerschutzverordnung (kGSchV)
-Vom 13. Dezember 2005 (Stand 1. Mai 2019)
-
+Vom 13. Dezember 2005 (Stand 1. März 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
 beschliesst:
@@ -66,7 +65,7 @@ den REP eingeladen.
 § 3
 Zustimmung Kanton
 1
-Die Bau- und Umweltschutzdirektion erteilt die Zustimmung gemäss § 3 Absatz 3 des Gesetzes über den Gewässerschutz vom 5. Juni 20031).
+Die Bau- und Umweltschutzdirektion erteilt die Zustimmung gemäss § 3 Absatz 3 des Gesetzes über den Gewässerschutz vom 5. Juni 20033).
 § 4
 Kläranlagenbetreiber
 1
@@ -76,6 +75,32 @@ der betroffenen Gemeinden eigene Entwässerungsplanungen (z.B. ARA-GEP).
 Die Bau- und Umweltschutzdirektion legt die Anforderungen an die Entwässerungsplanungen der Kläranlagebetreiber fest.
 3
 Die Entwässerungsplanungen der Kläranlagebetreiber werden durch den Regierungsrat genehmigt.
+§ 4a *
+Genereller Entwässerungsplan (GEP)
+1
+Der Kanton erlässt in Zusammenarbeit mit den Gemeinden eine «Richtlinie
+Datenstruktur Siedlungsentwässerung» («DSS-Richtlinie»).
+2
+Gemeinden, ARA-Betreiber und Unternehmen gemäss § 3 Abs. 3 des Gesetzes vom 5. Juni 20034) über den Gewässerschutz sorgen dafür, dass alle GEPDaten nach der DSS-Richtlinie erfasst, nachgeführt und einmal jährlich an die
+Bau- und Umweltschutzdirektion eingereicht werden.
+3
+Weitere interessierte Werkeigentümer können ihre GEP relevanten Daten, die
+nach der DSS-Richtlinie erfasst wurden, der Bau- und Umweltschutzdirektion
+einreichen.
+4
+Für die regierungsrätliche Genehmigung einer Teil- oder Vollrevision eines
+GEP muss der vollständige Datensatz gemäss DSS-Richtlinie eingereicht werden.
+
+3) GS 35.375, SGS 782
+4) GS 35.0375, SGS 782
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+3
+
+782.11
 
 2.2 Anforderung an nicht verschmutztes Abwasser
 § 5
@@ -86,22 +111,11 @@ oder vor einer Versickerung nicht einer Reinigung unterzogen werden muss.
 Eine Abwasserreinigung ist erforderlich, wenn die direkte Einleitung oder Versickerung zu nachteiligen physikalischen, chemischen oder biologischen Veränderungen des Wassers führt.
 2
 Die Zulässigkeit und die Bewilligungspflicht von Versickerungen und Einleitungen in ein Gewässer sind in Anhang 6 enthalten, der in der gedruckten Gesetzessammlung nicht publiziert wird, sondern auf der Homepage des Kantons
-Basel-Landschaft abrufbar2).
+Basel-Landschaft abrufbar5).
 3
 Bewilligte Versickerungen sind durch die Gemeinden in einem Kataster festzuhalten.
 
-1) GS 35.375, SGS 782
-2) Anhang 6 ist in den Dateianhängen am Schluss dieses Erlasses enthalten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-3
-
-782.11
-
-2.3 Bewilligungen und Aufsicht (§§ 4, 7, 8, 9, Art. 22 GSchG)3)
+2.3 Bewilligungen und Aufsicht (§§ 4, 7, 8, 9, Art. 22 GSchG)6)
 § 6
 Zuständigkeit
 1
@@ -124,6 +138,17 @@ Die Einleitung von Abwasser, das desinfizierende Wirkstoffe enthält, in ein
 Gewässer und seine Versickerung sind nur dann zulässig, wenn der Richtwert
 von 0,05 mg/l des desinfizierenden Wirkstoffes (z.B. Gesamtchlor) nicht überschritten wird.
 
+5) Anhang 6 ist in den Dateianhängen am Schluss dieses Erlasses enthalten.
+6) SGS 782, SR 814.20
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+4
+
+782.11
+
 3 Schadendienst
 § 8*
 Organisation
@@ -145,25 +170,12 @@ b.
 die Anordnung der zur Verhinderung oder Eindämmung eines Schadens
 notwendigen Sofortmassnahmen gegenüber Behörden, Betrieben und
 Privatpersonen in Koordination mit der Einsatzleitung;
-3) SGS 782, SR 814.20
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-4
-
-782.11
-
 c.
-
 die Einleitung der Beweissicherung unter Beizug der dafür erforderlichen
 Dienste sowie nach Möglichkeit die Abklärung der Schadenursache;
+d.
 die Vorbereitung von Sanierungsarbeiten und den Informationstransfer an
 die betroffenen Dienst- und Fachstellen.
-
-d.
-
 § 10 *
 Ölwehr Basel-Landschaft
 1
@@ -189,7 +201,15 @@ Zuständigkeiten innerhalb des Kantons
 Das Amt für Umweltschutz und Energie ist zuständig für:
 a.
 die Organisation, die Ausbildung und die Ausrüstung des Gewässerschutzpiketts;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+782.11
+
+5
 b.
+
 die Anordnung der im Nachgang zu einer Havarie mit wassergefährdenden Stoffen erforderlichen Sanierungsmassnahmen;
 c.
 die administrativen Aufgaben des Schadendienstes, insbesondere die
@@ -207,15 +227,6 @@ die Erstellung der Alarm- und Einsatzpläne im Zusammenhang mit der
 d.
 das Durchführen von Einsatzübungen, bei denen das Funktionieren der
 Alarmorganisation, die Ausbildung des Ölwehrpersonals sowie die Tauglichkeit und Vollständigkeit der Ausrüstung überprüft wird.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-782.11
-
-5
-
 § 12 *
 Alarmierung und Einsatz
 1
@@ -236,6 +247,14 @@ Die nicht gedeckten Kosten des Schadendienstes werden den Kläranlagenbetreiberi
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+6
+
+782.11
+
 4 Kostentragung und Finanzierung der Abwasserentsorgung
 
 4.1 Überbindung der Kosten der Kläranlagenbetreiber auf die Gemeinden
@@ -253,15 +272,6 @@ Abwassermenge übersteigt. *
 2
 Für den Abwasserzweckverband Laufental - Lüsseltal sind die Bestimmungen
 seines Organisationsreglements für die Kostenüberbindung an die Verbandsgemeinden massgebend.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-6
-
-782.11
-
 § 16
 Kosten pro Abwasserart
 1
@@ -269,11 +279,11 @@ Der Kostenanteil pro Abwasserart an den Kosten der Kläranlagebetreiber
 wird wie folgt festgelegt: *
 a. * Schmutz- und Fremdwasser
 70–90 %;
-b. * Regenwasser
-10–30 %;
 *
-c.
-…
+b.
+Regenwasser
+10–30 %;
+c. * …
 1bis
 Der 30 % übersteigende Fremdwasseranteil auf einer Kläranlage gemäss
 § 15 Abs. 1bis wird den Gemeinden im Verhältnis der pro Gemeinde abgeleiteten Schmutzwassermenge in Rechnung gestellt. *
@@ -292,6 +302,15 @@ die Schmutzwasserkanalisation abgeleitete Wassermenge kann von den
 Gemeinden in Abzug gebracht werden.
 3
 Die Gemeinden liefern den Kläranlagenbetreibern die Angaben über die jährlich verbrauchten, gebührenpflichtigen Wassermengen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+7
+
+782.11
+
 § 18
 Regenwasser
 1
@@ -309,14 +328,6 @@ durch Fremdwassereintrag beeinträchtigt, kann der Kläranlagebetreiber weitere 
 3
 Können aufgrund der Untersuchungen Gemeinden ermittelt werden, deren
 Fremdwasseranteil 30 % der von ihnen abgeleiteten Abwassermenge übersteigt, überbindet der Kläranlagebetreiber diesen Gemeinden den Fremdwasserkostenanteil entsprechend § 16 Abs. 1bis. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-7
-
-782.11
-
 § 20
 
 Kostenüberwälzung Kläranlagenbetreiber auf die Industrie- und
@@ -336,6 +347,14 @@ als ein kommunales Abwasser, so werden die Kosten für die Reinigung gemäss Anh
 5
 Das Amt für Umweltschutz und Energie prüft die Deklaration der Betriebe und
 stellt diese Grundlagen dem Amt für Industrielle Betriebe für die Kostenüberwälzung zur Verfügung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+8
+
+782.11
 
 4.2 Kommunale Kostentragung (§ 13 GSchG BL)
 § 21
@@ -358,17 +377,7 @@ Grundsatz
 1
 Soweit die Gebührensätze oder der Gebührenrahmen nicht in dieser Verordnung festgelegt sind, werden für die Aufwendungen der kantonalen Fachstellen
 kostendeckende Gebühren erhoben.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-8
-
-782.11
-
 2
-
 Die festgelegten Gebührensätze können bei ausserordentlich hohem Aufwand angemessen erhöht werden.
 3
 Sachauslagen und Laboruntersuchungen werden nach dem effektiven Aufwand in Rechnung gestellt.
@@ -378,13 +387,25 @@ Gebühren
 Gebühren werden erhoben für:
 a.
 die Erteilung von Bewilligungen nach § 7 Absatz 2 und § 9 des Gesetzes
-über den Gewässerschutz1) gemäss Anhang 1;
+über den Gewässerschutz7) gemäss Anhang 1;
 b.
-die Erteilung von Bewilligungen für Anlagen nach Art. 22 des Bundesgesetzes über den Schutz der Gewässer2) gemäss Anhang 2;
+die Erteilung von Bewilligungen für Anlagen nach Art. 22 des Bundesgesetzes über den Schutz der Gewässer8) gemäss Anhang 2;
 c.
 Einsätze und deren Nachbearbeitung durch den Schadendienst zur Verhinderung und Bekämpfung von Gewässerverunreinigungen gemäss Anhang 3;
 d.
 Weitere hoheitliche Anordnungen, wie Sanierungsverfügungen und Nachkontrollen, nach Aufwand.
+
+7) GS 35.375, SGS 782
+8) SR 814.20
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+782.11
+
+9
+
 § 24
 Abgelehnte Gesuche
 1
@@ -405,19 +426,8 @@ Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben, un ab
 3
 Die Mahngebühren betragen ab der 2. und für jede weitere Mahnung CHF 60.
 
-1) GS 35.375, SGS 782
-2) SR 814.20
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-782.11
-
-9
 4.4 Beiträge an Abwasseranlagen ausserhalb des Bereichs der
 öffentlichen Kanalisation (§ 15 GSchG BL)
-
 § 27
 Berechnung der Beiträge
 1
@@ -434,6 +444,15 @@ bei Kleinkläranlagen zusätzlich aus dem Beitrag für den Anschluss an die
 öffentliche Kanalisation für eine vergleichbare Liegenschaft. Dieser Betrag berechnet sich aus der überbauten Fläche der Gebäude (Grundriss),
 in welchen häusliches Abwasser anfällt, multipliziert mit dem Beitragssatz
 von CHF 80/m².
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+10
+
+782.11
+
 § 28
 Einreichung und Prüfung der Gesuche
 1
@@ -458,17 +477,7 @@ b.
 die Abrechnungsunterlagen vollständig vorliegen,
 c.
 die Anlagen abgenommen sind und
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-10
-
-782.11
-
 d.
-
 die mit der Beitragszusicherung verbundenen Auflagen und Bedingungen
 erfüllt sind, soweit dies bereits möglich ist.
 2
@@ -493,6 +502,13 @@ Kostentragung
 1
 Die ausgerichteten Beiträge werden den Kläranlagenbetreibern im Verhältnis
 zu den in ihren Anlagen gereinigten Abwassermengen überbunden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+11
+
+782.11
 
 5 Schlussbestimmungen
 § 34
@@ -502,36 +518,28 @@ Die Kostenüberbindung an Gewerbe- und Industriebetriebe gemäss § 21 Absatz 4 
 2
 Die Kostenüberbindung gemäss § 15 Abs. 1 und Abs. 1bis erfolgt erstmals für
 das Jahr 2019 im Jahr 2020. *
+3
+Die Gemeinden, ARA-Betreiber und Unternehmen haben ihre digital vorhandenen GEP-Daten erstmals bis Ende 2020 gemäss den DSS-Richtlinien zu erfassen und der Bau- und Umweltschutzdirektion einzureichen. *
 § 35
 Aufhebung bisherigen Rechts
 1
 Durch diese Verordnung werden aufgehoben:
 a.
-die Verordnung vom 28. März 1995 1) über die Gebühren für den Vollzug
+die Verordnung vom 28. März 1995 9) über die Gebühren für den Vollzug
 des Gewässerschutzrechts;
 b.
-die Verordnung vom 28. März 1995 2) über den Schadendienst für Gewässerverunreinigungen ;
-1) GS 32.154, SGS 782.11
-2) GS 32.151, SGS 782.22
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-11
-
-782.11
-
+die Verordnung vom 28. März 1995 10) über den Schadendienst für
+Gewässerverunreinigungen ;
 c.
-
-die Verordnung vom 19. November 19963) über Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation.
-
+die Verordnung vom 19. November 1996 11) über Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation.
 § 36
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-3) GS 32.664, SGS 782.41
+9) GS 32.154, SGS 782.11
+10) GS 32.151, SGS 782.22
+11) GS 32.664, SGS 782.41
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -541,8 +549,8 @@ GS 35.0766
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -751,6 +759,26 @@ GS 2019.017
 eingefügt
 
 GS 2019.017
+
+21.01.2020
+
+01.03.2020
+
+§ 4a
+
+eingefügt
+
+GS 2020.009
+
+21.01.2020
+
+01.03.2020
+
+§ 34 Abs. 3
+
+eingefügt
+
+GS 2020.009
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -763,7 +791,7 @@ GS 35.0766
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -780,6 +808,16 @@ Erlass
 Erstfassung
 
 GS 35.0766
+
+§ 4a
+
+21.01.2020
+
+01.03.2020
+
+eingefügt
+
+GS 2020.009
 
 §8
 
@@ -970,6 +1008,16 @@ GS 2019.017
 eingefügt
 
 GS 2019.017
+
+§ 34 Abs. 3
+
+21.01.2020
+
+01.03.2020
+
+eingefügt
+
+GS 2020.009
 
 * Änderungstabellen am Schluss des Erlasses
 
