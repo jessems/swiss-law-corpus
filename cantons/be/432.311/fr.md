@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.311"
 title: "Musikschulverordnung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133305/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23750"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles de musique (OEMu)
-du 22.02.2012 (état au 01.01.2012)
+du 22.02.2012 (état au 01.03.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 15 de la loi du 8 juin 2011 sur les écoles de musique (LEMu) 1),
@@ -27,7 +27,7 @@ Art. 1
 Responsabilité
 1
 La reconnaissance des écoles de musique est de la compétence de l’Office
-de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation.
+de l’école obligatoire et du conseil. *
 Art. 2
 Demande
 1
@@ -36,8 +36,7 @@ doivent être transmises avant le 1er février de l’année en question avec to
 documents et informations nécessaires.
 2
 
-Sur demande, l’école de musique devra transmettre des documents
-supplémentaires, fournir des renseignements et donner accès à ses dossiers.
+Sur demande, l’école de musique devra transmettre des documents supplémentaires, fournir des renseignements et donner accès à ses dossiers.
 3
 
 La demande est irrecevable si les documents requis n’ont pas été transmis ou
@@ -75,24 +74,19 @@ et des directions d’école
 2.1 Droit complémentaire
 Art. 4
 1
-Les conditions d’engagement des membres du corps enseignant et des
-directions des écoles de musique sont régies par le contrat d’engagement et le
-droit des obligations, pour autant que la présente ordonnance ne prévoie pas
-de dispositions à cet égard.
+Les conditions d’engagement des membres du corps enseignant et des directions des écoles de musique sont régies par le contrat d’engagement et le droit
+des obligations, pour autant que la présente ordonnance ne prévoie pas de dispositions à cet égard.
 
 2.2 Engagement
 Art. 5
 
-Modification du degré d’occupation des membres du corps
-enseignant
+Modification du degré d’occupation des membres du corps enseignant
 1
 Les écoles de musique et les membres du corps enseignant fixent un degré
 d’occupation dans le contrat d’engagement.
 2
 
-Les écoles de musique communiquent par écrit aux membres du corps
-enseignant toute modification du degré d’occupation au début du semestre
-moyennant un préavis de 30 jours au minimum.
+Les écoles de musique communiquent par écrit aux membres du corps enseignant toute modification du degré d’occupation au début du semestre moyennant un préavis de 30 jours au minimum.
 3
 
 L’augmentation du degré d’occupation nécessite l’accord des membres du
@@ -116,8 +110,7 @@ c
 Les motifs sont en particulier pertinents lorsque l’employé ou l’employée
 fournit des performances insuffisantes;
 n’a, à plusieurs reprises, pas respecté les instructions de ses supérieurs;
-perturbe durablement l’ambiance de travail dans son service par son
-comportement durant les heures de travail, ou
+perturbe durablement l’ambiance de travail dans son service par son comportement durant les heures de travail, ou
 
 3
 
@@ -125,8 +118,7 @@ comportement durant les heures de travail, ou
 
 d
 
-exerce un harcèlement sexuel à l’égard d’autres collègues ou de
-personnes assistées ou se trouvant dans une relation de dépendance.
+exerce un harcèlement sexuel à l’égard d’autres collègues ou de personnes assistées ou se trouvant dans une relation de dépendance.
 3
 Les employés et employées peuvent résilier leurs rapports de travail pour la
 fin d’un semestre scolaire moyennant un préavis de trois mois.
@@ -136,36 +128,29 @@ Les parties peuvent s’entendre sur un autre terme ou délai de préavis.
 
 Art. 7
 
-Résiliation des rapports de travail de remplaçants ou
-remplaçantes
+Résiliation des rapports de travail de remplaçants ou remplaçantes
 1
-Les rapports de travail de remplaçants ou remplaçantes se terminent au
-moment où le ou la titulaire du poste reprend ses fonctions.
+Les rapports de travail de remplaçants ou remplaçantes se terminent au moment où le ou la titulaire du poste reprend ses fonctions.
 2
 
 Les rapports de travail de remplaçants ou remplaçantes engagés pour moins
-d’un mois peuvent être résiliés par le membre du corps enseignant ou la
-direction d’école du jour au lendemain.
+d’un mois peuvent être résiliés par le membre du corps enseignant ou la direction d’école du jour au lendemain.
 3
 
 Les rapports de travail de remplaçants ou remplaçantes engagés pour plus
 d’un mois peuvent être résiliés par le membre du corps enseignant ou l’autorité
 d’engagement au cours du premier mois moyennant un préavis de sept jours. A
-partir du deuxième mois, le préavis est fixé à unmois pour la fin du mois
-suivant.
+partir du deuxième mois, le préavis est fixé à unmois pour la fin du mois suivant.
 Art. 8
 Mandat du corps enseignant
 1
 Le mandat du corps enseignant est régi par analogie par la législation sur le
 statut du corps enseignant et comprend l’enseignement, l’éducation, le conseil,
 l’accompagnement et la collaboration au sein de l’école. Les membres du
-corps enseignant collaborent avec les élèves, les représentants légaux, les
-collègues, la direction d’école ainsi que toute autre personne faisant partie de
-l’environnement scolaire.
+corps enseignant collaborent avec les élèves, les représentants légaux, les collègues, la direction d’école ainsi que toute autre personne faisant partie de l’environnement scolaire.
 2
 
-Les membres du corps enseignant suivent une formation continue,
-entretiennent et élargissent leurs qualifications artistiques et pédagogiques.
+Les membres du corps enseignant suivent une formation continue, entretiennent et élargissent leurs qualifications artistiques et pédagogiques.
 Art. 9
 Temps de travail annuel
 1
@@ -189,14 +174,12 @@ Le degré d’occupation des membres du corps enseignant se calcule sur la
 base du nombre de leçons qu’ils doivent dispenser.
 2
 
-Un degré d’occupation de 100 pour cent correspond à 1368 leçons de 40
-minutes par an.
+Un degré d’occupation de 100 pour cent correspond à 1368 leçons de 40 minutes par an.
 3
 
 Pour les cours d’ensemble, de choeur et d’orchestre ainsi que dans d’autres
 cours et disciplines impliquant une charge de travail exceptionnelle, un degré
-d’occupation de 100 pour cent équivaut au minimum à 912 leçons de 40
-minutes par an. L’école de musique fixe les cours et disciplines ainsi que le
+d’occupation de 100 pour cent équivaut au minimum à 912 leçons de 40 minutes par an. L’école de musique fixe les cours et disciplines ainsi que le
 nombre de leçons dispensées dans le cadre de ceux-ci, proportionnellement
 au degré d’occupation.
 Art. 11
@@ -228,8 +211,7 @@ Elle s’applique en outre par analogie
 au versement du 13e mois de traitement;
 à l'imputation des revenus provenant d'une activité lucrative ou acquis en
 compensation;
-à la décharge horaire dans le cadre de l’article 48, alinéa 1 de
-l’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1).
+à la décharge horaire dans le cadre de l’article 48, alinéa 1 de l’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1).
 
 Art. 13
 Applicabilité du droit sur le personnel
@@ -249,13 +231,11 @@ RSB 430.251.0
 
 c
 
-au droit au traitement pendant le service militaire, le service dans la
-protection civile ou le service civil,
+au droit au traitement pendant le service militaire, le service dans la protection civile ou le service civil,
 à l’adaptation du traitement au renchérissement,
 au droit aux allocations familiales et aux allocations d’entretien,
 au droit aux primes de fidélité,
-au droit à la poursuite du versement du traitement aux membres de la
-famille.
+au droit à la poursuite du versement du traitement aux membres de la famille.
 
 d
 e
@@ -265,8 +245,7 @@ g
 Art. 14
 Traitement du corps enseignant
 1
-Le traitement du corps enseignant correspond à la classe de traitement 6
-prévue par la législation sur le statut du corps enseignant.
+Le traitement du corps enseignant correspond à la classe de traitement 6 prévue par la législation sur le statut du corps enseignant.
 Art. 15
 Traitement des directions d’école
 1
@@ -279,8 +258,7 @@ L’attribution aux classes de traitement est effectuée conformément à l’an
 Art. 16
 Prévoyance professionnelle
 1
-Les écoles de musique déterminent auprès de quelle institution de
-prévoyance elles assurent les membres de leur corps enseignant ainsi que les
+Les écoles de musique déterminent auprès de quelle institution de prévoyance elles assurent les membres de leur corps enseignant ainsi que les
 personnes exerçant des fonctions de direction au sein de leur établissement.
 
 3 Organisation et tâches de l’Association des écoles de musique
@@ -295,9 +273,8 @@ musique et permet des échanges réguliers avec les institutions de musique.
 Art. 18
 Tâches
 1
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation est compétent pour la conclusion du contrat de prestations entre le
-canton et l’Association des écoles de musique.
+L’Office de l’école obligatoire et du conseil est compétent pour la conclusion
+du contrat de prestations entre le canton et l’Association des écoles de musique. *
 2
 
 a
@@ -321,39 +298,32 @@ l’établissement des rapports et les responsabilités.
 Art. 19
 Collaboration et échange d’informations
 1
-L’Association des écoles de musique assure la collaboration et l’échange
-d’informations avec l’Office de l’enseignement préscolaire et obligatoire, du
-conseil et de l’orientation.
+L’Association des écoles de musique assure la collaboration et l’échange d’informations avec l’Office de l’école obligatoire et du conseil. *
 
 4 Subventions et procédure de décompte
 Art. 20
 Période de décompte
 1
 Les subventions octroyées à l’école de musique sont calculées sur la base
-des frais de personnel déterminants au sens de la LEMu encourus durant
-l’année civile en cours.
+des frais de personnel déterminants au sens de la LEMu encourus durant l’année civile en cours.
 Art. 21
 
 Nombre déterminant d’unités d’enseignement pour le calcul des
 subventions
 1
-Pour le calcul des subventions, est déterminant le nombre d’unités
-d’enseignement suivies par les élèves des écoles de musique entre le
-1er février de l’année civile en cours et le 31 janvier de l’année civile suivante.
+Pour le calcul des subventions, est déterminant le nombre d’unités d’enseignement suivies par les élèves des écoles de musique entre le 1 er février de
+l’année civile en cours et le 31 janvier de l’année civile suivante.
 2
 
-Si l’enseignement est interrompu en cours de semestre, le canton et les
-communes continuent de verser leurs subventions jusqu’à la fin du semestre
-en question. Les écoles de musique sont tenues de remplacer autant que
-possible les élèves qui ne suivent pas le cours jusqu’à la fin du semestre.
+Si l’enseignement est interrompu en cours de semestre, le canton et les communes continuent de verser leurs subventions jusqu’à la fin du semestre en
+question. Les écoles de musique sont tenues de remplacer autant que possible
+les élèves qui ne suivent pas le cours jusqu’à la fin du semestre.
 3
 
 Si l’inscription est effectuée au début du semestre, les subventions sont à la
-charge de la commune dans laquelle l’élève de l’école de musique a son
-domicile civil à la date du 1 er février ou du 1er août suivant le semestre
-concerné. Si elle a lieu pendant le semestre en cours, le domicile civil
-déterminant est celui existant au début du contrat liant l’élève à l’école de
-musique.
+charge de la commune dans laquelle l’élève de l’école de musique a son domicile civil à la date du 1er février ou du 1er août suivant le semestre concerné. Si
+elle a lieu pendant le semestre en cours, le domicile civil déterminant est celui
+existant au début du contrat liant l’élève à l’école de musique.
 Art. 22
 Formations reconnues
 1
@@ -362,9 +332,8 @@ reconnues par la législation sur les subsides de formation.
 Art. 23
 Durée du droit à des subventions
 1
-Le droit à des subventions s’applique toujours jusqu’à la fin du semestre
-pendant lequel les limites d’âge sont atteintes, mais au maximum jusqu’à la fin
-du semestre pendant lequel la formation est achevée.
+Le droit à des subventions s’applique toujours jusqu’à la fin du semestre pendant lequel les limites d’âge sont atteintes, mais au maximum jusqu’à la fin du
+semestre pendant lequel la formation est achevée.
 
 7
 
@@ -373,15 +342,13 @@ du semestre pendant lequel la formation est achevée.
 Art. 24
 Procédure de décompte
 1
-L’Association des écoles de musique remet à l’Office de l’enseignement
-préscolaire et obligatoire, du conseil et de l’orientation les documents
-nécessaires au calcul des subventions octroyées aux écoles de musique avant
-le 31 mai de l’année civile suivante.
+L’Association des écoles de musique remet à l’Office de l’école obligatoire et
+du conseil les documents nécessaires au calcul des subventions octroyées aux
+écoles de musique avant le 31 mai de l’année civile suivante. *
 2
 
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation établit le décompte, arrête les subventions et les verse aux écoles
-de musique jusqu’au 31 août de l’année civile suivante.
+L’Office de l’école obligatoire et du conseil établit le décompte, arrête les subventions et les verse aux écoles de musique jusqu’au 31 août de l’année civile
+suivante. *
 3
 
 Jusqu’à 90 pour cent des montants peuvent faire l’objet d’avances.
@@ -390,19 +357,16 @@ Jusqu’à 90 pour cent des montants peuvent faire l’objet d’avances.
 Art. 25
 Dispositions transitoires
 1
-Les dispositions applicables à la reconnaissance des écoles de musique
-déposant une nouvelle demande de reconnaissance après l’entrée en vigueur
-de la présente ordonnance sont régies par l’ancien droit jusqu’au 31 juillet
-2014. Les compétences sont régies par le nouveau droit.
+Les dispositions applicables à la reconnaissance des écoles de musique déposant une nouvelle demande de reconnaissance après l’entrée en vigueur de
+la présente ordonnance sont régies par l’ancien droit jusqu’au 31 juillet 2014.
+Les compétences sont régies par le nouveau droit.
 2
 
-Les écoles de musique reconnues en vertu de l’article 25, alinéa 1 doivent
-déposer une nouvelle demande de reconnaissance conformément au nouveau
+Les écoles de musique reconnues en vertu de l’article 25, alinéa 1 doivent déposer une nouvelle demande de reconnaissance conformément au nouveau
 droit à compter du 1er août 2014.
 3
 
-Les rapports de travail existant au moment de l’entrée en vigueur de la
-présente ordonnance sont régis par l’ancien droit jusqu’au 31 juillet 2012.
+Les rapports de travail existant au moment de l’entrée en vigueur de la présente ordonnance sont régis par l’ancien droit jusqu’au 31 juillet 2012.
 4
 
 Pour l’année 2012, le décompte est effectué selon l’ancien droit, les parts des
@@ -414,9 +378,7 @@ Le décompte sera effectué selon le nouveau droit la première fois en l’an
 Art. 26
 Abrogation d’un acte législatif
 1
-L’ordonnance du 4 juin 1997 sur les conditions d’engagement et de
-rémunération dans les écoles de musique (OERM) (RSB 430.255.1) est
-abrogée.
+L’ordonnance du 4 juin 1997 sur les conditions d’engagement et de rémunération dans les écoles de musique (OERM) (RSB 430.255.1) est abrogée.
 Art. 27
 Entrée en vigueur
 1
@@ -579,19 +541,16 @@ le nombre moyen d'inscriptions des trois dernières années scolaires.
 A2 Annexe 2 à l'article 15, alinéa 2
 Art. A2-1
 1
-La rémunération globale de la direction d'école pour un degré d'occupation
-allant jusqu'à 100 pour cent correspond au maximum à la classe de traitement
+La rémunération globale de la direction d'école pour un degré d'occupation allant jusqu'à 100 pour cent correspond au maximum à la classe de traitement
 15 prévue par la législation sur le statut du corps enseignant.
 2
 
 La rémunération globale de la direction d'école pour un degré d'occupation se
-situant entre 100 et 200 pour cent correspond au maximum à la classe de
-traitement 14 prévue par la législation sur le statut du corps enseignant.
+situant entre 100 et 200 pour cent correspond au maximum à la classe de traitement 14 prévue par la législation sur le statut du corps enseignant.
 3
 
 La rémunération globale de la direction d'école pour un degré d'occupation se
-situant entre 200 et 300 pour cent correspond au maximum à la classe de
-traitement 13 prévue par la législation sur le statut du corps enseignant.
+situant entre 200 et 300 pour cent correspond au maximum à la classe de traitement 13 prévue par la législation sur le statut du corps enseignant.
 
 432.311
 
@@ -616,10 +575,19 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 22.02.2012
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2012
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -628,10 +596,25 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1 al. 1
+Art. 18 al. 1
+Art. 19 al. 1
+Art. 24 al. 1
+Art. 24 al. 2
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
 
 12-24
+20-015
+20-015
+20-015
+20-015
+20-015
 
 432.311
 
@@ -643,17 +626,41 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
+Art. 18 al. 1
+Art. 19 al. 1
+Art. 24 al. 1
+Art. 24 al. 2
 
 22.02.2012
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2012
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
 
 12-24
+20-015
+20-015
+20-015
+20-015
+20-015
