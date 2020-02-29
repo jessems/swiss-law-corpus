@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2018-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/41724b23-f719-4d72-8eb5-c321faaa27b0/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4d9c17a0-034e-44ad-b173-d3a7f846b64d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "portal-html"
 ---
@@ -33,7 +33,7 @@ décrète
 
 ###### Art. 1 But (LFo, art. 1)
 
-<sup>1</sup> La présente loi a pour but d'assurer l'application de la législation fédérale sur les forêts. Elle vise en particulier à :
+<sup>1</sup> La présente loi a pour but d'assurer l'application de la législation fédérale sur les forêts[^1]. Elle vise en particulier à :
 
 - a. garantir la conservation des forêts dans leur étendue et leur répartition géographique ;
 - b. protéger les forêts en tant qu'écosystème naturel ;
@@ -66,7 +66,7 @@ décrète
 
 <sup>3</sup> Le règlement[^3] définit notamment les notions de pâturages boisés et de forêts de montagne.
 
-<sup>4</sup> Les cultures d'arbres temporaires en terrain nu, non soumises au régime forestier, sont les plantations annoncées comme telles au département en charge des forêts (ci-après : le département) au moment de leur installation. La nature inscrite au Registre foncier reste inchangée.
+<sup>4</sup> Les cultures d'arbres temporaires en terrain nu, non soumises au régime forestier, sont les plantations annoncées comme telles au département en charge des forêts (ci-après : le département)[^4] au moment de leur installation. La nature inscrite au Registre foncier reste inchangée.
 
 ###### Art. 5 Forêts publiques et privées
 
@@ -81,7 +81,7 @@ décrète
 
 ###### Art. 6 Département et service (LFo, art. 51)
 
-<sup>1</sup> Le Conseil d'Etat désigne le département en charge des forêts et le service en charge de l'application de la législation forestière (ci-après : le service)[^4] .
+<sup>1</sup> Le Conseil d'Etat désigne le département en charge des forêts[^4] et le service en charge de l'application de la législation forestière (ci-après : le service)[^4] .
 
 <sup>2</sup> Le service contribue à la coordination des politiques publiques qui interagissent avec le domaine de la forêt.
 
@@ -123,13 +123,13 @@ décrète
 
 <sup>2</sup> Le groupement forestier prend la forme d'une corporation de droit public dotée de la personnalité juridique.
 
-<sup>3</sup> Le Conseil d'Etat règle l'organisation des groupements forestiers, ainsi que la participation de l'Etat au coût des tâches confiées aux groupements forestiers et qui incombent au service de par la législation fédérale et cantonale.
+<sup>3</sup> Le Conseil d'Etat règle l'organisation des groupements forestiers, ainsi que la participation de l'Etat au coût des tâches confiées aux groupements forestiers et qui incombent au service de par la législation fédérale[^1] et cantonale.
 
 <sup>4</sup> Les propriétaires de forêts privées peuvent confier la gestion de leurs forêts aux groupements forestiers sur la base de contrats de gestion ou de baux à ferme.
 
 ###### Art. 12 Droit supplétif
 
-<sup>1</sup> A défaut de prescription légale, réglementaire ou statutaire, les dispositions du Code civil suisse sur les associations sont applicables par analogie aux groupements forestiers.
+<sup>1</sup> A défaut de prescription légale, réglementaire ou statutaire, les dispositions du Code civil suisse[^5] sur les associations sont applicables par analogie aux groupements forestiers.
 
 ### Sous-section III Dispositions diverses
 
@@ -143,9 +143,9 @@ décrète
 
 <sup>4</sup> Les inspecteurs des forêts et les gardes forestiers de triage sont assermentés par le préfet du district de leur lieu d'activité lors de leur entrée en fonction.
 
-###### Art. 14 Compétences[^5]
+###### Art. 14 Compétences[^6]
 
-<sup>1</sup> Le règlement[^3] fixe les compétences de l'inspecteur cantonal des forêts, des inspecteurs des forêts et des gardes forestiers de triage pour l'exécution de la législation fédérale et cantonale.
+<sup>1</sup> Le règlement[^3] fixe les compétences de l'inspecteur cantonal des forêts, des inspecteurs des forêts et des gardes forestiers de triage pour l'exécution de la législation fédérale[^1] et cantonale.
 
 ###### Art. 15 Domaines cantonaux
 
@@ -197,7 +197,7 @@ décrète
 
 <sup>2</sup> La taxe est versée au Fonds cantonal de conservation des forêts.
 
-###### Art. 21 Compensation de la plus-value (LFo, art. 9)[^6]
+###### Art. 21 Compensation de la plus-value (LFo, art. 9)[^7]
 
 <sup>1</sup> Lorsque des avantages financiers considérables résultent de l'octroi d'une autorisation de défricher, ils font l'objet d'une compensation équitable sous la forme d'une contribution de plus-value prélevée par le service. Le montant de cette contribution ne peut excéder 50% de la plus-value.
 
@@ -207,9 +207,9 @@ décrète
 
 <sup>4</sup> Les sommes perçues sont versées au Fonds cantonal de conservation des forêts.
 
-<sup>5</sup> La taxe sur la plus-value n'est pas due lorsque l'autorisation de défrichement octroyée est liée à une mesure d'aménagement du territoire au sens de l'article 5 LAT.
+<sup>5</sup> La taxe sur la plus-value n'est pas due lorsque l'autorisation de défrichement octroyée est liée à une mesure d'aménagement du territoire au sens de l'article 5 LAT[^8].
 
-###### Art. 22 Fonds cantonal de conservation des forêts[^7]
+###### Art. 22 Fonds cantonal de conservation des forêts[^9]
 
 <sup>1</sup> Le Fonds cantonal de conservation des forêts, inscrit au bilan de l'Etat, est alimenté par :
 
@@ -233,7 +233,7 @@ décrète
 
 <sup>2</sup> Lorsque la constatation de la nature forestière est liée à une demande de défrichement, l'autorité habilitée à autoriser le défrichement est compétente.
 
-<sup>3</sup> Outre les cas prévus par la législation fédérale, le service peut ordonner une constatation de la nature forestière notamment dans les cas suivants :
+<sup>3</sup> Outre les cas prévus par la législation fédérale[^1], le service peut ordonner une constatation de la nature forestière notamment dans les cas suivants :
 
 - a. lors d'une demande de permis de construire à proximité d'une lisière qui n'a pas encore été délimitée ;
 - b. lorsqu'il y a atteinte illicite à l'aire forestière.
@@ -312,11 +312,11 @@ décrète
 
 <sup>1</sup> Les exploitations qui, sans constituer un défrichement, compromettent ou perturbent les fonctions ou la gestion de la forêt sont interdites.
 
-<sup>2</sup> La loi vaudoise sur l'expropriation[^9] est applicable au rachat des droits qui créent un préjudice. Le Conseil d'Etat peut conférer le droit d'expropriation aux propriétaires privés des forêts.
+<sup>2</sup> La loi vaudoise sur l'expropriation[^10] est applicable au rachat des droits qui créent un préjudice. Le Conseil d'Etat peut conférer le droit d'expropriation aux propriétaires privés des forêts.
 
 <sup>3</sup> Si des raisons importantes le justifient, le service peut toutefois autoriser, en imposant des charges et des conditions, des exploitations et installations préjudiciables qui ne constituent pas un défrichement mais qui compromettent ou perturbent les fonctions de la forêt.
 
-###### Art. 33 Feux (LFo, art. 27)[^10]
+###### Art. 33 Feux (LFo, art. 27)[^11]
 
 <sup>1</sup> Il est interdit de faire du feu en forêt et à moins de dix mètres des lisières. Le département règle les exceptions par voie de directive.
 
@@ -568,15 +568,15 @@ décrète
 
 ###### Art. 61 b) Charge usuelle en bétail
 
-<sup>1</sup> La charge usuelle en bétail sur les pâturages boisés, fixée par le service en charge de la politique agricole, doit permettre le rajeunissement et la conservation des boisés ainsi que la pérennité de l'exploitation agricole.
+<sup>1</sup> La charge usuelle en bétail sur les pâturages boisés, fixée par le service en charge de la politique agricole[^4], doit permettre le rajeunissement et la conservation des boisés ainsi que la pérennité de l'exploitation agricole.
 
-<sup>2</sup> Le service en charge de la politique agricole[^11] et le service coordonnent toute décision modifiant l'exploitation du pâturage boisé.
+<sup>2</sup> Le service en charge de la politique agricole et le service coordonnent toute décision modifiant l'exploitation du pâturage boisé.
 
 <sup>3</sup> Le département peut prendre les mesures de protection nécessaires contre les dommages provoqués par le bétail.
 
 ###### Art. 62 Produits de la forêt
 
-<sup>1</sup> Sauf interdiction décrétée par le département dans l'intérêt de la sylviculture et de la conservation des forêts et des espèces, la récolte des cônes tombés, des champignons, des fruits sauvages ainsi que l'arrachage de toute plante croissant à l'état sauvage, y compris mousses, autres bryophytes et lichens est autorisée dans les limites fixées par le règlement concernant la protection de la flore. L'arrachage des mousses, autres bryophytes et lichens requiert en outre l'autorisation du propriétaire.
+<sup>1</sup> Sauf interdiction décrétée par le département dans l'intérêt de la sylviculture et de la conservation des forêts et des espèces, la récolte des cônes tombés, des champignons, des fruits sauvages ainsi que l'arrachage de toute plante croissant à l'état sauvage, y compris mousses, autres bryophytes et lichens est autorisée dans les limites fixées par le règlement concernant la protection de la flore[^12]. L'arrachage des mousses, autres bryophytes et lichens requiert en outre l'autorisation du propriétaire.
 
 <sup>2</sup> L'enlèvement de tout arbre, arbuste ou semis quelles que soient ses dimensions, de chablis et de tout bois gisant, ainsi que l'enlèvement de fane, de branches, de pierres et de terre ne peut avoir lieu sans autorisation du propriétaire.
 
@@ -613,7 +613,7 @@ décrète
 <sup>2</sup> A cette fin, le département peut :
 
 - a. décréter la création de syndicats de grands travaux, d'entretien ou de travaux collectifs ;
-- b. prendre les mesures d'expropriation nécessaires ; la loi vaudoise sur l'expropriation du 25 novembre 1974 est applicable[^9] ;
+- b. prendre les mesures d'expropriation nécessaires ; la loi vaudoise sur l'expropriation du 25 novembre 1974 est applicable[^10] ;
 - c. prendre des décisions de conservation.
 
 ###### Art. 68 Décision de conservation (LFo, art. 16, 19, 20, 23, 27, al. 1)
@@ -656,11 +656,11 @@ décrète
 
 ###### Art. 72 Ecole professionnelle (LFo, art. 29 et 30 ; OFo, art. 33)
 
-<sup>1</sup> Le Centre de formation professionnelle forestière est une école professionnelle au sens de la législation cantonale sur la formation professionnelle.
+<sup>1</sup> Le Centre de formation professionnelle forestière est une école professionnelle au sens de la législation cantonale sur la formation professionnelle[^13].
 
 <sup>2</sup> Il gère la formation professionnelle initiale, la formation continue et le perfectionnement.
 
-<sup>3</sup> Il prépare à l'obtention du CFC ou de tout autre document officiel délivré par le département en charge de la formation professionnelle attestant de la réussite d'une formation.
+<sup>3</sup> Il prépare à l'obtention du CFC ou de tout autre document officiel délivré par le département en charge de la formation professionnelle[^4] attestant de la réussite d'une formation.
 
 <sup>4</sup> L'enseignement professionnel et les cours interentreprises sont dispensés par le Centre de formation professionnelle forestière.
 
@@ -686,13 +686,13 @@ décrète
 
 <sup>1</sup> Le Fonds du Centre de formation professionnelle forestière, inscrit au bilan de l'Etat, est affecté au financement d'activités et de prestations liées à la formation professionnelle forestière.
 
-<sup>2</sup> Le règlement fixe l'alimentation du fonds ainsi que les compétences pour le financement des différentes opérations.
+<sup>2</sup> Le règlement[^3] fixe l'alimentation du fonds ainsi que les compétences pour le financement des différentes opérations.
 
 # Chapitre VI Mesures d'encouragement
 
 ## Section I Promotion de l'économie forestière et du bois
 
-###### Art. 77 Promotion de l'économie forestière et du bois[^12]
+###### Art. 77 Promotion de l'économie forestière et du bois[^14]
 
 <sup>1</sup> Le Conseil d'Etat édicte les dispositions d'exécution nécessaires à la promotion d'une économie forestière durable et à l'encouragement de l'utilisation du bois en tant que matériau de construction écologique et source d'énergie renouvelable.
 
@@ -740,7 +740,7 @@ décrète
 
 <sup>2</sup> En cas de changement d'affectation du bien subventionné, le service peut exiger la restitution totale ou partielle de la subvention.
 
-<sup>3</sup> Pour les autres cas, les dispositions de la loi sur les subventions sont applicables.
+<sup>3</sup> Pour les autres cas, les dispositions de la loi sur les subventions[^15] sont applicables.
 
 ###### Art. 82 Modes et critères d'attribution des subventions
 
@@ -748,9 +748,9 @@ décrète
 
 <sup>2</sup> Le montant minimal et maximal des subventions est fixé à l'avance pour chaque demande par le service. Le montant des subventions ne peut pas dépasser le montant calculé avec le taux maximal.
 
-###### Art. 83 Calcul des subventions[^13]
+###### Art. 83 Calcul des subventions[^16]
 
-<sup>1</sup> Les taux maximaux des subventions ainsi que les critères permettant d'arrêter le montant de la subvention sont fixés par une directive du département en charge des forêts .
+<sup>1</sup> Les taux maximaux des subventions ainsi que les critères permettant d'arrêter le montant de la subvention sont fixés par une directive du département en charge des forêts[^4] .
 
 <sup>2</sup> Le calcul des indemnités et aides financières s'effectue en tenant compte notamment :
 
@@ -763,7 +763,7 @@ décrète
 
 ###### Art. 84 Obligation de renseigner
 
-<sup>1</sup> Les prescriptions relatives à l'obligation de renseigner et de collaborer prévues par la loi sur les subventions sont applicables.
+<sup>1</sup> Les prescriptions relatives à l'obligation de renseigner et de collaborer prévues par la loi sur les subventions[^15] sont applicables.
 
 ###### Art. 85 Contrôle et suivi
 
@@ -774,17 +774,17 @@ décrète
 - a. vérifier l'utilisation de la subvention ;
 - b. s'assurer du respect des charges et conditions ;
 - c. identifier les risques financiers pour l'Etat et, le cas échéant, mettre en place une procédure de gestion des risques ;
-- d. disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les subventions.
+- d. disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les subventions[^15].
 
 <sup>3</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.– fournit les informations sur la base de la formule de rapport financier. Le service édicte les directives relatives à la formule de rapport financier.
 
-<sup>4</sup> Les prescriptions prévues par la loi sur les subventions[^14] sont réservées.
+<sup>4</sup> Les prescriptions prévues par la loi sur les subventions[^15] sont réservées.
 
 ###### Art. 86 Charges et conditions
 
 <sup>1</sup> L'octroi d'une subvention directe ou indirecte peut être assorti de charges et de conditions (exigence de garanties financières, mesures favorisant la viabilité économique du projet, non distribution de dividendes, regroupements ou réorganisations de structures, etc).
 
-<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.– est tenu de soumettre ses comptes au contrôle restreint d'un organe de révision selon les prescriptions du Code des obligations[^15] .
+<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.– est tenu de soumettre ses comptes au contrôle restreint d'un organe de révision selon les prescriptions du Code des obligations[^17] .
 
 <sup>3</sup> Le service détermine les mesures de conservation et d'entretien des forêts, ouvrages et installations subventionnés.
 
@@ -792,13 +792,13 @@ décrète
 
 <sup>1</sup> L'inobservation des conditions fixées entraîne l'obligation pour le bénéficiaire de rembourser tout ou partie des subventions perçues. En principe, pour les aspects fonciers, cette obligation a une durée de vingt-cinq ans ; dans les autres cas, le service décide.
 
-<sup>2</sup> L'obligation de rembourser tout ou partie des subventions peut être garantie par une charge foncière de droit public privilégiée conformément aux dispositions du code de droit privé judiciaire vaudois[^16] , ou tout autre moyen de garantie. L'inscription se fait sur réquisition du service.
+<sup>2</sup> L'obligation de rembourser tout ou partie des subventions peut être garantie par une charge foncière de droit public privilégiée conformément aux dispositions du code de droit privé judiciaire vaudois[^18] , ou tout autre moyen de garantie. L'inscription se fait sur réquisition du service.
 
 ###### Art. 88 Fonds d'investissement forestier (LFo, art. 40 ; OFo, art. 60-64)
 
 <sup>1</sup> Le service gère un Fonds d'investissement forestier (FIF). Ce Fonds est alimenté par les versements de la Confédération.
 
-<sup>2</sup> L'Etat garantit le remboursement à la Confédération des sommes prêtées. En cas de force majeure, la durée de cette garantie peut excéder les cinq ans prévus par la loi sur les subventions[^14] .
+<sup>2</sup> L'Etat garantit le remboursement à la Confédération des sommes prêtées. En cas de force majeure, la durée de cette garantie peut excéder les cinq ans prévus par la loi sur les subventions[^15] .
 
 <sup>3</sup> Les dispositions de la législation fédérale sur les forêts[^1] concernant les crédits d'investissement sont applicables par analogie aux conditions d'octroi et de fonctionnement du fonds.
 
@@ -825,11 +825,11 @@ décrète
 - c. les mesures techniques ;
 - d. les mesures organisationnelles.
 
-###### Art. 91 Prévention et réparation des dégâts aux forêts[^17]
+###### Art. 91 Prévention et réparation des dégâts aux forêts[^19]
 
 <sup>1</sup> En cas de catastrophe, l'Etat peut allouer des indemnités pour la reconstitution de toutes les forêts, quelle que soit leur fonction, ainsi que pour la réparation des installations endommagées.
 
-<sup>2</sup> Afin de prévenir et réparer les dégâts aux forêts ayant une fonction protectrice et à celles des zones tampon, l'Etat alloue des indemnités notamment pour :
+<sup>2</sup> Afin de prévenir et réparer les dégâts aux forêts, l'Etat alloue des indemnités notamment pour :
 
 - a. les mesures destinées à prévenir les dégâts extraordinaires tels que le feu, les maladies, les parasites ou la pollution pourraient causer aux forêts et qui compromettraient leur conservation ;
 - b. la réparation des dégâts susmentionnés et des dommages causés par des dangers naturels, ainsi que les exploitations forcées qui en résultent.
@@ -889,11 +889,11 @@ décrète
 
 ###### Art. 98 Autorisations et décisions
 
-<sup>1</sup> Sauf mention contraire expresse, le service est compétent pour délivrer toute autorisation ou prendre toute décision découlant de la législation fédérale sur les forêts ou de la présente loi.
+<sup>1</sup> Sauf mention contraire expresse, le service est compétent pour délivrer toute autorisation ou prendre toute décision découlant de la législation fédérale sur les forêts[^1] ou de la présente loi.
 
 <sup>2</sup> Dans les autres cas, le service délivre à l'attention de l'autorité compétente un préavis ou l'autorisation spéciale requise.
 
-###### Art. 99 Infractions (LFo, art. 42 à 45)[^18]
+###### Art. 99 Infractions (LFo, art. 42 à 45)[^20]
 
 <sup>1</sup> Celui qui intentionnellement ou par négligence contrevient à la présente loi ou à ses dispositions d'application sera puni de l'amende, sans préjudice de l'obligation de réparer le dommage causé.
 
@@ -901,7 +901,7 @@ décrète
 
 <sup>3</sup> Les dispositions pénales de la loi fédérale sur les forêts[^1] sont réservées.
 
-<sup>4</sup> La poursuite se déroule selon la procédure prévue par la loi sur les contraventions[^19] .
+<sup>4</sup> La poursuite se déroule selon la procédure prévue par la loi sur les contraventions[^21] .
 
 ###### Art. 100 Exécution forcée (LFo, art. 50)
 
@@ -909,17 +909,17 @@ décrète
 
 <sup>2</sup> Ces frais sont arrêtés par le service.
 
-<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la poursuite pour dettes et la faillite[^20] .
+<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la poursuite pour dettes et la faillite[^22] .
 
 ###### Art. 101 Hypothèque légale (LFo, art. 50)
 
-<sup>1</sup> La créance de l'Etat ou de la Commune pour les frais d'exécution par substitution d'une décision d'application de la présente loi est garantie par une hypothèque légale, conformément aux dispositions du code de droit privé judiciaire vaudois[^16] .
+<sup>1</sup> La créance de l'Etat ou de la Commune pour les frais d'exécution par substitution d'une décision d'application de la présente loi est garantie par une hypothèque légale, conformément aux dispositions du code de droit privé judiciaire vaudois[^18] .
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition de l'autorité compétente ; elle indique le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis du montant à percevoir certifiée conforme à l'original ainsi que, cas échéant, d'une copie des décisions prises par l'autorité de recours.
 
 ###### Art. 102 Charge foncière (LFo, art. 50)
 
-<sup>1</sup> L'obligation de démolir des constructions illicites situées dans l'aire forestière peut être garantie par une charge foncière de droit public privilégiée, conformément aux dispositions du code de droit privé judiciaire vaudois[^16] .
+<sup>1</sup> L'obligation de démolir des constructions illicites situées dans l'aire forestière peut être garantie par une charge foncière de droit public privilégiée, conformément aux dispositions du code de droit privé judiciaire vaudois[^18] .
 
 <sup>2</sup> Il en va de même des mesures ordonnées pour rétablir une situation conforme au droit.
 
@@ -927,7 +927,7 @@ décrète
 
 ###### Art. 103 Voies de recours (LFo, art. 46)
 
-<sup>1</sup> La loi sur la procédure administrative[^21] est applicable aux recours contre les décisions prises en application de la présente loi.
+<sup>1</sup> La loi sur la procédure administrative[^23] est applicable aux recours contre les décisions prises en application de la présente loi.
 
 # Chapitre VIII Dispositions finales
 
@@ -942,27 +942,27 @@ décrète
 [^1]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 [^2]: Ordonnance du 30.11.1992 sur les forêts (RS 921.01)
 [^3]: Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
-[^4]: Direction générale de l'environnement
-[^5]: Historique: Modif. 4 du 13.09.2022 (Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 22, Al. 1, d; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
-[^6]: Historique: Modif. 1 du 24.04.2018 (Introduction Al. 5; entrée en vigueur au 01.09.2018)
-[^7]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 14, Al. 2; entrée en vigueur au 01.01.2023; Introduction Al. 1, d; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Code civil suisse du 10 décembre 1907, RS 210
+[^6]: Historique: Modif. 4 du 13.09.2022 (Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 22, Al. 1, d; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^7]: Historique: Modif. 1 du 24.04.2018 (Introduction Al. 5; entrée en vigueur au 01.09.2018)
 [^8]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-[^9]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^10]: Historique: Modif. 5 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 69b; entrée en vigueur au 01.01.2025)
-[^11]: Service de l'agriculture
-[^12]: Historique: Modif. 3 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.03.2022; Introduction Al. 2bis; entrée en vigueur au 01.03.2022)
-[^13]: Historique: Modif. 6 du 17.12.2025 (Introduction Al. 3; entrée en vigueur au 01.03.2026)
-[^14]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^15]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^16]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^17]: Historique: Modif. 2 du 11.12.2019 (Modification Al. 2; entrée en vigueur au 01.03.2020)
-[^18]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 14, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 22, Al. 1, d; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
-[^19]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^20]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^22]: Code des obligations du 30 mars 1911, RS 220
-[^23]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^24]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^25]: Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
-[^26]: Code civil suisse du 10 décembre 1907, RS 210
-[^27]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 14, Al. 2; entrée en vigueur au 01.01.2023; Introduction Al. 1, d; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^10]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^11]: Historique: Modif. 5 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 69b; entrée en vigueur au 01.01.2025)
+[^12]: Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
+[^13]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^14]: Historique: Modif. 3 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.03.2022; Introduction Al. 2bis; entrée en vigueur au 01.03.2022)
+[^15]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^16]: Historique: Modif. 6 du 17.12.2025 (Introduction Al. 3; entrée en vigueur au 01.03.2026)
+[^17]: Code des obligations du 30 mars 1911, RS 220
+[^18]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^19]: Historique: Modif. 2 du 11.12.2019 (Modification Al. 2; entrée en vigueur au 01.03.2020)
+[^20]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 14, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 22, Al. 1, d; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^21]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^22]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^23]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^24]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^25]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^26]: Service de l'agriculture
+[^27]: Direction générale de l'environnement
