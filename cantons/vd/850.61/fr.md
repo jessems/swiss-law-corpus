@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183682/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/215175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 07.04.2022
 
 LOI
 850.61
@@ -20,7 +20,6 @@ handicapées
 du 10 février 2004
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Titre I
@@ -70,19 +69,19 @@ présente loi ;
 b. aux fournisseurs de prestations qui servent des prestations en leur faveur.
 2 Les fournisseurs de prestations sont les établissements socio-éducatifs et les organismes reconnus
 
-par le département en charge de l'action et de l'aide sociale.
+par le département en charge de l'action et de l'aide sociale[A].
 
 3 Les établissements psycho-sociaux médicalisés (EPSM), au sens de l'article 3a de la loi
 
 du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt
-public[A] , les pensions psycho-sociales (PPS), au sens de la loi du 24 janvier 2006 d'aide aux personnes
-recourant à l'action médico-sociale[B] , ainsi que les organismes tiers qui fournissent des prestations
+public[B] , les pensions psycho-sociales (PPS), au sens de la loi du 24 janvier 2006 d'aide aux personnes
+recourant à l'action médico-sociale[C] , ainsi que les organismes tiers qui fournissent des prestations
 sur délégation d'un EPSM ou d'une PPS sont exclus du champ d'application de la présente loi.
-[A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
+[A] Voir l'organigramme de l'Etat de Vaud
+[B] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
-
-[B] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[C] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
 Art. 3
 
@@ -126,6 +125,14 @@ l'atelier.
 
 3 Les établissements socio-éducatifs sont tenus d'obtenir une autorisation d'exploiter du département.
 
+1
+7
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+2
+
 Art. 3a
 
 Organisme 7
@@ -134,14 +141,6 @@ Organisme 7
 
 difficultés sociales des prestations favorisant leur insertion sociale ou professionnelle, ou qui assure la
 défense de leurs droits.
-
-1
-7
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-2
 
 Art. 4
 
@@ -185,8 +184,8 @@ sociales et les établissements socio-éducatifs, tels que définis par l'articl
 2 Si la personne handicapée ou en grandes difficultés est incapable de discernement et se trouve dans
 
 les établissements socio-éducatifs, tels que définis par l'article 3, elle est soumise aux règles du Code
-civil sur la protection de l'adulte et de l'enfant et de sa législation d'application [C] .
-[C] Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+civil[D] sur la protection de l'adulte et de l'enfant et de sa législation d'application .
+[D] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 6b
 
@@ -201,14 +200,13 @@ correspondent de manière adéquate à ses besoins, et que l'équipement et la c
 
 de handicap, le département peut recourir à un service ou un organisme chargé d'évaluer le besoin du
 placement en établissement socio-éducatif en fonction des problématiques de chaque bénéficiaire.
-
-1
 7
+1
 4
 6
 
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
 
@@ -266,10 +264,9 @@ déposer une plainte auprès de la Commission d'examen des plaintes des résiden
 
 2 Si la personne handicapée ou en grandes difficultés sociale est incapable de discernement, les règles
 
-du Code civil sur la protection de l'adulte et de l'enfant et de sa législation d'application sont
-applicables [C] .
-
-[C] Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+du Code civil[D] sur la protection de l'adulte et de l'enfant et de sa législation d'application sont
+applicables .
+[D] Code civil suisse du 10 décembre 1907, RS 210
 
 4
 6
@@ -312,7 +309,7 @@ matière de mesures de sûreté et de placement à des fins d'assistance est ré
 ou en grandes difficultés sociale hébergées, son représentant légal ou ses proches et les avoir
 informés de leurs droits, le médecin responsable, ou après aval de celui-ci, l'éducateur travaillant dans
 l'institution peut, suite à la consultation de l'équipe socio-éducative, imposer pour une durée limitée des
-mesures de containte strictement nécessaires à sa prise en charge:
+mesures de contrainte strictement nécessaires à sa prise en charge:
 -
 
 si d'autres mesures moins restrictives de la liberté personnelle ont échoué ou n'existent pas ;
@@ -366,9 +363,12 @@ prise en charge du résident, ainsi que sa protection.
 3 La composition et les règles d'organisation du comité de révision sont fixées par le règlement.
 
 Section III
+
+Bureau de la médiation et commission d'examen des plaintes 4,
+8
+
 Art. 6j
 
-Bureau de la médiation et commission d'examen des plaintes 4, 8
 Bureau cantonal de la médiation santé–handicap (Bureau de la médiation) 4, 8
 
 1 Le Bureau de la médiation est compétent pour :
@@ -406,24 +406,23 @@ La Commission d'examen des plaintes 4, 8
 1 La Commission d'examen des plaintes est compétente pour exercer, d'office ou sur requête, les
 
 attributions suivantes :
+a.
 
 4
 8
 
-a.
-
 assurer le respect des droits des personnes handicapées ou en grandes difficultés sociales placées
 en établissement socio-éducatif défini par la LAIH, consacrés par la présente loi ;
-
-b.
-
-traiter les plaintes et dénonciations relatives à leur prise en charge par les professionnels des
-établissements socio-éducatifs touchant aux violations des droits de la personne ;
 
 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
 
 6
+
+b.
+
+traiter les plaintes et dénonciations relatives à leur prise en charge par les professionnels des
+établissements socio-éducatifs touchant aux violations des droits de la personne ;
 
 c.
 
@@ -460,7 +459,9 @@ i.
 
 prises sur la base de l'alinéa 1, lettres e et g.
 
-2 Les autres règles sont fixées aux articles 15a et suivants LSP, et s'appliquent par analogie.
+2 Les autres règles sont fixées aux articles 15a et suivants LSP[E], et s'appliquent par analogie.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Section IV
 Art. 7
@@ -488,6 +489,8 @@ d'autres prestations reconnues.
 
 2 L'hébergement peut être :
 
+7
+
 a.
 
 de longue durée ;
@@ -504,6 +507,10 @@ d.
 
 un stage.
 
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+7
+
 Art. 7a
 
 Activité de jour 7
@@ -512,18 +519,12 @@ Activité de jour 7
 
 1.
 
+2.
+
 une prestation socio-éducative qui est composée par :
 a.
 
-7
-
 des prestations de formation ou d'occupation ;
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-7
-
-2.
 
 b.
 
@@ -595,6 +596,12 @@ Prestations d'insertion sociale et professionnelle - Compétence et mise en oeuv
 
 bénéficiaires et encourage leur mise à disposition.
 
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+8
+
 2 Les mesures d'insertion sociale peuvent être délivrées par des organismes publics ou privés en
 
 principe à but non lucratif agréés par le département.
@@ -602,12 +609,6 @@ principe à but non lucratif agréés par le département.
 3 Ces prestations, qui doivent répondre à un besoin, doivent faire l'objet d'une demande préalable au
 
 département, accompagnée d'un dossier dûment circonstancié.
-
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-8
 
 Art. 7e
 
@@ -631,7 +632,9 @@ ou en grandes difficultés sociales.
 
 2 Elle est soumise à l'autorisation du département chargé des affaires sociales (ci-après : le
 
-département), conformément à l'article 24.
+département)[A], conformément à l'article 24.
+
+[A] Voir l'organigramme de l'Etat de Vaud
 
 Art. 10
 
@@ -666,15 +669,6 @@ l'obligation de vivre dans une structure d'accueil.
 
 également bénéficier de ces prestations.
 
-Art. 13
-
-Organismes favorisant le maintien à domicile 1
-
-1 Les organismes favorisant le maintien à domicile sont ceux qui offrent des prestations spécifiques et
-
-appropriées qui permettent d'éviter le placement des personnes handicapées et de soutenir leur
-entourage.
-
 7
 1
 
@@ -683,6 +677,14 @@ Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
 
 9
 
+Art. 13
+
+Organismes favorisant le maintien à domicile 1
+
+1 Les organismes favorisant le maintien à domicile sont ceux qui offrent des prestations spécifiques et
+
+appropriées qui permettent d'éviter le placement des personnes handicapées et de soutenir leur
+entourage.
 2 Les dispositions législatives sur l'organisme médico-social vaudois, sur les unités d'accueil
 
 temporaire, sur l'aménagement du territoire et des constructions et sur les transports publics sont
@@ -776,9 +778,9 @@ Mesures d'insertion en entreprise
 1 Le département peut prendre des dispositions pour faciliter l'insertion dans une entreprise publique
 
 ou privée d'une personne handicapée qui n'a pas fait usage de son droit à la rente anticipée,
-conformément à la loi sur l'assurance vieillesse et survivants (LAVS) [D] , ou qui n'a pas atteint l'âge de
+conformément à la loi sur l'assurance vieillesse et survivants (LAVS) [F] , ou qui n'a pas atteint l'âge de
 la retraite.
-[D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[F] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 20
 
@@ -872,10 +874,10 @@ c.
 respecter les dispositions légales concernant les installations et constructions adaptées aux
 personnes handicapées.
 
-3 Le règlement [E] précise les modalités d'octroi de l'autorisation.
+3 Le règlement [G] précise les modalités d'octroi de l'autorisation.
 4 Le département informe les communes avant d'accorder les autorisations.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -886,19 +888,11 @@ Retrait de l'autorisation d'exploiter 4
 1 Le département peut suspendre, retirer ou modifier l'autorisation d'exploiter pour des motifs d'intérêt
 
 public, en particulier lorsqu'une ou des conditions de sa délivrance ne sont plus remplies.
-2 Le règlement [E] précise les modalités du retrait de l'autorisation d'exploiter.
+2 Le règlement [G] précise les modalités du retrait de l'autorisation d'exploiter.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
-
-Art. 24b
-
-Autorisation de diriger 4, 7
-
-1 Les établissements socio-éducatifs sont dirigés par un directeur au bénéfice d'une autorisation de
-
-diriger.
 
 4
 7
@@ -907,6 +901,14 @@ Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
 
 12
+
+Art. 24b
+
+Autorisation de diriger 4, 7
+
+1 Les établissements socio-éducatifs sont dirigés par un directeur au bénéfice d'une autorisation de
+
+diriger.
 
 2 Le département délivre une autorisation de diriger après avoir contrôlé que le candidat au poste de
 
@@ -945,7 +947,7 @@ Devoirs 4
 1 Le directeur met en place les conditions cadres permettant d'assurer la qualité des prestations, la
 
 sécurité, la santé des résidents et le respect de leurs droits. Il veille au respect des exigences légales.
-2 Le directeur est tenu de diriger l'établissement personnellement. Le règlement [E] fixe les modalités de
+2 Le directeur est tenu de diriger l'établissement personnellement. Le règlement [G] fixe les modalités de
 
 remplacement.
 
@@ -953,7 +955,7 @@ remplacement.
 
 l'établissement et susceptibles d'engager sa responsabilité ou celle d'une personne travaillant dans
 l'établissement.
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -970,6 +972,14 @@ d'infractions contre l'intégrité sexuelle ou autres infractions pouvant mettre
 handicapées ou en grandes difficultés sociales, et requiert de l'intéressé en particulier la production de
 l'extrait de son casier judiciaire.
 
+4
+7
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+13
+
 Art. 24e
 
 Règles particulières 4
@@ -977,12 +987,6 @@ Règles particulières 4
 1 L'autorisation de diriger est nominative et intransmissible, et doit désigner l'établissement socio-
 
 éducatif concerné.
-
-4
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-
-13
 
 2 L'autorisation de diriger peut être limitée dans le temps ou assortie de conditions. Elle ne peut être
 
@@ -1020,9 +1024,9 @@ de par sa gestion de l'établissement, le directeur a causé un dommage ou crée
 le bien-être des résidents.
 
 2 Les articles 55 et suivants sont réservés.
-3 Le règlement [E] prévoit la procédure d'octroi, de validité et de retrait de cette autorisation.
+3 Le règlement [G] prévoit la procédure d'octroi, de validité et de retrait de cette autorisation.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1042,11 +1046,6 @@ annoncés sans délai au département. Son remplacement doit être assuré.
 a. l'activité médicale soit conforme à la législation en vigueur ;
 b. l'accès aux soins soit garanti aux personnes handicapées ou en grandes difficultés sociales et
 que ces soins soient conformes à leurs besoins ;
-c. l'administration correcte des prescriptions médicales et thérapies prescrites par les médecins
-traitants soit respectée ;
-d. les règles d'hygiène, de prévention et de contrôle des infections soient suivies.
-Dans ces domaines, il collabore directement avec la direction de l'établissement, et cas échéant,
-avec les responsables du secteur de santé et du secteur socio-éducatif.
 
 4
 7
@@ -1056,6 +1055,11 @@ Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
 
 14
 
+c. l'administration correcte des prescriptions médicales et thérapies prescrites par les médecins
+traitants soit respectée ;
+d. les règles d'hygiène, de prévention et de contrôle des infections soient suivies.
+Dans ces domaines, il collabore directement avec la direction de l'établissement, et cas échéant,
+avec les responsables du secteur de santé et du secteur socio-éducatif.
 4 Après consultation des milieux concernés, le département édicte un cahier des charges de référence.
 5 La personne handicapée ou en grandes difficultés sociales conserve le droit de choisir son médecin.
 6 Le règlement sur les établissements sanitaires fixe les exigences en matière de formation et les
@@ -1094,7 +1098,10 @@ travail selon l'article 25a ;
 e.
 
 remplir les conditions posées par l'article 5 de la loi fédérale sur les institutions destinées à
-promouvoir l'intégration des personnes invalides (LIPPI).
+promouvoir l'intégration des personnes invalides (LIPPI)[H].
+[H] Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des
+
+personnes invalides (RS 831.26)
 
 Art. 25a
 
@@ -1110,6 +1117,14 @@ pour les fonctions directoriales et administratives de ces établissements, qui 
 spécificités, en particulier de leur taille, de leurs missions et des responsabilités dévolues à ces
 fonctions.
 
+4
+7
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+15
+
 Art. 26
 
 Signalement à l'autorité de protection 6
@@ -1117,16 +1132,6 @@ Signalement à l'autorité de protection 6
 1 Le département signale à l'autorité de protection les cas où curateurs négligent leurs devoirs envers
 
 les personnes concernées bénéficiant de prestations prévues par la présente loi.
-
-4
-7
-6
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
-15
 
 Chapitre II
 Art. 27
@@ -1144,11 +1149,11 @@ l'application de la loi.
 département prend, d'office ou sur demande, les mesures nécessaires pour assurer le bien-être des
 bénéficiaires de prestations.
 
-3 Le règlement [E] précise les modalités de la surveillance et les possibilités de représentation de l'Etat
+3 Le règlement [G] précise les modalités de la surveillance et les possibilités de représentation de l'Etat
 
 auprès des organes dirigeants des fournisseurs de prestations.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1166,12 +1171,10 @@ Art. 29
 Evaluation
 
 1 Les effets de la loi sont évalués périodiquement.
-2 Le Service cantonal de recherche et d'information (SCRIS) [F] est chargé, en collaboration avec le
+2 Le Service cantonal de recherche et d'information (SCRIS)[A] est chargé, en collaboration avec le
 
 département, de définir, rassembler, traiter et analyser les données collectées par le département.
-[F] Actuellement Statistique Vaud, entité stratégique rattachée au Département des finances et des
-
-relations extérieures
+[A] Voir l'organigramme de l'Etat de Vaud
 
 Art. 30
 
@@ -1182,6 +1185,14 @@ Evaluation de la qualité
 3 Il veille à la promotion et au rétablissement de la qualité des prestations et à leur adéquation.
 4 Si nécessaire, il établit les mesures à prendre pour assurer la qualité.
 
+6
+4
+
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+16
+
 Art. 31
 
 Obligation de renseigner 1, 7
@@ -1190,15 +1201,6 @@ Obligation de renseigner 1, 7
 
 d'informer sur leurs activités. A cette fin, ils doivent fournir tous renseignements et documents
 concernant leur mission et leur financement.
-4
-1
-7
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-16
 
 2 Ils sont également tenus de communiquer au département, sans délai, tout changement de nature à
 
@@ -1250,6 +1252,7 @@ Etablissements socio-éducatifs 7
 
 les établissements socio-éducatifs doivent remplir les conditions suivantes :
 
+1
 7
 
 a.
@@ -1268,6 +1271,11 @@ d.
 
 garantir une exploitation rationnelle et économique ;
 
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+17
+
 e.
 
 remplir les exigences du département en matière de rémunération du personnel ;
@@ -1277,10 +1285,6 @@ f.
 percevoir auprès des personnes handicapées ou de leurs représentants une contribution dont le
 département fixe le montant. Les établissements proposant de l'activité de jour peuvent être
 dispensés de cette condition. Les ateliers sont dispensés de cette condition ;
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-17
 
 g.
 
@@ -1345,19 +1349,19 @@ l'intéressé, de la nature des prestations qu'il reçoit ainsi que de ses reven
 
 paiement de la contribution.
 
-4 L'intéressé, respectivement son représentant légal, est tenu de renseigner le département sur sa
-
-situation financière et de lui communiquer immédiatement tout changement de nature à modifier sa
-contribution.
-5 Le règlement [E] précise les modalités de calcul.
-
 7
 
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
 
 18
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+4 L'intéressé, respectivement son représentant légal, est tenu de renseigner le département sur sa
+
+situation financière et de lui communiquer immédiatement tout changement de nature à modifier sa
+contribution.
+5 Le règlement [G] précise les modalités de calcul.
+
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1424,17 +1428,17 @@ Convention de subventionnement 7
 
 d'évaluation, le volume des prestations attendues de l'établissement, le contrôle des prestations
 fournies.
-3 Le règlement[E] précise les modalités de conclusion des conventions.
-
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-
-d'intégration des personnes handicapées (BLV 850.61.1)
+3 Le règlement[G] précise les modalités de conclusion des conventions.
 
 7
 
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
 
 19
+
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+
+d'intégration des personnes handicapées (BLV 850.61.1)
 
 Art. 42b
 
@@ -1476,10 +1480,10 @@ du coût du service de la dette pour les infrastructures.
 3 Le département peut prendre des mesures incitatives en faveur des établissements socio-éducatifs
 
 qui développent des prestations d'hébergement à temps partiel ou d'alternatives au placement.
-4 Le règlement[E] précise les critères et les différentes modalités.
+4 Le règlement[G] précise les critères et les différentes modalités.
 5 Des directives peuvent être édictées par le département.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1509,6 +1513,10 @@ c.
 
 des ressources propres de l'établissement, à l'exception des dons et legs ;
 
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+20
+
 d.
 
 des contributions éventuelles d'autres fournisseurs de ressources (l'assurance invalidité
@@ -1518,10 +1526,6 @@ e.
 
 d'un taux équitable d'occupation ;
 
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-20
-
 f.
 
 du coût du service de la dette pour les infrastructures et pour l'équipement.
@@ -1530,10 +1534,10 @@ du coût du service de la dette pour les infrastructures et pour l'équipement.
 
 établissements proposant de l'activité de jour.
 
-4 Le règlement[E] précise les critères et les modalités de calcul.
+4 Le règlement[G] précise les critères et les modalités de calcul.
 5 Des directives peuvent être édictées par le département.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1561,11 +1565,11 @@ compenser les excédents de charges non reconnus.
 
 le Fonds d'égalisation des résultats.
 
-4 Le règlement[E] fixe les quotités et toutes les modalités relatives au Fonds d'égalisation des résultats
+4 Le règlement[G] fixe les quotités et toutes les modalités relatives au Fonds d'égalisation des résultats
 
 et au Fonds de réserve affecté.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1576,6 +1580,14 @@ Garantie de l'Etat - Principes 7, 9
 1 L'Etat garantit les emprunts et prêts liés aux investissements immobiliers reconnus pour des frais de
 
 construction, de transformation et d'aménagement des institutions.
+
+7
+9
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+21
 
 2 Les garanties émises ne doivent pas dépasser en principe le 80% du coût de l'investissement accepté
 
@@ -1588,13 +1600,6 @@ la réalisation de l'investissement sont pris en compte dans le calcul des fonds
 le département peut octroyer au nom de l'Etat pour les emprunts contractés par les établissements
 socio-éducatifs afin de financer leurs investissements, le total des engagements de l'Etat sous cette
 forme ne pouvant dépasser 350 millions de francs.
-7
-9
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-21
 
 4 Le Conseil d'Etat décide, dans les limites fixées par le Grand Conseil, de l'octroi de la garantie de l'Etat
 
@@ -1618,9 +1623,9 @@ vingt-cinq ans le but recherché. Une cessation d'activité ou un changement d'a
 2 L'établissement socio-éducatif doit fournir au détenteur de la garantie de l'Etat des gages afin de
 
 permettre la compensation et l'annulation de la garantie.
-3 Le règlement[E] fixe les principes et modalités.
+3 Le règlement[G] fixe les principes et modalités.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1641,50 +1646,33 @@ organe de révision agréé, dont le rapport est transmis au département.
 financières nécessaires, à la mise en œuvre de la présente loi et à ses dispositions d'application, ainsi
 qu'au contrôle de leur respect.
 
-4 Le règlement[E] prescrit les modalités de surveillance financière et de transmission des informations.
+4 Le règlement[G] prescrit les modalités de surveillance financière et de transmission des informations.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+22
 
 Section II
 Art. 45
 
 Aide individuelle et contribution personnelle 7
-Aide individuelle 5, 7
+Aide individuelle 5, 7, 12
 
-1 Le département octroie l'aide individuelle, au sens de l'article 32 et suivants.
-2 La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation
+1 Le département octroie l'aide individuelle, au sens de l'article 32 et suivants, par analogie aux critères
 
-et au logement cantonales vaudoises (ci-après : LHPS)[G] est applicable en ce qui concerne le calcul du
-revenu déterminant et la composition de l'unité économique de référence.
+fixés par la législation sur les prestations complémentaires AVS/AI[I].
+2 ...
+3 ...
+4 ...
+5 Le règlement précise les modalités d'octroi.
 
-7
-5
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-
-22
-
-3 En dérogation à l'alinéa 2, les personnes handicapées ou en grandes difficultés sociales au bénéfice
-
-de prestations complémentaires AVS/AI sont exclues de la LHPS.
-
-4 En cas d'écart défini dans le règlement entre la situation réelle de la personne handicapée ou en
-
-grandes difficultés sociales et celle établie sur la base de la dernière décision de taxation ou des
-déclarations précédentes de la personne, le département tient compte de sa situation réelle pour fixer
-la contribution personnelle.
-5 Le règlement[E] précise les modalités.
-
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-
-d'intégration des personnes handicapées (BLV 850.61.1)
-
-[G] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[I] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
 
 Art. 46
 
@@ -1731,17 +1719,19 @@ lorsqu'elle est entrée en possession d'une fortune.
 2 Les conditions des lettres c et d ne sont applicables que dans les cas où le département s'est
 
 substitué pour le paiement de la contribution personnelle et/ou des frais annexes au placement.
-3 Le règlement [E] fixe les modalités.
-
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-
-d'intégration des personnes handicapées (BLV 850.61.1)
-
-7
+3 Le règlement [G] fixe les modalités.
 
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+12 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+7
+5
 
 23
+
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+
+d'intégration des personnes handicapées (BLV 850.61.1)
 
 Art. 49
 
@@ -1820,10 +1810,10 @@ Principes 7
 
 d'entreprendre des travaux de construction, transformation, réfection ou mise en conformité de leurs
 infrastructures.
-2 La législation sur les marchés publics[H] est réservée.
+2 La législation sur les marchés publics[J] est réservée.
 3 Le département établit des Directives sur les infrastructures.
 
-[H] Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
+[J] Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
 
 Art. 53b
 
@@ -1845,9 +1835,9 @@ infrastructures aux exigences techniques ou légales en vigueur.
 
 font partie des charges constitutives de son prix journalier ou de la subvention calculée sur la base de
 son tarif horaire.
-5 Le règlement[E] fixe les critères et modalités de fonctionnement, ainsi que les exceptions.
+5 Le règlement[G] fixe les critères et modalités de fonctionnement, ainsi que les exceptions.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
@@ -1863,12 +1853,11 @@ modification d'une infrastructure pour répondre à de nouveaux besoins.
 
 partiellement ou totalement par un investissement garanti par l'Etat et couvert par le prix journalier ou
 la subvention calculée sur la base du tarif horaire de l'établissement socio-éducatif.
-3 Le règlement[E] fixe les critères et modalités de fonctionnement, ainsi que les exceptions.
+3 Le règlement[G] fixe les critères et modalités de fonctionnement, ainsi que les exceptions.
 
-[E] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+[G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
-
 7
 
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
@@ -1884,8 +1873,8 @@ Participation des communes
 1 La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente
 
 loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique
-sociale [I] .
-[I] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+sociale [K] .
+[K] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Titre V
 Art. 55
@@ -1935,9 +1924,9 @@ Dispositions pénales 4
 
 celles-ci, est passible d'une amende de CHF 500.– à CHF 200'000.–.
 
-2 La poursuite a lieu conformément à la loi sur les contraventions [J] .
+2 La poursuite a lieu conformément à la loi sur les contraventions [L] .
 
-[J] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 4
 
@@ -1955,9 +1944,9 @@ fondées sur la loi, aura sciemment trompé l'autorité par des déclarations in
 fournir les informations indispensables ou aura gravement failli à ses obligations, sera puni d'une
 amende de CHF 500.– à CHF 200'000.–.
 2 La violation de l'article 39, alinéa 4, est punie d'une amende jusqu'à CHF 5'000.–.
-3 La poursuite a lieu conformément à la loi sur les contraventions [J] .
+3 La poursuite a lieu conformément à la loi sur les contraventions [L] .
 
-[J] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 55c
 
@@ -1970,9 +1959,9 @@ individuelles est tenue de les rembourser.
 2 Le département réclame, par voie de décision, le remboursement des prestations.
 3 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi
 
-fédérale sur la poursuite pour dettes et la faillite [K] .
+fédérale sur la poursuite pour dettes et la faillite [M] .
 
-[K] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[M] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 56
 
@@ -2038,8 +2027,9 @@ Dénonciation 7
 
 1 Le département a qualité de partie dans la procédure pénale, au sens de l'article 104, alinéa 2 du Code
 
-de procédure pénale[L] . Il dispose des mêmes droits que la partie plaignante.
-[L] Code de procédure pénale du 12.09.1967 (BLV 312.01)
+de procédure pénale[N] . Il dispose des mêmes droits que la partie plaignante.
+
+[N] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 
 Art. 58b
 
@@ -2065,22 +2055,20 @@ Art. 59
 
 Recours 2, 3
 
-1 La loi sur la procédure administrative [M] est applicable aux recours contre les décisions du
+1 La loi sur la procédure administrative [O] est applicable aux recours contre les décisions du
 
 département.
 2…
 
-[M] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-3
-7
-11
-2
+[O] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+11 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+2
 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+3
+7
 
 28
 
