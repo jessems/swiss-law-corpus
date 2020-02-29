@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/108459/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les constructions (OC)
-du 06.03.1985 (état au 01.04.2017)
+du 06.03.1985 (état au 01.03.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC) 1), 54 du
@@ -213,8 +213,7 @@ mais ne doivent toutefois pas gêner inutilement les véhicules. La vitesse maxi
 
 La route à circulation réduite est une route sur laquelle la vitesse est réduite
 grâce à des mesures techniques et à des limitations fixées par la police de la
-circulation. La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques, peut, d'entente avec la Direction de la police et des affaires militaires, publier des directives. *
+circulation. La Direction de l’intérieur et de la justice peut, d'entente avec la Di rection de la sécurité, publier des directives. *
 
 5
 
@@ -246,8 +245,9 @@ Par terres cultivables sont entendues, dans les dispositions qui suivent, les
 surfaces agricoles utiles ainsi que les surfaces d’assolement, qui en font partie.
 2
 
-Les surfaces agricoles utiles englobent les surfaces définies à l’article 14 de
-l’ordonnance fédérale du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d’exploitation (ordonnance sur la terminologie agricole; OTerm)1).
+Les surfaces agricoles utiles englobent les surfaces utilisées pour la culture
+de végétaux hors de la zone à bâtir, à l’exclusion des surfaces d’estivage et de
+la forêt au sens de la législation sur les forêts. *
 3
 
 Les surfaces d’assolement se composent des terres cultivables comprenant
@@ -263,20 +263,16 @@ Le classement de terres cultivables en zone à bâtir ou leur utilisation pour
 d’autres affectations qui transforment le sol sont régis par les dispositions de la
 loi sur les constructions (art. 8a et 8b LC). Les prescriptions fédérales relatives
 à l’utilisation des surfaces d’assolement sont réservées.
-
-1)
-
-RS 910.91
-
-721.1
-
-6
-
 2
 
 Les exigences formulées aux articles 11c, 11d, 11f et 11g, alinéas 1 et 2 ne
 s’appliquent pas si, dans un cas particulier, l’utilisation concerne des terres
 cultivables d’une surface de 300 m² au maximum.
+
+721.1
+
+6
+
 3
 
 L’utilisation de terres cultivables exige dans tous les cas de procéder à une
@@ -291,12 +287,15 @@ réseau de centres, les indices bruts d’utilisation du sol au-dessus du sol
 Type d’espace
 
 Réseau de centres
+er
+
+e
 
 IBUSds
 
 Centres urbains des agglomérations
 
-Centres des 1er et 2e niveaux
+Centres des 1 et 2 niveaux
 (Berne, Bienne et Thoune)
 
 1,20 au moins
@@ -340,15 +339,15 @@ Lorsque cela est nécessaire pour préserver la qualité de monuments historique
 Les constructions partiellement souterraines et les sous-sols ne sont pris en
 compte dans le calcul de l’IBUSds tel qu’il est défini à l’alinéa 1 que si, mesu rés à partir du terrain de référence ou du pied de la façade, ils dépassent 1,20
 m au minimum en moyenne de toutes les façades.
+4
+
+Les différents types d’espace et le réseau de centres sont décrits dans le plan
+directeur cantonal.
 
 7
 
 721.1
 
-4
-
-Les différents types d’espace et le réseau de centres sont décrits dans le plan
-directeur cantonal.
 5
 
 En cas de classement de terres cultivables en zone d’activités ou en zone à
@@ -419,13 +418,14 @@ autre zone à bâtir fréquentée
 
 au moins NQTP F
 
+3
+
+Les niveaux de qualité de la desserte (NQTP) sont décrits dans le plan directeur cantonal.
+
 721.1
 
 8
 
-3
-
-Les niveaux de qualité de la desserte (NQTP) sont décrits dans le plan directeur cantonal.
 4
 
 Dans les communes du type d’espace «régions de collines et de montagne»,
@@ -472,6 +472,7 @@ entreprises existantes,
 la réalisation de projets ayant fait l’objet d’une coordination dans un plan
 directeur régional et qui revêtent de l’importance pour l’économie ou la
 politique régionales.
+
 RS 700.1
 
 9
@@ -591,7 +592,7 @@ Il est possible d'exiger la preuve que l'admission d'un objet dans un inventaire
 se justifie objectivement, dans le cadre de la procédure relative au plan d'affectation ou, si l'inventaire ne figure pas dans la planification en matière d'affectation, dans le cadre de la procédure d'octroi du permis de construire. *
 3
 
-Lorsqu'il existe un inventaire selon l'article 10d, 1 er alinéa, lettre a de la loi sur
+Lorsqu'il existe un inventaire selon l'article 10d, 1er alinéa, lettre a de la loi sur
 les constructions, aucun autre monument historique ne peut être déclaré digne
 de protection ou digne de conservation (effet négatif des inventaires) au cours
 de la procédure d'octroi du permis de construire. Les objets ensevelis découverts trop tard pour pouvoir être inventoriés dans un recensement architectural
@@ -701,14 +702,14 @@ fermes sur lesquelles peuvent être autorisées des installations en vertu de l�
 2
 
 Elles peuvent intégrer, dans leurs plans, des eaux qui ne sont pas soumises à
-leur souveraineté, pour autant que les plans sectoriels cantonaux de la naviga tion le prévoient. *
+leur souveraineté, pour autant que les plans sectoriels cantonaux de la navigation le prévoient. *
 3
 
 …*
 
 3a
 
-Les eaux et les rives fermes sur lesquelles peuvent être autorisées des ins tallations (art. 11, al. 4 LC) sont assimilées à des zones au sens de l'article 18
+Les eaux et les rives fermes sur lesquelles peuvent être autorisées des installations (art. 11, al. 4 LC) sont assimilées à des zones au sens de l'article 18
 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire (LAT) 2). *
 Art. 17
 
@@ -773,10 +774,10 @@ et les sites.
 Art. 18b * Directives *
 1
 L'Office des affaires communales et de l'organisation du territoire et l'Office de
-la coordination environnementale et de l'énergie sont les services compétents
-de la Direction de la justice, des affaires communales et des affaires ecclésiastiques et de la Direction des travaux publics, des transports et de l'énergie pour
-la publication des directives au sens de l’article 6, alinéa 1, lettre f du décret du
-22 mars 1994 concernant la procédure d'octroi du permis de construire. *
+l’environnement et de l'énergie sont les services compétents de la Direction de
+l’intérieur et de la justice et de la Direction de l’économie, de l’énergie et de
+l’environnement pour la publication des directives au sens de l’article 6, alinéa
+1, lettre f du décret concernant la procédure d'octroi du permis de construire. *
 
 4 Bâtiments et installations de nature particulière
 Art. 19
@@ -848,7 +849,7 @@ Abrogée par L du 16.3.1998 sur les communes; RSB 170.11
 
 2
 
-Ils ne doivent porter préjudice à aucun intérêt public prépondérant ni à un in térêt privé important qui ne puisse être complètement indemnisé par la compensation des charges (art. 30 et 31 LC).
+Ils ne doivent porter préjudice à aucun intérêt public prépondérant ni à un intérêt privé important qui ne puisse être complètement indemnisé par la compensation des charges (art. 30 et 31 LC).
 3
 
 Il convient de tenir compte du principe de l’utilisation mesurée du sol lorsqu’il
@@ -1106,11 +1107,7 @@ Elle veille à ce que les abus soient rapidement corrigés, le cas échéant, so
 commination d'exécution par substitution.
 3
 
-La Direction des travaux publics, des transports et de l'énergie exerce au nom
-du Conseil-exécutif la haute surveillance de l'exploitation des lieux d'extraction
-de matériaux. Les compétences d'autres autorités de surveillance, notamment
-des organes de la police des constructions, de l'industrie, des forêts, de la
-construction des routes et des constructions hydrauliques, sont réservées. *
+La Direction des travaux publics et des transports exerce au nom du Conseilexécutif la haute surveillance de l'exploitation des lieux d'extraction de matériaux. Les compétences d'autres autorités de surveillance, notamment des organes de la police des constructions, de l'industrie, des forêts, de la construction des routes et des constructions hydrauliques, sont réservées. *
 Art. 34a *
 
 Modifications de terrain en dehors de la zone à bâtir, dossier de
@@ -1306,8 +1303,7 @@ danger aux jeunes enfants. L'accès ne doit pas passer par des halles de station
 4
 
 Les aires de loisirs et les places de jeu pour enfants doivent être équipées
-conformément à leur destination. La Direction de la justice, des affaires communales et des affaires ecclésiastiques publie des recommandations à cet
-égard. *
+conformément à leur destination. La Direction de l’intérieur et de la justice publie des recommandations à cet égard. *
 Art. 45
 2 Surface minimale
 1
@@ -1418,7 +1414,7 @@ Art. 50 *
 Véhicules à moteur
 1 Fourchette *
 1
-Le nombre de places de stationnement est limité par une fourchette à l'inté rieur de laquelle il est déterminé par la partie requérante.
+Le nombre de places de stationnement est limité par une fourchette à l'intérieur de laquelle il est déterminé par la partie requérante.
 2
 
 La fourchette tient notamment compte des places de stationnement des véhicules à moteur du personnel, des visiteurs et des handicapés.
@@ -1678,15 +1674,15 @@ pour les personnes et les choses.
 
 Les dispositions de la présente ordonnance, les prescriptions de la législation
 spéciale ainsi que les prescriptions et directives de la Caisse nationale suisse
-d'assurance en cas d'accidents (CNA) sont applicables pour les questions de
+d'assurance en cas d'accidents (Suva) sont applicables pour les questions de
 détail. Les normes et recommandations des associations professionnelles
-doivent être observées à titre supplétif.
+doivent être observées à titre supplétif. *
 3
 
 Les exigences imposées pour les bâtiments et installations en matière de prévention et de lutte contre l'incendie sont régies par la législation sur la protection contre le feu et sur les sapeurs-pompiers. *
 4
 
-Les compétences dévolues en matière de surveillance à l'Office de l'économie bernoise (beco) sont réservées. *
+Les compétences dévolues en matière de surveillance à l'Office de l'économie sont réservées. *
 Art. 58
 Dispositifs de sécurité
 1
@@ -1901,8 +1897,8 @@ Art. 70
 Généralités
 1
 Les dispositions suivantes, ainsi que les prescriptions de la Confédération et
-de la CNA sont applicables aux logements d'ouvriers, aux cantines, aux installations de chantier ainsi qu'au déroulement des travaux dans leur ensemble.
-Les normes de la SIA doivent être observées à titre supplétif.
+de la Suva sont applicables aux logements d'ouvriers, aux cantines, aux installations de chantier ainsi qu'au déroulement des travaux dans leur ensemble.
+Les normes de la SIA doivent être observées à titre supplétif. *
 2
 
 L'autorité de police des constructions et les organes de police peuvent, de
@@ -1915,7 +1911,7 @@ accidents l'exigent.
 
 3
 
-Les compétences dévolues en matière de surveillance à l'Office de l'économie bernoise (beco) sont réservées. *
+Les compétences dévolues en matière de surveillance à l'Office de l'économie sont réservées. *
 Art. 71
 
 Logements d'ouvriers sur les chantiers
@@ -2388,15 +2384,15 @@ cantonale.
 2
 
 Il se compose de spécialistes des services compétents de la Direction des
-travaux publics, des transports et de l'énergie, de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques et de la Direction de l’économie publique. *
-
-45
+travaux publics et des transports, de la Direction de l’intérieur et de la justice et
+de la Direction de l’économie, de l’énergie et de l’environnement. *
 3
 
-721.1
-
 …*
+
+45
+
+721.1
 
 Art. 91f * Controlling *
 1
@@ -2456,10 +2452,6 @@ Art. 96 *
 
 …
 
-721.1
-
-46
-
 Art. 97 *
 
 …
@@ -2468,8 +2460,10 @@ Art. 98 *
 
 …
 
+721.1
 Art. 99 *
 
+46
 …
 
 Art. 100
@@ -2509,15 +2503,15 @@ Art. 101
 
 Compétence pour les lacs et les rivières sans souveraineté communale
 1
-La compétence d'autoriser les projets de construction sur les lacs et les rivières qui ne sont soumis à la souveraineté d'aucune commune échoit à la pré fecture. *
+La compétence d'autoriser les projets de construction sur les lacs et les rivières qui ne sont soumis à la souveraineté d'aucune commune échoit à la préfecture. *
+2
+
+Dans le cadre de la procédure de police des constructions, la compétence revient à la commune à la limite de laquelle les eaux concernées sont attenantes. *
 
 47
 
 721.1
 
-2
-
-Dans le cadre de la procédure de police des constructions, la compétence revient à la commune à la limite de laquelle les eaux concernées sont atte nantes. *
 3
 
 Lorsque l'attribution de la compétence est litigieuse, la préfecture. tranche
@@ -2540,41 +2534,43 @@ pleine compétence d'octroi du permis de construire aux communes de moins
 de 10'000 habitants (art. 33, 3e al. LC).
 2
 
-L'Office des affaires communales et de l'organisation du territoire donne son
-accord à l'octroi anticipé du permis de construire (art. 37, lit. c LC).
+Il donne son accord à l'octroi anticipé du permis de construire (art. 37, al. 1,
+lit. c LC). *
 3
 
-Il est le service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques *
-a
-b
+Il est le service compétent de la Direction de l’intérieur et de la justice *
+
+a*
+b*
 c*
 
 pour dresser la liste des services spécialisés cantonaux selon l'article 22,
-1er alinéa du décret concernant la procédure d'octroi du permis de
+alinéa 1 du décret concernant la procédure d'octroi du permis de
 construire;
-pour autoriser le début anticipé des travaux selon l'article 39, 3 e alinéa du
+pour autoriser le début anticipé des travaux selon l'article 39, alinéa 3 du
 décret concernant la procédure d'octroi du permis de construire;
 pour conseiller les autorités communales ainsi que les préfets et les préfètes selon l’article 49 du décret concernant la procédure d’octroi du permis de construire.
-
-721.1
-
-48
 
 Art. 103 * Compétence de l'Office de l'information géographique *
 1
 L'Office de l'information géographique *
 a*
 b
-c*
-
-d*
-e
 
 ordonne, sur proposition de l'Office des affaires communales et de l'organisation du territoire ou d'entente avec lui, l'introduction d'une procédure
 de remaniement parcellaire de terrains à bâtir (art. 120, 1 er al. lit. c LC);
 approuve les statuts du syndicat et le plan du périmètre du remaniement
 (art. 122, 2e al. LC) ainsi que la décision de dissolution du syndicat (art.
 36, 2e al. DRTB);
+
+721.1
+c*
+
+d*
+e
+
+48
+
 statue sur les recours formés contre les décisions de l'assemblée constitutive ou les décisions prises par d'autres assemblées du syndicat de remaniement (art. 122, 3e al. LC) ainsi que contre les modifications apportées à des biens-fonds de l'arrondissement de remaniement (art. 16, 2 e al.
 DRTB1)) et peut décider de modifier l'arrondissement de remaniement (art.
 16, 4e al. DRTB);
@@ -2588,23 +2584,13 @@ Art. 104 *
 5. Communication de données à l’Office des affaires communales
 et de l’organisation du territoire
 1
-La Direction des travaux publics, des transports et de l’énergie accorde aux
-services compétents de l’Office des affaires communales et de l’organisation
-du territoire le droit de consulter par une procédure d’appel électronique la
-banque de données de ses décisions sur recours pour l’accomplissement des
-tâches prévues à l’article 49 du décret concernant la procédure d’octroi du permis de construire.
+La Direction des travaux publics et des transports accorde aux services compétents de l’Office des affaires communales et de l’organisation du territoire le
+droit de consulter par une procédure d’appel électronique la banque de données de ses décisions sur recours pour l’accomplissement des tâches prévues
+à l’article 49 du décret concernant la procédure d’octroi du permis de
+construire. *
 2
 
 L’utilisation des données est régie par la législation sur la protection des données.
-
-1)
-
-RSB 728.1
-
-49
-
-721.1
-
 Validité du permis de construire pour les ayants cause (art. 42, 1 er
 al.
 LC)
@@ -2614,14 +2600,28 @@ alinéa1 LC, les permis de construire et les dérogations qui concernent *
 Art. 105
 
 a
+b*
+c*
+
+1)
+2)
 
 la construction dans la zone agricole et dans la zone de fermes au sens
 des articles 80 et 85 de la loi sur les constructions;
-b * la construction hors de la zone à bâtir au sens des articles 81ss de la loi
+la construction hors de la zone à bâtir au sens des articles 81ss de la loi
 sur les constructions, si l'octroi de la dérogation est justifié par des circonstances touchant à la personne ou à l'entreprise du requérant;
-c * la construction en vertu d'une autre dérogation (art. 26 LC, art. 81 de la loi
-du 4 juin 2008 sur les routes (LR)1), si les circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important déterminant.
+la construction en vertu d'une autre dérogation (art. 26 LC, art. 81 de la loi
+du 4 juin 2008 sur les routes (LR)2), si les circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important déterminant.
+
+RSB 728.1
+RSB 732.11
+
+49
+
+721.1
+
 2
+
 Les ayants cause du requérant ne peuvent utiliser le permis ou la dérogation
 que s'ils remplissent également les mêmes conditions.
 3
@@ -2649,15 +2649,6 @@ Police des constructions
 Dans leur demande de permis de construire, les requérants doivent fournir
 toutes les indications nécessaires aux organes de police des constructions
 pour contrôler si les prescriptions de la présente ordonnance sont respectées.
-
-1)
-
-RSB 732.11
-
-721.1
-
-50
-
 2
 
 Les organes communaux de police des constructions et le préfet sont tenus
@@ -2678,8 +2669,12 @@ conformément à l'article 51 de la loi sur les constructions ou par des peines
 comminatoires plus sévères.
 Art. 108a * Compétence et procédure en zone agricole
 1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques est l'Office des affaires communales et de l'organisation du territoire.
+Le service compétent de la Direction de l’intérieur et de la justice est l'Office
+des affaires communales et de l'organisation du territoire. *
+
+721.1
+
+50
 
 16 Plans et prescriptions
 Art. 109 *
@@ -2688,12 +2683,12 @@ Généralités
 1 Prescriptions déterminantes, compétences
 1
 La procédure applicable pour édicter, modifier et abroger des plans et prescriptions est régie par les articles 58 à 63 de la loi sur les constructions, et par
-les dispositions d'application ci-après.
+les dispositions d'application ci-après. *
 2
 
-a
-
 Dans leurs prescriptions, les communes peuvent
+
+a
 
 réglementer plus en détail la procédure interne pour l'élaboration de plans
 et prescriptions de la commune;
@@ -2703,15 +2698,10 @@ plans et prescriptions de la commune;
 c
 déléguer au législatif communal ou à l'assemblée communale la compétence d'arrêter les plans directeurs.
 3
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques est l'Office des affaires communales et de l'organisation du territoire. L'Office des ponts et chaussées est habilité à créer des
-zones réservées pour les plans de route ou les plans d'aménagement des eaux
-au sens de l'article 62 LC. *
-
-51
-
-721.1
-
+Le service compétent de la Direction de l’intérieur et de la justice est l'Office
+des affaires communales et de l'organisation du territoire. L'Office des ponts et
+chaussées est habilité à créer des zones réservées pour les plans de route ou
+les plans d'aménagement des eaux au sens de l'article 62 LC. *
 Art. 109a * 2 Demande préalable
 1
 Au début des travaux d'aménagement, les communes peuvent demander à
@@ -2732,6 +2722,11 @@ approbation. *
 
 L’approbation doit être rendue publique dès qu’elle est entrée en force. La
 publication doit mentionner la date d’entrée en vigueur des plans et prescriptions. *
+
+51
+
+721.1
+
 2
 
 Les plans et prescriptions en vigueur doivent pouvoir être consultés par quiconque auprès des services suivants: *
@@ -2750,11 +2745,6 @@ d* …
 3
 L'entrée en vigueur et le droit à la consultation des inventaires selon l'article
 10d, alinéa 1 LC sont régis par l'article 13b de la présente ordonnance. *
-
-721.1
-
-52
-
 Art. 111
 
 Plans directeurs
@@ -2780,6 +2770,11 @@ la gestion future des finances (plan directeur financier, plan d'amortissement).
 Des rapports techniques doivent être joints aux plans directeurs. Ils doivent
 notamment donner des indications sur les études de base déterminantes pour
 le contenu des plans directeurs et sur les buts poursuivis en matière d'aménagement.
+
+721.1
+
+52
+
 3
 
 Les plans directeurs et les rapports techniques doivent en outre être élaborés
@@ -2796,11 +2791,6 @@ avec ledit office; celui-ci informe la commune de l'existence et de la nature de
 Une fois la décision rendue par l'organe communal compétent, le conseil
 communal adresse le plan directeur et le rapport technique à l'Office des affaires communales et de l'organisation du territoire pour approbation, le
 nombre d’exemplaires étant fixé dans le rapport d’examen préalable. *
-
-53
-
-721.1
-
 Art. 113
 2 Plans directeurs régionaux
 1
@@ -2827,7 +2817,11 @@ plans de quartier cantonaux ou régionaux l'exigent. *
 
 Les plans directeurs doivent être adaptés aux modifications arrêtées selon la
 procédure au sens des articles 112 ou 113.
+
+53
 3
+
+721.1
 
 …*
 
@@ -2840,23 +2834,17 @@ Art. 117
 Plan directeur cantonal, réexamen intégral, adaptation et mise à
 jour *
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques introduit la procédure de réexamen intégral et de remaniement du plan
-directeur cantonal (art. 9, al. 3 LAT). L'article 104 LC est applicable au remaniement. *
+La Direction de l’intérieur et de la justice introduit la procédure de réexamen
+intégral et de remaniement du plan directeur cantonal (art. 9, al. 3 LAT). L'article 104 LC est applicable au remaniement. *
 2
 
 Les adaptations du plan directeur cantonal (art. 9, al. 2 LAT) sont effectuées
-selon la procédure prévue à l’article 104 LC. La Direction de la justice, des affaires communales et des affaires ecclésiastiques requiert l’approbation du
-Conseil fédéral. *
-
-721.1
-
-54
-
+selon la procédure prévue à l’article 104 LC. La Direction de l’intérieur et de la
+justice requiert l’approbation du Conseil fédéral. *
 3
 
 Les mises à jour du plan directeur cantonal (art. 11, al. 3 OAT) sont effectuées
-et rendues publiques par la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques. *
+et rendues publiques par la Direction de l’intérieur et de la justice. *
 Art. 118
 
 Plans d'affectation
@@ -2881,16 +2869,21 @@ préalable en temps utile l'exige, il peut également réclamer des exemplaires
 supplémentaires des documents à lui adresser. *
 4
 
-Il examine
-
 a
+b
 
+Il examine
 si les projets sont conformes aux prescriptions en vigueur (examen de la
 légalité);
-b
 si l'intérêt public aux mesures d'aménagement que fait valoir la commune
 justifie les atteintes à la propriété;
+
+721.1
+
+54
+
 c
+
 si les projets sont propres à atteindre le but visé par la commune (examen
 de l'opportunité).
 5
@@ -2903,11 +2896,6 @@ Si les plans d'affectation ont pour objet des projets de construction concrets,
 les principales dimensions de ces projets (longueur, largeur et hauteur) doivent
 être marquées sur le terrain par des gabarits au moment de la mise à l'enquête
 publique. L'article 122b est réservé. *
-
-55
-
-721.1
-
 2
 
 Les routes dont la construction est projetée doivent être piquetées sur le terrain lors du dépôt du plan de route ou du projet de construction. Les cotes de
@@ -2944,19 +2932,48 @@ préavis motivé.
 …*
 5
 
-La commune porte à la connaissance de l’Office des affaires communales et
-de l’organisation du territoire les décisions et contrats relatifs à la perception de
-taxes sur la plus-value en vue de la compensation d’avantages dus à l’aménagement (art. 142 ss LC). *
-Art. 120a * 1.4 Plans de zones sous forme numérique, modèle de données
-1
 …*
+
+55
+
+721.1
+
+Art. 120a * …
+Art. 120b * Compensation d’avantages dus à l’aménagement
+1
+La commune notifie toutes les décisions et tous les arrêtés relatifs à la compensation d’avantages dus à l’aménagement à l’Office des affaires communales et de l’organisation du territoire.
 2
+
+La commune communique toutes les décisions de non-perception prononcées en faveur de tiers accomplissant des tâches de droit public à eux confiées
+et ainsi exemptés de la taxe sur la plus-value (art. 142, al. 2 LC) à l’office fédé ral compétent.
 3
 
-…*
+La commune porte à la connaissance de l’Office des affaires communales et
+de l’organisation du territoire, directement après leur signature, tous les
+contrats relatifs à la compensation d’avantages dus à l’aménagement qui ont
+été conclus dans le cas de classement de terrain dans une zone d’extraction
+ou de décharge.
+4
 
+Pour ce qui concerne la plus-value résultant de mesures d’aménagement,
+dont le montant est évalué d’après une méthode éprouvée, et la taxe perçue
+sur cette base, aucune déduction ne peut être octroyée. Les déductions prévues à l’article 142b, alinéa 2 LC ainsi que les réglementations contractuelles
+en cas de classement de terrain dans une zone d’extraction ou de décharge
+qui en disposent autrement sont réservées.
+5
+
+Le conseil communal fixe par voie d’arrêté le montant de la taxe perçue pour
+une plus-value résultant de mesures d’aménagement sur un terrain communal
+qui ne sert pas directement des fins publiques ainsi que la part revenant au
+canton.
+6
+
+La non-perception de la taxe sur la plus-value dans les cas prévus aux articles 142, alinéa 2 et 142a, alinéas 4 et 5 LC fait l'objet d'une décision rendue
+par le conseil communal. Dans le cas où la plus-value est réalisée sur un terrain communal, le conseil communal établit la non-perception par voie d’arrêté.
+Art. 120c * Plans de zones sous forme numérique, modèle de données
+1
 Si la version numérique d’un règlement de construction, d’un plan de zones
-ou d’un plan de quartier et sa version papier ne concordent pas, la version papier conservée par l’autorité d’approbation est déterminante. *
+ou d’un plan de quartier et sa version papier ne concordent pas, la version papier conservée par l’autorité d’approbation est déterminante.
 
 721.1
 
@@ -2973,8 +2990,7 @@ Il dépose publiquement, dans les communes de la région concernée, les projets
 participation et mène les pourparlers sur les oppositions.
 3
 
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques statue en matière de plan de quartier. Dans sa décision, elle traite les
-oppositions non vidées. *
+La Direction de l’intérieur et de la justice statue en matière de plan de quartier. Dans sa décision, elle traite les oppositions non vidées. *
 4
 
 …*
@@ -3011,15 +3027,15 @@ des oppositions non vidées.
 L’Office des affaires communales et de l’organisation du territoire approuve
 les plans de quartier régionaux et vide les oppositions encore pendantes. Les
 articles 61 s. LC sont applicables par analogie.
+Art. 122
+4 Modification mineure de plans d’affectation
+1
+Le conseil communal peut décider la modification mineure de plans et prescriptions sans examen préalable et sans dépôt public.
 
 57
 
 721.1
 
-Art. 122
-4 Modification mineure de plans d’affectation
-1
-Le conseil communal peut décider la modification mineure de plans et prescriptions sans examen préalable et sans dépôt public.
 2
 
 Avant la décision, un délai de dix jours au moins doit être imparti par lettre re commandée aux propriétaires fonciers, à moins qu'ils n'aient consenti par écrit
@@ -3060,11 +3076,6 @@ Le Conseil-exécutif fixe par voie d’arrêté des règles de procédure garant
 Le programme du concours mentionnera l'intention de renoncer à l'édiction du
 plan de quartier. Il indiquera les paramètres contraignants en matière de droit
 et d'aménagement du territoire.
-
-721.1
-
-58
-
 3
 
 Avant la publication du concours, il sera soumis à l'approbation du conseil
@@ -3074,6 +3085,11 @@ sous réserve du 4e alinéa.
 4
 
 Dans la publication de la demande de permis de construire, il y a lieu d'indiquer l'intention de renoncer à l'édiction d'un plan de quartier.
+
+721.1
+
+58
+
 5
 
 Dans le cadre de la procédure d'octroi du permis de construire, l'autorité communale au sens de l'alinéa 3 statue, en connaissance des oppositions, sur la
@@ -3097,6 +3113,10 @@ a
 
 b*
 
+c*
+
+d
+
 1)
 
 Les objets à considérer comme étant au bénéfice du permis de construire
@@ -3106,15 +3126,6 @@ construire (formulaire officiel, plans du projet, autres documents).
 Les documents concernant les objets à considérer comme étant au bénéfice du permis de construire au sens de la lettre a ne sont pas soumis à la
 procédure de participation mais doivent être joints dans leur intégralité au
 projet d’examen préalable du plan de quartier et être mis à l’enquête publique en tant que partie de ce plan.
-
-RSB 725.1
-
-59
-
-721.1
-
-c*
-
 L’autorité directrice peut charger la commune de différentes étapes de la
 procédure d’octroi du permis de construire. La pose du gabarit est régie
 par les dispositions de l’article 16, alinéa 1 du décret concernant la procédure d’octroi du permis de construire.
@@ -3123,6 +3134,15 @@ prescriptions, le conseil communal soumet une proposition à l'Office des
 affaires communales et de l'organisation du territoire concernant le plan
 de quartier y compris les objets devant bénéficier du permis de construire,
 et prend position au sujet des oppositions non vidées.
+
+RSB 725.1
+
+59
+
+721.1
+
+e
+
 Par sa décision globale, l'Office des affaires communales et de l'organisation du territoire statue tant sur l'approbation du plan de quartier que sur
 les objets devant bénéficier du permis de construire. Il traite les oppositions non vidées.
 Le conseil communal est habilité à décider, sans examen préalable ni
@@ -3134,10 +3154,6 @@ L'autorité d'octroi du permis de construire applique la procédure prévue à
 l'article 43 du décret concernant la procédure d'octroi du permis de
 construire pour statuer sur les modifications apportées par les propriétaires fonciers après l'approbation du plan de quartier, qui n'entraînent pas
 de changement du plan ou des prescriptions et qui ont une incidence uniquement sur la demande de permis de construire et les plans du projet.
-
-d
-
-e
 
 f
 
@@ -3156,10 +3172,6 @@ d'équipement. *
 
 Quiconque a le droit de consulter le programme d'équipement, lequel est déposé auprès du service communal compétent.
 
-721.1
-
-60
-
 17 Dispositions finales et transitoires
 Art. 123
 Entrée en vigueur; abrogation de prescriptions
@@ -3168,20 +3180,28 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur 1) de la présente ordonn
 2
 
 a
+
+1)
+
+L'entrée en vigueur entraîne l'abrogation de
+l'ordonnance du 26 novembre 1970 sur les constructions; l'article 124 ciaprès est réservé;
+1. 1. 1986
+
+721.1
 b
 c
 d
 e
 
-L'entrée en vigueur entraîne l'abrogation de
-l'ordonnance du 26 novembre 1970 sur les constructions; l'article 124 ciaprès est réservé;
+60
+
 l'ordonnance du 15 décembre 1976 concernant la construction de centres
 d'achat;
 l'ordonnance du 11 août 1982 réglant provisoirement l'introduction de la loi
 fédérale sur l'aménagement du territoire dans le canton de Berne;
 la décision de la Direction des travaux publics du 30 août 1982 sur la délégation de compétences dans la procédure d'octroi de dérogations au
 sens de l'article 24 de la loi fédérale sur l'aménagement du territoire;
-le chapitre I intitulé «Délégations générales de compétences» de la décision de la Direction des travaux publics du 11 février 1975 portant déléga tion de compétences en procédure d'octroi du permis de construire.
+le chapitre I intitulé «Délégations générales de compétences» de la décision de la Direction des travaux publics du 11 février 1975 portant délégation de compétences en procédure d'octroi du permis de construire.
 
 Art. 124
 
@@ -3192,25 +3212,10 @@ constructions restent temporairement en vigueur, selon les modalités suivantes:
 a
 b
 
-1)
-2)
-
-3)
-
 les articles 49 à 53, 56 à 59 et 61 à 78, jusqu'à ce que les prescriptions
-sur la protection contre l'incendie fassent l'objet d'une nouvelle réglementation dans le décret2) et l'ordonnance sur la police du feu3);
+sur la protection contre l'incendie fassent l'objet d'une nouvelle réglementation dans le décret1) et l'ordonnance sur la police du feu2);
 les articles 83, 87 et 103, jusqu'à ce que l'ordonnance fédérale d'exécution de la loi sur la protection de l'environnement relative au bruit ait été
 édictée.
-
-1. 1. 1986
-Abrogé; actuellement L du 20.1.1994 sur la protection contre le feu et les services de défense;
-RSB 871.11, nouveau titre du 25.3.2002: L sur la protection contre le feu et sur les sapeurspompiers (LPFSP); ROB 02–67
-Abrogé; actuellement O du 11. 5. 1994 sur la protection contre le feu et les services de défense;
-RSB 871.111, nouveau titre du 18.9.2002: O sur la protection contre le feu et sur les sapeurspompiers (OPFSP); ROB 02–64
-
-61
-
-721.1
 
 T1 Dispositions transitoires de la modification du 26.10.1994 *
 Art. T1-1 * Reconnaissance des inventaires existants
@@ -3220,8 +3225,21 @@ avant le 1er janvier 1995 peuvent être reconnus par le service spécialisé à 
 d'inventaires au sens de l'article 10, 2 e alinéa de la loi sur les constructions
 après examen préalable par ce même service cantonal spécialisé et après leur
 publication, qui mentionnera également la qualité pour faire opposition au sens
-de l'article 13a, 2e alinéa de la présente ordonnance. Les 3 e, 4e et 5e alinéas de
+de l'article 13a, 2e alinéa de la présente ordonnance. Les 3e, 4e et 5e alinéas de
 l'article 13a de la présente ordonnance sont applicables à la procédure d'approbation et à la procédure de recours.
+1)
+
+2)
+
+Abrogé; actuellement L du 20.1.1994 sur la protection contre le feu et les services de défense;
+RSB 871.11, nouveau titre du 25.3.2002: L sur la protection contre le feu et sur les sapeurspompiers (LPFSP); ROB 02–67
+Abrogé; actuellement O du 11. 5. 1994 sur la protection contre le feu et les services de défense;
+RSB 871.111, nouveau titre du 18.9.2002: O sur la protection contre le feu et sur les sapeurspompiers (OPFSP); ROB 02–64
+
+61
+
+721.1
+
 Art. T1-2 * Programmes d'équipement des zones à bâtir existantes
 1
 Le programme d'équipement des zones à bâtir déjà créées le 1 er janvier 1995
@@ -3247,10 +3265,6 @@ Art. T3-1 *
 Les programmes, les plans sectoriels et les plans directeurs en matière d'enneigement en vigueur ont valeur de programmes, de plans sectoriels et de
 plans directeurs en matière d'enneigement au sens de l'article 29a, alinéa 2.
 
-721.1
-
-62
-
 T4 Dispositions transitoires de la modification du 25.10.2000 *
 Art. T4-1 * Reconnaissance des recensements architecturaux existants.
 1
@@ -3258,6 +3272,11 @@ Les inventaires de monuments historiques dressés avant le 1 er janvier 1995
 peuvent être reconnus par voie de décision par le service cantonal spécialisé
 comme des inventaires au sens de l'article 10d de la loi sur les constructions
 après examen préalable par ce même service. L'article 13a de la présente ordonnance est applicable à la procédure de publication, d'édiction et de recours.
+
+721.1
+
+62
+
 Art. T4-2 * Monuments historiques dans les plans et prescriptions des communes
 1
 Les plans et prescriptions des communes publiés avant le 1 er janvier 1995 qui
@@ -3282,18 +3301,16 @@ Art. T6-1 *
 Dix ans au plus après l'entrée en vigueur de la présente modification, chaque
 commune doit remettre son plan de zones sous forme numérique pour approbation.
 
-63
-
-721.1
-
 T7 Dispositions transitoires de la modification du 08.02.2017 *
 Art. T7-1 * Bornes de recharge pour véhicules électriques
 1
 Les projets générant une importante fréquentation existants qui ne remplissent pas les exigences de l’article 91b1 doivent être adaptés dans les cinq
 ans qui suivent l’entrée en vigueur de la présente modification.
 
+63
 Berne, le 6 mars 1985
 
+721.1
 Au nom du Conseil-exécutif,
 le président: Krähenbühl
 le chancelier: Josi
@@ -3477,7 +3494,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
+titre modifié
 
 1985 d 106 | f 112
 1987 d 81 | f 83
@@ -3666,7 +3683,7 @@ Art. 102
 Art. 103
 Art. 108a
 
-titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -3909,14 +3926,14 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
-titre modifié
 titre modifié
 modifié
 titre modifié
 modifié
 modifié
 titre modifié
+titre modifié
+modifié
 introduit
 titre modifié
 titre modifié
@@ -3932,8 +3949,8 @@ introduit
 modifié
 modifié
 abrogé
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -5414,6 +5431,33 @@ Décision
 08.02.2017
 08.02.2017
 08.02.2017
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
+22.01.2020
 
 721.1
 Entrée en vigueur
@@ -5428,6 +5472,33 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -5446,6 +5517,33 @@ Art. 122a
 Art. 122a al. 5
 Titre T7
 Art. T7-1
+Art. 10 al. 3
+Art. 11a al. 2
+Art. 18b al. 1
+Art. 34 al. 3
+Art. 44 al. 4
+Art. 57 al. 2
+Art. 57 al. 4
+Art. 70 al. 1
+Art. 70 al. 3
+Art. 91e al. 2
+Art. 102 al. 2
+Art. 102 al. 3
+Art. 102 al. 3, a
+Art. 102 al. 3, b
+Art. 102 al. 3, c
+Art. 104 al. 1
+Art. 108a al. 1
+Art. 109 al. 1
+Art. 109 al. 3
+Art. 117 al. 1
+Art. 117 al. 2
+Art. 117 al. 3
+Art. 120 al. 5
+Art. 120a
+Art. 120b
+Art. 120c
+Art. 121 al. 3
 
 titre modifié
 modifié
@@ -5458,6 +5556,33 @@ titre modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+modifié
 
 17-006
 17-006
@@ -5470,6 +5595,33 @@ introduit
 17-006
 17-006
 17-006
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
+20-012
 
 721.1
 
@@ -5497,8 +5649,10 @@ Art. 10 al. 1
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 10 al. 3
+Art. 10 al. 3
 Titre 2a
 Art. 11a
+Art. 11a al. 2
 Art. 11b
 Art. 11c
 Art. 11d
@@ -5519,8 +5673,6 @@ Art. 13a al. 1
 Art. 13a al. 4
 Art. 13b
 Art. 13b al. 1
-Art. 13b al. 1
-Art. 13c
 
 06.03.1985
 26.10.1994
@@ -5539,8 +5691,10 @@ Art. 13c
 24.06.2009
 24.03.1993
 10.11.1993
+22.01.2020
 08.02.2017
 08.02.2017
+22.01.2020
 08.02.2017
 08.02.2017
 08.02.2017
@@ -5561,8 +5715,6 @@ Art. 13c
 29.10.2008
 26.10.1994
 25.10.2000
-09.12.2015
-26.10.1994
 
 Entrée en vigueur
 01.01.1986
@@ -5582,8 +5734,10 @@ Entrée en vigueur
 01.09.2009
 01.01.1993
 01.01.1994
+01.03.2020
 01.04.2017
 01.04.2017
+01.03.2020
 01.04.2017
 01.04.2017
 01.04.2017
@@ -5604,8 +5758,6 @@ Entrée en vigueur
 01.01.2009
 01.01.1995
 01.01.2001
-01.02.2016
-01.01.1995
 
 Modification
 
@@ -5628,8 +5780,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -5650,8 +5804,6 @@ modifié
 modifié
 introduit
 modifié
-modifié
-introduit
 
 1985 d 106 | f 112
 94-127
@@ -5670,8 +5822,10 @@ introduit
 09-71
 1993 d 254 | f 268
 1993 d 682 | f 725
+20-012
 17-006
 17-006
+20-012
 17-006
 17-006
 17-006
@@ -5692,8 +5846,6 @@ introduit
 08-122
 94-127
 00-113
-16-002
-94-127
 
 75
 
@@ -5703,6 +5855,8 @@ Elément
 
 Décision
 
+Art. 13b al. 1
+Art. 13c
 Art. 13c al. 2
 Art. 13c al. 3
 Art. 13d
@@ -5742,12 +5896,12 @@ Art. 18b
 Art. 18b
 Art. 18b al. 1
 Art. 18b al. 1
+Art. 18b al. 1
 Art. 20 al. 2
 Art. 21 al. 3
-Art. 21 al. 4
-Art. 22
-Art. 22 al. 1
 
+09.12.2015
+26.10.1994
 25.10.2000
 25.10.2000
 26.10.1994
@@ -5787,13 +5941,13 @@ Art. 22 al. 1
 24.06.2009
 26.10.2005
 24.06.2009
+22.01.2020
 10.11.1993
-08.02.2017
-08.02.2017
-08.02.2017
 08.02.2017
 
 Entrée en vigueur
+01.02.2016
+01.01.1995
 01.01.2001
 01.01.2001
 01.01.1995
@@ -5833,10 +5987,8 @@ Entrée en vigueur
 01.09.2009
 01.01.2006
 01.09.2009
+01.03.2020
 01.01.1994
-01.04.2017
-01.04.2017
-01.04.2017
 01.04.2017
 
 Modification
@@ -5844,6 +5996,8 @@ Modification
 Référence ROB
 
 modifié
+introduit
+modifié
 modifié
 introduit
 titre modifié
@@ -5883,11 +6037,11 @@ titre modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-titre modifié
 modifié
+introduit
 
+16-002
+94-127
 00-113
 00-113
 94-127
@@ -5927,10 +6081,8 @@ modifié
 09-71
 05-129
 09-71
+20-012
 1993 d 682 | f 725
-17-006
-17-006
-17-006
 17-006
 
 721.1
@@ -5941,6 +6093,9 @@ Elément
 
 Décision
 
+Art. 21 al. 4
+Art. 22
+Art. 22 al. 1
 Art. 22 al. 1a
 Art. 22 al. 1b
 Art. 22 al. 2
@@ -5982,10 +6137,10 @@ Art. 29c
 Art. 29c al. 1
 Art. 29d
 Art. 29d al. 1
-Titre 5
-Art. 30
-Art. 30 al. 1
 
+08.02.2017
+08.02.2017
+08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6027,11 +6182,11 @@ Art. 30 al. 1
 24.06.2009
 20.09.2000
 24.06.2009
-08.02.2017
-08.02.2017
-24.06.2009
 
 Entrée en vigueur
+01.04.2017
+01.04.2017
+01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6073,15 +6228,15 @@ Entrée en vigueur
 01.09.2009
 01.12.2000
 01.09.2009
-01.04.2017
-01.04.2017
-01.09.2009
 
 Modification
 
 Référence ROB
 
 introduit
+titre modifié
+modifié
+introduit
 introduit
 abrogé
 modifié
@@ -6121,11 +6276,11 @@ introduit
 introduit
 modifié
 introduit
-modifié
-modifié
-titre modifié
 modifié
 
+17-006
+17-006
+17-006
 17-006
 17-006
 17-006
@@ -6167,9 +6322,6 @@ modifié
 09-71
 00-82
 09-71
-17-006
-17-006
-09-71
 
 77
 
@@ -6179,6 +6331,9 @@ Elément
 
 Décision
 
+Titre 5
+Art. 30
+Art. 30 al. 1
 Art. 30 al. 1
 Art. 30 al. 2
 Art. 30 al. 3
@@ -6197,12 +6352,14 @@ Art. 34 al. 1
 Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 3
+Art. 34 al. 3
 Art. 34a
 Titre 5a
 Art. 35
 Art. 36 al. 2, a
 Art. 37
 Art. 40 al. 1
+Art. 44 al. 4
 Art. 44 al. 4
 Art. 45 al. 1
 Art. 45 al. 2
@@ -6218,14 +6375,12 @@ Art. 49 al. 2
 Art. 49 al. 2
 Art. 50
 Art. 50
-Art. 51
-Art. 51
-Art. 51 al. 1
-Art. 51 al. 2
-Art. 52
 
 08.02.2017
 08.02.2017
+24.06.2009
+08.02.2017
+08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6242,6 +6397,7 @@ Art. 52
 24.03.1993
 29.10.2008
 08.02.2017
+22.01.2020
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6249,6 +6405,7 @@ Art. 52
 11.02.2004
 29.10.2008
 10.11.1993
+22.01.2020
 25.05.2011
 24.06.2009
 25.05.2011
@@ -6263,15 +6420,13 @@ Art. 52
 02.07.2014
 22.12.1999
 22.12.1999
-22.12.1999
-22.12.1999
-07.05.2014
-07.05.2014
-22.12.1999
 
 Entrée en vigueur
 01.04.2017
 01.04.2017
+01.09.2009
+01.04.2017
+01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6288,6 +6443,7 @@ Entrée en vigueur
 01.01.1993
 01.01.2009
 01.04.2017
+01.03.2020
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6295,6 +6451,7 @@ Entrée en vigueur
 01.06.2004
 01.01.2009
 01.01.1994
+01.03.2020
 01.08.2011
 01.09.2009
 01.08.2011
@@ -6309,17 +6466,15 @@ Entrée en vigueur
 01.08.2014
 01.03.2000
 01.03.2000
-01.03.2000
-01.03.2000
-01.08.2014
-01.08.2014
-01.03.2000
 
 Modification
 
 Référence ROB
 
 modifié
+titre modifié
+modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -6327,6 +6482,7 @@ abrogé
 titre modifié
 abrogé
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -6349,6 +6505,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -6358,12 +6515,10 @@ modifié
 modifié
 modifié
 titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
 
+17-006
+17-006
+09-71
 17-006
 17-006
 17-006
@@ -6382,6 +6537,7 @@ modifié
 1993 d 254 | f 268
 08-122
 17-006
+20-012
 17-006
 17-006
 17-006
@@ -6389,6 +6545,7 @@ modifié
 04-21
 08-124
 1993 d 682 | f 725
+20-012
 11-55
 09-71
 11-55
@@ -6403,11 +6560,6 @@ modifié
 14-65
 00-12
 00-12
-00-12
-00-12
-14-48
-14-48
-00-12
 
 721.1
 
@@ -6417,6 +6569,11 @@ Elément
 
 Décision
 
+Art. 51
+Art. 51
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 52
 Art. 52
 Art. 52 al. 1, a, 2.
 Art. 52 al. 1, b, 2.
@@ -6438,8 +6595,10 @@ Art. 54b
 Art. 54c
 Art. 55
 Art. 56
+Art. 57 al. 2
 Art. 57 al. 3
 Art. 57 al. 3
+Art. 57 al. 4
 Art. 57 al. 4
 Art. 59 al. 2
 Art. 59 al. 2
@@ -6451,17 +6610,15 @@ Art. 69 al. 2
 Art. 69 al. 3
 Art. 69 al. 4
 Art. 69a
+Art. 70 al. 1
 Art. 70 al. 3
-Art. 72 al. 2, a
-Art. 73 al. 2, a
-Art. 76 al. 3, c
-Titre 12
-Art. 85
-Art. 85 al. 1
-Art. 85 al. 2
-Art. 85 al. 2a
-Art. 85 al. 3
+Art. 70 al. 3
 
+22.12.1999
+22.12.1999
+07.05.2014
+07.05.2014
+22.12.1999
 22.12.1999
 25.05.2011
 25.05.2011
@@ -6483,9 +6640,11 @@ Art. 85 al. 3
 07.05.2014
 22.12.1999
 22.12.1999
+22.01.2020
 26.10.1994
 25.05.2005
 26.02.2003
+22.01.2020
 25.05.2005
 08.02.2017
 09.04.2008
@@ -6496,19 +6655,17 @@ Art. 85 al. 3
 09.04.2008
 09.04.2008
 09.04.2008
+22.01.2020
 26.02.2003
-25.05.2011
-24.06.2009
-24.06.2009
-08.02.2017
-08.02.2017
-08.02.2017
-08.02.2017
-08.02.2017
-10.11.1993
+22.01.2020
 
 Entrée en vigueur
 01.03.2000
+01.03.2000
+01.08.2014
+01.08.2014
+01.03.2000
+01.03.2000
 01.08.2011
 01.08.2011
 01.08.2011
@@ -6529,9 +6686,11 @@ Entrée en vigueur
 01.08.2014
 01.03.2000
 01.03.2000
+01.03.2020
 01.01.1995
 01.08.2005
 01.05.2003
+01.03.2020
 01.08.2005
 01.04.2017
 01.07.2008
@@ -6542,21 +6701,24 @@ Entrée en vigueur
 01.07.2008
 01.07.2008
 01.07.2008
+01.03.2020
 01.05.2003
-01.08.2011
-01.09.2009
-01.09.2009
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.01.1994
+01.03.2020
 
 Modification
 
 Référence ROB
 
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -6566,11 +6728,6 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
 introduit
 modifié
 modifié
@@ -6583,26 +6740,26 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
 modifié
 modifié
 introduit
+modifié
 introduit
 modifié
 modifié
 modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
 introduit
+introduit
+modifié
+modifié
 modifié
 
 00-12
+00-12
+14-48
+14-48
+00-12
+00-12
 11-55
 11-55
 11-55
@@ -6623,9 +6780,11 @@ modifié
 14-48
 00-12
 00-12
+20-012
 94-127
 05-59
 03-31
+20-012
 05-59
 17-006
 08-42
@@ -6636,16 +6795,9 @@ modifié
 08-42
 08-42
 08-42
+20-012
 03-31
-11-55
-09-71
-09-71
-17-006
-17-006
-17-006
-17-006
-17-006
-1993 d 682 | f 725
+20-012
 
 79
 
@@ -6655,6 +6807,15 @@ Elément
 
 Décision
 
+Art. 72 al. 2, a
+Art. 73 al. 2, a
+Art. 76 al. 3, c
+Titre 12
+Art. 85
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 85 al. 2a
+Art. 85 al. 3
 Art. 85 al. 3
 Art. 86
 Art. 87
@@ -6680,6 +6841,7 @@ Art. 91d
 Art. 91d
 Art. 91e
 Art. 91e al. 2
+Art. 91e al. 2
 Art. 91e al. 3
 Art. 91f
 Art. 91f
@@ -6689,17 +6851,16 @@ Art. 91f al. 3
 Art. 91f al. 4
 Art. 92
 Art. 92 al. 2, b
-Art. 93
-Art. 93
-Art. 94
-Art. 94
-Art. 95
-Art. 96
-Art. 97
-Art. 98
-Art. 99
-Art. 100a
 
+25.05.2011
+24.06.2009
+24.06.2009
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+10.11.1993
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6725,6 +6886,7 @@ Art. 100a
 09.12.2015
 24.06.2009
 09.12.2015
+22.01.2020
 09.12.2015
 24.06.2009
 09.12.2015
@@ -6734,18 +6896,17 @@ Art. 100a
 09.12.2015
 25.05.2011
 24.06.2009
-24.06.2009
-25.05.2011
-24.06.2009
-25.05.2011
-25.05.2011
-25.05.2011
-25.05.2011
-25.05.2011
-26.10.1994
-08.02.2017
 
 Entrée en vigueur
+01.08.2011
+01.09.2009
+01.09.2009
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1994
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6771,6 +6932,7 @@ Entrée en vigueur
 01.02.2016
 01.09.2009
 01.02.2016
+01.03.2020
 01.02.2016
 01.09.2009
 01.02.2016
@@ -6780,22 +6942,21 @@ Entrée en vigueur
 01.02.2016
 01.08.2011
 01.09.2009
-01.09.2009
-01.08.2011
-01.09.2009
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.1995
-01.04.2017
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
 abrogé
 abrogé
 titre modifié
@@ -6820,6 +6981,7 @@ introduit
 abrogé
 introduit
 modifié
+modifié
 abrogé
 introduit
 titre modifié
@@ -6829,17 +6991,16 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
 
+11-55
+09-71
+09-71
+17-006
+17-006
+17-006
+17-006
+17-006
+1993 d 682 | f 725
 17-006
 17-006
 17-006
@@ -6865,6 +7026,7 @@ introduit
 16-002
 09-71
 16-002
+20-012
 16-002
 09-71
 16-002
@@ -6874,16 +7036,6 @@ introduit
 16-002
 11-55
 09-71
-09-71
-11-55
-09-71
-11-55
-11-55
-11-55
-11-55
-11-55
-94-127
-17-006
 
 721.1
 
@@ -6893,6 +7045,16 @@ Elément
 
 Décision
 
+Art. 93
+Art. 93
+Art. 94
+Art. 94
+Art. 95
+Art. 96
+Art. 97
+Art. 98
+Art. 99
+Art. 100a
 Art. 101 al. 1
 Art. 101 al. 1
 Art. 101 al. 2
@@ -6903,7 +7065,12 @@ Art. 101a
 Art. 101a
 Art. 102
 Art. 102
+Art. 102 al. 2
 Art. 102 al. 3
+Art. 102 al. 3
+Art. 102 al. 3, a
+Art. 102 al. 3, b
+Art. 102 al. 3, c
 Art. 102 al. 3, c
 Art. 103
 Art. 103
@@ -6914,6 +7081,7 @@ Art. 103 al. 1, c
 Art. 103 al. 1, d
 Art. 104
 Art. 104
+Art. 104 al. 1
 Art. 105 al. 1
 Art. 105 al. 1, b
 Art. 105 al. 1, b
@@ -6921,23 +7089,17 @@ Art. 105 al. 1, c
 Art. 105 al. 4
 Art. 105 al. 5
 Art. 106
-Art. 108a
-Art. 109
-Art. 109 al. 3
-Art. 109a
-Art. 110 al. 1
-Art. 110 al. 1
-Art. 110 al. 1
-Art. 110 al. 1a
-Art. 110 al. 2
-Art. 110 al. 2, a
-Art. 110 al. 2, a
-Art. 110 al. 2, b
-Art. 110 al. 2, b
-Art. 110 al. 2, b
-Art. 110 al. 2, c
-Art. 110 al. 2, c
 
+24.06.2009
+25.05.2011
+24.06.2009
+25.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+26.10.1994
+08.02.2017
 26.10.1994
 14.10.2009
 26.10.1994
@@ -6948,8 +7110,13 @@ Art. 110 al. 2, c
 26.10.1994
 26.10.1994
 29.10.1997
+22.01.2020
 25.05.2005
+22.01.2020
+22.01.2020
+22.01.2020
 25.05.2005
+22.01.2020
 26.10.1994
 29.10.1997
 26.01.2005
@@ -6959,6 +7126,7 @@ Art. 110 al. 2, c
 10.11.1993
 26.10.1994
 07.12.2011
+22.01.2020
 24.06.2009
 26.10.1994
 25.05.2005
@@ -6966,24 +7134,18 @@ Art. 110 al. 2, c
 26.10.1994
 26.10.1994
 26.10.1994
-29.10.1997
-29.10.1997
-29.10.1997
-10.06.1998
-25.05.2005
-24.10.2007
-08.02.2017
-08.02.2017
-08.02.2017
-10.11.1993
-08.02.2017
-10.11.1993
-25.05.2005
-24.10.2007
-10.11.1993
-25.05.2005
 
 Entrée en vigueur
+01.09.2009
+01.08.2011
+01.09.2009
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.1995
+01.04.2017
 01.01.1995
 01.01.2010
 01.01.1995
@@ -6994,8 +7156,13 @@ Entrée en vigueur
 01.01.1995
 01.01.1995
 01.01.1998
+01.03.2020
 01.08.2005
+01.03.2020
+01.03.2020
+01.03.2020
 01.08.2005
+01.03.2020
 01.01.1995
 01.01.1998
 01.04.2005
@@ -7005,6 +7172,7 @@ Entrée en vigueur
 01.01.1994
 01.01.1995
 01.03.2012
+01.03.2020
 01.09.2009
 01.01.1995
 01.08.2005
@@ -7012,28 +7180,22 @@ Entrée en vigueur
 01.01.1995
 01.01.1995
 01.01.1995
-01.01.1998
-01.01.1998
-01.01.1998
-01.09.1998
-01.08.2005
-01.01.2008
-01.04.2017
-01.04.2017
-01.04.2017
-01.01.1994
-01.04.2017
-01.01.1994
-01.08.2005
-01.01.2008
-01.01.1994
-01.08.2005
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -7043,6 +7205,11 @@ abrogé
 introduit
 abrogé
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -7060,24 +7227,19 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+09-71
+11-55
+09-71
+11-55
+11-55
+11-55
+11-55
+11-55
+94-127
+17-006
 94-127
 09-119
 94-127
@@ -7088,8 +7250,13 @@ modifié
 94-127
 94-127
 97-100
+20-012
 05-59
+20-012
+20-012
+20-012
 05-59
+20-012
 94-127
 97-100
 05-11
@@ -7099,6 +7266,7 @@ modifié
 1993 d 682 | f 725
 94-127
 12-6
+20-012
 09-71
 94-127
 05-59
@@ -7106,22 +7274,6 @@ modifié
 94-127
 94-127
 94-127
-97-96
-97-96
-97-96
-98-41
-05-59
-07-119
-17-006
-17-006
-17-006
-1993 d 682 | f 725
-17-006
-1993 d 682 | f 725
-05-59
-07-119
-1993 d 682 | f 725
-05-59
 
 81
 
@@ -7131,6 +7283,25 @@ Elément
 
 Décision
 
+Art. 108a
+Art. 108a al. 1
+Art. 109
+Art. 109 al. 1
+Art. 109 al. 3
+Art. 109 al. 3
+Art. 109a
+Art. 110 al. 1
+Art. 110 al. 1
+Art. 110 al. 1
+Art. 110 al. 1a
+Art. 110 al. 2
+Art. 110 al. 2, a
+Art. 110 al. 2, a
+Art. 110 al. 2, b
+Art. 110 al. 2, b
+Art. 110 al. 2, b
+Art. 110 al. 2, c
+Art. 110 al. 2, c
 Art. 110 al. 2, c
 Art. 110 al. 2, d
 Art. 110 al. 2, d
@@ -7156,26 +7327,26 @@ Art. 116
 Art. 116
 Art. 117
 Art. 117
-Art. 117 al. 1
-Art. 117 al. 1
-Art. 117 al. 1
-Art. 117 al. 2
-Art. 117 al. 2
-Art. 117 al. 2
-Art. 117 al. 3
-Art. 117 al. 3
-Art. 118 al. 1
-Art. 118 al. 1
-Art. 118 al. 1
-Art. 118 al. 3
-Art. 119
-Art. 119 al. 1
-Art. 120
-Art. 120 al. 1
-Art. 120 al. 1
-Art. 120 al. 1
-Art. 120 al. 4
 
+29.10.1997
+22.01.2020
+29.10.1997
+22.01.2020
+29.10.1997
+22.01.2020
+10.06.1998
+25.05.2005
+24.10.2007
+08.02.2017
+08.02.2017
+08.02.2017
+10.11.1993
+08.02.2017
+10.11.1993
+25.05.2005
+24.10.2007
+10.11.1993
+25.05.2005
 24.10.2007
 24.03.1993
 25.05.2005
@@ -7201,27 +7372,27 @@ Art. 120 al. 4
 25.05.2005
 25.05.2005
 08.02.2017
-10.11.1993
-25.05.2005
-08.02.2017
-10.11.1993
-25.05.2005
-08.02.2017
-10.11.1993
-08.02.2017
-10.11.1993
-26.10.1994
-14.10.2009
-10.11.1993
-26.10.1994
-26.10.1994
-14.10.2009
-10.11.1993
-26.10.1994
-14.10.2009
-10.11.1993
 
 Entrée en vigueur
+01.01.1998
+01.03.2020
+01.01.1998
+01.03.2020
+01.01.1998
+01.03.2020
+01.09.1998
+01.08.2005
+01.01.2008
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1994
+01.04.2017
+01.01.1994
+01.08.2005
+01.01.2008
+01.01.1994
+01.08.2005
 01.01.2008
 01.01.1993
 01.08.2005
@@ -7247,30 +7418,30 @@ Entrée en vigueur
 01.08.2005
 01.08.2005
 01.04.2017
-01.01.1994
-01.08.2005
-01.04.2017
-01.01.1994
-01.08.2005
-01.04.2017
-01.01.1994
-01.04.2017
-01.01.1994
-01.01.1995
-01.01.2010
-01.01.1994
-01.01.1995
-01.01.1995
-01.01.2010
-01.01.1994
-01.01.1995
-01.01.2010
-01.01.1994
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -7296,26 +7467,26 @@ modifié
 abrogé
 titre modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
 
+97-96
+20-012
+97-96
+20-012
+97-96
+20-012
+98-41
+05-59
+07-119
+17-006
+17-006
+17-006
+1993 d 682 | f 725
+17-006
+1993 d 682 | f 725
+05-59
+07-119
+1993 d 682 | f 725
+05-59
 07-119
 1993 d 254 | f 268
 05-59
@@ -7341,25 +7512,6 @@ modifié
 05-59
 05-59
 17-006
-1993 d 682 | f 725
-05-59
-17-006
-1993 d 682 | f 725
-05-59
-17-006
-1993 d 682 | f 725
-17-006
-1993 d 682 | f 725
-94-127
-09-119
-1993 d 682 | f 725
-94-127
-94-127
-09-119
-1993 d 682 | f 725
-94-127
-09-119
-1993 d 682 | f 725
 
 721.1
 
@@ -7369,23 +7521,244 @@ Elément
 
 Décision
 
+Art. 117 al. 1
+Art. 117 al. 1
+Art. 117 al. 1
+Art. 117 al. 1
+Art. 117 al. 2
+Art. 117 al. 2
+Art. 117 al. 2
+Art. 117 al. 2
+Art. 117 al. 3
+Art. 117 al. 3
+Art. 117 al. 3
+Art. 118 al. 1
+Art. 118 al. 1
+Art. 118 al. 1
+Art. 118 al. 3
+Art. 119
+Art. 119 al. 1
+Art. 120
+Art. 120 al. 1
+Art. 120 al. 1
+Art. 120 al. 1
+Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 5
+Art. 120 al. 5
+Art. 120a
 Art. 120a
 Art. 120a al. 1
 Art. 120a al. 2
 Art. 120a al. 3
+Art. 120b
+Art. 120c
 Art. 121 al. 1
 Art. 121 al. 3
 Art. 121 al. 3
 Art. 121 al. 3
+Art. 121 al. 3
 Art. 121 al. 4
 Art. 121 al. 4
 Art. 121 al. 4
 Art. 121 al. 5
 Art. 121 al. 5
+
+10.11.1993
+25.05.2005
+08.02.2017
+22.01.2020
+10.11.1993
+25.05.2005
+08.02.2017
+22.01.2020
+10.11.1993
+08.02.2017
+22.01.2020
+10.11.1993
+26.10.1994
+14.10.2009
+10.11.1993
+26.10.1994
+26.10.1994
+14.10.2009
+10.11.1993
+26.10.1994
+14.10.2009
+10.11.1993
+29.10.2008
+14.10.2009
+08.02.2017
+08.02.2017
+22.01.2020
+24.06.2009
+22.01.2020
+11.11.2015
+11.11.2015
+11.11.2015
+22.01.2020
+22.01.2020
+10.11.1993
+02.12.1992
+10.11.1993
+25.05.2005
+22.01.2020
+02.12.1992
+26.10.1994
+25.05.2005
+26.10.1994
+25.05.2005
+
+Entrée en vigueur
+01.01.1994
+01.08.2005
+01.04.2017
+01.03.2020
+01.01.1994
+01.08.2005
+01.04.2017
+01.03.2020
+01.01.1994
+01.04.2017
+01.03.2020
+01.01.1994
+01.01.1995
+01.01.2010
+01.01.1994
+01.01.1995
+01.01.1995
+01.01.2010
+01.01.1994
+01.01.1995
+01.01.2010
+01.01.1994
+01.01.2009
+01.01.2010
+01.04.2017
+01.04.2017
+01.03.2020
+01.09.2009
+01.03.2020
+01.01.2016
+01.01.2016
+01.01.2016
+01.03.2020
+01.03.2020
+01.01.1994
+31.12.1992
+01.01.1994
+01.08.2005
+01.03.2020
+31.12.1992
+01.01.1995
+01.08.2005
+01.01.1995
+01.08.2005
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+
+1993 d 682 | f 725
+05-59
+17-006
+20-012
+1993 d 682 | f 725
+05-59
+17-006
+20-012
+1993 d 682 | f 725
+17-006
+20-012
+1993 d 682 | f 725
+94-127
+09-119
+1993 d 682 | f 725
+94-127
+94-127
+09-119
+1993 d 682 | f 725
+94-127
+09-119
+1993 d 682 | f 725
+08-122
+09-119
+17-006
+17-006
+20-012
+09-71
+20-012
+15-95
+15-95
+15-95
+20-012
+20-012
+1993 d 682 | f 725
+1992 d 440 | f 461
+1993 d 682 | f 725
+05-59
+20-012
+1992 d 440 | f 461
+94-127
+05-59
+94-127
+05-59
+
+83
+
+721.1
+
+Elément
+
+Décision
+
 Art. 121a
 Art. 121a al. 3
 Art. 122 al. 3
@@ -7413,24 +7786,18 @@ Art. T1-2
 Titre T2
 Art. T2-1
 Titre T3
+Art. T3-1
+Titre T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Titre T5
+Art. T5-1
+Titre T6
+Art. T6-1
+Titre T7
+Art. T7-1
 
-29.10.2008
-14.10.2009
-08.02.2017
-08.02.2017
-24.06.2009
-11.11.2015
-11.11.2015
-11.11.2015
-10.11.1993
-02.12.1992
-10.11.1993
-25.05.2005
-02.12.1992
-26.10.1994
-25.05.2005
-26.10.1994
-25.05.2005
 24.10.2007
 24.06.2009
 10.11.1993
@@ -7458,25 +7825,19 @@ Titre T3
 22.12.1999
 22.12.1999
 20.09.2000
+20.09.2000
+25.10.2000
+25.10.2000
+25.10.2000
+25.10.2000
+09.04.2008
+09.04.2008
+24.06.2009
+24.06.2009
+08.02.2017
+08.02.2017
 
 Entrée en vigueur
-01.01.2009
-01.01.2010
-01.04.2017
-01.04.2017
-01.09.2009
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.1994
-31.12.1992
-01.01.1994
-01.08.2005
-31.12.1992
-01.01.1995
-01.08.2005
-01.01.1995
-01.08.2005
 01.01.2008
 01.09.2009
 01.01.1994
@@ -7504,28 +7865,22 @@ Entrée en vigueur
 01.03.2000
 01.03.2000
 01.12.2000
+01.12.2000
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.07.2008
+01.07.2008
+01.09.2009
+01.09.2009
+01.04.2017
+01.04.2017
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-abrogé
-introduit
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-abrogé
 introduit
 modifié
 modifié
@@ -7547,6 +7902,17 @@ modifié
 introduit
 titre modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -7554,23 +7920,6 @@ introduit
 introduit
 introduit
 
-08-122
-09-119
-17-006
-17-006
-09-71
-15-95
-15-95
-15-95
-1993 d 682 | f 725
-1992 d 440 | f 461
-1993 d 682 | f 725
-05-59
-1992 d 440 | f 461
-94-127
-05-59
-94-127
-05-59
 07-119
 09-71
 1993 d 682 | f 725
@@ -7598,68 +7947,6 @@ introduit
 00-12
 00-12
 00-82
-
-83
-
-721.1
-
-Elément
-
-Décision
-
-Art. T3-1
-Titre T4
-Art. T4-1
-Art. T4-2
-Art. T4-3
-Titre T5
-Art. T5-1
-Titre T6
-Art. T6-1
-Titre T7
-Art. T7-1
-
-20.09.2000
-25.10.2000
-25.10.2000
-25.10.2000
-25.10.2000
-09.04.2008
-09.04.2008
-24.06.2009
-24.06.2009
-08.02.2017
-08.02.2017
-
-Entrée en vigueur
-01.12.2000
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.07.2008
-01.07.2008
-01.09.2009
-01.09.2009
-01.04.2017
-01.04.2017
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
 00-82
 00-113
 00-113
