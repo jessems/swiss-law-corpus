@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.116"
 title: "Verordnung über die Mehrwertabgabe"
 lang: "de"
-version: "2019-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/2765/show_as_json"
+version: "2020-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/3780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1789"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Mehrwertabgabe
 
 (Mehrwertabgabeverordnung, MWAV)
 
-Vom 15.03.2017 (Stand 01.11.2019)
+Vom 15.03.2017 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -56,7 +56,7 @@ beschliesst:
 
 ###### § 5 Höhe
 
-<sup>1</sup> Das BVU leistet aus den Erträgen der Mehrwertabgabe Beiträge an Massnahmen, die der Zweckbindung entsprechen und ein gutes Kosten-Nutzen-Verhältnis aufweisen.
+<sup>1</sup> Aus den Erträgen der Mehrwertabgabe werden Beiträge an Massnahmen geleistet, die der Zweckbindung entsprechen und ein gutes Kosten-Nutzen-Verhältnis aufweisen. \*
 
 <sup>2</sup> Es werden Beiträge von Fr. 5'000.– bis Fr. 1'000'000.– zugesprochen; der Beitragssatz beträgt bis 50 % der anrechenbaren Kosten. Bei Vorhaben von kantonaler Bedeutung kann der Beitragssatz höher sein.
 
@@ -140,6 +140,7 @@ Trivigno
 | 11.09.2019 | 01.11.2019 | § 1 Abs. 1 | geändert | 2019/6-08 |
 | 11.09.2019 | 01.11.2019 | § 1 Abs. 1, lit. a) | eingefügt | 2019/6-08 |
 | 11.09.2019 | 01.11.2019 | § 1 Abs. 1, lit. b) | eingefügt | 2019/6-08 |
+| 15.01.2020 | 01.03.2020 | § 5 Abs. 1 | geändert | 2020/1-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -152,6 +153,7 @@ Trivigno
 | § 1 Abs. 1, lit. b) | 11.09.2019 | 01.11.2019 | eingefügt | 2019/6-08 |
 | § 1 Abs. 2 | 27.06.2018 | 01.09.2018 | eingefügt | 2018/5-04 |
 | § 4 Abs. 1 | 27.06.2018 | 01.09.2018 | geändert | 2018/5-04 |
+| § 5 Abs. 1 | 15.01.2020 | 01.03.2020 | geändert | 2020/1-10 |
 | § 11 | 27.06.2018 | 01.09.2018 | eingefügt | 2018/5-04 |
 
 [^1]: SAR 713.100
