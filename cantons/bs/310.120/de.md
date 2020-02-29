@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/4549/show_as_json"
+version: "2020-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/6233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 1. Januar 2019)
+Vom 6. Dezember 2011 (Stand 1. März 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf die §§ 21 bis 49 und § 65 des Gesundheitsgesetzes (GesG) vom 21. September 2011[^1] und Art. 34ff. des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^2] und Art. 22ff. Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^3],
+gestützt auf die §§ 21 bis 49 und § 65 des Gesundheitsgesetzes (GesG) vom 21. September 2011[^1] und Art. 33a ff. des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^2] und Art. 22 ff. Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^3] und Art. 11 ff. des Bundesgesetzes über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG) vom 30. September 2016[^4], \*
 
 beschliesst:
 
@@ -50,7 +50,9 @@ beschliesst:
 <sup>1</sup> Die Medizinischen Dienste erteilen die Bewilligung zur Berufsausübung für: \*
 
 - a) \* Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren sowie Apothekerinnen und Apotheker;
-- b) \* die Berufe und Tätigkeiten in den Gebieten Augenoptik (Optometrie), Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Psychotherapie, Geburtshilfe, Dentalhygiene, Zahnprothetik sowie des Rettungswesens;
+- b) \* Psychologieberufe gemäss PsyG;
+- b<sup>bis</sup>) \* Gesundheitsberufe gemäss GesBG, sofern nicht eine andere Behörde zuständig ist;
+- b<sup>ter</sup>) \* Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Logopädie, medizinische Massage, Podologie, Zahntechnik, Zahnprothetik sowie des Rettungswesens;
 - c) das Führen eines medizinischen Laboratoriums;
 - d) nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
 - e) das Erbringen von medizinischen Ferndienstleistungen für die in den Bst. a bis d genannten Gebiete vom Kanton Basel-Stadt aus.
@@ -87,8 +89,8 @@ beschliesst:
 
 <sup>1</sup> Der Bereich Gesundheitsversorgung erteilt die Bewilligung zur Berufsausübung für: \*
 
-- a) Berufe und Tätigkeiten im Gebiet der Gesundheits- und Krankenpflege;
-- b) das Erbringen von medizinischen Ferndienstleistungen für das Gebiet der Gesundheits- und Krankenpflege vom Kanton Basel- Stadt aus.
+- a) \* Pflegefachpersonen in Pflegeheimen und der spitalexternen Gesundheits- und Krankenpflege;
+- b) \* das Erbringen von medizinischen Ferndienstleistungen für die in Bst. a genannten Fachpersonen vom Kanton Basel-Stadt aus.
 
 <sup>2</sup> Der Bereich Gesundheitsversorgung erteilt die Betriebsbewilligung an:
 
@@ -113,21 +115,21 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Auf Antrag wird bei Aufgabe der Praxistätigkeit die Bewilligung zur Berufsausübung auf die Betreuung und Behandlung von Angehörigen und nahen Bekannten eingeschränkt. \*
+<sup>1</sup> Auf Antrag wird bei Aufgabe der Berufsausübung in eigener fachlicher Verantwortung die Bewilligung auf die Betreuung und Behandlung von Angehörigen und nahen Bekannten eingeschränkt. \*
 
-<sup>2</sup> Fachpersonen, die in einem Betrieb in medizinisch oder fachlich leitender Stellung tätig waren, werden in Bezug auf Abs. 1 den Bewilligungsinhaberinnen und Bewilligungsinhabern gleichgestellt. \*
+<sup>2</sup> … \*
 
 ## III.3. Meldepflicht gemäss Art. 35 MedBG und Art. 23 PsyG \*
 
 ###### § 9
 
-<sup>1</sup> Meldungen gemäss Art. 35 Abs. 2 MedBG und Art. 23 Abs. 1 PsyG sind schriftlich bei der zuständigen Behörde einzureichen. \*
+<sup>1</sup> Meldungen gemäss Art. 35 Abs. 2 MedBG, Art. 23 Abs. 2 PsyG und Art. 15 Abs. 2 GesBG sind schriftlich bei der zuständigen Behörde einzureichen. \*
 
 <sup>2</sup> Für Meldungen gemäss Abs. 1 gilt § 11 sinngemäss. \*
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Für universitäre Medizinalpersonen sowie Psychotherapeutinnen und Psychotherapeuten, welche in ausserkantonalen Betrieben im Sinne von § 36 Abs. 1 GesG in der medizinischen oder fachlichen Leitung tätig sind, gelten die Abs. 1 und 2 sinngemäss. \*
+<sup>4</sup> … \*
 
 # IV. Bewilligungsverfahren
 
@@ -173,11 +175,11 @@ beschliesst:
 
 ###### § 13 Weitere Urkunden
 
-<sup>1</sup> Die zuständige Behörde kann bei Bedarf Urkunden einfordern, die den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32 oder 36 Abs. 2 GesG sowie gemäss MedBG oder PsyG erbringen können, insbesondere: \*
+<sup>1</sup> Die zuständige Behörde kann bei Bedarf Urkunden einfordern, die den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32 oder 36 Abs. 2 GesG sowie gemäss MedBG, PsyG oder GesBG erbringen können, insbesondere: \*
 
-- a) \* Nachweis über genügende Kenntnisse der deutschen Sprache; die Spracherfordernisse des PsyG bleiben vorbehalten;
+- a) \* Nachweis über genügende Kenntnisse der deutschen Sprache;
 - b) Arztzeugnis, das sich über den Gesundheitszustand der Gesuchstellerin oder des Gesuchstellers oder der Mitglieder der medizinischen oder fachlichen Leitung eines Betriebs im Hinblick auf die Berufsausübung ausspricht;
-- c) \* Urkunden im Sinne von § 11 Abs. 1, welche die Fähigkeit zur Berufsausübung von privatwirtschaftlich unter fachlicher Aufsicht oder unselbstständig tätigen Fachpersonen nachweisen.
+- c) \* Urkunden im Sinne von § 11 Abs. 1, welche die Fähigkeit zur Berufsausübung von unter fachlicher Aufsicht tätigen Fachpersonen nachweisen.
 
 ###### § 14 Angaben
 
@@ -279,7 +281,7 @@ beschliesst:
 
 ###### § 22
 
-<sup>1</sup> Während den Öffnungszeiten der Praxis oder des Betriebs ist die Bewilligungsinhaberin oder der Bewilligungsinhaber oder mindestens ein Mitglied der medizinischen oder fachlichen Leitung des Betriebs oder eine Stellvertretung gemäss §§ 28 f. in der Regel anwesend.
+<sup>1</sup> Während den Öffnungszeiten der Praxis oder des Betriebs ist die Bewilligungsinhaberin oder der Bewilligungsinhaber oder mindestens ein Mitglied der medizinischen oder fachlichen Leitung des Betriebs oder eine Stellvertretung gemäss §§ 28 ff. in der Regel anwesend. \*
 
 ## VI.2. Berufsausübung
 
@@ -329,7 +331,7 @@ beschliesst:
 
 ###### § 27
 
-<sup>1</sup> Bewilligungspflichtige Fachpersonen gemäss § 30 Abs. 1 GesG sowie Betriebe sind berechtigt, Stellvertreterinnen oder Stellvertreter, Assistentinnen oder Assistenten, Praktikantinnen oder Praktikanten sowie privatwirtschaftlich unter fachlicher Aufsicht oder unselbstständig tätige Fachpersonen anzustellen. \*
+<sup>1</sup> Bewilligungspflichtige Fachpersonen gemäss § 30 Abs. 1 GesG sowie Betriebe sind berechtigt, Stellvertreterinnen oder Stellvertreter, Assistentinnen oder Assistenten, Praktikantinnen oder Praktikanten sowie unter fachlicher Aufsicht tätige Fachpersonen anzustellen. \*
 
 ## VII.2. Stellvertretung
 
@@ -343,9 +345,9 @@ beschliesst:
 
 <sup>1</sup> Die Stellvertretung in den Tätigkeitsgebieten der universitären Medizinalberufe und Psychotherapie sowie in den Berufen und Tätigkeiten im Gebiet der Drogerie ist mit Ausnahme von Abs. 2, 3 und 5 bewilligungspflichtig. \*
 
-<sup>2</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur Berufsausübung des Kantons Basel-Stadt oder ist sie oder er Mitglied der medizinischen oder fachlichen Leitung eines Betriebs im Kanton Basel-Stadt, so genügt eine Meldung an die zuständige Behörde. \*
+<sup>2</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur Berufsausübung des Kantons Basel-Stadt, so genügt eine Meldung an die zuständige Behörde. \*
 
-<sup>3</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur privatwirtschaftlichen Berufsausübung in eigener fachlicher Verantwortung oder selbstständigen Berufsausübung eines andern Kantons oder ist sie oder er Mitglied der medizinischen oder fachlichen Leitung eines Betriebs in einem anderen Kanton, so genügt eine Meldung im Sinne von Art. 35 Abs. 2 MedBG oder Art. 23 Abs. 1 PsyG auch für die Stellvertretung, welche den Zeitrahmen von 90 Tagen überschreitet (vgl. § 9). \*
+<sup>3</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung eines andern Kantons, so genügt eine Meldung im Sinne von Art. 35 Abs. 2 MedBG oder Art. 23 Abs. 2 PsyG auch für die Stellvertretung, welche den Zeitrahmen von 90 Tagen überschreitet (vgl. § 9). \*
 
 <sup>4</sup> Die Bewilligung wird unbefristet erteilt.
 
@@ -365,6 +367,14 @@ beschliesst:
 <sup>4</sup> Während der Vertretung muss die fachliche Rücksprache mit der Inhaberin oder dem Inhaber der Berufsausübungsbewilligung gemäss § 30 GesG gewährleistet sein.
 
 <sup>5</sup> Die Bewilligung wird für drei Jahre befristet erteilt. Sie kann verlängert werden.
+
+###### § 29b \* Eingeschränkte Stellvertretung in Drogerien
+
+<sup>1</sup> Stellvertretungen in Drogerien können während maximal zwanzig Stunden pro Woche sowie während maximal vier Wochen pro Jahr von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen.
+
+<sup>2</sup> Die Stellvertretung gemäss Abs. 1 ist bewilligungspflichtig. Pro Drogerie wird in der Regel eine Vertretung bewilligt.
+
+<sup>3</sup> Während der Vertretung muss die fachliche Rücksprache mit der Inhaberin oder dem Inhaber der Berufsausübungsbewilligung gemäss § 30 GesG gewährleistet werden.
 
 ## VII.3. Assistenz
 
@@ -414,9 +424,10 @@ beschliesst:
 
 - a) \* Hochschule für universitäre Medizinalberufe gemäss Art. 2 MedBG oder für das Führen eines medizinischen Laboratoriums (Master oder entsprechender altrechtlicher Titel);
 - b) Hochschule oder Fachhochschule für Psychologieberufe gemäss Art. 2ff. PsyG;
-- c) Fachhochschule für Berufe und Tätigkeiten in den Gebieten Augenoptik (Optometrie), Ergotherapie, Ernährungsberatung, Logopädie, Physiotherapie oder Geburtshilfe (Bachelor oder entsprechender altrechtlicher Titel);
+- b<sup>bis</sup>) \* Hochschule, Fachhochschule oder höhere Fachschule für Gesundheitsberufe gemäss Art. 2 GesBG;
+- c) \* Fachhochschule für Berufe und Tätigkeiten in den Gebieten Ergotherapie oder Logopädie (Bachelor oder entsprechender altrechtlicher Titel);
 - d) Ausbildungsstätte für höhere Berufsbildung für Berufe und Tätigkeiten im Gebiet Medizinische Massage (eidgenössischer Fachausweis);
-- e) höheren Fachschule für Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Podologie, Gesundheits- und Krankenpflege oder des Rettungswesens (Diplom HF);
+- e) \* höheren Fachschule für Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Podologie oder des Rettungswesens (Diplom HF);
 - f) vom Gesundheitsdepartement anerkannten Ausbildungsstätte für Berufe und Tätigkeiten im Gebiet Zahnprothetik (Diplom).
 
 <sup>2</sup> Ist das Zertifikat nach altrechtlichen Standards erlangt worden oder handelt es sich um ein ausländisches Zertifikat, ist es dem entsprechenden Zertifikat in Abs. 1 gleichgestellt, wenn es von der zuständigen eidgenössischen oder interkantonalen Behörde oder Institution als gleichwertig anerkannt wurde.
@@ -433,7 +444,7 @@ beschliesst:
 
 <sup>1</sup> Die Anforderungen an die praktische Weiterbildung und Tätigkeit der in der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995 genannten Berufe und Tätigkeiten gelten sinngemäss. \*
 
-<sup>2</sup> Eine praktische unselbstständige Tätigkeit unter fachlicher Anleitung und Aufsicht ist bei folgenden Berufen und Tätigkeiten nachzuweisen:
+<sup>2</sup> Eine praktische Tätigkeit unter fachlicher Anleitung und Aufsicht ist bei folgenden Berufen und Tätigkeiten nachzuweisen: \*
 
 - a) zwei Jahre in der Dentalhygiene;
 - b) ein Jahr in der medizinischen Massage;
@@ -441,7 +452,7 @@ beschliesst:
 
 <sup>3</sup> Sofern diese Verordnung nichts anderes bestimmt, hat die fachliche Anleitung und Aufsicht durch eine Fachperson zu erfolgen, welche die Bewilligungsvoraussetzungen gemäss § 32 GesG für die entsprechende Tätigkeit erfüllt.
 
-<sup>4</sup> Fachpersonen, welche ein Zertifikat gemäss § 34 Abs. 2 oder 3 besitzen, können verpflichtet werden, eine praktische unselbstständige Tätigkeit im Sinne von Abs. 2 auszuüben, bevor ihnen die selbstständige Berufsausübung oder die Mitgliedschaft in der medizinischen oder fachlichen Leitung eines Betriebs gestattet wird.
+<sup>4</sup> Fachpersonen, welche ein Zertifikat gemäss § 34 Abs. 2 oder 3 besitzen, können verpflichtet werden, eine praktische Tätigkeit im Sinne von Abs. 2 auszuüben, bevor ihnen die Berufsausübung in eigener fachlicher Verantwortung oder die Mitgliedschaft in der medizinischen oder fachlichen Leitung eines Betriebs gestattet wird. \*
 
 # IX. Bestimmungen zu den Betrieben
 
@@ -451,7 +462,7 @@ beschliesst:
 
 <sup>1</sup> Die fachliche Organisation und Aufsicht eines Betriebs wird durch die medizinische oder fachliche Leitung gewährleistet.
 
-<sup>2</sup> Die medizinische oder fachliche Leitung besteht aus einer oder mehreren Fachpersonen, welche denselben fachlichen und persönlichen Anforderungen genügen wie bewilligungspflichtige Fachpersonen gemäss § 30 Abs. 1 GesG. \*
+<sup>2</sup> Die medizinische oder fachliche Leitung besteht aus einer oder mehreren Fachpersonen, welche die Voraussetzungen der Berufsausübung in eigener fachlicher Verantwortung gemäss § 30 Abs. 1 GesG erfüllen. \*
 
 <sup>3</sup> Die medizinische oder fachliche Leitung deckt alle innerhalb des Betriebs angebotenen bewilligungspflichtigen Fachdienstleistungen ab.
 
@@ -469,7 +480,7 @@ beschliesst:
 
 <sup>1</sup> Die zweckentsprechende pharmazeutische Versorgung ist gewährleistet, wenn der Heilmittelbedarf des Spital- oder Pflegeheimbetriebs gedeckt ist und die massgeblichen Vorschriften der Heilmittelgesetzgebung erfüllt werden.
 
-<sup>2</sup> Die fachliche Verantwortung für die pharmazeutische Versorgung trägt eine Apothekerin oder ein Apotheker, die oder der die Voraussetzungen zur privatwirtschaftlichen Berufsausübung in eigener fachlicher Verantwortung erfüllt. \*
+<sup>2</sup> Die fachliche Verantwortung für die pharmazeutische Versorgung trägt eine Apothekerin oder ein Apotheker, die oder der die Voraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung erfüllt. \*
 
 <sup>3</sup> Die Bewilligungsbehörde zieht zur Beurteilung der pharmazeutischen Versorgung die Kantonsapothekerin oder den Kantonsapotheker bei.
 
@@ -491,13 +502,13 @@ beschliesst:
 
 ###### § 41 Bewilligungspflichtige Tätigkeit
 
-<sup>1</sup> Die Bewilligungspflicht umfasst die selbstständige Durchführung von optometrischen Messungen sowie die Anpassung von Kontaktlinsen.
+<sup>1</sup> Die bewilligungspflichtige Berufsausübung und Tätigkeit im Gebiet der Optometrie richtet sich nach GesBG. \*
 
 ###### § 42 Meldepflicht
 
 <sup>1</sup> Die nicht bewilligungspflichtige Berufsausübung und Tätigkeit im Gebiet der Augenoptik setzt einen anerkannten Berufsausweis als Augenoptikerin oder als Augenoptiker voraus (eidgenössisches Fähigkeitszeugnis oder gleichwertiger Fähigkeitsausweis).
 
-<sup>2</sup> Wer selbstständig nicht bewilligungspflichtige Leistungen im Gebiet der Augenoptik anbieten will, meldet dies unter Beilage des Berufsausweises schriftlich der zuständigen Behörde bis zwei Monate vor der Berufs- oder Tätigkeitsaufnahme.
+<sup>2</sup> Wer in eigener fachlicher Verantwortung nicht bewilligungspflichtige Leistungen im Gebiet der Augenoptik anbieten will, meldet dies unter Beilage des Berufsausweises schriftlich der zuständigen Behörde bis zwei Monate vor der Berufs- oder Tätigkeitsaufnahme. \*
 
 ## X.3. Drogerie
 
@@ -515,13 +526,13 @@ beschliesst:
 
 ## X.5. Medizinische Massage
 
-###### § 45 Praktische unselbstständige Tätigkeit
+###### § 45 Praktische Tätigkeit \*
 
-<sup>1</sup> Die praktische unselbstständige Tätigkeit gemäss § 35 Abs. 2 Bst. b kann auch unter der fachlichen Aufsicht und Anleitung einer Chiropraktorin oder eines Chiropraktors oder einer Physiotherapeutin oder eines Physiotherapeuten erfolgen, die oder der die Bewilligungsvoraussetzung zur Berufsausübung erfüllt. \*
+<sup>1</sup> Die praktische Tätigkeit gemäss § 35 Abs. 2 Bst. b kann auch unter der fachlichen Aufsicht und Anleitung einer Chiropraktorin oder eines Chiropraktors oder einer Physiotherapeutin oder eines Physiotherapeuten erfolgen, die oder der die Bewilligungsvoraussetzung zur Berufsausübung erfüllt. \*
 
 ###### § 46 Supervision
 
-<sup>1</sup> Anstelle einer praktischen unselbstständigen Tätigkeit gemäss § 35 Abs. 2 Bst. b kann die Gesuchstellerin oder der Gesuchsteller nachweisen, dass sie oder er die medizinische Massage selbstständig während zwei Jahren in fachlicher Begleitung einer Fachperson ausgeübt hat, welche die Bewilligungsvoraussetzungen zur Berufsausübung in der medizinischen Massage, Chiropraktik oder Physiotherapie erfüllt und mindestens fünf Jahre im entsprechenden Gebiet tätig war. \*
+<sup>1</sup> Anstelle einer praktischen Tätigkeit unter fachlicher Anleitung und Aufsicht gemäss § 35 Abs. 2 Bst. b kann die Gesuchstellerin oder der Gesuchsteller nachweisen, dass sie oder er die medizinische Massage in eigener fachlicher Verantwortung während zwei Jahren in fachlicher Begleitung einer Fachperson ausgeübt hat, welche die Bewilligungsvoraussetzungen zur Berufsausübung in der medizinischen Massage, Chiropraktik oder Physiotherapie erfüllt und mindestens fünf Jahre im entsprechenden Gebiet tätig war. \*
 
 <sup>2</sup> Während der Supervision hat mindestens alle 15 Tage ein Beratungsgespräch stattzufinden.
 
@@ -529,7 +540,7 @@ beschliesst:
 
 <sup>4</sup> Die Protokolle sind vierteljährlich der zuständigen Behörde einzureichen.
 
-<sup>5</sup> Die Gesuchstellerin oder der Gesuchsteller erhält für die Zeit der Supervision eine provisorische und befristete Bewilligung zur selbstständigen Berufsausübung.
+<sup>5</sup> Die Gesuchstellerin oder der Gesuchsteller erhält für die Zeit der Supervision eine provisorische und befristete Bewilligung zur Berufsausübung. \*
 
 ## X.6. Psychotherapie
 
@@ -551,7 +562,7 @@ beschliesst:
 
 <sup>1</sup> Der Bewilligungspflicht unterliegen folgende Berufe und Tätigkeiten:
 
-- a) Osteopathie;
+- a) \* …
 - b) Homöopathie;
 - c) Traditionelle Chinesische Medizin und Akupunktur;
 - d) Heilpraktik (Allgemeine Naturheilkunde und Phytotherapie);
@@ -604,15 +615,9 @@ beschliesst:
 
 ###### § 54 \* …
 
-## XI.2. Stellvertretung Drogerie
+## XI.2. … \*
 
-###### § 55
-
-<sup>1</sup> Während acht Jahren nach Wirksamkeit dieses Erlasses können Stellvertretungen in Drogerien während 40% der allgemein üblichen Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. \*
-
-<sup>2</sup> Während dieser Zeit muss die fachliche Rücksprache mit der Bewilligungsinhaberin oder dem Bewilligungsinhaber, der fachlichen Leitung oder einer Stellvertretung gemäss § 29 gewährleistet werden.
-
-<sup>3</sup> Die Stellvertretung gemäss Abs. 1 ist bewilligungspflichtig.
+###### § 55 \* …
 
 ## XI.3. Psychotherapie
 
@@ -630,7 +635,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden geändert oder aufgehoben:
 
-- a) §§ 1 bis 5 der Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexverordnung) vom 1. Februar 1994[^4];
+- a) §§ 1 bis 5 der Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexverordnung) vom 1. Februar 1994[^5];
 - b) Verordnung betreffend das Verfahren bei Erteilung von Bewilligungen zur selbstständigen Tätigkeit als Ärztin oder Arzt (Ärztliche Berufsausübungs-Verordnung) vom 27. März 2001;
 - c) Verordnung über die Ausübung nicht-ärztlicher Medizinalberufe (Nicht-ärztliche Medizinalberufe-Verordnung) vom 5. Januar 1999;
 - d) Verordnung über die Ausübung der nicht-ärztlichen Komplementärmedizin (Komplementärmedizin-Verordnung) vom 22. Juni 1999;
@@ -644,7 +649,7 @@ beschliesst:
 - l) Verordnung über die Apotheken (Apothekenverordnung) vom 18. Mai 1982;
 - m) Verordnung über die Drogerien (Drogerieverordnung) vom 7. September 2004.
 
-# XI.5. Übergangsbestimmung zur Änderung vom 22.12.2015[^5] \*
+# XI.5. Übergangsbestimmung zur Änderung vom 22.12.2015[^6] \*
 
 ###### § 61 \* Nicht ärztliche Alternativ- und Komplementärmedizin
 
@@ -747,17 +752,55 @@ KB 10.12.2011
 | 14.08.2018 | 01.09.2018 | § 28 Abs. 2 | aufgehoben | KB 18.08.2018 |
 | 14.08.2018 | 01.09.2018 | § 29a | eingefügt | KB 18.08.2018 |
 | 27.11.2018 | 01.01.2019 | § 55 Abs. 1 | geändert | KB 01.12.2018 |
+| 18.02.2020 | 01.03.2020 | Ingress | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 4 Abs. 1, lit. b) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 4 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 4 Abs. 1, lit. b<sup>ter</sup>) | eingefügt | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 6 Abs. 1, lit. a) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 6 Abs. 1, lit. b) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 8 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 8 Abs. 2 | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 9 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 9 Abs. 4 | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 13 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 13 Abs. 1, lit. a) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 13 Abs. 1, lit. c) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 22 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 27 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 29 Abs. 2 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 29 Abs. 3 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 29b | eingefügt | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 34 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 34 Abs. 1, lit. c) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 34 Abs. 1, lit. e) | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 35 Abs. 2 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 35 Abs. 4 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 36 Abs. 2 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 38 Abs. 2 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 41 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 42 Abs. 2 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 45 | Titel geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 45 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 46 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 46 Abs. 5 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 49 Abs. 1, lit. a) | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | Titel XI.2. | aufgehoben | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 55 | aufgehoben | KB 22.02.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| Ingress | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 4 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 22.12.2015 |
 | § 4 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 4 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 4 Abs. 1, lit. a) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 4 Abs. 1, lit. b) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 4 Abs. 1, lit. b) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 4 Abs. 1, lit. b<sup>bis</sup>) | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
+| § 4 Abs. 1, lit. b<sup>ter</sup>) | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
 | § 4 Abs. 2 | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 4 Abs. 2, lit. j) | 22.12.2015 | 01.01.2016 | eingefügt | KB 22.12.2015 |
 | § 5 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 22.12.2015 |
@@ -770,31 +813,45 @@ KB 10.12.2011
 | § 5 Abs. 2, lit. c) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 5 Abs. 2, lit. d) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 6 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 6 Abs. 1, lit. a) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 6 Abs. 1, lit. b) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 7 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 8 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 8 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 8 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 8 Abs. 2 | 18.02.2020 | 01.03.2020 | aufgehoben | KB 22.02.2020 |
 | Titel III.3. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 9 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 9 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 9 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 9 Abs. 3 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 9 Abs. 4 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 9 Abs. 4 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 9 Abs. 4 | 18.02.2020 | 01.03.2020 | aufgehoben | KB 22.02.2020 |
 | § 11 Abs. 1, lit. c) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 11 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 13 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 13 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 13 Abs. 1, lit. a) | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 13 Abs. 1, lit. a) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 13 Abs. 1, lit. c) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 13 Abs. 1, lit. c) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 15 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 17 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 20 Abs. 2, lit. c) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 22 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | Titel VII. | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 27 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 27 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 28 Abs. 2 | 14.08.2018 | 01.09.2018 | aufgehoben | KB 18.08.2018 |
 | § 29 | 07.07.2015 | 16.07.2015 | Titel geändert | KB 15.07.2015 |
 | § 29 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 29 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 29 Abs. 2 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 29 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 29 Abs. 3 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 29a | 14.08.2018 | 01.09.2018 | eingefügt | KB 18.08.2018 |
+| § 29b | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
 | § 30 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 31 Abs. 1 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 31 Abs. 2 | 24.04.2018 | 01.05.2018 | aufgehoben | KB 28.04.2018 |
@@ -805,12 +862,26 @@ KB 10.12.2011
 | § 33 Abs. 2 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | Titel VIII. | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 34 Abs. 1, lit. a) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 34 Abs. 1, lit. b<sup>bis</sup>) | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
+| § 34 Abs. 1, lit. c) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 34 Abs. 1, lit. e) | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | Titel VIII.2. | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 35 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 35 Abs. 2 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 35 Abs. 4 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 36 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 36 Abs. 2 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 38 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 38 Abs. 2 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 41 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 42 Abs. 2 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 45 | 18.02.2020 | 01.03.2020 | Titel geändert | KB 22.02.2020 |
 | § 45 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 45 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 46 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 46 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 46 Abs. 5 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 49 Abs. 1, lit. a) | 18.02.2020 | 01.03.2020 | aufgehoben | KB 22.02.2020 |
 | § 51 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 52 Abs. 1<sup>bis</sup> | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 52 Abs. 2 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
@@ -822,6 +893,8 @@ KB 10.12.2011
 | § 53a | 03.05.2016 | 12.05.2016 | eingefügt | KB 11.05.2016 |
 | § 53a | 24.04.2018 | 01.05.2018 | aufgehoben | KB 28.04.2018 |
 | § 54 | 22.10.2013 | 27.10.2013 | aufgehoben | - |
+| Titel XI.2. | 18.02.2020 | 01.03.2020 | aufgehoben | KB 22.02.2020 |
+| § 55 | 18.02.2020 | 01.03.2020 | aufgehoben | KB 22.02.2020 |
 | § 55 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | KB 01.12.2018 |
 | § 56 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 57 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
@@ -833,5 +906,6 @@ KB 10.12.2011
 [^1]: SG 300.100.
 [^2]: SR 811.11.
 [^3]: SR 935.81.
-[^4]: SG 329.110.
-[^5]: Erlassdatum redaktionell ergänzt.
+[^4]: SR 811.21.
+[^5]: SG 329.110.
+[^6]: Erlassdatum redaktionell ergänzt.
