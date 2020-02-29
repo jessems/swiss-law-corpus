@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.053"
 title: "LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/183896/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/184094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24269"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 10.03.2020
 
 LOI
 850.053
@@ -931,13 +931,17 @@ loi, puis au moins tous les cinq ans.
 Sous-section Ibis Comité pour l'octroi de prestations ponctuelles 6
 Art. 27a
 
-Comité pour l'octroi de prestations ponctuelles 6
+Comité pour l'octroi de prestations ponctuelles 6, 7
 
 1 Le Conseil d'Etat, sur proposition du département, constitue un Comité pour l'octroi de prestations
 
 ponctuelles, et en assure la surveillance.
 
 2 Le Comité est rattaché administrativement au département, qui en assure la présidence.
+2bis Le secrétariat du Comité est assuré par le service, qui peut confier l'exécution des tâches
+
+administratives à la Caisse.
+
 3 Le Comité comprend 5 à 7 membres dont un représentant des organisations patronales, un
 
 représentant des organisations syndicales et un représentant d'organisation de soutien aux familles.
@@ -945,8 +949,10 @@ représentant des organisations syndicales et un représentant d'organisation de
 5 Le Comité remet un rapport annuel à la Commission d'évaluation.
 
 6
+7
 
 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
 
 13
 
