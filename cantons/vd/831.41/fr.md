@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4f6e588b-209e-4819-ad4b-9fba58536489/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.41?id=b0128c7f-dab6-4645-b229-bba2583481c6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "portal-html"
 ---
@@ -44,6 +44,8 @@ décrète
 ###### Art. 4 Assurés[^1]
 
 <sup>1</sup> Peuvent s'assurer auprès des RP les personnes physiques domiciliées dans le canton ou y exerçant une activité lucrative, les Vaudois hors du canton, ainsi que les collectivités et personnes morales ayant leur siège ou une succursale dans le canton.
+
+<sup>2</sup> Les RP sont par ailleurs autorisées à reprendre à leur nom des polices d'assurance existantes ne répondant pas aux critères d'affiliation de l'alinéa premier. Le Conseil d'Etat en fixe le cadre général applicable.
 
 ###### Art. 5 Activité
 
@@ -112,9 +114,9 @@ décrète
 - d. approuve les traités de réassurance conclus par les RP ;
 - e. approuve la convention de collaboration mentionnée à l'article 8, alinéa 3 ;
 - f. autorise les RP à se charger de la gérance d'institutions de pensions ou d'assurances au sens de l'article 9 ;
-- g. désigne, sur préavis du conseil d'administration, l'expert technique chargé de contrôler le bilan technique, d'établir le rapport spécifique prévu à l'article11a, lettre d et de procéder à l'analyse prévue à l'article11b, alinéa1. Cet expert doit être agréé au sens de la LPP[^7] .
+- g. désigne, sur préavis du conseil d'administration, l'expert technique chargé de contrôler le bilan technique, d'établir le rapport spécifique prévu à l'article11a, lettre d et de procéder à l'analyse prévue à l'article11b, alinéa1. Cet expert doit être agréé au sens de la LPP[^2] .
 
-###### Art. 13 Conseil d'administration[^8]
+###### Art. 13 Conseil d'administration[^7]
 
 <sup>1</sup> Les RP sont administrées par un conseil d'administration composé d'un président et de six membres, nommés par le Conseil d'Etat dans l'année civile suivant la nouvelle législature pour une durée de cinq ans.
 
@@ -126,7 +128,7 @@ décrète
 
 ###### Art. 14 Compétences du Conseil d'administration
 
-<sup>1</sup> Le conseil d'administration définit la politique générale des RP et prend les mesures nécessaires à l'accomplissement du but défini par la loi. Ses compétences sont fixées par règlement édicté par le Conseil d'Etat[^9] . Elles sont notamment les suivantes:
+<sup>1</sup> Le conseil d'administration définit la politique générale des RP et prend les mesures nécessaires à l'accomplissement du but défini par la loi. Ses compétences sont fixées par règlement édicté par le Conseil d'Etat[^8] . Elles sont notamment les suivantes:
 
 - a. soumettre au Conseil d'Etat des propositions pour l'engagement du directeur général et, le cas échéant, sa révocation;
 - b. fixer le traitement des membres de la direction et des employés ayant la signature sociale;
@@ -140,11 +142,11 @@ décrète
 
 ###### Art. 15 Incessibilité et insaisissabilité des prestations
 
-<sup>1</sup> Sous réserve des possibilités offertes par la LPP[^2] et ses ordonnances d'application[^10] , les prestations des RP sont incessibles et insaisissables pour le montant provenant des versements effectués par des tiers, ainsi que dans les limites prévues par la loi fédérale sur la poursuite pour dettes et la faillite[^11] .
+<sup>1</sup> Sous réserve des possibilités offertes par la LPP[^2] et ses ordonnances d'application , les prestations des RP sont incessibles et insaisissables pour le montant provenant des versements effectués par des tiers, ainsi que dans les limites prévues par la loi fédérale sur la poursuite pour dettes et la faillite[^9] .
 
 ###### Art. 16 Restitution des prestations
 
-<sup>1</sup> Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et suivants CO[^12] .
+<sup>1</sup> Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et suivants CO[^10] .
 
 <sup>2</sup> Des intérêts sont dus lorsque des prestations ont été obtenues de manière abusive.
 
@@ -160,23 +162,23 @@ décrète
 
 ###### Art. 19 Droit supplétif
 
-<sup>1</sup> La loi fédérale sur le contrat d'assurance (LCA)[^13] et le Code fédéral des obligations (CO)[^12] sont applicables à titre de droit cantonal supplétif pour tout ce qui n'est pas prévu par la présente loi ou son règlement d'exécution[^9] , par les conditions générales, la police d'assurance ou ses avenants.
+<sup>1</sup> La loi fédérale sur le contrat d'assurance (LCA)[^11] et le Code fédéral des obligations (CO)[^10] sont applicables à titre de droit cantonal supplétif pour tout ce qui n'est pas prévu par la présente loi ou son règlement d'exécution[^8] , par les conditions générales, la police d'assurance ou ses avenants.
 
 # Chapitre V Voies de droit
 
-###### Art. 20 Réclamation[^14]
+###### Art. 20 Réclamation[^12]
 
 <sup>1</sup> Tout assuré ou ayant droit peut déposer auprès des RP une réclamation contre une décision portant sur ses droits ou ses obligations.
 
-<sup>2</sup> La loi sur la procédure administrative[^15] est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^13] est applicable.
 
-<sup>3</sup> A défaut de recours, la décision du conseil d'administration est exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^11] .
+<sup>3</sup> A défaut de recours, la décision du conseil d'administration est exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^9] .
 
-###### Art. 21 Recours[^16]
+###### Art. 21 Recours[^14]
 
 <sup>1</sup> L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal contre les décisions du conseil d'administration portant sur leurs droits ou leurs obligations.
 
-<sup>2</sup> La loi sur la procédure administrative[^15] est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^13] est applicable.
 
 # Chapitre VI Dispositions finales
 
@@ -198,15 +200,15 @@ décrète
 [^4]: Historique: Modif. 3 du 09.12.2009 (Introduction Art. 11a; entrée en vigueur au 01.01.2010)
 [^5]: Historique: Modif. 3 du 09.12.2009 (Introduction Art. 11b; entrée en vigueur au 01.01.2010)
 [^6]: Historique: Modif. 3 du 09.12.2009 (Modification Al. 1 g; entrée en vigueur au 01.01.2010)
-[^7]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
-[^8]: Historique: Modif. 4 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 5 du 22.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013)
-[^9]: Règlement du 05.01.1990 d'organisation des Retraites Populaires (BLV 831.41.2)
-[^10]: Voir l'ensemble de la section RS 831.4
-[^11]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^12]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^13]: Loi fédérale du 02.04.1908 sur le contrat d’assurance (RS 221.229.1)
-[^14]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
-[^15]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^16]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 21; entrée en vigueur au 01.01.2009)
-[^17]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^18]: Code des obligations du 30 mars 1911, RS 220
+[^7]: Historique: Modif. 4 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 5 du 22.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013)
+[^8]: Règlement du 05.01.1990 d'organisation des Retraites Populaires (BLV 831.41.2)
+[^9]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^10]: Code des obligations du 30 mars 1911, RS 220
+[^11]: Loi fédérale du 02.04.1908 sur le contrat d’assurance (RS 221.229.1)
+[^12]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
+[^13]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^14]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 21; entrée en vigueur au 01.01.2009)
+[^15]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
+[^16]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^17]: Voir l'ensemble de la section RS 831.4
+[^18]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
