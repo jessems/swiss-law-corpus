@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/100422/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Jagd (JaDV)
-vom 27.03.2003 (Stand 01.08.2017)
+vom 27.03.2003 (Stand 01.03.2020)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 36 der Jagdverordnung vom 26. Februar 2003 (JaV) 1),
@@ -76,7 +76,8 @@ BSG 922.111
 
 5
 
-Die Volkswirtschaftsdirektion kann mit der Festlegung der jährlichen Jagdkontingente weitere Auflagen machen.
+Die Wirtschafts-, Energie- und Umweltdirektion kann mit der Festlegung der
+jährlichen Jagdkontingente weitere Auflagen machen. *
 
 2 Ausgabe von Jagdbewilligungen
 Art. 2
@@ -151,7 +152,7 @@ eine Jagdberechtigung für diese Tierarten besteht.
 2
 
 Je Vollmondperiode darf der Ansitz an zwei Orten ausgeübt werden, sofern
-sie vor der erstmöglichen Ansitznacht bis 18 Uhr der örtlich zuständigen Wildhüterin oder dem örtlich zuständigen Wildhüter gemeldet worden sind.
+sie vor der erstmöglichen Ansitznacht bis 18 Uhr der örtlich zuständigen Wild hüterin oder dem örtlich zuständigen Wildhüter gemeldet worden sind.
 3
 
 Während der Vollmondperiode darf höchstens einer der Ansitzorte gewechselt
@@ -384,7 +385,7 @@ Das Jagdinspektorat kann den Jägervereinen auf schriftliches Gesuch hin
 Gesellschaftsjagden bewilligen.
 2
 
-Das Gesuch ist bis spätestens zwei Wochen vor der Gesellschaftsjagd einzu reichen unter Angabe des Datums, des Jagdgebietes, der zu bejagenden Wildarten sowie der verantwortlichen Jagdleitung. Falls die Gesellschaftsjagd ausserhalb des eigenen Vereinsgebietes durchgeführt werden soll, ist dem Gesuch
+Das Gesuch ist bis spätestens zwei Wochen vor der Gesellschaftsjagd einzureichen unter Angabe des Datums, des Jagdgebietes, der zu bejagenden Wildarten sowie der verantwortlichen Jagdleitung. Falls die Gesellschaftsjagd ausserhalb des eigenen Vereinsgebietes durchgeführt werden soll, ist dem Gesuch
 das schriftliche Einverständnis des anderen Vereins beizulegen.
 3
 
@@ -451,6 +452,20 @@ und der Kontrollstelle (Wildhüterin oder Wildhüter bzw. freiwillige Jagdaufseh
 2
 
 Die Wildtiere sind ganz ausgeweidet, ohne Lunge, Herz und Leber vorzuweisen. Jeder weitere Eingriff am Tierkörper ist untersagt.
+Art. 18a * Meldepflicht und Datenerhebung
+1
+Alle nicht gemäss Artikel 18 vorweisungspflichtigen Gämsen sind innert 24
+Stunden nach dem Erlegen zwecks Datenerhebung zu einer vom Jagdinspektorat bezeichneten Stelle zu bringen.
+2
+
+Ist dies ausnahmsweise nicht möglich, ist die Wildhüterin oder der Wildhüter
+innert der gleichen Frist über den Abschuss zu informieren. Die Tiere sind anschliessend innert 24 Stunden zu einer vom Jagdinspektorat bezeichneten
+Stelle zu bringen.
+3
+
+Die Wildtiere sind ganz ausgeweidet, ohne Lunge, Herz und Leber zu einer
+vom Jagdinspektorat bezeichneten Stelle zu bringen. Jeder weitere Eingriff am
+Tierkörper ist untersagt.
 Art. 19
 Nicht verwertbare Tiere, Ersatz von Wildmarken
 1
@@ -468,15 +483,24 @@ Art. 20
 Für Hegeabschüsse von Steinwild werden folgende Gebühren erhoben:
 a
 b
+1)
+
+Grundgebühr Spezialbewilligung:
+Abschussgebühr für Jungtiere, 1- bis 2-jährig:
+BSG 922.111
+
+CHF 100
+CHF 100
+
+922.111.1
+
+10
+
 c
 d
 e
 f
 
-Grundgebühr Spezialbewilligung:
-CHF 100
-Abschussgebühr für Jungtiere, 1- bis 2-jährig:
-CHF 100
 Abschussgebühr für Geissen, 3-jährig oder älter:
 CHF 150
 Abschussgebühr für Böcke I, 3- bis 5-jährig:
@@ -492,23 +516,15 @@ b
 c
 d
 
-1)
-
 Grundgebühr Spezialbewilligung
 Abschussgebühr für Gämsbock
 Abschussgebühr für Gämsgeiss
 Abschussgebühr für Gämsjährling
 
-BSG 922.111
-
 CHF 50
 CHF 200
 CHF 150
 CHF 100
-
-922.111.1
-
-10
 
 5 Gebiete mit Jagdverboten
 Art. 21
@@ -536,10 +552,20 @@ Wildquerung Islerenhölzli (Strasse T10 zwischen Ins und Gampelen)
 a*
 b
 
+1)
+
 LK 1:25 000, Blätter: 1145 Bieler See, 1165 Murten
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
+
+BSG 922.111
+
+11
+
+922.111.1
+
 2
+
 Wildquerungen Birchiwald A17.1 (SBB-Neubaustrecke) und A17.2 (A1 und
 Kantonsstrasse Nr.1) *
 a
@@ -559,18 +585,9 @@ Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 4
 Wildquerung Grauholz (A1 zwischen Bern und Schönbühl)
 a*
-1)
-
-LK 1:25 000, Blatt: 1167 Worb
-
-BSG 922.111
-
-11
-
-922.111.1
-
 b
 
+LK 1:25 000, Blatt: 1167 Worb
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
 5
@@ -611,30 +628,33 @@ Grenzen: Im Umkreis von 350 Metern vom Mittelpunkt der Unterführung.
 Wildquerung Ponts Fin sous Montoz (N16 zwischen Tavannes und Court)
 a
 b
+1)
 
 LK 1:25 000, Blatt: 1106 Moutier
 Grenzen: Im Umkreis von 350 Metern vom Mittelpunkt der Unterführung.
+BSG 922.111
+
+922.111.1
 5
-Wildquerung Galerie de Sorvilier (N16 zwischen Tavannes und Court)
+
 a
 b
 
+12
+
+Wildquerung Galerie de Sorvilier (N16 zwischen Tavannes und Court)
 LK 1:25 000, Blatt: 1106 Moutier
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
 
 Bern, 27. März 2003
 
-1)
-
-BSG 922.111
-
 Die Volkswirtschaftsdirektorin:
 Zölch-Balmer
 
-922.111.1
+13
 
-12
+922.111.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -697,6 +717,8 @@ Inkrafttreten
 15.06.2017
 15.06.2017
 15.06.2017
+02.12.2019
+02.12.2019
 
 01.05.2017
 01.05.2017
@@ -712,6 +734,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.03.2020
+01.03.2020
 
 Element
 Erlass
@@ -750,6 +774,8 @@ Art. A1-1 Abs. 3, a
 Art. A1-1 Abs. 4, a
 Art. A1-1 Abs. 5, a
 Art. A1-2
+Art. 1 Abs. 5
+Art. 18a
 
 Änderung
 Erstfassung
@@ -811,6 +837,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 
 16-050
 16-050
@@ -826,14 +854,17 @@ eingefügt
 17-032
 17-032
 17-032
-
-13
+20-002
+20-002
 
 922.111.1
+
+14
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 5
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3, b
@@ -859,6 +890,7 @@ Art. 16 Abs. 3a
 Art. 16 Abs. 4
 Art. 16 Abs. 4
 Art. 17 Abs. 3
+Art. 18a
 Art. 19 Abs. 2
 Titel T1
 Art. T1-1
@@ -872,6 +904,7 @@ Art. A1-2
 
 Beschluss
 27.03.2003
+02.12.2019
 17.09.2009
 17.09.2009
 29.06.2016
@@ -887,6 +920,7 @@ Beschluss
 
 Inkrafttreten
 01.06.2003
+01.03.2020
 01.12.2009
 01.12.2009
 01.05.2017
@@ -908,6 +942,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -917,6 +952,7 @@ eingefügt
 
 BAG-Fundstelle
 03-36
+20-002
 09-109
 09-109
 16-050
@@ -954,6 +990,7 @@ eingefügt
 09.04.2008
 29.06.2016
 09.04.2008
+02.12.2019
 29.06.2016
 17.09.2009
 17.09.2009
@@ -973,6 +1010,7 @@ eingefügt
 01.06.2008
 01.05.2017
 01.06.2008
+01.03.2020
 01.05.2017
 01.12.2009
 01.12.2009
@@ -992,6 +1030,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1011,6 +1050,7 @@ eingefügt
 08-44
 16-050
 08-44
+20-002
 16-050
 09-109
 09-109
