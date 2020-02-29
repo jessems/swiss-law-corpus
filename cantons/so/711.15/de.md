@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.15"
 title: "Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/80672/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/188375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16331"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 Verordnung über
 Verfahrenskoordination und
 Umweltverträglichkeitsprüfung* (VVK)
-Vom 28. September 1993 (Stand 1. Januar 2018)
+Vom 28. September 1993 (Stand 1. März 2020)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 134 Absatz 5 des Planungs- und Baugesetzes vom 3. Dezember 19781), Artikel 9, 36, 37 und 42 Absatz 1 des Bundesgesetzes über den
 Umweltschutz (USG) vom 7. Oktober 19832) sowie Artikel 5 Absatz 3, 14
 und 16 der Verordnung über die Umweltverträglichkeitsprüfung vom
-19. Oktober 19883)
+19. Oktober 19883)*
 beschliesst:
 § 1*
 1. Zweck
@@ -70,7 +70,6 @@ erteilt werden kann.
 2
 Eine Verfahrenskoordination ist überdies nicht erforderlich für separate
 Bewilligungen, deren Inhalt materiell und formell keinen Koordinationsbedarf mit einem Leitverfahren aufweist.
-
 1
 
 § 4*
@@ -147,7 +146,6 @@ Ist die Pflicht zur Umweltverträglichkeitsprüfung streitig, so hört die Proje
 Sie beauftragt die Umweltschutzfachstelle mit der Erarbeitung der Stellungnahme zum Umweltverträglichkeitsbericht.
 § 9
 d) Verfahrenskoordination
-1
 Die Projektleitung sorgt dafür, dass alle für ein bestimmtes Vorhaben
 erforderlichen Bewilligungs- und Konzessionsverfahren möglichst gleichzeitig eingeleitet und durchgeführt werden, sofern eine gesamthafte Beurteilung nötig und möglich ist.
 2
@@ -158,6 +156,8 @@ auf.*
 3
 Bei Anlagen, die einer Rodungsbewilligung bedürfen, ist das Amt für
 Wald, Jagd und Fischerei für die Anhörung des Bundesamtes zuständig.*
+1
+
 § 10
 7. Information
 1
@@ -174,12 +174,12 @@ Die beteiligten Amtsstellen können für ihre Stellungnahme unabdingbare, ergän
 1
 
 § 12* 9. Bearbeitungsfristen
-1
 Die mitwirkenden Amtsstellen bearbeiten die vollständigen Gesuche je
 innerhalb von 4 Wochen, in anspruchsvollen Fällen innert 6 Wochen.
 2
 Die Bearbeitungsfrist beträgt für die Stellungnahme zum Pflichtenheft
 der Voruntersuchung 2 Monate und für die Beurteilung von Umweltverträglichkeitsberichten maximal 3 Monate.
+1
 
 1)
 
@@ -234,11 +234,9 @@ Umweltschutzfachstelle im Sinne von Artikel 42 USG1) ist das Amt für
 Umwelt. *
 4
 …*
-
 1
 
 § 15bis* a) Teilprojektleitung
-1
 Das Amt für Umwelt bestimmt zur koordinierten Wahrnehmung seiner
 Aufgaben eine Teilprojektleitung.
 2
@@ -249,6 +247,7 @@ Kantons, benachbarter Kantone und des Bundes frühzeitig zur Stellungnahme aufge
 Die Aufforderung zur Stellungnahme sowie eine allfällige zeitliche Staffelung erfolgt in Zusammenarbeit mit der Projektleitung.
 4
 Für die Belange der Umweltverträglichkeitsprüfung ist der Teilprojektleiter oder die Teilprojektleiterin direkt Ansprechperson.
+1
 
 1)
 
@@ -279,19 +278,12 @@ Erschliessungsplanverfahrens erfolgt die Auflage durch den Regierungsrat
 nach der entsprechenden Genehmigung.
 2
 Die Auflagefrist entspricht der jeweiligen Beschwerdefrist.
-
 1
 
-§ 16* 13. Vollzug Bio-Sicherheit
-1
-Kantonale Fachstelle und kantonale Vollzugsbehörde im Sinne der Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)4) und der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)5) ist das
-Amt für Umwelt.
-2
-Das Amt für Umwelt kann als beratendes Organ eine Arbeitsgruppe "Biosicherheit Einschliessung" und eine Arbeitsgruppe "Biosicherheit Freisetzung" einsetzen, welche sich aus verwaltungsinternen Mitgliedern zusammensetzen, welche von Amtes wegen tätig sind. Die Zusammensetzung der Arbeitsgruppen richtet sich nach den konkreten Aufgaben.
-3
-Es können Fachstellen aus anderen Departementen in die Arbeitsgruppen
-Einsitz nehmen. Bei Bedarf können Fachstellen aus anderen Kantonen oder
-private Experten zur Beratung beigezogen werden.
+§ 16*
+
+…
+
 § 16bis* …
 § 17
 14. Genehmigungsvorbehalt
@@ -304,24 +296,17 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 1
 
+Vom Eidg. Departement des Innern genehmigt am 27. Dezember 1993.
+
 1)
 2)
 3)
-4)
-5)
 
 SR 814.011.
 SR 814.011.
 SR 814.011.
-SR 814.911.
-SR 814.912.
 
 5
-
-711.15
-Vom Eidg. Departement des Innern genehmigt am 27. Dezember 1993.
-
-6
 
 711.15
 * Änderungstabelle - Nach Beschluss
@@ -351,6 +336,10 @@ Beschluss
 26.09.2017
 26.09.2017
 26.09.2017
+26.09.2017
+09.12.2019
+
+6
 
 Inkrafttreten
 01.07.2002
@@ -378,6 +367,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
+01.03.2020
 
 Element
 §1
@@ -390,6 +381,7 @@ Element
 § 16
 § 16bis
 Erlasstitel
+Ingress
 § 1 Abs. 1bis
 § 1 Abs. 2
 § 4 Abs. 1
@@ -405,6 +397,7 @@ Erlasstitel
 § 15ter
 § 15quater
 § 17 Abs. 1
+§ 16
 
 Änderung
 totalrevidiert
@@ -417,6 +410,7 @@ geändert
 totalrevidiert
 aufgehoben
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -432,6 +426,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 2017, 45
@@ -450,13 +445,14 @@ GS 2017, 45
 GS 2017, 45
 GS 2017, 45
 GS 2017, 45
-
-7
+GS 2017, 45
+GS 2019, 47
 
 711.15
 * Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
+Ingress
 §1
 § 1 Abs. 1bis
 § 1 Abs. 2
@@ -479,15 +475,12 @@ Erlasstitel
 § 15ter
 § 15quater
 § 16
+§ 16
 § 16bis
 § 17 Abs. 1
 
-8
-
 Beschluss
 26.09.2017
-03.04.2002
-26.09.2017
 26.09.2017
 03.04.2002
 26.09.2017
@@ -496,6 +489,9 @@ Beschluss
 26.09.2017
 26.09.2017
 03.04.2002
+26.09.2017
+26.09.2017
+03.04.2002
 03.04.2002
 03.04.2002
 26.09.2017
@@ -508,13 +504,12 @@ Beschluss
 26.09.2017
 26.09.2017
 03.04.2002
+09.12.2019
 03.04.2002
 26.09.2017
 
 Inkrafttreten
 01.01.2018
-01.07.2002
-01.01.2018
 01.01.2018
 01.07.2002
 01.01.2018
@@ -523,6 +518,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.07.2002
+01.01.2018
+01.01.2018
+01.07.2002
 01.07.2002
 01.07.2002
 01.01.2018
@@ -535,11 +533,13 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.07.2002
+01.03.2020
 01.07.2002
 01.01.2018
 
 Änderung
 geändert
+geändert
 totalrevidiert
 eingefügt
 geändert
@@ -562,6 +562,7 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+aufgehoben
 aufgehoben
 geändert
 
@@ -582,6 +583,10 @@ GS 2017, 45
 GS 2017, 45
 GS 2017, 45
 GS 2017, 45
+GS 2019, 47
+GS 2017, 45
+
+7
 
 711.15
 Erläuterungen zu den Anhängen I-V1)
