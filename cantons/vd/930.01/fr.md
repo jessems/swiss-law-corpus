@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/184003/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/219213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 28.02.2020
+Entrée en vigueur dès le 01.03.2020 jusqu'au 30.06.2022 (Actuelle)
+Document généré le : 17.06.2022
 
 LOI
 sur l'exercice des activités économiques
@@ -32,26 +32,24 @@ conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des
 venant de l'étranger ou s'y rendant [H]
 vu l'ordonnance fédérale sur l'indication des prix [I]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
+
+1
+
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-
-[B] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[C] Code civil suisse du 10.12.1907 (RS 210)
-
+[B] Code des obligations du 30 mars 1911, RS 220
+[C] Code civil suisse du 10 décembre 1907, RS 210
 [D] Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
-
 [E] Loi fédérale du 20.12.1985 concernant la surveillance des prix (RS 942.20)
 [F] Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
-
 [G] Ordonnance du 07.12.1998 sur l'observation des prix dans le domaine de l'agriculture (RS
 
 942.31)
 [H] Ordonnance du 10.11.1999 sur l'activité à titre professionnel de mandataire visant à la
+
 conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant
 de l'étranger ou s'y rendant (RS 221.218.2)
 [I] Ordonnance du 11.12.1978 sur l’indication des prix (RS 942.211)
-1
 
 Titre I
 Art. 1
@@ -91,20 +89,24 @@ Champ d'application 5, 6
 à l'indication des prix, à la surveillance des prix et au crédit.
 2…
 
+6
+5
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+2
+
 Art. 4
 
 Activités soumises à autorisation 5, 7
 
 1 La loi soumet également à autorisation les activités suivantes :
 
-6
-5
-7
-
 a.
 
 activités à risques au sens de la législation fédérale sur les guides de montagne et les organisateurs
-d'autres activités à risque ;
+d'autres activités à risque[J] ;
 
 b.
 
@@ -127,12 +129,6 @@ vente aux enchères publiques volontaire d'objets mobiliers ;
 f.
 
 ...
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-2
 
 g.
 
@@ -164,8 +160,10 @@ m.
 
 transport de personnes à titre professionnel au sens du droit fédéral.
 [D] Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
-
 [F] Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
+[J] Loi fédérale du 17.12.2010 sur les guides de montagne et les organisateurs d'autres activités à
+
+risques (RS 935.91)
 
 Art. 5
 
@@ -176,6 +174,14 @@ Activités économiques présentant un danger pour la sécurité et l'ordre publ
 non mentionnées à l'article 4 de la présente loi, si elles présentent un danger pour la sécurité et l'ordre
 publics.
 
+5
+7
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+3
+
 Art. 6
 
 Reconnaissance et réciprocité
@@ -183,9 +189,9 @@ Reconnaissance et réciprocité
 1 Le titulaire d'une autorisation délivrée par un autre canton ou un Etat étranger est autorisé à exercer
 
 son activité dans le Canton de Vaud si les cantons ou Etats en cause usent de réciprocité.
-2 La loi fédérale sur le marché intérieur [J] est réservée.
+2 La loi fédérale sur le marché intérieur [K] est réservée.
 
-[J] Loi fédérale du 06.10.1995 sur le marché intérieur (RS 943.02)
+[K] Loi fédérale du 06.10.1995 sur le marché intérieur (RS 943.02)
 
 Titre II
 Art. 7
@@ -199,36 +205,30 @@ a.
 
 entreprise : une entité (personne morale, société de personnes et personne physique exerçant une
 activité indépendante) ayant reçu ou devant recevoir un numéro IDE au sens de l'article 3, alinéa 1,
-lettre c de la loi fédérale du 18 juin 2010 sur le numéro fédéral des entreprises (LIDE)[K] ;
+lettre c de la loi fédérale du 18 juin 2010 sur le numéro fédéral des entreprises (LIDE)[L] ;
 
 b.
 
 établissement : un établissement stable ou une base fixe d'affaires au sens des articles 4,
-alinéa 3 et 86, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[L] ;
+alinéa 3 et 86, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[M] ;
 
 c.
 
 registre cantonal des entreprises : le registre central répertoriant les entreprises et établissements.
 
 2…
-
-6
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-3
-
 3…
 
-[K] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
-
-[L] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[L] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
+[M] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 7a
 
 Registre cantonal des entreprises 6
 
 1 Sont enregistrées dans le registre cantonal des entreprises :
+
+6
 
 a.
 
@@ -251,21 +251,24 @@ e.
 
 les établissements des entreprises visées aux lettres a à d ci-dessus.
 
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+4
+
 Art. 7b
 
 Service compétent 6
 
 1 Le Conseil d'Etat désigne le service qui tient le registre cantonal des entreprises et qui gère les
 
-relations avec la Confédération au sens des articles 9 et 18 LIDE[K] .
+relations avec la Confédération au sens des articles 9 et 18 LIDE[L] .
 
 2 Le service mentionné à l'alinéa 1 est le responsable du traitement au sens de la loi
 
-du 11 septembre 2007 sur la protection des données personnelles (LPrD)[M] .
+du 11 septembre 2007 sur la protection des données personnelles (LPrD)[N] .
 
-[K] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
-
-[M] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[L] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
+[N] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 
 Art. 7c
 
@@ -280,14 +283,11 @@ Données enregistrées 6
 1 Pour chaque entreprise ou établissement, le registre cantonal des entreprises contient les données
 
 suivantes :
-
-6
-
 a.
 
 si l'entreprise est inscrite au registre du commerce, les inscriptions publiques figurant au registre
 principal, selon l'article 10 de l'ordonnance fédérale du 17 octobre 2007 sur le registre du commerce
-(ORC)[N] ;
+(ORC)[O] ;
 
 b.
 
@@ -297,20 +297,16 @@ la faillite, le concordat, les poursuites pour dettes et les appels aux créanci
 c.
 
 si l'entreprise est inscrite au registre fédéral d'identification des entreprises (ci-après : registre IDE),
-les caractères clés au sens de l'article 6, alinéa 2, lettre a LIDE[K] et les caractères additionnels au
+les caractères clés au sens de l'article 6, alinéa 2, lettre a LIDE[L] et les caractères additionnels au
 sens de l'article 6, alinéa 2, lettre b LIDE et de l'article 9, alinéa 1 de l'ordonnance fédérale
-du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)[O] ;
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-4
+du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)[P] ;
 
 d.
 
 si l'entreprise ou l'établissement est inscrit au registre fédéral des entreprises et établissements de
 l'Office fédéral de la statistique (ci-après : REE et OFS), les données communiquées en vertu des
 articles 9, alinéa 4 et 10, alinéa 2 de l'ordonnance fédérale du 30 juin 1993 sur le Registre des
-entreprises et des établissements (OREE) [P] ;
+entreprises et des établissements (OREE) [Q] ;
 
 e.
 
@@ -337,20 +333,25 @@ j.
 l'identité des personnes exploitant une raison individuelle et des associés de sociétés de personnes.
 
 2…
-3 La législation sur la protection des données est réservée.
+3 La législation sur la protection des données[N] est réservée.
 
-[K] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
-[N] Actuellement Ordonnance du 17.10.2007 sur le registre du commerce (RS 221.411)
+6
 
-[O] Ordonnance du 26.01.2011 sur le numéro d'identification des entreprises (RS 431.031)
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 
-[P] Ordonnance du 30.06.1993 sur le Registre des entreprises et des établissements (RS 431.903)
+5
+
+[L] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
+[N] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[O] Ordonnance du 17.10.2007 sur le registre du commerce (RS 221.411)
+[P] Ordonnance du 26.01.2011 sur le numéro d'identification des entreprises (RS 431.031)
+[Q] Ordonnance du 30.06.1993 sur le Registre des entreprises et des établissements (RS 431.903)
 
 Art. 9
 
 Source des données 6
 
-1 Le service en charge du registre cantonal des entreprises[Q] acquiert les données de ce dernier des
+1 Le service en charge du registre cantonal des entreprises[R] acquiert les données de ce dernier des
 
 sources suivantes :
 a.
@@ -379,7 +380,7 @@ les entreprises.
 
 2…
 
-[Q] Actuellement Administration cantonale des impôts
+[R] Voir l'organigramme de l'Etat de Vaud
 
 Art. 9a
 
@@ -389,45 +390,46 @@ Obligation des entreprises 6
 
 tenu de s'inscrire au registre cantonal des entreprises et d'annoncer tout changement de situation.
 
-6
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-5
-
 2 Cette obligation est déjà réalisée lorsque l'entreprise et ses établissements sont inscrits au registre
 
 du commerce ou ont dû, en vertu d'une obligation légale, s'inscrire dans un registre professionnel ou
 encore ont demandé une autorisation pour leurs activités. Il s'agit notamment :
+
+6
+
 a.
 
 de l'inscription au registre des avocats (chapitre IV de la loi du 9 juin 2015 sur la profession
-d'avocat[R] ) ;
+d'avocat[S] ) ;
 
 b.
 
 de l'inscription au tableau des agents d'affaires brevetés (chapitre II de la loi du 20 mai 1957 sur la
-profession d'agent d'affaires breveté[S] ) ;
+profession d'agent d'affaires breveté[T] ) ;
 
 c.
 
 de la délivrance de la patente pour l'exercice du notariat dans le canton (titre II de la loi sur le notariat
-du 29 juin 2004[T] ) ;
+du 29 juin 2004[U] ) ;
 
 d.
 
 de l'autorisation de pratiquer une profession de la santé à titre indépendant (chapitre VII de la loi
-du 29 mai 1985 sur la santé publique[U] ) ;
+du 29 mai 1985 sur la santé publique[V] ) ;
 
 e.
 
 de l'autorisation d'exploiter pour les établissements sanitaires (chapitre VIII de la loi
 du 29 mai 1985 sur la santé publique) ;
 
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+6
+
 f.
 
 de l'inscription au registre des licences et autorisations pour les auberges et les débits de boissons
-(titre II de la loi du 26 mars 2002 sur les auberges et les débits de boissons[V] ) ;
+(titre II de la loi du 26 mars 2002 sur les auberges et les débits de boissons[W] ) ;
 
 g.
 
@@ -437,84 +439,82 @@ loi) ;
 h.
 
 de l'inscription au système d'information agricole (titre IX chapitre III de la loi
-du 7 septembre 2010 sur l'agriculture vaudoise[W] ) ;
+du 7 septembre 2010 sur l'agriculture vaudoise[X] ) ;
 
 i.
 
 de l'autorisation pour les pépiniéristes-viticulteurs (chapitre III de la loi du 21 novembre 1973 sur la
-viticulture[X] ) ;
+viticulture[Y] ) ;
 
 j.
 
 des autorisations dans le cadre de la protection des animaux (règlement du 2 juin 1982 sur la
-protection des animaux[Y] ) ;
+protection des animaux[Z] ) ;
 
 k.
 
 de l'inscription au registre des entreprises actives dans le domaine des denrées alimentaires (loi
 du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrée
-alimentaires et objets usuels[Z] ) ;
+alimentaires et objets usuels[AA] ) ;
 
 l.
 
 de l'inscription au registre des contrôleurs des postes de distribution d'essence (règlement
-du 2 juin 1999 sur le contrôle obligatoire des postes de distribution d'essence[AA] ) ;
+du 2 juin 1999 sur le contrôle obligatoire des postes de distribution d'essence[AB] ) ;
 
 m.
 
 de l'inscription au registre des entreprises de ramonage et contrôleurs officiels (règlement
-du 13 août 2001 sur le contrôle obligatoire des installations de chauffage à combustion[AB] ) ;
+du 13 août 2001 sur le contrôle obligatoire des installations de chauffage à combustion[AC] ) ;
 
 n.
 
 de l'autorisation d'exploiter des installations d'élimination des déchets (titre II chapitre II de la loi
-du 5 septembre 2006 sur la gestion des déchets[AC] ) ;
+du 5 septembre 2006 sur la gestion des déchets[AD] ) ;
 
 o.
 
-du permis d'exploiter une carrière (chapitre III, section II de la loi du 24 mai 1988 sur les carrières[AD]
+du permis d'exploiter une carrière (chapitre III, section II de la loi du 24 mai 1988 sur les carrières[AE]
 );
 
 p.
 
 de l'autorisation d'enseigner la conduite (section II de l'ordonnance fédérale
 du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur
-profession[AE] ) ;
+profession[AF] ) ;
 
 q.
 
 de l'autorisation de former (titre II, chapitre II, section I de la loi du 9 juin 2009 sur la formation
-professionnelle[AF] )
-
-6
+professionnelle[AG] )
 
 3 Le Conseil d'Etat fixe les modalités d'inscription.
 
-[R] Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
+7
 
-[S] Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
-[T] Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[S] Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
+[T] Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[U] Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[V] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[W] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[X] Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
+[Y] Loi du 21.11.1973 sur la viticulture (BLV 916.125)
+[Z] Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
+[AA] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
 
-[U] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-[V] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-[W] Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
-[X] Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-
-[Y] Loi du 01.09.2015 d'application de la législation fédérale sur la protection des animaux
-
-(BLV 922.05)
-[Z] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
 alimentaires et les objets usuels (BLV 817.01)
-[AA] Règlement du 02.06.1999 sur le contrôle obligatoire des postes de distribution d'essence
+[AB] Règlement du 02.06.1999 sur le contrôle obligatoire des postes de distribution d'essence
+
 (BLV 814.01.1.1)
-[AB] Règlement du 13.08.2001 sur le contrôle obligatoire des installations de chauffage à
+[AC] Règlement du 13.08.2001 sur le contrôle obligatoire des installations de chauffage à
+
 combustion (BLV 814.05.1)
-[AC] Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
-[AD] Loi du 24.05.1988 sur les carrières (BLV 931.15)
-[AE] Ordonnance du 28.09.2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur
+[AD] Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
+[AE] Loi du 24.05.1988 sur les carrières (BLV 931.15)
+[AF] Ordonnance du 28.09.2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur
+
 profession (BLV 741.522)
-[AF] Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
+[AG] Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
 
 Art. 9b
 
@@ -549,8 +549,8 @@ Communication des données aux autorités 6
 
 1 Dès que les annonces reçues ont été validées et complétées, le service en charge du registre cantonal
 
-des entreprises[AG] les communique aux autorités cantonales et communales ainsi qu'aux institutions
-de droit public, dans l'exercice de leurs tâches légales, compte tenu des restrictions prévues par le droit
+des entreprises[R] les communique aux autorités cantonales et communales ainsi qu'aux institutions de
+droit public, dans l'exercice de leurs tâches légales, compte tenu des restrictions prévues par le droit
 fédéral.
 2 Il communique ses données à intervalle régulier au REE.
 
@@ -558,15 +558,14 @@ fédéral.
 
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 
-7
+8
 
-3 La communication des données prévues à l'article 9, alinéa 1 LIDE[K] a lieu par l'intermédiaire du
+3 La communication des données prévues à l'article 9, alinéa 1 LIDE[L] a lieu par l'intermédiaire du
 
 registre cantonal des entreprises.
 
-[K] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
-
-[AG] Service de la statistique
+[L] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
+[R] Voir l'organigramme de l'Etat de Vaud
 
 Art. 10
 
@@ -630,23 +629,20 @@ Préavis
 
 1 L'autorité compétente demande le préavis des autorités habilitées à prendre une décision en vertu
 
-d'une loi spéciale, notamment sur la police des étrangers [AH] , sur la protection de l'environnement [AI] ou
-sur les auberges et les débits de boissons [V] .
-
+d'une loi spéciale, notamment sur la police des étrangers[AH] , sur la protection de l'environnement[AI] ou
+sur les auberges et les débits de boissons [W] .
 6
 7
 
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
 
-8
+9
 
-[V] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[W] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[AH] Loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale sur les
 
-[AH] Actuellement loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale
-
-sur les étrangers (RSV 142.11)
-
+étrangers (BLV 142.11)
 [AI] Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de
 
 l'environnement (BLV 814.01.1)
@@ -707,7 +703,7 @@ réservées.
 économique soumise à autorisation et accessible au public se déroule sur son terrain. La commune
 peut demander à en avoir connaissance.
 
-9
+10
 
 Art. 18a
 
@@ -779,13 +775,14 @@ Force exécutoire des décisions relatives aux émoluments 5
 1 Les décisions relatives aux émoluments qui n'ont pas fait l'objet d'un recours, ou qui ont force
 
 exécutoire valent titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite
-pour dettes et la faillite.
+pour dettes et la faillite[AK].
+[AK] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 5
 
 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
-10
+11
 
 Chapitre II
 
@@ -802,7 +799,7 @@ Compétence 5
 
 1 Le département est compétent pour l'octroi des autorisations accordées en application de la
 
-législation fédérale sur les guides de montagne et les organisateurs d'autres activités à risque, soit
+législation fédérale sur les guides de montagne et les organisateurs d'autres activités à risque[J], soit
 notamment :
 a.
 
@@ -843,6 +840,9 @@ le titulaire de l'autorisation ne dispose plus d'assurance responsabilité civil
 c.
 
 l'obligation d'informer n'est pas respectée.
+[J] Loi fédérale du 17.12.2010 sur les guides de montagne et les organisateurs d'autres activités à
+
+risques (RS 935.91)
 
 Art. 21a
 
@@ -864,7 +864,7 @@ des activités à risque, notamment pour des raisons de protection de la nature 
 
 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
-11
+12
 
 Art. 22
 
@@ -896,9 +896,11 @@ Colonnes de secours 5
 
 1 Les professeurs de sports de neige et les guides de montagne sont tenus de se conformer aux
 
-prescriptions du règlement sur les colonnes de secours, en particulier en se mettant à disposition de
+prescriptions du règlement sur les colonnes de secours[AL], en particulier en se mettant à disposition de
 l'organisateur.
 2 Les modalités de fonctionnement sont fixées par le règlement sur les colonnes de secours.
+
+[AL] Règlement du 11.06.1971 pour les colonnes de secours (BLV 935.21.2)
 
 Section II
 Art. 29
@@ -906,7 +908,7 @@ Art. 29
 Enseignement des sports de neige aux mineurs 5
 Condition d'octroi 5
 
-1 Le règlement d'exécution détermine notamment :
+1 Le règlement d'exécution[AJ] détermine notamment :
 
 a.
 
@@ -925,6 +927,16 @@ la reconnaissance de la formation.
 3…
 4…
 
+[AJ] Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités
+
+économiques (BLV 930.01.1)
+
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+13
+
 Art. 30
 
 Formation 5
@@ -934,12 +946,6 @@ Formation 5
 personnes qui proposent des prestations au sens de l'article 4, alinéa 1, lettre b de la loi, y compris les
 cours de perfectionnement et les examens y relatifs, dans leurs domaines respectifs.
 2 Les modalités de la collaboration sont fixées par voie de règlement.
-
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-12
 
 Art. 31
 
@@ -979,13 +985,13 @@ Principe 4
 
 l'obtention préalable d'une autorisation délivrée par le département.
 
-2 Elle est au surplus soumise aux dispositions du code de droit privé judiciaire vaudois, aux
+2 Elle est au surplus soumise aux dispositions du code de droit privé judiciaire vaudois[AM], aux
 
 articles 229 à 236 du Code des obligations [B] ainsi qu'à la loi fédérale sur le transfert international des
-biens culturels [AK] .
-[B] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-[AK] Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
+biens culturels [AN] .
+[B] Code des obligations du 30 mars 1911, RS 220
+[AM] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[AN] Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
 
 Art. 39
 
@@ -995,6 +1001,14 @@ Exception
 
 héritiers, dans ses propres locaux ou dans ceux du défunt, de biens personnels ou d'objets usagés qui
 composent son mobilier.
+
+5
+4
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+
+14
 
 Art. 40
 
@@ -1013,15 +1027,6 @@ Conditions de vente
 
 manière précise dans la publicité. Elles sont en outre affichées visiblement dans le local des ventes et
 lues au début de la vente.
-
-5
-4
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-13
-
 2 Les conditions de vente sont transmises au département.
 
 Art. 42
@@ -1069,6 +1074,12 @@ Compétence
 courtage en crédit en vertu des articles 39 et 40 de la loi fédérale sur le crédit à la consommation (ciaprès : LCC) [F] .
 [F] Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
 
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+15
+
 Art. 54
 
 Publicité
@@ -1083,39 +1094,32 @@ Formation
 
 1 Le département organise la formation prévue à l'article 6 de l'ordonnance relative à la loi sur le crédit à
 
-la consommation (ci-après : OLCC) [AL] , en collaboration avec les écoles professionnelles qui
+la consommation (ci-après : OLCC) [AO] , en collaboration avec les écoles professionnelles qui
 soumettent les candidats à un examen professionnel, un examen professionnel supérieur ou à une
 formation équivalente dans le domaine des services financiers.
 2 Le département tient une liste complète de ces écoles.
 
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-14
-
-[AL] Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la
+[AO] Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la
 
 consommation (RS 221.214.11)
 
 Art. 56
 
-Exemption de production d'assurance responsabilité civile [AM]
+Exemption de production d'assurance responsabilité civile [AP]
 
 1 Lorsque les conditions particulières le justifient, le département peut renoncer à exiger la production
 
 d'un justificatif d'assurance responsabilité civile professionnelle en application de l'article 7,
-alinéa 2 OLCC [AL] .
+alinéa 2 OLCC [AO] .
 
 2 Est considéré comme tel, le cas où les fonds propres ne laissent aucun doute quant à la capacité du
 
 donneur de crédit à faire face à d'éventuelles demandes de dommages et intérêts.
 
-[AL] Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la
+[AO] Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la
 
 consommation (RS 221.214.11)
-
-[AM] Abrogé implicitement par la modification du 25.11.2005 (RO 2006 95) de l'ordonnance fédérale
+[AP] Abrogé implicitement par la modification du 25.11.2005 (RO 2006 95) de l'ordonnance fédérale
 
 du 06.11.2002 sur le crédit à la consommation, en vigueur au 01.03.2006 (RS 221.214.11)
 
@@ -1150,6 +1154,8 @@ b.
 
 produire un extrait de l'Office des poursuites qui établit que le demandeur est solvable;
 
+16
+
 c.
 
 s'il n'est pas suisse, fournir une autorisation d'établissement ou à ce défaut, une autorisation lui
@@ -1159,16 +1165,13 @@ permettant d'exercer l'activité motivant sa demande.
 
 des pièces mentionnées à l'alinéa 2, un extrait du registre du commerce ainsi qu'une déclaration par
 laquelle la société lui confère le pouvoir de diriger ou de gérer l'activité en cause.
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 59
 
 Sûretés
 
 1 Le requérant doit, au moyen de sûretés, garantir les dommages et intérêts revendiqués par les clients.
-
-15
-
 2 Le département fixe le montant des sûretés dans une fourchette comprise entre Fr. 10'000.- et Fr.
 
 100'000.-.
@@ -1210,9 +1213,9 @@ comme de le détériorer, le modifier ou de l'utiliser pour son usage personnel,
 l'usage à un tiers.
 3 La réalisation de la garantie ainsi régulièrement constituée est nécessairement assujettie à la loi
 
-d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite [AN] , la
+d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite [AQ] , la
 vente privée n'intervenant pas valablement.
-[AN] Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
+[AQ] Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
 
 poursuite pour dettes et la faillite (BLV 280.05)
 
@@ -1225,6 +1228,8 @@ Obligations de contrôle
 avec faculté ou droit de rachat du vendeur est tenu de s'assurer du droit de disposition de ses
 fournisseurs. Il sera particulièrement circonspect en présence de marchandises, de valeurs et d'objets
 usuellement vendus sous réserve de propriété.
+17
+
 2 Il doit différer l'achat de tout objet dont il y a lieu de suspecter l'origine délictueuse.
 3 A défaut de respecter ses obligations, il ne peut se prévaloir de sa bonne foi.
 
@@ -1232,18 +1237,14 @@ Art. 62
 
 Comptabilité
 
-1 Sous réserve des dispositions du Code des obligations [AO] , celui qui entend exercer sur le territoire
+1 Sous réserve des dispositions du Code des obligations[B] , celui qui entend exercer sur le territoire
 
 cantonal le prêt sur gage ou l'achat à titre professionnel avec faculté ou droit de rachat du vendeur doit
 pouvoir, en tout temps, justifier la provenance de ses marchandises, par des pièces comptables, et
 l'identité complète de ses fournisseurs.
 2 Le département se réserve le droit de contrôler ces pièces, en tout temps.
 
-16
-
-[AO] Voir loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
-
-alimentaires et les objets usuels (BLV 817.01)
+[B] Code des obligations du 30 mars 1911, RS 220
 
 Section VIII
 Art. 62a
@@ -1297,14 +1298,17 @@ qui ne respectent pas les exigences du droit fédéral applicables au transport 
 professionnel ;
 ou
 
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+18
+
 c.
 
 qui utilisent des véhicules ne répondant pas aux exigences du droit fédéral, de la présente loi ou de
-ses dispositions d'application.
+ses dispositions d'application[AJ].
+[AJ] Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités
 
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-17
+économiques (BLV 930.01.1)
 
 Art. 62e
 
@@ -1316,8 +1320,8 @@ information attestant de son assujettissement à l'assurance vieillesse et survi
 respect aux dispositions du droit du travail, de la conclusion d'une assurance responsabilité civile pour
 le transport de personnes à titre professionnel ainsi que de l'absence de condamnations à raison
 d'infractions pénales graves et intentionnelles protégeant l'intégrité physique ou sexuelle, d'infractions
-à la LFStup, d'infraction à la législation sur la circulation routière. L'autorité compétente vérifie que
-l'immatriculation du véhicule corresponde à son lieu de stationnement (art. 11 LCR).
+à la LFStup[AR], d'infraction à la législation sur la circulation routière[AS]. L'autorité compétente vérifie
+que l'immatriculation du véhicule corresponde à son lieu de stationnement (art. 11 LCR).
 2 Pour obtenir l'autorisation, le requérant doit fournir à l'autorité compétente les modèles de contrats. Il
 
 tient ensuite à disposition de l'autorité compétente les contrats en vigueur. Ceux-ci sont soumis à la
@@ -1325,7 +1329,7 @@ forme écrite, au droit suisse et prévoient un for en Suisse. Le requérant dev
 portant sur le cadre légal cantonal dont le département fixe les modalités.
 3 Le requérant fournit à l'autorité compétente la preuve que les taxis et les VTC respectent les
 
-limitations d'émissions de CO2 établies dans le règlement d'exécution, au plus tard trois ans après
+limitations d'émissions de CO2 établies dans le règlement d'exécution[AT], au plus tard trois ans après
 l'entrée en vigueur de la présente loi. Il tient ensuite à disposition de l'autorité compétente les
 documents attestant du respect de ces limitations.
 4 Durant toute la durée de la validité de l'autorisation, le département est habilité à vérifier si les
@@ -1344,19 +1348,33 @@ de délivrer ou renouveler les autorisations.
 7 Les véhicules de transport avec chauffeur (VTC) arborent un identifiant.
 8 Le règlement d'exécution fixe les modalités.
 
+[AR] Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[AS] Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
+[AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
+
+(BLV 930.01.1)
+
+7
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+19
+
 Art. 62f
 
 Durée de validité des autorisations 7
 
-1 Le règlement d'exécution fixe la durée de validité des autorisations.
+1 Le règlement d'exécution[AJ] fixe la durée de validité des autorisations.
+
+[AJ] Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités
+
+économiques (BLV 930.01.1)
 
 Art. 62g
 
 Registre des autorisations 7
 
 1 Le département tient un registre informatique concernant :
-
-7
 
 a.
 
@@ -1370,10 +1388,6 @@ c.
 
 les diffuseurs de courses.
 
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-18
-
 2 Les communes enregistrent les autorisations qu'elles délivrent en application de l'article 18, alinéa 1
 
 et sont responsables de la mise à jour des données correspondantes.
@@ -1384,7 +1398,11 @@ professionnel bénéficie d'un accès au registre. Elle est responsable des donn
 application de l'alinéa 2.
 4 Sur requête motivée, le département peut accorder un accès au registre à d'autres autorités.
 5 Le registre n'est pas public.
-6 Le règlement d'exécution fixe les modalités.
+6 Le règlement d'exécution[AT] fixe les modalités.
+
+[AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
+
+(BLV 930.01.1)
 
 Art. 62h
 
@@ -1408,6 +1426,12 @@ fins desdits contrôles.
 5 Les données sont traitées avec la confidentialité requise par les dispositions applicables en matière
 
 de protection des données.
+
+7
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+20
 
 Chapitre III
 
@@ -1435,22 +1459,13 @@ Art. 64
 
 Installations
 
-1 Les installations qui ne sont pas soumises à la LCI [AP] doivent faire l'objet d'un contrôle régulier
+1 Les installations qui ne sont pas soumises à la LCI[D] doivent faire l'objet d'un contrôle régulier attesté
 
-attesté par l'entreprise qui les a produites ou qui les met à disposition du public.
-7
-5
-
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-19
+par l'entreprise qui les a produites ou qui les met à disposition du public.
 
 2 Une attestation d'assurance responsabilité civile doit être produite lors de leur utilisation.
 
-[AP] L'appellation "département chargé de la police du commerce" est abr. et remplacée par
-
-"département" (R 1967, p. 37)
+[D] Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
 
 Art. 65
 
@@ -1485,6 +1500,12 @@ d'une autorisation pour la vente en détail de tabac.
 2 Cette autorisation est accordée à la personne physique responsable du commerce ou de
 
 l'établissement dans lequel se pratique la vente en détail de tabac.
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+21
+
 3 L'autorisation est personnelle et incessible.
 
 Art. 66b
@@ -1513,12 +1534,6 @@ Compétence 5
 auprès de la municipalité du lieu de situation du point de vente.
 
 2 La municipalité transmet la demande à la préfecture, accompagnée de son préavis.
-
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-20
 
 Art. 66d
 
@@ -1560,6 +1575,8 @@ Points de vente 5
 1 Une autorisation devra être demandée pour chaque point de vente en détail de tabac.
 2 En particulier, une autorisation devra être sollicitée :
 
+5
+
 a.
 
 pour chaque local dans lequel ou à partir duquel s'effectue la vente en détail de tabac ;
@@ -1567,6 +1584,10 @@ pour chaque local dans lequel ou à partir duquel s'effectue la vente en détail
 b.
 
 pour chaque appareil automatique utilisé pour la vente en détail de tabac ;
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+22
 
 c.
 
@@ -1592,8 +1613,6 @@ Interdiction de remise et de vente de tabac 5
 
 1 Sont interdites :
 
-5
-
 a.
 
 la remise ou la vente de tabac à une personne mineure ;
@@ -1602,10 +1621,6 @@ b.
 
 la remise ou la vente de tabac à une personne majeure, s'il y a lieu de penser que celle-ci s'en procure
 pour une personne mineure.
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-21
 
 2 Le personnel de vente contrôle l'âge des clients et clientes. Il peut à cette fin exiger la présentation
 
@@ -1660,6 +1675,12 @@ Surveillance et droit d'inspection 5
 
 tout temps, le droit d'inspecter les commerces soumis à autorisation de vente en détail de tabac et les
 locaux attenants.
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+23
+
 3 Toute intervention faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais à la
 
 préfecture, par l'envoi d'une copie dudit rapport.
@@ -1681,12 +1702,6 @@ Emolument de surveillance 5
 
 effectifs relatifs au travail des administrations communales et cantonale occasionné par la
 surveillance ordinaire des points de vente en détail de tabac.
-
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-22
 
 Art. 66n
 
@@ -1710,11 +1725,11 @@ Art. 67
 1 Le commerce d'occasions est soumis à l'obtention préalable d'une autorisation délivrée par la
 
 commune du lieu de situation du commerce.
-2 La LCI [AQ] est réservée.
+2 La LCI [AT] est réservée.
 
-[AQ] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du
+[AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
 
-commerce (BLV 930.01.1)
+(BLV 930.01.1)
 
 Art. 68
 
@@ -1731,18 +1746,23 @@ b.
 
 déjà soumise à une autorisation qui en garantit la conformité.
 
-2 La loi fédérale sur le transfert international de biens culturels [AK] est réservée.
+2 La loi fédérale sur le transfert international de biens culturels [AN] est réservée.
 
-[AK] Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
+5
+7
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+24
+
+[AN] Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
 
 Art. 69
 
 Conditions pour l'octroi de l'autorisation
 
 1 Pour obtenir l'autorisation, le requérant doit remplir les conditions suivantes :
-
-5
-7
 
 a.
 
@@ -1761,11 +1781,6 @@ d.
 
 s'il n'est pas suisse, fournir une autorisation d'établissement, à ce défaut, une autorisation du service
 de l'emploi lui permettant d'exercer l'activité motivant sa demande.
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-23
 
 2 S'il s'agit d'une société, le requérant, qu'il soit gérant, directeur ou administrateur doit produire, en sus
 
@@ -1789,18 +1804,17 @@ Principe
 
 services, mis à disposition du public contre finance, dans un lieu accessible au public est soumise à
 l'obtention préalable d'une autorisation délivrée par la commune du lieu de situation.
-2 La loi sur les auberges et les débits de boissons [V] , la loi fédérale sur les denrées alimentaires et les
+2 La loi sur les auberges et les débits de boissons [W] , la loi fédérale sur les denrées alimentaires et les
 
-objets usuels [AR] et la loi fédérale sur les jeux de hasard et les maisons de jeu [AS] sont réservées.
+objets usuels [AU] et la loi fédérale sur les jeux de hasard et les maisons de jeu [AV] sont réservées.
 3 Le règlement [AJ] fixe les modalités d'application.
 
-[V] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-
+[W] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 [AJ] Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités
 
 économiques (BLV 930.01.1)
-[AR] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
-[AS] Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[AU] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[AV] Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
 
 Art. 72
 
@@ -1810,6 +1824,8 @@ Exceptions
 
 gratuitement à disposition du public, les parcomètres, ne sont pas soumis à autorisation.
 
+25
+
 Art. 73
 
 Vente de tabac 5
@@ -1818,10 +1834,10 @@ Vente de tabac 5
 
 Art. 74
 
+…5
+
 Section III
 Art. 74a
-
-…5
 
 TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL 7
 Principe 7
@@ -1829,14 +1845,6 @@ Principe 7
 1 Les communes ou associations de communes définissent pour leur territoire les modalités de
 
 l'utilisation accrue du domaine public par les taxis.
-
-5
-7
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-24
 
 2 Est considérée comme taxi, l'activité de transport de personnes à titre professionnel ayant obtenu une
 
@@ -1889,6 +1897,14 @@ Champ d'application des règles cantonales
 
 consommation [F] .
 
+5
+7
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+26
+
 2 Ils ne s'appliquent pas non plus lorsque l'emprunteur ou le bénéficiaire du crédit est assujetti à
 
 l'inscription au registre du commerce ou est une société de droit étranger.
@@ -1916,8 +1932,6 @@ le montant total des espèces effectivement remises;
 3.
 
 les montants et les échéances de versements incombant à l'emprunteur au bénéficiaire du crédit;
-
-25
 
 4.
 
@@ -1966,6 +1980,8 @@ Interdiction de la publicité
 
 1 La publicité pour le petit crédit à la consommation est interdite.
 
+27
+
 Art. 81
 
 Fixation du taux d'intérêts
@@ -1995,8 +2011,6 @@ droit privé qui lui est applicable.
 
 contrevenant aux articles 79 et 81.
 
-26
-
 Art. 83
 
 Second crédit
@@ -2021,11 +2035,12 @@ assure la surveillance de la presse (journaux, radio, télévision) et d'interne
 
 b.
 
-est compétent pour dénoncer toute infraction à l'ordonnance fédérale sur l'indication des prix (ciaprès : OIP) ;
+est compétent pour dénoncer toute infraction à l'ordonnance fédérale sur l'indication des prix (ciaprès : OIP[I]) ;
 
 c.
 
 adresse copie de ses décisions et rapports de dénonciation aux communes concernées.
+[I] Ordonnance du 11.12.1978 sur l’indication des prix (RS 942.211)
 
 Art. 85
 
@@ -2035,7 +2050,13 @@ Tâches communales 5
 
 a.
 
+5
+
 veiller à l'observation des dispositions de l'OIP [I] sur leur territoire ;
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+28
 
 b.
 
@@ -2071,13 +2092,7 @@ Tâches communales
 
 a.
 
-5
-
 veiller à l'observation des dispositions légales mentionnées à l'article 86;
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-27
 
 b.
 
@@ -2110,6 +2125,12 @@ Protection des mineurs 5
 
 pièce d'identité.
 
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+29
+
 3 Celui qui met à disposition du public des appareils de bronzage (solariums) est tenu d'apposer, en
 
 nombre suffisant, à l'entrée et à proximité immédiate des appareils, un affichage rappelant que
@@ -2141,8 +2162,6 @@ Tâches communales 5
 
 1 Les communes sont chargées de :
 
-5
-
 a.
 
 veiller à l'observation des dispositions légales mentionnées aux articles 88a à 88c de la présente loi ;
@@ -2155,9 +2174,113 @@ c.
 
 dénoncer toute infraction à l'interdiction de mettre des solariums à dispositions des mineurs.
 
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Titre IVbis
+Art. 88e
 
-28
+Protection des données 8
+
+Traitement des données 8
+
+1 Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et
+
+communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement
+de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des
+profils de personnalité.
+2 A cette fin, le département exploite un système de gestion électronique des dossiers.
+3 Les autorités cantonales et communales compétentes peuvent notamment traiter les données
+
+suivantes, y compris sensibles, uniquement dans la mesure utile à l'accomplissement des tâches qui
+leur incombent selon la présente loi :
+
+5
+8
+
+a.
+
+données se rapportant aux poursuites, ainsi qu'aux sanctions pénales et administratives ;
+
+b.
+
+copies de pièces d'identité, de titres de séjour ou de visas ;
+
+c.
+
+copies de permis de conduire ;
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+30
+
+d.
+
+attestations de domicile.
+
+4 Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données
+
+collectées en application de la présente loi, y compris les données sensibles, dans le cadre de
+l'accomplissement de leurs tâches.
+
+Art. 88f
+
+Transmission des données 8
+
+1 Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans
+
+l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris
+sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
+2 Les données personnelles, y compris sensibles, peuvent être rendues accessibles aux autorités
+
+chargées de l'exécution de la présente loi au moyen d'une procédure d'appel au sens de la loi
+du 11 septembre 2007 sur la protection des données personnelles[N].
+
+3 Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y
+
+compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
+
+[N] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+
+Art. 88g
+
+Dispositions d'exécution 8
+
+1 Le règlement d'application[AT] de la présente loi fixe des dispositions d'exécution. Il définit en
+
+particulier :
+a.
+
+les catégories de données personnelles traitées ;
+
+b.
+
+les droits d'accès ;
+
+c.
+
+les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement des
+données par un tiers non autorisé ;
+
+d.
+
+les critères et les modalités de transmission des données personnelles, y compris sensibles,
+notamment entre les autorités ;
+
+e.
+
+les délais de conservation des données ;
+
+f.
+
+l'archivage et l'effacement des données.
+[AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
+
+(BLV 930.01.1)
+
+8
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+31
 
 Titre V
 
@@ -2172,10 +2295,12 @@ Art. 89
 Principe
 
 1 La police des activités économiques soumises à autorisation est exercée par la commune.
-2 Le règlement [V] fixe les modalités d'application.
+2 Le règlement[AT] fixe les modalités d'application.
 3 Le département est l'autorité de surveillance.
 
-[V] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
+
+(BLV 930.01.1)
 
 Art. 90
 
@@ -2207,9 +2332,21 @@ Recours 1, 2, 5
 
 1 Les décisions cantonales et communales prises en application de la présente loi peuvent faire l'objet
 
-de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative.
+de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[AW].
 2…
 3…
+
+[AW] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+1
+2
+5
+
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+32
 
 Section II
 Art. 93
@@ -2220,17 +2357,6 @@ Droit d'inspection
 1 L'autorité compétente a, en tout temps, le droit d'inspecter les locaux de vente, ainsi que d'accéder
 
 aux lieux où s'exercent les activités économiques soumises à la présente loi.
-
-1
-2
-5
-
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-29
-
 2 Le contrôle peut également avoir lieu sous forme de sondage.
 
 Art. 94
@@ -2259,9 +2385,9 @@ Art. 97
 
 Gains illicites
 
-1 Au surplus, les dispositions du Code pénal [AT] sur la confiscation sont applicables au gain illicite.
+1 Au surplus, les dispositions du Code pénal [AX] sur la confiscation sont applicables au gain illicite.
 
-[AT] Code pénal suisse du 21.12.1937 (RS 311.0)
+[AX] Code pénal suisse du 21.12.1937, RS 311.0
 
 Art. 98
 
@@ -2276,6 +2402,10 @@ Principe 5
 1 Des achats tests peuvent être organisés par les autorités cantonales et communales chargées de
 
 vérifier le respect de l'âge légal de remise ou d'accès à une prestation ou un service, notamment pour :
+
+3
+5
+
 a.
 
 le tabac ;
@@ -2288,6 +2418,11 @@ c.
 
 les films ou les jeux-vidéos.
 
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+33
+
 Art. 98b
 
 Utilisation des résultats 5
@@ -2295,10 +2430,6 @@ Utilisation des résultats 5
 1 Les résultats des achats tests ne peuvent être utilisés dans des procédures pénales et
 
 administratives que si :
-
-3
-5
-
 a.
 
 les adolescents enrôlés et les personnes qui détiennent l'autorité parentale sur ceux-ci ont donné
@@ -2312,11 +2443,6 @@ c.
 
 il a été examiné que les adolescents enrôlés conviennent pour l'engagement prévu et qu'ils y ont été
 suffisamment préparés ;
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-30
 
 d.
 
@@ -2363,7 +2489,7 @@ Art. 99
 Dispositions pénales et poursuite des infractions
 Sanction 5
 
-1 Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution, ainsi que
+1 Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[AT], ainsi que
 
 les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en
 application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à
@@ -2374,6 +2500,16 @@ Fr. 20'000.-, conformément à la loi sur les contraventions.
 compter du moment de l'infraction.
 
 3 La complicité et la négligence sont punissables.
+
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+34
+
+[AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
+
+(BLV 930.01.1)
 
 Art. 100
 
@@ -2394,12 +2530,6 @@ celui qui exerce une activité économique autre que celle désignée sur l'auto
 2 Le préfet communique sa décision au département et à la commune qui peut, dans certains cas
 
 justifiés, réduire le chiffre des droits éludés dus.
-
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-31
 
 Titre VII
 Art. 101
@@ -2453,6 +2583,12 @@ lesquelles aucune décision d'autorisation n'a encore été rendue, sont soumise
 demandes d'autorisation de transport de personnes à titre professionnel au sens de l'article 12a, alinéa
 1 qui sont pendantes au moment de l'entrée en vigueur de la loi du 12 mars 2019 sont soumises au
 nouveau droit. Les autorités communales les transmettent sans délai au département.
+7
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+35
+
 3 Les communes adaptent leur réglementation dans un délai d'un an dès l'entrée en vigueur de la loi du
 
 12 mars 2019.
@@ -2473,13 +2609,7 @@ Abrogation
 
 -
 
-7
-
 la loi du 18 novembre 1935 sur la police du commerce;
-
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-32
 
 -
 
@@ -2535,4 +2665,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-33
+36
