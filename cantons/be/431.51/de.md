@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "431.51"
 title: "Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/116035/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183074/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21208"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Ausbildung und die Diplomierung in ErziehungsberatungSchulpsychologie
-vom 25.06.2003 (Stand 01.08.2003)
+vom 25.06.2003 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 61 Absatz 7 Buchstabe b des Volksschulgesetzes vom 19.
@@ -74,7 +74,7 @@ eine pädagogische Praxistätigkeit während mindestens sechs Monaten
 aufweist.
 2
 Zur Ausbildung im französischsprachigen Kantonsteil wird zugelassen, wer
-über ein Lizenziat in Psychologie oder über eine gleichwertige Ausbildung ver fügt.
+über ein Lizenziat in Psychologie oder über eine gleichwertige Ausbildung verfügt.
 
 2.2 Assistenz
 Art. 5
@@ -207,7 +207,7 @@ Das Diplom in Erziehungsberatung-Schulpsychologie erhält, wer die Ausbildung ab
 4 Anerkennung anderer Ausbildungen
 Art. 19
 1
-Andere Ausbildungen werden als der Ausbildung in Erziehungsberatung-Schulpsychologie gleichwertig anerkannt, wenn
+Andere Ausbildungen werden als der Ausbildung in ErziehungsberatungSchulpsychologie gleichwertig anerkannt, wenn
 a
 
 die Voraussetzungen nach Artikel 4 Absatz 1 Buchstaben a und b oder
@@ -223,10 +223,10 @@ Bei fehlender Gleichwertigkeit können Anerkennungsprüfungen verlangt werden.
 431.51
 
 5 Organisation und Aufgaben
-5.1 Erziehungsdirektion
+5.1 Bildungs- und Kulturdirektion *
 Art. 20
 1
-Die Erziehungsdirektion
+Die Bildungs- und Kulturdirektion *
 a
 b
 c
@@ -238,10 +238,10 @@ wählt die Präsidentin oder den Präsidenten sowie die übrigen Mitglieder
 der Ausbildungskommission,
 unterschreibt das Diplom in Erziehungsberatung-Schulpsychologie.
 
-5.2 Amt für Kindergarten,Volksschule und Beratung
+5.2 Amt für Kindergarten,Volksschule und Beratung *
 Art. 21
 1
-Das Amt für Kindergarten, Volksschule und Beratung
+Das Amt für Kindergarten, Volksschule und Beratung *
 a
 b
 c
@@ -262,7 +262,7 @@ c
 d
 e
 f
-g
+g*
 
 der Präsidentin oder dem Präsidenten,
 je einer Vertreterin oder einem Vertreter der amtierenden Erziehungsberaterinnen und Erziehungsberater des deutsch- und des französischsprachigen Kantonsteils,
@@ -273,7 +273,7 @@ einer Vertreterin oder einem Vertreter der Universität Bern aus dem Fach
 Pädagogik,
 einer Vertreterin oder einem Vertreter der Universität Bern aus dem Fach
 Psychopathologie,
-einer Vertreterin oder einem Vertreter der Erziehungsdirektion.
+einer Vertreterin oder einem Vertreter der Bildungs- und Kulturdirektion.
 
 431.51
 2
@@ -336,7 +336,7 @@ entscheidet über die Gleichwertigkeit anderer Ausbildungen nach Artikel
 19,
 l
 übt die Aufsicht aus über die gesamte Ausbildung,
-m übernimmt Aufträge des Amtes für Kindergarten, Volksschule und Beratung.
+m * übernimmt Aufträge des Amtes für Kindergarten, Volksschule und Beratung.
 2
 Die Ausbildungskommission stellt Antrag betreffend
 a
@@ -377,7 +377,7 @@ durch,
 bestimmen die Co-Examinatorinnen und Co-Examinatoren,
 stellen nach Anhörung der Co-Examinatorinnen und Co-Examinatoren Antrag betreffend das Bestehen des Abschlusskolloquiums,
 informieren die Konferenz der Leiterinnen und Leiter der Erziehungsberatungsstellen über die Ausbildung,
-sorgen für die Information der Studierenden über die Ausbildung in Erzie hungsberatung-Schulpsychologie.
+sorgen für die Information der Studierenden über die Ausbildung in Erziehungsberatung-Schulpsychologie.
 
 5.5 Die Mentorinnen und Mentoren
 Art. 27
@@ -474,18 +474,48 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 25.06.2003
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 Inkrafttreten
 01.08.2003
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Erlass
+Titel 5.1
+Art. 20 Abs. 1
+Titel 5.2
+Art. 21 Abs. 1
+Art. 22 Abs. 1, g
+Art. 25 Abs. 1, m
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 03-68
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
 
 11
 
@@ -494,15 +524,45 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 5.1
+Art. 20 Abs. 1
+Titel 5.2
+Art. 21 Abs. 1
+Art. 22 Abs. 1, g
+Art. 25 Abs. 1, m
 
 Beschluss
 25.06.2003
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 Inkrafttreten
 01.08.2003
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 03-68
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015

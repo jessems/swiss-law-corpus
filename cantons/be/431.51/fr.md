@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "431.51"
 title: "Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/116035/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21208"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la formation et l'obtention du diplôme de conseiller ou de conseillère
 d'éducation - psychologue scolaire
-du 25.06.2003 (état au 01.08.2003)
+du 25.06.2003 (état au 01.03.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 61, alinéa 7, lettre b de la loi du 19 mars 1992 sur l'école obligatoire
@@ -29,8 +29,7 @@ Art. 1
 Champ d'application
 1
 La présente ordonnance régit la formation et l'obtention du diplôme de
-conseiller ou de conseillère d'éducation - psychologue scolaire, ainsi que la
-reconnaissance d'autres formations.
+conseiller ou de conseillère d'éducation - psychologue scolaire, ainsi que la reconnaissance d'autres formations.
 
 2 Formation
 2.1 Dispositions générales
@@ -43,8 +42,7 @@ a
 un assistanat, un colloque en cours d'assistanat et un colloque final dans
 la partie germanophone du canton,
 b
-un assistanat, une formation conforme à l'article 11, alinéa 2 et un
-colloque final dans la partie francophone du canton.
+un assistanat, une formation conforme à l'article 11, alinéa 2 et un colloque final dans la partie francophone du canton.
 2
 Les modalités de détail sont fixées dans un programme de formation.
 Art. 3
@@ -70,14 +68,12 @@ a
 b
 
 dispose d'une licence de psychologie ou d'un titre jugé équivalent,
-dispose d'une formation universitaire en pédagogie ou en pédagogie
-spécialisée et en psychopathologie et
+dispose d'une formation universitaire en pédagogie ou en pédagogie spécialisée et en psychopathologie et
 c
 justifie d'une activité professionnelle dans le domaine de la pédagogie
 d'une durée d'au moins six mois.
 2
-Est admis à la formation dans la partie francophone du canton quiconque
-dispose d'une licence en psychologie ou d'un titre jugé équivalent.
+Est admis à la formation dans la partie francophone du canton quiconque dispose d'une licence en psychologie ou d'un titre jugé équivalent.
 
 2.2 Assistanat
 Art. 5
@@ -93,23 +89,10 @@ temps.
 2
 
 Dans le cas d'un engagement à plein temps, l'assistanat dure un an et demi
-dans la partie germanophone du canton et deux ans dans la partie
-francophone du canton.
+dans la partie germanophone du canton et deux ans dans la partie francophone du canton.
 3
 
-Dans le cas d'un engagement
-proportionnellement plus longtemps.
-
-à
-
-temps
-
-partiel,
-
-l'assistanat
-
-dure
-
+Dans le cas d'un engagement à temps partiel, l'assistanat dure proportionnellement plus longtemps.
 Art. 7
 Lieu de formation
 1
@@ -122,8 +105,7 @@ enfants cantonal.
 Art. 8
 Rapport sur l'aptitude professionnelle
 1
-La personne en formation reçoit après trois et douze mois d'assistanat un
-rapport sur son aptitude professionnelle et sur ses progrès.
+La personne en formation reçoit après trois et douze mois d'assistanat un rapport sur son aptitude professionnelle et sur ses progrès.
 Art. 9
 Changement de lieu de formation
 1
@@ -172,13 +154,11 @@ Est admis au colloque final de la formation en allemand quiconque atteste
 avoir
 a
 
-effectué un assistanat reconnu et fait reconnaître son aptitude
-professionnelle,
+effectué un assistanat reconnu et fait reconnaître son aptitude professionnelle,
 b
 participé au colloque en cours d'assistanat,
 c
-effectué une étude de cas écrite (case report) et une expertise
-psychologique ou, dans des cas motivés, deux études de cas écrites,
+effectué une étude de cas écrite (case report) et une expertise psychologique ou, dans des cas motivés, deux études de cas écrites,
 d
 payé la taxe d'examen.
 2
@@ -187,8 +167,7 @@ avoir
 a
 b
 
-effectué un assistanat reconnu et fait reconnaître son aptitude
-professionnelle,
+effectué un assistanat reconnu et fait reconnaître son aptitude professionnelle,
 obtenu le diplôme visé à l'article 11, alinéa 2,
 
 431.51
@@ -197,8 +176,7 @@ d
 
 4
 
-effectué une étude de cas écrite (case report) et une expertise
-psychologique ou, dans des cas motivés, deux études de cas écrites,
+effectué une étude de cas écrite (case report) et une expertise psychologique ou, dans des cas motivés, deux études de cas écrites,
 payé la taxe d'examen.
 
 Art. 14
@@ -213,8 +191,7 @@ Un procès-verbal du colloque final est établi sous forme de mots-clés.
 Art. 16
 Réussite et possibilité de répéter
 1
-L'évaluation du colloque final tient en deux formules: «réussi» ou «non
-réussi».
+L'évaluation du colloque final tient en deux formules: «réussi» ou «non réussi».
 2
 
 Un colloque final non réussi peut être répété une fois.
@@ -241,8 +218,7 @@ ou de conseillère d'éducation - psychologue scolaire, si la personne concerné
 a
 b
 
-remplit les conditions fixées à l'article 4, alinéa 1, lettres a et b ou à
-l'article 4, alinéa 2 et l'article 11, alinéa 2 et
+remplit les conditions fixées à l'article 4, alinéa 1, lettres a et b ou à l'article 4, alinéa 2 et l'article 11, alinéa 2 et
 a acquis une expérience professionnelle et suivi une formation continue
 spécialisée suffisantes.
 
@@ -256,10 +232,10 @@ En l'absence d'équivalence, des examens de reconnaissance peuvent être
 exigés.
 
 5 Organisation et tâches
-5.1 Direction de l'instruction publique
+5.1 Direction de l'instruction publique et de la culture *
 Art. 20
 1
-La Direction de l'instruction publique
+La Direction de l'instruction publique et de la culture *
 a
 b
 c
@@ -267,25 +243,21 @@ d
 
 approuve le programme de formation,
 approuve le règlement d'examen visé à l'article 25, alinéa 1, lettre c,
-désigne le président ou la présidente et les autres membres de la
-commission de formation,
+désigne le président ou la présidente et les autres membres de la commission de formation,
 signe le diplôme de conseiller ou conseillère d'éducation - psychologue
 scolaire.
 
-5.2 Office de l'enseignement préscolaire et obligatoire, du conseil et de
-l'orientation
+5.2 Office de l'école obligatoire et du conseil *
 Art. 21
 1
-L'Office de l'enseignement préscolaire et obligatoire, du conseil et de
-l'orientation
+L'Office de l'école obligatoire et du conseil *
 a
 b
 c
 
 engage un ou une responsable de la formation dans chacune des deux
 régions linguistiques du canton et édicte leur cahier des charges;
-engage des chargés d'enseignement pour le colloque en cours
-d'assistanat;
+engage des chargés d'enseignement pour le colloque en cours d'assistanat;
 assure le secrétariat de la commission de formation.
 
 5.3 Commission de formation pour les conseillers et les conseillères
@@ -293,35 +265,33 @@ d'éducation - psychologues scolaires
 Art. 22
 Composition
 1
-La Commission de formation pour les conseillers et les conseillères
-d'éducation - psychologues scolaires se compose
+La Commission de formation pour les conseillers et les conseillères d'éducation - psychologues scolaires se compose
 a
 b
 c
+d
 
 du président ou de la présidente,
 d'un représentant ou d'une représentante des conseillers et conseillères
 d'éducation en exercice dans chacune des deux régions linguistiques du
 canton,
 des responsables de la formation,
+d'un représentant ou d'une représentante de l'Université de Berne pour la
+branche Psychologie,
 
 431.51
 
 6
 
-d
-
-d'un représentant ou d'une représentante de l'Université de Berne pour la
-branche Psychologie,
 e
+
 d'un représentant ou d'une représentante de l'Université de Berne pour la
 branche Pédagogie,
 f
 d'un représentant ou d'une représentante de l'Université de Berne pour la
 branche Psychopathologie,
-g
-d'un représentant ou d'une représentante de la Direction de l'instruction
-publique.
+g * d'un représentant ou d'une représentante de la Direction de l'instruction
+publique et de la culture.
 2
 Siègent également dans la commission en disposant d'un droit de proposition
 et d'une voix consultative :
@@ -360,10 +330,11 @@ e
 f
 g
 h
+i
+k
 
 statue sur l'admission à la formation;
-organise des examens de reconnaissance conformément à l'article 19,
-alinéa 2;
+organise des examens de reconnaissance conformément à l'article 19, alinéa 2;
 édicte un règlement d'examen pour le colloque final et pour les examens
 visés à l'article 19, alinéa 2;
 statue sur la reconnaissance d'institutions pour l'assistanat conformément
@@ -373,21 +344,17 @@ approuve le contenu du colloque en cours d'assistanat;
 statue sur l'exclusion de la formation, en s'appuyant sur un rapport et sur
 la proposition du ou de la responsable de la formation;
 statue sur l'admission au colloque final;
+statue sur la réussite du colloque final, sur proposition du ou de la responsable de la formation;
+statue sur l'équivalence d'autres formations conformément à l'article 19;
 
 7
 
 431.51
 
-i
-
-statue sur la réussite du colloque final, sur proposition du ou de la
-responsable de la formation;
-k
-statue sur l'équivalence d'autres formations conformément à l'article 19;
 l
 exerce une surveillance sur l'ensemble de la formation;
-m exécute des mandats attribués par l'Office de l'enseignement préscolaire
-et obligatoire, du conseil et de l'orientation.
+m * exécute des mandats attribués par l'Office de l'école obligatoire et du
+conseil.
 2
 La commission de formation propose
 a
@@ -395,8 +362,7 @@ b
 c
 
 l'engagement des responsables de la formation,
-l'engagement des chargés d'enseignement pour le colloque en cours
-d'assistanat,
+l'engagement des chargés d'enseignement pour le colloque en cours d'assistanat,
 le cahier des charges des responsables de la formation.
 
 5.4 Responsables de la formation
@@ -424,10 +390,8 @@ partiel;
 statuent sur les demandes de changement de lieu de formation;
 font passer le colloque final en qualité d'examinateurs et d'examinatrices;
 désignent les coexaminateurs et les coexaminatrices;
-font une proposition quant à la réussite du colloque final, après avoir
-entendu les coexaminateurs ou les coexaminatrices;
-informent la Conférence des chefs des services psychologiques pour
-enfants sur la formation;
+font une proposition quant à la réussite du colloque final, après avoir entendu les coexaminateurs ou les coexaminatrices;
+informent la Conférence des chefs des services psychologiques pour enfants sur la formation;
 veillent à informer les étudiants et les étudiantes sur la formation de
 conseiller ou de conseillère d'éducation - psychologue scolaire.
 
@@ -436,17 +400,16 @@ Art. 27
 1
 Les référents et les référentes
 a
-
-forment les personnes en formation effectuant leur assistanat,
-
-431.51
 b
 
-8
-
+forment les personnes en formation effectuant leur assistanat,
 rédigent, après trois et douze mois d'assistanat, un rapport sur l'aptitude
 professionnelle et les progrès de la personne en formation à l'intention du
 ou de la responsable de la formation.
+
+431.51
+
+8
 
 5.6 Coexaminateurs et coexaminatrices
 Art. 28
@@ -474,9 +437,7 @@ L'indemnité des coexaminateurs et coexaminatrices se monte à 100 francs
 par colloque final.
 4
 
-L'indemnité des examinateurs et des examinatrices ainsi que des
-coexaminateurs et coexaminatrices se monte à 100 francs par examen de
-reconnaissance.
+L'indemnité des examinateurs et des examinatrices ainsi que des coexaminateurs et coexaminatrices se monte à 100 francs par examen de reconnaissance.
 5
 
 Quiconque est rémunéré par le canton ne peut se prévaloir d'un droit à une
@@ -486,26 +447,27 @@ indemnité.
 Art. 30
 Disposition transitoire
 1
-Quiconque a commencé la formation avant le 1er août 2003 la termine
-conformément à l'ancien droit.
+Quiconque a commencé la formation avant le 1er août 2003 la termine conformément à l'ancien droit.
 2
 
 Quiconque répète l'examen subit cet examen conformément à l'ancien droit
 jusqu'au 1er août 2006, s'il ou si elle le demande.
+Art. 31
+Modification d'un acte législatif
+1
+L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments; OEmo) 2) est modifiée comme suit:
 
 1)
+2)
 
 RSB 152.256
+RSB 154.21
 
 9
 
 431.51
 
-Art. 31
-Modification d'un acte législatif
-1
-L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments; OEmo)2) est modifiée comme suit:
 Art. 32
 Abrogation d'un acte législatif
 1
@@ -515,8 +477,7 @@ est abrogée.
 Art. 33
 Abrogation d'un arrêté du Conseil-exécutif
 1
-L'arrêté du Conseil-exécutif no 0233 du 28 janvier 1998 concernant le
-diplôme de conseiller ou de conseillère d'éducation - psychologue scolaire est
+L'arrêté du Conseil-exécutif no 0233 du 28 janvier 1998 concernant le diplôme de conseiller ou de conseillère d'éducation - psychologue scolaire est
 abrogé.
 Art. 34
 Entrée en vigueur
@@ -524,10 +485,6 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er août 2003.
 
 Berne, le 25 juin 2003
-
-2)
-
-RSB 154.21
 
 Au nom du Conseil-exécutif,
 le président: Gasche
@@ -540,10 +497,21 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 25.06.2003
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2003
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -552,10 +520,28 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 5.1
+Art. 20 al. 1
+Titre 5.2
+Art. 21 al. 1
+Art. 22 al. 1, g
+Art. 25 al. 1, m
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 03-68
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
 
 11
 
@@ -567,17 +553,46 @@ Elément
 Décision
 
 Texte législatif
+Titre 5.1
+Art. 20 al. 1
+Titre 5.2
+Art. 21 al. 1
+Art. 22 al. 1, g
+Art. 25 al. 1, m
 
 25.06.2003
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2003
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 03-68
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
