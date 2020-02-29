@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss betreffend die Sömmerung 2019"
+title: "Beschluss betreffend die Sömmerung 2020"
 lang: "fr"
-version: "2019-03-18"
-source: "https://www.lexfind.ch/tolv/101150/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/185602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 916.500
 
 Arrêté
-concernant l'estivage 2019
-du 13.03.2019 (état 18.03.2019)
+concernant l'estivage 2020
+du 25.03.2020 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 juin
@@ -52,7 +52,7 @@ maladie.
 L'estivage du bétail n'a lieu qu'à partir du 15 mai et jusqu'au 15 octobre.
 Le vétérinaire cantonal peut sur demande écrite et motivée délivrer une
 permission d’estivage jusqu’au 30 octobre. Si des animaux se trouvent sur
-un estivage au-delà de cette date et sont menacées par des conditions météorologiques extrêmes, ils doivent immédiatement être désalpés et mis à
+un estivage au-delà de cette date et sont menacés par des conditions météorologiques extrêmes, ils doivent immédiatement être désalpés et mis à
 l’abri par leur propriétaire. Si ce dernier n’est pas identifié ou dans l’incapacité d’agir, la commune est responsable de prendre toutes les mesures nécessaires, conformément à l’article 15 alinéa 2 de la loi d'application de la
 loi fédérale sur la protection des animaux (LALPA). Elle peut en dernier ressort faire appel au garde-chasse, qui après préavis positif du Vétérinaire
 cantonal, peut procéder au tir des animaux concernés.
@@ -190,15 +190,12 @@ cocher la case "Liste des animaux jointe".
 
 Art. 6
 
-Notification des mouvements d'animaux de l'espèce bovine à la
-banque de données sur le trafic des animaux (BDTA)
+Notification des mouvements d'animaux des espèces bovine,
+ovine et caprine à la banque de données sur le trafic des animaux (BDTA)
 
-Tous les mouvements d'animaux de l'espèce bovine déplacés vers des
-exploitations d'estivage, des exploitations de pâturage, des exploitations de
-pâturages communautaires ou estivés à l'étranger doivent être notifiés à la
-BDTA en utilisant le portail internet www.agate.ch. Les informations de
-celle-ci concernant les divers types et possibilités de notification doivent
-être prises en considération.
+Tous les mouvements d'animaux des espèces bovine, ovine et caprine déplacés vers des exploitations d'estivage, des exploitations de pâturage, des exploitations de pâturages communautaires ou estivés à l'étranger doivent être notifiés à la BDTA en utilisant le portail internet
+www.agate.ch. Les informations de celle-ci concernant les divers types et
+possibilités de notification doivent être prises en considération.
 1
 
 4
@@ -274,7 +271,9 @@ que pour l’estivage en Suisse s’appliquent selon l’article 18.
 1
 
 Pour ce qui est de la maladie de la langue bleue, ce sont les dispositions
-et exigences actuelles du pays où les animaux sont estivés qui s’appliquent.
+et exigences actuelles du pays où les animaux sont estivés qui s’appliquent. Les animaux qui sont estivés en France doivent être vaccinés
+contre le BTV-4 et le BTV-8. Ceux qui sont estivés en Autriche doivent être
+vaccinés contre le BTV-8. Les animaux qui sont estivés dans le Bade-Wurtemberg ne doivent pas être vaccinés contre le BTV-8.
 2
 
 Les animaux qu’il est prévu d’estiver doivent faire l’objet d’un examen vétérinaire officiel dans les 48 heures avant leur départ pour le pacage. Le vétérinaire officiel établit un certificat sanitaire, qui accompagne les animaux à
@@ -289,26 +288,25 @@ b)
 c)
 
 d)
-e)
-
 6
 
 la confirmation officielle que l’exploitation de provenance des animaux
 qu’il est prévu d’estiver ne fait l’objet d’aucune interdiction ou limitation liée à une épizootie bovine;
 la confirmation officielle que le troupeau de provenance est reconnu
 officiellement indemne de leucose, de tuberculose et de brucellose;
-au cours des trente derniers jours, les bovins qu’il est prévu d’estiver
-ont séjourné dans l’exploitation de provenance et ils n’ont pas eu de
+au cours des trente derniers jours, les bovins qu'il est prévu d'estiver
+ont séjourné dans l'exploitation de provenance et ils n'ont pas eu de
 contact avec des animaux importés;
 nombre d’animaux de l’espèce bovine et identification des animaux
 (marque auriculaire);
-numéro d’agrément du transporteur (si la distance de transport est
-supérieure à 50km);
 
 916.500
+e)
 f)
 
-dresse de l’exploitation de destination, y compris code d’enregistrement du pâturage; en cas de pacage frontalier en Allemagne, cette
+numéro d’agrément du transporteur (si la distance de transport est
+supérieure à 50km);
+adresse de l’exploitation de destination, y compris code d’enregistrement du pâturage; en cas de pacage frontalier en Allemagne, cette
 rubrique ne doit pas être remplie.
 
 Une convention écrite doit être conclue entre le vétérinaire officiel et le détenteur d'animaux. Dans cette convention, le détenteur d'animaux déclare
@@ -509,9 +507,11 @@ doivent être isolées du troupeau tant que les examens vétérinaires ne sont
 pas terminés.
 2
 
-Les employés de l'exploitation d'alpage doivent prendre toutes les mesures de précaution qui sont en leur pouvoir compte tenu des circonstances pour empêcher une propagation. Ils doivent notamment enfouir le
-fœtus et les arrière-faix selon les prescriptions une fois qu'ils ont été examinés. Ils veilleront également à nettoyer à plusieurs reprises soigneusement:
-les ustensiles souillés après chaque usage, l'animal lui-même et l'emplacement où il se trouvait.
+Les employés de l'exploitation d'alpage doivent rechercher le matériel
+d'avortement (foetus, placenta), le sécuriser et le conserver afin que le vétérinaire puisse prélever un échantillon. Ils doivent prendre toutes les mesures de précaution qui sont en leur pouvoir compte tenu des circonstances pour empêcher une propagation; ils doivent notamment éliminer le
+foetus et le placenta selon les prescriptions une fois que ces derniers ont
+été examinés. Ils veilleront également à nettoyer à plusieurs reprises et soigneusement les ustensiles souillés après chaque usage ainsi que l'animal
+lui-même et l'emplacement où il se trouvait.
 3
 
 Art. 19
@@ -519,7 +519,7 @@ Art. 19
 Diarrhée virale bovine (BVD)
 
 Dans les exploitations de pâturage ou exploitations d'estivage (au sens
-des art. 7 à 9 de l'ordonnance sur la terminologie agricole et la reconnaissance des formes d’exploitatio; ordonnance sur la terminologie agricole,
+des art. 7 à 9 de l'ordonnance sur la terminologie agricole et la reconnaissance des formes d’exploitation; ordonnance sur la terminologie agricole,
 OTerm) dans lesquelles sont détenus des bovins provenant de diverses
 unités d'élevage ou dans laquelle des contacts avec des bovins d'autres
 unités d'élevage sont possibles:
@@ -551,8 +551,7 @@ la pâture.
 
 Les bêtes âgées de plus de trois ans qui n’ont jamais eu de gestation
 complète, de même que les vaches qui ont mis bas pour la dernière fois
-avant le 1er septembre de l’année passée doivent pour être admises à l’estivage être portantes d’une gestation certaine attestée par un vétérinaire
-autorisé. Une durée de gestation de 50 jours au moins à la date prévue de
+avant le 1er septembre de l’année passée doivent pour être admises à l’estivage être portantes d’une gestation certaine attestée par un vétérinaire autorisé. Une durée de gestation de 50 jours au moins à la date prévue de
 l’inalpe est exigée. Le contrôle vétérinaire de gestation doit être exécuté au
 plus tôt 15 jours avant la date prévue de l'inalpe. Une gestation probable ne
 peut pas être prise en considération.
@@ -619,121 +618,93 @@ Tout avortement doit être annoncé au vétérinaire délégué.
 5 Chiens de protecion de troupeaux
 Art. 23
 
-Définition
+Définition et organisation
 
-Le détenteur au sens de la législation sur la protection des animaux est la
-personne qui détient le pouvoir de disposer d’un animal plus que temporairement. Les personnes qui assurent pendant plusieurs semaines la responsabilité d’un animal sont considérées comme détenteurs. Pour les chiens
-de protection de troupeaux, est considéré comme détenteur pendant l’estivage le responsable de l’alpage.
+Conformément à l’article 30 LALPA seuls sont considérés chiens de protection des troupeaux les chiens visés par un contrat conclu avec l'institution reconnue.
 1
 
-Art. 24
-
-Devoir d'annonce
-
-Le détenteur de chien de protection de troupeaux doit annoncer dans les
-cinq jours ouvrables à l’office vétérinaire cantonal la mise en service d’un
-chien de protection de troupeau.
-1
-
-Concernant les chiens placés par Agridea, le détenteur peut déléguer
-cette tâche à cette organisation.
+Les chiens de protection des troupeaux sont exclusivement soumis aux
+dispositions du droit fédéral; c'est-à-dire notamment aux directives émises
+par l'OFEV.
 2
 
+Le détenteur au sens de la législation sur la protection des animaux est la
+personne qui détient le pouvoir de disposer d'un animal plus que temporairement. Les personnes qui assurent pendant plusieurs semaines la responsabilité d'un animal sont considérées comme détenteurs. Pour les chiens
+de protection de troupeaux, est considéré comme détenteur pendant l'estivage le responsable de l'alpage.
 3
 
-Lors de l’annonce doivent être fournis les données suivantes:
+Le groupe stratégique sur la protection des troupeaux est l'organe canto nal compétent, il est placé sous la direction du responsable cantonal pour
+la protection des troupeaux et se compose au minimum de:
+4
 
 a)
-b)
-c)
 
-nom du chien, race, sexe, âge, numéro d’identification électronique;
-nom du propriétaire du chien;
-nom de l’élevage de provenance;
+le responsable cantonal pour la protection des troupeaux (SCA, office
+de l'économie animale);
+
 13
 
 916.500
-d)
-e)
+b)
+c)
 
-antécédents de tout problème en relation avec un comportement
-agressif représentant un danger pour les humains;
-données sur le placement du chien de protection de troupeaux pendant l’estivage de l’année en cours:
-1.
-période (de quand à quand?),
-2.
-lieu, nom d’alpage,
-3.
-identité du détenteur (personne qui en assume la responsabilité), numéro de natel.
+un représentant de l'Office vétérinaire cantonal (Ovet, Service de la
+consommation et affaires vétérinaires, SCAV);
+un représentant du Service de la chasse, pêche et faune (SCPF).
 
-Tout changement concernant la détention de chien de protection de troupeaux intervenant en cours de saison doit être annoncé.
-4
-
-Art. 25
-
-Surveillance
-
-En principe, le chien de troupeau doit être sous contrôle permanent de
-son détenteur.
-1
-
-Dans des cas d'exception, le chien peut être laissé sans contrôle temporairement, si toutes les précautions sont prises afin d'éviter tout dérangement des promeneurs et toute agression.
-2
-
-Lors de pacages tournants au sens de l'article 5 alinéa 2 de l'ordonnance
-sur les contributions d'estivage, deux contrôles hebdomadaires du chien de
-protection doivent être effectués par la personne qui en assure la garde.
-3
-
-Par ces contrôles, il faut s'assurer que le chien est en bonne santé et dispose de nourriture. Il faut maintenir sa socialisation à l'humain ou du moins
-à celui qui en assume la garde, contrôler et évaluer l'adéquation de sa réaction au contact d'humains.
-4
-
-Art. 26
+Art. 24
 
 Information des promeneurs
 
-Sur place, le détenteur doit poser et fixer des panneaux d’information pour
+Sur place, le détenteur doit poser et fixer des panneaux d'information pour
 les promeneurs sur tous les chemins pédestres traversant la zone de protection et ceci dans les deux sens.
 1
 
-L’information doit être claire, visible et compréhensible, aussi pour des
+L'information doit être claire, visible et compréhensible, aussi pour des
 gens ne connaissant pas les dangers liés aux chiens de protection de troupeau. Elle doit contenir:
 2
 
 a)
 b)
 c)
-14
 
 des données sur la présence de chiens: le nombre, leur localisation
-sur l’alpage (zone approximative);
+sur l'alpage (zone approximative);
 des indications sur l'attitude à adopter par les promeneurs;
 un ou plusieurs numéros de téléphone en cas de problème.
 
-916.500
-Art. 27
+Art. 25
 
 Mesures en cas d'agression, de comportement suspect ou inadéquat
 
-Toute agression ou comportement suspect ou inadéquat doit être annoncé immédiatement par le détenteur du chien à l’office vétérinaire.
+Lors de l'annonce d'un incident ou d'un comportement inadéquat, l'organe
+compétent prend les mesures appropriées après évaluation de la situation.
 1
 
-L’office vétérinaire analyse les faits. En cas d’agression, il analyse les circonstances. Il entend la victime et le détenteur ou la personne qui a la
-garde du chien de protection de troupeaux.
+Il peut, pour évaluer la situation, exiger une expertise lors des situations
+suivantes:
 2
 
-Si l’office vétérinaire le juge nécessaire des mesures de sécurité sont
-prises. En cas de doute l’office vétérinaire peut exiger qu’une expertise
-comportementale du chien soit faite par un spécialiste.
+a)
+b)
+c)
+
+après un cas de morsure, pour apprécier le but de l'utilisation du CPT;
+après une plainte pour chasse/divagation ou pour nuisance sonore;
+lors de plainte sur leurs conditions de détention.
+
+Les frais engendrés par l'expertise sont à la charge du service spécialisé
+de l'OFEV "Chiens de protection des troupeaux".
 3
 
+Si la situation l'exige, l'Ovet peut ordonner des mesures sécuritaires urgentes jusqu'à décision de l'organe compétent.
 4
 
-Le détenteur doit supporter les frais d’expertises et autres frais.
+14
 
+916.500
 6 Places de traites mobiles
-Art. 28
+Art. 26
 
 But et champ d'application
 
@@ -745,7 +716,7 @@ Les zones d'estivage concernées sont toutes celles qui utilisent les traites
 mobiles stationnant au moins sept jours de suite sur la même place.
 2
 
-Art. 29
+Art. 27
 1
 
 Définition
@@ -762,16 +733,13 @@ l’installation de traite mobile;
 l’aire d’attente qui est attenante à l’aire de traite et où se tiennent les
 vaches en attendant leur tour pour la traite.
 
-Art. 30
+Art. 28
 
 Aire de traite
 
 Le sol doit supporter le piétinement et offrir la possibilité d'être nettoyé (lavage et raclage), y compris en cas de conditions météorologiques défavorables. Il doit être aménagé et stabilisé à cet effet.
 1
 
-15
-
-916.500
 L’aire de traite mobile doit être située en dehors des zones de protection
 des eaux S. En zone S3, elle peut être autorisée au cas par cas par l'autorité compétente avec un sol imperméabilisé et les eaux évacuées dans un
 réservoir à lisier.
@@ -781,7 +749,7 @@ La distance jusqu'aux eaux superficielles doit être de 20 mètres au minimum. I
 cas de situation particulièrement défavorable (écoulements dirigés).
 3
 
-Art. 31
+Art. 29
 
 Aire d'attente
 
@@ -793,10 +761,13 @@ Les excréments ne doivent pas représenter un danger pour les eaux,
 même en cas de fortes précipitations (ruissellement ou percolation).
 2
 
+15
+
+916.500
 7 Personne garante de la mise en oeuvre des bonnes pratiques
 lors de la production des denrées alimentaires d'origine
 animale
-Art. 32
+Art. 30
 
 Personne responsable
 
@@ -818,15 +789,12 @@ l'hygiène dans la production laitière (OHyPL), notamment:
 a)
 b)
 
-16
-
 que le service complet de la machine à traire soit effectué chaque
 deux ans au moins;
 que l’état sanitaire du bétail lui permette de produire des denrées alimentaires de qualité irréprochable.
 
-916.500
 8 Dispositions finales
-Art. 33
+Art. 31
 
 Dispositions finales
 
@@ -845,19 +813,17 @@ prendre d’urgence les mesures qu’ils jugeront utiles en vue de l'exécution
 du présent arrêté.
 3
 
-17
+16
 
 916.500
 
 Tableau des modifications par date de décision
 Décision
-13.03.2019
-
-18
+25.03.2020
 
 Entrée en
 vigueur
-18.03.2019
+01.03.2020
 
 Elément
 
@@ -870,7 +836,9 @@ Acte législatif
 première
 version
 
-RO/AGS 2019-029
+RO/AGS 2020-035
+
+17
 
 916.500
 
@@ -881,11 +849,13 @@ Décision
 
 Acte législatif
 
-13.03.2019
+25.03.2020
+
+18
 
 Entrée en
 vigueur
-18.03.2019
+01.03.2020
 
 Modification
 
@@ -894,6 +864,4 @@ Source publication
 première
 version
 
-RO/AGS 2019-029
-
-19
+RO/AGS 2020-035
