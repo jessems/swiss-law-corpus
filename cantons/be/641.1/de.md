@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/110547/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/242455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 641.1
 
 Staatsbeitragsgesetz (StBG)
-vom 16.09.1992 (Stand 01.01.2020)
+vom 16.09.1992 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -233,7 +233,7 @@ der zuständigen Behörde bei der Durchführung von Erfolgskontrollen mitzuwirke
 4
 
 Betriebe, die zu mehr als 50 Prozent der Gesamtkosten durch den Kanton
-subventioniert werden oder die Staatsbeiträge von mehr als einer Million Franken jährlich erhalten, geben in einem Vergütungsbericht alle Vergütungen gemäss Artikel 663bbis Absätze 2 bis 4 des Obligationenrechts (OR) 1) an, die sie
+subventioniert werden oder die Staatsbeiträge von mehr als einer Million Franken jährlich erhalten, geben in einem Vergütungsbericht alle Vergütungen gemäss Artikel 663bbis Absätze 2 bis 4 des Obligationenrechts (OR) 2) an, die sie
 an folgende Personen ausgerichtet haben: *
 a
 b
@@ -243,17 +243,16 @@ Mitglieder der Geschäftsleitung.
 5
 Der Regierungsrat regelt allfällige Ausnahmen durch Verordnung. *
 Art. 9
-Rechtsform
+Rechtsformen *
 1
-Staatsbeiträge werden in der Regel durch Verfügung, Grossrats- oder Volksbeschluss gewährt.
+Staatsbeiträge werden durch Verfügung oder durch öffentlich-rechtlichen Vertrag gewährt. Die Ablehnung des Gesuchs erfolgt in jedem Fall durch Verfügung. *
 2
 
-Sie können durch öffentlichrechtlichen Vertrag gewährt werden, wenn das Gesetz ihn zulässt und damit die Aufgabenerfüllung sichergestellt wird. Solche
-Verträge müssen eine Kündigungsklausel enthalten. Spätere Gesetzesänderungen gehen diesen Verträgen in jedem Fall vor.
+Staatsbeiträge können durch öffentlich-rechtlichen Vertrag gewährt werden,
+wenn die Gesetzgebung dies zulässt. Unbefristete Verträge müssen eine Kündigungsklausel enthalten. *
 3
 
-Die Ablehnung von Gesuchen erfolgt in jedem Fall durch Verfügung.
-
+Bei Streitigkeiten aus einem öffentlich-rechtlichen Vertrag verfügt die zuständige Behörde. *
 Art. 10
 Massgebendes Recht
 1
@@ -274,14 +273,10 @@ Beitragsarten *
 1
 Staatsbeiträge können als Investitionsbeiträge, als Betriebsbeiträge oder als
 andere geldwerte Vorteile wie Vergünstigungen, Vorzugsbedingungen bei Darlehen, Garantien und Bürgschaften geleistet werden. *
-a*
-b*
-c*
-1)
+2
 
-…
-…
-…
+Investitionsbeiträge werden im Rahmen der Betriebsbeiträge oder separat abgegolten. *
+2)
 
 RS 220
 
@@ -289,9 +284,6 @@ RS 220
 
 6
 
-2
-
-Investitionsbeiträge werden im Rahmen der Betriebsbeiträge oder separat abgegolten. *
 3
 
 Die besondere Gesetzgebung regelt das Nähere, namentlich die notwendigen
@@ -471,8 +463,7 @@ fest.
 3
 
 Der Regierungsrat ist ermächtigt, bei Härtefällen Leistungen in einzelnen
-Sachbereichen oder an einzelne Staatsbeitragsempfängerinnen und -empfänger von den Kürzungen auszunehmen, sofern in einem andern Sachbereich
-eine gleichwertige Einsparung getätigt wird.
+Sachbereichen oder an einzelne Staatsbeitragsempfängerinnen und -empfänger von den Kürzungen auszunehmen, sofern in einem andern Sachbereich eine gleichwertige Einsparung getätigt wird.
 4
 
 Das Dekret tritt zwei Jahre nach seinem Inkrafttreten ausser Kraft. Wenn es
@@ -527,9 +518,8 @@ Art. 22
 Rückforderung bei Zweckentfremdung und Veräusserung
 1
 Wird ein Objekt (Grundstück, Baute, Werk, bewegliche Sache) seinem Zweck
-entfremdet oder veräussert, so fordert die zuständige Behörde den Staatsbeitrag samt Zins seit Entstehung des Rückforderungsanspruchs zurück. Die
-Höhe der Rückforderung bemisst sich nach dem Verhältnis zwischen der tatsächlichen und der festgelegten bestimmungsgemässen Verwendungsdauer.
-In Härtefällen kann auf eine Rückforderung ganz oder teilweise verzichtet werden. *
+entfremdet oder veräussert, so fordert die zuständige Behörde den Staatsbeitrag samt Zins seit Entstehung des Rückforderungsanspruchs zurück. Die Höhe der Rückforderung bemisst sich nach dem Verhältnis zwischen der tatsächlichen und der festgelegten bestimmungsgemässen Verwendungsdauer. In
+Härtefällen kann auf eine Rückforderung ganz oder teilweise verzichtet werden. *
 
 11
 
@@ -586,7 +576,7 @@ Jahren seit ihrer Entstehung.
 2
 
 Der Anspruch auf Rückerstattung von Staatsbeiträgen verjährt ein Jahr, nachdem die verfügende oder den Vertrag schliessende Behörde vom Rechtsgrund
-des Anspruchs Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach Ent stehung des Anspruchs.
+des Anspruchs Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach Entstehung des Anspruchs.
 3
 
 Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das
@@ -623,9 +613,9 @@ Art. 28
 1
 Gegen Verfügungen einer Direktion oder der Staatskanzlei kann Einsprache
 erhoben werden. Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG1)). *
+(VRPG3)). *
 
-1)
+3)
 
 BSG 155.21
 
@@ -912,6 +902,10 @@ Beschluss
 09.09.2015
 09.09.2015
 21.03.2018
+24.01.2020
+24.01.2020
+24.01.2020
+24.01.2020
 
 641.1
 Inkrafttreten
@@ -929,6 +923,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Art. 15 Abs. 1
@@ -945,6 +943,10 @@ Art. T1-1
 Art. T1-2
 Anhang 1
 Anhang 1
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
 
 Änderung
 geändert
@@ -961,6 +963,10 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-079
@@ -977,6 +983,10 @@ BAG-Fundstelle
 16-079
 16-079
 18-062
+20-013
+20-013
+20-013
+20-013
 
 641.1
 
@@ -994,6 +1004,10 @@ Art. 5 Abs. 1a
 Art. 7a
 Art. 8 Abs. 4
 Art. 8 Abs. 5
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a
@@ -1022,10 +1036,6 @@ Art. n19
 Titel 5
 Art. 19
 Art. 20a
-Art. 21
-Art. 21 Abs. 1
-Art. 22 Abs. 1
-Art. 22 Abs. 2
 
 Beschluss
 16.09.1992
@@ -1038,6 +1048,10 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
+24.01.2020
+24.01.2020
+24.01.2020
+24.01.2020
 09.09.2015
 09.09.2015
 09.09.2015
@@ -1066,10 +1080,6 @@ Beschluss
 19.04.2004
 19.04.2004
 09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
 
 Inkrafttreten
 01.06.1994
@@ -1082,6 +1092,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1110,10 +1124,6 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
@@ -1128,36 +1138,36 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 94-27
@@ -1170,6 +1180,10 @@ BAG-Fundstelle
 16-079
 16-079
 16-079
+20-013
+20-013
+20-013
+20-013
 16-079
 16-079
 16-079
@@ -1198,13 +1212,13 @@ BAG-Fundstelle
 04-71
 04-71
 16-079
-16-079
-16-079
-16-079
-16-079
 
 17
 Element
+Art. 21
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 28 Abs. 1
 Titel T1
 Art. T1-1
@@ -1222,6 +1236,10 @@ Anhang 1
 
 641.1
 Beschluss
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
 10.04.2008
 09.09.2015
 09.09.2015
@@ -1238,6 +1256,10 @@ Beschluss
 21.03.2018
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2009
 01.01.2017
 01.01.2017
@@ -1254,6 +1276,10 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1270,6 +1296,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-079
+16-079
+16-079
+16-079
 08-109
 16-079
 16-079

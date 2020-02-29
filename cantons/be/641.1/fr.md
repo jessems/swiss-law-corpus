@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/110547/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/242455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les subventions cantonales (LCSu)
-du 16.09.1992 (état au 01.01.2020)
+du 16.09.1992 (état au 01.03.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -89,7 +89,7 @@ arrêté du Grand Conseil soumis à la votation facultative. Toute subvention ca
 
 Sont considérées comme importantes au sens de l’alinéa 1 les subventions
 cantonales uniques soumises à la votation facultative conformément à l’article
-62, alinéa 1, lettre c de la Constitution cantonale 1). *
+62, alinéa 1, lettre c de la Constitution cantonale1). *
 2
 
 Des dispositions prévoyant des subventions cantonales peuvent être édictées
@@ -145,7 +145,7 @@ c
 L'octroi des subventions cantonales sera limité dans le temps.
 d
 La maîtrise des subventions cantonales sera assurée, dans la mesure du
-possible, par la subordination de leur octroi au volume des crédits disponibles et par la fixation de taux plafonds dans les actes législatifs régis sant les subventions.
+possible, par la subordination de leur octroi au volume des crédits disponibles et par la fixation de taux plafonds dans les actes législatifs régissant les subventions.
 e
 Les objectifs visés par le droit régissant les subventions cantonales seront
 clairement définis dans l'acte législatif de rang correspondant.
@@ -198,7 +198,7 @@ Elles fournissent une déclaration spontanée.
 
 3
 
-Le service compétent de la Chancellerie d’Etat examine la déclaration spontanée. S’il constate que les indications fournies ne sont pas conformes à la véri té, il peut exiger de l’entreprise qu‘elle apporte la preuve qu’elle garantit l’égalité salariale. S’il constate que l’égalité salariale n’est pas respectée, il propose
+Le service compétent de la Chancellerie d’Etat examine la déclaration spontanée. S’il constate que les indications fournies ne sont pas conformes à la vérité, il peut exiger de l’entreprise qu‘elle apporte la preuve qu’elle garantit l’égalité salariale. S’il constate que l’égalité salariale n’est pas respectée, il propose
 les mesures nécessaires à l’autorité compétente.
 4
 
@@ -206,8 +206,7 @@ Si des mesures moins sévères s’avèrent insuffisantes, l’autorité compét
 peut réduire la subvention ou en exiger le remboursement. L’article 21 s’applique par analogie.
 5
 
-L’autorité compétente peut ordonner des charges et des conditions en relation
-avec le respect de l’égalité salariale ou les régler par contrat de droit public.
+L’autorité compétente peut ordonner des charges et des conditions en relation avec le respect de l’égalité salariale ou les régler par contrat de droit public.
 6
 
 Deux ans au plus après l’entrée en vigueur de la présente loi, la Direction des
@@ -236,7 +235,7 @@ des contrôles des résultats.
 4
 
 Les entreprises dont plus de 50 pour cent des coûts globaux sont subventionnés par le canton ou qui reçoivent plus d’un million de francs de subventions
-cantonales par an publient un rapport sur toutes les indemnités au sens de l’article 663bbis alinéas 2 à 4 du Code des obligations (CO) 1) qu’elles ont versées
+cantonales par an publient un rapport sur toutes les indemnités au sens de l’article 663bbis alinéas 2 à 4 du Code des obligations (CO)2) qu’elles ont versées
 aux personnes suivantes: *
 a
 b
@@ -246,20 +245,19 @@ membres de leur direction.
 5
 Le Conseil-exécutif règle les éventuelles exceptions par voie d’ordonnance. *
 Art. 9
-Forme juridique
+Formes juridiques *
 1
-Les subventions cantonales sont en règle générale octroyées par décision,
-par arrêté du Grand Conseil ou par arrêté populaire.
+Les subventions cantonales sont octroyées par décision ou par contrat de
+droit public. Le rejet des demandes revêt dans tous les cas la forme d'une décision. *
 2
 
-Elles peuvent être octroyées par contrat de droit public si la loi le permet et
-que l'accomplissement des tâches soit ainsi garanti. Ces contrats contiennent
-une clause de résiliation. Des modifications de loi ultérieures priment dans tous
-les cas ces contrats.
+Les subventions cantonales peuvent être octroyées par contrat de droit public
+si la législation le permet. Les contrats à durée indéterminée doivent contenir
+une clause de résiliation. *
 3
 
-Le rejet des demandes revêt dans tous les cas la forme d'une décision.
-
+L'autorité compétente rend une décision en cas de litige résultant d'un contrat
+de droit public. *
 Art. 10
 Droit déterminant
 1
@@ -269,14 +267,14 @@ compétente en matière financière.
 2
 
 Si des subventions cantonales sont octroyées par étapes à un ouvrage, la
-subvention est calculée pour la totalité de l'ouvrage en fonction du taux de sub ventionnement en vigueur au moment où la promesse concernant la première
+subvention est calculée pour la totalité de l'ouvrage en fonction du taux de subventionnement en vigueur au moment où la promesse concernant la première
 étape est donnée, pour autant qu'un arrêté de principe ait été édicté sur une
 subvention cantonale octroyée pour la totalité de l'ouvrage.
 3
 
-Les demandes d'indemnités qui ne peuvent être accordées que sur le principe en vertu de l'article 17, 2 e alinéa sont examinées en fonction du droit en vigueur à ce moment-là.
+Les demandes d'indemnités qui ne peuvent être accordées que sur le principe en vertu de l'article 17, 2e alinéa sont examinées en fonction du droit en vigueur à ce moment-là.
 
-1)
+2)
 
 RS 220
 
@@ -290,15 +288,13 @@ Types de subventions cantonales *
 Les subventions cantonales peuvent être accordées sous forme de subventions à l’investissement, de subventions à l’exploitation ou d’autres avantages
 pécuniaires comme des facilités, des conditions préférentielles sur des prêts,
 des garanties ou des cautionnements. *
-a* …
-b* …
-c* …
 2
+
 Les subventions à l’investissement sont acquittées dans le cadre des subventions à l’exploitation ou séparément. *
 3
 
 La législation spéciale règle les détails, notamment les principes nécessaires
-à la distinction entre subventions à l’exploitation et subventions à l’investisse ment séparées. *
+à la distinction entre subventions à l’exploitation et subventions à l’investissement séparées. *
 Art. 12 *
 
 …
@@ -330,11 +326,6 @@ c * prise en charge totale ou partielle de déficits d’exploitation.
 2
 Pour fixer les conditions d'emploi de son personnel, l'allocataire tient compte
 de la situation du marché de l’emploi locale et habituelle dans la branche. *
-
-7
-
-641.1
-
 3
 
 Si les conditions d’emploi sont dans l’ensemble plus favorables que celles du
@@ -344,6 +335,10 @@ fixées par le droit cantonal. *
 4
 
 …*
+
+7
+
+641.1
 
 Art. 13a * Coûts normatifs
 1
@@ -376,8 +371,6 @@ d
 e
 f
 g
-h
-i
 
 les prestations à fournir et les objectifs à atteindre,
 le calcul des subventions cantonales;
@@ -386,23 +379,24 @@ le controlling;
 l’obligation de renseigner et de collaborer de l’allocataire;
 la durée du contrat et les modalités de sa résiliation et de sa dissolution;
 les consignes régissant la reddition des comptes et les principes d’évaluation;
+h
 les consignes régissant la vérification des comptes;
+i
 le cas échéant, les charges et les conditions.
-
-641.1
 2
-
+En outre, il peut notamment régler les points suivants:
 a
 b
 c
 
-8
-
-En outre, il peut notamment régler les points suivants:
 la participation de l’allocataire, le cas échéant,
 le degré de couverture des coûts visé,
 les conséquences d’un excédent de couverture conformément à l’article
 15a ou d’une insuffisance de couverture.
+
+641.1
+
+8
 
 Art. 14
 Versements provisionnels et partiels
@@ -434,10 +428,6 @@ Les conséquences d’un excédent de couverture sont réglées soit dans la lé
 
 En l’absence de réglementation conformément à l’alinéa 2, l’excédent de couverture est remboursé ou déduit des futures subventions cantonales.
 
-9
-
-641.1
-
 4 Gestion des subventions cantonales
 Art. 16
 Ordre de priorité
@@ -449,6 +439,11 @@ faire valoir aucun droit ne sont versées que dans les limites des crédits acco
 Si les crédits disponibles ne suffisent pas, les Directions établissent des
 ordres de priorité qui régissent l'examen des demandes ainsi que la promesse
 et le versement des subventions.
+
+9
+
+641.1
+
 3
 
 Les associations d'intérêts des communes sont entendues avant la fixation de
@@ -483,11 +478,6 @@ doivent être respectées. *
 
 Le décret désigne, de cas en cas ou par domaine, les faits donnant droit au
 subventionnement qui sont concernés par la réduction et fixe le taux de celleci.
-
-641.1
-
-10
-
 3
 
 Dans les cas de rigueur, le Conseil-exécutif est habilité à exempter de la réduction les prestations relevant de domaines ou versées à des allocataires déterminés, à condition qu'une économie équivalente soit réalisée dans un autre
@@ -500,6 +490,11 @@ Art. n19 * Cumul de subventions cantonales
 Quiconque demande plusieurs subventions cantonales pour un même projet
 doit en informer l’autorité compétente. En l’absence de cette communication,
 l’allocataire peut se voir refuser la subvention ou devoir la rembourser.
+
+641.1
+
+10
+
 2
 
 Lorsque plusieurs autorités octroient des subventions cantonales, la coordination du processus incombe en règle générale à l’autorité qui octroiera probablement la subvention la plus élevée.
@@ -524,11 +519,6 @@ Art. 20a * Contrôle et vérification
 L’autorité compétente contrôle le respect des exigences de la subvention et
 vérifie si les prestations subventionnées sont fournies en conformité avec la loi,
 avec leur but et avec les dispositions de la décision ou du contrat.
-
-11
-
-641.1
-
 Art. 21
 Inexécution ou mauvaise exécution *
 1
@@ -547,6 +537,11 @@ compétente demande la restitution de la subvention cantonale y compris l'intér
 est fonction du rapport entre la durée pendant laquelle l'allocataire a utilisé le
 bien conformément à son affectation et la durée d'affectation prévue. Dans les
 cas de rigueur, il peut être renoncé en tout ou partie à la restitution. *
+
+11
+
+641.1
+
 2
 
 Dans les cas d'aliénation, l'autorité peut renoncer en tout ou partie à la restitution lorsque l'acquéreur ou l'acquéreuse remplit les conditions donnant droit
@@ -563,10 +558,10 @@ la prestation a été indûment promise ou versée, que ce soit en violation du
 droit ou au vu d'un état de fait inexact ou incomplet.
 2
 
+La décision n'est pas révoquée
+
 a
 b
-
-La décision n'est pas révoquée
 
 s'il était difficile à l'allocataire de déceler la violation du droit;
 si l'allocataire a pris, au vu de la décision, des mesures qui ne sauraient
@@ -575,11 +570,6 @@ c
 si la constatation erronée ou incomplète des faits n'est pas due à un comportement fautif de l'allocataire.
 3
 Dans les cas où les subventions cantonales sont octroyées par contrat, l'autorité compétente prononce la résiliation du contrat.
-
-641.1
-
-12
-
 4
 
 En même temps qu'elle révoque la décision ou résilie le contrat, l'autorité réclame le remboursement des prestations déjà versées. L'allocataire payera en
@@ -606,12 +596,16 @@ compter de sa naissance.
 
 Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit un
 délai de prescription plus long, ce dernier est applicable.
+
+641.1
+
+12
+
 Art. 26
 Autorité compétente
 1
-Les Directions ou les offices rendent les décisions concernant la dispense des
-conditions et des charges, la restitution, la révocation ainsi que la résiliation de
-contrats dans le cadre de leurs compétences ordinaires; le Conseil-exécutif décide dans les autres cas.
+Les Directions ou les offices rendent les décisions concernant la dispense
+des conditions et des charges, la restitution, la révocation ainsi que la résiliation de contrats dans le cadre de leurs compétences ordinaires; le Conseil-exécutif décide dans les autres cas.
 Art. 27
 Dispositions pénales
 1
@@ -634,16 +628,12 @@ La négligence n'est pas punissable.
 
 L'instigation et la complicité sont punissables.
 
-13
-
-641.1
-
 7 Voies de droit
 Art. 28
 1
 Les décisions rendues par une Direction ou par la Chancellerie d’Etat sont
 susceptibles d’opposition. Au surplus, la protection juridique est régie par les
-dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1). *
+dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)3). *
 
 8 Dispositions transitoires et finales
 Art. 29
@@ -660,6 +650,14 @@ Art. 30
 Prescriptions d'exécution
 1
 Le Conseil-exécutif édicte les prescriptions d'exécution de la présente loi.
+3)
+
+RSB 155.21
+
+13
+
+641.1
+
 Art. 31
 Entrée en vigueur
 1
@@ -677,24 +675,18 @@ Les contrats et les décisions octroyant des subventions cantonales qui ont ét�
 respectivement conclus et rendues avant l’entrée en vigueur de la présente
 modification seront adaptés au nouveau droit pour autant et dès que les dispositions du contrat ou de la décision le permettent.
 
-1)
-
-RSB 155.21
-
-641.1
 Berne, le 16 septembre 1992
 
 ACE n° 746 du 9 mars 1994:
 entrée en vigueur le 1er juin 1994
 
-14
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
 
-15
-
 641.1
+
+14
 
 Tableau des modifications par date de décision
 Décision
@@ -915,7 +907,7 @@ introduit
 16-079
 16-079
 
-641.1
+15
 Décision
 09.09.2015
 09.09.2015
@@ -932,8 +924,12 @@ Décision
 09.09.2015
 09.09.2015
 21.03.2018
+24.01.2020
+24.01.2020
+24.01.2020
+24.01.2020
 
-16
+641.1
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -950,6 +946,10 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -972,6 +972,10 @@ Art. T1-1
 Art. T1-2
 Annexe 1
 Annexe 1
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
 
 introduit
 modifié
@@ -988,6 +992,10 @@ introduit
 introduit
 Contenu modifié
 Contenu modifié
+titre modifié
+modifié
+modifié
+modifié
 
 16-079
 16-079
@@ -1004,10 +1012,14 @@ Contenu modifié
 16-079
 16-079
 18-062
-
-17
+20-013
+20-013
+20-013
+20-013
 
 641.1
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -1024,6 +1036,10 @@ Art. 5 al. 1a
 Art. 7a
 Art. 8 al. 4
 Art. 8 al. 5
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 1, a
@@ -1051,10 +1067,6 @@ Art. 18 al. 1
 Art. n19
 Titre 5
 Art. 19
-Art. 20a
-Art. 21
-Art. 21 al. 1
-Art. 22 al. 1
 
 16.09.1992
 09.09.2015
@@ -1066,6 +1078,10 @@ Art. 22 al. 1
 09.09.2015
 09.09.2015
 09.09.2015
+24.01.2020
+24.01.2020
+24.01.2020
+24.01.2020
 09.09.2015
 09.09.2015
 09.09.2015
@@ -1093,10 +1109,6 @@ Art. 22 al. 1
 09.09.2015
 19.04.2004
 19.04.2004
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
 
 Entrée en vigueur
 01.06.1994
@@ -1109,6 +1121,10 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1136,10 +1152,6 @@ Entrée en vigueur
 01.01.2017
 01.01.2005
 01.01.2005
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Modification
 
@@ -1157,35 +1169,35 @@ introduit
 introduit
 titre modifié
 modifié
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-abrogé
-introduit
-modifié
-introduit
-introduit
-introduit
 modifié
 modifié
-introduit
-abrogé
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-abrogé
-abrogé
-introduit
 titre modifié
 modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+abrogé
+introduit
 modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+abrogé
 
 94-27
 16-079
@@ -1197,6 +1209,10 @@ modifié
 16-079
 16-079
 16-079
+20-013
+20-013
+20-013
+20-013
 16-079
 16-079
 16-079
@@ -1224,19 +1240,19 @@ modifié
 16-079
 04-71
 04-71
-16-079
-16-079
-16-079
-16-079
+
+17
 
 641.1
-
-18
 
 Elément
 
 Décision
 
+Art. 20a
+Art. 21
+Art. 21 al. 1
+Art. 22 al. 1
 Art. 22 al. 2
 Art. 28 al. 1
 Titre T1
@@ -1254,6 +1270,10 @@ Annexe 1
 Annexe 1
 
 09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
 10.04.2008
 09.09.2015
 09.09.2015
@@ -1270,6 +1290,10 @@ Annexe 1
 21.03.2018
 
 Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2009
 01.01.2017
@@ -1290,6 +1314,10 @@ Modification
 
 Référence ROB
 
+introduit
+titre modifié
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -1306,6 +1334,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+16-079
+16-079
+16-079
+16-079
 16-079
 08-109
 16-079
