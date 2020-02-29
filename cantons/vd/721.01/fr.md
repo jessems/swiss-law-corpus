@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "721.01"
 title: "LOI sur la police des eaux dépendant du domaine public"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/183699/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/209731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19706"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.11.2012 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 15.10.2021
 
 LOI
 sur la police des eaux dépendant du domaine public
@@ -21,7 +21,6 @@ sur la police des eaux dépendant du domaine public
 du 3 décembre 1957
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Chapitre I
@@ -44,7 +43,6 @@ remédier aux effets de ces accidents.
 3 Ses dispositions de police sont applicables aux lacs et rivages dépendant du domaine public.
 
 [A] Loi fédérale du 21.06.1991 sur l'aménagement des cours d'eau (RS 721.100)
-
 [B] Ordonnance du 02.11.1994 sur l'aménagement des cours d'eau (RS 721.100.1)
 
 Art. 2
@@ -94,7 +92,7 @@ d'eau, notamment par des mesures de renaturation.
 
 2 Elles délimitent l'espace cours d'eau conformément aux directives et recommandations de la
 
-Confédération et du service en charge du domaine des eaux (ci-après : le service) [C] .
+Confédération et du service en charge du domaine des eaux (ci-après : le service) .
 
 3 A défaut de délimitation expresse, l'espace cours d'eau est réputé s'étendre à 10 mètres de part et
 
@@ -102,8 +100,6 @@ d'autre du domaine public de l'eau, à moins que les circonstances ne commandent
 distance supérieure, au vu des recommandations de la Confédération.
 
 4 L'espace cours d'eau est défini en tenant compte des contraintes locales, notamment du milieu bâti.
-
-[C] Actuellement Direction générale de l'environnement
 
 Art. 2b
 
@@ -117,9 +113,9 @@ d'affectation, ou lorsque les circonstances l'exigent.
 3 Les autorités définissent l'affectation et l'utilisation du sol de manière compatible avec toutes les
 
 fonctions de l'espace cours d'eau, notamment avec les processus hydrodynamiques.
-4 L'article 77 LATC [D] est réservé.
+4 L'article 77 LATC [C] est réservé.
 
-[D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 2c
 
@@ -135,17 +131,17 @@ reconstitué.
 
 3 Le lit et les rives sont aménagés de façon à ce que :
 
+a.
+
 11
 13
+
+ils puissent accueillir une faune et une flore diversifiées ;
 
 Modifié par la loi du 18.11.2008 entrée en vigueur le 01.02.2009
 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
 
 2
-
-a.
-
-ils puissent accueillir une faune et une flore diversifiées ;
 
 b.
 
@@ -210,6 +206,10 @@ Entretien des cours d'eau et des ouvrages de protection 11
 
 contre les crues, en particulier en ce qui concerne la capacité d'écoulement et la protection contre les
 glissements de terrain.
+2 Les autorités compétentes du domaine public de l'eau veillent à une gestion appropriée et
+
+coordonnée de la végétation dans l'espace cours d'eau. Hors du domaine public de l'eau, cette gestion
+incombe en principe aux détenteurs des fonds riverains.
 
 11
 
@@ -217,10 +217,6 @@ Modifié par la loi du 18.11.2008 entrée en vigueur le 01.02.2009
 
 3
 
-2 Les autorités compétentes du domaine public de l'eau veillent à une gestion appropriée et
-
-coordonnée de la végétation dans l'espace cours d'eau. Hors du domaine public de l'eau, cette gestion
-incombe en principe aux détenteurs des fonds riverains.
 3 Une attention particulière doit être portée à la préservation des milieux naturels, ainsi que de la faune,
 
 notamment aquatique.
@@ -257,10 +253,10 @@ Art. 3
 
 Autorités ; service spécialisé 11, 13
 
-1 Le département en charge de l'environnement (ci-après : le département) [E] exerce, sous la haute
+1 Le département en charge de l'environnement (ci-après : le département) [D] exerce, sous la haute
 
 surveillance du Conseil d'Etat, la police des eaux publiques, avec le concours des municipalités dont les
-compétences sont fixées par la présente loi et par son règlement d'exécution [F] .
+compétences sont fixées par la présente loi et par son règlement d'exécution [E] .
 2 Le service exerce la police des eaux et la surveillance en matière d'aménagement des eaux, de
 
 renaturation et d'entretien de l'espace cours d'eau.
@@ -274,6 +270,9 @@ communales.
 
 en matière d'aménagement du territoire, de protection de la nature et de l'environnement, ainsi que des
 inventaires de protection.
+6 En matière de renaturation, il s'assure la collaboration du service en charge des domaines forêts,
+
+faune et nature.
 
 11
 13
@@ -283,13 +282,10 @@ Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
 
 4
 
-6 En matière de renaturation, il s'assure la collaboration du service en charge des domaines forêts,
+[D]
 
-faune et nature.
-
-[E] Actuellement Département du territoire et de l'envrionnement
-
-[F] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
+Voir l'organigramme de l'Etat de Vaud
+[E] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
 
 Art. 4
 
@@ -301,9 +297,9 @@ canton en secteurs dont il fixe le nombre et l'étendue.
 
 2 A la tête de chacun d'eux est placé un chef de secteur des lacs et cours d'eau dont les tâches sont
 
-définies par le règlement [F] .
+définies par le règlement [E] .
 
-[F] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
+[E] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
 
 Art. 5
 
@@ -435,17 +431,15 @@ Travaux soumis à autorisation ; régime ; modalités de l'autorisation 9, 11, 1
 
 1 Sont subordonnés à l'autorisation préalable du département :
 
-5
-10
-9
-11
-13
-
 Modifié par la loi du 27.05.1975 entrée en vigueur le 10.06.1975
 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+9
 Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 18.11.2008 entrée en vigueur le 01.02.2009
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+11 Modifié par la loi du 18.11.2008 entrée en vigueur le 01.02.2009
+13 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+5
+
+10
 
 6
 
@@ -497,12 +491,11 @@ applicables par analogie, sous réserve de la durée maximale pour laquelle la s
 qui est de 5 ans, sauf pour les entreprises de correction fluviale.
 5 Demeure réservée la publication prévue par la loi fédérale du 1er juillet 1966 sur la protection de la
 
-nature et du paysage (LPN) [G] , la loi fédérale du 21 juin 1991 sur la pêche (LFSP) [H] , la loi fédérale
-du 4 octobre 1991 sur les forêts (LFo) [I] .
-[G] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
-[H] Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
-
-[I] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
+nature et du paysage (LPN) [F] , la loi fédérale du 21 juin 1991 sur la pêche (LFSP) [G] , la loi fédérale
+du 4 octobre 1991 sur les forêts (LFo) [H] .
+[F] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
+[G] Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+[H] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 Art. 12a
 
@@ -520,11 +513,11 @@ Modifié par la loi du 13.12.1989 entrée en vigueur le 01.04.1990
 
 2 La procédure est fixée par les articles 121 à 123 de la loi du 4 décembre 1985 sur l'aménagement du
 
-territoire et les constructions [D] pour les travaux soumis à autorisation de construire. Tous autres
+territoire et les constructions [C] pour les travaux soumis à autorisation de construire. Tous autres
 travaux modifiant les conditions hydrologiques naturelles autorisés ou prévus dans le cadre de
 procédures distinctes sont soumis aux dispositions du premier alinéa et de l'article 12b de la présente
 loi.
-[D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 12b
 
@@ -534,7 +527,7 @@ Conditions de l'autorisation 7
 
 sol. Si ces eaux ne peuvent être réinfiltrées pour des raisons hydrogéologiques impérieuses, elles
 peuvent être évacuées par le réseau des canalisations publiques prévu par l'article 21 de la loi du 17
-septembre 1974 sur la protection des eaux contre la pollution [J] .
+septembre 1974 sur la protection des eaux contre la pollution [I] .
 
 2 L'autorisation de déversement des eaux claires par des canalisations dans un cours d'eau est délivrée
 
@@ -545,7 +538,7 @@ déversements existants à l'amont et des conditions d'écoulement à l'aval.
 
 rétention ou de zones inondables.
 
-[J] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[I] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
 
 Art. 12c
 
@@ -690,11 +683,11 @@ compétence au chef du département pour les objets de moindre importance tels q
 règlement d'application.
 
 2 Elle est dotée de la personnalité morale. Elle est exonérée de tous impôts cantonaux et communaux.
-3 La loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents [K] est
+3 La loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents [J] est
 
 applicable par analogie aux dommages causés par l'entreprise.
 
-[K] Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents (BLV 170.11)
+[J] Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents (BLV 170.11)
 
 Art. 20
 
@@ -735,15 +728,13 @@ c.
 
 les ponts des routes cantonales.
 
-8
-9
-4
-13
-
 Modifié par la loi du 21.06.1993 entrée en vigueur le 31.08.1993
 Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
+4
 Modifié par la loi du 28.02.1968 entrée en vigueur le 01.01.1968
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+13 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+8
+9
 
 10
 
@@ -753,8 +744,8 @@ communaux sont remis aux autorités communales qui pourvoient à leur entretien.
 
 3 Après déduction des subventions, les ponts des routes cantonales sont soumis, en ce qui concerne
 
-leurs frais de construction et d'entretien, aux dispositions de la loi sur les routes [L] .
-[L] Loi du 10.12.1991 sur les routes (BLV 725.01)
+leurs frais de construction et d'entretien, aux dispositions de la loi sur les routes [K] .
+[K] Loi du 10.12.1991 sur les routes (BLV 725.01)
 
 Art. 23
 
@@ -763,8 +754,8 @@ Art. 23
 1 Lorsqu'un cours d'eau constitue la limite du territoire communal et que sa correction entraîne un
 
 déplacement du milieu de son lit, une nouvelle limite territoriale est fixée conformément aux
-dispositions de la loi sur les communes [M] .
-[M] Loi du 28.02.1956 sur les communes (BLV 175.11)
+dispositions de la loi sur les communes [L] .
+[L] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
 Section II
 Art. 24
@@ -812,28 +803,25 @@ Expropriation 1
 
 ses travaux. L'expropriation est régie:
 
-5
-9
-13
-1
-
 Modifié par la loi du 27.05.1975 entrée en vigueur le 10.06.1975
 Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+13 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+1
 Modifié par la loi du 26.05.1958 entrée en vigueur le 03.06.1958
+5
+9
 
 11
 
 a.
 
-par la loi fédérale sur l'expropriation [N] pour les cas visés par la loi fédérale sur la police des eaux [O] ;
+par la loi fédérale sur l'expropriation [M] pour les cas visés par la loi fédérale sur la police des eaux [N] ;
 
 b.
 
 par la loi vaudoise sur l'expropriation pour cause d'intérêt public pour tous les autres cas.
-[N] Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
-
-[O] Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)
+[M] Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
+[N] Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)
 
 Art. 28
 
@@ -865,14 +853,16 @@ Section III
 Art. 30
 
 Financement
-Subvention 8, 9, 13
+Subvention 8, 9, 13, 14
 
 1 Le service octroie une subvention aux entreprises de correction fluviale, à titre d'indemnités, sous
 
-forme de prestations financières, afin de participer au financement de leurs tâches. Le taux de cette
-subvention est de 40 % du montant total des dépenses.
+forme de prestations financières, afin de participer au financement de leurs tâches. La subvention
+couvre la totalité du périmètre intéressé au sens de l'article 33.
+1bis Le taux de cette subvention est de 60 % du montant total des dépenses.
 2…
 3…
+
 4 La demande de subvention est adressée par écrit au service, accompagnée de tous les documents
 
 utiles ou requis, notamment un devis.
@@ -881,21 +871,21 @@ utiles ou requis, notamment un devis.
 
 qui en arrête le montant maximum. Sont fixées, notamment, les activités concernées ainsi que les
 conditions et les charges auxquelles la subvention est subordonnée. Elle peut être renouvelée.
+
+Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
+Modifié par la loi du 21.06.1993 entrée en vigueur le 31.08.1993
+13 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+14 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+9
+8
+
+12
+
 6 En cas de subventions versées suite à des mesures ou à des travaux entrepris en urgence, la
 
 demande de subvention est adressée au service dès que le montant des dépenses est chiffrable de
 manière à ce que la décision d'octroi puisse être rendue. Dans les cas de minime importance, cette
 procédure est remplacée par l'accord du chef du secteur.
-
-9
-8
-13
-
-Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 21.06.1993 entrée en vigueur le 31.08.1993
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-
-12
 
 Art. 30a
 
@@ -914,9 +904,9 @@ Obligation de renseigner 13
 
 1 L'entreprise de correction fluviale est soumise à l'obligation de renseigner, conformément à
 
-l'article 19 de la loi sur les subventions [P] .
+l'article 19 de la loi sur les subventions [O] .
 
-[P] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[O] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 30c
 
@@ -924,47 +914,26 @@ Suppression ou réduction 13
 
 1 Le service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux
 
-conditions des articles 29 à 31 de la loi sur les subventions [P] .
-[P] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+conditions des articles 29 à 31 de la loi sur les subventions [O] .
+[O] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 31
 
-Subvention complémentaire 8, 9, 13
+... 8, 9, 13, 14
 
-1 Le service octroie une subvention complémentaire aux entreprises de correction fluviale, à titre
+1 ...
+2 ...
 
-d'indemnités, sous forme de prestations pécuniaires, afin de participer au financement de leurs tâches.
-Cette subvention couvre la causalité amont ainsi que la causalité et les avantages avals existants en
-dehors du périmètre intéressé au sens de l'article 33.
-2 Le taux moyen de cette subvention est calculé sur le montant total des dépenses, sur la base du taux
-
-attribué à chaque commune intéressée en fonction :
 a.
 
-de la participation financière aux travaux qui est établie conformément aux articles 35 et suivants et
-qui lui incombe avant déduction des subventions ;
+...
 
 b.
 
-de sa capacité financière.
+...
 
-3 Le règlement d'application [F] définit un barème fixant le taux de subventionnement des communes
-
-selon leur capacité financière.
-
-4 Les articles 30, alinéas 4 à 6 et 30a à 30d sont applicables par analogie.
-
-[F] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
-
-13
-8
-9
-
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-Modifié par la loi du 21.06.1993 entrée en vigueur le 31.08.1993
-Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
-
-13
+3 ...
+4 ...
 
 Art. 32
 
@@ -974,6 +943,16 @@ Contribution du périmètre 13
 
 Confédération sont supportées par le périmètre intéressé.
 
+Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+Modifié par la loi du 21.06.1993 entrée en vigueur le 31.08.1993
+9
+Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
+14 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+13
+8
+
+13
+
 2 Cette participation financière ne peut pas être inférieure au 5 % des dépenses de l'entreprise de
 
 correction fluviale, sauf situation exceptionnelle.
@@ -982,7 +961,7 @@ Section IV
 Art. 33
 
 Périmètre intéressé
-Définition 9
+Définition 9, 14
 
 1 Le périmètre intéressé comprend le territoire des communes sur lequel sont réalisés les travaux de
 
@@ -1008,6 +987,17 @@ c.
 subissent un inconvénient direct ou indirect des travaux de correction fluviale, notamment par la
 création de zones inondables.
 
+3 Le périmètre intéressé comprend exceptionnellement le territoire d'autres communes que celles
+
+prévues à l'alinéa 1, si celles-là retirent un avantage important des travaux de correction fluviale :
+a.
+
+par la baisse du niveau de danger ou ;
+
+b.
+
+par l'assainissement du sol conduisant à rendre ou maintenir un terrain constructible.
+
 Art. 34
 
 Commission de classification
@@ -1032,14 +1022,14 @@ sous-périmètres dont les parts contributives sont différentes les unes des au
 est justifiée notamment lorsqu'il s'agit:
 a.
 
-13
 9
+14
 
 d'attribuer la part des dépenses résultant de travaux spéciaux aux seuls terrains qui en
 profitent;
 
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
 Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
 
 14
 
@@ -1192,11 +1182,11 @@ Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
 
 charge une commission de classification ad hoc de statuer sur le fond.
 
-4 Les règles de la procédure sont fixées pour le surplus par le règlement d'application [F] de la présente
+4 Les règles de la procédure sont fixées pour le surplus par le règlement d'application [E] de la présente
 
 loi.
 
-[F] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
+[E] Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public (BLV 721.01.1)
 
 Section V
 Art. 44
@@ -1207,7 +1197,7 @@ Hypothèque légale 3, 12
 1 Les contributions périmétriques dues pour les travaux prévus aux articles 17, 48 et 49 de la présente
 
 loi sont garanties par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire
-vaudois [Q] .
+vaudois [P] .
 2 Pour les contributions prévues à l'article 17 précité, la durée de l'hypothèque légale est de vingt ans.
 3 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition
 
@@ -1216,11 +1206,10 @@ la garantie. La réquisition est accompagnée d'une copie du tableau de réparti
 l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 4 Les bordereaux de contribution ont force exécutoire au sens de l'article 80 de la loi fédérale sur la
 
-poursuite pour dettes et la faillite [R] .
+poursuite pour dettes et la faillite [Q] .
 
-[Q] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-[R] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[P] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[Q] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 45
 
@@ -1236,6 +1225,14 @@ les versements subséquents des propriétaires intéressés.
 
 avisée.
 
+3
+12
+
+Modifié par la loi du 27.02.1963 entrée en vigueur le 01.04.1963
+Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+
+17
+
 Art. 46
 
 Travaux demandés par les syndicats d'améliorations foncières 2
@@ -1246,18 +1243,8 @@ un syndicat d'améliorations foncières ou si de tels travaux doivent être exé
 remaniement parcellaire, la participation incombant au périmètre, déduction faite de la contribution
 communale, au sens de l'article 40, est supportée par le syndicat d'améliorations foncières. Elle est
 répartie entre les propriétaires par la commission de classification de ce syndicat, conformément aux
-critères de la loi sur les améliorations foncières [S] .
-3
-12
-2
-
-Modifié par la loi du 27.02.1963 entrée en vigueur le 01.04.1963
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 29.11.1961 entrée en vigueur le 01.01.1962
-
-17
-
-[S] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+critères de la loi sur les améliorations foncières [R] .
+[R] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
 
 Art. 47
 
@@ -1309,9 +1296,11 @@ Cours d'eau corrigé 6
 
 1 Les frais d'entretien des cours d'eau corrigés sont entièrement supportés par l'Etat.
 
+2
 13
 6
 
+Modifié par la loi du 29.11.1961 entrée en vigueur le 01.01.1962
 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
 Modifié par la loi du 23.11.1982 entrée en vigueur le 01.01.1983
 
@@ -1352,12 +1341,12 @@ Contraventions 11
 
 récidive, le maximum de l'amende est porté à CHF 30'000.-.
 
-2 La poursuite a lieu conformément à la loi sur la répression des contraventions [T] .
+2 La poursuite a lieu conformément à la loi sur la répression des contraventions [S] .
 3 Les condamnations prononcées sont sans préjudice de l'obligation du contrevenant d'effectuer la
 
 réparation du dommage causé et, en cas d'inexécution, du droit de l'Etat de la faire exécuter aux frais
 du contrevenant.
-[T] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[S] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 52
 
@@ -1369,7 +1358,7 @@ Art. 53
 
 Art. 53a
 
-Dispositions transitoires de la loi du 09.09.2003[U]
+Dispositions transitoires de la loi du 09.09.2003[T]
 
 1 La présente loi ne s'applique pas aux entreprises de correction fluviale constituées avant le 1er
 
@@ -1379,23 +1368,19 @@ octobre 2003.
 
 domaine public est abrogée.
 
-4
-9
-13
-11
-12
-3
-
 Modifié par la loi du 28.02.1968 entrée en vigueur le 01.01.1968
 Modifié par la loi du 09.09.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-Modifié par la loi du 18.11.2008 entrée en vigueur le 01.02.2009
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+13 Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+11 Modifié par la loi du 18.11.2008 entrée en vigueur le 01.02.2009
+12 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+3
 Modifié par la loi du 27.02.1963 entrée en vigueur le 01.04.1963
+4
+9
 
 19
 
-[U] Correspond aux articles 2 et 4 de la loi modifiante du 09.09.2003
+[T] Correspond aux articles 2 et 4 de la loi modifiante du 09.09.2003
 
 Art. 54
 
