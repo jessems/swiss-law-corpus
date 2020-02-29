@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/57914/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 892a
 Sozialhilfeverordnung
 (SHV)
-vom 24. November 2015 (Stand 1. Januar 2017)
+vom 24. November 2015 (Stand 1. März 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 18 Absatz 2, 30 Absatz 1, 31 Absätze 1 und 2, 32 und 45 Unterabsatz
@@ -263,7 +263,7 @@ angerechnete Beträge zu vermindern. Für die Berechnung des Anspruchs auf wirts
 wirtschaftliche Sozialhilfe bezogen wird, massgebend.
 5
 
-Vorbehalten bleibt das Recht auf Hilfe in Notlagen gemäss Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 11.
+Vorbehalten bleibt das Recht auf Hilfe in Notlagen gemäss Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 199911.
 
 § 14
 
@@ -307,7 +307,8 @@ mehr nachgewiesen ist.
 Meldung an die kostenersatzpflichtige Einwohnergemeinde
 Ist die Aufenthaltsgemeinde nicht kostenpflichtig (§ 33 Sozialhilfegesetz) oder hat eine
 Luzerner Einwohnergemeinde die wirtschaftliche Sozialhilfe als Vorleistung gewährt
-(§ 16 Abs. 4 Sozialhilfegesetz), meldet der Sozialdienst innert 60 Tagen seit der Gewährung der sofortigen Hilfe oder der wirtschaftlichen Sozialhilfe den Entscheid dem Sozialdienst der kostenersatzpflichtigen Luzerner Wohnsitzgemeinde (§ 35 Abs. 2 und 3 Sozialhilfegesetz).
+(§ 16 Abs. 4 Sozialhilfegesetz), meldet der Sozialdienst innert 60 Tagen seit der Gewährung der sofortigen Hilfe oder der wirtschaftlichen Sozialhilfe den Entscheid dem Sozialdienst der kostenersatzpflichtigen Luzerner Wohnsitzgemeinde (§ 35 Abs. 2 und 3
+Sozialhilfegesetz).
 1
 
 2
@@ -528,38 +529,57 @@ diese offensichtlich nicht den vereinbarten Unterhaltsbeiträgen, kann die Bevor
 § 29
 
 Einkommensgrenze
-Kein Anspruch auf Bevorschussung besteht, wenn das massgebende Einkommen
+Der Anspruch auf Bevorschussung reduziert sich gemäss § 29a Absatz 1, wenn das
+massgebende Einkommen *
 a.
 des Elternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, 33 000
 Franken pro Jahr übersteigt oder
-b.
-des eingetragenen Partners oder der eingetragenen Partnerin oder des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, 50 000 Franken pro
-Jahr übersteigt oder
-c.
-des Partners oder der Partnerin eines stabilen Konkubinats und des Elternteils, in
+b. * des eingetragenen Partners oder der eingetragenen Partnerin oder des Stiefelternteils und des Elternteils, in deren Haushalt das unterhaltsberechtigte Kind lebt,
+50 000 Franken pro Jahr übersteigt oder
+c. * des Partners oder der Partnerin eines stabilen Konkubinats und des Elternteils, in
 deren Haushalt das unterhaltsberechtigte Kind lebt, gesamthaft 50 000 Franken
-pro Jahr übersteigt.
+pro Jahr übersteigt oder
+d. * des volljährigen Kindes 16 800 Franken pro Jahr übersteigt.
 2
-Für jedes Kind, das vom Elternteil, vom eingetragenen Partner oder von der eingetragenen Partnerin, vom Partner oder von der Partnerin eines stabilen Konkubinats oder
-vom Stiefelternteil unterhalten wird, erhöhen sich die in Absatz 1 festgesetzten Einkommensgrenzen um 10 000 Franken pro Jahr.
+…*
 1
 
+3
+
+Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss
+Steuergesetz vom 22. November 199914. *
 13
+14
 
 SR 272
+SRL Nr. 620
 
 Nr. 892a
 
 11
 
-3
-
-Zur Bestimmung des massgebenden Einkommens im Sinn von Absatz 1 ist vom Reineinkommen nach dem Steuergesetz vom 22. November 199914 auszugehen. Hinzuzuzählen sind 20 Prozent des Reinvermögens nach dem Steuergesetz. Massgebend ist die letzte Steuerveranlagung. Bevorschusste Unterhaltsbeiträge sind abzuziehen.
 4
 
 Weichen die tatsächlichen Verhältnisse bei der Einreichung des Gesuchs oder während
 der Bevorschussung um mehr als 15 Prozent vom massgebenden Einkommen gemäss
 der letzten Steuerveranlagung ab, werden die tatsächlichen Verhältnisse berücksichtigt.
+5
+
+Liegt bei volljährigen Kindern ab Beginn der Steuerperiode, in der sie volljährig
+geworden sind, noch keine rechtskräftige Steuerveranlagung vor, sind die tatsächlichen
+Verhältnisse zu berücksichtigen. *
+
+§ 29a *
+
+Teilbevorschussung
+Übersteigt das massgebende Einkommen die Einkommensgrenzen gemäss § 29, reduziert sich die Bevorschussung um mindestens 40 Prozent des massgebenden Einkommens über der anwendbaren Einkommensgrenze. Dieser Prozentsatz steigt für jeden
+Franken des massgebenden Einkommens über der Einkommensgrenze um 0,0015 Prozentpunkte an.
+1
+
+2
+
+Liegt der Anspruch auf Bevorschussung unter 100 Franken pro Jahr und pro Kind, wird
+der Betrag nicht ausbezahlt.
 
 § 30
 
@@ -587,32 +607,23 @@ Unterlagen zum Gesuch
 Dem Gesuch sind folgende Unterlagen beizufügen:
 a.
 ein Rechtstitel gemäss § 28,
-b.
-der Schriftenempfangsschein,
-c.
-die letzte Steuerveranlagung und das Doppel der letzten Steuererklärung des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen
-Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in dessen oder deren Haushalt das unterhaltsberechtigte Kind lebt,
-d.
-der aktuellste Lohnausweis des Elternteils, des Stiefelternteils, des eingetragenen
-Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in dessen oder deren Haushalt das unterhaltsberechtigte
-Kind lebt,
-e.
-allfällige Unterlagen über das Einkommen und Vermögen des unterhaltsberechtigten Kindes,
+b. * …
+c. * die letzte Steuerveranlagung und das Doppel der letzten Steuererklärung sämtlicher Personen, deren Einkommen gemäss § 29 Absatz 1 bei der Berechnung des
+massgebenden Einkommens zu berücksichtigen sind,
+d. * die aktuellsten Lohnabrechnungen sämtlicher Personen, deren Einkommen gemäss § 29 Absatz 1 bei der Berechnung des massgebenden Einkommens zu berücksichtigen sind,
+e. * allfällige Unterlagen über das Einkommen und Vermögen des unterhaltsberechtigten minderjährigen Kindes,
 f.
 eine Aufstellung über die nicht geleisteten Unterhaltsbeiträge,
-g.
-die in § 33 genannten Unterlagen.
-2
-Der Sozialdienst kann weitere Unterlagen verlangen.
 1
-
-14
-
-SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 12
 
 Nr. 892a
+
+g.
+die in § 33 genannten Unterlagen.
+2
+Der Sozialdienst kann weitere Unterlagen verlangen.
 
 § 33
 
@@ -667,7 +678,6 @@ Rechnung gestellt werden (§ 62 Abs. 3 Sozialhilfegesetz), bis zum 30. Juni 2018
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2016 in Kraft. Sie ist zu veröffentlichen.
-
 SR 220
 G 1990 471 (SRL Nr. 892a)
 
@@ -679,22 +689,82 @@ Nr. 892a
 Element
 Erlass
 § 3 Abs. 1
+§ 29 Abs. 1
+§ 29 Abs. 1, b.
+§ 29 Abs. 1, c.
+§ 29 Abs. 1, d.
+§ 29 Abs. 2
+§ 29 Abs. 3
+§ 29 Abs. 5
+§ 29a
+§ 32 Abs. 1, b.
+§ 32 Abs. 1, c.
+§ 32 Abs. 1, d.
+§ 32 Abs. 1, e.
 
 Beschlussdatum
 24.11.2015
 30.08.2016
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
 
 Inkrafttreten
 01.01.2016
 01.01.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 
 Fundstelle G
 G 2015 273
 G 2016-38
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
 
 14
 
@@ -704,19 +774,79 @@ Nr. 892a
 Beschlussdatum
 24.11.2015
 30.08.2016
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
 
 Inkrafttreten
 01.01.2016
 01.01.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Erlass
 § 3 Abs. 1
+§ 29 Abs. 1
+§ 29 Abs. 1, b.
+§ 29 Abs. 1, c.
+§ 29 Abs. 1, d.
+§ 29 Abs. 2
+§ 29 Abs. 3
+§ 29 Abs. 5
+§ 29a
+§ 32 Abs. 1, b.
+§ 32 Abs. 1, c.
+§ 32 Abs. 1, d.
+§ 32 Abs. 1, e.
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 
 Fundstelle G
 G 2015 273
 G 2016-38
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
+G 2020-009
