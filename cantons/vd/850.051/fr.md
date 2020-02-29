@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/183999/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/211254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 (Actuelle)
-Document généré le : 28.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 01.01.2022
 
 LOI
 sur l'action sociale vaudoise
@@ -23,10 +23,8 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 vu les articles 12, 41, 115 de la Constitution fédérale [A]
 vu l'article 60 de la Constitution du canton de Vaud [B]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
-[A] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-
+[A] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 [B] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
 Titre I
@@ -46,10 +44,9 @@ social et le revenu d'insertion (ci-après : RI).
 3 Elle définit également les conditions d'octroi et le contenu du droit à l'aide dans les situations de
 
 détresse au sens des articles 12 de la Constitution fédérale [A] , 33 et 34 de la Constitution vaudoise du
-14 avril 2003 [C] (ci-après : aide d'urgence).
-[A] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-
-[C] Constitution du canton de Vaud du 14.03.2003 (BLV 101.01)
+14 avril 2003[B] (ci-après : aide d'urgence).
+[A] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[B] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
 2
 
@@ -63,11 +60,11 @@ Catégorisation des prestations 2
 
 1 Selon la catégorisation des prestations prévues par l'article 3 de la loi sur l'organisation et le
 
-financement de la politique sociale (ci-après : LOF) [D] , l'aide d'urgence et la prestation financière du RI
+financement de la politique sociale (ci-après : LOF) [C] , l'aide d'urgence et la prestation financière du RI
 sont des prestations absolues, les mesures d'insertion sociale du RI et d'appui social sont des
 prestations relatives, alors que les mesures de prévention peuvent constituer des prestations relatives
 ou optionnelles.
-[D] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[C] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Art. 3
 
@@ -93,10 +90,10 @@ canton.
 
 2 La présente loi ne s'applique pas aux personnes visées par la loi sur l'aide aux requérants d'asile et à
 
-certaines catégories d'étrangers [E] et aux ressortissants communautaires à la recherche d'un emploi et
+certaines catégories d'étrangers [D] et aux ressortissants communautaires à la recherche d'un emploi et
 titulaires d'une autorisation de séjour de courte durée, à l'exception des dispositions relatives à l'aide
 d'urgence.
-[E] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
+[D] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
 
 142.21)
 
@@ -146,9 +143,7 @@ Autorités compétentes
 
 1 Sous réserve des compétences du Conseil de politique sociale, le département chargé des affaires
 
-sociales (ci-après : le département) [F] est l'autorité compétente pour définir et organiser l'action
-sociale.
-
+sociales (ci-après : le département)[E] est l'autorité compétente pour définir et organiser l'action sociale.
 2 L'action sociale est appliquée par le département, les communes, les associations de communes, le
 
 Centre social cantonal, le Centre social d'intégration des réfugiés et les organes délégataires.
@@ -156,12 +151,12 @@ Centre social cantonal, le Centre social d'intégration des réfugiés et les or
 
 communal, respectivement au Centre social régional (ci-après : CSR) ou au Centre social
 intercommunal (ci-après : CSI).
-4 Les compétences du Département de l'économie (ci-après : DEC) en matière d'insertion
 
-professionnelle fondées sur la loi sur l'emploi et l'aide aux chômeurs [G] sont réservées.
-[F] Département de la santé et de l'action sociale
+4 Les compétences du Département de l'économie (ci-après : DEC)[E] en matière d'insertion
 
-[G] Actuellement loi du 05.07.2005 sur l'emploi (BLV 822.11)
+professionnelle fondées sur la loi sur l'emploi et l'aide aux chômeurs[F] sont réservées.
+[E] Voir l'organigramme de l'Etat de Vaud
+[F] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Art. 6
 
@@ -177,17 +172,13 @@ concernées.
 
 3 Les communes sont autorisées à se regrouper en associations de communes, au sens des articles
 
-112 et suivants de la loi sur les communes [H] .
+112 et suivants de la loi sur les communes[G] .
 
 4 Lorsqu'une commune forme à elle seule une région ou qu'elle n'entend pas s'associer avec les autres
 
 communes de la RAS, les tâches résultant de la présente loi sont exercées par la commune en lieu et
 place de l'association de communes. L'article 126a de la loi sur les communes est réservé.
-[H] Actuellement loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes
-
-handicapées (BLV 417.51)
-
-3
+[G] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
 Titre II
 
@@ -203,10 +194,18 @@ Compétences générales 11, 12
 
 1 Le département :
 
+11
+12
+
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+3
+
 a.
 
 veille en tant qu'autorité de surveillance, à l'application conforme de la présente loi ; les dispositions
-des articles 137 et suivants de la loi sur les communes s'appliquent par analogie ;
+des articles 137 et suivants de la loi sur les communes[G] s'appliquent par analogie ;
 
 b.
 
@@ -224,7 +223,7 @@ collabore avec les partenaires publics et privés et veille à une bonne coordin
 
 e.
 
-organise, avec le Service de l'emploi (ci-après : SDE) la collaboration des Offices régionaux de
+organise, avec le Service de l'emploi (ci-après : SDE)[E] la collaboration des Offices régionaux de
 placement (ci-après : ORP) avec les autorités d'application en matière d'insertion ;
 
 f.
@@ -238,7 +237,7 @@ communes, celle des autorités d'application pour l'exécution de la présente l
 
 h.
 
-exerce l'action alimentaire conformément aux articles 289, alinéa 2 et 329, alinéa 3 du Code civil ;
+exerce l'action alimentaire conformément aux articles 289, alinéa 2 et 329, alinéa 3 du Code civil[H] ;
 
 i.
 
@@ -278,14 +277,6 @@ p.
 
 désigne le médecin-conseil compétent pour conseiller et renseigner les autorités d'application ;
 
-11
-12
-
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-4
-
 q.
 
 pilote le dispositif cantonal d'enquête et coordonne l'activité des enquêteurs ;
@@ -293,6 +284,12 @@ pilote le dispositif cantonal d'enquête et coordonne l'activité des enquêteur
 r.
 
 préavise sur l'engagement des enquêteurs et confirme leur licenciement.
+
+[E] Voir l'organigramme de l'Etat de Vaud
+[G] Loi du 28.02.1956 sur les communes (BLV 175.11)
+[H] Code civil suisse du 10 décembre 1907, RS 210
+
+4
 
 Art. 8
 
@@ -316,12 +313,13 @@ l'aide aux victimes d'infractions ;
 d.
 
 l'aide aux personnes rapatriées au sens de l'article 30 de la loi fédérale du 26 septembre 2014 sur
-les personnes et les institutions suisses à l'étranger (LSEtr) .
+les personnes et les institutions suisses à l'étranger (LSEtr) [I].
 
 2 Le département, par le Service des assurances sociales et de l'hébergement (ci- après : SASH),
 
 applique l'aide aux personnes hospitalisées, ainsi qu'aux personnes hébergées dans des
 établissements médico-sociaux non reconnus d'intérêt public au sens de l'article 68 de la présente loi.
+[I] Loi fédérale du 26.09.2014 sur les personnes et les institutions suisses à l'étranger (RS 195.1)
 
 Art. 9
 
@@ -357,21 +355,19 @@ Informatique
 
 logiciel, prestations d'exploitation et soutien aux utilisateurs, qu'il reconnaît comme nécessaires pour
 satisfaire les exigences qu'il émet.
-
-1
-11
-12
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-5
-
 2 Le département peut déléguer à une autorité d'application tout ou partie de la fourniture de
 
 prestations informatiques. Cette délégation est subordonnée au respect des procédures, directives et
 prérequis techniques émis par le département.
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+12 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+1
+
+11
+
+5
 
 Art. 13
 
@@ -393,14 +389,10 @@ Art. 14
 Evaluation
 
 1 Les effets de la présente loi sont évalués périodiquement.
-2 Le Service cantonal de recherche et d'information statistiques (SCRIS) [I] est chargé, en collaboration
+2 Le Service cantonal de recherche et d'information statistiques (SCRIS) est chargé, en collaboration
 
 avec le département, de définir, rassembler, traiter et analyser les données collectées par le
 département et les autorités d'application.
-
-[I] Actuellement Statistique Vaud, entité stratégique rattachée au Département des finances et des
-
-relations extérieures
 
 Chapitre II
 
@@ -434,16 +426,6 @@ c.
 aux personnes apatrides au bénéfice d'une admission provisoire au maximum durant sept ans dès la
 date d'entrée en Suisse.
 
-12
-6
-10
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-
-6
-
 Art. 17
 
 Organisation
@@ -452,14 +434,21 @@ Organisation
 
 bénéficiaires du RI.
 
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+12
+6
+
+6
+
 2 Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont au bénéfice d'un
 
 contrat de travail soumis à la loi sur le personnel [J] , à l'exception des dispositions relatives à la
 résiliation du contrat et à la suppression du poste, pour lesquelles le Code des obligations [K] est
 applicable et à titre de droit cantonal supplétif.
 [J] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-[K] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[K] Code des obligations du 30 mars 1911, RS 220
 
 Art. 18
 
@@ -524,14 +513,6 @@ l.
 signaler au Département de la formation et de la jeunesse, Service de protection de la jeunesse, les
 situations touchant des personnes mineures nécessitant des mesures de protection de la jeunesse ;
 
-4
-11
-
-Modifié par la loi du 01.07.2008 entrée en vigueur le 01.11.2008
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
-7
-
 m.
 
 solliciter la collaboration des services sociaux cantonaux, des organismes publics ou privés et des
@@ -541,6 +522,14 @@ ceux qui sont fixés par la présente loi ;
 n.
 
 signaler au département les infractions à la présente loi.
+
+4
+11
+
+Modifié par la loi du 01.07.2008 entrée en vigueur le 01.11.2008
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+
+7
 
 Art. 19
 
@@ -602,12 +591,6 @@ Collaboration
 
 la prévention sociale.
 
-12
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-8
-
 Chapitre II
 Art. 24
 
@@ -619,6 +602,11 @@ Définition
 
 d'information et de conseil. Il peut prendre également la forme d'interventions en faveur des personnes
 concernées auprès d'autres organismes, dans le but notamment de prévenir le recours au RI.
+12
+
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+8
 
 Art. 25
 
@@ -737,7 +725,7 @@ Jeunes adultes sans formation achevée 12
 
 achevée et sans activité professionnelle à une évaluation de la situation et l'oriente, lorsque son état de
 santé le permet, dans une mesure de transition au sens de l'article 10 de la loi du 1er juillet 2014 sur
-l'aide aux études et à la formation professionnelle.
+l'aide aux études et à la formation professionnelle[M].
 2 En parallèle, l'autorité d'application rencontre les parents afin de les informer et de définir avec eux
 
 leur possible participation matérielle ou financière. Les termes de l'accord intervenu font l'objet d'une
@@ -746,17 +734,14 @@ convention. Les cas de rigueur sont réservés.
 
 Déterminant Unifié) qui concernent les parents et qui lui sont nécessaires.
 
-3
-6
-9
-10
-12
-
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+9
 Modifié par la loi du 23.11.2010 entrée en vigueur le 01.10.2011
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+12 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+3
+6
 
 10
 
@@ -772,6 +757,7 @@ collaboration peut donner lieu, après avertissement, à une réduction de la pr
 
 sens de l'alinéa 2 n'a pu aboutir en raison du refus des parents d'assumer leur obligation d'entretien, le
 RI et les frais liés au suivi de la formation peuvent lui être alloués. L'article 46, alinéa 3 est applicable.
+[M] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 
 Art. 32
 
@@ -826,10 +812,6 @@ Dessaisissement
 
 toute prestation au titre du RI ou n'obtenir que des prestations réduites.
 
-2 Si le dessaisissement a lieu pendant la période durant laquelle le RI est octroyé, les prestations
-
-versées à ce titre pourront être soit supprimées soit réduites.
-
 12
 10
 6
@@ -839,6 +821,10 @@ Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
 Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
 
 11
+
+2 Si le dessaisissement a lieu pendant la période durant laquelle le RI est octroyé, les prestations
+
+versées à ce titre pourront être soit supprimées soit réduites.
 
 Art. 36
 
@@ -866,7 +852,7 @@ avec lui.
 
 Art. 38
 
-Obligation de renseigner 6, 12
+Obligation de renseigner 6, 12, 13
 
 1 La personne qui sollicite une prestation financière ou qui en bénéficie déjà fournit des
 
@@ -886,41 +872,110 @@ nommément désignées à fournir tout renseignement relatif à établir son dro
 
 suppression de ladite prestation.
 
-5 Les autorités administratives communales et cantonales, les employeurs, et les
+5 Les autorités administratives communales et cantonales, les employeurs, les partenaires
 
-organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement aux autorités
-d'assistance les renseignements et pièces nécessaires à l'application de la présente loi.
-6 Pour fixer la prestation financière, l'administration fiscale fournit au moyen d'une procédure d'appel à
-
-l'autorité compétente les renseignements nécessaires concernant la personne sollicitant une aide. Elle
-lui fournit également les renseignements nécessaires concernant la personne ayant obtenu des
-prestations RI dans le cadre de procédures de remboursement.
-6bis Sur demande de l'autorité compétente, l'administration fiscale fournit les certificats de salaire en sa
-
-possession concernant les bénéficiaires du RI. Le secret fiscal est expressément levé à cet effet.
-
-3
-6
-12
+contractuels et les organismes s'occupant de la personne qui sollicite une aide fournissent
+gratuitement aux autorités d'assistance les renseignements et pièces nécessaires à l'application de la
+présente loi. Elles peuvent spontanément signaler à celles-ci les données nécessaires pour prévenir le
+versement de prestations indues ou en exiger la restitution.
 
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+12 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+13 Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
+3
+6
 
 12
+
+6 Pour fixer la prestation financière, l'administration fiscale ainsi que le Service cantonal en charge des
+
+relations avec la Confédération en matière de registre des habitants et autres registres de personnes
+au sens de la loi sur l'harmonisation des registres[N] fournissent, au moyen d'une procédure d'appel à
+l'autorité compétente, les renseignements nécessaires concernant la personne sollicitant une aide,
+notamment quant à la composition de son ménage. Ils lui fournissent également les renseignements
+nécessaires concernant la personne ayant obtenu des prestations RI dans le cadre de procédures de
+remboursement.
+
+6bis Sur demande de l'autorité compétente, l'administration fiscale fournit les certificats de salaire en sa
+
+possession concernant les bénéficiaires du RI. Le secret fiscal est expressément levé à cet effet.
 
 7 A la personne sollicitant une aide ou ayant obtenu des prestations RI est assimilé son conjoint ou
 
 partenaire enregistré.
 
+8 Dans l'accomplissement des tâches qui lui sont attribuées par la présente loi, l'autorité compétente
+
+peut accéder aux données du SI RDU.
+
+[N] Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des
+
+registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+
 Art. 39
 
-Enquête 12
+... 12, 13
+
+1 ...
+2 ...
+3 ...
+4 ...
+5 ...
+
+Art. 39a
+
+Enquête par sondage 12
+
+1 Le département ordonne des enquêtes par sondage et des contrôles aléatoires par le recoupement de
+
+données administratives provenant de différentes sources.
+
+Art. 39b
+
+Transmission des données 12, 13
+
+1 Le département et les autorités d'application peuvent communiquer des données aux autorités
+
+communales, cantonales et fédérales concernées par une fraude qu'ils ont découverte.
+
+2 Dans des cas d'espèce, et sur demande écrite et motivée, le département et les autorités d'application
+
+communiquent des données aux autorités administratives compétentes lorsque ces données sont
+nécessaires pour prévenir le versement de prestations indues ou en exiger la restitution.
+
+12
+13
+
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
+
+13
+
+3 Le Service en charge de l'application de la présente loi fournit, au moyen d'une procédure d'appel aux
+
+autorités qui octroient les prestations complémentaires cantonales pour famille et les prestations
+cantonales de la rente-pont, ainsi qu'à l'Office cantonal des bourses d'études, les renseignements
+nécessaires concernant la personne sollicitant une aide de ces autorités. Elle fournit également, par le
+même moyen, au Service de la population et aux curateurs professionnels concernés, les
+renseignements qui leur sont nécessaires pour exécuter leurs missions.
+4 Le règlement[L] établit la liste des données transmissibles et fixe les procédures et modalités à
+
+appliquer.
+
+[L] Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
+
+(BLV 850.051.1)
+
+Art. 39c
+
+Enquête 13
 
 1 Une enquête peut être ordonnée lorsque l'autorité d'application s'estime insuffisamment renseignée
 
-sur la situation financière ou personnelle d'un bénéficiaire.
-
+sur la situation financière ou personnelle d'un bénéficiaire. Le département désigne par voie de
+directive quelles sont les personnes avec fonction de direction au sein de l'autorité d'application ou du
+département habilitées à ordonner une enquête.
 2 L'enquête est confiée à un collaborateur spécialisé et assermenté par le Conseil d'Etat.
 3 L'enquêteur décide des moyens d'investigation. Il a accès à l'entier du dossier. Il peut exiger toutes les
 
@@ -934,38 +989,128 @@ et au département.
 
 participe aux séances de coordination qu'il organise et le renseigne sur ses activités.
 
-Art. 39a
+Art. 39d
 
-Enquête par sondage 12
+Observation 13
 
-1 Le département ordonne des enquêtes par sondage et des contrôles aléatoires par le recoupement de
+1 L'enquêteur peut observer secrètement un bénéficiaire et, à cette fin, effectuer des enregistrements
 
-données administratives provenant de différentes sources.
+visuels ou utiliser des instruments techniques visant à le localiser aux conditions suivantes :
+a.
 
-Art. 39b
+il dispose d'indices concrets laissant présumer qu'un bénéficiaire perçoit ou tente de percevoir
+indûment des prestations ;
 
-Transmission des données 12
+b.
 
-1 Le département et les autorités d'application peuvent communiquer des données aux autorités
+sans mesure d'observation, les mesures d'instruction n'auraient aucune chance d'aboutir ou seraient
+excessivement difficiles.
 
-communales, cantonales et fédérales concernées par une fraude qu'ils ont découverte.
+2 Le département désigne par voie de directive quelles sont les personnes assumant une fonction de
 
-2 Dans des cas d'espèce, et sur demande écrite et motivée, le département et les autorités d'application
+direction au sein de l'autorité d'application ou du département habilitées à ordonner une observation.
+3 Le recours à des instruments techniques visant à localiser un bénéficiaire est soumis à autorisation.
+4 Le bénéficiaire ne peut être observé que dans les cas suivants :
 
-communiquent des données aux autorités administratives compétentes lorsque ces données sont
-nécessaires pour prévenir le versement de prestations indues ou en exiger la restitution.
-3 Le SPAS fournit au moyen d'une procédure d'appel aux autorités qui octroient les prestations
+a.
 
-complémentaires cantonales pour famille et les prestations cantonales de la rente-pont les
-renseignements nécessaires concernant la personne sollicitant une aide de ces autorités.
+13
 
-4 Le règlement[M] établit la liste des données transmissibles et fixe les procédures et modalités à
+il se trouve dans un lieu accessible au public ;
 
-appliquer.
+Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
 
-[M] Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la prévoyance et l'aide
+14
 
-sociales (RSV 850.051.1)
+b.
+
+il se trouve dans un lieu qui est librement visible depuis un lieu accessible au public.
+
+5 Une observation peut avoir lieu sur 30 jours au maximum au cours d'une période de six mois à
+
+compter du premier jour d'observation. Cette période peut être prolongée de six mois au maximum si
+des motifs suffisants le justifient.
+6 L'autorité d'application informe le bénéficiaire concerné du motif, de la nature et de la durée de
+
+l'observation, au plus tard avant de rendre la décision qui porte sur la prestation.
+
+7 Si l'observation n'a pas permis de confirmer les indices visés à l'alinéa 1, lettre a, l'autorité
+
+d'application :
+a.
+
+rend une décision concernant le motif, la nature et la durée de l'observation effectuée ;
+
+b.
+
+détruit le matériel recueilli lors de l'observation après l'entrée en force de la décision si le bénéficiaire
+n'a pas expressément demandé que celui-ci soit conservé dans le dossier.
+
+8 Le Conseil d'Etat règle :
+
+a.
+
+la procédure selon laquelle le bénéficiaire peut consulter le matériel complet recueilli lors de
+l'observation ;
+
+b.
+
+la conservation et la destruction du matériel recueilli ;
+
+c.
+
+les exigences à l'endroit des spécialistes chargés de l'observation.
+
+Art. 39e
+
+Observation : autorisation du recours à des instruments techniques de
+localisation 13
+
+1 Lorsque l'autorité d'application envisage d'ordonner une mesure d'observation avec des instruments
+
+techniques visant à localiser le bénéficiaire, elle en informe le Service en charge de l'application de la
+présente loi, lequel, s'il estime la requête fondée, adresse au Tribunal cantonal une demande contenant
+les éléments suivants :
+a.
+
+l'indication du but spécifique de la mesure d'observation ;
+
+b.
+
+les données relatives aux personnes concernées par la mesure d'observation ;
+
+c.
+
+les modalités prévues de la mesure d'observation ;
+
+d.
+
+la justification de la nécessité du recours aux instruments techniques visant à localiser l'assuré ainsi
+que les raisons pour lesquelles, sans le recours à ces instruments, les mesures d'instruction sont
+restées vaines, n'auraient aucune chance d'aboutir ou seraient excessivement difficiles ;
+
+e.
+
+l'indication du début et de la fin de la mesure d'observation et le délai dans lequel elle doit être mise
+en œuvre ;
+
+f.
+
+les pièces essentielles au traitement de la demande.
+
+2 Un juge du Tribunal cantonal statue en tant que juge unique dans les cinq jours ouvrables à compter
+
+de la réception de la demande de la DGCS en indiquant brièvement les motifs.
+
+13
+
+Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
+
+15
+
+3 Il peut autoriser l'observation à titre provisoire, assortir l'autorisation de conditions ou encore
+
+demander que le dossier soit complété ou que d'autres éclaircissements soient apportés.
 
 Art. 40
 
@@ -976,11 +1121,6 @@ Obligation de collaboration 12
 3 Elle doit se soumettre à l'examen par un médecin-conseil en cas de doute ou de difficulté à renseigner
 
 l'autorité d'application afin que celle-ci puisse lui fournir une stratégie de soutien adaptée.
-12
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-13
 
 Art. 41
 
@@ -1026,9 +1166,15 @@ Décision
 1 L'autorité compétente réclame, par voie de décision, le remboursement des prestations.
 2 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi
 
-fédérale sur la poursuite pour dettes et la faillite [N] .
+fédérale sur la poursuite pour dettes et la faillite[O] .
 
-[N] Aucune prescription particulière n'a été arrêtée à ce jour
+[O] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+
+12
+
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+16
 
 Art. 43a
 
@@ -1050,16 +1196,6 @@ Prescription 10
 été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se prescrit par
 une année dès la dévolution de la succession.
 2…
-
-12
-9
-10
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 23.11.2010 entrée en vigueur le 01.10.2011
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-
-14
 
 Art. 45
 
@@ -1099,6 +1235,18 @@ complémentaires cantonales pour famille ou de prestations cantonales de la rent
 informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées
 rétroactivement, les montants reçus au titre de prestations du RI sont considérés comme des avances
 et le bénéficiaire est tenu de les restituer (y compris les frais particuliers ou exceptionnels).
+
+Modifié par la loi du 23.11.2010 entrée en vigueur le 01.10.2011
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+7
+Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+9
+
+12
+
+17
+
 2 L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des
 
 montants versés par elle et peut demander aux assurances concernées que les arrérages des rentes
@@ -1120,27 +1268,18 @@ subside cantonal à l'assurance-maladie, il est tenu de payer la part de sa prim
 
 prime restant à charge, l'autorité d'application lui en demande le remboursement sur la base de
 l'article 23a, alinéa 1ter de la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur
-l'assurance-maladie.
+l'assurance-maladie[P].
 
-12
-7
-9
-10
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 23.11.2010 entrée en vigueur le 01.10.2011
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-
-15
-
-3 Le règlement d'application[M] définit les modalités de ce remboursement, lequel peut se cumuler avec
+3 Le règlement d'application[L] définit les modalités de ce remboursement, lequel peut se cumuler avec
 
 les réductions prévues aux articles 43a et 45.
 
-[M] Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la prévoyance et l'aide
+[L] Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
 
-sociales (RSV 850.051.1)
+(BLV 850.051.1)
+[P] Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-
+
+maladie (BLV 832.01)
 
 Art. 46b
 
@@ -1149,8 +1288,11 @@ Art. 46b
 1 L'autorité d'application procède au règlement, en mains de l'Office vaudois de l'assurance-maladie
 
 (OVAM), des créances dues par le bénéficiaire en cas de non-paiement des primes et des participations
-aux coûts arriérés au sens de la législation cantonale en matière d'assurance-maladie. L'OVAM lui
+aux coûts arriérés au sens de la législation cantonale en matière d'assurance-maladie[P]. L'OVAM lui
 adresse à cet effet un décompte établissant le montant des créances concernées.
+[P] Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-
+
+maladie (BLV 832.01)
 
 Section II
 Art. 47
@@ -1175,6 +1317,12 @@ des mesures de formation et des mesures visant à recouvrer l'aptitude au placem
 d.
 
 des mesures de soutien à la prise d'emploi ;
+
+12
+
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+18
 
 e.
 
@@ -1209,12 +1357,6 @@ en principe à but non lucratif.
 3 Les mesures d'insertion sociale peuvent être délivrées par des organismes publics ou privés en
 
 principe à but non lucratif agréés par le SPAS.
-
-12
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-16
 
 Art. 50
 
@@ -1253,6 +1395,11 @@ Mesures d'aide à la préservation de la situation économique
 
 notamment, par des aides à la gestion de budget, à l'assainissement financier et visent l'accès à
 l'information quant aux prestations du réseau social.
+6
+
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+
+19
 
 Art. 53
 
@@ -1283,14 +1430,6 @@ Emplois de durée déterminée 12
 conformément aux conditions minimales prévues par la convention collective de travail du domaine ou,
 à défaut, aux usages en vigueur dans la branche. L'emploi est assorti d'un appui spécialisé qui a pour
 objectif l'intégration sur le marché du travail.
-
-6
-12
-
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-17
 
 Art. 54
 
@@ -1326,7 +1465,11 @@ Sanctions
 
 avertissement, à une réduction de la prestation financière par l'autorité d'application.
 
-18
+12
+
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+20
 
 Chapitre IV
 Art. 57
@@ -1386,7 +1529,7 @@ Frais de séjour 1
 1 Pour les frais de séjour des personnes hébergées dans des établissements médico-sociaux non
 
 reconnus d'intérêt public au sens de la loi sur la planification et le financement des établissements
-sanitaires d'intérêt public et des réseaux de soins [O] , le règlement [L] fixe les règles relatives aux
+sanitaires d'intérêt public et des réseaux de soins [Q] , le règlement [L] fixe les règles relatives aux
 montants que ces établissements peuvent facturer aux résidents ayant droit à une aide financière au
 sens de la présente loi. A cet effet, ces établissements sont tenus de fournir toutes les informations
 utiles, en particulier les renseignements d'ordre financier et statistique, et collaborent à l'application de
@@ -1396,8 +1539,7 @@ la présente disposition.
 [L] Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
 
 (BLV 850.051.1)
-
-[O] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+[Q] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
 public et des réseaux de soins (BLV 810.01)
 
@@ -1407,7 +1549,7 @@ public et des réseaux de soins (BLV 810.01)
 Modifié par la loi du 07.03.2006 entrée en vigueur le 01.09.2006
 Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
 
-19
+21
 
 Art. 69
 
@@ -1437,9 +1579,9 @@ Participation des communes
 
 1 La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente
 
-loi, s'effectue selon les principes établis dans la LOF [D] .
+loi, s'effectue selon les principes établis dans la LOF [C] .
 
-[D] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[C] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Art. 72
 
@@ -1460,13 +1602,25 @@ directives cantonales ;
 c.
 
 les charges de l'aide d'urgence accordée en vertu de la loi sur l'aide aux requérants d'asile et à
-certaines catégories d'étrangers (LARA), à l'exception des frais d'hospitalisation.
+certaines catégories d'étrangers (LARA)[D], à l'exception des frais d'hospitalisation.
 
 2 Les montants issus des lettres a et b seront déterminés par le département, cas échéant à l'issue
 
 d'une procédure judiciaire et en principe mis à la charge des autorités d'application concernées, sous
 réserve du remboursement des prestations indues par le bénéficiaire.
 3 En cas de désaccord le Conseil de politique sociale tranchera.
+
+[D] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
+
+142.21)
+
+1
+8
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+
+22
 
 Art. 73
 
@@ -1475,14 +1629,6 @@ Avances
 1 Le département peut avancer aux autorités d'application les fonds nécessaires pour couvrir les
 
 prestations financières du RI.
-
-1
-8
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
-
-20
 
 Titre VII
 Art. 74
@@ -1494,8 +1640,8 @@ Recours 5
 2 Les décisions prises en matière de RI par les CSR, les CSI, les centres sociaux communaux, le CSC, le
 
 CSIR et les organes délégataires peuvent faire l'objet d'un recours au SPAS. La loi sur la procédure
-administrative [P] est applicable.
-[P] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+administrative [R] est applicable.
+[R] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Titre VIII
 Art. 75
@@ -1511,9 +1657,9 @@ d'une amende de dix mille francs au plus.
 
 sur celles-ci, est passible d'une amende de dix mille francs au plus.
 
-3 Ces infractions sont réprimées conformément à la loi sur les contraventions [Q] .
+3 Ces infractions sont réprimées conformément à la loi sur les contraventions [S] .
 
-[Q] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[S] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Titre IX
 Art. 76
@@ -1524,8 +1670,14 @@ Mesures d'insertion
 1 Les bénéficiaires du Revenu minimum de réinsertion (ci-après : RMR) qui, à l'entrée en vigueur de la
 
 présente loi, n'auront pas achevé les mesures de réinsertion professionnelle et/ou sociale octroyées en
-application de la loi sur l'emploi et l'aide aux chômeurs [G] , pourront les poursuivre jusqu'à leurs termes.
-[G] Actuellement loi du 05.07.2005 sur l'emploi (BLV 822.11)
+application de la loi sur l'emploi et l'aide aux chômeurs[F] , pourront les poursuivre jusqu'à leurs termes.
+[F] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+
+5
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+
+23
 
 Art. 77
 
@@ -1535,12 +1687,6 @@ Violation des obligations
 
 : ASV) qui seront découverts après l'entrée en vigueur de la présente loi seront poursuivies
 conformément aux articles 41, lettre a et 45.
-
-5
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-
-21
 
 Art. 78
 
@@ -1554,15 +1700,14 @@ Art. 79
 
 Sanctions LEAC
 
-1 Les sanctions rendues sous l'empire de la loi sur l'emploi et l'aide aux chômeurs [G] prendront fin à
+1 Les sanctions rendues sous l'empire de la loi sur l'emploi et l'aide aux chômeurs[F] prendront fin à
 
 l'entrée en vigueur de la présente loi.
 
 2 Toutefois, si la gravité des faits l'exige, une nouvelle décision de sanction pourra être rendue
 
 conformément aux articles 41, lettre a et 45 de la présente loi.
-
-[G] Actuellement loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[F] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Art. 80
 
@@ -1595,4 +1740,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-22
+24
