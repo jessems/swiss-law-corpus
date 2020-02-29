@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "fr"
-version: "2017-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/1993/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/2563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la profession d'avocat pratiquant la représentation en justice
 
 (Loi sur la profession d'avocat, LPAv)
 
-du 06.02.2001 (état 01.03.2017)
+du 06.02.2001 (état 01.03.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -48,20 +48,33 @@ ordonne:
 
 <sup>2</sup> Le juge saisi vérifie d'office l'inscription au registre cantonal ou au tableau public de l'avocat qui agit par-devant lui. A défaut d'inscription, le juge impartit à la partie un délai convenable pour signer l'acte ou l'écriture, ou encore pour se faire représenter par un avocat inscrit; il la rend attentive qu'à défaut, l'acte ou l'écriture ne sera pas pris en considération.
 
-###### Art. 3 Registre cantonal et tableau public des avocats
+# 1a Autorité de surveillance administrative \*
 
-<sup>1</sup> Le président de l'autorité cantonale de surveillance des avocats tient le registre cantonal des avocats ainsi que le tableau public des avocats des Etats membres de l'Union européenne (UE) ou de l'Association européenne de libre échange (AELE) autorisés à pratiquer la représentation en justice en Suisse de manière permanente sous leur titre d'origine. A cet effet: \*
+###### Art. 3 \*
 
-- a) il instruit les demandes et statue;
-- b) \* il décide de l'admission d'un avocat ressortissant d'un Etat membre de l'UE ou de l'AELE à une épreuve d'aptitude ou à un entretien de vérification;
-- c) il procède aux inscriptions, publications, communications et radiations utiles;
-- d) il autorise la consultation du registre et traite des demandes de renseignement;
-- e) il prend les autres mesures prévues par le droit fédéral se rapportant à la surveillance administrative;
-- f) il publie dans le Bulletin officiel toute inscription dans le registre et, au début de chaque année, la liste des avocats inscrits au registre cantonal ou au tableau public.
+<sup>1</sup> L’autorité de surveillance administrative des avocats est le département en charge de la sécurité. \*
 
-<sup>2</sup> La procédure devant les autorités administratives est applicable.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
 
-<sup>3</sup> Les décisions du président de l'autorité cantonale de surveillance sont susceptibles d'un recours de droit administratif au Tribunal cantonal. Le droit de recours de l'Ordre des avocats contre l'inscription dans le registre court dès la publication au Bulletin officiel (art. 6 al. 4 LLCA).
+<sup>1<sup>bis</sup></sup> L’autorité de surveillance administrative tient le registre cantonal des avocats ainsi que le tableau public des avocats des Etats membres de l'Union européenne (UE) ou de l'Association européenne de libre échange (AELE) autorisés à pratiquer la représentation en justice en Suisse de manière permanente sous leur titre d'origine. A cet effet, elle: \*
+
+- a) instruit les demandes et statue;
+- b) décide de l'admission d'un avocat ressortissant d'un Etat membre de l'UE ou de l'AELE à une épreuve d'aptitude ou à un entretien de vérification;
+- c) procède aux inscriptions, publications, communications et radiations utiles;
+- d) autorise la consultation du registre et traite des demandes de renseignement;
+- e) prend les autres mesures prévues par le droit fédéral se rapportant à la surveillance administrative;
+- f) publie dans le Bulletin officiel toute inscription dans le registre et, au début de chaque année, la liste des avocats inscrits au registre cantonal ou au tableau public.
+
+<sup>2</sup> … \*
+
+<sup>2<sup>bis</sup></sup> L’autorité de surveillance administrative est compétente pour autoriser un avocat à révéler un secret qui lui a été confié en vertu de sa profession. \*
+
+<sup>3</sup> Les décisions de l’autorité de surveillance administrative sont susceptibles d'un recours de droit administratif au Tribunal cantonal. Le droit de recours de l'Ordre des avocats contre l'inscription dans le registre court dès la publication au Bulletin officiel (art. 6 al. 4 LLCA). \*
 
 # 2 Stage et examen
 
@@ -96,7 +109,7 @@ ordonne:
 
 ###### Art. 7 c) Statut de l'avocat stagiaire
 
-<sup>1</sup> L'avocat stagiaire exerce son activité sous la direction et la responsabilité de son maître de stage. Il peut, au nom de celui-ci, représenter et assister seul les parties devant les autorités du canton. Cette faculté s'étend également à la signature des actes cantonaux de procédure. \*
+<sup>1</sup> L'avocat stagiaire exerce son activité sous la direction et la responsabilité de son maître de stage. Il peut, au nom de celui-ci, représenter et assister seul les parties devant les autorités du canton. Cette faculté s'étend à la signature des actes cantonaux de procédure. \*
 
 <sup>2</sup> Les dispositions légales et réglementaires relatives aux avocats s'appliquent aussi aux avocats stagiaires.
 
@@ -133,7 +146,7 @@ ordonne:
 
 ###### Art. 11 b) Composition
 
-<sup>1</sup> La commission des examens se compose de quinze membres et de quatre suppléants, nommés par le Conseil d'Etat pour une période de quatre ans, représentant équitablement le barreau valaisan et les autorités judiciaires. \*
+<sup>1</sup> La commission des examens se compose de 15 membres et de 4 suppléants, nommés par le Conseil d'Etat pour une période de 4 ans, représentant équitablement le barreau valaisan et les autorités judiciaires. \*
 
 <sup>2</sup> Les membres sont désignés sur proposition du Tribunal cantonal, du bureau du Ministère public ou de l'Ordre des avocats valaisans. Une fois nommés, les membres de la commission sont tenus de siéger pendant la période pour laquelle ils ont été nommés, sous réserve de démission pour justes motifs. \*
 
@@ -157,14 +170,14 @@ ordonne:
 
 <sup>2</sup> Le secrétariat de la commission est assuré par le département.
 
-# 3 Autorités de surveillance
+# 3 Surveillance disciplinaire des avocats \*
 
 ###### Art. 13 Principes et organisation
 
-<sup>1</sup> La surveillance disciplinaire des avocats est exercée par:
+<sup>1</sup> La surveillance disciplinaire des avocats est exercée par: \*
 
 - a) la Chambre de surveillance des avocats en première instance;
-- b) l'autorité cantonale de surveillance des avocats en instance de recours.
+- b) \* le Tribunal cantonal en instance de recours.
 
 <sup>2</sup> La Chambre de surveillance se compose de six membres et de trois suppléants, nommés par le Conseil d'Etat pour une période de quatre ans. Une fois nommés, les membres de la Chambre sont tenus de siéger pendant la période pour laquelle ils ont été nommés, sous réserve de démission pour justes motifs. \*
 
@@ -173,7 +186,7 @@ ordonne:
 - c) \* Quatre membres et un suppléant sont désignés parmi les avocats inscrits au registre cantonal, sur proposition de l'Ordre des avocats valaisans.
 - d) \* La Chambre de surveillance est présidée par un avocat.
 
-<sup>3</sup> L'autorité cantonale de surveillance est composée de trois juges cantonaux. Le règlement d'organisation interne du Tribunal cantonal fixe son mode de fonctionnement.
+<sup>3</sup> … \*
 
 <sup>4</sup> La Chambre de surveillance siège valablement à trois membres. Dans tous les cas, la majorité des membres siégeant au sein de la Chambre sont des avocats.
 
@@ -191,10 +204,10 @@ ordonne:
 - b) engage les procédures disciplinaires et prononce les mesures disciplinaires;
 - c) procède aux informations et communications utiles.
 
-<sup>2</sup> L'autorité cantonale de surveillance:
+<sup>2</sup> Le Tribunal cantonal: \*
 
 - a) statue définitivement sur recours de droit administratif contre les décisions de la Chambre de surveillance;
-- b) s'acquitte du devoir de communication et de coopération que la loi impose à l'autorité de surveillance dans les rapports avec les autorités des autres cantons et de la Confédération ainsi qu'avec celles des Etats membres de l'Union européenne.
+- b) \* …
 
 <sup>3</sup> La loi sur la procédure et la juridiction administratives s'applique.
 
@@ -214,11 +227,11 @@ ordonne:
 
 ###### Art. 15c \* Secret professionnel
 
-<sup>1</sup> Par décision préjudicielle, la Chambre de surveillance ou l'autorité cantonale de surveillance peut lever le secret professionnel de l'avocat pour les besoins de la procédure disciplinaire.
+<sup>1</sup> Par décision préjudicielle, la Chambre de surveillance ou le Tribunal cantonal en instance de recours peut lever le secret professionnel de l'avocat pour les besoins de la procédure disciplinaire. \*
 
 ###### Art. 15d \* Accès aux dossiers
 
-<sup>1</sup> Si aucun intérêt public ou privé prépondérant ne s'y oppose, la Chambre de surveillance et l'autorité cantonale de surveillance peuvent consulter les dossiers de procédure civile, pénale ou administrative lorsqu'elles en ont besoin pour traiter une procédure disciplinaire.
+<sup>1</sup> Si aucun intérêt public ou privé prépondérant ne s'y oppose, la Chambre de surveillance et le Tribunal cantonal en instance de recours peuvent consulter les dossiers de procédure civile, pénale ou administrative lorsqu'ils en ont besoin pour traiter une procédure disciplinaire. \*
 
 # 4 Dispositions finales et transitoires
 
@@ -226,9 +239,7 @@ ordonne:
 
 <sup>1</sup> Est au bénéfice d'une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l'étendue des risques liés à son activité l'avocat preneur d'une police d'assurance dont le montant de garantie est de un million de francs au moins par sinistre.
 
-###### Art. 17 Levée du secret professionnel
-
-<sup>1</sup> Le président de l'autorité cantonale de surveillance est compétent pour autoriser un avocat à révéler un secret qui lui a été confié en vertu de sa profession.
+###### Art. 17 \* …
 
 ###### Art. 18 Dispositions pénales \*
 
@@ -336,6 +347,31 @@ RCV BO/Abl. 11/2001, 19/2002
 | 16.02.2017 | 01.03.2017 | Art. 11 al. 1 | modifié | BO/Abl. 9/2017 |
 | 16.02.2017 | 01.03.2017 | Titre T1 | introduit | BO/Abl. 9/2017 |
 | 16.02.2017 | 01.03.2017 | Art. T1-1 | introduit | BO/Abl. 9/2017 |
+| 09.05.2019 | 01.03.2020 | Titre 1a | introduit | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 | titre modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1, a) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1, b) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1, c) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1, d) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1, e) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1, f) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 1<sup>bis</sup> | introduit | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 2 | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 2<sup>bis</sup> | introduit | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 al. 3 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 7 al. 1 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 10 al. 1, c) | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 11 al. 1 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Titre 3 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 13 al. 1 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 13 al. 1, b) | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 13 al. 3 | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 14 al. 2 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 14 al. 2, b) | abrogé | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 15c al. 1 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 15d al. 1 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 17 | abrogé | RO/AGS 2019-077, 2019-078 |
 
 # Tableau des modifications par disposition
 
@@ -344,8 +380,21 @@ RCV BO/Abl. 11/2001, 19/2002
 | Acte législatif | 06.02.2001 | 01.06.2002 | première version | BO/Abl. 11/2001, 19/2002 |
 | Art. 1 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 1 al. 2 | 15.11.2013 | 01.03.2014 | abrogé | BO/Abl. 48/2013, 9/2014 |
+| Titre 1a | 09.05.2019 | 01.03.2020 | introduit | RO/AGS 2019-077, 2019-078 |
+| Art. 3 | 09.05.2019 | 01.03.2020 | titre modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 3 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
+| Art. 3 al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1, a) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
 | Art. 3 al. 1, b) | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
+| Art. 3 al. 1, b) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1, c) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1, d) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1, e) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1, f) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1<sup>bis</sup> | 09.05.2019 | 01.03.2020 | introduit | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 2 | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 2<sup>bis</sup> | 09.05.2019 | 01.03.2020 | introduit | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 3 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 5 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 5 al. 1, a) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 5 al. 1, b) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
@@ -356,15 +405,18 @@ RCV BO/Abl. 11/2001, 19/2002
 | Art. 6 al. 2, c) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 6 al. 3 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 7 al. 1 | 16.02.2017 | 01.03.2017 | modifié | BO/Abl. 9/2017 |
+| Art. 7 al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 8a | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 9 | 15.11.2013 | 01.03.2014 | titre modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 10 al. 1, c) | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
+| Art. 10 al. 1, c) | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 10 al. 2 | 09.11.2006 | 01.07.2007 | modifié | BO/Abl. 48/2006, 22/2007 |
 | Art. 10 al. 2 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 10 al. 2, a) | 09.11.2006 | 01.07.2007 | abrogé | BO/Abl. 48/2006, 22/2007 |
 | Art. 10 al. 2, b) | 09.11.2006 | 01.07.2007 | abrogé | BO/Abl. 48/2006, 22/2007 |
 | Art. 11 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 al. 1 | 16.02.2017 | 01.03.2017 | modifié | BO/Abl. 9/2017 |
+| Art. 11 al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 11 al. 2 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 al. 3 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 al. 3, a) | 15.11.2013 | 01.03.2014 | abrogé | BO/Abl. 48/2013, 9/2014 |
@@ -372,17 +424,26 @@ RCV BO/Abl. 11/2001, 19/2002
 | Art. 11 al. 4 | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 al. 4, a) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 al. 4, b) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Titre 3 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
+| Art. 13 al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
+| Art. 13 al. 1, b) | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 13 al. 2 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 13 al. 2, a) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 13 al. 2, b) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 13 al. 2, c) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 13 al. 2, d) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 13 al. 3 | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
 | Art. 13 al. 6 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
+| Art. 14 al. 2 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
+| Art. 14 al. 2, b) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
 | Art. 15 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 15a | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 15b | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 15c | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 15c al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 15d | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 15d al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
+| Art. 17 | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
 | Art. 18 | 15.11.2013 | 01.03.2014 | titre modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 18 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 18 al. 1, a) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
