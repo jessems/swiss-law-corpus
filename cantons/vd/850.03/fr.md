@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.03"
 title: "LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/82ebac7b-b0a2-4d25-afe4-9d01bb9821fa/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/062a5477-a6a9-4acb-9cd8-66c6a12bb1cb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24295"
 format: "portal-html"
 ---
@@ -52,7 +52,7 @@ décrète
   - allocations maternité cantonales ;
   - contributions aux coûts d'accompagnement de mineurs dans le milieu familial ou placés hors milieu familial ;
   - attribution d'un logement liée à l'aide à la pierre ;
-  - aide individuelle à l'hébergement des personnes handicapées ou en grandes difficultés sociales ;
+  - ...
   - offre d'accueil de jour des enfants (en vigueur au 01.08.2020)[^3] .
 
 ###### Art. 3 Terminologie
@@ -79,7 +79,7 @@ décrète
 
 <sup>1</sup> Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens de la présente loi.
 
-<sup>2</sup> ¿Il est constitué comme suit :
+<sup>2</sup> Il est constitué comme suit :
 
 - a. du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI[^5] ) A, majoré des montants affectés aux formes reconnues de prévoyance individuelle liée (3e pilier A), du montant net dépassant les déductions forfaitaires pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager l'environnement, des pertes commerciales de l'activité indépendante, des pertes commerciales non compensées ainsi que des pertes sur participations commerciales qualifiées ;
 - b. d'un quinzième du montant composé de la fortune nette au sens de la LI, majorée de l'ensemble des dettes privées et d'exploitation, y compris celles garanties par gage immobilier. Les articles 7 et 7a demeurent réservés.
@@ -89,6 +89,8 @@ décrète
 <sup>4</sup> La législation régissant les prestations circonstancielles peut prendre en compte pour le calcul du revenu déterminant les charges non reconnues par la LI.
 
 <sup>5</sup> Le Conseil d'Etat règle le calcul du revenu déterminant des personnes ne disposant pas de taxation fiscale, notamment les contribuables imposés à la source, ainsi que des personnes disposant d'une taxation non entrée en force ou taxées d'office.
+
+<sup>7</sup> Le Conseil d'Etat est compétent pour fixer les forfaits au sens de l'article 6, alinéas 2, lettre a et 6.
 
 ###### Art. 7 Fortune immobilière[^6]
 
@@ -136,13 +138,13 @@ décrète
 
 <sup>1</sup> Les autorités chargées du traitement des demandes et de l'attribution des prestations énumérées à l'article 2 échangent, par l'intermédiaire de la base centralisée des données, les données mentionnées à l'article 11. A cette fin, elles communiquent ces données à la base centralisée et peuvent accéder à ces données par le biais d'une procédure d'appel. Les autorités d'application de la loi sur la protection des mineurs[^12] ne communiquent pas de données.
 
-<sup>2</sup> Les autorités d'application de la loi sur l'action sociale vaudoise[^13] , de l'assistance judiciaire[^14] et des prestations complémentaires cantonales pour familles[^15] ont également accès aux données nécessaires pour l'accomplissement de leurs tâches.
+<sup>2</sup> Les autorités d'application de la loi sur l'action sociale vaudoise, de l'assistance judiciaire, de prestations complémentaires cantonales pour familles et prestations cantonales de la rente-pont et de l'aide individuelle à l'hébergement des personnes handicapées ou en grandes difficultés sociales ont également accès aux données nécessaires pour l'accomplissement de leurs tâches.
 
-<sup>2bis</sup> Le Conseil d'Etat peut autoriser les autorités cantonales ou communales chargées d'appliquer des règlementations renvoyant à la présente loi pour définir un revenu déterminant à traiter les données nécessaires à l'accomplissement de leurs tâches. Il fait figurer les autorités concernées dans une liste annexée au règlement d'application de la présente loi.
+<sup>2bis</sup> Le Conseil d'Etat peut autoriser les autorités cantonales ou communales chargées d'appliquer des règlementations renvoyant à la présente loi pour définir un revenu déterminant à traiter les données nécessaires à l'accomplissement de leurs tâches. Il fait figurer les autorités concernées dans une liste annexée au règlement d'application[^13] de la présente loi.
 
-<sup>3</sup> L'Administration cantonale des impôts, le Service cantonal en charge des relations avec la Confédération en matière de registres des habitants et autres registres de personnes au sens de l'article 9 de la loi fédérale sur l'harmonisation des registres[^16] , les autorités d'application de la loi sur l'action sociale vaudoise[^13] et la Caisse cantonale vaudoise de compensation de l'assurance-vieillesse et survivants, communiquent à la base centralisée les données nécessaires à déterminer le droit aux prestations. Le secret fiscal est levé à cet égard.
+<sup>3</sup> L'Administration cantonale des impôts, le Service cantonal en charge des relations avec la Confédération en matière de registres des habitants et autres registres de personnes au sens de l'article 9 de la loi fédérale sur l'harmonisation des registres[^14] , les autorités d'application de la loi sur l'action sociale vaudoise[^15] et la Caisse cantonale vaudoise de compensation de l'assurance-vieillesse et survivants, communiquent à la base centralisée les données nécessaires à déterminer le droit aux prestations. Le secret fiscal est levé à cet égard.
 
-<sup>4</sup> La Caisse cantonale vaudoise de compensation de l'assurance-vieillesse et survivants communique à la base centralisée les informations sur les prestations complémentaires dans les conditions posées par l'article 50a de la loi fédérale sur l'assurance-vieillesse et survivants[^17] .
+<sup>4</sup> La Caisse cantonale vaudoise de compensation de l'assurance-vieillesse et survivants communique à la base centralisée les informations sur les prestations complémentaires dans les conditions posées par l'article 50a de la loi fédérale sur l'assurance-vieillesse et survivants[^16] .
 
 <sup>5</sup> Les organes responsables pour l'organisation, la gestion et l'exploitation de la base centralisée de données ont accès à cette base et exploitent les données y répertoriées pour l'exécution de leurs tâches.
 
@@ -171,7 +173,7 @@ décrète
 
 ###### Art. 16 Loi sur la protection des données
 
-<sup>1</sup> Pour le surplus, la loi vaudoise sur la protection des données personnelles[^18] est applicable.
+<sup>1</sup> Pour le surplus, la loi vaudoise sur la protection des données personnelles[^17] est applicable.
 
 # Chapitre V Dispositions transitoires et finales
 
@@ -179,9 +181,9 @@ décrète
 
 <sup>1</sup> Dès son entrée en vigueur, la présente loi est applicable aux demandes pendantes de prestations au sens de l'article 2.
 
-###### Art. 17a Entrée en vigueur de l'article 7a[^19]
+###### Art. 17a Entrée en vigueur de l'article 7a[^18]
 
-<sup>1</sup> L'article 7a de la présente loi n'est pas applicable aux aides au sens de la loi du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle (LAEF)[^20] octroyées pour l'année de formation en cours au moment de son entrée en vigueur. Ces aides demeurent soumises à l'article 22, alinéa 2 LAEF, que la décision d'octroi ait été rendue avant ou après l'entrée en vigueur de l'article 7a LHPS.
+<sup>1</sup> L'article 7a de la présente loi n'est pas applicable aux aides au sens de la loi du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle (LAEF)[^19] octroyées pour l'année de formation en cours au moment de son entrée en vigueur. Ces aides demeurent soumises à l'article 22, alinéa 2 LAEF, que la décision d'octroi ait été rendue avant ou après l'entrée en vigueur de l'article 7a LHPS[^20].
 
 ###### Art. 18 Evaluation
 
@@ -193,30 +195,42 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 1, b, Tiret 7; entrée en vigueur au 01.01.2029) / Modif. 4 du 11.12.2019 (Abrogation Al. 1, b, Tiret 6; entrée en vigueur au 01.03.2020; Introduction Art. 6, Al. 6; entrée en vigueur au 01.01.2021; Introduction Art. 6, Al. 7; entrée en vigueur au 01.03.2020; Introduction Art. 20; entrée en vigueur au 01.03.2020)
-[^2]: Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( BLV 850.11)
+###### Art. 20 Dispositions transitoires de la loi modifiante du 11.12.2019[^21]
+
+<sup>1</sup> Jusqu'au 31 décembre 2020, en dérogation à l'article 6, alinéa 2, le revenu déterminant unifié est constitué :
+
+- a. du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI[^5]), majoré des montants affectés aux formes reconnues de prévoyance individuelle liée (3e pilier A), des montants déduits fiscalement pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager l'environnement, des pertes commerciales de l'activité indépendante, des pertes commerciales non compensées, ainsi que des pertes sur participations commerciales qualifiées, puis diminué d'un forfait fixe pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager l'environnement. L'alinéa 6 demeure réservé ;
+- b. d'un quinzième du montant composé de la fortune nette au sens de la LI, majorée de l'ensemble des dettes privées et d'exploitation, y compris celles garanties par gage immobilier. Les articles 7 et 7a demeurent réservés.
+
+<sup>2</sup> Jusqu'au 31 décembre 2020, en dérogation à l'article 6, alinéa 6, en cas d'actualisation financière au sens de l'article 8, alinéa 2, ainsi qu'en présence d'une situation particulière de taxation au sens de l'alinéa 5, des forfaits fixes s'appliquent aux frais d'acquisition du revenu (frais de transport et de repas, ainsi que d'autres frais professionnels) et aux frais de maladie.
+
+<sup>3</sup> Le Conseil d'Etat est compétent pour fixer les forfaits au sens de l'article 20, alinéas 1, lettre a et 2.
+
+[^1]: Historique: Modif. 4 du 11.12.2019 (Abrogation Al. 1, b, Tiret 6; entrée en vigueur au 01.03.2020) / Modif. 1 du 09.11.2010 (Introduction Al. 1, b, Tiret 7; entrée en vigueur au 01.01.2029) / Modif. 4 du 11.12.2019 (Introduction Art. 6, Al. 6; entrée en vigueur au 01.01.2021)
+[^2]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^3]: Voir arrêté de mise en vigueur du 30.05.2012 (RL 170.50)
-[^4]: Historique: Modif. 2 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.03.2016) / Modif. 4 du 11.12.2019 (Modification Al. 2, a; entrée en vigueur au 01.01.2021; Introduction Al. 6; entrée en vigueur au 01.01.2021; Introduction Al. 7; entrée en vigueur au 01.03.2020; Introduction Art. 20; entrée en vigueur au 01.03.2020)
+[^4]: Historique: Modif. 2 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.03.2016) / Modif. 4 du 11.12.2019 (Introduction Al. 7; entrée en vigueur au 01.03.2020) / Modif. 4 du 11.12.2019 (Modification Al. 2, a; entrée en vigueur au 01.01.2021; Introduction Al. 6; entrée en vigueur au 01.01.2021)
 [^5]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^6]: Historique: Modif. 2 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.03.2016)
 [^7]: Historique: Modif. 2 du 08.12.2015 (Introduction Art. 7a; entrée en vigueur au 01.01.2017)
 [^8]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
 [^9]: Loi du 19.12.2006 d'application dans le Canton de Vaud de la loi fédérale sur le partenariat (BLV 211.23)
 [^10]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[^11]: Historique: Modif. 2 du 08.12.2015 (Introduction Al. 2bis; entrée en vigueur au 01.03.2016) / Modif. 4 du 11.12.2019 (Introduction Art. 6, Al. 6; entrée en vigueur au 01.01.2021; Introduction Art. 6, Al. 7; entrée en vigueur au 01.03.2020; Modification Al. 2; entrée en vigueur au 01.03.2020; Introduction Art. 20; entrée en vigueur au 01.03.2020) / Modif. 5 du 06.06.2023 (Modification Al. 2; entrée en vigueur au 01.09.2023; Introduction Al. 2, a-f; entrée en vigueur au 01.09.2023)
+[^11]: Historique: Modif. 2 du 08.12.2015 (Introduction Al. 2bis; entrée en vigueur au 01.03.2016) / Modif. 4 du 11.12.2019 (Modification Al. 2; entrée en vigueur au 01.03.2020) / Modif. 4 du 11.12.2019 (Introduction Art. 6, Al. 6; entrée en vigueur au 01.01.2021) / Modif. 5 du 06.06.2023 (Modification Al. 2; entrée en vigueur au 01.09.2023; Introduction Al. 2, a-f; entrée en vigueur au 01.09.2023)
 [^12]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^13]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^14]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^15]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
-[^16]: Loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autre registres officiels de personnes (RS 431.02)
-[^17]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
-[^18]: Loi du 25.05.1981 sur les fichiers informatiques et la protection des données personnelles (BLV 172.65)
-[^19]: Historique: Modif. 3 du 14.12.2016 (Introduction Art. 17a; entrée en vigueur au 01.01.2017)
-[^20]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[^21]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^22]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^23]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
-[^24]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
-[^25]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-[^26]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^27]: Accord-cadre du 24.06.2005 pour la collaboration intercantonale assortie d'une compensation des charges (BLV 610.95)
+[^13]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
+[^14]: Loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autre registres officiels de personnes (RS 431.02)
+[^15]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^16]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[^17]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^18]: Historique: Modif. 3 du 14.12.2016 (Introduction Art. 17a; entrée en vigueur au 01.01.2017)
+[^19]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[^20]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^21]: Historique: Modif. 4 du 11.12.2019 (Introduction Art. 20; entrée en vigueur au 01.03.2020) / Modif. 4 du 11.12.2019 (Introduction Art. 6, Al. 6; entrée en vigueur au 01.01.2021)
+[^22]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
+[^23]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^24]: Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( BLV 850.11)
+[^25]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
+[^26]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^27]: Loi du 25.05.1981 sur les fichiers informatiques et la protection des données personnelles (BLV 172.65)
+[^28]: Accord-cadre du 24.06.2005 pour la collaboration intercantonale assortie d'une compensation des charges (BLV 610.95)
