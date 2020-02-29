@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.311"
 title: "Musikschulverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133305/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23750"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.311
 
 Musikschulverordnung (MSV)
-vom 22.02.2012 (Stand 01.01.2012)
+vom 22.02.2012 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 15 des Musikschulgesetzes vom 8. Juni 2011 (MSG 1)),
@@ -25,7 +25,7 @@ beschliesst:
 Art. 1
 Zuständigkeit
 1
-Das Amt für Kindergarten, Volksschule und Beratung ist zuständig für die Anerkennung der Musikschulen.
+Das Amt für Kindergarten, Volksschule und Beratung ist zuständig für die Anerkennung der Musikschulen. *
 Art. 2
 Gesuch
 1
@@ -263,7 +263,7 @@ Aufgaben
 1
 Zuständig für den Abschluss des Leistungsvertrags zwischen dem Kanton
 und dem Verband der Musikschulen ist das Amt für Kindergarten, Volksschule
-und Beratung.
+und Beratung. *
 2
 
 a
@@ -279,14 +279,14 @@ die Entschädigung für die Übernahme dieser Aufgaben,
 die Geltungsdauer und die Auflösungsmodalitäten sowie
 die Berichterstattung und die Verantwortlichkeiten.
 
-Art. 19
-Zusammenarbeit und Informationsaustausch
-1
-Der Verband der Musikschulen stellt die Zusammenarbeit und den Informationsaustausch mit dem Amt für Kindergarten, Volksschule und Beratung sicher.
-
 432.311
 
 6
+
+Art. 19
+Zusammenarbeit und Informationsaustausch
+1
+Der Verband der Musikschulen stellt die Zusammenarbeit und den Informationsaustausch mit dem Amt für Kindergarten, Volksschule und Beratung sicher. *
 
 4 Beiträge und Abrechnungsverfahren
 Art. 20
@@ -323,21 +323,21 @@ Dauer der Beitragsberechtigung
 1
 Die Beitragsberechtigung gilt jeweils bis zum Ende des Semesters, während
 dem die Alterslimiten erreicht werden, längstens jedoch bis zum Ende des Semesters, mit dem die Ausbildung beendet wird.
-Art. 24
-Abrechnungsverfahren
-1
-Der Verband der Musikschulen reicht dem Amt für Kindergarten, Volksschule
-und Beratung die für die Bemessung der Beiträge an die Musikschulen
-massgebenden Unterlagen bis am 31. Mai des folgenden Kalenderjahres ein.
 
 7
 
 432.311
 
+Art. 24
+Abrechnungsverfahren
+1
+Der Verband der Musikschulen reicht dem Amt für Kindergarten, Volksschule
+und Beratung die für die Bemessung der Beiträge an die Musikschulen
+massgebenden Unterlagen bis am 31. Mai des folgenden Kalenderjahres ein. *
 2
 
 Das Amt für Kindergarten, Volksschule und Beratung erstellt die Abrechnung,
-verfügt die Beiträge und zahlt sie bis am 31. August des folgenden Kalenderjahres an die Musikschulen aus.
+verfügt die Beiträge und zahlt sie bis am 31. August des folgenden Kalenderjahres an die Musikschulen aus. *
 3
 
 Bis zu 90 Prozent der Beiträge können bevorschusst werden.
@@ -378,6 +378,10 @@ A1 Anhang 1 zu Artikel 11 Absatz 3
 Art. A1-1
 1
 
+432.311
+
+8
+
 Anzahl Fachbelegungen
 
 %
@@ -393,14 +397,6 @@ Anzahl Fachbelegungen
 200–299
 
 52
-
-432.311
-
-8
-
-Anzahl Fachbelegungen
-
-%
 
 300–399
 
@@ -437,6 +433,14 @@ Anzahl Fachbelegungen
 1100–1199
 
 186
+
+9
+
+432.311
+
+Anzahl Fachbelegungen
+
+%
 
 1200–1299
 
@@ -494,14 +498,6 @@ Anzahl Fachbelegungen
 
 355
 
-9
-
-432.311
-
-Anzahl Fachbelegungen
-
-%
-
 2600–2699
 
 365
@@ -531,6 +527,10 @@ Anzahl Fachbelegungen
 Der Beschäftigungsgrad wird jedes dritte Jahr auf den 1. August angepasst.
 Er richtet sich nach der durchschnittlichen Anzahl Fachbelegungen der vergangenen drei Schuljahre
 
+432.311
+
+10
+
 A2 Anhang 2 zu Artikel 15 Absatz 2
 Art. A2-1
 1
@@ -554,42 +554,92 @@ Im Namen des Regierungsrates
 Die Präsidentin: Pulver
 Der Staatsschreiber: Nuspliger
 
-432.311
-
-10
-
-Änderungstabelle - nach Beschluss
-Beschluss
-22.02.2012
-
-Inkrafttreten
-01.01.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-12-24
-
 11
 
 432.311
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 22.02.2012
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 Inkrafttreten
 01.01.2012
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-24
+20-015
+20-015
+20-015
+20-015
+20-015
+
+432.311
+
+12
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+
+Beschluss
+22.02.2012
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+
+Inkrafttreten
+01.01.2012
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+12-24
+20-015
+20-015
+20-015
+20-015
+20-015
