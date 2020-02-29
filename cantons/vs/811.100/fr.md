@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/99266/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l'exercice des professions de la santé et
 leur surveillance
-du 18.03.2009 (état 01.10.2018)
+du 18.03.2009 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu les dispositions de la loi fédérale sur les professions médicales universitaires du 23 juin 2006 (LPMéd);
@@ -492,7 +492,9 @@ optométriste.
 
 Chaque commerce d'optique doit être placé sous la responsabilité d'un
 opticien diplômé, d'un optométriste ou d'un opticien autorisé par le département. Le nom du responsable doit être inscrit lisiblement sur la porte ou la
-devanture du commerce.
+devanture du commerce. Une permanence doit être garantie durant 80
+pour cent au minimum des heures d’ouverture du commerce par une ou
+des personnes qualifiées. Par personne qualifiée, on entend opticien diplômé, optométriste ou opticien autorisé. *
 4
 
 Art. 26a * Ostéopathes
@@ -937,6 +939,7 @@ Art. 26
 25.10.2017
 25.10.2017
 08.08.2018
+20.11.2019
 
 01.01.2014
 01.01.2014
@@ -953,6 +956,7 @@ Art. 26
 01.01.2018
 01.01.2018
 01.10.2018
+01.03.2020
 
 Art. 27 al. 1
 Art. 27 al. 2
@@ -969,6 +973,7 @@ Art. 49 al. 2
 Art. 49 al. 3
 Art. 49 al. 4
 Art. 16a
+Art. 26 al. 4
 
 première
 version
@@ -996,6 +1001,7 @@ modifié
 introduit
 introduit
 introduit
+modifié
 
 18
 
@@ -1022,6 +1028,7 @@ BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 33/2018
+RO/AGS 2019-104
 
 811.100
 
@@ -1065,6 +1072,7 @@ Art. 26
 01.01.2014
 01.01.2014
 
+Art. 26 al. 4
 Art. 26a
 Art. 27 al. 1
 Art. 27 al. 2
@@ -1081,6 +1089,7 @@ Art. 49 al. 2
 Art. 49 al. 3
 Art. 49 al. 4
 
+20.11.2019
 16.12.2010
 18.12.2013
 18.12.2013
@@ -1097,6 +1106,7 @@ Art. 49 al. 4
 25.10.2017
 25.10.2017
 
+01.03.2020
 01.01.2011
 01.01.2014
 01.01.2014
@@ -1128,6 +1138,7 @@ modifié
 modifié
 révisé
 totalement
+modifié
 introduit
 modifié
 modifié
@@ -1153,6 +1164,7 @@ BO/Abl. 33/2018
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
+RO/AGS 2019-104
 BO/Abl. 2/2011
 BO/Abl. 52/2013
 BO/Abl. 52/2013

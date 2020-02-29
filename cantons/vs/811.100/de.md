@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/99266/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ausübung und Beaufsichtigung der
 Gesundheitsberufe
-vom 18.03.2009 (Stand 01.10.2018)
+vom 18.03.2009 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen des Bundesgesetzes über die universitären
@@ -480,6 +480,9 @@ wurden, zu formen und abzugeben.
 Jedes Optikergeschäft muss der Verantwortung eines diplomierten Optikers, eines Optometrists oder eines Optikers unterstellt sein, der über eine
 Bewilligung des Departements verfügt. Der Name des Verantwortlichen ist
 leserlich auf der Türe oder im Schaufenster des Geschäfts aufzuführen.
+Für mindestens 80 Prozent der Öffnungszeiten des Geschäfts muss ein
+Bereitschaftsdienst durch eine oder mehrere qualifizierte Personen
+gewährleistet sein. Eine qualifizierte Person ist ein diplomierter Optiker, Optometrist oder Optiker. *
 4
 
 Art. 26a * Osteopathen
@@ -877,6 +880,7 @@ Beschluss
 25.10.2017
 25.10.2017
 08.08.2018
+20.11.2019
 
 Inkrafttreten
 01.07.2009
@@ -903,6 +907,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.10.2018
+01.03.2020
 
 Element
 Erlass
@@ -929,6 +934,7 @@ Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 4
 Art. 16a
+Art. 26 Abs. 4
 
 Änderung
 Erstfassung
@@ -955,6 +961,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 18/2009
@@ -981,6 +988,7 @@ BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 33/2018
+RO/AGS 2019-104
 
 19
 
@@ -997,6 +1005,7 @@ Art. 16a
 Art. 21 Abs. 2
 Art. 24 Abs. 1
 Art. 26
+Art. 26 Abs. 4
 Art. 26a
 Art. 27 Abs. 1
 Art. 27 Abs. 2
@@ -1025,6 +1034,7 @@ Beschluss
 18.12.2013
 18.12.2013
 18.12.2013
+20.11.2019
 16.12.2010
 18.12.2013
 18.12.2013
@@ -1051,6 +1061,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.03.2020
 01.01.2011
 01.01.2014
 01.01.2014
@@ -1077,6 +1088,7 @@ eingefügt
 geändert
 geändert
 totalrevidiert
+geändert
 eingefügt
 geändert
 geändert
@@ -1103,6 +1115,7 @@ BO/Abl. 33/2018
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
+RO/AGS 2019-104
 BO/Abl. 2/2011
 BO/Abl. 52/2013
 BO/Abl. 52/2013
