@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "935.31"
 title: "LOI sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/183964/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/195082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32165"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2016 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 27.01.2021
 
 LOI
 sur les auberges et les débits de boissons
@@ -21,7 +21,6 @@ sur les auberges et les débits de boissons
 du 26 mars 2002
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Titre I
@@ -88,9 +87,9 @@ Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
 
 e.
 
-Art. 3
-
 à la livraison de mets.
+
+Art. 3
 
 Exceptions 2
 
@@ -109,14 +108,14 @@ mets et des boissons) ;
 
 c.
 
-les hôpitaux, les cliniques et autres établissements sanitaires définis par la loi sur la santé publique,
-dans la mesure où il ne s'agit que de la couverture de leurs propres besoins ;
+les hôpitaux, les cliniques et autres établissements sanitaires définis par la loi sur la santé
+publique[A], dans la mesure où il ne s'agit que de la couverture de leurs propres besoins ;
 
 d.
 
 les homes ou pensions pour personnes âgées et autres établissements médico-sociaux au sens de
-la loi d'aide aux personnes recourant à l'hébergement médico-social dans la mesure où il s'agit de la
-couverture de leurs propres besoins ;
+la loi d'aide aux personnes recourant à l'hébergement médico-social[B] dans la mesure où il s'agit de
+la couverture de leurs propres besoins ;
 
 e.
 
@@ -142,9 +141,15 @@ i.
 les kiosques et roulottes, pour autant qu'ils soient exploités moins de six mois par année, qu'ils
 puissent accueillir moins de dix personnes et qu'ils ne servent pas de mets.
 
-2 Le règlement d'exécution précise les conditions d'exploitation des exceptions prévues à l'alinéa 1 et
+2 Le règlement d'exécution[C] précise les conditions d'exploitation des exceptions prévues à l'alinéa 1 et
 
 peut prévoir d'autres catégories.
+
+[A] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[B] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
 
 Art. 4
 
@@ -162,16 +167,17 @@ b.
 l'autorisation d'exploiter.
 
 2 L'autorisation d'exercer est délivrée à la personne physique responsable de l'établissement.
-3 L'autorisation d'exploiter est délivrée à la personne morale ou physique, propriétaire ou titulaire du
-
-contrat de bail à loyer ou d'un contrat analogue, qui exploite le fonds de commerce.
-4…
 
 2
 
 Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
 
 2
+
+3 L'autorisation d'exploiter est délivrée à la personne morale ou physique, propriétaire ou titulaire du
+
+contrat de bail à loyer ou d'un contrat analogue, qui exploite le fonds de commerce.
+4…
 
 Art. 5
 
@@ -230,25 +236,25 @@ certaines catégories de licences.
 
 3 Lors du dépôt de la requête de délégation des compétences par la commune, le département vérifie
 
-que les conditions fixées par le règlement [A] sont respectées.
+que les conditions fixées par le règlement [C] sont respectées.
 
 4 Les communes qui ont obtenu une délégation des compétences peuvent y renoncer. Le règlement en
 
 fixe les modalités.
-
-5 Lorsqu'une commune est au bénéfice d'une délégation des compétences, la municipalité est
-
-compétente à la place du département à chaque fois que ce dernier est cité dans la présente loi. Les
-articles 7, 8 et 10 sont réservés.
-[A] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
-
-boissons ( BLV 935.31.1)
 
 2
 
 Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
 
 3
+
+5 Lorsqu'une commune est au bénéfice d'une délégation des compétences, la municipalité est
+
+compétente à la place du département à chaque fois que ce dernier est cité dans la présente loi. Les
+articles 7, 8 et 10 sont réservés.
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
 
 Art. 7
 
@@ -273,7 +279,8 @@ Registre des licences 2
 1 Le département met sur pied et tient un registre informatique public mentionnant toutes les licences
 
 au sens de l'article 4 délivrées et qui sont en cours d'exploitation. Les dispositions de la loi cantonale
-sur la protection des données personnelles sont réservées.
+sur la protection des données personnelles sont réservées[D].
+[D] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 
 Art. 9
 
@@ -289,15 +296,17 @@ Formation professionnelle 2
 
 1 Le département est seul compétent en matière de contrôle de la formation professionnelle et de
 
-reconnaissance des diplômes et autres certificats [B] .
+reconnaissance des diplômes et autres certificats .
 
 2 Il peut déléguer la tâche de reconnaissance des diplômes et autres certificats à une association
 
 professionnelle.
 
-[B] Voir loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les
+2
 
-maisons de jeu (BLV 935.51)
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+4
 
 Titre III
 
@@ -319,12 +328,6 @@ mets.
 2 Elle permet également de livrer des mets et des boissons au sens de l'article 23 ainsi que de les
 
 vendre accessoirement à l'emporter.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-4
 
 Art. 12
 
@@ -351,7 +354,7 @@ des boissons avec et sans alcool jusqu'à concurrence de vingt hôtes.
 
 3 La licence de caveau permet à un vigneron ou à une association de vignerons de servir ses vins et les
 
-mets d'accompagnement définis par le règlement d'exécution [A] .
+mets d'accompagnement définis par le règlement d'exécution [C] .
 
 4 La licence de chalet d'alpage permet de loger des hôtes et de leur servir ainsi qu'aux passants des
 
@@ -362,7 +365,7 @@ service des mets définis par le règlement d'exécution.
 
 sont pas exploités plus de six mois par année.
 
-[A] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
 boissons ( BLV 935.31.1)
 
@@ -373,6 +376,12 @@ Café-bar 2
 1 La licence de café-bar permet de servir des boissons avec et sans alcool à consommer sur place, à
 
 l'exclusion des mets.
+
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+5
 
 2 Elle permet également de les livrer au sens de l'article 23, ainsi que de les vendre accessoirement à
 
@@ -396,12 +405,6 @@ Discothèque 2
 clientèle a la possibilité de danser. Pour les établissements avec restauration, elle permet de servir, en
 outre, des mets à consommer sur place.
 2 Elle ne permet pas la vente à l'emporter de mets ou de boissons avec et sans alcool.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-5
 
 Art. 17
 
@@ -444,6 +447,12 @@ Bar à café
 
 vendre accessoirement à l'emporter.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+6
+
 Chapitre III
 Art. 21
 
@@ -463,22 +472,17 @@ Horaire d'exploitation 2
 
 distinction entre les différents types d'établissements et les différentes zones ou quartiers de la
 commune. Il peut aussi fixer des conditions particulières visant à protéger les riverains des nuisances
-excessives. Les dispositions de la loi sur l'aménagement du territoire et les constructions sont
+excessives. Les dispositions de la loi sur l'aménagement du territoire et les constructions[E] sont
 réservées.
 2 Le titulaire de l'autorisation d'exploiter fixe librement l'horaire d'exploitation de son établissement
 
 dans ces limites. Les heures d'ouverture habituelles sont communiquées à la municipalité et affichées
 à l'extérieur de l'établissement.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-6
-
 3 La commune peut interdire la vente et le service de boissons avec alcool pendant une partie de
 
 l'horaire d'exploitation de l'établissement.
+
+[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Titre IV
 
@@ -513,6 +517,12 @@ Heures de fermeture 2
 
 fermeture que les autres magasins de la commune.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+7
+
 2 La commune peut interdire la vente et la livraison des boissons alcooliques à l'emporter pendant une
 
 partie des heures d'ouverture du magasin.
@@ -541,12 +551,6 @@ Autres dispositions applicables 2
 1 Les autres dispositions de la présente loi sont applicables par analogie aux traiteurs et aux débits à
 
 l'emporter, à l'exception des articles 48 et 51.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-7
 
 Titre V
 Art. 28
@@ -582,11 +586,17 @@ de la manifestation, si elle nécessite également une autorisation cantonale.
 
 débits pour le compte de l'organisation.
 
-5 Le permis confère les droits et les obligations définis par le règlement d'exécution [A] .
+5 Le permis confère les droits et les obligations définis par le règlement d'exécution [C] .
 
-[A] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
 boissons ( BLV 935.31.1)
+
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+8
 
 Art. 29
 
@@ -608,12 +618,6 @@ Autres dispositions applicables 2
 1 Les articles 37, 41, 45, 47, 50 à 53, 55a, 59 à 60b, 62 et 62a sont applicables par analogie aux permis
 
 temporaires.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-8
 
 Titre VI
 
@@ -651,6 +655,12 @@ Durée de validité 2
 
 1 La durée générale de validité des licences est fixée par le département.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+9
+
 Titre VII
 Art. 34
 
@@ -679,12 +689,6 @@ compétents de la conformité des locaux.
 l'honneur peuvent se voir refuser une autorisation d'exploiter ou d'exercer, cela aussi longtemps que la
 condamnation n'est pas radiée du casier judiciaire.
 
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-9
-
 Art. 36
 
 Autorisation d'exercer 2
@@ -694,7 +698,7 @@ Autorisation d'exercer 2
 avoir suivi les cours obligatoires et réussi l'examen professionnel organisé en vue de la délivrance du
 certificat de capacité de la catégorie d'établissement concernée ou bénéficier d'une formation jugée
 équivalente, notamment en vertu de traités internationaux.
-2 Le règlement fixe les conditions selon les catégories d'établissements et les critères permettant de
+2 Le règlement[C] fixe les conditions selon les catégories d'établissements et les critères permettant de
 
 juger de l'équivalence des formations.
 
@@ -702,6 +706,9 @@ juger de l'équivalence des formations.
 
 certaines catégories de licences ou certains types d'établissements. Il peut déléguer l'octroi de ces
 dispenses à une association professionnelle.
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
 
 Art. 37
 
@@ -720,6 +727,12 @@ Exceptions 2
 ayants droit à continuer l'exploitation jusqu'à ce qu'un nouveau titulaire ait été trouvé, au maximum
 pendant deux ans.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+10
+
 2 En cas de faillite du titulaire de l'autorisation d'exploiter, le département peut autoriser les créanciers
 
 ou ayants droit à continuer l'exploitation jusqu'à ce qu'un nouveau titulaire ait été trouvé, au maximum
@@ -736,11 +749,15 @@ alimentaire.
 
 2 Les établissements bénéficiant d'une licence permettant la préparation de mets doivent être dotés
 
-d'un agencement répondant aux exigences fixées par le règlement d'exécution.
+d'un agencement répondant aux exigences fixées par le règlement d'exécution[C].
 
 3 Les locaux figurant sur la licence, ainsi que les locaux attenants, doivent être, en tout temps, aisément
 
 accessibles et contrôlables.
+
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
 
 Art. 40
 
@@ -750,12 +767,6 @@ Autorisation du propriétaire 2
 
 lui-même propriétaire de l'immeuble dans lequel il se propose d'exploiter un établissement doit produire
 l'autorisation du propriétaire.
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-10
 
 Art. 41
 
@@ -782,6 +793,12 @@ des autres établissements de la localité.
 
 2 Leurs choix et leurs modifications sont soumis à l'autorisation préalable de la commune.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+11
+
 Art. 43
 
 Animations et manifestations
@@ -799,11 +816,13 @@ Transformations, changement d'affectation 2
 1 Les transformations, y compris l'agrandissement des locaux, la création et l'agrandissement de
 
 terrasses, ainsi que tout changement de catégorie de licence sont soumis à l'autorisation spéciale du
-département. Les dispositions de la loi sur l'aménagement du territoire et les constructions sont
+département. Les dispositions de la loi sur l'aménagement du territoire et les constructions[E] sont
 réservées.
 2 Les établissements transformés dont l'affectation a été modifiée ou l'exploitation transférée dans de
 
 nouveaux locaux sans autorisation peuvent être fermés par le département.
+
+[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 45
 
@@ -817,13 +836,11 @@ en tout temps, des boissons non alcooliques.
 
 celui de la boisson alcoolique la moins chère.
 
-3 Le règlement d'exécution en fixe les modalités.
+3 Le règlement d'exécution[C] en fixe les modalités.
 
-2
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-11
+boissons ( BLV 935.31.1)
 
 Art. 46
 
@@ -846,6 +863,12 @@ soumis à licence et les locaux attenants.
 3 Toute intervention de police, faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais au
 
 département par l'envoi d'une copie de celui-ci.
+
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+12
 
 Art. 48
 
@@ -875,7 +898,7 @@ aux personnes en état d'ébriété;
 
 b.
 
-aux personnes de moins de 16 ans révolus (loi scolaire [C] réservée);
+aux personnes de moins de 16 ans révolus (loi scolaire [F] réservée);
 
 c.
 
@@ -883,8 +906,6 @@ aux personnes de moins de 18 ans révolus, s'il s'agit de boissons distillées o
 telles.
 
 2 Il est également interdit :
-
-2
 
 a.
 
@@ -907,15 +928,11 @@ e.
 
 de proposer la vente de boissons alcooliques à un prix fixe, quelle que soit la quantité remise.
 
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-12
-
 3 Il est également interdit au titulaire d'une licence sans alcool d'y tolérer la consommation de boissons
 
 alcooliques.
 
-[C] Loi scolaire du 12.06.1984 (BLV 400.01)
+[F] Loi scolaire du 12.06.1984 (BLV 400.01)
 
 Art. 51
 
@@ -933,6 +950,12 @@ possession d'une pièce d'identité valable, à l'exclusion des salons de jeux.
 
 s'ils sont en possession d'une pièce d'identité valable, à l'exclusion des salons de jeux.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+13
+
 4 Les mineurs de plus de 16 ans révolus peuvent fréquenter tous les établissements, à l'exclusion des
 
 night-clubs, qui ne sont accessibles que dès 18 ans révolus.
@@ -943,11 +966,11 @@ Jeux de hasard et autres jeux
 
 1 Les jeux de hasard, à l'exclusion des jeux de loterie exploités dans un but d'utilité publique ou de
 
-bienfaisance, sont interdits dans tous les établissements. Les dispositions concernant les casinos [B]
+bienfaisance, sont interdits dans tous les établissements. Les dispositions concernant les casinos[G]
 sont réservées.
 2 Les autres jeux ne sont autorisés que pour autant que l'enjeu soit minime au sens du règlement.
 
-[B] Voir loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les
+[G] Loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les
 
 maisons de jeu (BLV 935.51)
 
@@ -976,12 +999,6 @@ indépendamment d'un soupçon concret. La fouille consiste alors en une palpatio
 vêtements à la recherche d'objets interdits par la commune, notamment d'armes ou d'objets
 dangereux, ou encore de produits stupéfiants.
 
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-13
-
 3 Les titulaires d'une licence doivent refuser l'accès à leur établissement aux personnes qui refusent la
 
 fouille imposée au sens de l'alinéa 2 ou dont celle-ci révèle qu'elles sont en possession d'objets
@@ -994,6 +1011,12 @@ armes les objets que les personnes fouillées lui auront spontanément remis pou
 
 Les titulaires de la licence doivent veiller au respect de ceux-ci dans l'établissement et à ses abords
 immédiats.
+
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+14
 
 Titre X
 
@@ -1025,8 +1048,8 @@ Force exécutoire des décisions de taxation 1
 1 Les décisions relatives aux taxes, émoluments et contributions qui n'ont pas fait l'objet d'un recours,
 
 de même que les décisions cantonales de dernière instance ont force exécutoire au sens de l'article 80
-de la loi fédérale sur la poursuite pour dettes et la faillite [D] .
-[D] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+de la loi fédérale sur la poursuite pour dettes et la faillite [H] .
+[H] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 53d
 
@@ -1037,14 +1060,6 @@ Exception 1, 2
 de licence de débit de boissons alcooliques à l'emporter dont le chiffre d'affaires réalisé sur les
 boissons alcooliques au sens de l'article 53e est supérieur à un montant minimum fixé par le
 règlement.
-
-1
-2
-
-Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-14
 
 Chapitre II
 Art. 53e
@@ -1064,6 +1079,14 @@ alcooliques au cours des deux années précédentes.
 
 3 La taxe est perçue annuellement et ne peut être inférieure à CHF 200.- par an.
 4 Le Conseil d'Etat fixe, par voie réglementaire, le calcul et les modalités de perception de la taxe.
+
+1
+2
+
+Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+15
 
 Art. 53f
 
@@ -1103,14 +1126,6 @@ Répartition 1, 2
 incombent à l'Etat, est réparti par moitié entre l'Etat et les communes selon le lieu d'exploitation des
 débits de boissons alcooliques à l'emporter.
 
-1
-2
-
-Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-15
-
 Chapitre III
 Art. 54
 
@@ -1122,13 +1137,19 @@ Emolument de délivrance de la licence 2
 
 effectifs relatifs au travail de l'administration occasionné par la délivrance des licences au sens de
 l'article 4.
-2 Lors du dépôt de la demande, le département perçoit une avance fixée par le règlement d'application.
+2 Lors du dépôt de la demande, le département perçoit une avance fixée par le règlement
+
+d'application[C].
+
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
 
 Art. 55
 
 Emolument de surveillance
 
-1 Le Conseil d'Etat fixe par voie réglementaire [A] le tarif des émoluments destinés à couvrir les frais
+1 Le Conseil d'Etat fixe par voie réglementaire [C] le tarif des émoluments destinés à couvrir les frais
 
 effectifs relatifs au travail de l'administration occasionné par la surveillance ordinaire des
 établissements.
@@ -1136,8 +1157,15 @@ effectifs relatifs au travail de l'administration occasionné par la surveillanc
 2 Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les
 
 frais effectifs relatifs au travail administratif ainsi engendré.
+1
+2
 
-[A] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+16
+
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
 boissons ( BLV 935.31.1)
 
@@ -1160,9 +1188,9 @@ métiers de bouche.
 2 L'Etat et les organisations professionnelles des métiers de bouche y sont représentés de droit.
 3 La fondation est alimentée par un émolument dont le montant est identique à celui prévu par le
 
-règlement [A] en application de l'article 55. Ce montant est versé chaque année à la fondation.
+règlement [C] en application de l'article 55. Ce montant est versé chaque année à la fondation.
 
-[A] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
 boissons ( BLV 935.31.1)
 
@@ -1170,21 +1198,13 @@ Art. 57
 
 Autre émolument
 
-1 Le Conseil d'Etat fixe par voie réglementaire [A] le tarif de l'émolument que perçoit le département pour
+1 Le Conseil d'Etat fixe par voie réglementaire [C] le tarif de l'émolument que perçoit le département pour
 
 toute demande de renseignement.
 
-[A] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
 boissons ( BLV 935.31.1)
-
-1
-2
-
-Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-16
 
 Art. 58
 
@@ -1203,6 +1223,104 @@ Affectation de l'émolument ou de la taxe 2
 
 cantonale au développement ou à la maintenance des outils informatiques destinés à la gestion des
 autorisations.
+
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+17
+
+Titre Xbis
+Art. 58b
+
+Protection des données 3
+
+Protection des données 3
+
+1 Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et
+
+communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement
+de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des
+profils de personnalité.
+2 A cette fin, le département exploite un système de gestion électronique des dossiers.
+3 Les autorités cantonales et communales compétentes peuvent notamment traiter les données
+
+suivantes, y compris sensibles, uniquement dans la mesure utile à l'accomplissement des tâches qui
+leur incombent selon la présente loi :
+a.
+
+données se rapportant aux poursuites, ainsi qu'aux sanctions pénales et administratives ;
+
+b.
+
+copies de pièces d'identité, de titres de séjour ou de visas.
+
+4 Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données
+
+collectées en application de la présente loi, y compris les données sensibles, dans le cadre de
+l'accomplissement de leurs tâches.
+
+Art. 58c
+
+Transmission des données 3
+
+1 Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans
+
+l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris
+sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
+2 Les données personnelles, y compris sensibles, peuvent être rendues accessibles aux autorités
+
+chargées de l'exécution de la présente loi au moyen d'une procédure d'appel au sens de la loi
+du 11 septembre 2007 sur la protection des données personnelles[D].
+
+3 Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y
+
+compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
+
+[D] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+
+Art. 58d
+
+Dispositions d'exécution 3
+
+1 Le règlement d'application[C] de la présente loi fixe des dispositions d'exécution. Il définit en
+
+particulier :
+
+3
+
+a.
+
+les catégories de données personnelles traitées ;
+
+b.
+
+les droits d'accès ;
+
+c.
+
+les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement des
+données par un tiers non autorisé ;
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+18
+
+d.
+
+les critères et les modalités de transmission des données personnelles, y compris sensibles,
+notamment entre les autorités ;
+
+e.
+
+les délais de conservation des données ;
+
+f.
+
+l'archivage et l'effacement des données.
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
 
 Titre XI
 Art. 59
@@ -1241,7 +1359,7 @@ imposées pour l'octroi de la licence ;
 c.
 
 les émoluments cantonaux ou communaux liés à la licence ne sont pas acquittés dans le délai fixé
-par le règlement d'exécution ;
+par le règlement d'exécution[C] ;
 
 d.
 
@@ -1251,6 +1369,16 @@ acquittées dans un délai raisonnable.
 2…
 3…
 
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
+
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+19
+
 Art. 60a
 
 Retrait des autorisations d'exercer ou d'exploiter 2
@@ -1258,13 +1386,6 @@ Retrait des autorisations d'exercer ou d'exploiter 2
 1 Le département retire, pour une durée maximale de cinq ans, l'autorisation d'exercer ou l'autorisation
 
 d'exploiter lorsque :
-
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-17
-
 a.
 
 le titulaire a enfreint les prescriptions cantonales, fédérales et communales relatives à l'exploitation
@@ -1325,6 +1446,12 @@ ou d'exploiter, auteurs ou responsables de manquements graves en matière sanita
 alimentaire, de police du feu, de droit du travail et en rapport avec le service de boissons alcooliques ou
 de lutte contre l'abus de consommation d'alcool.
 
+2
+
+Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
+
+20
+
 Titre XII
 Art. 63
 
@@ -1339,43 +1466,33 @@ limites de sa compétence.
 
 compétences à la commune en vertu de l'article 6, elles ne sont communiquées au département que
 lorsqu'il est saisi d'un recours.
-2
-
-Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
-
-18
-
-3 Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution, ainsi que
+3 Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[C], ainsi que
 
 les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en
 application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à vingt
-mille francs, conformément à la loi sur les contraventions [E] .
-[E] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+mille francs, conformément à la loi sur les contraventions [I] .
+[C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
+
+boissons ( BLV 935.31.1)
+[I] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Titre XIII
 
 Dispositions finales et transitoires
 
 Art. 64
-1 Les titulaires de patentes ou d'autorisations spéciales accordées sous le régime de la loi antérieure [F]
+1 Les titulaires de patentes ou d'autorisations spéciales accordées sous le régime de la loi antérieure
 
 recevront de nouvelles licences et autorisations simples au sens de l'article 4 correspondant à leurs
 droits actuels. Toutefois, un délai de deux ans dès l'entrée en vigueur de la présente loi est imparti aux
 intéressés pour se conformer à ses dispositions, notamment à l'article 36.
-[F] Loi du 11.12.1985 sur les auberges et les débits de boissons (R 1985 560)
 
 Art. 65
-1 Jusqu'à la modification de l'article 37 de la loi du 11 février 1970 sur le tourisme [G] , la taxe cantonale
+1 Jusqu'à la modification de l'article 37 de la loi du 11 février 1970 sur le tourisme , la taxe cantonale du
 
-du tourisme est perçue sur le montant de la patente cantonale calculé en application du règlement du
-29 octobre 1997 fixant les barèmes de taxation des établissements publics et des établissements
-analogues [H] .
-
-[G] Loi du 11.02.1970 sur le tourisme ( BLV 935.11). Abrogé le 01.01.2008 par loi du 12.06.2007 sur
-
-l'appui au développement économique ( BLV 900.05)
-
-[H] R 1997 580
+tourisme est perçue sur le montant de la patente cantonale calculé en application du règlement du 29
+octobre 1997 fixant les barèmes de taxation des établissements publics et des établissements
+analogues .
 
 Art. 66
 1 Tant qu'une législation spécifique n'aura pas été promulguée, l'exploitation de locaux à l'usage de
@@ -1388,6 +1505,8 @@ personnes occupées.
 
 l'usage de rencontres érotiques.
 
+21
+
 Art. 67
 1 La loi du 11 décembre 1984 sur les auberges et les débits de boissons est abrogée.
 
@@ -1397,4 +1516,4 @@ Art. 68
 l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
 vigueur.
 
-19
+22
