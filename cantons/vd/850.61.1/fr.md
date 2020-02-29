@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/86c42bfb-6d32-4379-ac30-b0de3b85f501/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/69e5f3d8-400e-41dc-aed3-31f08136eff9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "portal-html"
 ---
@@ -321,38 +321,40 @@ arrête
 
 <sup>1</sup> La personne souhaitant être accueillie en établissement socio-éducatif dépose auprès du département une demande d'aide individuelle, dans laquelle elle détaillera l'ensemble de ses dépenses et ressources (revenu et fortune).
 
+<sup>1bis</sup> La décision d'aide individuelle est prise pour l'année en cours sur la base du prix journalier de l'établissement et de la contribution personnelle du bénéficiaire telle que définie à l'article 33 du présent règlement. Elle est révisée chaque année.
+
 <sup>2</sup> La personne concernée autorise le département à vérifier l'exactitude des données fournies. La confidentialité des données est garantie.
 
 <sup>3</sup> Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives du service.
 
 ###### Art. 33 Contribution personnelle (art. 39 LAIH)[^4] – a) Calcul
 
-<sup>1</sup> La contribution personnelle est calculée :
+<sup>1</sup> Sont notamment pris en compte pour le calcul de la contribution personnelle, les éléments de fortune et de revenus suivants :
 
-- a. en tenant compte du revenu déterminant unifié (RDU) au sens de la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation (ci-après : LHPS)[^5] et de son règlement d'application du 30 mai 2012 (ci-après : RLHPS)[^6] pour toutes les personnes qui ne sont pas au bénéfice de prestations complémentaires AVS/AI ;
-- b. en tenant compte des éléments suivants, sous déduction d'un montant fixé par le département pour les dépenses personnelles de la personne au bénéfice de prestations complémentaires :
-  - 1. un pourcentage du salaire selon le barème établi par le département ;
+- a. ...
+- b. ...
+  - 1. un pourcentage du salaire ;
   - 2. rente assurance invalidité/vieillesse ;
   - 3. totalité des prestations complémentaires ;
   - 4. allocation d'impotence au prorata des journées de présence ;
   - 5. autres rentes ;
-  - 6. forfait éventuel des caisses maladie ;
-  - 7. montant correspondant à celui déduit par les prestations complémentaires en raison de la fortune mobilière ;
+  - 6. ...
+  - 7. rendement de la fortune mobilière et immobilière ;
   - 8. totalité des autres ressources.
 
-<sup>2</sup> Les directives du service précisent les modalités de calcul en cas de fortune immobilière.
+<sup>2</sup> Pour le surplus, le département précise par voie de directives les modalités de calcul et les montants admis.
 
-<sup>3</sup> La contribution personnelle s'élève au maximum au montant du prix de revient journalier.
+<sup>3</sup> La contribution personnelle s'élève au maximum au montant fixé dans la directive de la DGCS.
 
-<sup>4</sup> Le montant pour frais personnels et besoins inhérents à la personne est déterminé par les directives du service.
+<sup>4</sup> ...
 
-###### Art. 34 b) Revenu déterminant unifié (RDU)[^7]
+###### Art. 34 Revenu déterminant[^5]
 
-<sup>1</sup> Les décisions d'aide individuelle sont prises pour l'année en cours sur la base de la situation personnelle et financière au sens des principes de la LHPS[^5] et des articles 5 et 6 du RLHPS[^6] .
+<sup>1</sup> ...
 
-<sup>2</sup> Elles sont révisées chaque année.
+<sup>2</sup> ...
 
-<sup>3</sup> En présence d'une situation financière réelle s'écartant de 3 % de la dernière décision de taxation définitive disponible ou des déclarations précédentes du requérant, le département se fonde sur cette situation et calcule le revenu déterminant sur la base des pièces justificatives, conformément au RLHPS.
+<sup>3</sup> ...
 
 ###### Art. 35 Placement hors canton
 
@@ -380,7 +382,7 @@ arrête
 
 <sup>3</sup> Les directives du service fixent les règles de procédure et les modalités des dispositifs cantonaux d'indication et de suivi, ainsi que les procédures d'urgence.
 
-<sup>4</sup> Afin de garantir le principe instauré à l'article 2 de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI)[^8] , le département peut soumettre à accord préalable l'accès à une prestation d'hébergement dans un établissement socio-éducatif vaudois d'une personne non domiciliée sur son territoire.
+<sup>4</sup> Afin de garantir le principe instauré à l'article 2 de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI)[^6] , le département peut soumettre à accord préalable l'accès à une prestation d'hébergement dans un établissement socio-éducatif vaudois d'une personne non domiciliée sur son territoire.
 
 ###### Art. 38 DCIS - Informations
 
@@ -453,7 +455,7 @@ arrête
 
 <sup>2</sup> Sont notamment pris en compte les frais hôteliers, le temps consacré à la personne, les prestations fournies et la spécificité de la structure d'accueil, selon les directives du département.
 
-###### Art. 44 Traitement des excédents de charges et de produits des établissements socio-éducatifs – Excédents de produits (art. 43b LAIH)[^9]
+###### Art. 44 Traitement des excédents de charges et de produits des établissements socio-éducatifs – Excédents de produits (art. 43b LAIH)[^7]
 
 <sup>1</sup> Les excédents de produits reconnus par le département dépassant 3 % du total des charges nettes reconnues de l'exercice sous revue (sans déduction des pensions) sont restitués au département.
 
@@ -480,7 +482,7 @@ L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2
 
 <sup>4</sup> Les directives du département précisent les autres modalités.
 
-###### Art. 46 Garantie de l'Etat (art. 43c et 44 LAIH)[^10]
+###### Art. 46 Garantie de l'Etat (art. 43c et 44 LAIH)[^8]
 
 <sup>1</sup> Le département peut octroyer sa garantie aux investissements des établissements socio-éducatifs en appliquant le principe de subsidiarité.
 
@@ -549,10 +551,10 @@ L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2
 [^1]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
 [^2]: Aux termes de l'article 10 de la convention intercantonale relative aux institutions sociales : "chaque canton contractant désigne un office de liaison"
 [^3]: Historique: Modif. 1 du 18.11.2020 (Introduction Al. 1bis; entrée en vigueur au 01.03.2020)
-[^4]: Historique: Modif. 1 du 18.11.2020 (Introduction Art. 32, Al. 1bis; entrée en vigueur au 01.03.2020; Modification Al. 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, a-b; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, b, 6; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 7; entrée en vigueur au 01.03.2020; Modification Al. 2-3; entrée en vigueur au 01.03.2020; Abrogation Al. 4; entrée en vigueur au 01.03.2020)
-[^5]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^6]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^7]: Historique: Modif. 1 du 18.11.2020 (Introduction Art. 32, Al. 1bis; entrée en vigueur au 01.03.2020; Modification tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-3; entrée en vigueur au 01.03.2020)
-[^8]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
-[^9]: Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
-[^10]: Historique: Modif. 2 du 15.12.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
+[^4]: Historique: Modif. 1 du 18.11.2020 (Modification Al. 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, a-b; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, b, 6; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 7; entrée en vigueur au 01.03.2020; Modification Al. 2-3; entrée en vigueur au 01.03.2020; Abrogation Al. 4; entrée en vigueur au 01.03.2020)
+[^5]: Historique: Modif. 1 du 18.11.2020 (Modification tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-3; entrée en vigueur au 01.03.2020)
+[^6]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
+[^7]: Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
+[^8]: Historique: Modif. 2 du 15.12.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
+[^9]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
+[^10]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
