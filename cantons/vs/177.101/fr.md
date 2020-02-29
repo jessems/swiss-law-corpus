@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182054/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur la profession d'avocat
 (RLPAv)
-du 20.02.2002 (état 01.01.2020)
+du 20.02.2002 (état 01.03.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la
@@ -454,15 +454,15 @@ Les plaintes et les réponses à la Chambre de surveillance doivent être dépos
 
 Les décisions de la Chambre sont communiquées:
 
-a)
-à l'autorité cantonale de surveillance des avocats;
+a) * à l’autorité de surveillance administrative des avocats;
 b) * au département compétent qui est chargé de l'encaissement des
 amendes et des frais;
 c) * …
 d)
 au bâtonnier de l'Ordre des avocats.
-La décision sur recours de l'autorité cantonale de surveillance est aussi
-communiquée au bâtonnier de l'Ordre des avocats.
+La décision sur recours du Tribunal cantonal est communiquée à l’autorité
+de surveillance administrative des avocats et au bâtonnier de l’Ordre des
+avocats. *
 3
 
 La Chambre de surveillance informe le dénonciateur de la suite qui a été
@@ -498,7 +498,6 @@ b)
 la même indemnité que celle allouée aux autres membres de la
 Chambre de surveillance pour l'examen et le prononcé des décisions
 en matière disciplinaire.
-
 8
 
 177.101
@@ -650,6 +649,8 @@ Art. 2 al. 2, a)
 18.12.2019
 18.12.2019
 18.12.2019
+19.02.2020
+19.02.2020
 
 01.03.2014
 01.03.2014
@@ -675,6 +676,8 @@ Art. 2 al. 2, a)
 01.01.2020
 01.01.2020
 01.01.2020
+01.03.2020
+01.03.2020
 
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
@@ -700,6 +703,8 @@ Art. T1-1
 Art. 12 al. 1, c)
 Titre T2
 Art. T2-1
+Art. 23 al. 2, a)
+Art. 23 al. 3
 
 première
 version
@@ -741,6 +746,8 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
 
 BO/Abl. 46/2005
 BO/Abl. 46/2005
@@ -778,6 +785,8 @@ RO/AGS 2019-089
 RO/AGS 2020-005
 RO/AGS 2020-005
 RO/AGS 2020-005
+2020-024
+2020-024
 
 11
 
@@ -833,8 +842,10 @@ Art. 16 al. 3
 Art. 16 al. 4
 Art. 17 al. 3
 Art. 22 al. 1
+Art. 23 al. 2, a)
 Art. 23 al. 2, b)
 Art. 23 al. 2, c)
+Art. 23 al. 3
 Art. 25
 
 04.12.2013
@@ -862,8 +873,10 @@ Art. 25
 16.10.2019
 04.12.2013
 04.12.2013
+19.02.2020
 18.06.2014
 18.06.2014
+19.02.2020
 18.04.2012
 
 01.03.2014
@@ -891,8 +904,10 @@ Art. 25
 01.12.2019
 01.03.2014
 01.03.2014
+01.03.2020
 01.01.2015
 01.01.2015
+01.03.2020
 01.01.2012
 
 Art. 25 al. 1, a)
@@ -951,7 +966,9 @@ introduit
 abrogé
 modifié
 modifié
+modifié
 abrogé
+modifié
 révisé
 totalement
 modifié
@@ -989,8 +1006,10 @@ RO/AGS 2019-089
 RO/AGS 2019-089
 BO/Abl. 9/2014
 BO/Abl. 9/2014
+2020-024
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+2020-024
 BO/Abl. 19/2012
 BO/Abl. 17/2016
 RO/AGS 2019-089

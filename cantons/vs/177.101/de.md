@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182054/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Gesetz über den Anwaltsberuf
 (RAnwG)
-vom 20.02.2002 (Stand 01.01.2020)
+vom 20.02.2002 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des
@@ -460,8 +460,7 @@ Ausfertigung einzureichen.
 
 Die Entscheide der Kammer werden mitgeteilt:
 
-a)
-der kantonalen Aufsichtsbehörde über die Anwälte;
+a) * der administrativen Aufsichtsbehörde der Anwälte;
 b) * dem zuständigen Departement, welches mit dem Inkasso der Bussen
 und Kosten betraut ist;
 c) * …
@@ -472,8 +471,9 @@ d)
 
 dem Präsidenten des Anwaltsverbandes.
 
-Der Beschwerdeentscheid der kantonalen Aufsichtsbehörde wird dem
-Präsidenten des Anwaltsverbandes ebenfalls mitgeteilt.
+Der Beschwerdeentscheid des Kantonsgerichts wird der administrativen
+Aufsichtsbehörde der Anwälte und dem Präsidenten des Anwaltsverbandes
+mitgeteilt. *
 3
 
 Die Aufsichtskammer orientiert die Anzeige erstattende Person über die
@@ -607,6 +607,8 @@ Beschluss
 18.12.2019
 18.12.2019
 18.12.2019
+19.02.2020
+19.02.2020
 
 Inkrafttreten
 01.06.2002
@@ -646,6 +648,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.03.2020
+01.03.2020
 
 Element
 Erlass
@@ -685,6 +689,8 @@ Art. T1-1
 Art. 12 Abs. 1, c)
 Titel T2
 Art. T2-1
+Art. 23 Abs. 2, a)
+Art. 23 Abs. 3
 
 Änderung
 Erstfassung
@@ -724,6 +730,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 19/2002
@@ -763,6 +771,8 @@ RO/AGS 2019-089
 RO/AGS 2020-005
 RO/AGS 2020-005
 RO/AGS 2020-005
+2020-024
+2020-024
 
 11
 
@@ -799,8 +809,10 @@ Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 17 Abs. 3
 Art. 22 Abs. 1
+Art. 23 Abs. 2, a)
 Art. 23 Abs. 2, b)
 Art. 23 Abs. 2, c)
+Art. 23 Abs. 3
 Art. 25
 Art. 25 Abs. 1, a)
 Titel T1
@@ -840,8 +852,10 @@ Beschluss
 16.10.2019
 04.12.2013
 04.12.2013
+19.02.2020
 18.06.2014
 18.06.2014
+19.02.2020
 18.04.2012
 13.04.2016
 16.10.2019
@@ -879,8 +893,10 @@ Inkrafttreten
 01.12.2019
 01.03.2014
 01.03.2014
+01.03.2020
 01.01.2015
 01.01.2015
+01.03.2020
 01.01.2012
 01.01.2017
 01.12.2019
@@ -919,7 +935,9 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 totalrevidiert
 geändert
 eingefügt
@@ -957,8 +975,10 @@ RO/AGS 2019-089
 RO/AGS 2019-089
 BO/Abl. 9/2014
 BO/Abl. 9/2014
+2020-024
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+2020-024
 BO/Abl. 19/2012
 BO/Abl. 17/2016
 RO/AGS 2019-089
