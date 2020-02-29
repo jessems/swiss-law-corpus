@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/57947/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 892
 Sozialhilfegesetz
 (SHG)
-vom 16. März 2015 (Stand 1. Januar 2016)
+vom 16. März 2015 (Stand 1. März 2020)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 23. September 2014 1,
@@ -125,7 +125,8 @@ geben und die zur Abklärung erforderlichen Unterlagen beizubringen. Sie hat Än
 2
 
 Die hilfebedürftige Person ist verpflichtet, alle Personen und Stellen, insbesondere
-Arbeitgeber, Ärztinnen und Ärzte, Versicherungen und Behörden, im Einzelfall zu ermächtigen, die Auskünfte zu erteilen, die für die Abklärung des Anspruchs auf wirtschaftliche Sozialhilfe, Nothilfe und Alimentenhilfen erforderlich sind.
+Arbeitgeber, Ärztinnen und Ärzte, Versicherungen und Behörden, im Einzelfall zu ermächtigen, die Auskünfte zu erteilen, die für die Abklärung des Anspruchs auf
+wirtschaftliche Sozialhilfe, Nothilfe und Alimentenhilfen erforderlich sind.
 3
 
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
@@ -134,8 +135,7 @@ vom 3. Juli 19722 über die Mitwirkung der Parteien.
 § 8
 
 Einholung von Auskünften
-Die Organe der Sozialhilfe haben die erforderlichen Auskünfte im Rahmen von § 7
-Absätze 1 und 3 in erster Linie bei der hilfebedürftigen Person einzuholen. Ist dies nicht
+Die Organe der Sozialhilfe haben die erforderlichen Auskünfte im Rahmen von § 7 Absätze 1 und 3 in erster Linie bei der hilfebedürftigen Person einzuholen. Ist dies nicht
 möglich oder sinnvoll, können sie die erforderlichen Auskünfte bei Dritten einholen. Die
 hilfebedürftige Person ist darüber in der Regel vorher zu informieren. Vorbehalten bleibt
 § 9.
@@ -165,7 +165,8 @@ betreten, wenn die Berechtigten zustimmen.
 § 10
 
 Anpassung
-Ändern sich die Verhältnisse, haben die Organe der Sozialhilfe die wirtschaftliche Sozialhilfe, die Nothilfe und die Alimentenhilfen entsprechend anzupassen.
+Ändern sich die Verhältnisse, haben die Organe der Sozialhilfe die wirtschaftliche
+Sozialhilfe, die Nothilfe und die Alimentenhilfen entsprechend anzupassen.
 1
 
 2
@@ -444,7 +445,8 @@ Die Einwohnergemeinde, welche die persönliche Sozialhilfe leistet, trägt deren
 § 27
 
 Anspruch
-Wer seinen Lebensbedarf und den seiner Familienangehörigen im Sinn des eidgenössischen Zuständigkeitsgesetzes nicht rechtzeitig oder nicht hinreichend mit eigenen Mitteln, durch Arbeit oder mit Leistungen Dritter bestreiten kann, hat Anspruch auf wirtschaftliche Sozialhilfe.
+Wer seinen Lebensbedarf und den seiner Familienangehörigen im Sinn des eidgenössischen Zuständigkeitsgesetzes nicht rechtzeitig oder nicht hinreichend mit eigenen Mitteln, durch Arbeit oder mit Leistungen Dritter bestreiten kann, hat Anspruch auf
+wirtschaftliche Sozialhilfe.
 1
 
 2
@@ -497,11 +499,14 @@ des eidgenössischen Zuständigkeitsgesetzes zu verbessern.
 2
 
 Die hilfebedürftige Person und ihre Familienangehörigen im Sinn des Zuständigkeitsgesetzes können verpflichtet werden, aktiv eine Arbeitsstelle zu suchen, eine zumutbare
-Arbeit oder Beschäftigung anzunehmen oder an einem geeigneten Integrationsprogramm teilzunehmen.
+Arbeit oder Beschäftigung anzunehmen oder an einem geeigneten Integrationsprogramm
+teilzunehmen.
 3
 
 Sie können verpflichtet werden, dem zuständigen Gemeinwesen finanzielle Ansprüche
-abzutreten, soweit diese nicht von Gesetzes wegen auf dieses übergehen oder die wirtschaftliche Sozialhilfe nicht vorschussweise im Sinn von § 38 Absatz 4 geleistet wird.
+abzutreten, soweit diese nicht von Gesetzes wegen auf dieses übergehen oder die
+wirtschaftliche Sozialhilfe nicht vorschussweise im Sinn von § 38 Absatz 4 geleistet
+wird.
 
 § 30
 
@@ -557,8 +562,9 @@ wirtschaftlichen Sozialhilfe. Hat die hilfebedürftige Person keinen Unterstütz
 § 34
 
 Kostenersatzpflicht des Kantons
-Der Kanton ersetzt der kostenpflichtigen Einwohnergemeinde die Kosten der wirtschaftlichen Sozialhilfe, die er gestützt auf das eidgenössische Zuständigkeitsgesetz oder
-aufgrund von internationalen Abkommen vergütet erhält.
+Der Kanton ersetzt der kostenpflichtigen Einwohnergemeinde die Kosten der
+wirtschaftlichen Sozialhilfe, die er gestützt auf das eidgenössische Zuständigkeitsgesetz
+oder aufgrund von internationalen Abkommen vergütet erhält.
 1
 
 § 35
@@ -620,10 +626,8 @@ aber bis zur Vollendung des 25. Altersjahres, aufgrund eines eigenen Anspruchs g
 wurde, ist nicht zurückzuerstatten.
 4
 
-Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter oder anderer Dritter
-während einer Zeitspanne gewährt wird und für die rückwirkende Leistungen entrichtet
-werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten
-die direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
+Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter oder anderer Dritter während einer Zeitspanne gewährt wird und für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die
+direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
 
 § 39
 
@@ -727,18 +731,13 @@ Rechten auf sie über.
 
 Ausschluss der Bevorschussung
 Kein Anspruch auf Bevorschussung besteht, wenn
-a.
-der Unterhalt des Kindes anderweitig gesichert ist,
+a. * der Unterhalt des Kindes anderweitig gesichert ist, wobei das Erwerbseinkommen
+des minderjährigen Kindes nicht als anderweitige Sicherung des Unterhalts gilt,
 b.
 das Kind sich dauernd im Ausland aufhält,
 c.
 die Eltern zusammenwohnen,
-d.
-der Elternteil, der Stiefelternteil, der eingetragene Partner oder die eingetragene
-Partnerin oder der Partner oder die Partnerin eines stabilen Konkubinats, in deren
-Haushalt das Kind lebt, eine bestimmte Einkommensgrenze zuzüglich eines bestimmten Prozentsatzes des Vermögens überschreitet; der Regierungsrat legt das
-Nähere, insbesondere die Einkommensgrenze, das massgebende Vermögen und
-den Prozentsatz, durch Verordnung fest,
+d. * …
 e.
 das Kind oder die gesetzliche Vertretung, welche die Bevorschussung geltend
 macht, die erforderlichen Auskünfte oder Unterlagen vorenthält.
@@ -755,6 +754,38 @@ nicht geleisteten Unterhaltsbeitrag.
 
 Die Bevorschussung darf den Betrag der maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 19469 nicht
 übersteigen.
+3
+
+Überschreitet das massgebende Einkommen gemäss § 46a eine bestimmte Grenze, reduziert sich die Bevorschussung gemäss den Absätzen 1 und 2 im Verhältnis der Höhe
+des massgebenden Einkommens zu dieser Grenze (Teilbevorschussung), bis der Anspruch ganz entfällt. *
+4
+
+Bei minderjährigen Kindern ist für die Teilbevorschussung gemäss Absatz 3 das Einkommen des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in
+deren Haushalt das Kind lebt, zu berücksichtigen, bei volljährigen Kindern deren eigenes Einkommen. *
+5
+
+Der Regierungsrat regelt das Nähere, insbesondere die Einkommensgrenzen, die Berechnung der Teilbevorschussung sowie den Ausschluss der Auszahlung von geringfügigen Beträgen, durch Verordnung. *
+
+9
+
+SR 831.10
+
+14
+
+Nr. 892
+
+§ 46a *
+
+Massgebendes Einkommen
+Das für die Bevorschussung massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung von Prämien der Krankenversicherung vom
+24. Januar 199510 sowie der Verordnung zum Gesetz über die Verbilligung von Prämien
+der Krankenversicherung vom 12. Dezember 199511. Dies gilt auch für Personen, die an
+der Quelle besteuert werden.
+1
+
+2
+
+Vom massgebenden Einkommen gemäss Absatz 1 sind die bevorschussten Unterhaltsbeiträge abzuziehen.
 
 § 47
 1
@@ -767,15 +798,7 @@ Die Einwohnergemeinde trägt die Kosten der Inkassohilfe.
 Sie trägt die Kosten der Bevorschussung, soweit diese vom unterhaltspflichtigen Elternteil nicht zurückgefordert werden können.
 3
 
-9
-
 Die Einwohnergemeinden können eine abweichende Regelung treffen.
-
-SR 831.10
-
-14
-
-Nr. 892
 
 § 48
 
@@ -803,6 +826,15 @@ Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise
 
 Bevorschussungen, die im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter oder anderer Dritter während einer Zeitspanne
 gewährt werden und für die rückwirkende Leistungen entrichtet werden, sind zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
+10
+11
+
+SRL Nr. 866
+SRL Nr. 866a
+
+Nr. 892
+
+15
 
 § 50
 
@@ -822,21 +854,44 @@ er nicht innert drei Jahren seit Kenntnis von der anspruchsberechtigten Einwohne
 Die anspruchsberechtigte Einwohnergemeinde hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter oder eine Mitarbeiterin des Sozialdienstes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen
 des Rückerstattungsanspruchs Kenntnis erhalten hat.
 
-Nr. 892
-
-15
-
 § 52
 
 Strafanzeige
 Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss
-Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 10 Strafanzeige einzureichen.
+Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 12 Strafanzeige einzureichen.
 1
 
 2
 
 Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert,
 sind diese anzeigeberechtigt.
+
+§ 52a *
+
+Prüfung und Ergänzung der Anmeldung
+Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie
+kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs
+notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des
+Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 200913 und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 199914 beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
+1
+
+12
+13
+14
+
+SR 311.0
+SRL Nr. 25
+SRL Nr. 620
+
+16
+
+Nr. 892
+
+2
+
+Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen
+Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 7 des Gesetzes über den
+Schutz von Personendaten vom 2. Juli 199015 gewährleisten.
 
 8 Sozialhilfe für Personen aus dem Asylbereich
 § 53
@@ -869,24 +924,25 @@ Der Kanton trägt die Kosten der Sozialhilfe für Asylsuchende, vorläufig aufge
 Halten sich vorläufig aufgenommene Personen mehr als zehn Jahre in der Schweiz auf,
 ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
 
-10
-
-SR 311.0
-
-16
-
-Nr. 892
-
 § 54
 
 Sozialhilfe für Flüchtlinge
-Der Kanton gewährt Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe. Zur wirtschaftlichen Sozialhilfe gehört insbesondere die Unterbringung in Unterkünften.
+Der Kanton gewährt Flüchtlingen, die sich im Kanton aufhalten, persönliche und
+wirtschaftliche Sozialhilfe. Zur wirtschaftlichen Sozialhilfe gehört insbesondere die Unterbringung in Unterkünften.
 1
 
 2
 
 Der Kanton kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder, wenn
 die Umstände dies erfordern, den Einwohnergemeinden übertragen.
+15
+
+SRL Nr. 38
+
+Nr. 892
+
+17
+
 3
 
 Das Gesundheits- und Sozialdepartement kann die Einwohnergemeinden insbesondere
@@ -931,10 +987,6 @@ Gesuche um persönliche und wirtschaftliche Sozialhilfe können mündlich oder s
 
 Ein mündliches Gesuch entbindet die hilfebedürftige Person nicht von ihren Mitwirkungspflichten.
 
-Nr. 892
-
-17
-
 § 57
 
 Meldepflicht bei Kostenersatz
@@ -942,6 +994,10 @@ Das Gemeinwesen, das Kostenersatz beansprucht, hat die wirtschaftliche Sozialhil
 innert 60 Tagen seit der Gewährung dem kostenersatzpflichtigen Gemeinwesen anzuzeigen. Das Nichtbeachten der Frist bewirkt den Verlust des Kostenersatzes für die weiter
 als 60 Tage zurückliegende Hilfe.
 1
+
+18
+
+Nr. 892
 
 § 58
 
@@ -972,22 +1028,31 @@ Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspfle
 
 Aufhebung eines Erlasses
 
-Das Gesetz über die Betreuung Erwachsener vom 10. März 1981 11 wird aufgehoben.
+Das Gesetz über die Betreuung Erwachsener vom 10. März 1981 16 wird aufgehoben.
 
 § 61
 
 Änderung von Erlassen
 
-Die folgenden Erlasse werden gemäss Anhang12 geändert:
+Die folgenden Erlasse werden gemäss Anhang17 geändert:
 a.
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November
-200013,
+200018,
+b.
+Gesundheitsgesetz vom 13. September 200519,
+c.
+Prämienverbilligungsgesetz vom 24. Januar 199520,
+d.
+Sozialhilfegesetz vom 24. Oktober 198921.
 1
 
-11
-12
+16
+17
 
-13
+18
+19
+20
+21
 
 G 1981 53 (SRL Nr. 209)
 Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz
@@ -995,17 +1060,13 @@ beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wur
 wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015
 271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 SRL Nr. 200
-
-18
+SRL Nr. 800
+SRL Nr. 866
+SRL Nr. 892
 
 Nr. 892
-Gesundheitsgesetz vom 13. September 200514,
-Prämienverbilligungsgesetz vom 24. Januar 199515,
-Sozialhilfegesetz vom 24. Oktober 198916.
 
-b.
-c.
-d.
+19
 
 § 62
 
@@ -1023,68 +1084,149 @@ noch nicht entschieden sind. Hängige Rechtsmittelverfahren werden nach dem bish
 Eine Kostenersatzpflicht der Heimatgemeinde gegenüber dem Kanton oder der Aufenthaltsgemeinde nach bisherigem Recht besteht nur, wenn ihm oder ihr für die bis zum
 7. April 2017 entstandenen Kosten vor dem 8. April 2018 Rechnung gestellt wird.
 
+§ 62a *
+
+Übergangsbestimmungen zur Änderung vom 2. Dezember 2019
+In Fällen, in denen die Änderung vom 2. Dezember 2019 im Zeitpunkt ihres Inkrafttretens zu einer Kürzung des Anspruchs auf Bevorschussung führen würde, wird der Anspruch während einer Übergangsfrist von einem Jahr ab Inkrafttreten dieser Änderung
+nach dem bisherigen Recht berechnet.
+1
+
 § 63
 
 Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 17
+Der Regierungsrat bestimmt das Inkrafttreten. 22
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 18
+Das Gesetz unterliegt dem fakultativen Referendum. 23
 
-14
-15
-16
-17
+22
 
-18
+23
 
-SRL Nr. 800
-SRL Nr. 866
-SRL Nr. 892
 Der Regierungsrat setzte das Gesetz am 24. November 2015 auf den 1. Januar 2016 in Kraft (K
 2015 3599).
 Die Referendumsfrist lief am 20. Mai 2015 unbenützt ab (K 2015 1579).
-
-Nr. 892
-
-19
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-16.03.2015
-
-Inkrafttreten
-01.01.2016
-
-Änderung
-Erstfassung
-
-Fundstelle G
-K 2015 867 | G 2015 253
 
 20
 
 Nr. 892
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 45 Abs. 1, a.
+§ 45 Abs. 1, d.
+§ 46 Abs. 3
+§ 46 Abs. 4
+§ 46 Abs. 5
+§ 46a
+§ 52a
+§ 62a
+
 Beschlussdatum
 16.03.2015
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
 
 Inkrafttreten
 01.01.2016
-
-Element
-Erlass
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 K 2015 867 | G 2015 253
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+
+Nr. 892
+
+21
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+16.03.2015
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+
+Inkrafttreten
+01.01.2016
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+Element
+Erlass
+§ 45 Abs. 1, a.
+§ 45 Abs. 1, d.
+§ 46 Abs. 3
+§ 46 Abs. 4
+§ 46 Abs. 5
+§ 46a
+§ 52a
+§ 62a
+
+Änderung
+Erstfassung
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Fundstelle G
+K 2015 867 | G 2015 253
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
+G 2020-008
