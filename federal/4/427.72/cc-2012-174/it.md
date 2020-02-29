@@ -4,277 +4,161 @@ sr: "427.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/174"
 title: "Ordinanza del DATEC del 23 febbraio 2012 sul promovimento della ricerca nel settore stradale"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/174/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-174-20120401-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/174/20200301/it/xml/fedlex-data-admin-ch-eli-cc-2012-174-20200301-it-xml-7.xml"
+format: "akn"
 ---
 
-Ordinanza del DATEC
-sul promovimento della ricerca nel settore stradale
-
 427.72
 
-del 23 febbraio 2012 (Stato 1° aprile 2012)
+Ordinanza del DATEC<br>sul promovimento della ricerca nel settore stradale
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni (DATEC),
-visto l’articolo 16 capoverso 5 della legge federale del 7 ottobre 19831 sulla
-promozione della ricerca e dell’innovazione (LPRI),
+del 23 febbraio 2012 (Stato 1° marzo 2020)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
+
+visto l’articolo 37 capoverso 2 della legge federale del 22 marzo 1985[^1] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin),[^2]
+
 ordina:
 
-Sezione 1: Contributi per la ricerca, commissione e programmi
-Art. 1
+# Sezione 1: Contributi per la ricerca, piani e programmi di ricerca, compiti dell’USTRA e della commissione[^3]
 
-Contributi per la ricerca
+###### Art. 1 Contributi per la ricerca
 
-1 L’Ufficio federale delle strade (USTRA) può accordare, nel quadro del credito
+<sup>1</sup> L’Ufficio federale delle strade (USTRA) può accordare, nel quadro del credito disponibile per la ricerca, contributi per il promovimento dei lavori di ricerca nel settore della circolazione stradale per i quali la Confederazione può versare contributi in virtù della LUMin.[^4]
 
-disponibile per la ricerca, contributi per il promovimento dei lavori di ricerca nel
-settore della circolazione stradale per i quali la Confederazione può versare contributi in virtù della legge federale del 22 marzo 19852 concernente l’utilizzazione
-dell’imposta sugli oli minerali a destinazione vincolata e della tassa per l’utilizzazione delle strade nazionali.
-2 Non vengono versati contributi per la ricerca fondamentale con scopi esclusivamente scientifici e per la ricerca vicina all’industria.
+<sup>2</sup> Non vengono versati contributi per la ricerca fondamentale con scopi esclusivamente scientifici e per la ricerca vicina all’industria.
 
-Art. 2
+###### Art. 2[^5] Compiti dell’USTRA
 
-Compiti della commissione per la ricerca nel settore stradale
+<sup>1</sup> L’USTRA mette a punto un piano di ricerca quadriennale contenente le tematiche prioritarie e lo sottopone alla commissione per la ricerca nel settore stradale (commissione) per parere.
 
-1 La
+<sup>2</sup> Si assicura che le tematiche prioritarie in materia di ricerca siano compatibili con le altre attività di ricerca all’interno del DATEC.
 
-commissione per la ricerca nel settore stradale (commissione) esamina le
-domande di contributi a carico del credito per la ricerca.
+<sup>3</sup> Mette a punto un programma di ricerca biennale e lo sottopone alla commissione per parere. Il programma fissa i temi di ricerca concreti per i successivi due anni e illustra come devono essere impiegati i fondi previsti a tale scopo.
 
-2 Essa coordina gli sforzi dei diversi servizi interessati alla ricerca nel settore stradale. A questo scopo stabilisce un programma pluriennale che informa sulle intenzioni in materia di politica della ricerca per il triennio successivo nonché sulle priorità e i problemi più importanti a medio termine. Essa aggiorna il programma
-pluriennale annualmente.
-3 Essa presenta il programma pluriennale all’USTRA dopo averlo aggiornato.
+<sup>4</sup> L’USTRA si assicura che i fondi federali per la ricerca nel settore stradale vengano impiegati in maniera efficace e coordinata.
 
-RU 2012 1189
-1
-RS 420.1
-2
-RS 725.116.2
+###### Art. 3[^6] Compiti della commissione per la ricerca nel settore stradale
 
-1
+<sup>1</sup> La commissione affianca l’USTRA nella definizione dell’orientamento strategico della ricerca e valuta le domande di contributi alla ricerca (art. 5).
 
-427.72
+<sup>2</sup> Esprime un parere in merito al piano di ricerca elaborato dall’USTRA e contenente le tematiche prioritarie.
 
-Scienza e ricerca
+<sup>3</sup> Esamina ogni due anni il programma di ricerca messo a punto dall’USTRA.
 
-Art. 3
+<sup>4</sup> Presenta all’USTRA un rapporto annuale sulla propria attività.
 
-Compiti dell’USTRA
+# Sezione 2: Procedura di domanda[^7]
 
-1 L’USTRA si assicura che il programma pluriennale della commissione sia compa-
-
-tibile con le altre attività di ricerca all’interno del DATEC.
-2 Sulla base del programma pluriennale della commissione, stabilisce annualmente
-
-un programma che fissa le priorità dei temi di ricerca per l’anno successivo e illustra
-come debbano essere impiegati i fondi previsti a questo scopo.
-3 Esso vigila affinché i fondi federali per la ricerca nel settore stradale vengano
-
-impiegati in maniera efficace e coordinata.
-
-Sezione 2: Procedura
-Art. 4
-
-Presentazione delle domande
+###### Art. 4 Presentazione delle domande
 
 Le domande per contributi ai lavori di ricerca devono essere presentate all’USTRA.
-Art. 5
 
-Trattamento delle domande da parte della commissione
+###### Art. 5 Trattamento delle domande da parte della commissione
 
-1 L’USTRA sottopone, per parere, alla commissione la domanda di ricerca.
-2 La commissione esamina se:
+<sup>1</sup> L’USTRA sottopone, per parere, alla commissione la domanda di ricerca.
 
-a.
+<sup>2</sup>
 
-il tema proposto sia idoneo per la ricerca scientifica;
+La commissione esamina se:
 
-b.
+- a. il tema proposto sia idoneo per la ricerca scientifica;
+- b. il tema proposto non sia già oggetto di ricerche;
+- c.[^8] il tema proposto sia compatibile con le prorità fissate nel programma di ricerca biennale dell’USTRA; e
+- d. la ricerca sul tema proposto possa contribuire all’assolvimento di compiti di interesse pubblico.
 
-il tema proposto non sia già oggetto di ricerche;
+<sup>3</sup> Essa propone all’USTRA l’accettazione o il rigetto della domanda. Essa rinvia al richiedente, per modifica, la domanda la cui accettazione può essere raccomandata se presentata in forma modificata.
 
-c.
+###### Art. 6 Decisione dell’USTRA
 
-il tema proposto sia compatibile con le priorità fissate nel programma annuale dell’USTRA; e
+<sup>1</sup> L’USTRA risolve mediante decisione in merito alle domande di contributi alla ricerca e all’acquisizione degli strumenti necessari.
 
-d.
+<sup>2</sup> Nel caso che i lavori di un progetto di ricerca si estendano su un periodo di più anni, l’USTRA ha la possibilità di sbloccare dapprima solo i fondi necessari ai lavori previsti per il primo anno.
 
-la ricerca sul tema proposto possa contribuire all’assolvimento di compiti di
-interesse pubblico.
+<sup>3</sup> Con la concessione di un contributo, l’USTRA non si impegna ad accordare crediti supplementari.
 
-3 Essa propone all’USTRA l’accettazione o il rigetto della domanda. Essa rinvia al
+<sup>4</sup> Con l’assegnazione dei contributi alla ricerca, l’USTRA può stabilire le istituzioni con le quali il centro di ricerca deve collaborare.
 
-richiedente, per modifica, la domanda la cui accettazione può essere raccomandata
-se presentata in forma modificata.
-Art. 6
+###### Art. 7 Rapporti
 
-Decisione dell’USTRA
+L’USTRA può richiedere in ogni momento ai centri di ricerca un rapporto sullo stato dei lavori e dei crediti impegnati.
 
-1 L’USTRA risolve mediante decisione in merito alle domande di contributi alla
+###### Art. 8 Gruppo d’accompagnamento
 
-ricerca e all’acquisizione degli strumenti necessari.
-2 Nel caso che i lavori di un progetto di ricerca si estendano su un periodo di più
+L’USTRA può avvalersi di specialisti, incaricandoli di monitorare costantemente i lavori di ricerca e di fornire in merito una valutazione tecnica indipendente dal centro di ricerca.
 
-anni, l’USTRA ha la possibilità di sbloccare dapprima solo i fondi necessari ai lavori
-previsti per il primo anno.
-3 Con la concessione di un contributo, l’USTRA non si impegna ad accordare crediti
+# Sezione 3: Conteggi; strumenti di ricerca
 
-supplementari.
-4 Con l’assegnazione dei contributi alla ricerca, l’USTRA può stabilire le istituzioni
+###### Art. 9 Conteggi
 
-con le quali il centro di ricerca deve collaborare.
+<sup>1</sup> I centri di ricerca, per quanto concerne i contributi ad essi assegnati, devono presentare i conteggi e i pertinenti giustificativi all’USTRA che, previa verifica, procederà al pagamento dei contributi giunti a scadenza.
 
-2
+<sup>2</sup> L’USTRA tiene una contabilità nella quale figurano i contributi assegnati e quelli versati dai crediti per la ricerca.
 
-Promovimento della ricerca nel settore stradale
+###### Art. 10 Strumenti di ricerca
 
-Art. 7
+<sup>1</sup> Il centro di ricerca può acquistare macchine, apparecchiature e altri strumenti di ricerca, il cui costo è superiore a 1000 franchi, con i crediti accordati alla ricerca secondo la presente ordinanza solo se l’acquisto stesso è già previsto nella domanda ed è stato approvato con quest’ultima. L’acquisto, nel quadro di un contributo approvato, di strumenti per la ricerca non menzionati nella domanda, deve essere preventivamente approvato dall’USTRA.
 
-427.72
+<sup>2</sup> Nella sua decisione l’USTRA stabilisce i rapporti di proprietà degli strumenti di ricerca. Se restano di proprietà del centro di ricerca, nel conteggio (art. 9) va tenuto adeguatamente in considerazione il valore residuo.
 
-Rapporti
+<sup>3</sup> Se i lavori di ricerca continuano in virtù di una domanda di proseguimento approvata, il valore dello strumento può essere nuovamente computato come spesa al credito per la ricerca.
 
-L’USTRA può richiedere in ogni momento ai centri di ricerca un rapporto sullo stato
-dei lavori e dei crediti impegnati.
-Art. 8
+# Sezione 4: Documentazione; pubblicazione e impiego dei risultati della ricerca
 
-Gruppo d’accompagnamento
+###### Art. 11 Documentazione sui lavori di ricerca
 
-L’USTRA può avvalersi di specialisti, incaricandoli di monitorare costantemente i
-lavori di ricerca e di fornire in merito una valutazione tecnica indipendente dal
-centro di ricerca.
+<sup>1</sup>
 
-Sezione 3: Conteggi; strumenti di ricerca
-Art. 9
+Una volta conclusi i lavori di ricerca, il centro di ricerca deve fornire all’USTRA i seguenti documenti:
 
-Conteggi
+- a. un rapporto finale dettagliato sui lavori eseguiti e sui risultati degli stessi;
+- b. un riassunto del rapporto finale;
+- c. una valutazione tecnica dei lavori di ricerca effettuata da specialisti secondo l’articolo 8.
 
-1 I centri di ricerca, per quanto concerne i contributi ad essi assegnati, devono pre-
+<sup>2</sup> La valutazione tecnica dei lavori di ricerca deve essere inglobata nel rapporto finale.
 
-sentare i conteggi e i pertinenti giustificativi all’USTRA che, previa verifica, procederà al pagamento dei contributi giunti a scadenza.
-2 L’USTRA tiene una contabilità nella quale figurano i contributi assegnati e quelli
+<sup>3</sup> Il centro di ricerca deve archiviare tutti i dati primari e i protocolli di ricerca per almeno i cinque anni successivi alla conclusione dei lavori di ricerca.
 
-versati dai crediti per la ricerca.
-Art. 10
+###### Art. 12 Pubblicazione e impiego dei risultati della ricerca
 
-Strumenti di ricerca
+<sup>1</sup> L’USTRA decide in merito alla pubblicazione del rapporto finale nel quadro delle pubblicazioni nel settore stradale in Svizzera.
 
-1 Il centro di ricerca può acquistare macchine, apparecchiature e altri strumenti di
+<sup>2</sup> Una pubblicazione dei lavori di ricerca o di parte degli stessi prima della pubblicazione del rapporto finale dev’essere approvata dall’USTRA.
 
-ricerca, il cui costo è superiore a 1000 franchi, con i crediti accordati alla ricerca
-secondo la presente ordinanza solo se l’acquisto stesso è già previsto nella domanda
-ed è stato approvato con quest’ultima. L’acquisto, nel quadro di un contributo
-approvato, di strumenti per la ricerca non menzionati nella domanda, deve essere
-preventivamente approvato dall’USTRA.
-2 Nella sua decisione l’USTRA stabilisce i rapporti di proprietà degli strumenti di
+<sup>3</sup> I risultati della ricerca possono essere impiegati dall’USTRA o da altri servizi federali per le proprie attività o per altri progetti di ricerca.
 
-ricerca. Se restano di proprietà del centro di ricerca, nel conteggio (art. 9) va tenuto
-adeguatamente in considerazione il valore residuo.
-3 Se i lavori di ricerca continuano in virtù di una domanda di proseguimento appro-
+<sup>4</sup> Se i risultati di ricerche finanziate in tutto o in parte dalla Confederazione sono sfruttati commercialmente dal centro di ricerca, l’USTRA può esigere il rimborso delle somme versate, proporzionato agli introiti realizzati, nonché un’adeguata partecipazione all’utile. Tali rimborsi sono accreditati agli accantonamenti «circolazione stradale».
 
-vata, il valore dello strumento può essere nuovamente computato come spesa al
-credito per la ricerca.
-
-Sezione 4:
-Documentazione; pubblicazione e impiego dei risultati della ricerca
-Art. 11
-
-Documentazione sui lavori di ricerca
-
-1 Una volta conclusi i lavori di ricerca, il centro di ricerca deve fornire all’USTRA i
-
-seguenti documenti:
-a.
-
-un rapporto finale dettagliato sui lavori eseguiti e sui risultati degli stessi;
-
-3
-
-427.72
-
-Scienza e ricerca
-
-b.
-
-un riassunto del rapporto finale;
-
-c.
-
-una valutazione tecnica dei lavori di ricerca effettuata da specialisti secondo
-l’articolo 8.
-
-2 La valutazione tecnica dei lavori di ricerca deve essere inglobata nel rapporto
-
-finale.
-3 Il centro di ricerca deve archiviare tutti i dati primari e i protocolli di ricerca per
-
-almeno i cinque anni successivi alla conclusione dei lavori di ricerca.
-Art. 12
-
-Pubblicazione e impiego dei risultati della ricerca
-
-1 L’USTRA decide in merito alla pubblicazione del rapporto finale nel quadro delle
-
-pubblicazioni nel settore stradale in Svizzera.
-2 Una pubblicazione dei lavori di ricerca o di parte degli stessi prima della pubblica-
-
-zione del rapporto finale dev’essere approvata dall’USTRA.
-3 I risultati della ricerca possono essere impiegati dall’USTRA o da altri servizi
-
-federali per le proprie attività o per altri progetti di ricerca.
-4 Se i risultati di ricerche finanziate in tutto o in parte dalla Confederazione sono
-
-sfruttati commercialmente dal centro di ricerca, l’USTRA può esigere il rimborso
-delle somme versate, proporzionato agli introiti realizzati, nonché un’adeguata
-partecipazione all’utile. Tali rimborsi sono accreditati agli accantonamenti «circolazione stradale».
-Art. 13
-
-Diritto di proprietà intellettuale
+###### Art. 13 Diritto di proprietà intellettuale
 
 Fatto salvo l’articolo 12, sono tutelati tutti i diritti d’autore dei centri di ricerca.
 
-Sezione 5: Disposizioni finali
-Art. 14
+# Sezione 5: Disposizioni finali
 
-Esecuzione
+###### Art. 14 Esecuzione
 
 L’USTRA esegue la presente ordinanza ed emana istruzioni.
-Art. 15
 
-Applicabilità della legge sui sussidi
+###### Art. 15 Applicabilità della legge sui sussidi
 
-La legge del 5 ottobre 19903 sui sussidi è applicabile.
-Art. 16
+La legge del 5 ottobre 1990[^9] sui sussidi è applicabile.
 
-Diritto previgente: abrogazione
+###### Art. 16 Diritto previgente: abrogazione
 
-L’ordinanza del 27 marzo 19864 sul promovimento della ricerca nel settore stradale
-è abrogata.
+L’ordinanza del 27 marzo 1986[^10] sul promovimento della ricerca nel settore stradale è abrogata.
 
-3
-4
-
-4
-
-RS 616.1
-[RU 1986 806]
-
-Promovimento della ricerca nel settore stradale
-
-Art. 17
-
-427.72
-
-Entrata in vigore
+###### Art. 17 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2012.
 
-5
-
-427.72
-
-6
-
-Scienza e ricerca
+[^1]: RS 725.116.2
+[^2]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^4]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^5]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^7]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^8]: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 403).
+[^9]: RS 616.1
+[^10]: [RU 1986 806]
