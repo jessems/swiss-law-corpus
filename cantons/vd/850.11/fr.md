@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/183997/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/194421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 28.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 20.01.2021
 
 LOI
 850.11
@@ -19,7 +19,6 @@ d'aide aux personnes recourant à l'action médico-sociale
 du 24 janvier 2006
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Titre I
@@ -43,11 +42,23 @@ d'application du droit fédéral de la protection de l'adulte et de l'enfant (LV
 public (BLV 810.01)
 [B] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [C] Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (BLV 801.11)
-[D] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées (BLV
-417.51)
+[D] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
 [E] Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
-[F] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
-(BLV 211.251)
+[F] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
+
+211.255)
+
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 24.04.2012 entrée en vigueur le 01.05.2012
+8
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+3
+7
+
+1
 
 Art. 2
 
@@ -56,19 +67,6 @@ Objet 3, 11
 1 La loi institue un appui social et une aide financière individuelle en faveur des bénéficiaires dont les
 
 ressources sont insuffisantes pour couvrir les frais liés à :
-
-3
-7
-8
-11
-
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 24.04.2012 entrée en vigueur le 01.05.2012
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-1
-
 a.
 
 l'action médico-sociale dispensée à domicile et lors d'hébergement en établissement médico-social
@@ -105,9 +103,9 @@ active et régulière au maintien à domicile de la personne âgée, malade ou h
 
 Art. 4
 
-Autorité compétente
+Autorité compétente 13
 
-1 Le département en charge de l'action médico-sociale (ci-après : le département) est l'autorité
+1 Le département en charge de l'action médico-sociale (ci-après : le département)[G] est l'autorité
 
 compétente pour exécuter la loi.
 
@@ -115,11 +113,27 @@ compétente pour exécuter la loi.
 
 concerne la coordination entre les régimes sociaux chargés de financer les aides et les fournisseurs de
 prestations à domicile ou lors d'hébergement, définis aux titres II et III.
-3 Le règlement [G] précise les modalités.
+2bis Le département, par sa Direction en charge de l'octroi des prestations au sens de la présente loi,
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+peut confier à la Caisse cantonale de compensation AVS (ci-après : la Caisse) l'exécution de certaines
+tâches prévues par la loi.
+3 Le règlement [H] précise les modalités.
 
-à l'action médico-sociale (BLV 850.11.1)
+[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+
+l'action médico-sociale (BLV 850.11.1)
+
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+6
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+13 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+3
+
+11
+
+2
 
 Art. 4a
 
@@ -131,30 +145,18 @@ compétence de réduire le coût de ses prestations d'aide à domicile mises à 
 en fonction de leurs ressources. Le département édicte des normes qui comprennent, entre autres, la
 liste et le barême des prix des prestations et qui portent notamment sur l'aide à la famille, les repas à
 domicile, l'aide au ménage et les veilles et présences.
-
-6
-11
-3
-4
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-
-2
-
 2 Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son
 
 entourage. La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la
-formation et au logement cantonales vaudoises [H] est applicable en ce qui concerne le calcul du revenu
+formation et au logement cantonales vaudoises [I] est applicable en ce qui concerne le calcul du revenu
 déterminant et la composition de l'unité économique de référence. Les articles 9, alinéa 3, 11,
-alinéas 2 et 4 et 12, alinéas 1 à 3 de la loi d'application vaudoise de la loi fédérale sur l'assurancemaladie [I] sont également applicables par analogie.
-[H] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+alinéas 2 et 4 et 12, alinéas 1 à 3 de la loi d'application vaudoise de la loi fédérale sur l'assurancemaladie[J] sont également applicables par analogie.
+[I] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[J] Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (
 
-[I] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+BLV 832.01)
 
 Art. 5
 
@@ -192,6 +194,15 @@ Avance d'aide 12
 
 1 L'aide financière individuelle peut être accordée à titre d'avance :
 
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+3
+4
+
+3
+
 a.
 
 au bénéficiaire en attente des prestations d'assurances sociales ou de la contribution d'assistance
@@ -210,18 +221,13 @@ rembourser les aides accordées à titre d'avance à concurrence des montants pe
 3 Une obligation de remboursement incombe également aux héritiers, pour autant qu'ils tirent profit de
 
 la succession.
-11
-12
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-3
 
 4 L'autorité compétente réclame, par voie de décision, le remboursement des avances octroyées.
 5 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi
 
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[K].
+
+[K] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 6b
 
@@ -268,6 +274,12 @@ dans des cas de rigueur, lorsque les circonstances le justifient au regard des b
 
 3 Le règlement fixe les modalités.
 
+12
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+4
+
 Art. 6d
 
 Subrogation 12
@@ -279,12 +291,6 @@ sociales déposée.
 2 L'Etat qui a accordé une aide financière individuelle ou une avance d'aide est subrogé dans les droits
 
 du bénéficiaire envers les assurances sociales à concurrence des montants versés.
-
-12
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-4
 
 Art. 7
 
@@ -306,13 +312,13 @@ l'affectation prévue.
 visites en EMS au sens de la réglementation sur les établissements sanitaires, s'assure de la qualité de
 prise en charge sociale des personnes accueillies et peut visiter les établissements en tout temps.
 4…
-5 Le règlement [G] précise la portée et les modalités relatives à la surveillance, au contrôle et aux
+5 Le règlement [H] précise la portée et les modalités relatives à la surveillance, au contrôle et aux
 
 informations requises.
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 8
 
@@ -321,9 +327,9 @@ Répartition des dépenses et revenus
 1 La répartition entre l'Etat et les communes des dépenses et des revenus, engagés en vertu de la loi et
 
 relatifs à l'aide financière et aux subventions, s'effectue selon les principes établis dans la loi sur
-l'organisation et le financement de la politique sociale [J] .
+l'organisation et le financement de la politique sociale [L] .
 
-[J] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[L] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Art. 9
 
@@ -334,11 +340,11 @@ Obligation de renseigner
 concernés, fournissent gratuitement au département les informations dont il a besoin pour atteindre le
 but qui lui incombe en vertu de la loi (octroi de l'aide financière individuelle).
 
-5
-11
-
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+12
+5
 
 5
 
@@ -409,17 +415,15 @@ des prestations d'auxiliaires de vie engagés par les personnes handicapées ell
 assument un rôle d'employeur, avec le soutien d'un organisme reconnu, pour autant que ces
 prestations soient reconnues par une assurance sociale fédérale.
 
-3 Le règlement [G] définit le détail de ces prestations.
+3 Le règlement [H] définit le détail de ces prestations.
 
 [B] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[D] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
 
-[D] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées (BLV
+BLV 850.61)
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-417.51)
-
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
-
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 11
 
@@ -439,11 +443,11 @@ bénéficiant des prestations favorisant le maintien à domicile ou d'un projet 
 
 d'une convention tarifaire.
 
-3 Le règlement [G] définit le détail de ces prestations.
+3 Le règlement [H] définit le détail de ces prestations.
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 12
 
@@ -461,11 +465,11 @@ remplissent pas les conditions d'accès aux PC AVS/AI, mais dont les revenus leu
 
 reconnu par le département.
 
-4 Le règlement [G] fixe les modalités.
+4 Le règlement [H] fixe les modalités.
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Section II
 Art. 13
@@ -475,11 +479,11 @@ Définition 5, 11
 
 1 Un centre d'accueil temporaire (ci-après : CAT) est une "structure de soins de jour ou de nuit", au sens
 
-de l'article 26h LPFES[K] , reconnue d'intérêt public.
+de l'article 26h LPFES[A] , reconnue d'intérêt public.
 
 2 L'accueil temporaire est limité à une durée maximale de 48 heures consécutives.
 
-[K] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
+[A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
 
@@ -490,19 +494,18 @@ Autorisation d'exploiter 12
 1 Pour obtenir une autorisation d'exploiter délivrée par le département, le CAT doit notamment répondre
 
 aux conditions cumulatives suivantes :
-a.
-
-11
-5
-12
-
-disposer de locaux adaptés et du personnel nécessaire ;
 
 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+11
+5
 
 7
+
+a.
+
+disposer de locaux adaptés et du personnel nécessaire ;
 
 b.
 
@@ -534,11 +537,11 @@ prestations psycho-éducatives.
 
 domicile, une prise en charge pour personnes âgées, handicapées ou souffrant de troubles psychiques
 vivant à domicile.
-2 Le règlement[L] définit le catalogue détaillé des prestations dispensées par le CAT.
+2 Le règlement[H] définit le catalogue détaillé des prestations dispensées par le CAT.
 
-[L] Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-l'hébergement médico-social (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 15
 
@@ -550,11 +553,11 @@ un CAT partie à une convention tarifaire.
 
 2 Les modalités de financement, notamment par subvention cantonale ainsi que par les personnes
 
-accueillies, sont fixées à l'article 20a de la loi et dans le règlement [L] .
+accueillies, sont fixées à l'article 20a de la loi et dans le règlement[H] .
 
-[L] Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-l'hébergement médico-social (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Section III
 Art. 16
@@ -570,7 +573,6 @@ sont dispensées.
 2 Les personnes âgées qui, moyennant un bail à loyer, vivent en logement protégé, disposent au
 
 minimum d'un appartement adapté, d'espaces communautaires et d'un encadrement sécuritaire.
-
 11
 5
 
@@ -583,11 +585,11 @@ Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
 
 à loyer, vivent en logement supervisé, disposent au minimum d'un appartement individuel, d'espaces
 communautaires et d'un soutien psycho-éducatif.
-3 Le règlement [G] fixe les modalités.
+3 Le règlement [H] fixe les modalités.
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 17
 
@@ -624,11 +626,11 @@ bénéficiaire par une OSAD reconnue ou par une institution signataire d'une con
 
 protégé.
 
-4 Le règlement [M] précise les modalités.
+4 Le règlement[H] précise les modalités.
 
-[M] Règlement du 10.07.1992 d’application de la loi du 11 décembre 1991 d'aide aux personnes
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-recourant à l'hébergement médico-social (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Section IV
 Art. 18
@@ -642,7 +644,7 @@ des soins médico-sociaux ou un accompagnement psycho-éducatif en vue de favori
 le retour à domicile.
 2 Le court séjour est en principe limité, par année civile, à 30 jours en EMS et à 60 jours en EPSM.
 2bis Le court séjour est réservé aux personnes domiciliées sur territoire vaudois.
-3 Le règlement [G] précise les modalités.
+3 Le règlement [H] précise les modalités.
 
 11
 
@@ -650,9 +652,9 @@ Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
 
 9
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 19
 
@@ -660,11 +662,11 @@ Aide individuelle
 
 1 Par exception au principe de l'article 2, alinéa 1, l'aide au court séjour est octroyée à toute personne
 
-qui réalise les conditions de l'article 18, dans les limites des modalités fixées par le règlement [G] .
+qui réalise les conditions de l'article 18, dans les limites des modalités fixées par le règlement [H] .
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Chapitre II
 Art. 20
@@ -702,11 +704,11 @@ e.
 
 passer une convention avec le département.
 
-3 Le règlement [L] précise les modalités.
+3 Le règlement[H] précise les modalités.
 
-[L] Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-l'hébergement médico-social (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 20a
 
@@ -720,8 +722,8 @@ Subventions aux établissements médico-sociaux pour les prestations de maintien
 a.
 
 aux établissements médico-sociaux et aux Associations/Fondation régionales d'aide et de soins à
-domicile au sens de la loi du 6 octobre 2009 sur l'Association vaudoise d'aide et de soins à domicile
-[C] , pour les prestations d'accueil temporaire au sens de l'article 13 ;
+domicile au sens de la loi du 6 octobre 2009 sur l'Association vaudoise d'aide et de soins à
+domicile[C] , pour les prestations d'accueil temporaire au sens de l'article 13 ;
 
 b.
 
@@ -759,14 +761,15 @@ e.
 
 l'évaluation, le suivi et le contrôle.
 
-3 Le règlement [G] précise les modalités.
+3 Le règlement [H] précise les modalités.
 
 [A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
 [C] Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (BLV 801.11)
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
-à l'action médico-sociale (BLV 850.11.1)
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+
+l'action médico-sociale (BLV 850.11.1)
 
 Titre III
 
@@ -782,11 +785,11 @@ Etablissement médico-social et établissement psycho-social médicalisé 11
 
 1 Un établissement médico-social, au sens de la présente loi, est l'établissement médico-social reconnu
 
-d'intérêt public sur la base de la LPFES[K] .
+d'intérêt public sur la base de la LPFES[A] .
 
 2 Un EPSM, au sens de la présente loi, est un EMS reconnu d'intérêt public sur la base de la LPFES.
 
-[K] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
+[A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
 
@@ -810,9 +813,9 @@ Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
 
 3 La PPS bénéficie d'une participation de l'Etat à ses frais d'investissements et d'exploitation analogue
 
-à celle prévue par les articles 26 et 26 f LPFES[K] en faveur des EMS reconnus d'intérêt public.
+à celle prévue par les articles 26 et 26 f LPFES[A] en faveur des EMS reconnus d'intérêt public.
 
-[K] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
+[A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
 
@@ -835,7 +838,7 @@ Autorisation d'exploiter un HNM ou une PPS 10, 11, 12
 cumulatives suivantes :
 a.
 
-remplir les conditions prévues par le règlement[G] relatives à la qualité de la prise en charge ;
+remplir les conditions prévues par le règlement[H] relatives à la qualité de la prise en charge ;
 
 b.
 
@@ -876,24 +879,25 @@ i.
 
 2 L'autorisation d'exploiter est accordée pour une durée déterminée ; elle est renouvelable.
 3 Le règlement précise les modalités et les conditions de l'autorisation d'exploiter.
-4 Les dispositions de la LPFES concernant le barème et le calcul de la rémunération des directeurs
+4 Les dispositions de la LPFES[A] concernant le barème et le calcul de la rémunération des directeurs
 
 d'EMS et celles relatives à la sous-traitance et à l'obligation de restitution de la participation financière
 s'appliquent par analogie.
 
-11
-10
-12
-
 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+11
+10
 
 12
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
-à l'action médico-sociale (BLV 850.11.1)
+public (BLV 810.01)
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 24
 
@@ -921,11 +925,11 @@ Prestations socio-hôtelières
 
 1 Dans le cadre du long séjour, le résident bénéficie de prestations dans les domaines hôtelier et social,
 
-fixées dans un standard dont les modalités sont précisées dans le règlement [G] .
+fixées dans un standard dont les modalités sont précisées dans le règlement [H] .
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 26a
 
@@ -933,7 +937,10 @@ Prestations socio-éducatives 11
 
 1 Dans le cadre du long séjour en EPSM ou en PPS, le résident bénéficie de prestations socio-
 
-éducatives, fixées dans un catalogue dont le standard et les modalités sont définies par le règlement.
+éducatives, fixées dans un catalogue dont le standard et les modalités sont définies par le règlement[H].
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 27
 
@@ -942,6 +949,12 @@ Appui social
 1 Le département fournit l'appui social au résident, sous forme d'encadrement, de soutien, d'écoute,
 
 d'information, de conseil et d'intervention en sa faveur auprès d'autres organismes.
+
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+13
 
 Chapitre III
 Art. 28
@@ -958,20 +971,18 @@ bénéficiaire.
 
 conformément aux articles 26 et 26a et le revenu déterminant au sens de l'article 29.
 
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-13
-
 Art. 28a
 
 Conditions d'octroi des aides individuelles pour les résidents en EPSM et en PPS
 11
 
-1 Le Conseil d'Etat définit dans le règlement les conditions d'octroi des aides financières individuelles
+1 Le Conseil d'Etat définit dans le règlement[H] les conditions d'octroi des aides financières individuelles
 
 pour les résidents en EPSM et en PPS.
+
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 29
 
@@ -979,15 +990,15 @@ Revenu déterminant
 
 1 Le revenu déterminant correspond à la différence entre les ressources et les charges du bénéficiaire.
 
-Il tient compte de la fortune de ce dernier dans la mesure fixée par le règlement [G] .
+Il tient compte de la fortune de ce dernier dans la mesure fixée par le règlement [H] .
 
 2 Lorsque les circonstances le justifient, les ressources prises en compte peuvent s'écarter du revenu
 
 déterminant.
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
 
 Art. 29a
 
@@ -1006,11 +1017,18 @@ Aide au couple
 
 économique dont l'un des membres demeure à domicile, l'aide accordée doit garantir à ce dernier le
 maintien d'un pouvoir d'achat raisonnable.
-2 Le règlement [G] fixe les modalités.
+2 Le règlement [H] fixe les modalités.
 
-[G] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant
+[H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
-à l'action médico-sociale (BLV 850.11.1)
+l'action médico-sociale (BLV 850.11.1)
+11
+12
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+14
 
 Art. 31
 
@@ -1032,16 +1050,6 @@ c.
 ...
 
 3 ...
-
-11
-12
-9
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 10.12.2013 entrée en vigueur le 01.01.2014
-
-14
 
 Art. 32
 
@@ -1067,10 +1075,11 @@ Réclamation et recours 2, 3
 1 Les décisions du département peuvent faire l'objet d'une réclamation. Les décisions de l'AVASAD
 
 fondées sur l'article 4 bis peuvent faire l'objet d'un recours auprès du Service en charge des assurances
-sociales et de l'hébergement.
-2 La loi sur la procédure administrative [N] est applicable.
+sociales et de l'hébergement[G].
+2 La loi sur la procédure administrative [M] est applicable.
 
-[N] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[M] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 35
 
@@ -1079,6 +1088,21 @@ Recours 1, 3
 1 Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal
 
 cantonal.
+
+9
+12
+2
+3
+1
+
+Modifié par la loi du 10.12.2013 entrée en vigueur le 01.01.2014
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+
+15
+
 2…
 
 Art. 36
@@ -1089,18 +1113,6 @@ Restitution de l'indu
 2 Les héritiers sont tenus à restitution de l'aide individuelle touchée indûment par le bénéficiaire défunt
 
 pour autant qu'ils tirent profit de la succession.
-
-12
-2
-3
-1
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-
-15
 
 Art. 36a
 
@@ -1156,6 +1168,11 @@ tard par cinq ans à compter du jour où la dernière subvention ou aide individ
 2 Si le droit d'exiger la restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de
 
 prescription plus long, ce délai est déterminant.
+12
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+16
 
 Art. 38a
 
@@ -1167,13 +1184,6 @@ Emoluments 12
 
 2 L'émolument est calculé en fonction de l'importance du travail accompli.
 3 Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
-
-12
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-16
-
 4 Le montant des frais extraordinaires, tels que frais de recherche, d'expertise, d'enquête ou de
 
 publication, est perçu en sus.
@@ -1222,6 +1232,14 @@ le retrait de la qualité de responsable d'un HNM ou d'une PPS.
 
 faire l'objet d'une publication dans la Feuille des Avis Officiels, une fois exécutoire.
 
+12
+11
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+17
+
 Art. 40
 
 Fausses déclarations, contraventions
@@ -1231,15 +1249,9 @@ Fausses déclarations, contraventions
 sens de la loi aura sciemment trompé l'autorité par des déclarations inexactes, aura omis de lui fournir
 les informations indispensables, n'aura pas requis l'autorisation nécessaire ou aura gravement failli à
 ses obligations, est passible d'une amende de Fr. 500.- à Fr. 50'000.-.
-2 La procédure est régie par la loi sur les contraventions [O] .
+2 La procédure est régie par la loi sur les contraventions [N] .
 
-[O] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-17
+[N] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Titre VI
 
@@ -1247,12 +1259,12 @@ Dispositions transitoires et finales
 
 Art. 40a
 
-Dispositions transitoires de la loi modifiante du 07.11.2017[P]
+Dispositions transitoires de la loi modifiante du 07.11.2017[O]
 
 1 Les EPSM et les PPS disposent d'un délai de 5 ans à compter de l'entrée en vigueur de la présente loi
 
 pour se mettre en conformité avec les dispositions les concernant.
-[P] Correspond à l'article 2 de la loi modifiante du 07.11.2017
+[O] Correspond à l'article 2 de la loi modifiante du 07.11.2017
 
 Art. 41
 
