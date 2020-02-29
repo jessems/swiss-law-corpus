@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2367/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code de procédure pénale suisse
 
 (LACPP)
 
-du 11.02.2009 (état 01.01.2018)
+du 11.02.2009 (état 01.03.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -242,11 +242,11 @@ ordonne:
 
 <sup>1</sup> Lorsque le prévenu en fait la demande lors de l'audition par la police, l'autorité en charge de l'instruction prend contact avec l'avocat choisi ou, le cas échéant, avec la permanence des avocats.
 
-<sup>2</sup> Tout avocat inscrit au registre cantonal des avocats ou au tableau public des avocats des Etats membres de l'Union européenne est tenu d'assurer un service de permanence décidé par l'autorité de surveillance des avocats.
+<sup>2</sup> Tout avocat inscrit au registre cantonal des avocats ou au tableau public des avocats des Etats membres de l’Union européenne ou de l'Association européenne de libre échange est tenu d’assurer un service de permanence décidé par l’autorité de surveillance administrative des avocats. \*
 
 <sup>3</sup> L'Etat garantit à l'avocat de la première heure le paiement de ses honoraires au tarif de l'assistance judiciaire pour sa première intervention lorsque la partie qu'il a assistée se révèle insolvable.
 
-<sup>4</sup> L'autorité de surveillance des avocats communique aux autorités les coordonnées des avocats de permanence.
+<sup>4</sup> L'autorité de surveillance administrative des avocats communique aux autorités les coordonnées des avocats de permanence. \*
 
 # 4 Moyens de preuve
 
@@ -479,6 +479,8 @@ RCV BO/Abl. 13/2009, 26/2010
 | 11.11.2016 | 01.01.2018 | Art. 27 al. 2, a) | modifié | BO/Abl. 49/2016, 49/2017 |
 | 11.11.2016 | 01.01.2018 | Art. 27 al. 3 | introduit | BO/Abl. 49/2016, 49/2017 |
 | 11.11.2016 | 01.01.2018 | Art. 34a | introduit | BO/Abl. 49/2016, 49/2017 |
+| 09.05.2019 | 01.03.2020 | Art. 23 al. 2 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 23 al. 4 | modifié | RO/AGS 2019-077, 2019-078 |
 
 # Tableau des modifications par disposition
 
@@ -489,6 +491,8 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 2 al. 2 | 13.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012, 52/2012 |
 | Titre 2.3 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 52/2012 |
+| Art. 23 al. 2 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
+| Art. 23 al. 4 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 27 al. 2, a) | 11.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 49/2017 |
 | Art. 27 al. 3 | 11.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 49/2017 |
 | Art. 29 al. 1 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
