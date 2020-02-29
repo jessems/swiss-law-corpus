@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/5456/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz (GesV)
-Vom 11. November 2009 (Stand 1. Mai 2019)
+Vom 11. November 2009 (Stand 1. März 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 1, 3 Abs. 1 lit. b, 37 Abs. 3, 38 Abs. 5, 40 Abs. 3, 40b
@@ -466,14 +466,14 @@ und Soziales unverzüglich einzureichen.
 2 Ergibt die Berechnung gemäss Absatz 1 einen negativen Wert, ist eine Ersatzabgabe (Malus) gemäss § 29e geschuldet. Bei einem positiven Wert richtet sich der Anspruch auf einen Bonus nach § 29f.
 3 Ein Ausbildungspunkt entspricht einem Franken.
 § 29e * Ersatzabgabe (Malus)
-1 Die prozentuale Höhe der Ersatzabgabe gemäss § 40d Abs. 1 GesG beträgt 300 %.
+1 Die prozentuale Höhe der Ersatzabgabe gemäss § 40d Abs. 1 GesG beträgt
+200 %. *
 2 Der Toleranzwert gemäss § 40d Abs. 3 GesG beträgt 10 %. *
 3 Das Departement Gesundheit und Soziales verfügt die Ersatzabgabe pro Kalenderjahr.
 4 Aus den Einnahmen der Ersatzabgaben werden vorab der zum Vollzug der Ausbildungsverpflichtung anfallende Aufwand des Departements Gesundheit und Soziales
 sowie Dritter gemäss § 29i Abs. 1 gedeckt.
 § 29f * Bonus und weitere Beiträge
-1
-Die Höhe des Bonus gemäss § 40e Abs. 1 lit. a GesG entspricht der durchschnittlichen Punktedifferenz in Franken gemäss § 29d Abs. 2.
+1 Die Höhe des Bonus gemäss § 40e Abs. 1 lit. a GesG entspricht der durchschnittlichen Punktedifferenz in Franken gemäss § 29d Abs. 2.
 2 Sind in einem Kalenderjahr in der Spezialfinanzierung Ausbildungsverpflichtung
 gemäss § 40f GesG weniger Mittel vorhanden als die Summe aller Boni, erhalten
 alle Bonusberechtigten einen anteilmässigen Bonus ausbezahlt.
@@ -485,9 +485,7 @@ alle Bonusberechtigten einen anteilmässigen Bonus ausbezahlt.
 
 die Kursveranstaltung ausgerichtet. Diese bringt den Beitrag bei der Rechnungsstellung an die Kostenträger in Abzug.
 4 Bei der Gewährung von weiteren Beiträgen gilt folgende Prioritätenordnung:
-
 1.
-
 Beiträge an die Kosten für überbetriebliche Kurse und vergleichbare dritte
 Lernorte gemäss § 40e Abs. 1 lit. b GesG,
 2.
@@ -523,6 +521,7 @@ Anzahl geleisteter Ausbildungswochen pro Gesundheitsberuf.
 oder können die zur Berechnung der Soll- beziehungsweise Ist-Ausbildungspunkte
 gemäss § 29b–c notwendigen Daten nicht einwandfrei ermittelt werden, wird eine
 Berechnung nach pflichtgemässem Ermessen vorgenommen. Dabei können Erfahrungszahlen und die Entwicklung in den Vorjahren berücksichtigt werden.
+
 12
 
 301.111
@@ -610,6 +609,10 @@ Beschluss
 07.11.2018
 07.11.2018
 06.03.2019
+15.01.2020
+15.01.2020
+15.01.2020
+15.01.2020
 
 14
 
@@ -654,6 +657,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.05.2019
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 § 2 Abs. 1, lit. m)
@@ -696,6 +703,10 @@ Anhang 3
 § 10 Abs. 1, lit. abis)
 § 10 Abs. 1, lit. b)
 § 29e Abs. 2
+§ 29e Abs. 1
+Anhang 1
+Anhang 2
+Anhang 3
 
 Änderung
 aufgehoben
@@ -738,6 +749,10 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-21
@@ -780,6 +795,10 @@ AGS 2017/9-25
 AGS 2018/7-15
 AGS 2018/7-15
 AGS 2019/2-04
+AGS 2020/1-11
+AGS 2020/1-11
+AGS 2020/1-11
+AGS 2020/1-11
 
 301.111
 
@@ -816,6 +835,7 @@ Titel 4bis.
 § 29c
 § 29d
 § 29e
+§ 29e Abs. 1
 § 29e Abs. 2
 § 29f
 § 29g
@@ -823,7 +843,10 @@ Titel 4bis.
 § 29i
 § 29j
 Anhang 1
+Anhang 1
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 
 Beschluss
@@ -858,6 +881,7 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+15.01.2020
 06.03.2019
 28.10.2015
 28.10.2015
@@ -865,8 +889,11 @@ Beschluss
 28.10.2015
 08.11.2017
 28.10.2015
+15.01.2020
 28.10.2015
+15.01.2020
 28.10.2015
+15.01.2020
 
 Inkrafttreten
 01.01.2016
@@ -900,6 +927,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2020
 01.05.2019
 01.01.2016
 01.01.2016
@@ -907,8 +935,11 @@ Inkrafttreten
 01.01.2016
 01.01.2018
 01.01.2016
+01.03.2020
 01.01.2016
+01.03.2020
 01.01.2016
+01.03.2020
 
 Änderung
 geändert
@@ -943,14 +974,18 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2015/6-19
@@ -984,6 +1019,7 @@ AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
+AGS 2020/1-11
 AGS 2019/2-04
 AGS 2015/6-19
 AGS 2015/6-19
@@ -991,13 +1027,16 @@ AGS 2015/6-19
 AGS 2015/6-19
 AGS 2017/9-25
 AGS 2015/6-19
+AGS 2020/1-11
 AGS 2015/6-19
+AGS 2020/1-11
 AGS 2015/6-19
+AGS 2020/1-11
 
 15
 
 301.111
-Anhang 1 1 (Stand 1. Januar 2016)
+Anhang 1 1 (Stand 1. März 2020)
 Gesundheitsberufe mit Ausbildungsverpflichtung; Berechnungswerte pro Gesundheitsberuf
 Nr.
 
@@ -1044,11 +1083,11 @@ Fachfrau/Fachmann Betreuung Fachrichtung Betagtenbetreuung (FaBe) EFZ
 5
 6
 
-− Spitäler: 11.5
+ Spitäler: 11.5
 (Ausnahme:
 Psychiatrie 7.9)
-− stationäre Pflegeeinrichtungen: 11.5
-− Spitex: 5.9 3
+ stationäre Pflegeeinrichtungen: 11.5
+ Spitex: 5.9 3
 
 24.4
 
@@ -1077,33 +1116,30 @@ Spitex: Sonderregelung vgl. § 29b Abs. 4
 Höhere Fachschule HF (Tertiärstufe)
 7
 
-Pflegefachfrau/Pflegefachmann HF
+Dipl. Pflegefachfrau HF /
 
 siehe oben Nr. 1 – 6
 
+Spitex: Sonderregelung vgl. § 29b Abs. 4
+
+Dipl. Pflegefachmann HF
 8
 
-Rettungssanitäterin/Rettungssanitäter HF
+Dipl. Rettungssanitäterin HF /
 
 5.1
 
+Dipl. Rettungssanitäter HF
 9
 
-Biomedizinische Analytikerin/Analytiker
-(BMA) HF
+Dipl. biomedizinische Analytikerin HF /
 
 5.0
 
+Dipl. biomedizinischer Analytiker HF
 10
 
-Fachfrau/Fachmann Operationstechnik HF 6.2
-
-11
-
-Medizinisch-technische Radiologie
-Assistentin/Assistent (MTRA) HF
-
-Spitex: Sonderregelung vgl. § 29b Abs. 4
+Dipl. Fachfrau Operationstechnik HF /
 
 Anzahl
 effektive
@@ -1113,7 +1149,9 @@ Praktikumswochen 6
 
 Fr. 300.00
 
-6.0
+6.2
+
+Dipl. Fachmann Operationstechnik HF
 
 1
 
@@ -1132,63 +1170,75 @@ Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. ins
 1
 
 301.111
+11
+
+Dipl. Radiologiefachfrau HF /
+
+6.0
+
+Dipl. Radiologiefachmann HF
+
 Fachhochschule FH (Tertiärstufe)
 12
 
-Pflegefachfrau/Pflegefachmann FH
+Pflegefachfrau FH (BSc) /
 
 siehe oben Nr. 1 – 6
 
+Fr. 450.00
+
+Pflegefachmann FH (BSc)
 13
 
-Ernährungsberaterin/Ernährungsberater FH 16.0
+Ernährungsberaterin FH (BSc) /
 
+16.0
+
+Ernährungsberater FH (BSc)
 14
 
-Hebamme/Geburtshelfer FH
+Hebamme FH (BSc) /
 
 12.0
 
+Anzahl
+effektive
+Praktikumswochen1
+1.0
+
+Geburtshelfer FH (BSc)
+
+Fr. 300.00
 15
 
-Physiotherapeutin/Physiotherapeut FH
+Physiotherapeutin FH (BSC) /
 
 8.0
 
+Physiotherapeut FH (BSc)
 16
 
-Ergotherapeutin/Ergotherapeut FH
+Ergotherapeutin FH (BSc) /
 
 6.3
 
-Fr. 450.00
-Anzahl
-effektive
-Praktikumswochen 1
-
-1.0
-Fr. 300.00
+Ergotherapeut FH (BSc)
 
 Nachdiplomstudien NDS (Quartärstufe)
 17
 
-Fachfrau/Fachmann Anästhesiepflege NDS 0.23
+Dipl. Expertin/dipl. Experte
 
+0.23
+
+Anästhesiepflege NDS HF
 18
 
-Fachfrau/Fachmann Intensivpflege NDS
+Dipl. Expertin/dipl. Experte
 
 0.24
 
-19
-
-Fachfrau/Fachmann Notfallpflege NDS
-
-0.4
-
-1
-
-2
+Intensivpflege NDS HF
 
 43.0
 
@@ -1196,12 +1246,25 @@ Fachfrau/Fachmann Notfallpflege NDS
 
 Fr. 653.00
 
+(Erwachsene oder Pädiatrie)
+19
+
+Dipl. Expertin/dipl. Experte
+
+0.4
+
+Notfallpflege NDS HF
+
+1
+
+2
+
 Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage.
 
 Spitex: Sonderregelung vgl. § 29b Abs. 4
 
 301.111
-Anhang 2 1 (Stand 1. Januar 2016)
+Anhang 2 1 (Stand 1. März 2020)
 Gesundheitsberufe und Praktika in Gesundheitsberufen ohne Ausbildungsverpflichtung, aber mit anrechenbaren Ausbildungsleistungen;
 Berechnungswerte pro Gesundheitsberuf
 Nr.
@@ -1256,37 +1319,39 @@ Gemäss Anhang 1 Nr. 1–6 bzw. Anhang 2 Nr. 1–3
 Höhere Fachschule HF (Tertiärstufe)
 5
 
-Aktivierungstherapeutin/
-Aktivierungstherapeut HF
-
-6
-
-Sozialpädagogin/Sozialpädagoge HF
+Dipl. Aktivierungsfachfrau HF /
+Dipl. Aktivierungsfachmann HF
 
 Anzahl effektive
 Praktikumswochen1
-
 1.0
 
+6
+
 Fr. 300.00
+
+Dipl. Sozialpädagogin HF /
+Dipl. Sozialpädagoge HF
 
 Fachhochschule FH (Tertiärstufe)
 7
 
-Logopädin/Logopäde FH
-
-8
-
-Sozialpädagogin/Sozialpädagoge FH
-
-1
-2
+Logopädin FH (BA) /
+Logopäde FH (BA)
 
 Anzahl effektive
 Praktikumswochen1
 
 1.0
 Fr. 300.00
+
+8
+
+Sozialpädagogin FH (BA/BSc) /
+Sozialpädagoge FH (BA/BSc)
+
+1
+2
 
 Anhang 2 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009 (SAR 301.111)
 Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage.
@@ -1294,7 +1359,7 @@ Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. ins
 1
 
 301.111
-Anhang 3 1 (Stand 1. Januar 2016)
+Anhang 3 1 (Stand 1. März 2020)
 Verteilschlüssel der Gesundheitsberufe im Bereich der Pflege und
 Betreuung
 Gesundheitsberuf
@@ -1302,8 +1367,8 @@ Gesundheitsberuf
 Spitäler
 
 stationäre
-Spitex
-Pflegeeinrichtungen 2
+Spitex 2
+Pflegeeinrichtungen
 
 Assistentin/Assistent Gesundheit
 und Soziales (AGS)
@@ -1340,7 +1405,8 @@ FaGe/FaBe Erwachsene
 
 10%
 
-Pflegefachfrau/Pflegefachmann HF
+Dipl. Pflegefachfrau HF /
+Dipl. Pflegefachmann HF
 
 25%
 
@@ -1348,7 +1414,8 @@ Pflegefachfrau/Pflegefachmann HF
 
 15%
 
-Pflegefachfrau/Pflegefachmann FH
+Pflegefachfrau FH (BSc) /
+Pflegefachmann FH (BSc)
 
 5%
 
