@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/108134/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 721.0
 
 Baugesetz * (BauG)
-vom 09.06.1985 (Stand 01.04.2017)
+vom 09.06.1985 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -650,8 +650,7 @@ Besondere Bauten und Anlagen
 1
 Bauvorhaben, die wesentlich von der baurechtlichen Grundordnung der
 Gemeinde (Art. 69 ff.) abweichen (Kurzbezeichnung «besondere Bauten und
-Anlagen»), dürfen nur aufgrund einer Überbauungsordnung (Art. 88 ff.) bewilligt
-werden.
+Anlagen»), dürfen nur aufgrund einer Überbauungsordnung (Art. 88 ff.) bewilligt werden.
 2
 
 Als besondere Bauten und Anlagen gelten im Rahmen der näheren Bestimmungen von Artikel 20 Hochhäuser und Detailhandelseinrichtungen, ferner die
@@ -955,7 +954,7 @@ kleine Baubewilligung,
 Teilbaubewilligung,
 generelle Baubewilligung.
 2
-Die Baubewilligung gilt als Reklamebewilligung nach der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV 1)).
+Die Baubewilligung gilt als Reklamebewilligung nach der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV1)).
 Art. 32a * 2 Ordentliche Baubewilligung
 1
 Die ordentliche Baubewilligung wird in einem Verfahren mit Veröffentlichung
@@ -1209,7 +1208,7 @@ Organisationen
 Treffen Gesuchstellerinnen, Gesuchsteller und private Organisationen Vereinbarungen über Verpflichtungen, die Belange des öffentlichen Rechts betreffen,
 so gelten diese ausschliesslich als gemeinsame Anträge an die Behörde. Diese
 berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem Entscheid. Sie verzichtet darauf, wenn die Vereinbarung Mängel nach Artikel 66 des Gesetzes
-vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1) aufweist.
+vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1) aufweist.
 2
 
 Vereinbarungen zwischen Gesuchstellerinnen, Gesuchstellern und privaten
@@ -1272,7 +1271,7 @@ Verfügungen und Entscheide können nach Artikel 35d und 39 Absatz 3 veröffentl
 5
 
 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG2)). Die Beschwerdeantwort ist innert 30 Tagen einzureichen. Für die Beschwerdebefugnis im Verfahren vor dem Verwaltungsgericht gilt Absatz 2 sinngemäss. *
+die Verwaltungsrechtspflege (VRPG 2)). Die Beschwerdeantwort ist innert 30 Tagen einzureichen. Für die Beschwerdebefugnis im Verfahren vor dem Verwaltungsgericht gilt Absatz 2 sinngemäss. *
 
 1)
 2)
@@ -1701,8 +1700,8 @@ Gemeinden, in welchen die Vorlage vom Grossen Gemeinderat oder vom
 Stadtrat beraten wird, vor dieser Beratung durchzuführen. *
 3
 
-Soweit öffentlich aufgelegte Vorschriften oder Pläne vor oder bei der Beschlussfassung oder im Genehmigungsverfahren geändert werden, ist den davon Betroffenen Kenntnis und Gelegenheit zur Einsprache oder Beschwerde zu
-geben.
+Soweit öffentlich aufgelegte Vorschriften oder Pläne vor oder bei der Beschlussfassung oder im Genehmigungsverfahren geändert werden, ist den davon Betroffenen Kenntnis und Gelegenheit zur Einsprache oder Beschwerde
+zu geben.
 4
 
 Für die geringfügige Änderung von Vorschriften oder Plänen gilt Absatz 3
@@ -1890,7 +1889,7 @@ Die Einsprache ist zu begründen. Artikel 35 Absätze 2 und 3 sowie die Artikel 
 3
 
 Gegen die Festlegung kantonaler Planungszonen kann Beschwerde bei der
-Direktion geführt werden, die der zuständigen Stelle vorsteht, die die Planungs zone erlassen hat. *
+Direktion geführt werden, die der zuständigen Stelle vorsteht, die die Planungszone erlassen hat. *
 4
 
 Für die Anfechtung kommunaler und regionaler Planungszonen sowie für den
@@ -3517,7 +3516,7 @@ Mit der Rechtskraft des Grenzregulierungsplans tritt die Neuordnung von Gesetzes
 Art. 126
 Ablösung von Dienstbarkeiten
 1
-In sinngemässer Anwendung des Enteignungsgesetzes 1) können abgelöst
+In sinngemässer Anwendung des Enteignungsgesetzes1) können abgelöst
 oder verlegt werden
 a
 b
@@ -3713,7 +3712,7 @@ Die Festlegung einer Erschliessungsanlage in einem Überbauungsplan begründet i
 
 Nach Ablauf von zehn Jahren seit der Planauflage kann der Grundeigentü mer, der durch die Weiterdauer des Plans nachweisbar geschädigt wäre, vom
 zuständigen Gemeinwesen verlangen, dass es entweder die ausgeschiedene
-Grundfläche zur Durchführung des Plans erwirbt beziehungsweise für den Erwerb durch den Enteigner sorgt oder dass es sie durch Aufhebung oder Ände rung des Plans freigibt.
+Grundfläche zur Durchführung des Plans erwirbt beziehungsweise für den Erwerb durch den Enteigner sorgt oder dass es sie durch Aufhebung oder Änderung des Plans freigibt.
 Art. 132
 3 Rückforderung
 1
@@ -3938,23 +3937,27 @@ zum Zeitpunkt des Liegenschaftserwerbs ausstehenden Mehrwertabgaben, die
 ihnen von der Gemeinde mit Verfügung eröffnet werden. *
 4
 
-Die Gemeinden regeln den Ausgleich von Planungsvorteilen in einem Reglement. Soweit sie keine eigenen Bestimmungen erlassen, richtet sich die Erhebung von Mehrwertabgaben bei Einzonungen nach den Bestimmungen dieses
-Gesetzes, wobei die Mehrwertabgabe 20 Prozent des Mehrwerts beträgt. *
+Die Gemeinden regeln den Ausgleich von Planungsvorteilen nach Massgabe
+des Bundesrechts (Art. 5 RPG) und der Bestimmungen dieses Gesetzes in einem Reglement. *
+5
+
+Die Gemeinden, die kein Reglement erlassen haben, erheben nach den Bestimmungen dieses Gesetzes bei Einzonungen eine Mehrwertabgabe von
+20 Prozent des planungsbedingten Mehrwerts. *
 Art. 142a * Gegenstand
 1
 Sofern ein Mehrwert anfällt, wird bei der neuen und dauerhaften Zuweisung
 von Land zu einer Bauzone (Einzonung) eine Mehrwertabgabe erhoben.
+
+79
+
+721.0
+
 2
 
 Die Gemeinden können darüber hinaus bei der Zuweisung von Land in einer
 Bauzone zu einer anderen Bauzonenart mit besseren Nutzungsmöglichkeiten
 (Umzonung) oder bei der Anpassung von Nutzungsvorschriften im Hinblick auf
 die Verbesserung der Nutzungsmöglichkeiten (Aufzonung) eine Mehrwertabgabe erheben.
-
-79
-
-721.0
-
 3
 
 Sie können bei der Zuweisung von Land in Materialabbau- und Deponiezonen
@@ -3963,7 +3966,12 @@ einer kantonalen Überbauungsordnung (Art. 102), wird der betroffenen
 Gemeinde eine angemessene Frist für den Abschluss einer solchen Vereinbarung eingeräumt.
 4
 
-Beträgt der Mehrwert weniger als 20'000 Franken, wird keine Abgabe erhoben.
+Beträgt der planungsbedingte Mehrwert bei einer Einzonung weniger als
+20'000 Franken, wird keine Mehrwertabgabe erhoben (Freigrenze). *
+5
+
+Soweit die Gemeinden im Reglement nichts anderes regeln, gilt Absatz 4 für
+planungsbedingte Mehrwerte bei Umzonungen und Aufzonungen. *
 Art. 142b * Bemessung der Mehrwertabgabe
 1
 Der Mehrwert entspricht der Differenz zwischen dem Verkehrswert des
@@ -3976,52 +3984,72 @@ zur Selbstbewirtschaftung verwendet wird.
 3
 
 Die Mehrwertabgabe beträgt bei Einzonungen mindestens 20 Prozent und
-höchstens 50 Prozent des Mehrwerts.
+höchstens 50 Prozent des planungsbedingten Mehrwerts. *
 4
 
-Bei Um- und Aufzonungen beträgt die Mehrwertabgabe mindestens 20 Prozent und höchstens 40 Prozent des Mehrwerts.
-Art. 142c * Fälligkeit
-1
-Die Mehrwertabgabe wird fällig, wenn der planungsbedingte Mehrwert durch
-Überbauung (Art. 2 Abs. 2 BewD) oder durch Veräusserung realisiert wird. Als
-Veräusserung gelten sinngemäss die in Artikel 130 des Steuergesetzes vom
-21. Mai 2000 (StG)1) genannten Vorgänge.
-2
+Bei Umzonungen und Aufzonungen regeln die Gemeinden die Höhe der
+Mehrwertabgabe im Reglement. *
+5
 
-Bei teilweiser Überbauung oder Veräusserung des Landes wird die Abgabe
-anteilsmässig fällig.
-3
-
-Die Grundbuchämter erstellen für jeden ihnen bekannten Tatbestand, der die
-Fälligkeit der Mehrwertabschöpfung auslöst, eine Meldung und stellen diese
-den Gemeinden in geeigneter Form zur Verfügung.
-Art. 142d * Verfahren
-1
-Die Mehrwertabgabe wird von der Gemeinde verfügt.
-
-1)
-
-BSG 661.11
+Bei der Zuweisung von Land in Materialabbau- und Deponiezonen regeln die
+Gemeinden im Rahmen der vertraglichen Vereinbarung den angemessenen
+Ausgleich von Planungsvorteilen. *
 
 721.0
 
 80
 
+Art. 142c * Fälligkeit
+1
+Die Mehrwertabgabe bei Einzonungen wird fällig, wenn der planungsbedingte
+Mehrwert durch Überbauung (Art. 2 Abs. 2 BewD) oder durch Veräusserung
+realisiert wird. Als Veräusserung gelten sinngemäss die in Artikel 130 des Steuergesetzes vom 21. Mai 2000 (StG)1) genannten Vorgänge. *
+1a
+
+Bei Umzonungen und Aufzonungen gilt Absatz 1, soweit die Gemeinden im
+Reglement die Fälligkeit nicht abweichend regeln. *
 2
 
-Die Gemeinde legt spätestens zum Zeitpunkt der öffentlichen Auflage der Planung, die den Mehrwert begründet, den Entwurf der Abgabeverfügung vor.
+Bei teilweiser Überbauung oder Veräusserung des Landes wird die Mehrwertabgabe anteilsmässig fällig. *
 3
 
-Sobald die Planung rechtskräftig wird, erlässt die Gemeinde die Abgabeverfügung, die unter Vorbehalt der aufgelaufenen Teuerung in den Grundzügen dem
-Entwurf der Abgabeverfügung entsprechen muss.
+Die Grundbuchämter erstellen für jeden ihnen bekannten Tatbestand, der die
+Fälligkeit der Mehrwertabgabe auslöst, eine Meldung und stellen diese den
+Gemeinden in geeigneter Form zur Verfügung. *
+Art. 142d * Verfahren
+1
+Die Mehrwertabgabe wird von der Gemeinde verfügt.
+2
+
+Die Gemeinde informiert die betroffenen Grundeigentümerinnen und Grundeigentümer zum Zeitpunkt der öffentlichen Auflage der mehrwertbegründenden
+Planung über die zu erwartende Mehrwertabgabe. *
+3
+
+Sobald die Planung rechtskräftig wird, erlässt die Gemeinde die Verfügung
+über die Mehrwertabgabe. *
+3a
+
+Die Mehrwertabgabe unterliegt bis zu ihrer Fälligkeit der Teuerung, die aufgrund des Landesindexes der Konsumentenpreise bestimmt wird. *
 4
 
-Vorbehalten bleiben vertragliche Vereinbarungen über Geld- oder Sachleistungen bei der Zuweisung von Land in Materialabbau- und Deponiezonen
-(Art. 142a Abs. 3).
+Vertragliche Vereinbarungen über Geld- oder Sachleistungen bei der Zuweisung von Land in Materialabbau- und Deponiezonen (Art. 142a Abs. 3) sind vor
+der Beschlussfassung über die mehrwertbegründende Planung abzuschliessen. *
 Art. 142e * Gesetzliches Grundpfandrecht
 1
 Zur Sicherung der Forderungen und Verzugszinsen aus der Erhebung der
-Mehrwertabgabe besteht zu Gunsten der Gemeinden ein gesetzliches Grundpfandrecht im Sinn von Artikel 109a Buchstabe e EG ZGB.
+Mehrwertabgabe besteht zu Gunsten der Gemeinden ein gesetzliches Grundpfandrecht im Sinn von Artikel 109a Buchstabe d1 EG ZGB. *
+2
+
+Die Forderung und das Pfandrecht entstehen mit Rechtskraft der mehrwertbegründenden Planung. *
+
+1)
+
+BSG 661.11
+
+81
+
+721.0
+
 Art. 142f * Verteilung und Verwendung der Erträge
 1
 Die Erträge der Mehrwertabgabe fallen zu 90 Prozent der für die Planung verantwortlichen Gemeinde und zu 10 Prozent dem Kanton zu.
@@ -4039,52 +4067,50 @@ Art. 143
 Dekrete
 1
 Der Grosse Rat ordnet durch Dekret
-a
-b
-c
-d
-e*
-1)
-2)
-3)
-4)
-
 das Normalbaureglement (Normalbaudekret1));
 das Baubewilligungs- und Beschwerdeverfahren sowie die Baupolizei
 (Baubewilligungsdekret2));
+c
 die Beiträge der Grundeigentümer (Grundeigentümerbeitragsdekret 3));
+d
 die Baulandumlegung, die Grenzregulierung und die Ablösung von Dienstbarkeiten (Baulandumlegungsdekret4));
-…
-
-BSG 723.13
-BSG 725.1
-BSG 732.123.44
-BSG 728.1
-
-81
-
-721.0
-
+e* …
 2
-
 Die Dekrete können den Erlass von Ausführungsbestimmungen dem Regierungsrat übertragen.
+a
+b
+
 Art. 144
 Verordnungen
 1
 Soweit nicht Dekrete des Grossen Rates vorbehalten sind, erlässt der Regierungsrat die zum Vollzug des Gesetzes nötigen Vorschriften.
 2
 
-Gegenstand der Bauverordnung sind insbesondere
-
 a
 b
 
+c
+1)
+2)
+3)
+4)
+
+Gegenstand der Bauverordnung sind insbesondere
 die Erschliessungsanforderungen;
 die Ortsbild- und Landschaftsgestaltung einschliesslich der Bestimmungen über Aussenantennen und Gemeinschaftsantennen und über die vorübergehende Lagerung, Wegschaffung und Verschrottung ausgedienter
 Fahrzeuge, Maschinen und Geräte;
-c
 die Gestaltung der Umgebung von Bauten einschliesslich der Aufenthaltsbereiche und Spielplätze sowie der Abstellplätze für Fahrzeuge;
+BSG 723.13
+BSG 725.1
+BSG 732.123.44
+BSG 728.1
+
+721.0
+
+82
+
 d
+
 die sicherheits- und gesundheitspolizeilichen sowie die energierechtlichen
 Anforderungen an Bauvorhaben, ferner die Schutzmassnahmen bei Bauarbeiten, die sanitarischen und hygienischen Einrichtungen auf Baustellen
 und die Arbeitnehmerunterkünfte;
@@ -4095,7 +4121,7 @@ die besonderen Bauten und Anlagen;
 g
 die allgemeinverbindliche Festlegung bau- und planungsrechtlicher Begriffe;
 h
-die inhaltliche und technische Gestaltung von Plänen im Sinne dieses Gesetzes und des Richtplans nach Raumplanungsgesetz 1);
+die inhaltliche und technische Gestaltung von Plänen im Sinne dieses Gesetzes und des Richtplans nach Raumplanungsgesetz1);
 i
 die nähere Ordnung des Verfahrens und der Zuständigkeit für Vorschriften
 und Pläne, insbesondere hinsichtlich ihrer geringfügigen Änderung und
@@ -4108,20 +4134,11 @@ m * die Einzelheiten zum Baubewilligungsverfahren in elektronischer Form.
 Gegenstand besonderer Verordnungen können insbesondere sein
 a
 b
-
-1)
-
-die Aussen- und Strassenreklame;
-die feuerpolizeilichen Anforderungen an Bauvorhaben;
-
-SR 700
-
-721.0
 c*
 d*
 
-82
-
+die Aussen- und Strassenreklame;
+die feuerpolizeilichen Anforderungen an Bauvorhaben;
 die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) und die
 Kommission zur Wahrung der Interessen der Behinderten im Bauwesen
 (BBK);
@@ -4131,15 +4148,25 @@ die Leistungen des Kantons gemäss Artikel 139.
 Art. 145
 Inkrafttreten; Aufhebung von Vorschriften
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 1) dieses Gesetzes.
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
 2
 
+1)
+2)
+
 Mit dem Inkrafttreten ist das Baugesetz vom 7. Juni 1970 aufgehoben.
+
+SR 700
+1.1.1986
+
+83
+
+721.0
 
 Art. 146
 Anpassung kommunaler und regionaler Vorschriften und Pläne *
 1
-Die Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen sind, soweit nötig, bei nächster Gelegenheit den Bestimmungen des Raumplanungsgesetzes2) und dieses Gesetzes anzupassen. *
+Die Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen sind, soweit nötig, bei nächster Gelegenheit den Bestimmungen des Raumplanungsgesetzes3) und dieses Gesetzes anzupassen. *
 2
 
 Ihre redaktionelle Anpassung kann in einem vereinfachten Verfahren beschlossen werden. Dafür gilt:
@@ -4164,17 +4191,8 @@ die Artikel 60 ff. Einsprache und Beschwerde können sich aber nur gegen
 Umfang und Art der vorgesehenen Anpassung richten.
 
 Art. 147 *
-1)
-2)
-
-1.1.1986
-SR 700
 
 …
-
-83
-
-721.0
 
 4.3 Übergangsbestimmungen
 Art. 148
@@ -4189,6 +4207,14 @@ haben, werden nach bisherigem Recht zu Ende geführt.
 
 Beim Inkrafttreten des Gesetzes laufende gesetzliche Fristen richten sich
 nach neuem Recht, wenn dessen Frist später abläuft, andernfalls nach bisherigem Recht.
+3)
+
+SR 700
+
+721.0
+
+84
+
 Art. 149
 
 Vorschriften und Pläne
@@ -4214,11 +4240,6 @@ Art. 150 * 2 Zonen für Sonderbauvorschriften und ähnliche
 Wo die Überbauung den Erlass eines Überbauungsplanes nach dem Baugesetz vom 7. Juni 1970 voraussetzt, legt die Gemeinde innert drei Jahren nach
 Inkrafttreten dieser Bestimmung eine Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für Ferienhauszonen nach
 Artikel 25 des Baugesetzes vom 7. Juni 1970. *
-
-721.0
-
-84
-
 2
 
 Nach unbenütztem Ablauf dieser Frist können die Grundeigentümer verlangen,
@@ -4232,6 +4253,11 @@ Art. 150a 3 Stimmbürgerzonen
 1
 Sofern die Voraussetzungen von Artikel 73 Absatz 2 erfüllt sind, legt die
 Gemeinde innert drei Jahren nach Inkrafttreten dieser Bestimmung bei bisherigen Zonen mit ersatzweisem Bauen nach Grundordnung entweder eine Überbauungsordnung oder die Umwandlung in eine neurechtliche Zone mit Planungspflicht auf. *
+
+85
+
+721.0
+
 2
 
 Nach unbenütztem Ablauf dieser Frist fällt die Planungspflicht dahin und es
@@ -4263,11 +4289,6 @@ Die kantonale Fachstelle bezeichnet in Zusammenarbeit mit der Gemeinde
 bis zum 31. Dezember 2004 wenigstens für die Bauzone die Baudenkmäler
 durch Errichtung eines Bauinventars nach Artikel 10d. Mit Zustimmung der
 Fachstelle kann das Bauinventar durch die Gemeinde erstellt werden.
-
-85
-
-721.0
-
 2
 
 Solange die Baudenkmäler weder durch ein Bauinventar (Art. 10d) noch
@@ -4282,6 +4303,11 @@ sowie bestehender Pläne und Vorschriften der Gemeinden hinsichtlich der Bestimm
 Art. 153 * Erschliessungspflicht; Erschliessungsprogramm
 1
 Bestehende Bauzonen sind innert 15 Jahren seit Inkrafttreten dieser Bestimmung zu erschliessen.
+
+721.0
+
+86
+
 2
 
 Die Gemeinde erlässt innert drei Jahren das Erschliessungsprogramm (Art.
@@ -4305,10 +4331,6 @@ Private Organisationen, die nach bisherigem Recht zur Einsprache befugt waren, k
 Bestehende Vorschriften der Gemeinden im Sinne von Artikel 69 Absatz 3
 BauG sind mit dem Inkrafttreten dieser Änderung auf baubewilligungsfreie Bauvorhaben nicht mehr anwendbar.
 
-721.0
-
-86
-
 T3 Übergangsbestimmungen der Änderung vom 09.06.2016 *
 Art. T3-1 *
 1
@@ -4323,8 +4345,10 @@ dieser Änderung beginnt. In diesem Fall sind allfällige Verträge über Mehrwe
 gilt Artikel 148 StG weiterhin. Vertragliche Vereinbarungen über Geld- oder
 Sachleistungen bei der Zuweisung von Land in Materialabbau- und Deponiezonen behalten ihre Gültigkeit.
 
+87
 Bern, 12. September 1984
 
+721.0
 Im Namen des Grossen Rates
 Der Präsident: Mast
 Der Staatsschreiber: i. V. Wissmann
@@ -4333,9 +4357,9 @@ Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 29 Absatz 3, 47 Absatz 2, 115 Absatz 2 und 120 Absatz 2 werden
 genehmigt
 
-87
-
 721.0
+
+88
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -4558,7 +4582,7 @@ BAG-Fundstelle
 1993 d 425 | f 445
 1993 d 696 | f 714
 
-721.0
+89
 Beschluss
 10.11.1993
 10.11.1993
@@ -4606,7 +4630,7 @@ Beschluss
 22.03.1994
 22.03.1994
 
-88
+721.0
 Inkrafttreten
 01.01.1994
 01.01.1994
@@ -4739,10 +4763,10 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4795,7 +4819,7 @@ BAG-Fundstelle
 94-76
 94-76
 
-89
+721.0
 Beschluss
 22.03.1994
 22.03.1994
@@ -4843,7 +4867,7 @@ Beschluss
 22.03.1994
 22.03.1994
 
-721.0
+90
 Inkrafttreten
 01.01.1995
 01.01.1995
@@ -4978,8 +5002,8 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -5032,7 +5056,7 @@ BAG-Fundstelle
 94-76
 94-76
 
-721.0
+91
 Beschluss
 22.03.1994
 22.03.1994
@@ -5080,7 +5104,7 @@ Beschluss
 29.10.1997
 29.10.1997
 
-90
+721.0
 Inkrafttreten
 01.01.1995
 01.01.1995
@@ -5269,7 +5293,7 @@ BAG-Fundstelle
 97-100
 97-100
 
-91
+721.0
 Beschluss
 29.10.1997
 29.10.1997
@@ -5317,7 +5341,7 @@ Beschluss
 25.03.2002
 25.11.2004
 
-721.0
+92
 Inkrafttreten
 01.01.1998
 01.01.1998
@@ -5443,8 +5467,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5506,7 +5530,7 @@ BAG-Fundstelle
 02-67
 05-49
 
-721.0
+93
 Beschluss
 25.11.2004
 25.11.2004
@@ -5554,7 +5578,7 @@ Beschluss
 25.11.2004
 25.11.2004
 
-92
+721.0
 Inkrafttreten
 01.08.2005
 01.08.2005
@@ -5743,7 +5767,7 @@ BAG-Fundstelle
 05-49
 05-49
 
-93
+721.0
 Beschluss
 25.11.2004
 25.11.2004
@@ -5791,7 +5815,7 @@ Beschluss
 17.06.2007
 17.06.2007
 
-721.0
+94
 Inkrafttreten
 01.08.2005
 01.08.2005
@@ -5980,7 +6004,7 @@ BAG-Fundstelle
 07-103
 07-103
 
-721.0
+95
 Beschluss
 17.06.2007
 17.06.2007
@@ -6028,7 +6052,7 @@ Beschluss
 28.01.2009
 28.01.2009
 
-94
+721.0
 Inkrafttreten
 01.01.2008
 01.01.2008
@@ -6217,7 +6241,7 @@ BAG-Fundstelle
 09-64
 09-64
 
-95
+721.0
 Beschluss
 28.01.2009
 28.01.2009
@@ -6265,7 +6289,7 @@ Beschluss
 28.01.2009
 28.01.2009
 
-721.0
+96
 Inkrafttreten
 01.09.2009
 01.09.2009
@@ -6363,8 +6387,8 @@ Art. 61 Abs. 2
 Änderung
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -6454,7 +6478,7 @@ BAG-Fundstelle
 09-64
 09-64
 
-721.0
+97
 Beschluss
 28.01.2009
 28.01.2009
@@ -6502,7 +6526,7 @@ Beschluss
 16.03.2016
 16.03.2016
 
-96
+721.0
 Inkrafttreten
 01.09.2009
 01.09.2009
@@ -6691,7 +6715,7 @@ BAG-Fundstelle
 17-007
 17-007
 
-97
+721.0
 Beschluss
 16.03.2016
 16.03.2016
@@ -6739,7 +6763,7 @@ Beschluss
 09.06.2016
 09.06.2016
 
-721.0
+98
 Inkrafttreten
 01.04.2017
 01.04.2017
@@ -6928,7 +6952,7 @@ BAG-Fundstelle
 17-008
 17-008
 
-721.0
+99
 Beschluss
 09.06.2016
 09.06.2016
@@ -6976,7 +7000,7 @@ Beschluss
 09.06.2016
 09.06.2016
 
-98
+721.0
 Inkrafttreten
 01.04.2017
 01.04.2017
@@ -7165,7 +7189,7 @@ BAG-Fundstelle
 17-008
 17-008
 
-99
+721.0
 Beschluss
 09.06.2016
 09.06.2016
@@ -7213,7 +7237,7 @@ Beschluss
 09.06.2016
 09.06.2016
 
-721.0
+100
 Inkrafttreten
 01.04.2017
 01.04.2017
@@ -7402,7 +7426,7 @@ BAG-Fundstelle
 17-008
 17-008
 
-721.0
+101
 Beschluss
 09.06.2016
 09.06.2016
@@ -7427,8 +7451,25 @@ Beschluss
 09.06.2016
 09.06.2016
 09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
 
-100
+721.0
 Inkrafttreten
 01.04.2017
 01.04.2017
@@ -7453,6 +7494,23 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Element
 Art. 102 Abs. 1, f
@@ -7478,6 +7536,23 @@ Art. 144 Abs. 2, l
 Art. 144 Abs. 2, m
 Titel T3
 Art. T3-1
+Art. 142 Abs. 4
+Art. 142 Abs. 5
+Art. 142a Abs. 4
+Art. 142a Abs. 5
+Art. 142b Abs. 3
+Art. 142b Abs. 4
+Art. 142b Abs. 5
+Art. 142c Abs. 1
+Art. 142c Abs. 1a
+Art. 142c Abs. 2
+Art. 142c Abs. 3
+Art. 142d Abs. 2
+Art. 142d Abs. 3
+Art. 142d Abs. 3a
+Art. 142d Abs. 4
+Art. 142e Abs. 1
+Art. 142e Abs. 2
 
 Änderung
 geändert
@@ -7502,6 +7577,23 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -7528,10 +7620,27 @@ BAG-Fundstelle
 17-008
 17-008
 17-008
-
-101
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
 
 721.0
+
+102
 
 Änderungstabelle - nach Artikel
 Element
@@ -7754,7 +7863,7 @@ BAG-Fundstelle
 00-123
 17-008
 
-721.0
+103
 Element
 Art. 10b
 Art. 10b
@@ -7802,7 +7911,7 @@ Art. 20 Abs. 2
 Art. 20 Abs. 3
 Art. 20 Abs. 4, a
 
-102
+721.0
 Beschluss
 08.09.1999
 09.06.2016
@@ -7991,7 +8100,7 @@ BAG-Fundstelle
 17-008
 17-008
 
-103
+721.0
 Element
 Art. 20 Abs. 4, b
 Art. 20 Abs. 4, d
@@ -8039,7 +8148,7 @@ Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 3
 
-721.0
+104
 Beschluss
 09.06.2016
 09.06.2016
@@ -8228,7 +8337,7 @@ BAG-Fundstelle
 1993 d 425 | f 445
 97-100
 
-721.0
+105
 Element
 Art. 33 Abs. 3
 Art. 33a
@@ -8276,7 +8385,7 @@ Art. 38 Abs. 4, b
 Art. 38 Abs. 4, b
 Art. 38a
 
-104
+721.0
 Beschluss
 10.04.2008
 22.03.1994
@@ -8465,7 +8574,7 @@ BAG-Fundstelle
 09-64
 09-64
 
-105
+721.0
 Element
 Art. 39
 Art. 39
@@ -8513,7 +8622,7 @@ Art. 49 Abs. 2
 Art. 50 Abs. 1
 Art. 50 Abs. 2
 
-721.0
+106
 Beschluss
 22.03.1994
 22.03.1994
@@ -8618,8 +8727,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -8646,8 +8755,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -8702,7 +8811,7 @@ BAG-Fundstelle
 17-008
 09-64
 
-721.0
+107
 Element
 Art. 50 Abs. 2
 Art. 50 Abs. 3
@@ -8750,7 +8859,7 @@ Art. 61
 Art. 61
 Art. 61
 
-106
+721.0
 Beschluss
 09.06.2016
 14.12.2004
@@ -8939,7 +9048,7 @@ BAG-Fundstelle
 1993 d 425 | f 445
 94-76
 
-107
+721.0
 Element
 Art. 61 Abs. 1
 Art. 61 Abs. 1
@@ -8987,7 +9096,7 @@ Art. 64a
 Art. 65 Abs. 1
 Art. 65 Abs. 2, b
 
-721.0
+108
 Beschluss
 18.06.1997
 29.10.1997
@@ -9176,7 +9285,7 @@ BAG-Fundstelle
 97-130
 97-130
 
-721.0
+109
 Element
 Art. 65 Abs. 2, c
 Art. 65 Abs. 2, c
@@ -9224,7 +9333,7 @@ Art. 82
 Art. 83
 Art. 83
 
-108
+721.0
 Beschluss
 23.06.1993
 29.10.1997
@@ -9413,7 +9522,7 @@ BAG-Fundstelle
 94-76
 01-65
 
-109
+721.0
 Element
 Art. 83
 Art. 83
@@ -9461,7 +9570,7 @@ Art. 94 Abs. 1
 Art. 94 Abs. 1a
 Art. 94 Abs. 2
 
-721.0
+110
 Beschluss
 04.04.2001
 09.06.2016
@@ -9650,7 +9759,7 @@ BAG-Fundstelle
 17-008
 17-008
 
-721.0
+111
 Element
 Art. 94 Abs. 4
 Art. 94 Abs. 5
@@ -9698,7 +9807,7 @@ Art. 102 Abs. 1
 Art. 102 Abs. 1, a
 Art. 102 Abs. 1, e
 
-110
+721.0
 Beschluss
 09.06.2016
 09.06.2016
@@ -9887,7 +9996,7 @@ BAG-Fundstelle
 1989 d 106 | f 106
 17-008
 
-111
+721.0
 Element
 Art. 102 Abs. 1, f
 Art. 102 Abs. 1, f
@@ -9935,7 +10044,7 @@ Art. 114 Abs. 1
 Art. 115
 Art. 115 Abs. 2
 
-721.0
+112
 Beschluss
 25.11.2004
 09.06.2016
@@ -10124,7 +10233,7 @@ BAG-Fundstelle
 94-76
 11-116
 
-721.0
+113
 Element
 Art. 117 Abs. 1
 Art. 117 Abs. 1
@@ -10172,7 +10281,7 @@ Art. 126d
 Art. 130 Abs. 2, b
 Art. 130 Abs. 2, c
 
-112
+721.0
 Beschluss
 10.11.1993
 25.11.2004
@@ -10361,7 +10470,7 @@ BAG-Fundstelle
 05-49
 09-64
 
-113
+721.0
 Element
 Art. 133 Abs. 2, b
 Art. 135
@@ -10391,25 +10500,25 @@ Art. 142 Abs. 1
 Art. 142 Abs. 2
 Art. 142 Abs. 3
 Art. 142 Abs. 4
+Art. 142 Abs. 4
+Art. 142 Abs. 5
 Art. 142a
+Art. 142a Abs. 4
+Art. 142a Abs. 5
 Art. 142b
+Art. 142b Abs. 3
+Art. 142b Abs. 4
+Art. 142b Abs. 5
 Art. 142c
+Art. 142c Abs. 1
+Art. 142c Abs. 1a
+Art. 142c Abs. 2
+Art. 142c Abs. 3
 Art. 142d
-Art. 142e
-Art. 142f
-Art. 143 Abs. 1, e
-Art. 144 Abs. 2, k
-Art. 144 Abs. 2, l
-Art. 144 Abs. 2, l
-Art. 144 Abs. 2, m
-Art. 144 Abs. 3, c
-Art. 144 Abs. 3, d
-Art. 144 Abs. 3, d
-Art. 146
-Art. 146
-Art. 146 Abs. 1
+Art. 142d Abs. 2
+Art. 142d Abs. 3
 
-721.0
+114
 Beschluss
 18.06.1997
 22.03.1994
@@ -10439,23 +10548,23 @@ Beschluss
 09.06.2016
 09.06.2016
 09.06.2016
+12.09.2019
+12.09.2019
 09.06.2016
+12.09.2019
+12.09.2019
 09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
 09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
 09.06.2016
-09.06.2016
-09.06.2016
-18.06.1997
-04.04.2001
-28.01.2009
-09.06.2016
-09.06.2016
-28.01.2009
-18.06.1997
-25.11.2004
-25.11.2004
-17.06.2007
-25.11.2004
+12.09.2019
+12.09.2019
 
 Inkrafttreten
 01.01.1998
@@ -10486,23 +10595,23 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.03.2020
+01.03.2020
 01.04.2017
+01.03.2020
+01.03.2020
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 01.04.2017
-01.04.2017
-01.04.2017
-01.01.1998
-01.11.2001
-01.09.2009
-01.04.2017
-01.04.2017
-01.09.2009
-01.01.1998
-01.08.2005
-01.08.2005
-01.01.2008
-01.08.2005
+01.03.2020
+01.03.2020
 
 Änderung
 geändert
@@ -10533,22 +10642,22 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
-Titel geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -10580,26 +10689,43 @@ BAG-Fundstelle
 17-008
 17-008
 17-008
+20-011
+20-011
 17-008
+20-011
+20-011
 17-008
+20-011
+20-011
+20-011
 17-008
+20-011
+20-011
+20-011
+20-011
 17-008
-17-008
-17-008
-97-130
-01-65
-09-64
-17-008
-17-008
-09-64
-97-130
-05-49
-05-49
-07-103
-05-49
+20-011
+20-011
 
-721.0
+115
 Element
+Art. 142d Abs. 3a
+Art. 142d Abs. 4
+Art. 142e
+Art. 142e Abs. 1
+Art. 142e Abs. 2
+Art. 142f
+Art. 143 Abs. 1, e
+Art. 144 Abs. 2, k
+Art. 144 Abs. 2, l
+Art. 144 Abs. 2, l
+Art. 144 Abs. 2, m
+Art. 144 Abs. 3, c
+Art. 144 Abs. 3, d
+Art. 144 Abs. 3, d
+Art. 146
+Art. 146
+Art. 146 Abs. 1
 Art. 146 Abs. 1
 Art. 146 Abs. 2, b
 Art. 146 Abs. 2, b
@@ -10624,8 +10750,25 @@ Art. T2-1
 Titel T3
 Art. T3-1
 
-114
+721.0
 Beschluss
+12.09.2019
+12.09.2019
+09.06.2016
+12.09.2019
+12.09.2019
+09.06.2016
+18.06.1997
+04.04.2001
+28.01.2009
+09.06.2016
+09.06.2016
+28.01.2009
+18.06.1997
+25.11.2004
+25.11.2004
+17.06.2007
+25.11.2004
 17.06.2007
 25.11.2004
 17.06.2007
@@ -10651,6 +10794,23 @@ Beschluss
 09.06.2016
 
 Inkrafttreten
+01.03.2020
+01.03.2020
+01.04.2017
+01.03.2020
+01.03.2020
+01.04.2017
+01.01.1998
+01.11.2001
+01.09.2009
+01.04.2017
+01.04.2017
+01.09.2009
+01.01.1998
+01.08.2005
+01.08.2005
+01.01.2008
+01.08.2005
 01.01.2008
 01.08.2005
 01.01.2008
@@ -10676,6 +10836,23 @@ Inkrafttreten
 01.04.2017
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -10701,6 +10878,23 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+20-011
+20-011
+17-008
+20-011
+20-011
+17-008
+97-130
+01-65
+09-64
+17-008
+17-008
+09-64
+97-130
+05-49
+05-49
+07-103
+05-49
 07-103
 05-49
 07-103
