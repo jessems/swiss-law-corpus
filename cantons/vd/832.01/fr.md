@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183996/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/200306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 28.02.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 25.02.2021
 
 LOI
 832.01
@@ -20,7 +20,6 @@ du 25 juin 1996
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal)[A]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
@@ -53,22 +52,28 @@ et les ressortissants étrangers assujettis à l'assurance obligatoire des soins
 les fournisseurs de prestations.
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
+1
+
 Art. 2a
 
-Autorité compétente 13
+Autorité compétente 13, 15
 
 1 Le département en charge de la santé et de l'action sociale (ci-après : le département) est l'autorité
 
 compétente pour exécuter la loi.
-13
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-1
 
 2 Il exerce ses missions par l'intermédiaire du service en charge des assurances sociales auquel est
 
 rattaché administrativement l'Office vaudois de l'assurance-maladie (OVAM).
+
+2bis Le département, par sa Direction en charge des assurances sociales peut confier
+
+l'octroi des
+prestations au sens de la présente loi à la Caisse cantonale de compensation AVS (ci-après : la Caisse).
+2ter Le département, par sa Direction en charge des assurances sociales, service en charge des
+
+assurances sociales, peut aussi conclure des conventions avec d'autres instances reconnues pour leur
+confier l'exécution de certaines tâches prévues par la loi.
 3 Le règlement précise les modalités et fixe l'organisation.
 
 Chapitre II
@@ -105,6 +110,17 @@ les assurés sont tenus de collaborer avec l'OVAM, notamment en lui fournissant 
 renseignements utiles à l'exécution de ses tâches.
 [B] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+1
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+12 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+13
+15
+
+2
+
 Art. 4
 
 … 5, 10, 13
@@ -117,22 +133,6 @@ Art. 4a
 
 département en charge de la santé et de l'action sociale. Le règlement fixe l'organisation et énumère
 les tâches de l'OVAM .
-
-10
-1
-12
-5
-13
-11
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-Modifié par la loi du 03.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-2
 
 Art. 5
 
@@ -176,9 +176,22 @@ l'alinéa 1 des assurés qui bénéficient d'un subside.
 
 bénéficiaires du RI lorsqu'elles sont nécessaires à la vérification de l'évolution de la situation financière
 et familiale du bénéficiaire au sens de l'article 18, alinéa 1, lettre g LASV[B] .
+
+Modifié par la loi du 03.10.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+13 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+1
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+12 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+5
+
+10
+
+3
+
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 [B] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-
 [C] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
 
 Art. 6b
@@ -189,19 +202,7 @@ Echange de données 12
 
 aux primes de l'assurance obligatoire des soins et du non-paiement des primes et des participations
 aux coûts, conformément aux articles 64a, alinéa 8 et 65, alinéa 2 LAMal[D] .
-[D] Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-5
-1
-10
-12
-
-Modifié par la loi du 03.10.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-3
+[D] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 7
 
@@ -211,7 +212,6 @@ Dissolution d'un assureur
 
 pas dans un délai fixé par le règlement [E] , le département procédera à leur attribution aux autres
 assureurs.
-
 [E] Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
 
 fédérale sur l'assurance-maladie (BLV 832.01.1)
@@ -249,6 +249,15 @@ l'assurance obligatoire des soins.
 
 calculé conformément aux articles 11 et 12 est égal ou inférieur aux limites fixées par le Conseil d'Etat
 ou qui remplissent les conditions d'octroi d'un subside spécifique au sens de l‘article 17a.
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+12
+10
+
+4
+
 3 N'est notamment pas considérée comme étant de condition économique modeste, toute personne
 
 disposant de ressources financières insuffisantes en raison d'un choix délibéré de sa part.
@@ -268,14 +277,6 @@ Information périodique 10
 1 Le Conseil d'Etat, en collaboration avec l'Administration cantonale des impôts, veille à informer
 
 périodiquement les personnes susceptibles de bénéficier d'un subside.
-
-10
-11
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-4
 
 Art. 11
 
@@ -314,6 +315,19 @@ réelle. A la demande de l'OVAM, l'agence d'assurances sociales vérifie et vise
 
 économique réelle du requérant sont définies dans le règlement.
 
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+4
+Modifié par la loi du 30.08.2005 entrée en vigueur le 01.01.2006
+9
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+14 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+10
+1
+
+5
+
 1ter L'OVAM peut se baser sur les dépenses réelles annoncées par le requérant dans la déclaration sur
 
 sa situation économique réelle dès lors qu'elles sont supérieures aux revenus.
@@ -332,22 +346,6 @@ ainsi que celle de leurs parents (art. 277, al. 2 CC [G] ).
 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr), n'ont en principe pas droit au subside,
 sous réserve du cas de rigueur prévu à l'article 13.
 4…
-
-1
-4
-9
-10
-14
-11
-
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 30.08.2005 entrée en vigueur le 01.01.2006
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-5
 
 [G] Code civil suisse du 10.12.1907 (RS 210)
 
@@ -391,6 +389,14 @@ l'assureur ne peut rétrocéder le subside à l'ayant droit, l'Etat paie directe
 
 loi et de son règlement.
 
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+10
+1
+
+6
+
 Art. 14b
 
 Décision 11
@@ -412,18 +418,6 @@ région de domicile, qui en vérifie l'exactitude, l'atteste et l'envoie pour d�
 2 Le Conseil d'Etat peut prévoir la possibilité de déposer une demande de subside par voie électronique.
 
 Il édicte les dispositions nécessaires à cet effet.
-
-10
-1
-11
-12
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-6
 
 3 Par voie de directive, l'OVAM détermine les situations où la demande de subside peut être
 
@@ -459,6 +453,16 @@ des subsides octroyés au titre des articles 11 à 13, représente un taux d'eff
 
 obligatoire des soins et celle à prendre en considération pour le revenu déterminant.
 
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+12 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+1
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+11
+10
+
+7
+
 Art. 17b
 
 Calcul du taux d'effort 11
@@ -482,15 +486,6 @@ Calcul du subside spécifique 11
 des soins prises en compte pour le calcul du taux d'effort en vertu des alinéas précédents et le
 dixième du revenu déterminant de l'unité économique de référence avant la déduction pour enfant à
 charge au sens de l'article 11, alinéa 2.
-
-1
-11
-
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-7
-
 2 Au sein de l'unité économique de référence, le subside spécifique est mensualisé, puis attribué
 
 prioritairement à la catégorie des enfants, puis à celle des jeunes adultes et, enfin, à celle des adultes.
@@ -533,6 +528,14 @@ e.
 les bénéficiaires d'une rente-pont au sens de la loi sur les prestations complémentaires cantonales
 pour familles et les prestations cantonales de la rente-pont (LPCFam).
 
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+11
+1
+
+8
+
 2 Les primes des bénéficiaires des prestations complémentaires à l'AVS et à l'AI sont subsidiées
 
 jusqu'à concurrence de la prime moyenne cantonale fixée par ordonnance du Département fédéral de
@@ -558,17 +561,6 @@ correspondant à une prime cantonale de référence, indépendante de la prime e
 chaque catégorie d'assurés est au moins équivalente à la moyenne des primes approuvées par l'Office
 fédéral de la santé publique pour les assurés vaudois en tenant compte d'une franchise de 1'000 francs
 pour les adultes et les jeunes adultes et sans franchise pour les enfants.
-
-1
-10
-11
-
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-8
-
 3 Le Conseil d'Etat peut adapter les franchises applicables dans le calcul de la prime de référence au
 
 sens de l'alinéa 2, dès lors que le revenu déterminant de l'unité économique de référence est supérieur
@@ -601,6 +593,17 @@ Art. 21
 
 1 ...
 2 ...
+
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+7
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+11
+1
+
+9
+
 2bis ...
 3…
 4 ...
@@ -615,18 +618,6 @@ Obligation de renseigner 10
 modification de leur situation familiale et/ou de revenu et de fortune susceptible d'influencer leur droit
 au subside.
 2 L'OVAM informe les bénéficiaires de cette obligation et des conséquences de son inobservation.
-
-1
-11
-7
-10
-
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-
-9
 
 Chapitre III
 Art. 22
@@ -667,6 +658,15 @@ alinéas 1 et 1bis, est garantie, l'assureur renonce à engager des poursuites, 
 poursuites entreprises à l'encontre des bénéficiaires du RI ou des prestations complémentaires
 AVS/AI. Il confirme à l'OVAM avoir agi sans retard. L'OVAM peut transmettre à l'assureur les données
 nécessaires à l'exécution de cette tâche.
+
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+10
+1
+
+10
+
 5 Afin d'éviter tout retard dans le traitement des dossiers, l'assureur veille à transmettre les
 
 informations nécessaires à l'OVAM dans les meilleurs délais, dans le respect des dispositions de droit
@@ -688,18 +688,6 @@ par voie de directive de l'OVAM.
 
 ou des prestations complémentaires AVS/AI.
 
-1
-10
-11
-13
-
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-10
-
 1ter Les autorités d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise[B] prennent en
 
 charge les créances en cas de non-paiement des primes et des participations aux coûts arriérées dues
@@ -714,7 +702,6 @@ l'article 66 LAMal.
 3 ...
 
 [B] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-
 [E] Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
 
 fédérale sur l'assurance-maladie (BLV 832.01.1)
@@ -731,6 +718,15 @@ du montant recouvré de la dette de l'assuré dès le paiement de tout ou partie
 3 L'OVAM est habilité à conclure avec les assureurs des conventions réglant les rétrocessions, rachats
 
 et radiations des actes de défaut de biens et des titres équivalents.
+
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+13 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+1
+
+10
+
+11
 
 Art. 23c
 
@@ -749,14 +745,6 @@ Financement
 Couverture financière
 
 1 Les charges financières qui incombent à l'Etat en vertu de la présente loi sont inscrites à son budget.
-
-10
-11
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-11
 
 Art. 25
 
@@ -790,6 +778,22 @@ Recours 1, 6, 10, 11
 2 Les réclamations et les recours n'ont pas d'effet suspensif.
 3 La loi du 28 octobre 2008 sur la procédure administrative est applicable.
 
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.01.2002
+3
+Modifié par la loi du 24.11.2003 entrée en vigueur le 01.01.2005
+8
+Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+1
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+6
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+11
+2
+
+12
+
 Art. 29
 
 Tribunal cantonal 6
@@ -809,24 +813,6 @@ Tribunal arbitral des assurances 6
 prestations en application de l'article 89 LAMal [A] .
 
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-2
-3
-8
-1
-6
-10
-11
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 24.11.2003 entrée en vigueur le 01.01.2005
-Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-
-12
 
 Art. 31
 
@@ -874,6 +860,17 @@ entraînent une suspension du droit aux prestations, le canton peut prendre en c
 participations aux coûts pour lesquelles un acte de défaut de biens ou un titre équivalent a été délivré,
 ainsi que les intérêts moratoires et frais de poursuite. Les modalités relatives à la prise en charge
 desdites créances sont réglées conventionnellement entre l'OVAM et les assureurs.
+
+6
+10
+1
+
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+
+13
+
 2 Dans un délai de trois mois à compter de l'entrée en vigueur de la présente modification, les assureurs
 
 communiquent à l'OVAM, par assuré débiteur concerné par des arriérés de créances relatives à
@@ -890,15 +887,6 @@ Dispositions transitoires de la loi du 14.12.2016[I]
 
 fixés par le Conseil d'Etat en application de l'article 17, alinéa 2 de la loi, applicables au 1er janvier 2017,
 restent en vigueur jusqu'au 31 décembre 2018. L'alinéa 2 est réservé.
-
-10
-1
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-
-13
-
 2 Le Conseil d'Etat peut modifier les paramètres d'octroi au sens de l'alinéa précédent par voie d'arrêté
 
 prenant effet au 1er janvier 2018 en vue d'une augmentation du subside applicable aux personnes
