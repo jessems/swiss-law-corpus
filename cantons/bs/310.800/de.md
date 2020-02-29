@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.800"
 title: "Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.800/versions/3351/show_as_json"
+version: "2020-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.800/versions/4821/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2914"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung
 
-Vom 6. Dezember 2011 (Stand 1. Januar 2012)
+Vom 6. Dezember 2011 (Stand 1. März 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -23,17 +23,19 @@ beschliesst:
 
 ###### § 1 Inkonvenienzentschädigung
 
-<sup>1</sup> An selbstständig tätige Geburtshelferinnen und Geburtshelfer, an ambulante Einrichtungen der Geburtshilfe sowie an Geburtshäuser, wird für die Erbringung von ambulanten Leistungen eine Inkonvenienzentschädigung ausgerichtet:
+<sup>1</sup> An in eigener fachlicher Verantwortung tätige Geburtshelferinnen und Geburtshelfer, an ambulante Einrichtungen der Geburtshilfe oder an Geburtshäuser wird für die Erbringung von ambulanten Leistungen eine Inkonvenienzentschädigung ausgerichtet: \*
 
 - a) für eine Hausgeburt mit Wochenbettbetreuung:
 - b) für eine Hausgeburt ohne Wochenbettbetreuung:
 - c) für eine Wochenbettbetreuung:
 
+<sup>2</sup> Ausgenommen sind in einer Anstellung tätige Geburtshelferinnen und Geburtshelfer. \*
+
 ###### § 2 Wochenbettbetreuung
 
 <sup>1</sup> Um Anspruch auf Inkonvenienzentschädigung zu begründen, hat die Wochenbettbetreuung spätestens 96 Stunden nach erfolgter Geburt zu beginnen.
 
-Schlussbestimmung
+*Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Hebammen und Wochenbettschwestern vom 19. Februar 2008 aufgehoben.
 
@@ -44,11 +46,15 @@ KB 10.12.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2012 | Erlass | Erstfassung | KB 10.12.2011 |
+| 18.02.2020 | 01.03.2020 | § 1 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 1 Abs. 2 | eingefügt | KB 22.02.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| § 1 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 1 Abs. 2 | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
 
 [^1]: SG 300.100.
