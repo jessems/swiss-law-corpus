@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/108134/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les constructions * (LC)
-du 09.06.1985 (état au 01.04.2017)
+du 09.06.1985 (état au 01.03.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -224,7 +224,7 @@ Art. 7
 Equipement technique
 1 Principes *
 1
-Le permis de construire est accordé uniquement dans la mesure où il est éta bli que, lorsque la construction ou l'installation sera achevée, au besoin déjà
+Le permis de construire est accordé uniquement dans la mesure où il est établi que, lorsque la construction ou l'installation sera achevée, au besoin déjà
 lors du commencement des travaux, le terrain à bâtir sera équipé de manière
 suffisante.
 2
@@ -354,7 +354,7 @@ Protection des sites et du paysage, protection du patrimoine
 1 Protection générale des sites et du paysage *
 1
 Les constructions, installations, panneaux publicitaires, inscriptions et peintures ne doivent pas altérer un paysage, un site ou l'aspect d'une rue. Afin
-d'empêcher une forme architecturale choquante (choix de couleurs ou de matériaux fâcheux, forme de construction ou de toit non conforme aux usages lo caux, etc.), des conditions et charges peuvent être imposées ou la modification
+d'empêcher une forme architecturale choquante (choix de couleurs ou de matériaux fâcheux, forme de construction ou de toit non conforme aux usages locaux, etc.), des conditions et charges peuvent être imposées ou la modification
 des plans peut être exigée dans le cadre de la procédure d'octroi du permis.
 2
 
@@ -450,7 +450,7 @@ supportable pour le propriétaire. *
 
 Les monuments historiques dignes de conservation ne doivent subir aucune
 transformation de leur extérieur ou de l’agencement de leurs pièces lorsque ce
-dernier est important. Si leur conservation s’avère disproportionnée, il est pos sible de les démolir. En cas de reconstruction, le monument historique doit être
+dernier est important. Si leur conservation s’avère disproportionnée, il est possible de les démolir. En cas de reconstruction, le monument historique doit être
 remplacé par un objet d’égale valeur architectonique. *
 4
 
@@ -689,7 +689,7 @@ Art. 17
 2 Parkings suffisants
 1
 Le Conseil-exécutif définit les dimensions d'un parking considéré comme
-étant suffisant. Il veille à ce que les places de stationnement n'aient pas des dimensions excessives par rapport à leur destination.
+étant suffisant. Il veille à ce que les places de stationnement n'aient pas des di mensions excessives par rapport à leur destination.
 2
 
 Les critères suivants sont déterminants pour ce qui est des dimensions des
@@ -1072,7 +1072,7 @@ Le permis de construire ordinaire est octroyé dans le cadre d’une procédure
 comprenant la publication de la demande de permis.
 Art. 32b * 3 Petit permis de construire
 1
-Le petit permis de construire est octroyé dans le cadre d’une procédure sim plifiée ne comprenant pas de publication de la demande de permis.
+Le petit permis de construire est octroyé dans le cadre d’une procédure simplifiée ne comprenant pas de publication de la demande de permis.
 2
 
 Le décret concernant la procédure d’octroi du permis de construire désigne
@@ -1110,7 +1110,7 @@ qui suivent son octroi entré en force, la demande de permis de construire porta
 Art. 33 *
 Compétence
 1
-L'octroi du permis de construire est du ressort du préfet ou de l'autorité com pétente désignée dans les communes d'au moins 10'000 habitants (dites
+L'octroi du permis de construire est du ressort du préfet ou de l'autorité compétente désignée dans les communes d'au moins 10'000 habitants (dites
 grandes communes) selon le dernier recensement.
 2
 
@@ -1362,7 +1362,7 @@ Art. 39 *
 5 Autres éléments du contenu et notification *
 1
 L'exposé des motifs et l'indication des voies de recours sont régis par la loi
-sur la procédure et la juridiction administratives 2).
+sur la procédure et la juridiction administratives2).
 2
 
 La décision, accompagnée des autres autorisations, est notifiée
@@ -1595,7 +1595,7 @@ Art. 47
 Exécution par substitution
 1
 Lorsque des mesures ordonnées par une décision exécutoire n'ont pas été
-mises en application dans les délais impartis ou l'ont été en violation des prescriptions, l'autorité de la police des constructions les fait exécuter par des tiers
+mises en application dans les délais impartis ou l'ont été en violation des pres criptions, l'autorité de la police des constructions les fait exécuter par des tiers
 aux frais de l'obligé.
 2
 
@@ -2198,7 +2198,8 @@ commune, ni auprès de la préfecture compétente, ni auprès de l’Office des 
 30 jours après la parution d’un appel au public lancé dans la feuille officielle
 d’avis et dans la feuille officielle cantonale, peuvent être abrogés par décision
 du conseil communal. Cette décision doit être publiée dans la feuille officielle
-d’avis et communiquée pour information à la préfecture compétente et à l’Of fice des affaires communales et de l’organisation du territoire. *
+d’avis et communiquée pour information à la préfecture compétente et à l’Office
+des affaires communales et de l’organisation du territoire. *
 Art. 67
 Dispense de l'aménagement local obligatoire
 1
@@ -2697,7 +2698,7 @@ Direction de la justice, des affaires communales et des affaires ecclésiastique
 4
 
 Les décisions dérogatoires peuvent être attaquées en même temps que la
-décision en matière de construction par le biais d'un recours adressé à la Direction des travaux publics, des transports et de l'énergie; l'article 40 est applicable.
+décision en matière de construction par le biais d'un recours adressé à la Di rection des travaux publics, des transports et de l'énergie; l'article 40 est applicable.
 Art. 84a * Charge d’enlèvement
 1
 Un permis de construire ou une dérogation pour des constructions et installations implantées hors de la zone à bâtir ou dans une zone spéciale située hors
@@ -2899,7 +2900,7 @@ de quartier, si un projet global est conforme à l'objectif d'aménagement
 dans l'ensemble de la zone à planification obligatoire.
 2
 Si une zone a été bâtie sans que soit édicté un plan de quartier, de nouveaux
-projets ne sont autorisés que s'ils sont conformes aux éléments de la régle mentation fondamentale et qu'ils s'intègrent dans l'ensemble des bâtiments
+projets ne sont autorisés que s'ils sont conformes aux éléments de la réglementation fondamentale et qu'ils s'intègrent dans l'ensemble des bâtiments
 existants; la planification obligatoire est réactivée dans tous les autres cas. *
 3
 
@@ -2971,7 +2972,7 @@ Pour autant que la limite fixée selon l'article 60a, 2 e alinéa aux frais de l
 quartier.
 2
 
-Si le plan de quartier a valeur de permis de construire, un émolument est perçu à ce titre. *
+Si le plan de quartier a valeur de permis de construire, un émolument est per çu à ce titre. *
 Art. 96
 Réalisation *
 1
@@ -3214,7 +3215,7 @@ en préparant les rapports sur l'aménagement du territoire à l'intention du
 Grand Conseil et
 c
 en ordonnant des mesures provisionnelles lorsque des intérêts majeurs
-de l'aménagement du territoire paraissent menacés; l'article 65, 2e alinéa,
+de l'aménagement du territoire paraissent menacés; l'article 65, 2 e alinéa,
 lettre c, est réservé.
 4
 L'introduction des procédures de recours au Tribunal fédéral dans les cas prévus à l'article 34 de la loi fédérale sur l'aménagement du territoire relève de la
@@ -3358,7 +3359,7 @@ Art. 106
 Définition; but
 1
 L'équipement technique doit permettre une utilisation des biens-fonds qui soit
-conforme à l'affectation de la zone; il est destiné à assurer l'accès, l'approvi sionnement en eau et en énergie ainsi que l'évacuation des eaux usées. Les
+conforme à l'affectation de la zone; il est destiné à assurer l'accès, l'approvisionnement en eau et en énergie ainsi que l'évacuation des eaux usées. Les
 installations d'équipement doivent être conçues en fonction de ce but.
 2
 
@@ -3422,7 +3423,7 @@ remplacement au cours des diverses étapes. *
 4
 
 La commune adapte le programme d'équipement à l'évolution de la situation,
-mais elle ne peut en éliminer un élément prévu qu'avec l'accord des propriétaires ayant droit à l'équipement technique selon l'article 108a. *
+mais elle ne peut en éliminer un élément prévu qu'avec l'accord des proprié taires ayant droit à l'équipement technique selon l'article 108a. *
 5
 
 Si un organe responsable de l'équipement technique est en retard pour la
@@ -3594,7 +3595,7 @@ le préfet, dont les décisions peuvent être portées par voie de recours devan
 Tribunal administratif. *
 2
 
-Les frais d'équipement extraordinaires (art. 112, 3 e al.) sont mis à la charge
+Les frais d'équipement extraordinaires (art. 112, 3e al.) sont mis à la charge
 des propriétaires débiteurs en vertu de la décision rendue à cet égard par le
 conseil communal. Le 1er alinéa est applicable en matière d'opposition et de recours.
 3
@@ -4268,11 +4269,13 @@ Tous les ayants cause répondent solidairement des taxes qui n’ont pas encore 
 leur notifie par voie de décision. *
 4
 
-Les communes fixent la compensation des avantages dus à l’aménagement
-dans un règlement. Dans la mesure où elles n’ont pas établi de dispositions
-propres, la perception de la taxe sur la plus-value en cas de classement en
-zone à bâtir est régie par la présente loi, le montant de la taxe correspondant à
-20 pour cent de la plus-value. *
+Les communes fixent par voie de règlement la compensation des avantages
+dus à l’aménagement conformément aux prescriptions du droit fédéral
+(art. 5 LAT) et aux dispositions de la présente loi. *
+5
+
+En cas de classement en zone à bâtir, les communes qui n’ont édicté aucun
+règlement perçoivent selon les dispositions de la présente loi une taxe correspondant à 20 pour cent de la plus-value résultant de mesures d’aménagement. *
 Art. 142a * Objet
 1
 Dans la mesure où une plus-value est réalisée, une taxe est perçue en cas de
@@ -4298,8 +4301,13 @@ l’édiction d’un plan de quartier cantonal (art. 102), un délai approprié 
 à la commune concernée pour qu'elle puisse conclure un tel contrat.
 4
 
-Si la plus-value se monte à moins de 20'000 francs, la taxe n’est pas perçue.
+Si la plus-value résultant de mesures d’aménagement en cas de classement
+en zone à bâtir se monte à moins de 20'000 francs, la taxe n’est pas perçue
+(valeur-seuil). *
+5
 
+Sauf disposition contraire du règlement communal, l'alinéa 4 s'applique aux
+plus-values résultant de mesures d’aménagement en cas de changement d’affectation et d’augmentation du degré d’affectation. *
 Art. 142b * Calcul du montant de la taxe
 1
 La plus-value correspond à la différence entre la valeur vénale d’un terrain
@@ -4310,29 +4318,22 @@ l’aide de méthodes éprouvées.
 Le montant employé pour l’acquisition d’un bâtiment agricole de remplacement destiné à être exploité à titre personnel dans un délai de deux ans est déduit du montant de la plus-value calculé en cas de classement en zone à bâtir.
 3
 
-En cas de classement en zone à bâtir, le montant de la taxe prélevée correspond au moins à 20 pour cent et au plus à 50 pour cent de la plus-value.
+En cas de classement en zone à bâtir, le montant de la taxe prélevée correspond au moins à 20 pour cent et au plus à 50 pour cent de la plus-value résultant de mesures d’aménagement. *
 4
 
 En cas de changement d’affectation ou d’augmentation du degré d’affectation,
-le montant de la taxe sur la plus-value correspond au moins à 20 pour cent et
-au plus à 40 pour cent de la plus-value.
+les communes fixent le montant de la taxe sur la plus-value par voie de règlement. *
+5
+
+En cas de classement de terrain dans une zone d’extraction ou de décharge,
+les communes prévoient la compensation équitable des avantages dus à
+l’aménagement par voie contractuelle. *
 Art. 142c * Exigibilité
 1
-La taxe sur la plus-value est exigible lorsque la plus-value résultant de mesures d’aménagement est réalisée suite à une construction (art. 2, al. 2 DPC)
-ou à une aliénation. Les procédés énumérés à l’article 130 de la loi du 21 mai
-2000 sur les impôts (LI1)) sont considérés par analogie comme des cas d’aliénation.
-2
-
-En cas de construction ou d’aliénation d’une partie d’un bien-fonds, la taxe
-est due au prorata.
-3
-
-Lorsqu’ils en ont connaissance, les bureaux du registre foncier établissent
-une annonce pour chaque cas où la taxe sur la plus-value devient exigible et
-mettent ces informations à la disposition des communes sous une forme appropriée.
-Art. 142d * Procédure
-1
-La taxe sur la plus-value fait l’objet d’une décision rendue par la commune.
+La taxe sur la plus-value est exigible en cas de classement en zone à bâtir
+lorsque la plus-value résultant de mesures d’aménagement est réalisée suite à
+une construction (art. 2, al. 2 DPC) ou à une aliénation. Les procédés énumérés à l’article 130 de la loi du 21 mai 2000 sur les impôts (LI) 1) sont considérés
+par analogie comme des cas d’aliénation. *
 1)
 
 RSB 661.11
@@ -4341,30 +4342,58 @@ RSB 661.11
 
 86
 
+1a
+
+L’alinéa 1 s’applique également aux cas de changement d’affectation et
+d’augmentation du degré d’affectation, pour autant que les communes n’en disposent pas autrement dans leur règlement. *
 2
 
-La commune présente le projet de décision fixant le montant de la taxe au
-plus tard lors du dépôt public des mesures d’aménagement dont résulte une
-plus-value.
+En cas de construction ou d’aliénation d’une partie d’un bien-fonds, la taxe
+sur la plus-value est due au prorata. *
+3
+
+Lorsqu’ils en ont connaissance, les bureaux du registre foncier établissent
+une annonce pour chaque cas où la taxe sur la plus-value devient exigible et
+mettent ces informations à la disposition des communes sous une forme appropriée. *
+Art. 142d * Procédure
+1
+La taxe sur la plus-value fait l’objet d’une décision rendue par la commune.
+2
+
+La commune informe les propriétaires fonciers concernés au sujet de la taxe
+sur la plus-value escomptée lors du dépôt public des mesures d’aménagement
+dont résulte une plus-value. *
 3
 
 Dès l’entrée en force des plans, elle rend la décision fixant le montant de la
-taxe, lequel doit correspondre environ à celui indiqué dans le projet, sous réserve du renchérissement.
+taxe sur la plus-value. *
+3a
+
+La taxe sur la plus-value est soumise jusqu’à son exigibilité au renchérissement, qui est fixé sur la base de l’indice suisse des prix à la consommation. *
 4
 
 Les contrats relatifs à des prestations en espèces ou en nature en cas de
 classement de terrain dans une zone d’extraction ou de décharge (art. 142a,
-al. 3) sont réservés.
+al. 3) doivent être conclus avant la décision relative aux mesures d’aménagement dont résulte une plus-value. *
 Art. 142e * Hypothèque légale
 1
 Afin que les créances et les intérêts moratoires découlant de la taxe sur la
 plus-value soient garantis, il existe, en faveur de la commune, une hypothèque
-légale au sens de l’article 109a, lettre e LiCCS.
+légale au sens de l’article 109a, lettre d1 LiCCS. *
+2
+
+La créance et le droit de gage naissent avec l’entrée en force des mesures
+d’aménagement dont résulte une plus-value. *
 Art. 142f * Répartition et affectation du produit de la taxe
 1
 Le produit de la taxe sur la plus-value est attribué à raison de 90 pour cent à
 la commune responsable de l’aménagement et à raison de 10 pour cent au
 canton.
+
+87
+
+721.0
+
 2
 
 L’affectation du produit de la taxe doit être conforme aux prescriptions du droit
@@ -4380,28 +4409,16 @@ Décrets
 1
 Le Grand Conseil établit par voie de décret:
 a
-b
-c
-1)
-2)
-3)
 
 le règlement-norme sur les constructions (décret sur le règlementnorme1));
+b
 la procédure d'octroi du permis de construire, la procédure de recours ainsi que la police des constructions (décret sur le permis de construire 2));
+c
 les contributions des propriétaires fonciers (décret sur les contributions
 des propriétaires fonciers3));
-RSB 723.13
-RSB 725.1
-RSB 732.123.44
-
-87
-
-721.0
-
 d
-
 le remaniement parcellaire des terrains à bâtir, la rectification des limites
-et la libération de servitudes (décret sur le remaniement parcellaire de terrains à bâtir1));
+et la libération de servitudes (décret sur le remaniement parcellaire de terrains à bâtir4));
 e* …
 2
 Les décrets peuvent déléguer au Conseil-exécutif la tâche d'édicter des dispositions d'exécution.
@@ -4412,46 +4429,25 @@ Sous réserve de décrets arrêtés par le Grand Conseil, le Conseil-exécutif
 édicte les prescriptions nécessaires à l'application de la présente loi.
 2
 
-L'ordonnance sur les constructions2) porte en particulier sur:
-
 a
 b
 c
-d
-
-e
-f
-g
-h
-i
-
-k*
-l*
 
 1)
 2)
+3)
+4)
+5)
 
+L'ordonnance sur les constructions5) porte en particulier sur:
 les exigences en matière d'équipement technique;
 l'agencement des sites et du paysage, y compris les prescriptions concernant les antennes extérieures et collectives ainsi que l'entreposage, le
 transport et la démolition de véhicules, machines et engins hors d'usage;
 l'aménagement des abords des bâtiments, y compris les aires de loisir et
 les places de jeu ainsi que les places de stationnement pour véhicules;
-les exigences relatives aux projets de construction en matière de sécurité,
-d'hygiène et d'énergie, de même que les mesures de protection nécessaires lors de travaux, les installations sanitaires sur les chantiers et les
-logements réservés aux ouvriers;
-l'adaptation des bâtiments et installations aux besoins des handicapés;
-les bâtiments et installations de nature particulière;
-la définition de portée générale de notions de la législation sur les
-constructions et l'aménagement du territoire;
-la conception matérielle et technique des plans au sens de la présente loi
-et du plan directeur prévu dans la loi sur l'aménagement du territoire;
-la définition précise de la procédure et de la compétence en matière de
-plans et prescriptions, notamment pour ce qui est de leur modification mineure et de l'adaptation du plan directeur au sens de la loi sur l'aménage ment du territoire;
-la conformité à l'affectation de la zone de projets prévus en zone agricole
-et les dérogations possibles au sens des articles 24 à 24d LAT;
-la fixation de règles de procédure garantissant la qualité des concours au
-sens de l’article 93, alinéa 1, lettre b;
-
+RSB 723.13
+RSB 725.1
+RSB 732.123.44
 RSB 728.1
 RSB 721.1
 
@@ -4459,6 +4455,28 @@ RSB 721.1
 
 88
 
+d
+
+les exigences relatives aux projets de construction en matière de sécurité,
+d'hygiène et d'énergie, de même que les mesures de protection nécessaires lors de travaux, les installations sanitaires sur les chantiers et les
+logements réservés aux ouvriers;
+e
+l'adaptation des bâtiments et installations aux besoins des handicapés;
+f
+les bâtiments et installations de nature particulière;
+g
+la définition de portée générale de notions de la législation sur les
+constructions et l'aménagement du territoire;
+h
+la conception matérielle et technique des plans au sens de la présente loi
+et du plan directeur prévu dans la loi sur l'aménagement du territoire;
+i
+la définition précise de la procédure et de la compétence en matière de
+plans et prescriptions, notamment pour ce qui est de leur modification mineure et de l'adaptation du plan directeur au sens de la loi sur l'aménage ment du territoire;
+k * la conformité à l'affectation de la zone de projets prévus en zone agricole
+et les dérogations possibles au sens des articles 24 à 24d LAT;
+l * la fixation de règles de procédure garantissant la qualité des concours au
+sens de l’article 93, alinéa 1, lettre b;
 m * le règlement des détails de la procédure d’octroi du permis de construire
 menée par la voie électronique.
 3
@@ -4478,11 +4496,20 @@ prestations cantonales au sens de l'article 139.
 Art. 145
 Entrée en vigueur; abrogation de dispositions légales
 1
-Le Conseil-exécutif fixe la date de l'entrée en vigueur 1) de la présente loi.
+Le Conseil-exécutif fixe la date de l'entrée en vigueur1) de la présente loi.
 2
 
 L'entrée en vigueur entraîne l'abrogation de la loi du 7 juin 1970 sur les
 constructions.
+
+1)
+
+1.1.1986
+
+89
+
+721.0
+
 Art. 146
 
 Adaptation de plans et de prescriptions communaux et régionaux *
@@ -4496,7 +4523,8 @@ Leur adaptation rédactionnelle peut suivre une procédure simplifiée. Les
 règles suivantes s'appliquent dans ce cas:
 a
 
-1)
+b*
+c*
 
 L'adaptation rédactionnelle peut comprendre
 aa le remplacement de la terminologie de l'ancien droit par celle du droit
@@ -4506,21 +4534,10 @@ par des références au droit nouveau;
 cc la suppression pure et simple des dispositions contraires au droit
 nouveau;
 dd les modifications matérielles expressément prescrites par le droit fédéral ou cantonal, selon leur nature et leur contenu.
-
-1.1.1986
-
-89
-
-721.0
-
-b*
-
 La modification matérielle des plans et prescriptions qui relèvent de la
 libre décision de la commune, de la région d'aménagement ou la conférence régionales ne constitue pas une adaptation rédactionnelle.
 L'organe compétent est le conseil communal, le comité directeur de la région d'aménagement ou le directoire de la conférence régionale. La procédure d'opposition, l'approbation et les recours contre l'arrêté d'approbation sont régis par les articles 60 ss. Les oppositions et les recours ne
 peuvent toutefois avoir pour objet que l'étendue ou la nature de l'adaptation prévue.
-
-c*
 
 Art. 147 *
 
@@ -4536,6 +4553,11 @@ Les permis de construire accordés en vertu de l'ancien droit par décision exé
 Les procédures en cours au moment de l'entrée en vigueur de la présente loi,
 qui portent sur l'octroi d'un permis de construire ou sur des mesures de police
 des constructions, sont terminées selon l'ancien droit.
+
+721.0
+
+90
+
 3
 
 Les délais en cours à l'entrée en vigueur de la présente loi sont régis par le
@@ -4552,20 +4574,14 @@ vertu de l'ancien droit, restent en vigueur pour autant qu'ils ne soient pas en
 contradiction avec les prescriptions impératives du droit de rang supérieur. Les
 restrictions ci-après s'appliquent toutefois dans ce domaine: *
 a
-b
 
 le droit nouveau n'entraîne pas l'extension de la portée juridique des plans
 et prescriptions en vigueur;
+b
 lorsque le droit nouveau confère aux plans et prescriptions une portée juridique plus limitée, cette limitation s'applique également aux plans et
 prescriptions de même nature qui sont déjà en vigueur.
-
-721.0
-
-90
-
 2
-
-La modification ou l'abrogation de plans et prescriptions en vigueur est soumise aux dispositions du droit nouveau relatives à la procédure et aux compé tences. Les procédures en cours sont terminées sous le régime de l'ancien
+La modification ou l'abrogation de plans et prescriptions en vigueur est soumise aux dispositions du droit nouveau relatives à la procédure et aux compétences. Les procédures en cours sont terminées sous le régime de l'ancien
 droit.
 Art. 150 * 2 Zones régies par des prescriptions spéciales
 1
@@ -4585,6 +4601,10 @@ b
 que le service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques édicte par substitution un règlement dans un délai de deux ans ou
 que la commune devienne propriétaire du terrain, les tribunaux compétents pour l'expropriation fixant les indemnités en vertu des dispositions
 du droit concerné.
+
+91
+
+721.0
 
 Art. 150a 3 Zones soumises au verdict du corps électoral
 1
@@ -4606,11 +4626,6 @@ Zone de fermes
 Le propriétaire d'une exploitation agricole sise à l'intérieur d'une zone à bâtir
 et conforme aux critères énoncés à l'article 85, 1 er alinéa, peut demander à
 l'autorité communale compétente la création d'une zone de fermes.
-
-91
-
-721.0
-
 2
 
 La demande doit être formulée dans les cinq ans à compter de l'entrée en vigueur de la présente loi. La décision est de la compétence du conseil communal, sous réserve d'approbation de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
@@ -4631,6 +4646,11 @@ architectural (art. 10d), ni par des plans ou des prescriptions (art. 64a), ils 
 déterminés dans le cadre de la procédure d'octroi du permis de construire;
 pour les monuments sis en zone à bâtir, cette disposition ne vaut que pendant
 le délai de transition conformément au 1er alinéa.
+
+721.0
+
+92
+
 3
 
 Le Conseil-exécutif règle la procédure de reconnaissance des listes et inventaires existants à titre de recensements architecturaux selon l'article 10d ainsi
@@ -4653,10 +4673,6 @@ droit en vigueur au moment du dépôt de la demande.
 Les promesses de subvention accordées sur la base de l'ancien droit restent
 valables.
 
-721.0
-
-92
-
 T2 Dispositions transitoires de la modification du 28.01.2009 *
 Art. T2-1 *
 1
@@ -4674,6 +4690,11 @@ Art. T3-1 *
 1
 Le service compétent de la Direction de l’instruction publique adapte l’inventaire au sens de l’article 10d, alinéa 2a LC au plus tard cinq ans après l’entrée
 en vigueur de la présente modification.
+
+93
+
+721.0
+
 2
 
 Les articles 142 à 142f LC, qui concernent la compensation des avantages en
@@ -4690,9 +4711,9 @@ Au nom du Grand Conseil,
 le président: Mast
 le chancelier: e. r. Wissmann
 
-93
-
 721.0
+
+94
 
 Tableau des modifications par date de décision
 Décision
@@ -4913,7 +4934,7 @@ modifié
 1993 d 425 | f 445
 1993 d 425 | f 445
 
-721.0
+95
 Décision
 10.11.1993
 10.11.1993
@@ -4960,7 +4981,7 @@ Décision
 22.03.1994
 22.03.1994
 
-94
+721.0
 Entrée en vigueur
 01.01.1994
 01.01.1994
@@ -5096,10 +5117,10 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
 titre modifié
 modifié
+titre modifié
 modifié
 modifié
 
@@ -5148,7 +5169,7 @@ modifié
 94-76
 94-76
 
-95
+721.0
 Décision
 22.03.1994
 22.03.1994
@@ -5195,7 +5216,7 @@ Décision
 22.03.1994
 22.03.1994
 
-721.0
+96
 Entrée en vigueur
 01.01.1995
 01.01.1995
@@ -5334,8 +5355,8 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 
 94-76
@@ -5383,10 +5404,10 @@ introduit
 94-76
 94-76
 
-721.0
+97
 Décision
 
-96
+721.0
 
 22.03.1994
 22.03.1994
@@ -5619,7 +5640,7 @@ introduit
 97-130
 97-130
 
-97
+721.0
 Décision
 18.06.1997
 29.10.1997
@@ -5666,7 +5687,7 @@ Décision
 04.04.2001
 04.04.2001
 
-721.0
+98
 Entrée en vigueur
 01.01.1998
 01.01.1998
@@ -5799,8 +5820,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -5854,7 +5875,7 @@ titre modifié
 01-65
 01-65
 
-721.0
+99
 Décision
 04.04.2001
 04.04.2001
@@ -5901,7 +5922,7 @@ Décision
 25.11.2004
 25.11.2004
 
-98
+721.0
 Entrée en vigueur
 01.11.2001
 01.11.2001
@@ -6089,7 +6110,7 @@ modifié
 05-49
 05-49
 
-99
+721.0
 Décision
 25.11.2004
 25.11.2004
@@ -6136,7 +6157,7 @@ Décision
 17.06.2007
 17.06.2007
 
-721.0
+100
 Entrée en vigueur
 01.08.2005
 01.08.2005
@@ -6324,7 +6345,7 @@ introduit
 07-103
 07-103
 
-721.0
+101
 Décision
 17.06.2007
 17.06.2007
@@ -6371,7 +6392,7 @@ Décision
 04.06.2008
 04.06.2008
 
-100
+721.0
 Entrée en vigueur
 01.01.2008
 01.01.2008
@@ -6559,7 +6580,7 @@ modifié
 08-131
 08-131
 
-101
+721.0
 Décision
 29.10.2008
 29.10.2008
@@ -6606,7 +6627,7 @@ Décision
 28.01.2009
 28.01.2009
 
-721.0
+102
 Entrée en vigueur
 01.01.2009
 01.01.2009
@@ -6715,8 +6736,8 @@ introduit
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -6794,7 +6815,7 @@ modifié
 09-64
 09-64
 
-721.0
+103
 Décision
 28.01.2009
 28.01.2009
@@ -6841,7 +6862,7 @@ Décision
 16.06.2011
 16.06.2011
 
-102
+721.0
 Entrée en vigueur
 01.09.2009
 01.09.2009
@@ -7029,7 +7050,7 @@ modifié
 11-116
 11-116
 
-103
+721.0
 Décision
 16.06.2011
 17.03.2014
@@ -7076,7 +7097,7 @@ Décision
 09.06.2016
 09.06.2016
 
-721.0
+104
 Entrée en vigueur
 01.01.2012
 01.01.2015
@@ -7264,7 +7285,7 @@ introduit
 17-008
 17-008
 
-721.0
+105
 Décision
 09.06.2016
 09.06.2016
@@ -7311,7 +7332,7 @@ Décision
 09.06.2016
 09.06.2016
 
-104
+721.0
 Entrée en vigueur
 01.04.2017
 01.04.2017
@@ -7499,7 +7520,7 @@ introduit
 17-008
 17-008
 
-105
+721.0
 Décision
 09.06.2016
 09.06.2016
@@ -7546,7 +7567,7 @@ Décision
 09.06.2016
 09.06.2016
 
-721.0
+106
 Entrée en vigueur
 01.04.2017
 01.04.2017
@@ -7734,7 +7755,7 @@ modifié
 17-008
 17-008
 
-721.0
+107
 Décision
 09.06.2016
 09.06.2016
@@ -7773,8 +7794,15 @@ Décision
 09.06.2016
 09.06.2016
 09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
 
-106
+721.0
 Entrée en vigueur
 01.04.2017
 01.04.2017
@@ -7813,6 +7841,13 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -7857,6 +7892,13 @@ Art. 144 al. 2, l
 Art. 144 al. 2, m
 Titre T3
 Art. T3-1
+Art. 142 al. 4
+Art. 142 al. 5
+Art. 142a al. 4
+Art. 142a al. 5
+Art. 142b al. 3
+Art. 142b al. 4
+Art. 142b al. 5
 
 modifié
 introduit
@@ -7895,6 +7937,13 @@ modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
 
 17-008
 17-008
@@ -7933,8 +7982,80 @@ introduit
 17-008
 17-008
 17-008
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
 
-107
+721.0
+Décision
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+
+108
+Entrée en vigueur
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 142c al. 1
+Art. 142c al. 1a
+Art. 142c al. 2
+Art. 142c al. 3
+Art. 142d al. 2
+Art. 142d al. 3
+Art. 142d al. 3a
+Art. 142d al. 4
+Art. 142e al. 1
+Art. 142e al. 2
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+20-011
+
+109
 
 721.0
 
@@ -8159,7 +8280,7 @@ introduit
 
 721.0
 
-108
+110
 
 Elément
 
@@ -8395,7 +8516,7 @@ abrogé
 17-008
 17-008
 
-109
+111
 
 721.0
 
@@ -8635,7 +8756,7 @@ introduit
 
 721.0
 
-110
+112
 
 Elément
 
@@ -8871,7 +8992,7 @@ modifié
 94-76
 1992 d 332 | f 346
 
-111
+113
 
 721.0
 
@@ -9033,8 +9154,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -9061,8 +9182,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 
 94-76
 94-76
@@ -9111,7 +9232,7 @@ modifié
 
 721.0
 
-112
+114
 
 Elément
 
@@ -9347,7 +9468,7 @@ modifié
 97-130
 94-76
 
-113
+115
 
 721.0
 
@@ -9587,7 +9708,7 @@ modifié
 
 721.0
 
-114
+116
 
 Elément
 
@@ -9823,7 +9944,7 @@ abrogé
 17-008
 17-008
 
-115
+117
 
 721.0
 
@@ -10063,7 +10184,7 @@ modifié
 
 721.0
 
-116
+118
 
 Elément
 
@@ -10299,7 +10420,7 @@ introduit
 10-75
 07-103
 
-117
+119
 
 721.0
 
@@ -10539,7 +10660,7 @@ modifié
 
 721.0
 
-118
+120
 
 Elément
 
@@ -10775,7 +10896,7 @@ modifié
 08-109
 08-109
 
-119
+121
 
 721.0
 
@@ -10824,9 +10945,9 @@ Art. 142 al. 1
 Art. 142 al. 2
 Art. 142 al. 3
 Art. 142 al. 4
+Art. 142 al. 4
+Art. 142 al. 5
 Art. 142a
-Art. 142b
-Art. 142c
 
 24.03.1993
 10.04.2008
@@ -10869,8 +10990,8 @@ Art. 142c
 09.06.2016
 09.06.2016
 09.06.2016
-09.06.2016
-09.06.2016
+12.09.2019
+12.09.2019
 09.06.2016
 
 Entrée en vigueur
@@ -10915,8 +11036,8 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
-01.04.2017
-01.04.2017
+01.03.2020
+01.03.2020
 01.04.2017
 
 Modification
@@ -10964,7 +11085,7 @@ modifié
 introduit
 introduit
 introduit
-introduit
+modifié
 introduit
 introduit
 
@@ -11009,20 +11130,37 @@ introduit
 17-008
 17-008
 17-008
-17-008
-17-008
+20-011
+20-011
 17-008
 
 721.0
 
-120
+122
 
 Elément
 
 Décision
 
+Art. 142a al. 4
+Art. 142a al. 5
+Art. 142b
+Art. 142b al. 3
+Art. 142b al. 4
+Art. 142b al. 5
+Art. 142c
+Art. 142c al. 1
+Art. 142c al. 1a
+Art. 142c al. 2
+Art. 142c al. 3
 Art. 142d
+Art. 142d al. 2
+Art. 142d al. 3
+Art. 142d al. 3a
+Art. 142d al. 4
 Art. 142e
+Art. 142e al. 1
+Art. 142e al. 2
 Art. 142f
 Art. 143 al. 1, e
 Art. 144 al. 2, k
@@ -11048,19 +11186,26 @@ Art. 150
 Art. 150 al. 1
 Art. 150 al. 2, a
 Art. 150a al. 1
-Art. 151 al. 2
-Art. 152
-Art. 152
-Art. 153
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
 
+12.09.2019
+12.09.2019
 09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
 09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+09.06.2016
+12.09.2019
+12.09.2019
+12.09.2019
+12.09.2019
+09.06.2016
+12.09.2019
+12.09.2019
 09.06.2016
 18.06.1997
 04.04.2001
@@ -11086,20 +11231,27 @@ Art. T3-1
 18.06.1997
 29.10.1997
 22.03.1994
-10.11.1993
-22.03.1994
-08.09.1999
-22.03.1994
-18.06.1997
-18.06.1997
-28.01.2009
-28.01.2009
-09.06.2016
-09.06.2016
 
 Entrée en vigueur
+01.03.2020
+01.03.2020
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
 01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.04.2017
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.04.2017
+01.03.2020
+01.03.2020
 01.04.2017
 01.01.1998
 01.11.2001
@@ -11125,22 +11277,29 @@ Entrée en vigueur
 01.01.1998
 01.01.1998
 01.01.1995
-01.01.1994
-01.01.1995
-01.01.2001
-01.01.1995
-01.01.1998
-01.01.1998
-01.09.2009
-01.09.2009
-01.04.2017
-01.04.2017
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
 introduit
 introduit
 abrogé
@@ -11166,20 +11325,27 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 introduit
 
+20-011
+20-011
 17-008
+20-011
+20-011
+20-011
 17-008
+20-011
+20-011
+20-011
+20-011
+17-008
+20-011
+20-011
+20-011
+20-011
+17-008
+20-011
+20-011
 17-008
 97-130
 01-65
@@ -11205,6 +11371,64 @@ introduit
 97-130
 97-96
 94-76
+
+123
+
+721.0
+
+Elément
+
+Décision
+
+Art. 151 al. 2
+Art. 152
+Art. 152
+Art. 153
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Titre T3
+Art. T3-1
+
+10.11.1993
+22.03.1994
+08.09.1999
+22.03.1994
+18.06.1997
+18.06.1997
+28.01.2009
+28.01.2009
+09.06.2016
+09.06.2016
+
+Entrée en vigueur
+01.01.1994
+01.01.1995
+01.01.2001
+01.01.1995
+01.01.1998
+01.01.1998
+01.09.2009
+01.09.2009
+01.04.2017
+01.04.2017
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
 1993 d 696 | f 714
 94-76
 00-123
