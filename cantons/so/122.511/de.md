@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.511"
 title: "Archivverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.511/versions/3624/show_as_json"
+version: "2020-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.511/versions/4901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Archivverordnung
 
 (ArchivVO)
 
-Vom 23.10.2006 (Stand 01.01.2007)
+Vom 23.10.2006 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -144,6 +144,8 @@ beschliesst:
 
 <sup>1</sup> Das Staatsarchiv gewährleistet die Erhaltung des Archivguts und trifft die dafür notwendigen konservatorischen, restauratorischen oder technischen Massnahmen.
 
+<sup>2</sup> Die digitale Langzeitarchivierung kann gemeinsam mit anderen öffentlich-rechtlichen Körperschaften durchgeführt werden. Entsprechende Verwaltungsvereinbarungen bedürfen der Genehmigung durch den Regierungsrat.\*
+
 # 5. Schlussbestimmungen
 
 ###### § 15 Aufhebung von Erlassen
@@ -170,12 +172,14 @@ GS 101, 182
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.10.2006 | 01.01.2007 | Erlass | Erstfassung | GS 101, 182 |
+| 14.01.2020 | 01.03.2020 | § 14 Abs. 2 | eingefügt | GS 2020, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.10.2006 | 01.01.2007 | Erstfassung | GS 101, 182 |
+| § 14 Abs. 2 | 14.01.2020 | 01.03.2020 | eingefügt | GS 2020, 1 |
 
 [^1]: BGS 122.51.
 [^2]: GS 92, 558 (BGS 122.582).
