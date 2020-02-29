@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20191201-de-pdf-a.pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. Dezember 2019)
+vom 28. Juni 2000 (Stand am 1. März 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -30,9 +30,8 @@ Raumwirksame Tätigkeiten
 
 lung des Landes verändern oder dazu bestimmt sind, die jeweilige Nutzung des
 Bodens oder die jeweilige Besiedlung des Landes zu erhalten.
-2 Bund, Kantone und Gemeinden üben insbesondere dann raumwirksame Tätigkei-
+2 Bund, Kantone und Gemeinden üben insbesondere dann raumwirksame Tätigkeiten aus, wenn sie:
 
-ten aus, wenn sie:
 a.
 
 Richt- und Nutzungspläne, Konzepte und Sachpläne sowie dazu erforderliche Grundlagen erarbeiten oder genehmigen;
@@ -90,7 +89,6 @@ ob die Tätigkeit mit geltenden Plänen und Vorschriften von Bund, Kantonen, Reg
 mit Richt- und Nutzungsplänen, vereinbar ist.
 
 2 Die Behörden stellen fest, wie sich ihre raumwirksamen Tätigkeiten auswirken,
-
 und unterrichten einander darüber rechtzeitig.
 3 Sie stimmen die raumwirksamen Tätigkeiten aufeinander ab, wenn diese einander
 
@@ -130,7 +128,7 @@ Abs. 2 und 3 RPG); sie befassen sich insbesondere mit der Trennung des Siedlungs
 
 lichen Gegebenheiten und die absehbaren Nutzungskonflikte; sie enthalten eine
 Beurteilung der möglichen Entwicklungen aus gesamtheitlicher Sicht.
-3 …3
+3 ...3
 
 Art. 5
 
@@ -216,10 +214,10 @@ zeitgerecht, spätestens aber fünf Jahre nach Festlegung der planungsrechtliche
 zuständige Gemeinde bis dahin keinen Beschluss zur Umsetzung gefasst hat.
 
 4 Kantone mit zu grossen Bauzonen zeigen zusätzlich, mit welchen Massnahmen
-
 und innerhalb welcher Frist sie die Anforderungen nach Artikel 15 RPG erfüllen
 werden. Sind die Bauzonen deutlich zu gross, so macht der Kanton die notwendigen
 Vorgaben, um die Bauzonen insgesamt zu verkleinern.
+
 4
 5
 
@@ -245,10 +243,9 @@ räumlichen Zusammenhang. Der Massstab ist in der Regel 1:50 000.
 
 zum weiteren Vorgehen in Bezug auf Raum, Zeit und Organisation sowie Angaben
 zu den planerischen und finanziellen Mitteln.
-4 Zum
-
-Verständnis des Richtplans geben Karte und Text auch Aufschluss über
+4 Zum Verständnis des Richtplans geben Karte und Text auch Aufschluss über
 räumliche und sachliche Zusammenhänge (Ausgangslage), insbesondere über:
+
 a.
 
 bestehende Bauten und Anlagen;
@@ -334,8 +331,8 @@ tion (UVEK) beantragt dem Bundesrat nach Anhörung des Kantons und der Nachbarka
 oder die Anordnung einer Einigungsverhandlung (Art. 12 RPG).10
 2 Sind Anpassungen unbestritten, so genehmigt sie das UVEK11.
 3 Wird der Inhalt des Richtplans im Rahmen seiner Anweisungen fortgeschrieben, so
-
 genügt eine unverzügliche Mitteilung an das ARE.
+
 Art. 12
 
 Begehren um Anpassung
@@ -345,8 +342,8 @@ Begehren um Anpassung
 Nachbarkantonen beim Kanton und von den Bundesstellen über das Departement
 verlangt werden.
 2 Entspricht der Kanton dem Begehren, so wird das Verfahren für die Genehmigung
-
 durchgeführt; lehnt er ab, so beantragt das UVEK dem Bundesrat, eine Einigungsverhandlung anzuordnen (Art. 12 RPG).
+
 Art. 13
 
 Begehren um Bereinigung
@@ -412,7 +409,6 @@ darzustellen.
 und Karten enthalten verbindliche Festlegungen, die nach Festsetzungen,
 Zwischenergebnissen und Vororientierungen (Art. 5 Abs. 2) gegliedert werden können, sowie allenfalls weitere Informationen. Sie geben zudem Aufschluss über die
 zum Verständnis der Festlegungen erforderlichen räumlichen und sachlichen Zusammenhänge (Ausgangslage).
-
 3 Ein konkretes Vorhaben darf erst festgesetzt werden, wenn:
 
 a.
@@ -473,9 +469,7 @@ berücksichtigt dabei die Richtplanung der Kantone.
 zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden UVEK fest,
 ob die Voraussetzungen erfüllt sind, um die Planung als Konzept oder Sachplan im
 Sinne von Artikel 13 RPG verabschieden zu können.
-3 Die zuständige Bundesstelle und das ARE stellen die für die Konzept- und Sach-
-
-planarbeiten erforderlichen finanziellen und personellen Mittel nach einem im
+3 Die zuständige Bundesstelle und das ARE stellen die für die Konzept- und Sachplanarbeiten erforderlichen finanziellen und personellen Mittel nach einem im
 Einzelfall festzulegenden Verteilschlüssel gemeinsam bereit.
 4 Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist eine
 
@@ -507,7 +501,6 @@ Anhörung der Kantone und Gemeinden; Information
 und Mitwirkung der Bevölkerung
 
 1 Die zuständige Bundesstelle stellt den Entwurf eines Konzepts oder Sachplans den
-
 betroffenen Kantonen zu. Hinsichtlich der räumlich konkreten Sachplaninhalte teilt
 sie ihnen zusätzlich mit, wie die Information und die Mitwirkungsmöglichkeit der
 Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.12
@@ -530,6 +523,7 @@ regionalen und kommunalen Stellen an und sorgt dafür, dass die Bevölkerung in
 geeigneter Weise mitwirken kann.
 
 3 Die zuständige Bundesstelle trägt die Kosten für die Anzeigen in den amtlichen
+
 Publikationsorganen.
 4 Der Entwurf des Konzepts oder Sachplans ist während mindestens 20 Tagen öf-
 
@@ -634,9 +628,7 @@ Koordination
 von Bewilligungen und Konzessionen für raumwirksame Massnahmen prüfen die
 Bundesstellen, ob die Planungspflicht mit Blick auf den Entscheid hinreichend
 erfüllt ist.
-2 Muss
-
-ein Richtplan angepasst werden, so koordiniert das ARE die Verfahren
+2 Muss ein Richtplan angepasst werden, so koordiniert das ARE die Verfahren
 zwischen Bund und Kanton.
 
 4. Kapitel: Fruchtfolgeflächen
@@ -671,8 +663,8 @@ Richtwerte des Bundes
 schaft, Bildung und Forschung Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung wird im
 Bundesblatt veröffentlicht.14
 2 Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen
-
 und Planungen, die den Richtwerten zu Grunde liegen.
+
 Art. 28
 
 Erhebungen der Kantone
@@ -681,9 +673,9 @@ Erhebungen der Kantone
 
 flächen nach Artikel 26 Absätze 1 und 2 zusammen mit den übrigen für die Landwirtschaft geeigneten Gebieten fest.
 2 Dabei geben sie für jede Gemeinde kartografisch und in Zahlen Lage, Umfang und
-
 Qualität der Fruchtfolgeflächen an; sie zeigen, welche Fruchtfolgeflächen in unerschlossenen Bauzonen oder in anderen nicht für die landwirtschaftliche Nutzung
 bestimmten Zonen liegen.
+
 Art. 29
 
 Sachplan des Bundes
@@ -788,13 +780,9 @@ Massnahmen der Kantone
 1 Die kantonale Behörde wacht darüber, dass das Gemeinwesen seine Erschlies-
 
 sungsaufgaben erfüllt und bei Bedarf die Erschliessung etappiert.
-2 Im
-
-Kanton dürfen insgesamt nicht mehr Bauzonen erschlossen sein, als unter
+2 Im Kanton dürfen insgesamt nicht mehr Bauzonen erschlossen sein, als unter
 Annahme eines Wachstums gemäss dem mittleren Szenario des BFS für die Bevölkerungsentwicklung für die jeweils nächsten 15 Jahre benötigt werden.
-
 3 Die kantonale Behörde prüft, ob in den Fällen, in denen die Bauzonen durch das
-
 Gemeinwesen nicht innerhalb der im Erschliessungsprogramm vorgesehenen Frist
 erschlossen werden, die Nutzungspläne angepasst werden müssen.
 
@@ -828,10 +816,10 @@ als kompakte Fläche zusammenhängen.
 zur Wahrung berechtigter Schutzanliegen verhältnismässig sind und die Nutzung der
 Sonnenenergie nicht stärker einschränken als Absatz 1.
 3 Bewilligungsfreie Vorhaben sind vor Baubeginn der Baubewilligungsbehörde oder
-
 einer anderen vom kantonalen Recht für zuständig erklärten Behörde zu melden.
 Das kantonale Recht legt die Frist sowie die Pläne und Unterlagen, die der Meldung
 beizulegen sind, fest.
+
 Art. 32b
 
 Solaranlagen auf Kulturdenkmälern
@@ -982,7 +970,7 @@ b.
 
 die wärmegekoppelte Produktion von Strom aus den gewonnenen Brennoder Treibstoffen;
 
-c.28 …
+c.28 ...
 d.
 
 27
@@ -1007,8 +995,8 @@ e.
 die Aufbereitung der zugeführten Biomasse und der nach der Energiegewinnung anfallenden Stoffe.
 
 1bis Zulässig sind ferner Bauten und Anlagen, die benötigt werden für die Produktion
-von Wärme aus verholzter Biomasse und die Verteilung dieser Wärme, wenn:
 
+von Wärme aus verholzter Biomasse und die Verteilung dieser Wärme, wenn:
 a.
 
 die notwendigen Installationen in bestehenden, landwirtschaftlich nicht mehr
@@ -1033,7 +1021,6 @@ Bauten und Anlagen für die Haltung und Nutzung von Pferden
 (Art. 16abis RPG)
 
 1 Als landwirtschaftliche Gewerbe gelten Gewerbe im Sinne von Artikel 5 oder 7
-
 des Bundesgesetzes vom 4. Oktober 199131 über das bäuerliche Bodenrecht
 (BGBB).
 2 Auf
@@ -1114,7 +1101,6 @@ h.
 müssen ohne grossen Aufwand wieder entfernt werden können.
 
 5 Im Zusammenhang mit der Haltung und Nutzung von Pferden ist die Errichtung
-
 neuer Wohnbauten nicht zulässig.
 6 Im Übrigen müssen die Voraussetzungen von Artikel 34 erfüllt sein.
 
@@ -1252,7 +1238,6 @@ der kantonale Richtplan die Kriterien enthält, nach denen die Schutzwürdigkeit
 
 Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben.37
 4 Bewilligungen nach Absatz 2 fallen dahin, wenn die Schutzwürdigkeit der Baute
-
 oder, soweit dies im Verantwortungsbereich der Grundeigentümerin oder des
 Grundeigentümers liegt, der sie umgebenden Landschaft nicht mehr gegeben ist.38
 5 Bei
@@ -1346,8 +1331,8 @@ Anwendungsbereich von Artikel 24c RPG
 
 oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts wurde (altrechtliche Bauten und Anlagen).
 2 Er ist nicht anwendbar auf allein stehende, unbewohnte landwirtschaftliche Bauten
-
 und Anlagen.
+
 Art. 42
 
 Änderung altrechtlicher Bauten und Anlagen43
@@ -1418,10 +1403,8 @@ Art. 42a48
 1 Im Rahmen von Artikel 24d Absätze 1 und 3 RPG sind Erweiterungen zulässig,
 
 welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
-2 …50
-3 Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen wer-
-
-den.51
+2 ...50
+3 Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen werden.51
 
 46
 47
@@ -1459,9 +1442,7 @@ gelegenen Wohnbaute.
 2 Sie ist an allfällige Möglichkeiten zur Erweiterung der Wohnbaute nach Artikel 42
 
 Absatz 3 anzurechnen.54
-3 Es dürfen nur so viele Tiere gehalten werden, wie die Bewohnerinnen und Bewoh-
-
-ner der nahe gelegenen Wohnbaute selber betreuen können.55
+3 Es dürfen nur so viele Tiere gehalten werden, wie die Bewohnerinnen und Bewohner der nahe gelegenen Wohnbaute selber betreuen können.55
 4 Wo das Bundesrecht über die Tierschutzgesetzgebung hinausgehende Anforderun-
 
 gen an eine tierfreundliche Haltung festlegt, müssen die Einrichtungen in den Gebäuden diese Anforderungen erfüllen. Davon ausgenommen ist die in Anhang 6
@@ -1540,10 +1521,8 @@ c.
 
 die neue Nutzung nach keinem anderen Bundeserlass unzulässig ist;
 
-d.–f.63 …
-2 Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweite-
-
-rungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
+d.–f.63 ...
+2 Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweiterungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
 3 Soll die zonenwidrig genutzte Fläche ausserhalb des bestehenden Gebäudevolu-
 
 mens um mehr als 100 m2 erweitert werden, so darf dies nur dann bewilligt werden,
@@ -1581,7 +1560,6 @@ keine überwiegenden Interessen entgegenstehen.
 7. Abschnitt:65 Anmerkung im Grundbuch
 Art. 44
 1 Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit
-
 Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
 Grundstück anmerken:
 
@@ -1612,9 +1590,7 @@ Raumplanungsverordnung
 
 700.1
 
-2 Sie kann weitere Eigentumsbeschränkungen, insbesondere Nutzungs- und Verfü-
-
-gungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
+2 Sie kann weitere Eigentumsbeschränkungen, insbesondere Nutzungs- und Verfügungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
 3 Das Grundbuchamt löscht eine Anmerkung von Amtes wegen, wenn das Grund-
 
 stück rechtskräftig in eine Bauzone einbezogen wurde. In den anderen Fällen darf
@@ -1648,9 +1624,7 @@ b.
 Änderungen von Nutzungsplänen, wenn Fruchtfolgeflächen um mehr als
 drei Hektaren vermindert werden.
 
-2 Das ARE kann in einzelnen Kantonen die Eröffnung von Entscheiden zu bestimm-
-
-ten Sachbereichen verlangen.
+2 Das ARE kann in einzelnen Kantonen die Eröffnung von Entscheiden zu bestimmten Sachbereichen verlangen.
 3 Die Kantone eröffnen dem Bundesamt für Landwirtschaft Entscheide betreffend
 
 Genehmigung von Nutzungsplänen nach Artikel 26 RPG und Beschwerdeentscheide
@@ -1718,7 +1692,7 @@ Art. 51
 
 Änderung bisherigen Rechts
 
-…74
+...74
 
 69
 70
@@ -1835,19 +1809,20 @@ Kanton Genf
 
 2.
 
-Kanton Luzern, solange die Änderung vom 9. September 2019 des Planungs- und Baugesetzes des Kantons Luzern vom 7. März 1989 (PBG;
-SRL 735) nicht in Kraft getreten ist
+...
 
 3.
 
-Kanton Schwyz
+Kanton Schwyz, solange die Änderung vom 23. Oktober 2019 des Planungsund Baugesetzes des Kantons Schwyz vom 14. Mai 1987 (PBG; SRSZ
+400.100) nicht in Kraft getreten ist
 
 4.
 
 Kanton Zürich
 
 Eingefügt durch Ziff. I der V vom 10. April 2019 (AS 2019 1309). Bereinigt gemäss
-Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3565).
+Ziff. I der V vom 13. Nov. 2019 (AS 2019 3565) und vom 29. Jan. 2020, in Kraft seit
+1. März 2020 (AS 2020 405).
 
 27
 

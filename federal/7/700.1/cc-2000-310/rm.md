@@ -4,8 +4,8 @@ sr: "700.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 lang: "rm"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20191201/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20191201-rm-pdf-a.pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Ordinaziun
 davart la planisaziun dal territori
 (OPT)
-dals 28 da zercladur 2000 (versiun dal 1. da december 2019)
+dals 28 da zercladur 2000 (versiun dal 1. da mars 2020)
 
 Il Cussegl federal svizzer,
 sa basond sin la Lescha federala dals 22 da zercladur 19791 davart la planisaziun dal
@@ -35,8 +35,9 @@ Activitads che han in effect sin il territori
 
 saziun dal pajais u ch’èn destinadas a mantegnair l’utilisaziun respectiva dal terren u
 la colonisaziun respectiva dal pajais.
-2 La Confederaziun, ils chantuns e las vischnancas exequeschan en spezial lura activitads che han in effect sin il territori, sch’els:
+2 La Confederaziun, ils chantuns e las vischnancas exequeschan en spezial lura acti-
 
+vitads che han in effect sin il territori, sch’els:
 a.
 
 elavuran u approveschan plans directivs e plans d’utilisaziun, concepts e
@@ -150,9 +151,11 @@ Ordinaziun davart la planisaziun dal territori
 
 700.1
 
-2 Las planisaziuns davart ils singuls champs mussan las relaziuns effectivas e giuridicas sco er ils conflicts d’utilisaziun previsibels; ellas cuntegnan in giudicament
+2 Las planisaziuns davart ils singuls champs mussan las relaziuns effectivas e giuri-
+
+dicas sco er ils conflicts d’utilisaziun previsibels; ellas cuntegnan in giudicament
 dals svilups pussaivels ord ina vista cumplessiva.
-3 …3
+3 ...3
 
 Art. 5
 
@@ -245,11 +248,11 @@ prender per mauns a temp, dentant il pli tard 5 onns suenter la determinaziun
 da las mesiras da planisaziun, l’execuziun d’uffizi, sche la vischnanca cumpetenta n’ha betg prendì fin lura in conclus da realisaziun.
 
 4 Ils chantuns cun zonas da construcziun memia grondas mussan ultra da quai, cun
+
 tge mesiras ed entaifer tge termin ch’els vulan ademplir las pretensiuns tenor
 l’artitgel 15 LPT. Sche las zonas da construcziun èn evidentamain memia grondas,
 decretescha il chantun las prescripziuns necessarias per reducir en general las zonas
 da construcziun.
-
 Art. 6
 
 Furma
@@ -267,8 +270,9 @@ champs en lur connex territorial. La scala è per regla 1:50 000.
 riur proceder areguard il spazi, il temp e l’organisaziun sco er indicaziuns davart ils
 meds planisatorics e finanzials.
 
-4 Per chapir il plan directiv dattan la charta ed il text scleriment davart connexs territorials e materials (situaziun actuala), en spezial davart:
+4 Per chapir il plan directiv dattan la charta ed il text scleriment davart connexs terri-
 
+torials e materials (situaziun actuala), en spezial davart:
 a.
 
 edifizis e stabiliments existents;
@@ -314,6 +318,7 @@ Collavuraziun
 chantuns orienteschan almain mintga 4 onns il ARE davart il stadi da la
 planisaziun directiva, davart sia realisaziun e davart midadas essenzialas da las
 basas.7
+
 2 Sch’ils chantuns vulessan adattar u reveder ils plans directivs (art. 9 al. 2 e 3 LPT),
 
 infurmeschan els il ARE8.
@@ -322,8 +327,8 @@ infurmeschan els il ARE8.
 plans directivs; el furnescha las infurmaziuns necessarias e stabilescha ils contacts
 tranter ils servetschs federals ed ils chantuns.
 4 En num da la Confederaziun po el far cunvegnas administrativas cun ils chantuns
-per reglar la collavuraziun.
 
+per reglar la collavuraziun.
 Art. 10
 
 Examinaziun
@@ -416,8 +421,8 @@ Cuntegn ed intent
 cumbensas, uschenavant che quellas han consequenzas considerablas sin il territori e
 sin l’ambient.
 2 En ils concepts ed en ils plans secturials mussa la Confederaziun, co ch’ella vul far
-diever da sia libertad d’appreziaziun planisatorica, en spezial:
 
+diever da sia libertad d’appreziaziun planisatorica, en spezial:
 a.
 
 tge finamiras specificas ch’ella persequitescha e co ch’ella vul coordinar
@@ -458,6 +463,7 @@ tgadas tenor determinaziuns, tenor resultats intermediars e tenor preorientaziun
 5 al. 2) e da l’autra vart eventualmain autras infurmaziuns. Il text e las chartas dattan
 plinavant scleriment davart ils connexs territorials e materials ch’èn necessaris per
 chapir las indicaziuns liantas (situaziun actuala).
+
 3 In project concret dastga vegnir fixà pir:
 
 a.
@@ -505,13 +511,13 @@ Elavuraziun ed adattaziun
 servetsch federal cumpetent elavura ils concepts ed ils plans secturials, lur
 adattaziuns e las basas necessarias en stretga collavuraziun cun il ARE. Quai fa el
 resguardond la planisaziun directiva dals chantuns.
+
 2 Il ARE intermediescha en cas da conflicts territorials tranter ils servetschs federals
 
 sco er tranter la Confederaziun ed ils chantuns. Per mauns dal DATEC che fa la
 proposta eruescha el, sche las premissas èn ademplidas per pudair deliberar la
 planisaziun sco concept u sco plan secturial en il senn da l’artitgel 13 LPT.
 3 Il servetsch federal cumpetent ed il ARE mettan a disposiziun cuminaivlamain ils
-
 meds finanzials e persunals ch’èn necessaris per elavurar ils concepts ed ils plans
 secturials, e quai tenor ina clav da repartiziun che vegn fixada en il cas singul.
 4 Sche las relaziuns èn sa midadas, sch’i sa tschentan novas incumbensas u sch’igl è
@@ -638,9 +644,9 @@ Vigur lianta
 privat che n’appartegnan betg a l’administraziun, ma ch’èn incaricadas cun incumbensas publicas.
 
 3 Ina determinaziun oblighescha las autoritads, uschenavant che las consequenzas
+
 per il territori e per l’ambient, ch’èn colliadas cun la determinaziun, sa laschan giuditgar il mument da la determinaziun a maun da basas dal plan secturial e dal stadi
 da las planisaziuns da la Confederaziun e dals chantuns.
-
 Art. 23
 
 Relaziun tranter ils plans secturials ed ils plans directivs chantunals
@@ -649,7 +655,6 @@ Relaziun tranter ils plans secturials ed ils plans directivs chantunals
 
 concrets èn liantas per il chantun, uschenavant che la Confederaziun ha cumpetenzas
 correspundentas en il sectur respectiv tenor la Constituziun u tenor la lescha.
-
 2 Sche l’adattaziun d’in plan directiv chantunal sa basa sin disposiziuns d’in plan
 
 secturial, prenda la Confederaziun enconuschientscha da tala sco actualisaziun.
@@ -706,6 +711,7 @@ ecologica ston vegnir resguardads.
 3 Ina dimensiun minimala da surfatschas cun culturas alternantas è necessaria per
 
 pudair garantir ina basa da provediment suffizienta dal pajais en il senn da la planisaziun alimentara, durant temps che l’import da nutriment è disturbà.
+
 Art. 27
 
 Valurs directivas da la Confederaziun
@@ -775,6 +781,7 @@ culturas alternantas (art. 29) saja segirada duraivlamain.16 Sche questa part na
 betg vegnir garantida ordaifer las zonas da construcziun, fixeschan els zonas da
 planisaziun (art. 27 LPT) per territoris betg averts en zonas da construcziun.
 3 Per segirar las surfatschas cun culturas alternantas en zonas da construcziun po il
+
 Cussegl federal fixar zonas d’utilisaziun temporaras (art. 37 LPT).
 4 Ils chantuns persequiteschan las midadas da la posiziun, da la dimensiun e da la
 
@@ -808,9 +815,11 @@ vegn cuntanschida da la mesadad da las unitads territorialas cumparegliablas, da
 vegnir quintada mo la valur pli bassa.
 
 2 Per pudair determinar novas zonas da lavur sto il chantun introducir in sistem da
+
 gestiun per las zonas da lavur che garantescha tut en tut che las zonas da lavur
 vegnian utilisadas cun mesira.
 3 Il DATEC è cumpetent per elavurar las directivas tenor l’artitgel 15 alinea 5 LPT
+
 cun ils chantuns.
 
 2. secziun
@@ -977,7 +986,9 @@ Art. 34
 Confurmitad generala d’edifizis e da stabiliments a la zona
 d’agricultura (art. 16a al. 1–3 LPT)
 
-1 Edifizis e stabiliments en la zona d’agricultura èn confurms a la zona, sch’els servan a la cultivaziun dependenta dal terren u a l’augment intern u sch’els vegnan utilisads – en ils territoris previs per quest intent tenor l’artitgel 16a alinea 3 LPT – per
+1 Edifizis e stabiliments en la zona d’agricultura èn confurms a la zona, sch’els ser-
+
+van a la cultivaziun dependenta dal terren u a l’augment intern u sch’els vegnan utilisads – en ils territoris previs per quest intent tenor l’artitgel 16a alinea 3 LPT – per
 ina cultivaziun che surpassa in augment intern e sch’els vegnan duvrads per:
 
 23
@@ -1030,7 +1041,6 @@ sch’il manaschi respectiv mantegna ses caracter d’agricultura u d’orticult
 3 Confurms a la zona d’agricultura èn la finala edifizis che servan sco abitaziun indi-
 
 spensabla per il manaschi agricul correspundent, inclusiv l’abitaziun da la generaziun che sa retira.
-
 4 La permissiun dastga mo vegnir dada:
 
 a.
@@ -1064,7 +1074,7 @@ b.
 
 producir electricitad cun la chalur dals combustibels e dals carburants gudagnads;
 
-c.28 …
+c.28 ...
 
 27
 28
@@ -1266,10 +1276,8 @@ correspunda ad ina part d’almain 70 pertschient dal basegn da substanza
 sitga da l’effectiv d’animals.
 
 2 La contribuziun da cuvrida e la substanza sitga ston vegnir cumparegliadas a maun
-
 da valurs da standard. Sche valurs da standard mancan, vegnan utilisadas datas da
 calculaziun cumparegliablas.
-
 3 Sch’il criteri da la contribuziun da cuvrida porta in pli grond potenzial d’augment
 
 ch’il criteri da la substanza sitga, ston en mintga cas esser cuvrids 50 pertschient dal
@@ -1286,8 +1294,8 @@ terren, sche la surfatscha che vegn cultivada independentamain dal terren na sur
 u a l’orticultura e n’importa betg dapli che 5000 m².35
 
 2 La cultivaziun vegn considerada sco independenta dal terren, sch’i n’exista betg
-ina relaziun stretga avunda cun il terren natiral.
 
+ina relaziun stretga avunda cun il terren natiral.
 Art. 38
 
 Edifizis e stabiliments che surpassan in augment intern
@@ -1485,9 +1493,10 @@ Ordinaziun davart la planisaziun dal territori
 
 700.1
 
-3 La dumonda, sche l’identitad da l’edifizi u dal stabiliment vegn mantegnida essenzialmain, sto vegnir giuditgada en consideraziun da tut las circumstanzas. En mintga
-cas valan las suandantas reglas:
+3 La dumonda, sche l’identitad da l’edifizi u dal stabiliment vegn mantegnida essen-
 
+zialmain, sto vegnir giuditgada en consideraziun da tut las circumstanzas. En mintga
+cas valan las suandantas reglas:
 a.
 
 entaifer il volumen da l’edifizi existent na dastga la surfatscha d’auzada
@@ -1509,12 +1518,12 @@ c.
 las midadas architectonicas na dastgan betg pussibilitar ina midada essenziala da l’utilisaziun d’edifizis ch’eran abitads oriundamain mo temporarmain.46
 
 4 In edifizi u in stabiliment dastga mo vegnir reconstruì, sch’el era anc utilisabel
+
 confurm a l’intent il mument da la destrucziun u da la demoliziun e sch’igl exista in
 interess nuninterrut vi da sia utilisaziun. Il volumen da l’edifizi dastga mo vegnir
 reconstruì, uschenavant ch’el po cumpigliar la surfatscha admissibla tenor l’alinea 3.
 L’alinea 3 litera a n’è betg applitgabel. Sche quai para d’esser inditgà per motivs
 objectivs, dastga il lieu da l’edifizi u dal stabiliment cumpensatoric divergiar minimalmain dal lieu da l’edifizi u dal stabiliment anteriur.47
-
 Art. 42a48
 
 Transfurmaziun d’edifizis d’abitar agriculs construids tenor il dretg
@@ -1523,7 +1532,7 @@ nov (art. 24d al. 1 LPT)49
 1 En il rom da l’artitgel 24d alineas 1 e 3 LPT pon vegnir permess engrondiments
 
 ch’èn indispensabels per in’utilisaziun per intents d’abitar confurm al temp.
-2 …50
+2 ...50
 3 La
 
 reconstrucziun suenter ina destrucziun tras forza superiura po vegnir permessa.51
@@ -1559,18 +1568,24 @@ Art. 42b52
 Tegnair animals sco hobi (art. 24e LPT)53
 
 1 Sche animals vegnan tegnids sco hobi, vala quai sco engrondiment da l’utilisaziun
+
 per intents d’abitar da l’edifizi d’abitar ch’è situà en la vischinanza.
+
 2 Quel sto vegnir mess a quint ad eventualas pussaivladads d’engrondir l’edifizi
 
 d’abitar tenor l’artitgel 42 alinea 3.54
 
 3 I dastgan vegnir tegnids mo tants animals, sco quai ch’ils abitants da l’edifizi
+
 d’abitar vischin pon tgirar sezs.55
+
 4 Sch’il dretg federal fixescha, areguard ina tegnida che tegna quint da la natira dals
+
 animals, pretensiuns pli severas che la legislaziun davart la protecziun dals animals,
 ston ils indrizs en ils edifizis ademplir questas pretensiuns. Exceptada da quai è la
 tegnida da chavals en gruppas tenor l’agiunta 6 litera A cifra 2.1 litera a da
 l’Ordinaziun dals 23 d’october 201356 davart ils pajaments directs.57
+
 5 Sco stabiliments al liber valan stabiliments ch’èn necessaris per tegnair animals
 
 confurm a lur natira e che n’han betg in tetg e n’èn er betg circumdads da paraids,
@@ -1588,10 +1603,11 @@ sustas sin pastgiras.58
 
 la surfatscha admissibla vala l’artitgel 34b alinea 3 litera b.59
 
-7 Sche las premissas per ina permissiun tenor l’artitgel 24e LPT n’èn betg pli
+7 Sche
+
+las premissas per ina permissiun tenor l’artitgel 24e LPT n’èn betg pli
 ademplidas, scada la permissiun. L’autoritad cumpetenta constatescha quai tras ina
 disposiziun.60
-
 Art. 42c61
 
 52
@@ -1652,8 +1668,9 @@ c.
 
 sche la nova utilisaziun n’è betg inadmissibla tenor in auter decret federal;
 
-d.–f.63 …
+d.–f.63 ...
 2 La surfatscha utilisada en moda inconfurma a la zona dastga vegnir engrondida per
+
 30 pertschient; ils engrondiments entaifer il volumen da l’edifizi existent vegnan
 quintads mo per la mesadad.
 3 Sche la surfatscha utilisada en moda inconfurma a la zona duai vegnir engrondida
@@ -1708,9 +1725,9 @@ Planisaziun naziunala, regiunala e locala
 7. secziun65 Menziun en il register funsil
 Art. 44
 1 En cas da permissiuns en connex cun edifizis e stabiliments ordaifer las zonas da
+
 construcziun lascha l’autoritad chantunala cumpetenta far en il register funsil las
 suandantas menziuns per il bain immobigliar pertutgà:
-
 a.
 
 l’existenza d’in manaschi accessoric betg agricul (art. 24b LPT);
@@ -1781,9 +1798,7 @@ Ordinaziun davart la planisaziun dal territori
 
 700.1
 
-3 Ils
-
-chantuns communitgeschan a l’Uffizi federal d’agricultura decisiuns che
+3 Ils chantuns communitgeschan a l’Uffizi federal d’agricultura decisiuns che
 concernan l’approvaziun da plans d’utilisaziun tenor l’artitgel 26 LPT e decisiuns da
 recurs d’instanzas pli bassas, sch’ellas pertutgan midadas da plans d’utilisaziun che
 reduceschan las surfatschas cun culturas alternantas per dapli che 3 hectaras.68
@@ -1866,7 +1881,7 @@ Art. 51
 
 Midada dal dretg vertent
 
-…74
+...74
 Art. 52
 
 Disposiziuns transitoricas
@@ -1980,17 +1995,18 @@ chantun Genevra
 
 2.
 
-chantun Lucerna, uschè ditg che la midada dals 9 da settember 2019 da la
-Lescha da planisaziun e da construcziun dal chantun Lucerna dals 7 da mars
-1989 (Planungs- und Baugesetz [PBG; SRL 735]) n’è betg entrada en vigur
+...
 
 3.
 
-chantun Sviz
+chantun Sviz, uschè ditg che la midada dals 23 d’october 2019 da la Lescha
+da planisaziun e da construcziun dal chantun Sviz dals 14 da matg 1987
+(Planungs- und Baugesetz [PBG; SRSZ 400.100]) n’è betg entrada en vigur
 
 4.
 
 chantun Turitg
 
 Integrà tras la cifra I da l’O dals 10 d’avr. 2019 (AS 2019 1309). Rectifitgà tenor la cifra I
-da l’O dals 13 da nov. 2019, en vigur dapi il 1. da dec. 2019 (AS 2019 3565).
+da l’O dals 13 da nov. 2019 (AS 2019 3565) e dals 29 da schan. 2020, en vigur dapi il
+1. da mars 2020 (AS 2020 405).
