@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/77074/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. Oktober 2019)
+Vom 8. März 2016 (Stand 1. März 2020)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -1514,10 +1514,9 @@ Löschung der Ermächtigung zur Ausübung des
 Notariats
 d)
 Entgegennahme der Notariatsakten zur Aufbewahrung
-e)
-Eintragung eines Notars im Schweizerischen
-Register der Urkundspersonen, pro Kalenderjahr
-(auch angebrochenes)
+e)*
+Eintragung und Löschung eines Notars im
+Schweizerischen Register der Urkundspersonen
 1
 
 250
@@ -1552,6 +1551,7 @@ Medizinische Staatshaftung
 Die Gebühren für Verfügungen über die medizinische Staatshaftung nach
 §§ 19bis ff. des Spitalgesetzes (SpiG) vom 12. Mai 20042) betragen 100-5'000
 Franken.
+
 1)
 2)
 
@@ -3031,30 +3031,26 @@ Schiedsgerichtes in der Kranken- und Unfallversicherung betragen 50010'000 Frank
 1
 
 3.5. Friedensrichter
-§ 152 Gebühren
+§ 152* …
+§ 152bis* Gebühren
 Die Friedensrichter erheben folgende Gebühren:
 a)
-Partei- oder Zeugenvorladung
-b)
-Verhandlungen
+Pauschalgebühren als Schlichtungsbehörde in Zivilsachen:
 1.
-bei einer Verhandlungsdauer bis eine halbe Stunde
+Bei Erledigung der Streitsache durch Klageanerkennung, Vergleich oder Klagerückzug oder bei Ausstellung einer Klagebewilligung
 2.
-bei einer längeren Verhandlungsdauer
-c)
-Protokollierung eines Urteils oder eines Vergleichs
-d)
-Erlass eines Strafbefehls oder einer Einstellungsverfügung
+Für einen Urteilsvorschlag oder Entscheid
+b)
+Gebühren in Strafsachen: Für den Erlass eines
+Strafbefehls oder einer Einstellungsverfügung
+
 1
 
 1)
 2)
 
-5
-
-12
-25
-50
+50-100
+50-200
 50
 
 BGS 125.12.
@@ -3063,27 +3059,26 @@ BGS 614.11.
 39
 
 615.11
-e)
+c)
 
-Durchführung einer Steigerung von anderen
-Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von
-Waren, pro Stunde
+Gebühren für andere Tätigkeiten:
+1.
+Durchführung einer Steigerung von anderen Gegenständen als Grundstücken, Vieh
+und Handelsware und Mitwirkung beim
+Verkauf von Waren, pro Stunde
+40
+2.
+Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445
+OR1)
 20
-f)
-Anzeige an den Verkäufer oder an eine Partei
-nach Artikel 204 Absatz 3, 427 und 445 OR1)
-10
-g)
-Bescheinigungen, Abschriften und Auszüge, pro
-Seite
-5
 2
 Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen
-für die Zustellung (Gebühr des Weibels und Porti) verlangen.
+für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
+3
+Die Gebühren fliessen in die Gemeindekasse.
 § 153 Kostenvorschuss
-Die Friedensrichter sind berechtigt, von der Klagepartei für die Friedensrichterkosten einen Kostenvorschuss zu verlangen.
 1
-
+Die Friedensrichter sind berechtigt, von der Klagepartei für die Friedensrichterkosten einen Kostenvorschuss zu verlangen.
 § 154 Vollzug von Bussen und Kosten
 1
 Der Vollzug von Bussen und Kosten der Friedensrichter ist Sache der Einwohnergemeinden.
@@ -3116,9 +3111,6 @@ durch die Teilnahme an der Gerichtsverhandlung entstanden sind, ersetzt.
 2
 Die Entschädigung für Verdienstausfall darf in der Regel 300 Franken pro
 Tag nicht übersteigen.
-3
-Als Reiseauslage ist in der Regel der Preis eines Bahnbilletts 2. Klasse zu
-entschädigen. Wird das Auto benützt, kann die für das Staatspersonal geltende Kilometerentschädigung ausgerichtet werden.
 1
 
 1)
@@ -3128,6 +3120,10 @@ entschädigen. Wird das Auto benützt, kann die für das Staatspersonal geltende
 SR 220.
 
 615.11
+Als Reiseauslage ist in der Regel der Preis eines Bahnbilletts 2. Klasse zu
+entschädigen. Wird das Auto benützt, kann die für das Staatspersonal geltende Kilometerentschädigung ausgerichtet werden.
+3
+
 3.7. Verteidiger- und Parteientschädigungen im
 Strafverfahren
 § 158 Entschädigung, Vergütung und Reiseauslagen
@@ -3160,6 +3156,13 @@ wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person sel
 von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 20071) gelten sinngemäss.*
 1
 
+1)
+
+SR 312.0.
+
+41
+
+615.11
 3.8. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in Zivilverfahren
 § 160 Kosten und Entschädigung
@@ -3168,16 +3171,7 @@ welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich ist.
 Er gibt den Parteien vor dem Entscheid Gelegenheit zur Einreichung einer
 Honorarnote. Wird keine detaillierte Honorarnote eingereicht, schätzt er
 den Aufwand nach pflichtgemässem Ermessen.
-
-1
-
-1)
-
-SR 312.0.
-
-41
-
-615.11
+2
 Der Stundenansatz für die Bestimmung der Kosten der berufsmässigen
 Vertretung beträgt 230-330 Franken zuzüglich Mehrwertsteuer, soweit sie
 durch Anwälte wahrgenommen wird. § 3 ist analog anwendbar.
@@ -3188,7 +3182,7 @@ Der Stundenansatz für die Bestimmung der Entschädigung der unentgeltlichen Rec
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 Prozent beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 157 Absatz 3.
-2
+1
 
 3.9. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in
@@ -3565,6 +3559,9 @@ Ingress
 07.05.2019
 07.05.2019
 07.05.2019
+05.11.2019
+05.11.2019
+05.11.2019
 
 01.10.2019
 01.10.2019
@@ -3575,6 +3572,9 @@ Ingress
 01.10.2019
 01.10.2019
 01.10.2019
+01.03.2020
+01.03.2020
+01.03.2020
 
 § 30 Abs. 1
 § 32bis
@@ -3585,6 +3585,9 @@ Ingress
 § 52 Abs. 1, g)
 § 62 Abs. 1, a)
 § 72 Abs. 1
+§ 94 Abs. 1, e)
+§ 152
+§ 152bis
 
 44
 
@@ -3643,6 +3646,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
 
 GS 2018, 35
 GS 2018, 35
@@ -3662,6 +3668,9 @@ GS 2019, 15
 GS 2019, 15
 GS 2019, 15
 GS 2019, 15
+GS 2019, 46
+GS 2019, 46
+GS 2019, 46
 
 615.11
 * Änderungstabelle - Nach Artikel
@@ -3924,6 +3933,7 @@ Element
 § 62 Abs. 1, a)
 § 72 Abs. 1
 § 86bis
+§ 94 Abs. 1, e)
 Titel 2.2.16.bis
 § 99bis
 § 99ter
@@ -3956,6 +3966,8 @@ e), 3.
 Titel 3.1bis.
 § 143bis
 Titel 3.4.
+§ 152
+§ 152bis
 § 159 Abs. 1
 
 46
@@ -3965,6 +3977,7 @@ Beschluss
 07.05.2019
 07.05.2019
 19.12.2018
+05.11.2019
 20.12.2017
 20.12.2017
 20.12.2017
@@ -3981,6 +3994,7 @@ Inkrafttreten
 01.10.2019
 01.10.2019
 01.09.2019
+01.03.2020
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3997,6 +4011,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4013,6 +4028,7 @@ GS 2019, 15
 GS 2019, 15
 GS 2019, 15
 GS 2018, 35
+GS 2019, 46
 GS 2017, 63
 GS 2017, 63
 GS 2017, 63
@@ -4078,6 +4094,8 @@ GS 2016, 39
 05.07.2017
 05.07.2017
 05.07.2017
+05.11.2019
+05.11.2019
 05.07.2017
 
 01.01.2018
@@ -4090,6 +4108,8 @@ GS 2016, 39
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2020
+01.03.2020
 01.01.2018
 
 eingefügt
@@ -4102,6 +4122,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
+eingefügt
 geändert
 
 GS 2016, 39
@@ -4114,4 +4136,6 @@ GS 2016, 39
 GS 2017, 37
 GS 2017, 37
 GS 2017, 37
+GS 2019, 46
+GS 2019, 46
 GS 2017, 37
