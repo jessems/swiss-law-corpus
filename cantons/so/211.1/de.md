@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4833/show_as_json"
+version: "2020-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.09.2019)
+Vom 04.04.1954 (Stand 01.03.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -210,7 +210,7 @@ beschliesst:
 
 ###### § 24 A. Zuständigkeit I. Zur Beglaubigung von Unterschriften 1. Privatunterschriften
 
-<sup>1</sup> Zur Beglaubigung der Unterschriften und Handzeichen von Privaten sind die Amtschreiber, die Betreibungs- und Konkursbeamten, die Verwaltungsbeamten der Amtschreibereien, die Notare sowie die Präsidenten[^12] und die Gemeindeschreiber der Einwohnergemeinden zuständig.\*
+<sup>1</sup> Zur Beglaubigung der Unterschriften und Handzeichen von Privaten sind die Amtschreiber, die Betreibungs- und Konkursbeamten, die Verwaltungsbeamten der Amtschreibereien, die Notare sowie die Präsidenten[^12] und die Gemeindeschreiber der Einwohnergemeinden zuständig. Die Einwohnergemeinden können diese Zuständigkeit in einem rechtsetzenden Reglement zusätzlich dem Vizepräsidenten und den Gemeindeschreiber-Stellvertretern einräumen.\*
 
 <sup>2</sup> Sofern eine Beglaubigung durch eine kantonale Amtsstelle erforderlich ist oder verlangt wird, ist die Staatskanzlei zuständig. Zeichnungsberechtigt sind die in § 25 litera b genannten Personen.\*
 
@@ -223,7 +223,7 @@ beschliesst:
 
 ###### § 26 II. Zur Beglaubigung von Abschriften und Auszügen
 
-<sup>1</sup> Zur Beglaubigung von Abschriften und Auszügen privater Natur sind die Amtschreiber, die Verwaltungsbeamten der Amtschreibereien, die Notare sowie die Präsidenten und die Gemeindeschreiber der Einwohnergemeinden zuständig.\*
+<sup>1</sup> Zur Beglaubigung von Abschriften und Auszügen privater Natur sind die Amtschreiber, die Verwaltungsbeamten der Amtschreibereien, die Notare sowie die Präsidenten und die Gemeindeschreiber der Einwohnergemeinden zuständig. Die Einwohnergemeinden können diese Zuständigkeit in einem rechtsetzenden Reglement zusätzlich dem Vizepräsidenten und den Gemeindeschreiber-Stellvertretern einräumen.\*
 
 <sup>2</sup> Zur Beglaubigung von Abschriften amtlicher Aktenstücke und von Auszügen aus amtlichen Büchern sind zuständig: der Vorsteher und die unterschriftsberechtigten Beamten der zuständigen Amtsstelle oder der Präsident und der Sekretär (Protokollführer) der zuständigen Behörde.
 
@@ -2281,7 +2281,7 @@ beschliesst:
 
 ###### § 331 D. Schlichtung von Streitigkeiten
 
-<sup>1</sup> Die Schlichtung von Kollektivstreitigkeiten zwischen Arbeitgebern und Arbeitnehmern obliegt dem Kantonalen Einigungsamt. In allen übrigen das Arbeitsvertragsverhältnis betreffenden Streitigkeiten haben teils die ordentlichen Gerichte, teils die Arbeitsgerichte[^85] zu befinden.
+<sup>1</sup> Die Schlichtung von Kollektivstreitigkeiten zwischen Arbeitgebern und Arbeitnehmern obliegt dem Kantonalen Einigungsamt. In allen übrigen das Arbeitsvertragsverhältnis betreffenden Streitigkeiten haben die Gerichte zu befinden.\*
 
 ###### § 332 E. Arbeitsvertragsverhältnis mit Gewinnbeteiligung Art. 322a und c, je Abs. 2 OR
 
@@ -2531,7 +2531,7 @@ beschliesst:
 
 <sup>1</sup> Auf die im Zeitpunkt des Inkrafttretens des neuen Rechtes hängigen Verfahren finden die neuen Bestimmungen Anwendung.
 
-<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^86] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
+<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^85] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
 
 ###### § 368<sup>ter</sup>\* B. Aufhebung von Vorschriften
 
@@ -2539,8 +2539,8 @@ beschliesst:
 
 <sup>2</sup> Namentlich sind aufgehoben:
 
-- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^87];
-- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^88];
+- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^86];
+- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^87];
 - c) die Weisung des Obergerichtes vom 20. August 1973 über die Anwendung des summarischen Verfahrens für Begehren nach Artikel 321, 321a und 321b des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches, in Kraft seit 1. April 1973, das Adoptionswesens betreffend.
 
 ###### § 368<sup>quater</sup>\* C. Änderung und Ergänzung der ZPO
@@ -2595,7 +2595,7 @@ beschliesst:
 
 ###### § 370 B. Eisenbahntransportgesetz
 
-<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^89].
+<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^88].
 
 <sup>2</sup> Mit der Feststellung des Tatbestandes nach Artikel 24 des Transportgesetzes kann der Amtsgerichtspräsident in geringfügigen Fällen den Friedensrichter betrauen.
 
@@ -2615,10 +2615,10 @@ beschliesst:
 
 - a) das Gesetz vom 10. Dezember 1911 über die Einführung des Schweizerischen Zivilgesetzbuches mit den durch das Gesetz vom 2. Mai 1926 vorgenommenen Änderungen, unter Vorbehalt von § 363 dieses Gesetzes und mit Ausnahme der Bestimmungen über das summarische Verfahren (§§ 3-5), die besonderen Prozessverfahren für Ehescheidung (§§ 46-60), Feststellung der Vaterschaft (§§ 100-114 und 116) und Entmündigung (§§ 136-143), die bis zum Inkrafttreten der neuen Zivilprozessordnung in Kraft bleiben, und der in § 363 Absatz 3 dieses Gesetzes genannten Bestimmungen;
 - b) das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften (Wuchergesetz) vom 19. Januar 1879;
-- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^90];
+- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^89];
 - d) die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV bis XXXIII des Obligationenrechtes;
-- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^91] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
-- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^92]
+- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^90] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
+- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^91]
 
 ###### § 374 F. Inkrafttreten
 
@@ -3235,6 +3235,9 @@ GS 79, 186
 | 20.12.2017 | 01.01.2018 | Titel 7.1.8 | eingefügt | GS 2017, 62 |
 | 20.12.2017 | 01.01.2018 | § 368<sup>decies</sup> | eingefügt | GS 2017, 62 |
 | 19.12.2018 | 01.09.2019 | § 142 Abs. 1 | geändert | GS 2018, 34 |
+| 05.11.2019 | 01.03.2020 | § 24 Abs. 1 | geändert | GS 2019, 45 |
+| 05.11.2019 | 01.03.2020 | § 26 Abs. 1 | geändert | GS 2019, 45 |
+| 05.11.2019 | 01.03.2020 | § 331 Abs. 1 | geändert | GS 2019, 45 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3266,10 +3269,12 @@ GS 79, 186
 | § 21 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 22<sup>bis</sup> | 13.05.2015 | 01.01.2016 | eingefügt | GS 2015, 19 |
 | § 24 Abs. 1 | 01.12.1985 | 01.01.1986 | geändert | - |
+| § 24 Abs. 1 | 05.11.2019 | 01.03.2020 | geändert | GS 2019, 45 |
 | § 24 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 25 | 01.12.1985 | 01.01.1986 | totalrevidiert | - |
 | § 25 Abs. 1, b) | 07.02.1999 | 01.08.1999 | geändert | - |
 | § 26 Abs. 1 | 01.12.1985 | 01.01.1986 | geändert | - |
+| § 26 Abs. 1 | 05.11.2019 | 01.03.2020 | geändert | GS 2019, 45 |
 | § 27 Abs. 1, b) | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 29<sup>bis</sup> | 13.05.2015 | 01.01.2016 | eingefügt | GS 2015, 19 |
 | § 33 | 10.05.2000 | 01.01.2001 | totalrevidiert | - |
@@ -3790,6 +3795,7 @@ GS 79, 186
 | § 318 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
 | § 326<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
 | § 326<sup>bis</sup> | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 331 Abs. 1 | 05.11.2019 | 01.03.2020 | geändert | GS 2019, 45 |
 | Titel 6.2.6<sup>bis</sup>. | 07.09.1999 | 01.01.2000 | eingefügt | - |
 | § 337<sup>bis</sup> | 07.09.1999 | 01.01.2000 | eingefügt | - |
 | § 346 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
@@ -3926,11 +3932,10 @@ GS 79, 186
 [^82]: Fassung vom 20. Mai 1979.
 [^83]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
 [^84]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
-[^85]: Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973 (BGS 125.711).
-[^86]: SR 141.0.
-[^87]: GS 79, 186.
-[^88]: GS 85, 1063.
-[^89]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
-[^90]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
-[^91]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
-[^92]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
+[^85]: SR 141.0.
+[^86]: GS 79, 186.
+[^87]: GS 85, 1063.
+[^88]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
+[^89]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+[^90]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
+[^91]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
