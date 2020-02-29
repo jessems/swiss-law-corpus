@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20191201-fr-pdf-a.pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er décembre 2019)
+du 28 juin 2000 (Etat le 1er mars 2020)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -76,8 +76,8 @@ Planification et coordination des activités ayant des effets sur
 l’organisation du territoire
 
 1 Lors de la planification d’activités ayant des effets sur l’organisation du territoire,
-
 les autorités examinent en particulier, compte tenu du développement spatial souhaité:
+
 a.
 
 quels sont les besoins de terrains pour l’exercice de ces activités;
@@ -157,7 +157,7 @@ Aménagement du territoire. O
 
 relevant de l’aménagement du territoire, les données de fait et de droit ainsi que les
 conflits d’utilisation prévisibles; elles contiennent une appréciation des développements possibles dans une perspective d’ensemble.
-3 …3
+3 ...3
 
 Art. 5
 
@@ -199,11 +199,11 @@ Prescriptions du plan directeur relatives aux zones à bâtir
 dans son plan directeur quelle évolution de la population résidente et des emplois il
 prend en considération pour déterminer ses besoins en zones à bâtir.
 2 Si l’évolution supposée de la croissance est supérieure à celle du scénario moyen
-
 d’évolution de la population établi par l’Office fédéral de la statistique (OFS), elle
 n’est prise en considération pour déterminer les besoins totaux en zone à bâtir du
 canton qu’à concurrence du scénario haut de l’OFS. Si elle dépasse le scénario haut,
 elle n’est prise en considération que si l’une des conditions suivantes est remplie:
+
 a.
 
 3
@@ -251,9 +251,9 @@ d.
 de recourir à temps, mais au plus tard cinq ans après la définition des mesures d’aménagement, à l’exécution par substitution si la commune concernée n’a pris aucune décision de mise en œuvre.
 
 4 Les cantons ayant des zones à bâtir surdimensionnées indiquent au surplus par
-
 quelles mesures et dans quels délais ils répondront aux exigences de l’art. 15 LAT.
 Si les zones à bâtir sont nettement surdimensionnées, le canton impose les prescriptions nécessaires pour les réduire globalement.
+
 Art. 6
 
 Forme
@@ -262,7 +262,6 @@ Forme
 
 système de renvois réciproques.
 2 La carte donne une vue d’ensemble de tous les domaines sectoriels et présente les
-
 projets relevant du plan directeur, dans leur contexte spatial. En règle générale, elle
 est établie à l’échelle 1:50 000.
 3 Le texte pose, pour chacun des domaines sectoriels et projets individuels, les exi-
@@ -318,13 +317,14 @@ Collaboration
 cation directrice, sur l’avancement de sa mise en œuvre et sur les modifications
 essentielles des études de base.7
 2 Si les cantons veulent adapter ou remanier leur plan directeur (art. 9, al. 2 et 3,
+
 LAT), ils en informent l’ARE8.
 3 L’ARE conseille et soutient les cantons dans l’établissement et l’adaptation de leur
 
 plan directeur; il transmet les informations utiles aux services fédéraux et aux cantons et les met en rapport les uns avec les autres.
 4 Il peut conclure, au nom de la Confédération, des accords administratifs avec les
-
 cantons en vue de régler cette collaboration.
+
 Art. 10
 
 Examen
@@ -383,9 +383,9 @@ Demande d’adaptation
 (art. 9, al. 2, LAT); les services fédéraux peuvent adresser la même demande par
 l’intermédiaire du DETEC.
 2 Si la demande est agréée par le canton, la procédure d’approbation est appliquée; si
+
 celui-ci la rejette, le DETEC propose au Conseil fédéral d’ordonner l’ouverture
 d’une procédure de conciliation (art. 12 LAT).
-
 Art. 13
 
 Demande d’ouverture d’une procédure de conciliation
@@ -428,10 +428,9 @@ Aménagement du territoire. O
 
 700.1
 
-2 Dans ses conceptions et dans ses plans sectoriels, la Confédération montre com-
-
-ment elle entend faire usage de sa liberté d’appréciation en matière d’aménagement;
+2 Dans ses conceptions et dans ses plans sectoriels, la Confédération montre comment elle entend faire usage de sa liberté d’appréciation en matière d’aménagement;
 elle définit notamment:
+
 a.
 
 les objectifs visés dans le domaine en question et comment elle entend les
@@ -443,8 +442,8 @@ les priorités, les modalités et les moyens envisagés pour exercer ses activit
 à incidence spatiale.
 
 3 Les plans sectoriels contiennent au surplus des indications concrètes portant sur les
-
 conditions spatiales et l’échelonnement dans le temps ainsi que des exigences particulières à l’attention des autorités fédérales compétentes.
+
 Art. 15
 
 Exigences quant à la forme et au contenu
@@ -539,17 +538,17 @@ b.
 des organisations et des personnes de droit public et de droit privé concernées qui n’appartiennent pas à l’administration, lorsqu’elles assument des
 tâches publiques.
 
-2 Si un plan directeur cantonal en vigueur empêche ou entrave de façon disproportionnée la réalisation des objectifs visés par un plan sectoriel, le canton et le service
+2 Si un plan directeur cantonal en vigueur empêche ou entrave de façon dispropor-
+
+tionnée la réalisation des objectifs visés par un plan sectoriel, le canton et le service
 fédéral compétent coordonnent les procédures d’adaptation du plan directeur et
 d’élaboration du plan sectoriel.
-
 Art. 19
 
 Consultation des cantons et des communes; information et
 participation de la population
 
 1 Le service fédéral compétent remet le projet de conception ou de plan sectoriel aux
-
 cantons concernés. Il leur indique, en outre, comment assurer l’information et la
 participation de la population par voie d’annonces dans les organes officiels pour les
 éléments du plan sectoriel qui affecteront concrètement le lieu considéré.12
@@ -587,8 +586,8 @@ encore avec la planification directrice cantonale.
 2 Si ces contradictions ne peuvent être éliminées, une procédure de conciliation peut
 être demandée avant l’adoption de la conception ou du plan sectoriel.
 3 Les dispositions relatives à la procédure de conciliation prévue pour les plans
-
 directeurs cantonaux (art. 7, al. 2, et 12 LAT; art. 13 OAT) s’appliquent par analogie. La procédure doit être achevée aussi vite que possible.
+
 Art. 21
 
 Adoption
@@ -657,7 +656,6 @@ concret sont contraignantes pour les cantons si la Confédération les a arrêt�
 vertu des compétences que la constitution et la loi lui confèrent dans le domaine en
 question.
 2 Si l’adaptation d’un plan directeur cantonal se fonde sur les dispositions d’un plan
-
 sectoriel, la Confédération en prend acte en tant que mise à jour.
 
 Section 2
@@ -690,11 +688,13 @@ Art. 26
 
 Principes
 
-1 Les surfaces d’assolement font partie du territoire qui se prête à l’agriculture
+1 Les surfaces d’assolement font partie du territoire
 
+qui se prête à l’agriculture
 (art. 6, al. 2, let. a, LAT); elles se composent des terres cultivables comprenant avant
 tout les terres ouvertes, les prairies artificielles intercalaires et les prairies naturelles
 arables. Elles sont garanties par des mesures d’aménagement du territoire.
+
 2 Les surfaces d’assolement sont délimitées en fonction des conditions climatiques
 
 (période de végétation, précipitations), des caractéristiques du sol (possibilités de
@@ -731,10 +731,10 @@ Relevés cantonaux
 conscrivent les surfaces d’assolement visées à l’art. 26, al. 1 et 2, dans le cadre de la
 délimitation des autres parties du territoire qui se prêtent à l’agriculture.
 2 Ils fixent les surfaces d’assolement par commune, les reportent sur des cartes, les
-
 chiffrent et en indiquent l’emplacement exact, l’étendue et la qualité; ils montrent
 également celles de ces surfaces qui sont situées dans des zones à bâtir non équipées
 ou dans d’autres zones non affectées à l’agriculture.
+
 Art. 29
 
 Plan sectoriel de la Confédération
@@ -760,10 +760,10 @@ b.
 lorsqu’il peut être assuré que les surfaces sollicitées seront utilisées de manière optimale selon l’état des connaissances.15
 
 2 Les cantons s’assurent que leur part de la surface totale minimale d’assolement
-
 (art. 29) soit garantie de façon durable. Si cette part ne peut être garantie hors des
 zones à bâtir, ils prévoient des zones réservées (art. 27 LAT) pour des territoires non
 équipés sis dans des zones à bâtir.
+
 14
 15
 
@@ -783,7 +783,6 @@ Aménagement national, régional et local du territoire
 (art. 37 LAT) aux fins de garantir des surfaces d’assolement situées dans des zones à
 bâtir.
 4 Les cantons suivent les modifications qui affectent l’emplacement, l’étendue et la
-
 qualité des surfaces d’assolement; ils renseignent au moins tous les quatre ans
 l’ARE sur ces modifications (art. 9, al. 1).
 
@@ -794,14 +793,15 @@ Plans d’affectation
 Dimension totale des zones à bâtir du canton
 
 Art. 30a
-1 La surface maximale de zone à bâtir utilisée par habitant et par emploi en équivalent plein-temps qu’un canton peut comptabiliser dans l’évaluation de ses zones
+1 La surface maximale de zone à bâtir utilisée par habitant et par emploi en équiva-
+
+lent plein-temps qu’un canton peut comptabiliser dans l’évaluation de ses zones
 d’habitation, zones mixtes et zones centrales au sens de l’art. 15, al. 1 et 2, LAT
 correspond à la valeur obtenue pour les communes du canton. Si, pour une commune, cette valeur est supérieure à la valeur atteinte par la moitié des entités territoriales comparables, le calcul doit utiliser cette dernière valeur.
 2 La délimitation de nouvelles zones d’activités économiques requiert l’introduction
 
 par le canton d’un système de gestion des zones d’activités garantissant, globalement, leur utilisation rationnelle.
 3 Le DETEC est compétent pour l’élaboration des directives prévues à l’art. 15, al. 5,
-
 LAT avec les cantons.
 
 Section 2
@@ -842,11 +842,14 @@ Art. 3218
 
 Mesures des cantons
 
-1 L’autorité cantonale veille à ce que les collectivités publiques remplissent les
+1 L’autorité cantonale
 
+veille à ce que les collectivités publiques remplissent les
 tâches qui leur incombent en matière d’équipement et échelonnent au besoin un
 équipement.
+
 2 Un canton ne doit pas compter au total plus de zones à bâtir équipées que celles
+
 correspondant aux besoins des quinze années suivantes selon le scénario moyen de
 croissance de l’OFS.
 3 Lorsque les zones à bâtir ne sont pas équipées par les collectivités publiques dans
@@ -1019,7 +1022,6 @@ si l’exploitation où se trouve lesdites constructions et installations conser
 son caractère agricole ou horticole.
 
 3 Sont enfin conformes à l’affectation de la zone les constructions qui servent au
-
 logement indispensable à l’entreprise agricole, y compris le logement destiné à la
 génération qui prend sa retraite.
 4 Une autorisation ne peut être délivrée que:
@@ -1068,7 +1070,7 @@ b.
 la production de courant par couplage chaleur-force à partir du carburant ou
 du combustible généré;
 
-c.27 …
+c.27 ...
 d.
 
 les conduites destinées au transport de l’énergie produite vers les utilisateurs
@@ -1102,7 +1104,6 @@ de la biomasse doivent être situées, en règle générale, à une distance de 
 maximum par la route. Des distances plus longues peuvent être autorisée à titre
 exceptionnel.
 3 L’installation complète doit être subordonnée à l’exploitation agricole et contribuer
-
 à une utilisation efficace des énergies renouvelables.
 4 Les conditions de l’art. 34, al. 4, doivent être remplies.
 
@@ -1138,10 +1139,10 @@ et installations existantes et les installations extérieures nécessaires pour 
 provenant majoritairement de l’exploitation et des pâturages pour la détention des
 chevaux sont disponibles.
 3 L’enclos aménagé de façon à permettre aux animaux de s’y mouvoir librement
-
 tous les jours et par tous les temps au sens de l’art. 2, al. 3, let. f, de l’ordonnance du
 23 avril 2008 sur la protection des animaux31 (aire de sortie toutes saisons) doit
 remplir les conditions suivantes:
+
 a.
 
 il doit être attenant à l’écurie; là où cela n’est pas possible, une éventuelle
@@ -1156,7 +1157,6 @@ sol doit pouvoir être éliminée sans grands efforts; l’aire de sortie toutes
 sur la protection des animaux.
 
 4 Les places pour l’utilisation des chevaux, telles que les terrains d’équitation, les
-
 ronds de longe ou les carrousels:
 
 29
@@ -1250,7 +1250,6 @@ le potentiel en matières sèches de la culture végétale représente au moins
 70 % des besoins en matières sèches des animaux de rente.
 
 2 La comparaison des marges brutes et des matières sèches doit être effectuée en
-
 fonction de valeurs standard. À défaut, on utilisera des critères de calcul comparables.
 3 Si le critère de la marge brute aboutit à un potentiel de développement interne plus
 
@@ -1334,8 +1333,8 @@ Anciennement section 4
 Aménagement national, régional et local du territoire
 
 2 Les cantons peuvent autoriser, au titre de constructions dont l’implantation est
-
 imposée par leur destination, les changements d’affectation de constructions existantes, protégées en tant qu’éléments caractéristiques du paysage:
+
 a.
 
 si le paysage et les constructions forment un ensemble digne de protection et
@@ -1355,10 +1354,8 @@ d.
 si le plan directeur cantonal définit les critères permettant de juger si les paysages et les constructions sont dignes de protection.
 
 3 Des autorisations ne peuvent être délivrées sur la base du présent article que si
-
 l’aspect extérieur et la structure architecturale de la construction demeurent inchangés pour l’essentiel.36
 4 Une autorisation fondée sur l’al. 2 devient caduque si la construction ou, pour
-
 autant que cela relève de la responsabilité du propriétaire, le paysage environnant
 n’est plus digne de protection.37
 5 En cas de modification illégale apportée dans un paysage au sens de l’al. 2, une
@@ -1418,8 +1415,8 @@ Aménagement du territoire. O
 700.1
 
 3 Sont considérées comme des activités accessoires étroitement liées à l’entreprise
-agricole:
 
+agricole:
 a.
 
 les prestations de l’agritourisme telles que les repas à la ferme, les nuits dans
@@ -1431,7 +1428,6 @@ les prestations sociothérapeutiques et pédagogiques pour lesquelles la vie et,
 autant que possible, le travail à la ferme constituent une composante essentielle.
 
 4 Si l’espace à disposition pour une activité accessoire non agricole au sens de
-
 l’art. 24b, al. 1bis, LAT est insuffisant dans les constructions et installations existantes, des constructions annexes ou mobilières peuvent être autorisées jusqu’à une
 surface de 100 m2.
 5 Si les conditions pour une autorisation au sens de l’art. 24b LAT ne sont plus
@@ -1449,17 +1445,14 @@ Champ d’application de l’art. 24c LAT
 ou transformées légalement avant l’attribution du bien-fonds à un territoire non
 constructible au sens du droit fédéral (constructions et installations érigées selon
 l’ancien droit).
-2 Il n’est pas applicable aux constructions et installations agricoles isolées et inha-
+2 Il n’est pas applicable aux constructions et installations agricoles isolées et inhabitées.
 
-bitées.
 Art. 42
 
 Modifications apportées aux constructions et installations érigées
 selon l’ancien droit42
 
-1 Une transformation est considérée comme partielle et un agrandissement est consi-
-
-déré comme mesuré lorsque l’identité de la construction ou de l’installation et de ses
+1 Une transformation est considérée comme partielle et un agrandissement est considéré comme mesuré lorsque l’identité de la construction ou de l’installation et de ses
 abords est respectée pour l’essentiel. Sont admises les améliorations de nature esthétique.43
 2 Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la
 
@@ -1521,7 +1514,7 @@ nouveau droit (art. 24d, al. 1, LAT)48
 1 Un agrandissement peut être admis conformément à l’art. 24d, al. 1 et 3, LAT s’il
 
 est indispensable pour un usage d’habitation répondant aux normes usuelles.
-2 …49
+2 ...49
 3 La reconstruction peut être admise si la destruction était due à un cas de force
 
 majeure.50
@@ -1560,10 +1553,8 @@ Détention d’animaux à titre de loisir (art. 24e LAT)52
 un agrandissement de l’utilisation à des fins d’habitation du bâtiment d’habitation
 situé à proximité.
 2 Elle est imputée aux possibilités d’agrandissement des bâtiments d’habitation au
-
 sens de l’art. 42, al. 3.53
 3 Le nombre d’animaux détenus ne doit pas excéder la capacité des personnes qui
-
 résident à proximité de s’en occuper elles-mêmes.54
 4 Lorsque le droit fédéral fixe des exigences plus sévères que la législation sur la
 
@@ -1588,8 +1579,8 @@ les abris de pâturage.57
 
 impératives. La surface admissible se détermine selon l’art. 34b, al. 3, let. b.58
 7 Si les conditions fixées à l’art. 24e LAT ne sont plus remplies, l’autorisation est
-caduque. L’autorité compétente le constate par voie de décision.59
 
+caduque. L’autorité compétente le constate par voie de décision.59
 Art. 42c60
 
 51
@@ -1650,7 +1641,7 @@ c.
 
 si la nouvelle utilisation ne contrevient à aucune autre loi fédérale;
 
-d. à f.62 …
+d. à f.62 ...
 2 La surface utilisée pour un usage non conforme à l’affectation de la zone peut être
 
 agrandie de 30 %, les agrandissements effectués à l’intérieur du volume bâti existant
@@ -1711,10 +1702,9 @@ Section 764
 Mention au registre foncier
 
 Art. 44
-1 L’autorité cantonale compétente qui octroie une autorisation relative à une cons-
-
-truction ou à une installation hors de la zone à bâtir fait porter au registre foncier les
+1 L’autorité cantonale compétente qui octroie une autorisation relative à une construction ou à une installation hors de la zone à bâtir fait porter au registre foncier les
 mentions suivantes concernant le bien-fonds touché:
+
 a.
 
 l’existence d’une activité accessoire non agricole (art. 24b LAT);
@@ -1798,7 +1788,6 @@ Rapport à l’intention de l’autorité cantonale chargée de l’approbation
 des plans
 
 1 L’autorité qui établit les plans d’affectation fournit à l’autorité cantonale chargée
-
 d’approuver ces plans (art. 26, al. 1, LAT), un rapport démontrant leur conformité
 aux buts et aux principes de l’aménagement du territoire (art. 1 et 3 LAT), ainsi que
 la prise en considération adéquate des observations émanant de la population (art. 4,
@@ -1868,7 +1857,7 @@ Art. 51
 
 Modification du droit en vigueur
 
-…73
+...73
 Art. 52
 
 Dispositions transitoires
@@ -1877,9 +1866,8 @@ Dispositions transitoires
 
 nance et de la modification du 20 mars 199874 de la loi fédérale sur l’aménagement
 du territoire sont soumises au nouveau droit.
-2 Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nou-
+2 Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nouveau droit est plus favorable au requérant.
 
-veau droit est plus favorable au requérant.
 Art. 52a75
 
 Dispositions transitoires relatives à la modification du 2 avril 2014
@@ -1941,9 +1929,9 @@ de l’adaptation du plan directeur.
 5 La désignation des cantons prévue à l’art. 38a, al. 5, 2e phrase, LAT se fait à
 l’échéance du délai sous forme d’annexe à la présente ordonnance.
 6 Tant que le plan directeur incluant les objets désignés conformément à l’art. 32b,
+
 let. f, n’a pas été approuvé par la Confédération, le gouvernement cantonal peut fixer
 provisoirement par décision simple la liste des biens culturels d’importance cantonale, avec un effet de cinq ans au plus à compter de l’entrée en vigueur de la présente modification.
-
 Art. 53
 
 Entrée en vigueur
@@ -1973,19 +1961,21 @@ Canton de Genève
 
 2.
 
-Canton de Lucerne, tant que la modification du 9 septembre 2019 de la loi
-du 7 mars 1989 sur l’aménagement et les constructions du canton de Lucerne (Planungs- und Baugesetz [PBG; SRL 735]) n’est pas entrée en vigueur
+...
 
 3.
 
-Canton de Schwyz
+Canton de Schwyz, tant que la modification du 23 octobre 2019 de la loi du
+14 mai 1987 sur l’aménagement et les constructions du canton de Schwyz
+(Planungs- und Baugesetz [PBG; SRSZ 400.100]) n’est pas entrée en vigueur
 
 4.
 
 Canton de Zurich
 
-Introduite par le ch. I de l’O du 10 avr. 2019 (RO 2019 1309). Mise à jour par le ch. I de
-l’O du 13 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3565).
+Introduite par le ch. I de l’O du 10 avr. 2019 (RO 2019 1309). Mise à jour par le ch. I des
+O du 13 nov. 2019 (RO 2019 3565) et du 29 janv. 2020, en vigueur depuis le
+1er mars 2020 (RO 2020 405).
 
 29
 
