@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)"
 short: "LPAmb"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20180101-it-pdf-a.pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20200301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20200301-it-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dell’ambiente
 814.01
 
 (Legge sulla protezione dell’ambiente, LPAmb1)
-del 7 ottobre 1983 (Stato 1° gennaio 2018)
+del 7 ottobre 1983 (Stato 1° marzo 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 74 capoverso 1 della Costituzione federale2;3
@@ -107,9 +107,7 @@ Definizioni
 radiazioni, gli inquinamenti delle acque o altri interventi su corsi d’acqua, il deterioramento del suolo, le modificazioni del materiale genetico di organismi o le modificazioni della diversità biologica, prodotti dalla costruzione o dall’esercizio di
 impianti, dall’utilizzazione di sostanze, organismi o rifiuti, oppure dalla coltivazione
 del suolo.10
-2 Gli inquinamenti atmosferici, il rumore, le vibrazioni e le radiazioni sono, all’usci-
-
-ta da un impianto, definiti emissioni e, nel luogo di impatto, immissioni.
+2 Gli inquinamenti atmosferici, il rumore, le vibrazioni e le radiazioni sono, all’uscita da un impianto, definiti emissioni e, nel luogo di impatto, immissioni.
 3 Per inquinamenti atmosferici s’intendono le alterazioni delle condizioni naturali
 
 dell’aria dovute, segnatamente, a fumo, fuliggine, polvere, gas, aerosol, vapori,
@@ -143,25 +141,20 @@ L sulla protezione dell’ambiente
 biologiche delle caratteristiche naturali del suolo. Per suolo si intende soltanto lo
 strato superficiale di terra, in quanto mobile e adatto alla crescita delle piante.12
 5 Per sostanze s’intendono gli elementi chimici e i loro composti allo stato naturale o
-
 ottenuti mediante un processo produttivo. Sono loro equiparati i preparati (composti,
 miscele, soluzioni) e gli oggetti che contengono tali sostanze.13
 5bis Per organismi si intendono le unità biologiche cellulari o acellulari capaci di
 riprodursi o di trasmettere materiale genetico. Sono loro equiparati le combinazioni e
 gli oggetti che contengono tali unità.14
-5ter Gli organismi modificati mediante la tecnologia genetica (organismi genetica-
-
-mente modificati) sono organismi il cui materiale genetico è stato modificato in un
+5ter Gli organismi modificati mediante la tecnologia genetica (organismi geneticamente modificati) sono organismi il cui materiale genetico è stato modificato in un
 modo non ottenibile naturalmente mediante incroci o ricombinazioni naturali.15
 5quater Gli organismi patogeni sono organismi che possono causare malattie.16
 6 Per rifiuti si intendono le cose mobili delle quali il detentore si libera o che devono
-
 essere smaltite nell’interesse pubblico.17
 6bis Lo smaltimento dei rifiuti comprende il loro riciclaggio o deposito definitivo
 nonché le operazioni preliminari di raccolta, trasporto, deposito provvisorio e trattamento. Per trattamento si intende qualsiasi modificazione fisica, biologica o chimica
 dei rifiuti.18
 6ter Per utilizzazione si intende qualsiasi attività relativa a sostanze, organismi o
-
 rifiuti, segnatamente la produzione, l’importazione, l’esportazione, la messa in
 commercio, l’impiego, il deposito, il trasporto o lo smaltimento.19
 7 Per impianti s’intendono le costruzioni, le vie di comunicazione, altre installazioni
@@ -207,9 +200,7 @@ testo giusta il n. 4 dell’all. alla L del 21 mar. 2003 sull’ingegneria genet
 Protezione dell’equilibrio ecologico
 
 pericoli naturali, sulla conservazione della foresta, sulla caccia, sulla pesca, sull’ingegneria genetica, nonché sulla protezione del clima.20
-9 Per biocarburanti e biocombustibili si intendono i carburanti e i combustibili liqui-
-
-di o gassosi prodotti a partire da biomassa o da altri agenti energetici rinnovabili.21
+9 Per biocarburanti e biocombustibili si intendono i carburanti e i combustibili liquidi o gassosi prodotti a partire da biomassa o da altri agenti energetici rinnovabili.21
 22
 
 Art. 8
@@ -252,7 +243,7 @@ Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 1
 Introdotto dall’all. alla LF del 21 mar. 2014, in vigore dal 1° ago. 2016 con effetto sino al
 30 giu. 2020 (RU 2016 2661; FF 2013 4963 5007).
 Abrogato dal n. I della LF del 20 dic. 2006, con effetto dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
@@ -272,12 +263,10 @@ Esame dell’impatto sull’ambiente
 zione di impianti, l’autorità ne esamina il più presto possibile la compatibilità con le
 esigenze ecologiche.
 2 Sottostanno all’esame dell’impatto sull’ambiente gli impianti che possono gravare
-
 notevolmente sull’ambiente al punto da rendere presumibilmente necessaria l’adozione di misure specifiche al progetto o all’ubicazione al fine di garantire l’osservanza delle prescrizioni sulla protezione dell’ambiente.
-3 Il Consiglio federale designa i tipi di impianto che sottostanno all’esame dell’im-
-
-patto sull’ambiente; può determinare valori soglia a partire dai quali si deve procedere all’esame. Esamina periodicamente i tipi di impianto e i valori soglia e, se del
+3 Il Consiglio federale designa i tipi di impianto che sottostanno all’esame dell’impatto sull’ambiente; può determinare valori soglia a partire dai quali si deve procedere all’esame. Esamina periodicamente i tipi di impianto e i valori soglia e, se del
 caso, li adegua.
+
 Art. 10b
 
 Rapporto sull’impatto ambientale
@@ -288,9 +277,10 @@ intende progettare, costruire o modificare un impianto che sottostà
 all’esame dell’impatto sull’ambiente deve sottoporre all’autorità competente un
 rapporto sull’impatto ambientale. Tale rapporto costituisce la base per l’esame.
 
-2 Il rapporto contiene tutti i dati necessari per valutare il progetto secondo le prescrizioni sulla protezione dell’ambiente. È allestito secondo le direttive dei servizi della
-protezione dell’ambiente e comprende i seguenti punti:
+2 Il rapporto contiene tutti i dati necessari per valutare il progetto secondo le prescri-
 
+zioni sulla protezione dell’ambiente. È allestito secondo le direttive dei servizi della
+protezione dell’ambiente e comprende i seguenti punti:
 a.
 
 lo stato iniziale;
@@ -305,8 +295,8 @@ il carico inquinante presumibile dopo l’esecuzione del progetto.
 
 accerta in modo esaustivo gli effetti sull’ambiente e le necessarie misure di protezione ambientale, i risultati valgono come rapporto sull’impatto ambientale.
 4 L’autorità competente può esigere informazioni o spiegazioni complementari. Può
-
 far eseguire perizie; dà agli interessati la possibilità di esprimersi in via preliminare.
+
 Art. 10c
 
 Valutazione del rapporto
@@ -318,7 +308,7 @@ propongono all’autorità competente per la decisione le misure da prendere. Il
 27
 
 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Nuovo testo giusta l’art. 2 n. 1 del DF del 27 set. 2013 (Convenzione di Aarhus), in
 vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
 
@@ -329,10 +319,10 @@ vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
 Protezione dell’equilibrio ecologico
 
 2 Nel caso di raffinerie, fabbriche di alluminio, centrali termiche o grandi torri di
-
 raffreddamento, l’autorità competente sente l’Ufficio federale dell’ambiente (Ufficio
 federale). Il Consiglio federale può estendere l’obbligo di consultazione ad altri
 impianti.
+
 Art. 10d
 
 Pubblicità del rapporto
@@ -370,9 +360,8 @@ del segreto; il segreto di fabbricazione e d’affari è in ogni caso protetto.
 
 ti. Informano la popolazione su quale debba essere un comportamento rispettoso
 dell’ambiente e raccomandano misure atte a ridurre il carico inquinante.
-4 Se possibile, le informazioni ambientali sono messe a disposizione come dati digi-
+4 Se possibile, le informazioni ambientali sono messe a disposizione come dati digitali aperti.
 
-tali aperti.
 Art. 10f
 
 Rapporti sull’ambiente
@@ -398,9 +387,7 @@ Principio di trasparenza per le informazioni ambientali
 
 ufficiali, nonché a informazioni concernenti l’ambiente nell’ambito delle prescrizioni energetiche, e di ottenere informazioni sul contenuto di tali documenti da parte
 delle autorità.
-2 Per quanto riguarda le autorità federali, il diritto di accesso è disciplinato dalla leg-
-
-ge del 17 dicembre 200429 sulla trasparenza (LTras). L’articolo 23 LTras si applica
+2 Per quanto riguarda le autorità federali, il diritto di accesso è disciplinato dalla legge del 17 dicembre 200429 sulla trasparenza (LTras). L’articolo 23 LTras si applica
 esclusivamente ai documenti che contengono informazioni secondo il capoverso 1 in
 relazione a impianti nucleari.
 3 Il diritto di consultare i documenti si applica anche alle corporazioni di diritto
@@ -544,14 +531,13 @@ Facilitazioni nel singolo caso
 
 porzionato, le autorità accordano facilitazioni.
 2 I valori limite delle immissioni per inquinamenti atmosferici, come pure il valore
-
 d’allarme per le immissioni foniche, non devono tuttavia essere superati.31
+
 Art. 18
 
 Trasformazione ed ampliamento di impianti bisognosi di risanamento
 
 1 Un impianto bisognoso di risanamento può essere trasformato o ampliato soltanto
-
 se viene contemporaneamente risanato.
 2 Le facilitazioni previste all’articolo 17 possono essere limitate o soppresse.
 
@@ -645,7 +631,6 @@ Costruzione di impianti fissi
 prodotte non superano da sole i valori di pianificazione nelle vicinanze; l’autorità
 che rilascia i permessi può esigere una valutazione preventiva del rumore.
 2 Se l’impianto è d’interesse pubblico preponderante, in particolare dal profilo della
-
 pianificazione del territorio, e se l’osservanza dei valori di pianificazione costituisce
 un onere sproporzionato per la realizzazione del progetto, possono essere accordate
 
@@ -666,6 +651,7 @@ L sulla protezione dell’ambiente
 facilitazioni.34 In tal caso, riservato il capoverso 3, i valori limite delle immissioni
 non devono però essere superati.
 3 Se, nella costruzione di nuove strade, aeroporti, impianti ferroviari o altri impianti
+
 fissi pubblici o concessionati, i valori limite delle immissioni non possono essere
 rispettati mediante misure alla fonte, gli edifici esposti al rumore devono essere
 protetti con finestre insonorizzate o analoghe misure edili a spese del proprietario
@@ -790,8 +776,9 @@ nell’ambiente a titolo sperimentale (art. 29c), né di mettere in commercio in
 un impiego nell’ambiente (art. 29d) deve adottare tutte le misure di confinamento
 necessarie, tenuto conto in particolare della pericolosità degli organismi per l’uomo
 e per l’ambiente.
+2 Il Consiglio federale subordina a notifica o autorizzazione l’utilizzazione di organi-
 
-2 Il Consiglio federale subordina a notifica o autorizzazione l’utilizzazione di organismi patogeni.
+smi patogeni.
 3 Per determinati organismi patogeni e attività può prevedere deroghe all’obbligo di
 
 notifica o autorizzazione oppure agevolazioni se, in base allo stato delle conoscenze
@@ -852,10 +839,10 @@ autonomo.
 3 Gli organismi patogeni possono essere messi in commercio in vista di un impiego
 nell’ambiente soltanto previa autorizzazione della Confederazione.
 4 Il Consiglio federale stabilisce le esigenze e la procedura nonché l’informazione
-
 del pubblico. Per determinati organismi patogeni può prevedere deroghe all’obbligo
 d’autorizzazione o agevolazioni se, in base allo stato delle conoscenze scientifiche o
 all’esperienza, è esclusa una violazione dei principi di cui all’articolo 29a.
+
 Art. 29dbis42
 
 Procedura d’opposizione
@@ -864,6 +851,7 @@ Procedura d’opposizione
 
 capoverso 3 e 29f capoverso 2 lettera b sono pubblicate nel Foglio federale dall’autorità che rilascia l’autorizzazione e depositate pubblicamente per 30 giorni.
 2 Chi ha qualità di parte secondo le prescrizioni della legge federale del 20 dicembre
+
 196843 sulla procedura amministrativa può, durante il termine di deposito, fare
 opposizione presso l’autorità competente in materia di autorizzazione. Se non fa
 opposizione, è escluso dal seguito della procedura.
@@ -943,18 +931,20 @@ federale d’etica per la biotecnologia nel settore non umano (art. 22 e 23 dell
 21 mar. 200344 sull’ingegneria genetica) prestano consulenza al Consiglio federale
 per l’elaborazione delle prescrizioni e per l’esecuzione delle disposizioni sugli
 organismi.
+Art. 29h45
 
 44
+45
 
 14
 
 RS 814.91
+Abrogato dall’art. 2 n. 1 del DF del 27 set. 2013 (Convenzione di Aarhus), con effetto dal
+1° giu. 2014 (RU 2014 1021; FF 2012 3841).
 
 L sulla protezione dell’ambiente
 
 814.01
-
-Art. 29h45
 
 Capitolo 4:46 Rifiuti
 Sezione 1: Prevenzione e smaltimento dei rifiuti
@@ -1011,16 +1001,18 @@ prelevare un deposito minimo e rimborsarlo al momento della ripresa.
 3 Il Consiglio federale può provvedere a istituire una cassa di compensazione dei
 
 depositi e prescrivere, in particolare, che:
-a.
 
-45
 46
+
+a.
 
 chi mette in commercio prodotti gravati da un deposito versi alla cassa le
 somme eccedenti derivanti dalla riscossione del deposito;
 
-Abrogato dall’art. 2 n. 1 del DF del 27 set. 2013 (Convenzione di Aarhus), con effetto dal
-1° giu. 2014 (RU 2014 1021; FF 2012 3841).
+b.
+
+dette eccedenze servano a coprire le perdite derivanti dal rimborso del deposito e a promuovere la riconsegna dei prodotti gravati da deposito.
+
 Originario Cap. 3. Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal
 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 
@@ -1028,11 +1020,7 @@ Originario Cap. 3. Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigo
 
 814.01
 
-b.
-
 Protezione dell’equilibrio ecologico
-
-dette eccedenze servano a coprire le perdite derivanti dal rimborso del deposito e a promuovere la riconsegna dei prodotti gravati da deposito.
 
 Art. 30c
 
@@ -1046,9 +1034,8 @@ nell’acqua.
 
 mento di rifiuti naturali provenienti dai boschi, dai campi e dai giardini, se non ne
 risultano immissioni eccessive.
-3 Il Consiglio federale può emanare ulteriori prescrizioni sul trattamento di deter-
+3 Il Consiglio federale può emanare ulteriori prescrizioni sul trattamento di determinati rifiuti.
 
-minati rifiuti.
 Art. 30d
 
 Riciclaggio
@@ -1068,10 +1055,9 @@ Art. 30e
 Deposito definitivo
 
 1 I rifiuti possono essere depositati definitivamente soltanto in discarica.
-2 Chi intende sistemare o gestire una discarica dev’essere in possesso di un’autoriz-
-
-zazione del Cantone; questa gli è accordata soltanto se dimostra che la discarica è
+2 Chi intende sistemare o gestire una discarica dev’essere in possesso di un’autorizzazione del Cantone; questa gli è accordata soltanto se dimostra che la discarica è
 necessaria. Nell’autorizzazione sono descritti i rifiuti che è permesso depositare.
+
 Art. 30f
 
 Traffico di rifiuti speciali
@@ -1095,10 +1081,6 @@ b.
 possono essere consegnati all’interno della Svizzera soltanto alle imprese in
 possesso di un’autorizzazione ai sensi della lettera d;
 
-L sulla protezione dell’ambiente
-
-814.01
-
 c.
 
 possono essere esportati soltanto previa autorizzazione dell’Ufficio federale;
@@ -1108,10 +1090,14 @@ d.
 possono essere ritirati o importati soltanto dalle imprese in possesso di
 un’autorizzazione del Cantone.
 
+L sulla protezione dell’ambiente
+
+814.01
+
 3 Dette autorizzazioni sono accordate se è garantito uno smaltimento dei rifiuti con-
 
 forme alle esigenze ecologiche.
-4 …47
+4 ...47
 
 Art. 30g
 
@@ -1120,7 +1106,7 @@ Traffico di altri rifiuti
 1 Il Consiglio federale può emanare prescrizioni sul traffico di altri rifiuti secondo
 
 l’articolo 30f capoversi 1 e 2 se non è garantito uno smaltimento conforme alle esigenze ecologiche.
-2 …48
+2 ...48
 
 Art. 30h
 
@@ -1157,6 +1143,15 @@ derazione. Se la mediazione della Confederazione non porta ad un accordo, il Con
 
 48
 
+a.
+
+definire le zone di provenienza e gli impianti ai quali devono essere consegnati i rifiuti perché vi siano trattati, riciclati o depositati definitivamente
+(comprensori di raccolta);
+
+b.
+
+determinare l’ubicazione degli impianti per i rifiuti;
+
 Abrogato dal n. I 2 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
 delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
 FF 2007 309).
@@ -1168,18 +1163,9 @@ FF 2007 309).
 
 814.01
 
-Protezione dell’equilibrio ecologico
-
-a.
-
-definire le zone di provenienza e gli impianti ai quali devono essere consegnati i rifiuti perché vi siano trattati, riciclati o depositati definitivamente
-(comprensori di raccolta);
-
-b.
-
-determinare l’ubicazione degli impianti per i rifiuti;
-
 c.
+
+Protezione dell’equilibrio ecologico
 
 mettere a disposizione di altri Cantoni impianti idonei per i rifiuti; se necessario disciplina la ripartizione delle spese.
 
@@ -1203,7 +1189,9 @@ Art. 31c
 Smaltimento degli altri rifiuti
 
 1 Il detentore deve smaltire gli altri rifiuti. Può incaricare terzi dello smaltimento.
-2 Se necessario i Cantoni facilitano lo smaltimento di questi rifiuti con provvedimenti adeguati. In particolare possono definire comprensori di raccolta.
+2 Se necessario i Cantoni facilitano lo smaltimento di questi rifiuti con provvedi-
+
+menti adeguati. In particolare possono definire comprensori di raccolta.
 3 Se lo smaltimento di questi rifiuti richiede in tutta la Svizzera solo pochi compren-
 
 sori di raccolta, il Consiglio federale può definire questi comprensori.
@@ -1220,19 +1208,7 @@ rifiuti per i quali il Consiglio federale regola altrimenti l’onere delle spes
 
 fare all’obbligo di cui al capoverso 1, le spese dello smaltimento sono sostenute dai
 Cantoni.
-
-49
-
-18
-
-Nuovo testo giusta il n. II della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
-(RU 1997 2243; FF 1996 IV 1041).
-
-L sulla protezione dell’ambiente
-
 Art. 32a50
-
-814.01
 
 Finanziamento dello smaltimento dei rifiuti urbani
 
@@ -1241,6 +1217,20 @@ Finanziamento dello smaltimento dei rifiuti urbani
 siffatto smaltimento sia stato loro attribuito, siano finanziati mediante emolumenti o
 altre tasse conformemente al principio di causalità. L’ammontare delle tasse è fissato
 tenendo conto in particolare:
+49
+50
+
+18
+
+Nuovo testo giusta il n. II della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
+(RU 1997 2243; FF 1996 IV 1041).
+Introdotto dal n. II della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243;
+FF 1996 IV 1041).
+
+L sulla protezione dell’ambiente
+
+814.01
+
 a.
 
 del tipo e della quantità dei rifiuti consegnati;
@@ -1264,7 +1254,6 @@ degli investimenti pianificati per la manutenzione, il risanamento e la sostituz
 per l’ottimizzazione del loro esercizio.
 
 2 Se l’introduzione di tasse a copertura dei costi e conformi al principio di causalità
-
 dovesse pregiudicare uno smaltimento ecologico dei rifiuti urbani, detto smaltimento
 può, se necessario, essere finanziato in altro modo.
 3 I detentori degli impianti per i rifiuti devono costituire le necessarie riserve finan-
@@ -1288,26 +1277,8 @@ finanziare lo smaltimento dei rifiuti ad opera di privati o di enti di diritto p
 simo e minimo della tassa. Entro questi limiti, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni52 stabilisce l’ammontare
 della tassa.
 3 Il Consiglio federale regola le modalità di riscossione e di impiego della tassa. Può
-
 prescrivere in particolare che chi mette in commercio i prodotti informi con mezzi
 adeguati il consumatore circa l’ammontare della tassa.
-
-50
-51
-52
-
-Introdotto dal n. II della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243;
-FF 1996 IV 1041).
-Originario art. 32a.
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
-mod. è tenuto conto in tutto il presente testo.
-
-19
-
-814.01
-
-Protezione dell’equilibrio ecologico
 
 Art. 32b
 
@@ -1319,6 +1290,21 @@ la chiusura, gli interventi ulteriori e il risanamento, mediante accantonamento,
 2 Il titolare della discarica che si fa garante deve notificare ogni anno all’autorità
 
 l’ammontare della garanzia.
+
+51
+52
+
+Originario art. 32a.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
+mod. è tenuto conto in tutto il presente testo.
+
+19
+
+814.01
+
+Protezione dell’equilibrio ecologico
+
 3 Il terzo che si porta garante deve notificare all’autorità l’esistenza, la sospensione o
 
 la cessazione della garanzia. Il Consiglio federale può prevedere che la garanzia sia
@@ -1366,17 +1352,6 @@ zione della cosa. Si applica la procedura civile corrispondente.
 
 2021.
 
-53
-
-20
-
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° nov. 2006 (RU 2006 2677;
-FF 2003 4341 4376).
-
-L sulla protezione dell’ambiente
-
-814.01
-
 Sezione 4:54 Risanamento di siti inquinati
 Art. 32c
 
@@ -1389,9 +1364,24 @@ esiste il pericolo concreto che tali effetti si producano. Il Consiglio federale
 emanare prescrizioni sulla necessità del risanamento, come pure sugli obiettivi e
 l’urgenza dello stesso.
 2 I Cantoni allestiscono un catasto dei siti inquinati accessibile al pubblico.
-3 Essi possono eseguire direttamente l’esame, la sorveglianza e il risanamento dei
 
+53
+54
+
+20
+
+Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° nov. 2006 (RU 2006 2677;
+FF 2003 4341 4376).
+Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° nov. 2006
+(RU 2006 2677; FF 2003 4341 4376).
+
+L sulla protezione dell’ambiente
+
+814.01
+
+3 Essi possono eseguire direttamente l’esame, la sorveglianza e il risanamento dei
 siti inquinati o affidarne l’incarico a terzi se:
+
 a.
 
 è necessario per prevenire un effetto nocivo imminente;
@@ -1418,14 +1408,15 @@ comportamento, ha reso necessario il provvedimento. Chi è coinvolto soltanto qu
 detentore del sito non sopporta alcuna spesa se non poteva essere a conoscenza
 dell’inquinamento nemmeno applicando la diligenza necessaria.
 3 L’ente pubblico competente assume la parte delle spese dei responsabili che non
+
 possono essere individuati o che risultano insolventi.
 4 L’autorità emana una decisione in merito alla ripartizione delle spese se uno dei
 
 responsabili lo richiede o se essa stessa esegue il provvedimento.
 5 Se l’esame di un sito iscritto o suscettibile d’iscrizione nel catasto (art. 32c cpv. 2)
-
 rivela che il sito non è inquinato, l’ente pubblico competente assume le spese dei
 provvedimenti d’esame necessari.
+
 Art. 32dbis 55
 
 Garanzia della copertura dei costi
@@ -1434,23 +1425,7 @@ Garanzia della copertura dei costi
 
 della sua parte presumibile di costi per l’esame, la sorveglianza e il risanamento se
 da un sito inquinato sono prevedibili effetti dannosi o molesti.
-
-54
-55
-
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° nov. 2006
-(RU 2006 2677; FF 2003 4341 4376).
-Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° nov. 2013, i cpv. 3 e 4
-entrano in vigore il 1° lug. 2014 (RU 2013 3241; FF 2012 8255 8267).
-
-21
-
-814.01
-
-Protezione dell’equilibrio ecologico
-
 2 L’ammontare della garanzia è fissato tenendo conto in particolare dell’estensione,
-
 del tipo e della gravità dell’inquinamento. Esso viene adeguato quando il miglioramento dello stato delle conoscenze lo giustifica.
 3 L’alienazione o la divisione di un fondo sul quale si trova un sito iscritto nel cata-
 
@@ -1471,6 +1446,17 @@ sussiste un interesse pubblico preponderante all’alienazione o alla divisione.
 4 L’autorità cantonale può far menzionare nel Registro fondiario che il sito in que-
 
 stione è iscritto nel catasto.
+55
+
+Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° nov. 2013, i cpv. 3 e 4
+entrano in vigore il 1° lug. 2014 (RU 2013 3241; FF 2012 8255 8267).
+
+21
+
+814.01
+
+Protezione dell’equilibrio ecologico
+
 Art. 32e
 
 Tasse per il finanziamento dei provvedimenti
@@ -1488,8 +1474,8 @@ colui che esporta rifiuti in vista del deposito definitivo versi alla Confederaz
 1bis Per le discariche nelle quali sono depositati in modo definitivo esclusivamente
 rifiuti non inquinati una tassa può essere prescritta soltanto se è necessaria per promuovere il riciclaggio di tali rifiuti.56
 2 Il Consiglio federale stabilisce le aliquote delle tasse tenendo conto in particolare
-dei costi prevedibili nonché del tipo di discarica. L’aliquota non può superare:
 
+dei costi prevedibili nonché del tipo di discarica. L’aliquota non può superare:
 a.
 
 per i rifiuti depositati definitivamente in Svizzera:
@@ -1507,23 +1493,6 @@ all’indice nazionale dei prezzi al consumo.58
 3 La Confederazione utilizza il ricavato delle tasse esclusivamente per indennizzare
 
 le spese risultanti dai seguenti provvedimenti:59
-56
-57
-58
-
-22
-
-Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015 (RU 2015 865;
-FF 2014 3151 3163).
-Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
-(RU 2015 865; FF 2014 3151 3163).
-Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015 (RU 2015 865;
-FF 2014 3151 3163).
-
-L sulla protezione dell’ambiente
-
-814.01
-
 a.
 
 l’allestimento dei catasti dei siti inquinati, qualora ai loro detentori sia stata
@@ -1539,10 +1508,39 @@ urbani;
 
 c.61 l’esame, la sorveglianza e il risanamento di siti inquinati negli impianti di
 tiro che non perseguono essenzialmente fini commerciali, se:
-1. nel caso di siti ubicati nelle zone di protezione delle acque sotterranee,
+56
+57
+58
+59
+60
+
+22
+
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015 (RU 2015 865;
+FF 2014 3151 3163).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
+(RU 2015 865; FF 2014 3151 3163).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015 (RU 2015 865;
+FF 2014 3151 3163).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
+(RU 2015 865; FF 2014 3151 3163).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
+(RU 2015 865; FF 2014 3151 3163).
+
+L sulla protezione dell’ambiente
+
+814.01
+
+1.
+
+nel caso di siti ubicati nelle zone di protezione delle acque sotterranee,
 non sono più stati depositati rifiuti dopo il 31 dicembre 2012,
-2. nel caso di altri siti, non sono più stati depositati rifiuti dopo il
-31 dicembre 2020;
+2.62 nel caso di altri siti, dopo il 31 dicembre 2020 non sono più stati depositati rifiuti o soltanto quelli di una manifestazione di tiro storico o di tiro
+in campagna che si svolge al massimo una volta all’anno e che si tiene
+regolarmente nello stesso sito da prima del 31 dicembre 2020;
+
+cbis.63 provvedimenti di protezione adeguati come l’installazione di parapalle in
+occasione di manifestazioni di tiro storico e di tiro in campagna che si svolgono al massimo una volta all’anno e che si tengono regolarmente nello stesso sito da prima del 31 dicembre 2020;
 d.
 
 l’esame di siti che risultano non inquinati (art. 32d cpv. 5).
@@ -1555,29 +1553,34 @@ a.
 forfetariamente a 500 franchi per sito per le indennità di cui al capoverso 3
 lettera a;
 
-b.62 per le indennità di cui al capoverso 3 lettera b:
+b.64 per le indennità di cui al capoverso 3 lettera b:
 1. al 40 per cento dei costi computabili se nel sito non sono più stati depositati rifiuti dopo il 1° febbraio 1996,
-2.63 al 30 per cento dei costi computabili se nel sito sono stati depositati
+2.65 al 30 per cento dei costi computabili se nel sito sono stati depositati
 rifiuti anche dopo il 1° febbraio 1996, ma non oltre il 31 gennaio 2001;
-c.64 per le indennità di cui al capoverso 3 lettera c:
+c.66 per le indennità di cui al capoverso 3 lettera c:
 1. forfettariamente a 8000 franchi per bersaglio nel caso di impianti di tiro
 a 300 m,
 2. al 40 per cento dei costi computabili nel caso degli altri impianti di tiro;
-d.65 per le indennità di cui al capoverso 3 lettera d, al 40 per cento dei costi computabili.66
-59
-60
+d.67 per le indennità di cui al capoverso 3 lettera d, al 40 per cento dei costi computabili.68
+5 Il Consiglio federale emana prescrizioni sulla procedura di prelievo della tassa,
+
+sulle indennità nonché sui costi computabili.
+
 61
 62
 63
 64
 65
+66
+67
+68
 
-Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
-(RU 2015 865; FF 2014 3151 3163).
-Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
-(RU 2015 865; FF 2014 3151 3163).
 Nuovo testo giusta il n. I della LF del 20 mar. 2009 (Indennità per il risanamento di
 impianti di tiro), in vigore dal 1° ott. 2009 (RU 2009 4739; FF 2008 7931 7941).
+Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° mar. 2020
+(RU 2020 513, FF 2019 2739 2751).
+Introdotto dal n. I della LF del 27 set. 2019, in vigore dal 1° mar. 2020
+(RU 2020 513, FF 2019 2739 2751).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
 (RU 2015 865; FF 2014 3151 3163).
 Vedi anche l’art. 65a.
@@ -1585,6 +1588,8 @@ Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 201
 (RU 2015 865; FF 2014 3151 3163).
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015 (RU 2015 865;
 FF 2014 3151 3163).
+Nuovo testo giusta il n. I della LF del 20 mar. 2009 (Indennità per il risanamento di
+impianti di tiro), in vigore dal 1° ott. 2009 (RU 2009 4739; FF 2008 7931 7941).
 
 23
 
@@ -1592,14 +1597,11 @@ FF 2014 3151 3163).
 
 Protezione dell’equilibrio ecologico
 
-5 Il Consiglio federale emana prescrizioni sulla procedura di prelievo della tassa,
-
-sulle indennità nonché sui costi computabili.
 6 Il diritto cantonale può prevedere tasse cantonali per finanziare l’esame, la sorve-
 
 glianza e il risanamento dei siti inquinati.
 
-Capitolo 5:67 Deterioramento del suolo
+Capitolo 5:69 Deterioramento del suolo
 Art. 33
 
 Misure contro il deterioramento del suolo
@@ -1607,9 +1609,9 @@ Misure contro il deterioramento del suolo
 1 Le misure intese a conservare a lungo termine la fertilità del suolo proteggendolo
 
 da deterioramenti di natura chimica o biologica figurano nelle prescrizioni esecutive
-della legge federale del 24 gennaio 199168 sulla protezione delle acque, nonché nelle
+della legge federale del 24 gennaio 199170 sulla protezione delle acque, nonché nelle
 prescrizioni esecutive sulla protezione contro le catastrofi, sulla lotta contro l’inquinamento atmosferico, sull’utilizzazione di sostanze e organismi, sui rifiuti e sulle
-tasse d’incentivazione.69
+tasse d’incentivazione.71
 2 Un suolo può essere deteriorato nella sua struttura fisica soltanto nella misura in
 
 cui il pregiudizio che ne deriva alla sua fertilità non è durevole; questa disposizione
@@ -1622,24 +1624,25 @@ Ulteriori misure in caso di suoli deteriorati
 1 Se la fertilità del suolo in determinate regioni non è più garantita a lungo termine, i
 
 Cantoni, d’intesa con la Confederazione, inaspriscono nella necessaria misura le prescrizioni sulle esigenze relative alla dispersione delle acque di scarico, sulle limitazioni delle emissioni di impianti, sull’impiego di sostanze e organismi o sul deterioramento fisico del suolo.
-2 Se il deterioramento del suolo mette in pericolo l’uomo, la fauna o la flora, i Can-
-
-toni limitano, nella necessaria misura, l’utilizzazione del suolo.
+2 Se il deterioramento del suolo mette in pericolo l’uomo, la fauna o la flora, i Cantoni limitano, nella necessaria misura, l’utilizzazione del suolo.
 3 Per i suoli destinati ad essere utilizzati a scopo orticolo, agricolo o forestale nei
 
 quali non è possibile una coltivazione conforme agli usi locali senza mettere in pericolo l’uomo, la fauna o la flora, i Cantoni ordinano provvedimenti atti a ridurre il
 deterioramento del suolo almeno in misura tale da permettere una coltivazione non
 pericolosa.
+Art. 35
 
-66
-67
-68
+Valori indicativi e valori di risanamento applicabili ai suoli deteriorati
+
+1 Per valutare il deterioramento del suolo, il Consiglio federale può fissare valori
+indicativi e valori di risanamento.
+
 69
+70
+71
 
 24
 
-Nuovo testo giusta il n. I della LF del 20 mar. 2009 (Indennità per il risanamento di
-impianti di tiro), in vigore dal 1° ott. 2009 (RU 2009 4739; FF 2008 7931 7941).
 Originario Cap. 4. Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal
 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 RS 814.20
@@ -1648,15 +1651,8 @@ in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 
 L sulla protezione dell’ambiente
 
-Art. 35
-
 814.01
 
-Valori indicativi e valori di risanamento applicabili ai suoli deteriorati
-
-1 Per valutare il deterioramento del suolo, il Consiglio federale può fissare valori
-
-indicativi e valori di risanamento.
 2 I valori indicativi definiscono il grado di deterioramento oltre il quale, in base alle
 
 attuali conoscenze scientifiche o all’esperienza, la fertilità del suolo non è più garantita a lungo termine.
@@ -1665,7 +1661,7 @@ attuali conoscenze scientifiche o all’esperienza, la fertilità del suolo non 
 alle attuali conoscenze scientifiche o all’esperienza, determinate utilizzazioni non
 sono più possibili senza mettere in pericolo l’uomo, la fauna o la flora.
 
-Capitolo 6:70 Tasse d’incentivazione
+Capitolo 6:72 Tasse d’incentivazione
 Art. 35a
 
 Composti organici volatili
@@ -1706,9 +1702,6 @@ disposizione.
 7 Il Consiglio federale fissa l’importo della tassa in base agli obiettivi di protezione
 
 dell’aria; in particolare tiene conto:
-
-70
-
 a.
 
 del carico che i composti organici volatili costituiscono per l’ambiente;
@@ -1720,6 +1713,16 @@ della loro pericolosità per l’ambiente;
 c.
 
 dei costi delle misure volte a limitarne gli effetti;
+
+d.
+
+del loro prezzo e del prezzo delle sostanze di sostituzione meno inquinanti.
+
+8 Il Consiglio federale introduce la tassa in modo graduale e fissa le date e la per-
+
+centuale di ciascuna tappa.
+72
+
 Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155;
 FF 1993 II 1213).
 
@@ -1727,15 +1730,8 @@ FF 1993 II 1213).
 
 814.01
 
-d.
-
 Protezione dell’equilibrio ecologico
 
-del loro prezzo e del prezzo delle sostanze di sostituzione meno inquinanti.
-
-8 Il Consiglio federale introduce la tassa in modo graduale e fissa le date e la per-
-
-centuale di ciascuna tappa.
 9 Il provento della tassa, compresi gli interessi e dopo deduzione delle spese d’esecu-
 
 zione, viene ripartito equamente tra la popolazione. Il Consiglio federale disciplina
@@ -1748,7 +1744,7 @@ Tenore di zolfo nell’olio da riscaldamento «extra leggero»
 1 Chi importa, fabbrica o estrae in territorio svizzero olio da riscaldamento «extra
 
 leggero» con un tenore di zolfo superiore allo 0,1 per cento (% massa), deve versare
-alla Confederazione una tassa d’incentivazione.71
+alla Confederazione una tassa d’incentivazione.73
 2 È esente dalla tassa l’olio da riscaldamento «extra leggero» con un tenore di zolfo
 
 superiore allo 0,1 per cento (% massa) in transito o esportato.
@@ -1776,23 +1772,27 @@ dei bisogni relativi all’approvvigionamento del Paese.
 zione, viene ripartito equamente tra la popolazione. Il Consiglio federale disciplina
 le modalità della ripartizione. Può incaricare della ripartizione i Cantoni, enti di
 diritto pubblico o privati.
-Art. 35bbis 72 Tenore di zolfo nella benzina e nel gasolio
+Art. 35bbis 74 Tenore di zolfo nella benzina e nel gasolio
 1 Chi importa, fabbrica o estrae in territorio svizzero benzina o gasolio con un tenore
 
 di zolfo superiore allo 0,001 per cento (% massa) deve versare alla Confederazione
 una tassa d’incentivazione.
 2 Sono esenti dalla tassa la benzina e il gasolio con un tenore di zolfo superiore allo
-
 0,001 per cento (% massa) in transito o esportati.
 3 L’importo della tassa è al massimo di 5 centesimi il litro, più il rincaro a decorrere
 
 dall’entrata in vigore della presente disposizione.
 4 Il Consiglio federale può fissare un importo diverso per la benzina e per il gasolio.
-71
-72
+5 Il Consiglio federale fissa altresì l’importo della tassa in base agli obiettivi di
+
+protezione dell’aria; in particolare tiene conto:
+a.
+73
+74
 
 26
 
+del carico che gli inquinamenti atmosferici costituiscono per l’ambiente;
 Nuovo testo giusta il n. 6 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
 minerali, in vigore dal 1° gen. 1997 (RU 1996 3371; FF 1995 III 137).
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4215;
@@ -1801,13 +1801,6 @@ FF 2002 5762).
 L sulla protezione dell’ambiente
 
 814.01
-
-5 Il Consiglio federale fissa altresì l’importo della tassa in base agli obiettivi di
-
-protezione dell’aria; in particolare tiene conto:
-a.
-
-del carico che gli inquinamenti atmosferici costituiscono per l’ambiente;
 
 b.
 
@@ -1836,9 +1829,9 @@ a.
 
 sui composti organici volatili, coloro che, al momento dell’importazione,
 sono tenuti a pagare il dazio in virtù della legge federale del 1° ottobre
-192573 sulle dogane nonché i fabbricanti e i produttori in territorio svizzero;
+192575 sulle dogane nonché i fabbricanti e i produttori in territorio svizzero;
 
-b.74 sull’olio da riscaldamento «extra leggero», sulla benzina e sul gasolio, coloro che, in virtù della legge federale del 21 giugno 199675 sull’imposizione
+b.76 sull’olio da riscaldamento «extra leggero», sulla benzina e sul gasolio, coloro che, in virtù della legge federale del 21 giugno 199677 sull’imposizione
 degli oli minerali (LIOm), sono soggetti all’imposta.
 2 Se il diritto all’esenzione dalla tassa può essere provato soltanto dopo la riscos-
 
@@ -1847,22 +1840,25 @@ modalità relative a tale prova e negare il rimborso della tassa se quest’ulti
 3 Il Consiglio federale definisce le procedure per la riscossione e il rimborso della
 
 tassa sui composti organici volatili. Se si tratta di importazione o di esportazione,
-valgono le relative disposizioni procedurali della legislazione doganale.76
+valgono le relative disposizioni procedurali della legislazione doganale.78
 3bis Per quanto riguarda l’importazione o l’esportazione, nonché la fabbricazione o
 l’estrazione in territorio svizzero di olio da riscaldamento «extra leggero», di benzina e di gasolio, valgono le procedure per la riscossione e il rimborso della tassa
-stabilite dalla LIOm.77
-73
+stabilite dalla LIOm.79
+4 Chi produce all’interno del Paese sostanze o organismi soggetti alla tassa deve
+dichiararli.
 
-74
 75
+
 76
 77
+78
+79
 
 [CS 6 475; RU 1956 639, 1959 1397 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
 1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
-all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
-18 mar. 2005 sulle dogane (RS 631.0).
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora art. 70 della L
+del 18 mar. 2005 sulle dogane (RS 631.0).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4215; FF 2002 5762).
 RS 641.61
@@ -1878,22 +1874,15 @@ vigore dal 1° gen. 2004 (RU 2003 4215; FF 2002 5762).
 
 Protezione dell’equilibrio ecologico
 
-4 Chi produce all’interno del Paese sostanze o organismi soggetti alla tassa deve
-
-dichiararli.
-
-Capitolo 7:78 Messa in commercio di biocarburanti e di biocombustibili
+Capitolo 7:80 Messa in commercio di biocarburanti e di biocombustibili
 Art. 35d
-1 Se biocarburanti e biocombustibili o miscele contenenti biocarburanti e biocombu-
-
-stibili che non soddisfano le esigenze di cui all’articolo 12b capoversi 1 e 3 della
-legge federale del 21 giugno 199679 sull’imposizione degli oli minerali sono messi
+1 Se biocarburanti e biocombustibili o miscele contenenti biocarburanti e biocombustibili che non soddisfano le esigenze di cui all’articolo 12b capoversi 1 e 3 della
+legge federale del 21 giugno 199681 sull’imposizione degli oli minerali sono messi
 in commercio in grande quantità, il Consiglio federale può prevedere che i biocarburanti e i biocombustibili da esso designati possano essere messi in commercio soltanto se soddisfano determinate esigenze ecologiche o sociali.
 2 È esonerato dall’obbligo di omologazione l’etanolo destinato alla combustione.
-3 Tenendo
-
-conto delle disposizioni della legislazione sull’imposizione degli oli
+3 Tenendo conto delle disposizioni della legislazione sull’imposizione degli oli
 minerali, il Consiglio federale stabilisce:
+
 a.
 
 le esigenze ecologiche o sociali che i biocarburanti e i biocombustibili soggetti a omologazione devono soddisfare;
@@ -1910,7 +1899,7 @@ Art. 36
 Competenze esecutive dei Cantoni
 
 Riservato l’articolo 41, l’esecuzione della presente legge incombe ai Cantoni.
-Art. 3780
+Art. 3782
 
 Prescrizioni esecutive cantonali
 
@@ -1919,9 +1908,9 @@ Le prescrizioni esecutive cantonali concernenti la protezione dalle catastrofi (
 la protezione acustica negli immobili (art. 20 e 21) e i rifiuti (art. 30–32, 32abis–32e),
 per essere valide, devono essere approvate dalla Confederazione.
 
-78
-79
 80
+81
+82
 
 28
 
@@ -1929,7 +1918,7 @@ Introdotto dall’all. alla LF del 21 mar. 2014, in vigore dal 1° ago. 2016 con
 30 giu. 2020 (RU 2016 2661; FF 2013 4963 5007).
 RS 641.61
 Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007
-(RU 2007 2701, 2012 2389; FF 2006 4777 4817).
+(RU 2007 2701, 2012 2389; FF 2005 4777 4817).
 
 L sulla protezione dell’ambiente
 
@@ -1942,6 +1931,7 @@ Vigilanza e coordinamento
 
 1 La Confederazione vigila sull’esecuzione della presente legge.
 2 Essa coordina le misure esecutive cantonali e quelle dei suoi propri istituti ed
+
 aziende.
 3 Il Consiglio federale determina i metodi d’esame, di misurazione e di calcolo.
 
@@ -1951,8 +1941,8 @@ Prescrizioni esecutive e accordi internazionali
 
 1 Il Consiglio federale emana le prescrizioni esecutive.
 1bis Può dichiarare applicabili prescrizioni e norme tecniche armonizzate a livello
-internazionale e:
 
+internazionale e:
 a.
 
 autorizzare l’ufficio federale competente a dichiarare applicabili modificazioni minori di queste prescrizioni e norme;
@@ -1961,7 +1951,7 @@ b.
 
 prevedere che le prescrizioni e norme dichiarate applicabili siano oggetto di
 una pubblicazione speciale e rinunciare alla loro traduzione nelle lingue
-ufficiali;81
+ufficiali;83
 
 2 Esso può stipulare accordi internazionali su:
 
@@ -1969,8 +1959,8 @@ a.
 
 le prescrizioni tecniche;
 
-abis.82 sostanze pericolose per l’ambiente (art. 26–29);
-b.83 la prevenzione e lo smaltimento di rifiuti;
+abis.84 sostanze pericolose per l’ambiente (art. 26–29);
+b.85 la prevenzione e lo smaltimento di rifiuti;
 c.
 
 la collaborazione nelle zone confinarie mediante l’istituzione di commissioni
@@ -1984,19 +1974,19 @@ e.
 
 la ricerca e la formazione.
 
-3 …84
+3 ...86
 
-Art. 4085
+Art. 4087
 
 Immissione in commercio di impianti fabbricati in serie
 
 1 Il Consiglio federale può subordinare l’immissione in commercio di impianti fab-
 
-bricati in serie a una valutazione della conformità, all’apposizione di un contrasse81
-82
-83
+bricati in serie a una valutazione della conformità, all’apposizione di un contrasse83
 84
 85
+86
+87
 
 Nuovo testo giusta il n. II 2 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, in vigore
 dal 1° gen. 2005 (RU 2004 4763, 2005 2293; FF 2000 590).
@@ -2018,8 +2008,8 @@ Protezione dell’equilibrio ecologico
 gno, a una registrazione o a un’omologazione nella misura del carico inquinante che
 essi provocano.
 2 Può riconoscere esami, valutazioni della conformità, contrassegni, registrazioni e
-
 omologazioni esteri.
+
 Art. 41
 
 Competenze esecutive della Confederazione
@@ -2030,26 +2020,25 @@ combustibili e carburanti), 26 (controllo autonomo), 27 (informazione dell’acq
 capoverso 3 (cassa di compensazione dei depositi), 30f e 30g (importazione ed
 esportazione di rifiuti), 31a capoverso 2 e 31c capoverso 3 (misure della Confederazione per lo smaltimento dei rifiuti), 32abis (tassa di smaltimento anticipata), 32e
 capoversi 1–4 (tassa per il finanziamento dei risanamenti), 35a–35c (tasse d’incentivazione), 35d (messa in commercio di biocarburanti e di biocombustibili), 39 (prescrizioni esecutive e accordi internazionali), 40 (immissione in commercio di impianti fabbricati in serie) e 46 capoverso 3 (dati concernenti le sostanze e gli
-organismi); può far capo ai Cantoni per determinati compiti.86
+organismi); può far capo ai Cantoni per determinati compiti.88
 2 L’autorità federale che esegue un’altra legge federale o un trattato internazionale è
-
 competente, nell’adempimento del suo compito, anche per l’esecuzione della presente legge. Prima di decidere consulta i Cantoni interessati. L’Ufficio federale e gli
-altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62a e 62b della legge del 21 marzo 199787 sull’organizzazione del Governo e
-dell’Amministrazione.88
+altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62a e 62b della legge del 21 marzo 199789 sull’organizzazione del Governo e
+dell’Amministrazione.90
 3 Se per determinati compiti la procedura di cui al capoverso 2 è inadeguata, il Con-
 
-siglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.89
+siglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.91
 4 Le autorità esecutive federali tengono conto delle misure di protezione dell’am-
 
-biente previste dai Cantoni.90
+biente previste dai Cantoni.92
 
-86
-87
 88
-
 89
-
 90
+
+91
+
+92
 
 30
 
@@ -2068,10 +2057,9 @@ L sulla protezione dell’ambiente
 
 814.01
 
-Sezione 2a:91 Collaborazione con l’economia
+Sezione 2a:93 Collaborazione con l’economia
 Art. 41a
 1 La Confederazione e, nel loro ambito di competenza, i Cantoni collaborano con le
-
 organizzazioni economiche per l’esecuzione della presente legge.
 2 Possono promuovere la conclusione di accordi settoriali fissando obiettivi e sca-
 
@@ -2089,14 +2077,14 @@ Servizi della protezione dell’ambiente
 1 Per l’esame dei problemi della protezione dell’ambiente, i Cantoni istituiscono un
 
 servizio specialistico o designano a tal fine uffici idonei esistenti.
-2 L’Ufficio federale è il pertinente servizio della Confederazione.92
+2 L’Ufficio federale è il pertinente servizio della Confederazione.94
 
 Art. 43
 
-Delega di compiti d’esecuzione93
+Delega di compiti d’esecuzione95
 
 Le autorità esecutive possono delegare compiti d’esecuzione, in particolare di controllo e di sorveglianza, a corporazioni di diritto pubblico o a privati.
-Art. 43a94
+Art. 43a96
 
 Emblema ecologico e gestione ambientale
 
@@ -2112,12 +2100,13 @@ di un sistema volontario di valutazione e miglioramento della protezione
 ambientale delle imprese (gestione ambientale e monitoraggio ambientale).
 
 2 A tal fine considera il diritto internazionale e le norme tecniche riconosciute a
+
 livello internazionale.
 
-91
-92
 93
 94
+95
+96
 
 Introdotta dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155;
 FF 1993 II 1213).
@@ -2147,8 +2136,8 @@ nali.
 3 Determina quali dati, rilevati sulle sostanze e sugli organismi in base alla legisla-
 
 zione sull’ingegneria genetica, sulle derrate alimentari, sui medicamenti e i dispositivi medici, sui prodotti chimici, sull’agricoltura, sulle epidemie e sulle epizoozie,
-devono essere messi a disposizione dell’Ufficio federale.95
-Art. 44a96
+devono essere messi a disposizione dell’Ufficio federale.97
+Art. 44a98
 
 Piani di provvedimenti in caso di inquinamenti atmosferici
 
@@ -2157,13 +2146,12 @@ Piani di provvedimenti in caso di inquinamenti atmosferici
 sferico da parte di diverse fonti, l’autorità competente allestisce un piano di provvedimenti che contribuiscano a diminuire o ad eliminare tali effetti entro un periodo
 prestabilito (piano dei provvedimenti).
 2 I piani di provvedimenti sono vincolanti per le autorità alle quali i Cantoni affidano
-
 compiti d’esecuzione. Essi operano una distinzione tra i provvedimenti che possono
 essere ordinati immediatamente e quelli per cui mancano ancora le basi legali.
 3 Se un piano prevede provvedimenti che sono di competenza della Confederazione,
-
 i Cantoni presentano le relative proposte al Consiglio federale.
-Art. 4597
+
+Art. 4599
 
 Controlli periodici
 
@@ -2179,44 +2167,43 @@ della presente legge e, se necessario, a svolgere o a tollerare indagini.
 
 dati sull’inquinamento atmosferico, sui rumori e sulle vibrazioni, sui rifiuti e sul loro
 smaltimento nonché sul genere, sulla quantità e sulle proprietà di sostanze e organismi, che tali repertori siano conservati e che siano trasmessi alle autorità che ne
-fanno richiesta.98
+fanno richiesta.100
 
-95
-96
 97
-98
-
-32
 
 Nuovo testo giusta il n. 4 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
+98
 Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155;
 FF 1993 II 1213).
+99
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
-Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+100 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
+
+32
 
 L sulla protezione dell’ambiente
 
 814.01
 
-3 Il Consiglio federale può ordinare che siano forniti dati sulle sostanze o sugli orga-
+3 Il Consiglio federale può ordinare che siano forniti dati sulle sostanze o sugli organismi che possono minacciare l’ambiente o che vengono messi in commercio per la
+prima volta.101
 
-nismi che possono minacciare l’ambiente o che vengono messi in commercio per la
-prima volta.99
 Art. 47
 
-Segreto d’ufficio100
+Segreto d’ufficio102
 
-1 e 2 ...101
+1 e 2 ...103
 3 Tutte le persone incaricate dell’esecuzione della presente legge, gli esperti e i
+
 membri di commissioni e di comitati tecnici sono tenuti al segreto d’ufficio.
 4 Le informazioni riservate ottenute nell’ambito dell’esecuzione della presente legge
 
 possono essere trasmesse ad autorità estere e ad organizzazioni internazionali soltanto se un accordo internazionale, decisioni di organizzazioni internazionali o una
-legge federale lo prevedono.102 Il Consiglio federale regola le competenze e la
-procedura.103
+legge federale lo prevedono.104 Il Consiglio federale regola le competenze e la
+procedura.105
 Art. 48
 
 Tasse
@@ -2235,20 +2222,20 @@ Formazione e ricerca
 
 1 La Confederazione può promuovere la formazione e la formazione continua delle
 
-persone incaricate di compiti previsti nella presente legge.104
+persone incaricate di compiti previsti nella presente legge.106
 2 Essa può commissionare o sostenere lavori di ricerca e valutazioni dell’impatto
 
-tecnologico.105
+tecnologico.107
 3 Essa può promuovere lo sviluppo di impianti e di procedimenti che permettono di
-
 ridurre, nell’interesse pubblico, il carico ambientale. Di regola gli aiuti finanziari
-99
-100
+
 101
 102
 103
 104
 105
+106
+107
 
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
@@ -2272,8 +2259,8 @@ in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 Protezione dell’equilibrio ecologico
 
 non possono superare il 50 per cento dei costi. Devono essere rimborsati in funzione
-degli utili realizzati se i risultati dei lavori di sviluppo sono stati usati a fini commerciali. Il Consiglio federale valuta ogni cinque anni i risultati di tali misure promozionali e fa rapporto alle Camere.106
-Art. 50107
+degli utili realizzati se i risultati dei lavori di sviluppo sono stati usati a fini commerciali. Il Consiglio federale valuta ogni cinque anni i risultati di tali misure promozionali e fa rapporto alle Camere.108
+Art. 50109
 
 Sussidi per misure di protezione dell’ambiente lungo le strade
 
@@ -2283,7 +2270,7 @@ tassa sulle strade nazionali, la Confederazione partecipa alle spese:
 a.
 
 per le misure di protezione dell’ambiente lungo le strade nazionali e lungo
-quelle principali che devono essere sistemate con l’aiuto federale conformemente alle disposizioni della legge federale del 22 marzo 1985108 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+quelle principali che devono essere sistemate con l’aiuto federale conformemente alle disposizioni della legge federale del 22 marzo 1985110 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
 (LUMin); per le strade principali, questi sussidi sono parte integrante dei
 contributi globali secondo la LUMin;
 
@@ -2309,17 +2296,17 @@ Impianti per rifiuti
 1 La Confederazione può prestare fideiussioni per la costruzione di impianti per i
 
 rifiuti, in particolare di quelli che servono ai detentori di rifiuti di più Cantoni, nella
-misura in cui il finanziamento non possa essere assicurato altrimenti.109
+misura in cui il finanziamento non possa essere assicurato altrimenti.111
 2 L’Assemblea federale stanzia, mediante un credito d’impegno pluriennale, l’im-
 
-porto massimo sino al quale possono essere concesse fideiussioni.110
-
-106
-107
+porto massimo sino al quale possono essere concesse fideiussioni.112
 
 108
 109
+
 110
+111
+112
 
 34
 
@@ -2335,7 +2322,7 @@ Introdotto dal n. 18 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore d
 
 L sulla protezione dell’ambiente
 
-Art. 53111
+Art. 53113
 
 814.01
 
@@ -2363,24 +2350,23 @@ a Fondi per il sostegno di Paesi in sviluppo e in transizione nell’ambito
 dell’attuazione di accordi internazionali in materia ambientale.
 
 2 I contributi di cui al capoverso 1 lettera d sono stanziati sotto forma di crediti
-
 quadro pluriennali.
 3 Il Consiglio federale vigila sull’impiego efficace dei mezzi stanziati in virtù della
 
 presente legge e ne riferisce all’Assemblea federale.
 
 Capitolo 3: Procedura
-Sezione 1: Rimedi giuridici112
-Art. 54113
+Sezione 1: Rimedi giuridici114
+Art. 54115
 
-…114
+...116
 
 La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della
 giustizia federale.
 
 Sezione 2:
-Ricorso delle associazioni contro decisioni relative ad impianti115
-Art. 55116
+Ricorso delle associazioni contro decisioni relative ad impianti117
+Art. 55118
 
 Organizzazioni legittimate a ricorrere
 
@@ -2388,25 +2374,25 @@ Organizzazioni legittimate a ricorrere
 
 decisioni delle autorità cantonali o federali in materia di pianificazione, costruzione
 o trasformazione di impianti per i quali è necessario un esame dell’impatto sull’ambiente secondo l’articolo 10a, se:
-111
-112
 113
 114
 115
 116
+117
+118
 
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4061; FF 2002 7042).
 Introdotta dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Nuovo testo giusta il n. 91 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Abrogata dal n. I della LF del 20 dic. 2006, con effetto dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Introdotta dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007
-(RU 2007 2701; FF 2006 4777 4817) e dal 1° lug. 2010 per le attività economiche di cui
+(RU 2007 2701; FF 2005 4777 4817) e dal 1° lug. 2010 per le attività economiche di cui
 al cpv. 1 lett. b (n. III cpv. 3 di detta mod.).
 
 35
@@ -2424,18 +2410,14 @@ b.
 perseguono scopi meramente ideali; eventuali attività economiche devono
 servire a conseguire gli scopi ideali.
 
-2 Le organizzazioni sono legittimate a ricorrere soltanto per censure in ambiti giuri-
-
-dici che rientrano da almeno dieci anni nei fini previsti nel loro statuto.
+2 Le organizzazioni sono legittimate a ricorrere soltanto per censure in ambiti giuridici che rientrano da almeno dieci anni nei fini previsti nel loro statuto.
 3 Il Consiglio federale designa le organizzazioni legittimate a ricorrere.
-4 La competenza di presentare il ricorso spetta all’organo esecutivo supremo dell’or-
-
-ganizzazione.
+4 La competenza di presentare il ricorso spetta all’organo esecutivo supremo dell’organizzazione.
 5 Le organizzazioni possono abilitare le loro sottoorganizzazioni cantonali e sovra-
 
 cantonali giuridicamente autonome a fare opposizione in generale e a presentare
 ricorso in singoli casi nell’ambito locale d’attività.
-Art. 55a117
+Art. 55a119
 
 Comunicazione della decisione
 
@@ -2445,7 +2427,7 @@ capoverso 1 mediante notifica scritta o pubblicazione nel Foglio federale o nell
 2 Nelle procedure di opposizione previste dal diritto federale o cantonale, anche le
 
 domande devono essere pubblicate secondo il capoverso 1.
-Art. 55b118
+Art. 55b120
 
 Perdita della legittimazione a ricorrere
 
@@ -2453,29 +2435,29 @@ Perdita della legittimazione a ricorrere
 
 venire come parte nel seguito della procedura soltanto se la decisione è modificata in
 modo tale da arrecare loro un pregiudizio. Per le espropriazioni si applica la legge
-federale del 20 giugno 1930119 sull’espropriazione.
-2 Le organizzazioni che non hanno partecipato a una procedura di opposizione pre-
-
-vista dal diritto federale o cantonale non possono più interporre ricorso.
+federale del 20 giugno 1930121 sull’espropriazione.
+2 Le organizzazioni che non hanno partecipato a una procedura di opposizione prevista dal diritto federale o cantonale non possono più interporre ricorso.
 3 In materia di piani di utilizzazione con valenza di decisione formale le organizza-
 
 zioni non possono far valere in una fase procedurale successiva le censure che nelle
 fasi procedurali precedenti hanno omesso di far valere o sono state respinte definitivamente.
-4 In materia di piani di utilizzazione i capoversi 2 e 3 si applicano anche alle opposizioni e ai ricorsi interposti secondo il diritto cantonale.
+4 In materia di piani di utilizzazione i capoversi 2 e 3 si applicano anche alle opposi-
 
-117
+zioni e ai ricorsi interposti secondo il diritto cantonale.
+
+119
 
 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
-118 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
-119 RS 711
+FF 2005 4777 4817).
+120 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
+FF 2005 4777 4817).
+121 RS 711
 
 36
 
 L sulla protezione dell’ambiente
 
-Art. 55c120
+Art. 55c122
 
 814.01
 
@@ -2484,7 +2466,7 @@ Accordi fra richiedenti e organizzazioni
 1 Se il richiedente e l’organizzazione stipulano accordi in merito a impegni inerenti a
 
 questioni di diritto pubblico, tali accordi sono considerati esclusivamente come proposte congiunte a destinazione dell’autorità. L’autorità ne tiene conto nella sua decisione. Ne prescinde se sussistono vizi ai sensi dell’articolo 49 della legge federale
-del 20 dicembre 1968121 sulla procedura amministrativa.
+del 20 dicembre 1968123 sulla procedura amministrativa.
 2 Sono illeciti gli accordi fra i richiedenti e le organizzazioni relativi a prestazioni
 
 finanziarie o di altra natura destinate a:
@@ -2505,41 +2487,41 @@ compensare la rinuncia al ricorso o qualsiasi altro comportamento processuale.
 3 L’autorità di ricorso non entra nel merito dei ricorsi che configurano un abuso di
 
 diritto o qualora l’organizzazione abbia chiesto prestazioni illecite ai sensi del capoverso 2.
-Art. 55d122
+Art. 55d124
 
 Inizio anticipato dei lavori
 
 I lavori di costruzione possono essere cominciati prima della fine della procedura, a
 condizione che il suo esito non possa influire su di essi.
-Art. 55e123
+Art. 55e125
 
 Spese procedurali
 
 Le spese della procedura di ricorso dinnanzi alle autorità federali sono a carico
 dell’organizzazione soccombente.
 
-Sezione 3:124
+Sezione 3:126
 Ricorso delle associazioni contro autorizzazioni concernenti organismi
 Art. 55f
 1 Le organizzazioni di protezione dell’ambiente sono legittimate a ricorrere contro le
 
 autorizzazioni rilasciate per la messa in commercio di organismi patogeni destinati a
 essere utilizzati nell’ambiente, se:
-120
-121
 122
 123
 124
+125
+126
 
 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 RS 172.021
 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Introdotto dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Introdotta dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 
 37
 
@@ -2560,18 +2542,18 @@ sono state fondate almeno dieci anni prima della presentazione del ricorso.
 
 Sezione 4:
 Ricorso delle autorità e dei Comuni, espropriazione, costi delle misure
-di sicurezza e delle rimozioni125
+di sicurezza e delle rimozioni127
 Art. 56
 
 Ricorso delle autorità
 
 1 L’Ufficio federale può impugnare le decisioni delle autorità cantonali in applica-
 
-zione della presente legge e delle sue disposizioni d’esecuzione con i rimedi giuridici del diritto federale e del diritto cantonale.126
+zione della presente legge e delle sue disposizioni d’esecuzione con i rimedi giuridici del diritto federale e del diritto cantonale.128
 2 Lo stesso diritto spetta ai Cantoni per controversie riguardanti gli effetti prove-
 
 nienti da Cantoni vicini.
-3 …127
+3 ...129
 
 Art. 57
 
@@ -2586,25 +2568,25 @@ Espropriazione
 
 1 Se l’esecuzione della presente legge lo esige, la Confederazione e i Cantoni pos-
 
-sono esercitare il diritto di espropriazione o delegarlo a terzi.128
+sono esercitare il diritto di espropriazione o delegarlo a terzi.130
 2 Nelle loro prescrizioni esecutive, i Cantoni possono dichiarare applicabile la legge
 
-federale del 20 giugno 1930129 sull’espropriazione. Essi prevedono che:
+federale del 20 giugno 1930131 sull’espropriazione. Essi prevedono che:
 a.
-
-125
-126
 
 127
 128
+
 129
+130
+131
 
 38
 
 il governo cantonale decide sulle opposizioni rimaste controverse;
 
 Introdotta dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
-FF 2006 4777 4817).
+FF 2005 4777 4817).
 Nuovo testo giusta il n. I 14 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
@@ -2624,9 +2606,9 @@ il presidente della Commissione federale di stima può autorizzare la procedura 
 
 3 La legislazione federale sull’espropriazione è applicabile alle opere situate sul ter-
 
-ritorio di più Cantoni.130 Il Dipartimento federale dell’ambiente, dei trasporti,
+ritorio di più Cantoni.132 Il Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni decide sul diritto d’espropriazione.
-Art. 59131
+Art. 59133
 
 Costi delle misure di sicurezza e di rimozione
 
@@ -2634,15 +2616,15 @@ I costi delle misure che le autorità prendono per la difesa da un effetto immin
 come pure per l’accertamento e l’eliminazione del medesimo, sono addossati a chi
 ne è la causa.
 
-Titolo quarto:132 Responsabilità civile
+Titolo quarto:134 Responsabilità civile
 Art. 59a
 
-In generale133
+In generale135
 
 1 Il titolare di un’azienda o di un impianto che costituisce un pericolo particolare per
 
 l’ambiente risponde del danno causato dal verificarsi di tale pericolo. In caso di
-danni che si verificano utilizzando organismi patogeni si applica l’articolo 59abis.134
+danni che si verificano utilizzando organismi patogeni si applica l’articolo 59abis.136
 2 Di norma, costituiscono un pericolo particolare per l’ambiente le aziende e gli
 
 impianti:
@@ -2659,18 +2641,18 @@ c.
 
 nei quali vengono utilizzati liquidi che possono inquinare le acque;
 
-d.135 nei quali sono presenti sostanze per le quali il Consiglio federale, a tutela
+d.137 nei quali sono presenti sostanze per le quali il Consiglio federale, a tutela
 dell’ambiente, introduce un obbligo d’autorizzazione o emana altre prescrizioni particolari.
 3 È liberato da questa responsabilità colui che prova che il danno è stato cagionato da
 
 motivi di forza maggiore o da una colpa grave del danneggiato o di terzi.
 
-130
-131
 132
 133
 134
 135
+136
+137
 
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
@@ -2691,27 +2673,28 @@ genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 
 Protezione dell’equilibrio ecologico
 
-4 Sono applicabili gli articoli 42–47 e 49–53 del Codice delle obbligazioni136.137
+4 Sono applicabili gli articoli 42–47 e 49–53 del Codice delle obbligazioni138.139
 5 La riserva prevista all’articolo 3 è applicabile alle disposizioni sulla responsabilità
 
 civile contenute in altre leggi federali.
 6 La Confederazione, i Cantoni e i Comuni sono anch’essi responsabili secondo i
 
 capoversi 1–5.
-Art. 59abis138 Utilizzazione di organismi patogeni
+Art. 59abis140 Utilizzazione di organismi patogeni
 1 La persona soggetta all’obbligo d’autorizzazione o di notifica che utilizza in un
+
 sistema chiuso organismi patogeni, immette tali organismi nell’ambiente a titolo
 sperimentale o li mette in commercio senza autorizzazione è responsabile dei danni
 che si verificano in seguito a tale utilizzazione.
-2 La responsabilità per i danni causati alle aziende agricole e forestali139 o ai consu-
+2 La responsabilità per i danni causati alle aziende agricole e forestali141 o ai consu-
 
 matori di prodotti di tali aziende dalla messa in commercio autorizzata di organismi
 patogeni incombe esclusivamente alla persona soggetta all’obbligo di autorizzazione
 se gli organismi:
 a.
 
-sono contenuti in mezzi di produzione140 dell’agricoltura o della economia
-forestale141; o
+sono contenuti in mezzi di produzione142 dell’agricoltura o della economia
+forestale143; o
 
 b.
 
@@ -2727,16 +2710,14 @@ qualsiasi altro organismo patogeno incombe alla persona soggetta all’obbligo
 d’autorizzazione se l’organismo è difettoso. La responsabilità si estende anche ai
 difetti che non potevano essere riconosciuti in base allo stato delle conoscenze
 scientifiche e tecniche al momento della messa in commercio dell’organismo.
-5 Sono difettosi gli organismi patogeni che non offrono la sicurezza che è lecito atten-
+5 Sono difettosi gli organismi patogeni che non offrono la sicurezza che è lecito attendersi in considerazione delle circostanze; si tiene conto in particolare:
 
-dersi in considerazione delle circostanze; si tiene conto in particolare:
-
-136
-137
 138
 139
 140
 141
+142
+143
 
 40
 
@@ -2785,7 +2766,7 @@ di un diritto reale o se l’avente diritto non prende i provvedimenti richiesti
 circostanze, il diritto al risarcimento spetta all’ente pubblico competente.
 10 È liberato dalla responsabilità civile colui che prova che il danno è stato causato
 da forza maggiore o da colpa grave del danneggiato o di terzi.
-11 Sono applicabili gli articoli 42–47 e 49–53 del Codice delle obbligazioni142.
+11 Sono applicabili gli articoli 42–47 e 49–53 del Codice delle obbligazioni144.
 12 La Confederazione, i Cantoni e i Comuni rispondono anch’essi secondo i capoversi 1–11.
 
 Art. 59b
@@ -2793,11 +2774,11 @@ Art. 59b
 Garanzia
 
 Allo scopo di proteggere il danneggiato, il Consiglio federale può:
-a.143 prescrivere che i titolari di determinati impianti o aziende e le persone soggette all’obbligo d’autorizzazione o di notifica che utilizzano organismi forniscano garanzie, sotto forma di assicurazione o in altro modo, per coprire la
+a.145 prescrivere che i titolari di determinati impianti o aziende e le persone soggette all’obbligo d’autorizzazione o di notifica che utilizzano organismi forniscano garanzie, sotto forma di assicurazione o in altro modo, per coprire la
 loro responsabilità civile;
 
-142
-143
+144
+145
 
 b.
 
@@ -2827,18 +2808,18 @@ in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 
 Protezione dell’equilibrio ecologico
 
-Art. 59c144
+Art. 59c146
 
 Prescrizione
 
 1 Le pretese di risarcimento si prescrivono secondo l’articolo 60 del Codice delle
 
-obbligazioni145.
+obbligazioni147.
 2 Se il danno è stato causato dall’utilizzazione di organismi patogeni, le pretese di
-
 risarcimento si prescrivono in tre anni dal giorno in cui il danneggiato ha avuto
 conoscenza del danno e del responsabile, ma al più tardi dopo trent’anni dal giorno
 in cui:
+
 a.
 
 l’evento che ha provocato il danno si è verificato o si è concluso nell’azienda
@@ -2848,7 +2829,7 @@ b.
 
 gli organismi patogeni sono stati messi in commercio.
 
-Art. 59d146
+Art. 59d148
 
 Prescrizione del diritto di regresso
 
@@ -2856,22 +2837,22 @@ Il diritto di regresso si prescrive secondo l’articolo 59c. Il termine di tre 
 dal momento in cui la misura di compensazione è stata fornita integralmente ed è
 nota l’identità del corresponsabile.
 
-Titolo quinto:147 Disposizioni penali148
+Titolo quinto:149 Disposizioni penali150
 Art. 60
 
 Delitti
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque
 
-intenzionalmente:149
+intenzionalmente:151
 
-144
-145
 146
 147
 148
-
 149
+150
+
+151
 
 42
 
@@ -2912,20 +2893,20 @@ d.
 utilizza sostanze contrariamente alle istruzioni in modo tale che esse, i loro
 derivati o i loro rifiuti possono mettere in pericolo l’ambiente o indirettamente l’uomo (art. 28);
 
-e.150 viola le prescrizioni sulle sostanze o sugli organismi (art. 29, 29b cpv. 2, 29f,
+e.152 viola le prescrizioni sulle sostanze o sugli organismi (art. 29, 29b cpv. 2, 29f,
 30a lett. b e 34 cpv. 1);
-f.151 utilizza organismi in modo tale che vengano violati i principi di cui all’articolo 29a capoverso 1;
-g.152 nell’utilizzare organismi patogeni non prende tutte le misure di confinamento necessarie (art. 29b cpv. 1);
-h.153 senza autorizzazione, libera a titolo sperimentale organismi patogeni o li
+f.153 utilizza organismi in modo tale che vengano violati i principi di cui all’articolo 29a capoverso 1;
+g.154 nell’utilizzare organismi patogeni non prende tutte le misure di confinamento necessarie (art. 29b cpv. 1);
+h.155 senza autorizzazione, libera a titolo sperimentale organismi patogeni o li
 mette in commercio in vista di un impiego nell’ambiente (art. 29c cpv. 1
 e 29d cpv. 3 e 4);
-i.154 mette in commercio organismi dei quali sa o deve sapere che in determinati
+i.156 mette in commercio organismi dei quali sa o deve sapere che in determinati
 impieghi vengono violati i principi di cui all’articolo 29a capoverso 1
 (art. 29d cpv. 1);
-j.155 mette in commercio organismi senza fornire all’acquirente le informazioni e
+j.157 mette in commercio organismi senza fornire all’acquirente le informazioni e
 le istruzioni necessarie (art. 29e cpv. 1);
-k.156 utilizza gli organismi senza attenersi alle istruzioni (art. 29e cpv. 2);
-l.157 …
+k.158 utilizza gli organismi senza attenersi alle istruzioni (art. 29e cpv. 2);
+l.159 ...
 m. senza autorizzazione, sistema o gestisce una discarica (30e cpv. 2);
 n.
 
@@ -2941,9 +2922,7 @@ p.
 
 viola le prescrizioni sul traffico dei rifiuti speciali (art. 30f cpv. 1);
 
-q.158 viola le prescrizioni sui rifiuti (art. 30a lett. b).
-150
-151
+q.160 viola le prescrizioni sui rifiuti (art. 30a lett. b).
 152
 153
 154
@@ -2951,6 +2930,8 @@ q.158 viola le prescrizioni sui rifiuti (art. 30a lett. b).
 156
 157
 158
+159
+160
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
@@ -2978,15 +2959,15 @@ Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010, in vigore dal 1° ago. 
 Protezione dell’equilibrio ecologico
 
 è punito con la detenzione o con la multa; se l’uomo o l’ambiente è stato messo in
-grave pericolo, la pena è della detenzione.159
+grave pericolo, la pena è della detenzione.161
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
 
-quote giornaliere.160
+quote giornaliere.162
 Art. 61
 
 Contravvenzioni
 
-1 È punito con la multa sino a 20 000 franchi chiunque intenzionalmente:161
+1 È punito con la multa sino a 20 000 franchi chiunque intenzionalmente:163
 
 a.
 
@@ -3040,23 +3021,23 @@ il risanamento della discarica (art. 32b cpv. 1);
 m. viola le prescrizioni sul deterioramento fisico e l’utilizzazione del suolo
 (art. 33 cpv. 2 e 34 cpv. 1 e 2) nonché sui provvedimenti atti a ridurre il deterioramento del suolo (art. 34 cpv. 3);
 
-159
-160
 161
 162
 163
+164
+165
 
 44
 
 n.
 
 viola le prescrizioni sulla messa in commercio di impianti fabbricati in
-serie162 (art. 40);
+serie164 (art. 40);
 
 o.
 
 rifiuta di dare informazioni o fornisce dati inesatti all’autorità competente
-(art. 46);163
+(art. 46);165
 
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
@@ -3074,15 +3055,15 @@ p.
 
 814.01
 
-viola le prescrizioni sulla copertura della responsabilità civile (art. 59b).164
+viola le prescrizioni sulla copertura della responsabilità civile (art. 59b).166
 
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 3 Il tentativo e la complicità sono punibili.
 
-Art. 61a165
+Art. 61a167
 
 Infrazioni alle prescrizioni sulle tasse d’incentivazione e sui
-biocarburanti e i biocombustibili166
+biocarburanti e i biocombustibili168
 
 1 Chiunque, intenzionalmente o per negligenza, elude una tassa ai sensi degli arti-
 
@@ -3090,31 +3071,27 @@ coli 35a, 35b o 35bbis, ne mette in pericolo la riscossione, procaccia a sé o a
 profitto fiscale indebito (esenzione dalla tassa o rimborso della stessa) è punito con
 la multa fino a cinque volte l’ammontare della tassa elusa o messa in pericolo oppure
 del profitto procacciato. Se non può essere stabilito con precisione, l’ammontare
-della tassa viene stimato.167
+della tassa viene stimato.169
 2 Chiunque, intenzionalmente o per negligenza, mette in commercio biocarburanti o
 
 biocombustibili senza omologazione secondo l’articolo 35d o ottiene un’omologazione fornendo indicazioni false, inesatte o incomplete, è punito con la multa fino
-a 500 000 franchi.168
-3 Il tentativo di commettere una delle infrazioni di cui ai capoversi 1 e 2 è punibi-
-
-le.169
+a 500 000 franchi.170
+3 Il tentativo di commettere una delle infrazioni di cui ai capoversi 1 e 2 è punibile.171
 4 L’autorità incaricata di perseguire e giudicare le infrazioni è l’Amministrazione
 
-federale delle dogane.170
+federale delle dogane.172
 5 Se un atto costituisce contemporaneamente un’infrazione ai sensi dei capoversi 1–3
 
 e un’infrazione a un altro atto normativo federale che l’Amministrazione federale
 delle dogane è incaricata di perseguire, si applica la pena prevista per l’infrazione
-più grave; detta pena può essere adeguatamente aumentata.171
+più grave; detta pena può essere adeguatamente aumentata.173
 Art. 62
 
 Applicazione del diritto penale amministrativo
 
-1 Gli articoli 6 e 7 della legge federale del 22 marzo 1974172 sul diritto penale ammi-
+1 Gli articoli 6 e 7 della legge federale del 22 marzo 1974174 sul diritto penale ammi-
 
 nistrativo sono applicabili ai reati secondo la presente legge.
-164
-165
 166
 167
 168
@@ -3122,6 +3099,8 @@ nistrativo sono applicabili ai reati secondo la presente legge.
 170
 171
 172
+173
+174
 
 Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3233; FF 2009 4721).
@@ -3149,10 +3128,10 @@ Protezione dell’equilibrio ecologico
 
 2 Alle infrazioni secondo l’articolo 61a si applicano inoltre le altre disposizioni della
 
-legge federale del 22 marzo 1974 sul diritto penale amministrativo.173
+legge federale del 22 marzo 1974 sul diritto penale amministrativo.175
 
-Titolo sesto:174 Disposizioni finali
-Art. 63175
+Titolo sesto:176 Disposizioni finali
+Art. 63177
 Art. 64
 
 Adattamento di ordinanze federali
@@ -3168,27 +3147,27 @@ Diritto cantonale sulla protezione dell’ambiente
 emanare ordinanze, i Cantoni, udito il Dipartimento federale dell’interno, possono
 emanare, nei limiti della presente legge, disposizioni proprie.
 2 I Cantoni non possono stabilire nuovi valori limite delle immissioni, nuovi valori
-d’allarme o nuovi valori di pianificazione, né emanare nuove disposizioni concernenti la valutazione di conformità di impianti fabbricati in serie e l’utilizzazione di
-sostanze o organismi.176 Le prescrizioni cantonali esistenti rimangono in vigore
-finché il Consiglio federale non emani le pertinenti prescrizioni.
 
-Art. 65a177
+d’allarme o nuovi valori di pianificazione, né emanare nuove disposizioni concernenti la valutazione di conformità di impianti fabbricati in serie e l’utilizzazione di
+sostanze o organismi.178 Le prescrizioni cantonali esistenti rimangono in vigore
+finché il Consiglio federale non emani le pertinenti prescrizioni.
+Art. 65a179
 
 Disposizione transitoria della modifica del 26 settembre 2014
 
-In deroga all’articolo 36 della legge del 5 ottobre 1990178 sui sussidi, le domande di
+In deroga all’articolo 36 della legge del 5 ottobre 1990180 sui sussidi, le domande di
 indennità per le spese risultanti dai provvedimenti secondo l’articolo 32e capoverso 4 lettera b numero 2 sono esaminate secondo il diritto vigente al momento
 della presentazione della domanda se i provvedimenti sono stati avviati prima
 dell’entrata in vigore della modifica del 26 settembre 2014. Le domande devono
 essere presentate al più tardi due anni dopo l’entrata in vigore della presente modifica.
 
-173
-
-174
 175
+
 176
 177
 178
+179
+180
 
 46
 
@@ -3212,7 +3191,7 @@ Art. 66
 
 Modificazione di leggi federali
 
-...179
+...181
 Art. 67
 
 Referendum e entrata in vigore
@@ -3220,10 +3199,10 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1985180
+Data dell’entrata in vigore: 1° gennaio 1985182
 
-179
-180
+181
+182
 
 Le mod. possono essere consultate alla RU 1984 1122.
 DCF del 12 set. 1984.
