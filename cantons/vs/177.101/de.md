@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2608/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Gesetz über den Anwaltsberuf
 
 (RAnwG)
 
-vom 20.02.2002 (Stand 01.01.2020)
+vom 20.02.2002 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -235,12 +235,12 @@ beschliesst:
 
 <sup>2</sup> Die Entscheide der Kammer werden mitgeteilt:
 
-- a) der kantonalen Aufsichtsbehörde über die Anwälte;
+- a) \* der administrativen Aufsichtsbehörde der Anwälte;
 - b) \* dem zuständigen Departement, welches mit dem Inkasso der Bussen und Kosten betraut ist;
 - c) \* …
 - d) dem Präsidenten des Anwaltsverbandes.
 
-<sup>3</sup> Der Beschwerdeentscheid der kantonalen Aufsichtsbehörde wird dem Präsidenten des Anwaltsverbandes ebenfalls mitgeteilt.
+<sup>3</sup> Der Beschwerdeentscheid des Kantonsgerichts wird der administrativen Aufsichtsbehörde der Anwälte und dem Präsidenten des Anwaltsverbandes mitgeteilt. \*
 
 <sup>4</sup> Die Aufsichtskammer orientiert die Anzeige erstattende Person über die Folge, die der Anzeige gegeben wurde.
 
@@ -336,6 +336,8 @@ CSW BO/Abl. 19/2002
 | 18.12.2019 | 01.01.2020 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2020-005 |
 | 18.12.2019 | 01.01.2020 | Titel T2 | eingefügt | RO/AGS 2020-005 |
 | 18.12.2019 | 01.01.2020 | Art. T2-1 | eingefügt | RO/AGS 2020-005 |
+| 19.02.2020 | 01.03.2020 | Art. 23 Abs. 2, a) | geändert | 2020-024 |
+| 19.02.2020 | 01.03.2020 | Art. 23 Abs. 3 | geändert | 2020-024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -370,8 +372,10 @@ CSW BO/Abl. 19/2002
 | Art. 16 Abs. 4 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
 | Art. 17 Abs. 3 | 04.12.2013 | 01.03.2014 | aufgehoben | BO/Abl. 9/2014 |
 | Art. 22 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 23 Abs. 2, a) | 19.02.2020 | 01.03.2020 | geändert | 2020-024 |
 | Art. 23 Abs. 2, b) | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 23 Abs. 2, c) | 18.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 26/2014 |
+| Art. 23 Abs. 3 | 19.02.2020 | 01.03.2020 | geändert | 2020-024 |
 | Art. 25 | 18.04.2012 | 01.01.2012 | totalrevidiert | BO/Abl. 19/2012 |
 | Art. 25 Abs. 1, a) | 13.04.2016 | 01.01.2017 | geändert | BO/Abl. 17/2016 |
 | Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
