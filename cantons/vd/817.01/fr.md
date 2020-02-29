@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "817.01"
 title: "LOI relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ae50cfe8-3d44-4c7e-a2d0-a682dc5b898d/html"
+version: "2020-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/817.01?id=1f199d65-72e3-4491-8c7c-88bc40db6cb3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20047"
 format: "portal-html"
 ---
@@ -13,7 +13,7 @@ LOI
 
 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels
 
-(LVLDAI)
+(LVLDAl)
 
 du 12 décembre 1994
 
@@ -23,7 +23,7 @@ vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les obje
 
 vu les ordonnances fédérales d'exécution de la LDAL[^2]
 
-vu l'arrêté fédéral sur l'économie laitière
+vu l'arrêté fédéral sur l'économie laitière[^3]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -31,15 +31,15 @@ décrète
 
 ###### Art. 1 Buts de la loi
 
-<sup>1</sup> La présente loi détermine les modalités d'application dans le canton de la législation fédérale sur le contrôle des denrées alimentaires et des objets usuels[^3] , et de l'arrêté fédéral sur l'économie laitière en ce qui concerne le contrôle qualitatif de la production et de la transformation du lait et des produits laitiers.
+<sup>1</sup> La présente loi détermine les modalités d'application dans le canton de la législation fédérale sur le contrôle des denrées alimentaires et des objets usuels[^1] , et de l'arrêté fédéral sur l'économie laitière[^3] en ce qui concerne le contrôle qualitatif de la production et de la transformation du lait et des produits laitiers.
 
 ###### Art. 2 Conseil d'Etat
 
-<sup>1</sup> Le Conseil d'Etat prend, par voie de règlement[^4] , les mesures d'exécution que la législation fédérale[^5] confère aux cantons.
+<sup>1</sup> Le Conseil d'Etat prend, par voie de règlement[^4] , les mesures d'exécution que la législation fédérale[^1] confère aux cantons.
 
 ###### Art. 3 Département de l'intérieur et de la santé publique
 
-<sup>1</sup> Le Département de l'intérieur et de la santé publique (ci-après: le département) veille à l'exécution de la législation fédérale et cantonale.
+<sup>1</sup> Le Département de l'intérieur et de la santé publique (ci-après: le département)[^5] veille à l'exécution de la législation fédérale et cantonale.
 
 <sup>2</sup> Il exerce toutes les tâches de compétence cantonale qui ne sont pas attribuées à une autre autorité.
 
@@ -68,7 +68,7 @@ décrète
 
 <sup>1</sup> …
 
-<sup>2</sup> Dans les communes sur le territoire desquelles se trouve un abattoir, les municipalités nomment un nombre suffisant de contrôleurs des viandes.
+<sup>2</sup> ...
 
 <sup>3</sup> …
 
@@ -96,13 +96,13 @@ décrète
 
 ###### Art. 10 Exécution du contrôle du lait et des produits laitiers
 
-<sup>1</sup> Le contrôle qualitatif de la production et de la transformation du lait et des produits laitiers peut être exercé en tout ou en partie par le Service d'inspection et de consultation en matière d'économie laitière (SICL). Les modalités de ce contrôle font l'objet d'un règlement[^11] du Conseil d'Etat.
+<sup>1</sup> Le contrôle qualitatif de la production et de la transformation du lait et des produits laitiers peut être exercé en tout ou en partie par le Service d'inspection et de consultation en matière d'économie laitière (SICL). Les modalités de ce contrôle font l'objet d'un règlement du Conseil d'Etat.
 
 <sup>2</sup> Lorsque le SICL constate des infractions au droit alimentaire, il en informe le chimiste cantonal ou le vétérinaire cantonal.
 
 <sup>3</sup> Le Conseil d'Etat peut conclure des conventions avec les cantons voisins portant sur l'exécution commune des tâches du SICL.
 
-###### Art. 11 Mesures d'urgence[^12]
+###### Art. 11 Mesures d'urgence[^11]
 
 <sup>1</sup> Les organes de contrôle des denrées alimentaires prennent sans tarder les mesures d'urgence nécessaires à la protection de la santé du consommateur, notamment lors de conditions d'hygiène alimentaire gravement compromises, de contamination ou de commerce de marchandises altérées.
 
@@ -110,7 +110,7 @@ décrète
 
 <sup>1</sup> Les plans de construction et de transformation des grands abattoirs doivent être approuvés par la Confédération, ceux des autres abattoirs par le vétérinaire cantonal.
 
-<sup>2</sup> Le Conseil d'Etat précise dans un règlement[^13] les conditions dont il fait dépendre l'autorisation d'exploiter un abattoir, assouplissant le dit règlement pour les abattoirs de petite importance.
+<sup>2</sup> Le Conseil d'Etat précise dans un règlement[^4] les conditions dont il fait dépendre l'autorisation d'exploiter un abattoir, assouplissant le dit règlement pour les abattoirs de petite importance.
 
 ###### Art. 13 Registre des entreprises
 
@@ -160,7 +160,7 @@ décrète
 
 <sup>1</sup> Les inspections, les contrôles, les prestations et les autorisations énumérés à l'article 45, alinéa 2 LDAL[^1] , ainsi que les analyses effectuées à la demande de tiers donnent lieu à la perception d'émoluments.
 
-<sup>2</sup> Les émoluments sont fixés par un règlement[^14] du Conseil d'Etat, dans le cadre tarifaire arrêté par la Confédération.
+<sup>2</sup> Les émoluments sont fixés par un règlement[^12] du Conseil d'Etat, dans le cadre tarifaire arrêté par la Confédération.
 
 ###### Art. 23 Remboursement
 
@@ -172,15 +172,15 @@ décrète
 
 <sup>2</sup> Dans les cas de peu de gravité, les organes d'exécution peuvent décider de renoncer à dénoncer le responsable pour ne lui infliger qu'un avertissement.
 
-###### Art. 25 …[^15]
+###### Art. 25 …[^13]
 
-###### Art. 26 …[^16]
+###### Art. 26 …[^14]
 
 ###### Art. 27 Amendes
 
 <sup>1</sup> Toute contravention aux dispositions de la présente loi et des règlements pris en cette matière, pour autant que le fait ne soit pas déjà réprimé par la législation fédérale, est punie d'une amende pouvant s'élever jusqu'à 20 000 francs.
 
-<sup>2</sup> Cette amende est prononcée par le préfet, qui procède conformément à la loi du 18 novembre 1969 sur les contraventions[^17] .
+<sup>2</sup> Cette amende est prononcée par le préfet, qui procède conformément à la loi du 18 novembre 1969 sur les contraventions[^15] .
 
 ###### Art. 28 Opposition
 
@@ -188,9 +188,9 @@ décrète
 
 <sup>2</sup> L'opposant supportera les frais de la procédure de réexamen si son résultat lui est défavorable.
 
-###### Art. 29 Procédure[^18]
+###### Art. 29 Procédure[^16]
 
-<sup>1</sup> La loi sur la procédure administrative[^19] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+<sup>1</sup> La loi sur la procédure administrative[^17] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 <sup>2</sup> …
 
@@ -210,22 +210,22 @@ décrète
 
 [^1]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
 [^2]: Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[^3]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0), ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[^4]: Voir règlement du 12.07.1995 sur les abattoirs et les contrôles en relations avec l'abattage (BLV 817.21.1)
-[^5]: RS 817
+[^3]: Ordonnance du 07.12.1998 concernant le contingentement de la production laitière (RS 916.350.1)
+[^4]: Règlement du 12.07.1995 sur les abattoirs et les contrôles en relations avec l'abattage (BLV 817.21.1)
+[^5]: Voir l'organigramme de l'Etat de Vaud
 [^6]: Historique: Modif. 1 du 11.02.2003 (Abrogation Al. 1 c; entrée en vigueur au 01.01.2004)
 [^7]: Historique: Modif. 2 du 01.11.2005 (Abrogation Al. 5; entrée en vigueur au 01.01.2006)
 [^8]: Historique: Modif. 1 du 11.02.2003 (Abrogation Al. 1,3; entrée en vigueur au 01.01.2004) / Modif. 5 du 11.12.2019 (Abrogation Al. 2; entrée en vigueur au 01.03.2020)
 [^9]: Historique: Modif. 1 du 11.02.2003 (Modification Art. 7; entrée en vigueur au 01.01.2004) / Modif. 2 du 01.11.2005 (Abrogation Art. 7; entrée en vigueur au 01.01.2006)
 [^10]: Historique: Modif. 1 du 11.02.2003 (Modification Al. 1-3; entrée en vigueur au 01.01.2004)
-[^11]: Règlement du 26.06.1996 concernant le service d'inspection et de consultation en matière d'économie laitière
-[^12]: Historique: Modif. 1 du 11.02.2003 (Modification Art. 11; entrée en vigueur au 01.01.2004)
-[^13]: Règlement du 12.07.1995 sur les abattoirs et les contrôles en relations avec l'abattage (BLV 817.21.1)
-[^14]: Règlement du 21.01.2004 fixant les émoluments perçus par les organes de contrôle des denrées alimentaires (BLV 817.11.1)
-[^15]: Historique: Modif. 4 du 19.05.2009 (Abrogation Art. 25; entrée en vigueur au 01.01.2011)
-[^16]: Historique: Modif. 4 du 19.05.2009 (Abrogation Art. 26; entrée en vigueur au 01.01.2011)
-[^17]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^18]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^20]: Ordonnance du 07.12.1998 concernant le contingentement de la production laitière (RS 916.350.1)
-[^21]: Voir l'organigramme de l'Etat de Vaud
+[^11]: Historique: Modif. 1 du 11.02.2003 (Modification Art. 11; entrée en vigueur au 01.01.2004)
+[^12]: Règlement du 21.01.2004 fixant les émoluments perçus par les organes de contrôle des denrées alimentaires (BLV 817.11.1)
+[^13]: Historique: Modif. 4 du 19.05.2009 (Abrogation Art. 25; entrée en vigueur au 01.01.2011)
+[^14]: Historique: Modif. 4 du 19.05.2009 (Abrogation Art. 26; entrée en vigueur au 01.01.2011)
+[^15]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^16]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^17]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^18]: RS 817
+[^19]: Voir règlement du 12.07.1995 sur les abattoirs et les contrôles en relations avec l'abattage (BLV 817.21.1)
+[^20]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0), ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
+[^21]: Règlement du 26.06.1996 concernant le service d'inspection et de consultation en matière d'économie laitière
