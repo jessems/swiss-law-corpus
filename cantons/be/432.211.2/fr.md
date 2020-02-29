@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/131470/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2019)
+du 28.05.2008 (état au 01.03.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -165,14 +165,16 @@ compte au maximum des coûts de traitements normatifs pour huit heures par
 jour et 195 jours par an. *
 4
 
-Au début de chaque année scolaire, la Direction de l’instruction publique peut
-adapter les coûts de traitements normatifs pour la prise en charge à hauteur de
-l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
+Au début de chaque année scolaire, la Direction de l’instruction publique et de
+la culture peut adapter les coûts de traitements normatifs pour la prise en
+charge à hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal. *
 Art. 9
 Procédure d’annonce et de décompte
 1
-Les communes annoncent à l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation (OECO) les nouveaux modules d’école à
-journée continue et ceux ayant été développés ainsi que leur niveau d’exigences pédagogiques, au moins deux mois avant le début de l’année scolaire. *
+Les communes annoncent à l’Office de l’école obligatoire et du conseil
+(OECO) les nouveaux modules d’école à journée continue et ceux ayant été
+développés ainsi que leur niveau d’exigences pédagogiques, au moins deux
+mois avant le début de l’année scolaire. *
 2
 
 Elles annoncent à l’OECO le nombre d’heures de prise en charge effectuées
@@ -180,13 +182,13 @@ et les coûts de traitements normatifs selon l’article 8, alinéa 1, au plus t
 deux mois après la fin de l’année scolaire.
 3
 
-Dans le calcul du montant admis à la compensation des charges, les émoluments versés à la commune par les parents au titre de la prise en charge sont
+Dans le calcul du montant admis à la compensation des charges, les émolu ments versés à la commune par les parents au titre de la prise en charge sont
 déduits des coûts de traitements normatifs. *
 4
 
-Le service compétent de la Direction de l’instruction publique verse aux communes le montant admis à la compensation des charges en deux tranches par
-année scolaire. Le versement de la première tranche correspond au maximum
-à 80 pour cent du budget présenté.
+Le service compétent de la Direction de l’instruction publique et de la culture
+verse aux communes le montant admis à la compensation des charges en
+deux tranches par année scolaire. Le versement de la première tranche correspond au maximum à 80 pour cent du budget présenté. *
 
 8 Emoluments
 Art. 10
@@ -201,20 +203,21 @@ Elles peuvent facturer aux parents un émolument supplémentaire pour les repas.
 
 Elles prennent en charge les frais de transport entre l’école et le lieu où le
 module d’école à journée continue est offert.
-
-5
-
-432.211.2
-
 Art. 11
 Calcul
 1
 Les tarifs de prise en charge sont calculés sur la base
 a
+
+du revenu et de la fortune des parents qui ont la garde de l’enfant,
+
+5
+
+432.211.2
+
 b
 c
 
-du revenu et de la fortune des parents qui ont la garde de l’enfant,
 de la taille de la famille et
 des coûts normatifs.
 2
@@ -314,9 +317,9 @@ minimal et le tarif maximal en fonction du revenu déterminant compte tenu
 d’éventuelles déductions.
 5
 
-Au début de chaque année scolaire, la Direction de l’instruction publique peut
-adapter les tarifs à hauteur des coûts de traitements normatifs conformément à
-l’article 8, alinéa 4.
+Au début de chaque année scolaire, la Direction de l’instruction publique et de
+la culture peut adapter les tarifs à hauteur des coûts de traitements normatifs
+conformément à l’article 8, alinéa 4. *
 Art. 16
 Formule de calcul
 1
@@ -649,6 +652,10 @@ Décision
 13.02.2019
 13.02.2019
 13.02.2019
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 10
 Entrée en vigueur
@@ -687,6 +694,10 @@ Entrée en vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -729,6 +740,10 @@ Art. 14 al. 1, d
 Art. 15 al. 3
 Titre T1
 Art. T1-1
+Art. 8 al. 4
+Art. 9 al. 1
+Art. 9 al. 4
+Art. 15 al. 5
 
 modifié
 modifié
@@ -765,6 +780,10 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 
 16-015
 16-015
@@ -801,6 +820,10 @@ introduit
 19-009
 19-009
 19-009
+20-015
+20-015
+20-015
+20-015
 
 11
 
@@ -828,8 +851,11 @@ Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 2
 Art. 8 al. 3
+Art. 8 al. 4
+Art. 9 al. 1
 Art. 9 al. 1
 Art. 9 al. 3
+Art. 9 al. 4
 Art. 11 al. 3
 Art. 12
 Art. 12 al. 3
@@ -849,9 +875,6 @@ Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, c
-Art. 14 al. 1, c
-Art. 14 al. 1, c
-Art. 14 al. 1, c
 
 28.05.2008
 22.04.2009
@@ -870,8 +893,11 @@ Art. 14 al. 1, c
 08.02.2019
 18.01.2012
 18.01.2012
+29.01.2020
 18.01.2012
+29.01.2020
 18.01.2012
+29.01.2020
 18.01.2012
 18.01.2012
 13.02.2019
@@ -891,9 +917,6 @@ Art. 14 al. 1, c
 30.01.2018
 13.02.2019
 18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
 
 Entrée en vigueur
 01.08.2008
@@ -913,8 +936,11 @@ Entrée en vigueur
 01.08.2019
 01.08.2012
 01.08.2012
+01.03.2020
 01.08.2012
+01.03.2020
 01.08.2012
+01.03.2020
 01.08.2012
 01.08.2012
 01.04.2019
@@ -934,9 +960,6 @@ Entrée en vigueur
 01.08.2018
 01.04.2019
 01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
 
 Modification
 
@@ -960,7 +983,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
+modifié
 introduit
 modifié
 modifié
@@ -980,9 +1006,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
 
 08-64
 09-48
@@ -1001,8 +1024,11 @@ modifié
 19-008
 12-20
 12-20
+20-015
 12-20
+20-015
 12-20
+20-015
 12-20
 12-20
 19-009
@@ -1022,9 +1048,6 @@ modifié
 18-022
 19-009
 12-20
-14-30
-16-015
-17-016
 
 432.211.2
 
@@ -1034,6 +1057,9 @@ Elément
 
 Décision
 
+Art. 14 al. 1, c
+Art. 14 al. 1, c
+Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, d
@@ -1065,11 +1091,15 @@ Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
+Art. 15 al. 5
 Art. 18 al. 1
 Titre T1
 Art. T1-1
 Annexe 1
 
+20.02.2014
+29.01.2016
+06.02.2017
 30.01.2018
 13.02.2019
 18.01.2012
@@ -1101,12 +1131,16 @@ Annexe 1
 06.02.2017
 30.01.2018
 13.02.2019
+29.01.2020
 18.01.2012
 13.02.2019
 13.02.2019
 18.01.2012
 
 Entrée en vigueur
+01.08.2014
+01.08.2016
+01.08.2017
 01.08.2018
 01.04.2019
 01.08.2012
@@ -1138,6 +1172,7 @@ Entrée en vigueur
 01.08.2017
 01.08.2018
 01.04.2019
+01.03.2020
 01.08.2012
 01.04.2019
 01.04.2019
@@ -1149,7 +1184,11 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1183,6 +1222,9 @@ introduit
 introduit
 Contenu modifié
 
+14-30
+16-015
+17-016
 18-022
 19-009
 12-20
@@ -1214,6 +1256,7 @@ Contenu modifié
 17-016
 18-022
 19-009
+20-015
 12-20
 19-009
 19-009
