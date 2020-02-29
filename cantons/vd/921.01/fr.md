@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/184107/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/212376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2018 (Actuelle)
-Document généré le : 10.03.2020
+Entrée en vigueur dès le 01.03.2020 (Actuelle)
+Document généré le : 01.01.2022
 
 LOI
 forestière
@@ -23,10 +23,8 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 vu la loi fédérale sur les forêts du 4 octobre 1991 (LFo) [A]
 vu l'ordonnance fédérale sur les forêts du 30 novembre 1992 (OFo) [B]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 [A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-
 [B] Ordonnance du 30.11.1992 sur les forêts (RS 921.01)
 
 Chapitre I
@@ -41,7 +39,7 @@ Art. 1
 
 But (LFo, art. 1)
 
-1 La présente loi a pour but d'assurer l'application de la législation fédérale sur les forêts. Elle vise en
+1 La présente loi a pour but d'assurer l'application de la législation fédérale sur les forêts[A]. Elle vise en
 
 particulier à :
 a.
@@ -68,15 +66,15 @@ les glissements de terrain, l'érosion et les chutes de pierres (dangers naturel
 3 En matière de bilan de CO2, elle vise à valoriser la forêt et ses produits au sein des cycles de carbone,
 
 de manière à contribuer à la réduction des gaz à effets de serre.
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
+
+1
 
 Art. 2
 
 Champ d'application
 
 1 La présente loi s'applique à l'ensemble des forêts sises sur le territoire cantonal.
-
-1
-
 2 Elle s'applique également à tous les secteurs exposés aux dangers naturels.
 
 Art. 3
@@ -112,13 +110,11 @@ berges boisées des cours d'eau.
 3 Le règlement [C] définit notamment les notions de pâturages boisés et de forêts de montagne.
 4 Les cultures d'arbres temporaires en terrain nu, non soumises au régime forestier, sont les plantations
 
-annoncées comme telles au département en charge des forêts (ci-après : le département) [D] au
-moment de leur installation. La nature inscrite au Registre foncier reste inchangée.
+annoncées comme telles au département en charge des forêts (ci-après : le département)[D] au moment
+de leur installation. La nature inscrite au Registre foncier reste inchangée.
 [A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-
 [C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
-
-[D] Actuellement Département du territoire et de l’environnement
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 5
 
@@ -147,19 +143,17 @@ Art. 6
 
 Département et service (LFo, art. 51)
 
-1 Le Conseil d'Etat désigne le département en charge des forêts [D] et le service en charge de
+1 Le Conseil d'Etat désigne le département en charge des forêts[D] et le service en charge de
 
-l'application de la législation forestière (ci-après : le service) [E] .
+l'application de la législation forestière (ci-après : le service)[D] .
+
+2
 
 2 Le service contribue à la coordination des politiques publiques qui interagissent avec le domaine de la
 
 forêt.
 
-2
-
-[D] Actuellement Département du territoire et de l’environnement
-
-[E] Direction générale de l'environnement
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 7
 
@@ -223,28 +217,29 @@ Principe
 
 forestiers en vue de rationaliser la gestion et l'exploitation de leurs forêts.
 
+3
+
 2 Le groupement forestier prend la forme d'une corporation de droit public dotée de la personnalité
 
 juridique.
 
-3
-
 3 Le Conseil d'Etat règle l'organisation des groupements forestiers, ainsi que la participation de l'Etat au
 
 coût des tâches confiées aux groupements forestiers et qui incombent au service de par la législation
-fédérale et cantonale.
+fédérale[A] et cantonale.
 4 Les propriétaires de forêts privées peuvent confier la gestion de leurs forêts aux groupements
 
 forestiers sur la base de contrats de gestion ou de baux à ferme.
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 Art. 12
 
 Droit supplétif
 
-1 A défaut de prescription légale, réglementaire ou statutaire, les dispositions du Code civil suisse [F] sur
+1 A défaut de prescription légale, réglementaire ou statutaire, les dispositions du Code civil suisse [E] sur
 
 les associations sont applicables par analogie aux groupements forestiers.
-[F] Code civil suisse du 10.12.1907 (RS 210)
+[E] Code civil suisse du 10 décembre 1907, RS 210
 
 Sous-section III
 Art. 13
@@ -277,7 +272,8 @@ Compétences
 
 1 Le règlement [C] fixe les compétences de l'inspecteur cantonal des forêts, des inspecteurs des forêts
 
-et des gardes forestiers de triage pour l'exécution de la législation fédérale et cantonale.
+et des gardes forestiers de triage pour l'exécution de la législation fédérale[A] et cantonale.
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 [C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
 
@@ -390,7 +386,9 @@ ou partie de la contribution.
 4 Les sommes perçues sont versées au Fonds cantonal de conservation des forêts.
 5 La taxe sur la plus-value n'est pas due lorsque l'autorisation de défrichement octroyée est liée à une
 
-mesure d'aménagement du territoire au sens de l'article 5 LAT.
+mesure d'aménagement du territoire au sens de l'article 5 LAT[F].
+
+[F] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 
 Art. 22
 
@@ -431,13 +429,13 @@ du patrimoine naturel et paysager en forêt.
 
 de l'alinéa 2.
 
-[C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
-
 1
 
 Modifié par la loi du 24.04.2018 entrée en vigueur le 01.09.2018
 
 6
+
+[C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
 
 Sous-section II
 Art. 23
@@ -454,9 +452,9 @@ intérêt digne de protection, la nature forestière d'un bien-fonds.
 
 habilitée à autoriser le défrichement est compétente.
 
-3 Outre les cas prévus par la législation fédérale, le service peut ordonner une constatation de la nature
+3 Outre les cas prévus par la législation fédérale[A], le service peut ordonner une constatation de la
 
-forestière notamment dans les cas suivants :
+nature forestière notamment dans les cas suivants :
 a.
 
 lors d'une demande de permis de construire à proximité d'une lisière qui n'a pas encore été
@@ -465,6 +463,7 @@ délimitée ;
 b.
 
 lorsqu'il y a atteinte illicite à l'aire forestière.
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 Art. 24
 
@@ -493,6 +492,8 @@ les oppositions. Elle peut faire l'objet d'une mention au Registre foncier.
 
 foncier pour les parcelles concernées. Les frais sont à la charge du requérant.
 
+7
+
 Section III
 Art. 25
 
@@ -504,23 +505,21 @@ a) forestières
 
 1 Les constructions et installations forestières ne sont autorisées, au sens de la loi fédérale sur
 
-l'aménagement du territoire (LAT) [G] , que si elles sont nécessaires à la réalisation des fonctions
+l'aménagement du territoire (LAT) [F] , que si elles sont nécessaires à la réalisation des fonctions
 forestières.
 2 Elles sont soumises à l'autorisation du service.
 
-7
-
-[G] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+[F] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 
 Art. 26
 
 b) non forestières
 
-1 Une autorisation exceptionnelle, au sens de la loi fédérale sur l'aménagement du territoire (LAT) [G] ,
+1 Une autorisation exceptionnelle, au sens de la loi fédérale sur l'aménagement du territoire (LAT) [F] ,
 
 pour construire en forêt de petites constructions ou installations non forestières ne peut être délivrée
 qu'avec l'autorisation du service.
-[G] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+[F] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 
 Art. 27
 
@@ -553,6 +552,9 @@ Accès aux forêts et circulation en forêt
 Accès (LFo, art. 14 ; CC, art. 699)
 
 1 L'accès du public à la forêt et l'évacuation des bois sont garantis dans les limites de la loi.
+
+8
+
 2 Les propriétaires fonciers doivent s'abstenir de toute entrave au libre accès aux forêts. Le
 
 département peut toutefois autoriser la pose de clôtures nécessaires à la conservation du milieu
@@ -567,8 +569,6 @@ Grandes manifestations en forêt (LFo, art. 14)
 2 Le Conseil d'Etat règle les modalités d'exécution pour les autorisations de grandes manifestations en
 
 forêt.
-
-8
 
 Art. 30
 
@@ -607,7 +607,7 @@ Exploitations et installations préjudiciables (LFo, art. 16)
 
 la gestion de la forêt sont interdites.
 
-2 La loi vaudoise sur l'expropriation [H] est applicable au rachat des droits qui créent un préjudice. Le
+2 La loi vaudoise sur l'expropriation [G] est applicable au rachat des droits qui créent un préjudice. Le
 
 Conseil d'Etat peut conférer le droit d'expropriation aux propriétaires privés des forêts.
 
@@ -615,7 +615,9 @@ Conseil d'Etat peut conférer le droit d'expropriation aux propriétaires privé
 
 des conditions, des exploitations et installations préjudiciables qui ne constituent pas un défrichement
 mais qui compromettent ou perturbent les fonctions de la forêt.
-[H] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[G] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+
+9
 
 Art. 33
 
@@ -634,8 +636,6 @@ Art. 34
 Dépôts (LFo, art. 27)
 
 1 Tout dépôt étranger à la forêt est interdit dans l'aire forestière.
-
-9
 
 Art. 35
 
@@ -696,6 +696,8 @@ d.
 
 les cartes de dangers naturels ;
 
+10
+
 e.
 
 les analyses de risques ;
@@ -716,8 +718,6 @@ Compétences cantonales
 
 des documents de base concernant notamment les avalanches, les chutes de pierres et les
 glissements de terrain superficiels.
-
-10
 
 2 L'Etat assure la coordination des mesures de prévention. Le service soutient leur réalisation, veille à
 
@@ -773,13 +773,13 @@ Obligations des exploitants d'installations
 transport notamment soumises à concession, ainsi que les usines électriques et les installations de
 transport de fluides, d'énergie et de communication) ont la responsabilité de prendre, à leur charge, des
 mesures préventives pour protéger les usagers contre les dangers naturels.
+11
+
 2 Ces mesures ne s'appliquent pas aux chemins forestiers de desserte, aux dessertes rurales ni aux
 
 sentiers et cheminements pédestres situés en forêt.
 
 3 Les domaines skiables sont dans tous les cas soumis à la règle énoncée à l'alinéa premier.
-
-11
 
 Chapitre IV
 
@@ -842,8 +842,10 @@ vaudoise. Ils fixent à long terme les objectifs principaux de la conservation e
 forêts, les conditions cadres de l'exploitation, ainsi que les intérêts en cause et leur coordination.
 3 Les plans directeurs forestiers lient les autorités cantonales. Ils servent également de document de
 
-référence lors de l'élaboration des plans directeurs communaux et régionaux au sens de la LATC [G] .
-[G] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+référence lors de l'élaboration des plans directeurs communaux et régionaux au sens de la LATC [F] .
+[F] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+
+12
 
 Art. 44
 
@@ -852,8 +854,6 @@ Elaboration, procédure d'approbation et révision
 1 Les plans directeurs forestiers sont établis par le service en concertation notamment avec les
 
 autorités communales, la population et les organisations intéressées.
-
-12
 
 2 Après examen préalable par les services cantonaux concernés, les projets de plans directeurs
 
@@ -917,13 +917,14 @@ Art. 47
 Procédure d'approbation
 
 1 Le plan de gestion des forêts est soumis à l'approbation du département.
+
+13
+
 2 L'approbation du plan de gestion par le département porte en particulier sur :
 
 a.
 
 la possibilité maximale d'exploitations ;
-
-13
 
 b.
 
@@ -998,6 +999,8 @@ plans sectoriels.
 
 déposés au service où ils peuvent être consultés.
 
+14
+
 Art. 51
 
 Révision
@@ -1005,8 +1008,6 @@ Révision
 1 Les plans sectoriels forestiers sont réexaminés en principe tous les 25 ans. Ils sont adaptés lorsque
 
 les circonstances l'exigent.
-
-14
 
 Section II
 Art. 52
@@ -1071,6 +1072,8 @@ Identification des bois
 
 permettant de les identifier.
 
+15
+
 Art. 56
 
 Période d'exploitation des bois
@@ -1079,8 +1082,6 @@ Période d'exploitation des bois
 
 le 31 mai et en plaine entre le 1er septembre et le 15 avril.
 2 Des dérogations peuvent être octroyées par le service.
-
-15
 
 3 Lorsque la protection d'espèces menacées l'impose, le service peut restreindre l'exploitation des bois
 
@@ -1141,26 +1142,25 @@ les propriétaires et sont approuvés par les services cantonaux concernés.
 
 pâturages boisés sont basés sur un accord entre l'exploitant, le propriétaire et le service.
 
+16
+
 Art. 61
 
 b) Charge usuelle en bétail
 
 1 La charge usuelle en bétail sur les pâturages boisés, fixée par le service en charge de la politique
 
-agricole, doit permettre le rajeunissement et la conservation des boisés ainsi que la pérennité de
+agricole[D], doit permettre le rajeunissement et la conservation des boisés ainsi que la pérennité de
 l'exploitation agricole.
-
-2 Le service en charge de la politique agricole [I] et le service coordonnent toute décision modifiant
+2 Le service en charge de la politique agricole et le service coordonnent toute décision modifiant
 
 l'exploitation du pâturage boisé.
-
-16
 
 3 Le département peut prendre les mesures de protection nécessaires contre les dommages provoqués
 
 par le bétail.
 
-[I] Service de l'agriculture
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 62
 
@@ -1170,13 +1170,15 @@ Produits de la forêt
 
 forêts et des espèces, la récolte des cônes tombés, des champignons, des fruits sauvages ainsi que
 l'arrachage de toute plante croissant à l'état sauvage, y compris mousses, autres bryophytes et lichens
-est autorisée dans les limites fixées par le règlement concernant la protection de la flore. L'arrachage
+est autorisée dans les limites fixées par le règlement concernant la protection de la flore[H]. L'arrachage
 des mousses, autres bryophytes et lichens requiert en outre l'autorisation du propriétaire.
 2 L'enlèvement de tout arbre, arbuste ou semis quelles que soient ses dimensions, de chablis et de tout
 
 bois gisant, ainsi que l'enlèvement de fane, de branches, de pierres et de terre ne peut avoir lieu sans
 autorisation du propriétaire.
 3 La culture en forêt des produits particuliers de la forêt est soumise à l'autorisation du service.
+
+[H] Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
 
 Art. 63
 
@@ -1208,6 +1210,8 @@ Domaines cantonaux
 
 raisons d'intérêt public ou en faveur des communes.
 
+17
+
 2 Les compétences relatives aux ventes de forêts propriétés de l'Etat sont déterminées conformément
 
 aux principes généraux applicables en matière financière et en matière d'organisation de l'Etat.
@@ -1219,8 +1223,6 @@ Limites de propriété
 1 En principe, une ouverture d'au moins 50 centimètres doit être maintenue de part et d'autre de la
 
 limite de deux fonds boisés.
-
-17
 
 Section III
 Art. 67
@@ -1242,12 +1244,12 @@ décréter la création de syndicats de grands travaux, d'entretien ou de travau
 b.
 
 prendre les mesures d'expropriation nécessaires ; la loi vaudoise sur l'expropriation
-du 25 novembre 1974 est applicable [H] ;
+du 25 novembre 1974 est applicable [G] ;
 
 c.
 
 prendre des décisions de conservation.
-[H] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[G] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
 
 Art. 68
 
@@ -1279,6 +1281,8 @@ l'article 16 de la présente loi.
 
 5 L'entretien de l'objet incombe au propriétaire.
 
+18
+
 Art. 69
 
 Lutte contre les parasites (LFo, art. 27 ; OFo, art. 28 et 29)
@@ -1294,8 +1298,6 @@ les mesures de lutte et veille à leur exécution.
 3 Lorsque des bois ne sont pas écorcés, leurs propriétaires sont tenus de prendre les mesures propres
 
 à éviter la propagation des parasites.
-
-18
 
 Art. 70
 
@@ -1331,12 +1333,12 @@ Ecole professionnelle (LFo, art. 29 et 30 ; OFo, art. 33)
 
 1 Le Centre de formation professionnelle forestière est une école professionnelle au sens de la
 
-législation cantonale sur la formation professionnelle.
+législation cantonale sur la formation professionnelle[I].
 
 2 Il gère la formation professionnelle initiale, la formation continue et le perfectionnement.
 3 Il prépare à l'obtention du CFC ou de tout autre document officiel délivré par le département en charge
 
-de la formation professionnelle attestant de la réussite d'une formation.
+de la formation professionnelle[D] attestant de la réussite d'une formation.
 
 4 L'enseignement professionnel et les cours interentreprises sont dispensés par le Centre de formation
 
@@ -1345,6 +1347,11 @@ professionnelle forestière.
 5 Il contribue à promouvoir la sécurité et la santé au travail par le biais de la Commission de sécurité
 
 forestière (COSSEC).
+
+[D] Voir l'organigramme de l'Etat de Vaud
+[I] Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+
+19
 
 Art. 73
 
@@ -1363,8 +1370,6 @@ Ingénieurs forestiers (LFo, art. 29 et 30 ; OFo, art. 32)
 1 Le service participe à l'organisation des stages pratiques prévus par la législation fédérale pour les
 
 candidats ingénieurs forestiers.
-
-19
 
 Art. 75
 
@@ -1387,9 +1392,11 @@ Fonds du Centre de formation professionnelle forestière
 
 financement d'activités et de prestations liées à la formation professionnelle forestière.
 
-2 Le règlement fixe l'alimentation du fonds ainsi que les compétences pour le financement des
+2 Le règlement[C] fixe l'alimentation du fonds ainsi que les compétences pour le financement des
 
 différentes opérations.
+
+[C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
 
 Chapitre VI
 
@@ -1415,6 +1422,8 @@ publics.
 
 de l'économie forestière et du bois.
 
+20
+
 Section II
 
 Indemnités et aides financières
@@ -1435,8 +1444,6 @@ public.
 3 Sous réserve des cas d'indemnités prévus par la présente loi, celle-ci ne confère aucun droit à l'octroi
 
 d'une subvention.
-
-20
 
 Art. 79
 
@@ -1502,11 +1509,15 @@ Conditions spécifiques de révocation ou d'adaptation des subventions
 
 octroi ont évolué de manière significative.
 
+21
+
 2 En cas de changement d'affectation du bien subventionné, le service peut exiger la restitution totale
 
 ou partielle de la subvention.
 
-3 Pour les autres cas, les dispositions de la loi sur les subventions sont applicables.
+3 Pour les autres cas, les dispositions de la loi sur les subventions[J] sont applicables.
+
+[J] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 82
 
@@ -1520,15 +1531,13 @@ pourcentage des coûts effectifs.
 
 service. Le montant des subventions ne peut pas dépasser le montant calculé avec le taux maximal.
 
-21
-
 Art. 83
 
 Calcul des subventions
 
 1 Les taux maximaux des subventions ainsi que les critères permettant d'arrêter le montant de la
 
-subvention sont fixés par une directive du département en charge des forêts [D] .
+subvention sont fixés par une directive du département en charge des forêts[D] .
 
 2 Le calcul des indemnités et aides financières s'effectue en tenant compte notamment :
 
@@ -1555,7 +1564,7 @@ des difficultés spéciales d'exécution ;
 f.
 
 du solde des frais à la charge du bénéficiaire.
-[D] Actuellement Département du territoire et de l’environnement
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 84
 
@@ -1563,7 +1572,9 @@ Obligation de renseigner
 
 1 Les prescriptions relatives à l'obligation de renseigner et de collaborer prévues par la loi sur les
 
-subventions sont applicables.
+subventions[J] sont applicables.
+
+[J] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 85
 
@@ -1579,6 +1590,8 @@ a.
 
 vérifier l'utilisation de la subvention ;
 
+22
+
 b.
 
 s'assurer du respect des charges et conditions ;
@@ -1591,7 +1604,7 @@ gestion des risques ;
 d.
 
 disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les
-subventions.
+subventions[J].
 
 3 Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.–
 
@@ -1600,8 +1613,6 @@ relatives à la formule de rapport financier.
 4 Les prescriptions prévues par la loi sur les subventions [J] sont réservées.
 
 [J] Loi du 22.02.2005 sur les subventions (BLV 610.15)
-
-22
 
 Art. 86
 
@@ -1620,7 +1631,7 @@ Code des obligations [K] .
 
 subventionnés.
 
-[K] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[K] Code des obligations du 30 mars 1911, RS 220
 
 Art. 87
 
@@ -1648,11 +1659,12 @@ de la Confédération.
 
 durée de cette garantie peut excéder les cinq ans prévus par la loi sur les subventions [J] .
 
+23
+
 3 Les dispositions de la législation fédérale sur les forêts [A] concernant les crédits d'investissement
 
 sont applicables par analogie aux conditions d'octroi et de fonctionnement du fonds.
 [A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-
 [J] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Sous-section II
@@ -1671,8 +1683,6 @@ la protection de la population ainsi que des biens de valeur notable contre les 
 b.
 
 la prévention et la réparation des dégâts aux forêts ;
-
-23
 
 c.
 
@@ -1720,15 +1730,16 @@ les mesures organisationnelles.
 
 Art. 91
 
-Prévention et réparation des dégâts aux forêts
+Prévention et réparation des dégâts aux forêts 2
 
 1 En cas de catastrophe, l'Etat peut allouer des indemnités pour la reconstitution de toutes les forêts,
 
 quelle que soit leur fonction, ainsi que pour la réparation des installations endommagées.
 
-2 Afin de prévenir et réparer les dégâts aux forêts ayant une fonction protectrice et à celles des zones
+2 Afin de prévenir et réparer les dégâts aux forêts, l'Etat alloue des indemnités notamment pour :
 
-tampon, l'Etat alloue des indemnités notamment pour :
+2
+
 a.
 
 les mesures destinées à prévenir les dégâts extraordinaires tels que le feu, les maladies, les
@@ -1738,6 +1749,10 @@ b.
 
 la réparation des dégâts susmentionnés et des dommages causés par des dangers naturels, ainsi
 que les exploitations forcées qui en résultent.
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+24
 
 Art. 92
 
@@ -1768,8 +1783,6 @@ les mesures nécessaires à l'exécution des décisions de conservation ;
 e.
 
 l'élaboration de documents de gestion intégrée des pâturages boisés.
-
-24
 
 Art. 93
 
@@ -1832,6 +1845,8 @@ g.
 
 la production de plants et de semences d'essences forestières.
 
+25
+
 Art. 96
 
 Contributions de l'Etat
@@ -1855,9 +1870,6 @@ charges et des frais de fonctionnement.
 2 S'agissant des tâches courantes de gestion des forêts publiques, la facturation s'effectue sur la base
 
 de montants forfaitaires calculés par le service sur la base notamment des variables suivantes :
-
-25
-
 a.
 
 la surface forestière et la possibilité ;
@@ -1883,11 +1895,13 @@ Autorisations et décisions
 
 1 Sauf mention contraire expresse, le service est compétent pour délivrer toute autorisation ou prendre
 
-toute décision découlant de la législation fédérale sur les forêts ou de la présente loi.
+toute décision découlant de la législation fédérale sur les forêts[A] ou de la présente loi.
 
 2 Dans les autres cas, le service délivre à l'attention de l'autorité compétente un préavis ou
 
 l'autorisation spéciale requise.
+
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 Art. 99
 
@@ -1901,8 +1915,9 @@ d'application sera puni de l'amende, sans préjudice de l'obligation de réparer
 4 La poursuite se déroule selon la procédure prévue par la loi sur les contraventions [M] .
 
 [A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-
 [M] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+26
 
 Art. 100
 
@@ -1917,7 +1932,7 @@ ne sont pas exécutées, le service y pourvoira d'office aux frais du responsabl
 
 poursuite pour dettes et la faillite [N] .
 
-[N] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[N] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 101
 
@@ -1927,9 +1942,6 @@ Hypothèque légale (LFo, art. 50)
 
 d'application de la présente loi est garantie par une hypothèque légale, conformément aux dispositions
 du code de droit privé judiciaire vaudois [L] .
-
-26
-
 2 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition de
 
 l'autorité compétente ; elle indique le nom du débiteur, les immeubles grevés et la durée de la garantie.
@@ -1969,6 +1981,8 @@ Abrogation
 
 1 La loi forestière du 19 juin 1996 est abrogée.
 
+27
+
 Art. 105
 
 Entrée en vigueur
@@ -1978,4 +1992,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-27
+28
