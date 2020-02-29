@@ -4,287 +4,161 @@ sr: "427.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/174"
 title: "Verordnung des UVEK vom 23. Februar 2012 über die Förderung der Forschung im Strassenwesen"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/174/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-174-20120401-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/174/20200301/de/xml/fedlex-data-admin-ch-eli-cc-2012-174-20200301-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung des UVEK
-über die Förderung der Forschung im Strassenwesen
-
 427.72
 
-vom 23. Februar 2012 (Stand am 1. April 2012)
+Verordnung des UVEK<br>über die Förderung der Forschung im Strassenwesen
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK),
-gestützt auf Artikel 16 Absatz 5 des Forschungs- und
-Innovationsförderungsgesetzes vom 7. Oktober 19831 (FIFG),
+vom 23. Februar 2012 (Stand am 1. März 2020)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
+
+gestützt auf Artikel 37 Absatz 2 des Bundesgesetzes vom 22. März 1985[^1] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG),[^2]
+
 verordnet:
 
-1. Abschnitt: Forschungsbeiträge, Kommission und Programme
-Art. 1
+# 1. Abschnitt: Forschungsbeiträge, Forschungskonzepte und ‑programme, Aufgaben des ASTRA und der Kommission[^3]
 
-Forschungsbeiträge
+###### Art. 1 Forschungsbeiträge
 
-1 Das Bundesamt für Strassen (ASTRA) kann im Rahmen des verfügbaren For-
+<sup>1</sup> Das Bundesamt für Strassen (ASTRA) kann im Rahmen des verfügbaren Forschungskredites Beiträge zur Förderung von Forschungsarbeiten für Aufgaben im Bereich des Strassenverkehrs gewähren, an die der Bund nach dem MinVG Beiträge leisten kann.[^4]
 
-schungskredites Beiträge zur Förderung von Forschungsarbeiten für Aufgaben im
-Bereich Strassenverkehr gewähren, an die der Bund nach dem Bundesgesetz vom
-22. März 19852 über die Verwendung der zweckgebundenen Mineralölsteuer und
-der Nationalstrassenabgabe Beiträge leisten kann.
-2 An die Grundlagenforschung mit rein wissenschaftlicher Zielsetzung und an die
+<sup>2</sup> An die Grundlagenforschung mit rein wissenschaftlicher Zielsetzung und an die industrienahe Forschung werden keine Beiträge geleistet.
 
-industrienahe Forschung werden keine Beiträge geleistet.
-Art. 2
+###### Art. 2[^5] Aufgaben des ASTRA
 
-Aufgaben der Kommission für Forschung im Strassenwesen
+<sup>1</sup> Das ASTRA erstellt alle vier Jahre ein Forschungskonzept mit den Forschungsschwerpunkten und übermittelt dieses zur Stellungnahme an die Kommission für Forschung im Strassenwesen (Kommission).
 
-1 Die Kommission für Forschung im Strassenwesen (Kommission) prüft die Gesu-
+<sup>2</sup> Es stellt sicher, dass die Forschungsschwerpunkte mit den übrigen Forschungsaktivitäten innerhalb des UVEK im Einklang stehen.
 
-che um Beiträge aus dem Forschungskredit.
-2 Sie koordiniert die Bestrebungen der verschiedenen an der Forschung im Stras-
+<sup>3</sup> Es erstellt alle zwei Jahre ein Forschungsprogramm und übermittelt dieses zur Stellungnahme an die Kommission. Das Forschungsprogramm gibt die konkreten Forschungsthemen für die nächsten beiden Jahre vor und legt dar, wie die dafür vorgesehenen Mittel verwendet werden sollen.
 
-senwesen interessierten Stellen. Zu diesem Zweck erstellt sie ein Mehrjahresprogramm, das Auskunft gibt über die forschungspolitischen Absichten in den nächsten
-drei Jahren und über die mittelfristigen Dringlichkeiten und Schwerpunkte. Sie
-aktualisiert das Mehrjahresprogramm jährlich.
-3 Sie legt das Mehrjahresprogramm nach der Aktualisierung dem ASTRA vor.
+<sup>4</sup> Das ASTRA stellt sicher, dass die Bundesmittel für die Forschung im Strassenwesen koordiniert und wirksam verwendet werden.
 
-Art. 3
+###### Art. 3[^6] Aufgaben der Kommission für Forschung im Strassenwesen
 
-Aufgaben des ASTRA
+<sup>1</sup> Die Kommission unterstützt das ASTRA bei der strategischen Ausrichtung der Forschung im Strassenwesen und begutachtet Gesuche um Forschungsbeiträge (Art. 5).
 
-1 Das ASTRA stellt sicher, dass das Mehrjahresprogramm der Kommission mit den
+<sup>2</sup> Sie nimmt Stellung zu dem vom ASTRA formulierten Forschungskonzept mit den Forschungsschwerpunkten.
 
-übrigen Forschungsaktivitäten innerhalb des UVEK im Einklang steht.
+<sup>3</sup> Sie prüft alle zwei Jahre das vom ASTRA festgelegte Forschungsprogramm.
 
-AS 2012 1189
-1
-SR 420.1
-2
-SR 725.116.2
+<sup>4</sup> Sie erstattet dem ASTRA jährlich Bericht über ihre Tätigkeit.
 
-1
+# 2. Abschnitt: Gesuchsverfahren[^7]
 
-427.72
+###### Art. 4 Einreichung der Gesuche
 
-Wissenschaft und Forschung
+Gesuche um Beiträge an Forschungsarbeiten müssen beim ASTRA eingereicht werden.
 
-2 Es
+###### Art. 5 Behandlung der Gesuche durch die Kommission
 
-erstellt gestützt auf das Mehrjahresprogramm der Kommission jährlich ein
-Programm, das die Prioritäten der Forschungsthemen für das nächste Jahr vorgibt
-und darlegt, wie die dafür vorgesehenen Mittel verwendet werden sollen.
+<sup>1</sup> Das ASTRA unterbreitet der Kommission das Forschungsgesuch zur Stellungnahme.
 
-3 Es wacht darüber, dass die Bundesmittel für die Forschung im Strassenwesen
+<sup>2</sup>
 
-koordiniert und wirksam verwendet werden.
+Die Kommission prüft, ob:
 
-2. Abschnitt: Verfahren
-Art. 4
+- a. die Thematik für eine wissenschaftliche Erforschung geeignet ist;
+- b. die Thematik bereits bearbeitet wird;
+- c.[^8] die Thematik mit den durch das zweijährige Forschungsprogramm des ASTRA vorgegebenen Prioritäten im Einklang steht; und
+- d. von der Erforschung des Themas ein Beitrag zur Lösung von Aufgaben im öffentlichen Interesse erwartet werden kann.
 
-Einreichung der Gesuche
+<sup>3</sup> Sie beantragt dem ASTRA, das Gesuch gutzuheissen oder abzulehnen. Könnte ein Gesuch in geänderter Fassung zur Gutheissung empfohlen werden, so leitet sie dieses zur Änderung an die Gesuchstellerin oder den Gesuchsteller zurück.
 
-Gesuche um Beiträge an Forschungsarbeiten müssen beim ASTRA eingereicht
-werden.
-Art. 5
+###### Art. 6 Entscheid des ASTRA
 
-Behandlung der Gesuche durch die Kommission
+<sup>1</sup> Das ASTRA entscheidet mittels Verfügung über die Gesuche für Forschungsbeiträge sowie über die Anschaffung von Hilfsmitteln.
 
-1 Das ASTRA unterbreitet der Kommission das Forschungsgesuch zur Stellung-
+<sup>2</sup> Erstrecken sich die Arbeiten eines Forschungsprojektes über mehrere Jahre, so hat das ASTRA die Möglichkeit, vorerst nur die Mittel für die im ersten Jahr vorgesehenen Arbeiten freizugeben.
 
-nahme.
-2 Die Kommission prüft, ob:
+<sup>3</sup> Mit der Gewährung eines Beitrages übernimmt das ASTRA keine Verpflichtung zur Erteilung von Zusatzkrediten.
 
-a.
+<sup>4</sup> Bei der Zusprechung der Forschungsbeiträge kann das ASTRA festlegen, mit welchen Institutionen die Forschungsstelle zusammenzuarbeiten hat.
 
-die Thematik für eine wissenschaftliche Erforschung geeignet ist;
+###### Art. 7 Berichterstattung
 
-b.
+Das ASTRA kann von den Forschungsstellen jederzeit einen Bericht über den Stand der Arbeiten und der beanspruchten Kredite verlangen.
 
-die Thematik bereits bearbeitet wird;
+###### Art. 8 Begleitgruppe
 
-c.
+Das ASTRA kann Fachpersonen beiziehen, welche die laufende Überwachung und eine von der Forschungsstelle unabhängige fachliche Beurteilung der Forschungsarbeit übernehmen.
 
-die Thematik mit den durch das Jahresprogramm des ASTRA vorgegebenen
-Prioritäten im Einklang steht; und
+# 3. Abschnitt: Abrechnung; Hilfsmittel der Forschung
 
-d.
+###### Art. 9 Abrechnung
 
-von der Erforschung des Themas ein Beitrag zur Lösung von Aufgaben im
-öffentlichen Interesse erwartet werden kann.
+<sup>1</sup> Die Forschungsstellen müssen für die ihnen zugesicherten Forschungsbeiträge die Abrechnungen mit Belegen dem ASTRA zur Kontrolle und Auszahlung der fälligen Beiträge einreichen.
 
-3 Sie beantragt dem ASTRA, das Gesuch gutzuheissen oder abzulehnen. Könnte ein
+<sup>2</sup> Das ASTRA führt eine Rechnung, aus der die zugesicherten und die aus den Forschungskrediten ausbezahlten Beiträge ersichtlich sind.
 
-Gesuch in geänderter Fassung zur Gutheissung empfohlen werden, so leitet sie
-dieses zur Änderung an die Gesuchstellerin oder den Gesuchsteller zurück.
-Art. 6
+###### Art. 10 Hilfsmittel der Forschung
 
-Entscheid des ASTRA
+<sup>1</sup> Die Forschungsstelle darf Maschinen, Geräte und andere Hilfsmittel der Forschung mit einem Anschaffungspreis von mehr als 1000 Franken aus Forschungskrediten nach dieser Verordnung nur erwerben, wenn die Anschaffung schon im Forschungsgesuch vorgesehen und mit diesem bewilligt worden ist. Sollen im Rahmen eines bewilligten Beitrages Hilfsmittel angeschafft werden, die nicht im Forschungsgesuch aufgeführt waren, so hat sie vorgängig die Zustimmung des ASTRA einzuholen.
 
-1 Das ASTRA entscheidet mittels Verfügung über die Gesuche für Forschungsbei-
+<sup>2</sup> Das ASTRA legt in seinem Entscheid die Eigentumsverhältnisse an den Hilfsmitteln fest. Verbleibt das Eigentum bei der Forschungsstelle, so ist der Restwert bei der Rechnung (Art. 9) angemessen zu berücksichtigen.
 
-träge sowie über die Anschaffung von Hilfsmitteln.
-2 Erstrecken sich die Arbeiten eines Forschungsprojektes über mehrere Jahre, so hat
+<sup>3</sup> Werden die Forschungsarbeiten aufgrund eines bewilligten Fortsetzungsgesuchs weitergeführt, so kann der Wert der Hilfsmittel zulasten des Forschungskredites wiederum als Ausgabe verbucht werden.
 
-das ASTRA die Möglichkeit, vorerst nur die Mittel für die im ersten Jahr vorgesehenen Arbeiten freizugeben.
-3 Mit der Gewährung eines Beitrages übernimmt das ASTRA keine Verpflichtung
+# 4. Abschnitt: Dokumentation; Veröffentlichung und Nutzung der Forschungsergebnisse
 
-zur Erteilung von Zusatzkrediten.
-4 Bei der Zusprechung der Forschungsbeiträge kann das ASTRA festlegen, mit wel-
+###### Art. 11 Dokumentation der Forschungsarbeit
 
-chen Institutionen die Forschungsstelle zusammenzuarbeiten hat.
+<sup>1</sup>
 
-2
+Nach Abschluss der Forschungsarbeit muss die Forschungsstelle dem ASTRA folgende Dokumente abliefern:
 
-Förderung der Forschung im Strassenwesen
+- a. einen ausführlichen Schlussbericht über die durchgeführte Arbeit und deren Ergebnisse;
+- b. eine Kurzfassung des Schlussberichts;
+- c. eine fachliche Beurteilung der Forschungsarbeit durch die Fachpersonen nach Artikel 8.
 
-Art. 7
+<sup>2</sup> Die fachliche Beurteilung der Forschungsarbeit ist in den Schlussbericht aufzunehmen.
 
-427.72
+<sup>3</sup> Die Forschungsstelle muss sämtliche Primärdaten und Forschungsprotokolle nach Abschluss der Forschungsarbeit während mindestens fünf Jahren archivieren.
 
-Berichterstattung
+###### Art. 12 Veröffentlichung und Nutzung der Forschungsergebnisse
 
-Das ASTRA kann von den Forschungsstellen jederzeit einen Bericht über den Stand
-der Arbeiten und der beanspruchten Kredite verlangen.
-Art. 8
+<sup>1</sup> Das ASTRA entscheidet über die Publikation des Schlussberichts im Rahmen der schweizerischen Veröffentlichungen im Strassenwesen.
 
-Begleitgruppe
+<sup>2</sup> Eine Veröffentlichung der Forschungsarbeit oder von Teilen derselben vor der Publikation des Schlussberichts bedarf der Genehmigung des ASTRA.
 
-Das ASTRA kann Fachpersonen beiziehen, welche die laufende Überwachung und
-eine von der Forschungsstelle unabhängige fachliche Beurteilung der Forschungsarbeit übernehmen.
+<sup>3</sup> Die Forschungsergebnisse dürfen vom ASTRA oder von anderen Bundesstellen für ihre eigenen Tätigkeiten oder für weitere Forschungsprojekte verwendet werden.
 
-3. Abschnitt: Abrechnung; Hilfsmittel der Forschung
-Art. 9
+<sup>4</sup> Werden die Ergebnisse der ganz oder teilweise mit Bundesmitteln finanzierten Forschung von der Forschungsstelle wirtschaftlich genutzt, so kann das ASTRA die Rückzahlung der gewährten Mittel nach Massgabe der erzielten Erträge und eine angemessene Gewinnbeteiligung verlangen. Derartige Rückzahlungen sind zugunsten der Rückstellung «Strassenverkehr» zu verbuchen.
 
-Abrechnung
-
-1 Die Forschungsstellen müssen für die ihnen zugesicherten Forschungsbeiträge die
-
-Abrechnungen mit Belegen dem ASTRA zur Kontrolle und Auszahlung der fälligen
-Beiträge einreichen.
-2 Das ASTRA führt eine Rechnung, aus der die zugesicherten und die aus den For-
-
-schungskrediten ausbezahlten Beiträge ersichtlich sind.
-Art. 10
-
-Hilfsmittel der Forschung
-
-1 Die Forschungsstelle darf Maschinen, Geräte und andere Hilfsmittel der Forschung
-
-mit einem Anschaffungspreis von mehr als 1000 Franken aus Forschungskrediten
-nach dieser Verordnung nur erwerben, wenn die Anschaffung schon im Forschungsgesuch vorgesehen und mit diesem bewilligt worden ist. Sollen im Rahmen eines
-bewilligten Beitrages Hilfsmittel angeschafft werden, die nicht im Forschungsgesuch aufgeführt waren, so hat sie vorgängig die Zustimmung des ASTRA einzuholen.
-2 Das ASTRA legt in seinem Entscheid die Eigentumsverhältnisse an den Hilfsmit-
-
-teln fest. Verbleibt das Eigentum bei der Forschungsstelle, so ist der Restwert bei
-der Rechnung (Art. 9) angemessen zu berücksichtigen.
-3 Werden die Forschungsarbeiten aufgrund eines bewilligten Fortsetzungsgesuchs
-
-weitergeführt, so kann der Wert der Hilfsmittel zulasten des Forschungskredites
-wiederum als Ausgabe verbucht werden.
-
-4. Abschnitt:
-Dokumentation; Veröffentlichung und Nutzung der
-Forschungsergebnisse
-Art. 11
-
-Dokumentation der Forschungsarbeit
-
-1 Nach Abschluss der Forschungsarbeit muss die Forschungsstelle dem ASTRA
-
-folgende Dokumente abliefern:
-3
-
-427.72
-
-Wissenschaft und Forschung
-
-a.
-
-einen ausführlichen Schlussbericht über die durchgeführte Arbeit und deren
-Ergebnisse;
-
-b.
-
-eine Kurzfassung des Schlussberichts;
-
-c.
-
-eine fachliche Beurteilung der Forschungsarbeit durch die Fachpersonen
-nach Artikel 8.
-
-2 Die fachliche Beurteilung der Forschungsarbeit ist in den Schlussbericht aufzu-
-
-nehmen.
-3 Die Forschungsstelle muss sämtliche Primärdaten und Forschungsprotokolle nach
-
-Abschluss der Forschungsarbeit während mindestens fünf Jahren archivieren.
-Art. 12
-
-Veröffentlichung und Nutzung der Forschungsergebnisse
-
-1 Das ASTRA entscheidet über die Publikation des Schlussberichts im Rahmen der
-
-schweizerischen Veröffentlichungen im Strassenwesen.
-2 Eine Veröffentlichung der Forschungsarbeit oder von Teilen derselben vor der
-
-Publikation des Schlussberichts bedarf der Genehmigung des ASTRA.
-3 Die Forschungsergebnisse dürfen vom ASTRA oder von anderen Bundesstellen für
-
-ihre eigenen Tätigkeiten oder für weitere Forschungsprojekte verwendet werden.
-4 Werden die Ergebnisse der ganz oder teilweise mit Bundesmitteln finanzierten
-
-Forschung von der Forschungsstelle wirtschaftlich genutzt, so kann das ASTRA die
-Rückzahlung der gewährten Mittel nach Massgabe der erzielten Erträge und eine
-angemessene Gewinnbeteiligung verlangen. Derartige Rückzahlungen sind zugunsten der Rückstellung «Strassenverkehr» zu verbuchen.
-Art. 13
-
-Recht am geistigen Eigentum
+###### Art. 13 Recht am geistigen Eigentum
 
 Unter Vorbehalt von Artikel 12 bleiben sämtliche Urheberrechte der Forschungsstelle gewahrt.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 14
+# 5. Abschnitt: Schlussbestimmungen
 
-Vollzug
+###### Art. 14 Vollzug
 
 Das ASTRA vollzieht diese Verordnung und erlässt Weisungen.
-Art. 15
 
-Anwendbarkeit des Subventionsgesetzes
+###### Art. 15 Anwendbarkeit des Subventionsgesetzes
 
-Das Subventionsgesetz vom 5. Oktober 19903 ist anwendbar.
+Das Subventionsgesetz vom 5. Oktober 1990[^9] ist anwendbar.
 
-3
+###### Art. 16 Aufhebung bisherigen Rechts
 
-4
+Die Verordnung vom 27. März 1986[^10] über die Förderung der Forschung im Strassenwesen wird aufgehoben.
 
-SR 616.1
-
-Förderung der Forschung im Strassenwesen
-
-Art. 16
-
-427.72
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 27. März 19864 über die Förderung der Forschung im Strassenwesen wird aufgehoben.
-Art. 17
-
-Inkrafttreten
+###### Art. 17 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2012 in Kraft.
 
-4
-
-[AS 1986 806]
-
-5
-
-427.72
-
-6
-
-Wissenschaft und Forschung
+[^1]: SR 725.116.2
+[^2]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^3]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^5]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^6]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^7]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^8]: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 403).
+[^9]: SR 616.1
+[^10]: [AS 1986 806]
