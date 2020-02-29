@@ -5,563 +5,331 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/505"
 title: "Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für den Umgang mit Kältemitteln (VFB-K)"
 short: "VFB-K"
 lang: "de"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/505/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-505-20070215-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/505/20200301/de/xml/fedlex-data-admin-ch-eli-cc-2005-505-20200301-de-xml-5.xml"
+format: "akn"
 ---
 
 814.812.38
-Verordnung des UVEK
-über die Fachbewilligung für den Umgang mit Kältemitteln
-(VFB-K)
-vom 28. Juni 2005 (Stand am 13. Februar 2007)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK),
-gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3–5 sowie
-23 Absatz 1 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20051
-(ChemRRV),
+Verordnung des UVEK<br>über die Fachbewilligung für den Umgang mit Kältemitteln
+
+(VFB-K)
+
+vom 28. Juni 2005 (Stand am 1. März 2020)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
+
+gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3–5 sowie 23 Absatz 1 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^1] (ChemRRV),
+
 verordnet:
 
-1. Abschnitt: Notwendigkeit und Voraussetzungen
-Art. 1
+# 1. Abschnitt: Notwendigkeit und Voraussetzungen
 
-Notwendigkeit einer Fachbewilligung
+###### Art. 1 Notwendigkeit einer Fachbewilligung
 
-1 Wer beim Herstellen, Installieren, Warten oder Entsorgen von Geräten oder Anla-
+<sup>1</sup> Wer beim Herstellen, Installieren, Warten oder Entsorgen von Geräten oder Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen, beruflich oder gewerblich mit Kältemitteln nach Anhang 2.10 Ziffer 1 Absatz 1 ChemRRV umgeht, benötigt eine Fachbewilligung.
 
-gen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen, beruflich oder
-gewerblich mit Kältemitteln nach Anhang 2.10 Ziffer 1 Absatz 1 ChemRRV
-umgeht, benötigt eine Fachbewilligung.
-2 In Betrieben, in denen eine Tätigkeit nach Absatz 1 ausgeübt wird, muss mindes-
+<sup>1bis</sup>
 
-tens eine verantwortliche Person eine Fachbewilligung haben; wird mit Kältemitteln
-ausserhalb des Betriebsgeländes umgegangen, muss mindestens eine Person mit
-Fachbewilligung anwesend sein.
-Art. 2
+Die Fachbewilligung wird beschränkt auf einen der folgenden Anwendungsbereiche:
 
-Erforderliche Fähigkeiten und Kenntnisse und deren Nachweis
+- a. Klimaanlagen, die in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden;
+- b. andere Geräte und Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen.[^2]
 
-1 Die Fachbewilligung wird einer Person erteilt, die über die erforderlichen Fähig-
+<sup>2</sup> In Betrieben, in denen eine Tätigkeit nach Absatz 1 ausgeübt wird, muss mindestens eine verantwortliche Person eine Fachbewilligung für den jeweiligen Anwendungsbereich haben; wird mit Kältemitteln ausserhalb des Betriebsgeländes umgegangen, muss mindestens eine Person mit einer Fachbewilligung für den jeweiligen Anwendungsbereich anwesend sein.[^3]
 
-keiten und Kenntnisse nach Anhang 1 verfügt.
-2 Als Nachweis der erforderlichen Fähigkeiten und Kenntnisse gilt das Bestehen
+###### Art. 2 Erforderliche Fähigkeiten und Kenntnisse und deren Nachweis
 
-einer Fachprüfung nach Artikel 3.
+<sup>1</sup> Eine Fachbewilligung nach Artikel 1 Absatz 1<sup>bis</sup> Buchstabe a wird einer Person erteilt, die über die erforderlichen Fähigkeiten und Kenntnisse nach Anhang 1 Ziffern 1 und 2 verfügt; eine Fachbewilligung nach Artikel 1 Absatz 1<sup>bis</sup> Buchstabe b wird einer Person erteilt, die über die erforderlichen Fähigkeiten und Kenntnisse nach Anhang 1 Ziffern 1 und 3 verfügt.[^4]
 
-AS 2005 3519
-1
-SR 814.81
+<sup>2</sup> Als Nachweis der erforderlichen Fähigkeiten und Kenntnisse gilt das Bestehen einer Fachprüfung nach Artikel 3.
 
-1
+# 2. Abschnitt: Fachprüfung
 
-814.812.38
+###### Art. 3
 
-Schutz des ökologischen Gleichgewichts
+<sup>1</sup> Durch die Fachprüfung soll festgestellt werden, ob die Kandidatinnen und Kandidaten die nach Anhang 1 für eine Fachbewilligung erforderlichen Fähigkeiten und Kenntnisse besitzen.
 
-2. Abschnitt: Fachprüfung
-Art. 3
-1 Durch die Fachprüfung soll festgestellt werden, ob die Kandidatinnen und Kandi-
+<sup>2</sup> Die Fachprüfung ist im Anhang 2 geregelt.
 
-daten die nach Anhang 1 für eine Fachbewilligung erforderlichen Fähigkeiten und
-Kenntnisse besitzen.
-2 Die Fachprüfung ist im Anhang 2 geregelt.
+# 3. Abschnitt: Gleichwertige Qualifikationen
 
-3. Abschnitt: Gleichwertige Qualifikationen
-Art. 4
+###### Art. 4 Ausbildungsabschlüsse von Schulen und Berufsbildungsinstitutionen
 
-Ausbildungsabschlüsse von Schulen und Berufsbildungsinstitutionen
+<sup>1</sup> Ein bestimmter Ausbildungsabschluss gilt als einer Fachbewilligung gleichwertig, wenn er den Anforderungen dieser Verordnung entspricht.
 
-1 Ein bestimmter Ausbildungsabschluss gilt als einer Fachbewilligung gleichwertig,
+<sup>2</sup> Das Bundesamt für Umwelt (BAFU)[^5] entscheidet über die Gleichwertigkeit auf Gesuch einer Schule oder einer Berufsbildungseinrichtung.
 
-wenn er den Anforderungen dieser Verordnung entspricht.
-2 Das Bundesamt für Umwelt (BAFU)2 entscheidet über die Gleichwertigkeit auf
+<sup>3</sup> Dem Gesuch müssen der Lehrplan und das Prüfungsreglement beiliegen.
 
-Gesuch einer Schule oder einer Berufsbildungseinrichtung.
-3 Dem Gesuch müssen der Lehrplan und das Prüfungsreglement beiliegen.
-4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
+<sup>4</sup> Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung gilt als Fachbewilligung.
 
-gilt als Fachbewilligung.
-Art. 5
+###### Art. 5 Fachbewilligungen nach bisherigem Recht
 
-Fachbewilligungen nach bisherigem Recht
+<sup>1</sup> Fachbewilligungen nach bisherigem Recht für den Umgang mit Kältemitteln behalten ihre Gültigkeit.
 
-1 Fachbewilligungen
+<sup>2</sup> Nach bisherigem Recht als einer Fachbewilligung gleichwertig anerkannte Prüfungen gelten als Fachbewilligung nach dieser Verordnung.
 
-nach bisherigem Recht für den Umgang mit Kältemitteln
-behalten ihre Gültigkeit.
+###### Art. 6 Gleichgestellte Fachbewilligungen
 
-2 Nach bisherigem Recht als einer Fachbewilligung gleichwertig anerkannte Prüfun-
+Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen gleichgestellt.
 
-gen gelten als Fachbewilligung nach dieser Verordnung.
-Art. 6
+# 4. Abschnitt: Aufgaben der zuständigen Stellen
 
-Gleichgestellte Fachbewilligungen
+###### Art. 7[^6] Trägerschaften
 
-Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
-gleichgestellt.
+<sup>1</sup>
 
-4. Abschnitt: Aufgaben der zuständigen Stellen
-Art. 7
+Die Trägerschaften für die Organisation von Fachprüfungen nach dieser Verordnung sind:
 
-Trägerschaft
+- a. im Anwendungsbereich nach Artikel 1 Absatz 1<sup>bis</sup> Buchstabe a: der Auto Gewerbe Verband Schweiz;
+- b. im Anwendungsbereich nach Artikel 1 Absatz 1<sup>bis</sup> Buchstabe b: der Schweizerische Verband für Kältetechnik.
 
-1 Die Trägerschaft für die Organisation von Fachprüfungen nach dieser Verordnung
+<sup>2</sup>
 
-ist der Schweizerische Verein für Kältetechnik.
-2
+Sie haben namentlich folgende Aufgaben innerhalb ihres jeweiligen Zuständigkeitsbereichs:
 
-2
+- a. Sie bezeichnen und beaufsichtigen die Prüfungsstellen.
+- b. Sie koordinieren die Fachprüfungen.
+- c. Sie führen eine Prüfungsstatistik.
+- d. Sie erstatten dem BAFU jährlich Bericht.
+- e. Sie sorgen bei Bedarf für Möglichkeiten, dass sich die Kandidatinnen und Kandidaten auf die Fachprüfungen vorbereiten können.
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-
-Fachbewilligung für den Umgang mit Kältemitteln
-
-814.812.38
-
-2 Sie hat namentlich folgende Aufgaben:
-
-a.
-
-Sie bezeichnet und beaufsichtigt die Prüfungsstellen.
-
-b.
-
-Sie koordiniert die Fachprüfungen.
-
-c.
-
-Sie führt eine Prüfungsstatistik.
-
-d.
-
-Sie erstattet dem BAFU jährlich Bericht.
-
-e.
-
-Sie sorgt bei Bedarf für Möglichkeiten der Vorbereitung auf die Fachprüfungen.
-
-Art. 8
-
-Prüfungsstellen
+###### Art. 8 Prüfungsstellen
 
 Die Prüfungsstellen haben folgende Aufgaben:
-a.
 
-Sie führen die Fachprüfungen durch.
+- a. Sie führen die Fachprüfungen durch.
+- b. Sie bieten in Absprache mit der Trägerschaft Vorbereitungskurse an.
+- c. Sie bestimmen die Examinatorinnen und Examinatoren.
+- d. Sie stellen die Fachbewilligungen nach bestandener Fachprüfung aus.
+- e. Sie melden der Trägerschaft die ausgestellten Fachbewilligungen.
+- f. Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellten Fachbewilligungen.
 
-b.
-
-Sie bieten in Absprache mit der Trägerschaft Vorbereitungskurse an.
-
-c.
-
-Sie bestimmen die Examinatorinnen und Examinatoren.
-
-d.
-
-Sie stellen die Fachbewilligungen nach bestandener Fachprüfung aus.
-
-e.
-
-Sie melden der Trägerschaft die ausgestellten Fachbewilligungen.
-
-f.
-
-Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellten Fachbewilligungen.
-
-Art. 9
-
-BAFU
+###### Art. 9 BAFU
 
 Das BAFU hat folgende Aufgaben und Befugnisse:
-a.
 
-Es bestellt einen Fachbewilligungsausschuss.
+- a. Es bestellt einen Fachbewilligungsausschuss.
+- b.[^7] Es übt die Aufsicht über die Trägerschaften aus.
+- c.[^8] Es führt ein Verzeichnis der von den Trägerschaften bezeichneten Prüfungsstellen.
+- d. Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
+- e. Es führt ein nicht öffentliches Verzeichnis der von den kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5 ChemRRV verfügten Massnahmen.
+- f. Es legt ein Muster für die Fachbewilligung fest.
 
-b.
+###### Art. 10 Fachbewilligungsausschuss
 
-Es übt die Aufsicht über die Trägerschaft aus.
+<sup>1</sup>
 
-c.
+Im Fachbewilligungsausschuss sind namentlich die folgenden Verwaltungsstellen und Organisationen vertreten:
 
-Es führt ein Verzeichnis der von der Trägerschaft bezeichneten Prüfungsstellen.
+- a. das BAFU;
+- b. das Bundesamt für Gesundheit;
+- c. das Staatssekretariat für Wirtschaft;
+- d. die Schweizerische Unfallversicherungsanstalt;
+- e. das Eidgenössische Büro für Konsumentenfragen;
+- f. die kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 ChemRRV;
+- g.[^9] der Schweizerische Verband für Kältetechnik;
+- h.[^10] die Fachvereinigung Wärmepumpen Schweiz;
+- i.[^11] der Fachverband Elektroapparate für Haushalt und Gewerbe Schweiz;
+- j.[^12] scienceindustries;
+- k. der Schweizerische Nutzfahrzeugverband ASTAG;
+- l.[^13] der Schweizerisch-Liechtensteinische Gebäudetechnikverband (suissetec);
+- m.[^14] die Vereinigung Schweizerischer Automobil-Importeure (auto-schweiz);
+- n.[^15] der Auto Gewerbe Verband Schweiz.
 
-d.
+<sup>2</sup> Das BAFU führt den Vorsitz.
 
-Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
+<sup>3</sup> Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser Verordnung.
 
-e.
+# 5. Abschnitt: Gebühren
 
-Es führt ein nicht öffentliches Verzeichnis der von den kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5 ChemRRV
-verfügten Massnahmen.
+###### Art. 11
 
-f.
+<sup>1</sup> Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
 
-Es legt ein Muster für die Fachbewilligung fest.
+<sup>2</sup> Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemikaliengebührenverordnung vom 18. Mai 2005[^16].
 
-Art. 10
+# 6. Abschnitt: …
 
-Fachbewilligungsausschuss
+###### Art. 12[^17]
 
-1 Im Fachbewilligungsausschuss sind namentlich die folgenden Verwaltungsstellen
+# 7. Abschnitt: Inkrafttreten
 
-und Organisationen vertreten:
-a.
+###### Art. 13
 
-das BAFU;
-
-b.
-
-das Bundesamt für Gesundheit;
-3
-
-814.812.38
-
-Schutz des ökologischen Gleichgewichts
-
-c.
-
-das Staatssekretariat für Wirtschaft;
-
-d.
-
-die Schweizerische Unfallversicherungsanstalt;
-
-e.
-
-das Eidgenössische Büro für Konsumentenfragen;
-
-f.
-
-die kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 ChemRRV;
-
-g.
-
-der Schweizerische Verein für Kältetechnik;
-
-h.
-
-die Arbeitsgemeinschaft Wärmepumpen;
-
-i.
-
-der Fachverband Elektrogeräte für Haushalt und Gewerbe Schweiz;
-
-j.
-
-die Schweizerische Gesellschaft für Chemische Industrie;
-
-k.
-
-der Schweizerische Nutzfahrzeugverband ASTAG;
-
-l.
-
-der Verband Schweizerischer Heizungs- und Lüftungsfirmen;
-
-m. die Vereinigung Schweizerischer Automobil-Importeure.
-2 Das BAFU führt den Vorsitz.
-3 Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser
-
-Verordnung.
-
-5. Abschnitt: Gebühren
-Art. 11
-1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
-2 Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemika-
-
-liengebührenverordnung vom 18. Mai 20053.
-
-6. Abschnitt: ...
-Art. 124
-
-7. Abschnitt: Inkrafttreten
-Art. 13
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-3
-4
-
-4
-
-SR 813.153.1
-Aufgehoben durch Ziff. I 5 der V des UVEK vom 26. Jan. 2007 über die Änderung von
-Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege
-(AS 2007 357).
-
-Fachbewilligung für den Umgang mit Kältemitteln
-
-814.812.38
 Anhang 1
+
 (Art. 2 Abs. 1)
 
-Erforderliche Fähigkeiten und Kenntnisse
-Wer eine Fachbewilligung nach dieser Verordnung erwerben will, muss für den
-entsprechenden Anwendungsbereich über folgende Fähigkeiten und Kenntnisse
-verfügen:
+# Erforderliche Fähigkeiten und Kenntnisse
 
-1
+Wer eine Fachbewilligung nach dieser Verordnung erwerben will, muss für den entsprechenden Anwendungsbereich über folgende Fähigkeiten und Kenntnisse verfügen:
 
-Grundlagen der Ökologie und Toxikologie
+## 1 Allgemeine Fähigkeiten und Kenntnisse
 
-1.1
+### 1.1 Grundlagen der Ökologie und Toxikologie
 
-Bestandteile und Funktionen eines Ökosystems erläutern können:
-– Biotop und Biozönose
-– Art und Individuum
-– Stoffkreisläufe (Nahrungskette; Nahrungsnetze) und Energieflüsse
+- 1.1.1
+  die Bestandteile und Funktionen eines Ökosystems erläutern können:
+  - – Biotop und Biozönose
+  - – Art und Individuum
+  - – Stoffkreisläufe (Nahrungskette; Nahrungsnetze) und Energieflüsse
+- 1.1.2
+  Umweltprobleme und Gefahren für den Menschen im Zusammenhang mit Kältemitteln beurteilen können:
+  - – Abbau der Ozonschicht
+  - – Erwärmung der Erdatmosphäre
+  - – Gewässerbelastung
+- 1.1.3
+  die wesentlichen Konzepte und Begriffe der Toxikologie erklären können:
+  - – die Aufnahmewege von Stoffen in den menschlichen Körper
+  - – die toxische Wirkung von Kältemitteln auf den Menschen mit den dazugehörenden Symptomen
+  - – Begriffe: *lokal, systemisch; akut, chronisch; Resorption, Verteilung,**Metabolismus**, Ausscheidung; erbgutverändernd, krebserzeugend, fortpflanzungsgefährdend*
 
-1.2
+### 1.2 Gesetzgebung über Umwelt-, Gesundheits- und Arbeitnehmerschutz
 
-Umweltprobleme und Gefahren für den Mensch im Zusammenhang mit
-Kältemitteln beurteilen können:
-– Abbau der Ozonschicht
-– Erwärmung der Erdatmosphäre
-– Gewässerbelastung
+- 1.2.1 den Zweck und den Geltungsbereich der wichtigsten rechtlichen Grundlagen im Zusammenhang mit Kältemitteln nennen können
+- 1.2.2 die Vorschriften betreffend Herstellung, Einfuhr, Verwendung und Entsorgung von Kältemitteln beschreiben können
+- 1.2.3 die zuständigen Bewilligungsbehörden und beratenden Behörden aufzählen können
 
-1.3
+### 1.3 Massnahmen zum Schutz der Umwelt und der Gesundheit
 
-Toxikologie:
-– die Aufnahmewege von Stoffen in den menschlichen Körper nennen
-können
-– toxikologische Begriffe erklären können: lokal, systemisch; akut, chronisch; Resorption, Verteilung, Metabolismus, Ausscheidung; erbgutverändernd, krebserzeugend, fortpflanzungsgefährdend
-– Toxizität von Kältemitteln: die Wirkung auf den Menschen mit den
-dazugehörenden Symptomen erklären können
+- 1.3.1 die Grundsätze und Verhaltensregeln erläutern können, die beim Umgang mit Kältemitteln und mit Kältemittel enthaltenden Geräten und Anlagen zu beachten sind
+- 1.3.2 die Vorkehrungen beherrschen, die beim Umgang mit Kältemitteln zum Schutz von Mensch und Umwelt nötig sind
+- 1.3.3 die Unfallverhütungsmassnahmen sowie Erste-Hilfe-Massnahmen beschreiben können
+- 1.3.4 die Möglichkeiten beschreiben können, wie das Entweichen von Kältemitteln in die Umwelt auf ein Minimum begrenzt werden kann
+- 1.3.5 anhand von Etiketten, Packungsbeilagen und Sicherheitsdatenblättern die Gefährlichkeit von Substanzen für Mensch und Umwelt einschätzen und vorgeschriebene Schutzmassnahmen befolgen können
+- 1.3.6 Vorsichtsmassnahmen im Umgang mit Kältemitteln bei Lagerung, Aufbereitung, Wartung und Folgearbeiten aufzeigen und umsetzen können
+- 1.3.7 die Umweltverträglichkeit verschiedener Kältemittel vergleichen können
 
-2
+## 2 Fähigkeiten und Kenntnisse für den Anwendungsbereich Klimaanlage, die in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden
 
-Gesetzgebung über Umwelt-, Gesundheits- und
-Arbeitnehmerschutz
+### 2.1 Umweltverträglichkeit, sachgerechte Verwendung und Entsorgung von Kältemitteln
 
-2.1
+- 2.1.1 die Eigenschaften und Verwendungszwecke der wichtigsten Kältemittel, die in Klimaanlagen in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden, aufzählen können
+- 2.1.2 die fachgerechte Entsorgung von Kältemitteln, Kältemaschinenöl und Klimaanlagen, die in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden, beschreiben können
+- 2.1.3 die fachgerechte Rückgewinnung des Kältemittels für die Entsorgung durchführen können
 
-Zweck und Geltungsbereich der wichtigsten rechtlichen Grundlagen im
-Zusammenhang mit Kältemitteln nennen können
+### 2.2 Sachgerechte Handhabung von Klimaanlagen in Strassenfahrzeugen, Land- oder Baumaschinen
 
-2.2
+- 2.2.1 die grundlegende Funktionsweise von Klimaanlagen, die in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden, erläutern können
+- 2.2.2 die Zweckmässigkeit der Verwendung von Geräten beurteilen können
+- 2.2.3 die Bedienung, die Wartung und den Unterhalt von Klimaanlagen, die in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden, erläutern können
+- 2.2.4 eine Dichtigkeitsprüfung nach dem Stand der Technik durchführen können
+- 2.2.5 die Nachfüllung der Klimaanlagen, die in Strassenfahrzeugen, Land- oder Baumaschinen verwendet werden, und andere typische Arbeiten am Kältekreislauf fachgerecht durchführen können
 
-Vorschriften betreffend Herstellung, Einfuhr, Verwendung und Entsorgung
-von Kältemitteln beschreiben können
+## 3 Fähigkeiten und Kenntnisse für den Anwendungsbereich andere Geräte und Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen
 
-2.3
+### 3.1 Umweltverträglichkeit, sachgerechte Verwendung und Entsorgung von Kältemitteln
 
-zuständige Bewilligungsbehörden und beratende Behörden aufzählen können
+- 3.1.1 die Eigenschaften und Verwendungszwecke der wichtigsten Kältemittel, die in Geräten und Anlagen für die Kühlung, Klimatisierung oder Wärmegewinnung verwendet werden, aufzählen können
+- 3.1.2 die fachgerechte Entsorgung von Kältemitteln, Kältemaschinenöl sowie Geräten und Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen, beschreiben können
+- 3.1.3 die fachgerechte Rückgewinnung des Kältemittels für die Entsorgung durchführen können
 
-5
+### 3.2 Sachgerechte Handhabung von Geräten und Anlagen
 
-814.812.38
-
-Schutz des ökologischen Gleichgewichts
-
-3
-
-Massnahmen zum Schutz der Umwelt und der Gesundheit
-
-3.1
-
-Grundsätze und Verhaltensregeln erläutern können, die beim Umgang mit
-Kältemitteln und mit Kältemittel enthaltenden Geräten und Anlagen zu
-beachten sind
-
-3.2
-
-Vorkehrungen beherrschen, die beim Umgang mit Kältemitteln zum Schutz
-von Mensch und Umwelt nötig sind
-
-3.3
-
-Unfallverhütungsmassnahmen sowie Erste-Hilfe-Massnahmen beschreiben
-können
-
-3.4
-
-Möglichkeiten beschreiben können, wie das Entweichen von Kältemitteln in
-die Umwelt auf ein Minimum begrenzt werden kann
-
-4
-
-Umweltverträglichkeit, sachgerechte Verwendung und
-Entsorgung
-
-4.1
-
-wichtigste Kältemittel, ihre Eigenschaften und Verwendungszwecke beurteilen können
-
-4.2
-
-Umweltverträglichkeit verschiedener Kältemittel vergleichen können
-
-4.3
-
-fachgerechte Entsorgung von Kältemitteln, Kältemaschinenöl und Kältemittel enthaltenden Geräten und Anlagen beschreiben können
-
-5
-
-Geräte und Anlagen sowie deren sachgerechte Handhabung
-
-5.1
-
-grundlegende Funktionsweise von Geräten und Anlagen erläutern können,
-die in der Kältetechnik verwendet werden
-
-5.2
-
-Zweckmässigkeit der Verwendung von Geräten beurteilen können
-
-5.3
-
-Bedienung, Wartung und Unterhalt von Geräten und Anlagen erläutern
-können
-
-6
-
-814.812.38
-
-Fachbewilligung für den Umgang mit Kältemitteln
+- 3.2.1 die grundlegende Funktionsweise von Geräten und Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen, erläutern können
+- 3.2.2 die Zweckmässigkeit der Verwendung von Geräten beurteilen können
+- 3.2.3 die Bedienung, die Wartung und den Unterhalt von Geräten und Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen, erläutern können
+- 3.2.4 eine Dichtigkeitsprüfung nach dem Stand der Technik durchführen können
+- 3.2.5 die Nachfüllung der Geräte und Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen und weitere typische Arbeiten am Kältekreislauf fachgerecht durchführen können
 
 Anhang 2
+
 (Art. 3 Abs. 2, 11 Abs. 1)
 
-Reglement über die Fachprüfungen
-1
+# Reglement über die Fachprüfungen
 
-Gegenstand
+## 1 Gegenstand
 
-Dieses Reglement bestimmt die Organisation der Fachprüfungen (Prüfungen) für die
-Fachbewilligung für den Umgang mit Kältemitteln, die Rechte und Pflichten der
-Kandidatinnen und Kandidaten sowie die mit der Organisation und Durchführung
-der Prüfungen zusammenhängenden Aufgaben der Trägerschaft und der Prüfungsstellen.
+Dieses Reglement bestimmt die Organisation der Fachprüfungen (Prüfungen) für die Fachbewilligung für den Umgang mit Kältemitteln, die Rechte und Pflichten der Kandidatinnen und Kandidaten sowie die mit der Organisation und Durchführung der Prüfungen zusammenhängenden Aufgaben der Trägerschaft und der Prüfungsstellen.
 
-2
-
-Durchführung
+## 2 Durchführung
 
 Die Prüfungen werden von den Prüfungsstellen durchgeführt.
 
-3
+## 2<sup>bis</sup> Umfang der Prüfung
 
-Periodizität und Sprache
+<sup>1</sup> Die Prüfung besteht aus einem theoretischen und einem praktischen Teil.
 
-Die Trägerschaft sorgt dafür, dass bei Bedarf Prüfungen auf Deutsch, Französisch
-oder Italienisch durchgeführt werden.
+<sup>2</sup> Die Prüfung wird auf den theoretischen Teil beschränkt, wenn die Kandidatin oder der Kandidat einen Ausbildungsabschluss nachweist, welcher den Anforderungen des praktischen Teils der Prüfung entspricht. Das BAFU veröffentlicht eine Liste der betreffenden Ausbildungsabschlüsse[^18].
 
-4
+## 3 Periodizität und Sprache
 
-Ausschreibung
+Die Trägerschaft sorgt dafür, dass bei Bedarf Prüfungen auf Deutsch, Französisch oder Italienisch durchgeführt werden.
 
-Die Trägerschaft gibt den Zeitpunkt von Prüfungen mindestens drei Monate vor
-deren Durchführung in geeigneter Weise bekannt.
+## 4 Ausschreibung
 
-5
+Die Trägerschaft gibt den Zeitpunkt von Prüfungen mindestens drei Monate vor deren Durchführung in geeigneter Weise bekannt.
 
-Anmeldung
+## 5 Anmeldung
 
-1 Wer an einer Prüfung teilnehmen will, hat sich spätestens zwei Monate im Voraus
+<sup>1</sup> Wer an einer Prüfung teilnehmen will, hat sich spätestens zwei Monate im Voraus schriftlich oder elektronisch anzumelden und die Gebühr spätestens einen Monat vor der Prüfung zu bezahlen.
 
-schriftlich oder elektronisch anzumelden und die Gebühr spätestens einen Monat vor
-der Prüfung zu bezahlen.
-2 Den Kandidatinnen und Kandidaten wird innerhalb von zwei Wochen nach Ablauf
+<sup>2</sup> Den Kandidatinnen und Kandidaten wird innerhalb von zwei Wochen nach Ablauf der Anmeldefrist mitgeteilt, ob die Prüfung durchgeführt wird. Zusammen mit dieser Mitteilung wird ihnen das Reglement über die Fachprüfungen zugestellt.
 
-der Anmeldefrist mitgeteilt, ob die Prüfung durchgeführt wird. Zusammen mit dieser
-Mitteilung wird ihnen das Reglement über die Fachprüfungen zugestellt.
+## 6 Gebühr
 
-7
+<sup>1</sup> Die Gebühr für die Prüfung beträgt je nach Aufwand 100–1200 Franken. Sie darf höchstens kostendeckend sein.
 
-814.812.38
+<sup>2</sup> In begründeten Fällen kann die Gebühr ganz oder teilweise zurückerstattet werden.
 
-6
+## 7 Form und Dauer
 
-Schutz des ökologischen Gleichgewichts
+<sup>1</sup> Der theoretische Teil der Prüfung kann schriftlich, mündlich oder teils schriftlich und teils mündlich durchgeführt werden.
 
-Gebühr
+<sup>2</sup> Die gesamte Prüfung dauert mindestens 90 Minuten und höchstens acht Stunden.
 
-1 Die Gebühr für die Prüfung beträgt je nach Aufwand 100–500 Franken. Sie darf
+## 8 Zulässige Hilfsmittel
 
-höchstens kostendeckend sein.
-2 In begründeten Fällen kann die Gebühr ganz oder teilweise zurückerstattet werden.
+Die Prüfungsstelle gibt die bei der Prüfung zulässigen Hilfsmittel rechtzeitig bekannt.
 
-7
+## 9 Abnahme mündlicher Prüfungen
 
-Form und Dauer
+Mündliche Prüfungen müssen von zwei examinierenden Personen abgenommen, bewertet und protokolliert werden.
 
-1 Die Prüfung kann schriftlich, mündlich oder teils schriftlich und teils mündlich
+## 10 Bewertung
 
-durchgeführt werden.
-2 Sie dauert mindestens 90 Minuten und höchstens drei Stunden.
+<sup>1</sup> Die Examinatorinnen und Examinatoren bewerten das in jedem einzelnen Prüfungsfach erzielte Resultat mit ganzen oder halben Noten von 6 bis 1. 6 ist die beste, 1 die schlechteste Note.
 
-8
+<sup>2</sup> Die Prüfung gilt als bestanden, wenn eine Durchschnittsnote von mindestens 4,0 erreicht wird.
 
-Zulässige Hilfsmittel
+<sup>3</sup> Knapp bestandene oder als ungenügend bewertete schriftliche Prüfungen müssen von einer zweiten Examinatorin oder einem zweiten Examinator beurteilt werden.
 
-Die Prüfungsstelle gibt die bei der Prüfung zulässigen Hilfsmittel rechtzeitig
-bekannt.
+## 11 Ausschluss
 
-9
+<sup>1</sup> Die Prüfungsstelle schliesst Kandidatinnen und Kandidaten, die in einem der Prüfungsfächer unerlaubte Hilfsmittel verwenden oder die Examinatorinnen und Examinatoren zu täuschen versuchen, von der Prüfung aus.
 
-Abnahme mündlicher Prüfungen
+<sup>2</sup> In diesem Fall gilt die Prüfung als nicht bestanden.
 
-Mündliche Prüfungen müssen von zwei examinierenden Personen abgenommen,
-bewertet und protokolliert werden.
-
-10
-
-Bewertung
-
-1 Die Examinatorinnen und Examinatoren bewerten das in jedem einzelnen Prü-
-
-fungsfach erzielte Resultat mit ganzen oder halben Noten von 6 bis 1. 6 ist die beste,
-1 die schlechteste Note.
-2 Die Prüfung gilt als bestanden, wenn eine Durchschnittsnote von mindestens 4,0
-
-erreicht wird.
-3 Knapp bestandene oder als ungenügend bewertete schriftliche Prüfungen müssen
-
-von einer zweiten Examinatorin oder einem zweiten Examinator beurteilt werden.
-
-11
-
-Ausschluss
-
-1 Die
-
-Prüfungsstelle schliesst Kandidatinnen und Kandidaten, die in einem der
-Prüfungsfächer unerlaubte Hilfsmittel verwenden oder die Examinatorinnen und
-Examinatoren zu täuschen versuchen, von der Prüfung aus.
-
-2 In diesem Fall gilt die Prüfung als nicht bestanden.
-
-8
-
-Fachbewilligung für den Umgang mit Kältemitteln
-
-12
-
-814.812.38
-
-Ausstellen der Fachbewilligung
+## 12 Ausstellen der Fachbewilligung
 
 Nach Bestehen der Prüfung wird der geprüften Person eine Fachbewilligung ausgestellt.
 
-13
+## 13 Recht auf Einsicht
 
-Recht auf Einsicht
+<sup>1</sup> Bei Nichtbestehen der Prüfung kann die geprüfte Person innerhalb von 20 Tagen nach Eröffnung des Entscheids bei der Prüfungsstelle in die Bewertung Einsicht nehmen.
 
-1 Bei Nichtbestehen der Prüfung kann die geprüfte Person innerhalb von 20 Tagen
+<sup>2</sup> Der Zeitpunkt der Einsichtnahme wird von der Prüfungsstelle festgelegt; sie berücksichtigt die Verfügbarkeit der geprüften Person.
 
-nach Eröffnung des Entscheids bei der Prüfungsstelle in die Bewertung Einsicht
-nehmen.
-2 Der
-
-Zeitpunkt der Einsichtnahme wird von der Prüfungsstelle festgelegt; sie
-berücksichtigt die Verfügbarkeit der geprüften Person.
-
-9
-
-814.812.38
-
-10
-
-Schutz des ökologischen Gleichgewichts
+[^1]: SR 814.81
+[^2]: Eingefügt durch Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^3]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^7]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^8]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^9]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^11]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^12]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^13]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^14]: Fassung gemäss Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^15]: Eingefügt durch Ziff. I der V des UVEK vom 20. Dez. 2019, in Kraft seit 1. März 2020 (AS 2020 27).
+[^16]: SR 813.153.1
+[^17]: Aufgehoben durch Ziff. I 5 der V des UVEK vom 26. Jan. 2007 über die Änderung von Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege, mit Wirkung seit 15. Febr. 2007 (AS 2007 357).
+[^18]: Die Liste der Ausbildungsabschlüsse, welche den Anforderungen des praktischen Teils der Prüfung entsprechen, kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Fachbewilligungen abgerufen werden.
