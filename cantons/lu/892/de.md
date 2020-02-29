@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/2591/show_as_json"
+version: "2020-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/3552/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.01.2016)
+vom 16.03.2015 (Stand 01.03.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -366,10 +366,10 @@ beschliesst:
 
 <sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn
 
-- a. der Unterhalt des Kindes anderweitig gesichert ist,
+- a. \* der Unterhalt des Kindes anderweitig gesichert ist, wobei das Erwerbseinkommen des minderjährigen Kindes nicht als anderweitige Sicherung des Unterhalts gilt,
 - b. das Kind sich dauernd im Ausland aufhält,
 - c. die Eltern zusammenwohnen,
-- d. der Elternteil, der Stiefelternteil, der eingetragene Partner oder die eingetragene Partnerin oder der Partner oder die Partnerin eines stabilen Konkubinats, in deren Haushalt das Kind lebt, eine bestimmte Einkommensgrenze zuzüglich eines bestimmten Prozentsatzes des Vermögens überschreitet; der Regierungsrat legt das Nähere, insbesondere die Einkommensgrenze, das massgebende Vermögen und den Prozentsatz, durch Verordnung fest,
+- d. \* …
 - e. das Kind oder die gesetzliche Vertretung, welche die Bevorschussung geltend macht, die erforderlichen Auskünfte oder Unterlagen vorenthält.
 
 ###### § 46 Umfang der Bevorschussung
@@ -377,6 +377,18 @@ beschliesst:
 <sup>1</sup> Der Umfang der Bevorschussung richtet sich nach dem im Rechtstitel genannten und nicht geleisteten Unterhaltsbeitrag.
 
 <sup>2</sup> Die Bevorschussung darf den Betrag der maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^9] nicht übersteigen.
+
+<sup>3</sup> Überschreitet das massgebende Einkommen gemäss § 46a eine bestimmte Grenze, reduziert sich die Bevorschussung gemäss den Absätzen 1 und 2 im Verhältnis der Höhe des massgebenden Einkommens zu dieser Grenze (Teilbevorschussung), bis der Anspruch ganz entfällt. \*
+
+<sup>4</sup> Bei minderjährigen Kindern ist für die Teilbevorschussung gemäss Absatz 3 das Einkommen des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in deren Haushalt das Kind lebt, zu berücksichtigen, bei volljährigen Kindern deren eigenes Einkommen. \*
+
+<sup>5</sup> Der Regierungsrat regelt das Nähere, insbesondere die Einkommensgrenzen, die Berechnung der Teilbevorschussung sowie den Ausschluss der Auszahlung von geringfügigen Beträgen, durch Verordnung. \*
+
+###### § 46a \* Massgebendes Einkommen
+
+<sup>1</sup> Das für die Bevorschussung massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung von Prämien der Krankenversicherung vom 24. Januar 1995[^10] sowie der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^11]. Dies gilt auch für Personen, die an der Quelle besteuert werden.
+
+<sup>2</sup> Vom massgebenden Einkommen gemäss Absatz 1 sind die bevorschussten Unterhaltsbeiträge abzuziehen.
 
 ###### § 47 Kostenpflicht
 
@@ -412,9 +424,15 @@ beschliesst:
 
 ###### § 52 Strafanzeige
 
-<sup>1</sup> Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^10] Strafanzeige einzureichen.
+<sup>1</sup> Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^12] Strafanzeige einzureichen.
 
 <sup>2</sup> Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert, sind diese anzeigeberechtigt.
+
+###### § 52a \* Prüfung und Ergänzung der Anmeldung
+
+<sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^13] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^14] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
+
+<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 7 des Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^15] gewährleisten.
 
 # 8 Sozialhilfe für Personen aus dem Asylbereich
 
@@ -480,16 +498,16 @@ beschliesst:
 
 ###### § 60 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über die Betreuung Erwachsener vom 10. März 1981[^11] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Betreuung Erwachsener vom 10. März 1981[^16] wird aufgehoben.
 
 ###### § 61 Änderung von Erlassen
 
-<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^12] geändert:
+<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^17] geändert:
 
-- a. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^13],
-- b. Gesundheitsgesetz vom 13. September 2005[^14],
-- c. Prämienverbilligungsgesetz vom 24. Januar 1995[^15],
-- d. Sozialhilfegesetz vom 24. Oktober 1989[^16].
+- a. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^18],
+- b. Gesundheitsgesetz vom 13. September 2005[^19],
+- c. Prämienverbilligungsgesetz vom 24. Januar 1995[^20],
+- d. Sozialhilfegesetz vom 24. Oktober 1989[^21].
 
 ###### § 62 Übergangsbestimmungen
 
@@ -499,11 +517,15 @@ beschliesst:
 
 <sup>3</sup> Eine Kostenersatzpflicht der Heimatgemeinde gegenüber dem Kanton oder der Aufenthaltsgemeinde nach bisherigem Recht besteht nur, wenn ihm oder ihr für die bis zum 7. April 2017 entstandenen Kosten vor dem 8. April 2018 Rechnung gestellt wird.
 
+###### § 62a \* Übergangsbestimmungen zur Änderung vom 2. Dezember 2019
+
+<sup>1</sup> In Fällen, in denen die Änderung vom 2. Dezember 2019 im Zeitpunkt ihres Inkrafttretens zu einer Kürzung des Anspruchs auf Bevorschussung führen würde, wird der Anspruch während einer Übergangsfrist von einem Jahr ab Inkrafttreten dieser Änderung nach dem bisherigen Recht berechnet.
+
 ###### § 63 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^17]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^22]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^18]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^23]
 
 K 2015 867 | G 2015 253
 
@@ -512,12 +534,28 @@ K 2015 867 | G 2015 253
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.03.2015 | 01.01.2016 | Erstfassung | K 2015 867 \| G 2015 253 |
+| § 45 Abs. 1, a. | 02.12.2019 | 01.03.2020 | geändert | G 2020-008 |
+| § 45 Abs. 1, d. | 02.12.2019 | 01.03.2020 | aufgehoben | G 2020-008 |
+| § 46 Abs. 3 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 46 Abs. 4 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 46 Abs. 5 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 46a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 52a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 62a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.03.2015 | 01.01.2016 | Erlass | Erstfassung | K 2015 867 \| G 2015 253 |
+| 02.12.2019 | 01.03.2020 | § 45 Abs. 1, a. | geändert | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 45 Abs. 1, d. | aufgehoben | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46 Abs. 3 | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46 Abs. 4 | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46 Abs. 5 | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46a | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 52a | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 62a | eingefügt | G 2020-008 |
 
 [^1]: KR 2015 202
 [^2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -528,12 +566,17 @@ K 2015 867 | G 2015 253
 [^7]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^8]: SR 220
 [^9]: SR 831.10
-[^10]: SR 311.0
-[^11]: G 1981 53 (SRL Nr. 209)
-[^12]: Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015 271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^13]: SRL Nr. 200
-[^14]: SRL Nr. 800
-[^15]: SRL Nr. 866
-[^16]: SRL Nr. 892
-[^17]: Der Regierungsrat setzte das Gesetz am 24. November 2015 auf den 1. Januar 2016 in Kraft (K 2015 3599).
-[^18]: Die Referendumsfrist lief am 20. Mai 2015 unbenützt ab (K 2015 1579).
+[^10]: SRL Nr. 866
+[^11]: SRL Nr. 866a
+[^12]: SR 311.0
+[^13]: SRL Nr. 25
+[^14]: SRL Nr. 620
+[^15]: SRL Nr. 38
+[^16]: G 1981 53 (SRL Nr. 209)
+[^17]: Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015 271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^18]: SRL Nr. 200
+[^19]: SRL Nr. 800
+[^20]: SRL Nr. 866
+[^21]: SRL Nr. 892
+[^22]: Der Regierungsrat setzte das Gesetz am 24. November 2015 auf den 1. Januar 2016 in Kraft (K 2015 3599).
+[^23]: Die Referendumsfrist lief am 20. Mai 2015 unbenützt ab (K 2015 1579).
