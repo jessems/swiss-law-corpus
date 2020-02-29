@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/115837/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.210
 
 Volksschulgesetz (VSG)
-vom 19.03.1992 (Stand 01.01.2019)
+vom 19.03.1992 (Stand 01.03.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung1),
@@ -141,8 +141,8 @@ andern Gemeinde besuchen. *
 
 Sind Trägergemeinden von Sekundarschulen nicht bereit, Schülerinnen und
 Schüler aus anderen Gemeinden, die keinen Sekundarschulunterricht führen,
-aufzunehmen, verfügt die zuständige Stelle der Erziehungsdirektion auf Gesuch hin über die Zuweisung oder über die Einführung eines entsprechenden
-Unterrichtsangebotes.
+aufzunehmen, verfügt die zuständige Stelle der Bildungs- und Kulturdirektion
+auf Gesuch hin über die Zuweisung oder über die Einführung eines entsprechenden Unterrichtsangebotes. *
 4
 
 Die Trägergemeinden von französischsprachigen Volksschulen regeln die Organisation des ersten Jahrs des gymnasialen Bildungsgangs. Bietet eine
@@ -191,7 +191,8 @@ Die Kindergarten- oder Schulzeit beträgt 38 bis 39 Wochen pro Jahr. *
 
 3
 
-Die Erziehungsdirektion legt unter Berücksichtigung der regionalen Unterschiede die Ferienzeiten fest. *
+Die Bildungs- und Kulturdirektion legt unter Berücksichtigung der regionalen
+Unterschiede die Ferienzeiten fest. *
 4
 
 Im Übrigen ist die Schulkommission im Rahmen der Bestimmungen dieses
@@ -231,7 +232,8 @@ Französisch oder Deutsch in den Gemeinden Biel-Bienne und Leubringen,
 c
 Deutsch in den übrigen Gemeinden.
 2
-Die Erziehungsdirektion kann Ausnahmen aus historischen Gründen bewilligen.
+Die Bildungs- und Kulturdirektion kann Ausnahmen aus historischen Gründen
+bewilligen. *
 
 5
 
@@ -242,8 +244,7 @@ Die Erziehungsdirektion kann Ausnahmen aus historischen Gründen bewilligen.
 Die Schulkommissionen können die andere Landessprache als Unterrichtssprache in einzelnen Fächern zulassen, wenn die Lehrkräfte über die notwendigen Qualifikationen verfügen.
 4
 
-Die Erziehungsdirektion legt die Rahmenbedingungen für den Unterricht in
-der anderen Landessprache im Lehrplan fest.
+Die Bildungs- und Kulturdirektion legt die Rahmenbedingungen für den Unterricht in der anderen Landessprache im Lehrplan fest. *
 Art. 10
 Obligatorischer und fakultativer Unterricht
 1
@@ -387,10 +388,12 @@ Dazu kann er sich insbesondere an Verlagsunternehmen beteiligen, Verträge
 mit Dritten abschliessen oder Lehrmittel bewerten und auszeichnen. *
 3
 
-Die Erziehungsdirektion beschliesst die erforderlichen Massnahmen. Vorbehalten bleiben die ordentlichen Ausgabenbefugnisse.
+Die Bildungs- und Kulturdirektion beschliesst die erforderlichen Massnahmen.
+Vorbehalten bleiben die ordentlichen Ausgabenbefugnisse. *
 Art. 14a * 2 Verwendung
 1
-Die Erziehungsdirektion kann Lehrmittel zur Verwendung obligatorisch erklären, wenn die Ideen und Ziele des Lehrplans oder die Koordination es erfordern.
+Die Bildungs- und Kulturdirektion kann Lehrmittel zur Verwendung obligatorisch erklären, wenn die Ideen und Ziele des Lehrplans oder die Koordination
+es erfordern. *
 2
 
 a
@@ -412,14 +415,14 @@ Art. 14b *
 
 Art. 14c * Kommissionen für Lehrplan- und Lehrmittelfragen
 1
-Die Erziehungsdirektion ernennt für den deutsch- und den französischsprachigen Kantonsteil je eine Kommission für Lehrplan- und Lehrmittelfragen.
+Die Bildungs- und Kulturdirektion ernennt für den deutsch- und den französischsprachigen Kantonsteil je eine Kommission für Lehrplan- und Lehrmittelfragen. *
 2
 
-Die Kommissionen beraten die Erziehungsdirektion in Lehrplan- und Lehrmittelfragen.
+Die Kommissionen beraten die Bildungs- und Kulturdirektion in Lehrplan- und
+Lehrmittelfragen. *
 3
 
-Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Aufgaben.
-
+Die Bildungs- und Kulturdirektion ernennt die Mitglieder und bestimmt die Aufgaben. *
 Art. 14d *
 
 Tagesschule
@@ -520,11 +523,11 @@ unterschritten werden.
 Zwischen den örtlichen Kirchenbehörden und der Schulleitung kann eine
 andere Ordnung getroffen werden, wobei die von der Schule freizuhaltende
 Unterrichtszeit gemäss Absatz 1 insgesamt nicht überschritten werden darf.
-Wenn keine Einigung erreicht wird, entscheidet die zuständige Stelle der Erziehungsdirektion. *
+Wenn keine Einigung erreicht wird, entscheidet die zuständige Stelle der Bildungs- und Kulturdirektion. *
 3
 
 Die Gemeinden stellen den anerkannten Landeskirchen für deren kirchlichen
-Unterricht nötigenfalls Schulräume zur Verfügung. Bei Meinungsverschiedenheiten entscheidet die zuständige Stelle der Erziehungsdirektion. *
+Unterricht nötigenfalls Schulräume zur Verfügung. Bei Meinungsverschiedenheiten entscheidet die zuständige Stelle der Bildungs- und Kulturdirektion. *
 4
 
 Auf Gesuch der zuständigen kirchlichen Instanzen gibt die Schulleitung den
@@ -628,7 +631,8 @@ Beiträge von geringer Höhe werden nicht gewährt.
 
 4
 
-Der Regierungsrat beschliesst abschliessend über die zur Verfügung stehenden Mittel für Beiträge an die Schulsozialarbeitskosten der Gemeinden. Die zuständige Stelle der Erziehungsdirektion verfügt den einzelnen Beitrag im Rahmen der bewilligten Mittel.
+Der Regierungsrat beschliesst abschliessend über die zur Verfügung stehenden Mittel für Beiträge an die Schulsozialarbeitskosten der Gemeinden. Die zuständige Stelle der Bildungs- und Kulturdirektion verfügt den einzelnen Beitrag
+im Rahmen der bewilligten Mittel. *
 5
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
@@ -1001,7 +1005,7 @@ e
 genügend personelle Ressourcen von Kanton und Gemeinden zur Verfügung gestellt werden können.
 2
 Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung der zuständigen
-Stelle der Erziehungsdirektion.
+Stelle der Bildungs- und Kulturdirektion. *
 3
 
 Zur Erhaltung eines ausgeglichenen Finanzhaushalts des Kantons kann der
@@ -1025,20 +1029,19 @@ Der Gemeinderat ist für Beschlüsse gemäss Absatz 1 Buchstabe a zuständig,
 wenn die Gemeinde keine andere Regelung trifft. *
 3
 
-Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung durch die zuständige Stelle der Erziehungsdirektion. Der Regierungsrat kann anstelle von Einzelgenehmigungen Rahmenbestimmungen über Klassen- und Lektionenzahlen
-erlassen, innerhalb deren die Gemeinde ihre Beschlüsse gemäss Absatz 1
-selbständig fasst. *
+Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung durch die zuständige Stelle der Bildungs- und Kulturdirektion. Der Regierungsrat kann anstelle
+von Einzelgenehmigungen Rahmenbestimmungen über Klassen- und Lektionenzahlen erlassen, innerhalb deren die Gemeinde ihre Beschlüsse gemäss
+Absatz 1 selbständig fasst. *
 4
 
 Für die Bereiche gemäss Absatz 1 kann der Regierungsrat Richtlinien erlassen, insbesondere auch für die Schülerzahlen.
 5
 
-Die Erziehungsdirektion kann anstelle der Gemeinde verfügen, sofern deren
-Beschlüsse gemäss Absatz 1 nicht den Richtlinien entsprechen. *
+Die Bildungs- und Kulturdirektion kann anstelle der Gemeinde verfügen, sofern deren Beschlüsse gemäss Absatz 1 nicht den Richtlinien entsprechen. *
 6
 
-Die zuständige Stelle der Erziehungsdirektion entscheidet auf Antrag der
-Gemeinde über die Einführung und Aufhebung von Förder- und Niveauunterricht an der Sekundarstufe I. *
+Die zuständige Stelle der Bildungs- und Kulturdirektion entscheidet auf Antrag
+der Gemeinde über die Einführung und Aufhebung von Förder- und Niveauunterricht an der Sekundarstufe I. *
 Art. 48
 Schulanlagen
 1
@@ -1076,7 +1079,7 @@ Der Kanton kann den Gemeinden Beiträge an ihre Schulbibliotheken und
 -mediotheken ausrichten. Das Nähere regelt der Regierungsrat durch Verordnung. *
 2
 
-Die Beiträge bewilligt der Regierungsrat unter Vorbehalt der Ausgabenbefugnis der Erziehungsdirektion abschliessend. *
+Die Beiträge bewilligt der Regierungsrat unter Vorbehalt der Ausgabenbefugnis der Bildungs- und Kulturdirektion abschliessend. *
 3
 
 …*
@@ -1100,7 +1103,9 @@ Die Beiträge betragen 30 bis 50 Prozent der Kosten von effizient durchgeführte
 
 3
 
-In Einzelfällen kann die zuständige Stelle der Erziehungsdirektion die Beiträge erhöhen oder den Kreis der berechtigten Gemeinden ausweiten, wenn
+In Einzelfällen kann die zuständige Stelle der Bildungs- und Kulturdirektion
+die Beiträge erhöhen oder den Kreis der berechtigten Gemeinden ausweiten,
+wenn *
 a
 
 eine Anpassung der Schulstruktur Einsparungen für den Kanton zur Folge
@@ -1111,7 +1116,7 @@ extreme Verhältnisse bezüglich der Kriterien nach Absatz 1 vorliegen.
 Der Kanton kann die Beiträge zur Erhaltung eines ausgeglichenen Finanzhaushalts plafonieren. Eine allfällige Priorisierung richtet sich nach den Kriterien gemäss Absatz 1.
 5
 
-Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Erziehungsdirektion abschliessend.
+Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Bildungs- und Kulturdirektion abschliessend. *
 6
 
 Er regelt die Berechtigung für Beiträge, die Beitragsbemessung und den
@@ -1156,14 +1161,14 @@ Der Beitrag wird pauschaliert und beträgt höchstens 30 Prozent der Normkosten.
 
 Der Regierungsrat
 
-a
+a*
 
-bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Erziehungsdirektion abschliessend und
+bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Bildungs- und Kulturdirektion abschliessend und
 b
 regelt insbesondere die Höhe des Pauschalbeitrags durch Verordnung.
 3
-Die zuständige Stelle der Erziehungsdirektion gewährt die Beiträge des
-Kantons an die einzelnen Gemeinden.
+Die zuständige Stelle der Bildungs- und Kulturdirektion gewährt die Beiträge
+des Kantons an die einzelnen Gemeinden. *
 
 9a Kantonale Schule französischer Sprache *
 Art. 49b * Grundsatz
@@ -1207,18 +1212,17 @@ Der Regierungsrat regelt die Grundsätze der Organisation der kantonalen
 Schule französischer Sprache durch Verordnung. Er berücksichtigt eine angemessene Selbständigkeit der kantonalen Schule französischer Sprache.
 2
 
-Die nähere Organisation sowie die Aufgaben und Befugnisse der Schulorgane werden in einem Schulreglement geregelt, das von der Erziehungsdirektion
-genehmigt wird.
+Die nähere Organisation sowie die Aufgaben und Befugnisse der Schulorgane werden in einem Schulreglement geregelt, das von der Bildungs- und Kulturdirektion genehmigt wird. *
 Art. 49g * Schulkommission
 1
-Die Erziehungsdirektion setzt eine Schulkommission ein, wobei die Interessen
-des Bundes angemessen zu berücksichtigen sind.
+Die Bildungs- und Kulturdirektion setzt eine Schulkommission ein, wobei die
+Interessen des Bundes angemessen zu berücksichtigen sind. *
 2
 
 Die Schulkommission stellt die gute Führung der kantonalen Schule französischer Sprache sicher. Sie
 a
 b
-c
+c*
 d
 e
 f
@@ -1226,8 +1230,7 @@ g
 
 nimmt die Schülerinnen und Schüler auf,
 sorgt für die Verankerung der Schule in der französischsprachigen Bevölkerung,
-erlässt unter Vorbehalt der Genehmigung durch die Erziehungsdirektion
-das Schulreglement,
+erlässt unter Vorbehalt der Genehmigung durch die Bildungs- und Kulturdirektion das Schulreglement,
 legt die strategische Ausrichtung fest und genehmigt insbesondere das
 Leitbild,
 ernennt und führt die Schulleitung,
@@ -1241,7 +1244,8 @@ Der Schulleitung obliegt die pädagogische und die betriebliche Führung der
 Schule.
 Art. 49i * Bedarfserhebung, Planung und Angebot
 1
-Die zuständige Stelle der Erziehungsdirektion erhebt und analysiert regelmässig den Bedarf an Ausbildungsplätzen.
+Die zuständige Stelle der Bildungs- und Kulturdirektion erhebt und analysiert
+regelmässig den Bedarf an Ausbildungsplätzen. *
 
 432.210
 
@@ -1249,13 +1253,13 @@ Die zuständige Stelle der Erziehungsdirektion erhebt und analysiert regelmässi
 
 2
 
-Die Erziehungsdirektion beschliesst, wie viele Ausbildungsplätze angeboten
-werden.
+Die Bildungs- und Kulturdirektion beschliesst, wie viele Ausbildungsplätze
+angeboten werden. *
 Art. 49k * Leistungsvereinbarung
 1
-Die zuständige Stelle der Erziehungsdirektion schliesst mit der kantonalen
-Schule französischer Sprache eine Leistungsvereinbarung ab und sorgt für
-eine regelmässige Berichterstattung und das Controlling.
+Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit der
+kantonalen Schule französischer Sprache eine Leistungsvereinbarung ab und
+sorgt für eine regelmässige Berichterstattung und das Controlling. *
 2
 
 Die Leistungsvereinbarung regelt die zu erbringenden Ausbildungsangebote,
@@ -1344,7 +1348,7 @@ Im Übrigen gelten die Artikel 85 bis 91 des Gemeindegesetzes vom 16. März
 Art. 53
 Vollzug *
 1
-Die zuständige Stelle der Erziehungsdirektion vollzieht die Volksschulgesetzgebung, soweit dieses Gesetz nichts anderes bestimmt. *
+Die zuständige Stelle der Bildungs- und Kulturdirektion vollzieht die Volksschulgesetzgebung, soweit dieses Gesetz nichts anderes bestimmt. *
 
 1)
 
@@ -1370,21 +1374,19 @@ Art. 55 *
 Art. 56
 Schulversuche
 1
-Die Erziehungsdirektion kann Schulversuche gestatten oder veranlassen, so
-insbesondere mit neuen Lehrmitteln, neuen Methoden, neuen Fächern oder
-neuen Schulformen.
+Die Bildungs- und Kulturdirektion kann Schulversuche gestatten oder veranlassen, so insbesondere mit neuen Lehrmitteln, neuen Methoden, neuen Fächern oder neuen Schulformen. *
 2
 
 Der Kanton übernimmt die zusätzlich anfallenden Kosten für Schulversuche,
-die von der Erziehungsdirektion veranlasst werden. An die zusätzlichen Kosten
-für gestattete Schulversuche werden Beiträge ausgerichtet.
+die von der Bildungs- und Kulturdirektion veranlasst werden. An die zusätzlichen Kosten für gestattete Schulversuche werden Beiträge ausgerichtet. *
 3
 
-Der Regierungsrat entscheidet im Rahmen des Voranschlages und unter Vorbehalt der Finanzkompetenz der Erziehungsdirektion abschliessend über die
-Übernahme der zusätzlichen Kosten.
+Der Regierungsrat entscheidet im Rahmen des Voranschlages und unter Vorbehalt der Finanzkompetenz der Bildungs- und Kulturdirektion abschliessend
+über die Übernahme der zusätzlichen Kosten. *
 4
 
-Die Erziehungsdirektion begleitet die Schulversuche und wertet sie aus.
+Die Bildungs- und Kulturdirektion begleitet die Schulversuche und wertet sie
+aus. *
 
 11 Verschiedenes
 11.1 Zusammenarbeit mit Dritten
@@ -1415,9 +1417,8 @@ Grundsätze *
 Der interkantonale Schulbesuch richtet sich nach den interkantonalen Vereinbarungen und ergänzend nach den nachfolgenden Bestimmungen *
 2
 
-Aus wichtigen Gründen kann die zuständige Stelle der Erziehungsdirektion
-den Besuch eines ausserkantonalen Volksschulangebots bewilligen und eine
-Kostengutsprache für die verlangten Schulgeldbeiträge leisten. *
+Aus wichtigen Gründen kann die zuständige Stelle der Bildungs- und Kulturdirektion den Besuch eines ausserkantonalen Volksschulangebots bewilligen und
+eine Kostengutsprache für die verlangten Schulgeldbeiträge leisten. *
 3
 
 Sie kann Schülerinnen und Schülern mit zivilrechtlichem Wohnsitz ausserhalb
@@ -1491,7 +1492,7 @@ anomaler Gebisse durch
 Die Wohnsitzgemeinden tragen die Kosten der Prophylaxe, unterstützen minderbemittelte Eltern und können weitere Behandlungskostenbeiträge ausrichten. *
 5
 
-Die Erziehungsdirektion erlässt Empfehlungen. *
+Die Bildungs- und Kulturdirektion erlässt Empfehlungen. *
 
 Art. 61
 Erziehungsberatung, Kinder- und jugendpsychiatrischer Dienst
@@ -1579,7 +1580,7 @@ Art. 65 *
 Bewilligung
 1
 Privatschulen, in denen Kinder ihre Volksschulpflicht erfüllen, bedürfen einer
-Bewilligung der Erziehungsdirektion. *
+Bewilligung der Bildungs- und Kulturdirektion. *
 Art. 66
 Bewilligungsvoraussetzungen *
 1
@@ -1620,7 +1621,7 @@ die Unterrichtsinhalte und -ziele den Übertritt in die öffentlichen Ausbildung
 
 Art. 66b * Aufsicht und Entzug
 1
-Die zuständige Stelle der Erziehungsdirektion beaufsichtigt die Privatschulen.
+Die zuständige Stelle der Bildungs- und Kulturdirektion beaufsichtigt die Privatschulen. *
 2
 
 Privatschulen erstatten der Aufsichtsbehörde periodisch Bericht über das Einhalten der Bewilligungsvoraussetzungen.
@@ -1632,8 +1633,7 @@ allen Belangen zu unterstützen, soweit dies für die Wahrnehmung der Aufsicht
 erforderlich ist. Sie können sich gegenüber der Aufsichtsbehörde nicht auf gesetzliche Geheimhaltungspflichten berufen.
 4
 
-Werden die Bewilligungsvoraussetzungen nicht eingehalten oder die Auskunfts- und Mitteilungspflichten verletzt, entzieht die Erziehungsdirektion die
-Bewilligung.
+Werden die Bewilligungsvoraussetzungen nicht eingehalten oder die Auskunfts- und Mitteilungspflichten verletzt, entzieht die Bildungs- und Kulturdirektion die Bewilligung. *
 Art. 67
 Beiträge
 1
@@ -1666,10 +1666,10 @@ Sie werden pauschal pro Schülerin und Schüler ausgerichtet und betragen
 höchstens 20 Prozent der entsprechenden Kosten der öffentlichen Schule. *
 5
 
-Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Erziehungsdirektion abschliessend. *
+Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Bildungs- und Kulturdirektion abschliessend. *
 Art. 67a * Leistungsverträge
 1
-Die zuständige Stelle der Erziehungsdirektion schliesst mit den beitragsberechtigten Privatschulen Leistungsverträge ab.
+Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den beitragsberechtigten Privatschulen Leistungsverträge ab. *
 2
 
 Die Leistungsverträge regeln die zu erbringenden Leistungen, die damit verbundenen Qualitätsvorgaben sowie die Berichterstattung und das Controlling.
@@ -1711,7 +1711,7 @@ Art. 71 *
 Bewilligung
 1
 Eltern, die ihre Kinder selbst oder privat unterrichten lassen, bedürfen einer
-Bewilligung der zuständigen Stelle der Erziehungsdirektion.
+Bewilligung der zuständigen Stelle der Bildungs- und Kulturdirektion. *
 Art. 71a * Bewilligungsvoraussetzungen
 1
 Die Bewilligung wird erteilt, wenn die Eltern gewährleisten, dass
@@ -1743,7 +1743,8 @@ Rechtspflege *
 Die regionalen Schulinspektorate beurteilen Beschwerden gegen Verfügungen, die Gemeindebehörden aufgrund dieses Gesetzes erlassen. *
 2
 
-Die Erziehungsdirektion beurteilt Beschwerden gegen Verfügungen und Beschwerdeentscheide der regionalen Schulinspektorate. *
+Die Bildungs- und Kulturdirektion beurteilt Beschwerden gegen Verfügungen
+und Beschwerdeentscheide der regionalen Schulinspektorate. *
 3
 
 Über Beschwerden, die den Übertritt in die Sekundarstufe I betreffen, entscheidet das Schulinspektorat ohne Verzug. *
@@ -1792,7 +1793,7 @@ Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 Er kann seine Befugnisse gemäss Artikel 12 Absätze 1 und 2, Artikel 12a Absatz 2, Artikel 17 Absatz 3, Artikel 25 Absatz 3, Artikel 26 Absätze 3 und 4, Artikel 27 Absatz 6, Artikel 46 Absatz 4, Artikel 46a Absatz 3, Artikel 47 Absätze 3
 und 4, Artikel 49a Absatz 6, Artikel 49a1 Absatz 4, Artikel 49a2 Absatz 2, Artikel
 49f Absatz 1, Artikel 54 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise
-der Erziehungsdirektion übertragen. *
+der Bildungs- und Kulturdirektion übertragen. *
 
 1)
 
@@ -3941,6 +3942,20 @@ geändert
 29.03.2018
 29.03.2018
 29.03.2018
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 01.08.2017
 01.08.2017
@@ -3960,6 +3975,20 @@ geändert
 01.01.2019
 01.01.2019
 01.01.2019
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 
 Art. 1 Abs. 2
 Art. 6a
@@ -3979,6 +4008,20 @@ Titel 9.3
 Art. 49a1
 Art. 49a2
 Art. 74 Abs. 2
+Art. 7 Abs. 3
+Art. 8 Abs. 3
+Art. 9a Abs. 2
+Art. 9a Abs. 4
+Art. 14 Abs. 3
+Art. 14a Abs. 1
+Art. 14c Abs. 1
+Art. 14c Abs. 2
+Art. 14c Abs. 3
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 20a Abs. 4
+Art. 46a Abs. 2
+Art. 47 Abs. 3
 
 eingefügt
 aufgehoben
@@ -3997,6 +4040,20 @@ Titel geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -4030,10 +4087,183 @@ Kindergartenoder Schuljahres
 18-064
 18-064
 18-064
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
 
 432.210
 
 48
+
+Beschluss
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+
+Inkrafttreten
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+
+Element
+Art. 47 Abs. 5
+Art. 47 Abs. 6
+Art. 49 Abs. 2
+Art. 49a Abs. 3
+Art. 49a Abs. 5
+Art. 49a2 Abs. 2,
+a
+Art. 49a2 Abs. 3
+Art. 49f Abs. 2
+Art. 49g Abs. 1
+Art. 49g Abs. 2, c
+Art. 49i Abs. 1
+Art. 49i Abs. 2
+Art. 49k Abs. 1
+Art. 53 Abs. 1
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 58 Abs. 2
+Art. 60 Abs. 5
+Art. 65 Abs. 1
+Art. 66b Abs. 1
+Art. 66b Abs. 4
+Art. 67 Abs. 5
+Art. 67a Abs. 1
+Art. 71 Abs. 1
+Art. 72 Abs. 2
+Art. 74 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
+
+49
+
+432.210
 
 Änderungstabelle - nach Artikel
 Element
@@ -4059,6 +4289,7 @@ Art. 6a Abs. 2
 Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 7 Abs. 4
 Art. 7 Abs. 5
@@ -4074,11 +4305,10 @@ Art. 8 Abs. 2
 Art. 8 Abs. 2
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 8 Abs. 3
 Art. 8 Abs. 4
 Art. 8 Abs. 4
 Art. 8a
-Art. 8a
-Art. 9 Abs. 1
 
 Beschluss
 19.03.1992
@@ -4103,6 +4333,7 @@ Beschluss
 12.09.1995
 21.03.2012
 01.02.2011
+29.01.2020
 27.03.2007
 10.06.2014
 27.03.2007
@@ -4118,11 +4349,10 @@ Beschluss
 29.01.2008
 21.03.2012
 29.01.2008
+29.01.2020
 29.01.2008
 21.03.2012
 05.09.2001
-29.01.2008
-21.03.2012
 
 Inkrafttreten
 01.08.1993
@@ -4147,6 +4377,7 @@ Inkrafttreten
 01.08.1997
 01.08.2013
 01.08.2012
+01.03.2020
 01.08.2008
 01.08.2017
 01.08.2008
@@ -4162,11 +4393,10 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2008
+01.03.2020
 01.08.2008
 01.08.2013
 01.08.2002
-01.08.2008
-01.08.2013
 
 Änderung
 Erstfassung
@@ -4194,6 +4424,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -4208,9 +4439,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
 geändert
+eingefügt
 
 BAG-Fundstelle
 1992 d 80 | f 82
@@ -4235,6 +4465,7 @@ BAG-Fundstelle
 96-52
 12-61
 11-105 | 12-11
+20-015
 08-7
 15-12
 08-7
@@ -4250,17 +4481,20 @@ BAG-Fundstelle
 08-75
 12-61
 08-75
+20-015
 08-75
 12-61
 02-22
-08-75
-12-61
 
-49
+432.210
 Element
+Art. 8a
+Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 9a
+Art. 9a Abs. 2
+Art. 9a Abs. 4
 Art. 10 Abs. 1
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
@@ -4290,25 +4524,25 @@ Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 2
+Art. 14 Abs. 3
 Art. 14a
 Art. 14a
+Art. 14a Abs. 1
 Art. 14b
 Art. 14b
 Art. 14c
 Art. 14c
-Art. 14d
-Art. 14d Abs. 1
-Art. 14d Abs. 2
-Art. 14d Abs. 3
-Art. 14d Abs. 4
-Art. 14d Abs. 5
-Art. 14e
+Art. 14c Abs. 1
 
-432.210
+50
 Beschluss
+29.01.2008
+21.03.2012
 21.03.2012
 21.03.2012
 29.01.2008
+29.01.2020
+29.01.2020
 29.01.2008
 21.03.2012
 21.03.2012
@@ -4338,24 +4572,24 @@ Beschluss
 16.06.1997
 21.03.2012
 16.06.1997
+29.01.2020
+16.06.1997
+06.06.2002
+29.01.2020
 16.06.1997
 06.06.2002
 16.06.1997
 06.06.2002
-16.06.1997
-06.06.2002
-16.06.1997
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
+29.01.2020
 
 Inkrafttreten
+01.08.2008
+01.08.2013
 01.08.2013
 01.08.2013
 01.08.2008
+01.03.2020
+01.03.2020
 01.08.2008
 01.08.2013
 01.08.2013
@@ -4385,24 +4619,24 @@ Inkrafttreten
 01.05.1998
 01.08.2013
 01.05.1998
+01.03.2020
 01.05.1998
 06.06.2002
+01.03.2020
 01.05.1998
 01.07.2002
 01.05.1998
 06.06.2002
-01.05.1998
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
+01.03.2020
 
 Änderung
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4432,24 +4666,24 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
 geändert
-eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+08-75
+12-61
 12-61
 12-61
 08-75
+20-015
+20-015
 08-75
 12-61
 12-61
@@ -4479,26 +4713,33 @@ BAG-Fundstelle
 97-137
 12-61
 97-137
+20-015
+97-137
+01.08.2002
+20-015
 97-137
 01.08.2002
 97-137
 01.08.2002
-97-137
-01.08.2002
-97-137
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
+20-015
 
-432.210
+51
 Element
+Art. 14c Abs. 2
+Art. 14c Abs. 3
+Art. 14d
+Art. 14d Abs. 1
+Art. 14d Abs. 2
+Art. 14d Abs. 3
+Art. 14d Abs. 4
+Art. 14d Abs. 5
+Art. 14e
 Art. 14f
 Art. 14g
 Art. 14h
 Art. 16 Abs. 2
+Art. 16 Abs. 2
+Art. 16 Abs. 3
 Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 16 Abs. 4
@@ -4516,6 +4757,7 @@ Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 20 Abs. 3
 Art. 20a
+Art. 20a Abs. 4
 Titel 4
 Art. 21
 Art. 22
@@ -4528,26 +4770,25 @@ Art. 23
 Art. 24 Abs. 1
 Art. 24 Abs. 1
 Art. 24 Abs. 2
-Art. 24 Abs. 3
-Art. 25
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 26 Abs. 1, c
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 4
-Art. 26 Abs. 4
-Art. 27 Abs. 2
-Art. 27 Abs. 2
-Art. 27 Abs. 3
 
-50
+432.210
 Beschluss
+29.01.2020
+29.01.2020
+16.06.1997
 29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2008
+29.01.2020
 29.01.2008
 21.03.2012
 16.06.1997
@@ -4564,6 +4805,7 @@ Beschluss
 01.02.2012
 21.03.2012
 21.03.2012
+29.01.2020
 07.06.2000
 07.06.2000
 21.03.2012
@@ -4572,29 +4814,28 @@ Beschluss
 21.03.2012
 05.09.2001
 29.01.2008
-21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-16.06.1997
-16.06.1997
-27.03.2007
 21.03.2012
 29.01.2008
 21.03.2012
 21.03.2012
 
 Inkrafttreten
+01.03.2020
+01.03.2020
+01.05.1998
 01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2008
+01.03.2020
 01.08.2008
 01.08.2013
 01.01.1998
@@ -4611,6 +4852,7 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.08.2013
+01.03.2020
 01.08.2001
 01.08.2001
 01.08.2013
@@ -4618,18 +4860,6 @@ Inkrafttreten
 01.08.2002
 01.08.2013
 01.08.2002
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.1998
-01.01.1998
 01.08.2008
 01.08.2013
 01.08.2008
@@ -4637,9 +4867,20 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4658,6 +4899,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -4667,28 +4909,27 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+20-015
+20-015
+97-137
 08-75
 08-75
 08-75
 08-75
 08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+20-015
+08-75
+20-015
 08-75
 12-61
 97-137
@@ -4705,6 +4946,7 @@ BAG-Fundstelle
 12-47
 12-61
 12-61
+20-015
 00-137
 00-137
 12-61
@@ -4713,25 +4955,25 @@ BAG-Fundstelle
 12-61
 02-22
 08-75
-12-61
-08-75
-12-61
-12-61
-08-75
-12-61
-12-61
-12-61
-12-61
-97-137
-97-137
-08-7
 12-61
 08-75
 12-61
 12-61
 
-51
+432.210
 Element
+Art. 24 Abs. 3
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1, c
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 26 Abs. 4
+Art. 26 Abs. 4
+Art. 27 Abs. 2
+Art. 27 Abs. 2
+Art. 27 Abs. 3
 Art. 27 Abs. 4
 Art. 27 Abs. 5
 Art. 27 Abs. 6
@@ -4765,21 +5007,21 @@ Art. 33 Abs. 3
 Art. 33 Abs. 3
 Titel 7
 Titel 7
-Art. 34
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 34 Abs. 3
-Art. 35
-Art. 35
-Art. 35 Abs. 1
-Art. 36
-Art. 36
-Art. 36 Abs. 1
-Art. 36 Abs. 1
 
-432.210
+52
 Beschluss
+29.01.2008
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+16.06.1997
+16.06.1997
+27.03.2007
+21.03.2012
+29.01.2008
+21.03.2012
+21.03.2012
 21.03.2012
 29.01.2008
 29.01.2008
@@ -4813,20 +5055,20 @@ Beschluss
 01.02.2012
 29.01.2008
 29.01.2008
-25.09.2005
-29.01.2008
-21.03.2012
-21.03.2012
-21.03.2012
-05.09.2001
-29.01.2008
-21.03.2012
-20.01.1993
-29.01.2008
-20.01.1993
-29.01.2008
 
 Inkrafttreten
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.1998
+01.01.1998
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2013
+01.08.2013
 01.08.2013
 01.08.2008
 01.08.2008
@@ -4860,20 +5102,20 @@ Inkrafttreten
 01.01.2013
 01.08.2008
 01.08.2013
-01.08.2007
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2002
-01.08.2008
-01.08.2013
-01.08.1994
-01.08.2008
-01.08.1994
-01.08.2008
 
 Änderung
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -4905,22 +5147,22 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
 geändert
 geändert
 
 BAG-Fundstelle
+08-75
+12-61
+12-61
+12-61
+12-61
+97-137
+97-137
+08-7
+12-61
+08-75
+12-61
+12-61
 12-61
 08-75
 08-75
@@ -4954,21 +5196,21 @@ BAG-Fundstelle
 12-47
 08-75
 12-61
-07-53
-08-75
-12-61
-12-61
-12-61
-02-22
-08-75
-12-61
-94-47
-08-75
-94-47
-08-75
 
-432.210
+53
 Element
+Art. 34
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35
+Art. 35
+Art. 35 Abs. 1
+Art. 36
+Art. 36
+Art. 36 Abs. 1
+Art. 36 Abs. 1
 Art. 36 Abs. 1
 Art. 37
 Art. 38
@@ -4996,27 +5238,27 @@ Art. 46 Abs. 3
 Art. 46 Abs. 4
 Art. 46 Abs. 5
 Art. 46a
+Art. 46a Abs. 2
 Art. 47
 Art. 47 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1, a
 Art. 47 Abs. 2
-Art. 47 Abs. 3
-Art. 47 Abs. 5
-Art. 47 Abs. 6
-Art. 48 Abs. 2
-Art. 48 Abs. 2
-Art. 48 Abs. 2
-Art. 48 Abs. 3
-Art. 48 Abs. 5
-Art. 48a
-Titel 9.1
-Art. 49
-Art. 49
-Art. 49 Abs. 1
 
-52
+432.210
 Beschluss
+25.09.2005
+29.01.2008
+21.03.2012
+21.03.2012
+21.03.2012
+05.09.2001
+29.01.2008
+21.03.2012
+20.01.1993
+29.01.2008
+20.01.1993
+29.01.2008
 21.03.2012
 20.01.1993
 20.01.1993
@@ -5044,26 +5286,26 @@ Beschluss
 27.03.2007
 10.06.2014
 21.03.2012
+29.01.2020
 01.02.2011
 20.01.1993
 05.09.2001
 21.03.2012
 01.02.2011
-16.06.1997
-21.03.2012
-29.01.2008
-16.06.1997
-05.09.2001
-29.01.2008
-05.09.2001
-29.01.2008
-21.03.2012
-29.03.2018
-29.01.2008
-29.03.2018
-16.06.1997
 
 Inkrafttreten
+01.08.2007
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2002
+01.08.2008
+01.08.2013
+01.08.1994
+01.08.2008
+01.08.1994
+01.08.2008
 01.08.2013
 01.08.1994
 01.08.1994
@@ -5091,26 +5333,26 @@ Inkrafttreten
 01.08.2008
 01.08.2017
 01.08.2013
+01.03.2020
 01.01.2012
 01.08.1994
 01.08.2002
 01.08.2013
 01.08.2012
-01.01.1998
-01.08.2013
-01.08.2008
-01.01.1998
-01.01.2002
-01.08.2008
-01.01.2002
-01.08.2008
-01.08.2013
-01.01.2019
-01.08.2008
-01.01.2019
-01.08.1998
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -5142,22 +5384,22 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-Titel geändert
-Titel geändert
-geändert
 
 BAG-Fundstelle
+07-53
+08-75
+12-61
+12-61
+12-61
+02-22
+08-75
+12-61
+94-47
+08-75
+94-47
+08-75
 12-61
 94-47
 94-47
@@ -5185,28 +5427,33 @@ BAG-Fundstelle
 08-7
 15-12
 12-61
+20-015
 11-105
 94-47
 02-22
 12-61
 11-105 | 12-11
-97-137
-12-61
-08-75
-97-137
-02-22
-08-75
-02-22
-08-75
-12-61
-18-064
-08-75
-18-064
-97-137
 
-53
+432.210
 Element
+Art. 47 Abs. 3
+Art. 47 Abs. 3
+Art. 47 Abs. 5
+Art. 47 Abs. 5
+Art. 47 Abs. 6
+Art. 47 Abs. 6
+Art. 48 Abs. 2
+Art. 48 Abs. 2
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 48 Abs. 5
+Art. 48a
+Titel 9.1
+Art. 49
+Art. 49
 Art. 49 Abs. 1
+Art. 49 Abs. 1
+Art. 49 Abs. 2
 Art. 49 Abs. 2
 Art. 49 Abs. 2
 Art. 49 Abs. 3
@@ -5215,9 +5462,14 @@ Art. 49 Abs. 4
 Titel 9.2
 Art. 49a
 Art. 49a
+Art. 49a Abs. 3
+Art. 49a Abs. 5
 Titel 9.3
 Art. 49a1
 Art. 49a2
+Art. 49a2 Abs. 2,
+a
+Art. 49a2 Abs. 3
 Titel 9a
 Art. 49b
 Art. 49c
@@ -5225,10 +5477,208 @@ Art. 49d
 Art. 49d Abs. 1
 Art. 49e
 Art. 49f
+Art. 49f Abs. 2
 Art. 49g
+Art. 49g Abs. 1
+Art. 49g Abs. 2, c
+
+54
+Beschluss
+16.06.1997
+29.01.2020
+21.03.2012
+29.01.2020
+29.01.2008
+29.01.2020
+16.06.1997
+05.09.2001
+29.01.2008
+05.09.2001
+29.01.2008
+21.03.2012
+29.03.2018
+29.01.2008
+29.03.2018
+16.06.1997
+05.09.2001
+16.06.1997
+05.09.2001
+29.01.2020
+16.06.1997
+16.06.1997
+05.09.2001
+29.03.2018
+29.01.2008
+29.03.2018
+29.01.2020
+29.01.2020
+29.03.2018
+29.03.2018
+29.03.2018
+29.01.2020
+
+Inkrafttreten
+01.01.1998
+01.03.2020
+01.08.2013
+01.03.2020
+01.08.2008
+01.03.2020
+01.01.1998
+01.01.2002
+01.08.2008
+01.01.2002
+01.08.2008
+01.08.2013
+01.01.2019
+01.08.2008
+01.01.2019
+01.08.1998
+01.01.2002
+01.01.1998
+01.01.2002
+01.03.2020
+01.01.1998
+01.01.1998
+01.01.2002
+01.01.2019
+01.08.2008
+01.01.2019
+01.03.2020
+01.03.2020
+01.01.2019
+01.01.2019
+01.01.2019
+01.03.2020
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+97-137
+20-015
+12-61
+20-015
+08-75
+20-015
+97-137
+02-22
+08-75
+02-22
+08-75
+12-61
+18-064
+08-75
+18-064
+97-137
+02-22
+97-137
+02-22
+20-015
+97-137
+97-137
+02-22
+18-064
+08-75
+18-064
+20-015
+20-015
+18-064
+18-064
+18-064
+20-015
+
+29.01.2020
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2008
+29.01.2020
+29.01.2020
+
+01.03.2020
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2008
+01.03.2020
+01.03.2020
+
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+
+20-015
+08-75
+08-75
+08-75
+08-75
+12-61
+08-75
+08-75
+20-015
+08-75
+20-015
+20-015
+
+55
+Element
 Art. 49h
 Art. 49i
+Art. 49i Abs. 1
+Art. 49i Abs. 2
 Art. 49k
+Art. 49k Abs. 1
 Art. 49l
 Titel 10
 Titel 10.1
@@ -5251,32 +5701,32 @@ Titel 10.2
 Art. 52
 Art. 52
 Art. 52
+Art. 52
+Art. 52a
+Art. 53
+Art. 53 Abs. 1
+Art. 53 Abs. 1
+Art. 54
+Art. 54
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 2
+Art. 55
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 57 Abs. 2
+Art. 57 Abs. 2
 
 432.210
 Beschluss
-05.09.2001
-16.06.1997
-05.09.2001
-16.06.1997
-16.06.1997
-05.09.2001
-29.03.2018
-29.01.2008
-29.03.2018
-29.03.2018
-29.03.2018
-29.03.2018
 29.01.2008
 29.01.2008
+29.01.2020
+29.01.2020
 29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
+29.01.2020
 29.01.2008
 29.01.2008
 29.01.2008
@@ -5299,31 +5749,31 @@ Beschluss
 16.06.1997
 05.09.2001
 29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2008
+21.03.2012
+29.01.2008
+29.01.2008
+21.03.2012
+08.09.2004
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+16.06.1997
+05.09.2001
 
 Inkrafttreten
-01.01.2002
-01.01.1998
-01.01.2002
-01.01.1998
-01.01.1998
-01.01.2002
-01.01.2019
-01.08.2008
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.08.2008
 01.08.2008
+01.03.2020
+01.03.2020
 01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
+01.03.2020
 01.08.2008
 01.08.2008
 01.08.2008
@@ -5346,31 +5796,31 @@ Inkrafttreten
 01.01.1998
 01.08.2002
 01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.2013
+01.09.2005
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.01.1998
+01.08.2002
 
 Änderung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -5392,32 +5842,32 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 
 BAG-Fundstelle
-02-22
-97-137
-02-22
-97-137
-97-137
-02-22
-18-064
-08-75
-18-064
-18-064
-18-064
-18-064
 08-75
 08-75
+20-015
+20-015
 08-75
-08-75
-12-61
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
+20-015
 08-75
 08-75
 08-75
@@ -5440,24 +5890,30 @@ BAG-Fundstelle
 97-137
 02-22
 08-75
+08-75
+08-75
+08-75
+08-75
+20-015
+08-75
+12-61
+08-75
+08-75
+12-61
+05-65
+20-015
+20-015
+20-015
+20-015
+97-137
+02-22
 
 432.210
 Element
-Art. 52
-Art. 52a
-Art. 53
-Art. 53 Abs. 1
-Art. 54
-Art. 54
-Art. 54 Abs. 1
-Art. 54 Abs. 2
-Art. 54 Abs. 2
-Art. 55
-Art. 57 Abs. 2
-Art. 57 Abs. 2
 Titel 11.2
 Art. 58
 Art. 58 Abs. 1
+Art. 58 Abs. 2
 Art. 58 Abs. 2
 Art. 58 Abs. 2
 Art. 58 Abs. 3
@@ -5475,6 +5931,7 @@ Art. 60 Abs. 3, a,
 2.
 Art. 60 Abs. 4
 Art. 60 Abs. 5
+Art. 60 Abs. 5
 Art. 61 Abs. 2
 Art. 61 Abs. 2
 Art. 61 Abs. 3
@@ -5488,26 +5945,25 @@ Art. 61 Abs. 7, d
 Art. 61a
 Art. 61a
 Art. 61a Abs. 1
+Art. 61a Abs. 1
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 62 Abs. 3
+Art. 62 Abs. 3
+Art. 64 Abs. 1
+Art. 65
+Art. 65 Abs. 1
+Art. 65 Abs. 1
+Art. 66
 
-54
+56
 Beschluss
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-21.03.2012
-08.09.2004
-16.06.1997
-05.09.2001
 21.03.2012
 21.03.2012
 21.03.2012
 16.06.1997
 21.03.2012
+29.01.2020
 21.03.2012
 21.03.2012
 21.03.2012
@@ -5522,23 +5978,12 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2013
-01.09.2005
-01.01.1998
-01.08.2002
 01.08.2013
 01.08.2013
 01.08.2013
 01.01.1998
 01.08.2013
+01.03.2020
 01.08.2013
 01.08.2013
 01.08.2013
@@ -5553,20 +5998,9 @@ Inkrafttreten
 01.08.2013
 
 Änderung
-Titel geändert
-eingefügt
-Titel geändert
 geändert
 Titel geändert
-Titel geändert
 geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
@@ -5584,23 +6018,12 @@ eingefügt
 geändert
 
 BAG-Fundstelle
-08-75
-08-75
-08-75
-08-75
-08-75
-12-61
-08-75
-08-75
-12-61
-05-65
-97-137
-02-22
 12-61
 12-61
 12-61
 97-137
 12-61
+20-015
 12-61
 12-61
 12-61
@@ -5616,6 +6039,7 @@ BAG-Fundstelle
 
 05.09.2001
 05.09.2001
+29.01.2020
 27.03.2007
 21.03.2012
 05.09.2001
@@ -5629,9 +6053,20 @@ BAG-Fundstelle
 16.06.1997
 11.06.2009
 25.09.2005
+11.06.2009
+21.03.2012
+21.03.2012
+16.06.1997
+05.09.2001
+21.03.2012
+29.01.2008
+21.03.2012
+29.01.2020
+29.01.2008
 
 01.01.2002
 01.01.2002
+01.03.2020
 01.08.2008
 01.08.2013
 01.01.2002
@@ -5645,9 +6080,20 @@ BAG-Fundstelle
 01.01.1998
 01.01.2011
 01.08.2007
+01.01.2011
+01.08.2013
+01.08.2013
+01.01.1998
+01.08.2002
+01.08.2013
+01.08.2008
+01.08.2013
+01.03.2020
+01.08.2008
 
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -5661,9 +6107,20 @@ aufgehoben
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 
 02-22
 02-22
+20-015
 08-7
 12-61
 02-22
@@ -5677,21 +6134,22 @@ geändert
 97-137
 09-148
 07-53
+09-148
+12-61
+12-61
+97-137
+02-22
+12-61
+08-75
+12-61
+20-015
+08-75
 
-55
+57
 
 432.210
 
 Element
-Art. 61a Abs. 1
-Art. 62 Abs. 1
-Art. 62 Abs. 2
-Art. 62 Abs. 3
-Art. 62 Abs. 3
-Art. 64 Abs. 1
-Art. 65
-Art. 65 Abs. 1
-Art. 66
 Art. 66 Abs. 1
 Art. 66 Abs. 1, a
 Art. 66 Abs. 1, a
@@ -5704,6 +6162,8 @@ Art. 66 Abs. 2
 Art. 66a
 Art. 66a Abs. 1, a
 Art. 66b
+Art. 66b Abs. 1
+Art. 66b Abs. 4
 Art. 67 Abs. 1
 Art. 67 Abs. 1, a
 Art. 67 Abs. 1, b
@@ -5715,20 +6175,13 @@ Art. 67 Abs. 2, b
 Art. 67 Abs. 3
 Art. 67 Abs. 4
 Art. 67 Abs. 5
+Art. 67 Abs. 5
 Art. 67a
+Art. 67a Abs. 1
 Art. 69 Abs. 1
 Art. 69 Abs. 2
 
 Beschluss
-11.06.2009
-21.03.2012
-21.03.2012
-16.06.1997
-05.09.2001
-21.03.2012
-29.01.2008
-21.03.2012
-29.01.2008
 29.01.2008
 29.01.2008
 21.03.2012
@@ -5741,6 +6194,8 @@ Beschluss
 29.01.2008
 21.03.2012
 29.01.2008
+29.01.2020
+29.01.2020
 29.01.2008
 29.01.2008
 29.01.2008
@@ -5752,20 +6207,13 @@ Beschluss
 29.01.2008
 29.01.2008
 29.01.2008
+29.01.2020
 29.01.2008
+29.01.2020
 21.03.2012
 21.03.2012
 
 Inkrafttreten
-01.01.2011
-01.08.2013
-01.08.2013
-01.01.1998
-01.08.2002
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2008
 01.08.2008
 01.08.2008
 01.08.2013
@@ -5778,6 +6226,8 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2008
+01.03.2020
+01.03.2020
 01.08.2008
 01.08.2008
 01.08.2008
@@ -5789,21 +6239,14 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.03.2020
 01.08.2008
+01.03.2020
 01.08.2013
 01.08.2013
 
 Änderung
 geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
 eingefügt
 geändert
 eingefügt
@@ -5816,6 +6259,8 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5826,40 +6271,58 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
 geändert
 geändert
 
 Art. 70 Abs. 1
 Art. 70 Abs. 1
 Art. 71
+Art. 71 Abs. 1
 Art. 71a
 Art. 71a Abs. 1, a
 Art. 71a Abs. 1, d
 Art. 71b
 Titel 13
 Art. 72
+Art. 72 Abs. 1
+Art. 72 Abs. 2
+Art. 72 Abs. 2
+Art. 72 Abs. 3
 
 14.12.2004
 29.01.2008
 29.01.2008
+29.01.2020
 29.01.2008
 21.03.2012
 21.03.2012
 29.01.2008
 29.01.2008
 29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
+05.09.2001
 
 01.01.2007
 01.08.2008
 01.08.2008
+01.03.2020
 01.08.2008
 01.08.2013
 01.08.2013
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2002
 
+geändert
 geändert
 geändert
 geändert
@@ -5869,17 +6332,12 @@ geändert
 eingefügt
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
-09-148
-12-61
-12-61
-97-137
-02-22
-12-61
-08-75
-12-61
-08-75
 08-75
 08-75
 12-61
@@ -5892,6 +6350,8 @@ BAG-Fundstelle
 08-75
 12-61
 08-75
+20-015
+20-015
 08-75
 08-75
 08-75
@@ -5903,24 +6363,28 @@ BAG-Fundstelle
 08-75
 08-75
 08-75
+20-015
 08-75
+20-015
 12-61
 Kindergartenoder Schuljahres
 06-129
 08-75
 08-75
+20-015
 08-75
 12-61
 12-61
 08-75
 08-75
 08-75
+08-75
+08-75
+20-015
+02-22
 
 432.210
 Element
-Art. 72 Abs. 1
-Art. 72 Abs. 2
-Art. 72 Abs. 3
 Art. 72 Abs. 3
 Art. 72 Abs. 4
 Art. 72 Abs. 5
@@ -5932,6 +6396,7 @@ Art. 73 Abs. 2
 Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 73 Abs. 5
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
@@ -5950,11 +6415,8 @@ Art. T2-1
 Titel T3
 Art. T3-1
 
-56
+58
 Beschluss
-29.01.2008
-29.01.2008
-05.09.2001
 21.03.2012
 29.01.2008
 29.01.2008
@@ -5972,6 +6434,7 @@ Beschluss
 01.02.2011
 21.03.2012
 29.03.2018
+29.01.2020
 20.01.1993
 20.01.1993
 20.01.1993
@@ -5985,9 +6448,6 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
-01.08.2008
-01.08.2008
-01.08.2002
 01.08.2013
 01.08.2008
 01.08.2008
@@ -6005,6 +6465,7 @@ Inkrafttreten
 01.08.2012
 01.08.2013
 01.01.2019
+01.03.2020
 01.08.1994
 01.08.1994
 01.08.1994
@@ -6020,9 +6481,6 @@ Inkrafttreten
 Änderung
 geändert
 geändert
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
 eingefügt
@@ -6033,6 +6491,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -6051,9 +6510,6 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-08-75
-08-75
-02-22
 12-61
 08-75
 08-75
@@ -6071,6 +6527,7 @@ BAG-Fundstelle
 11-105 | 12-11
 12-61
 18-064
+20-015
 94-47
 94-47
 94-47
