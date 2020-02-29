@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.314"
 title: "Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/5807/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1526"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Kanton Appenzell Innerrhoden
 
 Personalregelungen für das Kantonale Spital
 und das Pflegeheim Appenzell *
-vom 26. Januar 2010 (Stand 1. Januar 2017)
-Der Spitalrat des Kantons Appenzell I.Rh.,
+vom 26. Januar 2010 (Stand 1. März 2020)
+Der Spitalrat des Kantonalen Spitals und Pflegeheims Appenzell,
 gestützt auf Art. 3 Abs. 2 der Personalverordnung vom 30. November 1998
-(PeV) und den Beschluss der Standeskommission vom 10. August 2009,
+(PeV) und den Beschluss der Standeskommission vom 10. August 2009, *
 beschliesst:
 Art. 1 *
 
@@ -28,8 +28,8 @@ Diese Personalregelungen gelten für die Mitarbeitenden 1) des Kantonalen
 Spitals und des Pflegeheims.
 1
 
-Die Bestimmungen des kantonalen Personalrechts gelten für die Mitarbeitenden des kantonalen Spitals und des Pflegeheims, sofern die Personalregelungen für diese keine abweichenden Bestimmungen festlegen oder
-anderweitige kantonale Vorschriften bestehen.
+Die Bestimmungen des kantonalen Personalrechts gelten für die Mitarbeitenden des Kantonalen Spitals und des Pflegeheims, sofern die Personalregelungen für diese keine abweichenden Bestimmungen festlegen oder
+anderweitige kantonale Vorschriften bestehen. *
 2
 
 Art. 2 *
@@ -156,6 +156,25 @@ Art. 6 *
 
 …
 
+Art. 6 neu *
+
+Arbeitszeiten Notfall- und Rettungsdienst
+
+Für die Mitarbeitenden des Notfall- und Rettungsdienstes des Spitals und
+Pflegeheims ist die Regelung über die Mittagspause, die Pausen und die Tageshöchstarbeitszeit gemäss Art. 55a des Standeskommissionsbeschlusses
+zur Personalverordnung nicht anwendbar.
+1
+
+Die Mitarbeitenden des Notfalldienstes arbeiten in einem 2 mal 12 Stunden-Schichtbetrieb.
+2
+
+Die Mitarbeitenden des Rettungsdienstes arbeiten in einem 2 mal 12 Stunden-Schichtbetrieb oder in einem 24 Stunden-Schichtbetrieb.
+3
+
+Im 2 mal 12 Stunden-Schichtbetrieb gelten 11 Stunden pro Schicht als
+Arbeitszeit; im 24 Stunden-Schichtbetrieb gelten 22 Stunden als Arbeitszeit.
+4
+
 Art. 7
 
 Pikett
@@ -163,6 +182,12 @@ Pikett
 Der Mitarbeiter darf im Zeitraum von vier Wochen an höchstens 14 Tagen
 auf Pikett gestellt sein.
 1
+
+3
+
+172.314
+
+Kanton Appenzell Innerrhoden
 
 Pro Monat dürfen in der Regel höchstens zehn Piketteinsätze tatsächlich
 geleistet werden.
@@ -186,12 +211,8 @@ Durchgeführte Impfungen müssen mittels Arztzeugnis oder Impfausweis
 belegt werden.
 2
 
-3
-
-172.314
 Art. 9 *
 
-Kanton Appenzell Innerrhoden
 Geschenke
 
 Die Mitarbeitenden dürfen weder für sich noch für andere Geschenke oder
@@ -226,6 +247,12 @@ Reinigung und Instandhaltung der abgegebenen Gegenstände erfolgen
 durch das Spital.
 2
 
+4
+
+Kanton Appenzell Innerrhoden
+
+172.314
+
 Fehlende oder durch eigenes Verschulden beschädigte Kleidungsstücke
 werden dem Mitarbeiter mit der Lohnzahlung verrechnet.
 3
@@ -244,14 +271,9 @@ Der Spitaldirektor entscheidet über die Auszahlung und Höhe der Zulage.
 
 Art. 12 *
 
-4
-
 …
 
-Kanton Appenzell Innerrhoden
 Art. 13
-
-172.314
 
 Weiterbildung
 
@@ -394,6 +416,36 @@ aufgehoben
 
 -
 
+18.02.2020
+
+01.03.2020
+
+Ingress
+
+geändert
+
+2020-5
+
+18.02.2020
+
+01.03.2020
+
+Art. 1 Abs. 2
+
+geändert
+
+2020-5
+
+18.02.2020
+
+01.03.2020
+
+Art. 6 neu
+
+eingefügt
+
+2020-5
+
 6
 
 172.314
@@ -431,6 +483,16 @@ geändert
 
 -
 
+Ingress
+
+18.02.2020
+
+01.03.2020
+
+geändert
+
+2020-5
+
 Art. 1
 
 05.12.2016
@@ -440,6 +502,16 @@ Art. 1
 geändert
 
 -
+
+Art. 1 Abs. 2
+
+18.02.2020
+
+01.03.2020
+
+geändert
+
+2020-5
 
 Art. 2
 
@@ -470,6 +542,16 @@ Art. 6
 aufgehoben
 
 -
+
+Art. 6 neu
+
+18.02.2020
+
+01.03.2020
+
+eingefügt
+
+2020-5
 
 Art. 9
 
