@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/100422/fr"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la chasse (ODCh)
-du 27.03.2003 (état au 01.08.2017)
+du 27.03.2003 (état au 01.03.2020)
 
 La Direction de l'économie publique du canton de Berne,
 vu l'article 36 de l'ordonnance sur la chasse du 26 février 2003 (OCh) 1)
@@ -78,7 +78,8 @@ RSB 922.111
 
 5
 
-La Direction de l'économie publique peut décider d'autres charges par la fixation des contingents annuels de chasse.
+La Direction de l'économie, de l'énergie et de l'environnement peut décider
+d'autres charges par la fixation des contingents annuels de chasse. *
 
 2 Délivrance d'autorisations de chasse
 Art. 2
@@ -472,6 +473,24 @@ surveillant volontaire de la chasse ou surveillante volontaire de la chasse).
 
 Les animaux doivent être présentés entièrement vidés, sans les poumons, le
 cœur ni le foie. Il est interdit de procéder à toute autre intervention sur la dé pouille de l'animal.
+Art. 18a *
+
+Obligation d'annoncer les animaux tirés et de recenser les données
+1
+Tous les chamois qu'il n'est pas obligatoire de présenter en vertu de l'article
+18 doivent être présentés, dans les 24 heures après avoir été tirés, à un ser vice désigné par l’Inspection de la chasse afin que les données puissent être
+recensées.
+2
+
+Dans les cas exceptionnels où cela s’avère impossible, il convient d’annoncer
+l’animal tiré au ou à la garde-faune dans ce même délai. Les animaux doivent
+ensuite être présentés dans les 24 heures à un service désigné par l’Inspection
+de la chasse.
+3
+
+Les animaux doivent être présentés entièrement vidés, sans les poumons, le
+cœur ni le foie, à un service désigné par l’Inspection de la chasse. Il est interdit
+de procéder à toute autre intervention sur la dépouille de l'animal.
 Art. 19
 Animaux inutilisables, remplacement de marques à gibier
 1
@@ -482,6 +501,14 @@ marque à gibier.
 
 Lorsqu'il s'agit d'animaux malades ou particulièrement affaiblis, le ou la gardefaune peut remplacer la marque à gibier et modifier l'inscription dans le carnet
 de contrôle. *
+
+1)
+
+RSB 922.111
+
+922.111.1
+
+10
 
 4 Emoluments pour tirs d'assainissement
 Art. 20
@@ -512,22 +539,16 @@ a
 b
 c
 d
-1)
 
 Emolument autorisation spéciale:
 Emolument de tir pour bouc:
 Emolument de tir pour chèvre:
 Emolument de tir pour éterle:
-RSB 922.111
 
 CHF 50
 CHF 200
 CHF 150
 CHF 100
-
-922.111.1
-
-10
 
 5 Zones caractérisées par une interdiction de chasser
 Art. 21
@@ -545,6 +566,10 @@ Art. T1-1 *
 1
 Les chiens de chasse qui ont déjà atteint l’âge de trois ans révolus au 1 er décembre 2009 ne sont pas tenus de remplir la condition visée à l’article 7, alinéa
 1, lettre b.
+
+11
+
+922.111.1
 
 A1 Annexe 1 à l'article 21
 Art. A1-1
@@ -572,21 +597,11 @@ Passage à faune de Neu-Ischlag A35 (nouvelle voie CFF et A1, près de Utzenstor
 a*
 b
 
-1)
-
 CN 1:25 000, feuillet: 1127 Solothurn
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
-
-RSB 922.111
-
-11
 4
-
-922.111.1
-
 Passage à faune de Grauholz (A1 entre Berne et Schönbühl)
-
 a*
 b
 
@@ -603,17 +618,29 @@ Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 
 Art. A1-2 * Zones du Jura bernois caractérisées par une interdiction complète
-de chasser (art. 15, al. 1, lit. b OCh1))
+de chasser (art. 15, al. 1, lit. b OCh2))
 1
 Passage à faune du tunnel de Loveresse (N16 entre Tavannes et Court)
 a
 b
 
+1)
+2)
+
 CN 1:25 000, feuillet: 1106 Moutier
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
+
+RSB 922.111
+RSB 922.111
+
+922.111.1
 2
+
+12
+
 Passage à faune de la galerie de Bévilard (N16 entre Tavannes et Court)
+
 a
 b
 
@@ -646,15 +673,12 @@ Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 
 Berne, le 27 mars 2003
-1)
-
-RSB 922.111
 
 La directrice de l'économie publique: Zölch
 
-922.111.1
+13
 
-12
+922.111.1
 
 Tableau des modifications par date de décision
 Décision
@@ -691,6 +715,8 @@ Décision
 15.06.2017
 15.06.2017
 15.06.2017
+02.12.2019
+02.12.2019
 
 Entrée en vigueur
 01.06.2003
@@ -726,6 +752,8 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.03.2020
+01.03.2020
 
 Elément
 
@@ -766,6 +794,8 @@ Art. A1-1 al. 3, a
 Art. A1-1 al. 4, a
 Art. A1-1 al. 5, a
 Art. A1-2
+Art. 1 al. 5
+Art. 18a
 
 première version
 modifié
@@ -798,6 +828,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
 modifié
 introduit
 
@@ -834,10 +866,12 @@ introduit
 17-032
 17-032
 17-032
-
-13
+20-002
+20-002
 
 922.111.1
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -845,6 +879,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 5
 Art. 7 al. 1
 Art. 7 al. 2
 Art. 7 al. 3, b
@@ -867,6 +902,7 @@ Art. 16 al. 3a
 Art. 16 al. 4
 Art. 16 al. 4
 Art. 17 al. 3
+Art. 18a
 Art. 19 al. 2
 Titre T1
 Art. T1-1
@@ -879,6 +915,7 @@ Art. A1-1 al. 5, a
 Art. A1-2
 
 27.03.2003
+02.12.2019
 17.09.2009
 17.09.2009
 29.06.2016
@@ -901,6 +938,7 @@ Art. A1-2
 09.04.2008
 29.06.2016
 09.04.2008
+02.12.2019
 29.06.2016
 17.09.2009
 17.09.2009
@@ -914,6 +952,7 @@ Art. A1-2
 
 Entrée en vigueur
 01.06.2003
+01.03.2020
 01.12.2009
 01.12.2009
 01.05.2017
@@ -936,6 +975,7 @@ Entrée en vigueur
 01.06.2008
 01.05.2017
 01.06.2008
+01.03.2020
 01.05.2017
 01.12.2009
 01.12.2009
@@ -958,22 +998,24 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
 modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
 modifié
 introduit
 introduit
@@ -986,6 +1028,7 @@ modifié
 introduit
 
 03-36
+20-002
 09-109
 09-109
 16-050
@@ -1008,6 +1051,7 @@ introduit
 08-44
 16-050
 08-44
+20-002
 16-050
 09-109
 09-109
