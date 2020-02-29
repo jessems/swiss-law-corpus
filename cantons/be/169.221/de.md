@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/123107/de"
+version: "2020-03-01"
+source: "https://www.lexfind.ch/tolv/183071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Notariatsprüfung (NPV)
-vom 25.10.2006 (Stand 01.10.2014)
+vom 25.10.2006 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4 des Notariatsgesetzes vom 22. November 2005
@@ -210,7 +210,8 @@ eheliches Güterrecht, Erbrecht,
 Immobiliarsachenrecht mit Einschluss des Grundbuchrechts,
 bernisches Staats- und Verwaltungsrecht mit Einschluss des Verfahrensrechts,
 Strafprozessrecht mit Einschluss des materiellen Rechts,
-nationales und internationales Zivilprozessrecht mit Einschluss des nationalen und internationalen Privatrechts, des Schuldbetreibungs- und Konkursrechts und der Schiedsgerichtsbarkeit,
+nationales und internationales Zivilprozessrecht mit Einschluss des nationalen und internationalen Privatrechts, des Schuldbetreibungs- und
+Konkursrechts und der Schiedsgerichtsbarkeit,
 
 5
 
@@ -229,7 +230,8 @@ a*
 
 bernisches Staats- und Verwaltungsrecht mit Einschluss des Verfahrensrechts,
 b * Strafprozessrecht mit Einschluss des materiellen Rechts,
-c * nationales und internationales Zivilprozessrecht mit Einschluss des nationalen und internationalen Privatrechts, des Schuldbetreibungs- und Konkursrechts und der Schiedsgerichtsbarkeit.
+c * nationales und internationales Zivilprozessrecht mit Einschluss des nationalen und internationalen Privatrechts, des Schuldbetreibungs- und
+Konkursrechts und der Schiedsgerichtsbarkeit.
 2
 Bei der Anmeldung zur Notariatsprüfung hat die Kandidatin oder der Kandidat
 für jedes Fach einzeln anzugeben, ob sie oder er dessen Note anrechnen lassen will.
@@ -380,16 +382,15 @@ Nachprüfung auf. Diese gilt nicht als Wiederholung gemäss Absatz 1. *
 
 Für die Nachprüfung gemäss Absatz 6 werden keine neuen Gebühren verlangt. Bereits geleistete Prüfungsgebühren werden in keinem Fall zurückerstattet. *
 
-5 Gebühren
-Art. 24
-1
-Die Gebühr für die Notariatsprüfung beträgt 1200 Franken. Die Gebühr für die
-Zulassungsprüfung zur praktischen Ausbildung beträgt 400 bis 1200 Franken.
-
 169.221
 
 8
 
+5 Gebühren
+Art. 24
+1
+Die Gebühr für die Notariatsprüfung und für eine Wiederholung beträgt je
+2600 Franken. Die Gebühr für die Zulassungsprüfung zur praktischen Ausbildung beträgt 400 bis 1200 Franken. *
 2
 
 Wer die Anmeldung vor Prüfungsbeginn zurückzieht, hat eine Gebühr von 100
@@ -433,15 +434,17 @@ gemäss Artikel 12 Absatz 3 Buchstaben d bis f NPV die Noten der mündlichen
 Anwaltsprüfungen gemäss Artikel 11 Absatz 1 Buchstaben a bis c APV in der
 Fassung vom 25. Oktober 2006 je einzeln anrechnen lassen.
 
+9
 Bern, 25. Oktober 2006
 
+169.221
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-9
-
 169.221
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -462,6 +465,7 @@ Beschluss
 21.05.2014
 21.05.2014
 21.05.2014
+22.01.2020
 
 Inkrafttreten
 01.01.2007
@@ -481,6 +485,7 @@ Inkrafttreten
 01.10.2014
 01.10.2014
 01.10.2014
+01.03.2020
 
 Element
 Erlass
@@ -500,6 +505,7 @@ Art. 13 Abs. 1, b
 Art. 13 Abs. 1, c
 Titel T1
 Art. T1-1
+Art. 24 Abs. 1
 
 Änderung
 Erstfassung
@@ -519,6 +525,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 06-119
@@ -538,10 +545,11 @@ BAG-Fundstelle
 14-51
 14-51
 14-51
+20-010
+
+11
 
 169.221
-
-10
 
 Änderungstabelle - nach Artikel
 Element
@@ -559,6 +567,7 @@ Art. 23 Abs. 4
 Art. 23 Abs. 5
 Art. 23 Abs. 6
 Art. 23 Abs. 7
+Art. 24 Abs. 1
 Art. 25
 Titel T1
 Art. T1-1
@@ -578,6 +587,7 @@ Beschluss
 13.01.2010
 13.01.2010
 13.01.2010
+22.01.2020
 29.10.2008
 21.05.2014
 21.05.2014
@@ -597,6 +607,7 @@ Inkrafttreten
 01.04.2010
 01.04.2010
 01.04.2010
+01.03.2020
 01.01.2009
 01.10.2014
 01.10.2014
@@ -616,6 +627,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -635,6 +647,7 @@ BAG-Fundstelle
 10-17
 10-17
 10-17
+20-010
 08-122
 14-51
 14-51
