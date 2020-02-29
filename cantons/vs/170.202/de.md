@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.202"
 title: "Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "de"
-version: "2015-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/170.202/versions/2297/show_as_json"
+version: "2020-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.202/versions/2642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den 
 
 (ARGIDA)
 
-vom 16.12.2010 (Stand 01.10.2015)
+vom 16.12.2010 (Stand 01.03.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -277,6 +277,18 @@ beschliesst:
 
 <sup>4</sup> Es verfasst Empfehlungen für die Verwaltung der Dokumente und Archivalien der übrigen Behörden.
 
+###### Art. 31a \* Einwohner- und Burgerbehörden
+
+<sup>1</sup> Auf der Grundlage der Empfehlungen des Staatsarchivs organisieren die Einwohner- und Burgerbehörden eine effiziente Dokumentenverwaltung und Archivierung.
+
+<sup>2</sup> Die Einwohner- und Burgerbehörden können die Verwaltung und Aufbewahrung ihrer mehr als 50 Jahre alten Archive dem Staatsarchiv in Form eines Depositums übertragen.
+
+<sup>3</sup> Das Depositum der Gemeindearchive ist Gegenstand eines Depositumvertrages, der über eine Dauer von mindestens 30 Jahre abgeschlossen wird und verlängert werden kann.
+
+<sup>4</sup> Das Depositum der Gemeindearchive ist für Dokumente auf einem physischen Medium kostenlos. Das Staatsarchiv kann jedoch Gebühren für die Verwaltung elektronischer Daten und Dokumente erheben.
+
+<sup>5</sup> Das Staatsarchiv ist für die Aufbewahrung und Vermittlung der ihm anvertrauten Gemeindearchive zuständig. Die Erschliessung der Archive obliegt weiterhin den Einwohner- und Burgergemeinden, denen das Staatsarchiv Wallis beratend und unterstützend zur Seite steht.
+
 # 7 Schlussbestimmungen
 
 ###### Art. 32 Aufhebung bisherigen Rechts
@@ -301,6 +313,7 @@ CSW BO/Abl. 51/2010
 | 16.09.2015 | 01.10.2015 | Art. 17 Abs. 1 | geändert | BO/Abl. 39/2015 |
 | 16.09.2015 | 01.10.2015 | Art. 17 Abs. 1, a) | aufgehoben | BO/Abl. 39/2015 |
 | 16.09.2015 | 01.10.2015 | Art. 17 Abs. 1, b) | aufgehoben | BO/Abl. 39/2015 |
+| 04.03.2020 | 01.03.2020 | Art. 31a | eingefügt | RO/AGS 2020-036 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -310,4 +323,5 @@ CSW BO/Abl. 51/2010
 | Art. 17 Abs. 1 | 16.09.2015 | 01.10.2015 | geändert | BO/Abl. 39/2015 |
 | Art. 17 Abs. 1, a) | 16.09.2015 | 01.10.2015 | aufgehoben | BO/Abl. 39/2015 |
 | Art. 17 Abs. 1, b) | 16.09.2015 | 01.10.2015 | aufgehoben | BO/Abl. 39/2015 |
+| Art. 31a | 04.03.2020 | 01.03.2020 | eingefügt | RO/AGS 2020-036 |
 | Art. 32 Abs. 1, b) | 10.11.2010 | 19.11.2010 | aufgehoben | BO/Abl. 46/2010 |
