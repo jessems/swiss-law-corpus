@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2019-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20190307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20190307-de-pdf-a.pdf"
+version: "2020-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20200303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20200303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 7. März 2019)
+vom 19. März 2002 (Stand am 3. März 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -32,9 +32,7 @@ Ausrüstungsgüter sowie Zubehör und Ersatzteile dafür, an Simbabwe sind verbo
 2 Ebenfalls verboten sind die Lieferung, der Verkauf und die Vermittlung von Gü-
 
 tern nach Anhang 1, die zur internen Repression benützt werden können, an Simbabwe.
-3 Die Gewährung von technischer Hilfe oder Ausbildung an Simbabwe im Zusam-
-
-menhang mit der Lieferung, der Herstellung, dem Unterhalt oder der Verwendung
+3 Die Gewährung von technischer Hilfe oder Ausbildung an Simbabwe im Zusammenhang mit der Lieferung, der Herstellung, dem Unterhalt oder der Verwendung
 von Gütern nach den Absätzen 1 und 2 ist untersagt.
 4 Die Absätze 1 und 2 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
@@ -357,8 +355,9 @@ richten
 15
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 757 1219 3283,
-2014 633, 2018 947, 2019 855). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch >
-Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2014 633, 2018 947, 2019 855, 2020 631). Der Inhalt des Anhangs kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 7
 
