@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2019-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20190307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20190307-it-pdf-a.pdf"
+version: "2020-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20200303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20200303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 7 marzo 2019)
+del 19 marzo 2002 (Stato 3 marzo 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -35,9 +35,9 @@ nell’allegato 1, che possono essere utilizzati per la repressione interna, a d
 porto alla fornitura, alla fabbricazione, alla manutenzione o all’utilizzo di beni di cui
 ai capoversi 1 e 2.
 4 I capoversi 1 e 2 si applicano soltanto per quanto non siano applicabili la legge del
-
 13 dicembre 19963 sul controllo dei beni a duplice impiego e la legge federale del
 13 dicembre 19964 sul materiale bellico con le relative ordinanze d’esecuzione.
+
 Art. 2
 
 Blocco degli averi e del traffico dei pagamenti
@@ -45,11 +45,8 @@ Blocco degli averi e del traffico dei pagamenti
 1 Sono bloccati gli averi appartenenti alle persone elencate nell’allegato 2 o da esse
 
 controllati.
-2 È vietato trasferire fondi alle persone menzionate nel capoverso 1 o metterli diret-
-
-tamente o indirettamente a loro disposizione.
+2 È vietato trasferire fondi alle persone menzionate nel capoverso 1 o metterli direttamente o indirettamente a loro disposizione.
 3 Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono
-
 essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri. La Segreteria di Stato dell’economia (SECO)5 si pronuncia su queste eccezioni dopo aver
 
 RU 2002 875
@@ -82,8 +79,8 @@ Dichiarazione obbligatoria
 
 siano soggetti al blocco degli averi di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio alla SECO.
 2 Nella dichiarazione devono figurare i nomi dei beneficiari, l’oggetto e l’importo
-degli averi bloccati.
 
+degli averi bloccati.
 Art. 4
 
 Entrata e transito in Svizzera
@@ -145,7 +142,9 @@ te all’articolo 9 della legge sugli embarghi.
 viola l’articolo 3 della presente ordinanza è punito conformemente
 all’articolo 10 della legge sugli embarghi.
 
-3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embar-
+
+ghi sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
 4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
 Art. 79
@@ -348,9 +347,12 @@ sanzioni finanziarie
 
 16
 
-Non pubblicato nella RU (RU 2013 255 757 1219 3283, 2014 633, 2018 947, 2019 855).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non pubblicato nella RU (RU 2013 255 757 1219 3283, 2014 633, 2018 947, 2019 855 e
+2020 631). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della
+SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 
 7
 
