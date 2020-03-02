@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2019-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20190307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20190307-fr-pdf-a.pdf"
+version: "2020-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20200303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20200303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 7 mars 2019)
+du 19 mars 2002 (Etat le 3 mars 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -29,9 +29,7 @@ Interdiction de fournir du matériel de guerre
 
 matériel connexe, y compris d’armes, de munitions, de véhicules et d’équipements
 militaires de même que leurs accessoires et pièces de rechange, sont interdits.
-2 La fourniture et la vente ainsi que le courtage à destination du Zimbabwe du maté-
-
-riel cité à l’annexe 1 susceptible d’être utilisé à des fins de répression interne sont
+2 La fourniture et la vente ainsi que le courtage à destination du Zimbabwe du matériel cité à l’annexe 1 susceptible d’être utilisé à des fins de répression interne sont
 également interdits.
 3 La fourniture au Zimbabwe d’une assistance ou d’une formation technique en rap-
 
@@ -53,7 +51,7 @@ nières sont gelés.
 mettre, directement ou indirectement, à leur disposition.
 3 Des versements prélevés sur des comptes bloqués et des transferts de biens en capi-
 
-tal gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses. Le Secrétariat d’Etat à l’économie (SECO) se prononce sur ces exceptions après avoir consulté la Direction politique du Département fédéral des affaires
+tal gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses. Le Secrétariat d’État à l’économie (SECO) se prononce sur ces exceptions après avoir consulté la Direction politique du Département fédéral des affaires
 étrangères et l’Administration fédérale des finances.
 
 RO 2002 875
@@ -89,7 +87,7 @@ Entrée en Suisse et transit
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes citées à
 
 l’annexe 2.
-2 Le Secrétariat d’Etat aux migrations5 peut accorder des exceptions s’il existe des
+2 Le Secrétariat d’État aux migrations5 peut accorder des exceptions s’il existe des
 
 motifs humanitaires avérés, si la personne se déplace pour assister à des réunions
 d’organismes internationaux ou pour mener un dialogue politique concernant le
@@ -150,7 +148,6 @@ puni conformément à l’art. 10 de la loi sur les embargos.
 
 au sens des art.
 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
-
 4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
 Art. 78
@@ -249,7 +246,7 @@ Mesures à l’encontre du Zimbabwe. O
 
 4
 
-Equipements de protection autres que ceux cités dans la rubrique ML13 de
+Équipements de protection autres que ceux cités dans la rubrique ML13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
 4.1 vêtements blindés offrant une protection balistique et/ou une protection
 contre les armes blanches;
@@ -334,7 +331,7 @@ même s’ils renferment un agent chimique;
 
 14
 
-Equipements spécialement conçus pour la production des biens cités dans la
+Équipements spécialement conçus pour la production des biens cités dans la
 présente liste.
 
 15
@@ -356,11 +353,10 @@ par les sanctions financières
 
 15
 
-Non publiée au RO (RO 2013 255 757 1219 3283, 2014 633, 2018 947, 2019 855). Le
-texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Relations économiques > Contrôles à l’exportation et sanctions >
-Sanctions/Embargos > Sanctions de la Suisse
+Non publiée au RO (RO 2013 255 757 1219 3283, 2014 633, 2018 947, 2019 855,
+2020 631). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et
+sanctions > Sanctions/Embargos > Sanctions de la Suisse
 
 7
 
