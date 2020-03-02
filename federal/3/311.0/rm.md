@@ -4,8 +4,8 @@ sr: "311.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 lang: "rm"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20200201/rm/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20200201-rm-pdf-a.pdf"
+version: "2020-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20200303/rm/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20200303-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Cudesch penal svizzer
-dals 21 da december 1937 (versiun dal 1. da favrer 2020)
+dals 21 da december 1937 (versiun dal 3 da mars 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’art. 123 al. 1 e 3 da la Constituziun federala1,2
@@ -862,10 +862,10 @@ croda davent, uschenavant ch’il chasti pecuniar vegn pajà posteriuramain.
 2 Sch’il chasti pecuniar è vegnì decretà d’ina autoritad administrativa,
 
 decida il derschader davart il chasti da detenziun subsidiar.
-3–5 …26
+3–5 ...26
 
 Art. 37–3927
-2. …
+2. ...
 
 Art. 4028
 3. Chasti da
@@ -1295,7 +1295,7 @@ ses consentiment entaifer 6 mais dapi la sistida da la procedura.45
 
 e las dretgiras che la procedura vegnia messa ad acta.46
 
-4 …47
+4 ...47
 
 Segund chapitel: Mesiras
 Emprima secziun: Mesiras terapeuticas ed internament
@@ -1399,7 +1399,7 @@ vegn messa a quint al chasti.
 Art. 58
 Execuziun
 
-1 …49
+1 ...49
 2 Las
 
 instituziuns terapeuticas en il senn dals artitgels 59–61 ston
@@ -2584,7 +2584,7 @@ en vigur dapi il 1. da schan. 2019 (AS 2018 3803; BBl 2016 6115).
 
 Cudesch penal svizzer
 
-7 …83
+7 ...83
 
 Art. 67a84
 Cuntegn ed
@@ -2739,7 +2739,7 @@ b.
 en cas dʼin scumond da durada limitada tenor lʼartitgel 67 alinea 2: suenter la mesadad da la durada dal scumond, il pli baud
 dentant suenter inʼexecuziun da 3 onns;
 
-c.89 …
+c.89 ...
 d.90 en cas d'in scumond per vita duranta tenor l'artitgel 67 alinea
 2bis: suenter 10 onns da l'execuziun.
 6 Schʼins na sto betg pli temair chʼil delinquent fetschia abus dʼina
@@ -3001,7 +3001,7 @@ relaziuns generalas da vita, garantir l’assistenza dal praschunier, cumbatter 
 quint adequatamain da la protecziun da la publicitad, dal persunal
 d’execuziun sco er dals cumpraschuniers.
 
-2 …96
+2 ...96
 3 L’urden dal stabiliment prevesa ch’i vegnia stabilì in plan d’execu-
 
 ziun ensemen cun il praschunier. Quest plan cuntegna en spezial las
@@ -4654,6 +4654,7 @@ Cun il chasti da detenziun sto vegnir collià in chasti pecuniar.167
 
 164
 165
+
 166
 
 167
@@ -4668,7 +4669,9 @@ en l’entir segund cudesch qua avant maun.
 Versiun tenor la cifra I da la LF dals 23 da zer. 1989, en vigur dapi il 1. da schan. 1990
 (AS 1989 2449; BBl 1985 II 1009).
 Nova circumscripziun da la smanatscha da chasti tenor la cifra II 1 al. 16 da la LF dals
-13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979).
+13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). La
+rectificaziun da la Cumissiun da redacziun da la AF dals 25 da favrer 2020 concerna mo il
+text franzos (AS 2020 623).
 Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (acts chastiabels cunter l’integritad
 sexuala; scumond da posseder pornografia dira), en vigur dapi il 1. d’avr. 2002
 (AS 2002 408; BBl 2000 2943).
@@ -5433,7 +5436,7 @@ quai facilità la conclusiun dal concordat.
 Art. 172185
 4. Disposiziuns
 generalas.
-…
+...
 
 Art. 172bis 186
 Art. 172ter
@@ -6005,8 +6008,8 @@ da la consegna al derschader u dʼin chasti.
 4. Sch’il delinquent ha agì sut l’influenza d’ina errur presumond che
 l’uffant haja almain 16 onns, ma sch’el avess – observond la precauziun duaivla – pudì evitar l’errur, vegn el chastià cun in chasti da
 detenziun fin a 3 onns u cun in chasti pecuniar.
-5. …219
-6. …220
+5. ...219
+6. ...220
 
 217
 
@@ -6057,7 +6060,7 @@ sexuala
 sexual u in auter act da gener sexual, numnadamain cun la smanatschar, cun duvrar violenza, cun la metter sut pressiun psichica u cun la
 render inabla da far resistenza, vegn chastià cun in chasti da detenziun
 fin a 10 onns u cun in chasti pecuniar.
-2 …222
+2 ...222
 3 Sch’il delinquent agescha en moda crudaivla, sch’el utilisescha en
 
 spezial in’arma privlusa u in auter object privlus, vegn el chastià cun
@@ -6070,7 +6073,7 @@ Violaziun
 numnadamain cun la smanatschar, cun duvrar violenza, cun la metter
 sut pressiun psichica u cun la render inabla da far resistenza, vegn
 chastià cun in chasti da detenziun dad 1 fin 10 onns.
-2 …224
+2 ...224
 3 Sch’il delinquent agescha en moda crudaivla, sch’el utilisescha en
 
 spezial in’arma privlusa u in auter object privlus, vegn el chastià cun
@@ -6318,7 +6321,7 @@ Incest
 gliuns consanguins ed uterins vegn chastià cun in chasti da detenziun
 fin a 3 onns u cun in chasti pecuniar.
 2 Minorens na vegnan betg chastiads, sch’els èn vegnids surmanads.
-3 …234
+3 ...234
 
 Art. 214235
 Art. 215236
@@ -8862,20 +8865,13 @@ Art. 302335
 Persecuziun
 penala
 
-1 Ils crims ed ils delicts da quest titel vegnan mo persequitads cun
-
-l’autorisaziun dal Cussegl federal.
-
-2 Il Cussegl federal ordinescha la persecuziun mo, sche la regenza dal
-
-stadi ester fa la dumonda per ina persecuziun penala en ils cas tenor
-l’artitgel 296 e sch’in organ da l’organisaziun internaziunala fa quai en
-ils cas tenor l’artitgel 297. En temps da servetsch activ po el ordinar la
-persecuziun penala er senza ina tala dumonda.
-
 335
 
 132
+
+1 Ils crims ed ils delicts da quest titel vegnan mo persequitads cun
+
+l’autorisaziun dal Cussegl federal.
 
 Versiun tenor la cifra I da la LF dals 5 d’oct. 1950, en vigur dapi ils 5 da schan. 1951
 (AS 1951 1; BBl 1949 1 1249).
@@ -8884,6 +8880,12 @@ Cudesch penal svizzer
 
 311.0
 
+2 Il Cussegl federal ordinescha la persecuziun mo, sche la regenza dal
+
+stadi ester fa la dumonda per ina persecuziun penala en ils cas tenor
+l’artitgel 296 e sch’in organ da l’organisaziun internaziunala fa quai en
+ils cas tenor l’artitgel 297. En temps da servetsch activ po el ordinar la
+persecuziun penala er senza ina tala dumonda.
 3 Ils cas tenor ils artitgels 296 e 297 suranneschan suenter 2 onns.336
 
 Deschsettavel titel: Crims e delicts cunter la giustia
@@ -8922,8 +8924,6 @@ chasti pecuniar.
 1bis Medemamain vegn chastià tgi che sustira da la persecuziun penala
 averta a l’exteriur u da l’execuziun d’in chasti da detenziun u d’ina
 mesira tenor ils artitgels 59–61, 63 u 64 pronunziada a l’exteriur, ina
-persuna che vegn persequitada u ch’è vegnida sentenziada a l’exteriur
-d’in crim tenor l’artitgel 101.338
 
 336
 
@@ -8931,9 +8931,6 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2002 (surannaziun da la persec
 penala), en vigur dapi il 1. d’oct. 2002 (AS 2002 2986; BBl 2002 2673 1649).
 337 Versiun da la mesa frasa tenor la cifra II 2 da la LF dals 13 da dec. 2002, en vigur dapi il
 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979).
-338 Integrà tras la cifra I da la LF dals 9 d’oct. 1981 (AS 1982 1530; BBl 1980 I 1241).
-Versiun tenor la cifra II 2 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007
-(AS 2006 3459; BBl 1999 1979).
 
 133
 
@@ -8941,6 +8938,8 @@ Versiun tenor la cifra II 2 da la LF dals 13 da dec. 2002, en vigur dapi il 1. d
 
 Cudesch penal svizzer
 
+persuna che vegn persequitada u ch’è vegnida sentenziada a l’exteriur
+d’in crim tenor l’artitgel 101.338
 2 Sch’il
 
 delinquent ha ina relaziun uschè stretga cun la persuna
@@ -8979,6 +8978,7 @@ svieuta u in gudogn considerabel.
 
 3. Il delinquent vegn er chastià, sch’il delict principal è vegnì commess
 a l’exteriur e sch’el è chastiabel er al lieu dal malfatg.345
+338
 
 339
 340
@@ -8992,6 +8992,9 @@ a l’exteriur e sch’el è chastiabel er al lieu dal malfatg.345
 
 134
 
+Integrà tras la cifra I da la LF dals 9 d’oct. 1981 (AS 1982 1530; BBl 1980 I 1241).
+Versiun tenor la cifra II 2 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007
+(AS 2006 3459; BBl 1999 1979).
 Integrà tras la cifra I da la LF dals 23 da mars 1990, en vigur dapi il 1. d’avust 1990
 (AS 1990 1077; BBl 1989 II 1061).
 Versiun tenor la cifra I 4 da la LF dals 12 da dec. 2014 davart la realisaziun da las
@@ -9758,7 +9761,7 @@ giuridicas, per
 societads commerzialas e
 per firmas
 singulas398
-1. …
+1. ...
 
 Art. 326bis 399
 2. En cas da
@@ -10121,10 +10124,10 @@ federala.
 
 ziuns cunter il dretg administrativ e cunter il dretg processual chantunal.
 
-Segund titel: …
+Segund titel: ...
 Art. 336–338416
 
-Terz titel: …
+Terz titel: ...
 Art. 339–348417
 
 Quart titel: Agid uffizial en il sectur da la polizia418
@@ -10665,7 +10668,7 @@ regla ils dretgs da procedura da las persunas pertutgadas, en
 spezial l’invista da lur datas sco er lur rectificaziun, lur archivaziun e lur destrucziun.
 
 Art. 355444
-4. …
+4. ...
 
 439
 440
@@ -10776,7 +10779,7 @@ las disposiziuns da las cunvegnas d’associaziun a la reglamentaziun da
 Schengen454 a norma dal dretg naziunal intern.
 
 Art. 355d455
-5ter. …
+5ter. ...
 
 Art. 355e456
 5quater. Biro
@@ -10846,7 +10849,7 @@ Sch’ina autoritad d’inquisiziun constatescha che objects pornografics
 importads da là, infurmescha ella immediatamain il post central da la
 Confederaziun ch’è incumbensà per cumbatter la pornografia.
 
-Tschintgavel titel: …
+Tschintgavel titel: ...
 Art. 363461
 Art. 364462
 
@@ -11180,7 +11183,7 @@ d.
 la Gruppa da defensiun489;
 
 e.490 il Secretariat da stadi per migraziun491;
-f. 492 …
+f. 492 ...
 
 486
 487
@@ -11387,7 +11390,7 @@ da persunas davart proceduras penalas pendentas dastgan
 vegnir elavuradas mo tras las autoritads tenor l’alinea 1 literas a–e, j, l
 ed m.512
 
-4bis …513
+4bis ...513
 4ter Sin dumonda en scrit po l’Uffizi federal da sport prender invista da
 
 las datas da persunas davart proceduras penalas pendentas per examinar la reputaziun en vista a la concessiun u a la sistida d’ina renconuschientscha da cader da «Giuventetgna e sport».514
@@ -13613,7 +13616,7 @@ locataris da localitads d’abitar e da fatschenta
 Art. 325bis
 Applicaziun per persunas giuridicas, per societads
 commerzialas e per firmas singulas
-1. …
+1. ...
 Art. 326
 2. En cas da l’artitgel 325bis
 Art. 326bis
@@ -13658,12 +13661,12 @@ Leschas chantunalas
 311.0
 Art. 335
 
-Segund titel: …
+Segund titel: ...
 Abolì
 
 Art. 336–338
 
-Terz titel: …
+Terz titel: ...
 Abolì
 
 Art. 339–348
@@ -13701,7 +13704,7 @@ d. Agids finanzials ed indemnisaziuns
 Art. 353
 3. Collavuraziun tar l’identificaziun da persunas
 Art. 354
-4. …
+4. ...
 Art. 355
 5. Collavuraziun cun Europol
 a. Barat da datas
@@ -13712,7 +13715,7 @@ Art. 355b
 la reglamentaziun da Schengen.
 Cumpetenza
 Art. 355c
-5ter …
+5ter ...
 Art. 355d
 5quater. Biro SIRENE
 Art. 355e
@@ -13729,7 +13732,7 @@ Art. 362
 
 Cudesch penal svizzer
 
-Tschintgavel titel: …
+Tschintgavel titel: ...
 Abolì
 
 Art. 363 e 364
