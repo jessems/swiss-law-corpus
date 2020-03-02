@@ -1,31 +1,31 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "fr"
-version: "2019-03-12"
-source: "https://www.lexfind.ch/tolv/32340/fr"
+version: "2020-03-03"
+source: "https://www.lexfind.ch/tolv/184045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
 
 431.1.13
 Ordonnance concernant la capacité d'accueil et le test
-d'aptitudes pour le Bachelor of Medicine (BMed) à
-l'Université de Fribourg pour l'année académique 2019/20
-du 12.03.2019 (version entrée en vigueur le 12.03.2019)
+d'aptitudes pour le Bachelor of Medicine (BMed)
+à l'Université de Fribourg pour l'année académique 2020/21
+du 03.03.2020 (version entrée en vigueur le 03.03.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-Le 21 février 2019, la Conférence suisse des hautes écoles, après avoir
+Le 27 février 2020, la Conférence suisse des hautes écoles, après avoir
 constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich
 ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de
 médecine humaine et dentaire.
 Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la
 possibilité de poursuivre leurs études dans une autre université, étant donné
 qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
-Le Rectorat de l'Université de Fribourg, en sa séance du 11 février 2019, a
+Le Rectorat de l'Université de Fribourg, en sa séance du 27 janvier 2020, a
 préavisé favorablement le recours au test d'aptitudes dans ces conditions.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
@@ -38,7 +38,7 @@ La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine
 Art. 2
 Capacité d'accueil
 1
-Pour l'année académique 2019/20, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 120 places.
+Pour l'année académique 2020/21, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 120 places.
 
 1
 
@@ -65,13 +65,13 @@ Participation aux frais
 Les candidats et candidates doivent s'acquitter d'une participation de
 200 francs aux frais liés au déroulement du test d'aptitudes.
 2
-Toute personne n'ayant pas versé ce montant jusqu'au 21 mai 2019 au plus
+Toute personne n'ayant pas versé ce montant jusqu'au 19 mai 2020 au plus
 tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 Art. 7
 Date du test d'aptitudes
 1
 Conformément à la décision de la Conférence suisse des hautes écoles, le
-test d'aptitudes pour l'année académique 2019/20 est fixé au 5 juillet 2019.
+test d'aptitudes pour l'année académique 2020/21 est fixé au 3 juillet 2020.
 Art. 8
 Irrégularités pendant le test d'aptitudes
 1
@@ -101,14 +101,14 @@ Attribution des places et des lieux d'études
 swissuniversities attribue les places d'études sur la base des résultats du test
 d'aptitudes.
 2
-Elle répartit les candidats et candidates entre les universités qui ont introduit
-le test d'aptitudes. Lors de l'attribution, les capacités d'accueil des universités
-sont prises en compte.
+Elle répartit les candidats et candidates ayant obtenu un résultat suffisant au
+test d'aptitudes entre les universités qui appliquent la procédure du test d'aptitudes. Lors de l'attribution, les capacités d'accueil des universités sont prises
+en compte.
 3
 Lors de l'attribution des lieux d'études, swissuniversities tient compte, dans
 la mesure du possible, des souhaits des candidats et candidates en prenant en
-considération d'abord les résultats du test d'aptitudes, puis le domicile et, dans
-des cas exceptionnels, la situation personnelle du candidat ou de la candidate.
+considération le domicile, le résultat du test d'aptitudes ainsi que, dans des
+cas exceptionnels, la situation personnelle du candidat ou de la candidate.
 4
 Demeurent réservées les conditions d'admission de l'Université de Fribourg.
 Art. 10
@@ -144,10 +144,13 @@ Toute personne qui est admise et qui veut faire valoir sa place d'études doit
 le confirmer au Service d'admission et d'inscription dans les dix jours à
 compter de la réception de la décision d'admission.
 2
-En l'absence de cette confirmation, la décision d'admission est annulée, et la
+En l'absence de cette confirmation, la décision d'admission est annulée et la
 place d'études devient disponible. Les places d'études vacantes sont alors attribuées, selon la procédure décrite à l'article 9, aux candidats et candidates
 de la même volée du test d'aptitudes qui n'ont pas encore obtenu de place
 d'études.
+3
+Dix jours avant le début des cours, la procédure d'attribution est considérée
+comme terminée.
 Art. 13
 Changement d'université, changement de voie d'études
 1
@@ -199,7 +202,7 @@ Adoption
 
 Elément touché
 
-12.03.2019
+03.03.2020
 
 Acte
 
@@ -209,17 +212,17 @@ acte de base
 
 Entrée en
 vigueur
-12.03.2019
+03.03.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-12.03.2019
+03.03.2020
 
 Source (ROF depuis 2002)
 
-2019_015
+2020_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -230,8 +233,8 @@ modification
 acte de base
 
 Adoption
-12.03.2019
+03.03.2020
 
 6
 
-2019_015
+2020_023

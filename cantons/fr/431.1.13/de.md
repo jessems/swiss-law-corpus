@@ -1,24 +1,24 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "de"
-version: "2019-03-12"
-source: "https://www.lexfind.ch/tolv/32340/de"
+version: "2020-03-03"
+source: "https://www.lexfind.ch/tolv/184045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
 
 431.1.13
-Verordnung über die Aufnahmekapazität und den
-Eignungstest für den Bachelor of Medicine (BMed) an der
-Universität Freiburg im akademischen Jahr 2019/20
-vom 12.03.2019 (Fassung in Kraft getreten am 12.03.2019)
+Verordnung über die Aufnahmekapazität
+und den Eignungstest für den Bachelor of Medicine (BMed)
+an der Universität Freiburg im akademischen Jahr 2020/21
+vom 03.03.2020 (Fassung in Kraft getreten am 03.03.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
 in Erwägung:
-Am 21. Februar 2019 hat die Schweizerische Hochschulkonferenz aufgrund
+Am 27. Februar 2020 hat die Schweizerische Hochschulkonferenz aufgrund
 der Feststellung, dass die Aufnahmekapazitäten erneut bei Weitem überschritten wurden und Umteilungen an andere Universitäten nicht ausreichten,
 ihre Empfehlung an die Universitätskantone Basel-Stadt, Basel-Land, Bern,
 Freiburg, Tessin und Zürich und an den ETH-Rat erneuert, einen Eignungstest für das Studium der Human- und Zahnmedizin durchzuführen.
@@ -26,8 +26,8 @@ Die Durchführung des Eignungstests in Freiburg gewährleistet den Studierenden,
 weil bekannterweise ein Grossteil der Studierenden das Studium an einer der
 deutschsprachigen Universitäten fortsetzt, die den Eignungstest eingeführt
 haben.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 11. Februar
-2019 zur Durchführung eines Eignungstests unter diesen Umständen positiv
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 27. Januar
+2020 zur Durchführung eines Eignungstests unter diesen Umständen positiv
 Stellung genommen.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
@@ -40,7 +40,7 @@ of Medicine (BMed) mit dem Verfahren eines Eignungstests geregelt.
 Art. 2
 Aufnahmekapazität
 1
-Für das akademische Jahr 2019/20 wurde die Aufnahmekapazität für das
+Für das akademische Jahr 2020/21 wurde die Aufnahmekapazität für das
 erste Studienjahr der Humanmedizin auf 120 Plätze festgesetzt.
 
 1
@@ -65,13 +65,13 @@ Kostenbeteiligung
 Studienanwärterinnen und -anwärter müssen sich mit 200 Franken an den
 Kosten der Durchführung des Eignungstests beteiligen.
 2
-Wer diesen Betrag nicht bis spätestens 21. Mai 2019 bei swissuniversities
+Wer diesen Betrag nicht bis spätestens 19. Mai 2020 bei swissuniversities
 einbezahlt, wird nicht zum Eignungstest zugelassen. Die Anmeldung gilt als
 zurückgezogen.
 Art. 7
 Datum des Eignungstests
 1
-Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der Eignungstest für das akademische Jahr 2019/20 am 5. Juli 2019 durchgeführt.
+Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der Eignungstest für das akademische Jahr 2020/21 am 3. Juli 2020 durchgeführt.
 Art. 8
 Unregelmässigkeiten während des Eignungstests
 1
@@ -101,12 +101,10 @@ Zuteilung der Studienplätze und -orte
 1
 swissuniversities teilt die Studienplätze gestützt auf die Testergebnisse zu.
 2
-swissuniversities verteilt die Studienanwärterinnen und -anwärter auf die
-Universitäten, die den Eignungstest durchführen. Die Aufnahmekapazitäten
-werden bei der Verteilung berücksichtigt.
+swissuniversities verteilt die Studienanwärterinnen und -anwärter mit einem
+ausreichenden Testergebnis auf die Universitäten, die am Verfahren des Eignungstests beteiligt sind. Die Aufnahmekapazitäten werden bei der Verteilung berücksichtigt.
 3
-Bei der Zuteilung der Studienorte entspricht swissuniversities nach Möglichkeit den Wünschen der Studienanwärterinnen und -anwärter. swissuniversities berücksichtigt dabei vorab das Testergebnis, ferner den Wohnsitz und
-in Ausnahmefällen die persönlichen Verhältnisse.
+Bei der Zuteilung der Studienorte entspricht swissuniversities nach Möglichkeit den Wünschen der Studienanwärterinnen und -anwärter. swissuniversities berücksichtigt dabei den Wohnsitz, das Testergebnis sowie in Ausnahmefällen die persönlichen Verhältnisse der Studienanwärterinnen und -anwärter.
 4
 Die Zulassungsbedingungen der Universität Freiburg bleiben vorbehalten.
 Art. 10
@@ -141,6 +139,8 @@ Bleibt die Bestätigung aus, so gilt der Zulassungsentscheid als aufgehoben,
 und der Studienplatz ist frei verfügbar. Freigewordene Studienplätze werden
 nach dem Verfahren gemäss Artikel 9 Studienanwärterinnen und -anwärtern
 der gleichen Testserie zugeteilt, die noch keinen Studienplatz erhalten haben.
+3
+Das Zuteilungsverfahren gilt 10 Tage vor Vorlesungsbeginn als abgeschlossen.
 Art. 13
 Universitätswechsel, Studiengangwechsel
 1
@@ -166,24 +166,24 @@ Vorbehaltene Bestimmungen
 1
 Die allgemeinen Zulassungsbedingungen der Universität Freiburg und die
 Bestimmungen über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg bleiben vorbehalten.
+
+4
+
+431.1.13
 Art. 15
 Rechtsmittel
 1
 Gegen Entscheide der Dienststelle für Zulassung und Einschreibung kann
 beim Rektorat Beschwerde erhoben werden.
-
-4
-
-431.1.13
-Gegen Entscheide des Rektorats kann bei der Rekurskommission der Universität Freiburg Beschwerde erhoben werden.
 2
+Gegen Entscheide des Rektorats kann bei der Rekurskommission der Universität Freiburg Beschwerde erhoben werden.
 
 5
 
 431.1.13
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-12.03.2019
+03.03.2020
 
 Berührtes Element
 Erlass
@@ -192,8 +192,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.03.2019
-2019_015
+03.03.2020
+2020_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -203,10 +203,10 @@ Erlass
 Grunderlass
 
 Beschluss
-12.03.2019
+03.03.2020
 
 6
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.03.2019
-2019_015
+03.03.2020
+2020_023
