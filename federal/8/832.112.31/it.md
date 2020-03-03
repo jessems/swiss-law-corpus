@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200101-it-pdf-a.pdf"
+version: "2020-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200304/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2020)
+del 29 settembre 1995 (Stato 4 marzo 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -4013,6 +4013,8 @@ DFI del 30 nov. 2018 (RU 2018 5085), dal n. I dell’O del 12 feb. 2018 (RU 2018
 n. II cpv. 1 delle O del 16 gen. 2019 (RU 2019 439), del 6 giu. 2019 (RU 2019 1931) e del
 6 dic. 2019, in vigore dal 1° gen. 2020 (RU 2019 4387).
 
+832.112.31
+
 O sulle prestazioni
 
 2.1
@@ -4083,37 +4085,14 @@ Medicina complementare
 
 Riabilitazione
 
-832.112.31
-
-63
-
-832.112.31
-
 Provvedimento
 
 1
 
-Assicurazione contro le malattie e gli infortuni
-
 Rimunerazione
 obbligatoria
 
-Sistemi di stabilizza- Sì
-zione per operazioni
-di bypass coronarico
-effettuate sul cuore
-pulsante
-
-Ricostruzione mam- Sì
-maria operatoria
-Riduzione operatoria Sì
-della mammella sana
-in caso di amputazione o mastectomia
-parziale della mammella malata
-Terapia chirurgica Sì
-dell’obesità
-
-64
+Condizioni
 
 Decisione valida
 a partire dal
@@ -4129,9 +4108,11 @@ Sì
 caso d’operazione al
 cuore
 
-280
-
-Condizioni
+Sistemi di stabilizza- Sì
+zione per operazioni
+di bypass coronarico
+effettuate sul cuore
+pulsante
 
 Sono inclusi:
 Cateterismo cardiaco; angiocardiografia,
@@ -4151,6 +4132,44 @@ nei casi seguenti:
 – età avanzata (oltre i 70–75 anni).
 Controindicazioni:
 – vasi sanguigni profondi intramiocardici e
+
+1.1.1991
+1.9.1967
+
+1.1.2002
+
+63
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione
+obbligatoria
+
+Ricostruzione mam- Sì
+maria operatoria
+Riduzione operatoria Sì
+della mammella sana
+in caso di amputazione o mastectomia
+parziale della mammella malata
+Terapia chirurgica Sì
+dell’obesità
+
+Termoablazione
+endovenosa delle
+safene in caso di
+varici
+Sì
+
+280
+
+64
+
+Condizioni
+
 vasi gravemente calcificati o molto sottili
 e diffusi (> 1,5 mm);
 – instabilità emodinamica peroperatoria a
@@ -4172,11 +4191,25 @@ direttive mediche sulla terapia chirurgica
 dell’obesità (Richtlinien zur operativen
 Behandlung von Übergewicht, solo in tedesco) del 31 ottobre 2017280 della «Swiss
 Society for the Study of Morbid Obesity and
+Metabolic Disorders» (SMOB).
+Esecuzione in centri che, sulla base della loro
+organizzazione e del personale, sono in grado
+di osservare le direttive della SMOB del
+31 ottobre 2017 per la terapia chirurgica
+dell’obesità.
+Si suppone che i centri riconosciuti dalla
+SMOB in base alle direttive della SMOB del
+31 ottobre 2017 soddisfino tale condizione.
+Se l’intervento deve essere eseguito in un
+centro non riconosciuto dalla SMOB, va
+precedentemente richiesta la garanzia speciale dell’assicuratore il quale tiene conto della
+raccomandazione del medico di fiducia.
+Con radiofrequenza o laser
+Solo da parte di medici titolari di un attestato
+di capacità per la termoablazione endovenosa delle safene in caso di varici
 
-1.1.1991
-1.9.1967
-
-1.1.2002
+Decisione valida
+a partire dal
 
 23.8.1984/
 1.3.1995/
@@ -4193,6 +4226,10 @@ Society for the Study of Morbid Obesity and
 1.1.2014/
 1.1.2018
 
+1.7.2002/
+1.1.2004/
+1.1.2016
+
 Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 832.112.31
@@ -4204,11 +4241,6 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Termoablazione
-endovenosa delle
-safene in caso di
-varici
-Sì
 Terapia di ablazione No
 meccano-chimica
 endovenosa delle
@@ -4231,54 +4263,6 @@ versione 1.0 del
 23 novembre 2017281
 (disponibile solo in
 tedesco e francese)
-
-281
-
-Condizioni
-
-Metabolic Disorders» (SMOB).
-Esecuzione in centri che, sulla base della loro
-organizzazione e del personale, sono in grado
-di osservare le direttive della SMOB del
-31 ottobre 2017 per la terapia chirurgica
-dell’obesità.
-Si suppone che i centri riconosciuti dalla
-SMOB in base alle direttive della SMOB del
-31 ottobre 2017 soddisfino tale condizione.
-Se l’intervento deve essere eseguito in un
-centro non riconosciuto dalla SMOB, va
-precedentemente richiesta la garanzia speciale dell’assicuratore il quale tiene conto della
-raccomandazione del medico di fiducia.
-Con radiofrequenza o laser
-Solo da parte di medici titolari di un attestato
-di capacità per la termoablazione endovenosa delle safene in caso di varici
-
-Decisione valida
-a partire dal
-
-1.7.2002/
-1.1.2004/
-1.1.2016
-
-1.7.2013
-
-I costi sono assunti soltanto se per circostanze 1.1.2019
-particolari l’esecuzione ambulatoriale non è
-possibile.
-
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-
-65
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione
-obbligatoria
-
 1.2
 Chirurgia di trapianto
 Allotrapianto isolato Sì
@@ -4293,30 +4277,20 @@ isolato
 
 Sì
 
-Trapianto isolato
-Sì
-del polmone (proveniente da donatore
-deceduto)
-
-No
-Trapianto cuorepolmone
-Trapianto isolato del Sì
-fegato
-Trapianto del fegato Sì
-da donatore vivo
-
-Trapianto simultaneo Sì
-del pancreas e del
-rene
+281
 282
 283
 
-66
-
-RS 810.21
-RS 810.211
-
 Condizioni
+
+Decisione valida
+a partire dal
+
+1.7.2013
+
+I costi sono assunti soltanto se per circostanze 1.1.2019
+particolari l’esecuzione ambulatoriale non è
+possibile.
 
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpitaux Universitaires di Ginevra,
@@ -4335,6 +4309,66 @@ dell’assicuratore del ricevente in caso di
 morte del donatore.
 In caso di affezioni cardiache gravi e incurabili, quali la cardiopatia ischemica, la cardiomiopatia idiopatica, le malformazioni
 cardiache e l’aritmia maligna.
+
+1.7.2002/
+1.7.2010
+25.3.1971/
+23.3.1972/
+1.8.2008
+
+31.8.1989
+
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+RS 810.21
+RS 810.211
+
+65
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione
+obbligatoria
+
+Trapianto isolato
+Sì
+del polmone (proveniente da donatore
+deceduto)
+
+No
+Trapianto cuorepolmone
+Trapianto isolato del Sì
+fegato
+Trapianto del fegato Sì
+da donatore vivo
+
+Trapianto simultaneo Sì
+del pancreas e del
+rene
+Trapianto del pan- Sì
+creas dopo un trapianto del rene
+Trapianto isolato del Sì
+pancreas
+Trapianto simultaneo Sì
+delle Isole di Langerhas e del rene
+Trapianto delle Isole Sì
+di Langerhans dopo
+un trapianto del rene
+Allotrapianto isolato Sì
+delle Isole di Langerhans
+Autotrapianto isolato Sì
+delle Isole di Langerhans
+Trapianto isolato
+Sì
+dell’intestino tenue
+
+66
+
+Condizioni
+
 Stadio terminale di una malattia polmonare
 cronica.
 Nei centri seguenti: Universitätsspital di
@@ -4357,17 +4391,15 @@ morte del donatore.
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpital Cantonal Universitaire di
 Ginevra.
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
 
 Decisione valida
 a partire dal
-
-1.7.2002/
-1.7.2010
-25.3.1971/
-23.3.1972/
-1.8.2008
-
-31.8.1989
 
 1.1.2003
 
@@ -4383,6 +4415,35 @@ a partire dal
 1.1.2012
 
 1.1.2003
+1.7.2010
+31.8.1989/
+1.4.1994/
+1.7.2002/
+1.7.2010
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2002/
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2002/
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2002/
+1.7.2010
 
 832.112.31
 
@@ -4393,36 +4454,6 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Condizioni
-
-Decisione valida
-a partire dal
-
-Trapianto del pan- Sì
-creas dopo un trapianto del rene
-Trapianto isolato del Sì
-pancreas
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-Trapianto simultaneo Sì
-delle Isole di Langerhas e del rene
-Trapianto delle Isole Sì
-di Langerhans dopo
-un trapianto del rene
-Allotrapianto isolato Sì
-delle Isole di Langerhans
-Autotrapianto isolato Sì
-delle Isole di Langerhans
-Trapianto isolato
-Sì
-dell’intestino tenue
 Trapianto simultaneo Sì
 del fegato e
 dell’intestino tenue e
@@ -4430,15 +4461,6 @@ trapianto multiviscerale
 Trapianto con epi- Sì
 dermide autologa di
 coltura (cheratinociti)
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-31.8.1989/
-1.4.1994/
-1.7.2002/
-1.7.2010
-1.7.2010
 
 Trapianto autologo Sì
 di grasso per correggere difetti congeniti,
@@ -4448,30 +4470,14 @@ Trapianto autologo Sì
 di grasso per la
 ricostruzione mammaria postoperatoria
 
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
+Condizioni
 
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2002/
-1.7.2010
+Decisione valida
+a partire dal
 
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpitaux Universitaires di Ginevra.
 
-1.7.2002/
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2002/
-1.7.2010
 1.7.2002/
 1.7.2010
 
@@ -4502,26 +4508,6 @@ successivo con trapianto autologo di grasso.
 1.1.1997/
 31.12.2001
 
-1.8.2016/
-1.7.2018
-
-1.7.2018
-fino al
-30.06.2023
-
-67
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione
-obbligatoria
-
-Condizioni
-
 1.3
 Ortopedia, Traumatologia
 Prestazione obbligatoria per provvedimenti
@@ -4535,6 +4521,27 @@ lo scopo d’impedire modifiche imminenti
 dello scheletro, segnatamente la ginnastica
 speciale per rafforzare una schiena debole,
 non sono a carico dell’assicurazione.
+
+1.8.2016/
+1.7.2018
+
+1.7.2018
+fino al
+30.06.2023
+
+16.1.1969
+
+67
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione
+obbligatoria
+
 Terapia dell’artrosi No
 con iniezione intraarticolare di un lubrificante artificiale
 Terapia dell’artrosi No
@@ -4550,43 +4557,37 @@ No
 onde d’urto extracorporee (litotripsia)
 applicata all’apparato
 locomore
+No
 Terapia ad onde
-No
 d’urto radiali
-Protezione delle
 No
+Protezione delle
 anche per prevenire
 le fratture del collo
 del femore
 Osteochondrale
 Sì
-Per il trattamento di lesioni del tessuto
 Mosaicplasty per
-osseo e cartilagineo post-traumatiche
-dell’articolazione del ginocchio, di
 coprire lesioni del
-tessuto osseo e cartiun’estensione massima di 2 cm2.
-lagineo
-I costi sono assunti soltanto previa garanzia
-speciale dell’assicuratore il quale tiene conto
-della raccomandazione del medico di fiducia.
-Trapianto autologo Sì
-In valutazione
+tessuto osseo e cartilagineo
+
+Trapianto autologo
 di chondrociti
-Per il trattamento di lesioni del tessuto
-cartilagineo post-traumatiche
-dell’articolazione del ginocchio. Sono determinanti le indicazioni e controindicazioni
-della Commissione delle tariffe mediche
-LAINF (CTM) del 26 ottobre 2011 secondo
-la scheda informativa 2016.131.725.01-1.
-I costi sono assunti soltanto previa garanzia
+
+Sì
+
+Viscosupplemento
+per il trattamento
+della gonartrosi
+
+No
 
 68
 
+Condizioni
+
 Decisione valida
 a partire dal
-
-16.1.1969
 
 25.3.1971
 
@@ -4599,6 +4600,24 @@ a partire dal
 1.1.2004
 1.1.1999/
 1.1.2000
+Per il trattamento di lesioni del tessuto
+osseo e cartilagineo post-traumatiche
+dell’articolazione del ginocchio, di
+un’estensione massima di 2 cm2.
+I costi sono assunti soltanto previa garanzia
+speciale dell’assicuratore il quale tiene conto
+della raccomandazione del medico di fiducia.
+In valutazione
+Per il trattamento di lesioni del tessuto
+cartilagineo post-traumatiche
+dell’articolazione del ginocchio. Sono determinanti le indicazioni e controindicazioni
+della Commissione delle tariffe mediche
+LAINF (CTM) del 26 ottobre 2011 secondo
+la scheda informativa 2016.131.725.01-1.
+I costi sono assunti soltanto previa garanzia
+speciale dell’assicuratore il quale tiene conto
+della raccomandazione del medico di fiducia.
+
 1.1.2002/
 1.1.2017
 
@@ -4609,6 +4628,11 @@ a partire dal
 fino al
 31.12.2020
 
+1.7.2002/
+1.1.2003/
+1.1.2004/
+1.1.2007
+
 832.112.31
 
 O sulle prestazioni
@@ -4618,24 +4642,13 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Condizioni
-
-Decisione valida
-a partire dal
-
-speciale dell’assicuratore il quale tiene conto
-della raccomandazione del medico di fiducia.
-Viscosupplemento
-per il trattamento
-della gonartrosi
-
-No
-
-Sì
 Chifoplastica a
+Sì
 palloncino per il
 trattamento di fratture
 vertebrali
+
+Condizioni
 
 Fratture recenti e dolorose del corpo vertebrale che non rispondono al trattamento
 analgesico e che evidenziano deformità tali
@@ -4684,10 +4697,9 @@ calcoli renali
 
 284
 
-1.7.2002/
-1.1.2003/
-1.1.2004/
-1.1.2007
+Decisione valida
+a partire dal
+
 1.1.2004/
 1.1.2005/
 1.1.2008/
@@ -4709,6 +4721,11 @@ c. litiasi dell’uretere,
 se la terapia conservativa non ha avuto
 successo e se a causa della posizione, della
 forma e della dimensione del calcolo, la sua
+eliminazione spontanea è improbabile.
+Gli elevati rischi dovuti alla particolare
+posizione del paziente durante la narcosi
+esigono una vigilanza anestesiologica appropriata (formazione speciale dei medici e
+paramedici, nonché adeguati apparecchi di
 
 22.8.1985/
 1.8.2006
@@ -4731,11 +4748,6 @@ Condizioni
 Decisione valida
 a partire dal
 
-eliminazione spontanea è improbabile.
-Gli elevati rischi dovuti alla particolare
-posizione del paziente durante la narcosi
-esigono una vigilanza anestesiologica appropriata (formazione speciale dei medici e
-paramedici, nonché adeguati apparecchi di
 controllo).
 Terapia chirurgica
 delle turbe
@@ -9065,9 +9077,8 @@ Elenco delle analisi
 
 Non pubblicato nella RU (art. 28) (RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
 e n. II cpv. 3 6491, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487, 2015 2197
-5125, 2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439 e 1931). Le mod. possono
-essere consultate all’indirizzo: www.ufsp.admin.ch > Assicurazioni > Assicurazione
-malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
+5125, 2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439 1931 e 2020 629). Le mod.
+possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazio-ne malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
 
 119
 
