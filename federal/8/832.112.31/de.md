@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200101-de-pdf-a.pdf"
+version: "2020-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Januar 2020)
+vom 29. September 1995 (Stand am 4. März 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -3905,11 +3905,6 @@ Krankenpflegeversicherung für bestimmte ärztliche Leistungen
 Einleitende Bemerkungen
 Dieser Anhang stützt sich auf Artikel 1 der Krankenpflege-Leistungsverordnung. Er
 enthält keine abschliessende Aufzählung der ärztlichen Pflicht- oder Nichtpflichtleistungen. Er enthält:
-
-283
-
-64
-
 –
 
 Leistungen, deren Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit
@@ -3925,6 +3920,23 @@ noch abgeklärt wird, für die jedoch die Kosten unter bestimmten Voraussetzunge
 
 besonders kostspielige oder schwierige Leistungen, die von der obligatorischen Krankenpflegeversicherung nur vergütet werden, wenn sie von hierfür
 qualifizierten Leistungserbringern durchgeführt werden.
+
+Inhaltsverzeichnis von Anhang 1
+1
+
+Chirurgie
+
+1.1
+
+Allgemein
+
+1.2
+
+Transplantationschirurgie
+
+283
+
+64
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 9. Nov. 2005 (AS 2006 23). Bereinigt
 gemäss Ziff. II der V des EDI vom 3. Juli 2006 (AS 2006 2957), Ziff. II Abs. 1 der V des
@@ -3948,21 +3960,6 @@ Ziff. II Abs. 1 der V des EDI vom 30. Nov. 2018 (AS 2018 5085), vom 16. Jan. 201
 1. Jan. 2020 (AS 2019 4387).
 
 Krankenpflege-Leistungsverordnung
-
-832.112.31
-
-Inhaltsverzeichnis von Anhang 1
-1
-
-Chirurgie
-
-1.1
-
-Allgemein
-
-1.2
-
-Transplantationschirurgie
 
 1.3
 
@@ -4043,6 +4040,8 @@ Komplementärmedizin
 11
 
 Rehabilitation
+
+832.112.31
 
 65
 
@@ -8586,7 +8585,7 @@ In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
 www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
 Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 6487, 2012
 3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125, 2016 2537
-4639, 2017 3487 7151, 2018 2361 5085, 2019 439 1931).
+4639, 2017 3487 7151, 2018 2361 5085, 2019 439 1931, 2020 629).
 
 Krankenpflege-Leistungsverordnung
 
