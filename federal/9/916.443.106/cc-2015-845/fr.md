@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200109-fr-pdf-a.pdf"
+version: "2020-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 9 janvier 2020)
+du 18 novembre 2015 (Etat le 7 mars 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -250,13 +250,12 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du
 30 janv. 2017 (RO 2017 471), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017
 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 28 nov. 2017 (RO 2017 6511), du
-27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 21 janv. 2019 (RO 2019
-347), du 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 27 mars 2019
+27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 27 mars 2019
 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019 (RO 2019 1955), du
 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du 12 nov. 2019
-(RO 2019 3535), du 14 nov. 2019 (RO 2019 3537), du 18 nov. 2019 (RO 2019 3689), du
-19 déc. 2019 (RO 2019 4727) et du 23 déc. 2019 (RO 2019 5019) et du 7 janv. 2020, en
-vigueur depuis le 9 janv. 2020 (RO 2020 35).
+(RO 2019 3535), du 14 nov. 2019 (RO 2019 3537), du 18 nov. 2019 (RO 2019 3689),
+du 19 déc. 2019 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020
+(RO 2020 35) et du 5 mars 2020, en vigueur depuis le 7 mars 2020 (RO 2020 635).
 
 4
 
@@ -330,8 +329,8 @@ Règlement (CE) no 178/2002 du Parlement européen et du Conseil du
 28 janvier 2002 établissant les principes généraux et les prescriptions
 générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la
 sécurité des denrées alimentaires, JO L 31 du 1.2.2002, p. 1; modifié
-en dernier lieu par le règlement (UE) 2017/228, JO L 35 du 10.2.2017,
-p. 10.
+en dernier lieu par le règlement (UE) 2019/1243, JO L 198 du
+25.7.2019, p. 241.
 
 15. Décision
 2002/805/CE
@@ -457,8 +456,8 @@ no 853/2004
 Règlement (CE) no 853/2004 du Parlement européen et du Conseil du
 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux
 denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55;
-modifié en dernier lieu par le règlement (UE) 2017/1981, JO L 285 du
-1.11.2017, p. 10.
+modifié en dernier lieu par le règlement (UE) 2019/1243, JO L 198 du
+25.7.2019, p. 241.
 
 30. ...
 30a.Règlement (CE)
@@ -485,8 +484,8 @@ p. 34; modifié en dernier lieu par la décision d’exécution
 no 2073/2005
 
 Règlement (CE) no 2073/2005 de la Commission du
-15 novembre 2005 concernant les critères microbiologiques applicables aux denrées alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2019/229, JO L 37
-du 8.2.2019, p. 106.
+15 novembre 2005 concernant les critères microbiologiques applicables aux denrées alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2020/205, JO L 43
+du 17.2.2020, p. 63.
 
 34. Règlement (CE)
 no 2074/2005
@@ -784,7 +783,7 @@ sous-produits animaux et produits dérivés non destinés à la consommation hum
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
-règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73.
+règlement (UE) 2020/207, JO L 43 du 17.2.2020, p. 69.
 
 65. Décision
 2011/163/UE
@@ -927,13 +926,15 @@ abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
 modifié en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
 12.12.2019, p. 73
 
-83. Règlement (UE)
-2017/185
+82a.Décision
+d’exécution (UE)
+2016/1918
 
-Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
-dispositions d’application transitoires pour certaines dispositions des
-règlements du Parlement européen et du Conseil (CE) no 853/2004 et
-(CE) no 854/2004, version du JO L 29 du 3.2.2017, p. 21
+Décision d’exécution (UE) 2016/1918 de la Commission du
+28 octobre 2016 relative à certaines mesures de sauvegarde concernant
+la maladie du dépérissement chronique, JO L 296 du 1.11.2016, p. 21;
+modifiée par la décision d’exécution (UE) 2017/2181, JO L 307
+du 23.11.2017, p. 58.
 
 12
 
@@ -946,25 +947,16 @@ Acte législatif de l’UE
 
 Titre et date de publication du texte législatif et de l’acte modificateur
 
-84. Décision
-d’exécution (UE)
-2017/675
+83. Règlement (UE)
+2017/185
 
-Décision d’exécution (UE) 2017/675 de la Commission du
-7 avril 2017 relative à des mesures visant à prévenir l’introduction du
-virus de la fièvre aphteuse dans l’Union à partir de l’Algérie, JO L 97
-du 8.4.2017, p. 31; modifiée en dernier lieu par la décision
-d’exécution (UE) 2019/242, JO L 39 du 11.2.2019, p. 16.
+Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
+dispositions d’application transitoires pour certaines dispositions des
+règlements du Parlement européen et du Conseil (CE) no 853/2004 et
+(CE) no 854/2004, version du JO L 29 du 3.2.2017, p. 21
 
-85. Décision
-d’exécution (UE)
-2017/2181
-
-Décision d’exécution (UE) 2017/2181 de la Commission du
-21 novembre 2017 modifiant la décision d'exécution (UE) 2016/1918
-relative à certaines mesures de sauvegarde concernant la maladie du
-dépérissement chronique, version du JO L 307 du 23.11.2017, p. 58.
-
+84. ...
+85. ...
 86. Décision
 d’exécution (UE)
 2018/320
