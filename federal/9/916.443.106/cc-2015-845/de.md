@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200109-de-pdf-a.pdf"
+version: "2020-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 9. Januar 2020)
+vom 18. November 2015 (Stand am 7. März 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -72,9 +72,8 @@ SR 916.443.10
 
 Landwirtschaftliche Produktion
 
-2 Die Gesundheitsgarantien nach Absatz 1 Buchstaben a und b werden nur aner-
+2 Die Gesundheitsgarantien nach Absatz 1 Buchstaben a und b werden nur anerkannt, wenn die Voraussetzungen nach Anhang 2 erfüllt sind.
 
-kannt, wenn die Voraussetzungen nach Anhang 2 erfüllt sind.
 Art. 3
 
 Tierprodukte mit erhöhtem tierseuchenpolizeilichem oder
@@ -243,13 +242,12 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 28. Nov. 2017
 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
-vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom
-27. Febr. 2019 (AS 2019 763), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
-(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 22. Aug. 2019
-(AS 2019 2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019
-(AS 2019 3535), vom 14. Nov. 2019 (AS 2019 3537), vom 18. Nov. 2019
-(AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019)
-und vom 7. Jan. 2020, in Kraft seit 9. Jan. 2020 (AS 2020 35).
+vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom
+27. Juni 2019 (AS 2019 1955), vom 22. Aug. 2019 (AS 2019 2631), vom 31. Okt. 2019
+(AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 14. Nov. 2019
+(AS 2019 3537), vom 18. Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019
+(AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35) und
+vom 5. März 2020, in Kraft seit 7. März 2020 (AS 2020 635).
 
 4
 
@@ -325,12 +323,12 @@ Verordnung (EU) 2019/1091, ABl. L 173 vom 27.6.2019, S. 42.
 14. Verordnung (EG)
 Nr. 178/2002
 
-Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des
-Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der
-Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung
-von Verfahren zur Lebensmittelsicherheit, ABl. L 31 vom 1.2.2002,
-S. 1; zuletzt geändert durch Verordnung (EU) 2017/228, ABl. L 35
-vom 10.2.2017, S. 10.
+Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und
+des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen
+Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur
+Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. L 31 vom
+1.2.2002, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1243,
+ABl. L 198 vom 25.7.2019, S. 241.
 
 15. Entscheidung
 2002/805/EG
@@ -456,8 +454,8 @@ Nr. 853/2004
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des
 Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für
 Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55;
-zuletzt geändert durch Verordnung (EU) 2017/1981, ABl. L 285 vom
-1.11.2017, S. 10.
+zuletzt geändert durch Verordnung (EU) 2019/1243, ABl. L 198 vom
+25.7.2019, S. 241.
 
 30. …
 30a.Verordnung (EG)
@@ -484,7 +482,7 @@ Nr. 2073/2005
 Verordnung (EG) Nr. 2073/2005 der Kommission vom
 15. November 2005 über mikrobiologische Kriterien für Lebensmittel,
 ABl. L 338 vom 22.12.2005, S. 1; zuletzt geändert durch Verordnung
-(EU) 2019/229, ABl. L 37 vom 8.2.2019, S. 106.
+(EU) 2020/205, ABl. L 43 vom 17.2.2020, S. 63.
 
 34. Verordnung (EG)
 Nr. 2074/2005
@@ -786,7 +784,7 @@ Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften
 tierische Nebenprodukte sowie zur Durchführung der Richtlinie
 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
 Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
-Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom 12.12.2019, S. 73.
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/207, ABl. L 43 vom 17.2.2020, S. 69.
 
 65. Beschluss
 2011/163/EU
@@ -909,14 +907,13 @@ Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimm
 ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Verordnung
 (EU) 2019/2124, ABl. L 321 vom 12.12.2019, S. 73.
 
-83. Verordnung (EU)
-2017/185
-
-Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
-zur Festlegung von Übergangsmassnahmen für die Anwendung
-gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
-(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
-Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
+82a. Durchführungsbe- Durchführungsbeschluss (EU) 2016/1918 der Kommission vom
+schluss (EU)
+28. Oktober 2016 mit bestimmten Schutzmassnahmen in Bezug auf
+2016/1918
+Chronic Wasting Disease, ABl. L 296 vom 1.11.2016, S. 21; geändert
+durch Durchführungsbeschluss (EU) 2017/2181, ABl. L 307 vom
+23.11.2017, S. 58.
 
 12
 
@@ -930,23 +927,17 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-84. Durchführungsbeschluss (EU)
-2017/675
+83. Verordnung (EU)
+2017/185
 
-Durchführungsbeschluss (EU) 2017/675 der Kommission vom
-7. April 2017 über Massnahmen zum Schutz der Union gegen die
-Einschleppung des Maul- und Klauenseuche-Virus aus Algerien,
-ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/242, ABl. L 39 vom 11.2.2019, S. 16.
+Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
+zur Festlegung von Übergangsmassnahmen für die Anwendung
+gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
+(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
+Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
 
-85. Durchführungsbeschluss (EU)
-2017/2181
-
-Durchführungsbeschluss (EU) 2017/2181 der Kommission vom
-21. November 2017 zur Änderung des Durchführungsbeschlusses
-(EU) 2016/1918 der Kommission mit bestimmten Schutzmassnahmen
-in Bezug auf Chronic Wasting Disease, Fassung gemäss ABl. L 307
-vom 23.11.2017, S. 58.
-
+84. …
+85. …
 86. Durchführungsbeschluss (EU)
 2018/320
 
@@ -996,6 +987,16 @@ Schweinen mit Ursprung in der Republik Serbien nach Auftreten der
 Afrikanischen Schweinepest in diesem Land und zur Änderung des
 Durchführungsbeschlusses 2013/426/EU, Fassung gemäss
 ABl. L 216I vom 20.8.2019, S. 1.
+92. Delegierte
+Verordnung (EU)
+2019/625
+
+Delegierte Verordnung (EU) 2019/625 der Kommission vom 4. März
+2019 zur Ergänzung der Verordnung (EU) 2017/625 des Europäischen
+Parlaments und des Rates hinsichtlich der Anforderungen an den
+Eingang von Sendungen bestimmter für den menschlichen Verzehr
+bestimmter Tiere und Waren in die Union, Fassung gemäss
+ABl. L 131 vom 17.5.2019, S. 18.
 
 13
 
@@ -1007,17 +1008,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-92. Delegierte
-Verordnung (EU)
-2019/625
-
-Delegierte Verordnung (EU) 2019/625 der Kommission vom 4. März
-2019 zur Ergänzung der Verordnung (EU) 2017/625 des Europäischen
-Parlaments und des Rates hinsichtlich der Anforderungen an den
-Eingang von Sendungen bestimmter für den menschlichen Verzehr
-bestimmter Tiere und Waren in die Union, Fassung gemäss
-ABl. L 131 vom 17.5.2019, S. 18.
 
 93. Durchführungsverordnung (EU)
 2019/626
@@ -1372,16 +1362,6 @@ Färöer
 und Fischereierzeugnisse.
 Andere Drittstaaten
 
-3. Lebensmittel, die nicht in Ziffer I, II Färöer, Grönland
-oder III Ziffern 1 und 2 aufgeführt
-Andere Drittstaaten
-sind, wie Eier, Honig, Froschschenkel, Gelatine, Landschnecken
-(nicht lebend), Insekten (nicht lebend) oder Kollagen.
-4. Lebensmittel, die in Ziffer I BuchFäröer, Grönland
-stabe b aufgeführt sind, sowie tierische Nebenprodukte, die zur Verfütterung an Heimtiere bestimmt sind.
-
-20
-
 Bedingungen
 
 höchstens 10 kg pro Person
@@ -1392,8 +1372,18 @@ bzw. mitgeführtem Tier
 Ohne Gewichtsbeschränkung
 höchstens 20 kg pro Person
 oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
+Färöer, Grönland
 höchstens 10 kg pro Person
-höchstens 2 kg pro Person
+Andere Drittstaaten höchstens 2 kg pro Person
+
+3. Lebensmittel, die nicht in Ziffer I, II
+oder III Ziffern 1 und 2 aufgeführt
+sind, wie Eier, Honig, Froschschenkel, Gelatine, Landschnecken
+(nicht lebend), Insekten (nicht lebend) oder Kollagen.
+4. Lebensmittel, die in Ziffer I BuchFäröer, Grönland
+stabe b aufgeführt sind, sowie tierische Nebenprodukte, die zur Verfütterung an Heimtiere bestimmt sind.
+
+20
 
 höchstens 10 kg pro Person
 
