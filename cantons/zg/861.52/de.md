@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.52"
 title: "Interkantonale Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.52/versions/1513/show_as_json"
+version: "2020-03-07"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.52/versions/2082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung<br>für Soziale Einrichtungen
 
 (IVSE)
 
-Vom 13. Dezember 2002 (Stand 1. Januar 2016)
+Vom 13. Dezember 2002 (Stand 7. März 2020)
 
 In Anbetracht dessen,
 
@@ -43,7 +43,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-- 1. \* Bereich A: Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
+- 1. \* Bereich A: Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 - 2. \* Bereich B: Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) (Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a) bis c) erfüllen, sind gleichgestellt.):
   -  Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   -  Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
@@ -87,6 +87,8 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 ###### Art. 5 \* Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Art. 2 Absatz 1 Bereich B lit. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1<sup>bis</sup></sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig. \*
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -411,6 +413,16 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 
+###### Art. 39<sup>bis</sup> \* Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Die Änderung von Art. 2 Abs. 1 Ziff. 1 tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest[^1].
+
+<sup>4</sup> Art. 5 Abs. 1<sup>bis</sup> tritt unabhängig von Abs. 2 dieser Bestimmung am Tag nach der Publikation im Amtsblatt in Kraft[^2].
+
 ## 6.4. Aufhebung der IVSE
 
 ###### Art. 40 IVSE
@@ -487,6 +499,9 @@ GS 28, 909
 | 14.09.2007 | 01.01.2008 | Art. 42 Abs. 2 | eingefügt | GS 29, 1053 |
 | 15.12.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | GS 2015/067 |
 | 15.12.2015 | 01.01.2016 | Art. 23 Abs. 2 | geändert | GS 2015/067 |
+| 23.11.2018 | 07.03.2020 | Art. 2 Abs. 1, 1. | geändert | GS 2020/010 |
+| 23.11.2018 | 07.03.2020 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | GS 2020/010 |
+| 23.11.2018 | 07.03.2020 | Art. 39<sup>bis</sup> | eingefügt | GS 2020/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -494,6 +509,7 @@ GS 28, 909
 |---|---|---|---|---|
 | Erlass | 13.12.2002 | 01.01.2007 | Erstfassung | GS 28, 909 |
 | Art. 2 Abs. 1, 1. | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
+| Art. 2 Abs. 1, 1. | 23.11.2018 | 07.03.2020 | geändert | GS 2020/010 |
 | Art. 2 Abs. 1, 2. | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 2 Abs. 1, 2., a) | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
 | Art. 2 Abs. 1, 2., b) | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
@@ -506,6 +522,7 @@ GS 28, 909
 | Art. 4 Abs. 1, d) | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 4 Abs. 1, e) | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 5 | 14.09.2007 | 01.01.2008 | totalrevidiert | GS 29, 1053 |
+| Art. 5 Abs. 1<sup>bis</sup> | 23.11.2018 | 07.03.2020 | eingefügt | GS 2020/010 |
 | Art. 6 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/067 |
 | Art. 17 Abs. 3 | 14.09.2007 | 01.01.2008 | aufgehoben | GS 29, 1053 |
 | Art. 19 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
@@ -530,5 +547,9 @@ GS 28, 909
 | Art. 35 | 14.09.2007 | 01.01.2008 | totalrevidiert | GS 29, 1053 |
 | Art. 35<sup>bis</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
 | Art. 35<sup>ter</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
+| Art. 39<sup>bis</sup> | 23.11.2018 | 07.03.2020 | eingefügt | GS 2020/010 |
 | Art. 40 Abs. 3 | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
 | Art. 42 Abs. 2 | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
+
+[^1]: Inkrafttreten am ...
+[^2]: Inkrafttreten am 7. März 2020
