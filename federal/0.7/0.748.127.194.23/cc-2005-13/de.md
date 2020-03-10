@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Abkommen vom 2. Mai 2001 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "2017-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20171207/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20171207-de-xml-1.xml"
+version: "2020-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20200311/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20200311-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 2. Mai 2001
 
 In Kraft getreten durch Notenaustausch am 11. Januar 2002
 
-(Stand am 7. Dezember 2017)
+(Stand am 11. März 2020)
 
 Da die Schweizerische Eidgenossenschaft <br>und <br>die Republik Indien
 
@@ -68,27 +68,55 @@ Unter Vorbehalt der Bestimmungen dieses Abkommens geniesst das von jeder Vertrag
 
 <sup>3.</sup> Keine Bestimmung dieses Artikels berechtigt das bezeichnete Unternehmen einer Vertragspartei, auf dem Gebiet der anderen Vertragspartei gegen Entgelt Fluggäste, Gepäck, Fracht und Postsendungen aufzunehmen, die nach einem anderen Punkt im Gebiet dieser anderen Vertragspartei bestimmt sind.
 
-###### Art. 3 Bezeichnung und Betriebsbewilligung
+###### Art. 3[^2] Bezeichnung und Betriebsbewilligung
 
-<sup>1.</sup> Jede Vertragspartei hat das Recht, bis zu zwei Luftverkehrsunternehmen für den Betrieb der vereinbarten Linien zu bezeichnen. Diese Bezeichnung ist Gegenstand einer schriftlichen Anzeige zwischen den Luftfahrtbehörden der beiden Vertragsparteien.
+1.<sup></sup>Jede Vertragspartei hat das Recht, ein oder mehrere Luftverkehrsunternehmen für den Betrieb der vereinbarten Linien auf jeder der im Anhang festgelegten Strecken zu bezeichnen, und solche Bezeichnungen zu widerrufen oder zu ändern. Solche Bezeichnungen erfolgen durch schriftliche Notifikation zwischen den Luftfahrtbehörden der beiden Vertragsparteien.
 
-<sup>2.</sup> Die Luftfahrtbehörden, die die Anzeige der Bezeichnung erhalten haben, erteilen unter Vorbehalt der Bestimmungen der Absätze 3 und 4 dieses Artikels dem von der anderen Vertragspartei bezeichneten Unternehmen ohne Verzug die notwendige Betriebsbewilligung.
+<sup>2.</sup>
 
-<sup>3.</sup> Die Luftfahrtbehörden der einen Vertragspartei können von dem Unternehmen, das die andere Vertragspartei bezeichnet hat, den Nachweis verlangen, dass es in der Lage ist, die Bedingungen zu erfüllen, die nach den von diesen Behörden üblicherweise angewandten Gesetzen und Verordnungen in Übereinstimmung mit den Bestimmungen des Übereinkommens von Chikago für den Betrieb der internationalen Luftverkehrslinien vorgeschrieben werden.
+Bei Erhalt der Notifikation einer solchen Bezeichnung erteilt die andere Vertragspartei ohne Verzug die notwendige Betriebsbewilligung und Genehmigungen unter Vorbehalt, dass:
 
-<sup>4.</sup> Jede Vertragspartei ist berechtigt, die in Absatz 2 dieses Artikels vorgesehene Betriebsbewilligung zu verweigern oder Bedingungen aufzustellen, die ihr für die Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte als nötig erscheinen, wenn die genannte Vertragspartei nicht den Beweis besitzt, dass der überwiegende Teil des Eigentums und die tatsächliche Verfügungsgewalt über dieses Unternehmen in den Händen der das Unternehmen bezeichnenden Vertragspartei oder deren Staatsangehörigen liegen.
+- a.
+  im Falle eines Luftfahrtunternehmens, welches von der Schweiz bezeichnet wurde:
+  - (i) der Geschäftssitz des Luftfahrtunternehmens sich im Gebiet der Schweiz befindet und es eine gültige, durch die Schweiz ausgestellte Betriebsbewilligung besitzt, und
+  - (ii) die effektive behördliche Kontrolle über das Luftfahrtunternehmen von der Schweiz ausgeübt und aufrechterhalten wird, und
+  - (iii) das Luftfahrtunternehmen ein gültiges, von der Schweiz ausgestelltes Luftverkehrsbetreiberzeugnis (AOC) besitzt, und
+  - (iv) das Luftfahrtunternehmen im direkten oder mehrheitsmässigen Eigentum und unter der effektiven Kontrolle der Schweiz oder von Mitgliedstaaten der Europäischen Union und/oder von Staatsangehörigen der Schweiz oder von Mitgliedstaaten der Europäischen Union steht und bleiben wird;
+- b.
+  im Falle eines Luftfahrtunternehmens, welches von Indien bezeichnet wurde:
+  - (i) der Geschäftssitz des Luftfahrtunternehmens sich im Gebiet von Indien befindet und es eine gültige, durch Indien ausgestellte Betriebsbewilligung besitzt, und
+  - (ii) die effektive behördliche Kontrolle über das Luftfahrtunternehmen von Indien ausgeübt und aufrechterhalten wird, und
+  - (iii) das Luftfahrtunternehmen ein gültiges, von Indien ausgestelltes Luftverkehrsbetreiberzeugnis (AOC) besitzt, und
+  - (iv) die wesentlichen Eigentumsanteile und die tatsächliche Kontrolle des Luftfahrtunternehmens bei Indien, bei Staatsangehörigen von Indien oder beiden liegen;
+- c. die Luftfahrtbehörden einer Vertragspartei können von den bezeichneten Luftfahrtunternehmen der anderen Vertragspartei verlangen, dass sie in der Lage sind, den vorgeschriebenen Bedingungen zu entsprechen, die gemäss den Gesetzen und Verordnungen für den Betrieb von internationalen Luftverkehrslinien von diesen Behörden üblicherweise in Übereinstimmung mit den Bestimmungen des Übereinkommens angewandt werden.
+- d. die Vertragspartei, welche das Luftfahrtunternehmen bezeichnet, die Bestimmungen in Artikel 7 (Sicherheit der Luftfahrt) und Artikel 8 (Technische Sicherheit) ausübt und aufrechterhält.
 
-<sup>5.</sup> Nach Empfang der in Absatz 2 dieses Artikels vorgesehenen Betriebsbewilligung kann das bezeichnete Unternehmen jederzeit mit dem Betrieb auf den vereinbarten Linien beginnen, vorausgesetzt, dass Tarife in Übereinstimmung mit den Bestimmungen des Artikels 13 dieses Abkommens aufgestellt sind und, dass die Flugpläne in Übereinstimmung mit Artikel 14 dieses Abkommens genehmigt wurden.
+<sup>3.</sup> Nach Empfang der in Absatz 2 dieses Artikels vorgesehenen Betriebsbewilligung kann das bezeichnete Luftfahrtunternehmen jederzeit die vereinbarten Linien betreiben, vorausgesetzt, dass die Tarife in Übereinstimmung mit den Bestimmungen des Artikels 13 festgesetzt und die Flugpläne nach den Weisungen des Artikel 14 dieses Abkommens genehmigt wurden.
 
-###### Art. 4 Widerruf und Aufhebung der Betriebsbewilligung
+###### Art. 4[^3] Verweigerung, Widerruf, Aufhebung oder Einschränkung der Betriebsbewilligung
 
-<sup>1.</sup> Jede Vertragspartei hat das Recht, eine Betriebsbewilligung für die Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte durch das bezeichnete Unternehmen der anderen Vertragspartei zu widerrufen oder vorübergehend aufzuheben oder die Ausübung dieser Rechte Bedingungen zu unterstellen, die sie als nötig erachtet,
+<sup>1.</sup>
 
-- a) wenn dieses Unternehmen nicht beweisen kann, dass der überwiegende Teil des Eigentums und die tatsächliche Verfügungsgewalt über dieses Unternehmen in den Händen der das Unternehmen bezeichnenden Vertragspartei oder deren Staatsangehörigen liegen, oder
-- b) wenn dieses Unternehmen Gesetze und Verordnungen der Vertragspartei, die diese Rechte gewährt hat, nicht befolgt oder in schwerer Weise missachtet hat, oder
-- c) wenn dieses Unternehmen die vereinbarten Linien nicht nach den in diesem Abkommen aufgestellten Bedingungen betreibt.
+Jede Vertragspartei ist berechtigt, die Betriebsbewilligung oder technische Genehmigungen des bezeichneten Luftfahrtunternehmens der anderen Vertragspartei zu verweigern, zu widerrufen oder vorübergehend aufzuheben oder einzuschränken, wenn:
 
-<sup>2.</sup> Ein solches Recht kann erst nach Beratung mit der anderen Vertragspartei ausgeübt werden, ausser wenn der Widerruf, das vorläufige Verbot oder die Auflage von Bedingungen, wie sie in Absatz 1 dieses Artikels vorgesehen sind, unmittelbar nötig sind, um neue Verstösse gegen Gesetze und Verordnungen oder die Bestimmungen dieses Abkommens zu verhüten.
+- a.
+  im Falle eines Luftfahrtunternehmens, welches von der Schweiz bezeichnet wurde:
+  - (i) sein Geschäftssitz sich nicht im Gebiet der Schweiz befindet oder es keine gültige, durch die Schweiz ausgestellte Betriebsbewilligung besitzt, oder
+  - (ii) die effektive behördliche Kontrolle über das Luftfahrtunternehmen von der Schweiz nicht ausgeübt oder aufrechterhalten wird, oder
+  - [tab] (iii) das Luftfahrtunternehmen nicht über ein von der Schweiz ausgestelltes Luftverkehrsbetreiberzeugnis (AOC) verfügt, oder
+  - (iv) das Luftfahrtunternehmen nicht im direkten oder mehrheitsmässigen Eigentum und nicht unter der effektiven Kontrolle der Schweiz oder von Mitgliedstaaten der Europäischen Union und/oder von Staatsangehörigen der Schweiz oder von Mitgliedstaaten der Europäischen Union steht;
+- b.
+  im Falle eines Luftfahrtunternehmens, welches von Indien bezeichnet wurde:
+  - (i) sein Geschäftssitz sich nicht im Gebiet von Indien befindet oder es keine gültige, durch Indien ausgestellte Betriebsbewilligung besitzt, oder
+  - (ii) die effektive behördliche Kontrolle über das Luftfahrtunternehmen von Indien nicht ausgeübt oder aufrechterhalten wird, oder
+  - (iii) das Luftfahrtunternehmen nicht über ein von Indien ausgestelltes Luftverkehrsbetreiberzeugnis (AOC) verfügt, oder
+  - (iv) die wesentlichen Eigentumsanteile und die tatsächliche Kontrolle des Luftfahrtunternehmens nicht bei Indien, bei Staatsangehörigen von Indien oder beiden liegen;
+- c. das besagte Luftfahrtunternehmen die Gesetze und Verordnungen gemäss Artikel 6 (Anwendung von Gesetzen und Verordnungen) dieses Abkommens nicht befolgt; oder
+- d. die andere Vertragspartei die Bestimmungen in Artikel 8 (Technische Sicherheit) nicht ausübt und aufrechterhält.
+
+<sup>2.</sup> Sofern nicht Sofortmassnahmen unmittelbar notwendig sind, um weiter Verstösse gegen Absatz 1 (a) bis (d) dieses Artikels zu verhindern, werden die in diesem Artikel aufgeführten Rechte erst nach Rücksprache mit der anderen Vertragspartei ausgeübt.
+
+<sup>3.</sup> Dieser Artikel beschränkt nicht die Rechte beider Vertragsparteien, die Betriebsbewilligung oder technischen Genehmigungen eines oder mehrerer Luftfahrtunternehmen(s) der anderen Vertragspartei nach den Bestimmungen in Artikel 7 (Sicherheit der Luftfahrt) dieses Abkommens zu verweigern, zu widerrufen, einzuschränken oder Bedingungen aufzuerlegen.
 
 ###### Art. 5 Ausübung der Rechte
 
@@ -106,7 +134,7 @@ Das Beförderungsangebot für Fluggäste, Gepäck und Fracht sowie Postsendungen
 - b) der Verkehrsnachfrage der Gebiete, durch die die vereinbarten Linien führen, unter Berücksichtigung anderer Beförderungsleistungen, die von Unternehmen der in diesem Gebiet gelegenen Staaten erbracht werden; und
 - c) den Betriebserfordernissen von Langstreckendiensten.
 
-<sup>5.</sup> Das Beförderungsangebot und die Häufigkeit der Linien, die von den durch die Vertragsparteien bezeichneten Unternehmen durchgeführt werden sowie alle Erhöhungen dieser, werden zwischen den Luftfahrtsbehörden der beiden Vertragsparteien basierend auf oben genannten Grundsätzen vereinbart[^2].
+<sup>5.</sup> Das Beförderungsangebot und die Häufigkeit der Linien, die von den durch die Vertragsparteien bezeichneten Unternehmen durchgeführt werden sowie alle Erhöhungen dieser, werden zwischen den Luftfahrtsbehörden der beiden Vertragsparteien basierend auf oben genannten Grundsätzen vereinbart[^4].
 
 ###### Art. 6 Anwendung von Gesetzen und Verordnungen
 
@@ -116,25 +144,43 @@ Das Beförderungsangebot für Fluggäste, Gepäck und Fracht sowie Postsendungen
 
 <sup>3.</sup> Keine Vertragspartei darf ihrem eigenen Unternehmen im Vergleich mit dem bezeichneten Unternehmen der anderen Vertragspartei bei der Anwendung der in diesem Artikel erwähnten Gesetze und Verordnungen eine Vorzugsstellung einräumen.
 
-###### Art. 7 Sicherheit der Luftfahrt
+###### Art. 7[^5] Sicherheit der Luftfahrt
 
-<sup>1.</sup> Die Vertragsparteien bekräftigen, in Übereinstimmung mit ihren Rechten und Pflichten nach internationalem Recht, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, Bestandteil dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte und Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 1963[^3] in Tokio, den Bestimmungen des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 1970[^4] in Den Haag sowie den Bestimmungen des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 1971[^5] in Montreal, den Bestimmungen des dazugehörigen Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen die der internationalen Zivilluftfahrt dienen, unterzeichnet am 24. Februar 1988[^6] in Montreal sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
+<sup>1.</sup> In Übereinstimmung mit ihren Rechten und Pflichten nach internationalem Recht bekräftigen die Vertragsparteien, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt vor widerrechtlichen Eingriffen zu schützen, fester Bestandteil dieses Abkommens ist. Ohne den allgemeinen Charakter ihrer Rechte und Pflichten gemäss internationalem Recht einzuschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 1963[^6] in Tokio, des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 1970[^7] in Den Haag, des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 1971[^8] in Montreal, des Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, unterzeichnet am 24. Februar 1988[^9] in Montreal, sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
 
-<sup>2.</sup> Die Vertragsparteien gewähren sich gegenseitig auf Ersuchen hin jede erforderliche Unterstützung, um Handlungen zur widerrechtlichen Inbesitznahme von Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, gegen Flughäfen und Einrichtungen der Flugsicherung sowie jede andere Bedrohung der Sicherheit der Zivilluftfahrt zu verhindern.
+<sup>2.</sup> Die Vertragsparteien gewähren einander auf Verlangen jede erforderliche Unterstützung, um die widerrechtliche Inbesitznahme von Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungen, gegen Flughäfen und Flugnavigationseinrichtungen sowie jede andere Bedrohung der Sicherheit der Zivilluftfahrt zu verhindern.
 
-<sup>3.</sup> Die Vertragsparteien handeln in ihren gegenseitigen Beziehungen in Übereinstimmung mit den von der Internationalen Zivilluftfahrt-Organisation aufgestellten und als Anhänge zum Übereinkommen bezeichneten Sicherheitsbestimmungen, soweit solche Sicherheitsbestimmungen für die Vertragsparteien anwendbar sind. Sie verlangen, dass bei ihnen eingetragene Luftfahrzeughalter oder Luftfahrzeughalter, die den Hauptsitz ihrer geschäftlichen Beziehungen oder ihren dauernden Aufenthalt in ihrem Gebiet haben und Flughafenhalter in ihrem Gebiet in Übereinstimmung mit solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
+<sup>3.</sup> Die Vertragsparteien handeln in ihren beiderseitigen Beziehungen entsprechend allen Luftsicherheitsbestimmungen, die von der Internationalen Zivilluftfahrt-Organisation festgelegt und dem Übereinkommen als Anhänge hinzugefügt wurden; sie verlangen, dass bei ihnen eingetragene Halter von Luftfahrzeugen, Halter von Luftfahrzeugen, die ihren Hauptgeschäftssitz oder ihren ständigen Aufenthalt in ihrem Gebiet haben, und die Betreiber von Flughäfen in ihrem Gebiet in Übereinstimmung mit solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
 
-<sup>4.</sup> Jede Vertragspartei erklärt sich damit einverstanden, dass solche Luftfahrzeughalter zur Einhaltung der in Absatz 3 dieses Artikels enthaltenen Bestimmungen über die Sicherheit der Luftfahrt aufgefordert werden, die von der anderen Vertragspartei für die Einreise in ihr Gebiet, die Ausreise oder den Aufenthalt im Gebiet dieser anderen Vertragspartei verlangt werden. Jede Vertragspartei stellt sicher, dass in ihrem Gebiet zweckmässige Massnahmen wirkungsvoll angewandt werden, um Luftfahrzeuge zu schützen und Fluggäste, Besatzungsmitglieder, Handgepäck, Gepäck, Fracht und Bordvorräte vor und während des Besteigens der Luftfahrzeuge oder der Beladung zu kontrollieren. Jede Vertragspartei überprüft des Weitern wohlwollend jedes Begehren der anderen Vertragspartei um vernünftige Sondersicherheitsmassnahmen, um eine bestimmte Gefahr abzuwenden.
+<sup>4.</sup> Jede Vertragspartei erklärt sich damit einverstanden, die aufgeführten Luftsicherheitsbestimmungen, die von der anderen Vertragspartei für die Einreise in das, die Ausreise aus dem oder den Aufenthalt im Gebiet dieser anderen Vertragspartei verlangt werden, einzuhalten und angemessene Massnahmen zum Schutz von Luftfahrzeugen und zur Kontrolle von Fluggästen, Besatzungen, Handgepäck, Gepäck, Fracht und Bordvorräten vor und während des Einsteigens und Beladens zu ergreifen. Jede Vertragspartei sagt ausserdem eine wohlwollende Prüfung jedes Ersuchens der anderen Vertragspartei zu, besondere Sicherheitsmassnahmen zur Abwendung einer bestimmten Bedrohung zu ergreifen.
 
-<sup>5.</sup> Bei einem Zwischenfall oder der Gefahr eines Zwischenfalls für eine widerrechtliche Inbesitznahme eines zivilen Luftfahrzeuges oder bei anderen widerrechtlichen Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, der Flughäfen oder Flugsicherungsanlagen unterstützen sich die beiden Vertragsparteien, indem sie den gegenseitigen Verkehr und andere zweckmässige Massnahmen erleichtern, die geeignet sind, einen solchen Zwischenfall oder eine solche Bedrohung schnell und sicher zu beenden.
+<sup>5.</sup> Im Falle einer tatsächlichen oder drohenden widerrechtlichen Inbesitznahme von Luftfahrzeugen oder von anderen widerrechtlichen Handlungen gegen die Sicherheit von Fluggästen, Besatzungen, Luftfahrzeugen, Flughäfen oder Flugnavigationseinrichtungen unterstützen die Vertragsparteien einander in der erleichterten Kommunikation und durch andere geeignete Massnahmen, die der schnellen und sicheren Beendigung eines solchen Zwischenfalls oder einer solchen Bedrohung dienen.
 
-<sup>6.</sup> Jede Vertragspartei unternimmt, soweit möglich, Massnahmen, die sie als durchführbar erachtet, um sicherzustellen, dass ein in seinem Hoheitsgebiet gelandetes Luftfahrzeug, welches Gegenstand einer widerrechtlich Inbesitznahme oder anderer widerrechtlicher Handlungen ist, am Boden festgehalten wird, ausser dessen Abflug ist aufgrund übergeordneter Beweggründe zum Schutze menschlichen Lebens erfordert. Wo immer möglich werden solche Massnahmen aufgrund gegenseitiger Beratungen ergriffen.
+<sup>6.</sup> Jede Vertragspartei trifft im Rahmen des Möglichen Massnahmen, um sicherzustellen, dass ein Luftfahrzeug, das einer widerrechtlichen Inbesitznahme oder anderen widerrechtlichen Handlungen gegen die Sicherheit ausgesetzt ist und welches in ihrem Gebiet gelandet ist, am Boden festgehalten wird, es sei denn, sein Abflug ist aufgrund der zwingenden Pflicht zum Schutz des menschlichen Lebens erforderlich. Soweit durchführbar, werden diese Massnahmen auf der Grundlage gegenseitiger Konsultationen getroffen.
 
-###### Art. 8 Anerkennung von Zeugnissen und Ausweisen
+<sup>7.</sup> Hat eine Vertragspartei berechtigte Gründe zu der Annahme, dass die andere Vertragspartei von den Luftsicherheitsbestimmungen dieses Artikels abweicht, können die Luftfahrtbehörden dieser Vertragspartei sofortige Konsultationen mit den Luftfahrtbehörden der anderen Vertragspartei verlangen. Wird innerhalb von 15 Tagen nach Eingang dieses Ersuchens keine zufrieden stellende Einigung erzielt, so stellt dies einen Grund dafür dar, die Betriebsbewilligung und die technischen Genehmigungen einer oder der Luftfahrtunternehmen dieser Vertragspartei zu verweigern, zu widerrufen, einzuschränken oder mit Auflagen zu versehen. Wenn eine Notlage dies erfordert, kann eine Vertragspartei vor Ablauf von fünfzehn 15 Tagen vorläufige Massnahmen ergreifen.
 
-<sup>1.</sup> Lufttüchtigkeitszeugnisse, Fähigkeitszeugnisse und Ausweise, die von der einen Vertragspartei ausgestellt oder anerkannt worden sind, werden, so lange sie in Kraft sind, von der anderen Vertragspartei als gültig anerkannt, vorausgesetzt diese entsprechen den Mindestnormen, wie sie aufgrund des Übereinkommens von Chikago festgelegt wurden.
+###### Art. 8[^10] Technische Sicherheit
 
-<sup>2.</sup> Jede Vertragspartei behält sich indessen das Recht vor, für den Verkehr über ihrem eigenen Gebiet die von der anderen Vertragspartei oder von einem anderen Staat ihren eigenen Staatsangehörigen ausgestellten oder anerkannten Fähigkeitszeugnisse und Ausweise nicht als gültig anzuerkennen.
+<sup>1.</sup> Jede Vertragspartei hat die Lufttüchtigkeitszeugnisse, die Befähigungszeugnisse und Ausweise, die von der anderen Vertragspartei ausgestellt oder anerkannt wurden und noch gültig sind, für den Betrieb der in diesem Abkommen vorgesehenen Luftverkehrslinien als gültig anzuerkennen, vorausgesetzt, dass die Anforderungen für diese Zeugnisse oder Ausweise zumindest den Mindestanforderungen entsprechen, die aufgrund des Übereinkommens festgelegt sind.
+
+<sup>2.</sup> Jede Vertragspartei kann jedoch für Flüge über ihr eigenes Gebiet die Anerkennung der Gültigkeit von Befähigungszeugnissen und Ausweisen verweigern, die ihren eigenen Staatsangehörigen von der anderen Vertragspartei oder von einem Drittstaat ausgestellt oder als gültig anerkannt worden sind.
+
+<sup>3.</sup> Jede Vertragspartei kann Konsultationen über die von dem bezeichneten Luftfahrtunternehmen der anderen Vertragspartei eingehaltenen Sicherheitsnormen bezüglich Luftfahrteinrichtungen, Besatzungen, Luftfahrzeuge oder deren Betrieb verlangen. Solche Konsultationen müssen innerhalb von 30 Tagen nach Eingang des Gesuchs stattfinden.
+
+<sup>4.</sup> Stellt eine Vertragspartei nach solchen Konsultationen fest, dass die andere Vertragspartei in diesen in Absatz 1 erwähnten Bereichen Sicherheitsstandards, die zu dieser Zeit aufgrund des Übereinkommens den festgelegten Mindestanforderungen entsprechen, in Bezug auf die von der anderen Vertragspartei bezeichneten Luftfahrtunternehmen nicht wirksam einhält und anwendet, werden der anderen Vertragspartei diese Feststellung und die notwendigen Schritte zur Erfüllung dieser Mindestanforderungen bekannt gegeben, und die andere Vertragspartei hat geeignete Massnahmen zur Abhilfe zu ergreifen.
+
+<sup>5.</sup> Gemäß Artikel 16 des Übereinkommens wird weiter vereinbart, dass jedes Luftfahrzeug, welches von den bezeichneten Luftfahrtunternehmen einer Vertragspartei oder in deren Namen für Luftverkehrslinien von oder nach dem Gebiet der anderen Vertragspartei betrieben wird, während des Aufenthalts auf dem Gebiet der anderen Vertragspartei von den offiziellen Vertretern dieser anderen Vertragspartei an Bord und aussen am Luftfahrzeug überprüft werden kann (in diesem Artikel «Rampinspektion» genannt), vorausgesetzt, dass die Überprüfung keine unangemessene Verzögerung mit sich bringt. Ungeachtet der in Artikel 33 des Übereinkommens erwähnten Verpflichtungen zielt diese Rampinspektion darauf ab, die Gültigkeit der relevanten Dokumente, die Ausweise der Besatzung, sowie der augenscheinliche Zustand des Luftfahrzeuges und seiner Ausrüstung auf die Übereinstimmung mit den Sicherheitsanforderungen, die zu dieser Zeit aufgrund des Übereinkommens gelten, zu überprüfen.
+
+<sup>6.</sup> Im Falle anhaltender Sicherheitsmängel eines bezeichneten Luftfahrtunternehmens der anderen Vertragspartei und wenn dringende Massnahmen zur Gewährleistung der Sicherheit eines Flugbetriebs unerlässlich sind, behält sich jede Vertragspartei das Recht vor, die Betriebsbewilligung eines oder mehrere bezeichneten Luftfahrtunternehmen(s) der anderen Vertragspartei unverzüglich auszusetzen oder zu ändern.
+
+<sup>7.</sup> Jede in Übereinstimmung mit Absatz 6 von einer Vertragspartei getroffene Massnahme wird aufgehoben, sobald die Gründe, welche diese Massnahme ausgelöst haben, nicht mehr gegeben sind.
+
+###### Art. 8<sup>bis</sup>[^11] Leasing
+
+<sup>1.</sup> Jede Vertragspartei kann den Gebrauch von geleasten Luftfahrzeugen für die Dienste gemäss diesem Abkommen verhindern, welche mit Artikel 7 (Sicherheit der Luftfahrt), Artikel 8 (Technische Sicherheit) und den nationalen Gesetzen und Verordnungen nicht übereinstimmen.
+
+<sup>2.</sup> Unter Vorbehalt von Absatz 1 vorstehend können die bezeichneten Luftfahrtunternehmen jeder Vertragspartei Luftfahrzeuge (oder Luftfahrzeug und Besatzung) von jedem Unternehmen, einschliesslich von anderen Luftfahrtunternehmen, leasen, vorausgesetzt, dass dies nicht dazu führt, dass das Luftfahrtunternehmen, welches das Luftfahrzeug verleast, Verkehrsrechte ausübt, welche ihm nicht zustehen.
 
 ###### Art. 9 Zölle und andere Gebühren
 
@@ -174,23 +220,17 @@ Folgendes ist ebenfalls von den gleichen Zöllen, Abgaben und Gebühren befreit 
 
 In Abhängigkeit von und in Übereinstimmung mit den Wechselkursbestimmungen der Vertragspartei in deren Gebiet die Einnahmen entstanden, hat jedes bezeichnete Unternehmen das Recht, Einnahmenüberschüsse, die in einem vernünftigen Verhältnis zur Beförderung von Fluggästen, Gepäck, Fracht und Postsendungen stehen, zum amtlichen Kurs umzurechnen und in sein Land zu überweisen. Ist der Zahlungsverkehr zwischen den Vertragsparteien durch ein besonderes Abkommen geregelt, so ist dieses anwendbar.
 
-###### Art. 13 Tarife
+###### Art. 13[^12] Tarife
 
-1. Die Tarife, die vom bezeichneten Unternehmen einer Vertragspartei für die von diesem Abkommen erfassten Dienste angewandt werden, sind in vernünftiger Höhe festzusetzen, wobei alle bestimmenden Einflüsse, einschliesslich der Interessen der Benützer, der Betriebskosten, der besonderen Merkmale der Dienste, der Kommissionssätze, eines vernünftigen Gewinnes, der Tarife anderer Unternehmen und andere wirtschaftliche Überlegungen zum Marktgeschehen in Betracht zu ziehen sind.
+<sup>1.</sup>
 
-2. Die in Absatz 1 dieses Artikels erwähnten Tarife werden, wenn möglich, in gegenseitigem Einvernehmen von den bezeichneten Unternehmen der beiden Vertragsparteien und nach Beratung mit den anderen Luftverkehrsunternehmen, die ganz oder teilweise dieselbe Strecke befliegen, festgesetzt. Die bezeichneten Unternehmen haben dafür soweit als möglich das Tariffestlegungsverfahren der internationalen Organisation anzuwenden, die in diesem Sachgebiet Vorschläge ausarbeitet.
+Jede Vertragspartei gestattet es, dass die Tarife für Luftverkehrslinien von jedem bezeichneten Luftverkehrsunternehmen auf der Grundlage kommerzieller Erwägungen auf dem Markt festgelegt werden. Eingriffe durch die Vertragsparteien sind beschränkt auf:
 
-3. Die Luftfahrtbehörden achten besonders auf Tarife, gegen die Einwände bestehen können aufgrund der Tatsache, dass sie unvernünftiger Weise diskriminierend sind, übermässig hoch oder über Gebühren einschränkend, künstlich tief oder über rissen sind.
+- a. die Verhinderung von unbilligen Diskriminierungstarifen oder -praktiken;
+- b. den Schutz der Konsumentinnen und Konsumenten vor unangemessen hohen oder unangemessen restriktiven Tarifen infolge Missbrauchs einer marktbeherrschenden Stellung; und
+- c. den Schutz der Luftfahrtunternehmen vor Tarifen, die aufgrund direkter oder indirekter staatlicher Subventionen oder Unterstützung künstlich niedrig gehalten werden
 
-4. Die Tarife sind mindestens 14 Tage vor dem für ihre Einführung vorgeschlagenen Zeitpunkt den Luftfahrtbehörden der beiden Vertragsparteien zur Genehmigung zu unterbreiten. Die Luftfahrtbehörden genehmigen die unterbreiteten Tarife oder lehnen diese ab für Einweg- oder Rundwegbeförderung zwischen den Gebieten der beiden Vertragsparteien, die in ihrem eigenen Gebiet beginnen. Im Fall einer Ablehnung geben sie die Nichtgenehmigung den Luftfahrtbehörden der anderen Vertragspartei so früh als möglich oder innerhalb von 14 Tagen nach Empfang der Eingabe bekannt.
-
-5. Keine der Vertragsparteien unternimmt einseitige Vorkehren, um die Einführung von vorgeschlagenen Tarifen oder die Aufrechterhaltung bestehender Tarife für die Beförderung zwischen den Gebieten der beiden Vertragsparteien, die im Gebiet der anderen Partei beginnt, zu verhindern.
-
-6. Ungeachtet Absatz 4 hiervor müssen die Luftfahrtbehörden der beiden Vertragsparteien, falls sie glauben, dass ein Tarif für die Beförderung nach ihrem Gebiet unter die in Absatz 3 hiervor erwähnten Kategorien fällt, den Luftfahrtbehörden der anderen Vertragspartei so schnell als möglich oder mindestens innerhalb von 14 Tagen vom Zeitpunkt des Empfangs der Eingabe bei ihnen ihre Nichtgenehmigung bekannt geben.
-
-7. Die Luftfahrtbehörden jeder Vertragspartei können Verhandlungen über jeden Tarif verlangen, der Gegenstand der Nichtgenehmigung war. Solche Verhandlungen müssen innerhalb von 30 Tagen nach Erhalt eines entsprechenden Begehrens stattfinden. Wenn die Vertragsparteien eine Einigung erzielen, bemüht sich jede Partei nach besten Kräften, dieses Einvernehmen wirksam zu verwirklichen. Kommt keine Einigung zustande, geht die Entscheidung jener Vertragspartei vor, von deren Gebiet aus die Beförderung ihren Anfang nimmt.
-
-<sup>8.</sup> Für die Beförderung zwischen den Gebieten der Vertragsparteien gestatten die Luftfahrtbehörden dem oder den bezeichneten Unternehmen der anderen Vertragspartei, mit jedem Tarif für das gleiche Städtepaar gleichzuziehen, der gegenwärtig zur Anwendung durch ein Unternehmen einer jeden Vertragspartei oder eines Drittstaates zugelassen ist.
+<sup>2.</sup> Tarife für internationale Luftverkehrslinien zwischen den Gebieten der Vertragsparteien können zur Einreichung aufgefordert werden oder auch nicht. Ungeachtet dessen gewähren die bezeichneten Luftfahrtunternehmen der Vertragsparteien den Luftfahrtbehörden der Vertragsparteien auf Anfrage Zugang zu Informationen über historische, bestehende und vorgeschlagene Tarife in einer für diese Luftfahrtbehörden akzeptablen Weise und Form innerhalb einer angemessenen Frist.
 
 ###### Art. 14 Unterbreitung der Flugpläne
 
@@ -214,11 +254,11 @@ Jede Vertragspartei kann jederzeit Beratungen über die Durchsetzung, die Ausleg
 
 ###### Art. 18 Beilegung von Meinungsverschiedenheiten
 
-<sup>1.</sup> Meinungsverschiedenheiten über die Auslegung oder Anwendung dieses Abkommens, die nicht durch unmittelbare Verhandlungen oder auf diplomatischem Wege behoben werden können, werden auf Verlangen einer Vertragspartei einem Schiedsgericht unterbreitet.[^7]
+<sup>1.</sup> Meinungsverschiedenheiten über die Auslegung oder Anwendung dieses Abkommens, die nicht durch unmittelbare Verhandlungen oder auf diplomatischem Wege behoben werden können, werden auf Verlangen einer Vertragspartei einem Schiedsgericht unterbreitet.[^13]
 
 <sup>2.</sup> Zu diesem Zweck bezeichnet jede der Vertragsparteien einen Schiedsrichter, und die beiden Schiedsrichter bezeichnen einen Vorsitzenden, der Angehöriger eines dritten Staates sein muss. Wenn nach Ablauf von zwei Monaten, nachdem die eine der Vertragsparteien ihren Schiedsrichter bezeichnet hat, die andere Vertragspartei den ihrigen nicht bezeichnet, oder wenn sich im Laufe des Monats, der der Bezeichnung des zweiten Schiedsrichters folgt, die beiden Schiedsrichter über die Wahl des Vorsitzenden nicht einig werden, kann der Präsidenten des Rates der Internationalen Zivilluftfahrt-Organisation ersucht werden, die erforderlichen Bezeichnungen vorzunehmen. Im Fall, dass der Präsident des Rates Staatsangehöriger einer der Vertragsparteien ist, kann einer der Vizepräsidenten des Rates, der Staatsangehöriger eines Drittstaates ist, mit der Fortführung der notwendigen Wahl beauftragt werden.
 
-<sup>3.</sup> Das Schiedsgericht bestimmt seine Verfahrensvorschriften selbst und entscheidet über die Verteilung der aus dem Verfahren entstehenden Kosten.[^8]
+<sup>3.</sup> Das Schiedsgericht bestimmt seine Verfahrensvorschriften selbst und entscheidet über die Verteilung der aus dem Verfahren entstehenden Kosten.[^14]
 
 <sup>4.</sup> Die Vertragsparteien fügen sich dem durch das Schiedsgericht gefällten Entscheid.
 
@@ -236,7 +276,7 @@ Dieses Abkommen und spätere Änderungen werden bei der Internationalen Zivilluf
 
 ###### Art. 21 Inkrafttreten
 
-Dieses Abkommen wird vom Tage seiner Unterzeichnung an vorläufig angewandt und hebt die Anwendung des Provisorischen Abkommens zwischen den beiden Vertragsparteien über Luftverkehrslinien vom 24. Juni 1949[^9] auf. Es tritt in Kraft, sobald sich die Vertragsparteien die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
+Dieses Abkommen wird vom Tage seiner Unterzeichnung an vorläufig angewandt und hebt die Anwendung des Provisorischen Abkommens zwischen den beiden Vertragsparteien über Luftverkehrslinien vom 24. Juni 1949[^15] auf. Es tritt in Kraft, sobald sich die Vertragsparteien die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
 
 Bei in Kraft treten ersetzt dieses Abkommen die Provisorische Vereinbarung zwischen den beiden Vertragsparteien über Luftverkehrslinien vom 24. Juni 1949.
 
@@ -304,11 +344,17 @@ Route 3 – Für die von der Schweiz bezeichneten Unternehmen
 (d) Die in Abschnitt I oder Abschnitt II nicht genannten Zwischenlandepunkte und/oder Punkte darüber hinaus können von den bezeichneten Unternehmen jeder Vertragspartei bedient werden, jedoch ohne Verkehrsrechte in 5. Freiheit auszuüben.
 
 [^1]: SR 0.748.0
-[^2]: Dieser Abschnitt des französischen Originaltextes wurde durch Notenaustausch vom 20. März 2003 und 11. Aug. 2004 berichtigt. Die Änd. ist am 11. Aug. 2004 in Kraft getreten. Der Notenaustausch ist in der AS nicht veröffentlicht.
-[^3]: SR 0.748.710.1
-[^4]: SR 0.748.710.2
-[^5]: SR 0.748.710.3
-[^6]: SR 0.748.710.31
-[^7]: Siehe Fussnote 2.
-[^8]: Siehe Fussnote 2.
-[^9]: [AS 1949 1579; 1987 581]
+[^2]: Fassung gemäss Art. 1 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^3]: Fassung gemäss Art. 2 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^4]: Dieser Abschnitt des französischen Originaltextes wurde durch Notenaustausch vom 20. März 2003 und 11. Aug. 2004 berichtigt. Die Änd. ist am 11. Aug. 2004 in Kraft getreten. Der Notenaustausch ist in der AS nicht veröffentlicht.
+[^5]: Fassung gemäss Art. 3 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^6]: SR 0.748.710.1
+[^7]: SR 0.748.710.2
+[^8]: SR 0.748.710.3
+[^9]: SR 0.748.710.31
+[^10]: Fassung gemäss Art. 4 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^11]: Eingefügt durch Art. 5 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^12]: Fassung gemäss Art. 6 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^13]: Siehe Fussnote 4.
+[^14]: Siehe Fussnote 4.
+[^15]: [AS 1949 1579; 1987 581]
