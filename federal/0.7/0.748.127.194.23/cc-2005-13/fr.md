@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accord du 2 mai 2001 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Inde relatif au trafic aérien de lignes (avec annexe)"
 lang: "fr"
-version: "2017-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20171207/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20171207-fr-xml-1.xml"
+version: "2020-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20200311-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 2 mai 2001
 
 Entré en vigueur par échange de notes le 11 janvier 2002
 
-(Etat le 7 décembre 2017)
+(Etat le 11 mars 2020)
 
 La Confédération suisse <br>et <br>la République de l’Inde,
 
@@ -66,29 +66,55 @@ Sous réserve des dispositions du présent Accord, l’entreprise désignée de 
 
 <sup>3.</sup> Aucune disposition du présent article ne conférera à l’entreprise désignée d’une Partie contractante le droit d’embarquer contre rémunération, sur le territoire de l’autre Partie contractante, des passagers, des bagages, des marchandises et des envois postaux destinés à un autre point du territoire de cette autre Partie contractante.
 
-###### Art. 3 Désignation et autorisation d’exploitation
+###### Art. 3[^2] Désignation et autorisations d’exploitation
 
-<sup>1.</sup> Chaque Partie contractante aura le droit de désigner au plus deux entreprises de transport aérien pour exploiter les services convenus. Cette désignation fera l’objet d’une notification écrite entre les autorités aéronautiques des deux Parties contractantes.
+<sup>1.</sup> Chaque Partie contractante a le droit de désigner une ou plusieurs entreprises de transport aérien pour exploiter les services convenus sur chacune des routes spécifiées dans l’Annexe et de retirer ou de modifier ces désignations. Cette désignation fait l’objet d’une notification écrite entre les autorités aéronautiques des deux Parties contractantes.
 
-<sup>2.</sup> Sous réserve des dispositions des ch. 3 et 4 du présent article, les autorités aéronautiques qui ont reçu la notification de désignation accorderont sans délai à l’entreprise désignée par l’autre Partie contractante l’autorisation d’exploitation nécessaire.
+<sup>2.</sup>
 
-<sup>3.</sup> Les autorités aéronautiques d’une Partie contractante pourront exiger que l’entreprise désignée par l’autre Partie contractante prouve qu’elle est à même de satisfaire aux conditions prescrites par les lois et règlements normalement appliqués par lesdites autorités, qui régissent l’exploitation des services aériens internationaux, conformément aux dispositions de la Convention.
+À la réception de cette désignation, l’autre Partie contractante accorde les autorisations et permis appropriés avec le minimum de délai de procédure, à condition que:
 
-<sup>4.</sup> Chaque Partie contractante aura le droit de refuser d’accorder l’autorisation d’exploitation prévue au ch. 2 du présent article ou d’imposer telles conditions qui lui semblent nécessaires pour l’exercice des droits spécifiés à l’art. 2 du présent Accord, lorsque ladite Partie contractante ne possède pas la preuve qu’une part prépondérante de la propriété et le contrôle effectif de cette entreprise appartiennent à la Partie contractante désignant l’entreprise ou à ses ressortissants.
+- (a)
+  dans le cas d’une entreprise désignée par la Suisse:
+  - i) l’entreprise de transport aérien soit établie sur le territoire de la Suisse et détienne une autorisation d’exploitation valide délivrée par la Suisse,
+  - ii) le contrôle réglementaire effectif à l’égard de l’entreprise de transport aérien soit exercé et maintenu par la Suisse,
+  - iii) l’entreprise de transport aérien soit titulaire d’une licence de transporteur aérien (AOC) en cours de validité délivrée par la Suisse, et que
+  - iv) l’entreprise de transport aérien soit détenue et continue à être détenue, directement ou grâce à une participation majoritaire, et soit effectivement contrôlée par la Suisse ou des États membres de l’Union européenne et/ou des ressortissants de la Suisse ou des États membres de l’Union européenne;
+- (b)
+  dans le cas d’une entreprise désignée par l’Inde:
+  - i) l’entreprise de transport aérien soit établie sur le territoire de l’Inde et détienne une autorisation d’exploitation valide délivrée par l’Inde,
+  - ii) le contrôle réglementaire effectif à l’égard de l’entreprise de transport aérien soit exercé et maintenu par l’Inde,
+  - iii) l’entreprise de transport aérien soit titulaire d’une licence de transporteur aérien (AOC) en cours de validité délivrée par l’Inde, et que
+  - iv) la propriété substantielle et le contrôle effectif de cette entreprise de transport aérien soient détenus par l’Inde, par des ressortissants de l’Inde ou les deux;
+- (c) les autorités aéronautiques d’une Partie contractante peuvent également exiger que les entreprises désignées de l’autre Partie contractante prouvent qu’elles sont à même de remplir les conditions prescrites par les lois et la réglementation normalement appliquées conformément aux dispositions de la Convention à l’exploitation de services aériens internationaux par ladite autorité aéronautique de la Partie contractante qui a reçu la désignation conformément aux dispositions de la Convention;
+- (d) la Partie contractante désignant l’entreprise de transport aérien adopte et assure le suivi des normes énoncées à l’art. 7 (Sûreté de l’aviation) et à l’art. 8 (Sécurité).
 
-<sup>5.</sup> Dès réception de l’autorisation d’exploitation prévue au ch. 2 du présent article, l’entreprise désignée pourra à tout moment exploiter tout service convenu, à condition que des tarifs aient été établis conformément aux dispositions de l’art. 13 du présent Accord et que les horaires aient été approuvés conformément aux dispositions de l’art. 14 du présent Accord.
+<sup>3.</sup> À la réception de l’autorisation d’exploitation visée à l’al. 2 du présent article, l’entreprise désignée peut en tout temps commencer à exploiter les services convenus à condition que les tarifs aient été établis conformément aux dispositions de l’art. 13 et que les horaires aient été approuvés conformément à l’art. 14 du présent Accord.
 
-###### Art. 4 Révocation et suspension de l’autorisation d’exploitation
+###### Art. 4[^3] Refus, révocation, suspension ou limitation des droits
 
 <sup>1.</sup>
 
-Chaque Partie contractante aura le droit de révoquer ou de suspendre une autorisation d’exploitation pour l’exercice des droits spécifiés à l’art. 2 du présent Accord, par l’entreprise désignée de l’autre Partie contractante, ou de soumettre l’exercice de ces droits aux conditions qu’elle jugera nécessaires, si:
+Chaque Partie contractante peut refuser, révoquer, suspendre ou limiter les autorisations d’exploitation ou permis techniques d’une entreprise désignée par l’autre Partie contractante lorsque:
 
-- a. cette entreprise ne peut pas prouver qu’une part prépondérante de la propriété et le contrôle effectif de ladite entreprise appartiennent à la Partie contractante désignant l’entreprise ou à des ressortissants de celle-ci, ou si
-- b. cette entreprise n’a pas observé ou a gravement enfreint les lois et règlements de la Partie contractante qui a accordé ces droits, ou si
-- c. cette entreprise n’exploite pas les services convenus dans les conditions prescrites par le présent Accord.
+- (a)
+  dans le cas d’une entreprise désignée par la Suisse:
+  - i) elle n’est pas établie sur le territoire de la Suisse ou ne détient aucune autorisation d’exploitation valide délivrée par la Suisse,
+  - ii) le contrôle réglementaire effectif à l’égard de l’entreprise de transport aérien n’est pas exercé ou n’est pas maintenu par la Suisse,
+  - iii) l’entreprise de transport aérien n’est pas titulaire d’une licence de transporteur aérien (AOC) en cours de validité délivrée par la Suisse, ou que
+  - iv) l’entreprise de transport aérien n’est pas détenue directement ou grâce à une participation majoritaire, ou effectivement contrôlée par la Suisse ou des États membres de l’Union européenne et/ou des ressortissants de la Suisse ou des États membres de l’Union européenne;
+- (b)
+  dans le cas d’une entreprise désignée par l’Inde:
+  - i) elle n’est pas établie sur le territoire de l’Inde ou ne détient aucune autorisation d’exploitation valide délivrée par l’Inde,
+  - ii) le contrôle réglementaire effectif à l’égard de l’entreprise de transport aérien n’est pas exercé ou n’est pas maintenu par l’Inde,
+  - iii) l’entreprise de transport aérien n’est pas titulaire d’une licence de transporteur aérien (AOC) en cours de validité délivrée par l’Inde, ou que
+  - iv) la propriété substantielle et le contrôle effectif de cette entreprise de transport aérien ne sont pas détenus par l’Inde, par des ressortissants de l’Inde ou les deux;
+- (c) cette entreprise de transport aérien ne se conforme pas aux lois et règlements visés à l’art. 6 (Application des lois et règlements) du présent Accord ou que
+- (d) l’autre Partie contractante n’adopte ni n’assure le suivi des normes énoncées à l’art. 8 (Sécurité).
 
-<sup>2.</sup> Un tel droit ne pourra être exercé qu’après consultation avec l’autre Partie contractante, à moins que la révocation, la suspension ou l’imposition des conditions prévues au ch. 1 du présent article ne soient immédiatement nécessaires pour éviter de nouvelles infractions aux lois et règlements ou aux conditions du présent Accord.
+<sup>2.</sup> À moins que des mesures immédiates ne soient indispensables pour empêcher toute nouvelle non-conformité avec l’al. 1, let. a à d du présent article, les droits établis par le présent article ne seront exercés qu’après des consultations avec l’autre Partie contractante.
+
+<sup>3.</sup> Le présent article ne limite pas les droits de l’une ou l’autre Partie contractante de refuser, révoquer, limiter ou soumettre à des conditions les autorisations d’exploitation ou permis techniques d’une ou de plusieurs entreprises de transport aérien de l’autre Partie contractante conformément aux dispositions de l’art. 7 (Sûreté de l’aviation) du présent Accord.
 
 ###### Art. 5 Exercice des droits
 
@@ -106,7 +132,7 @@ La capacité offerte pour le transport de passagers, de bagages, de marchandises
 - b. à la demande de trafic des régions traversées par les services convenus, compte tenu des autres prestations de transport fournies par des entreprises d’états compris dans cette région, et
 - c. aux exigences de l’exploitation d’un service long courrier.
 
-<sup>5.</sup> Sur la base des principes généraux ci-dessus, la capacité offerte et la fréquence des services exploités par l’entreprise désignée de chaque Partie contractante, et toute augmentation de celles-ci, seront convenues entre les autorités aéronautiques des deux Parties contractantes[^2].
+<sup>5.</sup> Sur la base des principes généraux ci-dessus, la capacité offerte et la fréquence des services exploités par l’entreprise désignée de chaque Partie contractante, et toute augmentation de celles-ci, seront convenues entre les autorités aéronautiques des deux Parties contractantes[^4].
 
 ###### Art. 6 Application des lois et règlements
 
@@ -116,25 +142,43 @@ La capacité offerte pour le transport de passagers, de bagages, de marchandises
 
 <sup>3.</sup> Aucune Partie contractante n’aura le droit d’accorder de préférence à sa propre entreprise par rapport à l’entreprise désignée de l’autre Partie contractante dans l’application des lois et règlements mentionnés au présent article.
 
-###### Art. 7 Sûreté de l’aviation
+###### Art. 7[^5] Sûreté de l’aviation
 
-<sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite, pour en assurer la sûreté, fait partie intégrante du présent Accord. Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes agissent en particulier conformément aux dispositions de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs[^3], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^4], signée à La Haye le 16 décembre 1970, et de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^5], signée à Montréal le 23 septembre 1971, du Protocole additionnel pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^6], signé à Montréal le 24 février 1988 et de toute autre convention ou protocole relatif à la sûreté de l’aviation civile auquel les Parties contractantes adhéreront.
+<sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite, pour en assurer la sûreté, fait partie intégrante du présent Accord. Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes agissent en particulier conformément aux dispositions de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs[^6], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^7], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^8], signée à Montréal le 23 septembre 1971, de son Protocole complémentaire pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^9], signé à Montréal le 24 février 1988, ainsi que de tous autres conventions et protocoles relatifs à la sûreté de l’aviation civile auxquels les deux Parties contractantes adhèrent.
 
-<sup>2.</sup> Les Parties contractantes s’accordent mutuellement, sur demande, toute l’assistance nécessaire pour prévenir les actes de capture illicite d’aéronefs civils et autres actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et de leurs équipages, des aéroports et des installations et services de navigation aérienne, ainsi que toute autre menace pour la sûreté de l’aviation civile.
+<sup>2.</sup> Sur demande, les Parties contractantes s’accordent mutuellement toute l’assistance nécessaire pour prévenir les actes de capture illicite d’aéronefs civils et autres actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et de leurs équipages, des aéroports et des installations et services de navigation aérienne, et traiter toute autre menace pour la sûreté de la navigation aérienne civile.
 
-<sup>3.</sup> Les Parties contractantes, dans leurs rapports mutuels, se conforment aux dispositions relatives à la sûreté de l’aviation qui ont été établies par l’Organisation de l’aviation civile internationale et qui sont désignées comme Annexes à la Convention, dans la mesure où ces dispositions s’appliquent aux Parties contractantes; elles exigent des exploitants d’aéronefs immatriculés par elles, ou des exploitants d’aéronefs qui ont le siège principal de leur exploitation ou leur résidence permanente sur leur territoire, et des exploitants d’aéroports situés sur leur territoire, qu’ils se conforment à ces dispositions relatives à la sûreté de l’aviation.
+<sup>3.</sup> Les Parties contractantes, dans leurs rapports mutuels, se conforment à toutes les normes et à toutes les pratiques recommandées appropriées relatives à la sûreté de l’aviation qui ont été établies par l’Organisation de l’aviation civile internationale et qui sont désignées comme Annexes à la Convention; elles exigent des exploitants d’aéronefs immatriculés par elles, ou des exploitants d’aéronefs qui ont le siège principal de leur exploitation ou leur résidence permanente sur leur territoire, et des exploitants d’aéroport situés sur leur territoire, qu’ils se conforment à ces dispositions relatives à la sûreté de l’aviation.
 
-<sup>4.</sup> Chaque Partie contractante convient que ces exploitants d’aéronefs peuvent être tenus d’observer les dispositions relatives à la sûreté de l’aviation dont il est question au ch. 3 du présent article et que l’autre Partie contractante prescrit pour l’entrée sur le territoire, la sortie du territoire ou le séjour sur le territoire de cette autre Partie contractante. Chaque Partie contractante veille à ce que des mesures adéquates soient appliquées effectivement sur son territoire pour protéger les aéronefs et pour assurer l’inspection des passagers, des équipages, des bagages à main, des bagages, du fret et des provisions de bord, avant et pendant l’embarquement ou le chargement. Chaque Partie contractante examine aussi favorablement toute demande que lui adresse l’autre Partie contractante en vue d’obtenir que des mesures spéciales de sûreté raisonnables soient prises pour faire face à une menace particulière.
+<sup>4.</sup> Chaque Partie contractante s’engage à observer les dispositions relatives à la sûreté de l’aviation que l’autre Partie prescrit pour l’entrée et le séjour sur son territoire et pour la sortie de son territoire et à prendre des mesures adéquates pour protéger les aéronefs et pour assurer l’inspection des passagers et équipages et de leurs bagages et bagages à main, du fret et des provisions de bord, avant et pendant l’embarquement ou le chargement. Chaque Partie contractante examine aussi de manière positive toute demande que lui adresse l’autre Partie contractante en vue d’obtenir que des mesures spéciales de sûreté soient prises pour faire face à une menace particulière.
 
-<sup>5.</sup> En cas d’incident ou de menace d’incident de capture illicite d’aéronefs civils ou d’autres actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et équipages, des aéroports ou des installations et services de navigation aérienne, les Parties contractantes s’entraident en facilitant les communications et en prenant toutes les mesures appropriées pour mettre fin avec rapidité et sécurité à cet incident ou à cette menace d’incident.
+<sup>5.</sup> En cas d’incident ou de menace d’incident de capture illicite d’aéronefs ou d’autres actes illicites dirigés contre la sécurité des passagers, des équipages, des aéronefs, des aéroports ou des installations et services de navigation aérienne, les Parties contractantes s’entraident en facilitant les communications et autres mesures appropriées, destinées à mettre fin avec rapidité et sécurité à cet incident ou à cette menace d’incident.
 
-<sup>6.</sup> Chaque Partie contractante prend les mesures qu’elle estime exécutables afin de garantir qu’un aéronef capturé illicitement ou qui a fait l’objet d’un autre acte illicite, et qui a atterri sur son territoire, soit retenu au sol jusqu’à ce que son décollage soit indispensable à cause de l’obligation d’ordre supérieur de protéger des vies humaines. De telles mesures seront prises sur la base de pourparlers mutuels toutes les fois qu’elles sont exécutables.
+<sup>6.</sup> Chaque Partie contractante prend toutes les mesures qu’elle juge réalisables pour faire en sorte qu’un aéronef qui a fait l’objet d’une capture illicite ou d’autres actes d’intervention illicite et qui a atterri sur son territoire soit immobilisé jusqu’à ce que son départ soit rendu indispensable par l’impérieuse nécessité de protéger la vie humaine. Dans la mesure du possible, ces mesures sont prises à la suite de consultations mutuelles.
 
-###### Art. 8 Reconnaissance des certificats et des licences
+<sup>7.</sup> Lorsqu’une Partie contractante a des motifs raisonnables de croire que l’autre Partie contractante déroge aux dispositions du présent article, ses autorités aéronautiques peuvent demander l’engagement immédiat de négociations avec les autorités aéronautiques de l’autre Partie contractante. L’absence d’accord satisfaisant dans les quinze (15) jours suivant la date de cette demande constituera un motif pour refuser, révoquer, limiter ou soumettre à conditions les autorisations et permis techniques d’une ou de plusieurs entreprises de transport aérien de cette Partie contractante. Si une urgence l’exige, une Partie contractante peut prendre toute mesure provisoire avant l’échéance de quinze (15) jours.
 
-<sup>1.</sup> Les certificats de navigabilité, les brevets d’aptitude et les licences délivrés ou validés par l’une des Parties contractantes seront reconnus valables par l’autre Partie contractante durant la période où ils sont en vigueur et à condition qu’ils soient conformes aux normes minimales établies par la Convention.
+###### Art. 8[^10] Sécurité
 
-<sup>2.</sup> Chaque Partie contractante se réserve cependant le droit de refuser de reconnaître valables, pour la circulation au-dessus de son propre territoire, les brevets d’aptitude et les licences délivrés à ses propres ressortissants ou validés par l’autre Partie contractante ou par tout autre Etat.
+<sup>1.</sup> Chaque Partie contractante reconnaît, aux fins de l’exploitation des services aériens convenus visés dans le présent Accord, la validité des certificats de navigabilité, des brevets d’aptitude et des licences délivrés ou validés par l’autre Partie contractante et qui sont encore en vigueur, sous réserve que les conditions d’obtention de ces certificats, brevets et licences soient égales ou supérieures aux normes minimales qui peuvent être établies en application de la Convention.
+
+<sup>2.</sup> Chaque Partie contractante peut cependant ne pas reconnaître, pour le survol de son propre territoire, la validité des brevets d’aptitude et des licences accordés à ses propres ressortissants ou validés par l’autre Partie contractante ou par tout autre État.
+
+<sup>3.</sup> L’une ou l’autre Partie contractante peut demander des consultations au sujet des normes de sécurité adoptées par rapport à une entreprise désignée par l’autre Partie contractante relativement aux installations et services aéronautiques, aux équipages de conduite, aux aéronefs et à l’exploitation des entreprises désignées. Ces consultations auront lieu dans les 30 jours suivant la demande.
+
+<sup>4.</sup> Si, à la suite de ces consultations, une Partie contractante découvre que l’autre Partie contractante n’adopte ni n’assure effectivement le suivi de normes de sécurité dans les domaines visés à l’al. 1 qui satisfassent aux normes établies à ce moment conformément à la Convention, l’autre Partie contractante sera informée de ces conclusions et des démarches qui sont estimées nécessaires afin de se conformer à ces normes minimales et l’autre Partie contractante prendra les mesures correctives appropriées.
+
+<sup>5.</sup> Conformément à l’art. 16 de la Convention, il est convenu en outre que tout aéronef exploité par une entreprise de transport aérien d’une Partie contractante ou en son nom, en provenance ou à destination du territoire de l’autre Partie contractante, peut, lorsqu’il se trouve sur le territoire de l’autre Partie contractante, faire l’objet d’une inspection sur l’aire de trafic par les représentants autorisés de cette autre Partie contractante, à condition que cela n’entraîne pas de retard déraisonnable dans l’exploitation de l’aéronef. Nonobstant les obligations mentionnées à l’art. 33 de la Convention, l’objet de cette inspection sur l’aire de trafic est de vérifier la validité des documents pertinents, les licences de son équipage et que l’équipement de l’aéronef et son état sont conformes aux normes en vigueur conformément à la Convention.
+
+<sup>6.</sup> En cas de déficiences de sécurité persistantes d’une entreprise désignée de l’autre Partie contractante et lorsqu’une action immédiate est indispensable pour assurer la sécurité de l’exploitation d’une entreprise de transport aérien, chacune des Parties contractantes se réserve le droit de suspendre ou de modifier immédiatement l’autorisation d’exploitation d’une ou des entreprises de transport aérien de l’autre Partie contractante.
+
+<sup>7.</sup> Toute mesure appliquée par une Partie contractante en conformité avec l’al. 6 sera rapportée dès que la cause à la base de cette mesure aura cessé d’exister.
+
+###### Art. 8<sup>bis</sup>[^11] Location
+
+<sup>1.</sup> Une Partie contractante peut empêcher l’utilisation d’aéronefs loués pour assurer des services en vertu du présent Accord qui ne respectent pas l’art. 7 (Sûreté de l’aviation), l’art. 8 (Sécurité) et ses lois et règlements nationaux.
+
+<sup>2.</sup> Sous réserve de l’al. 1 ci-dessus, les entreprises désignées de chaque Partie contractante peuvent utiliser des aéronefs (ou des aéronefs avec équipage) loués auprès de n’importe quelle société, y compris d’autres entreprises de transport aérien, à condition qu’il n’en résulte pas qu’une entreprise de transport aérien qui donne les aéronefs en location exerce des droits de trafic qu’elle n’a pas.
 
 ###### Art. 9 Droits de douane et redevances
 
@@ -174,23 +218,15 @@ Seront également exonérés de ces mêmes droits, taxes et redevances, à l’e
 
 Conformément aux réglementations, et sous réserve de celles-ci, sur le cours des changes de la Partie contractante sur le territoire de laquelle les recettes ont été réalisées, chaque entreprise désignée aura le droit de convertir et de transférer dans son pays, au taux de change officiel, les excédents de recettes sur les dépenses locales en raison du transport de passagers, de bagages, de marchandises et d’envois postaux. Si le service des paiements entre les Parties contractantes est réglé par un accord spécial, celui-ci sera applicable.
 
-###### Art. 13 Tarifs
+###### Art. 13[^12] Tarifs
 
-1. Les tarifs à appliquer par l’entreprise désignée de l’une des Parties contractantes sur les services visés par le présent Accord seront établis à des taux raisonnables, compte tenu de tous les éléments d’appréciation, incluant notamment les intérêts des usagers, le coût d’exploitation, les caractéristiques des services, les taux de commission, un bénéfice raisonnable, les tarifs appliqués par les autres entreprises de transport aérien, ainsi que toute autre considération de nature commerciale du marché en question.
+<sup>1.</sup> Chaque Partie contractante permet que les tarifs des services aériens soient décidés par chaque entreprise désignée sur la base de considérations commerciales liées au marché. L’intervention des Parties contractantes se limitera
 
-2. Les tarifs mentionnés au ch. 1 du présent article seront établis si possible d’un commun accord par les entreprises désignées des deux Parties contractantes et après consultation des autres entreprises qui desservent la même route, en tout ou en partie. Les entreprises désignées appliqueront autant que possible la procédure d’établissement des tarifs de l’organisation internationale qui formule des propositions en la matière.
+- (a) à faire obstacle à des prix ou à des pratiques exagérément discriminatoires;
+- (b) à protéger les consommateurs contre des tarifs exagérément élevés ou restrictifs obtenus grâce à l’abus d’une position dominante, et
+- (c) à protéger les entreprises de transport aérien de tarifs maintenus artificiellement bas en raison de subventions ou d’appui gouvernementaux directs ou indirects.
 
-3. Les autorités aéronautiques accorderont une attention particulière aux tarifs qui pourraient être contestés parce qu’ils paraissent excessivement discriminatoires, indûment élevés ou restrictifs, artificiellement bas ou encore abusifs.
-
-4. Les tarifs seront soumis à l’approbation des autorités aéronautiques des deux Parties contractantes au plus tard 14 jours avant la date prévue pour leur entrée en vigueur. Les autorités aéronautiques peuvent approuver ou désapprouver les tarifs soumis et applicables au transport aller simple ou aller retour entre les territoires des deux Parties contractantes, qui commence sur leur propre territoire. En cas de désapprobation, elles notifieront leur décision à l’autorité aéronautique de l’autre Partie contractante le plus tôt possible ou au plus tard dans les 14 jours dès le dépôt de la demande d’approbation.
-
-<sup>5.</sup> Aucune des autorités aéronautiques ne prendra de dispositions unilatérales pour empêcher la mise en vigueur des tarifs proposés ou le maintien de tarifs déjà en vigueur applicables au transport entre les territoires des deux Parties contractantes qui commence sur le territoire de l’autre Partie.
-
-6. Lorsque l’autorité aéronautique de l’une ou de l’autre Partie contractante, nonobstant les dispositions du ch. 4 ci-dessus, estime qu’un tarif pour le transport vers son territoire entre dans les catégories décrites au ch. 3 ci-dessus, elle notifiera sa désapprobation à l’autorité aéronautique de l’autre Partie contractante le plus tôt possible ou au plus tard dans les 14 jours dès la réception du dépôt du tarif.
-
-7. Les autorités aéronautiques de chaque Partie contractante peuvent demander des consultations au sujet de tout tarif qui a fait l’objet d’une désapprobation. Ces consultations auront lieu dans un délai maximal de trente jours après réception de la demande. Si les Parties parviennent à un accord, chaque Partie fera de son mieux pour le mettre en vigueur. Si aucun accord n’est conclu, la décision de la Partie sur le territoire de laquelle le transport commence prévaudra.
-
-<sup>8.</sup> Pour le transport entre les territoires des Parties contractantes, les autorités aéronautiques permettront à l’entreprise désignée de l’autre Partie contractante de mettre ses tarifs au niveau de tout tarif qu’une entreprise de l’une ou de l’autre Partie contractante ou d’un Etat tiers a déjà été autorisé à appliquer pour la même paire de villes.
+<sup>2.</sup> Le dépôt des tarifs des services aériens internationaux entre les territoires des Parties contractantes peut être exigé ou non. Nonobstant ce qui précède, les entreprises désignées par les Parties contractantes donnent sur demande aux autorités aéronautiques des Parties contractantes, d’une manière et sous une forme acceptable par ces autorités, accès dans un délai raisonnable aux renseignements sur les tarifs passés, existants et proposés.
 
 ###### Art. 14 Approbation des horaires
 
@@ -214,11 +250,11 @@ Chaque Partie contractante pourra, à tout moment, demander des consultations co
 
 ###### Art. 18 Règlement des différends
 
-<sup>1.</sup> Tout différend survenant à propos de l’interprétation ou de l’application du présent Accord, qui ne pourrait être réglé par la voie de négociations directes ou par la voie diplomatique, sera soumis, à la requête de l’une des Parties contractantes, à un tribunal arbitral[^7].
+<sup>1.</sup> Tout différend survenant à propos de l’interprétation ou de l’application du présent Accord, qui ne pourrait être réglé par la voie de négociations directes ou par la voie diplomatique, sera soumis, à la requête de l’une des Parties contractantes, à un tribunal arbitral[^13].
 
 <sup>2.</sup> Dans un tel cas, chaque Partie contractante désignera un arbitre et les deux arbitres désigneront un président qui sera ressortissant d’un Etat tiers. Si, dans un délai de deux mois après que l’une des Parties contractantes a désigné son arbitre, l’autre Partie contractante ne désigne pas le sien, ou si, au cours du mois suivant la désignation du deuxième arbitre, les deux arbitres ne se mettent pas d’accord sur le choix du président, il sera demandé au président du Conseil de l’Organisation de l’aviation civile internationale de procéder aux désignations nécessaires. Au cas où le président du Conseil serait ressortissant de l’une des Parties contractantes, l’un des vice-présidents du Conseil qui est ressortissant d’un Etat tiers peut être sollicité pour procéder aux nominations nécessaires.
 
-<sup>3.</sup> Le tribunal arbitral déterminera sa propre procédure et décidera de la répartition des frais résultant de celle-ci[^8].
+<sup>3.</sup> Le tribunal arbitral déterminera sa propre procédure et décidera de la répartition des frais résultant de celle-ci[^14].
 
 <sup>4.</sup> Les Parties contractantes se conformeront à la décision du tribunal arbitral.
 
@@ -236,7 +272,7 @@ Le présent Accord et tout amendement ultérieur seront enregistrés auprès de 
 
 ###### Art. 21 Entrée en vigueur
 
-Le présent Accord sera appliqué provisoirement dès le jour de sa signature et il remplace l’application de l’accord provisoire du 24 juin 1949 relatif aux services aériens[^9] entre les deux Parties contractantes. Il entrera en vigueur lorsque les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
+Le présent Accord sera appliqué provisoirement dès le jour de sa signature et il remplace l’application de l’accord provisoire du 24 juin 1949 relatif aux services aériens[^15] entre les deux Parties contractantes. Il entrera en vigueur lorsque les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
 
 A son entrée en vigueur, le présent accord remplacera l’accord provisoire du 24 juin 1949 relatif aux services aériens entre les deux Parties contractantes.
 
@@ -304,11 +340,17 @@ Route 3 – Pour les entreprises désignées par la Suisse
 (d) Les entreprises désignées de chaque Partie Contractante peuvent desservir des points intermédiaires et/ou des points au-delà non mentionnés aux Sections I et II à condition qu’il ne soit pas exercé des droits de trafic de 5<sup>e</sup> liberté.
 
 [^1]: RS 0.748.0
-[^2]: Ce paragraphe du texte original français a été rectifié par échange de notes des 20 mars 2003/11 août 2004. La modification est entrée en vigueur le 11 août 2004. L’échange de notes n’est pas publié au RO.
-[^3]: RS 0.748.710.1
-[^4]: RS 0.748.710.2
-[^5]: RS 0.748.710.3
-[^6]: RS 0.748.710.31
-[^7]: Voir la note 2 de bas de page.
-[^8]: Voir la note 2 de bas de page.
-[^9]: [RO 1949 1682; 1987 581]
+[^2]: Nouvelle teneur selon l’art. 1 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^3]: Nouvelle teneur selon l’art. 2 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^4]: Ce paragraphe du texte original français a été rectifié par échange de notes des 20 mars 2003/11 août 2004. La modification est entrée en vigueur le 11 août 2004. L’échange de notes n’est pas publié au RO.
+[^5]: Nouvelle teneur selon l’art. 3 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^6]: RS 0.748.710.1
+[^7]: RS 0.748.710.2
+[^8]: RS 0.748.710.3
+[^9]: RS 0.748.710.31
+[^10]: Nouvelle teneur selon l’art. 4 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^11]: Introduit par l’art. 5 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^12]: Nouvelle teneur selon l’art. 6 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^13]: Voir la note 4 de bas de page.
+[^14]: Voir la note 4 de bas de page.
+[^15]: [RO 1949 1682; 1987 581]
