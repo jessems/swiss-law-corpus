@@ -4,2313 +4,1588 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Constitution de la République et canton du Tessin, du 14 décembre 1997"
 lang: "fr"
-version: "2018-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20180917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20180917-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20200311-fr-xml-1.xml"
+format: "akn"
 ---
 
 131.229
 
-Traduction1
+Traduction*[^1]*
 
-Constitution
-de la République et Canton du Tessin
-du 14 décembre 1997 (Etat le 17 septembre 2018)2
+Constitution <br>de la République et Canton du Tessin
 
-Préambule
+du 14 décembre 1997 (Etat le 11 mars 2020)[^2]
+
+**Préambule**
+
 Le peuple tessinois,
-dans le but de garantir la coexistence pacifique dans le respect de la dignité humaine,
-des libertés fondamentales et de la justice sociale;
-convaincu que ces idéaux se réalisent dans une société démocratique de citoyens qui
-recherchent le bien commun;
-fidèle à l’engagement historique de représenter la culture italienne dans la
-Confédération suisse;
-conscient que la responsabilité à l’égard des générations futures implique une
-activité humaine qui ménage la nature et un usage des connaissances humaines qui
-respecte l’homme et son environnement;
+
+dans le but de garantir la coexistence pacifique dans le respect de la dignité humaine, des libertés fondamentales et de la justice sociale;
+
+convaincu que ces idéaux se réalisent dans une société démocratique de citoyens qui recherchent le bien commun;
+
+fidèle à l’engagement historique de représenter la culture italienne dans la Confédération suisse;
+
+conscient que la responsabilité à l’égard des générations futures implique une activité humaine qui ménage la nature et un usage des connaissances humaines qui respecte l’homme et son environnement;
+
 se donne la constitution suivante
 
-Titre I
+# Titre I Nature et but du canton
 
-Nature et but du canton
+## Canton du Tessin
 
-Art. 1
-Canton du
-Tessin
+###### Art. 1
 
-1 Le Canton du Tessin est une république démocratique de culture et
+<sup>1</sup> Le Canton du Tessin est une république démocratique de culture et de langue italiennes.
 
-de langue italiennes.
-2 II est membre de la Confédération suisse et sa souveraineté n’est
+<sup>2</sup> II est membre de la Confédération suisse et sa souveraineté n’est limitée que par la constitution fédérale[^3].
 
-limitée que par la constitution fédérale3.
-Art. 2
-Souveraineté
+## Souveraineté
 
-1 La souveraineté du canton appartient à l’ensemble de ses citoyens et
+###### Art. 2
 
-elle est exercée conformément aux règles posées dans la constitution.
+<sup>1</sup> La souveraineté du canton appartient à l’ensemble de ses citoyens et elle est exercée conformément aux règles posées dans la constitution.
 
-Acceptée en votation populaire du 14 déc. 1997, en vigueur depuis le 1er janv. 1998 (Bulletin
-officiel des lois et des actes d’exécution du canton du Tessin, BU 123 575). Garantie de
-l’Ass. féd. du 3 sept. 1999 (FF 1999 2373, 1998 4818).
-1
-Texte original italien.
-2
-Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
-fait différer temporairement de la publication cantonale. La date de l’état est celle du
-dernier AF publié dans la FF.
-3
-RS 101
+<sup>2</sup> Le vote du canton est donné par le peuple à la majorité des bulletins valables.
 
-1
+## Armoiries
 
-131.229
-
-Garantie et publication des constitutions cantonales
-
-2 Le vote du canton est donné par le peuple à la majorité des bulletins
-
-valables.
-Art. 3
-Armoiries
+###### Art. 3
 
 Les armoiries du canton sont:
+
 «Parti de gueules et d’azur».
-Art. 4
-1 Le canton garantit et réalise la liberté et les droits individuels et
 
-But
+## But
 
-sociaux de toute personne qui vit sur son territoire, il encourage la
-culture, la solidarité et le bien-être économique, et il préserve sa
-propre identité et ses valeurs environnementales. Il s’assure que les
-traités internationaux conclus par la Confédération et les normes
-juridiques étrangères auxquelles ces derniers se réfèrent le cas échéant
-sont appliqués sans qu’il en résulte d’atteinte aux droits individuels et
-sociaux des personnes qui vivent sur le territoire du canton et dans le
-plein respect de la réciprocité entre les Etats.4
-2 La poursuite des intérêts communs implique la participation de tous.
-3 Le canton encourage l’égalité des chances pour les citoyens.5
+###### Art. 4
 
-Art. 5
-Capitale
+<sup>1</sup> Le canton garantit et réalise la liberté et les droits individuels et sociaux de toute personne qui vit sur son territoire, il encourage la culture, la solidarité et le bien‑être économique, et il préserve sa propre identité et ses valeurs environnementales. Il s’assure que les traités internationaux conclus par la Confédération et les normes juridiques étrangères auxquelles ces derniers se réfèrent le cas échéant sont appliqués sans qu’il en résulte d’atteinte aux droits individuels et sociaux des personnes qui vivent sur le territoire du canton et dans le plein respect de la réciprocité entre les États.[^4]
 
-La capitale du canton est Bellinzone, où le Grand Conseil et le Conseil
-d’Etat ont leur siège.
+<sup>2</sup> La poursuite des intérêts communs implique la participation de tous.
 
-Titre II
+<sup>3</sup> Le canton encourage l’égalité des chances pour les citoyens.[^5]
 
-Droits fondamentaux et devoirs
+## Capitale
 
-Art. 6
-Protection de la
-dignité humaine
+###### Art. 5
 
-1 Le droit à la vie appartient à tout être humain et doit être protégé.
-2 La dignité humaine est inviolable.
-3 La peine de mort, la torture et les traitements inhumains ou dégra-
+La capitale du canton est Bellinzone, où le Grand Conseil et le Conseil d’État ont leur siège.
 
-dants sont interdits.
-Art. 7
-Egalité
+# Titre II Droits fondamentaux et devoirs
 
-1 Nul ne doit subir de discrimination ou tirer avantage du fait de son
+## Protection de la dignité humaine
 
-origine, de sa race, de sa situation sociale, de ses convictions religieuses, philosophiques ou politiques, ou du fait de son état de santé.
-4
-5
+###### Art. 6
 
-2
+<sup>1</sup> Le droit à la vie appartient à tout être humain et doit être protégé.
 
-Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
-Accepté en votation populaire du 5 juin 2011, en vigueur depuis le 28 juin 2011.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+<sup>2</sup> La dignité humaine est inviolable.
 
-République et canton du Tessin. Constitution
+<sup>3</sup> La peine de mort, la torture et les traitements inhumains ou dégradants sont interdits.
 
-131.229
+## Égalité
 
-2 Les femmes et les hommes sont égaux devant la loi.
-3 Les femmes et les hommes ont droit à un salaire égal pour un travail
+###### Art. 7
 
-de valeur égale.
-4 Dans la constitution, dans les lois et dans les activités de l’Etat, les
+<sup>1</sup> Nul ne doit subir de discrimination ou tirer avantage du fait de son origine, de sa race, de sa situation sociale, de ses convictions religieuses, philosophiques ou politiques, ou du fait de son état de santé.
 
-termes qui se réfèrent à l’homme visent aussi bien les femmes que les
-hommes.
-Art. 8
-Droits individuels
+<sup>2</sup> Les femmes et les hommes sont égaux devant la loi.
 
-1 Toute personne a le droit d’exprimer sa propre personnalité.
-2 Sont garantis en particulier:
+<sup>3</sup> Les femmes et les hommes ont droit à un salaire égal pour un travail de valeur égale.
 
-a.
+<sup>4</sup> Dans la constitution, dans les lois et dans les activités de l’État, les termes qui se réfèrent à l’homme visent aussi bien les femmes que les hommes.
 
-la liberté personnelle, l’intégrité physique et morale;
+## Droits individuels
 
-b.
+###### Art. 8
 
-la liberté de conscience et de religion;
+<sup>1</sup> Toute personne a le droit d’exprimer sa propre personnalité.
 
-c.
+<sup>2</sup>
 
-la liberté d’opinion et d’information et la liberté de la presse;
+Sont garantis en particulier:
 
-d.
+- a. la liberté personnelle, l’intégrité physique et morale;
+- b. la liberté de conscience et de religion;
+- c. la liberté d’opinion et d’information et la liberté de la presse;
+- d. la protection de la sphère privée et des données personnelles, ainsi que le droit de toute personne de consulter les données officielles ou privées qui la concernent, de demander leur rectification si elles contiennent des erreurs et d’exiger d’être protégée contre leur emploi abusif;
+- e. la liberté d’association, de réunion et de manifestation publique;
+- f. le droit de grève et le droit de lock-out quand ils se rapportent aux relations de travail et quand aucune obligation de préserver la paix du travail ou de recourir à une conciliation ne s’y oppose;
+- g. la liberté d’établissement;
+- h. la propriété;
+- i. l’activité économique dans les limites de l’intérêt général;
+- 1. le droit d’adresser une pétition aux autorités et de recevoir une réponse dans un délai raisonnable;
+- m. la liberté des parents de choisir pour leurs enfants des établissements autres que ceux des pouvoirs publics, mais conformes aux normes minimales posées par l’État en matière d’éducation, et de leur faire donner une éducation religieuse et morale conformément à leurs propres convictions;
 
-la protection de la sphère privée et des données personnelles,
-ainsi que le droit de toute personne de consulter les données
-officielles ou privées qui la concernent, de demander leur rectification si elles contiennent des erreurs et d’exiger d’être protégée contre leur emploi abusif;
+<sup>3</sup> Les droits individuels ne peuvent être atteints dans leur essence; une loi ne peut les restreindre que si un intérêt public prépondérant l’exige, et dans le respect du principe de la proportionnalité.
 
-e.
+<sup>4</sup> Dans l’expression des libertés idéales, la censure préalable est interdite.
 
-la liberté d’association, de réunion et de manifestation publique;
+## Inviolabilité de la liberté personnelle
 
-f.
+###### Art. 9
 
-le droit de grève et le droit de lock-out quand ils se rapportent
-aux relations de travail et quand aucune obligation de préserver la paix du travail ou de recourir à une conciliation ne s’y
-oppose;
+<sup>1</sup> La liberté personnelle, le domicile et le secret de toute forme de communication sont inviolables.
 
-g.
+<sup>2</sup> Nul ne peut être arrêté, détenu, faire l’objet d’une perquisition, interné pour des motifs de sécurité, ou limité de quelque manière que ce soit dans sa liberté personnelle, si ce n’est dans les cas et selon les formes prévus par la loi.
 
-la liberté d’établissement;
+<sup>3</sup> Quiconque est mis en détention préventive doit être entendu par un juge dans un délai d’un jour; il a le droit d’être assisté par un défenseur et de s’adresser à un tribunal.
 
-h.
+## Interdiction de se dissimuler le visage
 
-la propriété;
+###### Art. 9a[^6]
 
-i.
+<sup>1</sup> Nul ne peut se dissimuler le visage sur les voies publiques et dans les lieux ouverts au public (sauf les lieux de culte) ou affectés à un service public.
 
-l’activité économique dans les limites de l’intérêt général;
+<sup>2</sup> Nul ne peut obliger une personne à se dissimuler le visage en raison de son sexe.
 
-1.
+<sup>3</sup> La loi définit les sanctions et les exceptions à l’al. 1.
 
-le droit d’adresser une pétition aux autorités et de recevoir une
-réponse dans un délai raisonnable;
+## Protection judiciaires
 
-m. la liberté des parents de choisir pour leurs enfants des établissements autres que ceux des pouvoirs publics, mais conformes
-aux normes minimales posées par l’Etat en matière
-d’éducation, et de leur faire donner une éducation religieuse et
-morale conformément à leurs propres convictions;
-3 Les droits individuels ne peuvent être atteints dans leur essence; une
+###### Art. 10
 
-loi ne peut les restreindre que si un intérêt public prépondérant l’exige,
-et dans le respect du principe de la proportionnalité.
-4 Dans l’expression des libertés idéales, la censure préalable est inter-
+<sup>1</sup> Nul ne peut être soustrait au juge établi par la loi. Les tribunaux juridique d’exception sont interdits.
 
-dite.
+<sup>2</sup> Toute personne peut saisir un tribunal pour défendre ses droits; le droit à la défense est inviolable.
 
-3
+<sup>3</sup> Chacun a le droit à l’assistance judiciaire, qui est gratuite pour les personnes dépourvues de ressources suffisantes, et a le droit d’obtenir une décision dans un délai raisonnable.
 
-131.229
+<sup>4</sup> Le canton répond du préjudice matériel et moral qui résulte d’une privation de liberté injustifiée.
 
-Garantie et publication des constitutions cantonales
+## Droit de cité
 
-Art. 9
-Inviolabilité de
-la liberté
-personnelle
+###### Art. 11
 
-1 La liberté personnelle, le domicile et le secret de toute forme de
+<sup>1</sup> Le droit de cité communal et le droit de cité cantonal sont accordés conformément aux conditions et à la procédure prévues par la loi.
 
-communication sont inviolables.
-2 Nul
+<sup>2</sup> L’acquisition du droit de cité doit être facilitée en particulier pour les personnes qui résident dans le canton depuis leur naissance.
 
-ne peut être arrêté, détenu, faire l’objet d’une perquisition,
-interné pour des motifs de sécurité, ou limité de quelque manière que
-ce soit dans sa liberté personnelle, si ce n’est dans les cas et selon les
-formes prévus par la loi.
+## Devoirs
 
-3 Quiconque est mis en détention préventive doit être entendu par un
+###### Art. 12
 
-juge dans un délai d’un jour; il a le droit d’être assisté par un défenseur et de s’adresser à un tribunal.
-Art. 9a6
-Interdiction de se 1 Nul ne peut se dissimuler le visage sur les voies publiques et dans les
-dissimuler le
-lieux ouverts au public (sauf les lieux de culte) ou affectés à un service
-visage
+Toute personne est tenue d’accomplir les devoirs prévus par la constitution et par les lois, de respecter les droits d’autrui et de préserver le droit des générations futures à disposer d’elles-mêmes.
 
-public.
+# Titre III Droits et buts sociaux
 
-2 Nul ne peut obliger une personne à se dissimuler le visage en raison
+## Droits sociaux
 
-de son sexe.
-3 La loi définit les sanctions et les exceptions à l’al. 1.
+###### Art. 13
 
-Art. 10
-Protection
-judiciaires
+<sup>1</sup> Toute personne dans le besoin a droit à un logis et aux moyens nécessaires pour mener une existence conforme aux exigences de la dignité humaine, ainsi qu’aux soins médicaux essentiels.
 
-1 Nul ne peut être soustrait au juge établi par la loi. Les tribunaux
+<sup>2</sup> Tout enfant a le droit d’être protégé, assisté et guidé. Il a en outre droit à une formation scolaire gratuite correspondant à ses aptitudes.
 
-juridique d’exception sont interdits.
-2 Toute personne peut saisir un tribunal pour défendre ses droits; le
+<sup>3</sup> Toute personne a droit à un salaire minimal lui garantissant une existence digne.
 
-droit à la défense est inviolable.
-3 Chacun a le droit à l’assistance judiciaire, qui est gratuite pour les
+En l’absence d’un salaire minimal garanti par une convention collective de travail de portée obligatoire ou prévoyant un salaire minimal obligatoire, le salaire minimal est fixé par le Conseil d’État, sous la forme d’un pourcentage du salaire médian national pour l’activité et la branche économique concernées.[^7]
 
-personnes dépourvues de ressources suffisantes, et a le droit d’obtenir
-une décision dans un délai raisonnable.
-4 Le canton répond du préjudice matériel et moral qui résulte d’une
+## Buts sociaux
 
-privation de liberté injustifiée.
-Art. 11
-Droit de cité
+###### Art. 14
 
-1 Le droit de cité communal et le droit de cité cantonal sont accordés
+<sup>1</sup>
 
-conformément aux conditions et à la procédure prévues par la loi.
-2 L’acquisition du droit de cité doit être facilitée en particulier pour les
+Le canton prend des mesures pour que:
 
-personnes qui résident dans le canton depuis leur naissance.
+- a.[^8] toute personne puisse subvenir à ses besoins par un travail exercé dans des conditions équitables, qu’elle soit protégée des conséquences du chômage quand il ne peut pas lui être imputé, et qu’elle puisse bénéficier de vacances payées;
+- b) toute personne vivant sur son territoire soit, à qualifications égales, privilégiée sur le marché du travail par rapport aux personnes venant de l’étranger (principe de la priorité accordée aux Suisses);
+- c) aucun État étranger n’entrave l’accès à son marché intérieur pour les personnes physiques et morales suisses d’une façon qui contrevienne à l’esprit des traités internationaux conclus avec la Confédération;
+- d) toute personne puisse trouver un logement approprié à des conditions économiquement supportables;
+- e) les femmes puissent bénéficier de la sécurité matérielle nécessaire avant et après un accouchement;
+- f) les enfants puissent bénéficier de conditions appropriées de développement et que les familles soient soutenues dans l’accomplissement de leurs tâches;
+- g) les aspirations et les besoins de la jeunesse soient pris en considération;
+- h) toute personne puisse bénéficier d’une instruction et d’une formation appropriées et d’une formation continue correspondant à ses goûts et à ses aptitudes;
+- i) l’emploi soit encouragé et que toute personne puisse choisir librement sa profession;
+- j) aucun citoyen de son territoire ne soit licencié par suite d’une décision discriminatoire impliquant le remplacement de travailleurs indigènes par des travailleurs étrangers (effet de substitution) ou ne doive accepter de réduction substantielle de son salaire en raison d’un afflux indifférencié de main‑d’œuvre étrangère (sous‑enchère salariale);
+- k) une saine complémentarité professionnelle soit favorisée entre travailleurs suisses et travailleurs étrangers;
+- l) toute personne qui a besoin d’aide pour raison d’âge, d’infirmité, de maladie ou de handicap puisse bénéficier des soins nécessaires et disposer d’un soutien suffisant;
+- m) l’environnement naturel soit protégé des atteintes nuisibles et soit préservé pour les générations futures.[^9]
 
-6
+<sup>2</sup> Le canton facilite l’information et en assure le pluralisme; il encourage l’expression artistique et la recherche scientifique.
 
-4
+# Titre IV Organismes sociaux
 
-Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+## Tâches publiques
 
-République et canton du Tessin. Constitution
+###### Art. 15
 
-131.229
+<sup>1</sup> Les tâches publiques sont accomplies par le canton, par les communes et par d’autres corporations et institutions de droit public dans les formes définies par la constitution et par les lois.
 
-Art. 12
-Devoirs
+<sup>2</sup> Le canton encourage la collaboration et la solidarité entre les communes et favorise un développement équilibré entre les différentes régions.
 
-Toute personne est tenue d’accomplir les devoirs prévus par la constitution et par les lois, de respecter les droits d’autrui et de préserver le
-droit des générations futures à disposer d’elles-mêmes.
+<sup>3</sup> Dans l’accomplissement de leurs tâches publiques, le canton et les communes fournissent solidairement leur contribution afin de garantir à la population une offre adaptée de service public, en particulier en matière de structures scolaires et de prestations sociales et sanitaires.[^10]
 
-Titre III
+## Commune
 
-Droits et buts sociaux
+### 1. Garantie
 
-Art. 13
-Droits sociaux
+#### 1.1 Autonomie <br>1.2 Autonomie subsidiaire
 
-1 Toute personne dans le besoin a droit à un logis et aux moyens
+###### Art. 16
 
-nécessaires pour mener une existence conforme aux exigences de la
-dignité humaine, ainsi qu’aux soins médicaux essentiels.
-2 Tout enfant a le droit d’être protégé, assisté et guidé. Il a en outre
+<sup>1</sup> La commune est une collectivité de droit public. Son existence est garantie.
 
-droit à une formation scolaire gratuite correspondant à ses aptitudes.
-3 Toute personne a droit à un salaire minimal lui garantissant une
+<sup>2</sup> Elle est autonome dans les limites de la constitution et des lois.
 
-existence digne.
-En l’absence d’un salaire minimal garanti par une convention collective de travail de portée obligatoire ou prévoyant un salaire minimal
-obligatoire, le salaire minimal est fixé par le Conseil d’Etat, sous la
-forme d’un pourcentage du salaire médian national pour l’activité et la
-branche économique concernées.7
-Art. 14
-Buts sociaux
+<sup>3</sup> Au niveau local, elle accomplit les tâches publiques générales que la loi n’attribue pas à la Confédération ni au canton.
 
-1 Le canton prend des mesures pour que:
+### 2. Organisation
 
-a.8 toute personne puisse subvenir à ses besoins par un travail
-exercé dans des conditions équitables, qu’elle soit protégée
-des conséquences du chômage quand il ne peut pas lui être
-imputé, et qu’elle puisse bénéficier de vacances payées;
+###### Art. 17
 
-7
+<sup>1</sup> Les autorités de la commune sont l’Assemblée de commune et la Municipalité; la commune peut instituer un Conseil communal conformément aux règles prévues par la loi.
 
-8
+<sup>2</sup> L’Assemblée de commune est formée par l’ensemble des personnes ayant le droit de vote en matière communale.
 
-b)
+<sup>3</sup> La Municipalité est l’autorité qui administre et représente la commune.
 
-toute personne vivant sur son territoire soit, à qualifications
-égales, privilégiée sur le marché du travail par rapport aux
-personnes venant de l’étranger (principe de la priorité accordée aux Suisses);
+<sup>4</sup> Le droit d’initiative et de référendum est garanti dans les communes qui ont un Conseil communal.
 
-c)
+### 3. Élections
 
-aucun Etat étranger n’entrave l’accès à son marché intérieur
-pour les personnes physiques et morales suisses d’une façon
-qui contrevienne à l’esprit des traités internationaux conclus
-avec la Confédération;
+###### Art. 18
 
-Accepté en votation populaire du 14 juin 2015, en vigueur depuis le
-1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141
-art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
-Accepté en votation populaire du 14 juin 2015, en vigueur depuis le
-1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141
-art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
+<sup>1</sup> Les membres de la Municipalité et du Conseil communal sont élus selon le système proportionnel pour une période de quatre ans.
 
-5
+<sup>2</sup> La Municipalité se compose d’au moins trois membres, dont le Syndic qui la préside.
 
-131.229
+## Collaboration intercommunale et syndicats intercommunaux
 
-Garantie et publication des constitutions cantonales
+###### Art. 19
 
-d)
+<sup>1</sup> Pour exercer certaines activités d’intérêt public, les communes peuvent se grouper en associations de droit public dotées de la personnalité juridique ou collaborer sous toute autre forme d’organisation, de nature publique, mixte ou privée.
 
-toute personne puisse trouver un logement approprié à des
-conditions économiquement supportables;
+<sup>2</sup> Le Conseil d’État, peut créer des syndicats intercommunaux dans les cas et dans les limites prévus par la loi.
 
-e)
+<sup>3</sup> Le syndicat intercommunal est une collectivité de droit public créée pour exercer des activités d’intérêt public et dotée d’un statut approuvé par les communes et par le Conseil d’État.
 
-les femmes puissent bénéficier de la sécurité matérielle nécessaire avant et après un accouchement;
+## Fusion et division de communes
 
-f)
+###### Art. 20
 
-les enfants puissent bénéficier de conditions appropriées de
-développement et que les familles soient soutenues dans
-l’accomplissement de leurs tâches;
+<sup>1</sup> Les communes ne peuvent ni fusionner avec d’autres communes ni se diviser sans le consentement de leurs citoyens et sans l’approbation du Grand Conseil.[^11]
 
-g)
+<sup>2</sup> Le canton favorise la fusion des communes.
 
-les aspirations et les besoins de la jeunesse soient pris en considération;
+<sup>3</sup> Le Grand Conseil peut décider de la fusion et de la séparation de communes aux conditions prévues par la loi.[^12]
 
-h)
+<sup>4</sup> Les communes conviennent directement des modifications de leurs frontières et des cessions de territoire de peu d’importance, sous réserve de la ratification du Conseil d’État.[^13]
 
-toute personne puisse bénéficier d’une instruction et d’une formation appropriées et d’une formation continue correspondant
-à ses goûts et à ses aptitudes;
+## Districts
 
-i)
+###### Art. 21
 
-l’emploi soit encouragé et que toute personne puisse choisir
-librement sa profession;
+<sup>1</sup> Le canton est divisé en huit districts: Mendrisio, Lugano, Locarno, le Val Maggia, Bellinzone, Riviera, Blenio et la Léventine.
 
-j)
+<sup>2</sup> La loi détermine leur étendue et leurs tâches, en tenant compte du territoire, de la population et du souci de décentralisation administrative et judiciaire.
 
-aucun citoyen de son territoire ne soit licencié par suite d’une
-décision discriminatoire impliquant le remplacement de travailleurs indigènes par des travailleurs étrangers (effet de
-substitution) ou ne doive accepter de réduction substantielle de
-son salaire en raison d’un afflux indifférencié de main-d’œuvre
-étrangère (sous-enchère salariale);
+## Bourgeoisie
 
-k)
+###### Art. 22
 
-une saine complémentarité professionnelle soit favorisée entre
-travailleurs suisses et travailleurs étrangers;
+<sup>1</sup> La bourgeoisie est une collectivité de droit public, propriétaire de biens d’usage commun. Elle est autonome dans les limites fixées par la loi.
 
-l)
+<sup>2</sup> Le canton favorise la collaboration de la bourgeoisie avec les communes ainsi qu’avec d’autres collectivités pour l’utilisation rationnelle des biens bourgeoisiaux dans l’intérêt commun.
 
-toute personne qui a besoin d’aide pour raison d’âge,
-d’infirmité, de maladie ou de handicap puisse bénéficier des
-soins nécessaires et disposer d’un soutien suffisant;
+## Surveillance
 
-m) l’environnement naturel soit protégé des atteintes nuisibles et
-soit préservé pour les générations futures.9
-2 Le canton facilite l’information et en assure le pluralisme; il encou-
+###### Art. 23
 
-rage l’expression artistique et la recherche scientifique.
+Les communes, les syndicats intercommunaux, les bourgeoisies et les autres collectivités de droit public sont soumis à la surveillance du canton. La loi en réglemente les modalités et les limites.
 
-Titre IV
+## Communautés religieuses
 
-Organismes sociaux
+###### Art. 24
 
-Art. 15
-Tâches publiques 1 Les tâches publiques sont accomplies par le canton, par les com-
+<sup>1</sup> L’Église catholique apostolique romaine et l’Église évangélique réformée ont la personnalité de droit public et s’organisent librement.
 
-munes et par d’autres corporations et institutions de droit public dans
-les formes définies par la constitution et par les lois.
+<sup>2</sup> La loi peut conférer la personnalité de droit public à d’autres communautés religieuses.
 
-9
+## Partis
 
-6
+###### Art. 25
 
-Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+Le canton reconnaît le rôle public des partis politiques et il favorise leur activité.
 
-République et canton du Tessin. Constitution
+## Syndicats et organisations économiques et professionnelles
 
-131.229
+###### Art. 26
 
-2 Le canton encourage la collaboration et la solidarité entre les com-
+Le canton reconnaît le rôle social des syndicats et des organisations économiques et professionnelles et il favorise leur activité.
 
-munes et favorise un développement équilibré entre les différentes
-régions.
-3 Dans l’accomplissement de leurs tâches publiques, le canton et les
+# Titre V Droits et devoirs politiques
 
-communes fournissent solidairement leur contribution afin de garantir
-à la population une offre adaptée de service public, en particulier en
-matière de structures scolaires et de prestations sociales et sanitaires.10
-Art. 16
-Commune
-1. Garantie
-1.1 Autonomie
-1.2 Autonomie
-subsidiaire
+## Droits politiques
 
-1 La commune est une collectivité de droit public. Son existence est
+### 1. Organisation et exercice
 
-garantie.
-2 Elle est autonome dans les limites de la constitution et des lois.
-3 Au niveau local, elle accomplit les tâches publiques générales que la
+###### Art. 27
 
-loi n’attribue pas à la Confédération ni au canton.
-Art. 17
-2. Organisation
+<sup>1</sup> Tout Suisse domicilié dans le canton et âgé de dix-huit ans révolus et acquiert les droits politiques, conformément à la constitution et aux lois.
 
-1 Les autorités de la commune sont l’Assemblée de commune et la
+<sup>2</sup> Toute personne qui est interdite pour raison de maladie mentale ou de faiblesse d’esprit et qui est incapable de discernement est exclue des droits politiques.
 
-Municipalité; la commune peut instituer un Conseil communal conformément aux règles prévues par la loi.
-2 L’Assemblée de commune est formée par l’ensemble des personnes
+### 2. Droit de vote
 
-ayant le droit de vote en matière communale.
-3 La Municipalité est l’autorité qui administre et représente la com-
+###### Art. 28
 
-mune.
-4 Le droit d’initiative et de référendum est garanti dans les communes
+<sup>1</sup> Le droit de vote est le droit de participer aux votations et aux élections cantonales et communales.
 
-qui ont un Conseil communal.
-Art. 18
-3. Elections
+<sup>2</sup> II inclut le droit de signer les demandes d’initiative, de référendum, de révocation du Conseil d’État et de révocation de la Municipalité.[^14]
 
-1 Les membres de la Municipalité et du Conseil communal sont élus
+<sup>3</sup> Le droit de vote s’exerce au lieu du domicile, sous réserve des exceptions prévues par la loi.
 
-selon le système proportionnel pour une période de quatre ans.
-2 La
+### 3. Éligibilité
 
-Municipalité se compose d’au moins trois membres, dont le
-Syndic qui la préside.
-Art. 19
+###### Art. 29
 
-Collaboration
-intercommunale
-et syndicats
-intercommunaux
+<sup>1</sup> Toute personne qui a le droit de vote au niveau fédéral est éligible à une autorité cantonale.
 
-10
+<sup>2</sup> Toute personne qui est domiciliée dans la commune est éligible à une autorité communale.
 
-1 Pour
+<sup>3</sup> Les motifs d’exclusion sont déterminés par la loi.
 
-exercer certaines activités d’intérêt public, les communes
-peuvent se grouper en associations de droit public dotées de la personnalité juridique ou collaborer sous toute autre forme d’organisation, de
-nature publique, mixte ou privée.
+<sup>4</sup> La loi fixe le délai dans lequel l’élu non domicilié dans le canton doit s’y établir.
 
-Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er nov.2017.
-Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 4 3849).
+### 4. Inéligibilité et révocation
 
-7
+###### Art. 29a[^15]
 
-131.229
+<sup>1</sup> Est inéligible comme membre du Grand Conseil ou du Conseil d’État ou comme membre ou membre suppléant de la Municipalité le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.
 
-Garantie et publication des constitutions cantonales
+<sup>2</sup> Il est mis un terme à la charge du membre qui ne remplit pas les conditions d’éligibilité.
 
-2 Le Conseil d’Etat, peut créer des syndicats intercommunaux dans les
+### 5. Tessinois de l’étranger[^16]
 
-cas et dans les limites prévus par la loi.
-3 Le syndicat intercommunal est une collectivité de droit public créée
+###### Art. 30[^17]
 
-pour exercer des activités d’intérêt public et dotée d’un statut approuvé par les communes et par le Conseil d’Etat.
-Art. 20
-Fusion et
-division de
-communes
+La loi définit les cas dans lesquels les citoyens tessinois de l’étranger acquièrent les droits politiques et règle l’exercice de ces droits.
 
-1 Les communes ne peuvent ni fusionner avec d’autres communes ni
+## Secret de vote
 
-se diviser sans le consentement de leurs citoyens et sans l’approbation
-du Grand Conseil.11
-2 Le canton favorise la fusion des communes.
-3 Le Grand Conseil peut décider de la fusion et de la séparation de
+###### Art. 31
 
-communes aux conditions prévues par la loi.12
-4 Les communes conviennent directement des modifications de leurs
+<sup>1</sup> Le secret du vote est inviolable.
 
-frontières et des cessions de territoire de peu d’importance, sous
-réserve de la ratification du Conseil d’Etat.13
-Art. 21
-Districts
+<sup>2</sup> Pour garantir la liberté du citoyen, la loi veille à empêcher le contrôle de son vote.
 
-1 Le canton est divisé en huit districts: Mendrisio, Lugano, Locarno, le
+## Devoir de voter
 
-Val Maggia, Bellinzone, Riviera, Blenio et la Léventine.
-2 La loi détermine leur étendue et leurs tâches, en tenant compte du
-
-territoire, de la population et du souci de décentralisation administrative et judiciaire.
-Art. 22
-Bourgeoisie
-
-1 La bourgeoisie est une collectivité de droit public, propriétaire de
-
-biens d’usage commun. Elle est autonome dans les limites fixées par
-la loi.
-2 Le canton favorise la collaboration de la bourgeoisie avec les com-
-
-munes ainsi qu’avec d’autres collectivités pour l’utilisation rationnelle
-des biens bourgeoisiaux dans l’intérêt commun.
-Art. 23
-Surveillance
-
-11
-12
-13
-
-8
-
-Les communes, les syndicats intercommunaux, les bourgeoisies et les
-autres collectivités de droit public sont soumis à la surveillance du
-canton. La loi en réglemente les modalités et les limites.
-
-Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
-Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1, ch. 5 2725).
-Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
-
-République et canton du Tessin. Constitution
-
-131.229
-
-Art. 24
-Communautés
-religieuses
-
-1 L’Eglise
-
-catholique apostolique romaine et l’Eglise évangélique
-réformée ont la personnalité de droit public et s’organisent librement.
-
-2 La loi peut conférer la personnalité de droit public à d’autres com-
-
-munautés religieuses.
-Art. 25
-Le canton reconnaît le rôle public des partis politiques et il favorise
-leur activité.
-
-Partis
-
-Art. 26
-Syndicats et
-organisations
-économiques et
-professionnelles
-
-Le canton reconnaît le rôle social des syndicats et des organisations
-économiques et professionnelles et il favorise leur activité.
-
-Titre V
-
-Droits et devoirs politiques
-
-Art. 27
-Droits politiques
-1. Organisation
-et exercice
-
-1 Tout Suisse domicilié dans le canton et âgé de dix-huit ans révolus et
-
-acquiert les droits politiques, conformément à la constitution et aux
-lois.
-2 Toute personne qui est interdite pour raison de maladie mentale ou
-
-de faiblesse d’esprit et qui est incapable de discernement est exclue
-des droits politiques.
-Art. 28
-2. Droit de vote
-
-1 Le droit de vote est le droit de participer aux votations et aux élec-
-
-tions cantonales et communales.
-2 II inclut le droit de signer les demandes d’initiative, de référendum,
-
-de révocation du Conseil d’Etat et de révocation de la Municipalité.14
-3 Le droit de vote s’exerce au lieu du domicile, sous réserve des ex-
-
-ceptions prévues par la loi.
-Art. 29
-3. Eligibilité
-
-1 Toute personne qui a le droit de vote au niveau fédéral est éligible à
-
-une autorité cantonale.
-2 Toute personne qui est domiciliée dans la commune est éligible à
-
-une autorité communale.
-14
-
-Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
-de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-
-9
-
-131.229
-
-Garantie et publication des constitutions cantonales
-
-3 Les motifs d’exclusion sont déterminés par la loi.
-4 La loi fixe le délai dans lequel l’élu non domicilié dans le canton doit
-
-s’y établir.
-Art. 29a15
-4. Inéligibilité et
-révocation
-
-1 Est
-
-inéligible comme membre du Grand Conseil ou du Conseil
-d’Etat ou comme membre ou membre suppléant de la Municipalité le
-citoyen condamné à une peine privative de liberté ou pécuniaire pour
-des crimes ou des délits contraires à la dignité de la charge.
-
-2 Il est mis un terme à la charge du membre qui ne remplit pas les
-
-conditions d’éligibilité.
-Art. 30
-5. Tessinois de
-l’étranger16
-
-Le Tessinois de l’étranger acquiert les droits politiques à l’âge de dixhuit ans révolus. La loi règle l’exercice de ces droits.
-
-Secret de vote
-
-1 Le secret du vote est inviolable.
-
-Art. 31
-2 Pour garantir la liberté du citoyen, la loi veille à empêcher le con-
-
-trôle de son vote.
-Art. 32
-Devoir de voter
+###### Art. 32
 
 La participation aux votations et aux élections est un devoir civique.
 
-Devoir
-d’accepter la
-charge
+## Devoir d’accepter la charge
 
-1 Toute personne élue par le peuple à une charge publique a le devoir
+###### Art. 33
 
-Art. 33
-civique de l’accepter.
-2 La loi peut rendre l’acceptation obligatoire.
+<sup>1</sup> Toute personne élue par le peuple à une charge publique a le devoir civique de l’accepter.
 
-Art. 34
-Information et
-facilité de vote
+<sup>2</sup> La loi peut rendre l’acceptation obligatoire.
 
-1 Les autorités veillent à informer les citoyens sur les objets soumis à
+## Information et facilité de vote
 
-une votation.
-2 L’exercice du droit de vote doit être facilité.
+###### Art. 34
 
-15
-16
+<sup>1</sup> Les autorités veillent à informer les citoyens sur les objets soumis à une votation.
 
-10
+<sup>2</sup> L’exercice du droit de vote doit être facilité.
 
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+# Titre V<sup>bis</sup>[^18] Régime financier
 
-République et canton du Tessin. Constitution
+## Principes
 
-Titre Vbis 17
+###### Art. 34<sup>bis</sup>
 
-131.229
+<sup>1</sup> La gestion des finances du canton est conforme aux principes de légalité, d’économie et de rentabilité; les finances sont équilibrées à moyen terme, compte tenu de la situation conjoncturelle.
 
-Régime financier
+<sup>2</sup> Avant d’assumer une nouvelle tâche, le canton examine si et comment il peut la financer.
 
-Art. 34bis
-Principes
+<sup>3</sup> Il vérifie périodiquement si chacune de ses tâches est encore nécessaire, utile et supportable financièrement.
 
-1 La gestion des finances du canton est conforme aux principes de
+## Frein à l’endettement: principes et mesures de rééquilibrage financier
 
-légalité, d’économie et de rentabilité; les finances sont équilibrées à
-moyen terme, compte tenu de la situation conjoncturelle.
-2 Avant d’assumer une nouvelle tâche, le canton examine si et com-
+###### Art. 34<sup>ter</sup>
 
-ment il peut la financer.
-3 Il vérifie périodiquement si chacune de ses tâches est encore néces-
+<sup>1</sup> En principe, le budget et les comptes du canton sont en équilibre.
 
-saire, utile et supportable financièrement.
-Art. 34ter
-Frein à
-l’endettement:
-principes et
-mesures de
-rééquilibrage
-financier
+<sup>2</sup> Compte tenu de la situation conjoncturelle et d’éventuels besoins financiers exceptionnels, un découvert peut être budgétisé dans les limites prévues par la loi.
 
-1 En principe, le budget et les comptes du canton sont en équilibre.
-2 Compte tenu de la situation conjoncturelle et d’éventuels besoins
+<sup>3</sup> Les limites définies par la loi sont respectées au moyen de mesures de modération des charges, d’augmentation des revenus ou d’adaptation du coefficient d’impôt cantonal.
 
-financiers exceptionnels, un découvert peut être budgétisé dans les
-limites prévues par la loi.
-3 Les limites définies par la loi sont respectées au moyen de mesures
+<sup>4</sup> Les éventuels découverts dans les comptes de l’exercice en cours sont compensés par les excédents des exercices antérieurs; si cela n’est pas possible, les découverts sont à compenser dans les délais prévus par la loi.
 
-de modération des charges, d’augmentation des revenus ou
-d’adaptation du coefficient d’impôt cantonal.
-4 Les éventuels découverts dans les comptes de l’exercice en cours
+<sup>5</sup> Le canton prend en temps utile les mesures nécessaires au maintien de l’équilibre financier.
 
-sont compensés par les excédents des exercices antérieurs; si cela
-n’est pas possible, les découverts sont à compenser dans les délais
-prévus par la loi.
-5 Le canton prend en temps utile les mesures nécessaires au maintien
+<sup>6</sup> Pour augmenter le coefficient d’impôt cantonal, le Grand Conseil doit obtenir la majorité qualifiée des deux tiers des votants.
 
-de l’équilibre financier.
-6 Pour augmenter le coefficient d’impôt cantonal, le Grand Conseil
+# Titre VI Élections, initiative populaire, référendum et révocation[^19]
 
-doit obtenir la majorité qualifiée des deux tiers des votants.
+## Élections par le peuple
 
-Titre VI
-Elections, initiative populaire, référendum et révocation18
-Art. 35
-Elections par le
-peuple
+###### Art. 35
 
-17
-18
+<sup>1</sup>
 
-1 Sont élus par le peuple, en une circonscription unique formée par le
+Sont élus par le peuple, en une circonscription unique formée par le canton:
 
-canton:
-a.
+- a. l’Assemblée constituante;
+- b. le Grand Conseil;
+- c. le Conseil d’État;
+- d. les députés au Conseil des États;
+- e. les députés au Conseil national.
 
-l’Assemblée constituante;
+<sup>2</sup> Le juge de paix est élu par le peuple dans la circonscription électorale correspondant à sa juridiction; est inéligible le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.[^20]
 
-b.
+<sup>3</sup>
 
-le Grand Conseil;
+Sont élus par le peuple de la commune:
 
-Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2014.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
-de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+- a. le Conseil communal;
+- b. la Municipalité;
+- c. le Syndic.
 
-11
+## Élections par le Grand Conseil
 
-131.229
+###### Art. 36
 
-Garantie et publication des constitutions cantonales
+<sup>1</sup>
 
-c.
+Sont élus par le Grand Conseil:
 
-le Conseil d’Etat;
+- a. les juges du Tribunal d’appel;
+- b. le président des juges de l’instruction et de la détention et les juges de l’instruction et de la détention;
+- c. le procureur général et les procureurs publics;
+- d. les préteurs (juges de première instance);
+- e. les présidents et les membres des Tribunaux des expropriations;
+- f. le juge des mineurs;
+- g. les membres du Conseil de la magistrature qu’il lui appartient d’élire;
+- h.[^21] les jurés cantonaux.
 
-d.
+<sup>2</sup> Pour les fonctions prévues au 1<sup>er</sup> alinéa, lettres a à f, l’élection a lieu après leur mise au concours et après qu’une commission d’experts indépendants, nommée par le Grand Conseil, a examiné les nouvelles candidatures et donné son préavis.
 
-les députés au Conseil des Etats;
+## Initiative populaire législative
 
-e.
+### 1. Principe
 
-les députés au Conseil national.
+###### Art. 37
 
-2 Le juge de paix est élu par le peuple dans la circonscription électo-
+<sup>1</sup> Sept mille citoyens ayant le droit de vote peuvent en tout temps présenter au Grand Conseil une demande d’initiative en matière législative.
 
-rale correspondant à sa juridiction; est inéligible le citoyen condamné
-à une peine privative de liberté ou pécuniaire pour des crimes ou des
-délits contraires à la dignité de la charge.19
-3 Sont élus par le peuple de la commune:
+<sup>2</sup> La demande d’initiative propose au Grand Conseil l’acceptation, l’élaboration, la modification ou l’abrogation d’une loi ou d’un décret législatif.
 
-a.
+<sup>3</sup> La récolte des signatures doit se faire dans les 100 jours suivant la date de la publication de la demande d’initiative dans la Feuille officielle.[^22]
 
-le Conseil communal;
+### 2. Recevabilité
 
-b.
+###### Art. 38
 
-la Municipalité;
+Si le nombre de signatures est atteint, le Grand Conseil examine à titre préliminaire la recevabilité de la demande d’initiative, en vérifiant la conformité au droit supérieur, l’unité de la forme et de la matière ainsi que l’exécutabilité, dans l’année suivant la publication de l’aboutissement de la demande dans la Feuille officielle.
 
-c.
+### 3. Forme de la demande
 
-le Syndic.
+###### Art. 39
 
-Art. 36
-Elections par le
-Grand Conseil
+<sup>1</sup> La demande d’initiative populaire peut être présentée sous la forme d’un projet rédigé ou d’une proposition conçue en termes généraux.
 
-1 Sont élus par le Grand Conseil:
+<sup>2</sup> Dans le second cas, le Grand Conseil doit élaborer un projet allant dans le sens de la demande.[^23]
 
-a.
+<sup>2bis</sup> Dans les deux cas, le projet est soumis au vote populaire si la demande n’est pas approuvée par le Grand Conseil.[^24]
 
-les juges du Tribunal d’appel;
+<sup>3</sup> Le Grand Conseil peut soumettre simultanément un contre-projet sur la même matière. Dans tous les cas, la demande d’initiative peut être retirée.
 
-b.
+### 4. Procédure
 
-le président des juges de l’instruction et de la détention et les
-juges de l’instruction et de la détention;
+###### Art. 40
 
-c.
+Si le Grand Conseil oppose un contre-projet à la demande d’initiative dévoie populaire, les citoyens ayant le droit de vote doivent décider, lors d’une votation unique, s’ils préfèrent la demande d’initiative ou le contre-projet au droit en vigueur; ils peuvent aussi accepter ou rejeter les deux propositions et exprimer leur préférence pour le cas où la demande d’initiative et le contre-projet sont tous les deux acceptés.
 
-le procureur général et les procureurs publics;
+## Initiative législative des communes
 
-d.
+###### Art. 41
 
-les préteurs (juges de première instance);
+<sup>1</sup> Un cinquième des communes peut, en tout temps, présenter au Grand Conseil une demande d’initiative en matière législative.
 
-e.
+<sup>2</sup> Les dispositions relatives à l’initiative populaire sont applicables en ce qui concerne la forme de la demande et la procédure de vote.
 
-les présidents et les membres des Tribunaux des expropriations;
+## Référendum facultatif
 
-f.
+###### Art. 42
 
-le juge des mineurs;
+Sont soumis au vote du peuple, si 7000 citoyens ayant le droit de vote ou un cinquième des communes le demandent dans <br>les 60 jours suivant leur publication dans la Feuille officielle:[^25]
 
-g.
+- a. les lois et les décrets législatifs à caractère obligatoire général;
+- b. les actes qui impliquent une dépense unique supérieure à 1 000 000 de francs ou une dépense annuelle supérieure à 250 000 francs prévue pour une période d’au moins quatre ans;
+- c. les actes d’adhésion à une convention de droit public à caractère législatif.
 
-les membres du Conseil de la magistrature qu’il lui appartient
-d’élire;
+## Clause d’urgence
 
-h.20 les jurés cantonaux.
-2 Pour les fonctions prévues au 1er alinéa, lettres a à f, l’élection a lieu
+###### Art. 43
 
-après leur mise au concours et après qu’une commission d’experts
-indépendants, nommée par le Grand Conseil, a examiné les nouvelles
-candidatures et donné son préavis.
-Art. 37
-Initiative
-populaire
-législative
-1. Principe
+<sup>1</sup> Les lois et les décrets législatifs à caractère obligatoire général jugés urgents entrent immédiatement en vigueur si la majorité des membres du Grand Conseil le décide.
 
-19
-20
+<sup>2</sup> L’acte urgent perd sa validité un an après son entrée en vigueur et il ne peut plus être renouvelé par la procédure d’urgence.
 
-12
+## Révocation du Conseil d’État
 
-1 Sept mille citoyens ayant le droit de vote peuvent en tout temps
+###### Art. 44
 
-présenter au Grand Conseil une demande d’initiative en matière législative.
+<sup>1</sup> Quinze mille citoyens ayant le droit de vote peuvent présenter au Grand Conseil une demande de révocation du Conseil d’État.
 
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+<sup>2</sup> La demande de révocation ne peut être présentée moins d’un an ni plus de trois ans après l’élection générale.
 
-République et canton du Tessin. Constitution
+<sup>3</sup> La récolte des signatures doit se faire dans les soixante jours suivant la date de la publication de la demande de révocation dans la Feuille officielle.
 
-131.229
+## Révocation de la Municipalité
 
-2 La
+###### Art. 44a[^26]
 
-demande d’initiative propose au Grand Conseil l’acceptation,
-l’élaboration, la modification ou l’abrogation d’une loi ou d’un décret
-législatif.
+<sup>1</sup> Les personnes ayant le droit de vote en matière communale peuvent présenter au Conseil d’État une demande de révocation de la Municipalité.
 
-3 La récolte des signatures doit se faire dans les soixante jours suivant
+<sup>2</sup> La demande de révocation ne peut être présentée pendant la première ou la dernière année de la législature.
 
-la date de la publication de la demande d’initiative dans la Feuille
-officielle.
-Art. 38
-2. Recevabilité
+<sup>3</sup> La demande de révocation doit être signée par 30 % des personnes ayant le droit de vote en matière communale dans les soixante jours suivant sa publication officielle dans la commune.
 
-Si le nombre de signatures est atteint, le Grand Conseil examine à titre
-préliminaire la recevabilité de la demande d’initiative, en vérifiant la
-conformité au droit supérieur, l’unité de la forme et de la matière ainsi
-que l’exécutabilité, dans l’année suivant la publication de l’aboutissement de la demande dans la Feuille officielle.
+## Procédure
 
-3. Forme de la
-demande
+###### Art. 45[^27]
 
-1 La demande d’initiative populaire peut être présentée sous la forme
+La loi fixe la procédure en matière de votations et d’élections, d’initiative, de référendum, de révocation du Conseil d’État et de révocation de la Municipalité.
 
-Art. 39
-d’un projet rédigé ou d’une proposition conçue en termes généraux.
-2 Dans le premier cas, si elle n’est pas approuvée par le Grand Con-
+## Votations
 
-seil, elle est soumise au vote populaire. Dans le second cas, le Grand
-Conseil doit élaborer un projet allant dans le sens de la demande.
-3 Le Grand Conseil peut soumettre simultanément un contre-projet sur
+###### Art. 46
 
-la même matière. Dans tous les cas, la demande d’initiative peut être
-retirée.
-Art. 40
-4. Procédure
+<sup>1</sup> Les votations sur les initiatives, les référendums et la révocation du Conseil d’État doivent avoir lieu dans les soixante jours suivant la publication dans la Feuille officielle de l’aboutissement de la demande ou de la conclusion des délibérations du Grand Conseil.
 
-Si le Grand Conseil oppose un contre-projet à la demande d’initiative
-dévoie populaire, les citoyens ayant le droit de vote doivent décider,
-lors d’une votation unique, s’ils préfèrent la demande d’initiative ou le
-contre-projet au droit en vigueur; ils peuvent aussi accepter ou rejeter
-les deux propositions et exprimer leur préférence pour le cas où la
-demande d’initiative et le contre-projet sont tous les deux acceptés.
+<sup>2</sup> La votation populaire doit en tout cas avoir lieu dans les deux ans suivant la publication de l’aboutissement de la demande d’initiative dans la Feuille officielle.
 
-Initiative
-législative des
-communes
+<sup>3</sup> La votation sur la révocation de la Municipalité a lieu dans les soixante jours suivant la publication officielle, dans la commune, de l’aboutissement de la demande de révocation.[^28]
 
-1 Un
+# Titre VII Rapports avec la Confédération, les cantons et les pays limitrophes
 
-Art. 41
-cinquième des communes peut, en tout temps, présenter au
-Grand Conseil une demande d’initiative en matière législative.
+## Rapports avec la Confédération et les cantons
 
-2 Les dispositions relatives à l’initiative populaire sont applicables en
+###### Art. 47
 
-ce qui concerne la forme de la demande et la procédure de vote.
+<sup>1</sup> Le canton participe dans un esprit de solidarité à la poursuite des intérêts communs de la Confédération et des cantons.
 
-13
+<sup>2</sup> Dans ce but, le Conseil d’État veille à entretenir des relations avec les députés tessinois aux Chambres fédérales.
 
-131.229
+## Députés au Conseil des États
 
-Garantie et publication des constitutions cantonales
+###### Art. 48
 
-Art. 42
-Référendum
-facultatif
+<sup>1</sup> Les députés au Conseil des États sont élus tous les quatre ans, en même temps que les députés au Conseil national, à la majorité absolue au premier tour.
 
-Sont soumis au vote du peuple, si sept mille citoyens ayant le droit de
-vote ou un cinquième des communes le demandent dans les quarantecinq jours suivant leur publication dans la Feuille officielle:
-a.
+<sup>2</sup> Est inéligible le citoyen condamné à une peine privative de liberté ou pécuniaire pour des crimes ou des délits contraires à la dignité de la charge.[^29]
 
-les lois et les décrets législatifs à caractère obligatoire général;
+## Coopération transfrontalière et principe de la norme minimale[^30]
 
-b.
+###### Art. 49
 
-les actes qui impliquent une dépense unique supérieure à
-1 000 000 de francs ou une dépense annuelle supérieure à
-250 000 francs prévue pour une période d’au moins quatre
-ans;
+<sup>1</sup> Le canton facilite et encourage la coopération transfrontalière.
 
-c.
+<sup>2</sup> Si l’État étranger limite sur son territoire, par des règlements internes ou des dispositifs dissuasifs, l’application de traités internationaux qu’il a conclus avec la Confédération, le canton appliquera les mêmes normes minimales, en vertu du principe de la réciprocité.[^31]
 
-les actes d’adhésion à une convention de droit public à caractère législatif.
+## Mandat aux autorités et lutte contre la sous‑enchère salariale[^32]
 
-Art. 43
-Clause d’urgence 1 Les lois et les décrets législatifs à caractère obligatoire général jugés
+###### Art. 50
 
-urgents entrent immédiatement en vigueur si la majorité des membres
-du Grand Conseil le décide.
-2 L’acte urgent perd sa validité un an après son entrée en vigueur et il
+<sup>1</sup> Dans les rapports avec la Confédération, les autres cantons et les pays limitrophes, les autorités doivent encourager et protéger l’identité, l’autonomie, les buts sociaux et l’intérêt économique du canton.
 
-ne peut plus être renouvelé par la procédure d’urgence.
-Art. 44
-Révocation du
-Conseil d’Etat
+<sup>2</sup> Dans les rapports avec les pays limitrophes, les autorités gèrent le marché du travail en tenant compte des besoins des personnes vivant sur le territoire du canton, en favorisant une saine complémentarité professionnels entre les travailleurs suisses et les travailleurs étrangers et en évitant le remplacement de la main-d’œuvre indigène par la main‑d’œuvre étrangère (effet de substitution) et la sous‑enchère salariale.[^33]
 
-1 Quinze mille citoyens ayant le droit de vote peuvent présenter au
+# Titre VIII Autorités
 
-Grand Conseil une demande de révocation du Conseil d’Etat.
-2 La demande de révocation ne peut être présentée moins d’un an ni
+## A. Dispositions communes
 
-plus de trois ans après l’élection générale.
-3 La récolte des signatures doit se faire dans les soixante jours suivant
+### Séparation des pouvoirs
 
-la date de la publication de la demande de révocation dans la Feuille
-officielle.
-Art. 44a21
-Révocation de la
-Municipalité
+###### Art. 51
 
-1 Les personnes ayant le droit de vote en matière communale peuvent
+Là où elle n’est pas réservée au peuple, l’autorité est exercée par les pouvoirs législatif, exécutif et judiciaire, qui sont séparés.
 
-présenter au Conseil d’Etat une demande de révocation de la Municipalité.
-2 La demande de révocation ne peut être présentée pendant la première
-ou la dernière année de la législature.
-3 La demande de révocation doit être signée par 30 % des personnes
+### Élections
 
-ayant le droit de vote en matière communale dans les soixante jours
-suivant sa publication officielle dans la commune.
+###### Art. 52
 
-21
+L’élection du Grand Conseil et celle du Conseil d’État ont lieu simultanément tous les quatre ans, en avril, au jour fixé par le Conseil d’État.
 
-14
+### Organisation
 
-Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
-de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+###### Art. 53
 
-République et canton du Tessin. Constitution
+La loi règle l’organisation des trois pouvoirs et les rapports entre le Grand Conseil et le Conseil d’État.
 
-131.229
+### Incompatibilités
 
-Art. 4522
-Procédure
+###### Art. 54
 
-La loi fixe la procédure en matière de votations et d’élections,
-d’initiative, de référendum, de révocation du Conseil d’Etat et de
-révocation de la Municipalité.
-Art. 46
+<sup>1</sup> Nul ne peut être simultanément Conseiller d’État, député au Grand Conseil ou magistrat de l’ordre judiciaire cantonal ou fédéral.[^34]
 
-Votations
+<sup>2</sup> Les Conseillers d’État et les magistrats de l’ordre judiciaire ne peuvent être simultanément membres du Conseil des États ou du Conseil national, ni membres d’une Municipalité. Les Conseillers d’État ne peuvent en outre pas être membres d’un Conseil communal.
 
-1 Les votations sur les initiatives, les référendums et la révocation du
+<sup>3</sup> La charge de député au Grand Conseil est incompatible avec un emploi public cantonal. La loi règle les exceptions.
 
-Conseil d’Etat doivent avoir lieu dans les soixante jours suivant la
-publication dans la Feuille officielle de l’aboutissement de la demande
-ou de la conclusion des délibérations du Grand Conseil.
-2 La votation populaire doit en tout cas avoir lieu dans les deux ans
+<sup>4</sup> La loi définit, pour les membres des autorités, les incompatibilités liées à la parenté ou à l’exercice d’un mandat ou d’une profession.
 
-suivant la publication de l’aboutissement de la demande d’initiative
-dans la Feuille officielle.
-3 La
+### Exclusion et récusation
 
-votation sur la révocation de la Municipalité a lieu dans les
-soixante jours suivant la publication officielle, dans la commune, de
-l’aboutissement de la demande de révocation.23
+###### Art. 55
 
-Titre VII
-Rapports avec la Confédération, les cantons
-et les pays limitrophes
-Art. 47
-Rapports avec la
-Confédération et
-les cantons
+<sup>1</sup> Tout membre d’une autorité doit s’abstenir d’exercer sa fonction si son indépendance ou son impartialité est compromise.
 
-1 Le canton participe dans un esprit de solidarité à la poursuite des
+<sup>2</sup> La loi fixe les motifs d’exclusion et de récusation.
 
-intérêts communs de la Confédération et des cantons.
-2 Dans ce but, le Conseil d’Etat veille à entretenir des relations avec
+### Information
 
-les députés tessinois aux Chambres fédérales.
-Art. 48
-1 Les députés au Conseil des Etats sont élus tous les quatre ans, en
-Députés au
-Conseil des Etats
+###### Art. 56
 
-même temps que les députés au Conseil national, à la majorité absolue
-au premier tour.
+Toute autorité informe de manière adéquate sur son activité. Des intérêts publics ou privés prépondérants ne doivent pas être lésés.
 
-2 Est inéligible le citoyen condamné à une peine privative de liberté ou
+## B. Pouvoir législatif
 
-pécuniaire pour des crimes ou des délits contraires à la dignité de la
-charge.24
+### Grand Conseil
 
-22
-23
-24
+###### Art. 57
 
-Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
-de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
-de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, FF 2014 8899).
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+<sup>1</sup> Le Grand Conseil, qui comprend quatre-vingt-dix membres, est l’autorité législative du canton.
 
-15
+<sup>2</sup> II exerce la haute surveillance sur le Conseil d’État et sur les tribunaux et il exerce les prérogatives de la souveraineté que la constitution ne réserve pas explicitement à une autre autorité.
 
-131.229
+### Élection
 
-Garantie et publication des constitutions cantonales
+###### Art. 58
 
-Art. 49
-Coopération
-transfrontalière
-et principe de la
-norme minimale25
+<sup>1</sup> Le Grand Conseil est élu en une circonscription unique, selon le système proportionnel, avec la possibilité pour les partis d’assurer une représentation régionale.
 
-1 Le canton facilite et encourage la coopération transfrontalière.
-2 Si l’Etat étranger limite sur son territoire, par des règlements internes
+<sup>2</sup> La loi règle les modalités de l’élection.
 
-ou des dispositifs dissuasifs, l’application de traités internationaux
-qu’il a conclus avec la Confédération, le canton appliquera les mêmes
-normes minimales, en vertu du principe de la réciprocité.26
-Art. 50
+### Compétences
 
-Mandat aux
-autorités et lutte
-contre
-la sous-enchère
-salariale27
+###### Art. 59
 
-1 Dans les rapports avec la Confédération, les autres cantons et les
+<sup>1</sup>
 
-pays limitrophes, les autorités doivent encourager et protéger
-l’identité, l’autonomie, les buts sociaux et l’intérêt économique du
-canton.
-2 Dans les rapports avec les pays limitrophes, les autorités gèrent le
+Le Grand Conseil:
 
-marché du travail en tenant compte des besoins des personnes vivant
-sur le territoire du canton, en favorisant une saine complémentarité
-professionnels entre les travailleurs suisses et les travailleurs étrangers
-et en évitant le remplacement de la main-d’œuvre indigène par la
-main-d’œuvre étrangère (effet de substitution) et la sous-enchère
-salariale.28
+- a. règle son organisation ainsi que la manière dont il délibère et prend ses décisions;
+- b. vérifie les pouvoirs de ses membres;
+- c. adopte, modifie ou rejette les projets de lois et de décrets législatifs;
+- d. autorise la perception des impôts et les dépenses;
+- e. décide les programmes qui relèvent de sa compétence en vertu de la loi, examine ceux que le Conseil d’État a élaborés et vérifie leur exécution;
+- f. établit, sur proposition du Conseil d’État, le budget des recettes et des dépenses du canton;
+- g. examine chaque année l’administration et les comptes du canton sur la base du rapport du Conseil d’État et les approuve;
+- h. demande au Conseil d’État un rapport sur l’exécution des lois, des décrets et des règlements;
+- i. autorise ou ratifie l’aliénation et la concession des biens cantonaux, pour autant que la loi ne délègue pas ces compétences au Conseil d’État;
+- 1. fixe la rémunération des magistrats et des employés de la fonction publique;
+- m. procède aux nominations qui lui sont attribuées par la constitution et par les lois;
+- n.[^35] met un terme à la charge du membre du Grand Conseil ou du Conseil d’État qui ne remplit pas les conditions d’éligibilité;
+- o. exerce le droit d’amnistie et le droit de grâce;
+- p. exerce les tâches juridictionnelles qui lui sont attribuées par la loi;
+- q. approuve les conventions de droit public à caractère législatif et celles qui comportent une dépense soumise à référendum;
+- r.[^36] exerce les droits d’initiative et de référendum que la Constitution fédérale attribue au canton.
 
-Titre VIII Autorités
-A. Dispositions communes
-Art. 51
-Séparation des
-pouvoirs
+<sup>2</sup> Chaque membre du Grand Conseil a le droit d’initiative en matière de révision partielle de la constitution et en matière législative.
 
-Là où elle n’est pas réservée au peuple, l’autorité est exercée par les
-pouvoirs législatif, exécutif et judiciaire, qui sont séparés.
-Art. 52
+### Séances
 
-Elections
+###### Art. 60
 
-25
-26
-27
-28
+<sup>1</sup> Le Grand Conseil est convoqué par le Conseil d’État en séance constitutive dans les trente jours suivant l’élection.
 
-16
+<sup>2</sup> Le président convoque le Grand Conseil lorsque le déroulement régulier des affaires l’exige et lorsque le Conseil d’État ou trente députés au moins le demandent.
 
-L’élection du Grand Conseil et celle du Conseil d’Etat ont lieu simultanément tous les quatre ans, en avril, au jour fixé par le Conseil
-d’Etat.
+### Présidence
 
-Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
-Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
-Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
-Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+###### Art. 61
 
-République et canton du Tessin. Constitution
+Le Grand Conseil élit le président en mai. Celui-ci reste en fonction une année et n’est pas immédiatement rééligible.
 
-131.229
+### Délibérations
 
-Art. 53
-Organisation
+###### Art. 62
 
-La loi règle l’organisation des trois pouvoirs et les rapports entre le
-Grand Conseil et le Conseil d’Etat.
-Art. 54
+<sup>1</sup> Le Grand Conseil ne peut délibérer et prendre de décisions que lorsque la majorité absolue de ses membres est présente.
 
-Incompatibilités
+<sup>2</sup> Pour décider de mettre un terme à la charge d’un membre du Conseil d’État, la majorité absolue des membres du Grand Conseil est nécessaire.
 
-1 Nul ne peut être simultanément Conseiller d’Etat, député au Grand
-Conseil ou magistrat de l’ordre judiciaire cantonal ou fédéral.29
+### Publicité
 
-Les Conseillers d’Etat et les magistrats de l’ordre judiciaire ne peuvent être simultanément membres du Conseil des Etats ou du Conseil
-national, ni membres d’une Municipalité. Les Conseillers d’Etat ne
-peuvent en outre pas être membres d’un Conseil communal.
-
-2
-
-3 La charge de député au Grand Conseil est incompatible avec un
-emploi public cantonal. La loi règle les exceptions.
-4 La loi définit, pour les membres des autorités, les incompatibilités
-liées à la parenté ou à l’exercice d’un mandat ou d’une profession.
-
-Art. 55
-Exclusion et
-récusation
-
-1 Tout membre d’une autorité doit s’abstenir d’exercer sa fonction si
-
-son indépendance ou son impartialité est compromise.
-2
-
-La loi fixe les motifs d’exclusion et de récusation.
-
-Art. 56
-Information
-
-Toute autorité informe de manière adéquate sur son activité. Des
-intérêts publics ou privés prépondérants ne doivent pas être lésés.
-
-B. Pouvoir législatif
-Art. 57
-Grand Conseil
-
-1 Le
-
-Grand Conseil, qui comprend quatre-vingt-dix membres, est
-l’autorité législative du canton.
-
-2 II exerce la haute surveillance sur le Conseil d’Etat et sur les tribu-
-
-naux et il exerce les prérogatives de la souveraineté que la constitution
-ne réserve pas explicitement à une autre autorité.
-
-29
-
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-
-17
-
-131.229
-
-Garantie et publication des constitutions cantonales
-
-Art. 58
-Election
-
-1 Le Grand Conseil est élu en une circonscription unique, selon le
-
-système proportionnel, avec la possibilité pour les partis d’assurer une
-représentation régionale.
-2 La loi règle les modalités de l’élection.
-
-Art. 59
-Compétences
-
-1 Le Grand Conseil:
-
-a.
-
-règle son organisation ainsi que la manière dont il délibère et
-prend ses décisions;
-
-b.
-
-vérifie les pouvoirs de ses membres;
-
-c.
-
-adopte, modifie ou rejette les projets de lois et de décrets législatifs;
-
-d.
-
-autorise la perception des impôts et les dépenses;
-
-e.
-
-décide les programmes qui relèvent de sa compétence en vertu
-de la loi, examine ceux que le Conseil d’Etat a élaborés et vérifie leur exécution;
-
-f.
-
-établit, sur proposition du Conseil d’Etat, le budget des recettes et des dépenses du canton;
-
-g.
-
-examine chaque année l’administration et les comptes du canton sur la base du rapport du Conseil d’Etat et les approuve;
-
-h.
-
-demande au Conseil d’Etat un rapport sur l’exécution des lois,
-des décrets et des règlements;
-
-i.
-
-autorise ou ratifie l’aliénation et la concession des biens cantonaux, pour autant que la loi ne délègue pas ces compétences
-au Conseil d’Etat;
-
-1.
-
-fixe la rémunération des magistrats et des employés de la
-fonction publique;
-
-m. procède aux nominations qui lui sont attribuées par la constitution et par les lois;
-n.30 met un terme à la charge du membre du Grand Conseil ou du
-Conseil d’Etat qui ne remplit pas les conditions d’éligibilité;
-
-30
-
-18
-
-o.
-
-exerce le droit d’amnistie et le droit de grâce;
-
-p.
-
-exerce les tâches juridictionnelles qui lui sont attribuées par la
-loi;
-
-q.
-
-approuve les conventions de droit public à caractère législatif
-et celles qui comportent une dépense soumise à référendum;
-
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-
-République et canton du Tessin. Constitution
-
-131.229
-
-r.31 exerce les droits d’initiative et de référendum que la Constitution fédérale attribue au canton.
-2 Chaque membre du Grand Conseil a le droit d’initiative en matière
-
-de révision partielle de la constitution et en matière législative.
-Art. 60
-Séances
-
-1 Le Grand Conseil est convoqué par le Conseil d’Etat en séance
-
-constitutive dans les trente jours suivant l’élection.
-2 Le
-
-président convoque le Grand Conseil lorsque le déroulement
-régulier des affaires l’exige et lorsque le Conseil d’Etat ou trente
-députés au moins le demandent.
-Art. 61
-
-Présidence
-
-Le Grand Conseil élit le président en mai. Celui-ci reste en fonction
-une année et n’est pas immédiatement rééligible.
-
-Délibérations
-
-1 Le Grand Conseil ne peut délibérer et prendre de décisions que
-
-Art. 62
-lorsque la majorité absolue de ses membres est présente.
-2 Pour décider de mettre un terme à la charge d’un membre du Conseil
-
-d’Etat, la majorité absolue des membres du Grand Conseil est nécessaire.
-Art. 63
-Publicité
+###### Art. 63
 
 Les séances du Grand Conseil sont publiques.
 
-Seconde
-délibération
+### Seconde délibération
 
-1 Si le Conseil d’Etat s’oppose à une loi ou à un décret législatif, le
+###### Art. 64
 
-Art. 64
-Grand Conseil procède à une seconde délibération.
-2 Le Conseil d’Etat donne son avis dans un délai de trois mois au plus.
+<sup>1</sup> Si le Conseil d’État s’oppose à une loi ou à un décret législatif, le Grand Conseil procède à une seconde délibération.
 
-C. Pouvoir exécutif
-Art. 65
-Conseil d’Etat
+<sup>2</sup> Le Conseil d’État donne son avis dans un délai de trois mois au plus.
 
-1 Le Conseil d’Etat, qui comprend cinq membres, est l’autorité gou-
+## C. Pouvoir exécutif
 
-vernementale et executive du canton.
+### Conseil d’État
 
-31
+###### Art. 65
 
-Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+<sup>1</sup> Le Conseil d’État, qui comprend cinq membres, est l’autorité gouvernementale et executive du canton.
 
-19
+<sup>2</sup> II dirige, selon le principe de la collégialité, les affaires cantonales dans les limites des compétences que lui attribuent la constitution et les lois.
 
-131.229
+### Élection
 
-Garantie et publication des constitutions cantonales
+###### Art. 66
 
-2 II dirige, selon le principe de la collégialité, les affaires cantonales
+<sup>1</sup> Le Conseil d’État est élu en une circonscription unique, selon le système proportionnel.
 
-dans les limites des compétences que lui attribuent la constitution et
-les lois.
-Art. 66
-Election
+<sup>2</sup> La répartition des sièges entre les groupes se fait sur la base d’un quotient, qui s’obtient en divisant la somme des suffrages valables recueillis par chaque groupe par le nombre de sièges à pourvoir, augmenté d’un.
 
-1 Le Conseil d’Etat est élu en une circonscription unique, selon le
+<sup>3</sup> Chaque groupe se voit attribuer un nombre de sièges égal au nombre de fois que le quotient est contenu dans le total de ses suffrages.
 
-système proportionnel.
-2 La répartition des sièges entre les groupes se fait sur la base d’un
+<sup>4</sup>
 
-quotient, qui s’obtient en divisant la somme des suffrages valables
-recueillis par chaque groupe par le nombre de sièges à pourvoir,
-augmenté d’un.
-3 Chaque groupe se voit attribuer un nombre de sièges égal au nombre
+Les sièges non encore attribués sont répartis en divisant le nombre de suffrages obtenus par chaque groupe par le nombre des sièges qui lui ont déjà été attribués, augmenté d’un, et en procédant de la manière suivante:
 
-de fois que le quotient est contenu dans le total de ses suffrages.
-4 Les sièges non encore attribués sont répartis en divisant le nombre de
+- a. le groupe qui obtient le quotient le plus élevé reçoit un siège supplémentaire;
+- b. l’exercice est répété jusqu’à la répartition de tous les sièges.
 
-suffrages obtenus par chaque groupe par le nombre des sièges qui lui
-ont déjà été attribués, augmenté d’un, et en procédant de la manière
-suivante:
-a.
+5 La loi règle les modalités de l’élection dans le cas d’une vacance survenue au cours de la période administrative, en particulier si un groupe ne propose pas de successeur lorsque la liste des candidats est épuisée.
 
-le groupe qui obtient le quotient le plus élevé reçoit un siège
-supplémentaire;
+###### Art. 67[^37]
 
-b.
+### Séances
 
-l’exercice est répété jusqu’à la répartition de tous les sièges.
+###### Art. 68
 
-5 La loi règle les modalités de l’élection dans le cas d’une vacance
+Les séances du Conseil d’État ne sont pas publiques, sauf dans les cas prévus par la loi.
 
-survenue au cours de la période administrative, en particulier si un
-groupe ne propose pas de successeur lorsque la liste des candidats est
-épuisée.
-Art. 6732
-Art. 68
-Séances
+### Organisation
 
-Les séances du Conseil d’Etat ne sont pas publiques, sauf dans les cas
-prévus par la loi.
-Art. 69
+###### Art. 69
 
-Organisation
+<sup>1</sup> Le Conseil d’État désigne chaque année parmi ses membres un président et un vice-président. Ceux-ci ne sont pas immédiatement rééligibles.
 
-1 Le
+<sup>2</sup> Toute décision du Conseil d’État est prise à la majorité absolue de ses membres; toute révocation, suspension ou modification d’actes individuels et concrets est décidée à la majorité de quatre voix au moins.
 
-Conseil d’Etat désigne chaque année parmi ses membres un
-président et un vice-président. Ceux-ci ne sont pas immédiatement
-rééligibles.
+<sup>3</sup> Les Conseillers d’État ne peuvent s’abstenir de voter.
 
-2 Toute décision du Conseil d’Etat est prise à la majorité absolue de
+<sup>4</sup> Le Conseil d’État organise et exerce son activité par l’intermédiaire des Départements et des autres instances subordonnées.
 
-ses membres; toute révocation, suspension ou modification d’actes
-individuels et concrets est décidée à la majorité de quatre voix au
-moins.
-32
+<sup>5</sup> La loi règle le droit de recours contre les décisions du Conseil d’État, des Départements et des autres instances subordonnées.
 
-20
+### Compétences
 
-Abrogé en votation populaire du 9 fév. 2014, avec effet au 1er mars 2015. Garantie de
-l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+###### Art. 70
 
-République et canton du Tessin. Constitution
+Le Conseil d’État, sous réserve des droits du peuple et du Grand Conseil:
 
-131.229
+- a. planifie l’activité du canton et veille à la réalisation des programmes;
+- b. veille à l’exécution des lois fédérales et cantonales ainsi que des décisions du Grand Conseil; il prend les mesures nécessaires sous forme de décrets d’exécution, de règlements, de résolutions ou d’autres dispositions;
+- c. gère les finances et les biens du canton et présente chaque année les comptes et le budget;
+- d. dirige l’administration cantonale et en rend compte chaque année au Grand Conseil;
+- e. nomme les employés de la fonction publique et les personnes investies d’une charge publique cantonale, à moins que la constitution ou la loi n’en dispose autrement;
+- f. exerce la surveillance sur les autorités des communes et des autres collectivités de droit public et en coordonne l’activité dans les limites fixées par la loi;
+- g. assure l’ordre public;
+- h. représente le canton dans ses rapports avec la Confédération, les autres cantons et toute autre autorité;
+- i. répond aux projets envoyés en consultation par la Confédération et peut soumettre au Grand Conseil ceux qui ont une importance particulière.
 
-3 Les Conseillers d’Etat ne peuvent s’abstenir de voter.
-4 Le Conseil d’Etat organise et exerce son activité par l’intermédiaire
+### Activité législative
 
-des Départements et des autres instances subordonnées.
-5 La loi règle le droit de recours contre les décisions du Conseil d’Etat,
+###### Art. 71
 
-des Départements et des autres instances subordonnées.
-Art. 70
-Compétences
+<sup>1</sup> Le Conseil d’État a le droit d’initiative en matière constitutionnelle et en matière législative.
 
-Le Conseil d’Etat, sous réserve des droits du peuple et du Grand
-Conseil:
-a.
+<sup>2</sup> II peut faire appel à des experts ou à des commissions spéciales et consulter les communes, les partis politiques et d’autres organisations. Toute personne peut présenter des observations.
 
-planifie l’activité du canton et veille à la réalisation des programmes;
+<sup>3</sup> Le Conseil d’État peut retirer un projet dont il est l’auteur avant que le Grand Conseil l’ait adopté définitivement.
 
-b.
+### Présence au Grand Conseil
 
-veille à l’exécution des lois fédérales et cantonales ainsi que
-des décisions du Grand Conseil; il prend les mesures nécessaires sous forme de décrets d’exécution, de règlements, de résolutions ou d’autres dispositions;
+###### Art. 72
 
-c.
+Le Conseil d’État assiste au complet ou en délégation aux séances du Grand Conseil.
 
-gère les finances et les biens du canton et présente chaque année les comptes et le budget;
+## D. Pouvoir judiciaire
 
-d.
+### Tribunaux
 
-dirige l’administration cantonale et en rend compte chaque
-année au Grand Conseil;
+###### Art. 73
 
-e.
+<sup>1</sup> Les tribunaux exercent le pouvoir judiciaire.
 
-nomme les employés de la fonction publique et les personnes
-investies d’une charge publique cantonale, à moins que la
-constitution ou la loi n’en dispose autrement;
+<sup>2</sup> Ils statuent en toute indépendance et sont liés par la loi; ils ne peuvent appliquer des règles cantonales qui seraient contraires au droit fédéral ou à la constitution cantonale.
 
-f.
+### Juridiction
 
-exerce la surveillance sur les autorités des communes et des
-autres collectivités de droit public et en coordonne l’activité
-dans les limites fixées par la loi;
-
-g.
-
-assure l’ordre public;
-
-h.
-
-représente le canton dans ses rapports avec la Confédération,
-les autres cantons et toute autre autorité;
-
-i.
-
-répond aux projets envoyés en consultation par la Confédération et peut soumettre au Grand Conseil ceux qui ont une importance particulière.
-
-Art. 71
-Activité
-législative
-
-1 Le Conseil d’Etat a le droit d’initiative en matière constitutionnelle
-
-et en matière législative.
-II peut faire appel à des experts ou à des commissions spéciales et
-consulter les communes, les partis politiques et d’autres organisations.
-Toute personne peut présenter des observations.
-2
-
-Le Conseil d’Etat peut retirer un projet dont il est l’auteur avant que
-le Grand Conseil l’ait adopté définitivement.
-3
-
-21
-
-131.229
-
-Garantie et publication des constitutions cantonales
-
-Art. 72
-Présence au
-Grand Conseil
-
-Le Conseil d’Etat assiste au complet ou en délégation aux séances du
-Grand Conseil.
-
-D. Pouvoir judiciaire
-Art. 73
-Tribunaux
-
-1 Les tribunaux exercent le pouvoir judiciaire.
-2 Ils statuent en toute indépendance et sont liés par la loi; ils ne peu-
-
-vent appliquer des règles cantonales qui seraient contraires au droit
-fédéral ou à la constitution cantonale.
-Art. 74
-Juridiction
+###### Art. 74
 
 Les tribunaux exercent la juridiction en matière civile, pénale et administrative. Un même tribunal peut exercer plusieurs juridictions.
 
-Tribunaux civils
+### Tribunaux civils
 
-1 La justice civile est rendue par:
+###### Art. 75
 
-Art. 75
-a.
+<sup>1</sup>
 
-les juges de paix;
+La justice civile est rendue par:
 
-b.
+- a. les juges de paix;
+- b. les préteurs (juges de première instance);
+- c. le Tribunal d’appel.
 
-les préteurs (juges de première instance);
+<sup>2</sup> Les conflits en matière de droit commercial, de contrat de travail et de contrat de bail peuvent, en vertu de la loi, être portés devant d’autres tribunaux.
 
-c.
+### Tribunaux pénaux
 
-le Tribunal d’appel.
+###### Art. 76
 
-2 Les conflits en matière de droit commercial, de contrat de travail et
+<sup>1</sup>
 
-de contrat de bail peuvent, en vertu de la loi, être portés devant
-d’autres tribunaux.
-Art. 76
-Tribunaux
-pénaux
+La justice pénale est rendue par:
 
-1 La justice pénale est rendue par:
+- a. le Tribunal pénal de première instance;
+- b. le Tribunal pénal de seconde instance;
+- c. le juge des mineurs.
 
-a.
+<sup>2</sup> La loi règle la participation des jurés.
 
-le Tribunal pénal de première instance;
+<sup>3</sup> La loi peut attribuer à des juges ou à d’autres autorités judiciaires la compétence de statuer en première instance, et à des autorités administratives celle de statuer en matière de contraventions.
 
-b.
+### Tribunaux administratifs
 
-le Tribunal pénal de seconde instance;
+###### Art. 77
 
-c.
+<sup>1</sup>
 
-le juge des mineurs.
+La justice administrative est rendue par:
 
-2 La loi règle la participation des jurés.
-3 La loi peut attribuer à des juges ou à d’autres autorités judiciaires la
-compétence de statuer en première instance, et à des autorités administratives celle de statuer en matière de contraventions.
+- a. le Tribunal administratif;
+- b. le Tribunal des assurances;
+- c. le Tribunal fiscal;
+- d. le Tribunal des expropriations.
+- e.[^38] …
 
-22
+<sup>2</sup> Les décisions de première instance peuvent être prises par des autorités administratives.
 
-République et canton du Tessin. Constitution
+<sup>3</sup> La loi détermine l’autorité qui tranche les conflits de compétence en matière de droit administratif.
 
-131.229
+### Enquêtes judiciaires et accusation publique
 
-Art. 77
-Tribunaux
-administratifs
+###### Art. 78
 
-1 La justice administrative est rendue par:
+La loi confie à des magistrats la tâche de conduire l’enquête judiciaire et de représenter l’accusation publique.
 
-a.
+### Conseil de la magistrature
 
-le Tribunal administratif;
+###### Art. 79
 
-b.
+<sup>1</sup> La surveillance sur les magistrats est exercée par le Conseil de la magistrature qui en réfère au Grand Conseil.
 
-le Tribunal des assurances;
+<sup>2</sup> Le Conseil de la magistrature est composé de sept membres: quatre sont élus par le Grand Conseil et trois par l’assemblée des magistrats qui exercent leur activité à plein temps; la loi règle les modalités de l’élection.
 
-c.
+### Organisation et conditions
 
-le Tribunal fiscal;
+###### Art. 80
 
-d.
+La loi règle l’organisation judiciaire, les compétences, les procédures et fixe les conditions de formation professionnelle ainsi que l’âge maximum des magistrats.
 
-le Tribunal des expropriations.
+### Durée du mandat et élection
 
-e.33 …
-2 Les décisions de première instance peuvent être prises par des autori-
+###### Art. 81
 
-tés administratives.
-3 La loi détermine l’autorité qui tranche les conflits de compétence en
+<sup>1</sup> La durée du mandat des magistrats est de dix ans.[^39]
 
-matière de droit administratif.
-Art. 78
-Enquêtes
-judiciaires et
-accusation
-publique
+<sup>2</sup> Les juges de paix sont élus selon le système majoritaire dans les circonscriptions uninominales et selon le système proportionnel dans les autres.
 
-La loi confie à des magistrats la tâche de conduire l’enquête judiciaire
-et de représenter l’accusation publique.
+<sup>3</sup> La loi règle l’élection des magistrats qui ressortit au Grand Conseil.
 
-Conseil de la
-magistrature
+# Titre IX Révision de la constitution
 
-1 La surveillance sur les magistrats est exercée par le Conseil de la
+## Principe
 
-Art. 79
-magistrature qui en réfère au Grand Conseil.
-2 Le Conseil de la magistrature est composé de sept membres: quatre
+###### Art. 82
 
-sont élus par le Grand Conseil et trois par l’assemblée des magistrats
-qui exercent leur activité à plein temps; la loi règle les modalités de
-l’élection.
-Art. 80
-Organisation et
-conditions
+<sup>1</sup> La constitution peut être révisée en tout temps, totalement ou partiellement.
 
-La loi règle l’organisation judiciaire, les compétences, les procédures
-et fixe les conditions de formation professionnelle ainsi que l’âge
-maximum des magistrats.
-Art. 81
+<sup>2</sup> Les projets de révision totale proposés par le Conseil d’État et le Grand Conseil peuvent contenir au maximum deux variantes par <br>objet.[^40]
 
-Durée du mandat 1 La durée du mandat des magistrats est de dix ans.34
-et élection
-2 Les juges de paix sont élus selon le système majoritaire dans les
+<sup>3</sup> Toute révision de la constitution doit être acceptée en votation populaire.
 
-circonscriptions uninominales et selon le système proportionnel dans
-les autres.
-3 La loi règle l’élection des magistrats qui ressortit au Grand Conseil.
+## Révision totale:
 
-33
-34
+### 1. Proposition
 
-Abrogée en votation populaire du 25 sept. 2005, avec effet au 14 juil. 2006. Garantie de
-l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
-Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 1er janv. 2006.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+###### Art. 83
 
-23
+<sup>1</sup>
 
-131.229
+La révision totale de la constitution peut être demandée par:
 
-Garantie et publication des constitutions cantonales
+- a. le Conseil d’État;
+- b. le Grand Conseil à la majorité de ses membres;
+- c. dix mille citoyens ayant le droit de vote.
 
-Titre IX
+<sup>2</sup> La récolte des signatures doit avoir lieu dans les 100 jours suivant la publication de la demande d’initiative dans la Feuille officielle.[^41]
 
-Révision de la constitution
+### 2. Procédure
 
-Art. 82
-Principe
+###### Art. 84
 
-1 La constitution peut être révisée en tout temps, totalement ou partiel-
+<sup>1</sup> Lorsque la demande émane du peuple ou du Grand Conseil, les citoyens ayant le droit de vote doivent au préalable décider, lors d’une votation unique, s’ils veulent la révision totale et si le projet doit être élaboré par le Grand Conseil ou par une Assemblée constituante.
 
-lement.
-2 Le
+<sup>2</sup> La demande d’initiative populaire tendant à la révision totale peut être retirée jusqu’au moment où a lieu la votation préliminaire.
 
-projet de révision partielle peut contenir au maximum deux
-variantes par objet.
+<sup>3</sup> L’Assemblée constituante est élue dans un délai de six mois, selon les règles prévues pour l’élection du Grand Conseil; elle comprend le même nombre de députés que le Grand Conseil et reste en charge pendant cinq ans au maximum.[^42]
 
-3 Toute révision de la constitution doit être acceptée en votation popu-
+<sup>4</sup> Le Conseil d’État et le Grand Conseil appliquent la procédure prévue pour la législation cantonale.
 
-laire.
-Art. 83
-Révision totale:
-1. Proposition
+## Révision partielle:
 
-1 La révision totale de la constitution peut être demandée par:
+### 1. Proposition[^43]
 
-a.
+### 2. ...
 
-le Conseil d’Etat;
+###### Art. 85
 
-b.
+<sup>1</sup> La révision partielle de la constitution, quand elle est proposée par le Conseil d’État ou par le Grand Conseil, se fait selon la procédure prévu Conseil d’État vue pour la législation cantonale.
 
-le Grand Conseil à la majorité de ses membres;
+<sup>2</sup> La révision partielle de la constitution peut être demandée par dix mille citoyens ayant le droit de vote, selon la procédure réglée par la loi.
 
-c.
+<sup>3</sup> La révision partielle doit se limiter à un domaine de réglementation qui forme une unité; elle peut porter sur plusieurs dispositions.
 
-dix mille citoyens ayant le droit de vote.
+<sup>4</sup> La récolte des signatures doit se faire dans les 100 jours suivant la publication de la demande d’initiative dans la Feuille officielle.[^44]
 
-2 La
+### 3. Recevabilité
 
-récolte des signatures doit avoir lieu dans les soixante jours
-suivant la publication de la demande d’initiative dans la Feuille officielle.
-Art. 84
+###### Art. 86
 
-2. Procédure
+Si le nombre de signatures est atteint, le Grand Conseil examine à titre préliminaire la recevabilité de la demande d’initiative, en vérifiant la conformité au droit supérieur, l’unité de la forme et de la matière et l’exécutabilité, dans l’année suivant la publication de l’aboutissement de la demande dans la Feuille officielle.
 
-1 Lorsque la demande émane du peuple ou du Grand Conseil, les
+### 4. Forme de la demande d’initiative populaire
 
-citoyens ayant le droit de vote doivent au préalable décider, lors d’une
-votation unique, s’ils veulent la révision totale et si le projet doit être
-élaboré par le Grand Conseil ou par une Assemblée constituante.
-2 La demande d’initiative populaire tendant à la révision totale peut
+###### Art. 87
 
-être retirée jusqu’au moment où a lieu la votation préliminaire.
-3 L’Assemblée constituante est élue dans un délai de six mois, selon
+<sup>1</sup> La demande d’initiative populaire peut être présentée sous la forme d’un projet rédigé ou d’une proposition conçue en termes généraux,
 
-les règles prévues pour l’élection du Grand Conseil; elle comprend le
-même nombre de députés que le Grand Conseil et reste en charge
-pendant cinq ans au maximum.35
-4 Le Conseil d’Etat et le Grand Conseil appliquent la procédure prévue
+<sup>2</sup> Dans le premier cas, la demande est soumise au vote populaire; le Grand Conseil peut soumettre simultanément un contre-projet portant sur la même matière.
 
-pour la législation cantonale.
+<sup>3</sup> Dans le second cas, le Grand Conseil doit élaborer, dans le sens de la demande, le projet qui sera soumis au vote populaire; il peut soumettre un contre-projet portant sur la même matière.
 
-35
+<sup>4</sup> L’initiative pour la révision partielle peut être retirée.
 
-24
+### 5. Procédure avec un contreprojet
 
-Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+###### Art. 88
 
-République et canton du Tessin. Constitution
+Si le Grand Conseil oppose un contre-projet à la demande d’initiative populaire pour la révision partielle, les citoyens ayant le droit de vote doivent décider, lors d’une votation unique, s’ils préfèrent la demande d’initiative ou le contre-projet au droit en vigueur; ils peuvent aussi accepter ou rejeter les deux propositions et exprimer leur préférence pour le cas où la demande d’initiative et le contre-projet sont tous les deux acceptés.
 
-131.229
+## Délais
 
-Art. 85
-Révision
-partielle:
-1. à l’initiative
-du Conseil
-d’Etat ou du
-Grand Conseil
-2. à l’initiative
-du peuple
+###### Art. 89
 
-1 La révision partielle de la constitution, quand elle est proposée par le
+<sup>1</sup> Dans le cas d’une révision totale, l’autorité désignée doit préparer le projet dans les cinq ans suivant la publication des résultats de la votation préliminaire dans la Feuille officielle.
 
-Conseil d’Etat ou par le Grand Conseil, se fait selon la procédure
-prévu Conseil d’Etat vue pour la législation cantonale.
-2 La révision partielle de la constitution peut être demandée par dix
+<sup>2</sup> Dans le cas d’une révision partielle, le Grand Conseil doit conclure les délibérations dans les 18 mois suivant la publication de l’aboutissement de la demande d’initiative populaire dans la Feuille officielle ou suivant la présentation du message du Conseil d’État.[^45]
 
-mille citoyens ayant le droit de vote, selon la procédure réglée par la
-loi.
-3 La révision partielle doit se limiter à un domaine de réglementation
+## Votations
 
-qui forme une unité; elle peut porter sur plusieurs dispositions.
-4 La récolte des signatures doit se faire dans les soixante jours suivant
+###### Art. 90
 
-la publication de la demande d’initiative dans la Feuille officielle.
-Art. 86
-3. Recevabilité
+<sup>1</sup> La votation préliminaire sur la demande d’initiative pour la révision totale de la constitution doit avoir lieu dans les soixante jours suivant la publication de l’aboutissement de la demande dans la Feuille officielle.
 
-Si le nombre de signatures est atteint, le Grand Conseil examine à titre
-préliminaire la recevabilité de la demande d’initiative, en vérifiant la
-conformité au droit supérieur, l’unité de la forme et de la matière et
-l’exécutabilité, dans l’année suivant la publication de l’aboutissement
-de la demande dans la Feuille officielle.
+<sup>2</sup> Les autres votations en matière de révision de la constitution doivent avoir lieu dans les soixante jours suivant la conclusion des délibérations du Grand Conseil ou de l’Assemblée constituante.
 
-4. Forme de la
-demande
-d’initiative
-populaire
+<sup>3</sup> La votation sur l’initiative pour la révision partielle doit en tout cas avoir lieu dans les deux ans suivant la publication de l’aboutissement de la demande dans la Feuille officielle.
 
-1 La demande d’initiative populaire peut être présentée sous la forme
+# Titre X Dispositions transitoires et finales
 
-Art. 87
-d’un projet rédigé ou d’une proposition conçue en termes généraux,
-2 Dans le premier cas, la demande est soumise au vote populaire; le
+## Entrée en vigueur
 
-Grand Conseil peut soumettre simultanément un contre-projet portant
-sur la même matière.
-3 Dans le second cas, le Grand Conseil doit élaborer, dans le sens de la
+###### Art. 91
 
-demande, le projet qui sera soumis au vote populaire; il peut soumettre
-un contre-projet portant sur la même matière.
-4 L’initiative pour la révision partielle peut être retirée.
+<sup>1</sup> La constitution entre en vigueur le 1<sup>er</sup> janvier de l’année suivant celle où le peuple l’a acceptée.
 
-Art. 88
-5. Procédure
-avec un contreprojet
+<sup>2</sup> Dès cette date, la constitution de la République et Canton du Tessin du 4 juillet 1830, révisée le 29 octobre 1967, est abrogée.
 
-Si le Grand Conseil oppose un contre-projet à la demande d’initiative
-populaire pour la révision partielle, les citoyens ayant le droit de vote
-doivent décider, lors d’une votation unique, s’ils préfèrent la demande
-d’initiative ou le contre-projet au droit en vigueur; ils peuvent aussi
-accepter ou rejeter les deux propositions et exprimer leur préférence
-pour le cas où la demande d’initiative et le contre-projet sont tous les
-deux acceptés.
+## Validité du droit en vigueur
 
-25
+###### Art. 92
 
-131.229
+<sup>1</sup> Le droit en vigueur reste applicable. Les dispositions qui dérogent à la constitution sont abrogées.
 
-Garantie et publication des constitutions cantonales
+<sup>2</sup> Les dispositions adoptées selon une procédure que la constitution ne prévoit plus restent en vigueur. Leur modification suit les règles de la nouvelle procédure.
 
-Art. 89
-Délais
+## Nouveau droit
 
-1 Dans le cas d’une révision totale, l’autorité désignée doit préparer le
+###### Art 93
 
-projet dans les cinq ans suivant la publication des résultats de la votation préliminaire dans la Feuille officielle.
-2 Dans le cas d’une révision partielle, le Grand Conseil doit conclure
+<sup>1</sup> L’adaptation du droit à la constitution est réalisée dans les cinq ans suivant l’entrée en vigueur de celle-ci.
 
-les délibérations dans les 18 mois suivant la publication de
-l’aboutissement de la demande d’initiative populaire dans la Feuille
-officielle ou suivant la présentation du message du Conseil d’Etat.36
-Art. 90
-Votations
+<sup>2</sup> Dans l’année suivant l’entrée en vigueur de la constitution, le Conseil d’État présente au Grand Conseil un rapport sur les modifications législatives nécessaires. Le Grand Conseil en délibère.
 
-1 La votation préliminaire sur la demande d’initiative pour la révision
+## Initiatives populaires et référendums facultatifs
 
-totale de la constitution doit avoir lieu dans les soixante jours suivant
-la publication de l’aboutissement de la demande dans la Feuille officielle.
-2 Les autres votations en matière de révision de la constitution doivent
+###### Art 94
 
-avoir lieu dans les soixante jours suivant la conclusion des délibérations du Grand Conseil ou de l’Assemblée constituante.
-3 La votation sur l’initiative pour la révision partielle doit en tout cas
-avoir lieu dans les deux ans suivant la publication de l’aboutissement
-de la demande dans la Feuille officielle.
+Les initiatives déposées avant l’entrée en vigueur de la constitution et les référendums demandés contre des lois et des décrets législatifs adoptés avant l’entrée en vigueur de la constitution sont régis par l’ancien droit.
 
-Titre X
+## Autorités et magistrats
 
-Dispositions transitoires et finales
+###### Art 95
 
-Art. 91
-Entrée en
-vigueur
+L’ancien droit régit la durée du mandat des autorités et des magistrats, ainsi que la procédure de leur remplacement, jusqu’à l’expiration de cette durée.
 
-1 La constitution entre en vigueur le 1er janvier de l’année suivant celle
+## Disposition transitoire ad art. 9a
 
-où le peuple l’a acceptée.
-2 Dès cette date, la constitution de la République et Canton du Tessin
+###### Art 96[^46]
 
-du 4 juillet 1830, révisée le 29 octobre 1967, est abrogée.
-Art. 92
-Validité du droit
-en vigueur
+L’art. 9*a* entre en vigueur en même temps que la loi d’application.
 
-1 Le droit en vigueur reste applicable. Les dispositions qui dérogent à
+# Disposition transitoire[^47]
 
-la constitution sont abrogées.
-2 Les dispositions adoptées selon une procédure que la constitution ne
+Les modifications de lois rendues nécessaires par le nouvel art. 13, al. 3, et la modification de l’art. 14, al. 1, let. a, de la constitution entrent en vigueur au plus tard le 1<sup>er</sup> janvier 2016.
 
-prévoit plus restent en vigueur. Leur modification suit les règles de la
-nouvelle procédure.
+# Index des matières
 
-36
-
-26
-
-Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
-Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
-
-République et canton du Tessin. Constitution
-
-131.229
-
-Art 93
-Nouveau droit
-
-1 L’adaptation du droit à la constitution est réalisée dans les cinq ans
-
-suivant l’entrée en vigueur de celle-ci.
-2 Dans l’année suivant l’entrée en vigueur de la constitution, le Con-
-
-seil d’Etat présente au Grand Conseil un rapport sur les modifications
-législatives nécessaires. Le Grand Conseil en délibère.
-Art 94
-Initiatives
-populaires et
-référendums
-facultatifs
-
-Les initiatives déposées avant l’entrée en vigueur de la constitution et
-les référendums demandés contre des lois et des décrets législatifs
-adoptés avant l’entrée en vigueur de la constitution sont régis par
-l’ancien droit.
-Art 95
-
-Autorités et
-magistrats
-
-L’ancien droit régit la durée du mandat des autorités et des magistrats,
-ainsi que la procédure de leur remplacement, jusqu’à l’expiration de
-cette durée.
-Art 9637
-
-Disposition
-transitoire ad
-art. 9a
-
-L’art. 9a entre en vigueur en même temps que la loi d’application.
-
-Disposition transitoire38
-Les modifications de lois rendues nécessaires par le nouvel art. 13, al.
-3, et la modification de l’art. 14, al. 1, let. a, de la constitution entrent
-en vigueur au plus tard le 1er janvier 2016.
-
-37
-38
-
-Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
-Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015.
-Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383).
-
-27
-
-131.229
-
-Garantie et publication des constitutions cantonales
-
-Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution.
-Amnistie 59o
+
+**Amnistie** 59<sup>o</sup>
+
 Administration
-– dirigée par le Conseil d’Etat 70d
-– examen annuel par le Grand Conseil 59g
+
+- [tab] – dirigée par le Conseil d’État 70<sup>d</sup>
+- [tab] – examen annuel par le Grand Conseil 59<sup>g</sup>
+
 Armoiries 3
+
 Autorité/s
-– comunales 17
-– eligibilité à une autorité cantonale ou
-communale 29
-– exclusion et/ou récusations des membres d’
-55
-– gouvernementale et exécutive 65–72
-– incompatibilités pour les membres des 54
-– judiciaires 73–81
-– législative du canton 57–64
-– mandats 50
-– séparations des pouvoirs 51
-– tâches 34, 56
+
+- [tab] – comunales 17
+- [tab] – eligibilité à une autorité cantonale ou communale 29
+- [tab] – exclusion et/ou récusations des membres d’ 55
+- [tab] – gouvernementale et exécutive 65–72
+- [tab] – incompatibilités pour les membres des 54
+- [tab] – judiciaires 73–81
+- [tab] – législative du canton 57–64
+- [tab] – mandats 50
+- [tab] – séparations des pouvoirs 51
+- [tab] – tâches 34, 56
+
 Bourgeoisie 22, 23
+
 Buts
-– cantonaux 4
-– sociaux 14, 50
+
+- [tab] – cantonaux 4
+- [tab] – sociaux 14, 50
+
 Canton 1
-– armoiries 3
-– buts sociaux 14
-– capitale 5
-– coopération transfrontalière 49, 50
-– districts 21
-– droit de cité cantonal 11
-– fusion des communes 202
-– rapports avec la Confédération et les
-cantons 47, 50
-– souveraineté 21
-– tâches publiques 15, 23
-– vote 22
+
+- [tab] – armoiries 3
+- [tab] – buts sociaux 14
+- [tab] – capitale 5
+- [tab] – coopération transfrontalière 49, 50
+- [tab] – districts 21
+- [tab] – droit de cité cantonal 11
+- [tab] – fusion des communes 20<sup>2</sup>
+- [tab] – rapports avec la Confédération et les cantons 47, 50
+- [tab] – souveraineté 2<sup>1</sup>
+- [tab] – tâches publiques 15, 23
+- [tab] – vote 2<sup>2</sup>
+
 Capitale 5
+
 Charge publique
-– Conseil d’Etat 66
-– délibérations 62
-– députés au Conseil des Etats 48
-– devoir d’accepter 33
-– éligibilité 29
-– Grand Conseil 57, 58
-– incompatibilités 54
-– membres de la Municipalité et du Conseil
-communal 17, 18
-– nomination par le Conseil d’Etat 70e
-– non remplie 591n
+
+- [tab] – Conseil d’État 66
+- [tab] – délibérations 62
+- [tab] – députés au Conseil des États 48
+- [tab] – devoir d’accepter 33
+- [tab] – éligibilité 29
+- [tab] – Grand Conseil 57, 58
+- [tab] – incompatibilités 54
+- [tab] – membres de la Municipalité et du Conseil communal 17, 18
+- [tab] – nomination par le Conseil d’État 70e
+- [tab] – non remplie 59<sup>1n</sup>
+
 Cf. aussi autorité
 
-28
-
 Circonscription/s 35, 58, 66, 81
+
 Clause d’urgence 43
-Collectivités de droit publique 16, 19, 23,
-24
-- surveillance 23, 70f
+
+Collectivités de droit publique 16, 19, 23, 24
+
+- [tab] - surveillance 23, 70f
+
 Commerce
-– garantie de l’activité économique 8i
+
+- [tab] – garantie de l’activité économique 8<sup>i</sup>
+
 Comptes publiques
-– du canton 591e, 70c
+
+- [tab] – du canton 59<sup>1e</sup>, 70c
+
 Commune/s
-– Assemblée de commune 17
-– autonomie 162
-– bourgeoisie 22
-– collaboration et solidarité entre les 152, 19,
-22
-– collaboration intercommunale 19
-– collectivité de droit public 161
-– Conseil communal 171
-– demande d’initiative en matière législative
-411
-– droit de cité communal 11
-– élection par le peuple 353
-– éligibilité à une autorité communale 292
-– frontières 204
-– fusion et division 20
-– garantie de l’existence 161
-– organisation 17, 18
-– référendum 42
-– tâches publiques 15, 163
-Communautés religieuses 24
-Conseil des Etats
-– élection des député(e)s 35, 48
-– incompatibilités 54
+
+- [tab] – Assemblée de commune 17
+- [tab] – autonomie 16<sup>2</sup>
+- [tab] – bourgeoisie 22
+- [tab] – collaboration et solidarité entre les 15<sup>2,</sup>19, 22
+- [tab] – collaboration intercommunale 19
+- [tab] – collectivité de droit public 16<sup>1</sup>
+- [tab] – Conseil communal 17<sup>1</sup>
+- [tab] – demande d’initiative en matière législative 41<sup>1</sup>
+- [tab] – droit de cité communal 11
+- [tab] – élection par le peuple 35<sup>3</sup>
+- [tab] – éligibilité à une autorité communale 29<sup>2</sup>
+- [tab] – frontières 20<sup>4</sup>
+- [tab] – fusion et division 20
+- [tab] – garantie de l’existence 16<sup>1</sup>
+- [tab] – organisation 17, 18
+- [tab] – référendum 42
+- [tab] – tâches publiques 15, 16<sup>3</sup>
+
+**Communautés religieuses**24
+
+Conseil des États
+
+- [tab] – élection des député(e)s 35, 48
+- [tab] – incompatibilités 54
+
 Conseil national
-– élection 35, 48
-– incompatibilités 54
-Conseil d’Etat 65–72
-– création de syndicats intercommunaux 192
-– favoriser la fusion des communes 202
-– fixation salaire minimal 133
-– inéligibilité 29a
-– organisation 69
-– relations avec les député(e)s tessinois(e)s
-472
-– révocation 29a
-– rôle lors d’une révision de la constitution
-83– 85, 89, 93
-– surveillance par le Grand Conseil 572,
-591e, 591g,
 
-République et canton du Tessin. Constitution
+- [tab] – élection 35, 48
+- [tab] – incompatibilités 54
 
-131.229
+**Conseil d’État** 65–72
 
-– séances 68
-Cf. aussi Election/s, Incompatibilités
+- [tab] – création de syndicats intercommunaux 19<sup>2</sup>
+- [tab] – favoriser la fusion des communes 20<sup>2</sup>
+- [tab] – fixation salaire minimal 13<sup>3</sup>
+- [tab] – inéligibilité 29*a*
+- [tab] – organisation 69
+- [tab] – relations avec les député(e)s tessinois(e)s 47<sup>2</sup>
+- [tab] – révocation 29*a*
+- [tab] – rôle lors d’une révision de la constitution 83– 85, 89, 93
+- [tab] – surveillance par le Grand Conseil 57<sup>2</sup>, 59<sup>1e</sup>, 59<sup>1g</sup>,
+- [tab] – séances 68
+
+Cf. aussi Élection/s, Incompatibilités
+
 Constitution
-– droits fondamentaux et devoirs 6–12
-– fédérale 12, 591
-– révision (partielle) de la 82–90
+
+- [tab] – droits fondamentaux et devoirs 6–12
+- [tab] – fédérale 1<sup>2</sup>, 59<sup>1</sup>
+- [tab] – révision (partielle) de la 82–90
+
 Constitution cantonale
-– contre-projet 88
-– initiative populaire 87
-– modification 82
-– révision partielle 85
-– révision totale 83, 84
-– recevabilité 86
-– votations 90
+
+- [tab] – contre-projet 88
+- [tab] – initiative populaire 87
+- [tab] – modification 82
+- [tab] – révision partielle 85
+- [tab] – révision totale 83, 84
+- [tab] – recevabilité 86
+- [tab] – votations 90
+
 Culte
-– visage 9a
+
+- [tab] – visage 9*a*
+
 Devoir/s
-– citoyen/ne 12
-– politiques 27ss, 32, 33
-Districts 21
+
+- [tab] – citoyen/ne 12
+- [tab] – politiques 27ss, 32, 33
+
+**Districts** 21
+
 Droit/s
-– cité communal et cantonal
-– acquisition ordinaire 111
-– acquisition facilitée 112
-– économiques 8i
-– enseignement dans une école privée 8m
-– fondamentaux
-– dignité humaine 6
-– égalité 7
-– individuels 8
-– liberté personnelle 9
-– formation scolaire 13
-– inviolable à la défense 10
-– logis 13
-– politiques 17, 27–29
-– politiques des tessinois de l’étranger 30
-– protection judiciaire 10
-– sociaux 13
-– vote cantonal 28
-Egalité 7
-Egalité des changes 43
-Eglise/s 24
-– autres communautés religieuses 242
-– protection des convictions religieuses 71
-Cf. aussi religion
-Election/s
-– Assemblée constituante 843
-– Conseil de la magistrature 79
-– députés au Conseil des Etats et au Conseil
-national 35, 48
-– fréquence 52
-– Grand Conseil 35, 52, 58
-– juges de paix 81
-– Municipalité et Conseil communal 18
-– par le Grand Conseil 36
-– par le peuple 35
 
-– procédure 45
-Eligibilité 29
-Employé(e)s de la fonction publique
-– incompatibilités 54
-– nomination 58
-– salaire 591
+- [tab] – cité communal et cantonal
+  - [tab] – acquisition ordinaire 11<sup>1</sup>
+  - [tab] – acquisition facilitée 11<sup>2</sup>
+- [tab] – économiques 8<sup>i</sup>
+- [tab] – enseignement dans une école privée 8<sup>m</sup>
+- [tab] – fondamentaux
+  - [tab] – dignité humaine 6
+  - [tab] – égalité 7
+  - [tab] – individuels 8
+  - [tab] – liberté personnelle 9
+- [tab] – formation scolaire 13
+- [tab] – inviolable à la défense 10
+- [tab] – logis 13
+- [tab] – politiques 17, 27–29
+- [tab] – politiques des tessinois de l’étranger 30
+- [tab] – protection judiciaire 10
+- [tab] – sociaux 13
+- [tab] – vote cantonal 28
+
+**Égalité**7
+
+**Égalité des changes**4<sup>3</sup>
+
+**Église/s**24
+
+- [tab] – autres communautés religieuses 24<sup>2</sup>
+- [tab] – protection des convictions religieuses 7<sup>1</sup>
+- [tab] Cf. aussi religion
+
+Élection/s
+
+- [tab] – Assemblée constituante 84<sup>3</sup>
+- [tab] – Conseil de la magistrature 79
+- [tab] – députés au Conseil des États et au Conseil national 35, 48
+- [tab] – fréquence 52
+- [tab] – Grand Conseil 35, 52, 58
+- [tab] – juges de paix 81
+- [tab] – Municipalité et Conseil communal 18
+- [tab] – par le Grand Conseil 36
+- [tab] – par le peuple 35
+- [tab] – procédure 45
+
+**Éligibilité** 29
+
+**Employé(e)s de la fonction publique**
+
+- [tab] – incompatibilités 54
+- [tab] – nomination 58
+- [tab] – salaire 59<sup>1</sup>
+
 Environnement Préambule, 4, 14
+
 Exclusion
-– droits politiques 272
-– égilibilité 39
-– récusation des membres d’autorité 55
-Feuille officielle
-– actes à publier dans la 37, 38, 42, 44, 46,
-83, 85, 86, 89, 90
-Fonction publique
-– procédure d’élection 362
-Frein à l’endettement 34ter
+
+- [tab] – droits politiques 27<sup>2</sup>
+- [tab] – égilibilité 39
+- [tab] – récusation des membres d’autorité 55
+
+**Feuille officielle**
+
+- [tab] – actes à publier dans la 37, 38, 42, 44, 46, 83, 85, 86, 89, 90
+
+**Fonction publique**
+
+- [tab] – procédure d’élection 362
+
+Frein à l’endettement 34<sup>ter</sup>
+
 Garantie
-– autonomie des communes 16
-– droit d’initiative et de référendum 174
-– droits individuels et sociaux 4, 8
-Grâce 59o
-Grand Conseil 57
-– compétences 20, 59
-– convocation en séance 60
-– décisions lors de lois et décrets urgents 43
-– délibérations 62, 64
-– élection du 35, 52, 58
-– éligibilité 29
-– élu par le 36
-– incompatibilité 54
-– inéligibilité 29a
-– président(e) du 61
-– nombre de membres 57
-– révocation 29a
-– séances publiques 63
-– siège 5
-– tâches et rôle lors d’une initiative 37–41
-Impôts 59d
+
+- [tab] – autonomie des communes 16
+- [tab] – droit d’initiative et de référendum 17<sup>4</sup>
+- [tab] – droits individuels et sociaux 4, 8
+
+**Grâce** 59<sup>o</sup>
+
+**Grand Conseil** 57
+
+- [tab] – compétences 20, 59
+- [tab] – convocation en séance 60
+- [tab] – décisions lors de lois et décrets urgents 43
+- [tab] – délibérations 62, 64
+- [tab] – élection du 35, 52, 58
+- [tab] – éligibilité 29
+- [tab] – élu par le 36
+- [tab] – incompatibilité 54
+- [tab] – inéligibilité 29*a*
+- [tab] – président(e) du 61
+- [tab] – nombre de membres 57
+- [tab] – révocation 29*a*
+- [tab] – séances publiques 63
+- [tab] – siège 5
+- [tab] – tâches et rôle lors d’une initiative 37–41
+
+**Impôts** 59<sup>d</sup>
+
 Incompatibilité/s
-– de fonctions 54
-Inéligibilité 29a, 352, 482
+
+- [tab] – de fonctions 54
+
+**Inéligibilité**29*a,*35<sup>2</sup>, 48<sup>2</sup>
+
 Information
-– liberté d’ 8c
-– faciliter l’ 142
-– forme de la demande d’ 39
-– fournis par les autorités 56
-– votations 34
+
+- [tab] – liberté d’ 8<sup>c</sup>
+- [tab] – faciliter l’ 14<sup>2</sup>
+- [tab] – forme de la demande d’ 39
+- [tab] – fournis par les autorités 56
+- [tab] – votations 34
+
 Initiative/s
-– constitutionnelle 592, 711
-– contre-projet du Grand conseil 40
-– demande d’ 28
-– garantie du droit d’ 174, 282
-– législative 37, 41, 71
 
-29
+- [tab] – constitutionnelle 59<sup>2</sup>, 71<sup>1</sup>
+- [tab] – contre-projet du Grand conseil 40
+- [tab] – demande d’ 28
+- [tab] – garantie du droit d’ 17<sup>4</sup>, 28<sup>2</sup>
+- [tab] – législative 37, 41, 71
+- [tab] – populaires et référendum 35–46
+- [tab] – recevabilité 38
+- [tab] – votations 46
 
-131.229
-– populaires et référendum 35–46
-– recevabilité 38
-– votations 46
 Inviolabilité
-– droit individuel à la défense 10
-– secret de vote 31
+
+- [tab] – droit individuel à la défense 10
+- [tab] – secret de vote 31
+
 Instruction publique
-– garantie de l’– 14f
-– formation scolaire gratuite 132
+
+- [tab] – garantie de l’– 14<sup>f</sup>
+- [tab] – formation scolaire gratuite 13<sup>2</sup>
+
 Juges
-– élection 81
-– juges d’instruction 361
-– rémunération 591l
-– surveillance 79
-– organisation et conditions de formation
-professionnelle 80
-– paix 352, 81
-Cf. aussi Eligibilité, Incompatibilité,
+
+- [tab] – élection 81
+- [tab] – juges d’instruction 36<sup>1</sup>
+- [tab] – rémunération 59<sup>1</sup>*<sup>l</sup>*
+- [tab] – surveillance 79
+- [tab] – organisation et conditions de formation professionnelle 80
+- [tab] – paix 35<sup>2</sup>, 81
+
+Cf. aussi Éligibilité, Incompatibilité,
+
 Prêteurs, Tribunaux
-Liberté/s
-– fondamentales v. Préambule
-– individuelles 4, 8–11, 31
+
+**Liberté/s**
+
+- [tab] – fondamentales v. Préambule
+- [tab] – individuelles 4, 8–11, 31
+
 Cf. aussi Droits
+
 Magistrature
-– âge maximum des magistrats 80
-– élection par le Grand Conseil 291g
-– incompatibilités 54
-– rémunération 59
-– tâches 78
-– surveillance 79
-– nomination, élection 81
-– sous l’ancien droit 95
+
+- [tab] – âge maximum des magistrats 80
+- [tab] – élection par le Grand Conseil 29<sup>1g</sup>
+- [tab] – incompatibilités 54
+- [tab] – rémunération 59
+- [tab] – tâches 78
+- [tab] – surveillance 79
+- [tab] – nomination, élection 81
+- [tab] – sous l’ancien droit 95
+
 Cf. aussi Tribunal
+
 Municipalité
-– autorité, organisation 17
-– compétences, composition 18, 35
-– durée de fonction 18
-– élections et durée du mandat 18
-– élue par le peuple de la commune 353
-– inéligibilité 29a
-– révocation 282, 29a, 45, 463
+
+- [tab] – autorité, organisation 17
+- [tab] – compétences, composition 18, 35
+- [tab] – durée de fonction 18
+- [tab] – élections et durée du mandat 18
+- [tab] – élue par le peuple de la commune 35<sup>3</sup>
+- [tab] – inéligibilité 29*a*
+
+– révocation 28<sup>2</sup>, 29*a*, 45, 46<sup>3</sup>
+
 Cf. aussi Commune
+
 Nomination/s
-– assemblée constituante 843
-– employé(e)s de la fonction publique 70e
-– juges de paix 81
-– par le Grand Conseil 591m
-– présidence du Grand Conseil 61
-– présidence du Conseil d’Etat 691
-Cf. aussi Election/s
-Ordre pubic 70g
+
+- [tab] – assemblée constituante 84<sup>3</sup>
+- [tab] – employé(e)s de la fonction publique 70<sup>e</sup>
+- [tab] – juges de paix 81
+- [tab] – par le Grand Conseil 59<sup>1m</sup>
+- [tab] – présidence du Grand Conseil 61
+- [tab] – présidence du Conseil d’État 69<sup>1</sup>
+
+Cf. aussi Élection/s
+
+**Ordre pubic**70<sup>g</sup>
+
 Organisations
-– économiques 26
-– professionnelles 26
+
+- [tab] – économiques 26
+- [tab] – professionnelles 26
+
 Parenté
 
-30
-
-Garantie et publication des constitutions cantonales
-
 – incompatibilités liées à la 54
+
 Partis
-– consultation des 712
-– rôle public des partis politiques 25, 712
-– système proportionnel 58
+
+- [tab] – consultation des 71<sup>2</sup>
+- [tab] – rôle public des partis politiques 25, 71<sup>2</sup>
+- [tab] – système proportionnel 58
+
 Peine
-– mort 63
+
+- [tab] – mort 63
+
 Pétition
-– droit 8l
+
+- [tab] – droit 8<sup>l</sup>
+
 Peuple 2, 33, 35, 42, 51, 70, 84
-Cf. aussi Elections, Votations
+
+Cf. aussi Élections, Votations
+
 Préteurs
-– élection 36
-– justice civile 75
-Proportionalité
-– Conseil de l’Etat 66
-– Grand Conseil 58
-– magistrats 81
-– Municipalité, Conseil comunal 18
-– respect du principe de la 83
+
+- [tab] – élection 36
+- [tab] – justice civile 75
+
+**Proportionalité**
+
+- [tab] – Conseil de l’État 66
+- [tab] – Grand Conseil 58
+- [tab] – magistrats 81
+- [tab] – Municipalité, Conseil comunal 18
+- [tab] – respect du principe de la 8<sup>3</sup>
+
 Protection
-– dignité humaine 6
-– données personnelles 82d
-– enfants 132
-– judiciaire 10
-– sphère privée 82d
-– valeurs environnementales,
-l’environnement naturel 4, 141i
+
+- [tab] – dignité humaine 6
+- [tab] – données personnelles 8<sup>2d</sup>
+- [tab] – enfants 13<sup>2</sup>
+- [tab] – judiciaire 10
+- [tab] – sphère privée 8<sup>2d</sup>
+- [tab] – valeurs environnementales, l’environnement naturel 4, 14<sup>1</sup><sup>i</sup>
+
 Cf. aussi Droits
+
 Rapport/s
-– Confédération et cantons 471, 70h
-– Conseil d’Etat
-– Conseil d’Etat au Grand Conseil 591g, h,
-70d
-– député(e)s aux Chambres fédérales 472
-– Grand Conseil et Conseil d’Etat 53
-– lors d’une modification de la constitution
-93
+
+- [tab] – Confédération et cantons 47<sup>1</sup><sub>,</sub>70h
+- [tab] – Conseil d’État
+- [tab] – Conseil d’État au Grand Conseil 59<sup>1g, h</sup>, 70<sup>d</sup>
+- [tab] – député(e)s aux Chambres fédérales 47<sup>2</sup>
+- [tab] – Grand Conseil et Conseil d’État 53
+- [tab] – lors d’une modification de la constitution 93
+
 Référendum
-– dépense soumise à 591q
-– droit d’initiative 174, 282, 591r
-– facultatif 42, 45, 94
-– votation sur 46
+
+- [tab] – dépense soumise à 59<sup>1q</sup>
+- [tab] – droit d’initiative 17<sup>4</sup>, 28<sup>2,</sup>59<sup>1r</sup>
+- [tab] – facultatif 42, 45, 94
+- [tab] – votation sur 46
+
 Régime financier
-– frein à l’endettement 34ter
-– principes 34bis
-Religion 71, 24
-– liberté de 82b
-– liberté des parents en matière d’éducation
-religieuse 82m
+
+- [tab] – frein à l’endettement34<sup>ter</sup>
+- [tab] – principes 34<sup>bis</sup>
+
+Religion 7<sup>1</sup>, 24
+
+- [tab] – liberté de 8<sup>2b</sup>
+- [tab] – liberté des parents en matière d’éducation religieuse 8<sup>2m</sup>
+
 Révision de la constitution
-– totale 82, 83, 84, 89, 90
-– partielle 821, 85, 874, 88, 892, 903, 592,
-– Assemblée constituante 84
-– contre-projet 88
 
-République et canton du Tessin. Constitution
+- [tab] – totale 82, 83, 84, 89, 90
+- [tab] – partielle 82<sup>1</sup>, 85, 87<sup>4</sup>, 88, 89<sup>2</sup>, 90<sup>3</sup>, 59<sup>2</sup>,
+- [tab] – Assemblée constituante 84
+- [tab] – contre-projet 88
+- [tab] – délais 89
+- [tab] – recevabilité, forme 86, 87
+- [tab] – votations 90
 
-– délais 89
-– recevabilité, forme 86, 87
-– votations 90
 Cf. aussi Constitution
+
 Révocation
-– Conseil d’Etat 282, 29a , 44, 45, 46
-– Grand Conseil 29a
-– Municipalité 282, 29a, 45, 463
-Salaire minimal 133
-– minimal 133
-– sous-enchère salariale 502
-Service public 153
+
+- [tab] – Conseil d’État 28<sup>2</sup>, 29*a* , 44, 45, 46
+- [tab] – Grand Conseil 29*a*
+- [tab] – Municipalité 28<sup>2,</sup>29*a*, 45, 46<sup>3</sup>
+
+**Salaire minimal**13<sup>3</sup>
+
+- [tab] – minimal13<sup>3</sup>
+- [tab] – sous-enchère salariale50<sup>2</sup>
+
+Service public 15<sup>3</sup>
+
 Surveillance
-– haute du Grand Conseil 572
-– magistrat 791
-– par le canton 23
-– par le Conseil d’Etat 70f
-Syndicats 82f, 26
-– intercommunaux 19, 23
-Torture 63
+
+- [tab] – haute du Grand Conseil 57<sup>2</sup>
+- [tab] – magistrat 79<sup>1</sup>
+- [tab] – par le canton 23
+- [tab] – par le Conseil d’État 70<sup>f</sup>
+
+Syndicats 8<sup>2f</sup>, 26
+
+- [tab] – intercommunaux 19, 23
+
+Torture 6<sup>3</sup>
+
 Tribunal/-aux 73–81
-– civils 75
-– droit de s’adresser à un tribunal 93
-– enquêtes judiciaires, accusation publique
-78
-– juridiction 73, 74
-– justice administrative 77
-– pénaux 76
 
-131.229
-– surveillance 79
+- [tab] – civils 75
+- [tab] – droit de s’adresser à un tribunal 9<sup>3</sup>
+- [tab] – enquêtes judiciaires, accusation publique 78
+- [tab] – juridiction 73, 74
+- [tab] – justice administrative 77
+- [tab] – pénaux 76
+- [tab] – surveillance 79
+
 Cf. aussi Juge/s
+
 Visage
-– interdiction de se dissimuler 9a
+
+- [tab] – interdiction de se dissimuler 9*a*
+
 Votation/s - Vote
-– concernant la constitution 90
-– devoir de vote 32
-– droit de vote 28
-– facilité de vote 342
-– information sur les objets des 341
-– législatives 46
-– secret de vote 31
-– vote du canton 2
-Cf. aussi Elections, Initiative/s, Référendum
 
-31
+- [tab] – concernant la constitution 90
+- [tab] – devoir de vote 32
+- [tab] – droit de vote 28
+- [tab] – facilité de vote 34<sup>2</sup>
+- [tab] – information sur les objets des 34<sup>1</sup>
+- [tab] – législatives 46
+- [tab] – secret de vote 31
+- [tab] – vote du canton 2
 
-131.229
+Cf. aussi Élections, Initiative/s, Référendum
 
-32
-
-Garantie et publication des constitutions cantonales
+[^1]: Texte original italien.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^3]: RS 101
+[^4]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+[^5]: Accepté en votation populaire du 5 juin 2011, en vigueur depuis le 28 juin 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^6]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^7]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
+[^8]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
+[^9]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+[^10]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er nov.2017. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 4 3849).
+[^11]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^12]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1, ch. 5 2725).
+[^13]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^14]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^15]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^16]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^17]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^18]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2014. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^19]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^20]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^21]: Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^22]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^23]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 1er avr. 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^24]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 1er avr. 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^25]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^26]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^27]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^28]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, FF 2014 8899).
+[^29]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^30]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+[^31]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+[^32]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+[^33]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
+[^34]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^35]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^36]: Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^37]: Abrogé en votation populaire du 9 fév. 2014, avec effet au 1er mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^38]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 14 juil. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^39]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^40]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^41]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^42]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^43]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^44]: Accepté en votation populaire du 10 fév. 2019, en vigueur depuis le 15 mars 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 2 139).
+[^45]: Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
+[^46]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+[^47]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 3, 1383).
