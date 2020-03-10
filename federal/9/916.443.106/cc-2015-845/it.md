@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200307-it-pdf-a.pdf"
+version: "2020-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 7 marzo 2020)
+del 18 novembre 2015 (Stato 11 marzo 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -239,16 +239,17 @@ Direttiva
 5
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
-14 gen. 2016 (RU 2016 55), del 27 mag. 2016 (RU 2016 1661), dell’11 ott. 2016 (RU
-2016 3437), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 30
-gen. 2017 (RU 2017 471), del 24 mar. 2017 (RU 2017 1679), del 27 giu. 2017 (RU 2017
-3635), dell’8 ago. 2017 (RU 2017 3969), del 28 nov. 2017 (RU 2017 6511), del 27 nov.
-2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), del 27 mar. 2019 (RU 2019 1049),
-del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del 22 ago. 2019 (RU
-2019 2631), del 31 ott. 2019 (RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 14
-nov. 2019 (RU 2019 3537), del 18 nov. 2019 (RU 2019 3689), del 19 dic. 2019 (RU 2019
-4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020 (RU 2020 35) e del 5 mar. 2020,
-in vigore dal 7 mar. 2020 (RU 2020 635).
+14 gen. 2016 (RU 2016 55), del 27 mag. 2016 (RU 2016 1661), dell’11 ott. 2016
+(RU 2016 3437), del 31 ott. 2016 (RU 2016 3697), del 3 nov. 2016 (RU 2016 3701), del
+30 gen. 2017 (RU 2017 471), del 24 mar. 2017 (RU 2017 1679), del 27 giu. 2017
+(RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 27 nov. 2017 (RU 2017 6507), del
+29 dic. 2017 (RU 2018 1), del 27 sett. 2018 (RU 2018 3261), del 27 mar. 2019
+(RU 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
+25 lug. 2019 (RU 2019 2271), del 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019
+(RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 18 nov. 2019 (RU 2019 3689),
+del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
+(RU 2020 35), del 5 mar. 2020 (RU 2020 635) e del 9 mar. 2020, in vigore
+dall'11 mar. 2020 (RU 2020 771).
 
 4
 
@@ -614,7 +615,7 @@ zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento (UE)
-2019/2124, GU L 321 del 12.12.2019, pag. 73.
+2020/352, GU L 65 del 4.3.2020, pag. 4.
 50. Decisione
 2008/866/CE
 
