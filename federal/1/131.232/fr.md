@@ -4,1919 +4,1453 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Constitution du canton du Valais, du 8 mars 1907"
 lang: "fr"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20171205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20171205-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20200311-fr-xml-3.xml"
+format: "akn"
 ---
-
-Constitution
-du Canton du Valais
-du 8 mars 1907 (Etat le 5
 
 131.232
 
-décembre 2017)1
+Constitution <br>du Canton du Valais
+
+du 8 mars 1907 (Etat le 11 mars 2020)[^1]
 
 Au nom de Dieu tout-puissant!
 
-Titre I
+# Titre I Principes généraux
 
-Principes généraux
+###### Art. 1
 
-Art. 1
-1 Le Valais est une république démocratique, souveraine dans les limites de la Cons-
+<sup>1</sup> Le Valais est une république démocratique, souveraine dans les limites de la Constitution fédérale[^2] et incorporée comme Canton à la Confédération suisse.
 
-titution fédérale2 et incorporée comme Canton à la Confédération suisse.
-2 La souveraineté réside dans le peuple. Elle est exercée directement par les électeurs
+<sup>2</sup> La souveraineté réside dans le peuple. Elle est exercée directement par les électeurs et indirectement par les autorités constituées.
 
-et indirectement par les autorités constituées.
-Art. 23
-1 La liberté de conscience, de croyance et le libre exercice du culte sont garantis.
-2 Les communautés religieuses définissent leur doctrine et aménagent leur culte en
+###### Art. 2[^3]
 
-toute indépendance. Elles s’organisent et s’administrent d’une manière autonome,
-dans les limites du droit public.
-3 Le statut de personne juridique de droit public est reconnu à l’Eglise catholique
+<sup>1</sup> La liberté de conscience, de croyance et le libre exercice du culte sont garantis.
 
-romaine et à l’Eglise réformée évangélique. Les autres confessions sont soumises
-aux règles du droit privé; la loi peut leur conférer un statut de droit public pour tenir
-compte de leur importance sur le plan cantonal.
-4 Pour autant que les paroisses de l’Eglise catholique romaine et celles de l’Eglise
+<sup>2</sup> Les communautés religieuses définissent leur doctrine et aménagent leur culte en toute indépendance. Elles s’organisent et s’administrent d’une manière autonome, dans les limites du droit public.
 
-réformée évangélique ne peuvent, par leurs moyens propres, subvenir aux frais de
-culte des églises locales, ceux-ci sont, sous réserve des libertés de conscience et de
-croyance, mis à la charge des communes municipales. Le canton peut allouer des
-subventions aux églises reconnues de droit public.4
-5 La loi règle l’application des présentes dispositions.
+<sup>3</sup> Le statut de personne juridique de droit public est reconnu à l’Église catholique romaine et à l’Église réformée évangélique. Les autres confessions sont soumises aux règles du droit privé; la loi peut leur conférer un statut de droit public pour tenir compte de leur importance sur le plan cantonal.
 
-Acceptée en votation populaire du 12 mai 1907, en vigueur depuis le 2 juin 1907 (Recueil des
-lois, décrets et arrêtés du canton du Valais, T., XXII 215 248 et Recueil systématique des lois
-de la République et Canton du Valais I n° 1). Garantie par l’Ass. féd. le 30 mars 1908
-(RO 24 565; FF 1907 VI 1).
-1
-Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
-fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-2
-RS 101
-3
-Accepté en votation populaire du 17 mars 1974, entré en vigueur en même temps que
-l’al. 4 (1er août 1993). Garantie de l’Ass. féd. du 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 5
-973).
-4
-Accepté en votation populaire du 10 juin 1990, en vigueur depuis le 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+<sup>4</sup> Pour autant que les paroisses de l’Église catholique romaine et celles de l’Église réformée évangélique ne peuvent, par leurs moyens propres, subvenir aux frais de culte des églises locales, ceux-ci sont, sous réserve des libertés de conscience et de croyance, mis à la charge des communes municipales. Le canton peut allouer des subventions aux églises reconnues de droit public.[^4]
 
-1
+<sup>5</sup> La loi règle l’application des présentes dispositions.
 
-131.232
+###### Art. 3<sup>a</sup>
 
-Garantie et publication des constitutions cantonales
+<sup>1</sup> Tous les citoyens sont égaux devant la loi.
 
-Art. 3a
-1 Tous les citoyens sont égaux devant la loi.
-2 Il n’y a, en Valais, aucun privilège de lieu, de naissance, de personnes ou de famil-
+<sup>2</sup> Il n’y a, en Valais, aucun privilège de lieu, de naissance, de personnes ou de familles.
 
-les.
-a
+- <sup>a</sup> Dans la Constitution, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.[^5]
 
-Dans la Constitution, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.5
+###### Art. 4
 
-Art. 4
-1 La liberté individuelle et l’inviolabilité du domicile sont garanties.
-2 Nul ne peut être poursuivi ou arrêté et aucune visite domiciliaire ne peut être faite
-si ce n’est dans les cas prévus par la loi et avec les formes qu’elle prescrit.
-3 L’Etat est tenu d’indemniser équitablement toute personne victime d’une erreur
+<sup>1</sup> La liberté individuelle et l’inviolabilité du domicile sont garanties.
 
-judiciaire ou d’une arrestation illégale. La loi règle l’application de ce principe.
-Art. 5
+<sup>2</sup> Nul ne peut être poursuivi ou arrêté et aucune visite domiciliaire ne peut être faite si ce n’est dans les cas prévus par la loi et avec les formes qu’elle prescrit.
+
+<sup>3</sup> L’État est tenu d’indemniser équitablement toute personne victime d’une erreur judiciaire ou d’une arrestation illégale. La loi règle l’application de ce principe.
+
+###### Art. 5
+
 Nul ne peut être distrait de son juge naturel.
-Art. 6
-1 La propriété est inviolable.
-2 Il ne peut être dérogé à ce principe que pour cause d’utilité publique, moyennant
 
-une juste indemnité et dans les formes prévues par la loi.
-3 La loi peut cependant, pour cause d’utilité publique, déterminer des cas d’expro-
+###### Art. 6
 
-priation, sans indemnité, des terrains bourgeoisiaux et communaux.
-Art. 7
+<sup>1</sup> La propriété est inviolable.
+
+<sup>2</sup> Il ne peut être dérogé à ce principe que pour cause d’utilité publique, moyennant une juste indemnité et dans les formes prévues par la loi.
+
+<sup>3</sup> La loi peut cependant, pour cause d’utilité publique, déterminer des cas d’expropriation, sans indemnité, des terrains bourgeoisiaux et communaux.
+
+###### Art. 7
+
 Aucun bien-fonds ne peut être grevé d’une redevance perpétuelle irrachetable.
-Art. 8
-La liberté de manifester son opinion verbalement ou par écrit, ainsi que la liberté de
-la presse, sont garanties. La loi en réprime les abus.
-Art. 9
+
+###### Art. 8
+
+La liberté de manifester son opinion verbalement ou par écrit, ainsi que la liberté de la presse, sont garanties. La loi en réprime les abus.
+
+###### Art. 9
+
 Le droit de pétition est garanti. La loi en règle l’exercice.
 
-5
+###### Art. 10
 
-2
+<sup>1</sup> Le droit de libre établissement, d’association et de réunion, le libre exercice des professions libérales, la liberté du commerce et de l’industrie sont garantis.
 
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+<sup>2</sup> L’exercice de ces droits est réglé par la loi.
 
-Canton du Valais. Constitution
+###### Art. 11
 
-131.232
+<sup>1</sup> Tout citoyen est tenu au service militaire.
 
-Art. 10
-1 Le droit de libre établissement, d’association et de réunion, le libre exercice des
+<sup>2</sup> L’application de ce principe est réglée par la législation fédérale et cantonale.
 
-professions libérales, la liberté du commerce et de l’industrie sont garantis.
-2 L’exercice de ces droits est réglé par la loi.
+###### Art. 12
 
-Art. 11
-1 Tout citoyen est tenu au service militaire.
-2 L’application de ce principe est réglée par la législation fédérale et cantonale.
+<sup>1</sup> La langue française et la langue allemande sont déclarées nationales.
 
-Art. 12
-1 La langue française et la langue allemande sont déclarées nationales.
-2 L’égalité de traitement entre les deux langues doit être observée dans la législation
+<sup>2</sup> L’égalité de traitement entre les deux langues doit être observée dans la législation et dans l’administration.
 
-et dans l’administration.
-Art. 13
-1 L’instruction publique et l’instruction primaire privée sont placées sous la direction
+###### Art. 13
 
-et la haute surveillance de l’Etat.
-2 L’instruction primaire est obligatoire; elle est gratuite dans les écoles publiques.
-3 La liberté d’enseignement est garantie, sous réserve des dispositions légales con-
+<sup>1</sup> L’instruction publique et l’instruction primaire privée sont placées sous la direction et la haute surveillance de l’État.
 
-cernant l’école primaire.
-Art. 13a 6
-1 L’Etat doit apporter à la famille, communauté de base de la société, la protection, le
+<sup>2</sup> L’instruction primaire est obligatoire; elle est gratuite dans les écoles publiques.
 
-soutien dont elle a besoin pour que chacun de ses membres puisse s’épanouir.
-2 Il examine la législation sous l’angle de ses effets sur les conditions de vie de la
+<sup>3</sup> La liberté d’enseignement est garantie, sous réserve des dispositions légales concernant l’école primaire.
 
-famille et l’adapte en conséquence.
-Art. 14
-L’Etat édicte des prescriptions concernant la protection ouvrière et assurant la liberté
-du travail.
-Art. 15
-L’Etat encourage et subventionne dans la mesure de ses ressources financières:
-a.
+###### Art. 13a [^6]
 
-6
+<sup>1</sup> L’État doit apporter à la famille, communauté de base de la société, la protection, le soutien dont elle a besoin pour que chacun de ses membres puisse s’épanouir.
 
-l’agriculture, l’industrie, le commerce et en général toutes les branches de
-l’économie publique intéressant le Canton;
+<sup>2</sup> Il examine la législation sous l’angle de ses effets sur les conditions de vie de la famille et l’adapte en conséquence.
 
-Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 7, 1048).
+###### Art. 14
 
-3
+L’État édicte des prescriptions concernant la protection ouvrière et assurant la liberté du travail.
 
-131.232
+###### Art. 15
 
-Garantie et publication des constitutions cantonales
+L’État encourage et subventionne dans la mesure de ses ressources financières:
 
-b.
+- a. l’agriculture, l’industrie, le commerce et en général toutes les branches de l’économie publique intéressant le Canton;
+- b. l’enseignement professionnel concernant le commerce, l’industrie, l’agriculture et les arts et métiers.
+- c. l’élevage du bétail, l’industrie laitière, la viticulture, l’arboriculture, l’économie alpestre, l’amélioration du sol, la sylviculture et les syndicats agricoles et professionnels.
 
-l’enseignement professionnel concernant le commerce, l’industrie, l’agriculture et les arts et métiers.
+###### Art. 16
 
-c.
+<sup>1</sup> L’État organise et subventionne l’assurance du bétail.
 
-l’élevage du bétail, l’industrie laitière, la viticulture, l’arboriculture, l’économie alpestre, l’amélioration du sol, la sylviculture et les syndicats agricoles et
-professionnels.
+<sup>2</sup> Il peut créer d’autres assurances et spécialement l’assurance obligatoire mobilière et immobilière contre l’incendie.
 
-Art. 16
-1 L’Etat organise et subventionne l’assurance du bétail.
-2 Il peut créer d’autres assurances et spécialement l’assurance obligatoire mobilière
+###### Art. 17
 
-et immobilière contre l’incendie.
-Art. 17
-1 L’Etat favorise le développement du réseau des routes et des autres moyens de
+<sup>1</sup> L’État favorise le développement du réseau des routes et des autres moyens de communication.
 
-communication.
-2 Il contribue par des subsides au diguement du Rhône, ainsi qu’au diguement et à la
+<sup>2</sup> Il contribue par des subsides au diguement du Rhône, ainsi qu’au diguement et à la correction des rivières et des torrents.
 
-correction des rivières et des torrents.
-Art. 18
-L’Etat fonde ou soutient par des subsides les établissements d’éducation pour l’enfance malheureuse et d’autres institutions de bienfaisance.
-Art. 19
-1 L’Etat doit favoriser et subventionner l’établissement d’hôpitaux, de cliniques et
+###### Art. 18
 
-d’infirmeries de district ou d’arrondissement.
-2 Il peut aussi créer un établissement similaire cantonal.
+L’État fonde ou soutient par des subsides les établissements d’éducation pour l’enfance malheureuse et d’autres institutions de bienfaisance.
 
-Art. 20
-La participation financière de l’Etat dans les cas prévus aux art. 15, 16, 17, 18 et 19
-est réglée par des lois spéciales.
-Art. 217
-1 L’Etat, les communes et les associations de communes dotées de la personnalité
+###### Art. 19
 
-juridique de droit public répondent à l’égard des tiers des actes de leurs agents.
-2 L’agent répond à l’égard de la collectivité publique au service de laquelle il se
+<sup>1</sup> L’État doit favoriser et subventionner l’établissement d’hôpitaux, de cliniques et d’infirmeries de district ou d’arrondissement.
 
-trouve du dommage direct ou indirect qu’il lui cause dans l’exercice de ses fonctions,
-en raison d’une faute intentionnelle ou d’une négligence grave.
-3 La loi règle l’application de ces principes.
+<sup>2</sup> Il peut aussi créer un établissement similaire cantonal.
 
-7
+###### Art. 20
 
-4
+La participation financière de l’État dans les cas prévus aux art. 15, 16, 17, 18 et 19 est réglée par des lois spéciales.
 
-Accepté en votation populaire du 26 sept. 1976, en vigueur depuis le 1er janv. 1977.
-Garantie de l’Ass. féd. du 23 juin 1977 (FF 1977 II 1004 art. 1 ch. 5 234).
+###### Art. 21[^7]
 
-Canton du Valais. Constitution
+<sup>1</sup> L’État, les communes et les associations de communes dotées de la personnalité juridique de droit public répondent à l’égard des tiers des actes de leurs agents.
 
-131.232
+<sup>2</sup> L’agent répond à l’égard de la collectivité publique au service de laquelle il se trouve du dommage direct ou indirect qu’il lui cause dans l’exercice de ses fonctions, en raison d’une faute intentionnelle ou d’une négligence grave.
 
-Art. 22
-Le fonctionnaire ou l’employé public ne peut être destitué ou révoqué qu’après avoir
-été entendu ou appelé et sur décision motivée de l’autorité qui l’a nommé.
-Art. 23
-Les dépenses de l’Etat sont couvertes:
-a.
+<sup>3</sup> La loi règle l’application de ces principes.
 
-par les revenus de la fortune publique;
+###### Art. 22
 
-b.
+Le fonctionnaire ou l’employé public ne peut être destitué ou révoqué qu’après avoir été entendu ou appelé et sur décision motivée de l’autorité qui l’a nommé.
 
-par les produits des régales;
+###### Art. 23
 
-c.
+Les dépenses de l’État sont couvertes:
 
-par les droits du fisc et les revenus divers;
+- a. par les revenus de la fortune publique;
+- b. par les produits des régales;
+- c. par les droits du fisc et les revenus divers;
+- d. par les indemnités, subventions et répartitions fédérales;
+- e. par les impôts.
 
-d.
+###### Art. 24[^8]
 
-par les indemnités, subventions et répartitions fédérales;
+Les impôts de l’État et des communes sont fixés par la loi. Celle-ci consacrera le principe de la progression et l’exemption d’un certain minimum d’existence.
 
-e.
+###### Art. 25[^9]
 
-par les impôts.
+<sup>1</sup> Le budget de l’État doit présenter un excédent de revenus et un excédent de financement assurant des investissements et participations aux investissements de tiers nécessaires au développement harmonieux du canton et permettant de garantir l’amortissement d’un éventuel découvert au bilan, ainsi qu’un amortissement de la dette.
 
-Art. 248
-Les impôts de l’Etat et des communes sont fixés par la loi. Celle-ci consacrera le
-principe de la progression et l’exemption d’un certain minimum d’existence.
-Art. 259
-1 Le budget de l’Etat doit présenter un excédent de revenus et un excédent de finan-
+<sup>2</sup> Si le compte s’écarte du budget et présente un excédent de charges ou une insuffisance de financement, l’amortissement de ces découverts doit être prévu au budget du deuxième exercice suivant.
 
-cement assurant des investissements et participations aux investissements de tiers
-nécessaires au développement harmonieux du canton et permettant de garantir
-l’amortissement d’un éventuel découvert au bilan, ainsi qu’un amortissement de la
-dette.
-2 Si le compte s’écarte du budget et présente un excédent de charges ou une insuffi-
+<sup>3</sup> Le Conseil d’État propose au Grand Conseil avant la publication du projet de budget les modifications des dispositions légales ne relevant pas de sa propre compétence et qui sont nécessaires au respect de ce principe.
 
-sance de financement, l’amortissement de ces découverts doit être prévu au budget
-du deuxième exercice suivant.
-3 Le Conseil d’Etat propose au Grand Conseil avant la publication du projet de bud-
+<sup>4</sup> Ces modifications sont arrêtées par le Grand Conseil, par la voie du décret, dans la même session que celle où il approuve le budget.
 
-get les modifications des dispositions légales ne relevant pas de sa propre compétence et qui sont nécessaires au respect de ce principe.
-4 Ces modifications sont arrêtées par le Grand Conseil, par la voie du décret, dans la
+<sup>5</sup> La législation règle l’application des principes posés dans cet article. Elle pourra prévoir des exceptions en fonction de la conjoncture économique ou en cas de catastrophes naturelles ou d’autres événements extraordinaires.
 
-même session que celle où il approuve le budget.
-5 La législation règle l’application des principes posés dans cet article. Elle pourra
+# Titre II Division du Canton
 
-prévoir des exceptions en fonction de la conjoncture économique ou en cas de catastrophes naturelles ou d’autres événements extraordinaires.
+###### Art. 26
 
-8
+<sup>1</sup> Le Canton est divisé en districts.
 
-9
+<sup>2</sup> Les districts sont composés de communes.
 
-Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921
-(T. XXVII 119; Bulletin Officiel du canton du Valais, BO, 1921 10). Garantie de
-l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
-Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2005.
-Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 4 2999).
+<sup>3</sup> Le Grand Conseil peut, les intéressés entendus, modifier par une loi le nombre et la circonscription des districts et par un décret ceux des communes.
 
-5
+<sup>4</sup> Il en désigne également les chefs-lieux.
 
-131.232
+###### Art. 27
 
-Titre II
+<sup>1</sup> Sion est le chef-lieu du Canton et le siège du Grand Conseil, du Conseil d’État et du Tribunal cantonal.
 
-Garantie et publication des constitutions cantonales
+<sup>2</sup> Ces corps peuvent toutefois siéger ailleurs si des circonstances graves l’exigent.
 
-Division du Canton
+<sup>3</sup> Le décret du 1<sup>er</sup> décembre 1882 détermine les prestations du chef-lieu.
 
-Art. 26
-1 Le Canton est divisé en districts.
-2 Les districts sont composés de communes.
-3 Le Grand Conseil peut, les intéressés entendus, modifier par une loi le nombre et la
+<sup>4</sup> Lors de la création d’établissements cantonaux, on doit tenir compte des diverses parties du Canton.
 
-circonscription des districts et par un décret ceux des communes.
-4 Il en désigne également les chefs-lieux.
+<sup>5</sup> La commune qui devient le siège d’un établissement cantonal peut être tenue à des prestations.
 
-Art. 27
-1 Sion est le chef-lieu du Canton et le siège du Grand Conseil, du Conseil d’Etat et
+# Titre III État politique des citoyens
 
-du Tribunal cantonal.
-2 Ces corps peuvent toutefois siéger ailleurs si des circonstances graves l’exigent.
-3 Le décret du 1er décembre 1882 détermine les prestations du chef-lieu.
-4 Lors de la création d’établissements cantonaux, on doit tenir compte des diverses
+###### Art. 28
 
-parties du Canton.
-5 La commune qui devient le siège d’un établissement cantonal peut être tenue à des
+<sup>1</sup>
 
-prestations.
+Sont Valaisans:
 
-Titre III
+- a. les ressortissants, par droit de naissance, d’une commune du canton;
+- b. ceux à qui la naturalisation a été octroyée conformément à la législation cantonale.[^10]
 
-Etat politique des citoyens
+<sup>2</sup> à <sup>4</sup> …[^11]
 
-Art. 28
-1 Sont Valaisans:
+###### Art. 29[^12]
 
-a.
-
-les ressortissants, par droit de naissance, d’une commune du canton;
-
-b.
-
-ceux à qui la naturalisation a été octroyée conformément à la législation cantonale.10
-
-2 à 4 …11
-
-Art. 2912
 Tout citoyen du canton peut acquérir le droit de cité dans d’autres communes municipales, aux conditions fixées par la loi.
 
-10
-11
-12
+# Titre IV Exercice des droits populaires
 
-6
+###### Art. 30[^13]
 
-Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008.
-Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
-Abrogés en votation populaire du 11 mars 2007, avec effet au 1er janv. 2008. Garantie de
-l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
-Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008.
-Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
+<sup>1</sup> Outre les compétences en matière d’élections, de votations et de référendum obligatoire en matière constitutionnelle, les citoyens jouissent des droits d’initiative et de référendum facultatif.
 
-Canton du Valais. Constitution
+<sup>2</sup> La loi règle l’exercice de ces droits ainsi que les procédures de consultation et d’information des citoyens.
 
-Titre IV
+## Chapitre I[^14] Droit de référendum
 
-131.232
+###### Art. 31
 
-Exercice des droits populaires
+<sup>1</sup>
 
-Art. 3013
-1 Outre les compétences en matière d’élections, de votations et de référendum obli-
+Trois mille citoyens actifs peuvent demander dans les nonante jours qui suivent la publication officielle que soient soumis au vote du peuple:
 
-gatoire en matière constitutionnelle, les citoyens jouissent des droits d’initiative et de
-référendum facultatif.
-2 La loi règle l’exercice de ces droits ainsi que les procédures de consultation et
+- a. les lois et les décrets;
+- b. les concordats, traités et conventions renfermant des règles de droit;
+- c. les décisions du Grand Conseil entraînant une dépense extraordinaire unique supérieure à 0,75 pour cent ou périodique supérieure à 0,25 pour cent de la dépense totale du compte de fonctionnement et du compte des investissements du dernier exercice.
 
-d’information des citoyens.
+<sup>2</sup> Le référendum peut aussi être demandé par la majorité du Grand Conseil.
 
-Chapitre I14 Droit de référendum
-Art. 31
-1 Trois mille citoyens actifs peuvent demander dans les nonante jours qui suivent la
+<sup>3</sup>
 
-publication officielle que soient soumis au vote du peuple:
-a.
+Ne sont pas soumises au vote du peuple:
 
-les lois et les décrets;
+- a. les lois d’application (art. 42, al. 2);
+- b. les dépenses ordinaires et les autres décisions.
 
-b.
+<sup>4</sup> Le Grand Conseil constate la nullité des demandes de référendum qui ne réunissent pas les conditions posées par la Constitution et par la loi.
 
-les concordats, traités et conventions renfermant des règles de droit;
+###### Art. 32
 
-c.
+<sup>1</sup> Les lois, traités, concordats, conventions ou décisions soumis au référendum ne peuvent être mis en vigueur avant l’expiration du délai de référendum, ni, le cas échéant, avant le vote du peuple.
 
-les décisions du Grand Conseil entraînant une dépense extraordinaire unique
-supérieure à 0,75 pour cent ou périodique supérieure à 0,25 pour cent de la
-dépense totale du compte de fonctionnement et du compte des investissements du dernier exercice.
+<sup>2</sup> Les décrets sont mis en vigueur immédiatement. Ils sont soumis au vote du peuple dans l’année qui suit, si trois mille citoyens actifs ou la majorité du Grand Conseil le demandent. S’ils n’ont pas été ratifiés, ils perdent leur validité et ne peuvent être renouvelés.
 
-2 Le référendum peut aussi être demandé par la majorité du Grand Conseil.
-3 Ne sont pas soumises au vote du peuple:
+## Chapitre II[^15] Droit d’initiative
 
-a.
+###### Art. 33
 
-les lois d’application (art. 42, al. 2);
+<sup>1</sup> Quatre mille citoyens actifs peuvent demander l’élaboration, l’adoption, la modification ou l’abrogation d’une loi, d’un décret ou de toute décision susceptible de référendum, à l’exception des lois, décrets et décisions votés par le peuple depuis moins de quatre ans, des décisions déjà exécutées et des décrets dont la validité est inférieure à un an.
 
-b.
+<sup>2</sup> Sauf dans les cas prévus aux art. 34, al. 2, et 35, al. 1, toute initiative populaire doit être soumise au vote du peuple dans les trois ans qui suivent son dépôt. Ce délai peut être prolongé d’un an au plus par une décision du Grand Conseil.
 
-les dépenses ordinaires et les autres décisions.
+<sup>3</sup>
 
-4 Le Grand Conseil constate la nullité des demandes de référendum qui ne réunissent
-pas les conditions posées par la Constitution et par la loi.
+Le Grand Conseil constate la nullité de l’initiative qui:
 
-Art. 32
-1 Les lois, traités, concordats, conventions ou décisions soumis au référendum ne
+- a. ne respecte pas le droit fédéral ou la Constitution cantonale;
+- b. vise plus d’une matière;
+- c. ne respecte pas l’unité de la forme;
+- d. est irréalisable;
+- e. n’entre pas dans le domaine d’un acte pouvant faire l’objet d’une initiative.
 
-peuvent être mis en vigueur avant l’expiration du délai de référendum, ni, le cas
-échéant, avant le vote du peuple.
-2 Les décrets sont mis en vigueur immédiatement. Ils sont soumis au vote du peuple
+<sup>4</sup> Lorsqu’une demande d’initiative doit entraîner de nouvelles dépenses ou la suppression de recettes existantes mettant en péril l’équilibre financier, le Grand Conseil doit compléter l’initiative en proposant de nouvelles ressources, la réduction de tâches incombant à l’État ou d’autres mesures d’économie.
 
-dans l’année qui suit, si trois mille citoyens actifs ou la majorité du Grand Conseil le
-demandent. S’ils n’ont pas été ratifiés, ils perdent leur validité et ne peuvent être
-renouvelés.
-13
-14
+###### Art. 34
 
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+<sup>1</sup> L’initiative peut être rédigée de toute pièce, sauf si elle vise une décision.
 
-7
+<sup>2</sup> Si le Grand Conseil y adhère, le vote n’a lieu qu’à la demande de trois mille citoyens actifs ou de la majorité du Grand Conseil.
 
-131.232
+<sup>3</sup> Si le Grand Conseil n’y adhère pas, il doit soumettre l’initiative telle quelle au vote du peuple, mais il peut en recommander le rejet ou également lui opposer un contre-projet.
 
-Garantie et publication des constitutions cantonales
+<sup>4</sup>
 
-Chapitre II15 Droit d’initiative
-Art. 33
-1 Quatre mille citoyens actifs peuvent demander l’élaboration, l’adoption, la modifi-
+Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à répondre, sur le même bulletin de vote, aux trois questions suivantes:
 
-cation ou l’abrogation d’une loi, d’un décret ou de toute décision susceptible de référendum, à l’exception des lois, décrets et décisions votés par le peuple depuis moins
-de quatre ans, des décisions déjà exécutées et des décrets dont la validité est inférieure à un an.
-2 Sauf dans les cas prévus aux art. 34, al. 2, et 35, al. 1, toute initiative populaire doit
-être soumise au vote du peuple dans les trois ans qui suivent son dépôt. Ce délai peut
-être prolongé d’un an au plus par une décision du Grand Conseil.
-3 Le Grand Conseil constate la nullité de l’initiative qui:
+- a. acceptez-vous l’initiative populaire?
+- b. acceptez-vous le contre-projet?
+- c. au cas où les deux textes obtiennent la majorité absolue des électeurs ayant votés valablement, est-ce l’initiative ou le contre-projet qui doit entrer en vigueur?
 
-a.
+###### Art. 35
 
-ne respecte pas le droit fédéral ou la Constitution cantonale;
+<sup>1</sup> L’initiative conçue en termes généraux est réalisée par le Grand Conseil, qui décide si les dispositions qu’il adopte ou modifie figureront dans la Constitution ou dans un acte législatif ou administratif; lorsque l’initiative est réalisée dans un acte législatif ou administratif, elle n’est soumise au vote que si trois mille citoyens actifs ou la majorité du Grand Conseil le demandent.
 
-b.
+<sup>2</sup> Lorsque le Grand Conseil n’approuve pas l’initiative, il la soumet telle quelle au vote du peuple, avec son préavis.
 
-vise plus d’une matière;
+<sup>3</sup> Si le peuple la rejette, elle est classée.
 
-c.
+<sup>4</sup> Si le peuple l’accepte, le Grand Conseil est tenu d’y donner suite sans retard.
 
-ne respecte pas l’unité de la forme;
+<sup>5</sup> En rédigeant les règles demandées par l’initiative non formulée, le Grand Conseil respecte les intentions de ses auteurs.
 
-d.
+# Titre V Pouvoirs publics
 
-est irréalisable;
+###### Art. 36
 
-e.
-
-n’entre pas dans le domaine d’un acte pouvant faire l’objet d’une initiative.
-
-4 Lorsqu’une demande d’initiative doit entraîner de nouvelles dépenses ou la sup-
-
-pression de recettes existantes mettant en péril l’équilibre financier, le Grand Conseil
-doit compléter l’initiative en proposant de nouvelles ressources, la réduction de tâches incombant à l’Etat ou d’autres mesures d’économie.
-Art. 34
-1 L’initiative peut être rédigée de toute pièce, sauf si elle vise une décision.
-2 Si le Grand Conseil y adhère, le vote n’a lieu qu’à la demande de trois mille ci-
-
-toyens actifs ou de la majorité du Grand Conseil.
-3 Si le Grand Conseil n’y adhère pas, il doit soumettre l’initiative telle quelle au vote
-
-du peuple, mais il peut en recommander le rejet ou également lui opposer un contreprojet.
-4 Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à ré-
-
-pondre, sur le même bulletin de vote, aux trois questions suivantes:
-
-15
-
-8
-
-a.
-
-acceptez-vous l’initiative populaire?
-
-b.
-
-acceptez-vous le contre-projet?
-
-c.
-
-au cas où les deux textes obtiennent la majorité absolue des électeurs ayant
-votés valablement, est-ce l’initiative ou le contre-projet qui doit entrer en vigueur?
-
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-
-Canton du Valais. Constitution
-
-131.232
-
-Art. 35
-1 L’initiative conçue en termes généraux est réalisée par le Grand Conseil, qui décide
-
-si les dispositions qu’il adopte ou modifie figureront dans la Constitution ou dans un
-acte législatif ou administratif; lorsque l’initiative est réalisée dans un acte législatif
-ou administratif, elle n’est soumise au vote que si trois mille citoyens actifs ou la
-majorité du Grand Conseil le demandent.
-2 Lorsque le Grand Conseil n’approuve pas l’initiative, il la soumet telle quelle au
-
-vote du peuple, avec son préavis.
-3 Si le peuple la rejette, elle est classée.
-4 Si le peuple l’accepte, le Grand Conseil est tenu d’y donner suite sans retard.
-5 En rédigeant les règles demandées par l’initiative non formulée, le Grand Conseil
-
-respecte les intentions de ses auteurs.
-
-Titre V
-
-Pouvoirs publics
-
-Art. 36
 Les pouvoirs publics sont:
-a.
 
-le pouvoir législatif;
+- a. le pouvoir législatif;
+- b. le pouvoir exécutif et administratif;
+- c. le pouvoir judiciaire.
 
-b.
+## Chapitre I[^16] Pouvoir législatif
 
-le pouvoir exécutif et administratif;
+### A. Attributions
 
-c.
+###### Art. 37
 
-le pouvoir judiciaire.
+<sup>1</sup> Le Grand Conseil exerce le pouvoir législatif, sous réserve des droits du peuple.
 
-Chapitre I16 Pouvoir législatif
-A. Attributions
-Art. 37
-1 Le Grand Conseil exerce le pouvoir législatif, sous réserve des droits du peuple.
-2 Il jouit de toute autre compétence qui lui est attribuée par la Constitution ou la loi.
+<sup>2</sup> Il jouit de toute autre compétence qui lui est attribuée par la Constitution ou la loi.
 
-Art. 38
-1 Le Grand Conseil élabore les dispositions constitutionnelles, les lois et les décrets,
+###### Art. 38
 
-les art. 31 à 35 et 100 à 106 étant réservés.
-2 Il approuve les traités, les concordats et les conventions, sous réserve des compé-
+<sup>1</sup> Le Grand Conseil élabore les dispositions constitutionnelles, les lois et les décrets, les art. 31 à 35 et 100 à 106 étant réservés.
 
-tences du peuple et du Conseil d’Etat.
+<sup>2</sup> Il approuve les traités, les concordats et les conventions, sous réserve des compétences du peuple et du Conseil d’État.
 
-16
+<sup>3</sup> Il exerce les droits réservés aux cantons par les art. 86, 89, 89<sup>bis</sup> et 93 de la constitution fédérale[^17] et répond aux consultations de la Confédération en matière d’installations atomiques.
 
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+###### Art. 39
 
-9
+<sup>1</sup> Le Grand Conseil statue sur la validité des élections de ses membres.
 
-131.232
+<sup>2</sup> Il élit le Tribunal cantonal, son président et son vice‑président ainsi que les membres du Bureau du Ministère public.[^18]
 
-Garantie et publication des constitutions cantonales
+###### Art. 40
 
-3 Il exerce les droits réservés aux cantons par les art. 86, 89, 89bis et 93 de la constitu-
+<sup>1</sup> Le Grand Conseil exerce la haute surveillance sur la gestion du Conseil d’État, des corporations et établissements autonomes de droit public, des autorités judiciaires, ainsi que sur les représentants de l’État dans les sociétés où le canton a une participation prépondérante. Il examine la gestion et délibère sur son approbation.
 
-tion fédérale17 et répond aux consultations de la Confédération en matière
-d’installations atomiques.
-Art. 39
-1 Le Grand Conseil statue sur la validité des élections de ses membres.
-2 Il
+<sup>2</sup> Il peut en tout temps demander compte au pouvoir exécutif d’un acte de son administration.
 
-élit le Tribunal cantonal, son président et son vice-président ainsi que les
-membres du Bureau du Ministère public.18
+<sup>3</sup> La loi peut confier certaines tâches de l’État à des corporations ou établissements autonomes de droit public.
 
-Art. 40
-1 Le Grand Conseil exerce la haute surveillance sur la gestion du Conseil d’Etat, des
+###### Art. 41
 
-corporations et établissements autonomes de droit public, des autorités judiciaires,
-ainsi que sur les représentants de l’Etat dans les sociétés où le canton a une participation prépondérante. Il examine la gestion et délibère sur son approbation.
-2 Il peut en tout temps demander compte au pouvoir exécutif d’un acte de son administration.
-3 La loi peut confier certaines tâches de l’Etat à des corporations ou établissements
-
-autonomes de droit public.
-Art. 41
 Le Grand Conseil a notamment les attributions suivantes:
-a.
 
-il arrête le budget et approuve les comptes, qui sont rendus publics;
+- a. il arrête le budget et approuve les comptes, qui sont rendus publics;
+- b. il participe à la planification dans la mesure fixée par la loi;
+- c. il décide les dépenses et autorise les concessions, les tractations immobilières, les emprunts et l’octroi des cautionnements et autres garanties analogues, sauf exceptions prévues par la loi;
+- d. il fixe le traitement des magistrats, fonctionnaires et employés de l’État, sauf exceptions prévues par la loi;
+- e. il exerce le droit de grâce.
 
-b.
+###### Art. 42
 
-il participe à la planification dans la mesure fixée par la loi;
+<sup>1</sup> Le Grand Conseil édicte les règles de droit sous la forme de loi, qui est, en principe, mise en vigueur pour une durée illimitée. Il peut toutefois prévoir que la loi est mise en vigueur pour un temps limité.
 
-c.
+<sup>2</sup> Il édicte, sous forme de loi d’application, les dispositions absolument nécessaires pour assurer l’exécution du droit de rang supérieur.
 
-il décide les dépenses et autorise les concessions, les tractations immobilières, les emprunts et l’octroi des cautionnements et autres garanties analogues,
-sauf exceptions prévues par la loi;
+<sup>3</sup> Il peut toutefois prendre des dispositions urgentes par la voie du décret, pour un temps limité, lorsque les circonstances l’exigent (art. 32, al. 2).
 
-d.
+<sup>4</sup> Le Grand Conseil traite toutes les autres affaires sous forme de décision.
 
-il fixe le traitement des magistrats, fonctionnaires et employés de l’Etat, sauf
-exceptions prévues par la loi;
+### B. Organisation
 
-e.
+###### Art. 43
 
-il exerce le droit de grâce.
+<sup>1</sup> La loi fixe les grandes lignes de l’organisation du Grand Conseil ainsi que ses rapports avec le Conseil d’État et les autorités judiciaires. Pour le surplus, le Grand Conseil s’organise lui-même.
 
-Art. 42
-1 Le Grand Conseil édicte les règles de droit sous la forme de loi, qui est, en prin-
+<sup>2</sup> Elle règle la participation des membres du Conseil d’État aux séances de l’assemblée et des commissions parlementaires.
 
-cipe, mise en vigueur pour une durée illimitée. Il peut toutefois prévoir que la loi est
-mise en vigueur pour un temps limité.
-2 Il édicte, sous forme de loi d’application, les dispositions absolument nécessaires
+###### Art. 44
 
-pour assurer l’exécution du droit de rang supérieur.
-17
-18
+<sup>1</sup>
 
-10
+Le Grand Conseil s’assemble de plein droit:
 
-[RS 1 3; RO 1949 II 1614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
-Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
+- a.[^19] en session constitutive le septième lundi qui suit son renouvellement intégral;
+- b.[^20] en sessions ordinaires, aux échéances fixées par la loi.
 
-Canton du Valais. Constitution
+<sup>2</sup>
 
-131.232
+Le Grand Conseil s’assemble en sessions extraordinaires:
 
-3 Il peut toutefois prendre des dispositions urgentes par la voie du décret, pour un
+- a. lorsqu’il le décide spécialement;
+- b. sur l’invitation du Conseil d’État;
+- c. quand vingt députés le demandent en indiquant les objets à traiter.
 
-temps limité, lorsque les circonstances l’exigent (art. 32, al. 2).
-4 Le Grand Conseil traite toutes les autres affaires sous forme de décision.
+###### Art. 45[^21]
 
-B. Organisation
-Art. 43
-1 La loi fixe les grandes lignes de l’organisation du Grand Conseil ainsi que ses rapports avec le Conseil d’Etat et les autorités judiciaires. Pour le surplus, le Grand
-Conseil s’organise lui-même.
-2 Elle règle la participation des membres du Conseil d’Etat aux séances de l’assem-
+<sup>1</sup> Le Grand Conseil élit pour un an un président et deux vice-présidents.
 
-blée et des commissions parlementaires.
-Art. 44
-1 Le Grand Conseil s’assemble de plein droit:
+<sup>2</sup> Le Grand Conseil dispose d’un service parlementaire indépendant.
 
-a.
+###### Art. 46
 
-en session constitutive le quatrième lundi qui suit son renouvellement intégral;
+<sup>1</sup> Le Grand Conseil désigne des commissions, permanentes ou non, qui préparent ses délibérations. Cette compétence peut être déléguée au bureau.
 
-b.19 en sessions ordinaires, aux échéances fixées par la loi.
-2 Le Grand Conseil s’assemble en sessions extraordinaires:
+<sup>2</sup> Les députés peuvent former des groupes politiques, qui doivent avoir au moins cinq membres.
 
-a.
+<sup>3</sup> En principe, les groupes politiques doivent être représentés de manière équitable dans les commissions.
 
-lorsqu’il le décide spécialement;
+###### Art. 47
 
-b.
+<sup>1</sup> Le Grand Conseil ne peut délibérer que si la majorité absolue de ses membres sont présents.
 
-sur l’invitation du Conseil d’Etat;
+<sup>2</sup> Il prend ses décisions à la majorité absolue.
 
-c.
+###### Art. 48
 
-quand vingt députés le demandent en indiquant les objets à traiter.
+<sup>1</sup> Les séances du Grand Conseil sont publiques.
 
-Art. 4520
-1 Le Grand Conseil élit pour un an un président et deux vice-présidents.
-2 Le Grand Conseil dispose d’un service parlementaire indépendant.
+<sup>2</sup> Il peut toutefois décider le huis clos lorsque les circonstances l’exigent.
 
-Art. 46
-1 Le Grand Conseil désigne des commissions, permanentes ou non, qui préparent ses
+###### Art. 49[^22]
 
-délibérations. Cette compétence peut être déléguée au bureau.
-2 Les députés peuvent former des groupes politiques, qui doivent avoir au moins cinq
+<sup>1</sup> Les projets de loi et de décret font l’objet de deux lectures.
 
-membres.
-3 En principe, les groupes politiques doivent être représentés de manière équitable
-dans les commissions.
+<sup>2</sup> Les décisions font l’objet d’une seule lecture.
 
-19
-20
+<sup>3</sup> Le Grand Conseil peut dans tous les cas décider d’une seule lecture ou d’une lecture supplémentaire.
 
-Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
-Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
+### C. Droit des députés
 
-11
+###### Art. 50
 
-131.232
+<sup>1</sup> Les députés remplissent librement leur mandat.
 
-Garantie et publication des constitutions cantonales
+<sup>2</sup> Ils ne peuvent être poursuivis pénalement sans autorisation de l’assemblée pour les propos qu’ils tiennent devant elle ou en commission.
 
-Art. 47
-1 Le Grand Conseil ne peut délibérer que si la majorité absolue de ses membres sont
+<sup>3</sup> Sauf en cas de flagrant délit, ils ne peuvent être arrêtés pendant les sessions sans autorisation de l’assemblée.
 
-présents.
-2 Il prend ses décisions à la majorité absolue.
+###### Art. 51
 
-Art. 48
-1 Les séances du Grand Conseil sont publiques.
-2 Il peut toutefois décider le huis clos lorsque les circonstances l’exigent.
+<sup>1</sup> Les droits d’initiative, de motion, de postulat, d’interpellation, de résolution et de question écrite appartiennent à chaque membre du Grand Conseil.
 
-Art. 4921
-1 Les projets de loi et de décret font l’objet de deux lectures.
-2 Les décisions font l’objet d’une seule lecture.
-3 Le Grand Conseil peut dans tous les cas décider d’une seule lecture ou d’une lec-
+<sup>2</sup> La loi définit ces droits et en règle l’exercice.
 
-ture supplémentaire.
+## Chapitre II Pouvoir exécutif[^23]
 
-C. Droit des députés
-Art. 50
-1 Les députés remplissent librement leur mandat.
-2 Ils ne peuvent être poursuivis pénalement sans autorisation de l’assemblée pour les
+### A. Élection[^24]
 
-propos qu’ils tiennent devant elle ou en commission.
-3 Sauf en cas de flagrant délit, ils ne peuvent être arrêtés pendant les sessions sans
+###### Art. 52[^25]
 
-autorisation de l’assemblée.
-Art. 51
-1 Les droits d’initiative, de motion, de postulat, d’interpellation, de résolution et de
+<sup>1</sup> Le pouvoir exécutif et administratif est confié à un Conseil d’État composé de 5 membres.
 
-question écrite appartiennent à chaque membre du Grand Conseil.
-2 La loi définit ces droits et en règle l’exercice.
+<sup>2</sup> Un d’entre eux est choisi parmi les électeurs des districts actuels de Conches, Brigue, Viège, Rarogne et Loèche; un parmi les électeurs des districts de Sierre, Sion, Hérens et Conthey et un parmi les électeurs des districts de Martigny, Entremont, St‑Maurice et Monthey.
 
-21
+<sup>3</sup> Les deux autres sont choisis sur l’ensemble de tous les électeurs du Canton. Toutefois, il ne pourra y avoir plus d’un conseiller d’État nommé parmi les électeurs d’un même district.
 
-12
+<sup>4</sup> Les membres du Conseil d’État sont élus directement par le peuple, le même jour que les députés au Grand Conseil, pour entrer en fonctions le 1<sup>er</sup> mai suivant. Leur élection a lieu avec le système majoritaire. Le Conseil d’État se constitue lui-même chaque année; le président sortant de charge n’est pas immédiatement rééligible.
 
-Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
+<sup>5</sup> Il est pourvu à toute vacance au Conseil d’État dans les soixante jours, à moins que le renouvellement intégral n’intervienne dans les quatre mois.
 
-Canton du Valais. Constitution
+<sup>6</sup> La nomination des membres du Conseil d’État a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit.[^26] Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.[^27]
 
-131.232
+<sup>7</sup> Si tous les membres à élire ne réunissent pas la majorité au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre de sièges à repourvoir correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a qu’un seul candidat et un seul poste à repourvoir.[^28]
 
-Chapitre II Pouvoir exécutif22
-A. Election23
-Art. 5224
-1 Le pouvoir exécutif et administratif est confié à un Conseil d’Etat composé de
+<sup>8</sup> Si le nombre des citoyens qui ont obtenu la majorité absolue dépasse celui des citoyens à élire, ceux qui ont obtenu le plus grand nombre de voix sont nommés.
 
-5 membres.
-2 Un d’entre eux est choisi parmi les électeurs des districts actuels de Conches, Bri-
+<sup>9</sup> Au cas où deux ou plusieurs citoyens du même district auraient obtenu la majorité absolue, celui qui aura obtenu le plus grand nombre de voix sera seul nommé.
 
-gue, Viège, Rarogne et Loèche; un parmi les électeurs des districts de Sierre, Sion,
-Hérens et Conthey et un parmi les électeurs des districts de Martigny, Entremont,
-St-Maurice et Monthey.
-3 Les deux autres sont choisis sur l’ensemble de tous les électeurs du Canton. Tou-
+<sup>10</sup> En cas d’égalité de suffrages, le sort décide.
 
-tefois, il ne pourra y avoir plus d’un conseiller d’Etat nommé parmi les électeurs
-d’un même district.
-4 Les membres du Conseil d’Etat sont élus directement par le peuple, le même jour
+### B.[^29] Organisation et attributions
 
-que les députés au Grand Conseil, pour entrer en fonctions le 1er mai suivant. Leur
-élection a lieu avec le système majoritaire. Le Conseil d’Etat se constitue lui-même
-chaque année; le président sortant de charge n’est pas immédiatement rééligible.
-5 Il est pourvu à toute vacance au Conseil d’Etat dans les soixante jours, à moins que
+###### Art. 53
 
-le renouvellement intégral n’intervienne dans les quatre mois.
-6 La nomination des membres du Conseil d’Etat a lieu par un même scrutin de liste.
+<sup>1</sup> Le Conseil d’État exerce le pouvoir exécutif et administratif et jouit de toute compétence qui lui est attribuée par la Constitution ou par la loi.
 
-Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront
-reprises le deuxième dimanche qui suit. Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.25
-7 Si tous les membres à élire ne réunissent pas la majorité au premier tour de scrutin,
+<sup>2</sup> Il agit en collège.
 
-il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus
-grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue.
-Toutefois, si, au deuxième tour, le nombre de sièges à repourvoir correspond au
-nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection
-tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il
-n’y a qu’un seul candidat et un seul poste à repourvoir.26
-8 Si le nombre des citoyens qui ont obtenu la majorité absolue dépasse celui des
+<sup>3</sup> Les affaires importantes restent toujours de sa compétence.
 
-citoyens à élire, ceux qui ont obtenu le plus grand nombre de voix sont nommés.
+<sup>4</sup> Il répartit les affaires entre les départements dont le nombre et les attributions sont fixés par une ordonnance approuvée par le Grand Conseil.
 
-22
-23
-24
+<sup>5</sup> Pour le surplus, le Conseil d’État s’organise lui-même.
 
-25
-26
+###### Art. 54
 
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921
-(T. XXVII 119; BO 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142;
-FF 1921 I 143).
-Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997.
-Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
-Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997.
-Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+Dans ses relations avec le Grand Conseil, le Conseil d’État a notamment les attributions suivantes:
 
-13
+- a. il présente les projets de dispositions constitutionnelles, lois, de décrets ou de décisions;
+- b. il fait rapport sur les initiatives populaires, sur les initiatives, motions, postulats et résolutions des députés, et répond à leurs interpellations et questions;
+- c. il soumet au Grand Conseil le projet de budget, les comptes de l’État et le rapport de gestion;
+- d. il peut faire des propositions au Grand Conseil;
+- e. il soumet au Grand Conseil les projets de traités, conventions et concordats qui renferment des règles de droit ou engendrent des dépenses relevant de sa compétence.
 
-131.232
+###### Art. 55
 
-Garantie et publication des constitutions cantonales
+Le Conseil d’État exerce notamment les compétences administratives suivantes:
 
-9 Au cas où deux ou plusieurs citoyens du même district auraient obtenu la majorité
+- a. il nomme le personnel de l’État, sauf exceptions prévues par la loi;
+- b. il surveille les autorités inférieures ainsi que les corporations et établissements de droit public;
+- c. il représente l’État, conclut les traités, concordats et conventions de droit public, et répond aux consultations requises du canton;
+- d. il dirige l’administration, planifie et coordonne ses activités.
 
-absolue, celui qui aura obtenu le plus grand nombre de voix sera seul nommé.
-10 En cas d’égalité de suffrages, le sort décide.
+###### Art. 56
 
-B.27 Organisation et attributions
-Art. 53
-1 Le Conseil d’Etat exerce le pouvoir exécutif et administratif et jouit de toute com-
+<sup>1</sup> Le Conseil d’État assure l’ordre public et dispose à cette fin des forces policières et militaires du canton.
 
-pétence qui lui est attribuée par la Constitution ou par la loi.
-2 Il agit en collège.
-3 Les affaires importantes restent toujours de sa compétence.
-4 Il répartit les affaires entre les départements dont le nombre et les attributions sont
+<sup>2</sup> Il exerce les pouvoirs extraordinaires en cas de danger grave et imminent, en avisant immédiatement le Grand Conseil des mesures qu’il prend.
 
-fixés par une ordonnance approuvée par le Grand Conseil.
-5 Pour le surplus, le Conseil d’Etat s’organise lui-même.
+###### Art. 57
 
-Art. 54
-Dans ses relations avec le Grand Conseil, le Conseil d’Etat a notamment les attributions suivantes:
-a.
+<sup>1</sup> Le Conseil d’État édicte sous forme de règlement les dispositions nécessaires à l’application des lois et décrets cantonaux.
 
-il présente les projets de dispositions constitutionnelles, lois, de décrets ou de
-décisions;
+<sup>2</sup> La loi peut déléguer au Conseil d’État la compétence d’édicter des ordonnances en fixant leur but et les principes qui régissent leur contenu. La délégation doit toucher un domaine déterminé. Les ordonnances peuvent être subordonnées à l’approbation du Grand Conseil.
 
-b.
+<sup>3</sup> Le Conseil d’État traite les autres affaires sous forme d’arrêté ou de décision.
 
-il fait rapport sur les initiatives populaires, sur les initiatives, motions, postulats et résolutions des députés, et répond à leurs interpellations et questions;
+###### Art. 58
 
-c.
+<sup>1</sup> Le Conseil d’État promulgue les règles de droit, les met en vigueur, à moins que le Grand Conseil ne le décide lui-même, et pourvoit à leur application.
 
-il soumet au Grand Conseil le projet de budget, les comptes de l’Etat et le
-rapport de gestion;
+<sup>2</sup> Il met en vigueur les dispositions constitutionnelles directement applicables immédiatement après leur approbation par l’Assemblée fédérale.
 
-d.
+###### Art. 59
 
-il peut faire des propositions au Grand Conseil;
+<sup>1</sup> Le gouvernement a, dans chaque district, un représentant sous le nom de préfet et un sous-préfet.
 
-e.
+<sup>2</sup> Les attributions du Préfet sont déterminées par la loi.
 
-il soumet au Grand Conseil les projets de traités, conventions et concordats
-qui renferment des règles de droit ou engendrent des dépenses relevant de sa
-compétence.
+## Chapitre III Pouvoir judiciaire
 
-Art. 55
-Le Conseil d’Etat exerce notamment les compétences administratives suivantes:
+###### Art. 60
 
-27
+<sup>1</sup> Le pouvoir judiciaire est indépendant.
 
-14
+<sup>2</sup> et <sup>3</sup> …[^30]
 
-a.
+###### Art. 61
 
-il nomme le personnel de l’Etat, sauf exceptions prévues par la loi;
+Le Tribunal cantonal présente annuellement au Grand Conseil, par l’intermédiaire du Conseil d’État, un rapport sur toutes les parties de l’administration judiciaire.
 
-b.
+###### Art. 62
 
-il surveille les autorités inférieures ainsi que les corporations et établissements de droit public;
-
-c.
-
-il représente l’Etat, conclut les traités, concordats et conventions de droit public, et répond aux consultations requises du canton;
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-
-Canton du Valais. Constitution
-
-d.
-
-131.232
-
-il dirige l’administration, planifie et coordonne ses activités.
-
-Art. 56
-1 Le Conseil d’Etat assure l’ordre public et dispose à cette fin des forces policières et
-
-militaires du canton.
-2 Il exerce les pouvoirs extraordinaires en cas de danger grave et imminent, en avi-
-
-sant immédiatement le Grand Conseil des mesures qu’il prend.
-Art. 57
-1 Le Conseil d’Etat édicte sous forme de règlement les dispositions nécessaires à
-
-l’application des lois et décrets cantonaux.
-2 La loi peut déléguer au Conseil d’Etat la compétence d’édicter des ordonnances en
-
-fixant leur but et les principes qui régissent leur contenu. La délégation doit toucher
-un domaine déterminé. Les ordonnances peuvent être subordonnées à l’approbation
-du Grand Conseil.
-3 Le Conseil d’Etat traite les autres affaires sous forme d’arrêté ou de décision.
-
-Art. 58
-1 Le Conseil d’Etat promulgue les règles de droit, les met en vigueur, à moins que le
-
-Grand Conseil ne le décide lui-même, et pourvoit à leur application.
-2 Il met en vigueur les dispositions constitutionnelles directement applicables immé-
-
-diatement après leur approbation par l’Assemblée fédérale.
-Art. 59
-1 Le gouvernement a, dans chaque district, un représentant sous le nom de préfet et
-
-un sous-préfet.
-2 Les attributions du Préfet sont déterminées par la loi.
-
-Chapitre III Pouvoir judiciaire
-Art. 60
-1 Le pouvoir judiciaire est indépendant.
-2 et 3 …28
-
-28
-
-Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de
-l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-
-15
-
-131.232
-
-Garantie et publication des constitutions cantonales
-
-Art. 61
-Le Tribunal cantonal présente annuellement au Grand Conseil, par l’intermédiaire du
-Conseil d’Etat, un rapport sur toutes les parties de l’administration judiciaire.
-Art. 62
-1 Il y a par commune ou par cercle un juge et un juge-substitut;
+<sup>1</sup> Il y a par commune ou par cercle un juge et un juge-substitut;
 
 par arrondissement, un tribunal au civil, au correctionnel et au criminel;
+
 et pour le Canton, un Tribunal cantonal.
-2 Les membres du Tribunal cantonal doivent connaître les deux langues nationales.
 
-Art. 63
-1 Le nombre des arrondissements, la composition et la compétence des tribunaux, la
+<sup>2</sup> Les membres du Tribunal cantonal doivent connaître les deux langues nationales.
 
-nomination et le mode de rétribution des juges, ainsi que l’incompatibilité entre les
-fonctions judiciaires et d’autres fonctions sont déterminées par la loi.
-2 Il ne peut y avoir plus de quatre tribunaux d’arrondissement.
-3 Les juges de cercle ou de commune et leurs substituts sont nommés par les élec-
+###### Art. 63
 
-teurs du cercle ou de la commune.
-4 Pour la formation des cercles, on tient compte de la population des communes et de
+<sup>1</sup> Le nombre des arrondissements, la composition et la compétence des tribunaux, la nomination et le mode de rétribution des juges, ainsi que l’incompatibilité entre les fonctions judiciaires et d’autres fonctions sont déterminées par la loi.
 
-leur situation topographique.
-5 Le vote a lieu dans chaque commune.
+<sup>2</sup> Il ne peut y avoir plus de quatre tribunaux d’arrondissement.
 
-Art. 64
-Il peut être institué, par voie législative, un tribunal de commerce et un ou plusieurs
-tribunaux de prud’hommes.
-Art. 65
-1 Il y a un Tribunal du Contentieux de l’administration et une Cour chargée de sta-
+<sup>3</sup> Les juges de cercle ou de commune et leurs substituts sont nommés par les électeurs du cercle ou de la commune.
 
-tuer sur les conflits de compétence entre le pouvoir administratif et le pouvoir judiciaire.
-2 Cette Cour et ce Tribunal sont organisés par des lois spéciales.
+<sup>4</sup> Pour la formation des cercles, on tient compte de la population des communes et de leur situation topographique.
 
-Art. 65a29
-1 Le Conseil de la magistrature est une autorité indépendante de surveillance de la
+<sup>5</sup> Le vote a lieu dans chaque commune.
 
-Justice.
-2 Il exerce la surveillance administrative et disciplinaire sur les autorités judiciaires
+###### Art. 64
 
-cantonales et les magistrats du ministère public. Est réservée la compétence exclusive du Grand Conseil de révoquer, pour de justes motifs, les magistrats qu’il a élus.
-29
+Il peut être institué, par voie législative, un tribunal de commerce et un ou plusieurs tribunaux de prud’hommes.
 
-16
+###### Art. 65
 
-Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018.
-Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
+<sup>1</sup> Il y a un Tribunal du Contentieux de l’administration et une Cour chargée de statuer sur les conflits de compétence entre le pouvoir administratif et le pouvoir judiciaire.
 
-Canton du Valais. Constitution
+<sup>2</sup> Cette Cour et ce Tribunal sont organisés par des lois spéciales.
 
-131.232
+###### Art. 65a[^31]
 
-3 Le Conseil de la magistrature est soumis à la haute surveillance du Grand Conseil.
-4 Le Grand Conseil élit les membres du Conseil de la magistrature qui ne sont pas
+<sup>1</sup> Le Conseil de la magistrature est une autorité indépendante de surveillance de la Justice.
 
-désignés par la loi.
-5 Pour le surplus, la loi fixe:
+<sup>2</sup> Il exerce la surveillance administrative et disciplinaire sur les autorités judiciaires cantonales et les magistrats du ministère public. Est réservée la compétence exclusive du Grand Conseil de révoquer, pour de justes motifs, les magistrats qu’il a élus.
 
-a.
+<sup>3</sup> Le Conseil de la magistrature est soumis à la haute surveillance du Grand Conseil.
 
-la composition, le mode de désignation et l’organisation du Conseil de la
-magistrature;
+<sup>4</sup> Le Grand Conseil élit les membres du Conseil de la magistrature qui ne sont pas désignés par la loi.
 
-b.
+<sup>5</sup>
 
-la voie de recours contre les décisions du Conseil de la magistrature;
+Pour le surplus, la loi fixe:
 
-c.
+- a. la composition, le mode de désignation et l’organisation du Conseil de la magistrature;
+- b. la voie de recours contre les décisions du Conseil de la magistrature;
+- c. les rapports du Conseil de la magistrature avec le Grand Conseil, le Tribunal cantonal et le ministère public;
+- d. la collaboration du Conseil de la magistrature aux élections judiciaires.
 
-les rapports du Conseil de la magistrature avec le Grand Conseil, le Tribunal
-cantonal et le ministère public;
+# Titre VI Régime de district et de commune
 
-d.
+## Chapitre I Conseil de district
 
-la collaboration du Conseil de la magistrature aux élections judiciaires.
+###### Art. 66
 
-Titre VI
-Chapitre I
+<sup>1</sup> Il y a dans chaque district un Conseil de district nommé pour quatre ans.
 
-Régime de district et de commune
-Conseil de district
+<sup>2</sup> Le Conseil de la commune nomme ses délégués au Conseil de district, à raison d’un délégué sur 300 âmes de population.
 
-Art. 66
-1 Il y a dans chaque district un Conseil de district nommé pour quatre ans.
-2 Le Conseil de la commune nomme ses délégués au Conseil de district, à raison
+<sup>3</sup> La fraction de 151 compte pour l’entier.
 
-d’un délégué sur 300 âmes de population.
-3 La fraction de 151 compte pour l’entier.
-4 Chaque commune a un délégué, quelle que soit sa population.
-5 Le Conseil de district est présidé par le Préfet du district ou son substitut.
+<sup>4</sup> Chaque commune a un délégué, quelle que soit sa population.
 
-Art. 67
-1 Le Conseil règle les comptes du district et répartit entre les communes, sous réserve
+<sup>5</sup> Le Conseil de district est présidé par le Préfet du district ou son substitut.
 
-de recours au Conseil d’Etat, les charges que le district est appelé à supporter.
-2 Il prend annuellement connaissance du compte rendu de l’administration financière
+###### Art. 67
 
-de l’Etat.
-3 Il représente le district et veille spécialement à son développement économique et à
+<sup>1</sup> Le Conseil règle les comptes du district et répartit entre les communes, sous réserve de recours au Conseil d’État, les charges que le district est appelé à supporter.
 
-l’écoulement de ses produits agricoles.
-Art. 68
+<sup>2</sup> Il prend annuellement connaissance du compte rendu de l’administration financière de l’État.
+
+<sup>3</sup> Il représente le district et veille spécialement à son développement économique et à l’écoulement de ses produits agricoles.
+
+###### Art. 68
+
 La loi détermine l’organisation et les autres attributions de ce Conseil.
 
-17
+## Chapitre II[^32] Régime communal
 
-131.232
+### A. Dispositions générales
 
-Garantie et publication des constitutions cantonales
+###### Art. 69
 
-Chapitre II30 Régime communal
-A. Dispositions générales
-Art. 69
-Les communes sont autonomes dans le cadre de la Constitution et des lois. Elles sont
-compétentes pour accomplir les tâches locales et celles qu’elles peuvent assumer
-seules ou en s’associant avec d’autres communes.
-Art. 70
-1 Les communes jouissent de leur autonomie en respectant le bien commun et l’intérêt des autres collectivités publiques.
-2 Elles accomplissent leurs tâches propres et celles que leur attribue la loi.
-3 Elles utilisent judicieusement et administrent avec soin le patrimoine communal.
+Les communes sont autonomes dans le cadre de la Constitution et des lois. Elles sont compétentes pour accomplir les tâches locales et celles qu’elles peuvent assumer seules ou en s’associant avec d’autres communes.
 
-Art. 71
-1 Les
+###### Art. 70
 
-communes peuvent s’associer pour réaliser en commun certaines tâches
-d’utilité publique et constituer à cet effet des associations de droit public dotées de la
-personnalité juridique ou collaborer de toute autre manière. La loi fixe les principes
-de la collaboration, de la création et du fonctionnement des associations de communes.
+<sup>1</sup> Les communes jouissent de leur autonomie en respectant le bien commun et l’intérêt des autres collectivités publiques.
 
-2 Sous certaines conditions précisées par la loi, le Conseil d’Etat peut contraindre des
+<sup>2</sup> Elles accomplissent leurs tâches propres et celles que leur attribue la loi.
 
-communes à collaborer ou à s’associer.
-Art. 72
-1 Il y a dans chaque commune:
+<sup>3</sup> Elles utilisent judicieusement et administrent avec soin le patrimoine communal.
 
-a.
+###### Art. 71
 
-une assemblée des citoyens habiles à voter dans la commune;
+<sup>1</sup> Les communes peuvent s’associer pour réaliser en commun certaines tâches d’utilité publique et constituer à cet effet des associations de droit public dotées de la personnalité juridique ou collaborer de toute autre manière. La loi fixe les principes de la collaboration, de la création et du fonctionnement des associations de communes.
 
-b.
+<sup>2</sup> Sous certaines conditions précisées par la loi, le Conseil d’État peut contraindre des communes à collaborer ou à s’associer.
 
-un conseil communal élu par l’assemblée des citoyens.
+###### Art. 72
 
-2 L’assemblée des citoyens choisit un président et un vice-président parmi les con-
+<sup>1</sup>
 
-seillers.
-3 Pour le surplus, la loi fixe les principes de l’organisation des communes.
+Il y a dans chaque commune:
 
-Art. 73
-1 Dans les communes de plus de 700 habitants, l’assemblée des citoyens peut élire un
+- a. une assemblée des citoyens habiles à voter dans la commune;
+- b. un conseil communal élu par l’assemblée des citoyens.
 
-conseil général. La loi en détermine l’organisation et les compétences.
-2 Les citoyens ont un droit de référendum facultatif contre les décisions prises par le
+<sup>2</sup> L’assemblée des citoyens choisit un président et un vice-président parmi les conseillers.
 
-conseil général à la place de l’assemblée communale. La loi règle l’exercice de ce
-droit.
-30
+<sup>3</sup> Pour le surplus, la loi fixe les principes de l’organisation des communes.
 
-18
+###### Art. 73
 
-Accepté en votation populaire du 28 sept. 1975, en vigueur depuis le 1er fév. 1981. Garantie de l’Ass. féd. du 24 juin 1976 (FF 1976 II 1025 art. 1 ch. 2 565).
+<sup>1</sup> Dans les communes de plus de 700 habitants, l’assemblée des citoyens peut élire un conseil général. La loi en détermine l’organisation et les compétences.
 
-Canton du Valais. Constitution
+<sup>2</sup> Les citoyens ont un droit de référendum facultatif contre les décisions prises par le conseil général à la place de l’assemblée communale. La loi règle l’exercice de ce droit.
 
-131.232
+<sup>3</sup> Ces dispositions ne sont pas applicables à la commune bourgeoisiale.
 
-3 Ces dispositions ne sont pas applicables à la commune bourgeoisiale.
+###### Art. 74
 
-Art. 74
-1 Les communes ont la faculté d’introduire le droit d’initiative. Dans les communes
+<sup>1</sup> Les communes ont la faculté d’introduire le droit d’initiative. Dans les communes connaissant ce droit, les citoyens peuvent adresser au conseil communal des initiatives conçues en termes généraux, portant sur l’adoption ou la modification de règlements qui sont de la compétence de l’assemblée communale.
 
-connaissant ce droit, les citoyens peuvent adresser au conseil communal des initiatives conçues en termes généraux, portant sur l’adoption ou la modification de règlements qui sont de la compétence de l’assemblée communale.
-2 La loi règle les modalités d’introduction et d’exercice de ce droit.
+<sup>2</sup> La loi règle les modalités d’introduction et d’exercice de ce droit.
 
-Art. 75
-1 Les communes sont soumises à la surveillance du Conseil d’Etat dans les limites de
+###### Art. 75
 
-l’art. 69. La loi détermine la nature de cette surveillance, notamment en matière de
-gestion. Dans la mesure où la Constitution et les lois ne prévoient pas expressément
-le contraire, le pouvoir d’examen du Conseil d’Etat se restreint à la légalité.
-2 Les règlements élaborés par les communes doivent être homologués par le Conseil
+<sup>1</sup> Les communes sont soumises à la surveillance du Conseil d’État dans les limites de l’art. 69. La loi détermine la nature de cette surveillance, notamment en matière de gestion. Dans la mesure où la Constitution et les lois ne prévoient pas expressément le contraire, le pouvoir d’examen du Conseil d’État se restreint à la légalité.
 
-d’Etat.
-3 La loi peut prévoir que des projets importants des communes soient soumis à
+<sup>2</sup> Les règlements élaborés par les communes doivent être homologués par le Conseil d’État.
 
-l’homologation ou à l’approbation du Conseil d’Etat.31
-4 La loi fixe les modalités de l’homologation.
+<sup>3</sup> La loi peut prévoir que des projets importants des communes soient soumis à l’homologation ou à l’approbation du Conseil d’État.[^33]
 
-Art. 76
+<sup>4</sup> La loi fixe les modalités de l’homologation.
+
+###### Art. 76
+
 Sont considérées comme communes:
-a.
 
-les communes municipales;
+- a. les communes municipales;
+- b. les communes bourgeoisiales;
+- c.[^34] …
 
-b.
+### B. Communes municipales
 
-les communes bourgeoisiales;
+###### Art. 77
 
-c.32 …
+<sup>1</sup> La commune municipale est composée des personnes habitant le territoire communal.
 
-B. Communes municipales
-Art. 77
-1 La commune municipale est composée des personnes habitant le territoire communal.
-2 Sous réserve de l’art. 26, le territoire des communes municipales est garanti.
+<sup>2</sup> Sous réserve de l’art. 26, le territoire des communes municipales est garanti.
 
-Art. 78
-1 L’assemblée primaire est composée des citoyens habiles à voter dans la commune.
-31
-32
+###### Art. 78
 
-Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
-Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de
-l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+<sup>1</sup> L’assemblée primaire est composée des citoyens habiles à voter dans la commune.
 
-19
+<sup>2</sup> Elle élit un conseil municipal de trois à quinze membres, le président ainsi que le vice-président et, le cas échéant, le conseil général.
 
-131.232
+<sup>3</sup>
 
-Garantie et publication des constitutions cantonales
+Dans les communes sans conseil général, l’assemblée primaire décide notamment:
 
-2 Elle élit un conseil municipal de trois à quinze membres, le président ainsi que le
+- a. des règlements communaux, sauf exceptions fixées dans la loi;
+- b. des projets importants de vente, d’octroi de droits réels restreints, d’échange, de bail, d’aliénation de capitaux, de prêt, d’emprunt, de cautionnement, d’octroi et de transfert de concessions hydrauliques;
+- c. des dépenses nouvelles de caractère non obligatoire dont le montant est fixé par la loi;
+- d. du budget et des comptes.[^35]
 
-vice-président et, le cas échéant, le conseil général.
-3 Dans les communes sans conseil général, l’assemblée primaire décide notamment:
+<sup>4</sup> Dans les autres communes, le conseil général remplace l’assemblée primaire dont il a au moins les mêmes compétences, sauf en matière électorale.
 
-a.
+<sup>5</sup> Dans les deux cas, la loi fixe les autres compétences et règle l’exercice de ces droits.
 
-des règlements communaux, sauf exceptions fixées dans la loi;
+###### Art. 79
 
-b.
+<sup>1</sup>
 
-des projets importants de vente, d’octroi de droits réels restreints, d’échange,
-de bail, d’aliénation de capitaux, de prêt, d’emprunt, de cautionnement,
-d’octroi et de transfert de concessions hydrauliques;
+Le conseil municipal a les attributions suivantes:
 
-c.
+- a. il pourvoit à l’administration communale;
+- b. il élabore et applique les règlements communaux;
+- c. il fait exécuter la législation cantonale;
+- d. il nomme les employés;
+- e.[^36] il élabore le projet de budget.
+- f. il établit les comptes.
 
-des dépenses nouvelles de caractère non obligatoire dont le montant est fixé
-par la loi;
+<sup>2</sup> Dans les communes sans conseil bourgeoisial, le conseil municipal en remplit les fonctions.
 
-d.
+### C. Communes bourgeoisiales
 
-du budget et des comptes.33
+###### Art. 80
 
-4 Dans les autres communes, le conseil général remplace l’assemblée primaire dont il
+La commune bourgeoisiale est une collectivité de droit public chargée de réaliser des tâches d’intérêt public fixées par la loi.
 
-a au moins les mêmes compétences, sauf en matière électorale.
-5 Dans les deux cas, la loi fixe les autres compétences et règle l’exercice de ces
+###### Art. 81
 
-droits.
-Art. 79
-1 Le conseil municipal a les attributions suivantes:
+<sup>1</sup> L’assemblée bourgeoisiale est composée des bourgeois domiciliés sur le territoire bourgeoisial. La loi peut étendre l’exercice de certains droits aux bourgeois domiciliés dans le canton.
 
-a.
+<sup>2</sup> L’assemblée bourgeoisiale a, sur le plan bourgeoisial, les mêmes compétences que l’assemblée primaire. Elle décide en outre de la réception des nouveaux bourgeois.
 
-il pourvoit à l’administration communale;
+###### Art. 82
 
-b.
+<sup>1</sup> L’assemblée bourgeoisiale a le droit de demander la formation d’un conseil bourgeoisial séparé. Cette demande doit être présentée à la fin d’une période administrative, selon les prescriptions de la loi.
 
-il élabore et applique les règlements communaux;
+<sup>2</sup> Le conseil bourgeoisial se compose de trois membres au moins et de neuf au plus.
 
-c.
+### D. …
 
-il fait exécuter la législation cantonale;
+###### Art. 83[^37]
 
-d.
+# Titre VII Mode d’élection, conditions d’éligibilité, durée des fonctions publiques
 
-il nomme les employés;
+###### Art. 84[^38]
 
-e.34 il élabore le projet de budget.
-f.
+<sup>1</sup> Le Grand Conseil se compose de 130 députés et d’autant de suppléants répartis entre les districts et élus directement par le peuple.
 
-il établit les comptes.
+<sup>2</sup> Le district de Rarogne, composé de deux demi-districts disposant chacun de ses propres organes et compétences, forme deux arrondissements électoraux.
 
-2 Dans les communes sans conseil bourgeoisial, le conseil municipal en remplit les
+<sup>3</sup> Le mode de répartition des sièges entre les districts et demi-districts est le suivant:
 
-fonctions.
+Le chiffre total de la population suisse de résidence est divisé par 130. Le quotient ainsi obtenu est élevé au nombre entier immédiatement supérieur et celui-ci constitue le quotient électoral. Chaque district ou demi-district obtient autant de députés et de suppléants que le chiffre de sa population suisse de résidence contient de fois le quotient électoral. Si après cette répartition tous les sièges ne sont pas encore attribués, les sièges restant sont dévolus aux districts et aux demi-districts qui accusent les plus forts restes.
 
-C. Communes bourgeoisiales
-Art. 80
-La commune bourgeoisiale est une collectivité de droit public chargée de réaliser des
-tâches d’intérêt public fixées par la loi.
+<sup>4</sup> Le Conseil d’État fixe après chaque recensement de la population le nombre de sièges attribués à chaque district et demi-district.
 
-33
-34
+<sup>5</sup> La votation du peuple a lieu dans les communes.
 
-20
+<sup>6</sup> L’élection se fait par district et demi-district, selon le système de la représentation proportionnelle. Le mode d’application de ce principe est déterminé par la loi.
 
-Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
-Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+###### Art. 85
 
-Canton du Valais. Constitution
+<sup>1</sup> Le Grand Conseil, le Conseil d’État, les fonctionnaires de l’ordre judiciaire, les Conseils communaux et les Conseils bourgeoisiaux sont nommés pour une période de quatre ans.
 
-131.232
+<sup>2</sup> Le président et le vice-président du Conseil d’État sont soumis à la réélection toutes les années. Le président n’est pas immédiatement rééligible.
 
-Art. 81
-1 L’assemblée bourgeoisiale est composée des bourgeois domiciliés sur le territoire
+###### Art. 85a [^39]
 
-bourgeoisial. La loi peut étendre l’exercice de certains droits aux bourgeois domiciliés dans le canton.
-2 L’assemblée bourgeoisiale a, sur le plan bourgeoisial, les mêmes compétences que
+<sup>1</sup> Les députés au Conseil des États sont nommés directement par le peuple lors des élections pour le renouvellement ordinaire du Conseil national. Ces élections se font avec le système majoritaire dans tout le Canton formant un seul arrondissement électoral.[^40]
 
-l’assemblée primaire. Elle décide en outre de la réception des nouveaux bourgeois.
-Art. 82
-1 L’assemblée bourgeoisiale a le droit de demander la formation d’un conseil bour-
+<sup>2</sup> La nomination des députés au Conseil des États a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit.[^41] Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.[^42]
 
-geoisial séparé. Cette demande doit être présentée à la fin d’une période administrative, selon les prescriptions de la loi.
-2 Le conseil bourgeoisial se compose de trois membres au moins et de neuf au plus.
+<sup>3</sup> Si tous les députés ne réunissent pas la majorité absolue au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre des députés à élire correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a qu’un seul candidat et un seul poste à repourvoir.[^43]
 
-D. …
-Art. 8335
+<sup>4</sup> Si le nombre des citoyens qui ont obtenu la majorité absolue dépasse celui des citoyens à élire, ceux qui ont obtenu le plus grand nombre de voix sont nommés.
 
-Titre VII
-Mode d’élection, conditions d’éligibilité, durée des fonctions publiques
-Art. 8436
-1 Le Grand Conseil se compose de 130 députés et d’autant de suppléants répartis
+<sup>5</sup> En cas d’égalité de suffrages, le sort décide.
 
-entre les districts et élus directement par le peuple.
-2 Le district de Rarogne, composé de deux demi-districts disposant chacun de ses
+###### Art. 86
 
-propres organes et compétences, forme deux arrondissements électoraux.
-3 Le mode de répartition des sièges entre les districts et demi-districts est le suivant:
+<sup>1</sup> La nomination des membres et des suppléants du Grand Conseil a lieu le premier dimanche de mars, pour chaque renouvellement de législature.
 
-Le chiffre total de la population suisse de résidence est divisé par 130. Le quotient
-ainsi obtenu est élevé au nombre entier immédiatement supérieur et celui-ci constitue
-le quotient électoral. Chaque district ou demi-district obtient autant de députés et de
-suppléants que le chiffre de sa population suisse de résidence contient de fois le quotient électoral. Si après cette répartition tous les sièges ne sont pas encore attribués,
-les sièges restant sont dévolus aux districts et aux demi-districts qui accusent les plus
-forts restes.
-4 Le Conseil d’Etat fixe après chaque recensement de la population le nombre de siè-
+<sup>2</sup> Le Grand Conseil nouvellement élu entre en fonction à l’ouverture de la session constitutive.
 
-ges attribués à chaque district et demi-district.
-5 La votation du peuple a lieu dans les communes.
-35
-36
+###### Art. 87[^44]
 
-Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de
-l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
-Accepté en votation populaire du 9 juin 1985, en vigueur depuis le 1er janv. 1987. Garantie de l’Ass. féd. du 21 mars 1986 (FF 1986 I 866 art. 1 ch. 5 113).
+<sup>1</sup> Les membres du conseil général sont élus par le corps électoral selon le système proportionnel.
 
-21
+<sup>2</sup> Les membres du conseil municipal et bourgeoisial sont élus par le corps électoral selon le système proportionnel. Dans les communes bourgeoisiales et dans les communes municipales dont la population est inférieure au nombre fixé dans la loi, le corps électoral peut, à la majorité de ses membres, décider un changement du système d’élection aux conditions fixées par la loi. Le système majoritaire est maintenu dans les communes bourgeoisiales et dans les communes municipales qui connaissent ce système à l’entrée en vigueur de la présente réforme.
 
-131.232
+<sup>3</sup> Le président, le vice-président, le juge et le vice-juge sont élus par le corps électoral selon le système majoritaire.
 
-Garantie et publication des constitutions cantonales
+<sup>4</sup> La loi fixe les modalités d’élection et la date du scrutin.
 
-6 L’élection se fait par district et demi-district, selon le système de la représentation
+###### Art. 88[^45]
 
-proportionnelle. Le mode d’application de ce principe est déterminé par la loi.
-Art. 85
-1 Le Grand Conseil, le Conseil d’Etat, les fonctionnaires de l’ordre judiciaire, les
+<sup>1</sup> Les citoyens et citoyennes exercent leurs droits politiques à l’âge de 18 ans révolus.
 
-Conseils communaux et les Conseils bourgeoisiaux sont nommés pour une période
-de quatre ans.
-2 Le président et le vice-président du Conseil d’Etat sont soumis à la réélection tou-
+<sup>2</sup> Tout électeur et toute électrice est éligible aux fonctions publiques.
 
-tes les années. Le président n’est pas immédiatement rééligible.
-Art. 85a 37
-1 Les députés au Conseil des Etats sont nommés directement par le peuple lors des
+###### Art. 89[^46]
 
-élections pour le renouvellement ordinaire du Conseil national. Ces élections se font
-avec le système majoritaire dans tout le Canton formant un seul arrondissement
-électoral.38
-2 La nomination des députés au Conseil des Etats a lieu par un même scrutin de liste.
+<sup>1</sup> …[^47]
 
-Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront
-reprises le deuxième dimanche qui suit. Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.39
-3 Si tous les députés ne réunissent pas la majorité absolue au premier tour de scrutin,
+<sup>2</sup> Le citoyen ne peut voter que dans une seule commune municipale et bourgeoisiale.
 
-il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus
-grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue.
-Toutefois, si, au deuxième tour, le nombre des députés à élire correspond au nombre
-de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite
-s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a
-qu’un seul candidat et un seul poste à repourvoir.40
-4 Si le nombre des citoyens qui ont obtenu la majorité absolue dépasse celui des
+###### Art. 90[^48]
 
-citoyens à élire, ceux qui ont obtenu le plus grand nombre de voix sont nommés.
-5 En cas d’égalité de suffrages, le sort décide.
+<sup>1</sup> La loi règle les incompatibilités.
 
-Art. 86
-1 La nomination des membres et des suppléants du Grand Conseil a lieu le premier
+<sup>2</sup>
 
-dimanche de mars, pour chaque renouvellement de législature.
+Elle veille notamment à éviter que:
 
-37
+- a. le même citoyen occupe simultanément des fonctions qui relèvent de plusieurs pouvoirs publics;
+- b. la même personne appartienne à deux organes dont l’un est subordonné à l’autre;
+- c. les membres de la même famille siègent dans la même autorité;
+- d. le citoyen investi d’une fonction publique exerce d’autres activités qui porteraient préjudice à l’accomplissement de sa fonction.
 
-38
-39
-40
+<sup>3</sup> Sauf exception prévue par la loi, les incompatibilités sont applicables aux suppléants et aux substituts.
 
-22
+<sup>4</sup> La loi peut prévoir d’autres exceptions, notamment pour le régime communal.
 
-Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921
-(T. XXVII 119; BO 1921 10). Garantie de l’Ass féd. du 17 fév. 1921 (RO 37 142;
-FF 1921 I 143).
-Accepté en votation populaire du 11 mars 1934, en vigueur depuis le 6 juil. 1934
-(T. XXXIV 76). Garantie de l’Ass. féd. du 22 juin 1934 (RO 50 508; FF 1934 I 977).
-Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997.
-Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
-Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997.
-Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+<sup>5</sup> Un seul membre du Conseil d’État peut siéger aux chambres fédérales.
 
-Canton du Valais. Constitution
+###### Art. 91[^49]
 
-131.232
+###### Art. 92
 
-2 Le Grand Conseil nouvellement élu entre en fonction à l’ouverture de la session
+Les cas d’exclusion du droit de vote et du droit d’éligibilité sont déterminés par la législation fédérale et cantonale.
 
-constitutive.
-Art. 8741
-1 Les membres du conseil général sont élus par le corps électoral selon le système
+###### Art. 93 à 99[^50]
 
-proportionnel.
-2 Les membres du conseil municipal et bourgeoisial sont élus par le corps électoral
+# Titre VIII Révision de la Constitution[^51]
 
-selon le système proportionnel. Dans les communes bourgeoisiales et dans les communes municipales dont la population est inférieure au nombre fixé dans la loi, le
-corps électoral peut, à la majorité de ses membres, décider un changement du système d’élection aux conditions fixées par la loi. Le système majoritaire est maintenu
-dans les communes bourgeoisiales et dans les communes municipales qui connaissent ce système à l’entrée en vigueur de la présente réforme.
-3 Le président, le vice-président, le juge et le vice-juge sont élus par le corps électo-
+###### Art. 100[^52]
 
-ral selon le système majoritaire.
-4 La loi fixe les modalités d’élection et la date du scrutin.
+<sup>1</sup> Six mille citoyens actifs peuvent demander la révision totale ou partielle de la Constitution.
 
-Art. 8842
-1 Les citoyens et citoyennes exercent leurs droits politiques à l’âge de 18 ans révolus.
-2 Tout électeur et toute électrice est éligible aux fonctions publiques.
+<sup>2</sup> Toute initiative populaire doit être soumise au vote du peuple dans les trois ans qui suivent son dépôt. Ce délai peut être prolongé d’un an au plus par une décision du Grand Conseil.
 
-Art. 8943
-1 …44
-2 Le citoyen ne peut voter que dans une seule commune municipale et bourgeoisiale.
+<sup>3</sup>
 
-Art. 9045
-1 La loi règle les incompatibilités.
-2 Elle veille notamment à éviter que:
+Le Grand Conseil constate la nullité de l’initiative qui:
 
-41
-42
-43
-44
-45
+- a. est contraire au droit fédéral;
+- b. vise plus d’une matière;
+- c. ne respecte pas l’unité de la forme;
+- d. n’entre pas dans le domaine de la Constitution;
+- e. est irréalisable.
 
-a.
+###### Art. 101[^53]
 
-le même citoyen occupe simultanément des fonctions qui relèvent de plusieurs pouvoirs publics;
+<sup>1</sup> L’initiative conçue en termes généraux est soumise au vote du peuple, avec un préavis du Grand Conseil.
 
-b.
+<sup>2</sup> Si le peuple la rejette, elle est classée.
 
-la même personne appartienne à deux organes dont l’un est subordonné à
-l’autre;
+<sup>3</sup> Si le peuple l’accepte, le Grand Conseil est tenu d’y donner suite sans retard.
 
-Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 1er avril 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 3 1265).
-Accepté en votation populaire du 2 juin 1991, en vigueur depuis le 16 août 1991. Garantie
-de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 196 art. 1 ch. 5, III 1113).
-Accepté en votation populaire du 10 juin 1990, en vigeur depuis le 1er août 1993. Garantie
-de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
-Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de
-l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+<sup>4</sup> En rédigeant les règles demandées par l’initiative non formulée, le Grand Conseil respecte les intentions de ses auteurs.
 
-23
+<sup>5</sup> Le peuple décide en même temps si, en cas de vote affirmatif, la révision totale doit être faite par le Grand Conseil ou par une constituante.
 
-131.232
+###### Art. 102[^54]
 
-Garantie et publication des constitutions cantonales
+<sup>1</sup> La révision partielle de la Constitution peut être demandée sous la forme d’un projet rédigé de toutes pièces.
 
-c.
+<sup>2</sup> Le Grand Conseil peut recommander le rejet ou l’acceptation ou également lui opposer un contre-projet.
 
-les membres de la même famille siègent dans la même autorité;
+<sup>3</sup> Lorsqu’il élabore un contre-projet, il en délibère en deux sessions ordinaires. Le Grand Conseil peut décider une lecture supplémentaire.
 
-d.
+<sup>4</sup>
 
-le citoyen investi d’une fonction publique exerce d’autres activités qui porteraient préjudice à l’accomplissement de sa fonction.
+Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à répondre, sur le même bulletin de vote, aux trois questions suivantes:
 
-3 Sauf exception prévue par la loi, les incompatibilités sont applicables aux sup-
+- a. Acceptez-vous l’initiative populaire?
+- b. Acceptez-vous le contre-projet?
+- c. Au cas où les deux textes obtiennent la majorité absolue des votants, est-ce l’initiative ou le contre-projet qui doit entrer en vigueur?
 
-pléants et aux substituts.
-4 La loi peut prévoir d’autres exceptions, notamment pour le régime communal.
-5 Un seul membre du Conseil d’Etat peut siéger aux chambres fédérales.
+###### Art. 103
 
-Art. 9146
-Art. 92
-Les cas d’exclusion du droit de vote et du droit d’éligibilité sont déterminés par la
-législation fédérale et cantonale.
-Art. 93 à 9947
+<sup>1</sup> Si, par suite du vote populaire, la revision doit se faire par le Grand Conseil, elle est discutée en deux sessions ordinaires.
 
-Titre VIII
+<sup>2</sup> Si elle se fait par une Constituante, elle est discutée en deux débats.
 
-Révision de la Constitution48
+<sup>3</sup> Les élections à la Constituante se font sur la même base que les élections au Grand Conseil. Aucune des incompatibilités prévues pour ces dernières ne leur est applicable.
 
-Art. 10049
-1 Six mille citoyens actifs peuvent demander la révision totale de la Constitution.
-2 Toute initiative populaire doit être soumise au vote du peuple dans les trois ans qui
+###### Art. 104[^55]
 
-suivent son dépôt. Ce délai peut être prolongé d’un an au plus par une décision du
-Grand Conseil.
-3 Le Grand Conseil constate la nullité de l’initiative qui:
+<sup>1</sup> Le Grand Conseil peut aussi, de sa propre initiative, réviser la constitution.
 
-46
-47
-48
-49
+<sup>2</sup> Les révisions font d’abord l’objet d’un débat sur l’opportunité, puis de deux débats sur le texte, dans des sessions ordinaires.
 
-24
+<sup>3</sup> Dans tous les cas, le Grand Conseil peut décider une lecture supplémentaire. Il peut également demander au peuple de se prononcer sur des variantes.
 
-a.
+###### Art. 105
 
-est contraire au droit fédéral;
+La constitution revisée par le Grand Conseil ou par une Constituante est soumise à la votation du peuple.
 
-b.
+###### Art. 106
 
-vise plus d’une matière;
+La majorité absolue des citoyens ayant pris part au vote décide dans les votations ordonnées en exécution des art. 102 et 105.
 
-c.
+###### Art. 107
 
-ne respecte pas l’unité de la forme;
+<sup>1</sup> Toute demande de revision émanant de l’initiative populaire doit être adressée au Grand Conseil.
 
-d.
+<sup>2</sup> Les signatures qui appuient la demande sont données par commune et la capacité électorale des signataires doit être attestée par le président de la commune. Celui-ci doit également s’assurer de l’authenticité des signatures qui lui paraîtraient suspectes.
 
-n’entre pas dans le domaine de la Constitution;
+# Titre IX[^56] Dispositions transitoires (droits populaires et pouvoirs publics, incompatibilités)
 
-e.
+###### Art. 108
 
-est irréalisable.
+<sup>1</sup> Les actes adoptés par le Grand Conseil avant la date de la mise en vigueur des nouvelles dispositions constitutionnelles sont soumis au référendum obligatoire, conformément à l’ancien art. 30 de la Constitution cantonale.
 
-Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de
-l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de
-l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+<sup>2</sup> Les initiatives populaires déposées à la Chancellerie avant cette date sont soumises aux anciens art. 31 à 35 ou aux anciens art. 101 à 107 de la Constitution cantonale.
 
-Canton du Valais. Constitution
+<sup>3</sup> Le Grand Conseil est habilité à modifier l’ordre et la numérotation des anciens art. 49, 50, 55, 56 et 57 de la Constitution si le nouvel art. 90 régissant les incompatibilités n’est pas agréé par le peuple.
 
-131.232
+###### Art. 109
 
-Art. 10150
-1 L’initiative conçue en termes généraux est soumise au vote du peuple, avec un pré-
+Les anciens art. 49, 50, 55, 56 et 57, 60, al. 2 et 3, 89, al. 1, 91, 93 à 99 demeurent en vigueur jusqu’à l’adoption de la loi prévue par le nouvel art. 90, al. 1. Toutefois, jusqu’à cette date, le Grand Conseil est habilité à modifier l’ordre et la numérotation de ces articles dans la mesure utile.
 
-avis du Grand Conseil.
-2 Si le peuple la rejette, elle est classée.
-3 Si le peuple l’accepte, le Grand Conseil est tenu d’y donner suite sans retard.
-4 En rédigeant les règles demandées par l’initiative non formulée, le Grand Conseil
+# Index des matières
 
-respecte les intentions de ses auteurs.
-5 Le peuple décide en même temps si, en cas de vote affirmatif, la révision totale doit
-
-être faite par le Grand Conseil ou par une constituante.
-Art. 10251
-1 La révision partielle de la Constitution peut être demandée sous la forme d’un pro-
-
-jet rédigé de toutes pièces.
-2 Le Grand Conseil peut recommander le rejet ou l’acceptation ou également lui
-
-opposer un contre-projet.
-3 Lorsqu’il élabore un contre-projet, il en délibère en deux sessions ordinaires. Le
-
-Grand Conseil peut décider une lecture supplémentaire.
-4 Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à ré-
-
-pondre, sur le même bulletin de vote, aux trois questions suivantes:
-a.
-
-Acceptez-vous l’initiative populaire?
-
-b.
-
-Acceptez-vous le contre-projet?
-
-c.
-
-Au cas où les deux textes obtiennent la majorité absolue des votants, est-ce
-l’initiative ou le contre-projet qui doit entrer en vigueur?
-
-Art. 103
-1 Si, par suite du vote populaire, la revision doit se faire par le Grand Conseil, elle est
-
-discutée en deux sessions ordinaires.
-2 Si elle se fait par une Constituante, elle est discutée en deux débats.
-3 Les élections à la Constituante se font sur la même base que les élections au Grand
-
-Conseil. Aucune des incompatibilités prévues pour ces dernières ne leur est applicable.
-Art. 10452
-1 Le Grand Conseil peut aussi, de sa propre initiative, réviser la constitution.
-50
-51
-52
-
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-
-25
-
-131.232
-
-Garantie et publication des constitutions cantonales
-
-2 Les révisions font d’abord l’objet d’un débat sur l’opportunité, puis de deux débats
-
-sur le texte, dans des sessions ordinaires.
-3 Dans tous les cas, le Grand Conseil peut décider une lecture supplémentaire. Il peut
-
-également demander au peuple de se prononcer sur des variantes.
-Art. 105
-La constitution revisée par le Grand Conseil ou par une Constituante est soumise à la
-votation du peuple.
-Art. 106
-La majorité absolue des citoyens ayant pris part au vote décide dans les votations
-ordonnées en exécution des art. 102 et 105.
-Art. 107
-1 Toute demande de revision émanant de l’initiative populaire doit être adressée au
-
-Grand Conseil.
-2 Les signatures qui appuient la demande sont données par commune et la capacité
-
-électorale des signataires doit être attestée par le président de la commune. Celui-ci
-doit également s’assurer de l’authenticité des signatures qui lui paraîtraient suspectes.
-
-Titre IX53
-Dispositions transitoires (droits populaires et pouvoirs publics,
-incompatibilités)
-Art. 108
-1 Les actes adoptés par le Grand Conseil avant la date de la mise en vigueur des nou-
-
-velles dispositions constitutionnelles sont soumis au référendum obligatoire, conformément à l’ancien art. 30 de la Constitution cantonale.
-2 Les initiatives populaires déposées à la Chancellerie avant cette date sont soumises
-
-aux anciens art. 31 à 35 ou aux anciens art. 101 à 107 de la Constitution cantonale.
-3 Le Grand Conseil est habilité à modifier l’ordre et la numérotation des anciens
-
-art. 49, 50, 55, 56 et 57 de la Constitution si le nouvel art. 90 régissant les incompatibilités n’est pas agréé par le peuple.
-Art. 109
-Les anciens art. 49, 50, 55, 56 et 57, 60, al. 2 et 3, 89, al. 1, 91, 93 à 99 demeurent en
-vigueur jusqu’à l’adoption de la loi prévue par le nouvel art. 90, al. 1. Toutefois,
-53
-
-26
-
-Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-
-Canton du Valais. Constitution
-
-131.232
-
-jusqu’à cette date, le Grand Conseil est habilité à modifier l’ordre et la numérotation
-de ces articles dans la mesure utile.
-
-27
-
-131.232
-
-Constitutions cantonales
-
-Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution
 
 Administration
-– égalité de traitement entre les deux
-langues 12
-– examen de la gestion 40
-– attribution du Conseil d’Etat 55, 56
-– tribunal administratif 65
-– de la justice
-– droit au juge naturel 5
-– violation de domicile, arrestation 4
-– expropriation 6
-– conflit de compétence entre le pouvoir
-administratif et le pouvoir judiciaire 65
+
+- – égalité de traitement entre les deux langues 12
+- – examen de la gestion 40
+- – attribution du Conseil d’État 55, 56
+- – tribunal administratif 65
+- – de la justice
+  - – droit au juge naturel 5
+  - – violation de domicile, arrestation 4
+  - – expropriation 6
+- – conflit de compétence entre le pouvoir administratif et le pouvoir judiciaire 65
+
 Age
-– comme condition d’éligibilité 88
-– comme condition pour l’électorat 88
+
+- – comme condition d’éligibilité 88
+- – comme condition pour l’électorat 88
+
 Agents
-– responsabilité 21
+
+- – responsabilité 21
+
 Arrestation
-– généralités 4
-– des membres du Grand Conseil 50
+
+- – généralités 4
+- – des membres du Grand Conseil 50
+
 Assurance
-– mobilière, immobilière, incendies, du
-bétail 16
+
+- – mobilière, immobilière, incendies, du bétail 16
+- [tab]
+
 Bien-fonds
-– indemnités 6
-– redevances 7
-– acquisition, etc. 413
-– vente, échange, etc. 78
+
+- – indemnités 6
+- – redevances 7
+- – acquisition, etc. 41<sup>3</sup>
+- – vente, échange, etc. 78
+
 Bourgeois
-– réception de nouveaux bourgeois 81
-– conseils de bourgeoisie 82, 85, 87
-– assemblée bourgeoisiale 81, 82
-– communes bourgeoisiales 80
+
+- – réception de nouveaux bourgeois 81
+- – conseils de bourgeoisie 82, 85, 87
+- – assemblée bourgeoisiale 81, 82
+- – communes bourgeoisiales 80
+
 Budget
-– frein aux dépenses et à l’endettement 25
-– de l’Etat 411, 543
-– communal
-– approbation 78
-– élaboration 79
+
+- – frein aux dépenses et à l’endettement 25
+- – de l’État 41<sup>1</sup>, 54<sup>3</sup>
+- – communal
+  - – approbation 78
+  - – élaboration 79
+- [tab]
+
 Canton
-– division en districts 26
-– citoyens cf. citoyen
-– Tribunal cantonal cf. tribunal
-– constitution cantonale cf. constitution
-Chef-lieu du Canton 27
+
+- – division en districts 26
+- – citoyens cf. citoyen
+- – Tribunal cantonal cf. tribunal
+- – constitution cantonale cf. constitution
+
+**Chef-lieu** du Canton 27
+
 Citoyen
-– exercice de la souveraineté de l’Etat 1
 
-28
+- – exercice de la souveraineté de l’État 1
+- – citoyens du canton
+  - – généralités 28, 29
+- – droit de vote, éligibilité 88
+- – liberté d’établissement 10
 
-– citoyens du canton
-– généralités 28, 29
-– droit de vote, éligibilité 88
-– liberté d’établissement 10
 Communes
-– généralités 69 à 82
-– élections 87
-– division des districts 26
-– juge de commune 62, 63
-– nomination du conseil de district 66
-– autorités communales 72, 73, 87
-– communes municipales 29
-– impôts communaux 24
-– responsabilité 21
-– droits politiques
-– référendum facultatif 73
-– initiative 74
-Comptes, rapports
-– du Conseil d’Etat
-– établissement 543
-– examen 411
-– du Tribunal cantonal 61
-– de l’administration financière de l’Etat 67
-Concessions 413
-– forces hydrauliques
-– concessions, etc. 78
-Concordats
-– acceptation du peuple 312
-– compétence du Grand Conseil 382
-– compétence du Conseil d’Etat 553
-Confédération
-– demande de référendum pour une loi
-fédérale 383
-– demande de convocation des chambres
-fédérales 383
-– droit à formuler une initiative 383
-– limitation du nombre de Conseillers
-d’Etat siégeant aux Chambres fédérales
-905
-Conseil des Etats
-– nomination des Conseillers, durée de la
-législature 85a
-Conseil de la magistrature
-– nomination, élection, surveillance 65a
-Constitution
-– acceptation du peuple 301, 105
-– revision de la constitution cantonale 101 à
-107
-– assemblée constituante 101, 103, 105
 
-Valais
+- – généralités 69 à 82
+- – élections 87
+- – division des districts 26
+- – juge de commune 62, 63
+- – nomination du conseil de district 66
+- – autorités communales 72, 73, 87
+- – communes municipales 29
+- – impôts communaux 24
+- – responsabilité 21
+- – droits politiques
+  - – référendum facultatif 73
+  - – initiative 74
+
+Comptes, rapports
+
+- – du Conseil d’État
+  - – établissement 54<sup>3</sup>
+  - – examen 41<sup>1</sup>
+- – du Tribunal cantonal 61
+- – de l’administration financière de l’État 67
+
+**Concessions** 41<sup>3</sup>
+
+- – forces hydrauliques
+  - – concessions, etc. 78
+
+Concordats
+
+- – acceptation du peuple 31<sup>2</sup>
+- – compétence du Grand Conseil 38<sup>2</sup>
+- – compétence du Conseil d’État 55<sup>3</sup>
+
+Confédération
+
+- – demande de référendum pour une loi fédérale 38<sup>3</sup>
+- – demande de convocation des chambres fédérales 38<sup>3</sup>
+- – droit à formuler une initiative 38<sup>3</sup>
+- – limitation du nombre de Conseillers d’État siégeant aux Chambres fédérales 90<sup>5</sup>
+
+Conseil des États
+
+- – nomination des Conseillers, durée de la législature 85*a*
+
+Conseil de la magistrature
+
+- – nomination, élection, surveillance 65*a*
+
+Constitution
+
+- – acceptation du peuple 30<sup>1</sup>, 105
+- – revision de la constitution cantonale 101 à 107
+- – assemblée constituante 101, 103, 105
+- [tab]
 
 Départements
-– du Conseil d’Etat 534
+
+- – du Conseil d’État 53<sup>4</sup>
+
 Dépenses
-– couverture des dépenses de l’Etat 23
-– frein aux - 25
-– référendum financier 313
-– conséquentes à une initiative populaire
-334
-– compétence du Grand Conseil 413
+
+- – couverture des dépenses de l’État 23
+- – frein aux - 25
+- – référendum financier 31<sup>3</sup>
+- – conséquentes à une initiative populaire 33<sup>4</sup>
+- – compétence du Grand Conseil 41<sup>3</sup>
+
 Districts
-– partage du canton 26
-– conseils de districts 66 à 68
-– hôpitaux de districts 19
-– juges de districts 62
-– en tant que circonscriptions électorales 84
+
+- – partage du canton 26
+- – conseils de districts 66 à 68
+- – hôpitaux de districts 19
+- – juges de districts 62
+- – en tant que circonscriptions électorales 84
+
 Domicile
-– violation 6
+
+- – violation 6
+
 Droits
-– de cité 29
-– politiques
-– de vote 88, 89
-– privation 92
-– éligibilité 88
-– acceptation du peuple 30
-– élections cf. élections
-– constitutionnels
-– liberté de conscience et de croyance 2
-– égalité devant la loi 3
-– liberté individuelle 4
-– droit au juge naturel 5
-– garantie de la propriété 6
-– liberté d’opinion, de presse 8
-– droit de pétition 9
-– liberté d’établissement, du commerce
-et de l’industrie, d’association et deréunion 10
-Egalité devant la loi 3
-Eglise 2
-Elections, nominations
-– par le peuple
-– Grand Conseil 84
-– Conseil d’Etat 52
-– Conseil des Etats 85a
-– Conseil de district 66
-– Conseil communal, Conseil général
-72, 73, 78, 87
-– assemblée constituante 103
-– élections tacites 527, 85a 3
-– par le Grand Conseil
-– conseil de la magistrature 65a
-– président du Grand Conseil 45
-– Tribunal cantonal 392
-– par le Conseil d’Etat
-– personnel de l’Etat 551
 
-131.232
+- – de cité 29
+- – politiques
+  - – de vote 88, 89
+  - – privation 92
+  - – éligibilité 88
+  - – acceptation du peuple 30
+  - – élections cf. élections
+- – constitutionnels
+  - – liberté de conscience et de croyance 2
+  - – égalité devant la loi 3
+  - – liberté individuelle 4
+  - – droit au juge naturel 5
+  - – garantie de la propriété 6
+  - – liberté d’opinion, de presse 8
+  - – droit de pétition 9
+  - – liberté d’établissement, du commerce et de l’industrie, d’association et deréunion 10
+- [tab]
 
-Eligibilité
-– généralités 88
-– inéligibilité 90
+**Égalité** devant la loi 3
+
+**Église** 2
+
+**Élections,** nominations
+
+- – par le peuple
+  - – Grand Conseil 84
+  - – Conseil d’État 52
+  - – Conseil des États 85*a*
+  - – Conseil de district 66
+  - – Conseil communal, Conseil général 72, 73, 78, 87
+  - – assemblée constituante 103
+- – élections tacites 52<sup>7</sup>, 85*a*<sup>3</sup>
+- – par le Grand Conseil
+  - – conseil de la magistrature 65*a*
+  - – président du Grand Conseil 45
+  - – Tribunal cantonal 39<sup>2</sup>
+- – par le Conseil d’État
+  - – personnel de l’État 55<sup>1</sup>
+
+Éligibilité
+
+- – généralités 88
+- – inéligibilité 90
+
 Emprunts
-– compétence du Grand Conseil 413
-– compétence des communes 78
+
+- – compétence du Grand Conseil 41<sup>3</sup>
+- – compétence des communes 78
+
 Endettement
-– frein à l’- 25
-Etablissement
-– écoles 18, 19, 27
-– prestations de la commune 27
-Etat
-– Conseil d’Etat
-– généralités 52 à 59
-– siège 27
-– convocation du Grand Conseil 442 let.
-b
-– examen de sa gestion 40
-– élaboration des lois 381, 42, 541, 58
-– incompatibilités 90
-– nomination du président 85
-– comptes de l’Etat
-– établissement 543
-– examen 411
-– dépenses de l’Etat cf. Dépenses
+
+- – frein à l’- 25
+
+Établissement
+
+- – écoles 18, 19, 27
+- – prestations de la commune 27
+
+État
+
+- – Conseil d’État
+  - – généralités 52 à 59
+  - – siège 27
+  - – convocation du Grand Conseil 44<sup>2</sup> let. b
+  - – examen de sa gestion 40
+  - – élaboration des lois 38<sup>1</sup>, 42, 54<sup>1</sup>, 58
+  - – incompatibilités 90
+  - – nomination du président 85
+- – comptes de l’État
+  - – établissement 54<sup>3</sup>
+  - – examen 41<sup>1</sup>
+- – dépenses de l’État cf. Dépenses
+
 Exécution
-– pouvoir exécutif 52
-– des lois, décrets, arrêtés 58
-Famille cf. Protection de la Fonctionnaires (employés)
-– responsabilité 21
-– destitution, révocation 22
-– nomination 551, 85
-– traitement 414
+
+- – pouvoir exécutif 52
+- – des lois, décrets, arrêtés 58
+- [tab]
+
+**Famille** cf. Protection de la -
+
+Fonctionnaires (employés)
+
+- – responsabilité 21
+- – destitution, révocation 22
+- – nomination 55<sup>1</sup>, 85
+- – traitement 41<sup>4</sup>
+
 Fonction publique
-– éligibilité 88
-– durée
-– Grand Conseil, Conseil d’Etat, ordre
-judiciaire, conseils communaux et
-bourgeoisiaux 85
-– durée
-– Conseil des Etats 85a
-– législature, début 86
-– parenté au sein du Conseil d’Etat 90
-– incompatibilités 90, 63
-– arrondissements, cercles 63
-Frein aux dépenses et à l’endettement 25
-Grâce 41
+
+- – éligibilité 88
+- – durée
+  - – Grand Conseil, Conseil d’État, ordre judiciaire, conseils communaux et bourgeoisiaux 85
+- – durée
+  - – Conseil des États 85*a*
+- – législature, début 86
+- – parenté au sein du Conseil d’État 90
+- – incompatibilités 90, 63
+- – arrondissements, cercles 63
+
+**Frein aux dépenses et à l’endettement**25
+
+- [tab]
+
+**Grâce** 41
+
 Grand Conseil
-– généralités 37 à 51
-– siège 27
-– obligations découlant de l’initiative
-législative 33 à 35
 
-29
-
-131.232
-–
-–
-–
-–
-–
-
-convocation 44
-élection 84, 86
-législature, durée 85
-entrée en fonction 86
-revision de la constitution 100 à 107
+- – généralités 37 à 51
+- – siège 27
+- – obligations découlant de l’initiative législative 33 à 35
+- – convocation 44
+- – élection 84, 86
+- – législature, durée 85
+- – entrée en fonction 86
+- – revision de la constitution 100 à 107
+- [tab]
 
 Immunité
-– membres du Grand Conseil 50
+
+- – membres du Grand Conseil 50
+
 Impôts
-– couverture des dépenses de l’Etat 23
-– impôts de l’Etat et des communes 24
+
+- – couverture des dépenses de l’État 23
+- – impôts de l’État et des communes 24
+
 Incompatibilités
-– généralités 90
-– parenté entre membres d’un même pouvoir 902 ch. 3
+
+- – généralités 90
+- – parenté entre membres d’un même pouvoir 90<sup>2</sup> ch. 3
+
 Indemnisation
-– erreur judiciaire, arrestation illégale 4
-– atteintes à la propriété 6
+
+- – erreur judiciaire, arrestation illégale 4
+- – atteintes à la propriété 6
+
 Initiative
-– du peuple
-– revision de la constitution 100 à 102,
-107
-– législative 33 à 35
-– du Grand Conseil
-– revision de la constitution 104
-– législative 51
-– du Conseil d’Etat
-– législative 541
-– convocation du Grand Conseil 442
-let. b
+
+- – du peuple
+  - – revision de la constitution 100 à 102, 107
+  - – législative 33 à 35
+- – du Grand Conseil
+  - – revision de la constitution 104
+  - – législative 51
+- – du Conseil d’État
+  - – législative 54<sup>1</sup>
+  - – convocation du Grand Conseil 44<sup>2</sup> let. b
+
 Instruction publique
-– généralités 13
-– enseignement professionnel 15
+
+- – généralités 13
+- – enseignement professionnel 15
+- [tab]
+
 Juge
-– généralités cf. tribunaux
-– droit au juge naturel 5
+
+- – généralités cf. tribunaux
+- – droit au juge naturel 5
+- [tab]
+
 Langues
-– égalité entre le français et l’allemand 12
-– connaissance des deux langues, Tribunal
-cantonal 62
-Législature 85
-Libertés cf. droits constitutionnels
-Lois (décrets)
-– initiative législative 30, 33 à 35, 51
-– acceptation du peuple 31, 32
-– délibération 47 à 49
-– élaboration 38
-– promulgation 58
-– exécution 57
-– égalité entre les deux langues nationales 12
 
-30
+- – égalité entre le français et l’allemand 12
+- – connaissance des deux langues, Tribunal cantonal 62
 
-Constitutions cantonales
+**Législature** 85
+
+**Libertés** cf. droits constitutionnels
+
+**Lois** (décrets)
+
+- – initiative législative 30, 33 à 35, 51
+- – acceptation du peuple 31, 32
+- – délibération 47 à 49
+- – élaboration 38
+- – promulgation 58
+- – exécution 57
+- – égalité entre les deux langues nationales 12
+- [tab]
+- [tab]
 
 Militaire
-– disposition de la force armée 56
-– obligations militaires 11
-Parenté
-– au sein du Conseil d’Etat et d’autres
-pouvoirs 90
-Paroisses 2
-Peuple
-– ensemble 1
-– acceptation du peuple
-– généralités 31
-– initiative populaire 33 à 35
-– constitution 30, 100 à 102, 105, 106
-– assemblée primaire 78
-– élections par le peuple cf. élections
-Pouvoirs, autorités
-– pouvoirs constitutionnels
-– Grand Conseil 37 à 51
-– Conseil d’Etat 52 à 59
-– ordre judiciaire 60 à 65
-– Conseils de district 66 à 68
-– Conseils communaux 70 à 83
-– responsabilité 21, 50, 53
-– surveillance 40, 552
-Préfet
-– généralités 59
-– incompatibilités 90
-Propriété garantie et expropriation 6
-Protection de la famille 13a
-Prud’hommes tribunal 64
-Publication
-– budget, comptes 411
-– lois 57, 58
-Publicité
-Référendum
-– référendum (= acceptation du peuple)
-– obligatoire 30
-– facultatif 30 à 32
-– demande de référendum
-– contre des lois fédérales et arrêtés fédéraux 383
-– contre les lois cantonales 311 ch. 1
-– référendum financier 311 ch. 3
-Religion 2
-Représentation proportionnelle
-– au Grand Conseil 84
-Responsabilité
-– des collectivités publiques et de leurs
-agents 21
-– des membres du Grand Conseil 50
-– des membres du Conseil d’Etat 53
 
-Valais
+- – disposition de la force armée 56
+- – obligations militaires 11
+- [tab]
+
+Parenté
+
+- – au sein du Conseil d’État et d’autres pouvoirs 90
+
+**Paroisses**2
+
+**Peuple**
+
+- – ensemble 1
+- – acceptation du peuple
+  - – généralités 31
+  - – initiative populaire 33 à 35
+  - – constitution 30, 100 à 102, 105, 106
+- – assemblée primaire 78
+- – élections par le peuple cf. élections
+
+Pouvoirs, autorités
+
+- – pouvoirs constitutionnels
+  - – Grand Conseil 37 à 51
+  - – Conseil d’État 52 à 59
+  - – ordre judiciaire 60 à 65
+  - – Conseils de district 66 à 68
+  - – Conseils communaux 70 à 83
+- – responsabilité 21, 50, 53
+- – surveillance 40, 55<sup>2</sup>
+
+Préfet
+
+- – généralités 59
+- – incompatibilités 90
+
+**Propriété** garantie et expropriation 6
+
+**Protection** de la famille 13*a*
+
+**Prud’hommes** tribunal 64
+
+Publication
+
+- – budget, comptes 41<sup>1</sup>
+- – lois 57, 58
+
+Publicité
+
+- [tab]
+
+Référendum
+
+- – référendum (= acceptation du peuple)
+  - – obligatoire 30
+  - – facultatif 30 à 32
+- – demande de référendum
+  - – contre des lois fédérales et arrêtés fédéraux 38<sup>3</sup>
+  - – contre les lois cantonales 31<sup>1</sup> ch. 1
+- – référendum financier 31<sup>1</sup> ch. 3
+
+**Religion** 2
+
+Représentation proportionnelle
+
+- – au Grand Conseil 84
+
+Responsabilité
+
+- – des collectivités publiques et de leurs agents 21
+- – des membres du Grand Conseil 50
+- – des membres du Conseil d’État 53
 
 Restriction
-– des membres du Conseil d’Etat siégeant
-aux Chambres fédérales 905
+
+- – des membres du Conseil d’État siégeant aux Chambres fédérales 90<sup>5</sup>
+
 Revision
-– de la constitution cantonale 100 à 107
-Service parlementaire 452
+
+- – de la constitution cantonale 100 à 107
+- [tab]
+
+Service parlementaire 45<sup>2</sup>
+
 Surveillance
-– de la justice 65a
-– par le Conseil d’Etat
-– sur les autorités inférieures 552
-– sur les communes 75
-– par l’Etat
-– sur l’instruction publique 13
+
+- – de la justice 65*a*
+- – par le Conseil d’État
+  - – sur les autorités inférieures 55<sup>2</sup>
+  - – sur les communes 75
+- – par l’État
+  - – sur l’instruction publique 13
+
 Système majoritaire
-– au Conseil d’Etat 52
-– au Conseil des Etats 85a
-– dans certaines communes bourgeoisiales
-et municipales 87
+
+- – au Conseil d’État 52
+- – au Conseil des États 85*a*
+- – dans certaines communes bourgeoisiales et municipales 87
+
 Système proportionnel
-– au conseil général 87
-– au conseil municipal et bourgeoisial 87
 
-131.232
+- – au conseil général 87
+- – au conseil municipal et bourgeoisial 87
+- [tab]
 
-Travail protection 14
+**Travail** protection 14
+
 Tribunaux
-– généralités 60 à 65
-– Tribunal cantonal
-– siège 27
-– nomination 392
-– incompatibilités 63, 90
-– rapport sur l’administration judiciaire
-61
-– connaissance des 2 langues officielles
-62
-– tribunaux de districts, de commune 62, 63
-– tribunal de commerce, de prud’hommes
-64
-– tribunal administratif 65
-– fonctionnaires de l’ordre judiciaire,
-nomination 8
 
-31
+- – généralités 60 à 65
+- – Tribunal cantonal
+  - – siège 27
+  - – nomination 39<sup>2</sup>
+  - – incompatibilités 63, 90
+  - – rapport sur l’administration judiciaire 61
+  - – connaissance des 2 langues officielles 62
+- – tribunaux de districts, de commune 62, 63
+- – tribunal de commerce, de prud’hommes 64
+- – tribunal administratif 65
+- – fonctionnaires de l’ordre judiciaire, nomination 8
 
-131.232
-
-32
-
-Constitutions cantonales
+[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: RS 101
+[^3]: Accepté en votation populaire du 17 mars 1974, entré en vigueur en même temps que l’al. 4 (1er août 1993). Garantie de l’Ass. féd. du 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 5 973).
+[^4]: Accepté en votation populaire du 10 juin 1990, en vigueur depuis le 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+[^5]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^6]: Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 7, 1048).
+[^7]: Accepté en votation populaire du 26 sept. 1976, en vigueur depuis le 1er janv. 1977. Garantie de l’Ass. féd. du 23 juin 1977 (FF 1977 II 1004 art. 1 ch. 5 234).
+[^8]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; Bulletin Officiel du canton du Valais, BO, 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
+[^9]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 4 2999).
+[^10]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
+[^11]: Abrogés en votation populaire du 11 mars 2007, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
+[^12]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
+[^13]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^14]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^15]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^16]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^17]: [RS 1 3; RO 1949 II 1614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
+[^18]: Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
+[^19]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
+[^20]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
+[^21]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
+[^22]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
+[^23]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^24]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^25]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; BO 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
+[^26]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
+[^27]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^28]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^29]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^30]: Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^31]: Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
+[^32]: Accepté en votation populaire du 28 sept. 1975, en vigueur depuis le 1er fév. 1981. Garantie de l’Ass. féd. du 24 juin 1976 (FF 1976 II 1025 art. 1 ch. 2 565).
+[^33]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+[^34]: Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+[^35]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+[^36]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+[^37]: Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+[^38]: Accepté en votation populaire du 9 juin 1985, en vigueur depuis le 1er janv. 1987. Garantie de l’Ass. féd. du 21 mars 1986 (FF 1986 I 866 art. 1 ch. 5 113).
+[^39]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; BO 1921 10). Garantie de l’Ass féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
+[^40]: Accepté en votation populaire du 11 mars 1934, en vigueur depuis le 6 juil. 1934 (T. XXXIV 76). Garantie de l’Ass. féd. du 22 juin 1934 (RO 50 508; FF 1934 I 977).
+[^41]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
+[^42]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^43]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^44]: Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 1er avril 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 3 1265).
+[^45]: Accepté en votation populaire du 2 juin 1991, en vigueur depuis le 16 août 1991. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 196 art. 1 ch. 5, III 1113).
+[^46]: Accepté en votation populaire du 10 juin 1990, en vigeur depuis le 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+[^47]: Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^48]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^49]: Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^50]: Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^51]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^52]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^53]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^54]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^55]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^56]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
