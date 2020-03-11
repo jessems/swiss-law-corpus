@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/175849/fr"
+version: "2020-03-12"
+source: "https://www.lexfind.ch/tolv/190540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31458"
 format: "pdf"
 ---
@@ -50,7 +50,8 @@ b) de prise de participations;
 c) de financement d'un mandat relatif à l'avenir économique et commercial d'une entreprise;
 d) d’avance de liquidités remboursable à court terme;
 e) de contribution sous forme d'un prêt pour la prise en charge d'un différentiel de taux de change;
-f) de contribution sous forme de prêt pour la prise en charge partielle d'intérêts. (8)
+f) de contribution sous forme de prêt pour la prise en charge partielle d'intérêts; (8)
+g) de contribution exceptionnelle, sous forme de prêt, pour soutenir l'économie. (11)
 2 La fondation s’entoure de tous les renseignements nécessaires à l’appréciation du risque et peut solliciter une analyse complémentaire du dossier par une banque ou une entité
 compétente.
 3 La fondation peut exiger de l’entreprise sollicitant une aide ou en bénéficiant qu’elle se fasse assister d’un ou plusieurs experts externes et indépendants susceptibles d’accompagner
@@ -88,6 +89,7 @@ Art. 7B (8) Contribution aux risques de change en faveur du secteur industriel �
 1 La ligne de crédit mentionnée à l'article 7A, alinéa 1, peut également permettre à la fondation de contribuer, sous forme de prêt sans intérêt, au financement de la part de taux de
 change entre 1,20 franc et 1,10 franc contre 1 euro, afin de permettre aux entreprises industrielles de faire face aux difficultés engendrées par la décision de la Banque nationale suisse
 d'abandonner le cours plancher du franc par rapport à l'euro, correspondant à 1,20 franc contre 1 euro, avant le 15 janvier 2015.
+
 2 Le montant maximal du prêt avancé par la fondation, est de 100 000 francs par entreprise et par an. Il est octroyé pour une durée de 2 ans maximum.
 3 Les entreprises bénéficiaires sont cumulativement :
 a) des petites et moyennes entreprises industriellesou productrices du secteur secondaire;
@@ -95,13 +97,20 @@ b) exportatrices et/ou sous-traitantes d'entreprises exportatrices;
 c) démontrant qu’une part significative du chiffre d'affaires généré par leurs clients et/ou les clients de leurs donneurs d'ordres est impactée par la variation de cours du franc
 suisse;
 d) démontrant une baisse de marge brute sur les contrats en cours au moment du dépôt de la demande.
-
 4 Le prêt octroyé par la fondation est remboursable dès 2 ans après le début de l'aide et sur une période maximale de 7 ans.
 Art. 7C (8) Prise en charge partielle d'intérêts
 1 Afin de permettre aux entreprises de faire face aux difficultés engendrées par la variation du cours de change du franc par rapport à l'euro mentionnée à l'article 7B, alinéa 1, la
 fondation peut contribuer sous forme de prêt à la prise en charge d'intérêts.
 2 Le prêt mentionné à l'alinéa 1, à hauteur d'un montant maximal de 100 000 francs par entreprise et par an, est octroyé pour une durée maximale de 2 ans.
 3 Les dispositions de l'article 7B, alinéas 3 et 4, sont applicables par analogie.
+Art. 7D (11) Contribution exceptionnelle pour soutenir l'économie
+1 L’Etat met à disposition de la fondation une ligne de crédit de 50 millions de francs, que le Conseil d’Etat peut débloquer par tranches de 10 millions de francs, afin de permettre à la
+fondation de répondre aux besoins de trésorerie des entreprises se trouvant en situation passagère de manque de liquidités pour des raisons exceptionnelles liées notamment à des
+crises sanitaires ou d'autres événements entraînant une paralysie du système économique.
+2 L'utilisation de cette ligne de crédit est décidée par le Conseil d'Etat sous la forme d'un arrêté.
+3 Le montant maximal du prêt avancé par la fondation est proportionnel au nombre d'emplois et est fixé par voie réglementaire.
+4 Les liquidités avancées par la fondation doivent être immédiatement remboursées si les problèmes de trésorerie de l'entreprise bénéficiaire prennent fin. A défaut, le prêt octroyé est
+remboursable sur une période maximale de 7 ans.
 Art. 8 Cumul des aides
 L’entreprise qui sollicite une aide au titre de la présente loi doit déclarer si elle est au bénéfice d’autres aides financières d’origine publique ou privée, ou si une demande de cet ordre est
 à l’examen.
@@ -156,6 +165,7 @@ une provision dans les comptes de la fondation pour pertes sur cautionnements et
 Titre IV Dispositions finales et transitoires
 Art. 17 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
+
 Art. 18 Compétence
 Le département du développement économique(10) est chargé de la mise en œuvre de la présente loi.
 Art. 19 Clause d’évaluation
@@ -197,6 +207,7 @@ Entrée en vigueur
 04.12.2015
 15.11.2018
 18.02.2019
+12.03.2020
 
 18.05.2010
 27.09.2011
@@ -205,6 +216,7 @@ Entrée en vigueur
 06.02.2016
 15.11.2018
 18.02.2019
+12.03.2020
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12, 18)
@@ -218,3 +230,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 8. n. : 7B, 7C; n.t. : 4/1, 7A (note), 7A/1
 9. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
 10. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
+11. n. : 4/1g, 7D
