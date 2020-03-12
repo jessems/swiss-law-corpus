@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20190101-fr-pdf-a.pdf"
+version: "2020-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200313-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er janvier 2019)
+du 31 août 1983 (Etat le 13 mars 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -257,7 +257,7 @@ lorsque le rapport de travail a duré au moins un an sans interruption;
 c.
 
 lorsqu’un rapport de travail relevant de l’al. 4 a cessé avant terme pour des
-motifs d’ordre économique; ou
+motifs d’ordre économique, ou
 
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
@@ -1548,7 +1548,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 RS 832.2
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
@@ -1637,13 +1637,15 @@ Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 
 
 Assurance-chômage
 
-Art. 40b139 140 Gain assuré des handicapés
+Art. 40b139
+
+Gain assuré des handicapés
 (art. 23, al. 1, LACI)
 
 Est déterminant pour le calcul du gain assuré des personnes qui, en raison de leur
 santé, subissent une atteinte dans leur capacité de travail durant le chômage ou
 immédiatement avant, le gain qu’elles pourraient obtenir, compte tenu de leur capacité effective de gagner leur vie.
-Art. 40c141
+Art. 40c140
 
 Assurés justifiant à la fois d’une période de cotisation suffisante
 et d’un motif de libération des conditions relatives à la période
@@ -1655,26 +1657,21 @@ même temps d’un motif de libération des conditions relatives à la période 
 revenu et du montant forfaitaire déterminant proportionnel au taux d’inactivité induit
 par son empêchement de travailler, à condition que la somme du taux d’occupation
 et du taux d’inactivité de l’assuré atteigne 100 %.
-Art. 41142
+Art. 41141
 
 Montants forfaitaires fixés comme gain assuré
-(art. 23, al. 2, LACI)143
+(art. 23, al. 2, LACI)142
 
 1 Le gain assuré des personnes qui sont libérées des conditions relatives à la période
 
 de cotisation ou qui sont au terme d’une formation professionnelle initiale est fixé
-aux montants forfaitaires suivants:144
-a.145 153 francs par jour pour les personnes titulaires d’un diplôme de formation
+aux montants forfaitaires suivants:143
+a.144 153 francs par jour pour les personnes titulaires d’un diplôme de formation
 du niveau tertiaire (haute école ou formation professionnelle supérieure ou
 équivalente);
-b.146 127 francs par jour pour les personnes titulaires d’un diplôme de formation
+b.145 127 francs par jour pour les personnes titulaires d’un diplôme de formation
 du niveau secondaire II (formation professionnelle initiale);
 c.
-
-102 francs par jour pour toutes les autres personnes si elles ont plus de
-20 ans et 40 francs par jour si elles ont moins de 20 ans.
-
-2 Le montant forfaitaire est réduit de 50 % si l’assuré:
 
 139
 140
@@ -1683,13 +1680,14 @@ c.
 143
 144
 145
-146
 
 24
 
-Anciennement art. 40c.
-Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
-(RO 1985 648).
+102 francs par jour pour toutes les autres personnes si elles ont plus de
+20 ans et 40 francs par jour si elles ont moins de 20 ans.
+
+Anciennement art. 40c. Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le
+1er juil. 1985 (RO 1985 648).
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
@@ -1707,7 +1705,9 @@ O sur l’assurance-chômage
 
 837.02
 
-a.147 est libéré des conditions relatives à la période de cotisation pour l’un des
+2 Le montant forfaitaire est réduit de 50 % si l’assuré:
+
+a.146 est libéré des conditions relatives à la période de cotisation pour l’un des
 motifs exposés à l’art. 14, al. 1, let. a, LACI, associé, le cas échéant, à l’un
 des motifs définis à l’art. 14, al. 1, let. b ou c, LACI ou est au terme d’un apprentissage,
 b.
@@ -1727,18 +1727,18 @@ demnisation, le nouveau montant est applicable dès le début de la période de 
 5 Le DEFR peut adapter les montants forfaitaires à l’évolution des salaires pour le
 
 début de l’année civile, après avoir consulté la commission de surveillance.
-Art. 41a148
+Art. 41a147
 
 Indemnités compensatoires
-(art. 16, al. 2, let. h et i, et 24 LACI)149
+(art. 16, al. 2, let. h et i, et 24 LACI)148
 
 1 Lorsque l’assuré réalise un revenu inférieur à son indemnité de chômage, il a droit
 
-à des indemnités compensatoires pendant le délai-cadre d’indemnisation.150
+à des indemnités compensatoires pendant le délai-cadre d’indemnisation.149
 2 Lorsque le droit aux indemnités compensatoires visées à l’art. 24, al. 4, LACI, est
 
 épuisé, un revenu correspondant à 70 pour cent ou plus du gain assuré est réputé
-convenable.151
+convenable.150
 3 Lorsque les mêmes parties reprennent les rapports de travail dans un délai d’un an
 ou les reconduisent après une résiliation pour cause de modification des conditions
 du contrat, le gain intermédiaire n’est pas reconnu et l’assuré n’a droit à aucune
@@ -1751,24 +1751,22 @@ non proportionnelle;
 
 b.
 
-si le temps de travail est maintenu, mais le salaire diminué.152
+si le temps de travail est maintenu, mais le salaire diminué.151
 
 4 Si l’assuré a épuisé son droit aux indemnités compensatoires visées à l’art. 24,
 
 al. 4, LACI, le revenu provenant d’un travail réputé non convenable qu’il réalise
-pendant une période de contrôle est déduit de l’indemnité de chômage à laquelle il a
-droit.
+146
 147
 148
 149
 150
 151
-152
 
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
@@ -1784,11 +1782,13 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er
 
 Assurance-chômage
 
+pendant une période de contrôle est déduit de l’indemnité de chômage à laquelle il a
+droit.
 5 Le revenu provenant d’une activité indépendante est toujours pris en compte pendant la période de contrôle au cours de laquelle le travail a été fourni. Les frais
 attestés de matériel et de marchandise sont déduits du revenu brut. Les autres dépenses professionnelles font ensuite l’objet d’une déduction forfaitaire s’élevant à 20 %
-du revenu brut restant.153
+du revenu brut restant.152
 
-Art. 41b154
+Art. 41b153
 
 Délai-cadre et nombre d’indemnités journalières pour les assurés
 proches de l’âge de la retraite
@@ -1804,8 +1804,8 @@ du versement de la rente AVS.
 3 Un nouveau délai-cadre d’indemnisation est ouvert lorsque l’assuré a épuisé son
 
 droit maximum aux indemnités si les conditions sont remplies.
-Art. 41c155
-Art. 42156
+Art. 41c154
+Art. 42155
 
 Droit à l’indemnité journalière en cas d’incapacité de
 travail passagère
@@ -1819,39 +1819,34 @@ celle-ci.
 qu’il ne l’a pas non plus indiquée sur la formule «Indications de la personne assurée», il perd son droit à l’indemnité journalière pour les jours d’incapacité précédant
 sa communication.
 
-Art. 43157
-
-153
-154
-155
-156
-157
-
-26
+152
 
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+153 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
 de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du
+154 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du
 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+155 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
+
+26
 
 O sur l’assurance-chômage
+
+837.02
+
+Art. 43156
 
 Section 4
 
 Suspension du droit à l’indemnité
 
-Art. 44158
+Art. 44157
 
-Chômage imputable à une faute de l’assuré159
+Chômage imputable à une faute de l’assuré158
+(art. 30, al. 1, let. a, LACI)159
 
-837.02
-
-(art. 30, al. 1, let. a, LACI)160
 1 Est notamment réputé sans travail par sa propre faute l’assuré qui:
 
 a.
@@ -1876,9 +1871,9 @@ d.
 a refusé un emploi convenable de durée indéterminée au profit d’un contrat
 de travail dont il savait ou aurait dû savoir qu’il ne serait que de courte durée.
 
-2 ...161
+2 ...160
 
-Art. 45162
+Art. 45161
 
 Début du délai de suspension et durée de la suspension
 (art. 30, al. 3 et 3bis, LACI)
@@ -1898,25 +1893,15 @@ l’acte ou la négligence qui fait l’objet de la décision.
 2 Les jours de suspension sont exécutés après le délai d’attente ou une suspension
 
 déjà en cours.
-3 La suspension dure:
 
+156
+157
 158
 159
 160
 161
-162
 
-a.
-
-de 1 à 15 jours en cas de faute légère;
-
-b.
-
-de 16 à 30 jours en cas de faute de gravité moyenne;
-
-c.
-
-de 31 à 60 jours en cas de faute grave.
+Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
@@ -1933,12 +1918,26 @@ Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1e
 
 Assurance-chômage
 
+3 La suspension dure:
+
+a.
+
+de 1 à 15 jours en cas de faute légère;
+
+b.
+
+de 16 à 30 jours en cas de faute de gravité moyenne;
+
+c.
+
+de 31 à 60 jours en cas de faute grave.
+
 4 Il y a faute grave lorsque, sans motif valable, l’assuré:
 
 a.
 
 abandonne un emploi réputé convenable sans être assuré d’obtenir un nouvel
-emploi; ou qu’il
+emploi, ou qu’il
 
 b.
 
@@ -1953,7 +1952,7 @@ Chapitre 2
 
 Indemnité en cas de réduction de l’horaire de travail
 
-Art. 46163
+Art. 46162
 
 Durée normale et durée réduite de travail
 (art. 31, al. 1, et 35, al. 1, LACI)
@@ -1979,11 +1978,8 @@ de travail ou l’indemnité en cas d’intempéries est versée.
 4 Si aucun délai-cadre d’indemnisation ne court pour l’entreprise ou le secteur d’exploitation au moment de l’introduction de la réduction de l’horaire de travail admise,
 les heures de travail en plus accomplies par les travailleurs au cours des six mois
 précédents sont déduites de leur perte de travail.
-5 Pendant le délai-cadre d’indemnisation, les heures de travail en plus accomplies
-par les travailleurs avant une nouvelle réduction de l’horaire de travail, mais pendant
-les douze derniers mois au plus, sont déduites de leur perte de travail.
 
-163
+162
 
 28
 
@@ -1994,8 +1990,12 @@ O sur l’assurance-chômage
 
 837.02
 
-Art. 46a164
-Art. 46b165
+5 Pendant le délai-cadre d’indemnisation, les heures de travail en plus accomplies
+par les travailleurs avant une nouvelle réduction de l’horaire de travail, mais pendant
+les douze derniers mois au plus, sont déduites de leur perte de travail.
+
+Art. 46a163
+Art. 46b164
 
 Perte de travail contrôlable
 (art. 31, al. 3, let. a, LACI)
@@ -2049,18 +2049,17 @@ du calcul de la perte de travail subie par l’entreprise.
 
 la mesure où le salaire dudit travailleur pour une période de décompte est inférieur
 de 20 pour cent ou plus au salaire moyen que ledit travailleur a obtenu avant la première période de décompte, mais durant les douze derniers mois précédents au plus.
-
-164
+163
 
 Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du
 24 nov. 1999, avec effet au 1er janvier 2000 (RO 2000 174).
-165 Introduit par le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
+164 Introduit par le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
 
 29
 
 837.02
-Art. 48a166
+Art. 48a165
 
 Assurance-chômage
 
@@ -2081,7 +2080,7 @@ effectuer jusqu’à la fin de la réduction de l’horaire de travail.
 
 au sens des al. 1 et 2 sont entièrement prises en compte pour déterminer la durée
 maximum d’indemnisation (art. 35 LACI).
-Art. 48b167
+Art. 48b166
 
 Analyse de l’entreprise
 (art. 31, al. 1bis, et 83, al. 1, let. s, LACI)
@@ -2100,7 +2099,7 @@ Jour entier de travail
 (art. 32, al. 2, LACI)
 
 Est réputé jour entier de travail le cinquième de la durée normale du travail hebdomadaire accompli par le travailleur (art. 46).
-Art. 50168
+Art. 50167
 
 Délai d’attente
 (art. 32, al. 2, LACI)
@@ -2108,32 +2107,25 @@ Délai d’attente
 1 Pour déterminer le délai d’attente, il faut ajouter les périodes de décompte ayant
 
 donné lieu à une indemnisation pour cause de réduction de l’horaire de travail à celles ayant donné lieu à une indemnisation pour cause d’intempéries.
-2 Pour chacune des ces périodes de décompte, on déduit de la perte de travail à pren-
 
-dre en considération:
-166
+165
 
 Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
 (RO 1985 648).
-167 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+166 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-168 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+167 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 
 30
 
 O sur l’assurance-chômage
 
-a.
-
-deux jours d’attente pour les six premières périodes de décompte;
-
-b.
-
-trois jours d’attente dès la 7e période de décompte.
-
 837.02
 
+2 Pour chaque période de décompte, un délai d’attente d’un jour est déduit de la
+
+perte de travail à prendre en considération.168
 3 ...169
 
 Art. 51
@@ -2186,10 +2178,11 @@ conditions météorologiques
 1 Une perte de travail est prise en considération lorsqu’elle est imputable à des con-
 
 ditions météorologiques exceptionnelles qui immobilisent l’entreprise ou restreignent considérablement son activité.
+168
 
-169
-
-Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
+Nouvelle teneur selon le ch. I de l’O du 13 mars 2020, en vigueur du 13 mars au
+30 sept. 2020 (RO 2020 779).
+169 Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
 ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
 170 Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2132). Selon le ch. II de ladite mod., le délai d’attente de deux semaines selon
@@ -2771,7 +2764,7 @@ Compte comme même rapport de travail au sens de l’art. 52, al. 1, LACI, égal
 un rapport de travail que:
 a.
 
-les mêmes parties ont repris dans le délai d’un an; ou
+les mêmes parties ont repris dans le délai d’un an, ou
 
 b.
 
@@ -3384,7 +3377,7 @@ Le lieu de travail se trouve dans la région de domicile de l’assuré:
 a.
 
 lorsqu’il existe entre le lieu de travail et le lieu de domicile une liaison par
-un moyen de transport public et que celle-ci n’excède pas 50 kilomètres; ou
+un moyen de transport public et que celle-ci n’excède pas 50 kilomètres, ou
 
 b.
 
@@ -3437,7 +3430,7 @@ L’assuré subit un désavantage financier lorsque, dans sa nouvelle activité:
 a.
 
 son gain n’atteint pas, après déduction des dépenses nécessaires (frais de déplacement, de logement et de subsistance), le gain assuré obtenu avant le
-chômage (art. 23, al. 1, LACI), déduction faite des dépenses correspondantes; et que
+chômage (art. 23, al. 1, LACI), déduction faite des dépenses correspondantes, et que
 
 b.
 
