@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2020-01-18"
-source: "https://www.lexfind.ch/tolv/182349/fr"
+version: "2020-03-14"
+source: "https://www.lexfind.ch/tolv/184040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994;
 vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004;
 vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011;
 vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006;
-vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (25);
+vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (26);
 vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23)
 décrète ce qui suit :
 
@@ -462,12 +462,14 @@ ordonnances, le Conseil d'Etat fixant les modalités d'application de ladite loi
 Art. 62(16) Recherche sur l'être humain – Commission d'éthique
 1 Une commission cantonale d'éthique de la recherche est instituée (ci-après : la commission d'éthique). Elle est rattachée administrativement au département.
 2 En sa qualité de commission officielle, la commission d’éthique est placée sous la surveillance du Conseil d'Etat.
+3 La commission d’éthique a pour missions d’évaluer et d’autoriser toute recherche sur l’être humain dans le canton entrant dans le champ d’application de la loi fédérale. Elle contrôle
+également le bon déroulement des projets de recherche en cours, notamment par le biais d’inspections.(25)
 Art. 63(16) Recherche sur l'être humain – Composition de la commission d'éthique
 1 La commission d'éthique est composée conformément à l'article 1 de l'ordonnance fédérale d'organisation concernant la loi relative à la recherche sur l'être humain, du 20 septembre
 2013. Elle comprend au maximum 40 membres. Pour le surplus, le Conseil d'Etat fixe sa composition et ses règles de fonctionnement par voie réglementaire.
 2 La commission d'éthique peut constituer en son sein des sous-commissions pour évaluer les protocoles de recherche.
-Art. 64(16) Recherche sur l'être humain – Emoluments
-Le département peut prélever des émoluments pour l'évaluation des dossiers traités par la commission d'éthique.
+Art. 64(25) Recherche sur l'être humain – Emoluments
+Le département peut prélever des émoluments pour l’évaluation des dossiers traités par la commission d’éthique, ainsi que pour les inspections réalisées.
 Art. 65 Formation des professionnels de la santé
 1 La participation des patients à des activités spécifiques de formation des professionnels de la santé requiert leur consentement ou l’accord de leur représentant légal, la volonté des
 patients devant toujours être respectée.
@@ -497,7 +499,6 @@ proches, selon la législation fédérale.(23)
 4 Demeurent réservées les décisions des autorités judiciaires.
 
 Chapitre VI Professions de la santé
-
 Section 1 Dispositions générales
 Art. 71 Champ d’application
 1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact avec leurs patients ou en traitant leurs données médicales et dont l’activité
@@ -573,9 +574,9 @@ Art. 82 Objection de conscience
 disposé à lui fournir.
 3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes les mesures nécessaires pour écarter le danger , même si elles sont
 contraires à ses convictions éthiques ou religieuses.
+
 Art. 83 Collusion
 Les ententes entre professionnels de la santé en vue d’obtenir un avantage financier sont interdites.
-
 Art. 84 Compétences et responsabilité
 1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation reconnue et l’expérience nécessaire. (21)
 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé.
@@ -651,10 +652,10 @@ Art. 99 Devoirs
 1 Une personne qui ne pratique pas une profession de la santé et qui recourt à une pratique complémentaire doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du
 patient ou d’un professionnel de la santé. En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la
 santé.
+
 2 Les personnes exerçant des pratiques complémentaires n’ont pas le droit :
 a) de traiter des personnes atteintes de maladies transmissibles au sens de la législation fédérale;
 b) d’inciter un patient à interrompre le traitement institué par un professionnel de la santé au sens de la présente loi;
-
 c) de procéder à des actes réservés aux professionnels de la santé ou d’opérer des prélèvements sur le corps humain;
 d) de proposer à la vente, d’administrer ou de remettre des médicaments, ou de prescrire ceux dont la vente est soumise à ordonnance médicale; (15)
 e) d’utiliser des appareils de radiologie, le droit fédéral sur les dispositifs médicaux étant réservé;
@@ -733,9 +734,9 @@ l’établissement titulaire d’une autorisation de fabrication s’ils sont in
 Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires peuvent prescrire des médicaments, dans les limites de leurs compétences et compte tenu de la législation en
 la matière. (21) Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sage-femme et à quelles
+
 conditions. (4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
-
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit fédéral. (21)
@@ -765,7 +766,7 @@ thérapeutiques.
 Chapitre X Police sanitaire
 Art. 121 (23) Lutte contre les maladies transmissibles – Principes
 1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et
-les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(25).
+les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(26).
 2 Elle a notamment les attributions suivantes :
 a) ordonner en particulier :
 1° les enquêtes épidémiologiques,
@@ -812,10 +813,10 @@ cas réglée par la loi sur la commission de surveillance des professions de la 
 d’exécution, en fonction de leur domaine de compétence.
 3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 Art. 126 Mesures administratives
+
 1 En cas de violation des dispositions de la présente loi ou de ses dispositions d’exécution, le département peut prendre toute mesure utile afin de faire cesser un état de fait contraire
 au droit.(15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
-
 b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
 c) ordonner la fermeture de locaux;
 d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités.
@@ -901,9 +902,9 @@ Art. 133A(4) Prescription
 Les dispositions prévues à l’article 46 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, en matière de prescription sont applicables aux procédures
 disciplinaires visées par la présente loi.
 Art. 133B(23) Frais de mesures
+
 1 Les coûts liés aux expertises ordonnées par le département sont pris en charge par l’Etat.
 2 Les frais engendrés par les désinfections et les désinfestations, en particulier des moyens de transport et des marchandises, sont à la charge des propriétaires.
-
 Art. 134 Sanctions pénales
 1 Sous réserve des sanctions pénales visées par les lois fédérales spécifiques, est passible d’amende la personne qui : (15)
 a) n’aura pas transmis des informations utiles aux autorités en violation des dispositions de la présente loi;
@@ -1055,16 +1056,19 @@ a. : 127/1e, 127/3c, 135/2
 23. n. : cons., 21/4, 21A, 21B, ( d. : 126/3 >> 126/4) 126/3, 133B, 136/f;
 n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133
 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 33A, 138/4, 138/5
-25. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1)
+25. n. : 62/3; n.t. : 64
+26. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1)
 
 01.11.2019
 
 18.01.2020
 
 01.11.2019
+17.01.2020
 18.01.2020
 
 18.01.2020
+14.03.2020
 18.01.2020
 
 Modifications et commentaire :
