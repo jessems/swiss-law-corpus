@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/173926/fr"
+version: "2020-03-14"
+source: "https://www.lexfind.ch/tolv/190514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -88,10 +88,10 @@ matière de stationnement, le stationnement à usage public est organisé de man
 3 (34)
 4 Pour faciliter la mise en œuvre des objectifs du plan d’actions du stationnement, notamment la récupération d’espaces publics, le département veille à l’application du principe de
 compensation tel que défini à l’article 7B.(34)
+
 Art. 7A (21) Plan d’actions du stationnement (34)
 1 Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public pour une meilleure qualité de vie dans les espaces publics, le respect de
 l’environnement et la promotion de l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement pendulaire et à garantir l’accessibilité aux
-
 services, aux commerces et aux activités de loisirs pour les visiteurs, les clients et le transport professionnel.(34)
 2 Le plan d’actions recense l’offre à usage public, analyse la demande, évalue les besoins et contient des mesures pour y répondre. Le département assure et tient à jour le
 recensement de l’offre à usage public.
@@ -127,9 +127,11 @@ Section 4(21) Autres dispositions
 Art. 8 Signalisation particulière
 La signalisation routière placée pour des tiers, en particulier les indicateurs de direction signalant un établissement industriel ou commercial ou un site d’intérêt touristique, est à la
 charge du bénéficiaire.
-Art. 8A (24) Transport professionnel de personnes handicapées
-Les véhicules sérigraphiés et spécialement équipés, affectés au transport professionnel de personnes handicapées, au bénéfice d’une concession délivrée par le département, sont
-autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à condition qu’ils transportent effectivement une ou plusieurs personnes handicapées.
+Art. 8A (40) Transport professionnel de personnes en situation de handicap
+1 Les véhicules sérigraphiés, affectés au transport professionnel de personnes en situation de handicap ou de personnes souffrant de pathologies graves invalidantes nécessitant une
+prise en charge médicale, au bénéfice d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, lorsqu’ils
+transportent effectivement une ou plusieurs personnes en situation de handicap ou souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale.
+2 Le département fixe les conditions d’octroi de la concession et sa durée.
 Art. 8B (28) Véhicules de police
 Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de la police des transports sont autorisés à utiliser les voies réservées aux
 bus.
@@ -137,6 +139,11 @@ Art. 8C (28) Véhicules des services du feu
 Les véhicules des services du feu (pompiers) sont autorisés à utiliser les voies réservées aux bus.
 Art. 8D (28) Véhicules de transport sanitaire
 Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
+Art. 8E(40) Véhicules d’intervention des CFF
+Les véhicules d’intervention sérigraphiés des Chemins de fer fédéraux suisses (CFF) sont autorisés à utiliser les voies réservées aux bus pour se rendre sur les lieux d’une intervention
+urgente sur le réseau Léman Express.
+Art. 8F (40) Dépanneuses commandées par la police
+Les dépanneuses commandées par la police sont autorisées à utiliser les voies réservées aux bus pour se rendre sur les lieux de l’intervention.
 
 Chapitre III Conducteurs et véhicules
 Art. 9 (29) Compétence
@@ -155,6 +162,7 @@ a) le Ministère public;
 b) tout policier (37).
 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (37)
 titulaires d’un grade ou d’une fonction déterminés.
+
 Art. 11(36) Enlèvement, saisie et mise en fourrière
 Sont enlevés, saisis ou mis en fourrière :
 a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés sur la voie publique;
@@ -196,30 +204,22 @@ Coordination
 amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 Chapitre V Organismes consultatifs
-Section 1 Groupe de travail interdépartemental
-Art. 13 Composition
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’environnement, des transports et de l’agriculture (26), de l’aménagement, du
-logement et de l’énergie(26) et de la sécurité et de l’économie (26), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des
-représentants d’autres communes.
-Art. 14 Rôle
-Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
-
-Section 2(12) Conseil des déplacements
-Art. 15(12) Composition
+Section 1(40) Conseil des déplacements
+Art. 13(40) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 désigne le président.
-Art. 16(12) Rôle
+Art. 14(40) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
 questions importantes intéressant le domaine de la circulation.
 
-Section 3(27) Conseil du transport privé professionnel de marchandises
-Art. 16A(27) Composition
+Section 2(40) Conseil du transport privé professionnel de marchandises
+Art. 15(40) Composition
 1 Le Conseil d’Etat nomme une commission du transport professionnel, conseil du transport privé professionnel de marchandises, formée de 8 membres. Il en désigne le président.
 2 Quatre sièges sont attribués aux représentants des secteurs du transport de choses et du transport de personnes, à l’exclusion des secteurs des taxis et des limousines.
 3 Deux sièges sont attribués aux représentants du secteur de la construction et des artisans.
 4 Un siège est attribué aux représentants des milieux du commerce.
 5 Un siège est attribué à un représentant des milieux du tourisme.
-Art. 16B(27) Rôle
+Art. 16(40) Rôle
 1 Le conseil du transport privé professionnel de marchandises est associé aux travaux stratégiques liés au domaine de la mobilité ayant des implications sur le domaine du transport
 privé professionnel de marchandises. Il émet un avis à la demande du département ou formule des propositions sur les questions importantes intéressant le domaine de la circulation
 ou du stationnement des véhicules de transport privé professionnel de marchandises.
@@ -229,21 +229,21 @@ Chapitre VI(16) Tribunal administratif de première instance(20)
 Art. 17(16) Compétence
 Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l’office cantonal des véhicules (39)
 en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
-[Art. 18, 19] (6)
 
 Chapitre VII Disposition pénale
-Art. 20 Disposition pénale
+Art. 18(40) Disposition pénale
 1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
 2 La complicité est punissable.
 
 Chapitre VIII Dispositions finales et transitoires
-Art. 21 Autres prescriptions
+Art. 19(40) Autres prescriptions
 Le Conseil d’Etat est compétent pour édicter toute autre disposition d’application de la législation fédérale.
-Art. 22 Exécution
+Art. 20(40) Exécution
 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
-Art. 23 Entrée en vigueur
+Art. 21(40) Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 24(11) Dispositions transitoires
+
+Art. 22(40) Dispositions transitoires
 1 Les recours interjetés avant le 1 er janvier 2003 contre les réglementations locales du trafic pendants devant le Conseil d'Etat sont transmis d'office à la commission cantonale de
 recours en matière de constructions. Toutefois, le Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche
 le recours est alors sujet à recours au Tribunal administratif.
@@ -259,17 +259,35 @@ RSG
 
 Intitulé
 
-H 1 05
-
-L d’application de la législation fédérale sur la circulation routière
-
 Date d'adoption
 
 Entrée en vigueur
 
+H 1 05
+
+L d’application de la législation fédérale sur la circulation routière
+
 18.12.1987
 
 15.02.1989
+
+a. ad 10 : (autre date d’entrée en vigueur)
+1. n.t. : 10/a
+2. n. : 7/2 phr. 3; n.t. : 3-4
+3. n.t. : dénomination du département (2/1, 13)
+4. n. : 7A
+5. n.t. : 12/3
+6. n. : 6A; a. : chap. VI, 17-19
+7. n.t. : 12/3
+8. n. : 9A
+9. n.t. : 12/1-2
+10. n. : 12/4-5
+11. n. : 24; n.t. : 6A, chap. VIII
+12. n.t. : section 2 du chapitre V, 15-16
+13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13)
+14. n.t. : 20/1
+15. n.t. : 4
+16. n. : chap. VI, 17; n.t. : 6A
 
 18.12.1987
 28.11.1991
@@ -288,11 +306,6 @@ Entrée en vigueur
 17.11.2006
 30.11.2007
 18.09.2008
-20.02.2009
-27.08.2009
-18.05.2010
-01.01.2011
-22.03.2012
 
 16.05.1988
 25.01.1992
@@ -311,45 +324,104 @@ Entrée en vigueur
 27.01.2007
 01.01.2008
 01.01.2009
+
+17. n.t. : 9, 12/3
+18. n.t. : 10
+19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 10/c, 12/5, 13)
+
+20.02.2009
+27.08.2009
+18.05.2010
+
 01.01.2010
 01.01.2011
 18.05.2010
+
+20. n.t. : rectification selon 7C/1, B 2 05 (6A/1, chap. VI, 17)
+21. n. : (d. : section 3 du chap. II >> section 4 du chap. II) section 3 du chap. II,
+(d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
+
+01.01.2011
+22.03.2012
+
 01.01.2011
 23.05.2012
 
-03.09.2012
-04.03.2013
-04.10.2013
-24.01.2014
-15.02.2014
-05.12.2014
-16.04.2015
-27.08.2015
-28.01.2016
-18.03.2016
-15.05.2016
-05.06.2016
-23.09.2016
-13.10.2016
-24.02.2017
-15.04.2017
-21.09.2018
+22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
+23. n.t. : rectification selon 7C/1, B 2 05 (17)
 
 03.09.2012
 04.03.2013
+
+03.09.2012
+04.03.2013
+
+24. n. : 8A
+25. n. : 3/2
+
+04.10.2013
+24.01.2014
+
 30.11.2013
 22.03.2014
+
+26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
+27. n. : section 3 du chap. V, 16A, 16B
+28. n. : 8B, 8C, 8D
+
+15.02.2014
+05.12.2014
+16.04.2015
+
 15.02.2014
 07.02.2015
 01.08.2015
+
+29. n.t. : 9
+30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3
+
+27.08.2015
+28.01.2016
+
 31.10.2015
 30.03.2016
+
+31. n. : 2/3
+32. n.t. : rectification selon 7C/1, B 2 05 (cons., 1)
+
+18.03.2016
+15.05.2016
+
 01.01.2017
 15.05.2016
+
+33. n.t. : 7B/2, 7C/1
+34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
+
+05.06.2016
+23.09.2016
+
 02.07.2016
 19.11.2016
+
+35. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3)
+36. n. : 11A; n.t. : 11
+
+13.10.2016
+24.02.2017
+
 13.10.2016
 29.04.2017
+
+37. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1)
+38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
+n.t. : 2/1, 3/1, 4/1, 6;
+a. : 2/3
+39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 9, 12/5, 17)
+
+15.04.2017
+21.09.2018
+
 15.04.2017
 01.01.2019
 
@@ -357,47 +429,12 @@ Entrée en vigueur
 
 18.02.2019
 
+40. n. : 8E, 8F;
+n.t. : 8A;
+a. : section 1 du chap. V ( d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 ( d. : 15-16B >> 13 >> 16) ( d. : 20-24 >> 18 >> 22)
+
+17.01.2020
+
+14.03.2020
+
 Modifications et commentaire :
-a. ad 10 : (autre date d’entrée en vigueur)
-1. n.t. : 10/a
-2. n. : 7/2 phr. 3; n.t. : 3-4
-3. n.t. : dénomination du département (2/1, 13)
-4. n. : 7A
-5. n.t. : 12/3
-6. n. : 6A; a. : chap. VI, 17-19
-7. n.t. : 12/3
-8. n. : 9A
-9. n.t. : 12/1-2
-10. n. : 12/4-5
-11. n. : 24; n.t. : 6A, chap. VIII
-12. n.t. : section 2 du chapitre V, 15-16
-13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13)
-14. n.t. : 20/1
-15. n.t. : 4
-16. n. : chap. VI, 17; n.t. : 6A
-17. n.t. : 9, 12/3
-18. n.t. : 10
-19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 10/c, 12/5, 13)
-20. n.t. : rectification selon 7C/1, B 2 05 (6A/1, chap. VI, 17)
-21. n. : (d. : section 3 du chap. II >> section 4 du chap. II) section 3 du chap. II,
-(d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
-22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
-23. n.t. : rectification selon 7C/1, B 2 05 (17)
-24. n. : 8A
-25. n. : 3/2
-26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
-27. n. : section 3 du chap. V, 16A, 16B
-28. n. : 8B, 8C, 8D
-29. n.t. : 9
-30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3
-31. n. : 2/3
-32. n.t. : rectification selon 7C/1, B 2 05 (cons., 1)
-33. n.t. : 7B/2, 7C/1
-34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
-35. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3)
-36. n. : 11A; n.t. : 11
-37. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1)
-38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
-n.t. : 2/1, 3/1, 4/1, 6;
-a. : 2/3
-39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 9, 12/5, 17)
