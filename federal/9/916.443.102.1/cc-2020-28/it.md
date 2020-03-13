@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordinanza dell'USAV del 16 gennaio 2020 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2020-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200305/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200305-it-pdf-a.pdf"
+version: "2020-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200314/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200314-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri
 dell’Unione europea
-del 16 gennaio 2020 (Stato 5 marzo 2020)
+del 16 gennaio 2020 (Stato 14 marzo 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -126,8 +126,8 @@ Decisione di esecuzione Decisione di esecuzione (UE) 2020/47 della Commissione d
 20 gennaio 2020 relativa a misure di protezione contro l’influenza
 aviaria ad alta patogenicità del sottotipo H5N8 in alcuni Stati
 membri, GU L 16 del 21.1.2020, pag. 31; modificata da ultimo dalla
-decisione di esecuzione (UE) 2020/281, GU L 59 del 28.2.2020,
-pag. 13.
+decisione di esecuzione (UE) 2020/384, GU L 72 del 9.3.2020,
+pag. 5.
 
 L’allegato della decisione di esecuzione (UE) 2020/47 elenca le zone di protezione e
 le zone di sorveglianza come segue:
@@ -147,13 +147,12 @@ Nei seguenti Stati membri dell’UE vi sono zone di protezione e zone di sorvegl
 secondo la decisione di esecuzione (UE) 2020/47:
 Bulgaria
 Cechia
-Germania
 Polonia
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 3 mar. 2020, in vigore dal 5 mar. 2020
-(RU 2020 633).
+Nuovo testo giusta il n. I dell’O dell’USAV del 12 mar. 2020, in vigore dal 14 mar. 2020
+(RU 2020 781).
 
 3
 
