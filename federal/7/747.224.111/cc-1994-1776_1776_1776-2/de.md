@@ -4,8 +4,8 @@ sr: "747.224.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2"
 title: "Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20200101-de-pdf-a.pdf"
+version: "2020-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20200315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20200315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Rheinschifffahrtspolizeiverordnung1
 
 747.224.111
 
-vom 1. Dezember 1993 (Stand am 1. Januar 2020)
+vom 1. Dezember 1993 (Stand am 15. März 2020)
 
 In Kraft getreten am 1. Januar 1995
 
@@ -24,9 +24,11 @@ Der Text dieser Verordnung wird nicht in der AS veröffentlicht (AS 1994 1776 Ar
 701 703 4079 4081, 2009 1269 3559, 2010 587 873 1603 3401, 2011 1111 1253 3651,
 2013 1021 1023 2249, 2014 725 2353 2355 2357, 2015 365 2353 2355 2357 2359, 2016
 177 307 523, 2017 3709, 2018 961 963 1011 1013 1015 2679 3283, 2019 437 1125 2673
-und 2675). Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen
-gratis eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere
-Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Rheinschifffahrtspolizeiverordnung oder www.ccr-zkr.org > Dokumente > ZKR Verordnungen > Rheinschifffahrtspolizeiverordnung (in deutscher und französischer Sprache) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
+2675, 2020 579).
+Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen
+und Vorschriften > Internationale Vereinbarungen > Rheinschifffahrtspolizeiverordnung
+oder www.ccr-zkr.org > Dokumente > ZKR Verordnungen > Rheinschifffahrtspolizeiverordnung (in deutscher und französischer Sprache) abgerufen werden. Separatdrucke
+sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
 
 1
 
