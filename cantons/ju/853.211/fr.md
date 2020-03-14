@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "853.211"
 title: "Ordonnance sur la politique de la jeunesse"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/50801/fr"
+version: "2020-03-15"
+source: "https://www.lexfind.ch/tolv/184216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9602"
 format: "pdf"
 ---
@@ -47,8 +47,8 @@ d) faire des propositions aux départements concernés et au Gouvernement
 pour renforcer l'action en faveur de la jeunesse.
 2 Elle examine tous les objets qui lui sont soumis par le Gouvernement ou le
 
-Département de la Santé et des Affaires sociales (ci-après : "le
-Département").
+département auquel est rattaché le Service de l'action sociale (ci-après : "le
+Département").7)
 
 1
 
@@ -56,15 +56,14 @@ Département").
 
 Composition
 
-Art. 27 1 La commission de coordination se compose des quinze membres
-suivants :
+Art. 27 1 La commission de coordination se compose des seize membres
+suivants7) :
 a)
 b)
 c)
 d)
 e)
-f)
-
+f)7)
 g)
 h)
 i)5)
@@ -73,15 +72,15 @@ k)
 l)
 m)
 n)5)
+o)8)
 
 le chef du Service de l'action sociale;
 le délégué à la prévention et à la promotion de la santé;
 un représentant du Centre médico-psychologique;
 le délégué aux affaires culturelles;
 un représentant du Tribunal des mineurs;
-un représentant du Service de l'enseignement de la préscolarité et de la
-scolarité obligatoire ou du Service de la formation des niveaux
-secondaire II et tertiaire;
+un représentant du Service de l'enseignement ou du Service de la
+formation postobligatoire;
 un représentant du Centre d'orientation scolaire et professionnelle et de
 psychologie scolaire;
 un représentant de l'Office des sports;
@@ -91,7 +90,8 @@ un représentant de la direction des Services sociaux régionaux;
 un représentant des communes jurassiennes;
 un animateur de jeunesse;
 un représentant d'une association active dans la protection de l'enfance;
-deux représentants d'associations de jeunes ou de centres de jeunesse.
+deux représentants d'associations de jeunes ou de centres de jeunesse;
+un représentant de l'autorité de protection de l'enfant et de l'adulte.
 
 2 Elle est présidée par le chef du Service de l'action sociale.
 3 Les
@@ -174,15 +174,23 @@ Le chancelier : Sigismond Jacquod
 
 6)
 
+7)
+
+8)
+
 RSJU 853.21
-Nouvelle teneur selon le ch. I de l'ordonnance du 5 mai 2009, en vigueur depuis le 1 er juillet
+Nouvelle teneur selon le ch. I de l'ordonnance du 5 mai 2009, en vigueur depuis le 1er juillet
 2009
 Introduite par le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le 1 er août 2010
 Nouvelle teneur selon le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le
 1er août 2010
 Nouvelle teneur selon le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le
 1er avril 2015
-Abrogé(e)s par le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le 1er avril
+Abrogé(e)s par le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le 1 er avril
 2015
+Nouvelle teneur selon le ch. I de l'ordonnance du 11 février 2020, en vigueur depuis le
+15 mars 2020
+Introduite par le ch. I de l'ordonnance du 11 février 2020, en vigueur depuis le 15 mars
+2020
 
 4
