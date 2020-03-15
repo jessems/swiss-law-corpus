@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2020-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20200228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20200228-fr-pdf-a.pdf"
+version: "2020-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20200316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20200316-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Ukraine
 (O-Ukraine)
-du 25 mai 2016 (Etat le 28 février 2020)
+du 25 mai 2016 (Etat le 16 mars 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 3, et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -45,7 +45,6 @@ décisions rendues sur des mesures provisoires, sur l’entrée en matière et s
 clôture en lien avec des valeurs patrimoniales bloquées de personnes politiquement
 exposées à l’étranger ou de proches cités dans l’annexe.
 2 Le Ministère public de la Confédération ou le Ministère public cantonal compétent
-
 informent spontanément le DFAE de l’ouverture d’une instruction, du prononcé et
 de la levée d’un séquestre de valeurs patrimoniales, d’un classement ainsi que d’une
 mise en accusation en lien avec des enquêtes pénales visant des personnes politiquement exposées à l’étranger ou des proches cités dans l’annexe.
@@ -115,7 +114,6 @@ Oleksander Viktorovych KLYMENKO, né le 16 novembre 1980, ancien Ministre des
 recettes et des impôts
 Olena Leonidivna LUKASH, née le 12 novembre 1976, ancienne Ministre de la
 justice
-Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
 Eduard Anatoliyovych STAVYTSKY, né le 4 octobre 1972, ancien Ministre de
 l’énergie et de l’industrie du charbon
 Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, né le 10 juillet 1973, fils de
@@ -127,7 +125,6 @@ Vitaliy Yuriyovych ZAKHARCHENKO, né le 20 janvier 1963, ancien Ministre de
 l’intérieur
 Oleksii Mykolayovych AZAROV, fils de l’ancien premier ministre Azarov
 Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985, homme d’affaires
-Artem Viktorovych PSHONKA, né le 19 mars 1976, fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions à la Verkhovna Rada (Conseil suprême)
 Viktor Ivanovych RATUSHINIAK, né le 16 octobre 1959, ancien vice-ministre de
 l’intérieur
 Dmytro Volodymyrovych TABACHNYK, né le 28 novembre 1963, ancien ministre de
@@ -135,10 +132,10 @@ l’éducation et des sciences
 
 6
 
-Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016 (RO 2016 2929), l’erratum du
+Mise à jour par le ch. I de l’O du DFAE du 27 juil. 2016 (RO 2016 2929), l’erratum du
 22 nov. 2016 (RO 2016 4141), le ch. I des O du DFAE du 21 déc. 2017 (RO 2017 603),
-du 16 janv. 2018 (RO 2018 565), du 12 fév. 2019 (RO 2019 623) et du 20 sept. 2019, en
-vigueur depuis le 25 sept. 2019 (RO 2019 2955).
+du 16 janv. 2018 (RO 2018 565), du 12 fév. 2019 (RO 2019 623), du 20 sept. 2019
+(RO 2019 2955) et du 3 mars 2020, en vigueur depuis le 16 mars 2020 (RO 2020 709).
 
 3
 
