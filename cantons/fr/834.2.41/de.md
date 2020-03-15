@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/23375/de"
+version: "2020-03-16"
+source: "https://www.lexfind.ch/tolv/184034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Verordnung über die Liste der Pflegeheime des Kantons
 Freiburg
-vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2019)
+vom 30.01.2018 (Fassung in Kraft getreten am 16.03.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
@@ -174,7 +174,7 @@ Pflegeheime des Seebezirks
 Liste der Pflegeheime des Seebezirks:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
-Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
+Pflegeheim des Seebezirks, 3280 Murten: 82 Betten;
 
 3
 
@@ -334,6 +334,7 @@ Beschluss
 12.02.2019
 12.02.2019
 12.02.2019
+13.03.2020
 
 Berührtes Element
 Erlass
@@ -348,6 +349,7 @@ Art. 4 Abs. 1, b), 1.
 Art. 4 Abs. 1, b), 2.
 Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, b), 1.
+Art. 4 Abs. 1, a), 1.
 
 Änderungstyp
 Grunderlass
@@ -362,6 +364,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
 
 Inkrafttreten
 01.01.2018
@@ -376,6 +379,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+16.03.2020
 
 Quelle (ASF seit 2002)
 2018_007
@@ -390,6 +394,7 @@ Quelle (ASF seit 2002)
 2019_011
 2019_011
 2019_011
+2020_027
 
 Inkrafttreten
 01.01.2018
@@ -398,6 +403,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+16.03.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -412,6 +418,7 @@ Quelle (ASF seit 2002)
 2019_011
 2019_011
 2019_011
+2020_027
 2019_011
 2019_011
 2019_011
@@ -427,6 +434,7 @@ Art. 1 Abs. 1, a), 10.
 Art. 1 Abs. 1, b), 1.
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, b), 1.
+Art. 4 Abs. 1, a), 1.
 Art. 4 Abs. 1, a), 4.
 Art. 4 Abs. 1, a), 5.
 Art. 4 Abs. 1, b), 1.
@@ -443,6 +451,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -455,6 +464,7 @@ Beschluss
 12.02.2019
 12.02.2019
 12.02.2019
+13.03.2020
 12.02.2019
 12.02.2019
 12.02.2019

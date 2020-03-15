@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/23375/fr"
+version: "2020-03-16"
+source: "https://www.lexfind.ch/tolv/184034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Ordonnance fixant la liste des établissements médico-sociaux
 du canton de Fribourg
-du 30.01.2018 (version entrée en vigueur le 01.01.2019)
+du 30.01.2018 (version entrée en vigueur le 16.03.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
@@ -176,7 +176,7 @@ Etablissements du district du Lac
 La liste des établissements médico-sociaux du district du Lac est la suivante:
 a) Lits EMS long séjour reconnus
 1.
-Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
+Pflegeheim des Seebezirks, 3280 Morat: 82 lits;
 3
 
 834.2.41
@@ -336,6 +336,7 @@ Elément touché
 12.02.2019
 12.02.2019
 12.02.2019
+13.03.2020
 
 Acte
 Art. 1 al. 1, a), 7.
@@ -349,6 +350,7 @@ Art. 4 al. 1, b), 1.
 Art. 4 al. 1, b), 2.
 Art. 5 al. 1, b)
 Art. 5 al. 1, b), 1.
+Art. 4 al. 1, a), 1.
 
 Type de
 modification
@@ -364,6 +366,7 @@ abrogé
 abrogé
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -379,6 +382,7 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+16.03.2020
 
 Source (ROF depuis 2002)
 
@@ -390,6 +394,7 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+16.03.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -411,6 +416,7 @@ Source (ROF depuis 2002)
 2019_011
 2019_011
 2019_011
+2020_027
 
 Tableau des modifications – Par article
 Elément touché
@@ -420,6 +426,7 @@ Art. 1 al. 1, a), 10.
 Art. 1 al. 1, b), 1.
 Art. 2 al. 1, b)
 Art. 2 al. 1, b), 1.
+Art. 4 al. 1, a), 1.
 Art. 4 al. 1, a), 4.
 Art. 4 al. 1, a), 5.
 Art. 4 al. 1, b), 1.
@@ -437,6 +444,7 @@ modifié
 introduit
 modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -449,6 +457,7 @@ Adoption
 12.02.2019
 12.02.2019
 12.02.2019
+13.03.2020
 12.02.2019
 12.02.2019
 12.02.2019
@@ -464,6 +473,7 @@ Adoption
 2019_011
 2019_011
 2019_011
+2020_027
 2019_011
 2019_011
 2019_011
