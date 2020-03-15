@@ -4,179 +4,72 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Tunesien (Tunesien-Verordnung)"
 lang: "de"
-version: "2020-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20200119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20200119-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20200316/de/xml/fedlex-data-admin-ch-eli-cc-2016-324-20200316-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Sperrung von Vermögenswerten
-im Zusammenhang mit Tunesien
-
 196.127.58
+
+Verordnung<br>über die Sperrung von Vermögenswerten<br>im Zusammenhang mit Tunesien
 
 (Tunesien-Verordnung)
-vom 25. Mai 2016 (Stand am 19. Januar 2020)
+
+vom 25. Mai 2016 (Stand am 16. März 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
-über die Sperrung und die Rückerstattung unrechtmässig erworbener
-Vermögenswerte ausländischer politisch exponierter Personen (SRVG),
+
+gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 2015[^1] <br>über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen (SRVG),
+
 beschliesst:
 
-Art. 1
-
-Sperrung im Hinblick auf eine Rechtshilfezusammenarbeit
+###### Art. 1 Sperrung im Hinblick auf eine Rechtshilfezusammenarbeit
 
 Die Vermögenswerte der im Anhang aufgeführten ausländischen politisch exponierten Personen und ihnen nahestehenden Personen sind gesperrt.
-Art. 2
 
-Vollzugsmodalitäten
+###### Art. 2 Vollzugsmodalitäten
 
-Wenn der Vollzug der Sperrung Massnahmen bedarf wie etwa einer entsprechenden
-Anmerkung im Grundbuch oder der Beschlagnahmung oder Sicherstellung von
-Luxusgütern kann das Eidgenössische Departement für auswärtige Angelegenheiten
-(EDA) die zuständigen Behörden ersuchen, diese zu treffen.
-Art. 3
+Wenn der Vollzug der Sperrung Massnahmen bedarf wie etwa einer entsprechenden Anmerkung im Grundbuch oder der Beschlagnahmung oder Sicherstellung von Luxusgütern kann das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) die zuständigen Behörden ersuchen, diese zu treffen.
 
-Zusammenarbeit unter schweizerischen Behörden
+###### Art. 3 Zusammenarbeit unter schweizerischen Behörden
 
-1 Die mit Rechtshilfeverfahren in Strafsachen befassten Behörden informieren das
+<sup>1</sup> Die mit Rechtshilfeverfahren in Strafsachen befassten Behörden informieren das EDA unaufgefordert über die Einreichung eines Rechtshilfegesuchs, über die Anordnung vorläufiger Massnahmen sowie über Eintretensverfügungen und Schlussverfügungen in Zusammenhang mit gesperrten Vermögenswerten von ausländischen politisch exponierten Personen oder ihnen nahestehenden Personen gemäss Anhang.
 
-EDA unaufgefordert über die Einreichung eines Rechtshilfegesuchs, über die Anordnung vorläufiger Massnahmen sowie über Eintretensverfügungen und Schlussverfügungen in Zusammenhang mit gesperrten Vermögenswerten von ausländischen
-politisch exponierten Personen oder ihnen nahestehenden Personen gemäss Anhang.
-2 Die Bundesanwaltschaft oder die zuständige kantonale Staatsanwaltschaft infor-
+<sup>2</sup> Die Bundesanwaltschaft oder die zuständige kantonale Staatsanwaltschaft informiert das EDA unaufgefordert über die Eröffnung von Untersuchungen, die Anordnung und Aufhebung einer Beschlagnahmung von Vermögenswerten, die Einstellung von Verfahren und die Erhebung von Anklagen in Zusammenhang mit Strafuntersuchungen gegen ausländische politisch exponierte Personen oder ihnen nahestehenden Personen gemäss Anhang.
 
-miert das EDA unaufgefordert über die Eröffnung von Untersuchungen, die Anordnung und Aufhebung einer Beschlagnahmung von Vermögenswerten, die Einstellung von Verfahren und die Erhebung von Anklagen in Zusammenhang mit
-Strafuntersuchungen gegen ausländische politisch exponierte Personen oder ihnen
-nahestehenden Personen gemäss Anhang.
-3 Das Eidgenössische Finanzdepartement informiert das EDA unaufgefordert über
+<sup>3</sup> Das Eidgenössische Finanzdepartement informiert das EDA unaufgefordert über die Eröffnung und die Einstellung von Verfahren, über die Verhängung von Sanktionen sowie über Überweisungen an das zuständige Gericht nach den Artikeln 25–29 SRVG.
 
-die Eröffnung und die Einstellung von Verfahren, über die Verhängung von Sankti-
+###### Art. 4 Inkrafttreten und Geltungsdauer
 
-AS 2016 1821
-1
-SR 196.1
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 18. Januar 2017.
 
-1
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2018 verlängert.[^2]
 
-196.127.58
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2019 verlängert.[^3]
 
-Unrechtmässig erworbene Vermögenswerte
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2020 verlängert.[^4]
 
-onen sowie über Überweisungen an das zuständige Gericht nach den Artikeln 25–29
-SRVG.
-Art. 4
+<sup>5</sup> Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2021 verlängert.[^5]
 
-Inkrafttreten und Geltungsdauer
+Anhang
 
-1 Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 18. Januar 2017.
-2 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2018 verlängert.2
-3 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2019 verlängert.3
-4 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2020 verlängert.4
-5 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2021 verlängert.5
-
-2
-3
-4
-5
-
-2
-
-Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit. 19. Jan. 2017
-(AS 2016 4821).
-Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit. 19. Jan. 2018
-(AS 2018 5).
-Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit. 19. Jan. 2019
-(AS 2019 11).
-Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit. 19. Jan. 2020
-(AS 2020 1).
-
-Tunesien-Verordnung
-
-196.127.58
-Anhang6
 (Art. 1)
 
-Ausländische politisch exponierte Personen und ihnen
-nahestehende Personen, deren Vermögenswerte nach Artikel 1
-gesperrt sind
-Zine El Abidine ben Hadj Hamda
-ben Hadj Hassen BEN ALI
+# Ausländische politisch exponierte Personen und ihnen nahestehende Personen, deren Vermögenswerte nach Artikel 1 gesperrt sind
 
-tunesischer Nationalität, geboren am 3. September 1936
-in Hammam-Sousse, ehemaliger Präsident, Sohn von
-Selma HASSEN, verheiratet mit Leïla TRABELSI
+| Zine El Abidine ben Hadj Hamda ben Hadj Hassen BEN ALI | tunesischer Nationalität, geboren am 3. September 1936 in Hammam-Sousse, ehemaliger Präsident, Sohn von Selma HASSEN, verheiratet mit Leïla TRABELSI |
+|---|---|
+| Leïla Bent Mohamed ben <br>Rhouma TRABELSI | tunesischer Nationalität, geboren am 24. Oktober 1956 in Tunis, Tochter von Saïda DHRIF, verheiratet mit Zine El Abidine BEN ALI |
+| Fahd Mohamed Sakher Ben Moncef ben Mohamed Hafiz MATERI | tunesischer Nationalität, geboren am 2. Dezember 1981 in Tunis, Sohn von Naïma BOUTIBA, verheiratet mit Nesrine BEN ALI |
+| Belhassen Ben Mohamed ben <br>Rhouma TRABELSI | tunesischer Nationalität, geboren am 5. November 1962 in Tunis, Sohn von Saïda DHRlF |
+| Mohamed Montassar Ben kebaier Ben Mohamed MEHREZI | tunesischer Nationalität, geboren am 5. September 1959 in La Marsa, Sohn von Fatma SFAR, verheiratet mit Samira TRABELSI |
+| Habib ben Gaddour ben Mustapha BEN ZAKIZ | tunesischer Nationalität, geboren am 5. März 1957, Sohn von Saïda BEN ABDALLAH, verheiratet mit Nefissa TRABELSI |
+| Dorsaf bent Zine El Abidine ben Hadj Hamda BEN ALI | tunesischer Nationalität, geboren am 5. Juli 1965 in Bardo, Tochter von Naïma KEFI, verheiratet mit Mohamed Slim CHIBOUB |
+| Sirine bent Zine El Abidine ben Hadj Hamda BEN ALI | geboren am 21. August 1971 in Bardo, Tochter von Naïma KEFI, verheiratet mit Mohamed Marouane MABROUK |
+| Slim ben Mohamed Salah ben Ahmed ZARROUK | tunesischer Nationalität, geboren am 13. August 1960 in Tunis, Sohn von Meherzia GHEDIRA |
 
-Leïla Bent Mohamed ben
-Rhouma TRABELSI
-
-tunesischer Nationalität, geboren am 24. Oktober 1956
-in Tunis, Tochter von Saïda DHRIF, verheiratet mit
-Zine El Abidine BEN ALI
-
-Fahd Mohamed Sakher Ben Moncef
-ben Mohamed Hafiz MATERI
-
-tunesischer Nationalität, geboren am 2. Dezember 1981
-in Tunis, Sohn von Naïma BOUTIBA, verheiratet mit
-Nesrine BEN ALI
-
-Belhassen Ben Mohamed ben
-Rhouma TRABELSI
-
-tunesischer Nationalität, geboren am 5. November 1962
-in Tunis, Sohn von Saïda DHRlF
-
-Mohamed Montassar Ben kebaier
-Ben Mohamed MEHREZI
-
-tunesischer Nationalität, geboren am 5. September 1959
-in La Marsa, Sohn von Fatma SFAR, verheiratet mit
-Samira TRABELSI
-
-Habib ben Gaddour ben Mustapha
-BEN ZAKIZ
-
-tunesischer Nationalität, geboren am 5. März 1957,
-Sohn von Saïda BEN ABDALLAH, verheiratet mit
-Nefissa TRABELSI
-
-Dorsaf bent Zine El Abidine ben
-Hadj Hamda BEN ALI
-
-tunesischer Nationalität, geboren am 5. Juli 1965
-in Bardo, Tochter von Naïma KEFI, verheiratet mit
-Mohamed Slim CHIBOUB
-
-Sirine bent Zine El Abidine ben
-Hadj Hamda BEN ALI
-
-geboren am 21. August 1971 in Bardo, Tochter von
-Naïma KEFI, verheiratet mit Mohamed Marouane
-MABROUK
-
-Mohamed Marouane ben Ali ben
-Mohamed MABROUK
-
-tunesischer Nationalität, geboren am 11. März 1972
-in Tunis, Sohn von Jaouida BEJI, verheiratet mit Sirine
-BEN ALI
-
-Slim ben Mohamed Salah ben Ahmed ZARROUK
-
-tunesischer Nationalität, geboren am 13. August 1960
-in Tunis, Sohn von Meherzia GHEDIRA
-
-6
-
-Bereinigt gemäss Ziff. I der V des EDA vom 21. Dez. 2016 (AS 2017 1) und vom
-16. Jan. 2018, in Kraft seit 21. Febr. 2018 (AS 2018 559).
-
-3
-
-196.127.58
-
-4
-
-Unrechtmässig erworbene Vermögenswerte
+[^1]: SR 196.1
+[^2]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit. 19. Jan. 2017 (AS 2016 4821).
+[^3]: Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit. 19. Jan. 2018 (AS 2018 5).
+[^4]: Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit. 19. Jan. 2019 (AS 2019 11).
+[^5]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit. 19. Jan. 2020 (AS 2020 1).
