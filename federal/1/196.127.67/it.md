@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2020-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20200228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20200228-it-pdf-a.pdf"
+version: "2020-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20200316/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20200316-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Ucraina
 (O-Ucraina)
-del 25 maggio 2016 (Stato 28 febbraio 2020)
+del 25 maggio 2016 (Stato 16 marzo 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -103,7 +103,6 @@ Viktor Yanukovych
 Oleksander Viktorovych KLYMENKO, nato il 16 novembre 1980, ex ministro delle
 entrate e delle imposte
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex ministra della giustizia
-Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972, ex ministro dell’energia
 e dell’industria del carbone
 Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, nato il 10 luglio 1973, figlio
@@ -115,8 +114,6 @@ Vitaliy Yuriyovych ZAKHARCHENKO, nato il 20 gennaio 1963, ex ministro
 dell’interno
 Oleksii Mykolayovych AZAROV, figlio dell’ex primo ministro Azarov
 Serhiy Vitaliyovych KURCHENKO, nato il 21 settembre 1985, imprenditore
-Artem Viktorovych PSHONKA, nato il 19 marzo 1976, figlio dell’ex procuratore
-generale, vice capo del gruppo del Partito delle regioni alla Verkhovna Rada (Consiglio supremo)
 Viktor Ivanovych RATUSHNIAK, nato il 16 ottobre 1959, ex vice ministro
 dell’interno
 Dmytro Volodymyrovych TABACHNYK, nato il 28 novembre 1963, ex ministro
@@ -125,8 +122,8 @@ dell’istruzione e della scienza
 6
 
 Aggiornato dai n. I delle O del DFAE del 27 lug. 2016 (RU 2016 2929), del 21 dic. 2016
-(RU 2017 603), del 16 gen. 2018 (RU 2018 565), del 12 feb. 2019 (RU 2019 623) e del
-20 set. 2019, in vigore dal 25 set. 2019 (RU 2019 2955).
+(RU 2017 603), del 16 gen. 2018 (RU 2018 565), del 12 feb. 2019 (RU 2019 623), del 20
+set. 2019 (RU 2019 2955) e del 3 mar. 2020, con effetto dal 16 mar. 2020 (RU 2020 709).
 
 3
 
