@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/185331/de"
+version: "2020-03-16"
+source: "https://www.lexfind.ch/tolv/185848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 853.11
 
 Jagdverordnung
-vom 19. Mai 2015 (Stand 1. April 2016)
+vom 19. Mai 2015 (Stand 16. März 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -378,11 +378,10 @@ Die Jägerin oder der Jäger erbringt für jede von ihr oder von ihm verwendete
 Waffenart (Kugel oder Schrot) den periodischen Nachweis der Treffsicherheit.
 1
 
-Der Nachweis richtet sich nach dem Standard der Jagd- und Fischereiverwalterkonferenz (JFK-Standard). Er ist zwölf Monate ab erfülltem Schiessprogramm gültig.
+Der Nachweis richtet sich nach dem Standard der Jagd- und Fischereiverwalterkonferenz (JFK-Standard). Er ist 24 Monate ab erfülltem Schiessprogramm gültig.*
 2
 
-Der während der Jagdausbildung im Kanton erworbene Ausweis über die bestandenen Prüfungen im Schiessen gilt während zwölf Monaten als Nachweis der
-Treffsicherheit.
+Der während der Jagdausbildung im Kanton erworbene Ausweis über die bestandenen Prüfungen im Schiessen gilt während 24 Monaten als Nachweis der Treffsicherheit.*
 3
 
 Art. 25
@@ -395,11 +394,12 @@ b) an einem vom Amt für Natur, Jagd und Fischerei anerkannten Schiessanlass.
 1
 
 Art. 26
-1
 
 c) Ausserkantonaler oder ausländischer Nachweis
 
-Der ausserkantonale Nachweis nach JFK-Standard ist im Kanton gültig.
+Der ausserkantonale Nachweis nach JFK-Standard ist im Kanton gültig. Ein solcher Nachweis wird im Kanton noch während 12 Monaten ab Ablaufdatum als
+Nachweis der Treffsicherheit anerkannt.*
+1
 
 Andere ausserkantonale oder ausländische Nachweise sind erst nach Anerkennung durch das Amt für Natur, Jagd und Fischerei gültig.
 2
@@ -423,6 +423,9 @@ Er bescheinigt die Berechtigung zur Jagdausübung im gepachteten Revier. In den
 übrigen Revieren gilt er als Jagdausweis für Jagdgäste mit Fähigkeitsausweis.
 2
 
+7
+
+853.11
 Art. 29
 
 c) für Jagdgäste mit Fähigkeitsausweis
@@ -432,9 +435,6 @@ oder für ein Pachtjahr ausgestellt. Eine Person kann im Pachtjahr beliebig viel
 Jagdausweise für einen Kalendertag beziehen.
 1
 
-7
-
-853.11
 Er bescheinigt die Berechtigung, die Jagd im Revier der einladenden Jagdgesellschaft auszuüben.
 2
 
@@ -1095,28 +1095,64 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 24, Abs. 2
+Art. 24, Abs. 3
+Art. 26, Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2015-064
+2020-015
+2020-015
+2020-015
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.05.2015
+31.03.2020
+31.03.2020
+31.03.2020
+
+Vollzugsbeginn
 01.04.2016
+16.03.2020
+16.03.2020
+16.03.2020
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2015-064
+2020-015
+2020-015
+2020-015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 19.05.2015
+31.03.2020
+31.03.2020
+31.03.2020
+
+Vollzugsbeginn
 01.04.2016
+16.03.2020
+16.03.2020
+16.03.2020
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2015-064
+Art. 24, Abs. 2
+Art. 24, Abs. 3
+Art. 26, Abs. 1
 
 19
 
