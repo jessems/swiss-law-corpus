@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5945/show_as_json"
+version: "2020-03-16"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant la liste des établissements médico-sociaux du canton de Fribourg
 
-du 30.01.2018 (version entrée en vigueur le 01.01.2019)
+du 30.01.2018 (version entrée en vigueur le 16.03.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -111,7 +111,7 @@ Arrête:
 <sup>1</sup> La liste des établissements médico-sociaux du district du Lac est la suivante:
 
 - a) Lits EMS long séjour reconnus
-  -  Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
+  -  Pflegeheim des Seebezirks, 3280 Morat: 82 lits;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
   -  Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
   -  Home du Vully, 1786 Sugiez: 36 lits;
@@ -209,6 +209,7 @@ Arrête:
 | 12.02.2019 | Art. 4 al. 1, b), 2. | abrogé | 01.01.2019 | 2019_011 |
 | 12.02.2019 | Art. 5 al. 1, b) | modifié | 01.01.2019 | 2019_011 |
 | 12.02.2019 | Art. 5 al. 1, b), 1. | introduit | 01.01.2019 | 2019_011 |
+| 13.03.2020 | Art. 4 al. 1, a), 1. | modifié | 16.03.2020 | 2020_027 |
 
 # Tableau des modifications – Par article
 
@@ -220,6 +221,7 @@ Arrête:
 | Art. 1 al. 1, b), 1. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, a), 1. | modifié | 13.03.2020 | 16.03.2020 | 2020_027 |
 | Art. 4 al. 1, a), 4. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, a), 5. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, b), 1. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5945/show_as_json"
+version: "2020-03-16"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Liste der Pflegeheime des Kantons Freiburg
 
-vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2019)
+vom 30.01.2018 (Fassung in Kraft getreten am 16.03.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -111,7 +111,7 @@ beschliesst:
 <sup>1</sup> Liste der Pflegeheime des Seebezirks:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
+  -  Pflegeheim des Seebezirks, 3280 Murten: 82 Betten;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
   -  Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
   -  Home du Vully, 1786 Sugiez: 36 Betten;
@@ -209,6 +209,7 @@ beschliesst:
 | 12.02.2019 | Art. 4 Abs. 1, b), 2. | aufgehoben | 01.01.2019 | 2019_011 |
 | 12.02.2019 | Art. 5 Abs. 1, b) | geändert | 01.01.2019 | 2019_011 |
 | 12.02.2019 | Art. 5 Abs. 1, b), 1. | eingefügt | 01.01.2019 | 2019_011 |
+| 13.03.2020 | Art. 4 Abs. 1, a), 1. | geändert | 16.03.2020 | 2020_027 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -220,6 +221,7 @@ beschliesst:
 | Art. 1 Abs. 1, b), 1. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 Abs. 1, a), 1. | geändert | 13.03.2020 | 16.03.2020 | 2020_027 |
 | Art. 4 Abs. 1, a), 4. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, a), 5. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, b), 1. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
