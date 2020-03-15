@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200313-fr-pdf-a.pdf"
+version: "2020-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200316-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 13 mars 2020)
+du 13 mars 2020 (Etat le 16 mars 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 184, al. 3 et 185, al. 3, de la Constitution1,
@@ -157,7 +157,21 @@ Le DFI peut suspendre le trafic aérien en provenance de pays à risque conform�
 
 Section 3
 Mesures visant la population, les organisations et les institutions
-Art. 54
+Art. 5
+
+Écoles, hautes écoles et autres établissements de formation
+
+1 Les activités présentielles dans les écoles, les hautes écoles et les autres établisse-
+
+ments de formations sont interdites.
+
+2 Les examens dont la date a déjà été fixée peuvent se dérouler si les mesures de
+
+protection requises sont appliquées.
+
+3 Les cantons peuvent prévoir des offres d’accueil dans le cadre de l’enseignement
+
+obligatoire.
 Art. 6
 
 Manifestations et établissements
@@ -201,7 +215,11 @@ Exceptions
 L’autorité cantonale compétente peut accorder des dérogations exceptionnelles aux
 interdictions visées aux art. 5 et 6 si:
 
-4
+3
+
+818.101.24
+
+Lutte contre les maladies
 
 a.
 
@@ -212,25 +230,16 @@ b.
 l’institution de formation, les organisateurs ou l’exploitant présentent un
 plan de protection incluant les mesures de prévention visées à l’art. 6, al. 2.
 
-Entre en vigueur le 16 mars 2020 à 6 heures.
-
-3
-
-818.101.24
 Art. 8
-
-Lutte contre les maladies
 
 Contrôles des organes d’exécution et obligation de collaborer
 
 1 Les autorités cantonales compétentes peuvent en tout temps effectuer des contrôles
 
 ponctuels dans les locaux et sur les lieux des manifestations.
-
 2 L’exploitant et l’organisateur doivent garantir aux autorités cantonales compé-
 
 tentes l’accès aux locaux et aux lieux des manifestations.
-
 3 Lors des contrôles effectués sur place, les instructions des autorités cantonales
 
 compétentes doivent être appliquées sans délai.
@@ -296,7 +305,7 @@ Art. 11
 
 Abrogation d’un autre acte
 
-L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)5 est abrogée.
+L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)4 est abrogée.
 Art. 12
 
 Entrée en vigueur et durée de validité
@@ -313,7 +322,7 @@ ne sont plus nécessaires.
 4 L’art. 5 s’applique jusqu’au 4 avril 2020.
 5 Les art. 6 à 9 s’appliquent jusqu’au 30 avril 2020.
 
-5
+4
 
 [RO 2020 573]
 

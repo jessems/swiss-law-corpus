@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200313/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200313-it-pdf-a.pdf"
+version: "2020-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200316/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200316-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 13 marzo 2020)
+del 13 marzo 2020 (Stato 16 marzo 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale1;
@@ -155,7 +155,19 @@ rischio di cui all’articolo 2 capoverso 2.
 Sezione 3:
 Provvedimenti nei confronti della popolazione, delle organizzazioni e
 delle istituzioni
-Art. 54
+Art. 5
+
+Scuole, scuole universitarie e altri centri di formazione
+
+1 Le attività presenziali in scuole, scuole universitarie e altri centri di formazione
+
+sono vietate.
+2 Gli esami per i quali era già stata fissata una data possono svolgersi rispettando
+
+idonei provvedimenti di protezione.
+3 Per la scuola elementare i Cantoni possono prevedere offerte di servizi per la
+
+custodia.
 Art. 6
 
 Manifestazioni e strutture
@@ -200,7 +212,11 @@ Deroghe
 
 L’autorità cantonale competente può autorizzare deroghe ai divieti di cui agli articoli 5 e 6 se:
 
-4
+3
+
+818.101.24
+
+Lotta contro le malattie
 
 a.
 
@@ -213,14 +229,7 @@ l’istituzione di formazione, l’organizzatore o il gestore presentano un pian
 di protezione che comprende i provvedimenti di prevenzione di cui
 all’articolo 6 capoverso 2.
 
-Entra in vigore il 16 marzo 2020 alle ore 06.00.
-
-3
-
-818.101.24
 Art. 8
-
-Lotta contro le malattie
 
 Controlli degli organi esecutivi e obblighi di collaborazione
 
@@ -232,7 +241,6 @@ preavviso controlli nelle strutture e nei luoghi.
 2 I gestori e gli organizzatori devono garantire l’accesso ai locali e ai luoghi alle
 
 autorità cantonali competenti.
-
 3 Durante i controlli in loco le disposizioni delle autorità cantonali competenti devo-
 
 no essere attuate immediatamente.
@@ -247,6 +255,9 @@ Sezione 4: Obbligo di notifica concernente l’assistenza sanitaria
 Art. 10
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
+
+4
+
 a.
 
 numero totale e occupazione dei posti letto ospedalieri;
@@ -280,23 +291,17 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
+818.101.24
+
+O 2 COVID-19
+
 Sezione 5: Disposizioni finali
 Art. 11
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 20205 sui provvedimenti per combattere il coronavirus
+L’ordinanza del 28 febbraio 20204 sui provvedimenti per combattere il coronavirus
 (COVID-19) è abrogata.
-5
-
-4
-
-[RU 2020 573]
-
-818.101.24
-
-O 2 COVID-19
-
 Art. 12
 
 Entrata in vigore e durata di validità
@@ -313,6 +318,10 @@ Il Consiglio federale la abroga del tutto o in parte non appena i provvedimenti 
 saranno più necessari.
 4 L’articolo 5 resta in vigore fino al 4 aprile 2020.
 5 Gli articoli 6–9 restano in vigore fino al 30 aprile 2020.
+
+4
+
+[RU 2020 573]
 
 5
 

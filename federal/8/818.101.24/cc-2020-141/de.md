@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200313/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200313-de-pdf-a.pdf"
+version: "2020-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200316/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200316-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 13. März 2020)
+vom 13. März 2020 (Stand am 16. März 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung1
@@ -153,7 +153,18 @@ Absatz 2 in die Schweiz aussetzen.
 3. Abschnitt:
 Massnahmen gegenüber der Bevölkerung, Organisationen und
 Institutionen
-Art. 54
+Art. 5
+
+Schulen, Hochschulen und weitere Ausbildungsstätten
+
+1 Präsenzveranstaltungen in Schulen, Hochschulen und übrigen Ausbildungsstätten
+
+sind verboten.
+2 Prüfungen, für die bereits ein Termin festgelegt wurde, können unter Einhaltung
+
+geeigneter Schutzmassnahmen durchgeführt werden.
+3 Für die Grundschule können die Kantone Betreuungsangebote vorsehen.
+
 Art. 6
 
 Veranstaltungen und Betriebe
@@ -161,6 +172,7 @@ Veranstaltungen und Betriebe
 1 Es ist verboten, öffentliche oder private Veranstaltungen, bei denen sich gleichzei-
 
 tig 100 oder mehr Personen aufhalten, durchzuführen.
+
 2 Veranstaltungen unter 100 Personen dürfen durchgeführt werden, wenn folgende
 
 Präventionsmassnahmen eingehalten werden:
@@ -186,6 +198,7 @@ Anpassung der räumlichen Verhältnisse so, dass die Hygieneregeln eingehalten w
 3 Die Absätze 1 und 2 gelten gleichermassen für Unterhaltungs- und Freizeitbetrie-
 
 be, namentlich Museen, Sportzentren, Fitnesszentren, Schwimmbäder und Wellnesszentren.
+
 4 Restaurations- und Barbetriebe sowie Diskotheken und Nachtclubs dürfen ein-
 
 schliesslich des Personals nicht mehr als 50 Personen gleichzeitig aufnehmen. Die
@@ -197,26 +210,25 @@ Ausnahmen
 
 Die zuständige kantonale Behörde kann Ausnahmen von den Verboten nach den
 Artikeln 5 und 6 bewilligen, wenn:
-a.
-
-4
-
-überwiegende öffentliche Interessen dies gebieten, beispielsweise für Veranstaltungen zur Ausübung politischer Rechte oder zur Bildung; und
-
-Tritt am 16. März 2020 um 06.00 Uhr in Kraft.
 
 3
 
 818.101.24
-b.
-
-Art. 8
 
 Krankheitsbekämpfung
+
+a.
+
+überwiegende öffentliche Interessen dies gebieten, beispielsweise für Veranstaltungen zur Ausübung politischer Rechte oder zur Bildung; und
+
+b.
 
 von der Ausbildungsinstitution, der Veranstalterin oder dem Betreiber ein
 Schutzkonzept vorgelegt wird, das die Präventionsmassnahmen nach Artikel
 6 Absatz 2 umfasst.
+
+Art. 8
+
 Kontrollen der Vollzugsorgane und Mitwirkungspflichten
 
 1 Die zuständigen kantonalen Behörden können in den Betrieben und an Örtlichkei-
@@ -279,7 +291,7 @@ Art. 11
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Februar 20205 über Massnahmen zur Bekämpfung des
+Die Verordnung vom 28. Februar 20204 über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) wird aufgehoben.
 Art. 12
 
@@ -296,7 +308,7 @@ nötig, höchstens jedoch für die Dauer von 6 Monaten ab Inkrafttreten. Der Bun
 4 Artikel 5 gilt bis zum 4. April 2020.
 5 Die Artikel 6–9 gelten bis zum 30. April 2020.
 
-5
+4
 
 [AS 2020 573]
 
