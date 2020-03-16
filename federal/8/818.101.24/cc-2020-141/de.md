@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200316/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200316-de-pdf-a.pdf"
+version: "2020-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200317/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200317-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,20 +16,20 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 16. März 2020)
+vom 13. März 2020 (Stand am 17. März 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung1
-und auf die Artikel 6 Absatz 2 Buchstabe b, 41 Absatz 1 und 77 Absatz 3 des
-Epidemiengesetzes vom 28. September 20122,
+gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121,2
 verordnet:
 
-1. Abschnitt: Gegenstand und Zweck
+1. Abschnitt: Allgemeine Bestimmungen3
 Art. 1
+
+Gegenstand und Zweck4
+
 1 Diese Verordnung ordnet Massnahmen gegenüber der Bevölkerung, Organisatio-
 
 nen und Institutionen sowie den Kantonen an zur Verminderung des Übertragungsrisikos und zur Bekämpfung des Coronavirus (COVID-19).
-
 2 Die Massnahmen dienen dazu:
 
 a.
@@ -51,6 +51,34 @@ die Kapazitäten der Schweiz zur Bewältigung der Epidemie sicherzustellen,
 insbesondere zur Aufrechterhaltung der Bedingungen für eine ausreichende
 Versorgung der Bevölkerung mit Pflege und Heilmitteln.
 
+Art. 1a5
+
+Zuständigkeit der Kantone
+
+Soweit diese Verordnung nichts anders bestimmt, behalten die Kantone ihre Zuständigkeiten.
+
+AS 2020 773
+1
+SR 818.101
+2
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+3
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+4
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+5
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+
+1
+
+818.101.24
+
+Krankheitsbekämpfung
+
 2. Abschnitt: Aufrechthaltung der Kapazitäten in der
 Gesundheitsversorgung, Einschränkungen beim Grenzverkehr
 Art. 2
@@ -60,26 +88,14 @@ Grundsatz
 1 Um die Kapazitäten der Schweiz zur Bewältigung der COVID-19-Epidemie auf-
 
 rechtzuerhalten und um insbesondere die Bedingungen für eine ausreichende Versorgung der Bevölkerung mit Pflege und Heilmitteln zu gewährleisten, müssen
-
-AS 2020 773
-1
-SR 101
-2
-SR 818.101
-
-1
-
-818.101.24
-
-Krankheitsbekämpfung
-
 Massnahmen zur Einschränkung der Einreise von Personen aus Risikoländern oder regionen getroffen werden.
-2 Als Risikoländer oder -regionen gelten namentlich Länder und Regionen, die über
+2 Als Risikoländer oder -regionen gelten namentlich Länder und Regionen, deren
 
-eine gemeinsame Grenze mit der Schweiz verfügen und deren Behörden ausserordentliche Massnahmen zur Verhütung und Bekämpfung der COVID-19-Epidemie
-angeordnet haben. Die Liste der Risikoländer oder -regionen wird im Anhang dieser
-Verordnung veröffentlicht. Das Eidgenössische Departement des Innern (EDI)
-erstellt die Liste und führt sie laufend nach nach Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA).
+Behörden ausserordentliche Massnahmen zur Verhütung und Bekämpfung der
+COVID-19-Epidemie angeordnet haben.6 Die Liste der Risikoländer oder -regionen
+wird im Anhang dieser Verordnung veröffentlicht. Das Eidgenössische Departement
+des Innern (EDI) erstellt die Liste und führt sie laufend nach nach Rücksprache mit
+dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA).
 Art. 3
 
 Grenzübertritt und Kontrolle
@@ -118,32 +134,33 @@ Sie befinden sich in einer Situation der äussersten Notwendigkeit.
 
 2 Die betreffenden Personen müssen glaubhaft machen, dass sie eine der obenge-
 
-nannten Bedingungen erfüllen. Die Beurteilung der Notwendigkeit nach Absatz 1
-Buchstabe f liegt im Ermessen der für die Grenzkontrolle zuständigen Behörde.
+nannten Voraussetzungen erfüllen. Die Beurteilung der Notwendigkeit nach Absatz
+1 Buchstabe f liegt im Ermessen der für die Grenzkontrolle zuständigen Behörde.
 3 Entscheide der zuständigen Behörden können sofort vollstreckt werden. Allfällige
-
-Beschwerden gegen diese Entscheide haben keine aufschiebende Wirkung. Artikel 65 des Ausländer- und Integrationsgesetzes vom 16. Dezember 20053 (AIG) gilt
+Beschwerden gegen diese Entscheide haben keine aufschiebende Wirkung. Artikel 65 des Ausländer- und Integrationsgesetzes vom 16. Dezember 20057 (AIG) gilt
 sinngemäss.
-4 Die Strafbestimmungen von Artikel 115 AIG gelten sinngemäss. Bei Verletzung
-
-der Einreisebestimmung kann zudem ein Einreiseverbot ausgesprochen werden.
-5 Einreisen von Ausländerinnen und Ausländern über die Schengen-Binnen- und
-
--Aussengrenzen an den Flughäfen können ebenfalls verweigert werden, wenn keine
-der Voraussetzungen gemäss Absatz 1 Buchstaben a-e erfüllt ist. Das EDI bestimmt
-nach Rücksprache mit dem EDA, bei welchen Risikoländern und -regionen diese
-Massnahme erforderlich ist. Die Absätze 2–4 werden diesfalls analog angewendet.
-3
+6
+7
 
 2
 
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
 SR 142.20
 
 COVID-19-Verordnung 2
 
-Art. 4
-
 818.101.24
+
+4 Die Strafbestimmungen von Artikel 115 AIG gelten sinngemäss. Bei Verletzung
+der Einreisebestimmung kann zudem ein Einreiseverbot ausgesprochen werden.
+5 Einreisen von Ausländerinnen und Ausländern über die Schengen-Binnen- und
+
+-Aussengrenzen an den Flughäfen können ebenfalls verweigert werden, wenn keine
+der Voraussetzungen gemäss Absatz 1 Buchstaben a–e erfüllt ist. Das EDI bestimmt
+nach Rücksprache mit dem EDA, bei welchen Risikoländern und -regionen diese
+Massnahme erforderlich ist. Die Absätze 2–4 werden diesfalls analog angewendet.
+Art. 4
 
 Einschränkung des Luftverkehrs
 
@@ -163,53 +180,45 @@ sind verboten.
 2 Prüfungen, für die bereits ein Termin festgelegt wurde, können unter Einhaltung
 
 geeigneter Schutzmassnahmen durchgeführt werden.
-3 Für die Grundschule können die Kantone Betreuungsangebote vorsehen.
+3 Die Kantone sorgen für die notwendigen Betreuungsangebote für Kinder, die nicht
 
-Art. 6
+privat betreut werden können. Besonders gefährdete Personen dürfen dazu nicht
+eingebunden werden.8
+4 Kindertagesstätten dürfen nur geschlossen werden, wenn die zuständigen Behörden
+
+andere geeignete Betreuungsangebote vorsehen.9
+Art. 610
 
 Veranstaltungen und Betriebe
 
-1 Es ist verboten, öffentliche oder private Veranstaltungen, bei denen sich gleichzei-
+1 Es ist verboten, öffentliche oder private Veranstaltungen, einschliesslich Sportver-
 
-tig 100 oder mehr Personen aufhalten, durchzuführen.
+anstaltungen und Vereinsaktivitäten durchzuführen.
+2 Öffentlich zugängliche Einrichtungen sind für das Publikum geschlossen, nament-
 
-2 Veranstaltungen unter 100 Personen dürfen durchgeführt werden, wenn folgende
+lich:
 
-Präventionsmassnahmen eingehalten werden:
+8
+9
+10
+
 a.
 
-Massnahmen zum Ausschluss von Personen, die krank sind oder sich krank
-fühlen;
+Einkaufsläden und Märkte;
 
 b.
 
-Massnahmen zum Schutz von besonders gefährdeten Personen;
+Restaurationsbetriebe;
 
 c.
 
-Massnahmen zur Information der anwesenden Personen über allgemeine
-Schutzmassnahmen wie Händehygiene, Abstandhalten oder Husten- und
-Schnupfenhygiene;
-
-d.
-
-Anpassung der räumlichen Verhältnisse so, dass die Hygieneregeln eingehalten werden können.
-
-3 Die Absätze 1 und 2 gelten gleichermassen für Unterhaltungs- und Freizeitbetrie-
-
-be, namentlich Museen, Sportzentren, Fitnesszentren, Schwimmbäder und Wellnesszentren.
-
-4 Restaurations- und Barbetriebe sowie Diskotheken und Nachtclubs dürfen ein-
-
-schliesslich des Personals nicht mehr als 50 Personen gleichzeitig aufnehmen. Die
-Empfehlungen des Bundesamtes für Gesundheit betreffend Hygiene und sozialer
-Distanz müssen eingehalten werden.
-Art. 7
-
-Ausnahmen
-
-Die zuständige kantonale Behörde kann Ausnahmen von den Verboten nach den
-Artikeln 5 und 6 bewilligen, wenn:
+Barbetriebe sowie Diskotheken, Nachtclubs und Erotikbetriebe;
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
 
 3
 
@@ -217,15 +226,129 @@ Artikeln 5 und 6 bewilligen, wenn:
 
 Krankheitsbekämpfung
 
+d.
+
+Unterhaltungs- und Freizeitbetriebe, namentlich Museen, Bibliotheken,
+Kinos, Konzerthäuser, Theater, Casinos, Sportzentren, Fitnesszentren,
+Schwimmbäder, Wellnesszentren, Skigebiete, botanische und zoologische
+Gärten und Tierparks;
+
+e.
+
+Betriebe mit personenbezogenen Dienstleistungen mit Körperkontakt wie
+Coiffeure, Massagen, Tattoo-Studios und Kosmetik.
+
+3 Absatz 2 gilt nicht für folgende Einrichtungen und Veranstaltungen:
+
 a.
 
-überwiegende öffentliche Interessen dies gebieten, beispielsweise für Veranstaltungen zur Ausübung politischer Rechte oder zur Bildung; und
+Lebensmittelläden und sonstige Läden (z. B. Kioske, Tankstellenshops), soweit sie Lebensmittel oder Gegenstände für den täglichen Bedarf anbieten;
 
 b.
 
-von der Ausbildungsinstitution, der Veranstalterin oder dem Betreiber ein
-Schutzkonzept vorgelegt wird, das die Präventionsmassnahmen nach Artikel
-6 Absatz 2 umfasst.
+Imbiss-Betriebe (Take-away), Betriebskantinen, Lieferdienste für Mahlzeiten und Restaurationsbetriebe für Hotelgäste;
+
+c.
+
+Apotheken, Drogerien und Läden für medizinische Hilfsmittel (z.B. Brillen,
+Hörgeräte);
+
+d.
+
+Poststellen und Postagenturen;
+
+e.
+
+Verkaufsstellen von Telekommunikationsanbietern;
+
+f.
+
+Banken;
+
+g.
+
+Tankstellen;
+
+h.
+
+Bahnhöfe und andere Einrichtungen des öffentlichen Verkehrs;
+
+i.
+
+Werkstätten für Transportmittel;
+
+j.
+
+öffentliche Verwaltung;
+
+k.
+
+soziale Einrichtungen (z.B. Anlaufstellen);
+
+l.
+
+Beerdigungen im engen Familienkreis;
+
+m. Gesundheitseinrichtungen wie Spitäler, Kliniken und Arztpraxen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen nach Bundesrecht und
+kantonalem Recht;
+n.
+
+Hotels.
+
+4 Die Einrichtungen und Veranstaltungen nach Absatz 3 müssen die Empfehlungen
+
+des Bundesamtes für Gesundheit betreffend Hygiene und sozialer Distanz einhalten.
+Die Anzahl der anwesenden Personen ist entsprechend zu limitieren, und Menschenansammlungen sind zu verhindern.
+Art. 6a11
+
+Versammlungen von Gesellschaften
+
+1 Bei
+
+Versammlungen von Gesellschaften kann der Veranstalter ungeachtet der
+voraussichtlichen Anzahl Teilnehmerinnen und Teilnehmer und ohne Einhaltung der
+Einladungsfrist anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte
+ausschliesslich ausüben können:
+a.
+11
+
+4
+
+auf schriftlichem Weg oder in elektronischer Form; oder
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+
+COVID-19-Verordnung 2
+
+b.
+
+818.101.24
+
+durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
+
+2 Der Veranstalter entscheidet während der Frist gemäss Artikel 12 Absatz 6. Die
+
+Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
+oder elektronisch veröffentlicht werden.
+Art. 712
+
+Ausnahmen
+
+Die zuständige kantonale Behörde kann Ausnahmen von den Verboten nach den
+Artikeln 5 und 6 bewilligen, wenn:
+a.
+
+überwiegende öffentliche Interessen dies gebieten, beispielsweise für Bildungseinrichtungen und bei Versorgungproblemen; und
+
+b.
+
+von der Ausbildungsinstitution, dem Veranstalter oder dem Betreiber ein
+Schutzkonzept vorgelegt wird, das folgende Präventionsmassnahmen umfasst:
+1. Massnahmen zum Ausschluss von Personen, die krank sind oder sich
+krank fühlen,
+2. Massnahmen zum Schutz von besonders gefährdeten Personen,
+3. Massnahmen zur Information der anwesenden Personen über allgemeine Schutzmassnahmen wie Händehygiene, Abstandhalten oder Hustenund Schnupfenhygiene,
+4. Anpassung der räumlichen Verhältnisse so, dass die Hygieneregeln eingehalten werden können.
 
 Art. 8
 
@@ -247,12 +370,23 @@ Vollzug
 Die Kantone überwachen die Einhaltung der Massnahmen nach den Artikeln 5 und 6
 auf ihrem Gebiet.
 
-4. Abschnitt: Meldepflicht betreffend die Gesundheitsversorgung
+12
+
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+
+5
+
+818.101.24
+
+Krankheitsbekämpfung
+
+4. Abschnitt: Gesundheitsversorgung13
 Art. 10
+
+Meldepflicht14
+
 Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Folgendes zu melden:
-
-4
-
 a.
 
 Gesamtzahl und Auslastung der Spitalbetten;
@@ -280,18 +414,76 @@ Angaben zur Verfügbarkeit von Medizinal- und Pflegepersonal in Spitälern;
 
 g.
 
-maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von COVID-19-Patientinnen und Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
+maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von COVID-19-Patientinnen und -Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
+
+Art. 10a15
+
+Pflichten der Gesundheitseinrichtungen
+
+1 Die Kantone können private Spitäler und Kliniken verpflichten, ihre Kapazitäten
+
+für die Aufnahme von Patientinnen und Patienten zur Verfügung zu stellen.
+2 Gesundheitseinrichtungen wie Spitäler und Kliniken, Arztpraxen und Zahnarzt-
+
+praxen müssen auf nicht dringend angezeigte medizinische Eingriffe und Therapien
+verzichten.
+
+5. Abschnitt:16 Besonders gefährdete Personen
+Art. 10b
+
+Grundsatz
+
+1 Besonders gefährdete Personen sollen zu Hause bleiben und Menschenansamm-
+
+lungen meiden.
+2 Als besonders gefährdeten Personen gelten Personen ab 65 Jahren und Personen,
+
+die insbesondere folgende Erkrankungen aufweisen: Bluthochdruck, Diabetes, Herz13
+14
+15
+16
+
+6
+
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
 
 COVID-19-Verordnung 2
 
 818.101.24
 
-5. Abschnitt: Schlussbestimmungen
+Kreislauf-Erkrankungen, chronische Atemwegserkrankungen, Erkrankungen und
+Therapien, die das Immunsystem schwächen, Krebs.
+Art. 10c
+
+Pflicht der Arbeitgeber
+
+1 Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer erledigen ihre arbeits-
+
+vertraglichen Pflichten von zu Hause aus. Ist dies nicht möglich, so werden sie vom
+Arbeitgeber unter Lohnfortzahlung beurlaubt.
+2 Arbeitnehmerinnen und Arbeitnehmer machen ihre besondere Gefährdung durch
+
+eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest
+verlangen.
+
+6. Abschnitt:17 Strafbestimmung
+Art. 10d
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch18 vorliegt,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer sich vorsätzlich Massnahmen nach Artikel 6 widersetzt.
+
+7. Abschnitt: Schlussbestimmungen19
 Art. 11
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Februar 20204 über Massnahmen zur Bekämpfung des
+Die Verordnung vom 28. Februar 202020 über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) wird aufgehoben.
 Art. 12
 
@@ -300,28 +492,64 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 13. März 2020 um 15.30
 
 Uhr in Kraft.
-
 2 Artikel 5 tritt am 16. März 2020 um 06.00 Uhr in Kraft.
-3 Diese Verordnung gilt unter dem Vorbehalt der Absätze 4 und 5 so lange wie
+3 Diese Verordnung gilt unter dem Vorbehalt von Absatz 6 so lange wie nötig,
 
-nötig, höchstens jedoch für die Dauer von 6 Monaten ab Inkrafttreten. Der Bundesrat hebt sie ganz oder teilweise auf, sobald die Massnahmen nicht mehr nötig sind.
-4 Artikel 5 gilt bis zum 4. April 2020.
-5 Die Artikel 6–9 gelten bis zum 30. April 2020.
+höchstens jedoch für die Dauer von 6 Monaten ab Inkrafttreten. Der Bundesrat hebt
+sie ganz oder teilweise auf, sobald die Massnahmen nicht mehr nötig sind.
+4 und 5 ... 21
 
-4
+17
+18
+19
+20
+21
 
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+SR 311.0
+Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
 [AS 2020 573]
+Aufgehoben durch Ziff. I der V vom 16. März 2020, mit Wirkung seit 17. März 2020
+(AS 2020 783).
 
-5
+7
 
 818.101.24
 
 Krankheitsbekämpfung
 
-Anhang
+6 Die Artikel 5–9 gelten bis zum 19. April 2020.22
+
+22
+
+8
+
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+
+COVID-19-Verordnung 2
+
+818.101.24
+Anhang23
 (Art. 2 Abs. 2)
 
 Liste der Risikoländer und -regionen
+Deutschland
+Frankreich
 Italien
+Österreich
 
-6
+23
+
+Fassung gemäss Ziff. II der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+
+9
+
+818.101.24
+
+10
+
+Krankheitsbekämpfung

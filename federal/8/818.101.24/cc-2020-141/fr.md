@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200316-fr-pdf-a.pdf"
+version: "2020-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200317/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200317-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,24 +14,24 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 16 mars 2020)
+du 13 mars 2020 (Etat le 17 mars 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 184, al. 3 et 185, al. 3, de la Constitution1,
-vu les art. 6, al. 2, let. b, 41, al. 1, et 77, al. 3, de la loi du 28 septembre 2012
-sur les épidémies 2,
+vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,2
 arrête:
 
 Section 1
 
-Objet et but
+Dispositions générales3
 
 Art. 1
+
+Objet et but4
+
 1 La présente ordonnance ordonne des mesures visant la population, les organisa-
 
 tions, les institutions et les cantons dans le but de diminuer le risque de transmission
 du coronavirus (COVID-19) et de lutter contre lui.
-
 2 Les mesures visent à:
 
 a.
@@ -44,11 +44,40 @@ réduire la fréquence des transmissions, interrompre les chaînes de transmissi
 
 c.
 
-protéger les personnes particulièrement à risque;
+protéger les personnes vulnérables;
 
 d.
 
 assurer la capacité de la Suisse à endiguer l’épidémie, en particulier à maintenir les conditions permettant un approvisionnement suffisant de la population en soins et en produits thérapeutiques.
+
+Art. 1a5
+
+Compétences des cantons
+
+Sauf disposition contraire de la présente ordonnance, les cantons conservent leurs
+compétences.
+
+RO 2020 773
+1
+RS 818.101
+2
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+3
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+4
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+5
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
+1
+
+818.101.24
+
+Lutte contre les maladies
 
 Section 2
 Maintien des capacités sanitaires, restriction du trafic frontalier
@@ -60,28 +89,15 @@ Principe
 
 particulier à assurer le maintien de conditions permettant un approvisionnement
 suffisant de la population en soins et en produits thérapeutiques, des mesures visant
-
-RO 2020 773
-1
-RS 101
-2
-RS 818.101
-
-1
-
-818.101.24
-
-Lutte contre les maladies
-
 à restreindre l’entrée en Suisse de personnes en provenance d’un pays ou d’une
 région à risque doivent être adoptées.
-2 Par pays ou région à risque, on entend notamment un pays ou une région ayant une
+2 Par pays ou région à risque, on entend notamment tout pays ou toute région dont
 
-frontière commune avec la Suisse et dont les autorités ont décrété des mesures
-exceptionnelles de prévention ou de lutte contre l’épidémie de coronavirus. La liste
-des pays ou régions à risque est publiée en annexe de la présente ordonnance. Le
-Département fédéral de l’intérieur (DFI) établit l la liste et l’actualise en permanence
-après consultation du Département fédéral des affaires étrangères (DFAE).
+les autorités ont décrété des mesures exceptionnelles visant à prévenir et à combattre
+l’épidémie de COVID-19.6 La liste des pays ou régions à risque est publiée en
+annexe de la présente ordonnance. Le Département fédéral de l’intérieur (DFI)
+établit l la liste et l’actualise en permanence après consultation du Département
+fédéral des affaires étrangères (DFAE).
 Art. 3
 
 Franchissement de la frontière et contrôles
@@ -126,10 +142,22 @@ remplissent une des conditions précitées. L’évaluation de la nécessité au
 
 décisions des autorités compétentes sont immédiatement exécutoires. Les
 recours éventuels n’ont pas d’effet suspensif. L’art. 65 de la loi fédérale du 16
-décembre 2005 sur les étrangers et l’intégration (LEI)3 s’applique par analogie.
+décembre 2005 sur les étrangers et l’intégration (LEI)7 s’applique par analogie.
+
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+RS 142.20
+
+818.101.24
+
+O 2 COVID-19
 
 4 Les dispositions pénales de l’art. 115 LEI s’appliquent par analogie. En cas de
-
 violation des dispositions concernant l’entrée, une interdiction d’entrée peut être
 prononcée.
 5 L’entrée de voyageurs étrangers dans les aéroports par les frontières intérieures et
@@ -137,23 +165,12 @@ prononcée.
 extérieures de l’espace Schengen peut également être refusée si aucune des conditions visées à l’al. 1 let. a à e, n’est remplie. Le DFI détermine pour quels pays ou
 région à risque cette mesure est nécessaire après consultation du DFAE. Les al. 2 à 4
 s’appliquent également par analogie.
-
-3
-
-2
-
-RS 142.20
-
-818.101.24
-
-O 2 COVID-19
-
 Art. 4
 
 Limitation du trafic aérien
 
-Le DFI peut suspendre le trafic aérien en provenance de pays à risque conformément
-à l’art. 2, al. 2.
+Le DFI peut suspendre le trafic aérien en provenance de pays à risque au sens de
+l’art. 2, al. 2.
 
 Section 3
 Mesures visant la population, les organisations et les institutions
@@ -163,57 +180,48 @@ Art. 5
 
 1 Les activités présentielles dans les écoles, les hautes écoles et les autres établisse-
 
-ments de formations sont interdites.
-
+ments de formation sont interdites.
 2 Les examens dont la date a déjà été fixée peuvent se dérouler si les mesures de
 
 protection requises sont appliquées.
+3 Les cantons veillent à garantir des offres d’accueil pour les enfants qui ne peuvent
 
-3 Les cantons peuvent prévoir des offres d’accueil dans le cadre de l’enseignement
+pas bénéficier d’une solution de garde privée. Cette tâche ne peut pas être confiée à
+des personnes vulnérables.8
+4 Les crèches ne peuvent être fermées que si les autorités compétentes prévoient des
+offres d’accueil de remplacement adéquates.9
 
-obligatoire.
-Art. 6
+Art. 610
 
 Manifestations et établissements
 
-1 Les manifestations publiques ou privées accueillant simultanément 100 personnes
+1 Toutes les manifestations publiques ou privées, y compris les manifestations spor-
 
-ou plus sont interdites.
+tives et les activités associatives, sont interdites.
+2 Les établissements publics sont fermés, notamment:
 
-2 Les manifestations de moins de 100 personnes peuvent se dérouler si les mesures
+8
+9
+10
 
-de prévention suivantes sont respectées:
 a.
 
-mesures d’exclusion des personnes qui sont malades ou se sentent malades;
+les magasins et les marchés;
 
 b.
 
-mesures visant à protéger les personnes particulièrement à risque;
+les restaurants;
 
 c.
 
-mesures visant à informer les personnes présentes sur les mesures de protection générales telles que l’hygiène des mains, les distances à garder, les
-règles en matière d’hygiène en cas de toux et d’éternuement;
+les bars, les discothèques, les boîtes de nuit et les salons érotiques;
 
-d.
-
-adaptations des conditions spatiales afin que les règles d’hygiène puissent
-être respectées.
-
-3 Les al. 1 et 2 s’appliquent de la même manière aux établissements de divertisse-
-
-ment et de loisirs, notamment les musées, les centres sportifs et de fitness, les piscines et les centres de bien-être.
-4 Les restaurants et les bars ainsi que les discothèques et les boîtes de nuit ne peu-
-
-vent pas accueillir simultanément plus de 50 personnes, personnel inclus. Les recommandations de l’Office fédéral de la santé publique concernant l’hygiène et les
-distances à garder doivent être appliquées.
-Art. 7
-
-Exceptions
-
-L’autorité cantonale compétente peut accorder des dérogations exceptionnelles aux
-interdictions visées aux art. 5 et 6 si:
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
 
 3
 
@@ -221,14 +229,131 @@ interdictions visées aux art. 5 et 6 si:
 
 Lutte contre les maladies
 
+d.
+
+les établissements de divertissement et de loisirs, notamment les musées, les
+bibliothèques, les cinémas, les salles de concert, les théâtres, les casinos, les
+centres sportifs et de fitness, les piscines, les centres de bien-être et les domaines skiables, les jardins botaniques et zoologiques et les parcs zoologiques;
+
+e.
+
+les prestataires offrant des services impliquant un contact physique tels que
+salons de coiffure, de massage, de tatouage ou de beauté.
+
+3 L’al. 2 ne s’applique pas aux établissements et manifestations suivants:
+
 a.
 
-des intérêts publics prépondérants le justifient, par exemple des manifestations ayant pour but l’exercice des droits politiques ou de formation, et si
+magasins d’alimentation et autres magasins (p. ex. kiosques, shops de stations-service) pour autant qu’ils vendent des denrées alimentaires ou des
+biens de consommation courante;
 
 b.
 
-l’institution de formation, les organisateurs ou l’exploitant présentent un
-plan de protection incluant les mesures de prévention visées à l’art. 6, al. 2.
+services de petite restauration à l’emporter, cantines d’entreprises, services
+de livraison de repas et services de restauration pour les clients des hôtels;
+
+c.
+
+pharmacies, drogueries et magasins vendant des moyens auxiliaires médicaux (p. ex. lunettes, appareils auditifs);
+
+d.
+
+offices et agences de poste;
+
+e.
+
+points de vente des opérateurs de télécommunication;
+
+f.
+
+banques;
+
+g.
+
+stations-service;
+
+h.
+
+gares et autres infrastructures de transports publics;
+
+i.
+
+ateliers de réparation de moyens de transport;
+
+j.
+
+administrations publiques;
+
+k.
+
+services du domaine social (p. ex. centres de conseil);
+
+l.
+
+inhumations dans le cercle familial restreint;
+
+m. établissements de santé tels qu’hôpitaux, cliniques et cabinets médicaux ainsi que cabinets et établissements gérés par des professionnels de la santé au
+sens du droit fédéral et cantonal;
+n.
+
+hôtels.
+
+4 Les établissements et manifestations visés à l’al. 3 doivent respecter les recom-
+
+mandations de l’Office fédéral de la santé publique en matière d’hygiène et
+d’éloignement social. Ils doivent limiter en conséquence le nombre de personnes
+présentes et empêcher les regroupements de personnes.
+Art. 6a11
+
+Assemblées de sociétés
+
+1 L’organisateur d’une assemblée de société peut, quel que soit le nombre prévu de
+
+participants et sans respecter le délai de convocation, imposer aux participants
+d’exercer leurs droits exclusivement:
+11
+
+4
+
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
+818.101.24
+
+O 2 COVID-19
+
+a.
+
+par écrit ou sous forme électronique, ou
+
+b.
+
+par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
+
+2 L’organisateur est habilité à prendre cette décision durant toute la période visée à
+
+l’art. 12, al. 6. Il doit la notifier par écrit ou la publier sous forme électronique au
+plus tard quatre jours avant l’assemblée.
+Art. 712
+
+Dérogations
+
+L’autorité cantonale compétente peut déroger aux interdictions visées aux art. 5 et
+6 si:
+a.
+
+un intérêt public prépondérant le justifie, par exemple pour les établissements de formation ou en cas de difficultés d’approvisionnement, et si
+
+b.
+
+l’établissement de formation, l’organisateur ou l’exploitant présente un plan
+de protection incluant les mesures de prévention suivantes:
+1. mesures visant à exclure les personnes malades ou qui se sentent malades,
+2. mesures de protection des personnes vulnérables,
+3. mesures d’information des personnes présentes sur les mesures de protection générales telles que l’hygiène des mains, l’éloignement social
+ou les règles d’hygiène à respecter en cas de toux ou de rhume,
+4. adaptation des locaux de manière à permettre le respect des règles
+d’hygiène.
 
 Art. 8
 
@@ -236,10 +361,10 @@ Contrôles des organes d’exécution et obligation de collaborer
 
 1 Les autorités cantonales compétentes peuvent en tout temps effectuer des contrôles
 
-ponctuels dans les locaux et sur les lieux des manifestations.
+sans préavis dans les établissements et dans des lieux.
 2 L’exploitant et l’organisateur doivent garantir aux autorités cantonales compé-
 
-tentes l’accès aux locaux et aux lieux des manifestations.
+tentes l’accès aux locaux et aux lieux.
 3 Lors des contrôles effectués sur place, les instructions des autorités cantonales
 
 compétentes doivent être appliquées sans délai.
@@ -249,16 +374,27 @@ Exécution
 
 Les cantons surveillent le respect des mesures prévues aux art. 5 et 6 sur leur territoire.
 
+12
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
+5
+
+818.101.24
+
+Lutte contre les maladies
+
 Section 4
 
-Obligation d’informer concernant la couverture sanitaire
+Capacités sanitaires13
 
 Art. 10
-Les cantons ont l’obligation de communiquer régulièrement au service sanitaire
+
+Obligation d’informer14
+
+Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
 coordonné les informations suivantes:
-
-4
-
 a.
 
 le nombre total et le taux d’occupation des lits d’hôpitaux;
@@ -293,49 +429,145 @@ la capacité maximale, en particulier le nombre total de patients et le nombre
 total de patients infectés par le COVID-19 pouvant être traités dans leurs
 hôpitaux en prenant en compte les lits et le personnel disponibles.
 
+Art. 10a15
+
+Obligations des établissements de santé
+
+1 Les cantons peuvent obliger les hôpitaux et cliniques privés à mettre leurs capaci-
+
+tés à disposition pour accueillir des patients.
+2 Les établissements de santé tels que les hôpitaux, les cliniques et les cabinets
+
+médicaux et dentaires doivent renoncer à tous les traitements et interventions médicaux non urgents.
+
+13
+14
+15
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
 818.101.24
 
 O 2 COVID-19
 
-Section 5
+Section 516
 
-Dispositions finales
+Personnes vulnérables
+
+Art. 10b
+
+Principe
+
+1 Les personnes vulnérables à risque doivent rester chez elles et éviter les regroupe-
+
+ments de personnes.
+2 Par personnes vulnérables, on entend les personnes de 65 ans et plus et les per-
+
+sonnes qui souffrent notamment des pathologies suivantes: hypertension artérielle,
+diabète, maladies cardiovasculaires, maladies respiratoires chroniques, faiblesse
+immunitaire due à une maladie ou à une thérapie, cancer.
+Art. 10c
+
+Obligation de l’employeur
+
+1 Les employés vulnérables s’acquittent de leurs obligations professionnelles con-
+
+tractuelles à domicile. Si cela n’est pas possible, l’employeur leur accorde un congé
+en continuant à leur verser leur salaire.
+2 Les employés font valoir leur situation de personnes vulnérables par une déclara-
+
+tion personnelle. L’employeur peut demander un certificat médical.
+
+Section 617
+
+Disposition pénale
+
+Art. 10d
+Quiconque, intentionnellement, s’oppose aux mesures visées à l’art. 6, est puni
+d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal18.
+
+Section 7
+
+Dispositions finales19
 
 Art. 11
 
 Abrogation d’un autre acte
 
-L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)4 est abrogée.
-Art. 12
+L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)20 est abrogée.
 
-Entrée en vigueur et durée de validité
+16
+17
+18
+19
+20
 
-1 La présente ordonnance entre en vigueur le 13 mars 2020 à 15.30 heures, sous
-
-réserve de l’al. 2.
-
-2 L’art. 5 entre en vigueur le 16 mars 2020 à 6 heures.
-3 La présente ordonnance, sous réserve des al. 4 et 5, a effet aussi longtemps que
-nécessaire, mais au plus pour une durée de 6 mois à compter de la date de l’entrée en
-vigueur. Le Conseil fédéral l’abroge totalement ou partiellement dès que les mesures
-ne sont plus nécessaires.
-4 L’art. 5 s’applique jusqu’au 4 avril 2020.
-5 Les art. 6 à 9 s’appliquent jusqu’au 30 avril 2020.
-
-4
-
+Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
 [RO 2020 573]
 
-5
+7
 
 818.101.24
+Art. 12
 
 Lutte contre les maladies
 
-Annexe
+Entrée en vigueur et durée de validité
+
+1 La présente ordonnance entre en vigueur le 13 mars 2020 à 15 heures 30, sous
+
+réserve de l’al. 2.
+2 L’art. 5 entre en vigueur le 16 mars 2020 à 6 heures.
+3 La présente ordonnance, sous réserve de l’al. 6, a effet aussi longtemps que nécessaire, mais au plus pour une durée de 6 mois à compter de la date de l’entrée en
+vigueur. Le Conseil fédéral l’abroge totalement ou partiellement dès que les mesures
+ne sont plus nécessaires.
+4 et 5 ...21
+6 Les art. 5 à 9 ont effet jusqu’au 19 avril 2020.22
+
+21
+22
+
+8
+
+Abrogés par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 2020 783).
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
+O 2 COVID-19
+
+818.101.24
+Annexe23
 (art. 2, al. 2)
 
-Liste des pays et des régions à risque
+Liste des pays et régions à risque
+Allemagne
+Autriche
+France
 Italie
 
-6
+23
+
+Nouvelle teneur selon le ch. II de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
+9
+
+818.101.24
+
+10
+
+Lutte contre les maladies
