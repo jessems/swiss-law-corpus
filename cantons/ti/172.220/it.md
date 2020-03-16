@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2019-10-02"
-source: "https://www.lexfind.ch/tolv/123461/it"
+version: "2020-03-17"
+source: "https://www.lexfind.ch/tolv/184138/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4578,50 +4578,6 @@ L
 
 730.100
 
-26 lett. g
-
-ratifica delle delibere per opere sussidiate in materia
-forestale
-
-DT
-
-Sezione forestale
-
-no
-
-L
-
-730.100
-
-26 lett. g
-
-ratifica delle delibere per altre opere sussidiate
-
-DT
-
-Ufficio appalti e lavori sussidiati
-
-no
-
-L
-
-730.100
-
-26 lett. g
-
-ratifica delle delibere per opere sussidiate in materia di
-arginatura
-
-DT
-
-Ufficio dei corsi d’acqua
-
-no
-
-L
-
-730.100
-
 43
 
 singole assegnazioni di lavori a ditte titolari di contratti di CdS
@@ -4632,51 +4588,6 @@ dell’esercizio e della
 manutenzione
 - fino a fr. 400'000: Divisione delle
 costruzioni
-
-no
-
-L
-
-730.100
-
-60 lett. f
-
-ratifica delle delibere per opere sussidiate in materia di
-arginatura
-
-DT
-
-Ufficio dei corsi d’acqua
-
-no
-
-L
-
-730.110
-
-60 lett. f
-
-ratifica delle delibere per opere sussidiate in materia
-forestale
-
-DT
-
-Sezione forestale
-
-no
-
-L
-
-730.110
-
-60 lett. f
-
-ratifica delle delibere per altre opere sussidiate
-
-DT
-
-Ufficio dei lavori sussidiati e degli
-appalti
 
 no
 
@@ -4696,21 +4607,12 @@ Sezione della mobilità
 
 no
 
-32
-
-172.220
 L
 
 752.100
 
 16 e
 17 cpv. 4
-
-L
-
-770.100
-
-L
 
 autorizzazione a stipulare mandati di prestazione e
 contratti per Comunità tariffali, secondo modalità e
@@ -4723,6 +4625,10 @@ Sezione della mobilità
 
 no
 
+L
+
+770.100
+
 2, 3, 5, 6, 7, dichiarazione utilità pubblica e concessione
 CdS
 9 e 13
@@ -4732,6 +4638,8 @@ delle opposizioni
 Uffici forestali di circondario
 
 no
+
+L
 
 770.100
 
@@ -4748,6 +4656,10 @@ L
 833.100
 
 L
+
+833.100
+
+32
 
 multe per infrazioni alla legge sulle funi metalliche sino
 a 500 franchi (1000 franchi per la recidiva)
@@ -4779,16 +4691,18 @@ dell’acqua e del suolo
 
 no
 
-833.100
-
 20
 
 approvazione PGS
 
 DT
 
+Sezione della protezione dell’aria
+dell’acqua e del suolo
+
 no
 
+172.220
 L
 
 833.100
@@ -4798,8 +4712,6 @@ L
 approvazione piani di protezione delle captazioni acqua DT
 potabile
 
-Sezione della protezione dell’aria
-dell’acqua e del suolo
 Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 
@@ -4833,21 +4745,6 @@ l’evacuazione o depurazione delle acque
 
 DA
 
-L
-
-833.100
-
-58-73
-
-ordini risanamento aziende (pretrattamento acque,
-deposito ed eliminazione rifiuti speciali)
-
-DT
-
-Dipartimento
-
-no
-
 Sezione della protezione dell’aria
 no
 dell’acqua e del suolo
@@ -4866,13 +4763,22 @@ del criterio a), per impianti di
 depurazione pubblici, e per progetti
 generali consortili equiparabili ad un
 Piano generale di smaltimento
+
+L
+
+833.100
+
+58-73
+
+ordini risanamento aziende (pretrattamento acque,
+deposito ed eliminazione rifiuti speciali)
+
+DT
+
 DA
 
 sì
 
-33
-
-172.220
 L
 
 833.100
@@ -4965,6 +4871,15 @@ Sezione della protezione dell’aria
 dell’acqua e del suolo
 DA
 
+Dipartimento
+
+no
+
+no
+
+33
+
+172.220
 L
 
 833.100
@@ -5058,13 +4973,6 @@ protezione aria acqua e suolo
 
 no
 
-34
-
-no
-
-no
-
-172.220
 L
 DL
 
@@ -5181,6 +5089,11 @@ DA
 
 no
 
+34
+
+no
+
+172.220
 L
 
 922.100
@@ -5285,9 +5198,6 @@ DA
 
 no
 
-35
-
-172.220
 L
 
 922.100
@@ -5373,6 +5283,9 @@ SRU e Direzione IAS
 
 sì
 
+35
+
+172.220
 L
 
 173.100
@@ -5477,9 +5390,6 @@ SRU e Direzione IAS
 
 sì
 
-36
-
-172.220
 L
 
 173.100
@@ -5492,11 +5402,11 @@ CdS
 
 SRU e Direzione IAS
 
+sì
+
 L
 
 173.100
-
-L
 
 60a cpv. 1
 
@@ -5506,6 +5416,8 @@ CdS
 
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
+
+L
 
 173.100
 
@@ -5552,6 +5464,9 @@ Area di gestione
 
 no
 
+36
+
+172.220
 L
 
 173.300
@@ -5561,6 +5476,18 @@ L
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
+L
+
+173.300
+
+22 cpv. 2
+
+L
+
+173.300
+
+L
+
 CdS
 
 SRU / Ufficio degli stipendi e delle
@@ -5568,22 +5495,12 @@ assicurazioni e Direzione IAS
 
 sì
 
-L
-
-173.300
-
-22 cpv. 2
-
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
 
 DR
 
 no
-
-L
-
-173.300
 
 22 cpv. 2
 
@@ -5595,8 +5512,6 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
-
-L
 
 173.300
 
@@ -5630,22 +5545,29 @@ L
 
 173.300
 
+L
+
+173.600
+
+L
+
+174.100
+
+L
+
+600.100
+
+L
+
+L
+
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
 retribuzione a seguito di sentenze o errori amministrativi
 
 SRU
 
-sì
-
 no
-
-37
-
-172.220
-L
-
-173.600
 
 2
 
@@ -5654,22 +5576,12 @@ definizione delle condizioni d’uso e per la
 determinazione delle tasse di posteggio in seno
 all’amministrazione cantonale
 
-L
-
-174.100
-
-17
-
-L
-
-600.100
-
-L
-
 Sezione della logistica
 Area di gestione
 
 no
+
+17
 
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità ai pensionati
@@ -5701,8 +5613,6 @@ CdS
 
 no
 
-L
-
 600.100
 
 alienazione di materiale tecnico, apparecchiature
@@ -5716,6 +5626,11 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
+DFE
+
+37
+
+172.220
 L
 
 600.100
@@ -5723,15 +5638,15 @@ L
 fissazione dei tassi d’interesse per depositi presso lo
 Stato
 
-CdS
+L
+
+600.100
+
+L
 
 DR
 
 sì
-
-L
-
-600.100
 
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
@@ -5739,8 +5654,6 @@ eredi
 - fino a fr. 30’000: SF, oltre DR
 
 sì
-
-L
 
 600.100
 
@@ -5772,11 +5685,6 @@ CSI
 
 no
 
-38
-
-DFE
-
-172.220
 L
 
 600.100
@@ -5830,10 +5738,15 @@ prestazioni di manutenzione e di riparazione e
 attribuzione di mandati di consulenza tecnica per i Corpi
 pompieri, la lotta contro gli incendi e la polizia del fuoco
 
+38
+
+CdS
+
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
+172.220
 L
 
 600.100
@@ -5885,9 +5798,6 @@ programmazione / capi progetto
 
 no
 
-39
-
-172.220
 L
 
 600.100
@@ -5979,6 +5889,9 @@ SF
 
 no
 
+39
+
+172.220
 L
 
 721.100
@@ -6089,14 +6002,8 @@ istruzione delle domande
 
 CdS
 
-Ufficio per la sorveglianza del
-mercato del lavoro
-
 no
 
-40
-
-172.220
 L
 
 842.100
@@ -6112,8 +6019,8 @@ CdS
 
 Ufficio per la sorveglianza del
 mercato del lavoro
-
-no
+Ufficio per la sorveglianza del
+mercato del lavoro
 
 L
 
@@ -6193,21 +6100,16 @@ controlling
 
 no
 
+40
+
+no
+
+172.220
 DL
 
 901.200
 
 4
-
-pagamento acconti e liquidazioni in relazione agli aiuti
-concessi
-
-CdS
-
-Ufficio dell’amministrazione e del
-controlling
-
-no
 
 L
 
@@ -6221,6 +6123,16 @@ sui cani del
 BU 2009,
 121)
 
+pagamento acconti e liquidazioni in relazione agli aiuti
+concessi
+
+CdS
+
+Ufficio dell’amministrazione e del
+controlling
+
+no
+
 contravvenzioni
 
 DFE
@@ -6233,10 +6145,6 @@ Pubblicato nel BU 2000, 167.
 Precedenti modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997,
 164; BU 1997, 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU
 1999, 65; BU 1999, 151; BU 1999, 271; BU 2000:, 5; BU 2000:, 9; BU 2000:, 29; BU 2000:, 67; BU 2000:, 96.
-
-41
-
-172.220
 Successive modifiche: BU 2000:, 209; BU 2000:, 219; BU 2000:, 352; BU 2000:, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU
 2001, 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003,
 112; BU 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005,
@@ -6249,6 +6157,6 @@ BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 10
 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016,
 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017,
 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 433 BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019,
-453.
+453; BU 2020, 80.
 
-42
+41
