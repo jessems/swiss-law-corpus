@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2019-12-07"
-source: "https://www.lexfind.ch/tolv/182174/fr"
+version: "2020-03-18"
+source: "https://www.lexfind.ch/tolv/200023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ A 5 05.01
 
 Tableau historique
 du 12 décembre 1994
-(Entrée en vigueur : 1 er janvier 1995)
+(Entrée en vigueur : 1er janvier 1995)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
@@ -99,10 +99,10 @@ Art. 4B (26) Dépôt des comptes
 Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
 
 1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes conformément à l’article 29A, alinéas 1 et 5, de la loi déposent les documents
+
 requis par la loi et le présent règlement auprès du service.
 2 Le service transmet les documents reçus à la direction du support et des opérations de vote de la chancellerie d’Etat (ci-après : la direction). La direction procède aux contrôles requis
 par la loi.
-
 Procédure
 
 3 A l’issue du contrôle et lorsque ce dernier a un impact financier, la direction en informe, par voie de décision sujette à recours, le parti, l’association ou le groupement concerné.
@@ -186,12 +186,12 @@ Art. 8C (6) Commentaire des auteurs du référendum ou de l'initiative
 1 Le commentaire rédigé par les auteurs du référendum ou de l’initiative est soumis à l’approbation de l’exécutif.
 2 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne remplacent pas le texte écrit.
 3 Il peut être modifié d’office lorsqu’il est trompeur, injurieux ou trop long. Les modifications doivent être communiquées aux auteurs.
+
 Art. 8D (6) Interdiction de propagande et informations supplémentaires
 1 Toute propagande unilatérale, déloyale ou trompeuse est interdite, de même que le financement occulte ou disproportionné de la campagne.
 2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis rectificatifs en cas de changement significatif des circonstances de droit ou de fait
 durant la campagne ou lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant de tiers.
 3 Pour les votations communales, les communes peuvent organiser des débats contradictoires ou y participer.
-
 Art. 8E(6) Autres interventions
 Lorsqu’une votation cantonale concerne spécifiquement une ou plusieurs communes dans l’exercice de leur puissance publique, l’exécutif peut faire parvenir aux électeurs de la
 commune une recommandation de vote, accompagnée d’une brève explication.
@@ -240,7 +240,7 @@ Exemption d’office
 4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les conseillers d’Etat, les
 magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et les ecclésiastiques, ainsi que les électeurs en
 service public à la date des opérations électorales.
-Art. 13 Délégués désignés par le service(9)
+Art. 13 Délégués désignés par le service (9)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et le vice-président du
 local de vote.
 2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation de la chancellerie d’Etat (10), des membres du service sont désignés pour fonctionner comme
@@ -268,6 +268,7 @@ Art. 14D(12) Dépouillement de l’urne électronique
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
 4 La commission électorale centrale vérifie que le résultat obtenu dans l’urne de contrôle correspond à ce qui a été protocolé.
 5 Les membres de la commission électorale centrale et du personnel impliqué sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la fin du scrutin.
+
 Art. 14E (31) Publication du code source
 1 La publication du code source est limitée uniquement à la console n'ayant aucune connexion réseau, soit le module qui déchiffre l'urne électronique contenant les bulletins
 électroniques.
@@ -276,7 +277,6 @@ Art. 14E (31) Publication du code source
 
 Chapitre VII Aménagement des locaux de vote
 Art. 15 Personnel des locaux de vote
-
 1 Le personnel du local de vote est composé d’un président et d’un vice-président, ainsi que des jurés électoraux convoqués et des jurés électoraux volontaires. (5)
 Contrôle
 
@@ -355,6 +355,7 @@ son suffrage (vérifiabilité individuelle).
 
 Chapitre X Dépouillement
 Section 1 Dispositions générales
+
 Art. 25(12) Votes anticipés (art. 67 et 68 de la loi) (23)
 1 Le dépouillement des votes par correspondance et des votes électroniques est effectué dès le dimanche matin à 0 h 01. (23)
 2 La commission électorale centrale vérifie le bon fonctionnement des lecteurs optiques en effectuant un dépouillement de contrôle avant le scrutin.
@@ -363,7 +364,6 @@ fin du scrutin.(23)
 4 Le service responsable du dépouillement prend toutes les mesures utiles pour empêcher l'accès aux données. (23)
 Art. 25A(23) Bulletins nuls (art. 64, al. 1, lettre h, de la loi)
 Si plusieurs bulletins ont été introduits dans une enveloppe de vote, un seul bulletin est comptabilisé dans les bulletins nuls.
-
 Art. 25B(23) Destruction du matériel de vote incomplet
 Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont immédiatement détruits par la
 présidence du local de vote.
@@ -412,11 +412,10 @@ Art. 26C(20) Indemnités
 3 Les indemnités constituent des revenus tirés d’une activité lucrative dépendante au sens du droit de l’AVS.
 4 Pour la préparation et la clôture des opérations électorales, ainsi que pour le dépouillement, les indemnités suivantes sont versées :
 a) par heure de jour (heures effectives)
+b) par heure de nuit, entre 24 h et 6 h
+(heures effectives)
 
 32 francs
-
-b) par heure de nuit, entre 24 h et 6 h (heures effectives)
-
 54 francs(32)
 
 5 La mobilisation des personnes officiant comme jurés dans les locaux de dépouillement durant les week-ends électoraux fait l'objet d'une rémunération selon les tarifs prévus à l’alinéa
@@ -451,6 +450,7 @@ Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
 a) si les noms sont tous numérotés, en commençant par rayer le nom qui a le numéro le plus élevé;
 b) si les noms ne sont pas tous numérotés, selon l’ordre suivant :
 1° noms inscrits hors colonne,
+
 2° noms de la colonne de droite en commençant par le bas,
 3° noms inscrits dans les colonnes suivantes, de droite à gauche,
 puis les noms numérotés, dans l’ordre prévu à la lettre a.
@@ -463,7 +463,6 @@ Art. 30(20)
 Art. 31 Décompte des bulletins
 Les bulletins doivent être comptés en tenant compte des catégories suivantes :
 a) compacts;
-
 b) modifiés;
 c) sans dénomination de liste;
 d) blancs;
@@ -556,16 +555,15 @@ Art. 36(11) Dispositions transitoires
 
 ANNEXES
 ANNEXE 1 (11)
-
-Modèle de bilan pour les partis politiques
-
 ANNEXE 2 (11)
 
-Modèle de compte de fonctionnement pour les partis politiques
+Modèle de bilan pour les partis politiques
 
 ANNEXE 3 (24)
 
 Modèle de compte de fonctionnement pour les groupements
+
+Modèle de compte de fonctionnement pour les partis politiques
 
 ANNEXE 4(26)
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
@@ -609,7 +607,10 @@ Céligny
 
 Pregny-Chambésy
 
-Chêne-Bougeries Presinge
+Chêne-Bougeries
+
+Presinge
+
 Chêne-Bourg
 
 Puplinge
@@ -622,7 +623,10 @@ Collex-Bossy
 
 Satigny
 
-Collonge-Bellerive Soral
+Collonge-Bellerive
+
+Soral
+
 Cologny
 
 Thônex
@@ -649,41 +653,41 @@ Veyrier
 
 Grand-Saconnex
 
-ANNEXE 5(31)
+ANNEXE 5(33)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1. Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2019 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-264 730
+268 528
 
 3%
 
-7 941
+8 055
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2019 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-264 730
+268 528
 
 2%
 
-5 294
+5 370
 
 3. Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2019 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-264 730
+268 528
 
 2%
 
-5 294
+5 370
 
 4. Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
+Le nombre des électrices et électeurs au 31 décembre 2019 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
 les suivants :
 Communes
 
@@ -695,7 +699,7 @@ Nombre de signatures
 
 Aire-la-Ville
 
-844
+847
 
 16%
 
@@ -703,47 +707,47 @@ Aire-la-Ville
 
 Anières
 
-1 586
+1 579
 
 16%
 
-253
+252
 
 Avully
 
-1 283
+1 263
 
 16%
 
-205
+202
 
 Avusy
 
-1 074
+1 061
 
 16%
 
-171
+169
 
 Bardonnex
 
-1 654
+1 668
 
 16%
 
-264
+266
 
 Bellevue
 
-1 950
+2 006
 
 16%
 
-312
+320
 
 Bernex
 
-7 409
+7 395
 
 8%, mais au minimum 800
 
@@ -751,39 +755,39 @@ Bernex
 
 Carouge
 
-15 215
+15 406
 
 8%, mais au minimum 800
 
-1 217
+1 232
 
 Cartigny
 
-670
+677
 
 16%
 
-107
+108
 
 Céligny
 
-528
+523
 
 16%
 
-84
+83
 
 Chancy
 
-1 128
+1 141
 
 16%
 
-180
+182
 
 Chêne-Bougeries
 
-8 181
+8 425
 
 8%, mais au minimum 800
 
@@ -791,7 +795,7 @@ Chêne-Bougeries
 
 Chêne-Bourg
 
-5 947
+5 957
 
 8%, mais au minimum 800
 
@@ -799,23 +803,23 @@ Chêne-Bourg
 
 Choulex
 
-832
+850
 
 16%
 
-133
+136
 
 Collex-Bossy
 
-1 055
+1 074
 
 16%
 
-168
+171
 
 Collonge-Bellerive
 
-5 625
+5 707
 
 8%, mais au minimum 800
 
@@ -823,39 +827,39 @@ Collonge-Bellerive
 
 Cologny
 
-3 738
+3 750
 
 16%
 
-598
+600
 
 Confignon
 
-3 335
+3 372
 
 16%
 
-533
+539
 
 Corsier
 
-1 502
+1 531
 
 16%
 
-240
+244
 
 Dardagny
 
-1 292
+1 324
 
 16%
 
-206
+211
 
 Genève
 
-123 310
+124 731
 
 4%, mais au minimum 2 400 et au maximum 3 200
 
@@ -863,15 +867,15 @@ Genève
 
 Genthod
 
-1 787
+1 823
 
 16%
 
-285
+291
 
 Grand-Saconnex
 
-7 109
+7 194
 
 8%, mais au minimum 800
 
@@ -879,31 +883,31 @@ Grand-Saconnex
 
 Gy
 
-326
+347
 
 16%
 
-52
+55
 
 Hermance
 
-699
+706
 
 16%
 
-111
+112
 
 Jussy
 
-911
+900
 
 16%
 
-145
+144
 
 Laconnex
 
-542
+543
 
 16%
 
@@ -911,47 +915,47 @@ Laconnex
 
 Lancy
 
-22 473
+22 875
 
 8%, mais au minimum 800
 
-1 797
+1 830
 
 Meinier
 
-1 551
+1 535
 
 16%
 
-248
+245
 
 Meyrin
 
-15 942
+16 188
 
 8%, mais au minimum 800
 
-1 275
+1 295
 
 Onex
 
-13 439
+13 499
 
 8%, mais au minimum 800
 
-1 075
+1 079
 
 Perly-Certoux
 
-2 221
+2 296
 
 16%
 
-355
+367
 
 Plan-les-Ouates
 
-7 549
+7 612
 
 8%, mais au minimum 800
 
@@ -959,23 +963,23 @@ Plan-les-Ouates
 
 Pregny-Chambésy
 
-1 966
+1 960
 
 16%
 
-314
+313
 
 Presinge
 
-525
+536
 
 16%
 
-84
+85
 
 Puplinge
 
-1 738
+1 742
 
 16%
 
@@ -983,31 +987,31 @@ Puplinge
 
 Russin
 
-397
+392
 
 16%
 
-63
+62
 
 Satigny
 
-2 771
+2 874
 
 16%
 
-443
+459
 
 Soral
 
-630
+679
 
 16%
 
-100
+108
 
 Thônex
 
-9 945
+9 953
 
 8%, mais au minimum 800
 
@@ -1015,31 +1019,31 @@ Thônex
 
 Troinex
 
-1 781
+1 790
 
 16%
 
-284
+286
 
 Vandœuvres
 
-1 729
+1 803
 
 16%
 
-276
+288
 
 Vernier
 
-23 430
+23 564
 
 8%, mais au minimum 800
 
-1 874
+1 885
 
 Versoix
 
-8 193
+8 239
 
 8%, mais au minimum 800
 
@@ -1047,7 +1051,7 @@ Versoix
 
 Veyrier
 
-8 005
+8 225
 
 8%, mais au minimum 800
 
@@ -1537,6 +1541,28 @@ R d’application de la loi sur l’exercice des droits politiques
 
 01.01.1995
 
+1. n.t. : 8
+2. n.t. : 7/1, 20/3, 21/1
+3. n.t. : 7/2
+4. n. : 33/4
+5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
+6. n. : chap. IVA, 8A-8E
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b, 13 (note), 13/2, 16/2, 33/1, 33/4)
+8. n. : (d. : 19/2 >> 19/3) 19/2;
+n.t. : 9/b, 10/b, 19/1
+9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
+10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note), 16/2, 20/3, 33/4;
+a. : 1/2
+10. n.t. : rectification selon 7C/1, B 2 05 (1, 13/2, 33/1)
+11. n. : 4A, 4B, 4C, 4D, 36, annexes;
+n.t. : chap. III
+12. n. : 3A, 3B, section 1 du chap. VI, section 2 du chap. VI, 14A, 14B, 14C, 14D, section 4 du chap. IX, 24A, ( d. : 25 >> 25A) 25, 26A, 26B, annexe 4;
+n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
+a. : 8
+13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
+n.t. : 7/1, 10 (note);
+a. : 10/c, 10/d, 10/e, 10/f
+
 18.01.1995
 24.01.1996
 30.10.1996
@@ -1573,37 +1599,77 @@ R d’application de la loi sur l’exercice des droits politiques
 
 01.06.2013
 
+14. n.t. : 16, 17/3
+
 24.04.2013
+
+01.06.2013
+
+15. n.t. : rectification selon 7C/1, B 2 05 (33/1 (sous-note))
+16. n.t. : annexe 4
+17. n.t. : annexe 5
+
 09.07.2013
 24.07.2013
 12.02.2014
-15.05.2014
-11.06.2014
-03.09.2014
 
-01.06.2013
 09.07.2013
 01.09.2013
 15.02.2014
+
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+19. n.t. : annexe 4
+
+15.05.2014
+11.06.2014
+
 15.05.2014
 01.09.2014
+
+20. n. : 3D, 4/4, 4/5, ( d. : 7/2 >> 7/3) 7/2, 24/6, 26/3, 26A/3, ( d. : 26B >> 26C) 26B, 29/2;
+n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2, 26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
+a. : 30
+21. n.t. : section 2 du chap. VI, 14A, section 4 du chap. IX, 24A
+
+03.09.2014
+
 06.09.2014
 
 17.12.2014
+
+24.12.2014
+
+22. n.t. : annexe 5
+23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4, 21/3, 21/4, 25B;
+n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2, 25 (note), 25/1, 25/3, 25/4, 25A, 26B (note), 29/2, 32/1;
+a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
+24. n.t. : annexe 3, annexe 4, annexe 5
+
 04.02.2015
 24.06.2015
 
-24.12.2014
 11.02.2015
 01.07.2015
 
 10.02.2016
+
+17.02.2016
+
+25. n.t. : annexe 5
+26. n. : (d. : 4A-4D >> 4B-4E) 4A;
+n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1, annexe 4;
+a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
+
 08.02.2017
 13.09.2017
 
-17.02.2016
 15.02.2017
 20.09.2017
+
+27. n.t. : annexe 5
+28. n.t. : annexe 5
+29. n. : (d. : 33/6 >> 33/7) 33/6;
+n.t. : 33/7 (sous-note)
 
 18.10.2017
 24.01.2018
@@ -1613,66 +1679,27 @@ R d’application de la loi sur l’exercice des droits politiques
 31.01.2018
 05.05.2018
 
+30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
+31. n.t. : 27/1, annexe 1, annexe 2, annexe 5;
+n. : 14E
+32. n. : (d. : 26C/5 >> 26C/6) 26C/5;
+n.t. : 26B, 26C/4
+33. n.t. : annexe 5
+
 19.12.2018
 13.03.2019
+27.11.2019
 
 22.12.2018
 20.03.2019
 01.04.2019
 07.12.2019
 
-Modifications et commentaire :
-1. n.t. : 8
-2. n.t. : 7/1, 20/3, 21/1
-3. n.t. : 7/2
-4. n. : 33/4
-5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
-6. n. : chap. IVA, 8A-8E
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b, 13 (note), 13/2, 16/2, 33/1, 33/4)
-8. n. : (d. : 19/2 >> 19/3) 19/2;
-n.t. : 9/b, 10/b, 19/1
-9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
-10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note), 16/2, 20/3, 33/4;
-a. : 1/2
-10. n.t. : rectification selon 7C/1, B 2 05 (1, 13/2, 33/1)
-11. n. : 4A, 4B, 4C, 4D, 36, annexes;
-n.t. : chap. III
-12. n. : 3A, 3B, section 1 du chap. VI, section 2 du chap. VI, 14A, 14B, 14C, 14D, section 4 du chap. IX, 24A, ( d. : 25 >> 25A) 25, 26A, 26B, annexe 4;
-n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
-a. : 8
-13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
-n.t. : 7/1, 10 (note);
-a. : 10/c, 10/d, 10/e, 10/f
-14. n.t. : 16, 17/3
-15. n.t. : rectification selon 7C/1, B 2 05 (33/1 (sous-note))
-16. n.t. : annexe 4
-17. n.t. : annexe 5
-18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-19. n.t. : annexe 4
-20. n. : 3D, 4/4, 4/5, ( d. : 7/2 >> 7/3) 7/2, 24/6, 26/3, 26A/3, ( d. : 26B >> 26C) 26B, 29/2;
-n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2, 26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
-a. : 30
-21. n.t. : section 2 du chap. VI, 14A, section 4 du chap. IX, 24A
-22. n.t. : annexe 5
-23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4, 21/3, 21/4, 25B;
-n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2, 25 (note), 25/1, 25/3, 25/4, 25A, 26B (note), 29/2, 32/1;
-a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
-24. n.t. : annexe 3, annexe 4, annexe 5
-25. n.t. : annexe 5
-26. n. : (d. : 4A-4D >> 4B-4E) 4A;
-n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1, annexe 4;
-a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
-27. n.t. : annexe 5
-28. n.t. : annexe 5
-29. n. : (d. : 33/6 >> 33/7) 33/6;
-n.t. : 33/7 (sous-note)
-30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
-31. n.t. : 27/1, annexe 1, annexe 2, annexe 5;
-n. : 14E
-32. n. : (d. : 26C/5 >> 26C/6) 26C/5;
-n.t. : 26B, 26C/4
+11.03.2020
 
-27.11.2019
+18.03.2020
+
+Modifications et commentaire :
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
