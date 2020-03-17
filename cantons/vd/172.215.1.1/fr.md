@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/185558/fr"
+version: "2020-03-18"
+source: "https://www.lexfind.ch/tolv/185845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2019 (Actuelle)
-Document généré le : 31.03.2020
+Entrée en vigueur dès le 18.03.2020 (Actuelle)
+Document généré le : 14.04.2020
 
 ARRÊTÉ
 172.215.1.1
@@ -23,7 +23,10 @@ vu le préavis de la Chancellerie d'Etat
 
 arrête
 Art. 1
-1 Le Département du territoire et de l'environnement comprend les services suivants :
+
+2
+
+1 Le Département des institutions et du territoire comprend les services suivants :
 
 a.
 
@@ -39,15 +42,28 @@ Service des automobiles et de la navigation.
 
 d.
 
-Direction générale de l'environnement.
+...
 
-2 Ce département comprend l'entité stratégique suivante : Bureau de l'égalité entre femmes et hommes.
-3 Ce département est chargé des relations avec l'Etablissement d'assurance contre l'incendie et les
+e.
 
-éléments naturels du Canton de Vaud.
+Service juridique et législatif.
+
+f.
+
+Service des communes et du logement.
+
+g.
+
+Service des curatelles et tutelles professionnelles.
+
+2 ...
+3 ...
+4 Le Ministère public est administrativement rattaché à ce département.
 
 Art. 2
 1 Le Département de la formation, de la jeunesse et de la culture comprend les services suivants :
+
+2
 
 a.
 
@@ -60,6 +76,10 @@ Direction générale de l'enseignement obligatoire.
 c.
 
 Direction générale de l'enseignement postobligatoire.
+
+Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
+
+1
 
 d.
 
@@ -77,10 +97,11 @@ g.
 
 Service de l'enseignement spécialisé et de l'appui à la formation.
 
-1
-
 Art. 3
-1 Le Département des institutions et de la sécurité comprend les services suivants :
+
+2
+
+1 Le Département de l'environnement et de la sécurité comprend les services suivants :
 
 a.
 
@@ -88,7 +109,7 @@ Secrétariat général.
 
 b.
 
-Service juridique et législatif.
+...
 
 c.
 
@@ -104,9 +125,16 @@ Service de la sécurité civile et militaire.
 
 f.
 
-Service des communes et du logement.
+...
 
-2 Le Ministère public est administrativement rattaché à ce département.
+g.
+
+Direction générale de l'environnement.
+
+2 ...
+3 Ce département est chargé des relations avec l'Etablissement d'assurance contre l'incendie et les
+
+éléments naturels du Canton de Vaud.
 
 Art. 4
 1 Le Département de la santé et de l'action sociale comprend les services et institutions suivants :
@@ -130,6 +158,8 @@ Hospices cantonaux.
 Art. 5
 1 Le Département de l'économie, de l'innovation et du sport comprend les services suivants :
 
+2
+
 a.
 
 Secrétariat général.
@@ -141,6 +171,10 @@ Service de l'emploi.
 c.
 
 Direction générale de l'agriculture, de la viticulture et des affaires vétérinaires.
+
+Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
+
+2
 
 d.
 
@@ -156,11 +190,9 @@ Service de la promotion économique et de l'innovation.
 
 Art. 6
 
-1
+1, 2
 
 1 Le Département des infrastructures et des ressources humaines comprend les services suivants :
-
-1
 
 a.
 
@@ -170,10 +202,6 @@ b.
 
 Direction générale du numérique et des systèmes d'information.
 
-Modifié par le arrêté du 06.03.2019 entré en vigueur le 01.07.2019
-
-2
-
 c.
 
 Service du personnel de l'Etat de Vaud.
@@ -182,7 +210,10 @@ d.
 
 Direction générale de la mobilité et des routes.
 
-2 Ce département comprend l'entité stratégique suivante : Office de l'accueil de jour des enfants.
+2 Ce département comprend les entités stratégiques suivantes : Office de l'accueil de jour des enfants;
+
+Bureau de l'égalité entre femmes et hommes.
+
 3 La Chancellerie d'Etat est rattachée administrativement à ce département.
 
 Art. 7
@@ -219,5 +250,11 @@ Art. 9
 1 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er janvier
 
 2019.
+
+1
+2
+
+Modifié par le arrêté du 06.03.2019 entré en vigueur le 01.07.2019
+Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
 
 3
