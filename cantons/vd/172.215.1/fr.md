@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183216/fr"
+version: "2020-03-18"
+source: "https://www.lexfind.ch/tolv/215136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 18.03.2020 jusqu'au 30.04.2022 (Actuelle)
+Document généré le : 05.04.2022
 
 RÈGLEMENT
 sur les départements de l'administration
@@ -20,16 +20,20 @@ sur les départements de l'administration
 
 du 5 juillet 2017
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat
+vu l'article 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat [A]
 vu le préavis de la Chancellerie d'Etat
-
 arrête
+[A] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+
 Art. 1
+
+2
+
 1 Les départements portent les noms suivants :
 
 -
 
-Département du territoire et de l'environnement
+Département des institutions et du territoire.
 
 -
 
@@ -37,7 +41,7 @@ Département de la formation, de la jeunesse et de la culture
 
 -
 
-Département des institutions et de la sécurité
+Département de l'environnement et de la sécurité.
 
 -
 
@@ -64,14 +68,18 @@ fonctions d'état-major départemental et le cas échéant de service d'affaires
 
 direction ou une direction générale.
 
+2
+
+Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
+
+1
+
 Art. 3
 1 Sous réserve des prérogatives exercées directement par le Conseil d'Etat, sa présidente ou son
 
 président ou ses délégations, la coordination des activités touchant plus d'un département est assurée
 en particulier par :
  la Chancellerie d'Etat
-1
-
  le Collège des secrétaires généraux
  les services à caractère général ou en charge de missions transversales
  les services désignés et les organes institués par le Conseil d'Etat pour des objets, affaires,
@@ -91,9 +99,15 @@ départements et entre les services concernés.
 2 Au besoin, il en fixe les modalités par voie d'arrêté.
 
 Art. 5
-1 Les attributions et les domaines relevant de la compétence du Département du territoire et de
 
-l'environnement sont notamment les suivants :
+2
+
+1 Les attributions et les domaines relevant de la compétence du Département des institutions et du
+
+territoire sont notamment les suivants :
+
+2
+
 -
 
 Développement et aménagement du territoire, améliorations foncières
@@ -104,19 +118,19 @@ Circulation et navigation
 
 -
 
-Eaux, protection de l'environnement, énergie
+...
 
 -
 
-Forêts, faune et nature
+...
 
 -
 
-Défense contre l'incendie et les éléments naturels
+...
 
 -
 
-Lutte contre les nuisances
+...
 
 -
 
@@ -124,7 +138,42 @@ Développement durable, Agendas 21 et 2030
 
 -
 
-Egalité entre femmes et hommes.
+...
+
+-
+
+Cadastre et information sur le territoire.
+
+Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
+
+2
+
+-
+
+Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales
+et préfectorales).
+
+-
+
+Logement.
+
+-
+
+Affaires tutélaires.
+
+-
+
+Affaires juridiques, justice et législation.
+
+-
+
+Affaires ecclésiastiques et religieuses.
+
+-
+
+Droits politiques.
+
+2 Le Ministère public est rattaché administrativement à ce département.
 
 Art. 6
 1 Les attributions et les domaines relevant de la compétence du Département de la formation, de la
@@ -146,8 +195,6 @@ Formation professionnelle, Hautes écoles spécialisées santé - social
 
 Affaires universitaires, Haute école pédagogique
 
-2
-
 -
 
 Culture
@@ -165,25 +212,30 @@ Appui à la formation, orientation scolaire et professionnelle, écoles en sant�
 Enseignement spécialisé.
 
 Art. 7
-1 Les attributions et les domaines relevant de la compétence du Département des institutions et de la
 
-sécurité sont notamment les suivants :
--
+2
 
-Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales
-et préfectorales)
+1 Les attributions et les domaines relevant de la compétence du Département de l'environnement et de
 
--
+la sécurité sont notamment les suivants :
 
-Logement
+2
 
 -
 
-Affaires tutélaires
+...
 
 -
 
-Affaires juridiques, justice et législation
+...
+
+-
+
+...
+
+-
+
+...
 
 -
 
@@ -196,16 +248,35 @@ Affaires pénitentiaires
 -
 
 Sécurité civile et militaire
+Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
+
+3
 
 -
 
-Affaires ecclésiastiques et religieuses
+...
 
 -
 
-Droits politiques.
+...
 
-2 Le Ministère public est rattaché administrativement à ce département.
+-
+
+Eaux, protection de l'environnement, énergie
+
+-
+
+Forêts, faune et nature
+
+-
+
+Défense contre l'incendie et les éléments naturels
+
+-
+
+Lutte contre les nuisances
+
+2 ...
 
 Art. 8
 1 Les attributions et les domaines relevant de la compétence du Département de la santé et de l'action
@@ -234,12 +305,12 @@ Art. 9
 1 Les attributions et les domaines relevant de la compétence du Département de l'économie, de
 
 l'innovation et du sport sont notamment les suivants :
+
 1
 
-Emploi et inspection du travail
-Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
+-
 
-3
+Emploi et inspection du travail
 
 -
 
@@ -273,7 +344,14 @@ Promotion économique, relations avec l'économie, tourisme
 
 Police du commerce.
 
+Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
+
+4
+
 Art. 10
+
+2
+
 1 Les attributions et les domaines relevant de la compétence du Département des infrastructures et des
 
 ressources humaines sont notamment les suivants :
@@ -287,7 +365,7 @@ Conseil et appui en organisation
 
 -
 
-Cadastre et information sur le territoire
+...
 
 -
 
@@ -305,6 +383,10 @@ Personnel et ressources humaines
 -
 
 Accueil de jour des enfants.
+
+-
+
+Egalité entre femmes et hommes.
 
 2 La Chancellerie d'Etat (y compris la lutte contre le harcèlement) est rattachée administrativement à ce
 
@@ -338,8 +420,6 @@ Bâtiments, gérances, monuments et sites, archéologie et logistique, opératio
 
 Statistiques.
 
-4
-
 Art. 12
 1 La Chancellerie d'Etat est chargée, sous l'autorité de la présidente ou du président du Conseil d'Etat,
 
@@ -351,6 +431,12 @@ gouvernemental.
 départements, services ou entités chargés de les exécuter et veille à en informer les secrétariats
 généraux. Pour les décisions dont l'enjeu ou tout motif particulier justifie que l'on s'assure de leur
 exécution dans un délai déterminé, elle assure directement le contrôle nécessaire.
+
+2
+
+Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
+
+5
 
 Art. 13
 1 Le département en charge de la présidence assure la liaison administrative avec le Contrôle cantonal
@@ -370,4 +456,4 @@ Art. 16
 
 juillet 2017.
 
-5
+6
