@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200317/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200317-it-pdf-a.pdf"
+version: "2020-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,18 +16,26 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 17 marzo 2020)
+del 13 marzo 2020 (Stato 19 marzo 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie,2
+visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie;
+visto l’articolo 5 dell’allegato I dell’Accordo del 21 giugno 19992
+tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi
+Stati membri, dall’altra, sulla libera circolazione delle persone
+e visto l’articolo 28 del Regolamento (UE) 2016/399 del Parlamento europeo e
+del Consiglio del 9 marzo 20163 che istituisce un codice unionale relativo al regime
+di attraversamento delle frontiere da parte delle persone (Codice frontiere
+Schengen),4
 ordina:
 
-Sezione 1: Disposizioni generali3
+Sezione 1: Disposizioni generali5
 Art. 1
 
-Oggetto e scopo4
+Oggetto e scopo6
 
 1 La presente ordinanza stabilisce provvedimenti nei confronti della popolazione,
+
 delle organizzazioni, delle istituzioni e dei Cantoni per ridurre il rischio di trasmissione e per combattere il coronavirus (COVID-19).
 2 I provvedimenti sono finalizzati a:
 
@@ -47,32 +55,34 @@ d.
 
 salvaguardare le capacità della Svizzera di far fronte all’epidemia, in particolare per il mantenimento delle condizioni che permettono un approvvigionamento sufficiente di cure e agenti terapeutici per la popolazione.
 
-Art. 1a5
+RU 2020 773
+1
+RS 818.101
+2
+RS 0.142.112.681
+3
+GU L 77 del 23.3.2016 pag. 1; modificato da ultimo dal regolamento (UE) 2017/458,
+GU L 74 del 18.03.2017, pag. 1.
+4
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+5
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+6
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+
+1
+
+818.101.24
+Art. 1a7
+
+Lotta contro le malattie
 
 Competenza dei Cantoni
 
 Per quanto la presente ordinanza non disponga altrimenti, i Cantoni mantengono le
 loro competenze.
-
-RU 2020 773
-1
-RS 818.101
-2
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-3
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-4
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-5
-Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-
-1
-
-818.101.24
-
-Lotta contro le malattie
 
 Sezione 2:
 Mantenimento delle capacità nell’assistenza sanitaria, limitazioni del
@@ -86,12 +96,13 @@ Principio
 COVID-19, in particolare di assicurare le condizioni che permettono un approvvigionamento sufficiente di cure e agenti terapeutici per la popolazione, è necessario
 adottare provvedimenti che limitino l’entrata in Svizzera di persone provenienti da
 Paesi o regioni a rischio.
-2 Per Paesi o regioni a rischio si intendono segnatamente Paesi e regioni le cui
+2 Per Paesi o regioni a rischio si intendono segnatamente Paesi o regioni le cui
 
 autorità hanno stabilito provvedimenti eccezionali di prevenzione e di lotta contro
-l’epidemia di COVID-19.6 L’elenco dei Paesi o delle regioni a rischio è pubblicato
-nell’allegato. Il Dipartimento federale dell’interno (DFI), sentito il Dipartimento
-federale degli affari esteri (DFAE), allestisce l’elenco e lo aggiorna costantemente.
+l’epidemia di COVID-19. L’elenco dei Paesi o delle regioni a rischio è pubblicato
+nell’allegato 1. Il Dipartimento federale di giustizia e polizia (DFGP), sentiti il
+Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli affari esteri
+(DFAE), allestisce l’elenco e lo aggiorna costantemente.8
 Art. 3
 
 Passaggio della frontiera e controlli
@@ -104,66 +115,106 @@ a.
 
 abbiano la cittadinanza svizzera;
 
-b.
+b.9
 
-dispongano di un documento di viaggio e di un titolo di soggiorno, segnatamente di un permesso di dimora svizzero, un permesso per frontalieri, un visto emesso dalla Svizzera o l’assicurazione di un permesso di dimora;
+dispongano di un documento di viaggio e:
+1. di un titolo di soggiorno, segnatamente di un permesso di dimora svizzero, un permesso per frontalieri, un visto emesso dalla Svizzera recante lo scopo «colloqui d’affari» in veste di specialisti del settore sanitario
+o «visita ufficiale» di grande importanza, oppure
+2. l’assicurazione di un permesso di dimora;
 
-c.
+c.10 siano beneficiari della libera circolazione e abbiano un motivo professionale
+per l’entrata in Svizzera e siano in possesso di un documento di registrazione;
+7
+8
+9
+10
 
-abbiano un motivo professionale per l’entrata in Svizzera e siano in possesso
-di un documento di registrazione;
+2
+
+Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+
+818.101.24
+
+O 2 COVID-19
 
 d.
 
 effettuino un trasporto merci professionale e siano in possesso di una bolla
 di consegna merci;
 
-e.
-
-siano solo in transito in Svizzera con l’intenzione di recarsi direttamente in
+e.11 siano solo in transito in Svizzera con l’intenzione di recarsi direttamente in
 un altro Paese; o
-
 f.
 
-siano in una situazione di assoluta necessità.
+siano in una situazione di assoluta necessità;
 
-2 Le
-
-persone interessate devono comprovare di soddisfare una delle condizioni
+g.12 siano di grande importanza in qualità di specialisti del settore sanitario.
+2 Le persone interessate devono comprovare di soddisfare una delle condizioni
 summenzionate. La valutazione della necessità di cui al capoverso 1 lettera f è
 lasciata alla discrezione dell’autorità competente in materia di controlli alla frontiera.
 3 Le decisioni delle autorità competenti possono essere eseguite immediatamente.
 
 Eventuali ricorsi contro queste decisioni non hanno effetto sospensivo. Si applica
-per analogia l’articolo 65 della legge federale del 16 dicembre 20057 sugli stranieri e
-la loro integrazione (LStrI).
-6
-7
-
-2
-
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-RS 142.20
-
-818.101.24
-
-O 2 COVID-19
-
+per analogia l’articolo 65 della legge federale del 16 dicembre 200513 sugli stranieri
+e la loro integrazione (LStrI).
 4 Si applicano per analogia le disposizioni penali dell’articolo 115 LStrI. In caso di
 violazione delle disposizioni in materia d’entrata può essere inoltre pronunciato un
 divieto d’entrata.
 5 Può essere parimenti rifiutata l’entrata di stranieri attraverso le frontiere interne ed
 
-esterne dello spazio Schengen negli aeroporti, se nessuna delle condizioni di cui
-all’articolo 3 capoverso 1 lettere a–e è soddisfatta. Il DFI, sentito il DFAE, determina per quali Paesi e regioni a rischio il provvedimento è necessario. In questo caso i
-capoversi 2–4 si applicano per analogia.
-Art. 4
+esterne dello spazio Schengen negli aeroporti, se nessuna delle condizioni di cui al
+capoverso 1 è soddisfatta. Il DFGP, sentiti il DFI e il DFAE, determina per quali
+Paesi o regioni a rischio il provvedimento è necessario. In questo caso i capoversi 2
+e 4 si applicano per analogia.14
+Art. 415
 
-Limitazione del traffico aereo
+Restrizioni del traffico transfrontaliero delle persone
 
-Il DFI può sospendere il traffico aereo verso la Svizzera dai Paesi e dalle regioni a
-rischio di cui all’articolo 2 capoverso 2.
+1 Il DFGP, sentiti il DFI, il Dipartimento federale dell'ambiente, dei trasporti, dell'e-
+
+nergia e delle comunicazioni (DATEC), il Dipartimento federale delle finanze (DFF)
+e il DFAE, decide in merito a restrizioni del traffico stradale, ferroviario, navale e
+aereo di persone in provenienza da Paesi o regioni a rischio.
+2 Può in particolare limitare il traffico delle persone, per singoli tipi di traffico, a
+determinate corse, linee o voli, chiudere singoli valichi, porti o aeroporti di frontiera
+per il traffico di persone in provenienza da Paesi o regioni a rischio o vietare del
+tutto il traffico in Svizzera di persone in provenienza da Paesi o regioni a rischio.
+3 Le restrizioni del traffico transfrontaliero delle persone sono elencate nell’allegato 2.
+
+11
+12
+13
+14
+15
+
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+Introdotta dal n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020 (RU 2020 841).
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+
+3
+
+818.101.24
+Art. 4a16
+
+Lotta contro le malattie
+
+Rilascio di visti
+
+Il rilascio di visti Schengen, di visti nazionali e di autorizzazioni per il rilascio di
+visti a persone provenienti da Paesi o regioni a rischio secondo l’allegato 1 è sospeso. Fanno eccezione le domande di persone che si trovano in una situazione di
+assoluta necessità o sono di grande importanza in qualità di specialisti del settore
+sanitario.
 
 Sezione 3:
 Provvedimenti nei confronti della popolazione, delle organizzazioni e
@@ -180,11 +231,11 @@ sono vietate.
 idonei provvedimenti di protezione.
 3 I Cantoni provvedono alle necessarie offerte di servizi per la custodia dei bambini
 
-che non possono essere accuditi privatamente. Per l’accudimento non si può ricorrere a persone particolarmente a rischio.8
+che non possono essere accuditi privatamente. Per l’accudimento non si può ricorrere a persone particolarmente a rischio.17
 4 Le strutture di custodia collettiva diurna possono essere chiuse soltanto se le auto-
 
-rità competenti prevedono altre forme idonee di custodia.9
-Art. 610
+rità competenti prevedono altre forme idonee di custodia.18
+Art. 619
 
 Manifestazioni e strutture
 
@@ -193,9 +244,12 @@ Manifestazioni e strutture
 stazioni sportive e le attività societarie.
 2 Le strutture accessibili al pubblico sono chiuse, segnatamente:
 
-8
-9
-10
+16
+17
+18
+19
+
+4
 
 a.
 
@@ -208,17 +262,6 @@ ristoranti;
 c.
 
 bar, nonché discoteche, locali notturni ed erotici;
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-
-3
-
-818.101.24
-
-Lotta contro le malattie
 
 d.
 
@@ -229,6 +272,16 @@ palestre, piscine, centri benessere, stazioni sciistiche, giardini botanici e zo
 e.
 
 strutture che offrono servizi alla persona con contatto corporeo quali parrucchieri, saloni di massaggio, studi di tatuaggio e centri estetici.
+Introdotto dal n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020 (RU 2020 841).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+
+818.101.24
+
+O 2 COVID-19
 
 3 Il capoverso 2 non si applica alle seguenti strutture e manifestazioni:
 
@@ -292,7 +345,7 @@ alberghi.
 
 dazioni dell’Ufficio federale della sanità pubblica concernenti l’igiene e il distanziamento sociale. Il numero di persone presenti deve essere limitato di conseguenza
 e devono essere evitati gli assembramenti di persone.
-Art. 6a11
+Art. 6a20
 
 Assemblee di società
 
@@ -300,11 +353,6 @@ Assemblee di società
 
 numero previsto di partecipanti e senza osservare il termine di convocazione, che i
 partecipanti esercitino i loro diritti soltanto:
-
-11
-
-4
-
 a.
 
 per scritto o in forma elettronica; o
@@ -313,17 +361,21 @@ b.
 
 mediante un rappresentante indipendente designato dall’organizzatore.
 
-Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-
-818.101.24
-
-O 2 COVID-19
-
 2 L’organizzatore decide durante il termine di cui all’articolo 12 capoverso 6. La
 
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
 più tardi quattro giorni prima della manifestazione.
-Art. 712
+
+20
+
+Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+
+5
+
+818.101.24
+Art. 721
+
+Lotta contro le malattie
 
 Deroghe
 
@@ -366,27 +418,32 @@ Esecuzione
 I Cantoni controllano il rispetto dei provvedimenti di cui agli articoli 5 e 6 sul loro
 territorio.
 
-12
-
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-
-5
-
-818.101.24
-
-Lotta contro le malattie
-
-Sezione 4: Assistenza sanitaria13
+Sezione 4: Assistenza sanitaria22
 Art. 10
 
-Obbligo di notifica14
+Obbligo di notifica23
 
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
 a.
 
+21
+22
+23
+
+6
+
 numero totale e occupazione dei posti letto ospedalieri;
+
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+
+818.101.24
+
+O 2 COVID-19
 
 b.
 
@@ -417,7 +474,7 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
-Art. 10a15
+Art. 10a24
 
 Obblighi delle strutture sanitarie
 
@@ -428,7 +485,7 @@ zione le loro capacità per accogliere pazienti.
 
 rinunciare a interventi medici e terapie non urgenti.
 
-Sezione 5:16 Persone particolarmente a rischio
+Sezione 5:25 Persone particolarmente a rischio
 Art. 10b
 
 Principio
@@ -441,23 +498,6 @@ menti di persone.
 persone che soffrono in particolare delle seguenti patologie: ipertensione arteriosa,
 diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o
 terapie che indeboliscono il sistema immunitario, cancro.
-13
-14
-15
-16
-
-6
-
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-
-818.101.24
-
-O 2 COVID-19
-
 Art. 10c
 
 Obbligo del datore di lavoro
@@ -468,17 +508,29 @@ contratto di lavoro. Nel caso questo non fosse possibile, sono posti in congedo 
 datore di lavoro con continuazione del pagamento dello stipendio.
 2 I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
 
-Sezione 6:17 Disposizioni penali
+24
+25
+
+Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+
+7
+
+818.101.24
+
+Lotta contro le malattie
+
+Sezione 6:26 Disposizioni penali
 Art. 10d
 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
-non si tratti di un reato più grave secondo il Codice penale18, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
+non si tratti di un reato più grave secondo il Codice penale27, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
 
-Sezione 7: Disposizioni finali19
+Sezione 7: Disposizioni finali28
 Art. 11
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 202020 sui provvedimenti per combattere il coronavirus
+L’ordinanza del 28 febbraio 202029 sui provvedimenti per combattere il coronavirus
 (COVID-19) è abrogata.
 Art. 12
 
@@ -488,47 +540,85 @@ Entrata in vigore e durata di validità
 
 alle ore 15.30.
 2 L’articolo 5 entra in vigore il 16 marzo 2020 alle ore 06.00.
-3 Fatto salvo il capoverso 6, la presente ordinanza resta in vigore per il tempo neces-
+3 La presente ordinanza si applica, fatto salvo il capoverso 4, finché è necessario, al
+massimo però per la durata di sei mesi a partire dalla data di entrata in vigora. Il
+Consiglio federale la abroga totalmente o parzialmente non appena i provvedimenti
+non sono più necessari.30
+4 L’articolo 4a si applica fino al 15 giugno 2020.31
+5 ...32
+6 Gli articoli 5–9 si applicano fino al 19 aprile 2020.33
 
-sario, ma al massimo per una durata di sei mesi a partire dall’entrata in vigore. Il
-Consiglio federale la abroga del tutto o in parte non appena i provvedimenti non
-saranno più necessari.
-4 e 5 ...21
-6 Gli articoli 5–9 si applicano fino al 19 aprile 2020.22
+26
+27
+28
+29
+30
+31
+32
+33
 
-17
-18
-19
-20
-21
-22
+8
 
 Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 RS 311.0
 Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
 (RU 2020 783).
 [RU 2020 573]
-Abrogati dal n. I dell’O del 16 mar. 2020, con effetto dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).
+Abrogato dal n. I dell’O del 16 mar. 2020, con effetto dal 17 mar. 2020 (RU 2020 783).
 Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 
-7
+O 2 COVID-19
+
+818.101.24
+Allegato 134
+(art. 2 cpv. 2)
+
+Elenco dei Paesi e delle regioni a rischio
+Austria (traffico aereo compreso)
+Francia (traffico aereo compreso)
+Germania (traffico aereo compreso)
+Italia (traffico aereo compreso)
+Spagna (dal 19 marzo 2020, ore 00.00, traffico aereo)
+Tutti gli Stati al di fuori dell’UE/AELS (dal 19 marzo 2020, ore 00.00)
+
+34
+
+Originario allegato. Nuovo testo giusta il n. II cpv. 1 dell’O del 18 mar. 2020, in vigore
+dal 19 mar. 2020 (RU 2020 841).
+
+9
 
 818.101.24
 
 Lotta contro le malattie
 
-Allegato23
-(art. 2 cpv. 2)
+Allegato 235
+(art. 4 cpv. 3)
 
-Elenco dei Paesi e delle regioni a rischio
-Austria
-Francia
-Germania
-Italia
+Restrizioni del traffico transfrontaliero delle persone
+Austria: il traffico aereo proveniente dall’Austria è canalizzato negli aeroporti
+nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dall’Austria a destinazione di altri aerodromi doganali sono
+vietati a partire dal 19 marzo 2020, ore 00.00.
+Francia: il traffico aereo proveniente dalla Francia è canalizzato negli aeroporti
+nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Francia a destinazione di altri aerodromi doganali sono
+vietati a partire dal 19 marzo 2020, ore 00.00.
+Germania: il traffico aereo proveniente dalla Germania è canalizzato negli aeroporti
+nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Germania a destinazione di altri aerodromi doganali sono
+vietati a partire dal 19 marzo 2020, ore 00.00.
+Italia: il traffico aereo proveniente dall’Italia è canalizzato negli aeroporti nazionali
+di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dall’Italia a destinazione di altri aerodromi doganali sono vietati a partire
+dal 19 marzo 2020, ore 00.00.
+Spagna: il traffico aereo proveniente dalla Spagna è canalizzato negli aeroporti
+nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Spagna a destinazione di altri aerodromi doganali sono
+vietati a partire dal 19 marzo 2020, ore 00.00.
 
-23
+35
 
-8
+10
 
-Nuovo testo giusta il n. II dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
+Introdotto dal n. II cpv. 2 dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
+(RU 2020 841).

@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200317/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200317-fr-pdf-a.pdf"
+version: "2020-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,19 +14,25 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 17 mars 2020)
+du 13 mars 2020 (Etat le 19 mars 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,2
+vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,
+vu l’art. 5 de l’annexe I, de l’Accord du 21 juin 1999 entre la Confédération suisse,
+d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la
+libre circulation des personnes2,
+vu l’art. 28 du règlement (UE) 2016/399 du Parlement européen et du Conseil du
+9 mars 2016 concernant un code de l’Union relatif au régime de franchissement des
+frontières par les personnes (code frontières Schengen)3,4
 arrête:
 
 Section 1
 
-Dispositions générales3
+Dispositions générales5
 
 Art. 1
 
-Objet et but4
+Objet et but6
 
 1 La présente ordonnance ordonne des mesures visant la population, les organisa-
 
@@ -50,34 +56,35 @@ d.
 
 assurer la capacité de la Suisse à endiguer l’épidémie, en particulier à maintenir les conditions permettant un approvisionnement suffisant de la population en soins et en produits thérapeutiques.
 
-Art. 1a5
-
-Compétences des cantons
-
-Sauf disposition contraire de la présente ordonnance, les cantons conservent leurs
-compétences.
-
 RO 2020 773
 1
 RS 818.101
 2
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
+RS 0.142.112.681
 3
+JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2017/458,
+JO L 74 du 18.03.2017, p. 1
+4
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+5
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
-4
-Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-5
+6
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 
 1
 
 818.101.24
+Art. 1a7
 
 Lutte contre les maladies
+
+Compétences des cantons
+
+Sauf disposition contraire de la présente ordonnance, les cantons conservent leurs
+compétences.
 
 Section 2
 Maintien des capacités sanitaires, restriction du trafic frontalier
@@ -94,10 +101,10 @@ région à risque doivent être adoptées.
 2 Par pays ou région à risque, on entend notamment tout pays ou toute région dont
 
 les autorités ont décrété des mesures exceptionnelles visant à prévenir et à combattre
-l’épidémie de COVID-19.6 La liste des pays ou régions à risque est publiée en
-annexe de la présente ordonnance. Le Département fédéral de l’intérieur (DFI)
-établit l la liste et l’actualise en permanence après consultation du Département
-fédéral des affaires étrangères (DFAE).
+l’épidémie de COVID-19. La liste des pays ou régions à risque est publiée dans
+l’annexe 1 de la présente ordonnance. Le Département fédéral de justice et police
+(DFJP) établit la liste et l’actualise en permanence après consultation du Département fédéral de l’intérieur (DFI) et du Département fédéral des affaires étrangères
+(DFAE).8
 Art. 3
 
 Franchissement de la frontière et contrôles
@@ -110,30 +117,46 @@ a.
 
 être de nationalité suisse;
 
-b.
+b.9
 
-être au bénéfice d’un document de voyage et d’un titre de séjour, notamment
-un permis de séjour suisse, un permis de frontalier, un visa délivré par la
-Suisse ou une assurance d’autorisation de séjour;
+être au bénéfice d’un document de voyage et
+1. d’un titre de séjour, notamment un permis de séjour suisse, un permis
+de frontalier, un visa délivré par la Suisse avec comme motif «discussion d’affaires» en tant que spécialiste dans le domaine de la santé ou
+«visite officielle» d’une grande importance, ou
+2. être au bénéfice d’une assurance d’autorisation de séjour;
 
-c.
+c.10 être au bénéfice de la libre circulation des personnes et avoir un motif professionnel d’entrée en Suisse et posséder un certificat d’enregistrement;
+7
+8
+9
+10
 
-avoir un motif professionnel d’entrée en Suisse et posséder un certificat
-d’enregistrement;
+2
+
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+
+818.101.24
+
+O 2 COVID-19
 
 d.
 
 effectuer un transport de marchandises à titre commercial et posséder un bulletin de livraison;
 
-e.
-
-être en transit en Suisse avec l’intention de se rendre directement dans un
-autre pays;
-
+e.11 être en transit en Suisse avec l’intention et la possibilité de se rendre directement dans un autre pays;
 f.
 
-être dans une situation d’absolue nécessité.
+être dans une situation d’absolue nécessité;
 
+g.12 être d’une grande importance en tant que spécialiste dans le domaine de la
+santé.
 2 Les personnes concernées doivent pouvoir montrer de manière crédible qu’elles
 
 remplissent une des conditions précitées. L’évaluation de la nécessité au sens de l’al.
@@ -142,35 +165,63 @@ remplissent une des conditions précitées. L’évaluation de la nécessité au
 
 décisions des autorités compétentes sont immédiatement exécutoires. Les
 recours éventuels n’ont pas d’effet suspensif. L’art. 65 de la loi fédérale du 16
-décembre 2005 sur les étrangers et l’intégration (LEI)7 s’applique par analogie.
-
-6
-7
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-RS 142.20
-
-818.101.24
-
-O 2 COVID-19
+décembre 2005 sur les étrangers et l’intégration (LEI)13 s’applique par analogie.
 
 4 Les dispositions pénales de l’art. 115 LEI s’appliquent par analogie. En cas de
 violation des dispositions concernant l’entrée, une interdiction d’entrée peut être
 prononcée.
 5 L’entrée de voyageurs étrangers dans les aéroports par les frontières intérieures et
 
-extérieures de l’espace Schengen peut également être refusée si aucune des conditions visées à l’al. 1 let. a à e, n’est remplie. Le DFI détermine pour quels pays ou
-région à risque cette mesure est nécessaire après consultation du DFAE. Les al. 2 à 4
-s’appliquent également par analogie.
-Art. 4
+extérieures de l’espace Schengen peut également être refusée si aucune des conditions visées à l’al. 1 n’est remplie. Le DFJP détermine pour quels pays ou région à
+risque cette mesure est nécessaire après consultation du DFI et du DFAE. Les al. 2
+à 4 s’appliquent également par analogie.14
+Art. 415
 
-Limitation du trafic aérien
+Limitation du trafic transfrontalier des personnes
 
-Le DFI peut suspendre le trafic aérien en provenance de pays à risque au sens de
-l’art. 2, al. 2.
+1 Le DFJP décide, après consultation du DFI, du Département fédéral de l'environ-
+
+nement, des transports, de l'énergie et de la communication (DETEC), du Département fédéral des finances (DFF) et du DFAE, de limitations du trafic par voie routière, ferroviaire, fluviale ou aérienne avec des pays ou régions à risque.
+2 Il peut en particulier limiter le trafic des personnes pour certains modes de trans-
+
+port à certains trajets, certaines lignes ou certains vols, fermer au trafic des personnes en provenance de pays ou régions à risque certains postes-frontières routiers,
+portuaires ou aéroportuaires, ou interdire complètement le trafic des personnes vers
+la Suisse en provenance de pays ou régions à risque.
+3 Les
+
+limitations du trafic transfrontalier des personnes sont spécifiées dans
+l’annexe 2.
+
+11
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Introduite par le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+RS 142.20
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+
+3
+
+818.101.24
+Art. 4a16
+
+Lutte contre les maladies
+
+Octroi de visas
+
+L’octroi de visas Schengen, ainsi que de visas nationaux et d’autorisations
+d’établissement de visas à des personnes provenant de pays ou de régions à risque
+selon l’annexe 1 est suspendu. Font exception les demandes présentées par des
+personnes se trouvant en situation d’absolue nécessité ou qui sont d’une grande
+importance en tant que spécialistes dans le domaine de la santé.
 
 Section 3
 Mesures visant la population, les organisations et les institutions
@@ -187,11 +238,11 @@ protection requises sont appliquées.
 3 Les cantons veillent à garantir des offres d’accueil pour les enfants qui ne peuvent
 
 pas bénéficier d’une solution de garde privée. Cette tâche ne peut pas être confiée à
-des personnes vulnérables.8
+des personnes vulnérables.17
 4 Les crèches ne peuvent être fermées que si les autorités compétentes prévoient des
-offres d’accueil de remplacement adéquates.9
+offres d’accueil de remplacement adéquates.18
 
-Art. 610
+Art. 619
 
 Manifestations et établissements
 
@@ -200,9 +251,12 @@ Manifestations et établissements
 tives et les activités associatives, sont interdites.
 2 Les établissements publics sont fermés, notamment:
 
-8
-9
-10
+16
+17
+18
+19
+
+4
 
 a.
 
@@ -216,6 +270,14 @@ c.
 
 les bars, les discothèques, les boîtes de nuit et les salons érotiques;
 
+d.
+
+les établissements de divertissement et de loisirs, notamment les musées, les
+bibliothèques, les cinémas, les salles de concert, les théâtres, les casinos, les
+centres sportifs et de fitness, les piscines, les centres de bien-être et les domaines skiables, les jardins botaniques et zoologiques et les parcs zoologiques;
+
+Introduit par le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
@@ -223,17 +285,9 @@ Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 20
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 
-3
-
 818.101.24
 
-Lutte contre les maladies
-
-d.
-
-les établissements de divertissement et de loisirs, notamment les musées, les
-bibliothèques, les cinémas, les salles de concert, les théâtres, les casinos, les
-centres sportifs et de fitness, les piscines, les centres de bien-être et les domaines skiables, les jardins botaniques et zoologiques et les parcs zoologiques;
+O 2 COVID-19
 
 e.
 
@@ -303,7 +357,7 @@ hôtels.
 mandations de l’Office fédéral de la santé publique en matière d’hygiène et
 d’éloignement social. Ils doivent limiter en conséquence le nombre de personnes
 présentes et empêcher les regroupements de personnes.
-Art. 6a11
+Art. 6a20
 
 Assemblées de sociétés
 
@@ -311,16 +365,8 @@ Assemblées de sociétés
 
 participants et sans respecter le délai de convocation, imposer aux participants
 d’exercer leurs droits exclusivement:
-11
 
-4
-
-Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-
-818.101.24
-
-O 2 COVID-19
+20
 
 a.
 
@@ -330,11 +376,20 @@ b.
 
 par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
 
+Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+
+5
+
+818.101.24
+
+Lutte contre les maladies
+
 2 L’organisateur est habilité à prendre cette décision durant toute la période visée à
 
 l’art. 12, al. 6. Il doit la notifier par écrit ou la publier sous forme électronique au
 plus tard quatre jours avant l’assemblée.
-Art. 712
+Art. 721
 
 Dérogations
 
@@ -374,24 +429,24 @@ Exécution
 
 Les cantons surveillent le respect des mesures prévues aux art. 5 et 6 sur leur territoire.
 
-12
+21
+
+6
 
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 
-5
-
 818.101.24
 
-Lutte contre les maladies
+O 2 COVID-19
 
 Section 4
 
-Capacités sanitaires13
+Capacités sanitaires22
 
 Art. 10
 
-Obligation d’informer14
+Obligation d’informer23
 
 Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
 coordonné les informations suivantes:
@@ -429,7 +484,7 @@ la capacité maximale, en particulier le nombre total de patients et le nombre
 total de patients infectés par le COVID-19 pouvant être traités dans leurs
 hôpitaux en prenant en compte les lits et le personnel disponibles.
 
-Art. 10a15
+Art. 10a24
 
 Obligations des établissements de santé
 
@@ -440,11 +495,9 @@ tés à disposition pour accueillir des patients.
 
 médicaux et dentaires doivent renoncer à tous les traitements et interventions médicaux non urgents.
 
-13
-14
-15
-
-6
+22
+23
+24
 
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
@@ -453,11 +506,13 @@ Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 20
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 
+7
+
 818.101.24
 
-O 2 COVID-19
+Lutte contre les maladies
 
-Section 516
+Section 525
 
 Personnes vulnérables
 
@@ -485,30 +540,32 @@ en continuant à leur verser leur salaire.
 
 tion personnelle. L’employeur peut demander un certificat médical.
 
-Section 617
+Section 626
 
 Disposition pénale
 
 Art. 10d
 Quiconque, intentionnellement, s’oppose aux mesures visées à l’art. 6, est puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal18.
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal27.
 
 Section 7
 
-Dispositions finales19
+Dispositions finales28
 
 Art. 11
 
 Abrogation d’un autre acte
 
-L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)20 est abrogée.
+L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)29 est abrogée.
 
-16
-17
-18
-19
-20
+25
+26
+27
+28
+29
+
+8
 
 Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
@@ -519,12 +576,11 @@ Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17
 (RO 2020 783).
 [RO 2020 573]
 
-7
-
 818.101.24
-Art. 12
 
-Lutte contre les maladies
+O 2 COVID-19
+
+Art. 12
 
 Entrée en vigueur et durée de validité
 
@@ -532,42 +588,83 @@ Entrée en vigueur et durée de validité
 
 réserve de l’al. 2.
 2 L’art. 5 entre en vigueur le 16 mars 2020 à 6 heures.
-3 La présente ordonnance, sous réserve de l’al. 6, a effet aussi longtemps que nécessaire, mais au plus pour une durée de 6 mois à compter de la date de l’entrée en
-vigueur. Le Conseil fédéral l’abroge totalement ou partiellement dès que les mesures
-ne sont plus nécessaires.
-4 et 5 ...21
-6 Les art. 5 à 9 ont effet jusqu’au 19 avril 2020.22
+3 La présente ordonnance, sous réserve des dispositions suivantes, a effet aussi
+longtemps que nécessaire, mais au plus pour une durée de 6 mois à compter de la
+date de l’entrée en vigueur. Le Conseil fédéral l’abroge totalement ou partiellement
+dès que les mesures ne sont plus nécessaires.30
+4 L’art. 4a a effet jusqu’au 15 juin 2020.31
+5 ...32
+6 Les art. 5 à 9 ont effet jusqu’au 19 avril 2020.33
 
-21
-22
+30
+31
+32
+33
 
-8
-
-Abrogés par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Abrogé par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 2020 783).
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-
-O 2 COVID-19
-
-818.101.24
-Annexe23
-(art. 2, al. 2)
-
-Liste des pays et régions à risque
-Allemagne
-Autriche
-France
-Italie
-
-23
-
-Nouvelle teneur selon le ch. II de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 
 9
 
 818.101.24
 
+Lutte contre les maladies
+
+Annexe 134
+(art. 2, al. 2)
+
+Liste des pays et régions à risque
+Allemagne (y compris le trafic aérien)
+Autriche (y compris le trafic aérien)
+Espagne (à partir du 19 mars 2020 à 0 h 00, trafic aérien)
+France (y compris le trafic aérien)
+Italie (y compris le trafic aérien)
+Tous les États hors de l’UE/AELE (à partir du 19 mars 2020 à 0 h 00)
+
+34
+
 10
+
+Anciennement annexe. Nouvelle teneur selon le ch. II al. 1 de l’O du 18 mars 2020, en
+vigueur depuis le 19 mars 2020 (RO 2020 841).
+
+O 2 COVID-19
+
+818.101.24
+Annexe 235
+(art. 4, al. 3)
+
+Limitation du trafic transfrontalier des personnes
+Allemagne: Le trafic aérien en provenance d’Allemagne est canalisé dans les aéroports nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de
+passagers en provenance d’Allemagne à destination d’autres aérodromes douaniers
+sont interdits à partir du 19 mars 2020 à 0 h 00.
+Autriche: Le trafic aérien en provenance d’Autriche est canalisé dans les aéroports
+nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers en provenance d’Autriche à destination d’autres aérodromes douaniers sont
+interdits à partir du 19 mars 2020 à 0 h 00.
+Espagne: Le trafic aérien en provenance d’Espagne est canalisé dans les aéroports
+nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers en provenance d’Espagne à destination d’autres aérodromes douaniers sont
+interdits à partir du 19 mars 2020 à 0 h 00.
+France: Le trafic aérien en provenance de France est canalisé dans les aéroports
+nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers en provenance de France à destination d’autres aérodromes douaniers sont
+interdits à partir du 19 mars 2020 à 0 h 00.
+Italie: Le trafic aérien en provenance d’Italie est canalisé dans les aéroports nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers
+en provenance d’Italie à destination d’autres aérodromes douaniers sont interdits à
+partir du 19 mars 2020 à 0 h 00.
+
+35
+
+Introduite par le ch. II al. 2 de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+
+11
+
+818.101.24
+
+12
 
 Lutte contre les maladies
