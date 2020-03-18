@@ -1,0 +1,65 @@
+---
+jurisdiction: "SG"
+number: "313.2"
+title: "Vollzugsverordnung zur eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19)"
+lang: "de"
+version: "2020-03-19"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/2909/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
+format: "lexwork"
+---
+
+313.2
+
+Vollzugsverordnung<br>zur eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19)
+
+vom 19.03.2020 (Stand 19.03.2020)
+
+Die Regierung des Kantons St.Gallen
+
+erlässt
+
+in Ausführung von Art. 1a und 9 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020[^1]
+
+als Verordnung:[^2]
+
+###### Art. 1 Politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde ist zuständig für den Vollzug des Veranstaltungs- und Betriebsverbots nach Art. 6 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020[^3].
+
+<sup>2</sup> Zum Vollzug gehören insbesondere:
+
+- a) Entscheid, ob im Einzelfall eine Veranstaltung dem Veranstaltungsverbot unterliegt;
+- b) Entscheid, ob im Einzelfall ein Betrieb dem Betriebsverbot unterliegt;
+- c) Kontrollen vor Ort;
+- d) mündliche oder schriftliche Aufforderung, eine Veranstaltung oder einen Betrieb zu schliessen. Falls nötig, kann:
+  -  angedroht werden, allfällige kommunale Bewilligungen im Weigerungsfall zu entziehen;
+  -  die Polizei beigezogen werden;
+- e) Verzeigung bei der Strafverfolgungsbehörde;[^4]
+- f) falls nötig, Erlass von Verfügungen betreffend Entscheide nach Bst. a und b dieser Bestimmung.
+
+###### Art. 2 Gesundheitsdepartement
+
+<sup>1</sup> Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von Ausnahmen nach Art. 7 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus vom 13. März 2020[^5].
+
+<sup>2</sup> Es kann Weisungen für den Vollzug durch die politischen Gemeinden erlassen.
+
+nGS 2020-009
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2020-009 | 19.03.2020 | 19.03.2020 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 19.03.2020 | 19.03.2020 | Erlass | Grunderlass | 2020-009 |
+
+[^1]: SR 818.101.24.
+[^2]: In Vollzug ab 19. März 2020.
+[^3]: SR 818.101.24.
+[^4]: Vgl. Art. 10d der eidg Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020, SR 818.101.24, sowie Art. 47 Abs. 1 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010, sGS 962.1.
+[^5]: SR 818.101.24.
