@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.212"
 title: "Reglement über Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS)"
 lang: "de"
-version: "2007-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.212/versions/2613/show_as_json"
+version: "2020-03-20"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.212/versions/2635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3747"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS)
 
-Vom 15.05.2007 (Stand 01.08.2007)
+Vom 15.05.2007 (Stand 20.03.2020)
 
 Das Amt für Berufsbildung und Berufsberatung,[^1]
 
@@ -69,6 +69,12 @@ beschliesst:
 - c. Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt der drei Fachnoten Deutsch, Rechnungswesen und Fremdsprachen mindestens 4.0 beträgt und nicht mehr als 1 Fachnote unter 4.0 liegt.
 - d. Detailhandelsangestellte, deren Fähigkeitszeugnis eine Gesamtnote von 4.5 aufweist, sind von den Aufnahmeprüfungen Deutsch, Französisch und Rechnungswesen befreit. Sie legen die Aufnahmeprüfung Englisch ab. Sie werden in den 2-jährigen Lehrgang der BM II aufgenommen, wenn der Durchschnitt aus der Aufnahmeprüfung Englisch und der Noten Deutsch, Französisch und Rechnungswesen aus dem Fähigkeitszeugnis mindestens 4.5 beträgt.
 
+<sup>4</sup> Im Hinblick auf das Schuljahr 2020/2021 erfolgt die Aufnahme in die BM 2 kaufmännische Richtung gemäss Abs. 3 nicht mit Aufnahmeprüfung. Es gelten folgende Aufnahmebedingungen: \*
+
+- a. ein eidgenössisches Fähigkeitszeugnis (EFZ) oder ein gleichwertiges Fähigkeitszeugnis einer mindestens 3-jährigen Lehre sowie
+- b. ein Notendurchschnitt in den promotionsrelevanten Fächern von 4.5 im Leistungszug E oder 4.0 im Leistungszug P am Ende der Sekundarstufe I oder
+- c. wenn die Bedingungen gemäss Bst. b nicht erreicht worden sind, der Ausweis ausreichender Qualifizierung während der Berufstätigkeit.
+
 ###### § 7 Aufnahme mit Prüfung in die lehrbegleitende Berufsmaturitätsschule technischer Richtung (BM I)
 
 <sup>1</sup> Der Prüfungsstoff entspricht dem Lehrstoff der 4. Klasse des Niveaus E der Sekundarschule Baselland.
@@ -95,6 +101,12 @@ beschliesst:
 
 <sup>4</sup> Die Aufnahme erfolgt, wenn der Schnitt der Prüfungsnoten mindestens 4.0 erreicht und höchstens 1 Teilnote unter 4.0 liegt.
 
+<sup>5</sup> Im Hinblick auf das Schuljahr 2020/2021 erfolgt die Aufnahme in die BM 2 technische Richtung gemäss Abs. 3 und 4 nicht mit Aufnahmeprüfung. Es gelten folgende Aufnahmebedingungen: \*
+
+- a. ein eidgenössisches Fähigkeitszeugnis (EFZ) oder ein gleichwertiges Fähigkeitszeugnis einer mindestens 3-jährigen Lehre sowie
+- b. ein Notendurchschnitt in den promotionsrelevanten Fächern von 4.5 im Leistungszug E oder 4.0 im Leistungszug P am Ende der Sekundarstufe I oder
+- c. wenn die Bedingungen gemäss Bst. b nicht erreicht worden sind, der Ausweis ausreichender Qualifizierung während der Berufstätigkeit.
+
 ###### § 9 Aufnahme mit Prüfung in die lehrbegleitende Berufsmaturitätsschule gesundheitlicher und sozialer Richtung (BM I)
 
 <sup>1</sup> Der Prüfungsstoff entspricht dem Lehrstoff der 4. Klasse des Niveaus E der Sekundarschule Baselland.
@@ -120,6 +132,12 @@ beschliesst:
 - c. Die Prüfungsarbeiten werden mit halben und ganzen Noten bewertet. Der Durchschnitt der Prüfungsnoten in Französisch und Englisch ergibt die auf 1 Dezimalstelle gerundete Fachnote Fremdsprachen. Die Deutschnote wird doppelt gezählt.
 
 <sup>4</sup> Die Aufnahme erfolgt, wenn der Schnitt der Prüfungsnoten mindestens 4.0 erreicht und höchstens 1 Teilnote unter 4.0 liegt.
+
+<sup>5</sup> Im Hinblick auf das Schuljahr 2020/2021 erfolgt die Aufnahme in die BM II gesundheitliche Richtung gemäss Abs. 3 und 4 nicht mit Aufnahmeprüfung. Es gelten folgende Aufnahmebedingungen: \*
+
+- a. ein eidgenössisches Fähigkeitszeugnis (EFZ) oder ein gleichwertiges Fähigkeitszeugnis einer mindestens 3-jährigen Lehre sowie
+- b. ein Notendurchschnitt in den promotionsrelevanten Fächern von 4.5 im Leistungszug E oder 4.0 im Leistungszug P am Ende der Sekundarstufe I oder
+- c. wenn die Bedingungen gemäss Bst. b nicht erreicht worden sind, der Ausweis ausreichender Qualifizierung während der Berufstätigkeit.
 
 ###### § 11 Übertritt aus der Maturitätsabteilung des Gymnasiums in die lehrbegleitende Berufsmaturitätsschule (BM I)
 
@@ -169,12 +187,18 @@ GS 36.0257
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.05.2007 | 01.08.2007 | Erlass | Erstfassung | GS 36.0257 |
+| 19.03.2020 | 20.03.2020 | § 10 Abs. 5 | eingefügt | GS 2020.024 |
+| 07.04.2020 | 20.03.2020 | § 6 Abs. 4 | eingefügt | GS 2020.034 |
+| 07.04.2020 | 20.03.2020 | § 8 Abs. 5 | eingefügt | GS 2020.034 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.05.2007 | 01.08.2007 | Erstfassung | GS 36.0257 |
+| § 6 Abs. 4 | 07.04.2020 | 20.03.2020 | eingefügt | GS 2020.034 |
+| § 8 Abs. 5 | 07.04.2020 | 20.03.2020 | eingefügt | GS 2020.034 |
+| § 10 Abs. 5 | 19.03.2020 | 20.03.2020 | eingefügt | GS 2020.024 |
 
 [^1]: Heute: Dienststelle Berufsbildung, Mittelschulen und Hochschulen der Bildungs-, Kultur- und Sportdirektion.
 [^2]: GS 35.273
