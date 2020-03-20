@@ -1,0 +1,54 @@
+---
+jurisdiction: "CH"
+sr: "173.110.4"
+eli: "https://fedlex.data.admin.ch/eli/cc/2020/160"
+title: "Ordinanza del 20 marzo 2020 sulla sospensione dei termini nei procedimenti civili e amministrativi ai fini del mantenimento della giustizia in relazione al coronavirus (COVID-19)"
+lang: "it"
+version: "2020-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/160/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-160-20200321-it-pdf-a.pdf"
+format: "pdf"
+---
+
+173.110.4
+Ordinanza
+sulla sospensione dei termini nei procedimenti civili
+e amministrativi ai fini del mantenimento della giustizia
+in relazione al coronavirus (COVID-19)
+del 20 marzo 2020 (Stato 21 marzo 2020)
+
+Il Consiglio federale svizzero,
+visto l’articolo 185 capoverso 3 della Costituzione federale1,
+ordina:
+
+Art. 1
+
+Sospensione dei termini
+
+1 Se il diritto procedurale federale o cantonale applicabile prevede la sospensione dei
+
+termini stabiliti dalla legge, da un’autorità o da un giudice durante i giorni che
+precedono e seguono la Pasqua, la sospensione inizia dall’entrata in vigore della
+presente ordinanza e dura fino al 19 aprile 2020 incluso.
+2 Gli effetti della sospensione sono disciplinati dal diritto procedurale applicabile.
+3 La sospensione vale anche per i termini stabiliti da un’autorità o da un giudice con
+una data di scadenza determinata tra l’entrata in vigore della presente ordinanza e il
+19 aprile 2020.
+
+Art. 2
+
+Entrata in vigore e durata di validità
+
+La presente ordinanza entra in vigore il 21 marzo 2020 alle ore 00.00 e vale fino al
+19 aprile 2020.
+
+RU 2020 849
+1
+RS 101
+
+1
+
+173.110.4
+
+2
+
+Autorità giudiziarie federali
