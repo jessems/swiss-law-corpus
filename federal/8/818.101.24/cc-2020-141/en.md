@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200319/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200319-en-pdf-a.pdf"
+version: "2020-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200321/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200321-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Measures to Combat the Coronavirus (COVID-19)
 (COVID-19 Ordinance 2)
-of 13 March 2020 (Status as of 19 March 2020)
+of 13 March 2020 (Status as of 21 March 2020)
 
 The Swiss Federal Council,
 on the basis of Article 7 of the Epidemics Act of 28 September 20121,
@@ -412,16 +412,116 @@ measures:
 measures such as hand hygiene, social distancing or hygiene for persons with coughs and colds,
 4. adapting the layout of rooms so that the rules on hygiene may be complied with.
 
+Art. 7a22
+
+Providing the population with food
+
+1 Postal service providers as defined in Article 1 letter one of the Postal Service
+
+Ordinance of 29 August 201223 are permitted to deliver to the population foodstuffs
+and articles for daily needs that have been ordered online seven days a week
+throughout the country.
+2 Special authorisation from the State Secretariat for Economic Affairs (SECO) for
+
+working on Sundays and an exemption from the prohibition of Sunday driving for
+related deliveries are not required, provided the postal service provider is registered
+with the Federal Postal Services Commission.
+
+20
+21
+22
+23
+
+6
+
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Amended by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+SR 783.01
+
+COVID-19 Ordinance 2
+
+818.101.24
+
+3 Pursuant to Article 3 paragraph 3 of the Road Traffic Act of 19 December24, postal
+
+service providers making deliveries in terms of paragraph 1 are also exempted from
+the requirement to comply with driving prohibitions and other traffic restrictions, in
+particular in town centres and pedestrian zones.
+Art. 7b25
+
+Universal provision of services by SwissPost
+
+The Federal Department of the Environment, Transport, Energy and Communications (DETEC) may in response to a justified request from SwissPost authorise the
+temporary restriction or temporary selective suspension of local, regional or supraregional services that form part of the universal services in the areas of postal services and payment transaction services in accordance with the Postal Services Act.
+Goods transport and payment transactions in accordance with the Postal Services
+Act must be maintained if at all possible.
+Art. 7c26
+
+Ban on gatherings of people in public areas
+
+1 Gatherings of more than five persons in public areas, in particular in public places,
+
+on footpaths or in parks are prohibited.
+2 In the case of gatherings of up to five persons, each person must keep a distance of
+
+at least two metres from the others.
+3 The police and enforcement bodies authorised by the cantons shall ensure compli-
+
+ance with the requirements that apply in public areas.
+Art. 7d27
+
+Preventive measures on construction sites and in industry
+
+1 Employers in the main and ancillary construction industry and in other industries
+
+are required to comply with the recommendations issued by the Federal Office of
+Public Health relating to hygiene and social distancing. In particular the number of
+persons present on construction sites or in businesses must be limited accordingly,
+the organisation of construction sites and businesses must be adapted and gatherings
+of more than five persons in break rooms and canteens must be prevented.
+2 Pursuant to the health protection provisions in Article 6 of the Employment Act of
+
+13 March 196428, enforcing paragraph 1 is the responsibility of the executive authorities under the Employment Act and the Federal Act of 20 March 198129 on Accident Insurance.
+3 The competent cantonal authorities may close individual businesses or construction
+sites in the event of any failure to comply with the obligations under paragraph 1.
+24
+25
+26
+27
+28
+29
+
+SR 741.01
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+SR 822.11
+SR 832.20
+
+7
+
+818.101.24
 Art. 8
+
+Disease Control
 
 Controls by law enforcement agencies and obligations to cooperate
 
 1 The competent cantonal authorities may carry out controls of establishments and
 
 venues at any time without prior notice.
+
 2 The establishment managers and organisers must grant the competent cantonal
 
 authorities access to the premises and venues.
+
 3 Orders issued by the competent cantonal authorities when carrying out on-site
 
 controls must be implemented immediately.
@@ -431,27 +531,14 @@ Enforcement
 
 The cantons shall monitor compliance on their territory with the measures set out in
 Articles 5 and 6.
-20
-21
-
-6
-
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Amended by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-
-COVID-19 Ordinance 2
 
 Section 4
 
-Healthcare Provision22
+Healthcare Provision30
 
 Art. 10
 
-Duty to report23
-
-818.101.24
+Duty to report31
 
 The cantons are required to report the following information regularly to the Coordinated Medical Services:
 a.
@@ -485,7 +572,7 @@ g.
 maximum capacity, i.e. the total number of all patients and the total number
 of COVID-19-patients that can be treated by their hospitals given the numbers of beds and staff available.
 
-Art. 10a24
+Art. 10a32
 
 Obligations of healthcare facilities
 
@@ -493,11 +580,50 @@ Obligations of healthcare facilities
 
 available for the admission of patients.
 
-2 Healthcare facilities such as hospitals and clinics, medical practices and dental
+30
+31
+32
 
-practices must discontinue all non-urgent medical procedures and therapies.
+8
 
-Section 525
+Amended by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+
+COVID-19 Ordinance 2
+
+818.101.24
+
+2 Healthcare facilities under Article 6 paragraph 3 letter m, in particular hospitals
+
+and clinics, medical practices and dental practices are prohibited from carrying out
+non-urgent medical examinations, treatment and therapies (medical procedures).33
+3 Non-urgent medical procedures are, in particular, procedures that:
+
+a.
+
+may be carried out at a later time, unless the person concerned may be expected to suffer disadvantages that go beyond minor physical and psychological complaints; or
+
+b.
+
+serve predominantly or solely aesthetic purposes, or bring increased performance or well-being.34
+
+4 Healthcare facilities may carry out statutory medical procedures that are required
+for reasons of workplace safety on persons who work or may be required to work in
+particular in the provision of healthcare, in civil protection and civil defence, or for
+authorities and organisations that provide emergency services or that are responsible
+for public safety, security and order.35
+5 In hospital departments that experience a substantial increase in work as a result of
+
+COVID-19, the application of the provisions of the Employment Act of 13 March
+196436 relating to working hours and rest periods shall be suspended for as long as
+the exceptional situation requires. Employers however remain responsible for protecting the health of their employees and must in particular ensure that they are
+given sufficient rest periods.37
+
+Section 538
 
 Persons at High Risk
 
@@ -511,55 +637,107 @@ Principle
 of the following diseases in particular: high blood pressure, diabetes, cardio-vascular
 diseases, chronic respiratory diseases, diseases and treatments that weaken the
 immune system, cancer.
-22
-23
-24
-25
 
-Amended by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
+33
+34
+35
+36
+37
+38
+
+Amended by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+SR 822.11
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 867).
 Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
 
-7
+9
 
 818.101.24
-Art. 10c
+Art. 10c39
 
 Disease Control
 
-Employers’ duties
+Employers’ obligations
 
-1 Employees who are at high risk shall fulfil their contractual employment obliga-
+1 Employers shall make it possible for employees who are at high risk to carry out
 
-tions from home. If this is not possible, their employer shall grant them leave and
-continue to pay their salaries.
-2 Employees shall give notice that they are at high risk by making a personal decla-
+their work from home. They shall take the required organisational and technical
+measures to achieve this.
+
+2 If work activities can only be out at the customary place of work because of the
+
+nature of the activity or the absence of feasible measures, employers are obliged to
+take appropriate organisational and technical measures to ensure compliance with
+the federal recommendations on hygiene and social distancing.
+3 If it is not possible for employees at high risk under Article 10b paragraph 2 to
+
+carry out their work within the framework of paragraphs 1 and 2, their employer
+shall grant them leave and continue to pay their salaries.
+
+4 Employees shall give notice that they are at high risk by making a personal decla-
 
 ration. The employer may request a medical certificate.
 
-Section 626
+Section 640
 
-Criminal Law Provision
+Criminal Provisions41
 
 Art. 10d
-Unless a more serious offence under the Criminal Code27 has been committed, any
+1 Unless a more serious offence under the Criminal Code42 has been committed, any
+
 person who wilfully fails to comply with any measures under Article 6 is liable to a
 custodial sentence not exceeding three years or to a monetary penalty.
 
+2 Any person who violates the ban on gatherings of people in public areas under
+Article 7c shall be liable to a fine.43
+3 Violations of the ban on gatherings of people in the public areas under Article 7c
+
+may be penalised in the procedure under the Fixed Penalties Act of 18 March 201644
+by a fixed penalty of 100 francs.45
+
+39
+40
+41
+42
+43
+44
+45
+
+10
+
+Amended by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Amended by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+SR 311.0
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+SR 314.1
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+
+COVID-19 Ordinance 2
+
 Section 7
 
-Final Provisions28
+Final Provisions46
 
 Art. 11
 
 Repeal of another enactment
 
-The Ordinance of 28 February 202029 on Measures to Combat the Coronavirus
+818.101.24
+
+The Ordinance of 28 February 202047 on Measures to Combat the Coronavirus
 (COVID-19) is repealed.
 Art. 12
 
@@ -574,51 +752,37 @@ Commencement and duration
 
 but for a maximum of 6 months from its commencement. The Federal Council shall
 repeal this Ordinance in part or in its entirety as soon as the measures are no longer
-necessary.30
+necessary.48
+4 Article 4a applies until 15 June 2020.49
+5 ...50
+6 The measures under Articles 5–9 apply until 19 April 2020.51
 
-26
-27
-28
-29
-30
+46
+47
+48
+49
+50
+51
 
-8
-
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-SR 311.0
 Amended by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
 [AS 2020 573]
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
-
-COVID-19 Ordinance 2
-
-818.101.24
-
-4 Article 4a applies until 15 June 2020.31
-5 ... 32
-6 Articles 5–9 apply until 19 April 2020.33
-
-31
-32
-33
-
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
 Repealed by No I of the O of 16 March 2020, with effect from 17 March 2020
 (AS 2020 783).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
+Introduced by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the O
+of 20 March 2020, in force since 21 March 2020 (AS 2020 863).
 
-9
+11
 
 818.101.24
 
 Disease Control
 
-Annex 134
+Annex 152
 (Art. 2 para. 2)
 
 List of high-risk countries and areas
@@ -627,19 +791,19 @@ France (incl. civil aviation)
 Italy (incl. civil aviation)
 Austria (incl. civil aviation)
 Spain (from 19 March 2020, 00:00, civil aviation)
-All states outside the EU/EFTA (from 19 March 2020, 00:00)
+All states outside the Schengen area (from 21 March 2020, 00:00)
 
-34
+52
 
-10
+12
 
-Originally Annex. Amended by No II para. 1 of the O of 18 March 2020, in force since
-19 March 2020 (AS 2020 841).
+Originally Annex. Amended by No I of the FDJP O of 20 March 2020, in force since
+21 March 2020 (AS 2020 869).
 
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 235
+Annex 253
 (Art. 4 para. 3)
 
 Restrictions on cross-border passenger transport
@@ -654,15 +818,15 @@ Zurich-Kloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from Austri
 Spain: Civil aviation from Spain shall be directed to the national airports at ZurichKloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from Spain to all
 other customs aerodromes are suspended from 19 March 2020, 00:00.
 
-35
+53
 
 Inserted by No II para. 2 of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
 
-11
+13
 
 818.101.24
 
-12
+14
 
 Disease Control
