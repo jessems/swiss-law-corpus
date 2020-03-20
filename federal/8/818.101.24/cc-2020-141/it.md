@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200319-it-pdf-a.pdf"
+version: "2020-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 19 marzo 2020)
+del 13 marzo 2020 (Stato 21 marzo 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie;
@@ -139,11 +139,11 @@ Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
 
-818.101.24
-
-O 2 COVID-19
+Ordinanza 2 COVID-19
 
 d.
+
+818.101.24
 
 effettuino un trasporto merci professionale e siano in possesso di una bolla
 di consegna merci;
@@ -279,9 +279,9 @@ Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 20
 Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
 (RU 2020 783).
 
-818.101.24
+Ordinanza 2 COVID-19
 
-O 2 COVID-19
+818.101.24
 
 3 Il capoverso 2 non si applica alle seguenti strutture e manifestazioni:
 
@@ -396,6 +396,145 @@ o igiene in caso di tosse e raffreddore;
 4. adeguamento degli spazi in modo che possano essere rispettate le regole
 di igiene.
 
+Art. 7a22
+
+Approvvigionamento della popolazione con derrate alimentari
+
+1I
+
+fornitori di servizi postali ai sensi dell’articolo 1 lettera a dell’ordinanza del
+29 agosto 201223 sulle poste sono autorizzati a distribuire alla popolazione, sette
+giorni alla settimana in tutte le parti del Paese, le derrate alimentari e gli oggetti
+d’uso quotidiano ordinati online.
+2 Un’autorizzazione derogatoria della Segreteria di Stato dell’economia (SECO) per
+
+il lavoro domenicale e un’autorizzazione derogatoria al divieto di circolazione
+domenicale per i relativi trasporti di approvvigionamento non sono necessarie, a
+condizione che il fornitore di servizi postali sia registrato presso la Commissione
+federale delle poste.
+3 In
+
+applicazione dell’articolo 3 capoverso 3 della legge federale del 19 dicembre 195824 sulla circolazione stradale, per i trasporti di cui al capoverso 1 i fornitori
+di servizi postali sono inoltre esonerati dall’obbligo di rispettare i divieti di circolazione e altre limitazioni alla circolazione, in particolare nei centri urbani e nelle zone
+pedonali.
+
+21
+22
+23
+24
+
+6
+
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 783.01
+RS 741.01
+
+Ordinanza 2 COVID-19
+
+Art. 7b25
+
+818.101.24
+
+Servizio universale della posta
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) autorizza, su richiesta della Posta, la limitazione o la temporanea
+soppressione locale, regionale o sovraregionale del servizio universale nei settori dei
+servizi postali e del traffico dei pagamenti. Il traffico delle merci e dei pagamenti ai
+sensi della legge sulle poste va nel limite del possibile mantenuto.
+Art. 7c26
+
+Divieto di assembramento di persone nello spazio pubblico
+
+1 Sono vietati gli assembramenti di più di 5 persone nello spazio pubblico, segnata-
+
+mente nei luoghi pubblici, sui sentieri e nei parchi.
+2 Negli assembramenti
+
+fino a 5 persone deve essere mantenuta una distanza di
+almeno due metri dalle altre persone.
+
+3 La polizia e altri organi di esecuzione autorizzati dai Cantoni provvedono a far
+
+rispettare le prescrizioni nello spazio pubblico.
+Art. 7d27
+
+Provvedimenti di prevenzione nei cantieri e nell’industria
+
+1 I datori di lavoro dell’edilizia e dei suoi rami accessori e dell’industria sono obbli-
+
+gati a rispettare le raccomandazioni dell’Ufficio federale della sanità pubblica concernenti l’igiene e il distanziamento sociale. Devono segnatamente limitare il numero delle persone presenti nei cantieri o nelle aziende, adeguare l’organizzazione dei
+cantieri e delle aziende ed evitare gli assembramenti di più di 5 persone nei locali
+per la pausa e nelle mense.
+2 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
+della legge del 13 marzo 196428 sul lavoro, l’esecuzione del capoverso 1 compete
+alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
+198129 sull’assicurazione contro gli infortuni.
+3 Le autorità cantonali competenti possono chiudere singoli cantieri o aziende se non
+sono adempiuti gli obblighi di cui al capoverso 1.
+
+Art. 7e30
+
+Deroga per Cantoni in particolari situazioni di pericolo
+
+1 Se a causa della situazione epidemiologica in un Cantone sussiste un pericolo
+
+particolare per la salute della popolazione, il Consiglio federale può, su domanda
+motivata, autorizzare questo Cantone a ordinare per un periodo limitato e per determinate regioni la limitazione o la cessazione delle attività di determinati settori
+dell’economia.
+2 Le domande secondo il capoverso 1 possono essere approvate integralmente o
+
+parzialmente dal Consiglio federale se sono adempiute le seguenti condizioni:
+25
+26
+27
+28
+29
+30
+
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 822.11
+RS 832.20
+Introdotto dal n. I dell’O del 27 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 1101).
+
+7
+
+818.101.24
+
+Lotta contro le malattie
+
+a.
+
+il Cantone non dispone di sufficienti capacità nell’assistenza sanitaria nemmeno dopo aver fatto ricorso al sostegno di altri Cantoni;
+
+b.
+
+è altamente probabile che i settori interessati non siano in grado di attuare i
+provvedimenti di prevenzione di cui all’articolo 7d capoverso 1;
+
+c.
+
+le parti sociali approvano i provvedimenti previsti nel capoverso 1 dopo
+essere state sentite;
+
+d.
+
+l’approvvigionamento della popolazione con beni d’uso quotidiano e
+l’approvvigionamento delle strutture sanitarie e delle loro aziende fornitrici
+sono garantiti;
+
+e.
+
+il funzionamento dei settori economici interessati è compromesso poiché
+vengono a mancare i lavoratori frontalieri.
+
+3 Se i provvedimenti adottati da un Cantone vanno oltre quanto autorizzato dal
+
+Consiglio federale, per questo Cantone decade il diritto all’indennità per lavoro
+ridotto della Confederazione.
 Art. 8
 
 Controlli degli organi esecutivi e obblighi di collaborazione
@@ -418,32 +557,22 @@ Esecuzione
 I Cantoni controllano il rispetto dei provvedimenti di cui agli articoli 5 e 6 sul loro
 territorio.
 
-Sezione 4: Assistenza sanitaria22
+Sezione 4: Assistenza sanitaria31
 Art. 10
 
-Obbligo di notifica23
+Obbligo di notifica32
 
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
+
+31
+32
+
+8
+
 a.
 
-21
-22
-23
-
-6
-
 numero totale e occupazione dei posti letto ospedalieri;
-
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-
-818.101.24
-
-O 2 COVID-19
 
 b.
 
@@ -452,6 +581,13 @@ numero totale e occupazione dei posti letto ospedalieri destinati al trattamento
 c
 
 numero totale e occupazione dei posti letto ospedalieri di cure intense;
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+
+Ordinanza 2 COVID-19
+
+818.101.24
 
 d.
 
@@ -474,63 +610,128 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
-Art. 10a24
+Art. 10a33
 
 Obblighi delle strutture sanitarie
 
 1 I Cantoni possono obbligare gli ospedali e le cliniche private a mettere a disposi-
 
 zione le loro capacità per accogliere pazienti.
-2 Le strutture sanitarie quali ospedali e cliniche, studi medici e dentistici devono
+2 Alle strutture sanitarie di cui all’articolo 6 capoverso 3 lettera m, in particolare a
 
-rinunciare a interventi medici e terapie non urgenti.
+ospedali e cliniche, studi medici e studi dentistici, è vietato effettuare esami, trattamenti e terapie (interventi) medici non urgenti.34
+3 Sono considerati non urgenti gli interventi che:
 
-Sezione 5:25 Persone particolarmente a rischio
-Art. 10b
+a.
 
-Principio
+possono essere eseguiti in un momento successivo senza che questo comporti svantaggi per la persona interessata che vanno oltre lievi disturbi e inconvenienti fisici e psichici; oppure
 
-1 Lepersone particolarmente a rischio devono restare a casa ed evitare gli assembra-
+b.
 
-menti di persone.
-2 Sono considerate particolarmente a rischio le persone a partire dai 65 anni e le
+servono prevalentemente o esclusivamente a scopi estetici, ad aumentare le
+prestazioni o al benessere psicofisico.35
 
-persone che soffrono in particolare delle seguenti patologie: ipertensione arteriosa,
-diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o
-terapie che indeboliscono il sistema immunitario, cancro.
-Art. 10c
+4 Le strutture sanitarie possono eseguire interventi prescritti dalla legge per motivi di
 
-Obbligo del datore di lavoro
+sicurezza del lavoro di persone attive in particolare nell’assistenza sanitaria, nella
+protezione della popolazione e civile, nonché in autorità o organizzazioni di soccorso o per la sicurezza e l’ordine pubblici o previste per tali compiti. 36
+5 Nei reparti ospedalieri confrontati a un massiccio aumento del lavoro a causa del
 
-1 I lavoratori particolarmente a rischio svolgono da casa le mansioni previste dal loro
+numero di casi di malattia dovuti al COVID-19, le disposizioni della legge del
+13 marzo 196437 sul lavoro relative alla durata del lavoro e del riposo sono sospese
+per tutto il periodo durante il quale la situazione straordinaria lo esige. Tuttavia, i
+datori di lavoro rimangono responsabili della tutela della salute dei loro lavoratori e
+devono, in particolare, garantire loro periodi di riposo sufficienti.38
 
-contratto di lavoro. Nel caso questo non fosse possibile, sono posti in congedo dal
-datore di lavoro con continuazione del pagamento dello stipendio.
-2 I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
-
-24
-25
+33
+34
+35
+36
+37
+38
 
 Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020
+(RU 2020 863).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 822.11
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 867).
 
-7
+9
 
 818.101.24
 
 Lotta contro le malattie
 
-Sezione 6:26 Disposizioni penali
-Art. 10d
-È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
-non si tratti di un reato più grave secondo il Codice penale27, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
+Sezione 5:39 Persone particolarmente a rischio
+Art. 10b
 
-Sezione 7: Disposizioni finali28
+Principio
+
+1 Le persone particolarmente a rischio devono restare a casa ed evitare gli assem-
+
+bramenti di persone.
+2 Sono considerate particolarmente a rischio le persone a partire dai 65 anni e le
+
+persone che soffrono in particolare delle seguenti patologie: ipertensione arteriosa,
+diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o
+terapie che indeboliscono il sistema immunitario, cancro.
+Art. 10c40
+
+Obbligo del datore di lavoro
+
+1 I datori di lavoro permettono ai lavoratori particolarmente a rischio di adempiere
+
+da casa i loro obblighi lavorativi. Adottano provvedimenti organizzativi e tecnici
+idonei a tal fine.
+2 Se, a causa della loro natura o in mancanza di provvedimenti realizzabili, le attività
+
+lavorative possono essere svolte soltanto sul posto di lavoro usuale, i datori di lavoro
+sono obbligati a garantire, mediante idonei provvedimenti organizzativi e tecnici, il
+rispetto delle raccomandazioni della Confederazione concernenti l’igiene e il distanziamento sociale.
+3 Se non possono adempiere gli obblighi lavorativi nel quadro dei capoversi 1 e 2, i
+
+lavoratori particolarmente a rischio secondo l’articolo 10b capoverso 2 sono posti in
+congedo dal datore di lavoro con continuazione del pagamento dello stipendio.
+4 I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
+
+Sezione 6:41 Disposizioni penali
+Art. 10d
+1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
+
+non si tratti di un reato più grave secondo il Codice penale42, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
+2 È punito con la multa chiunque violi il divieto di assembramento di persone nello
+spazio pubblico di cui all’articolo 7c.43
+
+39
+40
+41
+42
+43
+
+10
+
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020
+(RU 2020 863).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+RS 311.0
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+
+Ordinanza 2 COVID-19
+
+818.101.24
+
+3 Le violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c possono essere punite con una multa disciplinare di 100 franchi
+secondo la procedura di cui alla legge del 18 marzo 201644 sulle multe disciplinari.45
+
+Sezione 7: Disposizioni finali46
 Art. 11
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 202029 sui provvedimenti per combattere il coronavirus
+L’ordinanza del 28 febbraio 202047 sui provvedimenti per combattere il coronavirus
 (COVID-19) è abrogata.
 Art. 12
 
@@ -543,24 +744,22 @@ alle ore 15.30.
 3 La presente ordinanza si applica, fatto salvo il capoverso 4, finché è necessario, al
 massimo però per la durata di sei mesi a partire dalla data di entrata in vigora. Il
 Consiglio federale la abroga totalmente o parzialmente non appena i provvedimenti
-non sono più necessari.30
-4 L’articolo 4a si applica fino al 15 giugno 2020.31
-5 ...32
-6 Gli articoli 5–9 si applicano fino al 19 aprile 2020.33
+non sono più necessari.48
+4 L’articolo 4a si applica fino al 15 giugno 2020.49
+5 ...50
+6 I provvedimenti di cui agli articoli 5–9 si applicano fino al 19 aprile 2020.51
 
-26
-27
-28
-29
-30
-31
-32
-33
+44
+45
+46
+47
+48
+49
+50
+51
 
-8
-
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-RS 311.0
+RS 314.1
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
 (RU 2020 783).
 [RU 2020 573]
@@ -569,12 +768,16 @@ Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
 Abrogato dal n. I dell’O del 16 mar. 2020, con effetto dal 17 mar. 2020 (RU 2020 783).
-Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Introdotto dal n. I dell’O del 16 mar. 2020 (RU 2020 783). Nuovo testo giusta il n. I
+dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 
-O 2 COVID-19
+11
 
 818.101.24
-Allegato 134
+
+Lotta contro le malattie
+
+Allegato 152
 (art. 2 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
@@ -583,20 +786,20 @@ Francia (traffico aereo compreso)
 Germania (traffico aereo compreso)
 Italia (traffico aereo compreso)
 Spagna (dal 19 marzo 2020, ore 00.00, traffico aereo)
-Tutti gli Stati al di fuori dell’UE/AELS (dal 19 marzo 2020, ore 00.00)
+Tutti gli Stati al di fuori dello spazio Schengen (dal 21 marzo 2020, ore 00.00)
 
-34
+52
 
-Originario allegato. Nuovo testo giusta il n. II cpv. 1 dell’O del 18 mar. 2020, in vigore
-dal 19 mar. 2020 (RU 2020 841).
+12
 
-9
+Originario allegato. Nuovo testo giusta il n. I dell’O del DFGP del 20 mar. 2020, in
+vigore dal 21 mar. 2020 (RU 2020 869).
 
 818.101.24
 
-Lotta contro le malattie
+Ordinanza 2 COVID-19
 
-Allegato 235
+Allegato 253
 (art. 4 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
@@ -616,9 +819,15 @@ Spagna: il traffico aereo proveniente dalla Spagna è canalizzato negli aeroport
 nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Spagna a destinazione di altri aerodromi doganali sono
 vietati a partire dal 19 marzo 2020, ore 00.00.
 
-35
-
-10
+53
 
 Introdotto dal n. II cpv. 2 dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
+
+13
+
+818.101.24
+
+14
+
+Lotta contro le malattie
