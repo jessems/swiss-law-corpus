@@ -5,2661 +5,1224 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
 title: "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG)"
 short: "NDG"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-494-20180301-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20200324/de/xml/fedlex-data-admin-ch-eli-cc-2017-494-20200324-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den Nachrichtendienst
-
 121
+
+Bundesgesetz<br>über den Nachrichtendienst
 
 (Nachrichtendienstgesetz, NDG)
-vom 25. September 2015 (Stand am 1. März 2018)
+
+vom 25. September 2015 (Stand am 24. März 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 54 Absatz 1 und 173 Absatz 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 20142,
+
+gestützt auf die Artikel 54 Absatz 1 und 173 Absatz 2 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 2014[^2],
+
 beschliesst:
 
-1. Kapitel:
-Allgemeine Bestimmungen und Grundsätze
-der Informationsbeschaffung
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen und Grundsätze der Informationsbeschaffung
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Dieses Gesetz regelt:
-a.
 
-die Tätigkeit des Nachrichtendienstes des Bundes (NDB);
+- a. die Tätigkeit des Nachrichtendienstes des Bundes (NDB);
+- b. die Zusammenarbeit des NDB mit anderen Behörden des Bundes, mit den Kantonen, mit dem Ausland und mit Privaten;
+- c. die politische Steuerung des NDB sowie die Kontrolle und Aufsicht über die nachrichtendienstlichen Tätigkeiten.
 
-b.
-
-die Zusammenarbeit des NDB mit anderen Behörden des Bundes, mit den
-Kantonen, mit dem Ausland und mit Privaten;
-
-c.
-
-die politische Steuerung des NDB sowie die Kontrolle und Aufsicht über die
-nachrichtendienstlichen Tätigkeiten.
-
-Art. 2
-
-Zweck
+###### Art. 2 Zweck
 
 Dieses Gesetz dient dem Schutz wichtiger Landesinteressen; es bezweckt:
-a.
 
-zur Sicherung der demokratischen und rechtsstaatlichen Grundlagen der
-Schweiz und zum Schutz der Freiheitsrechte ihrer Bevölkerung beizutragen;
+- a. zur Sicherung der demokratischen und rechtsstaatlichen Grundlagen der Schweiz und zum Schutz der Freiheitsrechte ihrer Bevölkerung beizutragen;
+- b. die Sicherheit der Bevölkerung der Schweiz sowie der Schweizerinnen und Schweizer im Ausland zu erhöhen;
+- c. die Handlungsfähigkeit der Schweiz zu unterstützen;
+- d. zur Wahrung internationaler Sicherheitsinteressen beizutragen.
 
-b.
+###### Art. 3 Wahrung weiterer wichtiger Landesinteressen
 
-die Sicherheit der Bevölkerung der Schweiz sowie der Schweizerinnen und
-Schweizer im Ausland zu erhöhen;
+Der Bundesrat kann im Falle einer schweren und unmittelbaren Bedrohung den NDB über die in Artikel 2 genannten Landesinteressen hinaus einsetzen:
 
-c.
+- a. zum Schutz der verfassungsrechtlichen Grundordnung der Schweiz;
+- b. zur Unterstützung der schweizerischen Aussenpolitik;
+- c. zum Schutz des Werk-, Wirtschafts- und Finanzplatzes Schweiz.
 
-die Handlungsfähigkeit der Schweiz zu unterstützen;
-
-d.
-
-zur Wahrung internationaler Sicherheitsinteressen beizutragen.
-
-Art. 3
-
-Wahrung weiterer wichtiger Landesinteressen
-
-Der Bundesrat kann im Falle einer schweren und unmittelbaren Bedrohung den
-NDB über die in Artikel 2 genannten Landesinteressen hinaus einsetzen:
-a.
-
-zum Schutz der verfassungsrechtlichen Grundordnung der Schweiz;
-
-AS 2017 4095
-1
-SR 101
-2
-BBl 2014 2105
-
-1
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-b.
-
-zur Unterstützung der schweizerischen Aussenpolitik;
-
-c.
-
-zum Schutz des Werk-, Wirtschafts- und Finanzplatzes Schweiz.
-
-Art. 4
-
-Verpflichtete Behörden und Personen
+###### Art. 4 Verpflichtete Behörden und Personen
 
 Dieses Gesetz gilt für folgende Behörden und Personen:
-a.
 
-Behörden des Bundes und der Kantone, die mit dem Vollzug der nachrichtendienstlichen Tätigkeiten beauftragt sind;
+- a. Behörden des Bundes und der Kantone, die mit dem Vollzug der nachrichtendienstlichen Tätigkeiten beauftragt sind;
+- b. Behörden des Bundes und der Kantone sowie Organisationen und Personen des öffentlichen oder privaten Rechts, die über nachrichtendienstlich relevante Informationen verfügen;
+- c. Private, die nach diesem Gesetz zur Weitergabe nachrichtendienstlich relevanter Informationen verpflichtet sind.
 
-b.
+###### Art. 5 Grundsätze der Informationsbeschaffung
 
-Behörden des Bundes und der Kantone sowie Organisationen und Personen
-des öffentlichen oder privaten Rechts, die über nachrichtendienstlich relevante Informationen verfügen;
+<sup>1</sup> Der NDB beschafft zur Erfüllung seiner Aufgaben Informationen aus öffentlich und nicht öffentlich zugänglichen Informationsquellen.
 
-c.
+<sup>2</sup> Er bedient sich dazu genehmigungsfreier und genehmigungspflichtiger Beschaffungsmassnahmen.
 
-Private, die nach diesem Gesetz zur Weitergabe nachrichtendienstlich relevanter Informationen verpflichtet sind.
+<sup>3</sup>
 
-Art. 5
+Er wählt jeweils die Beschaffungsmassnahme, die:
 
-Grundsätze der Informationsbeschaffung
+- a. am besten geeignet und notwendig ist, um ein bestimmtes Beschaffungsziel zu erreichen; und
+- b. am wenigsten in die Grundrechte der betroffenen Personen eingreift.
 
-1 Der NDB beschafft zur Erfüllung seiner Aufgaben Informationen aus öffentlich
+<sup>4</sup> Er kann Personendaten beschaffen, ohne dass dies für die betroffenen Personen erkennbar ist.
 
-und nicht öffentlich zugänglichen Informationsquellen.
-2 Er bedient sich dazu genehmigungsfreier und genehmigungspflichtiger Beschaf-
+<sup>5</sup> Er beschafft und bearbeitet keine Informationen über die politische Betätigung und über die Ausübung der Meinungs-, Versammlungs- oder Vereinigungsfreiheit in der Schweiz.
 
-fungsmassnahmen.
-3 Er wählt jeweils die Beschaffungsmassnahme, die:
+<sup>6</sup> Er kann Informationen nach Absatz 5 über eine Organisation oder Person ausnahmsweise beschaffen und personenbezogen erschliessen, wenn konkrete Anhaltspunkte vorliegen, dass diese ihre Rechte ausübt, um terroristische, verbotene nachrichtendienstliche oder gewalttätig-extremistische Tätigkeiten vorzubereiten oder durchzuführen.
 
-a.
+<sup>7</sup> Er löscht personenbezogen erschlossene Daten, sobald Tätigkeiten nach Absatz 6 ausgeschlossen werden können, spätestens aber ein Jahr nach der Erschliessung, sofern die Tätigkeiten bis zu diesem Zeitpunkt nicht erwiesen sind.
 
-am besten geeignet und notwendig ist, um ein bestimmtes Beschaffungsziel
-zu erreichen; und
+<sup>8</sup> Er kann über Organisationen und Gruppierungen auf der Beobachtungsliste nach Artikel 72 oder deren Exponentinnen und Exponenten auch Informationen nach Absatz 5 beschaffen und bearbeiten, wenn damit die Bedrohungen, die von diesen Organisationen und Gruppierungen ausgehen, beurteilt werden können.
 
-b.
+# 2. Kapitel: Aufgaben und Zusammenarbeit des NDB
 
-am wenigsten in die Grundrechte der betroffenen Personen eingreift.
+## 1. Abschnitt: Aufgaben, Schutz- und Sicherheitsmassnahmen sowie Bewaffnung
 
-4 Er kann Personendaten beschaffen, ohne dass dies für die betroffenen Personen
+###### Art. 6 Aufgaben des NDB
 
-erkennbar ist.
-5 Er beschafft und bearbeitet keine Informationen über die politische Betätigung und
+<sup>1</sup>
 
-über die Ausübung der Meinungs-, Versammlungs- oder Vereinigungsfreiheit in der
-Schweiz.
-6 Er kann Informationen nach Absatz 5 über eine Organisation oder Person aus-
+Die Informationsbeschaffung und -bearbeitung des NDB dient:
 
-nahmsweise beschaffen und personenbezogen erschliessen, wenn konkrete Anhaltspunkte vorliegen, dass diese ihre Rechte ausübt, um terroristische, verbotene nachrichtendienstliche oder gewalttätig-extremistische Tätigkeiten vorzubereiten oder
-durchzuführen.
-7 Er löscht personenbezogen erschlossene Daten, sobald Tätigkeiten nach Absatz 6
+- a.
+  dem frühzeitigen Erkennen und Verhindern von Bedrohungen der inneren oder äusseren Sicherheit, die ausgehen von:
+  - 1. Terrorismus,
+  - 2. verbotenem Nachrichtendienst,
+  - 3. der Weiterverbreitung nuklearer, biologischer oder chemischer Waffen, einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser Waffen notwendigen zivil und militärisch verwendbaren Güter und Technologien (NBC-Proliferation) oder dem illegalen Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern,
+  - 4. Angriffen auf Informations-, Kommunikations-, Energie-, Transport- und weitere Infrastrukturen, die für das Funktionieren von Gesellschaft, Wirtschaft und Staat unerlässlich sind (kritische Infrastrukturen),
+  - 5. gewalttätigem Extremismus;
+- b. zur Feststellung, Beobachtung und Beurteilung von sicherheitspolitisch bedeutsamen Vorgängen im Ausland;
+- c. zur Wahrung der Handlungsfähigkeit der Schweiz;
+- d. zur Wahrung weiterer wichtiger Landesinteressen nach Artikel 3, wenn dafür ein konkreter Auftrag des Bundesrates vorliegt.
 
-ausgeschlossen werden können, spätestens aber ein Jahr nach der Erschliessung,
-sofern die Tätigkeiten bis zu diesem Zeitpunkt nicht erwiesen sind.
-8 Er kann über Organisationen und Gruppierungen auf der Beobachtungsliste nach
+<sup>2</sup> Der NDB beurteilt die Bedrohungslage und orientiert die betroffenen Bundesstellen und kantonalen Vollzugsbehörden laufend über allfällige Bedrohungen sowie über die getroffenen und geplanten Massnahmen nach diesem Gesetz. Bei Bedarf alarmiert er die zuständigen staatlichen Stellen.
 
-Artikel 72 oder deren Exponentinnen und Exponenten auch Informationen nach
-Absatz 5 beschaffen und bearbeiten, wenn damit die Bedrohungen, die von diesen
-Organisationen und Gruppierungen ausgehen, beurteilt werden können.
+<sup>3</sup> Er informiert andere Dienststellen des Bundes und der Kantone unter Wahrung des Quellenschutzes über Vorgänge und Erkenntnisse, welche die gesetzlichen Aufgaben dieser Stellen bei der Wahrung der inneren oder äusseren Sicherheit betreffen.
 
-2
+<sup>4</sup> Er pflegt die nachrichtendienstlichen Beziehungen der Schweiz mit ausländischen Dienststellen.
 
-Nachrichtendienstgesetz
+<sup>5</sup> Er stellt die nachrichtendienstliche Frühwarnung zum Schutz von kritischen Infrastrukturen sicher.
 
-121
+<sup>6</sup> Er führt Programme zur Information und Sensibilisierung betreffend Bedrohungen der inneren oder äusseren Sicherheit durch.
 
-2. Kapitel: Aufgaben und Zusammenarbeit des NDB
-1. Abschnitt:
-Aufgaben, Schutz- und Sicherheitsmassnahmen sowie Bewaffnung
-Art. 6
+<sup>7</sup> Er schützt seine Mitarbeiterinnen und Mitarbeiter, seine Einrichtungen, seine Quellen und die von ihm bearbeiteten Daten.
 
-Aufgaben des NDB
+###### Art. 7 Schutz- und Sicherheitsmassnahmen
 
-1 Die Informationsbeschaffung und -bearbeitung des NDB dient:
+<sup>1</sup>
 
-a.
+Der NDB trifft Massnahmen, um den Schutz und die Sicherheit seiner Mitarbeiterinnen und Mitarbeiter, seiner Einrichtungen und der von ihm bearbeiteten Daten zu gewährleisten. Er kann dazu:
 
-dem frühzeitigen Erkennen und Verhindern von Bedrohungen der inneren
-oder äusseren Sicherheit, die ausgehen von:
-1. Terrorismus,
-2. verbotenem Nachrichtendienst,
-3. der Weiterverbreitung nuklearer, biologischer oder chemischer Waffen,
-einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser
-Waffen notwendigen zivil und militärisch verwendbaren Güter und
-Technologien (NBC-Proliferation) oder dem illegalen Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern,
-4. Angriffen auf Informations-, Kommunikations-, Energie-, Transportund weitere Infrastrukturen, die für das Funktionieren von Gesellschaft,
-Wirtschaft und Staat unerlässlich sind (kritische Infrastrukturen),
-5. gewalttätigem Extremismus;
+- a.
+  in seinen Räumlichkeiten Taschen- und Personenkontrollen durchführen bei:
+  - 1. Mitarbeiterinnen und Mitarbeitern des NDB,
+  - 2. befristet für den NDB tätigen Personen,
+  - 3. Mitarbeiterinnen und Mitarbeitern von Unternehmen, die Dienstleistungen zugunsten des NDB in seinen Räumlichkeiten erbringen;
+- b. Raumkontrollen in den Einrichtungen des NDB durchführen, um zu überprüfen, ob die Vorschriften zum Schutz klassifizierter Informationen eingehalten werden;
+- c. Archiv-, Tresor- und Lagerräume sowie die Zutrittszonen zu den Räumlichkeiten des NDB mit Bildübertragungs- und Bildaufzeichnungsgeräten überwachen;
+- d. in Räumlichkeiten, die von ihm genutzt werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1<sup>ter</sup> des Fernmeldegesetzes vom 30. April 1997[^3] betreiben.
 
-b.
+<sup>2</sup> Der NDB betreibt ein gesichertes Computernetzwerk für seine Informationssysteme, die besonders gegen Zugriffe Unbefugter geschützt werden müssen.
 
-zur Feststellung, Beobachtung und Beurteilung von sicherheitspolitisch bedeutsamen Vorgängen im Ausland;
+###### Art. 8 Bewaffnung
 
-c.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB können für den Einsatz im Inland mit Waffen ausgestattet werden, wenn sie im Rahmen ihrer dienstlichen Funktion und Aufgabe besonderen Gefährdungen ausgesetzt sind.
 
-zur Wahrung der Handlungsfähigkeit der Schweiz;
+<sup>2</sup> Bewaffnete Mitarbeiterinnen und Mitarbeiter dürfen ihre Waffe nur in Fällen von Notwehr oder Notstand und nur in einer den Umständen angemessenen Weise einsetzen.
 
-d.
+<sup>3</sup> Der Bundesrat bestimmt die Kategorien von waffentragenden Mitarbeiterinnen und Mitarbeitern sowie deren Ausbildung.
 
-zur Wahrung weiterer wichtiger Landesinteressen nach Artikel 3, wenn dafür ein konkreter Auftrag des Bundesrates vorliegt.
+## 2. Abschnitt: Zusammenarbeit
 
-2 Der NDB beurteilt die Bedrohungslage und orientiert die betroffenen Bundesstel-
+###### Art. 9 Kantonale Vollzugsbehörden
 
-len und kantonalen Vollzugsbehörden laufend über allfällige Bedrohungen sowie
-über die getroffenen und geplanten Massnahmen nach diesem Gesetz. Bei Bedarf
-alarmiert er die zuständigen staatlichen Stellen.
-3 Er informiert andere Dienststellen des Bundes und der Kantone unter Wahrung des
+<sup>1</sup> Jeder Kanton bestimmt eine Behörde, die zum Vollzug dieses Gesetzes mit dem NDB zusammenarbeitet (kantonale Vollzugsbehörde). Er sorgt dafür, dass diese die Aufträge des NDB ohne Verzug durchführen kann.
 
-Quellenschutzes über Vorgänge und Erkenntnisse, welche die gesetzlichen Aufgaben dieser Stellen bei der Wahrung der inneren oder äusseren Sicherheit betreffen.
-4 Er pflegt die nachrichtendienstlichen Beziehungen der Schweiz mit ausländischen
+<sup>2</sup> Der NDB erteilt Aufträge an die kantonalen Vollzugsbehörden schriftlich; in dringenden Fällen kann er Aufträge mündlich erteilen und nachträglich schriftlich bestätigen.
 
-Dienststellen.
-5 Er stellt die nachrichtendienstliche Frühwarnung zum Schutz von kritischen Infra-
+###### Art. 10 Information der Kantone
 
-strukturen sicher.
-6 Er führt Programme zur Information und Sensibilisierung betreffend Bedrohungen
+<sup>1</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) informiert die interkantonalen Regierungskonferenzen regelmässig sowie bei besonderen Ereignissen über die Beurteilung der Bedrohungslage.
 
-der inneren oder äusseren Sicherheit durch.
-7 Er
+<sup>2</sup> Der NDB informiert die kantonalen Vollzugsbehörden über Vorgänge, die deren Aufgabenvollzug betreffen.
 
-schützt seine Mitarbeiterinnen und Mitarbeiter, seine Einrichtungen, seine
-Quellen und die von ihm bearbeiteten Daten.
+###### Art. 11 Zusammenarbeit mit der Armee
 
-3
+<sup>1</sup> Der NDB informiert die zuständigen Stellen des Nachrichtendienstes der Armee und des Dienstes für militärische Sicherheit über Vorgänge, die deren Aufgabenvollzug betreffen.
 
-121
+<sup>2</sup> Er kann im Bereich der internationalen militärischen Kontakte mit den zuständigen Stellen der Armee zusammenarbeiten, diese um Auskunft ersuchen und ihnen Aufträge für die internationale Zusammenarbeit erteilen.
 
-Sicherheit der Eidgenossenschaft
+<sup>3</sup>
 
-Art. 7
+Der Bundesrat regelt:
 
-Schutz- und Sicherheitsmassnahmen
+- a. die Zusammenarbeit und den Informationsaustausch zwischen dem NDB und den zuständigen Stellen des Nachrichtendienstes der Armee;
+- b. die Aufgabenteilung zwischen dem NDB und dem Dienst für militärische Sicherheit während eines Friedensförderungs-, Assistenz- oder Aktivdienstes.
 
-1 Der NDB trifft Massnahmen, um den Schutz und die Sicherheit seiner Mitarbeite-
+###### Art. 12 Zusammenarbeit mit dem Ausland
 
-rinnen und Mitarbeiter, seiner Einrichtungen und der von ihm bearbeiteten Daten zu
-gewährleisten. Er kann dazu:
-a.
+<sup>1</sup>
 
-in seinen Räumlichkeiten Taschen- und Personenkontrollen durchführen bei:
-1. Mitarbeiterinnen und Mitarbeitern des NDB,
-2. befristet für den NDB tätigen Personen,
-3. Mitarbeiterinnen und Mitarbeitern von Unternehmen, die Dienstleistungen zugunsten des NDB in seinen Räumlichkeiten erbringen;
+Der NDB kann im Rahmen von Artikel 70 Absatz 1 Buchstabe f zum Vollzug dieses Gesetzes mit ausländischen Nachrichtendiensten und Sicherheitsbehörden zusammenarbeiten, indem er:
 
-b.
+- a. sachdienliche Informationen entgegennimmt oder weiterleitet;
+- b. gemeinsame Fachgespräche und Tagungen durchführt;
+- c. gemeinsame Tätigkeiten zur Beschaffung und Auswertung von Informationen sowie zur Beurteilung der Bedrohungslage durchführt;
+- d. für den ersuchenden Staat Informationen beschafft und weitergibt zur Beurteilung, ob eine Person an klassifizierten Projekten des Auslands im Bereich der inneren oder äusseren Sicherheit mitwirken oder Zugang zu klassifizierten Informationen, Materialien oder Anlagen des Auslands erhalten kann;
+- e. sich im Rahmen von Artikel 70 Absatz 3 an internationalen automatisierten Informationssystemen beteiligt.
 
-Raumkontrollen in den Einrichtungen des NDB durchführen, um zu überprüfen, ob die Vorschriften zum Schutz klassifizierter Informationen eingehalten werden;
+<sup>2</sup> Er kann im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) zur Förderung von internationalen Kontakten Mitarbeiterinnen und Mitarbeiter in den schweizerischen Vertretungen im Ausland einsetzen. Diese arbeiten zum Vollzug dieses Gesetzes direkt mit den zuständigen Behörden des Empfangsstaates und von Drittstaaten zusammen.
 
-c.
+<sup>3</sup> Die Zusammenarbeit mit ausländischen Nachrichtendiensten zur Erfüllung von nachrichtendienstlichen Aufgaben nach diesem Gesetz ist Sache des NDB.
 
-Archiv-, Tresor- und Lagerräume sowie die Zutrittszonen zu den Räumlichkeiten des NDB mit Bildübertragungs- und Bildaufzeichnungsgeräten überwachen;
+<sup>4</sup> Die Kantone können für Sicherheitsfragen im Grenzgebiet mit den dafür zuständigen ausländischen Polizeibehörden zusammenarbeiten.
 
-d.
+# 3. Kapitel: Informationsbeschaffung
 
-in Räumlichkeiten, die von ihm genutzt werden, störende Fernmeldeanlagen
-nach Artikel 34 Absatz 1ter des Fernmeldegesetzes vom 30. April 19973 betreiben.
+## 1. Abschnitt: Genehmigungsfreie Beschaffungsmassnahmen
 
-2 Der
-
-NDB betreibt ein gesichertes Computernetzwerk für seine Informationssysteme, die besonders gegen Zugriffe Unbefugter geschützt werden müssen.
-Art. 8
-
-Bewaffnung
-
-1 Die Mitarbeiterinnen und Mitarbeiter des NDB können für den Einsatz im Inland
-
-mit Waffen ausgestattet werden, wenn sie im Rahmen ihrer dienstlichen Funktion
-und Aufgabe besonderen Gefährdungen ausgesetzt sind.
-2 Bewaffnete Mitarbeiterinnen und Mitarbeiter dürfen ihre Waffe nur in Fällen von
-Notwehr oder Notstand und nur in einer den Umständen angemessenen Weise
-einsetzen.
-3 Der Bundesrat bestimmt die Kategorien von waffentragenden Mitarbeiterinnen und
-Mitarbeitern sowie deren Ausbildung.
-
-2. Abschnitt: Zusammenarbeit
-Art. 9
-
-Kantonale Vollzugsbehörden
-
-1 Jeder Kanton bestimmt eine Behörde, die zum Vollzug dieses Gesetzes mit dem
-
-NDB zusammenarbeitet (kantonale Vollzugsbehörde). Er sorgt dafür, dass diese die
-Aufträge des NDB ohne Verzug durchführen kann.
-
-3
-
-4
-
-SR 784.10
-
-Nachrichtendienstgesetz
-
-121
-
-2 Der
-
-NDB erteilt Aufträge an die kantonalen Vollzugsbehörden schriftlich; in
-dringenden Fällen kann er Aufträge mündlich erteilen und nachträglich schriftlich
-bestätigen.
-Art. 10
-
-Information der Kantone
-
-1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-(VBS) informiert die interkantonalen Regierungskonferenzen regelmässig sowie bei
-besonderen Ereignissen über die Beurteilung der Bedrohungslage.
-2 Der NDB informiert die kantonalen Vollzugsbehörden über Vorgänge, die deren
-
-Aufgabenvollzug betreffen.
-Art. 11
-
-Zusammenarbeit mit der Armee
-
-1 Der NDB informiert die zuständigen Stellen des Nachrichtendienstes der Armee
-
-und des Dienstes für militärische Sicherheit über Vorgänge, die deren Aufgabenvollzug betreffen.
-2 Er kann im Bereich der internationalen militärischen Kontakte mit den zuständigen
-
-Stellen der Armee zusammenarbeiten, diese um Auskunft ersuchen und ihnen Aufträge für die internationale Zusammenarbeit erteilen.
-3 Der Bundesrat regelt:
-
-a.
-
-die Zusammenarbeit und den Informationsaustausch zwischen dem NDB
-und den zuständigen Stellen des Nachrichtendienstes der Armee;
-
-b.
-
-die Aufgabenteilung zwischen dem NDB und dem Dienst für militärische
-Sicherheit während eines Friedensförderungs-, Assistenz- oder Aktivdienstes.
-
-Art. 12
-
-Zusammenarbeit mit dem Ausland
-
-1 Der NDB kann im Rahmen von Artikel 70 Absatz 1 Buchstabe f zum Vollzug
-
-dieses Gesetzes mit ausländischen Nachrichtendiensten und Sicherheitsbehörden
-zusammenarbeiten, indem er:
-a.
-
-sachdienliche Informationen entgegennimmt oder weiterleitet;
-
-b.
-
-gemeinsame Fachgespräche und Tagungen durchführt;
-
-c.
-
-gemeinsame Tätigkeiten zur Beschaffung und Auswertung von Informationen sowie zur Beurteilung der Bedrohungslage durchführt;
-
-d.
-
-für den ersuchenden Staat Informationen beschafft und weitergibt zur Beurteilung, ob eine Person an klassifizierten Projekten des Auslands im Bereich
-der inneren oder äusseren Sicherheit mitwirken oder Zugang zu klassifizierten Informationen, Materialien oder Anlagen des Auslands erhalten kann;
-
-e.
-
-sich im Rahmen von Artikel 70 Absatz 3 an internationalen automatisierten
-Informationssystemen beteiligt.
-
-2 Er kann im Einvernehmen mit dem Eidgenössischen Departement für auswärtige
-
-Angelegenheiten (EDA) zur Förderung von internationalen Kontakten Mitarbeite5
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-rinnen und Mitarbeiter in den schweizerischen Vertretungen im Ausland einsetzen.
-Diese arbeiten zum Vollzug dieses Gesetzes direkt mit den zuständigen Behörden
-des Empfangsstaates und von Drittstaaten zusammen.
-3 Die Zusammenarbeit mit ausländischen Nachrichtendiensten zur Erfüllung von
-
-nachrichtendienstlichen Aufgaben nach diesem Gesetz ist Sache des NDB.
-4 Die Kantone können für Sicherheitsfragen im Grenzgebiet mit den dafür zuständi-
-
-gen ausländischen Polizeibehörden zusammenarbeiten.
-
-3. Kapitel: Informationsbeschaffung
-1. Abschnitt: Genehmigungsfreie Beschaffungsmassnahmen
-Art. 13
-
-Öffentliche Informationsquellen
+###### Art. 13 Öffentliche Informationsquellen
 
 Öffentliche Informationsquellen sind namentlich:
-a.
 
-öffentlich zugängliche Medien;
+- a. öffentlich zugängliche Medien;
+- b. öffentlich zugängliche Register von Behörden des Bundes und der Kantone;
+- c. von Privaten öffentlich zugänglich gemachte Datensammlungen;
+- d. in der Öffentlichkeit vorgetragene Äusserungen.
 
-b.
+###### Art. 14 Beobachtungen an öffentlichen und allgemein zugänglichen Orten
 
-öffentlich zugängliche Register von Behörden des Bundes und der Kantone;
+<sup>1</sup> Der NDB kann Vorgänge und Einrichtungen an öffentlichen und allgemein zugänglichen Orten beobachten und in Bild und Ton festhalten. Er kann dazu Fluggeräte und Satelliten einsetzen.
 
-c.
+<sup>2</sup> Das Beobachten und Festhalten in Bild und Ton von Vorgängen und Einrichtungen, die der geschützten Privatsphäre zuzurechnen sind, ist nicht zulässig. Aufnahmen in Bild und Ton, die der geschützten Privatsphäre zuzurechnen sind, die aber aus technischen Gründen nicht verhindert werden können, sind umgehend zu vernichten.
 
-von Privaten öffentlich zugänglich gemachte Datensammlungen;
+###### Art. 15 Menschliche Quellen
 
-d.
+<sup>1</sup>
 
-in der Öffentlichkeit vorgetragene Äusserungen.
+Menschliche Quellen sind Personen, die:
 
-Art. 14
+- a. dem NDB Informationen oder Erkenntnisse mitteilen;
+- b. für den NDB Dienstleistungen erbringen, die der Aufgabenerfüllung nach diesem Gesetz dienen;
+- c. den NDB bei der Beschaffung von Informationen unterstützen.
 
-Beobachtungen an öffentlichen und allgemein zugänglichen Orten
+<sup>2</sup> Der NDB kann menschliche Quellen für ihre Tätigkeit angemessen entschädigen. Sofern es für den Quellenschutz oder die weitere Informationsbeschaffung notwendig ist, gelten diese Entschädigungen weder als steuerbares Einkommen noch als Einkommen im Sinne des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung.
 
-1 Der NDB kann Vorgänge und Einrichtungen an öffentlichen und allgemein zu-
+<sup>3</sup> Der NDB trifft die notwendigen Massnahmen zum Schutz von Leib und Leben der menschlichen Quellen. Die Massnahmen können auch zugunsten von Personen getroffen werden, die den menschlichen Quellen nahestehen.
 
-gänglichen Orten beobachten und in Bild und Ton festhalten. Er kann dazu Fluggeräte und Satelliten einsetzen.
-2 Das Beobachten und Festhalten in Bild und Ton von Vorgängen und Einrichtun-
+<sup>4</sup> Die Vorsteherin oder der Vorsteher des VBS kann im Einzelfall den NDB ermächtigen, menschliche Quellen nach Beendigung der Zusammenarbeit mit einer Legende oder einer Tarnidentität auszustatten, wenn dies zum Schutz von Leib und Leben der Betroffenen notwendig ist.
 
-gen, die der geschützten Privatsphäre zuzurechnen sind, ist nicht zulässig. Aufnahmen in Bild und Ton, die der geschützten Privatsphäre zuzurechnen sind, die aber
-aus technischen Gründen nicht verhindert werden können, sind umgehend zu vernichten.
-Art. 15
+<sup>5</sup> Die Massnahmen nach den Absätzen 3 und 4 sind auf den Zeitraum der konkreten Gefährdung begrenzt. Ausnahmsweise kann von einer zeitlichen Begrenzung abgesehen oder eine zeitlich begrenzte Massnahme in eine unbegrenzte umgewandelt werden, wenn die Risiken für die Betroffenen besonders gross sind und damit gerechnet werden muss, dass sie fortbestehen.
 
-Menschliche Quellen
+###### Art. 16 Personen- undSachfahndungsausschreibungen
 
-1 Menschliche Quellen sind Personen, die:
+<sup>1</sup> Der NDB kann im automatisierten Polizeifahndungssystem nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^5] über die polizeilichen Informationssysteme des Bundes (BPI) sowie im nationalen Teil des Schengener Informationssystems nach Artikel 16 Absatz 2 BPI Personen und Fahrzeuge ausschreiben lassen.
 
-a.
+<sup>2</sup>
 
-dem NDB Informationen oder Erkenntnisse mitteilen;
+Die Ausschreibung einer Person oder eines Fahrzeugs ist nur zulässig, wenn begründete Anhaltspunkte vorliegen, dass:
 
-b.
+- a. von der betreffenden Person eine konkrete Bedrohung für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a ausgeht;
+- b. das Fahrzeug von einer Person im Sinne von Buchstabe a benutzt wird;
+- c. das Fahrzeug für eine anderweitige konkrete Bedrohung für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a benutzt wird;
+- d. das Feststellen des Aufenthalts einer Person oder eines Fahrzeugs notwendig ist, um weitere wichtige Landesinteressen nach Artikel 3 zu wahren.
 
-für den NDB Dienstleistungen erbringen, die der Aufgabenerfüllung nach
-diesem Gesetz dienen;
+<sup>3</sup> Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Drittperson zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)[^6] genannten Berufsgruppen angehört.
 
-c.
+## 2. Abschnitt: Legendierungen und Tarnidentitäten
 
-den NDB bei der Beschaffung von Informationen unterstützen.
+###### Art. 17 Legendierungen
 
-2 Der NDB kann menschliche Quellen für ihre Tätigkeit angemessen entschädigen.
+<sup>1</sup> Die Direktorin oder der Direktor des NDB kann bewilligen, dass Mitarbeiterinnen und Mitarbeiter des NDB mit einer Legende ausgestattet werden, damit deren Zugehörigkeit zum NDB nicht erkennbar ist.
 
-Sofern es für den Quellenschutz oder die weitere Informationsbeschaffung notwendig ist, gelten diese Entschädigungen weder als steuerbares Einkommen noch als
+<sup>2</sup> Sie oder er kann zudem in Absprache oder auf Antrag eines Kantons bewilligen, dass auch Angehörige der kantonalen Vollzugsbehörden vom NDB mit einer Legende ausgestattet werden.
 
-6
+<sup>3</sup> Zum Aufbau und zur Aufrechterhaltung einer Legende kann der NDB Urkunden herstellen oder verändern. Die zuständigen eidgenössischen, kantonalen und kommunalen Behörden sind zur Zusammenarbeit mit dem NDB verpflichtet.
 
-Nachrichtendienstgesetz
+<sup>4</sup> Die Direktorin oder der Direktor des NDB erstattet der Vorsteherin oder dem Vorsteher des VBS jährlich Bericht über die Handhabung der Legendierungen.
 
-121
+<sup>5</sup> Das Verschleiern der Zugehörigkeit zum NDB oder zu einer kantonalen Vollzugsbehörde, ohne eigens dafür hergestellte oder veränderte Urkunden zu verwenden, bedarf keiner besonderen Bewilligung.
 
-Einkommen im Sinne des Bundesgesetzes vom 20. Dezember 19464 über die Altersund Hinterlassenenversicherung.
-3 Der NDB trifft die notwendigen Massnahmen zum Schutz von Leib und Leben der
+###### Art. 18 Tarnidentitäten
 
-menschlichen Quellen. Die Massnahmen können auch zugunsten von Personen
-getroffen werden, die den menschlichen Quellen nahestehen.
-4 Die Vorsteherin oder der Vorsteher des VBS kann im Einzelfall den NDB ermäch-
+<sup>1</sup>
 
-tigen, menschliche Quellen nach Beendigung der Zusammenarbeit mit einer Legende oder einer Tarnidentität auszustatten, wenn dies zum Schutz von Leib und Leben
-der Betroffenen notwendig ist.
-5 Die Massnahmen nach den Absätzen 3 und 4 sind auf den Zeitraum der konkreten
+Die Vorsteherin oder der Vorsteher des VBS kann bewilligen, dass die folgenden Personen mit einer Tarnidentität ausgestattet werden, die ihnen eine Identität verleiht, die von der wahren Identität abweicht, um ihre Sicherheit oder die Informationsbeschaffung zu gewährleisten:
 
-Gefährdung begrenzt. Ausnahmsweise kann von einer zeitlichen Begrenzung abgesehen oder eine zeitlich begrenzte Massnahme in eine unbegrenzte umgewandelt
-werden, wenn die Risiken für die Betroffenen besonders gross sind und damit gerechnet werden muss, dass sie fortbestehen.
-Art. 16
+- a. Mitarbeiterinnen und Mitarbeiter des NDB;
+- b. im Bundesauftrag tätige Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden in Absprache oder auf Antrag des Kantons;
+- c. menschliche Quellen im Rahmen einer bestimmten Operation.
 
-Personen- und Sachfahndungsausschreibungen
+<sup>2</sup>
 
-1 Der NDB kann im automatisierten Polizeifahndungssystem nach Artikel 15 Ab-
+Die Tarnidentität kann so lange verwendet werden, wie dies zur Gewährleistung der Sicherheit der betreffenden Person oder zur Gewährleistung der Informationsbeschaffung notwendig ist. Die Verwendung ist befristet:
 
-satz 1 des Bundesgesetzes vom 13. Juni 20085 über die polizeilichen Informationssysteme des Bundes (BPI) sowie im nationalen Teil des Schengener Informationssystems nach Artikel 16 Absatz 2 BPI Personen und Fahrzeuge ausschreiben
-lassen.
-2 Die Ausschreibung einer Person oder eines Fahrzeugs ist nur zulässig, wenn be-
+- a. für Mitarbeiterinnen und Mitarbeiter des NDB oder der Sicherheitsorgane der Kantone: auf höchstens fünf Jahre; die Frist kann bei Bedarf jeweils um höchstens drei weitere Jahre verlängert werden;
+- b. für menschliche Quellen: auf höchstens zwölf Monate; die Frist kann bei Bedarf jeweils um höchstens zwölf weitere Monate verlängert werden.
 
-gründete Anhaltspunkte vorliegen, dass:
-a.
+<sup>3</sup>
 
-von der betreffenden Person eine konkrete Bedrohung für die innere oder
-äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a ausgeht;
+Die Verwendung einer Tarnidentität zur Informationsbeschaffung ist nur gestattet, wenn diese einen Aufgabenbereich nach Artikel 6 Absatz 1 betrifft und:
 
-b.
+- a. die Informationsbeschaffung ohne Tarnidentität erfolglos geblieben ist, ohne den Einsatz der Tarnidentität aussichtslos wäre oder unverhältnismässig erschwert würde; oder
+- b. ein bedeutsames Rechtsgut wie Leib und Leben oder körperliche Unversehrtheit der mit der Informationsbeschaffung befassten Person oder einer ihr nahestehenden Person bedroht ist.
 
-das Fahrzeug von einer Person im Sinne von Buchstabe a benutzt wird;
+<sup>4</sup> Zum Aufbau und zur Aufrechterhaltung von Tarnidentitäten kann der NDB Ausweisschriften, Urkunden und weitere Unterlagen sowie personenbezogene Angaben herstellen oder verändern. Die zuständigen eidgenössischen, kantonalen und kommunalen Behörden sind zur Zusammenarbeit mit dem NDB verpflichtet.
 
-c.
+<sup>5</sup> Der NDB trifft die erforderlichen Massnahmen zum Schutz vor Enttarnung.
 
-das Fahrzeug für eine anderweitige konkrete Bedrohung für die innere oder
-äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a benutzt wird;
+## 3. Abschnitt: Auskunfts- und Meldepflichten
 
-d.
+###### Art. 19 Auskunftspflicht bei einer konkreten Bedrohung
 
-das Feststellen des Aufenthalts einer Person oder eines Fahrzeugs notwendig
-ist, um weitere wichtige Landesinteressen nach Artikel 3 zu wahren.
+<sup>1</sup> Behörden des Bundes und der Kantone sowie Organisationen, denen der Bund oder die Kantone die Erfüllung öffentlicher Aufgaben übertragen haben, sind verpflichtet, dem NDB im Einzelfall, auf begründetes Ersuchen hin, die Auskünfte zu erteilen, die zum Erkennen oder Abwehren einer konkreten Bedrohung der inneren oder äusseren Sicherheit oder zur Wahrung weiterer wichtiger Landesinteressen nach Artikel 3 notwendig sind.
 
-3 Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Dritt-
+<sup>2</sup>
 
-person zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)6 genannten Berufsgruppen angehört.
+Eine konkrete Bedrohung der inneren oder äusseren Sicherheit ist gegeben, wenn ein bedeutendes Rechtsgut wie Leib und Leben oder die Freiheit von Personen oder der Bestand und das Funktionieren des Staates betroffen ist und die Bedrohung ausgeht von:
 
-4
-5
-6
+- a. terroristischen Aktivitäten im Sinne von Bestrebungen zur Beeinflussung oder Veränderung der staatlichen Ordnung, die durch Begehung oder Androhung von schweren Straftaten oder mit der Verbreitung von Furcht und Schrecken verwirklicht oder begünstigt werden sollen;
+- b. verbotenem Nachrichtendienst nach den Artikeln 272–274 und 301 des Strafgesetzbuchs (StGB)[^7] sowie den Artikeln 86 und 93 des Militärstrafgesetzes vom 13. Juni 1927[^8];
+- c. NBC-Proliferation oder illegalem Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern;
+- d. einem Angriff auf eine kritische Infrastruktur; oder
+- e. gewalttätig-extremistischen Aktivitäten im Sinne von Bestrebungen von Organisationen, welche die demokratischen und rechtsstaatlichen Grundlagen ablehnen und zum Erreichen ihrer Ziele Gewalttaten verüben, fördern oder befürworten.
 
-SR 831.10
-SR 361
-SR 312.0
+<sup>3</sup> Die Behörden und Organisationen nach Absatz 1 sind verpflichtet, gegenüber Dritten über das Ersuchen und die allfällige Auskunft Stillschweigen zu bewahren. Ausgenommen ist die Information von vorgesetzten Stellen und Aufsichtsorganen.
 
-7
+<sup>4</sup> Sie können unaufgefordert Meldung erstatten, wenn sie eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Absatz 2 feststellen.
 
-121
+<sup>5</sup> Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünften verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^9] erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
 
-Sicherheit der Eidgenossenschaft
+###### Art. 20 Besondere Auskunfts- und Meldepflicht
 
-2. Abschnitt: Legendierungen und Tarnidentitäten
-Art. 17
+<sup>1</sup>
 
-Legendierungen
+Die folgenden Behörden sind verpflichtet, dem NDB zur Erfüllung seiner Aufgaben Auskunft zu erteilen:
 
-1 Die Direktorin oder der Direktor des NDB kann bewilligen, dass Mitarbeiterinnen
+- a. Gerichte, Strafverfolgungsbehörden sowie Behörden des Straf- und Massnahmenvollzugs;
+- b. Grenzwacht und Zollbehörden;
+- c. Behörden der militärischen Sicherheit, des Nachrichtendienstes der Armee und des militärischen Kontrollwesens;
+- d. Behörden des Bundes und der Kantone, die für die Einreise und den Aufenthalt von Ausländerinnen und Ausländern sowie für Asylfragen zuständig sind;
+- e. Behörden, die an sicherheitspolizeilichen Aufgaben mitwirken;
+- f. Einwohnerkontrollen;
+- g. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
+- h. Behörden, die für die Bewilligung des Verkehrs mit bestimmten Gütern zuständig sind;
+- i. Behörden, die für den Betrieb von Informatiksystemen zuständig sind;
+- j. Behörden, die zuständig sind für die Aufsicht über den Finanzmarkt und die Entgegennahme von Meldungen bei Verdacht auf Geldwäscherei in Fällen von Terrorfinanzierung und Finanzierung von NBC-Proliferationsaktivitäten nach Massgabe des Geldwäschereigesetzes vom 10. Oktober 1997[^10].
 
-und Mitarbeiter des NDB mit einer Legende ausgestattet werden, damit deren Zugehörigkeit zum NDB nicht erkennbar ist.
-2 Sie oder er kann zudem in Absprache oder auf Antrag eines Kantons bewilligen,
+<sup>2</sup> Die Behörden nach Absatz 1 sind verpflichtet, gegenüber Dritten über das Ersuchen und die allfällige Auskunft Stillschweigen zu bewahren. Ausgenommen ist die Information von vorgesetzten Stellen und Aufsichtsorganen.
 
-dass auch Angehörige der kantonalen Vollzugsbehörden vom NDB mit einer Legende ausgestattet werden.
-3 Zum Aufbau und zur Aufrechterhaltung einer Legende kann der NDB Urkunden
+<sup>3</sup> Die Behörden nach Absatz 1 erstatten unaufgefordert Meldung, wenn sie eine konkrete und schwere Bedrohung der inneren oder äusseren Sicherheit feststellen.[^11]
 
-herstellen oder verändern. Die zuständigen eidgenössischen, kantonalen und kommunalen Behörden sind zur Zusammenarbeit mit dem NDB verpflichtet.
-4 Die Direktorin oder der Direktor des NDB erstattet der Vorsteherin oder dem
+<sup>4</sup> Der Bundesrat legt in einer nicht öffentlichen Liste fest, welche Vorgänge und Feststellungen dem NDB unaufgefordert zu melden sind. Er umschreibt den Umfang der Meldepflicht und das Verfahren der Auskunftserteilung.
 
-Vorsteher des VBS jährlich Bericht über die Handhabung der Legendierungen.
-5 Das Verschleiern der Zugehörigkeit zum NDB oder zu einer kantonalen Vollzugs-
-
-behörde, ohne eigens dafür hergestellte oder veränderte Urkunden zu verwenden,
-bedarf keiner besonderen Bewilligung.
-Art. 18
-
-Tarnidentitäten
-
-1 Die Vorsteherin oder der Vorsteher des VBS kann bewilligen, dass die folgenden
-
-Personen mit einer Tarnidentität ausgestattet werden, die ihnen eine Identität verleiht, die von der wahren Identität abweicht, um ihre Sicherheit oder die Informationsbeschaffung zu gewährleisten:
-a.
-
-Mitarbeiterinnen und Mitarbeiter des NDB;
-
-b.
-
-im Bundesauftrag tätige Mitarbeiterinnen und Mitarbeiter der kantonalen
-Vollzugsbehörden in Absprache oder auf Antrag des Kantons;
-
-c.
-
-menschliche Quellen im Rahmen einer bestimmten Operation.
-
-2 Die Tarnidentität kann so lange verwendet werden, wie dies zur Gewährleistung
-
-der Sicherheit der betreffenden Person oder zur Gewährleistung der Informationsbeschaffung notwendig ist. Die Verwendung ist befristet:
-a.
-
-für Mitarbeiterinnen und Mitarbeiter des NDB oder der Sicherheitsorgane
-der Kantone: auf höchstens fünf Jahre; die Frist kann bei Bedarf jeweils um
-höchstens drei weitere Jahre verlängert werden;
-
-b.
-
-für menschliche Quellen: auf höchstens zwölf Monate; die Frist kann bei
-Bedarf jeweils um höchstens zwölf weitere Monate verlängert werden.
-
-3 Die Verwendung einer Tarnidentität zur Informationsbeschaffung ist nur gestattet,
-
-wenn diese einen Aufgabenbereich nach Artikel 6 Absatz 1 betrifft und:
-a.
-
-8
-
-die Informationsbeschaffung ohne Tarnidentität erfolglos geblieben ist, ohne
-den Einsatz der Tarnidentität aussichtslos wäre oder unverhältnismässig erschwert würde; oder
-
-Nachrichtendienstgesetz
-
-b.
-
-121
-
-ein bedeutsames Rechtsgut wie Leib und Leben oder körperliche Unversehrtheit der mit der Informationsbeschaffung befassten Person oder einer
-ihr nahestehenden Person bedroht ist.
-
-4 Zum Aufbau und zur Aufrechterhaltung von Tarnidentitäten kann der NDB Aus-
-
-weisschriften, Urkunden und weitere Unterlagen sowie personenbezogene Angaben
-herstellen oder verändern. Die zuständigen eidgenössischen, kantonalen und kommunalen Behörden sind zur Zusammenarbeit mit dem NDB verpflichtet.
-5 Der NDB trifft die erforderlichen Massnahmen zum Schutz vor Enttarnung.
-
-3. Abschnitt: Auskunfts- und Meldepflichten
-Art. 19
-
-Auskunftspflicht bei einer konkreten Bedrohung
-
-1 Behörden des Bundes und der Kantone sowie Organisationen, denen der Bund
-
-oder die Kantone die Erfüllung öffentlicher Aufgaben übertragen haben, sind verpflichtet, dem NDB im Einzelfall, auf begründetes Ersuchen hin, die Auskünfte zu
-erteilen, die zum Erkennen oder Abwehren einer konkreten Bedrohung der inneren
-oder äusseren Sicherheit oder zur Wahrung weiterer wichtiger Landesinteressen
-nach Artikel 3 notwendig sind.
-2 Eine konkrete Bedrohung der inneren oder äusseren Sicherheit ist gegeben, wenn
-
-ein bedeutendes Rechtsgut wie Leib und Leben oder die Freiheit von Personen oder
-der Bestand und das Funktionieren des Staates betroffen ist und die Bedrohung
-ausgeht von:
-a.
-
-terroristischen Aktivitäten im Sinne von Bestrebungen zur Beeinflussung
-oder Veränderung der staatlichen Ordnung, die durch Begehung oder Androhung von schweren Straftaten oder mit der Verbreitung von Furcht und
-Schrecken verwirklicht oder begünstigt werden sollen;
-
-b.
-
-verbotenem Nachrichtendienst nach den Artikeln 272–274 und 301 des
-Strafgesetzbuchs (StGB)7 sowie den Artikeln 86 und 93 des Militärstrafgesetzes vom 13. Juni 19278;
-
-c.
-
-NBC-Proliferation oder illegalem Handel mit radioaktiven Substanzen,
-Kriegsmaterial und anderen Rüstungsgütern;
-
-d.
-
-einem Angriff auf eine kritische Infrastruktur; oder
-
-e.
-
-gewalttätig-extremistischen Aktivitäten im Sinne von Bestrebungen von Organisationen, welche die demokratischen und rechtsstaatlichen Grundlagen
-ablehnen und zum Erreichen ihrer Ziele Gewalttaten verüben, fördern oder
-befürworten.
-
-3 Die
-
-Behörden und Organisationen nach Absatz 1 sind verpflichtet, gegenüber
-Dritten über das Ersuchen und die allfällige Auskunft Stillschweigen zu bewahren.
-Ausgenommen ist die Information von vorgesetzten Stellen und Aufsichtsorganen.
-
-7
-8
-
-SR 311.0
-SR 321.0
-
-9
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-4 Sie können unaufgefordert Meldung erstatten, wenn sie eine konkrete Bedrohung
-
-der inneren oder äusseren Sicherheit nach Absatz 2 feststellen.
-5 Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünf-
-
-ten verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und
-privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder
-erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 19689 erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
-Art. 20
-
-Besondere Auskunfts- und Meldepflicht
-
-1 Die folgenden Behörden sind verpflichtet, dem NDB zur Erfüllung seiner Aufga-
-
-ben Auskunft zu erteilen:
-a.
-
-Gerichte, Strafverfolgungsbehörden sowie Behörden des Straf- und Massnahmenvollzugs;
-
-b.
-
-Grenzwacht und Zollbehörden;
-
-c.
-
-Behörden der militärischen Sicherheit, des Nachrichtendienstes der Armee
-und des militärischen Kontrollwesens;
-
-d.
-
-Behörden des Bundes und der Kantone, die für die Einreise und den Aufenthalt von Ausländerinnen und Ausländern sowie für Asylfragen zuständig
-sind;
-
-e.
-
-Behörden, die an sicherheitspolizeilichen Aufgaben mitwirken;
-
-f.
-
-Einwohnerkontrollen;
-
-g.
-
-Behörden, die für den diplomatischen und konsularischen Verkehr zuständig
-sind;
-
-h.
-
-Behörden, die für die Bewilligung des Verkehrs mit bestimmten Gütern zuständig sind;
-
-i.
-
-Behörden, die für den Betrieb von Informatiksystemen zuständig sind;
-
-j.
-
-Behörden, die zuständig sind für die Aufsicht über den Finanzmarkt und die
-Entgegennahme von Meldungen bei Verdacht auf Geldwäscherei in Fällen
-von Terrorfinanzierung und Finanzierung von NBC-Proliferationsaktivitäten
-nach Massgabe des Geldwäschereigesetzes vom 10. Oktober 199710.
-
-2 Die Behörden nach Absatz 1 sind verpflichtet, gegenüber Dritten über das Ersu-
-
-chen und die allfällige Auskunft Stillschweigen zu bewahren. Ausgenommen ist die
-Information von vorgesetzten Stellen und Aufsichtsorganen.
-3 Die Behörden nach Absatz 1 erstatten unaufgefordert Meldung, wenn sie eine
-
-konkrete und schwere Bedrohung der inneren oder äusseren Sicherheit feststellen.
-
-9
-10
-
-10
-
-SR 172.021
-SR 955.0
-
-Nachrichtendienstgesetz
-
-121
-
-4 Der Bundesrat legt in einer nicht öffentlichen Liste fest, welche Vorgänge und
-Feststellungen dem NDB unaufgefordert zu melden sind. Er umschreibt den Umfang
-der Meldepflicht und das Verfahren der Auskunftserteilung.
-
-Art. 21
-
-Berufsgeheimnis
+###### Art. 21 Berufsgeheimnis
 
 Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufsgeheimnis gewahrt.
-Art. 22
 
-Verfahren bei Meinungsverschiedenheiten über Auskunfts- und
-Meldepflichten
+###### Art. 22 Verfahren bei Meinungsverschiedenheiten über Auskunfts- und Meldepflichten
 
-1 Bei Meinungsverschiedenheiten zwischen dem NDB und einer anderen Einheit der
+<sup>1</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer anderen Einheit der Bundesverwaltung über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet die jeweils gemeinsame Aufsichtsbehörde endgültig.
 
-Bundesverwaltung über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet
-die jeweils gemeinsame Aufsichtsbehörde endgültig.
-2 Bei
+<sup>2</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer Organisation, einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört, über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36*a* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^12].
 
-Meinungsverschiedenheiten zwischen dem NDB und einer Organisation,
-einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört,
-über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36a des Verwaltungsgerichtsgesetzes vom 17. Juni
-200511.
+###### Art. 23 Meldungen und Auskünfte von Dritten
 
-Art. 23
+<sup>1</sup> Der NDB kann von jeder Person Meldungen entgegennehmen.
 
-Meldungen und Auskünfte von Dritten
+<sup>2</sup> Er kann durch schriftliche oder mündliche Anfrage gezielt Informationen einholen, die er zur Erfüllung seiner Aufgaben benötigt. Er kann Personen schriftlich zu Befragungen einladen.
 
-1 Der NDB kann von jeder Person Meldungen entgegennehmen.
-2 Er kann durch schriftliche oder mündliche Anfrage gezielt Informationen einholen,
+<sup>3</sup> Er macht die um Auskunft ersuchte Person darauf aufmerksam, dass sie freiwillig Auskunft gibt; ausgenommen ist die Informationsbeschaffung unter Verwendung einer Legende.
 
-die er zur Erfüllung seiner Aufgaben benötigt. Er kann Personen schriftlich zu
-Befragungen einladen.
-3 Er macht die um Auskunft ersuchte Person darauf aufmerksam, dass sie freiwillig
+###### Art. 24 Identifikation und Befragung von Personen
 
-Auskunft gibt; ausgenommen ist die Informationsbeschaffung unter Verwendung
-einer Legende.
-Art. 24
+<sup>1</sup> Der NDB kann zur Erfüllung seiner Aufgaben nach Artikel 6 Absatz 1 Buchstabe a eine Person anhalten lassen, um ihre Identität festzustellen und sie im Sinne von Artikel 23 kurz zu befragen.
 
-Identifikation und Befragung von Personen
+<sup>2</sup> Die Anhaltung erfolgt durch Angehörige eines kantonalen Polizeikorps.
 
-1 Der NDB kann zur Erfüllung seiner Aufgaben nach Artikel 6 Absatz 1 Buchstabe a
+<sup>3</sup> Der NDB kann die angehaltene Person verpflichten, ihre Personalien anzugeben und Ausweispapiere vorzulegen.
 
-eine Person anhalten lassen, um ihre Identität festzustellen und sie im Sinne von
-Artikel 23 kurz zu befragen.
-2 Die Anhaltung erfolgt durch Angehörige eines kantonalen Polizeikorps.
-3 Der NDB kann die angehaltene Person verpflichten, ihre Personalien anzugeben
+###### Art. 25 Besondere Auskunftspflichten Privater
 
-und Ausweispapiere vorzulegen.
+<sup>1</sup>
 
-11
+Sofern es zum Erkennen, Verhindern oder Abwehren einer konkreten Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 notwendig ist, kann der NDB im Einzelfall folgende Auskünfte und Aufzeichnungen verlangen:
 
-SR 173.32
+- a. von einer natürlichen oder juristischen Person, die gewerbsmässig Transporte durchführt oder Transportmittel zur Verfügung stellt oder vermittelt: Auskunft über eine von ihr erbrachte Leistung;
+- b. von privaten Betreiberinnen und Betreibern von Sicherheitsinfrastrukturen, insbesondere von Bildübertragungs- und Bildaufzeichnungsgeräten: die Herausgabe von Aufzeichnungen, einschliesslich Aufzeichnungen von Vorgängen auf öffentlichem Grund.
 
-11
+<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^13] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^14]
 
-121
+## 4. Abschnitt: Genehmigungspflichtige Beschaffungsmassnahmen
 
-Sicherheit der Eidgenossenschaft
+###### Art. 26 Arten von genehmigungspflichtigen Beschaffungsmassnahmen
 
-Art. 25
+<sup>1</sup>
 
-Besondere Auskunftspflichten Privater
+Die folgenden Beschaffungsmassnahmen sind genehmigungspflichtig:
 
-1 Sofern es zum Erkennen, Verhindern oder Abwehren einer konkreten Bedrohung
+- a.[^15] Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss BÜPF[^16];
+- a<sup>bis</sup>.[^17] der Einsatz von besonderen technischen Geräten zur Überwachung des Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
+- b. der Einsatz von Ortungsgeräten zur Feststellung des Standorts und der Bewegungen von Personen oder Sachen;
+- c. der Einsatz von Überwachungsgeräten, um das nicht öffentlich gesprochene Wort abzuhören oder aufzuzeichnen oder um Vorgänge an nicht öffentlichen oder nicht allgemein zugänglichen Orten zu beobachten oder aufzuzeichnen;
+- d.
+  das Eindringen in Computersysteme und Computernetzwerke, um:
+  - 1. dort vorhandene oder von dort aus übermittelte Informationen zu beschaffen,
+  - 2. den Zugang zu Informationen zu stören, zu verhindern oder zu verlangsamen, falls die Computersysteme und Computernetzwerke für Angriffe auf kritische Infrastrukturen verwendet werden;
+- e. das Durchsuchen von Räumlichkeiten, Fahrzeugen oder Behältnissen, um dort vorhandene Gegenstände oder Informationen oder von dort aus übermittelte Informationen zu beschaffen.
 
-der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 notwendig ist, kann
-der NDB im Einzelfall folgende Auskünfte und Aufzeichnungen verlangen:
-a.
+<sup>2</sup> Die Massnahmen werden verdeckt durchgeführt; die betroffene Person wird darüber nicht in Kenntnis gesetzt.
 
-von einer natürlichen oder juristischen Person, die gewerbsmässig Transporte durchführt oder Transportmittel zur Verfügung stellt oder vermittelt: Auskunft über eine von ihr erbrachte Leistung;
+###### Art. 27 Grundsatz
 
-b.
+<sup>1</sup>
 
-von privaten Betreiberinnen und Betreibern von Sicherheitsinfrastrukturen,
-insbesondere von Bildübertragungs- und Bildaufzeichnungsgeräten: die
-Herausgabe von Aufzeichnungen, einschliesslich Aufzeichnungen von Vorgängen auf öffentlichem Grund.
+Der NDB kann eine genehmigungspflichtige Beschaffungsmassnahme anordnen, wenn:
 
-2 Der
+- a. eine konkrete Bedrohung im Sinne von Artikel 19 Absatz 2 Buchstaben a–d gegeben ist oder die Wahrung weiterer wichtiger Landesinteressen nach Artikel 3 dies erfordert;
+- b. die Schwere der Bedrohung die Massnahme rechtfertigt; und
+- c. die nachrichtendienstlichen Abklärungen bisher erfolglos waren, sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 
-NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom
-18. März 201612 betreffend die Überwachung des Post- und Fernmeldeverkehrs
-(BÜPF) einholen.13
+<sup>2</sup> Der NDB holt vor der Durchführung der Massnahme die Genehmigung des Bundesverwaltungsgerichts sowie die Freigabe durch die Vorsteherin oder den Vorsteher des VBS ein.
 
-4. Abschnitt: Genehmigungspflichtige Beschaffungsmassnahmen
-Art. 26
+<sup>3</sup> Ist es notwendig, dass andere Dienststellen des Bundes und der Kantone an der Durchführung der Massnahme mitwirken, so stellt ihnen der NDB eine schriftliche Anordnung zu, sobald die Genehmigung des Bundesverwaltungsgerichts sowie die Freigabe der Vorsteherin oder des Vorstehers des VBS vorliegen. Die Beschaffungsmassnahme ist geheim zu halten.
 
-Arten von genehmigungspflichtigen Beschaffungsmassnahmen
+###### Art. 28 Anordnung genehmigungspflichtiger Beschaffungsmassnahmen gegenüber Drittpersonen
 
-1 Die folgenden Beschaffungsmassnahmen sind genehmigungspflichtig:
+<sup>1</sup> Der NDB kann auch gegenüber einer Drittperson eine genehmigungspflichtige Beschaffungsmassnahme anordnen, wenn begründete Anhaltspunkte vorliegen, dass die Person, über die Informationen beschafft werden sollen, Räumlichkeiten, Fahrzeuge oder Behältnisse der Drittperson oder deren Postadressen, Fernmeldeanschlüsse, Computersysteme oder Computernetzwerke benutzt, um Informationen zu übermitteln, zu empfangen oder aufzubewahren.
 
-a.14 Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss
-BÜPF15;
-abis.16 der Einsatz von besonderen technischen Geräten zur Überwachung des
-Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder
-Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder
-unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
-b.
+<sup>2</sup> Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in den Artikeln 171–173 StPO[^18] genannten Berufsgruppen angehört.
 
-12
-13
+###### Art. 29 Genehmigungsverfahren
 
-14
+<sup>1</sup>
 
-15
-16
+Beabsichtigt der NDB, eine genehmigungspflichtige Beschaffungsmassnahme anzuordnen, so unterbreitet er dem Bundesverwaltungsgericht einen Antrag mit:
 
-12
+- a. der Angabe des spezifischen Ziels der Beschaffungsmassnahme und der Begründung ihrer Notwendigkeit sowie der Erläuterung, warum bisherige Abklärungen erfolglos waren, sonst aussichtslos wären oder unverhältnismässig erschwert würden;
+- b. den Angaben zu den von der Beschaffungsmassnahme betroffenen Personen;
+- c. der genauen Bezeichnung der Beschaffungsmassnahme sowie der gesetzlichen Grundlage;
+- d. der Bezeichnung allfälliger anderer Dienststellen, die mit der Durchführung der Beschaffungsmassnahme beauftragt werden sollen;
+- e. der Angabe von Beginn und Ende der Beschaffungsmassnahme sowie der Frist, innerhalb der sie durchzuführen ist;
+- f. den für die Genehmigung wesentlichen Akten.
 
-der Einsatz von Ortungsgeräten zur Feststellung des Standorts und der Bewegungen von Personen oder Sachen;
+<sup>2</sup> Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts entscheidet mit kurzer Begründung innerhalb von fünf Arbeitstagen nach Erhalt des Antrags als Einzelrichter; sie oder er kann eine andere Richterin oder einen anderen Richter mit dieser Aufgabe betrauen.
 
-SR 780.1
-Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung
-des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117;
-BBl 2013 2683).
-Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung
-des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117;
-BBl 2013 2683).
-SR 780.1
-Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung
-des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117;
-BBl 2013 2683).
+<sup>3</sup> Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts genehmigt eine beantragte Beschaffungsmassnahme nicht, wenn eine solche Massnahme bereits aufgrund eines Strafverfahrens gegen die betroffenen Personen nach Absatz 1 Buchstabe b bewilligt worden ist und die Strafuntersuchung einen Zusammenhang zur konkreten Bedrohung aufweist, welche die Beschaffungsmassnahme des NDB abklären soll. Die zuständigen Zwangsmassnahmengerichte sowie der Dienst für die Überwachung des Post- und Fernmeldeverkehrs erteilen dem Bundesverwaltungsgericht die notwendigen Auskünfte.
 
-Nachrichtendienstgesetz
+<sup>4</sup> Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts kann im Rahmen der Entscheidfindung die Anhörung von Vertreterinnen und Vertretern des NDB anordnen.
 
-121
+<sup>5</sup> Sie oder er kann die Genehmigung mit Auflagen erteilen oder eine Ergänzung der Akten oder weitere Abklärungen verlangen.
 
-c.
+<sup>6</sup> Die Genehmigung gilt für höchstens drei Monate. Sie kann um jeweils höchstens drei Monate verlängert werden.
 
-der Einsatz von Überwachungsgeräten, um das nicht öffentlich gesprochene
-Wort abzuhören oder aufzuzeichnen oder um Vorgänge an nicht öffentlichen
-oder nicht allgemein zugänglichen Orten zu beobachten oder aufzuzeichnen;
+<sup>7</sup> Ist eine Verlängerung notwendig, so stellt der NDB vor Ablauf der bewilligten Dauer einen begründeten Verlängerungsantrag nach Absatz 1.
 
-d.
+<sup>8</sup> Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts erstellt einen jährlichen Tätigkeitsbericht zuhanden der Geschäftsprüfungsdelegation (GPDel).
 
-das Eindringen in Computersysteme und Computernetzwerke, um:
-1. dort vorhandene oder von dort aus übermittelte Informationen zu beschaffen,
-2. den Zugang zu Informationen zu stören, zu verhindern oder zu verlangsamen, falls die Computersysteme und Computernetzwerke für Angriffe auf kritische Infrastrukturen verwendet werden;
+###### Art. 30 Freigabe
 
-e.
+<sup>1</sup> Liegt die Genehmigung der Beschaffungsmassnahme vor, so entscheidet die Vorsteherin oder der Vorsteher des VBS, nach vorheriger Konsultation der Vorsteherin oder des Vorstehers des EDA und der Vorsteherin oder des Vorstehers des Eidgenössischen Justiz- und Polizeidepartement (EJPD), über die Freigabe zur Durchführung. Fälle von besonderer Bedeutung können dem Bundesrat vorgelegt werden.
 
-das Durchsuchen von Räumlichkeiten, Fahrzeugen oder Behältnissen, um
-dort vorhandene Gegenstände oder Informationen oder von dort aus übermittelte Informationen zu beschaffen.
+<sup>2</sup> Das Konsultationsverfahren ist schriftlich zu führen.
 
-2 Die Massnahmen werden verdeckt durchgeführt; die betroffene Person wird dar-
+###### Art. 31 Verfahren bei Dringlichkeit
 
-über nicht in Kenntnis gesetzt.
-Art. 27
+<sup>1</sup> Die Direktorin oder der Direktor des NDB kann bei Dringlichkeit den sofortigen Einsatz von genehmigungspflichtigen Beschaffungsmassnahmen anordnen. Sie oder er orientiert umgehend das Bundesverwaltungsgericht und die Vorsteherin oder den Vorsteher des VBS. Diese oder dieser kann die Beschaffungsmassnahme mit sofortiger Wirkung beenden.
 
-Grundsatz
+<sup>2</sup> Die Direktorin oder der Direktor des NDB unterbreitet den Antrag innerhalb von 24 Stunden der Präsidentin oder dem Präsidenten der zuständigen Abteilung des Bundesverwaltungsgerichts und begründet die Dringlichkeit.
 
-1 Der NDB kann eine genehmigungspflichtige Beschaffungsmassnahme anordnen,
+<sup>3</sup> Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts teilt dem NDB ihren oder seinen Entscheid innerhalb von drei Arbeitstagen mit.
 
-wenn:
-a.
+<sup>4</sup> Liegt die Genehmigung der Beschaffungsmassnahme vor, so entscheidet die Vorsteherin oder der Vorsteher des VBS, nach vorheriger Konsultation der Vorsteherin oder des Vorstehers des EDA und der Vorsteherin oder des Vorstehers des EJPD, über die Freigabe zur Weiterführung.
 
-eine konkrete Bedrohung im Sinne von Artikel 19 Absatz 2 Buchstaben a–d
-gegeben ist oder die Wahrung weiterer wichtiger Landesinteressen nach Artikel 3 dies erfordert;
+###### Art. 32 Beendigung
 
-b.
+<sup>1</sup>
 
-die Schwere der Bedrohung die Massnahme rechtfertigt; und
+Der NDB beendet die genehmigungspflichtige Beschaffungsmassnahme unverzüglich, wenn:
 
-c.
+- a. die Frist abgelaufen ist;
+- b. die Voraussetzungen für eine weitere Durchführung nicht mehr erfüllt sind;
+- c. die Genehmigung durch das Bundesverwaltungsgericht oder die Freigabe durch die Chefin oder den Chef des VBS nicht erteilt wird.
 
-die nachrichtendienstlichen Abklärungen bisher erfolglos waren, sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+<sup>2</sup>
 
-2 Der NDB holt vor der Durchführung der Massnahme die Genehmigung des Bun-
+In Fällen von Dringlichkeit sorgt der NDB für die umgehende Vernichtung der beschafften Daten, wenn:
 
-desverwaltungsgerichts sowie die Freigabe durch die Vorsteherin oder den Vorsteher des VBS ein.
-3 Ist es notwendig, dass andere Dienststellen des Bundes und der Kantone an der
+- a. die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts den Antrag ablehnt;
+- b. die Vorsteherin oder der Vorsteher des VBS die Beschaffungsmassnahme mit sofortiger Wirkung beendet oder die Freigabe zur Weiterführung verweigert.
 
-Durchführung der Massnahme mitwirken, so stellt ihnen der NDB eine schriftliche
-Anordnung zu, sobald die Genehmigung des Bundesverwaltungsgerichts sowie die
-Freigabe der Vorsteherin oder des Vorstehers des VBS vorliegen. Die Beschaffungsmassnahme ist geheim zu halten.
-Art. 28
+<sup>3</sup> Wirken andere Dienststellen an der Durchführung der genehmigungspflichtigen Beschaffungsmassnahme mit, so teilt ihnen der NDB deren Beendigung mit.
 
-Anordnung genehmigungspflichtiger Beschaffungsmassnahmen
-gegenüber Drittpersonen
+<sup>4</sup> Der NDB teilt dem Bundesverwaltungsgericht sowie der Vorsteherin oder dem Vorsteher des VBS die Beendigung der Beschaffungsmassnahme mit.
 
-1 Der NDB kann auch gegenüber einer Drittperson eine genehmigungspflichtige
+###### Art. 33 Mitteilungspflicht
 
-Beschaffungsmassnahme anordnen, wenn begründete Anhaltspunkte vorliegen, dass
-die Person, über die Informationen beschafft werden sollen, Räumlichkeiten, Fahrzeuge oder Behältnisse der Drittperson oder deren Postadressen, Fernmeldeanschlüsse, Computersysteme oder Computernetzwerke benutzt, um Informationen zu
-übermitteln, zu empfangen oder aufzubewahren.
+<sup>1</sup> Der NDB teilt der überwachten Person nach Abschluss der Operation innerhalb eines Monats Grund, Art und Dauer der Überwachung mit genehmigungspflichtigen Beschaffungsmassnahmen mit.
 
-13
+<sup>2</sup>
 
-121
+Er kann die Mitteilung aufschieben oder von ihr absehen, wenn:
 
-Sicherheit der Eidgenossenschaft
+- a. dies notwendig ist, um eine laufende Beschaffungsmassnahme oder ein laufendes rechtliches Verfahren nicht zu gefährden;
+- b. dies wegen eines anderen überwiegenden öffentlichen Interesses zur Wahrung der inneren oder äusseren Sicherheit nötig ist oder die Beziehungen der Schweiz zum Ausland es erfordern;
+- c. durch die Mitteilung Dritte erheblich gefährdet werden könnten;
+- d. die betroffene Person nicht erreichbar ist.
 
-2 Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in
+<sup>3</sup> Der Aufschub der Mitteilung oder der Verzicht darauf muss nach dem Genehmigungsverfahren nach Artikel 29 genehmigt und freigegeben werden.
 
-den Artikeln 171–173 StPO17 genannten Berufsgruppen angehört.
-Art. 29
+## 5. Abschnitt: Zusammenarbeit und Quellenschutz
 
-Genehmigungsverfahren
+###### Art. 34 Zusammenarbeit und Beauftragung in der Beschaffung
 
-1 Beabsichtigt
+<sup>1</sup> Der NDB kann die Beschaffungsmassnahmen selbst durchführen, mit in- oder ausländischen Amtsstellen zusammenarbeiten oder diese mit der Durchführung beauftragen, sofern die andere Stelle Gewähr dafür bietet, die Beschaffung entsprechend den Bestimmungen dieses Gesetzes durchzuführen.
 
-der NDB, eine genehmigungspflichtige Beschaffungsmassnahme
-anzuordnen, so unterbreitet er dem Bundesverwaltungsgericht einen Antrag mit:
-a.
+<sup>2</sup> Er kann ausnahmsweise auch mit Privaten zusammenarbeiten oder Privaten Aufträge erteilen, wenn dies aus technischen Gründen oder wegen des Zugangs zum Beschaffungsobjekt erforderlich ist und die betreffende Person Gewähr dafür bietet, die Beschaffung entsprechend den Bestimmungen dieses Gesetzes durchzuführen.
 
-der Angabe des spezifischen Ziels der Beschaffungsmassnahme und der Begründung ihrer Notwendigkeit sowie der Erläuterung, warum bisherige Abklärungen erfolglos waren, sonst aussichtslos wären oder unverhältnismässig
-erschwert würden;
+###### Art. 35 Quellenschutz
 
-b.
+<sup>1</sup> Der NDB stellt den Schutz seiner Quellen sicher und wahrt deren Anonymität, insbesondere diejenige von ausländischen Nachrichtendiensten und Sicherheitsbehörden sowie von Personen, die Informationen über das Ausland beschaffen und dadurch gefährdet sind. Ausgenommen sind Personen, die in einem Strafverfahren schwerer Verbrechen gegen die Menschlichkeit oder eines Kriegsverbrechens beschuldigt werden.
 
-den Angaben zu den von der Beschaffungsmassnahme betroffenen Personen;
+<sup>2</sup> Der NDB gibt die Identität einer in der Schweiz wohnhaften menschlichen Quelle schweizerischen Strafverfolgungsbehörden bekannt, wenn die betreffende Person einer von Amtes wegen zu verfolgenden Straftat beschuldigt wird oder wenn die Bekanntgabe unerlässlich ist, um eine schwere Straftat aufzuklären.
 
-c.
+<sup>3</sup>
 
-der genauen Bezeichnung der Beschaffungsmassnahme sowie der gesetzlichen Grundlage;
+Beim Schutz der Quellen sind zu berücksichtigen:
 
-d.
+- a. das Interesse des NDB an der weiteren nachrichtendienstlichen Nutzung der Quelle;
+- b. das Schutzbedürfnis insbesondere menschlicher Quellen gegenüber Drittpersonen;
+- c. bei technischen Quellen: geheimhaltungsbedürftige Angaben über Infrastruktur, Leistungsfähigkeit, operative Methoden und Verfahren der Informationsbeschaffung.
 
-der Bezeichnung allfälliger anderer Dienststellen, die mit der Durchführung
-der Beschaffungsmassnahme beauftragt werden sollen;
+<sup>4</sup> Im Streitfall entscheidet das Bundesstrafgericht. Im Übrigen gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
-e.
+## 6. Abschnitt: Beschaffung von Informationen über Vorgänge im Ausland
 
-der Angabe von Beginn und Ende der Beschaffungsmassnahme sowie der
-Frist, innerhalb der sie durchzuführen ist;
+###### Art. 36 Allgemeine Bestimmungen
 
-f.
+<sup>1</sup> Der NDB kann Informationen über Vorgänge im Ausland verdeckt beschaffen.
 
-den für die Genehmigung wesentlichen Akten.
+<sup>2</sup> Beschafft der NDB im Inland Informationen über Vorgänge im Ausland, so ist er an die Bestimmungen des 4. Abschnittes gebunden; vorbehalten bleibt Artikel 37 Absatz 2.
 
-2 Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwal-
+<sup>3</sup> Der NDB sorgt dafür, dass die Risiken bei der Beschaffung in keinem Missverhältnis zum erwarteten Informationsgewinn stehen und die Eingriffe in die Grundrechte betroffener Personen auf das Notwendige beschränkt bleiben.
 
-tungsgerichts entscheidet mit kurzer Begründung innerhalb von fünf Arbeitstagen
-nach Erhalt des Antrags als Einzelrichter; sie oder er kann eine andere Richterin
-oder einen anderen Richter mit dieser Aufgabe betrauen.
-3 Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwal-
+<sup>4</sup> Er dokumentiert die Beschaffung von Informationen über Vorgänge im Ausland zuhanden der Aufsichts- und Kontrollorgane.
 
-tungsgerichts genehmigt eine beantragte Beschaffungsmassnahme nicht, wenn eine
-solche Massnahme bereits aufgrund eines Strafverfahrens gegen die betroffenen
-Personen nach Absatz 1 Buchstabe b bewilligt worden ist und die Strafuntersuchung
-einen Zusammenhang zur konkreten Bedrohung aufweist, welche die Beschaffungsmassnahme des NDB abklären soll. Die zuständigen Zwangsmassnahmengerichte sowie der Dienst für die Überwachung des Post- und Fernmeldeverkehrs
-erteilen dem Bundesverwaltungsgericht die notwendigen Auskünfte.
-4 Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwal-
+<sup>5</sup> Er kann Daten aus Beschaffungen im Ausland, die mit genehmigungspflichtigen Beschaffungsmassnahmen vergleichbar sind, gesondert abspeichern, wenn der Umfang der Daten, die Geheimhaltung oder die Sicherheit dies erfordert.
 
-tungsgerichts kann im Rahmen der Entscheidfindung die Anhörung von Vertreterinnen und Vertretern des NDB anordnen.
-5 Sie oder er kann die Genehmigung mit Auflagen erteilen oder eine Ergänzung der
+<sup>6</sup> Die im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter des NDB sind während ihres Einsatzes nach dem Bundesgesetz vom 19. Juni 1992[^19] über die Militärversicherung gegen Krankheit und Unfall versichert.
 
-Akten oder weitere Abklärungen verlangen.
-6 Die Genehmigung gilt für höchstens drei Monate. Sie kann um jeweils höchstens
+<sup>7</sup> Der NDB sorgt für den Schutz seiner im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter.
 
-drei Monate verlängert werden.
-7 Ist eine Verlängerung notwendig, so stellt der NDB vor Ablauf der bewilligten
+###### Art. 37 Eindringen in Computersysteme und Computernetzwerke
 
-Dauer einen begründeten Verlängerungsantrag nach Absatz 1.
-17
+<sup>1</sup> Werden Computersysteme und Computernetzwerke, die sich im Ausland befinden, für Angriffe auf kritische Infrastrukturen in der Schweiz verwendet, so kann der NDB in diese Computersysteme und Computernetzwerke eindringen, um den Zugang zu Informationen zu stören, zu verhindern oder zu verlangsamen. Der Bundesrat entscheidet über die Durchführung einer solchen Massnahme.
 
-14
+<sup>2</sup> Der NDB kann in Computersysteme und Computernetzwerke im Ausland eindringen, um dort vorhandene oder von dort aus übermittelte Informationen über Vorgänge im Ausland zu beschaffen. Die Vorsteherin oder der Vorsteher des VBS entscheidet nach vorheriger Konsultation der Vorsteherin oder des Vorstehers des EDA und der Vorsteherin oder des Vorstehers des EJPD über die Durchführung einer solchen Massnahme.
 
-SR 312.0
+###### Art. 38 Funkaufklärung
 
-Nachrichtendienstgesetz
+<sup>1</sup> Der Bund kann einen Dienst für die Erfassung elektromagnetischer Ausstrahlungen von Telekommunikationssystemen, die sich im Ausland befinden, betreiben (Funkaufklärung).
 
-121
+<sup>2</sup>
 
-8 Die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwal-
+Die Funkaufklärung dient:
 
-tungsgerichts erstellt einen jährlichen Tätigkeitsbericht zuhanden der Geschäftsprüfungsdelegation (GPDel).
-Art. 30
+- a. der Beschaffung sicherheitspolitisch bedeutsamer Informationen über Vorgänge im Ausland, insbesondere aus den Bereichen Terrorismus, Weiterverbreitung von Massenvernichtungswaffen und ausländische Konflikte mit Auswirkungen auf die Schweiz;
+- b. der Wahrung weiterer wichtiger Landesinteressen nach Artikel 3.
 
-Freigabe
+<sup>3</sup> Der Bundesrat regelt die Aufklärungsbereiche, die Organisation und das Verfahren der Funkaufklärung. Er legt fest, für wie lange die erfassten Kommunikationen und Verbindungsdaten beim durchführenden Dienst gespeichert bleiben dürfen.
 
-1 Liegt die Genehmigung der Beschaffungsmassnahme vor, so entscheidet die Vor-
+<sup>4</sup>
 
-steherin oder der Vorsteher des VBS, nach vorheriger Konsultation der Vorsteherin
-oder des Vorstehers des EDA und der Vorsteherin oder des Vorstehers des Eidgenössischen Justiz- und Polizeidepartement (EJPD), über die Freigabe zur Durchführung. Fälle von besonderer Bedeutung können dem Bundesrat vorgelegt werden.
-2 Das Konsultationsverfahren ist schriftlich zu führen.
+Er stellt dabei insbesondere sicher, dass der durchführende Dienst aus den erfassten Kommunikationen:
 
-Art. 31
+- a. nur Informationen über sicherheitspolitisch bedeutsame Vorgänge im Ausland weiterleitet;
+- b. Informationen über Personen im Inland nur weiterleitet, wenn sie für das Verständnis eines Vorgangs im Ausland notwendig sind und zuvor anonymisiert wurden.
 
-Verfahren bei Dringlichkeit
+<sup>5</sup> Der durchführende Dienst leitet aus den erfassten Kommunikationen Informationen über Vorgänge im Inland weiter, wenn sie auf eine konkrete Bedrohung der inneren Sicherheit nach Artikel 6 Absatz 1 Buchstabe a hinweisen.
 
-1 Die Direktorin oder der Direktor des NDB kann bei Dringlichkeit den sofortigen
+<sup>6</sup> Stösst er bei seiner Tätigkeit auf erfasste Kommunikationen, die keine Informationen über sicherheitspolitisch bedeutsame Vorgänge im Ausland und keine Hinweise auf eine konkrete Bedrohung der inneren Sicherheit enthalten, so vernichtet er diese so rasch wie möglich.
 
-Einsatz von genehmigungspflichtigen Beschaffungsmassnahmen anordnen. Sie oder
-er orientiert umgehend das Bundesverwaltungsgericht und die Vorsteherin oder den
-Vorsteher des VBS. Diese oder dieser kann die Beschaffungsmassnahme mit sofortiger Wirkung beenden.
-2 Die Direktorin oder der Direktor des NDB unterbreitet den Antrag innerhalb von
+## 7. Abschnitt: Kabelaufklärung
 
-24 Stunden der Präsidentin oder dem Präsidenten der zuständigen Abteilung des
-Bundesverwaltungsgerichts und begründet die Dringlichkeit.
-3 Die
+###### Art. 39 Allgemeine Bestimmungen
 
-Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts teilt dem NDB ihren oder seinen Entscheid innerhalb von drei
-Arbeitstagen mit.
+<sup>1</sup> Der NDB kann den durchführenden Dienst damit beauftragen, zur Beschaffung von Informationen über sicherheitspolitisch bedeutsame Vorgänge im Ausland (Art. 6 Abs. 1 Bst. b) sowie zur Wahrung weiterer wichtiger Landesinteressen nach Artikel 3 grenzüberschreitende Signale aus leitungsgebundenen Netzen zu erfassen.
 
-4 Liegt die Genehmigung der Beschaffungsmassnahme vor, so entscheidet die Vor-
+<sup>2</sup> Befindet sich sowohl der Sender als auch der Empfänger in der Schweiz, so ist die Verwendung der erfassten Signale nach Absatz 1 nicht zulässig. Kann der durchführende Dienst solche Signale nicht bereits bei der Erfassung ausscheiden, so sind die beschafften Daten zu vernichten, sobald erkannt wird, dass sie von solchen Signalen stammen.
 
-steherin oder der Vorsteher des VBS, nach vorheriger Konsultation der Vorsteherin
-oder des Vorstehers des EDA und der Vorsteherin oder des Vorstehers des EJPD,
-über die Freigabe zur Weiterführung.
-Art. 32
+<sup>3</sup> Daten aus erfassten Signalen dürfen nur an den NDB weitergeleitet werden, wenn deren Inhalt den für die Erfüllung des Auftrags definierten Suchbegriffen entspricht. Die Suchbegriffe sind so zu definieren, dass ihre Anwendung möglichst geringe Eingriffe in die Privatsphäre von Personen verursacht. Angaben über schweizerische natürliche oder juristische Personen sind als Suchbegriffe nicht zulässig.
 
-Beendigung
+<sup>4</sup>
 
-1 Der NDB beendet die genehmigungspflichtige Beschaffungsmassnahme unverzüg-
+Der Bundesrat regelt:
 
-lich, wenn:
-a.
+- a. die zulässigen Aufklärungsbereiche;
+- b. die Organisation und die Einzelheiten des Verfahrens der Kabelaufklärung;
+- c. die maximale Aufbewahrungsdauer der erfassten Inhalts- und Verbindungsdaten aus der Kabelaufklärung beim durchführenden Dienst.
 
-die Frist abgelaufen ist;
+###### Art. 40 Genehmigungspflicht
 
-b.
+<sup>1</sup> Aufträge zur Kabelaufklärung sind genehmigungspflichtig.
 
-die Voraussetzungen für eine weitere Durchführung nicht mehr erfüllt sind;
+<sup>2</sup> Bevor der NDB einen Auftrag zur Kabelaufklärung erteilt, holt er die Genehmigung des Bundesverwaltungsgerichts sowie die Freigabe durch die Vorsteherin oder den Vorsteher des VBS ein.
 
-c.
+<sup>3</sup> Die Vorsteherin oder der Vorsteher des VBS konsultiert vorgängig die Vorsteherin oder den Vorsteher des EDA und die Vorsteherin oder den Vorsteher des EJPD.
 
-die Genehmigung durch das Bundesverwaltungsgericht oder die Freigabe
-durch die Chefin oder den Chef des VBS nicht erteilt wird.
+###### Art. 41 Genehmigungsverfahren
 
-2 In Fällen von Dringlichkeit sorgt der NDB für die umgehende Vernichtung der
+<sup>1</sup>
 
-beschafften Daten, wenn:
-a.
+Beabsichtigt der NDB, einen Auftrag zur Kabelaufklärung zu erteilen, so unterbreitet er dem Bundesverwaltungsgericht einen Antrag mit:
 
-die Präsidentin oder der Präsident der zuständigen Abteilung des Bundesverwaltungsgerichts den Antrag ablehnt;
+- a. der Beschreibung des Auftrags an den durchführenden Dienst;
+- b. der Begründung der Notwendigkeit des Einsatzes;
+- c. der Angabe der Kategorien von Suchbegriffen;
+- d. der Angabe der Betreiberinnen von leitungsgebundenen Netzen und der Anbieterinnen von Telekommunikationsdienstleistungen, welche die für die Durchführung der Kabelaufklärung notwendigen Signale liefern müssen; und
+- e. der Angabe von Beginn und Ende des Auftrags.
 
-15
+<sup>2</sup> Das weitere Verfahren richtet sich nach den Artikeln 29–32.
 
-121
+<sup>3</sup> Die Genehmigung gilt für höchstens sechs Monate. Sie kann nach demselben Verfahren um jeweils höchstens drei Monate verlängert werden.
 
-Sicherheit der Eidgenossenschaft
+###### Art. 42 Durchführung
 
-b.
+<sup>1</sup> Der durchführende Dienst nimmt die Signale der Betreiberinnen und Anbieterinnen nach Artikel 41 Absatz 1 Buchstabe d entgegen, wandelt sie in Daten um und beurteilt anhand des Inhalts, welche Daten er an den NDB weiterleitet.
 
-die Vorsteherin oder der Vorsteher des VBS die Beschaffungsmassnahme
-mit sofortiger Wirkung beendet oder die Freigabe zur Weiterführung verweigert.
+<sup>2</sup> Er leitet ausschliesslich Daten an den NDB weiter, die Informationen zu den für die Erfüllung des Auftrags definierten Suchbegriffen enthalten. Informationen über Personen im Inland leitet er nur dann an den NDB weiter, wenn sie für das Verständnis eines Vorgangs im Ausland notwendig sind und zuvor anonymisiert wurden.
 
-3 Wirken andere Dienststellen an der Durchführung der genehmigungspflichtigen
+<sup>3</sup> Enthalten die Daten Informationen über Vorgänge im In- oder Ausland, die auf eine konkrete Bedrohung der inneren Sicherheit nach Artikel 6 Absatz 1 Buchstabe a hinweisen, so leitet der durchführende Dienst sie unverändert an den NDB weiter.
 
-Beschaffungsmassnahme mit, so teilt ihnen der NDB deren Beendigung mit.
-4 Der NDB teilt dem Bundesverwaltungsgericht sowie der Vorsteherin oder dem
+<sup>4</sup> Daten, die keine Informationen nach den Absätzen 2 und 3 enthalten, sind vom durchführenden Dienst so rasch wie möglich zu vernichten.
 
-Vorsteher des VBS die Beendigung der Beschaffungsmassnahme mit.
-Art. 33
+<sup>5</sup> Für die nachrichtendienstliche Auswertung der Daten ist der NDB zuständig.
 
-Mitteilungspflicht
+###### Art. 43 Pflichten der Betreiberinnen von leitungsgebundenen Netzen und der Anbieterinnen von Telekommunikationsdienstleistungen
 
-1 Der NDB teilt der überwachten Person nach Abschluss der Operation innerhalb
+<sup>1</sup> Die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen sind verpflichtet, dem durchführenden Dienst oder dem NDB die für die Durchführung der Kabelaufklärung notwendigen technischen Angaben zu machen.
 
-eines Monats Grund, Art und Dauer der Überwachung mit genehmigungspflichtigen
-Beschaffungsmassnahmen mit.
-2 Er kann die Mitteilung aufschieben oder von ihr absehen, wenn:
+<sup>2</sup> Liegt die Freigabe für einen Auftrag vor, so sind die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen verpflichtet, die Signale an den durchführenden Dienst zu liefern. Von ihnen angebrachte Verschlüsselungen müssen sie entfernen.
 
-a.
+<sup>3</sup> Die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen sind verpflichtet, die Aufträge geheim zu halten.
 
-dies notwendig ist, um eine laufende Beschaffungsmassnahme oder ein laufendes rechtliches Verfahren nicht zu gefährden;
+<sup>4</sup> Der Bund entschädigt die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen. Der Bundesrat regelt die Höhe der Entschädigung nach Massgabe der Kosten für die Lieferung der Signale an den durchführenden Dienst.
 
-b.
+# 4. Kapitel: Datenbearbeitung und Archivierung
 
-dies wegen eines anderen überwiegenden öffentlichen Interesses zur Wahrung der inneren oder äusseren Sicherheit nötig ist oder die Beziehungen der
-Schweiz zum Ausland es erfordern;
+## 1. Abschnitt: Grundsätze, Qualitätssicherung und Datenbearbeitung in den Kantonen
 
-c.
+###### Art. 44 Grundsätze
 
-durch die Mitteilung Dritte erheblich gefährdet werden könnten;
+<sup>1</sup> Der NDB und die kantonalen Vollzugsbehörden dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, bearbeiten.
 
-d.
+<sup>2</sup> Der NDB kann Informationen, die sich als Desinformation oder Falschinformation herausstellen, weiter bearbeiten, wenn dies für die Beurteilung der Lage oder einer Quelle notwendig ist. Er kennzeichnet die betreffenden Daten als unrichtig.
 
-die betroffene Person nicht erreichbar ist.
+<sup>3</sup> Er kann dieselben Daten in mehrere Informationssysteme überführen. Es gelten die Vorgaben des jeweiligen Informationssystems.
 
-3 Der Aufschub der Mitteilung oder der Verzicht darauf muss nach dem Genehmi-
+<sup>4</sup> Er kann die Daten innerhalb eines Informationssystems vernetzt erfassen und automatisiert auswerten.
 
-gungsverfahren nach Artikel 29 genehmigt und freigegeben werden.
+###### Art. 45 Qualitätssicherung
 
-5. Abschnitt: Zusammenarbeit und Quellenschutz
-Art. 34
+<sup>1</sup> Der NDB beurteilt die Erheblichkeit und Richtigkeit der Personendaten, bevor er sie in einem Informationssystem erfasst. Meldungen, die mehrere Personendaten enthalten, beurteilt er als Ganzes, bevor er sie in der Aktenablage erfasst.
 
-Zusammenarbeit und Beauftragung in der Beschaffung
+<sup>2</sup> Er erfasst nur Daten, die zur Erfüllung der Aufgaben nach Artikel 6 dienen, unter Beachtung von Artikel 5 Absätze 5–8.
 
-1 Der NDB kann die Beschaffungsmassnahmen selbst durchführen, mit in- oder
+<sup>3</sup> Er vernichtet Daten, die in keinem Informationssystem erfasst werden dürfen, oder sendet sie an den Absender zur weiteren Abklärung oder zur Bearbeitung in dessen eigener Zuständigkeit zurück.
 
-ausländischen Amtsstellen zusammenarbeiten oder diese mit der Durchführung
-beauftragen, sofern die andere Stelle Gewähr dafür bietet, die Beschaffung entsprechend den Bestimmungen dieses Gesetzes durchzuführen.
-2 Er kann ausnahmsweise auch mit Privaten zusammenarbeiten oder Privaten Auf-
+<sup>4</sup> Er überprüft periodisch in allen Informationssystemen, ob die erfassten Personendatensätze zur Erfüllung seiner Aufgaben weiterhin notwendig sind. Er löscht nicht mehr benötigte Datensätze. Unrichtige Daten werden sofort korrigiert oder gelöscht; vorbehalten bleibt Artikel 44 Absatz 2.
 
-träge erteilen, wenn dies aus technischen Gründen oder wegen des Zugangs zum
-Beschaffungsobjekt erforderlich ist und die betreffende Person Gewähr dafür bietet,
-die Beschaffung entsprechend den Bestimmungen dieses Gesetzes durchzuführen.
-Art. 35
+<sup>5</sup>
 
-Quellenschutz
+Die interne Qualitätssicherungsstelle des NDB nimmt folgende Aufgaben wahr:
 
-1 Der NDB stellt den Schutz seiner Quellen sicher und wahrt deren Anonymität,
+- a. Sie überprüft die Personendaten im System IASA-GEX NDB (Art. 50) auf ihre Erheblichkeit und Richtigkeit.
+- b. Sie überprüft periodisch die im System INDEX NDB (Art. 51) erfassten Berichte der kantonalen Vollzugsbehörden auf ihre Erheblichkeit und Richtigkeit.
+- c. Sie kontrolliert in allen Informationssystemen des NDB stichprobenweise die Rechtmässigkeit, Zweckmässigkeit, Wirksamkeit und Richtigkeit der Datenbearbeitungen.
+- d. Sie löscht Daten im System INDEX NDB, die aus Vorabklärungen der Kantone stammen und deren Erfassung mehr als fünf Jahre zurückliegt, sowie Daten, deren Löschung der Kanton beantragt.
+- e. Sie sorgt für interne Schulungen der Mitarbeiterinnen und Mitarbeiter des NDB zu Fragen des Datenschutzes.
 
-insbesondere diejenige von ausländischen Nachrichtendiensten und Sicherheitsbehörden sowie von Personen, die Informationen über das Ausland beschaffen und
-dadurch gefährdet sind. Ausgenommen sind Personen, die in einem Strafverfahren
-16
+###### Art. 46 Datenbearbeitung in den Kantonen
 
-Nachrichtendienstgesetz
+<sup>1</sup> Die kantonalen Vollzugsbehörden führen keine eigenen Datensammlungen in Anwendung dieses Gesetzes.
 
-121
+<sup>2</sup> Bearbeiten die Kantone Daten in eigener Zuständigkeit, so sorgen sie dafür, dass die kantonalen Daten keinen Hinweis auf Bestand und Inhalt der Bundesdaten enthalten.
 
-schwerer Verbrechen gegen die Menschlichkeit oder eines Kriegsverbrechens beschuldigt werden.
-2 Der NDB gibt die Identität einer in der Schweiz wohnhaften menschlichen Quelle
+<sup>3</sup> Die kantonalen Vollzugsbehörden dürfen Lagebeurteilungen und Daten, die sie vom NDB erhalten haben, weitergeben, wenn es für die Beurteilung von Massnahmen zur Wahrung der Sicherheit oder für die Abwendung einer erheblichen Gefährdung notwendig ist. Der Bundesrat regelt, an welche Stellen und in welchem Umfang die Weitergabe zulässig ist.
 
-schweizerischen Strafverfolgungsbehörden bekannt, wenn die betreffende Person
-einer von Amtes wegen zu verfolgenden Straftat beschuldigt wird oder wenn die
-Bekanntgabe unerlässlich ist, um eine schwere Straftat aufzuklären.
-3 Beim Schutz der Quellen sind zu berücksichtigen:
+## 2. Abschnitt: Nachrichtendienstliche Informationssysteme
 
-a.
+###### Art. 47 Informationssysteme des NDB
 
-das Interesse des NDB an der weiteren nachrichtendienstlichen Nutzung der
-Quelle;
+<sup>1</sup>
 
-b.
+Der NDB betreibt zur Erfüllung seiner Aufgaben nach Artikel 6 folgende Informationssysteme:
 
-das Schutzbedürfnis insbesondere menschlicher Quellen gegenüber Drittpersonen;
+- a. IASA NDB (Art. 49);
+- b. IASA-GEX NDB (Art. 50);
+- c. INDEX NDB (Art. 51);
+- d. GEVER NDB (Art. 52);
+- e. ELD (Art. 53);
+- f. OSINT-Portal (Art. 54);
+- g. Quattro P (Art. 55);
+- h. ISCO (Art. 56);
+- i. Restdatenspeicher (Art. 57).
 
-c.
+<sup>2</sup>
 
-bei technischen Quellen: geheimhaltungsbedürftige Angaben über Infrastruktur, Leistungsfähigkeit, operative Methoden und Verfahren der Informationsbeschaffung.
+Der Bundesrat regelt für jedes Informationssystem des NDB:
 
-4 Im Streitfall entscheidet das Bundesstrafgericht. Im Übrigen gelten die massge-
+- a. den Katalog der Personendaten;
+- b. die Zuständigkeiten bei der Datenbearbeitung;
+- c. die Zugriffsrechte;
+- d. die Häufigkeit der Qualitätssicherung unter Berücksichtigung der Schwere des durch die Datenbearbeitung bewirkten Eingriffs in die verfassungsmässigen Rechte;
+- e. die Aufbewahrungsdauer der Daten unter Berücksichtigung der spezifischen Bedürfnisse des NDB in Bezug auf die jeweiligen Aufgabengebiete;
+- f. die Löschung der Daten;
+- g. die Datensicherheit.
 
-benden Bestimmungen über die Rechtshilfe.
-
-6. Abschnitt:
-Beschaffung von Informationen über Vorgänge im Ausland
-Art. 36
-
-Allgemeine Bestimmungen
-
-1 Der NDB kann Informationen über Vorgänge im Ausland verdeckt beschaffen.
-2 Beschafft der NDB im Inland Informationen über Vorgänge im Ausland, so ist er
-
-an die Bestimmungen des 4. Abschnittes gebunden; vorbehalten bleibt Artikel 37
-Absatz 2.
-3 Der NDB sorgt dafür, dass die Risiken bei der Beschaffung in keinem Missver-
-
-hältnis zum erwarteten Informationsgewinn stehen und die Eingriffe in die Grundrechte betroffener Personen auf das Notwendige beschränkt bleiben.
-4 Er dokumentiert die Beschaffung von Informationen über Vorgänge im Ausland
-
-zuhanden der Aufsichts- und Kontrollorgane.
-5 Er kann Daten aus Beschaffungen im Ausland, die mit genehmigungspflichtigen
-
-Beschaffungsmassnahmen vergleichbar sind, gesondert abspeichern, wenn der
-Umfang der Daten, die Geheimhaltung oder die Sicherheit dies erfordert.
-6 Die
-
-im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter des NDB sind
-während ihres Einsatzes nach dem Bundesgesetz vom 19. Juni 199218 über die
-Militärversicherung gegen Krankheit und Unfall versichert.
-
-7 Der NDB sorgt für den Schutz seiner im Ausland eingesetzten Mitarbeiterinnen
-
-und Mitarbeiter.
-18
-
-SR 833.1
-
-17
-
-121
-Art. 37
-
-Sicherheit der Eidgenossenschaft
-
-Eindringen in Computersysteme und Computernetzwerke
-
-1 Werden Computersysteme und Computernetzwerke, die sich im Ausland befinden,
-
-für Angriffe auf kritische Infrastrukturen in der Schweiz verwendet, so kann der
-NDB in diese Computersysteme und Computernetzwerke eindringen, um den Zugang zu Informationen zu stören, zu verhindern oder zu verlangsamen. Der Bundesrat entscheidet über die Durchführung einer solchen Massnahme.
-2 Der NDB kann in Computersysteme und Computernetzwerke im Ausland eindringen, um dort vorhandene oder von dort aus übermittelte Informationen über Vorgänge im Ausland zu beschaffen. Die Vorsteherin oder der Vorsteher des VBS
-entscheidet nach vorheriger Konsultation der Vorsteherin oder des Vorstehers des
-EDA und der Vorsteherin oder des Vorstehers des EJPD über die Durchführung
-einer solchen Massnahme.
-Art. 38
-
-Funkaufklärung
-
-1 Der Bund kann einen Dienst für die Erfassung elektromagnetischer Ausstrahlungen
-
-von Telekommunikationssystemen, die sich im Ausland befinden, betreiben (Funkaufklärung).
-2 Die Funkaufklärung dient:
-
-a.
-
-der Beschaffung sicherheitspolitisch bedeutsamer Informationen über Vorgänge im Ausland, insbesondere aus den Bereichen Terrorismus, Weiterverbreitung von Massenvernichtungswaffen und ausländische Konflikte mit
-Auswirkungen auf die Schweiz;
-
-b.
-
-der Wahrung weiterer wichtiger Landesinteressen nach Artikel 3.
-
-3 Der Bundesrat regelt die Aufklärungsbereiche, die Organisation und das Verfahren
-
-der Funkaufklärung. Er legt fest, für wie lange die erfassten Kommunikationen und
-Verbindungsdaten beim durchführenden Dienst gespeichert bleiben dürfen.
-4 Er stellt dabei insbesondere sicher, dass der durchführende Dienst aus den erfass-
-
-ten Kommunikationen:
-a.
-
-nur Informationen über sicherheitspolitisch bedeutsame Vorgänge im Ausland weiterleitet;
-
-b.
-
-Informationen über Personen im Inland nur weiterleitet, wenn sie für das
-Verständnis eines Vorgangs im Ausland notwendig sind und zuvor anonymisiert wurden.
-
-5 Der durchführende Dienst leitet aus den erfassten Kommunikationen Informatio-
-
-nen über Vorgänge im Inland weiter, wenn sie auf eine konkrete Bedrohung der
-inneren Sicherheit nach Artikel 6 Absatz 1 Buchstabe a hinweisen.
-6 Stösst er bei seiner Tätigkeit auf erfasste Kommunikationen, die keine Informatio-
-
-nen über sicherheitspolitisch bedeutsame Vorgänge im Ausland und keine Hinweise
-auf eine konkrete Bedrohung der inneren Sicherheit enthalten, so vernichtet er diese
-so rasch wie möglich.
-
-18
-
-Nachrichtendienstgesetz
-
-121
-
-7. Abschnitt: Kabelaufklärung
-Art. 39
-
-Allgemeine Bestimmungen
-
-1 Der NDB kann den durchführenden Dienst damit beauftragen, zur Beschaffung
-
-von Informationen über sicherheitspolitisch bedeutsame Vorgänge im Ausland
-(Art. 6 Abs. 1 Bst. b) sowie zur Wahrung weiterer wichtiger Landesinteressen nach
-Artikel 3 grenzüberschreitende Signale aus leitungsgebundenen Netzen zu erfassen.
-2 Befindet sich sowohl der Sender als auch der Empfänger in der Schweiz, so ist die
-
-Verwendung der erfassten Signale nach Absatz 1 nicht zulässig. Kann der durchführende Dienst solche Signale nicht bereits bei der Erfassung ausscheiden, so sind die
-beschafften Daten zu vernichten, sobald erkannt wird, dass sie von solchen Signalen
-stammen.
-3 Daten aus erfassten Signalen dürfen nur an den NDB weitergeleitet werden, wenn
-
-deren Inhalt den für die Erfüllung des Auftrags definierten Suchbegriffen entspricht.
-Die Suchbegriffe sind so zu definieren, dass ihre Anwendung möglichst geringe
-Eingriffe in die Privatsphäre von Personen verursacht. Angaben über schweizerische
-natürliche oder juristische Personen sind als Suchbegriffe nicht zulässig.
-4 Der Bundesrat regelt:
-
-a.
-
-die zulässigen Aufklärungsbereiche;
-
-b.
-
-die Organisation und die Einzelheiten des Verfahrens der Kabelaufklärung;
-
-c.
-
-die maximale Aufbewahrungsdauer der erfassten Inhalts- und Verbindungsdaten aus der Kabelaufklärung beim durchführenden Dienst.
-
-Art. 40
-
-Genehmigungspflicht
-
-1 Aufträge zur Kabelaufklärung sind genehmigungspflichtig.
-2 Bevor der NDB einen Auftrag zur Kabelaufklärung erteilt, holt er die Genehmi-
-
-gung des Bundesverwaltungsgerichts sowie die Freigabe durch die Vorsteherin oder
-den Vorsteher des VBS ein.
-3 Die Vorsteherin oder der Vorsteher des VBS konsultiert vorgängig die Vorsteherin
-
-oder den Vorsteher des EDA und die Vorsteherin oder den Vorsteher des EJPD.
-Art. 41
-
-Genehmigungsverfahren
-
-1 Beabsichtigt der NDB, einen Auftrag zur Kabelaufklärung zu erteilen, so unter-
-
-breitet er dem Bundesverwaltungsgericht einen Antrag mit:
-a.
-
-der Beschreibung des Auftrags an den durchführenden Dienst;
-
-b.
-
-der Begründung der Notwendigkeit des Einsatzes;
-
-c.
-
-der Angabe der Kategorien von Suchbegriffen;
-
-d.
-
-der Angabe der Betreiberinnen von leitungsgebundenen Netzen und der Anbieterinnen von Telekommunikationsdienstleistungen, welche die für die
-
-19
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-Durchführung der Kabelaufklärung notwendigen Signale liefern müssen;
-und
-e.
-
-der Angabe von Beginn und Ende des Auftrags.
-
-2 Das weitere Verfahren richtet sich nach den Artikeln 29–32.
-3 Die Genehmigung gilt für höchstens sechs Monate. Sie kann nach demselben
-
-Verfahren um jeweils höchstens drei Monate verlängert werden.
-Art. 42
-
-Durchführung
-
-1 Der durchführende Dienst nimmt die Signale der Betreiberinnen und Anbieterin-
-
-nen nach Artikel 41 Absatz 1 Buchstabe d entgegen, wandelt sie in Daten um und
-beurteilt anhand des Inhalts, welche Daten er an den NDB weiterleitet.
-2 Er leitet ausschliesslich Daten an den NDB weiter, die Informationen zu den für die
-Erfüllung des Auftrags definierten Suchbegriffen enthalten. Informationen über Personen im Inland leitet er nur dann an den NDB weiter, wenn sie für das Verständnis
-eines Vorgangs im Ausland notwendig sind und zuvor anonymisiert wurden.
-3 Enthalten die Daten Informationen über Vorgänge im In- oder Ausland, die auf
-
-eine konkrete Bedrohung der inneren Sicherheit nach Artikel 6 Absatz 1 Buchstabe a hinweisen, so leitet der durchführende Dienst sie unverändert an den NDB
-weiter.
-4 Daten, die keine Informationen nach den Absätzen 2 und 3 enthalten, sind vom
-
-durchführenden Dienst so rasch wie möglich zu vernichten.
-5 Für die nachrichtendienstliche Auswertung der Daten ist der NDB zuständig.
-
-Art. 43
-
-Pflichten der Betreiberinnen von leitungsgebundenen Netzen und
-der Anbieterinnen von Telekommunikationsdienstleistungen
-
-1 Die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von
-
-Telekommunikationsdienstleistungen sind verpflichtet, dem durchführenden Dienst
-oder dem NDB die für die Durchführung der Kabelaufklärung notwendigen technischen Angaben zu machen.
-2 Liegt die Freigabe für einen Auftrag vor, so sind die Betreiberinnen von leitungs-
-
-gebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen verpflichtet, die Signale an den durchführenden Dienst zu liefern. Von ihnen
-angebrachte Verschlüsselungen müssen sie entfernen.
-3 Die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von
-
-Telekommunikationsdienstleistungen sind verpflichtet, die Aufträge geheim zu
-halten.
-4 Der Bund entschädigt die Betreiberinnen von leitungsgebundenen Netzen und die
-
-Anbieterinnen von Telekommunikationsdienstleistungen. Der Bundesrat regelt die
-Höhe der Entschädigung nach Massgabe der Kosten für die Lieferung der Signale an
-den durchführenden Dienst.
-
-20
-
-Nachrichtendienstgesetz
-
-121
-
-4. Kapitel: Datenbearbeitung und Archivierung
-1. Abschnitt:
-Grundsätze, Qualitätssicherung und Datenbearbeitung
-in den Kantonen
-Art. 44
-
-Grundsätze
-
-1 Der NDB und die kantonalen Vollzugsbehörden dürfen Personendaten, einschliess-
-
-lich besonders schützenswerter Personendaten und Persönlichkeitsprofile, bearbeiten.
-2 Der NDB kann Informationen, die sich als Desinformation oder Falschinformation
-
-herausstellen, weiter bearbeiten, wenn dies für die Beurteilung der Lage oder einer
-Quelle notwendig ist. Er kennzeichnet die betreffenden Daten als unrichtig.
-3 Er kann dieselben Daten in mehrere Informationssysteme überführen. Es gelten die
-
-Vorgaben des jeweiligen Informationssystems.
-4 Er
-
-kann die Daten innerhalb eines Informationssystems vernetzt erfassen und
-automatisiert auswerten.
-Art. 45
-
-Qualitätssicherung
-
-1 Der NDB beurteilt die Erheblichkeit und Richtigkeit der Personendaten, bevor er
-
-sie in einem Informationssystem erfasst. Meldungen, die mehrere Personendaten
-enthalten, beurteilt er als Ganzes, bevor er sie in der Aktenablage erfasst.
-2 Er erfasst nur Daten, die zur Erfüllung der Aufgaben nach Artikel 6 dienen, unter
-
-Beachtung von Artikel 5 Absätze 5–8.
-3 Er vernichtet Daten, die in keinem Informationssystem erfasst werden dürfen, oder
-
-sendet sie an den Absender zur weiteren Abklärung oder zur Bearbeitung in dessen
-eigener Zuständigkeit zurück.
-4 Er überprüft periodisch in allen Informationssystemen, ob die erfassten Personen-
-
-datensätze zur Erfüllung seiner Aufgaben weiterhin notwendig sind. Er löscht nicht
-mehr benötigte Datensätze. Unrichtige Daten werden sofort korrigiert oder gelöscht;
-vorbehalten bleibt Artikel 44 Absatz 2.
-5 Die interne Qualitätssicherungsstelle des NDB nimmt folgende Aufgaben wahr:
-
-a.
-
-Sie überprüft die Personendaten im System IASA-GEX NDB (Art. 50) auf
-ihre Erheblichkeit und Richtigkeit.
-
-b.
-
-Sie überprüft periodisch die im System INDEX NDB (Art. 51) erfassten Berichte der kantonalen Vollzugsbehörden auf ihre Erheblichkeit und Richtigkeit.
-
-c.
-
-Sie kontrolliert in allen Informationssystemen des NDB stichprobenweise
-die Rechtmässigkeit, Zweckmässigkeit, Wirksamkeit und Richtigkeit der
-Datenbearbeitungen.
-
-21
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-d.
-
-Sie löscht Daten im System INDEX NDB, die aus Vorabklärungen der Kantone stammen und deren Erfassung mehr als fünf Jahre zurückliegt, sowie
-Daten, deren Löschung der Kanton beantragt.
-
-e.
-
-Sie sorgt für interne Schulungen der Mitarbeiterinnen und Mitarbeiter des
-NDB zu Fragen des Datenschutzes.
-
-Art. 46
-
-Datenbearbeitung in den Kantonen
-
-1 Die
-
-kantonalen Vollzugsbehörden führen keine eigenen Datensammlungen in
-Anwendung dieses Gesetzes.
-
-2 Bearbeiten die Kantone Daten in eigener Zuständigkeit, so sorgen sie dafür, dass
-
-die kantonalen Daten keinen Hinweis auf Bestand und Inhalt der Bundesdaten
-enthalten.
-3 Die kantonalen Vollzugsbehörden dürfen Lagebeurteilungen und Daten, die sie
-
-vom NDB erhalten haben, weitergeben, wenn es für die Beurteilung von Massnahmen zur Wahrung der Sicherheit oder für die Abwendung einer erheblichen Gefährdung notwendig ist. Der Bundesrat regelt, an welche Stellen und in welchem Umfang die Weitergabe zulässig ist.
-
-2. Abschnitt: Nachrichtendienstliche Informationssysteme
-Art. 47
-
-Informationssysteme des NDB
-
-1 Der NDB betreibt zur Erfüllung seiner Aufgaben nach Artikel 6 folgende Informa-
-
-tionssysteme:
-a.
-
-IASA NDB (Art. 49);
-
-b.
-
-IASA-GEX NDB (Art. 50);
-
-c.
-
-INDEX NDB (Art. 51);
-
-d.
-
-GEVER NDB (Art. 52);
-
-e.
-
-ELD (Art. 53);
-
-f.
-
-OSINT-Portal (Art. 54);
-
-g.
-
-Quattro P (Art. 55);
-
-h.
-
-ISCO (Art. 56);
-
-i.
-
-Restdatenspeicher (Art. 57).
-
-2 Der Bundesrat regelt für jedes Informationssystem des NDB:
-
-22
-
-a.
-
-den Katalog der Personendaten;
-
-b.
-
-die Zuständigkeiten bei der Datenbearbeitung;
-
-c.
-
-die Zugriffsrechte;
-
-Nachrichtendienstgesetz
-
-121
-
-d.
-
-die Häufigkeit der Qualitätssicherung unter Berücksichtigung der Schwere
-des durch die Datenbearbeitung bewirkten Eingriffs in die verfassungsmässigen Rechte;
-
-e.
-
-die Aufbewahrungsdauer der Daten unter Berücksichtigung der spezifischen
-Bedürfnisse des NDB in Bezug auf die jeweiligen Aufgabengebiete;
-
-f.
-
-die Löschung der Daten;
-
-g.
-
-die Datensicherheit.
-
-Art. 48
-
-Zuweisung der Daten zu den Informationssystemen
+###### Art. 48 Zuweisung der Daten zu den Informationssystemen
 
 Der NDB weist eingehende Daten wie folgt zu:
-a.
 
-Daten mit Informationen über gewalttätigen Extremismus: dem System
-IASA-GEX NDB;
+- a. Daten mit Informationen über gewalttätigen Extremismus: dem System IASA-GEX NDB;
+- b. Daten mit Informationen, die ausschliesslich administrative Prozesse auslösen: dem System GEVER NDB;
+- c. Daten mit Informationen, die ausschliesslich sicherheitspolizeiliche Massnahmen betreffen: dem System ELD;
+- d. Daten aus öffentlich zugänglichen Quellen: dem System OSINT-Portal;
+- e. Daten aus Grenz- und Zollkontrollen: dem System Quattro P;
+- f. Daten, die ausschliesslich der Aufgabenkontrolle und der Steuerung der Funk- und Kabelaufklärung dienen: dem System ISCO;
+- g. übrige Daten: dem System Restdatenspeicher.
 
-b.
+###### Art. 49 IASA NDB
 
-Daten mit Informationen, die ausschliesslich administrative Prozesse auslösen: dem System GEVER NDB;
+<sup>1</sup> Das integrale Analysesystem des NDB (IASA NDB) dient der nachrichtendienstlichen Auswertung von Daten.
 
-c.
+<sup>2</sup> Es enthält Daten, welche die Aufgabengebiete nach Artikel 6 Absatz 1 betreffen, mit Ausnahme der Daten über den gewalttätigen Extremismus.
 
-Daten mit Informationen, die ausschliesslich sicherheitspolizeiliche Massnahmen betreffen: dem System ELD;
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Erfassung, Recherche, Auswertung und Qualitätssicherung der Daten beauftragt sind, haben im Abrufverfahren Zugriff auf IASA NDB. Sie können mit Hilfe von IASA NDB Datenrecherchen in allen Informationssystemen des NDB vornehmen, für die sie die Zugriffsberechtigung haben.
 
-d.
+###### Art. 50 IASA-GEX NDB
 
-Daten aus öffentlich zugänglichen Quellen: dem System OSINT-Portal;
+<sup>1</sup> Das integrale Analysesystem Gewaltextremismus des NDB (IASA-GEX NDB) dient der Erfassung, Bearbeitung und Auswertung von Informationen, die den gewalttätigen Extremismus betreffen.
 
-e.
+<sup>2</sup> Es enthält die Daten, die den gewalttätigen Extremismus betreffen.
 
-Daten aus Grenz- und Zollkontrollen: dem System Quattro P;
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Erfassung, Recherche, Auswertung und Qualitätssicherung der Daten beauftragt sind, haben im Abrufverfahren Zugriff auf IASA-GEX NDB.
 
-f.
+###### Art. 51 INDEX NDB
 
-Daten, die ausschliesslich der Aufgabenkontrolle und der Steuerung der
-Funk- und Kabelaufklärung dienen: dem System ISCO;
+<sup>1</sup>
 
-g.
+Das Informationssystem INDEX NDB dient:
 
-übrige Daten: dem System Restdatenspeicher.
+- a. der Feststellung, ob der NDB über eine Person, eine Organisation, eine Gruppierung, einen Gegenstand oder ein Ereignis Daten bearbeitet;
+- b. der Ablage der von den kantonalen Vollzugsbehörden erstellten Berichte;
+- c. der Bearbeitung von Daten aus Vorabklärungen der kantonalen Vollzugsbehörden.
 
-Art. 49
+<sup>2</sup> Es ermöglicht den Behörden, die nicht am besonders gesicherten Netzwerk des NDB angeschlossen sind, den Zugriff auf die Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen, und deren sichere Übermittlung.
 
-IASA NDB
+<sup>3</sup>
 
-1 Das integrale Analysesystem des NDB (IASA NDB) dient der nachrichtendienst-
+Es enthält:
 
-lichen Auswertung von Daten.
-2 Es enthält Daten, welche die Aufgabengebiete nach Artikel 6 Absatz 1 betreffen,
+- a. Daten zur Identifikation der in den Informationssystemen IASA NDB und IASA-GEX NDB erfassten Personen, Organisationen, Gruppierungen, Gegenstände und Ereignisse;
+- b. die von den kantonalen Vollzugsbehörden selbstständig oder im Auftrag des NDB erstellten Berichte;
+- c. Daten aus Vorabklärungen der kantonalen Vollzugsbehörden.
 
-mit Ausnahme der Daten über den gewalttätigen Extremismus.
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Erfassung, Recherche,
+<sup>4</sup>
 
-Auswertung und Qualitätssicherung der Daten beauftragt sind, haben im Abrufverfahren Zugriff auf IASA NDB. Sie können mit Hilfe von IASA NDB Datenrecherchen in allen Informationssystemen des NDB vornehmen, für die sie die
-Zugriffsberechtigung haben.
-Art. 50
+Die folgenden Personen haben im Abrufverfahren Zugriff auf die nachstehenden Daten in INDEX NDB:
 
-IASA-GEX NDB
+- a. die Mitarbeiterinnen und Mitarbeiter des NDB auf die Daten nach Absatz 3 Buchstaben a und b, sofern sie mit dem frühzeitigen Erkennen und Verhindern von Bedrohungen für die Schweiz und ihre Bevölkerung beauftragt sind;
+- b. die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden zur Erfüllung ihrer Aufgaben nach diesem Gesetz sowie zur Bearbeitung und Weitergabe ihrer Daten aus Vorabklärungen und ihrer Berichte an den NDB und an andere kantonale Vollzugsbehörden; Zugriff auf die Daten nach Absatz 3 Buchstabe c haben ausschliesslich die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörde, welche die Vorabklärungen durchgeführt hat, sowie die Mitarbeiterinnen und Mitarbeiter der Qualitätssicherungsstelle des NDB;
+- c. die Mitarbeiterinnen und Mitarbeiter des Bundesamtes für Polizei auf die Daten nach Absatz 3 Buchstabe a zur Durchführung sicherheits-, kriminal- und verwaltungspolizeilicher Aufgaben und zur Überprüfung von Verdachtsfällen von Geldwäscherei und Terrorfinanzierung bei Meldungen von schweizerischen Finanzinstituten;
+- d. die Mitarbeiterinnen und Mitarbeiter der für die Informations- und Objektsicherheit zuständigen Dienststelle des VBS auf die Daten nach Absatz 3 Buchstabe a zur Durchführung von Personensicherheitsprüfungen.
 
-1 Das integrale Analysesystem Gewaltextremismus des NDB (IASA-GEX NDB)
+###### Art. 52 GEVER NDB
 
-dient der Erfassung, Bearbeitung und Auswertung von Informationen, die den gewalttätigen Extremismus betreffen.
-2 Es enthält die Daten, die den gewalttätigen Extremismus betreffen.
+<sup>1</sup> Das Informationssystem zur Geschäftsverwaltung des NDB (GEVER NDB) dient der Geschäftsbearbeitung und -kontrolle sowie zur Sicherung effizienter Arbeitsabläufe.
 
-23
+<sup>2</sup>
 
-121
+Es enthält:
 
-Sicherheit der Eidgenossenschaft
+- a. Daten zu administrativen Geschäften;
+- b. alle ausgehenden nachrichtendienstlichen Produkte des NDB;
+- c. Daten, die zur Erstellung der Inhalte nach den Buchstaben a und b verwendet wurden;
+- d. Informationen, die für die Geschäftskontrolle insbesondere im Bereich Personensicherheitsprüfungen notwendig sind.
 
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Erfassung, Recherche,
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB haben im Abrufverfahren Zugriff auf GEVER NDB.
 
-Auswertung und Qualitätssicherung der Daten beauftragt sind, haben im Abrufverfahren Zugriff auf IASA-GEX NDB.
-Art. 51
+###### Art. 53 ELD
 
-INDEX NDB
+<sup>1</sup> Das Informationssystem zur elektronischen Lagedarstellung (ELD) dient den zuständigen Behörden des Bundes und der Kantone als Führungsinstrument und der Verbreitung von Informationen im Hinblick auf die Steuerung und Umsetzung von sicherheitspolizeilichen Massnahmen, namentlich bei Ereignissen, bei denen Gewalttätigkeiten befürchtet werden.
 
-1 Das Informationssystem INDEX NDB dient:
+<sup>2</sup> Es enthält Daten über Ereignisse und über Massnahmen zur Wahrung der inneren oder äusseren Sicherheit.
 
-a.
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB und der zuständigen Behörden von Bund und Kantonen, die mit der sicherheitspolitischen Führung oder der Einschätzung oder Bewältigung von lagerelevanten Ereignissen beauftragt sind, haben im Abrufverfahren Zugriff auf ELD.
 
-der Feststellung, ob der NDB über eine Person, eine Organisation, eine
-Gruppierung, einen Gegenstand oder ein Ereignis Daten bearbeitet;
+<sup>4</sup> Bei besonderen Ereignissen kann der NDB auch privaten Stellen sowie ausländischen Sicherheits- und Polizeibehörden zeitlich begrenzt Zugriff im Abrufverfahren gewähren. Der Zugriff ist beschränkt auf diejenigen Daten des Systems, die diese Stellen und Behörden für die Erfüllung ihrer Aufgaben im Zusammenhang mit der Bewältigung eines solchen Ereignisses benötigen.
 
-b.
+###### Art. 54 OSINT-Portal
 
-der Ablage der von den kantonalen Vollzugsbehörden erstellten Berichte;
+<sup>1</sup> Das Portal «Open Source Intelligence» (OSINT-Portal) dient dem NDB zur Bereitstellung von Daten aus öffentlich zugänglichen Quellen.
 
-c.
+<sup>2</sup> Es enthält Daten, die bei der Nutzung öffentlich zugänglicher Quellen anfallen.
 
-der Bearbeitung von Daten aus Vorabklärungen der kantonalen Vollzugsbehörden.
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB haben im Abrufverfahren Zugriff auf das OSINT-Portal.
 
-2 Es ermöglicht den Behörden, die nicht am besonders gesicherten Netzwerk des
+<sup>4</sup> Den Mitarbeiterinnen und Mitarbeitern der kantonalen Vollzugsbehörden kann im Abrufverfahren Zugriff auf bestimmte Daten des OSINT-Portals gewährt werden.
 
-NDB angeschlossen sind, den Zugriff auf die Daten, die sie zur Erfüllung ihrer
-gesetzlichen Aufgaben benötigen, und deren sichere Übermittlung.
-3 Es enthält:
+###### Art. 55 Quattro P
 
-a.
+<sup>1</sup> Der NDB kann ein Informationssystem (Quattro P) betreiben, das der Identifikation von bestimmten Kategorien von ausländischen Personen dient, die in die Schweiz einreisen oder aus der Schweiz ausreisen, und der Feststellung von deren Ein- und Ausreisedaten.
 
-Daten zur Identifikation der in den Informationssystemen IASA NDB und
-IASA-GEX NDB erfassten Personen, Organisationen, Gruppierungen, Gegenstände und Ereignisse;
+<sup>2</sup> Es enthält Daten, die im Rahmen von Grenz- und Zollkontrollen bei Grenzstellen anfallen und die der Identifikation der Personen und ihrer Reisebewegungen dienen.
 
-b.
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB, die im Zusammenhang mit der Erfüllung von Aufgaben nach Artikel 6 mit der Identifikation von Personen beauftragt sind, haben im Abrufverfahren Zugriff auf Quattro P.
 
-die von den kantonalen Vollzugsbehörden selbstständig oder im Auftrag des
-NDB erstellten Berichte;
+<sup>4</sup> Der Bundesrat legt für Quattro P in einer nicht öffentlichen Liste die Kategorien der zu erfassenden Personen fest; er orientiert sich dabei an der aktuellen Bedrohungslage.
 
-c.
+###### Art. 56 ISCO
 
-Daten aus Vorabklärungen der kantonalen Vollzugsbehörden.
+<sup>1</sup> Das Informationssystem Kommunikationsaufklärung (ISCO) dient der Kontrolle und zur Steuerung der Funk- und Kabelaufklärung.
 
-4 Die folgenden Personen haben im Abrufverfahren Zugriff auf die nachstehenden
+<sup>2</sup> Es enthält Daten zur Steuerung der Aufklärungsmittel sowie zum Controlling und Reporting.
 
-Daten in INDEX NDB:
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Steuerung der Funk- und Kabelaufklärung betraut sind, haben im Abrufverfahren Zugriff auf ISCO.
 
-24
+###### Art. 57 Restdatenspeicher
 
-a.
+<sup>1</sup> Der Restdatenspeicher dient der Ablage der Daten, die bei der Zuweisung nach Artikel 48 nicht unmittelbar einem anderen System zugewiesen werden können.
 
-die Mitarbeiterinnen und Mitarbeiter des NDB auf die Daten nach Absatz 3
-Buchstaben a und b, sofern sie mit dem frühzeitigen Erkennen und Verhindern von Bedrohungen für die Schweiz und ihre Bevölkerung beauftragt
-sind;
+<sup>2</sup> Enthält ein im Restdatenspeicher abzulegender Informationseingang Personendaten, so erfolgt die Beurteilung seiner Erheblichkeit und Richtigkeit nach Artikel 45 Absatz 1 für den Eingang als Ganzes und nicht in Bezug auf die einzelnen Personendaten. Eine Einzelbeurteilung erfolgt, wenn die Personendaten in ein anderes Informationssystem überführt werden.
 
-b.
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Erfassung, der Recherche, der Auswertung und der Qualitätssicherung der Daten beauftragt sind, haben im Abrufverfahren Zugriff auf den Restdatenspeicher.
 
-die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden zur
-Erfüllung ihrer Aufgaben nach diesem Gesetz sowie zur Bearbeitung und
-Weitergabe ihrer Daten aus Vorabklärungen und ihrer Berichte an den NDB
-und an andere kantonale Vollzugsbehörden; Zugriff auf die Daten nach Absatz 3 Buchstabe c haben ausschliesslich die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörde, welche die Vorabklärungen durchgeführt hat, sowie die Mitarbeiterinnen und Mitarbeiter der Qualitätssicherungsstelle des NDB;
+<sup>4</sup> Die maximale Aufbewahrungsdauer der Daten beträgt 10 Jahre.
 
-c.
+## 3. Abschnitt: Daten aus genehmigungspflichtigen Beschaffungsmassnahmen
 
-die Mitarbeiterinnen und Mitarbeiter des Bundesamtes für Polizei auf die
-Daten nach Absatz 3 Buchstabe a zur Durchführung sicherheits-, kriminalund verwaltungspolizeilicher Aufgaben und zur Überprüfung von Verdachtsfällen von Geldwäscherei und Terrorfinanzierung bei Meldungen von
-schweizerischen Finanzinstituten;
+###### Art. 58
 
-Nachrichtendienstgesetz
+<sup>1</sup> Der NDB speichert die Daten aus genehmigungspflichtigen Beschaffungsmassnahmen nach Artikel 26 fallbezogen und gesondert von den Informationssystemen nach Artikel 47.
 
-d.
+<sup>2</sup> Er sorgt dafür, dass aus genehmigungspflichtigen Beschaffungsmassnahmen stammende Personendaten, die keinen Bezug zur spezifischen Bedrohungslage aufweisen, nicht verwendet werden und spätestens 30 Tage nach Beendigung der Massnahme vernichtet werden.
 
-121
+<sup>3</sup> Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine Person, die einer der in den Artikeln 171–173 StPO[^20] genannten Berufsgruppen angehört, erfolgt die Aussonderung und Vernichtung der Daten, die keinen Bezug zur spezifischen Bedrohungslage aufweisen, unter der Leitung[^21] des Bundesverwaltungsgerichts. Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine andere Person, sind Daten, zu denen einer Person gemäss den Artikeln 171–173 StPO ein Zeugnisverweigerungsrecht zusteht, ebenfalls zu vernichten.
 
-die Mitarbeiterinnen und Mitarbeiter der für die Informations- und Objektsicherheit zuständigen Dienststelle des VBS auf die Daten nach Absatz 3
-Buchstabe a zur Durchführung von Personensicherheitsprüfungen.
+<sup>4</sup> Er kann im Einzelfall und unter Beachtung von Artikel 5 Absätze 5–8 Personendaten zusätzlich im dafür vorgesehenen Informationssystem nach Artikel 47 Absatz 1 ablegen, sofern sie Informationen enthalten, die für die Erfüllung der Aufgaben nach Artikel 6 Absatz 1 benötigt werden.
 
-Art. 52
+<sup>5</sup> Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Durchführung einer Beschaffungsmassnahme und der Auswertung der Ergebnisse beauftragt sind, haben im Abrufverfahren Zugriff auf die betreffenden Daten.
 
-GEVER NDB
+<sup>6</sup>
 
-1 Das Informationssystem zur Geschäftsverwaltung des NDB (GEVER NDB) dient
+Der Bundesrat regelt:
 
-der Geschäftsbearbeitung und -kontrolle sowie zur Sicherung effizienter Arbeitsabläufe.
-2 Es enthält:
+- a. den Katalog der Personendaten;
+- b. die Bearbeitungs- und Zugriffsrechte;
+- c. die Aufbewahrungsdauer der Daten und das Verfahren der Datenvernichtung;
+- d. die Datensicherheit.
 
-a.
+## 4. Abschnitt: Besondere Bestimmungen über den Datenschutz
 
-Daten zu administrativen Geschäften;
+###### Art. 59 Überprüfung vor der Bekanntgabe
 
-b.
+Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, dass die Personendaten den rechtlichen Vorgaben nach diesem Gesetz genügen und dass ihre Bekanntgabe rechtlich vorgesehen und im konkreten Fall notwendig ist.
 
-alle ausgehenden nachrichtendienstlichen Produkte des NDB;
+###### Art. 60 Bekanntgabe von Personendaten an inländische Behörden
 
-c.
+<sup>1</sup> Der NDB gibt Personendaten inländischen Behörden bekannt, wenn dies zur Wahrung der inneren oder äusseren Sicherheit notwendig ist. Der Bundesrat bestimmt die betreffenden Behörden.
 
-Daten, die zur Erstellung der Inhalte nach den Buchstaben a und b verwendet wurden;
+<sup>2</sup> Dienen Erkenntnisse des NDB anderen Behörden zur Strafverfolgung, zur Verhinderung von schweren Straftaten oder zur Aufrechterhaltung der öffentlichen Ordnung, so stellt der NDB ihnen diese unter Wahrung des Quellenschutzes unaufgefordert oder auf Anfrage hin zur Verfügung.
 
-d.
+<sup>3</sup> Der NDB gibt Daten aus genehmigungspflichtigen Beschaffungsmassnahmen immer dann einer Strafverfolgungsbehörde bekannt, wenn sie konkrete Anhaltspunkte für eine Straftat enthalten, zu deren Verfolgung die Strafverfolgungsbehörde eine vergleichbare strafprozessuale Massnahme anordnen dürfte.
 
-Informationen, die für die Geschäftskontrolle insbesondere im Bereich Personensicherheitsprüfungen notwendig sind.
+<sup>4</sup> Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das weitere Verfahren richtet sich nach der StPO[^22] oder dem Militärstrafprozess vom 23. März 1979[^23].
 
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB haben im Abrufverfahren Zugriff
+###### Art. 61 Bekanntgabe von Personendaten an ausländische Behörden
 
-auf GEVER NDB.
-Art. 53
+<sup>1</sup> Der NDB kann Personendaten oder Listen von Personendaten ins Ausland bekannt geben. Er prüft vor jeder Bekanntgabe, ob die rechtlichen Voraussetzungen für die Bekanntgabe erfüllt sind.
 
-ELD
+<sup>2</sup>
 
-1 Das
+Gewährleistet die Gesetzgebung des Empfängerstaates keinen angemessenen Datenschutz, so können Personendaten diesem Staat in Abweichung von Artikel 6 Absatz 2 des Bundesgesetzes vom 19. Juni 1992[^24] über den Datenschutz (DSG) nur bekannt gegeben werden, wenn die Schweiz mit ihm diplomatische Beziehungen pflegt und eine der folgenden Voraussetzungen erfüllt ist:
 
-Informationssystem zur elektronischen Lagedarstellung (ELD) dient den
-zuständigen Behörden des Bundes und der Kantone als Führungsinstrument und der
-Verbreitung von Informationen im Hinblick auf die Steuerung und Umsetzung von
-sicherheitspolizeilichen Massnahmen, namentlich bei Ereignissen, bei denen Gewalttätigkeiten befürchtet werden.
+- a. Die Schweiz ist aufgrund eines Gesetzes oder eines völkerrechtlichen Vertrags dazu verpflichtet, ihm die Personendaten bekannt zu geben.
+- b. Dies ist zur Wahrung eines überwiegenden öffentlichen Sicherheitsinteresses der Schweiz oder des Empfängerstaats wie der Verhinderung oder Aufklärung einer auch in der Schweiz strafbaren schweren Straftat notwendig.
+- c. Dies ist zur Begründung eines Ersuchens der Schweiz um Information notwendig.
+- d. Dies liegt im Interesse der betroffenen Person und diese hat der Bekanntgabe vorgängig zugestimmt oder deren Zustimmung kann nach den Umständen eindeutig angenommen werden.
+- e. Dies ist zum Schutz von Leib und Leben von Dritten notwendig.
 
-2 Es enthält Daten über Ereignisse und über Massnahmen zur Wahrung der inneren
+<sup>3</sup> Der NDB kann im Einzelfall Personendaten Staaten bekannt geben, mit denen die Schweiz diplomatische Beziehungen pflegt, wenn der ersuchende Staat schriftlich zusichert, über das Einverständnis der betroffenen Person zu verfügen, und dem ersuchenden Staat dadurch die Beurteilung ermöglicht wird, ob die betroffene Person an den klassifizierten Projekten des Auslandes im Bereich der inneren oder äusseren Sicherheit mitwirken oder Zugang zu klassifizierten Informationen, Materialien oder Anlagen des Auslandes erhalten kann.
 
-oder äusseren Sicherheit.
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB und der zuständigen Behörden von
+<sup>4</sup> Er kann Personendaten im Abrufverfahren ausländischen Sicherheitsorganen bekannt geben, deren Staaten ein angemessenes Datenschutzniveau gewährleisten und mit denen die Schweiz einen Vertrag nach Artikel 70 Absatz 3 abgeschlossen hat.
 
-Bund und Kantonen, die mit der sicherheitspolitischen Führung oder der Einschätzung oder Bewältigung von lagerelevanten Ereignissen beauftragt sind, haben im
-Abrufverfahren Zugriff auf ELD.
-4 Bei besonderen Ereignissen kann der NDB auch privaten Stellen sowie ausländi-
+<sup>5</sup> Personendaten dürfen einem ausländischen Sicherheitsorgan nicht bekannt gegeben werden, wenn die betroffene Person dadurch der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^25] zum Schutze der Menschenrechte und Grundfreiheiten oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt wird.
 
-schen Sicherheits- und Polizeibehörden zeitlich begrenzt Zugriff im Abrufverfahren
-gewähren. Der Zugriff ist beschränkt auf diejenigen Daten des Systems, die diese
-Stellen und Behörden für die Erfüllung ihrer Aufgaben im Zusammenhang mit der
-Bewältigung eines solchen Ereignisses benötigen.
-Art. 54
+<sup>6</sup> Werden die Personendaten in einem rechtlichen Verfahren benötigt, so gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
-OSINT-Portal
-
-1 Das Portal «Open Source Intelligence» (OSINT-Portal) dient dem NDB zur Bereit-
-
-stellung von Daten aus öffentlich zugänglichen Quellen.
-2 Es enthält Daten, die bei der Nutzung öffentlich zugänglicher Quellen anfallen.
-
-25
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB haben im Abrufverfahren Zugriff
-
-auf das OSINT-Portal.
-4 Den Mitarbeiterinnen und Mitarbeitern der kantonalen Vollzugsbehörden kann im
-
-Abrufverfahren Zugriff auf bestimmte Daten des OSINT-Portals gewährt werden.
-Art. 55
-
-Quattro P
-
-1 Der NDB kann ein Informationssystem (Quattro P) betreiben, das der Identifikati-
-
-on von bestimmten Kategorien von ausländischen Personen dient, die in die Schweiz
-einreisen oder aus der Schweiz ausreisen, und der Feststellung von deren Ein- und
-Ausreisedaten.
-2 Es enthält Daten, die im Rahmen von Grenz- und Zollkontrollen bei Grenzstellen
-
-anfallen und die der Identifikation der Personen und ihrer Reisebewegungen dienen.
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB, die im Zusammenhang mit der
-
-Erfüllung von Aufgaben nach Artikel 6 mit der Identifikation von Personen beauftragt sind, haben im Abrufverfahren Zugriff auf Quattro P.
-4 Der Bundesrat legt für Quattro P in einer nicht öffentlichen Liste die Kategorien
-
-der zu erfassenden Personen fest; er orientiert sich dabei an der aktuellen Bedrohungslage.
-Art. 56
-
-ISCO
-
-1 Das Informationssystem Kommunikationsaufklärung (ISCO) dient der Kontrolle
-
-und zur Steuerung der Funk- und Kabelaufklärung.
-2 Es enthält Daten zur Steuerung der Aufklärungsmittel sowie zum Controlling und
-
-Reporting.
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Steuerung der Funk-
-
-und Kabelaufklärung betraut sind, haben im Abrufverfahren Zugriff auf ISCO.
-Art. 57
-
-Restdatenspeicher
-
-1 Der Restdatenspeicher dient der Ablage der Daten, die bei der Zuweisung nach
-
-Artikel 48 nicht unmittelbar einem anderen System zugewiesen werden können.
-2 Enthält ein im Restdatenspeicher abzulegender Informationseingang Personenda-
-
-ten, so erfolgt die Beurteilung seiner Erheblichkeit und Richtigkeit nach Artikel 45
-Absatz 1 für den Eingang als Ganzes und nicht in Bezug auf die einzelnen Personendaten. Eine Einzelbeurteilung erfolgt, wenn die Personendaten in ein anderes
-Informationssystem überführt werden.
-3 Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Erfassung, der Recher-
-
-che, der Auswertung und der Qualitätssicherung der Daten beauftragt sind, haben im
-Abrufverfahren Zugriff auf den Restdatenspeicher.
-4 Die maximale Aufbewahrungsdauer der Daten beträgt 10 Jahre.
-
-26
-
-Nachrichtendienstgesetz
-
-121
-
-3. Abschnitt:
-Daten aus genehmigungspflichtigen Beschaffungsmassnahmen
-Art. 58
-1 Der NDB speichert die Daten aus genehmigungspflichtigen Beschaffungsmass-
-
-nahmen nach Artikel 26 fallbezogen und gesondert von den Informationssystemen
-nach Artikel 47.
-2 Er
-
-sorgt dafür, dass aus genehmigungspflichtigen Beschaffungsmassnahmen
-stammende Personendaten, die keinen Bezug zur spezifischen Bedrohungslage
-aufweisen, nicht verwendet werden und spätestens 30 Tage nach Beendigung der
-Massnahme vernichtet werden.
-
-3 Betrifft
-
-die genehmigungspflichtige Beschaffungsmassnahme eine Person, die
-einer der in den Artikeln 171–173 StPO19 genannten Berufsgruppen angehört, erfolgt die Aussonderung und Vernichtung der Daten, die keinen Bezug zur spezifischen Bedrohungslage aufweisen, unter der Leitung20 des Bundesverwaltungsgerichts. Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine andere
-Person, sind Daten, zu denen einer Person gemäss den Artikeln 171–173 StPO ein
-Zeugnisverweigerungsrecht zusteht, ebenfalls zu vernichten.
-
-4 Er kann im Einzelfall und unter Beachtung von Artikel 5 Absätze 5–8 Personenda-
-
-ten zusätzlich im dafür vorgesehenen Informationssystem nach Artikel 47 Absatz 1
-ablegen, sofern sie Informationen enthalten, die für die Erfüllung der Aufgaben nach
-Artikel 6 Absatz 1 benötigt werden.
-5 Die Mitarbeiterinnen und Mitarbeiter des NDB, die mit der Durchführung einer
-
-Beschaffungsmassnahme und der Auswertung der Ergebnisse beauftragt sind, haben
-im Abrufverfahren Zugriff auf die betreffenden Daten.
-6 Der Bundesrat regelt:
-
-a.
-
-den Katalog der Personendaten;
-
-b.
-
-die Bearbeitungs- und Zugriffsrechte;
-
-c.
-
-die Aufbewahrungsdauer der Daten und das Verfahren der Datenvernichtung;
-
-d.
-
-die Datensicherheit.
-
-4. Abschnitt: Besondere Bestimmungen über den Datenschutz
-Art. 59
-
-Überprüfung vor der Bekanntgabe
-
-Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher,
-dass die Personendaten den rechtlichen Vorgaben nach diesem Gesetz genügen und
-dass ihre Bekanntgabe rechtlich vorgesehen und im konkreten Fall notwendig ist.
-19
-20
-
-SR 312.0
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-
-27
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-Art. 60
-
-Bekanntgabe von Personendaten an inländische Behörden
-
-1 Der
-
-NDB gibt Personendaten inländischen Behörden bekannt, wenn dies zur
-Wahrung der inneren oder äusseren Sicherheit notwendig ist. Der Bundesrat bestimmt die betreffenden Behörden.
-
-2 Dienen Erkenntnisse des NDB anderen Behörden zur Strafverfolgung, zur Verhin-
-
-derung von schweren Straftaten oder zur Aufrechterhaltung der öffentlichen Ordnung, so stellt der NDB ihnen diese unter Wahrung des Quellenschutzes unaufgefordert oder auf Anfrage hin zur Verfügung.
-3 Der
-
-NDB gibt Daten aus genehmigungspflichtigen Beschaffungsmassnahmen
-immer dann einer Strafverfolgungsbehörde bekannt, wenn sie konkrete Anhaltspunkte für eine Straftat enthalten, zu deren Verfolgung die Strafverfolgungsbehörde
-eine vergleichbare strafprozessuale Massnahme anordnen dürfte.
-
-4 Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das
-
-weitere Verfahren richtet sich nach der StPO21 oder dem Militärstrafprozess vom
-23. März 197922.
-Art. 61
-
-Bekanntgabe von Personendaten an ausländische Behörden
-
-1 Der NDB kann Personendaten oder Listen von Personendaten ins Ausland bekannt
-
-geben. Er prüft vor jeder Bekanntgabe, ob die rechtlichen Voraussetzungen für die
-Bekanntgabe erfüllt sind.
-2 Gewährleistet
-
-die Gesetzgebung des Empfängerstaates keinen angemessenen
-Datenschutz, so können Personendaten diesem Staat in Abweichung von Artikel 6
-Absatz 2 des Bundesgesetzes vom 19. Juni 199223 über den Datenschutz (DSG) nur
-bekannt gegeben werden, wenn die Schweiz mit ihm diplomatische Beziehungen
-pflegt und eine der folgenden Voraussetzungen erfüllt ist:
-a.
-
-Die Schweiz ist aufgrund eines Gesetzes oder eines völkerrechtlichen Vertrags dazu verpflichtet, ihm die Personendaten bekannt zu geben.
-
-b.
-
-Dies ist zur Wahrung eines überwiegenden öffentlichen Sicherheitsinteresses
-der Schweiz oder des Empfängerstaats wie der Verhinderung oder Aufklärung einer auch in der Schweiz strafbaren schweren Straftat notwendig.
-
-c.
-
-Dies ist zur Begründung eines Ersuchens der Schweiz um Information notwendig.
-
-d.
-
-Dies liegt im Interesse der betroffenen Person und diese hat der Bekanntgabe
-vorgängig zugestimmt oder deren Zustimmung kann nach den Umständen
-eindeutig angenommen werden.
-
-e.
-
-Dies ist zum Schutz von Leib und Leben von Dritten notwendig.
-
-3 Der NDB kann im Einzelfall Personendaten Staaten bekannt geben, mit denen die
-
-Schweiz diplomatische Beziehungen pflegt, wenn der ersuchende Staat schriftlich
-zusichert, über das Einverständnis der betroffenen Person zu verfügen, und dem
-21
-22
-23
-
-28
-
-SR 312.0
-SR 322.1
-SR 235.1
-
-Nachrichtendienstgesetz
-
-121
-
-ersuchenden Staat dadurch die Beurteilung ermöglicht wird, ob die betroffene Person an den klassifizierten Projekten des Auslandes im Bereich der inneren oder
-äusseren Sicherheit mitwirken oder Zugang zu klassifizierten Informationen, Materialien oder Anlagen des Auslandes erhalten kann.
-4 Er
-
-kann Personendaten im Abrufverfahren ausländischen Sicherheitsorganen
-bekannt geben, deren Staaten ein angemessenes Datenschutzniveau gewährleisten
-und mit denen die Schweiz einen Vertrag nach Artikel 70 Absatz 3 abgeschlossen
-hat.
-
-5 Personendaten
-
-dürfen einem ausländischen Sicherheitsorgan nicht bekannt gegeben werden, wenn die betroffene Person dadurch der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 195024 zum Schutze der Menschenrechte und Grundfreiheiten oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt wird.
-6 Werden die Personendaten in einem rechtlichen Verfahren benötigt, so gelten die
-
-massgebenden Bestimmungen über die Rechtshilfe.
-Art. 62
-
-Bekanntgabe von Personendaten an Dritte
+###### Art. 62 Bekanntgabe von Personendaten an Dritte
 
 Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
-a.
 
-die betroffene Person der Weitergabe zugestimmt hat oder die Bekanntgabe
-zweifelsfrei im Interesse der betroffenen Person liegt;
+- a. die betroffene Person der Weitergabe zugestimmt hat oder die Bekanntgabe zweifelsfrei im Interesse der betroffenen Person liegt;
+- b. die Bekanntgabe notwendig ist, um eine schwere unmittelbare Gefahr abzuwehren;
+- c. die Bekanntgabe notwendig ist, um ein Auskunftsgesuch zu begründen.
 
-b.
+###### Art. 63 Auskunftsrecht
 
-die Bekanntgabe notwendig ist, um eine schwere unmittelbare Gefahr abzuwehren;
+<sup>1</sup> Das Auskunftsrecht betreffend die Informationssysteme ELD, OSINT-Portal und Quattro P, betreffend die administrativen Daten in GEVER NDB sowie betreffend die Daten in den Speichersystemen nach den Artikeln 36 Absatz 5 und 58 richtet sich nach dem DSG[^26].
 
-c.
+<sup>2</sup>
 
-die Bekanntgabe notwendig ist, um ein Auskunftsgesuch zu begründen.
+Verlangt eine Person Auskunft darüber, ob der NDB Daten über sie in den Informationssystemen IASA NDB, IASA-GEX NDB, INDEX NDB, ISCO und Restdatenspeicher sowie in den nachrichtendienstlichen Daten von GEVER NDB bearbeitet, so schiebt der NDB diese Auskunft auf:
 
-Art. 63
+- a.
+  wenn und soweit betreffend der über sie bearbeiteten Daten überwiegende, in den Akten zu begründende Interessen an einer Geheimhaltung bestehen im Zusammenhang mit:
+  - 1. der Erfüllung einer Aufgabe nach Artikel 6, oder
+  - 2. einer Strafverfolgung oder einem anderen Untersuchungsverfahren;
+- b. wenn und soweit es wegen überwiegender Interessen Dritter erforderlich ist; oder
+- c. wenn über die gesuchstellende Person keine Daten bearbeitet werden.
 
-Auskunftsrecht
+<sup>3</sup> Der NDB teilt der gesuchstellenden Person den Aufschub der Auskunft mit und weist sie darauf hin, dass sie das Recht hat, vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zu verlangen, dass er prüfe, ob allfällige Daten rechtmässig bearbeitet werden und ob überwiegende Geheimhaltungsinteressen den Aufschub rechtfertigen.
 
-1 Das Auskunftsrecht betreffend die Informationssysteme ELD, OSINT-Portal und
+<sup>4</sup> Sobald kein Geheimhaltungsinteresse mehr besteht, spätestens aber nach Ablauf der Aufbewahrungsdauer, erteilt der NDB der gesuchstellenden Person nach dem DSG Auskunft, sofern dies nicht mit übermässigem Aufwand verbunden ist.
 
-Quattro P, betreffend die administrativen Daten in GEVER NDB sowie betreffend
-die Daten in den Speichersystemen nach den Artikeln 36 Absatz 5 und 58 richtet
-sich nach dem DSG25.
-2 Verlangt eine Person Auskunft darüber, ob der NDB Daten über sie in den Infor-
+<sup>5</sup> Personen, über die keine Daten bearbeitet wurden, informiert der NDB spätestens drei Jahre nach Eingang ihres Gesuches über diese Tatsache.
 
-mationssystemen IASA NDB, IASA-GEX NDB, INDEX NDB, ISCO und Restdatenspeicher sowie in den nachrichtendienstlichen Daten von GEVER NDB bearbeitet, so schiebt der NDB diese Auskunft auf:
-a.
+###### Art. 64 Prüfung durch den EDÖB
 
-24
-25
+<sup>1</sup> Der EDÖB führt auf Verlangen der gesuchstellenden Person die Prüfung nach Artikel 63 Absatz 3 durch.
 
-wenn und soweit betreffend der über sie bearbeiteten Daten überwiegende,
-in den Akten zu begründende Interessen an einer Geheimhaltung bestehen
-im Zusammenhang mit:
-1. der Erfüllung einer Aufgabe nach Artikel 6, oder
-2. einer Strafverfolgung oder einem anderen Untersuchungsverfahren;
-SR 0.101
-SR 235.1
+<sup>2</sup> Er teilt ihr mit, dass entweder in Bezug auf sie keine Daten unrechtmässig bearbeitet werden oder dass er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler festgestellt und eine entsprechende Empfehlung im Sinne von Artikel 27 DSG[^27] zu deren Behebung an den NDB gerichtet hat.
 
-29
+<sup>3</sup> Er weist die gesuchstellende Person darauf hin, dass sie vom Bundesverwaltungsgericht verlangen kann, diese Mitteilung oder den Vollzug der Empfehlung zu überprüfen.
 
-121
+<sup>4</sup> Für die Empfehlung nach Absatz 2 gilt Artikel 27 Absätze 4–6 DSG sinngemäss.
 
-Sicherheit der Eidgenossenschaft
+<sup>5</sup> Legt die gesuchstellende Person glaubhaft dar, dass ihr bei einem Aufschub der Auskunft ein erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann der EDÖB empfehlen, dass der NDB ausnahmsweise sofort Auskunft erteilt, sofern damit keine Gefährdung der inneren oder äusseren Sicherheit verbunden ist.
 
-b.
+###### Art. 65 Prüfung durch das Bundesverwaltungsgericht
 
-wenn und soweit es wegen überwiegender Interessen Dritter erforderlich ist;
-oder
+<sup>1</sup> Das Bundesverwaltungsgericht führt auf Verlangen der gesuchstellenden Person die Prüfung nach Artikel 64 Absatz 3 durch und teilt ihr anschliessend mit, dass sie durchgeführt worden ist.
 
-c.
+<sup>2</sup> Kam es bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft zu Fehlern, so richtet das Bundesverwaltungsgericht eine Verfügung zu deren Behebung an den NDB. Gleiches gilt, wenn die Empfehlung des EDÖB nicht befolgt wird. Dieser kann gegen diese Verfügung beim Bundesgericht Beschwerde führen.
 
-wenn über die gesuchstellende Person keine Daten bearbeitet werden.
+###### Art. 66 Form der Mitteilung und Ausschluss von Rechtsmitteln
 
-3 Der NDB teilt der gesuchstellenden Person den Aufschub der Auskunft mit und
+<sup>1</sup> Die Mitteilungen nach den Artikeln 63 Absatz 3, 64 Absatz 2 und 65 Absatz 1 sind stets gleichlautend und werden nicht begründet.
 
-weist sie darauf hin, dass sie das Recht hat, vom Eidgenössischen Datenschutz- und
-Öffentlichkeitsbeauftragten (EDÖB) zu verlangen, dass er prüfe, ob allfällige Daten
-rechtmässig bearbeitet werden und ob überwiegende Geheimhaltungsinteressen den
-Aufschub rechtfertigen.
-4 Sobald kein Geheimhaltungsinteresse mehr besteht, spätestens aber nach Ablauf
+<sup>2</sup> Sie können von den Betroffenen nicht mit einem Rechtsmittel angefochten werden.
 
-der Aufbewahrungsdauer, erteilt der NDB der gesuchstellenden Person nach dem
-DSG Auskunft, sofern dies nicht mit übermässigem Aufwand verbunden ist.
-5 Personen, über die keine Daten bearbeitet wurden, informiert der NDB spätestens
+###### Art. 67 Ausnahme vom Öffentlichkeitsprinzip
 
-drei Jahre nach Eingang ihres Gesuches über diese Tatsache.
-Art. 64
+Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^28] gilt nicht für den Zugang zu amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
 
-Prüfung durch den EDÖB
+## 5. Abschnitt: Archivierung
 
-1 Der EDÖB führt auf Verlangen der gesuchstellenden Person die Prüfung nach
+###### Art. 68
 
-Artikel 63 Absatz 3 durch.
-2 Er teilt ihr mit, dass entweder in Bezug auf sie keine Daten unrechtmässig bearbei-
+<sup>1</sup> Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und Akten dem Bundesarchiv zur Archivierung an. Daten und Akten des NDB archiviert das Bundesarchiv in besonders gesicherten Räumen. Sie unterliegen einer 50‑jährigen Schutzfrist.
 
-tet werden oder dass er bei der Datenbearbeitung oder betreffend den Aufschub der
-Auskunft Fehler festgestellt und eine entsprechende Empfehlung im Sinne von
-Artikel 27 DSG26 zu deren Behebung an den NDB gerichtet hat.
-3 Er weist die gesuchstellende Person darauf hin, dass sie vom Bundesverwaltungs-
+<sup>2</sup> Für Archivgut, das von ausländischen Sicherheitsdiensten stammt, kann der Bundesrat gemäss Artikel 12 des Archivierungsgesetzes vom 26. Juni 1998[^29] die Schutzfrist mehrmals befristet verlängern, wenn der betroffene ausländische Sicherheitsdienst Vorbehalte gegen eine allfällige Einsichtnahme geltend macht.
 
-gericht verlangen kann, diese Mitteilung oder den Vollzug der Empfehlung zu
-überprüfen.
-4 Für die Empfehlung nach Absatz 2 gilt Artikel 27 Absätze 4–6 DSG sinngemäss.
-5 Legt die gesuchstellende Person glaubhaft dar, dass ihr bei einem Aufschub der
+<sup>3</sup> Der NDB kann zur Einschätzung von konkreten Bedrohungen der inneren oder äusseren Sicherheit oder zur Wahrung eines anderen überwiegenden öffentlichen Interesses während der Schutzfrist im Einzelfall Personendaten einsehen, die er dem Bundesarchiv zur Archivierung übergeben hat.
 
-Auskunft ein erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann
-der EDÖB empfehlen, dass der NDB ausnahmsweise sofort Auskunft erteilt, sofern
-damit keine Gefährdung der inneren oder äusseren Sicherheit verbunden ist.
-Art. 65
+<sup>4</sup> Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten und Akten.
 
-Prüfung durch das Bundesverwaltungsgericht
+# 5. Kapitel: Dienstleistungen
 
-1 Das Bundesverwaltungsgericht führt auf Verlangen der gesuchstellenden Person
+###### Art. 69
 
-die Prüfung nach Artikel 64 Absatz 3 durch und teilt ihr anschliessend mit, dass sie
-durchgeführt worden ist.
-2 Kam es bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft zu
+<sup>1</sup>
 
-Fehlern, so richtet das Bundesverwaltungsgericht eine Verfügung zu deren Behebung an den NDB. Gleiches gilt, wenn die Empfehlung des EDÖB nicht befolgt
-wird. Dieser kann gegen diese Verfügung beim Bundesgericht Beschwerde führen.
+Sofern ein nachrichtendienstliches oder anderes öffentliches Interesse besteht, kann der NDB zugunsten anderer Behörden des Bundes und der Kantone namentlich in folgenden Bereichen Dienstleistungen erbringen:
 
-26
+- a. sichere Übermittlung;
+- b. Transport von Gütern oder Personen;
+- c. Beratung und Lagebeurteilung;
+- d. Schutz und Abwehr von Angriffen auf die Informations- oder Kommunikationsinfrastruktur oder die Geheimhaltung.
 
-30
+<sup>2</sup> Besteht ein nachrichtendienstliches Interesse, so kann der NDB solche Dienstleistungen auch zugunsten Dritter in der Schweiz oder im Ausland erbringen.
 
-SR 235.1
+# 6. Kapitel: Politische Steuerung, Kontrolle sowie Rechtsschutz
 
-Nachrichtendienstgesetz
+## 1. Abschnitt: Politische Steuerung und Verbote
 
-Art. 66
+###### Art. 70 Politische Steuerung durch den Bundesrat
 
-121
+<sup>1</sup>
 
-Form der Mitteilung und Ausschluss von Rechtsmitteln
+Der Bundesrat steuert den NDB politisch und nimmt dazu insbesondere folgende Aufgaben wahr:
 
-1 Die Mitteilungen nach den Artikeln 63 Absatz 3, 64 Absatz 2 und 65 Absatz 1 sind
+- a. Er erteilt dem NDB den Grundauftrag und erneuert diesen mindestens alle vier Jahre; der Grundauftrag ist geheim.
+- b. Er genehmigt jährlich die Beobachtungsliste nach Artikel 72 und leitet sie an die GPDel weiter; die Beobachtungsliste ist vertraulich.
+- c. Er bestimmt jährlich die Gruppierungen, die als gewalttätig-extremistisch einzustufen sind, und nimmt Kenntnis von der Anzahl gewalttätig-extremistischer Personen, die noch keiner bekannten Gruppierung zugeordnet werden können.
+- d. Er beurteilt jährlich und bei Bedarf bei besonderen Ereignissen die Bedrohungslage und informiert die eidgenössischen Räte und die Öffentlichkeit.
+- e. Er ordnet bei besonderen Bedrohungssituationen die notwendigen Massnahmen an.
+- f. Er legt jährlich die Zusammenarbeit des NDB mit ausländischen Behörden fest.
 
-stets gleichlautend und werden nicht begründet.
-2 Sie können von den Betroffenen nicht mit einem Rechtsmittel angefochten werden.
+<sup>2</sup> Die Dokumente im Zusammenhang mit den Aufgaben nach Absatz 1 sind nicht öffentlich zugänglich.
 
-Art. 67
+<sup>3</sup> Der Bundesrat kann selbstständig völkerrechtliche Verträge über die internationale Zusammenarbeit des NDB betreffend den Informationsschutz oder die Beteiligung an internationalen automatisierten Informationssystemen nach Artikel 12 Absatz 1 Buchstabe e abschliessen.
 
-Ausnahme vom Öffentlichkeitsprinzip
+###### Art. 71 Wahrung weiterer wichtiger Landesinteressen
 
-Das Öffentlichkeitsgesetz vom 17. Dezember 200427 gilt nicht für den Zugang zu
-amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
+<sup>1</sup> Der Bundesrat kann im Falle einer schweren und unmittelbaren Bedrohung den NDB mit Massnahmen nach diesem Gesetz beauftragen, sofern diese erforderlich sind, um weitere wichtige Landesinteressen nach Artikel 3 zu wahren.
 
-5. Abschnitt: Archivierung
-Art. 68
-1 Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und
+<sup>2</sup> Er legt im Einzelfall Dauer, Zweck, Art und Umfang der Massnahme fest.
 
-Akten dem Bundesarchiv zur Archivierung an. Daten und Akten des NDB archiviert
-das Bundesarchiv in besonders gesicherten Räumen. Sie unterliegen einer
-50-jährigen Schutzfrist.
-2 Für Archivgut, das von ausländischen Sicherheitsdiensten stammt, kann der Bun-
+<sup>3</sup> Bei genehmigungspflichtigen Beschaffungsmassnahmen ist das Genehmigungsverfahren nach den Artikeln 26–33 einzuhalten.
 
-desrat gemäss Artikel 12 des Archivierungsgesetzes vom 26. Juni 199828 die Schutzfrist mehrmals befristet verlängern, wenn der betroffene ausländische Sicherheitsdienst Vorbehalte gegen eine allfällige Einsichtnahme geltend macht.
-3 Der NDB kann zur Einschätzung von konkreten Bedrohungen der inneren oder
+<sup>4</sup> Erteilt der Bundesrat einen Auftrag nach Absatz 1, so informiert er die GPDel innerhalb von 24 Stunden darüber.
 
-äusseren Sicherheit oder zur Wahrung eines anderen überwiegenden öffentlichen
-Interesses während der Schutzfrist im Einzelfall Personendaten einsehen, die er dem
-Bundesarchiv zur Archivierung übergeben hat.
-4 Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten
+###### Art. 72 Beobachtungsliste
 
-und Akten.
+<sup>1</sup> Die Beobachtungsliste enthält Organisationen und Gruppierungen, bei denen die begründete Annahme besteht, dass sie die innere oder äussere Sicherheit bedrohen.
 
-5. Kapitel: Dienstleistungen
-Art. 69
-1 Sofern ein nachrichtendienstliches oder anderes öffentliches Interesse besteht, kann
+<sup>2</sup> Die Annahme gilt als begründet, wenn eine Organisation oder Gruppierung auf einer Liste der Vereinten Nationen oder der Europäischen Union geführt wird; in diesem Fall kann diese Organisation oder Gruppierung auf die Beobachtungsliste aufgenommen werden.
 
-der NDB zugunsten anderer Behörden des Bundes und der Kantone namentlich in
-folgenden Bereichen Dienstleistungen erbringen:
+<sup>3</sup>
 
-27
-28
+Eine Organisation oder Gruppierung wird von der Beobachtungsliste gestrichen, wenn:
 
-a.
+- a. die Annahme hinfällig ist, dass sie die innere oder äussere Sicherheit bedrohen; oder
+- b. sie auf keiner Liste nach Absatz 2 mehr geführt werden und keine besonderen Gründe bestehen, dass sie die innere oder äussere Sicherheit bedrohen.
 
-sichere Übermittlung;
+<sup>4</sup> Der Bundesrat legt in einer Verordnung die Kriterien fest, die zur Erstellung der Beobachtungsliste dienen; er legt fest, in welchen zeitlichen Abständen die Liste überprüft wird.
 
-b.
+###### Art. 73 Tätigkeitsverbot
 
-Transport von Gütern oder Personen;
+<sup>1</sup> Der Bundesrat kann einer natürlichen Person oder einer Organisation oder Gruppierung eine Tätigkeit verbieten, welche die innere oder äussere Sicherheit konkret bedroht und mittelbar oder unmittelbar dazu dient, terroristische oder gewalttätig-extremistische Aktivitäten zu propagieren, zu unterstützen oder in anderer Weise zu fördern.
 
-c.
+<sup>2</sup> Ein Verbot ist auf höchstens fünf Jahre zu befristen. Sind die Voraussetzungen nach Ablauf der Frist weiterhin erfüllt, so kann es jeweils um höchstens weitere fünf Jahre verlängert werden.
 
-Beratung und Lagebeurteilung;
+<sup>3</sup> Das antragstellende Departement prüft regelmässig, ob die Voraussetzungen noch erfüllt sind. Ist dies nicht länger der Fall, so stellt es dem Bundesrat Antrag auf Aufhebung des Verbots.
 
-SR 152.3
-SR 152.1
+###### Art. 74 Organisationsverbot
 
-31
+<sup>1</sup> Der Bundesrat kann eine Organisation oder Gruppierung verbieten, welche mittelbar oder unmittelbar terroristische oder gewalttätig-extremistische Aktivitäten propagiert, unterstützt oder in anderer Weise fördert und damit die innere oder äussere Sicherheit konkret bedroht.
 
-121
+<sup>2</sup> Ein Verbot stützt sich auf einen entsprechenden Beschluss der Vereinten Nationen oder der Organisation für Sicherheit und Zusammenarbeit in Europa; der Bundesrat konsultiert die für die Sicherheitspolitik zuständigen Kommissionen.
 
-Sicherheit der Eidgenossenschaft
+<sup>3</sup> Ein Verbot ist auf höchstens fünf Jahre zu befristen. Sind die Voraussetzungen nach Ablauf der Frist weiterhin erfüllt, so kann es jeweils um höchstens weitere fünf Jahre verlängert werden.
 
-d.
+<sup>4</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Absatz 1 verbotenen Gruppierung oder Organisation beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird, sofern nicht strengere Strafbestimmungen zur Anwendung kommen, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-Schutz und Abwehr von Angriffen auf die Informations- oder Kommunikationsinfrastruktur oder die Geheimhaltung.
+<sup>5</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absätze 4 und 5 StGB[^30] ist anwendbar.
 
-2 Besteht ein nachrichtendienstliches Interesse, so kann der NDB solche Dienstleis-
+<sup>6</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches zur Einziehung von Vermögenswerten, insbesondere die Artikel 70 Absatz 5 und 72, sind anwendbar.
 
-tungen auch zugunsten Dritter in der Schweiz oder im Ausland erbringen.
+<sup>7</sup> Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft, dem NDB und dem Bundesamt für Polizei mit.
 
-6. Kapitel: Politische Steuerung, Kontrolle sowie Rechtsschutz
-1. Abschnitt: Politische Steuerung und Verbote
-Art. 70
+## 2. Abschnitt: Kontrolle und Aufsicht des NDB
 
-Politische Steuerung durch den Bundesrat
+###### Art. 75 Selbstkontrolle des NDB
 
-1 Der Bundesrat steuert den NDB politisch und nimmt dazu insbesondere folgende
+Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sicher, dass der rechtskonforme Vollzug dieses Gesetzes sowohl innerhalb des NDB als auch bei den Sicherheitsbehörden der Kantone gewährleistet ist.
 
-Aufgaben wahr:
-a.
+###### Art. 76 Unabhängige Aufsichtsbehörde
 
-Er erteilt dem NDB den Grundauftrag und erneuert diesen mindestens alle
-vier Jahre; der Grundauftrag ist geheim.
+<sup>1</sup> Der Bundesrat schafft eine unabhängige Behörde zur Aufsicht über den NDB.
 
-b.
+<sup>2</sup> Er wählt die Leiterin oder den Leiter der unabhängigen Aufsichtsbehörde auf Antrag des VBS für eine Amtsdauer von sechs Jahren.
 
-Er genehmigt jährlich die Beobachtungsliste nach Artikel 72 und leitet sie an
-die GPDel weiter; die Beobachtungsliste ist vertraulich.
+<sup>3</sup> Die Leiterin oder der Leiter gilt als für eine weitere Amtsdauer gewählt, es sei denn, der Bundesrat verfügt spätestens sechs Monate vor Ablauf der Amtsdauer, dass diese aus sachlich hinreichenden Gründen nicht verlängert wird.
 
-c.
+<sup>4</sup> Sie oder er kann den Bundesrat unter Einhaltung einer Frist von sechs Monaten um Entlassung auf ein Monatsende ersuchen.
 
-Er bestimmt jährlich die Gruppierungen, die als gewalttätig-extremistisch
-einzustufen sind, und nimmt Kenntnis von der Anzahl gewalttätig-extremistischer Personen, die noch keiner bekannten Gruppierung zugeordnet
-werden können.
+<sup>5</sup>
 
-d.
+Sie oder er kann vom Bundesrat vor Ablauf der Amtsdauer des Amtes enthoben werden, wenn sie oder er:
 
-Er beurteilt jährlich und bei Bedarf bei besonderen Ereignissen die Bedrohungslage und informiert die eidgenössischen Räte und die Öffentlichkeit.
+- a. vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat; oder
+- b. die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
-e.
+###### Art. 77 Stellung der unabhängigen Aufsichtsbehörde
 
-Er ordnet bei besonderen Bedrohungssituationen die notwendigen Massnahmen an.
+<sup>1</sup> Die unabhängige Aufsichtsbehörde übt ihre Funktion unabhängig aus; sie ist weisungsungebunden. Sie ist dem VBS administrativ zugeordnet.
 
-f.
+<sup>2</sup> Sie verfügt über ein eigenes Budget. Sie stellt ihr Personal an.
 
-Er legt jährlich die Zusammenarbeit des NDB mit ausländischen Behörden
-fest.
+<sup>3</sup> Sie konstituiert sich selbst. Sie regelt ihre Organisation und ihre Arbeitsmethoden in einer Geschäftsordnung.
 
-2 Die Dokumente im Zusammenhang mit den Aufgaben nach Absatz 1 sind nicht
+<sup>4</sup> Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unabhängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^31]. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.[^32]
 
-öffentlich zugänglich.
-3 Der Bundesrat kann selbstständig völkerrechtliche Verträge über die internationale
+###### Art. 78 Aufgaben, Informationsrechte und Empfehlungen der Aufsichtsbehörde
 
-Zusammenarbeit des NDB betreffend den Informationsschutz oder die Beteiligung
-an internationalen automatisierten Informationssystemen nach Artikel 12 Absatz 1
-Buchstabe e abschliessen.
-Art. 71
+<sup>1</sup> Die unabhängige Aufsichtsbehörde beaufsichtigt die nachrichtendienstliche Tätigkeit des NDB, der kantonalen Vollzugsbehörden sowie der vom NDB beauftragten Dritten und anderen Stellen. Sie überprüft die Tätigkeiten auf ihre Rechtmässigkeit, Zweckmässigkeit und Wirksamkeit.
 
-Wahrung weiterer wichtiger Landesinteressen
+<sup>2</sup> Sie koordiniert ihre Tätigkeit mit den parlamentarischen Aufsichtstätigkeiten sowie mit anderen Aufsichtsstellen des Bundes und der Kantone.
 
-1 Der Bundesrat kann im Falle einer schweren und unmittelbaren Bedrohung den
+<sup>3</sup> Sie informiert das VBS über ihre Tätigkeit in einem jährlichen Bericht; dieser Bericht wird veröffentlicht.
 
-NDB mit Massnahmen nach diesem Gesetz beauftragen, sofern diese erforderlich
-sind, um weitere wichtige Landesinteressen nach Artikel 3 zu wahren.
-2 Er legt im Einzelfall Dauer, Zweck, Art und Umfang der Massnahme fest.
-3 Bei genehmigungspflichtigen Beschaffungsmassnahmen ist das Genehmigungsver-
+<sup>4</sup> Sie hat Zugang zu allen sachdienlichen Informationen und Unterlagen sowie Zutritt zu allen Räumlichkeiten der beaufsichtigten Stellen. Sie kann von den Unterlagen Kopien verlangen. Sie kann im Rahmen ihrer Aufsichtstätigkeit Auskünfte und Akteneinsicht bei anderen Stellen des Bundes und der Kantone verlangen, soweit diese Informationen einen Bezug zur Zusammenarbeit dieser Stellen mit den beaufsichtigten Stellen aufweisen.
 
-fahren nach den Artikeln 26–33 einzuhalten.
+<sup>5</sup> Zur Erfüllung ihrer Aufsichtstätigkeit kann sie auf sämtliche Informationssysteme und Datensammlungen der beaufsichtigten Stellen zugreifen; sie kann auch auf besonders schützenswerte Personendaten zugreifen. Sie darf die dabei erhobenen Daten nur bis zum Abschluss der Überprüfung speichern. Die Zugriffe auf die verschiedenen Datensammlungen müssen vom Inhaber der jeweiligen Datensammlung protokolliert werden.
 
-32
+<sup>6</sup> Die unabhängige Aufsichtsbehörde teilt dem VBS das Resultat ihrer Überprüfungen schriftlich mit. Sie kann Empfehlungen aussprechen.
 
-Nachrichtendienstgesetz
+<sup>7</sup> Das VBS sorgt für die Umsetzung der Empfehlungen. Weist das VBS eine Empfehlung zurück, so unterbreitet es diese dem Bundesrat zum Entscheid.
 
-121
+###### Art. 79 Unabhängige Kontrollinstanz für die Funk- und die Kabelaufklärung
 
-4 Erteilt der Bundesrat einen Auftrag nach Absatz 1, so informiert er die GPDel
+<sup>1</sup> Eine verwaltungsinterne, unabhängige Kontrollinstanz prüft die Funkaufklärung auf Rechtmässigkeit und beaufsichtigt den Vollzug der genehmigten und freigegebenen Aufträge zur Kabelaufklärung. Sie versieht ihre Aufgaben weisungsungebunden. Der Bundesrat wählt ihre Mitglieder.
 
-innerhalb von 24 Stunden darüber.
-Art. 72
+<sup>2</sup> Die Kontrollinstanz prüft die Aufträge an den durchführenden Dienst sowie die Bearbeitung und Weiterleitung der Informationen, die dieser erfasst hat. Sie erhält dazu von den zuständigen Stellen Zugang zu allen zweckdienlichen Informationen und Anlagen.
 
-Beobachtungsliste
+<sup>3</sup> Sie kann aufgrund der Überprüfung Empfehlungen abgeben und beim VBS beantragen, dass Aufträge zur Funkaufklärung eingestellt und Informationen gelöscht werden. Ihre Empfehlungen, Anträge und Berichte sind nicht öffentlich.
 
-1 Die Beobachtungsliste enthält Organisationen und Gruppierungen, bei denen die
+<sup>4</sup> Der Bundesrat regelt die Zusammensetzung und die Organisation der Kontrollinstanz, die Entschädigung ihrer Mitglieder sowie die Organisation ihres Sekretariats. Die Amtsdauer beträgt vier Jahre.
 
-begründete Annahme besteht, dass sie die innere oder äussere Sicherheit bedrohen.
-2 Die Annahme gilt als begründet, wenn eine Organisation oder Gruppierung auf
+###### Art. 80 Aufsicht und Kontrolle durch den Bundesrat
 
-einer Liste der Vereinten Nationen oder der Europäischen Union geführt wird; in
-diesem Fall kann diese Organisation oder Gruppierung auf die Beobachtungsliste
-aufgenommen werden.
-3 Eine Organisation oder Gruppierung wird von der Beobachtungsliste gestrichen,
+<sup>1</sup> Das VBS orientiert den Bundesrat regelmässig über die Bedrohungslage und die Tätigkeiten des NDB.
 
-wenn:
-a.
+<sup>2</sup>
 
-die Annahme hinfällig ist, dass sie die innere oder äussere Sicherheit bedrohen; oder
+Der Bundesrat regelt:
 
-b.
+- a. die Finanzaufsicht über die Tätigkeitsbereiche des NDB, die besonderer Geheimhaltung bedürfen;
+- b. die Mindestanforderungen an die Kontrolle in den Kantonen und die Zuständigkeiten von Aufsichtsorganen des Bundes.
 
-sie auf keiner Liste nach Absatz 2 mehr geführt werden und keine besonderen Gründe bestehen, dass sie die innere oder äussere Sicherheit bedrohen.
+<sup>3</sup> Vom NDB abgeschlossene zwischenstaatliche Verwaltungsvereinbarungen, die auf längere Dauer angelegt sind, substanzielle finanzielle Konsequenzen haben oder von denen der Bundesrat aus rechtlichen oder politischen Gründen Kenntnis haben sollte, bedürfen der Genehmigung durch den Bundesrat. Der Genehmigungsvorbehalt gilt auch für nicht schriftlich abgefasste Vereinbarungen. Die Vereinbarungen dürfen erst nach erfolgter Genehmigung vollzogen werden.
 
-4 Der Bundesrat legt in einer Verordnung die Kriterien fest, die zur Erstellung der
+<sup>4</sup> Das VBS orientiert den Bundesrat und die GPDel jährlich oder nach Bedarf über den Zweck und die Anzahl der Tarnidentitäten, die von Mitarbeiterinnen und Mitarbeitern des NDB oder der Sicherheitsorgane der Kantone verwendet werden. Die Zahl der neu ausgestellten Identitätspapiere ist separat auszuweisen.
 
-Beobachtungsliste dienen; er legt fest, in welchen zeitlichen Abständen die Liste
-überprüft wird.
-Art. 73
+<sup>5</sup> Der Bundesrat orientiert die GPDel jährlich und nach Bedarf über Verbote von Tätigkeiten und die Ergebnisse der regelmässigen Prüfung nach Artikel 73 Absatz 3 sowie über Verbote von Organisationen.
 
-Tätigkeitsverbot
+###### Art. 81 Parlamentarische Oberaufsicht
 
-1 Der Bundesrat kann einer natürlichen Person oder einer Organisation oder Grup-
+<sup>1</sup> Die parlamentarische Oberaufsicht über die Tätigkeit des NDB und der im Auftrag des Bundes handelnden kantonalen Vollzugsorgane zum Vollzug dieses Gesetzes obliegt in ihren jeweiligen Zuständigkeitsbereichen der GPDel und der Finanzdelegation nach Massgabe des Parlamentsgesetzes vom 13. Dezember 2002[^33].
 
-pierung eine Tätigkeit verbieten, welche die innere oder äussere Sicherheit konkret
-bedroht und mittelbar oder unmittelbar dazu dient, terroristische oder gewalttätigextremistische Aktivitäten zu propagieren, zu unterstützen oder in anderer Weise zu
-fördern.
-2 Ein Verbot ist auf höchstens fünf Jahre zu befristen. Sind die Voraussetzungen
+<sup>2</sup> Kantonale parlamentarische Aufsichtsorgane können den Vollzug nach Artikel 85 Absatz 1 überprüfen.
 
-nach Ablauf der Frist weiterhin erfüllt, so kann es jeweils um höchstens weitere fünf
-Jahre verlängert werden.
-3 Das antragstellende Departement prüft regelmässig, ob die Voraussetzungen noch
+###### Art. 82 Kantonale Aufsicht
 
-erfüllt sind. Ist dies nicht länger der Fall, so stellt es dem Bundesrat Antrag auf
-Aufhebung des Verbots.
-Art. 74
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden, die von den Kantonen mit Aufgaben nach diesem Gesetz betraut sind, unterstehen dem kantonalen Dienstrecht und der kantonalen Dienstaufsicht ihrer Vorgesetzten.
 
-Organisationsverbot
+<sup>2</sup> Die Dienstaufsicht in den Kantonen obliegt denjenigen Stellen, die dem jeweiligen kantonalen Vollzugsorgan vorgesetzt sind. Diese können zur Unterstützung der Dienstaufsicht ein vom kantonalen Vollzugsorgan getrenntes Kontrollorgan einsetzen, das den vorgesetzten Stellen verantwortlich ist.
 
-1 Der Bundesrat kann eine Organisation oder Gruppierung verbieten, welche mittel-
+<sup>3</sup> Für ihre Kontrollen erhält die kantonale Aufsicht eine Liste der vom NDB erteilten Aufträge sowie die Beobachtungsliste nach Artikel 72.
 
-bar oder unmittelbar terroristische oder gewalttätig-extremistische Aktivitäten propagiert, unterstützt oder in anderer Weise fördert und damit die innere oder äussere
-Sicherheit konkret bedroht.
-2 Ein Verbot stützt sich auf einen entsprechenden Beschluss der Vereinten Nationen
+<sup>4</sup> Die kantonale Dienstaufsicht kann Einsicht nehmen in die Daten, die der Kanton im Auftrag des Bundes bearbeitet. Die Einsicht kann verweigert werden, wenn wesentliche Sicherheitsinteressen dies erfordern.
 
-oder der Organisation für Sicherheit und Zusammenarbeit in Europa; der Bundesrat
-konsultiert die für die Sicherheitspolitik zuständigen Kommissionen.
+<sup>5</sup> Der Bundesrat regelt das Einsichtsverfahren. Bei Streitigkeiten steht die Klage an das Bundesgericht nach Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes vom 17. Juni 2005[^34] offen.
 
-33
+<sup>6</sup> Der Bundesrat regelt die Unterstützung der kantonalen Dienstaufsicht durch Stellen des Bundes.
 
-121
+## 3. Abschnitt: Rechtsschutz
 
-Sicherheit der Eidgenossenschaft
+###### Art. 83
 
-3 Ein Verbot ist auf höchstens fünf Jahre zu befristen. Sind die Voraussetzungen
+<sup>1</sup> Gegen die gestützt auf dieses Gesetz von Bundesorganen erlassenen Verfügungen kann beim Bundesverwaltungsgericht Beschwerde erhoben werden.
 
-nach Ablauf der Frist weiterhin erfüllt, so kann es jeweils um höchstens weitere fünf
-Jahre verlängert werden.
-4 Wer sich auf dem Gebiet der Schweiz an einer nach Absatz 1 verbotenen Gruppie-
+<sup>2</sup> Die Beschwerde gegen Verfügungen über die besondere Auskunftspflicht Privater sowie über Tätigkeits- oder Organisationsverbote haben keine aufschiebende Wirkung.
 
-rung oder Organisation beteiligt, sie personell oder materiell unterstützt, für sie oder
-ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf
-andere Weise fördert, wird, sofern nicht strengere Strafbestimmungen zur Anwendung kommen, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-5 Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet
+<sup>3</sup> Die Beschwerdefrist gegen die Anordnung einer genehmigungspflichtigen Beschaffungsmassnahme beginnt an dem Tag zu laufen, der auf den Erhalt der Mitteilung der Massnahme folgt.
 
-und nicht ausgeliefert wird. Artikel 7 Absätze 4 und 5 StGB29 ist anwendbar.
-6 Die allgemeinen Bestimmungen des Strafgesetzbuches zur Einziehung von Ver-
+<sup>4</sup> Gegen Beschwerdeentscheide des Bundesverwaltungsgerichts ist die Beschwerde an das Bundesgericht zulässig. Das Verfahren richtet sich nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^35].
 
-mögenswerten, insbesondere die Artikel 70 Absatz 5 und 72, sind anwendbar.
-7 Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstel-
+# 7. Kapitel: Schlussbestimmungen
 
-lungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der
-Bundesanwaltschaft, dem NDB und dem Bundesamt für Polizei mit.
-
-2. Abschnitt: Kontrolle und Aufsicht des NDB
-Art. 75
-
-Selbstkontrolle des NDB
-
-Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen
-sicher, dass der rechtskonforme Vollzug dieses Gesetzes sowohl innerhalb des NDB
-als auch bei den Sicherheitsbehörden der Kantone gewährleistet ist.
-Art. 76
-
-Unabhängige Aufsichtsbehörde
-
-1 Der Bundesrat schafft eine unabhängige Behörde zur Aufsicht über den NDB.
-2 Er wählt die Leiterin oder den Leiter der unabhängigen Aufsichtsbehörde auf
-
-Antrag des VBS für eine Amtsdauer von sechs Jahren.
-3 Die Leiterin oder der Leiter gilt als für eine weitere Amtsdauer gewählt, es sei
-
-denn, der Bundesrat verfügt spätestens sechs Monate vor Ablauf der Amtsdauer,
-dass diese aus sachlich hinreichenden Gründen nicht verlängert wird.
-4 Sie oder er kann den Bundesrat unter Einhaltung einer Frist von sechs Monaten um
-
-Entlassung auf ein Monatsende ersuchen.
-5 Sie oder er kann vom Bundesrat vor Ablauf der Amtsdauer des Amtes enthoben
-
-werden, wenn sie oder er:
-
-29
-
-34
-
-a.
-
-vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat; oder
-
-b.
-
-die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
-
-SR 311.0
-
-Nachrichtendienstgesetz
-
-Art. 77
-
-121
-
-Stellung der unabhängigen Aufsichtsbehörde
-
-1 Die
-
-unabhängige Aufsichtsbehörde übt ihre Funktion unabhängig aus; sie ist
-weisungsungebunden. Sie ist dem VBS administrativ zugeordnet.
-
-2 Sie verfügt über ein eigenes Budget. Sie stellt ihr Personal an.
-3 Sie konstituiert sich selbst. Sie regelt ihre Organisation und ihre Arbeitsmethoden
-
-in einer Geschäftsordnung.
-4 Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unab-
-
-hängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom
-24. März 200030. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.
-Art. 78
-
-Aufgaben, Informationsrechte und Empfehlungen
-der Aufsichtsbehörde
-
-1 Die unabhängige Aufsichtsbehörde beaufsichtigt die nachrichtendienstliche Tätig-
-
-keit des NDB, der kantonalen Vollzugsbehörden sowie der vom NDB beauftragten
-Dritten und anderen Stellen. Sie überprüft die Tätigkeiten auf ihre Rechtmässigkeit,
-Zweckmässigkeit und Wirksamkeit.
-2 Sie koordiniert ihre Tätigkeit mit den parlamentarischen Aufsichtstätigkeiten sowie
-mit anderen Aufsichtsstellen des Bundes und der Kantone.
-3 Sie informiert das VBS über ihre Tätigkeit in einem jährlichen Bericht; dieser
-
-Bericht wird veröffentlicht.
-4 Sie
-
-hat Zugang zu allen sachdienlichen Informationen und Unterlagen sowie
-Zutritt zu allen Räumlichkeiten der beaufsichtigten Stellen. Sie kann von den Unterlagen Kopien verlangen. Sie kann im Rahmen ihrer Aufsichtstätigkeit Auskünfte
-und Akteneinsicht bei anderen Stellen des Bundes und der Kantone verlangen,
-soweit diese Informationen einen Bezug zur Zusammenarbeit dieser Stellen mit den
-beaufsichtigten Stellen aufweisen.
-
-5 Zur Erfüllung ihrer Aufsichtstätigkeit kann sie auf sämtliche Informationssysteme
-
-und Datensammlungen der beaufsichtigten Stellen zugreifen; sie kann auch auf
-besonders schützenswerte Personendaten zugreifen. Sie darf die dabei erhobenen
-Daten nur bis zum Abschluss der Überprüfung speichern. Die Zugriffe auf die
-verschiedenen Datensammlungen müssen vom Inhaber der jeweiligen Datensammlung protokolliert werden.
-6 Die unabhängige Aufsichtsbehörde teilt dem VBS das Resultat ihrer Überprüfun-
-
-gen schriftlich mit. Sie kann Empfehlungen aussprechen.
-7 Das VBS sorgt für die Umsetzung der Empfehlungen. Weist das VBS eine Emp-
-
-fehlung zurück, so unterbreitet es diese dem Bundesrat zum Entscheid.
-
-30
-
-SR 172.220.1
-
-35
-
-121
-Art. 79
-
-Sicherheit der Eidgenossenschaft
-
-Unabhängige Kontrollinstanz für die Funk- und die Kabelaufklärung
-
-1 Eine verwaltungsinterne, unabhängige Kontrollinstanz prüft die Funkaufklärung
-
-auf Rechtmässigkeit und beaufsichtigt den Vollzug der genehmigten und freigegebenen Aufträge zur Kabelaufklärung. Sie versieht ihre Aufgaben weisungsungebunden. Der Bundesrat wählt ihre Mitglieder.
-2 Die Kontrollinstanz prüft die Aufträge an den durchführenden Dienst sowie die
-
-Bearbeitung und Weiterleitung der Informationen, die dieser erfasst hat. Sie erhält
-dazu von den zuständigen Stellen Zugang zu allen zweckdienlichen Informationen
-und Anlagen.
-3 Sie kann aufgrund der Überprüfung Empfehlungen abgeben und beim VBS bean-
-
-tragen, dass Aufträge zur Funkaufklärung eingestellt und Informationen gelöscht
-werden. Ihre Empfehlungen, Anträge und Berichte sind nicht öffentlich.
-4 Der Bundesrat regelt die Zusammensetzung und die Organisation der Kontroll-
-
-instanz, die Entschädigung ihrer Mitglieder sowie die Organisation ihres Sekretariats. Die Amtsdauer beträgt vier Jahre.
-Art. 80
-
-Aufsicht und Kontrolle durch den Bundesrat
-
-1 Das VBS orientiert den Bundesrat regelmässig über die Bedrohungslage und die
-
-Tätigkeiten des NDB.
-2 Der Bundesrat regelt:
-
-a.
-
-die Finanzaufsicht über die Tätigkeitsbereiche des NDB, die besonderer Geheimhaltung bedürfen;
-
-b.
-
-die Mindestanforderungen an die Kontrolle in den Kantonen und die Zuständigkeiten von Aufsichtsorganen des Bundes.
-
-3 Vom NDB abgeschlossene zwischenstaatliche Verwaltungsvereinbarungen, die auf
-
-längere Dauer angelegt sind, substanzielle finanzielle Konsequenzen haben oder von
-denen der Bundesrat aus rechtlichen oder politischen Gründen Kenntnis haben
-sollte, bedürfen der Genehmigung durch den Bundesrat. Der Genehmigungsvorbehalt gilt auch für nicht schriftlich abgefasste Vereinbarungen. Die Vereinbarungen
-dürfen erst nach erfolgter Genehmigung vollzogen werden.
-4 Das VBS orientiert den Bundesrat und die GPDel jährlich oder nach Bedarf über
-
-den Zweck und die Anzahl der Tarnidentitäten, die von Mitarbeiterinnen und Mitarbeitern des NDB oder der Sicherheitsorgane der Kantone verwendet werden. Die
-Zahl der neu ausgestellten Identitätspapiere ist separat auszuweisen.
-5 Der Bundesrat orientiert die GPDel jährlich und nach Bedarf über Verbote von
-Tätigkeiten und die Ergebnisse der regelmässigen Prüfung nach Artikel 73 Absatz 3
-sowie über Verbote von Organisationen.
-
-36
-
-Nachrichtendienstgesetz
-
-Art. 81
-
-121
-
-Parlamentarische Oberaufsicht
-
-1 Die parlamentarische Oberaufsicht über die Tätigkeit des NDB und der im Auftrag
-
-des Bundes handelnden kantonalen Vollzugsorgane zum Vollzug dieses Gesetzes
-obliegt in ihren jeweiligen Zuständigkeitsbereichen der GPDel und der Finanzdelegation nach Massgabe des Parlamentsgesetzes vom 13. Dezember 200231.
-2 Kantonale parlamentarische Aufsichtsorgane können den Vollzug nach Artikel 85
-
-Absatz 1 überprüfen.
-Art. 82
-
-Kantonale Aufsicht
-
-1 Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden, die von den
-
-Kantonen mit Aufgaben nach diesem Gesetz betraut sind, unterstehen dem kantonalen Dienstrecht und der kantonalen Dienstaufsicht ihrer Vorgesetzten.
-2 Die Dienstaufsicht in den Kantonen obliegt denjenigen Stellen, die dem jeweiligen
-
-kantonalen Vollzugsorgan vorgesetzt sind. Diese können zur Unterstützung der
-Dienstaufsicht ein vom kantonalen Vollzugsorgan getrenntes Kontrollorgan einsetzen, das den vorgesetzten Stellen verantwortlich ist.
-3 Für ihre Kontrollen erhält die kantonale Aufsicht eine Liste der vom NDB erteilten
-
-Aufträge sowie die Beobachtungsliste nach Artikel 72.
-4 Die kantonale Dienstaufsicht kann Einsicht nehmen in die Daten, die der Kanton
-
-im Auftrag des Bundes bearbeitet. Die Einsicht kann verweigert werden, wenn
-wesentliche Sicherheitsinteressen dies erfordern.
-5 Der Bundesrat regelt das Einsichtsverfahren. Bei Streitigkeiten steht die Klage an
-
-das Bundesgericht nach Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes vom 17. Juni 200532 offen.
-6 Der Bundesrat regelt die Unterstützung der kantonalen Dienstaufsicht durch Stel-
-
-len des Bundes.
-
-3. Abschnitt: Rechtsschutz
-Art. 83
-1 Gegen die gestützt auf dieses Gesetz von Bundesorganen erlassenen Verfügungen
-
-kann beim Bundesverwaltungsgericht Beschwerde erhoben werden.
-2 Die Beschwerde gegen Verfügungen über die besondere Auskunftspflicht Privater
-
-sowie über Tätigkeits- oder Organisationsverbote haben keine aufschiebende Wirkung.
-3 Die
-
-Beschwerdefrist gegen die Anordnung einer genehmigungspflichtigen Beschaffungsmassnahme beginnt an dem Tag zu laufen, der auf den Erhalt der Mitteilung der Massnahme folgt.
-
-31
-32
-
-SR 171.10
-SR 173.110
-
-37
-
-121
-
-Sicherheit der Eidgenossenschaft
-
-4 Gegen Beschwerdeentscheide des Bundesverwaltungsgerichts ist die Beschwerde
-
-an das Bundesgericht zulässig. Das Verfahren richtet sich nach dem Bundesgerichtsgesetz vom 17. Juni 200533.
-
-7. Kapitel: Schlussbestimmungen
-Art. 84
-
-Ausführungsbestimmungen
+###### Art. 84 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 85
 
-Vollzug durch die Kantone
+###### Art. 85 Vollzug durch die Kantone
 
-1 Die Kantone beschaffen und bearbeiten Informationen nach Artikel 6 Absatz 1
+<sup>1</sup> Die Kantone beschaffen und bearbeiten Informationen nach Artikel 6 Absatz 1 Buchstabe a unaufgefordert oder aufgrund eines besonderen Auftrags des NDB. Die kantonalen Vollzugsbehörden haben dabei die Befugnis, die genehmigungsfreien Beschaffungsmassnahmen nach den Artikeln 13–15, 19, 20, 23 und 25 selbstständig einzusetzen.
 
-Buchstabe a unaufgefordert oder aufgrund eines besonderen Auftrags des NDB. Die
-kantonalen Vollzugsbehörden haben dabei die Befugnis, die genehmigungsfreien
-Beschaffungsmassnahmen nach den Artikeln 13–15, 19, 20, 23 und 25 selbstständig
-einzusetzen.
-2 Die kantonalen Vollzugsbehörden erstatten dem NDB unaufgefordert Meldung,
+<sup>2</sup> Die kantonalen Vollzugsbehörden erstatten dem NDB unaufgefordert Meldung, wenn sie eine konkrete Bedrohung der inneren oder äusseren Sicherheit feststellen.
 
-wenn sie eine konkrete Bedrohung der inneren oder äusseren Sicherheit feststellen.
-3 Der NDB arbeitet zum Vollzug dieses Gesetzes mit den Kantonen zusammen,
+<sup>3</sup> Der NDB arbeitet zum Vollzug dieses Gesetzes mit den Kantonen zusammen, insbesondere durch die Zurverfügungstellung technischer Mittel, durch Schutz- und Beobachtungsmassnahmen sowie durch gemeinsame Ausbildungsangebote.
 
-insbesondere durch die Zurverfügungstellung technischer Mittel, durch Schutz- und
-Beobachtungsmassnahmen sowie durch gemeinsame Ausbildungsangebote.
-4 Die Kantone unterstützen den NDB im Rahmen ihrer Möglichkeiten beim Vollzug
+<sup>4</sup>
 
-seiner Aufgaben, insbesondere indem sie:
-a.
+Die Kantone unterstützen den NDB im Rahmen ihrer Möglichkeiten beim Vollzug seiner Aufgaben, insbesondere indem sie:
 
-die nötigen technischen Mittel zur Verfügung stellen;
+- a. die nötigen technischen Mittel zur Verfügung stellen;
+- b. die nötigen Schutz- und Beobachtungsmassnahmen veranlassen;
+- c. bei der Ausbildung mitwirken.
 
-b.
+<sup>5</sup> Der Bund gilt den Kantonen im Rahmen der bewilligten Kredite die Leistungen ab, die sie zum Vollzug dieses Gesetzes erbringen. Der Bundesrat legt die Abgeltung aufgrund der Zahl der überwiegend für Bundesaufgaben tätigen Personen pauschal fest.
 
-die nötigen Schutz- und Beobachtungsmassnahmen veranlassen;
-
-c.
-
-bei der Ausbildung mitwirken.
-
-5 Der Bund gilt den Kantonen im Rahmen der bewilligten Kredite die Leistungen ab,
-
-die sie zum Vollzug dieses Gesetzes erbringen. Der Bundesrat legt die Abgeltung
-aufgrund der Zahl der überwiegend für Bundesaufgaben tätigen Personen pauschal
-fest.
-Art. 86
-
-Aufhebung und Änderung anderer Erlasse
+###### Art. 86 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
-Art. 87
 
-Koordination mit der Änderung vom 25. September 2015
-des Zivildienstgesetzes
+###### Art. 87 Koordination mit der Änderung vom 25. September 2015 des Zivildienstgesetzes
 
-…34
+…[^36]
 
-33
-34
+###### Art. 88 Referendum und Inkrafttreten
 
-38
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-SR 173.110
-Die Koordinationsbestimmung kann unter AS 2017 4095 konsultiert werden.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Nachrichtendienstgesetz
-
-Art. 88
-
-121
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. September 201735
-
-35
-
-BRB vom 16. Aug. 2017
-
-39
-
-121
-
-Sicherheit der Eidgenossenschaft
+Datum des Inkrafttretens: 1. September 2017[^37]
 
 Anhang
+
 (Art. 86)
 
-Aufhebung und Änderung anderer Erlasse
+# Aufhebung und Änderung anderer Erlasse
+
 I
-Das Bundesgesetz vom 3. Oktober 200836 über die Zuständigkeiten im Bereich des
-zivilen Nachrichtendienstes wird aufgehoben.
+
+Das Bundesgesetz vom 3. Oktober 2008[^38] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes wird aufgehoben.
+
 II
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…37
 
-36
-37
+…[^39]
 
-40
-
-[AS 2009 6565, 2012 3745 Anhang Ziff. 1 5525, 2014 3223]
-Die Änderungen können unter AS 2017 4095 konsultiert werden.
+[^1]: SR 101
+[^2]: BBl 2014 2105
+[^3]: SR 784.10
+[^4]: SR 831.10
+[^5]: SR 361
+[^6]: SR 312.0
+[^7]: SR 311.0
+[^8]: SR 321.0
+[^9]: SR 172.021
+[^10]: SR 955.0
+[^11]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text (AS 2020 1057).
+[^12]: SR 173.32
+[^13]: SR 780.1
+[^14]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^15]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^16]: SR 780.1
+[^17]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^18]: SR 312.0
+[^19]: SR 833.1
+[^20]: SR 312.0
+[^21]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^22]: SR 312.0
+[^23]: SR 322.1
+[^24]: SR 235.1
+[^25]: SR 0.101
+[^26]: SR 235.1
+[^27]: SR 235.1
+[^28]: SR 152.3
+[^29]: SR 152.1
+[^30]: SR 311.0
+[^31]: SR 172.220.1
+[^32]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text (AS 2020 1057).
+[^33]: SR 171.10
+[^34]: SR 173.110
+[^35]: SR 173.110
+[^36]: Die Koordinationsbestimmung kann unter AS 2017 4095 konsultiert werden.
+[^37]: BRB vom 16. Aug. 2017
+[^38]: [AS 2009 6565, 2012 3745 Anhang Ziff. 1 5525, 2014 3223]
+[^39]: Die Änderungen können unter AS 2017 4095 konsultiert werden.
