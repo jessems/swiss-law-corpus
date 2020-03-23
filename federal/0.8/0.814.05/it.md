@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2019-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20191205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20191205-it-pdf-a.pdf"
+version: "2020-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20200324/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20200324-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -44,13 +44,11 @@ riconosciuto pienamente ad ogni Stato il diritto sovrano di vietare l’entrata 
 dall’estero;
 riconosciuta parimenti la crescente tendenza a voler vietare i movimenti oltre frontiera di rifiuti pericolosi e la loro eliminazione in altri Stati, in particolare nei Paesi
 in via di sviluppo;
-riconosciuto che i movimenti oltre frontiera di rifiuti pericolosi, specie verso i Paesi
-in sviluppo, presentano un elevato rischio di non costituire una gestione ecologicamente razionale dei rifiuti pericolosi, come richiede la presente Convenzione,1
-
+convinte che i rifiuti pericolosi e altri rifiuti, nella misura in cui ciò è compatibile
+con una gestione ecologicamente razionale ed efficace, dovrebbero venir eliminati
+nello Stato in cui sono stati prodotti;
+convinte parimenti che i movimenti oltre frontiera di tali rifiuti, dallo Stato di produzione verso qualsiasi altro Stato, dovrebbero essere autorizzati soltanto se sono
 RU 1992 1125
-1
-Introdotto dalla Dec. III/1 della 3a Conferenza delle Parti il 22 set. 1995, in vigore per la
-Svizzera dal 5 dic. 2019 (RU 2020 4727).
 
 1
 
@@ -58,10 +56,6 @@ Svizzera dal 5 dic. 2019 (RU 2020 4727).
 
 Protezione dell’equilibrio ecologico
 
-convinte che i rifiuti pericolosi e altri rifiuti, nella misura in cui ciò è compatibile
-con una gestione ecologicamente razionale ed efficace, dovrebbero venir eliminati
-nello Stato in cui sono stati prodotti;
-convinte parimenti che i movimenti oltre frontiera di tali rifiuti, dallo Stato di produzione verso qualsiasi altro Stato, dovrebbero essere autorizzati soltanto se sono
 effettuati in condizioni che non comportano alcun pericolo per la salute umana e per
 l’ambiente e in modo conforme alle disposizioni della presente Convenzione;
 fiduciose che il controllo più severo dei movimenti oltre frontiera di rifiuti pericolosi
@@ -94,6 +88,11 @@ coscienti che la comunità internazionale è sempre più preoccupata dalla neces
 controllare severamente i movimenti oltre frontiera di rifiuti pericolosi e di altri
 rifiuti e dalla necessità di ridurre, nella misura del possibile, tali movimenti al
 minimo;
+preoccupate dal problema del traffico illecito oltre frontiera di rifiuti pericolosi e di
+altri rifiuti;
+considerato che i Paesi in via di sviluppo dispongono di una capacità limitata di
+gestione dei rifiuti pericolosi e di altri rifiuti;
+
 2
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
@@ -101,10 +100,6 @@ e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
-preoccupate dal problema del traffico illecito oltre frontiera di rifiuti pericolosi e di
-altri rifiuti;
-considerato che i Paesi in via di sviluppo dispongono di una capacità limitata di
-gestione dei rifiuti pericolosi e di altri rifiuti;
 ribadito che è necessario promuovere il trasferimento, soprattutto verso i Paesi in via
 di sviluppo, di tecniche destinate ad assicurare una gestione razionale dei rifiuti
 pericolosi e di altri rifiuti prodotti localmente, nello spirito delle Linee direttive del
@@ -393,35 +388,11 @@ internazionale e che risultano dagli strumenti internazionali relativi.
 13. Le Parti si impegnano ad esaminare periodicamente le possibilità di ridurre il
 volume e/o il potenziale di inquinamento dei rifiuti pericolosi e degli altri rifiuti che
 sono esportati verso altri Stati, in particolare verso i Paesi in via di sviluppo.
-Art. 4a2
-
-Obblighi generali
-
-1. Ogni Parte elencata nell’allegato VII vieta tutti i movimenti oltre frontiera di
-rifiuti pericolosi destinati a operazioni di cui all’allegato IV A verso Stati non compresi nell’elenco dell’allegato VII.
-2. Ogni Parte elencata nell’allegato VII sopprime progressivamente entro il
-31 dicembre 1997 e vieta a partire da tale data tutti i movimenti oltre frontiera di
-rifiuti pericolosi di cui all’articolo 1 paragrafo 1 lettera a, destinati ad operazioni di
-cui all’allegato IV B verso Stati non compresi nell’elenco dell’allegato VII. Tali
-movimenti oltre frontiera non sono vietati a meno che i rifiuti in questione siano
-caratterizzati come rifiuti pericolosi ai sensi della Convenzione.
 Art. 5
 
 Designazione delle autorità competenti e del corrispondente
 
 Per facilitare l’applicazione della presente Convenzione, le Parti:
-2
-
-8
-
-Introdotto dalla Dec. III/1 della 3a Conferenza delle Parti il 22 set. 1995, in vigore per la
-Svizzera dal 5 dic. 2019 (RU 2020 4727).
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-0.814.05
-
 1. Designano o istituiscono una o più autorità competenti e un corrispondente.
 Un’autorità competente a ricevere le notifiche è designata nel caso di uno Stato di
 transito.
@@ -430,7 +401,15 @@ Convenzione nei loro riguardi, sugli organi che hanno designato come corrisponde
 3. Informano la Segreteria su qualsiasi cambiamento apportato alle designazioni che
 hanno fatto in applicazione del paragrafo 2 di cui sopra, entro il termine di un mese
 dalla data in cui il cambiamento è stato deciso.
+
+8
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
 Art. 6
+
+0.814.05
 
 Movimenti oltre frontiera fra le Parti
 
@@ -465,12 +444,6 @@ o di altri rifiuti, oppure se modifica le sue prescrizioni in merito, essa infor
 immediatamente le altre Parti della sua decisione conformemente alle disposizioni
 dell’articolo 13. In quest’ultimo caso, se lo Stato d’esportazione non riceve alcuna
 risposta entro il termine di 60 giorni a contare dalla ricezione della notifica fatta
-9
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 dallo Stato di transito, può permettere che l’esportazione in questione avvenga
 attraverso lo Stato di transito.
 5. Quando, in un movimento oltre frontiera di rifiuti, tali rifiuti sono giuridicamente
@@ -479,6 +452,12 @@ a)
 
 dallo Stato di esportazione, le disposizioni del paragrafo 9 del presente articolo che si applicano all’importatore o all’eliminatore e allo Stato di importazione si applicheranno mutatis mutandis all’esportatore e allo Stato di
 esportazione, rispettivamente
+
+9
+
+0.814.05
+
+Protezione dell’equilibrio ecologico
 
 b)
 
@@ -516,21 +495,22 @@ comunicate all’autorità competente delle Parti interessate o all’organo sta
 condizione per l’entrata, che ogni movimento oltre frontiera di rifiuti pericolosi o di
 altri rifiuti sia coperto da un’assicurazione, una fideiussione o da altre forme di
 garanzia.
-10
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
 Art. 7
-
-0.814.05
 
 Movimenti oltre frontiera attraverso il territorio di Stati che non sono
 Parte
 
 Le disposizioni del paragrafo 2 dell’articolo 6 della presente Convenzione si applicano mutatis mutandis ai movimenti oltre frontiera di rifiuti pericolosi o di altri
 rifiuti provenienti da una Parte attraverso uno o più Stati che non sono Parte.
+
+10
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
 Art. 8
+
+0.814.05
 
 Obbligo di reimportare
 
@@ -584,17 +564,18 @@ b)
 eliminati in un altro modo conformemente alle disposizioni della presente
 Convenzione, entro un termine di 30 giorni dal momento in cui lo Stato di
 esportazione è stato informato del traffico illecito oppure entro un altro termine convenuto fra gli Stati interessati. A tale scopo, le Parti interessate non
+si oppongono al ritorno di tali rifiuti nello Stato di esportazione né lo ritardano, o lo impediscono.
+
+3. Nel caso in cui un movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti è
+considerato traffico illecito a causa del comportamento dell’importatore o dell’eliminatore, lo Stato di importazione provvede affinché i rifiuti in questione vengano
+eliminati in modo ecologicamente razionale dall’importatore o dall’eliminatore o, se
+del caso, da lui stesso, entro un termine di 30 giorni dal momento in cui lo Stato di
 11
 
 0.814.05
 
 Protezione dell’equilibrio ecologico
 
-si oppongono al ritorno di tali rifiuti nello Stato di esportazione né lo ritardano, o lo impediscono.
-3. Nel caso in cui un movimento oltre frontiera di rifiuti pericolosi o di altri rifiuti è
-considerato traffico illecito a causa del comportamento dell’importatore o dell’eliminatore, lo Stato di importazione provvede affinché i rifiuti in questione vengano
-eliminati in modo ecologicamente razionale dall’importatore o dall’eliminatore o, se
-del caso, da lui stesso, entro un termine di 30 giorni dal momento in cui lo Stato di
 importazione ha avuto conoscenza del traffico illecito oppure entro un altro termine
 convenuto fra gli Stati interessati. A tale scopo le Parti interessate cooperano, secondo le necessità, per eliminare i rifiuti secondo metodi ecologicamente razionali.
 4. Quando la responsabilità del traffico illecito non può essere addossata né
@@ -608,9 +589,6 @@ Cooperazione internazionale
 
 1. Le Parti cooperano fra di loro per migliorare e per garantire la gestione ecologicamente razionale dei rifiuti pericolosi e di altri rifiuti.
 2. Allo scopo le Parti:
-
-12
-
 a)
 
 comunicano, su richiesta, informazioni nell’ambito bilaterale o multilaterale
@@ -636,19 +614,21 @@ politiche nazionali, al trasferimento delle tecniche relative alla gestione ecol
 organizzazione di tale gestione. Esse collaborano anche per promuovere lo sviluppo dei mezzi tecnici delle Parti, in particolare nei confronti di quelle Parti
 che avessero bisogno di un tale aiuto tecnico o che lo chiedessero;
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
 e)
-
-0.814.05
 
 collaborano all’elaborazione di direttive tecniche e/o di codici di buone pratiche appropriati.
 
 3. Le Parti ricorreranno ai mezzi appropriati per cooperare nell’intento di aiutare i
 Paesi in via di sviluppo ad applicare le disposizioni contenute nei capoversi a), b), c)
 e d) del paragrafo 2 dell’articolo 4.
-4. Conto tenuto delle necessità dei Paesi in via di sviluppo, si incoraggia la cooperazione fra le Parti e le competenti organizzazioni internazionali in vista di promuovere, fra l’altro, la sensibilizzazione del pubblico, lo sviluppo di una gestione razionale dei rifiuti pericolosi e di altri rifiuti e il ricorso a nuove tecnologie poco inquinanti.
+4. Conto tenuto delle necessità dei Paesi in via di sviluppo, si incoraggia la cooperazione fra le Parti e le competenti organizzazioni internazionali in vista di promuo12
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+0.814.05
+
+vere, fra l’altro, la sensibilizzazione del pubblico, lo sviluppo di una gestione razionale dei rifiuti pericolosi e di altri rifiuti e il ricorso a nuove tecnologie poco inquinanti.
 Art. 11
 
 Accordi bilaterali, multilaterali e regionali
@@ -682,12 +662,8 @@ a)
 
 dei cambiamenti concernenti la designazione delle autorità competenti e/b
 del corrispondente, conformemente all’articolo 5;
-13
 
-0.814.05
 b)
-
-Protezione dell’equilibrio ecologico
 
 dei cambiamenti concernenti la definizione nazionale dei rifiuti pericolosi,
 conformemente all’articolo 3;
@@ -697,6 +673,12 @@ c)
 
 delle loro decisioni di non autorizzare, completamente o in parte, l’importazione di rifiuti pericolosi o di altri rifiuti affinché siano eliminati in una zona
 sottoposta alla loro giurisdizione nazionale;
+
+13
+
+0.814.05
+
+Protezione dell’equilibrio ecologico
 
 d)
 
@@ -710,9 +692,6 @@ di qualsiasi altra informazione chiesta in conformità del paragrafo 4 del prese
 3. Conformemente alla leggi e ai regolamenti nazionali, le Parti trasmettono alla
 Conferenza delle Parti istituita in applicazione dell’articolo 15, per il tramite della
 Segreteria e prima della fine di ogni anno civile, un rapporto sull’anno civile precedente nel quale figurano le informazioni seguenti:
-
-14
-
 a)
 
 le autorità competenti e i corrispondenti che hanno designato, conformemente all’articolo 5;
@@ -761,12 +740,7 @@ h)
 i provvedimenti presi per sviluppare tecnologie atte a ridurre e/o a eliminare
 la produzione di rifiuti pericolosi e di altri rifiuti;
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
 i)
-
-0.814.05
 
 qualsiasi altra informazione su questioni che la Conferenza delle Parti possa
 giudicare utili.
@@ -776,7 +750,14 @@ una copia di ciascuna notifica concernente un determinato movimento oltre fronti
 di rifiuti pericolosi o di altri rifiuti e di ciascuna decisione ivi relativa sia inviata alla
 Segreteria, quando una Parte il cui ambiente rischia di subire conseguenze da detto
 movimento l’ha richiesto.
+14
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
 Art. 14
+
+0.814.05
 
 Questioni finanziarie
 
@@ -810,12 +791,6 @@ a)
 promuove l’armonizzazione delle politiche, delle strategie e delle misure
 necessarie per ridurre al minimo i danni causati alla salute umana e all’ambiente dai rifiuti pericolosi e dagli altri rifiuti;
 
-15
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 b)
 
 esamina e adotta, se del caso, gli emendamenti alla presente Convenzione e
@@ -833,7 +808,12 @@ d)
 
 esamina e adotta i protocolli, a seconda del bisogno;
 
+15
+
+0.814.05
 e)
+
+Protezione dell’equilibrio ecologico
 
 istituisce gli organi sussidiari ritenuti necessari all’applicazione della presente Convenzione.
 
@@ -881,11 +861,6 @@ e)
 comunicare con i corrispondenti e con le autorità competenti designati dalle
 Parti conformemente all’articolo 5 della presente Convenzione;
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-0.814.05
-
 f)
 
 raccogliere informazioni sulle discariche e sugli impianti autorizzati delle
@@ -897,8 +872,18 @@ ricevere le informazioni provenienti dalla Parti e comunicare a queste ultime
 informazioni su:
 – le fonti di assistenza e formazione tecnica;
 – le competenze tecniche e scientifiche disponibili;
-– le fonti di consulenza e di servizi di esperti; e
-– le risorse disponibili
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+–
+–
+
+0.814.05
+
+le fonti di consulenza e di servizi di esperti; e
+le risorse disponibili
+
 per un aiuto, su domanda, in settori quali:
 – l’amministrazione del sistema di notifica secondo la presente Convenzione;
 – la gestione dei rifiuti pericolosi e di altri rifiuti;
@@ -907,7 +892,6 @@ altri rifiuti, quali le tecnologie poco inquinanti o senza rifiuti;
 – la valutazione delle discariche e degli impianti di eliminazione;
 – la sorveglianza sui rifiuti pericolosi e altri rifiuti; e
 – gli interventi in casi urgenti;
-
 h)
 
 comunicare alle Parti, su richiesta, informazioni su consulenti o uffici di
@@ -938,16 +922,16 @@ svolgere altre mansioni nell’ambito della presente Convenzione, che la Confere
 3. Nel corso della prima riunione, la Conferenza delle Parti designerà la Segreteria
 fra le competenti organizzazioni internazionali che si sono proposte per assumere le
 mansioni di segreteria previste dalla presente Convenzione. Durante tale riunione, la
-17
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 Conferenza delle Parti valuterà anche il modo in cui l’attuale segreteria provvisoria
 ha svolto le mansioni che le erano state affidate, in particolare per quanto concerne il
 paragrafo l che precede, e deciderà delle strutture che meglio si confanno all’esercizio di dette mansioni.
+
+17
+
+0.814.05
 Art. 17
+
+Protezione dell’equilibrio ecologico
 
 Emendamenti alla Convenzione
 
@@ -981,15 +965,7 @@ emendamenti.
 6. Ai sensi del presente articolo, con l’espressione «Parti presenti e aventi espresso
 il voto» si intendono le Parti presenti che hanno espresso un voto affermativo o
 negativo.
-
-18
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
 Art. 18
-
-0.814.05
 
 Adozione e emendamento degli allegati
 
@@ -997,6 +973,13 @@ Adozione e emendamento degli allegati
 sono parte integrante della Convenzione o del protocollo considerato e, salvo esplicita disposizione contraria, ogni riferimento alla presente Convenzione o ai suoi
 protocolli è anche un riferimento agli allegati. Detti allegati si limitano alle questioni
 scientifiche, tecniche e amministrative.
+18
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+0.814.05
+
 2. Salvo disposizione contraria di un protocollo per quanto concerne i suoi allegati,
 la proposta, l’adozione e l’entrata in vigore di allegati supplementari alla presente
 Convenzione o a qualsiasi protocollo ad essa relativo sono rette dalla seguente procedura:
@@ -1037,19 +1020,19 @@ violazione degli obblighi derivanti dalle disposizioni della presente Convenzion
 può informarne la Segreteria; nel qual caso essa informa immediatamente e contemporaneamente, direttamente o per il tramite della Segreteria, la Parte oggetto delle
 sue allegazioni. Tutte le informazioni pertinenti dovranno essere trasmesse alle Parti
 dalla Segreteria.
-
-19
-
-0.814.05
 Art. 20
-
-Protezione dell’equilibrio ecologico
 
 Regolamento delle controversie
 
 1. Qualora, fra Parti, non ci si potesse intendere sull’interpretazione, sull’applicazione o sull’osservanza della presente Convenzione o di uno dei suoi protocolli, le
 Parti in causa si sforzeranno di dirimere la controversia mediante trattative o qualsiasi altra via pacifica di loro scelta.
 2. Se le Parti in causa non riescono a risolvere la loro controversia con i mezzi indicati nel paragrafo precedente, il caso, se le Parti ne convengono, è sottoposto alla
+19
+
+0.814.05
+
+Protezione dell’equilibrio ecologico
+
 Corte Internazionale di Giustizia o a una procedura arbitrale nelle condizioni definite
 nell’allegato VI relativo all’arbitrato. Tuttavia, se le Parti non pervengono ad un
 accordo per sottoporre il caso alla Corte Internazionale di Giustizia o a una procedura arbitrale, ciò non le esime dalla responsabilità di continuare a tentare di risolvere la controversia con i mezzi indicati nel paragrafo 1.
@@ -1087,14 +1070,6 @@ gli obblighi derivanti dalla presente Convenzione. Se uno o più Stati membri di
 di dette organizzazioni sono Parte alla Convenzione, l’organizzazione e i suoi Stati
 membri si accordano sulle loro responsabilità rispettive per quanto concerne
 l’adempimento degli obblighi derivanti dalla presente Convenzione. In questi casi,
-
-20
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-0.814.05
-
 l’organizzazione e i suoi Stati membri non possono esercitare simultaneamente i
 diritti sanciti dalla Convenzione.
 3. Nei loro strumenti di conferma formale o di approvazione, le organizzazioni di
@@ -1102,7 +1077,15 @@ cui al paragrafo l indicano l’estensione delle loro competenze nei settori dis
 dalla Convenzione. Dette organizzazioni notificano ugualmente ogni modificazione
 importante dell’estensione delle loro competenze al Depositario che ne informa le
 Parti.
+
+20
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
 Art. 23
+
+0.814.05
 
 Adesione
 
@@ -1133,20 +1116,19 @@ Convenzione oppure vi aderisce dopo la data del deposito del ventesimo strumento
 di ratifica, di accettazione, di conferma formale, di approvazione o di adesione, la
 Convenzione entrerà in vigore novanta giorni dopo la data del deposito, da parte di
 detto Stato o di detta organizzazione d’integrazione politica o economica del suo
-
-21
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 strumento di ratifica, di accettazione, di conferma formale, di approvazione o di
 adesione.
 3. Agli effetti dei paragrafi 1 e 2 di cui sopra, nessuno strumento depositato da una
 organizzazione d’integrazione politica o economica deve essere considerato come
 uno strumento che si aggiunga agli strumenti già depositati dagli Stati membri di
 detta organizzazione.
+
+21
+
+0.814.05
 Art. 26
+
+Protezione dell’equilibrio ecologico
 
 Riserve e dichiarazioni
 
@@ -1187,7 +1169,7 @@ e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
-Allegato I3
+Allegato I1
 
 Categorie di rifiuti da controllare
 Flusso di rifiuti
@@ -1273,7 +1255,7 @@ Y18
 
 Residui provenienti da operazioni di eliminazione dei rifiuti industriali
 
-3
+1
 
 Aggiornato dalla Dec. IV/9 del 27 feb. 1998, in vigore per la Svizzera dal 6 nov. 1998
 (RU 2007 197).
@@ -1432,7 +1414,7 @@ dei rifiuti.
 
 Protezione dell’equilibrio ecologico
 
-Allegato II4
+Allegato II2
 
 Categorie di rifiuti che richiedono un esame speciale
 Y46
@@ -1443,19 +1425,19 @@ Y47
 
 Residui provenienti dell’incenerimento dei rifiuti urbani
 
-Y485,6
+Y483,4
 
 Rifiuti di plastica, compresi i miscugli di tali rifiuti, ad eccezione di quelli
 seguenti:
 
 –
 
-I rifiuti di plastica definiti pericolosi in virtù del paragrafo 1 a) dell’articolo 17
+I rifiuti di plastica definiti pericolosi in virtù del paragrafo 1 a) dell’articolo 15
 
 –
 
-I rifiuti di plastica di seguito elencati, a condizione che siano destinati a essere riciclati8 in modo ecologicamente razionale e siano quasi esenti da contaminazione e da altri tipi di rifiuti9:
-– Rifiuti di plastica costituiti quasi esclusivamente10 da un polimero non
+I rifiuti di plastica di seguito elencati, a condizione che siano destinati a essere riciclati6 in modo ecologicamente razionale e siano quasi esenti da contaminazione e da altri tipi di rifiuti7:
+– Rifiuti di plastica costituiti quasi esclusivamente8 da un polimero non
 alogenato, comprendenti (ma non limitati a) i polimeri seguenti:
 – polietilene (PE)
 – polipropilene (PP)
@@ -1464,7 +1446,7 @@ alogenato, comprendenti (ma non limitati a) i polimeri seguenti:
 – polietilene tereftalato (PET)
 – policarbonati (PC)
 – polieteri
-– Rifiuti di plastica costituiti quasi esclusivamente11 da una resina o da un
+– Rifiuti di plastica costituiti quasi esclusivamente9 da una resina o da un
 prodotto di condensazione induriti, comprendenti (ma non limitati a) le
 resine seguenti:
 – resine ureiche di formaldeide
@@ -1473,16 +1455,16 @@ resine seguenti:
 – resine epossidiche
 – resine alchidiche
 
+2
+3
 4
 5
 6
+
 7
+
 8
-
 9
-
-10
-11
 
 26
 
@@ -1509,16 +1491,16 @@ e della loro eliminazione. Conv. di Basilea
 
 –
 
+10
+11
 12
-13
-14
 
-15
+13
 
 0.814.05
 
-Rifiuti di plastica costituiti quasi esclusivamente12 da uno dei polimeri
-fluorurati seguenti13:
+Rifiuti di plastica costituiti quasi esclusivamente10 da uno dei polimeri
+fluorurati seguenti11:
 – perfluoroetilene/propilene (FEP)
 – perfluoroalcossi alcani:
 – tetrafluoroetilene/perfluorviniletere (PFA)
@@ -1527,8 +1509,8 @@ fluorurati seguenti13:
 – polifluoruro di vinilidene (PVDF)
 
 Miscugli di rifiuti di plastica costituiti da polietilene (PE), polipropilene (PP)
-e/o polietilene tereftalato (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente14 e in modo ecologicamente razionale e sia quasi esente da contaminazione, e di altri tipi di
-rifiuti15.
+e/o polietilene tereftalato (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente12 e in modo ecologicamente razionale e sia quasi esente da contaminazione, e di altri tipi di
+rifiuti13.
 
 Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per
 l’interpretazione dell’espressione «quasi esclusivamente».
@@ -2162,24 +2144,7 @@ altro tribunale arbitrale istituito allo scopo nello stesso modo del primo.
 
 Protezione dell’equilibrio ecologico
 
-Allegato VII16
-
-Parti e altri Stati che sono membri dell’OCSE, della CE,
-Liechtenstein
-
-16
-
-38
-
-Introdotto dalla Dec. III/3 della 3a Conferenza delle Parti il 22 set. 1995, in vigore per la
-Svizzera dal 5 dic. 2019 (RU 2020 4727).
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-0.814.05
-
-Allegato VIII17
+Allegato VIII14
 
 Elenco A
 I rifiuti che figurano nel presente allegato sono considerati rifiuti pericolosi conformemente al capoverso a) paragrafo 1 dell’articolo 1 della Convenzione, e l’iscrizione di un rifiuto nel presente allegato non esclude il ricorso all’allegato III per
@@ -2213,22 +2178,26 @@ elementi:
 – Arsenico; composti di arsenico
 – Mercurio; composti di mercurio
 – Tallio; composti di tallio
+A1040 Rifiuti che hanno come componenti uno dei seguenti elementi:
+14
 
-17
+38
 
 Introdotto dalla Dec. VI/35 (RU 2007 197). Aggiornato dall’emendamento entrato in
 vigore il 28 ago. 2008 (RU 2009 5063) e dalla Dec. BC-14/12 del 10 mag. 2019, entrata
 in vigore per la Svizzera il 24 mar. 2020 (RU 2020 4477).
 
-39
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+–
+–
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Metalli carbonilici
+Composti esavalenti di cromo
 
-A1040 Rifiuti che hanno come componenti uno dei seguenti elementi:
-– Metalli carbonilici
-– Composti esavalenti di cromo
 A1050 Fanghi da galvanizzazione
 A1060 Rifiuti fluidi prodotti dal decapaggio dei metalli
 A1070 Residui di lisciviazione prodotti dal trattamento dello zinco, polveri e fanghi
@@ -2246,39 +2215,38 @@ rame
 A1130 Reattivi d’attacco chimico esausti contenenti rame disciolto
 A1140 Rifiuti di catalizzatori di cloruro di rame e cianuro di rame
 A1150 Ceneri di metalli preziosi prodotte dall’incenerimento di circuiti stampati
-non inclusi nell’elenco B18
+non inclusi nell’elenco B15
 A1160 Batterie piombo/acido in pezzi o rottami
 A1170 Batterie non assortite, esclusi i miscugli di batterie inclusi soltanto
 nell’elenco B. Batterie non incluse nell’elenco B che contengono sostanze di
 cui all’allegato 1 in quantità tale da renderle pericolose
-A1180 Rifiuti di dispositivi elettrici o elettronici o rottami19 che contengono elementi quali accumulatori e batterie incluse nell’elenco A, commutatori a
+A1180 Rifiuti di dispositivi elettrici o elettronici o rottami16 che contengono elementi quali accumulatori e batterie incluse nell’elenco A, commutatori a
 mercurio, vetri di tubi a raggi catodici ed altri vetri rivestiti e condensatori di
 PCB, o contaminati da elementi riportati nell’allegato I (ad esempio cadmio,
 mercurio, piombo, difenile policlorato) in misura tale da acquisire una delle
 caratteristiche di cui all’allegato III (cfr. la voce corrispondente nell’elenco
-B [B1110])20
+B [B1110])17
 A1190 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante materia
-plastica contenenti o contaminati con catrame, PCB21, piombo, cadmio, altri
+plastica contenenti o contaminati con catrame, PCB18, piombo, cadmio, altri
 composti organoalogenati o altri costituenti dell’allegato I in una misura tale
 da presentare le caratteristiche dell’allegato III.
+15
+16
+17
 18
-19
-20
-21
-
-40
 
 Si noti che la voce corrispondente nell’elenco B (1160) non specifica eccezioni.
 Questa voce non include rottami di assemblaggi provenienti dalle centrali elettriche.
 I PCB presentano un livello di concentrazione pari o superiore a 50 mg/kg.
 Concentrazioni di PCB uguali o superiori a 50 mg/kg.
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+39
+
+0.814.05
 
 A2
 
-0.814.05
+Protezione dell’equilibrio ecologico
 
 Rifiuti contenenti prevalentemente composti inorganici, che
 possono a loro volta contenere metalli e composti organici
@@ -2317,11 +2285,13 @@ o biocidi (cfr. la voce corrispondente nell’elenco B [B3090])
 A3110 Rifiuti della slanatura che contengono composti esavalenti di cromo, biocidi
 o sostanze infettive (cfr. la voce corrispondente nell’elenco B [B3110])
 A3120 Fluff – frammenti leggeri derivanti dalla frantumazione
-41
+
+40
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
-
-Protezione dell’equilibrio ecologico
 
 A3130 Rifiuti di composti organici del fosforo
 A3140 Rifiuti di solventi organici non alogenati, esclusi quelli inseriti nell’elenco B
@@ -2332,11 +2302,11 @@ A3170 Rifiuti della produzione di idrocarburi alifatici alogenati (quali clorome
 dicloroetano, cloruro di vinile, cloruro di vinilidene, cloruro di allile e epicloridrina)
 A3180 Rifiuti, sostanze e articoli contenenti, consistenti di o contaminati da: policlorodifenili (PCB), policlorotrifenili (PCT), policlorato naftalene PCN) o
 polibromodifenili (PBB), o qualsiasi altro polibrominato analogo a questi
-composti, con una concentrazione pari o superiore a 50 mg/kg22
+composti, con una concentrazione pari o superiore a 50 mg/kg19
 A3190 Rifiuti di residui catramosi (esclusi i cementi asfaltici) provenienti dai trattamenti di raffinazione, distillazione o pirolisi di materiali organici
 A3200 Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e manutenzione di strade contenenti catrame (cfr. la voce corrispondente nell’elenco
 B [B2130])
-A321023 Rifiuti di plastica, compresi miscugli di tali rifiuti, che contengono o che
+A321020 Rifiuti di plastica, compresi miscugli di tali rifiuti, che contengono o che
 sono contaminati da componenti che figurano nell’allegato I in proporzione
 tale che presentano una delle caratteristiche di pericolo di cui all’allegato III
 (cfr. le rubriche connesse Y48 di cui all’allegato II e B3011 dell’elenco B)
@@ -2352,15 +2322,13 @@ assistenza, odontoiatriche, veterinarie o simili, e rifiuti prodotti negli osped
 nell’ambito di progetti di ricerca
 A4030 Rifiuti derivanti della produzione, formulazione e utilizzazione di biocidi e
 fitofarmaci, compresi i rifiuti di antiparassitari e diserbanti che non sono
-conformi alle specificazioni, scaduti24 o non più idonei alla loro funzione
+conformi alle specificazioni, scaduti21 o non più idonei alla loro funzione
 originaria
 
-22
+19
 
-23
-24
-
-42
+20
+21
 
 Il livello di 50 mg/kg è considerato, a livello internazionale, come un indicatore pratico
 per tutti i rifiuti. Tuttavia, molti Paesi hanno fissato livelli normativi inferiori per
@@ -2368,12 +2336,13 @@ determinati tipi di rifiuti (ad esempio 20 mg/kg).
 Questa rubrica ha effetto dal 1° gen. 2021.
 «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+41
 
 0.814.05
 
-A4040 Rifiuti provenienti dalla manifattura, formulazione e uso di sostanze chimiche per la conservazione del legno25
+Protezione dell’equilibrio ecologico
+
+A4040 Rifiuti provenienti dalla manifattura, formulazione e uso di sostanze chimiche per la conservazione del legno22
 A4050 Rifiuti che contengono, consistono di o sono contaminati da:
 – cianuri inorganici, eccetto i residui di metalli preziosi in forma solida
 contenenti tracce di cianuri inorganici
@@ -2395,7 +2364,7 @@ A4120 Rifiuti che contengono, consistono o sono contaminati da perossidi
 A4130 Rifiuti di contenitori e imballaggi contenenti sostanze di cui all’allegato I in
 concentrazioni sufficienti da presentare le caratteristiche di rischio di cui
 all’allegato III
-A4140 Rifiuti che consistono di o che contengono sostanze chimiche che non corrispondono alle specificazioni o scadute26 corrispondenti alle categorie
+A4140 Rifiuti che consistono di o che contengono sostanze chimiche che non corrispondono alle specificazioni o scadute23 corrispondenti alle categorie
 riportate nell’allegato I e aventi le caratteristiche di rischio di cui all’allegato
 III
 A4150 Rifiuti di sostanze chimiche che risultano da attività di ricerca e di sviluppo
@@ -2403,19 +2372,20 @@ o di insegnamento non identificate e/o nuove e di cui non sono noti gli effetti
 sulla salute dell’uomo e/o sull’ambiente
 A4160 Carbone attivo esausto non riportato nell’elenco B (cfr. la voce corrispondente nell’elenco B [B2060])
 
-25
-26
+22
+23
+
+42
 
 Questa voce non include il legno trattato con prodotti chimici di conservazione.
 «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
 
-43
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
-
-Allegato IX27
+Allegato IX24
 
 Elenco B
 I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso a) del
@@ -2452,26 +2422,25 @@ B1010 Rifiuti di metalli e loro leghe sotto forma metallica, non dispersibile:
 – Rottami delle terre rare
 B1020 Rottami puliti e non contaminati dei metalli seguenti, comprese le leghe, in
 forma finita (lamierino, lamiera, travi, barrette, ecc.):
-– Rottami di antimonio
-27
-
-44
+24
 
 Introdotto dalla Dec. VII/19 (RU 2007 197). Aggiornato dagli emendamenti in vigore
 dal 26 feb., 8 apr. e 28 ago. 2008 (RU 2009 5063), dalla Dec. BC-11/6 del 10 mag. 2013
 (RU 2014 2617) e dalla Dec. BC-14/12 del 10 mag. 2019, entrata in vigore per la Svizzera il 24 mar. 2020 (RU 2020 4477).
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-–
-–
-–
-–
-–
+43
 
 0.814.05
+–
+–
+–
+–
+–
+–
 
+Protezione dell’equilibrio ecologico
+
+Rottami di antimonio
 Rottami di berillio
 Rottami di cadmio
 Rottami di piombo (batterie piombo/acido escluse)
@@ -2485,10 +2454,10 @@ specificatamente inclusi nell'elenco A, alla voce A1050 Fanghi da galvanizzazion
 B1040 Rottami provenienti da centrali elettriche non contaminati da oli lubrificanti,
 PCB o PCT in misura tale da renderli pericolosi
 B1050 Miscele di metalli non ferrosi, rottami in frazioni pesanti, non contenenti
-materiali di cui all’allegato I in concentrazioni sufficienti da acquisire le caratteristiche di cui all’allegato III28
+materiali di cui all’allegato I in concentrazioni sufficienti da acquisire le caratteristiche di cui all’allegato III25
 B1060 Rifiuti di selenio e tellurio in forma elementare metallica, polvere compresa
 B1070 Rifiuti di rame e leghe di rame in forma dispersibile, a meno che non contengano componenti di cui all’allegato I in misura tale da presentare le caratteristiche di cui all’allegato III
-B1080 Ceneri e residui di zinco compresi i residui di leghe di zinco in forma dispersibile, a meno che non contengano componenti di cui all’allegato I in concentrazione tale da acquisire le caratteristiche di cui all’allegato III29
+B1080 Ceneri e residui di zinco compresi i residui di leghe di zinco in forma dispersibile, a meno che non contengano componenti di cui all’allegato I in concentrazione tale da acquisire le caratteristiche di cui all’allegato III26
 B1090 Rifiuti di batterie conformi a determinate specificazioni, escluse quelle
 contenenti piombo, cadmio o mercurio
 B1100 Rifiuti contenenti metalli derivati dalla fonderia, fusione e raffinazione di
@@ -2501,9 +2470,11 @@ zinco (> 90 % Zn)
 zinco (> 92 % Zn)
 –Scorie di fonderia di zinco sotto pressione (> 85 % Zn)
 
-28
+25
 
-29
+26
+
+44
 
 Si noti che anche laddove si registri inizialmente un basso livello di contaminazione con i
 materiali inclusi nell’allegato I, i trattamenti successivi, incluso il riciclaggio, possono
@@ -2513,17 +2484,16 @@ La classificazione delle ceneri di zinco è attualmente allo studio ed esiste un
 raccomandazione della Conferenza delle Nazioni Unite per il commercio e lo sviluppo
 (UNCTAD) secondo cui le ceneri di zinco non dovrebbero essere considerate pericolose.
 
-45
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+–
+–
+–
+–
+–
 
 0.814.05
-
-–
-–
-–
-–
-–
-
-Protezione dell’equilibrio ecologico
 
 –Scorie di lastre di zinco galvanizzate per immersione a caldo (bagni) (> 92 % Zn)
 –Schiumature da fonderia di zinco
@@ -2538,14 +2508,14 @@ allo 0,5 %
 
 B1110 Assemblaggi elettrici ed elettronici
 – Rifiuti provenienti da assemblaggi elettrici costituiti unicamente da metalli o leghe
-– Rifiuti o rottami30 di assemblaggi elettrici o elettronici (comprese le
+– Rifiuti o rottami27 di assemblaggi elettrici o elettronici (comprese le
 lastre di circuiti stampati) che non contengono componenti quali accumulatori e altre batterie riportate nell’elenco A, commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi e condensatori
 di PCB, o non contaminati da sostanze di cui all’allegato I (ad esempio
 cadmio, mercurio, piombo, difenile policlorato) o da cui tali sostanze
 sono state eliminate in misura tale che essi non presentano alcuna delle
 caratteristiche di cui all’allegato III (cfr. la voce corrispondente
 nell’elenco A [A1180])
-– Assemblaggi elettrici ed elettronici (compresi i circuiti stampati, i componenti elettronici ed i cavi) destinati al riutilizzo diretto31 e non al riciclaggio o all’eliminazione definitiva32
+– Assemblaggi elettrici ed elettronici (compresi i circuiti stampati, i componenti elettronici ed i cavi) destinati al riutilizzo diretto28 e non al riciclaggio o all’eliminazione definitiva29
 B1115 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante materia
 plastica non figuranti nella voce A[A1190], esclusi quelli destinati alle operazioni di cui all’allegato IV A o a qualsiasi altra operazione di smaltimento
 comportante, in una qualsiasi sua fase, un processo termico non controllato,
@@ -2560,36 +2530,35 @@ Cobalto
 usati o altri catalizzatori) riportati
 Rame
 nell’elenco A:
-Ittrio
-30
-31
-32
-
-46
+27
+28
+29
 
 Titanio
 Cromo
 Ferro
 Nichel
 Zinco
-Zirconio
 
 Questa voce non include rottami provenienti dalle centrali elettriche.
 «Riutilizzo» può indicare la riparazione, la ristrutturazione o il miglioramento, ma non un
 riassemblaggio di grande portata.
 In alcuni Paesi, tali materiali destinati al riutilizzo diretto non sono considerati rifiuti.
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-Lantanidi (metalli delle terre rare):
+45
 
 0.814.05
 
+Lantanidi (metalli delle terre rare):
+
+Protezione dell’equilibrio ecologico
+
+Ittrio
 Niobio
 Afnio
 Tungsteno
 
+Zirconio
 Molibdeno
 Tantalio
 Renio
@@ -2637,13 +2606,19 @@ possono a loro volta contenere metalli e sostanze organiche
 
 B2010 Rifiuti provenienti da operazioni minerarie, in forma non dispersibile:
 – Rifiuti di grafite naturale
-47
+46
 
-0.814.05
-
-Protezione dell’equilibrio ecologico
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 –
+–
+–
+–
+–
+–
+
+0.814.05
 
 Rifiuti di ardesia, ripuliti grossolanamente o meno o semplicemente tagliati, mediante segatura o altrimenti
 Rifiuti di mica
@@ -2652,12 +2627,6 @@ Rifiuti di feldspato
 Rifiuti di spatofluoro
 Rifiuti di silice in forma solida, escludendo quelli usati in operazioni di
 fonderia
-
-–
-–
-–
-–
-–
 
 B2020 Rifiuti di vetro in forma non dispersibile
 – Vetro di scarto ed altri rifiuti e frammenti di vetro eccetto i vetri di tubi
@@ -2685,13 +2654,11 @@ B2060 Carbone attivo esausto non contenente elementi dell’allegato I in una pr
 B2070 Fanghi di fluoruro di calcio
 B2080 Rifiuti di gesso proveniente dai processi dell’industria chimica non inclusi
 nell’elenco A (cfr. la voce corrispondente nell’elenco A [A2040])
-
-48
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+47
 
 0.814.05
+
+Protezione dell’equilibrio ecologico
 
 B2090 Residui anodici derivanti dalla produzione di acciaio o alluminio costituiti
 da coke petrolio e/o bitume di petrolio, depurati secondo le normali specifiche industriali (ad eccezione dei residui anodici derivanti dall’elettrolisi
@@ -2702,18 +2669,18 @@ B2110 Residui di bauxite («fango rosso») (pH moderato inferiore a 11,5)
 B2120 Soluzioni acide o basiche con pH superiore a 2 e inferiore a 11,5, non corrosive o altrimenti pericolose (cfr. la voce corrispondente nell’elenco A
 [A4090])
 B2130 Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e la
-manutenzione delle strade che non contengono catrame33 (cfr. la voce corrispondente nell’elenco A [A3200])
+manutenzione delle strade che non contengono catrame30 (cfr. la voce corrispondente nell’elenco A [A3200])
 
 B3
 
 Rifiuti contenenti principalmente costituenti organici che
 possono a loro volta contenere metalli o composti inorganici
 
-B301034 Rifiuti solidi in plastica
+B301031 Rifiuti solidi in plastica
 I seguenti materiali di plastica o misto plastica, purché non siano mescolati
 con altri rifiuti e preparati conformemente a determinate specificazioni:
 – Rottami di plastica composti di polimeri e di copolimeri non alogenati,
-comprendenti (ma non limitati a)35:
+comprendenti (ma non limitati a)32:
 – etilene
 – stirolo
 – polipropilene
@@ -2730,26 +2697,27 @@ comprendenti (ma non limitati a)35:
 – alcani C10-C13 (plastificante)
 – poliuretano (non contenente CFC)
 – polisilossano
-33
-34
-35
+– polimetilacrilato
+30
+31
+32
+
+48
 
 La concentrazione di benzo[a]pirene non dovrebbe essere uguale o superiore a 50 mg/kg.
 La rubrica B3010 é applicabile fino al 31 dic. 2020. La rubrica B3011 entra in vigore il
 1° gen. 2021.
 È inteso che tali residui sono completamente polimerizzati.
 
-49
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+–
+
+–
 
 0.814.05
 
-–
-
-–
-
-Protezione dell’equilibrio ecologico
-
-– polimetilacrilato
 – alcool polivinilico
 – butirrale di polivinile
 – acetato polivinilico
@@ -2760,7 +2728,7 @@ Rifiuti di resine polimerizzate o prodotti di condensazione, tra cui:
 – resine epossidiche
 – resine alchilidiche
 – poliammidi
-I seguenti rifiuti contenenti polimeri fluorurati36:
+I seguenti rifiuti contenenti polimeri fluorurati33:
 – perfluoroetilene/propilene (FEP)
 – perfluoroalcossi alcano
 – tetrafluoroetilene/perfluorviniletere (PFA)
@@ -2768,24 +2736,22 @@ I seguenti rifiuti contenenti polimeri fluorurati36:
 – fluoruro di polivinile (PVF)
 – polifluoruro di vinilidene (PVDF)
 
-B301137 Rifiuti di plastica (cfr. le rubriche connesse Y48 dell’allegato II e A3210
+B301134 Rifiuti di plastica (cfr. le rubriche connesse Y48 dell’allegato II e A3210
 dell’elenco A):
 –
+
+33
+
+34
+35
 
 36
 
 37
-38
 
-39
-
-40
-
-50
-
-I rifiuti di plastica di seguito elencati, a condizione che siano destinati a essere riciclati38 in modo ecologicamente razionale e siano quasi incontaminati
-e da altri tipi di rifiuti39:
-– Rifiuti di plastica costituiti quasi esclusivamente40 da un polimero non
+I rifiuti di plastica di seguito elencati, a condizione che siano destinati a essere riciclati35 in modo ecologicamente razionale e siano quasi incontaminati
+e da altri tipi di rifiuti36:
+– Rifiuti di plastica costituiti quasi esclusivamente37 da un polimero non
 alogenato, comprendenti (ma non limitati a) i polimeri seguenti:
 – polietilene (PE)
 – polipropilene (PP)
@@ -2810,18 +2776,15 @@ di rifiuti».
 Le specificazioni internazionali e nazionali possono offrire un punto di riferimento
 per l’interpretazione dell’espressione «quasi esclusivamente».
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
-
-–
-
-–
-
-–
+49
 
 0.814.05
 
-Rifiuti di plastica costituiti quasi esclusivamente41 da una resina o da un
+Protezione dell’equilibrio ecologico
+
+–
+
+Rifiuti di plastica costituiti quasi esclusivamente38 da una resina o da un
 prodotto di condensazione induriti, comprendenti (ma non limitati a) le
 resine seguenti:
 – resine ureiche di formaldeide
@@ -2829,8 +2792,8 @@ resine seguenti:
 – resine melaminiche di formaldeide
 – resine epossidiche
 – resine alchidiche
-Rifiuti di plastica costituiti quasi esclusivamente42 da uno dei polimeri
-fluorati seguenti43:
+Rifiuti di plastica costituiti quasi esclusivamente39 da uno dei polimeri
+fluorati seguenti40:
 – perfluoroetilene/propilene (FEP)
 – perfluoroalcossi alcani:
 – tetrafluoroetilene/perfluorviniletere (PFA)
@@ -2838,9 +2801,13 @@ fluorati seguenti43:
 – fluoruro di polivinile (PVF)
 – polifluoruro di vinilidene (PVDF)
 
+–
+
+–
+
 Miscugli di rifiuti di plastica costituiti da polietilene (PE), polipropilene (PP)
-e/o tereftalato di polietilene (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente44 e in modo ecologicamente razionale e sia quasi esente da contaminazione e da altri tipi di
-rifiuti45.
+e/o tereftalato di polietilene (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente41 e in modo ecologicamente razionale e sia quasi esente da contaminazione e da altri tipi di
+rifiuti42.
 
 B3020 Rifiuti di carta, cartone e prodotti di carta
 I seguenti materiali purché non mescolati con rifiuti pericolosi:
@@ -2852,13 +2819,15 @@ esempio: giornali, riviste e stampe analoghe)
 – altri, che includono (ma non sono limitati a):
 i) cartone laminato
 ii) residui non assortiti
-
+B3026 I seguenti rifiuti da pretrattamento di imballaggi compositi adibiti al contenimento di liquidi, non contenenti materiali indicati all’allegato I in concentrazioni sufficienti da presentare caratteristiche stabilite all’allegato III:
+38
+39
+40
 41
-42
-43
-44
 
-45
+42
+
+50
 
 Le specificazioni internazionali e nazionali possono offrire un punto di riferimento
 per l’interpretazione dell’espressione «quasi esclusivamente».
@@ -2871,15 +2840,17 @@ Le specificazioni internazionali e nazionali possono offrire un punto di riferim
 per l’interpretazione dell’espressione «quasi esente da contaminazione e da altri tipi di
 rifiuti».
 
-51
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+–
+–
 
 0.814.05
 
-Protezione dell’equilibrio ecologico
+frazione di plastica non separabile
+frazione di plastica-alluminio non separabile
 
-B3026 I seguenti rifiuti da pretrattamento di imballaggi compositi adibiti al contenimento di liquidi, non contenenti materiali indicati all’allegato I in concentrazioni sufficienti da presentare caratteristiche stabilite all’allegato III:
-– frazione di plastica non separabile
-– frazione di plastica-alluminio non separabile
 B3027 Rifiuti di etichette laminate autoadesive contenenti materie prime utilizzate
 nella fabbricazione di materiale per etichette
 B3030 Residui tessili
@@ -2917,14 +2888,14 @@ altre fibre vegetali tessili, non specificate o incluse altrove
 cordame, funi o cavi di materiali tessili
 – assortiti
 – altri
-52
+B3035 Rifiuti di rivestimenti tessili di superfici, tappeti
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+51
 
 0.814.05
 
-B3035 Rifiuti di rivestimenti tessili di superfici, tappeti
+Protezione dell’equilibrio ecologico
+
 B3040 Rifiuti in caucciù
 I seguenti materiali, purché non mescolati con altri rifiuti:
 – Rifiuti e residui di caucciù indurito (ad esempio ebanite)
@@ -2958,17 +2929,17 @@ manifattura di articoli di cuoio che non contengono composti esavalenti di
 cromo o biocidi (cfr. la voce corrispondente nell’elenco A [A3100])
 B3100 Rifiuti di polveri, ceneri, fanghi e farine di cuoio, che non contengono composti esavalenti di cromo o biocidi (cfr. la voce corrispondente nell’elenco A
 [A3090])
-
-53
-
-0.814.05
-
-Protezione dell’equilibrio ecologico
-
 B3110 Rifiuti della slanatura che non contengono composti esavalenti di cromo,
 biocidi o sostanze infettive (cfr. la voce corrispondente nell’elenco A
 [A3110])
 B3120 Rifiuti di coloranti alimentari
+52
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+0.814.05
+
 B3130 Rifiuti di eteri polimerici e rifiuti di eteri monomerici incapaci di formare
 perossidi
 B3140 Rifiuti di pneumatici, esclusi quelli destinati alle operazioni di cui
@@ -2987,14 +2958,13 @@ all’allegato III, ad esempio prodotti a base di acqua o colle a base di amido
 di caseina, destrina, eteri di cellulosa, alcool polivinilici (cfr. la voce corrispondente nell’elenco A [A3050])
 B4030 Macchine fotografiche monouso, con batterie non incluse nell’elenco A
 
-54
+53
 
 0.814.05
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 6 maggio 202046
+Campo d’applicazione il 6 maggio 202043
 Stati partecipanti
 
 Ratifica
@@ -3135,7 +3105,9 @@ Ceca, Repubblica
 30 settembre
 1° gennaio
 
-46
+43
+
+54
 
 2013
 1999
@@ -3177,11 +3149,10 @@ RU 1992 1125, 2004 1185, 2005 5009, 2007 5091, 2010 3537, 2012 437, 2015 415, 20
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
-55
-
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 Stati partecipanti
 
@@ -3271,8 +3242,6 @@ Grecia
 31 maggio
 22 giugno
 4 agosto
-
-56
 
 Entrata in vigore
 
@@ -3399,10 +3368,11 @@ Entrata in vigore
 1992
 1994
 
+55
+
 0.814.05
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
@@ -3490,6 +3460,8 @@ Mauritania
 19 giugno
 28 dicembre
 16 agosto
+
+56
 
 Entrata in vigore
 
@@ -3613,11 +3585,10 @@ Entrata in vigore
 1996
 1996
 
-57
-
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 Stati partecipanti
 
@@ -3707,8 +3678,6 @@ Russia*
 27 febbraio
 7 gennaio
 31 gennaio
-
-58
 
 Entrata in vigore
 
@@ -3835,10 +3804,11 @@ Entrata in vigore
 2004
 1995
 
+57
+
 0.814.05
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione. Conv. di Basilea
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
@@ -4002,6 +3972,8 @@ Yemen
 11 giugno
 21 maggio
 
+58
+
 1994
 1994
 1997
@@ -4043,11 +4015,10 @@ Yemen
 1995
 1996
 
-59
-
 0.814.05
 
-Protezione dell’equilibrio ecologico
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 Stati partecipanti
 
@@ -4091,4 +4062,10 @@ c La Conv. non si applica né alle isole Färoer, né alla Groenlandia.
 d La Conv. non si applica a Tokelau.
 e La Conv. si applica al Regno in Europa.
 
+59
+
+0.814.05
+
 60
+
+Protezione dell’equilibrio ecologico
