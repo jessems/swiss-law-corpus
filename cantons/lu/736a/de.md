@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2020-02-11"
-source: "https://www.lexfind.ch/tolv/182810/de"
+version: "2020-03-24"
+source: "https://www.lexfind.ch/tolv/184201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 11. Februar 2020)
+vom 4. Juli 2017 (Stand 24. März 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -87,6 +87,7 @@ Ballwil *
 Root *
 Sursee *
 Escholzmatt-Marbach *
+Inwil *
 
 4. März 2018
 9. März 2018
@@ -96,6 +97,7 @@ Escholzmatt-Marbach *
 24. Juni 2019
 19. März 2019
 27. August 2019
+27. Mai 2019
 
 3. Juli 2018
 19. März 2019
@@ -105,6 +107,7 @@ Escholzmatt-Marbach *
 19. November 2019
 26. November 2019
 11. Februar 2020
+24. März 2020
 
 Nr. 736a
 
@@ -141,6 +144,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Sursee"
 Ziff. 1 Abs. 1, Tabelle,
 "Escholzmatt-Marbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Inwil"
 
 21.11.2017
 
@@ -215,6 +220,14 @@ G 2019-072
 eingefügt
 
 G 2020-014
+
+24.03.2020
+
+24.03.2020
+
+eingefügt
+
+G 2020-020
 
 4
 
@@ -299,6 +312,14 @@ G 2019-072
 
 11.02.2020
 
+eingefügt
+
+G 2020-014
+
+24.03.2020
+
+24.03.2020
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -317,6 +338,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Sursee"
 Ziff. 1 Abs. 1, Tabelle,
 "Escholzmatt-Marbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Inwil"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -324,4 +347,4 @@ G 2017-103
 
 eingefügt
 
-G 2020-014
+G 2020-020
