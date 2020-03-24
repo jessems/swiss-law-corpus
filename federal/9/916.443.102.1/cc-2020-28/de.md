@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200314/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200314-de-pdf-a.pdf"
+version: "2020-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 14. März 2020)
+vom 16. Januar 2020 (Stand am 25. März 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -50,9 +50,9 @@ SR 916.40
 2
 SR 916.443.11
 3
-Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die
-Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt
-geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234.
+Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und
+die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11;
+zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234.
 
 1
 
@@ -122,8 +122,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission vom
 (EU) 2020/47
 20. Januar 2020 betreffend Massnahmen zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps H5N8 in bestimmten
 Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2020/384, ABl. L 72 vom
-9.3.2020, S. 5.
+durch Durchführungsbeschluss (EU) 2020/406, ABl. L 80 vom
+17.3.2020, S. 8.
 
 Der Durchführungsbeschluss (EU) 2020/47 listet im Anhang die Schutzzonen und
 Überwachungszonen folgendermassen auf:
@@ -146,8 +146,9 @@ Tschechien
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 12. März 2020, in Kraft seit 14. März 2020
-(AS 2020 781).
+Fassung gemäss Ziff. I der V des BLV vom 12. März 2020 (AS 2020 781). Bereinigt
+gemäss Ziff. I der V des BLV vom 23. März 2020, in Kraft seit 25. März 2020
+(AS 2020 1063).
 
 3
 
