@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200321-fr-pdf-a.pdf"
+version: "2020-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 21 mars 2020)
+du 13 mars 2020 (Etat le 25 mars 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,
@@ -837,17 +837,13 @@ Annexe 154
 (art. 2, al. 2)
 
 Liste des pays et régions à risque
-Allemagne (y compris le trafic aérien)
-Autriche (y compris le trafic aérien)
-Espagne (à partir du 19 mars 2020 à 0 h 00, trafic aérien)
-France (y compris le trafic aérien)
-Italie (y compris le trafic aérien)
-Tous les États hors de l’espace Schengen (à partir du 21 mars 2020 à 0 h 00)
+Tous les États Schengen (à l’exception de la Principauté de Liechtenstein), y compris le trafic aérien
+Tous les autres États (trafic aérien)
 
 54
 
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O du DFJP du 20 mars 2020, en
-vigueur depuis le 21 mars 2020 (RO 2020 869).
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O du DFJP du 24 mars 2020, en
+vigueur depuis le 25 mars 2020 (RO 2020 1059).
 
 13
 
@@ -859,25 +855,27 @@ Annexe 255
 (art. 4, al. 3)
 
 Limitation du trafic transfrontalier des personnes
-Allemagne: Le trafic aérien en provenance d’Allemagne est canalisé dans les aéroports nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de
-passagers en provenance d’Allemagne à destination d’autres aérodromes douaniers
-sont interdits à partir du 19 mars 2020 à 0 h 00.
-Autriche: Le trafic aérien en provenance d’Autriche est canalisé dans les aéroports
-nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers en provenance d’Autriche à destination d’autres aérodromes douaniers sont
-interdits à partir du 19 mars 2020 à 0 h 00.
-Espagne: Le trafic aérien en provenance d’Espagne est canalisé dans les aéroports
-nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers en provenance d’Espagne à destination d’autres aérodromes douaniers sont
-interdits à partir du 19 mars 2020 à 0 h 00.
-France: Le trafic aérien en provenance de France est canalisé dans les aéroports
-nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers en provenance de France à destination d’autres aérodromes douaniers sont
-interdits à partir du 19 mars 2020 à 0 h 00.
-Italie: Le trafic aérien en provenance d’Italie est canalisé dans les aéroports nationaux de Zurich-Kloten, Genève-Cointrin et Bâle-Mulhouse. Les vols de passagers
-en provenance d’Italie à destination d’autres aérodromes douaniers sont interdits à
-partir du 19 mars 2020 à 0 h 00.
+Pour les vols en provenance de l’étranger, les règles suivantes s’appliquent :
 
 55
 
 14
 
-Introduite par le ch. II al. 2 de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
+1.
+
+Le transport aérien de voyageurs en provenance de l’étranger est canalisé
+dans les aéroports nationaux de Zurich-Kloten, Genève-Cointrin et BâleMulhouse.
+
+2.
+
+Les vols de passagers en provenance de l’étranger à destination d’autres aérodromes douaniers suisses sont interdits.
+
+3.
+
+Ne sont pas considérés comme des vols de passagers les vols de transport de
+marchandises, le travail aérien, les vols de contrôle de maintenance et les
+vols médicaux d’urgence.
+
+Introduite par le ch. II al. 2 de l’O du 18 mars 2020 (RO 2020 841). Nouvelle teneur
+selon le ch. I de l’O du DFJP du 24 mars 2020, en vigueur depuis le 25 mars 2020
+(RO 2020 1059).
