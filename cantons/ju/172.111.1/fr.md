@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "172.111.1"
-title: "Arrêté déterminant provisoirement les départements et l'attribution des unités administratives pour la législature 2016-2020"
+title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la fin de la législature 2016-2020"
 lang: "fr"
-version: "2019-12-02"
-source: "https://www.lexfind.ch/tolv/49868/fr"
+version: "2020-03-25"
+source: "https://www.lexfind.ch/tolv/186875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9421"
 format: "pdf"
 ---
@@ -12,56 +12,56 @@ format: "pdf"
 172.111.1
 
 Arrêté
-déterminant provisoirement les départements et l'attribution
-des unités administratives pour la législature 2016-2020
-du 12 novembre 2019
+déterminant les départements et l'attribution des unités
+administratives pour la fin de la législature 2016-2020
+du 25 mars 2020
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 29 et 30 de la loi d'organisation du Gouvernement et de
 l'administration cantonale du 26 octobre 19781),
 vu le décret d'organisation du Gouvernement et de l'administration cantonale
 du 27 avril 20162),
-vu l’ordonnance du 12 novembre 2019 relative à la réorganisation temporaire
-du Gouvernement et de l'administration cantonale3),
 arrête :
 
 Article premier Les cinq départements et les unités administratives qui leur
 sont attribuées sont les suivants :
 1. Département de l’économie et de la santé
 Titulaire : M. Jacques Gerber;
-Suppléant : M. David Eray.
+Suppléante : Mme Nathalie Barthoulot.
 Abréviation : DES
 Unités administratives relevant du département :
 a) Service de l'économie et de l'emploi;
 b) Service de l'économie rurale;
 c) Service de la santé publique;
-d) Service de la consommation et des affaires vétérinaires;
-e) Office des poursuites et faillites.
+d) Service de la consommation et des affaires vétérinaires.
 2. Département de l’environnement
 Titulaire : M. David Eray;
 Suppléant : M. Jacques Gerber.
 Abréviation : DEN
 Unités administratives relevant du département :
 a) Service du développement territorial;
+b) Service des infrastructures;
+c) Office de l'environnement.
+
 1
 
 172.111.1
-b) Service des infrastructures;
-c) Office de l'environnement;
-d) Office des véhicules;
-e) Service de l'informatique.
+
 3. Département des finances
-Titulaire : Vacant;
+Titulaire : Mme Rosalie Beuret Siess;
 Suppléant : M. Martial Courtet.
 Abréviation : DFI
 Unités administratives relevant du département :
 a) Trésorerie générale;
 b) Service des contributions;
 c) Contrôle des finances;
-d) Délégué aux affaires communales.
+d) Service de l’informatique;
+e) Offices des poursuites et faillites;
+f) Office des véhicules;
+g) Délégué aux affaires communales.
 4. Département de la formation, de la culture et des sports
 Titulaire : M. Martial Courtet;
-Suppléante : Mme Nathalie Barthoulot.
+Suppléante : Mme Rosalie Beuret Siess.
 Abréviation : DFCS
 Unités administratives relevant du département :
 a) Service de l'enseignement;
@@ -75,13 +75,13 @@ Titulaire : Mme Nathalie Barthoulot;
 Suppléant : M. David Eray.
 Abréviation : DIN
 Unités administratives relevant du département :
-a) Police cantonale;
-b) Service de la population;
-c) Service de l'action sociale;
-d) Office des assurances sociales;
-e) Autorité de protection de l'enfant et de l'adulte;
-f) Service des ressources humaines;
-g) Service du registre foncier et du registre du commerce;
+a) Police cantonale ;
+b) Service de la population ;
+c) Service de l'action sociale ;
+d) Office des assurances sociales ;
+e) Autorité de protection de l'enfant et de l'adulte ;
+f) Service des ressources humaines ;
+g) Service du registre foncier et du registre du commerce ;
 h) Service juridique.
 
 2
@@ -101,24 +101,22 @@ f) Délégué à la coopération.
 
 à la protection des données et à la transparence qui exercent leur fonction en
 toute indépendance.
-Art. 3 L’arrêté du 18 décembre 2015 déterminant les départements et
-l'attribution des unités administratives pour la législature 2016-2020 est
-abrogé.
-Art. 4 Le présent arrêté entre en vigueur le 2 décembre 2019.
-Delémont, le 12 novembre 2019
+Art. 3 L’arrêté du 12 novembre 2019 déterminant les départements et
+l'attribution des unités administratives pour la fin de la législature 2016-2020
+est abrogé.
+Art. 4 Le présent arrêté entre en vigueur immédiatement.
+Delémont, le 25 mars 2020
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Jacques Gerber
+Le président : Martial Courtet
 La chancelière : Gladys Winkler Docourt
 
 1)
 2)
-3)
 
 RSJU 172.11
 RSJU 172.111
-RSJU 172.111.11
 
 3
 
