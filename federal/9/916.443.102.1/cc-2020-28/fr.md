@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200314-fr-pdf-a.pdf"
+version: "2020-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 14 mars 2020)
+du 16 janvier 2020 (Etat le 25 mars 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -102,8 +102,8 @@ du 14 janvier 2006, p. 16; modifiée en dernier lieu par la décision d’exécu
 Publication urgente du 17 janvier 2020 au sens de l’art 7, al. 3, de la loi du 18 juin 2004
 sur les publications officielles (RS 170.512)
 
-Mesures destinées à prévenir l’introduction de l’influenza aviaire présente
-dans certains États membres de l’Union européenne. O de l’OSAV
+Mesures destinées à prévenir l’introduction de l’influenza aviaire
+présente dans certains États membres de l’UE. O de l’OSAV
 
 916.443.102.1
 
@@ -129,8 +129,8 @@ Décision d’exécution (UE) 2020/47 de la Commission du
 20 janvier 2020 concernant des mesures de protection motivées par la
 détection de l’influenza aviaire hautement pathogène de sous-type
 H5N8 dans certains États membres, JO L 16 du 21.1.2020, p. 31;
-modifiée en dernier lieu par la décision d’exécution (UE) 2020/384,
-JO L 72 du 9.3.2020, p. 5
+modifiée en dernier lieu par la décision d’exécution (UE) 2020/406,
+JO L 80 du 17.3.2020, p. 8
 
 Dans son annexe, la décision d’exécution (UE) 2020/47 énumère les zones de protection et les zones de surveillance comme suit:
 Partie A
@@ -153,8 +153,9 @@ Tchéquie
 
 7
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 12 mars 2020, en vigueur depuis le
-14 mars 2020 (RO 2020 781).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 12 mars 2020 (RO 2020 781). Mise à
+jour par le ch. I de l’O de l’OSAV du 23 mars 2020, en vigueur depuis le 25 mars 2020
+(RO 2020 1063).
 
 3
 
