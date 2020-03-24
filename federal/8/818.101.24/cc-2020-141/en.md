@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200321/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200321-en-pdf-a.pdf"
+version: "2020-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,8 @@ English is not an official language of the Swiss Confederation. This translation
 provided for information purposes only and has no legal force.
 
 Ordinance
-on Measures to Combat the Coronavirus (COVID-19)
+on Measures to Combat the
+Coronavirus (COVID-19)
 (COVID-19 Ordinance 2)
 of 13 March 2020 (Status as of 21 March 2020)
 
@@ -36,19 +37,14 @@ Art. 1
 
 Subject matter and purpose6
 
-1 This Ordinance orders measures to combat and reduce the risk of transmission of
-
-the coronavirus (COVID-19) that apply to the population, organisations and institutions as well as the cantons.
+1 This Ordinance orders measures applicable to the population, organisations and
+institutions and the cantons to combat and reduce the risk of transmission of the
+coronavirus (COVID-19).
 2 The measures serve to:
 
 a.
 
 prevent or contain the spread of the coronavirus (COVID-19) in Switzerland;
-
-b.
-
-reduce the frequency of transmission, break transmission chains and prevent
-or contain localised outbreaks;
 
 AS 2020 773
 1
@@ -71,16 +67,20 @@ Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
 1
 
 818.101.24
+b.
 
 Disease Control
 
+reduce the frequency of transmission, break transmission chains and prevent
+or contain localised outbreaks;
+
 c.
 
-to protect persons at high risk;
+protect persons at high risk;
 
 d.
 
-to ensure Switzerland’s capacities to manage the epidemic, in particular to
+ensure Switzerland’s capacities to manage the epidemic, in particular to
 maintain the conditions required to provide the population with adequate
 care and a sufficient supply of therapeutic products.
 
@@ -103,25 +103,24 @@ and in particular to guarantee the conditions required to provide the population
 adequate care and a sufficient supply of therapeutic products, measures must be
 taken to restrict the entry into Switzerland of persons from high-risk countries or
 areas.
-2 High-risk countries or areas are in particular countries or areas in which the authorities have taken exceptional measures to prevent and combat the COVID-19epidemic. A list of high-risk countries or areas is published in Annex 1 to this Ordinance. The Federal Department of Justice and Police (FDJP) shall compile and
-regularly update the list in consultation with the Federal Department of Home Affairs (FDHA) Federal Department of Foreign Affairs (FDFA).8
+2 High-risk countries or areas are in particular countries or areas in which the authorities have taken exceptional measures to prevent and combat the COVID-19epidemic. A list of high-risk countries and areas is published in Annex 1 to this
+Ordinance. The Federal Department of Justice and Police (FDJP) shall compile and
+regularly update the list in consultation with the Federal Department of Home Affairs (FDHA) and the Federal Department of Foreign Affairs (FDFA).8
 
 Art. 3
 
 Border crossing and controls
 
-1 The competent border control authority shall refuse to allow persons coming from
+1 The competent border control authority shall refuse entry to Switzerland to persons
 
-a high-risk country or from a high-risk area to enter Switzerland, unless they meet at
-least one of the following requirements:
+coming from a high-risk country or from a high-risk area, unless they meet at least
+one of the following requirements:
 a.
 
 they are Swiss citizens;
 
 b.9 they have a travel document; and
-1. a residence document, in particular a Swiss residence permit, a crossborder commuter permit,, a visa issued by Switzerland for the purpose
-of attending “professional consultations” as a health sec-tor specialist or
-for making an “official visit” of vital importance,
+1. a residence document, in particular a Swiss residence permit, a crossborder commuter permit, a visa issued by Switzerland for the purpose
 7
 8
 9
@@ -141,6 +140,8 @@ COVID-19 Ordinance 2
 
 818.101.24
 
+of attending professional consultations as a health sector specialist or
+for making an official visit of vital importance,
 the assurance of a residence permit;
 
 c. 10 they have rights under the Agreement on the Free Movement of Persons,
@@ -156,25 +157,25 @@ f.
 
 they are in an emergency situation;
 
-g.12 they are a specialist in the healthcare sector and need to enter Switzerland
+g.12
+
+they are a specialist in the healthcare sector and need to enter Switzerland
 for important professional reasons.
+
 2 The persons concerned must provide credible evidence that they meet at least one
 
-of the above-mentioned requirements. The assessment of whether an emergency in
-terms of paragraph 1 letter f applies is a matter for the border control authority
-concerned.
-
+of the above-mentioned requirements. The border control authority concerned shall
+assess whether an emergency in terms of paragraph 1 letter f applies.
 3 Decisions taken by the competent authorities may be enforced immediately. Ap-
 
 peals against these decisions do not have suspensive effect. Article 65 of the Foreign
 Nationals and Integration Act of 16 December 200513 (FNIA) applies mutatis mutandis.
 4 The criminal provisions of Article 115 FNIA apply mutatis mutandis. In the event
 of any violation of the provision on entry, a ban on entry may also be imposed.
-5 The entry of foreign nationals via Schengen internal and external borders at air-
+5 Foreign nationals at Schengen internal and external borders at airports may like-
 
-ports may likewise be refused, unless at least one of the requirements in paragraph 1
-is met. The FDJP in consultation with the FDHA and the FDFA shall decide on the
-high-risk countries or areas to which this measure applies. Paragraphs 2 and 4 apply
+wise be refused entry, unless at least one of the requirements in paragraph 1 is met.
+The FDJP in consultation with the FDHA and the FDFA shall decide on the highrisk countries or areas to which this measure applies. Paragraphs 2 and 4 apply
 mutatis mutandis in such a case.14
 Art. 415
 
@@ -185,7 +186,6 @@ Restrictions on cross-border passenger transport
 ronment, Transport, Energy and Communications (DETEC), the Federal Department
 of Finance (FDF) and the FDFA shall decide on restrictions on road, rail, ship and
 air passenger services from high-risk countries or areas.
-
 10
 11
 12
@@ -214,7 +214,7 @@ Disease Control
 2 It
 
 may in particular suspend specific forms of passenger transport for certain
-routes, lines or flights, close individual border crossings, ports or airports to passenger transport from high-risk countries or area or simply prohibit passenger transport
+routes, lines or flights, close individual border crossings, ports or airports to passenger transport from high-risk countries or areas or simply prohibit passenger transport
 to Switzerland from high-risk countries or areas.
 
 3 Restrictions on cross-border passenger transport are set out in Annex 2.
@@ -226,7 +226,7 @@ Granting of visas
 The granting of Schengen visas and of national visas and the authorisation to issue
 visas to person from high-risk countries or areas in accordance with Annex 1 shall
 be suspended. Exempted from the foregoing are applications from persons in emergency situations or who are specialists in the healthcare sector and need to enter
-Switzerland for important profes-sional reasons.
+Switzerland for important professional reasons.
 
 Section 3
 Measures that apply to the Population, Organisations and Institutions
@@ -409,18 +409,18 @@ measures:
 1. measures to exclude persons who are or who feel ill,
 2. measures to protect persons at high risk,
 3. measures to inform the persons present about general protection
-measures such as hand hygiene, social distancing or hygiene for persons with coughs and colds,
+measures such as hand hygiene, social distancing and hygiene for persons with coughs and colds,
 4. adapting the layout of rooms so that the rules on hygiene may be complied with.
 
 Art. 7a22
 
 Providing the population with food
 
-1 Postal service providers as defined in Article 1 letter one of the Postal Service
+1 Postal service providers as defined in Article 1 letter a of the Postal Service Ordi-
 
-Ordinance of 29 August 201223 are permitted to deliver to the population foodstuffs
-and articles for daily needs that have been ordered online seven days a week
-throughout the country.
+nance of 29 August 201223 are permitted to deliver to the population on each day of
+the week and in all parts of the country foodstuffs and articles for daily needs that
+have been ordered online.
 2 Special authorisation from the State Secretariat for Economic Affairs (SECO) for
 
 working on Sundays and an exemption from the prohibition of Sunday driving for
@@ -455,10 +455,11 @@ Art. 7b25
 
 Universal provision of services by SwissPost
 
-The Federal Department of the Environment, Transport, Energy and Communications (DETEC) may in response to a justified request from SwissPost authorise the
-temporary restriction or temporary selective suspension of local, regional or supraregional services that form part of the universal services in the areas of postal services and payment transaction services in accordance with the Postal Services Act.
-Goods transport and payment transactions in accordance with the Postal Services
-Act must be maintained if at all possible.
+The Federal Department of the Environment, Transport, Energy and Communications (DETEC) may in response to a justified request from Swiss Post authorise the
+temporary restriction or temporary selective suspension of local, regional or supraregional services that form part of universal postal services and universal payment
+transaction services in accordance with the Postal Services Act. Goods transport and
+payment transactions in accordance with the Postal Services Act must be maintained
+if at all possible.
 Art. 7c26
 
 Ban on gatherings of people in public areas
@@ -485,7 +486,9 @@ the organisation of construction sites and businesses must be adapted and gather
 of more than five persons in break rooms and canteens must be prevented.
 2 Pursuant to the health protection provisions in Article 6 of the Employment Act of
 
-13 March 196428, enforcing paragraph 1 is the responsibility of the executive authorities under the Employment Act and the Federal Act of 20 March 198129 on Accident Insurance.
+13 March 196428, the executive authorities under the Employment Act and the
+Federal Act of 20 March 198129 on Accident Insurance are responsible for enforcing
+paragraph 1.
 3 The competent cantonal authorities may close individual businesses or construction
 sites in the event of any failure to comply with the obligations under paragraph 1.
 24
@@ -551,7 +554,7 @@ the total number and occupancy of hospital beds that are available for treating 
 
 c.
 
-total number and occupancy of hospital beds in intensive care;
+the total number and occupancy of hospital beds in intensive care;
 
 d.
 
@@ -560,8 +563,7 @@ oxygenation (ECMO);
 
 e.
 
-quantities of personal protective materials, in particular face masks, surgical
-masks, gloves, aprons and protective eyewear;
+quantities of personal protective equipment, in particular face masks, surgical masks, gloves, aprons and protective eyewear;
 
 f.
 
@@ -570,7 +572,7 @@ details on the availability of medical and nursing staff in hospitals;
 g.
 
 maximum capacity, i.e. the total number of all patients and the total number
-of COVID-19-patients that can be treated by their hospitals given the numbers of beds and staff available.
+of COVID-19 patients that can be treated by their hospitals given the numbers of beds and staff available.
 
 Art. 10a32
 
@@ -671,10 +673,9 @@ Employers’ obligations
 their work from home. They shall take the required organisational and technical
 measures to achieve this.
 
-2 If work activities can only be out at the customary place of work because of the
-
-nature of the activity or the absence of feasible measures, employers are obliged to
-take appropriate organisational and technical measures to ensure compliance with
+2 If work activities can only be carried out at the customary place of work because of
+the nature of the activity or the absence of feasible measures, employers are obliged
+to take appropriate organisational and technical measures to ensure compliance with
 the federal recommendations on hygiene and social distancing.
 3 If it is not possible for employees at high risk under Article 10b paragraph 2 to
 
@@ -697,10 +698,10 @@ custodial sentence not exceeding three years or to a monetary penalty.
 
 2 Any person who violates the ban on gatherings of people in public areas under
 Article 7c shall be liable to a fine.43
-3 Violations of the ban on gatherings of people in the public areas under Article 7c
+3 Where the ban on gatherings of people in public areas under Article 7c is violated,
 
-may be penalised in the procedure under the Fixed Penalties Act of 18 March 201644
-by a fixed penalty of 100 francs.45
+a fixed penalty of 100 francs may be imposed pursuant to the procedure under the
+Fixed Penalties Act of 18 March 201644.45
 
 39
 40
@@ -773,8 +774,8 @@ Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
 Repealed by No I of the O of 16 March 2020, with effect from 17 March 2020
 (AS 2020 783).
-Introduced by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the O
-of 20 March 2020, in force since 21 March 2020 (AS 2020 863).
+Inserted by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the O of
+20 March 2020, in force since 21 March 2020 (AS 2020 863).
 
 11
 
@@ -821,7 +822,7 @@ other customs aerodromes are suspended from 19 March 2020, 00:00.
 53
 
 Inserted by No II para. 2 of the O of 18 March 2020, in force since 19 March 2020
-(AS 2020 841).
+(AS 2020 841)..
 
 13
 

@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200321/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200321-de-pdf-a.pdf"
+version: "2020-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 21. März 2020)
+vom 13. März 2020 (Stand am 25. März 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121,
@@ -807,17 +807,13 @@ Anhang 153
 (Art. 2 Abs. 2)
 
 Liste der Risikoländer und -regionen
-Deutschland (inkl. Luftverkehr)
-Frankreich (inkl. Luftverkehr)
-Italien (inkl. Luftverkehr)
-Österreich (inkl. Luftverkehr)
-Spanien (ab 19. März 2020, 00:00 Uhr, Luftverkehr)
-Alle Staaten ausserhalb des Schengen-Raumes (ab 21. März 2020, 00:00 Uhr)
+Alle Schengen-Staaten (ausser Fürstentum Liechtenstein), jeweils inkl. Luftverkehr
+Alle anderen Staaten (Luftverkehr)
 
 53
 
-Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EJPD vom 20. März 2020, in
-Kraft seit 21. März 2020 (AS 2020 869).
+Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EJPD vom 24. März 2020, in
+Kraft seit 25. März 2020 (AS 2020 1059).
 
 13
 
@@ -829,20 +825,25 @@ Anhang 254
 (Art. 4 Abs. 3)
 
 Einschränkungen des grenzüberschreitenden Personenverkehrs
-Deutschland: Der Luftverkehr aus Deutschland wird an den Landesflughäfen Zürich-Kloten, Genf-Cointrin und Basel-Mulhouse kanalisiert. Passagierflüge aus
-Deutschland auf andere Zollflugplätze sind ab 19. März 2020, 00:00 Uhr untersagt.
-Frankreich: Der Luftverkehr aus Frankreich wird an den Landesflughäfen ZürichKloten, Genf-Cointrin und Basel-Mulhouse kanalisiert. Passagierflüge aus Frankreich auf andere Zollflugplätze sind ab 19. März 2020, 00:00 Uhr untersagt.
-Italien: Der Luftverkehr aus Italien wird an den Landesflughäfen Zürich-Kloten,
-Genf-Cointrin und Basel-Mulhouse kanalisiert. Passagierflüge aus Italien auf andere
-Zollflugplätze sind ab 19. März 2020, 00:00 Uhr untersagt.
-Österreich: Der Luftverkehr aus Österreich wird an den Landesflughäfen ZürichKloten, Genf-Cointrin und Basel-Mulhouse kanalisiert. Passagierflüge aus Österreich auf andere Zollflugplätze sind ab 19. März 2020, 00:00 Uhr untersagt.
-Spanien: Der Luftverkehr aus Spanien wird an den Landesflughäfen Zürich-Kloten,
-Genf-Cointrin und Basel-Mulhouse kanalisiert. Passagierflüge aus Spanien auf
-andere Zollflugplätze sind ab 19. März 2020, 00:00 Uhr untersagt.
+Für Flüge aus dem Ausland gilt:
 
 54
 
 14
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 18. März 2020, in Kraft seit 19. März 2020
-(AS 2020 841).
+1.
+
+Der Luftverkehr zur Passagierbeförderung aus dem Ausland wird an den
+Landesflughäfen Zürich-Kloten, Genf-Cointrin und Basel-Mulhouse kanalisiert.
+
+2.
+
+Passagierflüge aus dem Ausland auf andere schweizerische Zollflugplätze
+sind untersagt.
+
+3.
+
+Nicht als Passagierflüge gelten Fracht- und Arbeitsflüge, Flüge zu Unterhaltszwecken sowie Ambulanzflüge.
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 18. März 2020 (AS 2020 841). Fassung gemäss
+Ziff. I der V des EJPD vom 24. März 2020, in Kraft seit 25. März 2020 (AS 2020 1059).
