@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200321-it-pdf-a.pdf"
+version: "2020-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 21 marzo 2020)
+del 13 marzo 2020 (Stato 25 marzo 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie;
@@ -745,6 +745,7 @@ alle ore 15.30.
 massimo però per la durata di sei mesi a partire dalla data di entrata in vigora. Il
 Consiglio federale la abroga totalmente o parzialmente non appena i provvedimenti
 non sono più necessari.48
+
 4 L’articolo 4a si applica fino al 15 giugno 2020.49
 5 ...50
 6 I provvedimenti di cui agli articoli 5–9 si applicano fino al 19 aprile 2020.51
@@ -781,48 +782,44 @@ Allegato 152
 (art. 2 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
-Austria (traffico aereo compreso)
-Francia (traffico aereo compreso)
-Germania (traffico aereo compreso)
-Italia (traffico aereo compreso)
-Spagna (dal 19 marzo 2020, ore 00.00, traffico aereo)
-Tutti gli Stati al di fuori dello spazio Schengen (dal 21 marzo 2020, ore 00.00)
+Tutti gli Stati Schengen (eccettuato il Principato del Liechtenstein), compreso il
+traffico aereo
+Tutti gli altri Stati (traffico aereo)
 
 52
 
 12
 
-Originario allegato. Nuovo testo giusta il n. I dell’O del DFGP del 20 mar. 2020, in
-vigore dal 21 mar. 2020 (RU 2020 869).
-
-818.101.24
+Originario allegato. Nuovo testo giusta il n. I dell’O del DFGP del 24 mar. 2020, in
+vigore dal 25 mar. 2020 (RU 2020 1059).
 
 Ordinanza 2 COVID-19
 
+818.101.24
 Allegato 253
 (art. 4 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
-Austria: il traffico aereo proveniente dall’Austria è canalizzato negli aeroporti
-nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dall’Austria a destinazione di altri aerodromi doganali sono
-vietati a partire dal 19 marzo 2020, ore 00.00.
-Francia: il traffico aereo proveniente dalla Francia è canalizzato negli aeroporti
-nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Francia a destinazione di altri aerodromi doganali sono
-vietati a partire dal 19 marzo 2020, ore 00.00.
-Germania: il traffico aereo proveniente dalla Germania è canalizzato negli aeroporti
-nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Germania a destinazione di altri aerodromi doganali sono
-vietati a partire dal 19 marzo 2020, ore 00.00.
-Italia: il traffico aereo proveniente dall’Italia è canalizzato negli aeroporti nazionali
-di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dall’Italia a destinazione di altri aerodromi doganali sono vietati a partire
-dal 19 marzo 2020, ore 00.00.
-Spagna: il traffico aereo proveniente dalla Spagna è canalizzato negli aeroporti
-nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse. I voli con passeggeri provenienti dalla Spagna a destinazione di altri aerodromi doganali sono
-vietati a partire dal 19 marzo 2020, ore 00.00.
+Nei confronti dei voli provenienti dall’estero si applica quanto segue:
 
 53
 
-Introdotto dal n. II cpv. 2 dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
-(RU 2020 841).
+1.
+
+Il traffico aereo proveniente dall’estero è canalizzato negli aeroporti nazionali di Zurigo-Kloten, Ginevra-Cointrin e Basilea-Mulhouse.
+
+2.
+
+I voli con passeggeri provenienti dall’estero a destinazione di altri aerodromi
+doganali sono vietati.
+
+3.
+
+Non sono considerati voli con passeggeri i voli del traffico merci, i voli di
+servizio, i voli a scopo di manutenzione e i voli delle aeroambulanze.
+
+Introdotto dal n. II cpv. 2 dell’O del 18 mar. 2020 (RU 2020 841). Nuovo testo giusta il
+n. I dell’O del DFGP del 24 mar. 2020, in vigore dal 25 mar. 2020 (RU 2020 1059).
 
 13
 
