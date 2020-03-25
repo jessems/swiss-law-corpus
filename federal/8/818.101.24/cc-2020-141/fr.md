@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-fr-pdf-a.pdf"
+version: "2020-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200326-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 25 mars 2020)
+du 13 mars 2020 (Etat le 26 mars 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,
@@ -354,7 +354,7 @@ hôtels.
 
 4 Les établissements et manifestations visés à l’al. 3 doivent respecter les recom-
 
-mandations de l’Office fédéral de la santé publique en matière d’hygiène et
+mandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et
 d’éloignement social. Ils doivent limiter en conséquence le nombre de personnes
 présentes et empêcher les regroupements de personnes.
 Art. 6a20
@@ -477,11 +477,10 @@ Mesures de prévention sur les chantiers et dans l’industrie
 
 1 Les employeurs des secteurs principal et secondaire de la construction et les em-
 
-ployeurs de l’industrie sont tenus de respecter les recommandations de l’Office
-fédéral de la santé publique en matière d’hygiène et d’éloignement social. Il s’agit
-notamment de limiter en conséquence le nombre de personnes présentes sur les
-chantiers ou dans les entreprises, d’adapter l’organisation des chantiers et l’exploitation des entreprises, et d’empêcher les rassemblements de plus de cinq personnes
-dans les salles de pause et les cantines.
+ployeurs de l’industrie sont tenus de respecter les recommandations de l’OFSP en
+matière d’hygiène et d’éloignement social. Il s’agit notamment de limiter en conséquence le nombre de personnes présentes sur les chantiers ou dans les entreprises,
+d’adapter l’organisation des chantiers et l’exploitation des entreprises, et d’empêcher
+les rassemblements de plus de cinq personnes dans les salles de pause et les cantines.
 2 En application des dispositions de protection de la santé de l’art. 6 de la loi du
 
 13 mars 1964 sur le travail29, l’exécution de l’al. 1 incombe aux autorités
@@ -747,29 +746,154 @@ L’employeur peut exiger un certificat médical.
 
 Section 642
 
-Dispositions pénales43
+Contrôle des exportations
 
 Art. 10d
+
+Autorisation d’exportation
+
+1 Une autorisation du SECO est requise pour l’exportation hors du territoire douanier
+
+des équipements de protection énumérés à l’annexe 3.
+2 L’al. 1 n’est pas applicable à l’exportation d’équipements de protection:
+
+42
+43
+
+a.
+
+dans la mesure où la réciprocité est assurée, vers les États membres de l’UE,
+les pays et territoires d’outre-mer énumérés à l’annexe II du traité sur le
+fonctionnement de l’Union européenne du 13 décembre 2007 (version consolidée)43, la Norvège, l’Islande, le Royaume-Uni, les îles Féroé, Andorre,
+Saint-Marin et la Cité du Vatican;
+
+b.
+
+par le personnel médical et le personnel des services de lutte contre les catastrophes et de protection civile dans l’exercice de leur fonction ou pour offrir
+les premiers secours;
+
+c.
+
+par d’autres personnes pour leur propre usage;
+
+d.
+
+comme matériel de premiers secours ou dans d’autres cas d’urgence impliquant des autobus, des trains, des avions ou des navires en trafic international;
+
+e.
+
+visant à approvisionner:
+1. les représentations suisses à l’étranger, les missions à l’étranger et les
+opérations avec les gardes-frontière et les garde-côtes européens Frontex,
+2. les institutions publiques suisses à l’étranger,
+3. les membres de l’armée en mission à l’étranger,
+4. les membres suisses d’opérations de police internationales ou de missions civiles internationales de promotion de la paix.
+
+Introduite par le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
+(RO 2020 1065).
+JO C 326 du 26.10.2012, p. 47
+
+11
+
+818.101.24
+Art. 10e
+
+Lutte contre les maladies
+
+Procédure et décision
+
+1 La demande doit être saisie dans le système d’autorisation électronique ELIC du
+
+SECO.
+2 Le SECO rend une décision dans les cinq jours ouvrables à compter de la réception
+
+de la demande complète. Si des clarifications particulièrement approfondies sont
+nécessaires, ce délai peut être prolongé de cinq jours ouvrables.
+3 Le SECO notifie la décision au requérant sous forme électronique.
+4 Une autorisation est octroyée si les besoins en équipements de protection des
+
+établissements de santé, des autres personnels médicaux, des patients, de la protection de la population et de la protection civile et des autorités et organisations chargées du sauvetage et de la sécurité en Suisse sont suffisamment couverts.
+5 Avant de rendre sa décision, le SECO consulte l’Office fédéral de l’approvision-
+
+nement économique du pays, l’OFSP, l’Office fédéral de la protection de la population et le Service sanitaire coordonné. Le Service sanitaire coordonné annonce en
+particulier la quantité d’équipements de protection qui a été notifiée par les cantons
+dans le cadre de l’obligation d’informer prévue à l’art. 10.
+6 Le SECO peut consulter des autorités étrangères, leur fournir des informations
+
+pertinentes et tenir compte des informations reçues dans son évaluation.
+7 La décision d’accorder une autorisation se fonde sur toutes les considérations
+
+pertinentes, y compris, le cas échéant, la question de savoir si l’exportation est
+destinée à soutenir:
+a.
+
+des États ou des organisations internationales ayant adressé une demande en
+ce sens à la Suisse;
+
+b.
+
+des organisations humanitaires à l’étranger protégées par la Convention de
+Genève44;
+
+c.
+
+le réseau mondial d’alerte et d’action (GOARN) de l’Organisation mondiale
+de la santé (OMS).
+
+Section 745
+
+Dispositions pénales46
+
+Art. 10f47
 1 Quiconque, intentionnellement, s’oppose aux mesures visées à l’art. 6, est puni
 
 d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal44.
-2 Quiconque enfreint l’interdiction de rassemblement dans les lieux publics visée à
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal48.
+44
+45
+46
+47
+48
 
-l’art. 7c est puni de l’amende.45
+12
+
+Convention du 28 juillet 1951 relative au statut des réfugiés (RS 0.142.30)
+Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
+(RO 2020 1065).
+Anciennement art. 10d
+RS 311.0
+
+818.101.24
+
+O 2 COVID-19
+
+2 Est puni de l’amende, quiconque:
+
+a.
+
+enfreint l’interdiction de rassemblement dans les lieux publics visée à
+l’art. 7c;
+
+b.
+
+exporte des équipements de protection sans l’autorisation requise en vertu de
+l’article 10d, al. 1.49
+
 3 Les infractions à l’interdiction de rassemblement dans l’espace public au sens de
 
-l’art. 7c peuvent être sanctionnées d’une amende d’ordre de 100 francs, conformément à la procédure prévue par la loi du 18 mars 2016 sur les amendes d’ordre46.47
+l’art. 7c peuvent être sanctionnées d’une amende d’ordre de 100 francs, conformément à la procédure prévue par la loi du 18 mars 2016 sur les amendes d’ordre50.51
 
-Section 7
+Section 8
 
-Dispositions finales48
+Dispositions finales52
 
 Art. 11
 
 Abrogation d’un autre acte
 
-L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)49 est abrogée.
+L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)53 est abrogée.
 Art. 12
 
 Entrée en vigueur et durée de validité
@@ -777,51 +901,33 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 13 mars 2020 à 15 heures 30, sous
 
 réserve de l’al. 2.
-42
-43
-44
-45
-46
-47
-48
-49
-
-Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 863).
-RS 311.0
-Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 863).
-RS 314.1
-Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 863).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-[RO 2020 573]
-
-11
-
-818.101.24
-
-Lutte contre les maladies
-
 2 L’art. 5 entre en vigueur le 16 mars 2020 à 6 heures.
 3 La présente ordonnance, sous réserve des dispositions suivantes, a effet aussi
 longtemps que nécessaire, mais au plus pour une durée de 6 mois à compter de la
 date de l’entrée en vigueur. Le Conseil fédéral l’abroge totalement ou partiellement
-dès que les mesures ne sont plus nécessaires.50
-4 L’art. 4a a effet jusqu’au 15 juin 2020.51
-5 ...52
-6 Les mesures visées aux art. 5 à 9 ont effet jusqu’au 19 avril 2020.53
+dès que les mesures ne sont plus nécessaires.54
+4 L’art. 4a a effet jusqu’au 15 juin 2020.55
+5 ...56
+6 Les mesures visées aux art. 5 à 9 ont effet jusqu’au 19 avril 2020.57
 
+49
 50
 51
 52
 53
+54
+55
+56
+57
 
-12
-
+Introduit par le ch. I de l’O du 20 mars 2020 (RO 2020 863). Nouvelle teneur selon le
+ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020 (RO 2020 1065).
+RS 314.1
+Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
+(RO 2020 863).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
+(RO 2020 1065).
+[RO 2020 573]
 Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
 (RO 2020 841).
 Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
@@ -830,36 +936,36 @@ Abrogé par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 20
 Introduit par le ch. I de l’O du 16 mars 2020 (RO 2020 783). Nouvelle teneur selon le
 ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020 (RO 2020 863).
 
-O 2 COVID-19
-
-818.101.24
-Annexe 154
-(art. 2, al. 2)
-
-Liste des pays et régions à risque
-Tous les États Schengen (à l’exception de la Principauté de Liechtenstein), y compris le trafic aérien
-Tous les autres États (trafic aérien)
-
-54
-
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O du DFJP du 24 mars 2020, en
-vigueur depuis le 25 mars 2020 (RO 2020 1059).
-
 13
 
 818.101.24
 
 Lutte contre les maladies
 
-Annexe 255
+Annexe 158
+(art. 2, al. 2)
+
+Liste des pays et régions à risque
+Tous les États Schengen (à l’exception de la Principauté de Liechtenstein), y compris le trafic aérien
+Tous les autres États (trafic aérien)
+
+58
+
+14
+
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O du DFJP du 24 mars 2020, en
+vigueur depuis le 25 mars 2020 (RO 2020 1059).
+
+O 2 COVID-19
+
+818.101.24
+Annexe 259
 (art. 4, al. 3)
 
 Limitation du trafic transfrontalier des personnes
 Pour les vols en provenance de l’étranger, les règles suivantes s’appliquent :
 
-55
-
-14
+59
 
 1.
 
@@ -879,3 +985,134 @@ vols médicaux d’urgence.
 Introduite par le ch. II al. 2 de l’O du 18 mars 2020 (RO 2020 841). Nouvelle teneur
 selon le ch. I de l’O du DFJP du 24 mars 2020, en vigueur depuis le 25 mars 2020
 (RO 2020 1059).
+
+15
+
+818.101.24
+
+Lutte contre les maladies
+
+Annexe 360
+(art. 10d, al. 1)
+
+Équipements de protection
+Les équipements énumérés dans la présente annexe sont conformes aux dispositions
+de l’ordonnance sur les EPI du 25 octobre 201761.
+Catégorie
+
+Description
+
+Lunettes et visières – Protection contre les matières
+de protection
+potentiellement infectieuses
+
+N° du tarif douanier
+
+ex 3926.9000
+ex 9004.9000
+
+– Encerclent les yeux et les alentours
+– Compatibles avec différents modèles de masques de protection FFP
+et de masques faciaux
+– Lentille transparente
+– Réutilisables (peuvent être nettoyées ou désinfectées) ou à usage
+unique
+Écrans faciaux
+
+– Équipements destinés à la protection de la zone faciale et des muqueuses associées (ex.: yeux, nez,
+bouche) contre les matières potentiellement infectieuses
+
+ex 3926.9000
+ex 9020.0000
+
+– Comprennent une visière en matière transparente
+– Comprennent généralement des
+fixations pour les attacher sur le visage (ex.: bandeaux, molettes temporales)
+– Peuvent comprendre des équipements de protection bucco-nasale
+tels que décrits ci-dessous
+– Réutilisables (peuvent être nettoyés
+ou désinfectés) ou jetables
+
+60
+61
+
+16
+
+Introduite par le ch. II de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
+(RO 2020 1065).
+RS 930.115
+
+818.101.24
+
+O 2 COVID-19
+
+Équipements de
+protection bucconasale
+
+– Masques destinés à la protection de ex 4818.9000
+l’utilisateur contre les matières po- ex 6307.9099
+tentiellement infectieuses et à la
+ex 9020.0000
+protection de l’environnement
+contre la dissémination de matières
+potentiellement infectieuses par
+l’utilisateur
+– Peuvent comprendre un écran facial
+tel que décrit ci-dessus
+– Munis ou non d’un filtre remplaçable
+
+Vêtements de
+protection
+
+– Vêtements (ex.: blouse, combinaison) destinés à la protection de
+l’utilisateur contre les matières potentiellement infectieuses et à la
+protection de l’environnement
+contre la dissémination de matières
+potentiellement infectieuses par
+l’utilisateur
+
+ex 3926.2090
+ex 4015.9000
+ex 4818.5000
+ex 6113.0000
+ex 6114
+ex 6210.1000
+ex 6210.2000
+ex 6210.30
+ex 6210.4000
+ex 6210.50
+ex 6211.3200
+ex 6211.3300
+ex 6211.3910
+ex 6211.3990
+ex 6211.4210
+ex 6211.4290
+ex 6211.4300
+ex 6211.4910
+ex 6211.4920
+ex 6211.4990
+ex 9020.0000
+
+17
+
+818.101.24
+
+Gants
+
+Lutte contre les maladies
+
+– Gants destinés à la protection de
+l’utilisateur contre les matières potentiellement infectieuses et à la
+protection de l’environnement
+contre la dissémination de matières
+potentiellement infectieuses par
+l’utilisateur
+
+ex 3926.2010
+4015.1100
+ex 4015.1900
+ex 6116.1000
+ex 6216.0010
+ex 6216.0090
+
+18

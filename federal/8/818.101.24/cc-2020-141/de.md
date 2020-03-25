@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-de-pdf-a.pdf"
+version: "2020-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200326-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 25. März 2020)
+vom 13. März 2020 (Stand am 26. März 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121,
@@ -349,8 +349,9 @@ Hotels.
 
 4 Die Einrichtungen und Veranstaltungen nach Absatz 3 müssen die Empfehlungen
 
-des Bundesamtes für Gesundheit betreffend Hygiene und sozialer Distanz einhalten.
-Die Anzahl der anwesenden Personen ist entsprechend zu limitieren, und Menschenansammlungen sind zu verhindern.
+des Bundesamtes für Gesundheit (BAG) betreffend Hygiene und sozialer Distanz
+einhalten. Die Anzahl der anwesenden Personen ist entsprechend zu limitieren, und
+Menschenansammlungen sind zu verhindern.
 Art. 6a20
 
 Versammlungen von Gesellschaften
@@ -463,9 +464,9 @@ Präventionsmassnahmen auf Baustellen und in der Industrie
 
 1 Die Arbeitgeber im Bauhaupt- und -nebengewerbe und in der Industrie sind ver-
 
-pflichtet, die Empfehlungen des Bundesamtes für Gesundheit betreffend Hygiene
-und sozialer Distanz einzuhalten. Hierzu sind namentlich die Anzahl der anwesenden Personen auf Baustellen oder in Betrieben entsprechend zu limitieren, die Baustellen- und Betriebsorganisation anzupassen und Menschenansammlungen von
-mehr als 5 Personen in Pausenräumen und Kantinen zu verhindern.
+pflichtet, die Empfehlungen des BAG betreffend Hygiene und sozialer Distanz
+einzuhalten. Hierzu sind namentlich die Anzahl der anwesenden Personen auf Baustellen oder in Betrieben entsprechend zu limitieren, die Baustellen- und Betriebsorganisation anzupassen und Menschenansammlungen von mehr als 5 Personen in
+Pausenräumen und Kantinen zu verhindern.
 2 In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsge-
 
 setzes vom 13. März 196428 obliegt der Vollzug von Absatz 1 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 198129 über die
@@ -719,24 +720,146 @@ beurlaubt.
 eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest
 verlangen.
 
-6. Abschnitt:41 Strafbestimmungen42
+6. Abschnitt:41 Ausfuhrkontrolle
 Art. 10d
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch43 vorliegt,
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer sich vorsätzlich Massnahmen nach Artikel 6 widersetzt.
-2 Mit Busse wird bestraft, wer gegen das Verbot von Menschenansammlungen im
 
-öffentlichen Raum nach Artikel 7c verstösst.44
+Ausfuhrbewilligung
+
+1 Für die Ausfuhr der in Anhang 3 aufgeführten Schutzausrüstung aus dem Zollge-
+
+biet ist eine Bewilligung des SECO erforderlich.
+2 Absatz 1 findet keine Anwendung auf die Ausfuhr von Schutzausrüstung:
+
+a.
+
+soweit die Reziprozität gewährleistet ist, in EU-Mitgliedstaaten, in die in
+Anhang II des Vertrags vom 13. Dezember 200742 über die Arbeitsweise der
+Europäischen Union (konsolidierte Fassung) aufgeführten überseeischen
+Länder und Hoheitsgebiete sowie nach Norwegen und Island, in das Vereinigte Königreich, die Färöer, nach Andorra, San Marino und in die Vatikanstadt;
+
+b.
+
+durch medizinisches Personal und Personal des Katastrophen- und des Zivilschutzes zur Berufsausübung oder zur Erstehilfeleistung;
+
+c.
+
+durch andere Personen für den eigenen Bedarf;
+
+d.
+
+als Ausrüstungen für die Erstehilfeleistung oder für sonstige dringende Fälle
+in Autobussen, Eisenbahnzügen, Luftfahrzeugen oder Schiffen im internationalen Verkehr;
+
+e.
+
+zur Versorgung von:
+1. Schweizer Auslandsvertretungen, Auslandsmissionen und Einsätzen bei
+der Europäischen Grenz- und Küstenwache Frontex,
+2. schweizerischen öffentlichen Institutionen im Ausland,
+3. Angehörigen der Armee im Auslandseinsatz,
+4. Schweizer Angehörigen internationaler Polizeimissionen oder ziviler
+internationaler Friedensmissionen.
+
+Art. 10e
+
+Verfahren und Entscheid
+
+1 Das Gesuch ist auf der elektronischen Bewilligungsplattform ELIC des SECO
+
+einzureichen.
+
+41
+42
+
+Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
+(AS 2020 1065).
+ABl. C 326 vom 26.10.2012, S. 47.
+
+11
+
+818.101.24
+
+Krankheitsbekämpfung
+
+2 Das SECO entscheidet innerhalb von fünf Arbeitstagen nach Eingang des vollstän-
+
+digen Gesuchs. Sind besonders aufwendige Abklärungen erforderlich, so kann diese
+Frist um weitere fünf Arbeitstage verlängert werden.
+3 Das SECO eröffnet den Entscheid dem Gesuchsteller in elektronischer Form.
+4 Eine Bewilligung wird erteilt, wenn der Bedarf an Schutzausrüstung für Gesundheitseinrichtungen, weiteres medizinisches Personal, Patientinnen und Patienten, den
+Bevölkerungs- und Zivilschutz sowie Behörden und Organisationen für Rettung und
+Sicherheit in der Schweiz genügend abgedeckt ist.
+5 Das SECO hört vor seinem Entscheid das Bundesamt für wirtschaftliche Landes-
+
+versorgung, das BAG, das Bundesamt für Bevölkerungsschutz und den Koordinierten Sanitätsdienst an. Der Koordinierte Sanitätsdienst gibt insbesondere bekannt,
+welche Menge an Schutzausrüstung im Rahmen der Meldepflicht nach Artikel 10
+von den Kantonen gemeldet wurde.
+6 Das SECO kann ausländische Behörden konsultieren, ihnen sachdienliche Anga-
+
+ben übermitteln und von ihnen erhaltene Informationen bei der Beurteilung berücksichtigen.
+7 Bei der Entscheidung über die Erteilung einer Bewilligung werden alle relevanten
+
+Erwägungen zugrunde gelegt, einschliesslich gegebenenfalls die Frage, ob die
+Ausfuhr der Unterstützung dient von:
+a.
+
+Staaten oder internationalen Organisationen, die ein Ersuchen an die
+Schweiz gerichtet haben;
+
+b.
+
+Hilfsorganisationen im Ausland, die nach der Genfer Flüchtlingskonvention43 geschützt sind;
+
+c.
+
+dem Globalen Netzwerk für Warnungen und Gegenmassnahmen (GOARN)
+der Weltgesundheitsorganisation (WHO).
+
+7. Abschnitt:44 Strafbestimmungen45
+Art. 10f46
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch47 vorliegt,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer sich vorsätzlich Massnahmen nach Artikel 6 widersetzt.
+2 Mit Busse wird bestraft, wer:
+
+a.
+43
+44
+45
+46
+47
+
+12
+
+gegen das Verbot von Menschenansammlungen im öffentlichen Raum nach
+Artikel 7c verstösst;
+Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge (SR 0.142.30)
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Fassung gemäss Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
+(AS 2020 1065).
+Ursprünglich Art. 10d
+SR 311.0
+
+COVID-19-Verordnung 2
+
+b.
+
+818.101.24
+
+Schutzausrüstung ausführt, ohne dass die nach Artikel 10d Absatz 1 erforderliche Bewilligung vorliegt.48
+
 3 Verstösse gegen das Verbot von Menschenansammlungen im öffentlichen Raum
 
 nach Artikel 7c können im Verfahren nach dem Ordnungsbussengesetz vom
-18. März 201645 mit einer Ordnungsbusse von 100 Franken geahndet werden.46
+18. März 201649 mit einer Ordnungsbusse von 100 Franken geahndet werden.50
 
-7. Abschnitt: Schlussbestimmungen47
+8. Abschnitt: Schlussbestimmungen51
 Art. 11
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Februar 202048 über Massnahmen zur Bekämpfung des
+Die Verordnung vom 28. Februar 202052 über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) wird aufgehoben.
 Art. 12
 
@@ -746,51 +869,32 @@ Inkrafttreten und Geltungsdauer
 
 Uhr in Kraft.
 2 Artikel 5 tritt am 16. März 2020 um 06.00 Uhr in Kraft.
-
-41
-42
-43
-44
-45
-46
-47
-48
-
-Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
-(AS 2020 783).
-Fassung gemäss Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
-(AS 2020 863).
-SR 311.0
-Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
-(AS 2020 863).
-SR 314.1
-Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
-(AS 2020 863).
-Fassung gemäss Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
-(AS 2020 783).
-[AS 2020 573]
-
-11
-
-818.101.24
-
-Krankheitsbekämpfung
-
 3 Diese Verordnung gilt unter dem Vorbehalt der nachfolgenden Bestimmungen so
 lange wie nötig, höchstens jedoch für die Dauer von 6 Monaten ab Inkrafttreten. Der
 Bundesrat hebt sie ganz oder teilweise auf, sobald die Massnahmen nicht mehr nötig
-sind.49
-4 Artikel 4a gilt bis zum 15. Juni 2020.50
-5 ...51
-6 Die Massnahmen nach den Artikeln 5–9 gelten bis am 19. April 2020.52
+sind.53
+4 Artikel 4a gilt bis zum 15. Juni 2020.54
+5 ...55
+6 Die Massnahmen nach den Artikeln 5–9 gelten bis am 19. April 2020.56
 
+48
 49
 50
 51
 52
+53
+54
+55
+56
 
-12
-
+Eingefügt durch Ziff. I der V vom 20. März 2020 (AS 2020 863). Fassung gemäss Ziff. I
+der V vom 25. März 2020, in Kraft seit 26. März 2020 (AS 2020 1065).
+SR 314.1
+Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
+(AS 2020 863).
+Fassung gemäss Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
+(AS 2020 1065).
+[AS 2020 573]
 Fassung gemäss Ziff. I der V vom 18. März 2020, in Kraft seit 19. März 2020
 (AS 2020 841).
 Fassung gemäss Ziff. I der V vom 18. März 2020, in Kraft seit 19. März 2020
@@ -800,36 +904,36 @@ Aufgehoben durch Ziff. I der V vom 16. März 2020, mit Wirkung seit 17. März 20
 Eingefügt durch Ziff. I der V vom 16. März 2020 (AS 2020 783). Fassung gemäss Ziff. I
 der V vom 20. März 2020, in Kraft seit 21. März 2020 (AS 2020 863).
 
-COVID-19-Verordnung 2
-
-818.101.24
-Anhang 153
-(Art. 2 Abs. 2)
-
-Liste der Risikoländer und -regionen
-Alle Schengen-Staaten (ausser Fürstentum Liechtenstein), jeweils inkl. Luftverkehr
-Alle anderen Staaten (Luftverkehr)
-
-53
-
-Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EJPD vom 24. März 2020, in
-Kraft seit 25. März 2020 (AS 2020 1059).
-
 13
 
 818.101.24
 
 Krankheitsbekämpfung
 
-Anhang 254
+Anhang 157
+(Art. 2 Abs. 2)
+
+Liste der Risikoländer und -regionen
+Alle Schengen-Staaten (ausser Fürstentum Liechtenstein), jeweils inkl. Luftverkehr
+Alle anderen Staaten (Luftverkehr)
+
+57
+
+14
+
+Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EJPD vom 24. März 2020, in
+Kraft seit 25. März 2020 (AS 2020 1059).
+
+COVID-19-Verordnung 2
+
+818.101.24
+Anhang 258
 (Art. 4 Abs. 3)
 
 Einschränkungen des grenzüberschreitenden Personenverkehrs
 Für Flüge aus dem Ausland gilt:
 
-54
-
-14
+58
 
 1.
 
@@ -847,3 +951,148 @@ Nicht als Passagierflüge gelten Fracht- und Arbeitsflüge, Flüge zu Unterhalts
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 18. März 2020 (AS 2020 841). Fassung gemäss
 Ziff. I der V des EJPD vom 24. März 2020, in Kraft seit 25. März 2020 (AS 2020 1059).
+
+15
+
+818.101.24
+
+Krankheitsbekämpfung
+
+Anhang 359
+(Art. 10d Abs. 1)
+
+Schutzausrüstung
+Die in diesem Anhang aufgeführte Ausrüstung entspricht den Bestimmungen der
+PSA-Verordnung vom 25. Oktober 201760.
+Kategorie
+
+Beschreibung
+
+Zolltarif-Nr.
+
+Schutzbrillen und
+Visiere
+
+– Schutz gegen potenziell infektiöses Material
+
+ex 3926.9000
+ex 9004.9000
+
+– Umschliessen der Augen und des
+Augenumfelds
+– Kompatibel mit verschiedenen
+Modellen von FFP-Schutzmasken
+mit Filter und Gesichtsmasken
+– Transparente Scheiben
+– Wiederverwendbare Artikel
+(können gereinigt und desinfiziert
+werden) und Einwegartikel
+ex 3926.9000
+Gesichtsschutzschilder – Ausrüstung zum Schutz des
+Gesichtsbereichs und der
+ex 9020.0000
+Schleimhäute in diesem Bereich
+(z. B. Augen, Nase, Mund) gegen
+potenziell infektiöses Material
+– Beinhaltet ein Visier aus transparentem Material
+– Beinhaltet in der Regel Vorrichtungen zur Befestigung über dem
+Gesicht (z. B. Bänder, Bügel)
+– Kann eine Mund-NasenSchutzausrüstung wie unten beschrieben umfassen
+– Wiederverwendbare Artikel
+(können gereinigt und desinfiziert
+werden) und Einwegartikel
+
+59
+60
+
+16
+
+Eingefügt durch Ziff. II der V vom 25. März 2020, in Kraft seit 26. März 2020
+(AS 2020 1065).
+SR 930.115
+
+818.101.24
+
+COVID-19-Verordnung 2
+
+Kategorie
+
+Beschreibung
+
+Zolltarif-Nr.
+
+Mund-NasenSchutzausrüstung
+
+– Masken zum Schutz der Trägerin
+oder des Trägers vor potenziell
+infektiösem Material und zum
+Schutz der Umwelt vor von der
+Trägerin / vom Träger verbreitetem potenziell infektiösem Material
+
+ex 4818.9000
+ex 6307.9099
+ex 9020.0000
+
+– Kann einen Gesichtsschutzschild
+wie oben beschrieben umfassen
+– Mit oder ohne austauschbaren
+Filter
+Schutzkleidung
+
+– Kleidungsstücke (z. B. Kittel,
+Anzüge) zum Schutz der Trägerin
+oder des Trägers vor potenziell
+infektiösem Material und zum
+Schutz der Umwelt vor von der
+Trägerin / vom Träger verbreitetem potenziell infektiösem Material
+
+ex 3926.2090
+ex 4015.9000
+ex 4818.5000
+ex 6113.0000
+ex 6114
+ex 6210.1000
+ex 6210.2000
+ex 6210.30
+ex 6210.4000
+ex 6210.50
+ex 6211.3200
+ex 6211.3300
+ex 6211.3910
+ex 6211.3990
+ex 6211.4210
+ex 6211.4290
+ex 6211.4300
+ex 6211.4910
+ex 6211.4920
+ex 6211.4990
+ex 9020.0000
+
+17
+
+818.101.24
+
+Krankheitsbekämpfung
+
+Kategorie
+
+Beschreibung
+
+Zolltarif-Nr.
+
+Handschuhe
+
+– Handschuhe zum Schutz der
+Trägerin oder des Trägers vor potenziell infektiösem Material und
+zum Schutz der Umwelt vor von
+der Trägerin / vom Träger verbreitetem potenziell infektiösem
+Material
+
+ex 3926.2010
+4015.1100
+ex 4015.1900
+ex 6116.1000
+ex 6216.0010
+ex 6216.0090
+
+18
