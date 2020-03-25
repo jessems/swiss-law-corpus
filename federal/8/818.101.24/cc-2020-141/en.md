@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-en-pdf-a.pdf"
+version: "2020-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200326/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200326-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 2)
-of 13 March 2020 (Status as of 21 March 2020)
+of 13 March 2020 (Status as of 26 March 2020)
 
 The Swiss Federal Council,
 on the basis of Article 7 of the Epidemics Act of 28 September 20121,
@@ -688,57 +688,163 @@ ration. The employer may request a medical certificate.
 
 Section 640
 
-Criminal Provisions41
+Export Controls
 
 Art. 10d
-1 Unless a more serious offence under the Criminal Code42 has been committed, any
 
-person who wilfully fails to comply with any measures under Article 6 is liable to a
-custodial sentence not exceeding three years or to a monetary penalty.
+Export licence
 
-2 Any person who violates the ban on gatherings of people in public areas under
-Article 7c shall be liable to a fine.43
-3 Where the ban on gatherings of people in public areas under Article 7c is violated,
+1 A licence from SECO is required for the export from Swiss customs territory of the
 
-a fixed penalty of 100 francs may be imposed pursuant to the procedure under the
-Fixed Penalties Act of 18 March 201644.45
+protective equipment listed in Annex 3.
+
+2 Paragraph 1 does not apply to the export of protective equipment:
 
 39
 40
 41
+
+10
+
+a.
+
+provided reciprocity is guaranteed, to EU member states, the overseas countries and territories listed in Annex II of the Treaty of 13 December 200741
+on the Functioning of the European Union (Consolidated Version), Norway,
+Iceland, the United Kingdom, the Faroe Islands, Andorra, San Marino and
+the Vatican City;
+
+b.
+
+by medical, disaster relief and civil protection personnel in order to carry out
+their professional duties or to provide first aid;
+
+c.
+
+by other persons for their own personal use;
+
+d.
+
+as equipment for providing first aid or for other emergency uses in buses,
+trains, aircraft or ships on international transport services;
+
+e.
+
+to supply:
+1. Swiss foreign representations, foreign missions and deployments for the
+European Border and Coast Guard Agency Frontex,
+2. Swiss public institutions abroad,
+3. members of the Swiss armed forces deployed abroad,
+
+Amended by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Inserted by No I of the O of 25 March 2020, in force since 26 March 2020
+(AS 2020 1065).
+OJ l. C 326 of 26.10.2012, p. 47.
+
+COVID-19 Ordinance 2
+
+4.
+
+818.101.24
+
+Swiss members of international police missions or civilian international
+peace-keeping missions.
+
+Art. 10e
+
+Procedure and decision
+
+1 The application must be submitted via the ELIC electronic licensing system oper-
+
+ated by SECO.
+2 SECO shall decide within five working days of receipt of the duly completed
+
+application. If particularly complex clarifications are required, this deadline may be
+extended by a further five working days.
+3 SECO notifies the applicant of the decision in electronic form.
+4 A licence shall be granted provided there is sufficient protective equipment for
+
+healthcare facilities, other medical personnel, patients, civil protection and civil
+defence and for rescue and security authorities and organisations in Switzerland.
+5 Before making its decision, SECO shall consult the Federal Office for National
+
+Economic Supply, the Federal Office of Public Health, the Federal Office for Civil
+Protection and the Coordinated Medical Services. The Coordinated Medical Services shall in particular declare the quantities of protective equipment reported by
+the cantons in compliance with the duty to report under Article 10.
+6 SECO may consult foreign authorities, provide them with relevant information and
+
+take account of information they have provided when reaching its decision.
+7 The decision whether to grant a licence shall be based on all relevant considera-
+
+tions, including where applicable the question of whether the export will support:
+a.
+
+states or international organisations that have made a request to Switzerland;
+
+b.
+
+aid organisations abroad that are protected under the Geneva Convention on
+Refugees42;
+
+c.
+
+the Global Outbreak Alert and Response Network (GOARN) of the World
+Health Organization (WHO).
+
+Section 743
+
+Criminal Provisions44
+
+Art. 10f45
+1 Unless a more serious offence under the Criminal Code46 has been committed, any
+person who wilfully fails to comply with any measures under Article 6 is liable to a
+custodial sentence not exceeding three years or to a monetary penalty.
+
 42
 43
 44
 45
+46
 
-10
-
-Amended by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
+Convention of 28 July 1951 relating to the Status of Refugees (SR 0.142.30)
 Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
-Amended by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
+Amended by No I of the O of 25 March 2020, in force since 26 March 2020
+(AS 2020 1065).
+Originally Art. 10d.
 SR 311.0
-Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
-SR 314.1
-Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
 
-COVID-19 Ordinance 2
+11
 
-Section 7
+818.101.24
 
-Final Provisions46
+Disease Control
+
+2 A fine shall be imposed on any person who:
+
+a.
+
+violates the ban on gatherings of people in public areas under Article 7c;
+
+b.
+
+exports protective equipment for which a licence is required under Article
+10d paragraph 1 without holding such a licence.47
+
+3 Where the ban on gatherings of people in public areas under Article 7c is violated,
+
+a fixed penalty of 100 francs may be imposed pursuant to the procedure under the
+Fixed Penalties Act of 18 March 201648.49
+
+Section 8
+
+Final Provisions50
 
 Art. 11
 
 Repeal of another enactment
 
-818.101.24
-
-The Ordinance of 28 February 202047 on Measures to Combat the Coronavirus
+The Ordinance of 28 February 202051 on Measures to Combat the Coronavirus
 (COVID-19) is repealed.
 Art. 12
 
@@ -747,26 +853,35 @@ Commencement and duration
 1 Subject to paragraph 2, this Ordinance comes into force on 13 March 2020 at
 
 15.30.
-
 2 Article 5 comes into force on 16 March 2020 at 06.00.
 3 Subject the following provisions, this Ordinance applies for as long as necessary,
 
 but for a maximum of 6 months from its commencement. The Federal Council shall
 repeal this Ordinance in part or in its entirety as soon as the measures are no longer
-necessary.48
-4 Article 4a applies until 15 June 2020.49
-5 ...50
-6 The measures under Articles 5–9 apply until 19 April 2020.51
+necessary.52
+4 Article 4a applies until 15 June 2020.53
+5 ...54
+6 The measures under Articles 5–9 apply until 19 April 2020.55
 
-46
 47
 48
 49
 50
 51
+52
+53
+54
+55
 
-Amended by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
+12
+
+Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
+25 March 2020, in force since 26 March 2020 (AS 2020 1065).
+SR 314.1
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Amended by No I of the O of 25 March 2020, in force since 26 March 2020
+(AS 2020 1065).
 [AS 2020 573]
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
@@ -777,57 +892,175 @@ Repealed by No I of the O of 16 March 2020, with effect from 17 March 2020
 Inserted by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the O of
 20 March 2020, in force since 21 March 2020 (AS 2020 863).
 
-11
-
-818.101.24
-
-Disease Control
-
-Annex 152
-(Art. 2 para. 2)
-
-List of high-risk countries and areas
-Germany (incl. civil aviation)
-France (incl. civil aviation)
-Italy (incl. civil aviation)
-Austria (incl. civil aviation)
-Spain (from 19 March 2020, 00:00, civil aviation)
-All states outside the Schengen area (from 21 March 2020, 00:00)
-
-52
-
-12
-
-Originally Annex. Amended by No I of the FDJP O of 20 March 2020, in force since
-21 March 2020 (AS 2020 869).
-
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 253
-(Art. 4 para. 3)
+Annex 156
+(Art. 2 para. 2)
 
-Restrictions on cross-border passenger transport
-Germany: Civil aviation from Germany shall be directed to the national airports at
-Zurich-Kloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from Germany to all other customs aerodromes are suspended from 19 March 2020, 00:00.
-France: Civil aviation from France shall be directed to the national airports at Zurich-Kloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from France to
-all other customs aerodromes are suspended from 19 March 2020, 00:00.
-Italy: Civil aviation from Italy shall be directed to the national airports at ZurichKloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from Italy to all
-other customs aerodromes are suspended from 19 March 2020, 00:00.
-Austria: Civil aviation from Austria shall be directed to the national airports at
-Zurich-Kloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from Austria to all other customs aerodromes are suspended from 19 March 2020, 00:00.
-Spain: Civil aviation from Spain shall be directed to the national airports at ZurichKloten, Geneva-Cointrin and Basel-Mulhouse. Passenger flights from Spain to all
-other customs aerodromes are suspended from 19 March 2020, 00:00.
+List of high-risk countries and areas
+All Schengen states (with the exception of the Principality of Liechtenstein), in each
+case including civil aviation from such States)
+All other states (civil aviation from such States)
 
-53
+56
 
-Inserted by No II para. 2 of the O of 18 March 2020, in force since 19 March 2020
-(AS 2020 841)..
+Originally Annex. Amended by No I of the FDJP O of 24 March 2020, in force since
+25 March 2020 (AS 2020 1059).
 
 13
 
 818.101.24
 
+Disease Control
+
+Annex 257
+(Art. 4 para. 3)
+
+Restrictions on cross-border passenger transport
+The following applies to flights from abroad:
+
+57
+
 14
+
+1.
+
+Flights carrying passengers from abroad shall be directed to the national airports at Zurich-Kloten, Geneva-Cointrin and Basel-Mulhouse.
+
+2.
+
+Passenger flights from abroad to other Swiss customs aerodromes are suspended.
+
+3.
+
+Cargo and work flights, flights for maintenance purposes and air-ambulance
+flights are not regarded as passenger flights.
+
+Inserted by No II para. 2 of the O of 18 March 2020, in force since 19 March 2020
+(AS 2020 841).
+
+818.101.24
+
+COVID-19 Ordinance 2
+
+Annex 358
+(Art. 10d para. 1)
+
+Protective equipment
+The equipment listed in this Annex corresponds to the provisions the PSA Ordinance of 25 October 201759.
+Category
+
+Description
+
+Protective eyewear – Protection against potentially
+and visors
+infectious material
+
+Customs tariff no
+
+ex 3926.9000
+ex 9004.9000
+
+– Covering the eyes and surrounding
+areas
+– Compatible with different models
+of filtering facepiece FFP masks
+and facial masks
+– Transparent lens
+– Reusable (may be cleaned and
+disinfected) and single-use items
+Face shields
+
+– Equipment to protect the facial area ex 3926.9000
+and associated mucous membranes ex 9020.0000
+(e.g. eyes, nose, mouth) against potentially infectious material
+– Includes a visor of transparent
+material
+– Usually includes fixations to secure
+over the face (e.g. bands, temples)
+– Can include mouth-nose protection
+equipment as described below
+– Reusable (can be cleaned and
+disinfected) and single-use items
+
+58
+59
+
+Inserted by No II of the O of 25 March 2020, in force since 26 March 2020
+(AS 2020 1065).
+SR 930.115
+
+15
+
+818.101.24
+
+Mouth-nose protection equipment
+
+Disease Control
+
+– Masks to protect the wearer against ex 4818.9000
+potentially infectious material and ex 6307.9099
+to protect the environment against
+ex 9020.0000
+potentially infectious material
+spread by the wearer
+– Can include a face shield as described above
+– With or without a replaceable filter
+
+Protective garments
+
+– Garments (e.g. gowns, suits) to
+protect the wearer against potentially infectious material and to protect
+the environment against potentially
+infectious material spread by the
+wearer
+
+ex 3926.2090
+ex 4015.9000
+ex 4818.5000
+ex 6113.0000
+ex 6114
+ex 6210.1000
+ex 6210.2000
+ex 6210.30
+ex 6210.4000
+ex 6210.50
+ex 6211.3200
+ex 6211.3300
+ex 6211.3910
+ex 6211.3990
+ex 6211.4210
+ex 6211.4290
+ex 6211.4300
+ex 6211.4910
+ex 6211.4920
+ex 6211.4990
+ex 9020.0000
+
+16
+
+COVID-19 Ordinance 2
+
+Gloves
+
+818.101.24
+
+– Gloves to protect the wearer against ex 3926.2010
+potentially infectious material and
+4015.1100
+to protect the environment against
+ex 4015.1900
+potentially infectious material
+spread by the wearer
+ex 6116.1000
+ex 6216.0010
+ex 6216.0090
+
+17
+
+818.101.24
+
+18
 
 Disease Control

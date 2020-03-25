@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200325-it-pdf-a.pdf"
+version: "2020-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 25 marzo 2020)
+del 13 marzo 2020 (Stato 26 marzo 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie;
@@ -343,8 +343,8 @@ alberghi.
 
 4 Le strutture e manifestazioni di cui al capoverso 3 devono rispettare le raccoman-
 
-dazioni dell’Ufficio federale della sanità pubblica concernenti l’igiene e il distanziamento sociale. Il numero di persone presenti deve essere limitato di conseguenza
-e devono essere evitati gli assembramenti di persone.
+dazioni dell’Ufficio federale della sanità pubblica (UFSP) concernenti l’igiene e il
+distanziamento sociale. Il numero di persone presenti deve essere limitato di conseguenza e devono essere evitati gli assembramenti di persone.
 Art. 6a20
 
 Assemblee di società
@@ -464,9 +464,9 @@ Provvedimenti di prevenzione nei cantieri e nell’industria
 
 1 I datori di lavoro dell’edilizia e dei suoi rami accessori e dell’industria sono obbli-
 
-gati a rispettare le raccomandazioni dell’Ufficio federale della sanità pubblica concernenti l’igiene e il distanziamento sociale. Devono segnatamente limitare il numero delle persone presenti nei cantieri o nelle aziende, adeguare l’organizzazione dei
-cantieri e delle aziende ed evitare gli assembramenti di più di 5 persone nei locali
-per la pausa e nelle mense.
+gati a rispettare le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento sociale. Devono segnatamente limitare il numero delle persone presenti nei
+cantieri o nelle aziende, adeguare l’organizzazione dei cantieri e delle aziende ed
+evitare gli assembramenti di più di 5 persone nei locali per la pausa e nelle mense.
 2 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 della legge del 13 marzo 196428 sul lavoro, l’esecuzione del capoverso 1 compete
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
@@ -696,42 +696,133 @@ lavoratori particolarmente a rischio secondo l’articolo 10b capoverso 2 sono p
 congedo dal datore di lavoro con continuazione del pagamento dello stipendio.
 4 I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
 
-Sezione 6:41 Disposizioni penali
+Sezione 6:41 Controllo delle esportazioni
 Art. 10d
-1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
 
-non si tratti di un reato più grave secondo il Codice penale42, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
-2 È punito con la multa chiunque violi il divieto di assembramento di persone nello
-spazio pubblico di cui all’articolo 7c.43
+Controllo delle esportazioni
+
+1 Per l’esportazione dal territorio doganale dei dispositivi di protezione elencati
+
+nell’allegato 3 è necessaria l’autorizzazione della SECO.
+2 Il capoverso 1 non si applica alle esportazioni di dispositivi di protezione:
+
+a.
 
 39
 40
 41
 42
-43
 
 10
 
+nella misura in cui è garantita la reciprocità, negli Stati membri dell’UE, nei
+Paesi e Territori d’oltremare elencati nell’allegato II del Trattato del 13 dicembre 200742 sul funzionamento dell’Unione europea (versione consolidata), in Norvegia, in Islanda, nel Regno Unito, nelle Isole Färöer e verso Andorra, San Marino e Città del Vaticano;
 Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 Nuovo testo giusta il n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020
 (RU 2020 863).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-RS 311.0
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Introdotta dal n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
+GU C 326 del 26.10.2012, pag. 47.
 
 Ordinanza 2 COVID-19
 
 818.101.24
 
-3 Le violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c possono essere punite con una multa disciplinare di 100 franchi
-secondo la procedura di cui alla legge del 18 marzo 201644 sulle multe disciplinari.45
+b.
 
-Sezione 7: Disposizioni finali46
+da parte di personale medico e personale dei servizi di controllo delle catastrofi e di protezione civile per l’esercizio della loro professione o per il primo soccorso;
+
+c.
+
+da parte di altre persone per uso personale;
+
+d.
+
+come attrezzature per il pronto soccorso o per altri casi urgenti in autobus,
+treni, aerei o navi nel traffico internazionale;
+
+e.
+
+per la fornitura di:
+1. rappresentanze svizzere all’estero, missioni all’estero e operazioni presso la guardia di frontiera e costiera europea Frontex,
+2. istituzioni pubbliche svizzere all’estero,
+3. membri dell’esercito in missione all’estero,
+4. membri svizzeri di missioni internazionali di polizia o di missioni civili
+internazionali di pace.
+
+Art. 10e
+
+Procedura e decisione
+
+1 La domanda va inoltrata sulla piattaforma elettronica di autorizzazione ELIC della
+
+SECO.
+2 La SECO decide entro cinque giorni lavorativi dal ricevimento della domanda
+
+completa. Se sono necessari chiarimenti particolarmente complessi, questo termine
+può essere prolungato di altri cinque giorni lavorativi.
+3 La SECO notifica la decisione al richiedente in forma elettronica.
+4 L’autorizzazione viene rilasciata se il fabbisogno di dispositivi di protezione delle
+
+strutture sanitarie, del personale medico, dei pazienti, della protezione della popolazione e della protezione civile, delle autorità e delle organizzazioni di salvataggio e
+di sicurezza in Svizzera è sufficientemente coperto.
+5 Prima di prendere una decisione, la SECO consulta l’Ufficio federale per
+l’approvvigionamento economico del Paese, l’UFSP, l’Ufficio federale della protezione della popolazione e il Servizio sanitario coordinato. In particolare, il Servizio
+sanitario coordinato comunica la quantità di dispositivi di protezione segnalati dai
+Cantoni nell’ambito dell’obbligo di notifica ai sensi dell’articolo 10.
+6 La SECO può consultare le autorità estere, fornire loro informazioni pertinenti e
+
+tener conto delle informazioni ricevute da queste ultime nella sua valutazione.
+7 La decisione di concedere un’autorizzazione si basa su tutte le considerazioni
+
+pertinenti, incluso ove opportuno, se l’esportazione è destinata a sostenere:
+
+43
+
+a.
+
+Stati o organizzazioni internazionali che hanno presentato una richiesta alla
+Svizzera;
+
+b.
+
+organizzazioni umanitarie all’estero protette dalla Convenzione di Ginevra
+sui rifugiati43;
+
+Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (RS 0.142.30)
+
+11
+
+818.101.24
+c.
+
+Lotta contro le malattie
+
+la rete globale di allarme e risposta alle epidemie (Global Alert and Response Network, GOARN) dell’Organizzazione mondiale della sanità (OMS)
+
+Sezione 7:44 Disposizioni penali45
+Art. 10f 46
+1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
+
+non si tratti di un reato più grave secondo il Codice penale47, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
+2 Viene punito con la multa chi:
+
+a.
+
+viola il divieto di assembramento nello spazio pubblico ai sensi dell’articolo 7c;
+
+b.
+
+esporta dispositivi di protezione senza l’autorizzazione richiesta dall’articolo 10d capoverso 1.48
+
+3 Le violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c possono essere punite con una multa disciplinare di 100 franchi
+secondo la procedura di cui alla legge del 18 marzo 201649 sulle multe disciplinari.50
+
+Sezione 8: Disposizioni finali51
 Art. 11
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 202047 sui provvedimenti per combattere il coronavirus
+L’ordinanza del 28 febbraio 202052 sui provvedimenti per combattere il coronavirus
 (COVID-19) è abrogata.
 Art. 12
 
@@ -741,14 +832,6 @@ Entrata in vigore e durata di validità
 
 alle ore 15.30.
 2 L’articolo 5 entra in vigore il 16 marzo 2020 alle ore 06.00.
-3 La presente ordinanza si applica, fatto salvo il capoverso 4, finché è necessario, al
-massimo però per la durata di sei mesi a partire dalla data di entrata in vigora. Il
-Consiglio federale la abroga totalmente o parzialmente non appena i provvedimenti
-non sono più necessari.48
-
-4 L’articolo 4a si applica fino al 15 giugno 2020.49
-5 ...50
-6 I provvedimenti di cui agli articoli 5–9 si applicano fino al 19 aprile 2020.51
 
 44
 45
@@ -758,12 +841,40 @@ non sono più necessari.48
 49
 50
 51
+52
 
+12
+
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020
+(RU 2020 1065).
+Originario art. 10d
+RS 311.0
+Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 863). Nuovo testo giusta il n. I
+dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
 RS 314.1
 Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020
+(RU 2020 1065).
 [RU 2020 573]
+
+Ordinanza 2 COVID-19
+
+818.101.24
+
+3 La presente ordinanza si applica, fatto salvo il capoverso 4, finché è necessario, al
+massimo però per la durata di sei mesi a partire dalla data di entrata in vigora. Il
+Consiglio federale la abroga totalmente o parzialmente non appena i provvedimenti
+non sono più necessari.53
+4 L’articolo 4a si applica fino al 15 giugno 2020.54
+5 ...55
+6 I provvedimenti di cui agli articoli 5–9 si applicano fino al 19 aprile 2020.56
+
+53
+54
+55
+56
+
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
@@ -772,13 +883,13 @@ Abrogato dal n. I dell’O del 16 mar. 2020, con effetto dal 17 mar. 2020 (RU 20
 Introdotto dal n. I dell’O del 16 mar. 2020 (RU 2020 783). Nuovo testo giusta il n. I
 dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 
-11
+13
 
 818.101.24
 
 Lotta contro le malattie
 
-Allegato 152
+Allegato 157
 (art. 2 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
@@ -786,9 +897,9 @@ Tutti gli Stati Schengen (eccettuato il Principato del Liechtenstein), compreso 
 traffico aereo
 Tutti gli altri Stati (traffico aereo)
 
-52
+57
 
-12
+14
 
 Originario allegato. Nuovo testo giusta il n. I dell’O del DFGP del 24 mar. 2020, in
 vigore dal 25 mar. 2020 (RU 2020 1059).
@@ -796,13 +907,13 @@ vigore dal 25 mar. 2020 (RU 2020 1059).
 Ordinanza 2 COVID-19
 
 818.101.24
-Allegato 253
+Allegato 258
 (art. 4 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 Nei confronti dei voli provenienti dall’estero si applica quanto segue:
 
-53
+58
 
 1.
 
@@ -821,10 +932,135 @@ servizio, i voli a scopo di manutenzione e i voli delle aeroambulanze.
 Introdotto dal n. II cpv. 2 dell’O del 18 mar. 2020 (RU 2020 841). Nuovo testo giusta il
 n. I dell’O del DFGP del 24 mar. 2020, in vigore dal 25 mar. 2020 (RU 2020 1059).
 
-13
+15
 
 818.101.24
 
-14
+Lotta contro le malattie
+
+Allegato 359
+(art. 10d cpv. 1)
+
+Dispositivi di protezione
+I dispositivi elencati nel presente allegato sono conformi alle disposizioni dell’ordinanza sui DPI del 25 ottobre 201760.
+Categoria
+
+Descrizione
+
+N. di tariffa
+
+Occhiali e visiere
+o schermi
+protettivi
+
+– Protezioni contro materiali potenzialmente infettanti,
+
+ex 3926.9000
+ex 9004.9000
+
+– che coprono gli occhi e le zone
+circostanti,
+– compatibili con diversi modelli di
+mascherine filtranti (FFP) e mascherine facciali,
+– con lenti trasparenti,
+– riutilizzabili (possibilità di pulizia e
+disinfezione) o monouso.
+
+Visiere o schermi
+facciali
+
+– Dispositivi per la protezione della
+zona del volto e delle relative mucose (ad esempio, occhi, naso, bocca) contro materiali potenzialmente
+infettanti,
+
+ex 3926.9000
+ex 9020.0000
+
+– che comprendono una visiera o
+schermo di materiale trasparente,
+– che comprendono solitamente
+sistemi di fissaggio al viso (ad
+esempio, bande elastiche, stanghette
+o bardature),
+– che possono comprendere un dispositivo di protezione di bocca e naso,
+come descritto qui di seguito,
+– riutilizzabili (possibilità di pulizia e
+disinfezione) o monouso.
+
+59
+60
+
+16
+
+Introdotto dal n. II dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
+RS 930.115
+
+818.101.24
+
+Ordinanza 2 COVID-19
+
+Dispositivi per la
+protezione di
+bocca e naso
+
+ex 4818.9000
+– Mascherine per la protezione
+dell’utilizzatore contro materiali po- ex 6307.9099
+tenzialmente infettanti e per la protezione dell’ambiente contro mate- ex 9020.0000
+riali potenzialmente infettanti
+diffusi dall’utilizzatore,
+– che possono comprendere una
+visiera o schermo facciale come descritto sopra,
+– anche munite di un filtro sostituibile.
+
+Indumenti
+protettivi
+
+– Indumenti (p. es, camici o tute) per
+la protezione dell’utilizzatore da
+materiali potenzialmente infettanti e
+per la protezione dell’ambiente da
+materiali potenzialmente infettanti
+diffusi dall’utilizzatore.
+
+ex 3926.2090
+ex 4015.9000
+ex 4818.5000
+ex 6113.0000
+ex 6114
+ex 6210.1000
+ex 6210.2000
+ex 6210.30
+ex 6210.4000
+ex 6210.5000
+ex 6211.3200
+ex 6211.3300
+ex 6211.3910
+ex 6211.3990
+ex 6211.4210
+ex 6211.4290
+ex 6211.4300
+ex 6211.4910
+ex 6211.4920
+ex 6211.4990
+ex 9020.0000
+
+17
+
+818.101.24
+
+Guanti
 
 Lotta contro le malattie
+
+ex 3926.2010
+– Guanti per la protezione
+dell’utilizzatore da materiali poten4015.1100
+zialmente infettanti e per la protezione dell’ambiente da materiali po- ex 4015.1900
+tenzialmente infettanti diffusi
+ex 6116.1000
+dall’utilizzatore.
+ex 6216.0010
+ex 6216.0090
+
+18
