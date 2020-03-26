@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.103"
 title: "Reglement betreffend die Vertretung des Staates vor den Gerichten"
 lang: "de"
-version: "1989-06-09"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.103/versions/1198/show_as_json"
+version: "2020-03-27"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.103/versions/2634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18697"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Reglement<br>betreffend die Vertretung des Staates vor den Gerichten
 
-vom 22.06.1988 (Stand 09.06.1989)
+vom 22.06.1988 (Stand 27.03.2020)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen den Artikel 58 der Kantonsverfassung;
+eingesehen Artikel 58 der Kantonsverfassung;
 
 eingesehen die Artikel 33 Buchstaben a und b, 34, Absatz 5 und 52 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980;
 
-auf Antrag des Finanzdepartements,
+auf Antrag des Finanzdepartements, \*
 
 beschliesst:
 
@@ -41,12 +41,14 @@ beschliesst:
 
 <sup>1</sup> In Streitigkeiten, die erstinstanzlich von einem Gericht zu entscheiden sind, vertritt jedes Departement sowie die Staatskanzlei den Staat, sofern es sich um Angelegenheiten handelt, die in ihren Tätigkeitsbereich fallen.
 
-<sup>2</sup> In folgenden Fällen obliegt die Vertretung des Staates jedoch dem Finanzdepartement:
+<sup>2</sup> In folgenden Fällen obliegt die Vertretung jedoch dem für die Finanzen zuständigen Departement: \*
 
 - a) Schadenersatzklagen von Dritten gegen den Staat;
 - b) Schadenersatzklagen des Staates gegen Dritte;
 - c) Schadenersatzklagen des Staates gegen seine Amtsträger unter Vorbehalt der Sonderbestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978;
 - d) vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis der Amtsträger.
+
+<sup>2<sup>bis</sup></sup> Das für die Sicherheit verantwortliche Departement ist jedoch zuständig, den Staat vor den Justizbehörden zu vertreten, wenn eine Person, die einer Schutzmassnahme unterworfen ist, durch Handlungen oder Unterlassungen der Organe des Kindes- und Erwachsenenschutzes verletzt worden ist, eine Klage auf Schadenersatz oder Genugtuung erhebt. Es ist ebenfalls befugt, Regressklagen gegen den Schadensverursacher zu erheben. \*
 
 <sup>3</sup> Die Vertretung obliegt grundsätzlich dem Departementsvorsteher respektive dem Staatskanzler, welche jedoch diese Aufgabe an ihre Untergebenen delegieren können.
 
@@ -110,6 +112,12 @@ beschliesst:
 
 <sup>2</sup> Das vorliegende Reglement tritt mit seiner Veröffentlichung im kantonalen Amtsblatt in Kraft.
 
+# T1 Übergangsbestimmung der Änderung vom 18.09.2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Der vorliegende Rechtserlass gilt nicht für Klagen, die zum Zeitpunkt des Inkrafttretens dieser Änderung beim Finanzdepartement hängig sind.
+
 CSW RO/AGS 1989 f 188 | 190
 
 # Änderungstabelle - Nach Beschluss
@@ -117,9 +125,19 @@ CSW RO/AGS 1989 f 188 | 190
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.06.1988 | 09.06.1989 | Erlass | Erstfassung | RO/AGS 1989 f 188 \| 190 |
+| 18.09.2019 | 27.03.2020 | Ingress | geändert | RO/AGS 2020-032 |
+| 18.09.2019 | 27.03.2020 | Art. 2 Abs. 2 | geändert | RO/AGS 2020-032 |
+| 18.09.2019 | 27.03.2020 | Art. 2 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-032 |
+| 18.09.2019 | 27.03.2020 | Titel T1 | eingefügt | RO/AGS 2020-032 |
+| 18.09.2019 | 27.03.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-032 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.06.1988 | 09.06.1989 | Erstfassung | RO/AGS 1989 f 188 \| 190 |
+| Ingress | 18.09.2019 | 27.03.2020 | geändert | RO/AGS 2020-032 |
+| Art. 2 Abs. 2 | 18.09.2019 | 27.03.2020 | geändert | RO/AGS 2020-032 |
+| Art. 2 Abs. 2<sup>bis</sup> | 18.09.2019 | 27.03.2020 | eingefügt | RO/AGS 2020-032 |
+| Titel T1 | 18.09.2019 | 27.03.2020 | eingefügt | RO/AGS 2020-032 |
+| Art. T1-1 | 18.09.2019 | 27.03.2020 | eingefügt | RO/AGS 2020-032 |
