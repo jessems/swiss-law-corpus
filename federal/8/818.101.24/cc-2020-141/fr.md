@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200326-fr-pdf-a.pdf"
+version: "2020-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 26 mars 2020)
+du 13 mars 2020 (Etat le 28 mars 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,
@@ -125,7 +125,7 @@ de frontalier, un visa délivré par la Suisse avec comme motif «discussion d�
 «visite officielle» d’une grande importance, ou
 2. être au bénéfice d’une assurance d’autorisation de séjour;
 
-c.10 être au bénéfice de la libre circulation des personnes et avoir un motif professionnel d’entrée en Suisse et posséder un certificat d’enregistrement;
+c.10 être au bénéfice de la libre circulation des personnes et avoir un motif professionnel d’entrée en Suisse et posséder une attestation d’annonce;
 7
 8
 9
@@ -552,7 +552,12 @@ le fonctionnement des branches concernées est entravé par le manque de travail
 3 Si les mesures prises par le canton vont au-delà de ce qui est autorisé par le Conseil
 fédéral, l’indemnisation du chômage partiel par la Confédération est supprimée dans
 ce canton.
+4 Le Conseil fédéral peut prévoir des exceptions à la restriction ou à l’arrêt des
+activités pour les entreprises jouant un rôle important dans l’approvisionnement de
+l’économie.
+5 Les entreprises qui peuvent prouver à l’inspection cantonale du travail qu’elles
 
+mettent en œuvre les mesures de prévention prévues à l’art. 7d, al. 1, peuvent poursuivre leurs activités.
 Art. 8
 
 Contrôles des organes d’exécution et obligation de collaborer
@@ -566,22 +571,23 @@ tentes l’accès aux locaux et aux lieux.
 3 Lors des contrôles effectués sur place, les instructions des autorités cantonales
 
 compétentes doivent être appliquées sans délai.
-Art. 9
-
-Exécution
-
-Les cantons surveillent le respect des mesures prévues aux art. 5 et 6 sur leur territoire.
 
 31
 
 8
 
-Introduit par le ch. I de l’O du 27 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 1101).
+Introduit par le ch. I de l’O du 27 mars 2020, les al. 1 à 3 en vigueur depuis le
+21 mars 2020, les al. 4 à 5 depuis le 28 mars 2020 (RO 2020 1101).
 
 818.101.24
 
 O 2 COVID-19
+
+Art. 9
+
+Exécution
+
+Les cantons surveillent le respect des mesures prévues aux art. 5 et 6 sur leur territoire.
 
 Section 4
 
@@ -639,16 +645,10 @@ tés à disposition pour accueillir des patients.
 ment aux hôpitaux, aux cliniques, aux cabinets médicaux et aux cabinets dentaires,
 de réaliser des examens, des traitements et des thérapies (interventions) non urgents.35
 3 Sont notamment considérées comme non urgentes les interventions:
-
-a.
-
 32
 33
 34
 35
-
-qui peuvent être réalisées à une date ultérieure sans que la personne concernée ne risque de subir d’autres inconvénients que des atteintes ou des
-troubles physiques et psychiques mineurs, ou
 
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
@@ -662,9 +662,15 @@ Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21
 9
 
 818.101.24
-b.
 
 Lutte contre les maladies
+
+a.
+
+qui peuvent être réalisées à une date ultérieure sans que la personne concernée ne risque de subir d’autres inconvénients que des atteintes ou des
+troubles physiques et psychiques mineurs, ou
+
+b.
 
 qui sont réalisées, principalement ou entièrement, à des fins esthétiques ou
 pour améliorer les performances ou le bien-être.36
@@ -678,10 +684,9 @@ pour un service public de sécurité et d’ordre.37
 5 Dans les services des hôpitaux confrontés à une augmentation massive du travail
 
 en raison du nombre de cas de maladies due au COVID-19, les dispositions de la loi
-du 13 mars 1964 sur le travail38 relatives au temps de travail et de repos sont suspendues aussi longtemps que la situation exceptionnelle l’exige. Les employeurs
-demeurent toutefois responsables de la protection de la santé de leurs travailleurs et
-doivent en particulier veiller à ce que ceux-ci bénéficient de suffisamment de temps
-de repos.39
+du 13 mars 1964 sur le travail38 relatives au temps de travail et de repos sont suspendues aussi longtemps que la situation exceptionnelle l’exige. Les compensations
+en temps ou les compensations financières doivent toutefois continuer à être accordées. Les employeurs demeurent responsables de la protection de la santé de leurs
+travailleurs et doivent en particulier veiller à ce que ceux-ci bénéficient de suffisamment de temps de repos.39
 
 Section 540
 
@@ -707,9 +712,6 @@ Obligation de l’employeur
 
 tions professionnelles depuis leur domicile. À cette fin, ils prennent les mesures
 organisationnelles et techniques qui s’imposent.
-2 Si, en raison de la nature du travail ou faute de mesures pratiques, les activités
-professionnelles ne peuvent être accomplies qu’au lieu de travail habituel, les employeurs sont tenus de prendre les mesures organisationnelles et techniques à même
-
 36
 37
 38
@@ -724,8 +726,8 @@ Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 20
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
 (RO 2020 863).
 RS 822.11
-Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 867).
+Introduit par le ch. I de l’O du 20 mars 2020 (RO 2020 867). Nouvelle teneur selon le
+ch. I de l’O du 27 mars 2020, en vigueur depuis le 28 mars 2020 (RO 2020 1101).
 Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
@@ -735,6 +737,8 @@ Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21
 
 O 2 COVID-19
 
+2 Si, en raison de la nature du travail ou faute de mesures pratiques, les activités
+professionnelles ne peuvent être accomplies qu’au lieu de travail habituel, les employeurs sont tenus de prendre les mesures organisationnelles et techniques à même
 de garantir le respect des recommandations de la Confédération en matière
 d’hygiène et d’éloignement social.
 3 S’il n’est pas possible pour les employés vulnérables au sens de l’art. 10b, al. 2,
