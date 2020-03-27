@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200101-it-pdf-a.pdf"
+version: "2020-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 314.11
 
 (OMD)
-del 16 gennaio 2019 (Stato 1° gennaio 2020)
+del 16 gennaio 2019 (Stato 28 marzo 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1 e 15 della legge del 18 marzo 20161 sulle multe
@@ -2618,6 +2618,9 @@ e art. 68 OSStr)
 un «Segnale con luci lampeggianti alternativamente» (3.20) o
 un «Segnale semplice a luci intermittenti» (3.21; art. 28 LCStr,
 art. 68 cpv. 1bis e 93 cpv. 2 OSStr e art. 50a cpv. 1 ONC)
+
+20
+
 Accesso a
 1.
 un’autostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a cpv. 1
@@ -2626,9 +2629,6 @@ ONC)
 una semiautostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
 cpv. 1 ONC)
 
-20
-
-20
 20
 
 Passare intorno, sotto o scavalcare barriere o semibarriere
@@ -2665,6 +2665,8 @@ Inosservanza del segnale «Divieto di circolazione per mezzi
 simili a veicoli» (2.15.3; art. 19 cpv. 5 OSStr)
 Impiego di mezzi simili a veicoli su aree di traffico non autorizzate (art. 50 cpv. 1 e 2 ONC)
 Inosservanza della precedenza ai pedoni (art. 50a cpv. 2 ONC)
+
+20
 
 20
 20
@@ -2744,7 +2746,8 @@ e munizioni (art. 34 cpv. 1 lett. n LArm)
 18
 19
 
-Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681).
+Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681) e dal n. II dell’O del 27
+mar. 2020, in vigore dal 28 mar. 2020 (RU 2020 1101).
 RS 142.20
 RS 142.31
 RS 241
@@ -3160,6 +3163,8 @@ cpv. 1 RNC)
 
 50
 
+50
+
 7502. Avvicinamento a nuoto non autorizzato ai natanti in movimento
 (art. 40 cpv. 1 LNI, art. 77 cpv. 2 ONI, art. 11.04 cpv. 3 RNC)
 
@@ -3177,8 +3182,6 @@ LNI, art. 11.04 cpv. 2 RNC)
 100
 
 30
-
-50
 
 Multe disciplinari. O
 
@@ -3393,9 +3396,26 @@ commercio ambulante)
 
 20
 
+XV.
+
+Ordinanza 2 COVID-19 del 13 marzo 202038
+
+15001. Violazione del divieto di trattenersi in assembramenti di più di 5
+persone nello spazio pubblico (art. 7c cpv. 1 e 10f cpv. 2 lett. a ordinanza 2 COVID-19)
+
+100
+
+15002. Violazione dell’obbligo di mantenere una distanza di almeno due
+metri dalle altre persone negli assembramenti fino a 5 persone
+(art. 7c cpv. 2 e 10f cpv. 2 lett. a ordinanza 2 COVID-19)
+
+100
+
 37
+38
 
 RS 943.1
+RS 818.101.24
 
 33
 
@@ -3408,9 +3428,9 @@ Allegato 3
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...38
+...39
 
-38
+39
 
 34
 
