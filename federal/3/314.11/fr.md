@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200101-fr-pdf-a.pdf"
+version: "2020-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 314.11
 
 (OAO)
-du 16 janvier 2019 (Etat le 1er janvier 2020)
+du 16 janvier 2019 (Etat le 28 mars 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, et 15 de la loi du 18 mars 2016 sur les amendes d’ordre (LAO)1,
@@ -357,11 +357,11 @@ Stationner une deuxième fois (art. 48, al. 8, OSR)
 1.
 sur le même tronçon de route en zone bleue, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
 2.
-…
+...
 3.
 sur la même place de parc en zone bleue, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
 4.
-…
+...
 5.
 sur le même tronçon de route, sur une aire de stationnement
 contre paiement, sans avoir, auparavant, engagé de nouveau
@@ -658,7 +658,7 @@ Fr.
 
 219.
 
-…
+...
 
 220.
 
@@ -1001,7 +1001,7 @@ des marchandises (art. 79, al. 3, OSR)
 
 244.
 
-…
+...
 
 245.
 
@@ -1644,7 +1644,7 @@ Quitter le véhicule sans enlever la clé de contact (art. 22, al. 1, OCR)
 5.
 319.
 
-…
+...
 
 320.
 
@@ -2208,7 +2208,7 @@ dans un tunnel éclairé
 607.
 
 Lâcher l’appareil de direction (art. 3, al. 3, OCR)
-…
+...
 
 Rouler sur le trottoir malgré l’interdiction (art. 43, al. 2, LCR
 et art. 41, al. 2, OCR)
@@ -2478,8 +2478,6 @@ des marquages (art. 18, al. 3, 19, al. 2, let. a et d, et 41, al. 3,
 OCR; art. 34, al. 1, 78, 79, al. 1, 1bis, 1ter, 3, 4 et 6, OSR)
 
 20
-20
-20
 
 Ne pas accorder la priorité à un passage pour piétons (art. 33 LCR,
 art. 6, al. 1 et 2, OCR)
@@ -2490,6 +2488,10 @@ Utiliser un téléphone sans dispositif «mains libres» pendant
 la course (art. 3, al. 1, OCR)
 
 40
+
+20
+20
+
 23
 
 314.11
@@ -2517,14 +2519,14 @@ dispositions administratives
 3.
 4.
 
-…
+...
 Utiliser un cyclomoteur ou un vélo-taxi électrique dépourvu
 de la plaque de contrôle ou d’une vignette valable, lorsqu’une
 assurance a été conclue (art. 90 et 94, al. 6, OAC; art. 176,
 al. 4, OETV)
 Utiliser un cyclomoteur ou un vélo-taxi électrique sans le permis de circulation requis (art. 90 OAC; art. 96 LCR)
 Utiliser un cyclomoteur qui n’est pas assuré (art. 90 OAC)
-…
+...
 Permettre à un tiers de faire usage d’un cyclomoteur ou d’un
 vélo-taxi électrique dépourvu de la plaque de contrôle ou
 d’une vignette valable, lorsqu’une assurance a été conclue
@@ -2773,6 +2775,7 @@ let. h, LArm)
 300
 
 13
+
 14
 15
 16
@@ -2782,8 +2785,9 @@ let. h, LArm)
 
 26
 
-Mise à jour par l’erratum du 5 nov. 2019 (RO 2019 3437) et du 19 nov. 2019
-(RO 2019 3681).
+Mise à jour par les errata du 5 nov. 2019 (RO 2019 3437) et du 19 nov. 2019
+(RO 2019 3681), par le ch. II de l’O du 27 mars 2020, en vigueur depuis le 28 mars 2020
+(RO 2020 1101).
 RS 142.20
 RS 142.31
 RS 241
@@ -2921,6 +2925,7 @@ dans les passages étroits, dans les chenaux, à proximité et sous
 les ponts (art. 48 LNI, art. 70 ONI, art. 10.12 RNC)
 
 100
+100
 
 7201. S’amarrer aux signaux de la voie navigable (art. 40, al. 1, LNI en rel.
 avec l’art. 9, al. 1, ONI ou l’art 1.08, al. 1, RNC)
@@ -2962,8 +2967,6 @@ heures (art. 40, al. 1, LNI, art. 7.01, al. 1, RNC)
 28
 
 O du 14 octobre 2015 sur les moteurs de bateaux (RS 747.201.3)
-
-100
 
 Amendes d’ordre. O
 
@@ -3437,15 +3440,33 @@ loi fédérale sur le commerce itinérant)
 
 20
 
+XV.
+
+Ordonnance 2 COVID-19 du 13 mars 202038
+
+15001. Se trouver dans un rassemblement de plus de cinq personnes dans
+l’espace public (art. 7c, al. 1, et 10f, al. 2, let. a, de l’ordonnance 2
+COVID-19)
+
+100
+
+15002. Ne pas respecter une distance d’au moins deux mètres par rapport
+aux autres personnes dans le cas d’un rassemblement de cinq personnes au plus (art. 7c, al. 2, et 10f, al. 2, let. a, de l’ordonnance 2
+COVID-19)
+
+100
+
 35
 36
 37
+38
 
 34
 
 RS 923.0
 O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
 RS 943.1
+RS 818.101.24
 
 Amendes d’ordre. O
 
@@ -3455,9 +3476,9 @@ Annexe 3
 
 Modification d’autres actes
 Les actes suivants sont modifiés comme suit:
-…38
+...39
 
-38
+39
 
 Les mod. peuvent être consultées au RO 2019 529.
 

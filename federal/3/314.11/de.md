@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200101-de-pdf-a.pdf"
+version: "2020-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 314.11
 
 (OBV)
-vom 16. Januar 2019 (Stand am 1. Januar 2020)
+vom 16. Januar 2019 (Stand am 28. März 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 15 des Ordnungsbussengesetzes
@@ -60,9 +60,7 @@ c.
 zwei oder mehr allgemeine Verkehrsregeln, Signale oder Markierungen
 missachtet werden, die denselben Schutzzweck haben.
 
-2 Erfüllt die beschuldigte Person durch eine Widerhandlung gegen Binnenschiff-
-
-fahrtsvorschriften mehrere Ordnungsbussentatbestände, so werden die Bussen dann
+2 Erfüllt die beschuldigte Person durch eine Widerhandlung gegen Binnenschifffahrtsvorschriften mehrere Ordnungsbussentatbestände, so werden die Bussen dann
 nicht zusammengezählt, wenn zwei oder mehr allgemeine Verkehrsregeln, Signale
 oder Zeichen missachtet werden, die denselben Schutzzweck haben.
 
@@ -865,13 +863,35 @@ Halten auf einer Zickzacklinie zum Güterumschlag
 
 242.
 
+80
+
+120
+80
+
+120
+80
+
+120
+80
+120
+80
+120
+80
+80
+
 Parkieren eines nichtberechtigten Fahrzeugs auf einem für
 gehbehinderte Personen reservierten Parkfeld (Art. 65 Abs. 5
 und 79 Abs. 4 SSV) bis 60 Minuten
 Unberechtigtes Verwenden der «Parkkarte für behinderte Personen» (Art. 20a VRV)
+
+120
+
 Parkieren auf einer Halteverbotslinie (Art. 79 Abs. 6 SSV und
 Art. 19 Abs. 2 Bst. a VRV) bis 60 Minuten
 Halten auf einer Halteverbotslinie (Art. 79 Abs. 6 SSV)
+
+120
+80
 
 Parkieren auf einer Hauptstrasse ausserorts (Art. 19 Abs. 2 Bst. b
 VRV)
@@ -882,26 +902,7 @@ während mehr als 2, aber nicht mehr als 4 Stunden
 c.
 während mehr als 4, aber nicht mehr als 10 Stunden
 
-80
-
 120
-80
-
-120
-80
-
-120
-80
-120
-80
-120
-80
-80
-
-120
-120
-120
-80
 
 40
 60
@@ -1873,13 +1874,18 @@ VTS und Abschnitt 8.1.4 ADR12)
 des Unterlegkeils bei Anhängern, deren Gesamtgewicht 0,75 t
 übersteigt (Art. 195 Abs. 3 VTS)
 
-401.
-
-402.
+40
 
 Führen oder Abstellen eines Fahrzeugs mit nicht vorschriftsgemäss
 angebrachten Kontrollschildern (Art. 45 Abs. 2, 96, 124 Abs. 1, 136
 Abs. 4, 162 Abs. 1, 167 und 185 VTS)
+
+60
+
+401.
+
+402.
+
 1.
 2.
 3.
@@ -1910,9 +1916,7 @@ Warnvorrichtung (Art. 82 Abs. 1 VTS)
 40
 40
 40
-40
 
-60
 100
 100
 20
@@ -2125,14 +2129,6 @@ Sichaufstellen vor einer wartenden Autokolonne
 Überholen einer wartenden Autokolonne durch Slalomfahren
 (Art. 42 Abs. 3 VRV)
 
-20
-
-40
-40
-20
-20
-20
-
 Verbotenes Nebeneinanderfahren (Art. 43 Abs. 1 und 2 VRV)
 1.
 mehrere Fahrräder
@@ -2143,17 +2139,11 @@ mehrere Elektro-Rikschas
 4.
 Kombinationen von Fahrrädern, Motorfahrrädern oder Elektro-Rikschas
 
-20
-
 608.
 
 1.
 2.
 3.
-
-20
-20
-20
 
 609.
 
@@ -2170,9 +2160,19 @@ Sich schleppen lassen (Art. 46 Abs. 4 SVG)
 Sich stossen lassen (Art. 46 Abs. 4 SVG)
 
 20
-20
-20
 
+40
+40
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
 20
 40
 
@@ -2706,7 +2706,8 @@ WG)
 
 26
 
-Bereinigt durch Berichtigung vom 19. Nov. 2019 (AS 2019 3681).
+Bereinigt gemäss Berichtigung vom 19. Nov. 2019 (AS 2019 3681) und Ziff. II der V
+vom 27. März 2020, in Kraft seit 28. März 2020 (AS 2020 1101).
 SR 142.20
 SR 142.31
 SR 241
@@ -2834,7 +2835,6 @@ in Fahrwasserengen , in den Fahrrinnen und im Bereich von
 Brücken (Art. 48 BSG, Art. 70 BSV, Art. 10.12 BSO)
 
 100
-100
 
 7201. Festmachen an Schifffahrtszeichen (Art. 40 Abs. 1 BSG i. V. m.
 Art. 9 Abs. 1 BSV oder Art. 1.08 Abs. 1 BSO)
@@ -2880,6 +2880,8 @@ Abs. 1, 26, 28, 29 und 71 BSV oder Art. 3.03 und 3.08 BSO)
 
 28
 
+100
+
 V vom 14. Okt. 2015 über die Anforderungen an Schiffsmotoren auf schweizerischen
 Gewässern (SR 747.201.3)
 
@@ -2905,12 +2907,6 @@ BSV)
 4.
 Führen des weissen Balles ausserhalb des Fanges (Art. 40
 Abs. 1 BSG, Art. 31 Abs. 1 BSV, Art. 3.10 Abs. 1 BSO)
-
-50
-50
-50
-50
-
 7302. Schleppangelfischerei
 1.
 Nichtführen des weissen Balles beim Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 31 Abs. 2 BSV)
@@ -2920,18 +2916,20 @@ Nichtführen der weissen Flagge beim Ausüben der Schleppangelfischerei (Art. 40
 Führen des weissen Balles ohne Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 31 Abs. 2 BSV)
 4.
 Führen der weissen Flagge ohne Ausüben der Schleppangelfischerei (Art. 40 Abs. 1 BSG, Art. 3.10 Abs. 2 BSO)
-
-50
-
 7303. Nichtanbringen des vorgeschriebenen Zeichens (Bst. «A» der Internationalen Flaggenordnung) beim Tauchen oder unwirksames Anleuchten des Zeichens bei Nacht (Art. 40 Abs. 1 BSG, Art. 32 BSV,
 Art. 3.13 BSO)
-
-50
-
 4.
 
 50
 50
+50
+50
+
+50
+50
+50
+50
+
 50
 
 Regeln für die Fahrt
@@ -3341,11 +3339,27 @@ das Gewerbe der Reisenden)
 
 20
 
+XV.
+
+COVID-19-Verordnung 2 vom 13. März 202038
+
+15001. Sichaufhalten in einer Menschenansammlung von mehr als 5 Personen im öffentlichen Raum (Art. 7c Abs. 1 und 10f Abs. 2 Bst. a
+COVID-19-Verordnung 2)
+
+100
+
+15002. Nichteinhalten eines Abstandes von mindestens zwei Metern gegenüber anderen Personen bei Versammlungen von bis zu 5 Personen
+(Art. 7c Abs. 2 und 10f Abs. 2 Bst. a COVID-19-Verordnung 2)
+
+100
+
 37
+38
 
 34
 
 SR 943.1
+SR 818.101.24
 
 Ordnungsbussenverordnung
 
@@ -3355,9 +3369,9 @@ Anhang 3
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…38
+…39
 
-38
+39
 
 Die Änderungen können unter AS 2019 529 konsultiert werden.
 
