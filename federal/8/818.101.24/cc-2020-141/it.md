@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200326-it-pdf-a.pdf"
+version: "2020-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 26 marzo 2020)
+del 13 marzo 2020 (Stato 28 marzo 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie;
@@ -123,7 +123,8 @@ o «visita ufficiale» di grande importanza, oppure
 2. l’assicurazione di un permesso di dimora;
 
 c.10 siano beneficiari della libera circolazione e abbiano un motivo professionale
-per l’entrata in Svizzera e siano in possesso di un documento di registrazione;
+per l’entrata in Svizzera e siano in possesso di un attestato di notifica;
+
 7
 8
 9
@@ -442,8 +443,9 @@ Servizio universale della posta
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) autorizza, su richiesta della Posta, la limitazione o la temporanea
 soppressione locale, regionale o sovraregionale del servizio universale nei settori dei
 servizi postali e del traffico dei pagamenti. Il traffico delle merci e dei pagamenti ai
-sensi della legge sulle poste va nel limite del possibile mantenuto.
-Art. 7c26
+sensi della legge sulle poste del 17 dicembre 201026 va nel limite del possibile
+mantenuto.
+Art. 7c27
 
 Divieto di assembramento di persone nello spazio pubblico
 
@@ -458,7 +460,7 @@ almeno due metri dalle altre persone.
 3 La polizia e altri organi di esecuzione autorizzati dai Cantoni provvedono a far
 
 rispettare le prescrizioni nello spazio pubblico.
-Art. 7d27
+Art. 7d28
 
 Provvedimenti di prevenzione nei cantieri e nell’industria
 
@@ -468,13 +470,13 @@ gati a rispettare le raccomandazioni dell’UFSP concernenti l’igiene e il dis
 cantieri o nelle aziende, adeguare l’organizzazione dei cantieri e delle aziende ed
 evitare gli assembramenti di più di 5 persone nei locali per la pausa e nelle mense.
 2 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
-della legge del 13 marzo 196428 sul lavoro, l’esecuzione del capoverso 1 compete
+della legge del 13 marzo 196429 sul lavoro, l’esecuzione del capoverso 1 compete
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-198129 sull’assicurazione contro gli infortuni.
+198130 sull’assicurazione contro gli infortuni.
 3 Le autorità cantonali competenti possono chiudere singoli cantieri o aziende se non
 sono adempiuti gli obblighi di cui al capoverso 1.
 
-Art. 7e30
+Art. 7e31
 
 Deroga per Cantoni in particolari situazioni di pericolo
 
@@ -483,22 +485,22 @@ Deroga per Cantoni in particolari situazioni di pericolo
 particolare per la salute della popolazione, il Consiglio federale può, su domanda
 motivata, autorizzare questo Cantone a ordinare per un periodo limitato e per determinate regioni la limitazione o la cessazione delle attività di determinati settori
 dell’economia.
-2 Le domande secondo il capoverso 1 possono essere approvate integralmente o
-
-parzialmente dal Consiglio federale se sono adempiute le seguenti condizioni:
 25
 26
 27
 28
 29
 30
+31
 
 Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 783.0
 Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 RS 822.11
 RS 832.20
-Introdotto dal n. I dell’O del 27 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 1101).
+Introdotto dal n. I dell’O del 27 mar. 2020, cpv. 1-3 in vigore dal 21 mar. 2020, cpv. 4 e 5
+in vigore dal 28 mar. 2020 (RU 2020 1101).
 
 7
 
@@ -506,6 +508,9 @@ Introdotto dal n. I dell’O del 27 mar. 2020, in vigore dal 21 mar. 2020 (RU 20
 
 Lotta contro le malattie
 
+2 Le domande secondo il capoverso 1 possono essere approvate integralmente o
+
+parzialmente dal Consiglio federale se sono adempiute le seguenti condizioni:
 a.
 
 il Cantone non dispone di sufficienti capacità nell’assistenza sanitaria nemmeno dopo aver fatto ricorso al sostegno di altri Cantoni;
@@ -535,6 +540,13 @@ vengono a mancare i lavoratori frontalieri.
 
 Consiglio federale, per questo Cantone decade il diritto all’indennità per lavoro
 ridotto della Confederazione.
+4 Il Consiglio federale può prevedere deroghe alla limitazione o alla cessazione delle
+
+attività per singole aziende di rilevanza per l’approvvigionamento in beni
+dell’economia.
+5 Le aziende che rendono verosimile all’Ispettorato cantonale del lavoro l'attuazione
+dei provvedimenti di prevenzione di cui all’articolo 7d capoverso 1 possono continuare a esercitare la loro attività.
+
 Art. 8
 
 Controlli degli organi esecutivi e obblighi di collaborazione
@@ -557,19 +569,19 @@ Esecuzione
 I Cantoni controllano il rispetto dei provvedimenti di cui agli articoli 5 e 6 sul loro
 territorio.
 
-Sezione 4: Assistenza sanitaria31
+8
+
+Ordinanza 2 COVID-19
+
+818.101.24
+
+Sezione 4: Assistenza sanitaria32
 Art. 10
 
-Obbligo di notifica32
+Obbligo di notifica33
 
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
-
-31
-32
-
-8
-
 a.
 
 numero totale e occupazione dei posti letto ospedalieri;
@@ -581,13 +593,6 @@ numero totale e occupazione dei posti letto ospedalieri destinati al trattamento
 c
 
 numero totale e occupazione dei posti letto ospedalieri di cure intense;
-Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
-(RU 2020 783).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-
-Ordinanza 2 COVID-19
-
-818.101.24
 
 d.
 
@@ -610,7 +615,7 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
-Art. 10a33
+Art. 10a34
 
 Obblighi delle strutture sanitarie
 
@@ -619,7 +624,7 @@ Obblighi delle strutture sanitarie
 zione le loro capacità per accogliere pazienti.
 2 Alle strutture sanitarie di cui all’articolo 6 capoverso 3 lettera m, in particolare a
 
-ospedali e cliniche, studi medici e studi dentistici, è vietato effettuare esami, trattamenti e terapie (interventi) medici non urgenti.34
+ospedali e cliniche, studi medici e studi dentistici, è vietato effettuare esami, trattamenti e terapie (interventi) medici non urgenti.35
 3 Sono considerati non urgenti gli interventi che:
 
 a.
@@ -629,34 +634,24 @@ possono essere eseguiti in un momento successivo senza che questo comporti svant
 b.
 
 servono prevalentemente o esclusivamente a scopi estetici, ad aumentare le
-prestazioni o al benessere psicofisico.35
+prestazioni o al benessere psicofisico.36
 
 4 Le strutture sanitarie possono eseguire interventi prescritti dalla legge per motivi di
 
 sicurezza del lavoro di persone attive in particolare nell’assistenza sanitaria, nella
-protezione della popolazione e civile, nonché in autorità o organizzazioni di soccorso o per la sicurezza e l’ordine pubblici o previste per tali compiti. 36
-5 Nei reparti ospedalieri confrontati a un massiccio aumento del lavoro a causa del
-
-numero di casi di malattia dovuti al COVID-19, le disposizioni della legge del
-13 marzo 196437 sul lavoro relative alla durata del lavoro e del riposo sono sospese
-per tutto il periodo durante il quale la situazione straordinaria lo esige. Tuttavia, i
-datori di lavoro rimangono responsabili della tutela della salute dei loro lavoratori e
-devono, in particolare, garantire loro periodi di riposo sufficienti.38
-
+32
 33
 34
 35
 36
-37
-38
 
+Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
+(RU 2020 783).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 Nuovo testo giusta il n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020
 (RU 2020 863).
 Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-RS 822.11
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 867).
 
 9
 
@@ -664,7 +659,14 @@ Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 20
 
 Lotta contro le malattie
 
-Sezione 5:39 Persone particolarmente a rischio
+protezione della popolazione e civile, nonché in autorità o organizzazioni di soccorso o per la sicurezza e l’ordine pubblici o previste per tali compiti. 37
+5 Nei reparti ospedalieri confrontati a un massiccio aumento del lavoro a causa del
+
+numero di casi di malattia dovuti al COVID-19, le disposizioni della legge del
+13 marzo 196438 sul lavoro relative alla durata del lavoro e del riposo sono sospese
+per tutto il periodo durante il quale la situazione straordinaria lo esige. Le compensazioni mediante tempo libero o finanziarie devono però continuare a essere garantite. I datori di lavoro rimangono responsabili della tutela della salute dei loro lavoratori e devono, in particolare, garantire loro periodi di riposo sufficienti.39
+
+Sezione 5:40 Persone particolarmente a rischio
 Art. 10b
 
 Principio
@@ -677,7 +679,7 @@ bramenti di persone.
 persone che soffrono in particolare delle seguenti patologie: ipertensione arteriosa,
 diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o
 terapie che indeboliscono il sistema immunitario, cancro.
-Art. 10c40
+Art. 10c41
 
 Obbligo del datore di lavoro
 
@@ -696,7 +698,27 @@ lavoratori particolarmente a rischio secondo l’articolo 10b capoverso 2 sono p
 congedo dal datore di lavoro con continuazione del pagamento dello stipendio.
 4 I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
 
-Sezione 6:41 Controllo delle esportazioni
+37
+38
+39
+40
+41
+
+10
+
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 822.11
+Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 867). Nuovo testo giusta il n. I
+dell’O del 27 mar. 2020, in vigore dal 28 mar. 2020 (RU 2020 1101).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020
+(RU 2020 863).
+
+Ordinanza 2 COVID-19
+
+818.101.24
+
+Sezione 6:42 Controllo delle esportazioni
 Art. 10d
 
 Controllo delle esportazioni
@@ -708,24 +730,8 @@ nell’allegato 3 è necessaria l’autorizzazione della SECO.
 
 a.
 
-39
-40
-41
-42
-
-10
-
 nella misura in cui è garantita la reciprocità, negli Stati membri dell’UE, nei
-Paesi e Territori d’oltremare elencati nell’allegato II del Trattato del 13 dicembre 200742 sul funzionamento dell’Unione europea (versione consolidata), in Norvegia, in Islanda, nel Regno Unito, nelle Isole Färöer e verso Andorra, San Marino e Città del Vaticano;
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Nuovo testo giusta il n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020
-(RU 2020 863).
-Introdotta dal n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
-GU C 326 del 26.10.2012, pag. 47.
-
-Ordinanza 2 COVID-19
-
-818.101.24
+Paesi e Territori d’oltremare elencati nell’allegato II del Trattato del 13 dicembre 200743 sul funzionamento dell’Unione europea (versione consolidata), in Norvegia, in Islanda, nel Regno Unito, nelle Isole Färöer e verso Andorra, San Marino e Città del Vaticano;
 
 b.
 
@@ -766,7 +772,21 @@ può essere prolungato di altri cinque giorni lavorativi.
 strutture sanitarie, del personale medico, dei pazienti, della protezione della popolazione e della protezione civile, delle autorità e delle organizzazioni di salvataggio e
 di sicurezza in Svizzera è sufficientemente coperto.
 5 Prima di prendere una decisione, la SECO consulta l’Ufficio federale per
-l’approvvigionamento economico del Paese, l’UFSP, l’Ufficio federale della protezione della popolazione e il Servizio sanitario coordinato. In particolare, il Servizio
+l’approvvigionamento economico del Paese, l’UFSP, l’Ufficio federale della prote-
+
+42
+43
+
+Introdotta dal n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
+GU C 326 del 26.10.2012, pag. 47.
+
+11
+
+818.101.24
+
+Lotta contro le malattie
+
+zione della popolazione e il Servizio sanitario coordinato. In particolare, il Servizio
 sanitario coordinato comunica la quantità di dispositivi di protezione segnalati dai
 Cantoni nell’ambito dell’obbligo di notifica ai sensi dell’articolo 10.
 6 La SECO può consultare le autorità estere, fornire loro informazioni pertinenti e
@@ -775,9 +795,6 @@ tener conto delle informazioni ricevute da queste ultime nella sua valutazione.
 7 La decisione di concedere un’autorizzazione si basa su tutte le considerazioni
 
 pertinenti, incluso ove opportuno, se l’esportazione è destinata a sostenere:
-
-43
-
 a.
 
 Stati o organizzazioni internazionali che hanno presentato una richiesta alla
@@ -786,24 +803,17 @@ Svizzera;
 b.
 
 organizzazioni umanitarie all’estero protette dalla Convenzione di Ginevra
-sui rifugiati43;
+sui rifugiati44;
 
-Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (RS 0.142.30)
-
-11
-
-818.101.24
 c.
-
-Lotta contro le malattie
 
 la rete globale di allarme e risposta alle epidemie (Global Alert and Response Network, GOARN) dell’Organizzazione mondiale della sanità (OMS)
 
-Sezione 7:44 Disposizioni penali45
-Art. 10f 46
+Sezione 7:45 Disposizioni penali46
+Art. 10f 47
 1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
 
-non si tratti di un reato più grave secondo il Codice penale47, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
+non si tratti di un reato più grave secondo il Codice penale48, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
 2 Viene punito con la multa chi:
 
 a.
@@ -812,26 +822,10 @@ viola il divieto di assembramento nello spazio pubblico ai sensi dell’articolo
 
 b.
 
-esporta dispositivi di protezione senza l’autorizzazione richiesta dall’articolo 10d capoverso 1.48
+esporta dispositivi di protezione senza l’autorizzazione richiesta dall’articolo 10d capoverso 1.49
 
 3 Le violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c possono essere punite con una multa disciplinare di 100 franchi
-secondo la procedura di cui alla legge del 18 marzo 201649 sulle multe disciplinari.50
-
-Sezione 8: Disposizioni finali51
-Art. 11
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza del 28 febbraio 202052 sui provvedimenti per combattere il coronavirus
-(COVID-19) è abrogata.
-Art. 12
-
-Entrata in vigore e durata di validità
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 13 marzo 2020
-
-alle ore 15.30.
-2 L’articolo 5 entra in vigore il 16 marzo 2020 alle ore 06.00.
+secondo la procedura di cui alla legge del 18 marzo 201650 sulle multe disciplinari.51
 
 44
 45
@@ -841,40 +835,57 @@ alle ore 15.30.
 49
 50
 51
-52
 
 12
 
+Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (RS 0.142.30)
 Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 Nuovo testo giusta il n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020
 (RU 2020 1065).
-Originario art. 10d
+Originario art. 10d.
 RS 311.0
 Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 863). Nuovo testo giusta il n. I
 dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
 RS 314.1
 Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-Nuovo testo giusta il n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020
-(RU 2020 1065).
-[RU 2020 573]
 
 Ordinanza 2 COVID-19
 
 818.101.24
 
+Sezione 8: Disposizioni finali52
+Art. 11
+
+Abrogazione di un altro atto normativo
+
+L’ordinanza del 28 febbraio 202053 sui provvedimenti per combattere il coronavirus
+(COVID-19) è abrogata.
+Art. 12
+
+Entrata in vigore e durata di validità
+
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 13 marzo 2020
+
+alle ore 15.30.
+2 L’articolo 5 entra in vigore il 16 marzo 2020 alle ore 06.00.
 3 La presente ordinanza si applica, fatto salvo il capoverso 4, finché è necessario, al
 massimo però per la durata di sei mesi a partire dalla data di entrata in vigora. Il
 Consiglio federale la abroga totalmente o parzialmente non appena i provvedimenti
-non sono più necessari.53
-4 L’articolo 4a si applica fino al 15 giugno 2020.54
-5 ...55
-6 I provvedimenti di cui agli articoli 5–9 si applicano fino al 19 aprile 2020.56
+non sono più necessari.54
+4 L’articolo 4a si applica fino al 15 giugno 2020.55
+5 ...56
+6 I provvedimenti di cui agli articoli 5–9 si applicano fino al 19 aprile 2020.57
 
+52
 53
 54
 55
 56
+57
 
+Nuovo testo giusta il n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020
+(RU 2020 1065).
+[RU 2020 573]
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
@@ -889,7 +900,7 @@ dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 
 Lotta contro le malattie
 
-Allegato 157
+Allegato 158
 (art. 2 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
@@ -897,7 +908,7 @@ Tutti gli Stati Schengen (eccettuato il Principato del Liechtenstein), compreso 
 traffico aereo
 Tutti gli altri Stati (traffico aereo)
 
-57
+58
 
 14
 
@@ -907,13 +918,13 @@ vigore dal 25 mar. 2020 (RU 2020 1059).
 Ordinanza 2 COVID-19
 
 818.101.24
-Allegato 258
+Allegato 259
 (art. 4 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 Nei confronti dei voli provenienti dall’estero si applica quanto segue:
 
-58
+59
 
 1.
 
@@ -938,11 +949,11 @@ n. I dell’O del DFGP del 24 mar. 2020, in vigore dal 25 mar. 2020 (RU 2020 105
 
 Lotta contro le malattie
 
-Allegato 359
+Allegato 360
 (art. 10d cpv. 1)
 
 Dispositivi di protezione
-I dispositivi elencati nel presente allegato sono conformi alle disposizioni dell’ordinanza sui DPI del 25 ottobre 201760.
+I dispositivi elencati nel presente allegato sono conformi alle disposizioni dell’ordinanza sui DPI del 25 ottobre 201761.
 Categoria
 
 Descrizione
@@ -987,8 +998,8 @@ come descritto qui di seguito,
 – riutilizzabili (possibilità di pulizia e
 disinfezione) o monouso.
 
-59
 60
+61
 
 16
 
