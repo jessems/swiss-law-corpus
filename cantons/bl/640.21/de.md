@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/184255/de"
+version: "2020-03-30"
+source: "https://www.lexfind.ch/tolv/189765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. Januar 2020)
+Vom 11. Juni 2013 (Stand 30. März 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20021),
@@ -92,7 +92,7 @@ des jeweiligen Lehrplans.
 3
 Die Bezugsnorm der Vergleichsgruppe vergleicht die Lernleistung bzw. den
 Kompetenzstand mit den erreichten Leistungen bzw. Kompetenzen anderer
-Schüler und Schülerinnen der Klasse, anderer Klassen oder des Schuljahrgangs.
+Schülerinnen und Schüler der Klasse, anderer Klassen oder des Schuljahrgangs.
 § 5
 Formen der Beurteilung
 1
@@ -119,13 +119,13 @@ Lehrerinnen und Lehrer den Schülerinnen und Schülern sowie den Erziehungsberec
 § 6
 Leistungserhebungen
 1
-Die Leistungen der Schüler und Schülerinnen in Bezug auf die Lernziele und
+Die Leistungen der Schülerinnen und Schüler in Bezug auf die Lernziele und
 Kompetenzen werden insbesondere durch schriftliche und mündliche Prüfungen, durch schriftliche, gestalterische und praktische Arbeiten sowie durch
 mündliche und praktische Beiträge erhoben.
 2
 Die Leistungserhebung kann einzeln oder in Gruppen durchgeführt werden.
 3
-Die Lehrer und Lehrerinnen informieren die Schüler und Schülerinnen rechtzeitig über die Form der Leistungserhebung, die Lernziele und die Grundsätze
+Die Lehrerinnen und Lehrer informieren die Schülerinnen und Schüler rechtzeitig über die Form der Leistungserhebung, die Lernziele und die Grundsätze
 der Beurteilung.
 4
 Die Leistungserhebung wird in Worten, mit Prädikaten, Noten oder einer
@@ -172,17 +172,17 @@ GS 38.0147
 
 Die Noten haben folgende Bedeutung:
 a.
-Note 6: «sehr gut»;
+Note 6: sehr gut;
 b.
-Note 5: «gut»;
+Note 5: gut;
 c.
-Note 4: «genügend»;
+Note 4: genügend;
 d.
-Note 3: «ungenügend»;
+Note 3: ungenügend;
 e.
-Note 2: «schwach»;
+Note 2: schwach;
 f.
-Note 1: «sehr schwach».
+Note 1: sehr schwach.
 3
 Prädikate für die Leistungsbeurteilung sind:
 a.
@@ -197,7 +197,7 @@ d.
 Unredlichkeiten und verspätete Abgabe
 1
 Bei Unredlichkeiten, insbesondere bei der Benutzung oder der versuchten
-Benutzung von unerlaubten Hilfsmitteln oder der Aneignung von fremdem geistigem Eigentum, kann der Lehrer oder die Lehrerin die erreichte Note oder das
+Benutzung von unerlaubten Hilfsmitteln oder der Aneignung von fremdem geistigem Eigentum, kann die Lehrerin oder der Lehrer die erreichte Note oder das
 erreichte Prädikat für die Prüfung, die Klausur oder Arbeit bis zur tiefst möglichen Bewertung reduzieren oder eine Wiederholung der Leistungserhebung
 anordnen.
 2
@@ -209,7 +209,7 @@ oder mit einer Verminderung des Prädikats um 1 Stufe geahndet werden.
 Zeugnis
 1
 Das Zeugnis gibt die während eines Schuljahres oder eines Semesters von
-dem Schüler oder der Schülerin erbrachten Leistungen wieder. Es enthält folgende Angaben:
+der Schülerin oder dem Schüler erbrachten Leistungen wieder. Es enthält folgende Angaben:
 a.
 die Noten oder Prädikate der Leistungsbeurteilung in den Beförderungsfächern sowie in weiteren Fächern mit Leistungsbeurteilung;
 b.
@@ -250,14 +250,14 @@ Ergibt der Durchschnitt aller Noten der Leistungsbeurteilung nach der vollen
 Zahl einen Wert von 1 Viertel (0,25) oder 3 Vierteln (0,75), ist dieser auf die
 nächst höhere Zeugnisnote aufzurunden.
 5
-Das Zeugnis wird dem Schüler oder der Schülerin spätestens am Ende der
+Das Zeugnis wird der Schülerin oder dem Schüler spätestens am Ende der
 zweitletzten, im Gymnasium spätestens am Ende der letzten Woche der Beur teilungsperiode abgegeben. *
 6
-Die Erziehungsberechtigten oder die volljährigen Schüler und Schülerinnen
+Die Erziehungsberechtigten oder die volljährigen Schülerinnen und Schüler
 bestätigen durch ihre Unterschrift, dass sie das Zeugnis zur Kenntnis genommen haben. Wird die Unterschrift verweigert, lautet der Vermerk im Zeugnis
 «Kenntnisnahme verweigert».
 7
-Der austretende Schüler oder die austretende Schülerin erhält das Zeugnis,
+Die austretende Schülerin oder der austretende Schüler erhält das Zeugnis,
 wenn er oder sie allen Verpflichtungen gegenüber der Schule nachgekommen
 ist.
 8
@@ -298,9 +298,8 @@ Beförderungsentscheide bei Jahrespromotion sind «befördert» und «nicht bef�
 Zwischenbericht
 1
 Bei provisorischer Beförderung sowie bei provisorischer Aufnahme wird den
-Erziehungsberechtigten und gegebenenfalls dem volljährigen Schüler oder der
-volljährigen Schülerin ein Zwischenbericht in der Mitte der Beurteilungsperiode
-abgegeben.
+Erziehungsberechtigten und gegebenenfalls der volljährigen Schülerin oder
+dem volljährigen Schüler ein Zwischenbericht in der Mitte der Beurteilungsperiode abgegeben.
 § 15
 Zuständigkeit
 1
@@ -316,7 +315,7 @@ pädagogisch-therapeutischen Auftrag beigezogen. *
 § 16
 Information
 1
-Die Erziehungsberechtigten einer minderjährigen Schülerin oder eines minderjährigen Schülers oder der Schüler oder die Schülerin erhalten auf Verlangen von den unterrichtenden Personen und Personen mit einem erweiterten
+Die Erziehungsberechtigten einer minderjährigen Schülerin oder eines minderjährigen Schülers oder die Schülerin oder der Schüler erhalten auf Verlangen von den unterrichtenden Personen und Personen mit einem erweiterten
 pädagogischen, sozialpädagogischen oder pädagogisch-therapeutischen Auftrag Auskunft über die Leistungsbeurteilung, das Zustandekommen der Noten
 und Prädikate sowie über die Beurteilung des Lern-, Arbeits- und Sozialverhaltens.
 2
@@ -343,10 +342,11 @@ Art, Durchführung und Gewichtung der Leistungserhebungen, je für die einzelnen
 § 18
 Massnahmen zum Nachteilsausgleich
 1
-Schüler und Schülerinnen, die aufgrund einer Lernstörung, Sprachstörung
+Schülerinnen und Schüler, die aufgrund einer Lernstörung, Sprachstörung
 oder Behinderung bei Leistungserhebungen benachteiligt sind, haben Anspruch darauf, dass die äusseren Bedingungen, die Form oder auch die Aufgabenstellung der Leistungserhebung so verändert werden, dass der störungsoder behinderungsbedingte Nachteil so gut wie möglich ausgeglichen wird.
 2
-Die Anforderungen der Leistungserhebung müssen für alle Schüler und Schülerinnen gleichwertig sein.
+Die Anforderungen der Leistungserhebung müssen für alle Schülerinnen und
+Schüler gleichwertig sein.
 3
 Die Lernstörung, Sprachstörung oder Behinderung muss durch eine vom
 Kanton bezeichnete Fachstelle festgestellt werden.
@@ -407,11 +407,11 @@ Sekundarstufe I. *
 § 22
 Überspringen eines Schuljahres
 1
-Ein besonders leistungsfähiger Schüler oder eine besonders leistungsfähige
-Schülerin kann ein Schuljahr überspringen.
+Eine besonders leistungsfähige Schülerin oder ein besonders leistungsfähiger
+Schüler kann ein Schuljahr überspringen.
 2
-Die Erziehungsberechtigten oder der volljährige Schüler oder die volljährige
-Schülerin richten ein schriftliches Gesuch an den Klassenlehrer bzw. die Klassenlehrerin.
+Die Erziehungsberechtigten oder die volljährige Schülerin oder der volljährige
+Schüler richten ein schriftliches Gesuch an den Klassenlehrer bzw. die Klas senlehrerin.
 3
 Die Schulleitung entscheidet über das Gesuch auf Antrag der Klassenlehrerin
 bzw. des Klassenlehrers oder des Klassenkonventes.
@@ -434,7 +434,7 @@ GS 38.0147
 § 23
 Umgang mit fehlenden sprachlichen Voraussetzungen
 1
-Für fremdsprachige Schüler und Schülerinnen, die beim Eintritt in die Volksschule noch nicht 3 Jahre im deutschen Sprachgebiet wohnhaft gewesen sind
+Für fremdsprachige Schülerinnen und Schüler, die beim Eintritt in die Volksschule noch nicht 3 Jahre im deutschen Sprachgebiet wohnhaft gewesen sind
 oder die über wenig Deutschkenntnisse verfügen, entscheidet der Klassenkonvent nach dem 1. Schuljahr im deutschen Sprachgebiet über die Beförderung
 aufgrund einer Gesamtbeurteilung der Schülerin oder des Schülers ohne Prädikate und Noten. Der Vermerk im Zeugnis lautet «Beförderungsentscheid gemäss § 23 Abs. 1». *
 2
@@ -446,7 +446,7 @@ erfolgt. Bei der Gesamtbeurteilung erfolgt diese gemäss Abs. 1. *
 Für den Übertritt an eine weiterführende Schule oder in die duale Berufsbildung gelten die allgemeinen Übertrittsbedingungen. Die Abs. 1 und 2 kommen
 nicht zur Anwendung.
 4
-Schüler und Schülerinnen am Gymnasium und an der Fachmittelschule, die
+Schülerinnen und Schüler am Gymnasium und an der Fachmittelschule, die
 gemäss dem Reglement über die Förderung zugezogener Schülerinnen und
 Schüler in den Sprachen Deutsch und Französisch einen Förderunterricht während maximal 2 Schuljahren besuchen, wird die Note des Fachs, in der Förderunterricht besucht wird, im Zeugnis nicht angerechnet. Der Vermerk im Zeugnis lautet «keine Anrechnung der Note gemäss § 23 Abs. 4».
 5
@@ -455,8 +455,8 @@ bewilligt.
 § 24
 Leistungsstörungen
 1
-Die Schulleitung kann auf Antrag des Klassenkonvents aufgrund von vorübergehenden Umständen, welche den Schüleroder die Schülerin im Lernen erheblich behindern, nötigenfalls auf der Grundlage der Abklärung durch eine Fachstelle, von den Bestimmungen dieser Verordnung abweichen. Der Vermerk im
-Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 1».
+Die Schulleitung kann auf Antrag des Klassenkonvents aufgrund von vorübergehenden Umständen, welche die Schülerin oder den Schüler im Lernen erheblich behindern, nötigenfalls auf der Grundlage der Abklärung durch eine
+Fachstelle, von den Bestimmungen dieser Verordnung abweichen. Der Vermerk im Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 1».
 2
 Beim Übertritt von der Primarstufe in die Sekundarstufe I und von der Sekundarstufe I in die Sekundarstufe II sowie im letzten Unterrichtsjahr eines Faches
 kommt Abs. 1 nicht zur Anwendung.
@@ -481,7 +481,7 @@ Gesamtbeurteilung. *
 § 26
 Formen der Beurteilung im Kindergarten
 1
-In der Mitte jeden Schuljahres führt der Lehrer oder die Lehrerin mit den Er ziehungsberechtigten ein Gespräch auf der Grundlage der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der Selbsteinschätzung. Im Gespräch erfolgt eine Empfehlung für die weitere schulische
+In der Mitte jeden Schuljahres führt die Lehrerin oder der Lehrer mit den Er ziehungsberechtigten ein Gespräch auf der Grundlage der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der Selbsteinschätzung. Im Gespräch erfolgt eine Empfehlung für die weitere schulische
 Laufbahn.
 2
 Über das Gespräch wird eine Aktennotiz erstellt.
@@ -496,7 +496,7 @@ Lern-, Arbeits- und Sozialverhaltens der Schülerin oder des Schülers.
 § 28
 Formen der Beurteilung in der Primarschule
 1
-In der Mitte jeden Schuljahres führt der Klassenlehrer oder die Klassenlehrerin ein Standortgespräch mit den Erziehungsberechtigten auf der Grundlage
+In der Mitte jeden Schuljahres führt die Klassenlehrerin oder der Klassenlehrer ein Standortgespräch mit den Erziehungsberechtigten auf der Grundlage
 der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der Selbsteinschätzung durch.
 2
 In der 3. und in der 6. Klasse fliessen die Ergebnisse aus den Checks, in der
@@ -535,10 +535,10 @@ In der Primarschule erfolgt der Entscheid über die Beförderung oder Nichtbefö
 § 30
 Beförderung in der 1. und 2. Klasse der Primarschule
 1
-Die Beförderung erfolgt, wenn der Schüler oder die Schülerin in den Fächern
+Die Beförderung erfolgt, wenn die Schülerin oder der Schüler in den Fächern
 Deutsch und Mathematik die Grundanforderungen erfüllt hat.
 2
-Erfüllt ein Schüler oder eine Schülerin in den Fächern Deutsch oder Mathematik die Grundanforderungen nicht oder nur teilweise, findet zwischen den Erziehungsberechtigten und dem Klassenlehrer oder der Klassenlehrerin ein Gespräch über die weitere schulische Förderung mit oder ohne Beförderung statt.
+Erfüllt eine Schülerin oder ein Schüler in den Fächern Deutsch oder Mathematik die Grundanforderungen nicht oder nur teilweise, findet zwischen den Erziehungsberechtigten und der Klassenlehrerin oder dem Klassenlehrer ein Gespräch über die weitere schulische Förderung mit oder ohne Beförderung statt.
 3
 Eine einvernehmliche Lösung ist anzustreben.
 4
@@ -550,9 +550,10 @@ Die Beförderung in der 3. bis 5. Klasse erfolgt, wenn der Durchschnitt der
 3 Noten aus den Fächern Deutsch, Mathematik sowie NMG mindestens 4.0
 beträgt.
 2
-Erreicht ein Schüler oder eine Schülerin den erforderlichen Notendurchschnitt
-nicht, findet zwischen den Erziehungsberechtigten und dem Klassenlehrer oder
-der Klassenlehrerin ein Gespräch über die weitere schulische Förderung statt.
+Erreicht eine Schülerin oder ein Schüler den erforderlichen Notendurchschnitt
+nicht, findet zwischen den Erziehungsberechtigten und der Klassenlehrerin
+oder dem Klassenlehrer ein Gespräch über die weitere schulische Förderung
+statt.
 3
 Eine einvernehmliche Lösung ist anzustreben.
 4
@@ -562,7 +563,7 @@ In der 6. Klasse erfolgt kein Beförderungsentscheid.
 § 32
 Wiederholung eines Schuljahres
 1
-Wird ein Schüler oder eine Schülerin nicht befördert, muss das Schuljahr wiederholt werden.
+Wird eine Schülerin oder ein Schüler nicht befördert, muss das Schuljahr wiederholt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -575,7 +576,7 @@ GS 38.0147
 § 33
 Wiederholte Nichtbeförderung
 1
-Wird der Schüler oder die Schülerin ein 2. Mal nicht befördert, führt die Schulleitung mit den Erziehungsberechtigten ein Gespräch über Massnahmen der
+Wird die Schülerin oder der Schüler ein 2. Mal nicht befördert, führt die Schulleitung mit den Erziehungsberechtigten ein Gespräch über Massnahmen der
 Speziellen Förderung oder der Sonderschulung durch. *
 2
 …*
@@ -594,13 +595,12 @@ Empfehlung der zuständigen Fachstelle bewilligen.
 § 35
 Übertrittsverfahren
 1
-Der Klassenlehrer oder die Klassenlehrerin bespricht in der 6. Klasse der Primarschule mit den Erziehungsberechtigten im Rahmen des jährlichen
+Die Klassenlehrerin oder der Klassenlehrer bespricht in der 6. Klasse der Primarschule mit den Erziehungsberechtigten im Rahmen des jährlichen
 Standortgesprächs den Übertritt und unterbreitet ihren oder seinen Vorschlag
 für die Zuweisung der Schülerin oder des Schülers zum Leistungszug A, E
 oder P der Sekundarstufe I aufgrund des Zwischenstandes in der Leistungsbeurteilung in allen Fächern und der Gesamtbeurteilung.
 2
-Im Anschluss an das Gespräch händigt der Klassenlehrer oder die Klassenlehrerin den Erziehungsberechtigten den schriftlichen Zuweisungsvorschlag
-aus.
+Im Anschluss an das Gespräch händigt die Klassenlehrerin oder der Klassenlehrer den Erziehungsberechtigten den schriftlichen Zuweisungsvorschlag aus.
 3
 Sind die Erziehungsberechtigten mit dem Vorschlag einverstanden, erheben
 sie diesen mit ihrer Unterschrift zum Antrag an die Schulleitung der Primarstufe.
@@ -616,6 +616,7 @@ Die Notenskala der Übertrittsprüfung wird anhand der Leistungen der Vergleichs
 3
 Die Übertrittsprüfung umfasst eine schriftliche Deutschprüfung und eine
 schriftliche Mathematikprüfung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -631,18 +632,18 @@ mindestens 4.50 erreicht werden.
 § 37
 Übertrittsentscheid
 1
-Die Schulleitung der Primarstufe weist Schüler und Schülerinnen, die keine
+Die Schulleitung der Primarstufe weist Schülerinnen und Schüler, die keine
 Übertrittsprüfung zu absolvieren haben, entsprechend dem Antrag der Erziehungsberechtigten dem Leistungszug A, E oder P der Sekundarstufe I zu.
 2
-Schüler und Schülerinnen, welche die Übertrittsprüfung absolviert haben,
+Schülerinnen und Schüler, welche die Übertrittsprüfung absolviert haben,
 weist das Amt für Volksschulen aufgrund des Prüfungsergebnisses gemäss
 § 36 Abs. 4 dem Leistungszug A, E oder P der Sekundarstufe I zu.
 3
-Für Schüler und Schülerinnen, deren Prüfungsergebnis auf einen Leistungszug mit tieferen Anforderungen als der Vorschlag der Klassenlehrerin oder des
+Für Schülerinnen und Schüler, deren Prüfungsergebnis auf einen Leistungszug mit tieferen Anforderungen als der Vorschlag der Klassenlehrerin oder des
 Klassenlehrers hinweist, richtet sich der Entscheid des Amtes für Volksschulen
 nach dem Vorschlag.
 4
-Schüler und Schülerinnen, die nicht an der Übertrittsprüfung teilgenommen
+Schülerinnen und Schüler, die nicht an der Übertrittsprüfung teilgenommen
 haben und für die keine Zuweisung durch die Schulleitung der Primarstufe zustande gekommen ist, weist das Amt für Volksschulen gemäss Vorschlag der
 Klassenlehrerin oder des Klassenlehrers dem Leistungszug A, E oder P der
 Sekundarstufe I zu.
@@ -660,10 +661,10 @@ Lern-, Arbeits- und Sozialverhaltens der Schülerin oder des Schülers.
 § 39
 Formen der Beurteilung
 1
-In der Mitte jeden Schuljahres führt der Klassenlehrer oder die Klassenlehrerin ein Standortgespräch mit den Erziehungsberechtigten auf der Grundlage
+In der Mitte jeden Schuljahres führt die Klassenlehrerin oder der Klassenlehrer ein Standortgespräch mit den Erziehungsberechtigten auf der Grundlage
 der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der Selbsteinschätzung durch.
 2
-In Absprache mit der Schulleitung kann der Klassenlehrer oder die Klassenlehrerin das Standortgespräch an eine Stellvertretung delegieren.
+In Absprache mit der Schulleitung kann die Klassenlehrerin oder der Klassenlehrer das Standortgespräch an eine Stellvertretung delegieren.
 3
 In den Standortgesprächen wird zudem die berufliche Orientierung thematisiert.
 * Änderungstabellen am Schluss des Erlasses
@@ -714,7 +715,7 @@ A ist möglich.
 § 43
 Wiederholte Nichtbeförderung
 1
-Der Schüler oder die Schülerin, die oder der im gleichen Leistungszug zum
+Die Schülerin oder der Schüler, die oder der im gleichen Leistungszug zum
 2. Mal nicht befördert wird, tritt ohne Wiederholung in einen Leistungszug mit
 tieferen Anforderungen über.
 
@@ -742,7 +743,7 @@ Die freiwillige Wiederholung der 3. Klasse ist nicht zulässig.
 § 45
 Wechsel des Leistungszugs
 1
-Der Schüler oder die Schülerin kann ohne Wiederholung in den Leistungszug
+Die Schülerin oder der Schüler kann ohne Wiederholung in den Leistungszug
 mit den nächsthöheren Anforderungen übertreten, wenn folgende 3 Bedingungen erfüllt sind: *
 a.
 Empfehlung des Klassenkonvents aufgrund der Gesamtbeurteilung;
@@ -758,7 +759,7 @@ Französisch, Englisch, Biologie und Chemie sowie die doppelt zählenden
 Zeugnisnoten in den Fächern Deutsch und Mathematik;
 e. * …
 2
-Der Schüler oder die Schülerin kann mit Wiederholung in den Leistungszug
+Die Schülerin oder der Schüler kann mit Wiederholung in den Leistungszug
 mit den nächsthöheren Anforderungen übertreten, wenn mindestens eine der
 Bedingungen gemäss Abs. 1 erfüllt ist.
 3
@@ -802,7 +803,7 @@ der Erziehungsberechtigten oder der volljährigen Schülerin oder des volljähri
 § 47
 Abschlusszertifikat
 1
-Die Schüler und Schülerinnen erhalten am Ende der Volksschule ein Abschlusszertifikat.
+Die Schülerinnen und Schüler erhalten am Ende der Volksschule ein Abschlusszertifikat.
 2
 Dieses enthält:
 a. * die Ergebnisse des Checks S2 in der 2. Klasse der Sekundarstufe I;
@@ -1092,11 +1093,11 @@ Maturitätsabteilung des Gymnasiums *
 Die Leistung in den promotionsrelevanten Fächern gemäss Anhang wird in
 Form von Noten beurteilt. Die Leistung in Freifächern kann beurteilt werden.
 2
-Der Klassenlehrer oder die Klassenlehrerin führt in der Mitte jeden Schuljahres ein Standortgespräch mit den Erziehungsberechtigten beziehungsweise
-dem volljährigen Schüler oder der volljährigen Schülerin auf der Grundlage der
+Die Klassenlehrerin oder der Klassenlehrer führt in der Mitte jeden Schuljahres ein Standortgespräch mit den Erziehungsberechtigten beziehungsweise
+der volljährigen Schülerin oder dem volljährigen Schüler auf der Grundlage der
 Leistungsbeurteilung in den einzelnen Fächern durch.
 3
-In Absprache mit der Schulleitung kann der Klassenlehrer oder die Klassenlehrerin das Standortgespräch an eine Stellvertretung delegieren.
+In Absprache mit der Schulleitung kann die Klassenlehrerin oder der Klassenlehrer das Standortgespräch an eine Stellvertretung delegieren.
 4
 Über das Gespräch wird eine Aktennotiz erstellt. Diese enthält Aussagen zur
 schulischen Leistung und kann mit einer Beurteilung des Lern-, Arbeits- und
@@ -1366,7 +1367,7 @@ Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 die BVS
 2 besuchen, gilt § 67 Abs. 3 Bst. h in der Fassung vom 1. August 2018. *
 2
 Die Verordnung vom 9. November 20042) über Beurteilung, Beförderung,
-Zeugnis und Übertritt (VO BBZ) gilt für Schüler und Schülerinnen beziehungsweise Lernende, die: *
+Zeugnis und Übertritt (VO BBZ) gilt für Schülerinnen und Schüler beziehungsweise Lernende, die: *
 a. * auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder früher
 eingetreten sind (für die Sekundarstufe I) unter Vorbehalt von
 § 70 Abs. 1bis;
@@ -1380,10 +1381,20 @@ die Sekundarstufe II übertreten (für die Übertrittsbedingungen, unter Vorbeha
 BBZ in einem der beiden Zeugnisse definitiv erfolgt.
 3
 Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
-§ 71
-Inkrafttreten
+§ 70a *
+
+Spezialbestimmungen für die Beurteilung und die Übertritte für
+das Schuljahr 2019/2020
 1
-Diese Verordnung tritt am 1. August 2014 in Kraft.
+In Abweichung zu den Bestimmungen dieser Verordnung gilt für das Schuljahr 2019/2020 Folgendes:
+a.
+Für das Zeugnis am Ende des Schuljahres 2019/2020 sind grundsätzlich
+die bis zum 16. März 2020 erbrachten und beurteilten Leistungen ausschlaggebend. Sämtliche Zeugnisse werden mit einem Verweis auf die
+verkürzte Beurteilungsperiode gemäss § 11 Abs. 1 Bst. h mit dem Vermerk «COVID-19» ausgestellt.
+b.
+Sollte der reguläre Schulbetrieb bis spätestens Mitte Mai wiederaufgenommen werden, können für das Zeugnis ausschlaggebende, beurteilte
+Leistungen erhoben werden. Diesfalls legen die zuständigen Dienststellen die maximal möglichen Leistungserhebungen bis Ende Schuljahr
+schulstufenspezifisch fest.
 
 2) GS 35.0273
 
@@ -1391,9 +1402,70 @@ Diese Verordnung tritt am 1. August 2014 in Kraft.
 
 GS 38.0147
 
+28
+
 640.21
 
-28
+c.
+
+Leistungserhebungen bzw. Lernkontrollen während der Schulschliessung
+aufgrund von COVID-2019 finden nicht vor Ort an den Schulen statt. Sie
+fliessen in die Gesamtbeurteilung, jedoch grundsätzlich nicht in die Leistungsbeurteilung ein.
+Bei Nichterfüllung der Grundanforderungen bzw. Nichtbeförderung auf
+der Primarstufe gemäss den §§ 30 und 31 entscheidet der Klassenkonvent über die Beförderung unter Berücksichtigung der Gesamtbeurteilung
+gemäss § 5 Abs. 2 während dem gesamten Schuljahr.
+Bei Nichtbeförderungen auf der Sekundarstufe I gemäss § 42 und Anträgen auf Ausnahmen bezüglich der Übertritte bezieht der Klassenkonvent
+für seine Antragsstellung insbesondere die Gesamtbeurteilung gemäss
+§ 5 Abs. 2 während dem gesamten Schuljahr ein.
+In der 3. Klasse der Sekundarstufe I gelten die Leistungserhebungen für
+das Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss
+den Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis
+des 2. Semesters.
+Bei Schülerinnen und Schülern, die die Übertrittsbedingungen im 1. Semester nicht erreicht haben, entscheidet der Klassenkonvent, ob die
+Übertrittsbedingungen nach dem 2. Semester gegeben sind. Im Zeugnis
+wird ein Vermerk «Übertritt gemäss [[§ 70a Abs. 1 Bst. g».
+In den berufsbildenden Schulen gelten die Leistungserhebungen für das
+Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss den
+Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis des
+2. Semesters.
+Bei Nichtbeförderungen auf der Sekundarstufe II gemäss §§ 63 und 64
+kann die Schulleitung auf Antrag des Klassenkonvents insbesondere unter Berücksichtigung der Gesamtbeurteilung gemäss § 5 Abs. 2 während
+dem gesamten Schuljahr Ausnahmen bewilligen.
+Sind in Fächern, die einen Einfluss auf die Erfahrungsnoten oder den Abschluss der Sekundarstufe II haben, bis zum 16. März 2020 an den Gymnasien und Fachmittelschulen weniger als 4 und an den berufsbildenden
+Schulen weniger als 2 Noten generiert worden, kann die Schulleitung in
+Rücksprache mit der zuständigen Lehrerin oder dem zuständigen Lehrer
+die Durchführung der fehlenden Leistungserhebungen anordnen.
+Nicht absolvierte Leistungserhebungen, die einen Einfluss auf die Erfahrungsnoten oder den Abschluss der Maturität oder die Fachmittelschule
+haben, können nachgeholt werden, solange und soweit dies den Bundesvorgaben nicht widerspricht. Die Schulleitung entscheidet auf Antrag der
+Schülerin oder des Schülers.
+
+d.
+
+e.
+
+f.
+
+g.
+
+h.
+
+i.
+
+j.
+
+k.
+
+§ 71
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 2014 in Kraft.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+29
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1792,7 +1864,7 @@ GS 38.0147
 
 640.21
 
-29
+30
 Beschluss
 
 Inkraft seit
@@ -2219,7 +2291,7 @@ GS 38.0147
 
 640.21
 
-30
+31
 Beschluss
 
 Inkraft seit
@@ -2646,7 +2718,7 @@ GS 38.0147
 
 640.21
 
-31
+32
 Beschluss
 
 Inkraft seit
@@ -2667,13 +2739,23 @@ aufgehoben
 
 GS 2019.035
 
+27.03.2020
+
+30.03.2020
+
+§ 70a
+
+eingefügt
+
+GS 2020.029
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
 640.21
 
-32
+33
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3072,7 +3154,7 @@ GS 38.0147
 
 640.21
 
-33
+34
 Element
 
 Beschluss
@@ -3499,7 +3581,7 @@ GS 38.0147
 
 640.21
 
-34
+35
 Element
 
 Beschluss
@@ -3880,6 +3962,16 @@ geändert
 
 GS 2017.026
 
+§ 70a
+
+27.03.2020
+
+30.03.2020
+
+eingefügt
+
+GS 2020.029
+
 Anhang 1
 
 31.05.2016
@@ -3910,23 +4002,13 @@ Inhalt geändert
 
 GS 2018.045
 
-Anhang 2
-
-04.06.2019
-
-01.08.2019
-
-Inhalt geändert
-
-GS 2019.026
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
 640.21
 
-35
+36
 Element
 
 Beschluss
@@ -3936,6 +4018,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+Anhang 2
+
+04.06.2019
+
+01.08.2019
+
+Inhalt geändert
+
+GS 2019.026
 
 Anhang 4
 
