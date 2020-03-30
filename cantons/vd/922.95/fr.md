@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.95"
 title: "CONCORDAT concernant la chasse sur le lac de Morat"
 lang: "fr"
-version: "1998-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e0f52287-6d3b-4402-9b3a-96f48947d148/html"
+version: "2020-03-31"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/922.95?id=642da0d5-ef08-4464-b152-861fdcf462d3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20123"
 format: "portal-html"
 ---
@@ -57,26 +57,32 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 - b. le fait de mener ou de lâcher les chiens en vue de capturer ou de tirer ces animaux;
 - c. le fait de ramer, de barrer ou de conduire une embarcation dans l'un de ces buts;
 - d. le port ou le transport d'armes dans l'un de ces buts;
-- e. le fait de dénicher des oeufs ou des petits oiseaux;
-- f. la destruction de nids d'oiseaux pendant la couvaison;
-- g. le transport de gibier ou d'animaux protégés capturés ou tués.
+- e. ...
+- f. ...
+- g. le transport de gibier capturé ou tué.
 
 # Chapitre II Permis de chasse
 
 ###### Art. 7 Délivrance[^3]
 
-<sup>1</sup> Nul ne peut chasser sur le lac sans être titulaire d'un permis délivré par le canton de son domicile civil.
+<sup>1</sup> Nul ne peut chasser sur le lac sans être titulaire d'un permis délivré par le canton de son domicile civil. Les types de permis délivrés sont les suivants :
+
+- a. le permis annuel ;
+- b. le permis spécial, qui ne peut être délivré qu'aux titulaires d'un permis de pêche professionnelle, au sens du concordat sur la pêche dans le lac de Morat, du 19 mai 2003[^4].
 
 <sup>2</sup> Si l'intéressé n'est pas domicilié dans l'un des cantons concordataires au moment où il présente sa demande, le permis est délivré par le canton auquel il s'adresse.
 
 <sup>3</sup> Pour obtenir un permis, le requérant doit:
 
-- a. remplir les conditions prévues par la législation du canton chargé de la délivrance;
+- a. remplir les conditions prévues par la législation du canton chargé de la délivrance ou, pour les titulaires d'un permis de pêche professionnelle, avoir subi avec succès l'examen spécifique et l'épreuve périodique de tir dispensés par l'un des cantons concordataires ;
 - b. avoir subi la peine à laquelle il a été condamné le cas échéant en raison d'une infraction à la législation relative à la chasse sur le lac.
+- c. être au bénéfice d'une assurance responsabilité civile en matière de chasse.
 
-<sup>4</sup> Ne peut obtenir un permis la personne qui, bien qu'ayant reçu un avertissement donné au moins 15 jours à l'avance, n'a pas retourné l'année précédente, dûment rempli et signé, le carnet de statistique qui lui a été remis conformément à l'article 20.
+<sup>4</sup> L'examen spécifique pour l'obtention du permis spécial porte sur la connaissance de la législation concernant l'exercice de la chasse, le maniement et l'utilisation des armes, les règles de sécurité et la connaissance des oiseaux aquatiques. La commission intercantonale mentionnée dans le présent concordat (ci-après : la commission intercantonale) en règle les modalités.
 
-###### Art. 8 Prix[^4]
+<sup>5</sup> Ne peut obtenir un permis la personne qui, bien qu'ayant reçu un avertissement donné au moins 15 jours à l'avance, n'a pas retourné l'année précédente, dûment rempli et signé, le carnet de statistique qui lui a été remis conformément à l'article 20.
+
+###### Art. 8 Prix[^5]
 
 <sup>1</sup> Le prix minimum du permis annuel s'élève à 150 francs, y compris les taxes et émoluments spéciaux prévus par les cantons.
 
@@ -84,17 +90,23 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 
 <sup>3</sup> Chaque canton conserve le prix des permis qu'il a délivrés.
 
+<sup>4</sup> Le permis spécial est remis gratuitement aux pêcheurs professionnels en activité qui en font la demande.
+
 ###### Art. 9 Retrait
 
 <sup>1</sup> Le permis est retiré et son prix est restitué le cas échéant dans les éventualités prévues par la législation du canton qui l'a délivré.
 
 # Chapitre III Exercice de la chasse
 
-###### Art. 10 Espèces de gibier[^5]
+###### Art. 10 Espèces de gibier[^6]
 
-<sup>1</sup> Le permis donne le droit de chasser exclusivement le canard colvert, la sarcelle d'hiver, les fuligules milouin et morillon, le grèbe huppé et la foulque macroule.
+<sup>1</sup> Le permis annuel donne le droit de chasser le canard colvert et le cormoran.
 
-###### Art. 11 Embarcation[^6]
+<sup>2</sup> Le permis spécial donne le droit de chasser le cormoran.
+
+<sup>3</sup> La commission intercantonale peut modifier la liste des espèces pouvant être chassées, dans les limites du droit fédéral. Les titulaires de permis sont avertis de ces modifications avant la saison de chasse, selon la procédure prévue à cet effet par chaque canton concordataire.
+
+###### Art. 11 Embarcation[^7]
 
 <sup>1</sup> Le titulaire d'un permis ne peut chasser qu'à partir d'une embarcation sans moteur ou dont le moteur a une puissance ne dépassant pas 8 chevaux-vapeur (8 CV Din ou 5,88 kW).
 
@@ -103,13 +115,18 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 - a. de remorquer une embarcation de chasse au moyen d'un bateau équipé d'un moteur d'une puissance supérieure à 8 chevaux-vapeur;
 - b. d'avoir à bord d'une telle embarcation un moteur d'une puissance supérieure à 8 chevaux-vapeur, même s'il n'est pas utilisé.
 
-<sup>3</sup> Est considéré comme une embarcation tout bateau, radeau ou engin analogue, qu'il soit amarré, ancré ou non.
+<sup>3</sup> Ces dispositions ne s'appliquent pas aux titulaires d'un permis spécial.
 
-<sup>4</sup> Les dispositions de l'ordonnance du Conseil fédéral sur la navigation dans les eaux suisses[^7] sont au surplus applicables pour les embarcations propulsées par un moteur à explosions.
+<sup>4</sup> Est considéré comme une embarcation tout bateau, radeau ou engin analogue, qu'il soit amarré, ancré ou non.
+
+<sup>5</sup> Les dispositions de l'ordonnance du Conseil fédéral sur la navigation dans les eaux suisses sont au surplus applicables pour les embarcations propulsées par un moteur à explosions.
 
 ###### Art. 12 Armes[^8]
 
-<sup>1</sup> Seules peuvent être utilisées comme armes de chasse celles qui sont admises par le canton qui a délivré le permis et qui ont été contrôlées conformément aux prescriptions édictées par ce canton.
+<sup>1</sup> Seuls peuvent être utilisés les fusils de chasse à grenaille :
+
+- a. qui sont admis par le canton qui a délivré le permis ;
+- b. qui ont été contrôlés conformément aux prescriptions édictées par ce canton.
 
 ###### Art. 13 Munitions
 
@@ -117,7 +134,7 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 
 ###### Art. 14 Moyens artificiels[^9]
 
-<sup>1</sup> L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit, à l'exception des formes et blettes traditionnellement utilisées pour la chasse des canards.
+<sup>1</sup> L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit.
 
 ###### Art. 15 Aides
 
@@ -132,6 +149,7 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 - a. dans les réserves constituées sur terre ou sur le lac par la Confédération ou un canton concordataire;
 - b. à moins de 200 mètres des maisons d'habitation;
 - c. à moins de 200 mètres des ports, des môles et des débarcadères assurant un service public;
+- d. pour les titulaires d'un permis spécial, dans un rayon dépassant 100 mètres autour des engins de pêche professionnelle.
 
 <sup>2</sup> S'il a été régulièrement tiré, le gibier peut en revanche être ramassé par la voie la plus directe dans les endroits mentionnés aux lettres a), b) et c), à la condition que les armes soient déchargées.
 
@@ -143,27 +161,32 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 
 ###### Art. 18 Validité dans le temps[^11]
 
-<sup>1</sup> Le permis est valable pour une saison de chasse, à savoir du 1er octobre de l'année pendant laquelle il a été délivré au 31 janvier de l'année suivante.
+<sup>1</sup> Les types de permis sont valables comme suit :
 
-<sup>2</sup> La date d'ouverture de la chasse est retardée d'un jour si le 1er octobre est un dimanche.
+- a. pour le permis annuel : du 1er octobre de l'année pendant laquelle il a été délivré au 31 janvier de l'année suivante ;
+- b. pour le permis spécial : durant la période à laquelle le cormoran peut être chassé au sens de la législation fédérale sur la chasse[^1].
 
-<sup>3</sup> La date de la fermeture de la chasse est avancée d'un jour si le 31 janvier est un dimanche.
+<sup>2</sup> La date d'ouverture de la chasse est retardée d'un jour si le premier jour de chasse est un dimanche.
+
+<sup>3</sup> La date de fermeture de la chasse est avancée d'un jour si le dernier jour de chasse est un dimanche.
 
 ###### Art. 19 Heures de chasse[^12]
 
-<sup>1</sup> Il est interdit de chasser le dimanche, le jour de la Toussaint et le jour de Noël.
+<sup>1</sup> Il est interdit de chasser le dimanche, le jour de la Toussaint (1er novembre), le jour de Noël et à Nouvel-An (1er janvier).
 
-<sup>2</sup> Les heures pendant lesquelles la chasse est autorisée les autres jours sont les suivantes:
+<sup>2</sup> La chasse est autorisée, pour autant que la visibilité soit suffisante, depuis une heure avant le lever du soleil jusqu'à une heure après le coucher du soleil.
 
-- de 6 h00 à 19h00 en octobre (heure d'hiver)
-- de 7 h00 à 20h00 en octobre (heure d'été)
-- de 7 h00 à 18h30 en novembre
-- de 7 h30 à 18h30 en décembre
-- de 7 h30 à 18h30 en janvier.
+- ...
+- ...
+- ...
+- ...
+- ...
 
-<sup>3</sup> En dehors de ces heures, les armes doivent être déchargées.
+<sup>3</sup> Ces heures sont communiquées aux chasseurs avant le début de la saison de chasse, selon la procédure prévue à cet effet par chaque canton concordataire.
 
-<sup>4</sup> Une heure après la fermeture de la chasse, toute personne se trouvant sur le lac avec des armes est réputée contrevenir aux dispositions du présent article.
+<sup>4</sup> En dehors de ces heures, les armes doivent être déchargées.
+
+<sup>5</sup> Toute personne se trouvant sur le lac avec des armes, depuis trois heures après la fermeture jusqu'à trois heures avant l'ouverture, est réputée contrevenir aux dispositions du présent article.
 
 ###### Art. 20 Statistique
 
@@ -227,7 +250,7 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 
 <sup>1</sup> Sous réserve des pénalités prévues par la législation fédérale, les infractions à la législation concernant la chasse sur le lac sont poursuivies et jugées conformément aux prescriptions édictées par le canton concordataire qui est saisi.
 
-<sup>2</sup> Les dispositions du Code pénal suisse relatives à la compétence matérielle et locale, ainsi qu'à l'entraide judiciaire sont applicables par analogie.
+<sup>2</sup> Les dispositions du Code pénal suisse[^14] relatives à la compétence matérielle et locale, ainsi qu'à l'entraide judiciaire sont applicables par analogie.
 
 <sup>3</sup> La privation légale et le retrait administratif du droit de chasse sont réservés.
 
@@ -252,18 +275,18 @@ Ont adhéré à ce concordat les cantons de Vaud (4.3.1998) et Fribourg (17.3.19
 <sup>1</sup> Le présent concordat peut être dénoncé par chaque canton pour la fin d'une année civile, moyennant un avis donné au moins 12 mois à l'avance aux deux autres cantons.
 
 [^1]: Loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0)
-[^2]: Historique: Modif. 1 du 12.02.2020 (Abrogation Al. 2, e-f; entrée en vigueur au 31.03.2020; Modification Al. 2, g; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^3]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 1, a-b; entrée en vigueur au 31.03.2020; Modification Al. 3, a; entrée en vigueur au 31.03.2020; Introduction Al. 3, c; entrée en vigueur au 31.03.2020; Modification Al. 4; entrée en vigueur au 31.03.2020; Introduction Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^4]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^5]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^6]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Modification Al. 3-4; entrée en vigueur au 31.03.2020; Introduction Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^7]: Loi fédérale du 03.10.1975 sur la navigation intérieure (RS 747.201)
-[^8]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^9]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^10]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^11]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 1, a-b; entrée en vigueur au 31.03.2020; Modification Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 19, Al. 5; entrée en vigueur au 31.03.2020)
-[^12]: Historique: Modif. 1 du 12.02.2020 (Introduction Art. 7, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 3, c; entrée en vigueur au 31.03.2020; Introduction Art. 7, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 8, Al. 4; entrée en vigueur au 31.03.2020; Introduction Art. 10, Al. 2-3; entrée en vigueur au 31.03.2020; Introduction Art. 11, Al. 5; entrée en vigueur au 31.03.2020; Introduction Art. 12, Al. 1, a-b; entrée en vigueur au 31.03.2020; Introduction Art. 16, Al. 1, d; entrée en vigueur au 31.03.2020; Introduction Art. 18, Al. 1, a-b; entrée en vigueur au 31.03.2020; Modification Al. 1-2; entrée en vigueur au 31.03.2020; Abrogation Al. 2, Tiret 1-5; entrée en vigueur au 31.03.2020; Modification Al. 3-4; entrée en vigueur au 31.03.2020; Introduction Al. 5; entrée en vigueur au 31.03.2020)
-[^13]: Concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (RSV 922.91)
-[^14]: Concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
-[^15]: Code pénal suisse du 21.12.1937, RS 311.0
-[^16]: Concordat du 19.05.2003 sur la pêche dans le lac de Morat (BLV 923.97)
+[^2]: Historique: Modif. 1 du 12.02.2020 (Abrogation Al. 2, e-f; entrée en vigueur au 31.03.2020; Modification Al. 2, g; entrée en vigueur au 31.03.2020)
+[^3]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 1, a-b; entrée en vigueur au 31.03.2020; Modification Al. 3, a; entrée en vigueur au 31.03.2020; Introduction Al. 3, c; entrée en vigueur au 31.03.2020; Modification Al. 4; entrée en vigueur au 31.03.2020; Introduction Al. 5; entrée en vigueur au 31.03.2020)
+[^4]: Concordat du 19.05.2003 sur la pêche dans le lac de Morat (BLV 923.97)
+[^5]: Historique: Modif. 1 du 12.02.2020 (Introduction Al. 4; entrée en vigueur au 31.03.2020)
+[^6]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 2-3; entrée en vigueur au 31.03.2020)
+[^7]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 3-4; entrée en vigueur au 31.03.2020; Introduction Al. 5; entrée en vigueur au 31.03.2020)
+[^8]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 1, a-b; entrée en vigueur au 31.03.2020)
+[^9]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1; entrée en vigueur au 31.03.2020)
+[^10]: Historique: Modif. 1 du 12.02.2020 (Introduction Al. 1, d; entrée en vigueur au 31.03.2020)
+[^11]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1; entrée en vigueur au 31.03.2020; Introduction Al. 1, a-b; entrée en vigueur au 31.03.2020; Modification Al. 2-3; entrée en vigueur au 31.03.2020)
+[^12]: Historique: Modif. 1 du 12.02.2020 (Modification Al. 1-2; entrée en vigueur au 31.03.2020; Abrogation Al. 2, Tiret 1-5; entrée en vigueur au 31.03.2020; Modification Al. 3-4; entrée en vigueur au 31.03.2020; Introduction Al. 5; entrée en vigueur au 31.03.2020)
+[^13]: Concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
+[^14]: Code pénal suisse du 21.12.1937, RS 311.0
+[^15]: Concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (RSV 922.91)
+[^16]: Loi fédérale du 03.10.1975 sur la navigation intérieure (RS 747.201)
