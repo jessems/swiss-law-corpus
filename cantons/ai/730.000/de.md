@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "730.000"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/1718/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/672"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Energiegesetz
 (EnerG)
-vom 29. April 2001 (Stand 1. Januar 2011)
+vom 29. April 2001 (Stand 1. April 2020)
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 in Vollziehung des Energiegesetzes des Bundes vom 26. Juni 1998 und der
 dazugehörigen Verordnungen sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -40,14 +40,23 @@ Energie sparsam und rationell genutzt wird.
 
 Art. 2
 
-Verhalten der öffentlichen Hand
+Vorbild der öffentlichen Hand *
 
-Die öffentliche Hand nutzt die Energie möglichst sparsam und rationell;
-nach Möglichkeit werden erneuerbare Energien eingesetzt.
+Für öffentliche Bauten im Eigentum von Kanton, Bezirk, Schul- und Kirchgemeinden werden die Minimalanforderungen an die Energienutzung erhöht. Die Standeskommission legt einen Standard fest. *
 1
 
+Der Elektrizitätsverbrauch ist bis 2030 bezogen auf die Geschossfläche um
+20% gegenüber dem Niveau von 1990 zu senken oder im gleichen Umfang
+durch neu zugebaute erneuerbare Energien zu ersetzen. *
+2
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+730.000
 Art. 3
 
+Kanton Appenzell Innerrhoden
 Zuständigkeit
 
 Der Standeskommission obliegt die Oberaufsicht über den Vollzug des
@@ -57,14 +66,9 @@ Bundesrechts und der darauf gestützten kantonalen Bestimmungen im Bereich der E
 2
 
 Sie bezeichnet das für den Vollzug zuständige Departement.
-1
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-730.000
 Art. 4
 
-Kanton Appenzell Innerrhoden
 Übertragung von Vollzugsaufgaben an Dritte
 
 Das Departement kann Dritte zum Vollzug beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen.
@@ -84,8 +88,7 @@ Ausnahmen
 Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der
 Bestimmungen dieses Gesetzes und dessen Ausführungsbestimmungen
 eine unverhältnismässige Härte, kann das Departement Ausnahmen von
-einzelnen Vorschriften zulassen, wenn dadurch keine öffentlichen Interessen
-verletzt werden.
+einzelnen Vorschriften zulassen, wenn dadurch keine öffentlichen oder überwiegenden privaten Interessen verletzt werden. *
 1
 
 Vorbehältlich ausdrücklicher anderweitiger Regelung besteht kein Anspruch auf eine Ausnahmebewilligung. *
@@ -98,54 +101,97 @@ und befristet werden.
 Vom Gesuchsteller1), kann namentlich die Einreichung spezieller Nachweise (Denkmalpflege, Bauphysik etc.) verlangt werden.
 4
 
-II. Energiesparmassnahmen bei Bauten und Anlagen
+II. … *
 Art. 6
 
 Grundsatz
 
-Neue Bauten und Anlagen sowie Erweiterungen an bestehenden Bauten,
-die geheizt oder gekühlt werden, sind so zu erstellen, dass der Wärme- und
-Kälteschutz sowie die haustechnischen Anlagen dem jeweiligen Stand der
-Energietechnik entsprechen.
 1
 
-Die Vollzugsbehörde kann nach Abschluss der Arbeiten von der Bauherrschaft eine Ausführungsbestätigung einverlangen.
-2
+Energie ist sparsam und effizient zu nutzen. *
 
 1)
 
-2
-
 Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
+2
+
 Kanton Appenzell Innerrhoden
-Art. 7
 
 730.000
 
-Erweiterte Anforderungen an Neubauten
-
-Der Grosse Rat bestimmt durch Verordnung den Höchstanteil an nichterneuerbaren Energien bei Neubauten und Erweiterungen an bestehenden
-Bauten.
-1
-
-Art. 8
-
-Ausrüstungspflicht VHKA
-
-Neue Bauten und neue Gebäudegruppen mit zentraler Wärmeversorgung
-für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung
-des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten (Verbrauchsabhängige Heizkostenabrechnung, VHKA).
-1
-
-Bei Flächenheizungen ist der Bauteil zwischen der Wärmeabgabe und der
-angrenzenden Nutzeinheit zu isolieren. *
+Gebäude und Anlagen sind so zu erstellen und zu unterhalten, dass möglichst geringe Energieverluste eintreten und ein effizienter Betrieb möglich
+ist. *
 2
 
-Bestehende Gebäude oder bestehende Gebäudegruppen mit zentraler
-Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser
-auszurüsten, wenn das Heizungs- oder Warmwassersystem gesamthaft erneuert wird oder am Gebäude, im Falle einer Gebäudegruppe an mindestens einem Gebäude, die Gebäudehülle zu über 75% saniert wird. *
+Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen
+und Ausrüstungen sind so zu erstellen und zu unterhalten, dass verstärkt
+Abwärme und erneuerbare Energien genutzt werden. *
 3
+
+Soweit dieses Gesetz und die Ausführungsverordnung nichts Anderes bestimmen, sind Gebäude oder Teile davon, die den Minimalanforderungen für
+bestehende Gebäude, Gebäudeteile oder Anlagen nicht entsprechen, an
+diese anzupassen, wenn sie so umgebaut oder umgenutzt werden, dass die
+Energienutzung beeinflusst wird. *
+4
+
+Soweit dieses Gesetz und die Ausführungsverordnung nichts Anderes bestimmen, sind gebäudetechnische Anlagen dann anzupassen, wenn sie erneuert oder umgebaut werden. *
+5
+
+IIa. Energiesparmassnahmen bei Bauten und Anlagen *
+Art. 7
+
+Erweiterte Anforderungen *
+
+Neubauten und Erweiterungen von bestehenden Gebäuden, insbesondere
+Aufstockungen und Anbauten, müssen nach dem Stand der Technik energieeffizient erstellt und ausgerüstet werden. *
+1
+
+Die Verordnung regelt Art und Umfang der Anforderungen an den Energieeinsatz sowie Befreiungen. Sie berücksichtigt dabei insbesondere die
+Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Verschattung
+oder Quartiersituation. *
+2
+
+Art. 7a *
+
+Eigenproduktion
+
+Bei Neubauten wird ein Teil der benötigten Elektrizität auf der Parzelle der
+Neubaute selber produziert.
+1
+
+Die Verordnung regelt Art, Umfang und Befreiungen. Sie berücksichtigt dabei die Energiebezugsfläche als Berechnungsgrundlage für die selbst zu erzeugende Elektrizität.
+2
+
+3
+
+730.000
+Art. 8
+
+Kanton Appenzell Innerrhoden
+Erfassung Wärmeverbrauch *
+
+Neue Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs
+auszurüsten (Verbrauchsabhängige Heizkostenabrechnung, VHKA). *
+1
+
+Neue Gebäude, die Wärme von einer zentralen Wärmeversorgung für eine
+Gebäudegruppe beziehen, sind mit Geräten zur Erfassung des Wärmeverbrauchs pro Gebäude auszurüsten. *
+2
+
+Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr
+Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder des
+Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs auszurüsten. *
+3
+
+Mehrere bestehende Gebäude mit gemeinsamer zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs pro Gebäude
+auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle
+saniert wird. *
+4
+
+5
+
+Die Verordnung kann Befreiungen vorsehen. *
 
 Art. 9 *
 
@@ -165,19 +211,18 @@ Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren festen
 oder flüssigen Brennstoffen ist nur zulässig, wenn die im Betrieb entstehende Wärme fachgerecht und weitgehend genutzt wird.
 3
 
-3
-
-730.000
-
-Kanton Appenzell Innerrhoden
-
 Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromerzeugung
 ist ohne Nutzung der im Betrieb entstehenden Wärme zulässig, wenn der
 Betrieb der Anlage samt den Probeläufen höchstens 50 Stunden pro Jahr
 umfasst.
 4
 
+4
+
+Kanton Appenzell Innerrhoden
 Art. 10 *
+
+730.000
 
 Heizungen im Freien
 
@@ -215,19 +260,13 @@ Elektrische Wärmepumpen dürfen für Massnahmen gemäss Abs. 1 dieses
 Artikels eingesetzt werden. In diesem Fall ist eine Abdeckung gegen Wärmeverluste erforderlich. *
 2
 
-Als Freiluftbäder im Sinne von Abs. 1 dieses Artikels gelten Wasserbecken
-mit einem Inhalt von mehr als 8 m³. *
+Als Freiluftbäder im Sinne von Abs. 1 dieses Artikels gelten Wasserbecken,
+die der Baubewilligungspflicht unterstehen. *
 3
 
 Art. 11a * Ortsfeste elektrische Widerstandsheizungen
 Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudebeheizung ist nicht zulässig.
 1
-
-4
-
-Kanton Appenzell Innerrhoden
-
-730.000
 
 Das Ersetzen ortsfester elektrischer Widerstandsheizungen mit Wasserverteilsystem durch ortsfeste elektrische Widerstandsheizung ist nicht zulässig.
 2
@@ -235,20 +274,33 @@ Das Ersetzen ortsfester elektrischer Widerstandsheizungen mit Wasserverteilsyste
 Der Einsatz ortsfester elektrischer Widerstandsheizungen als Zusatzheizung ist nicht zulässig.
 3
 
+5
+
+730.000
+
+Kanton Appenzell Innerrhoden
+
 4
 
 Notheizungen sind in begrenztem Umfang zulässig.
 
-Ausnahmen für die Installation neuer sowie für den Ersatz bestehender
-ortsfester elektrischer Widerstandsheizungen können insbesondere bei Bauten an speziellen geographischen Lagen und bei denkmalgeschützten Bauten bewilligt werden, wenn:
 5
 
-a)
-b)
+…*
 
-die Installation eines anderen Heizsystems nicht möglich oder unverhältnismässig ist;
-überwiegende Interessen, namentlich des Orts- und Landschaftsschutzes sowie der Denkmalpflege der Installation eines anderen
-Heizsystems entgegenstehen.
+Art. 11b * Ersatz Wärmeerzeuger
+Beim Ersatz des Wärmeerzeugers in bestehenden Bauten mit Wohnnutzung ist die Wärmeerzeugung so einzurichten, dass mindestens 10% des
+Wärmebedarfs durch erneuerbare Energie gedeckt wird. Die Verordnung
+kann Befreiungen vorsehen.
+1
+
+Art. 11c * Elektro-Wassererwärmer
+Die Neuinstallation und das Ersetzen zentraler Wassererwärmer, die ausschliesslich elektrisch beheizt werden, ist nicht zulässig.
+1
+
+2
+
+Der Ersatz eines zentralen Elektro-Wassererwärmers ist meldepflichtig.
 
 Art. 12
 
@@ -267,16 +319,15 @@ Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Solche Grossverbra
 zu bezeichnender energietechnischer Vorschriften entbunden werden. *
 2
 
-Art. 12a * Gebäudeenergieausweis
+Art. 12a * Vollzug *
+Der Kanton kann für den Vollzug vereinheitlichte Gebäudeausweise verlangen. *
 1
 
-Der Kanton führt den Gebäudeenergieausweis der Kantone (GEAK) ein.
-
-5
-
-730.000
+6
 
 Kanton Appenzell Innerrhoden
+
+730.000
 
 III. Förderung
 Art. 13
@@ -324,13 +375,12 @@ Die Standeskommission ist für die Versorgungssicherung mit elektrischer
 Energie zuständig und trifft die dazu erforderlichen Massnahmen.
 1
 
-6
-
-Kanton Appenzell Innerrhoden
-Art. 16
+7
 
 730.000
+Art. 16
 
+Kanton Appenzell Innerrhoden
 Netzgebiete
 
 Die Standeskommission bezeichnet die Netzgebiete der auf Kantonsgebiet
@@ -369,11 +419,11 @@ Die Kosten für die Hausanschlussleitungen sind grundsätzlich nach dem
 Verursacherprinzip zu verrechnen.
 5
 
-7
-
-730.000
+8
 
 Kanton Appenzell Innerrhoden
+
+730.000
 
 V. Gebühren und Strafbestimmungen
 Art. 18
@@ -420,11 +470,11 @@ Bis zur vollständigen Marktöffnung legt die Standeskommission die Bedingungen 
 Anschlussgebühren verrechnet werden dürfen.
 1
 
-8
-
-Kanton Appenzell Innerrhoden
+9
 
 730.000
+
+Kanton Appenzell Innerrhoden
 
 VII. Schlussbestimmungen
 Art. 21
@@ -450,7 +500,7 @@ Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.1)
 
 Vom Grossen Rat am 24. Juni 2002 in Kraft gesetzt.
 
-9
+10
 
 730.000
 
@@ -677,7 +727,293 @@ geändert
 
 -
 
-10
+28.04.2019
+
+01.04.2020
+
+Art. 2
+
+Titel geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 2 Abs. 1
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 2 Abs. 2
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 5 Abs. 1
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Titel II.
+
+aufgehoben
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 6 Abs. 2
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 6 Abs. 3
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 6 Abs. 4
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 6 Abs. 5
+
+eingefügt
+
+2020-1
+
+11
+
+730.000
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+28.04.2019
+
+01.04.2020
+
+Titel IIa.
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 7
+
+Titel geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 7 Abs. 1
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 7 Abs. 2
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 7a
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 8
+
+Titel geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 8 Abs. 1
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 8 Abs. 2
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 8 Abs. 3
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 8 Abs. 4
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 8 Abs. 5
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 11 Abs. 3
+
+geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 11a Abs. 5
+
+aufgehoben
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 11b
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 11c
+
+eingefügt
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 12a
+
+Titel geändert
+
+2020-1
+
+28.04.2019
+
+01.04.2020
+
+Art. 12a Abs. 1
+
+geändert
+
+2020-1
+
+12
 
 730.000
 
@@ -714,6 +1050,36 @@ geändert
 
 -
 
+Art. 2
+
+28.04.2019
+
+01.04.2020
+
+Titel geändert
+
+2020-1
+
+Art. 2 Abs. 1
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
+Art. 2 Abs. 2
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
 Art. 4 Abs. 3
 
 26.04.2009
@@ -723,6 +1089,16 @@ Art. 4 Abs. 3
 eingefügt
 
 -
+
+Art. 5 Abs. 1
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
 
 Art. 5 Abs. 2
 
@@ -734,7 +1110,157 @@ eingefügt
 
 -
 
+Titel II.
+
+28.04.2019
+
+01.04.2020
+
+aufgehoben
+
+2020-1
+
+Art. 6 Abs. 1
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
+Art. 6 Abs. 2
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
+Art. 6 Abs. 3
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Art. 6 Abs. 4
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Art. 6 Abs. 5
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Titel IIa.
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Art. 7
+
+28.04.2019
+
+01.04.2020
+
+Titel geändert
+
+2020-1
+
+Art. 7 Abs. 1
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
+Art. 7 Abs. 2
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Art. 7a
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Art. 8
+
+28.04.2019
+
+01.04.2020
+
+Titel geändert
+
+2020-1
+
+Art. 8 Abs. 1
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
 Art. 8 Abs. 2
+
+26.04.2009
+
+01.01.2010
+
+eingefügt
+
+-
+
+Art. 8 Abs. 2
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
+Art. 8 Abs. 3
 
 26.04.2009
 
@@ -746,13 +1272,33 @@ eingefügt
 
 Art. 8 Abs. 3
 
-26.04.2009
+28.04.2019
 
-01.01.2010
+01.04.2020
+
+geändert
+
+2020-1
+
+Art. 8 Abs. 4
+
+28.04.2019
+
+01.04.2020
 
 eingefügt
 
--
+2020-1
+
+Art. 8 Abs. 5
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
 
 Art. 9
 
@@ -794,6 +1340,22 @@ geändert
 
 -
 
+13
+
+730.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 11 Abs. 3
 
 25.04.2004
@@ -804,6 +1366,16 @@ geändert
 
 -
 
+Art. 11 Abs. 3
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
+
 Art. 11a
 
 26.04.2009
@@ -813,6 +1385,36 @@ Art. 11a
 eingefügt
 
 -
+
+Art. 11a Abs. 5
+
+28.04.2019
+
+01.04.2020
+
+aufgehoben
+
+2020-1
+
+Art. 11b
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
+
+Art. 11c
+
+28.04.2019
+
+01.04.2020
+
+eingefügt
+
+2020-1
 
 Art. 12 Abs. 2
 
@@ -833,6 +1435,26 @@ Art. 12a
 eingefügt
 
 -
+
+Art. 12a
+
+28.04.2019
+
+01.04.2020
+
+Titel geändert
+
+2020-1
+
+Art. 12a Abs. 1
+
+28.04.2019
+
+01.04.2020
+
+geändert
+
+2020-1
 
 Art. 14a
 
@@ -904,4 +1526,4 @@ aufgehoben
 
 -
 
-11
+14
