@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/3377/show_as_json"
+version: "2020-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/3566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern
 
-vom 24.01.2018 (Stand 01.01.2019)
+vom 24.01.2018 (Stand 01.04.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -126,7 +126,7 @@ beschliesst:
 
 <sup>2</sup> Innerhalb des Wahlpflichtbereichs sind Lehrveranstaltungen des gesamten Masterangebots der Fakultät wählbar. \*
 
-<sup>3</sup> Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen drei Spezialisierungen zur Verfügung: «Politische Ökonomie» («Political Economics»), «Marktorientiertes Management» («Market-oriented Management») sowie «Gesundheitsökonomie und -management» («Health Economics and Management»). \*
+<sup>3</sup> Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen vier Spezialisierungen zur Verfügung: «Political Economics» («Politische Ökonomie»), «Market-oriented Management» («Marktorientierte Unternehmensführung»), «Health Economics and Management» («Gesundheitsökonomie und -management») und «Applied Data Science». \*
 
 <sup>4</sup> Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der Universität Luzern erworben werden. \*
 
@@ -225,7 +225,7 @@ beschliesst:
 
 <sup>4</sup> Im Bachelorstudium können insgesamt maximal 90 Credits angerechnet werden, im Masterstudium maximal 45 Credits.
 
-<sup>5</sup> Leistungen, die bereits für einen Studienabschluss angerechnet worden sind, können nicht für einen weiteren Studienabschluss angerechnet werden.
+<sup>5</sup> Bereits für einen Studienabschluss angerechnete Leistungen können nur angerechnet werden, wenn sie vom Inhalt und vom Umfang her den angebotenen Pflichtveranstaltungen entsprechen. Bei der Anrechnung wird die Herkunft der Leistung entsprechend gekennzeichnet. Im Wahlpflicht- und im Wahlbereich ist eine Anrechnung von Leistungen aus einem bereits erworbenen Studienabschluss nicht möglich. \*
 
 <sup>6</sup> Im Falle inhaltlicher Äquivalenz werden im Pflichtbereich auch Fehlversuche bei der Anrechnung berücksichtigt.
 
@@ -257,13 +257,13 @@ beschliesst:
 
 <sup>1</sup> Wird vor der Prüfung nichts anderes bekanntgegeben, entspricht die Prüfungssprache der Sprache der Lehrveranstaltung.
 
-<sup>2</sup> Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
+<sup>2</sup> Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Der Antrag muss innerhalb des Anmeldezeitraumes für die Prüfungen schriftlich gestellt werden. \*
 
 ###### § 30 Bestehen, Nichtbestehen und Wiederholen von Lehrveranstaltungen
 
 <sup>1</sup> Zum Bestehen einer Prüfung muss mindestens die Note 4 erzielt werden. Bestandene Prüfungen können nicht wiederholt werden. Eine nichtbestandene Prüfung gilt als Fehlversuch.
 
-<sup>2</sup> Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung frühestens in der folgenden Prüfungssession statt.
+<sup>2</sup> Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung im Folgejahr statt. \*
 
 ###### § 31 Anmeldung zu Studienleistungen und Prüfungen, Rückzug
 
@@ -386,6 +386,7 @@ G 2018-011
 | § 13 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 14 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 14 Abs. 3 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 14 Abs. 3 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 14 Abs. 4 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 14 Abs. 5 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 14 Abs. 6 | 19.12.2018 | 01.01.2019 | eingefügt | G 2018-106 |
@@ -394,8 +395,11 @@ G 2018-011
 | § 21 Abs. 2, c. | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 22 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 22 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 25 Abs. 5 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 25 Abs. 7 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 27 Abs. 4 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 29 Abs. 2 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
+| § 30 Abs. 2 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 31 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 32 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 39 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
@@ -423,6 +427,10 @@ G 2018-011
 | 19.12.2018 | 01.01.2019 | § 32 Abs. 1 | geändert | G 2018-106 |
 | 19.12.2018 | 01.01.2019 | § 39 Abs. 1 | geändert | G 2018-106 |
 | 19.12.2018 | 01.01.2019 | § 48 | aufgehoben | G 2018-106 |
+| 25.03.2020 | 01.04.2020 | § 14 Abs. 3 | geändert | G 2020-025 |
+| 25.03.2020 | 01.04.2020 | § 25 Abs. 5 | geändert | G 2020-025 |
+| 25.03.2020 | 01.04.2020 | § 29 Abs. 2 | geändert | G 2020-025 |
+| 25.03.2020 | 01.04.2020 | § 30 Abs. 2 | geändert | G 2020-025 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 545
