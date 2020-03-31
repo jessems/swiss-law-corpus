@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.200"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.200/versions/2254/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.200/versions/3574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1602"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsorganisationsgesetz
 
 (GOG)
 
-Vom 06.12.2011 (Stand 01.07.2016)
+Vom 06.12.2011 (Stand 01.04.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 <sup>2</sup> Die Beratungen sind geheim.
 
-<sup>3</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen sowie im Gerichtsgebäude und bei dessen Zugängen sind ohne Bewilligung des Gerichts untersagt. Widerhandlungen können mit Ordnungsbusse bis Fr. 500.– bestraft werden.
+<sup>3</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen sowie im Gerichtsgebäude sind ohne Bewilligung des Gerichts untersagt. Widerhandlungen können mit Ordnungsbusse bis Fr. 500.– bestraft werden. \*
 
 <sup>4</sup> Vorbehalten bleiben Bestimmungen des Bundesrechts.
 
@@ -122,7 +122,8 @@ beschliesst:
 
 - a) Oberrichterinnen und Oberrichter,
 - b) Abteilungspräsidentinnen und Abteilungspräsidenten des Spezialverwaltungsgerichts,
-- c) Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten.
+- c) \* Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten,
+- d) \* Präsidentinnen und Präsidenten der Schlichtungsbehörden für Miete und Pacht.
 
 Sie sind in Voll- oder Teilpensen tätig.
 
@@ -132,7 +133,7 @@ Sie sind in Voll- oder Teilpensen tätig.
 - b) Fachrichterinnen und Fachrichter,
 - c) Ersatzrichterinnen und Ersatzrichter,
 - d) Bezirksrichterinnen und Bezirksrichter,
-- e) Mitglieder der Schlichtungsstelle für Gleichstellungsfragen, Mitglieder der Schlichtungsbehörden für Miete und Pacht sowie Friedensrichterinnen und Friedensrichter.
+- e) \* Präsidentin oder der Präsident und Mitglieder der Schlichtungsstelle für Gleichstellungsfragen, Mitglieder der Schlichtungsbehörden für Miete und Pacht sowie Friedensrichterinnen und Friedensrichter.
 
 <sup>4</sup> Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes können in Voll- oder Teilpensen oder als nebenamtliche Richterinnen und Richter tätig sein.
 
@@ -167,6 +168,18 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>8</sup> Fachrichterinnen und Fachrichter des Handelsgerichts setzen sich aus Vertretungen der wichtigsten Handels-, Industrie- und Gewerbezweige zusammen.
 
+<sup>9</sup> Hauptamtliche Richterinnen und Richter sowie vom Grossen Rat oder vom Regierungsrat zu wählende Richterinnen und Richter dürfen nicht strafrechtlich verurteilt worden sein wegen einer Handlung, die nicht mit dem Richterberuf vereinbar ist, es sein denn, diese Verurteilung erscheint nicht mehr im Privatauszug aus dem Strafregister. \*
+
+###### § 13a \* Zuständige Behörde und Rechtsschutz
+
+<sup>1</sup> Die Überprüfung der Wählbarkeitsvoraussetzungen für Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten erfolgt durch die Justizleitung nach Vorliegen der Anmeldung.
+
+<sup>2</sup> Sind die Wählbarkeitsvoraussetzungen nicht erfüllt, erlässt die Justizleitung einen anfechtbaren Entscheid.
+
+<sup>3</sup> Beschwerden gegen das Ergebnis der Überprüfung der Wählbarkeitsvoraussetzungen sind innert 3 Tagen seit Zustellung des Entscheids respektive seit Publikation der Kandidatur beim Justizgericht einzureichen, das unverzüglich über die Beschwerden entscheidet. Die Stimmrechtsbeschwerde gemäss § 65 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^1] ist nur wegen Verletzungen des Stimmrechts gemäss den §§ 3, 4, 7 und 17 GPR zulässig.
+
+<sup>4</sup> Der Beschwerde kommt nur aufschiebende Wirkung zu, wenn diese von der Beschwerdeinstanz auf Antrag oder von Amtes wegen angeordnet wird.
+
 ###### § 14 Wahlbehörden
 
 <sup>1</sup> Die Stimmberechtigten wählen die
@@ -194,9 +207,11 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>5</sup> Das Vorschlagsrecht für die Kandidierenden haben die
 
-- a) korporativen[^1] Vertretungen von Handel, Industrie und Gewerbe für die Fachrichterinnen und Fachrichter des Handelsgerichts,
+- a) korporativen[^2] Vertretungen von Handel, Industrie und Gewerbe für die Fachrichterinnen und Fachrichter des Handelsgerichts,
 - b) kantonalen Arbeitnehmer- und Arbeitgeberverbände für die Fachrichterinnen und Fachrichter der Arbeitsgerichte sowie die Mitglieder der Schlichtungsstelle für Gleichstellungsfragen,
 - c) kantonalen Mieter- und Vermieterverbände für die paritätisch zu wählenden Mitglieder der Schlichtungsbehörden für Miete und Pacht.
+
+<sup>6</sup> Der Grosse Rat und der Regierungsrat können von den durch sie zu wählenden Richterinnen und Richtern vorgängig zur Wahl Auskünfte insbesondere über hängige Strafverfahren im In- und Ausland, über in- und ausländische Strafurteile, über im In- und Ausland hängige Administrativmassnahmen im Strassenverkehr, über Führerausweisentzüge und über Betreibungen verlangen. \*
 
 ###### § 15 Inpflichtnahme
 
@@ -206,7 +221,7 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 ###### § 16 Wohnsitz
 
-<sup>1</sup> Richterinnen und Richter müssen im Kanton Wohnsitz haben. Davon ausgenommen sind die Richterinnen und Richter des Justizgerichts.
+<sup>1</sup> Richterinnen und Richter müssen ab Amtsantritt für die ganze Dauer der Amtsausübung im Kanton Wohnsitz haben. Davon ausgenommen sind die Richterinnen und Richter des Justizgerichts. \*
 
 <sup>2</sup> Ausnahmen vom Wohnsitzerfordernis für nebenamtliche Richterinnen und Richter an kantonalen Gerichten und für nebenamtliche Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes bewilligt
 
@@ -253,11 +268,26 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>1</sup> Richterinnen und Richter unterlassen ausseramtliche Tätigkeiten, welche die richterliche Unabhängigkeit gefährden oder den Dienstpflichten zuwiderlaufen.
 
-<sup>2</sup> Hauptamtliche Richterinnen und Richter sowie Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, üben keine entgeltlichen Nebenbeschäftigungen aus, die zusammen mit ihrem richterlichen Pensum mehr als ein Vollpensum ergeben. Ausnahmen unterliegen der Bewilligungspflicht durch die Justizleitung. Die Tätigkeit als Anwältin oder Anwalt ist den hauptamtlichen Richterinnen und Richtern sowie den Fachrichterinnen und Fachrichtern des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, untersagt.
+<sup>2</sup> Hauptamtliche Richterinnen und Richter sowie Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, üben keine entgeltlichen Nebenbeschäftigungen aus, die zusammen mit ihrem richterlichen Pensum mehr als ein Vollpensum ergeben. Ausnahmen unterliegen der Bewilligungspflicht durch die Justizleitung. Die Tätigkeit als Anwältin oder Anwalt ist den hauptamtlichen Richterinnen und Richtern sowie den Fachrichterinnen und Fachrichtern des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, im Kanton Aargau untersagt. \*
 
-<sup>3</sup> Nebenamtliche Richterinnen und Richter dürfen vor der Abteilung des Gerichts, der sie angehören, respektive vor dem Bezirksgericht oder der Schlichtungsbehörde für Miete und Pacht, dem beziehungsweise der sie angehören, nicht als Parteivertretung auftreten. Bei Ersatzrichterinnen und Ersatzrichtern des Obergerichts gilt dieser Ausschluss für den entsprechenden Spruchkörper (Kammer einer Abteilung des Obergerichts).
+<sup>3</sup> Nebenamtliche Richterinnen und Richter dürfen vor der Abteilung des Gerichts, der sie angehören, respektive vor dem Bezirksgericht oder der Schlichtungsbehörde für Miete und Pacht, dem beziehungsweise der sie angehören, nicht als Parteivertretung auftreten. \*
 
 <sup>4</sup> Oberrichterinnen und Oberrichter im Teilpensum können auf Antrag der Justizleitung mit Zustimmung der zuständigen Kommission des Grossen Rats als Ersatzrichterinnen beziehungsweise Ersatzrichter am Obergericht eingesetzt werden. Die zuständige Kommission des Grossen Rats legt den Umfang des Einsatzes fest.
+
+###### § 24a \* e) Offenlegung der Interessenbindungen
+
+<sup>1</sup> Bei Amtsantritt informieren die Richterinnen und Richter die Justizleitung über
+
+- a) ihre berufliche Tätigkeit und ihre Arbeitgebenden,
+- b) ihre Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts.
+
+<sup>2</sup> Änderungen werden zu Beginn jedes Amtsjahres durch die Justizleitung erhoben.
+
+<sup>3</sup> Das Register über die Interessenbindungen ist öffentlich.
+
+###### § 24b \* f) Ausstand
+
+<sup>1</sup> Nebenamtliche Richterinnen und Richter treten in Verfahren in den Ausstand, in denen Anwältinnen oder Anwälte aus ihrer Kanzleigemeinschaft als Parteivertretung auftreten.
 
 ###### § 25 Aufsicht
 
@@ -270,7 +300,15 @@ Sie sind in Voll- oder Teilpensen tätig.
 <sup>4</sup> Die Amtsenthebung ist zulässig, wenn die Richterin oder der Richter
 
 - a) vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat,
-- b) die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
+- b) \* die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat,
+- c) \* wegen einer Handlung, die mit dem Richterberuf nicht vereinbar ist, strafrechtlich verurteilt worden ist, es sei denn, diese Verurteilung erscheint nicht mehr im Privatauszug aus dem Strafregister,
+- d) \* das Wohnsitzerfordernis gemäss § 16 Abs. 1 nicht mehr erfüllt.
+
+<sup>5</sup> Richterinnen und Richter haben die Justizleitung umgehend über strafrechtliche Verurteilungen zu informieren, die während der Amtsdauer erfolgen und zu einem Eintrag im Privatauszug aus dem Strafregister führen. \*
+
+<sup>6</sup> Die vom Volk gewählten nebenamtlichen Richterinnen und Richter haben der Justizleitung nach erfolgter Wahl umgehend einen Privatauszug aus dem Strafregister einzureichen. \*
+
+<sup>7</sup> Die Justizleitung kann während der Amtsdauer von den Richterinnen und Richtern Auskünfte über hängige Strafverfahren im In- und Ausland, über in- und ausländische Strafurteile, über im In- und Ausland hängige Administrativmassnahmen im Strassenverkehr, über Führerausweisentzüge und über Betreibungen verlangen. \*
 
 ###### § 26 Strafverfahren gegen Richterinnen und Richter
 
@@ -324,13 +362,15 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>2</sup> Sie ist befugt, Aufgaben an einzelne ihrer Mitglieder oder die Generalsekretärin beziehungsweise den Generalsekretär Justiz zum Entscheid zu delegieren.
 
-###### § 33 e) Generalsekretariat Justiz
+###### § 33 e) Generalsekretariat Gerichte \*
 
-<sup>1</sup> Das Generalsekretariat Justiz ist die Stabsstelle der Justizleitung. Es steht unter der Leitung der Generalsekretärin oder des Generalsekretärs Justiz.
+<sup>1</sup> Das Generalsekretariat Gerichte ist die Stabsstelle der Justizleitung. Es steht unter der Leitung der Generalsekretärin oder des Generalsekretärs Gerichte. \*
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär Justiz ist Mitglied der Justizleitung mit beratender Stimme und Antragsrecht. Sie oder er bereitet die Geschäfte der Justizleitung vor und setzt deren Beschlüsse um.
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär Gerichte ist Mitglied der Justizleitung mit beratender Stimme und Antragsrecht. Sie oder er bereitet die Geschäfte der Justizleitung vor und setzt deren Beschlüsse um. \*
 
 <sup>3</sup> Sie oder er unterstützt die Aufsichtskommission, die Geschäftsleitung des Obergerichts, die geschäftsführenden Präsidentinnen und Präsidenten des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts sowie der Bezirksgerichte und die Anwaltskommission.
+
+<sup>4</sup> Das Generalsekretariat Gerichte entscheidet über Kostenerlassgesuche betreffend rechtskräftig auferlegten Gerichtskosten. Dessen Entscheide sind mit Beschwerde beim Verwaltungsgericht anfechtbar. \*
 
 ###### § 34 Aufsichtskommission
 
@@ -338,7 +378,7 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>2</sup> Sie nimmt die Aufsicht über die Richterinnen und Richter des Obergerichts, des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts, der Schlichtungsstelle für Gleichstellungsfragen sowie der Richterinnen und Richter an den Bezirksgerichten und die obere Aufsicht über die Friedensrichterinnen und Friedensrichter sowie die Mitglieder der Schlichtungsbehörden für Miete und Pacht wahr.
 
-<sup>3</sup> Sie kann einen Verweis oder eine Ordnungsbusse als Disziplinarmassnahme aussprechen oder dem Justizgericht weitergehende Disziplinarmassnahmen beantragen.
+<sup>3</sup> Sie kann einen Verweis oder eine Ordnungsbusse als Disziplinarmassnahme aussprechen oder der Justizleitung zuhanden des Justizgerichts weitergehende Disziplinarmassnahmen beantragen. \*
 
 ###### § 35 Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten
 
@@ -356,7 +396,7 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 ###### § 37 b) Aufgaben
 
-<sup>1</sup> Die Geschäftsleitung des Obergerichts und die geschäftsführenden Präsidentinnen und Präsidenten des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts und der Bezirksgerichte sind verantwortlich für den einwandfreien Betrieb jener Justizbehörde, der sie vorstehen. Sie koordinieren ihre Tätigkeit mit der Justizleitung.
+<sup>1</sup> Die Geschäftsleitung des Obergerichts und die geschäftsführenden Präsidentinnen und Präsidenten des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts und der Bezirksgerichte sind verantwortlich für den einwandfreien Betrieb jenes Gerichts, dem sie vorstehen. Sie koordinieren ihre Tätigkeit mit der Justizleitung. \*
 
 <sup>2</sup> Sie sorgen insbesondere für
 
@@ -377,9 +417,9 @@ Sie sind in Voll- oder Teilpensen tätig.
 - b) über Beschwerden gegen Disziplinarentscheide der Aufsichtskommission,
 - c) Disziplinarfälle, die ihm von der Justizleitung oder der zuständigen Kommission des Grossen Rats unterbreitet werden,
 - d) Disziplinarfälle von Mitgliedern der Anwaltskommission,
-- e) über Ausstandsbegehren gegen eine Abteilung des Obergerichts in ihrer Mehrheit oder Gesamtheit,
+- e) \* über Beschwerden gegen Entscheide des Obergerichts betreffend Ausstandsbegehren, soweit der Weiterzug an das Bundesgericht einen Entscheid einer kantonalen Rechtsmittelinstanz voraussetzt,
 - f) über Beschwerden gegen Entscheide der Justizleitung, soweit diese gemäss Art. 29a der Bundesverfassung anfechtbar sind,
-- g) über Beschwerden gegen Entscheide über die Abgangsentschädigung gemäss § 19.
+- g) \* über Beschwerden gegen Entscheide betreffend Abgangsentschädigung gemäss § 19.
 
 <sup>2</sup> Wegen Rechtsverweigerung oder Rechtsverzögerung der Justizleitung kann jederzeit beim Justizgericht Beschwerde geführt werden.
 
@@ -447,6 +487,8 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>1</sup> Friedensrichterinnen und Friedensrichter desselben Kreises vertreten sich gegenseitig. Ist dies nicht möglich, bestimmt deren Aufsichtsperson eine Friedensrichterin oder einen Friedensrichter aus einem anderen Kreis des Bezirks.
 
+<sup>2</sup> Ist eine Stellvertretung durch eine Friedensrichterin oder einen Friedensrichter aus einem anderen Kreis des Bezirks nicht möglich, bestimmt die Justizleitung eine Friedensrichterin oder einen Friedensrichter aus einem anderen Bezirk. \*
+
 ###### § 46 Verhandlungsraum
 
 <sup>1</sup> Die Gemeinden des Kreises haben für die Verhandlungen unentgeltlich einen geeigneten Raum zur Verfügung zu stellen.
@@ -460,6 +502,8 @@ Sie sind in Voll- oder Teilpensen tätig.
 ###### § 48 Stellvertretung
 
 <sup>1</sup> Präsidentinnen und Präsidenten vertreten sich gegenseitig im ganzen Kanton.
+
+<sup>2</sup> Die Justizleitung kann einer Schlichtungsbehörde für Miete und Pacht bei ausserordentlicher Geschäftslast oder bei Ausstand mehrerer ihrer Mitglieder zusätzliche Schlichterinnen und Schlichter aus Schlichtungsbehörden für Miete und Pacht anderer Bezirke zuweisen. \*
 
 #### 2.2.2.3. Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten
 
@@ -483,7 +527,7 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>1</sup> Bezirksrichterinnen und Bezirksrichter desselben Gerichts vertreten sich gegenseitig.
 
-<sup>2</sup> Die Justizleitung kann bei ausserordentlicher Geschäftslast an einem Gericht oder bei Ausstand mehrerer Richterinnen und Richter diesem Gericht zusätzliche Richterinnen und Richter anderer Bezirksgerichte zuweisen.
+<sup>2</sup> Die Justizleitung kann einem Bezirksgericht bei ausserordentlicher Geschäftslast oder bei Ausstand mehrerer oder sämtlicher seiner Richterinnen und Richter beziehungsweise seiner Gerichtsschreiberinnen und Gerichtsschreiber zusätzliche Richterinnen und Richter beziehungsweise Gerichtsschreiberinnen und Gerichtsschreiber anderer Bezirksgerichte zuweisen. \*
 
 ###### § 52 Zivil- und Strafgericht
 
@@ -521,10 +565,10 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 ###### § 57 Zuständigkeit
 
-<sup>1</sup> Die Schlichtungsstelle für Gleichstellungsfragen ist zuständig für Streitigkeiten gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^2] aus
+<sup>1</sup> Die Schlichtungsstelle für Gleichstellungsfragen ist zuständig für Streitigkeiten gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^3] aus
 
 - a) privatrechtlichen Arbeitsverhältnissen, wenn im Kanton ein Gerichtsstand gegeben ist,
-- b) öffentlichrechtlichen Arbeitsverhältnissen der Gemeinden sowie öffentlichrechtlicher Körperschaften und Anstalten, wenn diese nicht dem Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^3] oder dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^4] unterstellt sind.
+- b) öffentlichrechtlichen Arbeitsverhältnissen der Gemeinden sowie öffentlichrechtlicher Körperschaften und Anstalten, wenn diese nicht dem Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^4] oder dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^5] unterstellt sind.
 
 <sup>2</sup> Sie ist als eigenständige Behörde administrativ dem Spezialverwaltungsgericht angegliedert.
 
@@ -639,15 +683,74 @@ i.V. Ommerli
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2013 | Erlass | Erstfassung | 2012/5-02 |
 | 15.12.2015 | 01.07.2016 | § 65 Abs. 1<sup>bis</sup> | eingefügt | 2016/3-14 |
+| 17.09.2019 | 01.04.2020 | § 8 Abs. 3 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 11 Abs. 2, lit. c) | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 11 Abs. 2, lit. d) | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 11 Abs. 3, lit. e) | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 13 Abs. 9 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 13a | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 14 Abs. 6 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 16 Abs. 1 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 24 Abs. 2 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 24 Abs. 3 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 24a | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 24b | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 25 Abs. 4, lit. b) | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 25 Abs. 4, lit. c) | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 25 Abs. 4, lit. d) | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 25 Abs. 5 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 25 Abs. 6 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 25 Abs. 7 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 33 | Titel geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 33 Abs. 1 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 33 Abs. 2 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 33 Abs. 4 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 34 Abs. 3 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 37 Abs. 1 | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 38 Abs. 1, lit. e) | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 38 Abs. 1, lit. g) | geändert | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 45 Abs. 2 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 48 Abs. 2 | eingefügt | 2010/1-06 |
+| 17.09.2019 | 01.04.2020 | § 51 Abs. 2 | geändert | 2010/1-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2013 | Erstfassung | 2012/5-02 |
+| § 8 Abs. 3 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 11 Abs. 2, lit. c) | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 11 Abs. 2, lit. d) | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 11 Abs. 3, lit. e) | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 13 Abs. 9 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 13a | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 14 Abs. 6 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 16 Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 24 Abs. 2 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 24 Abs. 3 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 24a | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 24b | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 25 Abs. 4, lit. b) | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 25 Abs. 4, lit. c) | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 25 Abs. 4, lit. d) | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 25 Abs. 5 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 25 Abs. 6 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 25 Abs. 7 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 33 | 17.09.2019 | 01.04.2020 | Titel geändert | 2010/1-06 |
+| § 33 Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 33 Abs. 2 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 33 Abs. 4 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 34 Abs. 3 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 37 Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 38 Abs. 1, lit. e) | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 38 Abs. 1, lit. g) | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
+| § 45 Abs. 2 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 48 Abs. 2 | 17.09.2019 | 01.04.2020 | eingefügt | 2010/1-06 |
+| § 51 Abs. 2 | 17.09.2019 | 01.04.2020 | geändert | 2010/1-06 |
 | § 65 Abs. 1<sup>bis</sup> | 15.12.2015 | 01.07.2016 | eingefügt | 2016/3-14 |
 
-[^1]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^2]: SR 151.1
-[^3]: SAR 165.100
-[^4]: SAR 411.200
+[^1]: SAR 131.100
+[^2]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^3]: SR 151.1
+[^4]: SAR 165.100
+[^5]: SAR 411.200
