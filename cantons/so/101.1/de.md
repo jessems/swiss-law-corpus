@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.1"
 title: "Notverordnung über die Überbrückungshilfe für Selbstständigerwerbende infolge der Corona-Pandemie"
 lang: "de"
-version: "2020-03-23"
-source: "https://www.lexfind.ch/tolv/184204/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32348"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Notverordnung über die
 Überbrückungshilfe für
 Selbstständigerwerbende infolge der
 Corona-Pandemie
-Vom 23. März 2020 (Stand 23. März 2020)
+Vom 23. März 2020 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV)
-vom 8. Juni 19861)
+gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn
+(KV) vom 8. Juni 19861)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -29,18 +29,21 @@ Diese Verordnung stellt Mittel für Selbstständigerwerbende zur Verfügung, dam
 der Massnahmen zur Bekämpfung des Coronavirus (COVID-19) eingetreten ist und die sie bis zum Erhalt anderweitiger Finanzhilfen nicht selbstständig zu bewältigen vermögen.
 § 2
 Verhältnis zu den Massnahmen des Bundes
-1
 Beiträge gemäss dieser Notverordnung werden in Ergänzung zu den vom
 Bund beschlossenen oder in Aussicht gestellten Massnahmen gewährt.
+
+1
+
 § 3
 Form
-1
 Die Mittel werden in Form eines Überbrückungsfonds in der Höhe von
 10 Millionen Franken zur Verfügung gestellt, welcher durch den Kanton
 alimentiert wird. Überschüssige Mittel fallen zurück in die Staatskasse.
 2
 Die Gemeinden können zusätzliche Mittel in den Überbrückungsfonds
 einbezahlen.
+1
+
 § 4
 Zuständigkeiten
 1
@@ -64,8 +67,6 @@ GS 2020, 7
 1
 
 101.1
-3
-
 Die Oberämter werden von folgenden Behörden unterstützt:
 a)
 vom Steueramt durch das Bereitstellen der nötigen Zugriffe auf die
@@ -77,6 +78,7 @@ Gewährleisten einer raschen Auszahlung der Überbrückungshilfen.
 Die Oberämter, das Departement des Innern, das Steueramt und das Amt
 für Finanzen können sämtliche Personendaten, einschliesslich besonders
 schützenswerter Personendaten, bearbeiten, die sie zur Erfüllung der Aufgaben gemäss dieser Notverordnung benötigen.
+3
 
 2. Verfahren
 § 5
@@ -94,24 +96,25 @@ den Oberämtern sind nach Voranmeldung und unter Einhaltung der
 Schutzvorschriften gegen COVID-19 möglich.
 § 6
 Voraussetzungen für die Beitragsgewährung
-1
 Beiträge sollen Selbstständigerwerbende gemäss Artikel 12 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)
 vom 6. Oktober 20001) erhalten, die:
 a)
 ihren Betrieb aufgrund der vom Bund zur Bekämpfung des COVID19 beschlossenen Massnahmen ganz oder teilweise schliessen mussten oder ihre Aufträge innert weniger Tage ganz oder teilweise verloren haben;
-b)
+b)*
 mit ihrem Betrieb ein jährliches Einkommen von mindestens
-20'000 Franken erzielten;
+15'000 Franken erzielten;
 c)
 über kein jährliches Erwerbseinkommen aus unselbstständiger
 Haupt- oder Nebenerwerbstätigkeit verfügen oder Ersatzeinkommen erhalten, welches 30'000 Franken übersteigt;
 d)
 weniger als 20'000 Franken liquide Mittel zur Verfügung haben;
 e)
-bis am 31. Dezember 2019 das ordentliche AHV-Alter noch nicht erreicht haben;
+bis am 31. Dezember 2019 das ordentliche AHV-Alter noch nicht
+erreicht haben;
 f)
 ihren zivilrechtlichen Wohnsitz und ihren Geschäftssitz im Kanton
 Solothurn verzeichnen.
+1
 
 1)
 
@@ -120,8 +123,6 @@ Solothurn verzeichnen.
 SR 830.1.
 
 101.1
-2
-
 Lebt die gesuchstellende Person in einer Ehegemeinschaft oder in einer
 eingetragenen Partnerschaft, so soll sie Beiträge nur erhalten, wenn:
 a)
@@ -133,8 +134,10 @@ weniger als 25'000 Franken liquide Mittel zur Verfügung stehen.
 3
 Die Voraussetzungen werden anhand der letzten verfügbaren Steuerdaten sowie der einverlangten Gesuchsunterlagen geprüft. Es findet grundsätzlich keine Korrespondenz statt.
 4
-Die gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse offenzulegen. Mit der Gesuchseinreichung stimmt sie zu, dass ihre
-Steuerdaten eingesehen werden.
+Die gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse offenzulegen. Mit der Gesuchseinreichung stimmt sie zu, dass
+ihre Steuerdaten eingesehen werden.
+2
+
 § 7
 Gewährung von Beiträgen
 1
@@ -162,12 +165,52 @@ sofern an die Beitragsgewährung geknüpfte Auflagen und Bedingungen schwerwiege
 3. Schlussbestimmungen
 § 9
 Befristung
-1
 Die Notverordnung gilt längstens bis zum 23. März 2021.
+
+1
+
 RRB Nr. 2020/432 vom 23. März 2020.
 Inkrafttreten am 23. März 2020.
 Die Notverordnung gilt längstens bis zum 23. März 2021.
 Publiziert im Amtsblatt vom 27. März 2020.
-Vom Kantonsrat genehmigt am ... (KRB Nr. ...)
+Vom Kantonsrat genehmigt am 5. Mai 2020 (KRB Nr. RG 0042a/2020)
 
 3
+
+101.1
+* Änderungstabelle - Nach Beschluss
+Beschluss
+01.04.2020
+
+4
+
+Inkrafttreten
+01.04.2020
+
+Element
+§ 6 Abs. 1, b)
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2020, 11
+
+101.1
+* Änderungstabelle - Nach Artikel
+Element
+§ 6 Abs. 1, b)
+
+Beschluss
+01.04.2020
+
+Inkrafttreten
+01.04.2020
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2020, 11
+
+5
