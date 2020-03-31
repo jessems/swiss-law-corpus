@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183085/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. Januar 2019)
+Vom 19. Dezember 2017 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
@@ -141,9 +141,8 @@ Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das
 Amt für Industrielle Betriebe;
 d.
 Bereich Immobilien: umfassend das Hochbauamt;
-e.
-Bereich Raumentwicklung und Baubewilligung, umfassend das Amt für
-Raumplanung und das Bauinspektorat.
+e. * Bereich Raumentwicklung: umfassend das Amt für Raumplanung;
+f. * Bereich Baubewilligung: umfassend das Bauinspektorat.
 § 8
 Bildungs-, Kultur- und Sportdirektion (BKSD)
 1
@@ -441,6 +440,26 @@ aufgehoben
 
 GS 2018.075
 
+18.02.2020
+
+01.04.2020
+
+§ 7 Abs. 2, lit. e.
+
+geändert
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 7 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2020.017
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -499,6 +518,26 @@ GS 2018.027
 geändert
 
 GS 2018.027
+
+§ 7 Abs. 2, lit. e.
+
+18.02.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.017
+
+§ 7 Abs. 2, lit. f.
+
+18.02.2020
+
+01.04.2020
+
+eingefügt
+
+GS 2020.017
 
 § 8 Abs. 1, lit. b.
 
