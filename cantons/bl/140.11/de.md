@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2584/show_as_json"
+version: "2020-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.01.2019)
+Vom 19.12.2017 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -96,7 +96,8 @@ beschliesst:
 - b. \* Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
 - c. Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das Amt für Industrielle Betriebe;
 - d. Bereich Immobilien: umfassend das Hochbauamt;
-- e. Bereich Raumentwicklung und Baubewilligung, umfassend das Amt für Raumplanung und das Bauinspektorat.
+- e. \* Bereich Raumentwicklung: umfassend das Amt für Raumplanung;
+- f. \* Bereich Baubewilligung: umfassend das Bauinspektorat.
 
 ###### § 8 Bildungs-, Kultur- und Sportdirektion (BKSD)
 
@@ -181,6 +182,8 @@ GS 2017.086
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. g. | geändert | GS 2018.048 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. h. | geändert | GS 2018.048 |
 | 27.11.2018 | 01.01.2019 | § 10 Abs. 2 | aufgehoben | GS 2018.075 |
+| 18.02.2020 | 01.04.2020 | § 7 Abs. 2, Bst. e. | geändert | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 7 Abs. 2, Bst. f. | eingefügt | GS 2020.017 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -190,6 +193,8 @@ GS 2017.086
 | § 1 Abs. 2, Bst. d. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
 | § 7 Abs. 1, Bst. h. | 10.04.2018 | 01.01.2019 | aufgehoben | GS 2018.027 |
 | § 7 Abs. 2, Bst. b. | 10.04.2018 | 01.01.2019 | geändert | GS 2018.027 |
+| § 7 Abs. 2, Bst. e. | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
+| § 7 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
 | § 8 Abs. 1, Bst. b. | 10.04.2018 | 01.07.2018 | aufgehoben | GS 2018.026 |
 | § 8 Abs. 1, Bst. f. | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 10 Abs. 1, Bst. a<sup>bis</sup>. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
