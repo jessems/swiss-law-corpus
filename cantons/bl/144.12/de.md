@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2588/show_as_json"
+version: "2020-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Bau- und Umweltschutzdirektion
 
-Vom 23.10.2018 (Stand 01.01.2019)
+Vom 23.10.2018 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -114,7 +114,7 @@ beschliesst:
 - c. Abteilung Wirtschaft und Finanzen;
 - d. Abteilung Personal;
 - e. Abteilung Informatik;
-- f. Abteilung öffentlicher Verkehr;
+- f. \* …
 - g. Zentrale Beschaffungsstelle;
 - h. Sekretariat der Direktionsvorsteherin oder des Direktionsvorstehers;
 - i. administrativ zugeordnetes Aktuariat der Baurekurskommission.
@@ -132,7 +132,7 @@ beschliesst:
 - e. das Controlling, die Bearbeitung von Sachdossiers und Unterstützung der Direktion sowie der Dienststellen in volks-, betriebswirtschaftlichen und finanziellen Bereichen, die zentrale Führung des Rechnungswesens der gesamten Direktion und die Erarbeitung des kantonalen Investitionsprogramms;
 - f. die Koordination, Bearbeitung von Sachdossiers und Unterstützung der Direktion sowie der Dienststellen im Personalwesen, soweit die Aufgaben nicht vom Dienstleistungszentrum in der Finanz- und Kirchendirektion wahrgenommen werden, die Koordination im Berufsbildungswesen und der Geschäftsverkehr mit dem Personalamt des Kantons;
 - g. die Beschaffung, Wartung, Weiterentwicklung und Projektierung der direktionsinternen Fachapplikationen, soweit dies nicht von der Zentralen Informatik der Finanz- und Kirchendirektion wahrgenommen wird, die Kundenvertretung gegenüber der Zentralen Informatik, die Verantwortlichkeit für die Verfügbarkeit und die Qualitätssicherung der Geobasisdaten in der Direktion und deren Einspielung ins kantonale GeoDataWarehouse;
-- h. die Bearbeitung sämtlicher kantonaler Aufgaben im Bereich des öffentlichen Verkehrs und zu dessen Förderung mit dem Ziel, die Erschliessung des Kantonsgebiets und den Anschluss an ausserkantonales Territorium mit einem attraktiven öffentlichen Verkehrsmittel zu sichern und eine umweltgerechte, volkswirtschaftlich optimale Verkehrsordnung anzustreben; vorbehalten sind sämtliche baulichen Aufgaben im Bereich des öffentlichen Verkehrs;
+- h. \* …
 - i. umfassende Beratung, Unterstützung und Mitwirkung in allen Phasen des Beschaffungsprozesses der Direktion sowie der anderen Direktionen der kantonalen Verwaltung, insbesondere in der Entwicklung, Überwachung und Durchführung der Prozessabläufe in der kantonalen Verwaltung.
 
 <sup>3</sup> Dem nur administrativ der Direktion zugeordneten Aktuariat der Baurekurskommission obliegen namentlich die Beschwerdeinstruktion zuhanden der Baurekurskommission, deren Beratung, die Redaktion von Verfügungen und Entscheiden und die Vertretung der Baurekurskommission vor weiteren Rechtsmittelinstanzen, sofern sie abweichend von ihrer Vorinstanz entschieden hat.
@@ -191,13 +191,14 @@ beschliesst:
 - c. Kantonsplanung;
 - d. Ortsplanung;
 - e. Kantonale Denkmalpflege;
-- f. Lärmschutz.
+- f. \* Lärmschutz;
+- g. \* Abteilung öffentlicher Verkehr.
 
 <sup>3</sup> Die funktionalen Einheiten sind zugleich die Fachstellen im Sinne der Bundesgesetzgebung über die Raumplanung, die Fuss- und Wanderwege, den Natur- und Heimatschutz bezüglich Denkmalpflege sowie den Lärmschutz.
 
 ###### § 16 Aufgaben
 
-<sup>1</sup> Das Amt für Raumplanung erfüllt die Aufgaben, die der Direktion auf den Gebieten der Raumplanung, der Denkmal-, Ortsbildpflege sowie des Lärmschutzes zugewiesen sind.
+<sup>1</sup> Das Amt für Raumplanung erfüllt die Aufgaben, die der Direktion auf den Gebieten der Raumplanung, des öffentlichen Verkehrs, der Denkmal-, Ortsbildpflege sowie des Lärmschutzes zugewiesen sind. \*
 
 <sup>2</sup> Der Fachbereich des Amts für Raumplanung als Dienstleistungsbetrieb umfasst namentlich folgende Aufgaben:
 
@@ -206,7 +207,8 @@ beschliesst:
 - c. Bearbeitung, Koordination und Prüfung von Bauvorschriften und Nutzungsplänen einschliesslich Einsprachen- und Beschwerdebehandlungen sowie Antragstellung zu Handen des Regierungsrats; Mitwirkung an grenzüberschreitender Zusammenarbeit, insbesondere an strategischer Raumentwicklung, im Rahmen der grenzüberschreitenden Organisationen und Gremien in Absprache mit der Direktion;
 - d. Behandlung weiterer raumplanerischer Aufgaben im Interesse oder Auftrag der Gemeinden und der Regionen;
 - e. Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Pflege von Kulturdenkmälern sowie zur Erhaltung und Förderung von Ortsbildern;
-- f. Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den Bereichen Strassenverkehrslärm, Eisenbahn- und Fluglärm, Industrie- und Gewerbelärm, Schiesslärm, Erschütterungen sowie Lärmarten ohne Grenzwerte und Veranstaltungslärm (inkl. Laser).
+- f. \* Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den Bereichen Strassenverkehrslärm, Eisenbahn- und Fluglärm, Industrie- und Gewerbelärm, Schiesslärm, Erschütterungen sowie Lärmarten ohne Grenzwerte und Veranstaltungslärm (inkl. Laser);
+- g. \* die Bearbeitung sämtlicher kantonaler Aufgaben im Bereich des öffentlichen Verkehrs und zu dessen Förderung mit dem Ziel, die Erschliessung des Kantonsgebiets und den Anschluss an ausserkantonales Territorium mit einem attraktiven öffentlichen Verkehrsmittel zu sichern und eine umweltgerechte, volkswirtschaftlich optimale Verkehrsordnung anzustreben; vorbehalten sind sämtliche baulichen Aufgaben im Bereich des öffentlichen Verkehrs.
 
 <sup>3</sup> Der Fachbereich des Amts für Raumplanung als Kompetenzzentrum umfasst namentlich folgende Aufgaben:
 
@@ -379,12 +381,26 @@ GS 2018.067
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 23.10.2018 | 01.01.2019 | Erlass | Erstfassung | GS 2018.067 |
+| 18.02.2020 | 01.04.2020 | § 10 Abs. 2, Bst. f. | aufgehoben | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 11 Abs. 2, Bst. h. | aufgehoben | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 15 Abs. 2, Bst. f. | geändert | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 15 Abs. 2, Bst. g. | eingefügt | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 16 Abs. 1 | geändert | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 16 Abs. 2, Bst. f. | geändert | GS 2020.017 |
+| 18.02.2020 | 01.04.2020 | § 16 Abs. 2, Bst. g. | eingefügt | GS 2020.017 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.10.2018 | 01.01.2019 | Erstfassung | GS 2018.067 |
+| § 10 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | aufgehoben | GS 2020.017 |
+| § 11 Abs. 2, Bst. h. | 18.02.2020 | 01.04.2020 | aufgehoben | GS 2020.017 |
+| § 15 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
+| § 15 Abs. 2, Bst. g. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
+| § 16 Abs. 1 | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
+| § 16 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
+| § 16 Abs. 2, Bst. g. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
 
 [^1]: SGS 140
 [^2]: SGS 140.11
