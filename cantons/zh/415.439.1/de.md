@@ -1,38 +1,58 @@
 ---
 jurisdiction: "ZH"
 number: "415.439.1"
-title: "Gebührenordnung für das Institut für Medizinische Genetik der Universität Zürich"
+title: "Gebührenverordnung für das Institut für Medizinische Genetik der Universität Zürich"
 lang: "de"
-version: "1995-04-01"
-source: "https://www.lexfind.ch/tolv/129127/de"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/415.439.1-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22997"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-415.439.1
-Gebührenordnung
-für das Institut für Medizinische Genetik
-der Universität Zürich
-(vom 29. März 1995)1
-Der Regierungsrat beschliesst:
-§ 1. 1 Das Institut für Medizinische Genetik führt genetische Laboruntersuchungen durch. Für die Untersuchungen werden Gebühren erhoben, deren Höhe sich nach dem Tarif der jeweils gültigen eidgenössischen Analysenliste2 des Bundesamts für Sozialversicherung, Kapitel
-6, Genetik, bestimmt.
-2 Der Betrag der Gebühr errechnet sich durch Multiplikation mit
-dem jeweils gültigen, vom Bundesamt für Sozialversicherung festgelegten Taxpunktwert (1 Taxpunkt Fr. 1, Stand 15. März 1995).
-§ 2. Pro Patient und Auftrag wird eine Bearbeitungsgebühr von
-12 Taxpunkten erhoben.
-§ 3. Die Rechnungen werden dem Patienten respektive dem auftraggebenden Arzt oder Spital gestellt. Eine direkte Rechnungsstellung an Versicherung oder Krankenkasse erfolgt in der Regel nicht.
-§ 4. Die Bedingungen für Untersuchungen im Rahmen von wissenschaftlichen Studien und Forschungsprojekten werden vom Institut
-besonders geregelt.
-§ 5. 1 Die Gebührenordnung tritt am 1. April 1995 in Kraft.
-2 Auf den gleichen Zeitpunkt wird die Gebührenordnung des Instituts für Genetische Medizin vom 21. Dezember 1988 aufgehoben.
+Gebührenverordnung für das Institut für Medizinische Genetik der Universität Zürich
 
-1
-2
+(vom 16. Dezember 2019)[^1][^2]
 
-OS 53, 135.
-SR 832.141.21.
+Der Universitätsrat beschliesst:
 
-1.4.00 - 28
+###### § 1 Grundsatz
 
-1
+Das Institut für Medizinische Genetik der Universität Zürich erhebt für seine Dienstleistungen Gebühren.
+
+###### § 2 Laboranalysen
+
+<sup>1</sup> Die Gebühren für genetische Laboruntersuchungen richten sich nach dem Tarif der jeweils gültigen eidgenössischen Analysenliste, insbesondere Kapitel 2, Genetik.
+
+<sup>2</sup> Die Höhe der Gebühr errechnet sich durch Multiplikation mit dem jeweils gemäss der eidgenössischen Analysenliste gültigen Taxpunktwert.
+
+<sup>3</sup> Die Gebühren für Analysen, die nicht in der Analysenliste aufgeführt sind, werden vom Institut für Medizinische Genetik marktkonform festgelegt.
+
+###### § 3 Ärztliche Leistungen
+
+<sup>1</sup> Die Gebühren für die im Rahmen der genetischen Sprechstunde durchgeführten ärztlichen Leistungen für Patientinnen oder Patienten bestimmen sich nach der jeweils gültigen Tarifstruktur TARMED.
+
+<sup>2</sup> Die Höhe der Gebühr errechnet sich durch Multiplikation mit dem jeweils im Kanton Zürich gültigen Taxpunktwert.
+
+<sup>3</sup> Für ärztliche Leistungen bei Patientinnen und Patienten ohne Wohnsitz in der Schweiz kann das Institut für Medizinische Genetik Pauschalen festlegen.
+
+###### § 4 Besondere Untersuchungen
+
+<sup>1</sup> Für Untersuchungen im Rahmen von institutsinternen wissenschaftlichen Studien oder Forschungsprojekten werden keine Gebühren erhoben.
+
+<sup>2</sup> Abs. 1 gilt nicht, wenn Daten aus diagnostischen Untersuchungen zu Studien- oder Forschungszwecken weiterverwendet werden.
+
+###### § 5 Rechnungstellung
+
+<sup>1</sup> Analysenrechnungen werden grundsätzlich den Patientinnen und Patienten oder bei stationären Aufenthalten dem auftraggebenden Spital gestellt. Vorbehalten bleibt die Rechnungstellung an die zuweisende Ärztin oder den zuweisenden Arzt oder die zuweisende Institution bei deren entsprechenden Anweisung.
+
+<sup>2</sup> Rechnungen für ambulante ärztliche Leistungen werden den Patientinnen und Patienten gestellt, für stationäre Konsile dem jeweiligen Spital.
+
+<sup>3</sup> Bei vorliegender Kostengutsprache erfolgt die Rechnungstellung wenn möglich direkt an die Krankenkasse, bei Vorliegen einer Verfügung der zuständigen IV-Stelle oder Sozialbehörde an die verfügende Instanz.
+
+<sup>4</sup> Das Institut für Medizinische Genetik kann die Durchführung von Analysen und ärztlichen Leistungen von einer Kostengutsprache oder von einer Vorauszahlung abhängig machen.
+
+<sup>5</sup> Allfällig anfallende Mehrwertsteuer wird erhoben.
+
+[^1]: OS 75, 169; Begründung siehe ABl 2020-01-10.
+[^2]: Inkrafttreten: 1. April 2020.
