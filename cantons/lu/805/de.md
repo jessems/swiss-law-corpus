@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/59071/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Verordnung
 über die universitären Medizinalberufe
-vom 28. April 2009 (Stand 1. November 2019)
+vom 28. April 2009 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -28,8 +28,7 @@ Geltungsbereich
 Die Verordnung regelt
 a.
 die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) bei den universitären Medizinalberufen,
-b.
-die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben,
+b. * die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben,
 c.
 die Stellvertretung und die Assistenz,
 d.
@@ -74,8 +73,8 @@ der Veterinärdienst4 bei Tierärztinnen und -ärzten.
 Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten
 Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 20055 zuständig. Sie meldet dem
 Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug
-und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere
-jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. *
+und jede Änderung der Bewilligung zur fachlich eigenverantwortlichen Berufsausübung,
+insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. *
 1
 
 3
@@ -92,13 +91,10 @@ der Dienststelle Gesundheit und Sport in den Berufen gemäss § 3 Absatz 1a,
 b.
 dem Veterinärdienst im Beruf gemäss § 3 Absatz 1b.
 2
-Dem Gesuch sind beizufügen:
-a.
-das entsprechende Diplom, bei Ärztinnen und Ärzten sowie Chiropraktorinnen
-und Chiropraktoren zudem die Weiterbildungstitel,
-b.
-ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des
-Herkunftsstaates,
+Dem Gesuch sind beizufügen: *
+a. * der Nachweis des entsprechenden Diploms, bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren zudem der
+Nachweis der Weiterbildungstitel,
+b. * ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates.
 1
 
 3
@@ -120,11 +116,10 @@ Nr. 805
 
 3
 
-c.
-
-Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere,
-gleichwertige Sicherheiten. Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
+c. * …
+Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 3
+
 Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die
 Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006 7 einzureichen.
 4
@@ -136,7 +131,7 @@ Die zuständige Dienststelle gemäss Absatz 1 kann weitere Unterlagen verlangen.
 Kantonale Aufsichtsbehörden
 
 Die zuständige Dienststelle8 gemäss § 3 Absatz 1 beaufsichtigt Personen, die im
-Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
+Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben. *
 1
 
 § 6
@@ -158,14 +153,13 @@ theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich vora
 4
 
 Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die
-universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich selbständigen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen.
-Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 10
-über die Bezeichnung von öffentlichen Apotheken. *
+universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich eigenverantwortlichen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April
+200910 über die Bezeichnung von öffentlichen Apotheken. *
 
 § 7*
 
 Meldepflichten
-Aufnahme, Verlegung und Einstellung der fachlich selbständigen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 3 Absatz 1 umgehend zu melden. *
+Aufnahme, Verlegung und Einstellung der fachlich eigenverantwortlichen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 3 Absatz 1 umgehend zu melden. *
 1
 
 7
@@ -187,13 +181,16 @@ Nr. 805
 2
 
 Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern
-selbständig ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
+in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der zuständigen
+Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie
+der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. *
 3
 
 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
 während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der
-Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der
-Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 201211 festgelegt ist.
+Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen
+sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012 11 festgelegt ist. *
 4
 
 Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren
@@ -369,7 +366,7 @@ der Übertragung von Krankheiten durch Tiere auf den Menschen vor und tragen zur
 § 16
 
 Stellvertretung *
-Zur Stellvertretung wird zugelassen, wer die Voraussetzungen zur fachlich selbständigen Tätigkeit im betreffenden universitären Medizinalberuf erfüllt. *
+Zur Stellvertretung wird zugelassen, wer die Voraussetzungen zur fachlich eigenverantwortlichen Tätigkeit im betreffenden universitären Medizinalberuf erfüllt. *
 1
 
 2
@@ -535,17 +532,28 @@ Nr. 805
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1, b.
 § 3 Abs. 1
+§ 3 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
 § 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2, a.
+§ 4 Abs. 2, b.
+§ 4 Abs. 2, c.
+§ 5 Abs. 1
 §6
 §6
 § 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 4
+§ 6 Abs. 4
 §7
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
 § 7a
 § 7a Abs. 1
 § 8 Abs. 1
@@ -557,6 +565,7 @@ Erlass
 § 13 Abs. 3
 § 14 Abs. 1bis
 § 16
+§ 16 Abs. 1
 § 16 Abs. 1
 § 16 Abs. 2
 § 16 Abs. 2, a.
@@ -582,21 +591,31 @@ Erlass
 § 18 Abs. 1, f.
 § 18 Abs. 1, g.
 § 19 Abs. 2
-§ 20 Abs. 1
 
 Beschlussdatum
 28.04.2009
+03.03.2020
 18.01.2011
 29.10.2013
+03.03.2020
 18.01.2011
 18.01.2011
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
 16.03.2012
 23.02.2016
 16.03.2012
 23.02.2016
 23.02.2016
+03.03.2020
 29.10.2013
 23.02.2016
+03.03.2020
+03.03.2020
+03.03.2020
 23.02.2016
 11.04.2017
 23.02.2016
@@ -609,6 +628,7 @@ Beschlussdatum
 11.04.2017
 23.02.2016
 23.02.2016
+03.03.2020
 23.02.2016
 23.02.2016
 23.02.2016
@@ -633,21 +653,31 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 17.06.2016
-23.02.2016
 
 Inkrafttreten
 01.06.2009
+01.04.2020
 01.02.2011
 01.12.2013
+01.04.2020
 01.02.2011
 01.02.2011
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.05.2012
 01.04.2016
 01.05.2012
 01.04.2016
 01.04.2016
+01.04.2020
 01.12.2013
 01.04.2016
+01.04.2020
+01.04.2020
+01.04.2020
 01.04.2016
 01.05.2017
 01.04.2016
@@ -660,6 +690,7 @@ Inkrafttreten
 01.05.2017
 01.04.2016
 01.04.2016
+01.04.2020
 01.04.2016
 01.04.2016
 01.04.2016
@@ -684,7 +715,6 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.07.2016
-01.04.2016
 
 Änderung
 Erstfassung
@@ -692,6 +722,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 Titel geändert
 Titel geändert
 eingefügt
@@ -699,6 +736,10 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -710,6 +751,7 @@ geändert
 geändert
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -734,22 +776,32 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 
 Fundstelle G
 G 2009 89
+G 2020-015
 G 2011 34
 G 2013 570
+G 2020-015
 G 2011 34
 G 2011 34
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
 G 2012 83
 G 2016 12
 G 2012 83
 G 2016 12
 G 2016 12
+G 2020-015
 G 2013 570
 G 2016 12
+G 2020-015
+G 2020-015
+G 2020-015
 G 2016 12
 G 2017-054
 G 2016 12
@@ -762,6 +814,7 @@ G 2016 12
 G 2017-054
 G 2016 12
 G 2016 12
+G 2020-015
 G 2016 12
 G 2016 12
 G 2016 12
@@ -786,11 +839,27 @@ G 2016 12
 G 2016 12
 G 2016 12
 G 2016 112
-G 2016 12
 
 12
+Element
+§ 20 Abs. 1
 
 Nr. 805
+Beschlussdatum
+23.02.2016
+
+Inkrafttreten
+01.04.2016
+
+Änderung
+geändert
+
+Fundstelle G
+G 2016 12
+
+Nr. 805
+
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -843,6 +912,17 @@ Beschlussdatum
 11.04.2017
 15.10.2019
 15.10.2019
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
 
 Inkrafttreten
 01.06.2009
@@ -894,6 +974,17 @@ Inkrafttreten
 01.05.2017
 01.11.2019
 01.11.2019
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 Erlass
@@ -945,6 +1036,17 @@ Erlass
 § 14 Abs. 1bis
 § 17 Abs. 2
 § 17 Abs. 3, a.
+§ 1 Abs. 1, b.
+§ 3 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 2, a.
+§ 4 Abs. 2, b.
+§ 4 Abs. 2, c.
+§ 5 Abs. 1
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
 
 Änderung
 Erstfassung
@@ -994,6 +1096,17 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1047,3 +1160,31 @@ G 2017-054
 G 2017-054
 G 2019-047
 G 2019-047
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+
+14
+Beschlussdatum
+03.03.2020
+
+Nr. 805
+Inkrafttreten
+01.04.2020
+
+Element
+§ 16 Abs. 1
+
+Änderung
+geändert
+
+Fundstelle G
+G 2020-015
