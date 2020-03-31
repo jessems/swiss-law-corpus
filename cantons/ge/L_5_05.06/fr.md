@@ -1,181 +1,321 @@
 ---
 jurisdiction: "GE"
 number: "L 5 05.06"
-title: "Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction"
+title: "Règlement concernant l'accessibilité des constructions et installations diverses"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/176492/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/218889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31518"
 format: "pdf"
 ---
 
-Règlement concernant les mesures en faveur des
-personnes handicapées dans le domaine de la
-construction
-(RMPHC)
+rsGE L 5 05.06: Règlement concernant l'accessibilité des constructions et installations ...
+
+Source SILGENEVE PUBLIC
+
+Refonte
+
+Règlement concernant
+l'accessibilité des constructions
+et installations diverses
+(RACI)
 
 L 5 05.06
 
-Tableau historique
-du 7 décembre 1992
-(Entrée en vigueur : 17 décembre 1992)
+du 29 janvier 2020
+(Entrée en vigueur : 1er avril 2020)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 109 de la loi sur les constructions et les installations diverses, du 14 avril 1988,
+vu les articles 16, alinéa 1, et 209, alinéa 2, de la constitution de la République et canton de Genève, du 14
+octobre 2012;
+vu la loi fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 13 décembre 2002;
+vu l'article 109 de la loi sur les constructions et les installations diverses, du 14 avril 1988 (ci-après : la loi),
 arrête :
 
-Chapitre I Dispositions générales
-Art. 1 Champ d’application
-1 Le présent règlement est applicable à la construction :
-a) des nouveaux bâtiments publics;
-b) des nouveaux bâtiments et installations ouverts au public (notamment bâtiments administratifs et commerciaux, hôtels, restaurants, magasins, salles de spectacles et de
-réunions, lieux de culte, établissements d’enseignement, installations de sports, garages collectifs);
-c) des nouveaux bâtiments administratifs et commerciaux, ainsi que des nouveaux bâtiments industriels;
-d) des nouveaux immeubles de logements subventionnés ou non subventionnés.
-2 L’alinéa 1 s’applique aux bâtiments faisant l’objet de transformations importantes de même qu’aux constructions provisoires, ceci dans les limites fixées par la loi et le présent
-règlement.
-3 En outre, le département du territoire (6) (ci-après : département) peut ordonner l’adaptation de bâtiments ou d’installations existants aux exigences du présent règlement, plus
-particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur utilité et pour autant qu’elles n’altèrent
-pas la qualité des espaces bâtis.
-Art. 2 Principe
-1 Il doit être tenu compte des besoins des personnes handicapées et, en particulier, de celles qui se déplacent en fauteuil roulant, dans l’étude et l’exécution des ouvrages du bâtiment.
-2 Le département peut déroger aux dispositions du présent règlement lorsque les mesures ordonnées :
+Chapitre I
+
+Dispositions générales
+
+Art. 1
+Champ d'application
+Le présent règlement est applicable aux nouvelles constructions, permanentes ou provisoires, et aux
+transformations et rénovations importantes des constructions et installations existantes suivantes :
+a) constructions et installations ouvertes au public, soit celles :
+1° qui sont destinées à un cercle indéterminé de personnes (notamment bâtiments administratifs et
+culturels, centres commerciaux, hôtels, restaurants, magasins, salles de spectacles et de réunion,
+installations de sports ou de loisirs, gares, débarcadères, aérogares, parkings. garages collectifs et
+places publiques),
+2° qui ne sont ouvertes qu’à un cercle déterminé de personnes qui sont dans un rapport de droit spécial
+avec une collectivité publique ou avec un prestataire de services qui y offre ses prestations (notamment
+établissements d’enseignement, lieux de culte, locaux associatifs),
+3° dans lesquelles des prestataires de services offrent des prestations personnelles (cabinets médicaux et
+études d’avocats ou de notaires, notamment);
+b) bâtiments offrant des places de travail;
+c) bâtiments comprenant des logements.
+Art. 2
+Principes généraux
+1 Les nouvelles constructions et installations, de même que leurs abords, doivent être conçus et aménagés de
+manière à les rendre accessibles et utilisables par tous les usagers, y compris ceux qui éprouvent des difficultés
+à s’orienter, à se mouvoir ou à communiquer.
+2 Lors de transformations et rénovations importantes de constructions ou installations existantes, toutes les
+mesures proportionnées doivent être prises de manière à en permettre l’accès et l’utilisation par tous les
+usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir ou à communiquer. Par mesures
+proportionnées, on entend notamment celles ne dépassant pas 5% de la valeur d’assurance du bâtiment ou de
+la valeur à neuf de l’installation, ou 20% des frais de rénovation.
+3 Pour les constructions devant répondre à des exigences accrues (établissements hospitaliers, homes pour
+personnes âgées et foyers pour personnes handicapées, logements spécialement destinés à des habitants en
+fauteuil roulant, par exemple), les mesures à prendre sont déterminées de cas en cas, après consultation du
+département chargé de la santé et du département chargé de la cohésion sociale, des offices spécialisés et
+des milieux intéressés.
+4 Le département chargé des constructions (ci-après : département) peut ordonner, en tout temps, l’adaptation
+de bâtiments ou d’installations existants, plus particulièrement ceux ouverts au public, lorsque les mesures
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE L 5 05.06: Règlement concernant l'accessibilité des constructions et installations ...
+ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur utilité et pour autant qu'elles
+n'altèrent pas de manière importante la qualité des espaces bâtis.
+Art. 3
+Dérogation
+1 Le département peut déroger aux principes fixés par l'article 109 de la loi ainsi qu'aux dispositions du présent
+règlement lorsque les mesures :
 a) sont disproportionnées par rapport à leur coût et à leur utilité;
-b) se heurtent à des difficultés techniques majeures;
-c) sont incompatibles avec des impératifs liés à la protection du patrimoine bâti.
-Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la
+b) se heurtent à des obstacles techniques trop importants;
+c) sont incompatibles avec des impératifs liés à la protection de l’environnement, de la nature ou du patrimoine
+bâti;
+d) sont de nature à compromettre les qualités d'usage ou spatiale d'un logement, alors que son utilisation par
+des personnes en situation de handicap demeure possible, ou conduisent à la perte de pièce ou de
+logement existants.
+2 Les demandes de dérogations doivent être motivées. Le département statue après consultation de la
+commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la
 nature et des sites.
-3 Pour les constructions devant répondre à des exigences accrues (établissements hospitaliers, homes pour personnes âgées et foyers pour handicapés par exemple), les mesures à
-prendre sont déterminées de cas en cas, après consultation du département de la sécurité, de l’emploi et de la santé(7) et du département de la cohésion sociale (7), des offices
-spécialisés et des milieux intéressés.
+Art. 4
+Terminologie
+1 Sont considérées comme transformations importantes, au sens de l'article 109 de la loi, toutes les
+interventions sur des murs ou autres éléments constructifs ayant un impact sur les aménagements intérieurs
+permettant ainsi leur adaptation dans le but visé par le présent règlement.
+2 Sont considérés comme rénovations importantes, au sens de l'article 109 de la loi, les travaux dont le coût est
+suffisamment important pour qu'une adaptation proportionnée de la construction dans le but visé par le présent
+règlement soit effectuée. L'adaptation typologique des logements n'est pas considérée comme une adaptation
+proportionnée.
+3 Est considéré comme adaptable, au sens de l'article 109 de la loi, un logement qui se prête à une adaptation
+future aux besoins individuels des occupants, sans engendrer de travaux de transformation importants.
+4 Sont considérés comme éléments de commande les dispositifs à actionner à la main tels qu'interrupteurs
+d'éclairage, manivelles de stores, interphones contacteurs d'alarme, disjoncteurs, touches de commande
+d'ascenseurs et automates avec clavier et/ou fentes pour jetons, pièces ou cartes.
 
-Chapitre II Normes applicables aux nouveaux bâtiments publics, aux nouveaux bâtiments ouverts au
-public, aux nouveaux bâtiments industriels et aux nouveaux immeubles de logements
-Art. 3 Accès des bâtiments
-1 Le chemin d’accès doit avoir une largeur de 1,20 m au minimum. Son revêtement doit être dur, assurer une bonne adhérence et faciliter l’orientation des personnes malvoyantes. Il ne
-doit pas y avoir d’obstacles dangereux.
-2 Entre le chemin d’accès, les places de parcage et le niveau d’entrée du bâtiment, ainsi que dans les garages souterrains, les marches et escaliers doivent être évités dans la mesure
-du possible. Lorsqu’ils sont inévitables, les marches et escaliers doivent être doublés d’une rampe ou d’un ascenseur, exceptionnellement d’une plate-forme de levage.
-3 Les zones réservées aux piétons doivent être séparées des voies de circulation des véhicules par une différence de niveau de 15 cm. Aux endroits où les piétons doivent traverser
-une voie carrossable, les bordures de trottoirs doivent être abaissées à 3 cm du niveau de la chaussée, correspondant au minimum décelable avec une canne blanche et au maximum
-franchissable sans aide par une personne circulant en fauteuil roulant.
-Art. 4 Rampes
-1 Les rampes ne doivent pas avoir une pente dépassant 6% (5% pour les bâtiments industriels). Leur revêtement doit assurer une bonne adhérence.
-2 Un dégagement horizontal de 1,20 m × 1,20 m au moins doit être aménagé devant les portes pour que la personne handicapée puisse arrêter son fauteuil roulant. Si la porte ne se
-trouve pas en face de l’arrivée, le dégagement doit avoir une largeur minimale de 1,40 m pour que la personne handicapée puisse tourner son fauteuil roulant.
-3 Les rampes doivent être dotées d’une main courante d’un profil facile à saisir et placée à une hauteur de 1 m. Les rampes d’une largeur de plus de 1,50 m doivent être dotées de 2
-mains courantes.
-Art. 5 Portes
-1 Le vide de passage de toutes les portes, extérieures ou intérieures, doit être de 0,80 m au minimum (0,90 m pour les bâtiments industriels). Lorsque l’application de cette mesure se
-heurte à des difficultés techniques importantes, le département peut autoriser des portes moins larges, notamment celles donnant accès à des locaux d’importance secondaire.
-2 Les portes tournantes doivent être doublées par une porte normale munie d’une signalisation appropriée.
-3 Les seuils, s’ils ne peuvent pas être évités (portes extérieures exposées aux intempéries et portes de balcons notamment), doivent être aussi bas que possible (maximum 25 mm dans
-les logements adaptés aux handicapés).
-Art. 6 Ascenseurs
-1 La cabine d’ascenseur doit avoir une profondeur normalisée de 1,40 m et une largeur de 1,10 m au minimum. Lorsque l’adoption de ces dimensions se heurte à des difficultés
-techniques importantes (dans les cas de transformations notamment) ou qu’elle est disproportionnée par rapport à la taille et à l’affectation du bâtiment, le département peut autoriser
-l’installation de cabines d’ascenseurs ayant une profondeur utile de 1,25 m et une largeur de 0,90 m. La cabine doit être équipée de barres d’appui horizontales fixées à 0,90 m de
-hauteur. Le vide de passage de la porte doit être de 0,80 m au minimum.
-2 La profondeur du dégagement devant les portes d’ascenseur ne doit pas être inférieure à 1,40 m.
-3 Les dispositifs de commande doivent être placés entre 0,90 m et 1,40 m du sol.
-4 Dans la mesure du possible, les signaux lumineux doivent être complétés par des signaux acoustiques.
-Art. 7 W.-C. ouverts au public
-1 Dans les groupes de W.-C. ouverts au public, l’une des cabines au moins doit être praticable en fauteuil roulant. Ses dimensions doivent être de 1,65 m × 1,80 m au minimum. La
-porte doit s’ouvrir vers l’extérieur. Au cas où la porte s’ouvre à l’intérieur, la profondeur doit être augmentée en conséquence.
-2 Le siège de W.-C. doit être placé à 0,46 m du sol. Le bord inférieur du miroir (fixe de préférence) doit se trouver à 1 m au maximum du sol. Les réservoirs de chasse d’eau, barres
-d’appui, lavabos et autres accessoires doivent être placés selon la norme SN 521.500 du Centre suisse pour la rationalisation du bâtiment.
-Art. 8 Douches-vestiaires
-Dans les installations de sport notamment, l’accessibilité en fauteuil roulant des douches et des vestiaires doit être assurée.
-Art. 9 Téléphones publics
-Dans les lieux équipés de téléphones publics, un poste au moins doit être utilisable en fauteuil roulant. Les équipements ne doivent pas être placés à plus de 1,30 m du sol et doivent
-laisser un espace libre de 0,70 m de hauteur pour les genoux. Dans la mesure du possible, l’écouteur doit être doté d’un amplificateur de son réglable.
-Art. 10 Salles destinées au public
-1 Les salles ouvertes au public (salles d’exposition, de spectacle, de culte, de réunions notamment), doivent pouvoir accueillir, en nombre suffisant, des personnes se déplaçant en
+Chapitre II
+
+Normes applicables à toutes les catégories de constructions et
+installations
+
+Art. 5
+Accès des bâtiments et installations
+1 Le chemin d’accès doit avoir une largeur de 1,20 m au minimum et être libre de tout obstacle. Son revêtement
+doit être compact, assurer une bonne adhérence et faciliter l'orientation des personnes avec handicap visuel,
+par exemple par des éléments de guidage ou des contrastes. Il ne doit pas y avoir d’obstacles dangereux.
+2 Entre le chemin d’accès, les places de parcage et le niveau d’entrée du bâtiment, ainsi que dans les garages
+souterrains, les marches et escaliers doivent être évités dans la mesure du possible. Lorsqu'ils sont inévitables,
+les marches et escaliers doivent être doublés d'une rampe ou d'un ascenseur, exceptionnellement d'une plateforme élévatrice ou d’un monte-escalier.
+3 Les zones réservées aux piétons doivent être séparées des voies de circulation des véhicules par une
+différence de niveau de 15 cm ou un élément de protection équivalent. Aux endroits prévus pour traverser une
+voie carrossable par les piétons, les bordures de trottoirs doivent être abaissées à 40 mm maximum pour
+faciliter le passage de personnes en fauteuil roulant ou avec un déambulateur. L’autonomie et la sécurité des
+personnes avec handicap visuel doivent être assurées par des mesures appropriées, soit notamment par des
+repères détectables à la canne blanche ou des marquages podotactiles.
+Art. 6
+Rampes
+1 La pente des rampes doit être aussi faible que possible mais ne peut dépasser, en tous les cas, 6%.
+Exceptionnellement, une dérogation peut être admise jusqu'à une pente maximum de 9%, pour une rampe
+d’une longueur totale de 10 m, ou de 12% pour une rampe d’une longueur totale de 5 m. Les rampes doivent
+avoir une largeur de 1,20 m au minimum et leur revêtement doit assurer une bonne adhérence.
+2 Un dégagement horizontal de 1,40 m x 1,40 m au moins doit être aménagé à chaque extrémité de la rampe,
+à chaque changement de direction de plus de 45° et devant les portes, pour que la personne en fauteuil roulant
+puisse manœuvrer. Si la porte s’ouvre à l’extérieur, la largeur ou la longueur du palier doit être augmentée de
+0,30 m au minimum.
+3 Les rampes doivent être dotées d’une main courante d’un profil facile à saisir et placée à une hauteur de 1 m.
+Les rampes d’une largeur de plus de 1,50 m doivent être dotées de deux mains courantes.
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 5 05.06: Règlement concernant l'accessibilité des constructions et installations ...
+Art. 7
+Portes
+1 La largeur utile de toutes les portes, extérieures ou intérieures, doit être de 0,80 m au minimum.
+Exceptionnellement, le département peut autoriser des portes moins larges pour les locaux d’importance
+secondaire.
+2 Les portes tournantes doivent être doublées par une porte à battant munie d'une signalisation appropriée.
+3 Les portes actionnées manuellement doivent être munies de poignées faciles à saisir, à l'exclusion de boutons
+tournants ou fixes et de poignées à cuvette.
+4 Les seuils, s'ils ne peuvent pas être évités (portes extérieures exposées aux intempéries et portes de balcons
+notamment), doivent être aussi bas que possible (maximum 25 mm). Une hauteur supérieure des seuils
+extérieurs des portes de balcon est admise à condition que le sol du balcon puisse, si nécessaire, être adapté
+à la hauteur requise tout en respectant la hauteur réglementaire des garde-corps.
+5 Les portes et parois entièrement vitrées doivent être marquées de manière à les rendre perceptibles par des
+personnes malvoyantes.
+Art. 8
+Ascenseurs
+1 Un ascenseur est obligatoire à partir de 3 niveaux, sous-sol compris. Une dérogation peut être accordée pour
+des immeubles de 3 niveaux au maximum, sous-sol compris, qui n'offrent qu'un nombre restreint de places de
+travail ou ne comportent que quelques logements à condition de préserver la possibilité de les équiper
+ultérieurement d'un monte-escalier au moins.
+2 La cabine d’ascenseur doit avoir une profondeur normalisée de 1,40 m et une largeur de 1,10 m au minimum.
+Lorsque la taille et l'affectation du bâtiment le justifient, le département peut autoriser l'installation de cabines
+ayant une profondeur utile de 1,25 m et une largeur de 1 m. La cabine doit être équipée de barres d’appui
+horizontales, fixées à 0,90 m de hauteur. La largeur utile de la porte doit être de 0,80 m au minimum.
+3 Le dégagement horizontal devant les portes d'ascenseur ne doit pas être inférieur à 1,40 m x 1,40 m.
+4 Les dispositifs de commande doivent être placés entre 0,80 m et 1,10 m (exceptionnellement 1,20 m) du sol.
+A défaut, un tableau horizontal doit être prévu. Les boutons doivent être reconnaissables par les personnes
+avec handicap visuel.
+5 A l'intérieur des cabines au moins, les signaux lumineux doivent être complétés par des signaux acoustiques.
+Art. 9
+Garages collectifs et places de parcage
+1 Dans les parkings et garages collectifs de moins de 50 places, une case au moins doit être réservée aux
+conducteurs handicapés. Dans les ensembles plus importants, une case de plus par 50 places supplémentaires
+jusqu’à 200 places, une case de plus par 100 places supplémentaires jusqu’à 500 places, puis une case de
+plus par 250 places supplémentaires doit être réservée.
+2 La case réservée doit avoir, en cas de parcage en peigne ou en épi, une largeur d’au moins 3,50 m pour
+permettre le transbordement et, en cas de parcage en ligne, une longueur d’au moins 8,00 m pour garantir
+l’accès à l’arrière du véhicule. Elle doit se trouver près des accès pour piétons.
+Art. 10
+Téléphones publics, automates et éléments de commande
+1 Dans les lieux équipés de téléphones publics, un poste au moins doit être utilisable par des personnes en
+fauteuil roulant. Les équipements ne doivent pas être placés à plus de 1,10 m du sol et doivent laisser un
+espace libre de 0,70 m de hauteur pour les genoux. L'utilisation par des personnes handicapées de la vue ou
+de l'ouïe doit également être possible.
+2 Les éléments de commande doivent être placés entre 0,80 m et 1,10 m (exceptionnellement 1,20 m) du sol.
+
+Chapitre III
+
+Normes applicables aux constructions et installations ouvertes au
+public
+
+Art. 11
+Salles destinées au public
+1 Les salles ouvertes au public (salles d’exposition, de cinéma, de spectacle, de culte, de réunion notamment)
+doivent pouvoir accueillir, en nombre suffisant, des personnes se déplaçant en fauteuil roulant, tout en leur
+offrant des conditions d'écoute et de vue satisfaisantes.
+2 Les issues de secours doivent être aménagées de telle sorte que tous les occupants, y compris ceux circulant
+en fauteuil roulant, puissent être évacués rapidement en cas d’incendie ou attendre les secours dans un espace
+sécurisé.
+3 Les salles de spectacle, de cinéma, de conférences (d'une certaine importance) et de culte doivent être dotées
+d'une installation d'écoute par boucle à induction ou similaire, permettant aux personnes munies d'appareils
+auditif le réglage individuel du son.
+4 La scène ou l'estrade, les loges ainsi que les cabines de traduction doivent être accessibles aux personnes
+handicapées.
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 5 05.06: Règlement concernant l'accessibilité des constructions et installations ...
+
+Art. 12
+Locaux sanitaires
+1 Dans les groupes de WC, l'une des cabines au moins doit être praticable en fauteuil roulant. Ses dimensions
+doivent être de 1,65 m x 1,80 m au minimum. La porte doit s’ouvrir vers l’extérieur. Au cas où la porte s'ouvre
+à l'intérieur, la profondeur ou la largeur du local doit être augmentée de 0,50 m au moins.
+2 La disposition des appareils et des accessoires doit être conforme à la norme SIA 500.
+3 Dans les installations de sport notamment, l’accessibilité en fauteuil roulant des douches et des vestiaires doit
+être assurée.
+
+Chapitre IV
+
+Normes applicables aux bâtiments offrant des places de travail
+
+Art. 13
+Locaux sanitaires
+1 Dans chaque bâtiment, au moins un WC accessible à tous doit être praticable en fauteuil roulant. Ses
+dimensions doivent être de 1,65 m x 1,80 m au minimum. La porte doit s’ouvrir vers l’extérieur. Au cas où la
+porte s'ouvre à l'intérieur, la profondeur ou la largeur du local doit être augmentée de 0,50 m au moins.
+2 La disposition des appareils et des accessoires doit être conforme à la norme SIA 500.
+3 Dans les bâtiments comportant plusieurs niveaux, au moins un WC par cage d'escalier doit être accessible en
 fauteuil roulant.
-2 Les issues de secours doivent être aménagées de telle sorte que tous les occupants, y compris ceux circulant en fauteuil roulant, puissent être évacués rapidement en cas d’incendie.
-3 Dans la mesure du possible, les salles de spectacles et de conférences doivent être dotées d’une installation d’écoute permettant le réglage individuel du son, du moins pour un
-certain nombre de places.
+4 L’accessibilité en fauteuil roulant des douches et des vestiaires doit être assurée.
 
-4 Pour le surplus, les articles 3 à 6 du présent règlement sont applicables.
-Art. 11 Garages collectifs et places de parcage
-1 Dans les parkings et garages collectifs de moins de 100 places, une case au moins doit être réservée aux conducteurs handicapés (une place sur 100 dans les ensembles plus
-importants).
-2 A moins d’être jouxtée d’un passage pour piétons, la place de parcage réservée aux personnes handicapées doit avoir une largeur d’au moins 3,50 m pour permettre le
-transbordement.
-3 Les accès pédestres doivent être conformes aux dispositions des articles 3 à 6 du présent règlement.
-4 Les commandes des distributeurs automatiques de billets doivent être placées entre 0,90 m et 1,40 m du sol (hauteur recommandée : 1 m du sol).
+Chapitre V
 
-Chapitre III Logements pour handicapés dans les immeubles locatifs bénéficiant de l’aide des pouvoirs
-publics ou situés en zone de développement
-Art. 12 Appartements pour personnes handicapées
-1 Dans tous les cas où une requête en autorisation de construire porte sur la construction de logements subventionnés par les pouvoirs publics ou mis au bénéfice des normes de la
-zone de développement, tout en s’inscrivant dans le cadre d’un ensemble de constructions qui comporte plus de 50 logements, le requérant est tenu de prendre contact préalablement
-avec l’office cantonal du logement et de la planification foncière afin d’examiner l’opportunité de créer un certain nombre de logements adaptés ou du moins adaptables aux besoins des
-personnes handicapées.(5)
-2 L’octroi d’une subvention ou la mise au bénéfice des normes de la zone de développement peut être subordonnée à la création d’un certain nombre de logements adaptés ou du
-moins facilement adaptables aux besoins des personnes handicapées.
-3 Le nombre et la grandeur de ces logements sont déterminés de cas en cas selon les besoins.
-4 Les logements pour personnes handicapées et leurs annexes, de même que les locaux communs des immeubles bénéficiant de l’aide des pouvoirs publics ou des normes de la zone
-de développement, doivent être aménagés selon la norme SN 521.500 du Centre suisse pour la rationalisation du bâtiment.
-Art. 13 Locaux sanitaires
-1 Dans les logements de moins de 4 pièces (y compris la cuisine), au sens de l’article 12, les W.-C. peuvent être placés dans la salle de bains. Ils doivent être accessibles en fauteuil
-roulant de face, de biais et latéralement. Le siège ne doit pas se trouver à plus de 0,40 m du sol pour qu’il soit possible d’y ajouter, si nécessaire, un siège spécial.
-2 L’espace libre entre les appareils doit permettre à la personne handicapée de tourner son fauteuil roulant. Ce dernier doit pouvoir s’engager sous le lavabo, dont le siphon doit être
-protégé ou encastré dans le mur. La porte, d’une largeur de 0,80 m au minimum, doit s’ouvrir vers l’extérieur.
-3 Dans les logements de 4 pièces et plus, une cabine de W.-C. supplémentaire doit pouvoir être aménagée pour une personne handicapée se déplaçant en fauteuil roulant.
-4 Les barres d’appui et autres accessoires doivent pouvoir être adaptés aux besoins particuliers de chaque utilisateur.
-Art. 14 Autres exigences
-1 Dans les logements au sens de l’article 12, la cuisine doit pouvoir disposer d’un espace libre de 1,40 m de largeur sur toute la longueur de l’agencement. Ce dernier doit pouvoir
-s’adapter aux besoins du locataire handicapé, en permettant notamment la création ultérieure d’évidements pour le fauteuil roulant sous le plan de travail et l’évier.
-2 En règle générale, les parties opaques des allèges et parapets ne doivent pas dépasser 0,65 m de haut.
-3 Les installations électriques doivent être disposées selon les recommandations de la norme SN 521.500 du Centre suisse pour la rationalisation du bâtiment. Le tableau électrique,
-en particulier, ne doit pas être placé à plus de 1,40 m du sol.
+Normes applicables aux bâtiments comprenant des logements
 
-Chapitre IV Dispositions finales et transitoires
-Art. 15 Clause abrogatoire
-Le règlement concernant les mesures en faveur des handicapés dans le domaine de la construction, du 4 juillet 1974, est abrogé.
-Art. 16 Dispositions transitoires
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle et s’applique à l’ensemble des requêtes en autorisation de construire en cours
-d’instruction au département.
+Art. 14
+Logements
+1 Les logements doivent être adaptables aux personnes en fauteuil roulant et doivent permettre de recevoir tous
+les visiteurs, cas échéant avec l'aide de tiers.
+2 Les couloirs doivent avoir une largeur de 1,20 m. Une largeur de 1,10 m est admise si les portes latérales
+donnant sur le couloir ont une largeur minimum de 0,90 m. Une largeur de 1 m est admise si le couloir est droit
+et sans accès latéraux.
+3 Entre les portes palières d'appartements et l'escalier de l'immeuble, un espace suffisant de 1,40 m x 1,40 m
+doit être prévu pour la manœuvre d'un fauteuil roulant.
+4 Les appartements sur plusieurs niveaux doivent avoir au moins un espace de jour et un WC accessibles aux
+personnes en fauteuil roulant. Si le local sanitaire et la chambre adaptables ainsi que la cuisine ne sont
+accessibles que par un escalier, ce dernier doit avoir une largeur de 1 m pour une volée droite ou 1,10 m pour
+une volée tournante afin de préserver la possibilité de l’équiper ultérieurement d'un monte-escalier.
+Art. 15
+Locaux sanitaires
+1 Dans un appartement, un WC, un lavabo, une douche (ou une baignoire) au moins doivent être accessibles
+en fauteuil roulant.
+2 La dimension du local, pour les installations sanitaires suivantes, doit être :
+a) WC avec lavabo : 1,40 m x 1,70 m; une largeur de 1,20 m pouvant être admise, si le WC jouxte une salle
+de bains ou de douche et si la cloison qui les sépare est libre d’installation et peut être supprimée en cas
+de besoin;
+b) douche avec lavabo : 1,65 m x 1,80 m au minimum;
+c) WC avec douche et lavabo : 1,80 m x 1,80 m au minimum;
+d) WC avec baignoire et lavabo : 2,25 m x 1,70 m au minimum.
+3 La disposition des appareils doit permettre une utilisation aisée. L'espace libre devant les appareils doit
+permettre à la personne handicapée de tourner son fauteuil roulant. L'axe de la cuvette de WC doit être à 0,45 m
+d'une paroi latérale. La hauteur de la cuvette ne doit pas dépasser 0,40 m pour qu'il soit possible d'y ajouter, si
+nécessaire, un siège spécial.
+4 Le niveau de raccordement des écoulements sur la colonne de chute doit permettre le remplacement ultérieur
+d’une baignoire ou d’une cabine de douche par une douche de plain-pied.
+5 La porte doit s’ouvrir vers l’extérieur. Au cas où la porte s'ouvre à l'intérieur, la profondeur ou la largeur du
+local doit être augmentée de 0,50 m au moins ou démontrer que l'espace libre devant les appareils permet à la
+personne handicapée de tourner son fauteuil roulant.
+Art. 16
+Cuisine
+Pour les nouvelles cuisines, un dégagement de 1,40 m doit être prévu devant l'agencement, Dans les cuisines
+à deux fronts, la distance entre les fronts peut être de 1,20 m.
+Art. 17
+
+Chambre
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 5 05.06: Règlement concernant l'accessibilité des constructions et installations ...
+Une chambre au moins pouvant comporter un lit double (1,80 m x 2,00 m) et une armoire (0,60 m x 1,50 m)
+doit être utilisable par une personne en fauteuil roulant. A cet effet, les espaces libres doivent être au minimum
+de 1,00 m au pied du lit et de 1,40 m devant l'armoire et sur un côté du lit.
+Art. 18
+Locaux communs
+La buanderie, les caves, les locaux pour les poussettes, les vélos et les conteneurs doivent être accessibles et
+utilisables par les personnes en fauteuil roulant.
+
+Chapitre VI
+
+Dispositions finales et transitoires
+
+Art. 19
+Clause abrogatoire
+Le règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la
+construction, du 7 décembre 1992, est abrogé.
+Art. 20
+Entrée en vigueur
+1 Le présent règlement entre en vigueur le 1er avril 2020.
+2 Le présent règlement s'applique à l'ensemble des requêtes en autorisation de construire enregistrées au
+département dès son entrée en vigueur.
 
 RSG
+L 5 05.06
 
 Intitulé
 
-L 5 05.06
+R concernant l'accessibilité des
+constructions et installations
+diverses
+Modification : néant
 
-R concernant les mesures en faveur des personnes handicapées dans le domaine de la
-construction
+Date
+d'adoption
 
-Date d'adoption
+Entrée en
+vigueur
 
-Entrée en vigueur
+29.01.2020
 
-07.12.1992
+01.04.2020
 
-17.12.1992
-
-22.12.1993
-28.02.2006
-03.09.2012
-15.05.2014
-25.06.2014
-04.09.2018
-14.05.2019
-
-01.01.1994
-28.02.2006
-03.09.2012
-15.05.2014
-02.07.2014
-04.09.2018
-14.05.2019
-
-Modifications :
-1. n.t. : dénomination du département (1/3, 2/3)
-2. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
-3. n.t. : rectification selon 7C/1, B 2 05 (1/3)
-4. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
-5. n.t. : 12/1
-6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
-7. n.t. : rectification selon 7C/1, B 2 05 (2/3)
+Source SILGENEVE PUBLIC, 5
