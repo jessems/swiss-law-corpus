@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200301-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° marzo 2020)
+del 4 aprile 2007 (Stato 1° aprile 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -774,8 +774,9 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del 19 nov. 2019 (RU 2019
-3745), dal n. 1 dell’O del DFF del 9 ago. 2019 (RU 2019 2569) e dal n. 1 della DGD del
-21 feb. 2020, in vigore dal 1° mar. 2020 (RU 2020 511).
+3745), dal n. 1 dell’O del DFF del 9 ago. 2019 (RU 2019 2569), dal n. 1 delle O della
+DGD del 21 feb. 2020 (RU 2020 511) e del 24 mar. 2020, in vigore dal 1° apr. 2020
+(RU 2020 1109).
 
 11
 
@@ -1239,7 +1240,7 @@ per usi tecnici
 
 50 29
 
-90 27
+60 39
 
 90 27
 
@@ -1261,7 +1262,7 @@ Fonio (Digitaria spp.)
 
 Quinoa (Chenopodium quinoa)
 
-Altri cereali
+Triticale
 
 Altri cereali
 
@@ -1287,13 +1288,13 @@ esente
 
 1.50
 
-5.50
+6.––
+
+6.––
 
 5.50
 
-5.50
-
-5.50
+6.––
 
 20.—
 20.—
