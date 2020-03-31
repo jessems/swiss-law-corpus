@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20190601-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere
 e la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° giugno 2019)
+del 19 maggio 2010 (Stato 1° aprile 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -81,7 +81,7 @@ i seguenti prodotti trattati con prodotti chimici o contenenti prodotti chimici:
 1. pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8
 dell’O del 18 mag. 20052 sulla riduzione dei rischi inerenti ai prodotti
 chimici, ORRPChim),
-2.3 …
+2.3 ...
 3.4 sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 10 capoverso 3 lettera a
 dell’ordinanza del 5 giugno 20155 sui prodotti chimici (OPChim), nonché sostanze e preparati secondo l’articolo 19 OPChim le cui schede di
 dati di sicurezza non contengono tutti i dati di cui all’allegato 2 numero
@@ -99,13 +99,13 @@ le seguenti derrate alimentari:
 1.7 bevande alcoliche dolci per le quali non è indicato il tenore di alcool
 secondo l’articolo 62 capoverso 1 dell’ordinanza del DFI del 16 dicembre 20168 sulle bevande,
 9
-2. …
+2. ...
 3. tabacchi manufatti e prodotti di sostituzione il cui imballaggio per la
 vendita al minuto non reca il prezzo di vendita al minuto in franchi
 
 RS 814.81
 Abrogato dal n. II 2 dell’O del 17 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1495).
-Nuovo testo giusta il n. 9 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici in vigore dal
+Nuovo testo giusta l’all. 6 n. 9 dell’O del 5 giu. 2015 sui prodotti chimici in vigore dal
 1° lug. 2015 (RU 2015 1903).
 RS 813.11
 Nuovo testo giusta il n. II 2 dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019
@@ -113,8 +113,8 @@ Nuovo testo giusta il n. II 2 dell’O del 17 apr. 2019, in vigore dal 1° giu. 
 Nuovo testo giusta il n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017
 (RU 2017 2631).
 RS 817.022.12
-Abrogato dal n. II 12 dell’all. 2 O del 15 set. 2017 sull’alcol, con effetto dal 1° gen. 2018
-(RU 2017 5161).
+Abrogato dall’all. 2 n. II 12 dell’O O del 15 set. 2017 sull’alcol, con effetto dal 1° gen.
+2018 (RU 2017 5161).
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
@@ -132,7 +132,7 @@ secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 200413
 sul tabacco in combinato disposto con l’ordinanza del DFI del
 10 dicembre 200714 concernente le avvertenze combinate sui prodotti
 del tabacco; non costituiscono deroghe al principio di cui all’articolo 16a capoverso 1 LOTC le sigarette, il tabacco da arrotolare e il tabacco per pipe ad acqua,
-5.15 …
+5.15 ...
 6. uova di consumo in guscio, uova al tegamino, uova cotte nonché uova
 cotte e sbucciate (uova contenute in preparazioni gastronomiche) provenienti da allevamento in batteria di pollame non autorizzato in Svizzera prive di una dichiarazione secondo gli articoli 2, 4 e 5 dell’ordinanza del 26 novembre 200316 sulle dichiarazioni agricole (ODAgr),
 7.17 derrate alimentari prive di una dichiarazione riguardo alle miscele casuali con sostanze allergeniche secondo l’articolo 11 capoverso 5
@@ -180,7 +180,7 @@ RS 817.02
 Commercio con l’estero
 
 gono o ne sono stati ricavati e che necessitano dell’autorizzazione secondo l’articolo 31 della suddetta ordinanza,
-10.22…
+10.22...
 11. carne, preparazioni a base di carne e prodotti carnei di conigli domestici
 allevati secondo forme di tenuta non autorizzate in Svizzera e che sono
 privi di una dichiarazione secondo gli articoli 2, 3 e 5 ODAgr;
@@ -204,7 +204,7 @@ c.
 4
 
 i seguenti altri prodotti:
-1.23 …
+1.23 ...
 2. infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai seguenti atti normativi:
 – legge federale del 20 dicembre 195724 sulle ferrovie
 – ordinanza del 23 novembre 198325 sulle ferrovie
@@ -220,10 +220,10 @@ dell’ordinanza del 16 dicembre 198530 contro l’inquinamento atmosferico (OIA
 21 marzo 201431 concernente i prodotti da costruzione (LProdC) e per
 gli stessi non è stata rilasciata alcuna valutazione tecnica europea di cui
 all’articolo 13 LProdC:
-–32 …
-–33 …
-–34 …
-–35 …
+–32 ...
+–33 ...
+–34 ...
+–35 ...
 Abrogato dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2631).
 Abrogato dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2631).
 RS 742.101
@@ -269,9 +269,9 @@ sulla dichiarazione concernente il legno e i prodotti del legno, che non
 soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
 7.42 macchine di cantiere secondo l’articolo 19a OIAt se non soddisfano i
 requisiti di cui all’allegato 4 numero 3 OIAt,
-8.43 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
-201244 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
-di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazione,
+8.43 pellicce e prodotti di pellicceria soggetti all’ordinanza del
+7 dicembre 201244 sulla dichiarazione delle pellicce, non conformi alle
+prescrizioni di cui agli articoli 2a–7 dell’ordinanza suddetta, relative alla dichiarazione,
 36
 
 37
@@ -281,13 +281,14 @@ di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazion
 41
 42
 43
+
 44
 
 Regolamento (UE) n. 2015/1185 della Commissione, del 24 aprile 2015, recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
 merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d'ambiente locale a combustibile solido, GU L 193 del 21.7.2015, pag. 1.
 RS 941.31
-Nuovo testo giusta il n. 1 dell’all. 5 all’O del 1° nov. 2017 sull’efficienza energetica, in
+Nuovo testo giusta l’all. 5 n. 1 dell’O del 1° nov. 2017 sull’efficienza energetica, in
 vigore dal 1° gen. 2018 (RU 2017 6951).
 RS 730.02
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
@@ -295,8 +296,9 @@ i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
 RS 944.021
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
 i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
-Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce, in vigore
-dal 1° mar. 2013 (RU 2013 579).
+Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce (RU 2013
+579). Nuovo testo giusta il n. II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020
+(RU 2020 611).
 RS 944.022
 
 5
@@ -423,8 +425,8 @@ Verifica della completezza
 de, se necessario, un termine supplementare adeguato per completarla. Fino alla
 presentazione dei complementi richiesti, il termine di cui all’articolo 16d capoverso 4 LOTC è sospeso.
 3 Se le indicazioni necessarie non sono presentate entro il termine stabilito, l’USAV
-
 non entra nel merito della domanda.
+
 Art. 6
 
 Informazione sul prodotto
@@ -489,6 +491,7 @@ Decisioni di portata generale
 pubblicate nel Foglio federale.
 2 Il passaggio in giudicato delle decisioni è pubblicato nel Foglio federale.
 3 L’USAV informa senza indugio gli organi cantonali di esecuzione e la Segreteria
+
 di Stato dell’economia (SECO) in merito alla pubblicazione di una decisione di
 portata generale e al suo passaggio in giudicato.
 4 La reiezione di una domanda avviene sotto forma di decisione individuale; la
@@ -622,8 +625,8 @@ conforme alle prescrizioni tecniche determinanti di cui all’articolo 16a capov
 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono
 indicati. Se tali prescrizioni prevedono una dichiarazione di conformità o un certificato di conformità, occorre presentare tale dichiarazione o certificato.
 3 L’organo di esecuzione può esigere che le prescrizioni tecniche determinanti siano
-
 tradotte in una lingua ufficiale della Confederazione o in inglese.
+
 Art. 13
 
 Forma e svolgimento della sorveglianza del mercato
@@ -672,10 +675,8 @@ Misure degli organi cantonali di esecuzione
 decisione di portata generale, l’organo cantonale di esecuzione consulta chi immette
 un prodotto in commercio.
 2 L’autorità della Confederazione si pronuncia entro due mesi sulle misure chieste
-
 dall’organo cantonale di esecuzione.
 3 Se esiste un sospetto fondato che vi sia un pericolo immediato e grave per un
-
 interesse pubblico ai sensi dell’articolo 4 capoverso 4 lettere a–e LOTC, gli organi
 cantonali di esecuzione dispongono misure cautelari. Queste ultime sono comunicate
 senza indugio all’autorità competente della Confederazione.
@@ -724,8 +725,8 @@ Aggiornamento degli elenchi di cui all’articolo 31 capoverso 2
 LOTC
 
 1 Le autorità federali competenti per la preparazione, l’adozione o la modifica di
-
 prescrizioni tecniche comunicano alla SECO le novità riguardo:
+
 a.
 
 ai prodotti soggetti a omologazione;
@@ -825,7 +826,7 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…66
+...66
 
 66
 
