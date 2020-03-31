@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/132682/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "pdf"
 ---
@@ -28,12 +28,12 @@ A. Allgemeine Bestimmungen
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)3 die Bachelorstudiengänge des
 Departements Wirtschaft, Management und Recht.
-§ 2. Einzelheiten zu den Studiengängen, insbesondere zu den Anhang
-angebotenen Vertiefungen, zur Studienform und den zu belegenden
-Modulen, werden in einem Anhang geregelt.
-§ 3. 1 Die ZHAW bietet am Departement Wirtschaft, Manage- Studiengänge
-ment und Recht die Bachelorstudiengänge Betriebsökonomie, Inter- und
-national Management, Wirtschaftsinformatik und Wirtschaftsrecht an.7 Vertiefungen
+§ 2. Einzelheiten zu den Studiengängen, insbesondere zu den an- Anhang
+gebotenen Vertiefungen, zur Studienform und den zu belegenden Modulen, werden in einem Anhang geregelt.
+§ 3. 1 Die ZHAW bietet am Departement Wirtschaft, Management Studiengänge
+und Recht die Bachelorstudiengänge Betriebsökonomie, International und
+Vertiefungen
+Management, Wirtschaftsinformatik und Wirtschaftsrecht an.7
 2 Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:
 a. General Management,
 b. Banking and Finance,
@@ -42,7 +42,7 @@ d. Risk and Insurance,
 e. Economics and Politics.
 f. . . .8
 
-1. 4. 17 - 96
+1. 4. 20 - 108
 
 1
 
@@ -52,27 +52,18 @@ Betriebsökonomie und Wirtschaftsrecht an der ZHAW
 
 Studienform
 
-§ 4. 1 Die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht können
-als Vollzeit- und als Teilzeitstudium geführt werden.7
+§ 4. 1 Die Bachelorstudiengänge Betriebsökonomie, International
+Management, Wirtschaftsinformatik und Wirtschaftsrecht können als
+Vollzeit- und als Teilzeitstudium geführt werden.7
 2 Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist erst nach bestandenem Assessment möglich.
 
 Anrechnung
-von Credits
+von ECTSCredits10
 
-§ 5. 1 An der ZHAW oder andernorts erworbene Credits werden
-während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
+§ 5. 1 An der ZHAW oder andernorts erworbene ECTS-Credits10
+werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 2 Die Studienleitung entscheidet über Ausnahmen.
-
-Überzählige
-Credits aus
-Wahl- oder
-Wahlpflichtmodulen
-
-§ 6.7 1 Die Belegung von Wahlpflicht- und Wahlmodulen kann
-mengenmässig beschränkt werden.
-2 Werden mehr Wahlpflicht- oder Wahlmodule als nötig belegt, so
-gelten als überzählige Module diejenigen mit der tiefsten Bewertung.
-Diese werden nicht für die Berechnung der Abschlussnote herangezogen.
+§ 6.11
 
 Wiederholung
 von Modulen
@@ -100,19 +91,19 @@ C. Assessmentstufe
 Umfang
 
 § 10. 1 Die ersten zwei Semester im Vollzeitstudium und die ersten drei Semester im Teilzeitstudium bilden die Assessmentstufe.
-2 Die Assessmentstufe umfasst 60 Credits.
+2 Die Assessmentstufe umfasst 60 ECTS-Credits10.
 
+Modulgruppe
+
+§ 11. 1 Die Assessmentstufe bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach ECTS-Credits10 gewichtet.
+2 Nicht bestandene Module der Assessmentstufe können nur nach
+Nichtbestehen des gesamten Assessments wiederholt werden.
 2
 
 Betriebsökonomie und Wirtschaftsrecht an der ZHAW
 
 414.253.811
 
-§ 11. 1 Die Assessmentstufe bildet eine Modulgruppe. Zur Berech- Modulgruppe
-nung der Modulgruppennote werden die Modulnoten nach Credits
-gewichtet.
-2 Nicht bestandene Module der Assessmentstufe können nur nach
-Nichtbestehen des gesamten Assessments wiederholt werden.
 § 12. 1 Ein Wechsel der Vertiefung während des Assessments ist Wechsel der
 Vertiefung
 nicht möglich.
@@ -127,39 +118,42 @@ b. keine Modulnote 1 und keine Modulbewertung «nicht bestanden»
 erzielt wurde,
 c. 240 ECTS-Notenpunkte erreicht wurden,
 d. höchstens 12 Minus-ECTS-Notenpunkte erreicht wurden.
-2 ECTS-Notenpunkte errechnen sich aus der Modulnote multipliziert mit der Anzahl Credits des Moduls.
+2 ECTS-Notenpunkte errechnen sich aus der Modulnote multipliziert mit der Anzahl ECTS-Credits10 des Moduls.
 3 Minus-ECTS-Notenpunkte errechnen sich aus der Differenz zwischen einer ungenügenden Note und der Note 4,0, multipliziert mit der
-Anzahl Credits des Moduls.
+Anzahl ECTS-Credits10 des Moduls.
 
 D. Hauptstudium
 § 14. Der Beginn des Hauptstudiums in einer Vertiefung setzt das Zulassung zum
 Hauptstudium
 Bestehen des Assessments in der jeweiligen Vertiefung voraus.
 § 15.7 1 Das Hauptstudium bildet eine Modulgruppe. Zur Berech- Modulgruppe
-nung der Modulgruppennote werden die Modulnoten nach Credits
-gewichtet.
+nung der Modulgruppennote werden die Modulnoten nach ECTSCredits10 gewichtet.
 2 Nicht bestandene Module des Hauptstudiums können nur nach
 Nichtbestehen des gesamten Hauptstudiums wiederholt werden.
-§ 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstu- Wechsel der
-diums richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung Vertiefung
-für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar
-20083.
+§ 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums Wechsel der
+richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Ba- Vertiefung
+chelor- und Masterstudiengänge an der ZHAW vom 29. Januar 20083.
+a.
+b.
+c.
+d.
 
-1. 4. 17 - 96
+§ 17. 1 Das Hauptstudium ist bestanden, wenn
+Abschluss
+die Module gemäss Anhang absolviert sind,
+keine Modulnote 1 und keine Modulbewertung «nicht bestanden»
+erzielt wurde,
+480 ECTS-Notenpunkte erreicht wurden,
+höchstens 18 Minus-ECTS-Notenpunkte erreicht wurden.
+
+1. 4. 20 - 108
 
 3
 
 414.253.811
-Abschluss
 
 Betriebsökonomie und Wirtschaftsrecht an der ZHAW
 
-§ 17. 1 Das Hauptstudium ist bestanden, wenn
-a. die Module gemäss Anhang absolviert sind,
-b. keine Modulnote 1 und keine Modulbewertung «nicht bestanden»
-erzielt wurde,
-c. 480 ECTS-Notenpunkte erreicht wurden,
-d. höchstens 18 Minus-ECTS-Notenpunkte erreicht wurden.
 2 Die Berechnung der ECTS-Notenpunkte und der Minus-ECTSNotenpunkte richtet sich nach § 13 Abs. 2 und 3.
 
 E. Prüfungen und andere Leistungsnachweise
@@ -171,21 +165,15 @@ und Experten
 eingesetzt. Die Studienleitung kann Ausnahmen bewilligen.
 3 Die Expertinnen und Experten führen Protokoll. Die Benotung
 erfolgt einvernehmlich mit den prüfenden Dozierenden.
-4 Kommt keine Einigung zustande, steht der Stichentscheid der
-oder dem prüfenden Dozierenden zu.
+4 Kommt keine Einigung zustande, steht der Stichentscheid der oder
+dem prüfenden Dozierenden zu.
 
-Bachelorarbeit
-a. Beginn
+Bachelorarbeit10
 
 § 19. 1 Mit der Bachelorarbeit kann im Vollzeitstudium nach dem
-dritten Semester des Hauptstudiums, im Teilzeitstudium nach dem
-vierten Semester des Hauptstudiums begonnen werden.
+dritten Semester des Hauptstudiums, im Teilzeitstudium nach dem vierten Semester des Hauptstudiums begonnen werden.
 2 Die Studienleitung kann Ausnahmen bewilligen.
-
-b. Nachbesserung
-
-§ 20. 1 Eine ungenügende Bachelorarbeit kann einmal nachgebessert werden, wenn die Note nicht unter 3,5 liegt.
-2 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
+§ 20.11
 
 F. Studienabschluss und Bachelordiplom
 Bestehensvoraussetzungen
@@ -193,9 +181,21 @@ Bestehensvoraussetzungen
 § 21. Das Bachelordiplom wird erteilt, wenn
 a. das Assessment und das Hauptstudium bestanden sind,
 b. die Bachelorarbeit bestanden ist,
-c. mindestens 60 Credits im Hauptstudium an der ZHAW in einem
-Studiengang des Departements Wirtschaft, Management und Recht
-erreicht wurden.
+c. mindestens 60 ECTS-Credits10 im Hauptstudium an der ZHAW in
+einem Studiengang des Departements Wirtschaft, Management und
+Recht erreicht wurden.
+
+Abschlussnote
+
+§ 22.10 Die Abschlussnote setzt sich aus den Modulnoten der
+Pflicht- und der promotionsrelevanten Wahlpflichtmodule im Assessment und im Hauptstudium zusammen. Die Modulnoten werden nach
+ECTS-Credits gewichtet.
+
+Überzählige
+ECTS-Credits
+aus Wahlpflichtmodulen
+
+§ 22 a.9 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
 4
 
@@ -203,8 +203,13 @@ Betriebsökonomie und Wirtschaftsrecht an der ZHAW
 
 414.253.811
 
-§ 22. Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- Abschlussnote
-und Wahlpflichtmodule im Assessment und im Hauptstudium zusammen. Die Modulnoten werden nach Credits gewichtet.
+2
+
+Die Studienleitung regelt,
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 § 23. Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
 geschlossen:
 a. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in
@@ -232,7 +237,7 @@ der Zürcher Hochschule Winterthur vom 8. Juni 2006 bleibt im dritten
 Semester der Assessmentstufe (Herbstsemester 2009/2010) anwendbar.
 3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-1. 4. 17 - 96
+1. 4. 20 - 108
 
 5
 
@@ -243,8 +248,8 @@ Hauptstudium
 Betriebsökonomie und Wirtschaftsrecht an der ZHAW
 
 § 27. 1 Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt
-haben, setzen das Studium nach der Studien- und Prüfungsordnung
-der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
+haben, setzen das Studium nach der Studien- und Prüfungsordnung der
+Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
 2 Studierende im Vollzeitstudium, die bis Ende Frühlingssemester
 2012 und Studierende im Teilzeitstudium, die bis Ende Frühlingssemester 2013 das Studium nicht abgeschlossen haben, werden für das
 weitere Studium dieser Studienordnung unterstellt.
@@ -306,9 +311,15 @@ Kraft seit 1. April 2017.
 Kraft seit 1. April 2017.
 8 Aufgehoben durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
+9 Eingefügt durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
+10 Fassung gemäss B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
+11 Aufgehoben durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In
+Kraft seit 1. April 2020.
 2
 
-1. 4. 17 - 96
+1. 4. 20 - 108
 
 7
 
