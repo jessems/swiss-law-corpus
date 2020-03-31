@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20200101-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di complemento del Codice civile svizzero
 220
 
 (Libro quinto: Diritto delle obbligazioni)
-del 30 marzo 1911 (Stato 1° gennaio 2020)
+del 30 marzo 1911 (Stato 1° aprile 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
@@ -10051,7 +10051,7 @@ il viaggio di ritorno solo fino all’importo massimo previsto nel contratto.
 
 226
 
-Nuovo testo giusta l’all. n. 10 della alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
+Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
 delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006
 6391).
 227 Introdotto dall’all. n. 2 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
@@ -18115,25 +18115,24 @@ la società non tiene conformemente alle prescrizioni il libro
 delle azioni o l’elenco degli aventi economicamente diritto ad
 essa annunciati.497
 
-1bis Il giudice può segnatamente:
-
 496
 
 Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata;
 adeguamento del diritto della società anonima, della società cooperativa, del registro di
 commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791;
 FF 2002 2841, 2004 3545).
-497 Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni
-del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore
-dal 1° nov. 2019 (RU 2019 3161; FF 2019 275). Con l’entrata in vigore della mod. del del
-CO del 17 mar. 2017 (Diritto del registro di commercio) (FF 2017 2117), il tenore del cpv.
-1 é quella del n. II della presente mod.
+497 Nuovo testo giusta il n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del
+Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore
+dal 1° nov. 2019, il n. 4 entra in vigore il 1° mag. 2021 (RU 2019 3161, 2020 957;
+FF 2019 275
 
 267
 
 220
 
 Codice delle obbligazioni
+
+1bis Il giudice può segnatamente:
 
 1.
 
@@ -18184,7 +18183,7 @@ capitale azionario può essere ridotto a una somma inferiore a
 
 498
 
-Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum
+Introdotto dal n. I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum
 globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal
 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 499 Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
@@ -22658,6 +22657,55 @@ l’iscrizione, l’autorità del registro procederà d’ufficio contro i contr
 nima che non diano seguito alla diffida di depositare presso l’ufficio
 del registro il conto dei profitti e delle perdite e il bilancio.
 
+Articoli della modifica del 17 marzo 2017 del Titolo
+trentesimo in vigore
+Art. 928b600
+C. Banche dati
+centrali
+
+1 L’autorità federale di alta vigilanza gestisce le banche dati centrali
+
+degli enti giuridici e delle persone iscritti nei registri dei Cantoni. Le
+banche dati centrali servono a distinguere e localizzare gli enti giuridici e le persone registrati, nonché a collegare tali dati.
+2 La registrazione dei dati nella banca dati centrale degli enti giuridici
+
+è di competenza dell’autorità federale di alta vigilanza. Quest’ultima
+provvede affinché i dati pubblici riguardanti gli enti giuridici siano
+gratuitamente accessibili per la consultazione individuale via Internet.
+3 La registrazione dei dati nella banca dati centrale delle persone spetta
+agli uffici del registro di commercio.
+4 La Confederazione è responsabile della sicurezza dei sistemi d’infor-
+
+mazione e della legalità del trattamento dei dati.
+
+599
+
+Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+600 Introdotto dal n. I 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in
+vigore dal 1° apr. 2020 (RU 2020 957; FF 2015 2849).
+
+334
+
+Complemento del Codice civile svizzero. LF
+
+220
+
+Art. 928c601
+D. Numero
+d’assicurato
+AVS e numero
+personale
+
+1 Per identificare le persone fisiche le autorità del registro di commercio utilizzano sistematicamente il numero d’assicurato AVS.
+2 Comunicano il numero d’assicurato AVS soltanto ai servizi e alle
+istituzioni che ne necessitano per adempiere i loro compiti legali relativi al registro di commercio e sono autorizzati a utilizzarlo sistematicamente.
+3 Alle persone fisiche iscritte nella banca dati centrale delle persone è
+
+inoltre attribuito un numero personale non significante.
+
 Titolo trentesimoprimo: Delle ditte commerciali
 Art. 944
 A. Formazione
@@ -22673,42 +22721,44 @@ in inganno e non ledano nessun interesse pubblico.
 2 Il Consiglio federale può determinare, per via d’ordinanza, in quale
 
 misura è lecito includere nelle ditte designazioni nazionali e territoriali.
-
-599
-
-334
-
-Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 945
 II. Imprese
 individuali
 1. Contenuto
-essenziale600
+essenziale602
 
 1 Chiunque esercita da solo un’azienda deve assumere come elemento
 
 essenziale della ditta il suo cognome, con o senza nomi.
 2 Se la ditta contiene altri cognomi, il cognome del titolare deve essere
 
-messo in evidenza.601
+messo in evidenza.603
 3 Non sono permesse aggiunte che accennino ad un rapporto di società.
+
+601
+
+Introdotto dal n. I 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in
+vigore dal 1° apr. 2020 (RU 2020 957; FF 2015 2849).
+602 Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+603 Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
+vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
+
+335
+
+220
+
+Codice delle obbligazioni
 
 Art. 946
 2. Diritto
 esclusivo di
 usare la ditta
-iscritta602
+iscritta604
 
 1 Una ditta iscritta nel registro di commercio non può essere adoperata
-
 come ditta nello stesso luogo da alcun altro e nemmeno da colui che
 abbia un cognome ed un nome identici a quelli in essa contenuti.
 2 Quest’ultimo
@@ -22719,36 +22769,42 @@ cognome, con o senza nome, un’aggiunta tale che la distingua chiaramente dalla
 3 Rimangono riservate, in favore delle ditte iscritte in un altro luogo, le
 
 disposizioni sulla concorrenza sleale.
-Art. 947 e 948603
-Art. 949604
-Art. 950605
+Art. 947 e 948605
+Art. 949606
+Art. 950607
 III. Ditte sociali
 1. Formazione
 della ditta
-
-600
-
-601
-602
-
-603
-
-604
-
-605
 
 1 Le società commerciali e le società cooperative possono scegliere
 
 liberamente la loro ditta, purché siano osservate le norme generali
 sulla formazione delle ditte. Nella ditta dev’essere indicata la forma
 giuridica.
+2 Il Consiglio federale stabilisce le abbreviazioni della forma giuridica
+ammesse.
 
-Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
-Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
-vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
+Art. 951608
+2. Diritto
+esclusivo di
+usare la ditta
+iscritta
+
+604
+
+605
+
+606
+
+607
+608
+
+336
+
+La ditta di una società commerciale o di una società cooperativa deve
+distinguersi chiaramente da ogni ditta, già iscritta in Svizzera, di
+società commerciali o società cooperative.
+
 Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
 limitata; adeguamento del diritto della società anonima, della società cooperativa,
 del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
@@ -22762,42 +22818,31 @@ commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 479
 2002 2841, 2004 3545).
 Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
 vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
+Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
+vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039). Vedi anche le disp. trans. di detta
+mod. alla fine del presente testo.
 
-335
+Complemento del Codice civile svizzero. LF
 
 220
 
-Codice delle obbligazioni
-
-2 Il Consiglio federale stabilisce le abbreviazioni della forma giuridica
-ammesse.
-
-Art. 951606
-2. Diritto
-esclusivo di
-usare la ditta
-iscritta
-
-La ditta di una società commerciale o di una società cooperativa deve
-distinguersi chiaramente da ogni ditta, già iscritta in Svizzera, di
-società commerciali o società cooperative.
 Art. 952
-
 IV. Succursali
 
 1 Le succursali devono avere la stessa ditta della sede principale; è
+
 tuttavia lecito farvi aggiunte che si riferiscano alla sola succursale.
 2 La ditta della succursale di un’azienda, la cui sede principale trovasi
 all’estero, deve inoltre indicare la sede principale e la sede della succursale, e contenere l’esplicita qualifica di succursale.
 
-Art. 953607
+Art. 953609
 V. ...
 
 Art. 954
 VI. Cambiamento di nome
 
 La ditta precedente può essere conservata se il nome, in essa contenuto, del titolare o di un socio è stato cambiato per legge o per decisione dell’autorità competente.
-Art. 954a608
+Art. 954a610
 
 B. Obbligo di
 usare la ditta
@@ -22809,31 +22854,13 @@ modifiche, la ditta o il nome iscritti nel registro di commercio.
 
 ammesso l’uso complementare di abbreviazioni, simboli, nomi
 commerciali, insegne o indicazioni analoghe.
-
-606
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
-vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039). Vedi anche le disp. trans. di detta
-mod. alla fine del presente testo.
-607 Abrogato dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal
-1° lug. 2016 (RU 2016 1507; FF 2014 8039).
-608 Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata;
-adeguamento del diritto della società anonima, della società cooperativa, del registro di
-commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791;
-FF 2002 2841, 2004 3545).
-
-336
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 955
-C. Sorveglianza609
+
+C. Sorveglianza611
 
 L’ufficiale del registro deve vegliare d’ufficio a che gli interessati
 osservino le disposizioni sulla formazione delle ditte.
-Art. 955a610
+Art. 955a612
 
 D. Riserva di
 altre disposizioni
@@ -22842,10 +22869,31 @@ federali
 L’iscrizione di una ditta nel registro di commercio non esenta l’avente
 diritto dall’obbligo di rispettare le altre disposizioni federali, in particolare quelle relative alla protezione dagli inganni nelle relazioni
 commerciali.
-Art. 956
 
+609
+
+Abrogato dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal
+1° lug. 2016 (RU 2016 1507; FF 2014 8039).
+610 Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata;
+adeguamento del diritto della società anonima, della società cooperativa, del registro di
+commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791;
+FF 2002 2841, 2004 3545).
+611 Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+612 Introdotto dall’all. n. 2 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
+
+337
+
+220
+
+Codice delle obbligazioni
+
+Art. 956
 E. Protezione
-della ditta611
+della ditta613
 
 1 Il diritto di usare la ditta d’un privato o d’una società commerciale o
 
@@ -22856,7 +22904,7 @@ esclusivamente al proprietario della medesima.
 cedere affinché cessi l’abuso e si faccia luogo, in caso di colpa, al
 risarcimento dei danni.
 
-Titolo trentesimosecondo:612
+Titolo trentesimosecondo:614
 Della contabilità commerciale e della presentazione dei
 conti
 Capo primo: Disposizioni generali
@@ -22877,26 +22925,6 @@ d’affari di almeno 500 000 franchi nell’ultimo esercizio;
 
 le persone giuridiche.
 
-609
-
-Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
-610 Introdotto dall’all. n. 2 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017
-(RU 2015 3631; FF 2009 7425).
-611 Nuovo testo giusta l’all. n. 2 della. LF del 21 giu. 2013, in vigore dal 1° gen. 2017
-(RU 2015 3631; FF 2009 7425).
-612 Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1°
-gen. 2013 (RU 2012 6679; FF 2008 1321). Vedi anche le disp. fin. di detta mod. alla fine
-del presente testo.
-
-337
-
-220
-
-Codice delle obbligazioni
-
 2 Devono tenere soltanto la contabilità delle entrate e delle uscite e la
 
 contabilità del patrimonio:
@@ -22913,7 +22941,7 @@ iscrivere nel registro di commercio;
 3.
 
 le fondazioni liberate dall’obbligo di designare un ufficio di
-revisione conformemente all’articolo 83b capoverso 2 CC613.
+revisione conformemente all’articolo 83b capoverso 2 CC615.
 
 3 Alle imprese di cui al capoverso 2 si applicano per analogia i principi
 
@@ -22924,6 +22952,21 @@ B. Contabilità
 1 La contabilità costituisce la base della presentazione dei conti. Regi-
 
 stra le operazioni e gli altri eventi necessari per esporre la situazione
+613
+
+Nuovo testo giusta l’all. n. 2 della. LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
+614 Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1°
+gen. 2013 (RU 2012 6679; FF 2008 1321). Vedi anche le disp. fin. di detta mod. alla fine
+del presente testo.
+615 RS 210
+
+338
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 patrimoniale e finanziaria nonché i risultati d’esercizio dell’impresa
 (situazione economica).
 2 La contabilità rispetta i principi della tenuta regolare dei conti. Van-
@@ -22964,20 +23007,9 @@ dei conti
 I. Scopo e
 contenuto
 
-613
-
-338
-
-RS 210
-
 1 I conti devono esporre la situazione economica dell’impresa in modo
 
 tale da consentire ai terzi di farsene un’opinione attendibile.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 I conti sono presentati nella relazione sulla gestione. Questa com-
 
 prende il conto annuale (chiusura contabile singola), che si compone
@@ -23004,6 +23036,12 @@ mesi seguenti la data di chiusura del bilancio o prevede che non potrà
 evitarlo, i conti sono allestiti in base al valore di alienazione per le
 parti dell’impresa interessate. Sono inoltre costituiti accantonamenti
 per le spese connesse con la cessazione dell’attività.
+339
+
+220
+
+Codice delle obbligazioni
+
 3 Le deroghe al principio della continuità di esercizio sono indicate
 nell’allegato; è inoltre descritta la loro influenza sulla situazione
 economica dell’impresa.
@@ -23049,12 +23087,6 @@ la continuità nella presentazione e nei criteri di valutazione;
 
 il divieto di compensare attivi e passivi come pure costi e ricavi.
 
-339
-
-220
-
-Codice delle obbligazioni
-
 2 La situazione delle singole poste del bilancio e dell’allegato è documentata mediante un inventario o in altro modo.
 3 La presentazione dei conti è adeguata alle particolarità dell’impresa e
 
@@ -23076,6 +23108,12 @@ per l’attività dell’impresa. Se sono redatti in una moneta estera, i valori
 sono indicati anche in moneta svizzera. I corsi di conversione applicati
 sono menzionati e se del caso commentati nell’allegato.
 4 I conti sono redatti in una delle lingue nazionali o in inglese.
+
+340
+
+Complemento del Codice civile svizzero. LF
+
+220
 
 Art. 958e
 D. Pubblicazione 1 Dopo essere stati approvati dall’organo competente, il conto annuale
@@ -23113,13 +23151,6 @@ su supporto cartaceo e munite di firma.
 cartaceo, su supporto elettronico o in forma analoga, sempreché sia
 garantita la concordanza con le operazioni e gli altri eventi cui si
 riferiscono e possano essere resi leggibili in ogni momento.
-
-340
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 4 Il Consiglio federale emana le disposizioni concernenti i libri da
 
 tenere, i principi applicabili alla loro tenuta e conservazione e i supporti d’informazione utilizzabili.
@@ -23145,6 +23176,13 @@ di chiusura del bilancio o nell’ambito del normale ciclo operativo
 dell’impresa o realizzati in altro modo. Gli altri attivi sono iscritti
 nell’attivo fisso.
 4 Nei passivi sono iscritti il capitale di terzi e il capitale proprio.
+
+341
+
+220
+
+Codice delle obbligazioni
+
 5 I debiti sono iscritti nel capitale di terzi se risultano da eventi passati,
 
 è probabile che comportino un deflusso di mezzi e il loro importo può
@@ -23174,12 +23212,6 @@ c. altri crediti a breve termine,
 d. scorte e prestazioni di servizi non fatturate,
 e. ratei e risconti attivi;
 
-341
-
-220
-
-Codice delle obbligazioni
-
 2.
 
 attivo fisso:
@@ -23194,6 +23226,9 @@ e. capitale sociale o capitale della fondazione non versato.
 passivi del bilancio devono figurare, in ordine di esigibilità
 decrescente, separatamente e nella sequenza qui appresso, almeno le
 poste seguenti:
+
+342
+
 1.
 
 capitale di terzi a breve termine:
@@ -23212,12 +23247,23 @@ c. accantonamenti e poste analoghe previste dalla legge;
 3.
 
 capitale proprio:
-a. capitale sociale o capitale della fondazione, se del caso
+
+Complemento del Codice civile svizzero. LF
+
+a.
+b.
+c.
+d.
+e.
+
+220
+
+capitale sociale o capitale della fondazione, se del caso
 suddiviso per categoria di diritti di partecipazione,
-b. riserva legale da capitale,
-c. riserva legale da utili,
-d. riserve facoltative da utili o perdite accumulate, queste ultime da iscriversi quale posta negativa,
-e. proprie quote del capitale, da iscriversi quale posta negativa.
+riserva legale da capitale,
+riserva legale da utili,
+riserve facoltative da utili o perdite accumulate, queste ultime da iscriversi quale posta negativa,
+proprie quote del capitale, da iscriversi quale posta negativa.
 
 3 Il bilancio o l’allegato devono contenere altre poste qualora ciò sia
 
@@ -23233,17 +23279,10 @@ economico;
 articolazione
 minima
 
-342
-
 1 Il conto economico espone i risultati dell’impresa durante l’esercizio.
 
 Può essere compilato come conto economico della produzione o come
 conto economico della vendita.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 Nel conto economico della produzione (metodo del costo comples-
 
 sivo) devono figurare, separatamente e nella sequenza qui appresso,
@@ -23290,6 +23329,12 @@ costi e ricavi straordinari, unici o relativi ad altri periodi contabili;
 
 devono figurare, separatamente e nella sequenza qui appresso, almeno
 le poste seguenti:
+343
+
+220
+
+Codice delle obbligazioni
+
 1.
 
 importo netto dei ricavi da forniture e prestazioni;
@@ -23328,12 +23373,6 @@ valore sulle poste dell’attivo fisso devono essere indicati separatamente nell
 5 Il conto economico o l’allegato devono contenere altre poste qualora
 ciò sia importante ai fini della valutazione dei risultati d’esercizio da
 parte di terzi o usuale nel settore d’attività dell’impresa.
-
-343
-
-220
-
-Codice delle obbligazioni
 
 Art. 959c
 C. Allegato
@@ -23377,6 +23416,10 @@ se del caso, una dichiarazione attestante che la media annua di
 posti di lavoro a tempo pieno non supera le 10, le 50 o le 250
 unità;
 
+Complemento del Codice civile svizzero. LF
+
+220
+
 3.
 
 la ditta commerciale, la forma giuridica e la sede delle imprese
@@ -23413,10 +23456,6 @@ l’importo totale delle garanzie costituite per i debiti di terzi;
 l’importo totale degli attivi utilizzati per garantire debiti dell’impresa, come pure degli attivi che si trovano sotto riserva di
 proprietà;
 
-Complemento del Codice civile svizzero. LF
-
-220
-
 10. gli impegni legali o effettivi, se è improbabile che comportino
 un deflusso di mezzi o il loro importo non può essere stimato
 in modo attendibile (impegni condizionali);
@@ -23437,8 +23476,14 @@ direttamente nel bilancio o nel conto economico.
 imprese debitrici di prestiti in obbligazioni devono indicare
 l’importo, il tasso d’interesse, la scadenza e le altre condizioni di tali
 prestiti.
-Art. 960
 
+345
+
+220
+
+Codice delle obbligazioni
+
+Art. 960
 D. Valutazione
 I. Principi
 
@@ -23472,13 +23517,6 @@ disposizioni concernenti singole categorie di attivi.
 
 3 Le perdite di valore dovute all’utilizzazione o al tempo e quelle
 dovute ad altri fattori vanno contabilizzate procedendo rispettivamente
-
-345
-
-220
-
-Codice delle obbligazioni
-
 ad ammortamenti e a rettifiche di valore. Gli ammortamenti e le rettifiche di valore devono essere effettuati in conformità ai principi generalmente ammessi nel commercio. Devono essere direttamente o
 indirettamente imputati agli attivi in questione, a carico del conto
 economico; non possono essere iscritti nei passivi.
@@ -23502,12 +23540,18 @@ un prezzo di mercato rilevabile devono essere indicati separatamente.
 2 Se gli attivi sono valutati al corso o al prezzo di mercato della data di
 chiusura del bilancio, può essere effettuata una rettifica di valore a
 carico del conto economico al fine di tenere conto delle fluttuazioni dei
+
+346
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 corsi. Siffatte rettifiche non sono tuttavia ammesse se ne risulta un
 valore inferiore tanto al costo di acquisto quanto al corso di borsa, ove
 quest’ultimo sia più basso del costo di acquisto. L’importo totale delle
 riserve di fluttuazione dev’essere indicato separatamente nel bilancio o
 nell’allegato.
-
 Art. 960c
 3. Scorte e
 prestazioni
@@ -23515,6 +23559,7 @@ di servizi
 non fatturate
 
 1 Nelle valutazioni successive le scorte e le prestazioni di servizi non
+
 fatturate vanno contabilizzate al valore di alienazione se, tenuto conto
 dei costi che devono ancora essere sostenuti, alla data di chiusura del
 bilancio tale valore è inferiore al costo di acquisto o di produzione.
@@ -23528,13 +23573,6 @@ Art. 960d
 
 zazione o di una detenzione a lungo termine.
 2 Per lungo termine s’intende un periodo superiore a dodici mesi.
-
-346
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 3 Per partecipazioni s’intendono le quote del capitale di un’altra impresa che sono detenute a lungo termine e procurano un’influenza determinante. Quest’ultima è presunta se le quote rappresentano almeno il
 20 per cento dei diritti di voto.
 
@@ -23565,6 +23603,12 @@ ristrutturazioni;
 misure volte a garantire durevolmente la prosperità dell’impresa.
 
 4 Gli accantonamenti che non sono più giustificati non devono obbligatoriamente essere sciolti.
+
+347
+
+220
+
+Codice delle obbligazioni
 
 Capo terzo: Presentazione dei conti delle grandi imprese
 Art. 961
@@ -23604,12 +23648,6 @@ a cinque anni e oltre cinque anni;
 gli onorari corrisposti all’ufficio di revisione per i servizi di
 revisione e per gli altri servizi da esso forniti, indicando separatamente i rispettivi importi.
 
-347
-
-220
-
-Codice delle obbligazioni
-
 Art. 961b
 C. Conto dei
 flussi di tesoreria
@@ -23617,12 +23655,13 @@ flussi di tesoreria
 Il conto dei flussi di tesoreria espone separatamente le variazioni di
 liquidità derivanti dall’attività di esercizio, dall’attività di investimento
 e dall’attività di finanziamento.
-Art. 961c
 
 D. Relazione
 annuale
 
 1 La relazione annuale espone l’andamento degli affari e la situazione
+
+Art. 961c
 economica dell’impresa e, se del caso, del gruppo alla fine dell’esercizio, evidenziandone gli aspetti che non figurano nel conto
 annuale.
 2 La relazione annuale fornisce segnatamente ragguagli su:
@@ -23655,6 +23694,13 @@ le prospettive dell’impresa.
 
 sizione della situazione economica dell’impresa offerta dal conto
 annuale.
+
+348
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 961d
 E. Agevolazioni
 in caso di conto
@@ -23668,9 +23714,6 @@ allestisce un conto di gruppo in base a una norma contabile riconosciuta.
 2 Possono chiedere che i conti siano presentati conformemente alle
 
 disposizioni del presente capo:
-
-348
-
 1.
 
 soci che rappresentino almeno il 10 per cento del capitale sociale;
@@ -23684,10 +23727,6 @@ cento di quelli dell’associazione;
 
 qualsiasi socio o membro personalmente responsabile o tenuto
 a effettuare versamenti suppletivi.
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 Capo quarto:
 Chiusura contabile in base a una norma contabile
@@ -23734,9 +23773,15 @@ contabile riconosciuta si estingue se viene allestito un conto di gruppo
 in base a una norma contabile riconosciuta.
 4 La scelta della norma riconosciuta spetta all’organo superiore di
 direzione o di amministrazione, salvo che lo statuto, il contratto di
+
+349
+
+220
+
+Codice delle obbligazioni
+
 società o l’atto di fondazione dispongano altrimenti o che tale scelta
 sia operata dall’organo supremo.
-
 Art. 962a
 B. Norme
 contabili
@@ -23754,13 +23799,6 @@ revisore abilitato. La chiusura contabile dev’essere sottoposta a revisione or
 4 Le chiusure contabili effettuate in base a una norma riconosciuta
 
 devono essere sottoposte all’organo supremo in occasione dell’approvazione del conto annuale, ma non devono essere formalmente approvate.
-
-349
-
-220
-
-Codice delle obbligazioni
-
 5 Il Consiglio federale designa le norme riconosciute. Può stabilire le
 
 condizioni cui sono subordinati la scelta di una norma o il passaggio
@@ -23797,14 +23835,19 @@ la cerchia delle imprese da consolidare.
 
 gare l’obbligo di allestire il conto di gruppo a un’impresa controllata,
 purché quest’ultima, attraverso una maggioranza di voti o in altra
+
+350
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 guisa, riunisca sotto una direzione unica le altre imprese e comprovi di
 esercitare effettivamente tale controllo.
 Art. 963a
 B. Esonero
 dall’obbligo di
 allestimento
-
-350
 
 1 Una persona giuridica è esonerata dall’obbligo di allestire il conto di
 
@@ -23825,10 +23868,6 @@ svizzere o secondo disposizioni estere equivalenti; o
 3.
 
 ha delegato l’obbligo di allestire il conto di gruppo a un’impresa controllata conformemente all’articolo 963 capoverso 4.
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 2 Il conto di gruppo dev’essere tuttavia allestito se:
 
@@ -23877,6 +23916,12 @@ fondazioni soggette per legge a revisione ordinaria.
 3 Il conto di gruppo delle altre imprese è soggetto ai principi della
 
 presentazione regolare dei conti. Nell’allegato del conto di gruppo
+351
+
+220
+
+Codice delle obbligazioni
+
 l’impresa menziona le regole di valutazione. Ove se ne scosti, deve
 indicarlo nell’allegato e fornire in altro modo i dati necessari per
 conoscere lo stato del patrimonio, la situazione finanziaria e i risultati
@@ -23897,15 +23942,9 @@ un socio o un membro di un’associazione personalmente responsabile o tenuto a 
 
 l’autorità di vigilanza sulle fondazioni lo richiede.
 
-351
+Art. 964616
 
-220
-
-Codice delle obbligazioni
-
-Art. 964614
-
-Parte quinta: Dei titoli di credito (cartevalori)615
+Parte quinta: Dei titoli di credito (cartevalori)617
 Titolo trentesimoterzo:
 Dei titoli nominativi, dei titoli al portatore e dei titoli
 all’ordine
@@ -23930,6 +23969,21 @@ zione se non contro consegna del titolo.
 2 Il debitore, qualora non gli sia imputabile dolo o negligenza grave, si
 
 libera soddisfacendo alla scadenza il creditore che risulta dal titolo.
+
+616
+
+Abrogato dal n. I delIa LF del 22 dic. 1999, con effetto dal 1° giu. 2002 (RU 2002 949;
+FF 1999 4457).
+617 Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189;
+FF 1931 539, 1932 201). Vedi le disp. fin. e trans. tit. XXIV–XXXIII, alla fine del
+presente Codice.
+
+352
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 967
 C. Trasferimento
 del titolo di
@@ -23958,33 +24012,18 @@ biale.
 2 La girata riempita, accompagnata dalla consegna del titolo, costitui-
 
 sce una forma sufficiente di trasferimento.
-
-614
-
-Abrogato dal n. I delIa LF del 22 dic. 1999, con effetto dal 1° giu. 2002 (RU 2002 949;
-FF 1999 4457).
-615 Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189;
-FF 1931 539, 1932 201). Vedi le disp. fin. e trans. tit. XXIV–XXXIII, alla fine del
-presente Codice.
-
-352
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 969
 2. Effetti
 
 Con la girata e la consegna del titolo girato, se questo è trasferibile,
 tutti i diritti del girante passano al giratario, purché il contrario non
 risulti dal contenuto o dalla natura del titolo.
+Art. 970
 
 D. Conversione
 
 1 Un titolo all’ordine o nominativo può essere convertito in un titolo al
 
-Art. 970
 portatore solo col consenso di tutte le persone a cui conferisce diritti o
 impone obblighi. Il consenso dev’essere dato con annotazioni sul titolo
 stesso.
@@ -24010,9 +24049,15 @@ Effetti
 1 Pronunciato l’ammortamento, chi l’ha ottenuto può esercitare i suoi
 
 diritti anche senza titolo o chiedere il rilascio di un nuovo titolo.
-2 Del resto, la procedura d’ammortamento e gli effetti di questo sono
+353
 
+220
+
+Codice delle obbligazioni
+
+2 Del resto, la procedura d’ammortamento e gli effetti di questo sono
 retti dalle norme riguardanti le singole specie di titoli di credito.
+
 Art. 973
 F. Norme
 particolari
@@ -24020,41 +24065,30 @@ particolari
 Rimangono riservate le norme particolari riguardanti le singole specie
 di titoli di credito, in ispecial modo la cambiale, l’assegno bancario ed
 i titoli di pegno.
-Art. 973a616
+Art. 973a618
 
 1 Il depositario è autorizzato a custodire, senza separarli, titoli di
 G. Custodia
 collettiva,
-credito
-fungibili di più deponenti, salvo che un deponente esiga esplicertificato
+credito fungibili di più deponenti, salvo che un deponente esiga esplicertificato
 globale e diritti
-citamente
-che i suoi titoli siano custoditi separatamente.
+citamente che i suoi titoli siano custoditi separatamente.
 valori
 2 Se titoli di credito fungibili sono affidati a un depositario in custodia
 I. Custodia
 collettiva di titoli
 collettiva, con la fornitura al depositario il deponente diventa comprodi credito
-616
-
-Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-
-353
-
-220
-
-Codice delle obbligazioni
 
 prietario per quote dei titoli di credito della stessa categoria appartenenti al portafoglio custodito collettivamente. Per stabilire la quota è
 determinante il valore nominale o, nel caso dei titoli di credito senza
 valore nominale, il loro numero.
+
 3 Il deponente ha diritto, in ogni momento e indipendentemente dalla
 
 partecipazione o dal consenso degli altri deponenti, a farsi consegnare,
 nella misura della sua quota, titoli di credito appartenenti al portafoglio
 custodito collettivamente.
-Art. 973b617
+Art. 973b619
 II. Certificato
 globale
 
@@ -24067,11 +24101,27 @@ singoli diritti che esso rappresenta. Esso è comproprietà dei deponenti
 partecipanti, proporzionalmente alla loro partecipazione. Alla posizione giuridica e ai diritti dei comproprietari del certificato globale si
 applica per analogia l’articolo 973a capoverso 2.
 
-Art. 973c618
+Art. 973c620
 III. Diritti valori
+
+618
 
 1 Il debitore può emettere diritti con la stessa funzione di titoli di
 credito (diritti valori) o sostituire con diritti valori titoli di credito o
+
+Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+619 Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+620 Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+
+354
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 certificati globali fungibili affidati a un solo depositario, sempre che le
 condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
 2 Il debitore tiene un registro dei diritti valori che ha emesso, nel quale
@@ -24083,19 +24133,6 @@ effettivi soltanto in conformità di tale iscrizione.
 4 Il trasferimento di diritti valori necessita di una dichiarazione scritta
 di cessione. La loro costituzione in pegno sottostà alle disposizioni
 concernenti il diritto di pegno sui crediti.
-
-617
-
-Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-618 Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-
-354
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 Capo secondo: Dei titoli nominativi
 Art. 974
@@ -24137,6 +24174,12 @@ C. Ammortamento
 
 più semplice, riducendo il numero delle pubbliche diffide o abbreviando i termini, oppure riservarsi il diritto di pagare validamente
 anche senza presentazione del titolo e senza ammortamento, quando il
+355
+
+220
+
+Codice delle obbligazioni
+
 creditore attesti mediante atto pubblico o scrittura autenticata l’annullamento del titolo e l’estinzione del debito.
 
 Capo terzo: Dei titoli al portatore
@@ -24149,13 +24192,6 @@ diritto che vi è menzionato.
 2 Il debitore tuttavia non ha più il diritto di pagare se l’autorità giudi-
 
 ziaria o di polizia glielo abbia inibito.
-
-355
-
-220
-
-Codice delle obbligazioni
-
 Art. 979
 B. Eccezioni
 del debitore
@@ -24188,14 +24224,26 @@ state ammortizzate o che siano fornite garanzie per il loro ammontare.
 Art. 981
 C. Ammortamento
 I. In generale
-1. Domanda619
+1. Domanda621
+
+621
+
+356
 
 1 L’ammortamento dei titoli al portatore, come azioni, obbligazioni,
 
 buoni di godimento, fogli di cedole, scontrini per il rinnovo di tali fogli
 (talloni), è pronunciato dal giudice ad istanza di chi ha diritto al titolo;
 non possono essere ammortizzate singole cedole.
-2 ...620
+
+Nuovo testo giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+
+Complemento del Codice civile svizzero. LF
+
+220
+
+2 ...622
 3 L’istante deve render verosimili il possesso e la perdita del titolo.
 4 Qualora l’istante abbia smarrito soltanto il foglio di cedole o il tal-
 
@@ -24212,19 +24260,6 @@ debitore del titolo di solverlo, sotto pena di doppio pagamento.
 
 per analogia alle singole cedole che scadono durante il procedimento
 le norme riguardanti l’ammortamento delle cedole.
-619
-
-Nuovo testo giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-620 Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
-(RU 2000 2355; FF 1999 2427).
-
-356
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 983
 3. Diffida.
 Termine di
@@ -24262,6 +24297,18 @@ b. Se il titolo non 1 Quando il titolo smarrito non sia prodotto entro il termin
 
 giudice potrà dichiararlo annullato o, secondo le circostanze, ordinare
 ulteriori provvedimenti.
+
+622
+
+Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+(RU 2000 2355; FF 1999 2427).
+
+357
+
+220
+
+Codice delle obbligazioni
+
 2 L’ammortamento d’un titolo al portatore sarà immediatamente pubblicato nel Foglio ufficiale svizzero di commercio e in ogni altro modo
 che il giudice reputerà opportuno.
 3 Pronunciato l’ammortamento, l’istante potrà chiedere a sue spese il
@@ -24277,12 +24324,6 @@ istanza di chi vi ha diritto, che il loro ammontare sia depositato in giudizio a
 2 Trascorsi tre anni dal giorno della scadenza, il giudice ordina che
 l’ammontare depositato sia consegnato all’istante, sempreché nel frattempo non siasi presentato alcuno che abbia diritto all’esazione.
 
-357
-
-220
-
-Codice delle obbligazioni
-
 Art. 988
 III. Biglietti di
 banca e titoli
@@ -24291,7 +24332,7 @@ analoghi
 Quando si tratti di biglietti di banca ed altri titoli al portatore, emessi in
 gran numero per somme fisse, pagabili a vista e destinati a circolare in
 luogo di denaro, non si fa luogo ad ammortamento.
-Art. 989621
+Art. 989623
 
 D. Cartella
 ipotecaria
@@ -24306,6 +24347,17 @@ Art. 990
 È capace di obbligarsi per cambiale o per vaglia cambiario chiunque
 può obbligarsi per contratto.
 
+623
+
+358
+
+Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e
+diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 B. Della cambiale
 I. Della emissione e della forma della cambiale
 Art. 991
@@ -24313,10 +24365,6 @@ Art. 991
 
 La cambiale contiene:
 1.
-
-621
-
-358
 
 la denominazione di cambiale inserita nel contesto del titolo ed
 espressa nella lingua in cui esso è redatto;
@@ -24348,13 +24396,6 @@ l’indicazione della data e del luogo dove la cambiale è emessa;
 8.
 
 la sottoscrizione di colui che emette la cambiale (traente).
-
-Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e
-diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 Art. 992
 2. Requisiti
@@ -24391,12 +24432,18 @@ domiciliata
 La cambiale può essere pagabile al domicilio di un terzo, sia nel luogo
 del domicilio del trattario, sia in altro luogo.
 
+359
+
+220
+
+Codice delle obbligazioni
+
+Art. 995
 5. Promessa
 d’interessi
 
 1 Nella cambiale pagabile a vista o a certo tempo vista il traente può
 
-Art. 995
 disporre che la somma sia produttiva d’interessi. In qualunque altra
 specie di cambiale la promessa d’interessi si ha per non scritta.
 2 Il tasso d’interesse deve essere indicato nella cambiale; mancando
@@ -24422,16 +24469,11 @@ persone incapaci
 di obbligarsi
 
 Se la cambiale contiene firme di persone incapaci di obbligarsi cambiariamente, firme false o di persone immaginarie, ovvero firme che
-359
-
-220
-
-Codice delle obbligazioni
-
 per qualsiasi altra ragione non obbligano le persone che hanno firmato
 la cambiale o col nome delle quali essa è stata firmata, le obbligazioni
 degli altri firmatari restano tuttavia valide.
 Art. 998
+
 8. Firma senza
 poteri
 
@@ -24451,10 +24493,16 @@ Art. 1000
 10. Cambiale
 in bianco
 
+360
+
 Se una cambiale, incompleta quando fu emessa, venga completata
 contrariamente agli accordi interceduti, l’inosservanza di tali accordi
 non può essere opposta al portatore, a meno che questi abbia acquistato la cambiale in mala fede, ovvero abbia commesso colpa grave
 acquistandola.
+
+Complemento del Codice civile svizzero. LF
+
+220
 
 II. Della girata
 Art. 1001
@@ -24475,13 +24523,6 @@ Art. 1002
 
 sia subordinata si ha per non scritta.
 2 La girata parziale è nulla.
-
-360
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 3 La girata al portatore vale come girata in bianco.
 
 Art. 1003
@@ -24526,6 +24567,12 @@ e del pagamento.
 2 Egli può vietare una nuova girata; in questo caso non è responsabile
 
 verso coloro ai quali la cambiale sia stata ulteriormente girata.
+361
+
+220
+
+Codice delle obbligazioni
+
 Art. 1006
 c. Legittimazione del portatore
 
@@ -24545,19 +24592,15 @@ Art. 1007
 
 La persona contro la quale sia promossa azione cambiaria non può
 opporre al portatore le eccezioni fondate sui rapporti suoi personali col
-
-361
-
-220
-
-Codice delle obbligazioni
-
 traente o con i portatori precedenti a meno che il portatore, acquistando la cambiale, abbia agito scientemente a danno del debitore.
-Art. 1008
+
 6. Girata per
 procura
 
-1 Se alla girata è apposta la clausola «valuta per incasso», «per incasso», «per procura» od ogni altra che implichi un semplice mandato, il
+1 Se alla girata è apposta la clausola «valuta per incasso», «per incas-
+
+Art. 1008
+so», «per procura» od ogni altra che implichi un semplice mandato, il
 portatore può esercitare tutti i diritti inerenti alla cambiale, ma non può
 girarla che per procura.
 2 Gli obblighi non possono in questo caso opporre al portatore se non
@@ -24582,8 +24625,15 @@ Art. 1010
 la scadenza o
 il protesto
 
+362
+
 1 La girata posteriore alla scadenza produce gli stessi effetti di una
 girata anteriore. Nondimeno la girata fatta posteriormente al protesto
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 per mancato pagamento o dopo spirato il termine per levare protesto
 produce solo gli effetti di una cessione ordinaria.
 2 La girata senza data si presume, fino a prova contraria, fatta prima
@@ -24601,16 +24651,9 @@ Art. 1012
 divieto di
 presentazione
 
-362
-
 1 In qualsiasi cambiale il traente può prescrivere che essa sia presentata
 
 per l’accettazione, fissando o non fissando un termine.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 Egli può vietare nella cambiale che essa sia presentata alla accetta-
 
 zione, a meno che non sia pagabile presso un terzo, o in luogo diverso
@@ -24646,6 +24689,13 @@ dell’inosservanza di tale richiesta se non sia stata menzionata nel protesto.
 2 Il portatore non è obbligato a consegnare al trattario la cambiale pre-
 
 sentata per l’accettazione.
+
+363
+
+220
+
+Codice delle obbligazioni
+
 Art. 1015
 5. Forma della
 accettazione
@@ -24665,13 +24715,6 @@ limitata
 
 1 L’accettazione deve essere incondizionata; il trattario può limitarla
 ad una parte della somma.
-
-363
-
-220
-
-Codice delle obbligazioni
-
 2 Qualsiasi altra modificazione apportata nell’accettazione al tenore
 della cambiale equivale a rifiuto di accettazione; nondimeno l’accettante resta obbligato nei termini della sua accettazione.
 
@@ -24705,9 +24748,16 @@ Art. 1019
 b. Accettazione
 cancellata
 
+364
+
 1 Se l’accettazione apposta sulla cambiale del trattario è da lui cancel-
 
 lata prima di restituire il titolo, l’accettazione si ha per rifiutata. La
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 cancellazione si reputa fatta, fino a prova contraria, prima della restituzione del titolo.
 2 Nondimeno, se il trattario ha dato notizia dell’accettazione per iscrit-
 
@@ -24725,14 +24775,7 @@ tario della cambiale.
 Art. 1021
 2. Forma
 
-364
-
 1 L’avallo è apposto sulla cambiale o sull’allungamento.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 È espresso con le parole «per avallo» o con ogni altra formula equivalente; è sottoscritto dall’avallante.
 3 Si considera dato colla sola firma dell’avallante apposta sulla faccia
 anteriore della cambiale, purché non si tratti della firma del trattario o
@@ -24763,6 +24806,12 @@ Art. 1023
 
 a vista;
 a certo tempo vista;
+365
+
+220
+
+Codice delle obbligazioni
+
 a certo tempo data;
 a giorno fisso.
 2 Le cambiali ad altre scadenze o a scadenze successive sono nulle.
@@ -24782,12 +24831,6 @@ Art. 1025
 certo tempo vista
 
 data dell’accettazione o da quella del protesto.
-
-365
-
-220
-
-Codice delle obbligazioni
 
 2 In
 
@@ -24822,6 +24865,13 @@ vecchio stile
 dario è differente da quello del luogo di emissione, la data della scadenza si intende fissata secondo il calendario del luogo di pagamento.
 2 Se una cambiale tratta fra due piazze che hanno calendari diversi è
 pagabile a certo tempo data, la scadenza è stabilita contando dal giorno
+
+366
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 che, secondo il calendario del luogo di pagamento, corrisponde al
 giorno dell’emissione.
 3 I termini di presentazione delle cambiali sono calcolati in conformità
@@ -24837,20 +24887,13 @@ Art. 1028
 1. Presentazione
 per il pagamento
 
-366
-
 1 Il portatore di una cambiale pagabile a giorno fisso o a certo tempo
 
 data o vista deve presentarla al pagamento nel giorno in cui essa è
 pagabile o in uno dei due giorni feriali successivi.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 La presentazione della cambiale ad una stanza di compensazione
 riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione
-per il pagamento.622
+per il pagamento.624
 
 Art. 1029
 2. Diritto alla
@@ -24882,6 +24925,18 @@ colo.
 sua non vi sia dolo o colpa grave. Egli è tenuto ad accertare la regolare
 continuità delle girate ma non a verificare l’autenticità delle firme dei
 giranti.
+
+624
+
+Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal
+1° mag. 2004 (RU 2004 1985; FF 2002 5413).
+
+367
+
+220
+
+Codice delle obbligazioni
+
 Art. 1031
 4. Pagamento in
 moneta estera
@@ -24904,18 +24959,6 @@ indicata (clausola di pagamento effettivo in moneta estera).
 zione ma un valore diverso nel Paese di emissione e in quello del
 pagamento, si presume che l’indicazione si riferisca alla moneta del
 luogo di pagamento.
-
-622
-
-Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal
-1° mag. 2004 (RU 2004 1985; FF 2002 5413).
-
-367
-
-220
-
-Codice delle obbligazioni
-
 Art. 1032
 5. Deposito
 
@@ -24926,9 +24969,13 @@ del titolo.
 
 VII. Del regresso per mancata accettazione o per
 mancato pagamento
-Art. 1033623
+Art. 1033625
 1. Regresso del
 portatore
+
+625
+
+368
 
 Il portatore può esercitare il regresso contro i giranti, il traente e gli
 altri obbligati:
@@ -24946,6 +24993,13 @@ di cessazione dei pagamenti, ancorché non constatata con sentenza; di esecuzion
 3.
 
 in caso di fallimento del traente di una cambiale non accettabile.
+
+Nel testo tedesco, questo art. ha due capoversi. Il contenuto del secondo abbraccia il
+disposto incominciante con la locuzione «anche prima della scadenza…».
+
+Complemento del Codice civile svizzero. LF
+
+220
 
 Art. 1034
 2. Protesto
@@ -24973,17 +25027,6 @@ pagamento e dal protesto per mancato pagamento.
 5 In caso di cessazione di pagamenti del trattario, abbia o non abbia
 
 accettato, o in caso di esecuzione infruttuosa sui suoi beni, il portatore
-623
-
-368
-
-Nel testo tedesco, questo art. ha due capoversi. Il contenuto del secondo abbraccia il
-disposto incominciante con la locuzione «anche prima della scadenza…».
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 non può esercitare il regresso che dopo aver presentato la cambiale al
 trattario per il pagamento e dopo aver levato protesto.
 6 In caso di fallimento del trattario, abbia o non abbia accettato, e nel
@@ -25022,6 +25065,12 @@ tentata invano;
 la sottoscrizione della persona o dell’ufficio pubblico che ha
 steso il protesto.
 
+369
+
+220
+
+Codice delle obbligazioni
+
 2 In caso di pagamento parziale dev’esserne fatta menzione nel pro-
 
 testo.
@@ -25041,13 +25090,6 @@ aggiungere il protesto ad uno degli esemplari o all’originale della cambiale.
 3 Menzione dev’essere fatta di questa operazione sugli altri esemplari
 
 o sulla copia.
-
-369
-
-220
-
-Codice delle obbligazioni
-
 Art. 1038
 e. In caso di
 accettazione
@@ -25099,6 +25141,13 @@ gl’indicati al bisogno e gli accettanti per intervento.
 3 La persona o l’ufficio pubblico che leva i protesti deve conservarne
 
 le copie, disposte per ordine cronologico.
+
+370
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 1041
 h. Vizi di forma
 
@@ -25116,13 +25165,6 @@ giorno in cui ha ricevuto l’avviso deve informare il precedente girante
 dell’avviso ricevuto, indicando i nomi e gli indirizzi di coloro che
 hanno dato gli avvisi precedenti, e così di seguito, risalendo fino al
 traente. I termini predetti decorrono dal ricevimento dell’avviso precedente.
-
-370
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 Se in conformità del precedente capoverso l’avviso è dato ad un fir-
 
 matario della cambiale, analogo avviso deve essere dato entro lo stesso
@@ -25156,9 +25198,15 @@ cambiale nei termini prescritti né dagli avvisi. La prova dell’inosservanza d
 3 Se la clausola è apposta dal traente produce i suoi effetti nei confronti
 di tutti i firmatari; se è apposta da un girante o da un avallante, produce i suoi effetti soltanto rispetto a costui. Se la clausola è apposta dal
 traente, e il portatore fa levare il protesto, le spese restano a suo carico.
+
+371
+
+220
+
+Codice delle obbligazioni
+
 Se la clausola è apposta da un girante o da un avallante, le spese per il
 protesto, qualora sia levato, sono ripetibili contro tutti i firmatari.
-
 Art. 1044
 5. Responsabilità 1 Il traente, l’accettante, il girante e l’avallante della cambiale risponsolidale degli
 dono in solido verso il portatore.
@@ -25174,13 +25222,6 @@ biale.
 
 contro gli altri, anche se posteriori a colui contro il quale si sia prima
 proceduto.
-
-371
-
-220
-
-Codice delle obbligazioni
-
 Art. 1045
 6. Estensione
 del diritto del
@@ -25240,10 +25281,17 @@ cambiale, del
 protesto e della
 quietanza
 
+372
+
 1 Qualsiasi obbligato contro il quale sia stato o possa essere promosso
 
 il regresso può esigere, contro pagamento, la consegna della cambiale
 col protesto e il conto di ritorno quietanzato.
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 2 Qualsiasi girante che ha pagato la cambiale può cancellare la propria
 
 girata e quelle dei giranti susseguenti.
@@ -25265,13 +25313,6 @@ e. Rivalsa
 Art. 1049
 rimborsarsi con una nuova cambiale (rivalsa) tratta a vista su uno dei
 propri garanti e pagabile al domicilio di costui.
-
-372
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 La rivalsa comprende, oltre le somme indicate negli articoli 1045 e
 
 1046, un diritto di provvigione e la tassa di bollo sulla rivalsa.
@@ -25309,6 +25350,12 @@ maggiore
 
 altro caso di forza maggiore) impedisce di presentare la cambiale o di
 levare il protesto nei termini stabiliti, questi sono prolungati.
+373
+
+220
+
+Codice delle obbligazioni
+
 2 Il portatore è tenuto a dare avviso senza indugio del caso di forza
 
 maggiore al girante precedente e a fare, sulla cambiale o sull’allungamento, menzione datata e sottoscritta di questo avviso; per il resto si
@@ -25324,13 +25371,6 @@ può essere esercitato senza bisogno di presentazione e di protesto.
 decorre dalla data in cui il portatore, anche prima che sia scaduto il
 termine di presentazione, ha dato avviso della forza maggiore al girante precedente; nelle cambiali a certo tempo vista al termine di 30 giorni
 si aggiunge il termine dalla vista indicato nella cambiale.
-
-373
-
-220
-
-Codice delle obbligazioni
-
 6 Non sono considerati casi di forza maggiore i fatti puramente personali al portatore o alla persona da lui incaricata di presentare la cambiale o di levare il protesto.
 
 Art. 1052
@@ -25363,6 +25403,11 @@ dalla provvista, questi spettano al portatore.
 3 Tosto che il fallimento sia stato pubblicato o la cessione sia stata
 
 notificata al trattario, questi può pagare soltanto al portatore debitamente legittimato, contro restituzione della cambiale.
+374
+
+Complemento del Codice civile svizzero. LF
+
+220
 
 IX. Dell’intervento
 Art. 1054
@@ -25378,14 +25423,8 @@ regresso.
 già obbligata cambiariamente, tranne l’accettante.
 4 L’interveniente deve, nei due giorni feriali successivi all’intervento,
 darne avviso a colui per il quale è intervenuto. In caso di inosservanza
-
-374
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 di tale termine egli è responsabile della sua negligenza se abbia causato danno, senza però che l’ammontare del risarcimento possa superare quello della cambiale.
+
 Art. 1055
 2. Dell’accettazione per
 intervento
@@ -25424,6 +25463,13 @@ Art. 1057
 per intervento risponde verso il portatore e verso i
 giranti susseguenti a colui per il quale è intervenuto, nello stesso modo
 di questo.
+
+375
+
+220
+
+Codice delle obbligazioni
+
 2 Nonostante l’accettazione per intervento, colui per il quale è stata
 data e i suoi garanti possono chiedere al portatore, contro rimborso
 della somma indicata nell’articolo 1045, la consegna della cambiale,
@@ -25442,18 +25488,12 @@ essere pagata da colui per il quale l’intervento ha luogo.
 3 Esso deve essere fatto al più tardi nel giorno successivo all’ultimo
 
 giorno consentito per levare il protesto per mancato pagamento.
-
-375
-
-220
-
-Codice delle obbligazioni
-
 Art. 1059
 b. Obblighi del
 portatore
 
 1 Se la cambiale è stata accettata da intervenienti che hanno il loro
+
 domicilio nel luogo del pagamento o se sono state indicate per pagare
 al bisogno persone che hanno il loro domicilio nel detto luogo, il portatore deve presentare la cambiale a tutte queste persone e, se del caso,
 levare protesto per mancato pagamento non più tardi del giorno seguente all’ultimo consentito per levare il protesto.
@@ -25489,10 +25529,17 @@ portatore.
 Concorso
 d’intervenienti
 
+376
+
 1 Chi paga per intervento acquista i diritti inerenti alla cambiale contro
 
 colui per il quale ha pagato e contro coloro che sono obbligati cambiariamente verso quest’ultimo; ma non può girare nuovamente la
 cambiale.
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 2 I giranti susseguenti all’obbligato per il quale il pagamento è stato
 fatto sono liberati.
 3 Se più persone offrono il pagamento per intervento, è preferita quella
@@ -25510,13 +25557,6 @@ esemplari
 2 I duplicati devono essere numerati nel contesto di ciascun titolo; in
 
 difetto, si considerano come altrettante cambiali distinte.
-
-376
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 3 Il portatore può chiedere il rilascio di duplicati a sue spese, salvo che
 
 dalla cambiale risulti che essa è tratta come sola di cambio. A tale
@@ -25554,13 +25594,18 @@ che il duplicato inviato per l’accettazione non gli è stato consegnato malgra
 che l’accettazione o il pagamento non ha potuto essere ottenuto
 su altro duplicato.
 
+377
+
+220
+
+Codice delle obbligazioni
+
 Art. 1066
 2. Delle copie
 a. Forma
 ed effetti
 
 1 Qualsiasi portatore di una cambiale ha diritto di farne una o più
-
 copie.
 2 La copia deve riprodurre esattamente l’originale con le girate e tutte
 
@@ -25579,12 +25624,6 @@ a consegnarlo al portatore legittimo della copia.
 
 persone che hanno girato o avallato la copia se non dopo aver fatto
 constare con protesto che l’originale non gli è stato consegnato malgrado sua richiesta.
-377
-
-220
-
-Codice delle obbligazioni
-
 3 Se l’originale dopo l’ultima girata apposta prima che la copia sia
 
 stata fatta, porti la clausola «da qui la girata non vale che sulla copia»
@@ -25611,6 +25650,13 @@ utile o da quella della scadenza, se vi sia la clausola «senza spese».
 
 prescrivono in sei mesi a decorrere dal giorno in cui il girante ha pagato la cambiale o dal giorno in cui l’azione di regresso è stata promossa
 contro di lui.
+
+378
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 1070
 2. Interruzione
 a. Cause
@@ -25628,19 +25674,13 @@ quale è stato compiuto l’atto interruttivo.
 
 eguale durata.
 
-378
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 XIII. Dell’ammortamento
 Art. 1072
 1. Misure
 provvisionali
 
 1 Chi ha smarrito una cambiale può chiedere al giudice che vieti al
-trattario di pagarla.624
+trattario di pagarla.626
 2 Pronunciando questo divieto, il giudice autorizza il trattario a depositare alla scadenza la somma della cambiale e designa il luogo del
 deposito.
 
@@ -25669,22 +25709,9 @@ il tenore essenziale.
 Art. 1075
 b. Diffida
 
+626
+
 Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il giudice diffida, mediante pubblico avviso, lo sconosciuto
-portatore a produrla entro un dato termine, sotto comminatoria
-dell’ammortamento.
-Art. 1076
-
-c. Termini
-
-1 Il termine per produrre la cambiale non dev’essere minore di tre mesi, né maggiore di un anno.
-2 Per le cambiali scadute il giudice può tuttavia stabilire un termine
-
-minore di tre mesi, se venisse prima a compiersene la prescrizione.
-3 Il termine decorre per le cambiali scadute dal giorno in cui fu pubbli-
-
-cata la prima diffida, per le cambiali non ancora scadute dalla scadenza.
-
-624
 
 Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal
 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
@@ -25695,10 +25722,23 @@ Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigor
 
 Codice delle obbligazioni
 
+portatore a produrla entro un dato termine, sotto comminatoria
+dell’ammortamento.
+Art. 1076
+c. Termini
+
+1 Il termine per produrre la cambiale non dev’essere minore di tre mesi, né maggiore di un anno.
+2 Per le cambiali scadute il giudice può tuttavia stabilire un termine
+
+minore di tre mesi, se venisse prima a compiersene la prescrizione.
+3 Il termine decorre per le cambiali scadute dal giorno in cui fu pubbli-
+
+cata la prima diffida, per le cambiali non ancora scadute dalla scadenza.
 Art. 1077
 d. Pubblicazione
 
 1 La diffida dev’essere pubblicata tre volte nel Foglio ufficiale svizzero
+
 di commercio.
 2 In casi speciali il giudice può provvedere anche in altro modo ad
 
@@ -25736,32 +25776,26 @@ pagarla quando sia prestata garanzia.
 disfatto sulla garanzia. Questa è svincolata quando la cambiale sia
 annullata o si estinguano altrimenti i diritti da essa derivanti.
 
+380
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 XIV. Disposizioni generali
 Art. 1081
 1. Termini
 a. Giorni festivi
 
 1 Il pagamento della cambiale che scade in domenica o altro giorno
-riconosciuto dallo Stato come festivo625 non si può chiedere che il
+riconosciuto dallo Stato come festivo627 non si può chiedere che il
 primo giorno feriale successivo. Ugualmente tutti gli altri atti relativi
 alla cambiale, e in particolare la presentazione per l’accettazione e il
 protesto, non possono essere fatti che in giorno feriale.
 2 Se uno di questi atti deve essere fatto entro un termine il cui ultimo
 giorno è una domenica o un altro giorno riconosciuto dallo Stato come
+festivo628, il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 
-625
-
-380
-
-Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
-parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
-sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-
-Complemento del Codice civile svizzero. LF
-
-220
-
-festivo626, il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 Art. 1082
 b. Computo dei
 termini
@@ -25806,6 +25840,21 @@ mano.
 
 riproduzione meccanica della firma autografa né da segni a mano,
 neppure se autenticati, né da un’attestazione pubblica.
+627
+
+Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
+parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
+sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
+628 Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
+parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
+sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
+
+381
+
+220
+
+Codice delle obbligazioni
+
 3 La firma del cieco deve essere autenticata.
 
 XV. Del conflitto delle leggi
@@ -25821,18 +25870,6 @@ dichiara competente la legge d’un altro Paese, è applicabile quest’ultima.
 2 La persona, che fosse incapace secondo la legge indicata dal capo-
 
 verso precedente, è nondimeno validamente obbligata se la firma è
-626
-
-Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
-parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
-sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-
-381
-
-220
-
-Codice delle obbligazioni
-
 stata apposta nel territorio d’un Paese secondo la legislazione del quale
 la persona sarebbe stata capace.
 Art. 1087
@@ -25869,9 +25906,15 @@ Art. 1089
 c. Esercizio del
 regresso
 
-I termini dell’esercizio del regresso restano determinati per tutti i firmatari dalla legge del luogo dov’è emesso il titolo.
-Art. 1090
+382
 
+I termini dell’esercizio del regresso restano determinati per tutti i firmatari dalla legge del luogo dov’è emesso il titolo.
+
+Complemento del Codice civile svizzero. LF
+
+220
+
+Art. 1090
 3. Effetti degli
 obblighi
 cambiari
@@ -25890,15 +25933,9 @@ parziale.
 Pagamento
 parziale
 
-382
-
 La legge del Paese nel quale la cambiale è pagabile determina se l’accettazione può essere limitata ad una parte della somma e se il portatore è obbligato o no ad accettare un pagamento parziale.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 1092
+
 c. Pagamento
 
 Il pagamento alla scadenza, in ispecie il computo del giorno della scadenza e del giorno del pagamento, come pure il pagamento delle cambiali la cui somma è espressa in moneta estera, sono determinati dalla
@@ -25935,6 +25972,11 @@ Il vaglia cambiario o pagherò cambiario o cambiale propria contiene:
 
 la denominazione del titolo inserita nel contesto ed espressa
 nella lingua in cui esso è redatto;
+383
+
+220
+
+Codice delle obbligazioni
 
 2.
 
@@ -25968,13 +26010,6 @@ mancanti
 
 precedente non vale come vaglia cambiario, salvo nei casi previsti nei
 seguenti capoversi.
-
-383
-
-220
-
-Codice delle obbligazioni
-
 2 Il vaglia cambiario senza indicazione di scadenza si considera pagabile a vista.
 3 In mancanza d’indicazione speciale, il luogo di emissione del titolo si
 reputa luogo del pagamento ed insieme domicilio dell’emittente.
@@ -26008,6 +26043,12 @@ quello del domicilio del trattario (art. 994 e 1017), la promessa d’interessi 
 gli effetti delle firme apposte nelle circostanze previste dall’articolo
 997, quelli della firma di persona che agisce senza poteri o eccedendo i
 suoi poteri (art. 998) e la cambiale in bianco (art. 1000).
+384
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 3 Sono egualmente applicabili al vaglia cambiario le disposizioni rela-
 
 tive all’avallo (art. 1020 e 1022); se l’avallo nel caso previsto dall’articolo 1021 ultimo capoverso non indica per chi è dato, si reputa dato
@@ -26023,11 +26064,6 @@ tato al visto dell’emittente nel termine fissato dall’articolo 1013. Il term
 vaglia. Il rifiuto dell’emittente di apporre il visto datato è constatato
 con protesto (art. 1015), la cui data serve a fissare l’inizio del termine
 dalla vista.
-384
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 Capo quinto: Dell’assegno bancario (chèque)
 I. Della emissione e della forma dell’assegno bancario
@@ -26075,6 +26111,13 @@ indicati accanto al nome del trattario, l’assegno bancario è pagabile nel
 luogo indicato per primo.
 3 In mancanza di queste o di ogni altra indicazione, l’assegno bancario
 è pagabile nel luogo dove il trattario ha lo stabilimento principale.
+
+385
+
+220
+
+Codice delle obbligazioni
+
 4 L’assegno bancario in cui non è indicato il luogo di emissione si con-
 
 sidera sottoscritto nel luogo indicato accanto al nome del traente.
@@ -26097,13 +26140,6 @@ Art. 1103
 
 a disposizione del traente e in conformità di una convenzione espressa
 o tacita, secondo la quale il traente ha diritto di disporre di detti fondi
-
-385
-
-220
-
-Codice delle obbligazioni
-
 mediante assegno bancario. Tuttavia il titolo vale come assegno bancario anche se non siano osservate tali prescrizioni.
 2 Se i fondi a disposizione del traente presso il trattario non raggiun-
 
@@ -26137,10 +26173,16 @@ Art. 1106
 7. Promessa
 di interessi
 
+386
+
 Qualsiasi promessa d’interessi inserita nell’assegno bancario si ha per
 non scritta.
-Art. 1107
 
+Complemento del Codice civile svizzero. LF
+
+220
+
+Art. 1107
 8. Luoghi di
 pagamento ed
 assegno bancario
@@ -26155,13 +26197,6 @@ Art. 1108
 1. Trasmissibilità 1 L’assegno bancario pagabile ad una persona determinata con o senza
 
 la clausola espressa «all’ordine» è trasferibile mediante girata.
-
-386
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 L’assegno bancario pagabile ad una persona determinata con la clau-
 
 sola «non all’ordine» o altra equivalente, non può essere trasferito che
@@ -26200,8 +26235,14 @@ portatore
 Una girata apposta ad un assegno bancario al portatore rende il girante
 responsabile secondo le norme sul regresso; ma non trasforma il titolo
 in un assegno bancario all’ordine.
-Art. 1112
 
+387
+
+220
+
+Codice delle obbligazioni
+
+Art. 1112
 5. Perdita del
 possesso
 
@@ -26211,14 +26252,8 @@ assegno bancario trasferibile per girata e rispetto al quale il portatore
 giustifichi il suo diritto nella maniera indicata nell’articolo 1110 – non
 è tenuto a consegnarlo se non quando l’abbia acquistato in mala fede
 ovvero abbia commesso colpa grave acquistandolo.
-
-387
-
-220
-
-Codice delle obbligazioni
-
 Art. 1113
+
 6. Diritti
 derivanti dalla
 girata dopo la
@@ -26258,24 +26293,20 @@ presentato al pagamento nel termine di otto giorni.
 2 L’assegno bancario emesso in un Paese diverso da quello nel quale è
 
 pagabile deve esser presentato entro il termine di 20 giorni o di 70
-giorni627, a seconda che il luogo di emissione e quello di pagamento
+
+388
+
+Complemento del Codice civile svizzero. LF
+
+220
+
+giorni629, a seconda che il luogo di emissione e quello di pagamento
 siano nello stesso o in diversi continenti.
 3 A questo effetto gli assegni bancari emessi in un Paese di Europa e
 pagabili in un Paese litoraneo del Mediterraneo o viceversa sono considerati come assegni bancari emessi e pagabili nello stesso continente.
 4 I termini suddetti decorrono dal giorno indicato nell’assegno banca-
 
 rio come data d’emissione.
-
-627
-
-388
-
-RU 54 774
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 1117
 3. Computo
 secondo il
@@ -26284,7 +26315,7 @@ vecchio stile
 Se un assegno bancario è tratto fra due piazze che hanno calendari
 diversi, il giorno dell’emissione è sostituito con quello corrispondente
 del calendario del luogo di pagamento.
-Art. 1118628
+Art. 1118630
 
 4. Presentazione
 a una stanza di
@@ -26320,16 +26351,28 @@ Art. 1121
 6. Verifica
 delle girate
 
+629
+630
+
 Il trattario che paga un assegno bancario trasferibile per girata è tenuto
 ad accertare la regolare continuità delle girate, ma non a verificare
 l’autenticità delle firme dei giranti.
 
+RU 54 774
+Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal
+1° mag. 2004 (RU 2004 1985; FF 2002 5413).
+
+389
+
+220
+
+Codice delle obbligazioni
+
+Art. 1122
 7. Pagamento in
 moneta estera
 
 1 Se l’assegno bancario è pagabile in moneta che non ha corso nel
-
-Art. 1122
 luogo di pagamento, la somma può essere pagata entro il termine di
 presentazione nella moneta del Paese secondo il suo valore nel giorno
 del pagamento. Se il pagamento non è stato fatto alla presentazione, il
@@ -26340,17 +26383,6 @@ quello del pagamento.
 
 pagamento. Il traente può tuttavia stabilire che la somma da pagare sia
 calcolata secondo il corso indicato nell’assegno bancario.
-628
-
-Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal
-1° mag. 2004 (RU 2004 1985; FF 2002 5413).
-
-389
-
-220
-
-Codice delle obbligazioni
-
 3 Le disposizioni precedenti non si applicano nel caso in cui il traente
 abbia stabilito che il pagamento sia fatto in una moneta espressamente
 indicata (clausola di pagamento effettivo in moneta estera).
@@ -26390,6 +26422,13 @@ dal trattario che a un banchiere o a un cliente del trattario.
 2 Un assegno bancario con sbarramento speciale non può essere pagato
 
 dal trattario che al banchiere designato o, se questi è il trattario, a un
+
+390
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 suo cliente. Tuttavia il banchiere designato può servirsi per l’incasso di
 altro banchiere.
 3 Un banchiere non può acquistare un assegno sbarrato che da un suo
@@ -26400,13 +26439,6 @@ uno per l’incasso a mezzo di una stanza di compensazione.
 5 Il trattario o il banchiere che non osservi le precedenti disposizioni
 
 risponde del danno nei limiti dell’importo dell’assegno bancario.
-
-390
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 1125
 2. Assegno
 bancario da
@@ -26441,7 +26473,7 @@ forzata
 di esigere dal trattario il pagamento in contanti e di esercitare, in mancanza di pagamento, il regresso, se il trattario è fallito, ha sospeso i
 pagamenti o è stato inutilmente escusso.
 2 Lo stesso vale se il portatore non può disporre dei suoi fondi presso il
-trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934629 su le banche e le casse di risparmio.
+trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934631 su le banche e le casse di risparmio.
 
 Art. 1127
 c. Diritti del
@@ -26451,17 +26483,25 @@ dell’accreditamento, del
 giro o della
 compensazione
 
+631
+
 Il portatore di un assegno bancario da accreditare ha inoltre il diritto di
 esercitare il regresso, quando provi che il trattario rifiuti l’incondizionato regolamento per scritturazione contabile o che la stanza di compensazione del luogo di pagamento non riconosca il titolo come atto a
 soddisfare le obbligazioni del portatore.
+
+RS 952.0
+
+391
+
+220
+
+Codice delle obbligazioni
 
 VI. Del regresso per mancato pagamento
 Art. 1128
 1. Diritti di
 regresso del
 portatore
-
-629
 
 Il portatore può esercitare il regresso contro i giranti, il traente e gli
 altri obbligati, se l’assegno bancario, presentato in tempo utile, non è
@@ -26474,14 +26514,6 @@ con atto autentico (protesto); oppure
 
 con dichiarazione del trattario scritta sull’assegno bancario con
 l’indicazione del luogo e del giorno della presentazione; oppure
-
-RS 952.0
-
-391
-
-220
-
-Codice delle obbligazioni
 
 3.
 
@@ -26532,6 +26564,13 @@ termini stabiliti, questi sono prolungati.
 maggiore al girante precedente e a fare, sull’assegno bancario o
 sull’allungamento, menzione datata e sottoscritta di questo avviso; per
 il resto si applicano le disposizioni dell’articolo 1042.
+
+392
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 3 Cessata la forza maggiore, il portatore deve presentare senza indugio
 
 l’assegno bancario per il pagamento e, se necessario, levare protesto
@@ -26543,12 +26582,6 @@ detto avviso sia stato dato prima dello spirare del termine di presentazione, il
 di protesto o della constatazione equivalente.
 5 Non sono considerati casi di forza maggiore i fatti puramente personali al portatore o alla persona da lui incaricata di presentare l’assegno
 bancario, di levare il protesto o di ottenere la constatazione equivalente.
-
-392
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 VII. Dell’assegno bancario falso o falsificato
 Art. 1132
@@ -26571,6 +26604,13 @@ Art. 1134
 si prescrive in sei mesi dallo spirare del termine di presentazione.
 2 Le azioni di regresso tra i diversi obbligati al pagamento dell’assegno
 bancario gli uni contro gli altri si prescrivono in sei mesi a decorrere
+
+393
+
+220
+
+Codice delle obbligazioni
+
 dal giorno in cui l’obbligato ha pagato l’assegno bancario o dal giorno
 in cui l’azione di regresso è stata promossa contro di lui.
 
@@ -26579,31 +26619,22 @@ Art. 1135
 1. Definizione
 del «banchiere»
 
-630
-
 Nel presente capo sotto il nome di «banchiere» si comprendono le ditte
-che soggiacciono alla legge federale dell’8 novembre 1934630 su le
+che soggiacciono alla legge federale dell’8 novembre 1934632 su le
 banche e le casse di risparmio.
 
-RS 952.0
-
-393
-
-220
-
-Codice delle obbligazioni
-
-Art. 1136
 2. Termini
 a. Giorni festivi
 
 1 La presentazione e il protesto dell’assegno bancario non possono
+
+Art. 1136
 farsi che in giorno feriale.
 2 Se l’ultimo giorno del termine stabilito dalla legge per compiere atti
 
 relativi all’assegno bancario e in particolare per la presentazione, per
 levare il protesto o per ottenere un atto equivalente è una domenica o
-un altro giorno riconosciuto dallo Stato come festivo631, il termine è
+un altro giorno riconosciuto dallo Stato come festivo633, il termine è
 prorogato fino al primo giorno feriale successivo. I giorni festivi
 intermedi sono compresi nel computo del termine.
 Art. 1137
@@ -26628,6 +26659,21 @@ mina le persone sulle quali un assegno bancario può essere tratto.
 causa della persona sulla quale fu tratto, sono nondimeno validi gli
 obblighi derivanti dalle firme che vi furono apposte in altri Paesi, le
 cui leggi non contengono detta disposizione.
+
+632
+633
+
+394
+
+RS 952.0
+Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
+parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
+sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 1139
 2. Forma e
 termini degli
@@ -26649,18 +26695,6 @@ infirma la validità dell’obbligo successivo.
 3 Parimente gli obblighi assunti all’estero per assegno bancario da uno
 Svizzero sono validi nella Svizzera verso un altro Svizzero, purché sia
 stata osservata la forma prescritta dalla legge svizzera.
-
-631
-
-394
-
-Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora
-parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963
-sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 Art. 1140
 3. Effetti degli
@@ -26715,6 +26749,12 @@ se il traente può revocare l’assegno bancario o fare opposizione a che sia pa
 i provvedimenti da prendere in caso di perdita o di furto
 dell’assegno bancario;
 
+395
+
+220
+
+Codice delle obbligazioni
+
 9.
 
 se occorre un protesto o una constatazione equivalente per preservare il diritto di regresso contro i giranti, il traente e gli altri
@@ -26734,12 +26774,6 @@ Art. 1143
 
 disposizioni seguenti del diritto cambiario si applicano
 all’assegno bancario:
-395
-
-220
-
-Codice delle obbligazioni
-
 1.
 
 articolo 990 sulla capacità di obbligarsi in via cambiaria;
@@ -26789,6 +26823,12 @@ quietanza;
 14. articolo 1052 sull’indebito arricchimento;
 15. articolo 1053 sul trasferimento della provvista;
 16. articolo 1064 sui rapporti dei duplicati tra loro;
+396
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 17. articolo 1068 sulle alterazioni;
 18. articoli 1070 e 1071 sull’interruzione della prescrizione;
 19. articoli 1072 a 1078 e 1079 capoverso 1 sull’ammortamento;
@@ -26804,18 +26844,11 @@ coli riguardanti l’accettazione della cambiale.
 3 Per essere applicabili all’assegno bancario, gli articoli 1042 capo-
 
 verso 1, 1043 capoversi 1 e 3, e 1047 sono completati nel senso che il
-
-396
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 protesto può essere sostituito dalla dichiarazione prevista nell’articolo 1128 numeri 2 e 3.
 
 XIII. Riserva della legislazione speciale
 Art. 1144
-Restano riservate le disposizioni speciali che reggono l’assegno632
+Restano riservate le disposizioni speciali che reggono l’assegno634
 postale.
 
 Capo sesto:
@@ -26831,11 +26864,23 @@ Art. 1146
 II. Eccezioni del
 debitore
 
+634
+
 1 Il debitore non può opporre al credito fondato sopra un titolo all’or-
 
 dine se non le eccezioni che sono dirette contro la validità del titolo o
 desunte dal titolo stesso e le eccezioni che gli spettano personalmente
 contro l’attuale creditore.
+
+Nuova denominazione giusta il n. II cpv. 2 della LF del 21 dic. 1966 che modifica quella
+sul servizio delle poste (RU 1967 1567, disp. fin. mod. 21 dic. 1966; FF 1966 I 811).
+
+397
+
+220
+
+Codice delle obbligazioni
+
 2 Egli può opporvi le eccezioni dedotte dai suoi rapporti personali con
 
 un traente o con un portatore anteriore quando il portatore, acquistando
@@ -26863,23 +26908,13 @@ zione.
 
 la presentazione avvenga e l’accettazione sia rifiutata, il
 portatore non ha diritto di esercitare il regresso per mancanza di accettazione.
-
-632
-
-Nuova denominazione giusta il n. II cpv. 2 della LF del 21 dic. 1966 che modifica quella
-sul servizio delle poste (RU 1967 1567, disp. fin. mod. 21 dic. 1966; FF 1966 I 811).
-
-397
-
-220
-
-Codice delle obbligazioni
-
 Art. 1149
+
 3. Conseguenze
 dell’accettazione
 
 1 Chi accetta volontariamente l’assegno all’ordine è obbligato come se
+
 avesse accettato una cambiale.
 2 Il portatore non può tuttavia esercitare il regresso prima della sca-
 
@@ -26891,7 +26926,7 @@ Art. 1150
 dell’esecuzione
 cambiaria
 
-Le disposizioni della legge federale dell’11 aprile 1889633 sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
+Le disposizioni della legge federale dell’11 aprile 1889635 sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
 applicabili all’assegno all’ordine.
 Art. 1151
 
@@ -26907,10 +26942,20 @@ questi.
 2 Alle promesse di pagamento all’ordine non sono tuttavia applicabili
 
 le disposizioni sul pagamento per intervento.
-3 Le disposizioni della legge federale dell’11 aprile 1889634 sulla ese-
 
-cuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
+635
+
+398
+
+RS 281.1
+
+Complemento del Codice civile svizzero. LF
+
+220
+
+3 Le disposizioni della legge federale dell’11 aprile 1889636 sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono
 applicabili alle promesse di pagamento all’ordine.
+
 Art. 1152
 C. Altri titoli
 girabili
@@ -26927,24 +26972,14 @@ della restituzione da parte del portatore.
 
 regresso cambiario.
 
-633
-634
-
-398
-
-RS 281.1
-RS 281.1
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Capo settimo: Dei titoli rappresentanti merci
 Art. 1153
 A. Requisiti
 
 I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere o da un vetturale, devono contenere:
 1.
+
+636
 
 l’indicazione del luogo e del giorno dell’emissione e la sottoscrizione dell’emittente;
 
@@ -26979,6 +27014,14 @@ il numero degli esemplari del titolo;
 il nome di chi ha il diritto di disporre della merce o la clausola
 all’ordine o al portatore.
 
+RS 281.1
+
+399
+
+220
+
+Codice delle obbligazioni
+
 Art. 1154
 B. Nota di pegno
 (warrant)
@@ -27006,17 +27049,11 @@ legge, valgono come titoli di credito, se rispondono ai requisiti formali
 legali. Gli emittenti sono puniti dalla competente autorità cantonale
 con l’ammenda fino ai mille franchi.
 
-399
-
-220
-
-Codice delle obbligazioni
-
 Titolo trentesimoquarto: Dei prestiti in obbligazioni
 Capo primo: ...
-Art. 1156635
+Art. 1156637
 
-Capo secondo: Della comunione degli obbligazionisti636
+Capo secondo: Della comunione degli obbligazionisti638
 Art. 1157
 A. Requisiti
 
@@ -27026,6 +27063,21 @@ condizioni uniformi, gli obbligazionisti formano di diritto una comunione.
 2 Qualora siano emessi più prestiti, gli obbligazionisti di ciascuno di
 
 essi formano una comunione a sé stante.
+
+637
+
+Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal
+1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+638 Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950
+(RU 1949 I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine
+del presente Codice.
+
+400
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 3 Le disposizioni del presente capo non sono applicabili ai prestiti della
 
 Confederazione, dei Cantoni, dei Comuni e di altri enti o istituzioni di
@@ -27056,20 +27108,6 @@ condizioni del prestito o dall’assemblea degli obbligazionisti.
 
 la convocazione dell’assemblea degli obbligazionisti, ne eseguisce le
 deliberazioni e rappresenta la comunione entro i limiti dei poteri conferitigli.
-635
-
-Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal
-1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-636 Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950
-(RU 1949 I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine
-del presente Codice.
-
-400
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 3 Gli obbligazionisti non possono far valere individualmente i diritti
 
 che il rappresentante ha la facoltà d’esercitare.
@@ -27098,6 +27136,13 @@ da pegno
 
 siasi designato un rappresentante del debitore e degli obbligazionisti,
 egli ha le stesse facoltà del procuratore in materia di pegno immobiliare.
+
+401
+
+220
+
+Codice delle obbligazioni
+
 2 Il rappresentante deve provvedere con ogni diligenza ed imparzialità
 alla tutela degli interessi degli obbligazionisti, del debitore e del proprietario del pegno.
 
@@ -27124,13 +27169,6 @@ IV. Spese
 1 Le spese di un rappresentante designato nelle condizioni del prestito
 
 sono a carico del debitore del prestito.
-
-401
-
-220
-
-Codice delle obbligazioni
-
 2 Le spese di un rappresentante nominato dalla comunione degli obbli-
 
 gazionisti sono imputate sulle prestazioni del debitore del prestito e
@@ -27161,14 +27199,20 @@ II. Convocazione 1 L’assemblea degli obbligazionisti è convocata dal debitore
 2 Il debitore deve convocarla entro un termine di 20 giorni, quando
 
 degli obbligazionisti, i quali posseggano insieme un ventesimo del
+402
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 capitale in circolazione o il rappresentante della comunione ne facciano istanza per iscritto, indicando lo scopo ed i motivi della convocazione.
 3 Se il debitore non ottempera a siffatta istanza, il giudice può autoriz-
 
 zare gli istanti a provvedere essi stessi alla convocazione. È imperativo
-il foro del luogo di sede o dell’ultima sede in Svizzera del debitore.637
+il foro del luogo di sede o dell’ultima sede in Svizzera del debitore.639
 4 Se il debitore ha o aveva in Svizzera soltanto una stabile organizza-
 
-zione, è imperativo il foro del luogo di questa stabile organizzazione.638
+zione, è imperativo il foro del luogo di questa stabile organizzazione.640
 Art. 1166
 2. Moratoria
 
@@ -27177,22 +27221,8 @@ Art. 1166
 zionisti fu regolarmente pubblicata e fino alla chiusura definitiva della
 procedura dinanzi all’autorità dei concordati, il debitore è al beneficio
 d’una moratoria per i crediti degli obbligazionisti che fossero scaduti.
-
-637
-
-Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-638 Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-402
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 Questa moratoria non equivale ad una sospensione dei pagamenti
-a’sensi della legge federale dell’11 aprile 1889639 sulla esecuzione e
+a’sensi della legge federale dell’11 aprile 1889641 sulla esecuzione e
 sul fallimento; non può essere chiesta una dichiarazione di fallimento
 senza preventiva esecuzione.
 3 Finché dura la moratoria, il corso delle prescrizioni o perenzioni che
@@ -27216,6 +27246,21 @@ diritto di voto, non tiene equamente conto degli interessi di quest’ultimo.
 conferiscono il diritto di voto. Tuttavia, se obbligazioni appartenenti al
 debitore sono costituite in pegno, il diritto di voto spetta al creditore
 pignoratizio.
+
+639
+
+Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+640 Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+641 RS 281.1
+
+403
+
+220
+
+Codice delle obbligazioni
+
 3 Il proprietario di obbligazioni gravate da un diritto di pegno o di
 
 ritenzione in favore del debitore non perde il diritto di voto.
@@ -27234,21 +27279,10 @@ Art. 1169
 IV. Norme di
 procedura
 
-639
-
 Il Consiglio federale emana norme su la convocazione dell’assemblea
 degli obbligazionisti, la comunicazione dell’ordine del giorno, la giustificazione del diritto di partecipare all’assemblea, la presidenza di
 questa, la stesura e la comunicazione delle deliberazioni.
 
-RS 281.1
-
-403
-
-220
-
-Codice delle obbligazioni
-
-Art. 1170
 D. Decisioni
 della comunione
 I. Limitazione
@@ -27261,6 +27295,10 @@ a. Comunione
 unica
 
 1 L’assenso dei rappresentanti di almeno due terzi del capitale in circo-
+
+Art. 1170
+
+404
 
 lazione è necessario per deliberare validamente:
 1.
@@ -27304,6 +27342,10 @@ l’autorizzazione d’un rimborso anticipato del capitale;
 la concessione della precedenza ad un diritto di pegno costituendo a favore di nuovi capitali apportati all’impresa, la modificazione delle garanzie esistenti, oppure la rinuncia totale o
 parziale alle stesse;
 
+Complemento del Codice civile svizzero. LF
+
+220
+
 8.
 
 l’approvazione della modificazione delle clausole che limitano
@@ -27319,8 +27361,6 @@ Art. 1171
 b. Pluralità di
 comunioni
 
-404
-
 1 Quando
 
 esistano più comunioni d’obbligazionisti, il debitore può
@@ -27328,11 +27368,6 @@ proporre loro simultaneamente una o parecchie delle misure prevedute
 nel precedente articolo, nel primo caso con la riserva che la misura
 proposta sarà valida solo se tutte le comunioni l’accetteranno, nel
 secondo caso con la riserva inoltre che la validità di ogni misura dipenderà dall’accettazione delle altre.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 Le proposte si considerano accettate, se hanno ottenuto l’assenso di
 
 almeno due terzi del capitale in circolazione di tutte le comunioni,
@@ -27371,27 +27406,6 @@ di trattamento
 
 devono colpirli tutti in eguale misura, eccetto che quelli maggiormente
 colpiti si dichiarino espressamente d’accordo.
-2 Il grado degli obbligazionisti pignoratizi non può essere modificato
-
-senza il loro consenso. È riservato l’articolo 1170 numero 7.
-3 È nulla ogni promessa o concessione di vantaggi a singoli obbliga-
-
-zionisti in confronto d’altri appartenenti alla comunione.
-Art. 1175640
-c. Conto di
-situazione
-e bilancio
-
-640
-
-Una proposta relativa ai provvedimenti previsti nell’articolo1170 non
-può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un
-conto di situazione il giorno dell’assemblea o sulla base di un bilancio
-
-Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
 
 405
 
@@ -27399,14 +27413,29 @@ del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 200
 
 Codice delle obbligazioni
 
+2 Il grado degli obbligazionisti pignoratizi non può essere modificato
+
+senza il loro consenso. È riservato l’articolo 1170 numero 7.
+3 È nulla ogni promessa o concessione di vantaggi a singoli obbliga-
+
+zionisti in confronto d’altri appartenenti alla comunione.
+Art. 1175642
+c. Conto di
+situazione
+e bilancio
+
+Una proposta relativa ai provvedimenti previsti nell’articolo1170 non
+può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un
+conto di situazione il giorno dell’assemblea o sulla base di un bilancio
 regolarmente allestito per una data non anteriore a sei mesi e, qualora
 esista un ufficio di revisione, accertato conforme dallo stesso.
-Art. 1176
+
 3. Approvazione
 a. In generale
 
 1 Le deliberazioni che limitano i diritti dei creditori producono i loro
 
+Art. 1176
 effetti solo quando siano state approvate dall’autorità cantonale superiore competente in materia di concordato.
 2 Il debitore deve sottoporle all’approvazione di quest’autorità entro il
 
@@ -27419,6 +27448,10 @@ oppure anche oralmente nel corso dell’udienza, i loro motivi di opposizione.
 
 Art. 1177
 b. Condizioni
+
+642
+
+406
 
 L’approvazione può essere negata soltanto nei casi seguenti:
 1.
@@ -27438,6 +27471,15 @@ se gli interessi comuni degli obbligazionisti non sono sufficientemente tutelati
 
 se la deliberazione è la conseguenza di manovre sleali.
 
+Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 1178
 c. Ricorso
 
@@ -27452,17 +27494,10 @@ viola la legge o non è adeguata alle circostanze.
 Art. 1179
 d. Revoca
 
-406
-
 1 Qualora sia in seguito accertato che la deliberazione dell’assemblea
 dei creditori fu la conseguenza di manovre sleali, l’autorità cantonale
 superiore competente in materia di concordato può, ad istanza d’un
 obbligazionista, revocare totalmente o parzialmente la sua approvazione.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 2 L’istanza dev’essere presentata entro il termine di sei mesi a contare
 
 dal giorno in cui l’obbligazionista ha avuto notizia dell’irregolarità
@@ -27500,6 +27535,13 @@ maggioranza superiore.
 2 La maggioranza assoluta si determina, in tutti i casi, secondo il valo-
 
 re nominale del capitale con diritto di voto rappresentato all’assemblea.
+
+407
+
+220
+
+Codice delle obbligazioni
+
 Art. 1182
 3. Ricorso
 
@@ -27520,12 +27562,6 @@ procedura fallimentare.
 
 un rappresentante, ogni obbligazionista fa valere individualmente i
 suoi diritti.
-407
-
-220
-
-Codice delle obbligazioni
-
 Art. 1184
 II. Concordato
 
@@ -27533,7 +27569,7 @@ II. Concordato
 
 stiti garantiti da pegno, gli obbligazionisti non prendono deliberazione
 alcuna sul concordato e per la loro adesione valgono unicamente le
-disposizioni della legge federale dell’11 aprile 1889641 sulla esecuzione e sul fallimento.
+disposizioni della legge federale dell’11 aprile 1889643 sulla esecuzione e sul fallimento.
 2 Le norme sulla comunione degli obbligazionisti si applicano agli
 
 obbligazionisti garantiti da pegno, in quanto i loro diritti fossero lesi in
@@ -27559,6 +27595,17 @@ decisioni.
 
 un’assemblea degli obbligazionisti, il Tribunale federale può ordinare
 una moratoria con gli effetti previsti nell’articolo 1166.
+
+643
+
+408
+
+RS 281.1
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Art. 1186
 F. Diritto
 imperativo
@@ -27573,50 +27620,60 @@ sono assoggettare a requisiti più rigorosi le deliberazioni dell’assemblea de
 
 Disposizioni transitorie della legge federale del
 30 marzo 1911
-I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907642 è
+I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907644 è
 modificato come segue:
-...643
-
-641
-642
-643
-
-408
-
-RS 281.1
-RS 210
-Le mod. possono essere consultate alla RU 27 377.
-
-Complemento del Codice civile svizzero. LF
-
-220
-
+...645
 II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme
-alla legge federale del 17 giugno 1874644 concernente le votazioni
+alla legge federale del 17 giugno 1874646 concernente le votazioni
 popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
 
-Disposizioni finali della modificazione del 23 marzo 1962645
+Disposizioni finali della modificazione del 23 marzo 1962647
 Art. 1
 A. Privilegio nel
 fallimento
 
-Nell’articolo 219 della legge federale dell’11 aprile 1889646 sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
-...647
+Nell’articolo 219 della legge federale dell’11 aprile 1889648 sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
+...649
 Art. 2
 
 B. Concorrenza
 sleale
 
-Negli articoli 1 e 13 della legge federale del 30 settembre 1943648 sulla
+Negli articoli 1 e 13 della legge federale del 30 settembre 1943650 sulla
 concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i
 e k; art. 13 lett. h e i):
-...649
-Art. 3
+...651
 
+644
+645
+646
+647
+648
+649
+650
+651
+
+RS 210
+Le mod. possono essere consultate alla RU 27 377.
+[CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
+Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085;
+FF 1962 593).
+RS 281.1
+La mod. può essere consultata alla RU 1962 1085.
+[CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
+La mod. può essere consultata alla RU 1962 1085.
+
+409
+
+220
+
+Codice delle obbligazioni
+
+Art. 3
 C. Disposizioni
 transitorie
 
-1 Gli articoli 226f a 226k650 sono applicabili alle vendite a pagamento
+1 Gli articoli 226f a 226k652 sono applicabili alle vendite a pagamento
 
 rateale conchiuse prima dell’entrata in vigore della presente legge.
 2 Per le vendite a rate anticipate conchiuse prima dell’entrata in vigore
@@ -27630,34 +27687,11 @@ Art. 4
 D. Entrata
 in vigore
 
-644
-645
-646
-647
-648
-649
-650
-
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra
 in vigore.
 
-[CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
-Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085;
-FF 1962 593).
-RS 281.1
-La mod. può essere consultata alla RU 1962 1085.
-[CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
-La mod. può essere consultata alla RU 1962 1085.
-Questi art. sono ora abrogati.
-
-409
-
-220
-
-Codice delle obbligazioni
-
 Disposizioni transitorie della modifica del
-16 dicembre 2005651
+16 dicembre 2005653
 Art. 1
 A. Regola
 generale
@@ -27686,6 +27720,22 @@ due anni.
 alle società a garanzia limitata iscritte nel registro di commercio al
 momento dell’entrata in vigore della presente legge soltanto dopo la
 scadenza del termine di adeguamento dello statuto.
+
+652
+653
+
+410
+
+Questi art. sono ora abrogati.
+Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata;
+adeguamento del diritto della società anonima, della società cooperativa, del registro di
+commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791;
+FF 2002 2841, 2004 3545).
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 4 Le società anonime e le società cooperative iscritte nel registro di
 commercio al momento dell’entrata in vigore della presente legge e la
 cui ditta non è conforme alle nuove disposizioni, devono adeguare la
@@ -27703,22 +27753,7 @@ non sono stati eseguiti sino a concorrenza del prezzo di emissione
 dell’insieme delle quote sociali devono essere effettuati entro due anni.
 2 I soci rispondono conformemente all’articolo 802 del Codice delle
 
-obbligazioni nella versione del 18 dicembre 1936652 sino alla prestazione integrale dei conferimenti a concorrenza dell’importo del capitale sociale.
-
-651
-
-Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata;
-adeguamento del diritto della società anonima, della società cooperativa, del registro di
-commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791;
-FF 2002 2841, 2004 3545).
-652 RU 53 189
-
-410
-
-Complemento del Codice civile svizzero. LF
-
-220
-
+obbligazioni nella versione del 18 dicembre 1936654 sino alla prestazione integrale dei conferimenti a concorrenza dell’importo del capitale sociale.
 Art. 4
 D. Buoni di
 partecipazione
@@ -27746,12 +27781,22 @@ Art. 5
 E. Quote sociali
 proprie
 
+654
+
 Le società a garanzia limitata che hanno acquistato quote sociali proprie prima dell’entrata in vigore della presente legge devono, entro due
 anni, alienarle o sopprimerle mediante una riduzione del capitale
 sociale, sempreché il loro valore nominale complessivo ecceda il
 10 per cento del capitale sociale.
-Art. 6
 
+RU 53 189
+
+411
+
+220
+
+Codice delle obbligazioni
+
+Art. 6
 F. Obbligo
 di effettuare
 versamenti
@@ -27781,12 +27826,6 @@ Art. 8
 H. Diritto di voto 1 Le società a garanzia limitata che, prima dell’entrata in vigore della
 
 presente legge, hanno determinato il diritto di voto indipendentemente
-411
-
-220
-
-Codice delle obbligazioni
-
 dal valore nominale delle quote sociali non sono tenute ad adeguare le
 relative disposizioni alle esigenze di cui all’articolo 806.
 2 In caso di emissione di nuove quote sociali, l’articolo 806 capover-
@@ -27818,40 +27857,30 @@ esclusivo di
 usare le ditte
 iscritte
 
-Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio prima dell’entrata in vigore della presente legge è retto
-dall’articolo 951 del Codice delle obbligazioni nella versione del
-18 dicembre 1936653.
-
-Disposizione transitoria della modifica del 17 giugno 2011654
-Le disposizioni della presente modifica si applicano a partire dal primo
-esercizio che comincia con l’entrata in vigore della presente legge o
-successivamente.
-
-Disposizione transitoria della modifica del
-23 dicembre 2011655
-Art. 1
-A. Regola
-generale
-
-653
-654
-655
-656
-
 412
 
-1 Le disposizioni del titolo finale del Codice civile656 si applicano alla
-presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
-
-RU 53 189
-RU 2011 5863; FF 2008 1321
-RU 2012 6679; FF 2008 1321
-RS 210
+Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio prima dell’entrata in vigore della presente legge è retto
 
 Complemento del Codice civile svizzero. LF
 
 220
 
+dall’articolo 951 del Codice delle obbligazioni nella versione del
+18 dicembre 1936655.
+
+Disposizione transitoria della modifica del 17 giugno 2011656
+Le disposizioni della presente modifica si applicano a partire dal primo
+esercizio che comincia con l’entrata in vigore della presente legge o
+successivamente.
+
+Disposizione transitoria della modifica del
+23 dicembre 2011657
+Art. 1
+A. Regola
+generale
+
+1 Le disposizioni del titolo finale del Codice civile658 si applicano alla
+presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 2 Dall’entrata in vigore della modifica del 23 dicembre 2011, le dispo-
 
 sizioni della stessa si applicano anche alle imprese già esistenti.
@@ -27881,16 +27910,33 @@ presentazione dei conti, l’impresa può rinunciare a indicare le cifre
 degli esercizi precedenti. All’atto della seconda applicazione vanno
 indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le
 cifre degli esercizi anteriori, l’impresa può derogare al principio della
+
+655
+656
+657
+658
+
+RU 53 189
+RU 2011 5863; FF 2008 1321
+RU 2012 6679; FF 2008 1321
+RS 210
+
+413
+
+220
+
+Codice delle obbligazioni
+
 continuità nella presentazione e nell’articolazione. Tale scelta va
 segnalata nell’allegato.
 
 Disposizioni transitorie della modifica del
-12 dicembre 2014657
+12 dicembre 2014659
 Art. 1
 A. Regola
 generale
 
-1 Gli articoli 1–4 del titolo finale del Codice civile658 si applicano alla
+1 Gli articoli 1–4 del titolo finale del Codice civile660 si applicano alla
 
 presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 2 Dall’entrata in vigore della modifica del 12 dicembre 2014, le dispo-
@@ -27901,24 +27947,11 @@ B. Adeguamento
 di statuti e
 regolamenti
 
-657
-658
-
 1 Le società che, al momento dell’entrata in vigore della modifica del
 
 12 dicembre 2014, sono iscritte nel registro di commercio ma non sono
 conformi alle nuove disposizioni devono adeguare il loro statuto e i
 loro regolamenti entro due anni.
-
-RU 2015 1389; FF 2014 563
-RS 210
-
-413
-
-220
-
-Codice delle obbligazioni
-
 2 Le disposizioni statutarie e regolamentari non conformi al nuovo
 
 diritto restano in vigore sino al loro adeguamento, ma al massimo per
@@ -27935,13 +27968,25 @@ azioni.
 scade in questo caso sei mesi dopo l’entrata in vigore della modifica
 del 12 dicembre 2014.
 
+659
+660
+
+414
+
+RU 2015 1389; FF 2014 563
+RS 210
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 Disposizioni transitorie della modifica del
-25 settembre 2015659
+25 settembre 2015661
 Art. 1
 A. Regola
 generale
 
-1 Gli articoli 1–4 del titolo finale del Codice civile660 si applicano alla
+1 Gli articoli 1–4 del titolo finale del Codice civile662 si applicano alla
 
 presente legge, in quanto le disposizioni seguenti non prevedano
 altrimenti.
@@ -27964,31 +28009,35 @@ esclusivo di
 usare la ditta
 iscritta
 
-659
-660
-
-414
-
 Il diritto esclusivo di usare la ditta di una società in nome collettivo, in
 accomandita o in accomandita per azioni iscritta nel registro di commercio prima dell’entrata in vigore della modifica del 25 settembre
 2015 è retto dagli articoli 946 del diritto vigente e 951 del diritto
 anteriore.
 
-RU 2016 1507; FF 2014 8039
-RS 210
-
-Complemento del Codice civile svizzero. LF
-
-220
-
-Disposizioni transitorie della modifica del 21 giugno 2019661
+Disposizioni transitorie della modifica del 21 giugno 2019663
 Art. 1
 A. Disposizioni
 generali
 
-1 Gli articoli 1–4 del titolo finale del Codice civile662 si applicano alla
+1 Gli articoli 1–4 del titolo finale del Codice civile664 si applicano alla
 presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 2 Dall’entrata in vigore della modifica del 21 giugno 2019, le disposizioni della stessa si applicano anche alle società già esistenti.
+
+661
+662
+663
+664
+
+RU 2016 1507; FF 2014 8039
+RS 210
+RU 2019 3161; FF 2019 275
+RS 210
+
+415
+
+220
+
+Codice delle obbligazioni
 
 Art. 2
 B. Annuncio dei
@@ -28034,19 +28083,6 @@ siano stati o non siano stati emessi titoli delle azioni.
 
 dell’iscrizione derivanti dal capoverso 1. Esso registra anche un’osservazione sul fatto che i documenti giustificativi contengono indicazioni
 divergenti dall’iscrizione.
-
-661
-662
-
-RU 2019 3161; FF 2019 275
-RS 210
-
-415
-
-220
-
-Codice delle obbligazioni
-
 3 Le azioni convertite mantengono il loro valore nominale, la loro
 quota di liberazione e le loro caratteristiche relative al diritto di voto e
 ai diritti patrimoniali. La loro trasferibilità non è limitata.
@@ -28065,6 +28101,13 @@ statuto in occasione della prossima modificazione dello stesso.
 2 Fintanto che tale adeguamento non è avvenuto, l’ufficio del registro
 di commercio respinge qualsiasi notificazione per l’iscrizione nel
 registro di commercio di un’altra modificazione dello statuto.
+
+416
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 3 Una società che ha titoli di partecipazione quotati in borsa o le cui
 azioni convertite rivestono la forma di titoli contabili non deve adeguare il proprio statuto se:
 
@@ -28099,13 +28142,6 @@ consiglio d’amministrazione provvede affinché nessun azionista eserciti i pro
 
 ottemperato all’obbligo di annunciare e che i diritti inerenti alle azioni
 non possono essere esercitati.
-
-416
-
-Complemento del Codice civile svizzero. LF
-
-220
-
 Art. 7
 5. Annuncio
 effettuato in un
@@ -28126,6 +28162,13 @@ delle spese processuali.
 
 Gli azionisti possono far valere i diritti patrimoniali sorti a decorrere
 da tale data.
+
+417
+
+220
+
+Codice delle obbligazioni
+
 Art. 8
 6. Perdita definitiva della
 qualità di
@@ -28151,26 +28194,13 @@ conversione, la società deve agli azionisti questo valore più basso. Il
 versamento di un’indennità è escluso se la società non dispone del
 capitale proprio disponibile necessario.
 
-Disposizioni finali dei titoli VIII e VIIIbis 663
+Disposizioni finali dei titoli VIII e VIIIbis 665
 Art. 1
-Il decreto federale del 30 giugno 1972664 concernente provvedimenti
+Il decreto federale del 30 giugno 1972666 concernente provvedimenti
 contro gli abusi in materia di locazione è abrogato.
-
-663
-
-Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802;
-FF 1985 I 1202).
-664 [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
-
-417
-
-220
-
-Codice delle obbligazioni
-
 Art. 2 a 4
-La legge federale del 4 ottobre 1985665 sull’affitto agricolo è modificata come segue:
-...666
+La legge federale del 4 ottobre 1985667 sull’affitto agricolo è modificata come segue:
+...668
 Art. 5
 1 Le disposizioni sulla protezione dalle disdette in materia di locazione
 e affitti di locali di abitazione e commerciali sono applicabili alle
@@ -28178,45 +28208,13 @@ locazioni e agli affitti per i quali è data la disdetta dopo l’entrata in
 vigore della presente legge.
 2 Se tuttavia la disdetta per una locazione o un affitto è stata data prima
 dell’entrata in vigore della presente legge ma con effetto posteriore
-all’entrata in vigore, i termini per contestarla e per presentare la richiesta di protrazione (art. 273) decorrono dall’entrata in vigore della
-legge.
-
-Art. 6
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Disposizioni finali e transitorie del titolo X667
-Art. 1
-Modificazione
-del CO
-
-...668
-Art. 2
-
-Modificazione
-del CC
-
-...669
-Art. 3
-
-Modificazione
-della legge sul
-contratto di
-assicurazione
-
 665
-666
-667
 
-...670
-
-RS 221.213.2
-Le mod. possono essere consultate alla RU 1990 802.
-Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461;
-FF 1968 II 177).
-668 Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
-669 Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
-670 La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
+Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802;
+FF 1985 I 1202).
+666 [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+667 RS 221.213.2
+668 Le mod. possono essere consultate alla RU 1990 802.
 
 418
 
@@ -28224,79 +28222,139 @@ Complemento del Codice civile svizzero. LF
 
 220
 
-Art. 4
+all’entrata in vigore, i termini per contestarla e per presentare la richiesta di protrazione (art. 273) decorrono dall’entrata in vigore della
+legge.
+Art. 6
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Disposizioni finali e transitorie del titolo X669
+Art. 1
+Modificazione
+del CO
+
+...670
+Art. 2
+
+Modificazione
+del CC
+
+...671
+Art. 3
+
+Modificazione
+della legge sul
+contratto di
+assicurazione
+
+...672
+
 Modificazione
 della legge
 sull’agricoltura
 
-...671
-Art. 5
+...673
 
+Art. 4
+
+Art. 5
 Modificazione
 della legge sul
 lavoro
 
-...672
+...674
 Art. 6
 
 Abrogazione di
 disposizioni di
 diritto federale
 
+669
+670
 671
 672
 673
-
 674
-675
-676
-677
-678
-
-679
 
 All’entrata in vigore della presente legge sono abrogati:
 1.
 
 gli articoli 159 e 463 del Codice delle obbligazioni;
 
+Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461;
+FF 1968 II 177).
+Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
+La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
+Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+
+419
+
+220
+
+Codice delle obbligazioni
+
 2.
 
-l’articolo 130 della legge federale del 13 giugno 1911673 sul
+l’articolo 130 della legge federale del 13 giugno 1911675 sul
 l’assicurazione contro le malattie e gli infortuni;
 
 3.
 
-gli articoli 20 a 26, 28, 29 e 69 capoversi 2 e 5 della legge federale del 18 giugno 1914674 sul lavoro nelle fabbriche;
+gli articoli 20 a 26, 28, 29 e 69 capoversi 2 e 5 della legge federale del 18 giugno 1914676 sul lavoro nelle fabbriche;
 
 4.
 
 gli articoli 4, 8 capoversi 1, 2 e 5, 9 e 19 della legge federale
-del 12 dicembre 1940675 sul lavoro a domicilio;
+del 12 dicembre 1940677 sul lavoro a domicilio;
 
 5.
 
-la legge federale del 13 giugno 1941676 sulle condizioni d’impiego dei commessi viaggiatori;
+la legge federale del 13 giugno 1941678 sulle condizioni d’impiego dei commessi viaggiatori;
 
 6.
 
-la legge federale del 1° aprile 1949677 che limita il diritto di
+la legge federale del 1° aprile 1949679 che limita il diritto di
 disdire i rapporti d’impiego in caso di servizio militare;
 
 7.
 
-gli articoli 96 e 97 della legge federale del 3 ottobre 1951678
+gli articoli 96 e 97 della legge federale del 3 ottobre 1951680
 concernente il promovimento dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura);
 
 8.
 
-l’articolo 32 della legge federale del 25 settembre 1952679 sulla
+l’articolo 32 della legge federale del 25 settembre 1952681 sulla
 indennità di perdita di guadagno per gli obbligati al servizio
 militare e di protezione civile (Ordinamento delle indennità per
 perdita di guadagno);
 
-La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
-Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+9.
+
+l’articolo 19 della legge federale del 28 settembre 1956682 concernente il conferimento del carattere obbligatorio generale al
+contratto collettivo di lavoro;
+
+10. l’articolo 49 della legge federale del 23 marzo 1962683 sulla
+protezione civile;
+11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963684 sulla formazione professionale;
+
+675
+
+676
+677
+678
+679
+680
+
+681
+682
+683
+
+684
+
+420
+
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4,
 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37,
 1995 511. RU 1995 1328 all. n. 1]
@@ -28311,23 +28369,19 @@ lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 
 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
 RS 843.1. Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso
 di maternità.
+RS 221.215.311
+[RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III,
+1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22,
+1993 3043 all. n. 3. RU 1994 2626 art. 71].
+[RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331.
+RU 1979 1687 art. 75]
 
-419
+Complemento del Codice civile svizzero. LF
 
 220
 
-Codice delle obbligazioni
-
-9.
-
-l’articolo 19 della legge federale del 28 settembre 1956680 concernente il conferimento del carattere obbligatorio generale al
-contratto collettivo di lavoro;
-
-10. l’articolo 49 della legge federale del 23 marzo 1962681 sulla
-protezione civile;
-11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963682 sulla formazione professionale;
-12. gli articoli 64683 e 72 capoverso 2 lettera a della legge federale
-del 13 marzo 1964684 sul lavoro nell’industria, nell’artigianato
+12. gli articoli 64685 e 72 capoverso 2 lettera a della legge federale
+del 13 marzo 1964686 sul lavoro nell’industria, nell’artigianato
 e nel commercio (Legge sul lavoro).
 Art. 7
 Adattamento di
@@ -28341,10 +28395,10 @@ ro) già esistenti all’entrata in vigore della presente legge devono essere
 adattati alle sue disposizioni entro un anno; trascorso questo termine,
 la nuova legge si applica a tutti i contratti di lavoro.
 2 Le istituzioni di previdenza a favore del personale già esistenti al
-momento dell’entrata in vigore685 devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli
+momento dell’entrata in vigore687 devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli
 articoli 331a, 331b e 331c osservando le prescrizioni formali vigenti
 per simili modificazioni; con il 1° gennaio 1977 queste disposizioni
-sono applicabili a tutte le istituzioni di previdenza del personale.686
+sono applicabili a tutte le istituzioni di previdenza del personale.688
 
 Art. 8
 Entrata in vigore
@@ -28352,38 +28406,10 @@ Entrata in vigore
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge.
 
-Disposizioni finali del capo quarto del titolo XIII687
+Disposizioni finali del capo quarto del titolo XIII689
 Art. 1
 A. Regime
 transitorio
-680
-681
-
-682
-683
-684
-685
-686
-687
-
-420
-
-RS 221.215.311
-[RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III,
-1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22,
-1993 3043 all. n. 3. RU 1994 2626 art. 71].
-[RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331.
-RU 1979 1687 art. 75]
-Questo art. ha ora un nuovo testo.
-RS 822.11
-1° gen. 1972.
-Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977
-(RU 1976 1972; FF 1976 I 1245).
-Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 815).
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 1 Gli articoli 418d capoverso 1, 418f capoverso 1, 418k capoverso 2,
 418o, 418p, 418r e 418s, si applicano immediatamente ai contratti di
@@ -28399,11 +28425,29 @@ anteriormente.
 già conchiusi al momento dell’entrata in vigore della nuova legge da
 persone che esercitano l’attività di agente solo accessoriamente.
 
+685
+686
+687
+688
+
+Questo art. ha ora un nuovo testo.
+RS 822.11
+1° gen. 1972.
+Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977
+(RU 1976 1972; FF 1976 I 1245).
+689 Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 815).
+
+421
+
+220
+
+Codice delle obbligazioni
+
 Art. 2
 B. Privilegio nel
 fallimento
 
-...688
+...690
 Art. 3
 
 C. Attuazione
@@ -28411,17 +28455,13 @@ C. Attuazione
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge.
 
-Disposizioni transitorie del titolo XX689
+Disposizioni transitorie del titolo XX691
 1 Le disposizioni del nuovo diritto sono applicabili a tutte le fideius-
 
 sioni contratte dopo l’attuazione della presente legge.
 2 Esse non sono applicabili alle fideiussioni contratte anteriormente
 
 che per i fatti verificatisi posteriormente e con le restrizioni seguenti:
-
-688
-689
-
 1.
 
 i nuovi articoli 492 capoverso 3, 496 capoverso 2, 497 capoversi 3 e 4, 499, 500, 501 capoverso 4, 507 capoversi 4 e 6,
@@ -28436,16 +28476,6 @@ le disposizioni dei nuovi articoli 493 sulla forma e 494 sul consenso del coniug
 l’articolo 496 capoverso 1 è loro applicabile nel senso che il
 fideiussore può essere perseguito non soltanto prima del debitore principale e prima della realizzazione dei pegni immobiliari, ma anche prima della realizzazione degli altri pegni, purché il debitore principale sia in ritardo nella prestazione e sia
 stato invano diffidato o la sua insolvenza sia notoria;
-
-La mod. può essere consultata alla RU 1949 I 815.
-Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 (RU 58 303;
-FF 1940 149).
-
-421
-
-220
-
-Codice delle obbligazioni
 
 4.
 
@@ -28462,18 +28492,35 @@ dichiarati e alle moratorie concesse tre mesi almeno dopo l’attuazione della l
 il termine indicato nell’articolo 509 capoverso 3 decorre solo
 dall’attuazione della legge.
 
-3 Sono riservati gli articoli 77–80 della legge del 18 marzo 2005690
-sulle dogane.691
+3 Sono riservati gli articoli 77–80 della legge del 18 marzo 2005692
+sulle dogane.693
+
+690
+691
+
+La mod. può essere consultata alla RU 1949 I 815.
+Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 (RU 58 303;
+FF 1940 149).
+692 RS 631.0
+693 Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+
+422
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 4 Il Consiglio federale fissa il giorno in cui la presente legge entra in
 
 vigore.
 
-Disposizioni finali e transitorie dei titoli XXIV a XXXIII692
+Disposizioni finali e transitorie dei titoli XXIV a XXXIII694
 Art. 1
 A. Riferimento
 al titolo finale
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907693 valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907695 valgono anche per la presente legge.
 
 B. Adattamento
 al nuovo diritto
@@ -28499,33 +28546,37 @@ d’ufficio sciolte.
 dito, il Consiglio federale può, in singoli casi, prorogare l’applicazione
 del diritto anteriore. La domanda dev’essergli presentata entro tre anni
 dall’attuazione della legge.
+Art. 3
+II. Fondi di
+beneficenza696
 
-690
-691
+694
+695
+696
+697
+698
+699
 
-RS 631.0
-Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1411; FF 2004 485).
-692 Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539,
+Le società anonime, le società in accomandita per azioni e le società
+cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza697 a favore d’impiegati, di operai o, nel caso della cooperativa,
+anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673698 e 862699.
+
+Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539,
 1932 201).
-693 RS 210
+RS 210
+Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
+Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
+Questo art. ha ora un nuovo testo.
+Questo art. ha ora un nuovo testo.
 
-422
-
-Complemento del Codice civile svizzero. LF
+423
 
 220
 
-Art. 3
-II. Fondi di
-beneficenza694
+Codice delle obbligazioni
 
-Le società anonime, le società in accomandita per azioni e le società
-cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza695 a favore d’impiegati, di operai o, nel caso della cooperativa,
-anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673696 e 862697.
-Art. 4698
+Art. 4700
 Art. 5
-
 C. Norme
 riguardanti
 il bilancio
@@ -28539,7 +28590,7 @@ presente legge. La decisione del Consiglio federale dev’essere pubblicata.
 2 Se nell’allestimento d’un bilancio fu applicata una siffatta decisione
 
 del Consiglio federale, deve esserne fatta menzione nel bilancio.
-Art. 6699
+Art. 6701
 II. ...
 
 Art. 7
@@ -28551,33 +28602,11 @@ società cooperative
 soci delle società cooperative non menomano i diritti dei creditori esistenti al momento della sua attuazione.
 2 Le società cooperative, i cui soci rispondono personalmente degli
 obblighi sociali soltanto in applicazione dell’articolo 689 del Codice
-delle obbligazioni fin qui in vigore700, rimangono per cinque anni sottoposte ad esso codice.
+delle obbligazioni fin qui in vigore702, rimangono per cinque anni sottoposte ad esso codice.
 3 Durante questo periodo, l’assemblea generale può, a maggioranza
 
 assoluta dei suoi voti, escludere totalmente o parzialmente o constatare
 esplicitamente la responsabilità personale. La disposizione dell’articolo 889 capoverso 2 riguardante il recesso non è applicabile.
-
-694
-695
-696
-697
-698
-
-Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
-Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
-Questo art. ha ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004
-(RU 2004 2617; FF 2000 3765).
-699 Privo d’oggetto.
-700 RU 27 377
-
-423
-
-220
-
-Codice delle obbligazioni
-
 Art. 8
 E. Ditte
 
@@ -28587,6 +28616,19 @@ non fossero conformi alle sue disposizioni, possono continuare a sussistere inva
 2 In caso di qualsiasi modificazione prima che sia trascorso questo
 termine, esse devono tuttavia essere poste in consonanza alla legge
 nuova.
+
+700
+
+Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004
+(RU 2004 2617; FF 2000 3765).
+701 Privo d’oggetto.
+702 RU 27 377
+
+424
+
+Complemento del Codice civile svizzero. LF
+
+220
 
 Art. 9
 F. Titoli di
@@ -28638,23 +28680,27 @@ Art. 13
 G. Comunione
 dei creditori
 
-701
+Le disposizioni dell’ordinanza del 20 febbraio 1918703 concernente la
+comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale704 rimangono in vigore per i casi ai quali
+esse furono applicate.
+Art. 14705
 
-424
+H. ...
 
-Le disposizioni dell’ordinanza del 20 febbraio 1918701 concernente la
-comunione dei creditori nei prestiti in obbligazioni e dei decreti com-
+703
+704
+705
 
 [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
+[RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
+Abrogato dall’all. n. I lett. c della LF del 18 dic. 1987 sul diritto privato internazionale,
+con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
 
-Complemento del Codice civile svizzero. LF
+425
 
 220
 
-pletivi del Consiglio federale702 rimangono in vigore per i casi ai quali
-esse furono applicate.
-Art. 14703
-H. ...
+Codice delle obbligazioni
 
 Art. 15
 J. Modificazioni
@@ -28662,7 +28708,7 @@ della legge sulla
 esecuzione e sul
 fallimento
 
-...704
+...706
 Art. 16
 
 K. Rapporto
@@ -28672,13 +28718,13 @@ I. Riserva
 generale
 
 Rimangono riservate le norme della legge federale dell’8 novembre
-1934705 su le banche e le casse di risparmio.
+1934707 su le banche e le casse di risparmio.
 Art. 17
 
 II. Modificazione di alcune
 norme
 
-...706
+...708
 Art. 18
 
 L. Abrogazione
@@ -28687,7 +28733,7 @@ federale
 
 Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la
 parte terza del Codice federale delle obbligazioni del 14 giugno
-1881707, intitolata: «Delle società di commercio, delle cartevalori e
+1881709, intitolata: «Delle società di commercio, delle cartevalori e
 delle ditte commerciali (art. 552 a 715 e 720 a 880).
 Art. 19
 
@@ -28699,20 +28745,17 @@ legge
 2 È fatta eccezione per il capo sulla comunione degli obbligazionisti
 
 (art. 1157 a 1182); il Consiglio federale stabilirà il giorno della sua
-attuazione708.
+attuazione710.
 3 Il Consiglio federale è incaricato d’eseguire la presente legge.
 
-702
-703
-704
-705
 706
 707
 708
+709
+710
 
-[RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
-Abrogato dall’all. n. I lett. c della LF del 18 dic. 1987 sul diritto privato internazionale,
-con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
+426
+
 Le mod. possono essere consultate alla RU 53 189.
 RS 952.0
 Le mod. possono essere consultate alla RU 53 189.
@@ -28720,18 +28763,16 @@ Le mod. possono essere consultate alla RU 53 189.
 Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo originario vedi
 RU 53 189.
 
-425
+Complemento del Codice civile svizzero. LF
 
 220
 
-Codice delle obbligazioni
-
-Disposizioni finali del titolo XXVI709
+Disposizioni finali del titolo XXVI711
 Art. 1
 A. Titolo finale
 del Codice civile
 
-Il titolo finale del Codice civile710 è applicabile parimenti alla presente
+Il titolo finale del Codice civile712 è applicabile parimenti alla presente
 legge.
 Art. 2
 
@@ -28776,17 +28817,17 @@ siano iscritti tra i passivi del bilancio.
 devono, entro cinque anni, inserire le condizioni d’emissione nello statuto e adeguarle alle disposizioni dell’articolo 656f, richiedere le iscrizioni necessarie nel registro di commercio e qualificare di buoni di
 partecipazione i titoli in circolazione che non siano designati come tali.
 
-709
+711
 
 Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733;
 FF 1983 II 713).
-710 RS 210
+712 RS 210
 
-426
-
-Complemento del Codice civile svizzero. LF
+427
 
 220
+
+Codice delle obbligazioni
 
 3 I titoli diversi da quelli menzionati nel capoverso 1 soggiacciono alle
 nuove disposizioni sui buoni di godimento anche laddove siano designati come buoni di partecipazione. Entro cinque anni, essi devono
@@ -28811,7 +28852,7 @@ privilegiato
 
 Le società che, in applicazione dell’articolo 10 delle disposizioni finali
 e transitorie della legge federale del 18 dicembre 1936 sulla revisione
-dei titoli XXIV–XXXIII del Codice delle obbligazioni711, hanno
+dei titoli XXIV–XXXIII del Codice delle obbligazioni713, hanno
 mantenuto azioni con diritto di voto privilegiato aventi un valore
 nominale inferiore a 10 franchi, come pure le società in cui le azioni
 più grandi hanno un valore nominale superiore a dieci volte quello
@@ -28833,20 +28874,20 @@ Art. 7
 C. Modificazione di leggi
 federali
 
-711
-712
+713
+714
+
+428
 
 Sono modificate:
-...712
+...714
 
 Vedi qui avanti.
 Le mod. possono essere consultate alla RU 1992 733.
 
-427
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 Art. 8
 D. Referendum
@@ -28859,8 +28900,8 @@ in vigore
 
 Il Consiglio federale determina l’entrata in vigore.
 
-Disposizioni finali del capo secondo del titolo XXXIV713
-1. e 2. ...714
+Disposizioni finali del capo secondo del titolo XXXIV715
+1. e 2. ...716
 3. Le decisioni della comunione votata durante il periodo di validità
 del precedente diritto rimangono valide con la introduzione delle
 nuove disposizioni legislative.
@@ -28874,23 +28915,23 @@ Inoltre, sono applicabili le disposizioni finali e transitorie della legge
 federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del
 Codice delle obbligazioni.
 4. La presente legge abroga tutte le disposizioni ad essa contrarie, in
-particolare l’ordinanza del Consiglio federale del 20 febbraio 1918715
+particolare l’ordinanza del Consiglio federale del 20 febbraio 1918717
 sulla comunione dei creditori nei prestiti per obbligazioni.
 5. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-713
-714
 715
-
-428
+716
+717
 
 Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822).
 Le mod. possono essere consultate alla RU 1949 I 822.
 [RU 34 249, 35 396, 36 599 933]
 
-Complemento del Codice civile svizzero. LF
+429
 
 220
+
+Codice delle obbligazioni
 
 Indice
 
@@ -28943,6 +28984,8 @@ II. Nullità
 III. Lesione
 IV. Promessa di contrattare
 
+430
+
 Art. 11
 
 Art. 12
@@ -28958,11 +29001,9 @@ Art. 20
 Art. 21
 Art. 22
 
-429
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 F. Vizi del contratto
 I. Errore
@@ -29022,8 +29063,6 @@ V. Revoca
 2. Conseguenze
 Abrogato
 
-430
-
 Art. 40a
 Art. 40b
 Art. 40c
@@ -29032,9 +29071,11 @@ Art. 40e
 Art. 40f
 Art. 40g
 
-Complemento del Codice civile svizzero. LF
+431
 
 220
+
+Codice delle obbligazioni
 
 Capo secondo: Delle obbligazioni derivanti da atti illeciti
 A. Responsabilità in generale
@@ -29108,19 +29149,18 @@ Art. 63
 
 B. Estensione della restituzione
 I. Obbligo dell’arricchito
+432
 
 Art. 64
-431
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 II. Rifusione delle spese
 
 C. Esclusione della restituzione
 D. Prescrizione
 
+220
 Art. 65
 
 Art. 66
@@ -29180,7 +29220,6 @@ III. Quitanza e restituzione del titolo
 1. Diritto del debitore
 2. Effetti
 3. Impossibilità della restituzione
-432
 
 Art. 84
 Art. 85
@@ -29189,10 +29228,11 @@ Art. 87
 Art. 88
 Art. 89
 Art. 90
-
-Complemento del Codice civile svizzero. LF
+433
 
 220
+
+Codice delle obbligazioni
 
 E. Mora del creditore
 I. Condizioni
@@ -29231,6 +29271,9 @@ Art. 100
 Art. 101
 
 B. Mora del debitore
+
+434
+
 I. Condizioni
 II. Effetti
 1. Responsabilità pel caso fortuito
@@ -29269,11 +29312,9 @@ Art. 107
 Art. 108
 Art. 109
 
-433
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 Titolo terzo: Dell’estinzione delle obbligazioni
 A. Estinzione dei diritti accessori
@@ -29333,7 +29374,6 @@ a. In caso di riconoscimento o sentenza
 b. In caso di atti del creditore
 V. Prescrizione del diritto di regresso
 VI. Credito con pegno mobiliare
-434
 
 Art. 127
 Art. 128
@@ -29350,13 +29390,15 @@ Art. 137
 Art. 138
 Art. 139
 Art. 140
+435
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 VII. Rinuncia all’eccezione di prescrizione
 VIII. Non opponibile d’ufficio
 
-220
 Art. 141
 Art. 142
 
@@ -29409,6 +29451,7 @@ I. Diritto del creditore
 2. Rapporto fra la pena ed il danno
 3. Pagamenti rateali
 II. Ammontare, nullità e riduzione della pena
+436
 
 Art. 151
 Art. 152
@@ -29426,11 +29469,10 @@ Art. 160
 Art. 161
 Art. 162
 Art. 163
-435
+
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 Titolo quinto: Della cessione di crediti e
 dell’assunzione di debiti
@@ -29493,13 +29535,13 @@ Parte seconda: Dei singoli contratti
 Titolo sesto: Della compera e vendita e della permuta
 Capo primo: Disposizioni generali
 A. Diritti ed obblighi in genere
-436
 
 Art. 184
-
-Complemento del Codice civile svizzero. LF
+437
 
 220
+
+Codice delle obbligazioni
 
 B. Utili e rischi
 C. Riserva della legislazione cantonale
@@ -29546,6 +29588,7 @@ c. Risoluzione in caso di perdita della cosa
 8. Effetti della risoluzione
 a. In genere
 b. Nella vendita di più cose
+438
 
 Art. 188
 Art. 189
@@ -29571,14 +29614,12 @@ Art. 206
 Art. 207
 Art. 208
 Art. 209
-437
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 9. Prescrizione
 
+220
 Art. 210
 
 C. Obblighi del compratore
@@ -29589,6 +29630,9 @@ IV. Mora del compratore
 1. Diritto di recesso del venditore
 2. Risarcimento e calcolo del danno
 
+Art. 211
+Art. 212
+Art. 213
 Art. 214
 Art. 215
 
@@ -29631,12 +29675,6 @@ III. Come l’offerente è vincolato
 1. In genere
 2. Nell’incanto dei fondi
 
-438
-
-Art. 211
-Art. 212
-Art. 213
-
 Art. 217
 Art. 218
 Art. 219
@@ -29654,9 +29692,11 @@ Art. 230
 Art. 231
 Art. 232
 
-Complemento del Codice civile svizzero. LF
+439
 
 220
+
+Codice delle obbligazioni
 
 IV. Pagamento a contanti
 V. Garanzia
@@ -29727,6 +29767,7 @@ II. Campo d’applicazione
 2. Disposizioni sulla protezione da pigioni abusive
 
 B. Negozi abbinati
+440
 
 Art. 253
 
@@ -29734,11 +29775,10 @@ Art. 253a
 Art. 253b
 
 Art. 254
-439
+
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 C. Durata della locazione
 D. Obblighi del locatore
@@ -29810,14 +29850,14 @@ H. Migliorie e modificazioni
 I. Da parte del locatore
 II. Da parte del conduttore
 
-440
-
 Art. 260
 Art. 260a
 
-Complemento del Codice civile svizzero. LF
+441
 
 220
+
+Codice delle obbligazioni
 
 J. Mutamento di proprietario
 I. Alienazione della cosa
@@ -29885,15 +29925,15 @@ I. Estensione
 II. Cose di terzi
 III. Esercizio del diritto
 
+442
+
 Art. 268
 Art. 268a
 Art. 268b
 
-441
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 Capo secondo: Della protezione dalle pigioni abusive e da
 altre pretese abusive del locatore in materia di locazione
@@ -29953,8 +29993,6 @@ D. Abitazioni familiari
 E. Sublocazione
 F. Disposizioni imperative
 
-442
-
 Art. 272
 Art. 272a
 Art. 272b
@@ -29966,9 +30004,11 @@ Art. 273a
 Art. 273b
 Art. 273c
 
+443
+
 220
 
-Complemento del Codice civile svizzero. LF
+Codice delle obbligazioni
 
 Capo quarto: ...
 
@@ -30022,6 +30062,8 @@ M. Fine dell’affitto
 I. Spirare del tempo previsto
 II. Termini di preavviso e scadenze di disdetta
 
+444
+
 Art. 281
 Art. 282
 Art. 283
@@ -30042,17 +30084,15 @@ Art. 294
 Art. 295
 Art. 296
 
-443
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 III. Disdetta straordinaria
 1. Motivi gravi
 2. Fallimento dell’affittuario
 3. Morte dell’affittuario
 IV. Forma della disdetta per locali d’abitazione o commerciali
+
+220
 
 Art. 297
 Art. 297a
@@ -30110,7 +30150,6 @@ I. Interessi
 2. Norme sugli interessi
 II. Prescrizione dell’azione per la consegna e per l’accettazione
 III. Insolvenza del mutuatario
-444
 
 Art. 309
 Art. 310
@@ -30122,13 +30161,14 @@ Art. 313
 Art. 314
 Art. 315
 Art. 316
+445
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 C. Consegna di cartevalori o di merci a vece di denaro
 D. Tempo della restituzione
-
-220
 
 Art. 317
 Art. 318
@@ -30180,6 +30220,7 @@ V. Lavoro a cottimo
 2. Salario
 VI. Utensili, materiale e spese
 1. Utensili e materiale
+446
 
 Art. 322
 Art. 322a
@@ -30196,11 +30237,8 @@ Art. 325
 Art. 326
 Art. 326a
 Art. 327
-445
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 2. Spese
 a. In generale
@@ -30224,6 +30262,8 @@ IX. Altri obblighi
 1. Cauzione
 2. Attestato
 3. Obbligo di informare
+
+220
 
 Art. 327a
 Art. 327b
@@ -30273,15 +30313,15 @@ F. Trasferimento del rapporto di lavoro
 2. Consultazione dei rappresentanti dei lavoratori
 3. Trasferimento dell’azienda in caso di insolvenza
 
-446
-
 Art. 333
 Art. 333a
 Art. 333b
 
-Complemento del Codice civile svizzero. LF
+447
 
 220
+
+Codice delle obbligazioni
 
 G. Fine del rapporto di lavoro
 I. Rapporto di lavoro di durata determinata
@@ -30321,6 +30361,8 @@ V. Morte del datore di lavoro o del lavoratore
 1. Morte del lavoratore
 2. Morte del datore di lavoro
 
+448
+
 Art. 334
 Art. 335
 Art. 335a
@@ -30349,11 +30391,7 @@ Art. 337d
 Art. 338
 Art. 338a
 
-447
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 VI. Conseguenze della fine del rapporto di lavoro
 1. Esigibilità dei crediti
@@ -30371,6 +30409,8 @@ VII. Divieto di concorrenza
 H. Irrinunciabilità e prescrizione
 I. Riserva del diritto pubblico e suoi effetti di diritto civile
 Abrogato
+
+220
 
 Art. 339
 Art. 339a
@@ -30429,13 +30469,13 @@ Art. 348b
 
 III. Obblighi speciali del datore di lavoro
 1. Raggio d’attività
-448
 
 Art. 349
-
-Complemento del Codice civile svizzero. LF
+449
 
 220
+
+Codice delle obbligazioni
 
 2. Salario
 a. In generale
@@ -30507,17 +30547,16 @@ II. Effetti
 1. Per i datori di lavoro e i lavoratori vincolati
 2. Per le parti contraenti
 
+450
+
 Art. 357
 Art. 357a
 
-449
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 3. Esecuzione in comune
 
+220
 Art. 357b
 
 III. Rapporti con il diritto imperativo
@@ -30574,7 +30613,6 @@ II. Obblighi del committente
 2. Ammontare della mercede
 a. A corpo
 b. Secondo il valore del lavoro
-450
 
 Art. 363
 
@@ -30589,10 +30627,11 @@ Art. 371
 Art. 372
 Art. 373
 Art. 374
-
-Complemento del Codice civile svizzero. LF
+451
 
 220
+
+Codice delle obbligazioni
 
 C. Fine del contratto
 I. Recesso per sorpasso del preventivo
@@ -30657,6 +30696,7 @@ II. Obblighi del mandatario
 2. Responsabilità per fedele esecuzione
 a. In genere
 b. In caso di subdelegazione
+452
 
 Art. 394
 Art. 395
@@ -30665,17 +30705,15 @@ Art. 397
 Art. 397a
 Art. 398
 Art. 399
-451
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 3. Rendiconto
 4. Trasmissione dei diritti acquistati
 III. Obblighi del mandante
 IV. Responsabilità di più mandanti o mandatari
 
+220
 Art. 400
 Art. 401
 Art. 402
@@ -30709,6 +30747,9 @@ credito
 A. Lettera di credito
 B. Mandato di credito
 
+Art. 406b
+Art. 406c
+
 Art. 406d
 Art. 406e
 Art. 406f
@@ -30738,22 +30779,19 @@ II. Come è determinata
 III. Decadenza
 IV. ...
 V. Riduzione
-452
-
-Art. 406b
-Art. 406c
 
 Art. 413
 Art. 414
 Art. 415
 Art. 416
 Art. 417
-
-Complemento del Codice civile svizzero. LF
-
-C. Riserva del diritto cantonale
+453
 
 220
+
+Codice delle obbligazioni
+
+C. Riserva del diritto cantonale
 
 Art. 418
 
@@ -30823,17 +30861,16 @@ A. Posizione del gestore
 I. Modo della esecuzione
 II. Responsabilità del gestore in genere
 
+454
+
 Art. 419
 Art. 420
 
-453
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 III. Responsabilità del gestore incapace
 
+220
 Art. 421
 
 B. Posizione del padrone
@@ -30896,7 +30933,6 @@ II. Posizione del vetturale
 1. Cure per la merce
 a. In caso di impedimenti alla consegna
 b. Vendita
-454
 
 Art. 440
 
@@ -30906,8 +30942,11 @@ Art. 443
 
 Art. 444
 Art. 445
+455
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 c. Tutela degli interessi del proprietario
 2. Responsabilità del vetturale
@@ -30924,7 +30963,6 @@ C. Imprese di trasporto concesse od esercitate dallo Stato
 D. Cooperazione d’una pubblica impresa di trasporto
 E. Responsabilità dello spedizioniere
 
-220
 Art. 446
 Art. 447
 Art. 448
@@ -30983,13 +31021,11 @@ Art. 471
 Titolo diciannovesimo: Del contratto di deposito
 A. Deposito in genere
 I. Definizione
+456
 
 Art. 472
-455
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 II. Obblighi del deponente
 III. Obblighi del depositario
@@ -31010,6 +31046,7 @@ III. Mescolanza di cose fungibili
 IV. Diritti del magazziniere
 V. Restituzione delle merci
 
+220
 Art. 473
 Art. 474
 Art. 475
@@ -31057,14 +31094,16 @@ I. Caratteristiche delle singole specie di fideiussione
 3. Confideiussione
 4. Fideiussore del fideiussore e fideiussore al regresso
 
-456
-
 Art. 495
 Art. 496
 Art. 497
 Art. 498
 
-Complemento del Codice civile svizzero. LF
+457
+
+220
+
+Codice delle obbligazioni
 
 II. Disposizioni comuni
 1. Rapporti tra il fideiussore e il creditore
@@ -31081,8 +31120,6 @@ a. Diritto a garanzie e alla liberazione
 b. Diritto di regresso del fideiussore
 aa. In generale
 bb. Obbligo di notifica del fideiussore
-
-220
 
 Art. 499
 Art. 500
@@ -31127,17 +31164,17 @@ III. Diritti del creditore
 2. Cedibilità
 IV. Rendite vitalizie secondo la legge sul contratto di assicurazione
 
+458
+
 Art. 516
 Art. 517
 Art. 518
 Art. 519
 Art. 520
 
-457
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 B. Vitalizio
 I. Definizione
@@ -31206,12 +31243,14 @@ D. Fine della società
 I. Cause di scioglimento
 1. In genere
 2. Società a tempo indeterminato
-458
 
 Art. 545
 Art. 546
+459
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 II. Effetti dello scioglimento sull’amministrazione
 III. Liquidazione
@@ -31220,7 +31259,6 @@ III. Liquidazione
 3. Modo della liquidazione
 IV. Responsabilità verso i terzi
 
-220
 Art. 547
 Art. 548
 Art. 549
@@ -31276,13 +31314,11 @@ Art. 567
 C. Condizione dei creditori della società
 I. Responsabilità dei soci
 
+460
+
 Art. 568
 
-459
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 II. Responsabilità di nuovi soci
 III. Fallimento della società
@@ -31318,6 +31354,7 @@ A. Oggetto e termine
 B. Casi speciali
 C. Interruzione
 
+220
 Art. 569
 Art. 570
 Art. 571
@@ -31351,11 +31388,13 @@ Titolo ventesimoquinto: Della società in accomandita
 Capo primo: Nozione e costituzione
 A. Società che esercitano un’impresa commerciale
 
-460
-
 Art. 594
 
-Complemento del Codice civile svizzero. LF
+461
+
+220
+
+Codice delle obbligazioni
 
 B. Società che non esercitano un’impresa commerciale
 C. Iscrizione nel registro di commercio
@@ -31368,8 +31407,6 @@ società in nome collettivo
 B. Amministrazione
 C. Condizione dell’accomandante
 D. Partecipazione agli utili ed alle perdite
-
-220
 
 Art. 595
 Art. 596
@@ -31428,11 +31465,11 @@ Art. 618
 Capo quarto: Scioglimento, liquidazione, prescrizione
 Art. 619
 
-461
+462
 
 220
 
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 Titolo ventesimosesto: Della società anonima
 Capo primo: Disposizioni generali
@@ -31505,13 +31542,13 @@ Art. 642
 
 H. Acquisto della personalità
 I. Momento; mancanza dei requisiti
-462
 
 Art. 643
+463
 
 220
 
-Complemento del Codice civile svizzero. LF
+Codice delle obbligazioni
 
 II. Azioni emesse prima della iscrizione
 III. Obbligazioni assunte prima dell’iscrizione
@@ -31561,6 +31598,8 @@ III. Azioni privilegiate
 Abrogato
 2. Diritti inerenti alle azioni privilegiate
 
+464
+
 Art. 650
 Art. 651
 Art. 651a
@@ -31587,11 +31626,9 @@ Art. 654
 Art. 655
 Art. 656
 
-463
-
 220
 
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 L. Buoni di partecipazione
 I. Nozione; disposizioni applicabili
@@ -31659,19 +31696,20 @@ I. Riserve legali
 II. Riserve statutarie
 1. In genere
 2. A scopo di previdenza a favore di lavoratori
-464
 
 Art. 671
 Art. 671a
 Art. 671b
 Art. 672
 Art. 673
+465
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 III. Relazione tra il dividendo e le riserve
 
-220
 Art. 674
 
 D. Dividendi, interessi per il periodo d’avviamento e
@@ -31743,13 +31781,11 @@ J. Diritti personali inerenti alla qualità di azionista
 I. Partecipazione all’assemblea generale
 1. Principio
 
+466
+
 Art. 689
 
-465
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 2. Legittimazione nei confronti della società
 3. Rappresentanza dell’azionista
@@ -31777,6 +31813,7 @@ V. Diritto all’istituzione di una verifica speciale
 7. Onere delle spese
 Abrogato
 
+220
 Art. 689a
 Art. 689b
 Art. 689c
@@ -31819,13 +31856,15 @@ I. Poteri
 II. Convocazione e iscrizione all’ordine del giorno
 1. Diritto e obbligo
 2. Forma
-466
 
 Art. 698
 Art. 699
 Art. 700
+467
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 3. Riunione di tutti gli azionisti
 III. Misure preparatorie; processo verbale
@@ -31843,7 +31882,6 @@ generale
 2. Procedura
 VIII. Nullità
 
-220
 Art. 701
 Art. 702
 Art. 702a
@@ -31880,6 +31918,7 @@ V. Rappresentanza
 3. Contratti tra la società e il suo rappresentante
 4. Firma
 5. Iscrizione
+468
 
 Art. 707
 Art. 708
@@ -31900,11 +31939,8 @@ Art. 718a
 Art. 718b
 Art. 719
 Art. 720
-467
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 6. Procuratori e mandatari
 VI. Responsabilità per il fatto degli organi
@@ -31914,6 +31950,7 @@ VII. Perdita di capitale ed eccedenza dei debiti
 2. Dichiarazione o differimento del fallimento
 VIII. Revoca e sospensione
 
+220
 Art. 721
 Art. 722
 Art. 723 e 724
@@ -31980,18 +32017,18 @@ Art. 731b
 
 Capo quarto: Riduzione del capitale azionario
 A. Deliberazione di riduzione
-468
 
 Art. 732
+469
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 B. Soppressione delle azioni in caso di risanamento
 C. Diffida ai creditori
 D. Attuazione della riduzione
 E. Riduzione in caso di bilancio in disavanzo
-
-220
 
 Art. 732a
 Art. 733
@@ -32055,19 +32092,19 @@ I. Pretese fuori del fallimento
 II. Pretese nel fallimento
 III. Effetti del discarico
 
+470
+
 Art. 756
 Art. 757
 Art. 758
 
-469
-
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 C. Solidarietà e regresso
 D. Prescrizione
 Abrogato
+
+220
 
 Art. 759
 Art. 760
@@ -32131,17 +32168,18 @@ Art. 776a
 
 G. Costituzione
 I. Atto costitutivo
-470
 
 Art. 777
+471
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 II. Sottoscrizione delle quote sociali
 III. Documenti giustificativi
 IV. Conferimenti
 
-220
 Art. 777a
 Art. 777b
 Art. 777c
@@ -32195,6 +32233,7 @@ I. Versamenti suppletivi
 1. Principio e importo
 2. Richiesta
 3. Rimborso
+472
 
 Art. 784
 
@@ -32216,11 +32255,10 @@ Art. 794
 Art. 795
 Art. 795a
 Art. 795b
-471
+
+Complemento del Codice civile svizzero. LF
 
 220
-
-Codice delle obbligazioni
 
 4. Riduzione
 5. Durata
@@ -32290,7 +32328,6 @@ IV. Obbligo di diligenza e di fedeltà; divieto di concorrenza
 V. Parità di trattamento
 VI. Rappresentanza
 VII. Revoca di gerenti; revoca del potere di rappresentanza
-472
 
 Art. 809
 Art. 810
@@ -32299,8 +32336,11 @@ Art. 812
 Art. 813
 Art. 814
 Art. 815
+473
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 VIII. Nullità delle decisioni
 IX. Responsabilità
@@ -32309,7 +32349,6 @@ C. Ufficio di revisione
 D. Lacune nell’organizza- zione della società
 E. Perdita di capitale e indebitamento eccessivo
 
-220
 Art. 816
 Art. 817
 
@@ -32364,6 +32403,8 @@ IV. Iscrizione nel registro di commercio
 1. Società
 2. Succursali
 
+474
+
 Art. 828
 Art. 829
 
@@ -32375,22 +32416,20 @@ Art. 834
 Art. 835
 Art. 836
 
-473
+Complemento del Codice civile svizzero. LF
 
 220
 
-Codice delle obbligazioni
-
 3. Elenco dei soci
 V. Acquisto della personalità
+
+Art. 837
+Art. 838
 
 Capo secondo: Acquisto della qualità di socio
 A. Regola fondamentale
 B. Dichiarazione d’ingresso
 C. Connessione con un contratto d’assicurazione
-
-Art. 837
-Art. 838
 
 Art. 839
 Art. 840
@@ -32437,7 +32476,6 @@ III. Eventuali diritti sull'avvanzo netto
 4. Avanzo netto nelle società cooperative di credito
 5. Fondi di previdenza
 6. Altre riserve
-474
 
 Art. 849
 Art. 850
@@ -32455,14 +32493,15 @@ Art. 860
 Art. 861
 Art. 862
 Art. 863
+475
 
-Complemento del Codice civile svizzero. LF
+220
+
+Codice delle obbligazioni
 
 IV. Diritti sul patrimonio sociale
 1. In conformità dello statuto
 2. Per legge
-
-220
 
 Art. 864
 Art. 865
@@ -32516,6 +32555,7 @@ VII. Deliberazioni
 2. Aumento delle prestazioni dei soci
 VII. Revoca dell’amministrazione e dell’ufficio di revisione
 IX. Diritto di contestare le deliberazioni dell’assemblea generale
+476
 
 Art. 879
 Art. 880
@@ -32530,15 +32570,13 @@ Art. 888
 Art. 889
 Art. 890
 Art. 891
-475
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 X. Assemblea dei delegati
 XI. Eccezioni in favore delle società mutue di assicurazione
 
+220
 Art. 892
 Art. 893
 
@@ -32582,8 +32620,6 @@ II. Verifica dell’elenco dei soci
 D. Lacune nell’organizzazione
 Abrogati
 
-476
-
 Art. 906
 Art. 907
 
@@ -32614,7 +32650,11 @@ Art. 912
 Art. 913
 Art. 914
 
-Complemento del Codice civile svizzero. LF
+477
+
+220
+
+Codice delle obbligazioni
 
 D. Prescrizione
 E. Nelle cooperative di credito e nelle società mutue
@@ -32626,8 +32666,6 @@ I. Assemblea dei delegati
 II. Amministrazione
 III. Vigilanza. Contestazione di deliberazioni
 IV. Esclusione di nuovi obblighi
-
-220
 
 Art. 919
 Art. 920
@@ -32672,6 +32710,7 @@ IV. Iscrizione nel registro di commercio
 V. Modificazioni
 VI. Cancellazione
 1. Obbligo di cancellazione
+478
 
 Art. 931a
 Art. 932
@@ -32682,11 +32721,8 @@ Art. 936
 Art. 936a
 Art. 937
 Art. 938
-477
 
-220
-
-Codice delle obbligazioni
+Complemento del Codice civile svizzero. LF
 
 2. Cancellazione d’ufficio
 3. Organi e poteri di rappresentanza
@@ -32700,6 +32736,7 @@ IX. Inosservanza delle norme
 1. Responsabilità per il danno
 2. Ammende
 
+220
 Art. 938a
 Art. 938b
 Art. 939
@@ -32708,6 +32745,14 @@ Art. 941
 Art. 941a
 Art. 942
 Art. 943
+
+Articoli della modifica del 17 marzo 2017 del Titolo
+trentesimo in vigore
+C. Banche dati centrali
+D. Numero d’assicurato AVS e numero personale
+
+Art. 928b
+Art. 928c
 
 Titolo trentesimoprimo: Delle ditte commerciali
 A. Formazione delle ditte
@@ -32743,6 +32788,12 @@ Art. 955
 Art. 955a
 Art. 956
 
+479
+
+220
+
+Codice delle obbligazioni
+
 Titolo trentesimosecondo: Della contabilità
 commerciale e della presentazione dei conti
 Capo primo: Disposizioni generali
@@ -32750,15 +32801,6 @@ A. Obbligo di tenere la contabilità e di presentare i conti
 B. Contabilità
 C. Presentazione dei conti
 I. Scopo e contenuto
-
-478
-
-Art. 957
-Art. 957a
-Art. 958
-
-Complemento del Codice civile svizzero. LF
-
 II. Fondamenti della presentazione dei conti
 1. Principio della continuità di esercizio
 2. Principi della correlazione temporale e della correlazione
@@ -32769,7 +32811,9 @@ IV. Presentazione, moneta e lingua
 D. Pubblicazione e consultazione
 E. Tenuta e conservazione dei libri
 
-220
+Art. 957
+Art. 957a
+Art. 958
 
 Art. 958a
 Art. 958b
@@ -32783,9 +32827,6 @@ Capo secondo: Conto annuale
 A. Bilancio
 I. Scopo del bilancio, requisiti per l’iscrizione a bilancio
 II. Articolazione minima
-
-Art. 959
-Art. 959a
 
 B. Conto economico; articolazione minima
 C. Allegato
@@ -32803,11 +32844,6 @@ II. Attivi
 III. Debiti
 
 Art. 960
-Art. 960a
-Art. 960b
-Art. 960c
-Art. 960d
-Art. 960e
 
 Capo terzo: Presentazione dei conti delle grandi imprese
 A. Requisiti supplementari per la relazione sulla gestione
@@ -32815,11 +32851,28 @@ B. Indicazioni supplementari nell’allegato del conto
 annuale
 C. Conto dei flussi di tesoreria
 D. Relazione annuale
-E. Agevolazioni in caso di conto di gruppo
+480
 
+Art. 959
+Art. 959a
+
+Art. 960a
+Art. 960b
+Art. 960c
+Art. 960d
+Art. 960e
+
+Art. 961
 Art. 961a
 Art. 961b
 Art. 961c
+
+Complemento del Codice civile svizzero. LF
+
+E. Agevolazioni in caso di conto di gruppo
+
+220
+
 Art. 961d
 
 Capo quarto: Chiusura contabile in base a una norma
@@ -32832,23 +32885,15 @@ Art. 962a
 
 Capo quinto: Conto di gruppo
 A. Obbligo di allestimento
-
-Art. 963
-
-Art. 961
-
-479
-
-220
-
-Codice delle obbligazioni
-
 B. Esonero dall’obbligo di allestimento
 C. Norme contabili riconosciute
-Abrogato
 
+Art. 963
 Art. 963a
 Art. 963b
+
+Abrogato
+
 Art. 964
 
 Parte quinta: Dei titoli di credito (cartevalori)
@@ -32858,6 +32903,10 @@ Capo primo: Disposizioni generali
 A. Definizione del titolo di credito
 B. Obbligo derivante dal titolo di credito
 C. Trasferimento del titolo di credito
+
+Art. 965
+Art. 966
+
 I. Forma generale
 II. Girata
 1. Forma
@@ -32882,15 +32931,6 @@ III. Diritti valori
 Capo secondo: Dei titoli nominativi
 A. Nozione
 B. Prova del diritto del creditore
-I. Regola generale
-II. Prova mediante il semplice possesso
-
-C. Ammortamento
-
-480
-
-Art. 965
-Art. 966
 
 Art. 968
 Art. 969
@@ -32904,6 +32944,18 @@ Art. 973b
 Art. 973c
 
 Art. 974
+
+481
+
+220
+
+Codice delle obbligazioni
+
+I. Regola generale
+II. Prova mediante il semplice possesso
+
+C. Ammortamento
+
 Art. 975
 Art. 976
 
@@ -32920,10 +32972,6 @@ II. Cedole di interessi al portatore
 
 Art. 979
 Art. 980
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 C. Ammortamento
 I. In generale
@@ -32966,13 +33014,7 @@ I. Della emissione e della forma della cambiale
 7. Firme di persone incapaci di obbligarsi
 8. Firma senza poteri
 9. Responsabilità del traente
-10. Cambiale in bianco
-II. Della girata
-1. Trasmissibilità
-2. Requisiti
-3. Forma
-4. Effetti
-a. Funzione di trasferimento
+482
 
 Art. 991
 Art. 992
@@ -32983,18 +33025,16 @@ Art. 996
 Art. 997
 Art. 998
 Art. 999
-Art. 1000
-Art. 1001
-Art. 1002
-Art. 1003
-Art. 1004
 
-481
+Complemento del Codice civile svizzero. LF
 
-220
-
-Codice delle obbligazioni
-
+10. Cambiale in bianco
+II. Della girata
+1. Trasmissibilità
+2. Requisiti
+3. Forma
+4. Effetti
+a. Funzione di trasferimento
 b. Funzione di garanzia
 c. Legittimazione del portatore
 
@@ -33015,8 +33055,13 @@ vista
 a. In genere
 b. Accettazione cancellata
 
-482
+220
 
+Art. 1000
+Art. 1001
+Art. 1002
+Art. 1003
+Art. 1004
 Art. 1005
 Art. 1006
 
@@ -33047,28 +33092,24 @@ V. Della scadenza
 1. In genere
 2. Cambiali a vista
 3. Cambiali a certo tempo vista
-4. Computo dei termini
-5. Computo secondo il vecchio stile
 
 Art. 1023
 Art. 1024
 Art. 1025
-Art. 1026
-Art. 1027
 
+483
+
+220
+
+Codice delle obbligazioni
+
+4. Computo dei termini
+5. Computo secondo il vecchio stile
 VI. Del pagamento
 1. Presentazione per il pagamento
 2. Diritto alla quietanza. Pagamento parziale
 3. Pagamento anticipato e pagamento alla scadenza
 4. Pagamento in moneta estera
-
-Art. 1028
-Art. 1029
-Art. 1030
-Art. 1031
-
-Complemento del Codice civile svizzero. LF
-
 5. Deposito
 VII. Del regresso per mancata accettazione o per
 mancato pagamento
@@ -33094,8 +33135,12 @@ quietanza
 d. In caso di accettazione parziale
 e. Rivalsa
 
-220
-
+Art. 1026
+Art. 1027
+Art. 1028
+Art. 1029
+Art. 1030
+Art. 1031
 Art. 1032
 
 Art. 1033
@@ -33128,6 +33173,9 @@ Art. 1052
 
 VIII. Del trasferimento della provvista
 Art. 1053
+484
+
+Complemento del Codice civile svizzero. LF
 
 IX. Dell’intervento
 1. Disposizioni generali
@@ -33137,16 +33185,12 @@ b. Forma
 c. Responsabilità dell’accettante per intervento. Effetti sul
 regresso
 
+220
+
 Art. 1054
 Art. 1055
 Art. 1056
 Art. 1057
-
-483
-
-220
-
-Codice delle obbligazioni
 
 3. Del pagamento per intervento
 a. Requisiti
@@ -33202,18 +33246,22 @@ Art. 1073
 
 a. Obblighi dell’istante
 b. Diffida
-c. Termini
-d. Pubblicazione
 
 Art. 1074
 Art. 1075
+485
+
+220
+
+Codice delle obbligazioni
+
+c. Termini
+d. Pubblicazione
+
 Art. 1076
 Art. 1077
 
 4. Effetti
-
-484
-
 a. Se la cambiale è prodotta
 b. Se la cambiale non è prodotta
 
@@ -33223,10 +33271,6 @@ Art. 1079
 5. Misure ordinate dal giudice
 
 Art. 1080
-
-Complemento del Codice civile svizzero. LF
-
-220
 
 XIV. Disposizioni generali
 1. Termini
@@ -33268,6 +33312,8 @@ C. Del vaglia cambiario (pagherò)
 3. Riferimento alle norme sulla cambiale
 4. Responsabilità dell’emittente; presentazione al visto
 
+486
+
 Art. 1090
 Art. 1091
 Art. 1092
@@ -33280,6 +33326,10 @@ Art. 1097
 Art. 1098
 Art. 1099
 
+Complemento del Codice civile svizzero. LF
+
+220
+
 Capo quinto: Dell’assegno bancario (chèque)
 I. Della emissione e della forma dell’assegno bancario
 1. Requisiti
@@ -33288,19 +33338,6 @@ I. Della emissione e della forma dell’assegno bancario
 4. Provvista
 5. Esclusione dell’accettazione
 6. Designazione del prenditore
-
-Art. 1100
-Art. 1101
-Art. 1102
-Art. 1103
-Art. 1104
-Art. 1105
-485
-
-220
-
-Codice delle obbligazioni
-
 7. Promessa di interessi
 8. Luoghi di pagamento ed assegno bancario domiciliato
 II. Del trasferimento
@@ -33311,6 +33348,12 @@ II. Del trasferimento
 5. Perdita del possesso
 6. Diritti derivanti dalla girata dopo la scadenza o il protesto
 
+Art. 1100
+Art. 1101
+Art. 1102
+Art. 1103
+Art. 1104
+Art. 1105
 Art. 1106
 Art. 1107
 Art. 1108
@@ -33350,6 +33393,12 @@ Art. 1122
 V. Dell’assegno bancario sbarrato e dell’assegno
 bancario da accreditare
 1. Assegno bancario sbarrato
+487
+
+220
+
+Codice delle obbligazioni
+
 a. Nozione
 b. Effetti
 
@@ -33365,22 +33414,15 @@ del giro o della compensazione
 
 VI. Del regresso per mancato pagamento
 1. Diritti di regresso del portatore
-486
+2. Protesto. Termini
+3. Estensione del regresso
+4. Riserva della forza maggiore
 
 Art. 1125
 Art. 1126
 Art. 1127
 
 Art. 1128
-
-Complemento del Codice civile svizzero. LF
-
-2. Protesto. Termini
-3. Estensione del regresso
-4. Riserva della forza maggiore
-
-220
-
 Art. 1129
 Art. 1130
 Art. 1131
@@ -33422,6 +33464,12 @@ Art. 1142
 XII. Applicazione del diritto cambiario
 Art. 1143
 
+488
+
+Complemento del Codice civile svizzero. LF
+
+220
+
 XIII. Riserva della legislazione speciale
 Art. 1144
 
@@ -33438,15 +33486,6 @@ B. Titoli affini alle cambiali
 I. Assegni all’ordine
 1. In genere
 2. Esclusione dell’obbligo d’accettazione
-
-Art. 1147
-Art. 1148
-487
-
-220
-
-Codice delle obbligazioni
-
 3. Conseguenze dell’accettazione
 4. Esclusione dell’esecuzione cambiaria
 II. Promesse di pagamento all’ordine
@@ -33457,6 +33496,8 @@ A. Requisiti
 B. Nota di pegno (warrant)
 C. Effetti dei vizi di forma
 
+Art. 1147
+Art. 1148
 Art. 1149
 Art. 1150
 Art. 1151
@@ -33492,6 +33533,15 @@ Art. 1163
 C. Assemblea degli obbligazionisti
 I. In genere
 II. Convocazione
+
+Art. 1164
+
+489
+
+220
+
+Codice delle obbligazioni
+
 1. In genere
 2. Moratoria
 III. Riunione
@@ -33499,7 +33549,6 @@ III. Riunione
 2. Rappresentanza di singoli obbligazionisti
 IV. Norme di procedura
 
-Art. 1164
 Art. 1165
 Art. 1166
 Art. 1167
@@ -33511,14 +33560,6 @@ I. Limitazione dei diritti dei creditori
 1. Ammissibilità e maggioranza richiesta
 a. Comunione unica
 b. Pluralità di comunioni
-
-488
-
-Art. 1170
-Art. 1171
-
-Complemento del Codice civile svizzero. LF
-
 c. Determinazione della maggioranza
 2. Restrizioni
 a. In generale
@@ -33534,7 +33575,8 @@ II. Altre decisioni
 3. Altri casi
 3. Ricorso
 
-220
+Art. 1170
+Art. 1171
 Art. 1172
 Art. 1173
 Art. 1174
@@ -33566,11 +33608,18 @@ Disposizioni finali della modificazione del 23 marzo
 1962
 A. Privilegio nel fallimento
 B. Concorrenza sleale
-C. Disposizioni transitorie
-D. Entrata in vigore
+490
 
 Art. 1
 Art. 2
+
+Complemento del Codice civile svizzero. LF
+
+C. Disposizioni transitorie
+D. Entrata in vigore
+
+220
+
 Art. 3
 Art. 4
 
@@ -33581,18 +33630,6 @@ B. Termine di adeguamento
 C. Prestazione dei conferimenti
 D. Buoni di partecipazione e buoni di godimento
 E. Quote sociali proprie
-
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-489
-
-220
-
-Codice delle obbligazioni
-
 F. Obbligo di effettuare versamenti suppletivi
 G. Ufficio di revisione
 H. Diritto di voto
@@ -33601,6 +33638,11 @@ K. Soppressione di azioni e di quote sociali in caso di
 risanamento
 L. Diritto esclusivo di usare le ditte iscritte
 
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
 Art. 6
 Art. 7
 Art. 8
@@ -33632,10 +33674,18 @@ Disposizioni transitorie della modifica del 25 settembre
 2015
 A. Regola generale
 B. Adeguamento delle ditte iscritte
-C. Diritto esclusivo di usare la ditta iscritta
 
 Art. 1
 Art. 2
+
+491
+
+220
+
+Codice delle obbligazioni
+
+C. Diritto esclusivo di usare la ditta iscritta
+
 Art. 3
 
 Disposizioni transitorie della modifica del
@@ -33646,18 +33696,14 @@ commercio
 C. Società senza titoli di partecipazione quotati in borsa e
 le cui azioni al portatore non rivestono la forma di titoli
 contabili
-1. Campo di applicazione
-
-490
 
 Art. 1
-Art. 2
+
+1. Campo di applicazione
+2. Conversione di azioni al portatore in azioni nominative
 
 Art. 3
-
-Complemento del Codice civile svizzero. LF
-
-2. Conversione di azioni al portatore in azioni nominative
+Art. 4
 
 3. Adeguamento dello statuto e iscrizione nel registro di
 commercio
@@ -33666,8 +33712,7 @@ diritti
 5. Annuncio effettuato in un secondo tempo
 6. Perdita definitiva della qualità di azionista
 
-220
-Art. 4
+Art. 2
 
 Art. 5
 Art. 6
@@ -33693,6 +33738,8 @@ Adattamento di rapporti giuridici sorti sotto il diritto
 anteriore
 Entrata in vigore
 
+492
+
 Art. 1
 Art. 2
 Art. 3
@@ -33701,6 +33748,10 @@ Art. 5
 Art. 6
 Art. 7
 Art. 8
+
+Complemento del Codice civile svizzero. LF
+
+220
 
 Disposizioni finali del capo quarto del titolo XIII
 A. Regime transitorio
@@ -33717,19 +33768,11 @@ XXXIII
 A. Riferimento al titolo finale
 B. Adattamento al nuovo diritto delle società anteriori
 I. In genere
-
-Art. 1
-Art. 2
-
-491
-
-220
-
-Codice delle obbligazioni
-
 II. Fondi di beneficenza
 Abrogato
 
+Art. 1
+Art. 2
 Art. 3
 Art. 4
 
@@ -33778,10 +33821,15 @@ Art. 19
 
 Disposizioni finali del titolo XXVI
 A. Titolo finale del Codice civile
-B. Adeguamento alla nuova disciplina legale
 
 Art. 1
+493
 
+220
+
+Codice delle obbligazioni
+
+B. Adeguamento alla nuova disciplina legale
 I. In genere
 II. Disposizioni particolari
 1. Buoni di partecipazione e di godimento
@@ -33789,15 +33837,15 @@ II. Disposizioni particolari
 3. Azioni con diritto di voto privilegiato
 4. Maggioranze qualificate
 
-Art. 2
-
 C. Modificazione di leggi federali
 D. Referendum
 E. Entrata in vigore
 
 Disposizioni finali del capo secondo del titolo XXXIV
-492
 
+494
+
+Art. 2
 Art. 3
 Art. 4
 Art. 5
