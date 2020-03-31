@@ -3,271 +3,141 @@ jurisdiction: "NE"
 number: "461.05"
 title: "Arrêté concernant le tarif des émoluments perçus par le service de l'énergie et de l'environnement en matière de protection de l'environnement"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55607/fr"
+version: "2020-04-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.05.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10479"
-format: "pdf"
+format: "portal-html"
 ---
 
-461.05
-21
-novembre
-1994
+21 novembre 1994
 
-Arrêté
-concernant le tarif des émoluments perçus par le service
-de l'énergie et de l'environnement en matière de protection
-de l'environnement1)
+Arrêté<br>concernant le tarif des émoluments perçus par le service de l'énergie et de l'environnement en matière de protection de l'environnement[^1]
 
-Etat au
-er
-1 août 2013
+[^2]
+
+Etat au<br>1<sup>er</sup> avril 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du
-7 octobre 19832);
-vu les articles 45 et 54 de la loi fédérale sur la protection des eaux, du 24
-janvier 19913);
-vu l'article 14 de la loi cantonale sur la protection des eaux, du 15 octobre
-19844);
-vu l'article 32 de la loi cantonale concernant le traitement des déchets, du 13
-octobre 19865);
-vu l'article 2 de la loi cantonale concernant les émoluments, du 10 novembre
-19206);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983[^3];
+
+vu les articles 45 et 54 de la loi fédérale sur la protection des eaux, du 24 janvier 1991[^4];
+
+vu l'article 14 de la loi cantonale sur la protection des eaux, du 15 octobre 1984[^5];
+
+vu l'article 32 de la loi cantonale concernant le traitement des déchets, du 13 octobre 1986[^6];
+
+vu l'article 2 de la loi cantonale concernant les émoluments, du 10 novembre 1920[^7];
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-CHAPITRE PREMIER
-Dispositions générales
-Principe
+# chapitre premier Dispositions générales
 
-Article premier7) Les prestations effectuées, d'office ou sur requête, par le
-service de l'énergie et de l'environnement (SENE) donnent lieu, en matière de
-protection de l'environnement, à la perception des émoluments fixés par le
-présent règlement.
+###### Article premier[^8] Principe
 
-Débiteur
+Les prestations effectuées, d'office ou sur requête, par le service de l'énergie et de l'environnement (SENE) donnent lieu, en matière de protection de l'environnement, à la perception des émoluments fixés par le présent règlement.
 
-Art. 28) L'émolument est dû par la personne physique ou morale qui demande
-ou provoque une prestation du SENE, le cas échéant et subsidiairement, par la
-commune concernée.
+###### Art. 2[^9] Débiteur
 
-Exonération ou
-réduction
+L'émolument est dû par la personne physique ou morale qui demande ou provoque une prestation du SENE, le cas échéant et subsidiairement, par la commune concernée.
 
-Art. 39)
+###### Art. 3[^10] Exonération ou réduction
 
-1
+<sup>1</sup> Aucun émolument n'est perçu:
 
-Aucun émolument n'est perçu:
+- a) pour les travaux relatifs à l'observation générale de l'environnement;
+- b) pour les informations et les conseils de portée générale donnés par le SENE;
+- c) pour les activités de haute surveillance;
+- d) pour les prestations financées partiellement par le fonds cantonal des eaux;
+- e) pour les contrôles de conformité effectués, sur le terrain ou auprès d'installations, à l'initiative du SENE dans le cadre de ses activités de surveillance générale. Toutefois, lorsque ces contrôles nécessitent des prélèvements en vue d'analyses au laboratoire et/ou in situ, un émolument couvrant les frais correspondants est néanmoins perçu.
 
-a) pour les travaux relatifs à l'observation générale de l'environnement;
-1)
+<sup>2</sup> L'émolument peut être réduit ou remis s'il est à la charge d'une autorité fédérale, cantonale, communale ou d'une entreprise disposant d'un système de management environnemental certifié.
 
-Teneur selon A du 22 février 2010 (FO 2010 N°8)
-o
-FO 1994 N 91
-2)
-RS 814.01
-3)
-RS 814.20
-4)
-RSN 805.10
-5)
-RSN 805.30
-6)
-RSN 152.150
-7)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-8)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-9)
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
+###### Art. 4 Recours
 
-1
+Les dispositions régissant le recours de droit cantonal au fond sont applicables par analogie aux recours relatifs à l'application du présent arrêté.
 
-461.05
-b) pour les informations et les conseils de portée générale donnés par le
-SENE;
-c) pour les activités de haute surveillance;
-d) pour les prestations financées partiellement par le fonds cantonal des eaux;
-e) pour les contrôles de conformité effectués, sur le terrain ou auprès
-d'installations, à l'initiative du SENE dans le cadre de ses activités de
-surveillance générale. Toutefois, lorsque ces contrôles nécessitent des
-prélèvements en vue d'analyses au laboratoire et/ou in situ, un émolument
-couvrant les frais correspondants est néanmoins perçu.
-2
+# Chapitre 2 Emoluments
 
-L'émolument peut être réduit ou remis s'il est à la charge d'une autorité
-fédérale, cantonale, communale ou d'une entreprise disposant d'un système
-de management environnemental certifié.
-Recours
+###### Art. 5 Nature
 
-Art. 4 Les dispositions régissant le recours de droit cantonal au fond sont
-applicables par analogie aux recours relatifs à l'application du présent arrêté.
+Les émoluments comprennent les frais:
 
-CHAPITRE 2
-Emoluments
-Nature
+- a) de personnel;
+- b) de déplacement;
+- c) d'appareillage;
+- d) d'analyse;
+- e) de reproduction.
 
-Art. 5 Les émoluments comprennent les frais:
-a) de personnel;
-b) de déplacement;
-c) d'appareillage;
-d) d'analyse;
-e) de reproduction.
+###### Art. 6[^11] Calcul – a) Frais de personnel
 
-Calcul
-a) Frais de
-personnel
+Les frais de personnel sont facturés selon le temps consacré, conformément à l’arrêté relatif au tarif horaire des émoluments.
 
-Art. 610) Les frais de personnel sont facturés, selon le temps consacré, au
-tarif correspondant à 75% du coût horaire moyen du personnel du SENE
-ressortant de la comptabilité analytique de l'exercice de l'année écoulée.
+###### Art. 7 b) Frais de déplacement
 
-b) Frais de
-déplacement
+Les frais de déplacement sont fixés forfaitairement à 30 francs.
 
-Art. 7 Les frais de déplacement sont fixés forfaitairement à 30 francs.
+###### Art. 8[^12] c) Frais d'appareillage
 
-c) Frais
-d'appareillage
+Les frais d'appareillage sont calculés, par jour, sur la base du coût annuel d'exploitation de chaque appareil, composé des frais financiers et d'exploitation, compte tenu du nombre de jours d'engagement.
 
-Art. 811) Les frais d'appareillage sont calculés, par jour, sur la base du coût
-annuel d'exploitation de chaque appareil, composé des frais financiers et
-d'exploitation, compte tenu du nombre de jours d'engagement.
+###### Art. 9[^13] d) Frais d'analyse
 
-d) Frais d'analyse
+<sup>1</sup> Les frais d'analyses sont calculés, selon le nombre de points, sur la base du tarif faisant partie intégrante du système d'assurance qualité du laboratoire du SENE et qui peut être obtenu auprès de ce dernier.
 
-Art. 912) 1Les frais d'analyses sont calculés, selon le nombre de points, sur la
-base du tarif faisant partie intégrante du système d'assurance qualité du
-laboratoire du SENE et qui peut être obtenu auprès de ce dernier.
-2
+<sup>2</sup> La valeur du point est fixée par le Conseil d'Etat.
 
-La valeur du point est fixée par le Conseil d'Etat.
+<sup>3</sup> Si certaines analyses doivent être sous-traitées, les frais en résultant sont facturés au prix coûtant.
 
-3
+###### Art. 10 e) Frais de reproduction
 
-Si certaines analyses doivent être sous-traitées, les frais en résultant sont
-facturés au prix coûtant.
+Les frais de reproduction sont fixés comme suit:
 
-10)
+| *a)* Photocopie | par page | *Fr*. | 0,20 |
+|---|---|---|---|
+| *b)* Extrait, copie de rapport | par page | *Fr.* | 8.— |
+| *c)* Autres |  | prix coûtant |  |
 
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
-12)
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
-11)
+###### Art. 11[^14] Emoluments forfaitaires
 
-2
+<sup>1</sup> Donnent lieu à la perception des émoluments suivants:
 
-461.05
-e) Frais de
-reproduction
+|  | *Fr.* |  |  | *Fr.* |  |
+|---|---|---|---|---|---|
+| *a)* l'octroi d'autorisations générales (notamment, pour les entreprises de révision de citernes ou de contrôle des brûleurs, les preneurs de déchets spéciaux, l’exploitation d’installations de traitement des eaux, les constructions dans des régions présentant un risque de pollution des eaux souterraines, etc. ................ | de | 100.– | à |  | 1.000.– |
+| *b)* l'examen de dossiers relatifs à l'implantation d'installations émettant des rayonnements non ionisants....................... | de | 250.– | à |  | 500.– |
+| *c)* la prise en charge sur une place de dépôt d'autres objets tels que remorques, caravanes, engins agricoles et exceptionnellement de véhicules immatriculés hors canton .................. | de | 100.– | à |  | 500.– |
+| *d)* la prise en charge de véhicules abandonnés devant une place de dépôt officielle en dehors des heures d'ouverture: |  |  |  |  |  |
+| – véhicule immatriculé dans la canton: ........... | de | 100.– | à |  | 200.– |
+| – véhicule immatriculé hors canton: ................ | de | 200.– | à |  | 500.– |
 
-Art. 10 Les frais de reproduction sont fixés comme suit:
-a) Photocopie
-b) Extrait, copie de rapport
-c) Autres
+<sup>2</sup> Le SENE fixe l'émolument en fonction de sa mise à contribution, de l'importance du dossier et de ses difficultés.
 
-Emoluments
-forfaitaires
+# Chapitre 3 Dispositions finales
 
-Art. 1113)
+###### Art. 12 Abrogation
 
-par page
-par page
+L'arrêté concernant le tarif des émoluments perçus par le service de la protection de l'environnement, du 18 septembre 1985[^15], est abrogé.
 
-Fr.
-0,20
-Fr.
-8.—
-prix coûtant
+###### Art. 13[^16] Entrée en vigueur
 
-1
+Le Département du développement territorial et de l'environnement est chargé de l'application du présent arrêté qui entre en vigueur immédiatement. Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Donnent lieu à la perception des émoluments suivants:
-Fr.
-
-Fr.
-
-a) l'octroi d'autorisations générales (notamment,
-pour les entreprises de révision de citernes ou
-de contrôle des brûleurs, les preneurs de
-déchets spéciaux, l’exploitation d’installations de
-traitement des eaux, les constructions dans des
-régions présentant un risque de pollution des
-eaux souterraines, etc. ....................................
-
-de
-
-100.– à
-
-1.000.–
-
-b) l'examen de dossiers relatifs à l'implantation
-d'installations émettant des rayonnements non
-ionisants ...........................................................
-
-de
-
-250.– à
-
-500.–
-
-de
-
-100.– à
-
-500.–
-
-de
-de
-
-100.– à
-200.– à
-
-200.–
-500.–
-
-c) la prise en charge sur une place de dépôt
-d'autres objets tels que remorques, caravanes,
-engins agricoles et exceptionnellement de
-véhicules immatriculés hors canton .................
-d) la prise en charge de véhicules abandonnés
-devant une place de dépôt officielle en dehors
-des heures d'ouverture:
-– véhicule immatriculé dans la canton: ...........
-– véhicule immatriculé hors canton: ...............
-2
-
-Le SENE fixe l'émolument en fonction de sa mise à contribution, de
-l'importance du dossier et de ses difficultés.
-
-CHAPITRE 3
-Dispositions finales
-Abrogation
-
-Art. 12 L'arrêté concernant le tarif des émoluments perçus par le service de
-la protection de l'environnement, du 18 septembre 198514), est abrogé.
-
-Entrée en vigueur
-
-Art. 1315) Le Département du développement territorial et de l'environnement
-est chargé de l'application du présent arrêté qui entre en vigueur
-immédiatement. Il sera publié dans la Feuille officielle et inséré au Recueil de
-la législation neuchâteloise.
-
-13)
-
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
-RLN XI 210
-15)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-14)
-
-3
+[^1]: Teneur selon A du 22 février 2010 (FO 2010 N°8)
+[^2]: FO 1994 No 91
+[^3]: RS 814.01
+[^4]: RS 814.20
+[^5]: RSN 805.10
+[^6]: RSN 805.30
+[^7]: RSN 152.150
+[^8]: Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+[^9]: Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+[^10]: Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
+[^11]: Teneur selon A du 20 avril 2005 (FO 2005 N° 31), A du 22 février 2010 (FO 2010 N° 8) et A du 1<sup>er</sup> avril 2020 (FO 2020 N° 14) avec effet au 1<sup>er</sup> avril 2020
+[^12]: Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
+[^13]: Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
+[^14]: Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
+[^15]: RLN XI 210
+[^16]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
