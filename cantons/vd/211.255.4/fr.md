@@ -3,191 +3,109 @@ jurisdiction: "VD"
 number: "211.255.4"
 title: "RÈGLEMENT sur le registre des mesures de protection"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/184064/fr"
+version: "2020-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.255.4?id=0c9e15d1-c921-487a-8979-8165836f9109"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18821"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2019 jusqu'au 31.03.2020 (Actuelle)
-Document généré le : 13.03.2020
-
 RÈGLEMENT
+
 sur le registre des mesures de protection
+
 (RRMP)
 
-211.255.4
-
 du 18 décembre 2012
+
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
-vu l'article 46, alinéa 6 de la loi du 29 mai 2012 d'application du droit fédéral de la protection de
-l'adulte et de l'enfant (LVPAE)[A]
+
+vu l'article 46, alinéa 6 de la loi du 29 mai 2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (LVPAE)[^1]
 
 arrête
-[A] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
 
-(BLV 211.251)
+###### Art. 1
 
-Art. 1
-1 La Chambre des curatelles du Tribunal cantonal tient un registre des mesures de protection.
+<sup>1</sup> La Chambre des curatelles du Tribunal cantonal tient un registre des mesures de protection.
 
-Art. 2
+###### Art. 2[^2]
 
-1, 2
+<sup>1</sup> La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les décisions prises par les autorités de protection en application des articles 298, alinéas 2 et 3, 298a, alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403, 427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445, alinéa 1 et 449a CC[^3].
 
-1 La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les
+<sup>1bis</sup> Les décisions prises en application de l'article 363 CC ne font l'objet d'aucun suivi par les autorités de protection.
 
-décisions prises par les autorités de protection en application des articles 298, alinéas 2 et 3, 298a,
-alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403,
-427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445, alinéa 1 et 449a CC.
-1bis Les décisions prises en application de l'article 363 CC ne font l'objet d'aucun suivi par les autorités
+<sup>2</sup> Le médecin cantonal inscrit dans le registre toutes les décisions prises en application des articles 427, alinéa 1 et 429, alinéas 1 et 3 CC à l'échéance du délai d'appel ou après le contrôle judiciaire de l'article 439 CC, ainsi que celles prises en application de l'article 437, alinéa 2 CC.
 
-de protection.
+###### Art. 3[^4]
 
-2 Le médecin cantonal inscrit dans le registre toutes les décisions prises en application des
+<sup>1</sup> Les inscriptions faites par le Tribunal cantonal indiquent :
 
-articles 427, alinéa 1 et 429, alinéas 1 et 3 CC à l'échéance du délai d'appel ou après le contrôle
-judiciaire de l'article 439 CC, ainsi que celles prises en application de l'article 437, alinéa 2 CC.
+- 1. l'autorité de protection dont dépend la mesure ;
+- 2. le nom, le prénom, la filiation, le lieu d'origine, l'état civil, la date de naissance, le domicile et le numéro AVS de la personne concernée ;
+- 3. le nom, le prénom et le domicile du curateur, du tuteur, ou du mandataire pour cause d'inaptitude ;
+- 4. le type de mesure, les tâches du curateur, l'éventuelle limitation de l'exercice des droits civils de la personne concernée ou de la privation de la faculté d'accéder à certains éléments de son patrimoine ;
+- 5. pour les placements à des fins d'assistance, le nom de l'établissement médical dans lequel la personne concernée est placée ;
+- 6. la date de la décision d'institution de la mesure, ainsi que celle de la nomination du curateur ou du tuteur ou de la décision constatant la validité du mandat pour cause d'inaptitude.
 
-Art. 3
+<sup>2</sup> La date de la fin de la mesure, de même que toute modification d'une des mentions énumérées sous chiffres 1 à 5 ci-dessus sont également inscrites dans le registre, sauf pour les décisions prises en application de l'article 363 CC[^3].
 
-1, 2
+###### Art. 4[^5]
 
-1 Les inscriptions faites par le Tribunal cantonal indiquent :
+<sup>1</sup> Les inscriptions faites par le médecin cantonal indiquent :
 
-1
-2
+- 1. le nom et le prénom du médecin qui a prononcé la mesure ainsi que le lieu de son activité professionnelle ;
+- 2. le nom, le prénom, la date de naissance, le domicile et le numéro AVS de la personne concernée, ainsi que, si le médecin cantonal en a connaissance, sa filiation, son lieu d'origine et son état civil ;
+- 3. le nom de l'établissement médical dans lequel la personne concernée est placée ;
+- 4. le type de mesure ;
+- 5. la date de la décision.
 
-1.
+###### Art. 5[^6]
 
-l'autorité de protection dont dépend la mesure ;
+<sup>1</sup> Les autorités de protection ainsi que le médecin cantonal et ses adjoints, ont un accès direct au registre.
 
-2.
+<sup>2</sup> Les autorités de protection peuvent consulter l'ensemble des données que contient le registre.
 
-le nom, le prénom, la filiation, le lieu d'origine, l'état civil, la date de naissance, le domicile et le
-numéro AVS de la personne concernée ;
+<sup>3</sup> …
 
-3.
+###### Art. 6[^7]
 
-le nom, le prénom et le domicile du curateur, du tuteur, ou du mandataire pour cause d'inaptitude ;
+<sup>1</sup> D'autres entités étatiques ou délégataires de tâches publiques peuvent avoir accès au registre s'agissant des mesures en cours.
 
-Modifié par le règlement du 21.06.2016 entré en vigueur le 01.07.2016
-Modifié par le règlement du 19.03.2019 entré en vigueur le 01.05.2019
+<sup>2</sup> L'accès est strictement limité aux données nécessaires à l'entité concernée pour exercer sa mission.
 
-1
+<sup>3</sup> L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins ou les autorités de protection est exclu. Le Tribunal cantonal peut exceptionnellement autoriser l'accès à ces données en cas de motifs légitimes.
 
-4.
+###### Art. 7[^8]
 
-le type de mesure, les tâches du curateur, l'éventuelle limitation de l'exercice des droits civils de la
-personne concernée ou de la privation de la faculté d'accéder à certains éléments de son
-patrimoine ;
+<sup>1</sup> Sur requête écrite, le Tribunal cantonal délivre à toute personne dont l'intérêt est rendu vraisemblable des renseignements sur le contenu du registre s'agissant des mesures en cours.
 
-5.
+<sup>2</sup> L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins ou les autorités de protection est exclu. Le Tribunal cantonal peut exceptionnellement autoriser l'accès à ces données en cas de motifs légitimes.
 
-pour les placements à des fins d'assistance, le nom de l'établissement médical dans lequel la
-personne concernée est placée ;
+<sup>3</sup> L'accès aux données concernant les mesures de protection des enfants est exclu.
 
-6.
+###### Art. 8
 
-la date de la décision d'institution de la mesure, ainsi que celle de la nomination du curateur ou du
-tuteur ou de la décision constatant la validité du mandat pour cause d'inaptitude.
+<sup>1</sup> Une circulaire du Tribunal cantonal règle les autorisations et les modalités d'accès au registre.
 
-2 La date de la fin de la mesure, de même que toute modification d'une des mentions énumérées sous
+###### Art. 9
 
-chiffres 1 à 5 ci-dessus sont également inscrites dans le registre, sauf pour les décisions prises en
-application de l'article 363 CC.
+<sup>1</sup> Le registre ne jouit pas de la foi publique.
 
-Art. 4
+###### Art. 10
 
-1
+<sup>1</sup> Après la fin des mesures de protection, la durée de conservation dans le registre des données est de :
 
-1 Les inscriptions faites par le médecin cantonal indiquent :
+- 1. 5 ans pour les mesures de protection des enfants et de placement ;
+- 2. 10 ans pour les autres mesures.
 
-1.
+###### Art. 11
 
-le nom et le prénom du médecin qui a prononcé la mesure ainsi que le lieu de son activité
-professionnelle ;
+<sup>1</sup> Le présent règlement entre en vigueur avec effet au 1er janvier 2013.
 
-2.
-
-le nom, le prénom, la date de naissance, le domicile et le numéro AVS de la personne concernée, ainsi
-que, si le médecin cantonal en a connaissance, sa filiation, son lieu d'origine et son état civil ;
-
-3.
-
-le nom de l'établissement médical dans lequel la personne concernée est placée ;
-
-4.
-
-le type de mesure ;
-
-5.
-
-la date de la décision.
-
-Art. 5
-
-1
-
-1 Les autorités de protection ainsi que le médecin cantonal et ses adjoints, ont un accès direct au
-
-registre.
-
-2 Les autorités de protection peuvent consulter l'ensemble des données que contient le registre.
-3…
-
-Art. 6
-1 D'autres entités étatiques ou délégataires de tâches publiques peuvent avoir accès au registre
-
-s'agissant des mesures en cours.
-
-2 L'accès est strictement limité aux données nécessaires à l'entité concernée pour exercer sa mission.
-3 L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins
-
-ou les autorités de protection est exclu.
-
-1
-
-Modifié par le règlement du 21.06.2016 entré en vigueur le 01.07.2016
-
-2
-
-Art. 7
-
-1
-
-1 Sur requête écrite, le Tribunal cantonal délivre à toute personne dont l'intérêt est rendu vraisemblable
-
-des renseignements sur le contenu du registre s'agissant des mesures en cours.
-
-2 L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins
-
-ou les autorités de protection est exclu.
-
-3 L'accès aux données concernant les mesures de protection des enfants est exclu.
-
-Art. 8
-1 Une circulaire du Tribunal cantonal règle les autorisations et les modalités d'accès au registre.
-
-Art. 9
-1 Le registre ne jouit pas de la foi publique.
-
-Art. 10
-1 Après la fin des mesures de protection, la durée de conservation dans le registre des données est de :
-
-1.
-
-5 ans pour les mesures de protection des enfants et de placement ;
-
-2.
-
-10 ans pour les autres mesures.
-
-Art. 11
-1 Le présent règlement entre en vigueur avec effet au 1er janvier 2013.
-
-1
-
-Modifié par le règlement du 21.06.2016 entré en vigueur le 01.07.2016
-
-3
+[^1]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^2]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.05.2019; Introduction Al. 1bis; entrée en vigueur au 01.05.2019)
+[^3]: Code civil suisse du 10 décembre 1907, RS 210
+[^4]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Modification Al. 2; entrée en vigueur au 01.05.2019)
+[^5]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016)
+[^6]: Historique: Modif. 1 du 21.06.2016 (Abrogation Al. 3; entrée en vigueur au 01.07.2016)
+[^7]: Historique: Modif. 3 du 25.02.2020 (Modification Al. 3; entrée en vigueur au 01.04.2020)
+[^8]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 3; entrée en vigueur au 01.07.2016) / Modif. 3 du 25.02.2020 (Modification Al. 2; entrée en vigueur au 01.04.2020)
