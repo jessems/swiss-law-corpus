@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20190701-de-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20200401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 5. Juni 2015 (Stand am 1. Juli 2019)
+vom 5. Juni 2015 (Stand am 1. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 2 und 3 des Tierschutzgesetzes vom
@@ -85,7 +85,6 @@ Biozidprodukte und deren Wirkstoffe sowie für Pflanzenschutzmittel und
 deren Wirkstoffe und Formulierungshilfsstoffe gilt diese Verordnung, soweit in der
 Biozidprodukteverordnung vom 18. Mai 20057 beziehungsweise in der Pflanzenschutzmittelverordnung vom 12. Mai 20108 darauf verwiesen wird.
 3 Für radioaktive Stoffe und Zubereitungen gilt diese Verordnung, soweit es nicht
-
 um Wirkungen geht, die auf der radioaktiven Strahlung dieser Stoffe und Zubereitungen beruhen.
 4 Für kosmetische Mittel im Sinne von Artikel 53 Absatz 1 der Lebensmittel- und
 Gebrauchsgegenständeverordnung vom 16. Dezember 20169 in Form von Fertigerzeugnissen, die für private oder berufliche Verwenderinnen bestimmt sind, gelten
@@ -425,9 +424,7 @@ erfüllen.
 1. Kapitel: Selbstkontrolle
 1. Abschnitt: Grundsätze
 Art. 5
-1 Zur Selbstkontrolle nach Artikel 5 ChemG und Artikel 26 USG muss die Herstelle-
-
-rin beurteilen, ob Stoffe oder Zubereitungen das Leben oder die Gesundheit des
+1 Zur Selbstkontrolle nach Artikel 5 ChemG und Artikel 26 USG muss die Herstellerin beurteilen, ob Stoffe oder Zubereitungen das Leben oder die Gesundheit des
 Menschen oder die Umwelt gefährden können. Sie muss die Stoffe und Zubereitungen zu diesem Zweck nach den Bestimmungen dieser Verordnung einstufen, verpacken und kennzeichnen sowie Expositionsszenarien und ein Sicherheitsdatenblatt für
 diese erstellen.
 2 Enthalten
@@ -438,13 +435,10 @@ der zu erwartenden Verwendung der Gegenstände oder bei der vorschriftsgemässen
 Entsorgung die Umwelt oder mittelbar den Menschen gefährden können.
 
 3 Enthalten Gegenstände Stoffe nach Anhang 3, so muss die Herstellerin beurteilen,
-
 ob diese bei der bestimmungsgemässen oder der zu erwartenden Verwendung der
 Gegenstände oder bei der vorschriftsgemässen Entsorgung den Menschen gefährden
 können.
-4 Die Herstellerin muss alle zugänglichen Daten beschaffen, die für die in den Ab-
-
-sätzen 1 und 2 genannten Pflichten relevant sind.
+4 Die Herstellerin muss alle zugänglichen Daten beschaffen, die für die in den Absätzen 1 und 2 genannten Pflichten relevant sind.
 5 Wer Stoffe, Zubereitungen oder Gegenstände mit gefährlichen Inhaltsstoffen zu
 
 beruflichen oder gewerblichen Zwecken einführt, muss die in den Absätzen 1 und 2
@@ -548,8 +542,8 @@ nach den Vorschriften für die Kennzeichnung von äusserer Verpackung, innerer V
 
 Verordnung genannt sind, müssen zusätzlich nach Artikel 25 Absatz 6 der EU-CLPVerordnung gekennzeichnet werden.
 3 Zusätzlich zu den Absätzen 1 und 2 müssen bei der Kennzeichnung folgende
-
 Anforderungen erfüllt werden:
+
 a.
 
 Es sind Name, Adresse und Telefonnummer der Herstellerin anzugeben.
@@ -598,7 +592,6 @@ Chemikalien
 
 ren Verpackung Name, Adresse und Telefonnummer der Herstellerin angegeben sind.38
 4 Sind aufgrund der Vorschriften anderer Erlasse weitere Kennzeichnungselemente
-
 erforderlich, so sind diese im Abschnitt für ergänzende Informationen nach Artikel 25 der EU-CLP-Verordnung anzubringen.
 5 Besteht der Name der IUPAC-Nomenklatur39 aus über 100 Zeichen, so darf ein
 anderer Name verwendet werden, sofern die Meldung nach Artikel 49 sowohl den in
@@ -670,9 +663,7 @@ c.
 
 der Stoff oder die Zubereitung nicht in den Geltungsbereich der EU-CLPVerordnung43 fällt.
 
-2 Sie erlässt eine Verfügung auf begründeten Antrag hin oder erlässt eine Allge-
-
-meinverfügung.
+2 Sie erlässt eine Verfügung auf begründeten Antrag hin oder erlässt eine Allgemeinverfügung.
 3 Sie führt eine Liste der gewährten Ausnahmen und veröffentlicht sie auf ihrer
 
 Website.
@@ -835,7 +826,6 @@ einem eindeutigen Rezepturidentifikator (UFI) versehen.
 stelle zur Verfügung gestellt wird. Davon kann abgesehen werden, wenn die Zubereitung aus einem EWR-Mitgliedsstaat eingeführt wird und bereits mit einem UFI
 ausgestattet ist.49
 3 Der UFI muss auf der Kennzeichnung so angebracht sein, dass er leicht sichtbar
-
 ist; ihm muss das Akronym «UFI» in Grossbuchstaben voranstehen.
 4 Unterliegt die Zubereitung nicht der Meldepflicht nach Artikel 54, so sind die
 
@@ -854,7 +844,6 @@ EU-REACH-Verordnung50 erfüllt und als solcher in einer Gesamtmenge von
 10 Tonnen oder mehr pro Jahr an Dritte abgegeben wird, muss für jede identifizierte
 Verwendung des Stoffs ein Expositionsszenario erstellen.
 2 Wer einen Stoff bezieht, für den Expositionsszenarien erstellt wurden, und diesen
-
 in einer Menge von 1 Tonne oder mehr pro Jahr als Stoff oder in einer Zubereitung
 gewerblich an Dritte abgibt für eine Verwendung, die im Sicherheitsdatenblatt nicht
 beschrieben ist, muss für diese Verwendung ein Expositionsszenario erstellen.
@@ -1380,13 +1369,9 @@ aus früheren Versuchen an Wirbeltieren
 
 gung durch die neue Anmelderin für die Verwendung ihrer Daten aus früheren
 Versuchen an Wirbeltieren, wenn die Schutzdauer für diese Daten noch nicht abgelaufen ist.
-2 Die Anmelderinnen bemühen sich selbstständig um eine Einigung über die ge-
-
-meinsame Datennutzung und die Entschädigung. Sie können ein Schiedsgutachten
+2 Die Anmelderinnen bemühen sich selbstständig um eine Einigung über die gemeinsame Datennutzung und die Entschädigung. Sie können ein Schiedsgutachten
 einholen.
-3 Kommt keine Einigung zustande, so kann die neue Anmelderin bei der Anmelde-
-
-stelle den Erlass einer Verfügung über die Höhe der Entschädigung beantragen; der
+3 Kommt keine Einigung zustande, so kann die neue Anmelderin bei der Anmeldestelle den Erlass einer Verfügung über die Höhe der Entschädigung beantragen; der
 Antrag kann frühestens vier Monate nach Eingang der Mitteilung nach Artikel 31
 Absatz 3 erfolgen. Die neue Anmelderin informiert die früheren Anmelderinnen
 über ihren Antrag.
@@ -1536,7 +1521,6 @@ c.
 ob die Prüfberichte auf Prüfungen basieren, die die Anforderungen nach Artikel 43 erfüllen.
 
 2 Stellt eine Beurteilungsstelle bei der Überprüfung der Anmeldungsunterlagen fest,
-
 dass der Stoff aufgrund seiner Gefährlichkeit, seiner Eigenschaften, seiner voraussichtlichen Verwendung oder seiner in Verkehr gebrachten Menge ein besonderes
 Risiko für die Gesundheit des Menschen oder die Umwelt darstellt, so kann sie vor
 der Annahme der Anmeldung eine gezielte Risikobewertung durchführen.
@@ -1623,10 +1607,10 @@ und Risikobeurteilung von Stoffen und Zubereitungen erforderlichen Prüfungen un
 die angewendeten Methoden sowie die Beurteilung der Prüfergebnisse dem Stand
 von Wissenschaft und Technik entsprechen.
 1bis Sie darf keine Versuche an Wirbeltieren durchführen, falls die Gefahren mittels
-anderer Methoden bewertet werden können oder falls der Versuch aus wissenschaftlicher Sicht nicht notwendig ist.75
-2 Das EDI, das UVEK und das WBF können je in ihrem Bereich technische Einzel-
 
-heiten regeln.
+anderer Methoden bewertet werden können oder falls der Versuch aus wissenschaftlicher Sicht nicht notwendig ist.75
+2 Das EDI, das UVEK und das WBF können je in ihrem Bereich technische Einzelheiten regeln.
+
 Art. 43
 
 Anforderungen
@@ -1677,7 +1661,6 @@ im Fall von Tierversuchen dem Tierschutz gebührend Rechnung tragen.
 umweltgefährlichen Eigenschaften sind unter Einhaltung der Grundsätze der Guten
 Laborpraxis (GLP) nach der Verordnung vom 18. Mai 200577 über die Gute Laborpraxis durchzuführen.
 5 Sind bei einzelnen Prüfungen die Grundsätze der GLP nicht oder nicht vollständig
-
 eingehalten worden, so hat die Person, die die Prüfberichte einreicht, dies zu begründen. Die Anmeldestelle entscheidet im Einvernehmen mit den Beurteilungsstellen, ob sie diese Prüfergebnisse annimmt.
 
 3. Titel: Pflichten der Herstellerin nach dem Inverkehrbringen
@@ -1785,7 +1768,6 @@ sie weitere Prüfberichte beschaffen kann, die über das technische Dossier
 nach Artikel 27 Absatz 2 Buchstabe b hinausgehen.
 
 2 Die Folgeinformationen nach Absatz 1 müssen in einer Amtssprache oder auf
-
 Englisch und in dem von der Anmeldestelle verlangten Format elektronisch eingereicht werden. Das Begleitschreiben muss in einer Amtssprache eingereicht werden.
 3 Die Alleinvertreterin muss sicherstellen, dass sie über aktualisierte Angaben verfügt, insbesondere über die Stoffmengen, die von den von ihr vertretenen Importeurinnen jährlich eingeführt werden.
 
@@ -1824,9 +1806,7 @@ Anhang 4 Ziffer 9 Buchstabe d, Ziffer 10 Buchstabe d sowie einen Stoffsicherheit
 
 Anmeldestelle die Anmelderin gemäss Artikel 31 Absatz 378, über welche Daten sie
 bereits verfügt.
-3 Können die mit einem Stoff verbundenen Gefahren nicht genügend beurteilt wer-
-
-den, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle von der
+3 Können die mit einem Stoff verbundenen Gefahren nicht genügend beurteilt werden, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle von der
 Anmelderin zusätzliche Auskünfte oder Prüfungen in Bezug auf den Stoff oder seine
 Umwandlungsprodukte.
 4 Die Anmeldestelle erstellt nach Anhörung der Anmelderin und im Einvernehmen
@@ -2195,10 +2175,8 @@ Chemikalien-Ansprechperson
 
 bezeichnende Chemikalien-Ansprechperson den kantonalen Vollzugsbehörden mitteilen.
 2 Das EDI regelt die Mitteilungspflicht nach Absatz 1; es legt Form und Inhalt der
-
 Mitteilung fest.
 3 Es legt die Anforderungen an die Chemikalien-Ansprechperson fest, insbesondere
-
 an deren fachliche Qualifikationen und betriebliche Kompetenzen.
 
 90
@@ -2224,9 +2202,7 @@ oder Entsorgung verleiten.
 
 lich», «umweltfreundlich» und «gewässerfreundlich» nur dann verwendet werden,
 wenn die damit bezeichneten Eigenschaften gleichzeitig näher umschrieben werden.
-3 Wer für gefährliche Stoffe oder Zubereitungen wirbt, welche die private Verwen-
-
-derin kaufen kann, ohne vorher die Kennzeichnung gesehen zu haben, muss in
+3 Wer für gefährliche Stoffe oder Zubereitungen wirbt, welche die private Verwenderin kaufen kann, ohne vorher die Kennzeichnung gesehen zu haben, muss in
 allgemeinverständlicher und deutlich lesbarer oder hörbarer Form auf die gefährlichen Eigenschaften hinweisen.
 4 Absatz 3 gilt auch für Zubereitungen, die nach Artikel 25 Absatz 6 der EU-CLP-
 
@@ -2283,9 +2259,7 @@ Siehe Fussnote zu Art. 2 Abs. 4.
 
 Chemikalien
 
-2 Wer Stoffe und Zubereitungen der Gruppen 1 und 2 aufbewahrt, muss dafür sor-
-
-gen, dass sie für Unbefugte unzugänglich sind.
+2 Wer Stoffe und Zubereitungen der Gruppen 1 und 2 aufbewahrt, muss dafür sorgen, dass sie für Unbefugte unzugänglich sind.
 3 Stoffe und Zubereitungen der Gruppen 1 und 2 dürfen nur in Behälter umgefüllt
 
 und in Behältern aufbewahrt werden, die mit den zutreffenden Gefahrensymbolen
@@ -2327,9 +2301,7 @@ Verwenderinnen oder an Händlerinnen abgibt, muss diese bei der Abgabe ausdrück
 
 wenderinnen abgibt, muss diese bei der Abgabe ausdrücklich über die erforderlichen
 Schutzmassnahmen und die vorschriftsgemässe Entsorgung informieren.
-3 Stoffe und Zubereitungen dürfen nach Absatz 2 nur an Personen abgegeben wer-
-
-den, von denen die Abgeberin annehmen kann, dass sie urteilsfähig sind und die
+3 Stoffe und Zubereitungen dürfen nach Absatz 2 nur an Personen abgegeben werden, von denen die Abgeberin annehmen kann, dass sie urteilsfähig sind und die
 Sorgfaltspflicht nach Artikel 8 ChemG sowie die Anforderungen nach Artikel 28
 USG einhalten können.
 4 Die Pflichten nach den Absätzen 1 und 2 gelten nicht für die Abgabe von Mo-
@@ -2532,11 +2504,11 @@ Vertrauliche Angaben
 würdiges Interesse besteht, vertraulich, soweit nicht ein überwiegendes öffentliches
 Interesse an deren Bekanntgabe besteht.
 2 Die Anmeldestelle bezeichnet im Einvernehmen mit den Beurteilungsstellen die
-
 vertraulichen Daten. Sie bezeichnet sie vor der Weitergabe an die nach Artikel 75
 Absatz 2 zuständigen kantonalen und eidgenössischen Behörden.
-3 Als schutzwürdig gilt insbesondere das Interesse an der Wahrung des Geschäftsund Fabrikationsgeheimnisses, einschliesslich:
+3 Als schutzwürdig gilt insbesondere das Interesse an der Wahrung des Geschäfts-
 
+und Fabrikationsgeheimnisses, einschliesslich:
 a.
 
 der Angaben über die Identität von Zwischenprodukten;
@@ -2553,12 +2525,9 @@ d.
 
 der Informationen über Nanomaterialien nach Artikel 49 Buchstabe c Ziffer 7 und Buchstabe d Ziffer 7.99
 
-4 Erhält
-
-die Anmeldestelle davon Kenntnis, dass als vertraulich geltende Daten
+4 Erhält die Anmeldestelle davon Kenntnis, dass als vertraulich geltende Daten
 nachträglich rechtmässig bekannt gegeben wurden, so sind diese Angaben nicht
 mehr vertraulich zu behandeln.
-
 5 In keinem Fall als vertraulich gelten:
 
 96
@@ -2614,9 +2583,8 @@ i.
 
 die geeigneten Analysemethoden zur Feststellung der Exposition des Menschen und des Vorkommens in der Umwelt.
 
-6 Die
+6 Die Anmeldestelle und die Beurteilungsstellen können Daten des Produkteregisters, die in keinem Fall als vertraulich gelten, veröffentlichen.
 
-Anmeldestelle und die Beurteilungsstellen können Daten des Produkteregisters, die in keinem Fall als vertraulich gelten, veröffentlichen.
 Art. 74
 
 Weitergabe von Daten an die Anmeldestelle und an
@@ -2692,7 +2660,6 @@ gestützt auf diese Verordnung oder andere Erlasse, die den Schutz des Menschen
 oder der Umwelt vor Stoffen, Zubereitungen oder Gegenständen regeln, selbst
 erhoben haben oder haben erheben lassen. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten.
 2 Sie stellen den kantonalen und eidgenössischen Behörden, die zuständig sind für
-
 den Vollzug von Erlassen, die den Schutz des Menschen oder der Umwelt vor
 Stoffen, Zubereitungen oder Gegenständen regeln, die für die Erfüllung ihrer Aufgaben erforderlichen Daten zur Verfügung.
 3 Sie dürfen Daten über Herstellerinnen und die von ihnen in Verkehr gebrachten
@@ -3038,9 +3005,7 @@ Chemikalien
 
 5. Abschnitt: Übertragung von Aufgaben und Befugnissen an Dritte
 Art. 85
-1 Die zuständigen Bundesstellen können die ihnen durch diese Verordnung zugewie-
-
-senen Aufgaben und Befugnisse ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten übertragen.
+1 Die zuständigen Bundesstellen können die ihnen durch diese Verordnung zugewiesenen Aufgaben und Befugnisse ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten übertragen.
 2 Soweit der Vollzug des Gesundheitsschutzes betroffen ist, ist die Übertragung
 
 eingeschränkt auf:
@@ -3123,7 +3088,6 @@ Zusammenarbeit zwischen den kantonalen und den eidgenössischen
 Vollzugsbehörden
 
 1 Die Anmeldestelle weist von sich aus oder auf Antrag einer Beurteilungsstelle die
-
 kantonalen Vollzugsbehörden an, bestimmte Stoffe, Zubereitungen oder Gegenstände zu kontrollieren, insbesondere auch nach Artikel 81 Absatz 1.
 2 Die kantonalen Vollzugsbehörden erheben auf Ersuchen der Anmeldestelle Pro-
 
@@ -3131,9 +3095,8 @@ ben.
 3 Geben die Kontrollen Anlass zu erheblichen Beanstandungen, so informiert die
 
 kontrollierende Behörde die Anmeldestelle und die nach Artikel 89 für die Verfügungen zuständigen Behörden.
-4 Bei begründetem Verdacht auf eine fehlerhafte Einstufung informiert die kontrol-
+4 Bei begründetem Verdacht auf eine fehlerhafte Einstufung informiert die kontrollierende Behörde die Anmeldestelle.
 
-lierende Behörde die Anmeldestelle.
 Art. 89
 
 Verfügung der kantonalen Vollzugsbehörden
@@ -3147,7 +3110,6 @@ in dem die Pflichtige ihren Wohn- oder Geschäftssitz hat, die nötigen Massnahm
 Verhaltens
 Art. 90
 1 Die kantonalen Vollzugsbehörden überwachen, ob die besonderen Bestimmungen
-
 über den Umgang (Art. 55–59, 61–67 und 69) eingehalten werden. Artikel 25 Absatz 1 zweiter Satz ChemG gilt entsprechend.
 2 Die Kantone fördern das umweltgerechte Verhalten.
 
@@ -3173,9 +3135,9 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 2. Kapitel: Übergangsbestimmungen
 Art. 93
 1 Für Zubereitungen, die vor dem Inkrafttreten der vorliegenden Verordnung nach
-
 den Artikeln 35–50 der Chemikalienverordnung vom 18. Mai 2005116 verpackt und
 gekennzeichnet worden sind, gelten folgende Übergangsbestimmungen:
+
 a.
 
 Sie dürfen bis zum 31. Mai 2017 abgegeben werden, wenn für sie ein Sicherheitsdatenblatt nach Artikel 19 der vorliegenden Verordnung erstellt und
@@ -3216,14 +3178,13 @@ Chemikalienverordnung
 813.11
 
 3 Wird eine Zubereitung, die vor dem Inkrafttreten der vorliegenden Verordnung
-
 nach den Artikeln 39–50 der Chemikalienverordnung vom 18. Mai 2005 in der
 Fassung vom 1. Dezember 2012 gekennzeichnet worden ist, aus der Originalverpackung in kleinere Verpackungen umgefüllt, ohne dass die Zusammensetzung oder
 der Verwendungszweck geändert werden, so darf sie auch in diesen kleineren Verpackungen bis zum 31. Mai 2017 mit bisheriger Kennzeichnung abgegeben werden.
 4 Der Pflicht zur Erstellung von Expositionsszenarien nach Artikel 16 muss die
-
 Herstellerin für Stoffe, die jährlich in Mengen von 10 bis 100 Tonnen in Verkehr
 gebracht werden, bis zum 1. Juni 2018 nachkommen
+
 Art. 93a119
 
 Übergangsbestimmungen zur Änderung vom 31. Januar 2018
@@ -3629,39 +3590,39 @@ durchzuführen:
 
 a.
 
-nach den Prüfmethoden, die in der Verordnung (EG) Nr. 440/2008138 festgelegt sind; oder
+nach den Prüfmethoden, die in der Verordnung (EG) Nr. 440/2008138 festgelegt sind;
 
 b.
 
 nach den OECD-Testrichtlinien für Chemikalien (OECD Guidelines for the
-Testing of Chemicals) in der Fassung vom 27. Juni 2018139; oder
+Testing of Chemicals) in der Fassung vom 18. Juni 2019139; oder
 
 c.
 
 nach den Prüfmethoden, die im Handbuch der UNO über Prüfungen und
-Kriterien für die Umsetzung der UNO-Empfehlungen für die Beförderung
-gefährlicher Güter (UN-RTDG)140 festgelegt sind.
+Kriterien (UN Manual of Tests and Criteria)140 festgelegt sind.
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAG vom 1. Nov. 2016 (AS 2016 4041).
 Bereinigt gemäss Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 707), Ziff. II Abs. 1
 der V vom 31. Jan. 2018 (AS 2018 801), Ziff. I der V des BAG vom 31. Okt. 2018
-(AS 2018 4063) und vom 23. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1923).
+(AS 2018 4063), vom 23. Mai 2019 (AS 2019 1923) und vom 21. Febr. 2020, in Kraft
+seit 1. April 2020 (AS 2020 727).
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
 und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom
-31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2019/521, ABl. L 86 vom
-28.3.2019, S 1.
+31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2020/217, ABl. L 44 vom
+18.2.2020, S. 1.
 Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von
 Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments
 und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
 Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung
-(EU) 2017/735, ABl. L 112 vom 28.2.2017, S. 1.
-Die OECD-Testrichtlinien für Chemikalien können bei der OECD kostenlos abgerufen
-werden unter www.oecd-ilibrary.org > Browse by Theme > Environment > Book Series >
-OECD Guidelines for the Testing of Chemicals.
-Das Handbuch («sixth revised edition as amended in 2015») kann im Internet bei der
-UNO kostenlos abgerufen werden unter www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > un manual of tests and criteria > rev6
+(EU) 2019/1390, ABl. L 247 vom 26.9.2019, S. 1.
+Die OECD-Testrichtlinien für Chemikalien können im Internet bei der OECD kostenlos
+abgerufen werden unter:
+www.oecd.org/chemicalsafety/testing/oecdguidelinesforthetestingofchemicals.htm.
+Das Handbuch (seventh revised edition 2019) kann im Internet bei der UNO kostenlos
+abgerufen werden unter: www.unece.org/trans/danger/publi/manual/rev7/manrev7files_e.html.
 
 53
 
@@ -3797,6 +3758,14 @@ sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstuf
 und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen,
 bis zum 30. April 2020 abgegeben werden.
 
+10
+
+Übergangsbestimmung zur Änderung vom 21. Februar 2020
+
+Stoffe, die in der Verordnung (EU) 2020/217152 (sog. 14. ATP) aufgelistet sind, und
+Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis zum
+30. September 2021 abgegeben werden.
+
 149
 
 Verordnung (EU) 2018/669 der Kommission vom 16. April 2018 zur Änderung der
@@ -3812,6 +3781,10 @@ Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über d
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt und zur Berichtigung der
 Verordnung (EU) 2017/776 der Kommission, Fassung gemäss ABl. L 251 vom
 5.10.2018, S. 1.
+152 Delegierte Verordnung (EU) 2020/217 der Kommission vom 4. Oktober 2019 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates
+über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen
+zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, ABl. L 44 vom
+18.2.2020, S. 1.
 
 56
 
@@ -3819,19 +3792,19 @@ Verordnung (EU) 2017/776 der Kommission, Fassung gemäss ABl. L 251 vom
 
 Chemikalienverordnung
 
-Anhang 3152
+Anhang 3153
 (Art. 70 Abs. 1 und 84 Bst. b)
 
 Liste der besonders besorgniserregenden Stoffe
-(Kandidatenliste)153
+(Kandidatenliste)154
 
-152
+153
 
-Fassung gemäss Ziff. I der V des BAG vom 23. Mai 2019, in Kraft seit 1. Juli 2019
-(AS 2019 1923).
-153 Die Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und
-Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung
-vom 1. Juli 2019 und enthält 197 Stoffe und Stoffgruppen.
+Fassung gemäss Ziff. I der V des BAG vom 21. Febr. 2020, in Kraft seit 1. April 2020
+(AS 2020 727).
+154 Der Inhalt der Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht
+und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung
+vom 1. April 2020 und enthält 201 Stoffe und Stoffgruppen.
 
 57
 
@@ -3839,7 +3812,7 @@ vom 1. Juli 2019 und enthält 197 Stoffe und Stoffgruppen.
 
 Chemikalien
 
-Anhang 4154
+Anhang 4155
 (Art. 2 Abs. 5, 26 Abs. 2, 27 Abs. 2 Bst. b, 47 Abs. 1 und 84 Bst. c)
 
 Technisches Dossier
@@ -3900,13 +3873,13 @@ Identifizierung des Stoffs
 Es sind folgende Angaben zum Stoff zu liefern:
 a.
 
-154
+155
 
-Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung155;
+Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung156;
 
 Bereinigt gemäss Ziff. I Abs. 2 der V des BAG vom 1. Nov. 2016 (AS 2016 4041) und
 Ziff. I der V des BAG vom 5. Febr. 2018, in Kraft seit 1. März 2018 (AS 2018 707).
-155 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+156 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
@@ -3965,7 +3938,7 @@ Anzugeben sind:
 a.
 
 die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen
-und -kategorien der EU-CLP-Verordnung156; wurde für eine Gefahrenklasse
+und -kategorien der EU-CLP-Verordnung157; wurde für eine Gefahrenklasse
 oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
 
 b.
@@ -3982,7 +3955,7 @@ Leitlinien für die sichere Verwendung
 
 Es sind folgende Angaben zu liefern, die mit denen im Sicherheitsdatenblatt übereinstimmen müssen, falls dieses gemäss Artikel 19 erforderlich ist:
 
-156
+157
 
 a.
 
@@ -4152,17 +4125,17 @@ die Beurteilung der Exposition den Verzicht auf gewisse Prüfungen ermöglicht.
 
 Chemikalien
 
-Anhang 5157
+Anhang 5158
 (Art. 61)
 
 Stoffe und Zubereitungen der Gruppen 1 und 2
 1
 1.1
 
-Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung158
+Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung159
 gekennzeichnet sind
 Gruppe 1
-H300159: Lebensgefahr bei Verschlucken, oder
+H300160: Lebensgefahr bei Verschlucken, oder
 
 a.
 
@@ -4176,7 +4149,7 @@ b.
 
 c.
 
-Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV160 gekennzeichnet mit:
+Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV161 gekennzeichnet mit:
 H340: Kann genetische Defekte verursachen, oder
 H350: Kann (beim Einatmen) Krebs erzeugen, oder
 in Verbindung mit
@@ -4204,13 +4177,13 @@ Exposition
 
 in Verbindung mit
 
-157
+158
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
-158 Siehe Fussnote zu Art. 2 Abs. 4.
-159 Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
-160 SR 814.81
+159 Siehe Fussnote zu Art. 2 Abs. 4.
+160 Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
+161 SR 814.81
 
 62
 
@@ -4264,14 +4237,14 @@ Gase
 Stoffe und Zubereitungen, die noch nicht nach
 der EU-CLP-Verordnung gekennzeichnet sind
 Gruppe 1
-R28161: Sehr giftig beim Verschlucken, oder
+R28162: Sehr giftig beim Verschlucken, oder
 
 a.
 
 R27: Sehr giftig bei Berührung mit der Haut, oder
 in Verbindung mit
 
-161
+162
 
 R26: Sehr giftig beim Einatmen, oder
 Kombinationen der obgenannten R-Sätze
@@ -4362,9 +4335,9 @@ Anhang 6
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…162
+…163
 
-162
+163
 
 66
 
