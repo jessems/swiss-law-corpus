@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/50872/rm"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185554/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-10-2019)
+dals 24-10-2006 (versiun dals 01-04-2020)
 
 sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun 2)
@@ -119,8 +119,7 @@ c)
 departament d'educaziun, cultura e protecziun da l'ambient;
 d)
 departament da finanzas e vischnancas;
-e)
-departament da construcziun, traffic e selvicultura;
+e) * Departament d'infrastructura, energia e mobilitad;
 f)
 chanzlia chantunala sco post da stab.
 Art. 10
@@ -234,6 +233,8 @@ Conclus
 26-09-2017
 27-02-2018
 17-09-2019
+20-01-2020
+20-01-2020
 
 Entrada en vigur
 01-01-2007
@@ -241,12 +242,16 @@ Entrada en vigur
 01-01-2018
 01-03-2018
 01-10-2019
+01-04-2020
+01-04-2020
 
 Element
 relasch
 Agiunta 1
 Agiunta 1
 Agiunta 1
+Agiunta 1
+Art. 9 al. 1, e)
 Agiunta 1
 
 Modificaziun
@@ -255,12 +260,16 @@ midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
+midada
+midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
 2017-035
 2018-004
 2019-021
+2020-001
+2020-001
 
 5
 
@@ -269,6 +278,8 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 9 al. 1, e)
+Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
@@ -278,36 +289,44 @@ Agiunta 1
 
 Conclus
 24-10-2006
+20-01-2020
 30-06-2015
 26-09-2017
 27-02-2018
 17-09-2019
+20-01-2020
 
 Entrada en vigur
 01-01-2007
+01-04-2020
 01-01-2016
 01-01-2018
 01-03-2018
 01-10-2019
+01-04-2020
 
 Modificaziun
 emprima versiun
+midada
+midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 
 Publicaziun en la CUL
+2020-001
 2015-021
 2017-035
 2018-004
 2019-021
+2020-001
 
 170.310-A1
 
 Agiunta 1: Champs d'incumbensa e structuraziun dals
 departaments (art. 10 ed 11)
-(versiun dal 1. d'october 2019)
+(Versiun dal 1. d'avrigl 2020)
 
 1.
 
@@ -579,8 +598,8 @@ c) gulivaziun da finanzas per vischnancas
 
 1.5.1.
 
-DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
-E SELVICULTURA
+DEPARTAMENT D'INFRASTRUCTURA, ENERGIA
+E MOBILITAD
 Construcziun
 
 a) construcziun e mantegniment da las vias
@@ -766,17 +785,17 @@ b) la banca chantunala grischuna2
 
 2.5.
 
-DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
-E SELVICULTURA
+DEPARTAMENT D'INFRASTRUCTURA, ENERGIA
+E MOBILITAD
 
-Il departament da construcziun, traffic e selvicultura è structurà sco suonda:
+Il Departament d'infrastructura, energia e mobilitad è structurà sco suonda:
 a) secretariat dal departament
 b) uffizi da construcziun auta
 c) uffizi d'energia e da traffic
 d) uffizi da construcziun bassa
 e) uffizi da guaud e privels da la natira
 f) uffizi da chatscha e pestga
-Al departament da construcziun, traffic e selvicultura è attribuì:
+Al Departament d'infrastructura, energia e mobilitad è attribuì:
 – il center da furmaziun per il guaud a Maiavilla
 1
 2
