@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.110"
 title: "Regolamento di applicazione della legge organica comunale"
 lang: "it"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/124574/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185557/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22359"
 format: "pdf"
 ---
@@ -17,26 +17,26 @@ di applicazione della legge organica comunale
 (del 30 giugno 1987)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 218 della Legge organica comunale del 10 marzo 1987 (detta qui appresso “legge”),
+visto l’art. 218 della legge organica comunale del 10 marzo 1987 (LOC),2
 decreta:
 TITOLO I
 Disposizioni generali
 Garanzie: basi legali
-(art. 3 legge)
-Art. 12
+(art. 3 LOC)
+Art. 13
 Le disposizioni legali che regolano la modifica della circoscrizione dei comuni sono:
 la Legge sulle aggregazioni e separazioni dei Comuni del 16 dicembre 2003;
 la Legge sulla fusione e separazione di Comuni del 6 marzo 1945;
 la Legge sulla misurazione ufficiale dell’8 novembre 2005;
 la Legge concernente le Circoscrizioni dei Comuni, Circoli e Distretti del 25 giugno 1803.
 Suddivisioni
-(art. 4 legge)
+(art. 4 LOC)
 1Il regolamento comunale stabilisce e elenca le frazioni e i quartieri.
-Art. 23
+Art. 24
 2Il regolamento comunale può prevedere un’organizzazione di frazione o quartiere, inoltre un budget
 finanziario a favore dei relativi organi con le modalità di utilizzo.
-Sigillo comunale e stemmi4
-(art. 8 legge)
+Sigillo comunale e stemmi
+(art. 8 LOC)5
 1Il sigillo comunale, la cui impronta figura sugli atti ufficiali rilasciati dagli organi comunali,
 Art. 3
 deve avere i seguenti requisiti:
@@ -50,31 +50,32 @@ materiale diverso.
 3Il regolamento comunale deve parimenti stabilire la rappresentazione grafica e la descrizione
 araldica dello stemma.
 4Il regolamento comunale può prevedere che gli stemmi appartenenti agli ex comuni entrati a fare
-parte del Comune a seguito di aggregazione appartengano a quest’ultimo.5
+parte del Comune a seguito di aggregazione appartengano a quest’ultimo.6
 TITOLI II E III
 L’assemblea comunale - Il consiglio comunale
 Art. 4
 
-…6
+…7
 
+Informazioni all’Assemblea e al Consiglio comunale
 Titolo modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-3 Art. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46; precedente modifica: BU 2008,
+Ingresso modificato dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+3 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+4 Art. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46; precedente modifica: BU 2008,
 640.
-4 Nota marginale modificata dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
-5 Cpv. introdotto dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
-6 Art. abrogato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+5 Nota marginale modificata dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+6 Cpv. introdotto dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+7 Art. abrogato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
 1
 2
 
 1
 
 181.110
-Informazioni all’Assemblea e al Consiglio comunale
-sull’attività svolta attraverso organismi esterni7
-(art. 13 cpv. 1 lett. b) e f), 193 cpv. 3 legge)
+sull’attività svolta attraverso organismi esterni
+(art. 13 cpv. 1 lett. b) e f), 193 cpv. 3 LOC)8
 1Il municipio informa annualmente l’Assemblea e il Consiglio comunale sull’esecuzione
-Art. 58
+Art. 59
 di compiti comunali attraverso organismi esterni di diritto pubblico e privato; l’informazione è data di
 regola in sede di messaggi sui conti consuntivi e secondo le modalità dei capoversi seguenti.
 2Il municipio commenta succintamente le voci di gestione corrente e di bilancio concernenti l’attività
@@ -92,13 +93,13 @@ politica tariffaria applicata dall’organismo esterno direttamente agli utenti 
 4Il municipio risponde altresì a richieste di informazioni del Legislativo, come pure secondo i disposti
 di norme statutarie o di convenzione.
 5Sono riservate le disposizioni di leggi superiori e speciali.
-Deleghe di competenze dal Legislativo al Municipio Nuove spese non iscritte nel preventivo9
-(art. 13 cpv. 2, 170 cpv. 3, 193a legge)
-Art. 5a10 1Il regolamento comunale stabilisce le deleghe decisionali a favore del municipio previste
+Deleghe di competenze dal Legislativo al Municipio Nuove spese non iscritte nel preventivo
+(art. 13 cpv. 2, 170 cpv. 3, 193a LOC)10
+Art. 5a11 1Il regolamento comunale stabilisce le deleghe decisionali a favore del municipio previste
 dall’art. 13 cpv. 2 della legge, avuto riguardo dei criteri che seguono.
 I medesimi criteri sono di riferimento per la subdelega dal municipio ai servizi e ai funzionari
 dell’amministrazione e delle aziende comunali, inoltre alla commissione amministratrice di
-quest’ultime:11
+quest’ultime:12
 Competenze secondo l’art. 13 cpv. 1 lett. e), g), h), l) LOC
 Limite di delega
 Abitanti del Comune
@@ -116,9 +117,11 @@ Limite di delega
 Abitanti del Comune
 Impegno massimo
 Durata
-annuo derivante dalla massima della
-convenzione in fr.
+annuo derivante
+massima della
+dalla convenzione
 convenzione
+in fr.
 Fino a 1’000
 25’000.-2 anni
 da 1’000 a 5’000
@@ -134,19 +137,19 @@ oltre 50’000
 
 Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-9 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-10 Art. introdotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-11 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica: BU 2009,
+10 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+11 Art. introdotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+12 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica: BU 2009,
 374.
-7
 8
+9
 
 2
 
 181.110
 2Il municipio può effettuare nuove spese correnti non iscritte nel preventivo fino ad un importo annuo
 
-complessivo stabilito dal regolamento comunale, avuto riguardo dei seguenti criteri:12
+complessivo stabilito dal regolamento comunale, avuto riguardo dei seguenti criteri:13
 Abitanti del Comune
 Importo massimo di
 Regolamento in fr.
@@ -157,14 +160,14 @@ Fino a 1’000
 60’000.-Da 20’000 a 50’000
 80’000.-Oltre 50’000
 100’000.-Ufficio presidenziale: funzionamento
-(art. 23 e 48 legge)
+(art. 23 e 48 LOC)
 1In caso di assenza del presidente, lo stesso è supplito da un vice–presidente e, in
 Art. 6
 assenza di questi, da uno scrutatore.
 2Il regolamento comunale fissa le modalità di funzionamento.
 3Per l’assemblea comunale il regolamento comunale può prevedere un vice–presidente.
 Redazione con mezzi tecnici
-(art. 24 cpv. 2 legge)
+(art. 24 cpv. 2, 62 cpv. 4 e 5 LOC)14
 1Il segretario è responsabile della registrazione e della redazione del verbale.
 Art. 7
 2Per la redazione del verbale è ammessa la possibilità di far capo a mezzi tecnici quali incisori, video
@@ -174,126 +177,129 @@ a) mettere sotto chiave nastri, dischi e simili;
 b) impedire a terzi l’accesso alla registrazione, salvo nei casi di contestazione in sede di
 approvazione del verbale;
 c) cancellare la registrazione dopo la crescita in giudicato dell’approvazione del verbale da parte
-del legislativo.
+del legislativo. Il regolamento comunale può prevedere la conservazione della registrazione per
+scopi storico-archivistici; in tal caso devono essere disciplinate le modalità di conservazione,
+tenendo conto della legge sull’archiviazione e sugli archivi pubblici del 15 marzo 2011.15
 Assemblea - pubblicità
-(art. 26 e 55 legge)
+(art. 26 e 55 LOC)
 1Il regolamento comunale deve prevedere le modalità di pubblicità dell’assemblea.
 Art. 8
 2Esso deve in particolare regolare:
 a) la partecipazione del pubblico e degli organi di informazione;
 b) l’uso di apparecchi per la registrazione e la riproduzione del suono e dell’immagine.
-Votazioni eventuali13
-(art. 28 cpv. 4, 60 e 186 cpv. 2 legge)
+Votazioni eventuali
+(art. 28 cpv. 4, 60 e 186 cpv. 2 LOC)16
 1Si procede per votazioni eventuali quando vi sono più proposte.
 Art. 9
 2Le votazioni devono avvenire mettendo in votazione globalmente tutte le proposte, eliminando via
 via con susseguenti votazioni quella che ha raggiunto il minor numero di voti affermativi. In caso di
-parità nelle votazioni preliminari si procede con il sorteggio.14
+parità nelle votazioni preliminari si procede con il sorteggio.17
 3La proposta che ha raggiunto il maggior numero di consensi va messa in votazione finale. In sede
 di adozione o modifica di regolamenti comunali la votazione finale sui singoli articoli può essere
-supplita dal voto finale sul complesso.15
+supplita dal voto finale sul complesso.18
 Elezione dei delegati negli enti esterni - Voto segreto
-(art. 13, 29, 30, 31a, 60, 61 legge)
-Art. 9a16 1I membri del legislativo presenti ricevono una scheda con indicazione dell’elezione, del
+(art. 13, 29, 30, 31a, 60, 61 LOC)
+
+Cpv. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+15 Lett. modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+16 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+17 Cpv. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
+18 Cpv. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+13
+14
+
+3
+
+181.110
+Art. 9a19 1I membri del legislativo presenti ricevono una scheda con indicazione dell’elezione, del
 numero dei candidati da eleggere, dei voti da attribuire corrispondenti al numero di candidati da
 eleggere, del nome dei candidati. Essi depongono la scheda nell’urna.
 2Il numero delle schede distribuite e quello delle schede rientrate è annunciato dal Presidente alla
 chiusura dello scrutinio. Se il numero delle schede rientrate supera quello delle distribuite, lo
 scrutinio è dichiarato nullo e va ripetuto.
-Cpv. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-14 Cpv. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
-15 Cpv. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-16 Art. introdotto dal R 20.6.2018; in vigore dal 1.10.2018 - BU 2018, 255.
-12
-13
-
-3
-
-181.110
 3La scheda che reca suffragi per un numero di candidati inferiore a quello dei candidati da eleggere
-
 è valida.
 4Sono nulle le schede che:
-
 a) non sono ufficiali o sono illeggibili;
 b) portano segni di riconoscimento o recano espressioni estranee all’elezione;
 c) recano più suffragi per lo stesso candidato;
 d) recano suffragio per una persona che non è tra i candidati;
 e) recano suffragi per un numero di candidati superiore al numero da eleggere.
 5I nominativi dei candidati proposti vanno di regola comunicati almeno tre giorni prima alla
-cancelleria comunale.17
+cancelleria comunale.20
 Messaggi municipali
-Attribuzione alle Commissioni18
-(art. 33, 56, 172 cpv. 3 lett. b)19 legge)
-Art. 1020 1Riservato quanto stabilito dalla legge e dal regolamento comunale, il municipio è
+Attribuzione alle Commissioni
+(art. 33, 56, 181 cpv. 3 LOC)21
+Art. 1022 1Riservato quanto stabilito dalla legge e dal regolamento comunale, il municipio è
 l’organo competente per designare la Commissione a cui sottoporre per preavviso i messaggi
 municipali.
-2Entro 7 giorni dalla ricezione dei messaggi, il Presidente della Commissione della gestione sentiti
-gli altri membri informa il municipio ed il Presidente del Legislativo qualora la Commissione intende
-avvalersi della facoltà di pronunciarsi ai sensi dell’art. 172 cpv. 3 lett. b)21 LOC.
-Messaggi e rapporti - Consultazione22
-(art. 33, 56, 71 legge)
-Art. 1123 1I messaggi e i rapporti delle commissioni possono essere consultati dai cittadini e da
+2Entro 7 giorni dalla ricezione dei messaggi, il presidente della commissione della gestione sentiti
+gli altri membri informa il municipio e il presidente del legislativo se la commissione intende avvalersi
+della facoltà di pronunciarsi ai sensi dell’art. 181 cpv. 3 let. b) LOC.23
+Messaggi e rapporti - Consultazione
+(art. 33, 56, 71 LOC)24
+Art. 1125 1I messaggi e i rapporti delle commissioni possono essere consultati dai cittadini e da
 altre persone interessate durante le ore di apertura della cancelleria, nel periodo che va dal
 licenziamento dei messaggi fino a quando la decisione del legislativo diviene definitiva.
 2È riservata la legge sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011.
 Trasmissione di atti ai cittadini e ai consiglieri comunali
-in formato elettronico o mediante sistema di gestione elettronica24
-(art. 20, 24, 25, 33, 51, 56, 62, 71 legge)
-Art. 11a25 1Ogni cittadino e consigliere comunale può segnalare un recapito elettronico e chiedere
+in formato elettronico o mediante sistema di gestione elettronica
+(art. 20, 24, 25, 33, 51, 56, 62, 71 LOC)26
+Art. 11a27 1Ogni cittadino e consigliere comunale può segnalare un recapito elettronico e chiedere
 che gli atti di convocazione, i messaggi municipali, i rapporti commissionali e i verbali delle sedute
 del legislativo gli siano inviati in formato elettronico; il comune può anche dotarsi di un sistema di
 gestione elettronica per la trasmissione di detti documenti.
 2Vanno in ogni caso garantite la riservatezza, la sicurezza e l’integrità dei dati.
 Art. 12
 
-...26
+...28
 
-Rapporti di minoranza
-(art. 34 e 71 cpv. 3 legge)
-Art. 13
-I rapporti di minoranza soggiacciono alle stesse norme applicabili ai rapporti
-commissionali.
-Interpellanze: oggetti
-(art. 36 e 66 legge)
+Art. introdotto dal R 20.6.2018; in vigore dal 1.10.2018 - BU 2018, 255.
 Cpv. introdotto dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-19 Adesso art. 181 cpv. 3 lett. b) LOC - BU 2019, 69.
-20 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
+21 Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21; precedente modifica:
+BU 2008, 640.
+22 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
 316.
-21 Adesso art. 181 cpv. 3 lett. b) LOC - BU 2019, 69.
-22 Nota marginale modificata dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente modifica:
+23 Cpv. modificato dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+24 Nota marginale modificata dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente modifica:
 BU 1999, 316.
-23 Art. modificato dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente modifica: BU 1999,
+25 Art. modificato dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente modifica: BU 1999,
 316.
-24 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedenti modifiche:
+26 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedenti modifiche:
 BU 2012, 440; BU 2015, 316.
-25 Art. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedenti modifiche: BU 2008,
+27 Art. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedenti modifiche: BU 2008,
 640; BU 2012, 440; BU 2015, 316.
-26 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-17
-18
+28 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+19
+20
 
 4
 
 181.110
-Art. 1427 1Interpellanze possono essere presentate su tutti gli oggetti di interesse comunale che
+Rapporti di minoranza
+(art. 33 cpv. 3 e 71 cpv. 3 LOC)29
+Art. 13
+I rapporti di minoranza soggiacciono alle stesse norme applicabili ai rapporti
+commissionali.
+Interpellanze: oggetti
+(art. 36 e 66 LOC)
+Art. 1430 1Interpellanze possono essere presentate su tutti gli oggetti di interesse comunale che
 rientrano nell’ambito della sorveglianza del legislativo.
 2Sono esclusi quegli oggetti le cui competenze decisionali sono espressamente delegate al
 municipio da leggi speciali e la cui sorveglianza spetta ad altre autorità.
 Proposte di emendamento
-(art. 38 legge)
-Art. 14a28 1La proposta di emendamento è una proposta alternativa a quella municipale, ovvero
+(art. 38 LOC)
+Art. 14a31 1La proposta di emendamento è una proposta alternativa a quella municipale, ovvero
 una proposta presentata in sede di rapporto commissionale o di seduta del legislativo, dai contenuti
 marcatamente o limitatamente divergenti rispetto alla proposta municipale.
 2Sono proposte di modifica sostanziale le proposte che mutano in modo rilevante l’impostazione
 della proposta municipale. Sono proposte di modifica marginale le proposte che non incidono o
 incidono limitatamente sui contenuti della proposta municipale.
 Dimissioni e rinuncia alla carica di consiglieri
-comunali - Procedura29
-(art. 45 legge)
-Art. 1530 1Le dimissioni o la rinuncia alla carica dei consiglieri comunali, da inoltrare per iscritto e
+comunali - Procedura
+(art. 45 LOC)32
+Art. 1533 1Le dimissioni o la rinuncia alla carica dei consiglieri comunali, da inoltrare per iscritto e
 motivate al municipio, necessitano del preavviso della competente commissione.
 2Le stesse devono formare oggetto di una specifica trattanda sulla quale si pronuncia il consiglio
 comunale.
@@ -302,49 +308,49 @@ comunale.
 alle procedure dei capoversi precedenti.
 Art. 16
 
-...31
+...34
 
-Mozioni in consiglio comunale32
-(art. 67 legge)
-Art. 1733 1Le mozioni presentate in forma scritta alla trattanda “mozioni e interpellanze” devono
+Mozioni in consiglio comunale
+(art. 67 LOC)35
+Art. 1736 1Le mozioni presentate in forma scritta alla trattanda “mozioni e interpellanze” devono
 essere demandate immediatamente dal consiglio comunale ad una commissione permanente o
 speciale e trasmesse contemporaneamente al municipio.
-2Il municipio deve esprimersi sul rapporto della commissione di cui all’art. 67 cpv. 5 legge entro due
+2Il municipio deve esprimersi sul rapporto della commissione di cui all’art. 67 cpv. 5 LOC entro due
 mesi e mettere l’oggetto all’ordine del giorno, di regola, per la più prossima seduta del consiglio
 comunale.
 TITOLO IV
 Il municipio
 Dicasteri
-(art. 90 legge)
+(art. 90 LOC)
 1I dicasteri sono stabiliti e assegnati dal municipio all’inizio di ogni quadriennio. Gli stessi
 Art. 18
 corrispondono, di regola, alle categorie indicate nel piano dei conti.
-2...34
-Sistema di gestione elettronica dei documenti delle
-sedute municipali - Impegno alla riservatezza
-(art. 98 cpv. 6, 104 e 105 cpv. 1 legge)
-Art. 18a35 I membri del municipio, se per la preparazione e lo svolgimento delle sedute municipali
-è implementato un sistema di gestione elettronica dei documenti, sottoscrivono un impegno ad un
-suo uso conforme all’art. 104 LOC.
+2...37
+Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Art. introdotto dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-29 Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-30 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-31 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-32 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-33 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-34 Cpv. abrogato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
+31 Art. introdotto dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+32 Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+33 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+34 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+35 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+36 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+37 Cpv. abrogato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
 316.
-35 Art. introdotto dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 300.
-27
-28
+29
+30
 
 5
 
 181.110
 
+Sistema di gestione elettronica dei documenti delle
+sedute municipali - Impegno alla riservatezza
+(art. 98 cpv. 6, 104 e 105 cpv. 1 LOC)
+Art. 18a38 I membri del municipio, se per la preparazione e lo svolgimento delle sedute municipali
+è implementato un sistema di gestione elettronica dei documenti, sottoscrivono un impegno ad un
+suo uso conforme all’art. 104 LOC.
 Sistema di voto
-(art. 98 e 99 legge)
+(art. 98 e 99 LOC)
 1Le votazioni avengono in forma aperta per alzata di mano o per appello nominale; i
 Art. 19
 municipali non possono astenersi.
@@ -353,12 +359,12 @@ municipali non possono astenersi.
 in sospeso, con l’obbligo per il sindaco di segnalare la trasgressione all’autorità di vigilanza.
 4Scelto un sistema di voto non può essere abbandonato sino a esaurimento della trattanda.
 Verbale
-(art. 103 legge)
-Art. 2036 1La verbalizzazione delle risoluzioni municipali deve avvenire su apposito libro o registro.
+(art. 103 LOC)
+Art. 2039 1La verbalizzazione delle risoluzioni municipali deve avvenire su apposito libro o registro.
 2Per registro si intende un libro con pagine fisse o numerate da classarsi.
 3Per la redazione del verbale è ammesso l’uso di mezzi informatici.
-Estratti37
-(art. 61, 74, 99, 111 legge)
+Estratti
+(art. 61, 74, 99, 111 LOC)40
 1Estratti delle risoluzioni municipali, di quelle dell’assemblea o del consiglio comunale
 Art. 21
 sono rilasciate dal municipio conformemente al dispositivo risultante dal verbale, con la menzione
@@ -366,16 +372,16 @@ dei presenti e del risultato della votazione.
 2È inoltre data la facoltà al municipio di completare l’estratto con l’indicazione, nelle linee essenziali,
 della motivazione.
 Conservazione degli atti
-(art. 106 legge)
-Art. 2238 1Il municipio garantisce tramite una persona responsabile la conservazione ordinata
+(art. 106 LOC)
+Art. 2241 1Il municipio garantisce tramite una persona responsabile la conservazione ordinata
 degli atti concernenti l’amministrazione del comune (registri, processi verbali, contratti e
 convenzioni, messaggi e rapporti, corrispondenza, ecc.).
 2È inoltre riservata la legge sull’archiviazione e sugli archivi pubblici del 15 marzo 2011.
 Misure di polizia:
-a) ordine, tranquillità e sicurezza39
-(art. 107 cpv. 2 lett. a), 9 cpv. 4 e 5 legge)
-Art. 2340 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
-facoltà di adottare misure:41
+a) ordine, tranquillità e sicurezza
+(art. 107 cpv. 2 lett. a), 9 cpv. 4 e 5 LOC)42
+Art. 2343 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
+facoltà di adottare misure:44
 per il mantenimento dell’ordine, della quiete e della sicurezza pubblica (in caso di disordini, di
 rumori molesti, di violazione della quiete festiva e notturna, d’inquinamento, ecc.);
 per reprimere le azioni manifestamente illecite;
@@ -383,30 +389,25 @@ per la repressione del maltrattamento degli animali, ecc.;
 per la protezione dei raccolti, il buon governo dei boschi e il vago pascolo;
 per ovviare ai pericoli sovrastanti la collettività come inondazioni, incendi, frane, valanghe,
 inquinamenti, ecc.
-b) pubblica salute e igiene42
-(art. 107 cpv. 2 lett. b), 9 cpv. 4 e 5 legge)
-Art. 2443 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
-facoltà di adottare misure:44
+b) pubblica salute e igiene
+Art. introdotto dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 300.
 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-Nota marginale modificata dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
-38 Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204; precedente modifica: BU 2008,
+40 Nota marginale modificata dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
+41 Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204; precedente modifica: BU 2008,
 640.
-39 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica:
-BU 2008, 640.
-40 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-41 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
 42 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica:
 BU 2008, 640.
 43 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 44 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-36
-37
+38
+39
 
 6
 
 181.110
--
-
+(art. 107 cpv. 2 lett. b), 9 cpv. 4 e 5 LOC)45
+Art. 2446 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
+facoltà di adottare misure:47
 per la tutela della pubblica salute e dell’igiene (inabitabilità, depositi di letame e immondizie,
 nettezza urbana, ecc.);
 per il controllo delle sagre, delle fiere e dei mercati, degli esercizi pubblici e del commercio delle
@@ -416,11 +417,10 @@ dei pozzi neri, ecc.;
 per la sorveglianza e la manutenzione dei cimiteri;
 per la repressione, nei giorni festivi legalmente riconosciuti, dell’esecuzione di lavori o opere
 feriali.
-
-c) beni comunali: gestione e uso comune45
-(art. 107 cpv. 2 lett. c), 9 cpv. 4 e 5 legge)
-Art. 2546 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
-facoltà di adottare misure:47
+c) beni comunali: gestione e uso comune
+(art. 107 cpv. 2 lett. c), 9 cpv. 4 e 5 LOC)48
+Art. 2549 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
+facoltà di adottare misure:50
 per assicurare la buona conservazione ed il miglioramento delle strade comunali, dei manufatti
 e degli edifici pubblici;
 per garantire la libera disposizione dei beni comunali impedendo qualsiasi ingombro od
@@ -430,30 +430,24 @@ circostanze lo giustificano;
 per eliminare i pericoli dipendenti da costruzioni cadenti o altre opere e per impedire il
 deturpamento dell’estetica e delle bellezze dell’abitato;
 per disciplinare il carreggio e lo sgombero della neve.
-d) beni comunali: uso particolare48
-(art. 107 cpv. 2 lett. c), 9 cpv. 4 e 5 legge)
-Art. 2649 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
-facoltà di adottare misure:50
+d) beni comunali: uso particolare
+(art. 107 cpv. 2 lett. c), 9 cpv. 4 e 5 LOC)51
+Art. 2652 Riservate le leggi superiori e le competenze delegate, in particolare il municipio ha la
+facoltà di adottare misure:53
 per disciplinare l’occupazione stabile o provvisoria dell’area pubblica;
 per disciplinare le sporgenze sulla stessa, le affissioni, la pubblicità luminosa e in genere le
 esposizioni pubblicitarie;
 per disciplinare l’uso accresciuto ed esclusivo delle attività commerciali o d’altro genere che si
 svolgono sulle strade e piazze pubbliche.
 Mezzi d’informazione
-(art. 112 legge)
-Art. 2751 1L’informazione alla popolazione su problemi comunali di particolare interesse può
+(art. 112 LOC)
+Art. 2754 1L’informazione alla popolazione su problemi comunali di particolare interesse può
 essere fatta dal municipio segnatamente tramite bollettini, circolari, conferenze stampa, dibattiti,
 comunicati.
 2È inoltre riservata la legge sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011.
 Tasse di cancelleria:
 a) ammontare
-1Il municipio fissa con ordinanza l’ammontare delle tasse di cancelleria, tenendo conto
-Art. 28
-del principio della proporzionalità.52
-b) eccezioni53
-2Per le tasse e i disborsi relativi alle celebrazioni dei matrimoni e alle registrazioni delle unioni
-domestiche presso i comuni, inoltre per quelle relative alle volture catastali e alla stesura di atti
-pubblici da parte del segretario fanno stato le disposizioni di leggi speciali.54
+
 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica:
 BU 2008, 640.
 46 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
@@ -462,55 +456,64 @@ BU 2008, 640.
 BU 2008, 640.
 49 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 50 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-51 Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
-52 Cpv. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
-53 Nota marginale modificata dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
-54 Cpv. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+51 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica:
+BU 2008, 640.
+52 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+53 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+54 Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
 45
 
 7
 
 181.110
+1Il municipio fissa con ordinanza l’ammontare delle tasse di cancelleria, tenendo conto
+Art. 28
+del principio della proporzionalità.55
+b) eccezioni56
+2Per le tasse e i disborsi relativi alle celebrazioni dei matrimoni e alle registrazioni delle unioni
+domestiche presso i comuni, inoltre per quelle relative alle volture catastali e alla stesura di atti
+pubblici da parte del segretario fanno stato le disposizioni di leggi speciali.57
 c) eccezioni
 3Per le tasse in materia di stato civile, per quelle relative alle volture catastali e alla stesura di atti
 pubblici da parte del segretario comunale fanno stato le disposizioni in vigore.
 d) casi di esenzione
-(art. 116 legge)
+(art. 116 LOC)
 4Il rilascio dei certificati di capacità elettorale è esente da tassa.
+
 TITOLO V
 Il sindaco
 Sindaco - rappresentanza
-(art. 118 legge)
+(art. 118 LOC)
 Art. 29
 Riservati i casi previsti dalla legge, la competenza del sindaco di rappresentare il comune
 si esercita nel rispetto dell’art. 90 cpv. 4.
 Art. 30
 
-...55
+...58
 TITOLO VI
 I dipendenti comunali
 
-Dipendenti comunali56
-(art. 110 cpv. 1 lett. e), 125 e 136 legge)
-Art. 3157 Per dipendenti comunali si intendono quelli del comune, delle aziende comunali e i
+Dipendenti comunali
+(art. 110 cpv. 1 lett. e), 125 e 136 LOC)59
+Art. 3160 Per dipendenti comunali si intendono quelli del comune, delle aziende comunali e i
 docenti delle scuole comunali.
 Perito straordinario
-(art. 125 legge)
+(art. 125 LOC)
 1Il perito comunale non può svolgere la sua funzione se si trova in collisione di interessi
 Art. 32
 ai sensi dell’art. 100 della legge.
 2Verificandosi questa circostanza, come pure nel caso di impedimento d’altra natura, il municipio
 provvederà, caso per caso, alla nomina di un perito straordinario.
 Segreto d’ufficio
-(art. 131 legge)
+(art. 131 LOC)
 1L’obbligo del segreto d’ufficio vale per tutti i dipendenti del comune e delle sue aziende
 Art. 33
 ivi compreso il personale ausiliario e incaricato.
 2In particolare i dipendenti sono tenuti a non comunicare a terzi fatti e documenti di cui sono venuti
 a conoscenza nell’esercizio delle loro funzioni e che devono rimanere segreti per la loro natura o le
 circostanze o a dipendenza di prescrizioni o istruzioni speciali.
-Provvedimenti disciplinari58
-(art. 134 cpv. 1 lett. c) legge)
+Provvedimenti disciplinari
+(art. 134 cpv. 1 lett. c) LOC)61
 1Il collocamento in situazione provvisoria di un dipendente viene pronunciato dal
 Art. 34
 municipio quando, pur essendo giustificato il licenziamento, vi fossero ragioni meritevoli per
@@ -518,198 +521,201 @@ mantenere in servizio il dipendente.
 2La decisione deve indicare la durata del provedimento e ha l’effetto di togliere al dipendente la
 garanzia dell’impiego per la durata in carica.
 3Il municipio può sciogliere il rapporto di servizio provvisorio con il preavviso di tre mesi.
-TITOLO VII
-Il Segretario comunale
-Supplente del segretario
-(art. 141 legge)
-1La supplenza temporanea del segretario comunale da parte di un membro del municipio
-Art. 35
-o di altra persona non comporta l’assunzione delle competenze specifiche del segretario.
-Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-57 Art. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-58 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+Cpv. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+Nota marginale modificata dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+57 Cpv. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+58 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+59 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+60 Art. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+61 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
 55
 56
 
 8
 
 181.110
-2Il
 
-regolamento comunale può disciplinare diversamente la supplenza e l’attribuzione delle
+TITOLO VII
+Il Segretario comunale
+Supplente del segretario
+(art. 141 LOC)
+1La supplenza temporanea del segretario comunale da parte di un membro del municipio
+Art. 35
+o di altra persona non comporta l’assunzione delle competenze specifiche del segretario.
+2Il regolamento comunale può disciplinare diversamente la supplenza e l’attribuzione delle
 competenze.
-
 Verbale di consegna della
 cancelleria al nuovo segretario
-(art. 141 cpv. 2 legge)
+(art. 141 cpv. 2 LOC)
 Art. 36
 Nel caso di sostituzione del segretario comunale, una delegazione municipale riceve
 dall’uscente e fa al nuovo segretario la consegna dell’archivio e della cancelleria comunale.
-Formazione di base e continua
-dei Segretari comunali59
-(art. 142, 144 legge)
-Art. 3760 1Il conseguimento del diploma cantonale ai sensi dell’art. 142 LOC che abilita
+Formazione di base e continua dei segretari comunali
+(art. 142, 144 LOC)62
+Art. 3763 1Il conseguimento del diploma cantonale ai sensi dell’art. 142 LOC che abilita
 all’esercizio della carica di Segretario comunale, nonché la formazione continua dei Segretari
 comunali, sono disciplinati dal Regolamento sulla formazione professionale di base e continua dei
-Segretari comunali del 28 ottobre 2009.61
+Segretari comunali del 28 ottobre 2009.64
 2I municipi collaborano al raggiungimento degli obiettivi di formazione da parte dei Segretari.
-3Il Centro di formazione Enti locali tiene una banca dati sulla frequenza dei moduli di formazione,
-informando il Dipartimento delle istituzioni nei casi di ripetuto mancato adempimento dei presupposti
-minimi di formazione da parte di un Segretario comunale; il Dipartimento informa i municipi in merito.
+3L’Istituto della formazione continua tiene una banca dati sulla frequenza dei moduli di formazione
+e informa il Dipartimento delle istituzioni nei casi di ripetuto mancato adempimento dei presupposti
+minimi di formazione da parte di un segretario comunale; il Dipartimento informa i municipi in
+merito.65
 TITOLO VIII
 I beni comunali
 Art. 38
 
-…62
+…66
 TITOLO IX
 Regolamenti, ordinanze, convenzioni
 
 Regolamento comunale. Contenuto obbligatorio
-(art. 186 legge)
-Art. 3963 1Il regolamento comunale deve obbligatoriamente contenere:
+(art. 186 LOC)67
+Art. 3968 1Il regolamento comunale deve obbligatoriamente contenere:
 a) il nome del comune, il numero e la denominazione delle frazioni e delle altre suddivisioni (art.
-3 e 4 legge);
+3 e 4 LOC);
 b) i limiti territoriali delle frazioni e delle altre suddivisioni (art. 2 RALOC);
-c) la rappresentazione grafica e la descrizione araldica dello stemma (art. 8 legge e 3 RALOC);
+c) la rappresentazione grafica e la descrizione araldica dello stemma (art. 8 LOC e 3 RALOC);
 d) gli organi del comune, il numero dei municipali, dei supplenti e dei consiglieri comunali (art. 9,
-42 e 81 legge);
+42 e 81 LOC);
 e) ...;
 f) le modalità per la supplenza dei membri dell’ufficio presidenziale (art. 6 RALOC);
-g) le modalità per la pubblicità dell’assemblea o del consiglio comunale (art. 26 e 55 legge e 8
+g) le modalità per la pubblicità dell’assemblea o del consiglio comunale (art. 26 e 55 LOC e 8
 RALOC);
-h) i limiti di tempo degli interventi dei cittadini (art. 28 cpv. 2 legge);
-i)
-il sistema di voto in materia di concessione dell’attinenza comunale (art. 60 cpv. 3 legge);64
-l)
-il numero dei membri e dei supplenti, le attribuzioni, le forme di convocazione e di
-funzionamento della commissione della gestione e delle altre commissioni permanenti (art. 34
-e 68 cpv. 3 legge);
-m) le modalità di approvazione del verbale del consiglio comunale relativo al riassunto delle
-discussioni con le dichiarazioni di voto (art. 62 cpv. 3 legge);
-n) la denominazione delle commissioni e delle delegazioni municipali obbligatorie e facoltative,
-disciplinandone competenze e funzionamento (art. 91 legge);
-o) le tasse e le tariffe in materia di polizia locale (art. 107 cpv. 4 legge);
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640, 695; precedenti modifiche: BU
+Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21; precedente modifica:
+BU 2008, 640.
+63 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640, 695; precedenti modifiche: BU
 1994, 423; BU 1999, 316.
-61 Cpv. modificato dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 559.
-62 Art. abrogato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica: BU 1999,
+64 Cpv. modificato dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 559.
+65 Cpv. modificato dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+66 Art. abrogato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica: BU 1999,
 316.
-63 Art. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46; precedente modifica: BU 1999,
+67 Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+68 Art. modificato dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46; precedente modifica: BU 1999,
 316; BU 2008, 640.
-64 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-59
-60
+62
 
 9
 
 181.110
-p)
-q)
+h)
+i)
+l)
 
-...;
-l’importo annuo complessivo delle spese correnti non preventivate che possono essere fatte
-dal municipio entro il limite di fr. 100’000.--, avuto riguardo dei criteri dell’art. 5a (art. 117 legge65)
-;
-r) le indennità per prestazioni e interventi del comune richiesti da privati (art. 116 cpv. 2 legge);
-s) la retribuzione e il rimborso spese dei membri di municipio (art. 117 legge);66
-t) la base legale per le banche dati residuali non disciplinate dal diritto settoriale;67
+i limiti di tempo degli interventi dei cittadini (art. 28 cpv. 2 LOC);
+il sistema di voto in materia di concessione dell’attinenza comunale (art. 60 cpv. 3 LOC);69
+il numero dei membri e dei supplenti, le attribuzioni, le forme di convocazione e di
+funzionamento della commissione della gestione e delle altre commissioni permanenti (art. 34
+e 68 cpv. 3 LOC);
+m) le modalità di approvazione del verbale del consiglio comunale relativo al riassunto delle
+discussioni con le dichiarazioni di voto (art. 62 cpv. 3 LOC);
+n) la denominazione delle commissioni e delle delegazioni municipali obbligatorie e facoltative,
+disciplinandone competenze e funzionamento (art. 91 LOC);
+o) le tasse e le tariffe in materia di polizia locale (art. 107 cpv. 4 LOC);
+p) ...;
+q) l’importo annuo complessivo delle nuove spese correnti non iscritte nel preventivo che possono
+essere fatte dal municipio, avuto riguardo dei criteri dell’art. 5a (art. 170 cpv. 3 LOC);70
+r) le indennità per prestazioni e interventi del comune richiesti da privati (art. 116 cpv. 2 LOC);
+s) la retribuzione e il rimborso spese dei membri di municipio (art. 117 LOC);71
+t) la base legale per le banche dati residuali non disciplinate dal diritto settoriale;72
 u) le funzioni e le classi di stipendio dei dipendenti del comune e delle sue aziende, i loro obblighi
 e doveri di servizio, i requisiti per le assunzioni, il limite di tempo oltre il quale per gli incarichi
 occorre procedere per pubblico concorso, le prestazioni sociali, le indennità, la prestazione di
 cauzioni, infine le modalità di elaborazione dei dati per la gestione del personale e degli
 stipendi; è riservata la delega al Municipio per il disciplinamento tramite ordinanza delle
-funzioni, dei relativi requisiti e delle classificazioni (art. 126, 135 legge);68
+funzioni, dei relativi requisiti e delle classificazioni (art. 126, 135 LOC);73
 v) la designazione dei dipendenti autorizzati a riscuotere per cassa e quelli aventi il diritto di firma
-collettiva col sindaco o col vice–sindaco per le operazioni relative ai conti (art. 170 cpv. 2
-legge69);
+collettiva col sindaco o col vice-sindaco per le operazioni relative ai conti (art. 110 cpv. 3 LOC).74
 2Le materie di cui alle lettere o), r) e u) possono essere disciplinate da un regolamento speciale
 ritenuto che il regolamento ne faccia menzione.
-Regolamento comunale. Contenuto facoltativo
-(art. 186 legge)
-Art. 4070 Il regolamento comunale può contenere:
+Regolamento comunale: contenuto facoltativo
+(art. 186 LOC)75
+Art. 4076 Il regolamento comunale può contenere:
 a) la facoltà di conferire valore ufficiale ai duplicati del sigillo comunale confezionati con materiale
 diverso (art. 3 cpv. 3 RALOC);
 b) la delega di competenze decisionali municipali che la legge non attribuisce in modo vincolante
 al municipio e di facoltà di spese di gestione corrente, ai servizi dell’amministrazione e alle
-commissioni amministratrici delle aziende comunali (art. 9 cpv. 4 legge);71
-c) la delega a favore del municipio delle competenze di cui alle lett. e), g), h) e l) dell’art. 13 legge
-e per le convenzioni (art. 193 LOC), avuto riguardo dei criteri dell’art. 5a (art. 13 cpv. 2 legge);
+commissioni amministratrici delle aziende comunali (art. 9 cpv. 4 LOC);77
+c) a delega a favore del municipio e la subdelega a favore dell’amministrazione, delle competenze
+di cui all’art. 13 cpv. 1 lett. e), g), h) e l) LOC e per le convenzioni di cui all’art. 193a LOC, avuto
+riguardo dei criteri dell’art. 5a (art. 13 cpv. 2 LOC);78
 d) le modalità di verbalizzazione e di approvazione del riassunto delle discussioni dell’assemblea
-comunale (art. 25 cpv. 2 legge);
+comunale (art. 25 cpv. 2 LOC);
 e) ...;
-f) i casi per i quali è prescritto il sistema di voto (art. 29 cpv. 3 legge);
+f) i casi per i quali è prescritto il sistema di voto (art. 29 cpv. 3 LOC);
 g) l’istituto dell’interrogazione per i comuni con il consiglio comunale, disciplinandone le modalità
-(art. 65 legge);
-h) la forma e le modalità di presentazione delle interpellanze (art. 66 cpv. 2 legge);
+(art. 65 LOC);
+h) la forma e le modalità di presentazione delle interpellanze (art. 66 cpv. 2 LOC);
 i)
 il numero dei supplenti delle commissioni permanenti del consiglio comunale, disciplinandone
-la partecipazione (art. 34, 68 cpv. 3 legge);
+la partecipazione (art. 34, 68 cpv. 3 LOC);
 l)
-le altre commissioni permanenti (art. 13 lett. q) e 68 cpv. 1 legge);
-m) i compiti particolari da affidare alla commissione della gestione (art. 72 cpv. 2 legge);
+le altre commissioni permanenti (art. 13 lett. q) e 68 cpv. 1 LOC);
+m) i compiti particolari da affidare alla commissione della gestione (art. 72 cpv. 2 LOC);
 n) le modalità per disciplinare la supplenza del segretario comunale (art. 35 cpv. 2 RALOC);
-o) i valori soglia inferiori a quelli previsti dalla Legge sulle commesse pubbliche del 20 febbraio
-2001 per le procedure ad invito e ad incarico diretto (Legge sulle commesse pubbliche - art. 11
-cpv. 2 e 13 cpv. 2);
-p) i casi eccezionali in cui i cittadini possono essere obbligati dal municipio a prestare, anche
-gratuitamente, giornate di lavoro (art. 181 legge72).
-q) il rimborso delle spese di rappresentanza ai membri di municipio (art. 117 legge) e le ulteriori
-indennità ai membri degli organi comunali;73
-r) la delega all’amministrazione in materia contravvenzionale (art. 147, 148 legge).74
-Adesso art. 170 cpv. 3 LOC - BU 2019, 69.
 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-67 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-68 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-69 Adesso art. 110 cpv. 3 LOC - BU 2019, 69.
-70 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
-316.
+Lett. modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
 71 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-72 Adesso art. 109 cpv. 3 LOC - BU 2019, 69.
+72 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
 73 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-74 Lett. introdotta dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
-65
-66
+74 Lett. modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+75 Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+76 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
+316.
+77 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+78 Lett. modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+69
+70
 
 10
 
 181.110
+o)
+p)
+q)
+r)
+
+…;79
+i casi eccezionali in cui i cittadini possono essere obbligati dal municipio a prestare, anche
+gratuitamente, giornate di lavoro (art. 109 cpv. 3 LOC);80
+il rimborso delle spese di rappresentanza ai membri di municipio (art. 117 LOC) e le ulteriori
+indennità ai membri degli organi comunali;81
+la delega all’amministrazione in materia contravvenzionale (art. 147, 148 LOC).82
 
 Regolamenti: esposizione - modalità
-(art. 187 legge)
+(art. 187 LOC)
 Art. 41
 L’esposizione dei regolamenti comunali avviene presso la cancelleria comunale previo
 avviso all’albo. I cittadini possono prenderne visione nelle ore di apertura della cancelleria.
 Regolamenti: entrata in vigore
-(art. 190 legge)
-Art. 4275 1L’assemblea o il consiglio comunale fissano, di regola, la data di entrata in vigore dei
+(art. 190 LOC)
+Art. 4283 1L’assemblea o il consiglio comunale fissano, di regola, la data di entrata in vigore dei
 regolamenti comunali, riservata l’approvazione dell’Autorità superiore.
 2È facoltà degli stessi di delegare al municipio la competenza di stabilirne la data.
 Regolamenti: distribuzione tasse
-(art. 191 legge)
+(art. 191 LOC)
 1Il municipio disciplina mediante ordinanza la distribuzione dei regolamenti comunali.
 Art. 43
 2È facoltà del municipio di prevedere il prelievo di una tassa per compensare le spese.
 Ordinanze municipali: ricorso
-(art. 192 legge)
+(art. 192 LOC)
 Art. 44
 Le ordinanze municipali possono essere impugnate in via di ricorso sia durante il periodo
 di pubblicazione sia per ogni caso di applicazione.
 TITOLO X
 Della vigilanza sui comuni
-Dipartimento competente76
-(art. 194 legge)
+Dipartimento competente
+(art. 194 LOC)84
 Art. 45
-Il Dipartimento delle istituzioni è il Dipartimento competente per l’applicazione della LOC
+Il Dipartimento delle istituzioni è il Dipartimento competente per l’applicazione della legge
 e delle relative disposizioni esecutive.
 Art. 46
 
-...77
+...85
 
-Sezione degli enti locali78
-(art. 194 legge)
-Art. 4779 1La Sezione degli enti locali è il servizio del Dipartimento delle istituzioni con il compito
+Sezione degli enti locali
+(art. 194 LOC)86
+Art. 4787 1La Sezione degli enti locali è il servizio del Dipartimento delle istituzioni con il compito
 di:
 a) vigilare sull’amministrazione dei comuni e proporre al Consiglio di Stato i provvedimenti e le
 misure di sua competenza;
@@ -717,38 +723,40 @@ b) ispezionare secondo necessità l’amministrazione dei comuni e informare il 
 sue constatazioni;
 c) fornire alle autorità comunali consulenza e collaborazione;
 d) emanare le direttive ai comuni per l’applicazione di leggi federali e cantonali che li concernono;
-e) ...;80
+e) ...;88
 f) fornire, su richiesta, un preavviso alle autorità cantonali.
-2È inoltre informato di ogni provvedimento dell’amministrazione cantonale concernente i comuni.
-Denuncia privata81
-(art. 196 cpv. 1, 196a, 196b legge)
-1Al cittadino e alle persone è data la facoltà di segnalare indizi di cattiva amministrazione
-Art. 48
-all’autorità di vigilanza.82
-2La denuncia va inoltrata nella forma dell’istanza d’intervento.
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-77 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-78 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-79 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-80 Lett. abrogata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
+Lett. abrogata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+Lett. modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
+81 Lett. modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+82 Lett. introdotta dal R 24.1.2018; in vigore dal 1.3.2018 - BU 2018, 46.
+83 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+84 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+85 Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+86 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+87 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+88 Lett. abrogata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU 1999,
 316.
-81 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-82 Cpv. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-75
-76
+79
+80
 
 11
 
 181.110
+2È inoltre informato di ogni provvedimento dell’amministrazione cantonale concernente i comuni.
 
+Denuncia privata
+(art. 196 cpv. 1, 196a, 196b LOC)89
+1Al cittadino e alle persone è data la facoltà di segnalare indizi di cattiva amministrazione
+Art. 48
+all’autorità di vigilanza.90
+2La denuncia va inoltrata nella forma dell’istanza d’intervento.
 Art. 49
 
-…83
+…91
 
 Mancata approvazione dei conti
-(art. 206 legge)
-Art. 5084 1La mancata approvazione dei conti comunali dev’essere segnalata dal municipio al
+(art. 206 LOC)
+Art. 5092 1La mancata approvazione dei conti comunali dev’essere segnalata dal municipio al
 Consiglio di Stato con specifico rapporto accompagnato:
 dal messaggio municipale;
 dal rapporto della commissione della gestione;
@@ -758,21 +766,23 @@ conti o di sorpassi di credito.
 TITOLO XI
 Disposizioni finali
 Termine di adeguamento
-(art. 217 cpv. 1 legge)
-Art. 50a85 Le aziende municipalizzate in base al diritto previgente e i relativi regolamenti vanno
+(art. 217 cpv. 1 LOC)
+Art. 50a93 Le aziende municipalizzate in base al diritto previgente e i relativi regolamenti vanno
 adattati alle disposizioni degli articoli 192b-192e della legge entro il 31 dicembre 2021.
 Entrata in vigore
 Art. 51
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore86 a contare dalla data di pubblicazione.
-
+ed entra in vigore94 a contare dalla data di pubblicazione.
 Pubblicato nel BU 1987, 206.
 
-Art. abrogato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 499; precedenti modifiche: BU 1999,
+Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+Cpv. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+91 Art. abrogato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 499; precedenti modifiche: BU 1999,
 316; BU 2008, 640.
-84 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-85 Art. introdotto dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
-86 Entrata in vigore: 7 luglio 1987 - BU 1987, 206.
-83
+92 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+93 Art. introdotto dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+94 Entrata in vigore: 7 luglio 1987 - BU 1987, 206.
+89
+90
 
 12
