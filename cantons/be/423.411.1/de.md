@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/117704/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.07.2018)
+vom 13.11.2013 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -68,16 +68,15 @@ Der Kanton unterstützt die folgenden Kulturinstitutionen unabhängig von einer
 finanziellen Beteiligung der Gemeinden mit Betriebsbeiträgen:
 a
 b
-c
+c*
 d
-e
+e*
 
 Zentrum Paul Klee,
 Kunstmuseum Bern,
-Schweizerisches Freilichtmuseum Ballenberg,
+Ballenberg - Freilichtmuseum der Schweiz,
 Alpines Museum der Schweiz,
-Schweizer Künstlerbörse der ktv – Vereinigung KünstlerInnen – Theater –
-VeranstalterInnen, Schweiz.
+Schweizer Künstlerbörse.
 
 Art. 4
 Leistungsverträge
@@ -826,11 +825,22 @@ BSG 935.520
 
 16
 
+T2 Übergangsbestimmung der Änderung vom 27.11.2019 *
+Art. T2-1 *
+1
+Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-3 Absatz 2
+Buchstabe f und g sowie nach Artikel A1-6 Absatz 2 Buchstabe e werden ab
+dem 1. Januar 2021 nach den Bestimmungen der kantonalen Kulturförderungsgesetzgebung ausgerichtet.
+2
+
+Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund dieser Änderung werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich nach
+Artikel 29b FILAG angerechnet.
+
 A1 Anhang 1: zu Artikel 10 *
 Art. A1-1 * Region Biel/Bienne-Seeland-Jura Bernois
 1
 Zur Region Biel/Bienne-Seeland-Jura Bernois gehören die Gemeinden nach
-Anhang 1 Ziffer 1 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)3). Sie ist unterteilt in zwei Teilregionen.
+Anhang 1 Ziffer 1 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)1). Sie ist unterteilt in zwei Teilregionen.
 2
 
 Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
@@ -849,37 +859,38 @@ Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortéber
 Péry-La Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan
 (BE), Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE),
 Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse, Villeret. *
-4
 
-Folgende Kulturinstitutionen werden in der gesamten Region Biel / BienneSeeland-Jura Bernois unterstützt:
-a
-b
-c
-d
-e
-f
-g
-h
-i
-3)
+1)
 
-Theater Orchester Biel Solothurn (Standortgemeinde Biel/Bienne),
-Spectacles français (Standortgemeinde Biel/Bienne),
-Stadtbibliothek Biel (Standortgemeinde Biel/Bienne),
-Neues Museum Biel (Standortgemeinde Biel/Bienne),
-CentrePasquArt (Standortgemeinde Biel/Bienne),
-PhotoforumPasquArt (Standortgemeinde Biel/Bienne),
-Théâtre de la Grenouille (Standortgemeinde Biel/Bienne),
-Bieler Fototage (Standortgemeinde Biel/Bienne),
-Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne).
 BSG 170.211
 
 17
 
 423.411.1
 
-5
+4
 
+Folgende Kulturinstitutionen werden in der gesamten Region Biel/BienneSeeland-Jura Bernois unterstützt: *
+a
+b*
+c
+d
+e*
+f*
+g*
+
+Theater Orchester Biel Solothurn (Standortgemeinde Biel/Bienne),
+Nebia - Bienne spectaculaire (Standortgemeinde Biel/Bienne),
+Stadtbibliothek Biel (Standortgemeinde Biel/Bienne),
+Neues Museum Biel (Standortgemeinde Biel/Bienne),
+Centre d'art Pasquart (Standortgemeinde Biel/Bienne),
+Photoforum Pasquart (Standortgemeinde Biel/Bienne),
+La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre jeune public Bienne (Standortgemeinde Biel/Bienne),
+h
+Bieler Fototage (Standortgemeinde Biel/Bienne),
+i
+Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne).
+5
 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Seeland unterstützt:
 a
 b
@@ -922,13 +933,18 @@ Zur Region Oberaargau gehören die Gemeinden nach Anhang 1 Ziffer 2 RKV.
 2
 
 a
+
+Folgende Kulturinstitutionen werden in der Region Oberaargau unterstützt:
+Museum Langenthal (Standortgemeinde Langenthal),
+
+423.411.1
 b
 c
 d
 e
 
-Folgende Kulturinstitutionen werden in der Region Oberaargau unterstützt:
-Museum Langenthal (Standortgemeinde Langenthal),
+18
+
 Stadttheater Langenthal (Standortgemeinde Langenthal),
 Regionalbibliothek Langenthal (Standortgemeinde Langenthal),
 Kunsthaus Langenthal (Standortgemeinde Langenthal),
@@ -939,23 +955,23 @@ Art. A1-3 * Region Emmental
 Zur Region Emmental gehören die Gemeinden nach Anhang 1 Ziffer 3 RKV.
 2
 
+Folgende Kulturinstitutionen werden in der Region Emmental unterstützt:
+
 a
 b
-c
+c*
 d
+e*
+f*
+g*
 
-Folgende Kulturinstitutionen werden in der Region Emmental unterstützt:
 Casino Theater Burgdorf (Standortgemeinde Burgdorf),
 Stadtbibliothek Burgdorf (Standortgemeinde Burgdorf),
-Kulturschloss Burgdorf (Standortgemeinde Burgdorf),
+Museum Schloss Burgdorf (Standortgemeinde Burgdorf),
 Regionalbibliothek Langnau (Standortgemeinde Langnau),
-
-423.411.1
-e
-
-18
-
-Regionalmuseum Chüechlihus (Standortgemeinde Langnau).
+Regionalmuseum Chüechlihus (Standortgemeinde Langnau),
+Museum Franz Gertsch (Standortgemeinde Burgdorf),
+Gotthelf Zentrum Emmental Lützelflüh (Standortgemeinde Lützelflüh).
 
 Art. A1-4 * Region Bern-Mittelland
 1
@@ -997,6 +1013,10 @@ Reberhaus Bolligen (Standortgemeinde Bolligen),
 Swiss Jazz Orchestra (Standortgemeinde Bern),
 Schloss Jegenstorf (Standortgemeinde Jegenstorf).
 
+19
+
+423.411.1
+
 Art. A1-5 * Region Thun Oberland-West
 1
 Zur Region Thun Oberland-West gehören die Gemeinden nach Anhang 1 Ziffer 5 RKV. Sie ist unterteilt in drei Teilregionen.
@@ -1004,8 +1024,8 @@ Zur Region Thun Oberland-West gehören die Gemeinden nach Anhang 1 Ziffer 5 RKV.
 
 Zur Teilregion Thun gehören folgende Gemeinden:
 
-Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Schwendibach, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal
-(BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Zwieselberg.
+Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn,
+Wattenwil, Zwieselberg. *
 3
 
 Zur Teilregion Frutigen-Niedersimmental gehören folgende Gemeinden:
@@ -1015,10 +1035,6 @@ Frutigen, Kandergrund, Kandersteg, Krattigen, Oberwil im Simmental, Reichenbach 
 4
 
 Zur Teilregion Obersimmental-Saanen gehören folgende Gemeinden:
-
-19
-
-423.411.1
 
 Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 5
@@ -1060,6 +1076,10 @@ Gstaad Menuhin Festival (Standortgemeinde Saanen),
 Sommets musicaux de Gstaad (Standortgemeinde Saanen),
 Jazz Tage Lenk (Standortgemeinde Lenk).
 
+423.411.1
+
+20
+
 Art. A1-6 * Region Oberland-Ost
 1
 Zur Region Oberland-Ost gehören die Gemeinden nach Anhang 1 Ziffer 6
@@ -1071,12 +1091,14 @@ Folgende Kulturinstitutionen werden in der Region Oberland-Ost unterstützt:
 a
 b
 c
-d
+d*
+e*
 
 Kunsthaus Interlaken (Standortgemeinde Interlaken, Matten, Unterseen),
 Interlaken Classics (Standortgemeinde Interlaken, Matten, Unterseen),
 Musikfestwoche Meiringen (Standortgemeinde Meiringen),
-Stiftung Holzbildhauerei Brienz (Standortgemeinde Brienz).
+Stiftung Holzbildhauerei Brienz (Standortgemeinde Brienz),
+Bödeli Bibliothek Interlaken (Standortgemeinde Interlaken, Matten, Unterseen).
 
 Bern, 13. November 2013
 
@@ -1084,9 +1106,9 @@ Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
 
-423.411.1
+21
 
-20
+423.411.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1115,6 +1137,22 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 
 Inkrafttreten
 01.01.2014
@@ -1142,6 +1180,22 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 Erlass
@@ -1169,6 +1223,22 @@ Art. A1-4 Abs. 2, o
 Art. A1-4 Abs. 2, p
 Art. 38 Abs. 3
 Art. 38 Abs. 4
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, e
+Titel T2
+Art. T2-1
+Art. A1-1 Abs. 4
+Art. A1-1 Abs. 4, b
+Art. A1-1 Abs. 4, e
+Art. A1-1 Abs. 4, f
+Art. A1-1 Abs. 4, g
+Art. A1-3 Abs. 2, c
+Art. A1-3 Abs. 2, e
+Art. A1-3 Abs. 2, f
+Art. A1-3 Abs. 2, g
+Art. A1-5 Abs. 2
+Art. A1-6 Abs. 2, d
+Art. A1-6 Abs. 2, e
 
 Änderung
 Erstfassung
@@ -1194,6 +1264,22 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 
@@ -1223,14 +1309,32 @@ BAG-Fundstelle
 18-041
 18-043
 18-043
-
-21
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
 
 423.411.1
+
+22
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, e
 Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
@@ -1239,14 +1343,25 @@ Art. 38 Abs. 3
 Art. 38 Abs. 4
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 Titel A1
 Titel A1
 Art. A1-1
 Art. A1-1
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 3
+Art. A1-1 Abs. 4
+Art. A1-1 Abs. 4, b
+Art. A1-1 Abs. 4, e
+Art. A1-1 Abs. 4, f
+Art. A1-1 Abs. 4, g
 Art. A1-2
 Art. A1-3
+Art. A1-3 Abs. 2, c
+Art. A1-3 Abs. 2, e
+Art. A1-3 Abs. 2, f
+Art. A1-3 Abs. 2, g
 Art. A1-4
 Art. A1-4
 Art. A1-4
@@ -1254,10 +1369,15 @@ Art. A1-4 Abs. 2, n
 Art. A1-4 Abs. 2, o
 Art. A1-4 Abs. 2, p
 Art. A1-5
+Art. A1-5 Abs. 2
 Art. A1-6
+Art. A1-6 Abs. 2, d
+Art. A1-6 Abs. 2, e
 
 Beschluss
 13.11.2013
+27.11.2019
+27.11.2019
 06.12.2017
 06.12.2017
 06.12.2017
@@ -1266,14 +1386,25 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
+27.11.2019
+27.11.2019
 14.05.2014
 09.09.2015
 17.09.2014
 09.09.2015
 28.10.2015
 12.11.2014
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 09.09.2015
 09.09.2015
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 14.05.2014
 17.09.2014
 09.09.2015
@@ -1281,10 +1412,15 @@ Beschluss
 23.05.2018
 23.05.2018
 09.09.2015
+27.11.2019
 09.09.2015
+27.11.2019
+27.11.2019
 
 Inkrafttreten
 01.01.2014
+01.04.2020
+01.04.2020
 01.03.2018
 01.03.2018
 01.03.2018
@@ -1293,14 +1429,25 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2020
+01.04.2020
 01.07.2014
 01.11.2015
 01.12.2014
 01.11.2015
 01.01.2016
 01.01.2015
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.11.2015
 01.11.2015
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.07.2014
 01.12.2014
 01.11.2015
@@ -1308,37 +1455,58 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.11.2015
+01.04.2020
 01.11.2015
+01.04.2020
+01.04.2020
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-103
+20-001
+20-001
 18-003
 18-003
 18-003
@@ -1347,14 +1515,25 @@ BAG-Fundstelle
 18-043
 18-041
 18-041
+20-001
+20-001
 14-50
 15-63
 14-83
 15-63
 15-89
 14-111
+20-001
+20-001
+20-001
+20-001
+20-001
 15-63
 15-63
+20-001
+20-001
+20-001
+20-001
 14-50
 14-83
 15-63
@@ -1362,4 +1541,11 @@ BAG-Fundstelle
 18-041
 18-041
 15-63
+20-001
 15-63
+20-001
+20-001
+
+23
+
+423.411.1
