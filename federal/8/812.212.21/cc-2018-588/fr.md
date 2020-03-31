@@ -5,2704 +5,1175 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20200101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20200401-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les médicaments
+812.212.21812.212.21
 
-812.212.21
+Ordonnance<br>sur les médicaments
 
 (OMéd)
-du 21 septembre 2018 (Etat le 1er janvier 2020)
+
+du 21 septembre 2018 (Etat le 1<sup>er</sup> avril 2020) avril 2020)
 
 Le Conseil fédéral suisse,
-vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
-vu l’art. 39, al. 1, de la loi du 7 octobre 1983 sur la protection de l’environnement2,
-vu l’art. 44, al. 1, de la loi du 20 juin 2014 sur les denrées alimentaires3,
-vu l’art. 31 de la loi fédérale du 6 octobre 1995 sur les entraves techniques
-au commerce4,
+
+vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^1], <br>vu l’art. 39, al. 1, de la loi du 7 octobre 1983 sur la protection de l’environnement[^2],<br>vu l’art. 44, al. 1, de la loi du 20 juin 2014 sur les denrées alimentaires[^3],<br>vu l’art. 31 de la loi fédérale du 6 octobre 1995 sur les entraves techniques <br>au commerce[^4],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Objet et champ d’application
 
-Objet et champ d’application
+###### Art. 1
 
-Art. 1
-1 La présente ordonnance règle:
+<sup>1</sup>
 
-a.
+La présente ordonnance règle:
 
-l’autorisation de mise sur le marché des médicaments prêts à l’emploi;
+- a. l’autorisation de mise sur le marché des médicaments prêts à l’emploi;
+- b. l’autorisation de procédés;
+- c. les critères de classification dans les catégories de remise;
+- d. les restrictions à la distribution;
+- e. l’autorisation de vente par correspondance de médicaments;
+- f. la surveillance du marché et la vigilance;
+- g. l’information du public;
+- h. la liste des recommandations de dosage pour l’usage de médicaments en pédiatrie;
+- i. la publication des résultats des essais cliniques.
 
-b.
+<sup>2</sup> Elle s’applique également, par analogie, aux transplants standardisés au sens de l’art. 2, al. 1, let. c, de l’ordonnance du 16 mars 2007 sur la transplantation[^5].
 
-l’autorisation de procédés;
+<sup>3</sup> L’art. 31 ne s’applique pas aux transplants standardisés au sens de l’art. 2, al. 1, let. c, ch. 2, de l’ordonnance du 16 mars 2007 sur la transplantation.
 
-c.
+<sup>4</sup> Les définitions de l’art. 2 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments (OAMéd)[^6] sont applicables.
 
-les critères de classification dans les catégories de remise;
+# Chapitre 2 Procédure d’autorisation de mise sur le marché
 
-d.
+## Section 1 Autorisation de mise sur le marché des médicaments prêts à l’emploi
 
-les restrictions à la distribution;
+###### Art. 2 Autorisation de mise sur le marché
 
-e.
+<sup>1</sup> L’autorisation de mise sur le marché pour les médicaments prêts à l’emploi est régie par l’art. 9 LPTh.
 
-l’autorisation de vente par correspondance de médicaments;
+<sup>2</sup>
 
-f.
+Une autorisation est nécessaire dans tous les cas:
 
-la surveillance du marché et la vigilance;
+- a. pour les médicaments prêts à l’emploi qui contiennent des organismes génétiquement modifiés (OGM);
+- b. pour les transplants standardisés au sens de l’art. 2, al. 1, let. c, de l’ordonnance du 16 mars 2007 sur la transplantation[^7].
 
-g.
+###### Art. 3 Demande d’autorisation de mise sur le marché
 
-l’information du public;
+<sup>1</sup> La demande d’autorisation de mise sur le marché ainsi que les données et les documents requis visés aux art. 11 et 14*a* LPTh doivent être déposés auprès de l’Institut suisse des produits thérapeutiques (Swissmedic).
 
-h.
+<sup>2</sup> La demande d’autorisation de mise sur le marché d’un médicament dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci doit en outre contenir le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^8].
 
-la liste des recommandations de dosage pour l’usage de médicaments en pédiatrie;
+<sup>3</sup> Swissmedic n’entre pas en matière sur les demandes incomplètes ou insuffisantes.
 
-i.
+<sup>4</sup> Il peut impartir un délai de 60 jours au plus pour remédier aux défauts.
 
-la publication des résultats des essais cliniques.
+###### Art. 4 Plan de gestion des risques
 
-2 Elle s’applique également, par analogie, aux transplants standardisés au sens de
+<sup>1</sup>
 
-l’art. 2, al. 1, let. c, de l’ordonnance du 16 mars 2007 sur la transplantation5.
-3 L’art. 31 ne s’applique pas aux transplants standardisés au sens de l’art. 2, al. 1,
+Un plan de gestion des risques doit être joint:
 
-let. c, ch. 2, de l’ordonnance du 16 mars 2007 sur la transplantation.
+- a. aux demandes d’autorisation de mise sur le marché d’un médicament à usage humain contenant au moins un nouveau principe actif, selon la procédure fixée à l’art. 11 LPTh (procédure ordinaire);
+- b. aux demandes d’autorisation de mise sur le marché d’un médicament important contre des maladies rares (médicament orphelin) contenant au moins un nouveau principe actif;
+- c. aux demandes d’autorisation de mise sur le marché d’une nouvelle indication pour un médicament visé à la let. a ou b qui est déjà autorisé.
 
-RO 2018 3577
-1
-RS 812.21
-2
-RS 814.01
-3
-RS 817.0
-4
-RS 946.51
-5
-RS 810.211
+<sup>2</sup> Il comporte une évaluation des risques et un plan de pharmacovigilance.
 
-1
+<sup>3</sup> Le plan de pharmacovigilance expose de quelle manière les risques liés à l’utilisation du médicament sont systématiquement répertoriés et identifiés ainsi que les mesures de prévention prévues (art. 11, al. 2, let. a, ch. 5, LPTh).
 
-812.212.21
+###### Art. 5 Plan d’investigation pédiatrique
 
-Substances thérapeutiques
+<sup>1</sup> Le plan d’investigation pédiatrique visé à l’art. 54*a* LPTh doit comporter un programme de recherche et développement garantissant que les données nécessaires pour déterminer les conditions auxquelles le médicament concerné peut être autorisé pour le traitement de la population pédiatrique seront élaborées.
 
-4 Les définitions de l’art. 2 de l’ordonnance du 14 novembre 2018 sur les autorisa-
+<sup>2</sup>
 
-tions dans le domaine des médicaments (OAMéd)6 sont applicables.
+Un plan d’investigation pédiatrique doit être joint:
 
-Chapitre 2 Procédure d’autorisation de mise sur le marché
-Section 1
-Autorisation de mise sur le marché des médicaments prêts à l’emploi
-Art. 2
+- a. aux demandes d’autorisation de mise sur le marché d’un médicament contenant au moins un nouveau principe actif, selon la procédure ordinaire;
+- b. aux demandes d’autorisation de mise sur le marché d’un médicament important contre des maladies rares (médicament orphelin) contenant au moins un nouveau principe actif;
+- c. aux demandes d’autorisation de mise sur le marché d’une nouvelle indication, d’une nouvelle forme pharmaceutique ou d’un nouveau mode d’administration pour un médicament visé à la let. a ou b qui est déjà autorisé.
 
-Autorisation de mise sur le marché
+<sup>3</sup> Cette obligation est aussi remplie si le requérant présente le plan d’investigation pédiatrique approuvé en dernier lieu par un pays désigné par Swissmedic comme ayant un contrôle des médicaments équivalent. Le requérant informe sans délai Swissmedic du respect de toutes les exigences prévues dans le plan d’investigation approuvé à l’étranger.
 
-1 L’autorisation de mise sur le marché pour les médicaments prêts à l’emploi est
+<sup>4</sup>
 
-régie par l’art. 9 LPTh.
-2 Une autorisation est nécessaire dans tous les cas:
+Sur demande ou d’office, Swissmedic peut accorder une dérogation partielle ou totale à l’obligation d’élaborer un plan d’investigation pédiatrique, notamment:
 
-a.
+- a. s’il y a lieu de penser que le médicament est vraisemblablement inefficace dans la population pédiatrique ou que son utilisation est sujette à caution pour des raisons de sécurité;
+- b. si le médicament est destiné à traiter une maladie qui survient uniquement chez l’adulte;
+- c. si le médicament ne présente vraisemblablement pas de bénéfices thérapeutiques significatifs par rapport aux traitements existants pour les patients pédiatriques.
 
-pour les médicaments prêts à l’emploi qui contiennent des organismes génétiquement modifiés (OGM);
+<sup>5</sup>
 
-b.
+Sur demande ou d’office, il peut autoriser que des études ou d’autres mesures du plan d’investigation pédiatrique soient initiées ou achevées à une date ultérieure, notamment:
 
-pour les transplants standardisés au sens de l’art. 2, al. 1, let. c, de l’ordonnance du 16 mars 2007 sur la transplantation7.
+- a. lorsqu’il est indiqué d’effectuer des études sur les adultes avant d’initier des études sur la population pédiatrique;
+- b. lorsque les études sur la population pédiatrique durent plus longtemps que les études sur les adultes.
 
-Art. 3
+<sup>6</sup>
 
-Demande d’autorisation de mise sur le marché
+Avant le dépôt d’une demande d’autorisation de mise sur le marché, il peut, sur demande:
 
-1 La demande d’autorisation de mise sur le marché ainsi que les données et les
+- a. approuver un plan d’investigation pédiatrique;
+- b. accorder une dérogation conformément à l’al. 4, ou
+- c. autoriser un report conformément à l’al. 5.
 
-documents requis visés aux art. 11 et 14a LPTh doivent être déposés auprès de
-l’Institut suisse des produits thérapeutiques (Swissmedic).
-2 La demande d’autorisation de mise sur le marché d’un médicament dont le déve-
+###### Art. 6 Demande d’autorisation de mise sur le marché de médicaments contenant des OGM
 
-loppement repose sur l’utilisation de ressources génétiques ou de connaissances
-traditionnelles associées à celles-ci doit en outre contenir le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 20158.
-3 Swissmedic n’entre pas en matière sur les demandes incomplètes ou insuffisantes.
-4 Il peut impartir un délai de 60 jours au plus pour remédier aux défauts.
+<sup>1</sup> La demande d’autorisation de mise sur le marché d’un médicament contenant des OGM doit remplir, outre les exigences requises par la LPTh, les exigences de l’art. 28 de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^9].
 
-Art. 4
+<sup>2</sup> L’autorité compétente dirige et coordonne la procédure d’autorisation de mise sur le marché en tenant compte de l’ordonnance sur la dissémination dans l’environnement.
 
-Plan de gestion des risques
+###### Art. 7 Procédure rapide d’autorisation de mise sur le marché
 
-1 Un plan de gestion des risques doit être joint:
+Le requérant peut déposer auprès de Swissmedic une demande de procédure rapide pour l’autorisation de mise sur le marché d’un médicament à usage humain ou pour une modification de celui-ci si les conditions suivantes sont réunies:
 
-6
-7
-8
+- a. il s’agit de la prévention ou du traitement prometteurs d’une maladie grave, invalidante ou mortelle;
+- b. il n’existe aucune possibilité de traitement avec des médicaments autorisés ou si les seules possibilités de traitement existantes sont insatisfaisantes;
+- c. l’utilisation du nouveau médicament promet un bénéfice thérapeutique élevé.
 
-2
+###### Art. 8 Préavis et collaboration
 
-a.
+<sup>1</sup> Avant de rendre sa décision sur l’autorisation de mise sur le marché, Swissmedic communique au requérant le résultat de son examen s’il entend ne pas faire entièrement droit à la demande.
 
-aux demandes d’autorisation de mise sur le marché d’un médicament à
-usage humain contenant au moins un nouveau principe actif, selon la procédure fixée à l’art. 11 LPTh (procédure ordinaire);
+<sup>2</sup> Durant la procédure d’autorisation, il peut demander au requérant de clarifier des questions et, le cas échéant, de remettre des documents supplémentaires en lui impartissant un délai approprié à cet effet.
 
-b.
+###### Art. 9 Autorisation de mise sur le marché
 
-aux demandes d’autorisation de mise sur le marché d’un médicament important contre des maladies rares (médicament orphelin) contenant au moins un
-nouveau principe actif;
+<sup>1</sup> Swissmedic délivre l’autorisation si le médicament satisfait aux exigences de la législation sur les produits thérapeutiques et, dans le cas des médicaments contenant des OGM, si les conditions de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^10] sont remplies; l’art. 80 est réservé.
 
-RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-RS 810.211
-RS 451.61
+<sup>2</sup> Swissmedic ne délivre l’autorisation de mise sur le marché d’un médicament dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci que s’il est prouvé que l’obligation de notifier au sens de l’art. 4 ou 8 de l’ordonnance de Nagoya du 11 décembre 2015[^11] est respectée.
 
-812.212.21
+<sup>3</sup> S’agissant des médicaments vétérinaires pour les animaux de rente, Swissmedic délivre l’autorisation uniquement dans les cas où ces médicaments sont tels que les aliments obtenus ne présentent pas de risques pour la santé humaine.
 
-Médicaments. O
+<sup>4</sup> Il rejette la demande d’autorisation lorsque les conditions ne sont pas remplies ou que la dénomination du médicament ou la présentation de son récipient ou de son matériel d’emballage se révèle contraire à l’ordre public et aux bonnes mœurs, ou susceptible d’induire en erreur ou de prêter à confusion.
 
-c.
+<sup>5</sup> Sur demande, il précise dans la décision d’autorisation que l’information sur le médicament reproduit les résultats des études pertinentes réalisées conformément au plan d’investigation pédiatrique approuvé selon l’art. 54*a* LPTh.
 
-aux demandes d’autorisation de mise sur le marché d’une nouvelle indication pour un médicament visé à la let. a ou b qui est déjà autorisé.
-
-2 Il comporte une évaluation des risques et un plan de pharmacovigilance.
-3 Le
-
-plan de pharmacovigilance expose de quelle manière les risques liés à
-l’utilisation du médicament sont systématiquement répertoriés et identifiés ainsi que
-les mesures de prévention prévues (art. 11, al. 2, let. a, ch. 5, LPTh).
-Art. 5
-
-Plan d’investigation pédiatrique
-
-1 Le plan d’investigation pédiatrique visé à l’art. 54a LPTh doit comporter un pro-
-
-gramme de recherche et développement garantissant que les données nécessaires
-pour déterminer les conditions auxquelles le médicament concerné peut être autorisé
-pour le traitement de la population pédiatrique seront élaborées.
-2 Un plan d’investigation pédiatrique doit être joint:
-
-a.
-
-aux demandes d’autorisation de mise sur le marché d’un médicament contenant au moins un nouveau principe actif, selon la procédure ordinaire;
-
-b.
-
-aux demandes d’autorisation de mise sur le marché d’un médicament important contre des maladies rares (médicament orphelin) contenant au moins un
-nouveau principe actif;
-
-c.
-
-aux demandes d’autorisation de mise sur le marché d’une nouvelle indication, d’une nouvelle forme pharmaceutique ou d’un nouveau mode d’administration pour un médicament visé à la let. a ou b qui est déjà autorisé.
-
-3 Cette obligation est aussi remplie si le requérant présente le plan d’investigation
-
-pédiatrique approuvé en dernier lieu par un pays désigné par Swissmedic comme
-ayant un contrôle des médicaments équivalent. Le requérant informe sans délai
-Swissmedic du respect de toutes les exigences prévues dans le plan d’investigation
-approuvé à l’étranger.
-4 Sur demande ou d’office, Swissmedic peut accorder une dérogation partielle ou
-
-totale à l’obligation d’élaborer un plan d’investigation pédiatrique, notamment:
-a.
-
-s’il y a lieu de penser que le médicament est vraisemblablement inefficace
-dans la population pédiatrique ou que son utilisation est sujette à caution
-pour des raisons de sécurité;
-
-b.
-
-si le médicament est destiné à traiter une maladie qui survient uniquement
-chez l’adulte;
-
-c.
-
-si le médicament ne présente vraisemblablement pas de bénéfices thérapeutiques significatifs par rapport aux traitements existants pour les patients pédiatriques.
-
-5 Sur demande ou d’office, il peut autoriser que des études ou d’autres mesures du
-
-plan d’investigation pédiatrique soient initiées ou achevées à une date ultérieure,
-notamment:
-a.
-
-lorsqu’il est indiqué d’effectuer des études sur les adultes avant d’initier des
-études sur la population pédiatrique;
-3
-
-812.212.21
-b.
-
-Substances thérapeutiques
-
-lorsque les études sur la population pédiatrique durent plus longtemps que
-les études sur les adultes.
-
-6 Avant le dépôt d’une demande d’autorisation de mise sur le marché, il peut, sur
-demande:
-
-a.
-
-approuver un plan d’investigation pédiatrique;
-
-b.
-
-accorder une dérogation conformément à l’al. 4, ou
-
-c.
-
-autoriser un report conformément à l’al. 5.
-
-Art. 6
-
-Demande d’autorisation de mise sur le marché de médicaments
-contenant des OGM
-
-1 La demande d’autorisation de mise sur le marché d’un médicament contenant des
-
-OGM doit remplir, outre les exigences requises par la LPTh, les exigences de
-l’art. 28 de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement9.
-2 L’autorité compétente dirige et coordonne la procédure d’autorisation de mise sur
-
-le marché en tenant compte de l’ordonnance sur la dissémination dans l’environnement.
-Art. 7
-
-Procédure rapide d’autorisation de mise sur le marché
-
-Le requérant peut déposer auprès de Swissmedic une demande de procédure rapide
-pour l’autorisation de mise sur le marché d’un médicament à usage humain ou pour
-une modification de celui-ci si les conditions suivantes sont réunies:
-a.
-
-il s’agit de la prévention ou du traitement prometteurs d’une maladie grave,
-invalidante ou mortelle;
-
-b.
-
-il n’existe aucune possibilité de traitement avec des médicaments autorisés
-ou si les seules possibilités de traitement existantes sont insatisfaisantes;
-
-c.
-
-l’utilisation du nouveau médicament promet un bénéfice thérapeutique élevé.
-
-Art. 8
-
-Préavis et collaboration
-
-1 Avant de rendre sa décision sur l’autorisation de mise sur le marché, Swissmedic
-
-communique au requérant le résultat de son examen s’il entend ne pas faire entièrement droit à la demande.
-2 Durant la procédure d’autorisation, il peut demander au requérant de clarifier des
-
-questions et, le cas échéant, de remettre des documents supplémentaires en lui
-impartissant un délai approprié à cet effet.
-
-9
-
-4
-
-RS 814.911
-
-812.212.21
-
-Médicaments. O
-
-Art. 9
-
-Autorisation de mise sur le marché
-
-1 Swissmedic délivre l’autorisation si le médicament satisfait aux exigences de la
-
-législation sur les produits thérapeutiques et, dans le cas des médicaments contenant des OGM, si les conditions de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement10 sont remplies; l’art. 80 est réservé.
-2 Swissmedic ne délivre l’autorisation de mise sur le marché d’un médicament dont
-
-le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci que s’il est prouvé que l’obligation de
-notifier au sens de l’art. 4 ou 8 de l’ordonnance de Nagoya du 11 décembre 201511
-est respectée.
-3 S’agissant des médicaments vétérinaires pour les animaux de rente, Swissmedic
-
-délivre l’autorisation uniquement dans les cas où ces médicaments sont tels que les
-aliments obtenus ne présentent pas de risques pour la santé humaine.
-4 Il rejette la demande d’autorisation lorsque les conditions ne sont pas remplies ou
-
-que la dénomination du médicament ou la présentation de son récipient ou de son
-matériel d’emballage se révèle contraire à l’ordre public et aux bonnes mœurs, ou
-susceptible d’induire en erreur ou de prêter à confusion.
-5 Sur demande, il précise dans la décision d’autorisation que l’information sur le
-
-médicament reproduit les résultats des études pertinentes réalisées conformément au
-plan d’investigation pédiatrique approuvé selon l’art. 54a LPTh.
-Art. 10
-
-Transmissibilité
+###### Art. 10 Transmissibilité
 
 L’autorisation est transmissible.
-Art. 11
 
-Notification en cas de non-mise sur le marché ou d’arrêt
-de la distribution
+###### Art. 11 Notification en cas de non-mise sur le marché ou d’arrêt de la distribution
 
-1 Si un médicament n’est pas mis sur le marché dans l’année suivant l’octroi de
+<sup>1</sup> Si un médicament n’est pas mis sur le marché dans l’année suivant l’octroi de l’autorisation, le titulaire de l’autorisation le notifie à Swissmedic dans les 30 jours après écoulement de ladite année.
 
-l’autorisation, le titulaire de l’autorisation le notifie à Swissmedic dans les 30 jours
-après écoulement de ladite année.
-2 Si un médicament n’est plus distribué ou si sa distribution est interrompue plus
+<sup>2</sup> Si un médicament n’est plus distribué ou si sa distribution est interrompue plus d’une année, le titulaire de l’autorisation le notifie à Swissmedic. Il procède à la notification au moins deux mois à l’avance, à moins que l’arrêt ou l’interruption de la distribution résulte de circonstances dont il ne pouvait prévoir la survenance à temps.
 
-d’une année, le titulaire de l’autorisation le notifie à Swissmedic. Il procède à la
-notification au moins deux mois à l’avance, à moins que l’arrêt ou l’interruption de
-la distribution résulte de circonstances dont il ne pouvait prévoir la survenance à
-temps.
-3 Si un médicament autorisé pour un usage pédiatrique bénéficiant d’une protection
+<sup>3</sup> Si un médicament autorisé pour un usage pédiatrique bénéficiant d’une protection selon l’art. 11*b*, al. 3 ou 4, LPTh ou selon les art. 140*n* ou 140*t* de la loi du 25 juin 1954 sur les brevets[^12] n’est plus distribué, le titulaire de l’autorisation le notifie à Swissmedic. Il procède à la notification au moins trois mois à l’avance, à moins que l’arrêt de la distribution résulte de circonstances dont il ne pouvait prévoir la survenance à temps.
 
-selon l’art. 11b, al. 3 ou 4, LPTh ou selon les art. 140n ou 140t de la loi du 25 juin
-1954 sur les brevets12 n’est plus distribué, le titulaire de l’autorisation le notifie à
-Swissmedic. Il procède à la notification au moins trois mois à l’avance, à moins que
+<sup>4</sup> Si un médicament visé à l’al. 1 est mis sur le marché ultérieurement ou si sa distribution reprend après une interruption, le titulaire de l’autorisation le notifie à Swissmedic dans les 30 jours.
 
-10
-11
-12
+<sup>5</sup> Swissmedic publie les notifications visées aux al. 2 à 4. S’agissant d’un arrêt de distribution selon l’al. 3, il précise que la documentation relative à l’autorisation du médicament pour l’utilisation pédiatrique peut être obtenue gratuitement auprès du titulaire de l’autorisation.
 
-RS 814.911
-RS 451.61
-RS 232.14
+###### Art. 12 Renouvellement de l’autorisation de mise sur le marché
 
-5
+<sup>1</sup> La demande de renouvellement de l’autorisation doit être déposée avec les documents requis au moins six mois avant la date d’expiration.
 
-812.212.21
+<sup>2</sup> Swissmedic peut fixer un délai de dépôt différent dans la décision d’autorisation, en particulier pour les médicaments faisant l’objet d’une surveillance supplémentaire.
 
-Substances thérapeutiques
+###### Art. 13 Révocation et suspension
 
-l’arrêt de la distribution résulte de circonstances dont il ne pouvait prévoir la survenance à temps.
-4 Si un médicament visé à l’al. 1 est mis sur le marché ultérieurement ou si sa distri-
+<sup>1</sup> Swissmedic révoque ou suspend l’autorisation de mise sur le marché lorsque les conditions fixées dans la LPTh ne sont plus remplies.
 
-bution reprend après une interruption, le titulaire de l’autorisation le notifie à
-Swissmedic dans les 30 jours.
-5 Swissmedic publie les notifications visées aux al. 2 à 4. S’agissant d’un arrêt de
+<sup>2</sup> Il révoque l’autorisation de mise sur le marché lorsqu’un médicament n’est plus distribué.
 
-distribution selon l’al. 3, il précise que la documentation relative à l’autorisation du
-médicament pour l’utilisation pédiatrique peut être obtenue gratuitement auprès du
-titulaire de l’autorisation.
-Art. 12
+<sup>3</sup> L’autorisation de mise sur le marché des médicaments qui ont été autorisés uniquement pour faire face à une situation d’urgence ou qui sont destinés exclusivement à l’exportation n’est pas révoquée à l’expiration des délais fixés à l’art. 16*a*, al. 1, LPTh.
 
-Renouvellement de l’autorisation de mise sur le marché
+<sup>4</sup> Le délai visé à l’art. 16*a*, al. 1, let. a, LPTh commence à courir le jour où l’autorisation de mise sur le marché est octroyée. Si un brevet fait obstacle à la mise sur le marché, le délai ne commence à courir qu’à l’expiration du brevet.
 
-1 La demande de renouvellement de l’autorisation doit être déposée avec les docu-
+<sup>5</sup> Le délai visé à l’art. 16*a*, al. 1, let. b, LPTh commence à courir le jour où le titulaire de l’autorisation de mise sur le marché livre le dernier emballage du dernier lot au grossiste.
 
-ments requis au moins six mois avant la date d’expiration.
-2 Swissmedic peut fixer un délai de dépôt différent dans la décision d’autorisation,
+###### Art. 14 Réexamen de l’autorisation de mise sur le marché
 
-en particulier pour les médicaments faisant l’objet d’une surveillance supplémentaire.
-Art. 13
+<sup>1</sup> Swissmedic réexamine les médicaments, en vertu de l’art. 16*c* LPTh, individuellement ou par groupes.
 
-Révocation et suspension
+<sup>2</sup>
 
-1 Swissmedic révoque ou suspend l’autorisation de mise sur le marché lorsque les
+Ce faisant, il tient compte en particulier des critères suivants:
 
-conditions fixées dans la LPTh ne sont plus remplies.
-2 Il révoque l’autorisation de mise sur le marché lorsqu’un médicament n’est plus
+- a. le champ d’application du médicament;
+- b. les risques liés au médicament;
+- c. l’évolution des connaissances techniques et scientifiques.
 
-distribué.
-3 L’autorisation de mise sur le marché des médicaments qui ont été autorisés uni-
+<sup>3</sup> Il invite chaque titulaire d’autorisation concerné à présenter les données et les documents nécessaires au réexamen. Il fixe à cet effet un délai approprié.
 
-quement pour faire face à une situation d’urgence ou qui sont destinés exclusivement à l’exportation n’est pas révoquée à l’expiration des délais fixés à l’art. 16a,
-al. 1, LPTh.
-4 Le délai visé à l’art. 16a, al. 1, let. a, LPTh commence à courir le jour où l’autorisation de mise sur le marché est octroyée. Si un brevet fait obstacle à la mise sur le
-marché, le délai ne commence à courir qu’à l’expiration du brevet.
-5 Le délai visé à l’art. 16a, al. 1, let. b, LPTh commence à courir le jour où le titulaire de l’autorisation de mise sur le marché livre le dernier emballage du dernier lot
-au grossiste.
+###### Art. 15 Mesures en cas de risque de confusion
 
-Art. 14
+Si le risque de confusion entre des médicaments ou entre des médicaments et d’autres produits thérapeutiques ayant une dénomination ou une présentation semblable est constaté après la mise sur le marché d’un médicament, Swissmedic ordonne des mesures appropriées, notamment une modification de la dénomination ou du graphisme.
 
-Réexamen de l’autorisation de mise sur le marché
+## Section 2 Médicaments et procédés autorisés à la mise sur le marché à l’étranger (art. 13 LPTh)
 
-1 Swissmedic réexamine les médicaments, en vertu de l’art. 16c LPTh, individuel-
+###### Art. 16 Principe
 
-lement ou par groupes.
-2 Ce faisant, il tient compte en particulier des critères suivants:
+<sup>1</sup>
 
-6
+Si le requérant dépose une demande d’autorisation de mise sur le marché ou de modification d’une autorisation pour un médicament ou un procédé pour lequel l’autorisation a déjà été délivrée dans un pays ayant institué un contrôle des médicaments équivalent, Swissmedic prend en considération les résultats des examens effectués en vue de l’autorisation, lorsque les exigences suivantes sont remplies:
 
-a.
+- a. les documents présentés, tirés des documents utilisés pour la procédure à l’étranger, y compris toutes les notifications de modification, ont moins de cinq ans et correspondent à l’état de l’autorisation de mise sur le marché à l’étranger;
+- b. la demande est accompagnée des expertises effectuées à l’étranger dans le cadre de procédures d’autorisation de mise sur le marché, y compris les résultats des examens afférents;
+- c. les documents contiennent toutes les données requises pour la Suisse, notamment concernant l’information sur le médicament et l’étiquetage;
+- d. les documents sont disponibles dans une langue officielle, en anglais, ou ont été traduits dans l’une de ces langues; si une traduction est nécessaire, le requérant confirme l’exactitude de la traduction.
 
-le champ d’application du médicament;
+<sup>2</sup> Les documents mentionnés à l’al. 1, let. a, peuvent légèrement différer des documents étrangers, pour autant que ces modifications soient dûment motivées. Une autre dénomination du médicament, un emballage de taille différente ou un autre emballage secondaire sont notamment considérés comme des différences mineures.
 
-b.
+<sup>3</sup> Si une autorisation de mise sur le marché a été délivrée dans un état membre de l’UE ou de l’AELE, Swissmedic peut approuver, pour la mise sur le marché du médicament en Suisse, la forme de l’information sur le médicament valide dans l’état membre; les art. 26 à 29 sont réservés.
 
-les risques liés au médicament;
+<sup>4</sup> Swissmedic publie une liste des pays ayant institué un contrôle des médicaments équivalent.
 
-c.
+###### Art. 17 Examen des procédés, des médicaments contenant des principes actifs connus et des biosimilaires
 
-l’évolution des connaissances techniques et scientifiques.
+<sup>1</sup>
 
-812.212.21
+Swissmedic n’effectue pas de propre examen scientifique pour les demandes suivantes:
 
-Médicaments. O
+- a. demande d’autorisation de mise sur le marché pour un procédé ou un médicament contenant des principes actifs connus qui a déjà été autorisé dans un pays ayant institué un contrôle des médicaments équivalent;
+- b. demande d’autorisation de mise sur le marché pour un biosimilaire qui a déjà été autorisé par la Commission européenne ou par l’Agence américaine des produits alimentaires et médicamenteux (*United States Food and Drug Administration*).
 
-3 Il invite chaque titulaire d’autorisation concerné à présenter les données et les
+<sup>2</sup>
 
-documents nécessaires au réexamen. Il fixe à cet effet un délai approprié.
-Art. 15
+Il procède à un examen scientifique:
 
-Mesures en cas de risque de confusion
+- a. lorsque le procédé ou le médicament a fait l’objet d’une procédure d’autorisation dans deux pays ou plus ayant institué un contrôle des médicaments équivalent et que les décisions des autorités de ces états se contredisent;
+- b. lorsque la décision d’autorisation étrangère suscite des réserves sérieuses compte tenu des examens précédents de Swissmedic, de nouvelles connaissances publiées dans la littérature spécialisée ou d’informations obtenues dans le cadre de la collaboration avec d’autres autorités de contrôle des médicaments.
 
-Si le risque de confusion entre des médicaments ou entre des médicaments et
-d’autres produits thérapeutiques ayant une dénomination ou une présentation semblable est constaté après la mise sur le marché d’un médicament, Swissmedic ordonne des mesures appropriées, notamment une modification de la dénomination ou
-du graphisme.
+<sup>3</sup> L’examen scientifique visé à l’al. 2 se limite aux points douteux.
 
-Section 2
-Médicaments et procédés autorisés à la mise sur le marché à l’étranger
-(art. 13 LPTh)
-Art. 16
+###### Art. 18 Examen des médicaments contenant de nouveaux principes actifs et des extensions de leurs indications
 
-Principe
+<sup>1</sup> Swissmedic soumet à un examen scientifique complet les demandes d’autorisation de mise sur le marché d’un médicament contenant un nouveau principe actif ainsi que les demandes portant sur l’extension de l’indication d’un tel médicament.
 
-1 Si le requérant dépose une demande d’autorisation de mise sur le marché ou de
+<sup>2</sup> Se fondant sur les résultats d’examens faits à l’étranger, il peut, sur demande ou d’office, limiter son examen de façon appropriée dans les cas justifiés.
 
-modification d’une autorisation pour un médicament ou un procédé pour lequel
-l’autorisation a déjà été délivrée dans un pays ayant institué un contrôle des médicaments équivalent, Swissmedic prend en considération les résultats des examens
-effectués en vue de l’autorisation, lorsque les exigences suivantes sont remplies:
-a.
+###### Art. 19 Prise en compte d’une autorisation de mise sur le marché conditionnelle accordée à un médicament à l’étranger
 
-les documents présentés, tirés des documents utilisés pour la procédure à
-l’étranger, y compris toutes les notifications de modification, ont moins de
-cinq ans et correspondent à l’état de l’autorisation de mise sur le marché à
-l’étranger;
+<sup>1</sup> Lorsque la demande d’autorisation de mise sur le marché concerne un médicament qui a obtenu, dans un pays ayant institué un contrôle des médicaments équivalent, une autorisation de mise sur le marché conditionnelle assortie de charges spécifiques en raison de données encore incomplètes sur la qualité, la sécurité ou l’efficacité, le résultat de l’examen effectué par l’autorité étrangère n’est pris en compte que pour octroyer une autorisation à durée limitée selon l’art. 9*a* LPTh.
 
-b.
+<sup>2</sup> Toutes les données fournies postérieurement et tous les résultats des examens de l’autorité étrangère se rapportant au respect des charges spécifiques attachées à l’autorisation doivent être remis sans délai à Swissmedic.
 
-la demande est accompagnée des expertises effectuées à l’étranger dans le
-cadre de procédures d’autorisation de mise sur le marché, y compris les résultats des examens afférents;
+###### Art. 20 Procédures parallèles en Suisse et à l’étranger
 
-c.
+<sup>1</sup> Si l’Agence européenne des médicaments (EMA) adresse une recommandation à la Commission européenne ou si une autorisation de mise sur le marché est délivrée dans un pays ayant institué un contrôle des médicaments équivalent alors qu’une procédure d’autorisation de mise sur le marché est en cours en Suisse pour le même médicament ou procédé, Swissmedic applique sur demande les art. 16 à 19 par analogie.
 
-les documents contiennent toutes les données requises pour la Suisse, notamment concernant l’information sur le médicament et l’étiquetage;
+<sup>2</sup> Il poursuit son examen scientifique si, compte tenu de ses examens précédents, des réserves sérieuses subsistent quant aux résultats des examens faits par l’autorité étrangère.
 
-d.
+## Section 3 Modifications de l’autorisation de mise sur le marché
 
-les documents sont disponibles dans une langue officielle, en anglais, ou ont
-été traduits dans l’une de ces langues; si une traduction est nécessaire, le requérant confirme l’exactitude de la traduction.
+###### Art. 21 Modifications mineures soumises à notification a posteriori
 
-2 Les documents mentionnés à l’al. 1, let. a, peuvent légèrement différer des docu-
+<sup>1</sup> Le titulaire de l’autorisation est tenu de notifier par écrit à Swissmedic toute modification mineure dont les répercussions sur la qualité, la sécurité ou l’efficacité du médicament concerné sont minimales ou nulles; il dispose à cet effet d’un délai de douze mois à compter de la mise en œuvre de la modification.
 
-ments étrangers, pour autant que ces modifications soient dûment motivées. Une
-autre dénomination du médicament, un emballage de taille différente ou un autre
-emballage secondaire sont notamment considérés comme des différences mineures.
-3 Si une autorisation de mise sur le marché a été délivrée dans un État membre de
+<sup>2</sup> De telles modifications doivent être notifiées immédiatement dès leur mise en œuvre par écrit à Swissmedic lorsque cela est nécessaire pour la surveillance continue du médicament.
 
-l’UE ou de l’AELE, Swissmedic peut approuver, pour la mise sur le marché du
-médicament en Suisse, la forme de l’information sur le médicament valide dans
-l’État membre; les art. 26 à 29 sont réservés.
-4 Swissmedic publie une liste des pays ayant institué un contrôle des médicaments
-équivalent.
+###### Art. 22 Modifications mineures soumises à notification préalable
 
-7
+<sup>1</sup> Le titulaire de l’autorisation est tenu de notifier par écrit à Swissmedic toute modification qui ne constitue ni une modification visée à l’art. 21 ou 23 ni une extension de l’autorisation de mise sur le marché, avant la mise en œuvre de la modification.
 
-812.212.21
+<sup>2</sup> Si Swissmedic ne forme aucune objection dans les 60 jours suivant la réception d’une notification valable et des documents complets, la modification est réputée acceptée dès le jour qui suit l’expiration de ce délai. Si Swissmedic forme des objections à la modification avant l’expiration de ce délai, le titulaire de l’autorisation dispose de 30 jours pour lui fournir les documents permettant de lever les objections ou pour lui soumettre une nouvelle notification tenant dûment compte des objections. Si ce dernier ne le fait pas, la modification est réputée rejetée.
 
-Substances thérapeutiques
+<sup>3</sup> L’al. 2 ne s’applique pas lorsque la notification d’une modification selon l’al. 1 est déposée en même temps qu’une demande d’approbation d’une modification majeure ou qu’une demande d’extension de l’autorisation de mise sur le marché.
 
-Art. 17
+###### Art. 23 Modifications majeures
 
-Examen des procédés, des médicaments contenant
-des principes actifs connus et des biosimilaires
+Les modifications d’un médicament qui sont susceptibles d’avoir des répercussions significatives sur sa qualité, sa sécurité ou son efficacité et qui ne constituent pas une extension de l’autorisation de mise sur le marché doivent être approuvées par Swissmedic avant leur mise en œuvre.
 
-1 Swissmedic
+###### Art. 24 Extension de l’autorisation de mise sur le marché
 
-n’effectue pas de propre examen scientifique pour les demandes
+Les modifications d’un médicament qui sont classées comme une extension de l’autorisation de mise sur le marché doivent faire l’objet d’une nouvelle procédure d’autorisation de mise sur le marché.
 
-suivantes:
-a.
+###### Art. 25 Classification des modifications et procédures
 
-demande d’autorisation de mise sur le marché pour un procédé ou un médicament contenant des principes actifs connus qui a déjà été autorisé dans un
-pays ayant institué un contrôle des médicaments équivalent;
+<sup>1</sup> Swissmedic établit une classification des modifications par catégories et précise les modalités des procédures prévues aux art. 21 à 24 ainsi que la documentation requise. Ce faisant, il tient compte des normes et directives reconnues sur le plan international, notamment le règlement (CE) n<sup>o</sup> 1234/2008[^13] et les lignes directrices de la Commission européenne fondées sur ce règlement.
 
-b.
+<sup>2</sup> Il définit comment une demande peut porter sur plusieurs modifications.
 
-demande d’autorisation de mise sur le marché pour un biosimilaire qui a déjà été autorisé par la Commission européenne ou par l’Agence américaine
-des produits alimentaires et médicamenteux (United States Food and Drug
-Administration).
+## Section 4 Étiquetage et information sur le médicament
 
-2 Il procède à un examen scientifique:
+###### Art. 26 Langues de rédaction
 
-a.
+<sup>1</sup> Les textes et les données figurant sur le récipient et le matériel d’emballage doivent être rédigés dans deux langues officielles au moins.
 
-lorsque le procédé ou le médicament a fait l’objet d’une procédure d’autorisation dans deux pays ou plus ayant institué un contrôle des médicaments
-équivalent et que les décisions des autorités de ces États se contredisent;
+<sup>2</sup> L’information destinée aux professionnels sur les médicaments à usage humain ou vétérinaire et leur notice d’emballage doivent être rédigées dans les trois langues officielles.
 
-b.
+<sup>3</sup> La composition du médicament peut aussi être indiquée en latin ou à l’aide de désignations internationales usuelles, comme les dénominations communes internationales de l’Organisation mondiale de la santé, sur le récipient, sur le matériel d’emballage et sur l’information destinée aux professionnels.
 
-lorsque la décision d’autorisation étrangère suscite des réserves sérieuses
-compte tenu des examens précédents de Swissmedic, de nouvelles connaissances publiées dans la littérature spécialisée ou d’informations obtenues
-dans le cadre de la collaboration avec d’autres autorités de contrôle des médicaments.
+<sup>4</sup> Pour les médicaments exclusivement destinés à être administrés dans les hôpitaux et étiquetés en conséquence, les indications visées aux al. 1 et 2 peuvent être rédigées dans une seule langue officielle ou en anglais. Le titulaire de l’autorisation s’assure que l’utilisateur peut recevoir des informations complémentaires dans la langue officielle de son choix.
 
-3 L’examen scientifique visé à l’al. 2 se limite aux points douteux.
+###### Art. 27 Déclaration des OGM
 
-Art. 18
+<sup>1</sup> Les médicaments qui sont des OGM ou qui en contiennent doivent être désignés comme tels.
 
-Examen des médicaments contenant de nouveaux principes actifs
-et des extensions de leurs indications
+<sup>2</sup> Le récipient destiné à la remise, l’emballage extérieur et la notice d’emballage doivent porter la mention «contient du X génétiquement modifié» ou «produit à partir de X génétiquement modifié». Le type d’OGM et la modification génétique doivent être indiqués dans l’information destinée aux professionnels.
 
-1 Swissmedic soumet à un examen scientifique complet les demandes d’autorisation
+<sup>3</sup> L’étiquetage des principes actifs et des excipients obtenus à partir d’OGM est régi, par analogie, par les dispositions concernant l’étiquetage fixées dans la législation sur les denrées alimentaires génétiquement modifiées.
 
-de mise sur le marché d’un médicament contenant un nouveau principe actif ainsi
-que les demandes portant sur l’extension de l’indication d’un tel médicament.
-2 Se fondant sur les résultats d’examens faits à l’étranger, il peut, sur demande ou
+###### Art. 28 Adaptation de l’information sur le médicament
 
-d’office, limiter son examen de façon appropriée dans les cas justifiés.
-Art. 19
+Le titulaire de l’autorisation est tenu d’adapter l’information sur le médicament, en permanence et spontanément, à l’état des connaissances scientifiques et techniques ainsi qu’aux nouveaux événements et évaluations. Les art. 21 à 24 s’appliquent.
 
-Prise en compte d’une autorisation de mise sur le marché
-conditionnelle accordée à un médicament à l’étranger
+###### Art. 29 Moment de la publication de l’information sur le médicament
 
-1 Lorsque la demande d’autorisation de mise sur le marché concerne un médicament
+Le titulaire de l’autorisation de mise sur le marché d’un médicament à usage humain ou vétérinaire est tenu de livrer à l’institution visée à l’art. 67, al. 3, LPTh le contenu, prescrit par la loi, des informations sur le médicament dans les formes prévues au plus tard lors de la première mise sur le marché de la préparation.
 
-qui a obtenu, dans un pays ayant institué un contrôle des médicaments équivalent,
-une autorisation de mise sur le marché conditionnelle assortie de charges spécifiques
-en raison de données encore incomplètes sur la qualité, la sécurité ou l’efficacité, le
-résultat de l’examen effectué par l’autorité étrangère n’est pris en compte que pour
-octroyer une autorisation à durée limitée selon l’art. 9a LPTh.
-2 Toutes les données fournies postérieurement et tous les résultats des examens de
+## Section 5 Autorisation d’un médicament très proche d’un médicament autorisé (art. 12 LPTh)
 
-l’autorité étrangère se rapportant au respect des charges spécifiques attachées à
-l’autorisation doivent être remis sans délai à Swissmedic.
+###### Art. 30
 
-8
+<sup>1</sup>
 
-812.212.21
+La demande d’autorisation de mise sur le marché d’un médicament qui est très proche d’un médicament déjà autorisé et qui est destiné au même emploi peut se référer aux résultats des essais pharmacologiques, toxicologiques et cliniques du médicament déjà autorisé pour autant:
 
-Médicaments. O
+- a. que le titulaire de l’autorisation du médicament déjà autorisé y consente par écrit, ou
+- b. que la période d’exclusivité des données ait expiré.
 
-Art. 20
+<sup>2</sup>
 
-Procédures parallèles en Suisse et à l’étranger
+Si une nouvelle indication, un nouveau mode d’administration, une nouvelle forme pharmaceutique, un nouveau dosage, une nouvelle recommandation de dosage ou l’application à une nouvelle espèce animale a été autorisée pour le médicament déjà autorisé, la demande visée à l’al. 1 peut se référer aux résultats des essais correspondants, pour autant:
 
-1 Si l’Agence européenne des médicaments (EMA) adresse une recommandation à la
+- a. que le titulaire de l’autorisation du médicament déjà autorisé y consente par écrit, ou
+- b. que la période d’exclusivité des données octroyée pour la modification de l’autorisation ait expiré.
 
-Commission européenne ou si une autorisation de mise sur le marché est délivrée
-dans un pays ayant institué un contrôle des médicaments équivalent alors qu’une
-procédure d’autorisation de mise sur le marché est en cours en Suisse pour le même
-médicament ou procédé, Swissmedic applique sur demande les art. 16 à 19 par
-analogie.
-2 Il poursuit son examen scientifique si, compte tenu de ses examens précédents, des
+<sup>3</sup> Sur demande, Swissmedic fixe à dix ans l’exclusivité des données visée à l’al. 2, let. b, pour une nouvelle indication si celle-ci permet d’escompter un bénéfice clinique important par rapport aux thérapies existantes et qu’elle s’appuie sur des essais cliniques approfondis.
 
-réserves sérieuses subsistent quant aux résultats des examens faits par l’autorité
-étrangère.
+<sup>4</sup> L’exclusivité des données prévue à l’art. 11*b*, al. 3, LPTh est octroyée uniquement si les études présentées sont conformes au plan d’investigation pédiatrique visé à l’art. 54*a* LPTh.
 
-Section 3
+<sup>5</sup> L’exclusivité des données est octroyée avec l’autorisation de mise sur le marché et fait l’objet d’une publication.
 
-Modifications de l’autorisation de mise sur le marché
+<sup>6</sup> Swissmedic n’entre pas en matière sur les demandes d’autorisation d’un médicament visées à l’art. 12 LTPh qui sont présentées plus de deux ans avant l’expiration de l’exclusivité des données sans le consentement écrit du titulaire de l’autorisation du médicament déjà autorisé.
 
-Art. 21
+## Section 6 Autorisation de procédés
 
-Modifications mineures soumises à notification a posteriori
+###### Art. 31 Procédés pour l’inactivation ou l’élimination d’agents pathogènes
 
-1 Le titulaire de l’autorisation est tenu de notifier par écrit à Swissmedic toute modi-
+<sup>1</sup> Les procédés de traitement de sang ou de produits sanguins labiles visant l’inactivation ou l’élimination de certains agents pathogènes ne peuvent être mis sur le marché ou utilisés que s’ils ont été autorisés par Swissmedic.
 
-fication mineure dont les répercussions sur la qualité, la sécurité ou l’efficacité du
-médicament concerné sont minimales ou nulles; il dispose à cet effet d’un délai de
-douze mois à compter de la mise en œuvre de la modification.
-2 De telles modifications doivent être notifiées immédiatement dès leur mise en
+<sup>2</sup> Swissmedic délivre l’autorisation si le requérant démontre que le procédé inactive ou élimine les agents pathogènes et que ni l’efficacité, ni la sécurité, ni la qualité du produit n’en sont affectées.
 
-œuvre par écrit à Swissmedic lorsque cela est nécessaire pour la surveillance continue du médicament.
-Art. 22
+<sup>3</sup> Toute modification apportée au procédé doit être soumise au préalable à l’approbation de Swissmedic.
 
-Modifications mineures soumises à notification préalable
+###### Art. 32 Procédés pour la fabrication de transplants non standardisés
 
-1 Le titulaire de l’autorisation est tenu de notifier par écrit à Swissmedic toute modi-
+Les transplants non standardisés dont le procédé de fabrication peut être standardisé ne peuvent être mis sur le marché que si le procédé a été autorisé par Swissmedic.
 
-fication qui ne constitue ni une modification visée à l’art. 21 ou 23 ni une extension
-de l’autorisation de mise sur le marché, avant la mise en œuvre de la modification.
-2 Si Swissmedic ne forme aucune objection dans les 60 jours suivant la réception
+###### Art. 33 Procédés pour la fabrication de médicaments non standardisés
 
-d’une notification valable et des documents complets, la modification est réputée
-acceptée dès le jour qui suit l’expiration de ce délai. Si Swissmedic forme des objections à la modification avant l’expiration de ce délai, le titulaire de l’autorisation
-dispose de 30 jours pour lui fournir les documents permettant de lever les objections
-ou pour lui soumettre une nouvelle notification tenant dûment compte des objections. Si ce dernier ne le fait pas, la modification est réputée rejetée.
-3 L’al. 2 ne s’applique pas lorsque la notification d’une modification selon l’al. 1 est
+<sup>1</sup> Les médicaments non standardisés dont le procédé de fabrication peut être standardisé et qui présentent un risque élevé en raison de leur indication, composition, dosage ou mode d’administration, ou parce que leur sécurité et leur efficacité ne sont pas suffisamment étayées dans les publications scientifiques, ne peuvent être mis sur le marché que si leur procédé de fabrication a été autorisé par Swissmedic.
 
-déposée en même temps qu’une demande d’approbation d’une modification majeure
-ou qu’une demande d’extension de l’autorisation de mise sur le marché.
-Art. 23
+<sup>2</sup> Après consultation des cantons, Swissmedic désigne les médicaments ou groupes de médicaments qui requièrent une autorisation au sens de l’al. 1 et adapte régulièrement cette liste en fonction de l’état des connaissances scientifiques et techniques. Il peut assortir les adaptations de la liste de dispositions transitoires.
 
-Modifications majeures
+<sup>3</sup> Si la liste prévue à l’al. 2 ne correspond plus aux connaissances ou évolutions récentes et si des mesures urgentes sont requises pour protéger la santé, il peut donner les instructions nécessaires aux autorités cantonales d’exécution, après consultation préalable, en attendant l’adaptation de la liste. Ces instructions sont publiées sur Internet.
 
-Les modifications d’un médicament qui sont susceptibles d’avoir des répercussions
-significatives sur sa qualité, sa sécurité ou son efficacité et qui ne constituent pas une
-extension de l’autorisation de mise sur le marché doivent être approuvées par
-Swissmedic avant leur mise en œuvre.
-9
+###### Art. 34 Droit applicable
 
-812.212.21
-Art. 24
+Les dispositions relatives à l’autorisation de mise sur le marché des médicaments prêts à l’emploi s’appliquent par analogie à l’autorisation des procédés visés aux art. 31 à 33.
 
-Substances thérapeutiques
+## Section 7 Médicaments dispensés de l’autorisation (art. 9, al. 2<sup>quater</sup>, LPTh)
 
-Extension de l’autorisation de mise sur le marché
+###### Art. 35 Restrictions à la remise
 
-Les modifications d’un médicament qui sont classées comme une extension de
-l’autorisation de mise sur le marché doivent faire l’objet d’une nouvelle procédure
-d’autorisation de mise sur le marché.
-Art. 25
+<sup>1</sup> Les médicaments au sens de l’art. 9, al. 2, let. b à c<sup>bis</sup>, LPTh ne peuvent être remis qu’à la clientèle de l’établissement.
 
-Classification des modifications et procédures
+<sup>2</sup> Par clientèle de l’établissement, on entend les clients d’une officine publique, d’une droguerie ou d’un autre établissement titulaire d’une autorisation cantonale de commerce de détail, qui acquièrent des médicaments pour leur propre usage ou pour les administrer à des tiers ou à des animaux.
 
-1 Swissmedic établit une classification des modifications par catégories et précise les
+<sup>3</sup>
 
-modalités des procédures prévues aux art. 21 à 24 ainsi que la documentation requise. Ce faisant, il tient compte des normes et directives reconnues sur le plan
-international, notamment le règlement (CE) no 1234/200813 et les lignes directrices
-de la Commission européenne fondées sur ce règlement.
-2 Il définit comment une demande peut porter sur plusieurs modifications.
+En milieu hospitalier, dans les cliniques et dans les autres établissements médicaux où la responsabilité pharmaceutique est confiée à un seul spécialiste, la clientèle de l’établissement est composée des personnes suivantes:
 
-Section 4
+- a. les patients en soins stationnaires au sein de l’établissement;
+- b. les patients en soins ambulatoires qui font appel aux connaissances et équipements spécifiques de l’établissement.
 
-Étiquetage et information sur le médicament
+<sup>4</sup> Les patients en soins stationnaires peuvent recevoir un premier approvisionnement en médicaments à la sortie de l’établissement pour leurs besoins immédiats.
 
-Art. 26
+###### Art. 36 Restrictions quantitatives
 
-Langues de rédaction
+<sup>1</sup> Les médicaments visés à l’art. 9, al. 2, let. a à c<sup>bis</sup>, LPTh ne peuvent être fabriqués ou stockés qu’en quantité limitée par année civile, correspondant aux besoins usuels de l’établissement pour une année, à moins que les données relatives à leur stabilité justifient une plus longue période de stockage.
 
-1 Les textes et les données figurant sur le récipient et le matériel d’emballage doivent
+<sup>2</sup> Les établissements chargés de la fabrication de médicaments à façon au sens de l’art. 9, al. 2<sup>bis</sup>, LPTh ne peuvent fabriquer un médicament visé à l’art. 9, al. 2, let. a à c, LPTh qu’en quantité limitée par année civile, correspondant au plus à 3000 emballages prêts à être remis contenant au maximum 90 000 doses individuelles, par formes pharmaceutiques et par dosages. Un établissement habilité à remettre des médicaments ne peut faire fabriquer à façon les quantités maximales des médicament visés qu’une fois par année civile.
 
-être rédigés dans deux langues officielles au moins.
-2 L’information destinée aux professionnels sur les médicaments à usage humain ou
+<sup>3</sup> La restriction visée à l’al. 2 ne s’applique pas lorsqu’aucun médicament de substitution équivalent autorisé en Suisse ou dans un pays ayant institué un contrôle des médicaments équivalent n’est disponible.
 
-vétérinaire et leur notice d’emballage doivent être rédigées dans les trois langues
-officielles.
-3 La composition du médicament peut aussi être indiquée en latin ou à l’aide de
+###### Art. 37 Principes actifs admis
 
-désignations internationales usuelles, comme les dénominations communes internationales de l’Organisation mondiale de la santé, sur le récipient, sur le matériel
-d’emballage et sur l’information destinée aux professionnels.
-4 Pour les médicaments exclusivement destinés à être administrés dans les hôpitaux
+<sup>1</sup>
 
-et étiquetés en conséquence, les indications visées aux al. 1 et 2 peuvent être rédigées dans une seule langue officielle ou en anglais. Le titulaire de l’autorisation
-s’assure que l’utilisateur peut recevoir des informations complémentaires dans la
-langue officielle de son choix.
-Art. 27
+Seuls les principes actifs qui répondent au moins à une des conditions suivantes peuvent être utilisés pour la fabrication des médicaments non soumis à autorisation visés à l’art. 9, al. 2, let. a à c<sup>bis</sup>, 2<sup>bis</sup> et 2<sup>ter</sup>, LPTh:
 
-Déclaration des OGM
+- a. ils sont contenus dans un médicament autorisé par Swissmedic ou dans un pays ayant institué un contrôle des médicaments équivalent;
+- b. ils sont mentionnés dans la liste édictée par Swissmedic relative à la médecine asiatique traditionnelle et sont utilisés dans le respect des restrictions prévues dans cette liste;
+- c. ils sont mentionnés dans la liste édictée par Swissmedic relative à la médecine homéopathique et à la médecine anthroposophique et sont utilisés dans le respect des restrictions prévues dans cette liste;
+- d. ils sont mentionnés dans la Pharmacopée, ou dans une autre pharmacopée ou dans un autre formulaire pharmaceutique reconnus par Swissmedic;
+- e. ils sont utilisés comme produit radiopharmaceutique et figurent à l’annexe 1;
+- f. ils sont utilisés comme antidote ou antivenin.
 
-1 Les médicaments qui sont des OGM ou qui en contiennent doivent être désignés
+<sup>2</sup>
 
-comme tels.
-2 Le récipient destiné à la remise, l’emballage extérieur et la notice d’emballage
+Dans des cas exceptionnels justifiés, des principes actifs ne répondant pas aux conditions mentionnées à l’al. 1 peuvent aussi être utilisés pour la fabrication des médicaments visés à l’art. 9, al. 2, let. a, LPTh dans le respect des règles reconnues des sciences médicales et pharmaceutiques:
 
-doivent porter la mention «contient du X génétiquement modifié» ou «produit à
+- a. s’ils ne sont pas utilisés comme produits radiopharmaceutiques;
+- b. si le médicament est destiné au diagnostic, à la prévention ou au traitement d’une maladie grave, entraînant une invalidité ou mettant en danger la vie du patient;
+- c. si aucun médicament de substitution et équivalent n’est disponible;
+- d. si l’utilisation envisagée permet d’escompter un grand bénéfice thérapeutique, et
+- e. si une analyse des risques documentée justifie l’utilisation envisagée.
 
-13
+<sup>3</sup> Les cantons tiennent et publient une liste des médicaments visés à l’al. 2 mentionnant les principes actifs utilisés et les indications concernées.
 
-10
+###### Art. 38 Produits radiopharmaceutiques
 
-Règlement (CE) no 1234/2008 de la Commission du 24 novembre 2008 concernant
-l’examen des modifications des termes d’une autorisation de mise sur le marché de médicaments à usage humain et de médicaments vétérinaires; JO L 334 du 12.12.2008, p. 7;
-modifié par le règlement (EU) no 712/2012, JO L 209 du 4.8.2012, p. 4.
+Pour la fabrication de produits radiopharmaceutiques selon l’art. 9, al. 2, let. a à c<sup>bis</sup>, et 2<sup>bis</sup>, LPTh, les services de radiopharmacie des hôpitaux sont considérés comme des pharmacies d’hôpital au sens de l’art. 4, al. 1, let. j, LPTh.
 
-812.212.21
+###### Art. 39 Textes et données sur les récipients et le matériel d’emballage
 
-Médicaments. O
+<sup>1</sup>
 
-partir de X génétiquement modifié». Le type d’OGM et la modification génétique
-doivent être indiqués dans l’information destinée aux professionnels.
-3 L’étiquetage des principes actifs et des excipients obtenus à partir d’OGM est régi,
+Les mentions suivantes doivent figurer, en caractères d’une taille d’au moins 7 points, sur les récipients et les emballages des médicaments non soumis à autorisation visés à l’art. 9, al. 2, let. a à c<sup>bis</sup>, LPTh et destinés à être remis ou utilisés:
 
-par analogie, par les dispositions concernant l’étiquetage fixées dans la législation
-sur les denrées alimentaires génétiquement modifiées.
-Art. 28
+- a. médicaments visés à l’art. 9, al. 2, let. a, LPTh: «formule magistrale»;
+- b. médicaments visés à l’art. 9, al. 2, let. b, LPTh: «formule officinale»;
+- c. médicaments visés à l’art. 9, al. 2, let. c, LPTh: «formule propre»;
+- d. médicaments visés à l’art. 9, al. 2, let. c<sup>bis</sup>, LPTh: «formule hospitalière».
+- [tab] <sup>2</sup> Les autres textes et données ainsi que leurs aspects formels sont régis par la Pharmacopée.
 
-Adaptation de l’information sur le médicament
+# Chapitre 3 Catégories de remise et remise
 
-Le titulaire de l’autorisation est tenu d’adapter l’information sur le médicament, en
-permanence et spontanément, à l’état des connaissances scientifiques et techniques
-ainsi qu’aux nouveaux événements et évaluations. Les art. 21 à 24 s’appliquent.
-Art. 29
+## Section 1 Classification des médicaments par catégories de remise
 
-Moment de la publication de l’information sur le médicament
+###### Art. 40
 
-Le titulaire de l’autorisation de mise sur le marché d’un médicament à usage humain
-ou vétérinaire est tenu de livrer à l’institution visée à l’art. 67, al. 3, LPTh le contenu, prescrit par la loi, des informations sur le médicament dans les formes prévues
-au plus tard lors de la première mise sur le marché de la préparation.
+<sup>1</sup> Lorsqu’il octroie l’autorisation de mise sur le marché, Swissmedic précise la catégorie de remise du médicament.
 
-Section 5
-Autorisation d’un médicament très proche d’un médicament autorisé
-(art. 12 LPTh)
-Art. 30
-1 La demande d’autorisation de mise sur le marché d’un médicament qui est très
+<sup>2</sup>
 
-proche d’un médicament déjà autorisé et qui est destiné au même emploi peut se
-référer aux résultats des essais pharmacologiques, toxicologiques et cliniques du
-médicament déjà autorisé pour autant:
-a.
+Pour la classification dans une catégorie de remise, il tient compte en particulier des aspects suivants:
 
-que le titulaire de l’autorisation du médicament déjà autorisé y consente par
-écrit, ou
+- a. l’effet pharmacologique;
+- b. la toxicité aiguë et chronique;
+- c. les expériences cliniques, en particulier en relation avec la sécurité et les effets indésirables;
+- d. le champ d’application;
+- e. le risque d’usage abusif;
+- f. les compétences professionnelles que doivent posséder les médecins et les pharmaciens, pour des raisons de sécurité, pour le choix et l’utilisation du médicament.
 
-b.
+<sup>3</sup> Il adapte la classification, d’office ou sur demande, en fonction de l’état des connaissances scientifiques et techniques.
 
-que la période d’exclusivité des données ait expiré.
+<sup>4</sup> Il publie sur son site Internet la liste des principes actifs contenus dans les médicaments qu’il a autorisés. Cette liste répertorie également la catégorie de remise des médicaments.
 
-2 Si une nouvelle indication, un nouveau mode d’administration, une nouvelle forme
+<sup>5</sup> Les stupéfiants et les substances psychotropes sont soumis aux dispositions particulières de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants[^14].
 
-pharmaceutique, un nouveau dosage, une nouvelle recommandation de dosage ou
-l’application à une nouvelle espèce animale a été autorisée pour le médicament déjà
-autorisé, la demande visée à l’al. 1 peut se référer aux résultats des essais correspondants, pour autant:
-a.
+## Section 2 Catégories de médicaments soumis à ordonnance
 
-que le titulaire de l’autorisation du médicament déjà autorisé y consente par
-écrit, ou
+###### Art. 41 Remise sur ordonnance médicale ou vétérinaire non renouvelable
 
-b.
+Un médicament est classé dans la catégorie des médicaments soumis à ordonnance non renouvelable sans l’autorisation expresse du médecin (catégorie de remise A):
 
-que la période d’exclusivité des données octroyée pour la modification de
-l’autorisation ait expiré.
+- a. si la durée du traitement est limitée et que, pour des raisons de sécurité, elle ne peut être prolongée sans ordonnance médicale ou vétérinaire;
+- b. si son usage sans diagnostic ni surveillance médicale ou vétérinaire risque d’entraîner de graves atteintes à la santé;
+- c. si, du fait d’un usage erroné, le traitement ultérieur d’affections graves risque d’être compromis de manière décisive.
 
-3 Sur demande, Swissmedic fixe à dix ans l’exclusivité des données visée à l’al. 2,
+###### Art. 42 Remise sur ordonnance médicale ou vétérinaire
 
-let. b, pour une nouvelle indication si celle-ci permet d’escompter un bénéfice cli-
+Un médicament est classé dans la catégorie des médicaments soumis à ordonnance (catégorie de remise B):
 
-11
+- a. s’il est recommandé pour lutter contre des maladies dont le traitement requiert un diagnostic ou une surveillance médicale ou vétérinaire;
+- b. s’il risque de porter une atteinte directe ou indirecte à la santé lorsqu’il est utilisé conformément à l’usage auquel il est destiné, sans diagnostic médical ou vétérinaire ni surveillance;
+- c. s’il est fréquemment utilisé de manière non conforme à l’usage auquel il est destiné et que cela risque de porter une atteinte directe ou indirecte à la santé;
+- d. s’il contient des principes actifs ou des préparations de principes actifs dont les effets et les effets indésirables doivent faire l’objet d’études approfondies;
+- e. s’il est destiné à l’administration par voie parentérale;
+- f. si sa remise requiert le conseil d’une personne exerçant une profession médicale.
 
-812.212.21
+## Section 3 Catégories de médicaments non soumis à ordonnance
 
-Substances thérapeutiques
+###### Art. 43 Remise sur conseil spécialisé
 
-nique important par rapport aux thérapies existantes et qu’elle s’appuie sur des
-essais cliniques approfondis.
-4 L’exclusivité des données prévue à l’art. 11b, al. 3, LPTh est octroyée uniquement
+<sup>1</sup>
 
-si les études présentées sont conformes au plan d’investigation pédiatrique visé à
-l’art. 54a LPTh.
-5 L’exclusivité des données est octroyée avec l’autorisation de mise sur le marché et
+Un médicament est classé dans la catégorie des médicaments remis sur conseil spécialisé (catégorie de remise D):
 
-fait l’objet d’une publication.
-6 Swissmedic n’entre pas en matière sur les demandes d’autorisation d’un médica-
+- a. s’il ne tombe pas dans les catégories A ou B, et
+- b. si sa remise ou son utilisation requiert un conseil spécialisé.
 
-ment visées à l’art. 12 LTPh qui sont présentées plus de deux ans avant l’expiration
-de l’exclusivité des données sans le consentement écrit du titulaire de l’autorisation
-du médicament déjà autorisé.
+<sup>2</sup> Les médicaments classés dans cette catégorie peuvent être remis sans ordonnance médicale ou vétérinaire par les personnes habilitées en vertu de l’art. 25, al. 1, let. a, b et d, LPTh.
 
-Section 6
+###### Art. 44 Remise sans conseil spécialisé
 
-Autorisation de procédés
+<sup>1</sup>
 
-Art. 31
+Un médicament est classé dans la catégorie des médicaments en vente libre (catégorie de remise E):
 
-Procédés pour l’inactivation ou l’élimination d’agents pathogènes
+- a. s’il ne tombe pas dans les catégories A, B ou D, et
+- b. si sa remise ou son utilisation ne requiert pas de conseil spécialisé.
 
-1 Les procédés de traitement de sang ou de produits sanguins labiles visant l’inac-
+<sup>2</sup> Les médicaments classés dans cette catégorie peuvent être remis par quiconque sans ordonnance médicale ou vétérinaire.
 
-tivation ou l’élimination de certains agents pathogènes ne peuvent être mis sur le
-marché ou utilisés que s’ils ont été autorisés par Swissmedic.
-2 Swissmedic délivre l’autorisation si le requérant démontre que le procédé inactive
+## Section 4 Exigences relatives à la remise
 
-ou élimine les agents pathogènes et que ni l’efficacité, ni la sécurité, ni la qualité du
-produit n’en sont affectées.
-3 Toute modification apportée au procédé doit être soumise au préalable à l’approbation de Swissmedic.
+###### Art. 45 Remise par les pharmaciens de médicaments soumis à ordonnance sans ordonnance médicale (art. 24, al. 1, let. a, ch. 1, LPTh)
 
-Art. 32
+<sup>1</sup>
 
-Procédés pour la fabrication de transplants non standardisés
+Les pharmaciens peuvent, sans présentation d’une ordonnance, remettre les médicaments à usage humain suivants de la catégorie de remise B:
 
-Les transplants non standardisés dont le procédé de fabrication peut être standardisé
-ne peuvent être mis sur le marché que si le procédé a été autorisé par Swissmedic.
-Art. 33
+- a. médicaments utilisés pour traiter des maladies fréquentes, pour autant qu’ils contiennent des principes actifs connus, autorisés depuis plusieurs années;
+- b. médicaments utilisés pour poursuivre un traitement de longue durée pendant un an, après une première prescription médicale;
+- c.
+  médicaments dont la remise requiert, pour des raisons de sécurité, le conseil d’une personne exerçant une profession médicale, qui appartenaient à la catégorie de remise C jusqu’au 1<sup>er</sup> janvier 2019 et qui sont reclassés par Swissmedic dans la catégorie B; il s’agit notamment des médicaments qui:
+  - 1. contiennent des principes actifs présentant un risque d’abus bien connu pouvant induire une accoutumance ou une dépendance,
+  - 2. contiennent des principes actifs pouvant avoir des interactions graves avec des médicaments soumis à ordonnance, ou
+  - 3. sont soumis à une obligation de consigner spéciale.
 
-Procédés pour la fabrication de médicaments non standardisés
+<sup>2</sup> Les indications et les médicaments autorisés pour celles-ci ainsi que les autres conditions concernant la remise visés à l’al. 1, let. a, sont énumérés à l’annexe 2.
 
-1 Les médicaments non standardisés dont le procédé de fabrication peut être standar-
+<sup>3</sup> Les médicaments visés à l’al. 1, let. c, sont publiés sur le site Internet de Swissmedic.
 
-disé et qui présentent un risque élevé en raison de leur indication, composition,
-dosage ou mode d’administration, ou parce que leur sécurité et leur efficacité ne sont
-pas suffisamment étayées dans les publications scientifiques, ne peuvent être mis sur
-le marché que si leur procédé de fabrication a été autorisé par Swissmedic.
-2 Après consultation des cantons, Swissmedic désigne les médicaments ou groupes
+<sup>4</sup> Les antibiotiques à action systémique ne peuvent pas être remis selon l’al. 1.
 
-de médicaments qui requièrent une autorisation au sens de l’al. 1 et adapte régulièrement cette liste en fonction de l’état des connaissances scientifiques et techniques.
-Il peut assortir les adaptations de la liste de dispositions transitoires.
-3 Si la liste prévue à l’al. 2 ne correspond plus aux connaissances ou évolutions
+###### Art. 46 Médicaments prescrits par des chiropraticiens (art. 24, al. 1, let. a, ch. 1, LPTh)
 
-récentes et si des mesures urgentes sont requises pour protéger la santé, il peut
-donner les instructions nécessaires aux autorités cantonales d’exécution, après
-12
+Les pharmaciens peuvent remettre les médicaments visés à l’art. 4, let. b, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^15] qui ont été prescrits par un chiropraticien.
 
-812.212.21
+###### Art. 47 Remise en personne
 
-Médicaments. O
+<sup>1</sup> La remise en vertu de l’art. 24, al. 1, let. a, ch. 1 et 2, LPTh ne peut être effectuée que par le pharmacien en personne.
 
-consultation préalable, en attendant l’adaptation de la liste. Ces instructions sont
-publiées sur Internet.
-Art. 34
+<sup>2</sup> Le patient auquel le médicament est destiné doit être présent en personne pour l’évaluation et la remise du médicament.
 
-Droit applicable
+###### Art. 48 Obligation de consigner
 
-Les dispositions relatives à l’autorisation de mise sur le marché des médicaments
-prêts à l’emploi s’appliquent par analogie à l’autorisation des procédés visés aux
-art. 31 à 33.
+<sup>1</sup> Toute remise en vertu de l’art. 24, al. 1, let. a, ch. 1 et 2, LPTh doit être consignée sous forme électronique ou par écrit.
 
-Section 7
-Médicaments dispensés de l’autorisation (art. 9, al. 2quater, LPTh)
-Art. 35
+<sup>2</sup>
 
-Restrictions à la remise
+Les informations suivantes doivent être consignées:
 
-1 Les médicaments au sens de l’art. 9, al. 2, let. b à cbis, LPTh ne peuvent être remis
+- a. nom, prénom, date de naissance et sexe du patient;
+- b. désignation du point de remise et de la personne ayant effectué la remise;
+- c. dénomination du médicament, dosage et taille de l’emballage;
+- d. date de la remise;
+- e. informations justifiant la décision de remise.
 
-qu’à la clientèle de l’établissement.
-2 Par clientèle de l’établissement, on entend les clients d’une officine publique,
+<sup>3</sup> Si les informations sont enregistrées dans le dossier électronique du patient selon la loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)[^16], les formats d’échange prévus par le Département fédéral de l’intérieur (DFI) en vertu de l’art. 10, al. 3, let. b, de l’ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)[^17] doivent être respectés.
 
-d’une droguerie ou d’un autre établissement titulaire d’une autorisation cantonale de
-commerce de détail, qui acquièrent des médicaments pour leur propre usage ou pour
-les administrer à des tiers ou à des animaux.
-3 En milieu hospitalier, dans les cliniques et dans les autres établissements médicaux
+###### Art. 49 Remise par les professionnels de la médecine complémentaire
 
-où la responsabilité pharmaceutique est confiée à un seul spécialiste, la clientèle de
-l’établissement est composée des personnes suivantes:
-a.
+Outre les personnes visées à l’art. 25, al. 1, LPTh, les professionnels de la médecine complémentaire titulaires d’un diplôme fédéral sont habilités à remettre, à titre indépendant et dans l’exercice de leur profession, les médicaments non soumis à ordonnance que Swissmedic a désignés à cet effet.
 
-les patients en soins stationnaires au sein de l’établissement;
+###### Art. 50 Services de planification familiale
 
-b.
+Le canton peut autoriser les conseillers des services de planification familiale à remettre la «pilule du lendemain» dans le cadre de leur activité, pour autant qu’ils soient au bénéfice d’une formation *ad hoc* reconnue par le canton. Celui-ci veille à ce que la procédure de remise soit fiable et uniforme et qu’elle soit placée sous la surveillance directe d’une personne exerçant une profession médicale.
 
-les patients en soins ambulatoires qui font appel aux connaissances et équipements spécifiques de l’établissement.
+# Chapitre 4 Exigences minimales applicables à la prescription d’un médicament à usage humain
 
-4 Les patients en soins stationnaires peuvent recevoir un premier approvisionnement
+###### Art. 51
 
-en médicaments à la sortie de l’établissement pour leurs besoins immédiats.
-Art. 36
+<sup>1</sup>
 
-Restrictions quantitatives
+L’ordonnance d’un médecin ou d’un chiropraticien prescrivant un médicament à usage humain doit contenir au moins les données suivantes:
 
-1 Les médicaments visés à l’art. 9, al. 2, let. a à cbis, LPTh ne peuvent être fabriqués
+- a. nom, prénom et adresse du cabinet médical de la personne qui rédige l’ordonnance ainsi que son numéro d’identification inscrit dans le registre des professions médicales (GLN)[^18];
+- b. signature légalement valable de la personne qui rédige l’ordonnance;
+- c. nom, prénom, date de naissance et sexe du patient;
+- d. date de rédaction de l’ordonnance;
+- e. nom de la préparation ou du principe actif, forme pharmaceutique, le cas échéant, quantité de principe actif par unité;
+- f. dosage et durée d’utilisation;
+- g. prescriptions d’utilisation.
 
-ou stockés qu’en quantité limitée par année civile, correspondant aux besoins usuels
-de l’établissement pour une année, à moins que les données relatives à leur stabilité
-justifient une plus longue période de stockage.
-2 Les établissements chargés de la fabrication de médicaments à façon au sens de
+<sup>2</sup> Si l’ordonnance est établie sur papier, elle doit porter la signature manuscrite de la personne qui la rédige. Les ordonnances électroniques peuvent être munies d’une signature électronique qualifiée ou être transmises de manière à ce qu’elles remplissent des exigences de sécurité comparables en termes d’authenticité, d’intégrité des données et de confidentialité.
 
-l’art. 9, al. 2bis, LPTh ne peuvent fabriquer un médicament visé à l’art. 9, al. 2, let. a
-à c, LPTh qu’en quantité limitée par année civile, correspondant au plus à 3000
-emballages prêts à être remis contenant au maximum 90 000 doses individuelles, par
-formes pharmaceutiques et par dosages. Un établissement habilité à remettre des
-médicaments ne peut faire fabriquer à façon les quantités maximales des médicament visés qu’une fois par année civile.
+<sup>3</sup> Les al. 1 et 2 s’appliquent par analogie aux ordonnances d’autres professionnels de la santé prescrivant des médicaments à usage humain.
 
-13
+<sup>4</sup> Si l’ordonnance électronique est enregistrée dans le dossier électronique du patient au sens de la LDEP[^19], les formats d’échange prévus par le DFI en vertu de l’art. 10, al. 3, let. b, ODEP[^20] doivent être respectés.
 
-812.212.21
+# Chapitre 5 Administration de médicaments soumis à ordonnance
 
-Substances thérapeutiques
+###### Art. 52 Personnes titulaires d’un diplôme fédéral
 
-3 La restriction visée à l’al. 2 ne s’applique pas lorsqu’aucun médicament de substi-
+<sup>1</sup> Toute personne qui entend utiliser, dans l’exercice de sa profession et sous sa propre responsabilité, des médicaments soumis à ordonnance doit être au bénéfice d’une autorisation délivrée par le canton dans lequel elle exerce sa profession.
 
-tution équivalent autorisé en Suisse ou dans un pays ayant institué un contrôle des
-médicaments équivalent n’est disponible.
-Art. 37
+<sup>2</sup>
 
-Principes actifs admis
+Outre les personnes exerçant une profession médicale, les personnes des catégories professionnelles suivantes peuvent obtenir une telle autorisation:
 
-1 Seuls les principes actifs qui répondent au moins à une des conditions suivantes
+- a. les titulaires d’un *Bachelor of Science* (HES) de sage-femme;
+- b. les titulaires d’un diplôme d’hygiéniste dentaire ES;
+- c. les chiropraticiens diplômés;
+- d. les titulaires d’un diplôme d’ambulancier ES;
+- e. les personnes visées à l’art. 49.
 
-peuvent être utilisés pour la fabrication des médicaments non soumis à autorisation
-visés à l’art. 9, al. 2, let. a à cbis, 2bis et 2ter, LPTh:
-a.
+<sup>3</sup> Le canton précise les médicaments que les personnes visées à l’al. 2 peuvent administrer.
 
-ils sont contenus dans un médicament autorisé par Swissmedic ou dans un
-pays ayant institué un contrôle des médicaments équivalent;
+<sup>4</sup> Il veille à ce qu’une surveillance régulière soit assurée par l’autorité cantonale ou une personne appropriée exerçant une profession médicale.
 
-b.
+###### Art. 53 Médecins-dentistes au bénéfice d’une autorisation cantonale
 
-ils sont mentionnés dans la liste édictée par Swissmedic relative à la médecine asiatique traditionnelle et sont utilisés dans le respect des restrictions
-prévues dans cette liste;
+Le canton peut autoriser les médecins-dentistes au bénéfice d’une autorisation cantonale à utiliser les médicaments soumis à ordonnance qui sont nécessaires dans l’exercice de leur profession.
 
-c.
+# Chapitre 6 Restrictions à la distribution
 
-ils sont mentionnés dans la liste édictée par Swissmedic relative à la médecine homéopathique et à la médecine anthroposophique et sont utilisés dans
-le respect des restrictions prévues dans cette liste;
+###### Art. 54[^21]
 
-d.
+Le titulaire de l’autorisation ne peut distribuer les médicaments immunologiques à usage vétérinaire, à l’exception des allergènes, qu’aux vétérinaires ou aux autorités compétentes.
 
-ils sont mentionnés dans la Pharmacopée, ou dans une autre pharmacopée ou
-dans un autre formulaire pharmaceutique reconnus par Swissmedic;
+# Chapitre 7 Autorisation de vente par correspondance de médicaments
 
-e.
+###### Art. 55 Conditions d’octroi
 
-ils sont utilisés comme produit radiopharmaceutique et figurent à l’annexe 1;
+<sup>1</sup> Quiconque demande une autorisation de vente par correspondance de médicaments doit être au bénéfice d’une autorisation cantonale l’habilitant à tenir une officine publique.
 
-f.
+<sup>2</sup>
 
-ils sont utilisés comme antidote ou antivenin.
+De surcroît, le requérant doit, à l’aide d’un système d’assurance-qualité, s’assurer que:
 
-2 Dans des cas exceptionnels justifiés, des principes actifs ne répondant pas aux
+- a. le destinataire du médicament est bien la personne pour laquelle l’ordonnance médicale a été rédigée;
+- b. l’ordonnance médicale a été vérifiée afin de prévenir toute interaction indésirable avec d’autres médicaments remis au destinataire;
+- c. le conditionnement, le transport et la livraison du médicament sont propres à en garantir la qualité et l’efficacité;
+- d. le médicament est livré dans son emballage original avec la notice d’emballage et un mode d’emploi spécifique;
+- e. le médicament envoyé n’est livré qu’à la personne pour laquelle l’ordonnance médicale a été rédigée ou à un tiers en possession d’une procuration écrite de celle-ci;
+- f. le patient a été informé du fait qu’il doit prendre contact avec son médecin traitant si des problèmes surgissent en relation avec le médicament envoyé, et que
+- g. les conseils ont été fournis dans les règles de l’art par un professionnel de la santé.
 
-conditions mentionnées à l’al. 1 peuvent aussi être utilisés pour la fabrication des
-médicaments visés à l’art. 9, al. 2, let. a, LPTh dans le respect des règles reconnues
-des sciences médicales et pharmaceutiques:
-a.
+<sup>3</sup> Les exigences concernant la prescription, la remise et l’utilisation de médicaments vétérinaires doivent être respectées conformément à l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^22].
 
-s’ils ne sont pas utilisés comme produits radiopharmaceutiques;
-
-b.
-
-si le médicament est destiné au diagnostic, à la prévention ou au traitement
-d’une maladie grave, entraînant une invalidité ou mettant en danger la vie du
-patient;
-
-c.
-
-si aucun médicament de substitution et équivalent n’est disponible;
-
-d.
-
-si l’utilisation envisagée permet d’escompter un grand bénéfice thérapeutique, et
-
-e.
-
-si une analyse des risques documentée justifie l’utilisation envisagée.
-
-3 Les cantons tiennent et publient une liste des médicaments visés à l’al. 2 mention-
-
-nant les principes actifs utilisés et les indications concernées.
-Art. 38
-
-Produits radiopharmaceutiques
-
-Pour la fabrication de produits radiopharmaceutiques selon l’art. 9, al. 2, let. a à cbis,
-et 2bis, LPTh, les services de radiopharmacie des hôpitaux sont considérés comme
-des pharmacies d’hôpital au sens de l’art. 4, al. 1, let. j, LPTh.
-
-14
-
-812.212.21
-
-Médicaments. O
-
-Art. 39
-
-Textes et données sur les récipients et le matériel d’emballage
-
-1 Les
-
-mentions suivantes doivent figurer, en caractères d’une taille d’au moins
-7 points, sur les récipients et les emballages des médicaments non soumis à autorisation visés à l’art. 9, al. 2, let. a à cbis, LPTh et destinés à être remis ou utilisés:
-a.
-
-médicaments visés à l’art. 9, al. 2, let. a, LPTh: «formule magistrale»;
-
-b.
-
-médicaments visés à l’art. 9, al. 2, let. b, LPTh: «formule officinale»;
-
-c.
-
-médicaments visés à l’art. 9, al. 2, let. c, LPTh: «formule propre»;
-
-d.
-
-médicaments visés à l’art. 9, al. 2, let. cbis, LPTh: «formule hospitalière».
-
-2 Les autres textes et données ainsi que leurs aspects formels sont régis par la Pharmacopée.
-
-Chapitre 3
-Section 1
-
-Catégories de remise et remise
-Classification des médicaments par catégories de remise
-
-Art. 40
-1 Lorsqu’il octroie l’autorisation de mise sur le marché, Swissmedic précise la caté-
-
-gorie de remise du médicament.
-2 Pour la classification dans une catégorie de remise, il tient compte en particulier
-
-des aspects suivants:
-a.
-
-l’effet pharmacologique;
-
-b.
-
-la toxicité aiguë et chronique;
-
-c.
-
-les expériences cliniques, en particulier en relation avec la sécurité et les effets indésirables;
-
-d.
-
-le champ d’application;
-
-e.
-
-le risque d’usage abusif;
-
-f.
-
-les compétences professionnelles que doivent posséder les médecins et les
-pharmaciens, pour des raisons de sécurité, pour le choix et l’utilisation du
-médicament.
-
-3 Il adapte la classification, d’office ou sur demande, en fonction de l’état des con-
-
-naissances scientifiques et techniques.
-4 Il publie sur son site Internet la liste des principes actifs contenus dans les médi-
-
-caments qu’il a autorisés. Cette liste répertorie également la catégorie de remise des
-médicaments.
-5 Les stupéfiants et les substances psychotropes sont soumis aux dispositions parti-
-
-culières de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants14.
-
-14
-
-RS 812.121.1
-
-15
-
-812.212.21
-
-Substances thérapeutiques
-
-Section 2
-
-Catégories de médicaments soumis à ordonnance
-
-Art. 41
-
-Remise sur ordonnance médicale ou vétérinaire non renouvelable
-
-Un médicament est classé dans la catégorie des médicaments soumis à ordonnance
-non renouvelable sans l’autorisation expresse du médecin (catégorie de remise A):
-a.
-
-si la durée du traitement est limitée et que, pour des raisons de sécurité, elle
-ne peut être prolongée sans ordonnance médicale ou vétérinaire;
-
-b.
-
-si son usage sans diagnostic ni surveillance médicale ou vétérinaire risque
-d’entraîner de graves atteintes à la santé;
-
-c.
-
-si, du fait d’un usage erroné, le traitement ultérieur d’affections graves
-risque d’être compromis de manière décisive.
-
-Art. 42
-
-Remise sur ordonnance médicale ou vétérinaire
-
-Un médicament est classé dans la catégorie des médicaments soumis à ordonnance
-(catégorie de remise B):
-a.
-
-s’il est recommandé pour lutter contre des maladies dont le traitement requiert un diagnostic ou une surveillance médicale ou vétérinaire;
-
-b.
-
-s’il risque de porter une atteinte directe ou indirecte à la santé lorsqu’il est
-utilisé conformément à l’usage auquel il est destiné, sans diagnostic médical
-ou vétérinaire ni surveillance;
-
-c.
-
-s’il est fréquemment utilisé de manière non conforme à l’usage auquel il est
-destiné et que cela risque de porter une atteinte directe ou indirecte à la santé;
-
-d.
-
-s’il contient des principes actifs ou des préparations de principes actifs dont
-les effets et les effets indésirables doivent faire l’objet d’études approfondies;
-
-e.
-
-s’il est destiné à l’administration par voie parentérale;
-
-f.
-
-si sa remise requiert le conseil d’une personne exerçant une profession médicale.
-
-Section 3
-
-Catégories de médicaments non soumis à ordonnance
-
-Art. 43
-
-Remise sur conseil spécialisé
-
-1 Un médicament est classé dans la catégorie des médicaments remis sur conseil
-
-spécialisé (catégorie de remise D):
-
-16
-
-a.
-
-s’il ne tombe pas dans les catégories A ou B, et
-
-b.
-
-si sa remise ou son utilisation requiert un conseil spécialisé.
-
-812.212.21
-
-Médicaments. O
-
-2 Les médicaments classés dans cette catégorie peuvent être remis sans ordonnance
-
-médicale ou vétérinaire par les personnes habilitées en vertu de l’art. 25, al. 1, let. a,
-b et d, LPTh.
-Art. 44
-
-Remise sans conseil spécialisé
-
-1 Un médicament est classé dans la catégorie des médicaments en vente libre (caté-
-
-gorie de remise E):
-a.
-
-s’il ne tombe pas dans les catégories A, B ou D, et
-
-b.
-
-si sa remise ou son utilisation ne requiert pas de conseil spécialisé.
-
-2 Les médicaments classés dans cette catégorie peuvent être remis par quiconque
-
-sans ordonnance médicale ou vétérinaire.
-
-Section 4
-
-Exigences relatives à la remise
-
-Art. 45
-
-Remise par les pharmaciens de médicaments soumis à ordonnance
-sans ordonnance médicale (art. 24, al. 1, let. a, ch. 1, LPTh)
-
-1 Les pharmaciens peuvent, sans présentation d’une ordonnance, remettre les médi-
-
-caments à usage humain suivants de la catégorie de remise B:
-a.
-
-médicaments utilisés pour traiter des maladies fréquentes, pour autant qu’ils
-contiennent des principes actifs connus, autorisés depuis plusieurs années;
-
-b.
-
-médicaments utilisés pour poursuivre un traitement de longue durée pendant
-un an, après une première prescription médicale;
-
-c.
-
-médicaments dont la remise requiert, pour des raisons de sécurité, le conseil
-d’une personne exerçant une profession médicale, qui appartenaient à la catégorie de remise C jusqu’au 1er janvier 2019 et qui sont reclassés par
-Swissmedic dans la catégorie B; il s’agit notamment des médicaments qui:
-1. contiennent des principes actifs présentant un risque d’abus bien connu
-pouvant induire une accoutumance ou une dépendance,
-2. contiennent des principes actifs pouvant avoir des interactions graves
-avec des médicaments soumis à ordonnance, ou
-3. sont soumis à une obligation de consigner spéciale.
-
-2 Les indications et les médicaments autorisés pour celles-ci ainsi que les autres
-
-conditions concernant la remise visés à l’al. 1, let. a, sont énumérés à l’annexe 2.
-3 Les médicaments visés à l’al. 1, let. c, sont publiés sur le site Internet de Swiss-
-
-medic.
-4 Les antibiotiques à action systémique ne peuvent pas être remis selon l’al. 1.
-
-17
-
-812.212.21
-Art. 46
-
-Substances thérapeutiques
-
-Médicaments prescrits par des chiropraticiens
-(art. 24, al. 1, let. a, ch. 1, LPTh)
-
-Les pharmaciens peuvent remettre les médicaments visés à l’art. 4, let. b, de
-l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins15 qui
-ont été prescrits par un chiropraticien.
-Art. 47
-
-Remise en personne
-
-1 La remise en vertu de l’art. 24, al. 1, let. a, ch. 1 et 2, LPTh ne peut être effectuée
-
-que par le pharmacien en personne.
-2 Le patient auquel le médicament est destiné doit être présent en personne pour
-
-l’évaluation et la remise du médicament.
-Art. 48
-
-Obligation de consigner
-
-1 Toute remise en vertu de l’art. 24, al. 1, let. a, ch. 1 et 2, LPTh doit être consignée
-
-sous forme électronique ou par écrit.
-2 Les informations suivantes doivent être consignées:
-
-a.
-
-nom, prénom, date de naissance et sexe du patient;
-
-b.
-
-désignation du point de remise et de la personne ayant effectué la remise;
-
-c.
-
-dénomination du médicament, dosage et taille de l’emballage;
-
-d.
-
-date de la remise;
-
-e.
-
-informations justifiant la décision de remise.
-
-3 Si les informations sont enregistrées dans le dossier électronique du patient selon la
-
-loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)16, les
-formats d’échange prévus par le Département fédéral de l’intérieur (DFI) en vertu de
-l’art. 10, al. 3, let. b, de l’ordonnance du 22 mars 2017 sur le dossier électronique du
-patient (ODEP)17 doivent être respectés.
-Art. 49
-
-Remise par les professionnels de la médecine complémentaire
-
-Outre les personnes visées à l’art. 25, al. 1, LPTh, les professionnels de la médecine
-complémentaire titulaires d’un diplôme fédéral sont habilités à remettre, à titre
-indépendant et dans l’exercice de leur profession, les médicaments non soumis à
-ordonnance que Swissmedic a désignés à cet effet.
-Art. 50
-
-Services de planification familiale
-
-Le canton peut autoriser les conseillers des services de planification familiale à
-remettre la «pilule du lendemain» dans le cadre de leur activité, pour autant qu’ils
-soient au bénéfice d’une formation ad hoc reconnue par le canton. Celui-ci veille à
-15
-16
-17
-
-18
-
-RS 832.112.31
-RS 816.1
-RS 816.11
-
-Médicaments. O
-
-812.212.21
-
-ce que la procédure de remise soit fiable et uniforme et qu’elle soit placée sous la
-surveillance directe d’une personne exerçant une profession médicale.
-
-Chapitre 4
-Exigences minimales applicables à la prescription d’un médicament
-à usage humain
-Art. 51
-1 L’ordonnance d’un médecin ou d’un chiropraticien prescrivant un médicament à
-
-usage humain doit contenir au moins les données suivantes:
-a.
-
-nom, prénom et adresse du cabinet médical de la personne qui rédige l’ordonnance ainsi que son numéro d’identification inscrit dans le registre des
-professions médicales (GLN)18;
-
-b.
-
-signature légalement valable de la personne qui rédige l’ordonnance;
-
-c.
-
-nom, prénom, date de naissance et sexe du patient;
-
-d.
-
-date de rédaction de l’ordonnance;
-
-e.
-
-nom de la préparation ou du principe actif, forme pharmaceutique, le cas
-échéant, quantité de principe actif par unité;
-
-f.
-
-dosage et durée d’utilisation;
-
-g.
-
-prescriptions d’utilisation.
-
-2 Si l’ordonnance est établie sur papier, elle doit porter la signature manuscrite de la
-
-personne qui la rédige. Les ordonnances électroniques peuvent être munies d’une
-signature électronique qualifiée ou être transmises de manière à ce qu’elles remplissent des exigences de sécurité comparables en termes d’authenticité, d’intégrité des
-données et de confidentialité.
-3 Les al. 1 et 2 s’appliquent par analogie aux ordonnances d’autres professionnels de
-
-la santé prescrivant des médicaments à usage humain.
-4 Si l’ordonnance électronique est enregistrée dans le dossier électronique du patient
-
-au sens de la LDEP19, les formats d’échange prévus par le DFI en vertu de l’art. 10,
-al. 3, let. b, ODEP20 doivent être respectés.
-
-18
-19
-20
-
-GLN = Global Location Number
-RS 816.1
-RS 816.11
-
-19
-
-812.212.21
-
-Substances thérapeutiques
-
-Chapitre 5
-
-Administration de médicaments soumis à ordonnance
-
-Art. 52
-
-Personnes titulaires d’un diplôme fédéral
-
-1 Toute personne qui entend utiliser, dans l’exercice de sa profession et sous sa
-
-propre responsabilité, des médicaments soumis à ordonnance doit être au bénéfice
-d’une autorisation délivrée par le canton dans lequel elle exerce sa profession.
-2 Outre les personnes exerçant une profession médicale, les personnes des catégories
-
-professionnelles suivantes peuvent obtenir une telle autorisation:
-a.
-
-les titulaires d’un Bachelor of Science (HES) de sage-femme;
-
-b.
-
-les titulaires d’un diplôme d’hygiéniste dentaire ES;
-
-c.
-
-les chiropraticiens diplômés;
-
-d.
-
-les titulaires d’un diplôme d’ambulancier ES;
-
-e.
-
-les personnes visées à l’art. 49.
-
-3 Le canton précise les médicaments que les personnes visées à l’al. 2 peuvent
-
-administrer.
-4 Il veille à ce qu’une surveillance régulière soit assurée par l’autorité cantonale ou
-
-une personne appropriée exerçant une profession médicale.
-Art. 53
-
-Médecins-dentistes au bénéfice d’une autorisation cantonale
-
-Le canton peut autoriser les médecins-dentistes au bénéfice d’une autorisation cantonale à utiliser les médicaments soumis à ordonnance qui sont nécessaires dans
-l’exercice de leur profession.
-
-Chapitre 6
-
-Restrictions à la distribution
-
-Art. 5421
-Le titulaire de l’autorisation ne peut distribuer les médicaments immunologiques à
-usage vétérinaire, à l’exception des allergènes, qu’aux vétérinaires ou aux autorités
-compétentes.
-
-21
-
-20
-
-Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans
-le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
-
-812.212.21
-
-Médicaments. O
-
-Chapitre 7
-Autorisation de vente par correspondance de médicaments
-Art. 55
-
-Conditions d’octroi
-
-1 Quiconque demande une autorisation de vente par correspondance de médicaments
-
-doit être au bénéfice d’une autorisation cantonale l’habilitant à tenir une officine
-publique.
-2 De surcroît, le requérant doit, à l’aide d’un système d’assurance-qualité, s’assurer
-
-que:
-a.
-
-le destinataire du médicament est bien la personne pour laquelle l’ordonnance médicale a été rédigée;
-
-b.
-
-l’ordonnance médicale a été vérifiée afin de prévenir toute interaction indésirable avec d’autres médicaments remis au destinataire;
-
-c.
-
-le conditionnement, le transport et la livraison du médicament sont propres à
-en garantir la qualité et l’efficacité;
-
-d.
-
-le médicament est livré dans son emballage original avec la notice d’emballage et un mode d’emploi spécifique;
-
-e.
-
-le médicament envoyé n’est livré qu’à la personne pour laquelle l’ordonnance médicale a été rédigée ou à un tiers en possession d’une procuration
-écrite de celle-ci;
-
-f.
-
-le patient a été informé du fait qu’il doit prendre contact avec son médecin
-traitant si des problèmes surgissent en relation avec le médicament envoyé,
-et que
-
-g.
-
-les conseils ont été fournis dans les règles de l’art par un professionnel de la
-santé.
-
-3 Les exigences concernant la prescription, la remise et l’utilisation de médicaments
-
-vétérinaires doivent être respectées conformément à l’ordonnance du 18 août 2004
-sur les médicaments vétérinaires22.
-Art. 56
-
-Liste des pharmacies disposant d’une autorisation
+###### Art. 56 Liste des pharmacies disposant d’une autorisation
 
 Les cantons gèrent une liste commune des pharmacies qui disposent d’une autorisation de vente par correspondance.
 
-22
+# Chapitre 8 Surveillance du marché
 
-RS 812.212.27
+## Section 1 Contrôle ultérieur
 
-21
+###### Art. 57 Contrôle ultérieur par les cantons
 
-812.212.21
+<sup>1</sup> Le contrôle ultérieur de la licéité de la remise et de l’utilisation des médicaments mis sur le marché relève de la compétence des cantons.
 
-Substances thérapeutiques
+<sup>2</sup>
 
-Chapitre 8
-Section 1
+Les cantons contrôlent, par sondage ou sur demande de Swissmedic, si les points de remise respectent notamment:
 
-Surveillance du marché
-Contrôle ultérieur
+- a. les prescriptions relatives aux droits de remise;
+- b. les prescriptions relatives à la publicité pour les médicaments;
+- c. les exigences relatives à l’étiquetage des médicaments.
 
-Art. 57
+<sup>3</sup> Si, après contrôle, il apparaît que les dispositions prévues à l’al. 2, let. a, ont été enfreintes, le canton procède aux investigations nécessaires et ordonne les mesures qui s’imposent. Il informe Swissmedic.
 
-Contrôle ultérieur par les cantons
+<sup>4</sup> Si, après contrôle, il apparaît que les dispositions prévues à l’al. 2, let. b et c, ou d’autres dispositions de la LPTh ou de la présente ordonnance ont été enfreintes, le canton en réfère à Swissmedic. Celui-ci procède aux investigations nécessaires et ordonne les mesures qui s’imposent. Il informe les cantons.
 
-1 Le contrôle ultérieur de la licéité de la remise et de l’utilisation des médicaments
+###### Art. 58 Contrôle par Swissmedic de la licéité de la distribution
 
-mis sur le marché relève de la compétence des cantons.
-2 Les cantons contrôlent, par sondage ou sur demande de Swissmedic, si les points
+<sup>1</sup>
 
-de remise respectent notamment:
-a.
+Le contrôle de la licéité de la distribution des médicaments autorisés ou soumis à autorisation et des produits sanguins labiles relève de la compétence de Swissmedic. Celui-ci contrôle notamment:
 
-les prescriptions relatives aux droits de remise;
+- a. si les médicaments soumis à autorisation de mise sur le marché sont au bénéfice d’une autorisation valable délivrée par lui;
+- b. si les charges et les conditions ordonnées par lui sont respectées.
 
-b.
+<sup>2</sup>
 
-les prescriptions relatives à la publicité pour les médicaments;
+De plus, il contrôle régulièrement, en vertu de l’art. 58, al. 2, LPTh, si les médicaments autorisés sont conformes à l’autorisation de mise sur le marché, notamment en ce qui concerne:
 
-c.
+- a. la composition;
+- b. les spécifications;
+- c. les exigences de qualité;
+- d. l’information sur le médicament;
+- e. le matériel d’emballage.
 
-les exigences relatives à l’étiquetage des médicaments.
+<sup>3</sup> Il peut exiger les documents nécessaires dans le cadre de ces contrôles.
 
-3 Si, après contrôle, il apparaît que les dispositions prévues à l’al. 2, let. a, ont été
+<sup>4</sup> Si, après contrôle, il apparaît que des dispositions de la LPTh ou de la présente ordonnance ont été enfreintes, il ordonne les mesures qui s’imposent.
 
-enfreintes, le canton procède aux investigations nécessaires et ordonne les mesures
-qui s’imposent. Il informe Swissmedic.
-4 Si, après contrôle, il apparaît que les dispositions prévues à l’al. 2, let. b et c, ou
+###### Art. 59 Inspections
 
-d’autres dispositions de la LPTh ou de la présente ordonnance ont été enfreintes, le
-canton en réfère à Swissmedic. Celui-ci procède aux investigations nécessaires et
-ordonne les mesures qui s’imposent. Il informe les cantons.
-Art. 58
+<sup>1</sup> Swissmedic peut en tout temps effectuer des inspections axées sur le produit, s’il le juge nécessaire.
 
-Contrôle par Swissmedic de la licéité de la distribution
+<sup>2</sup> Les inspections à l’étranger et les attributions des inspecteurs sont régies par les art. 60, al. 2 et 3, et 62 OAMéd[^23].
 
-1 Le contrôle de la licéité de la distribution des médicaments autorisés ou soumis à
+## Section 2 Rapport périodique sur la sécurité et le rapport bénéfice-risque des médicaments
 
-autorisation et des produits sanguins labiles relève de la compétence de Swissmedic.
-Celui-ci contrôle notamment:
-a.
+###### Art. 60
 
-si les médicaments soumis à autorisation de mise sur le marché sont au bénéfice d’une autorisation valable délivrée par lui;
+<sup>1</sup> Le titulaire d’une autorisation pour un médicament contenant un principe actif nouveau ou contenant un biosimilaire doit remettre à Swissmedic, périodiquement et spontanément pendant les quatre ans suivant l’octroi de l’autorisation, un rapport actualisé sur la sécurité et le rapport bénéfice-risque du médicament.
 
-b.
+<sup>2</sup> Le rapport doit être établi conformément aux bonnes pratiques de vigilance reconnues désignées à l’annexe 3.
 
-si les charges et les conditions ordonnées par lui sont respectées.
+## Section 3 Vigilance
 
-2 De plus, il contrôle régulièrement, en vertu de l’art. 58, al. 2, LPTh, si les médica-
+###### Art. 61 Obligation de déclarer du fabricant ou du titulaire de l’autorisation
 
-ments autorisés sont conformes à l’autorisation de mise sur le marché, notamment en
-ce qui concerne:
-a.
+<sup>1</sup> Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic les effets indésirables graves et les effets jusque-là inconnus, constatés en Suisse, dont il est présumé qu’ils sont en relation avec l’usage de son médicament.
 
-la composition;
+<sup>2</sup> Le fabricant ou le titulaire de l’autorisation doit également faire une déclaration à Swissmedic lorsque les effets indésirables mentionnés à l’al. 1 deviennent fréquents.
 
-b.
+<sup>3</sup> Les déclarations prévues aux al. 1 et 2 doivent être communiquées sous forme anonymisée, comprendre toutes les données importantes à disposition et mentionner en particulier si l’effet indésirable du médicament est connu.
 
-les spécifications;
+<sup>4</sup>
 
-c.
+Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic les effets indésirables, constatés en Suisse ou à l’étranger, dont il est présumé qu’ils sont en relation avec l’usage de son médicament:
 
-les exigences de qualité;
+- a. lorsqu’il s’agit d’un risque jusque-là inconnu ou d’un nouvel aspect d’un risque connu requérant l’étude ou la mise en œuvre de mesures visant à réduire le risque ou ayant conduit à prendre des mesures visant à réduire le risque à l’étranger, ou
+- b. lorsque de tels effets indésirables deviennent fréquents.
 
-d.
+<sup>5</sup> Les informations relatives aux risques visés à l’al. 4 (signaux de sécurité) doivent être récapitulées et évaluées dans un rapport. Ce dernier est communiqué à Swissmedic avec les mesures et les investigations prévues.
 
-l’information sur le médicament;
+<sup>6</sup>
 
-e.
+Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic:
 
-le matériel d’emballage.
+- a. les défauts de qualité constatés en Suisse;
+- b. les défauts de qualité constatés à l’étranger pouvant concerner des lots mis sur le marché en Suisse.
 
-3 Il peut exiger les documents nécessaires dans le cadre de ces contrôles.
-4 Si, après contrôle, il apparaît que des dispositions de la LPTh ou de la présente
+<sup>7</sup> Pour les produits sanguins labiles, la déclaration des défauts de qualité est régie par l’art. 37 OAMéd[^24].
 
-ordonnance ont été enfreintes, il ordonne les mesures qui s’imposent.
+###### Art. 62 Délais de déclaration
 
-22
+<sup>1</sup>
 
-812.212.21
+Les effets indésirables ci-après doivent être déclarés dans les délais suivants après la prise de connaissance:
 
-Médicaments. O
+- a.
+  15 jours:
+  - 1. tout effet indésirable grave,
+  - 2. tout effet indésirable connu ou jusque-là inconnu devenant fréquent;
+- b. 60 jours : tout effet indésirable mineur, jusque-là inconnu.
 
-Art. 59
+<sup>2</sup>
 
-Inspections
+Les signaux de sécurité doivent être déclarés après la constatation:
 
-1 Swissmedic peut en tout temps effectuer des inspections axées sur le produit, s’il le
+- a. immédiatement et au plus tard dans un délai de cinq jours pour les signaux de sécurité qui nécessitent rapidement des mesures visant à garantir la sécurité des médicaments;
+- b. dans un délai de 15 jours pour les autres signaux de sécurité portant sur un risque potentiellement grave.
 
-juge nécessaire.
-2 Les inspections à l’étranger et les attributions des inspecteurs sont régies par les
+<sup>3</sup> Les défauts de qualité constatés en Suisse ou à l’étranger au sens de l’art. 61, al. 6, doivent être déclarés à Swissmedic immédiatement et au plus tard dans les 15 jours suivant la constatation.
 
-art. 60, al. 2 et 3, et 62 OAMéd23.
+###### Art. 62a[^25] Obligation de déclarer tout soupçon de trafic illégal
 
-Section 2
-Rapport périodique sur la sécurité et le rapport bénéfice-risque
-des médicaments
-Art. 60
-1 Le titulaire d’une autorisation pour un médicament contenant un principe actif
+Quiconque fabrique ou met sur le marché des médicaments est tenu de déclarer à Swissmedic sans tarder, mais au plus tard dans un délai de cinq jours, tout soupçon de trafic illégal, commis par des tiers, ayant un rapport avec son activité, l’un de ses produits ou un composant de ceux-ci.
 
-nouveau ou contenant un biosimilaire doit remettre à Swissmedic, périodiquement et
-spontanément pendant les quatre ans suivant l’octroi de l’autorisation, un rapport
-actualisé sur la sécurité et le rapport bénéfice-risque du médicament.
-2 Le rapport doit être établi conformément aux bonnes pratiques de vigilance recon-
+###### Art. 63 Obligation de déclarer des personnes habilitées à remettre ou à utiliser des médicaments à titre professionnel
 
-nues désignées à l’annexe 3.
+<sup>1</sup>
 
-Section 3
+Les personnes qui remettent ou utilisent des médicaments à titre professionnel ou qui sont habilitées à le faire sont tenues de déclarer:
 
-Vigilance
+- a. tout effet indésirable grave présumé, lié à l’emploi d’un médicament;
+- b. tout effet indésirable présumé, jusque-là inconnu;
+- c. tout défaut de qualité présumé;
+- d. toute observation de faits graves ou jusque-là inconnus compromettant la sécurité des médicaments.
 
-Art. 61
+<sup>2</sup> Ces déclarations doivent être communiquées aux services désignés par Swissmedic; elles doivent comprendre toutes les données importantes à disposition.
 
-Obligation de déclarer du fabricant ou du titulaire de l’autorisation
+<sup>3</sup> Les effets indésirables graves et les faits graves observés doivent être déclarés dans un délai de 15 jours. Les défauts de qualité présumés doivent être déclarés immédiatement et au plus tard dans les 15 jours suivant la constatation. Tous les autres événements à déclarer doivent être communiqués dans les 60 jours.
 
-1 Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic les effets
+###### Art. 64 Durée de l’obligation de déclarer
 
-indésirables graves et les effets jusque-là inconnus, constatés en Suisse, dont il est
-présumé qu’ils sont en relation avec l’usage de son médicament.
-2 Le fabricant ou le titulaire de l’autorisation doit également faire une déclaration à
+L’obligation de déclarer les événements et les effets indésirables liés à l’emploi d’un médicament ainsi que les défauts de qualité prend naissance au moment du dépôt de la demande d’autorisation de mise sur le marché et s’éteint à l’échéance de la date de péremption du dernier lot livré.
 
-Swissmedic lorsque les effets indésirables mentionnés à l’al. 1 deviennent fréquents.
-3 Les déclarations prévues aux al. 1 et 2 doivent être communiquées sous forme
+###### Art. 65 Système de déclaration
 
-anonymisée, comprendre toutes les données importantes à disposition et mentionner
-en particulier si l’effet indésirable du médicament est connu.
-4 Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic les effets
+<sup>1</sup> Quiconque fabrique ou distribue des médicaments prêts à l’emploi doit s’assurer que toutes les informations soumises à l’obligation de déclarer sont recueillies par un organe central hébergé par le titulaire de l’autorisation ou le fabricant. Ces informations doivent être évaluées en permanence, et toutes les dispositions visant à réduire les risques éventuels doivent être prises.
 
-indésirables, constatés en Suisse ou à l’étranger, dont il est présumé qu’ils sont en
-relation avec l’usage de son médicament:
+<sup>2</sup> L’organe visé à l’al. 1 doit garantir que les informations à déclarer sont transmises à Swissmedic conformément aux dispositions en vigueur. Il doit fournir à Swissmedic, dans les délais fixés par celui-ci, des réponses complètes sur les risques liés à l’emploi des médicaments concernés.
 
-23
+<sup>3</sup> Le titulaire de l’autorisation ou le fabricant désigne un responsable technique qualifié chargé d’assumer l’obligation de déclarer les effets indésirables de médicaments. Il peut déléguer cette tâche à une tierce personne qualifiée. Les exigences auxquelles doit satisfaire celle-ci sont définies à l’art. 12, al. 1, let. d et 2, OAMéd[^26].
 
-a.
+<sup>4</sup> Les établissements qui utilisent des produits sanguins labiles mettent en place à cet effet un système d’assurance-qualité conformément à l’état des connaissances scientifiques et techniques. Ils désignent un responsable chargé d’assumer l’obligation de déclarer.
 
-lorsqu’il s’agit d’un risque jusque-là inconnu ou d’un nouvel aspect d’un
-risque connu requérant l’étude ou la mise en œuvre de mesures visant à réduire le risque ou ayant conduit à prendre des mesures visant à réduire le
-risque à l’étranger, ou
+###### Art. 66 Contenu et forme de la déclaration
 
-b.
+<sup>1</sup> Le contenu des déclarations prévues aux art. 61 à 65 doit être conforme aux bonnes pratiques de vigilance reconnues désignées à l’annexe 3.
 
-lorsque de tels effets indésirables deviennent fréquents.
+<sup>2</sup> Swissmedic met les formulaires à disposition.
 
-RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+# Chapitre 9 Principes des bonnes pratiques de laboratoire
 
-23
+###### Art. 67
 
-812.212.21
+<sup>1</sup> Le requérant doit s’assurer que les programmes d’essais, la réalisation des différents essais, les méthodes appliquées et l’évaluation des résultats correspondent à l’état des connaissances scientifiques et techniques.
 
-Substances thérapeutiques
+<sup>2</sup> Les essais non cliniques visant à établir les propriétés ou la sécurité de l’objet testé doivent être réalisés selon les principes de bonnes pratiques de laboratoire conformément à l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire[^27].
 
-5 Les informations relatives aux risques visés à l’al. 4 (signaux de sécurité) doivent
+<sup>3</sup> Les dispositions de l’al. 2 ne sont pas applicables aux essais d’efficacité.
 
-être récapitulées et évaluées dans un rapport. Ce dernier est communiqué à Swissmedic avec les mesures et les investigations prévues.
-6 Le fabricant ou le titulaire de l’autorisation doit déclarer à Swissmedic:
+<sup>4</sup> Si le requérant ne peut respecter tout ou partie des exigences visées à l’al. 2 pour certains essais, il le justifie envers Swissmedic. Dans les cas dûment justifiés, Swissmedic évalue la qualité et la fiabilité de l’essai et vérifie si les exigences visées à l’al. 1 sont respectées; il décide de la prise en compte des essais non cliniques correspondants.
 
-a.
+# Chapitre 10 Information
 
-les défauts de qualité constatés en Suisse;
+## Section 1 Information du public
 
-b.
+###### Art. 68
 
-les défauts de qualité constatés à l’étranger pouvant concerner des lots mis
-sur le marché en Suisse.
+<sup>1</sup>
 
-7 Pour les produits sanguins labiles, la déclaration des défauts de qualité est régie par
+Swissmedic publie:
 
-l’art. 37 OAMéd24.
-Art. 62
+- a.
+  dans les 60 jours suivant la réception d’une demande complète d’autorisation de mise sur le marché, d’extension de l’indication ou d’extension de l’autorisation de mise sur le marché d’un médicament:
+  - 1. le nom et l’adresse du requérant,
+  - 2. la date de dépôt de la demande,
+  - 3. les principes actifs contenus dans le médicament,
+  - 4. le champ d’application envisagé,
+  - 5. les espèces animales visées;
+- b.
+  lorsqu’une demande d’autorisation de mise sur le marché, d’extension de l’indication ou d’extension de l’autorisation d’un médicament est approuvée, ou lorsqu’une autorisation de mise sur le marché est révoquée et que la décision afférente a été notifiée, notamment:
+  - 1. le nom et l’adresse du titulaire de l’autorisation ou du requérant,
+  - 2. la dénomination du médicament,
+  - 3. les principes actifs,
+  - 4. le champ d’application,
+  - 5. l’espèce animale visée,
+  - 6. la date de la décision;
+- c. lorsqu’une demande au sens de la let. b est rejetée ou retirée et que la décision afférente a été notifiée, les informations mentionnées à la let. b, ch. 1 et 3 à 6;
+- d. la durée de l’exclusivité des données octroyée en application des art. 11*a*et 11*b* LPTh;
+- e.
+  des rapports de synthèse, concernant notamment:
+  - 1. l’acceptation ou le rejet des demandes d’autorisation de mise sur le marché de médicaments à usage humain contenant de nouveaux principes actifs ou des demandes d’extension de l’indication de tels médicaments,
+  - 2. les plans de gestion des risques;
+- f. les résultats de la surveillance du marché présentant un intérêt pour la sécurité des médicaments;
+- g. des informations sur les mesures de surveillance du marché, en particulier lorsqu’elles comportent des recommandations d’action ou entraînent une modification de l’autorisation de mise sur le marché.
 
-Délais de déclaration
+<sup>2</sup> Il appartient au requérant de faire valoir, dans sa demande, des intérêts dignes de protection au maintien du secret qui pourraient s’opposer à la publication des données visées à l’al. 1, let. a.
 
-1 Les effets indésirables ci-après doivent être déclarés dans les délais suivants après
+<sup>3</sup> Les publications visées à l’al. 1 sont effectuées dans la langue de la procédure. Elles peuvent être faites en anglais si les documents scientifiques sur lesquels elles reposent sont rédigés dans cette langue.
 
-la prise de connaissance:
-a.
+## Section 2 Recommandations de dosage pour les médicaments utilisés en pédiatrie
 
-15 jours:
-1. tout effet indésirable grave,
-2. tout effet indésirable connu ou jusque-là inconnu devenant fréquent;
+###### Art. 69 Collecte et harmonisation
 
-b.
+<sup>1</sup> Les personnes exerçant une profession médicale qui travaillent dans les hôpitaux pédiatriques en Suisse transmettent à l’Office fédéral de la santé publique (OFSP) les données énoncées dans l’annexe concernant le dosage *Off Label* des médicaments utilisés en pédiatrie.
 
-60 jours : tout effet indésirable mineur, jusque-là inconnu.
+<sup>2</sup> Les données doivent correspondre à l’état des connaissances scientifiques et techniques ainsi qu’aux règles des sciences médicales et pharmaceutiques.
 
-2 Les signaux de sécurité doivent être déclarés après la constatation:
+<sup>3</sup> L’OFSP émet sur la base de ces données des recommandations de dosage *Off Label* harmonisées au niveau national.
 
-a.
+###### Art. 70 Publication des recommandations de dosage Off Label harmonisées
 
-immédiatement et au plus tard dans un délai de cinq jours pour les signaux
-de sécurité qui nécessitent rapidement des mesures visant à garantir la sécurité des médicaments;
+<sup>1</sup> Les recommandations de dosage *Off Label* harmonisées sont mises à la disposition des professionnels et des services fédéraux et cantonaux chargés de l’exécution de la LPTh sous la forme d’une liste publiée en ligne dans un format interopérable. Leur consultation est gratuite.
 
-b.
+<sup>2</sup> Les recommandations peuvent être réutilisées dans les systèmes d’information des hôpitaux ou dans des systèmes similaires. Ces systèmes doivent garantir que lors de la consultation des données, la source des recommandations est indiquée.
 
-dans un délai de 15 jours pour les autres signaux de sécurité portant sur un
-risque potentiellement grave.
+## Section 3 Publication des résultats des essais cliniques
 
-3 Les défauts de qualité constatés en Suisse ou à l’étranger au sens de l’art. 61, al. 6,
+###### Art. 71 Obligation de publier les résultats des essais cliniques
 
-doivent être déclarés à Swissmedic immédiatement et au plus tard dans les 15 jours
-suivant la constatation.
-Art. 62a25
+<sup>1</sup> Le titulaire de l’autorisation de mise sur le marché d’un médicament à usage humain contenant un nouveau principe actif est tenu de publier sous la forme d’un rapport, dans les trois mois suivant l’octroi de l’autorisation, les résultats des essais cliniques réalisés pour le développement du médicament.
 
-Obligation de déclarer tout soupçon de trafic illégal
+<sup>2</sup> Si l’autorité qui octroie les autorisations de mise sur le marché dans un pays disposant d’un contrôle des médicaments équivalent a déjà publié un rapport sur les résultats des essais cliniques, le titulaire de l’autorisation peut renvoyer à cette publication.
 
-Quiconque fabrique ou met sur le marché des médicaments est tenu de déclarer à
-Swissmedic sans tarder, mais au plus tard dans un délai de cinq jours, tout soupçon
-de trafic illégal, commis par des tiers, ayant un rapport avec son activité, l’un de ses
-produits ou un composant de ceux-ci.
+###### Art. 72 Contenu et forme
 
-24
-25
+<sup>1</sup> Les rapports sur les résultats des essais cliniques doivent contenir au moins les informations énumérées à l’annexe 5.
 
-24
+<sup>2</sup> Ils peuvent être publiés dans l’une des langues officielles ou en anglais.
 
-RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-Introduit par l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le
-domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+###### Art. 73 Protection des données, secret industriel et secret commercial
 
-812.212.21
+<sup>1</sup> Les rapports sur les résultats des essais cliniques doivent être anonymisés.
 
-Médicaments. O
+<sup>2</sup> Le titulaire de l’autorisation peut exclure de la publication les données relevant du secret industriel ou commercial.
 
-Art. 63
+# Chapitre 11 Traitement des données
 
-Obligation de déclarer des personnes habilitées à remettre ou
-à utiliser des médicaments à titre professionnel
+###### Art. 74 Traitement des données personnelles
 
-1 Les personnes qui remettent ou utilisent des médicaments à titre professionnel ou
+Swissmedic et les tiers mandatés par lui sont habilités à traiter les données personnelles dont ils ont besoin pour accomplir les tâches que leur confère la présente ordonnance. Il s’agit notamment:
 
-qui sont habilitées à le faire sont tenues de déclarer:
-a.
+- a. des données sur la santé recueillies dans le cadre de la surveillance du marché;
+- b. des données attestant que les personnes chargées d’assumer l’obligation de déclarer les effets indésirables de médicaments en vertu de l’art. 65, al. 3, sont dignes de confiance et possèdent les qualifications requises.
 
-tout effet indésirable grave présumé, lié à l’emploi d’un médicament;
+###### Art. 75 Exploitation de systèmes d’information
 
-b.
+<sup>1</sup> Swissmedic est responsable de la sécurité de l’exploitation de ses systèmes d’information et de la licéité du traitement des données.
 
-tout effet indésirable présumé, jusque-là inconnu;
+<sup>2</sup> Il édicte pour chaque système d’information un règlement applicable au traitement des données. Il y précise les mesures techniques et organisationnelles à mettre en œuvre pour assurer la sécurité et la protection des données traitées.
 
-c.
+<sup>3</sup> S’il délègue des tâches dans le domaine de la vigilance à des tiers, il assure le respect de la protection des données par voie contractuelle.
 
-tout défaut de qualité présumé;
+###### Art. 76 Droits d’accès
 
-d.
+<sup>1</sup>
 
-toute observation de faits graves ou jusque-là inconnus compromettant la
-sécurité des médicaments.
+L’accès en ligne aux systèmes d’information est octroyé aux services et personnes suivants, si cela est nécessaire pour l’accomplissement de leurs tâches:
 
-2 Ces déclarations doivent être communiquées aux services désignés par Swiss-
+- a. les membres du personnel de Swissmedic travaillant dans le domaine de la vigilance et de la surveillance du marché ainsi que les tiers mandatés pour accomplir des tâches dans ce domaine;
+- b. les membres du personnel de Swissmedic travaillant dans le domaine du droit pénal administratif;
+- c. les administrateurs de Swissmedic et des tiers mandatés.
 
-medic; elles doivent comprendre toutes les données importantes à disposition.
-3 Les effets indésirables graves et les faits graves observés doivent être déclarés dans
+<sup>2</sup> Tous les accès aux systèmes d’information sont consignés dans des procès-verbaux (journalisation). Les journaux sont conservés durant deux ans.
 
-un délai de 15 jours. Les défauts de qualité présumés doivent être déclarés immédiatement et au plus tard dans les 15 jours suivant la constatation. Tous les autres
-événements à déclarer doivent être communiqués dans les 60 jours.
-Art. 64
+###### Art. 77 Conservation et destruction des données
 
-Durée de l’obligation de déclarer
+<sup>1</sup>
 
-L’obligation de déclarer les événements et les effets indésirables liés à l’emploi d’un
-médicament ainsi que les défauts de qualité prend naissance au moment du dépôt de
-la demande d’autorisation de mise sur le marché et s’éteint à l’échéance de la date de
-péremption du dernier lot livré.
-Art. 65
+Les données concernant une personne sont conservées:
 
-Système de déclaration
+- a. pendant dix ans à compter de la dernière saisie;
+- b. pendant 20 ans à compter de la dernière saisie si celle-ci était fondée sur un jugement pénal ou une décision entrée en force de Swissmedic portant sur l’exercice d’une activité sans avoir obtenu l’autorisation requise de Swissmedic.
 
-1 Quiconque fabrique ou distribue des médicaments prêts à l’emploi doit s’assurer
+<sup>2</sup> Les données personnelles contenues dans les systèmes d’information de Swissmedic sont détruites dès l’expiration de l’autorisation de mise sur le marché du médicament visé par les déclarations et l’archivage du dossier d’autorisation.
 
-que toutes les informations soumises à l’obligation de déclarer sont recueillies par
-un organe central hébergé par le titulaire de l’autorisation ou le fabricant. Ces informations doivent être évaluées en permanence, et toutes les dispositions visant à
-réduire les risques éventuels doivent être prises.
-2 L’organe visé à l’al. 1 doit garantir que les informations à déclarer sont transmises
+# Chapitre 12 Dispositions finales
 
-à Swissmedic conformément aux dispositions en vigueur. Il doit fournir à Swissmedic, dans les délais fixés par celui-ci, des réponses complètes sur les risques liés à
-l’emploi des médicaments concernés.
-3 Le titulaire de l’autorisation ou le fabricant désigne un responsable technique
+## Section 1 Exécution
 
-qualifié chargé d’assumer l’obligation de déclarer les effets indésirables de médicaments. Il peut déléguer cette tâche à une tierce personne qualifiée. Les exigences
-auxquelles doit satisfaire celle-ci sont définies à l’art. 12, al. 1, let. d et 2, OAMéd26.
-4 Les établissements qui utilisent des produits sanguins labiles mettent en place à cet
+###### Art. 78 Exigences techniques et modalités
 
-effet un système d’assurance-qualité conformément à l’état des connaissances scien-
+Swissmedic peut préciser les exigences techniques et les modalités nécessaires à l’exécution de la présente ordonnance.
 
-26
+###### Art. 79 Mise à jour des annexes
 
-RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+<sup>1</sup> Le DFI peut adapter les annexes de la présente ordonnance en fonction des développements internationaux ou techniques.
 
-25
+<sup>2</sup> Il procède aux adaptations susceptibles de créer des entraves techniques au commerce en accord avec le Département fédéral de l’économie, de la formation et de la recherche.
 
-812.212.21
+<sup>3</sup> L’annexe 1 est mise à jour après consultation de la Commission des produits radiopharmaceutiques, conformément à l’art. 32 de l’ordonnance du 22 juin 1994 sur la radioprotection[^28].
 
-Substances thérapeutiques
+<sup>4</sup> Le DFI peut faire appel à des experts pour adapter l’annexe 2.
 
-tifiques et techniques. Ils désignent un responsable chargé d’assumer l’obligation de
-déclarer.
-Art. 66
-
-Contenu et forme de la déclaration
-
-1 Le contenu des déclarations prévues aux art. 61 à 65 doit être conforme aux bonnes
-
-pratiques de vigilance reconnues désignées à l’annexe 3.
-2 Swissmedic met les formulaires à disposition.
-
-Chapitre 9
-
-Principes des bonnes pratiques de laboratoire
-
-Art. 67
-1 Le requérant doit s’assurer que les programmes d’essais, la réalisation des diffé-
-
-rents essais, les méthodes appliquées et l’évaluation des résultats correspondent à
-l’état des connaissances scientifiques et techniques.
-2 Les essais non cliniques visant à établir les propriétés ou la sécurité de l’objet testé
-
-doivent être réalisés selon les principes de bonnes pratiques de laboratoire conformément à l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire27.
-3 Les dispositions de l’al. 2 ne sont pas applicables aux essais d’efficacité.
-4 Si le requérant ne peut respecter tout ou partie des exigences visées à l’al. 2 pour
-
-certains essais, il le justifie envers Swissmedic. Dans les cas dûment justifiés, Swissmedic évalue la qualité et la fiabilité de l’essai et vérifie si les exigences visées à
-l’al. 1 sont respectées; il décide de la prise en compte des essais non cliniques correspondants.
-
-Chapitre 10 Information
-Section 1
-Information du public
-Art. 68
-1 Swissmedic publie:
-
-a.
-
-27
-
-26
-
-dans les 60 jours suivant la réception d’une demande complète d’autorisation de mise sur le marché, d’extension de l’indication ou d’extension de
-l’autorisation de mise sur le marché d’un médicament:
-1. le nom et l’adresse du requérant,
-2. la date de dépôt de la demande,
-3. les principes actifs contenus dans le médicament,
-4. le champ d’application envisagé,
-5. les espèces animales visées;
-RS 813.112.1
-
-812.212.21
-
-Médicaments. O
-
-b.
-
-lorsqu’une demande d’autorisation de mise sur le marché, d’extension de
-l’indication ou d’extension de l’autorisation d’un médicament est approuvée,
-ou lorsqu’une autorisation de mise sur le marché est révoquée et que la décision afférente a été notifiée, notamment:
-1. le nom et l’adresse du titulaire de l’autorisation ou du requérant,
-2. la dénomination du médicament,
-3. les principes actifs,
-4. le champ d’application,
-5. l’espèce animale visée,
-6. la date de la décision;
-
-c.
-
-lorsqu’une demande au sens de la let. b est rejetée ou retirée et que la décision afférente a été notifiée, les informations mentionnées à la let. b, ch. 1 et
-3 à 6;
-
-d.
-
-la durée de l’exclusivité des données octroyée en application des art. 11a et
-11b LPTh;
-
-e.
-
-des rapports de synthèse, concernant notamment:
-1. l’acceptation ou le rejet des demandes d’autorisation de mise sur le
-marché de médicaments à usage humain contenant de nouveaux principes actifs ou des demandes d’extension de l’indication de tels médicaments,
-2. les plans de gestion des risques;
-
-f.
-
-les résultats de la surveillance du marché présentant un intérêt pour la sécurité des médicaments;
-
-g.
-
-des informations sur les mesures de surveillance du marché, en particulier
-lorsqu’elles comportent des recommandations d’action ou entraînent une
-modification de l’autorisation de mise sur le marché.
-
-2 Il appartient au requérant de faire valoir, dans sa demande, des intérêts dignes de
-
-protection au maintien du secret qui pourraient s’opposer à la publication des données visées à l’al. 1, let. a.
-3 Les publications visées à l’al. 1 sont effectuées dans la langue de la procédure.
-
-Elles peuvent être faites en anglais si les documents scientifiques sur lesquels elles
-reposent sont rédigés dans cette langue.
-
-Section 2
-Recommandations de dosage pour les médicaments utilisés en pédiatrie
-Art. 69
-
-Collecte et harmonisation
-
-1 Les personnes exerçant une profession médicale qui travaillent dans les hôpitaux
-
-pédiatriques en Suisse transmettent à l’Office fédéral de la santé publique (OFSP)
-les données énoncées dans l’annexe concernant le dosage Off Label des médicaments utilisés en pédiatrie.
-27
-
-812.212.21
-
-Substances thérapeutiques
-
-2 Les données doivent correspondre à l’état des connaissances scientifiques et tech-
-
-niques ainsi qu’aux règles des sciences médicales et pharmaceutiques.
-3 L’OFSP émet sur la base de ces données des recommandations de dosage Off
-
-Label harmonisées au niveau national.
-Art. 70
-
-Publication des recommandations de dosage Off Label harmonisées
-
-1 Les recommandations de dosage Off Label harmonisées sont mises à la disposition
-
-des professionnels et des services fédéraux et cantonaux chargés de l’exécution de la
-LPTh sous la forme d’une liste publiée en ligne dans un format interopérable. Leur
-consultation est gratuite.
-2 Les recommandations peuvent être réutilisées dans les systèmes d’information des
-
-hôpitaux ou dans des systèmes similaires. Ces systèmes doivent garantir que lors de
-la consultation des données, la source des recommandations est indiquée.
-
-Section 3
-
-Publication des résultats des essais cliniques
-
-Art. 71
-
-Obligation de publier les résultats des essais cliniques
-
-1 Le titulaire de l’autorisation de mise sur le marché d’un médicament à usage hu-
-
-main contenant un nouveau principe actif est tenu de publier sous la forme d’un
-rapport, dans les trois mois suivant l’octroi de l’autorisation, les résultats des essais
-cliniques réalisés pour le développement du médicament.
-2 Si l’autorité qui octroie les autorisations de mise sur le marché dans un pays disposant d’un contrôle des médicaments équivalent a déjà publié un rapport sur les
-résultats des essais cliniques, le titulaire de l’autorisation peut renvoyer à cette publication.
-
-Art. 72
-
-Contenu et forme
-
-1 Les rapports sur les résultats des essais cliniques doivent contenir au moins les
-
-informations énumérées à l’annexe 5.
-2 Ils peuvent être publiés dans l’une des langues officielles ou en anglais.
-
-Art. 73
-
-Protection des données, secret industriel et secret commercial
-
-1 Les rapports sur les résultats des essais cliniques doivent être anonymisés.
-2 Le titulaire de l’autorisation peut exclure de la publication les données relevant du
-
-secret industriel ou commercial.
-
-28
-
-812.212.21
-
-Médicaments. O
-
-Chapitre 11 Traitement des données
-Art. 74
-
-Traitement des données personnelles
-
-Swissmedic et les tiers mandatés par lui sont habilités à traiter les données personnelles dont ils ont besoin pour accomplir les tâches que leur confère la présente
-ordonnance. Il s’agit notamment:
-a.
-
-des données sur la santé recueillies dans le cadre de la surveillance du marché;
-
-b.
-
-des données attestant que les personnes chargées d’assumer l’obligation de
-déclarer les effets indésirables de médicaments en vertu de l’art. 65, al. 3,
-sont dignes de confiance et possèdent les qualifications requises.
-
-Art. 75
-
-Exploitation de systèmes d’information
-
-1 Swissmedic est responsable de la sécurité de l’exploitation de ses systèmes d’infor-
-
-mation et de la licéité du traitement des données.
-2 Il édicte pour chaque système d’information un règlement applicable au traitement
-
-des données. Il y précise les mesures techniques et organisationnelles à mettre en
-œuvre pour assurer la sécurité et la protection des données traitées.
-3 S’il délègue des tâches dans le domaine de la vigilance à des tiers, il assure le
-
-respect de la protection des données par voie contractuelle.
-Art. 76
-
-Droits d’accès
-
-1 L’accès en ligne aux systèmes d’information est octroyé aux services et personnes
-
-suivants, si cela est nécessaire pour l’accomplissement de leurs tâches:
-a.
-
-les membres du personnel de Swissmedic travaillant dans le domaine de la
-vigilance et de la surveillance du marché ainsi que les tiers mandatés pour
-accomplir des tâches dans ce domaine;
-
-b.
-
-les membres du personnel de Swissmedic travaillant dans le domaine du
-droit pénal administratif;
-
-c.
-
-les administrateurs de Swissmedic et des tiers mandatés.
-
-2 Tous les accès aux systèmes d’information sont consignés dans des procès-verbaux
-
-(journalisation). Les journaux sont conservés durant deux ans.
-Art. 77
-
-Conservation et destruction des données
-
-1 Les données concernant une personne sont conservées:
-
-a.
-
-pendant dix ans à compter de la dernière saisie;
-
-b.
-
-pendant 20 ans à compter de la dernière saisie si celle-ci était fondée sur un
-jugement pénal ou une décision entrée en force de Swissmedic portant sur
-l’exercice d’une activité sans avoir obtenu l’autorisation requise de Swissmedic.
-29
-
-812.212.21
-
-Substances thérapeutiques
-
-2 Les données personnelles contenues dans les systèmes d’information de Swiss-
-
-medic sont détruites dès l’expiration de l’autorisation de mise sur le marché du
-médicament visé par les déclarations et l’archivage du dossier d’autorisation.
-
-Chapitre 12 Dispositions finales
-Section 1
-Exécution
-Art. 78
-
-Exigences techniques et modalités
-
-Swissmedic peut préciser les exigences techniques et les modalités nécessaires à
-l’exécution de la présente ordonnance.
-Art. 79
-
-Mise à jour des annexes
-
-1 Le DFI peut adapter les annexes de la présente ordonnance en fonction des déve-
-
-loppements internationaux ou techniques.
-2 Il procède aux adaptations susceptibles de créer des entraves techniques au com-
-
-merce en accord avec le Département fédéral de l’économie, de la formation et de la
-recherche.
-3 L’annexe 1 est mise à jour après consultation de la Commission des produits radio-
-
-pharmaceutiques, conformément à l’art. 32 de l’ordonnance du 22 juin 1994 sur la
-radioprotection28.
-4 Le DFI peut faire appel à des experts pour adapter l’annexe 2.
-
-Art. 80
-
-Autorité compétente dans le domaine vétérinaire
+###### Art. 80 Autorité compétente dans le domaine vétérinaire
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires:
-a.
 
-exécute les dispositions de la présente ordonnance qui concernent l’autorisation de mise sur le marché des médicaments immunologiques à usage vétérinaire;
+- a. exécute les dispositions de la présente ordonnance qui concernent l’autorisation de mise sur le marché des médicaments immunologiques à usage vétérinaire;
+- b. procède à la libération officielle des lots pour les médicaments immunologiques à usage vétérinaire conformément à l’art. 17 LPTh.
 
-b.
+###### Art. 81 Collaboration de l’Office fédéral de l’environnement
 
-procède à la libération officielle des lots pour les médicaments immunologiques à usage vétérinaire conformément à l’art. 17 LPTh.
+<sup>1</sup> Avant la première autorisation d’un principe actif pour un médicament vétérinaire, il y a lieu d’obtenir l’accord de l’Office fédéral de l’environnement (OFEV). Pour l’exécution des autres dispositions, l’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en fait la demande.
 
-Art. 81
+<sup>2</sup> Avant la première utilisation d’un principe actif pour un médicament à usage humain, il y a lieu d’évaluer les risques pour l’environnement. L’évaluation s’effectue selon le guide du 1<sup>er</sup> juin 2006 pour l’évaluation du risque environnemental des médicaments à usage humain de l’EMA[^29]. L’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en fait la demande.
 
-Collaboration de l’Office fédéral de l’environnement
+<sup>3</sup> Pour l’exécution des dispositions concernant des médicaments contenant des OGM, la collaboration est régie par l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^30].
 
-1 Avant la première autorisation d’un principe actif pour un médicament vétérinaire,
+###### Art. 82 Communication de données
 
-il y a lieu d’obtenir l’accord de l’Office fédéral de l’environnement (OFEV). Pour
-l’exécution des autres dispositions, l’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en fait la demande.
-2 Avant la première utilisation d’un principe actif pour un médicament à usage
+Swissmedic communique sur demande à l’OFSP des données sur les risques liés aux vaccins. Lesdites données ne doivent pas contenir de données sensibles.
 
-humain, il y a lieu d’évaluer les risques pour l’environnement. L’évaluation s’effectue selon le guide du 1er juin 2006 pour l’évaluation du risque environnemental des
-28
+## Section 2 Abrogation et modification d’autres actes, dispositions transitoires
 
-30
-
-RS 814.501
-
-812.212.21
-
-Médicaments. O
-
-médicaments à usage humain de l’EMA29. L’OFEV est consulté en cas d’incidence
-particulière sur l’environnement ou s’il en fait la demande.
-3 Pour
-
-l’exécution des dispositions concernant des médicaments contenant des
-OGM, la collaboration est régie par l’ordonnance du 10 septembre 2008 sur la
-dissémination dans l’environnement30.
-Art. 82
-
-Communication de données
-
-Swissmedic communique sur demande à l’OFSP des données sur les risques liés aux
-vaccins. Lesdites données ne doivent pas contenir de données sensibles.
-
-Section 2
-Abrogation et modification d’autres actes, dispositions transitoires
-Art. 83
-
-Abrogation et modification d’autres actes
+###### Art. 83 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées à l’annexe 6.
-Art. 84
 
-Plan d’investigation pédiatrique
+###### Art. 84 Plan d’investigation pédiatrique
 
-Si un plan d’investigation pédiatrique concernant un médicament pour lequel une
-autorisation de mise sur le marché a été demandée avant le 1er janvier 2019 est
-soumis pour approbation à Swissmedic, l’obligation de présenter le plan d’investigation pédiatrique prévue à l’art. 5, al. 2, let. c, s’applique à toutes les modifications
-ultérieures du médicament.
-Art. 85
+Si un plan d’investigation pédiatrique concernant un médicament pour lequel une autorisation de mise sur le marché a été demandée avant le 1<sup>er</sup> janvier 2019 est soumis pour approbation à Swissmedic, l’obligation de présenter le plan d’investigation pédiatrique prévue à l’art. 5, al. 2, let. c, s’applique à toutes les modifications ultérieures du médicament.
 
-Médicaments autorisés selon l’ancien droit
+###### Art. 85 Médicaments autorisés selon l’ancien droit
 
-Les autorisations de mise sur le marché de médicaments délivrées avant l’entrée en
-vigueur de l’art. 16b LPTh doivent être renouvelées au moins une fois après le
-1er janvier 2019.
-Art. 86
+Les autorisations de mise sur le marché de médicaments délivrées avant l’entrée en vigueur de l’art. 16*b* LPTh doivent être renouvelées au moins une fois après le 1<sup>er</sup> janvier 2019.
 
-Exclusivité des données
+###### Art. 86 Exclusivité des données
 
-L’exclusivité des données prévue à l’art. 11b LPTh est octroyée uniquement aux
-médicaments pour lesquels une demande d’autorisation de mise sur le marché ou de
-modification de l’autorisation est déposée auprès de Swissmedic après le 1er janvier
-2019.
-Art. 87
+L’exclusivité des données prévue à l’art. 11*b* LPTh est octroyée uniquement aux médicaments pour lesquels une demande d’autorisation de mise sur le marché ou de modification de l’autorisation est déposée auprès de Swissmedic après le 1<sup>er</sup> janvier 2019.
 
-Procédés de fabrication des médicaments non standardisés
+###### Art. 87 Procédés de fabrication des médicaments non standardisés
 
-1 Les procédés de fabrication des médicaments non standardisés qui ne requéraient
+<sup>1</sup> Les procédés de fabrication des médicaments non standardisés qui ne requéraient pas d’autorisation jusqu’au 1<sup>er</sup> janvier 2019 et qui en requièrent désormais une en vertu de l’art. 33, al. 1, doivent faire l’objet d’une demande d’autorisation dans un délai d’un an à compter de la publication de la liste visée à l’art. 33, al. 2.
 
-pas d’autorisation jusqu’au 1er janvier 2019 et qui en requièrent désormais une en
-29
-30
+<sup>2</sup> Les médicaments fabriqués suivant le procédé énoncé à l’al. 1 peuvent rester sur le marché jusqu’à la décision de Swissmedic, sauf si celui-ci en décide autrement pour des raisons de sécurité.
 
-EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de
-l’EMA à l’adresse: www.ema.europa.eu.
-RS 814.911
+###### Art. 88 Médicaments de la catégorie de remise C
 
-31
+<sup>1</sup> Les professionnels habilités à remettre des médicaments de la catégorie de remise C conservent leur habilitation selon l’ancien droit jusqu’à ce que la nouvelle classification dans les catégories de remise entre en force pour les médicaments concernés.
 
-812.212.21
+<sup>2</sup> Les droguistes habilités à remettre des médicaments de la catégorie de remise C par les cantons en vertu de l’ancien droit conservent leur habilitation ou celle-ci peut être renouvelée jusqu’à ce que la nouvelle classification dans les catégories de remise entre en force pour tous les médicaments concernés.
 
-Substances thérapeutiques
+<sup>3</sup> Swissmedic informe les cantons de la clôture de la procédure de reclassification.
 
-vertu de l’art. 33, al. 1, doivent faire l’objet d’une demande d’autorisation dans un
-délai d’un an à compter de la publication de la liste visée à l’art. 33, al. 2.
-2 Les médicaments fabriqués suivant le procédé énoncé à l’al. 1 peuvent rester sur le
+###### Art. 89 Droguistes sans diplôme fédéral
 
-marché jusqu’à la décision de Swissmedic, sauf si celui-ci en décide autrement pour
-des raisons de sécurité.
-Art. 88
+Les droguistes non titulaires d’un diplôme fédéral qui, au 1<sup>er</sup> janvier 2019, étaient habilités à remettre des médicaments de la catégorie de remise D en vertu de l’art. 44*c* de l’ordonnance du 17 octobre 2001 sur les médicaments[^31] peuvent remettre ces médicaments jusqu’au 1<sup>er</sup> janvier 2024.
 
-Médicaments de la catégorie de remise C
+## Section 3 Entrée en vigueur
 
-1 Les professionnels habilités à remettre des médicaments de la catégorie de remise
+###### Art. 90
 
-C conservent leur habilitation selon l’ancien droit jusqu’à ce que la nouvelle classification dans les catégories de remise entre en force pour les médicaments concernés.
-2 Les droguistes habilités à remettre des médicaments de la catégorie de remise C
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019, sous réserve de l’al. 2.
 
-par les cantons en vertu de l’ancien droit conservent leur habilitation ou celle-ci peut
-être renouvelée jusqu’à ce que la nouvelle classification dans les catégories de
-remise entre en force pour tous les médicaments concernés.
-3 Swissmedic informe les cantons de la clôture de la procédure de reclassification.
-
-Art. 89
-
-Droguistes sans diplôme fédéral
-
-Les droguistes non titulaires d’un diplôme fédéral qui, au 1er janvier 2019, étaient
-habilités à remettre des médicaments de la catégorie de remise D en vertu de
-l’art. 44c de l’ordonnance du 17 octobre 2001 sur les médicaments31 peuvent remettre ces médicaments jusqu’au 1er janvier 2024.
-
-Section 3
-
-Entrée en vigueur
-
-Art. 90
-1 La présente ordonnance entre en vigueur le 1er janvier 2019, sous réserve de l’al. 2.
-2 Les art. 37, al. 2 et 3, et 51 entrent en vigueur le 1er janvier 2020.
-
-31
-
-32
-
-Dans la teneur du RO 2004 4037.
-
-812.212.21
-
-Médicaments. O
+<sup>2</sup> Les art. 37, al. 2 et 3, et 51 entrent en vigueur le 1<sup>er</sup> janvier 2020.
 
 Annexe 1
+
 (art. 37, al. 1, let. e)
 
-Principes actifs autorisés pour la fabrication de produits
-radiopharmaceutiques visés à l’art. 9, al. 2, let. a à cbis, et 2bis,
-LPTh
-1
+# Principes actifs autorisés pour la fabrication de produits radiopharmaceutiques visés à l’art. 9, al. 2, let. a à c<sup>bis</sup>, et 2<sup>bis</sup>, LPTh
 
-Principe
+## 1 Principe
 
-1.1
+- 1.1 Les principes actifs énumérés sous le ch. 3 peuvent servir à fabriquer des produits radiopharmaceutiques ou être utilisés en tant que tels en vertu de l’art. 37, al. 1, let. e. Les restrictions d’utilisation et les critères de qualité indiqués au ch. 3 doivent être respectés.
+- 1.2 La fabrication d’un produit radiopharmaceutique selon la présente annexe doit faire l’objet d’une documentation relative à la préparation répondant aux exigences prévues sous le ch. 4. Cette documentation doit être présentée lors des contrôles du respect des bonnes pratiques de fabrication.
+- 1.3 Chaque préparation fabriquée selon les critères de la présente annexe doit faire l’objet d’une prescription d’utilisation approuvée par le médecin nucléaire responsable au sein de l’hôpital.
+- 1.4 La documentation relative à la préparation et les prescriptions d’utilisation doivent être soumises à l’OFSP avant la première utilisation de la préparation.
 
-Les principes actifs énumérés sous le ch. 3 peuvent servir à fabriquer des
-produits radiopharmaceutiques ou être utilisés en tant que tels en vertu de
-l’art. 37, al. 1, let. e. Les restrictions d’utilisation et les critères de qualité indiqués au ch. 3 doivent être respectés.
+## 2 Critères
 
-1.2
+L’inscription de principes actifs dans la présente annexe tient compte de l’état des connaissances scientifiques et s’appuie en particulier sur les données disponibles concernant la qualité, la sécurité et l’efficacité des principes actifs.
 
-La fabrication d’un produit radiopharmaceutique selon la présente annexe
-doit faire l’objet d’une documentation relative à la préparation répondant
-aux exigences prévues sous le ch. 4. Cette documentation doit être présentée
-lors des contrôles du respect des bonnes pratiques de fabrication.
+## 3 Liste des principes actifs, restrictions d’utilisation et critères de qualité
 
-1.3
+| Principe actif | Restrictions d’utilisation | Exigences de qualité |
+|---|---|---|
+| [<sup>68</sup>Ga]Gallium-PSMA-HBED-CC Synonymes: [<sup>68</sup>Ga]-PSMA-11, <sup>68</sup>Ga-Labelled GLU-Urea-LYS(AHX)-HBED-CC | Imagerie de foyers tumoraux chez les patients atteints d’un adénocarcinome de la prostate | [<sup>68</sup>Ga]-PSMA-11 ≥ 95 % de la radioactivité totale à libération marquage au <sup>68</sup>Ga correspond à la Ph. Eur. PSMA-11 et ses complexes métalliques: ≤ 30 μg par dose |
+| [<sup>68</sup>Ga]Gallium-Oxodotreotidum Synonymes: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Imagerie de tumeurs neuroendocrines | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % de la radioactivité totale à libération marquage au <sup>68</sup>Ga correspond à la Ph. Eur. DOTATATE et ses complexes métalliques: ≤ 50 μg par dose |
+| [<sup>177</sup>Lu]Lutetium-Edotreotidum Synonymes: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-(Tyr3)‑Octreotid | Traitement de tumeurs progressives caractérisées par une densité élevée de récepteurs de la somatostatine de sous-type 2 | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % de la radioactivité totale à libération <sup>177</sup>Lu ≥ 99,9 % et <sup>177m</sup>Lu ≤ 0,07 % de la radioactivité totale à péremption DOTATOC et ses complexes métalliques: ≤ 240 μg par dose |
+| … | … | … |
 
-Chaque préparation fabriquée selon les critères de la présente annexe doit
-faire l’objet d’une prescription d’utilisation approuvée par le médecin nucléaire responsable au sein de l’hôpital.
-
-1.4
-
-La documentation relative à la préparation et les prescriptions d’utilisation
-doivent être soumises à l’OFSP avant la première utilisation de la préparation.
-
-2
-
-Critères
-
-L’inscription de principes actifs dans la présente annexe tient compte de l’état des
-connaissances scientifiques et s’appuie en particulier sur les données disponibles
-concernant la qualité, la sécurité et l’efficacité des principes actifs.
-
-3
-
-Liste des principes actifs, restrictions d’utilisation
-et critères de qualité
-
-Principe actif
-
-Restrictions d’utilisation
-
-Exigences de qualité
-
-[68Ga]Gallium-
-
-Imagerie de foyers tumoraux
-chez les patients atteints d’un adénocarcinome de la prostate
-
-[68Ga]-PSMA-11 ≥
-95 % de la radioactivité
-totale à libération
-
-PSMA-HBED-CC
-Synonymes:
-[68Ga]-PSMA-11,
-68Ga-Labelled GLUUrea-LYS(AHX)HBED-CC
-
-marquage au 68Ga
-correspond à la Ph. Eur.
-PSMA-11 et ses complexes métalliques:
-≤ 30 μg par dose
-
-33
-
-812.212.21
-
-Substances thérapeutiques
-
-Principe actif
-
-Restrictions d’utilisation
-
-Exigences de qualité
-
-[68Ga]GalliumOxodotreotidum
-
-Imagerie de tumeurs neuroendocrines
-
-[68Ga]-DOTATATE ≥
-95 % de la radioactivité
-totale à libération
-
-Synonymes:
-
-marquage au 68Ga
-correspond à la Ph. Eur.
-
-[68Ga]-DOTATATE,
-[68Ga]-DOTAOctreotate
-
-DOTATATE et ses
-complexes métalliques:
-≤ 50 μg par dose
-
-[177Lu]LutetiumEdotreotidum
-Synonymes:
-[177Lu]-DOTATOC,
-[177Lu]-DOTA(Tyr3)-Octreotid
-
-Traitement de tumeurs progressives caractérisées par
-une densité élevée de récepteurs
-de la somatostatine de sous-type 2
-
-[177Lu]-DOTATOC ≥
-95 % de la radioactivité
-totale à libération
-177Lu ≥ 99,9 % et
-177mLu ≤ 0,07 % de la
-radioactivité totale à
-péremption
-
-DOTATOC et ses
-complexes métalliques:
-≤ 240 μg par dose
-…
-
-…
-
-4
-
-…
-
-Documentation exigée
+## 4 Documentation exigée
 
 La documentation relative à une préparation doit contenir les informations suivantes:
 
-34
-
-a.
-
-intitulé;
-
-b.
-
-définition et étiquetage;
-
-c.
-
-indication et dosage de la préparation;
-
-d.
-
-remarques relatives à l’administration, au stockage et au délai d’utilisation;
-
-e.
-
-composition et indication des quantités pour un lot standard;
-
-f.
-
-justification de la composition et du mode d’administration;
-
-g.
-
-spécifications et prescriptions d’analyse de toutes les matières premières et,
-le cas échéant, des matériaux de base;
-
-h.
-
-description du procédé de fabrication;
-
-i.
-
-évaluation des risques à chaque étape de la fabrication;
-
-j.
-
-documents de validation du procédé de fabrication;
-
-k.
-
-spécifications et prescriptions d’analyse du produit fini, en particulier identification, pureté, teneur, analyses générales et analyses galéniques;
-
-Médicaments. O
-
-l.
-
-812.212.21
-
-justification des spécifications du produit fini.
-
-35
-
-812.212.21
-
-Substances thérapeutiques
+- a. intitulé;
+- b. définition et étiquetage;
+- c. indication et dosage de la préparation;
+- d. remarques relatives à l’administration, au stockage et au délai d’utilisation;
+- e. composition et indication des quantités pour un lot standard;
+- f. justification de la composition et du mode d’administration;
+- g. spécifications et prescriptions d’analyse de toutes les matières premières et, le cas échéant, des matériaux de base;
+- h. description du procédé de fabrication;
+- i. évaluation des risques à chaque étape de la fabrication;
+- j. documents de validation du procédé de fabrication;
+- k. spécifications et prescriptions d’analyse du produit fini, en particulier identification, pureté, teneur, analyses générales et analyses galéniques;
+- l. justification des spécifications du produit fini.
 
 Annexe 2
+
 (art. 45, al. 2)
 
-Indications et médicaments visés à l’art. 45, al. 1, let. a32
+# Indications et médicaments visés à l’art. 45, al. 1, let. a<sup>[^32]</sup>
 
-32
-
-36
-
-Ce texte n’est pas publié au RO (art. 5 LPubl; RS 170.512). ll peut être consulté sur le site
-Internet de l’OFSP sous: www.bag.admin.ch. La version du 15 septembre 2019 est applicable (RO 2019 2683).
-
-Médicaments. O
-
-812.212.21
 Annexe 3
+
 (art. 60 et 66)
 
-Règles de bonnes pratiques de vigilance
-1.
+# Règles de bonnes pratiques de vigilance
 
-33
+- 1.
+  Les directives suivantes s’appliquent en tant que règles de bonnes pratiques de vigilance dans le domaine des médicaments à usage humain:
+  - a. pour le plan de gestion des risques : ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du 18 novembre 2004[^33], directive de l’EMA du 31 mars 2017 (*Guideline on good pharmacovigilance practices* [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2)[^34];
+  - b. pour le rapport périodique sur la sécurité du médicament et le rapport bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du 17 décembre 2012[^35];
+  - c. pour les déclarations d’effets indésirables présumés d’un médicament: ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 2001[^36], ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre 2016[^37], ligne directrice E2D de l’ICH dans sa version du 1<sup>er</sup> novembre 2003[^38];
+  - d. pour le système de déclaration: la directive de l’EMA du 2 juillet 2012[^39] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
+  - e. pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)[^40].
+- 2.
+  Les directives suivantes s’appliquent en tant que règles de bonnes pratiques de vigilance dans le domaine des médicaments vétérinaires:
+  - a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale sur l’harmonisation dans le domaine des médicaments vétérinaires (VICH) dans sa version de juin 2006[^41];
+  - b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 2007[^42].
 
-34
-
-35
-
-36
-
-37
-
-38
-
-39
-
-Les directives suivantes s’appliquent en tant que règles de bonnes pratiques
-de vigilance dans le domaine des médicaments à usage humain:
-a. pour le plan de gestion des risques : ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du
-18 novembre 200433, directive de l’EMA du 31 mars 2017 (Guideline
-on good pharmacovigilance practices [GVP] – Module V.A und V.B,
-EMA/838713/2011 Rev 2)34;
-b. pour le rapport périodique sur la sécurité du médicament et le rapport
-bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du
-17 décembre 201235;
-c. pour les déclarations d’effets indésirables présumés d’un médicament:
-ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 200136,
-ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre
-201637, ligne directrice E2D de l’ICH dans sa version du 1er novembre
-200338;
-d. pour le système de déclaration: la directive de l’EMA du 2 juillet
-201239 (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
-
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des
-produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document
-sont proposées à l’adresse: www.swissmedic.ch.
-
-37
-
-812.212.21
-e.
-
-2.
-
-40
-
-41
-
-42
-
-38
-
-Substances thérapeutiques
-
-pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)40.
-
-Les directives suivantes s’appliquent en tant que règles de bonnes pratiques
-de vigilance dans le domaine des médicaments vétérinaires:
-a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale
-sur l’harmonisation dans le domaine des médicaments vétérinaires
-(VICH) dans sa version de juin 200641;
-b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 200742.
-
-Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des
-produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document
-sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
-des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-
-Médicaments. O
-
-812.212.21
 Annexe 4
+
 (art. 69, al. 1)
 
-Données concernant le dosage Off Label des médicaments
-utilisés en pédiatrie
-1.
+# Données concernant le dosage Off Label des médicaments utilisés en pédiatrie
 
-Les personnes exerçant une profession médicale qui travaillent dans un
-hôpital pédiatrique suisse transmettent à l’OFSP les données suivantes, dans
-la mesure où elles sont disponibles:
-a. dénomination du principe actif;
-b. classe d’âge;
-c. identifiant pour les nouveau-nés prématurés;
-d. poids corporel;
-e. indication;
-f. mode d’administration;
-g. dose individuelle;
-h. répétition des doses individuelles par jour;
-i. degré d’évidence;
-
-2.
-
-En outre, elles communiquent à l’OFSP toute remarque utile à l’élaboration
-des recommandations visées à l’art. 69, al. 3.
-
-39
-
-812.212.21
-
-Substances thérapeutiques
+- 1.
+  Les personnes exerçant une profession médicale qui travaillent dans un hôpital pédiatrique suisse transmettent à l’OFSP les données suivantes, dans la mesure où elles sont disponibles:
+  - a. dénomination du principe actif;
+  - b. classe d’âge;
+  - c. identifiant pour les nouveau-nés prématurés;
+  - d. poids corporel;
+  - e. indication;
+  - f. mode d’administration;
+  - g. dose individuelle;
+  - h. répétition des doses individuelles par jour;
+  - i. degré d’évidence;
+- 2. En outre, elles communiquent à l’OFSP toute remarque utile à l’élaboration des recommandations visées à l’art. 69, al. 3.
 
 Annexe 5
+
 (art. 72, al. 1)
 
-Exigences minimales applicables au rapport sur les résultats
-des essais cliniques
+# Exigences minimales applicables au rapport sur les résultats des essais cliniques
+
 Le rapport sur les résultats des essais cliniques doit contenir au moins les informations suivantes:
-a.
 
-nom de l’entreprise / nom du promoteur;
+- a. nom de l’entreprise / nom du promoteur;
+- b. nom de la préparation, y compris dosage et forme pharmaceutique;
+- c. pour une autorisation suisse: date de l’autorisation et numéro(s) d’autorisation de mise sur le marché;
+- d. nom du principe actif;
+- e. numéro de l’essai / numéro du protocole / numéro EudraCT;
+- f. intitulé de l’essai selon la dernière version du protocole, avec toutes les modifications et une brève description;
+- g. préparation soumise à l’essai;
+- h. médecins investigateurs;
+- i. information sur les centres d’étude;
+- j. publication, en particulier titre, éditeur et année de parution;
+- k. durée de l’essai;
+- l. phase et type d’essai;
+- m. objectifs de l’essai;
+- n. méthode d’essai;
+- o. nombre prévu et effectif de patients analysés;
+- p. diagnostic et critères d’inclusion;
+- q. informations sur la préparation étudiée, en particulier dosage, voie d’administration, numéro de lot;
+- r. durée du traitement;
+- s. informations sur la préparation de comparaison, en particulier dosage, voie d’administration, numéro de lot;
+- t. critères d’évaluation, en particulier efficacité et sécurité;
+- u. méthode statistique;
+- v. résumé et conclusion, en particulier résultats en termes d’efficacité et de sécurité;
+- w. date du rapport sur l’essai.
 
-b.
-
-nom de la préparation, y compris dosage et forme pharmaceutique;
-
-c.
-
-pour une autorisation suisse: date de l’autorisation et numéro(s) d’autorisation de mise sur le marché;
-
-d.
-
-nom du principe actif;
-
-e.
-
-numéro de l’essai / numéro du protocole / numéro EudraCT;
-
-f.
-
-intitulé de l’essai selon la dernière version du protocole, avec toutes les modifications et une brève description;
-
-g.
-
-préparation soumise à l’essai;
-
-h.
-
-médecins investigateurs;
-
-i.
-
-information sur les centres d’étude;
-
-j.
-
-publication, en particulier titre, éditeur et année de parution;
-
-k.
-
-durée de l’essai;
-
-l.
-
-phase et type d’essai;
-
-m. objectifs de l’essai;
-
-40
-
-n.
-
-méthode d’essai;
-
-o.
-
-nombre prévu et effectif de patients analysés;
-
-p.
-
-diagnostic et critères d’inclusion;
-
-q.
-
-informations sur la préparation étudiée, en particulier dosage, voie d’administration, numéro de lot;
-
-r.
-
-durée du traitement;
-
-s.
-
-informations sur la préparation de comparaison, en particulier dosage, voie
-d’administration, numéro de lot;
-
-t.
-
-critères d’évaluation, en particulier efficacité et sécurité;
-
-u.
-
-méthode statistique;
-
-v.
-
-résumé et conclusion, en particulier résultats en termes d’efficacité et de sécurité;
-
-w.
-
-date du rapport sur l’essai.
-
-Médicaments. O
-
-812.212.21
 Annexe 6
+
 (art. 83)
 
-Abrogation et modification d’autres actes
+# Abrogation et modification d’autres actes
+
 I
+
 Sont abrogées:
-1.
 
-l’ordonnance du 17 octobre 2001 sur les médicaments43;
-
-2.
-
-l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des
-produits thérapeutiques44;
-
-3.
-
-l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques45.
+- 1. l’ordonnance du 17 octobre 2001 sur les médicaments[^43];
+- 2. l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des produits thérapeutiques[^44];
+- 3. l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques[^45].
 
 II
+
 Les actes mentionnés ci-après sont modifiés comme suit:
-...46
 
-43
-44
-45
-46
+...[^46]
 
-[RO 2001 3420, 2004 4037 I 3 4057, 2005 2695 II 6, 2007 1961, 2008 4377, 2009 2643,
-2010 1295 I 3439 3863 4039 I, 2016 277 1171 I 4, 2017 2787 I II]
-[RO 2001 3010, 2006 4705 II 79, 2007 2235, 2008 1919 I, 2015 5019 I 3]
-[RO 2001 3025]
-Les mod. peuvent être consultées au RO 2018 3577.
-
-41
-
-812.212.21
-
-42
-
-Substances thérapeutiques
+[^1]: RS 812.21
+[^2]: RS 814.01
+[^3]: RS 817.0
+[^4]: RS 946.51
+[^5]: RS 810.211
+[^6]: RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^7]: RS 810.211
+[^8]: RS 451.61
+[^9]: RS 814.911
+[^10]: RS 814.911
+[^11]: RS 451.61
+[^12]: RS 232.14
+[^13]: Règlement (CE) no 1234/2008 de la Commission du 24 novembre 2008 concernant l’examen des modifications des termes d’une autorisation de mise sur le marché de médicaments à usage humain et de médicaments vétérinaires; JO L 334 du 12.12.2008, p. 7; modifié par le règlement (EU) no 712/2012, JO L 209 du 4.8.2012, p. 4.
+[^14]: RS 812.121.1
+[^15]: RS 832.112.31
+[^16]: RS 816.1
+[^17]: RS 816.11
+[^18]: GLN = Global Location Number
+[^19]: RS 816.1
+[^20]: RS 816.11
+[^21]: Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^22]: RS 812.212.27
+[^23]: RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^24]: RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^25]: Introduit par l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^26]: RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^27]: RS 813.112.1
+[^28]: RS 814.501
+[^29]: EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de l’EMA à l’adresse: www.ema.europa.eu.
+[^30]: RS 814.911
+[^31]: Dans la teneur du RO 2004 4037.
+[^32]: Ce texte n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). ll peut être consulté sur le site Internet de l’OFSP sous: www.bag.admin.ch. La version du 1er avril 2020 est applicable.
+[^33]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^34]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^35]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^36]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^37]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^38]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^39]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^40]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^41]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^42]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^43]: [RO 2001 3420, 2004 4037 I 3 4057, 2005 2695 II 6, 2007 1961, 2008 4377, 2009 2643, 2010 1295 I 3439 3863 4039 I, 2016 277 1171 I 4, 2017 2787 I II]
+[^44]: [RO 2001 3010, 2006 4705 II 79, 2007 2235, 2008 1919 I, 2015 5019 I 3]
+[^45]: [RO 2001 3025]
+[^46]: Les mod. peuvent être consultées au RO 2018 3577.
