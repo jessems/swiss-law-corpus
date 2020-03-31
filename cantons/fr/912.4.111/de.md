@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/30707/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "pdf"
 ---
 
 912.4.111
 Verordnung ILFD über die Reben und den Wein
-vom 01.10.2009 (Fassung in Kraft getreten am 01.07.2018)
+vom 01.10.2009 (Fassung in Kraft getreten am 01.04.2020)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
@@ -20,8 +20,8 @@ den Rebbau und die Einfuhr von Wein (Weinverordnung);
 gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
 Gebrauchsgegenstände (LMG) und die Verordnung des EDI vom 23. November 2005 über alkoholische Getränke;
 gestützt auf das Landwirtschaftsgesetz vom 3. Oktober 2006 (LandwG);
-gestützt auf das Ausführungsgesetz vom 9. Mai 1995 zum Bundesgesetz
-über Lebensmittel und Gebrauchsgegenstände;
+gestützt auf das Ausführungsgesetz vom 9. Mai 1995 zum Bundesgesetz über
+Lebensmittel und Gebrauchsgegenstände;
 gestützt auf das Landwirtschaftsreglement vom 27. März 2007 (LandwR);
 gestützt auf die Stellungnahme der Weinbaukommission,
 
@@ -33,8 +33,8 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Diese Verordnung regelt für die Reben und den Wein die Vollzugsmassnahmen im Sinne namentlich der Artikel 6 und 23 ff. LandwG sowie 10 ff.
-und 60 ff. LandwR.
+Diese Verordnung regelt für die Reben und den Wein die Vollzugsmassnahmen im Sinne namentlich der Artikel 6 und 23 ff. LandwG sowie 10 ff. und
+60 ff. LandwR.
 2
 Die in der Lebensmittelgesetzgebung vorgesehenen Spezialbestimmungen
 bleiben vorbehalten.
@@ -66,7 +66,8 @@ Baugesetzes (RPBG) festgelegt.
 Art. 4
 Rebbaukataster – Definition
 1
-Der Rebbaukataster umfasst alle Flächen, die zusammenhängend mit Reben bepflanzt sind und einheitlich bewirtschaftet werden (Art. 1 der Weinverordnung des Bundes), darunter:
+Der Rebbaukataster umfasst alle Flächen, die zusammenhängend mit Reben
+bepflanzt sind und einheitlich bewirtschaftet werden (Art. 1 der Weinverordnung des Bundes), darunter:
 a) die in der Rebbauzone gelegenen Grundstücke;
 b) die ausserhalb der Rebbauzone gelegenen Parzellen, die über eine Anpflanzungsbewilligung nach Artikel 9 verfügen.
 Art. 5
@@ -90,7 +91,8 @@ Art. 6
 Rebbaukataster – Gültigkeitserklärung der Daten
 1
 Die erforderlichen Daten werden im Rebbaukataster erst eingetragen oder
-erfasst, nachdem sie vom Amt für Landwirtschaft (das Amt) für gültig er klärt worden sind.
+erfasst, nachdem sie vom Amt für Landwirtschaft (das Amt) für gültig erklärt
+worden sind.
 
 2
 
@@ -106,7 +108,9 @@ Art. 8
 
 Pflichten der Eigentümerinnen und Eigentümer und der Bewirtschafterinnen und Bewirtschafter
 1
-Die Eigentümerinnen und Eigentümer oder Bewirtschafterinnen und Bewirtschafter der Rebgrundstücke müssen dem Amt laufend, spätestens jedoch bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach Artikel 5 melden.
+Die Eigentümerinnen und Eigentümer oder Bewirtschafterinnen und Bewirtschafter der Rebgrundstücke müssen dem Amt laufend, spätestens jedoch
+bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach Artikel 5
+melden.
 Art. 9
 Pflanzungen
 1
@@ -141,26 +145,26 @@ Die Neuanpflanzungen von Reben und die Erneuerung von Rebflächen sowie die Anba
 912.4.111
 
 Reben und Wein – V
-2
 
-Insbesondere ist jede Bewirtschafterin und jeder Bewirtschafter und gege benenfalls die Eigentümerin oder der Eigentümer gehalten:
+Insbesondere ist jede Bewirtschafterin und jeder Bewirtschafter und gegebenenfalls die Eigentümerin oder der Eigentümer gehalten:
 a) die in der Rebbauzone gelegenen Flächen mit ertragreichen Reben zu
 bepflanzen und zu unterhalten;
 b) innert nützlicher Frist geeignete Behandlungen zur Schädlingsbekämpfung vorzunehmen;
-c) die notwendigen Massnahmen zu treffen, um schädliche Pflanzen sowie Pflanzen, die eine gesundheitliche Gefahr für benachbarte Parzellen darstellen, zu vernichten.
+c) die notwendigen Massnahmen zu treffen, um schädliche Pflanzen sowie
+Pflanzen, die eine gesundheitliche Gefahr für benachbarte Parzellen
+darstellen, zu vernichten.
 3
 Werden diese Anforderungen nicht erfüllt, so kann das Amt anordnen, dass
 die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten ausgeführt werden.
+2
+
 Art. 12
 Rebsortenwahl
 1
-Erlaubt sind die Rebsorten im Rebsortenverzeichnis des Bundes.
+Erlaubt sind die Rebsorten nach Anhang 1.
 2
 Das Anpflanzen nicht erlaubter Rebsorten kann von der Direktion zu Versuchszwecken gestattet werden. Die Bewilligung kann an Bedingungen geknüpft werden.
-3
-
-Bezeichnung
-
+3 Bezeichnung
 Art. 13
 
 Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Anerkannte
@@ -188,14 +192,16 @@ Sie müssen ausserdem die Anforderungen der Artikel 16–19 erfüllen.
 912.4.111
 
 Reben und Wein – V
-3
 
 Ausserdem ist die Bewässerung der Reben ab dem Beginn des Farbumschlags der Beeren (véraison) verboten.
+3
+
 Art. 16
 
 Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Produktionsgebiete
 1
-Die in Artikel 13 festgelegten Bezeichnungen dürfen nur für Weine verwendet werden, die aus Trauben der Produktionsgebiete des Rebberges Vully bzw. des Rebberges Cheyres/Font hergestellt werden.
+Die in Artikel 13 festgelegten Bezeichnungen dürfen nur für Weine verwendet werden, die aus Trauben der Produktionsgebiete des Rebberges Vully
+bzw. des Rebberges Cheyres/Font hergestellt werden.
 2
 Der Rebberg Vully umfasst die Traubenproduktionsgebiete der Freiburger
 Gemeinde Mont-Vully sowie der Waadtländer Gemeinde Vully-les-Lacs.
@@ -203,8 +209,9 @@ Art. 17
 
 Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Zuckergehalt und Ertrag
 1
-Die natürlichen Mindestzuckergehalte und die Produktionseinschränkungen, die jedes Jahr von der Direktion nach Artikel 10 LandwR festgelegt
-werden, müssen eingehalten werden.
+Die natürlichen Mindestzuckergehalte und die Produktionseinschränkungen,
+die jedes Jahr von der Direktion nach Artikel 10 LandwR festgelegt werden,
+müssen eingehalten werden.
 2
 Für den Rebberg Vully gelten folgende natürliche Mindestzuckergehalte:
 a) Chasselas: 64° Oechsle
@@ -218,9 +225,9 @@ Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Weinbereitung
 Die Methoden der Weinbereitung müssen den vom Bundesrecht zugelassenen önologischen Verfahren und Behandlungen entsprechen. Die in Anhang
 2 genannten Methoden gelten für Weine mit kontrollierter Ursprungsbezeichnung.
 2
-Für den Erhalt einer kontrollierten Ursprungsbezeichnung gilt insbesondere, dass die Moste in separaten Behältern aufbewahrt werden müssen, auf
-denen der Ursprung und die Herkunft des Weins gut sichtbar angegeben
-sind.
+Für den Erhalt einer kontrollierten Ursprungsbezeichnung gilt insbesondere,
+dass die Moste in separaten Behältern aufbewahrt werden müssen, auf denen
+der Ursprung und die Herkunft des Weins gut sichtbar angegeben sind.
 2bis
 Für den Verschnitt dürfen nur Schweizer Weine der gleichen Farbe und
 der gleichen Klasse verwendet werden.
@@ -261,10 +268,11 @@ Art. 22
 Katasterbezeichnung
 1
 Ein Katastername kann zur Bezeichnung eines Weins verwendet werden,
-sofern er aus Trauben von Parzellen hergestellt wird, die unter diesem Namen im Kataster aufgeführt sind.
+sofern er aus Trauben von Parzellen hergestellt wird, die unter diesem Namen
+im Kataster aufgeführt sind.
 2
-Die Katasterbezeichnung kann auf eine oder mehrere angrenzende Parzel len ausgedehnt werden, sofern diese dieselbe Bodenqualität und Exposition
-aufweisen.
+Die Katasterbezeichnung kann auf eine oder mehrere angrenzende Parzellen
+ausgedehnt werden, sofern diese dieselbe Bodenqualität und Exposition aufweisen.
 Art. 23
 Flurbezeichnung
 1
@@ -281,25 +289,24 @@ mehreren Parzellen, die eine Betriebseinheit bilden.
 912.4.111
 
 Reben und Wein – V
-2
 
-Die Bezeichnung wird gebildet aus dem Ausdruck «Domaine» und dem
-Namen des Betriebsgebäudes, der Flurbezeichnung des Gebiets, in dem sich
-die Reben befinden, der Katasterbezeichnung der Parzelle oder der Parzel len, die das Weingut bilden, oder einem vom Bewirtschafter gewählten Fantasienamen.
+Die Bezeichnung wird gebildet aus dem Ausdruck «Domaine» und dem Namen des Betriebsgebäudes, der Flurbezeichnung des Gebiets, in dem sich die
+Reben befinden, der Katasterbezeichnung der Parzelle oder der Parzellen, die
+das Weingut bilden, oder einem vom Bewirtschafter gewählten Fantasienamen.
 3
 Nur wenn die oben genannten Bedingungen erfüllt sind, darf die Bezeichnung «Domaine» mit dem Namen des Eigentümers verbunden werden.
+2
+
 Art. 25
 Clos
 1
-Die Bezeichnung «Clos» wird für die Traubenernte einer oder mehrerer
-Parzellen verwendet, die als solche im Kataster eingetragen sind.
+Die Bezeichnung «Clos» wird für die Traubenernte einer oder mehrerer Parzellen verwendet, die als solche im Kataster eingetragen sind.
 2
 Die Bezeichnung setzt sich aus dem Katasternamen und dem Wort «Clos»
 zusammen.
 Art. 25a Spätlese
 1
-Die Angabe «Vendanges tardives» (Spätlese) ist Weinen aus Trauben vorbehalten, die frühestens 14 Tage nach dem für die Bezeichnung und die
-Rebsorte üblichen Erntedatum gelesen werden.
+Die Angabe «Vendanges tardives» (Spätlese) ist Weinen aus Trauben vorbehalten, die frühestens 14 Tage nach dem für die Bezeichnung und die Rebsorte üblichen Erntedatum gelesen werden.
 2
 Der natürliche Zuckergehalt muss über dem Jahresdurchschnitt liegen.
 3
@@ -319,8 +326,7 @@ Art. 26
 
 Qualitative und quantitative Weinlesekontrolle – Anwendungsbereich
 1
-Die qualitative und quantitative Weinlesekontrolle erfasst die gesamte
-Traubenernte, die für die Weinbereitung und -vermarktung bestimmt ist; Tafeltrauben fallen nicht unter diese Kontrollen.
+Die qualitative und quantitative Weinlesekontrolle erfasst die gesamte Traubenernte, die für die Weinbereitung und -vermarktung bestimmt ist; Tafeltrauben fallen nicht unter diese Kontrollen.
 
 7
 
@@ -335,36 +341,32 @@ Vor jeder Weinlese stellt das Amt, gestützt auf die Daten im Rebbaukataster, de
 welche die Traubenhöchstmengen festlegt, die für die Produktion von Wein
 verwendet werden dürfen (Art. 24b der Weinverordnung des Bundes).
 2
-Der Traubenpass muss der Einkellerin oder dem Einkellerer für jeden
-Traubenposten vorgelegt werden.
+Der Traubenpass muss der Einkellerin oder dem Einkellerer für jeden Traubenposten vorgelegt werden.
 Art. 28
-
 Qualitative und quantitative Weinlesekontrolle – Kontrollsystem
 1
 Die Weinlesekontrolle erfolgt nach dem Grundsatz der Eigenkontrolle
-durch die Einkellerin oder den Einkellerer und der Überwachung der Eigen kontrolle auf der Grundlage einer Risikoanalyse.
+durch die Einkellerin oder den Einkellerer und der Überwachung der Eigenkontrolle auf der Grundlage einer Risikoanalyse.
 Art. 29
 
 Qualitative und quantitative Weinlesekontrolle – Pflichten der
 Einkellerin oder des Einkellerers
 1
 Für die einzelnen Traubenposten muss die Einkellerin oder der Einkellerer
-in dem vom Amt zur Verfügung gestellten Informatiktool die Daten nach
-Artikel 29 der Weinverordnung des Bundes erfassen.
+in dem vom Amt zur Verfügung gestellten Informatiktool die Daten nach Artikel 29 der Weinverordnung des Bundes erfassen.
 2
-Die erfassten Daten müssen dem Amt bis spätestens 30. November des
-Weinjahrgangs übermittelt werden. Für Weine aus Spätlese endet die Frist
-am 31. Dezember.
+Die erfassten Daten müssen dem Amt bis spätestens 30. November des Weinjahrgangs übermittelt werden. Für Weine aus Spätlese endet die Frist am
+31. Dezember.
 Art. 29a
 
 Qualitative und quantitative Weinlesekontrolle – Überwachung
 der Eigenkontrolle
 1
-Das Amt wird mit der Überwachung der Eigenkontrolle der Einkellerin
-oder des Einkellerers auf der Grundlage einer Risikoanalyse beauftragt.
+Das Amt wird mit der Überwachung der Eigenkontrolle der Einkellerin oder
+des Einkellerers auf der Grundlage einer Risikoanalyse beauftragt.
 2
 Es verfügt dazu über Weinbaukommissärinnen und Weinbaukommissäre
-und kann für spezielle Kontrollen die Unterstützung des Amts für Lebens mittelsicherheit und Veterinärwesen anfordern.
+und kann für spezielle Kontrollen die Unterstützung des Amts für Lebensmittelsicherheit und Veterinärwesen anfordern.
 3
 Das Amt erstellt für jede Einkellerin und jeden Einkellerer, die Traubengut
 entsprechend den vom Amt ausgestellten Traubenpässen einkellern, ein Kellerblatt.
@@ -389,32 +391,33 @@ der Gesetzgebung über die Lebensmittelsicherheit.
 Art. 31
 Degustation – Kommission
 1
-Für die organoleptische Kontrolle des Weins (Art. 19) ernennt die Direkti on pro Amtsperiode eine Kommission für die Degustation von Weinen mit
+Für die organoleptische Kontrolle des Weins (Art. 19) ernennt die Direktion
+pro Amtsperiode eine Kommission für die Degustation von Weinen mit
 kontrollierter Ursprungsbezeichnung (KUB/AOC). Dieser gehören eine Präsidentin oder ein Präsident und 4 Mitglieder an.
 2
-Die Präsidentin oder der Präsident muss über eine angemessene Ausbildung und breite Erfahrung im Bereich der Önologie verfügen und gegenüber der Weinproduktion der Rebberge Vully und Cheyres unabhängig sein.
+Die Präsidentin oder der Präsident muss über eine angemessene Ausbildung
+und breite Erfahrung im Bereich der Önologie verfügen und gegenüber der
+Weinproduktion der Rebberge Vully und Cheyres unabhängig sein.
 3
 Die Mitglieder müssen aus den betreffenden Berufskreisen stammen und
 über die nötigen Fachkenntnisse verfügen.
 4
-Die Einzelheiten zur Organisation der Degustationen sind in einer getrenn ten Verordnung festgelegt.
+Die Einzelheiten zur Organisation der Degustationen sind in einer getrennten Verordnung festgelegt.
 Art. 32
 Degustation – Regelmässigkeit
 1
-Das Amt sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt
-alle drei Jahre einer Degustation unterzogen wird.
+Das Amt sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt alle
+drei Jahre einer Degustation unterzogen wird.
 Art. 33
 Finanzierung
 1
 Die Kosten für die Überwachung der Eigenkontrolle der Weinlese und die
 organoleptische Kontrolle des Weins gehen zulasten des Budgets des Staates.
 Art. 34
-5
 
 ...
 
-Schlussbestimmungen
-
+5 Schlussbestimmungen
 Art. 35
 Nachführung des Rebbaukatasters
 1
@@ -451,17 +454,166 @@ Art. 36
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
+A1
+
+ANHANG 1 – Liste der zugelassenen Rebsorten (Art. 12 und 14)
+
+Art. A1-1 Weisswein-Sorten
+1
+Liste der zugelassenen Weisswein-Sorten:
+Aligoté
+Altesse
+Amigne
+Arvine (petite)
+Auxerrois
+Bouvier
+Cabernet blanc
+Chardonnay
+Charmont
+Chasselas
+Completer
+Chenin blanc
+Divona
+Doral
+Elbling
+Freiburger
+10
+
+912.4.111
+
+Reben und Wein – V
+
+Gewürztraminer
+Gouais
+Johanniter
+Kerner
+Marsanne blanche
+Müller-Thurgau / Riesling-Sylvaner
+Muscaris
+Muscat
+Nobling
+Pinot blanc
+Pinot gris
+Räuschling
+Rèze
+Riesling
+Sauvignac
+Sauvignon blanc
+Sauvignon gris
+Sauvignon Soyhières
+Savagnin blanc
+Sémillon
+Seyval blanc
+Solaris
+Souvignier gris
+Sylvaner
+Viognier
+Art. A1-2 Rotwein-Sorten
+1
+Liste der zugelassenen Rotwein-Sorten:
+Ancellotta
+Cabernello
+Cabernet Cortis
+Cabernet dorsa
+Cabernet franc
+11
+
+912.4.111
+
+Reben und Wein – V
+
+Cabernet Jura
+Cabernet noir
+Cabernet-Sauvignon
+Carminoir
+Cornalin
+Cornarello
+Dakapo
+Diolinoir
+Divico
+Dornfelder
+Dunkelfelder
+Galotta
+Gamarello
+Gamaret
+Gamay
+Garanoir
+Humagne rouge
+Léon Millot
+Malbec
+Mara
+Maréchal Foch
+Merello
+Merlot
+Mondeuse
+Nerolo
+Pinot noir
+Regent
+Saint-Laurent
+Siramé
+Syrah
+Trousseau
+Zweigelt
+12
+
+912.4.111
+
+Reben und Wein – V
+
+A2
+
+ANHANG 2 – Methoden der Weinbereitung, die für die Weine mit
+kontrollierter Ursprungsbezeichnung zugelassen sind (Art. 18)
+
+Art. A2-1 Süssung
+1
+Die Süssung mit Traubenmost, konzentriertem Traubenmost, rektifiziertem
+Traubenmostkonzentrat oder ähnlichen Produkten ist verboten.
+2
+Bei Schaumwein darf für die Herstellung von Fülldosage oder Versanddosage rektifiziertes Traubenmostkonzentrat verwendet werden.
+Art. A2-2 Anreicherung
+1
+Die Anreicherungsverfahren dürfen eine Anhebung des Gesamtalkoholgehalts der frischen Weintrauben, des Traubenmosts, des teilweise vergorenen
+Traubenmosts, des Jungweins oder des Weins auf folgende Werte zur Folge
+haben:
+a) bis zu 14,5 Volumenprozent bei Weisswein;
+b) bis zu 15 Volumenprozent bei Rotwein und Roséwein.
+2
+Die Erhöhung des natürlichen Alkoholgehalts darf 2,5 Volumenprozent
+nicht überschreiten.
+Art. A2-3 Schwefeldioxidgehalt
+1
+Bei Weinen vom Typ Süsswein, Spätlese oder Beerenauslese darf der Gesamtschwefeldioxidgehalt bis zu 400 mg/l betragen.
+Als Süssweine gelten Weine mit einem als Summe aus Glucose und Fructose berechneten Zuckergehalt von 45 g/l oder mehr.
+2
+
+Art. A2-4 Gehalt an flüchtiger Säure
+1
+Für Weine mit einem Gesamtalkoholgehalt von mindestens 13 Volumenprozent, die entweder einen Reifungsprozess von mindestens zwei Jahren
+durchgemacht haben oder nach besonderen Verfahren hergestellt wurden,
+darf der Gehalt an flüchtiger Säure folgende Werte nicht überschreiten:
+a) für Weiss-, Rot- und Roséwein 20 Milliäquivalent pro Liter oder 1,2 g/l
+in Essigsäure ausgedrückt;
+b) für Likörwein 27 Milliäquivalent pro Liter oder 1,6 g/l in Essigsäure
+ausgedrückt.
+2
+Als besondere Verfahren gelten die Herstellung von Süssweinen im Sinne
+von Artikel A2-3, die Spätlese und die Beerenauslese.
+
+13
+
+912.4.111
+
+Reben und Wein – V
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 Anhang 2:
 
-Liste der Rebsorten, die für die Erzeugung von Wein mit
-kontrollierter Ursprungsbezeichnung zugelassen sind (Art. 14)
-Methoden der Weinbereitung, die für die Weine mit
-kontrollierter Ursprungsbezeichnung zugelassen sind (Art. 18)
+…
+…
 
-10
+14
 
 912.4.111
 
@@ -495,6 +647,17 @@ Beschluss
 25.04.2018
 25.04.2018
 25.04.2018
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
 
 Berührtes Element
 Erlass
@@ -524,6 +687,17 @@ Art. 29a
 Art. 29b
 Art. 33
 Art. 34
+Art. 12 Abs. 1
+Abschnitt A1
+Art. A1-1
+Art. A1-2
+Abschnitt A2
+Art. A2-1
+Art. A2-2
+Art. A2-3
+Art. A2-4
+Anhang 1
+Anhang 2
 
 Änderungstyp
 Grunderlass
@@ -552,6 +726,17 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 aufgehoben
 
 Inkrafttreten
@@ -582,6 +767,17 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Quelle (ASF seit 2002)
 2009_113
@@ -611,49 +807,60 @@ Quelle (ASF seit 2002)
 2018_028
 2018_028
 2018_028
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
 
 Inkrafttreten
 01.10.2009
+01.04.2020
 01.10.2009
 01.07.2015
 01.07.2011
-01.07.2011
-01.07.2018
-01.07.2011
-01.10.2009
-01.07.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2018
-01.07.2018
 
 Quelle (ASF seit 2002)
 2009_113
+2020_036
 2010_040
 2015_071
 2011_060
-2011_060
-2018_028
-2011_060
-2010_040
-2011_060
-2015_071
-2015_071
-2015_071
-2015_071
-2015_071
-2018_028
-2018_028
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 12 Abs. 1
 Art. 13
 Art. 14
 Art. 15
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+01.10.2009
+27.03.2020
+11.03.2010
+01.07.2015
+01.07.2011
+
+15
+
+912.4.111
+
+Reben und Wein – V
+Berührtes Element
 Art. 16
 Art. 16
 Art. 17
@@ -666,49 +873,6 @@ Art. 25a
 Art. 25b
 Art. 27
 Art. 28
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-
-Beschluss
-01.10.2009
-11.03.2010
-01.07.2015
-01.07.2011
-01.07.2011
-25.04.2018
-01.07.2011
-11.03.2010
-01.07.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-25.04.2018
-25.04.2018
-
-11
-
-912.4.111
-
-Reben und Wein – V
-Berührtes Element
 Art. 29
 Art. 29a
 Art. 29b
@@ -716,12 +880,34 @@ Art. 33
 Art. 34
 Art. 35a
 Art. 35b
+Abschnitt A1
+Art. A1-1
+Art. A1-2
+Abschnitt A2
+Art. A2-1
+Art. A2-2
+Art. A2-3
+Art. A2-4
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 2
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -729,12 +915,34 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+eingefügt
+aufgehoben
 
 Beschluss
+01.07.2011
+25.04.2018
+01.07.2011
+11.03.2010
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+25.04.2018
+25.04.2018
 25.04.2018
 25.04.2018
 25.04.2018
@@ -742,14 +950,36 @@ Beschluss
 25.04.2018
 11.03.2010
 01.07.2015
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
 11.03.2010
 01.07.2011
 18.12.2013
+27.03.2020
 01.07.2015
+27.03.2020
 
-12
+16
 
 Inkrafttreten
+01.07.2011
+01.07.2018
+01.07.2011
+01.10.2009
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2018
+01.07.2018
 01.07.2015
 01.07.2018
 01.07.2018
@@ -757,12 +987,34 @@ Inkrafttreten
 01.07.2018
 01.10.2009
 01.07.2015
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.10.2009
 01.07.2011
 01.10.2013
+01.04.2020
 01.07.2015
+01.04.2020
 
 Quelle (ASF seit 2002)
+2011_060
+2018_028
+2011_060
+2010_040
+2011_060
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2018_028
+2018_028
 2018_028
 2018_028
 2018_028
@@ -770,154 +1022,17 @@ Quelle (ASF seit 2002)
 2018_028
 2010_040
 2015_071
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
 2010_040
 2011_060
 2013_134
+2020_036
 2015_071
-
-912.4.111
-
-Reben und Wein – V
-
-ANHANG 1
-Liste der Rebsorten, die für die Erzeugung von Wein mit kontrollierter
-Ursprungsbezeichnung zugelassen sind (Art. 14)
-Weisswein-Sorten
-
-Rotwein-Sorten
-
-Auxerrois
-
-Cabernet Dorsa
-
-Bouvier
-
-Cabernet franc
-
-Chardonnay
-
-Cabernet Jura
-
-Charmont
-
-Cabernet-Sauvignon
-
-Chasselas
-
-Carminoir
-
-Doral
-
-Dakapo
-
-Freiburger
-
-Diolinoir
-
-Gewürztraminer
-
-Divico
-
-Johanniter
-
-Dornfelder
-
-Kerner
-
-Dunkelfelder
-
-Muscat
-
-Gallota
-
-Pinot Blanc
-
-Gamaret
-
-Pinot Gris
-
-Gamay
-
-Riesling
-
-Garanoir
-
-Riesling-Sylvaner
-
-Malbec
-
-Sauvignon blanc
-
-Mara (C41)
-
-Sauvignon Gris
-
-Merlot
-
-Savagnin blanc
-
-Pinot Noir
-
-Seyval blanc
-
-Regent
-
-Solaris
-
-Saint-Laurent
-
-Sylvaner
-
-Siramé
-
-Viognier
-
-Syrah
-Zweigelt
-
-1
-
-912.4.111
-
-Reben und Wein – V
-
-ANHANG 2
-Methoden der Weinbereitung, die für die Weine mit kontrollierter
-Ursprungsbezeichnung zugelassen sind (Art. 18)
-1. Süssung
-Die Süssung mit Traubenmost, konzentriertem Traubenmost, rektifiziertem
-Traubenmostkonzentrat oder ähnlichen Produkten ist verboten.
-Bei Schaumwein darf für die Herstellung von Fülldosage oder
-Versanddosage rektifiziertes Traubenmostkonzentrat verwendet werden.
-2. Anreicherung
-Die
-Anreicherungsverfahren
-dürfen
-eine
-Anhebung
-des
-Gesamtalkoholgehalts der frischen Weintrauben, des Traubenmosts, des
-teilweise vergorenen Traubenmosts, des Jungweins oder des Weins auf
-folgende Werte zur Folge haben:
-a) bis zu 14,5 Volumenprozent bei Weisswein;
-b) bis zu 15 Volumenprozent bei Rotwein und Roséwein.
-Die Erhöhung des natürlichen Alkoholgehalts darf 2,5 Volumenprozent
-nicht überschreiten.
-3. Schwefeldioxidgehalt
-Bei Weinen vom Typ Süsswein, Spätlese oder Beerenauslese darf der
-Gesamtschwefeldioxidgehalt bis zu 400 mg/l betragen.
-Als Süssweine gelten Weine mit einem als Summe aus Glucose und
-Fructose berechneten Zuckergehalt von 45 g/l oder mehr.
-4. Gehalt an flüchtiger Säure
-Für Weine mit einem Gesamtalkoholgehalt von mindestens
-13 Volumenprozent, die entweder einen Reifungsprozess von mindestens
-zwei Jahren durchgemacht haben oder nach besonderen Verfahren
-hergestellt wurden, darf der Gehalt an flüchtiger Säure folgende Werte
-nicht überschreiten:
-a) für Weiss-, Rot- und Roséwein 20 Milliäquivalent pro Liter oder 1,2 g/l
-in Essigsäure ausgedrückt;
-b) für Likörwein 27 Milliäquivalent pro Liter oder 1,6 g/l in Essigsäure
-ausgedrückt.
-Als besondere Verfahren gelten die Herstellung von Süssweinen im Sinne
-von Ziffer 3, die Spätlese und die Beerenauslese.
-1
+2020_036
