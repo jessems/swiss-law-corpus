@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/3476/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (GPR)
-Vom 10. März 1992 (Stand 1. Juli 2019)
+Vom 10. März 1992 (Stand 1. April 2020)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 59–65, 69 und 131 der Kantonsverfassung,
@@ -144,19 +144,16 @@ wie folgt angeordnet:
 Vom Regierungsrat
 a)
 die periodischen Wahlen in Kanton, Bezirken, Kreisen und Gemeinden;
-b)
-die Ersatzwahlen für Behörden und Beamte des Kantons und der Bezirke;
+b) * die Ersatzwahlen für Behörden des Kantons;
 c)
 die Abstimmungen in kantonalen Angelegenheiten.
-2. * Vom zuständigen Departement
-a) * die Ersatzwahlen für Behörden der Kreise;
-b)
-die Ersatzwahlen für Gemeinderäte.
+2. * Von der Staatskanzlei
+a) * die Ersatzwahlen für Behörden der Bezirke und Kreise;
+b) * …
 3.
 Vom Gemeinderat
-a)
-die Ersatzwahlen für die Schulpflege und die von der Gemeinde zu
-wählenden Kommissionen;
+a) * die Ersatzwahlen für Gemeinderäte, die Schulpflege und die von der
+Gemeinde zu wählenden Kommissionen;
 b)
 die Wahlen von Abgeordneten in die Gemeindeverbände gemäss Gemeindeordnung;
 c)
@@ -377,18 +374,32 @@ wird dieser nur einmal gezählt.
 § 29a * 4. Erster Wahlgang
 a) Wahlvorschläge
 1 Die Wahlvorschläge sind von 10 Stimmberechtigten des betreffenden Wahlkreises
-zu unterzeichnen und müssen bei Kantons-, Bezirks- und Kreiswahlen bis zum 58.,
-bei den übrigen Wahlen bis zum 44. Tag vor dem Hauptwahltag jeweils bis spätestens 12.00 Uhr bei der zuständigen Behörde eintreffen. Nach Ablauf dieser Frist ist
-ein Rückzug der Anmeldung nicht mehr zulässig. *
+zu unterzeichnen und müssen bei Kantons-, Bezirks- und Kreiswahlen im Allgemeinen bis zum 58., bei Wahlen von Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten bis zum 65., bei den übrigen Wahlen bis zum 44. Tag vor dem
+Hauptwahltag jeweils bis spätestens 12.00 Uhr bei der zuständigen Behörde eintreffen. Nach Ablauf dieser Fristen ist ein Rückzug der Anmeldung nicht mehr zulässig. *
+1bis Personen, die in verschiedenen Wahlkreisen oder auf mehreren Wahlvorschlägen
+desselben Wahlkreises gleichzeitig für die gleiche Funktion kandidieren, werden auf
+allen Wahlvorschlägen gestrichen. *
 2 Dem Wahlvorschlag sind ein Wahlfähigkeitsausweis und eine schriftliche Wahlannahmeerklärung beizulegen.
 3 Kommt es zu einer Urnenwahl, sind die Vorgeschlagenen den Stimmberechtigten
 schriftlich zur Kenntnis zu bringen.
+3bis Die Namen der als Bezirksgerichtspräsidentin oder Bezirksgerichtspräsident
+kandidierenden Personen sind unmittelbar nach Ablauf der Anmeldefrist beziehungsweise der Nachmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen. *
 4 Die Bekanntmachung, die Einreichungsstelle sowie der Inhalt und die Gestaltung
 der Wahlvorschläge werden in der Verordnung geregelt.
+§ 29b * abis) Wahlen der Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten
+1 Sind bei Gesamterneuerungswahlen und Ersatzwahlen von Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten mehrere Stellen zu besetzen, werden die
+einzelnen Stellen unter Angabe des Pensums nummeriert und separat ausgeschrieben.
 § 30 * b) Wahl mit Urnengang
 1 Im ersten Wahlgang kann jeder wahlfähige Stimmberechtigte als Kandidat gültige
-Stimmen erhalten.
-2 Erreichen zu viele Kandidaten das absolute Mehr, sind jene mit den meisten Stimmen gewählt.
+Stimmen erhalten. Davon ausgenommen sind die für das Amt als Bezirksgerichtspräsidentin oder Bezirksgerichtspräsident kandidierenden Personen. Diese müssen
+im Rahmen des Verfahrens gemäss den §§ 29a–30a vorgängig angemeldet sein. *
+
+10
+
+131.100
+2 Erreichen zu viele Kandidaten das absolute Mehr, sind jene mit den meisten Stim-
+
+men gewählt.
 § 30a * c) Wahl ohne Urnengang, Nachmeldefrist, Ergänzungswahl
 1 Sind weniger oder gleich viele wählbare Kandidatinnen oder Kandidaten vorgeschlagen, als zu wählen sind, ist mit der Publikation der Namen eine Nachmeldefrist
 von 5 Tagen anzusetzen, innert der neue Vorschläge eingereicht werden können.
@@ -398,10 +409,6 @@ beziehungsweise vom Wahlbüro als in stiller Wahl gewählt erklärt.
 § 30b * d) Ausschluss der stillen Wahl
 1 Bei der Wahl des Ständerates, des Regierungsrates und des Gemeinderates sowie
 des Gemeindeammanns und des Vizeammanns ist § 30a nicht anwendbar. Eine Urnenwahl findet in jedem Fall statt.
-
-10
-
-131.100
 § 31
 
 5. Zweiter Wahlgang
@@ -414,7 +421,16 @@ Frist 5 Tage. *
 2 Der Anmeldung sind ein Wahlfähigkeitsausweis und eine schriftliche Wahlannahmeerklärung beizulegen.
 3 Die Anmeldungen müssen bei Gemeindewahlen bei der Gemeindekanzlei zuhanden des Wahlbüros und bei übrigen Wahlen bei der Staatskanzlei jeweils bis spätestens 12.00 Uhr eintreffen. *
 4 Ein Rückzug der Anmeldung ist nicht zulässig.
-5 Die Namen der angemeldeten Kandidaten sind unmittelbar nach Ablauf der Anmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen und den Stimmberechtigten mit dem Stimmzettel schriftlich zur Kenntnis zu bringen. *
+5 Die Namen der angemeldeten Kandidierenden sind unmittelbar nach Ablauf der
+Anmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen und den
+Stimmberechtigten mit dem Stimmzettel schriftlich zur Kenntnis zu bringen. *
+6 Bei Wahlen von Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten
+sind die Namen der Kandidierenden unmittelbar nach Ablauf der Anmeldefrist beziehungsweise der Nachmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen und den Stimmberechtigten mit dem Stimmzettel schriftlich zur Kenntnis
+zu bringen. *
+
+11
+
+131.100
 § 33 * c) Wahl ohne Urnengang, Ergänzungswahl
 1 Sind im zweiten Wahlgang weniger oder gleich viele wählbare Kandidatinnen oder
 Kandidaten vorgeschlagen, als zu wählen sind, ist mit der Publikation der Namen
@@ -434,10 +450,6 @@ b) * bei Bezirks- und Kreiswahlen der Vorsteherin oder dem Vorsteher des zustän
 c) * …
 d)
 bei Gemeindewahlen dem Präsidenten des Wahlbüros.
-
-11
-
-131.100
 § 35
 7. Wahl
 1 Das Wahlergebnis ist den Gewählten sofort zu eröffnen.
@@ -446,10 +458,17 @@ Wahlgang Gewählten der Behörde innert 3 Tagen nach dem ersten Wahlgang zu
 erklären, ob sie die Wahl annehmen. Bei Annahme der Wahl haben sie ihre Wahlfähigkeitsausweise einzureichen. *
 § 36
 8. Rücktritt während der Amtsdauer
-1 Will eine gewählte Person während der Amtsdauer zurücktreten, hat sie dies der
-für die Genehmigung des Wahlprotokolls zuständigen Behörde oder dem zuständigen Departement schriftlich und begründet bekannt zu geben. *
-2 Ein vorzeitiger Rücktritt wird auf den Zeitpunkt der Ersetzung wirksam.
+1 Will eine gewählte Person während der Amtsdauer zurücktreten, hat sie dies dem
+zuständigen Departement oder der zuständigen Behörde schriftlich und begründet
+bekannt zu geben. *
+2 Ein vorzeitiger Rücktritt wird in der Regel auf den Zeitpunkt der Ersetzung wirksam. Bei Krankheit oder Wohnsitzwechsel wird er ausnahmsweise sofort wirksam. *
+3 Ein vorzeitiger Rücktritt bedarf der Zustimmung des zuständigen Departements
+oder der zuständigen Behörde. Bei vorzeitigen Rücktritten von Richterinnen und
+Richtern ist die Justizleitung die zuständige Behörde. *
 
+12
+
+131.100
 3.2. Wahlen in der Gemeindeversammlung
 § 37
 Durchführung
@@ -472,9 +491,6 @@ oder Ablehnung der Wahl zu erklären.
 Weitere Bestimmungen
 1 Die Vorschriften in den §§ 18, 21–27, 29, 30 Abs. 2, 34–36 dieses Gesetzes kommen bei den Versammlungswahlen sinngemäss zur Anwendung.
 
-12
-
-131.100
 4. Referendum und Initiative *
 4.1. Fakultatives Referendum im Kanton *
 § 40
@@ -486,6 +502,10 @@ Amtsblatt an, die dem fakultativen Referendum unterstehen. *
 § 41
 2. Frist
 1 Die Referendumsfrist dauert 90 Tage von der amtlichen Veröffentlichung an.
+
+13
+
+131.100
 § 42
 3. Unterschriftenliste
 1 Die Zustimmung zum Referendumsbegehren erfolgt durch Einzelunterschrift auf
@@ -497,7 +517,7 @@ den Namen der Gemeinde, in der sämtliche Unterzeichner der Liste ihren
 politischen Wohnsitz haben;
 b) * die Bezeichnung des Erlasses oder des Beschlusses mit dem Datum der Verabschiedung durch den Grossen Rat;
 c) * den Hinweis, dass sich strafbar macht, wer unbefugt an einem Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für ein
-Referendum fälscht (Art. 282 StGB 1)) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB);
+Referendum fälscht (Art. 282 StGB 1) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB);
 d) * die Namen und Adressen von mindestens 5 stimmberechtigten Urheberinnen
 und Urhebern des Referendums (Referendumskomitee).
 § 43
@@ -508,15 +528,8 @@ Schreibunfähige können die Eintragung ihres Namens durch eine stimmberechtigte
 Person ihrer Wahl vornehmen lassen. *
 2 Sie müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität
 nötig sind, wie Vornamen, Jahrgang, Adresse.
-3 Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben.
-
-1)
-
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0
-
-13
-
-131.100
+3
+Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben.
 § 44
 5. Stimmrechtsbescheinigung
 1 Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Referendumsfrist dem
@@ -531,8 +544,16 @@ zurück.
 1 Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in § 43 genannten Voraussetzungen nicht erfüllt sind.
 2 Haben Stimmberechtigte mehrmals unterschrieben, so wird nur eine Unterschrift
 bescheinigt.
+1)
+
+14
+
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
+
+131.100
 3 Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben.
 4 Kontrolllisten sind nach Rechtskraft der Abstimmung zu vernichten.
+
 § 46
 7. Einreichung des Referendums, Vernichtung der Unterschriftenlisten
 1 Das Referendumsbegehren ist innerhalb der Referendumsfrist der Staatskanzlei
@@ -553,14 +574,15 @@ oder 44 nicht erfüllen oder die nach Ablauf der Referendumsfrist eingereicht wo
 sind, sowie Unterschriften von Unterzeichnern, deren Stimmberechtigung nicht oder
 zu Unrecht bescheinigt worden ist.
 3 Die Staatskanzlei erstattet dem Regierungsrat über das Prüfungsergebnis Bericht. *
-14
-
-131.100
 § 49
 b) Anordnungen des Regierungsrates
 1 Der Regierungsrat stellt das Zustandekommen oder Nichtzustandekommen des
 Referendums fest und veröffentlicht den entsprechenden Beschluss unter Angabe
 der Zahl der gültigen und ungültigen Unterschriften im Amtsblatt.
+
+15
+
+131.100
 
 4.2. Volksinitiativen im Kanton *
 § 50
@@ -587,16 +609,15 @@ Formvorschriften unterbreiten.
 2 Der Titel eines Initiativbegehrens ist in jedem Fall vor Beginn der Unterschriftensammlung zur Prüfung vorzulegen. Ist er irreführend, enthält er kommerzielle oder
 persönliche Werbung oder gibt er zu Verwechslungen Anlass, wird er nach Anhörung des Initiativkomitees durch die Staatskanzlei geändert.
 § 52 * 3. Hinterlegung der Unterschriftenliste
-1
-Vor Beginn der Unterschriftensammlung ist die bereinigte Unterschriftenliste bei
+1 Vor Beginn der Unterschriftensammlung ist die bereinigte Unterschriftenliste bei
 der Staatskanzlei zu hinterlegen.
 2 Titel, Text und Namen der Urheber des Initiativbegehrens werden von der Staatskanzlei im Amtsblatt veröffentlicht.
 
 1)
 
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
+16
 
-15
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
 
 131.100
 § 53
@@ -634,7 +655,7 @@ der Materie zu genügen.
 erklärt der Grosse Rat den mängelfreien Teil des Initiativbegehrens für gültig, sofern
 dieser eine sinnvolle Regelung darstellt.
 
-16
+17
 
 131.100
 § 58
@@ -671,7 +692,7 @@ Rückzug bis zum Zustimmungsbeschluss zulässig.
 Beschlüsse des Grossen Rates über die Gültigkeit eines Initiativbegehrens sowie
 der Rückzug eines solchen sind im Amtsblatt zu publizieren.
 
-17
+18
 
 131.100
 4.3. Referendum und Initiativen in Gemeinden und
@@ -688,8 +709,7 @@ a)
 den Wortlaut des Begehrens,
 b)
 den Hinweis, dass sich strafbar macht, wer unbefugt an einem Initiativ- oder
-Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für eine Initiative oder ein Referendum fälscht (Art. 282 StGB)
-oder wer bei einer Unterschriftensammlung für eine Initiative oder ein Referendum besticht oder sich bestechen lässt (Art. 281 StGB).
+Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für eine Initiative oder ein Referendum fälscht (Art. 282 StGB) oder wer bei einer Unterschriftensammlung für eine Initiative oder ein Referendum besticht oder sich bestechen lässt (Art. 281 StGB).
 § 62c * Inhalt
 1 Das Initiativbegehren kann jeweils nur einen einzelnen, in die Zuständigkeit der
 Gesamtheit der Stimmberechtigten an der Urne, der Gemeindeversammlung oder
@@ -702,7 +722,7 @@ der Stimmberechtigten am Tag der Hinterlegung des Initiativ- oder Referendumsbeg
 § 62e * Hinterlegung
 1 Vor Beginn der Unterschriftensammlung für ein Initiativ- oder Referendumsbegehren ist die Unterschriftenliste bei der Gemeindekanzlei zu hinterlegen.
 
-18
+19
 
 131.100
 § 62f * Einreichung, Rückzug
@@ -730,7 +750,7 @@ Untersuchung von Amtes wegen
 wenn ihm Unregelmässigkeiten oder Unklarheiten zur Kenntnis gelangen. *
 2 Es trifft die erforderlichen Anordnungen zur Behebung festgestellter Mängel.
 
-19
+20
 
 131.100
 5.2. Beschwerden
@@ -765,12 +785,12 @@ Aufschiebende Wirkung
 Das Verwaltungsgericht entscheidet über Wahl- und Abstimmungsbeschwerden
 betreffend die kantonalen Wahlen und Abstimmungen als einzige Instanz.
 
-20
+21
 
 131.100
-2 Der Regierungsrat entscheidet über Stimmrechtsbeschwerden sowie über
+2 Der Regierungsrat entscheidet über Stimmrechtsbeschwerden sowie über Wahl-
 
-Wahlund Abstimmungsbeschwerden bei den übrigen Wahlen und Abstimmungen. Er
+und Abstimmungsbeschwerden bei den übrigen Wahlen und Abstimmungen. Er
 befindet ferner über Beschwerden gegen den Entscheid der Staatskanzlei betreffend
 Änderung des Titels eines Initiativbegehrens sowie über abgelehnte Nachzählungsgesuche. Die Entscheide können innert 5 Tagen an das Verwaltungsgericht weitergezogen werden.
 § 72
@@ -804,12 +824,12 @@ das Initiativ- und Referendumsrecht. Zudem ordnet er das Übergangsrecht.
 
 3)
 
+22
+
 SAR 271.200
 Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958,
 SAR 251.100
 SR 311.0
-
-21
 
 131.100
 § 75
@@ -850,8 +870,6 @@ Text im betreffenden Erlass eingefügt. *
 8)
 9)
 
-22
-
 AGS Bd. 1 S. 346
 AGS Bd. 2 S. 613; Bd. 5 S. 79; Bd. 6 S. 473; Bd. 7 S. 683; Bd. 10 S. 200; Bd. 11 S. 216
 AGS Bd. 7 S. 683; Bd. 10 S. 200
@@ -863,6 +881,8 @@ AGS Bd. 13 S. 531 (SAR 152.200)]
 AGS Bd. 14 S. 397; 1997 S. 348 (SAR 611.100)
 AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12 S. 497;
 Bd. 14 S. 365; 2000 S. 308 (SAR 751.100)
+
+23
 
 131.100
 6 Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993 1) wird wie
@@ -887,10 +907,10 @@ Angenommen in der Volksabstimmung vom 17. Mai 1992, 28. September 1997,
 1)
 2)
 
+24
+
 AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
 RRB vom 25. November 1992 (AGS Bd. 14 S. 190).
-
-23
 
 131.100
 
@@ -959,8 +979,6 @@ Beschluss
 01.07.2008
 01.07.2008
 
-24
-
 Inkrafttreten
 01.07.2000
 01.07.2000
@@ -1217,6 +1235,8 @@ AGS 2008 S. 477
 AGS 2008 S. 477
 AGS 2008 S. 477
 
+25
+
 131.100
 Beschluss
 01.07.2008
@@ -1260,6 +1280,23 @@ Beschluss
 15.01.2013
 15.01.2013
 28.08.2018
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+
+26
 
 Inkrafttreten
 01.01.2009
@@ -1303,6 +1340,21 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.07.2019
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 § 62b
@@ -1346,6 +1398,21 @@ Element
 § 9 Abs. 2
 § 9 Abs. 3
 § 3 Abs. 3
+§ 13 Abs. 1, lit. 1., b)
+§ 13 Abs. 1, lit. 2.
+§ 13 Abs. 1, lit. 2., a)
+§ 13 Abs. 1, lit. 2., b)
+§ 13 Abs. 1, lit. 3., a)
+§ 29a Abs. 1
+§ 29a Abs. 1bis
+§ 29a Abs. 3bis
+§ 29b
+§ 30 Abs. 1
+§ 32 Abs. 5
+§ 32 Abs. 6
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 36 Abs. 3
 
 Änderung
 eingefügt
@@ -1388,6 +1455,21 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -1432,8 +1514,21 @@ AGS 2013/2-2
 AGS 2013/2-2
 AGS 2013/2-2
 AGS 2019/3-03
-
-25
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-06
+AGS 2020/1-04
+AGS 2020/1-06
+AGS 2020/1-04
+AGS 2020/1-06
+AGS 2020/1-06
+AGS 2020/1-06
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-04
 
 131.100
 
@@ -1454,8 +1549,13 @@ Element
 § 12 Abs. 1
 § 12a
 § 12b
+§ 13 Abs. 1, lit. 1., b)
+§ 13 Abs. 1, lit. 2.
 § 13 Abs. 1, lit. 2.
 § 13 Abs. 1, lit. 2., a)
+§ 13 Abs. 1, lit. 2., a)
+§ 13 Abs. 1, lit. 2., b)
+§ 13 Abs. 1, lit. 3., a)
 § 13 Abs. 2
 § 15a
 § 16 Abs. 1
@@ -1484,25 +1584,18 @@ Element
 § 29a
 § 29a Abs. 1
 § 29a Abs. 1
+§ 29a Abs. 1
+§ 29a Abs. 1bis
+§ 29a Abs. 3bis
+§ 29b
 § 30
+§ 30 Abs. 1
 § 30a
 § 30b
 § 32 Abs. 1
 § 32 Abs. 1
 § 32 Abs. 3
 § 32 Abs. 3
-§ 32 Abs. 5
-§ 33
-§ 33 Abs. 3
-§ 34 Abs. 1
-§ 34 Abs. 2, lit. b)
-§ 34 Abs. 2, lit. b)
-§ 34 Abs. 2, lit. c)
-§ 35 Abs. 2
-§ 36 Abs. 1
-Titel 4.
-
-26
 
 Beschluss
 01.07.2008
@@ -1520,8 +1613,13 @@ Beschluss
 07.03.2000
 07.03.2000
 01.07.2008
+17.09.2019
 16.03.2010
+17.09.2019
 16.03.2010
+17.09.2019
+17.09.2019
+17.09.2019
 03.05.2011
 01.07.2008
 07.03.2000
@@ -1550,23 +1648,18 @@ Beschluss
 07.03.2000
 01.07.2008
 03.05.2011
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
 07.03.2000
+17.09.2019
 01.07.2008
 07.03.2000
 07.03.2000
 03.05.2011
 01.07.2008
 16.03.2010
-07.03.2000
-01.07.2008
-03.05.2011
-07.03.2000
-01.07.2008
-16.03.2010
-16.03.2010
-07.03.2000
-16.03.2010
-01.07.2008
 
 Inkrafttreten
 01.01.2009
@@ -1584,8 +1677,13 @@ Inkrafttreten
 01.07.2000
 01.07.2000
 01.01.2010
+01.04.2020
 01.01.2012
+01.04.2020
 01.01.2012
+01.04.2020
+01.04.2020
+01.04.2020
 01.01.2012
 01.01.2009
 01.07.2000
@@ -1614,23 +1712,18 @@ Inkrafttreten
 01.07.2000
 01.01.2009
 01.01.2012
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.07.2000
+01.04.2020
 01.01.2009
 01.07.2000
 01.07.2000
 01.07.2011
 01.01.2009
 01.01.2012
-01.07.2000
-01.01.2009
-01.01.2012
-01.07.2000
-01.01.2009
-01.01.2012
-01.01.2012
-01.07.2000
-01.01.2012
-01.01.2009
 
 Änderung
 geändert
@@ -1650,6 +1743,11 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1678,20 +1776,15 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
+geändert
 totalrevidiert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -1712,8 +1805,13 @@ AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2008 S. 477
+AGS 2020/1-04
 AGS 2010/5-3
+AGS 2020/1-04
 AGS 2010/5-3
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-04
 AGS 2011/6-5
 AGS 2008 S. 477
 AGS 2000 S. 84
@@ -1742,26 +1840,38 @@ AGS 2008 S. 477
 AGS 2000 S. 84
 AGS 2008 S. 477
 AGS 2011/6-5
+AGS 2020/1-06
+AGS 2020/1-04
+AGS 2020/1-06
+AGS 2020/1-04
 AGS 2000 S. 84
+AGS 2020/1-06
 AGS 2008 S. 477
 AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2011/3-23
 AGS 2008 S. 477
 AGS 2010/5-3
-AGS 2000 S. 84
-AGS 2008 S. 477
-AGS 2011/6-5
-AGS 2000 S. 84
-AGS 2008 S. 477
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2000 S. 84
-AGS 2010/5-3
-AGS 2008 S. 477
+
+27
 
 131.100
 Element
+§ 32 Abs. 5
+§ 32 Abs. 5
+§ 32 Abs. 6
+§ 33
+§ 33 Abs. 3
+§ 34 Abs. 1
+§ 34 Abs. 2, lit. b)
+§ 34 Abs. 2, lit. b)
+§ 34 Abs. 2, lit. c)
+§ 35 Abs. 2
+§ 36 Abs. 1
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 36 Abs. 3
+Titel 4.
 Titel 4.1.
 § 40 Abs. 2
 § 42 Abs. 3, lit. b)
@@ -1804,7 +1914,24 @@ Titel 4.3.
 § 76 Abs. 5
 § 76 Abs. 6
 
+28
+
 Beschluss
+07.03.2000
+17.09.2019
+17.09.2019
+01.07.2008
+03.05.2011
+07.03.2000
+01.07.2008
+16.03.2010
+16.03.2010
+07.03.2000
+16.03.2010
+17.09.2019
+17.09.2019
+17.09.2019
+01.07.2008
 01.07.2008
 18.12.2001
 18.12.2001
@@ -1848,6 +1975,21 @@ Beschluss
 18.12.2001
 
 Inkrafttreten
+01.07.2000
+01.04.2020
+01.04.2020
+01.01.2009
+01.01.2012
+01.07.2000
+01.01.2009
+01.01.2012
+01.01.2012
+01.07.2000
+01.01.2012
+01.04.2020
+01.04.2020
+01.04.2020
+01.01.2009
 01.01.2009
 01.01.2003
 01.01.2003
@@ -1893,6 +2035,21 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1934,6 +2091,21 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2000 S. 84
+AGS 2020/1-06
+AGS 2020/1-06
+AGS 2008 S. 477
+AGS 2011/6-5
+AGS 2000 S. 84
+AGS 2008 S. 477
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2000 S. 84
+AGS 2010/5-3
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2020/1-04
+AGS 2008 S. 477
 AGS 2008 S. 477
 AGS 2002 S. 339
 AGS 2002 S. 339
@@ -1975,5 +2147,3 @@ AGS 2002 S. 339
 AGS 2002 S. 339
 AGS 2002 S. 339
 AGS 2002 S. 339
-
-27
