@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/133268/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. Chemie
 – Chemie,
 – Biologische Chemie,
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 1
 
@@ -54,10 +54,10 @@ c.10 Facility Management
 – Gebäudesysteme,
 – Services und Events,
 – Workplace,
-d. Lebensmitteltechnologie
-– Lebensmitteltechnologie,
-– Getränketechnologie,
-– Ernährung,
+d.13 Lebensmitteltechnologie
+– Food Safety and Quality,
+– Food Management and Sustainability,
+– Food Processing and Automation,
 e.8 Umweltingenieurwesen
 – Umweltsysteme und Nachhaltige Entwicklung,
 – Biologische Landwirtschaft und Hortikultur,
@@ -98,17 +98,15 @@ ten werden zusätzlich zu den prüfenden Dozierenden Expertinnen und Expertinnen
 und Experten
 Experten beigezogen.
 a. Allgemein
-2 Die Experten und Expertinnen werden auf Antrag der Studiengangleitung durch die Studienleitung ernannt.
-§ 9. 1 Die Experten und Expertinnen führen bei mündlichen Prü- b. Mündliche
-Prüfungen
-fungen ein Protokoll.
-2 Die Benotung erfolgt einvernehmlich zwischen dem Experten
-oder der Expertin und der prüfenden Dozentin oder dem prüfenden
-Dozenten. Kommt keine Einigung zustande, steht der Stichentscheid
+2 Die Expertinnen und Experten werden auf Antrag der Studien13
+gangleitung durch die Studienleitung ernannt.
+§ 9.13 1 Die Benotung erfolgt einvernehmlich zwischen der Exper- b. Mündliche
+tin oder dem Experten und der prüfenden Dozentin oder dem prüfen- Prüfungen
+den Dozenten. Kommt keine Einigung zustande, steht der Stichentscheid
 der prüfenden Dozentin oder dem prüfenden Dozenten zu.
-3 Der Experte oder die Expertin kann bei der Studienleitung ein
-Gesuch um Korrektur der Note einreichen. Die Studienleitung entscheidet in Absprache mit der Studiengangleitung und dem prüfenden
-Dozenten oder der prüfenden Dozentin.
+2 Die Expertin oder der Experte kann bei der Studienleitung ein Gesuch um Korrektur der Note einreichen. Die Studienleitung entscheidet
+in Absprache mit der Studiengangleitung und der prüfenden Dozentin
+oder dem prüfenden Dozenten.
 § 10. Die Bachelorarbeit ist eine praxisbezogene Arbeit. Sie wird Bachelorarbeit
 mit einem schriftlichen Bericht und einem mündlichen Leistungsnach- a. Allgemein
 weis abgeschlossen. Die Anforderungen sind in der Modulbeschreibung geregelt.
@@ -121,7 +119,16 @@ wie in § 9 verfahren.
 § 12. Für Leistungsnachweise in der Bachelorarbeit kann eine c. Nacheinmalige Nachbesserung erbracht werden, wenn die Gesamtbewer- besserung
 tung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,0 erteilt.
 
-1. 4. 19 - 104
+E. Module und Kurse
+§ 13. Ein Modul ist bestanden, wenn
+Module
+a. die Modulnote 4,00 oder die Modulgruppennote, zu welcher das
+Modul gehört, 4,00 erreicht ist
+und
+b. keine Kursnote unter 2,5 liegt und
+c. alle Kurse, die nicht benotet werden, bestanden sind.
+
+1. 4. 20 - 108
 
 3
 
@@ -129,23 +136,16 @@ tung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachb
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
-E. Module und Kurse
-Module
-
-§ 13. Ein Modul ist bestanden, wenn
-a. die Modulnote 4,00 oder die Modulgruppennote, zu welcher das
-Modul gehört, 4,00 erreicht ist
-und
-b. keine Kursnote unter 2,5 liegt und
-c. alle Kurse, die nicht benotet werden, bestanden sind.
-
 Überzählige
-Module
+Credits aus
+Wahlpflichtmodulen
 
-§ 14. 1 Überzählige Module oder Credits werden nicht berücksichtigt.
-2 Massgebend sind die zuerst absolvierten Module. Bei Modulen,
-die im gleichen Semester abgelegt wurden, fallen jene mit den tieferen
-Noten als überzählig weg.
+§ 14.13 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+2 Die Studienleitung regelt,
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 Wiederholung
 von Leistungsnachweisen
@@ -169,17 +169,18 @@ in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZFH in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZFH in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung].
 
+Bestehensvoraussetzungen
+
+§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 Credits erworben oder anerkannt wurden.
+
 4
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
 414.253.311
 
-§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahl- Bestehenspflichtmodulen des Studienganges gemäss Anhang 180 Credits erwor- voraussetzungen
-ben oder anerkannt wurden.
-§ 18. Die Abschlussnote setzt sich aus den Modulnoten aller im Abschlussnote
-Studium bewerteten Pflicht- und Wahlpflichtmodule zusammen. Die
-Modulnoten werden nach Credits gewichtet.
+§ 18.13 Die Abschlussnote setzt sich aus den Noten aller promo- Abschlussnote
+tionsrelevanten Module zusammen. Die Modulnoten werden nach Credits gewichtet.
 
 G. Schluss- und Übergangsbestimmungen
 § 19. 1 Diese Studienordnung tritt nach Genehmigung durch den Genehmigung
@@ -203,7 +204,7 @@ I. Übergangsbestimmung zur Änderung vom 10. Mai 20167
 2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach Umweltingenieurwesen
 den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 5
 
@@ -224,6 +225,24 @@ Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2017/2018 aufgenommen ha
 Vertiefungstiteln gemäss der nach der Änderung vom 23. August 2018
 geltenden Regelung ab.
 
+K. Übergangsbestimmungen zur Änderung vom 22. August 201912
+Studiengang
+Lebensmitteltechnologie
+
+§ 24.12 1 Studierende im Vollzeitstudium, die ihr Studium vor dem
+Herbstsemester 2020/2021 aufgenommen haben, und Studierende im
+Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2018/2019
+aufgenommen und dieses bis Ende Frühlingssemester 2022 nicht beendet
+haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung ab. Ausgenommen sind
+jene Studierende, die im Herbstsemester 2022/2023 lediglich noch die
+Bachelorarbeit bestehen müssen. Diese Studierenden schliessen erst
+dann, wenn sie das Studium per Ende Herbstsemester 2022/2023 nicht
+beendet haben, mit den Vertiefungstiteln gemäss der nach der Änderung
+vom 22. August 2019 geltenden Regelung ab.
+2 Studierende im Teilzeitstudium, die ihr Studium per Herbstsemester 2018/2019 oder 2019/2020 aufgenommen haben, schliessen mit den
+Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019
+geltenden Regelung ab.
+
 1
 
 OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
@@ -232,7 +251,17 @@ LS 414.252.3.
 seit 1. August 2014.
 4 Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
 seit 1. August 2014.
-5 Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
+2
+
+6
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+414.253.311
+
+5
+
+Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
 seit 1. August 2015.
 6 Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
 seit 1. August 2015.
@@ -246,13 +275,17 @@ seit 1. Februar 2019.
 seit 1. Februar 2019.
 11 Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
-2
+12 Eingefügt durch B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
+13 Fassung gemäss B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
+1. 4. 20 - 108
 
-6
-
-Studienordnung für Bachelorstudiengänge an der ZHAW
+7
 
 414.253.311
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
 
 Anhänge3
 zur Studienordnung für die Bachelorstudiengänge
@@ -271,6 +304,4 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 19 - 104
-
-7
+8
