@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 short: "AsylG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200101-de-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Asylgesetz
 (AsylG)
-vom 26. Juni 1998 (Stand am 1. Januar 2020)
+vom 26. Juni 1998 (Stand am 1. April 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 121 Absatz 1 der Bundesverfassung1,2
@@ -42,8 +42,9 @@ Asyl
 1 Die Schweiz gewährt Flüchtlingen auf Gesuch hin Asyl; massgebend ist dieses
 
 Gesetz.
-2 Asyl umfasst den Schutz und die Rechtsstellung, die Personen aufgrund ihrer
+2 Asyl umfasst den Schutz und die
 
+Rechtsstellung, die Personen aufgrund ihrer
 Flüchtlingseigenschaft in der Schweiz gewährt werden. Es schliesst das Recht auf
 Anwesenheit in der Schweiz ein.
 Art. 3
@@ -56,7 +57,6 @@ zuletzt wohnten, wegen ihrer Rasse, Religion, Nationalität, Zugehörigkeit zu e
 bestimmten sozialen Gruppe oder wegen ihrer politischen Anschauungen ernsthaften
 Nachteilen ausgesetzt sind oder begründete Furcht haben, solchen Nachteilen ausgesetzt zu werden.
 2 Als ernsthafte Nachteile gelten namentlich die Gefährdung des Leibes, des Lebens
-
 oder der Freiheit sowie Massnahmen, die einen unerträglichen psychischen Druck
 bewirken. Den frauenspezifischen Fluchtgründen ist Rechnung zu tragen.
 
@@ -75,9 +75,7 @@ BBl 1996 II 1
 
 Migration
 
-3 Keine Flüchtlinge sind Personen, die wegen Wehrdienstverweigerung oder Deser-
-
-tion ernsthaften Nachteilen ausgesetzt sind oder begründete Furcht haben, solchen
+3 Keine Flüchtlinge sind Personen, die wegen Wehrdienstverweigerung oder Desertion ernsthaften Nachteilen ausgesetzt sind oder begründete Furcht haben, solchen
 Nachteilen ausgesetzt zu werden. Vorbehalten bleibt die Einhaltung des Abkommens vom 28. Juli 19514 über die Rechtsstellung der Flüchtlinge (Flüchtlingskonvention).5
 4 Keine Flüchtlinge sind Personen, die Gründe geltend machen, die wegen ihres
 
@@ -99,10 +97,9 @@ Rückschiebungsverbot
 den, in dem ihr Leib, ihr Leben oder ihre Freiheit aus einem Grund nach Artikel 3
 Absatz 1 gefährdet ist oder in dem sie Gefahr läuft, zur Ausreise in ein solches Land
 gezwungen zu werden.
-2 Eine Person kann sich nicht auf das Rückschiebungsverbot berufen, wenn erheb-
-
-liche Gründe für die Annahme vorliegen, dass sie die Sicherheit der Schweiz gefährdet, oder wenn sie als gemeingefährlich einzustufen ist, weil sie wegen eines
+2 Eine Person kann sich nicht auf das Rückschiebungsverbot berufen, wenn erhebliche Gründe für die Annahme vorliegen, dass sie die Sicherheit der Schweiz gefährdet, oder wenn sie als gemeingefährlich einzustufen ist, weil sie wegen eines
 besonders schweren Verbrechens oder Vergehens rechtskräftig verurteilt worden ist.
+
 Art. 67
 
 Verfahrensgrundsätze
@@ -223,10 +220,8 @@ e.16 bei der Erhebung der biometrischen Daten mitwirken;
 f.17 sich einer vom SEM angeordneten medizinischen Untersuchung unterziehen
 (Art. 26a).
 2 Von Asylsuchenden kann verlangt werden, für die Übersetzung fremdsprachiger
-
 Dokumente in eine Amtssprache besorgt zu sein.
 3 Asylsuchende, die sich in der Schweiz aufhalten, sind verpflichtet, sich während
-
 des Verfahrens den Behörden von Bund und Kantonen zur Verfügung zu halten. Sie
 müssen ihre Adresse und jede Änderung der nach kantonalem Recht zuständigen
 Behörde des Kantons oder der Gemeinde (kantonale Behörde) sofort mitteilen.
@@ -238,8 +233,8 @@ Asylbehörden in einem Zentrum des Bundes ohne triftigen Grund während mehr als
 Ein neues Gesuch kann frühestens nach drei Jahren deponiert werden. Vorbehalten
 bleibt die Einhaltung der Flüchtlingskonvention vom 28. Juli 195118.19
 4 Nach Vorliegen eines vollziehbaren Wegweisungsentscheides sind die betroffenen
-
 Personen verpflichtet, bei der Beschaffung gültiger Reisepapiere mitzuwirken.
+
 Art. 9
 
 Durchsuchung
@@ -286,20 +281,16 @@ Sicherstellung und Einziehung von Dokumenten
 1 Das SEM nimmt die Reisepapiere und Identitätsausweise von Asylsuchenden zu
 
 den Akten.22
-2 Behörden und Amtsstellen stellen zuhanden des SEM Reisepapiere, Identitätsaus-
-
-weise oder andere Dokumente sicher, wenn sie Hinweise auf die Identität einer
+2 Behörden und Amtsstellen stellen zuhanden des SEM Reisepapiere, Identitätsausweise oder andere Dokumente sicher, wenn sie Hinweise auf die Identität einer
 Person, welche in der Schweiz ein Asylgesuch eingereicht hat, geben können. Bei
 anerkannten Flüchtlingen gilt Absatz 5.23
 3 Überprüft die sicherstellende Behörde oder Amtsstelle Dokumente nach Absatz 2
-
 auf ihre Echtheit hin, so ist dem SEM das Resultat dieser Überprüfung mitzuteilen.
 4 Verfälschte und gefälschte Dokumente sowie echte Dokumente, die missbräuch-
 
 lich verwendet wurden, können vom SEM oder von der Beschwerdeinstanz eingezogen oder zuhanden des Berechtigten sichergestellt werden.
-5 Pässe oder Identitätsausweise, welche den in der Schweiz anerkannten Flücht-
+5 Pässe oder Identitätsausweise, welche den in der Schweiz anerkannten Flüchtlingen von deren Heimatstaat ausgestellt wurden, sind zuhanden des SEM sicherzustellen.24
 
-lingen von deren Heimatstaat ausgestellt wurden, sind zuhanden des SEM sicherzustellen.24
 Art. 11
 
 Beweisverfahren
@@ -368,9 +359,7 @@ Art. 1327
 Eröffnung und Zustellung in Verfahren am Flughafen und
 in dringlichen Fällen
 
-1 Die
-
-zuständigen Behörden können Personen, die an der Grenze oder bei der
+1 Die zuständigen Behörden können Personen, die an der Grenze oder bei der
 Grenzkontrolle in einem schweizerischen Flughafen um Asyl nachsuchen (Art. 21–
 23), auch unterschriebene, mit Telefax übermittelte Verfügungen eröffnen. Die
 betreffenden Personen müssen die Aushändigung der Verfügung schriftlich bestätigen; bleibt die Bestätigung aus, so macht die zuständige Behörde die Aushändigung
@@ -527,7 +516,7 @@ Behörden unverzüglich bestimmte Vertrauensperson.39
 
 3bis Bestehen Hinweise, dass eine angeblich minderjährige asylsuchende Person das
 Mündigkeitsalter bereits erreicht hat, so kann das SEM ein Altersgutachten veranlassen.40
-4 …41
+4 ...41
 5 Bei der Eröffnung eines Entscheids nach Artikel 23 Absatz 1, 31a oder 111c stellt
 
 das SEM der asylsuchenden oder der von ihr bevollmächtigten Person gleichzeitig
@@ -644,9 +633,8 @@ die zuständige Behörde die Personalien und erstellt Fingerabdruckbogen und Fot
 haben.51
 1bis Das SEM prüft seine Zuständigkeit zur Durchführung des Asylverfahrens unter
 Berücksichtigung der Bestimmungen der Dublin-Assoziierungsabkommen.52
-1ter Es bewilligt die Einreise, wenn die Schweiz für die Durchführung des Asylver-
+1ter Es bewilligt die Einreise, wenn die Schweiz für die Durchführung des Asylverfahrens aufgrund der Verordnung (EU) Nr. 604/201353 zuständig ist und Asylsuchende:54
 
-fahrens aufgrund der Verordnung (EU) Nr. 604/201353 zuständig ist und Asylsuchende:54
 a.
 
 48
@@ -698,18 +686,14 @@ glaubhaft machen, dass das Land, aus dem sie direkt kommen, sie in Verletzung de
 nicht sofort festgestellt werden, ob die Voraussetzungen für eine Einreisebewilligung nach Absatz 1ter erfüllt sind, so wird die Einreise vorläufig verweigert.56
 2bis Um Härtefälle zu vermeiden, kann der Bundesrat bestimmen, in welchen weiteren Fällen die Einreise bewilligt wird.57
 3 Das SEM weist den Asylsuchenden gleichzeitig mit der Verweigerung der Einreise
-
 einen Aufenthaltsort zu und sorgt für angemessene Unterkunft. Es übernimmt die
 Kosten für die Unterbringung. Für die Bereitstellung einer kostengünstigen Unterkunft sind die Flughafenbetreiber verantwortlich.58
 3bis Der Bund gewährleistet asylsuchenden Personen, die in einem schweizerischen
 Flughafen ein Asylgesuch einreichen, unentgeltliche Beratung und Rechtsvertretung
 sinngemäss nach den Artikeln 102f–102k.59
-4 Die
-
-Verfügung über die Verweigerung der Einreise und die Zuweisung eines
+4 Die Verfügung über die Verweigerung der Einreise und die Zuweisung eines
 Aufenthaltsortes ist der asylsuchenden Person innert zwei Tagen nach der Einreichung des Gesuches mit Rechtsmittelbelehrung zu eröffnen. Vorgängig wird ihr das
 rechtliche Gehör gewährt.60
-
 5 Die asylsuchende Person kann am Flughafen oder ausnahmsweise an einem ande-
 
 ren geeigneten Ort längstens 60 Tage festgehalten werden. Nach einem rechtskräftigen Wegweisungsentscheid kann die weitere Festhaltung in einem Ausschaffungsgefängnis erfolgen.
@@ -796,9 +780,7 @@ im erweiterten Verfahren bis zur Zuweisung an den Kanton.
 4 Die Höchstdauer des Aufenthaltes in den Zentren des Bundes beträgt 140 Tage.
 
 Nach Ablauf der Höchstdauer erfolgt eine Zuweisung an einen Kanton.
-5 Die Höchstdauer kann angemessen verlängert werden, wenn dadurch das Asylver-
-
-fahren rasch abgeschlossen oder der Vollzug der Wegweisung erfolgen kann. Der
+5 Die Höchstdauer kann angemessen verlängert werden, wenn dadurch das Asylverfahren rasch abgeschlossen oder der Vollzug der Wegweisung erfolgen kann. Der
 Bundesrat bestimmt die Einzelheiten zur Verlängerung der Höchstdauer des Aufenthaltes in den Zentren des Bundes.
 6 Eine Zuweisung an einen Kanton kann auch vor Ablauf der Höchstdauer des
 
@@ -845,7 +827,6 @@ chende untergebracht werden, die einem Kanton zugewiesen wurden. Bund und
 Kantone beteiligen sich im Umfang der Nutzung anteilsmässig an den Kosten der
 Zentren.
 3 In den besonderen Zentren können die gleichen Verfahren durchgeführt werden
-
 wie in den Zentren des Bundes nach Artikel 24; ausgenommen ist die Einreichung
 eines Asylgesuchs.
 4 Asylgesuche von Personen in den besonderen Zentren werden prioritär behandelt
@@ -859,24 +840,19 @@ Betrieb der Zentren
 
 des Bundes beauftragen. Die beauftragten Dritten unterstehen der gleichen Schweigepflicht wie das Bundespersonal.
 2 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) erlässt Bestimmungen,
-
 um ein rasches Verfahren und einen geordneten Betrieb in den Zentren des Bundes
 sicherzustellen.
+
 Art. 24c70
 
 Vorübergehende Nutzung von militärischen Bauten und Anlagen
 des Bundes
 
-1 Militärische
-
-Bauten und Anlagen des Bundes können, sofern die bestehenden
+1 Militärische Bauten und Anlagen des Bundes können, sofern die bestehenden
 Unterbringungsstrukturen nicht ausreichen, ohne kantonale oder kommunale Bewilligungen und ohne Plangenehmigungsverfahren zur Unterbringung von Asylsuchenden oder zur Durchführung von Asylverfahren für höchstens drei Jahre genutzt
 werden, wenn die Zweckänderung keine erheblichen baulichen Massnahmen erfordert und keine wesentliche Änderung in Bezug auf die Belegung der Anlage oder
 Baute erfolgt.
-
-2 Keine erheblichen baulichen Massnahmen im Sinne von Absatz 1 sind insbeson-
-
-dere:
+2 Keine erheblichen baulichen Massnahmen im Sinne von Absatz 1 sind insbesondere:
 67
 68
 69
@@ -960,7 +936,6 @@ Abgeltung wird pauschal festgesetzt. Ausnahmsweise können die Beiträge nach
 Aufwand festgesetzt werden, insbesondere zur Abgeltung einmalig anfallender
 Kosten.
 6 Die übrigen Bestimmungen für Zentren des Bundes gelten sinngemäss auch für
-
 kantonale und kommunale Zentren. In Zentren nach Absatz 1 können die gleichen
 Verfahren durchgeführt werden wie in den Zentren des Bundes nach Artikel 24.
 
@@ -1047,11 +1022,10 @@ machen.
 
 zuständige medizinische Fachperson. Artikel 82a gilt sinngemäss. Das SEM kann
 die notwendigen medizinischen Aufgaben Dritten übertragen.
-3 Später geltend gemachte oder von einer anderen medizinischen Fachperson fest-
-
-gestellte gesundheitliche Beeinträchtigungen können im Asyl- und Wegweisungsverfahren berücksichtigt werden, wenn sie nachgewiesen werden. Eine Glaubhaftmachung reicht ausnahmsweise aus, wenn entschuldbare Gründe für die Verspätung
+3 Später geltend gemachte oder von einer anderen medizinischen Fachperson festgestellte gesundheitliche Beeinträchtigungen können im Asyl- und Wegweisungsverfahren berücksichtigt werden, wenn sie nachgewiesen werden. Eine Glaubhaftmachung reicht ausnahmsweise aus, wenn entschuldbare Gründe für die Verspätung
 vorliegen oder im Einzelfall ein Nachweis aus medizinischen Gründen nicht erbracht
 werden kann. Das SEM kann eine Vertrauensärztin oder einen Vertrauensarzt beiziehen.
+
 Art. 26b77
 
 Dublin-Verfahren
@@ -1072,7 +1046,7 @@ Erweitertes Verfahren
 
 Steht nach der Anhörung zu den Asylgründen fest, dass ein Entscheid im Rahmen
 des beschleunigten Verfahrens nicht möglich ist, namentlich weil weitere Abklärungen erforderlich sind, erfolgen die Zuteilung in das erweiterte Verfahren und eine
-Zuweisung auf an die Kantone nach Artikel 27.
+Zuweisung auf die Kantone nach Artikel 27.
 76
 
 77
@@ -1101,6 +1075,7 @@ Verteilung und Zuweisung auf die Kantone80
 
 1 Die Kantone verständigen sich über die Verteilung der Asylsuchenden.
 1bis Besondere Leistungen, welche Standortkantone von Zentren des Bundes oder
+
 Flughafenkantone erbringen, werden bei der Verteilung von Asylsuchenden angemessen berücksichtigt.81
 2 Können sich die Kantone nicht einigen, so legt der Bundesrat nach ihrer Anhörung
 
@@ -1122,9 +1097,9 @@ Zuweisung eines Aufenthaltsortes und Unterbringung
 SEM oder die kantonalen Behörden können Asylsuchenden einen Aufenthaltsort zuweisen.
 
 2 Sie können Asylsuchenden eine Unterkunft zuweisen, insbesondere sie kollektiv
-
 unterbringen. Die Kantone stellen einen geordneten Betrieb sicher; sie können dazu
 Bestimmungen erlassen und Massnahmen ergreifen.84
+
 Art. 2985
 
 Anhörung zu den Asylgründen
@@ -1166,8 +1141,8 @@ Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 Migration
 
 3 Über die Anhörung wird ein Protokoll geführt. Dieses wird von den Beteiligten
-
 unterzeichnet.
+
 Art. 29a86
 
 Zusammenarbeit bei der Ermittlung des Sachverhalts
@@ -1244,9 +1219,8 @@ Absatz 1 besteht.
 
 kel 18 nicht erfüllt. Dies gilt namentlich, wenn das Asylgesuch ausschliesslich aus
 wirtschaftlichen oder medizinischen Gründen eingereicht wird.
-4 In den übrigen Fällen lehnt das SEM das Asylgesuch ab, wenn die Flüchtlingsei-
+4 In den übrigen Fällen lehnt das SEM das Asylgesuch ab, wenn die Flüchtlingseigenschaft weder bewiesen noch glaubhaft gemacht worden ist oder ein Asylausschlussgrund nach den Artikeln 53 und 54 vorliegt.91
 
-genschaft weder bewiesen noch glaubhaft gemacht worden ist oder ein Asylausschlussgrund nach den Artikeln 53 und 54 vorliegt.91
 Art. 31b92
 
 Anerkennung von Asyl- und Wegweisungsentscheiden der DublinStaaten
@@ -1267,8 +1241,8 @@ die Wegweisung aus der Schweiz voraussichtlich rasch vollzogen werden
 kann.
 
 2 Das SEM holt bei den zuständigen Behörden des betroffenen Dublin-Staates die
-
 zum Vollzug der Wegweisung notwendigen Auskünfte ein und trifft die erforderlichen Absprachen.
+
 Art. 32–3594
 
 91
@@ -1374,13 +1348,12 @@ Asylgesetz
 
 tagen und Entscheide innerhalb von zehn Arbeitstagen nach der Gesuchstellung zu
 treffen.
-6 Das SEM entscheidet ausserhalb der Reihe und unverzüglich, wenn die asylsu-
-
-chende Person auf der Grundlage eines Ersuchens des Staates, vor welchem diese
+6 Das SEM entscheidet ausserhalb der Reihe und unverzüglich, wenn die asylsuchende Person auf der Grundlage eines Ersuchens des Staates, vor welchem diese
 Schutz in der Schweiz sucht, in Auslieferungshaft ist. Dies gilt auch, wenn gegen sie
 eine Landesverweisung nach Artikel 66a oder 66abis des Strafgesetzbuchs (StGB)100
 oder Artikel 49a oder 49abis des Militärstrafgesetzes vom 13. Juni 1927101 (MStG)
 ausgesprochen wurde.
+
 Art. 37a102
 
 Begründung
@@ -1471,7 +1444,6 @@ ordentlichen Verfahrens, so kann weiterhin eine Erwerbstätigkeit bewilligt werd
 Während der Dauer eines Verfahrens nach Artikel 111c wird keine Bewilligung zur
 Erwerbstätigkeit erteilt.114
 3 Das EJPD kann in Absprache mit dem Departement für Wirtschaft, Bildung und
-
 Forschung die Kantone ermächtigen, für bestimmte Kategorien von Personen Bewilligungen zur Erwerbstätigkeit über den Ablauf der Ausreisefrist hinaus zu ver-
 
 107
@@ -1509,7 +1481,6 @@ für Asylverfahren nach Artikel 111c.115
 3bis Der Bundesrat kann für bestimmte Gruppen von Asylsuchenden ein befristetes
 Arbeitsverbot erlassen.116
 4 Asylsuchende, die nach den fremdenpolizeilichen Bestimmungen zur Ausübung
-
 einer Erwerbstätigkeit berechtigt sind oder an Beschäftigungsprogrammen teilnehmen, unterliegen dem Arbeitsverbot nicht.117
 
 5. Abschnitt: Vollzug der Wegweisung und Ersatzmassnahmen118
@@ -1612,7 +1583,6 @@ Vollzug durch die Kantone
 1 Der
 
 Zuweisungskanton ist verpflichtet, die Wegweisungsverfügung zu vollziehen.129
-
 1bis Während des Aufenthaltes einer asylsuchenden Person in einem Zentrum des
 Bundes ist der Standortkanton für den Vollzug der Wegweisung zuständig. Für
 Personen nach Artikel 27 Absatz 4 bleibt der Standortkanton auch nach deren Aufenthalt in einem Zentrum des Bundes für den Vollzug der Wegweisung zuständig.
@@ -1715,7 +1685,7 @@ Familienasyl
 anerkannt und erhalten Asyl, wenn keine besonderen Umstände dagegen sprechen.134
 1bis Hat das SEM während des Asylverfahrens Anhaltspunkte dafür, dass ein Ungültigkeitsgrund nach Artikel 105 Ziffer 5 oder 6 des Zivilgesetzbuchs135 (ZGB) vorliegt, so meldet es dies der nach Artikel 106 ZGB zuständigen Behörde. Das Verfahren wird bis zur Entscheidung dieser Behörde sistiert. Erhebt die Behörde Klage, so
 wird das Verfahren bis zum Vorliegen des rechtskräftigen Urteils sistiert.136
-2 …137
+2 ...137
 3 In der Schweiz geborene Kinder von Flüchtlingen werden auch als Flüchtlinge
 
 anerkannt, sofern keine besonderen Umstände dagegen sprechen.138
@@ -1723,11 +1693,11 @@ anerkannt, sofern keine besonderen Umstände dagegen sprechen.138
 
 trennt und befinden sie sich im Ausland, so ist ihre Einreise auf Gesuch hin zu
 bewilligen.139
-5 …140
+5 ...140
 
 Art. 52
-1 …141
-2 …142
+1 ...141
+2 ...142
 
 Art. 53143
 
@@ -1800,7 +1770,6 @@ Konfliktes, an dem die Schweiz nicht beteiligt ist, oder bei ausserordentlich gr
 Zustrom von Asylsuchenden in Friedenszeiten gewährt die Schweiz Flüchtlingen
 Asyl, solange ihr dies nach den Umständen möglich ist.
 2 Der Bundesrat trifft die erforderlichen Massnahmen. Er kann, in Abweichung vom
-
 Gesetz, die Voraussetzungen für die Asylgewährung und die Rechtsstellung der
 Flüchtlinge einschränken und besondere Verfahrensbestimmungen aufstellen. Er
 erstattet der Bundesversammlung darüber unverzüglich Bericht.
@@ -1811,7 +1780,6 @@ Schweiz übersteigt, kann Asyl auch nur vorübergehend gewährt werden, bis die
 Aufgenommenen weiterreisen können.
 
 4 Zeichnet sich ab, dass eine erhebliche Anzahl von Flüchtlingen auf die Schweiz
-
 zukommt, so sucht der Bundesrat eine rasche und wirksame internationale Zusammenarbeit im Hinblick auf deren Verteilung.
 
 2. Abschnitt: Asyl für Gruppen
@@ -1955,21 +1923,20 @@ aus Gründen nach Artikel 1 Buchstabe C Ziffern 1–6 der Flüchtlingskonvention
 Herkunftsstaat reisen. Die Aberkennung unterbleibt, wenn die ausländische Person
 glaubhaft macht, dass die Reise in den Heimat- oder Herkunftsstaat aufgrund eines
 Zwangs erfolgte.158
-2 Das SEM widerruft das Asyl, wenn Flüchtlinge die innere oder die äussere Sicher-
+2 Das SEM widerruft das Asyl, wenn Flüchtlinge:
 
-heit der Schweiz verletzt haben, gefährden oder besonders verwerfliche strafbare
-Handlungen begangen haben.
+a.
+
+die innere oder die äussere Sicherheit der Schweiz verletzt haben oder gefährden oder besonders verwerfliche strafbare Handlungen begangen haben;
+
+b.
+
+ein Reiseverbot nach Artikel 59c Absatz 1 zweiter Satz AIG159 missachtet
+haben.160
+
 3 Der Asylwiderruf oder die Aberkennung der Flüchtlingseigenschaft gilt gegenüber
 
 allen eidgenössischen und kantonalen Behörden.
-4 Der Asylwiderruf oder die Aberkennung der Flüchtlingseigenschaft erstreckt sich
-
-nicht auf den Ehegatten und die Kinder.159
-Art. 64
-
-Erlöschen
-
-1 Das Asyl in der Schweiz erlischt, wenn:
 
 157
 158
@@ -1977,7 +1944,10 @@ Erlöschen
 SR 0.142.30
 Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und
 Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
-159 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+159 SR 142.20
+160 Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und
+Informationssysteme), in Kraft seit 1. April 2020 (AS 2019 1413, 2020 881;
+BBl 2018 1685).
 
 29
 
@@ -1985,7 +1955,16 @@ Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
 
 Migration
 
-a.160 sich Flüchtlinge während mehr als einem Jahr im Ausland aufgehalten haben;
+4 Der Asylwiderruf oder die Aberkennung der Flüchtlingseigenschaft erstreckt sich
+
+nicht auf den Ehegatten und die Kinder.161
+Art. 64
+
+Erlöschen
+
+1 Das Asyl in der Schweiz erlischt, wenn:
+
+a.162 sich Flüchtlinge während mehr als einem Jahr im Ausland aufgehalten haben;
 b.
 
 Flüchtlinge in einem anderen Land Asyl oder die Bewilligung zum dauernden Verbleiben erhalten haben;
@@ -1994,48 +1973,37 @@ c.
 
 die Flüchtlinge darauf verzichten;
 
-d.161 die Weg- oder Ausweisung vollzogen worden ist;
-e.162 eine Landesverweisung nach Artikel 66a oder 66abis StGB163 oder Artikel 49a oder 49abis MStG164 rechtskräftig geworden ist.
+d.163 die Weg- oder Ausweisung vollzogen worden ist;
+e.164 eine Landesverweisung nach Artikel 66a oder 66abis StGB165 oder Artikel 49a oder 49abis MStG166 rechtskräftig geworden ist.
 2 Das SEM kann die Frist nach Absatz 1 Buchstabe a verlängern, wenn besondere
-
 Umstände vorliegen.
 3 Der Flüchtlingsstatus und das Asyl erlöschen, wenn die ausländische Person nach
 
-Artikel 1 Abschnitt C Ziffer 3 der Flüchtlingskonvention vom 28. Juli 1951165 die
-Schweizer Staatsangehörigkeit erwirbt.166
-Art. 65167
+Artikel 1 Abschnitt C Ziffer 3 der Flüchtlingskonvention vom 28. Juli 1951167 die
+Schweizer Staatsangehörigkeit erwirbt.168
+Art. 65169
 
 Weg- oder Ausweisung
 
-Die Weg- oder Ausweisung von Flüchtlingen richtet sich nach Artikel 64 AIG168 in
+Die Weg- oder Ausweisung von Flüchtlingen richtet sich nach Artikel 64 AIG170 in
 Verbindung mit Artikel 63 Absatz 1 Buchstabe b und Artikel 68 AIG. Artikel 5
 bleibt vorbehalten.
 
-4. Kapitel:
-Gewährung vorübergehenden Schutzes und Rechtsstellung
-der Schutzbedürftigen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 66
-
-Grundsatzentscheid des Bundesrates
-
-1 Der Bundesrat entscheidet, ob und nach welchen Kriterien Gruppen von Schutz-
-
-bedürftigen nach Artikel 4 vorübergehender Schutz gewährt wird.
-
-160
 161
 162
-
 163
 164
+
 165
 166
 167
 168
+169
+170
 
 30
 
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
@@ -2056,6 +2024,17 @@ SR 142.20
 
 Asylgesetz
 
+4. Kapitel:
+Gewährung vorübergehenden Schutzes und Rechtsstellung
+der Schutzbedürftigen
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 66
+
+Grundsatzentscheid des Bundesrates
+
+1 Der Bundesrat entscheidet, ob und nach welchen Kriterien Gruppen von Schutz-
+
+bedürftigen nach Artikel 4 vorübergehender Schutz gewährt wird.
 2 Er konsultiert zuvor Vertreterinnen und Vertreter der Kantone, der Hilfswerke und
 
 allenfalls weiterer nichtstaatlicher Organisationen sowie das Hochkommissariat der
@@ -2068,7 +2047,6 @@ Aussenpolitische Massnahmen
 
 gen im Heimat- oder Herkunftsstaat oder in der Herkunftsregion der Schutzbedürftigen sollen einander soweit möglich ergänzen.
 2 Der Bund arbeitet mit dem Heimat- oder Herkunftsstaat, anderen Aufnahmestaaten
-
 und internationalen Organisationen zusammen, um die Voraussetzungen für eine
 sichere Rückkehr zu schaffen.
 
@@ -2082,9 +2060,8 @@ Schutzbedürftige im Ausland
 der Schweiz vorübergehender Schutz gewährt wird. Es berücksichtigt dabei den
 Grundsatz der Einheit der Familie.
 2 Der Entscheid über die Gewährung vorübergehenden Schutzes kann nur mit der
-
 Begründung angefochten werden, er verletze den Grundsatz der Einheit der Familie.
-3 …169
+3 ...171
 
 Art. 69
 
@@ -2092,24 +2069,15 @@ Schutzbedürftige an der Grenze und im Inland
 
 1 Auf Gesuche von Schutzbedürftigen an der Grenze oder im Inland finden die
 
-Artikel 18 und 19 sowie 21–23 sinngemäss Anwendung.170
+Artikel 18 und 19 sowie 21–23 sinngemäss Anwendung.172
 2 Liegt nicht offensichtlich eine Verfolgung im Sinne von Artikel 3 vor, so bestimmt
+
 das SEM im Anschluss an die Befragung im Zentrum des Bundes nach Artikel 26,
-wer einer Gruppe Schutzbedürftiger angehört und wem in der Schweiz vorübergehender Schutz gewährt wird. Die Gewährung vorübergehenden Schutzes ist
-nicht anfechtbar.
-3 Wird einer Person vorübergehender Schutz gewährt, so wird das Verfahren über
-
-ein allfälliges Gesuch um Anerkennung als Flüchtling sistiert.
-4 Beabsichtigt das SEM, den vorübergehenden Schutz zu verweigern, so setzt es das
-
-Verfahren über die Anerkennung als Flüchtling oder das Wegweisungsverfahren
-unverzüglich fort.
-
-169
+wer einer Gruppe Schutzbedürftiger angehört und wem in der Schweiz vor171
 
 Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-170 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+172 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 31
@@ -2118,6 +2086,14 @@ Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 20
 
 Migration
 
+übergehender Schutz gewährt wird. Die Gewährung vorübergehenden Schutzes ist
+nicht anfechtbar.
+3 Wird einer Person vorübergehender Schutz gewährt, so wird das Verfahren über
+ein allfälliges Gesuch um Anerkennung als Flüchtling sistiert.
+4 Beabsichtigt das SEM, den vorübergehenden Schutz zu verweigern, so setzt es das
+
+Verfahren über die Anerkennung als Flüchtling oder das Wegweisungsverfahren
+unverzüglich fort.
 Art. 70
 
 Wiederaufnahme des Verfahrens um Anerkennung als Flüchtling
@@ -2131,7 +2107,7 @@ Gewährung vorübergehenden Schutzes an Familien
 
 1 Ehegatten von Schutzbedürftigen und ihren minderjährigen Kindern wird vorüber-
 
-gehend Schutz gewährt, wenn:171
+gehend Schutz gewährt, wenn:173
 a.
 
 sie gemeinsam um Schutz nachsuchen und keine Ausschlussgründe nach Artikel 73 vorliegen;
@@ -2142,11 +2118,12 @@ die Familie durch Ereignisse nach Artikel 4 getrennt wurde, sich in der
 Schweiz vereinigen will und keine besonderen Umstände dagegen sprechen.
 
 1bis Hat das SEM während des Verfahrens zur vorübergehenden Schutzgewährung
+
 Anhaltspunkte dafür, dass ein Ungültigkeitsgrund nach Artikel 105 Ziffer 5 oder 6
-ZGB172 vorliegt, so meldet es dies der nach Artikel 106 ZGB zuständigen Behörde.
+ZGB174 vorliegt, so meldet es dies der nach Artikel 106 ZGB zuständigen Behörde.
 Das Gesuch um Nachzug wird bis zur Entscheidung dieser Behörde sistiert. Erhebt
 die Behörde Klage, so wird das Gesuch bis zum Vorliegen des rechtskräftigen
-Urteils sistiert.173
+Urteils sistiert.175
 2 Den in der Schweiz geborenen Kindern von Schutzbedürftigen wird ebenfalls vor-
 
 übergehender Schutz gewährt.
@@ -2156,20 +2133,12 @@ zu bewilligen.
 4 Der Bundesrat regelt für weitere Fälle die Voraussetzungen für eine Vereinigung
 
 der Familie in der Schweiz.
-Art. 72174
 
-Verfahren
-
-Im Übrigen finden auf die Verfahren nach den Artikeln 68, 69 und 71 die Bestimmungen des 1., des 2a. und des 3. Abschnittes des 2. Kapitels sinngemäss Anwendung. Auf die Verfahren nach den Artikeln 69 und 71 finden die Bestimmungen des
-8. Kapitels sinngemäss Anwendung.
-
-171
+173
 
 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-172 SR 210
-173 Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-174 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
+174 SR 210
+175 Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 
 32
 
@@ -2177,7 +2146,13 @@ Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs
 
 Asylgesetz
 
-Art. 73175
+Art. 72176
+
+Verfahren
+
+Im Übrigen finden auf die Verfahren nach den Artikeln 68, 69 und 71 die Bestimmungen des 1., des 2a. und des 3. Abschnittes des 2. Kapitels sinngemäss Anwendung. Auf die Verfahren nach den Artikeln 69 und 71 finden die Bestimmungen des
+8. Kapitels sinngemäss Anwendung.
+Art. 73177
 
 Ausschlussgründe
 
@@ -2194,7 +2169,7 @@ Weise gefährdet hat; oder
 c.
 
 mit einer rechtskräftigen Landesverweisung nach Artikel 66a oder 66abis
-StGB176 oder Artikel 49a oder 49abis MStG177 belegt ist.
+StGB178 oder Artikel 49a oder 49abis MStG179 belegt ist.
 
 3. Abschnitt: Rechtsstellung
 Art. 74
@@ -2202,12 +2177,10 @@ Art. 74
 Regelung der Anwesenheit
 
 1 Schutzbedürftige halten sich im Kanton auf, dem sie zugeteilt wurden.
-2 Hat der Bundesrat den vorübergehenden Schutz nach fünf Jahren noch nicht auf-
-
-gehoben, so erhalten Schutzbedürftige von diesem Kanton eine Aufenthaltsbewilligung, die bis zur Aufhebung des vorübergehenden Schutzes befristet ist.
+2 Hat der Bundesrat den vorübergehenden Schutz nach fünf Jahren noch nicht aufgehoben, so erhalten Schutzbedürftige von diesem Kanton eine Aufenthaltsbewilligung, die bis zur Aufhebung des vorübergehenden Schutzes befristet ist.
 3 Zehn Jahre nach Gewährung des vorübergehenden Schutzes kann ihnen der Kanton
-
 eine Niederlassungsbewilligung erteilen.
+
 Art. 75
 
 Bewilligung zur Erwerbstätigkeit
@@ -2215,22 +2188,20 @@ Bewilligung zur Erwerbstätigkeit
 1 Während der ersten drei Monate nach Einreise in die Schweiz dürfen Schutz-
 
 bedürftige keine Erwerbstätigkeit ausüben. Danach richten sich Voraussetzungen für
-die Zulassung zur Erwerbstätigkeit nach dem AIG178.179
+die Zulassung zur Erwerbstätigkeit nach dem AIG180.181
 2 Der Bundesrat kann günstigere Bedingungen für eine Erwerbstätigkeit erlassen.
 3 Bereits erteilte Bewilligungen zur Erwerbstätigkeit bleiben bestehen.
-4 Schutzbedürftige, die nach den fremdenpolizeilichen Bestimmungen zur Ausübung
-
-einer Erwerbstätigkeit berechtigt sind oder an Beschäftigungsprogrammen teilnehmen, unterliegen dem Arbeitsverbot nicht.180
-
-175
 
 176
 177
+
 178
 179
-
 180
+181
 
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Umsetzung von Art. 121
 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft
 seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
@@ -2240,14 +2211,16 @@ SR 142.20
 Fassung des zweiten Satzes gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über
 Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437, 2008 5405;
 BBl 2002 3709).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 33
 
 142.31
 
 Migration
+
+4 Schutzbedürftige, die nach den fremdenpolizeilichen Bestimmungen zur Ausübung
+
+einer Erwerbstätigkeit berechtigt sind oder an Beschäftigungsprogrammen teilnehmen, unterliegen dem Arbeitsverbot nicht.182
 
 4. Abschnitt:
 Beendigung des vorübergehenden Schutzes und Rückkehr
@@ -2262,18 +2235,16 @@ Hochkommissariat der Vereinten Nationen für die Flüchtlinge sowie mit internat
 bestimmte Gruppen von Schutzbedürftigen aufgehoben wird; er trifft den Entscheid
 in einer Allgemeinverfügung.
 2 Das SEM gewährt den vom Entscheid nach Absatz 1 betroffenen Personen das
-
 rechtliche Gehör.
 3 Ergeben sich aufgrund des rechtlichen Gehörs Hinweise auf eine Verfolgung, so
-
-findet eine Anhörung nach Artikel 29 statt.181
+findet eine Anhörung nach Artikel 29 statt.183
 4 Geben die betroffenen Personen auf das gewährte rechtliche Gehör keine Stellung-
 
 nahme ab, so verfügt das SEM die Wegweisung. Für den Vollzug der Wegweisung
-gelten die Artikel 10 Absatz 4 und 46–48 dieses Gesetzes sowie Artikel 71 AIG182
-sinngemäss.183
+gelten die Artikel 10 Absatz 4 und 46–48 dieses Gesetzes sowie Artikel 71 AIG184
+sinngemäss.185
 5 Für die Absätze 2–4 sind die Bestimmungen des 1a. Abschnittes des 8. Kapitels
-sinngemäss anwendbar.184
+sinngemäss anwendbar.186
 
 Art. 77
 
@@ -2286,11 +2257,31 @@ Widerruf
 
 1 Das SEM kann den vorübergehenden Schutz widerrufen, wenn:
 
-181
-
 a.
 
+182
+183
+184
+185
+186
+
+34
+
 er durch falsche Angaben oder Verschweigen wesentlicher Tatsachen erschlichen worden ist;
+
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.20
+Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und
+Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437, 2008 5405; BBl 2002 3709).
+Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+
+142.31
+
+Asylgesetz
 
 b.
 
@@ -2306,30 +2297,17 @@ d.
 
 die schutzbedürftige Person in einem Drittstaat ein ordentliches Aufenthaltsrecht hat, in den sie zurückkehren kann.
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-182 SR 142.20
-183 Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und
-Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437, 2008 5405; BBl 2002 3709).
-184 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-34
-
-142.31
-
-Asylgesetz
-
 2 Der vorübergehende Schutz wird nicht widerrufen, wenn sich die schutzbedürftige
+
 Person mit dem Einverständnis der zuständigen Behörden in ihren Heimat- oder
 Herkunftsstaat begibt.
 3 Der Widerruf des vorübergehenden Schutzes erstreckt sich nicht auf den Ehegatten
 
-und die Kinder, ausser es erweise sich, dass diese nicht schutzbedürftig sind.185
+und die Kinder, ausser es erweise sich, dass diese nicht schutzbedürftig sind.187
 4 Soll der vorübergehende Schutz widerrufen werden, so findet in der Regel eine
 
-Anhörung nach Artikel 29 statt. Die Bestimmungen des 1a. Abschnittes des 8. Kapitels sind sinngemäss anwendbar.186
-Art. 79187
+Anhörung nach Artikel 29 statt. Die Bestimmungen des 1a. Abschnittes des 8. Kapitels sind sinngemäss anwendbar.188
+Art. 79189
 
 Erlöschen
 
@@ -2344,28 +2322,28 @@ auf den vorübergehenden Schutz verzichtet hat;
 
 c.
 
-gestützt auf das AIG188 eine Niederlassungsbewilligung erhalten hat; oder
+gestützt auf das AIG190 eine Niederlassungsbewilligung erhalten hat; oder
 
 d.
 
 mit einer rechtskräftigen Landesverweisung nach Artikel 66a oder 66abis
-StGB189 oder Artikel 49a oder 49abis MStG190 belegt ist.
+StGB191 oder Artikel 49a oder 49abis MStG192 belegt ist.
 
-Art. 79a191
+Art. 79a193
 
 Eingetragene Partnerschaft
 
 Die Bestimmungen des 3. und 4. Kapitels über Ehegatten gelten für die eingetragene
 Partnerschaft gleichgeschlechtlicher Paare sinngemäss.
 
-185
-186
 187
-
 188
 189
+
 190
 191
+192
+193
 
 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
@@ -2384,11 +2362,11 @@ Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über Massnahmen gegen Zwang
 
 Migration
 
-5. Kapitel: Sozialhilfe und Nothilfe192
+5. Kapitel: Sozialhilfe und Nothilfe194
 1. Abschnitt:
 Ausrichtung von Sozialhilfe, Nothilfe und Kinderzulagen sowie
-Grundschulunterricht193
-Art. 80194
+Grundschulunterricht195
+Art. 80196
 
 Zuständigkeit in den Zentren des Bundes
 
@@ -2413,7 +2391,7 @@ Unterricht wird nach Bedarf in diesen Zentren durchgeführt. Der Bund kann für 
 Durchführung des Grundschulunterrichts Beiträge ausrichten. Die Entschädigung
 wird pauschal festgesetzt. Ausnahmsweise können die Beiträge nach Aufwand
 festgesetzt werden, insbesondere zur Entschädigung einmalig anfallender Kosten.
-Art. 80a195
+Art. 80a197
 
 Zuständigkeit in den Kantonen
 
@@ -2422,15 +2400,15 @@ keinem Kanton zugewiesen wurden, wird die Nothilfe von dem Kanton gewährt, der
 für den Vollzug der Wegweisung als zuständig bezeichnet worden ist. Die Kantone
 können die Erfüllung dieser Aufgaben ganz oder teilweise Dritten übertragen.
 
-192
+194
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-193 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
+195 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
 (AS 2016 3101; BBl 2014 7991).
-194 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
+196 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
 (AS 2016 3101; BBl 2014 7991).
-195 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
+197 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
 (AS 2016 3101; BBl 2014 7991).
 
 36
@@ -2439,7 +2417,7 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 
 Asylgesetz
 
-Art. 81196
+Art. 81198
 
 Anspruch auf Sozialhilfeleistungen oder auf Nothilfe
 
@@ -2447,39 +2425,39 @@ Personen, die sich gestützt auf dieses Gesetz in der Schweiz aufhalten und die 
 Unterhalt nicht aus eigenen Mitteln bestreiten können, erhalten die notwendigen
 Sozialhilfeleistungen, sofern nicht Dritte auf Grund einer gesetzlichen oder vertraglichen Verpflichtung für sie aufkommen müssen, beziehungsweise auf Ersuchen hin
 Nothilfe.
-Art. 82197
+Art. 82199
 
 Sozialhilfeleistungen und Nothilfe
 
 1 Für die Ausrichtung von Sozialhilfeleistungen und Nothilfe gilt kantonales Recht.
 
 Personen mit einem rechtskräftigen Wegweisungsentscheid, denen eine Ausreisefrist
-angesetzt worden ist, werden von der Sozialhilfe ausgeschlossen.198
+angesetzt worden ist, werden von der Sozialhilfe ausgeschlossen.200
 2 Während der Dauer eines ausserordentlichen Rechtsmittelverfahrens oder eines
 
-Asylverfahrens nach Artikel 111c erhalten Personen nach Absatz 1 und Asylsuchende auf Ersuchen hin Nothilfe. Dies gilt auch, wenn der Vollzug der Wegweisung ausgesetzt wird.199
-2bis Die Kantone können während der Dauer eines generellen Entscheid- und Vollzugsmoratoriums und wenn das EJPD dies vorsieht, für Personen nach den Absätzen 1 und 2 Sozialhilfe ausrichten. Die Abgeltung richtet sich nach Artikel 88 Absatz 2.200
+Asylverfahrens nach Artikel 111c erhalten Personen nach Absatz 1 und Asylsuchende auf Ersuchen hin Nothilfe. Dies gilt auch, wenn der Vollzug der Wegweisung ausgesetzt wird.201
+2bis Die Kantone können während der Dauer eines generellen Entscheid- und Vollzugsmoratoriums und wenn das EJPD dies vorsieht, für Personen nach den Absätzen 1 und 2 Sozialhilfe ausrichten. Die Abgeltung richtet sich nach Artikel 88 Absatz 2.202
 3 Für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung ist die Un-
 
 terstützung nach Möglichkeit in Form von Sachleistungen auszurichten. Der Ansatz
-für die Unterstützung liegt unter dem Ansatz für die einheimische Bevölkerung.201
+für die Unterstützung liegt unter dem Ansatz für die einheimische Bevölkerung.203
 3bis Den besonderen Bedürfnissen von unbegleiteten minderjährigen Asylsuchenden,
-Familien mit Kindern und betreuungsbedürftigen Personen ist bei der Unterbringung
-nach Möglichkeit Rechnung zu tragen.202
-4 Die Nothilfe ist nach Möglichkeit in Form von Sachleistungen an den von den
 
+Familien mit Kindern und betreuungsbedürftigen Personen ist bei der Unterbringung
+nach Möglichkeit Rechnung zu tragen.204
+4 Die Nothilfe ist nach Möglichkeit in Form von Sachleistungen an den von den
 Kantonen oder vom Bund bezeichneten Orten auszurichten. Der Ansatz für die
 Unterstützung liegt unter dem Ansatz für die Sozialhilfe, die Asylsuchenden und
-Schutzbedürftigen ohne Aufenthaltsbewilligung ausgerichtet wird.203
+Schutzbedürftigen ohne Aufenthaltsbewilligung ausgerichtet wird.205
 
-196
-197
 198
 199
 200
 201
 202
 203
+204
+205
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
@@ -2505,10 +2483,10 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 Migration
 
 5 Der besonderen Lage von Flüchtlingen und Schutzbedürftigen, die Anspruch auf
-
 eine Aufenthaltsbewilligung haben, ist bei der Unterstützung Rechnung zu tragen;
 namentlich soll die berufliche, soziale und kulturelle Integration erleichtert werden.
-Art. 82a204
+
+Art. 82a206
 
 Krankenversicherung für Asylsuchende und Schutzbedürftige ohne
 Aufenthaltsbewilligung
@@ -2516,7 +2494,7 @@ Aufenthaltsbewilligung
 1 Die Krankenversicherung für Asylsuchende und Schutzbedürftige ohne Aufent-
 
 haltsbewilligung ist unter Vorbehalt der nachfolgenden Bestimmungen nach den
-Bestimmungen des Bundesgesetzes vom 18. März 1994205 über die Krankenversicherung (KVG) auszugestalten.
+Bestimmungen des Bundesgesetzes vom 18. März 1994207 über die Krankenversicherung (KVG) auszugestalten.
 2 Die Kantone können für Asylsuchende und Schutzbedürftige ohne Aufenthalts-
 
 bewilligung die Wahl des Versicherers einschränken und einen oder mehrere Versicherer bezeichnen, welche eine besondere Versicherungsform nach Artikel 41
@@ -2526,7 +2504,6 @@ Absatz 4 KVG anbieten.
 die Wahl der Leistungserbringer nach den Artikeln 36–40 KVG einschränken. Sie
 können dies vor der Bezeichnung eines Versicherers im Sinne von Absatz 2 tun.
 4 Sie können einen oder mehrere Versicherer bezeichnen, welche eine Versicherung
-
 mit eingeschränkter Wahl der Leistungserbringer im Sinne von Artikel 41 Absatz 4
 KVG nur für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung
 anbieten.
@@ -2544,22 +2521,22 @@ Personen als Flüchtlinge anerkannt werden, als Schutzbedürftige einen Anspruch
 eine Aufenthaltsbewilligung haben oder keine Sozialhilfe mehr beziehen.
 Art. 83
 
-Einschränkungen der Sozialhilfeleistungen206
+Einschränkungen der Sozialhilfeleistungen208
 
 1 Sozialhilfeleistungen oder reduzierte Leistungen nach Artikel 82 Absatz 3 sind
 
 ganz oder teilweise abzulehnen, zu kürzen oder zu entziehen, wenn die begünstigte
-Person:207
+Person:209
 
-204
+206
 
 Eingefügt durch Ziff. II des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4823, 2007 5575; BBl 2002 6845).
-205 SR 832.10
-206 Ausdruck gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+207 SR 832.10
+208 Ausdruck gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845). Diese Änd. ist im ganzen Erlass
 berücksichtigt.
-207 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+209 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 38
@@ -2601,24 +2578,26 @@ g.
 sich trotz der Androhung des Entzuges von Sozialhilfeleistungen nicht an die
 Anordnung der zuständigen Stelle hält;
 
-h.208 die öffentliche Sicherheit und Ordnung gefährdet;
-i.209 strafrechtlich verfolgt oder verurteilt worden ist;
-j.210 ihre Mitwirkungspflicht schuldhaft grob verletzt, insbesondere ihre Identität
+h.210 die öffentliche Sicherheit und Ordnung gefährdet;
+i.211 strafrechtlich verfolgt oder verurteilt worden ist;
+j.212 ihre Mitwirkungspflicht schuldhaft grob verletzt, insbesondere ihre Identität
 nicht preisgibt;
-k.211 den Anordnungen von Mitarbeitenden des Verfahrens oder der Unterbringungseinrichtungen nicht Folge leistet und dadurch Ordnung und Sicherheit
+k.213 den Anordnungen von Mitarbeitenden des Verfahrens oder der Unterbringungseinrichtungen nicht Folge leistet und dadurch Ordnung und Sicherheit
 gefährdet.
-1bis Absatz 1 gilt für Flüchtlinge nur unter dem Vorbehalt, dass die Gleichbehandlung mit der einheimischen Bevölkerung gewährleistet ist.212
+1bis Absatz 1 gilt für Flüchtlinge nur unter dem Vorbehalt, dass die Gleichbehand-
+
+lung mit der einheimischen Bevölkerung gewährleistet ist.214
 2 Unrechtmässig bezogene Sozialhilfeleistungen sind vollumfänglich zurückzuerstat-
 
 ten. Der zurückzuerstattende Betrag kann namentlich von künftigen Sozialhilfeleistungen abgezogen werden. Der Kanton setzt den Rückerstattungsanspruch durch.
-Artikel 85 Absatz 3 ist anwendbar.213
+Artikel 85 Absatz 3 ist anwendbar.215
 
-208
-209
 210
 211
 212
 213
+214
+215
 
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
@@ -2636,7 +2615,7 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 39
 
 142.31
-Art. 83a214
+Art. 83a216
 
 Migration
 
@@ -2645,15 +2624,15 @@ Voraussetzungen für die Ausrichtung der Nothilfe
 Die betroffene Person hat beim Vollzug einer rechtskräftigen Wegweisung, die
 zulässig, zumutbar und möglich ist, sowie bei der Ermittlung der Voraussetzungen
 der Nothilfe mitzuwirken.
-Art. 84215
+Art. 84217
 
 Kinderzulagen
 
 Kinderzulagen für im Ausland lebende Kinder von Asylsuchenden werden während
 des Asylverfahrens zurückbehalten. Sie werden ausbezahlt, wenn die asylsuchende
-Person als Flüchtling anerkannt oder nach Artikel 83 Absätze 3 und 4 AIG216 vorläufig aufgenommen wird.
+Person als Flüchtling anerkannt oder nach Artikel 83 Absätze 3 und 4 AIG218 vorläufig aufgenommen wird.
 
-2. Abschnitt:217
+2. Abschnitt:219
 Rückerstattungspflicht und Sonderabgabe auf Vermögenswerten
 Art. 85
 
@@ -2670,10 +2649,10 @@ Vermögenswerten (Art. 86) geltend.
 3 Der Rückerstattungsanspruch des Bundes verjährt drei Jahre, nachdem die zustän-
 
 dige Behörde davon Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach seiner
-Entstehung.218 Auf Rückerstattungsforderungen wird kein Zins erhoben.
+Entstehung.220 Auf Rückerstattungsforderungen wird kein Zins erhoben.
 4 Der Rückerstattungsanspruch der Kantone richtet sich nach kantonalem Recht.
 
-Art. 86219
+Art. 86221
 
 Sonderabgabe auf Vermögenswerten
 
@@ -2683,12 +2662,12 @@ bewilligung und Personen mit einem rechtskräftigen Wegweisungsentscheid, die
 über Vermögenswerte verfügen. Die Sonderabgabe dient zur Deckung der Gesamtkosten nach Artikel 85 Absatz 1, die alle diese Personen und die von ihnen unterstützten Angehörigen verursachen.
 2 Die Sonderabgabe erfolgt über eine Vermögenswertabnahme.
 
-214
-215
 216
 217
 218
 219
+220
+221
 
 40
 
@@ -2722,12 +2701,11 @@ c.
 die Herkunft der Vermögenswerte zwar nachweisen können, diese aber einen vom Bundesrat festzusetzenden Betrag übersteigen.
 
 4 Die Pflicht zur Sonderabgabe besteht längstens zehn Jahre seit Einreichung des
-
 Asylgesuchs oder des Gesuchs um vorübergehende Schutzgewährung.
 5 Der Bundesrat legt die Höhe der Sonderabgabe und die Dauer der Abgabepflicht
 
 fest.
-Art. 87220
+Art. 87222
 
 Offenlegung der Vermögenswerte und Verfahren bei Ausreise
 
@@ -2741,30 +2719,26 @@ rückerstattet, wenn die betreffende Person innerhalb von sieben Monaten seit Ei
 kontrolliert ausreist. Das Gesuch muss vor der Ausreise eingereicht werden.
 
 6. Kapitel: Bundesbeiträge
-Art. 88221
+Art. 88223
 
 Pauschalabgeltung
 
 1 Der Bund gilt den Kantonen die Kosten aus dem Vollzug dieses Gesetzes mit
 
-Pauschalen ab. Diese enthalten nicht die Beiträge nach den Artikeln 91–93b.222
-2 Die Pauschalen für asylsuchende und schutzbedürftige Personen ohne Aufenthalts-
-
-bewilligung decken namentlich die Kosten für die Sozialhilfe sowie die obligatorische Krankenpflegeversicherung und enthalten zudem einen Beitrag an die Betreuungskosten.
-3 Die Pauschalen für Flüchtlinge und schutzbedürftige Personen mit Aufenthaltsbe-
-
-willigung und für Flüchtlinge mit einer rechtskräftigen Landesverweisung nach
-Artikel 66a oder 66abis StGB223 oder Artikel 49a oder 49abis MStG224 decken namentlich die Kosten für die Sozialhilfe und enthalten zudem einen Beitrag an die
-220
-221
+Pauschalen ab. Diese enthalten nicht die Beiträge nach den Artikeln 91–93b.224
+2 Die Pauschalen für asylsuchende und schutzbedürftige Personen ohne Aufenthaltsbewilligung decken namentlich die Kosten für die Sozialhilfe sowie die obligatorische Krankenpflegeversicherung und enthalten zudem einen Beitrag an die Betreuungskosten.
+3 Die Pauschalen für Flüchtlinge und schutzbedürftige Personen mit Aufenthaltsbewilligung und für Flüchtlinge mit einer rechtskräftigen Landesverweisung nach
+Artikel 66a oder 66abis StGB225 oder Artikel 49a oder 49abis MStG226 decken namentlich die Kosten für die Sozialhilfe und enthalten zudem einen Beitrag an die
+222
+223
 
 Siehe auch die UeB Änd. 16.12.2016 am Schluss dieses Textes.
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-222 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+224 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-223 SR 311.0
-224 SR 321.0
+225 SR 311.0
+226 SR 321.0
 
 41
 
@@ -2773,16 +2747,16 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 Migration
 
 Betreuungs- und Verwaltungskosten. Sie werden längstens während fünf Jahren
-nach Einreichung des Asylgesuchs ausgerichtet.225
+nach Einreichung des Asylgesuchs ausgerichtet.227
 3bis Der Bund kann für Personen, die im Rahmen einer Asylgewährung für Flüchtlingsgruppen nach Artikel 56 in der Schweiz aufgenommen werden, die Pauschale
 nach Absatz 3 länger als fünf Jahre ausrichten, namentlich wenn diese Personen bei
-ihrer Einreise behindert oder betagt sind.226
+ihrer Einreise behindert oder betagt sind.228
 4 Die Pauschalen für Personen, die nach Artikel 82 nur Anspruch auf Nothilfe haben,
 
-sind eine Entschädigung für die Gewährung der Nothilfe.227
-5 …228
+sind eine Entschädigung für die Gewährung der Nothilfe.229
+5 ...230
 
-Art. 89229
+Art. 89231
 
 Festsetzung der Pauschalen
 
@@ -2802,13 +2776,11 @@ b.
 
 unter Berücksichtigung der Kostenunterschiede im interkantonalen Vergleich abstufen.
 
-3 Das SEM kann die Ausrichtung einzelner Pauschalenbestandteile von der Errei-
-
-chung sozialpolitischer Ziele abhängig machen.
+3 Das SEM kann die Ausrichtung einzelner Pauschalenbestandteile von der Erreichung sozialpolitischer Ziele abhängig machen.
 4 Die Pauschalen werden periodisch der Teuerungsentwicklung angepasst und bei
 
 Bedarf überprüft.
-Art. 89a230
+Art. 89a232
 
 Mitwirkungspflicht der Subventionsempfänger
 
@@ -2816,17 +2788,17 @@ Mitwirkungspflicht der Subventionsempfänger
 
 Festsetzung und die Anpassung der finanziellen Abgeltungen des Bundes nach den
 Artikeln 88 und 91 Absatz 2bis des vorliegenden Gesetzes sowie 55 und 87 des
-AIG231 notwendigen Daten zu erheben und dem SEM zur Verfügung zu stellen oder
+AIG233 notwendigen Daten zu erheben und dem SEM zur Verfügung zu stellen oder
 diese im Zentralen Migrationsinformationssystem (ZEMIS) des SEM zu erfassen.
 
-225
-
-226
 227
+
 228
 229
 230
 231
+232
+233
 
 42
 
@@ -2853,20 +2825,19 @@ Asylgesetz
 
 ziellen Abgeltungen an diesen Kanton kürzen oder aufgrund der vorhandenen Daten
 festlegen.
-Art. 89b232
+Art. 89b234
 
 Rückforderung und Verzicht auf die Ausrichtung
 von Pauschalabgeltungen
 
 1 Der Bund kann bereits ausgerichtete Pauschalabgeltungen nach Artikel 88 des
-
-vorliegenden Gesetzes und nach den Artikeln 55233 und 87 AIG234 zurückfordern,
+vorliegenden Gesetzes und nach den Artikeln 55235 und 87 AIG236 zurückfordern,
 wenn ein Kanton die Vollzugsaufgaben gemäss Artikel 46 des vorliegenden Gesetzes nicht oder nur mangelhaft erfüllt und keine entschuldbaren Gründe vorliegen.
 2 Führt die Nichterfüllung oder die mangelhafte Erfüllung von Vollzugsaufgaben
 
 nach Artikel 46 zu einer Verlängerung der Aufenthaltsdauer der betroffenen Person
 in der Schweiz, so kann der Bund darauf verzichten, die entsprechenden beim Kanton anfallenden Kosten durch Pauschalabgeltungen nach Artikel 88 des vorliegenden
-Gesetzes und nach den Artikeln 55235 und 87 AIG zu entschädigen.
+Gesetzes und nach den Artikeln 55237 und 87 AIG zu entschädigen.
 Art. 90
 
 Finanzierung von Kollektivunterkünften
@@ -2887,19 +2858,19 @@ Art. 91
 
 Weitere Beiträge
 
-1 und 2…236
+1 und 2...238
 2bis Der Bund zahlt den Kantonen für asylsuchende und schutzbedürftige Personen
-ohne Aufenthaltsbewilligung einen Pauschalbeitrag an die Verwaltungskosten.237
+ohne Aufenthaltsbewilligung einen Pauschalbeitrag an die Verwaltungskosten.239
 2ter Der Bund kann den Standortkantonen eines Zentrums des Bundes einen Pau-
 
-schalbeitrag an die Sicherheitskosten ausrichten.238
-232
-233
+schalbeitrag an die Sicherheitskosten ausrichten.240
 234
 235
 236
 237
 238
+239
+240
 
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Okt. 2016
 (AS 2016 3101; BBl 2014 7991).
@@ -2924,16 +2895,16 @@ Migration
 3 Er kann an Einrichtungen für traumatisierte Personen, die sich gestützt auf dieses
 
 Gesetz in der Schweiz aufhalten, Beiträge leisten.
-4 …239
-4bis Er kann Beiträge für die Durchführung von Beschäftigungsprogrammen für
+4 ...241
+4bis Er
+
+kann Beiträge für die Durchführung von Beschäftigungsprogrammen für
 Personen ausrichten, welche sich in Zentren des Bundes aufhalten. Er schliesst zu
-diesem Zweck Leistungsvereinbarungen mit den Standortkantonen, Standortgemeinden oder beauftragten Dritten ab.240
-5 …241
-6 Der Bund vergütet den Kantonen die Personalkosten, die ihnen durch die Ent-
+diesem Zweck Leistungsvereinbarungen mit den Standortkantonen, Standortgemeinden oder beauftragten Dritten ab.242
 
-scheidvorbereitung nach Artikel 31 entstehen.
+5 ...243
+6 Der Bund vergütet den Kantonen die Personalkosten, die ihnen durch die Entscheidvorbereitung nach Artikel 31 entstehen.
 7 Er kann im Rahmen der internationalen Zusammenarbeit nach Artikel 113 Beiträge
-
 an die Trägerschaft von international ausgerichteten Projekten oder an international
 tätige Organisationen ausrichten.
 8 Der Bundesrat regelt die Voraussetzungen und das Verfahren zur Ausrichtung und
@@ -2951,22 +2922,22 @@ bedürftigen übernehmen.
 deren Asylgesuch abgelehnt wurde, auf deren Asylgesuch nicht eingetreten wurde
 oder die ihr Asylgesuch zurückgezogen haben, und von Personen, die nach der
 Aufhebung des vorübergehenden Schutzes weggewiesen werden, sofern sie mittellos
-sind.242
+sind.244
 3 Er kann für Aufwendungen der Kantone, die mit der Organisation der Ausreise
 
 direkt in Zusammenhang stehen, Beiträge ausrichten.
-3bis Er kann im Rahmen der Anwendung der Dublin-Assoziierungsabkommen243 für
+3bis Er kann im Rahmen der Anwendung der Dublin-Assoziierungsabkommen245 für
 
 Aufwendungen der Kantone, die mit der Überstellung von Personen in die Schweiz
-direkt in Zusammenhang stehen, Beiträge ausrichten.244
-
-239
-240
+direkt in Zusammenhang stehen, Beiträge ausrichten.246
 
 241
 242
+
 243
 244
+245
+246
 
 44
 
@@ -2991,7 +2962,7 @@ Asylgesetz
 4 Der Bundesrat regelt die Voraussetzungen und das Verfahren zur Ausrichtung und
 
 Abrechnung der Beiträge. Nach Möglichkeit setzt er Pauschalen fest.
-Art. 93245
+Art. 93247
 
 Rückkehrhilfe und Prävention irregulärer Migration
 
@@ -3026,7 +2997,7 @@ tionen zusammenarbeiten und eine Koordinationsstelle einrichten.
 4 Der Bundesrat regelt die Voraussetzungen und das Verfahren zur Ausrichtung und
 
 Abrechnung der Beiträge.
-Art. 93a246
+Art. 93a248
 
 Rückkehrberatung
 
@@ -3037,22 +3008,22 @@ kehrberatung erfolgt in den Zentren des Bundes und in den Kantonen.
 
 Es kann diese Aufgaben den kantonalen Rückkehrberatungsstellen oder Dritten
 übertragen.
-Art. 93b247
+Art. 93b249
 
 Beiträge an die Rückkehrberatung
 
 1 Der Bund entrichtet dem Leistungserbringer der Rückkehrberatung in den Zentren
 
 des Bundes durch Vereinbarung Beiträge zur Abgeltung der für die Information und
-Beratung der Asylsuchenden und der weggewiesenen Personen angefallenen Verwaltungs- und Personalkosten. Die Abgeltung wird pauschal festgesetzt. Aus-
+Beratung der Asylsuchenden und der weggewiesenen Personen angefallenen Verwaltungs- und Personalkosten. Die Abgeltung wird pauschal festgesetzt. Ausnahms-
 
-245
+247
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-246 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+248 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-247 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+249 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 45
@@ -3061,13 +3032,13 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 
 Migration
 
-nahmsweise können die Beiträge nach Aufwand festgesetzt werden, insbesondere
-zur Abgeltung einmalig anfallender Kosten.
+weise können die Beiträge nach Aufwand festgesetzt werden, insbesondere zur
+Abgeltung einmalig anfallender Kosten.
 2 Für die in den Kantonen geleistete Rückkehrberatung richtet sich die Ausrichtung
-der Beiträge nach Artikel 93 Absatz 4.
 
-Art. 94248
-Art. 95249
+der Beiträge nach Artikel 93 Absatz 4.
+Art. 94250
+Art. 95251
 
 Aufsicht
 
@@ -3084,7 +3055,7 @@ legen.
 len üben ihre Aufsicht über die Finanztätigkeit entsprechend ihren Vorschriften aus.
 Sie bestimmen das geeignete Vorgehen, koordinieren ihre Tätigkeiten und informieren sich gegenseitig über die Erkenntnisse.
 
-6a. Kapitel:250 Plangenehmigung bei Bauten und Anlagen des Bundes
+6a. Kapitel:252 Plangenehmigung bei Bauten und Anlagen des Bundes
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 95a
 
@@ -3108,17 +3079,18 @@ der Plangenehmigung werden sämtliche nach Bundesrecht erforderlichen
 Bewilligungen erteilt.
 
 3 Kantonale Bewilligungen und Pläne sind nicht erforderlich. Das kantonale Recht
+
 ist im Rahmen des Plangenehmigungsverfahrens und der Interessenabwägung zu
 berücksichtigen.
 
-248
+250
 
 Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-249 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+251 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-250 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Jan. 2018
-(AS 2016 3101, 2017 6171; BBl 2014 7991).
+252 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Jan. 2018, Art. 95a
+Abs. 1 Bst. a gilt bis 31. Dez. 2027 (AS 2016 3101, 2017 6171; BBl 2014 7991).
 
 46
 
@@ -3129,7 +3101,7 @@ Asylgesetz
 4 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt
 
 auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz vom 22. Juni
-1979251 über die Raumplanung voraus.
+1979253 über die Raumplanung voraus.
 Art. 95b
 
 Enteignungsrecht und anwendbares Recht
@@ -3139,7 +3111,7 @@ Enteignungsrecht und anwendbares Recht
 suchender oder zur Durchführung von Asylverfahren sowie die Begründung dinglicher Rechte an solchen Grundstücken ist Sache des EJPD. Es ist ermächtigt, nötigenfalls die Enteignung durchzuführen.
 2 Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und subsidiär
 
-nach dem Bundesgesetz vom 20. Juni 1930252 über die Enteignung (EntG).
+nach dem Bundesgesetz vom 20. Juni 1930254 über die Enteignung (EntG).
 
 2. Abschnitt: Plangenehmigungsverfahren
 Art. 95c
@@ -3173,11 +3145,11 @@ aufzulegen.
 3 Die
 
 öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44
-EntG253 zur Folge.
+EntG255 zur Folge.
 
-251
-252
 253
+254
+255
 
 SR 700
 SR 711
@@ -3194,13 +3166,13 @@ Art. 95f
 Persönliche Anzeige
 
 Spätestens mit der öffentlichen Auflage des Gesuchs muss der Gesuchsteller den
-Entschädigungsberechtigten nach Artikel 31 EntG254 eine persönliche Anzeige über
+Entschädigungsberechtigten nach Artikel 31 EntG256 eine persönliche Anzeige über
 die zu enteignenden Rechte zustellen.
 Art. 95g
 
 Einsprache
 
-1 Wer nach den Vorschriften des VwVG255 oder des EntG256 Partei ist, kann wäh-
+1 Wer nach den Vorschriften des VwVG257 oder des EntG258 Partei ist, kann wäh-
 
 rend der Auflagefrist Einsprache erheben. Wer keine Einsprache erhebt, ist vom
 weiteren Verfahren ausgeschlossen.
@@ -3214,7 +3186,7 @@ Art. 95h
 Bereinigung in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997257.
+des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997259.
 Art. 95i
 
 Geltungsdauer
@@ -3236,10 +3208,10 @@ Vereinfachtes Plangenehmigungsverfahren
 
 1 Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
-254
-255
 256
 257
+258
+259
 
 48
 
@@ -3278,7 +3250,7 @@ fall wird dieses durchgeführt.
 Art. 95k
 1 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
 
-Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG258 durchgeführt. Es werden nur
+Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG260 durchgeführt. Es werden nur
 angemeldete Forderungen behandelt.
 2 Die Genehmigungsbehörde übermittelt dem Präsidenten der Schätzungskommis-
 
@@ -3292,14 +3264,11 @@ Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
 
 4. Abschnitt: Rechtsmittelverfahren
 Art. 95l
-1 Für
-
-das Rechtsmittelverfahren gelten die allgemeinen Bestimmungen über die
+1 Für das Rechtsmittelverfahren gelten die allgemeinen Bestimmungen über die
 Bundesrechtspflege.
-
 2 Zur Beschwerde berechtigt sind auch die betroffenen Kantone und Gemeinden.
 
-258
+260
 
 SR 711
 
@@ -3310,21 +3279,19 @@ SR 711
 Migration
 
 7. Kapitel: Bearbeitung von Personendaten
-1. Abschnitt: Grundsätze259
-Art. 96260
+1. Abschnitt: Grundsätze261
+Art. 96262
 
 Bearbeiten von Personendaten
 
 1 Das SEM, die Beschwerdebehörden sowie die mit Aufgaben nach diesem Gesetz
 
 beauftragten privaten Organisationen können Personendaten, insbesondere auch
-besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992261 über den Datenschutz (DSG)
+besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992263 über den Datenschutz (DSG)
 einer asylsuchenden oder schutzbedürftigen Person und ihrer Angehörigen bearbeiten oder bearbeiten lassen, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
-2 Die
-
-zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den
+2 Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den
 Behörden nach Absatz 1 gemäss den Artikeln 11 und 12 des Bundesgesetzes vom
-17. Juni 2005262 gegen die Schwarzarbeit bekannt gegeben werden.263
+17. Juni 2005264 gegen die Schwarzarbeit bekannt gegeben werden.265
 
 Art. 97
 
@@ -3334,27 +3301,27 @@ Bekanntgabe von Personendaten an den Heimat- oder Herkunftsstaat
 
 gen dürfen dem Heimat- oder Herkunftsstaat nicht bekannt gegeben werden, wenn
 dadurch die betroffene Person oder ihre Angehörigen gefährdet würden. Über ein
-Asylgesuch dürfen keine Angaben gemacht werden.264
+Asylgesuch dürfen keine Angaben gemacht werden.266
 2 Die für die Organisation der Ausreise zuständige Behörde kann zwecks Beschaf-
 
 fung der für den Vollzug der Wegweisungsverfügung notwendigen Reisepapiere mit
 dem Heimat- oder Herkunftsstaat Kontakt aufnehmen, wenn in erster Instanz das
-Vorliegen der Flüchtlingseigenschaft verneint wurde.265
+Vorliegen der Flüchtlingseigenschaft verneint wurde.267
 3 Für den Vollzug einer Wegweisung in den Heimat- oder Herkunftsstaat kann die
 
 für die Organisation der Ausreise zuständige Behörde der ausländischen Behörde
 folgende Daten bekannt geben:
 a.
 
-259
-
-260
-
 261
+
 262
+
 263
 264
 265
+266
+267
 
 50
 
@@ -3409,7 +3376,7 @@ g.
 Angaben über strafrechtliche Verfahren, soweit dies im konkreten Fall zur
 Abwicklung der Rückübernahme und zur Wahrung der öffentlichen Sicherheit und Ordnung im Heimatstaat erforderlich ist und dadurch die betroffene
 Person nicht gefährdet wird; Artikel 2 des Rechtshilfegesetzes vom 20. März
-1981266 gilt sinngemäss.267
+1981268 gilt sinngemäss.269
 
 Art. 98
 
@@ -3424,8 +3391,8 @@ internationale Organisation für einen gleichwertigen Schutz der übermittelten 
 Gewähr bietet.
 2 Folgende Personendaten dürfen bekannt gegeben werden:
 
-266
-267
+268
+269
 
 a.
 
@@ -3474,9 +3441,9 @@ Angaben über Anwesenheitsbewilligungen und erteilte Visa;
 i.
 
 Angaben über ein Asylgesuch (Ort und Datum der Einreichung, Stand des
-Verfahrens, summarische Angaben über den Inhalt eines getroffenen Entscheides).268
+Verfahrens, summarische Angaben über den Inhalt eines getroffenen Entscheides).270
 
-Art. 98a269
+Art. 98a271
 
 Zusammenarbeit mit den Strafverfolgungsbehörden
 
@@ -3485,7 +3452,7 @@ ernsthafte Gründe für den Verdacht bestehen, dass sie ein Verbrechen gegen das
 Völkerrecht, insbesondere ein Verbrechen gegen den Frieden, ein Kriegsverbrechen,
 ein Verbrechen gegen die Menschlichkeit, Völkermord oder Folterhandlungen
 begangen haben.
-Art. 98b270
+Art. 98b272
 
 Biometrische Daten
 
@@ -3495,7 +3462,7 @@ die zuständigen Behörden biometrische Daten bearbeiten.
 1bis Das SEM kann Dritte mit der Bearbeitung von biometrischen Daten beauftragen.
 
 Es kontrolliert, ob die beauftragten Dritten die Vorschriften über den Datenschutz
-und die Informatiksicherheit einhalten.271
+und die Informatiksicherheit einhalten.273
 2 Der Bundesrat legt fest, welche biometrischen Daten erhoben werden, und regelt
 
 den Zugriff.
@@ -3506,20 +3473,20 @@ Abnahme und Auswertung von Fingerabdrücken
 1 Von
 
 Asylsuchenden und Schutzbedürftigen werden die Abdrücke aller Finger
-abgenommen und Fotografien erstellt. Der Bundesrat kann Ausnahmen für Minderjährige unter 14 Jahren vorsehen.272
+abgenommen und Fotografien erstellt. Der Bundesrat kann Ausnahmen für Minderjährige unter 14 Jahren vorsehen.274
 
 2 Die Fingerabdrücke und Fotografien werden ohne zugehörige Personalien in einer
 
-vom Bundesamt für Polizei und vom SEM geführten Datenbank gespeichert.273
+vom Bundesamt für Polizei und vom SEM geführten Datenbank gespeichert.275
 
-268
-269
 270
 271
-
 272
-
 273
+
+274
+
+275
 
 52
 
@@ -3545,12 +3512,12 @@ Asylgesetz
 
 3 Neu abgenommene Fingerabdrücke werden mit den vom Bundesamt für Polizei
 
-geführten Fingerabdrucksammlungen verglichen.274
+geführten Fingerabdrucksammlungen verglichen.276
 4 Stellt das Bundesamt für Polizei Übereinstimmung mit einem schon vorhandenen
 
 Fingerabdruck fest, so gibt es diesen Umstand dem SEM sowie den betroffenen
 kantonalen Polizeibehörden und dem Grenzwachtkorps zusammen mit den Personalien der betroffenen Person (Name, Vorname, Aliasnamen, Geburtsdatum, Geschlecht, Referenznummer, Personennummer, Staatsangehörigkeit, Prozesskontrollnummer und Zuteilungskanton) bekannt. Von polizeilichen Erfassungen werden
-zudem Datum, Ort und Grund der Fingerabdruckabnahme in Codeform mitgeteilt.275
+zudem Datum, Ort und Grund der Fingerabdruckabnahme in Codeform mitgeteilt.277
 5 Das SEM verwendet diese Angaben, um:
 
 a.
@@ -3579,7 +3546,7 @@ die Amtshilfe an polizeiliche Behörden zu erleichtern.
 6 Die nach Absatz 4 übermittelten Personendaten dürfen nicht ohne die Zustimmung
 
 des Inhabers der Datensammlung ins Ausland bekannt gegeben werden. Artikel 6
-Absatz 1 DSG276 gilt sinngemäss.
+Absatz 1 DSG278 gilt sinngemäss.
 7 Die Daten werden gelöscht:
 
 a.
@@ -3590,16 +3557,16 @@ b.
 
 spätestens zehn Jahre nach rechtskräftiger Ablehnung, Rückzug oder Abschreibung des Asylgesuchs oder nach einem Nichteintretensentscheid;
 
-c.277 bei Schutzbedürftigen spätestens zehn Jahre nach Aufhebung des vorübergehenden Schutzes.
+c.279 bei Schutzbedürftigen spätestens zehn Jahre nach Aufhebung des vorübergehenden Schutzes.
 
-274
+276
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-275 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845).
-276 SR 235.1
 277 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+278 SR 235.1
+279 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
 
 53
@@ -3608,9 +3575,9 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 
 Migration
 
-1a. Abschnitt:278
+1a. Abschnitt:280
 Informationssystem der Zentren des Bundes und der Unterkünfte
-an den Flughäfen279
+an den Flughäfen281
 Art. 99a
 
 Grundsätze
@@ -3623,7 +3590,7 @@ te an den Flughäfen (MIDES).
 a.
 
 der Bearbeitung von Personendaten von Asylsuchenden und Schutzbedürftigen, einschliesslich der besonders schützenswerten Personendaten und der
-Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d DSG280; und
+Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d DSG282; und
 
 b.
 
@@ -3636,7 +3603,7 @@ a.
 Daten zur Identität der registrierten Personen, nämlich Name, Vorname, Geschlecht, Geburtsdatum und -ort, Nationalität, Ethnie, Religion, Zivilstand,
 Adresse und Namen der Eltern;
 
-b.281 Protokolle der in den Zentren des Bundes und an den Flughäfen durchgeführten summarischen Befragungen nach den Artikeln 22 Absatz 1 und 26
+b.283 Protokolle der in den Zentren des Bundes und an den Flughäfen durchgeführten summarischen Befragungen nach den Artikeln 22 Absatz 1 und 26
 Absatz 3;
 c.
 
@@ -3650,21 +3617,21 @@ e.
 
 den Stand des Verfahrens;
 
-f.282 den Vermerk «Medizinalfall», um die Asylsuchenden auf die Kantone zu
+f.284 den Vermerk «Medizinalfall», um die Asylsuchenden auf die Kantone zu
 verteilen.
 4 Die Personendaten nach Absatz 3 Buchstaben a, c, e und f werden ins ZEMIS
 
-übernommen.283
+übernommen.285
 5 Die Asylsuchenden und die Schutzbedürftigen sind insbesondere über den Zweck
 der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
 
-278
-
-279
 280
+
 281
 282
 283
+284
+285
 
 54
 
@@ -3702,7 +3669,7 @@ c.
 
 beauftragte Dritte nach Artikel 99c;
 
-d.284 die Mitarbeiterinnen und Mitarbeiter der kantonalen oder kommunalen Zentren nach Artikel 24d, die für die Unterbringung und Betreuung der Asylsuchenden zuständig sind.
+d.286 die Mitarbeiterinnen und Mitarbeiter der kantonalen oder kommunalen Zentren nach Artikel 24d, die für die Unterbringung und Betreuung der Asylsuchenden zuständig sind.
 Art. 99c
 
 Beauftragte Dritte
@@ -3725,7 +3692,7 @@ Aufsicht und Vollzug
 tung der Personendaten verantwortlich.
 2 Der Bundesrat regelt:
 
-284
+286
 
 a.
 
@@ -3761,24 +3728,22 @@ Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 
 Migration
 
-1b. Abschnitt: Andere Informationssysteme285
-Art. 100286
+1b. Abschnitt: Andere Informationssysteme287
+Art. 100288
 
-Informationssystem der Beschwerdebehörden287
+Informationssystem der Beschwerdebehörden289
 
 1 Die Beschwerdebehörden führen ein Informationssystem zur Registrierung der bei
-
 ihnen eingereichten Beschwerden, zur Führung einer Geschäftskontrolle und zum
 Erstellen von Statistiken.
 2 Diese Informationssysteme können besonders schützenswerte Personendaten und
-
 Persönlichkeitsprofile enthalten, soweit dies zur Erfüllung der gesetzlichen Aufgabe
 notwendig ist.
 2bis Unrichtige Daten sind von Amtes wegen zu berichtigen. Sind die unrichtigen
-Daten auf eine Verletzung der Mitwirkungspflicht einer Person zurückzuführen, so
-können dieser die Kosten für die Berichtigung in Rechnung gestellt werden.288
 
-Art. 101289
+Daten auf eine Verletzung der Mitwirkungspflicht einer Person zurückzuführen, so
+können dieser die Kosten für die Berichtigung in Rechnung gestellt werden.290
+Art. 101291
 Art. 102
 
 Informations- und Dokumentationssystem
@@ -3789,25 +3754,23 @@ SEM betreibt in Zusammenarbeit mit dem Bundesverwaltungsgericht ein
 automatisiertes Informations- und Dokumentationssystem. Darin werden in verschiedenen Datenbanken sachbezogene Informationen und Dokumentationen aus
 dem Aufgabenbereich des SEM und des Bundesverwaltungsgerichts gespeichert.
 Sofern es erforderlich ist, können auch in den Texten enthaltene Personendaten,
-namentlich Personalien, sowie besonders schützenswerte Personendaten und Persönlichkeitsprofile gespeichert werden.290
+namentlich Personalien, sowie besonders schützenswerte Personendaten und Persönlichkeitsprofile gespeichert werden.292
 
 2 Auf Datenbanken, die besonders schützenswerte Personendaten und Persönlich-
 
 keitsprofile enthalten, haben nur Mitarbeiterinnen und Mitarbeiter des SEM und des
-Bundesverwaltungsgerichts Zugriff.291
-3 Datenbanken, die vorwiegend sachbezogene, aus öffentlichen Quellen entnom-
-
-mene Informationen enthalten, können auf Gesuch hin mittels Abrufverfahren externen Benutzerinnen und Benutzern zugänglich gemacht werden.
-285
-
-286
-
+Bundesverwaltungsgerichts Zugriff.293
+3 Datenbanken, die vorwiegend sachbezogene, aus öffentlichen Quellen entnommene Informationen enthalten, können auf Gesuch hin mittels Abrufverfahren externen Benutzerinnen und Benutzern zugänglich gemacht werden.
 287
 
 288
+
 289
+
 290
 291
+292
+293
 
 56
 
@@ -3836,7 +3799,7 @@ Asylgesetz
 4 Der Bundesrat regelt die Einzelheiten, namentlich den Zugriff auf das System und
 
 den Schutz der darin erfassten Personendaten.
-Art. 102a292
+Art. 102a294
 
 Statistik über Sozialhilfeempfängerinnen und -empfänger
 
@@ -3844,13 +3807,13 @@ Für die Steuerung der finanziellen Abgeltung an die Kantone übermittelt das Bu
 die Personen des Asylbereichs, welche Leistungen der öffentlichen Sozialhilfe
 beziehen.
 
-2. Abschnitt:293
+2. Abschnitt:295
 Datenbearbeitung im Rahmen der Dublin-Assoziierungsabkommen
 Art. 102abis
 
 Eurodac
 
-1 Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen294 ist das SEM
+1 Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen296 ist das SEM
 
 für den Verkehr mit der Zentraleinheit des Systems Eurodac zuständig.
 2 Es übermittelt folgende Daten innerhalb von 72 Stunden nach Einreichung des
@@ -3882,22 +3845,22 @@ das Datum der Übermittlung der Daten an die Zentraleinheit;
 
 g.
 
-das Benutzerkennwort.295
+das Benutzerkennwort.297
 
 2bis Lassen die Finger der betroffenen Person keine Erfassung der Fingerabdrücke
 
 zu, so müssen die Fingerabdrücke innerhalb von 48 Stunden, nachdem eine qualitativ einwandfreie Erfassung wieder möglich ist, an die Zentraleinheit übermittelt
 werden. Können die Fingerabdrücke wegen des Gesundheitszustands der betroffenen Person oder wegen Massnahmen der öffentlichen Gesundheit nicht abgenom-
 
-292
+294
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-293 Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
+295 Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
 Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405
 Art. 1 Bst. a; BBl 2004 5965).
-294 Diese Abkommen sind in Anhang 1 aufgeführt.
-295 Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+296 Diese Abkommen sind in Anhang 1 aufgeführt.
+297 Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
 Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
 Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
 
@@ -3907,15 +3870,15 @@ Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 
 
 Migration
 
-men werden, so müssen diese Fingerabdrücke innerhalb von 48 Stunden nach Wegfallen des Hinderungsgrundes an die Zentraleinheit übermittelt werden.296
+men werden, so müssen diese Fingerabdrücke innerhalb von 48 Stunden nach Wegfallen des Hinderungsgrundes an die Zentraleinheit übermittelt werden.298
 2ter Wird die Datenübermittlung durch schwerwiegende technische Probleme verhin-
 
-dert, so wird eine Nachfrist von 48 Stunden gewährt, um die notwendigen Massnahmen zu treffen, damit das System wieder einwandfrei funktioniert.297
+dert, so wird eine Nachfrist von 48 Stunden gewährt, um die notwendigen Massnahmen zu treffen, damit das System wieder einwandfrei funktioniert.299
 2quater Das SEM übermittelt zudem die folgenden Daten an die Zentraleinheit:
 
 a.
 
-bei Aufnahme einer Person nach der Verordnung (EU) Nr. 604/2013298: den
+bei Aufnahme einer Person nach der Verordnung (EU) Nr. 604/2013300: den
 Zeitpunkt der Ankunft in der Schweiz;
 
 b.
@@ -3939,23 +3902,21 @@ Gebiet der Staaten, die durch eines der Dublin-Assoziierungsabkommen gebunden si
 e.
 
 sofern die Schweiz aufgrund der Souveränitätsklausel der Verordnung (EU)
-Nr. 604/2013 freiwillig der zuständige Dublin-Staat für die Behandlung eines Asylgesuchs wird: den Zeitpunkt dieser Entscheidung.299
+Nr. 604/2013 freiwillig der zuständige Dublin-Staat für die Behandlung eines Asylgesuchs wird: den Zeitpunkt dieser Entscheidung.301
 
 3 Die übermittelten Daten werden in der Datenbank Eurodac gespeichert und mit den
 
-in dieser Datenbank bereits gespeicherten Daten automatisch verglichen. Das Ergebnis des Vergleichs wird dem SEM mitgeteilt.300
-4 Die Daten werden zehn Jahre nach Abnahme der Fingerabdrücke von der Zentral-
-
-einheit automatisch vernichtet. Erhält eine Person, deren Daten von der Schweiz an
-die Datenbank Eurodac übermittelt wurden, vor Ablauf dieser Frist die Staatsangehörigkeit eines Staates, der durch eines der Dublin-Assoziierungsabkommen gebun296
-
-297
-
-298
+in dieser Datenbank bereits gespeicherten Daten automatisch verglichen. Das Ergebnis des Vergleichs wird dem SEM mitgeteilt.302
+4 Die Daten werden zehn Jahre nach Abnahme der Fingerabdrücke von der Zentraleinheit automatisch vernichtet. Erhält eine Person, deren Daten von der Schweiz an
+die Datenbank Eurodac übermittelt wurden, vor Ablauf dieser Frist die Staatsangehörigkeit eines Staates, der durch eines der Dublin-Assoziierungsabkommen gebun298
 
 299
 
 300
+
+301
+
+302
 
 58
 
@@ -3981,13 +3942,12 @@ Asylgesetz
 
 den ist, so ersucht das SEM, sobald es von diesem Umstand Kenntnis erhält, die
 Zentraleinheit um vorzeitige Vernichtung der Daten.
-Art. 102ater 301 Überprüfung der Fingerabdrücke in Eurodac
+Art. 102ater 303 Überprüfung der Fingerabdrücke in Eurodac
 1 Eine Spezialistin oder ein Spezialist nimmt eine Überprüfung der Fingerabdrücke
-
 vor, wenn die Eurodac-Abfrage einen Treffer ergeben hat.
 2 Das SEM bestimmt, über welche Qualifikationen die Fingerabdruckspezialistin
-
 oder der Fingerabdruckspezialist verfügen muss.
+
 Art. 102b
 
 Bekanntgabe von Personendaten an einen Staat, der durch eines der
@@ -4026,17 +3986,14 @@ Gericht erforderlich ist.
 
 gegeben werden, wenn im Einzelfall hinreichende Garantien einen angemessenen
 Schutz der betroffenen Person gewährleisten.
-4 Der
-
-Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die
+4 Der Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die
 Modalitäten der Garantieerbringung.
-
 5 Die aus der Datenbank Eurodac gewonnenen Daten dürfen unter keinen Umstän-
 
 den übermittelt werden an:
 a.
 
-301
+303
 
 einen Staat, der durch keines der Dublin-Assoziierungsabkommen gebunden
 ist;
@@ -4056,21 +4013,62 @@ internationale Organisationen;
 
 c.
 
-private Stellen.302
+private Stellen.304
 
-Art. 102d303
+Art. 102d305
 Art. 102e
 
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes
-oder der Kantone.304 Die Inhaberin oder der Inhaber der Datensammlung erteilt auch
+oder der Kantone.306 Die Inhaberin oder der Inhaber der Datensammlung erteilt auch
 Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
+
+3. Abschnitt:307 Videoüberwachung
+Art. 102ebis
+1 Das SEM kann innerhalb und ausserhalb der Gebäude, die es im Rahmen des
+Asylverfahrens verwaltet, Videoüberwachungsgeräte und -anlagen einsetzen und
+Bild- und Tonaufzeichnungen machen, um Güter und Personen, namentlich die
+Asylsuchenden, die Mitarbeitenden des SEM und die für die Betreuung und die
+Sicherheit zuständigen Mitarbeitenden, vor Gefährdung zu schützen.
+2 Die Bild- und Tonaufzeichnungen werden während vier Monaten aufbewahrt und
+
+danach automatisch vernichtet, sofern sie nicht für ein Strafverfahren oder eine vom
+SEM geführte administrative Untersuchung benötigt werden.
+3 Die Aufzeichnungen dürfen nur an Strafverfolgungsbehörden übergeben werden.
+4 Bei einer administrativen oder strafrechtlichen Untersuchung können die Sicher-
+
+heitsverantwortlichen des SEM sowie ihre Vorgesetzten die Aufzeichnungen einsehen.
+5 Der Bundesrat regelt die Modalitäten der Videoüberwachung. Er legt namentlich
+
+fest, welche Gebäude und Gebäudeteile videoüberwacht werden dürfen, und regelt
+die Aufbewahrung der Aufzeichnungen, ihren Schutz vor Missbrauch sowie ihre
+Übergabe an die Strafverfolgungsbehörden.
+
+304
+
+Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+305 Aufgehoben durch Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+306 Fassung gemäss Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+307 Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und
+Informationssysteme), in Kraft seit 1. April 2020 (AS 2019 1413, 2020 881;
+BBl 2018 1685).
+
+60
+
+142.31
+
+Asylgesetz
 
 8. Kapitel:
 Rechtsschutz, Beschwerdeverfahren, Wiedererwägung und
-Mehrfachgesuche305
-1. Abschnitt:306 Rechtsschutz in den Zentren des Bundes
+Mehrfachgesuche308
+1. Abschnitt:309 Rechtsschutz in den Zentren des Bundes
 Art. 102f
 
 Grundsatz
@@ -4079,8 +4077,8 @@ Grundsatz
 
 wird, haben Anspruch auf unentgeltliche Beratung und Rechtsvertretung.
 2 Das SEM beauftragt einen oder mehrere Leistungserbringer mit der Erfüllung der
-
 Aufgaben nach Absatz 1.
+
 Art. 102g
 
 Beratung über das Asylverfahren
@@ -4092,35 +4090,6 @@ Beratung über das Asylverfahren.
 
 Beratung beinhaltet namentlich die Information der Asylsuchenden über
 Rechte und Pflichten im Asylverfahren.
-
-302
-
-303
-
-304
-
-305
-306
-
-60
-
-Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
-Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
-Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-Aufgehoben durch Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
-und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Fassung gemäss Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Ursprünglich: Vor Art. 103. Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft
-seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-142.31
-
-Asylgesetz
-
 Art. 102h
 
 Rechtsvertretung
@@ -4148,7 +4117,22 @@ Aufgaben des Leistungserbringers
 
 1 Der Leistungserbringer nach Artikel 102f Absatz 2 ist insbesondere verantwortlich
 
-für die Sicherstellung, Organisation und Durchführung der Beratung und Rechtsvertretung in den Zentren des Bundes. Er sorgt für die Qualität der Beratung und
+für die Sicherstellung, Organisation und Durchführung der Beratung und Rechtsver-
+
+308
+
+Ursprünglich: Vor Art. 103. Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft
+seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+309 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+
+61
+
+142.31
+
+Migration
+
+tretung in den Zentren des Bundes. Er sorgt für die Qualität der Beratung und
 Rechtsvertretung.
 2 Der Leistungserbringer bestimmt die mit der Beratung und Rechtsvertretung be-
 
@@ -4161,10 +4145,8 @@ Asylsuchenden befassen.
 Rechtsvertretung zugelassen sind Rechtsanwältinnen und Rechtsanwälte.
 Zugelassen sind auch Personen mit universitärem juristischem Hochschulabschluss,
 die sich beruflich mit der Beratung und Vertretung von Asylsuchenden befassen.
+5 Zwischen dem Leistungserbringer und dem SEM findet ein regelmässiger Informationsaustausch statt, namentlich zur Koordination der Aufgaben und zur Qualitätssicherung.
 
-5 Zwischen dem Leistungserbringer und dem SEM findet ein regelmässiger Informa-
-
-tionsaustausch statt, namentlich zur Koordination der Aufgaben und zur Qualitätssicherung.
 Art. 102j
 
 Teilnahme der Rechtsvertretung
@@ -4175,15 +4157,8 @@ Vorbereitungsphase, für die Anhörung zu den Asylgründen sowie für weitere Ve
 Der Leistungserbringer teilt der Rechtsvertretung die entsprechenden Termine
 unverzüglich mit.
 2 Bei rechtzeitiger Mitteilung der Termine entfalten die Handlungen des SEM ihre
-
 Rechtswirkungen auch ohne die Anwesenheit oder Mitwirkung der Rechtsvertretung. Vorbehalten bleiben kurzfristige Verhinderungen aus entschuldbaren,
 schwerwiegenden Gründen.
-61
-
-142.31
-
-Migration
-
 3 Reicht eine Rechtsvertretung keine oder nicht fristgerecht eine Stellungnahme zum
 
 Entwurf eines ablehnenden Asylentscheides ein, obwohl dieser ihr vom Leistungserbringer rechtzeitig zugestellt wurde, so gilt dies als Verzicht auf eine Stellungnahme.
@@ -4195,6 +4170,9 @@ Entschädigung für die Beratung und Rechtsvertretung
 
 von kostengünstigen Lösungen eine Entschädigung für die Erfüllung namentlich
 folgender Aufgaben aus:
+
+62
+
 a.
 
 Information und Beratung der Asylsuchenden;
@@ -4216,21 +4194,23 @@ e.
 
 die Wahrnehmung der Interessen von unbegleiteten minderjährigen Asylsuchenden als Vertrauensperson in den Zentren des Bundes und am Flughafen;
 
+Asylgesetz
+
 f.
+
+142.31
 
 bei einem Wechsel in das erweiterte Verfahren die Information der Rechtsberatungsstelle durch die zugewiesene Rechtsvertretung über den bisherigen
 Verfahrensstand oder die Weiterführung der zugewiesenen Rechtsvertretung
 bei entscheidrelevanten Verfahrensschritten nach Artikel 102l.
 
-2 In der Entschädigung enthalten sind ein Beitrag an die Verwaltungs- und Personal-
-
-kosten des Leistungserbringers, insbesondere für die Organisation der Beratung und
+2 In der Entschädigung enthalten sind ein Beitrag an die Verwaltungs- und Personalkosten des Leistungserbringers, insbesondere für die Organisation der Beratung und
 der Rechtsvertretung sowie ein Beitrag an eine unabhängige Übersetzung. Die
 Abgeltung wird pauschal festgesetzt. Ausnahmsweise können die Beiträge nach
 Aufwand festgesetzt werden, insbesondere zur Abgeltung einmalig anfallender
 Kosten.
 
-1a.307 Abschnitt: Beratung und Rechtsvertretung im erweiterten
+1a.310 Abschnitt: Beratung und Rechtsvertretung im erweiterten
 Verfahren nach Zuweisung auf die Kantone
 Art. 102l
 1 Nach
@@ -4238,20 +4218,8 @@ Art. 102l
 Zuweisung auf den Kanton können sich Asylsuchende bei entscheidrelevanten Schritten im erstinstanzlichen Verfahren, insbesondere wenn eine zusätzliche Anhörung zu den Asylgründen durchgeführt wird, kostenlos an eine Rechtsberatungsstelle oder an die zugewiesene Rechtsvertretung wenden.
 
 2 Der Bund richtet der Rechtsberatungsstelle durch Vereinbarung und auf Grundlage
-
 von kostengünstigen Lösungen eine Entschädigung für die Tätigkeit nach Absatz 1
 aus. Die Abgeltung wird pauschal festgesetzt. Ausnahmsweise können die Beiträge
-307
-
-62
-
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-Asylgesetz
-
-142.31
-
 nach Aufwand festgesetzt werden, insbesondere zur Abgeltung einmalig anfallender
 Kosten.
 3 Der Bundesrat legt die für die Zulassung als Rechtsberatungsstelle notwendigen
@@ -4259,7 +4227,7 @@ Kosten.
 Voraussetzungen fest und bestimmt die entscheidrelevanten Verfahrensschritte nach
 Absatz 1.
 
-1b.308 Abschnitt: Unentgeltliche Rechtspflege
+1b.311 Abschnitt: Unentgeltliche Rechtspflege
 Art. 102m
 1 Das Bundesverwaltungsgericht bestellt auf Antrag der asylsuchenden Person, die
 
@@ -4269,6 +4237,19 @@ a.
 Nichteintretensentscheide, ablehnende Asyl- sowie Wegweisungsentscheide
 nach den Artikeln 31a und 44 im Rahmen des erweiterten Verfahrens;
 
+310
+
+Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+311 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+
+63
+
+142.31
+
+Migration
+
 b.
 
 Entscheide über den Widerruf und das Erlöschen des Asyls nach den Artikeln 63 und 64;
@@ -4276,7 +4257,7 @@ Entscheide über den Widerruf und das Erlöschen des Asyls nach den Artikeln 63 
 c.
 
 die Aufhebung der vorläufigen Aufnahme bei Personen aus dem Asylbereich
-nach Artikel 84 Absätze 2 und 3 AIG309;
+nach Artikel 84 Absätze 2 und 3 AIG312;
 
 d.
 
@@ -4287,48 +4268,49 @@ dem 4. Kapitel.
 
 dererwägungs- und Revisionsverfahren und von Mehrfachgesuchen ergehen. Für
 solche und für die übrigen Beschwerden mit Ausnahme von Absatz 1 gilt Artikel 65
-Absatz 2 VwVG310.
+Absatz 2 VwVG313.
 3 Bei Beschwerden, die gestützt auf dieses Gesetz eingereicht werden, sind auch
 
 Personen mit universitärem juristischem Hochschulabschluss zur amtlichen Verbeiständung zugelassen, die sich beruflich mit der Beratung und Vertretung von Asylsuchenden befassen.
 4 Die Absätze 1–3 gelten auch für Personen, über deren Gesuch im beschleunigten
-
 Verfahren entschieden worden ist und die auf eine Rechtsvertretung nach Artikel
 102h verzichten. Dasselbe gilt, wenn die zugewiesene Rechtsvertretung im beschleunigten Verfahren auf die Erhebung einer Beschwerde verzichtet (Art. 102h
 Abs. 4).
 
-308
-
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-309 SR 142.20
-310 SR 172.021
-
-63
-
-142.31
-
-Migration
-
-1c. Abschnitt: Beschwerdeverfahren auf Kantonsebene311
+1c. Abschnitt: Beschwerdeverfahren auf Kantonsebene314
 Art. 103
-1 Die Kantone sehen mindestens eine Beschwerdeinstanz vor, bei der gegen Verfü-
-
-gungen kantonaler Behörden, die sich auf dieses Gesetz und seine Ausführungsbestimmungen stützen, Beschwerde geführt werden kann.
+1 Die Kantone sehen mindestens eine Beschwerdeinstanz vor, bei der gegen Verfügungen kantonaler Behörden, die sich auf dieses Gesetz und seine Ausführungsbestimmungen stützen, Beschwerde geführt werden kann.
 2 Beschwerden gegen letztinstanzliche kantonale Entscheide richten sich nach den
-
 allgemeinen Bestimmungen über die Bundesrechtspflege, soweit dieses Gesetz
 nichts Abweichendes vorsieht.
 
 2. Abschnitt: Beschwerdeverfahren auf Bundesebene
-Art. 104312
-Art. 105313
+Art. 104315
+
+312
+313
+314
+
+SR 142.20
+SR 172.021
+Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+315 Aufgehoben durch Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+64
+
+142.31
+
+Asylgesetz
+
+Art. 105316
 
 Beschwerde gegen Verfügungen des SEM
 
 Gegen Verfügungen des SEM kann nach Massgabe des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005314 Beschwerde geführt werden.
-Art. 106315
+vom 17. Juni 2005317 Beschwerde geführt werden.
+Art. 106318
 
 Beschwerdegründe
 
@@ -4343,35 +4325,8 @@ b.
 
 unrichtige und unvollständige Feststellung des rechtserheblichen Sachverhalts;
 
-c.316 …
+c.319 ...
 2 Artikel 27 Absatz 3 und Artikel 68 Absatz 2 bleiben vorbehalten.
-
-311
-312
-313
-
-314
-315
-
-316
-
-64
-
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-Aufgehoben durch Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I 3 zu Ziff. IV der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573;
-BBl 2006 7759).
-SR 173.32
-Fassung gemäss Ziff. I 2 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-142.31
-
-Asylgesetz
 
 Art. 107
 
@@ -4379,12 +4334,11 @@ Anfechtbare Zwischenverfügungen
 
 1 Zwischenverfügungen, die in Anwendung der Artikel 10 Absätze 1–3 und 18–48
 
-dieses Gesetzes sowie Artikel 71 AIG317 ergehen, können nur durch Beschwerde
+dieses Gesetzes sowie Artikel 71 AIG320 ergehen, können nur durch Beschwerde
 gegen die Endverfügung angefochten werden. Vorbehalten bleibt die Anfechtung
-von Verfügungen nach Artikel 27 Absatz 3.318
-2 Selbständig
+von Verfügungen nach Artikel 27 Absatz 3.321
+2 Selbständig anfechtbar sind ausserdem, sofern sie einen nicht wieder gutzumachenden Nachteil bewirken können:
 
-anfechtbar sind ausserdem, sofern sie einen nicht wieder gutzumachenden Nachteil bewirken können:
 a.
 
 vorsorgliche Massnahmen;
@@ -4394,9 +4348,37 @@ b.
 Verfügungen, mit denen das Verfahren sistiert wird, ausser Verfügungen
 nach Artikel 69 Absatz 3.
 
-3 …319
+3 ...322
 
-Art. 107a320
+316
+
+317
+318
+
+319
+320
+321
+322
+
+Fassung gemäss Ziff. I 3 zu Ziff. IV der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573;
+BBl 2006 7759).
+SR 173.32
+Fassung gemäss Ziff. I 2 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.20
+Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und
+Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+
+65
+
+142.31
+Art. 107a323
+
+Migration
 
 Verfahren für die Dublin-Fälle
 
@@ -4411,7 +4393,7 @@ aufschiebenden Wirkung beantragen.
 
 des Antrags nach Absatz 2 darüber. Wird die aufschiebende Wirkung innerhalb von
 fünf Tagen nicht gewährt, kann die Wegweisung vollzogen werden.
-Art. 108321
+Art. 108324
 
 Beschwerdefristen
 
@@ -4420,32 +4402,8 @@ Beschwerdefristen
 beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach
 Artikel 31a Absatz 4 innerhalb von sieben Arbeitstagen, gegen Zwischenverfügungen innerhalb von fünf Tagen seit Eröffnung der Verfügung einzureichen.
 
-2 Im erweiterten Verfahren ist die Beschwerde gegen einen Entscheid nach Arti-
-
-kel 31a Absatz 4 innerhalb von 30 Tagen, bei Zwischenverfügungen innerhalb von
+2 Im erweiterten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31a Absatz 4 innerhalb von 30 Tagen, bei Zwischenverfügungen innerhalb von
 zehn Tagen seit Eröffnung der Verfügung einzureichen.
-317
-318
-
-SR 142.20
-Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und
-Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-319 Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845).
-320 Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU]
-Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), in Kraft
-seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
-321 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-65
-
-142.31
-
-Migration
-
 3 Die Beschwerde gegen Nichteintretensentscheide sowie gegen Entscheide nach
 
 Artikel 23 Absatz 1 und Artikel 40 in Verbindung mit Artikel 6a Absatz 2 Buchstabe a ist innerhalb von fünf Arbeitstagen seit Eröffnung der Verfügung einzureichen.
@@ -4463,15 +4421,33 @@ Verfügung.
 
 sie innert Frist beim Bundesverwaltungsgericht eintreffen und mittels Nachreichung
 des unterschriebenen Originals nach den Regeln gemäss Artikel 52 Absätze 2 und 3
-VwVG322 verbessert werden.
-Art. 108a323
+VwVG325 verbessert werden.
+
+323
+
+Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU]
+Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), in Kraft
+seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
+324 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+325 SR 172.021
+
+66
+
+142.31
+
+Asylgesetz
+
+Art. 108a326
 
 Koordination mit dem Auslieferungsverfahren
 
 Liegt gegen die asylsuchende Person ein Auslieferungsersuchen im Sinne des
-Rechtshilfegesetzes vom 20. März 1981324 vor, so ziehen die Rechtsmittelinstanzen
+Rechtshilfegesetzes vom 20. März 1981327 vor, so ziehen die Rechtsmittelinstanzen
 für den Beschwerdeentscheid im Asylbereich die Akten aus dem Auslieferungsverfahren bei.
-Art. 109325
+Art. 109328
 
 Behandlungsfristen
 
@@ -4488,46 +4464,50 @@ erweiterten Verfahren entscheidet das Bundesverwaltungsgericht über Beschwerden
 
 Artikel 23 Absatz 1 und Artikel 40 in Verbindung mit Artikel 6a Absatz 2 Buchstabe a entscheidet es innerhalb von fünf Arbeitstagen.
 4 Die Fristen nach den Absätzen 1 und 3 können bei triftigen Gründen um einige
-
 Tage überschritten werden.
 5 Das Bundesverwaltungsgericht entscheidet über Beschwerden gegen Entscheide
-
 nach Artikel 22 Absätze 2–3 und 4 unverzüglich auf Grund der Akten.
-
-322
-323
-
-SR 172.021
-Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003
-(AS 2004 1633; BBl 2003 5615). Fassung gemäss Ziff. I 1 des BG vom 1. Okt 2010 über
-die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. April 2011
-(AS 2011 925; BBl 2010 1467).
-324 SR 351.1
-325 Fassung gemäss Ziff. I, Abs. 5 und 7 gemäss Ziff. IV 2 des BG vom 25. Sept. 2015, in
-Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-66
-
-142.31
-
-Asylgesetz
-
-6 In den übrigen Fällen entscheidet das Bundesverwaltungsgericht über Beschwer-
-
-den innerhalb von 20 Tagen.
+6 In den übrigen Fällen entscheidet das Bundesverwaltungsgericht über Beschwerden innerhalb von 20 Tagen.
 7 Es entscheidet ausserhalb der Reihe und unverzüglich, wenn die asylsuchende
-
 Person auf der Grundlage eines Ersuchens des Staates, vor welchem diese Schutz in
-der Schweiz sucht, in Auslieferungshaft ist. Dies gilt auch, wenn gegen die asylsuchende Person eine Landesverweisung nach Artikel 66a oder 66abis StGB326 oder
-Artikel 49a oder 49abis MStG327 ausgesprochen wurde.
-Art. 109a328
+der Schweiz sucht, in Auslieferungshaft ist. Dies gilt auch, wenn gegen die asylsuchende Person eine Landesverweisung nach Artikel 66a oder 66abis StGB329 oder
+Artikel 49a oder 49abis MStG330 ausgesprochen wurde.
+
+Art. 109a331
 
 Informationsaustausch
 
 Zwischen dem EJPD und dem Bundesverwaltungsgericht findet ein regelmässiger
 Informationsaustausch über die Priorisierung und die administrativen Abläufe von
 erst- und zweitinstanzlichen Verfahren statt.
-Art. 109b329
+
+326
+
+327
+328
+329
+330
+331
+
+Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003
+(AS 2004 1633; BBl 2003 5615). Fassung gemäss Ziff. I 1 des BG vom 1. Okt 2010 über
+die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. April 2011
+(AS 2011 925; BBl 2010 1467).
+SR 351.1
+Fassung gemäss Ziff. I, Abs. 5 und 7 gemäss Ziff. IV 2 des BG vom 25. Sept. 2015, in
+Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+SR 311.0
+SR 321.0
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+67
+
+142.31
+
+Migration
+
+Art. 109b332
 
 Behandlungsstrategie des Bundesverwaltungsgerichts
 
@@ -4548,45 +4528,33 @@ Verfahrensfristen
 1 Die Nachfrist für die Verbesserung der Beschwerde beträgt sieben Tage, bei Be-
 
 schwerden gegen Nichteintretensentscheide und Entscheide nach Artikel 23 Absatz 1, nach Artikel 40 in Verbindung mit Artikel 6a Absatz 2 Buchstabe a sowie
-Verfügungen nach Artikel 111b drei Tage.330
+Verfügungen nach Artikel 111b drei Tage.333
 2 Die Frist für die Beibringung von Beweisen dauert sieben Tage, wenn der Beweis
-
 im Inland, und 30 Tage, wenn der Beweis im Ausland beschafft werden muss. Gutachten sind binnen 30 Tagen beizubringen.
 3 Die Frist nach Absatz 2 kann verlängert werden, wenn die beschwerdeführende
 
 Person beziehungsweise ihre Vertreterin oder ihr Vertreter namentlich wegen
-Krankheit oder Unfall verhindert ist, innerhalb dieser Frist zu handeln.331
-
-326
-327
-328
-
-SR 311.0
-SR 321.0
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-329 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-330 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-331 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-67
-
-142.31
-
-Migration
-
+Krankheit oder Unfall verhindert ist, innerhalb dieser Frist zu handeln.334
 4 Die Verfahrensfristen betragen längstens zwei Arbeitstage bei Verfahren betref-
 
-fend die Verweigerung der Einreise in die Schweiz und die Zuweisung eines Aufenthaltsorts am Flughafen nach Artikel 22 Absätze 2–3 und 4.332
-Art. 110a333
-Art. 111334
+fend die Verweigerung der Einreise in die Schweiz und die Zuweisung eines Aufenthaltsorts am Flughafen nach Artikel 22 Absätze 2–3 und 4.335
+Art. 110a336
+Art. 111337
 
 Einzelrichterliche Zuständigkeit
 
 Die Richter entscheiden in folgenden Fällen als Einzelrichter:
+
+332
+333
+334
+335
+336
+
+337
+
+68
+
 a.
 
 Abschreibung von Beschwerden infolge Gegenstandslosigkeit;
@@ -4600,39 +4568,12 @@ c.
 Entscheid über die vorläufige Verweigerung der Einreise am Flughafen und
 Zuweisung eines Aufenthaltsorts am Flughafen;
 
-d.335 …
-e.
-
-mit Zustimmung eines zweiten Richters: offensichtlich begründete oder unbegründete Beschwerden.
-
-Art. 111a336
-
-Verfahren und Entscheid
-
-1 Das Bundesverwaltungsgericht kann auf die Durchführung des Schriftenwechsels
-
-verzichten.337
-2 Beschwerdeentscheide nach Artikel 111 werden nur summarisch begründet.
-
-Art. 111abis 338 Instruktionsmassnahmen und mündliche Urteilseröffnung
-1 In Beschwerdeverfahren gegen Asylentscheide nach Artikel 31a des vorliegenden
-
-Gesetzes, die im beschleunigten oder im Dublin-Verfahren ergangen sind, kann das
-Bundesverwaltungsgericht in den Zentren des Bundes Instruktionsmassnahmen nach
-Artikel 39 Absatz 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005339 durchführen, wenn damit die Beschwerde rascher zur Entscheidreife geführt werden kann.
-332
-333
-
-334
-335
-336
-337
-
-338
-339
-
-68
-
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 (AS 2013 4375; BBl 2010 4455,
@@ -4640,6 +4581,50 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 (AS 2013 4375; BBl 2010 4455,
 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 Fassung gemäss Ziff. I und IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+
+142.31
+
+Asylgesetz
+
+d.338 ...
+e.
+
+mit Zustimmung eines zweiten Richters: offensichtlich begründete oder unbegründete Beschwerden.
+
+Art. 111a339
+
+Verfahren und Entscheid
+
+1 Das Bundesverwaltungsgericht kann auf die Durchführung des Schriftenwechsels
+
+verzichten.340
+2 Beschwerdeentscheide nach Artikel 111 werden nur summarisch begründet.
+
+Art. 111abis 341 Instruktionsmassnahmen und mündliche Urteilseröffnung
+1 In Beschwerdeverfahren gegen Asylentscheide nach Artikel 31a des vorliegenden
+
+Gesetzes, die im beschleunigten oder im Dublin-Verfahren ergangen sind, kann das
+Bundesverwaltungsgericht in den Zentren des Bundes Instruktionsmassnahmen nach
+Artikel 39 Absatz 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005342 durchführen, wenn damit die Beschwerde rascher zur Entscheidreife geführt werden kann.
+2 Das Urteil kann mündlich eröffnet werden. Die mündliche Eröffnung ist samt
+summarischer Begründung protokollarisch festzuhalten.
+3 Die Parteien können innert 5 Tagen nach der mündlichen Urteilseröffnung eine
+
+vollständige Ausfertigung des Urteils verlangen. Die Vollstreckbarkeit wird damit
+nicht aufgeschoben.
+Art. 111ater 343 Parteientschädigung
+Im Beschwerdeverfahren gegen Asylentscheide nach Artikel 31a, die im beschleunigten oder im Dublin-Verfahren ergangen sind, wird keine Parteientschädigung
+zugesprochen. Hat die asylsuchende Person auf eine Rechtsvertretung nach Artikel 102h verzichtet oder hat die zugewiesene Rechtsvertretung auf die Erhebung
+einer Beschwerde verzichtet (Art. 102h Abs. 4), so gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
+
+338
+339
+340
+
+341
+342
+343
+
 Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
@@ -4649,53 +4634,7 @@ Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgeric
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 SR 173.32
-
-142.31
-
-Asylgesetz
-
-2 Das Urteil kann mündlich eröffnet werden. Die mündliche Eröffnung ist samt
-
-summarischer Begründung protokollarisch festzuhalten.
-3 Die Parteien können innert 5 Tagen nach der mündlichen Urteilseröffnung eine
-
-vollständige Ausfertigung des Urteils verlangen. Die Vollstreckbarkeit wird damit
-nicht aufgeschoben.
-Art. 111ater 340 Parteientschädigung
-Im Beschwerdeverfahren gegen Asylentscheide nach Artikel 31a, die im beschleunigten oder im Dublin-Verfahren ergangen sind, wird keine Parteientschädigung
-zugesprochen. Hat die asylsuchende Person auf eine Rechtsvertretung nach Artikel 102h verzichtet oder hat die zugewiesene Rechtsvertretung auf die Erhebung
-einer Beschwerde verzichtet (Art. 102h Abs. 4), so gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-3. Abschnitt: Wiedererwägung und Mehrfachgesuche341
-Art. 111b342
-
-Wiedererwägung
-
-1 Das Wiedererwägungsgesuch ist dem SEM innert 30 Tagen nach Entdeckung des
-
-Wiedererwägungsgrundes schriftlich und begründet einzureichen. Es findet keine
-Vorbereitungsphase statt.343
-2 Nichteintretensentscheide sind in der Regel innerhalb von fünf Arbeitstagen nach
-
-der Einreichung eines Wiedererwägungsgesuches zu treffen. In den übrigen Fällen
-sind Entscheide in der Regel innerhalb von zehn Arbeitstagen nach der Gesuchstellung zu treffen.
-3 Die Einreichung eines Wiederwägungsgesuches hemmt den Vollzug nicht. Die für
-
-die Behandlung zuständige Behörde kann auf Ersuchen wegen einer konkreten
-Gefährdung der gesuchstellenden Person im Herkunfts- oder Heimatstaat die aufschiebende Wirkung herstellen.
-4 Unbegründete oder wiederholt gleich begründete Wiedererwägungsgesuche wer-
-
-den formlos abgeschrieben.
-
-340
-
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-341 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-342 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-343 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 69
@@ -4704,18 +4643,36 @@ Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
 
 Migration
 
-Art. 111c344
+3. Abschnitt: Wiedererwägung und Mehrfachgesuche344
+Art. 111b345
+
+Wiedererwägung
+
+1 Das Wiedererwägungsgesuch ist dem SEM innert 30 Tagen nach Entdeckung des
+
+Wiedererwägungsgrundes schriftlich und begründet einzureichen. Es findet keine
+Vorbereitungsphase statt.346
+2 Nichteintretensentscheide sind in der Regel innerhalb von fünf Arbeitstagen nach
+der Einreichung eines Wiedererwägungsgesuches zu treffen. In den übrigen Fällen
+sind Entscheide in der Regel innerhalb von zehn Arbeitstagen nach der Gesuchstellung zu treffen.
+3 Die Einreichung eines Wiederwägungsgesuches hemmt den Vollzug nicht. Die für
+
+die Behandlung zuständige Behörde kann auf Ersuchen wegen einer konkreten
+Gefährdung der gesuchstellenden Person im Herkunfts- oder Heimatstaat die aufschiebende Wirkung herstellen.
+4 Unbegründete oder wiederholt gleich begründete Wiedererwägungsgesuche werden formlos abgeschrieben.
+
+Art. 111c347
 
 Mehrfachgesuche
 
 1 Bei Asylgesuchen, die innert fünf Jahren nach Eintritt der Rechtskraft des Asyl-
 
 und Wegweisungsentscheides eingereicht werden, hat die Eingabe schriftlich und
-begründet zu erfolgen. Es findet keine Vorbereitungsphase statt. Die Nichteintretensgründe nach Artikel 31a Absätze 1–3 finden Anwendung.345
+begründet zu erfolgen. Es findet keine Vorbereitungsphase statt. Die Nichteintretensgründe nach Artikel 31a Absätze 1–3 finden Anwendung.348
 2 Unbegründete oder wiederholt gleich begründete Mehrfachgesuche werden form-
 
 los abgeschrieben.
-Art. 111d346
+Art. 111d349
 
 Gebühren
 
@@ -4725,7 +4682,35 @@ gesuch ablehnt oder darauf nicht eintritt. Wird ein Gesuch teilweise gutgeheisse
 wird die Gebühr ermässigt. Es werden keine Entschädigungen gewährt.
 2 Das SEM befreit die gesuchstellende Person nach Einreichung des Wiedererwä-
 
-gungs- oder Mehrfachgesuchs auf Gesuch hin von der Bezahlung der Verfahrenskosten, sofern sie bedürftig ist und ihre Begehren nicht von vornherein aussichtslos
+gungs- oder Mehrfachgesuchs auf Gesuch hin von der Bezahlung der Verfahrens-
+
+344
+345
+346
+347
+348
+349
+
+70
+
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+142.31
+
+Asylgesetz
+
+kosten, sofern sie bedürftig ist und ihre Begehren nicht von vornherein aussichtslos
 erscheinen.
 3 Das SEM kann von der gesuchstellenden Person einen Gebührenvorschuss in der
 
@@ -4739,62 +4724,34 @@ b.
 
 im Verfahren mit unbegleiteten Minderjährigen, wenn das Wiedererwägungs- oder Mehrfachgesuch nicht von vornherein aussichtslos erscheint.
 
-4 Der Bundesrat regelt die Bemessung der Gebühr und die Höhe des Gebührenvor-
+4 Der Bundesrat regelt die Bemessung der Gebühr und die Höhe des Gebührenvorschusses.
 
-schusses.
-Art. 112347
+Art. 112350
 
-344
-
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-345 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-346 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-347 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-70
-
-142.31
-
-Asylgesetz
-
-4. Abschnitt: Hinderung und Stillstand der Verjährung348
-Art. 112a349
+4. Abschnitt: Hinderung und Stillstand der Verjährung351
+Art. 112a352
 Während der Dauer eines Rechtsmittelverfahrens beginnt die Verjährung von finanziellen Ansprüchen des Bundes gegenüber Subventionsempfängern oder Sozialhilfeempfängerinnen und –empfängern nicht oder steht still, falls sie begonnen hat.
 
-8a. Kapitel: Asylverfahren im Rahmen von Testphasen350
-Art. 112b351
+8a. Kapitel: Asylverfahren im Rahmen von Testphasen353
+Art. 112b354
 
-…352
+...355
 
 1 Der Bundesrat kann Testphasen zur Beurteilung neuer Verfahrensabläufe vorse-
 
 hen, wenn diese aufgrund von aufwendigen, organisatorischen und technischen
 Massnahmen eine Testphase vor dem Erlass einer Gesetzesänderung erfordern.
-2 Der Bundesrat regelt die Einzelheiten der Testphasen in einer Verordnung. Dabei
 
-kann er bei der Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen von diesem Gesetz und dem AIG353 abweichen.
-3 Er kann für Testphasen die Beschwerdefrist von 30 Tagen gemäss Artikel 108
-Absatz 1 auf zehn Tage verkürzen, wenn der wirksame Rechtsschutz der betroffenen
-Asylsuchenden durch geeignete Massnahmen gewährleistet ist.
-4 Die
-
-Verordnung listet alle Gesetzesbestimmungen auf, von denen abgewichen
-
-wird.
-5 Die Dauer der Testphasen beträgt höchstens zwei Jahre.
-
-348
-349
 350
 351
-
 352
 353
+354
 
+355
+
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
@@ -4808,7 +4765,6 @@ vom 26. Sept. 2014 (AS 2015 2047; BBl 2014 2087). Siehe auch die UeB dieser Änd
 Schluss des Textes.
 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 142.20
 
 71
 
@@ -4816,53 +4772,88 @@ SR 142.20
 
 Migration
 
-9. Kapitel: Internationale Zusammenarbeit354
+2 Der Bundesrat regelt die Einzelheiten der Testphasen in einer Verordnung. Dabei
+kann er bei der Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen von diesem Gesetz und dem AIG356 abweichen.
+3 Er kann für Testphasen die Beschwerdefrist von 30 Tagen gemäss Artikel 108
+
+Absatz 1 auf zehn Tage verkürzen, wenn der wirksame Rechtsschutz der betroffenen
+Asylsuchenden durch geeignete Massnahmen gewährleistet ist.
+4 Die Verordnung listet alle Gesetzesbestimmungen auf, von denen abgewichen
+wird.
+5 Die Dauer der Testphasen beträgt höchstens zwei Jahre.
+
+9. Kapitel: Internationale Zusammenarbeit357
 Art. 113
 
-…355
+...358
 
 Der Bund beteiligt sich an der Harmonisierung der europäischen Flüchtlingspolitik
 auf internationaler Ebene sowie an der Lösung von Flüchtlingsproblemen im Ausland. Er unterstützt die Tätigkeit internationaler Hilfswerke. Er arbeitet namentlich
 mit dem Hochkommissariat der Vereinten Nationen für die Flüchtlinge zusammen.
-Art. 114356
+Art. 114359
 
-10. Kapitel: Strafbestimmungen357
-1. Abschnitt: Strafbestimmungen zum 5. Kapitel 2. Abschnitt358
+356
+357
+
+SR 142.20
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+358 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+359 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+72
+
+142.31
+
+Asylgesetz
+
+10. Kapitel: Strafbestimmungen360
+1. Abschnitt: Strafbestimmungen zum 5. Kapitel 2. Abschnitt361
 Art. 115
 
 Vergehen
 
-Mit Geldstrafe bis zu 180 Tagessätzen wird bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des StGB359 vorliegt, wer:360
+Mit Geldstrafe bis zu 180 Tagessätzen wird bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des StGB362 vorliegt, wer:363
 a.
 
 durch unwahre oder unvollständige Angaben oder in anderer Weise aufgrund
 dieses Gesetzes für sich oder einen anderen einen geldwerten Vorteil erwirkt, der ihm nicht zukommt;
 
-b.361 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
+b.364 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
 Pflicht zur Leistung der Sonderabgabe nach Artikel 86 ganz oder teilweise
 entzieht;
-c.362 …
-354
-355
-356
-357
+c.365 ...
+d.366 in der Absicht, sich zu bereichern, zu einer Straftat im Sinne von Artikel 116
+Buchstabe c Hilfe geleistet hat, insbesondere durch Planung oder Organisation.
+Art. 116
 
-358
+Übertretungen
 
-359
+Mit Busse wird bestraft, sofern nicht ein Tatbestand nach Artikel 115 vorliegt, wer:
 
 360
+
 361
+
 362
 
-72
+363
+364
+365
+366
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+a.
+
+die Auskunftspflicht verletzt, indem er wissentlich unwahre Angaben macht
+oder eine Auskunft verweigert;
+
+b.
+
+sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder
+diese in anderer Weise verunmöglicht;
+
 Fassung gemäss Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
 die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
 Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
@@ -4880,35 +4871,22 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
 Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung
 seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+73
 
 142.31
 
-Asylgesetz
+Migration
 
-d.363 in der Absicht, sich zu bereichern, zu einer Straftat im Sinne von Artikel 116
-Buchstabe c Hilfe geleistet hat, insbesondere durch Planung oder Organisation.
-Art. 116
-
-Übertretungen
-
-Mit Busse wird bestraft, sofern nicht ein Tatbestand nach Artikel 115 vorliegt, wer:
-a.
-
-die Auskunftspflicht verletzt, indem er wissentlich unwahre Angaben macht
-oder eine Auskunft verweigert;
-
-b.
-
-sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder
-diese in anderer Weise verunmöglicht;
-
-c.364 als asylsuchende Person einzig mit der Absicht, subjektive Nachfluchtgründe im Sinne von Artikel 54 zu schaffen, öffentliche politische Tätigkeiten in der Schweiz entfaltet;
-d.365 zu einer Straftat im Sinne von Buchstabe c Hilfe geleistet hat, insbesondere
+c.367 als asylsuchende Person einzig mit der Absicht, subjektive Nachfluchtgründe im Sinne von Artikel 54 zu schaffen, öffentliche politische Tätigkeiten in der Schweiz entfaltet;
+d.368 zu einer Straftat im Sinne von Buchstabe c Hilfe geleistet hat, insbesondere
 durch Planung und Organisation.
-Art. 116a366
-Art. 117367
+Art. 116a369
+Art. 117370
 
-2. Abschnitt:368 Strafbestimmungen zum 7. Kapitel 2. Abschnitt
+2. Abschnitt:371 Strafbestimmungen zum 7. Kapitel 2. Abschnitt
 Art. 117a
 
 Zweckwidriges Bearbeiten von Personendaten
@@ -4918,16 +4896,26 @@ zur Feststellung, welcher Staat für die Prüfung des von einem Drittstaatsangeh
 in einem Staat des Geltungsbereichs der Dublin-Assoziierungsabkommen gestellten
 Asylgesuchs zuständig ist, wird mit Busse bestraft.
 
-363
-364
-365
-366
+3. Abschnitt: Strafverfolgung372
+Art. 118
+
+...373
+
+Die Strafverfolgung ist Sache der Kantone.
 
 367
 368
+369
 
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+370
+371
+
+372
+
+373
+
+74
+
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
@@ -4940,19 +4928,18 @@ seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
 Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
 Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405
 Art. 1 Bst. a; BBl 2004 5965).
-
-73
+Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. a; BBl 2004 5965).
+Aufgehoben durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. a; BBl 2004 5965).
 
 142.31
 
-Migration
-
-3. Abschnitt: Strafverfolgung369
-Art. 118
-
-…370
-
-Die Strafverfolgung ist Sache der Kantone.
+Asylgesetz
 
 11. Kapitel: Schlussbestimmungen
 Art. 119
@@ -4967,11 +4954,11 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-das Asylgesetz vom 5. Oktober 1979371;
+das Asylgesetz vom 5. Oktober 1979374;
 
 b.
 
-der Bundesbeschluss vom 16. Dezember 1994372 über Sparmassnahmen im
+der Bundesbeschluss vom 16. Dezember 1994375 über Sparmassnahmen im
 Asyl- und Ausländerbereich.
 
 Art. 121
@@ -4988,38 +4975,36 @@ gung nach dem bisherigen Artikel 17 Absatz 2 werden gegenstandslos.
 
 Inkrafttretens dieses Gesetzes bei ihnen hängigen Beschwerden. Vorbehalten bleibt
 Absatz 2.
-
-369
-
-Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
-die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
-5405 Art. 1 Bst. a; BBl 2004 5965).
-370 Aufgehoben durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
-die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447
-5405 Art. 1 Bst. a; BBl 2004 5965).
-371 [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 Ziff. I 8.1 2876,
-1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582]
-372 [AS 1994 2876]
-
-74
-
-142.31
-
-Asylgesetz
-
 4 Mit Inkrafttreten dieses Gesetzes werden auf die nach dem bisherigen Artikel 14a
-
-Absatz 5 des Bundesgesetzes vom 26. März 1931373 über Aufenthalt und Niederlassung der Auslänger gruppenweise vorläufig aufgenommenen Ausländerinnen und
+Absatz 5 des Bundesgesetzes vom 26. März 1931376 über Aufenthalt und Niederlassung der Auslänger gruppenweise vorläufig aufgenommenen Ausländerinnen und
 Ausländer die Bestimmungen des 4. Kapitels angewendet. Die Anwesenheitsdauer
 als gruppenweise vorläufig aufgenommene Person wird auf die Fristen nach Artikel 74 Absätze 2 und 3 angerechnet.
 5 Für die Ausrichtung von Fürsorgeleistungen an Flüchtlinge mit Aufenthaltsbewil-
 
 ligung gilt bis zwei Jahre nach Inkrafttreten dieses Gesetzes das bisherige Recht.
+
+374
+
+[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 Ziff. I 8.1 2876,
+1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582]
+375 [AS 1994 2876]
+376 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
+Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1
+701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655
+Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197
+Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1.
+AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom
+16. Dez. 2005 (SR 142.20).
+
+75
+
+142.31
+
+Migration
+
 Art. 122
 
-Verhältnis zum Bundesbeschluss vom 26. Juni 1998374 über
+Verhältnis zum Bundesbeschluss vom 26. Juni 1998377 über
 dringliche Massnahmen im Asyl- und Ausländerbereich
 
 Wird gegen den Bundesbeschluss vom 26. Juni 1998 über dringliche Massnahmen
@@ -5042,83 +5027,31 @@ Artikel 33 (Nichteintreten bei missbräuchlicher Nachreichung eines Gesuchs);
 d.
 
 Artikel 32 Absatz 2 Buchstabe b (Nichteintreten bei Identitätstäuschung); in
-diesem Fall wird der Inhalt von Artikel 16 Absatz 1 Buchstabe b in der Fassung gemäss Ziffer I des Bundesbeschlusses vom 22. Juni 1990375 über das
+diesem Fall wird der Inhalt von Artikel 16 Absatz 1 Buchstabe b in der Fassung gemäss Ziffer I des Bundesbeschlusses vom 22. Juni 1990378 über das
 Asylverfahren anstelle der gestrichenen Bestimmung von Artikel 32 Absatz 2 Buchstabe b eingefügt; und
 
 e.
 
 Artikel 45 Absatz 2 (Sofortiger Vollzug bei Nichteintretensentscheiden); in
 diesem Fall wird der Inhalt von Artikel 17a Absatz 2 in der Fassung gemäss
-Ziffer II des Bundesgesetzes vom 18. März 1994376 über Zwangsmassnahmen im Ausländerrecht anstelle der gestrichenen Bestimmung von Artikel 45 Absatz 2 unter Anpassung der Artikelverweise eingefügt.
+Ziffer II des Bundesgesetzes vom 18. März 1994379 über Zwangsmassnahmen im Ausländerrecht anstelle der gestrichenen Bestimmung von Artikel 45 Absatz 2 unter Anpassung der Artikelverweise eingefügt.
 
-373
-
-[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
-Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1
-701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655
-Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197
-Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1.
-AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom
-16. Dez. 2005 (SR 142.20).
-374 AS 1998 1582 Ziff. III. Aufgrund der Annahme dieses BB in der Volksabstimmung vom
-13. Juni 1999 ist dieser Art. gegenstandslos.
-375 AS 1990 938
-376 AS 1995 146 151
-
-75
-
-142.31
 Art. 123
-
-Migration
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1999377
+Datum des Inkrafttretens: 1. Oktober 1999380
 
-Schlussbestimmungen zur Änderung vom 19. Dezember 2003378
-1 Für Asylgesuche, die vor dem Inkrafttreten dieser Gesetzesänderung eingereicht
-
-werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 37.
-2 Für erstinstanzliche Nichteintretensentscheide nach den Artikeln 32–34, die vor
-
-Inkrafttreten dieser Gesetzesänderung erlassen werden, gilt für die Beschwerdefrist
-Artikel 50 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968379.
-3 Für Beschwerden gegen Nichteintretensentscheide nach den Artikeln 32–34, die
-
-vor Inkrafttreten dieser Gesetzesänderung eingereicht werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 109.
-4 Die Artikel 44a und 88 Absatz 1bis gelten auch für Nichteintretensentscheide nach
-den Artikeln 32–34, die vor Inkrafttreten dieses Gesetzes rechtskräftig wurden. Die
-Kantone erhalten jedoch bis längstens neun Monate nach Inkrafttreten dieser Gesetzesänderung eine Unterstützung nach Artikel 88 Absatz 1, wenn das Bundesamt für
-Flüchtlinge bis zum Inkrafttreten dieser Gesetzesänderung die Kantone beim Vollzug der Wegweisung unterstützt hat.
-
-Übergangsbestimmungen zur Änderung vom 16. Dezember 2005380
-1 Für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung hängigen Verfah-
-
-ren gilt neues Recht.
-2 Entsteht vor Inkrafttreten dieser Gesetzesänderung ein Schlussabrechnungsgrund
-
-nach Artikel 87 in der Fassung vom 26. Juni 1998381, so erfolgen die Abrechnung
-und die Saldierung des Kontos nach bisherigem Recht.
-3 Der Bundesrat regelt das Abrechnungsverfahren; er legt fest, in welchem Umfang
-
-und wie lange Personen, die vor Inkrafttreten dieser Gesetzesänderung erwerbstätig
-waren und für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung kein
-Zwischen- oder Schlussabrechnungsgrund nach Absatz 2 entstanden ist, eine Sonderabgabe leisten müssen und in welchem Umfang und wie lange ihnen Vermögenswerte abgenommen werden.
 377
-378
-379
-380
 
-BRB vom 11. Aug. 1999
-AS 2004 1633; BBl 2003 5615
-SR 172.021
-AS 2006 4745, 2007 5573; BBl 2002 6845. Abs. 1 in Kraft seit 1. Jan. 2007 und Abs. 2–4
-in Kraft seit 1. Jan. 2008.
-381 AS 1999 2262
+AS 1998 1582 Ziff. III. Aufgrund der Annahme dieses BB in der Volksabstimmung vom
+13. Juni 1999 ist dieser Art. gegenstandslos.
+378 AS 1990 938
+379 AS 1995 146 151
+380 BRB vom 11. Aug. 1999
 
 76
 
@@ -5126,18 +5059,60 @@ Asylgesetz
 
 142.31
 
+Schlussbestimmungen zur Änderung vom 19. Dezember 2003381
+1 Für Asylgesuche, die vor dem Inkrafttreten dieser Gesetzesänderung eingereicht
+werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 37.
+2 Für erstinstanzliche Nichteintretensentscheide nach den Artikeln 32–34, die vor
+Inkrafttreten dieser Gesetzesänderung erlassen werden, gilt für die Beschwerdefrist
+Artikel 50 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968382.
+3 Für Beschwerden gegen Nichteintretensentscheide nach den Artikeln 32–34, die
+vor Inkrafttreten dieser Gesetzesänderung eingereicht werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 109.
+4 Die Artikel 44a und 88 Absatz 1bis gelten auch für Nichteintretensentscheide nach
+den Artikeln 32–34, die vor Inkrafttreten dieses Gesetzes rechtskräftig wurden. Die
+Kantone erhalten jedoch bis längstens neun Monate nach Inkrafttreten dieser Gesetzesänderung eine Unterstützung nach Artikel 88 Absatz 1, wenn das Bundesamt für
+Flüchtlinge bis zum Inkrafttreten dieser Gesetzesänderung die Kantone beim Vollzug der Wegweisung unterstützt hat.
+
+Übergangsbestimmungen zur Änderung vom 16. Dezember 2005383
+1 Für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung hängigen Verfah-
+
+ren gilt neues Recht.
+2 Entsteht vor Inkrafttreten dieser Gesetzesänderung ein Schlussabrechnungsgrund
+
+nach Artikel 87 in der Fassung vom 26. Juni 1998384, so erfolgen die Abrechnung
+und die Saldierung des Kontos nach bisherigem Recht.
+3 Der Bundesrat regelt das Abrechnungsverfahren; er legt fest, in welchem Umfang
+
+und wie lange Personen, die vor Inkrafttreten dieser Gesetzesänderung erwerbstätig
+waren und für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung kein
+Zwischen- oder Schlussabrechnungsgrund nach Absatz 2 entstanden ist, eine Sonderabgabe leisten müssen und in welchem Umfang und wie lange ihnen Vermögenswerte abgenommen werden.
 4 Der Bund zahlt den Kantonen für Personen, deren Asyl – und Wegweisungsent-
 
 scheid vor Inkrafttreten dieser Gesetzesänderung rechtskräftig geworden ist, eine
 einmalige Pauschale von 15 000 Franken, sofern diese Personen die Schweiz noch
 nicht verlassen haben.
 
-Übergangsbestimmung zur Änderung vom 28. September 2012382
+381
+382
+383
+
+AS 2004 1633; BBl 2003 5615
+SR 172.021
+AS 2006 4745, 2007 5573; BBl 2002 6845. Abs. 1 in Kraft seit 1. Jan. 2007 und Abs. 2–4
+in Kraft seit 1. Jan. 2008.
+384 AS 1999 2262
+
+77
+
+142.31
+
+Migration
+
+Übergangsbestimmung zur Änderung vom 28. September 2012385
 Für Asylgesuche, die im Ausland vor dem Inkrafttreten der Änderung vom
 28. September 2012 dieses Gesetzes gestellt worden sind, gelten die Artikel 12, 19,
 20, 41 Absatz 2, 52 und 68 in der bisherigen Fassung.
 
-Übergangsbestimmungen zur Änderung vom 14. Dezember 2012383
+Übergangsbestimmungen zur Änderung vom 14. Dezember 2012386
 1 Für die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012
 
 dieses Gesetzes hängigen Verfahren gilt mit Ausnahme der Absätze 2–4 das neue
@@ -5152,46 +5127,49 @@ Inkrafttreten der Änderung vom 14. Dezember 2012 dieses Gesetzes, die Unterkün
 4 Für die Asylgesuche, die vor dem Inkrafttreten der Änderung vom 14. Dezember
 
 2012 dieses Gesetzes eingereicht worden sind, gelten die Artikel 17 und 26 des
-bisherigen Rechts. Artikel 26bis 384 ist nicht auf die im Zeitpunkt des Inkrafttretens
+bisherigen Rechts. Artikel 26bis 387 ist nicht auf die im Zeitpunkt des Inkrafttretens
 der Änderung vom 14. Dezember 2012 hängigen Asylverfahren anwendbar. Artikel 110a ist nicht auf die im Zeitpunkt des Inkrafttretens der Änderung vom
 14. Dezember 2012 hängigen Beschwerdeverfahren anwendbar.
 5 Der Asylwiderruf oder die Aberkennung der Flüchtlingseigenschaft erstreckt sich
 nicht auf Personen, die nach Artikel 51 des bisherigen Rechts als Flüchtlinge anerkannt wurden.
 
-Übergangsbestimmungen der Änderung vom 26. September 2014385
+Übergangsbestimmungen der Änderung vom 26. September 2014388
 1 Der Bundesrat kann nach Beendigung der Testphasen die gestützt auf Artikel 112b
 Absatz 2 getesteten Ausführungsbestimmungen weiter anwenden, wenn die getesteten Verfahrensabläufe:
 
 a.
-382
-383
-384
-385
 
 gestützt auf eine Evaluation als tauglich betrachtet werden können; und
-AS 2012 5359; BBl 2010 4455, 2011 7325
-AS 2013 4375 5357; BBl 2010 4455, 2011 7325
-Heute: Art. 26a
-AS 2015 2047; BBl 2014 2087
 
-77
-
-142.31
 b.
-
-Migration
 
 in eine Gesetzesvorlage nach Artikel 112b Absatz 1 aufgenommen werden.
 
 2 Der Bundesrat kann in Berücksichtigung der Ergebnisse der Evaluation die gestützt
 
 auf Artikel 112b Absatz 2 getesteten Ausführungsbestimmungen geringfügig anpassen.
-3 Die weitere Anwendung der getesteten Ausführungsbestimmungen endet mit dem
 
+385
+386
+387
+388
+
+78
+
+AS 2012 5359; BBl 2010 4455, 2011 7325
+AS 2013 4375 5357; BBl 2010 4455, 2011 7325
+Heute: Art. 26a
+AS 2015 2047; BBl 2014 2087
+
+Asylgesetz
+
+142.31
+
+3 Die weitere Anwendung der getesteten Ausführungsbestimmungen endet mit dem
 Inkrafttreten der Gesetzesänderung gemäss Artikel 112b Absatz 1, spätestens aber
 am 28. September 2019.
 
-Übergangsbestimmungen zur Änderung vom 25. September 2015386
+Übergangsbestimmungen zur Änderung vom 25. September 2015389
 1 Für die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2015
 
 hängigen Verfahren gilt das bisherige Recht. Vorbehalten bleibt Absatz 2.
@@ -5199,14 +5177,11 @@ hängigen Verfahren gilt das bisherige Recht. Vorbehalten bleibt Absatz 2.
 
 die im Zeitpunkt des Inkrafttretens der vorliegenden Änderung hängigen
 beschleunigten Verfahren und Dublin-Verfahren, die gestützt auf die Ausführungsbestimmungen zu Artikel 112b Absätze 2 und 3 in der Fassung gemäss Ziffer I der
-Änderung vom 28. September 2012387 des Asylgesetzes vom 26. Juni 1998 (Dringliche Änderung des Asylgesetzes) durchgeführt werden, gilt das bisher dafür anwendbare Recht.
-
+Änderung vom 28. September 2012390 des Asylgesetzes vom 26. Juni 1998 (Dringliche Änderung des Asylgesetzes) durchgeführt werden, gilt das bisher dafür anwendbare Recht.
 3 Für Asylgesuche, die nicht in den Zentren des Bundes behandelt werden können,
-
 gilt während längstens zwei Jahren das bisherige Recht. Die im Zeitpunkt des Ablaufs dieser Frist noch hängigen Verfahren unterstehen bis zu ihrem rechtskräftigen
 Abschluss dem bisherigen Recht.
 4 Plangenehmigungsverfahren zur Errichtung neuer Bauten und Anlagen können bis
-
 zur rechtskräftigen Erledigung fortgeführt werden, wenn das Gesuch während der
 Gültigkeitsdauer von Artikel 95a Absatz 1 Buchstabe a eingereicht worden ist.
 5 Die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2015 erstin-
@@ -5214,60 +5189,63 @@ Gültigkeitsdauer von Artikel 95a Absatz 1 Buchstabe a eingereicht worden ist.
 stanzlich hängigen Bewilligungsverfahren zur Errichtung von Bauten und Anlagen,
 die dem Bund zur Unterbringung Asylsuchender oder zur Durchführung von Asylverfahren dienen, werden im Verfahren nach dem 6a. Kapitel fortgeführt.
 
-Übergangsbestimmung zur Änderung vom 16. Dezember 2016388
+Übergangsbestimmung zur Änderung vom 16. Dezember 2016391
 Für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2016
 hängigen Verfahren und offenen Forderungen nach den Artikeln 86 und 87 dieses
-Gesetzes und nach Artikel 88 AIG389 gilt das bisherige Recht.
+Gesetzes und nach Artikel 88 AIG392 gilt das bisherige Recht.
 
-386
-387
-388
 389
-
-78
+390
+391
+392
 
 AS 2016 3101, 2017 6171, 2018 2855; BBl 2014 7991
 AS 2012 5359, 2015 2047
 AS 2017 6521; BBl 2016 2821, 2013 2397
 SR 142.20
 
-Asylgesetz
+79
 
 142.31
-Anhang 1390
+
+Migration
+
+Anhang 1393
 (Art. 21 Abs. 3)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-390
-
-391
-392
 393
+
 394
+395
+396
+397
+
+80
 
 a.
 
-Abkommen vom 26. Oktober 2004391 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004394 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004392 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004395 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008393 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+Protokoll vom 28. Februar 2008396 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008394 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008397 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
@@ -5279,21 +5257,24 @@ SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
 
-79
+Asylgesetz
 
 142.31
-
-Migration
-
-Anhang 2395
+Anhang 2398
 
 Änderung bisherigen Rechts
-…396
+...399
 
-395
-396
-
-80
+398
+399
 
 Ursprünglich Anhang.
 Die Änderungen können unter AS 1999 2262 konsultiert werden.
+
+81
+
+142.31
+
+82
+
+Migration

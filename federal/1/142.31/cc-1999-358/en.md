@@ -4,8 +4,8 @@ sr: "142.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200101-en-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Asylum Act
 (AsylA)
-of 26 June 1998 (Status as of 1 January 2020)
+of 26 June 1998 (Status as of 1 April 2020)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 121 of the Federal Constitution1,2
@@ -127,8 +127,8 @@ SR 0.142.30
 Inserted by No II of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum
 Act) (AS 2012 5359; BBl 2010 4455, 2011 7325). Amended by No I of the FA of
 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 SR 172.021
@@ -201,8 +201,8 @@ b.15 hand over their travel documents and identity papers;
 14
 15
 
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 The name of this administrative unit was amended by Art. 16 para. 3 of the Publications
 Ordinance of 17 Nov. 2004 (AS 2004 4937), in force since 1 Jan. 2015. This amendment
 has been made throughout the text.
@@ -270,10 +270,10 @@ and assets of dubious origin.21
 
 4
 
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 SR 0.142.30
 Inserted by No I of the FA of 14 Dec. 2012 (AS 2013 4375 5357; BBl 2010 4455,
 2011 7325). Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
@@ -281,8 +281,8 @@ Inserted by No I of the FA of 14 Dec. 2012 (AS 2013 4375 5357; BBl 2010 4455,
 Term in accordance with No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991). This change has been made throughout the
 text.
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 
 142.31
 
@@ -336,12 +336,12 @@ her agent.
 24
 25
 
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
@@ -407,13 +407,13 @@ issued with such a permit.
 
 6
 
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 SR 172.021
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2007 (AS 2006 4745
-4767; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2007
+(AS 2006 4745 4767; BBl 2002 6845).
 
 142.31
 
@@ -476,8 +476,8 @@ asylum seeker’s place of residence.35
 34
 35
 
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Inserted by No I of the FA of 14 Dec. 2012 (AS 2013 4375 5357; BBl 2010 4455,
 2011 7325). Amended by No IV 4 of the FA of 19 June 2015 (Amendments to the Law of
 Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
@@ -486,8 +486,8 @@ The title was amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publicat
 of 18 June 2004 (SR 170.512). This amendment has been made throughout the text.
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 7
 
@@ -541,10 +541,9 @@ authorities, following allocation to the canton.39
 
 3bis If there are indications that an alleged foreign minor has reached the age of
 majority, SEM may arrange an expert report on that person's age.40
-4 …41
+4 ...41
 5 On notification of a decision under Article 23 paragraph 1, 31a or 111c, SEM shall
 send the asylum seeker or his or her agent the case files at the same time if enforcement of the removal order has been ordered.42
-
 36
 37
 38
@@ -556,20 +555,21 @@ send the asylum seeker or his or her agent the case files at the same time if en
 
 8
 
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 SR 172.021
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Inserted by No I of the FA of 16 Dec. 2005 (AS 2006 4745, BBl 2002 6845). Repealed by
-No I of the FA of 25 Sept. 2015, with effect from 1 March 2019 (AS 2016 3101,
+No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
+(AS 2016 3101,
 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 142.31
 
@@ -619,8 +619,8 @@ Inserted by Annex No I 2 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/20
 establishing the criteria and mechanisms for determining the Member State responsible
 for examining an application for international protection), in force since 1 July 2015
 (AS 2015 1841; BBl 2014 2675).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Inserted by No I of the FA of 16 Dec. 2005 (AS 2006 4745 4767; BBl 2002 6845).
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014 (AS 2013
 4375 5357; BBl 2010 4455, 2011 7325).
@@ -686,8 +686,8 @@ of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Amended by Annex No 1 of the FA of 13 June 2008 (Amendments in implementation of
 the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
@@ -761,11 +761,11 @@ the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 Inserted by Annex No 1 of the FA of 13 June 2008 (Amendments in implementation of
 the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325). See also the transitional provisions to this Amendment
-at the end of the text.
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provisions to
+this Amendment at the end of the text.
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
@@ -838,14 +838,14 @@ allocation are governed by Article 27.
 
 12
 
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
@@ -918,13 +918,13 @@ d.
 
 movable structures.
 
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 SR 142.20
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101,
-2017 6171; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
 
 13
 
@@ -993,10 +993,10 @@ changes in the number of requests for asylum with the resources required, in par
 
 14
 
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 142.31
 
@@ -1117,16 +1117,16 @@ located shall be appropriately taken into account in the distribution of asylum 
 
 16
 
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 142.31
 
@@ -1190,12 +1190,12 @@ in force since 1 Apr. 2004 (AS 2004 1633; BBl 2003 5615).
 Inserted by No I 2 of the FA of 19 Dec. 2003 on the Budgetary Relief Programme 2003,
 (AS 2004 1633; BBl 2003 5615). Amended by No I of the FA of 25 Sept. 2015, in force
 since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 17
 
@@ -1263,12 +1263,12 @@ asylum under Articles 53 and 54.91
 
 Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 26 Sept. 2014, in force since 1 July 2015 (AS 2015 1871;
-BBl 2014 3373).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 26 Sept. 2014, in force since 1 July 2015
+(AS 2015 1871; BBl 2014 3373).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
@@ -1335,8 +1335,8 @@ seriously and culpably fails to cooperate in some other way.
 96
 97
 
-Inserted by No I of the FA of 26 Sept. 2014, in force since 1 July 2015 (AS 2015 1871;
-BBl 2014 3373).
+Inserted by No I of the FA of 26 Sept. 2014, in force since 1 July 2015
+(AS 2015 1871; BBl 2014 3373).
 Council Directive 2001/40/EC of 28 May 2001 on the mutual recognition of decisions on
 the expulsion of third country nationals, OJ L 149 of 2.6.2001, p. 34.
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
@@ -1347,8 +1347,8 @@ and mechanisms for determining the Member State responsible for examining an asy
 application lodged in one of the Member States by a third-country national), in force since
 1 July 2015 (AS 2015 1841; BBl 2014 2675).
 See footnote to Art. 22 para. 1ter.
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 19
 
@@ -1419,10 +1419,10 @@ mechanisms for determining the Member State responsible for examining an asylum 
 Amended by OJ L 180 of 29.6.2013, p. 31.
 SR 311.0
 SR 321.0
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 142.31
 
@@ -1481,16 +1481,16 @@ Authorisation for gainful employment
 
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Inserted by No I 1 of the FA of 1 Oct. 2010 on the Coordination of Asylum and Extradition Proceedings, in force since 1 Apr. 2011 (AS 2011 925; BBl 2010 1467).
 SR 351.1
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
@@ -1546,18 +1546,18 @@ principle of family unity. In addition, Articles 83 and 84 FNIA120 apply to the 
 SR 142.20
 Inserted by Annex No II 1 of the FA of 16 Dec. 2005 on Foreign Nationals, in force since
 1 Jan. 2008 (AS 2007 5437, 2008 5405; BBl 2002 3709).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 SR 142.20
 
 142.31
@@ -1699,12 +1699,12 @@ in force since 1 Apr. 2004 (AS 2004 1633 1647; BBl 2003 5615).
 Inserted by No I 2 of the FA of 19 Dec. 2003 on the Budgetary Relief Programme 2003,
 (AS 2004 1633; BBl 2003 5615). Amended by No I of the FA of 25 Sept. 2015, in force
 since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016 (AS 2016 3101;
-BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
 
 142.31
 
@@ -1744,14 +1744,14 @@ to be annulled, they shall report this to the competent authority under Article 
 CC. The procedure shall be suspended until this authority makes its decision. If the
 authority raises an action for annulment, the request is suspended until a legally
 binding judgment has been issued.136
-2 …137
+2 ...137
 3 Children born in Switzerland to refugee parents shall be recognised as refugees,
 
 provided if there are no special circumstances that preclude this.138
 4 If the persons entitled under paragraphs 1 were separated during flight and are now
 
 abroad, their entry must be authorised on request.139
-5 …140
+5 ...140
 
 134
 135
@@ -1782,8 +1782,8 @@ Repealed by No I of the FA of 16 Dec. 2005, with effect from 1 Jan. 2007
 Migration
 
 Art. 52
-1 …141
-2 …142
+1 ...141
+2 ...142
 
 Art. 53143
 
@@ -1924,11 +1924,11 @@ Amended by Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121
 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
 criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 SR 0.142.30
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 SR 142.20
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 27
 
@@ -1985,9 +1985,6 @@ Convention of 28 July 1951157 apply.
 or her native country or country of origin. It shall not deprive a person of refugee
 status if the person concerned credibly demonstrates that the journey to his or her
 native country or country of origin was made under duress.158
-2 SEM shall revoke asylum if a refugee has violated or represents a threat to Swit-
-
-zerland’s internal or external security, or has committed a particularly serious criminal offence.
 
 152
 153
@@ -2013,19 +2010,32 @@ Inserted by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and In
 
 Asylum Act
 
+2 SEM shall revoke asylum if a refugee:
+
+a.
+
+has violated or represents a threat to Switzerland’s internal or external security or has committed a particularly serious criminal offence;
+
+b.
+
+has failed to comply with a travel ban under Article 59c paragraph 1 second
+sentence FNIA159.160
+
 3 The revocation of asylum or the deprivation of refugee status applies in relation to
 
 all federal and cantonal authorities.
+
 4 The revocation of asylum or the deprivation of refugee status does not extend to
 
-the spouse or the children of the person concerned.159
+the spouse or the children of the person concerned.161
+
 Art. 64
 
 Expiry
 
 1 Asylum in Switzerland shall expire if:
 
-a.160 the refugee has lived more than one year abroad;
+a.162 the refugee has lived more than one year abroad;
 b.
 
 the refugee has been granted asylum or permission to stay permanently in
@@ -2035,61 +2045,61 @@ c.
 
 the refugee renounces their refugee status;
 
-d.161 an order for removal or expulsion has been executed;
-e.162 an expulsion order under Article 66a or 66abis SCC163 or Article 49a or
-49abis MCC164 has become legally enforceable.
+d.163 an order for removal or expulsion has been executed;
+e.164 an expulsion order under Article 66a or 66abis SCC165 or Article 49a or
+49abis MCC166 has become legally enforceable.
 2 SEM may extend the deadline in accordance with paragraph 1 letter a under special
 
 circumstances.
-
 3 Refugee status and asylum shall expire if the foreign national acquires Swiss
 
-nationality in accordance with Article 1 number C letter 3 of the Refugee Convention of 28 July 1951165.166
-
-Art. 65167
-
-Removal or expulsion
-
-Refugees may be expelled only if they endanger Switzerland’s internal or external
-security or have seriously violated public order, subject to Article 5. The removal or
-expulsion of refugees is governed by Article 64 FNIA168 in conjunction with Article
-63 paragraph 1 letter b and Article 68 FNIA. Article 5 is reserved.
+nationality in accordance with Article 1 number C letter 3 of the Refugee Convention of 28 July 1951167.168
 
 159
 160
+
 161
 162
-
 163
 164
+
 165
 166
 167
 168
 
+SR 142.20
+Amended by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and
+Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018
+1685).
 Amended by No I 2 of the FA of 15 June 2012 on Measures against Forced Marriages, in
 force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Inserted by Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121
 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
 criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 SR 311.0
 SR 321.0
 SR 0.142.30
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-SR 142.20
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 
 29
 
 142.31
+Art. 65169
 
 Migration
+
+Removal or expulsion
+
+Refugees may be expelled only if they endanger Switzerland’s internal or external
+security or have seriously violated public order, subject to Article 5. The removal or
+expulsion of refugees is governed by Article 64 FNIA170 in conjunction with Article
+63 paragraph 1 letter b and Article 68 FNIA. Article 5 is reserved.
 
 Chapter 4
 Granting Temporary Protection and the Legal Status of Persons in
@@ -2116,7 +2126,6 @@ Foreign policy measures
 
 native country or country of origin or in the region of origin of the persons in need
 of protection should complement one another as far as possible.
-
 2 The Confederation shall work with the native country or country of origin, other
 
 host countries and international organisations to create the conditions for the safe
@@ -2134,27 +2143,12 @@ Persons in need of protection abroad
 
 who will be granted temporary protection in Switzerland. In doing so, it shall take
 account of the principle of family unity.
-2 The decision on granting temporary protection may only contested on the grounds
 
-that it violates the principle of family unity.
-3 …169
-
-Art. 69
-
-Persons in need of protection at the border or in Switzerland
-
-1 Articles 18 and 19 and 21–23 apply mutatis mutandis to applications filed at the
-
-border or in Switzerland by persons in need of protection.170
-2 If there is no obvious persecution in terms of Article 3, SEM shall, following
-
-questioning at the federal centre in accordance with Article 26, determine who
 169
 
-Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-170 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+170 SR 142.20
 
 30
 
@@ -2162,11 +2156,27 @@ Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
 
 Asylum Act
 
+2 The decision on granting temporary protection may only contested on the grounds
+
+that it violates the principle of family unity.
+3 ...171
+
+Art. 69
+
+Persons in need of protection at the border or in Switzerland
+
+1 Articles 18 and 19 and 21–23 apply mutatis mutandis to applications filed at the
+
+border or in Switzerland by persons in need of protection.172
+
+2 If there is no obvious persecution in terms of Article 3, SEM shall, following
+questioning at the federal centre in accordance with Article 26, determine who
 belongs to a group of persons in need of protection and who will be granted temporary protection in Switzerland. There is no appeal against the decision on whether to
 grant temporary protection.
 3 If a person is granted temporary protection, the procedure for any application for
 
 recognition as a refugee shall be suspended.
+
 4 If SEM intends to refuse temporary protection, it shall continue the procedure for
 
 recognition as a refugee or the removal proceedings immediately.
@@ -2184,7 +2194,7 @@ Granting temporary protection to families
 
 1 Spouses of persons in need of protection and their minor children shall be granted
 
-temporary protection if:171
+temporary protection if:173
 a.
 
 they apply for protection together and there are no grounds for rejection in
@@ -2195,26 +2205,18 @@ b.
 the family was separated by events such as those cited in Article 4, wishes to
 be reunited in Switzerland and there are no special circumstances that preclude this.
 
-1bis If, during the procedure to grant temporary protection, SEM has reason to believe that there are grounds under Article 105 number 5 or 6 CC172 for the marriage
+1bis If, during the procedure to grant temporary protection, SEM has reason to believe that there are grounds under Article 105 number 5 or 6 CC174 for the marriage
 to be annulled, they shall report this to the competent authority under Article 106
-CC. The request for reunification shall be suspended until this authority makes its
-decision. If the authority raises an action for annulment, the request is suspended
-until a legally binding judgment has been issued.173
-2 Children born in Switzerland to persons in need of protection shall also be granted
-
-temporary protection.
-3 If the persons entitled to protection are abroad, their entry must be authorised.
-4 The Federal Council shall regulate the requirements for family reunion in Switzer-
-
-land in other cases.
 
 171
 
-Amended by No I 2 of the FA of 15 June 2012 on Measures against Forced- Marriages, in
+Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+172 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+173 Amended by No I 2 of the FA of 15 June 2012 on Measures against Forced- Marriages, in
 force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-172 SR 210
-173 Inserted by No I 2 of the FA of 15 June 2012 on Measures against Forced Marriages, in
-force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+174 SR 210
 
 31
 
@@ -2222,13 +2224,23 @@ force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
 
 Migration
 
-Art. 72174
+CC. The request for reunification shall be suspended until this authority makes its
+decision. If the authority raises an action for annulment, the request is suspended
+until a legally binding judgment has been issued.175
+2 Children born in Switzerland to persons in need of protection shall also be granted
+
+temporary protection.
+3 If the persons entitled to protection are abroad, their entry must be authorised.
+4 The Federal Council shall regulate the requirements for family reunion in Switzer-
+
+land in other cases.
+Art. 72176
 
 Procedure
 
 In addition, the provisions of Sections 1, 2a and 3 of Chapter 2 apply mutatis mutandis to the procedure in accordance with Articles 68, 69 and 71. The provisions of
 Chapter 8 apply mutatis mutandis to the procedures laid down in Articles 69 and 71.
-Art. 73175
+Art. 73177
 
 Grounds for rejection
 
@@ -2244,7 +2256,7 @@ has violated or is a serious threat to public security; or
 c.
 
 is subject to a legally enforceable expulsion order under Article 66a or 66abis
-SCC176 or Article 49a or 49abis MCC177.
+SCC178 or Article 49a or 49abis MCC179.
 
 Section 3
 
@@ -2257,13 +2269,38 @@ Regulation of stay
 1 Persons in need of protection shall reside in the canton to which they have been
 
 allocated.
+
 2 If the federal council has not yet revoked temporary protection within five years,
 
 the persons in need of protection shall receive from this canton a residence permit
 limited until the revocation of temporary protection.
+
 3 Ten years after the granting of temporary protection, the canton may grant persons
 
 in need of protection a permanent residence permit.
+
+175
+176
+177
+
+178
+179
+
+32
+
+Inserted by No I 2 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Amended by Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 311.0
+SR 321.0
+
+142.31
+
+Asylum Act
+
 Art. 75
 
 Authorisation for gainful employment
@@ -2271,41 +2308,16 @@ Authorisation for gainful employment
 1 For the first three months after entry into Switzerland, persons in need of protec-
 
 tion may not be gainfully employed. Thereafter, the requirements for authorising
-gainful employment are governed by the FNIA178.179
+gainful employment are governed by the FNIA180.181
+
 2 The Federal Council may stipulate more favourable conditions for gainful em-
 
 ployment.
 3 Work permits already issued shall remain valid.
-
-174
-175
-
-176
-177
-178
-179
-
-32
-
-Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121 para.
-3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 311.0
-SR 321.0
-SR 142.20
-Amended of the second sentence in accordance with Annex No II 1 of the FA of
-16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437,
-2008 5405; BBl 2002 3709).
-
-142.31
-
-Asylum Act
-
 4 Persons in need of protection who are entitled to be gainfully employed in accord-
 
 ance with provisions laid down by the immigration authorities or who participate in
-occupational programmes are not subject to the ban on employment.180
+occupational programmes are not subject to the ban on employment.182
 
 Section 4
 
@@ -2322,19 +2334,52 @@ High Commissioner for Refugees as well as with international organisations, the
 Federal Council shall determine when the temporary protection for certain groups of
 persons in need of protection will be withdrawn; it shall make the decision in a
 general ruling.
+
 2 SEM shall grant the persons affected by the decision in accordance with paragraph
 
 1 the right to a hearing.
 3 If as a result of the hearing, indications of persecution are revealed, an interview
 
-shall be held in accordance with Article 29.181
+shall be held in accordance with Article 29.183
 4 If, having been granted the right to a hearing, the person concerned does not pro-
 
 vide an opinion, SEM shall issue a removal order. For the enforcement of the removal order, Articles 10 paragraph 4 and 46–48 of this Act as well as Article 71 of
-the FNIA182 apply mutatis mutandis.183
+the FNIA184 apply mutatis mutandis.185
 5 The provisions of Section 1a. of Chapter 8 apply mutatis mutandis to paragraphs
 
-2–4.184
+2–4.186
+
+180
+181
+
+182
+183
+184
+185
+
+186
+
+SR 142.20
+Amended of the second sentence in accordance with Annex No II 1 of the FA of
+16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437,
+2008 5405; BBl 2002 3709).
+Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.20
+Amended of the second sentence in accordance with Annex No II 1 of the FA of
+16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437,
+2008 5405; BBl 2002 3709).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+
+33
+
+142.31
+
+Migration
+
 Art. 77
 
 Return
@@ -2348,31 +2393,7 @@ Revocation
 
 a.
 
-180
-181
-182
-183
-
-184
-
 it has been fraudulently obtained by providing false information or by concealing essential facts;
-
-Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-SR 142.20
-Amended of the second sentence in accordance with Annex No II 1 of the FA of
-16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437,
-2008 5405; BBl 2002 3709).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-
-33
-
-142.31
-
-Migration
 
 b.
 
@@ -2392,20 +2413,30 @@ the person in need of protection has a legal right of residence in a third count
 
 travels to their native country or country of origin with the consent of the competent
 authorities.
+
 3 The revocation of temporary protection does not extend to the spouse and the
 
-children, unless it is shown they are not in need of protection.185
-
+children, unless it is shown they are not in need of protection.187
 4 If it is intended to revoke temporary protection, an interview shall normally be held
 
 in accordance with Articles 29. The provisions of section 1a. of Chapter 8 apply
-mutatis mutandis.186
-
-Art. 79187
+mutatis mutandis.188
+Art. 79189
 
 Expiry
 
 Temporary protection expires if the person in need of protection:
+
+187
+188
+189
+
+190
+191
+192
+
+34
+
 a.
 
 has transferred the focus of their living conditions abroad;
@@ -2416,31 +2447,13 @@ has renounced temporary protection;
 
 c.
 
-has received a permanent residence permit in accordance with the FNIA188;
+has received a permanent residence permit in accordance with the FNIA190;
 or
 
 d.
 
 is made subject to a legally enforceable expulsion order under Article 66a or
-66abis SCC189 or Article 49a or 49abis MCC190.
-
-Art. 79a191
-
-Registered partnership
-
-The provisions of Chapters 3 and 4 on spouses apply mutatis mutandis to registered
-partnerships of same-sex couples.
-
-185
-186
-187
-
-188
-189
-190
-191
-
-34
+66abis SCC191 or Article 49a or 49abis MCC192.
 
 Amended by No I 2 of the FA of 15 June 2012 on Measures against Forced Marriages, in
 force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
@@ -2452,18 +2465,23 @@ criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 SR 142.20
 SR 311.0
 SR 321.0
-Inserted by No I 2 of the FA of 15 June 2012 on Measures against Forced Marriages, in
-force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
 
 142.31
 
 Asylum Act
 
-Chapter 5 Social Assistance and Emergency Aid192
+Art. 79a193
+
+Registered partnership
+
+The provisions of Chapters 3 and 4 on spouses apply mutatis mutandis to registered
+partnerships of same-sex couples.
+
+Chapter 5 Social Assistance and Emergency Aid194
 Section 1
 Provision of Social Assistance, Emergency Aid, Child Allowances and
-Primary Education193
-Art. 80194
+Primary Education195
+Art. 80196
 
 Responsibility in federal centres
 
@@ -2474,6 +2492,7 @@ federal centre or in an initial integration centre for groups of refugees. It sh
 with the canton concerned to ensure that health-care and primary education are
 provided. It may delegate these tasks entirely or in part to third parties. Articles 81–
 83a apply mutatis mutandis.
+
 2 SEM shall reimburse third party contractors in respect of the administrative and
 
 staff costs that they incur in fulfilling their tasks under paragraph 1. The payments
@@ -2483,36 +2502,43 @@ on the actual costs, in particularly when reimbursing individual non-recurring c
 
 pulsory health insurance. SEM shall reimburse the costs of the health insurance
 premiums, deductible and franchise.
+
 4 The canton concerned shall organise primary education for asylum seekers of
 
 school age who are accommodated in a federal centre. The lessons shall be provided
 in the centres as required. The Confederation may subsidise the provision of primary
 school education. The payments shall be determined at a flat rate. By way of exception, the payments may be based on the actual costs, in particularly when reimbursing individual non-recurring costs.
-Art. 80a195
+Art. 80a197
 
 Responsibility in the cantons
 
 The cantons of allocation shall provide social assistance or emergency aid for persons staying in Switzerland on the basis of this Act. Persons who have not been
-allocated to a canton shall be granted emergency aid by the canton that has been
-designated responsible for enforcing removal. The cantons may delegate the fulfilment of these tasks entirely or in part to third parties.
+193
+194
+195
+196
+197
 
-192
-
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-193 Amended by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016 (AS 2016 3101;
-BBl 2014 7991).
-194 Amended by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016 (AS 2016 3101;
-BBl 2014 7991).
-195 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016 (AS 2016 3101;
-BBl 2014 7991).
+Inserted by No I 2 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
+Amended by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
 
 35
 
 142.31
-Art. 81196
 
 Migration
+
+allocated to a canton shall be granted emergency aid by the canton that has been
+designated responsible for enforcing removal. The cantons may delegate the fulfilment of these tasks entirely or in part to third parties.
+Art. 81198
 
 Right to social assistance benefits or to emergency aid
 
@@ -2520,69 +2546,65 @@ Persons who are staying in Switzerland on the basis of this Act and who are unab
 to maintain themselves from their own resources shall receive the necessary social
 assistance benefits unless third parties are required to support them on the basis of a
 statutory or contractual obligation, or may request emergency aid.
-Art. 82197
+Art. 82199
 
 Social benefits and emergency aid
 
 1 The payment of social assistance benefits and emergency aid is regulated by can-
 
-tonal law. Persons subject to a legally binding removal decision for which a departure period has been fixed are excluded from receiving social assistance.198
+tonal law. Persons subject to a legally binding removal decision for which a departure period has been fixed are excluded from receiving social assistance.200
 2 For the duration of an extraordinary appeal or of asylum proceedings under Article
 
 111c, persons under paragraph 1 and asylum seekers shall on application receive
-emergency aid. This is also the case if enforcement of the removal order is suspended.199
-
+emergency aid. This is also the case if enforcement of the removal order is suspended.201
 2bis The cantons may pay social assistance benefits to persons under paragraphs 1
 and 2 for the duration of a general moratorium on decision-making and enforcement
-and if the FDJP so provides. Payments are governed by Article 88 paragraph 2.200
+and if the FDJP so provides. Payments are governed by Article 88 paragraph 2.202
 3 For asylum seekers and persons in need of protection who do not hold a residence
 
-permit, support shall be provided in the form of non-cash benefits wherever possible. The level of support is less than that given to the local population.201
-
+permit, support shall be provided in the form of non-cash benefits wherever possible. The level of support is less than that given to the local population.203
 3bis The particular needs of unaccompanied minor asylum seekers, families with
-children and persons requiring care must be met if possible when providing accommodation.202
+children and persons requiring care must be met if possible when providing accommodation.204
 4 Emergency aid must wherever possible be provided in the form of non-cash bene-
 
 fits at the locations indicated by the cantons or the Confederation. The level of
-support is less than that of the social assistance paid to asylum seekers and persons
-in need of protection who do not have a residence permit.203
-5 The special situation of refugees and persons in need of protection who have a
 
-right to a residence permit must be taken into account in determining the level of
-support; in particular professional, social and cultural integration shall be facilitated.
-196
-197
 198
 199
 200
 201
 202
 203
+204
 
 36
 
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016 (AS 2016 3101;
-BBl 2014 7991).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 142.31
 
 Asylum Act
 
-Art. 82a204
+support is less than that of the social assistance paid to asylum seekers and persons
+in need of protection who do not have a residence permit.205
+5 The special situation of refugees and persons in need of protection who have a
+
+right to a residence permit must be taken into account in determining the level of
+support; in particular professional, social and cultural integration shall be facilitated.
+Art. 82a206
 
 Health insurance for asylum seekers and persons in need of
 protection without a residence permit
@@ -2590,7 +2612,7 @@ protection without a residence permit
 1 Health insurance for asylum seekers and persons in need of protection without a
 
 residence permit must be arranged in accordance with the provisions of the Federal
-Act of 18 March 1994205 on Health Insurance (HIA), subject to the following provisions.
+Act of 18 March 1994207 on Health Insurance (HIA), subject to the following provisions.
 2 The cantons may limit the choice of insurers for asylum seekers and persons in
 need of protection without a residence permit and may specify one or more insurers
 who offer a special form of insurance in accordance with Article 41 paragraph 4
@@ -2603,25 +2625,40 @@ HIA. They may do this before designating an insurer in terms of paragraph 2.
 
 without a residence permit designate to one or more insurers who offer insurance
 with a limited selection of service providers in terms of Article 41 paragraph 4 HIA.
-
 5 The Federal Council shall regulate the details of the limitation of the choice of the
 
 service providers.
+
 6 The cantons and the insurers may agree to dispense with cost sharing in accordance
 
 with Article 64 paragraph 2 HIA.
+
 7 As long as asylum seekers and persons in need of protection without a residence
 
 permit are reliant solely or partly on social assistance, their right to premium reductions in accordance with Article 65 HIA shall be suspended. This right shall revive
 respectively when the asylum seekers are recognised as refugees, the persons in need
 of protection are entitled to a residence permit, or the persons are no longer in receipt of social assistance.
+
+205
+
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+206 Inserted by No II of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4823, 2007 5575; BBl 2002 6845).
+207 SR 832.10
+
+37
+
+142.31
 Art. 83
 
-Restrictions of social assistance benefits206
+Migration
+
+Restrictions of social assistance benefits208
 
 1 Social benefits or reduced benefits under Article 82 paragraph 3 must be complete-
 
-ly or partially refused, reduced or withdrawn if the beneficiary:207
+ly or partially refused, reduced or withdrawn if the beneficiary:209
 a.
 
 has obtained them or attempted to obtain them by providing untrue or incomplete information;
@@ -2633,23 +2670,6 @@ refuses to give the competent office information about their financial circumsta
 c.
 
 does not report important changes in their circumstances;
-
-204
-
-Inserted by No II of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4823,
-2007 5575; BBl 2002 6845).
-205 SR 832.10
-206 Expression in accordance with No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845). This amendment has been made throughout
-the text.
-207 Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-
-37
-
-142.31
-
-Migration
 
 d.
 
@@ -2670,26 +2690,20 @@ g.
 fails to comply with the instructions of the competent office despite the
 threat of the withdrawal of social assistance benefits.
 
-h.208 endangers public security or order;
-i.209 has been prosecuted or convicted of a crime;
-j.210 seriously and culpably fails to cooperate, in particular by refusing to disclose
+h.210 endangers public security or order;
+i.211 has been prosecuted or convicted of a crime;
+j.212 seriously and culpably fails to cooperate, in particular by refusing to disclose
 their identity;
-k.211 fails to comply with the instructions from staff responsible for the proceedings or from the accommodation facilities, thereby endangering order and
+k.213 fails to comply with the instructions from staff responsible for the proceedings or from the accommodation facilities, thereby endangering order and
 security.
 1bis Paragraph 1 only applies to refugees subject to the guarantee that they are treated
-the same way as the local population.212
+the same way as the local population.214
 2 Social benefits unlawfully received must be paid back in full. The amount due for
 repayment may in particular be deducted from future social assistance benefits. The
-canton shall implement the claim for repayment. Article 85 paragraph 3 applies.213
-
-Art. 83a214
-
-Requirements for the payment of emergency aid
-
-The person concerned must cooperate in the enforcement of a legally binding removal order that is lawful, reasonable and feasible as well as in the determination of
-whether the requirements for emergency aid are fulfilled.
+canton shall implement the claim for repayment. Article 85 paragraph 3 applies.215
 
 208
+
 209
 210
 211
@@ -2699,35 +2713,42 @@ whether the requirements for emergency aid are fulfilled.
 
 38
 
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Expression in accordance with No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845). This amendment has been made throughout
+the text.
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 142.31
 
 Asylum Act
 
-Art. 84215
+Art. 83a216
+
+Requirements for the payment of emergency aid
+
+The person concerned must cooperate in the enforcement of a legally binding removal order that is lawful, reasonable and feasible as well as in the determination of
+whether the requirements for emergency aid are fulfilled.
+Art. 84217
 
 Child allowances
 
 Child allowances for asylum seekers' children living abroad shall be withheld during
 asylum procedures. They shall be paid when the asylum seeker is recognised as a
 refugee or temporarily admitted in accordance with Article 83 paragraphs 3 and 4 of
-the FNIA216.
+the FNIA218.
 
-Section 2217
+Section 2219
 Duty to Reimburse and Special Charge on Assets
 Art. 85
 
@@ -2736,15 +2757,18 @@ Duty to reimburse
 1 As far as it is reasonable, social assistance, emergency aid, departure and enforce-
 
 ment costs as well as the costs of the appeal procedure must be reimbursed.
+
 2 The Confederation shall enforce the claim for reimbursement by means of a special
 
 charge on assets (Art. 86).
+
 3 The Confederation’s right to reimbursement prescribes three years after the compe-
 
-tent authority has been informed, but in any case 10 years after the right is created.218 No interest is charged on reimbursement claims.
+tent authority has been informed, but in any case ten years after the right is created.220 No interest is charged on reimbursement claims.
+
 4 The canton’s right to reimbursement is governed by cantonal law.
 
-Art. 86219
+Art. 86221
 
 Special charge on assets
 
@@ -2754,17 +2778,38 @@ persons subject to a legally binding removal order who have assets at their disp
 are liable to pay the special charge. The special charge serves to cover the overall
 costs in accordance with Article 85 paragraph 1 generated by all these persons and
 their dependents.
-2 The special charge is levied by confiscating assets.
-3 The competent authorities may only levy the special charge if the persons con-
-
-cerned:
 
 215
 216
 217
 218
 219
+220
+221
 
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No IV 1 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+SR 142.20
+Amended by Annex No 1 of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan.
+2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+Amended by Annex No 1 of the FA of 15 June 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+See also the transitional provision to the Amendment of 16 Dec. 2016 at the end of this
+text.
+
+39
+
+142.31
+
+Migration
+
+2 The special charge is levied by confiscating assets.
+3 The competent authorities may only levy the special charge if the persons con-
+
+cerned:
 a.
 
 are unable to prove that the assets derive from earned income or compensation for loss of earned income or from public social assistance benefits;
@@ -2776,20 +2821,6 @@ are unable to prove the origin of the assets; or
 c.
 
 are able prove the origin of the assets, but these exceed the amount determined by the Federal Council.
-Amended by No IV 1 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845).
-SR 142.20
-Amended by Annex No 1 of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan.
-2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-Amended by Annex No 1 of the FA of 15 Juni 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-See also the transitional provision to the Amendment of 16 Dec. 2016 at the end of this
-text.
-
-39
-
-142.31
-
-Migration
 
 4 The obligation to pay the special charge continues to apply for a maximum of ten
 
@@ -2797,7 +2828,7 @@ years after filing the application for asylum or the application for temporary p
 3 The Federal Council shall determine the amount of the special charge and duration
 
 of the obligation to pay.
-Art. 87220
+Art. 87222
 
 Disclosure of assets and procedure on departure
 
@@ -2805,6 +2836,7 @@ Disclosure of assets and procedure on departure
 
 and persons subject to a legally binding removal order must disclose any assets that
 they have that do not derive from earned income.
+
 2 Confiscated assets shall be reimbursed in full on request if the person concerned
 
 leaves the country under supervision within seven months of filing the application
@@ -2814,60 +2846,49 @@ Chapter 6
 
 Federal Subsidies
 
-Art. 88221
+Art. 88223
 
 Flat-rate compensatory payments
 
 1 The Confederation shall compensate the cantons for the costs of implementing this
 
 Act by means of flat-rate payments. The cantons do not receive the subsidies in
-accordance with Articles 91–93b.222
+accordance with Articles 91–93b.224
 2 The flat-rate payments made in respect of persons seeking asylum and in need of
 protection without a residence permit shall cover, in particular, the costs of social
 assistance and of mandatory health insurance and also contain a contribution towards the supervision costs.
 3 The flat-rate payments made in respect of refugees and persons in need of protec-
 
 tion with a residence permit and refugees subject to a legally enforceable expulsion
-order in accordance with Article 66a or 66abis SCC223 or Article 49a or 49abis
-MCC224 shall cover, in particular, the costs of social assistance and also contain a
-contribution towards the supervision and administrative costs. They shall be made
-for a maximum of five years from the date of submission of the asylum application.225
-
-220
-221
 222
-223
-224
-225
-
-40
 
 See also the transitional provision to the Amendment of 16 Dec. 2016 at the end of this
 text.
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+223 Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+224 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-SR 311.0
-SR 321.0
-Amended by Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121
-para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
-criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+
+40
 
 142.31
 
 Asylum Act
 
+order in accordance with Article 66a or 66abis SCC225 or Article 49a or 49abis
+MCC226 shall cover, in particular, the costs of social assistance and also contain a
+contribution towards the supervision and administrative costs. They shall be made
+for a maximum of five years from the date of submission of the asylum application.227
 3bis The Confederation may make flat-rate payments under paragraph 3 for longer
 than five years in respect of persons admitted to Switzerland under asylum granted
-to groups of refugees, and in particular when these persons are disabled or elderly.226
+to groups of refugees, and in particular when these persons are disabled or elderly.228
 4 Payments made in respect of persons who are only entitled to emergency aid under
 
-Article 82 are compensation for granting emergency aid.227
+Article 82 are compensation for granting emergency aid.229
 
-5 …228
+5 ...230
 
-Art. 89229
+Art. 89231
 
 Determination of the flat-rate payments
 
@@ -2892,58 +2913,63 @@ ments subject to the achievement of socio-political goals.
 4 The flat-rate payments shall be periodically adjusted in line with inflation and
 
 reviewed if necessary.
-Art. 89a230
+
+225
+226
+227
+
+228
+229
+230
+231
+
+SR 311.0
+SR 321.0
+Amended by Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121
+para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
+criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
+2018 2855; BBl 2014 7991).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+
+41
+
+142.31
+Art. 89a232
+
+Migration
 
 Duty to cooperate for recipients of subsidies
 
 1 SEM may require the cantons to collect the data required for financial supervision,
 
 determining and adjusting the financial compensatory payments from the Confederation under Articles 88 and 91 paragraph 2bis of this Act and 55 and 87 of the
-FNIA231 and to make it available to SEM or record it in SEM's Central Migration
+FNIA233 and to make it available to SEM or record it in SEM's Central Migration
 Information System (ZEMIS).
+
 2 If a canton fails to comply with this requirement, SEM may reduce the financial
 
 compensatory payments made to this canton or determine the payments due on the
 basis of the data available.
-
-226
-227
-228
-229
-230
-231
-
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-SR 142.20
-
-41
-
-142.31
-Art. 89b232
-
-Migration
+Art. 89b234
 
 Claiming back and declining to make flat-rate compensatory
 payments
 
 1 The Confederation may claim back flat-rate compensatory payments already made
-under Article 88 of this Act and under Articles 55233 and 87 FNIA234 if a canton
+under Article 88 of this Act and under Articles 55235 and 87 FNIA236 if a canton
 fails to carry out the enforcement tasks in accordance with Article 46 of this Act or
 carries out such tasks inadequately without excuse.
 2 If the non-fulfilment or inadequate fulfilment of enforcement tasks in accordance
 
 with Article 46 leads to the person concerned staying longer in Switzerland, the
 Confederation may decline to make flat-rate compensatory payments under Article
-88 of this Act and under Articles 55235 and 87 FNIA in respect of the related costs
+88 of this Act and under Articles 55237 and 87 FNIA in respect of the related costs
 incurred by the canton.
 Art. 90
 
@@ -2953,7 +2979,6 @@ Funding of collective accommodation
 
 furnishing of collective accommodation in which the authorities place persons
 residing in Switzerland on the basis of this Act.
-
 2 The Federal Council shall regulate the procedure, determine the details on ownership and ensure the accommodation is used for its intended purpose.
 3 It shall determine the extent to which the amount spent on direct funding by the
 
@@ -2962,16 +2987,7 @@ Art. 91
 
 Further subsidies
 
-1 and 2…236
-2bis The Confederation shall pay the cantons a flat-rate subsidy towards the administrative costs incurred in respect of persons seeking asylum and persons in need of
-protection without a residence permit.237
-2ter The Confederation may pay cantons in which a federal centre is located a flat-
-
-rate subsidy towards the security costs.238
-3 It may pay subsidies to facilities for traumatised persons residing in Switzerland on
-
-the basis of this Act.
-4 …239
+1 and 2...238
 
 232
 233
@@ -2983,28 +2999,35 @@ the basis of this Act.
 
 42
 
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016 (AS 2016 3101;
-BBl 2014 7991).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.20
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
 Now: Art. 58.
 SR 142.20
 Now: Art. 58.
 Repealed by No I of the FA of 16 Dec. 2005, with effect from 1 Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Inserted by No I of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum Act),
-(AS 2012 5359; BBl 2010 4455, 2011 7325). Amended by No I of the FA of 25 Sept.
-2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 142.31
 
 Asylum Act
 
+2bis The Confederation shall pay the cantons a flat-rate subsidy towards the administrative costs incurred in respect of persons seeking asylum and persons in need of
+protection without a residence permit.239
+2ter The Confederation may pay cantons in which a federal centre is located a flat-
+
+rate subsidy towards the security costs.240
+3 It may pay subsidies to facilities for traumatised persons residing in Switzerland on
+
+the basis of this Act.
+4 ...241
 4bis It may pay subsidies for the conduct of employment programmes for persons
 accommodated in federal centres. For this purpose it shall enter into public service
 agreements with the cantons, communes or responsible third parties at the relevant
-locations.240
-5 …241
+locations.242
+5 ...243
 6 The Confederation shall reimburse the cantons for staff costs which arise in con-
 
 nection with the preparation of decisions in accordance with Article 31.
@@ -3025,27 +3048,25 @@ persons in need of protection.
 2 If the persons concerned are destitute, it shall bear the costs for the departure of
 
 asylum seekers, of persons whose application for asylum was rejected, whose application for asylum was dismissed or who withdrew their application for asylum, and
-of persons who were removed following the revocation of temporary protection.242
+of persons who were removed following the revocation of temporary protection.244
 
 3 It may make provide subsidies towards expenditure incurred by the cantons that is
 
 directly connected with the organisation of departure.
-3bis In the context of applying the Dublin Association Agreements243, it may provide
-
-subsidies towards expenditure incurred by the cantons that is directly connected with
-the transfer of persons to Switzerland.244
-4 The Federal Council shall regulate the requirements and the payment and account-
-
-ing procedure for the contributions. If possible it shall determine flat-rate payments.
-
 239
 240
 
 241
 242
+
 243
 244
 
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum Act),
+(AS 2012 5359; BBl 2010 4455, 2011 7325). Amended by No I of the FA of 25 Sept.
+2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Jan. 2014 (AS 2013 4375
 5357; BBl 2010 4455, 2011 7325).
 Inserted by No I of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum Act),
@@ -3053,12 +3074,8 @@ Inserted by No I of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum A
 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 Repealed by No I of the FA of 16 Dec. 2005, with effect from 1 Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-These agreements are listed in Annex 1.
-Inserted by Annex No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
-Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023;
-BBl 2013 2561).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 
 43
 
@@ -3066,7 +3083,14 @@ BBl 2013 2561).
 
 Migration
 
-Art. 93245
+3bis In the context of applying the Dublin Association Agreements245, it may provide
+
+subsidies towards expenditure incurred by the cantons that is directly connected with
+the transfer of persons to Switzerland.246
+4 The Federal Council shall regulate the requirements and the payment and account-
+
+ing procedure for the contributions. If possible it shall determine flat-rate payments.
+Art. 93247
 
 Return assistance and prevention of irregular migration
 
@@ -3075,7 +3099,7 @@ Return assistance and prevention of irregular migration
 for the following measures:
 a.
 
-the full or partial funding of return counselling services;
+the full or partial funding of return counselling agencies;
 
 b.
 
@@ -3096,25 +3120,43 @@ the granting of financial support in individual cases to facilitate the reintegr
 
 irregular migration. Irregular migration prevention programmes are those that contribute in the short term to limiting the risk of primary or secondary migration to
 Switzerland.
+
 3 For the purpose of implementing return assistance, the Confederation may work
 
 with international organisations and set up a coordination office.
-
 4 The Federal Council shall regulate the requirements and the payment and the
 
 accounting procedure for the subsidies.
-Art. 93a246
+Art. 93a248
 
 Return counselling
 
 1 The Confederation shall encourage voluntary return by providing return counsel-
 
 ling. The return counselling shall be given at federal centres and in the cantons.
-
 2 SEM shall ensure that regular counselling sessions take place in the federal centres.
 
 It may delegate these tasks to the cantonal return counselling agencies.
-Art. 93b247
+
+245
+246
+
+These agreements are listed in Annex 1.
+Inserted by Annex No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023;
+BBl 2013 2561).
+247 Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+248 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+
+44
+
+142.31
+
+Asylum Act
+
+Art. 93b249
 
 Contributions to return counselling
 
@@ -3129,23 +3171,8 @@ the case of non-recurring costs.
 2 The payment of contributions for return counselling provided in the cantons is
 
 governed by Article 93 paragraph 4.
-245
-
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-246 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-247 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-
-44
-
-142.31
-
-Asylum Act
-
-Art. 94248
-Art. 95249
+Art. 94250
+Art. 95251
 
 Supervision
 
@@ -3154,17 +3181,17 @@ Supervision
 the legislation on subsidies, that they are effective and that accounts on federal
 subsidies are properly maintained. It may also delegate this task to a third party and
 call in the cantonal audit offices for support.
-
 2 Any person who receives federal subsidies is obliged to disclose the details of their
 
 organisation as well as the data and key figures in relation to income and expenditure in the field of asylum.
+
 3 The Federal Audit Office, SEM and the cantonal audit offices shall monitor finan-
 
 cial activities in accordance with their regulations. They shall determine the suitable
 course of action, coordinate their activities and keep each other informed about their
 findings.
 
-Chapter 6a250
+Chapter 6a252
 Planning Approval for Federal Buildings and Installations
 Section 1 General Provisions
 Art. 95a
@@ -3179,7 +3206,23 @@ a.
 
 are to be newly constructed;
 
+249
+
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+250 Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+251 Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+252 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
+
+45
+
+142.31
 b.
+
+Migration
 
 are altered or assigned a new form of use.
 
@@ -3191,24 +3234,9 @@ interests.
 4 In principle, planning approval for projects that will have a considerable effect on
 
 space and the environment requires a sectoral plan in accordance with the Federal
-Act of 22 June 1979251 on Spatial Planning.
+Act of 22 June 1979253 on Spatial Planning.
 
-248
-
-Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-249 Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-250 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101,
-2017 6171; BBl 2014 7991).
-251 SR 700
-
-45
-
-142.31
 Art. 95b
-
-Migration
 
 Compulsory purchase rights and applicable law
 
@@ -3217,9 +3245,8 @@ Compulsory purchase rights and applicable law
 lum seekers or to conduct asylum procedures and the establishment of rights in rem
 to such real estate is the responsibility of the FDJP. It is entitled to make compulsory
 purchases if necessary.
-
 2 The planning approval procedure is governed by this Act and at a subsidiary level
-by the Federal Act of 20 June 1930252 on Compulsory Purchase (ComPurA).
+by the Federal Act of 20 June 1930254 on Compulsory Purchase (ComPurA).
 
 Section 2 Planning Approval Procedures
 Art. 95c
@@ -3238,6 +3265,7 @@ Marking
 indicate the alterations that the planned buildings and installations will make to the
 site by marking them out; in the case of structures above-ground, the applicant must
 erect profiles.
+
 2 Objections to the marking of alterations or the erection of profiles must be made to
 
 the approval authority immediately, and in any case before expiry of the period
@@ -3251,47 +3279,45 @@ inspection
 
 concerned for their opinions. The entire consultation procedure shall last three
 months. In justified cases, this period may be extended by way of exception.
-
-2 The application must be published in the official organs of publicity for the cantons
-
-and communes concerned and in the Federal Gazette and must be made available for
-public inspection for a period of 30 days.
-3 A ban on compulsory purchase in accordance with Articles 42–44 ComPurA253
-
-applies while the application is available for public inspection.
-
-252
 253
+254
 
 46
 
-SR 711
+SR 700
 SR 711
 
 142.31
 
 Asylum Act
 
+2 The application must be published in the official organs of publicity for the cantons
+
+and communes concerned and in the Federal Gazette and must be made available for
+public inspection for a period of 30 days.
+3 A ban on compulsory purchase in accordance with Articles 42–44 ComPurA255
+
+applies while the application is available for public inspection.
 Art. 95f
 
 Personal notification
 
 At the latest by the date on which the application is made available for public inspection, the applicant must send persons entitled to compensation under Article 31
-ComPurA254 personal notification of the rights to be expropriated.
+ComPurA256 personal notification of the rights to be expropriated.
 Art. 95g
 
 Objection
 
-1 Any person who is a party in accordance with the APA255 or the ComPurA256 may
+1 Any person who is a party in accordance with the APA257 or the ComPurA258 may
 
 file an objection during the period when the application is available for public inspection. Unless such a person files an objection, he or she is excluded from the
 remainder of the procedure.
+
 2 All objections under the law on compulsory purchase and claims for compensation
 
 or compensation-in-kind must be filed within the period when the application is
 available for public inspection. Subsequent objections and claims under Articles 39–
 41 ComPurA must be filed with the approval authority.
-
 3 The communes concerned may safeguard their interests by filing an objection.
 
 Art. 95h
@@ -3300,7 +3326,7 @@ Elimination of differences in the Federal Administration
 
 The procedure for eliminating differences in the Federal Administration is governed
 by Article 62b of the Government and Administration Organisation Act of 21 March
-1997257.
+1997259.
 Art. 95i
 
 Term of validity
@@ -3314,26 +3340,14 @@ approval becomes legally binding.
 3 The approval authority may extend the period of validity of the planning approval
 
 for good cause by a maximum of three years. No extension is permitted if the relevant factual and legal circumstances have substantially changed since legally binding planning approval was granted.
-Art. 95j
 
-Simplified planning approval procedure
-
-1 A simplified planning approval procedure is applied in the case of:
-
-254
 255
 256
 257
+258
+259
 
-a.
-
-small-scale local projects that affect only a few easily identifiable persons;
-
-b.
-
-alterations or changes of use that do not substantially change the external
-appearance of the buildings or installations concerned, do not affect the le-
-
+SR 711
 SR 711
 SR 172.021
 SR 711
@@ -3345,8 +3359,22 @@ SR 172.010
 
 Migration
 
-gitimate interests of third parties, and have a negligible effect on space or the
+Art. 95j
+
+Simplified planning approval procedure
+
+1 A simplified planning approval procedure is applied in the case of:
+
+a.
+
+small-scale local projects that affect only a few easily identifiable persons;
+
+b.
+
+alterations or changes of use that do not substantially change the external
+appearance of the buildings or installations concerned, do not affect the legitimate interests of third parties, and have a negligible effect on space or the
 environment;
+
 c.
 
 buildings and installations that will be removed after three years at the latest.
@@ -3354,14 +3382,12 @@ buildings and installations that will be removed after three years at the latest
 2 Detailed plans based on a project that has already been approved shall be approved
 
 under the simplified procedure.
-
 3 The approval authority may order the marking of the project. The application is not
 
 published and not made available for public inspection. The approval authority shall
 send the plans to the persons concerned unless they have already given their consent
 in writing; they have 30 days to object. The approval authority may consult the
 cantons and communes. It shall allow an appropriate period for doing so.
-
 4 The simplified procedure is otherwise governed by the provisions for the ordinary
 
 procedure. In the event of any doubt, the ordinary procedure shall be carried out.
@@ -3371,12 +3397,11 @@ Art. 95k
 1 After conclusion of the planning approval procedure, a valuation procedure shall
 
 be conducted by the Federal Compulsory Purchase Commission pursuant to the
-ComPurA258. Only submitted claims are considered.
+ComPurA260. Only submitted claims are considered.
 2 The approval authority shall send the approved plans, the compulsory purchase
 
 plan, the land acquisition table and the submitted claims to the president of the
 Federal Compulsory Purchase Commission.
-
 3 The president of the Federal Compulsory Purchase Commission may authorise
 
 early possession of the property on the basis of an enforceable planning approval
@@ -3384,15 +3409,7 @@ decision and if it is presumed that the purchaser would suffer significant preju
 not granted early possession. The position is otherwise governed by Article 76
 ComPurA.
 
-Section 4 Legal Remedies
-Art. 95l
-1 Legal remedies are governed by the general provisions on the administration of
-
-federal justice.
-
-2 The cantons and communes concerned also have a right of objection.
-
-258
+260
 
 48
 
@@ -3402,13 +3419,21 @@ SR 711
 
 Asylum Act
 
+Section 4 Legal Remedies
+Art. 95l
+1 Legal remedies are governed by the general provisions on the administration of
+
+federal justice.
+
+2 The cantons and communes concerned also have a right of objection.
+
 Chapter 7
 Section 1
 
 Processing of Personal Data
-Principles259
+Principles261
 
-Art. 96260
+Art. 96262
 
 Processing of personal data
 
@@ -3416,11 +3441,12 @@ Processing of personal data
 
 appeal authorities and private organisations entrusted with duties under this Act may
 process or have processed the personal data of persons seeking asylum or in need of
-protection and their dependants, and in particular sensitive data or personality profiles as defined in Article 3 letters c and d of the Federal Act of 19 June 1992261 on
+protection and their dependants, and in particular sensitive data or personality profiles as defined in Article 3 letters c and d of the Federal Act of 19 June 1992263 on
 Data Protection (FADP).
+
 2 Data required to combat illegal employment may be disclosed by the authorities
 under paragraph 1 in accordance with Articles 11 and 12 of the Federal Act of
-17 June 2005262 on Measures to Combat Illegal Employment.263
+17 June 2005264 on Measures to Combat Illegal Employment.265
 
 Art. 97
 
@@ -3430,31 +3456,20 @@ Disclosure of personal data to the native country or country of origin
 
 tection may not be disclosed to their native country or country of origin if the person
 concerned or their dependants would be endangered as a result. No information may
-be disclosed regarding an application for asylum.264
+be disclosed regarding an application for asylum.266
 2 The authority responsible for the organising departure may contact the native
 
 country or the country of origin to acquire the travel documents required for the
-enforcement of the removal order if the refugee status has been refused in the first
-instance.265
-
-3 For the enforcement of removal to the native country or the country of origin, the
-
-authorities responsible for organising departure may disclose the following data to
-the foreign authority:
-a.
-
-259
-
-260
 
 261
+
 262
+
 263
 264
 265
+266
 
-personal details (name, first name, aliases, date of birth, place of birth, gender, nationality, last address in the native country or the country of origin) of
-the person concerned and, as far as necessary for their identification, of dependants;
 Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
 Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
 BBl 2004 5965).
@@ -3464,16 +3479,25 @@ BBl 2004 5965).
 SR 235.1
 SR 822.41
 Inserted by Annex No 2 of the FA of 17 June 2005 on Measures to Combat Illegal Employment, in force since 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2007 (AS 2006 4745
-4767; BBl 2002 6845).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2007 (AS 2006 4745
-4767; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2007
+(AS 2006 4745 4767; BBl 2002 6845).
 
 49
 
 142.31
 
 Migration
+
+enforcement of the removal order if the refugee status has been refused in the first
+instance.267
+3 For the enforcement of removal to the native country or the country of origin, the
+
+authorities responsible for organising departure may disclose the following data to
+the foreign authority:
+a.
+
+personal details (name, first name, aliases, date of birth, place of birth, gender, nationality, last address in the native country or the country of origin) of
+the person concerned and, as far as necessary for their identification, of dependants;
 
 b.
 
@@ -3500,8 +3524,8 @@ g.
 
 information on criminal proceedings in the specific cases where this is required for the readmission procedure and to safeguard public security and
 order in the native country, and the person concerned will not be endangered
-thereby; Article 2 of the Mutual Assistance Act of 20 March 1981266 applies
-mutatis mutandis.267
+thereby; Article 2 of the Mutual Assistance Act of 20 March 1981268 applies
+mutatis mutandis.269
 
 Art. 98
 
@@ -3514,7 +3538,6 @@ personal data to foreign authorities and international organisations entrusted w
 corresponding tasks if the state or the international organisation concerned guarantees an equivalent level of protection of the data transmitted.
 2 The following personal data may be disclosed:
 
-266
 267
 
 a.
@@ -3534,6 +3557,18 @@ fingerprints, photographs and further biometric data if necessary;
 d.
 
 further data from documents that help identify a person;
+
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2007
+(AS 2006 4745 4767; BBl 2002 6845).
+268 SR 351.1
+269 Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+
+50
+
+142.31
+
+Asylum Act
 
 e.
 
@@ -3555,21 +3590,9 @@ information on permission to stay and visas granted;
 i.
 
 information on an application for asylum (place and date the filing, status of
-the procedure, summary details of the content of a decision made).268
+the procedure, summary details of the content of a decision made).270
 
-SR 351.1
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-268 Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-
-50
-
-142.31
-
-Asylum Act
-
-Art. 98a269
+Art. 98a271
 
 Cooperation with the prosecution authorities
 
@@ -3577,19 +3600,17 @@ SEM or the Federal Administrative Court shall transmit to the responsible prosec
 grounds for suspicion that they have committed a felony under international law, in
 particular a felony against peace, a war crime, a crime against humanity, genocide or
 torture.
-Art. 98b270
+Art. 98b272
 
 Biometric data
 
 1 The competent authorities may process biometric data for the purpose of establish-
 
 ing the identity of asylum seekers and persons in need of protection.
-
 1bis SEM may delegate the processing of biometric data to third parties. It shall
 
 verify the compliance by the third parties with the regulations on data protection and
-information security.271
-
+information security.273
 2 The Federal Council shall determine what biometric data is collected and regulate
 access to the data.
 
@@ -3600,42 +3621,29 @@ Taking and evaluating fingerprints
 1 Fingerprints of all fingers as well as photographs shall be taken of asylum seekers
 
 and persons in need of protection. The Federal Council may provide for exceptions
-in the case of minors under the age of 14.272
+in the case of minors under the age of 14.274
 2 The fingerprints and photographs shall be stored without the corresponding per-
 
-sonal details in database managed by the Federal Office of Police and SEM.273
-3 The new fingerprints shall be compared with the fingerprint database managed by
-
-the Federal Office of Police.274
-4 If the Federal Office of Police determines a match with existing fingerprints, it
-
-shall inform SEM, the cantonal police authorities concerned and the Frontier Guards
-Corps and provide them with the personal details of the person concerned (name,
-first name, aliases, date of birth, sex, reference number, personal number, nationality, process control number and canton of allocation). Where there is a police report,
-
-269
+sonal details in database managed by the Federal Office of Police and SEM.275
 270
 271
-
 272
-
 273
+
 274
 
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Inserted by Annex No 1 of the FA of 13 June 2008 (Amendments in implementation of
 the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
 Amended by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
 Schengen and Dublin, in force since 12 Dec. 2008
 (AS 2008 447 5405 Art. 1 let. a; BBl 2004 5965).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
 
 51
 
@@ -3643,8 +3651,16 @@ Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4
 
 Migration
 
+3 The new fingerprints shall be compared with the fingerprint database managed by
+
+the Federal Office of Police.276
+4 If the Federal Office of Police determines a match with existing fingerprints, it
+
+shall inform SEM, the cantonal police authorities concerned and the Frontier Guards
+Corps and provide them with the personal details of the person concerned (name,
+first name, aliases, date of birth, sex, reference number, personal number, nationality, process control number and canton of allocation). Where there is a police report,
 the date, place and reason for taking the fingerprints contained therein shall also be
-provided in code form.275
+provided in code form.277
 5 SEM shall use this information to:
 
 a.
@@ -3672,8 +3688,7 @@ facilitate administrative assistance between SEM and the police authorities.
 6 The personal data transmitted in accordance with paragraph 4 may not be disclosed
 
 abroad without the consent of the owner of the data collection. Article 6 paragraph 1
-of the FADP276 applies mutatis mutandis.
-
+of the FADP278 applies mutatis mutandis.
 7 The data shall be erased:
 
 a.
@@ -3684,12 +3699,34 @@ b.
 
 at the latest ten years after the legally binding rejection, withdrawal or abandonment of the application for asylum or after a decision to dismiss the application;
 
-c.277 in the case of persons in need of protection, at the latest ten years after the
+c.279 in the case of persons in need of protection, at the latest ten years after the
 lifting of the temporary protection.
 
-Section 1a278
+275
+276
+277
+278
+279
+
+52
+
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+SR 235.1
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+
+142.31
+
+Asylum Act
+
+Section 1a280
 Information System for Federal Centres and
-Airport Accommodation279
+Airport Accommodation281
 Art. 99a
 
 Principles
@@ -3697,37 +3734,13 @@ Principles
 1 SEM shall operate an information system for federal centres and airport accommo-
 
 dation (MIDES).
-
-275
-276
-277
-278
-
-279
-
-52
-
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-SR 235.1
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Inserted by the Annex to the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011 (AS 2010 5755;
-BBl 2009 8881).
-Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-
-142.31
-
-Asylum Act
-
 2 MIDES serves as an aid in:
 
 a.
 
 the processing of personal data relating to asylum seekers and persons in
 need of protection, including sensitive personal data and personality profiles
-in accordance with Article 3 letters c and d of the FADP280; and
+in accordance with Article 3 letters c and d of the FADP282; and
 
 b.
 
@@ -3742,7 +3755,7 @@ data on the identity of the registered persons, and in particular their surname,
 name, sex, date and place of birth, nationality, ethnic origin, religion, marital
 status, address and parents' names;
 
-b.281 minutes of the summary questioning conducted at federal centres and at the
+b.283 minutes of the summary questioning conducted at federal centres and at the
 airports in accordance with Articles 22 paragraph 1 and 26 paragraph 3;
 c.
 
@@ -3756,14 +3769,40 @@ e.
 
 the status of the proceedings;
 
-f.282 the note «medical case», for the purpose of distributing asylum seekers
+f.284 the note «medical case», for the purpose of distributing asylum seekers
 among the cantons.
 4 The personal data in accordance with paragraph 3 letters a, c, e and f shall be
 
-entered in ZEMIS.283
+entered in ZEMIS.285
 5 The asylum seekers and persons in need of protection must in particular be in-
 
 formed of the reasons for processing the data and the categories of data recipient.
+
+280
+
+281
+282
+283
+284
+285
+
+Inserted by the Annex to the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+SR 235.1
+Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Inserted by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+Amended by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and
+Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+
+53
+
+142.31
+
+Migration
+
 Art. 99b
 
 Data processing in MIDES
@@ -3782,26 +3821,8 @@ c.
 
 authorised third parties in accordance with Article 99c.
 
-d.284 employees of the cantonal or communal centres under Article 24d who are
+d.286 employees of the cantonal or communal centres under Article 24d who are
 responsible for asylum seekers’ accommodation and care.
-
-280
-281
-
-SR 235.1
-Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
-(AS 2016 3101, 2018 2855; BBl 2014 7991).
-282 Inserted by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-283 Amended by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and
-Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-284 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-
-53
-
-142.31
-
-Migration
 
 Art. 99c
 
@@ -3823,6 +3844,10 @@ Supervision and implementation
 
 personal data.
 2 The Federal Council shall regulate:
+
+286
+
+54
 
 a.
 
@@ -3848,42 +3873,34 @@ f.
 
 the archiving and destruction of data on expiry of the storage period.
 
-Section 1b
-
-Other Information Systems285
-
-Art. 100286
-
-Information system of the appeal authorities287
-
-1 The appeal authorities shall maintain an information system to record appeals that
-
-have been filed, for the conduct of audits and to compile statistics.
-2 These information systems may contain personal data and personality profiles
-
-especially worthy of protection if this is necessary for the fulfilment of the statutory
-task.
-
-285
-
-Inserted by the Annex to the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
-(AS 2010 5755; BBl 2009 8881).
-286 Amended by Art. 18 No 2 of the FA of 20 June 2003 on the Information System on
-Asylum and Foreign Nationals, in force since 29 May 2006
-(AS 2006 1931; BBl 2002 4693).
-287 Amended by the Annex to the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
-(AS 2010 5755; BBl 2009 8881).
-
-54
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 
 142.31
 
 Asylum Act
 
-2bis Incorrect data must by corrected by the authorities. If the incorrect data is attributed to a person’s violation of the duty to cooperate, this person may be billed for
-the costs for the correction.288
+Section 1b
 
-Art. 101289
+Other Information Systems287
+
+Art. 100288
+
+Information system of the appeal authorities289
+
+1 The appeal authorities shall maintain an information system to record appeals that
+
+have been filed, for the conduct of audits and to compile statistics.
+
+2 These information systems may contain personal data and personality profiles
+
+especially worthy of protection if this is necessary for the fulfilment of the statutory
+task.
+
+2bis Incorrect data must by corrected by the authorities. If the incorrect data is attributed to a person’s violation of the duty to cooperate, this person may be billed for
+the costs for the correction.290
+
+Art. 101291
 Art. 102
 
 Information and documentation system
@@ -3894,10 +3911,10 @@ eration with the Federal Administrative Court. The system shall contain factual
 information and documentation from the sphere of responsibilities of SEM and the
 Federal Administrative Court stored in various databases. If required, personal data
 contained in the texts may also be stored, in particular personal details, as well as
-particularly sensitive personal data and personality profiles.290
+particularly sensitive personal data and personality profiles.292
 2 Only employees of SEM and the Federal Administrative Court shall have access to
 
-databases containing particularly sensitive personal data and personality profiles.291
+databases containing particularly sensitive personal data and personality profiles.293
 
 3 Databases
 
@@ -3908,7 +3925,39 @@ procedure.
 4 The Federal Council shall regulate the details, and in particular access to the sys-
 
 tem and the protection of the personal data collected therein.
-Art. 102a292
+287
+
+288
+
+289
+
+290
+291
+292
+293
+
+Inserted by the Annex to the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+Amended by Art. 18 No 2 of the FA of 20 June 2003 on the Information System on
+Asylum and Foreign Nationals, in force since 29 May 2006
+(AS 2006 1931; BBl 2002 4693).
+Amended by the Annex to the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No 4 of the Federal Administrative Court Act of 17 June 2005, in force
+since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by No 4 of the Federal Administrative Court Act of 17 June 2005, in force
+since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+55
+
+142.31
+Art. 102a294
+
+Migration
 
 Statistics on recipients of social assistance
 
@@ -3916,36 +3965,13 @@ For the taxation of the financial compensatory payments to the cantons, the Fede
 Statistical Office shall periodically transmit anonymised and aggregated data on the
 persons seeking asylum who draw benefits from public social assistance to SEM.
 
-288
-289
-290
-291
-292
-
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by No 4 of the Federal Administrative Court Act of 17 June 2005, in force
-since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Amended by No 4 of the Federal Administrative Court Act of 17 June 2005, in force
-since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
-
-55
-
-142.31
-
-Migration
-
-Section 2293
+Section 2295
 Data Processing under the Dublin Association Agreements
 Art. 102abis
 
 Eurodac
 
-1 Within the framework of the application of the Dublin Association Agreements 294
+1 Within the framework of the application of the Dublin Association Agreements 296
 
 SEM is responsible for dealings with the Central Unit of the Eurodac System.
 2 It shall transmit the following data to the Central Unit:
@@ -3956,35 +3982,26 @@ c. the fingerprints taken in accordance with Article 99 paragraph 1;
 d. the Swiss code number for the fingerprints;
 e. the date on which the fingerprints were taken;
 f. the date on which the data was transmitted to the Central Unit.
-g. the user password.295
+g. the user password.297
 2bis If the condition of the fingers of the person concerned do not allow fingerprints
+
 to be taken, the fingerprints must be transmitted to the Central Unit within 48 hours
 of fingerprints of acceptable quality being taken. If it is impossible to take fingerprints due to the state of health of the person concerned or due to public health
 measures, the fingerprints must be transmitted to the Central Unit within 48 hours of
-the impediment ceasing to apply.296
-2ter If the transmission of data is prevented by serious technical problems, an addi-
-
-tional period of 48 hours shall be allowed in order to take the measures required to
-ensure that the system operates correctly again.297
-2quater SEM shall also transmit the following data to the Central Unit:
-
-a.
-
-293
+the impediment ceasing to apply.298
 
 294
 295
 
 296
-
 297
 
 298
 
 56
 
-on the admission of a person under Regulation (EU) No 604/2013298: the
-time of arrival in Switzerland;
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
 Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
 BBl 2004 5965).
@@ -3994,14 +4011,21 @@ on the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the 
 BBl 2014 2675).
 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
 the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
-Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
-the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
-Regulation (EU) No 603/2013 of the European Parliament and of the Council of 26 June
-2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection lodged in one of the Mem-
+
+Asylum Act
 
 142.31
 
-Asylum Act
+2ter If the transmission of data is prevented by serious technical problems, an addi-
+
+tional period of 48 hours shall be allowed in order to take the measures required to
+ensure that the system operates correctly again.299
+2quater SEM shall also transmit the following data to the Central Unit:
+
+a.
+
+on the admission of a person under Regulation (EU) No 604/2013300: the
+time of arrival in Switzerland;
 
 b.
 
@@ -4023,20 +4047,39 @@ e.
 
 if Switzerland, based on the sovereignty clause in Regulation (EU) No
 604/2013, decides voluntarily to become the Dublin state responsible for
-processing an asylum application: the time of this decision.299
+processing an asylum application: the time of this decision.301
 
 3 The transmitted data shall be stored in the Eurodac database and automatically
 
 compared with the data already stored in this database. The result of the comparison
-shall be communicated to SEM.300
+shall be communicated to SEM.302
 4 The data shall be automatically erased by the Central Unit ten years after the fin-
 
 gerprints were taken. If a person whose data has been transmitted by Switzerland to
 the Eurodac database is granted citizenship of a state bound by one of the Dublin
 Association Agreements before the expiry of this period, SEM, as soon as it has
 been notified of this fact, shall request the Central Unit to erase the data immediately.
-Art. 102ater 301 Examination of the fingerprints in Eurodac
 
+299
+
+Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
+the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
+300 Regulation (EU) No 603/2013 of the European Parliament and of the Council of 26 June
+2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection lodged in one of the Member States by a third-country national or a stateless person (new version), Amended by OJ
+L 180 of 29.6.2013, p. 31.
+301 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
+the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
+302 Amended by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013
+on the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323;
+BBl 2014 2675).
+
+57
+
+142.31
+
+Migration
+
+Art. 102ater 303 Examination of the fingerprints in Eurodac
 1 A specialist shall examine the fingerprints if Eurodac reveals a match.
 2 SEM decides on the qualifications that the fingerprint specialist must have.
 
@@ -4048,23 +4091,6 @@ Association Agreements
 The disclosure of personal data to the competent authorities of states that are bound
 by one of the Dublin Association Agreements shall be regarded as equivalent to the
 disclosure of personal data between federal bodies.
-
-ber States by a third-country national or a stateless person (new version), Amended by OJ
-L 180 of 29.6.2013, p. 31.
-299 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
-the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
-300 Amended by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013
-on the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323;
-BBl 2014 2675).
-301 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
-the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
-
-57
-
-142.31
-
-Migration
-
 Art. 102c
 
 Disclosure of personal data to a state not bound by any of the Dublin
@@ -4100,6 +4126,9 @@ modalities for providing the guarantees.
 5 The data obtained from the Eurodac database may not be transmitted under any
 
 circumstances to:
+
+303
+
 a.
 
 a state that is not bound by any of the Dublin association agreements;
@@ -4110,29 +4139,12 @@ international organisations;
 
 c.
 
-private entities.302
-
-Art. 102d303
-Art. 102e
-
-Right to information
-
-The right to information is governed by the federal and cantonal data protection
-provisions.304 The proprietor of the data collection shall also furnish information on
-the details available on the origin of the data.
-
-302
+private entities.304
 
 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
 the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
-303 Repealed by No 2 of the FA of 19 March 2010 on the Implementation of Framework
-Decision 2008/977/JHA on the protection of personal data processed in the framework of
-police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-304 Amended by No 2 of the FA of 19 March 2010 on the Implementation of Framework
-Decision 2008/977/JHA on the protection of personal data processed in the framework of
-police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+304 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
+the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
 
 58
 
@@ -4140,10 +4152,61 @@ police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
 
 Asylum Act
 
+Art. 102d305
+Art. 102e
+
+Right to information
+
+The right to information is governed by the federal and cantonal data protection
+provisions.306 The proprietor of the data collection shall also furnish information on
+the details available on the origin of the data.
+
+Section 3307 Video Surveillance
+Art. 102ebis
+1 SEM may use video surveillance equipment and systems inside and outside build-
+
+ings that it manages in connection with the asylum procedure and may make video
+and audio recordings in order to protect property and persons, in particular asylum
+seekers, SEM employees and employees responsible for care and security, from any
+form of threat.
+
+2 The video and audio recordings shall be stored for four months and then automati-
+
+cally destroyed unless they are required in criminal proceedings or for an administrative investigation conducted by SEM.
+
+3 The recordings may be passed on to the prosecution authorities.
+4 SEM security managers and their superiors may view the recordings in the course
+
+of an administrative or criminal investigation.
+
+5 The Federal Council shall regulate the modalities of video surveillance. It shall in
+
+particular specify which buildings or parts of buildings may be placed under video
+surveillance, and regulate the storage of recordings, their protection against misuse
+and their handover to the prosecution authorities.
+
+305
+
+Repealed by No 2 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+306 Amended by No 2 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+307 Inserted by Annex No 1 of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+
+59
+
+142.31
+
+Migration
+
 Chapter 8
 Legal Protection, Appeal Proceedings, Re-examination and Multiple
-Applications305
-Section 1306 Legal Protection in Federal Centres
+Applications308
+Section 1309 Legal Protection in Federal Centres
 Art. 102f
 
 Principles
@@ -4195,18 +4258,18 @@ Tasks of the provider
 ing, organising and implementing counselling and legal representation in federal
 centres. It shall ensure the quality of the counselling and legal representation.
 
-305
+308
 
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-306 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+309 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
-59
+60
 
 142.31
 
-Migration
+Asylum Act
 
 2 The provider shall determine the persons to whom counselling and legal represen-
 
@@ -4278,17 +4341,17 @@ state of proceedings, or continuation of legal representation assigned in proced
 2 The payment shall contain a contribution to the administrative and staff costs
 
 incurred by the provider, in particular for the organisation of counselling and legal
-60
-
-Asylum Act
+61
 
 142.31
+
+Migration
 
 representation, as well as a contribution to independent translation. Payment shall be
 made as a lump sum. In exceptional cases, the payment may be based on the actual
 expenditure, especially in the case of non-recurring costs.
 
-Section 1a307
+Section 1a310
 Counselling and Legal Representation in the Extended Procedure
 following Allocation to the Cantons
 Art. 102l
@@ -4307,11 +4370,14 @@ costs.
 advice agency and shall determine the procedural steps relevant to the decision
 under paragraph 1.
 
-Section 1b308 Legal Aid
+Section 1b311 Legal Aid
 Art. 102m
 1 The Federal Administrative Court shall at the request of the asylum seeker, who
 
 shall be exempted from paying the procedural costs, appoint an official legal adviser, but only in the case of appeals against:
+
+310
+
 a.
 
 decisions to dismiss the application, decisions to refuse asylum and removal
@@ -4323,32 +4389,30 @@ decisions on the revocation or expiry of asylum under Articles 63 and 64;
 
 c.
 
-the termination of temporary admission relating to asylum seekers under Article 84 paragraphs 2 and 3 FNIA309;
+the termination of temporary admission relating to asylum seekers under Article 84 paragraphs 2 and 3 FNIA312;
 
 d.
 
 decisions relating to granting temporary protection under Chapter 4 of this
 Act.
 
-307
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+311 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+312 SR 142.20
 
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-308 Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-309 SR 142.20
-
-61
+62
 
 142.31
 
-Migration
+Asylum Act
 
 2 An
 
 exception is made for appeals under paragraph 1 if they relate to reexamination and review procedures and multiple applications. For these and for the
 other appeals, with the exception of paragraph 1, Article 65 paragraph 2 of the
-Administrative Procedure Act applies310.
+Administrative Procedure Act applies313.
 
 3 In the case of appeals submitted on the basis of this Act, persons with a university
 
@@ -4363,7 +4427,7 @@ procedure does not make an appeal (Art. 102h paragraph 4).
 
 Section 1c
 
-Appeal Proceedings at Cantonal Level311
+Appeal Proceedings at Cantonal Level314
 
 Art. 103
 1 The cantons shall provide at least one appellate authority where appeals may be
@@ -4380,33 +4444,33 @@ Section 2
 
 Appeal Proceedings at Federal Level
 
-Art. 104312
-Art. 105313
+Art. 104315
+Art. 105316
 
 Appeals against SEM rulings
 
-Appeals may be filed against SEM rulings in accordance with the Federal Administrative Court Act of 17 June 2005314.
+Appeals may be filed against SEM rulings in accordance with the Federal Administrative Court Act of 17 June 2005317.
 
-310
-311
+313
+314
 
 SR 172.021
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-312 Repealed by Annex No 4 of the Administrative Court Act of 17 June 2005, with effect
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+315 Repealed by Annex No 4 of the Administrative Court Act of 17 June 2005, with effect
 from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-313 Amended by No I 3 to No IV of the Ordinance of the Federal Assembly of 20 Dec. 2006
+316 Amended by No I 3 to No IV of the Ordinance of the Federal Assembly of 20 Dec. 2006
 on the Adaptation of Enactments to the Provisions of the Supreme Court Act and the Administrative Court Act, in force since 1 Jan. 2008 (AS 2006 5599, 2007 5573;
 BBl 2006 7759).
-314 SR 173.32
+317 SR 173.32
 
-62
+63
 
 142.31
 
-Asylum Act
+Migration
 
-Art. 106315
+Art. 106318
 
 Grounds for appeal
 
@@ -4420,7 +4484,7 @@ b.
 
 incorrect and incomplete determination of the legally relevant circumstances;
 
-c.316 …
+c.319 ...
 2 Article 27 paragraph 3 and Article 68 paragraph 2 remain reserved.
 
 Art. 107
@@ -4429,9 +4493,9 @@ Contestable interim rulings
 
 1 Interim rulings issued in application of Article 10 paragraphs 1–3 and 18–48 of this
 
-Act as well as Article 71 FNIA317 may only be contested by appeal against the final
+Act as well as Article 71 FNIA320 may only be contested by appeal against the final
 ruling. The contesting of rulings remains reserved in accordance with Article 27
-paragraph 3.318
+paragraph 3.321
 2 The following are also independently contestable, provided they may cause perma-
 
 nent prejudice:
@@ -4443,9 +4507,9 @@ b.
 
 rulings by which proceedings are suspended, other than rulings in accordance with Article 69 paragraph 3.
 
-3 …319
+3 ...322
 
-Art. 107a320
+Art. 107a323
 
 Dublin procedure
 
@@ -4456,13 +4520,15 @@ cations made by asylum seekers who are able to travel to another state that is r
 2 The asylum seeker may apply for the order to be suspended within the deadline for
 
 filing the appeal.
-315
-
-316
-317
 318
+
 319
 320
+321
+322
+323
+
+64
 
 Amended by No I 2 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
 Adaptation of Enactments to the Provisions of the Supreme Court Act and the Administrative Court Act (AS 2006 5599; BBl 2006 7759).
@@ -4477,17 +4543,15 @@ Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implem
 Schengen and Dublin (AS 2008 447; BBl 2004 5965). Amended by Annex No I 2 of the
 FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
 
-63
-
 142.31
 
-Migration
+Asylum Act
 
 3 The Federal Administrative Court shall decide on the matter within five days of
 
 receipt of an application under paragraph 2. If suspension is not granted within five
 days, the removal order may be enforced
-Art. 108321
+Art. 108324
 
 Time limits for appeals
 
@@ -4515,32 +4579,32 @@ at the airport or at another appropriate place in accordance with Article 22 par
 
 Administrative Court within the notice period and are supplemented by filing the
 signed original subsequently in accordance with Article 52 paragraphs 2 and 3 of the
-Federal Act of 20 December 1968322 on Administrative Procedure.
-Art. 108a323
+Federal Act of 20 December 1968325 on Administrative Procedure.
+Art. 108a326
 
 Coordination with the extradition proceedings
 
-If the person seeking asylum is the subject of an application for extradition in accordance with the Mutual Assistance Act of 20 March 1981324, the appeal authorities shall consult the files on the extradition proceedings when deciding on appeal
+If the person seeking asylum is the subject of an application for extradition in accordance with the Mutual Assistance Act of 20 March 1981327, the appeal authorities shall consult the files on the extradition proceedings when deciding on appeal
 relating to the asylum application.
 
-321
+324
 
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-322 SR 172.021
-323 Inserted by No I 2 of the FA of 19 Dec. 2003 on the 2003 Relief Programme
+325 SR 172.021
+326 Inserted by No I 2 of the FA of 19 Dec. 2003 on the 2003 Relief Programme
 (AS 2004 1633; BBl 2003 5615). Amended by No I 1 of the FA of 1 Oct. 2010 on the
 Coordination of Asylum and Extradition Proceedings, in force since 1 Apr. 2011
 (AS 2011 925; BBl 2010 1467).
-324 SR 351.1
+327 SR 351.1
 
-64
+65
 
 142.31
 
-Asylum Act
+Migration
 
-Art. 109325
+Art. 109328
 
 Time limits for decisions
 
@@ -4571,13 +4635,13 @@ days.
 detention pending extradition on the basis of a request by a state in respect of which
 the asylum seeker is seeking protection in Switzerland. This also applies when the
 asylum seeker has been made subject to an expulsion order under Article 66a or
-66abis SCC326 or Article 49a or 49abis MCC327.
-Art. 109a328
+66abis SCC329 or Article 49a or 49abis MCC330.
+Art. 109a331
 
 Exchange of information
 
 A regular exchange of information shall take place between the FDJP and the Federal Administrative Court on the prioritisation and administrative processing of proceedings of first and second instance.
-Art. 109b329
+Art. 109b332
 
 Federal Administrative Court processing strategy
 
@@ -4598,11 +4662,13 @@ Procedural time limits
 1 The additional period allowed for the amendment of the appeal amounts to seven
 
 days, and in the case of appeals against decisions to dismiss an application and
-325
-326
-327
 328
 329
+330
+331
+332
+
+66
 
 Amended by No I, paras 5 and 7 in accordance with No IV 2 of the FA of 25 Sept. 2015,
 in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
@@ -4610,17 +4676,15 @@ SR 311.0
 SR 321.0
 Inserted by No I of the FA of 14 Dec. 2012 (AS 2013 4375 5357; BBl 2010 4455,
 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-
-65
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 142.31
 
-Migration
+Asylum Act
 
 decisions in accordance with Article 23 paragraph 1, under Article 40 in conjunction
-with Article 6a paragraph 2 letter a, and rulings under Article 111b, three days.330
+with Article 6a paragraph 2 letter a, and rulings under Article 111b, three days.333
 2 The time limit for furnishing evidence is seven days if the evidence must be ob-
 
 tained in Switzerland, and 30 days for evidence that must be obtained abroad. Expert
@@ -4628,14 +4692,14 @@ reports must be produced within 30 days.
 3 The time limit under paragraph 2 may be extended if the appellant or their repre-
 
 sentative is prevented from acting within this time limit, in particular due to illness
-or accident.331
+or accident.334
 4 The deadline for proceedings is at the most two working days in the case of pro-
 
 ceedings relating to the denial of entry into Switzerland and the allocation of a place
-of stay at the airport in accordance with Article 22 paragraphs 2–3 and 4.332
+of stay at the airport in accordance with Article 22 paragraphs 2–3 and 4.335
 
-Art. 110a333
-Art. 111334
+Art. 110a336
+Art. 111337
 
 Competence of a single judge
 
@@ -4654,31 +4718,29 @@ c.
 the decision relative to the preliminary denial of entry at the airport and the
 allocation of a place of stay at the airport;
 
-d.335 …
+d.338 ...
 e.
 
 with consent of a second judge: appeals that are clearly with or without justification.
 
-Art. 111a336
+Art. 111a339
 
 Procedure and decision
 
 1 The
 
 Federal Administrative Court may dispense with an exchange of written
-submissions.337
+submissions.340
 
-330
-331
-332
 333
-
 334
 335
 336
-337
 
-66
+337
+338
+339
+340
 
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
@@ -4693,23 +4755,25 @@ Amended by No I and IV 1 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
 Repealed by No I of the FA of 25 Sept. 2015, with effect from 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+Inserted by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 Amended by No I 3 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
 Amendment of Legislation in accordance with the Provisions on the Federal Supreme
 
+67
+
 142.31
 
-Asylum Act
+Migration
 
 2 Appeal decisions in accordance with Article 111 need only be summarily substan-
 
 tiated.
-Art. 111abis 338 Preparatory measures and oral notification of a judgment
+Art. 111abis 341 Preparatory measures and oral notification of a judgment
 1 In the appeal procedure against decisions on asylum under Article 31a of this Act
 
 issued under the accelerated or the Dublin procedure, the Federal Administrative
-Court may carry out preparatory measures in federal centres under Article 39 paragraph 2 of the Federal Administrative Court Act of 17 June 2005339 if this means
+Court may carry out preparatory measures in federal centres under Article 39 paragraph 2 of the Federal Administrative Court Act of 17 June 2005342 if this means
 that the appeal can be decided on more quickly.
 2 Oral notification of the judgment is permitted. The oral notification together with a
 
@@ -4718,7 +4782,7 @@ summary justification must be recorded in minutes.
 
 notification of the judgment. This does not mean that enforceability of the judgment
 is deferred.
-Art. 111ater 340 Party costs
+Art. 111ater 343 Party costs
 In the appeal procedure against decisions on asylum under Article 31a which have
 been issued under the accelerated or the Dublin procedure, no party costs shall be
 awarded. If the asylum seeker has not made use of legal representation under Article
@@ -4727,47 +4791,47 @@ paragraph 4), the general provisions on the administration of federal justice ap
 
 Section 3
 
-Re-examination and Multiple Applications341
+Re-examination and Multiple Applications344
 
-Art. 111b342
+Art. 111b345
 
 Re-examination
 
 1 An application for re-examination must be submitted to SEM in writing and with a
 
 statement of grounds within 30 days of identifying the grounds for re-examination.
-There is no preparatory phase.343
+There is no preparatory phase.346
 2 Decisions to dismiss an application must normally be made within five working
 
 days of submission of an application for re-examination. In other cases, decisions
 must normally be made within ten working days of the application being submitted.
 
-338
-339
-340
 341
 342
 343
+344
+345
+346
+
+68
 
 Court Act and the Federal Administrative Court Act, in force since 1 Jan. 2008
 (AS 2006 5599, 2007 5573; BBl 2006 7759).
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
 SR 173.32
-Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101,
-2018 2855; BBl 2014 7991).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+(AS 2016 3101, 2018 2855; BBl 2014 7991).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 
-67
-
 142.31
 
-Migration
+Asylum Act
 
 3 The submission of an application for re-examination does not delay enforcement.
 
@@ -4778,7 +4842,7 @@ origin.
 
 tions that state the same grounds shall be dismissed without a formal decision being
 taken.
-Art. 111c344
+Art. 111c347
 
 Multiple applications
 
@@ -4786,11 +4850,11 @@ Multiple applications
 
 order becoming legally binding must be submitted in writing with a statement of the
 grounds. There is no preparatory phase. The grounds for dismissal under Article 31a
-paragraphs 1–3 apply.345
+paragraphs 1–3 apply.348
 2 Multiple applications or repeat applications that state the same grounds shall be
 
 dismissed without a formal decision being taken
-Art. 111d346
+Art. 111d349
 
 Fees
 
@@ -4823,36 +4887,36 @@ merit.
 
 advance payment.
 
-344
+347
 
 Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
 5357; BBl 2010 4455, 2011 7325).
-345 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
+348 Amended by No I of the FA of 25 Sept. 2015, in force since 1 March 2019
 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-346 Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
+349 Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
-68
+69
 
 142.31
 
-Asylum Act
+Migration
 
-Art. 112347
+Art. 112350
 
 Section 4
 
-Stop and Suspension of Limitation Periods348
+Stop and Suspension of Limitation Periods351
 
-Art. 112a349
+Art. 112a352
 For the duration of appeal proceedings, the limitation period for financial claims by
 the Confederation against recipients of subsidies or social assistance does not begin
 or is suspended if it has already begun.
 
-Chapter 8a Asylum Proceedings in Test Phases350
-Art. 112b351
+Chapter 8a Asylum Proceedings in Test Phases353
+Art. 112b354
 
-…352
+...355
 
 1 The Confederation may provide for test phases to assess new procedures if a test
 
@@ -4860,7 +4924,7 @@ phase is required for such procedures prior to amending the law due to the compl
 organisational and technical measures involved.
 2 The Confederation regulates the details of the test phases in an ordinance. In doing
 
-so it may deviate from the terms of this Act and the FNIA353 in relation to the organisation of first instance asylum proceedings and the removal proceedings and related
+so it may deviate from the terms of this Act and the FNIA356 in relation to the organisation of first instance asylum proceedings and the removal proceedings and related
 financial issues.
 
 3 It may reduce the deadline for filing an appeal under Article 108 paragraph 1 in
@@ -4870,108 +4934,107 @@ asylum seekers concerned is guaranteed by suitable measures.
 4 The ordinance lists all the statutory provisions from which it deviates.
 5 The test phases last no longer than two years.
 
-347
-348
-349
 350
 351
-
 352
 353
-
-Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum Act),
-in force from 29 Sept. 2012 to 28 Sept. 2015 (AS 2012 5359; BBl 2010 4455, 2011 7325)
-and extended to 28 Sept. 2019 by No II of the FA of 26 Sept. 2014 (AS 2015 2047;
-BBl 2014 2087). See also the transitional provision to this amendment at the end of the
-text.
-Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 142.20
-
-69
-
-142.31
-
-Migration
-
-Chapter 9
-
-International Cooperation354
-
-Art. 113
-
-…355
-
-The Confederation shall participate in the harmonisation of European refugee policy
-at international level as well as in the resolution of refugee problems abroad. It shall
-support the activities of international charitable organisations. It shall in particular
-work with the United Nations High Commissioner for Refugees.
-Art. 114356
-
-Chapter 10 Criminal Provisions357
-Section 1
-Criminal Provisions relative to Chapter 5 Section 2358
-Art. 115
-
-Misdemeanours
-
-Any person who commits any of the following acts is liable to a monetary penalty
-not exceeding 180 daily penalty units, unless the act constitutes a felony or misdemeanour that carries a higher penalty under the SCC359:360
-a.
-
-obtaining, on the basis of this Act, for themselves or for another by providing false or incomplete information or in another way a pecuniary advantage
-that is not theirs by right;
-
-b.361 completely or partly evading the duty to pay the special charge in accordance with Article 86 by providing false or incomplete information or in another way;
-
 354
+
 355
 356
-357
-
-358
-
-359
-
-360
-361
 
 70
 
-Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 28 Sept 2012 (Emergency Amendments to the Asylum Act),
+in force from 29 Sept. 2012 to 28 Sept. 2015 (AS 2012 5359; BBl 2010 4455, 2011 7325)
+and extended to 28 Sept. 2019 by No II of the FA of 26 Sept. 2014 (AS 2015 2047; BBl
+2014 2087). See also the transitional provision to this amendment at the end of the text.
 Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
-BBl 2004 5965).
-Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
-BBl 2004 5965).
-SR 311.0. Term in accordance with Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals
-convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329;
-BBl 2013 5975).
-Amended by Art. 333 of the Criminal Code (SR 311.0) in the version contained in the FA
-of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
+SR 142.20
 
 142.31
 
 Asylum Act
 
-c.362 …
-d.363 assists a person to commit an offence under Article 116 letter c with a view
+Chapter 9
+
+International Cooperation357
+
+Art. 113
+
+...358
+
+The Confederation shall participate in the harmonisation of European refugee policy
+at international level as well as in the resolution of refugee problems abroad. It shall
+support the activities of international charitable organisations. It shall in particular
+work with the United Nations High Commissioner for Refugees.
+Art. 114359
+
+Chapter 10 Criminal Provisions360
+Section 1
+Criminal Provisions relative to Chapter 5 Section 2361
+Art. 115
+
+Misdemeanours
+
+Any person who commits any of the following acts is liable to a monetary penalty
+not exceeding 180 daily penalty units, unless the act constitutes a felony or misdemeanour that carries a higher penalty under the SCC362:363
+a.
+
+obtaining, on the basis of this Act, for themselves or for another by providing false or incomplete information or in another way a pecuniary advantage
+that is not theirs by right;
+
+b.364 completely or partly evading the duty to pay the special charge in accordance with Article 86 by providing false or incomplete information or in another way;
+
+357
+358
+359
+360
+
+361
+
+362
+
+363
+364
+
+Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a; BBl
+2004 5965).
+Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a; BBl
+2004 5965).
+SR 311.0. Term in accordance with Annex No 2 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals
+convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl
+2013 5975).
+Amended by Art. 333 of the Criminal Code (SR 311.0) in the version contained in the FA
+of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
+2007 5573; BBl 2002 6845).
+
+71
+
+142.31
+
+Migration
+
+c.365 ...
+d.366 assists a person to commit an offence under Article 116 letter c with a view
 to his or her own financial gain, in particular through planning or organisation.
 Art. 116
 
@@ -4988,57 +5051,61 @@ b.
 
 resisting a check instructed by the competent authority or rendering this impossible in another way;
 
-c.364 carries out public political activities as an asylum seeker in Switzerland solely with the intention of establishing subjective post-flight grounds within the
+c.367 carries out public political activities as an asylum seeker in Switzerland solely with the intention of establishing subjective post-flight grounds within the
 meaning of Article 54;
-d.365 assists a person to commit an offence under letter c, in particular through
+d.368 assists a person to commit an offence under letter c, in particular through
 planning or organisation.
-Art. 116a366
-Art. 117367
+Art. 116a369
+Art. 117370
 
-362
-363
-364
-365
-366
-
-367
-
-Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
-1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375
-5357; BBl 2010 4455, 2011 7325).
-Inserted by No I of the FA of 16 Dec. 2005 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
-1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
-1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-
-71
-
-142.31
-
-Migration
-
-Section 2368 Criminal Provisions relative to Chapter 7 Section 2
+Section 2371 Criminal Provisions relative to Chapter 7 Section 2
 Art. 117a
 
 Improper processing of personal data
 
 Any person who processes personal data stored in Eurodac for a purpose other than
 to establish which state is responsible for examining an application for asylum made
+365
+366
+367
+368
+369
+
+370
+371
+
+72
+
+Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
+1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by No I of the FA of 16 Dec. 2005 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
+1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
+1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, in force since 12 Dec. 2008
+(AS 2008 447 5405 Art. 1 let. a; BBl 2004 5965).
+
+142.31
+
+Asylum Act
+
 by a citizen of a third country in a state subject to the Dublin Association Agreements is liable to a fine.
 
 Section 3
 
-Prosecution369
+Prosecution372
 
 Art. 118
 
-…370
+...373
 
 Prosecution is the responsibility of the cantons.
 
@@ -5054,43 +5121,14 @@ Art. 120
 Repeal of existing legislation
 
 The following are repealed:
-
-368
-
-369
-
-370
-
-371
-372
-
-72
-
 a.
 
-the Asylum Act of 5 October 1979371;
+the Asylum Act of 5 October 1979374;
 
 b.
 
-the Federal Decree of 16 December 1994372 on Economy Measures in the
+the Federal Decree of 16 December 1994375 on Economy Measures in the
 Sphere of Asylum and Foreign Nationals.
-
-Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, in force since 12 Dec. 2008
-(AS 2008 447 5405 Art. 1 let. a; BBl 2004 5965).
-Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
-BBl 2004 5965).
-Repealed by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, with effect from 12 Dec. 2008
-(AS 2008 447 5405 Art. 1 let. a; BBl 2004 5965).
-[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 No I 8.1 2876,
-1995 146 No II 1126 No II 1 4356, 1997 2372 2394, 1998 1582]
-[AS 1994 2876]
-
-142.31
-
-Asylum Act
 
 Art. 121
 
@@ -5104,11 +5142,29 @@ authorities in accordance with the prior Article 17 paragraph 2 shall become irr
 
 pending before them on the commencement of this Act, subject to paragraph 2
 above.
-
 4 On the commencement of this Act, the provisions of Chapter 4 shall apply to
 
 groups of foreign nationals temporarily admitted in accordance with the current
-Article 14a paragraph 5 of the Federal Act of 26 March 1931373 on the Residence
+
+372
+
+Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a; BBl
+2004 5965).
+373 Repealed by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, with effect from 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
+BBl 2004 5965).
+374 [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 No I 8.1 2876,
+1995 146 No II 1126 No II 1 4356, 1997 2372 2394, 1998 1582]
+375 [AS 1994 2876]
+
+73
+
+142.31
+
+Migration
+
+Article 14a paragraph 5 of the Federal Act of 26 March 1931376 on the Residence
 and Permanent Settlement of Foreign Nationals. The length of stay of persons temporarily admitted in groups shall be taken into account when calculating the time
 limits in accordance with Article 74 paragraphs 2 and 3.
 5 The previous law shall apply for up to two years after the commencement of this
@@ -5116,13 +5172,16 @@ limits in accordance with Article 74 paragraphs 2 and 3.
 Act in relation to the payment of social assistance benefits to refugees with a residence permit.
 Art. 122
 
-Relationship with the Federal Decree of 26 June 1998374
+Relationship with the Federal Decree of 26 June 1998377
 on Emergency Measures in the Sphere of Asylum and
 Foreign Nationals
 
 If a referendum is sought on the Federal Decree of 26 June 1998 on Emergency
 Measures in the Sphere of Asylum and Foreign Nationals and it is rejected in a
 popular vote, the provisions listed below shall be deleted:
+
+376
+
 a.
 
 Article 8 paragraph 4 (duty to cooperate in the acquisition of valid travel
@@ -5143,9 +5202,13 @@ d.
 Article 32 paragraph 2 letter b (dismissal of the application in the event of
 identity fraud); in this case, the content of Article 16 paragraph 1 letter b
 shall be inserted in the version in accordance with Number I of the Federal
-Decree of 22 June 1990375 on Asylum Procedures instead of the deleted provision of Article 32 paragraph 2 letter b; and
+Decree of 22 June 1990378 on Asylum Procedures instead of the deleted provision of Article 32 paragraph 2 letter b; and
 
-373
+e.
+
+Article 45 paragraph 2 (immediate implementation of decisions to dismiss
+applications); in this case, the content of Article 17a paragraph 2 shall be inserted in the version in accordance with Number II of the Federal Act of
+18 March 1994379 on Coercive Measures under the Law on Foreign Nationals instead of the deleted provision of Article 45 paragraph 2 after the adjustment of the article references.
 
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 para. 2, 1991 362
 No II 11 1034 No III, 1995 146, 1999 1111, 2000 1891 No IV 2, 2002 685 No I 1 701
@@ -5153,20 +5216,16 @@ No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633 No I 1 4655 No I 1,
 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18 No 1 2197 Annex No 3 3459
 Annex No 1 4745 Annex No 1, 2007 359 Annex No 1. AS 2007 5437 Annex No I].
 See: the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20).
-374 AS 1998 1582 No III. In the light of the adoption of this FD in the popular vote of
-13 June 1999, this Article is irrelevant.
-375 AS 1990 938
+377 AS 1998 1582 No III. In the light of the adoption of this FD in the popular vote of
+13 June 1999, this Art. is irrelevant.
+378 AS 1990 938
+379 AS 1995 146 151
 
-73
+74
 
 142.31
-e.
 
-Migration
-
-Article 45 paragraph 2 (immediate implementation of decisions to dismiss
-applications); in this case, the content of Article 17a paragraph 2 shall be inserted in the version in accordance with Number II of the Federal Act of
-18 March 1994376 on Coercive Measures under the Law on Foreign Nationals instead of the deleted provision of Article 45 paragraph 2 after the adjustment of the article references.
+Asylum Act
 
 Art. 123
 
@@ -5175,15 +5234,14 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 1999377
+Commencement date: 1 October 1999380
 
-Final Provisions to the Amendment of 19 December 2003378
+Final Provisions to the Amendment of 19 December 2003381
 1 The previous law in accordance with Article 37 applies to the time limit for pro-
 
 cessing applications for asylum that are filed before the commencement of this
 amendment to the Act.
-
-2 Article 50 of the Federal Administrative Procedure Act of 20 December 1968379
+2 Article 50 of the Federal Administrative Procedure Act of 20 December 1968382
 
 applies to time limits for filing appeals against decisions to dismiss an application in
 the first instance in accordance with Articles 32–34 that are issued before the commencement of this amendment to the Act.
@@ -5191,7 +5249,6 @@ the first instance in accordance with Articles 32–34 that are issued before th
 
 sions to dismiss an application in accordance with Articles 32–34 that is filed before
 the commencement of this amendment to the Act.
-
 4 Articles 44a and 88 paragraph 1bis also apply to decisions to dismiss an application
 
 in accordance with Articles 32–34 that became legally binding before the commencement of this Act. The cantons shall, however, receive support for nine months
@@ -5200,33 +5257,35 @@ with Article 88 paragraph 1, provided the Federal Office for Refugees supported 
 cantons in the enforcement of the removal order until the commencement of this
 amendment to the Act.
 
-376
-377
-378
-379
-
-74
-
-AS 1995 146 151
-Federal Council Decree of 11 Aug. 1999.
-AS 2004 1633; BBl 2003 5615
-SR 172.021
-
-Asylum Act
-
-142.31
-
-Transitional Provisions to the Amendment of 16 December 2005380
+Transitional Provisions to the Amendment of 16 December 2005383
 1 The new law applies to the procedures pending on commencement of this amend-
 
 ment to the Act.
 
 2 If there are grounds for a final account before the commencement of this amend-
 
-ment to the Act in accordance with Article 87 in the version of 26 June 1998381, the
+ment to the Act in accordance with Article 87 in the version of 26 June 1998384, the
+
+380
+381
+382
+383
+
+Federal Council Decree of 11 Aug. 1999.
+AS 2004 1633; BBl 2003 5615
+SR 172.021
+AS 2006 4745, 2007 5573; BBl 2002 6845. Para. 1 in force since 1 Jan. 2007 and
+paras. 2–4 in force since 1 Jan. 2008.
+384 AS 1999 2262
+
+75
+
+142.31
+
+Migration
+
 settlement and the balancing of the account shall be carried out in accordance with
 current legislation.
-
 3 The Federal Council shall regulate the settlement procedures; it determines to what
 
 extent and how long persons who were gainfully employed before the commencement of this amendment to the Act and for whom there was no intermediate or final
@@ -5239,15 +5298,16 @@ cantons for each person for whom the decision to grant asylum or the removal
 decision became legally binding before the commencement of this amendment to the
 Act, provided these persons have not yet left Switzerland.
 
-Transitional Provision to the Amendment of 28 September 2012382
+Transitional Provision to the Amendment of 28 September 2012385
 Articles 12, 19, 20, 41 paragraph 2, 52 and 68 apply in their previous versions to
 asylum applications that are filed abroad before the amendment to this Act of
 28 September 2012 comes into force.
 
-Transitional Provisions to the Amendment of 14 December 2012383
+Transitional Provisions to the Amendment of 14 December 2012386
 1 Subject to paragraphs 2–4, the new law applies to proceedings pending when the
 
 Amendment to this Act of 14 December 2012 comes into force.
+
 2 The previous law as of 1 January 2008 applies to re-examination and multiple
 
 application proceedings pending when the Amendment to this Act of 14 December
@@ -5255,32 +5315,31 @@ application proceedings pending when the Amendment to this Act of 14 December
 3 Airport operators are responsible for making accommodation at the airport in
 
 accordance with Article 22 paragraph 3 available within two years of the Amendment to this Act of 14 December 2012 coming into force.
-
 4 Asylum applications filed before the Amendment to this Act of 14 December 2012
 
 comes into force are governed by Article 17 and 26 of the previous law. Article
-
-380
-
-AS 2006 4745, 2007 5573; BBl 2002 6845. Para. 1 in force since 1 Jan. 2007 and
-paras. 2–4 in force since 1 Jan. 2008.
-381 AS 1999 2262
-382 AS 2012 5359; BBl 2010 4455, 2011 7325
-383 AS 2013 4375 5357; BBl 2010 4455, 2011 7325
-
-75
-
-142.31
-
-Migration
-
-26bis 384 does not apply to asylum proceedings pending when the Amendment of 14
+26bis 387 does not apply to asylum proceedings pending when the Amendment of 14
 December 2012 comes into force. Article 110a does not apply to appeal proceedings
 pending when the Amendment of 14 December 2012 comes into force.
+
 5 Revocation of asylum or the deprivation of refugee status does not apply to persons
 recognised as refugees under Article 51 of the previous law.
 
-Transitional Provisions to the Amendment of 26 September 2014385
+385
+386
+387
+
+76
+
+AS 2012 5359; BBl 2010 4455, 2011 7325
+AS 2013 4375 5357; BBl 2010 4455, 2011 7325
+Now: Art. 26a
+
+Asylum Act
+
+142.31
+
+Transitional Provisions to the Amendment of 26 September 2014388
 1 On conclusion of the test phases, the Federal Council may continue to apply the
 
 implementing provisions tested on the basis of Article 112b paragraph 2 provided
@@ -5296,20 +5355,21 @@ are incorporated in a legislative bill in accordance with Article 112b paragraph
 2 The Federal Council may make minor adjustments to the implementing provisions
 
 tested on the basis of Article 112b paragraph 2 in view of the results of the evaluation.
+
 3 The
 
 further application of the tested implementing provisions ends when the
 amendment to the law comes into force in accordance with Article 112b paragraph
 1, but by 28 September 2019 at the latest.
 
-Transitional Provisions to the Amendment of 25 September 2015386
+Transitional Provisions to the Amendment of 25 September 2015389
 1 The previous law applies to procedures pending when the Amendment of 25 Sep-
 
 tember 2015 comes into force, subject to paragraph 2.
 2 The previous law continues to apply to accelerated procedures and Dublin proce-
 
 dures pending when this Amendment comes into force which are based on the
-implementing provisions for Article 112b paragraphs 2 and 3 in the version in accordance with Number I of the Amendment of 28 September 2012387 to the Asylum
+implementing provisions for Article 112b paragraphs 2 and 3 in the version in accordance with Number I of the Amendment of 28 September 2012390 to the Asylum
 Act of 26 June 1998 (Emergency Amendment to the Asylum Act).
 3 The previous law applies for at most two years to requests for asylum which can-
 
@@ -5321,35 +5381,16 @@ the term of validity of Article 95a paragraph 1 letter a.
 5 Approval procedures for the construction of new buildings and installations that
 
 the Confederation intends to use to accommodate asylum seekers or to conduct
-384
-385
-386
-387
-
-76
-
-Now: Art. 26a
-AS 2015 2047; BBl 2014 2087
-AS 2016 3101, 2017 6171, 2018 2855; BBl 2014 7991
-AS 2012 5359, 2015 2047
-
-Asylum Act
-
-142.31
-
 asylum procedures that are pending before the first instance when the Amendment
 of 25 September 2015 comes into force shall be continued in accordance with Chapter 6a.
 
-Transitional Provision to the Amendment of 16 December 2016388
-Proceedings that are pending and claims that are outstanding under Articles 86 and
-87 of this Act and Article 88 FNIA389 when the Amendment of 16 December 2016
-comes into force are governed by the previous law.
-
 388
 389
+390
 
-AS 2017 6521; BBl 2016 2821, 2013 2397
-SR 142.20
+AS 2015 2047; BBl 2014 2087
+AS 2016 3101, 2017 6171, 2018 2855; BBl 2014 7991
+AS 2012 5359, 2015 2047
 
 77
 
@@ -5357,30 +5398,44 @@ SR 142.20
 
 Migration
 
-Annex 1390
+Transitional Provision to the Amendment of 16 December 2016391
+Proceedings that are pending and claims that are outstanding under Articles 86 and
+87 of this Act and Article 88 FNIA392 when the Amendment of 16 December 2016
+comes into force are governed by the previous law.
+
+391
+392
+
+78
+
+AS 2017 6521; BBl 2016 2821, 2013 2397
+SR 142.20
+
+Asylum Act
+
+142.31
+Annex 1393
 (Art. 21 para. 3)
 
 Dublin Association Agreements
 The Dublin Association Agreements comprise:
 
-390
-
-391
-392
 393
-394
 
-78
+394
+395
+396
+397
 
 a.
 
-the Agreement of 26 October 2004391 between the Swiss Confederation and
+the Agreement of 26 October 2004394 between the Swiss Confederation and
 the European Community on the criteria and procedure for determining the
 State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
 
 b.
 
-the Agreement of 17 December 2004392 between the Swiss Confederation,
+the Agreement of 17 December 2004395 between the Swiss Confederation,
 the Republic of Iceland and the Kingdom of Norway on the implementation,
 application and development of the Schengen Acquis and on the criteria and
 procedure for determining the State responsible for examining an application
@@ -5388,13 +5443,13 @@ for asylum lodged in Switzerland, Iceland or Norway;
 
 c.
 
-the Protocol of 28 February 2008393 between the Swiss Confederation, the
+the Protocol of 28 February 2008396 between the Swiss Confederation, the
 European Community and the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
 
 d.
 
-the Protocol of 28 February 2008394 between the Swiss Confederation, the
+the Protocol of 28 February 2008397 between the Swiss Confederation, the
 European Community and the Principality of Liechtenstein on the accession
 of the Principality of Liechtenstein to the Agreement between the Swiss
 Confederation and the European Community on the criteria and procedure
@@ -5408,24 +5463,21 @@ SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
 
-Asylum Act
-
-142.31
-Annex 2395
-
-Amendment of Current Legislation
-…396
-
-395
-396
-
-Originally Annex.
-The amendments may be consulted under AS 1999 2262.
-
 79
 
 142.31
 
+Migration
+
+Annex 2398
+
+Amendment of Current Legislation
+...399
+
+398
+399
+
 80
 
-Migration
+Originally Annex.
+The amendments may be consulted under AS 1999 2262.
