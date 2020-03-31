@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "521.11"
 title: "Verordnung über die Jagdprüfung"
 lang: "de"
-version: "2019-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/521.11/versions/2609/show_as_json"
+version: "2020-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/521.11/versions/2610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2256"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Jagdprüfung
 
-Vom 29.04.2008 (Stand 01.02.2019)
+Vom 29.04.2008 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -127,7 +127,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 9 Schiessen mit der Kugel
 
-<sup>1</sup> Das Schiessen mit der Kugel auf den stehenden Rehbock (St.Gallerscheibe/Trefferfeld), Distanz 100 m, wird in den beiden Stellungen «sitzend aufgelegt» und «stehend angestrichen» absolviert.
+<sup>1</sup> Das Schiessen mit der Kugel auf die stehende Rehbockscheibe (DJV-Scheibe mit Einteilung 0, 1, 3, 8, 9, 10 oder St. Galler-Scheibe mit Trefferfeld), Distanz 100 m, wird in den beiden Stellungen «sitzend aufgelegt» und «stehend angestrichen» absolviert. \*
 
 <sup>2</sup> Die Schussfolge ist bei beiden Stellungen:
 
@@ -233,7 +233,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 17 Schiessen
 
-<sup>1</sup> Das Schiessen mit der Kugel ist bestanden, wenn 5 der 6 Schüsse im Trefferfeld liegen.
+<sup>1</sup> Das Schiessen mit der Kugel ist bestanden, wenn 5 von 6 Schüssen im Trefferfeld liegen. Als Treffer gelten die Felder 8, 9, 10 bei der DJV-Scheibe bzw. bei der St. Galler-Scheibe das Trefferfeld. \*
 
 <sup>2</sup> Das Schiessen mit Schrot ist bestanden, wenn beim laufenden Reh und beim laufenden Fuchs je 3 Treffer erzielt worden sind.
 
@@ -327,6 +327,8 @@ GS 36.0645
 | 15.01.2019 | 01.02.2019 | § 21 Abs. 1, Bst. d. | eingefügt | GS. 2019.002 |
 | 15.01.2019 | 01.02.2019 | § 21 Abs. 2 | geändert | GS. 2019.002 |
 | 15.01.2019 | 01.02.2019 | § 21 Abs. 3 | geändert | GS. 2019.002 |
+| 17.03.2020 | 01.04.2020 | § 9 Abs. 1 | geändert | GS. 2020.023 |
+| 17.03.2020 | 01.04.2020 | § 17 Abs. 1 | geändert | GS. 2020.023 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -349,6 +351,7 @@ GS 36.0645
 | § 7 Abs. 2 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 8 Abs. 1, Bst. b. | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
 | § 8 Abs. 1, Bst. c. | 29.10.2013 | 01.01.2014 | aufgehoben | GS 38.293 |
+| § 9 Abs. 1 | 17.03.2020 | 01.04.2020 | geändert | GS. 2020.023 |
 | § 12 Abs. 1 | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
 | § 12 Abs. 1, Bst. c. | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.293 |
 | § 12 Abs. 1, Bst. d. | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.293 |
@@ -359,6 +362,7 @@ GS 36.0645
 | § 15 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 15 Abs. 1, Bst. g. | 15.01.2019 | 01.02.2019 | aufgehoben | GS. 2019.002 |
 | § 15 Abs. 1<sup>bis</sup> | 15.01.2019 | 01.02.2019 | eingefügt | GS. 2019.002 |
+| § 17 Abs. 1 | 17.03.2020 | 01.04.2020 | geändert | GS. 2020.023 |
 | § 18 | 29.10.2013 | 01.01.2014 | totalrevidiert | GS 38.293 |
 | § 18 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 19 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
