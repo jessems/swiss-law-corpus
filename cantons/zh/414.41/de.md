@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2016-03-01"
-source: "https://zh.odat.ch/cc/414.41-092.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.41-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -215,9 +215,9 @@ Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit an
 
 <sup>2</sup> Der Kanton kann mit anderen Kantonen oder Schulträgern Vereinbarungen über die gemeinsame Führung einer Heilpädagogischen Hochschule abschliessen.
 
-###### § 20[^6] Lehrkräfte für die Sekundarstufe II
+###### § 20[^16] Lehrkräfte für die Sekundarstufe II
 
-Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrkräfte der Mittelschulen nach § 5 a des Universitätsgesetzes vom 15. März 1998[^16].
+Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrpersonen der Maturitätsschulen nach § 2 a des Universitätsgesetzes vom 15. März 1998[^17].
 
 # 3. Teil: Weiterbildung
 
@@ -241,7 +241,7 @@ Die Pädagogische Hochschule kann Vorbereitungskurse für die Wiederaufnahme der
 
 ###### § 24 Übergangsbestimmung
 
-Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^17].
+Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^18].
 
 ###### § 25 Aufhebung bisherigen Rechts
 
@@ -262,6 +262,7 @@ Das Lehrerbildungsgesetz vom 24. September 1978 wird aufgehoben.
 [^13]: Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. August 2015.
 [^14]: Aufgehoben durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 [^15]: Aufgehoben durch G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In Kraft seit 1. März 2016.
-[^16]: LS 415.11.
-[^17]: LS 414.415.
-[^18]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^16]: Fassung gemäss Universitätsgesetz vom 2. September 2019 (OS 75, 122; ABl 2018-06-15). In Kraft seit 1. April 2020.
+[^17]: LS 415.11.
+[^18]: LS 414.415.
+[^19]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
