@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "874.100"
 title: "Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/120592/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185573/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21821"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ Disposizioni generali
 A. Scopo
 Art. 1
 La presente legge ha lo scopo di:
-a) favorire l’autonomia e la responsabilità delle famiglie, promuovendo le prestazioni finalizzate
-al loro sostegno nello svolgimento delle loro funzioni, allo sviluppo del benessere di tutti i loro
+a) favorire l’autonomia e la responsabilità delle famiglie, promuovendo le prestazioni finalizzate al
+loro sostegno nello svolgimento delle loro funzioni, allo sviluppo del benessere di tutti i loro
 componenti e della solidarietà tra i loro membri e tra le famiglie;
 b) assicurare le prestazioni di protezione rivolte alle gestanti, ai minorenni e alle famiglie
 confrontati con situazioni di disagio o crisi;
@@ -80,9 +80,9 @@ h) concede le autorizzazioni ai sensi delle norme federali in materia di affilia
 4Il Consiglio di Stato esercita le competenze che non siano espressamente conferite ad altre
 autorità, in particolare:
 a) applica la legislazione federale in materia;
-b) definisce l’ammontare della spesa di collocamento rimborsata ai sensi degli art. 47a segg.
-della legge sugli assegni di famiglia dell’11 giugno 1996 (LAF) per la cura del figlio durante
-l’esercizio di un’attività lucrativa;
+b) definisce l’ammontare della spesa di collocamento rimborsata ai sensi degli art. 47a segg. della
+legge sugli assegni di famiglia dell’11 giugno 1996 (LAF) per la cura del figlio durante l’esercizio
+di un’attività lucrativa;
 c) vigila sulla corretta applicazione della presente legge.
 B. Comuni
 1I Comuni possono sostenere, con prestazioni finanziarie o in natura, le attività di
@@ -90,8 +90,7 @@ Art. 4
 sostegno alle famiglie riconosciute ai sensi del capitolo I, riservato l’art. 10. In questo caso essi
 beneficiano delle misure di incentivo nei limiti previsti dall’art. 30 cpv. 3 e 4.
 2I Comuni partecipano ai costi di gestione dei provvedimenti di protezione dei minorenni ai sensi
-dell’art. 20 cpv. 1 lett. b) e ai costi del singolo collocamento ai sensi dell’art. 32 della presente
-legge.
+dell’art. 20 cpv. 1 lett. b) e ai costi del singolo collocamento ai sensi dell’art. 32 della presente legge.
 C. Osservatorio cantonale della politica familiare
 I. Istituzione e compiti
 1Il Consiglio di Stato istituisce l’Osservatorio cantonale della politica familiare.
@@ -101,10 +100,10 @@ di Stato nelle questioni concernenti le famiglie e la politica familiare, in par
 a) studia l’evoluzione delle strutture familiari e dei suoi bisogni nel territorio cantonale;
 b) valuta gli esiti delle misure di politica familiare della presente e di altre leggi cantonali.
 II. Composizione
-1Il Consiglio di Stato nomina i membri dell’Osservatorio cantonale della politica
+1Il Consiglio di Stato nomina i membri dell’Osservatorio cantonale della politica familiare.
 Art. 6
-familiare. Esso è composto da rappresentanti di tutti i Dipartimenti, dei Comuni e degli enti privati
-che operano nel settore del sostegno e della protezione delle famiglie.
+Esso è composto da rappresentanti di tutti i Dipartimenti, dei Comuni e degli enti privati che operano
+nel settore del sostegno e della protezione delle famiglie.
 2Per l’esecuzione dei compiti l’Osservatorio cantonale della politica familiare si avvale dell’unità
 amministrativa competente all’applicazione della presente legge.
 3L’Osservatorio cantonale della politica familiare può valersi di consulenti esterni designati ad hoc
@@ -127,8 +126,8 @@ tutto l’anno civile che coprono cumulativamente tutti i momenti della giornata
 dell’orario e del periodo scolastico e che si indirizzano prevalentemente a minorenni di età
 inferiore ai 15 anni.
 2Queste attività sono di regola finalizzate a sostenere i genitori nel conciliare famiglia e lavoro o
-formazione; in casi particolari possono essere finalizzate al perseguimento di altri scopi di
-carattere sociale.4
+formazione; in casi particolari possono essere finalizzate al perseguimento di altri scopi di carattere
+sociale.4
 
 Lett. abrogata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
 Lett. modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
@@ -139,9 +138,9 @@ Lett. modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
 2
 
 874.100
-3Restano riservate le attività promosse dai servizi educativi e organizzativi previsti dalla
-legislazione scolastica e le colonie di vacanza ai sensi della Legge sul promovimento e il
-coordinamento delle colonie di vacanza.
+3Restano riservate le attività promosse dai servizi educativi e organizzativi previsti dalla legislazione
+scolastica e le colonie di vacanza ai sensi della Legge sul promovimento e il coordinamento delle
+colonie di vacanza.
 
 II. Obbligo di autorizzazione e informazione
 (art. 12 e 13 OAMin)
@@ -163,17 +162,17 @@ famiglie, indirizzate prevalentemente a minorenni di età inferiore ai 12 anni e
 la partecipazione delle famiglie e a rispondere ai bisogni relazionali delle stesse.
 C. Consulenza sanitaria e sociale
 Art. 10
-Le gestanti e i genitori ricevono per sé e per i bambini in età prescolastica la
-consulenza sociale e sanitaria gratuita presso i Servizi di assistenza e cura a domicilio riconosciuti
-dallo Stato in base alla Legge sull’assistenza e cura a domicilio del 16 dicembre 1997.
+Le gestanti e i genitori ricevono per sé e per i bambini in età prescolastica la consulenza
+sociale e sanitaria gratuita presso i Servizi di assistenza e cura a domicilio riconosciuti dallo Stato
+in base alla Legge sull’assistenza e cura a domicilio del 16 dicembre 1997.
 D. Sussidiamento
 I. Requisiti
 1Al fine di garantire un regolare svolgimento e un’efficace realizzazione delle attività ai
 Art. 11
 sensi degli art. 7 e 9 il Cantone può concedere sussidi.
 2Possono beneficiare dei sussidi per l’organizzazione delle attività ai sensi dell’art. 7 cpv. 1 lett. a)
-e c) gli enti pubblici o privati senza scopo di lucro che assicurano un’apertura regolare durante
-tutto l’anno civile e dispongono:
+e c) gli enti pubblici o privati senza scopo di lucro che assicurano un’apertura regolare durante tutto
+l’anno civile e dispongono:
 a) di mezzi propri e/o
 b) di ricavi dalle attività svolte e/o
 c) di altri contributi di enti pubblici o privati
@@ -198,14 +197,14 @@ famiglie e alla scuola ai sensi dell’art. 7 e delle attività di incontro, soc
 ai sensi dell’art. 9 consiste in un contributo fisso stabilito annualmente a preventivo.
 2. Ammontare
 Art. 145 1Il contributo fisso per le attività di accoglienza complementari alla famiglia e alla scuola
-ai sensi dell’art. 7 ammonta al massimo ai 2/3 dei costi complessivi riconosciuti relativi alle spese
+ai sensi dell’art. 7 ammonta al massimo ai 2/3 dei costi complessivi riconosciuti relativi alle spese di
 5
 
 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 446.
 3
 
 874.100
-di formazione, di aggiornamento e di supervisione, del materiale didattico e ai salari del personale
+formazione, di aggiornamento e di supervisione, del materiale didattico e ai salari del personale
 educativo e delle famiglie diurne.6
 2Il contributo fisso per le attività di cui all’art. 9 ammonta al massimo al 75% dei costi di esercizio
 riconosciuti.
@@ -215,10 +214,10 @@ contributi volti a contenere l’onere finanziario (retta) a loro carico.
 Capitolo II
 Provvedimenti di protezione
 A. Principi generali
-1L’intervento dello Stato nella sfera privata e familiare avviene su richiesta della
+1L’intervento dello Stato nella sfera privata e familiare avviene su richiesta della famiglia,
 Art. 15
-famiglia, su segnalazione di terzi previo consenso del titolare dell’autorità parentale, o su
-decisione dell’autorità tutoria o giudiziaria.
+su segnalazione di terzi previo consenso del titolare dell’autorità parentale, o su decisione
+dell’autorità tutoria o giudiziaria.
 2Lo Stato assicura le necessarie misure di protezione quando la salute, lo sviluppo fisico, psichico
 o sociale del minorenne è minacciato.
 3Ogni intervento avviene nell’interesse superiore del minorenne.
@@ -233,11 +232,11 @@ b) la valutazione socio-familiare richiesta dalle autorità tutorie o giudiziari
 c) le prestazioni di consulenza, mediazione e sostegno sociale;
 d) l’attivazione e il coordinamento delle risorse necessarie a fronteggiare i bisogni specifici delle
 famiglie;
-e) la preparazione, l’esecuzione e la verifica degli affidamenti di minorenni fuori dal loro
-ambiente familiare ai sensi dell’art. 20 della presente legge nel rispetto delle competenze
-della famiglia o dell’autorità collocante;
-f) la ricostituzione delle condizioni di accoglienza delle famiglie per i loro figli minorenni affidati
-ad altre famiglie o a centri educativi.
+e) la preparazione, l’esecuzione e la verifica degli affidamenti di minorenni fuori dal loro ambiente
+familiare ai sensi dell’art. 20 della presente legge nel rispetto delle competenze della famiglia o
+dell’autorità collocante;
+f) la ricostituzione delle condizioni di accoglienza delle famiglie per i loro figli minorenni affidati ad
+altre famiglie o a centri educativi.
 2Le prestazioni sopra elencate (cpv. 1 lett. a-f) sono gratuite.
 II. Segnalazione
 Art. 17
@@ -255,9 +254,9 @@ ambientale e all’aiuto ai genitori nella presa a carico dei figli;
 b) al mantenimento delle relazioni personali tra figli minorenni e genitori.
 D. Accoglienza delle famiglie
 Art. 19
-Sono prestazioni di accoglienza delle famiglie quelle organizzate da enti pubblici o
-privati senza scopo di lucro che ospitano famiglie o membri di famiglie i quali necessitano di
-protezione in strutture adeguate al bisogno.
+Sono prestazioni di accoglienza delle famiglie quelle organizzate da enti pubblici o privati
+senza scopo di lucro che ospitano famiglie o membri di famiglie i quali necessitano di protezione in
+strutture adeguate al bisogno.
 E. Affidamento di minorenni presso terzi
 I. Definizione
 1Sono affidamenti di minorenni presso terzi i collocamenti:
@@ -282,17 +281,17 @@ II. Sussidiarietà
 Art. 21
 garantire il suo sviluppo e benessere. Le condizioni di indigenza dei genitori non costituiscono
 motivo per un affidamento.
-2Se le condizioni di affidamento sono adempiute, lo stesso avviene prioritariamente presso
-famiglie affidatarie.
+2Se le condizioni di affidamento sono adempiute, lo stesso avviene prioritariamente presso famiglie
+affidatarie.
 3L’affidamento in centri educativi è possibile in mancanza di valide alternative presso famiglie
 affidatarie o nel caso in cui siano necessarie cure e prestazioni educative specialistiche altrimenti
 non assicurabili tramite affidamento familiare.
 4In caso di comprovata necessità l’affidamento può continuare fino ai 20 anni compiuti.
 III. Accoglienza
 1. Obbligo di autorizzazione
-1Il Consiglio di Stato è l’autorità competente per l’obbligo di autorizzazione ai sensi
+1Il Consiglio di Stato è l’autorità competente per l’obbligo di autorizzazione ai sensi della
 Art. 22
-della legislazione federale.
+legislazione federale.
 2I minorenni possono essere accolti soltanto dopo il rilascio dell’autorizzazione.
 3Il Regolamento stabilisce i requisiti e la procedura per l’ottenimento della autorizzazione.
 2. Progetto educativo
@@ -315,6 +314,13 @@ b) il sussidiamento di iniziative di terzi riconosciute in base all’art. 26.
 2Al fine di garantire un’adeguata risposta ai differenti bisogni e un’equa distribuzione dei servizi
 pubblici o privati sul territorio, il Consiglio di Stato rileva i bisogni esistenti e fissa l’ordine di priorità
 degli interventi da sostenere.
+Iter. Rispetto del contratto collettivo di lavoro
+Art. 25b8 La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego
+non sono disciplinati da normative di diritto pubblico, è subordinata alla verifica del rispetto delle
+condizioni di lavoro usuali del settore da comprovare tramite l’attestazione di adesione a un contratto
+collettivo di lavoro (CCL) o, nel caso in cui l’istituto non ne avesse sottoscritto uno, la certificazione
+emanata dalla commissione paritetica del settore che, come da mandato conferito dal Consiglio di
+Stato, attesti la conformità dei contratti individuali.
 II. Riconoscimento
 Art. 26
 Il Cantone può riconoscere enti pubblici o privati senza scopo di lucro che erogano
@@ -322,51 +328,52 @@ prestazioni ai sensi degli art. 18, 19 e 20 cpv. 1 lett. b) e che soddisfano in 
 condizioni:
 a) sono in possesso, laddove necessaria, dell’autorizzazione ai sensi dell’OAMin;
 b) rispondono ad un bisogno ai sensi dell’art. 25 cpv. 2;
-c) garantiscono prestazioni di qualità e di economicità;
-d) si impegnano, limitatamente ai provvedimenti degli art. 19 e 20 cpv. 1 lett. b), ad accogliere
-famiglie e/o minorenni per i quali si rende necessario un provvedimento di protezione.
-III. Sussidi per la costruzione
-1Il Cantone può concedere, a enti pubblici o privati riconosciuti ai sensi degli art. 19 e
-Art. 27
-20 cpv. 1 lett. b), sussidi per l’acquisto, la costruzione, l’ampliamento e la ristrutturazione fino ad
-un massimo del 50% delle spese riconosciute.
-2I sussidi sono commisurati:
 7
+8
 
 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 709.
+Art. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 106.
 5
 
 874.100
-a)
-b)
 c)
+d)
 
-al profilo dell’ente;
-alla sua situazione finanziaria;
-all’importanza che la sua attività riveste per l’applicazione della presente legge.
+garantiscono prestazioni di qualità e di economicità;
+si impegnano, limitatamente ai provvedimenti degli art. 19 e 20 cpv. 1 lett. b), ad accogliere
+famiglie e/o minorenni per i quali si rende necessario un provvedimento di protezione.
 
+III. Sussidi per la costruzione
+1Il Cantone può concedere, a enti pubblici o privati riconosciuti ai sensi degli art. 19 e 20
+Art. 27
+cpv. 1 lett. b), sussidi per l’acquisto, la costruzione, l’ampliamento e la ristrutturazione fino ad un
+massimo del 50% delle spese riconosciute.
+2I sussidi sono commisurati:
+a) al profilo dell’ente;
+b) alla sua situazione finanziaria;
+c) all’importanza che la sua attività riveste per l’applicazione della presente legge.
 IV. Sussidi per l’esercizio e l’acquisto
 di arredamento, di attrezzature e simili
 1. Prestazioni di servizio educativo,
 accoglienza di famiglie
-Art. 288 1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a
-svolgere una prestazione prevista dagli art. 18 e 19 è assicurato da tutte le entrate d’esercizio, dai
-contributi delle famiglie e dal contributo globale dello Stato.
+Art. 289 1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a svolgere
+una prestazione prevista dagli art. 18 e 19 è assicurato da tutte le entrate d’esercizio, dai contributi
+delle famiglie e dal contributo globale dello Stato.
 2Il contributo globale dello Stato è calcolato annualmente dal Consiglio di Stato sulla base dei
 compiti attribuiti all’ente sussidiato mediante contratto di prestazione, della relativa attività e nel
 rispetto delle disposizioni legali.
 3Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
-4Qualora l’ente sussidiato svolgesse solo parzialmente le attività previste agli art. 18 e 19
-l’intervento finanziario del Cantone sarà accordato parzialmente.
+4Qualora l’ente sussidiato svolgesse solo parzialmente le attività previste agli art. 18 e 19 l’intervento
+finanziario del Cantone sarà accordato parzialmente.
 2. Affidamento di minorenni presso centri educativi
 a) Principio
-1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a
+1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a svolgere
 Art. 29
-svolgere una prestazione prevista dall’art. 20 cpv. 1 lett. b) è assicurato da tutte le entrate
-d’esercizio, dai contributi delle famiglie e dal contributo globale composto dalla partecipazione
-dello Stato da una parte e da quella dei Comuni.
-2In casi particolari, i contributi delle famiglie possono essere anticipati dallo Stato, che può
-esercitare eventuali regressi.
+una prestazione prevista dall’art. 20 cpv. 1 lett. b) è assicurato da tutte le entrate d’esercizio, dai
+contributi delle famiglie e dal contributo globale composto dalla partecipazione dello Stato da una
+parte e da quella dei Comuni.
+2In casi particolari, i contributi delle famiglie possono essere anticipati dallo Stato, che può esercitare
+eventuali regressi.
 3Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti all’ente sussidiato
 mediante contratto di prestazione, della relativa attività e nel rispetto delle disposizioni legali.
 4Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
@@ -377,30 +384,21 @@ competenza del Consiglio di Stato.
 7Le ulteriori modalità di pagamento, incluse quelle relative al versamento di acconti, sono stabilite
 dal regolamento.
 b) Ripartizione del contributo globale
-1I Comuni si assumono complessivamente 1/3 della somma dei contributi globali
+1I Comuni si assumono complessivamente 1/3 della somma dei contributi globali erogati
 Art. 30
-erogati agli enti riconosciuti in base all’art. 20 cpv. 1 lett. b) e ai costi del singolo collocamento ai
-sensi dell’art. 32.
+agli enti riconosciuti in base all’art. 20 cpv. 1 lett. b) e ai costi del singolo collocamento ai sensi
+dell’art. 32.
 2La quota è assunta dai Comuni nella misura corrispondente ad una percentuale uniforme del loro
 gettito d’imposta cantonale.
-3Il singolo Comune può beneficiare di uno sconto fino al massimo del 50% sulla somma
-complessiva del contributo in base al cpv. 2, se partecipa ai costi di esercizio delle attività di
-sostegno alle famiglie o partecipa al contenimento dell’onere finanziario (retta) a carico dei genitori
-per l’affidamento del figlio a servizi o strutture riconosciute ai sensi dell’art. 7 e se garantisce un
-accesso a questi servizi equo, differenziato e alla portata di tutti, e fino al massimo del 25% per le
-attività ai sensi dell’art. 9.9
+3Il singolo Comune può beneficiare di uno sconto fino al massimo del 50% sulla somma complessiva
+del contributo in base al cpv. 2, se partecipa ai costi di esercizio delle attività di sostegno alle famiglie
+o partecipa al contenimento dell’onere finanziario (retta) a carico dei genitori per l’affidamento del
+figlio a servizi o strutture riconosciute ai sensi dell’art. 7 e se garantisce un accesso a questi servizi
+equo, differenziato e alla portata di tutti, e fino al massimo del 25% per le attività ai sensi dell’art.
+9.10
 4Lo sconto complessivo non può superare il 50% del contributo dovuto in base al cpv. 2.
-5Il rimanente viene assunto dal Cantone.
-6Le ulteriori modalità sono stabilite dal Regolamento.
-c) Determinazione del contributo globale
-Art. 31
-Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
-seguenti entrate:
-a) contributi corrisposti dalle famiglie o sussidiariamente dal Cantone in applicazione della
-presente legge;
-
-8
 9
+10
 
 6
 
@@ -408,14 +406,19 @@ Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
 Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 218.
 
 874.100
-b)
-c)
-d)
+5Il rimanente viene assunto dal Cantone.
+6Le ulteriori modalità sono stabilite dal Regolamento.
 
-prestazioni assicurative particolari previste dalla legge federale del 19 giugno 1959 su
+c) Determinazione del contributo globale
+Art. 31
+Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
+seguenti entrate:
+a) contributi corrisposti dalle famiglie o sussidiariamente dal Cantone in applicazione della
+presente legge;
+b) prestazioni assicurative particolari previste dalla legge federale del 19 giugno 1959 su
 l'assicurazione per l’invalidità (LAI);
-eventuali sussidi federali e cantonali;
-ogni altro ricavo stabilito dal Regolamento.
+c) eventuali sussidi federali e cantonali;
+d) ogni altro ricavo stabilito dal Regolamento.
 
 V. Affidamenti di minorenni in
 centri educativi non riconosciuti
@@ -434,12 +437,12 @@ sull’insieme delle attività e delle prestazioni di sostegno alle famiglie e p
 a) mettere a disposizione la documentazione completa e aggiornata;
 b) assicurare al richiedente la capacità di potersi orientare tra le differenti risorse disponibili sul
 territorio e di potere scegliere autonomamente;
-c) indirizzare il richiedente in caso di bisogno e con il suo consenso verso servizi pubblici o
-privati specifici.
+c) indirizzare il richiedente in caso di bisogno e con il suo consenso verso servizi pubblici o privati
+specifici.
 B. Prevenzione e sensibilizzazione
 Art. 34
-Sono progetti di prevenzione e sensibilizzazione quelli realizzati da enti pubblici o
-privati riconosciuti, finalizzati a favorire il benessere delle famiglie e intesi a:
+Sono progetti di prevenzione e sensibilizzazione quelli realizzati da enti pubblici o privati
+riconosciuti, finalizzati a favorire il benessere delle famiglie e intesi a:
 a) promuovere e rafforzare la responsabilità e le capacità delle famiglie e dei suoi singoli membri
 a far fronte alle situazioni critiche;
 b) identificare e a ridurre i fattori di pericolo, in particolare dello sviluppo fisico, psichico o sociale
@@ -453,30 +456,29 @@ a) progetti extracurricolari di formazione finalizzati ad accrescere le competen
 b) progetti extracurricolari di formazione e di aggiornamento per la conduzione delle attività di
 sostegno e di protezione di cui al capitolo I e II;
 c) progetti di ricerca e di approfondimento riconosciuti sulla condizione familiare e dei minorenni
-che rientrano nel piano delle priorità definito dall’Osservatorio cantonale della politica
-familiare.
+che rientrano nel piano delle priorità definito dall’Osservatorio cantonale della politica familiare.
 2Sono escluse le prestazioni di formazione e ricerca organizzate da enti pubblici o privati in base
 alla legislazione scolastica.
 D. Aiuto alle famiglie
 Art. 36
 Sono progetti di aiuto alle famiglie quelli organizzati da enti pubblici o privati riconosciuti
-e finalizzati all’assistenza delle famiglie in difficoltà nello svolgimento della loro funzione e nella
-cura dei figli.
+e finalizzati all’assistenza delle famiglie in difficoltà nello svolgimento della loro funzione e nella cura
+dei figli.
 E. Sussidiamento
 I. In generale
+7
+
+874.100
 Art. 37
 Il Cantone promuove e sostiene i provvedimenti di cui al capitolo III con:
 a) iniziative proprie;
 b) il sussidiamento di iniziative di terzi.
 II. Prevenzione, sensibilizzazione,
 formazione e ricerca
-7
-
-874.100
-1Il Cantone può sussidiare i progetti di cui agli art. 34 e 35 della legge presentati e
+1Il Cantone può sussidiare i progetti di cui agli art. 34 e 35 della legge presentati e gestiti
 Art. 38
-gestiti da enti pubblici o privati senza scopo di lucro tramite un contributo fisso stabilito
-annualmente dal Consiglio di Stato.
+da enti pubblici o privati senza scopo di lucro tramite un contributo fisso stabilito annualmente dal
+Consiglio di Stato.
 2Il contributo fisso non può superare il 75% delle spese riconosciute.
 3Il regolamento stabilisce i requisiti e la procedura per l’ottenimento del sussidio.
 
@@ -491,7 +493,7 @@ c) soddisfano criteri di qualità;
 d) svolgono un’attività che si rivolge all’intero territorio cantonale.
 2. Sussidi per l’esercizio e per l’acquisto
 di arredamento e attrezzature
-Art. 4010 1Il finanziamento delle spese di esercizio e di quelle relative all’acquisto di arredamento
+Art. 4011 1Il finanziamento delle spese di esercizio e di quelle relative all’acquisto di arredamento
 e di attrezzature è assicurato da tutte le entrate d’esercizio e dal contributo dello Stato.
 2Se l’ente riconosciuto fornisce prestazioni quantificabili il sussidio corrisponde a un contributo
 globale calcolato annualmente dal Consiglio di Stato sulla base dei compiti attribuiti all’ente
@@ -499,8 +501,7 @@ sussidiato mediante contratto di prestazione e della relativa attività. Il cont
 rimane acquisito all’ente; esso viene versato a rate.
 3Negli altri casi il sussidio consiste in un contributo fisso stabilito annualmente a preventivo dal
 Consiglio di Stato.
-4Il contributo globale, rispettivamente il contributo fisso non può superare il 75% dei costi di
-gestione.
+4Il contributo globale, rispettivamente il contributo fisso non può superare il 75% dei costi di gestione.
 TITOLO IV
 Disposizioni comuni relative al sussidiamento
 A. Verifica dei bilanci e dei preventivi
@@ -508,8 +509,8 @@ A. Verifica dei bilanci e dei preventivi
 Art. 41
 presente legge devono sottoporre ogni anno al Consiglio di Stato i conti d’esercizio, i bilanci
 patrimoniali e il preventivo di esercizio dell’anno successivo.
-2Il Consiglio di Stato definisce le modalità e la documentazione richiesta e può ordinare le
-opportune verifiche e revisioni e dare istruzioni contabili.
+2Il Consiglio di Stato definisce le modalità e la documentazione richiesta e può ordinare le opportune
+verifiche e revisioni e dare istruzioni contabili.
 B. Esclusione del cumulo con altri sussidi
 Art. 42
 È escluso il cumulo con sussidi fondati su altre leggi cantonali.
@@ -521,22 +522,22 @@ TITOLO V
 Rimedi di diritto
 A. Ricorsi
 I. Consiglio di Stato
-1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.11
+1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.12
 Art. 44
-2Salvo diversa disposizione contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale
-cantonale amministrativo.
-3La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre
-2013.12
-Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
-12 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
-10
 11
+12
 
 8
 
+Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
+
 874.100
-4…13
+2Salvo diversa disposizione contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale
+
+cantonale amministrativo.
+3La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.13
+4…14
 
 II. Tribunale di appello
 1Contro le decisioni del Consiglio di Stato in materia di autorizzazione ad accogliere
@@ -544,8 +545,7 @@ Art. 45
 minorenni in affidamento famigliare e all’apertura e alla gestione di istituti ai sensi dell’OAMin così
 come contro le decisioni di revoca di queste autorizzazioni è dato ricorso alla Camera civile del
 Tribunale di appello.
-2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre
-2013.14
+2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.15
 TITOLO VI
 Norme transitorie e finali
 A. Disposizioni abrogative
@@ -555,74 +555,72 @@ dell’adolescenza del 15 gennaio 1963 è abrogata.
 B. Disposizioni transitorie
 Sussidiamento
 I. Nidi dell’infanzia
-1Il sussidio per le spese di esercizio dei nidi dell’infanzia attualmente riconosciuti in
+1Il sussidio per le spese di esercizio dei nidi dell’infanzia attualmente riconosciuti in base
 Art. 47
-base alla Legge per la protezione della maternità, dell’infanzia, della fanciullezza e
-dell’adolescenza (LMI) che svolgono un’attività ai sensi dell’art. 7 cpv. 1 lett. a) consiste, per i 3
-anni successivi all’entrata in vigore della presente legge, in un contributo fisso scalare rispetto al
-costo medio per giornata di presenza al momento dell’entrata in vigore della presente legge.
+alla Legge per la protezione della maternità, dell’infanzia, della fanciullezza e dell’adolescenza (LMI)
+che svolgono un’attività ai sensi dell’art. 7 cpv. 1 lett. a) consiste, per i 3 anni successivi all’entrata
+in vigore della presente legge, in un contributo fisso scalare rispetto al costo medio per giornata di
+presenza al momento dell’entrata in vigore della presente legge.
 2Esso è stabilito annualmente dal Consiglio di Stato.
 II. Provvedimenti di protezione e aiuto alle famiglie
 1Fino all’entrata in vigore dei contratti di prestazione ai sensi degli art. 28, 29 e 40 cpv.
 Art. 48
-1, 2 e 4 e del contributo fisso ai sensi dell’art. 40 cpv. 3 e 4, stabilita dal Consiglio di Stato, i
-sussidi ai costi di esercizio per i provvedimenti di cui agli art. 18, 19, 20 cpv. 1 lett. b) e 36
-vengono erogati in base alle seguenti disposizioni:
+1, 2 e 4 e del contributo fisso ai sensi dell’art. 40 cpv. 3 e 4, stabilita dal Consiglio di Stato, i sussidi
+ai costi di esercizio per i provvedimenti di cui agli art. 18, 19, 20 cpv. 1 lett. b) e 36 vengono erogati
+in base alle seguenti disposizioni:
 A) Sussidi per l’esercizio a progetti di aiuto ai genitori
 Il sussidio per le spese di esercizio e di quelle relative acquisto di arredamento e attrezzature
 degli enti che realizzano progetti ai sensi dell’art. 36, a copertura del disavanzo d’esercizio
-annuale fino ad un massimo del 75% dei costi di gestione, sono concessi dal Consiglio di
-Stato.
+annuale fino ad un massimo del 75% dei costi di gestione, sono concessi dal Consiglio di Stato.
 B) Sussidi per l’esercizio dei provvedimenti ai sensi degli art. 18, 19, 20 cpv. 1 lett. b)
-(1) Le spese di esercizio degli enti pubblici o privati riconosciuti dallo Stato che offrono
-prestazioni ai sensi degli art. 18, 19, 20 cpv. 1 lett. b) della presente legge, sono assunte dal
-Cantone con le riserve previste al secondo, al terzo e al quarto capoverso.
-(2) I Comuni si assumono complessivamente 1/3 della somma del contributo complessivo
-erogato dal Cantone per gli affidamenti di minorenni presso i centri educativi riconosciuti ai
-sensi dell’art. 20 cpv. 1 lett. b) e 27 e per i singoli collocamenti in centri non riconosciuti ai
-sensi dell’art. 32 nella misura corrispondente ad una percentuale uniforme del loro gettito di
-imposta cantonale.
+(1) Le spese di esercizio degli enti pubblici o privati riconosciuti dallo Stato che offrono prestazioni
+ai sensi degli art. 18, 19, 20 cpv. 1 lett. b) della presente legge, sono assunte dal Cantone con
+le riserve previste al secondo, al terzo e al quarto capoverso.
+(2) I Comuni si assumono complessivamente 1/3 della somma del contributo complessivo erogato
+dal Cantone per gli affidamenti di minorenni presso i centri educativi riconosciuti ai sensi dell’art.
+20 cpv. 1 lett. b) e 27 e per i singoli collocamenti in centri non riconosciuti ai sensi dell’art. 32
+nella misura corrispondente ad una percentuale uniforme del loro gettito di imposta cantonale.
 (3) Dall’intervento finanziario del Cantone sono dedotti:
 a) la partecipazione dei Comuni di cui al cpv. 2;
 b) la partecipazione delle famiglie o sussidiariamente del Cantone in applicazione della legge
-sull’assistenza sociale dell’8 marzo 1971, limitatamente alla retta nell’ammontare che
-verrà stabilito annualmente dal Dipartimento;
+sull’assistenza sociale dell’8 marzo 1971, limitatamente alla retta nell’ammontare che verrà
+stabilito annualmente dal Dipartimento;
 c) i sussidi prescritti dalla legislazione federale e cantonale, con particolare riferimento alla
 legge sull’assicurazione invalidità del 19 giugno 1959, alla legge federale sulle prestazioni
 della Confederazione nel campo delle pene e delle misure del 5 ottobre 1967 e alla legge
 cantonale sulla scuola del 1° febbraio 1990;
 d) i redditi del patrimonio;
-e) una quota parte delle elargizioni e donazioni di enti pubblici o di enti privati nell’importo
-che verrà stabilito annualmente dal Dipartimento tenuto conto delle necessità dell’istituto di
+e) una quota parte delle elargizioni e donazioni di enti pubblici o di enti privati nell’importo che
+verrà stabilito annualmente dal Dipartimento tenuto conto delle necessità dell’istituto di
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+15 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
 13
 14
 
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
 9
 
 874.100
 costituire una riserva finanziaria per nuove costruzioni o lavori di ammodernamento o
 ampliamento dei fabbricati e acquisto di attrezzature ed arredamenti.
 (4) Qualora gli enti pubblici o privati riconosciuti dallo Stato svolgessero solo parzialmente le
-prestazioni di cui agli art. 18, 19 e 20 cpv. 1 lett. b) della presente legge, l’intervento
-finanziario del Cantone sarà accordato parzialmente.
-2Nel frattempo il Consiglio di Stato è autorizzato a sperimentare l’utilizzo dello strumento dei
-contratti prestazione con enti pilota volontari.
-3Quali criteri per limitare i crediti fino all’entrata in vigore dei contratti di prestazione ai sensi
-dell’art. 3 cpv. 2 del Decreto legislativo concernente la modifica del sistema di sussidiamento a
-enti, istituti, associazioni, fondazioni e aziende autonome, fanno stato il tasso di rincaro, il volume
-delle prestazioni, la qualità delle prestazioni, i criteri federali per le spese di vitto e alloggio, gli
-obblighi contrattuali e la scadenza delle misure di risparmio.
+prestazioni di cui agli art. 18, 19 e 20 cpv. 1 lett. b) della presente legge, l’intervento finanziario
+del Cantone sarà accordato parzialmente.
+2Nel frattempo il Consiglio di Stato è autorizzato a sperimentare l’utilizzo dello strumento dei contratti
+prestazione con enti pilota volontari.
+3Quali criteri per limitare i crediti fino all’entrata in vigore dei contratti di prestazione ai sensi dell’art.
+3 cpv. 2 del Decreto legislativo concernente la modifica del sistema di sussidiamento a enti, istituti,
+associazioni, fondazioni e aziende autonome, fanno stato il tasso di rincaro, il volume delle
+prestazioni, la qualità delle prestazioni, i criteri federali per le spese di vitto e alloggio, gli obblighi
+contrattuali e la scadenza delle misure di risparmio.
 C. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge viene
 Art. 49
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.15
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.16
+Pubblicat a nel BU 2004, 355.
 
-Pubblicata nel BU 2004, 355.
-
-15 Gli art. 3 cpv. 3 lett. g); 7 cpv. 1 lett. a) e cpv. 2 e 3; 11 cpv. 1 e 2; 13; 14 cpv. 1 e 3; 41-44 sono entrati
+16 Gli art. 3 cpv. 3 lett. g); 7 cpv. 1 lett. a) e cpv. 2 e 3; 11 cpv. 1 e 2; 13; 14 cpv. 1 e 3; 41-44 sono entrati
 anticipatamente in vigore il 1° dicembre 2004 - BU 2004, 364, limitatamente al sussidio per le spese di
 esercizio dei nidi dell’infanzia ai sensi dell’art. 7 cpv. 1 lett. a) erogato a partire dal 2005.
 
