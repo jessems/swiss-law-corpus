@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.5"
 title: "Verordnung über das automatisierte Strafregister"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/331.5-079.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/331.5-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22857"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,36 +22,36 @@ beschliesst:
 
 # I. Kantonale Koordinationsstelle
 
-###### § 1 Unterstellung
+###### § 1[^4] Unterstellung
 
-Das Amt für Justizvollzug betreibt die kantonale Koordinationsstelle für das automatisierte Strafregister gemäss Art. 360<sup>bis</sup> des Strafgesetzbuches[^2].
+Das für Justizvollzug und Wiedereingliederung zuständige Amt betreibt die kantonale Koordinationsstelle für das automatisierte Strafregister gemäss Art. 360<sup>bis</sup> des Strafgesetzbuchs[^2].
 
 ###### § 2 Aufgaben
 
-<sup>1</sup> Die kantonale Koordinationsstelle[^4]
+<sup>1</sup> Die kantonale Koordinationsstelle[^5]
 
 - a. erfüllt die Aufgaben gemäss Art. 6 Abs. 1 der Verordnung des Bundesrates über das automatisierte Strafregister (Bundesverordnung)[^3],
-- b. trägt die Entscheide des Amtes für Justizvollzug im automatisierten Strafregister ein und nimmt für dieses die Abfragen vor,
+- b. [^4] trägt die Entscheide des für Justizvollzug und Wiedereingliederung zuständigen Amts im automatisierten Strafregister ein und nimmt für dieses die Abfragen vor,
 - c. erstellt Auszüge aus dem automatisierten Strafregister für die Kindes- und Erwachsenenschutzbehörden in Fällen des Kindes- und Erwachsenenschutzes und für die fürsorgerische Unterbringung,
 - d. nimmt für die Statthalter und die dazu berechtigten Verwaltungsbehörden die Eintragungen im automatisierten Strafregister vor und erstellt die von diesen angeforderten Auszüge aus dem Register.
 
-<sup>2</sup> Die kantonale Koordinationsstelle kann auch für kantonale Stellen, die zum direkten Verkehr mit dem automatisierten Strafregister berechtigt sind, gegen Vergütung des Aufwandes Abfragen und Eintragungen vornehmen.[^5]
+<sup>2</sup> Die kantonale Koordinationsstelle kann auch für kantonale Stellen, die zum direkten Verkehr mit dem automatisierten Strafregister berechtigt sind, gegen Vergütung des Aufwandes Abfragen und Eintragungen vornehmen.[^6]
 
 # II. Verkehr mit dem automatisierten Strafregister
 
 ###### § 3 Grundsatz
 
-<sup>1</sup> Die Gerichte, die Staatsanwaltschaften und die Jugendanwaltschaften tragen Verurteilungen und nachträgliche Entscheide selbst im automatisierten Strafregister ein und nehmen Abfragen im Rahmen von Strafverfahren selbst vor.[^6]
+<sup>1</sup> Die Gerichte, die Staatsanwaltschaften und die Jugendanwaltschaften tragen Verurteilungen und nachträgliche Entscheide selbst im automatisierten Strafregister ein und nehmen Abfragen im Rahmen von Strafverfahren selbst vor.[^7]
 
-<sup>2</sup> Die Gerichte nehmen in Fällen des Kindes- und Erwachsenenschutzes und solchen der fürsorgerischen Unterbringung Abfragen im automatisierten Strafregister selbst vor.[^4]
+<sup>2</sup> Die Gerichte nehmen in Fällen des Kindes- und Erwachsenenschutzes und solchen der fürsorgerischen Unterbringung Abfragen im automatisierten Strafregister selbst vor.[^5]
 
-<sup>3</sup> Die Kantonspolizei, das kantonale Migrationsamt, die Abteilung Bürgerrecht des Gemeindeamtes und das Strassenverkehrsamt nehmen Abfragen im automatisierten Strafregister selbst vor, wenn sie Aufgaben gemäss Art. 359 Abs. 2 lit. d, e, f, g und h des Strafgesetzbuches[^2] zu erfüllen haben.[^7]
+<sup>3</sup> Die Kantonspolizei, das kantonale Migrationsamt, die Abteilung Bürgerrecht des Gemeindeamtes und das Strassenverkehrsamt nehmen Abfragen im automatisierten Strafregister selbst vor, wenn sie Aufgaben gemäss Art. 359 Abs. 2 lit. d, e, f, g und h des Strafgesetzbuches[^2] zu erfüllen haben.[^8]
 
-###### § 4[^6] Sonderfälle
+###### § 4[^7] Sonderfälle
 
 Die Direktion der Justiz und des Innern bezeichnet die Staatsanwaltschaften und Jugendanwaltschaften sowie nach Anhörung des Obergerichts die Gerichte mit geringer Fallzahl, für die Eintragungen und Abfragen im automatisierten Strafregister von der kantonalen Koordinationsstelle vorgenommen werden.
 
-###### § 5[^6] Einschränkungen der Eintragsberechtigung
+###### § 5[^7] Einschränkungen der Eintragsberechtigung
 
 Bei jedem Gericht, jeder Staatsanwaltschaft und jeder Jugendanwaltschaft trägt eine zentrale Stelle Verurteilungen und nachträgliche Entscheide im automatisierten Strafregister ein. Das Obergericht bzw. die Direktion der Justiz und des Innern erlassen die in diesem Zusammenhang erforderlichen Weisungen. Sie können eine Stelle mit den Eintragungen für mehrere oder alle ihnen unterstehende Gerichte oder Behörden betrauen.
 
@@ -61,7 +61,7 @@ Bei jedem Gericht, jeder Staatsanwaltschaft und jeder Jugendanwaltschaft trägt 
 
 <sup>1</sup> Die Gerichte und Amtsstellen, für die die kantonale Koordinationsstelle Eintragungen im automatisierten Strafregister vornimmt, übermitteln dieser alle gemäss Art. 9 der Bundesverordnung[^3] einzutragenden Entscheide mit den gemäss Art. 16 der Verordnung[^3] erforderlichen Angaben.
 
-<sup>2</sup> Die Direktion der Justiz und des Innern kann dafür die Verwendung der von der Koordinationsstelle zur Verfügung gestellten Formulare vorschreiben und generell oder für bestimmte Stellen die Übermittlung in elektronischer Form zulassen und die zu verwendenden Übermittlungsprotokolle vorschreiben. Auf diese Übermittlung ist die Informatiksicherheitsverordnung[^8] anwendbar.
+<sup>2</sup> Die Direktion der Justiz und des Innern kann dafür die Verwendung der von der Koordinationsstelle zur Verfügung gestellten Formulare vorschreiben und generell oder für bestimmte Stellen die Übermittlung in elektronischer Form zulassen und die zu verwendenden Übermittlungsprotokolle vorschreiben. Auf diese Übermittlung ist die Informatiksicherheitsverordnung[^9] anwendbar.
 
 ###### § 7 2. Frist
 
@@ -71,7 +71,7 @@ Die für die Eintragung im automatisierten Strafregister erforderlichen Mitteilu
 
 <sup>1</sup> Gerichte und Amtsstellen, für die die kantonale Koordinationsstelle Abfragen im automatisierten Strafregister vornimmt, übermitteln dieser die dafür erforderlichen Angaben schriftlich.
 
-<sup>2</sup> Die Direktion der Justiz und des Innern kann generell oder für bestimmte Stellen die Übermittlung in elektronischer Form zulassen und die zu verwendenden Übermittlungsprotokolle vorschreiben; auf diese Übermittlung ist die Informatiksicherheitsverordnung[^8] anwendbar.
+<sup>2</sup> Die Direktion der Justiz und des Innern kann generell oder für bestimmte Stellen die Übermittlung in elektronischer Form zulassen und die zu verwendenden Übermittlungsprotokolle vorschreiben; auf diese Übermittlung ist die Informatiksicherheitsverordnung[^9] anwendbar.
 
 # IV. Löschung militärischer und ausländischer Urteile
 
@@ -81,11 +81,11 @@ Das Obergericht ist für die Löschung ausländischer Urteile zuständig, die B�
 
 ###### § 10 Löschung von Eintragungen militärischer Urteile
 
-<sup>1</sup> Das Obergericht ordnet die Löschung militärischer Urteile im Strafregister gemäss Art. 32 Ziff. 4 des Militärstrafgesetzes[^9] an.
+<sup>1</sup> Das Obergericht ordnet die Löschung militärischer Urteile im Strafregister gemäss Art. 32 Ziff. 4 des Militärstrafgesetzes[^10] an.
 
-<sup>2</sup> Lehnt es die Löschung ab und betrachtet Entscheide im Sinn von Art. 32 Ziff. 3 des Militärstrafgesetzes[^9] als erforderlich, überweist es die Akten dem militärischen Gericht.
+<sup>2</sup> Lehnt es die Löschung ab und betrachtet Entscheide im Sinn von Art. 32 Ziff. 3 des Militärstrafgesetzes[^10] als erforderlich, überweist es die Akten dem militärischen Gericht.
 
-<sup>3</sup> ...[^10]
+<sup>3</sup> ...[^11]
 
 # V. Schlussbestimmungen
 
@@ -100,10 +100,11 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft. Die Verordnung über das kant
 [^1]: OS 56, 5.
 [^2]: SR 311.0.
 [^3]: SR 331.
-[^4]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 605; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^5]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 376). In Kraft seit 1. Januar 2004.
-[^6]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 469). In Kraft seit 1. Januar 2005.
-[^7]: Fassung gemäss RRB vom 14. Mai 2003 (OS 58, 108). In Kraft seit 1. Juni 2003.
-[^8]: LS 170.8.
-[^9]: SR 321.0.
-[^10]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 797; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^4]: Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 80; ABl 2020-02-21). In Kraft seit 1. April 2020.
+[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 605; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^6]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 376). In Kraft seit 1. Januar 2004.
+[^7]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 469). In Kraft seit 1. Januar 2005.
+[^8]: Fassung gemäss RRB vom 14. Mai 2003 (OS 58, 108). In Kraft seit 1. Juni 2003.
+[^9]: LS 170.8.
+[^10]: SR 321.0.
+[^11]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 797; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
