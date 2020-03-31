@@ -1,127 +1,64 @@
 ---
 jurisdiction: "ZH"
 number: "415.439.4"
-title: "Gebührenordnung für das Institut für Sozial- und Präventivmedizin der Universität Zürich"
+title: "Gebührenverordnung für das Zentrum für Reisemedizin am Institut für Epidemiologie, Biostatistik und Prävention der Universität Zürich"
 lang: "de"
-version: "1994-04-01"
-source: "https://www.lexfind.ch/tolv/130680/de"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/415.439.4-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23227"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gebührenordnung, Institut für Sozial- und Präventivmedizin
+Gebührenverordnung für das Zentrum für Reisemedizin am Institut für Epidemiologie, Biostatistik und Prävention der Universität Zürich
 
-415.439.4
+(vom 16. Dezember 2019)[^1][^2]
 
-Gebührenordnung
-für das Institut für Sozial- und Präventivmedizin
-der Universität Zürich
-(vom 23. März 1994)1
-Der Regierungsrat beschliesst:
-§ 1. Für die vom Institut für Sozial- und Präventivmedizin der
-Universität vorgenommenen Impfungen werden folgende Gebühren
-erhoben:
-Gelbfieber
-Fr. 55
-Cholera
-Fr. 40
-Diphtherie/Tetanus
-gratis / Fr. 202
-Polio-Schluckimpfung
-gratis / Fr. 102
-Polio Salk (zum Spritzen)
-gratis / Fr. 202
-Typhus (Vivotif)
-Fr. 20.90
-Meningitis
-Fr. 55
-Zeckenenzephalitis
-Fr. 50
-Japanische Enzephalitis
-Fr. 60
-Hepatitis B (Heprecomb)
-Fr. 60
-BCG (Tuberkulose)
-Fr. 17
-Tuberkulinprobe
-Fr. 17
-Masern
-gratis / Fr. 302
-Röteln
-gratis / Fr. 302
-MMR (Mumps + Masern + 43 Röteln)
-gratis / Fr. 402
-Tollwut (Berna)
-Fr. 50
-Globuman Hepatitis A
-2,5 ml
-Fr. 55
-2,5 ml
-Fr. 60
-3,5 ml
-Fr. 65
-3,5 ml
-Fr. 70
-4,5 ml
-Fr. 75
-4,5 ml
-Fr. 80
-5,5 ml
-Fr. 85
-Havrix (Hepatitis A) 1440
-Fr. 75
-Havrix (Hepatitis A) 1720
-Fr. 60
-FSME Bulin
-1,5 ml
-Fr. 30
-2,5 ml
-Fr. 50
-5,5 ml
-Fr. 100
+Der Universitätsrat beschliesst:
 
-1.4.00 - 28
+###### § 1 Grundsatz
 
-1
+Das Zentrum für Reisemedizin am Institut für Epidemiologie, Biostatistik und Prävention der Universität Zürich erhebt für seine Dienstleistungen Gebühren.
 
-415.439.4
+###### § 2 Allgemeine Leistungen
 
-Gebührenordnung, Institut für Sozial- und Präventivmedizin
+<sup>1</sup> Die Gebühren für die allgemeinen Leistungen bestimmen sich grundsätzlich nach der jeweils gültigen Tarifstruktur TARMED.
 
-Grippe (Inflexal)
-Privat-Konsultation:
-Erste Person einer
-(ausserhalb der Sprechstunde) Gruppe bzw. Familie
-Jede weitere Person
-derselben Gruppe
-bzw. Familie
-Grundtaxe
-Erste Person einer
-(einschliesslich Reiseratgeber) Gruppe bzw. Familie
-Jede weitere Person
-derselben Gruppe
-bzw. Familie
-Reiseratgeber (Broschüre)
-Duplikat Impfausweis
-Ärztliches Zeugnis
+<sup>2</sup> Die Höhe der Gebühr errechnet sich durch Multiplikation mit dem jeweils im Kanton Zürich gültigen Taxpunktwert.
 
-Fr. 40
-Fr. 35
-Fr. 25
-Fr. 25
-Fr. 15
-Fr. 4
-Fr. 15
-Fr. 10
+<sup>3</sup> Die Gebühren für Leistungen, die nicht im TARMED aufgeführt sind, werden vom Zentrum für Reisemedizin marktkonform festgelegt.
 
-§ 2. Die Gebührenordnung tritt am 1. April 1994 in Kraft. Auf
-den gleichen Zeitpunkt wird die Gebührenordnung vom 7. November
-1990 aufgehoben.
+<sup>4</sup> Für gemeinsame Beratungen von Familien und Gruppen ab drei Personen kann das Zentrum für Reisemedizin Familien- und Gruppentarife festlegen.
 
-1
-2
+###### § 3 Laboranalysen
 
-2
+<sup>1</sup> Die Gebühren für zentrumsintern durchgeführte Laboranalysen richten sich nach dem Tarif der jeweils gültigen eidgenössischen Analysenliste.
 
-OS 52, 651.
-Bei Wohnort ausserhalb des Kantons Zürich.
+<sup>2</sup> Die Höhe der Gebühr errechnet sich durch Multiplikation mit dem jeweils gemäss der eidgenössischen Analysenliste gültigen Taxpunktwert.
+
+<sup>3</sup> Die Gebühren für Analysen, die nicht in der Analysenliste aufgeführt sind, werden vom Zentrum für Reisemedizin marktkonform festgelegt.
+
+###### § 4 Besondere Untersuchungen
+
+<sup>1</sup> Für Untersuchungen im Rahmen von zentrumsinternen wissenschaftlichen Studien oder Forschungsprojekten werden keine Gebühren erhoben.
+
+<sup>2</sup> Abs. 1 gilt nicht, wenn Daten aus diagnostischen Untersuchungen zu Studienzwecken weiterverwendet werden.
+
+###### § 5 Arzneimittel und andere Waren
+
+<sup>1</sup> Der Verkaufspreis für Arzneimittel und andere Waren richtet sich grundsätzlich nach der Spezialitätenliste des Bundesamts für Gesundheit.
+
+<sup>2</sup> Wo der Verkaufspreis nicht durch die Spezialitätenliste vorgegeben ist, setzt das Zentrum für Reisemedizin den Preis marktkonform fest.
+
+###### § 6 Rechnungstellung
+
+<sup>1</sup> Gebühren gemäss dieser Verordnung sind grundsätzlich vor der zu erbringenden Leistung vor Ort zu entrichten. Vorbehalten bleibt die Rechnungstellung für Leistungen in Abwesenheit.
+
+<sup>2</sup> Gebühren gemäss § 2 Abs. 4 werden den einzelnen Mitgliedern der Familie oder Gruppe anteilmässig auferlegt.
+
+<sup>3</sup> Arzneimittel und andere Waren werden erst nach Bezahlung des Verkaufspreises abgegeben.
+
+<sup>4</sup> Allfällig anfallende Mehrwertsteuer wird erhoben.
+
+[^1]: OS 75, 171; Begründung siehe ABl 2020-01-10.
+[^2]: Inkrafttreten: 1. April 2020.
