@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.15"
 title: "Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d'énergie"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55829/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10516"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ par les autorités compétentes en matière d'énergie
 (AMOL)
 
 Etat au
-er
-1 août 2013
+1er avril 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981), et son ordonnance
@@ -92,23 +91,15 @@ a) installations productrices d'électricité
 alimentées aux combustibles fossiles .............
 (art. 6 LEne; art. 32 LCEn, art. 10 RELCEn)
 
-o
-
-FO 2002 N 97
-1)
-RS 730.0
-2)
-RS 730.01
-3)
-RSN 740.1
-4)
-RSN 740.10
-5)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
+FO 2002 No 97
+1) RS 730.0
+2) RS 730.01
+3) RSN 740.1
+4) RSN 740.10
+5) Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-er
-31), avec effet au 1 août 2013.
+31), avec effet au 1er août 2013.
 
 1
 
@@ -207,9 +198,8 @@ o) exemplarité des bâtiments publics ..................
 Calcul de
 l'émolument
 
-Art. 26) L’émolument est calculé selon le temps consacré, au 80% du tarif
-“honoraires des bureaux d’études” prévu par le service des ponts et chaussées
-pour l’année en cours.
+Art. 26) L’émolument est calculé selon le temps consacré, conformément à
+l’arrêté relatif au tarif horaire des émoluments.
 
 Réduction et
 exonération
@@ -243,11 +233,13 @@ Art. 6 L'arrêté concernant les émoluments de décisions perçus par les
 autorités compétentes en matière d'énergie, du 14 avril 19998), est abrogé dès
 l'entrée en vigueur du présent arrêté.
 6)
+
 7)
 
 2
 
-Teneur selon A du 8 novembre 2006 (FO 2006 N° 86)
+Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) et A du 1er avril 2020 (FO 2020 N° 14)
+avec effet au 1er avril 2020
 Introduit par A du 8 novembre 2006 (FO 2006 N° 86)
 
 740.15
