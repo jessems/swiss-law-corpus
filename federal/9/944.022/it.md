@@ -2,234 +2,164 @@
 jurisdiction: "CH"
 sr: "944.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/114"
-title: "Ordinanza del 7 dicembre 2012 ssulla dichiarazione delle pellicce e dei prodotti di pellicceria (Ordinanza sulla dichiarazione delle pellicce, ODPell)"
+title: "Ordinanza del 7 dicembre 2012 sulla dichiarazione delle pellicce e dei prodotti di pellicceria (Ordinanza sulla dichiarazione delle pellicce)"
 short: "ODPell"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-114-20130301-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20200401/it/xml/fedlex-data-admin-ch-eli-cc-2013-114-20200401-it-xml-1.xml"
+format: "akn"
 ---
 
 944.022
-Ordinanza
-sulla dichiarazione delle pellicce e dei prodotti di pellicceria
+
+Ordinanza<br>sulla dichiarazione delle pellicce e dei prodotti di pellicceria
+
 (Ordinanza sulla dichiarazione delle pellicce)
-del 7 dicembre 2012 (Stato 1° marzo 2013)
+
+del 7 dicembre 2012 (Stato 1° aprile 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 4 della legge del 5 ottobre 19901 sull’informazione dei consumatori;
-visto l’articolo 46a della legge del 21 marzo 19972 sull’organizzazione del Governo
-e dell’Amministrazione,
+
+visto l’articolo 4 della legge del 5 ottobre 1990[^1] sull’informazione dei consumatori; visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,
+
 ordina:
 
-Sezione 1: Oggetto e definizioni
-Art. 1
+# Sezione 1: Oggetto e definizioni
 
-Oggetto
+###### Art. 1 Oggetto
 
-La presente ordinanza disciplina gli obblighi relativi alla dichiarazione delle pellicce
-e dei prodotti di pellicceria che sono forniti ai consumatori e il controllo della
-dichiarazione.
-Art. 2
+La presente ordinanza disciplina gli obblighi relativi alla dichiarazione delle pellicce e dei prodotti di pellicceria che sono forniti ai consumatori e il controllo della dichiarazione.
 
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente ordinanza si intende per:
-a.
 
-pelliccia: pelame di mammiferi, eccetto:
-1. gli esemplari domestici delle specie equina, bovina, suina, ovina e
-caprina,
-2. i lama e gli alpaca;
+- a.
+  *pelliccia*: pelame di mammiferi, eccetto:
+  - 1. gli esemplari domestici delle specie equina, bovina, suina, ovina e caprina,
+  - 2. i lama e gli alpaca;
+- b. *prodotto di pellicceria*: prodotto in pelliccia o che contiene pelliccia.
 
-b.
+###### Art. 2a[^3] Dichiarazione dell’autenticità della pelliccia
 
-prodotto di pellicceria: prodotto in pelliccia o che contiene pelliccia.
+Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve apporvi la dichiarazione «vera pelliccia».
 
-Sezione 2: Obblighi di dichiarazione
-Art. 3
+# Sezione 2: Obblighi di dichiarazione
 
-Dichiarazione della specie animale
+###### Art. 3 Dichiarazione della specie animale
 
-Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve indicare il nome
-scientifico e il nome zoologico della specie animale da cui è stato ottenuto il pelame.
+Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve indicare il nome scientifico e il nome zoologico della specie animale da cui è stato ottenuto il pelame.
 
-RU 2013 579
-1
-RS 944.0
-2
-RS 172.010
+###### Art. 4 Dichiarazione dell’origine del pelame
 
-1
+<sup>1</sup> Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve indicare l’origine del pelame.
 
-944.022
-Art. 4
+<sup>2</sup> L’origine del pelame è il Paese in cui l’animale è stato cacciato o in cui è stato allevato e tenuto fino all’età di macellazione.
 
-Protezione dei consumatori
+<sup>3</sup> Se non è possibile dimostrare il Paese di origine del pelame, occorre indicare la più grande zona geografica limitrofa di provenienza dell’animale.[^4]
 
-Dichiarazione dell’origine del pelame
+<sup>4</sup> Se non è possibile dimostrare la zona geografica di origine del pelame, occorre apporre la dichiarazione «origine sconosciuta».[^5]
 
-1 Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve indicare l’origine
+###### Art. 5 Dichiarazione del modo di ottenimento del pelame
 
-del pelame.
-2 L’origine del pelame è il Paese in cui l’animale è stato cacciato o in cui è stato alle-
+<sup>1</sup> Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve indicare il modo di ottenimento del pelame.
 
-vato e tenuto fino all’età di macellazione.
-3 Se non è possibile stabilire il Paese d’origine del pelame, occorre indicare con la
+<sup>2</sup>
 
-massima precisione possibile la zona geografica di provenienza dell’animale.
-Art. 5
+Il modo di ottenimento va indicato come segue:
 
-Dichiarazione del modo di ottenimento del pelame
+- a. se gli animali sono stati cacciati: «da caccia con trappole non autorizzata in Svizzera» o «da caccia senza trappole»;
+- b. se gli animali sono stati allevati: «da allevamento in gabbie con fondo a griglia non autorizzato in Svizzera», «da allevamento in gabbie senza fondo a griglia», «da allevamento in gabbie con pareti fisse senza fondo a griglia» o «da allevamento in parchi».[^6]
 
-1 Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve indicare il modo
+<sup>3</sup> Se non è possibile dimostrare un’indicazione ai sensi del capoverso 2, il modo di ottenimento va indicato nel modo seguente: «modo di ottenimento sconosciuto – può essere stato ottenuto mediante una forma di allevamento o di caccia non autorizzata in Svizzera».[^7]
 
-di ottenimento del pelame.
-2 Il modo di ottenimento va indicato come segue:
+###### Art. 6 Dichiarazione in caso di prodotti composti da più pelami
 
-a.
+In caso di prodotti composti da più di tre pelami di specie animale, Paesi d’origine e modi di ottenimento diversi, devono essere apposte le dichiarazioni di cui agli articoli 3–5 per i tre pelami presenti in maggiore quantità.
 
-se gli animali sono stati cacciati: «caccia con trappole» o «caccia senza trappole»;
+###### Art. 7[^8] Collocazione e lingua della dichiarazione
 
-b.
+<sup>1</sup> L’autenticità della pelliccia, l’origine e il modo di ottenimento del pelame nonché la specie animale da cui è stato ottenuto vanno indicati in modo ben visibile e facilmente leggibile sul prodotto stesso. Queste dichiarazioni devono essere scritte su un’etichetta incollata o fissata in altro modo al prodotto oppure sul cartellino del prezzo.
 
-se gli animali sono stati allevati: «allevamento in mandria», «allevamento in
-branco», «allevamento in gabbie con fondo naturale» oppure «allevamento
-in gabbie con fondo a griglia».
+<sup>2</sup> Le dichiarazioni di cui agli articoli 2*a*–6 devono figurare in almeno una lingua ufficiale della Confederazione.
 
-3 Se non è possibile dare un’indicazione ai sensi del capoverso 2, va indicato quanto
+# Sezione 3: Controllo della dichiarazione
 
-segue: «Il pelame può essere stato ottenuto mediante caccia con trappole o caccia
-senza trappole oppure mediante qualsiasi tipo di allevamento, in particolare allevamento in gabbie».
-Art. 6
+###### Art. 8 Controllo autonomo
 
-Dichiarazione in caso di prodotti composti da più pelami
+<sup>1</sup> Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve garantire il rispetto degli obblighi di cui agli articoli 2*a*‒7.[^9]
 
-In caso di prodotti composti da più di tre pelami di specie animale, Paesi d’origine e
-modi di ottenimento diversi, devono essere apposte le dichiarazioni di cui agli articoli 3–5 per i tre pelami presenti in maggiore quantità.
-Art. 7
+<sup>2</sup> Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve allestire sistemi e procedure che permettono di fornire a titolo gratuito le necessarie informazioni alle autorità che le richiedono.
 
-Collocazione e lingua della dichiarazione
+###### Art. 9 Organo di controllo
 
-1 L’origine e il modo di ottenimento del pelame nonché la specie animale da cui è
+<sup>1</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^10] controlla se le dichiarazioni sono conformi alle prescrizioni della presente ordinanza.
 
-stato ottenuto il pelame vanno indicati in modo ben visibile e facilmente leggibile
-sul prodotto stesso. Queste dichiarazioni devono essere scritte su un’etichetta incollata o fissata in altro modo al prodotto oppure sul cartellino del prezzo.
-2 Le dichiarazioni di cui agli articoli 3–6 devono figurare in almeno una lingua
+<sup>2</sup> Per lo svolgimento dei controlli può ricorrere a enti privati o pubblici.
 
-ufficiale della Confederazione.
+<sup>3</sup> Può chiedere all’Amministrazione federale delle dogane di comunicare per un periodo stabilito dati concernenti la dichiarazione doganale relativa all’importazione di pellicce o prodotti di pellicceria ben definiti.
 
-Sezione 3: Controllo della dichiarazione
-Art. 8
+###### Art. 10 Svolgimento dei controlli
 
-Controllo autonomo
+<sup>1</sup>
 
-1 Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve garantire il
+I controlli dell’USAV avvengono:
 
-rispetto degli obblighi di cui agli articoli 3‒7.
-2
+- a. sotto forma di controlli a campione presso i punti vendita; oppure
+- b. sotto forma di controlli mirati, se vi sono motivi fondati per ritenere che una dichiarazione non è conforme alle prescrizioni.
 
-O sulla dichiarazione delle pellicce
+<sup>2</sup> L’USAV può controllare bollettini di consegna, contratti, fatture e altri documenti utili e se necessario prelevare campioni da identificare e disporne l’analisi. A tal fine può accedere durante l’orario normale di lavoro ai locali commerciali di chi fornisce pellicce o prodotti di pellicceria ai consumatori.
 
-944.022
+<sup>3</sup> Se dai controlli risulta che la dichiarazione non è conforme alle prescrizioni della presente ordinanza, l’USAV informa chi fornisce pellicce o prodotti di pellicceria ai consumatori in merito all’esito dei controlli dando all’interessato la possibilità di pronunciarsi.
 
-2 Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve allestire sistemi e
+<sup>4</sup> Se la dichiarazione non è rettificata entro il termine stabilito dall’USAV, esso dispone la rettifica della dichiarazione.[^11]
 
-procedure che permettono di fornire a titolo gratuito le necessarie informazioni alle
-autorità che le richiedono.
-Art. 9
+###### Art. 11 Emolumenti
 
-Organo di controllo
+<sup>1</sup> Se dai controlli risulta che l’obbligo di dichiarazione è stato violato, la persona che ha violato il suddetto obbligo deve pagare un emolumento volto a coprire le spese di controllo.
 
-1 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)3 controlla se
+<sup>2</sup> L’emolumento è fissato in funzione del dispendio di tempo.
 
-le dichiarazioni sono conformi alle prescrizioni della presente ordinanza.
-2 Per lo svolgimento dei controlli può ricorrere a enti privati o pubblici.
-3 Può chiedere all’Amministrazione federale delle dogane di comunicare per un
+<sup>3</sup> La tariffa oraria ammonta a 200 franchi.
 
-periodo stabilito dati concernenti la dichiarazione doganale relativa all’importazione
-di pellicce o prodotti di pellicceria ben definiti.
-Art. 10
+<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^12] sugli emolumenti.
 
-Svolgimento dei controlli
+# Sezione 4: Sanzioni penali
 
-1 I controlli dell’USAV avvengono:
+###### Art. 12[^13]
 
-a.
+Chiunque viola le disposizioni relative alla dichiarazione di cui agli articoli 2*a*–7 è punito secondo l’articolo 11 della legge del 5 ottobre 1990 sull’informazione dei consumatori.
 
-sotto forma di controlli a campione presso i punti vendita; oppure
+# Sezione 5: Disposizioni finali
 
-b.
+###### Art. 13 Modifica del diritto vigente
 
-sotto forma di controlli mirati, se vi sono motivi fondati per ritenere che una
-dichiarazione non è conforme alle prescrizioni.
+...[^14]
 
-2 L’USAV può controllare bollettini di consegna, contratti, fatture e altri documenti
+###### Art. 14 Disposizione transitoria
 
-utili e se necessario prelevare campioni da identificare e disporne l’analisi. A tal fine
-può accedere durante l’orario normale di lavoro ai locali commerciali di chi fornisce
-pellicce o prodotti di pellicceria ai consumatori.
-3 Se dai controlli risulta che la dichiarazione non è conforme alle prescrizioni della
+Le pellicce e i prodotti di pellicceria non conformi alle disposizioni della presente ordinanza possono ancora essere forniti ai consumatori fino al 28 febbraio 2014.
 
-presente ordinanza, l’USAV informa chi fornisce pellicce o prodotti di pellicceria ai
-consumatori in merito all’esito dei controlli dando all’interessato la possibilità di
-pronunciarsi.
-4 L’USAV può disporre la rettifica della dichiarazione.
+###### Art. 14a[^15] Disposizione transitoria della modifica del 19 febbraio 2020
 
-Art. 11
+Le pellicce e i prodotti di pellicceria che non corrispondono alle disposizioni della modifica del 19 febbraio 2020 possono ancora essere dichiarati entro il 31 agosto 2020 secondo il diritto anteriore e dopo tale data possono ancora essere consegnati ai consumatori fino a esaurimento delle scorte.
 
-Emolumenti
-
-1 Se dai controlli risulta che l’obbligo di dichiarazione è stato violato, la persona che
-
-ha violato il suddetto obbligo deve pagare un emolumento volto a coprire le spese di
-controllo.
-2 L’emolumento è fissato in funzione del dispendio di tempo.
-3 La tariffa oraria ammonta a 200 franchi.
-4 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-20044 sugli emolumenti.
-
-3
-
-4
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-RS 172.041.1
-
-3
-
-944.022
-
-Protezione dei consumatori
-
-Sezione 4: Sanzioni penali
-Art. 12
-Chiunque viola le disposizioni relative alla dichiarazione di cui agli articoli 3–7 è
-punito secondo l’articolo 11 della legge del 5 ottobre 1990 sull’informazione dei
-consumatori.
-
-Sezione 5: Disposizioni finali
-Art. 13
-
-Modifica del diritto vigente
-
-…5
-Art. 14
-
-Disposizione transitoria
-
-Le pellicce e i prodotti di pellicceria non conformi alle disposizioni della presente
-ordinanza possono ancora essere forniti ai consumatori fino al 28 febbraio 2014.
-Art. 15
-
-Entrata in vigore
+###### Art. 15 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2013.
 
-5
-
-4
-
-La mod. può essere consultata alla RU 2013 579.
+[^1]: RS 944.0
+[^2]: RS 172.010
+[^3]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^4]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^5]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^6]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^7]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^8]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^9]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^11]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^12]: RS 172.041.1
+[^13]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^14]: La mod. può essere consultata alla RU 2013 579.
+[^15]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).

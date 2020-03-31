@@ -2,234 +2,164 @@
 jurisdiction: "CH"
 sr: "944.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/114"
-title: "Verordnung vom 7. Dezember 2012 über die Deklaration von Pelzen und Pelzprodukten (Pelzdeklarationsverordnung, PelzV)"
+title: "Verordnung vom 7. Dezember 2012 über die Deklaration von Pelzen und Pelzprodukten (Pelzdeklarationsverordnung)"
 short: "PelzV"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-114-20130301-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2013-114-20200401-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Deklaration von Pelzen und Pelzprodukten
-
 944.022
+
+Verordnung<br>über die Deklaration von Pelzen und Pelzprodukten
 
 (Pelzdeklarationsverordnung)
-vom 7. Dezember 2012 (Stand am 1. März 2013)
+
+vom 7. Dezember 2012 (Stand am 1. April 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 4 des Konsumenteninformationsgesetzes vom 5. Oktober 19901
-und auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19972,
+
+gestützt auf Artikel 4 des Konsumenteninformationsgesetzes vom 5. Oktober 1990[^1] <br>und auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^2],
+
 verordnet:
 
-1. Abschnitt: Gegenstand und Begriffe
-Art. 1
+# 1. Abschnitt: Gegenstand und Begriffe
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt für Pelze und Pelzprodukte, die an Konsumentinnen und
-Konsumenten abgegeben werden, die Deklarationspflichten und die Kontrolle der
-Deklaration.
-Art. 2
+Diese Verordnung regelt für Pelze und Pelzprodukte, die an Konsumentinnen und Konsumenten abgegeben werden, die Deklarationspflichten und die Kontrolle der Deklaration.
 
-Begriffe
+###### Art. 2 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
 
-Pelz: Fell von Säugetieren, mit Ausnahme von:
-1. domestizierten Tieren der Pferde-, Rinder-, Schweine-, Schaf- und Ziegengattung,
-2. Lamas und Alpakas;
+- a.
+  *Pelz:* Fell von Säugetieren, mit Ausnahme von:
+  - 1. domestizierten Tieren der Pferde-, Rinder-, Schweine-, Schaf- und Ziegengattung,
+  - 2. Lamas und Alpakas;
+- b. *Pelzprodukt:* Produkt, das aus Pelz hergestellt ist oder das Pelz enthält.
 
-b.
+# 2. Abschnitt: Deklarationspflichten
 
-Pelzprodukt: Produkt, das aus Pelz hergestellt ist oder das Pelz enthält.
+###### Art. 2a[^3] Deklaration der Echtheit des Pelzes
 
-2. Abschnitt: Deklarationspflichten
-Art. 3
+Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten abgibt, muss darauf die Deklaration «Echtpelz» anbringen.
 
-Deklaration der Tierart
+###### Art. 3 Deklaration der Tierart
 
-Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten
-abgibt, muss den wissenschaftlichen und den zoologischen Namen der Tierart angeben, von der das Fell stammt.
+Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten abgibt, muss den wissenschaftlichen und den zoologischen Namen der Tierart angeben, von der das Fell stammt.
 
-AS 2013 579
-1
-SR 944.0
-2
-SR 172.010
+###### Art. 4 Deklaration der Herkunft des Fells
 
-1
+<sup>1</sup> Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten abgibt, muss die Herkunft des Fells angeben.
 
-944.022
-Art. 4
+<sup>2</sup> Die Herkunft des Fells bezieht sich auf das Land, in dem das Tier gejagt wurde oder in dem es gezüchtet und zur Schlachtreife gebracht wurde.
 
-Konsumentenschutz
+<sup>3</sup> Kann die Herkunft des Fells nachweislich nicht einem Land zugeordnet werden, so ist der nächstgrössere geografische Raum anzugeben, aus dem das Tier stammt.[^4]
 
-Deklaration der Herkunft des Fells
+<sup>4</sup> Kann die Herkunft des Fells nachweislich auch keinem geografischen Raum zugeordnet werden, so ist die Deklaration «Herkunft unbekannt» anzubringen.[^5]
 
-1 Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten
+###### Art. 5 Deklaration der Gewinnungsart des Fells
 
-abgibt, muss die Herkunft des Fells angeben.
-2 Die Herkunft des Fells bezieht sich auf das Land, in dem das Tier gejagt wurde oder
+<sup>1</sup> Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten abgibt, muss die Gewinnungsart des Fells angeben.
 
-in dem es gezüchtet und zur Schlachtreife gebracht wurde.
-3 Kann
+<sup>2</sup>
 
-die Herkunft des Fells nicht einem Land zugeordnet werden, so ist der
-kleinstmögliche geografische Raum anzugeben, aus dem das Tier stammt.
-Art. 5
+Die Art der Gewinnung ist wie folgt anzugeben:
 
-Deklaration der Gewinnungsart des Fells
+- a. bei einem Wildfang: «aus in der Schweiz nicht zugelassener Fallenjagd» oder «aus Jagd ohne Fallen»;
+- b. bei Zuchttieren: «aus in der Schweiz nicht zugelassener Käfighaltung mit Gitterböden», «aus Käfighaltung ohne Gitterböden», «aus Käfighaltung mit festen Wänden ohne Gitterböden» oder «aus Gehegehaltung».[^6]
 
-1 Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten
+<sup>3</sup> Ist eine Angabe nach Absatz 2 nachweislich nicht möglich, so ist die Art der Gewinnung wie folgt anzugeben: «Gewinnungsart unbekannt – kann aus einer in der Schweiz nicht zugelassenen Haltungs- oder Jagdform stammen».[^7]
 
-abgibt, muss die Gewinnungsart des Fells angeben.
-2 Die Art der Gewinnung ist wie folgt anzugeben:
+###### Art. 6 Deklaration bei aus mehreren Fellen zusammengesetzten Produkten
 
-a.
+Bei Produkten, die aus mehr als drei Fellen verschiedener Tierarten, Herkunftsorte oder Gewinnungsarten bestehen, sind die Deklarationen nach den Artikeln 3–5 für die drei Felle mit dem grössten Fellanteil am Produkt anzugeben.
 
-bei einem Wildfang: «Fallenjagd» oder «Jagd ohne Fallen»;
+###### Art. 7[^8] Ort und Sprache der Deklaration
 
-b.
+<sup>1</sup> Die Echtheit des Pelzes, die Herkunft und die Gewinnungsart des Fells und die Tierart, von der das Fell stammt, müssen gut sichtbar und leicht leserlich durch Anschrift am Produkt selbst angegeben werden. Die Anschrift ist in Form einer aufgeklebten oder anderweitig befestigten Etikette oder auf dem Preisschild vorzunehmen.
 
-bei Zuchttieren: «Herdenhaltung», «Rudelhaltung», «Käfighaltung mit Naturböden» oder «Käfighaltung mit Gitterböden».
+<sup>2</sup> Die Deklarationen nach den Artikeln 2*a*–6 haben in mindestens einer Amtssprache des Bundes zu erfolgen.
 
-3 Ist eine Angabe nach Absatz 2 nicht möglich, so ist Folgendes anzugeben: «Kann aus
-Fallenjagd oder Jagd ohne Fallen oder aus jeder möglichen Haltungsart, insbesondere
-auch aus der Käfighaltung, stammen».
+# 3. Abschnitt: Kontrolle der Deklaration
 
-Art. 6
+###### Art. 8 Selbstkontrolle
 
-Deklaration bei aus mehreren Fellen zusammengesetzten Produkten
+<sup>1</sup> Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten abgibt, hat die Einhaltung der Pflichten nach den Artikeln 2*a*–7 sicherzustellen.[^9]
 
-Bei Produkten, die aus mehr als drei Fellen verschiedener Tierarten, Herkunftsorte
-oder Gewinnungsarten bestehen, sind die Deklarationen nach den Artikeln 3–5 für
-die drei Felle mit dem grössten Fellanteil am Produkt anzugeben.
-Art. 7
+<sup>2</sup> Sie muss Systeme und Verfahren einrichten, mit deren Hilfe den Behörden auf deren Verlangen unentgeltlich die nötigen Auskünfte erteilt werden können.
 
-Ort und Sprache der Deklaration
+###### Art. 9 Kontrollorgan
 
-1 Die Herkunft und die Gewinnungsart des Fells und die Tierart, von der das Fell
+<sup>1</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^10] kontrolliert, ob die Deklarationen den Vorschriften dieser Verordnung entsprechen.
 
-stammt, müssen gut sichtbar und leicht leserlich durch Anschrift am Produkt selbst
-angegeben werden. Die Anschrift ist in Form einer aufgeklebten oder anderweitig
-befestigten Etikette oder auf dem Preisschild vorzunehmen.
-2 Die Deklarationen nach den Artikeln 3–6 haben in mindestens einer Amtssprache
+<sup>2</sup> Es kann private und öffentliche Stellen für den Vollzug der Kontrolle beiziehen.
 
-des Bundes zu erfolgen.
+<sup>3</sup> Es kann von der Eidgenössischen Zollverwaltung für eine festgesetzte Zeitdauer Meldungen von Einfuhrzollanmeldungsdaten genau bezeichneter Pelze und Pelzprodukte verlangen.
 
-3. Abschnitt: Kontrolle der Deklaration
-Art. 8
+###### Art. 10 Durchführung der Kontrolle
 
-Selbstkontrolle
+<sup>1</sup>
 
-1 Jede Person, die Pelze oder Pelzprodukte an Konsumentinnen und Konsumenten
+Die Kontrollen des BLV erfolgen:
 
-abgibt, hat die Einhaltung der Pflichten nach den Artikeln 3–7 sicherzustellen.
-2 Sie muss Systeme und Verfahren einrichten, mit deren Hilfe den Behörden auf
+- a. in Form von Stichproben an den Verkaufsstellen; oder
+- b. in Form gezielter Prüfungen aufgrund begründeter Hinweise, dass eine Deklaration den Vorschriften nicht entspricht.
 
-deren Verlangen unentgeltlich die nötigen Auskünfte erteilt werden können.
-2
+<sup>2</sup> Das BLV kann Lieferscheine, Verträge, Rechnungen und andere erforderliche Dokumente einsehen und wenn nötig Proben zur Identifikation entnehmen und deren Prüfung veranlassen. Es darf zu diesem Zweck während der üblichen Arbeitszeit die Geschäftsräumlichkeiten der Person betreten, die den Pelz oder das Pelzprodukt an Konsumentinnen und Konsumenten abgibt.
 
-Pelzdeklarationsverordnung
+<sup>3</sup> Ergibt die Kontrolle, dass die Deklaration den Vorschriften dieser Verordnung nicht entspricht, so informiert das BLV die Person, die den Pelz oder das Pelzprodukt an Konsumentinnen und Konsumenten abgibt, über das Ergebnis der Kontrolle und gibt ihr Gelegenheit zur Stellungnahme.
 
-Art. 9
+<sup>4</sup> Wird die Deklaration nicht innerhalb der vom BLV gesetzten Frist berichtigt, so verfügt das BLV die Berichtigung der Deklaration.[^11]
 
-944.022
+###### Art. 11 Gebühren
 
-Kontrollorgan
+<sup>1</sup> Ergibt die Kontrolle, dass die Deklarationspflicht verletzt wurde, so wird der Person, die die Deklarationspflicht verletzt hat, eine Gebühr für die Abgeltung der Kontrollkosten auferlegt.
 
-1 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)3 kontrol-
+<sup>2</sup> Die Gebühr wird nach Zeitaufwand festgelegt.
 
-liert, ob die Deklarationen den Vorschriften dieser Verordnung entsprechen.
-2 Es kann private und öffentliche Stellen für den Vollzug der Kontrolle beiziehen.
-3 Es kann von der Eidgenössischen Zollverwaltung für eine festgesetzte Zeitdauer
+<sup>3</sup> Der Stundenansatz beträgt 200 Franken.
 
-Meldungen von Einfuhrzollanmeldungsdaten genau bezeichneter Pelze und Pelzprodukte verlangen.
-Art. 10
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^12].
 
-Durchführung der Kontrolle
+# 4. Abschnitt: Strafandrohungen
 
-1 Die Kontrollen des BLV erfolgen:
+###### Art. 12[^13]
 
-a.
+Wer gegen die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 verstösst, wird nach Artikel 11 des Konsumenteninformationsgesetzes vom 5. Oktober 1990 bestraft.
 
-in Form von Stichproben an den Verkaufsstellen; oder
+# 5. Abschnitt: Schlussbestimmungen
 
-b.
+###### Art. 13 Änderung bisherigen Rechts
 
-in Form gezielter Prüfungen aufgrund begründeter Hinweise, dass eine Deklaration den Vorschriften nicht entspricht.
+…[^14]
 
-2 Das
+###### Art. 14 Übergangsbestimmung
 
-BLV kann Lieferscheine, Verträge, Rechnungen und andere erforderliche
-Dokumente einsehen und wenn nötig Proben zur Identifikation entnehmen und
-deren Prüfung veranlassen. Es darf zu diesem Zweck während der üblichen Arbeitszeit die Geschäftsräumlichkeiten der Person betreten, die den Pelz oder das Pelzprodukt an Konsumentinnen und Konsumenten abgibt.
+Pelze und Pelzprodukte, die den Bestimmungen dieser Verordnung nicht entsprechen, dürfen noch bis zum 28. Februar 2014 an Konsumentinnen und Konsumenten abgeben werden.
 
-3 Ergibt die Kontrolle, dass die Deklaration den Vorschriften dieser Verordnung
+###### Art. 14a[^15] Übergangsbestimmung zur Änderung vom 19. Februar 2020
 
-nicht entspricht, so informiert das BLV die Person, die den Pelz oder das Pelzprodukt an Konsumentinnen und Konsumenten abgibt, über das Ergebnis der Kontrolle
-und gibt ihr Gelegenheit zur Stellungnahme.
-4 Das BLV kann die Berichtigung der Deklaration verfügen.
+Pelze und Pelzprodukte, die den Bestimmungen der Änderung vom 19. Februar 2020 nicht entsprechen, dürfen noch bis zum 31. August 2020 nach bisherigem Recht deklariert werden und danach noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-Art. 11
-
-Gebühren
-
-1 Ergibt
-
-die Kontrolle, dass die Deklarationspflicht verletzt wurde, so wird der
-Person, die die Deklarationspflicht verletzt hat, eine Gebühr für die Abgeltung der
-Kontrollkosten auferlegt.
-
-2 Die Gebühr wird nach Zeitaufwand festgelegt.
-3 Der Stundenansatz beträgt 200 Franken.
-4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-
-8. September 20044.
-
-3
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-SR 172.041.1
-
-3
-
-944.022
-
-Konsumentenschutz
-
-4. Abschnitt: Strafandrohungen
-Art. 12
-Wer gegen die Vorschriften zur Deklaration nach den Artikeln 3–7 verstösst, wird
-nach Artikel 11 des Konsumenteninformationsgesetzes vom 5. Oktober 1990 bestraft.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 13
-
-Änderung bisherigen Rechts
-
-…5
-Art. 14
-
-Übergangsbestimmung
-
-Pelze und Pelzprodukte, die den Bestimmungen dieser Verordnung nicht entsprechen, dürfen noch bis zum 28. Februar 2014 an Konsumentinnen und Konsumenten
-abgeben werden.
-Art. 15
-
-Inkrafttreten
+###### Art. 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2013 in Kraft
 
-5
-
-4
-
-Die Änderung kann unter AS 2013 579 konsultiert werden.
+[^1]: SR 944.0
+[^2]: SR 172.010
+[^3]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^4]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^5]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^6]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^7]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^8]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^9]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^11]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^12]: SR 172.041.1
+[^13]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^14]: Die Änderung kann unter AS 2013 579 konsultiert werden.
+[^15]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
