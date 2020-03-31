@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "730.000"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/730.000/versions/1464/show_as_json"
+version: "2020-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/730.000/versions/1777/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/672"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnerG)
 
-vom 29.04.2001 (Stand 01.01.2011)
+vom 29.04.2001 (Stand 01.04.2020)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -33,9 +33,11 @@ beschliesst:
 
 <sup>3</sup> Bauten und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen, auszuführen und zu betreiben, dass die Energie sparsam und rationell genutzt wird.
 
-###### Art. 2 Verhalten der öffentlichen Hand
+###### Art. 2 Vorbild der öffentlichen Hand \*
 
-<sup>1</sup> Die öffentliche Hand nutzt die Energie möglichst sparsam und rationell; nach Möglichkeit werden erneuerbare Energien eingesetzt.
+<sup>1</sup> Für öffentliche Bauten im Eigentum von Kanton, Bezirk, Schul- und Kirchgemeinden werden die Minimalanforderungen an die Energienutzung erhöht. Die Standeskommission legt einen Standard fest. \*
+
+<sup>2</sup> Der Elektrizitätsverbrauch ist bis 2030 bezogen auf die Geschossfläche um 20% gegenüber dem Niveau von 1990 zu senken oder im gleichen Umfang durch neu zugebaute erneuerbare Energien zu ersetzen. \*
 
 ###### Art. 3 Zuständigkeit
 
@@ -53,7 +55,7 @@ beschliesst:
 
 ###### Art. 5 Ausnahmen
 
-<sup>1</sup> Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen dieses Gesetzes und dessen Ausführungsbestimmungen eine unverhältnismässige Härte, kann das Departement Ausnahmen von einzelnen Vorschriften zulassen, wenn dadurch keine öffentlichen Interessen verletzt werden.
+<sup>1</sup> Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen dieses Gesetzes und dessen Ausführungsbestimmungen eine unverhältnismässige Härte, kann das Departement Ausnahmen von einzelnen Vorschriften zulassen, wenn dadurch keine öffentlichen oder überwiegenden privaten Interessen verletzt werden. \*
 
 <sup>2</sup> Vorbehältlich ausdrücklicher anderweitiger Regelung besteht kein Anspruch auf eine Ausnahmebewilligung. \*
 
@@ -61,25 +63,45 @@ beschliesst:
 
 <sup>4</sup> Vom Gesuchsteller[^1], kann namentlich die Einreichung spezieller Nachweise (Denkmalpflege, Bauphysik etc.) verlangt werden.
 
-# II. Energiesparmassnahmen bei Bauten und Anlagen
+# II. … \*
 
 ###### Art. 6 Grundsatz
 
-<sup>1</sup> Neue Bauten und Anlagen sowie Erweiterungen an bestehenden Bauten, die geheizt oder gekühlt werden, sind so zu erstellen, dass der Wärme- und Kälteschutz sowie die haustechnischen Anlagen dem jeweiligen Stand der Energietechnik entsprechen.
+<sup>1</sup> Energie ist sparsam und effizient zu nutzen. \*
 
-<sup>2</sup> Die Vollzugsbehörde kann nach Abschluss der Arbeiten von der Bauherrschaft eine Ausführungsbestätigung einverlangen.
+<sup>2</sup> Gebäude und Anlagen sind so zu erstellen und zu unterhalten, dass möglichst geringe Energieverluste eintreten und ein effizienter Betrieb möglich ist. \*
 
-###### Art. 7 Erweiterte Anforderungen an Neubauten
+<sup>3</sup> Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu erstellen und zu unterhalten, dass verstärkt Abwärme und erneuerbare Energien genutzt werden. \*
 
-<sup>1</sup> Der Grosse Rat bestimmt durch Verordnung den Höchstanteil an nichterneuerbaren Energien bei Neubauten und Erweiterungen an bestehenden Bauten.
+<sup>4</sup> Soweit dieses Gesetz und die Ausführungsverordnung nichts Anderes bestimmen, sind Gebäude oder Teile davon, die den Minimalanforderungen für bestehende Gebäude, Gebäudeteile oder Anlagen nicht entsprechen, an diese anzupassen, wenn sie so umgebaut oder umgenutzt werden, dass die Energienutzung beeinflusst wird. \*
 
-###### Art. 8 Ausrüstungspflicht VHKA
+<sup>5</sup> Soweit dieses Gesetz und die Ausführungsverordnung nichts Anderes bestimmen, sind gebäudetechnische Anlagen dann anzupassen, wenn sie erneuert oder umgebaut werden. \*
 
-<sup>1</sup> Neue Bauten und neue Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten (Verbrauchsabhängige Heizkostenabrechnung, VHKA).
+# IIa. Energiesparmassnahmen bei Bauten und Anlagen \*
 
-<sup>2</sup> Bei Flächenheizungen ist der Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit zu isolieren. \*
+###### Art. 7 Erweiterte Anforderungen \*
 
-<sup>3</sup> Bestehende Gebäude oder bestehende Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten, wenn das Heizungs- oder Warmwassersystem gesamthaft erneuert wird oder am Gebäude, im Falle einer Gebäudegruppe an mindestens einem Gebäude, die Gebäudehülle zu über 75% saniert wird. \*
+<sup>1</sup> Neubauten und Erweiterungen von bestehenden Gebäuden, insbesondere Aufstockungen und Anbauten, müssen nach dem Stand der Technik energieeffizient erstellt und ausgerüstet werden. \*
+
+<sup>2</sup> Die Verordnung regelt Art und Umfang der Anforderungen an den Energieeinsatz sowie Befreiungen. Sie berücksichtigt dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Verschattung oder Quartiersituation. \*
+
+###### Art. 7a \* Eigenproduktion
+
+<sup>1</sup> Bei Neubauten wird ein Teil der benötigten Elektrizität auf der Parzelle der Neubaute selber produziert.
+
+<sup>2</sup> Die Verordnung regelt Art, Umfang und Befreiungen. Sie berücksichtigt dabei die Energiebezugsfläche als Berechnungsgrundlage für die selbst zu erzeugende Elektrizität.
+
+###### Art. 8 Erfassung Wärmeverbrauch \*
+
+<sup>1</sup> Neue Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs auszurüsten (Verbrauchsabhängige Heizkostenabrechnung, VHKA). \*
+
+<sup>2</sup> Neue Gebäude, die Wärme von einer zentralen Wärmeversorgung für eine Gebäudegruppe beziehen, sind mit Geräten zur Erfassung des Wärmeverbrauchs pro Gebäude auszurüsten. \*
+
+<sup>3</sup> Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs auszurüsten. \*
+
+<sup>4</sup> Mehrere bestehende Gebäude mit gemeinsamer zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle saniert wird. \*
+
+<sup>5</sup> Die Verordnung kann Befreiungen vorsehen. \*
 
 ###### Art. 9 \* Wärmenutzung bei Elektrizitätserzeugungsanlagen
 
@@ -107,7 +129,7 @@ beschliesst:
 
 <sup>2</sup> Elektrische Wärmepumpen dürfen für Massnahmen gemäss Abs. 1 dieses Artikels eingesetzt werden. In diesem Fall ist eine Abdeckung gegen Wärmeverluste erforderlich. \*
 
-<sup>3</sup> Als Freiluftbäder im Sinne von Abs. 1 dieses Artikels gelten Wasserbecken mit einem Inhalt von mehr als 8 m³. \*
+<sup>3</sup> Als Freiluftbäder im Sinne von Abs. 1 dieses Artikels gelten Wasserbecken, die der Baubewilligungspflicht unterstehen. \*
 
 ###### Art. 11a \* Ortsfeste elektrische Widerstandsheizungen
 
@@ -119,10 +141,17 @@ beschliesst:
 
 <sup>4</sup> Notheizungen sind in begrenztem Umfang zulässig.
 
-<sup>5</sup> Ausnahmen für die Installation neuer sowie für den Ersatz bestehender ortsfester elektrischer Widerstandsheizungen können insbesondere bei Bauten an speziellen geographischen Lagen und bei denkmalgeschützten Bauten bewilligt werden, wenn:
+<sup>5</sup> … \*
 
-- a) die Installation eines anderen Heizsystems nicht möglich oder unverhältnismässig ist;
-- b) überwiegende Interessen, namentlich des Orts- und Landschaftsschutzes sowie der Denkmalpflege der Installation eines anderen Heizsystems entgegenstehen.
+###### Art. 11b \* Ersatz Wärmeerzeuger
+
+<sup>1</sup> Beim Ersatz des Wärmeerzeugers in bestehenden Bauten mit Wohnnutzung ist die Wärmeerzeugung so einzurichten, dass mindestens 10% des Wärmebedarfs durch erneuerbare Energie gedeckt wird. Die Verordnung kann Befreiungen vorsehen.
+
+###### Art. 11c \* Elektro-Wassererwärmer
+
+<sup>1</sup> Die Neuinstallation und das Ersetzen zentraler Wassererwärmer, die ausschliesslich elektrisch beheizt werden, ist nicht zulässig.
+
+<sup>2</sup> Der Ersatz eines zentralen Elektro-Wassererwärmers ist meldepflichtig.
 
 ###### Art. 12 Grossverbraucher
 
@@ -130,9 +159,9 @@ beschliesst:
 
 <sup>2</sup> Abs. 1 dieses Artikels ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Departement vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Solche Grossverbraucher können vom Departement überdies von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbunden werden. \*
 
-###### Art. 12a \* Gebäudeenergieausweis
+###### Art. 12a \* Vollzug \*
 
-<sup>1</sup> Der Kanton führt den Gebäudeenergieausweis der Kantone (GEAK) ein.
+<sup>1</sup> Der Kanton kann für den Vollzug vereinheitlichte Gebäudeausweise verlangen. \*
 
 # III. Förderung
 
@@ -247,6 +276,33 @@ cGS -
 | 26.04.2009 | 01.01.2010 | Art. 14a | eingefügt | - |
 | 26.04.2009 | 01.01.2010 | Titel IV. | geändert | - |
 | 26.04.2009 | 01.01.2011 | Art. 19 Abs. 1 | geändert | - |
+| 28.04.2019 | 01.04.2020 | Art. 2 | Titel geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 2 Abs. 1 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 2 Abs. 2 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 5 Abs. 1 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Titel II. | aufgehoben | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 6 Abs. 1 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 6 Abs. 2 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 6 Abs. 3 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 6 Abs. 4 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 6 Abs. 5 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Titel IIa. | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 7 | Titel geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 7 Abs. 1 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 7 Abs. 2 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 7a | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 8 | Titel geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 8 Abs. 1 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 8 Abs. 2 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 8 Abs. 3 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 8 Abs. 4 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 8 Abs. 5 | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 11 Abs. 3 | geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 11a Abs. 5 | aufgehoben | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 11b | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 11c | eingefügt | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 12a | Titel geändert | 2020-1 |
+| 28.04.2019 | 01.04.2020 | Art. 12a Abs. 1 | geändert | 2020-1 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -254,18 +310,45 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 29.04.2001 | 24.06.2002 | Erstfassung | - |
 | Ingress | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 2 | 28.04.2019 | 01.04.2020 | Titel geändert | 2020-1 |
+| Art. 2 Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
+| Art. 2 Abs. 2 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
 | Art. 4 Abs. 3 | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Art. 5 Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
 | Art. 5 Abs. 2 | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Titel II. | 28.04.2019 | 01.04.2020 | aufgehoben | 2020-1 |
+| Art. 6 Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
+| Art. 6 Abs. 2 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
+| Art. 6 Abs. 3 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 6 Abs. 4 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 6 Abs. 5 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Titel IIa. | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 7 | 28.04.2019 | 01.04.2020 | Titel geändert | 2020-1 |
+| Art. 7 Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
+| Art. 7 Abs. 2 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 7a | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 8 | 28.04.2019 | 01.04.2020 | Titel geändert | 2020-1 |
+| Art. 8 Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
 | Art. 8 Abs. 2 | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Art. 8 Abs. 2 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
 | Art. 8 Abs. 3 | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Art. 8 Abs. 3 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
+| Art. 8 Abs. 4 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 8 Abs. 5 | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
 | Art. 9 | 26.04.2009 | 01.01.2010 | geändert | - |
 | Art. 10 | 26.04.2009 | 01.01.2010 | geändert | - |
 | Art. 11 Abs. 1 | 26.04.2009 | 01.01.2010 | geändert | - |
 | Art. 11 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 11 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 11 Abs. 3 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
 | Art. 11a | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Art. 11a Abs. 5 | 28.04.2019 | 01.04.2020 | aufgehoben | 2020-1 |
+| Art. 11b | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
+| Art. 11c | 28.04.2019 | 01.04.2020 | eingefügt | 2020-1 |
 | Art. 12 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 12a | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Art. 12a | 28.04.2019 | 01.04.2020 | Titel geändert | 2020-1 |
+| Art. 12a Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
 | Art. 14a | 26.04.2009 | 01.01.2010 | eingefügt | - |
 | Titel IV. | 26.04.2009 | 01.01.2010 | geändert | - |
 | Art. 17 Abs. 4 | 25.04.2004 | 25.04.2004 | geändert | - |
