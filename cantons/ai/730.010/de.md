@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "730.010"
 title: "Energieverordnung"
 lang: "de"
-version: "2014-03-11"
-source: "https://www.lexfind.ch/tolv/2929/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/930"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Energieverordnung *
 (EnerV)
-vom 24. Juni 2002 (Stand 11. März 2014)
+vom 24. Juni 2002 (Stand 1. April 2020)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872 und Art. 21 des Energiegesetzes vom 29. April 2001 (EnerG), *
@@ -99,8 +99,7 @@ Stand der Technik
 
 Die gemäss dieser Verordnung notwendigen Massnahmen sind nach dem
 Stand der Technik zu planen und auszuführen. Soweit Gesetz und Verordnung nichts anderes bestimmen, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der
-Fachorganisationen. Diese werden von der Standeskommission bezeichnet
-und öffentlich publiziert.
+Fachorganisationen. *
 1
 
 Art. 4
@@ -121,16 +120,39 @@ Art. 5 *
 
 Nachweispflicht für den winterlichen Wärmeschutz
 
-Der Nachweis eines ausreichenden winterlichen Wärmeschutzes bei Neubauten und Erweiterungsbauten sowie energierelevanten Umnutzungen
-kann wahlweise nach Art. 8 und 9 (Systemnachweis) oder nach Art. 10
-(Nachweis von Einzelanforderungen) dieser Verordnung erfolgen.
+Die Anforderungen an den Wärmeschutz von Gebäuden richten sich - ausser bei Kühlräumen, Gewächshäusern und Traglufthallen - nach den Abs. 2
+bis 4. *
 1
 
-Für die Berechnung des Heizwärmebedarfs (Qh) sind die Klimadaten der
-Klimastation St.Gallen zu verwenden. Dabei gilt der mit den Werten gemäss
-Anhang 1 errechnete Grenzwert für eine Jahresmitteltemperatur von 8.5°C.
-Er wird um 8% pro K höhere oder tiefere Jahresmitteltemperatur der Klimastation reduziert oder erhöht.
+Für den Nachweis eines ausreichenden Wärmeschutzes gilt die von der
+Standeskommission als anwendbar erklärte Norm, mit folgenden Einschränkungen: *
 2
+
+a) *
+
+b) *
+
+Einhaltung von Einzelanforderungen an die Wärmedämmung der einzelnen Teile der Gebäudehülle: für Neubauten und für neue Bauteile
+bei Umbauten und Umnutzungen gelten die Anforderungen gemäss
+Anhang 1; für alle vom Umbau oder von der Umnutzung betroffenen
+Bauteile gelten die Anforderungen gemäss Anhang 2;
+Einhaltung einer Systemanforderung in Form eines spezifischen
+Heizwärmebedarfs und einer spezifischen Heizleistung: die Berechnung des Grenzwerts für die Systemanforderung und die spezifische
+Heizleistung erfolgt mit den Werten gemäss Anhang 3.
+
+Beim Systemnachweis sind die Daten der Klimastation St.Gallen zu verwenden. Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt der mit den Werten von Anhang 3 errechnete Grenzwert Qh,li für eine Jahresmitteltemperatur von
+9.4°C. Er wird um 6% pro K höhere oder tiefere Jahresmitteltemperatur der
+Klimastation reduziert oder erhöht. Die Anpassung des Grenzwerts P erfolgt
+entsprechend der Abweichung der Auslegungstemperatur zu -8°C. *
+3
+
+Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
+umfassen, die Bauteile aufweisen, die vom Umbau oder der Umnutzung
+betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen
+Räume können ebenfalls in den Systemnachweis einbezogen werden. Der
+Heizwärmebedarf darf den in früher erteilten Baubewilligungen, direkt oder
+indirekt über Einzelanforderungen, geforderten Grenzwert nicht überschreiten. *
+4
 
 Art. 6 *
 1
@@ -138,6 +160,12 @@ Art. 6 *
 Nachweispflicht für den sommerlichen Wärmeschutz
 
 Der sommerliche Wärmeschutz ist nachzuweisen.
+
+3
+
+730.010
+
+Kanton Appenzell Innerrhoden
 
 Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die
 Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der
@@ -168,69 +196,44 @@ keine Erhöhung oder Absenkung der Raumlufttemperaturen verbunden ist
 und somit keine höhere Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
 2
 
-3
-
-730.010
-
-Kanton Appenzell Innerrhoden
-
-Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss dieser Verordnung sind befreit:
+Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle sind befreit: *
 3
 
 a)
-b)
-c)
+b) *
+c) *
+d) *
+e) *
 
 Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
 (provisorische Bauten);
-Umnutzungen, wenn keine Räume neu unter Art. 6 dieser Verordnung fallen;
-Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird.
+Umnutzungen, wenn keine Räume betroffen sind, die gekühlt werden, oder bei denen eine Kühlung nicht erwünscht ist;
+Vorhaben, für die nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird und die Behaglichkeit gewährleistet ist;
+Hallenbäder und Räume, welche nicht dem längeren Aufenthalt von
+Personen dienen;
+Bauteile, die aus betrieblichen Gründen nicht ausgerüstet werden
+können.
 
 Art. 8 *
 
-Systemnachweis bei Neubauten
-
-Der Heizwärmebedarf (Qh) von Neubauten, berechnet nach der entsprechenden SIA-Norm darf die Grenzwerte gemäss Anhang 1 dieser Verordnung, unter Berücksichtigung der Korrektur nach der mittleren Aussentemperatur, nicht überschreiten.
-1
+…
 
 Art. 9 *
 
-Systemnachweis bei Umbauten und Umnutzungen
-
-Der Heizwärmebedarf (Qh) bei Umbauten und Umnutzungen, berechnet
-nach der entsprechenden SIA-Norm, darf die Grenzwerte gemäss Anhang 1
-dieser Verordnung, unter Berücksichtigung der Korrektur nach der mittleren
-Aussentemperatur, nicht überschreiten.
-1
-
-Der Nachweis hat alle Räume zu umfassen, die Bauteile aufweisen, die
-vom Umbau oder von der Umnutzung betroffen werden. Die davon nicht
-betroffenen Räume können ebenfalls in den Systemnachweis einbezogen
-werden. Der Heizwärmebedarf darf den in früher erteilten Baubewilligungen,
-direkt oder indirekt über Einzelanforderungen, geforderten Grenzwert nicht
-überschreiten.
-2
-
-Art. 10 *
-
-Nachweis von Einzelanforderungen
-
-Für Neubauten und neue Bauteile bei Umbauten und Umnutzungen gelten
-die Anforderungen gemäss Anhang 2.
-1
-
-Für alle vom Umbau oder von der Umnutzung betroffenen Bauteile gelten
-die Anforderungen gemäss Anhang 3.
-2
+…
 
 4
 
 Kanton Appenzell Innerrhoden
+Art. 10 *
+
+…
+
 Art. 11
 
-730.010
-
 Kühlräume
+
+730.010
 
 Bei Kühl- und Tiefkühlräumen, die auf weniger als 8°C gekühlt werden, darf
 der mittlere Wärmezufluss durch die umschliessenden Bauteile 5 W/m² nicht
@@ -257,11 +260,12 @@ Art. 12 *
 
 Gewächshäuser und Traglufthallen
 
-Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, und beheizte Traglufthallen, sind von den Anforderungen gemäss Art. 8 bis 10 dieser Verordnung
-ausgenommen.
+Für Gewächshäuser, in denen zur Aufzucht, Produktion oder Vermarktung
+von Pflanzen vorgegebene Wachstumsbedingungen aufrechterhalten werden müssen, kann die Standeskommission Normen und Empfehlungen von
+Fachorganisationen als anwendbar erklären. *
 1
 
-Es gelten die Anforderungen gemäss den von der Standeskommission bezeichneten Normen und Empfehlungen von Fachorganisationen.
+Für Traglufthallen kann die Standeskommission Normen und Empfehlungen von Fachorganisationen als anwendbar erklären. *
 2
 
 Art. 12a * Flächenheizungen
@@ -272,22 +276,37 @@ Neubauten für den Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzei
 III. Erweiterte Anforderungen an Neubauten
 Art. 13
 
-Höchstanteil an nichterneuerbaren Energien
+Anforderungen Neubau *
 
-Neubauten und Erweiterungen an bestehenden Bauten (Aufstockungen
-und Anbauten) müssen so gebaut und ausgerüstet werden, dass höchstens
-80% des zulässigen Wärmebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
+Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung
+und Klimatisierung in Neubauten darf den Wert gemäss Anhang 4 nicht
+überschreiten. *
 1
 
 5
 
 730.010
-Art. 14
 
 Kanton Appenzell Innerrhoden
+
+Bei den Kategorien VI und XI gilt die Anforderung ohne Berücksichtigung
+des Bedarfs für Warmwasser. Bei Vorhaben der Kategorie VI, XI und XII
+sind mindestens 20% der Energie für die Wassererwärmung aus erneuerbaren Energien zu decken. Bei Vorhaben der Kategorie XII ist die Nutzung der
+Abwärme aus Fortluft, Bade- und Duschwasser zu optimieren. *
+2
+
+3
+
+Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden. *
+
+Für die Gewichtung der Energieträger gelten die von der Standeskommission festgelegten Gewichtungsfaktoren. *
+4
+
+Art. 14
+
 Befreiung
 
-Erweiterungen von bestehenden Bauten sind von den Anforderungen gemäss Art. 13 dieser Verordnung befreit, wenn die neu geschaffene Energiebezugsfläche
+Erweiterungen von bestehenden Bauten sind von den Anforderungen gemäss Anhang 4 befreit, wenn die neu geschaffene Energiebezugsfläche *
 1
 
 a) *
@@ -300,95 +319,84 @@ Art. 15
 
 Berechnungsregeln
 
-Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert
-für den Heizwärmebedarf und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss der entsprechenden SIA-Norm.
+Zur Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser, Lüftung und Klimatisierung wird der Nutzwärmebedarf für Heizung
+Qh,eff und Warmwasser QWW mit den Nutzgraden ŋ der gewählten Wärmeerzeugungen dividiert und mit dem Gewichtsfaktor g der eingesetzten Energieträger multipliziert sowie der ebenfalls mit dem entsprechenden
+Gewichtsfaktor g gewichtete Elektrizitätsaufwand für Lüftung und Klimatisierung addiert. *
 1
 
+In der Regel wird nur die dem Gebäude zugeführte hochwertige Energie für
+Raumheizung, Warmwasser, Lüftung und Raumklimatisierung in den Energiebedarf eingerechnet. Die nutzungsabhängigen Prozessenergien werden
+nicht in den Energiebedarf eingerechnet. *
 2
 
-Elektrizität wird mit dem Faktor 2 gewichtet. *
-
-Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung
-des Heizwärmebedarfs der effektive Energiebedarf für Lüftung inkl. Energiebedarf für Luftförderung eingesetzt werden. Der hygienisch notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten. *
+Elektrizität aus Eigenstromerzeugung wird nicht in die Berechnung des
+gewichteten Energiebedarfs einbezogen. Ausgenommen ist Elektrizität aus
+Wärme-Kraft-Kopplungs-Anlagen. *
 3
 
+Für die Gewichtung der Energieträger gelten die von der Standeskommission festgelegten Gewichtungsfaktoren. *
+4
+
+6
+
+Kanton Appenzell Innerrhoden
 Art. 16 *
+
+730.010
 
 Nachweis bei Standardlösungen
 
-Die Anforderung gemäss Art. 13 dieser Verordnung gilt als erfüllt, wenn
-eine der folgenden Standardlösungen fachgerecht ausgeführt wird:
+Für Ein- und Mehrfamilienhäuser gilt die Anforderung an Neubauten als erbracht, wenn eine der Standardlösungskombinationen aus Gebäudehülle
+oder Wärmeerzeugung gemäss Anhang 5 fachgerecht umgesetzt wird. *
 1
+
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+k) *
+l) *
+
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+
+Art. 16a * Berechnungsgrundlage Eigenstromproduktion bei Neubauten
+Die auf der Parzelle installierte Elektrizitätserzeugungsanlage bei Neubauten muss mindestens 10W pro m² Energiebezugsfläche leisten, wobei pro
+Anlage nicht mehr als 30kW verlangt sind.
+1
+
+Von dieser Anforderung befreit sind Erweiterungen von bestehenden Gebäuden, wenn die neu geschaffene Energiebezugsfläche
+2
 
 a)
 b)
 
-c)
+weniger als 50m² oder
+maximal 20% der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1'000m² beträgt.
 
-d)
+Elektrizität aus Wärme-Kraft-Kopplungs-Anlagen wird nur berücksichtigt,
+wenn sie nicht zur Erfüllung der Anforderung an die Deckung des Wärmebedarfs eingerechnet wird.
+3
 
-6
-
-Verbesserte Wärmedämmung: U-Wert opake Bauteile gegen aussen
-höchstens 0.12 W/m²K und U-Wert Fenster höchstens 1.0 W/m²K;
-Verbesserte Wärmedämmung, Komfortlüftung:
-1.
-U-Wert opake Bauteile gegen aussen höchstens 0.15 W/m²K
-und U-Wert Fenster höchstens 1.0 W/m²K;
-2.
-Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
-Verbesserte Wärmedämmung, Solaranlage:
-1.
-U-Wert opake Bauteile gegen aussen höchstens 0.15 W/m²K
-und U-Wert Fenster höchstens 1.0 W/m²K;
-2.
-Sonnenkollektoren für Wassererwärmung mindestens 2% der
-Energiebezugsfläche. Als Mass der Sonnenkollektorenfläche
-gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Holzfeuerung, Solaranlage:
-1.
-Holzfeuerung für Heizung;
-
-Kanton Appenzell Innerrhoden
-
-730.010
-
-2.
-
-e)
-f)
-
-g)
-
-h)
-
-i)
-
-k)
-
-l)
-
-Sonnenkollektoren für Wassererwärmung mindestens 2% der
-Energiebezugsfläche. Als Mass der Sonnenkollektorenfläche
-gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Automatische Holzfeuerung: Automatische Holzfeuerung für Heizung
-und Wassererwärmung ganzjährig (z.B. Pelletheizung);
-Wärmepumpe mit Erdsonde oder Wasser: Elektrisch angetriebene
-Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder WasserWasser-Wärmepumpe mit Grund- oder Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung ganzjährig;
-Wärmepumpe mit Aussenluft: Elektrisch angetriebene AussenluftWasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig. Die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung ohne zusätzliche elektrische Nachwärmung erbracht werden
-kann. Maximale Vorlauftemperatur von 35°C für die Heizung;
-Komfortlüftung und Solaranlage:
-1.
-Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
-2.
-Sonnenkollektoren für Heizung und Wassererwärmung mindestens 5% der Energiebezugsfläche. Als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Solaranlage: Sonnenkollektoren für Heizung und Wassererwärmung
-mindestens 7% der Energiebezugsfläche. Als Mass der Sonnenkollektorenfläche gilt die Fläche von verglasten, selektiv beschichteten
-Absorbern;
-Abwärme: Nutzung von Abwärme, z.B. Fernwärme aus Kehrichtverbrennungsanlagen, warme Fernwärme aus Abwasserreinigungsanlagen oder Abwärme aus Industrie, für Heizung und Wassererwärmung
-ganzjährig;
-Wärmekraftkoppelung: Wärmekraftkoppelungsanlage mit einem elektrischen Wirkungsgrad von mindestens 30% für mindestens 70% des
-Wärmebedarfs für Heizung und Warmwasser.
+Wird aufgrund von besonderen Verhältnissen eine Befreiung gewährt und
+ist eine Eigenstromproduktion nicht möglich, ist die Elektrizitätserzeugungspflicht mit einer weitergehenden Energieeffizienz abzugelten. Die gewichtete
+Energiekennzahl für Heizung, Warmwasser, Lüftung und Klimatisierung
+muss dabei um mindestens 10% unterschritten werden.
+4
 
 7
 
@@ -397,8 +405,7 @@ Wärmebedarfs für Heizung und Warmwasser.
 Kanton Appenzell Innerrhoden
 
 IV. Verbrauchsabhängige Heiz- und
-Warmwasserkostenabrechnung in Neubauten und bei
-wesentlichen Erneuerungen *
+Warmwasserkostenabrechnung *
 Art. 17
 
 Abrechnung
@@ -409,8 +416,7 @@ Wärmeverbrauch (Heizenergie und evtl. Warmwasser) zum überwiegenden
 Teil anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
 1
 
-Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Bundesamt für Metrologie anerkannt
-wird. *
+Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Eidgenössische Institut für Metrologie anerkannt wird. *
 2
 
 Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze einzuhalten. *
@@ -435,7 +441,7 @@ Art. 19
 Wärmeerzeugung
 
 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
-Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 4 dieser
+Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 7 dieser
 Verordnung nicht unterschreiten. *
 1
 
@@ -452,11 +458,10 @@ Der Neueinbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers ist in 
 3
 
 a)
-b)
+b) *
 
 das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
-das Brauchwarmwasser primär mittels erneuerbarer Energie oder
-nicht anders nutzbarer Abwärme erwärmt wird.
+das Brauchwarmwasser zu mindestens 50% mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme erwärmt wird.
 
 Mit fossilen Brennstoffen betriebene Heizkessel bei Neubauten mit einer
 Absicherungstemperatur von weniger als 110°C müssen die Kondensationswärme ausnützen können. *
@@ -464,6 +469,77 @@ Absicherungstemperatur von weniger als 110°C müssen die Kondensationswärme au
 
 Die Anforderung gemäss Abs. 4 gilt auch beim Ersatz einer Wärmeerzeugungsanlage, soweit dies technisch möglich und der Aufwand verhältnismässig ist. *
 5
+
+Art. 19a * Grenzwerte für den Elektrizitätsbedarf
+Für Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1‘000m² muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf gemäss der von der Standeskommission für anwendbar erklärten Norm einer Fachorganisation nachgewiesen werden. Davon ausgenommen sind Wohnbauten oder Teile davon.
+1
+
+Art. 19b * Erneuerbare Wärme bei Wärmeerzeugerersatz
+Der Ersatz eines Wärmeerzeugers in bestehenden Bauten mit Wohnnutzung ist bewilligungspflichtig.
+1
+
+2
+
+Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass
+
+a)
+b)
+c)
+
+die fachgerechte Umsetzung einer Standardlösung gemäss Anhang
+6 gewährleistet ist;
+die Zertifizierung des Gebäudes nach Minergie ausgewiesen ist oder
+bei der Gebäudeeffizienz die Klasse D beim Gebäudeenergieausweis
+der Kantone erreicht ist.
+
+Für die Festlegung der Standardlösung gilt ein massgebender Energiebedarf für die Heizung und das Warmwasser von 100kWh/m²a.
+3
+
+4
+
+Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden.
+
+Von den Anforderungen befreit sind Bauten mit gemischter Nutzung, wenn
+der Wohnanteil 150m² Energiebezugsfläche nicht überschreitet.
+5
+
+9
+
+730.010
+
+Kanton Appenzell Innerrhoden
+
+Werden ausserordentliche Verhältnisse geltend gemacht, ist zuhanden der
+zuständigen Stelle aufzuzeigen, dass keine der elf Standardlösungen gemäss Anhang 6 realisiert werden kann.
+6
+
+Art. 19c * Ausnahmen ortsfeste elektrische Widerstandsheizungen
+Vom Verbot, ortsfeste elektrische Widerstandsheizungen zu installieren
+oder zu ersetzen, können Ausnahmen bewilligt werden, wenn die betroffene
+Baute abgelegen oder schlecht zugänglich ist und die Installation eines
+anderen Heizsystems technisch nicht möglich, wirtschaftlich nicht zumutbar
+oder in Anbetracht der Gesamtumstände unverhältnismässig ist. Solche
+Ausnahmen können insbesondere bewilligt werden für:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+Kirchen und Kapellen;
+Bergbahnstationen;
+Alphütten;
+Bergrestaurants;
+Schutzbauten;
+provisorische Bauten;
+für die Beheizung einzelner Arbeitsplätze in ungenügend oder nicht
+beheizten Räumen;
+allein stehende, öffentliche Aufenthalts- und Toilettenanlagen.
 
 Art. 20
 
@@ -475,17 +551,24 @@ Fussbodenheizungen höchstens 35°C betragen. Ausgenommen sind Hallenheizungen m
 1
 
 Folgende neue und umzubauende Installationen inklusive Armaturen und
-Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Anhang 5 dieser Verordnung gegen Wärmeverluste zu dämmen: *
+Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Anhang 8 dieser Verordnung gegen Wärmeverluste zu dämmen: *
 2
 
 a)
 b)
 c)
-d)
+
+10
 
 Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
 Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
 Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
+
+Kanton Appenzell Innerrhoden
+d)
+
+730.010
+
 Warmwasserleitungen vom Speicher bis und mit Verteiler.
 
 In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30°C und bei Armaturen,
@@ -494,21 +577,15 @@ Dämmstärken gelten für Betriebstemperaturen bis 90°C, bei höheren
 Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 3
 
-Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 6 dieser
+Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 9 dieser
 Verordnung nicht überschritten werden. *
 4
-
-9
-
-730.010
-
-Kanton Appenzell Innerrhoden
 
 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Abs. 2 dieses Artikels anzupassen, soweit es die örtlichen Platzverhältnisse zulassen. *
 5
 
 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
-Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30°C beheizt werden.
+Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30°C beheizt werden. In diesem Fall ist mindestens eine Anlage zur Referenzraumregelung pro Wohnoder Nutzeinheit zu installieren. *
 6
 
 7
@@ -536,10 +613,18 @@ Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerü
 nach dem Stand der Technik aufweist. *
 1
 
+11
+
+730.010
+
+Kanton Appenzell Innerrhoden
+
 Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer
 kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder
-mit einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 1'000 m³/h beträgt und die Betriebsdauer mehr als
-500 Stunden pro Jahr beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anlage. *
+mit einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 1'000m³/h und die Betriebsdauer mehr als 500 Stunden
+pro Jahr beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im
+gleichen Gebäude als eine Anlage. Andere Lösungen sind zulässig, wenn
+mit einer Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch eintritt. *
 2
 
 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und in Kanälen folgende Werte nicht überschreiten:
@@ -560,21 +645,16 @@ bis 10'000 m³/h: 6 m/s,
 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten
 Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1'000 Jahresbetriebsstunden
 und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind
-10
-
-Kanton Appenzell Innerrhoden
-
-730.010
-
 Bei lufttechnischen Anlagen für Räume oder Raumgruppen mit wesentlich
 abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen.
 4
 
 Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
 nach Temperaturdifferenz im Auslegefall und λ-Wert des Dämmmaterials
-gemäss Anhang 7 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen wie z.B. bei Kreuzungen,
-Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen
-im Bereich der thermischen Hülle sowie im Falle von Platzproblemen bei Erneuerungen und Sanierungen können die Dämmstärken reduziert werden. *
+gemäss der von der Standeskommission bezeichneten Norm gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen, z.B. bei kurzen Leitungsstücken, Kreuzungen, Wand- und
+Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich
+der thermischen Hülle sowie im Falle von Platzproblemen bei Erneuerungen
+und Sanierungen, können die Dämmstärken reduziert werden. *
 5
 
 Art. 22a * Anlagen für Kühlung, Be- und Entfeuchtung
@@ -582,6 +662,12 @@ Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für
 Kühlung, Be- und Entfeuchtung ist zulässig, wenn der elektrische Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusive allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung 7 W/m² in
 Neubauten und 12 W/m² in bestehenden Bauten nicht überschreitet.
 1
+
+12
+
+Kanton Appenzell Innerrhoden
+
+730.010
 
 Bei Anlagen für die Komfortlüftung, die nicht unter Abs. 1 dieses Artikels
 fallen, sind die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung nach dem Stand der Technik auszulegen und zu betreiben.
@@ -597,12 +683,6 @@ Notheizungen bei Wärmepumpen dürfen insbesondere für Aussentemperaturen unter
 
 Notheizungen bei handbeschickten Holzheizungen sind bis zu einer Leistung von 50% des Leistungsbedarfs zulässig.
 2
-
-11
-
-730.010
-
-Kanton Appenzell Innerrhoden
 
 VI. Grossverbraucher
 Art. 23
@@ -630,6 +710,12 @@ Grossverbraucher können sich zu Gruppen zusammenschliessen. Sie organisieren si
 Mitgliedern.
 2
 
+13
+
+730.010
+
+Kanton Appenzell Innerrhoden
+
 VII. Vollzug
 Art. 25
 
@@ -643,12 +729,7 @@ Der Projektnachweis ist sowohl von der Bauherrschaft als auch vom
 Projektverantwortlichen zu unterzeichnen.
 2
 
-12
-
-Kanton Appenzell Innerrhoden
 Art. 26
-
-730.010
 
 Ausführungsbestätigung
 
@@ -659,12 +740,39 @@ des Objektes hat die Bauherrschaft gegenüber dem zuständigen Departement zu be
 Die Bestätigung hat schriftlich zu erfolgen und sie muss von der Bauherrschaft und vom Projektverantwortlichen unterzeichnet sein.
 2
 
+Art. 26a * GEAK
+1
+
+Der Kanton anerkennt den Gebäudeausweis der Kantone (GEAK).
+
+Eigentümer, die für Sanierungsmassnahmen an der Gebäudehülle eine Finanzhilfe beantragen, haben zusammen mit dem Beitragsgesuch einen gültigen Gebäudeenergieausweis der Kantone Plus für das betreffende Gebäude einzureichen, soweit der Gebäudeenergieausweis der Kantone Plus für
+diese Gebäudekategorie zur Verfügung steht und die Subvention den im
+harmonisierten Fördermodell der Kantone festgelegten Betrag übersteigt.
+Befreit sind Bauvorhaben mit Minergie-Zertifikat.
+2
+
 VIII. Schlussbestimmung *
 Art. 27 *
+Art. 27a *
+
+14
 
 …
 
-Art. 27a *
+Kanton Appenzell Innerrhoden
+
+730.010
+
+Art. 27b * Übergangsbestimmung
+Diese Verordnung findet auf sämtliche nach dem Inkrafttreten eingereichte
+Bau-, Heizungs- und Fördergesuche Anwendung.
+1
+
+Art. 27c * Vollzug
+1
+
+Die Standeskommission regelt den weiteren Vollzug.
+
 Art. 28
 
 Inkrafttreten
@@ -673,7 +781,7 @@ Diese Verordnung tritt nach Annahme durch den Grossen Rat gleichzeitig
 mit dem Energiegesetz vom 29. April 2001 in Kraft.
 1
 
-13
+15
 
 730.010
 
@@ -1000,7 +1108,7 @@ geändert
 
 -
 
-14
+16
 
 730.010
 
@@ -1305,7 +1413,691 @@ aufgehoben
 
 -
 
-15
+03.02.2020
+
+01.04.2020
+
+Art. 3 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 5 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 5 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 5 Abs. 2, a)
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 5 Abs. 2, b)
+
+eingefügt
+
+2020-2
+
+17
+
+730.010
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+03.02.2020
+
+01.04.2020
+
+Art. 5 Abs. 3
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 5 Abs. 4
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 7 Abs. 3
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 7 Abs. 3, b)
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 7 Abs. 3, c)
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 7 Abs. 3, d)
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 7 Abs. 3, e)
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 8
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 9
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 10
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 11 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 12 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 12 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 13
+
+Titel geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 13 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 13 Abs. 2
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 13 Abs. 3
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 13 Abs. 4
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 14 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 15 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 15 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 15 Abs. 3
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 15 Abs. 4
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, a)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, b)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, c)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, d)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, e)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, f)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, g)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, h)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, i)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, k)
+
+aufgehoben
+
+2020-2
+
+18
+
+730.010
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+03.02.2020
+
+01.04.2020
+
+Art. 16 Abs. 1, l)
+
+aufgehoben
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 16a
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Titel IV.
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 17 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 19 Abs. 1
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 19 Abs. 3, b)
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 19a
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 19b
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 19c
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 20 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 20 Abs. 4
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 20 Abs. 6
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 22 Abs. 2
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 22 Abs. 5
+
+geändert
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 26a
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 27b
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Art. 27c
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Anhang 01
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 02
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 03
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 04
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 05
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 06
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 07
+
+Name und Inhalt 2020-2
+geändert
+
+03.02.2020
+
+01.04.2020
+
+Anhang 08
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Anhang 09
+
+eingefügt
+
+2020-2
+
+03.02.2020
+
+01.04.2020
+
+Anhang 10
+
+eingefügt
+
+2020-2
+
+19
 
 730.010
 
@@ -1402,6 +2194,16 @@ eingefügt
 
 -
 
+Art. 3 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 5
 
 15.06.2009
@@ -1411,6 +2213,66 @@ Art. 5
 geändert
 
 -
+
+Art. 5 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 5 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 5 Abs. 2, a)
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 5 Abs. 2, b)
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 5 Abs. 3
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 5 Abs. 4
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
 
 Art. 6
 
@@ -1432,6 +2294,56 @@ geändert
 
 -
 
+Art. 7 Abs. 3
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 7 Abs. 3, b)
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 7 Abs. 3, c)
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 7 Abs. 3, d)
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 7 Abs. 3, e)
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
 Art. 8
 
 15.06.2009
@@ -1442,6 +2354,16 @@ geändert
 
 -
 
+Art. 8
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
 Art. 9
 
 25.10.2004
@@ -1461,6 +2383,16 @@ Art. 9
 geändert
 
 -
+
+Art. 9
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
 
 Art. 10
 
@@ -1472,6 +2404,16 @@ geändert
 
 -
 
+Art. 10
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
 Art. 11 Abs. 2
 
 15.06.2009
@@ -1482,6 +2424,31 @@ geändert
 
 -
 
+20
+
+730.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 11 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 12
 
 25.10.2004
@@ -1501,6 +2468,26 @@ Art. 12
 geändert
 
 -
+
+Art. 12 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 12 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
 
 Art. 12a
 
@@ -1512,6 +2499,66 @@ eingefügt
 
 -
 
+Art. 13
+
+03.02.2020
+
+01.04.2020
+
+Titel geändert
+
+2020-2
+
+Art. 13 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 13 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 13 Abs. 3
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 13 Abs. 4
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 14 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 14 Abs. 1, a)
 
 25.10.2004
@@ -1521,6 +2568,16 @@ Art. 14 Abs. 1, a)
 geändert
 
 -
+
+Art. 15 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
 
 Art. 15 Abs. 2
 
@@ -1532,6 +2589,16 @@ geändert
 
 -
 
+Art. 15 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 15 Abs. 3
 
 15.09.2009
@@ -1541,6 +2608,26 @@ Art. 15 Abs. 3
 geändert
 
 -
+
+Art. 15 Abs. 3
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 15 Abs. 4
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
 
 Art. 16
 
@@ -1552,7 +2639,173 @@ geändert
 
 -
 
+Art. 16 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 16 Abs. 1, a)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, b)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, c)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, d)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, e)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, f)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, g)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, h)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, i)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, k)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16 Abs. 1, l)
+
+03.02.2020
+
+01.04.2020
+
+aufgehoben
+
+2020-2
+
+Art. 16a
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
 Titel IV.
+
+15.06.2009
+
+01.01.2010
+
+geändert
+
+-
+
+21
+
+730.010
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Titel IV.
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
+Art. 17 Abs. 2
 
 15.06.2009
 
@@ -1564,13 +2817,13 @@ geändert
 
 Art. 17 Abs. 2
 
-15.06.2009
+03.02.2020
 
-01.01.2010
+01.04.2020
 
 geändert
 
--
+2020-2
 
 Art. 17 Abs. 3
 
@@ -1612,6 +2865,16 @@ geändert
 
 -
 
+Art. 19 Abs. 1
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 19 Abs. 3
 
 15.06.2009
@@ -1621,6 +2884,16 @@ Art. 19 Abs. 3
 eingefügt
 
 -
+
+Art. 19 Abs. 3, b)
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
 
 Art. 19 Abs. 4
 
@@ -1632,21 +2905,6 @@ eingefügt
 
 -
 
-16
-
-730.010
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 19 Abs. 5
 
 15.06.2009
@@ -1656,6 +2914,36 @@ Art. 19 Abs. 5
 eingefügt
 
 -
+
+Art. 19a
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 19b
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 19c
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
 
 Art. 20 Abs. 1
 
@@ -1687,6 +2975,16 @@ geändert
 
 -
 
+Art. 20 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 20 Abs. 4
 
 25.10.2004
@@ -1707,6 +3005,16 @@ geändert
 
 -
 
+Art. 20 Abs. 4
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 20 Abs. 5
 
 25.10.2004
@@ -1716,6 +3024,16 @@ Art. 20 Abs. 5
 geändert
 
 -
+
+Art. 20 Abs. 6
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
 
 Art. 20 Abs. 7
 
@@ -1757,6 +3075,16 @@ geändert
 
 -
 
+Art. 22 Abs. 2
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
+
 Art. 22 Abs. 5
 
 15.06.2009
@@ -1766,6 +3094,16 @@ Art. 22 Abs. 5
 eingefügt
 
 -
+
+Art. 22 Abs. 5
+
+03.02.2020
+
+01.04.2020
+
+geändert
+
+2020-2
 
 Art. 22a
 
@@ -1797,6 +3135,21 @@ geändert
 
 -
 
+22
+
+730.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 24 Abs. 1
 
 15.06.2009
@@ -1806,6 +3159,16 @@ Art. 24 Abs. 1
 geändert
 
 -
+
+Art. 26a
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
 
 Titel VIII.
 
@@ -1867,6 +3230,26 @@ aufgehoben
 
 -
 
+Art. 27b
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Art. 27c
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
 Anhang 01
 
 15.06.2009
@@ -1877,6 +3260,15 @@ Inhalt geändert
 
 -
 
+Anhang 01
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
+
 Anhang 02
 
 15.06.2009
@@ -1885,7 +3277,14 @@ Anhang 02
 
 Inhalt geändert
 
--
+Anhang 02
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
 
 Anhang 03
 
@@ -1895,7 +3294,14 @@ Anhang 03
 
 Inhalt geändert
 
--
+Anhang 03
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
 
 Anhang 04
 
@@ -1905,7 +3311,14 @@ Anhang 04
 
 eingefügt
 
--
+Anhang 04
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
 
 Anhang 05
 
@@ -1915,7 +3328,14 @@ Anhang 05
 
 eingefügt
 
--
+Anhang 05
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
 
 Anhang 06
 
@@ -1925,7 +3345,14 @@ Anhang 06
 
 eingefügt
 
--
+Anhang 06
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
 
 Anhang 07
 
@@ -1935,256 +3362,184 @@ Anhang 07
 
 eingefügt
 
+Anhang 07
+
+03.02.2020
+
+01.04.2020
+
+Name und Inhalt 2020-2
+geändert
+
+Anhang 08
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Anhang 09
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
+Anhang 10
+
+03.02.2020
+
+01.04.2020
+
+eingefügt
+
+2020-2
+
 -
 
-17
+-
+
+-
+
+-
+
+-
+
+-
+
+23
 
 Kanton Appenzell Innerrhoden
 
 730.010-A1
 
-Anhang 1: Grenzwerte für den
-Heizwärmebedarf pro Jahr von Neubauten,
-Umbauten und Umnutzungen (Art. 5 Abs. 2,
-Art. 8 und Art. 9 Abs. 1)
-(Stand 1. Januar 2009)
+Anhang 1: Einzelbauteilgrenzwert bei
+Neubauten und neuen Bauteilen
 
-Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8.5 °C
-Jahresmitteltemperatur)
-Gebäudekategorie
+Grenzwerte Uli in W/(m2K)
+Mit Wärmebrückennachweis
+Bauteil gegen
 
-Grenzwerte für
-Neubauten
-Qh,li0
-Qh,li
-MJ/m2
-MJ/m2
+Aussenklima oder weniger als 2
+m im Erdreich
 
-I
+unbeheizte Räume oder mehr als 2 m im Erdreich
 
-Wohnen MFH
+Opake Bauteile (Dach,
+Decke, Wand, Boden)
+Fenster, Fenstertüren
 
-55
+0.17
 
-65
+0.25
 
-II
+1.0
 
-Wohnen EFH
+1.3
 
-65
+Türen
 
-65
+1.2
 
-III
+1.5
 
-Verwaltung
+Tore
 
-65
+1.7
 
-85
+2.0
 
-IV
+Storenkasten
 
-Schulen
+0.5
 
-70
+0.5
 
-70
+Bauteil
 
-V
+Längenbezogener Wärmedurchgangskoeffizient Ψ
 
-Verkauf
+Grenzwert
 
-50
+Typ 1: Auskragungen in Form von Platten
+oder Riegeln
+Typ 2: Unterbrechung der Wärmedämmschicht durch Wände, Böden oder Decken
+Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten
+Typ 5: Fensteranschlag
 
-65
+0.3
 
-VI
+Punktbezogener Wärmedurchgangskoeffizient χ
 
-Restaurants
+Grenzwert
 
-95
+Punktuelle Durchdringungen der Wärmedämmung
 
-75
+0.3
 
-VII
+W/(m·K)
 
-Versammlungslokale
+0.2
+0.2
 
-95
+0.15
 
-75
-
-VIII
-
-Spitäler
-
-80
-
-80
-
-IX
-
-Industrie
-
-60
-
-70
-
-X
-
-Lager
-
-60
-
-70
-
-XI
-
-Sportbauten
-
-75
-
-70
-
-XII
-
-Hallenbäder
-
-70
-
-90
-
-Grenzwerte für Umbauten und
-Umnutzungen
-Qh,li_Umbauten/Umnutzungen
-MJ/m2
-
-1.25 * Qh,li_Neubauten
+W/K
 
 1
 
-730.010-A2
-
 Kanton Appenzell Innerrhoden
 
-Anhang 2: U-Wert-Grenzwert bei Neubauten
-(Art. 10 Abs. 1)
-(Stand 1. Januar 2009)
+730.010-A2
 
-Bauteil gegen Bauteil
-
-opake Bauteile, Dach,
-Decke, Wand, Boden
-opake Bauteile mit Flächenheizungen
-Fenster, Fenstertüren und
-Türen
-Fenster mit vorgelagerten
-Heizkörpern
-Tore (Türen
-grösser als 6 m²)
-Storenkasten
+Anhang 2: Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen
 
 Grenzwerte Uli in W/(m2K)
-mit Wärmebrückennachweis
+Bauteil gegen
+Aussenklima oder weniger als 2 m im Erdreich
 
-Grenzwerte Uli in W/(m2K)
-ohne Wärmebrückennachweis
-
-Aussenklima
-oder weniger
-als 2 m im
+Unbeheizte
+Räume oder
+mehr als 2 m im
 Erdreich
 
-unbeheizte
-Räume oder
-mehr als 2 m
-im Erdreich
+Opake Bauteile (Dach, Decke, Wand, Boden)
+
 0.25
+
 0.28
 
-Aussenklima
-oder weniger
-als 2 m im
-Erdreich
+Fenster, Fenstertüren
 
-unbeheizte
-Räume oder
-mehr als 2 m
-im Erdreich
+1.0
 
-0.17
+1.3
 
-0.25
+Türen
 
-0.20
+1.2
 
-0.25
+1.5
 
-0.17
+Tore (gemäss SIA Norm 343)
 
-0.25
+1.7
 
-1.30
+2.0
 
-1.60
+Storenkasten
 
-1.30
+0.5
 
-1.60
+0.5
 
-1.00
-
-1.30
-
-1.00
-
-1.30
-
-1.70
-
-2.00
-
-1.70
-
-2.00
-
-0.50
-
-0.50
-
-0.50
-
-0.50
-
-0.20
-
-Längenbezogener Wärmedurchgangskoeffizient 
-Typ 1:
-Typ 2:
-Typ 3:
-Typ 5:
-
-Auskragungen in Form von Platten oder Riegeln
-Unterbrechung der Wärmedämmschicht durch Wände,
-Böden oder Decken
-Unterbrechung der Wärmedämmschicht an horizontalen
-oder vertikalen Gebäudekanten
-Fensteranschlag
-
-Punktbezogener Wärmedurchgangskoeffizient 
-Punktuelle Durchdringungen der Wärmedämmung
-
-Grenzwert
-W/(mꞏK)
-0.30
-0.20
-0.20
-0.10
-Grenzwert
-W/K
-0.30
+Bauteil
 
 1
 
@@ -2192,56 +3547,151 @@ W/K
 
 Kanton Appenzell Innerrhoden
 
-Anhang 3: U-Wert-Grenzwert bei Umbauten
-und Umnutzungen (Art. 10 Abs. 2)
-(Stand 1. Januar 2009)
+Anhang 3: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten
+und Umnutzungen
+Grenzwerte für den Heizwärmebedarf pro Jahr (bei 9.4° C Jahresmitteltemperatur) und die spezifische Heizleistung (bei -8° C Auslegungstemperatur)
+Gebäudekategorie
 
-Grenzwerte Uli in W/(m²K)
-Aussenklima oder
-weniger als 2 m im
-Erdreich
-0.25
+Grenzwerte für Neubauten
 
-unbeheizte Räume oder
-mehr als 2 m im Erdreich
-0.28
+QH,li0
+kWh/m2 a
 
-0.25
+∆QH,li
+kWh/m2 a
 
-0.30
+Grenzwerte für Umbauten und Umnutzungen
+QH,li_Umbauten/Umnutzungen
+kWh/m2 a
 
-opake Bauteile mit Flächenheizungen
+PH,li
+W/m2
 
-0.25
+I
 
-0.28
+Wohnen MFH
 
-Fenster, Fenstertüren und Türen
+13
 
-1.30
+15
 
-1.60
+20
 
-Fenster mit vorgelagerten Heizkörpern
+II
 
-1.00
+Wohnen EFH
 
-1.30
+16
 
-Tore (Türen grösser als 6 m²)
+15
 
-1.70
+25
 
-2.00
+III
 
-Storenkasten
+Verwaltung
 
-0.50
+13
 
-0.50
+15
 
-Bauteil gegen Bauteil
-opake Bauteile, Dach, Decke, Wand, Boden
+25
+
+IV
+
+Schulen
+
+14
+
+15
+
+20
+
+V
+
+Verkauf
+
+7
+
+14
+
+–
+
+VI
+
+Restaurants
+
+16
+
+15
+
+–
+
+VII
+
+Versammlungslokale
+
+18
+
+15
+
+–
+
+VIII
+
+Spitäler
+
+18
+
+17
+
+–
+
+IX
+
+Industrie
+
+10
+
+14
+
+–
+
+X
+
+Lager
+
+14
+
+14
+
+–
+
+XI
+
+Sportbauten
+
+16
+
+14
+
+–
+
+XII
+
+Hallenbäder
+
+15
+
+18
+
+–
+
+1.5 * QH,li_Neubauten
+
+QH,li0 = Basiswert für Heizwärmebedarf (in kWh/m 2)
+∆QH,li = Steigungsfaktor Grenzwert Heizwärmebedarf (in kWh/m 2)
+PH,li = Grenzwert für die spezifische Heizleistung (in W/m2)
 
 1
 
@@ -2249,134 +3699,527 @@ opake Bauteile, Dach, Decke, Wand, Boden
 
 Kanton Appenzell Innerrhoden
 
-Anhang 4: Minimale Dämmstärken bei
-Wassererwärmern sowie Warmwasser- und
-Wärmespeichern (Art. 19 Abs. 1)
-(Stand 1. Januar 2009)
+Anhang 4: Gewichteter Energiebedarf pro
+Jahr für Heizung, Warmwasser, Lüftung und
+Klimatisierung in Neubauten
+Gebäudekategorie
 
-Speicherinhalt
-in Litern
-bis 400
-> 400 bis 2000
-> 2000
+Grenzwerte für Neubauten
+Ehwlk in kWh/m2
 
-Dämmstärke
+I
 
-Dämmstärke
+Wohnen MFH
 
-bei  > 0,03 W/mK
+35
 
-bei  ≤ 0,03 W/mK
+II
 
-bis  ≤ 0,05 W/mK
-110 mm
-130 mm
-160 mm
+Wohnen EFH
 
-90 mm
-100 mm
-120 mm
+35
+
+III
+
+Verwaltung
+
+40
+
+IV
+
+Schulen
+
+35
+
+V
+
+Verkauf
+
+40
+
+VI
+
+Restaurants
+
+45
+
+VII
+
+Versammlungslokale
+
+40
+
+VIII
+
+Spitäler
+
+70
+
+IX
+
+Industrie
+
+20
+
+X
+
+Lager
+
+20
+
+XI
+
+Sportbauten
+
+25
+
+XII
+
+Hallenbäder
+
+keine Anforderung an Ehwlk
 
 1
-
-Kanton Appenzell Innerrhoden
 
 730.010-A5
 
-Anhang 5: Minimale Dämmstärken bei
-Verteilleitungen der Heizung sowie bei
-Warmwasserleitungen (Art. 20 Abs. 2)
-(Stand 1. Januar 2009)
+Kanton Appenzell Innerrhoden
 
-Rohrnennweite
-10 - 15
-20 - 32
-40 - 50
-65 - 80
-100 - 150
-175 - 200
+Anhang 5: Standardlösungskombination Gebäudehülle und Wärmeerzeugung
+Standardlösungskombination
 
-Zoll
+Wärmeerzeugung
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+G
+
+Elektr. Wärmepumpe
+Erdsonde oder Wasser
+
+Automatische Holzfeuerung
+
+Fernwärme aus KVA,
+ARA oder ern. Energie
+
+Elektr. Wärmepumpe
+Aussenluft
+
+Stückholzfeuerung
+
+Gasbetriebene Wärmepumpe
+
+Fossiler Wärmeerzeuger
+
+Gebäudehülle
+
+Anforderungen:
+
+
+
+
+
+
+
+
+
+–
+
+–
+
+–
+
+()
+
+()
+
+()
+
+()
+
+
+
+–
+
+–
+
+
+
+
+
+
+
+–
+
+–
+
+–
+
+–
+
+()
+
+()
+
+()
+
+
+
+–
+
+–
+
+–
+
+()
+
+()
+
+()
+
+()
+
+()
+
+
+
+–
+
+Opake Bauteile gegen
+aussen
+0.17 W/m2K
+1
+
+Fenster
+
+1.00 W/m2K
+
+Kontrollierte Wohnungslüftung
+(KWL)
+Opake Bauteile gegen
+aussen
+0.17 W/m2K
+2
+
+Fenster
+
+1.00 W/m2K
+
+Th. Solaranlage für WW mit mind.
+2% der Energiebezugsfläche (EBF)
+
 3
 
-/8" - 1/2"
-/4" - 11/4"
-11/2" - 2"
-21/2" - 3"
-4" - 6"
-7" - 8"
-3
+Opake Bauteile gegen
+aussen
+0.15 W/m2K
+Fenster
 
-bei  > 0,03 W/mK
+4
 
-bei  ≤ 0,03 W/mK
+1.00 W/m2K
 
-bis  ≤ 0,05 W/mK
-40 mm
-50 mm
-60 mm
-80 mm
+Opake Bauteile gegen
+aussen
+0.15 W/m2K
+Fenster
+
+0.80 W/m2K
+
+Opake Bauteile gegen
+aussen
+0.15 W/m2K
+Fenster
+5
+
+1.00 W/m2K
+
+Kontrollierte Wohnungslüftung
+(KWL)
+Th. Solaranlage für WW mit mind.
+2% der EBF
+
+1
+
+730.010-A5
+
+Kanton Appenzell Innerrhoden
+Opake Bauteile gegen
+aussen
+0.15 W/m2K
+Fenster
+6
+
+0.80 W/m2K
+
+Kontrollierte Wohnungslüftung
+(KWL)
+
+()
+
+()
+
+()
+
+()
+
+()
+
+()
+
+Th. Solaranlage für H+WW mit
+mind. 7% der EBF
+
+ Standardlösungskombination ist möglich (Beispiel: „A1“)
+() Standardlösungskombination ist möglich, aber bereits durch andere abgedeckt (Beispiel „A2“)
+
+Rahmenbedingungen:
+-
+
+2
+
+Die JAZ für gasbetriebene Wärmepumpen muss mindestens 1.4 betragen.
+Der Wirkungsgrad der Wärmerückgewinnung bei KWL muss mindestens
+80% betragen.
+Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA oder erneuerbaren Energien, sofern fossiler Anteil ≤ 50%.
+
+
+
+Kanton Appenzell Innerrhoden
+
+730.010-A6
+
+Anhang 6: Standardlösungen (SL) für den
+Vollzug erneuerbarer Wärme bei Wärmeerzeugerersatz
+SL 1
+
+Thermische Sonnenkollektoren für die Wassererwärmung; Solaranlage:
+Mindestfläche 2% der EBF;
+
+SL 2
+
+Holzfeuerung als Hauptwärmeerzeugung; Holzfeuerung als Hauptwärmeerzeugung und ein Anteil an erneuerbarer Energie für Warmwasser;
+
+SL 3
+
+Wärmepumpe mit Erdsonde, Wasser- oder Aussenluft; elektrisch angetriebene Wärmepumpe für Heizung und Warmwasser ganzjährig;
+
+SL 4
+
+mit Erdgas angetriebene Wärmepumpe für Heizung und Warmwasser ganzjährig;
+
+SL 5
+
+Fernwärmeanschluss, Anschluss an ein Netz mit Wärme aus KVA, ARA oder erneuerbaren Energien;
+
+SL 6
+
+Wärmekraftkoppelung, elektrischer Wirkungsgrad mindestens 25% und für
+mindestens 60% des Wärmebedarfs für Heizungen und Warmwasser;
+
+SL 7
+
+Wärmewasserpumpe mit Photovoltaikanlage, Wärmepumpenboiler und
+Photovoltaikanlage mit mindestens 5 W p/m2 EBF;
+
+SL 8
+
+Ersatz der Fenster entlang der thermischen Gebäudehülle, U-Wert bestehende Fenster ≥ 2.0 W/m2K und U-Wert Glas neue Fenster ≤ 0.7 W/m 2K;
+
+SL 9
+
+Wärmedämmung von Fassade und/oder Dach, U-Wert bestehende Fassade/ Dach/Estrichboden ≥ 0.6 W/m 2K und U-Wert neue Fassade/Dach/
+Estrichboden ≤ 0.2 W/m2K, Fläche mindestens 0.5 m 2 pro m2 EBF;
+
+SL 10
+
+Grundlast-Wärmeerzeuger erneuerbar mit bivalent betriebenem fossilen
+Spitzenlastkessel, mit erneuerbaren Energien automatisch betriebener
+Grundlast-Wärmeerzeuger (Holzschnitzel, Pellets, Erdwärme, Grundwasser
+oder Aussenluft) mit einer Wärmeleistung von mindestens 25% der im Auslegungsfall notwendigen Wärmeleistungen ergänzt mit fossilem Brennstoff
+bivalent betriebener Spitzenlast-Wärmeerzeuger für Heizung und Warmwasser ganzjährig;
+
+SL 11
+
+Kontrollierte Wohnungslüftung, Neu-Einbau einer kontrollierten Wohnungslüftung mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70%.
+
+1
+
+730.010-A7
+
+Kanton Appenzell Innerrhoden
+
+Anhang 7: Minimale Dämmstärken bei
+Wassererwärmern sowie Warmwasser- und
+Wärmespeichern
+Speicherinhalt Dämmstärke
+in Litern
+bei  > 0.03 W/mK
+bis  ≤ 0.05 W/mK
+
+Dämmstärke
+bei  ≤ 0.03 W/mK
+
+bis 400
+
+110 mm
+
+90 mm
+
+> 400 bis 2’000
+
+130 mm
+
 100 mm
+
+> 2’000
+
+160 mm
+
 120 mm
 
-30 mm
+1
+
+Kanton Appenzell Innerrhoden
+
+730.010-A8
+
+Anhang 8: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen
+
+Rohrnennweite
+
+Zoll
+
+bei  > 0.03 W/mK
+
+bei  ≤ 0.03 W/mK
+
+bis  ≤ 0.05 W/mK
+10 - 15
+
+3/8" - 1/2"
+
 40 mm
+
+30 mm
+
+20 - 32
+
+3/4" - 11/4"
+
 50 mm
+
+40 mm
+
+40 - 50
+
+11/2" - 2"
+
 60 mm
+
+50 mm
+
+65 - 80
+
+21/2" - 3"
+
 80 mm
+
+60 mm
+
+100 - 150
+
+4" - 6"
+
+100 mm
+
+80 mm
+
+175 - 200
+
+7" - 8"
+
+120 mm
+
 80 mm
 
 1
 
-730.010-A6
+730.010-A9
 
 Kanton Appenzell Innerrhoden
 
-Anhang 6: Maximale UR-Werte für erdverlegte
-Leitungen (Art. 20 Abs. 4)
-(Stand 1. Januar 2009)
+Anhang 9: Maximale UR-Werte für erdverlegte
+Leitungen
 
 DN
 
 20
-/4"
-
 3
 
+/4"
+
 25
-1"
 
 32
-/4"
+
+40
+
+1"
 
 5
 
-40
-11/2"
+1
+
+/4"
 
 50
-2"
 
 65
-21/2"
 
 80
-3"
 
 100
-4"
 
 125
-5"
 
 150
-6"
 
 175
-7"
 
 200
+
+1 /2"
+
+2"
+
+1
+
+2 /2"
+
+3"
+
+4"
+
+5"
+
+6"
+
+7"
+
 8"
+
+0.21
 
 0.22
 
@@ -2400,20 +4243,18 @@ DN
 
 0.36
 
-0.38
-
-0.40
+0.38 0.40
 
 Für starre Rohre [W/mK]
+
 0.14
 
 0.17
 
 0.18
 
-0.21
-
 Für flexible Rohre sowie Doppelrohre [W/mK]
+
 0.16
 
 0.18
@@ -2430,30 +4271,168 @@ Für flexible Rohre sowie Doppelrohre [W/mK]
 
 1
 
-730.010-A7
+Kanton Appenzell Innerrhoden
+
+730.010-A10
+
+Anhang 10: Technische Begriffe
+
+ARA
+
+Abwasserreinigungsanlage
+
+BMZ
+
+Baumassenziffer (Definition vgl. IVHB)
+
+°C
+
+° Celsius
+
+DN
+
+Nenndurchmesser bei Rohrleitungen (mm)
+
+EBF
+
+Energiebezugsfläche (Definition gemäss Norm SIA 416/1)
+
+EFH
+
+Einfamilienhaus
+
+Ehwlk
+
+gewichteter Energiebedarf für Heizung, Warmwasser, Lüftung und Klimatisierung
+
+E’Li
+
+spezifischer Elektrizitätsbedarf für Beleuchtung (in kWh/m²)
+
+E’V
+
+spezifischer Elektrizitätsbedarf für Lüftung (in kWh/m²)
+
+E’VCH
+
+spezifischer Elektrizitätsbedarf für Lüftung, Kühlung, Befeuchtung (in kWh/m²)
+
+GEAK
+
+Gebäudeenergieausweis der Kantone
+
+GEAK Plus
+
+Gebäudeenergieausweis der Kantone mit Beratungsbericht
+
+GFZ
+
+Geschossflächenziffer (Definition vgl. IVHB)
+
+g-Wert
+
+Gesamtenergiedurchlassgrad von Verglasungen
+
+IVHB
+
+Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe
+
+JAZ
+
+Jahresarbeitszahl von Wärmepumpen
+
+K
+
+Kelvin (Temperaturdifferenz, 1 K entspricht 1 °C)
+
+KEV
+
+Kostendeckende Einspeisevergütung
+
+KVA
+
+Kehrichtverbrennungsanlage
+
+1
 
 Kanton Appenzell Innerrhoden
 
-Anhang 7: Minimale Dämmstärke bei
-Luftkanälen, Rohren und Geräten von
-Lüftungs- und Klimaanlagen (Art. 22 Abs. 5)
-(Stand 1. Januar 2009)
+2
 
-Temperaturdifferenz in K im Auslegungsfall
-Dämmstärke in mm bei  > 0,03 W/mK bis
+730.010-A10
 
- ≤ 0,05 W/mK
+KWL
 
-5
+Kontrollierte Wohnungslüftung
 
-10
+MFH
 
-15 oder mehr
+Mehrfamilienhaus
 
-30
+Qh
 
-60
+Heizwärmebedarf (in kWh/m2) (Definition gemäss Norm SIA 380/1)
 
-100
+Qh,li0
 
-1
+Basiswert für Heizwärmebedarf (in kWh/m²)
+
+ΔQh,li
+
+Steigungsfaktor Grenzwert Heizwärmebedarf (in kWh/m²)
+
+ph,li
+
+Grenzwert für die spez. Heizleistung (in W/m²)
+
+pli
+
+spezifische elektrische Leistung für Beleuchtung (in W/m²)
+
+pv
+
+spezifische elektrische Leistung für Lüftung (in W/m²)
+
+U-Wert
+
+Wärmedurchgangskoeffizient (in W/m²K)
+
+Uli
+
+Grenzwert für U-Wert (in W/m²K)
+
+UR-Wert
+
+Wärmedurchgangskoeffizient bei Rohren (in W/mK)
+
+VHKA
+
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+
+W, kW
+
+Watt, Kilowatt
+
+Wp, kWp
+
+Watt peak, Kilowatt peak (Leistung bei Photovoltaikanlagen)
+
+WKK-Anlagen
+
+Wärme-Kraft-Kopplungs-Anlagen
+
+WRG
+
+Wärmerückgewinnung
+
+λ
+
+Wärmeleitfähigkeit eines Stoffes (in W/mK)
+
+Ψ
+
+Längenbezogener Wärmedurchgangskoeffizient (in W/mK)
+
+χ
+
+Punktbezogener Wärmedurchgangskoeffizient (in W/K)
