@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/184182/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. Februar 2020)
+Vom 14. November 2017 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -649,32 +649,25 @@ c.
 für den eidgenössischen Finanzausgleich,
 d.
 für die Beiträge an die Landeskirchen,
-e.
-für den Steueranteil der Landeskirchen,
-*
-f.
-aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen,
+e. * für die Weiterleitung der Kirchensteuern der juristischen Personen an die
+Landeskirchen,
+f. * aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen,
 g. * an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenen,
-h. * an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden,
 *
-i.
-für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
-Projekte der Schweizerischen Steuerkonferenz (SSK).
+h.
+an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden,
+i. * für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
+Projekte der Schweizerischen Steuerkonferenz (SSK),
+j. * für den Anteil der Einwohnergemeinden an der direkten Bundessteuer,
+k. * für den Anteil der Landeskirchen an der direkten Bundessteuer.
 2
 Die Volkswirtschafts- und Gesundheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben für:
 a.
 die Investitionsbeiträge für Alters- und Pflegeheime,
 b.
 die stationären Aufenthalte in Spitälern und Kliniken,
-*
-c.
-den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen,
-*
-d.
-die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
-*
-e.
-die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus (SGS 842.15).
+c. * den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen,
+d. * die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -683,8 +676,10 @@ GS 2017.064
 
 310.11
 
-3
+e. *
 
+die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus (SGS 842.15).
+3
 Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
 zuständig für die Bewilligung der gebundenen Ausgaben für:
 a.
@@ -735,9 +730,6 @@ a.
 Ausgaben gemäss § 39 nach Massgabe des direktionsinternen Reglements gemäss § 48 Abs. 2 Bst. a;
 b.
 Personalausgaben;
-c.
-Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
-sowie für alle damit verbundenen Kosten;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -746,14 +738,16 @@ GS 2017.064
 
 310.11
 
-d. *
-e.
-f.
-g.
+c.
 
-Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
+Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
+sowie für alle damit verbundenen Kosten;
+d. * Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
+e.
 Ausgaben für Energiekosten;
+f.
 Ausgaben für Steuern, Gebühren und Zinsen;
+g.
 Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten;
 h.
 Ausgaben für das Betriebs- und Verbrauchsmaterial;
@@ -787,8 +781,6 @@ Die Abrechnungen über die vom Volk oder vom Landrat bewilligten einmaligen Obje
 Vorhabens dem Landrat vorzulegen. *
 2
 …*
-3
-Die Abrechnungen über die vom Regierungsrat bewilligten einmaligen Ausgaben sind ihm innert 1 Jahr seit Abschluss des Vorhabens vorzulegen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -797,8 +789,10 @@ GS 2017.064
 
 310.11
 
-4
+3
 
+Die Abrechnungen über die vom Regierungsrat bewilligten einmaligen Ausgaben sind ihm innert 1 Jahr seit Abschluss des Vorhabens vorzulegen.
+4
 Keiner Abrechnung bedürfen:
 a.
 bewilligte wiederkehrende Ausgaben,
@@ -848,8 +842,6 @@ Sie unterbreiten dem Regierungsrat Sammelabrechnungen über die Ausgaben, die in
 1
 Vom Landrat und vom Regierungsrat bewilligte wiederkehrende Ausgaben
 sind mindestens alle 4 Jahre zu überprüfen. *
-2
-Über das Ergebnis der Überprüfung ist dem Regierungsrat Bericht zu erstatten. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -858,6 +850,9 @@ GS 2017.064
 
 310.11
 
+2
+
+Über das Ergebnis der Überprüfung ist dem Regierungsrat Bericht zu erstatten. *
 § 48
 Reglemente (§ 38 Abs. 3 FHG)
 1
@@ -905,16 +900,16 @@ Regierungsrats (§ 8 Abs. 2 FHG)
 1
 Bei Anträgen an den Regierungsrat für Bewilligungen von gebundenen Ausgaben kann ausnahmsweise auf eine Wirtschaftlichkeitsrechnung verzichtet
 werden.
-2
-Der Verzicht ist zu begründen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 17
+2
 
 310.11
+
+Der Verzicht ist zu begründen.
 
 § 51
 Vorgehen (§ 8 Abs. 2 FHG)
@@ -960,16 +955,16 @@ unbeweglicher Werte gilt der Verkehrswert.
 Vermögenswerte, die zur Erfüllung öffentlicher Aufgaben nicht mehr benötigt
 werden, sind zum Restbuchwert in das Finanzvermögen zurückzuübertragen
 und auf Ende der Rechnungsperiode neu zu bewerten.
-3
-Veräusserungen von Vermögenswerten an Dritte erfolgen zum Verkehrswert.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 18
+3
 
 310.11
+
+Veräusserungen von Vermögenswerten an Dritte erfolgen zum Verkehrswert.
 
 § 56
 
@@ -1011,14 +1006,6 @@ FHG)
 1
 Für die Bewirtschaftung des Vermögens und der Schulden gilt die Verordnung vom 15. Dezember 20151) über Vermögens- und Schuldenbewirtschaftung.
 
-5 Zahlungsverkehr Kanton–Gemeinden (§ 63 Abs. 3 FHG)
-§ 60
-Geltungsbereich
-1
-Die §§ 60–64 gelten für den Zahlungsverkehr zwischen dem Kanton und den
-Einwohnergemeinden im Bereich unübertragbarer Aufgaben («allgemeiner
-Zahlungsverkehr»).
-
 1) SGS 310.12
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1029,8 +1016,14 @@ GS 2017.064
 
 310.11
 
+5 Zahlungsverkehr Kanton–Gemeinden (§ 63 Abs. 3 FHG)
+§ 60
+Geltungsbereich
+1
+Die §§ 60–64 gelten für den Zahlungsverkehr zwischen dem Kanton und den
+Einwohnergemeinden im Bereich unübertragbarer Aufgaben («allgemeiner
+Zahlungsverkehr»).
 2
-
 Sie gelten nicht für Zahlungen zur Abgeltung übertragener Aufgaben wie
 Steuerveranlagung und Steuerbezug.
 § 61
@@ -1067,21 +1060,23 @@ erheben.
 2
 Erhebt eine Einwohnergemeinde Widerspruch, macht die Kantonalbank die
 Belastung rückgängig und teilt dies dem Kanton mit.
-3
-Erachtet der Kanton den Widerspruch als unbegründet, erlässt er gegenüber
-der Einwohnergemeinde nach erfolglosem Einigungsversuch eine anfechtbare
-Verfügung. Ist bereits eine Verfügung ergangen und in Rechtskraft erwachsen,
-setzt der Kanton die Forderung in Betreibung.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
+20
+
 310.11
 
-20
-6 Übrige Bestimmungen
+3
 
+Erachtet der Kanton den Widerspruch als unbegründet, erlässt er gegenüber
+der Einwohnergemeinde nach erfolglosem Einigungsversuch eine anfechtbare
+Verfügung. Ist bereits eine Verfügung ergangen und in Rechtskraft erwachsen,
+setzt der Kanton die Forderung in Betreibung.
+
+6 Übrige Bestimmungen
 § 65
 Verfügungsvollzug
 1
@@ -1123,6 +1118,15 @@ Bei gewerblicher Nutzung erfolgt in der Regel keine Entschädigung.
 b.
 Bei Wohnnutzung ist eine Entschädigung zu vereinbaren, die einen
 Bruchteil des dannzumaligen Verkehrswertes beträgt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+21
+
+310.11
+
 § 67
 Neurechtliche Spezialfinanzierungen (§ 67 Abs. 5 FHG)
 1
@@ -1134,42 +1138,25 @@ b.
 Schulhausfonds gemäss Landratsbeschluss vom 24. Juni 1999 3);
 c.
 Campus FHNW gemäss Landratsbeschluss vom 21. Juni 2007 4);
-1)
-2)
-3)
-4)
-
-LRB Nr. 1049
-LRB Nr. 1300
-LRB Nr. 1981
-LRB Nr. 2541
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-21
-
-310.11
-
 d.
-
 Fonds zur Förderung des Wohnungsbaus gemäss Gesetz vom 29. Januar 19905) über die Wohnbau- und Eigentumsförderung;
+e.
 Wirtschaftsförderungsfonds gemäss Gesetz vom 19. April 2007 6) zur Förderung der Wirtschaft (Wirtschaftsförderungsgesetz);
+f.
 Fischhegefonds gemäss Fischereigesetz vom 11. Februar 1999 7);
+g.
 Tierseuchenkasse gemäss Landwirtschaftsgesetz Basel-Landschaft (LG
 BL) vom 8. Januar 19988);
+h.
 Schutzplatzfonds gemäss Verordnung vom 24. August 2004 9) zum Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton BaselLandschaft;
+i.
 Gasttaxe gemäss Gesetz vom 29. November 2012 10) über die Erhebung
 einer Gasttaxe (Gasttaxengesetz).
 
-e.
-f.
-g.
-h.
-
-i.
-
+1) LRB Nr. 1049
+2) LRB Nr. 1300
+3) LRB Nr. 1981
+4) LRB Nr. 2541
 5) SGS 842
 6) SGS 501; heute: Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz).
 7) SGS 530
@@ -1713,6 +1700,46 @@ eingefügt
 
 GS 2020.013
 
+24.03.2020
+
+01.04.2020
+
+§ 39 Abs. 1, lit. e.
+
+geändert
+
+GS 2020.028
+
+24.03.2020
+
+01.04.2020
+
+§ 39 Abs. 1, lit. i.
+
+geändert
+
+GS 2020.028
+
+24.03.2020
+
+01.04.2020
+
+§ 39 Abs. 1, lit. j.
+
+eingefügt
+
+GS 2020.028
+
+24.03.2020
+
+01.04.2020
+
+§ 39 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2020.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -1922,6 +1949,16 @@ geändert
 
 GS 2019.071
 
+§ 39 Abs. 1, lit. e.
+
+24.03.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.028
+
 § 39 Abs. 1, lit. f.
 
 18.12.2018
@@ -1961,6 +1998,36 @@ GS 2018.084
 eingefügt
 
 GS 2018.084
+
+§ 39 Abs. 1, lit. i.
+
+24.03.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.028
+
+§ 39 Abs. 1, lit. j.
+
+24.03.2020
+
+01.04.2020
+
+eingefügt
+
+GS 2020.028
+
+§ 39 Abs. 1, lit. k.
+
+24.03.2020
+
+01.04.2020
+
+eingefügt
+
+GS 2020.028
 
 § 39 Abs. 2, lit. c.
 
@@ -2072,6 +2139,23 @@ eingefügt
 
 GS 2018.084
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 41 Abs. 1, lit. d.
 
 18.12.2018
@@ -2111,23 +2195,6 @@ GS 2018.084
 eingefügt
 
 GS 2018.084
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 41 Abs. 1, lit. l.
 
