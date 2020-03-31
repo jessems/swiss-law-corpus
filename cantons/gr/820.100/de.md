@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/41496/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/245063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über den
 Umweltschutz (Kantonales Umweltschutzgesetz, KUSG)
-Vom 2. Dezember 2001 (Stand 1. Januar 2020)
+Vom 2. Dezember 2001 (Stand 1. April 2020)
 
 Gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz
 (Umweltschutzgesetz, USG) vom 7. Oktober 19831) sowie Art. 41bis der Verfassung
@@ -109,7 +109,7 @@ Zuständigkeit einer anderen Behörde, erstatten sie dieser Meldung.
 Art. 9
 Vollstreckung
 1
-Für die Kosten der Vollstreckung besteht ein gesetzliches Pfandrecht gemäss Artikel 130 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 1).
+Für die Kosten der Vollstreckung besteht ein gesetzliches Pfandrecht gemäss Artikel 130 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch5).
 Art. 10
 Information und Beratung
 1
@@ -121,7 +121,7 @@ Art. 11
 Gebühren
 1
 Der Kanton und die Gemeinden erheben Gebühren für Verfügungen, Kontrollen
-und besondere Dienstleistungen nach diesem Gesetz und dem Bundesgesetz 2).
+und besondere Dienstleistungen nach diesem Gesetz und dem Bundesgesetz6).
 2
 Die Gebührenordnung wird im Kanton von der Regierung, in den Gemeinden von
 der nach kommunalem Recht zuständigen Behörde erlassen.
@@ -144,8 +144,8 @@ Die Gemeinden sorgen im Rahmen des Baubewilligungsverfahrens dafür, dass bei
 neuen und geänderten stationären Anlagen, die Luftverunreinigungen verursachen,
 die Vorschriften über die Emissionsbegrenzungen eingehalten werden.
 
-1)
-2)
+5)
+6)
 
 BR 210.100
 SR 814.01
@@ -177,8 +177,7 @@ Die Fachstelle sorgt für die Kontrolle der Anlagen, welche erhebliche Luftverun
 2
 Den Gemeinden obliegt die Kontrolle der übrigen Anlagen. Sie bestimmen im Einvernehmen mit der Fachstelle den Feuerungskontrolleur.
 3
-Die Fachstelle legt die Einzelheiten der periodischen Emissionskontrollen und
--messungen fest. Sie kann im Rahmen des Bundesrechts die Häufigkeit der Durchführung beziehungsweise die Wiederholung der Kontrolle und Messungen anordnen.
+Die Fachstelle legt die Einzelheiten der periodischen Emissionskontrollen und messungen fest. Sie kann im Rahmen des Bundesrechts die Häufigkeit der Durchführung beziehungsweise die Wiederholung der Kontrolle und Messungen anordnen.
 Art. 16
 b) Sanierung
 1
@@ -203,7 +202,8 @@ Die Gemeinden setzen den Massnahmenplan in ihrem Zuständigkeitsbereich um.
 Art. 18
 Verbrennen von Wald-, Feld- und Gartenabfällen
 1
-Die Gemeinden können im Sinne des Bundesrechts weitergehende Einschränkungen oder Verbote betreffend das Verbrennen von trockenen, natürlichen Wald-, Feldund Gartenabfällen im Freien anordnen.
+Die Gemeinden können im Sinne des Bundesrechts weitergehende Einschränkungen oder Verbote betreffend das Verbrennen von trockenen, natürlichen Wald-,
+Feld- und Gartenabfällen im Freien anordnen.
 
 2.2. LÄRM
 Art. 19
@@ -338,9 +338,10 @@ Das Einzugsgebiet der Kehrichtverbrennungsanlage Trimmis für brennbare Siedlung
 2
 Soweit nötig kann die Regierung für Anlagen zur Entsorgung von weiteren Abfällen ebenfalls Einzugsgebiete festlegen.
 3
-Innerhalb des Einzugsgebietes sind die Inhaberinnen und Inhaber von Abfällen verpflichtet, diese der zu beliefernden Abfallanlage zuzuführen. *
+Innerhalb des Einzugsgebietes sind die Inhaberinnen und Inhaber von Abfällen
+verpflichtet, diese der zu beliefernden Abfallanlage zuzuführen. *
 4
-Die Betreiberinnen und Betreiber der zu beliefernden Abfallanlage sind verpflich tet, die Abfälle aus dem Einzugsgebiet anzunehmen und in ihren Anlagen zu behandeln. *
+Die Betreiberinnen und Betreiber der zu beliefernden Abfallanlage sind verpflichtet, die Abfälle aus dem Einzugsgebiet anzunehmen und in ihren Anlagen zu behandeln. *
 Art. 32 *
 2. Ausnahmen
 1
@@ -395,12 +396,19 @@ der Erlös aus dem Betrieb.
 3
 Die Berechnung der Gebühren und deren Grundlagen sind öffentlich zugänglich.
 4
-Die Gebühren für die Behandlung der Abfälle sind für alle Gemeinden und Abfallbewirtschaftungsverbände im Einzugsgebiet der Abfallanlage einheitlich.
+Die Gebühren für die Behandlung der Abfälle sind für alle Gemeinden und Abfall bewirtschaftungsverbände im Einzugsgebiet der Abfallanlage einheitlich.
 Art. 34
 Bahntransport
 1
 Der Transport der Siedlungsabfälle über grössere Distanzen soll mit der Bahn erfolgen, wenn dies wirtschaftlich ist und die Umwelt dadurch weniger belastet wird
 als durch andere Transportmittel.
+Art. 34a *
+Schiessanlagen
+1
+Neue und bestehende Schiessanlagen sind mit künstlichen Kugelfangsystemen
+nach dem Stand der Technik auszurüsten. Ist die Ausrüstung mit künstlichen Kugelfangsystemen aufgrund des Anlagentyps nicht möglich, sind schadstofffreie Geschosse und Zielobjekte zu verwenden.
+2
+Die Standortgemeinde sorgt für die Umsetzung der Vorgaben gemäss Absatz 1.
 
 4.2. AUFGABEN DER GEMEINDEN
 Art. 35
@@ -425,15 +433,17 @@ Art. 36
 Sammlung und Verwertung
 1
 Die Gemeinden sorgen dafür, dass verwertbare Anteile von Siedlungsabfällen soweit wie möglich getrennt gesammelt und verwertet werden.
-2
-Sie fördern das Verwerten von kompostierbaren Abfällen in Garten, Hof oder Quartier.
-3
-Sie betreiben soweit möglich und sinnvoll Kompostieranlagen für kompostierbare
-Abfälle, die nicht dezentral kompostiert oder anderweitig umweltverträglich verwertet werden können.
 
 9
 
 820.100
+2
+
+Sie fördern das Verwerten von kompostierbaren Abfällen in Garten, Hof oder
+Quartier.
+3
+Sie betreiben soweit möglich und sinnvoll Kompostieranlagen für kompostierbare
+Abfälle, die nicht dezentral kompostiert oder anderweitig umweltverträglich verwertet werden können.
 Art. 37
 Finanzierung
 1
@@ -452,8 +462,8 @@ Art. 39
 Bauabfälle
 1
 Die Gemeinden stellen im Rahmen des Baubewilligungsverfahrens sicher, dass die
-Vorschriften des Bundes und die Anordnungen des Kantons über die Entsorgung von
-Bauabfällen eingehalten werden.
+Vorschriften des Bundes und die Anordnungen des Kantons über die Entsorgung
+von Bauabfällen eingehalten werden.
 2
 Im Baugesuch sind Angaben über Art und Menge der bei der Ausführung des Vorhabens anfallenden Abfälle sowie über deren Entsorgung zu machen.
 
@@ -472,16 +482,17 @@ Die Fachstelle kann nach Massgabe des Bundesrechts Inhaberinnen und Inhaber
 von bestimmten Abfällen verpflichten, diese der Verwertung zuzuführen.
 2
 Sie erteilt die Bewilligungen zur Annahme von Sonderabfällen sowie zur Entsorgung elektrischer und elektronischer Geräte.
+
+10
+
+820.100
 3
+
 Sie ordnet die Entsorgung von ausgedienten Fahrzeugen und ihren Bestandteilen
 an, falls die Inhaberin oder der Inhaber der Entsorgungspflicht trotz Aufforderung
 nicht nachgekommen ist.
 4
 Sie überwacht die Abfallanlagen.
-
-10
-
-820.100
 Art. 42
 Bewilligung von Abfallanlagen (Errichtungsbewilligung)
 1
@@ -512,27 +523,27 @@ Art. 44
 Kantonale Anlagen
 1. Bau und Beteiligung
 1
-Der Kanton kann, wenn es zum Schutze der Umwelt notwendig ist oder wenn er hebliche gesamtwirtschaftliche Vorteile oder eine gerechte Lastenverteilung es erfordern, Abfallanlagen selbst erstellen, erwerben, betreiben oder sich an solchen finanziell beteiligen. Er kann Private mit der Erstellung und dem Betrieb solcher Anlagen
-beauftragen.
+Der Kanton kann, wenn es zum Schutze der Umwelt notwendig ist oder wenn erhebliche gesamtwirtschaftliche Vorteile oder eine gerechte Lastenverteilung es erfordern, Abfallanlagen selbst erstellen, erwerben, betreiben oder sich an solchen finanziell beteiligen. Er kann Private mit der Erstellung und dem Betrieb solcher Anlagen beauftragen.
 2
-Zu diesem Zweck kann die Regierung die notwendigen Rechte enteignen oder die ses Recht Dritten übertragen.
+Zu diesem Zweck kann die Regierung die notwendigen Rechte enteignen oder dieses Recht Dritten übertragen.
 Art. 45
 2. Finanzierung
 1
 Der Kanton erhebt nach Massgabe des Bundesrechts für Bau, Betrieb und Unterhalt kantonseigener Anlagen kostendeckende und verursachergerechte Gebühren.
-Art. 46 *
-
-…
 
 11
 
 820.100
+Art. 46 *
+
+…
+
 Art. 47
 Kantonsbeiträge an Bahntransporte *
 1
 Der Kanton leistet Beiträge von maximal 250 000 Franken pro Jahr an den Bahntransport von Siedlungsabfällen ab den jeweiligen Umschlagstationen zur Abfallverbrennungsanlage in Trimmis. *
 2
-Die Höhe der einzelnen Beiträge hängt ab von der Menge der transportierten Ab fälle und der Distanz zwischen Umschlagstation und Abfallverbrennungsanlage. *
+Die Höhe der einzelnen Beiträge hängt ab von der Menge der transportierten Abfälle und der Distanz zwischen Umschlagstation und Abfallverbrennungsanlage. *
 3
 Die Regierung legt die Beiträge fest und regelt das Beitragsverfahren. *
 
@@ -552,7 +563,9 @@ Kostentragung
 …*
 2
 Können zahlungspflichtige Verursacherinnen oder Verursacher eines belasteten
-Standorts nicht ermittelt werden oder sind sie zahlungsunfähig, werden die von ihnen zu tragenden Kosten für notwendige Massnahmen zur Untersuchung, Überwachung und Sanierung belasteter Standorte (Ausfallkosten) nach Abzug der Abgeltungen des Bundes vom Kanton und den Standortgemeinden je zur Hälfte getragen. *
+Standorts nicht ermittelt werden oder sind sie zahlungsunfähig, werden die von ihnen zu tragenden Kosten für notwendige Massnahmen zur Untersuchung, Überwachung und Sanierung belasteter Standorte als Ausfallkosten bezeichnet. Von diesen
+Ausfallkosten werden die Abgeltungen des Bundes abgezogen. Die verbleibenden
+Ausfallkosten werden je zur Hälfte vom Kanton und von den Standortgemeinden getragen. *
 3
 …*
 4
@@ -564,19 +577,15 @@ Vermeidung von physikalischen Bodenbelastungen
 1
 Die Gemeinden ordnen im Rahmen des Baubewilligungsverfahrens Massnahmen
 an zur Vermeidung von Bodenverdichtung und -erosion und stellen den sachgerechten Umgang mit ausgehobenem Boden sicher.
-Art. 51
-Weitergehende Massnahmen
-1
-Für die Anordnung von weitergehenden Massnahmen bei belasteten Böden im Sinne des Bundesgesetzes1) ist der Kanton zuständig.
-1)
 
 12
 
-SR 814.01
-
 820.100
+Art. 51
+Weitergehende Massnahmen
+1
+Für die Anordnung von weitergehenden Massnahmen bei belasteten Böden im Sinne des Bundesgesetzes7) ist der Kanton zuständig.
 2
-
 Bewirken diese Massnahmen schwerwiegende Eigentumsbeschränkungen, obliegt
 deren Anordnung der Regierung.
 
@@ -584,7 +593,9 @@ deren Anordnung der Regierung.
 Art. 52
 Zuständigkeit
 1
-Die Fachstelle vollzieht die Vorschriften zum Schutz der Bevölkerung und der Umwelt vor schweren Schädigungen infolge von Störfällen, soweit nicht durch Bundesrecht oder kantonales Recht ein anderes Organ für zuständig erklärt wird. Die Regierung bezeichnet eine Meldestelle.
+Die Fachstelle vollzieht die Vorschriften zum Schutz der Bevölkerung und der
+Umwelt vor schweren Schädigungen infolge von Störfällen, soweit nicht durch Bundesrecht oder kantonales Recht ein anderes Organ für zuständig erklärt wird. Die
+Regierung bezeichnet eine Meldestelle.
 2
 Baubewilligungen für Betriebe, die der Verordnung über den Schutz vor Störfällen
 unterstehen, bedürfen der Zustimmung der Fachstelle. Auflagen und Bedingungen
@@ -596,7 +607,7 @@ Rechtsmittelverfahren
 1
 Verfügungen der Fachstelle, die im Zusammenhang mit einer Baubewilligung stehen, können innert 30 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. *
 2
-Andere Verfügungen der Fachstelle unterliegen der Verwaltungsbeschwerde gemäss Verwaltungsrechtspflegegesetz1). *
+Andere Verfügungen der Fachstelle unterliegen der Verwaltungsbeschwerde gemäss Verwaltungsrechtspflegegesetz8). *
 3
 …*
 
@@ -613,9 +624,10 @@ Handelt der Täter aus Gewinnsucht, so ist die Strafbehörde an den Höchstbetra
 von 100 000 Franken nicht gebunden.
 3
 Versuch und Gehilfenschaft sind strafbar.
+7)
+8)
 
-1)
-
+SR 814.01
 BR 370.100
 
 13
@@ -624,7 +636,7 @@ BR 370.100
 Art. 55
 2. Anwendung des Verwaltungsstrafrechts des Bundes
 1
-Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 1) gelten für
+Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 9) gelten für
 strafbare Handlungen nach diesem Gesetz.
 Art. 56
 Zuständige Behörden
@@ -632,26 +644,26 @@ Zuständige Behörden
 Die Verfolgung und Beurteilung der im Bundesgesetz genannten Vergehen obliegt
 den ordentlichen Strafbehörden.
 2
-Für die Verfolgung und Beurteilung der im Bundesgesetz 2) genannten Übertretungen sowie der Widerhandlungen gemäss Artikel 54 dieses Gesetzes ist das Departement zuständig.
+Für die Verfolgung und Beurteilung der im Bundesgesetz 10) genannten Übertretungen sowie der Widerhandlungen gemäss Artikel 54 dieses Gesetzes ist das Departement zuständig.
 3
-Die Gemeinden, die Fachstelle und die Kantonspolizei sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung3). *
+Die Gemeinden, die Fachstelle und die Kantonspolizei sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung11). *
 4
-Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes 4). *
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes12). *
 
 9. Schlussbestimmungen
 Art. 57
 Ausführungsbestimmungen
 1
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 5) zu diesem
+Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 13) zu diesem
 Gesetz. Sie regelt insbesondere Zuständigkeit und Verfahren, soweit dieses Gesetz
 keine Regelungen enthält.
 Art. 58
 Aufhebung bisherigen Rechts
 1
-Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Abfallbewirtschaftung vom 24. September 19896) aufgehoben.
+Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Abfallbewirtschaftung vom 24. September 198914) aufgehoben.
 Art. 59
 
-Änderung bisherigen Rechts7)
+Änderung bisherigen Rechts15)
 
 Art. 59a *
 Geltende Verträge
@@ -660,29 +672,43 @@ Verträge von Gemeinden und Abfallbewirtschaftungsverbänden über die Ausfuhr
 von brennbaren Siedlungsabfällen in ausserkantonale Verbrennungsanlagen, welche
 vor dem 1. Juli 2007 abgeschlossen wurden, bleiben gültig.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-14
+9)
 
 SR 313.0
 SR 814.01
+11)
 SR 741.03; 741.031
+12)
 SR 741.03
+13)
 BR 820.110
+14)
 AGS 1989, 2207; AGS 1995, 3411
+15)
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+10)
+
+14
 
 820.100
 2
 
 Geltende Verträge dürfen nicht über die vereinbarte Dauer verlängert werden; auch
 eine stillschweigende Verlängerung ist nicht zulässig.
+Art. 59b *
+
+Übergangsbestimmungen zur Änderung vom 21. Oktober 2019
+1. Frist und Sperrung
+1
+Bestehende Schiessanlagen müssen die Vorgaben gemäss Artikel 34a Absatz 1 bis
+zum 31. Dezember 2020 erfüllen. Bei Nichterfüllung sind die Schiessanlagen von
+Gesetzes wegen gesperrt.
+2
+Die Standortgemeinde sorgt für die Umsetzung der Sperrung und deren Kontrolle.
+Art. 59c *
+2. Kostentragung
+1
+Wird die Sperrung nach Artikel 59b missachtet, sind die Ausfallkosten nach Artikel 49 Absatz 2 vollumfänglich von den Standortgemeinden zu tragen.
 Art. 60
 Anpassung kommunaler Erlasse
 1
@@ -691,16 +717,14 @@ neuen Vorschriften anzupassen.
 Art. 61
 In-Kraft-Treten
 1
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes 1) nach
-der Genehmigung der Bestimmungen im Sinne von Artikel 37 des Bundesgesetzes2)
-durch den Bund.
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes 16)
+nach der Genehmigung der Bestimmungen im Sinne von Artikel 37 des Bundesgesetzes17) durch den Bund.
 
-1)
-
-2)
+16)
 
 Mit RB vom 13. August 2002 auf den 1. September 2002 in Kraft gesetzt. Vom UVEK am
 5. März 2002 genehmigt.
+17)
 SR 814.01
 
 15
@@ -736,6 +760,10 @@ Beschluss
 18.11.2014
 31.08.2018
 31.08.2018
+21.10.2019
+21.10.2019
+21.10.2019
+21.10.2019
 
 16
 
@@ -767,6 +795,10 @@ Inkrafttreten
 01.01.2016
 01.01.2020
 01.01.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 Erlass
@@ -796,6 +828,10 @@ Art. 49 Abs. 3
 Art. 49 Abs. 4
 Art. 56 Abs. 3
 Art. 56 Abs. 4
+Art. 34a
+Art. 49 Abs. 2
+Art. 59b
+Art. 59c
 
 Änderung
 Erstfassung
@@ -825,6 +861,10 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 3326
@@ -844,6 +884,10 @@ AGS Fundstelle
 2014-031
 2019-029
 2019-029
+2020-007
+2020-007
+2020-007
+2020-007
 
 820.100
 
@@ -860,12 +904,14 @@ Art. 32 Abs. 3
 Art. 33
 Art. 33 Abs. 3
 Art. 33a
+Art. 34a
 Art. 46
 Art. 47
 Art. 47 Abs. 1
 Art. 47 Abs. 2
 Art. 47 Abs. 3
 Art. 49 Abs. 1
+Art. 49 Abs. 2
 Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 4
@@ -876,6 +922,8 @@ Art. 54 Abs. 1
 Art. 56 Abs. 3
 Art. 56 Abs. 4
 Art. 59a
+Art. 59b
+Art. 59c
 
 Beschluss
 02.12.2001
@@ -889,6 +937,7 @@ Beschluss
 11.12.2008
 11.12.2008
 11.12.2008
+21.10.2019
 18.11.2014
 18.11.2014
 18.11.2014
@@ -896,6 +945,7 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+21.10.2019
 18.11.2014
 18.11.2014
 21.12.2006
@@ -905,6 +955,8 @@ Beschluss
 31.08.2018
 31.08.2018
 11.12.2008
+21.10.2019
+21.10.2019
 
 Inkrafttreten
 01.09.2002
@@ -918,6 +970,7 @@ Inkrafttreten
 01.10.2009
 01.10.2009
 01.10.2009
+01.04.2020
 01.01.2016
 01.01.2016
 01.01.2016
@@ -925,6 +978,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2020
 01.01.2016
 01.01.2016
 01.01.2007
@@ -934,6 +988,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.10.2009
+01.04.2020
+01.04.2020
 
 Änderung
 Erstfassung
@@ -947,6 +1003,7 @@ aufgehoben
 totalrevidiert
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -954,12 +1011,15 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -967,6 +1027,7 @@ eingefügt
 AGS Fundstelle
 2014-031
 2007, 1628
+2020-007
 2014-031
 2014-031
 2014-031
@@ -974,6 +1035,7 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
+2020-007
 2014-031
 2014-031
 2006, 3326
@@ -982,6 +1044,7 @@ AGS Fundstelle
 2010, 2412
 2019-029
 2019-029
--
+2020-007
+2020-007
 
 17

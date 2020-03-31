@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/41496/rm"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/245063/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha introductiva tar la lescha federala davart la
 protecziun da l'ambient (lescha chantunala davart la
 protecziun da l'ambient, LCPAmb)
-dals 02-12-2001 (versiun dals 01-01-2020)
+dals 02-12-2001 (versiun dals 01-04-2020)
 
 sa basond sin ils art. 36 e 65 al. 1 da la lescha federala davart la protecziun da
 l'ambient (lescha davart la protecziun da l'ambient, LPAmb) dals 7 d'october 19831)
@@ -122,7 +122,7 @@ Art. 9
 Execuziun
 1
 Per ils custs da l'execuziun exista in dretg da pegn legal tenor ils artitgels 130 ss. da
-la lescha introductiva tar il cudesch civil svizzer 1).
+la lescha introductiva tar il cudesch civil svizzer5).
 Art. 10
 Cussegliaziun ed infurmaziun
 1
@@ -137,7 +137,7 @@ Art. 11
 Taxas
 1
 Il chantun e las vischnancas pretendan, tenor questa lescha e tenor la lescha
-federala2), taxas per disposiziuns, per controllas e per servetschs spezials.
+federala6), taxas per disposiziuns, per controllas e per servetschs spezials.
 2
 L'ordinaziun da taxas vegn relaschada en il chantun da la regenza, en las
 vischnancas da l'autoritad ch'è cumpetenta tenor il dretg communal.
@@ -148,8 +148,8 @@ Il chantun po conceder contribuziuns a projects ed a stabiliments innovativs, sc
 quels gidan substanzialmain a proteger las resursas natiralas u a mitigiar la grevezza
 per l'ambient.
 
-1)
-2)
+5)
+6)
 
 DG 210.100
 CS 814.01
@@ -463,7 +463,20 @@ Transport cun la viafier
 Il transport dals ruments chasans sur distanzas pli lungas duai vegnir fatg cun la
 viafier, sche quai è economic e sche l'ambient vegn tras quai engrevgià main che cun
 transportar cun auters meds da transport.
+Art. 34a *
+Implants da tir
+1
+Implants da tir novs ed implants da tir existents ston vegnir equipads cun sistems
+da tschiffaballas artifizials tenor il stadi da la tecnica. Sche l'equipament cun sistems
+da tschiffaballas artifizials n'è betg pussaivel pervia dal tip d'implant, ston vegnir
+utilisads projectils ed objects en mira senza substanzas nuschaivlas.
+2
+La vischnanca da staziunament procura per la realisaziun da las prescripziuns tenor
+l'alinea 1.
 
+9
+
+820.100
 4.2. INCUMBENSAS DA LAS VISCHNANCAS
 Art. 35
 Dismessa dals ruments chasans
@@ -482,11 +495,7 @@ per construir e per manar ils stabiliments necessaris per dismetter ils ruments;
 c)
 endrizzar posts per rimnar pitschnas quantitads da ruments spezials che
 derivan da las chasadas e da la mastergnanza.
-9
-
-820.100
 3
-
 Las vischnancas pon surdar questa incumbensa a corporaziuns dal dretg public u ad
 interpresas privatas adattadas.
 Art. 36
@@ -522,7 +531,11 @@ Ruments da construcziun
 Las vischnancas garanteschan, en il rom da la procedura per la permissiun da
 construcziun, che las prescripziuns da la confederaziun e che las ordinaziuns dal
 chantun davart la dismessa dals ruments da construcziun vegnian observadas.
+10
+
+820.100
 2
+
 En la dumonda da construcziun ston vegnir fatgas indicaziuns davart il gener e la
 quantitad dals ruments che resultan cun realisar il project.
 
@@ -535,10 +548,6 @@ economisar ils ruments prendan per evitar e per dismetter ils ruments.
 2
 Per exequir il dretg federal po ella relaschar prescripziuns davart la dismessa dal
 rument.
-
-10
-
-820.100
 Art. 41
 Incumbensas spezialas dal post spezialisà
 1
@@ -579,6 +588,9 @@ a)
 stabiliments per tractar ruments, spezialmain stabiliments per arder ruments,
 stabiliments da cumpostar pli gronds sco er posts per rimnar e per assortir
 ruments da construcziun;
+11
+
+820.100
 b)
 deposits temporars;
 c)
@@ -596,12 +608,7 @@ Il chantun po, sch'igl è necessari per la protecziun da l'ambient u sch'i resul
 avantatgs considerabels per l'economia generala, construir sez stabiliments per
 dismetter ils ruments, manar quels u sa participar finanzialmain ad els. El po
 incumbensar persunas privatas da construir e da manar tals stabiliments.
-
-11
-
-820.100
 2
-
 Per quest intent po la regenza expropriar ils dretgs necessaris u surdar quest dretg a
 terzas persunas.
 Art. 45
@@ -638,25 +645,26 @@ spezialisà.
 Las vischnancas suttamettan las dumondas da construcziun al post spezialisà. Las
 pretensiuns e las cundiziuns dal post spezialisà ston vegnir integradas en la
 permissiun da construcziun avant che conceder la permissiun da construcziun.
+12
+
+820.100
 Art. 49
 Adossament dals custs
 1
 …*
 2
 Sch'ins na po betg eruir, tgi che ha chaschunà in lieu contaminà, ubain sche las
-chaschunadras u sch'ils chaschunaders èn insolvents, surpiglian il chantun e las
-vischnancas da staziunament mintgamai per la mesadad ils custs ch'ellas e ch'els
+chaschunadras u ils chaschunaders èn insolvents, vegnan ils custs ch'ellas ed els
 stuessan surpigliar per mesiras ch'èn necessarias per examinar, per survegliar e per
-sanar lieus contaminads (custs da perdita), e quai suenter avair deducì las
-cumpensaziuns da la confederaziun. *
+sanar lieus contaminads designads sco custs da perdita. Da quests custs da perdita
+vegnan deducidas las cumpensaziuns da la confederaziun. Ils custs da perdita
+restants vegnan surpigliads mintgamai per la mesadad dal chantun e da las
+vischnancas da staziunament. *
 3
 …*
 4
 …*
 
-12
-
-820.100
 5. Contaminaziuns dal terren
 Art. 50
 Evitar contaminaziuns fisicalas dal terren
@@ -668,7 +676,7 @@ Art. 51
 Ulteriuras mesiras
 1
 Per l'ordinaziun d'ulteriuras mesiras en connex cun il terren contaminà en il senn da
-la lescha federala1) è cumpetent il chantun.
+la lescha federala7) è cumpetent il chantun.
 2
 Sche questas mesiras provocheschan grondas restricziuns da la proprietad, èsi
 chaussa da la regenza d'ordinar quellas.
@@ -687,6 +695,13 @@ davart la protecziun cunter incaps relevants dovran il consentiment dal post
 spezialisà. Las pretensiuns e las cundiziuns dal post spezialisà ston vegnir integradas
 en la permissiun da construcziun avant che conceder la permissiun da construcziun.
 
+7)
+
+CS 814.01
+
+13
+
+820.100
 7. Giurisdicziun
 Art. 53
 Procedura da meds legals
@@ -695,17 +710,8 @@ Cunter disposiziuns dal post spezialisà che stattan en connex cun ina permissiu
 construcziun po vegnir fatg recurs entaifer 30 dis tar la dretgira administrativa. *
 2
 Autras disposiziuns dal post spezialisà suttastattan al recurs administrativ tenor la
-lescha davart la giurisdicziun administrativa2). *
+lescha davart la giurisdicziun administrativa8). *
 
-1)
-2)
-
-CS 814.01
-DG 370.100
-
-13
-
-820.100
 8. Disposiziuns penalas
 Art. 54
 
@@ -722,7 +728,7 @@ L'emprova e la cumplicitad èn chastiablas.
 Art. 55
 2. applicaziun dal dretg penal administrativ da la confederaziun
 1
-Ils artitgels 6 e 7 da la lescha federala davart il dretg penal administrativ 1) valan
+Ils artitgels 6 e 7 da la lescha federala davart il dretg penal administrativ 9) valan
 tenor questa lescha sco acts chastiabels.
 Art. 56
 Autoritads cumpetentas
@@ -731,46 +737,45 @@ La persecuziun ed il giudicament dals delicts che vegnan numnads en la lescha
 federala è chaussa da las autoritads penalas ordinarias.
 2
 Per la persecuziun e per il giudicament dals surpassaments numnads en la lescha
-federala2) sco er da las cuntravenziuns tenor l'artitgel 54 da questa lescha è
+federala10) sco er da las cuntravenziuns tenor l'artitgel 54 da questa lescha è
 cumpetent il departament.
 3
 Las vischnancas, il post spezialisà e la polizia chantunala èn cumpetents per
 incassar multas disciplinaras tenor la legislaziun federala davart las multas
-disciplinaras3). *
+disciplinaras11). *
 4
-La procedura sa drizza tenor la lescha federala davart las multas disciplinaras 4). *
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras12). *
 
+8)
+
+DG 370.100
+CS 313.0
+10)
+CS 814.01
+11)
+CS 741.03; 741.031
+12)
+CS 741.03
+9)
+
+14
+
+820.100
 9. Disposiziuns finalas
 Art. 57
 Disposiziuns executivas
 1
-La regenza relascha las disposiziuns executivas necessarias tar questa lescha 5). Ella
+La regenza relascha las disposiziuns executivas necessarias tar questa lescha 13). Ella
 regla spezialmain las cumpetenzas e las proceduras, uschenavant che questa lescha
 na cuntegna naginas regulaziuns.
-
-1)
-2)
-3)
-4)
-5)
-
-14
-
-CS 313.0
-CS 814.01
-CS 741.03; 741.031
-CS 741.03
-DG 820.110
-
-820.100
 Art. 58
 Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha per economisar ils
-ruments dals 24 da settember 19891).
+ruments dals 24 da settember 198914).
 Art. 59
 
-Midada dal dretg vertent2)
+Midada dal dretg vertent15)
 
 Art. 59a *
 Contracts vertents
@@ -781,31 +786,55 @@ fatgs avant il 1. da fanadur 2007 restan valaivels.
 2
 Ils contracts vertents na dastgan betg vegnir prolungads, uschia ch'els surpassan la
 durada fixada; er ina prolungaziun taciturna n'è betg permessa.
+Art. 59b *
+
+Disposiziuns transitoricas tar la midada dals 21 d'october 2019
+1. termin e bloccada
+1
+Implants da tir existents ston ademplir las prescripziuns tenor l'artitgel 34a alinea 1
+fin ils 31 da december 2020. Sch'els n'adempleschan betg questas prescripziuns, èn
+els bloccads tras lescha.
+2
+La vischnanca da staziunament procura che la bloccada vegnia realisada e
+controllada.
+Art. 59c *
+2. surpigliada dals custs
+1
+Sche la bloccada tenor l'artitgel 59b na vegn betg resguardada, ston ils custs da
+perdita tenor l'artitgel 49 alinea 2 vegnir surpigliads cumplainamain da las
+vischnancas da staziunament.
 Art. 60
 Adattaziun da relaschs communals
 1
 Ils relaschs communals ston vegnir adattads a las novas prescripziuns entaifer 5
 onns suenter l'entrada en vigur da questa lescha.
+
+13)
+
+DG 820.110
+CUL 1989, 2207; CUL 1995, 3411
+15)
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+14)
+
+15
+
+820.100
 Art. 61
 Entrada en vigur
 1
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 3) suenter
-l'approvaziun da las disposiziuns en il senn da l'artitgel 37 da la lescha federala4) tras
-la confederaziun.
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 16) suenter
+l'approvaziun da las disposiziuns en il senn da l'artitgel 37 da la lescha federala 17)
+tras la confederaziun.
 
-1)
-2)
-3)
+16)
 
-4)
-
-CUL 1989, 2207; CUL 1995, 3411
-Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 13 d'avust 2002 per il 1. da settember 2002; approvada dal
 DATEC, ils 5 da mars 2002
+17)
 CS 814.01
 
-15
+16
 
 820.100
 
@@ -838,8 +867,10 @@ Conclus
 18-11-2014
 31-08-2018
 31-08-2018
-
-16
+21-10-2019
+21-10-2019
+21-10-2019
+21-10-2019
 
 Entrada en vigur
 01-09-2002
@@ -869,6 +900,10 @@ Entrada en vigur
 01-01-2016
 01-01-2020
 01-01-2020
+01-04-2020
+01-04-2020
+01-04-2020
+01-04-2020
 
 Element
 relasch
@@ -898,6 +933,10 @@ Art. 49 al. 3
 Art. 49 al. 4
 Art. 56 al. 3
 Art. 56 al. 4
+Art. 34a
+Art. 49 al. 2
+Art. 59b
+Art. 59c
 
 Modificaziun
 emprima versiun
@@ -927,6 +966,10 @@ aboliziun
 aboliziun
 integraziun
 integraziun
+integraziun
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 3326
@@ -946,6 +989,12 @@ Publicaziun en la CUL
 2014-031
 2019-029
 2019-029
+2020-007
+2020-007
+2020-007
+2020-007
+
+17
 
 820.100
 
@@ -962,12 +1011,14 @@ Art. 32 al. 3
 Art. 33
 Art. 33 al. 3
 Art. 33a
+Art. 34a
 Art. 46
 Art. 47
 Art. 47 al. 1
 Art. 47 al. 2
 Art. 47 al. 3
 Art. 49 al. 1
+Art. 49 al. 2
 Art. 49 al. 2
 Art. 49 al. 3
 Art. 49 al. 4
@@ -978,6 +1029,10 @@ Art. 54 al. 1
 Art. 56 al. 3
 Art. 56 al. 4
 Art. 59a
+Art. 59b
+Art. 59c
+
+18
 
 Conclus
 02-12-2001
@@ -991,6 +1046,7 @@ Conclus
 11-12-2008
 11-12-2008
 11-12-2008
+21-10-2019
 18-11-2014
 18-11-2014
 18-11-2014
@@ -998,6 +1054,7 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+21-10-2019
 18-11-2014
 18-11-2014
 21-12-2006
@@ -1007,6 +1064,8 @@ Conclus
 31-08-2018
 31-08-2018
 11-12-2008
+21-10-2019
+21-10-2019
 
 Entrada en vigur
 01-09-2002
@@ -1020,6 +1079,7 @@ Entrada en vigur
 01-10-2009
 01-10-2009
 01-10-2009
+01-04-2020
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1027,6 +1087,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-04-2020
 01-01-2016
 01-01-2016
 01-01-2007
@@ -1036,6 +1097,8 @@ Entrada en vigur
 01-01-2020
 01-01-2020
 01-10-2009
+01-04-2020
+01-04-2020
 
 Modificaziun
 emprima versiun
@@ -1049,6 +1112,7 @@ aboliziun
 revisiun totala
 integraziun
 integraziun
+integraziun
 aboliziun
 midada dal titel
 midada
@@ -1056,12 +1120,15 @@ midada
 midada
 aboliziun
 midada
-aboliziun
-aboliziun
-midada
 midada
 aboliziun
+aboliziun
 midada
+midada
+aboliziun
+midada
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -1069,6 +1136,7 @@ integraziun
 Publicaziun en la CUL
 2014-031
 2007, 1628
+2020-007
 2014-031
 2014-031
 2014-031
@@ -1076,6 +1144,7 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
+2020-007
 2014-031
 2014-031
 2006, 3326
@@ -1084,6 +1153,5 @@ Publicaziun en la CUL
 2010, 2412
 2019-029
 2019-029
--
-
-17
+2020-007
+2020-007

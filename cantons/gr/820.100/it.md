@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/41496/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/245063/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge d'introduzione alla legge federale sulla protezione
 dell'ambiente (Legge cantonale sulla protezione
 dell'ambiente, LCPAmb)
-del 2 dicembre 2001 (stato 1 gennaio 2020)
+del 2 dicembre 2001 (stato 1 aprile 2020)
 
 accettata dal Popolo il 2 dicembre 20011)
 sulla base degli art. 36 e 65 cpv. 1 della legge federale sulla protezione dell'ambiente
@@ -64,7 +64,7 @@ diritto cantonale ne dichiarino competente un altro organo.
 Art. 3
 2. Comuni, unioni di comuni
 1
-I comuni assolvono i compiti loro affidati dalla presente legge. Essi emanano le ne cessarie disposizioni esecutive.
+I comuni assolvono i compiti loro affidati dalla presente legge. Essi emanano le necessarie disposizioni esecutive.
 2
 Le prescrizioni della presente legge, concernenti i comuni, vengono applicate per
 analogia alle unioni di comuni.
@@ -112,7 +112,7 @@ nella competenza di un'altra autorità, essi notificano la contravvenzione a que
 Art. 9
 Esecuzione
 1
-Per i costi di esecuzione vi è un diritto di pegno definito per legge ai sensi dell'articolo 130 sgg. della legge d'introduzione al codice civile svizzero 1).
+Per i costi di esecuzione vi è un diritto di pegno definito per legge ai sensi dell'articolo 130 sgg. della legge d'introduzione al codice civile svizzero5).
 Art. 10
 Informazione e consulenza
 1
@@ -124,7 +124,7 @@ Art. 11
 Tasse
 1
 Il Cantone e i comuni riscuotono delle tasse per decisioni, controlli e particolari
-prestazioni di servizio secondo la presente legge e la legge federale 2).
+prestazioni di servizio secondo la presente legge e la legge federale6).
 2
 Il tariffario è emanato nel Cantone dal Governo e nei comuni dall'autorità competente secondo il diritto comunale.
 Art. 11a *
@@ -134,8 +134,8 @@ Il Cantone può concedere sussidi a progetti e impianti innovativi che forniscon
 contributo sostanziale all'utilizzo parsimonioso delle risorse naturali o alla riduzione
 del carico ambientale.
 
-1)
-2)
+5)
+6)
 
 CSC 210.100
 RS 814.01
@@ -151,7 +151,7 @@ Limitazione delle emissioni
 1. Per impianti nuovi e modificati
 a) Principio
 1
-Nel quadro della procedura per il rilascio della licenza edilizia, i comuni provvedo no affinché vengano rispettate le prescrizioni sulla limitazione delle emissioni per
+Nel quadro della procedura per il rilascio della licenza edilizia, i comuni provvedono affinché vengano rispettate le prescrizioni sulla limitazione delle emissioni per
 impianti nuovi e impianti fissi modificati, che inquinano l'aria.
 Art. 13
 b) Impianti ad elevato inquinamento atmosferico
@@ -217,7 +217,7 @@ Limitazioni delle emissioni
 1. Per attrezzi, macchine e veicoli mobili
 1
 A norma del diritto federale, i comuni sono competenti per le limitazioni delle
-emissioni nell'impiego di attrezzi, macchine e veicoli mobili, che non sono contem plati dalla legislazione speciale della Confederazione.
+emissioni nell'impiego di attrezzi, macchine e veicoli mobili, che non sono contemplati dalla legislazione speciale della Confederazione.
 Art. 20
 2. Per impianti fissi, nuovi o modificati
 1
@@ -236,7 +236,7 @@ Art. 21
 Risanamento di impianti fissi esistenti
 1. Strade
 1
-Il Cantone allestisce i programmi sui risanamenti e sulle misure di isolazione acu stica (programmi di risanamento) e i piani pluriennali per la strada nazionale e le
+Il Cantone allestisce i programmi sui risanamenti e sulle misure di isolazione acustica (programmi di risanamento) e i piani pluriennali per la strada nazionale e le
 strade cantonali. I programmi di risanamento sono sottoposti all'approvazione del
 Governo.
 2
@@ -244,7 +244,7 @@ I comuni allestiscono programmi di risanamento e piani pluriennali per le rimane
 3
 Il Servizio è competente per il controllo dei risanamenti realizzati.
 4
-Il Cantone può versare ai comuni sussidi alle misure di protezione dall'inquinamento fonico e di isolazione acustica. L'importo dei sussidi si conforma all'efficacia del le misure e alla capacità finanziaria del comune. *
+Il Cantone può versare ai comuni sussidi alle misure di protezione dall'inquinamento fonico e di isolazione acustica. L'importo dei sussidi si conforma all'efficacia delle misure e alla capacità finanziaria del comune. *
 Art. 22
 2. Rimanenti impianti
 1
@@ -261,12 +261,12 @@ Art. 24
 Eccezioni al divieto di urbanizzazione di zone edificabili
 1
 Nel quadro dell'approvazione della pianificazione delle utilizzazioni, il Governo
-può permettere eccezioni al divieto di urbanizzazione per piccole parti di zone edifi cabili.
+può permettere eccezioni al divieto di urbanizzazione per piccole parti di zone edificabili.
 2
 Se non viene seguita una procedura per il piano delle utilizzazioni, eccezioni di
 questa natura possono essere concesse dai comuni nel quadro della procedura per il
 piano di quartiere o per il rilascio della licenza edilizia, previo assenso del Servizio.
-Le condizioni e gli oneri imposti dal Servizio devono essere riportati nell'autorizza zione.
+Le condizioni e gli oneri imposti dal Servizio devono essere riportati nell'autorizzazione.
 Art. 25
 Licenze edilizie in zone esposte al rumore
 1
@@ -293,7 +293,7 @@ Servizio.
 Art. 27
 Limitazioni delle emissioni per impianti nuovi o modificati
 1
-Si possono rilasciare licenze edilizie o autorizzazioni speciali di concessioni, progetti o piani per impianti nuovi o modificati soltanto se vi è la garanzia che le limita zioni delle emissioni per la protezione dalle radiazioni non ionizzanti vengano rispettate. Il Servizio deve essere precedentemente consultato.
+Si possono rilasciare licenze edilizie o autorizzazioni speciali di concessioni, progetti o piani per impianti nuovi o modificati soltanto se vi è la garanzia che le limitazioni delle emissioni per la protezione dalle radiazioni non ionizzanti vengano rispettate. Il Servizio deve essere precedentemente consultato.
 2
 Va messa in atto una procedura di autorizzazione di licenza edilizia o di speciale
 approvazione di concessioni, progetti o piani anche per la modifica di impianti, ancorché la modifica non sia legata a misure edilizie.
@@ -404,6 +404,13 @@ Trasporto per ferrovia
 Il trasporto dei rifiuti urbani su distanze relativamente lunghe deve essere effettuato
 per ferrovia, se ciò è economicamente conveniente e se l'ambiente ne risente meno
 che con altri mezzi di trasporto.
+Art. 34a *
+Impianti di tiro
+1
+Impianti di tiro nuovi ed esistenti devono essere dotati di sistemi parapalle artificiali secondo lo stato della tecnica. Se a causa del tipo di impianto non è possibile procedere alla dotazione con sistemi parapalle artificiali occorre utilizzare proiettili e
+bersagli privi di sostanze inquinanti.
+2
+Il comune d'ubicazione del sito si occupa di attuare le prescrizioni di cui al capo verso 1.
 
 4.2. COMPITI DEI COMUNI
 Art. 35
@@ -416,17 +423,18 @@ I comuni sono responsabili in modo particolare:
 a)
 della raccolta dei rifiuti urbani e del trasporto agli impianti per il trattamento
 dei rifiuti;
+
+9
+
+820.100
 b)
+
 della costruzione e dell'esercizio degli impianti necessari per il trattamento dei
 rifiuti;
 c)
 dell'installazione di posti di raccolta per piccole quantità di rifiuti speciali provenienti dalle economie domestiche e da piccole industrie.
 3
-I comuni possono affidare questi compiti a enti di diritto pubblico o a imprese private idonee.
-
-9
-
-820.100
+I comuni possono affidare questi compiti a enti di diritto pubblico o a imprese pri vate idonee.
 Art. 36
 Raccolta e riciclaggio
 1
@@ -459,24 +467,24 @@ Nella domanda di costruzione devono essere fornite indicazioni sul genere e sull
 quantità di rifiuti che verrà prodotta nell'esecuzione del progetto nonché sul loro
 smaltimento.
 
+10
+
+820.100
 4.3. COMPITI DEL CANTONE
 Art. 40
 Governo
 1
 Il Governo vigila sulle misure adottate dai comuni e dai consorzi regionali per la
-gestione dei rifiuti, in materia di contenimento della produzione di rifiuti e di smalti mento.
+gestione dei rifiuti, in materia di contenimento della produzione di rifiuti e di smaltimento.
 2
 Esso può emanare prescrizioni sullo smaltimento dei rifiuti in esecuzione del diritto
 federale.
 Art. 41
 Compiti speciali del Servizio
 1
-A norma del diritto federale, il Servizio può obbligare i loro detentori a riciclare determinati rifiuti.
-10
-
-820.100
+A norma del diritto federale, il Servizio può obbligare i loro detentori a riciclare
+determinati rifiuti.
 2
-
 Esso rilascia il permesso per il ritiro di rifiuti speciali nonché per lo smaltimento di
 apparecchi elettrici ed elettronici.
 3
@@ -509,6 +517,10 @@ c)
 discariche.
 2
 L'autorizzazione di gestione stabilisce in particolare i tipi di rifiuti ammessi, il controllo all'ingresso, il deposito temporaneo e il trattamento dei rifiuti nonché il controllo di gestione.
+
+11
+
+820.100
 Art. 44
 
 Impianti cantonali
@@ -518,16 +530,11 @@ Il Cantone può autonomamente costruire, acquistare, gestire impianti per il tra
 necessario per proteggere l'ambiente oppure se lo richiedono notevoli vantaggi economici d'ordine generale o un'equa ripartizione degli oneri. Esso può incaricare privati della costruzione e gestione di impianti del genere.
 2
 A tale scopo il Governo può esercitare il necessario diritto di espropriazione o delegarlo a terzi.
-
-11
-
-820.100
 Art. 45
 2. Finanziamento
 1
-A norma del diritto federale, il Cantone riscuote tasse che coprono i costi e che
-sono conformi al principio di causalità per la costruzione, gestione e manutenzione
-di impianti di sua proprietà.
+A norma del diritto federale, il Cantone riscuote tasse che coprono i costi e che sono conformi al principio di causalità per la costruzione, gestione e manutenzione di
+impianti di sua proprietà.
 Art. 46 *
 
 …
@@ -551,22 +558,27 @@ Costruzione e modifica di edifici e impianti
 Gli interventi in fondi elencati nel catasto dei siti inquinati, possono essere effettuati unicamente con il consenso del Servizio.
 2
 I comuni sottopongono le domande di costruzione al Servizio prima del rilascio
-della licenza edilizia. Condizioni e oneri del Servizio devono essere riportati nella li cenza edilizia.
+della licenza edilizia. Condizioni e oneri del Servizio devono essere riportati nella licenza edilizia.
 Art. 49
-Assunzione dei costi
 1
 …*
+
+12
+
+Assunzione dei costi
+
+820.100
 2
+
 Se non è possibile accertare chi ha inquinato un sito o nel caso in cui chi ha cagionato l'inquinamento sia insolvente, le spese a suo carico per misure necessarie
-all'indagine, alla sorveglianza e al risanamento di siti inquinati (spese di perdita) de dotto l'indennizzo della Confederazione, vengono assunte in ragione della metà ciascuno dal Cantone e dai comuni d'ubicazione del sito. *
+all'indagine, alla sorveglianza e al risanamento di siti inquinati vengono definite spese di perdita. Da tali spese di perdita viene dedotta l'indennità della Confederazione.
+Le rimanenti spese di perdita vengono assunte in ragione della metà ciascuno dal
+Cantone e dai comuni d'ubicazione del sito. *
 3
 …*
 4
 …*
 
-12
-
-820.100
 5. Deterioramento del suolo
 Art. 50
 Evitare il deterioramento della struttura fisica del suolo
@@ -576,7 +588,7 @@ Art. 51
 Ulteriori misure
 1
 Per disporre ulteriori misure in caso di suoli deteriorati è competente il Cantone, ai
-sensi della legge federale1).
+sensi della legge federale7).
 2
 Se queste misure comportano gravi limitazioni della proprietà, la loro disposizione
 compete al Governo.
@@ -597,20 +609,19 @@ essere riportati nella licenza edilizia.
 Art. 53
 Procedura
 1
-Contro le decisioni del Servizio connesse con una licenza edilizia può essere inol trato ricorso presso il Tribunale amministrativo entro 30 giorni. *
-2
-Le altre decisioni del Servizio sottostanno a ricorso amministrativo ai sensi della
-legge sulla giustizia amministrativa2). *
-
-1)
-2)
+Contro le decisioni del Servizio connesse con una licenza edilizia può essere inoltrato ricorso presso il Tribunale amministrativo entro 30 giorni. *
+7)
 
 RS 814.01
-CSC 370.100
 
 13
 
 820.100
+2
+
+Le altre decisioni del Servizio sottostanno a ricorso amministrativo ai sensi della
+legge sulla giustizia amministrativa8). *
+
 8. Disposizioni penali
 Art. 54
 
@@ -626,53 +637,54 @@ Il tentativo e la complicità sono punibili.
 Art. 55
 2. Applicazione del diritto penale amministrativo federale
 1
-Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo 1) sono applicabili ai reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo 9) sono applicabili ai reati secondo la presente legge.
 Art. 56
 Autorità competenti
 1
 L'azione penale e il giudizio dei delitti citati nella legge federale competono alle
 autorità penali ordinarie.
 2
-Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 2)
+Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 10)
 nonché per le violazioni ai sensi dell'articolo 54 della presente legge è competente il
 Dipartimento.
 3
 I comuni, il servizio specializzato e la Polizia cantonale sono competenti per la riscossione di multe disciplinari secondo quanto previsto dalla legislazione federale in
-materia di multe disciplinari3). *
+materia di multe disciplinari11). *
 4
-La procedura si conforma alla legge federale sulle multe disciplinari 4). *
+La procedura si conforma alla legge federale sulle multe disciplinari12). *
 
 9. Disposizioni finali
 Art. 57
 Disposizioni esecutive
 1
-Il Governo emana le necessarie disposizioni esecutive 5) della presente legge. Esso
+Il Governo emana le necessarie disposizioni esecutive 13) della presente legge. Esso
 disciplina in modo particolare la competenza e la procedura, nella misura in cui la
 presente legge non contenga alcuna regolamentazione.
+8)
 
-1)
-2)
-3)
-4)
-5)
+CSC 370.100
+RS 313.0
+10)
+RS 814.01
+11)
+RS 741.03; 741.031
+12)
+RS 741.03
+13)
+CSC 820.110
+9)
 
 14
-
-RS 313.0
-RS 814.01
-RS 741.03; 741.031
-RS 741.03
-CSC 820.110
 
 820.100
 Art. 58
 Abrogazioni
 1
 Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione
-dei rifiuti del 24 settembre 19891).
+dei rifiuti del 24 settembre 198914).
 Art. 59
 
-Modifica del diritto vigente2)
+Modifica del diritto vigente15)
 
 Art. 59a *
 Contratti in vigore
@@ -682,6 +694,20 @@ dei rifiuti relativi all'esportazione di rifiuti urbani combustibili in impianti
 2
 I contratti in vigore non possono essere prolungati oltre la durata stabilita; non è
 ammesso nemmeno un prolungamento tacito.
+Art. 59b *
+
+Disposizioni transitorie relative alla modifica del 21 ottobre 2019
+1. Termine e chiusura
+1
+Gli impianti di tiro esistenti devono essere conformi a quanto prescritto dall'articolo 34a capoverso 1 entro il 31 dicembre 2020. In caso di mancato adempimento gli
+impianti di tiro vengono chiusi per legge.
+2
+Il comune d'ubicazione del sito si occupa di attuare la chiusura e il relativo controllo.
+Art. 59c *
+2. Assunzione dei costi
+1
+Se la chiusura di cui all'articolo 59b non viene osservata, le spese di perdita di cui
+all'articolo 49 capoverso 2 devono essere sostenute integralmente dai comuni d'ubicazione del sito.
 Art. 60
 Adeguamento di atti legislativi comunali
 1
@@ -690,21 +716,20 @@ cinque anni dall'entrata in vigore della presente legge.
 Art. 61
 Entrata in vigore
 1
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 3) dopo
-l'approvazione delle disposizioni giusta l'articolo 37 della legge federale4) da parte
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 16) dopo
+l'approvazione delle disposizioni giusta l'articolo 37 della legge federale17) da parte
 della Confederazione.
 
-1)
-2)
-3)
-
-4)
+14)
 
 AGS 1989, 2207; AGS 1995, 3411
 Le modifiche del diritto previgente non vengono indicate.
+16)
 Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002. Approvata dal DATEC il 5 mar.
 2002.
+17)
 RS 814.01
+15)
 
 15
 
@@ -739,6 +764,10 @@ Decisione
 18.11.2014
 31.08.2018
 31.08.2018
+21.10.2019
+21.10.2019
+21.10.2019
+21.10.2019
 
 16
 
@@ -770,6 +799,10 @@ Entrata in vigore
 01.01.2016
 01.01.2020
 01.01.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Elemento
 atto normativo
@@ -799,6 +832,10 @@ Art. 49 cpv. 3
 Art. 49 cpv. 4
 Art. 56 cpv. 3
 Art. 56 cpv. 4
+Art. 34a
+Art. 49 cpv. 2
+Art. 59b
+Art. 59c
 
 Cambiamento
 prima versione
@@ -828,6 +865,10 @@ abrogazione
 abrogazione
 introduzione
 introduzione
+introduzione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2006, 3326
@@ -847,6 +888,10 @@ Rimando AGS
 2014-031
 2019-029
 2019-029
+2020-007
+2020-007
+2020-007
+2020-007
 
 820.100
 
@@ -863,12 +908,14 @@ Art. 32 cpv. 3
 Art. 33
 Art. 33 cpv. 3
 Art. 33a
+Art. 34a
 Art. 46
 Art. 47
 Art. 47 cpv. 1
 Art. 47 cpv. 2
 Art. 47 cpv. 3
 Art. 49 cpv. 1
+Art. 49 cpv. 2
 Art. 49 cpv. 2
 Art. 49 cpv. 3
 Art. 49 cpv. 4
@@ -879,6 +926,8 @@ Art. 54 cpv. 1
 Art. 56 cpv. 3
 Art. 56 cpv. 4
 Art. 59a
+Art. 59b
+Art. 59c
 
 Decisione
 02.12.2001
@@ -892,6 +941,7 @@ Decisione
 11.12.2008
 11.12.2008
 11.12.2008
+21.10.2019
 18.11.2014
 18.11.2014
 18.11.2014
@@ -899,6 +949,7 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+21.10.2019
 18.11.2014
 18.11.2014
 21.12.2006
@@ -908,6 +959,8 @@ Decisione
 31.08.2018
 31.08.2018
 11.12.2008
+21.10.2019
+21.10.2019
 
 Entrata in vigore
 01.09.2002
@@ -921,6 +974,7 @@ Entrata in vigore
 01.10.2009
 01.10.2009
 01.10.2009
+01.04.2020
 01.01.2016
 01.01.2016
 01.01.2016
@@ -928,6 +982,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2020
 01.01.2016
 01.01.2016
 01.01.2007
@@ -937,6 +992,8 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.10.2009
+01.04.2020
+01.04.2020
 
 Cambiamento
 prima versione
@@ -950,6 +1007,7 @@ abrogazione
 revisione totale
 introduzione
 introduzione
+introduzione
 abrogazione
 modifica titolo
 modifica
@@ -957,12 +1015,15 @@ modifica
 modifica
 abrogazione
 modifica
-abrogazione
-abrogazione
-modifica
 modifica
 abrogazione
+abrogazione
 modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
 introduzione
 introduzione
 introduzione
@@ -970,6 +1031,7 @@ introduzione
 Rimando AGS
 2014-031
 2007, 1628
+2020-007
 2014-031
 2014-031
 2014-031
@@ -977,6 +1039,7 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
+2020-007
 2014-031
 2014-031
 2006, 3326
@@ -985,6 +1048,7 @@ Rimando AGS
 2010, 2412
 2019-029
 2019-029
--
+2020-007
+2020-007
 
 17
