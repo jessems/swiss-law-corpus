@@ -1,24 +1,24 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.211"
-title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/132447/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "pdf"
 ---
 
-Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
+Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
 414.253.211
 
 Studienordnung
 für die Bachelorstudiengänge Ergotherapie,
-Physiotherapie, Hebammen, Pflege sowie
-Gesundheitsförderung und Prävention an der Zürcher
-Hochschule für Angewandte Wissenschaften5
-(vom 24. Mai 2012)1, 2
+Gesundheitsförderung und Prävention, Hebamme,
+Pflege sowie Physiotherapie an der Zürcher
+Hochschule für Angewandte Wissenschaften
+(vom 24. Oktober 2019)1, 2
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
 beschliesst:
@@ -33,201 +33,216 @@ nungsabklärung, zur Belegung von Zusatzmodulen vor Studienbeginn
 (Modul A), während des Studiums (Modul B) oder nach dem Studium
 (Modul C), zu den zu belegenden Modulen und den zu erreichenden
 Credits werden im Anhang geregelt.
-§ 3.7 1 Die Bachelorstudiengänge Ergotherapie, Physiotherapie, Studienform
-Hebammen, Pflege sowie Gesundheitsförderung und Prävention können als Voll- oder Teilzeitstudium geführt werden.
+§ 3. 1 Die Bachelorstudiengänge Ergotherapie, Gesundheitsförde- Studienform
+rung und Prävention, Hebamme, Pflege sowie Physiotherapie können
+als Voll- oder Teilzeitstudium geführt werden.
 2 Einzelheiten zu den Studienformen sowie zum Wechsel zwischen
 den Studienformen werden im Anhang geregelt.
-§ 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-von Credits
-während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
+§ 4. 1 An der ZHAW oder andernorts erworbene ECTS-Credits Anrechnung
+werden während zehn Jahren ab dem Semester ihres Erwerbs angerech- von ECTSCredits
+net.
 2 Die Studienleitung entscheidet über Ausnahmen.
-§ 5. 1 Praxismodule werden in ausgewählten Institutionen des Praxismodule
-Gesundheits-, Sozial- und Bildungswesens durchgeführt.
-a. Allgemein
-2 Die Organisation der Module obliegt der ZHAW.
 
-1. 7. 17 - 97
+1. 4. 20 - 108
 
 1
 
-414.253.211 Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
-3 Die Studienleitung entscheidet über Auslandpraktika im Hauptstudium und weitere Spezialfälle.
+414.253.211
 
-b. Wiederholung
-
-§ 6. Die Wiederholung eines Praxismoduls ist ausgeschlossen, wenn
-schwerwiegende Gründe, die in der Person des oder der Studierenden
-liegen, einer Wiederholung des Praktikums entgegenstehen. Die Studienleitung entscheidet.
+Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
 B. Zulassung zum Studium
 Aufnahmeprüfung
 
-§ 7. 1 Nicht prüfungsfrei zugelassene Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung ablegen. Die Anforderungen der
-Aufnahmeprüfung entsprechen dem allgemeinbildenden Teil einer
-schweizerischen Maturität.
-2 Die Studienleitung entscheidet über die prüfungsfreie Aufnahme
-von Bewerberinnen und Bewerbern, die eine der Aufnahmeprüfung
-entsprechende gleichwertige Prüfung bestanden haben.
+§ 5. 1 Nicht prüfungsfrei zugelassene Bewerberinnen und Bewerber
+müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht
+nur Bewerberinnen und Bewerbern offen, welche die Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.
+2 Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
+3 Über die Anerkennung von anderen Aufnahmeprüfungen entscheidet die Studienleitung.
 
 Zusatzmodul A
 
-§ 8. 1 Bewerberinnen und Bewerber müssen vor Studienbeginn
-im Rahmen des Zusatzmoduls A Arbeitswelterfahrung vorweisen, in
-welcher sie berufspraktische und berufstheoretische Kenntnisse in
-einem der Studienrichtung verwandten Beruf erwerben.
-2 Der Anhang regelt die Einzelheiten zum Zusatzmodul A.7
+§ 6. 1 Bewerberinnen und Bewerber müssen vor Studienbeginn im
+Rahmen des Zusatzmoduls A Arbeitswelterfahrung vorweisen, in der
+sie berufspraktische und berufstheoretische Kenntnisse in einem der Studienrichtung verwandten Beruf erwerben.
+2 Der Anhang regelt die Einzelheiten zum Zusatzmodul A.
 
 Eignungsabklärung
 
-§ 9. 1 Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
-2 Die Eignungsabklärung kann aus verschiedenen Prüfungsteilen
-bestehen. Die Einzelheiten zur Durchführung der Eignungsabklärung
-werden von der Studienleitung festgelegt und veröffentlicht.
-3 Die Zulassung zum Studium setzt eine erfolgreiche Eignungsabklärung voraus.
+§ 7. 1 Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
+2 Die Zulassung zum Studium setzt eine erfolgreiche Eignungsabklärung voraus.
+3 Die Eignungsabklärung kann aus verschiedenen Prüfungsteilen bestehen. Die Einzelheiten der Eignungsabklärung werden im Anhang
+geregelt.
 
 Endgültige
-Abweisung
-an einer andern
+Abweisung an
+einer anderen
 Hochschule
 
-§ 10. Personen, die an einer andern Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium im gleichen Studiengang verweigert.
+§ 8. Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium
+im gleichen Studiengang verweigert.
+
+C. Aufbau des Studiums
+Gliederung
+
+§ 9. Die Studiengänge können in eine Assessmentstufe und ein
+Hauptstudium gegliedert werden. Die Details zum Aufbau und Umfang einer allfälligen Assessmentstufe sowie zu einem Hauptstudium
+sind im Anhang zur Studienordnung geregelt.
+
+Bestehen bei
+Gliederung in
+Assessment und
+Hauptstudium
+
+§ 10. 1 Ist das Studium in Assessmentstufe und Hauptstudium gegliedert, ist die Assessmentstufe bestanden, wenn
+a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen der
+Assessmentstufe bestanden sind,
+b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
 
 2
 
-Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
+Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
 414.253.211
 
-C. Assessmentstufe
-§ 11.7 1 Die Assessmentstufe umfasst 60 Credits und ist bestanden, Umfang und
-Abschluss
-wenn
-a. alle Modulgruppen der Assessmentstufe bestanden sind,
-b. alle Einzelmodule der Assessmentstufe bestanden sind.
-2 Für die Berechnung der Abschlussnote des Assessments werden
-die Modulnoten der Module von Abs. 1 lit. a und b nach Credits gewichtet.
-3 In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Assessmentzeugnis ausgewiesen.
-Sie erscheinen auf der Datenabschrift.
-§ 12. 1 Es müssen wiederholt werden:
-Wiederholung
-a. nicht bestandene Module in nicht bestandenen Modulgruppen,
-b. nicht bestandene Einzelmodule.
-2 Es müssen alle Leistungsnachweise des Moduls wiederholt werden.
+2
 
-D. Hauptstudium
-§ 13. 1 Das Hauptstudium umfasst 120 Credits und ist bestanden, Abschluss
-wenn
-a. alle promotionsrelevanten Modulgruppen bestanden sind,
-b. alle promotionsrelevanten Einzelmodule bestanden sind.
-2 Promotionsrelevant sind Pflicht- und Wahlpflichtmodule.
-§ 14. 1 Es müssen wiederholt werden:
-Wiederholung
-a. nicht bestandene Module in nicht bestandenen Modulgruppen,
-b. nicht bestandene Einzelmodule.
-2 Es müssen alle Leistungsnachweise des Moduls wiederholt werden.
-3 Die Studienleitung entscheidet über den Zeitpunkt der Wiederholung.
-§ 15. 1 Bei gleichwertigen Wahlpflichtmodulen wird das Modul Wahl- und
-mit der besseren Note für die Berechnung von Zeugnis- und Abschluss- Wahlpflichtmodule
-noten verwendet.
-2 In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Diplomzeugnis ausgewiesen. Sie
-erscheinen in der Datenabschrift.
+Das Hauptstudium ist bestanden, wenn
+a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen des
+Hauptstudiums bestanden sind,
+b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
+§ 11. Ist das Studium nicht in Assessmentstufe und Hauptstudium Bestehen
+bei fehlender
+gegliedert, ist es bestanden, wenn
+Gliederung in
+a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen be- Assessment und
+Hauptstudium
+standen sind,
+b. 180 ECTS-Credits erreicht sind.
 
-1. 7. 17 - 97
-
-3
-
-414.253.211 Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
-E. Leistungsnachweise
-Nachbesserung
-
-§ 16. 1 Für Module mit Leistungsnachweisen in Form einer schriftlichen Arbeit kann eine Nachbesserung erbracht werden, wenn
+D. Leistungsnachweise
+§ 12. 1 Für Module mit Leistungsnachweisen in Form einer schrift- Nachbesserung
+lichen Arbeit kann eine Nachbesserung erbracht werden, wenn
 a. der Leistungsnachweis mit einer Note von 3,50 bis 3,99 bewertet
 wurde und
 b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
 2 Eine erfolgreiche Nachbesserung wird mit der Note 4,00 bewertet.
-
-Nachprüfungen
-
-§ 17. 1 Für nicht bestandene Einzelmodule oder nicht bestandene
-Module in nicht bestandenen Modulgruppen können Nachprüfungen
-angeboten werden, wenn die Modulbeschreibung die Möglichkeit einer
-Nachprüfung vorsieht.
+§ 13. 1 Für nicht bestandene Module können Nachprüfungen ange- Nachprüfungen
+boten werden, wenn die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
 2 Für nicht bestandene Praxismodule werden keine Nachprüfungen
 angeboten.
-3 Für Leistungsnachweise, die gemäss § 16 nachgebessert werden
-können, werden keine Nachprüfungen angeboten.
-
-Prüfungsbeisitz
-
-§ 18. 1 Mündliche und praktische Nachprüfungen finden mit einem
+§ 14. 1 Mündliche und praktische Nachprüfungen finden mit einem Prüfungsbeisitz
 oder einer Prüfungsbeisitzenden statt.
-2 Die oder der Prüfungsbeisitzende führt Protokoll. Die Benotung
-erfolgt einvernehmlich mit der prüfenden Lehrperson.
+2 Die Benotung erfolgt einvernehmlich mit der prüfenden Lehrperson.
 3 Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Lehrperson zu.
-
-Bachelorarbeit
-
-§ 19. 1 Mit der Bachelorarbeit kann frühestens im vierten Semester begonnen werden.
-2 Einzelheiten zur Bachelorarbeit und deren Abgabe werden in der
+§ 15. 1 Mit der Bachelorarbeit kann frühestens im zweiten Studien- Bachelorarbeit
+jahr des Vollzeitstudiums begonnen werden.
+2 Die Studienleitung legt für Teilzeitstudierende aufgrund ihres bisherigen Studienverlaufs fest, zu welchem Zeitpunkt sie mit der Bachelorarbeit beginnen können.
+3 Einzelheiten zur Bachelorarbeit und deren Abgabe werden in der
 Modulbeschreibung geregelt.
 
-F. Studienabschluss und Bachelordiplom
-Titel
+1. 4. 20 - 108
 
-§ 20. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
-a. Bachelor of Science ZFH in Ergotherapie,
-b. Bachelor of Science ZFH in Physiotherapie,
-c. Bachelor of Science ZFH Hebamme,
-d. Bachelor of Science ZFH in Pflege,
-e.4 Bachelor of Science ZFH in Gesundheitsförderung und Prävention.
-
-4
-
-Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
+3
 
 414.253.211
 
-§ 21. 1 Die Abschlussnote setzt sich aus den Bewertungen im Abschlussnote
-Assessment, im Hauptstudium und in der Bachelorarbeit zusammen.
-2 Für die Berechnung der Abschlussnote werden die Modulnoten
-der Module nach Credits gewichtet.
+Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
-G. Schluss- und Übergangsbestimmungen
-§ 22. Diese Studienordnung ersetzt die Studienordnung für die Aufhebung
-Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und bisherigen
-Pflege an der Zürcher Hochschule für Angewandte Wissenschaften Rechts
-vom 8. August 2008.
-§ 23. 1 Studierende, die ihr Studium vor dem Herbstsemester Übergangs2012/2013 begonnen haben, unterstehen weiterhin der Studienordnung bestimmungen
-für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften vom 8. August 2008.
-2 Neueintretende in höhere Semester und Studierende, die ihr Studium vor dem Studienjahr 2012/2013 aufgenommen haben und infolge
-Repetition oder Urlaubs in einen anderen Studienjahrgang wechseln,
-werden für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studienjahrgangs unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
+Wiederholung
+
+§ 16. Wer ein Modul nicht besteht, muss alle Leistungsnachweise
+des Moduls wiederholen.
+
+Praxismodule
+a. Allgemein
+
+§ 17. 1 Praxismodule werden in ausgewählten Institutionen des Gesundheits-, Sozial- und Bildungswesens durchgeführt.
+2 Die Organisation der Module obliegt der ZHAW.
+3 Die Studienleitung entscheidet über Auslandpraktika im Hauptstudium und weitere Spezialfälle.
+
+b. Wiederholung
+
+§ 18. Die Wiederholung eines Praxismoduls ist ausgeschlossen,
+wenn schwerwiegende Gründe, die in der Person der oder des Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen. Die
+Studienleitung entscheidet.
+
+E. Studienabschluss und Bachelordiplom
+Abschluss des
+Studiums
+
+§ 19. Das Bachelordiplom wird erteilt, wenn
+a. die Assessmentstufe und das Hauptstudium bzw. das Studium bestanden und
+b. 180 ECTS-Credits erreicht sind.
+
+Abschlussnote
+
+§ 20. 1 Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Modulen.
+2 Die Modulnoten werden nach der Anzahl der ECTS-Credits eines
+Moduls gewichtet.
+
+Überzählige
+ECTS-Credits
+aus Wahlpflichtmodulen
+
+§ 21. 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten
+die überzähligen Wahlpflichtmodule als Wahlmodule.
+2 Die Studienleitung regelt,
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+
+Titel
+
+§ 22. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+a. Bachelor of Science ZFH in Ergotherapie,
+b. Bachelor of Science ZFH in Gesundheitsförderung und Prävention,
+
+4
+
+Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
+
+414.253.211
+
+c. Bachelor of Science ZFH Hebamme,
+d. Bachelor of Science ZFH in Pflege,
+e. Bachelor of Science ZFH in Physiotherapie.
+
+F. Schluss- und Übergangsbestimmungen
+§ 23. Diese Studienordnung ersetzt die Studienordnung für die Ba- Aufhebung bischelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege herigen Rechts
+sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule
+für Angewandte Wissenschaften vom 24. Mai 2012.
+§ 24. 1 Studierende, die ihr Studium vor dem Herbstsemester 2020/ Übergangs2021 begonnen haben, unterstehen weiterhin der Studienordnung für bestimmungen
+die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen,
+Pflege sowie Gesundheitsförderung und Prävention an der Zürcher
+Hochschule für Angewandte Wissenschaften vom 24. Mai 2012.
+2 Neueintretende in höhere Semester und Studierende, die ihr Studium vor dem Studienjahr 2020/2021 aufgenommen haben und infolge
+von Verzögerungen in einen anderen Studienjahrgang wechseln, werden
+für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studienjahrgangs unterstellt. Die Studienleitung regelt die Anrechnung
+bereits erbrachter Leistungen.
 
 1
 
-OS 67, 283; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 3. Juli 2012.
-2 Inkrafttreten: 1. September 2012.
+OS 75, 113; Begründung siehe ABl 2019-12-06. Vom Fachhochschulrat genehmigt am 12. November 2019.
+2 Inkrafttreten: 1. April 2020.
 3 LS 414.252.3.
-4 Eingefügt durch B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft
-seit 1. Februar 2016.
-5 Fassung gemäss B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft
-seit 1. Februar 2016.
-6 Eingefügt durch B vom 15. Dezember 2016 (OS 72, 150; ABl 2017-02-17). In
-Kraft seit 1. April 2017.
-7 Fassung gemäss B vom 15. Dezember 2016 (OS 72, 150; ABl 2017-02-17). In
-Kraft seit 1. April 2017.
-1. 7. 17 - 97
+1. 4. 20 - 108
 
 5
 
-414.253.211 Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
-Anhang6
+414.253.211
+
+Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
+
+Anhang
 zur Studienordnung für die Bachelorstudiengänge
-Ergotherapie, Physiotherapie, Hebammen, Pflege sowie
-Gesundheitsförderung und Prävention an der Zürcher
-Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch
-in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Ergotherapie, Gesundheitsförderung und Prävention,
+Hebamme, Pflege sowie Physiotherapie an der
+Zürcher Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie
+Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
+die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Lehre
 Gertrudstrasse 15
