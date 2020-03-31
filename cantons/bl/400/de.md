@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/184048/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 400
 
 Raumplanungs- und Baugesetz (RBG)
-Vom 8. Januar 1998 (Stand 1. April 2019)
+Vom 8. Januar 1998 (Stand 1. April 2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 116 und § 119 der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841),
@@ -38,8 +38,8 @@ das Baupolizei- und Baubewilligungswesen.
 § 2
 Kompetenzen der Gemeinden
 1
-Die Gemeinden sind befugt, im Rahmen dieses Gesetzes eigene Vorschriften
-zu erlassen, die der Genehmigung des Regierungsrates bedürfen.
+Die Gemeinden sind befugt, im Rahmen der übergeordneten Raumplanung
+sowie des übergeordneten Baurechts eigene Vorschriften zu erlassen. *
 
 1. Raumplanung
 1.1 Allgemeine Bestimmungen
@@ -79,11 +79,9 @@ e.
 § 4
 Planungsstufen und Planungsträger
 1
-Die Raumplanung besteht aus der Kantons- und der Ortsplanung. Die
-Kantonsplanung obliegt dem Kanton, die Ortsplanung den Gemeinden.
+Die Raumplanung besteht aus der Kantons-, der Regional- und der Ortsplanung. Die Kantonsplanung obliegt dem Kanton, die Regional- und die Ortsplanung den Gemeinden. *
 2
-Der Kanton lässt den Gemeinden den zur Erfüllung ihrer Aufgaben nötigen
-Ermessensspielraum.
+Der Kanton gewährt den Gemeinden zur Erfüllung ihrer Aufgaben grösstmögliche Gestaltungsfreiheit. *
 § 5
 Planungspflicht
 1
@@ -92,17 +90,29 @@ Der Kanton und die Gemeinden sind zur Raumplanung im Sinne dieses Gesetzes verpf
 Kommen die Gemeinden ihrer Planungspflicht nicht nach, kann der Kanton
 Ersatzvornahmen anordnen.
 § 6
-Koordinationspflicht
+Einbezug *
 1
-Der Kanton hört bei der Durchführung seiner Planungen die Gemeinden an
-und lässt sie in angemessener Weise mitwirken. Er nimmt Rücksprache mit
-den Behörden des Bundes, der Nachbarkantone sowie des benachbarten Auslandes.
+Der Kanton bezieht bei der Erarbeitung seiner Planungen die Gemeinden
+frühzeitig ein und lässt sie in angemessener Weise mitwirken. *
 2
-Die Gemeinden können ihre Planungen vor der Beschlussfassung dem
-Kanton zur Vorprüfung unterbreiten.
+Die Gemeinden können den Kanton bei der Erarbeitung ihrer Planungen einbeziehen. *
 3
-Kanton und Gemeinden berücksichtigen bereits vorhandene Planungen.
-Kantonale Nutzungsplanungen sind in enger Zusammenarbeit mit den betroffenen Gemeinden durchzuführen.
+…*
+§ 6a *
+Vorprüfung
+1
+Die Gemeinden sowie die Regionalverbände gemäss § 13a können ihre Planungen vor der Beschlussfassung dem Kanton zur Vorprüfung unterbreiten.
+2
+Der Vorprüfungsbericht umfasst die wesentlichen Aspekte und weist insbesondere auf diejenigen Punkte der Planung hin, die voraussichtlich nicht ge nehmigungsfähig sind.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+3
+
+400
+
 § 7
 Information und Mitwirkung der Bevölkerung
 1
@@ -113,14 +123,6 @@ welche bei der weiteren Planung berücksichtigt werden, sofern sie sich als
 sachdienlich erweisen.
 3
 Die Pläne nach diesem Gesetz sind öffentlich.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-3
-
-400
-
 1.2 Kantonsplanung
 1.2.1 Kantonale Richtplanung
 § 8
@@ -145,8 +147,9 @@ b.
 die wesentlichen Bestandteile der künftigen räumlichen Ordnung des
 Kantonsgebietes, die als Vorgaben für die Regelung der Nutzung des Bodens (Nutzungsplanung) festgelegt werden.
 2
-Der kantonale Richtplan dient als Grundlage und Rahmen für die kommunale
-Richtplanung sowie für die Nutzungsplanung von Kanton und Gemeinden.
+Der kantonale Richtplan dient als Grundlage und Rahmen für die Planungen
+der Gemeinden und der Regionen sowie für die Nutzungsplanung des
+Kantons. *
 3
 Der kantonale Richtplan ist für die Behörden verbindlich.
 § 10
@@ -154,17 +157,6 @@ Kantonale Spezialrichtpläne
 1
 Der Kanton kann für das ganze Kantonsgebiet oder Teile davon, soweit notwendig, Spezialrichtpläne erlassen. Sie machen für einen oder mehrere raumwirksame Sachbereiche weitergehende Vorgaben für die Nutzungsplanung als
 der kantonale Richtplan.
-2
-Kantonale Spezialrichtpläne dienen als Grundlage und Rahmen für die kommunale Richtplanung sowie für die Nutzungsplanung von Kanton und Gemeinden.
-3
-Die kantonalen Spezialrichtpläne sind für die Behörden verbindlich.
-§ 11
-Verfahren
-1
-Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der
-räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen
-Spezialrichtpläne.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -175,6 +167,17 @@ GS 33.0289
 
 2
 
+Kantonale Spezialrichtpläne dienen als Grundlage und Rahmen für die Planungen der Gemeinden und der Regionen sowie für die Nutzungsplanung des
+Kantons. *
+3
+Die kantonalen Spezialrichtpläne sind für die Behörden verbindlich.
+§ 11
+Verfahren
+1
+Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der
+räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen
+Spezialrichtpläne.
+2
 Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung
 und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
 3
@@ -209,14 +212,6 @@ und der kantonalen Schutzzonen.
 3
 Die Gemeinden können nach dem Verfahren der kommunalen Nutzungsplanung Baulinien ziehen, sofern der Kanton darauf verzichtet. Der Regierungsrat
 regelt in der Verordnung das Verfahren.
-4
-Die kantonalen verdrängen die kommunalen Nutzungspläne, soweit sie zueinander in Widerspruch stehen.
-5
-Die kantonalen Nutzungspläne sind für jedermann verbindlich.
-§ 12a * Gewässerraum
-1
-Dem Kanton obliegt es, den Gewässerraum gemäss der Gewässerschutzgesetzgebung des Bundes in der Form kantonaler Nutzungspläne auszuscheiden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -225,8 +220,15 @@ GS 33.0289
 
 400
 
-2
+4
 
+Die kantonalen verdrängen die kommunalen Nutzungspläne, soweit sie zueinander in Widerspruch stehen.
+5
+Die kantonalen Nutzungspläne sind für jedermann verbindlich.
+§ 12a * Gewässerraum
+1
+Dem Kanton obliegt es, den Gewässerraum gemäss der Gewässerschutzgesetzgebung des Bundes in der Form kantonaler Nutzungspläne auszuscheiden.
+2
 Der Gewässerraum innerhalb des Siedlungsgebietes und in Bauzonen ausserhalb des Siedlungsgebietes wird von den Gemeinden im Rahmen ihrer Nutzungsplanung ausgeschieden. Vorbehalten bleiben die Perimeter von kantonalen Nutzungsplänen. Bei Schnittstellen können sich der Kanton und die
 Gemeinde einvernehmlich auf die Planungshoheit einigen. *
 3
@@ -260,12 +262,6 @@ a.
 die Gemeinden;
 b. * die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein
 schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben;
-c.
-kantonale Vereinigungen in Form einer juristischen Person, die sich nach
-den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz
-oder dem Umweltschutz widmen und die seit mindestens 5 Jahren vor
-der Einspracheerhebung bestehen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -274,12 +270,80 @@ GS 33.0289
 
 400
 
-5
+c.
 
+kantonale Vereinigungen in Form einer juristischen Person, die sich nach
+den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz
+oder dem Umweltschutz widmen und die seit mindestens 5 Jahren vor
+der Einspracheerhebung bestehen.
+5
 Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als
 möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten
 Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes
 vom 13. Juni 19881) kostenlos. *
+1.2a Regionale Planung *
+1.2a.1 Regionalverbände *
+§ 13a * Regionalverbände
+1
+Die Gemeinden können sich zum Zwecke einer koordinierten räumlichen Entwicklung zu Regionalverbänden zusammenschliessen.
+2
+Regionalverbände sind Zweckverbände gemäss Gemeindegesetz.
+§ 13b * Kantonale Beiträge
+1
+Der Kanton leistet den Regionalverbänden eine einmalige Anschubfinanzierung für die Einführung und den Anfangsbetrieb einer Geschäftsstelle.
+2
+Die Anschubfinanzierung beträgt CHF 1.– pro Einwohnerin und Einwohner
+der Verbandsgemeinden.
+3
+Zudem kann der Kanton den Gemeinden und den Regionalverbänden Beiträge für Projekte gewähren, wenn diese von kantonaler Bedeutung sind oder
+Modellcharakter haben.
+§ 13c * Planungskonferenz
+1
+Der Kanton führt mit den Regionalverbänden periodisch Planungskonferenzen durch.
+1.2a.2 Regionales Entwicklungskonzept *
+§ 13d * Regionales Entwicklungskonzept
+1
+Die Gemeinden können ein regionales Entwicklungskonzept erstellen. Sie
+können dazu den Kanton beiziehen.
+2
+Das regionale Entwicklungskonzept kann Einzelthemen umfassen.
+3
+Das regionale Entwicklungskonzept bedarf der Genehmigung der Gemeinderäte aller an der Planung beteiligten Gemeinden.
+1) SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+7
+
+400
+
+4
+
+Das regionale Entwicklungskonzept ist den Gemeindeversammlungen oder
+Einwohnerräten zur Kenntnis zu bringen.
+§ 13e * Wirkung auf die Planungen
+1
+Regionale Entwicklungskonzepte sind in den kommunalen Richt- und Nutzungsplanungen, den regionalen Richtplanungen sowie in der kantonalen
+Richtplanung zu berücksichtigen.
+2
+Im Falle der ganzen oder teilweisen Nichtberücksichtigung der regionalen
+Entwicklungskonzepte sind die Gründe dazu darzulegen.
+1.2a.3 Regionaler Richtplan *
+§ 13f *
+Regionaler Richtplan
+1
+Die Regionalverbände können einen regionalen Richtplan erarbeiten, sofern
+ein regionales Entwicklungskonzept besteht.
+2
+Der regionale Richtplan basiert auf einem regionalen Entwicklungskonzept
+und umfasst sinngemäss einzelne oder alle Inhalte gemäss den §§ 14–16.
+3
+Die Gültigkeit des regionalen Richtplans setzt dessen Erlass durch die
+Gemeindeversammlungen bzw. der Einwohnerräte aller Gemeinden des Regionalverbands sowie die Genehmigung des Regierungsrats voraus.
+4
+Der regionale Richtplan ist für die Gemeinden des Regionalverbands behördenverbindlich und ist vom Kanton zu berücksichtigen.
 1.3 Ortsplanung
 1.3.1 Kommunale Richtplanung
 § 14
@@ -301,8 +365,17 @@ c.
 zu den Netzen und Anlagen der Versorgung und der Entsorgung;
 d.
 zu den öffentlichen Werken und Anlagen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+8
 4
+
 Der kommunale Richtplan ist für die Behörden verbindlich.
+
 § 15
 Siedlungsentwicklung
 1
@@ -317,19 +390,7 @@ a.
 Quartierpläne,
 b.
 Ausnahmeüberbauungen nach einheitlichem Plan.
-
-1) SGS 175
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-7
-
-400
-
 4
-
 Die Gemeinden können im Richtplan grössere, nicht oder nur teilweise überbaute Gebiete bezeichnen, die im Interesse der verdichteten Bauweise nur mit
 einem Quartierplan überbaut werden sollen.
 § 16
@@ -363,6 +424,14 @@ Die Gemeindeversammlung bzw. der Einwohnerrat erlässt den kommunalen
 Richtplan.
 3
 Der Regierungsrat genehmigt den kommunalen Richtplan, sofern die Interessen der Nachbargemeinden und des Kantons gewahrt bleiben.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+9
+
+400
+
 1.3.2 Kommunale Nutzungsplanung
 1.3.2.1 Rahmennutzungsplanung
 § 18
@@ -373,17 +442,7 @@ Die Zonenvorschriften bestehen aus Zonenplänen und Zonenreglementen. Für
 einzelne Teile des Gemeindegebietes können Teilzonenpläne und Teilzonenreglemente erlassen werden, welche besondere Vorschriften enthalten.
 2
 Die Zonenpläne unterteilen das Gemeindegebiet in verschiedene Nutzungszonen und ordnen diesen die Lärmempfindlichkeitsstufen zu.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-8
-
-400
-
 3
-
 Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere
 die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die
 Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung
@@ -423,6 +482,14 @@ b.
 Wohn- und Geschäftszonen,
 c.
 Kernzonen,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+10
+
+400
+
 d.
 Zentrumszonen,
 e.
@@ -442,14 +509,6 @@ weiter unterteilt werden.
 In Wohnzonen, Wohn- und Geschäftszonen, Kernzonen und Zentrumszonen
 können Mindestanteile der Wohnnutzung an der Gesamtnutzung festgelegt
 werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-9
-
-400
-
 § 21
 Wohnzonen und Wohn- und Geschäftszonen
 1
@@ -481,7 +540,17 @@ stark störenden Einflüsse nicht in anderen Zonen zugelassen sind.
 Die Gemeinden sorgen dafür, soweit dies möglich und verhältnismässig ist,
 dass die Gewerbe- und Industriezonen mit Anschlussgeleisen erschlossen
 werden können.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+11
+
+400
+
 4
+
 Die Gemeinden sorgen im Rahmen der Nutzungsplanung dafür, dass
 Gewerbe- und Industriezonen unter Beachtung der Gebäude- und Umgebungsgestaltung intensiv genutzt werden können.
 5
@@ -497,14 +566,6 @@ a.
 die Gemeinwesen,
 b.
 andere Körperschaften und Anstalten des öffentlichen Rechts,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-10
-
-400
-
 c.
 Inhaber staatlicher Konzessionen,
 d.
@@ -539,16 +600,25 @@ a.
 Rebbauzonen;
 b.
 Familiengartenzonen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+12
 c.
-Gärtnereizonen;
 d.
-Bauernhofzonen innerhalb des Siedlungsraumes;
 e.
-Abbauzonen zur Gewinnung von Steinen, Kies, Lehm, Sand usw.;
 f.
-Deponiezonen;
 g.
+
+Gärtnereizonen;
+Bauernhofzonen innerhalb des Siedlungsraumes;
+Abbauzonen zur Gewinnung von Steinen, Kies, Lehm, Sand usw.;
+Deponiezonen;
 Aufforstungszonen.
+
 § 29
 Schutzzonen und schützenswerte Einzelobjekte
 1
@@ -560,18 +630,9 @@ a.
 Naturschutzzonen;
 b.
 Landschaftsschutzzonen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-11
-
-400
-
 c.
-d.
-
 Landschaftsschonzonen;
+d.
 Schutzzonen für die Erhaltung und Renaturierung von Fliessgewässern
 und ihrer Uferbereiche (Uferschutzzonen);
 e.
@@ -604,7 +665,7 @@ eingeschriebenem Brief auf die Auflage hinzuweisen.
 
 GS 33.0289
 
-12
+13
 
 400
 
@@ -658,7 +719,7 @@ zweckmässig und haushälterisch genutzt werden können.
 
 GS 33.0289
 
-13
+14
 
 400
 
@@ -711,7 +772,7 @@ Eigentumsverhältnisse, die Finanzierung und der Unterhalt geregelt werden.
 
 GS 33.0289
 
-14
+15
 
 400
 
@@ -759,7 +820,7 @@ als aufgehoben, soweit sie im Widerspruch zu einem rechtskräftigen Quartierplan
 
 GS 33.0289
 
-15
+16
 
 400
 
@@ -808,7 +869,7 @@ Gemeinderat nach den Bestimmungen über die Durchführung der Baulandumlegung fe
 
 GS 33.0289
 
-16
+17
 
 400
 
@@ -853,7 +914,7 @@ der Gemeinde oder anderer am Quartierplan beteiligter Personen vom Regierungsrat
 
 GS 33.0289
 
-17
+18
 
 400
 
@@ -906,7 +967,7 @@ GS 33.0289
 
 400
 
-18
+19
 
 § 52
 Musterreglemente
@@ -953,7 +1014,7 @@ Planungszonen sind im Grundbuch anzumerken.1)
 
 GS 33.0289
 
-19
+20
 
 400
 
@@ -1002,9 +1063,9 @@ zur Ausscheidung von Land für Werke und Anlagen, die zur Erfüllung öffentlich
 
 GS 33.0289
 
-400
+21
 
-20
+400
 
 § 56
 Umlegungsgebiet
@@ -1048,9 +1109,6 @@ rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. *
 4
 Bleibt der Umlegungsperimeter unangefochten, erklärt der Gemeinderat die
 Baulandumlegung als beschlossen.
-§ 60
-
-Teilnahmepflicht und Anmerkung im Grundbuch
 
 1) SGS 175
 
@@ -1058,15 +1116,16 @@ Teilnahmepflicht und Anmerkung im Grundbuch
 
 GS 33.0289
 
-21
+22
 
 400
 
+§ 60
+Teilnahmepflicht und Anmerkung im Grundbuch
 1
-
 Durch den Beschluss der Baulandumlegung werden die Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters liegen, zur Teilnahme an der Umlegung verpflichtet.
 2
-Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.1)
+Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.2)
 § 61
 Baulandumlegungsgenossenschaft
 1
@@ -1099,21 +1158,22 @@ Flächen für den Gemeinbedarf wie Verkehrsanlagen, Spielplätze, Freizeitanlage
 2
 Wer an der Baulandumlegung beteiligt ist, erhält aus der Verteilungsfläche
 seinen Anspruch, der nach Lage und Wert dem eingebrachten Land annähernd entspricht (Realersatzprinzip).
-3
-Der Abzug an benötigten Flächen für den Gemeinbedarf erfolgt im Verhältnis
-der eingebrachten Fläche oder des eingebrachten Wertes.
-1) Vom Bund genehmigt am 22. Juni 1998.
+
+2) Vom Bund genehmigt am 22. Juni 1998.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
-22
+23
 
 400
 
-4
+3
 
+Der Abzug an benötigten Flächen für den Gemeinbedarf erfolgt im Verhältnis
+der eingebrachten Fläche oder des eingebrachten Wertes.
+4
 Massgebend für die Neuzuteilung sind:
 a.
 ein rechtskräftiger Strassennetzplan;
@@ -1157,7 +1217,7 @@ Massgebender Zeitpunkt für die Bestimmung des Verkehrswertes ist die Auflage de
 
 GS 33.0289
 
-23
+24
 
 400
 
@@ -1210,7 +1270,7 @@ Eintragung des neuen Besitzstandes in das Grundbuch.
 
 GS 33.0289
 
-24
+25
 
 400
 
@@ -1253,7 +1313,7 @@ den neuen Grenzverlauf und über allfällige Ausgleichszahlungen. Dieser Beschlu
 
 GS 33.0289
 
-25
+26
 
 400
 
@@ -1298,7 +1358,7 @@ Auflagen, die mit der Mutationsbewilligung verbunden werden, sind auf Anmeldung 
 
 GS 33.0289
 
-26
+27
 
 400
 
@@ -1343,7 +1403,7 @@ wurde.
 
 GS 33.0289
 
-27
+28
 
 400
 
@@ -1394,7 +1454,7 @@ Bauten und Anlagen dürfen nur auf baureifen Grundstücken erstellt werden.
 
 GS 33.0289
 
-28
+29
 
 400
 
@@ -1452,7 +1512,7 @@ GS 33.0289
 
 400
 
-29
+30
 
 § 87
 Immissionsschutz
@@ -1532,7 +1592,7 @@ GZ 5
 
 GS 33.0289
 
-30
+31
 
 400
 
@@ -1585,7 +1645,7 @@ eine Absturzgefahr besteht, sind mit den notwendigen Abschrankungen zu versehen.
 
 GS 33.0289
 
-31
+32
 
 400
 
@@ -1637,7 +1697,7 @@ durch die Schiene erschlossen werden;
 
 GS 33.0289
 
-32
+33
 
 400
 
@@ -1702,7 +1762,7 @@ mit der Wirkung, dass im Falle der vollständigen Zerstörung nicht mehr vor die
 
 GS 33.0289
 
-33
+34
 
 400
 
@@ -1748,7 +1808,7 @@ Strassenlinien genutzt werden darf.
 
 GS 33.0289
 
-34
+35
 
 400
 
@@ -1794,7 +1854,7 @@ entsprechenden Massnahmen zur Verhütung von Unfällen und zur Bekämpfung von L
 
 GS 33.0289
 
-35
+36
 
 400
 
@@ -1847,7 +1907,7 @@ Bewilligungspflichtig sind Solaranlagen, die in Kernzonen, in Ortsbildschutzzone
 
 GS 33.0289
 
-36
+37
 
 400
 
@@ -1896,7 +1956,7 @@ wird.
 
 GS 33.0289
 
-37
+38
 
 400
 
@@ -1945,7 +2005,7 @@ Für Bauten, die Arbeitsplätze enthalten, gilt Abs. 2 sinngemäss.
 
 GS 33.0289
 
-38
+39
 
 400
 
@@ -1987,7 +2047,7 @@ und kommunalen Nutzungsplanung.
 
 GS 33.0289
 
-39
+40
 
 400
 
@@ -2051,7 +2111,7 @@ GS 33.0289
 
 400
 
-40
+41
 4
 
 Bei vorbestandenen Bauten ausserhalb der Bauzone kann die Baubewilligungsbehörde Ausnahmen von den gesetzlichen Waldabstandsbestimmungen
@@ -2098,7 +2158,7 @@ vorliegt.
 
 GS 33.0289
 
-41
+42
 
 400
 
@@ -2147,7 +2207,7 @@ der Erde;
 
 GS 33.0289
 
-42
+43
 
 400
 
@@ -2198,7 +2258,7 @@ beider Basel beiziehen.
 
 GS 33.0289
 
-43
+44
 
 400
 
@@ -2254,7 +2314,7 @@ Kraft getretenes Recht anzuwenden.
 
 GS 33.0289
 
-44
+45
 
 400
 
@@ -2307,7 +2367,7 @@ Die Baubewilligungsbehörde sorgt für eine schnelle Abwicklung des Baubewilligu
 
 GS 33.0289
 
-45
+46
 
 400
 
@@ -2360,7 +2420,7 @@ zusätzliche Anforderungen gestellt werden.
 
 GS 33.0289
 
-46
+47
 
 400
 
@@ -2411,7 +2471,7 @@ wer bereits im Einspracheverfahren mitgewirkt hat.
 
 GS 33.0289
 
-47
+48
 
 400
 
@@ -2464,9 +2524,10 @@ Gemeinden verstösst, wird mit Busse bestraft. *
 
 GS 33.0289
 
+49
+
 400
 
-48
 2
 
 In schweren Fällen kann die Busse auf CHF 100'000.– erhöht werden. *
@@ -2507,21 +2568,19 @@ Unterhaltspflichtigen an.
 Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, das
 allen anderen Pfandrechten vorgeht.
 
-7 Übergangs- und Schlussbestimmungen
-7.1 Übergangsbestimmungen
-§ 139
-
-Übergangsbestimmungen
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
 400
 
-49
-1
+50
+7 Übergangs- und Schlussbestimmungen
+7.1 Übergangsbestimmungen
 
+§ 139
+Übergangsbestimmungen
+1
 Kanton und Gemeinden müssen ihre Vorschriften diesem Gesetz innerhalb
 von 5 Jahren seit Inkrafttreten anpassen. Der Regierungsrat kann diese Frist
 für Gemeinden auf deren Gesuch hin erstrecken.
@@ -2549,83 +2608,73 @@ Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 2) wird wie folgt geändert: .
 Änderung des Gesetzes über die Verfassungs- und Verwaltungsprozessordnung
 1
 Das Gesetz vom 16. Dezember 1993 4) über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ... 5)
-§ 142
-Änderung des Gesetzes über die Enteignung
-1
-Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt
-geändert: ...6)
 
 1)
 2)
 3)
 4)
 5)
-6)
 
 SGS 400.11
 SGS 175
 GS 33.331
 SGS 271
 GS 33.331
-GS 33.333
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
-50
+51
 
 400
 
+§ 142
+Änderung des Gesetzes über die Enteignung
+1
+Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt
+geändert: ...1)
 § 143
 
 Änderung des Gesetzes über die Einführung des Zivilgesetzbuches (EG ZGB)
 1
-Das Gesetz vom 30. Mai 1911 1) über die Einführung des Zivilgesetzbuches
-(EG ZGB) wird wie folgt geändert: ...2)
+Das Gesetz vom 30. Mai 1911 2) über die Einführung des Zivilgesetzbuches
+(EG ZGB) wird wie folgt geändert: ...3)
 § 144
 
 Änderung des Gesetzes über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz)
 1
-Das Gesetz vom 26. Februar 19593) über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie
-folgt geändert: ...4)
+Das Gesetz vom 26. Februar 19594) über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie
+folgt geändert: ...5)
 § 145
 
 Änderung des Gesetzes über den Wasserbau und die Nutzung
 der Gewässer
 1
-Das Gesetz vom 2. September 1974 5) über den Wasserbau und die Nutzung
-der Gewässer wird wie folgt geändert: ...6)
+Das Gesetz vom 2. September 1974 6) über den Wasserbau und die Nutzung
+der Gewässer wird wie folgt geändert: ...7)
 § 146
 Änderung des Umweltschutzgesetzes Basel-Landschaft
 1
-Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 7) wird wie
-folgt geändert: ...8)
+Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 8) wird wie
+folgt geändert: ...9)
 § 147
 
 Änderung des Gesetzes über die Erbschafts- und Schenkungssteuer
 1
-Das Gesetz vom 7. Januar 1980 9) über die Erbschafts- und Schenkungssteuer wird wie folgt geändert: ...10)
-§ 148
+Das Gesetz vom 7. Januar 1980 10) über die Erbschafts- und Schenkungssteuer wird wie folgt geändert: ...11)
 
-Änderung des Gesetzes betreffend die Zivilprozessordnung
-(ZPO)
-1
-Das Gesetz vom 21. September 196111) betreffend die Zivilprozessordnung
-(ZPO) wird wie folgt geändert: ...12)
-
-1) GS 16.104, SGS 211
-2) GS 33.333
-3) GS 21.425, SGS 540
-4) GS 33.334
-5) GS 25.653, SGS 445
-6) GS 33.335
-7) SGS 780
-8) GS 33.335
-9) SGS 334
-10) GS 33.335
-11) GS 22.34, SGS 221
-12) GS 33.336
+1) GS 33.333
+2) GS 16.104, SGS 211
+3) GS 33.333
+4) GS 21.425, SGS 540
+5) GS 33.334
+6) GS 25.653, SGS 445
+7) GS 33.335
+8) SGS 780
+9) GS 33.335
+10) SGS 334
+11) GS 33.335
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2633,7 +2682,14 @@ GS 33.0289
 
 400
 
-51
+52
+§ 148
+
+Änderung des Gesetzes betreffend die Zivilprozessordnung
+(ZPO)
+1
+Das Gesetz vom 21. September 1961 1) betreffend die Zivilprozessordnung
+(ZPO) wird wie folgt geändert: ...2)
 § 149
 
 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
@@ -2667,6 +2723,8 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.13)
 
+1) GS 22.34, SGS 221
+2) GS 33.336
 3) SGS 180
 4) GS 33.336
 5) SGS 430
@@ -2685,7 +2743,7 @@ GS 33.0289
 
 400
 
-52
+53
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -3084,7 +3142,7 @@ GS 33.0289
 
 400
 
-53
+54
 Beschluss
 
 Inkraft seit
@@ -3315,13 +3373,240 @@ Inhalt geändert
 
 GS 2019.006
 
+12.12.2019
+
+01.04.2020
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§6
+
+Titel geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 6 Abs. 3
+
+aufgehoben
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 6a
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+Titel 1.2a
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+Titel 1.2a.1
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 13a
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 13b
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 13c
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+Titel 1.2a.2
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 13d
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+§ 13e
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+Titel 1.2a.3
+
+eingefügt
+
+GS 2020.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
 400
 
-54
+55
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.12.2019
+
+01.04.2020
+
+§ 13f
+
+eingefügt
+
+GS 2020.018
+
+12.12.2019
+
+01.04.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+56
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3343,6 +3628,106 @@ Erlass
 Erstfassung
 
 GS 33.0289
+
+§ 2 Abs. 1
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
+
+§ 4 Abs. 1
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
+
+§ 4 Abs. 2
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
+
+§6
+
+12.12.2019
+
+01.04.2020
+
+Titel geändert
+
+GS 2020.018
+
+§ 6 Abs. 1
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
+
+§ 6 Abs. 2
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
+
+§ 6 Abs. 3
+
+12.12.2019
+
+01.04.2020
+
+aufgehoben
+
+GS 2020.018
+
+§ 6a
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 9 Abs. 2
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
+
+§ 10 Abs. 2
+
+12.12.2019
+
+01.04.2020
+
+geändert
+
+GS 2020.018
 
 Titel 1.2.2
 
@@ -3423,6 +3808,106 @@ GS 36.889
 geändert
 
 GS 35.302
+
+Titel 1.2a
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+Titel 1.2a.1
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 13a
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 13b
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 13c
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+Titel 1.2a.2
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 13d
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 13e
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+Titel 1.2a.3
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
+
+§ 13f
+
+12.12.2019
+
+01.04.2020
+
+eingefügt
+
+GS 2020.018
 
 § 18 Abs. 3
 
@@ -3513,6 +3998,23 @@ GS 35.302
 geändert
 
 GS 35.302
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+57
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 89 Abs. 1
 
@@ -3713,23 +4215,6 @@ GS 35.954
 geändert
 
 GS 2015.050
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-55
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 119a
 
@@ -3941,6 +4426,33 @@ Inhalt geändert
 
 GS 2019.006
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+58
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Anhang 1
+
+12.12.2019
+
+01.04.2020
+
+Inhalt geändert
+
+GS 2020.018
+
 Anhang 2
 
 22.05.2014
@@ -3967,28 +4479,34 @@ GS-Nr.
 
 33.0289
 
-22.02.2001
+Erlassdatum
 
-Erlassdatum 8. Januar 1998 (Landratsgeschäft 1998/308)
+8. Januar 1998 (LRV 93/308 // 93/308a)
+
 In Kraft seit
 
 1. Januar 1999
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die “Geschichte” des Erlasses, d.h. auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und auf
-das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht
+an den Landrat und auf das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-2
-
 In Kraft seit
 
 Bemerkungen
-VAGS
+
+12.12.2019
+
+2020.018
+
+01.04.2020
+
+LRV 2019/99, VAGS
 
 08.11.2018
 
@@ -3996,7 +4514,7 @@ VAGS
 
 01.04.2019
 
-LRV 2018-581
+LRV 2018/581, Ausscheidung Gewässerraum gem. Urteil KG
 
 30.11.2017
 
@@ -4004,7 +4522,7 @@ LRV 2018-581
 
 01.10.2018
 
-LRV 2017-035 (Änderung Gebühren)
+LRV 2017/035, Änderung Gebühren
 
 12.01.2017
 
@@ -4012,7 +4530,7 @@ LRV 2017-035 (Änderung Gebühren)
 
 01.01.2018
 
-LRV 2015-434 (BNPG)
+LRV 2015/434, Erlass BNPG
 
 12.01.2017
 
@@ -4020,7 +4538,7 @@ LRV 2015-434 (BNPG)
 
 01.01.2018
 
-LRV 2015-436
+LRV 2015/436, gravitative Naturgefahren in Baubewilligungsverfahren
 
 04.06.2015
 
@@ -4028,7 +4546,7 @@ LRV 2015-436
 
 01.09.2015
 
-LRV 2015-071
+LRV 2015/071, Verfahrenskoordination und Rechtsmittelinstanz
 
 18.09.2014
 
@@ -4036,7 +4554,7 @@ LRV 2015-071
 
 01.07.2015
 
-LRV 2013-407
+LRV 2013/407, Befristung der Aushangdauer von Wahl-/Abstimmungsplakaten
 
 22.05.2014
 
@@ -4044,7 +4562,8 @@ LRV 2013-407
 
 01.01.2015
 
-LRV 2013-139
+LRV 2013/139, Anpassung RBG an
+IVHB
 
 27.06.2013
 
@@ -4052,7 +4571,7 @@ LRV 2013-139
 
 01.10.2013
 
-wg. Gewässerraum
+LRV 2013/019, Ausscheidung Gewässerraum
 
 27.06.2013
 
@@ -4060,7 +4579,7 @@ wg. Gewässerraum
 
 01.10.2013
 
-wg. Solaranlagen
+LRV 2011/176, Solaranlagen in Kernzonen
 
 09.12.2009
 
@@ -4068,7 +4587,7 @@ wg. Solaranlagen
 
 01.10.2010
 
-wg. Mobilfunkanlagen
+LRV 2009/160, Mobilfunkanlagen
 
 16.10.2008
 
@@ -4076,11 +4595,16 @@ wg. Mobilfunkanlagen
 
 01.02.2009
 
+LRV 2008/003, Änderungen wegen
+Urteilen KG
+
 24.01.2008
 
 36.579
 
 01.05.2008
+
+LRV 2007/129, Erweiterung Gemeindebeschwerderecht
 
 21.06.2007
 
@@ -4088,11 +4612,16 @@ wg. Mobilfunkanlagen
 
 01.01.2008
 
+LRV 2007/021, Gesetz Umsetzung
+NFA
+
 16.11.2006
 
 36.214
 
 01.08.2007
+
+LRV 2005/052, Totalrevision EG ZGB
 
 08.06.2006
 
@@ -4100,13 +4629,15 @@ wg. Mobilfunkanlagen
 
 01.09.2006
 
+LRV 2005/167, Anpassung an Bundesrecht
+
 21.04.2005
 
 35.1089
 
 01.01.2007
 
-Landratsgeschäft 2004/236
+LRV 2004/236, Revision EG StGB/Erlass Übertretungsstrafgesetz
 
 10.06.2004
 
@@ -4114,7 +4645,7 @@ Landratsgeschäft 2004/236
 
 01.01.2005
 
-Landratsgeschäft 2004/001
+LRV 2004/001, Teilrevision Verwaltungsverfahrensgesetz
 
 05.02.2004
 
@@ -4122,13 +4653,15 @@ Landratsgeschäft 2004/001
 
 01.07.2004
 
-Landratsgeschäft 2003/182
+LRV 2003/182, Waldabstand
+
+22.02.2001
 
 34.208
 
 01.04.2002
 
-Landratsgeschäft 2000/090
+LRV 2000/090, Revision Gerichtsorganisationsgesetz
 
 IVHB - Anhang 12: Skizzen
 
