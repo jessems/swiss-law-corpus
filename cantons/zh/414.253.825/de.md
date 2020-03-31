@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.253.825-104.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.253.825-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,7 +64,7 @@ An der ZHAW oder andernorts erworbene ECTS-Credits sind ab dem Zeitpunkt ihrer V
 
 ###### § 8[^7] Endgültige Abweisung an einer anderen Hochschule
 
-Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 
 # C. Module
 
@@ -88,9 +88,9 @@ Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Mas
 
 ###### § 13[^10]
 
-###### § 14[^11] Wiederholung von Modulen
+###### § 14[^7] Wiederholung von Modulen
 
-Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt Termine und Modalitäten fest.
+Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung legt Termine und Modalitäten fest.
 
 ###### § 15 Nachbesserung
 
@@ -111,9 +111,20 @@ Der Mastertitel wird vergeben, wenn
 - a. alle erforderlichen Pflichtmodule bestanden sind,
 - b. [^5] 90 ECTS-Credits erreicht sind.
 
-###### § 18 Abschlussnote
+###### § 18[^7] Abschlussnote
 
-Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach ECTS-Credits gewichtet.
+Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
+
+###### § 18a[^11] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Die Studiengangleitung regelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 # F. Schlussbestimmung
 
@@ -135,7 +146,7 @@ Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Banki
 
 Studierende, die ihr Studium vor dem Herbstsemester 2016/ 2017 aufgenommen haben, schliessen dieses nach der vor der Änderung vom 7. April 2016 geltenden Regelung ab.
 
-# Anhang[^7] zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^13] zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -159,9 +170,11 @@ www.zhaw.ch ) eingesehen werden.
 [^4]: Aufgehoben durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
 [^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 36; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^6]: Fassung gemäss B vom 3. November 2016 (OS 72, 117;) ABl 2017-01-13. In Kraft seit 1. April 2017.
-[^7]: Eingefügt durch B vom 3. November 2016 (OS 72, 117; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^7]: Fassung gemäss B vom 22. August 2019 (OS 75, 42; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^8]: Fassung gemäss B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
 [^9]: Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
 [^10]: Aufgehoben durch B vom 23. August 2018 (OS 74, 36; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^11]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^11]: Eingefügt durch B vom 22. August 2019 (OS 75, 42; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^12]: Eingefügt durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^13]: Eingefügt durch B vom 3. November 2016 (OS 72, 117; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^14]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
