@@ -2,2349 +2,1240 @@
 jurisdiction: "CH"
 sr: "231.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
-title: "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG)"
+title: "Lescha federala dals 9 d'october 1992 davart ils dretgs d'autur ed ils dretgs da protecziun parents (Lescha davart ils dretgs d'autur, LDAu)"
+short: "LDAu"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20170101-rm-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20200401/rm/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20200401-rm-xml-1.xml"
+format: "akn"
 ---
 
 231.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Lescha federala
-davart ils dretgs d’autur ed ils dretgs da protecziun parents
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+
+Lescha federala<br>davart ils dretgs d’autur ed ils dretgs da protecziun parents
+
 (Lescha davart ils dretgs d’autur, LDAu)
-dals 9 d’october 1992 (versiun dal 1. da schaner 2017)
+
+dals 9 d’october 1992 (versiun dal 1. d’avrigl 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin ils artitgels 95 e 122 da la Constituziun federala1,2
-suenter avair gì invista da la missiva dal Cussegl federal dals 19 da zercladur 19893,
+
+sa basond sin ils artitgels 95 e 122 da la Constituziun federala[^1],[^2]<br>suenter avair gì invista da la missiva dal Cussegl federal dals 19 da zercladur 1989[^3],
+
 concluda:
 
-1. titel
+# 1. titel Object
 
-Object
+###### Art. 1
 
-Art. 1
-1 Questa lescha regla:
+<sup>1</sup>
 
-a.
+Questa lescha regla:
 
-la protecziun d’auturs d’ovras litteraras ed artisticas;
+- a. la protecziun d’auturs d’ovras litteraras ed artisticas;
+- b. la protecziun d’artists interpretants, da producents da portatuns e da videos sco er d’interpresas d’emissiun;
+- c. la surveglianza federala da societads da gestiun.
 
-b.
+<sup>2</sup> Contracts internaziunals restan resalvads.
 
-la protecziun d’artists interpretants, da producents da portatuns e da videos
-sco er d’interpresas d’emissiun;
+# 2. titel Dretg d’autur
 
-c.
+## 1. chapitel L’ovra
 
-la surveglianza federala da societads da gestiun.
+###### Art. 2 Definiziun
 
-2 Contracts internaziunals restan resalvads.
+<sup>1</sup> Ovras èn, independentamain da lur valur u da lur intent, creaziuns spiertalas litteraras ed artisticas, che han in caracter individual.
 
-2. titel
-1. chapitel
+<sup>2</sup>
 
-Dretg d’autur
-L’ovra
+Latiers tutgan en spezial:
 
-Art. 2
+- a. ovras linguisticas litteraras, scientificas ed autras;
+- b. ovras musicalas ed autras ovras acusticas;
+- c. ovras da l’art figurativ, particularmain maletgs, sculpturas ed ovras graficas;
+- d. ovras cun in cuntegn scientific u tecnic sco dissegns, plans, chartas u ovras modelladas;
+- e. ovras d’architectura;
+- f. ovras da l’art applitgà;
+- g. ovras fotograficas, cinematograficas ed autras ovras visualas u audiovisualas;
+- h. ovras choreograficas e pantomimas.
 
-Definiziun
+<sup>3</sup> Sco ovras valan er programs da computer.
 
-1 Ovras èn, independentamain da lur valur u da lur intent, creaziuns spiertalas littera-
+<sup>3bis</sup> Reproducziuns fotograficas e reproducziuns d’objects traidimensiunals producidas cun ina procedura sumeglianta a la fotografia valan sco ovras, er sch’ellas n’han betg in caracter individual.[^4]
 
-ras ed artisticas, che han in caracter individual.
+<sup>4</sup> Medemamain protegids èn sbozs e projects, titels e parts d’ovras, sch’els èn creaziuns spiertalas che han in caracter individual.
 
-AS 1993 1798
-1
-SR 101
-2
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-3
-BBl 1989 III 477
+###### Art. 3 Ovras da segund maun
 
-1
+<sup>1</sup> Ovras spiertalas che han in caracter individual, las qualas vegnan creadas – utilisond ovras existentas – uschia, che las ovras utilisadas restan visiblas en lur caracter individual, èn ovras da segund maun.
 
-231.1
+<sup>2</sup> Talas ovras èn cunzunt translaziuns sco er adattaziuns audiovisualas ed autras.
 
-Dretg d’autur
+<sup>3</sup> Ovras da segund maun èn protegidas autonomamain.
 
-2 Latiers tutgan en spezial:
+<sup>4</sup> La protecziun da las ovras utilisadas resta resalvada.
 
-a.
+###### Art. 4 Collecziuns
 
-ovras linguisticas litteraras, scientificas ed autras;
+<sup>1</sup> Collecziuns èn protegidas autonomamain, sch’ellas èn – areguard la schelta u areguard la disposiziun – creaziuns spiertalas che han in caracter individual.
 
-b.
+<sup>2</sup> La protecziun da las ovras reunidas en la collecziun resta resalvada.
 
-ovras musicalas ed autras ovras acusticas;
+###### Art. 5 Ovras betg protegidas
 
-c.
+<sup>1</sup>
 
-ovras da l’art figurativ, particularmain maletgs, sculpturas ed ovras graficas;
+Betg protegids tras il dretg d’autur èn:
 
-d.
+- a. leschas, ordinaziuns, contracts internaziunals ed auters decrets uffizials;
+- b. meds da pajament;
+- c. decisiuns, protocols e rapports d’autoritads e d’administraziuns publicas;
+- d. scrits d’invenziun e dumondas da patenta publitgadas.
 
-ovras cun in cuntegn scientific u tecnic sco dissegns, plans, chartas u ovras
-modelladas;
+<sup>2</sup> Medemamain betg protegidas èn collecziuns e translaziuns uffizialas u pretendidas tras lescha da las ovras tenor l’alinea 1.
 
-e.
+## 2. chapitel Autur
 
-ovras d’architectura;
-
-f.
-
-ovras da l’art applitgà;
-
-g.
-
-ovras fotograficas, cinematograficas ed autras ovras visualas u audiovisualas;
-
-h.
-
-ovras choreograficas e pantomimas.
-
-3 Sco ovras valan er programs da computer.
-4 Medemamain protegids èn sbozs e projects, titels e parts d’ovras, sch’els èn creaziuns spiertalas che han in caracter individual.
-
-Art. 3
-
-Ovras da segund maun
-
-1 Ovras spiertalas che han in caracter individual, las qualas vegnan creadas – utili-
-
-sond ovras existentas – uschia, che las ovras utilisadas restan visiblas en lur caracter
-individual, èn ovras da segund maun.
-2 Talas ovras èn cunzunt translaziuns sco er adattaziuns audiovisualas ed autras.
-3 Ovras da segund maun èn protegidas autonomamain.
-4 La protecziun da las ovras utilisadas resta resalvada.
-
-Art. 4
-
-Collecziuns
-
-1 Collecziuns èn protegidas autonomamain, sch’ellas èn – areguard la schelta u are-
-
-guard la disposiziun – creaziuns spiertalas che han in caracter individual.
-2 La protecziun da las ovras reunidas en la collecziun resta resalvada.
-
-Art. 5
-
-Ovras betg protegidas
-
-1 Betg protegids tras il dretg d’autur èn:
-
-a.
-
-leschas, ordinaziuns, contracts internaziunals ed auters decrets uffizials;
-
-b.
-
-meds da pajament;
-
-c.
-
-decisiuns, protocols e rapports d’autoritads e d’administraziuns publicas;
-
-d.
-
-scrits d’invenziun e dumondas da patenta publitgadas.
-
-2 Medemamain betg protegidas èn collecziuns e translaziuns uffizialas u pretendidas
-
-tras lescha da las ovras tenor l’alinea 1.
-
-2
-
-Davart ils dretgs d’autur. L
-
-2. chapitel
-
-Autur
-
-Art. 6
-
-Noziun
-
-231.1
+###### Art. 6 Noziun
 
 Autur è la persuna natirala che ha creà l’ovra.
-Art. 7
 
-Coauturs
+###### Art. 7 Coauturs
 
-1 Sche pliras persunas han cooperà – sco autur – a la creaziun d’ina ovra, han ellas
+<sup>1</sup> Sche pliras persunas han cooperà – sco autur – a la creaziun d’ina ovra, han ellas cuminaivlamain il dretg d’autur.
 
-cuminaivlamain il dretg d’autur.
-2 Sch’ellas n’han betg fixà insatge auter, pon ellas utilisar l’ovra mo cun il consenti-
+<sup>2</sup> Sch’ellas n’han betg fixà insatge auter, pon ellas utilisar l’ovra mo cun il consentiment da tuts; il consentiment na dastga betg vegnir refusà cunter la buna fai.
 
-ment da tuts; il consentiment na dastga betg vegnir refusà cunter la buna fai.
-3 Mintga coautur po persequitar autonomamain violaziuns dal dretg d’autur, però
+<sup>3</sup> Mintga coautur po persequitar autonomamain violaziuns dal dretg d’autur, però pretender mo ina prestaziun a tuts.
 
-pretender mo ina prestaziun a tuts.
-4 Sche las singulas contribuziuns sa laschan separar e sch’i n’è betg fixà insatge
+<sup>4</sup> Sche las singulas contribuziuns sa laschan separar e sch’i n’è betg fixà insatge auter, dastga mintga coautur utilisar autonomamain l’atgna contribuziun, nun che quai pregiuditgeschia la gestiun da l’ovra cuminaivla.
 
-auter, dastga mintga coautur utilisar autonomamain l’atgna contribuziun, nun che
-quai pregiuditgeschia la gestiun da l’ovra cuminaivla.
-Art. 8
+###### Art. 8 Presumziun d’autur
 
-Presumziun d’autur
+<sup>1</sup> Uschè ditg ch’i n’è betg cumprovà insatge auter, vala sco autur, tgi che vegn numnà cun l’agen num, cun in pseudonim u cun in segn caracteristic sin ils exemplars da las ovras u a chaschun da la publicaziun da l’ovra.
 
-1 Uschè ditg ch’i n’è betg cumprovà insatge auter, vala sco autur, tgi che vegn numnà
+<sup>2</sup> Uschè ditg che l’autur na vegn betg numnà u resta nunenconuschent en cas d’in pseudonim u d’in segn caracteristic, po pratitgar il dretg d’autur quella persuna che ha edì l’ovra. Sch’er quella persuna na vegn betg numnada, po pratitgar il dretg d’autur quella persuna che ha publitgà l’ovra.
 
-cun l’agen num, cun in pseudonim u cun in segn caracteristic sin ils exemplars da las
-ovras u a chaschun da la publicaziun da l’ovra.
-2 Uschè ditg che l’autur na vegn betg numnà u resta nunenconuschent en cas d’in
+## 3. chapitel Cuntegn dal dretg d’autur
 
-pseudonim u d’in segn caracteristic, po pratitgar il dretg d’autur quella persuna che
-ha edì l’ovra. Sch’er quella persuna na vegn betg numnada, po pratitgar il dretg
-d’autur quella persuna che ha publitgà l’ovra.
+### 1. secziun Relaziun da l’autur cun l’ovra
 
-3. chapitel
-1. secziun
+###### Art. 9 Renconuschientscha sco autur
 
-Cuntegn dal dretg d’autur
-Relaziun da l’autur cun l’ovra
+<sup>1</sup> L’autur ha il dretg exclusiv da l’atgna ovra ed il dretg ch’el vegnia renconuschì sco autur.
 
-Art. 9
+<sup>2</sup> L’autur ha il dretg exclusiv da decider sche, cura, co e sut tge num d’autur che l’atgna ovra duai vegnir publitgada per l’emprima giada.
 
-Renconuschientscha sco autur
+<sup>3</sup> In’ovra è publitgada cur che l’autur l’ha rendida accessibla per l’emprima giada ad in dumber pli grond da persunas ordaifer in circul privat en il senn da l’artitgel 19 alinea 1 litera a u ha dà ses consentiment per ina tala publicaziun.
 
-1 L’autur ha il dretg exclusiv da l’atgna ovra ed il dretg ch’el vegnia renconuschì sco
+###### Art. 10 Utilisaziun da l’ovra
 
-autur.
-2 L’autur ha il dretg exclusiv da decider sche, cura, co e sut tge num d’autur che
+<sup>1</sup> L’autur ha il dretg exclusiv da decider sche, cura e co che l’ovra vegn utilisada.
 
-l’atgna ovra duai vegnir publitgada per l’emprima giada.
-3 In’ovra è publitgada cur che l’autur l’ha rendida accessibla per l’emprima giada ad
+<sup>2</sup>
 
-in dumber pli grond da persunas ordaifer in circul privat en il senn da l’artitgel 19
-alinea 1 litera a u ha dà ses consentiment per ina tala publicaziun.
+L’autur ha en spezial il dretg:
 
-3
+- a. da producir exemplars da l’ovra sco stampats, portatuns, videos u purtaders da datas;
+- b. d’offrir, da vender u da derasar autramain exemplars da l’ovra;
+- c.[^5] da recitar, d’inscenar u da preschentar directamain u cun meds d’ina moda u l’autra l’ovra, da la laschar percepir en in auter lieu u da la render accessibla uschia, che persunas han access ad ella en lieus ed ad uras da lur tscherna;
+- d. d’emetter l’ovra via radio, via televisiun u via indrizs sumegliants, er via conducts;
+- e. da retransmetter ovras gia emessas cun agid d’indrizs tecnics, dals quals il purtader n’è betg l’interpresa d’emissiun oriunda, particularmain er via conducts;
+- f.[^6] da laschar percepir ovras ch’èn vegnidas rendidas accessiblas, emessas e retransmessas.
 
-231.1
-Art. 10
+<sup>3</sup> L’autur d’in program da computer ha ultra da quai il dretg exclusiv d’affittar quel.
 
-Dretg d’autur
+###### Art. 11 Integritad da l’ovra
 
-Utilisaziun da l’ovra
+<sup>1</sup>
 
-1 L’autur ha il dretg exclusiv da decider sche, cura e co che l’ovra vegn utilisada.
-2 L’autur ha en spezial il dretg:
+L’autur ha il dretg exclusiv da decider:
 
-a.
+- a. sche, cura e co che l’ovra dastga vegnir midada;
+- b. sche, cura e co che l’ovra dastga vegnir utilisada per crear in’ovra da segund maun u integrada en ina collecziun.
 
-da producir exemplars da l’ovra sco stampats, portatuns, videos u purtaders
-da datas;
+<sup>2</sup> Er sch’ina terza persuna è autorisada tras contract u tras lescha da midar l’ovra u da l’utilisar per crear in’ovra da segund maun, po l’autur s’opponer a mintga defurmaziun da l’ovra, che al violescha en sia persunalitad.
 
-b.
+<sup>3</sup> Admissibla è l’utilisaziun d’ovras existentas per crear parodias u imitaziuns cumparegliablas a quellas da l’ovra.
 
-d’offrir, da vender u da derasar autramain exemplars da l’ovra;
+### 2. secziun Relaziun da l’autur cun la proprietad da l’exemplar da l’ovra
 
-c.4
+###### Art. 12 Princip d’exauriment dals dretgs
 
-da recitar, d’inscenar u da preschentar directamain u cun meds d’ina moda u
-l’autra l’ovra, da la laschar percepir en in auter lieu u da la render accessibla
-uschia, che persunas han access ad ella en lieus ed ad uras da lur tscherna;
+<sup>1</sup> Sch’in autur ha vendì in exemplar da l’ovra, dastga quel vegnir vendì vinavant u derasà autramain.
 
-d.
+<sup>1bis</sup> Exemplars d’ovras audiovisualas na dastgan betg vegnir vendids vinavant u affittads fin che l’autur na vegn betg pli pregiuditgà tras quai en l’execuziun dal dretg da represchentaziun (art. 10 al. 2 lit. c).[^7]
 
-d’emetter l’ovra via radio, via televisiun u via indrizs sumegliants, er via
-conducts;
+<sup>2</sup> Sch’in autur ha vendì u consentì a la vendita d’in program da computer, dastga quel vegnir utilisà u vendì vinavant.
 
-e.
+<sup>3</sup> Ovras d’architectura gia realisadas dastgan vegnir midadas dal proprietari; resalvà resta l’artitgel 11 alinea 2.
 
-da retransmetter ovras gia emessas cun agid d’indrizs tecnics, dals quals il
-purtader n’è betg l’interpresa d’emissiun oriunda, particularmain er via
-conducts;
+###### Art. 13 Affittar exemplars da l’ovra
 
-f.5
+<sup>1</sup> Tgi che affitta u metta a disposiziun autramain cunter indemnisaziun exemplars da l’ovra litterara u artistica, debitescha a l’autur ina bunificaziun per quai.
 
-da laschar percepir ovras ch’èn vegnidas rendidas accessiblas, emessas e retransmessas.
+<sup>2</sup>
 
-3 L’autur d’in program da computer ha ultra da quai il dretg exclusiv d’affittar quel.
+Nagina obligaziun da bunificaziun exista tar:
 
-Art. 11
+- a. ovras d’architectura;
+- b. exemplars d’ovras da l’art applitgà;
+- c. exemplars d’ovras che vegnan affittads u emprestads per in’utilisaziun da dretgs d’autur concludida tras contract.
 
-Integritad da l’ovra
+<sup>3</sup> Ils dretgs da bunificaziun pon vegnir fatgs valair mo da societads da gestiun admessas (art. 40 ss.).
 
-1 L’autur ha il dretg exclusiv da decider:
+<sup>4</sup> Quest artitgel na vegn betg applitgà per programs da computer. Il dretg exclusiv tenor l’artitgel 10 alinea 3 resta resalvà.
 
-a.
+###### Art. 13a[^8] Render accessiblas ovras audiovisualas
 
-sche, cura e co che l’ovra dastga vegnir midada;
+<sup>1</sup> Tgi che renda accessibla legalmain in’ovra audiovisuala uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna, sto pajar ina bunificaziun als auturs che han creà l’ovra audiovisuala.
 
-b.
+<sup>2</sup>
 
-sche, cura e co che l’ovra dastga vegnir utilisada per crear in’ovra da segund
-maun u integrada en ina collecziun.
+Ina bunificaziun na sto betg vegnir pajada, sche:
 
-2 Er sch’ina terza persuna è autorisada tras contract u tras lescha da midar l’ovra u da
+- a. l’autur u ses ertavels gestiuneschan persunalmain il dretg da render accessibla l’ovra; u
+- b.
+  l’ovra audiovisuala è il suandant:
+  - 1. in purtret d’ina firma, in film industrial, in film da reclama u da promoziun, in gieu da computer, in’ovra da servetsch u d’empustaziun d’ina interpresa d’emissiun ubain in’autra ovra schurnalistica da servetsch u d’empustaziun,
+  - 2. in’ovra d’archiv d’ina interpresa d’emissiun (art. 22*a*),
+  - 3. in’ovra orfna (art. 22*b*).
 
-l’utilisar per crear in’ovra da segund maun, po l’autur s’opponer a mintga defurmaziun da l’ovra, che al violescha en sia persunalitad.
-3 Admissibla è l’utilisaziun d’ovras existentas per crear parodias u imitaziuns cum-
+<sup>3</sup> Il dretg da bunificaziun è intransmissibel ed irrenunziabel ed è reservà unicamain als auturs; el remplazza ina bunificaziun per utilisar l’ovra audiovisuala tenor ina cunvegna contractuala. El po vegnir fatg valair mo da societads da gestiun admessas.
 
-paregliablas a quellas da l’ovra.
+<sup>4</sup> Auturs d’ina ovra audiovisuala che n’è betg vegnida producida d’ina persuna cun domicil u cun sedia en Svizra, han il dretg da bunificaziun mo, sch’er il pajais, en il qual l’ovra audiovisuala è vegnida producida, conceda als auturs in dretg da bunificaziun ch’è suttamess a la gestiun collectiva per render accessibla l’ovra audiovisuala.
 
-2. secziun
-Relaziun da l’autur cun la proprietad da l’exemplar da l’ovra
-Art. 12
+<sup>5</sup> Quest artitgel n’è betg applitgabel per la musica ch’è cuntegnida en ovras audiovisualas. Ils auturs d’ovras musicalas han il dretg d’ina part commensurada dal retgav da lur dretgs exclusivs ch’èn suttamess a la gestiun collectiva.
 
-Princip d’exauriment dals dretgs
+###### Art. 14 Dretg d’access e d’exposiziun da l’autur
 
-1 Sch’in autur ha vendì in exemplar da l’ovra, dastga quel vegnir vendì vinavant u
+<sup>1</sup> Tgi che ha u posseda in exemplar da l’ovra, al sto render accessibel a l’autur uschenavant che quai è necessari per exequir il dretg d’autur ed uschenavant che quai n’è betg cuntrari ad in agen interess giustifitgà.
 
-derasà autramain.
-4
-5
+<sup>2</sup> L’autur po pretender ch’in exemplar da l’ovra vegnia surlaschà per in’exposiziun en Svizra, sch’i vegn cumprovà in interess predominant per quai.
 
-4
+<sup>3</sup> La consegna po vegnir fatga dependenta da la prestaziun d’ina garanzia per ina restituziun intacta da l’exemplar da l’ovra. Sche l’exemplar da l’ovra na po betg vegnir restituì intactamain, stat bun l’autur er senza culpa.
 
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
+###### Art. 15 Protecziun cunter destrucziun
 
-Davart ils dretgs d’autur. L
+<sup>1</sup> Sche proprietaris d’ovras originalas, da las qualas i n’existan nagins ulteriurs exemplars da l’ovra, ston presumar che l’autur haja in interess giustifitgà da mantegnair l’ovra, na dastgan els betg destruir l’ovra, senza avair offrì ordavant a l’autur da la prender enavos. Els na dastgan betg pretender dapli che la valur materiala.
 
-231.1
+<sup>2</sup> Els ston pussibilitar a l’autur da reproducir en moda adequata l’exemplar original, sch’i n’è betg pussaivel a l’autur da prender enavos l’ovra.
 
-1bis Exemplars d’ovras audiovisualas na dastgan betg vegnir vendids vinavant u affittads fin che l’autur na vegn betg pli pregiuditgà tras quai en l’execuziun dal dretg da
-represchentaziun (art. 10 al. 2 lit. c).6
-2 Sch’in autur ha vendì u consentì a la vendita d’in program da computer, dastga
+<sup>3</sup> En connex cun ovras d’architectura ha l’autur mo il dretg da fotografar l’ovra e da dumandar la consegna – ad agens custs – da copias dals plans.
 
-quel vegnir utilisà u vendì vinavant.
-3 Ovras d’architectura gia realisadas dastgan vegnir midadas dal proprietari; resalvà
+## 4. chapitel Transferiment dals dretgs; execuziun sfurzada
 
-resta l’artitgel 11 alinea 2.
-Art. 13
+###### Art. 16 Transferiment dals dretgs
 
-Affittar exemplars da l’ovra
+<sup>1</sup> Ils dretgs d’autur èn transferibels ed ertaivels.
 
-1 Tgi che affitta u metta a disposiziun autramain cunter indemnisaziun exemplars da
+<sup>2</sup> Il transferiment d’in dretg cuntegnì en ils dretgs d’autur cumpiglia il transferiment d’auters dretgs parzials mo, sche quai è fixà.
 
-l’ovra litterara u artistica, debitescha a l’autur ina bunificaziun per quai.
-2 Nagina obligaziun da bunificaziun exista tar:
+<sup>3</sup> Il transferiment da la proprietad d’in exemplar da l’ovra na cumpiglia er betg la cumpetenza d’utilisaziun cun tut ils dretgs d’autur, sch’i sa tracta da l’ovra originala.
 
-a.
+###### Art. 17 Dretgs da programs
 
-ovras d’architectura;
+Il patrun ha sulet il dretg d’exequir las cumpetenzas exclusivas d’utilisaziun d’in program da computer, sche quel vegn creà d’in lavurant cun exequir activitads da servetsch sco er cun ademplir obligaziuns contractualas.
 
-b.
+###### Art. 18 Execuziun sfurzada
 
-exemplars d’ovras da l’art applitgà;
+A l’execuziun sfurzada èn suttamess ils dretgs numnads en l’artitgel 10 alineas 2 e 3 sco er en l’artitgel 11, sche l’autur als ha gia exequids e sche l’ovra è gia vegnida publitgada cun il consentiment da l’autur.
 
-c.
+## 5. chapitel Restricziuns dal dretg d’autur
 
-exemplars d’ovras che vegnan affittads u emprestads per in’utilisaziun da
-dretgs d’autur concludida tras contract.
+###### Art. 19 Utilisaziun da l’ovra per l’agen diever
 
-3 Ils dretgs da bunificaziun pon vegnir fatgs valair mo da societads da gestiun ad-
+<sup>1</sup>
 
-messas (art. 40 ss.).
-4 Quest artitgel na vegn betg applitgà per programs da computer. Il dretg exclusiv
+Ovras publitgadas dastgan vegnir utilisadas per l’agen diever. Sco agen diever vala:
 
-tenor l’artitgel 10 alinea 3 resta resalvà.
-Art. 14
+- a. mintga utilisaziun da l’ovra en il sectur persunal ed en in circul da persunas ch’èn colliadas stretgamain ina cun l’autra, sco parents u amis;
+- b. mintga utilisaziun d’ovras tras la persuna d’instrucziun per l’instrucziun en classa;
+- c. la reproducziun d’exemplars d’ovras en manaschis, en administraziuns publicas, en instituts, en cumissiuns ed en organisaziuns sumegliantas per l’infurmaziun interna u per la documentaziun.
 
-Dretg d’access e d’exposiziun da l’autur
+<sup>2</sup> Tgi che ha il dretg d’utilisar l’ovra per l’agen diever dastga – cun resalva da l’alinea 3 – laschar producir l’ovra er da terzs; sco terzs en il senn da quest alinea valan er bibliotecas, autras instituziuns publicas e manaschis che mettan a disposiziun apparats da copiar a lur utilisaders.[^9]
 
-1 Tgi che ha u posseda in exemplar da l’ovra, al sto render accessibel a l’autur usche-
+<sup>3</sup>
 
-navant che quai è necessari per exequir il dretg d’autur ed uschenavant che quai n’è
-betg cuntrari ad in agen interess giustifitgà.
-2 L’autur po pretender ch’in exemplar da l’ovra vegnia surlaschà per in’exposiziun
+Ordaifer il circul privat tenor l’alinea 1 litera a n’èn betg admessas:[^10]
 
-en Svizra, sch’i vegn cumprovà in interess predominant per quai.
-3 La consegna po vegnir fatga dependenta da la prestaziun d’ina garanzia per ina
+- a. la reproducziun cumpletta u per gronda part cumpletta d’exemplars d’ovras che vegnan vendidas sin il martgà;
+- b. la reproducziun d’ovras da l’art figurativ;
+- c. la reproducziun da registraziuns graficas d’ovras musicalas;
+- d. la registraziun da referats, da represchentaziuns u da preschentaziuns d’ina ovra sin portatuns, sin videos u sin purtaders da datas.
 
-restituziun intacta da l’exemplar da l’ovra. Sche l’exemplar da l’ovra na po betg
-vegnir restituì intactamain, stat bun l’autur er senza culpa.
-Art. 15
+<sup>3bis</sup> Reproducziuns che vegnan producidas cun consultar ovras rendidas accessiblas legalmain, èn exceptadas da las restricziuns per l’agen diever ch’èn cuntegnidas en quest artitgel sco er dals dretgs da bunificaziun tenor l’artitgel 20.[^11]
 
-Protecziun cunter destrucziun
+<sup>4</sup> Quest artitgel na vegn betg applitgà per programs da computer.
 
-1 Sche
+###### Art. 20 Bunificaziun per l’agen diever
 
-proprietaris d’ovras originalas, da las qualas i n’existan nagins ulteriurs
-exemplars da l’ovra, ston presumar che l’autur haja in interess giustifitgà da mantegnair l’ovra, na dastgan els betg destruir l’ovra, senza avair offrì ordavant a l’autur
-da la prender enavos. Els na dastgan betg pretender dapli che la valur materiala.
+<sup>1</sup> L’utilisaziun da l’ovra en in circul privat tenor l’artitgel 19 alinea 1 litera a na sto betg vegnir bunifitgada cun resalva da l’alinea 3.
 
-6
+<sup>2</sup> Tgi che reproducescha ovras en ina moda u l’autra per l’agen diever tenor l’artitgel 19 alinea 1 litera b u litera c u sco terz tenor l’artitgel 19 alinea 2, debitescha a l’autur ina bunificaziun per quai.
 
-Integrà tras l’art. 36 cifra 3 da la Lescha da films dals 14 da dec. 2001 (AS 2002 1904;
-BBl 2000 5429). Versiun tenor la cifra II da la LF dals 20 da zer. 2003, en vigur dapi il
-1. d’avr. 2004 (AS 2004 1385; BBl 2002 2022 5506).
+<sup>3</sup> Tgi che producescha u importa cassettas vidas ed auters portatuns u videos adattads per registrar ovras, debitescha a l’autur ina bunificaziun per l’utilisaziun da l’ovra tenor l’artitgel 19.
 
-5
+<sup>4</sup> Ils dretgs da bunificaziun pon vegnir fatgs valair mo da societads da gestiun admessas.
 
-231.1
+###### Art. 21 Deciframent da programs da computer
 
-Dretg d’autur
+<sup>1</sup> Tgi che ha il dretg da duvrar in program da computer, po sa procurar u sa laschar procurar da terzas persunas – cun decifrar il code dal program – las infurmaziuns necessarias via interfatschas cun programs sviluppads independentamain.
 
-2 Els ston pussibilitar a l’autur da reproducir en moda adequata l’exemplar original,
+<sup>2</sup> Las infurmaziuns sin las interfatschas, ch’èn vegnidas obtegnidas cun decifrar il code dal program, dastgan mo vegnir utilisadas per sviluppar, per mantegnair sco er per duvrar programs da computer interoperabels, uschenavant che ni l’evaluaziun normala dal program ni ils interess legals dals titulars dal dretg vegnan pregiuditgads en moda insupportabla.
 
-sch’i n’è betg pussaivel a l’autur da prender enavos l’ovra.
-3 En connex cun ovras d’architectura ha l’autur mo il dretg da fotografar l’ovra e da
+###### Art. 22 Derasaziun d’ovras emessas
 
-dumandar la consegna – ad agens custs – da copias dals plans.
+<sup>1</sup> Ils dretgs da laschar percepir a medem temp e senza modificaziuns ovras emessas u da las retransmetter en il rom d’in transferiment, pon vegnir fatgs valair mo da societads da gestiun admessas.
 
-4. chapitel
+<sup>2</sup> Permess èsi da retransmetter ovras via installaziuns tecnicas ch’èn destinadas ad in pitschen dumber da retschaviders, sco installaziuns d’ina chasa da pliras famiglias u d’ina surbajegiada serrada.
 
-Transferiment dals dretgs; execuziun sfurzada
+<sup>3</sup> Quest artitgel na po betg vegnir applitgà per il transferiment da programs da televisiun ad abunament e da programs che na pon vegnir retschavids nagliur en Svizra.
 
-Art. 16
+###### Art. 22a[^12] Utilisaziun da las ovras d’archiv d’interpresas d’emissiun
 
-Transferiment dals dretgs
+<sup>1</sup>
 
-1 Ils dretgs d’autur èn transferibels ed ertaivels.
-2 Il transferiment d’in dretg cuntegnì en ils dretgs d’autur cumpiglia il transferiment
+Ils suandants dretgs da las ovras d’archiv d’interpresas d’emissiun tenor la Lescha federala dals 24 da mars 2006[^13] davart radio e televisiun pon – cun resalva da l’alinea 3 – vegnir fatgs valair mo sur societads da gestiun admessas:
 
-d’auters dretgs parzials mo, sche quai è fixà.
-3 Il transferiment da la proprietad d’in exemplar da l’ovra na cumpiglia er betg la
+- a. il dretg d’emetter l’ovra d’archiv senza modificaziuns, cumpletta u en furma d’in extract;
+- b. il dretg da render accessibla l’ovra d’archiv senza modificaziuns, cumpletta u en furma d’in extract uschia, che persunas han access ad ella en lieus ed ad uras da lur tscherna;
+- c. ils dretgs da reproducziun ch’èn necessaris per l’utilisaziun tenor las literas a e b.
 
-cumpetenza d’utilisaziun cun tut ils dretgs d’autur, sch’i sa tracta da l’ovra originala.
-Art. 17
+<sup>2</sup> Sco ovra d’archiv d’ina interpresa d’emissiun vala in’ovra fixada sin in portatun u sin in video, ch’è vegnida producida da l’interpresa d’emissiun sezza, sut la responsabladad redacziunala da l’interpresa d’emissiun e cun agens meds finanzials dad ella u alura da terzs per incumbensa da l’interpresa d’emissiun ed a ses custs, e da la quala l’emprima emissiun datescha almain dapi 10 onns. Sch’i èn integradas en l’ovra d’archiv autras ovras u parts d’ovras, vala l’alinea 1 er per far valair ils dretgs da questas ovras u da questas parts d’ovras, nun ch’ellas determineschian considerablamain la particularitad da l’ovra d’archiv.
 
-Dretgs da programs
+<sup>3</sup> Sch’igl è vegnida fatga ina cunvegna contractuala avant l’emprima emissiun u entaifer 10 onns suenter quella davart ils dretgs tenor l’alinea 1 e davart lur bunificaziun, valan exclusivamain las disposiziuns da la cunvegna contractuala. Per ils dretgs da las interpresas d’emissiun tenor l’artitgel 37 na vegn l’alinea 1 betg applitgà. Las interpresas d’emissiun ed ils terzs cun dretg èn – sin dumonda – obligads d’infurmar las societads da gestiun davart las cunvegnas contractualas.
 
-Il patrun ha sulet il dretg d’exequir las cumpetenzas exclusivas d’utilisaziun d’in
-program da computer, sche quel vegn creà d’in lavurant cun exequir activitads da
-servetsch sco er cun ademplir obligaziuns contractualas.
-Art. 18
+###### Art. 22b[^14] Utilisaziun d’ovras orfnas
 
-Execuziun sfurzada
+<sup>1</sup> In’ovra vala sco orfna, sch’ils titulars dals dretgs da l’ovra èn nunenconuschents u nunchattabels, suenter ch’els èn vegnids retschertgads cun lavur e custs raschunaivels.
 
-A l’execuziun sfurzada èn suttamess ils dretgs numnads en l’artitgel 10 alineas 2 e 3
-sco er en l’artitgel 11, sche l’autur als ha gia exequids e sche l’ovra è gia vegnida
-publitgada cun il consentiment da l’autur.
+<sup>2</sup>
 
-5. chapitel
+Ils dretgs tenor l’artitgel 10 sin l’ovra orfna pon vegnir fatgs valair mo sur societads da gestiun admessas, sche l’ovra vegn utilisada sin basa d’in exemplar che:
 
-Restricziuns dal dretg d’autur
+- a. sa chatta en inventaris da bibliotecas, d’instituziuns da furmaziun, da museums, da collecziuns e d’archivs publics u accessibels a la publicitad ubain en inventaris d’archivs d’interpresas d’emissiun; e
+- b. è vegnì producì, reproducì u rendì accessibel en Svizra ubain surdà ad ina instituziun en il senn da la litera a.
 
-Art. 19
+<sup>3</sup> Ovras orfnas valan sco publitgadas. Sch’i èn integradas en in’ovra orfna autras ovras u parts d’ovras, vala l’alinea 2 er per far valair ils dretgs da questas ovras u da questas parts d’ovras, nun ch’ellas determineschian considerablamain la particularitad da l’exemplar.
 
-Utilisaziun da l’ovra per l’agen diever
+<sup>4</sup> Per utilisar l’ovra pon ils titulars dal dretg pretender ina bunificaziun. Quella na dastga betg surpassar la bunificaziun previsa en il reglament da repartiziun da la societad da gestiun correspundenta per l’utilisaziun da l’ovra.
 
-1 Ovras publitgadas dastgan vegnir utilisadas per l’agen diever. Sco agen diever vala:
+<sup>5</sup> Per utilisar in dumber pli grond d’ovras sin basa d’exemplars or d’inventaris tenor l’alinea 2 litera a vegn applitgà l’artitgel 43*a*.
 
-6
+<sup>6</sup> Sche nagins titulars da dretgs na s’annunzian entaifer 10 onns, vegn l’entir retgav da la gestiun duvrà – en divergenza da l’artitgel 48 alinea 2 – per il provediment social e per la promoziun adequata da la cultura.
 
-a.
+###### Art. 22c[^15] Render accessiblas ovras musicalas emessas
 
-mintga utilisaziun da l’ovra en il sectur persunal ed en in circul da persunas
-ch’èn colliadas stretgamain ina cun l’autra, sco parents u amis;
+<sup>1</sup>
 
-b.
+Il dretg da render accessiblas en emissiuns da radio e da televisiun ovras musicalas betg teatralas ch’èn cuntegnidas en l’emissiun, po vegnir fatg valair mo da societads da gestiun admessas, sche:
 
-mintga utilisaziun d’ovras tras la persuna d’instrucziun per l’instrucziun en
-classa;
+- a. l’emissiun è vegnida producida principalmain da l’interpresa d’emissiun sezza u sin sia incumbensa;
+- b. l’emissiun era deditgada ad in tema betg musical che predominava la musica e ch’era vegnì annunzià avant l’emissiun en moda usitada; e
+- c. cun render accessibla la musica u cun purschidas online da terzs na vegn betg pregiuditgada la vendita da musica sin portatuns.
 
-c.
+<sup>2</sup> Mo societads da gestiun admessas pon far valair – sut las premissas tenor l’alinea 1 – il dretg da reproducziun cun l’intent da render accessibla la musica.
 
-la reproducziun d’exemplars d’ovras en manaschis, en administraziuns
-publicas, en instituts, en cumissiuns ed en organisaziuns sumegliantas per
-l’infurmaziun interna u per la documentaziun.
+###### Art. 23 Licenza obligatorica per producir portatuns
 
-Davart ils dretgs d’autur. L
+<sup>1</sup> Sch’ina ovra musicala cun u senza text è vegnida registrada en Svizra u a l’exteriur sin portatuns e sch’ella è vegnida offrida, vendida u derasada autramain en questa furma cun il consentiment da l’autur, pon tut ils producents da portatuns, che han in domicil manaschial en Svizra, dumandar dal titular d’in dretg d’autur – cunter indemnisaziun – la medema permissiun per la Svizra.
 
-231.1
+<sup>2</sup> Il Cussegl federal po metter ord vigur la cundiziun d’avair in domicil manaschial en Svizra per ils appartegnents da pajais che concedan dretg reciproc.
 
-2 Tgi che ha il dretg d’utilisar l’ovra per l’agen diever dastga – cun resalva da l’alinea 3 – laschar producir l’ovra er da terzs; sco terzs en il senn da quest alinea valan
-er bibliotecas, autras instituziuns publicas e manaschis che mettan a disposiziun
-apparats da copiar a lur utilisaders.7
-3 Ordaifer il circul privat tenor l’alinea 1 litera a n’èn betg admessas:8
+###### Art. 24 Exemplars d’archiv e copias da segirezza
 
-a.
+<sup>1</sup> Per garantir ch’ina ovra vegnia mantegnida, dastga vegnir fatga ina copia da quella. In exemplar da l’ovra sto vegnir tegnì en salv en in archiv che n’è betg accessibel a la publicitad e sto vegnir designà sco exemplar d’archiv.
 
-la reproducziun cumpletta u per gronda part cumpletta d’exemplars d’ovras
-che vegnan vendidas sin il martgà;
+<sup>1bis</sup> Bibliotecas, instituziuns da furmaziun, museums, collecziuns ed archivs publics u accessibels a la publicitad dastgan producir ils exemplars da l’ovra ch’èn necessaris per garantir e per mantegnair lur inventaris, nun che questas reproducziuns hajan in intent economic u commerzial.[^16]
 
-b.
+<sup>2</sup> Tgi che ha il dretg da duvrar in program da computer, dastga far ina copia da segirezza da quel; quest dretg na po betg vegnir excludì tras contract.
 
-la reproducziun d’ovras da l’art figurativ;
-
-c.
-
-la reproducziun da registraziuns graficas d’ovras musicalas;
-
-d.
-
-la registraziun da referats, da represchentaziuns u da preschentaziuns d’ina
-ovra sin portatuns, sin videos u sin purtaders da datas.
-
-3bis Reproducziuns che vegnan producidas cun consultar ovras rendidas accessiblas
-legalmain, èn exceptadas da las restricziuns per l’agen diever ch’èn cuntegnidas en
-quest artitgel sco er dals dretgs da bunificaziun tenor l’artitgel 20.9
-4 Quest artitgel na vegn betg applitgà per programs da computer.
-
-Art. 20
-
-Bunificaziun per l’agen diever
-
-1 L’utilisaziun da l’ovra en in circul privat tenor l’artitgel 19 alinea 1 litera a na sto
-
-betg vegnir bunifitgada cun resalva da l’alinea 3.
-2 Tgi che reproducescha ovras en ina moda u l’autra per l’agen diever tenor l’artitgel
-
-19 alinea 1 litera b u litera c u sco terz tenor l’artitgel 19 alinea 2, debitescha a
-l’autur ina bunificaziun per quai.
-3 Tgi che producescha u importa cassettas vidas ed auters portatuns u videos adattads
-
-per registrar ovras, debitescha a l’autur ina bunificaziun per l’utilisaziun da l’ovra
-tenor l’artitgel 19.
-4 Ils dretgs da bunificaziun pon vegnir fatgs valair mo da societads da gestiun ad-
-
-messas.
-Art. 21
-
-Deciframent da programs da computer
-
-1 Tgi che ha il dretg da duvrar in program da computer, po sa procurar u sa laschar
-
-procurar da terzas persunas – cun decifrar il code dal program – las infurmaziuns
-necessarias via interfatschas cun programs sviluppads independentamain.
-2 Las infurmaziuns sin las interfatschas, ch’èn vegnidas obtegnidas cun decifrar il
-
-code dal program, dastgan mo vegnir utilisadas per sviluppar, per mantegnair sco er
-per duvrar programs da computer interoperabels, uschenavant che ni l’evaluaziun
-7
-8
-9
-
-Versiun tenor la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-Versiun tenor la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-
-7
-
-231.1
-
-Dretg d’autur
-
-normala dal program ni ils interess legals dals titulars dal dretg vegnan pregiuditgads
-en moda insupportabla.
-Art. 22
-
-Derasaziun d’ovras emessas
-
-1 Ils dretgs da laschar percepir a medem temp e senza modificaziuns ovras emessas u
-
-da las retransmetter en il rom d’in transferiment, pon vegnir fatgs valair mo da
-societads da gestiun admessas.
-2 Permess èsi da retransmetter ovras via installaziuns tecnicas ch’èn destinadas ad in
-
-pitschen dumber da retschaviders, sco installaziuns d’ina chasa da pliras famiglias u
-d’ina surbajegiada serrada.
-3 Quest artitgel na po betg vegnir applitgà per il transferiment da programs da tele-
-
-visiun ad abunament e da programs che na pon vegnir retschavids nagliur en Svizra.
-Art. 22a10
-
-Utilisaziun da las ovras d’archiv d’interpresas d’emissiun
-
-1 Ils suandants dretgs da las ovras d’archiv d’interpresas d’emissiun tenor la Lescha
-
-federala dals 24 da mars 200611 davart radio e televisiun pon – cun resalva da l’alinea 3 – vegnir fatgs valair mo sur societads da gestiun admessas:
-a.
-
-il dretg d’emetter l’ovra d’archiv senza modificaziuns, cumpletta u en furma
-d’in extract;
-
-b.
-
-il dretg da render accessibla l’ovra d’archiv senza modificaziuns, cumpletta
-u en furma d’in extract uschia, che persunas han access ad ella en lieus ed ad
-uras da lur tscherna;
-
-c.
-
-ils dretgs da reproducziun ch’èn necessaris per l’utilisaziun tenor las literas a
-e b.
-
-2 Sco ovra d’archiv d’ina interpresa d’emissiun vala in’ovra fixada sin in portatun u
-
-sin in video, ch’è vegnida producida da l’interpresa d’emissiun sezza, sut la responsabladad redacziunala da l’interpresa d’emissiun e cun agens meds finanzials dad
-ella u alura da terzs per incumbensa da l’interpresa d’emissiun ed a ses custs, e da la
-quala l’emprima emissiun datescha almain dapi 10 onns. Sch’i èn integradas en
-l’ovra d’archiv autras ovras u parts d’ovras, vala l’alinea 1 er per far valair ils dretgs
-da questas ovras u da questas parts d’ovras, nun ch’ellas determineschian considerablamain la particularitad da l’ovra d’archiv.
-3 Sch’igl è vegnida fatga ina cunvegna contractuala avant l’emprima emissiun u
-
-entaifer 10 onns suenter quella davart ils dretgs tenor l’alinea 1 e davart lur bunificaziun, valan exclusivamain las disposiziuns da la cunvegna contractuala. Per ils
-dretgs da las interpresas d’emissiun tenor l’artitgel 37 na vegn l’alinea 1 betg applitgà. Las interpresas d’emissiun ed ils terzs cun dretg èn – sin dumonda – obligads
-d’infurmar las societads da gestiun davart las cunvegnas contractualas.
-
-10
-11
-
-8
-
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-SR 784.40
-
-Davart ils dretgs d’autur. L
-
-Art. 22b12
-
-231.1
-
-Utilisaziun d’ovras orfnas
-
-1 Ils dretgs ch’èn necessaris per la gestiun da portatuns u da videos pon vegnir fatgs
-
-valair mo da societads da gestiun admessas, sche:
-a.
-
-la gestiun pertutga inventaris d’archivs accessibels a la publicitad u d’archivs
-da las interpresas d’emissiun;
-
-b.
-
-ils titulars dal dretg èn nunenconuschents u nunchattabels; e
-
-c.
-
-ils portatuns u ils videos destinads per la gestiun èn vegnids producids u reproducids avant almain 10 onns en Svizra.
-
-2 Ils utilisaders èn obligads d’annunziar a las societads da gestiun ils portatuns u ils
-
-videos che cuntegnan ovras orfnas.
-Art. 22c13
-
-Render accessiblas ovras musicalas emessas
-
-1 Il dretg da render accessiblas en emissiuns da radio e da televisiun ovras musicalas
-
-betg teatralas ch’èn cuntegnidas en l’emissiun, po vegnir fatg valair mo da societads
-da gestiun admessas, sche:
-a.
-
-l’emissiun è vegnida producida principalmain da l’interpresa d’emissiun sezza u sin sia incumbensa;
-
-b.
-
-l’emissiun era deditgada ad in tema betg musical che predominava la musica
-e ch’era vegnì annunzià avant l’emissiun en moda usitada; e
-
-c.
-
-cun render accessibla la musica u cun purschidas online da terzs na vegn
-betg pregiuditgada la vendita da musica sin portatuns.
-
-2 Mo societads da gestiun admessas pon far valair – sut las premissas tenor l’alinea 1
-
-– il dretg da reproducziun cun l’intent da render accessibla la musica.
-Art. 23
-
-Licenza obligatorica per producir portatuns
-
-1 Sch’ina ovra musicala cun u senza text è vegnida registrada en Svizra u a l’exteriur
-
-sin portatuns e sch’ella è vegnida offrida, vendida u derasada autramain en questa
-furma cun il consentiment da l’autur, pon tut ils producents da portatuns, che han in
-domicil manaschial en Svizra, dumandar dal titular d’in dretg d’autur – cunter indemnisaziun – la medema permissiun per la Svizra.
-2 Il Cussegl federal po metter ord vigur la cundiziun d’avair in domicil manaschial
-
-en Svizra per ils appartegnents da pajais che concedan dretg reciproc.
-Art. 24
-
-Exemplars d’archiv e copias da segirezza
-
-1 Per garantir ch’ina ovra vegnia mantegnida, dastga vegnir fatga ina copia da quella.
-
-In exemplar da l’ovra sto vegnir tegnì en salv en in archiv che n’è betg accessibel a
-la publicitad e sto vegnir designà sco exemplar d’archiv.
-12
-13
-
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-
-9
-
-231.1
-
-Dretg d’autur
-
-1bis Bibliotecas, instituziuns da furmaziun, museums ed archivs accessibels a la
-publicitad dastgan producir ils exemplars da l’ovra ch’èn necessaris per garantir e
-per mantegnair lur inventaris, nun che questas copias hajan in intent economic u
-commerzial.14
-2 Tgi che ha il dretg da duvrar in program da computer, dastga far ina copia da
-
-segirezza da quel; quest dretg na po betg vegnir excludì tras contract.
-Art. 24a15
-
-Reproducziuns ad interim
+###### Art. 24a[^17] Reproducziuns ad interim
 
 La reproducziun ad interim d’ina ovra è admissibla, sch’ella:
-a.
 
-è mumentana u accumpagnanta;
+- a. è mumentana u accumpagnanta;
+- b. represchenta ina part integrala ed essenziala d’in process tecnic;
+- c. serva exclusivamain a la transmissiun en ina rait tranter terzs tras in intermediatur u tras in’utilisaziun legala da l’ovra; e
+- d. n’ha nagina impurtanza economica autonoma.
 
-b.
+###### Art. 24b[^18] Reproducziuns cun intents d’emissiun
 
-represchenta ina part integrala ed essenziala d’in process tecnic;
+<sup>1</sup> Sche portatuns e videos ch’èn d’obtegnair commerzialmain, vegnan utilisads per l’emissiun tras interpresas d’emissiun ch’èn suttamessas a la Lescha federala dals 24 da mars 2006[^19] davart radio e televisiun, po vegnir fatg valair il dretg da reproducziun d’ovras musicalas betg teatralas mo d’ina societad da gestiun admessa.
 
-c.
+<sup>2</sup> Reproducziuns producidas tenor l’alinea 1 na dastgan ni vegnir vendidas ni vegnir derasadas autramain; ellas ston vegnir producidas da l’interpresa d’emissiun cun agens meds finanzials. Ellas ston puspè vegnir stizzadas, cur ch’ellas han ademplì lur intent. L’artitgel 11 resta resalvà.
 
-serva exclusivamain a la transmissiun en ina rait tranter terzs tras in intermediatur u tras in’utilisaziun legala da l’ovra; e
+###### Art. 24c[^20] Utilisaziun d’ovras tras persunas cun impediments
 
-d.
+<sup>1</sup> In’ovra dastga vegnir reproducida, derasada e rendida accessibla en ina furma accessibla per persunas cun impediments, sche quellas na pon betg percepir l’ovra en sia furma gia publitgada u la pon percepir mo sut cundiziuns engrevgiantas.
 
-n’ha nagina impurtanza economica autonoma.
+<sup>2</sup> Reproducziuns tenor l’alinea 1 dastgan vegnir producidas, derasadas e rendidas accessiblas mo per il diever tras persunas cun impediments e senza intent da rendita.
 
-Art. 24b16
+<sup>3</sup>
 
-Reproducziuns cun intents d’emissiun
+Reproducziuns tenor l’alinea 1 e reproducziuns ch’èn vegnidas producidas tenor ina restricziun legala correspundenta d’in auter pajais dastgan vegnir importadas ed exportadas, sch’ellas:
 
-1 Sche portatuns e videos ch’èn d’obtegnair commerzialmain, vegnan utilisads per
+- a. vegnan utilisadas unicamain da persunas cun impediments; e
+- b. èn vegnidas acquistadas d’ina organisaziun senza finamira da rendita che metta a disposiziun a persunas cun impediments – sco ina da sias activitads principalas – servetschs en ils secturs da la furmaziun, da la scolaziun pedagogica, da la lectura adattada u da l’access ad infurmaziuns.
 
-l’emissiun tras interpresas d’emissiun ch’èn suttamessas a la Lescha federala dals
-24 da mars 200617 davart radio e televisiun, po vegnir fatg valair il dretg da reproducziun d’ovras musicalas betg teatralas mo d’ina societad da gestiun admessa.
-2 Reproducziuns producidas tenor l’alinea 1 na dastgan ni vegnir vendidas ni vegnir
+<sup>4</sup> L’autur ha il dretg d’ina bunificaziun per reproducir, per derasar e per render accessibla in’ovra en ina furma accessibla per persunas cun impediments, nun ch’i sa tractia mo da la producziun da singuls exemplars da l’ovra.
 
-derasadas autramain; ellas ston vegnir producidas da l’interpresa d’emissiun cun
-agens meds finanzials. Ellas ston puspè vegnir stizzadas, cur ch’ellas han ademplì
-lur intent. L’artitgel 11 resta resalvà.
-Art. 24c18
+<sup>5</sup> Il dretg da bunificaziun po vegnir fatg valair mo d’ina societad da gestiun admessa.
 
-Utilisaziun tras persunas cun impediments
+###### Art. 24d[^21] Utilisaziun d’ovras per intents da la perscrutaziun scientifica
 
-1 In’ovra dastga vegnir reproducida en ina furma accessibla per persunas cun impe-
+<sup>1</sup> Per intents da la perscrutaziun scientifica èsi admissibel da reproducir in’ovra, sche la reproducziun è necessaria per applitgar ina procedura tecnica e sch’igl exista in access giuridicamain admissibel a las ovras ch’èn da reproducir.
 
-diments, sche quellas na pon betg percepir l’ovra en sia furma gia publitgada u la
-pon percepir mo sut cundiziuns engrevgiantas.
-2 Tals exemplars da l’ovra dastgan vegnir producids e mess en circulaziun mo per il
+<sup>2</sup> Cur che la perscrutaziun scientifica è finida, dastgan las reproducziuns producidas en il rom da quest artitgel vegnir conservadas per motivs d’archivaziun e da segirada.
 
-diever tras persunas cun impediments e senza intent da rendita.
+<sup>3</sup> Quest artitgel na vala betg per la reproducziun da programs da computer.
 
-14
-15
-16
-17
-18
+###### Art. 24e[^22] Glistas d’inventaris
 
-10
+<sup>1</sup> Sin las glistas che servan a cataloghisar ed ad intermediar lur inventaris dastgan bibliotecas, instituziuns da furmaziun, museums, collecziuns ed archivs publics u accessibels a la publicitad reproducir curts extracts da las ovras u dals exemplars da l’ovra che sa chattan en lur inventaris, uschenavant che quai na pregiuditgescha betg la gestiun normala da l’ovra.
 
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-SR 784.40
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
+<sup>2</sup>
 
-Davart ils dretgs d’autur. L
+Sco curts extracts valan en spezial las suandantas parts d’ovras:
 
-231.1
+- a.
+  per ovras linguisticas litteraras, scientificas ed autras:
+  - 1. la cuverta sco maletg da pitschen format cun pitschna dissoluziun,
+  - 2. il titel,
+  - 3. il frontispizi,
+  - 4. il cuntegn e la bibliografia,
+  - 5. las paginas da la cuverta,
+  - 6. resumaziuns d’ovras scientificas;
+- b.
+  per ovras musicalas ed autras ovras acusticas sco er per ovras cinematograficas ed autras ovras audiovisualas:
+  - 1. la cuverta sco maletg da pitschen format cun pitschna dissoluziun,
+  - 2. in extract ch’ils titulars dal dretg han rendì accessibel a la publicitad,
+  - 3. in curt extract cun dissoluziun reducida u cun format reducì;
+- c. per ovras da l’art figurativ, particularmain da la pictura, da la sculptura e da la grafica, sco er per ovras fotograficas ed autras ovras visualas: la vista totala da las ovras sco maletg da pitschen format cun pitschna dissoluziun.
 
-3 L’autur ha il dretg d’ina bunificaziun per la reproducziun e per la derasaziun da sia
+###### Art. 25 Citats
 
-ovra en ina furma accessibla per persunas cun impediments, nun ch’i sa tractia mo
-da la producziun da singuls exemplars da l’ovra.
-4 Il dretg da bunificaziun po vegnir fatg valair mo d’ina societad da gestiun admessa.
+<sup>1</sup> Ovras publitgadas dastgan vegnir citadas, sch’il citat serva sco explicaziun, sco infurmaziun u sco illustraziun e sche quest intent giustifitgescha la dimensiun dal citat.
 
-Art. 25
+<sup>2</sup> Il citat sco tal e la funtauna ston vegnir inditgads. Sch’i vegn renvià a l’autur en la funtauna, sto quel medemamain vegnir inditgà.
 
-Citats
+###### Art. 26 Catalogs da museum, da fieras e d’aucziuns
 
-1 Ovras publitgadas dastgan vegnir citadas, sch’il citat serva sco explicaziun, sco
+In’ovra che sa chatta en ina collecziun accessibla a la publicitad, dastga vegnir reproducida en in catalog edì da l’administraziun da la collecziun; la medema regulaziun vala per l’ediziun da catalogs da fieras e d’aucziuns.
 
-infurmaziun u sco illustraziun e sche quest intent giustifitgescha la dimensiun dal
-citat.
-2 Il citat sco tal e la funtauna ston vegnir inditgads. Sch’i vegn renvià a l’autur en la
+###### Art. 27 Ovras sin vias e sin plazzas ch’èn accessiblas a la publicitad
 
-funtauna, sto quel medemamain vegnir inditgà.
-Art. 26
+<sup>1</sup> In’ovra che sa chatta per adina sin vias e sin plazzas ch’èn accessiblas a la publicitad, dastga vegnir reproducida; la reproducziun dastga vegnir offrida, vendida, emessa u derasada autramain.
 
-Catalogs da museum, da fieras e d’aucziuns
+<sup>2</sup> La reproducziun na dastga betg esser traidimensiunala e na dastga er betg vegnir utilisada per il medem intent sco l’original.
 
-In’ovra che sa chatta en ina collecziun accessibla a la publicitad, dastga vegnir
-reproducida en in catalog edì da l’administraziun da la collecziun; la medema regulaziun vala per l’ediziun da catalogs da fieras e d’aucziuns.
-Art. 27
+###### Art. 28 Rapport davart eveniments actuals
 
-Ovras sin vias e sin plazzas ch’èn accessiblas a la publicitad
+<sup>1</sup> Sch’igl è necessari per rapportar davart eveniments actuals, dastgan vegnir registradas, reproducidas, preschentadas, emessas, derasadas u laschadas percepir autramain las ovras percepidas en quest connex.
 
-1 In’ovra che sa chatta per adina sin vias e sin plazzas ch’èn accessiblas a la publi-
+<sup>2</sup> Cun l’intent d’infurmar davart dumondas actualas dastgan vegnir reproducids, derasads ed emess u retransmess curts extracts d’artitgels da pressa sco er da rapports da radio e da televisiun; l’extract e la funtauna ston vegnir inditgads. Sch’i vegn renvià a l’autur en la funtauna, sto quel medemamain vegnir inditgà.
 
-citad, dastga vegnir reproducida; la reproducziun dastga vegnir offrida, vendida,
-emessa u derasada autramain.
-2 La reproducziun na dastga betg esser traidimensiunala e na dastga er betg vegnir
+## 6. chapitel Durada da la protecziun
 
-utilisada per il medem intent sco l’original.
-Art. 28
+###### Art. 29 En general
 
-Rapport davart eveniments actuals
+<sup>1</sup> In’ovra è protegida tenor il dretg d’autur, uschespert ch’ella è creada, e quai independentamain dal fatg, sch’ella è fixada sin in purtader u betg.
 
-1 Sch’igl è necessari per rapportar davart eveniments actuals, dastgan vegnir regi-
+<sup>2</sup>
 
-stradas, reproducidas, preschentadas, emessas, derasadas u laschadas percepir autramain las ovras percepidas en quest connex.
-2 Cun
+La protecziun s’extingua:
 
-l’intent d’infurmar davart dumondas actualas dastgan vegnir reproducids,
-derasads ed emess u retransmess curts extracts d’artitgels da pressa sco er da rapports da radio e da televisiun; l’extract e la funtauna ston vegnir inditgads. Sch’i
-vegn renvià a l’autur en la funtauna, sto quel medemamain vegnir inditgà.
+- a. per programs da computer, 50 onns suenter la mort da l’autur;
+- a<sup>bis</sup>.[^23] per reproducziuns fotograficas e per reproducziuns d’objects traidimensiunals producidas cun ina procedura sumeglianta a la fotografia, sche las reproducziuns n’han betg in caracter individual, 50 onns suenter la producziun;
+- b. per tut las autras ovras, 70 onns suenter la mort da l’autur.
 
-6. chapitel
+<sup>3</sup> Sch’ins sto supponer che l’autur saja mort dapi passa 50 respectivamain 70 onns[^24], n’exista nagina protecziun pli.
 
-Durada da la protecziun
+<sup>4</sup> Per reproducziuns fotograficas e per reproducziuns d’objects traidimensiunals producidas cun ina procedura sumeglianta a la fotografia n’èn ils artitgels 30 e 31 betg applitgabels, sche las reproducziuns n’han betg in caracter individual.[^25]
 
-Art. 29
+###### Art. 30 Coauturs
 
-En general
+<sup>1</sup>
 
-1 In’ovra è protegida tenor il dretg d’autur, uschespert ch’ella è creada, e quai inde-
+Sche pliras persunas han contribuì a la creaziun d’ina ovra (art. 7), s’extingua la protecziun:
 
-pendentamain dal fatg, sch’ella è fixada sin in purtader u betg.
+- a. per programs da computer, 50 onns suenter la mort da la persuna defuncta sco ultima[^26];
+- b. per tut las autras ovras, 70 onns suenter la mort da la persuna defuncta sco ultima[^27].
 
-11
+<sup>2</sup> Sche las singulas contribuziuns sa laschan separar, s’extingua la protecziun da las contribuziuns utilisablas independentamain 50 respectivamain 70 onns[^28] suenter la mort da l’autur respectiv.
 
-231.1
+<sup>3</sup> En cas da films e d’autras ovras audiovisualas vegn prendì en consideraziun mo il reschissur per calcular la durada da la protecziun.
 
-Dretg d’autur
+###### Art. 31 Auturs nunenconuschents
 
-2 La protecziun s’extingua:
+<sup>1</sup> Sche l’autur d’ina ovra è nunenconuschent, s’extingua sia protecziun 70 onns suenter la publicaziun u, sche l’ovra è vegnida publitgada en furniziuns, 70 onns suenter l’ultima furniziun.
 
-a.
+<sup>2</sup>
 
-per programs da computer, 50 onns suenter la mort da l’autur;
+Sch’i vegn generalmain enconuschent avant la scadenza da quest termin da protecziun, tge persuna[^29] che ha creà l’ovra, s’extingua la protecziun:
 
-b.
+- a. per programs da computer 50 onns suenter sia mort[^30];
+- b. per tut las autras ovras 70 onns suenter sia mort[^31].
 
-per tut las autras ovras, 70 onns suenter la mort da l’autur.
+###### Art. 32 Calculaziun
 
-3 Sch’ins sto supponer che l’autur saja mort dapi passa 50 respectivamain 70 onns19,
+La durada da la protecziun vegn calculada a partir dals 31 da december da quel onn, en il qual è capità l’eveniment decisiv per la calculaziun.
 
-n’exista nagina protecziun pli.
-Art. 30
+# 3. titel Dretgs da protecziun parents
 
-Coauturs
+###### Art. 33 Dretgs d’artists interpretants
 
-1 Sche pliras persunas han contribuì a la creaziun d’ina ovra (art. 7), s’extingua la
+<sup>1</sup> Artists interpretants èn persunas natiralas che preschentan in’ovra u ina furma d’expressiun folcloristica ubain che coopereschan artisticamain ad ina tala preschentaziun.[^32]
 
-protecziun:
-a.
+<sup>2</sup>
 
-per programs da computer, 50 onns suenter la mort da la persuna defuncta
-sco ultima20;
+Ils artists interpretants han il dretg exclusiv:[^33]
 
-b.
+- a.[^34] da laschar percepir u da render accessibla lur preschentaziun e sia fixaziun directamain u cun meds d’ina moda u l’autra en in auter lieu ubain uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna;
+- b. d’emetter lur preschentaziun u sia fixaziun via radio, via televisiun u via meds sumegliants, er via conducts, e da retransmetter la preschentaziun gia emessa cun agid d’indrizs tecnics, dals quals il purtader n’è betg l’interpresa d’emissiun oriunda;
+- c. da registrar lur preschentaziun u sia fixaziun sin portatuns, sin videos u sin purtaders da datas e da reproducir talas registraziuns;
+- d. d’offrir, da vender u da derasar autramain exemplars reproducids da lur preschentaziun u da sia fixaziun;
+- e.[^35] da laschar percepir lur preschentaziun u sia fixaziun, sche quella vegn emessa, retransmessa u rendida accessibla.
 
-per tut las autras ovras, 70 onns suenter la mort da la persuna defuncta sco
-ultima21.
+###### Art. 33a[^36] Dretgs persunals d’artists interpretants
 
-2 Sche las singulas contribuziuns sa laschan separar, s’extingua la protecziun da las
-contribuziuns utilisablas independentamain 50 respectivamain 70 onns22 suenter la
-mort da l’autur respectiv.
-3 En cas da films e d’autras ovras audiovisualas vegn prendì en consideraziun mo il
+<sup>1</sup> Ils artists interpretants han il dretg da vegnir renconuschids sco interprets da lur preschentaziuns.
 
-reschissur per calcular la durada da la protecziun.
-Art. 31
+<sup>2</sup> La protecziun dals artists interpretants cunter pregiudicaziuns da lur preschentaziuns sa drizza tenor ils artitgels 28–28*l* dal Cudesch civil svizzer[^37].
 
-Auturs nunenconuschents
+###### Art. 34[^38] Plirs artists interpretants
 
-1 Sche l’autur d’ina ovra è nunenconuschent, s’extingua sia protecziun 70 onns suen-
+<sup>1</sup> Sche pliras persunas han cooperà ad ina preschentaziun, han ellas cuminaivlamain ils dretgs da protecziun parents tenor las disposiziuns da l’artitgel 7.
 
-ter la publicaziun u, sche l’ovra è vegnida publitgada en furniziuns, 70 onns suenter
-l’ultima furniziun.
-2 Sch’i vegn generalmain enconuschent avant la scadenza da quest termin da protec-
+<sup>2</sup> Sche artists interpretants sa preschentan sco gruppa cun in num cuminaivel, è la represchentanza ch’è vegnida designada da la gruppa d’artists autorisada da far valair ils dretgs dals commembers. Fin che la gruppa n’ha betg designà ina represchentanza, è quella persuna che ha organisà la preschentaziun, che ha registrà la preschentaziun sin portatun, sin video u sin purtaders da datas u che ha emess la preschentaziun autorisada da far valair ils dretgs.
 
-ziun, tge persuna23 che ha creà l’ovra, s’extingua la protecziun:
+<sup>3</sup>
 
-19
-20
-21
-22
-23
-24
-25
+En cas d’ina preschentaziun da chor, d’orchester u da teater dovri il consentiment da las suandantas persunas per l’utilisaziun da la preschentaziun tenor l’artitgel 33:
 
-12
+- a. dals solists;
+- b. dal dirigent;
+- c. dal reschissur;
+- d. da la represchentanza da la gruppa d’artists tenor l’alinea 2.
 
-a.
+<sup>4</sup> Tgi che ha il dretg da gestiun per ina preschentaziun sin purtaders da datas, è autorisà da permetter a terzs da render accessibla la preschentaziun registrada uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna.
 
-per programs da computer 50 onns suenter sia mort24;
+<sup>5</sup> Sch’i mancan disposiziuns statutaras u contractualas correspundentas, vegnan applitgadas per la relaziun tranter las persunas autorisadas tenor ils alineas 2 e 4 ed ils artists ch’ellas represchentan las disposiziuns davart la gestiun senza mandat.
 
-b.
+###### Art. 35 Dretg da bunificaziun per l’utilisaziun da portatuns e da videos
 
-per tut las autras ovras 70 onns suenter sia mort25.
+<sup>1</sup> Sche portatuns u videos che vegnan vendids sin il martgà, vegnan utilisads per in’emissiun, per ina retransmissiun, per ina recepziun publica (art. 33 al. 2 lit. e) u per ina inscenaziun, han ils artists interpretants il dretg da bunificaziun.
 
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
-SR 171.10).
+<sup>2</sup> Il producent dal purtader da datas duvrà sto vegnir participà commensuradamain a la bunificaziun per ils artists interpretants.
 
-Davart ils dretgs d’autur. L
+<sup>3</sup> Ils dretgs da bunificaziun pon vegnir fatgs valair mo da societads da gestiun admessas.
 
-Art. 32
+<sup>4</sup> Artists interpretants da l’exteriur che n’han betg lur dimora usitada en Svizra, han il dretg da bunificaziun mo, sche lur stadi da domicil conceda a Svizzers in dretg correspundent.
 
-231.1
-231.1
+###### Art. 35a[^39] Render accessiblas preschentaziuns en ovras audiovisualas
 
-Calculaziun
+<sup>1</sup> Tgi che renda accessibla legalmain in’ovra audiovisuala uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna, sto pajar ina bunificaziun als artists che han cooperà a la preschentaziun cuntegnida.
 
-La durada da la protecziun vegn calculada a partir dals 31 da december da quel onn,
-en il qual è capità l’eveniment decisiv per la calculaziun.
+<sup>2</sup>
 
-3. titel
+Ina bunificaziun na sto betg vegnir pajada, sche:
 
-Dretgs da protecziun parents
+- a. ils artists interpretants u ses ertavels gestiuneschan persunalmain il dretg exclusiv; u
+- b.
+  l’ovra audiovisuala è il suandant:
+  - 1. in purtret d’ina firma, in film industrial, in film da reclama u da promoziun, in gieu da computer, in video musical, ina registraziun d’in concert, in’ovra da servetsch u d’empustaziun d’ina interpresa d’emissiun ubain in’autra ovra schurnalistica da servetsch u d’empustaziun,
+  - 2. in’ovra d’archiv d’ina interpresa d’emissiun (art. 22*a*),
+  - 3. in’ovra orfna (art. 22*b*).
 
-Art. 33
+<sup>3</sup> Il dretg da bunificaziun è intransmissibel ed irrenunziabel ed è reservà unicamain als artists interpretants; el remplazza ina bunificaziun per utilisar la preschentaziun tenor ina cunvegna contractuala. El po vegnir fatg valair mo da societads da gestiun admessas.
 
-Dretgs d’artists interpretants
+<sup>4</sup> Per lur preschentaziuns en in’ovra audiovisuala che n’è betg vegnida producida d’ina persuna cun domicil u cun sedia en Svizra, han artists interpretants il dretg da bunificaziun mo, sch’er il pajais, en il qual l’ovra audiovisuala è vegnida producida, conceda als artists interpretants in dretg da bunificaziun ch’è suttamess a la gestiun collectiva per render accessibla l’ovra audiovisuala.
 
-1 Artists interpretants èn persunas natiralas che preschentan in’ovra u ina furma
-
-d’expressiun folcloristica ubain che coopereschan artisticamain ad ina tala preschentaziun.26
-2 Ils artists interpretants han il dretg exclusiv:27
-
-a.28 da laschar percepir u da render accessibla lur preschentaziun e sia fixaziun
-directamain u cun meds d’ina moda u l’autra en in auter lieu ubain uschia,
-che persunas han access a quella en lieus ed ad uras da lur tscherna;
-b.
-
-d’emetter lur preschentaziun u sia fixaziun via radio, via televisiun u via
-meds sumegliants, er via conducts, e da retransmetter la preschentaziun gia
-emessa cun agid d’indrizs tecnics, dals quals il purtader n’è betg l’interpresa
-d’emissiun oriunda;
-
-c.
-
-da registrar lur preschentaziun u sia fixaziun sin portatuns, sin videos u sin
-purtaders da datas e da reproducir talas registraziuns;
-
-d.
-
-d’offrir, da vender u da derasar autramain exemplars reproducids da lur preschentaziun u da sia fixaziun;
-
-e.29 da laschar percepir lur preschentaziun u sia fixaziun, sche quella vegn emessa, retransmessa u rendida accessibla.
-Art. 33a30
-
-Dretgs persunals d’artists interpretants
-
-1 Ils artists interpretants han il dretg da vegnir renconuschids sco interprets da lur
-
-preschentaziuns.
-2 La protecziun dals artists interpretants cunter pregiudicaziuns da lur preschenta-
-
-ziuns sa drizza tenor ils artitgels 28–28l dal Cudesch civil svizzer31.
-
-26
-27
-28
-29
-30
-31
-
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-SR 210
-
-13
-
-231.1
-Art. 3432
-
-Dretg d’autur
-
-Plirs artists interpretants
-
-1 Sche pliras persunas han cooperà ad ina preschentaziun, han ellas cuminaivlamain
-
-ils dretgs da protecziun parents tenor las disposiziuns da l’artitgel 7.
-2 Sche artists interpretants sa preschentan sco gruppa cun in num cuminaivel, è la re-
-
-preschentanza ch’è vegnida designada da la gruppa d’artists autorisada da far valair
-ils dretgs dals commembers. Fin che la gruppa n’ha betg designà ina represchentanza, è quella persuna che ha organisà la preschentaziun, che ha registrà la preschentaziun sin portatun, sin video u sin purtaders da datas u che ha emess la preschentaziun
-autorisada da far valair ils dretgs.
-3 En cas d’ina preschentaziun da chor, d’orchester u da teater dovri il consentiment
-
-da las suandantas persunas per l’utilisaziun da la preschentaziun tenor l’artitgel 33:
-a. dals solists;
-b. dal dirigent;
-c. dal reschissur;
-d. da la represchentanza da la gruppa d’artists tenor l’alinea 2.
-4 Tgi che ha il dretg da gestiun per ina preschentaziun sin purtaders da datas, è
-
-autorisà da permetter a terzs da render accessibla la preschentaziun registrada uschia,
-che persunas han access a quella en lieus ed ad uras da lur tscherna.
-5 Sch’i
-
-mancan disposiziuns statutaras u contractualas correspundentas, vegnan
-applitgadas per la relaziun tranter las persunas autorisadas tenor ils alineas 2 e 4 ed
-ils artists ch’ellas represchentan las disposiziuns davart la gestiun senza mandat.
-Art. 35
-
-Dretg da bunificaziun per l’utilisaziun da portatuns e da videos
-
-1 Sche portatuns u videos che vegnan vendids sin il martgà, vegnan utilisads per
-
-in’emissiun, per ina retransmissiun, per ina recepziun publica (art. 33 al. 2 lit. e) u
-per ina inscenaziun, han ils artists interpretants il dretg da bunificaziun.
-2 Il producent dal purtader da datas duvrà sto vegnir participà commensuradamain a
-
-la bunificaziun per ils artists interpretants.
-3 Ils dretgs da bunificaziun pon vegnir fatgs valair mo da societads da gestiun ad-
-
-messas.
-4 Artists interpretants da l’exteriur che n’han betg lur dimora usitada en Svizra, han
-
-il dretg da bunificaziun mo, sche lur stadi da domicil conceda a Svizzers in dretg
-correspundent.
-
-32
-
-14
-
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-
-Davart ils dretgs d’autur. L
-
-Art. 3633
-
-231.1
-
-Dretgs dal producent da portatuns u da videos
+###### Art. 36[^40] Dretgs dal producent da portatuns u da videos
 
 Il producent da portatuns u da videos ha il dretg exclusiv:
-a.
 
-da reproducir las registraziuns e d’offrir, da vender u da derasar autramain
-las reproducziuns;
+- a. da reproducir las registraziuns e d’offrir, da vender u da derasar autramain las reproducziuns;
+- b. da render accessiblas las registraziuns cun meds d’ina moda u l’autra uschia, che persunas han access a quellas en lieus ed ad uras da lur tscherna.
 
-b.
-
-da render accessiblas las registraziuns cun meds d’ina moda u l’autra uschia,
-che persunas han access a quellas en lieus ed ad uras da lur tscherna.
-
-Art. 37
-
-Dretgs da las interpresas d’emissiun
+###### Art. 37 Dretgs da las interpresas d’emissiun
 
 L’interpresa d’emissiun ha il dretg exclusiv:
-a.
 
-da retransmetter sia emissiun;
+- a. da retransmetter sia emissiun;
+- b. da laschar percepir sia emissiun;
+- c. da registrar sia emissiun sin portatuns, sin videos u sin purtaders da datas e da reproducir talas registraziuns;
+- d. d’offrir, da vender u da derasar autramain exemplars reproducids da sia emissiun;
+- e.[^41] da render accessibla sia emissiun cun meds d’ina moda u l’autra uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna.
 
-b.
+###### Art. 38 Transferiment dals dretgs, execuziun sfurzada e cunfins da la protecziun
 
-da laschar percepir sia emissiun;
+Las disposiziuns da l’artitgel 12 alinea 1 e da l’artitgel 13 sco er dal 4. e 5. chapitel dal segund titel da questa lescha vegnan applitgadas tenor il senn per ils dretgs dals artists interpretants sco er dals producents da portatuns u da videos e da l’interpresa d’emissiun.
 
-c.
+###### Art. 39 Durada da la protecziun
 
-da registrar sia emissiun sin portatuns, sin videos u sin purtaders da datas e
-da reproducir talas registraziuns;
+<sup>1</sup> La protecziun cumenza cun la preschentaziun da l’ovra u da la furma d’expressiun folcloristica tras l’artist interpretant, cun la publicaziun dal portatun u dal video ubain cun sia producziun, sch’i n’ha lieu nagina publicaziun; ella scada suenter 70 onns. La protecziun d’ina emissiun cumenza cun sia diffusiun; ella scada suenter 50 onns.[^42]
 
-d.
+<sup>1bis</sup> Il dretg da vegnir renconuschì sco interpret tenor l’artitgel 33*a* alinea 1 scada cun la mort da l’artist interpretant, dentant betg avant il temp da protecziun tenor l’alinea 1.[^43]
 
-d’offrir, da vender u da derasar autramain exemplars reproducids da sia
-emissiun;
+<sup>2</sup> La durada da la protecziun vegn calculada a partir dals 31 da december da quel onn, en il qual è capità l’eveniment decisiv per la calculaziun.
 
-e.34 da render accessibla sia emissiun cun meds d’ina moda u l’autra uschia, che
-persunas han access a quella en lieus ed ad uras da lur tscherna.
-Art. 38
+# 3a. titel[^44] Protecziun da mesiras tecnicas e d’infurmaziuns per far valair dretgs
 
-Transferiment dals dretgs, execuziun sfurzada e cunfins da la
-protecziun
+###### Art. 39a Protecziun da mesiras tecnicas
 
-Las disposiziuns da l’artitgel 12 alinea 1 e da l’artitgel 13 sco er dal 4. e 5. chapitel
-dal segund titel da questa lescha vegnan applitgadas tenor il senn per ils dretgs dals
-artists interpretants sco er dals producents da portatuns u da videos e da l’interpresa
-d’emissiun.
-Art. 39
+<sup>1</sup> Mesiras tecnicas efficazias per proteger ovras ed auters objects protegids na dastgan betg vegnir guntgidas.
 
-Durada da la protecziun
+<sup>2</sup> Sco mesiras tecnicas efficazias en il senn da l’alinea 1 valan tecnologias ed indrizs sco controllas d’access e da reproducziun, mecanissems da codaziun, mecanissems da distorsiun ed auters mecanissems da transfurmaziun ch’èn destinads ed adattads per impedir u per restrenscher utilisaziuns scumandadas d’ovras e d’auters objects protegids.
 
-1 La protecziun cumenza cun la preschentaziun da l’ovra u da la furma d’expressiun
+<sup>3</sup>
 
-folcloristica tras l’artist interpretant, cun la publicaziun dal portatun u dal video
-ubain cun sia producziun, sch’i n’ha lieu nagina publicaziun, sco er cun la diffusiun
-da l’emissiun; ella scada suenter 50 onns.35
-1bis Il dretg da vegnir renconuschì sco interpret tenor l’artitgel 33a alinea 1 scada cun
-la mort da l’artist interpretant, dentant betg avant il temp da protecziun tenor
-l’alinea 1.36
+Igl è scumandà da fabritgar, d’importar, d’offrir, da vender u da derasar autramain, da dar en locaziun, da surlaschar per il diever, da far reclama e da posseder per intents da gudogn indrizs, products u parts integralas sco er da furnir servetschs che:
 
-33
-34
-35
-36
+- a. èn l’object d’ina promoziun da vendita, d’ina reclama u d’ina commerzialisaziun cun l’intent da guntgir mesiras tecnicas efficazias;
+- b. han – abstrahà da guntgir mesiras tecnicas efficazias – mo in intent u in niz economic limità; u
+- c. vegnan sviluppads, fabritgads, adattads u furnids principalmain per pussibilitar u per facilitar da guntgir mesiras tecnicas efficazias.
 
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
+<sup>4</sup> Il scumond da guntgida na po betg vegnir fatg valair envers quellas persunas che guntgeschan mesiras tecnicas efficazias exclusivamain per in’utilisaziun permessa legalmain.
 
-15
+###### Art. 39b Post d’observaziun per mesiras tecnicas
 
-231.1
+<sup>1</sup>
 
-Dretg d’autur
+Il Cussegl federal installescha in post spezialisà che:
 
-2 La durada da la protecziun vegn calculada a partir dals 31 da december da quel
+- a. observa las consequenzas da las mesiras tecnicas tenor l’artitgel 39*a* alinea 2 per ils cunfins dal dretg d’autur ch’èn reglads en ils artitgels 19–28 e rapporta en chaussa;
+- b. serva sco post da contact tranter ils circuls d’utilisaders e da consuments sco er ils applitgaders da mesiras tecnicas e promova soluziuns colleghialas.
 
-onn, en il qual è capità l’eveniment decisiv per la calculaziun.
+<sup>2</sup> Il Cussegl federal regla ils detagls da las incumbensas e da l’organisaziun dal post spezialisà. Sche l’interess public che vegn protegì da las restricziuns dal dretg d’autur pretenda quai, po el prevair ch’il post spezialisà prendia mesiras.
 
-3a. titel37
-Protecziun da mesiras tecnicas e d’infurmaziuns per far valair dretgs
-Art. 39a
+###### Art. 39c Protecziun d’infurmaziuns per far valair dretgs
 
-Protecziun da mesiras tecnicas
+<sup>1</sup> Infurmaziuns per far valair dretgs d’autur e dretgs da protecziun parents na dastgan betg vegnir allontanadas u midadas.
 
-1 Mesiras tecnicas efficazias per proteger ovras ed auters objects protegids na dast-
+<sup>2</sup>
 
-gan betg vegnir guntgidas.
-2 Sco mesiras tecnicas efficazias en il senn da l’alinea 1 valan tecnologias ed indrizs
+Protegidas èn infurmaziuns electronicas per identifitgar ovras ed auters objects protegids ubain infurmaziuns davart modalitads e cundiziuns d’utilisaziun sco cifras u codes che represchentan talas infurmaziuns, sch’in tal element d’infurmaziun:
 
-sco controllas d’access e da reproducziun, mecanissems da codaziun, mecanissems
-da distorsiun ed auters mecanissems da transfurmaziun ch’èn destinads ed adattads
-per impedir u per restrenscher utilisaziuns scumandadas d’ovras e d’auters objects
-protegids.
-3 Igl è scumandà da fabritgar, d’importar, d’offrir, da vender u da derasar autramain,
+- a. è fixà vi d’in portatun, vi d’in video u vi d’in purtader da datas; u
+- b. cumpara en connex cun ina reproducziun incorporala d’ina ovra u d’in auter object protegì.
 
-da dar en locaziun, da surlaschar per il diever, da far reclama e da posseder per
-intents da gudogn indrizs, products u parts integralas sco er da furnir servetschs che:
-a.
+<sup>3</sup> Ovras u auters objects protegids, dals quals èn vegnidas allontanadas u midadas infurmaziuns per far valair dretgs d’autur e dretgs da protecziun parents, na dastgan betg vegnir reproducids, importads, offrids, vendids u derasads autramain, emess, laschads percepir u rendids accessibels en questa furma.
 
-èn l’object d’ina promoziun da vendita, d’ina reclama u d’ina commerzialisaziun cun l’intent da guntgir mesiras tecnicas efficazias;
+# 3b. titel[^45] Obligaziun dals purschiders da servetschs da hosting en l’internet che arcunan infurmaziuns endatadas dals utilisaders
 
-b.
+###### Art. 39d
 
-han – abstrahà da guntgir mesiras tecnicas efficazias – mo in intent u in niz
-economic limità; u
+<sup>1</sup>
 
-c.
+Il purschider d’in servetsch da hosting en l’internet che arcuna infurmaziuns endatadas dals utilisaders, è obligà d’impedir ch’ina ovra u in auter object protegì vegnia rendì accessibel danovamain en moda illegala cun agid da ses servetsch, sche las suandantas premissas èn ademplidas:
 
-vegnan sviluppads, fabritgads, adattads u furnids principalmain per pussibilitar u per facilitar da guntgir mesiras tecnicas efficazias.
+- a. l’ovra u l’auter object protegì è gia vegnì rendì accessibel en moda illegala sur il medem servetsch da hosting en l’internet;
+- b. il purschider è vegnì rendì attent a la violaziun dal dretg;
+- c. il servetsch da hosting en l’internet ha stgaffì in privel particular per talas violaziuns dal dretg, en spezial tras ina moda da funcziun u tras in’orientaziun economica che favurisescha violaziuns dal dretg.
 
-4 Il scumond da guntgida na po betg vegnir fatg valair envers quellas persunas che
+<sup>2</sup> Il purschider sto prender las mesiras che pon vegnir pretendidas dad el en reguard tecnic ed economic resguardond in privel da talas violaziuns dal dretg.
 
-guntgeschan mesiras tecnicas efficazias exclusivamain per in’utilisaziun permessa
-legalmain.
-Art. 39b
+# 4. titel Societads da gestiun
 
-Post d’observaziun per mesiras tecnicas
+## 1. chapitel Secturs da gestiun ch’èn suttamess a la surveglianza da la Confederaziun
 
-1 Il Cussegl federal installescha in post spezialisà che:
+###### Art. 40
 
-a.
+<sup>1</sup>
 
-observa las consequenzas da las mesiras tecnicas tenor l’artitgel 39a alinea 2
-per ils cunfins dal dretg d’autur ch’èn reglads en ils artitgels 19–28 e rapporta en chaussa;
+A la surveglianza da la Confederaziun èn suttamess:
 
-b.
+- a. la gestiun dals dretgs exclusivs per l’inscenaziun e per l’emissiun d’ovras da musica betg teatralas e per la producziun da portatuns u da videos da talas ovras;
+- a<sup>bis</sup>.[^46] il far valair dretgs exclusivs tenor ils artitgels 22, 22*a*−22*c* e 24*b*;
+- b.[^47] il far valair ils dretgs da bunificaziun tenor ils artitgels 13, 13*a*, 20, 24*c*, 35 e 35*a*.
 
-serva sco post da contact tranter ils circuls d’utilisaders e da consuments sco
-er ils applitgaders da mesiras tecnicas e promova soluziuns colleghialas.
+<sup>2</sup> Il Cussegl federal po suttametter ulteriurs secturs da gestiun a la surveglianza da la Confederaziun, sche l’interess public pretenda quai.
 
-2 Il Cussegl federal regla ils detagls da las incumbensas e da l’organisaziun dal post
+<sup>3</sup> La gestiun persunala dals dretgs exclusivs tenor l’alinea 1 litera a tras l’autur u tras ses ertavels n’è betg suttamessa a la surveglianza da la Confederaziun.
 
-spezialisà. Sche l’interess public che vegn protegì da las restricziuns dal dretg
-d’autur pretenda quai, po el prevair ch’il post spezialisà prendia mesiras.
+## 2. chapitel Permissiun
 
-37
+###### Art. 41 Princip
 
-16
+Tgi che gestiunescha dretgs ch’èn suttamess a la surveglianza da la Confederaziun dovra ina permissiun da l’Institut da proprietad intellectuala (IPI)[^48].
 
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
+###### Art. 42 Premissas
 
-Davart ils dretgs d’autur. L
+<sup>1</sup>
 
-Art. 39c
+Permissiuns survegnan mo societads da gestiun:
 
-231.1
+- a. ch’èn vegnids fundadas tenor dretg svizzer, che han lur sedia en Svizra e che mainan lur fatschentas da la Svizra anora;
+- b. che han sco intent principal la gestiun da dretgs d’autur u d’auters dretgs da protecziun parents;
+- c. ch’èn avertas per tut ils titulars da dretgs;
+- d. che concedan als auturs ed als artists interpretants in dretg da cundecisiun adequat;
+- e. che garanteschan l’observaziun da las prescripziuns legalas, particularmain sin fundament da lur statuts;
+- f. che laschan spetgar ina gestiun efficazia ed economica.
 
-Protecziun d’infurmaziuns per far valair dretgs
+<sup>2</sup> Per regla vegn concedida ina permissiun mintgamai mo ad ina societad per categoria d’ovras e per ils dretgs da protecziun parents.
 
-1 Infurmaziuns per far valair dretgs d’autur e dretgs da protecziun parents na dastgan
+###### Art. 43 Durada; publicaziun
 
-betg vegnir allontanadas u midadas.
-2 Protegidas èn infurmaziuns electronicas per identifitgar ovras ed auters objects
+<sup>1</sup> La permissiun vegn concedida per 5 onns; ella po mintgamai vegnir prolungada per 5 ulteriurs onns.
 
-protegids ubain infurmaziuns davart modalitads e cundiziuns d’utilisaziun sco cifras
-u codes che represchentan talas infurmaziuns, sch’in tal element d’infurmaziun:
-a.
+<sup>2</sup> La concessiun, la prolungaziun, la midada, la privaziun e la nunprolungaziun da la permissiun vegnan publitgadas.
 
-è fixà vi d’in portatun, vi d’in video u vi d’in purtader da datas; u
+## 2a. chapitel[^49] Licenzas collectivas extendidas
 
-b.
+###### Art. 43a
 
-cumpara en connex cun ina reproducziun incorporala d’ina ovra u d’in auter
-object protegì.
+<sup>1</sup>
 
-3 Ovras u auters objects protegids, dals quals èn vegnidas allontanadas u midadas
+Per utilisar in dumber pli grond d’ovras publitgadas e da prestaziuns protegidas po ina societad da gestiun exercitar ils dretgs exclusivs er per titulars da dretgs ch’ella na represchenta betg, en cas ch’ella n’è betg suttamessa a l’obligaziun da permissiun tenor l’artitgel 41 per gestiunar quests dretgs, uschenavant che las suandantas premissas èn ademplidas:
 
-infurmaziuns per far valair dretgs d’autur e dretgs da protecziun parents, na dastgan
-betg vegnir reproducids, importads, offrids, vendids u derasads autramain, emess,
-laschads percepir u rendids accessibels en questa furma.
+- a. l’utilisaziun licenziada na pregiuditgescha betg la gestiun normala d’ovras e da prestaziuns protegidas;
+- b. en il champ d’applicaziun da la licenza represchenta la societad da gestiun in dumber relevant da titulars da dretgs.
 
-4. titel
-Societads da gestiun
-1. chapitel
-Secturs da gestiun ch’èn suttamess a la surveglianza da la
-Confederaziun
-Art. 40
-1 A la surveglianza da la Confederaziun èn suttamess:
+<sup>2</sup> Ovras che sa chattan en inventaris da bibliotecas, d’archivs u d’autras instituziuns da memoria publicas u accessiblas a la publicitad valan sco publitgadas en il senn da l’alinea 1.
 
-a.
+<sup>3</sup> Las societads da gestiun rendan enconuschent en moda adequata las licenzas collectivas extendidas avant lur entrada en vigur, en spezial cun publitgar quellas en in lieu facilmain accessibel e chattabel.
 
-la gestiun dals dretgs exclusivs per l’inscenaziun e per l’emissiun d’ovras da
-musica betg teatralas e per la producziun da portatuns u da videos da talas
-ovras;
+<sup>4</sup> Ils titulars da dretgs ed ils titulars d’ina licenza exclusiva pon pretender che la societad da gestiun, che conceda ina licenza collectiva extendida, excludia lur dretgs d’ina tscherta licenza collectiva; l’applitgabladad da questa licenza collectiva sin las ovras u sin las prestaziuns protegidas respectivas finescha cun l’entrada da la decleraziun d’exclusiun.
 
-abis.38 il far valair dretgs exclusivs tenor ils artitgels 22, 22a22c e 24b;
-b.39 il far valair ils dretgs da bunificaziun tenor ils artitgels 13, 20, 24c e 35 da
-questa lescha.
-2 Il Cussegl federal po suttametter ulteriurs secturs da gestiun a la surveglianza da la
+<sup>5</sup> Per las licenzas collectivas extendidas n’èn applitgablas ni las prescripziuns davart las tariffas (art. 46 e 47) ni las prescripziuns davart la surveglianza da las tariffas (art. 55–60); percunter ston retgavs da questas gestiuns vegnir repartids tenor ils princips da l’artitgel 49. La gestiun sin basa da quest artitgel è suttamessa a l’obligaziun da dar infurmaziuns e da render quint (art. 50) ed a la surveglianza da la gestiun (art. 52–54).
 
-Confederaziun, sche l’interess public pretenda quai.
-3 La gestiun persunala dals dretgs exclusivs tenor l’alinea 1 litera a tras l’autur u tras
+## 3. chapitel Obligaziuns da las societads da gestiun
 
-ses ertavels n’è betg suttamessa a la surveglianza da la Confederaziun.
+###### Art. 44 Obligaziun da gestiun
 
-38
-39
+Las societads da gestiun èn obligadas envers ils titulars dals dretgs da far valair ils dretgs che tutgan a lur champ d’activitad.
 
-Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
-Versiun tenor la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
+###### Art. 45 Princips da la gestiun
 
-17
+<sup>1</sup> Las societads da gestiun ston manar lur fatschentas tenor ils princips d’ina administraziun ordinada ed economica.
 
-231.1
+<sup>2</sup> Ellas ston procurar che la gestiun haja lieu tenor reglas fixas e tenor il princip dal tractament egual.
 
-Dretg d’autur
+<sup>3</sup> Ellas na dastgan betg prender en mira in agen gudogn.
 
-2. chapitel
+<sup>4</sup> Sche pussaivel fan ellas contracts da reciprocadad cun societads da gestiun da l’exteriur.
 
-Permissiun
+###### Art. 46 Obligaziun d’applitgar ina tariffa
 
-Art. 41
+<sup>1</sup> Las societads da gestiun fixeschan tariffas per cuvrir las bunificaziuns ch’ellas pretendan.
 
-Princip
+<sup>2</sup> Ellas contracteschan davart la concepziun da las singulas tariffas cun las associaziuns che represchentan ils utilisaders.
 
-Tgi che gestiunescha dretgs ch’èn suttamess a la surveglianza da la Confederaziun
-dovra ina permissiun da l’Institut da proprietad intellectuala (IPI)40.
-Art. 42
+<sup>3</sup> Ellas suttamettan las tariffas a la Cumissiun arbitradra (art. 55) per l’approvaziun e publitgeschan las tariffas approvadas.
 
-Premissas
+###### Art. 47 Tariffa cuminaivla
 
-1 Permissiuns survegnan mo societads da gestiun:
+<sup>1</sup> Sche pliras societads da gestiun èn activas en il medem sectur d’utilisaziun, fixeschan ellas ina tariffa cuminaivla tenor princips unitars per mintga utilisaziun d’ovras u da preschentaziuns e designeschan ina dad ellas sco post d’incassament cuminaivel.
 
-a.
+<sup>2</sup> Il Cussegl federal po decretar ulteriuras prescripziuns concernent lur collavuraziun.
 
-ch’èn vegnids fundadas tenor dretg svizzer, che han lur sedia en Svizra e che
-mainan lur fatschentas da la Svizra anora;
+###### Art. 48 Basas da la repartiziun
 
-b.
+<sup>1</sup> Las societads da gestiun èn obligadas da fixar in reglament da repartiziun e da suttametter quel al IPI per l’approvaziun.[^50]
 
-che han sco intent principal la gestiun da dretgs d’autur u d’auters dretgs da
-protecziun parents;
+<sup>2</sup> Cun il consentiment da l’organ suprem da la societad pon parts dal retgav da gestiun vegnir duvradas per il provediment social e per ina promoziun adequata da la cultura.
 
-c.
+###### Art. 49 Repartiziun dal retgav da gestiun
 
-ch’èn avertas per tut ils titulars da dretgs;
+<sup>1</sup> Las societads da gestiun ston reparter il retgav da gestiun a norma dal retgav da las singulas ovras e preschentaziuns. Ellas ston far tut ils sforzs pretendibels per eruir las persunas autorisadas.
 
-d.
+<sup>2</sup> Sche questa repartiziun è colliada cun custs insupportabels, dastgan las societads da gestiun stimar la dimensiun dal retgav; las stimaziuns ston sa basar sin aspects controllabels ed adequats.
 
-che concedan als auturs ed als artists interpretants in dretg da cundecisiun
-adequat;
+<sup>3</sup> Il retgav sto vegnir repartì tranter ils titulars oriunds dal dretg ed autras persunas autorisadas uschia, ch’i resta per regla ina part adequata als auturs ed als artists interpretants. In’autra repartiziun è admessa, sch’ils custs fissan insupportabels.
 
-e.
+<sup>4</sup> Il reglament da repartiziun n’annullescha betg cunvegnas contractualas dals titulars oriunds dal dretg cun terzs.
 
-che garanteschan l’observaziun da las prescripziuns legalas, particularmain
-sin fundament da lur statuts;
+###### Art. 50 Obligaziun da dar infurmaziuns e da render quint
 
-f.
+Las societads da gestiun ston dar al IPI[^51] tut las infurmaziuns e metter a disposiziun tut ils documents ch’èn necessaris per exequir la surveglianza sco er preschentar mintga onn in rapport da gestiun davart lur activitads.
 
-che laschan spetgar ina gestiun efficazia ed economica.
+## 4. chapitel Obligaziun da dar infurmaziuns a las societads da gestiun
 
-2 Per regla vegn concedida ina permissiun mintgamai mo ad ina societad per cate-
+###### Art. 51
 
-goria d’ovras e per ils dretgs da protecziun parents.
-Art. 43
+<sup>1</sup> Sch’igl è pretendibel, ston ils utilisaders d’ovras dar a las societads da gestiun – en ina furma che correspunda al stadi da la tecnica e che permetta d’elavurar automaticamain las datas – tut las infurmaziuns che quellas dovran per concepir e per applitgar las tariffas sco er per reparter il retgav.[^52]
 
-Durada; publicaziun
+<sup>1bis</sup> Las societads da gestiun èn autorisadas da barattar ina cun l’autra las infurmaziuns ch’ellas han survegnì tenor quest artitgel, uschenavant che quai è necessari per exequir lur activitad.[^53]
 
-1 La permissiun vegn concedida per 5 onns; ella po mintgamai vegnir prolungada per
+<sup>2</sup> Las societads da gestiun èn obligadas da mantegnair secrets da fatschenta.
 
-5 ulteriurs onns.
-2 La concessiun, la prolungaziun, la midada, la privaziun e la nunprolungaziun da la
+## 5. chapitel Surveglianza da las societads da gestiun
 
-permissiun vegnan publitgadas.
+### 1. secziun Surveglianza da la gestiun
 
-3. chapitel
+###### Art. 52[^54] Autoritad da surveglianza
 
-Obligaziuns da las societads da gestiun
+Il IPI surveglia las societads da gestiun.
 
-Art. 44
+###### Art. 53 Dimensiun da la surveglianza
 
-Obligaziun da gestiun
+<sup>1</sup> Il IPI surveglia la gestiun da las societads da gestiun e procura che quellas adempleschian lur obligaziuns. Ella examinescha ed approvescha il rapport da gestiun.
 
-Las societads da gestiun èn obligadas envers ils titulars dals dretgs da far valair ils
-dretgs che tutgan a lur champ d’activitad.
+<sup>2</sup> Ella po decretar directivas davart l’obligaziun da dar infurmaziuns (art. 50).
 
-40
+<sup>3</sup> Per exequir ses dretgs po ella er consultar incumbensads che n’appartegnan betg a l’administraziun federala; quels èn suttamess a l’obligaziun da discreziun.
 
-18
+###### Art. 54 Mesiras en cas da violaziun da las obligaziuns
 
-Expressiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533). Questa midada è vegnida resguardada
-en l’entir text.
+<sup>1</sup> Sch’ina societad da gestiun n’ademplescha betg sias obligaziuns, fixescha il IPI in termin adequat per restabilir il stadi legal; sch’il termin na vegn betg observà, prenda el las mesiras necessarias.
 
-Davart ils dretgs d’autur. L
+<sup>2</sup> Sch’ina disposiziun na vegn betg exequida, po il IPI restrenscher u retrair la permissiun, suenter ina smanatscha correspundenta.
 
-Art. 45
+<sup>3</sup> Il IPI po publitgar sin donn e cust da la societad da gestiun disposiziuns ch’èn entradas en vigur.
 
-231.1
+### 2. secziun Surveglianza da las tariffas
 
-Princips da la gestiun
+###### Art. 55 Cumissiun arbitradra federala per la gestiun da dretgs d’autur e da dretgs parents
 
-1 Las societads da gestiun ston manar lur fatschentas tenor ils princips d’ina admini-
+<sup>1</sup> La Cumissiun arbitradra federala per la gestiun da dretgs d’autur e da dretgs parents (Cumissiun arbitradra) è cumpetenta per approvar las tariffas da las societads da gestiun (art. 46).
 
-straziun ordinada ed economica.
-2 Ellas ston procurar che la gestiun haja lieu tenor reglas fixas e tenor il princip dal
+<sup>2</sup> Il Cussegl federal elegia ils commembers. El regla l’organisaziun e la procedura da la Cumissiun arbitradra en il rom da la Lescha federala dals 20 da december 1968[^55] davart la procedura administrativa.
 
-tractament egual.
-3 Ellas na dastgan betg prender en mira in agen gudogn.
-4 Sche pussaivel fan ellas contracts da reciprocadad cun societads da gestiun da
+<sup>3</sup> La Cumissiun arbitradra n’accepta naginas directivas per prender sias decisiuns; il persunal dal secretariat da la cumissiun è suttamess per questa activitad al president da la cumissiun.
 
-l’exteriur.
-Art. 46
+###### Art. 56 Cumposiziun da la Cumissiun arbitradra
 
-Obligaziun d’applitgar ina tariffa
+<sup>1</sup> La Cumissiun arbitradra consista dal president, da dus commembers assessurs, da dus substituts sco er d’ulteriurs commembers.
 
-1 Las societads da gestiun fixeschan tariffas per cuvrir las bunificaziuns ch’ellas
+<sup>2</sup> Ils ulteriurs commembers vegnan proponids da las societads da gestiun e da las associaziuns che represchentan ils utilisaders d’ovras e da preschentaziuns.
 
-pretendan.
-2 Ellas contracteschan davart la concepziun da las singulas tariffas cun las associa-
+###### Art. 57 Cumposiziun per prender decisiuns
 
-ziuns che represchentan ils utilisaders.
-3 Ellas suttamettan las tariffas a la Cumissiun arbitradra (art. 55) per l’approvaziun e
+<sup>1</sup> La Cumissiun arbitradra decida cun tschintg commembers: il president, dus commembers assessurs e dus ulteriurs commembers.
 
-publitgeschan las tariffas approvadas.
-Art. 47
+<sup>2</sup> Il president designescha per mintga fatschenta ils dus ulteriurs commembers che ston esser cumpetents en chaussa. El sto resguardar mintgamai in commember elegì sin proposta da las societads da gestiun ed in commember elegì sin proposta da las associaziuns d’utilisaders.
 
-Tariffa cuminaivla
+<sup>3</sup> L’appartegnientscha d’in commember cumpetent ad ina societad da gestiun u ad in’associaziun d’utilisaders n’è per sai betg in motiv da recusaziun.
 
-1 Sche pliras societads da gestiun èn activas en il medem sectur d’utilisaziun, fi-
+###### Art. 58 Surveglianza administrativa
 
-xeschan ellas ina tariffa cuminaivla tenor princips unitars per mintga utilisaziun
-d’ovras u da preschentaziuns e designeschan ina dad ellas sco post d’incassament
-cuminaivel.
-2 Il Cussegl federal po decretar ulteriuras prescripziuns concernent lur collavuraziun.
+<sup>1</sup> Il Departament federal da giustia e polizia è l’autoritad da surveglianza administrativa da la Cumissiun arbitradra.
 
-Art. 48
+<sup>2</sup> La Cumissiun arbitradra suttametta mintga onn in rapport da gestiun al departament.
 
-Basas da la repartiziun
+###### Art. 59 Approvaziun da las tariffas
 
-1 Las societads da gestiun èn obligadas da fixar in reglament da repartiziun e da
+<sup>1</sup> La Cumissiun arbitradra approvescha ina tariffa ch’è vegnida suttamessa ad ella, sche la structura e las singulas disposiziuns èn cunvegnentas.
 
-suttametter quel a l’autoritad da surveglianza (art. 52 al. 1) per l’approvaziun.
-2 Cun il consentiment da l’organ suprem da la societad pon parts dal retgav da
+<sup>2</sup> Suenter avair tadlà las societads da gestiun e las associaziuns d’utilisaders ch’èn participadas a la procedura (art. 46 al. 2) po ella far midadas.
 
-gestiun vegnir duvradas per il provediment social e per ina promoziun adequata da la
-cultura.
-Art. 49
+<sup>3</sup> Las tariffas approvadas cun vigur legala èn liantas per las dretgiras.
 
-Repartiziun dal retgav da gestiun
+###### Art. 60 Princip da la commensurabladad
 
-1 Las societads da gestiun ston reparter il retgav da gestiun a norma dal retgav da las
+<sup>1</sup>
 
-singulas ovras e preschentaziuns. Ellas ston far tut ils sforzs pretendibels per eruir
-las persunas autorisadas.
-2 Sche questa repartiziun è colliada cun custs insupportabels, dastgan las societads
+Per fixar la bunificaziun ston vegnir resguardads:
 
-da gestiun stimar la dimensiun dal retgav; las stimaziuns ston sa basar sin aspects
-controllabels ed adequats.
+- a. il gudogn che resulta da l’utilisaziun da l’ovra, da la preschentaziun, dal portatun, dal video ubain da l’emissiun u – subsidiarmain – ils custs ch’èn colliads cun l’utilisaziun;
+- b. il tip ed il dumber da las ovras, da las preschentaziuns, dals portatuns, dals videos ubain da las emissiuns utilisadas;
+- c. la relaziun d’ovras, da preschentaziuns, da portatuns, da videos ubain d’emissiuns protegidas envers ovras, preschentaziuns, portatuns, videos ubain emissiuns betg protegidas sco er envers autras prestaziuns.
 
-19
+<sup>2</sup> La bunificaziun importa per regla maximalmain 10 pertschient dal gudogn u dals custs d’utilisaziun per ils dretgs d’autur e maximalmain 3 pertschient per ils dretgs da protecziun parents; ella sto dentant vegnir fixada uschia, che las persunas autorisadas survegnan ina indemnisaziun commensurada en cas d’ina gestiun economica.
 
-231.1
+<sup>3</sup> Las utilisaziuns d’ovras tenor l’artitgel 19 alinea 1 litera b ston vegnir suttamessas a tariffas preferenzialas.
 
-Dretg d’autur
+<sup>4</sup> La locaziun d’exemplars da l’ovra tenor l’artitgel 13 tras bibliotecas publicas u accessiblas a la publicitad sto vegnir suttamessa a tariffas preferenzialas, per che questas instituziuns possian ademplir lur incarica d’intermediar e da derasar savida.[^56]
 
-3 Il retgav sto vegnir repartì tranter ils titulars oriunds dal dretg ed autras persunas
-autorisadas uschia, ch’i resta per regla ina part adequata als auturs ed als artists
-interpretants. In’autra repartiziun è admessa, sch’ils custs fissan insupportabels.
-4 Il reglament da repartiziun n’annullescha betg cunvegnas contractualas dals titulars
-oriunds dal dretg cun terzs.
+# 5. titel Protecziun giuridica
 
-Art. 50
+## 1. chapitel Protecziun civila
 
-Obligaziun da dar infurmaziuns e da render quint
+###### Art. 61 Plant da constataziun
 
-Las societads da gestiun ston dar a l’autoritad da surveglianza tut las infurmaziuns e
-metter a disposiziun tut ils documents ch’èn necessaris per exequir la surveglianza
-sco er preschentar mintga onn in rapport da gestiun davart lur activitads.
+Tgi che cumprova in interess legitim, po purtar plant per laschar constatar, sch’in dretg u ina relaziun giuridica tenor questa lescha è avant maun u betg.
 
-4. chapitel
+###### Art. 62 Plants da prestaziun
 
-Obligaziun da dar infurmaziuns a las societads da gestiun
+<sup>1</sup>
 
-Art. 51
-1 Sch’igl è pretendibel, ston ils utilisaders d’ovras dar a las societads da gestiun tut
+Tgi che vegn violà u periclità en ses dretgs d’autur u en ses dretgs da protecziun parents, po pretender da la dretgira:
 
-las infurmaziuns che quellas dovran per concepir e per applitgar las tariffas sco er
-per reparter il retgav.
-2 Las societads da gestiun èn obligadas da mantegnair secrets da fatschenta.
+- a. da scumandar ina violaziun smanatschanta;
+- b. d’eliminar ina violaziun existenta;
+- c.[^57] d’obligar la partida accusada d’inditgar la derivanza e la quantitad dals objects ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina surdada a cumpraders commerzials.
 
-5. chapitel
-1. secziun
+<sup>1bis</sup> Ina periclitaziun da dretgs d’autur u da dretgs da protecziun parents è avant maun en spezial en cas d’acziuns tenor ils artitgels 39*a* alineas 1 e 3, 39*c* alineas 1 e 3 sco er en cas da violaziun da las obligaziuns tenor l’artitgel 39*d*.[^58]
 
-Surveglianza da las societads da gestiun
-Surveglianza da la gestiun
+<sup>2</sup> Resalvads restan ils plants a norma dal Dretg d’obligaziuns[^59] sin indemnisaziun dal donn, sin satisfacziun sco er sin consegna d’in gudogn tenor las disposiziuns davart la gestiun senza mandat.
 
-Art. 52
+<sup>3</sup> Tgi che dispona d’ina licenza exclusiva, po sez purtar plant, nun che quai saja vegnì exclus explicitamain en il contract da licenza. Tut ils titulars da licenzas pon sa participar ad in plant da violaziun per far valair lur agen donn.[^60]
 
-Autoritad da surveglianza
+###### Art. 63 Confiscaziun en la procedura civila
 
-1 Il IPI (autoritad da surveglianza) surveglia las societads da gestiun.
-2 …41
+<sup>1</sup> La dretgira po ordinar la confiscaziun e la gestiun u la destrucziun dals objects producids en moda illegala ubain dals indrizs, apparats ed ulteriurs meds che servan principalmain a lur producziun.[^61]
 
-Art. 53
+<sup>2</sup> Exceptadas èn ovras architectonicas gia realisadas.
 
-Dimensiun da la surveglianza
+###### Art. 64[^62]
 
-1 L’autoritad da surveglianza surveglia la gestiun da las societads da gestiun e pro-
+###### Art. 65[^63] Mesiras preventivas
 
-cura che quellas adempleschian lur obligaziuns. Ella examinescha ed approvescha il
-rapport da gestiun.
-2 Ella po decretar directivas davart l’obligaziun da dar infurmaziuns (art. 50).
-3 Per exequir ses dretgs po ella er consultar incumbensads che n’appartegnan betg a
+Tgi che dumonda l’ordinaziun da mesiras preventivas po pretender en spezial che la dretgira ordineschia mesiras:
 
-l’administraziun federala; quels èn suttamess a l’obligaziun da discreziun.
+- a. per segirar las cumprovas;
+- b. per eruir la derivanza d’objects producids u mess en circulaziun en moda illegala;
+- c. per mantegnair il stadi existent; u
+- d. per exequir da maniera provisorica pretensiuns d’omissiun e d’eliminaziun.
 
-41
+###### Art. 66 Publicaziun da la sentenzia
 
-20
+Sin dumonda da la partida che ha gudagnà po la dretgira ordinar che la sentenzia vegnia publitgada sin donn e cust da l’autra partida. La dretgira fixescha la moda e la dimensiun da la publicaziun.
 
-Abolì tras la cifra I da la LF dals 5 d’oct. 2007, cun effect dapi il 1. da fan. 2008
-(AS 2008 2421; BBl 2006 3389).
+###### Art. 66a[^64] Communicaziun da sentenzias
 
-Davart ils dretgs d’autur. L
+Las dretgiras tramettan gratuitamain al IPI ina copia cumpletta da sentenzias cun vigur legala.
 
-Art. 54
+## 2. chapitel Disposiziuns penalas
 
-231.1
+###### Art. 67 Violaziun dals dretgs d’autur
 
-Mesiras en cas da violaziun da las obligaziuns
+<sup>1</sup>
 
-1 Sch’ina societad da gestiun n’ademplescha betg sias obligaziuns, fixescha l’auto-
+Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in chasti da detenziun fin ad 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain e senza dretg il suandant:[^65]
 
-ritad da surveglianza in termin adequat per restabilir il stadi legal; sch’il termin na
-vegn betg observà, prenda ella las mesiras necessarias.
-2 Sch’ina disposiziun na vegn betg exequida, po l’autoritad da surveglianza restrenscher u retrair la permissiun, suenter ina smanatscha correspundenta.
-3 L’autoritad da surveglianza po publitgar sin donn e cust da la societad da gestiun
+- a. utilisescha in’ovra sut ina faussa designaziun u sut ina designaziun differenta da quella che l’autur ha fixà;
+- b. publitgescha in’ovra;
+- c. mida in’ovra;
+- d. utilisescha in’ovra per crear in’ovra da segund maun;
+- e. producescha en ina moda u l’autra exemplars d’ina ovra;
+- f. offra, venda u derasa autramain exemplars d’ina ovra;
+- g. recitescha, inscenescha u preschenta directamain u cun meds d’ina moda u l’autra in’ovra u lascha percepir in’ovra en in auter lieu;
+- g<sup>bis</sup>.[^66] renda accessibla in’ovra cun meds d’ina moda u l’autra uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna;
+- h. emetta in’ovra via radio, via televisiun u via meds sumegliants, er via conducts, u retransmetta in’ovra gia emessa cun agid d’indrizs tecnics, dals quals il purtader n’è betg l’interpresa d’emissiun oriunda;
+- i.[^67] lascha percepir in’ovra ch’è vegnida rendida accessibla, emessa u retransmessa;
+- k.[^68] refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals objects ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina surdada a cumpraders commerzials;
+- l. affitta in program da computer.
 
-disposiziuns ch’èn entradas en vigur.
+<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun fin a 5 onns u in chasti pecuniar. Cun il chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.[^69]
 
-2. secziun
+###### Art. 68 Omissiun da l’indicaziun da la funtauna
 
-Surveglianza da las tariffas
+Tgi che tralascha intenziunadamain d’inditgar la funtauna utilisada e – sche quel vegn numnà en la funtauna – l’autur en ils cas previs da la lescha (art. 25 e 28), vegn chastià cun ina multa sin dumonda da la persuna ch’è vegnida violada en ses dretgs.
 
-Art. 55
+###### Art. 69 Violaziun da dretgs da protecziun parents
 
-Cumissiun arbitradra federala per la gestiun da dretgs d’autur e da
-dretgs parents
+<sup>1</sup>
 
-1 La Cumissiun arbitradra federala per la gestiun da dretgs d’autur e da dretgs parents
+Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in chasti da detenziun fin ad 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain e senza dretg il suandant:[^70]
 
-(Cumissiun arbitradra) è cumpetenta per approvar las tariffas da las societads da
-gestiun (art. 46).
-2 Il Cussegl federal elegia ils commembers. El regla l’organisaziun e la procedura da
+- a. emetta ina preschentaziun d’ina ovra via radio, via televisiun u via proceduras sumegliantas, er via conducts;
+- b. registrescha ina preschentaziun d’ina ovra sin portatuns, sin videos u sin purtaders da datas;
+- c. offra, venda u derasa autramain copias d’ina preschentaziun d’ina ovra;
+- d. retransmetta ina preschentaziun d’ina ovra gia emessa cun agid d’indrizs tecnics, dals quals il purtader n’è betg l’interpresa d’emissiun oriunda;
+- e.[^71] lascha percepir ina preschentaziun d’ina ovra ch’è vegnida rendida accessibla, emessa u retransmessa;
+- e<sup>bis</sup>.[^72] utilisescha ina preschentaziun d’ina ovra sut in fauss num d’artist u sut in num d’artist different da quel che l’artist interpretant ha fixà;
+- e<sup>ter</sup>.[^73] renda accessibel ina preschentaziun d’ina ovra, in portatun, in video u in’emissiun cun meds d’ina moda u l’autra uschia, che persunas han access a quella u a quel en lieus ed ad uras da lur tscherna;
+- f. reproducescha in portatun u in video, offra, venda u derasa autramain ils exemplars reproducids;
+- g. retransmetta in’emissiun;
+- h. registrescha in’emissiun sin portatuns, sin videos u sin purtaders da datas;
+- i. reproducescha in’emissiun registrada sin portatuns, sin videos u sin purtaders da datas u derasa tals exemplars reproducids;
+- k.[^74] refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals purtaders d’ina prestaziun protegida tenor ils artitgels 33, 36 u 37 ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina surdada a cumpraders commerzials.
 
-la Cumissiun arbitradra en il rom da la Lescha federala dals 20 da december 196842
-davart la procedura administrativa.
-3 La Cumissiun arbitradra n’accepta naginas directivas per prender sias decisiuns; il
+<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun fin a 5 onns u in chasti pecuniar. Cun il chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.[^75]
 
-persunal dal secretariat da la cumissiun è suttamess per questa activitad al president
-da la cumissiun.
-Art. 56
+###### Art. 69a[^76] Violaziun da la protecziun da mesiras tecnicas e d’infurmaziuns per far valair dretgs
 
-Cumposiziun da la Cumissiun arbitradra
+<sup>1</sup>
 
-1 La Cumissiun arbitradra consista dal president, da dus commembers assessurs, da
+Sin dumonda da la persuna ch’è vegnida violada en sia protecziun vegn chastià cun ina multa, tgi che fa intenziunadamain e senza dretg il suandant:
 
-dus substituts sco er d’ulteriurs commembers.
-2 Ils ulteriurs commembers vegnan proponids da las societads da gestiun e da las
+- a. guntgescha mesiras tecnicas efficazias tenor l’artitgel 39*a* alinea 2 cun l’intenziun d’utilisar ovras u auters objects protegids en moda legalmain scumandada;
+- b.
+  fabritgescha, importa, offra, venda u derasa autramain, affitta, surlascha per il diever, fa reclama u posseda per intents da gudogn indrizs, products u parts integralas ubain furnescha servetschs che:
+  - 1. èn l’object d’ina promoziun da vendita, d’ina reclama u d’ina commerzialisaziun cun l’intent da guntgir mesiras tecnicas efficazias,
+  - 2. han – abstrahà da guntgir mesiras tecnicas efficazias – mo in intent u in niz economic limità, u
+  - 3. vegnan sviluppads, fabritgads, adattads u furnids principalmain per pussibilitar u per facilitar da guntgir mesiras tecnicas efficazias;
+- c. allontanescha u mida infurmaziuns electronicas per far valair dretgs d’autur u dretgs da protecziun parents tenor l’artitgel 39*c* alinea 2;
+- d. reproducescha, importa, offra, venda u derasa autramain, emetta, lascha percepir u renda accessibels ovras u auters objects protegids, dals quals èn vegnidas allontanadas u midadas infurmaziuns per far valair dretgs tenor l’artitgel 39*c* alinea 2.
 
-associaziuns che represchentan ils utilisaders d’ovras e da preschentaziuns.
-Art. 57
+<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun fin ad 1 onn u in chasti pecuniar.
 
-Cumposiziun per prender decisiuns
+<sup>3</sup> Acziuns tenor l’alinea 1 literas c e d èn mo chastiablas, sch’ellas vegnan commessas d’ina persuna che sa u sto savair tenor las circumstanzas ch’ella incitescha, pussibilitescha, facilitescha u dissimulescha qua tras la violaziun d’in dretg d’autur u d’in dretg da protecziun parent.
 
-1 La Cumissiun arbitradra decida cun tschintg commembers: il president, dus com-
+###### Art. 70[^77] Far valair dretgs en moda scumandada
 
-members assessurs e dus ulteriurs commembers.
-2 Il president designescha per mintga fatschenta ils dus ulteriurs commembers che
+Tgi che fa valair senza la permissiun necessaria (art. 41) dretgs d’autur u dretgs da protecziun parents, dals quals la gestiun è suttamessa a la surveglianza da la Confederaziun (art. 40), vegn chastià cun multa.
 
-ston esser cumpetents en chaussa. El sto resguardar mintgamai in commember elegì
-sin proposta da las societads da gestiun ed in commember elegì sin proposta da las
-associaziuns d’utilisaders.
-3 L’appartegnientscha d’in commember cumpetent ad ina societad da gestiun u ad
+###### Art. 71 Cuntravenziuns commessas en interpresas
 
-in’associaziun d’utilisaders n’è per sai betg in motiv da recusaziun.
-42
+Per cuntravenziuns commessas en interpresas, tras incumbensads e tras sumegliants èn applitgabels ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^78] davart il dretg penal administrativ.
 
-SR 172.021
+###### Art. 72[^79] Confiscaziun en la procedura penala
 
-21
+Ovras architectonicas gia realisadas na pon betg vegnir confiscadas tenor l’artitgel 69 dal Cudesch penal svizzer[^80].
 
-231.1
+###### Art. 73 Persecuziun penala
 
-Dretg d’autur
+<sup>1</sup> La persecuziun penala è chaussa dals chantuns.
 
-Art. 58
+<sup>2</sup> Cuntravenziuns tenor l’artitgel 70 vegnan persequitadas e giuditgadas dal IPI tenor la Lescha federala dals 22 da mars 1974[^81] davart il dretg penal administrativ.
 
-Surveglianza administrativa
+## 3. chapitel[^82] Recurs tar il Tribunal administrativ federal
 
-1 Il Departament federal da giustia e polizia è l’autoritad da surveglianza administra-
+###### Art. 74
 
-tiva da la Cumissiun arbitradra.
-2 La Cumissiun arbitradra suttametta mintga onn in rapport da gestiun al departa-
+<sup>1</sup> Cunter las disposiziuns dal IPI e da la Cumissiun arbitradra poi vegnir fatg recurs tar il Tribunal administrativ federal.
 
-ment.
-Art. 59
+<sup>2</sup>
 
-Approvaziun da las tariffas
+La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor la Lescha federala dals 17 da zercladur 2005[^83] davart il Tribunal administrativ federal e tenor la Lescha federala dals 20 da december 1968[^84] davart la procedura administrativa (LFPA). Resalvadas restan las suandantas excepziuns:
 
-1 La Cumissiun arbitradra approvescha ina tariffa ch’è vegnida suttamessa ad ella,
+- a. recurs cunter disposiziuns da la Cumissiun arbitradra n’han nagin effect suspensiv; ina concessiun da l’effect suspensiv en il cas singul è exclusa;
+- b. l’artitgel 53 LFPA n’è betg applitgabel;
+- c. per inoltrar ina consultaziun fixescha il Tribunal administrativ federal in termin da maximalmain 30 dis; quest termin na po betg vegnir prolungà;
+- d. in’ulteriura correspundenza tenor l’artitgel 57 alinea 2 LFPA n’ha per regla betg lieu.[^85]
 
-sche la structura e las singulas disposiziuns èn cunvegnentas.
-2 Suenter avair tadlà las societads da gestiun e las associaziuns d’utilisaders ch’èn
+## 4. chapitel Agid da l’Administraziun federala da duana[^86]
 
-participadas a la procedura (art. 46 al. 2) po ella far midadas.
-3 Las tariffas approvadas cun vigur legala èn liantas per las dretgiras.
+###### Art. 75[^87] Denunzia da rauba suspectusa
 
-Art. 60
+<sup>1</sup> L’Administraziun federala da duana (AFD) è autorisada d’infurmar ils titulars dals dretgs d’autur u dals dretgs da protecziun parents sco er las societads da gestiun admessas, sch’igl exista in suspect d’in import, export u transit imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents.[^88]
 
-Princip da la commensurabladad
+<sup>2</sup> En quest cas è la AFD[^89] autorisada da retegnair la rauba durant 3 dis da lavur, per che las persunas autorisadas possian far ina dumonda tenor l’artitgel 76 alinea 1.
 
-1 Per fixar la bunificaziun ston vegnir resguardads:
+###### Art. 76 Dumonda d’agid
 
-a.
+<sup>1</sup> Sche titulars da dretgs d’autur u da dretgs da protecziun parents respectivamain titulars da licenzas cun dretg da purtar plant u ina societad da gestiun admessa han indizis concrets per in apport imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, en il territori da duana svizzer u or dal territori da duana svizzer, pon els pretender en scrit tar la AFD da refusar da dar liber la rauba.[^90]
 
-il gudogn che resulta da l’utilisaziun da l’ovra, da la preschentaziun, dal portatun, dal video ubain da l’emissiun u – subsidiarmain – ils custs ch’èn colliads cun l’utilisaziun;
+<sup>2</sup> Ils petents ston furnir a la AFD tut las indicaziuns utilas e disponiblas che quella dovra per pudair decider davart la dumonda. Els la surdattan en spezial ina descripziun exacta da la rauba.
 
-b.
+<sup>3</sup> La AFD decida definitivamain davart la dumonda. Ella po incassar ina taxa per cuvrir ils custs administrativs.[^91]
 
-il tip ed il dumber da las ovras, da las preschentaziuns, dals portatuns, dals
-videos ubain da las emissiuns utilisadas;
+###### Art. 77[^92] Retenziun da rauba
 
-c.
+<sup>1</sup> Sche la AFD ha – sin basa d’ina dumonda tenor l’artitgel 76 alinea 1 – in suspect motivà che l’apport da rauba en il territori da duana svizzer u or dal territori da duana svizzer cuntrafetschia a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, communitgescha ella quai d’ina vart al petent e da l’autra vart al declerant, al possessur u al proprietari da la rauba.[^93]
 
-la relaziun d’ovras, da preschentaziuns, da portatuns, da videos ubain d’emissiuns protegidas envers ovras, preschentaziuns, portatuns, videos ubain
-emissiuns betg protegidas sco er envers autras prestaziuns.
+<sup>2</sup> La AFD retegna la rauba fin maximalmain 10 dis da lavur a partir dal mument da la communicaziun tenor l’alinea 1, per ch’il petent possia effectuar mesiras preventivas.
 
-2 La bunificaziun importa per regla maximalmain 10 pertschient dal gudogn u dals
+<sup>3</sup> En cas motivads po ella retegnair la rauba durant maximalmain 10 ulteriurs dis da lavur.
 
-custs d’utilisaziun per ils dretgs d’autur e maximalmain 3 pertschient per ils dretgs
-da protecziun parents; ella sto dentant vegnir fixada uschia, che las persunas autorisadas survegnan ina indemnisaziun commensurada en cas d’ina gestiun economica.
-3 Las utilisaziuns d’ovras tenor l’artitgel 19 alinea 1 litera b ston vegnir suttamessas
+###### Art. 77a[^94] Emprovas u musters
 
-a tariffas preferenzialas.
+<sup>1</sup> Durant che la rauba vegn retegnida, è la AFD autorisada da surdar u da trametter al petent sin dumonda emprovas u musters per l’examinaziun u d’al permetter d’inspectar la rauba retegnida.
 
-5. titel
-1. chapitel
+<sup>2</sup> Las emprovas u ils musters vegnan prelevads e tramess sin donn e cust dal petent.
 
-Protecziun giuridica
-Protecziun civila
+<sup>3</sup> Suenter che l’examinaziun è fatga, ston las emprovas u ils musters vegnir restituids, sche quai è raschunaivel. Sche las emprovas u ils musters restan tar il petent, èn els suttamess a las disposiziuns da la legislaziun da duana.
 
-Art. 61
+###### Art. 77b[^95] Protecziun da secrets da fabricaziun e da fatschenta
 
-Plant da constataziun
+<sup>1</sup> Ensemen cun la communicaziun tenor l’artitgel 77 alinea 1 infurmescha la AFD il declerant, il possessur u il proprietari da la rauba davart in’eventuala surdada d’emprovas u da musters respectivamain davart la pussaivladad d’ina inspecziun tenor l’artitgel 77*a* alinea 1.
 
-Tgi che cumprova in interess legitim, po purtar plant per laschar constatar, sch’in
-dretg u ina relaziun giuridica tenor questa lescha è avant maun u betg.
+<sup>2</sup> Per proteger ses secrets da fabricaziun u da fatschenta po il declerant, il possessur u il proprietari pretender dad esser preschent a chaschun da l’inspecziun.
 
-22
+<sup>3</sup> Sin dumonda motivada dal declerant, dal possessur u dal proprietari po la AFD refusar la surdada d’emprovas u da musters.
 
-Davart ils dretgs d’autur. L
+###### Art. 77c[^96] Dumonda da destruir la rauba
 
-Art. 62
+<sup>1</sup> Ensemen cun la dumonda tenor l’artitgel 76 alinea 1 po il petent pretender en scrit che la AFD destrueschia la rauba.
 
-231.1
+<sup>2</sup> Sch’i vegn fatga ina dumonda da destruir la rauba, communitgescha la AFD quai al declerant, al possessur u al proprietari da la rauba en il rom da la communicaziun tenor l’artitgel 77 alinea 1.
 
-Plants da prestaziun
+<sup>3</sup> La dumonda da destruir la rauba na chaschuna betg ina prolungaziun dals termins tenor l’artitgel 77 alineas 2 e 3 per effectuar mesiras preventivas.
 
-1 Tgi che vegn violà u periclità en ses dretgs d’autur u en ses dretgs da protecziun
+###### Art. 77d[^97] Consentiment
 
-parents, po pretender da la dretgira:
-a.
+<sup>1</sup> Per destruir la rauba dovri il consentiment dal declerant, dal possessur u dal proprietari.
 
-da scumandar ina violaziun smanatschanta;
+<sup>2</sup> Il consentiment vala sco concedì, sch’il declerant, il possessur u il proprietari na refusa betg la destrucziun entaifer ils termins da l’artitgel 77 alineas 2 e 3.
 
-b.
+###### Art. 77e[^98] Meds da cumprova
 
-d’eliminar ina violaziun existenta;
+Avant che destruir la rauba preleva la AFD emprovas u musters e tegna en salv quels sco meds da cumprova en vista ad eventuals plants sin indemnisaziun dal donn.
 
-c.43 d’obligar la partida accusada d’inditgar la derivanza e la quantitad dals objects ch’èn vegnids producids u mess en circulaziun en moda illegala e che
-sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina
-surdada a cumpraders commerzials.
-1bis Ina periclitaziun da dretgs d’autur u da dretgs da protecziun parents è avant maun
+###### Art. 77f[^99] Indemnisaziun dal donn
 
-en spezial en cas d’acziuns tenor ils artitgels 39a alineas 1 e 3 sco er 39c alineas 1
-e 3.44
-2 Resalvads restan ils plants a norma dal Dretg d’obligaziuns45 sin indemnisaziun dal
+<sup>1</sup> Sche la destrucziun da la rauba sa mussa sco nunmotivada, stat unicamain il petent bun per il donn resultà.
 
-donn, sin satisfacziun sco er sin consegna d’in gudogn tenor las disposiziuns davart
-la gestiun senza mandat.
-3 Tgi che dispona d’ina licenza exclusiva, po sez purtar plant, nun che quai saja
+<sup>2</sup> Sch’il declerant, il possessur u il proprietari ha dà ses consentiment en scrit a la destrucziun, na resultan nagins dretgs d’indemnisaziun dal donn envers il petent, er betg sche la destrucziun sa mussa pli tard sco nunmotivada.
 
-vegnì exclus explicitamain en il contract da licenza. Tut ils titulars da licenzas pon
-sa participar ad in plant da violaziun per far valair lur agen donn.46
-Art. 63
+###### Art. 77g[^100] Custs
 
-Confiscaziun en la procedura civila
+<sup>1</sup> La rauba vegn destruida sin donn e cust dal petent.
 
-1 La dretgira po ordinar la confiscaziun e la gestiun u la destrucziun dals objects
+<sup>2</sup> Davart ils custs per prelevar e per tegnair en salv emprovas u musters tenor l’artitgel 77*e* decida la dretgira en connex cun il giudicament dals dretgs d’indemnisaziun dal donn tenor l’artitgel 77*f* alinea 1.
 
-producids en moda illegala ubain dals indrizs, apparats ed ulteriurs meds che servan
-principalmain a lur producziun.47
-2 Exceptadas èn ovras architectonicas gia realisadas.
+###### Art. 77h[^101] Decleraziun da responsabladad ed indemnisaziun dal donn
 
-Art. 6448
-Art. 6549
+<sup>1</sup> Sch’igl è da temair che la retenziun da la rauba chaschunia in donn, po la AFD suttametter la retenziun a la cundiziun ch’il petent la dettia ina decleraziun da responsabladad. Empè da questa decleraziun po la AFD pretender dal petent – en cas motivads – ina garanzia adequata.
 
-Mesiras preventivas
+<sup>2</sup> Il petent sto remplazzar il donn ch’è resultà cun retegnair la rauba e cun prelevar emprovas u musters, sche mesiras preventivas na vegnan betg ordinadas u sa mussan sco nunmotivadas.
 
-Tgi che dumonda l’ordinaziun da mesiras preventivas po pretender en spezial che la
-dretgira ordineschia mesiras:
-43
-44
-45
-46
-47
-48
-49
+# 5a. titel[^102] Elavuraziun da datas persunalas cun l’intent da purtar in plant penal u da far ina denunzia penala
 
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-SR 220
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Abolì tras la cifra II 9 da l’agiunta I dal Cudesch da procedura civila dals 19 da dec. 2008,
-cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Versiun tenor la cifra II 9 da l’agiunta 1 dal Cudesch da procedura civila dals
-19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+###### Art. 77i
 
-23
+<sup>1</sup> Ils titulars da dretgs che vegnan violads en lur dretgs d’autur u en lur dretgs da protecziun parents dastgan elavurar datas persunalas, uschenavant che quai è necessari per purtar in plant penal u per far ina denunzia penala e premess ch’els possian acceder en moda legala a questas datas. Els dastgan duvrar questas datas er per far valair pretensiuns da dretg civil sin via d’adesiun u per far valair talas pretensiuns suenter che la procedura penala è terminada.
 
-231.1
+<sup>2</sup> Els ston render enconuschent l’intent da l’elavuraziun da datas, il gener da las datas elavuradas e la dimensiun da l’elavuraziun da datas.
 
-Dretg d’autur
+<sup>3</sup> Els na dastgan betg colliar datas persunalas tenor l’alinea 1 cun datas ch’èn vegnidas rimnadas per auters intents.
 
-a.
+# 6. titel Disposiziuns finalas
 
-per segirar las cumprovas;
+## 1. chapitel Execuziun ed aboliziun dal dretg vertent
 
-b.
-
-per eruir la derivanza d’objects producids u mess en circulaziun en moda illegala;
-
-c.
-
-per mantegnair il stadi existent; u
-
-d.
-
-per exequir da maniera provisorica pretensiuns d’omissiun e d’eliminaziun.
-
-Art. 66
-
-Publicaziun da la sentenzia
-
-Sin dumonda da la partida che ha gudagnà po la dretgira ordinar che la sentenzia
-vegnia publitgada sin donn e cust da l’autra partida. La dretgira fixescha la moda e la
-dimensiun da la publicaziun.
-Art. 66a50
-
-Communicaziun da sentenzias
-
-Las dretgiras tramettan gratuitamain al IPI ina copia cumpletta da sentenzias cun
-vigur legala.
-
-2. chapitel
-
-Disposiziuns penalas
-
-Art. 67
-
-Violaziun dals dretgs d’autur
-
-1 Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in
-
-chasti da detenziun fin ad 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain
-e senza dretg il suandant:51
-a.
-
-utilisescha in’ovra sut ina faussa designaziun u sut ina designaziun differenta
-da quella che l’autur ha fixà;
-
-b.
-
-publitgescha in’ovra;
-
-c.
-
-mida in’ovra;
-
-d.
-
-utilisescha in’ovra per crear in’ovra da segund maun;
-
-e.
-
-producescha en ina moda u l’autra exemplars d’ina ovra;
-
-f.
-
-offra, venda u derasa autramain exemplars d’ina ovra;
-
-g.
-
-recitescha, inscenescha u preschenta directamain u cun meds d’ina moda u
-l’autra in’ovra u lascha percepir in’ovra en in auter lieu;
-
-gbis.52 renda accessibla in’ovra cun meds d’ina moda u l’autra uschia, che persunas han access a quella en lieus ed ad uras da lur tscherna;
-
-50
-51
-52
-
-24
-
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-
-Davart ils dretgs d’autur. L
-
-h.
-
-231.1
-
-emetta in’ovra via radio, via televisiun u via meds sumegliants, er via conducts, u retransmetta in’ovra gia emessa cun agid d’indrizs tecnics, dals
-quals il purtader n’è betg l’interpresa d’emissiun oriunda;
-
-i.53 lascha percepir in’ovra ch’è vegnida rendida accessibla, emessa u retransmessa;
-k.54 refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals objects ch’èn vegnids producids u mess en circulaziun en moda illegala e che
-sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina
-surdada a cumpraders commerzials;
-l.
-
-affitta in program da computer.
-
-2 Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità
-
-d’uffizi. Il chastì è in chasti da detenziun fin a 5 onns u in chasti pecuniar. Cun il
-chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.55
-Art. 68
-
-Omissiun da l’indicaziun da la funtauna
-
-Tgi che tralascha intenziunadamain d’inditgar la funtauna utilisada e – sche quel
-vegn numnà en la funtauna – l’autur en ils cas previs da la lescha (art. 25 e 28), vegn
-chastià cun ina multa sin dumonda da la persuna ch’è vegnida violada en ses dretgs.
-Art. 69
-
-Violaziun da dretgs da protecziun parents
-
-1 Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in
-
-chasti da detenziun fin ad 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain
-e senza dretg il suandant:56
-
-53
-54
-55
-56
-
-a.
-
-emetta ina preschentaziun d’ina ovra via radio, via televisiun u via proceduras sumegliantas, er via conducts;
-
-b.
-
-registrescha ina preschentaziun d’ina ovra sin portatuns, sin videos u sin purtaders da datas;
-
-c.
-
-offra, venda u derasa autramain copias d’ina preschentaziun d’ina ovra;
-
-d.
-
-retransmetta ina preschentaziun d’ina ovra gia emessa cun agid d’indrizs
-tecnics, dals quals il purtader n’è betg l’interpresa d’emissiun oriunda;
-
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-
-25
-
-231.1
-
-Dretg d’autur
-
-e.57 lascha percepir ina preschentaziun d’ina ovra ch’è vegnida rendida accessibla, emessa u retransmessa;
-ebis.58 utilisescha ina preschentaziun d’ina ovra sut in fauss num d’artist u sut in
-num d’artist different da quel che l’artist interpretant ha fixà;
-eter.59 renda accessibel ina preschentaziun d’ina ovra, in portatun, in video u
-in’emissiun cun meds d’ina moda u l’autra uschia, che persunas han access a
-quella u a quel en lieus ed ad uras da lur tscherna;
-f.
-
-reproducescha in portatun u in video, offra, venda u derasa autramain ils
-exemplars reproducids;
-
-g.
-
-retransmetta in’emissiun;
-
-h.
-
-registrescha in’emissiun sin portatuns, sin videos u sin purtaders da datas;
-
-i.
-
-reproducescha in’emissiun registrada sin portatuns, sin videos u sin purtaders da datas u derasa tals exemplars reproducids;
-
-k.60 refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals
-purtaders d’ina prestaziun protegida tenor ils artitgels 33, 36 u 37 ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses
-possess sco er da numnar ils adressats e la dimensiun d’ina surdada a
-cumpraders commerzials.
-2 Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità
-
-d’uffizi. Il chastì è in chasti da detenziun fin a 5 onns u in chasti pecuniar. Cun il
-chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.61
-Art. 69a62
-
-Violaziun da la protecziun da mesiras tecnicas e d’infurmaziuns per
-far valair dretgs
-
-1 Sin dumonda da la persuna ch’è vegnida violada en sia protecziun vegn chastià cun
-
-ina multa, tgi che fa intenziunadamain e senza dretg il suandant:
-
-57
-58
-59
-60
-61
-62
-
-26
-
-a.
-
-guntgescha mesiras tecnicas efficazias tenor l’artitgel 39a alinea 2 cun
-l’intenziun d’utilisar ovras u auters objects protegids en moda legalmain
-scumandada;
-
-b.
-
-fabritgescha, importa, offra, venda u derasa autramain, affitta, surlascha per
-il diever, fa reclama u posseda per intents da gudogn indrizs, products u
-parts integralas ubain furnescha servetschs che:
-
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008
-(AS 2008 2497; BBl 2006 3389).
-
-Davart ils dretgs d’autur. L
-
-1.
-2.
-3.
-
-231.1
-
-èn l’object d’ina promoziun da vendita, d’ina reclama u d’ina commerzialisaziun cun l’intent da guntgir mesiras tecnicas efficazias,
-han – abstrahà da guntgir mesiras tecnicas efficazias – mo in intent u in
-niz economic limità, u
-vegnan sviluppads, fabritgads, adattads u furnids principalmain per pussibilitar u per facilitar da guntgir mesiras tecnicas efficazias;
-
-c.
-
-allontanescha u mida infurmaziuns electronicas per far valair dretgs d’autur
-u dretgs da protecziun parents tenor l’artitgel 39c alinea 2;
-
-d.
-
-reproducescha, importa, offra, venda u derasa autramain, emetta, lascha percepir u renda accessibels ovras u auters objects protegids, dals quals èn vegnidas allontanadas u midadas infurmaziuns per far valair dretgs tenor
-l’artitgel 39c alinea 2.
-
-2 Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità
-
-d’uffizi. Il chastì è in chasti da detenziun fin ad 1 onn u in chasti pecuniar.
-3 Acziuns tenor l’alinea 1 literas c e d èn mo chastiablas, sch’ellas vegnan commes-
-
-sas d’ina persuna che sa u sto savair tenor las circumstanzas ch’ella incitescha, pussibilitescha, facilitescha u dissimulescha qua tras la violaziun d’in dretg d’autur u
-d’in dretg da protecziun parent.
-Art. 7063
-
-Far valair dretgs en moda scumandada
-
-Tgi che fa valair senza la permissiun necessaria (art. 41) dretgs d’autur u dretgs da
-protecziun parents, dals quals la gestiun è suttamessa a la surveglianza da la Confederaziun (art. 40), vegn chastià cun multa.
-Art. 71
-
-Cuntravenziuns commessas en interpresas
-
-Per cuntravenziuns commessas en interpresas, tras incumbensads e tras sumegliants
-èn applitgabels ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 197464 davart
-il dretg penal administrativ.
-Art. 7265
-
-Confiscaziun en la procedura penala
-
-Ovras architectonicas gia realisadas na pon betg vegnir confiscadas tenor l’artitgel
-69 dal Cudesch penal svizzer66.
-
-63
-64
-65
-66
-
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-SR 313.0
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-SR 311.0
-
-27
-
-231.1
-Art. 73
-
-Dretg d’autur
-
-Persecuziun penala
-
-1 La persecuziun penala è chaussa dals chantuns.
-2 Cuntravenziuns tenor l’artitgel 70 vegnan persequitadas e giuditgadas dal IPI tenor
-
-la Lescha federala dals 22 da mars 197467 davart il dretg penal administrativ.
-
-3. chapitel68 Recurs tar il Tribunal administrativ federal
-Art. 74
-1 Cunter las disposiziuns da l’autoritad da surveglianza e da la Cumissiun arbitradra
-
-poi vegnir fatg recurs tar il Tribunal administrativ federal.
-2 Recurs cunter disposiziuns da la Cumissiun arbitradra han mo in effect suspensiv,
-
-sch’il derschader d’instrucziun dal Tribunal administrativ federal ordinescha in tal
-d’uffizi u sin dumonda d’ina partida.
-
-4. chapitel
-
-Agid da l’Administraziun da duana
-
-Art. 7569
-
-Denunzia da rauba suspectusa
-
-1 L’Administraziun da duana è autorisada d’infurmar ils titulars dals dretgs d’autur u
-
-dals dretgs da protecziun parents sco er las societads da gestiun admessas, sch’igl
-exista in suspect d’in apport imminent da rauba, da la quala la derasaziun cuntrafa a
-la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, en il territori da duana svizzer u or dal territori da duana svizzer.70
-2 En quest cas è l’Administraziun da duana autorisada da retegnair la rauba durant
-
-3 dis da lavur, per che las persunas autorisadas possian far ina dumonda tenor
-l’artitgel 76 alinea 1.
-Art. 76
-
-Dumonda d’agid
-
-1 Sche titulars da dretgs d’autur u da dretgs da protecziun parents respectivamain
-
-titulars da licenzas cun dretg da purtar plant u ina societad da gestiun admessa han
-indizis concrets per in apport imminent da rauba, da la quala la derasaziun cuntrafa a
-la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da
-protecziun parents, en il territori da duana svizzer u or dal territori da duana svizzer,
-
-67
-68
-69
-70
-
-28
-
-SR 313.0
-Versiun tenor la cifra 19 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal
-administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-
-Davart ils dretgs d’autur. L
-
-231.1
-
-pon els pretender en scrit tar l’Administraziun da duana da refusar da dar liber la
-rauba.71
-2 Ils petents ston furnir a l’Administraziun da duana tut las indicaziuns utilas e
-
-disponiblas che quella dovra per pudair decider davart la dumonda. Els la surdattan
-en spezial ina descripziun exacta da la rauba.
-3 L’Administraziun
-
-da duana decida definitivamain davart la dumonda. Ella po
-incassar ina taxa per cuvrir ils custs administrativs.72
-
-Art. 7773
-
-Retenziun da rauba
-
-1 Sche l’Administraziun da duana ha – sin basa d’ina dumonda tenor l’artitgel 76
-
-alinea 1 – in suspect motivà che l’apport da rauba en il territori da duana svizzer u or
-dal territori da duana svizzer cuntrafetschia a la legislaziun ch’è en vigur en Svizra
-davart il dretg d’autur u davart ils dretgs da protecziun parents, communitgescha ella
-quai d’ina vart al petent e da l’autra vart al declerant, al possessur u al proprietari da
-la rauba.74
-2 L’Administraziun da duana retegna la rauba fin maximalmain 10 dis da lavur a
-
-partir dal mument da la communicaziun tenor l’alinea 1, per ch’il petent possia
-effectuar mesiras preventivas.
-3 En cas motivads po ella retegnair la rauba durant maximalmain 10 ulteriurs dis da
-
-lavur.
-Art. 77a75
-
-Emprovas u musters
-
-1 Durant che la rauba vegn retegnida, è l’Administraziun da duana autorisada da
-
-surdar u da trametter al petent sin dumonda emprovas u musters per l’examinaziun u
-d’al permetter d’inspectar la rauba retegnida.
-2 Las emprovas u ils musters vegnan prelevads e tramess sin donn e cust dal petent.
-3 Suenter che l’examinaziun è fatga, ston las emprovas u ils musters vegnir restituids,
-
-sche quai è raschunaivel. Sche las emprovas u ils musters restan tar il petent, èn els
-suttamess a las disposiziuns da la legislaziun da duana.
-
-71
-72
-73
-74
-75
-
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-
-29
-
-231.1
-Art. 77b76
-
-Dretg d’autur
-
-Protecziun da secrets da fabricaziun e da fatschenta
-
-1 Ensemen cun la communicaziun tenor l’artitgel 77 alinea 1 infurmescha l’Admini-
-
-straziun da duana il declerant, il possessur u il proprietari da la rauba davart in’eventuala surdada d’emprovas u da musters respectivamain davart la pussaivladad d’ina
-inspecziun tenor l’artitgel 77a alinea 1.
-2 Per proteger ses secrets da fabricaziun u da fatschenta po il declerant, il possessur u
-
-il proprietari pretender dad esser preschent a chaschun da l’inspecziun.
-3 Sin dumonda motivada dal declerant, dal possessur u dal proprietari po l’Admini-
-
-straziun da duana refusar la surdada d’emprovas u da musters.
-Art. 77c77
-
-Dumonda da destruir la rauba
-
-1 Ensemen cun la dumonda tenor l’artitgel 76 alinea 1 po il petent pretender en scrit
-
-che l’Administraziun da duana destrueschia la rauba.
-2 Sch’i vegn fatga ina dumonda da destruir la rauba, communitgescha l’Administra-
-
-ziun da duana quai al declerant, al possessur u al proprietari da la rauba en il rom da
-la communicaziun tenor l’artitgel 77 alinea 1.
-3 La dumonda da destruir la rauba na chaschuna betg ina prolungaziun dals termins
-
-tenor l’artitgel 77 alineas 2 e 3 per effectuar mesiras preventivas.
-Art. 77d78
-
-Consentiment
-
-1 Per destruir la rauba dovri il consentiment dal declerant, dal possessur u dal pro-
-
-prietari.
-2 Il consentiment vala sco concedì, sch’il declerant, il possessur u il proprietari na
-
-refusa betg la destrucziun entaifer ils termins da l’artitgel 77 alineas 2 e 3.
-Art. 77e79
-
-Meds da cumprova
-
-Avant che destruir la rauba preleva l’Administraziun da duana emprovas u musters e
-tegna en salv quels sco meds da cumprova en vista ad eventuals plants sin indemnisaziun dal donn.
-Art. 77f80
-
-Indemnisaziun dal donn
-
-1 Sche la destrucziun da la rauba sa mussa sco nunmotivada, stat unicamain il petent
-
-bun per il donn resultà.
-76
-77
-78
-79
-80
-
-30
-
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-
-Davart ils dretgs d’autur. L
-
-231.1
-
-2 Sch’il declerant, il possessur u il proprietari ha dà ses consentiment en scrit a la
-
-destrucziun, na resultan nagins dretgs d’indemnisaziun dal donn envers il petent, er
-betg sche la destrucziun sa mussa pli tard sco nunmotivada.
-Art. 77g81
-
-Custs
-
-1 La rauba vegn destruida sin donn e cust dal petent.
-2 Davart ils custs per prelevar e per tegnair en salv emprovas u musters tenor l’arti-
-
-tgel 77e decida la dretgira en connex cun il giudicament dals dretgs d’indemnisaziun
-dal donn tenor l’artitgel 77f alinea 1.
-Art. 77h82
-
-Decleraziun da responsabladad ed indemnisaziun dal donn
-
-1 Sch’igl è da temair che la retenziun da la rauba chaschunia in donn, po l’Admini-
-
-straziun da duana suttametter la retenziun a la cundiziun ch’il petent la dettia ina
-decleraziun da responsabladad. Empè da questa decleraziun po l’Administraziun da
-duana pretender dal petent – en cas motivads – ina garanzia adequata.
-2 Il petent sto remplazzar il donn ch’è resultà cun retegnair la rauba e cun prelevar
-
-emprovas u musters, sche mesiras preventivas na vegnan betg ordinadas u sa mussan
-sco nunmotivadas.
-
-6. titel
-1. chapitel
-
-Disposiziuns finalas
-Execuziun ed aboliziun dal dretg vertent
-
-Art. 78
-
-Disposiziuns executivas
+###### Art. 78 Disposiziuns executivas
 
 Il Cussegl federal decretescha las disposiziuns executivas.
-Art. 79
 
-Aboliziun da leschas federalas
+###### Art. 79 Aboliziun da leschas federalas
 
 Abolidas vegnan:
 
-81
-82
-83
-84
+- a. la Lescha federala dals 7 da december 1922[^103] davart il dretg d’autur sin ovras litteraras ed artisticas;
+- b. la Lescha federala dals 25 da settember 1940[^104] davart la gestiun da dretgs d’autur.
 
-a.
+## 2. chapitel Disposiziuns transitoricas
 
-la Lescha federala dals 7 da december 192283 davart il dretg d’autur sin
-ovras litteraras ed artisticas;
+###### Art. 80 Objects protegids existents
 
-b.
+<sup>1</sup> Questa lescha vala er per ovras, per preschentaziuns, per portatuns, per videos u per emissiuns ch’èn vegnids creads avant sia entrada en vigur.
 
-la Lescha federala dals 25 da settember 194084 davart la gestiun da dretgs
-d’autur.
+<sup>2</sup> Sche l’utilisaziun d’ina ovra, d’ina preschentaziun, d’in portatun, d’in video u d’ina emissiun, che fiss illegala tenor questa lescha, era permessa fin ussa, dastga questa utilisaziun vegnir terminada, sch’ella era vegnida cumenzada avant l’entrada en vigur da questa lescha.
 
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[BS 2 817; AS 1955 855]
-[BS 2 834]
+###### Art. 81 Contracts existents
 
-31
+<sup>1</sup> Contracts davart dretgs d’autur u dretgs da protecziun parents, concludids avant l’entrada en vigur da questa lescha, sco er disposiziuns prendidas sin basa da talas contracts mantegnan lur effect tenor il dretg vertent.
 
-231.1
+<sup>2</sup> Sch’i n’è fixà nagut auter, n’èn quests contracts betg applitgabels per dretgs che vegnan stgaffids pir tras questa lescha.
 
-Dretg d’autur
+<sup>3</sup> Ils artitgels 13*a* e 35*a* n’èn betg applitgabels per contracts ch’èn vegnids concludids avant l’entrada en vigur da la midada dals 27 da settember 2019.[^105]
 
-2. chapitel
+###### Art. 81a[^106] Dretg da titulars da licenzas da purtar plant
 
-Disposiziuns transitoricas
+Ils artitgels 62 alinea 3 e 65 alinea 5 èn applitgabels mo per contracts da licenza ch’èn vegnids concludids u confermads suenter l’entrada en vigur da la midada dals 22 da zercladur 2007 da questa lescha.
 
-Art. 80
+###### Art. 82 Permissiuns per la gestiun da dretgs d’autur
 
-Objects protegids existents
+Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 1940[^107] davart la gestiun da dretgs d’autur ston dumandar ina nova permissiun (art. 41) entaifer 6 mais suenter l’entrada en vigur da questa lescha.
 
-1 Questa lescha vala er per ovras, per preschentaziuns, per portatuns, per videos u
+###### Art. 83 Tariffas
 
-per emissiuns ch’èn vegnids creads avant sia entrada en vigur.
-2 Sche l’utilisaziun d’ina ovra, d’ina preschentaziun, d’in portatun, d’in video u d’ina
+<sup>1</sup> Tariffas da las societads da gestiun concessiunadas ch’eran vegnidas approvadas tenor il dretg vegl, restan en vigur fin a la scadenza da lur durada da valaivladad.
 
-emissiun, che fiss illegala tenor questa lescha, era permessa fin ussa, dastga questa
-utilisaziun vegnir terminada, sch’ella era vegnida cumenzada avant l’entrada en
-vigur da questa lescha.
-Art. 81
+<sup>2</sup> Bunificaziuns tenor ils artitgels 13, 20 e 35 vegnan debitadas a partir da l’entrada en vigur da questa lescha; ellas pon vegnir fatgas valair a partir da l’approvaziun da la tariffa correspundenta.
 
-Contracts existents
+## 3. chapitel Referendum ed entrada en vigur
 
-1 Contracts davart dretgs d’autur u dretgs da protecziun parents, concludids avant
+###### Art. 84
 
-l’entrada en vigur da questa lescha, sco er disposiziuns prendidas sin basa da talas
-contracts mantegnan lur effect tenor il dretg vertent.
-2 Sch’i n’è fixà nagut auter, n’èn quests contracts betg applitgabels per dretgs che
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-vegnan stgaffids pir tras questa lescha.
-Art. 81a85
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Dretg da titulars da licenzas da purtar plant
+Data da l’entrada en vigur:[^108] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da schaner 1994.
 
-Ils artitgels 62 alinea 3 e 65 alinea 5 èn applitgabels mo per contracts da licenza
-ch’èn vegnids concludids u confermads suenter l’entrada en vigur da la midada dals
-22 da zercladur 2007 da questa lescha.
-Art. 82
-
-Permissiuns per la gestiun da dretgs d’autur
-
-Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember
-194086 davart la gestiun da dretgs d’autur ston dumandar ina nova permissiun
-(art. 41) entaifer 6 mais suenter l’entrada en vigur da questa lescha.
-Art. 83
-
-Tariffas
-
-1 Tariffas da las societads da gestiun concessiunadas ch’eran vegnidas approvadas
-
-tenor il dretg vegl, restan en vigur fin a la scadenza da lur durada da valaivladad.
-2 Bunificaziuns tenor ils artitgels 13, 20 e 35 vegnan debitadas a partir da l’entrada
-
-en vigur da questa lescha; ellas pon vegnir fatgas valair a partir da l’approvaziun da
-la tariffa correspundenta.
-
-85
-86
-
-32
-
-Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il
-1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[BS 2 834]
-
-Davart ils dretgs d’autur. L
-
-3. chapitel
-
-231.1
-
-Referendum ed entrada en vigur
-
-Art. 84
-1 Questa lescha è suttamessa al referendum facultativ.
-2 Il Cussegl federal fixescha l’entrada en vigur.
-
-Data da l’entrada en vigur:87 1. da fanadur 1993
-Art. 74 al. 1: 1. da schaner 1994.
-
-87
-
-COCF dals 26 d’avr. 1993.
-
-33
-
-231.1
-
-34
-
-Dretg d’autur
+[^1]: SR 101
+[^2]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^3]: BBl 1989 III 477
+[^4]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^5]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^6]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^7]: Integrà tras l’art. 36 cifra 3 da la Lescha da films dals 14 da dec. 2001 (AS 2002 1904; BBl 2000 5429). Versiun tenor la cifra II da la LF dals 20 da zer. 2003, en vigur dapi il 1. d’avr. 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^8]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^9]: Versiun tenor la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^10]: Versiun tenor la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^11]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^12]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^13]: SR 784.40
+[^14]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007 (AS 2008 2421; BBl 2006 3389). Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^15]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^16]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007 (AS 2008 2421; BBl 2006 3389). Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^17]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^18]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^19]: SR 784.40
+[^20]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007 (AS 2008 2421; BBl 2006 3389). Versiun tenor l’agiunta dal COF dals 21 da zer. 2019 davart l’approvaziun e la realisaziun dal Contract da Marrakesch che ha l’intenziun da facilitar l’access ad ovras publitgadas per persunas tschorvas, per persunas cun impediments da la vesida e per persunas che han uschiglio difficultads da leger texts stampads, en vigur dapi il 1. d’avr. 2020 (AS 2020 1013; BBl 2018 591).
+[^21]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^22]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^23]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^24]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^25]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^26]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^27]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^28]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^29]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^30]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^31]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^32]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^33]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^34]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^35]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^36]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^37]: SR 210
+[^38]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^39]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^40]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^41]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^42]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^43]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^44]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^45]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^46]: Integrà tras la cifra I da la LF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2421; BBl 2006 3389).
+[^47]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^48]: Expressiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533). Questa midada è vegnida resguardada en l’entir text.
+[^49]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^50]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^51]: Expressiun tenor la cifra I al. 1 da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^52]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^53]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^54]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^55]: SR 172.021
+[^56]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^57]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^58]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007 (AS 2008 2497; BBl 2006 3389). Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^59]: SR 220
+[^60]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^61]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^62]: Abolì tras la cifra II 9 da l’agiunta I dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^63]: Versiun tenor la cifra II 9 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^64]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^65]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^66]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^67]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^68]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^69]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^70]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^71]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^72]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^73]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^74]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^75]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^76]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^77]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^78]: SR 313.0
+[^79]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^80]: SR 311.0
+[^81]: SR 313.0
+[^82]: Versiun tenor la cifra 19 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^83]: SR 173.32
+[^84]: SR 172.021
+[^85]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^86]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^87]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^88]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^89]: Expressiun tenor la cifra I al. 2 da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591). Questa midada è vegnida resguardada en l’entir decret.
+[^90]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^91]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^92]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^93]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^94]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^96]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^97]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^98]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^99]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^100]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^101]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^102]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^103]: [BS 2 817; AS 1955 855]
+[^104]: [BS 2 834]
+[^105]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^106]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^107]: [BS 2 834]
+[^108]: COCF dals 26 d’avr. 1993.

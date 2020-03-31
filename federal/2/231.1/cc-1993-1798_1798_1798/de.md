@@ -5,2279 +5,1233 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG)"
 short: "URG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20200401/de/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20200401-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über das Urheberrecht und verwandte Schutzrechte
-
 231.1
+
+Bundesgesetz<br>über das Urheberrecht und verwandte Schutzrechte
 
 (Urheberrechtsgesetz, URG)
-vom 9. Oktober 1992 (Stand am 1. Januar 2017)
+
+vom 9. Oktober 1992 (Stand am 1. April 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 95 und 122 der Bundesverfassung1,2
-nach Einsicht in die Botschaft des Bundesrates vom 19. Juni 19893,
+
+gestützt auf die Artikel 95 und 122 der Bundesverfassung[^1],[^2] <br>nach Einsicht in die Botschaft des Bundesrates vom 19. Juni 1989[^3],
+
 beschliesst:
 
-1. Titel: Gegenstand
-Art. 1
-1 Dieses Gesetz regelt:
+# 1. Titel: Gegenstand
 
-a.
+###### Art. 1
 
-den Schutz der Urheber und Urheberinnen von Werken der Literatur und
-Kunst;
+<sup>1</sup>
 
-b.
+Dieses Gesetz regelt:
 
-den Schutz der ausübenden Künstler und Künstlerinnen, der Hersteller und
-Herstellerinnen von Ton- und Tonbildträgern sowie der Sendeunternehmen;
+- a. den Schutz der Urheber und Urheberinnen von Werken der Literatur und Kunst;
+- b. den Schutz der ausübenden Künstler und Künstlerinnen, der Hersteller und Herstellerinnen von Ton- und Tonbildträgern sowie der Sendeunternehmen;
+- c. die Bundesaufsicht über die Verwertungsgesellschaften.
 
-c.
+<sup>2</sup> Völkerrechtliche Verträge bleiben vorbehalten.
 
-die Bundesaufsicht über die Verwertungsgesellschaften.
+# 2. Titel: Urheberrecht
 
-2 Völkerrechtliche Verträge bleiben vorbehalten.
+## 1. Kapitel: Das Werk
 
-2. Titel: Urheberrecht
-1. Kapitel: Das Werk
-Art. 2
+###### Art. 2 Werkbegriff
 
-Werkbegriff
+<sup>1</sup> Werke sind, unabhängig von ihrem Wert oder Zweck, geistige Schöpfungen der Literatur und Kunst, die individuellen Charakter haben.
 
-1 Werke sind, unabhängig von ihrem Wert oder Zweck, geistige Schöpfungen der
+<sup>2</sup>
 
-Literatur und Kunst, die individuellen Charakter haben.
-2 Dazu gehören insbesondere:
+Dazu gehören insbesondere:
 
-a.
+- a. literarische, wissenschaftliche und andere Sprachwerke;
+- b. Werke der Musik und andere akustische Werke;
+- c. Werke der bildenden Kunst, insbesondere der Malerei, der Bildhauerei und der Graphik;
+- d. Werke mit wissenschaftlichem oder technischem Inhalt wie Zeichnungen, Pläne, Karten oder plastische Darstellungen;
+- e. Werke der Baukunst;
+- f. Werke der angewandten Kunst;
+- g. fotografische, filmische und andere visuelle oder audiovisuelle Werke;
+- h. choreographische Werke und Pantomimen.
 
-literarische, wissenschaftliche und andere Sprachwerke;
+<sup>3</sup> Als Werke gelten auch Computerprogramme.
 
-b.
+<sup>3bis</sup> Fotografische Wiedergaben und mit einem der Fotografie ähnlichen Verfahren hergestellte Wiedergaben dreidimensionaler Objekte gelten als Werke, auch wenn sie keinen individuellen Charakter haben.[^4]
 
-Werke der Musik und andere akustische Werke;
+<sup>4</sup> Ebenfalls geschützt sind Entwürfe, Titel und Teile von Werken, sofern es sich um geistige Schöpfungen mit individuellem Charakter handelt.
 
-c.
+###### Art. 3 Werke zweiter Hand
 
-Werke der bildenden Kunst, insbesondere der Malerei, der Bildhauerei und
-der Graphik;
+<sup>1</sup> Geistige Schöpfungen mit individuellem Charakter, die unter Verwendung bestehender Werke so geschaffen werden, dass die verwendeten Werke in ihrem individuellen Charakter erkennbar bleiben, sind Werke zweiter Hand.
 
-AS 1993 1798
-1
-SR 101
-2
-Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-3
-BBl 1989 III 477
+<sup>2</sup> Solche Werke sind insbesondere Übersetzungen sowie audiovisuelle und andere Bearbeitungen.
 
-1
+<sup>3</sup> Werke zweiter Hand sind selbständig geschützt.
 
-231.1
+<sup>4</sup> Der Schutz der verwendeten Werke bleibt vorbehalten.
 
-Urheberrecht
+###### Art. 4 Sammelwerke
 
-d.
+<sup>1</sup> Sammlungen sind selbständig geschützt, sofern es sich bezüglich Auswahl oder Anordnung um geistige Schöpfungen mit individuellem Charakter handelt.
 
-Werke mit wissenschaftlichem oder technischem Inhalt wie Zeichnungen,
-Pläne, Karten oder plastische Darstellungen;
+<sup>2</sup> Der Schutz von in das Sammelwerk aufgenommenen Werken bleibt vorbehalten.
 
-e.
+###### Art. 5 Nicht geschützte Werke
 
-Werke der Baukunst;
+<sup>1</sup>
 
-f.
+Durch das Urheberrecht nicht geschützt sind:
 
-Werke der angewandten Kunst;
+- a. Gesetze, Verordnungen, völkerrechtliche Verträge und andere amtliche Erlasse;
+- b. Zahlungsmittel;
+- c. Entscheidungen, Protokolle und Berichte von Behörden und öffentlichen Verwaltungen;
+- d. Patentschriften und veröffentlichte Patentgesuche.
 
-g.
+<sup>2</sup> Ebenfalls nicht geschützt sind amtliche oder gesetzlich geforderte Sammlungen und Übersetzungen der Werke nach Absatz 1.
 
-fotografische, filmische und andere visuelle oder audiovisuelle Werke;
+## 2. Kapitel: Urheber und Urheberin
 
-h.
-
-choreographische Werke und Pantomimen.
-
-3 Als Werke gelten auch Computerprogramme.
-4 Ebenfalls geschützt sind Entwürfe, Titel und Teile von Werken, sofern es sich um
-
-geistige Schöpfungen mit individuellem Charakter handelt.
-Art. 3
-
-Werke zweiter Hand
-
-1 Geistige Schöpfungen mit individuellem Charakter, die unter Verwendung beste-
-
-hender Werke so geschaffen werden, dass die verwendeten Werke in ihrem individuellen Charakter erkennbar bleiben, sind Werke zweiter Hand.
-2 Solche Werke sind insbesondere Übersetzungen sowie audiovisuelle und andere
-
-Bearbeitungen.
-3 Werke zweiter Hand sind selbständig geschützt.
-4 Der Schutz der verwendeten Werke bleibt vorbehalten.
-
-Art. 4
-
-Sammelwerke
-
-1 Sammlungen sind selbständig geschützt, sofern es sich bezüglich Auswahl oder
-
-Anordnung um geistige Schöpfungen mit individuellem Charakter handelt.
-2 Der Schutz von in das Sammelwerk aufgenommenen Werken bleibt vorbehalten.
-
-Art. 5
-
-Nicht geschützte Werke
-
-1 Durch das Urheberrecht nicht geschützt sind:
-
-a.
-
-Gesetze, Verordnungen, völkerrechtliche Verträge und andere amtliche
-Erlasse;
-
-b.
-
-Zahlungsmittel;
-
-c.
-
-Entscheidungen, Protokolle und Berichte von Behörden und öffentlichen
-Verwaltungen;
-
-d.
-
-Patentschriften und veröffentlichte Patentgesuche.
-
-2 Ebenfalls nicht geschützt sind amtliche oder gesetzlich geforderte Sammlungen
-
-und Übersetzungen der Werke nach Absatz 1.
-
-2
-
-Urheberrechtsgesetz
-
-231.1
-
-2. Kapitel: Urheber und Urheberin
-Art. 6
-
-Begriff
+###### Art. 6 Begriff
 
 Urheber oder Urheberin ist die natürliche Person, die das Werk geschaffen hat.
-Art. 7
 
-Miturheberschaft
+###### Art. 7 Miturheberschaft
 
-1 Haben mehrere Personen als Urheber oder Urheberinnen an der Schaffung eines
+<sup>1</sup> Haben mehrere Personen als Urheber oder Urheberinnen an der Schaffung eines Werks mitgewirkt, so steht ihnen das Urheberrecht gemeinschaftlich zu.
 
-Werks mitgewirkt, so steht ihnen das Urheberrecht gemeinschaftlich zu.
-2 Haben sie nichts anderes vereinbart, so können sie das Werk nur mit Zustimmung
+<sup>2</sup> Haben sie nichts anderes vereinbart, so können sie das Werk nur mit Zustimmung aller verwenden; die Zustimmung darf nicht wider Treu und Glauben verweigert werden.
 
-aller verwenden; die Zustimmung darf nicht wider Treu und Glauben verweigert
-werden.
-3 Jeder Miturheber und jede Miturheberin kann Rechtsverletzungen selbständig ver-
+<sup>3</sup> Jeder Miturheber und jede Miturheberin kann Rechtsverletzungen selbständig verfolgen, jedoch nur Leistung an alle fordern.
 
-folgen, jedoch nur Leistung an alle fordern.
-4 Lassen sich die einzelnen Beiträge trennen und ist nichts anderes vereinbart, so
+<sup>4</sup> Lassen sich die einzelnen Beiträge trennen und ist nichts anderes vereinbart, so darf jeder Miturheber und jede Miturheberin den eigenen Beitrag selbständig verwenden, wenn dadurch die Verwertung des gemeinsamen Werkes nicht beeinträchtigt wird.
 
-darf jeder Miturheber und jede Miturheberin den eigenen Beitrag selbständig verwenden, wenn dadurch die Verwertung des gemeinsamen Werkes nicht beeinträchtigt wird.
-Art. 8
+###### Art. 8 Vermutung der Urheberschaft
 
-Vermutung der Urheberschaft
+<sup>1</sup> Solange nichts anderes nachgewiesen ist, gilt als Urheber oder als Urheberin, wer auf den Werkexemplaren oder bei der Veröffentlichung des Werks mit dem eigenen Namen, einem Pseudonym oder einem Kennzeichen genannt wird.
 
-1 Solange nichts anderes nachgewiesen ist, gilt als Urheber oder als Urheberin, wer
+<sup>2</sup> Solange die Urheberschaft ungenannt oder bei einem Pseudonym oder einem Kennzeichen unbekannt bleibt, kann diejenige Person das Urheberrecht ausüben, die das Werk herausgibt. Wird auch diese Person nicht genannt, so kann das Urheberrecht ausüben, wer das Werk veröffentlicht hat.
 
-auf den Werkexemplaren oder bei der Veröffentlichung des Werks mit dem eigenen
-Namen, einem Pseudonym oder einem Kennzeichen genannt wird.
-2 Solange
+## 3. Kapitel: Inhalt des Urheberrechts
 
-die Urheberschaft ungenannt oder bei einem Pseudonym oder einem
-Kennzeichen unbekannt bleibt, kann diejenige Person das Urheberrecht ausüben, die
-das Werk herausgibt. Wird auch diese Person nicht genannt, so kann das Urheberrecht ausüben, wer das Werk veröffentlicht hat.
+### 1. Abschnitt: Verhältnis des Urhebers oder der Urheberin zum Werk
 
-3. Kapitel: Inhalt des Urheberrechts
-1. Abschnitt: Verhältnis des Urhebers oder der Urheberin zum Werk
-Art. 9
+###### Art. 9 Anerkennung der Urheberschaft
 
-Anerkennung der Urheberschaft
+<sup>1</sup> Der Urheber oder die Urheberin hat das ausschliessliche Recht am eigenen Werk und das Recht auf Anerkennung der Urheberschaft.
 
-1 Der Urheber oder die Urheberin hat das ausschliessliche Recht am eigenen Werk
+<sup>2</sup> Der Urheber oder die Urheberin hat das ausschliessliche Recht zu bestimmen, ob, wann, wie und unter welcher Urheberbezeichnung das eigene Werk erstmals veröffentlicht werden soll.
 
-und das Recht auf Anerkennung der Urheberschaft.
-2 Der Urheber oder die Urheberin hat das ausschliessliche Recht zu bestimmen, ob,
+<sup>3</sup> Ein Werk ist veröffentlicht, wenn der Urheber oder die Urheberin es selber erstmals ausserhalb eines privaten Kreises im Sinne von Artikel 19 Absatz 1 Buchstabe a einer grösseren Anzahl Personen zugänglich gemacht oder einer solchen Veröffentlichung zugestimmt hat.
 
-wann, wie und unter welcher Urheberbezeichnung das eigene Werk erstmals veröffentlicht werden soll.
-3 Ein Werk ist veröffentlicht, wenn der Urheber oder die Urheberin es selber erst-
+###### Art. 10 Verwendung des Werks
 
-mals ausserhalb eines privaten Kreises im Sinne von Artikel 19 Absatz 1 Buchstabe a einer grösseren Anzahl Personen zugänglich gemacht oder einer solchen
-Veröffentlichung zugestimmt hat.
-3
+<sup>1</sup> Der Urheber oder die Urheberin hat das ausschliessliche Recht zu bestimmen, ob, wann und wie das Werk verwendet wird.
 
-231.1
-Art. 10
+<sup>2</sup>
 
-Urheberrecht
+Der Urheber oder die Urheberin hat insbesondere das Recht:
 
-Verwendung des Werks
+- a. Werkexemplare wie Druckerzeugnisse, Ton‑, Tonbild- oder Datenträger herzustellen;
+- b. Werkexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten;
+- c.[^5] das Werk direkt oder mit irgendwelchen Mitteln vorzutragen, aufzuführen, vorzuführen, anderswo wahrnehmbar oder so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
+- d. das Werk durch Radio, Fernsehen oder ähnliche Einrichtungen, auch über Leitungen, zu senden;
+- e. gesendete Werke mit Hilfe von technischen Einrichtungen, deren Träger nicht das ursprüngliche Sendeunternehmen ist, insbesondere auch über Leitungen, weiterzusenden;
+- f.[^6] zugänglich gemachte, gesendete und weitergesendete Werke wahrnehmbar zu machen.
 
-1 Der Urheber oder die Urheberin hat das ausschliessliche Recht zu bestimmen, ob,
+<sup>3</sup> Der Urheber oder die Urheberin eines Computerprogrammes hat zudem das ausschliessliche Recht, dieses zu vermieten.
 
-wann und wie das Werk verwendet wird.
-2 Der Urheber oder die Urheberin hat insbesondere das Recht:
+###### Art. 11 Werkintegrität
 
-a.
+<sup>1</sup> Der Urheber oder die Urheberin hat das ausschliessliche Recht zu bestimmen;
 
-Werkexemplare wie Druckerzeugnisse, Ton-, Tonbild- oder Datenträger herzustellen;
+- a. ob, wann und wie das Werk geändert werden darf;
+- b. ob, wann und wie das Werk zur Schaffung eines Werks zweiter Hand verwendet oder in ein Sammelwerk aufgenommen werden darf.
 
-b.
+<sup>2</sup> Selbst wenn eine Drittperson vertraglich oder gesetzlich befugt ist, das Werk zu ändern oder es zur Schaffung eines Werkes zweiter Hand zu verwenden, kann sich der Urheber oder die Urheberin jeder Entstellung des Werks widersetzen, die ihn oder sie in der Persönlichkeit verletzt.
 
-Werkexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten;
+<sup>3</sup> Zulässig ist die Verwendung bestehender Werke zur Schaffung von Parodien oder mit ihnen vergleichbaren Abwandlungen des Werks.
 
-c.4 das Werk direkt oder mit irgendwelchen Mitteln vorzutragen, aufzuführen,
-vorzuführen, anderswo wahrnehmbar oder so zugänglich zu machen, dass
-Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
-d.
+### 2. Abschnitt: Verhältnis der Urheberschaft zum Eigentum am Werkexemplar
 
-das Werk durch Radio, Fernsehen oder ähnliche Einrichtungen, auch über
-Leitungen, zu senden;
+###### Art. 12 Erschöpfungsgrundsatz
 
-e.
+<sup>1</sup> Hat ein Urheber oder eine Urheberin ein Werkexemplar veräussert oder der Veräusserung zugestimmt, so darf dieses weiterveräussert oder sonst wie verbreitet werden.
 
-gesendete Werke mit Hilfe von technischen Einrichtungen, deren Träger
-nicht das ursprüngliche Sendeunternehmen ist, insbesondere auch über Leitungen, weiterzusenden;
+<sup>1bis</sup> Exemplare von audiovisuellen Werken dürfen so lange nicht weiterveräussert oder vermietet werden, als der Urheber oder die Urheberin dadurch in der Ausübung des Aufführungsrechts (Art. 10 Abs. 2 Bst. c) beeinträchtigt wird.[^7]
 
-f.5
+<sup>2</sup> Hat ein Urheber oder eine Urheberin ein Computerprogramm veräussert oder der Veräusserung zugestimmt, so darf dieses gebraucht oder weiterveräussert werden.
 
-zugänglich gemachte, gesendete und weitergesendete Werke wahrnehmbar
-zu machen.
+<sup>3</sup> Ausgeführte Werke der Baukunst dürfen vom Eigentümer oder von der Eigentümerin geändert werden; vorbehalten bleibt Artikel 11 Absatz 2.
 
-3 Der Urheber oder die Urheberin eines Computerprogrammes hat zudem das aus-
+###### Art. 13 Vermieten von Werkexemplaren
 
-schliessliche Recht, dieses zu vermieten.
-Art. 11
+<sup>1</sup> Wer Werkexemplare der Literatur und Kunst vermietet oder sonst wie gegen Entgelt zur Verfügung stellt, schuldet dem Urheber oder der Urheberin hiefür eine Vergütung.
 
-Werkintegrität
+<sup>2</sup>
 
-1 Der Urheber oder die Urheberin hat das ausschliessliche Recht zu bestimmen;
+Keine Vergütungspflicht besteht bei:
 
-a.
+- a. Werken der Baukunst;
+- b. Werkexemplaren der angewandten Kunst;
+- c. Werkexemplaren, die für eine vertraglich vereinbarte Nutzung von Urheberrechten vermietet oder ausgeliehen werden.
 
-ob, wann und wie das Werk geändert werden darf;
+<sup>3</sup> Die Vergütungsansprüche können nur von zugelassenen Verwertungsgesellschaften (Art. 40 ff.) geltend gemacht werden.
 
-b.
+<sup>4</sup> Dieser Artikel findet keine Anwendung auf Computerprogramme. Das ausschliessliche Recht nach Artikel 10 Absatz 3 bleibt vorbehalten.
 
-ob, wann und wie das Werk zur Schaffung eines Werks zweiter Hand verwendet oder in ein Sammelwerk aufgenommen werden darf.
+###### Art. 13a[^8] Zugänglichmachen von audiovisuellen Werken
 
-2 Selbst wenn eine Drittperson vertraglich oder gesetzlich befugt ist, das Werk zu
+<sup>1</sup> Wer ein audiovisuelles Werk erlaubterweise so zugänglich macht, dass Personen von Orten und Zeiten ihrer Wahl Zugang dazu haben, schuldet den Urhebern und Urheberinnen, die das audiovisuelle Werk geschaffen haben, hierfür eine Vergütung.
 
-ändern oder es zur Schaffung eines Werkes zweiter Hand zu verwenden, kann sich
-der Urheber oder die Urheberin jeder Entstellung des Werks widersetzen, die ihn
-oder sie in der Persönlichkeit verletzt.
-3 Zulässig ist die Verwendung bestehender Werke zur Schaffung von Parodien oder
+<sup>2</sup>
 
-mit ihnen vergleichbaren Abwandlungen des Werks.
+Keine Vergütung ist geschuldet, wenn:
 
-4
-5
+- a. der Urheber oder die Urheberin oder deren Erben das ausschliessliche Recht auf Zugänglichmachen persönlich verwerten; oder
+- b.
+  es sich bei dem audiovisuellen Werk um Folgendes handelt:
+  - 1. Firmenportraits, Industriefilme, Werbe- oder Promotionsfilme, Computerspiele, Dienst- oder Auftragswerke von Sendeunternehmen oder andere journalistische Dienst- und Auftragswerke,
+  - 2. Archivwerke von Sendeunternehmen (Art. 22*a*),
+  - 3. verwaiste Werke (Art. 22*b*).
 
-4
+<sup>3</sup> Der Vergütungsanspruch ist unübertragbar und unverzichtbar und steht nur den Urhebern und Urheberinnen zu; er tritt an die Stelle einer Vergütung für die vertraglich vereinbarte Verwendung des audiovisuellen Werks. Er kann nur von zugelassenen Verwertungsgesellschaften geltend gemacht werden.
 
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
+<sup>4</sup> Urhebern und Urheberinnen eines audiovisuellen Werks, das nicht von einer Person mit Wohnsitz oder Sitz in der Schweiz produziert wurde, steht ein Anspruch auf Vergütung nur zu, wenn das Land, in dem das audiovisuelle Werk produziert wurde, für dessen Zugänglichmachung ebenfalls einen kollektiv wahrzunehmenden Vergütungsanspruch für Urheber und Urheberinnen vorsieht.
 
-Urheberrechtsgesetz
+<sup>5</sup> Dieser Artikel ist nicht anwendbar auf in audiovisuellen Werken enthaltene Musik. Die Urheber und Urheberinnen von Werken der Musik haben Anspruch auf einen angemessenen Anteil aus dem Erlös ihrer kollektiv verwerteten ausschliesslichen Rechte.
 
-231.1
+###### Art. 14 Zutritts- und Ausstellungsrecht des Urhebers oder der Urheberin
 
-2. Abschnitt:
-Verhältnis der Urheberschaft zum Eigentum am Werkexemplar
-Art. 12
+<sup>1</sup> Wer ein Werkexemplar zu Eigentum hat oder besitzt, muss es dem Urheber oder der Urheberin so weit zugänglich machen, als dies zur Ausübung des Urheberrechts erforderlich ist und kein berechtigtes eigenes Interesse entgegensteht.
 
-Erschöpfungsgrundsatz
+<sup>2</sup> Der Urheber oder die Urheberin kann die Überlassung eines Werkexemplars zur Ausstellung im Inland verlangen, sofern ein überwiegendes Interesse nachgewiesen wird.
 
-1 Hat ein Urheber oder eine Urheberin ein Werkexemplar veräussert oder der Ver-
+<sup>3</sup> Die Herausgabe kann von der Leistung einer Sicherheit für die unversehrte Rückgabe des Werkexemplars abhängig gemacht werden. Kann das Werkexemplar nicht unversehrt zurückgegeben werden, so haftet der Urheber oder die Urheberin auch ohne Verschulden.
 
-äusserung zugestimmt, so darf dieses weiterveräussert oder sonst wie verbreitet werden.
-1bis Exemplare von audiovisuellen Werken dürfen so lange nicht weiterveräussert
-oder vermietet werden, als der Urheber oder die Urheberin dadurch in der Ausübung
-des Aufführungsrechts (Art. 10 Abs. 2 Bst. c) beeinträchtigt wird.6
-2 Hat ein Urheber oder eine Urheberin ein Computerprogramm veräussert oder der
-Veräusserung zugestimmt, so darf dieses gebraucht oder weiterveräussert werden.
-3 Ausgeführte Werke der Baukunst dürfen vom Eigentümer oder von der Eigentüme-
+###### Art. 15 Schutz vor Zerstörung
 
-rin geändert werden; vorbehalten bleibt Artikel 11 Absatz 2.
-Art. 13
+<sup>1</sup> Müssen Eigentümer und Eigentümerinnen von Originalwerken, zu denen keine weiteren Werkexemplare bestehen, ein berechtigtes Interesse des Urhebers oder der Urheberin an der Werkerhaltung annehmen, so dürfen sie solche Werke nicht zerstören, ohne dem Urheber oder der Urheberin vorher die Rücknahme anzubieten. Sie dürfen dafür nicht mehr als den Materialwert verlangen.
 
-Vermieten von Werkexemplaren
+<sup>2</sup> Sie müssen dem Urheber oder der Urheberin die Nachbildung des Originalexemplars in angemessener Weise ermöglichen, wenn die Rücknahme nicht möglich ist.
 
-1 Wer Werkexemplare der Literatur und Kunst vermietet oder sonst wie gegen Ent-
+<sup>3</sup> Bei Werken der Baukunst hat der Urheber oder die Urheberin nur das Recht, das Werk zu fotografieren und auf eigene Kosten Kopien der Pläne herauszuverlangen.
 
-gelt zur Verfügung stellt, schuldet dem Urheber oder der Urheberin hiefür eine Vergütung.
-2 Keine Vergütungspflicht besteht bei:
+## 4. Kapitel: Rechtsübergang; Zwangsvollstreckung
 
-a.
+###### Art. 16 Rechtsübergang
 
-Werken der Baukunst;
+<sup>1</sup> Das Urheberrecht ist übertragbar und vererblich.
 
-b.
+<sup>2</sup> Die Übertragung eines im Urheberrecht enthaltenen Rechtes schliesst die Übertragung anderer Teilrechte nur mit ein, wenn dies vereinbart ist.
 
-Werkexemplaren der angewandten Kunst;
+<sup>3</sup> Die Übertragung des Eigentums am Werkexemplar schliesst urheberrechtliche Verwendungsbefugnisse selbst dann nicht ein, wenn es sich um das Originalwerk handelt.
 
-c.
+###### Art. 17 Rechte an Programmen
 
-Werkexemplaren, die für eine vertraglich vereinbarte Nutzung von Urheberrechten vermietet oder ausgeliehen werden.
+Wird in einem Arbeitsverhältnis bei Ausübung dienstlicher Tätigkeiten sowie in Erfüllung vertraglicher Pflichten ein Computerprogramm geschaffen, so ist der Arbeitgeber oder die Arbeitgeberin allein zur Ausübung der ausschliesslichen Verwendungsbefugnisse berechtigt.
 
-3 Die Vergütungsansprüche können nur von zugelassenen Verwertungsgesellschaf-
+###### Art. 18 Zwangsvollstreckung
 
-ten (Art. 40 ff.) geltend gemacht werden.
-4 Dieser Artikel findet keine Anwendung auf Computerprogramme. Das ausschliess-
+Der Zwangsvollstreckung unterliegen die in Artikel 10 Absätze 2 und 3 sowie in Artikel 11 genannten Rechte, soweit der Urheber oder die Urheberin sie bereits ausgeübt hat und das Werk mit der Zustimmung des Urhebers oder der Urheberin bereits veröffentlicht worden ist.
 
-liche Recht nach Artikel 10 Absatz 3 bleibt vorbehalten.
-Art. 14
+## 5. Kapitel: Schranken des Urheberrechts
 
-Zutritts- und Ausstellungsrecht des Urhebers oder der Urheberin
+###### Art. 19 Verwendung zum Eigengebrauch
 
-1 Wer ein Werkexemplar zu Eigentum hat oder besitzt, muss es dem Urheber oder
+<sup>1</sup>
 
-der Urheberin so weit zugänglich machen, als dies zur Ausübung des Urheberrechts
-erforderlich ist und kein berechtigtes eigenes Interesse entgegensteht.
-2 Der Urheber oder die Urheberin kann die Überlassung eines Werkexemplars zur
+Veröffentlichte Werke dürfen zum Eigengebrauch verwendet werden. Als Eigengebrauch gilt:
 
-Ausstellung im Inland verlangen, sofern ein überwiegendes Interesse nachgewiesen
-wird.
+- a. jede Werkverwendung im persönlichen Bereich und im Kreis von Personen, die unter sich eng verbunden sind, wie Verwandte oder Freunde;
+- b. jede Werkverwendung der Lehrperson für den Unterricht in der Klasse;
+- c. das Vervielfältigen von Werkexemplaren in Betrieben, öffentlichen Verwaltungen, Instituten, Kommissionen und ähnlichen Einrichtungen für die interne Information oder Dokumentation.
 
-6
+<sup>2</sup> Wer zum Eigengebrauch berechtigt ist, darf unter Vorbehalt von Absatz 3 die dazu erforderlichen Vervielfältigungen auch durch Dritte herstellen lassen; als Dritte im Sinne dieses Absatzes gelten auch Bibliotheken, andere öffentliche Institutionen und Geschäftsbetriebe, die ihren Benützern und Benützerinnen Kopiergeräte zur Verfügung stellen.[^9]
 
-Eingefügt durch Art. 36 Ziff. 3 des Filmgesetzes vom 14. Dez. 2001 (AS 2002 1904;
-BBl 2000 5429). Fassung gemäss Ziff. II des BG vom 20. Juni 2003, in Kraft seit
-1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+<sup>3</sup>
 
-5
+Ausserhalb des privaten Kreises nach Absatz 1 Buchstabe a sind nicht zulässig:[^10]
 
-231.1
+- a. die vollständige oder weitgehend vollständige Vervielfältigung im Handel erhältlicher Werkexemplare;
+- b. die Vervielfältigung von Werken der bildenden Kunst;
+- c. die Vervielfältigung von graphischen Aufzeichnungen von Werken der Musik;
+- d. die Aufnahme von Vorträgen, Aufführungen oder Vorführungen eines Werkes auf Ton‑, Tonbild- oder Datenträger.
 
-Urheberrecht
+<sup>3bis</sup> Vervielfältigungen, die beim Abrufen von erlaubterweise zugänglich gemachten Werken hergestellt werden, sind von den in diesem Artikel enthaltenen Einschränkungen des Eigengebrauchs sowie von den Vergütungsansprüchen nach Artikel 20 ausgenommen.[^11]
 
-3 Die Herausgabe kann von der Leistung einer Sicherheit für die unversehrte Rück-
+<sup>4</sup> Dieser Artikel findet keine Anwendung auf Computerprogramme.
 
-gabe des Werkexemplars abhängig gemacht werden. Kann das Werkexemplar nicht
-unversehrt zurückgegeben werden, so haftet der Urheber oder die Urheberin auch
-ohne Verschulden.
-Art. 15
+###### Art. 20 Vergütung für den Eigengebrauch
 
-Schutz vor Zerstörung
+<sup>1</sup> Die Werkverwendung im privaten Kreis gemäss Artikel 19 Absatz 1 Buchstabe a ist unter Vorbehalt von Absatz 3 vergütungsfrei.
 
-1 Müssen Eigentümer und Eigentümerinnen von Originalwerken, zu denen keine
+<sup>2</sup> Wer zum Eigengebrauch nach Artikel 19 Absatz 1 Buchstabe b oder Buchstabe c oder wer als Drittperson nach Artikel 19 Absatz 2 Werke auf irgendwelche Art vervielfältigt, schuldet dem Urheber oder der Urheberin hiefür eine Vergütung.
 
-weiteren Werkexemplare bestehen, ein berechtigtes Interesse des Urhebers oder der
-Urheberin an der Werkerhaltung annehmen, so dürfen sie solche Werke nicht zerstören, ohne dem Urheber oder der Urheberin vorher die Rücknahme anzubieten. Sie
-dürfen dafür nicht mehr als den Materialwert verlangen.
-2 Sie müssen dem Urheber oder der Urheberin die Nachbildung des Originalexem-
+<sup>3</sup> Wer Leerkassetten und andere zur Aufnahme von Werken geeignete Ton- und Tonbildträger herstellt oder importiert, schuldet dem Urheber oder der Urheberin für die Werkverwendungen nach Artikel 19 eine Vergütung.
 
-plars in angemessener Weise ermöglichen, wenn die Rücknahme nicht möglich ist.
-3 Bei Werken der Baukunst hat der Urheber oder die Urheberin nur das Recht, das
+<sup>4</sup> Die Vergütungsansprüche können nur von zugelassenen Verwertungsgesellschaften geltend gemacht werden.
 
-Werk zu fotografieren und auf eigene Kosten Kopien der Pläne herauszuverlangen.
+###### Art. 21 Entschlüsselung von Computerprogrammen
 
-4. Kapitel: Rechtsübergang; Zwangsvollstreckung
-Art. 16
+<sup>1</sup> Wer das Recht hat, ein Computerprogramm zu gebrauchen, darf sich die erforderlichen Informationen über Schnittstellen zu unabhängig entwickelten Programmen durch Entschlüsselung des Programmcodes beschaffen oder durch Drittpersonen beschaffen lassen.
 
-Rechtsübergang
+<sup>2</sup> Die durch Entschlüsselung des Programmcodes gewonnenen Schnittstelleninformationen dürfen nur zur Entwicklung, Wartung sowie zum Gebrauch von interoperablen Computerprogrammen verwendet werden, soweit dadurch weder die normale Auswertung des Programms noch die rechtmässigen Interessen der Rechtsinhaber und -inhaberinnen unzumutbar beeinträchtigt werden.
 
-1 Das Urheberrecht ist übertragbar und vererblich.
-2 Die Übertragung eines im Urheberrecht enthaltenen Rechtes schliesst die Übertra-
+###### Art. 22 Verbreitung gesendeter Werke
 
-gung anderer Teilrechte nur mit ein, wenn dies vereinbart ist.
-3 Die
+<sup>1</sup> Die Rechte, gesendete Werke zeitgleich und unverändert wahrnehmbar zu machen oder im Rahmen der Weiterleitung eines Sendeprogrammes weiterzusenden, können nur über zugelassene Verwertungsgesellschaften geltend gemacht werden.
 
-Übertragung des Eigentums am Werkexemplar schliesst urheberrechtliche
-Verwendungsbefugnisse selbst dann nicht ein, wenn es sich um das Originalwerk
-handelt.
-Art. 17
+<sup>2</sup> Die Weitersendung von Werken über technische Einrichtungen, die von vorneherein auf eine kleine Empfängerzahl beschränkt sind, wie Anlagen eines Mehrfamilienhauses oder einer geschlossenen Überbauung, ist erlaubt.
 
-Rechte an Programmen
+<sup>3</sup> Dieser Artikel ist nicht anwendbar auf die Weiterleitung von Programmen des Abonnementsfernsehens und von Programmen, die nirgends in der Schweiz empfangbar sind.
 
-Wird in einem Arbeitsverhältnis bei Ausübung dienstlicher Tätigkeiten sowie in
-Erfüllung vertraglicher Pflichten ein Computerprogramm geschaffen, so ist der
-Arbeitgeber oder die Arbeitgeberin allein zur Ausübung der ausschliesslichen Verwendungsbefugnisse berechtigt.
-Art. 18
+###### Art. 22a[^12] Nutzung von Archivwerken der Sendeunternehmen
 
-Zwangsvollstreckung
+<sup>1</sup>
 
-Der Zwangsvollstreckung unterliegen die in Artikel 10 Absätze 2 und 3 sowie in
-Artikel 11 genannten Rechte, soweit der Urheber oder die Urheberin sie bereits ausgeübt hat und das Werk mit der Zustimmung des Urhebers oder der Urheberin
-bereits veröffentlicht worden ist.
+Die folgenden Rechte an Archivwerken von Sendeunternehmen nach dem Bundesgesetz vom 24. März 2006[^13] über Radio und Fernsehen können unter Vorbehalt von Absatz 3 nur über zugelassene Verwertungsgesellschaften geltend gemacht werden:
 
-6
+- a. das Recht, das Archivwerk unverändert ganz oder als Ausschnitt zu senden;
+- b. das Recht, das Archivwerk unverändert ganz oder als Ausschnitt so zugänglich zu machen, dass Personen an Orten oder zu Zeiten ihrer Wahl dazu Zugang haben;
+- c. die für die Nutzung nach den Buchstaben a und b notwendigen Vervielfältigungsrechte.
 
-Urheberrechtsgesetz
+<sup>2</sup> Als Archivwerk eines Sendeunternehmens gilt ein auf Ton- oder Tonbildträger festgelegtes Werk, das vom Sendeunternehmen selbst, unter eigener redaktioneller Verantwortung und mit eigenen Mitteln oder aber in dessen alleinigem Auftrag und auf dessen Kosten von Dritten hergestellt wurde und dessen erste Sendung mindestens zehn Jahre zurückliegt. Sind in ein Archivwerk andere Werke oder Werkteile integriert, so gilt Absatz 1 auch für die Geltendmachung der Rechte an diesen Werken oder Werkteilen, sofern diese nicht in erheblichem Mass die Eigenart des Archivwerks bestimmen.
 
-231.1
+<sup>3</sup> Wurde über die Rechte nach Absatz 1 und deren Abgeltung vor der ersten Sendung oder innerhalb von zehn Jahren nach dieser eine vertragliche Vereinbarung geschlossen, so gelten ausschliesslich deren Bestimmungen. Auf die Rechte der Sendeunternehmen nach Artikel 37 findet Absatz 1 keine Anwendung. Die Sendeunternehmen und die Drittberechtigten sind gegenüber der Verwertungsgesellschaft auf Verlangen zur Auskunft über die vertraglichen Vereinbarungen verpflichtet.
 
-5. Kapitel: Schranken des Urheberrechts
-Art. 19
+###### Art. 22b[^14] Verwendung von verwaisten Werken
 
-Verwendung zum Eigengebrauch
+<sup>1</sup> Ein Werk gilt als verwaist, wenn die Inhaber und Inhaberinnen der Rechte an dem Werk nach einer mit verhältnismässigem Aufwand durchgeführten Recherche unbekannt oder unauffindbar sind.
 
-1 Veröffentlichte Werke dürfen zum Eigengebrauch verwendet werden. Als Eigen-
+<sup>2</sup>
 
-gebrauch gilt:
-a.
+Die Rechte nach Artikel 10 am verwaisten Werk können nur über zugelassene Verwertungsgesellschaften geltend gemacht werden, wenn das Werk auf der Grundlage eines Werkexemplars verwendet wird, das:
 
-jede Werkverwendung im persönlichen Bereich und im Kreis von Personen,
-die unter sich eng verbunden sind, wie Verwandte oder Freunde;
+- a. sich in Beständen öffentlicher oder öffentlich zugänglicher Bibliotheken, Bildungseinrichtungen, Museen, Sammlungen und Archive oder in Beständen von Archiven der Sendeunternehmen befindet; und
+- b. in der Schweiz hergestellt, vervielfältigt, zugänglich gemacht oder einer Institution im Sinne von Buchstabe a übergeben wurde.
 
-b.
+<sup>3</sup> Verwaiste Werke gelten als veröffentlicht. Sind in einem verwaisten Werk andere Werke oder Werkteile integriert, so gilt Absatz 2 auch für die Geltendmachung der Rechte an diesen Werken oder Werkteilen, sofern diese nicht in erheblichem Mass die Eigenart des Exemplars bestimmen.
 
-jede Werkverwendung der Lehrperson für den Unterricht in der Klasse;
+<sup>4</sup> Für die Verwendung des Werks haben die Rechtsinhaber und ~~-~~inhaberinnen Anspruch auf Vergütung. Diese darf die im Verteilungsreglement der entsprechenden Verwertungsgesellschaft für die Verwendung des Werks vorgesehene Vergütung nicht übersteigen.
 
-c.
+<sup>5</sup> Für die Verwendung einer grösseren Anzahl von Werken auf der Grundlage von Werkexemplaren aus Beständen nach Absatz 2 Buchstabe a findet Artikel 43*a* Anwendung.
 
-das Vervielfältigen von Werkexemplaren in Betrieben, öffentlichen Verwaltungen, Instituten, Kommissionen und ähnlichen Einrichtungen für die interne Information oder Dokumentation.
+<sup>6</sup> Melden sich innert 10 Jahren keine Rechtsinhaber und -inhaberinnen, so wird der Erlös aus der Verwertung in Abweichung von Artikel 48 Absatz 2 gesamthaft zum Zweck der Sozialvorsorge und der angemessenen Kulturförderung verwendet.
 
-2 Wer zum Eigengebrauch berechtigt ist, darf unter Vorbehalt von Absatz 3 die dazu
-erforderlichen Vervielfältigungen auch durch Dritte herstellen lassen; als Dritte im
-Sinne dieses Absatzes gelten auch Bibliotheken, andere öffentliche Institutionen und
-Geschäftsbetriebe, die ihren Benützern und Benützerinnen Kopiergeräte zur Verfügung stellen.7
-3 Ausserhalb des privaten Kreises nach Absatz 1 Buchstabe a sind nicht zulässig:8
+###### Art. 22c[^15] Zugänglichmachen gesendeter musikalischer Werke
 
-a.
+<sup>1</sup>
 
-die vollständige oder weitgehend vollständige Vervielfältigung im Handel
-erhältlicher Werkexemplare;
+Das Recht, in Radio- und Fernsehsendungen enthaltene nichttheatralische Werke der Musik in Verbindung mit ihrer Sendung zugänglich zu machen, kann nur über zugelassene Verwertungsgesellschaften geltend gemacht werden, wenn:
 
-b.
+- a. die Sendung überwiegend vom Sendeunternehmen selber oder in seinem Auftrag hergestellt wurde;
+- b. die Sendung einem nichtmusikalischen Thema gewidmet war, das gegenüber der Musik im Vordergrund stand und vor der Sendung in der üblichen Art angekündigt wurde; und
+- c. durch das Zugänglichmachen der Absatz von Musik auf Tonträgern oder durch Online-Angebote Dritter nicht beeinträchtigt wird.
 
-die Vervielfältigung von Werken der bildenden Kunst;
+<sup>2</sup> Unter den Voraussetzungen nach Absatz 1 kann auch das Recht auf Vervielfältigung zum Zwecke des Zugänglichmachens nur von zugelassenen Verwertungsgesellschaften geltend gemacht werden.
 
-c.
+###### Art. 23 Zwangslizenz zur Herstellung von Tonträgern
 
-die Vervielfältigung von graphischen Aufzeichnungen von Werken der
-Musik;
+<sup>1</sup> Ist ein Werk der Musik mit oder ohne Text im In- oder Ausland auf Tonträger aufgenommen und in dieser Form mit der Zustimmung des Urhebers oder Urheberin angeboten, veräussert oder sonst wie verbreitet worden, so können alle Hersteller und Herstellerinnen von Tonträgern mit einer gewerblichen Niederlassung im Inland vom Inhaber oder von der Inhaberin des Urheberrechts gegen Entgelt die gleiche Erlaubnis für die Schweiz ebenfalls beanspruchen.
 
-d.
+<sup>2</sup> Der Bundesrat kann die Bedingung der gewerblichen Niederlassung im Inland gegenüber den Angehörigen von Ländern, die Gegenrecht gewähren, ausser Kraft setzen.
 
-die Aufnahme von Vorträgen, Aufführungen oder Vorführungen eines Werkes auf Ton-, Tonbild- oder Datenträger.
+###### Art. 24 Archivierungs- und Sicherungsexemplare
 
-3bis Vervielfältigungen, die beim Abrufen von erlaubterweise zugänglich gemachten
-Werken hergestellt werden, sind von den in diesem Artikel enthaltenen Einschränkungen des Eigengebrauchs sowie von den Vergütungsansprüchen nach Artikel 20
-ausgenommen.9
-4 Dieser Artikel findet keine Anwendung auf Computerprogramme.
+<sup>1</sup> Um die Erhaltung des Werks sicherzustellen, darf davon eine Kopie angefertigt werden. Ein Exemplar muss in einem der Allgemeinheit nicht zugänglichen Archiv aufbewahrt und als Archivexemplar gekennzeichnet werden.
 
-Art. 20
+<sup>1bis</sup> Öffentliche sowie öffentlich zugängliche Bibliotheken, Bildungseinrichtungen, Museen, Sammlungen und Archive dürfen die zur Sicherung und Erhaltung ihrer Bestände notwendigen Werkexemplare herstellen, sofern mit diesen Vervielfältigungen kein wirtschaftlicher oder kommerzieller Zweck verfolgt wird.[^16]
 
-Vergütung für den Eigengebrauch
+<sup>2</sup> Wer das Recht hat, ein Computerprogramm zu gebrauchen, darf davon eine Sicherungskopie herstellen; diese Befugnis kann nicht vertraglich wegbedungen werden.
 
-1 Die Werkverwendung im privaten Kreis gemäss Artikel 19 Absatz 1 Buchstabe a
-
-ist unter Vorbehalt von Absatz 3 vergütungsfrei.
-
-7
-8
-9
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-
-7
-
-231.1
-
-Urheberrecht
-
-2 Wer zum Eigengebrauch nach Artikel 19 Absatz 1 Buchstabe b oder Buchstabe c
-
-oder wer als Drittperson nach Artikel 19 Absatz 2 Werke auf irgendwelche Art vervielfältigt, schuldet dem Urheber oder der Urheberin hiefür eine Vergütung.
-3 Wer Leerkassetten und andere zur Aufnahme von Werken geeignete Ton- und
-
-Tonbildträger herstellt oder importiert, schuldet dem Urheber oder der Urheberin für
-die Werkverwendungen nach Artikel 19 eine Vergütung.
-4 Die Vergütungsansprüche können nur von zugelassenen Verwertungsgesellschaf-
-
-ten geltend gemacht werden.
-Art. 21
-
-Entschlüsselung von Computerprogrammen
-
-1 Wer das Recht hat, ein Computerprogramm zu gebrauchen, darf sich die erforder-
-
-lichen Informationen über Schnittstellen zu unabhängig entwickelten Programmen
-durch Entschlüsselung des Programmcodes beschaffen oder durch Drittpersonen
-beschaffen lassen.
-2 Die durch Entschlüsselung des Programmcodes gewonnenen Schnittstelleninfor-
-
-mationen dürfen nur zur Entwicklung, Wartung sowie zum Gebrauch von interoperablen Computerprogrammen verwendet werden, soweit dadurch weder die normale
-Auswertung des Programms noch die rechtmässigen Interessen der Rechtsinhaber
-und -inhaberinnen unzumutbar beeinträchtigt werden.
-Art. 22
-
-Verbreitung gesendeter Werke
-
-1 Die Rechte, gesendete Werke zeitgleich und unverändert wahrnehmbar zu machen
-
-oder im Rahmen der Weiterleitung eines Sendeprogrammes weiterzusenden, können
-nur über zugelassene Verwertungsgesellschaften geltend gemacht werden.
-2 Die Weitersendung von Werken über technische Einrichtungen, die von vornehe-
-
-rein auf eine kleine Empfängerzahl beschränkt sind, wie Anlagen eines Mehrfamilienhauses oder einer geschlossenen Überbauung, ist erlaubt.
-3 Dieser Artikel ist nicht anwendbar auf die Weiterleitung von Programmen des
-
-Abonnementsfernsehens und von Programmen, die nirgends in der Schweiz empfangbar sind.
-Art. 22a10
-
-Nutzung von Archivwerken der Sendeunternehmen
-
-1 Die folgenden Rechte an Archivwerken von Sendeunternehmen nach dem Bundes-
-
-gesetz vom 24. März 200611 über Radio und Fernsehen können unter Vorbehalt von
-Absatz 3 nur über zugelassene Verwertungsgesellschaften geltend gemacht werden:
-
-10
-11
-
-8
-
-a.
-
-das Recht, das Archivwerk unverändert ganz oder als Ausschnitt zu senden;
-
-b.
-
-das Recht, das Archivwerk unverändert ganz oder als Ausschnitt so zugänglich zu machen, dass Personen an Orten oder zu Zeiten ihrer Wahl dazu Zugang haben;
-
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-SR 784.40
-
-Urheberrechtsgesetz
-
-c.
-
-231.1
-
-die für die Nutzung nach den Buchstaben a und b notwendigen Vervielfältigungsrechte.
-
-2 Als Archivwerk eines Sendeunternehmens gilt ein auf Ton- oder Tonbildträger
-
-festgelegtes Werk, das vom Sendeunternehmen selbst, unter eigener redaktioneller
-Verantwortung und mit eigenen Mitteln oder aber in dessen alleinigem Auftrag und
-auf dessen Kosten von Dritten hergestellt wurde und dessen erste Sendung mindestens zehn Jahre zurückliegt. Sind in ein Archivwerk andere Werke oder Werkteile
-integriert, so gilt Absatz 1 auch für die Geltendmachung der Rechte an diesen Werken oder Werkteilen, sofern diese nicht in erheblichem Mass die Eigenart des
-Archivwerks bestimmen.
-3 Wurde über die Rechte nach Absatz 1 und deren Abgeltung vor der ersten Sendung
-
-oder innerhalb von zehn Jahren nach dieser eine vertragliche Vereinbarung
-geschlossen, so gelten ausschliesslich deren Bestimmungen. Auf die Rechte der
-Sendeunternehmen nach Artikel 37 findet Absatz 1 keine Anwendung. Die Sendeunternehmen und die Drittberechtigten sind gegenüber der Verwertungsgesellschaft
-auf Verlangen zur Auskunft über die vertraglichen Vereinbarungen verpflichtet.
-Art. 22b12
-
-Nutzung von verwaisten Werken
-
-1 Die zur Verwertung von Ton- oder Tonbildträgern erforderlichen Rechte können
-
-nur über zugelassene Verwertungsgesellschaften geltend gemacht werden, wenn:
-a.
-
-die Verwertung Bestände öffentlich zugänglicher Archive oder von Archiven der Sendeunternehmen betrifft;
-
-b.
-
-die Rechtsinhaber oder -inhaberinnen unbekannt oder unauffindbar sind; und
-
-c.
-
-die zu verwertenden Ton- oder Tonbildträger vor mindestens zehn Jahren in
-der Schweiz hergestellt oder vervielfältigt wurden.
-
-2 Die Nutzer und Nutzerinnen sind verpflichtet, den Verwertungsgesellschaften die
-
-Ton- oder Tonbildträger mit verwaisten Werken zu melden.
-Art. 22c13
-
-Zugänglichmachen gesendeter musikalischer Werke
-
-1 Das Recht, in Radio- und Fernsehsendungen enthaltene nichttheatralische Werke
-
-der Musik in Verbindung mit ihrer Sendung zugänglich zu machen, kann nur über
-zugelassene Verwertungsgesellschaften geltend gemacht werden, wenn:
-
-12
-13
-
-a.
-
-die Sendung überwiegend vom Sendeunternehmen selber oder in seinem
-Auftrag hergestellt wurde;
-
-b.
-
-die Sendung einem nichtmusikalischen Thema gewidmet war, das gegenüber
-der Musik im Vordergrund stand und vor der Sendung in der üblichen Art
-angekündigt wurde; und
-
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-
-9
-
-231.1
-
-Urheberrecht
-
-c.
-
-durch das Zugänglichmachen der Absatz von Musik auf Tonträgern oder
-durch Online-Angebote Dritter nicht beeinträchtigt wird.
-
-2 Unter den Voraussetzungen nach Absatz 1 kann auch das Recht auf Vervielfäl-
-
-tigung zum Zwecke des Zugänglichmachens nur von zugelassenen Verwertungsgesellschaften geltend gemacht werden.
-Art. 23
-
-Zwangslizenz zur Herstellung von Tonträgern
-
-1 Ist ein Werk der Musik mit oder ohne Text im In- oder Ausland auf Tonträger auf-
-
-genommen und in dieser Form mit der Zustimmung des Urhebers oder Urheberin
-angeboten, veräussert oder sonst wie verbreitet worden, so können alle Hersteller
-und Herstellerinnen von Tonträgern mit einer gewerblichen Niederlassung im Inland
-vom Inhaber oder von der Inhaberin des Urheberrechts gegen Entgelt die gleiche
-Erlaubnis für die Schweiz ebenfalls beanspruchen.
-2 Der Bundesrat kann die Bedingung der gewerblichen Niederlassung im Inland
-
-gegenüber den Angehörigen von Ländern, die Gegenrecht gewähren, ausser Kraft
-setzen.
-Art. 24
-
-Archivierungs- und Sicherungsexemplare
-
-1 Um die Erhaltung des Werks sicherzustellen, darf davon eine Kopie angefertigt
-
-werden. Ein Exemplar muss in einem der Allgemeinheit nicht zugänglichen Archiv
-aufbewahrt und als Archivexemplar gekennzeichnet werden.
-1bis Öffentlich zugängliche Bibliotheken, Bildungseinrichtungen, Museen und Archive dürfen die zur Sicherung und Erhaltung ihrer Bestände notwendigen Werkexemplare herstellen, sofern mit diesen Kopien kein wirtschaftlicher oder kommerzieller Zweck verfolgt wird.14
-2 Wer das Recht hat, ein Computerprogramm zu gebrauchen, darf davon eine Siche-
-
-rungskopie herstellen; diese Befugnis kann nicht vertraglich wegbedungen werden.
-Art. 24a15
-
-Vorübergehende Vervielfältigungen
+###### Art. 24a[^17] Vorübergehende Vervielfältigungen
 
 Die vorübergehende Vervielfältigung eines Werks ist zulässig, wenn sie:
 
-14
-15
+- a. flüchtig oder begleitend ist;
+- b. einen integralen und wesentlichen Teil eines technischen Verfahrens darstellt;
+- c. ausschliesslich der Übertragung in einem Netz zwischen Dritten durch einen Vermittler oder einer rechtmässigen Nutzung dient; und
+- d. keine eigenständige wirtschaftliche Bedeutung hat.
 
-10
+###### Art. 24b[^18] Vervielfältigungen zu Sendezwecken
 
-a.
+<sup>1</sup> Gegenüber den Sendeunternehmen, die dem Bundesgesetz vom 24. März 2006[^19] über Radio und Fernsehen unterstehen, kann das Vervielfältigungsrecht an nichttheatralischen Werken der Musik bei der Verwendung von im Handel erhältlichen Ton- und Tonbildträgern zum Zweck der Sendung nur über eine zugelassene Verwertungsgesellschaft geltend gemacht werden.
 
-flüchtig oder begleitend ist;
+<sup>2</sup> Nach Absatz 1 hergestellte Vervielfältigungen dürfen weder veräussert noch sonst wie verbreitet werden; sie müssen vom Sendeunternehmen mit eigenen Mitteln hergestellt werden. Sie sind wieder zu löschen, wenn sie ihren Zweck erfüllt haben. Artikel 11 bleibt vorbehalten.
 
-b.
+###### Art. 24c[^20] Verwendung von Werken durch Menschen mit Behinderungen
 
-einen integralen und wesentlichen Teil eines technischen Verfahrens darstellt;
+<sup>1</sup> Ein Werk darf in einer für Menschen mit Behinderungen zugänglichen Form vervielfältigt, verbreitet und zugänglich gemacht werden, soweit diese das Werk in seiner bereits veröffentlichten Form nicht oder nur unter erschwerenden Bedingungen wahrnehmen können.
 
-c.
+<sup>2</sup> Vervielfältigungen nach Absatz 1 dürfen nur für den Gebrauch durch Menschen mit Behinderungen und ohne Gewinnzweck hergestellt, verbreitet und zugänglich gemacht werden.
 
-ausschliesslich der Übertragung in einem Netz zwischen Dritten durch einen
-Vermittler oder einer rechtmässigen Nutzung dient; und
+<sup>3</sup>
 
-d.
+Vervielfältigungen nach Absatz 1 und Vervielfältigungen, die gemäss einer entsprechenden gesetzlichen Schranke eines anderen Landes hergestellt wurden, dürfen ein- und ausgeführt werden, wenn sie:
 
-keine eigenständige wirtschaftliche Bedeutung hat.
+- a. ausschliesslich von Menschen mit Behinderungen verwendet werden; und
+- b. von einer nicht gewinnorientierten Organisation erlangt wurden, die als eine ihrer Haupttätigkeiten Menschen mit Behinderungen Dienstleistungen in den Bereichen der Bildung, der pädagogischen Ausbildung, des angepassten Lesens oder des Zugangs zu Informationen bereitstellt.
 
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
+<sup>4</sup> Für die Vervielfältigung, die Verbreitung und das Zugänglichmachen eines Werks in einer für Menschen mit Behinderungen zugänglichen Form hat der Urheber oder die Urheberin Anspruch auf Vergütung, sofern es sich nicht nur um die Herstellung einzelner Werkexemplare handelt.
 
-Urheberrechtsgesetz
+<sup>5</sup> Der Vergütungsanspruch kann nur von einer zugelassenen Verwertungsgesellschaft geltend gemacht werden.
 
-Art. 24b16
+###### Art. 24d[^21] Verwendung von Werken zum Zweck der wissenschaftlichen Forschung
 
-231.1
+<sup>1</sup> Zum Zweck der wissenschaftlichen Forschung ist es zulässig, ein Werk zu vervielfältigen, wenn die Vervielfältigung durch die Anwendung eines technischen Verfahrens bedingt ist und zu den zu vervielfältigenden Werken ein rechtmässiger Zugang besteht.
 
-Vervielfältigungen zu Sendezwecken
+<sup>2</sup> Die im Rahmen dieses Artikels angefertigten Vervielfältigungen dürfen nach Abschluss der wissenschaftlichen Forschung zu Archivierungs- und Sicherungszwecken aufbewahrt werden.
 
-1 Gegenüber den Sendeunternehmen, die dem Bundesgesetz vom 24. März 200617
+<sup>3</sup> Dieser Artikel gilt nicht für die Vervielfältigung von Computerprogrammen.
 
-über Radio und Fernsehen unterstehen, kann das Vervielfältigungsrecht an nichttheatralischen Werken der Musik bei der Verwendung von im Handel erhältlichen
-Ton- und Tonbildträgern zum Zweck der Sendung nur über eine zugelassene Verwertungsgesellschaft geltend gemacht werden.
-2 Nach Absatz 1 hergestellte Vervielfältigungen dürfen weder veräussert noch sonst
+###### Art. 24e[^22] Bestandesverzeichnisse
 
-wie verbreitet werden; sie müssen vom Sendeunternehmen mit eigenen Mitteln
-hergestellt werden. Sie sind wieder zu löschen, wenn sie ihren Zweck erfüllt haben.
-Artikel 11 bleibt vorbehalten.
-Art. 24c18
+<sup>1</sup> Öffentliche sowie öffentlich zugängliche Bibliotheken, Bildungseinrichtungen, Museen, Sammlungen und Archive dürfen in den Verzeichnissen, die der Erschliessung und Vermittlung ihrer Bestände dienen, kurze Auszüge aus den sich in ihren Beständen befindlichen Werken oder Werkexemplaren wiedergeben, sofern dadurch die normale Verwertung der Werke nicht beeinträchtigt wird.
 
-Verwendung durch Menschen mit Behinderungen
+<sup>2</sup>
 
-1 Ein
+Als kurzer Auszug gelten insbesondere folgende Werkteile:
 
-Werk darf in einer für Menschen mit Behinderungen zugänglichen Form
-vervielfältigt werden, soweit diese das Werk in seiner bereits veröffentlichten Form
-nicht oder nur unter erschwerenden Bedingungen sinnlich wahrnehmen können.
+- a.
+  bei literarischen, wissenschaftlichen und anderen Sprachwerken:
+  - 1. Cover als kleinformatiges Bild mit geringer Auflösung,
+  - 2. Titel,
+  - 3. Frontispiz,
+  - 4. Inhalts- und Literaturverzeichnis,
+  - 5. Umschlagseiten,
+  - 6. Zusammenfassungen wissenschaftlicher Werke;
+- b.
+  bei Werken der Musik und anderen akustischen Werken sowie bei filmischen und anderen audiovisuellen Werken:
+  - 1. Cover als kleinformatiges Bild mit geringer Auflösung,
+  - 2. ein von den Rechtsinhabern und -inhaberinnen öffentlich zugänglich gemachter Ausschnitt,
+  - 3. ein kurzer Ausschnitt in reduzierter Auflösung oder reduziertem Format;
+- c. bei Werken der bildenden Kunst, insbesondere der Malerei, der Bildhauerei und der Grafik, sowie bei fotografischen und anderen visuellen Werken: die Gesamtansicht der Werke als kleinformatiges Bild mit geringer Auflösung.
 
-2 Solche Werkexemplare dürfen nur für den Gebrauch durch Menschen mit Behin-
+###### Art. 25 Zitate
 
-derungen und ohne Gewinnzweck hergestellt und in Verkehr gebracht werden.
-3 Für die Vervielfältigung und Verbreitung seines oder ihres Werks in einer für
+<sup>1</sup> Veröffentlichte Werke dürfen zitiert werden, wenn das Zitat zur Erläuterung, als Hinweis oder zur Veranschaulichung dient und der Umfang des Zitats durch diesen Zweck gerechtfertigt ist.
 
-Menschen mit Behinderungen zugänglichen Form hat der Urheber oder die Urheberin Anspruch auf Vergütung, sofern es sich nicht nur um die Herstellung einzelner
-Werkexemplare handelt.
-4 Der
+<sup>2</sup> Das Zitat als solches und die Quelle müssen bezeichnet werden. Wird in der Quelle auf die Urheberschaft hingewiesen, so ist diese ebenfalls anzugeben.
 
-Vergütungsanspruch kann nur von einer zugelassenen Verwertungsgesellschaft geltend gemacht werden.
-Art. 25
+###### Art. 26 Museums‑, Messe- und Auktionskataloge
 
-Zitate
+Ein Werk, das sich in einer öffentlich zugänglichen Sammlung befindet, darf in einem von der Verwaltung der Sammlung herausgegebenen Katalog abgebildet werden; die gleiche Regelung gilt für die Herausgabe von Messe- und Auktionskatalogen.
 
-1 Veröffentlichte Werke dürfen zitiert werden, wenn das Zitat zur Erläuterung, als
+###### Art. 27 Werke auf allgemein zugänglichem Grund
 
-Hinweis oder zur Veranschaulichung dient und der Umfang des Zitats durch diesen
-Zweck gerechtfertigt ist.
-2 Das Zitat als solches und die Quelle müssen bezeichnet werden. Wird in der Quelle
+<sup>1</sup> Ein Werk, das sich bleibend an oder auf allgemein zugänglichem Grund befindet, darf abgebildet werden; die Abbildung darf angeboten, veräussert, gesendet oder sonst wie verbreitet werden.
 
-auf die Urheberschaft hingewiesen, so ist diese ebenfalls anzugeben.
-Art. 26
+<sup>2</sup> Die Abbildung darf nicht dreidimensional und auch nicht zum gleichen Zweck wie das Original verwendbar sein.
 
-Museums-, Messe- und Auktionskataloge
+###### Art. 28 Berichterstattung über aktuelle Ereignisse
 
-Ein Werk, das sich in einer öffentlich zugänglichen Sammlung befindet, darf in
-einem von der Verwaltung der Sammlung herausgegebenen Katalog abgebildet werden; die gleiche Regelung gilt für die Herausgabe von Messe- und Auktionskatalogen.
+<sup>1</sup> Soweit es für die Berichterstattung über aktuelle Ereignisse erforderlich ist, dürfen die dabei wahrgenommenen Werke aufgezeichnet, vervielfältigt, vorgeführt, gesendet, verbreitet oder sonst wie wahrnehmbar gemacht werden.
 
-16
-17
-18
+<sup>2</sup> Zum Zweck der Information über aktuelle Fragen dürfen kurze Ausschnitte aus Presseartikeln sowie aus Radio- und Fernsehberichten vervielfältigt, verbreitet und gesendet oder weitergesendet werden; der Ausschnitt und die Quelle müssen bezeichnet werden. Wird in der Quelle auf die Urheberschaft hingewiesen, so ist diese ebenfalls anzugeben.
 
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-SR 784.40
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
+## 6. Kapitel: Schutzdauer
 
-11
+###### Art. 29 Im Allgemeinen
 
-231.1
-Art. 27
+<sup>1</sup> Ein Werk ist urheberrechtlich geschützt, sobald es geschaffen ist, unabhängig davon, ob es auf einem Träger festgehalten ist oder nicht.
 
-Urheberrecht
+<sup>2</sup>
 
-Werke auf allgemein zugänglichem Grund
+Der Schutz erlischt:
 
-1 Ein Werk, das sich bleibend an oder auf allgemein zugänglichem Grund befindet,
+- a. 50 Jahre nach dem Tod des Urhebers oder der Urheberin für Computerprogramme;
+- a<sup>bis</sup>.[^23] 50 Jahre nach der Herstellung für fotografische Wiedergaben und mit einem der Fotografie ähnlichen Verfahren hergestellte Wiedergaben dreidimensionaler Objekte, wenn die Wiedergaben keinen individuellen Charakter haben;
+- b. 70 Jahre nach dem Tod des Urhebers oder der Urheberin für alle anderen Werke.
 
-darf abgebildet werden; die Abbildung darf angeboten, veräussert, gesendet oder
-sonst wie verbreitet werden.
-2 Die Abbildung darf nicht dreidimensional und auch nicht zum gleichen Zweck wie
+<sup>3</sup> Muss angenommen werden, der Urheber oder die Urheberin sei seit mehr als 50 beziehungsweise 70 Jahren[^24] tot, so besteht kein Schutz mehr.
 
-das Original verwendbar sein.
-Art. 28
+<sup>4</sup> Auf fotografische Wiedergaben und mit einem der Fotografie ähnlichen Verfahren hergestellte Wiedergaben dreidimensionaler Objekte sind die Artikel 30 und 31 nicht anwendbar, wenn die Wiedergaben keinen individuellen Charakter haben.[^25]
 
-Berichterstattung über aktuelle Ereignisse
+###### Art. 30 Miturheberschaft
 
-1 Soweit es für die Berichterstattung über aktuelle Ereignisse erforderlich ist, dürfen
+<sup>1</sup>
 
-die dabei wahrgenommenen Werke aufgezeichnet, vervielfältigt, vorgeführt, gesendet, verbreitet oder sonst wie wahrnehmbar gemacht werden.
-2 Zum Zweck der Information über aktuelle Fragen dürfen kurze Ausschnitte aus
+Haben mehrere Personen an der Schaffung eines Werks mitgewirkt (Art. 7), so erlischt der Schutz:
 
-Presseartikeln sowie aus Radio- und Fernsehberichten vervielfältigt, verbreitet und
-gesendet oder weitergesendet werden; der Ausschnitt und die Quelle müssen
-bezeichnet werden. Wird in der Quelle auf die Urheberschaft hingewiesen, so ist
-diese ebenfalls anzugeben.
+- a. 50 Jahre nach dem Tod der zuletzt verstorbenen Person für Computerprogramme[^26];
+- b. 70 Jahre nach dem Tod der zuletzt verstorbenen Person für alle anderen Werke[^27].
 
-6. Kapitel: Schutzdauer
-Art. 29
+<sup>2</sup> Lassen sich die einzelnen Beiträge trennen, so erlischt der Schutz der selbständig verwendbaren Beiträge 50 beziehungsweise 70 Jahre[^28] nach dem Tod des jeweiligen Urhebers oder der jeweiligen Urheberin.
 
-Im Allgemeinen
+<sup>3</sup> Bei Filmen und anderen audiovisuellen Werken fällt für die Berechnung der Schutzdauer nur der Regisseur oder die Regisseurin in Betracht.
 
-1 Ein
+###### Art. 31 Unbekannte Urheberschaft
 
-Werk ist urheberrechtlich geschützt, sobald es geschaffen ist, unabhängig
-davon, ob es auf einem Träger festgehalten ist oder nicht.
+<sup>1</sup> Ist der Urheber oder die Urheberin eines Werks unbekannt, so erlischt dessen Schutz 70 Jahre nach der Veröffentlichung oder, wenn das Werk in Lieferungen veröffentlicht wurde, 70 Jahre nach der letzten Lieferung.
 
-2 Der Schutz erlischt:
+<sup>2</sup>
 
-a.
+Wird vor Ablauf dieser Schutzfrist allgemein bekannt, welche Person[^29] das Werk geschaffen hat, so erlischt der Schutz:
 
-50 Jahre nach dem Tod des Urhebers oder der Urheberin für Computerprogramme;
+- a. 50 Jahre nach ihrem Tod für Computerprogramme[^30];
+- b. 70 Jahre nach ihrem Tod für alle anderen Werke[^31].
 
-b.
+###### Art. 32 Berechnung
 
-70 Jahre nach dem Tod des Urhebers oder der Urheberin für alle anderen
-Werke.
+Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem das für die Berechnung massgebende Ereignis eingetreten ist.
 
-3 Muss angenommen werden, der Urheber oder die Urheberin sei seit mehr als 50
+# 3. Titel: Verwandte Schutzrechte
 
-beziehungsweise 70 Jahren19 tot, so besteht kein Schutz mehr.
-Art. 30
+###### Art. 33 Rechte der ausübenden Künstler und Künstlerinnen
 
-Miturheberschaft
+<sup>1</sup> Ausübende Künstler und Künstlerinnen sind natürliche Personen, die ein Werk oder eine Ausdrucksform der Volkskunst darbieten oder an einer solchen Darbietung künstlerisch mitwirken.[^32]
 
-1 Haben mehrere Personen an der Schaffung eines Werks mitgewirkt (Art. 7), so
+<sup>2</sup>
 
-erlischt der Schutz:
+Die ausübenden Künstler und Künstlerinnen haben das ausschliessliche Recht, ihre Darbietung oder deren Festlegung:[^33]
 
-19
-20
-21
+- a.[^34] direkt oder mit irgendwelchen Mitteln anderswo wahrnehmbar oder so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
+- b. durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, zu senden, sowie die gesendete Darbietung mit Hilfe von technischen Einrichtungen, deren Träger nicht das ursprüngliche Sendeunternehmen ist, weiterzusenden;
+- c. auf Ton‑, Tonbild- oder Datenträger aufzunehmen und solche Aufnahmen zu vervielfältigen;
+- d. als Vervielfältigungsexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten;
+- e.[^35] wahrnehmbar zu machen, wenn sie gesendet, weitergesendet oder zugänglich gemacht wird.
 
-12
+###### Art. 33a[^36] Persönlichkeitsrechte der ausübenden Künstler und Künstlerinnen
 
-a.
+<sup>1</sup> Die ausübenden Künstler und Künstlerinnen haben das Recht auf Anerkennung der Interpreteneigenschaft an ihren Darbietungen.
 
-50 Jahre nach dem Tod der zuletzt verstorbenen Person für Computerprogramme20;
+<sup>2</sup> Der Schutz der ausübenden Künstler und Künstlerinnen vor Beeinträchtigungen ihrer Darbietungen richtet sich nach den Artikeln 28–28*l* des Zivilgesetzbuches[^37].
 
-b.
+###### Art. 34[^38] Mehrere ausübende Künstler und Künstlerinnen
 
-70 Jahre nach dem Tod der zuletzt verstorbenen Person für alle anderen
-Werke21.
+<sup>1</sup> Haben mehrere Personen an einer Darbietung künstlerisch mitgewirkt, so stehen ihnen die verwandten Schutzrechte nach den Regeln von Artikel 7 gemeinschaftlich zu.
 
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+<sup>2</sup> Treten ausübende Künstler und Künstlerinnen als Gruppe unter einem gemeinsamen Namen auf, so ist die von der Künstlergruppe bezeichnete Vertretung befugt, die Rechte der Mitglieder geltend zu machen. Solange die Gruppe keine Vertretung bezeichnet hat, ist zur Geltendmachung der Rechte befugt, wer die Darbietung veranstaltet, sie auf Ton-, Tonbild- oder Datenträger aufgenommen oder sie gesendet hat.
 
-Urheberrechtsgesetz
+<sup>3</sup>
 
-231.1
+Bei einer Chor-, Orchester- oder Bühnenaufführung ist für eine Verwendung der Darbietung nach Artikel 33 die Zustimmung folgender Personen erforderlich:
 
-2 Lassen sich die einzelnen Beiträge trennen, so erlischt der Schutz der selbständig
+- a. der Solisten und Solistinnen;
+- b. des Dirigenten oder der Dirigentin;
+- c. des Regisseurs oder der Regisseurin;
+- d. der Vertretung der Künstlergruppe nach Absatz 2.
 
-verwendbaren Beiträge 50 beziehungsweise 70 Jahre22 nach dem Tod des jeweiligen
-Urhebers oder der jeweiligen Urheberin.
-3 Bei
+<sup>4</sup> Wer das Recht hat, eine Darbietung auf Tonbildträgern zu verwerten, gilt als befugt, Dritten zu erlauben, die aufgenommene Darbietung so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
 
-Filmen und anderen audiovisuellen Werken fällt für die Berechnung der
-Schutzdauer nur der Regisseur oder die Regisseurin in Betracht.
-Art. 31
+<sup>5</sup> Fehlen entsprechende statutarische oder vertragliche Bestimmungen, so finden auf das Verhältnis zwischen den nach den Absätzen 2 und 4 befugten Personen und den von ihnen vertretenen Künstlern und Künstlerinnen die Regeln über die Geschäftsführung ohne Auftrag Anwendung.
 
-Unbekannte Urheberschaft
+###### Art. 35 Vergütungsanspruch für die Verwendung von Ton- und <br>Tonbildträgern
 
-1 Ist der Urheber oder die Urheberin eines Werks unbekannt, so erlischt dessen
+<sup>1</sup> Werden im Handel erhältliche Ton- oder Tonbildträger zum Zweck der Sendung, der Weitersendung, des öffentlichen Empfangs (Art. 33 Abs. 2 Bst. e) oder der Aufführung verwendet, so haben ausübende Künstler und Künstlerinnen Anspruch auf Vergütung.
 
-Schutz 70 Jahre nach der Veröffentlichung oder, wenn das Werk in Lieferungen
-veröffentlicht wurde, 70 Jahre nach der letzten Lieferung.
-2 Wird vor Ablauf dieser Schutzfrist allgemein bekannt, welche Person23 das Werk
-geschaffen hat, so erlischt der Schutz:
+<sup>2</sup> Der Hersteller oder die Herstellerin des benutzten Trägers ist an der Vergütung für die ausübenden Künstler und Künstlerinnen angemessen zu beteiligen.
 
-a.
+<sup>3</sup> Die Vergütungsansprüche können nur von zugelassenen Verwertungsgesellschaften geltend gemacht werden.
 
-50 Jahre nach ihrem Tod für Computerprogramme24;
+<sup>4</sup> Ausländischen ausübenden Künstlern und Künstlerinnen, die ihren gewöhnlichen Aufenthalt nicht in der Schweiz haben, steht ein Anspruch auf Vergütung nur zu, wenn der Staat, dem sie angehören, den schweizerischen Staatsangehörigen ein entsprechendes Recht gewährt.
 
-b.
+###### Art. 35a[^39] Zugänglichmachen von Darbietungen in audiovisuellen Werken
 
-70 Jahre nach ihrem Tod für alle anderen Werke25.
+<sup>1</sup> Wer ein audiovisuelles Werk erlaubterweise so zugänglich macht, dass Personen von Orten und Zeiten ihrer Wahl Zugang dazu haben, schuldet den ausübenden Künstlern und Künstlerinnen, die an einer darin enthaltenen Darbietung mitgewirkt haben, hierfür eine Vergütung.
 
-Art. 32
+<sup>2</sup>
 
-Berechnung
+Keine Vergütung ist geschuldet, wenn:
 
-Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem das
-für die Berechnung massgebende Ereignis eingetreten ist.
+- a. die ausübenden Künstler und Künstlerinnen oder deren Erben das ausschliessliche Recht persönlich verwerten; oder
+- b.
+  es sich bei dem audiovisuellen Werk um Folgendes handelt:
+  - 1. Firmenportraits, Industriefilme, Werbe- oder Promotionsfilme, Computerspiele, Musikvideos, Konzertaufnahmen, Dienst- oder Auftragswerke von Sendeunternehmen oder andere journalistische Dienst- und Auftragswerke,
+  - 2. Archivwerke von Sendeunternehmen (Art. 22*a*),
+  - 3. verwaiste Werke (Art. 22*b*).
 
-3. Titel: Verwandte Schutzrechte
-Art. 33
+<sup>3</sup> Der Vergütungsanspruch ist unübertragbar und unverzichtbar und steht nur den ausübenden Künstlern und Künstlerinnen zu; er tritt an die Stelle einer Vergütung für die vertraglich vereinbarte Verwendung der Darbietung. Er kann nur von zugelassenen Verwertungsgesellschaften geltend gemacht werden.
 
-Rechte der ausübenden Künstler und Künstlerinnen
+<sup>4</sup> Ausübenden Künstlern und Künstlerinnen steht für ihre Darbietungen in einem audiovisuellen Werk, das nicht von einer Person mit Wohnsitz oder Sitz in der Schweiz produziert wurde, ein Anspruch auf Vergütung nur zu, wenn das Land, in dem das audiovisuelle Werk produziert wurde, für dessen Zugänglichmachung ebenfalls einen kollektiv wahrzunehmenden Vergütungsanspruch für ausübende Künstler und Künstlerinnen vorsieht.
 
-1 Ausübende Künstler und Künstlerinnen sind natürliche Personen, die ein Werk
-
-oder eine Ausdrucksform der Volkskunst darbieten oder an einer solchen Darbietung
-künstlerisch mitwirken.26
-2 Die ausübenden Künstler und Künstlerinnen haben das ausschliessliche Recht, ihre
-
-Darbietung oder deren Festlegung:27
-a.28 direkt oder mit irgendwelchen Mitteln anderswo wahrnehmbar oder so
-zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl
-dazu Zugang haben;
-b.
-
-22
-23
-24
-25
-26
-27
-28
-
-durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, zu
-senden, sowie die gesendete Darbietung mit Hilfe von technischen Einrich-
-
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-
-13
-
-231.1
-
-Urheberrecht
-
-tungen, deren Träger nicht das ursprüngliche Sendeunternehmen ist, weiterzusenden;
-c.
-
-auf Ton-, Tonbild- oder Datenträger aufzunehmen und solche Aufnahmen zu
-vervielfältigen;
-
-d.
-
-als Vervielfältigungsexemplare anzubieten, zu veräussern oder sonst wie zu
-verbreiten;
-
-e.29 wahrnehmbar zu machen, wenn sie gesendet, weitergesendet oder zugänglich gemacht wird.
-Art. 33a30
-
-Persönlichkeitsrechte der ausübenden Künstler und Künstlerinnen
-
-1 Die ausübenden Künstler und Künstlerinnen haben das Recht auf Anerkennung der
-
-Interpreteneigenschaft an ihren Darbietungen.
-2 Der Schutz der ausübenden Künstler und Künstlerinnen vor Beeinträchtigungen
-
-ihrer Darbietungen richtet sich nach den Artikeln 28–28l des Zivilgesetzbuches31.
-Art. 3432
-
-Mehrere ausübende Künstler und Künstlerinnen
-
-1 Haben mehrere Personen an einer Darbietung künstlerisch mitgewirkt, so stehen
-
-ihnen die verwandten Schutzrechte nach den Regeln von Artikel 7 gemeinschaftlich
-zu.
-2 Treten ausübende Künstler und Künstlerinnen als Gruppe unter einem gemein-
-
-samen Namen auf, so ist die von der Künstlergruppe bezeichnete Vertretung befugt,
-die Rechte der Mitglieder geltend zu machen. Solange die Gruppe keine Vertretung
-bezeichnet hat, ist zur Geltendmachung der Rechte befugt, wer die Darbietung
-veranstaltet, sie auf Ton-, Tonbild- oder Datenträger aufgenommen oder sie gesendet
-hat.
-3 Bei einer Chor-, Orchester- oder Bühnenaufführung ist für eine Verwendung der
-
-Darbietung nach Artikel 33 die Zustimmung folgender Personen erforderlich:
-a. der Solisten und Solistinnen;
-b. des Dirigenten oder der Dirigentin;
-c. des Regisseurs oder der Regisseurin;
-d. der Vertretung der Künstlergruppe nach Absatz 2.
-4 Wer das Recht hat, eine Darbietung auf Tonbildträgern zu verwerten, gilt als
-befugt, Dritten zu erlauben, die aufgenommene Darbietung so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
-
-29
-30
-31
-32
-
-14
-
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-SR 210
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-
-Urheberrechtsgesetz
-
-231.1
-
-5 Fehlen entsprechende statutarische oder vertragliche Bestimmungen, so finden auf
-
-das Verhältnis zwischen den nach den Absätzen 2 und 4 befugten Personen und den
-von ihnen vertretenen Künstlern und Künstlerinnen die Regeln über die Geschäftsführung ohne Auftrag Anwendung.
-Art. 35
-
-Vergütungsanspruch für die Verwendung von Ton- und
-Tonbildträgern
-
-1 Werden im Handel erhältliche Ton- oder Tonbildträger zum Zweck der Sendung,
-
-der Weitersendung, des öffentlichen Empfangs (Art. 33 Abs. 2 Bst. e) oder der Aufführung verwendet, so haben ausübende Künstler und Künstlerinnen Anspruch auf
-Vergütung.
-2 Der Hersteller oder die Herstellerin des benutzten Trägers ist an der Vergütung für
-
-die ausübenden Künstler und Künstlerinnen angemessen zu beteiligen.
-3 Die Vergütungsansprüche können nur von zugelassenen Verwertungsgesellschaf-
-
-ten geltend gemacht werden.
-4 Ausländischen ausübenden Künstlern und Künstlerinnen, die ihren gewöhnlichen
-
-Aufenthalt nicht in der Schweiz haben, steht ein Anspruch auf Vergütung nur zu,
-wenn der Staat, dem sie angehören, den schweizerischen Staatsangehörigen ein entsprechendes Recht gewährt.
-Art. 3633
-
-Rechte des Herstellers oder der Herstellerin von Ton- oder
-Tonbildträgern
+###### Art. 36[^40] Rechte des Herstellers oder der Herstellerin von Ton- oder <br>Tonbildträgern
 
 Der Hersteller oder die Herstellerin von Ton- oder Tonbildträgern hat das ausschliessliche Recht, die Aufnahmen:
-a.
 
-zu vervielfältigen und die Vervielfältigungsexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten;
+- a. zu vervielfältigen und die Vervielfältigungsexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten;
+- b. mit irgendwelchen Mitteln so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
 
-b.
-
-mit irgendwelchen Mitteln so zugänglich zu machen, dass Personen von
-Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
-
-Art. 37
-
-Rechte der Sendeunternehmen
+###### Art. 37 Rechte der Sendeunternehmen
 
 Das Sendeunternehmen hat das ausschliessliche Recht:
 
-33
+- a. seine Sendung weiterzusenden;
+- b. seine Sendung wahrnehmbar zu machen;
+- c. seine Sendung auf Ton‑, Tonbild- oder Datenträger aufzunehmen und solche Aufnahmen zu vervielfältigen;
+- d. die Vervielfältigungsexemplare seiner Sendung anzubieten, zu veräussern oder sonst wie zu verbreiten;
+- e.[^41] seine Sendung mit irgendwelchen Mitteln so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
 
-a.
+###### Art. 38 Rechtsübergang, Zwangsvollstreckung und Schranken des Schutzes
 
-seine Sendung weiterzusenden;
+Die Bestimmungen der Artikel 12 Absatz 1 und Artikel 13 sowie das 4. und 5. Kapitel des zweiten Titels dieses Gesetzes finden sinngemäss Anwendung auf die Rechte, die den ausübenden Künstlern und Künstlerinnen sowie den Herstellern und Herstellerinnen von Ton- oder Tonbildträgern und dem Sendeunternehmen zustehen.
 
-b.
+###### Art. 39 Schutzdauer
 
-seine Sendung wahrnehmbar zu machen;
+<sup>1</sup> Der Schutz beginnt mit der Darbietung des Werks oder der Ausdrucksform der Volkskunst durch die ausübenden Künstler und Künstlerinnen, mit der Veröffentlichung des Ton- oder Tonbildträgers oder mit seiner Herstellung, wenn keine Veröffentlichung erfolgt; er erlischt nach 70 Jahren. Der Schutz einer Sendung beginnt mit deren Ausstrahlung; er erlischt nach 50 Jahren.[^42]
 
-c.
+<sup>1bis</sup> Das Recht auf Anerkennung der Interpreteneigenschaft nach Artikel 33*a* Absatz 1 erlischt mit dem Tod des ausübenden Künstlers oder der ausübenden Künstlerin, jedoch nicht vor dem Ablauf der Schutzfrist nach Absatz 1.[^43]
 
-seine Sendung auf Ton-, Tonbild- oder Datenträger aufzunehmen und solche
-Aufnahmen zu vervielfältigen;
+<sup>2</sup> Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem das für die Berechnung massgebende Ereignis eingetreten ist.
 
-d.
+# 3a. Titel:[^44] Schutz von technischen Massnahmen und von Informationen<br>für die Wahrnehmung von Rechten
 
-die Vervielfältigungsexemplare seiner Sendung anzubieten, zu veräussern
-oder sonst wie zu verbreiten;
+###### Art. 39a Schutz technischer Massnahmen
 
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
+<sup>1</sup> Wirksame technische Massnahmen zum Schutz von Werken und anderen Schutzobjekten dürfen nicht umgangen werden.
 
-15
+<sup>2</sup> Als wirksame technische Massnahmen im Sinne von Absatz 1 gelten Technologien und Vorrichtungen wie Zugangs- und Kopierkontrollen, Verschlüsselungs-, Verzerrungs- und andere Umwandlungsmechanismen, die dazu bestimmt und geeignet sind, unerlaubte Verwendungen von Werken und anderen Schutzobjekten zu verhindern oder einzuschränken.
 
-231.1
+<sup>3</sup>
 
-Urheberrecht
+Verboten sind das Herstellen, Einführen, Anbieten, Veräussern oder das sonstige Verbreiten, Vermieten, Überlassen zum Gebrauch, die Werbung für und der Besitz zu Erwerbszwecken von Vorrichtungen, Erzeugnissen oder Bestandteilen sowie das Erbringen von Dienstleistungen, die:
 
-e.34 seine Sendung mit irgendwelchen Mitteln so zugänglich zu machen, dass
-Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
-Art. 38
+- a. Gegenstand einer Verkaufsförderung, Werbung oder Vermarktung mit dem Ziel der Umgehung wirksamer technischer Massnahmen sind;
+- b. abgesehen von der Umgehung wirksamer technischer Massnahmen nur einen begrenzten wirtschaftlichen Zweck oder Nutzen haben; oder
+- c. hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die Umgehung wirksamer technischer Massnahmen zu ermöglichen oder zu erleichtern.
 
-Rechtsübergang, Zwangsvollstreckung und Schranken des Schutzes
+<sup>4</sup> Das Umgehungsverbot kann gegenüber denjenigen Personen nicht geltend gemacht werden, welche die Umgehung ausschliesslich zum Zweck einer gesetzlich erlaubten Verwendung vornehmen.
 
-Die Bestimmungen der Artikel 12 Absatz 1 und Artikel 13 sowie das 4. und 5. Kapitel des zweiten Titels dieses Gesetzes finden sinngemäss Anwendung auf die Rechte,
-die den ausübenden Künstlern und Künstlerinnen sowie den Herstellern und Herstellerinnen von Ton- oder Tonbildträgern und dem Sendeunternehmen zustehen.
-Art. 39
+###### Art. 39b Beobachtungsstelle für technische Massnahmen
 
-Schutzdauer
+<sup>1</sup>
 
-1 Der Schutz beginnt mit der Darbietung des Werks oder der Ausdrucksform der
+Der Bundesrat setzt eine Fachstelle ein, die:
 
-Volkskunst durch die ausübenden Künstler und Künstlerinnen, mit der Veröffentlichung des Ton- oder Tonbildträgers oder mit seiner Herstellung, wenn keine Veröffentlichung erfolgt, sowie mit der Ausstrahlung der Sendung; er erlischt nach
-50 Jahren.35
-1bis Das Recht auf Anerkennung der Interpreteneigenschaft nach Artikel 33a Absatz 1 erlischt mit dem Tod des ausübenden Künstlers oder der ausübenden Künstlerin, jedoch nicht vor dem Ablauf der Schutzfrist nach Absatz 1.36
-2 Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem
+- a. die Auswirkungen der technischen Massnahmen nach Artikel 39*a* Absatz 2 auf die in den Artikeln 19–28 geregelten Schranken des Urheberrechts beobachtet und darüber Bericht erstattet;
+- b. als Verbindungsstelle zwischen den Nutzer- und Konsumentenkreisen und den Anwendern und Anwenderinnen technischer Massnahmen dient und partnerschaftliche Lösungen fördert.
 
-das für die Berechnung massgebende Ereignis eingetreten ist.
+<sup>2</sup> Der Bundesrat regelt die Aufgaben und die Organisation der Fachstelle im Einzelnen. Wenn das durch die Schranken des Urheberrechts geschützte öffentliche Interesse es erfordert, kann er vorsehen, dass die Fachstelle Massnahmen verfügen kann.
 
-3a. Titel:37
-Schutz von technischen Massnahmen und von Informationen
-für die Wahrnehmung von Rechten
-Art. 39a
+###### Art. 39c Schutz von Informationen für die Wahrnehmung von Rechten
 
-Schutz technischer Massnahmen
+<sup>1</sup> Informationen für die Wahrnehmung von Urheber- und verwandten Schutzrechten dürfen nicht entfernt oder geändert werden.
 
-1 Wirksame technische Massnahmen zum Schutz von Werken und anderen Schutz-
+<sup>2</sup>
 
-objekten dürfen nicht umgangen werden.
-2 Als wirksame technische Massnahmen im Sinne von Absatz 1 gelten Technologien
+Geschützt sind elektronische Informationen zur Identifizierung von Werken und anderen Schutzobjekten oder über Modalitäten und Bedingungen zu deren Verwendung sowie Zahlen oder Codes, die derartige Informationen darstellen, wenn ein solches Informationselement:
 
-und Vorrichtungen wie Zugangs- und Kopierkontrollen, Verschlüsselungs-, Verzerrungs- und andere Umwandlungsmechanismen, die dazu bestimmt und geeignet
-sind, unerlaubte Verwendungen von Werken und anderen Schutzobjekten zu verhindern oder einzuschränken.
-3 Verboten sind das Herstellen, Einführen, Anbieten, Veräussern oder das sonstige
+- a. an einem Ton-, Tonbild- oder Datenträger angebracht ist; oder
+- b. im Zusammenhang mit einer unkörperlichen Wiedergabe eines Werkes oder eines anderen Schutzobjekts erscheint.
 
-Verbreiten, Vermieten, Überlassen zum Gebrauch, die Werbung für und der Besitz
-34
-35
-36
-37
+<sup>3</sup> Werke oder andere Schutzobjekte, an denen Informationen für die Wahrnehmung von Urheber- und verwandten Schutzrechten entfernt oder geändert wurden, dürfen in dieser Form weder vervielfältigt, eingeführt, angeboten, veräussert oder sonstwie verbreitet noch gesendet, wahrnehmbar oder zugänglich gemacht werden.
 
-16
+# 3b. Titel:[^45] Pflicht der Betreiber von Internet-Hosting-Diensten, die von Benützern und Benützerinnen eingegebene Informationen speichern
 
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
+###### Art. 39d
 
-Urheberrechtsgesetz
+<sup>1</sup>
 
-231.1
+Der Betreiber eines Internet-Hosting-Dienstes, der von Benützern und Benützerinnen eingegebene Informationen speichert, ist verpflichtet zu verhindern, dass ein Werk oder ein anderes Schutzobjekt Dritten mithilfe seines Dienstes erneut widerrechtlich zugänglich gemacht wird, wenn die folgenden Voraussetzungen erfüllt sind:
 
-zu Erwerbszwecken von Vorrichtungen, Erzeugnissen oder Bestandteilen sowie das
-Erbringen von Dienstleistungen, die:
-a.
+- a. Das Werk oder das andere Schutzobjekt wurde bereits über denselben Internet-Hosting-Dienst Dritten widerrechtlich zugänglich gemacht.
+- b. Der Betreiber wurde auf die Rechtsverletzung hingewiesen.
+- c. Der Internet-Hosting-Dienst hat eine besondere Gefahr solcher Rechtsverletzungen geschaffen, namentlich durch eine technische Funktionsweise oder eine wirtschaftliche Ausrichtung, die Rechtsverletzungen begünstigt.
 
-Gegenstand einer Verkaufsförderung, Werbung oder Vermarktung mit dem
-Ziel der Umgehung wirksamer technischer Massnahmen sind;
+<sup>2</sup> Der Betreiber muss diejenigen Massnahmen ergreifen, die ihm unter Berücksichtigung der Gefahr solcher Rechtsverletzungen technisch und wirtschaftlich zuzumuten sind.
 
-b.
+# 4. Titel: Verwertungsgesellschaften
 
-abgesehen von der Umgehung wirksamer technischer Massnahmen nur
-einen begrenzten wirtschaftlichen Zweck oder Nutzen haben; oder
+## 1. Kapitel: Der Bundesaufsicht unterstellte Verwertungsbereiche
 
-c.
+###### Art. 40
 
-hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die
-Umgehung wirksamer technischer Massnahmen zu ermöglichen oder zu
-erleichtern.
+<sup>1</sup>
 
-4 Das Umgehungsverbot kann gegenüber denjenigen Personen nicht geltend gemacht
+Der Bundesaufsicht sind unterstellt:
 
-werden, welche die Umgehung ausschliesslich zum Zweck einer gesetzlich erlaubten
-Verwendung vornehmen.
-Art. 39b
+- a. die Verwertung der ausschliesslichen Rechte zur Aufführung und Sendung nichttheatralischer Werke der Musik und zur Herstellung von Tonträgern oder Tonbildträgern solcher Werke;
+- a<sup>bis</sup>.[^46] das Geltendmachen von ausschliesslichen Rechten nach den Artikeln 22, 22*a*−22*c* und 24*b*;
+- b.[^47] das Geltendmachen der Vergütungsansprüche nach den Artikeln 13, 13*a*, 20, 24*c*, 35 und 35*a*.
 
-Beobachtungsstelle für technische Massnahmen
+<sup>2</sup> Der Bundesrat kann weitere Verwertungsbereiche der Bundesaufsicht unterstellen, wenn es das öffentliche Interesse erfordert.
 
-1 Der Bundesrat setzt eine Fachstelle ein, die:
+<sup>3</sup> Die persönliche Verwertung der ausschliesslichen Rechte nach Absatz 1 Buchstabe a durch den Urheber oder die Urheberin oder deren Erben ist nicht der Bundesaufsicht unterstellt.
 
-a.
+## 2. Kapitel: Bewilligung
 
-die Auswirkungen der technischen Massnahmen nach Artikel 39a Absatz 2
-auf die in den Artikeln 19–28 geregelten Schranken des Urheberrechts beobachtet und darüber Bericht erstattet;
+###### Art. 41 Grundsatz
 
-b.
+Wer Rechte verwertet, die der Bundesaufsicht unterstellt sind, braucht eine Bewilligung des Instituts für geistiges Eigentum (IGE)[^48].
 
-als Verbindungsstelle zwischen den Nutzer- und Konsumentenkreisen und
-den Anwendern und Anwenderinnen technischer Massnahmen dient und
-partnerschaftliche Lösungen fördert.
+###### Art. 42 Voraussetzungen
 
-2 Der Bundesrat regelt die Aufgaben und die Organisation der Fachstelle im Einzel-
+<sup>1</sup>
 
-nen. Wenn das durch die Schranken des Urheberrechts geschützte öffentliche Interesse es erfordert, kann er vorsehen, dass die Fachstelle Massnahmen verfügen kann.
-Art. 39c
+Bewilligungen erhalten nur Verwertungsgesellschaften, die:
 
-Schutz von Informationen für die Wahrnehmung von Rechten
+- a. nach schweizerischem Recht gegründet wurden, ihren Sitz in der Schweiz haben und ihre Geschäfte von der Schweiz aus führen;
+- b. die Verwertung von Urheberrechten oder verwandten Schutzrechten zum Hauptzweck haben;
+- c. allen Rechtsinhabern und -inhaberinnen offen stehen;
+- d. den Urhebern und Urheberinnen und den ausübenden Künstlern und Künstlerinnen ein angemessenes Mitbestimmungsrecht einräumen;
+- e. für die Einhaltung der gesetzlichen Vorschriften, insbesondere aufgrund ihrer Statuten, Gewähr bieten;
+- f. eine wirksame und wirtschaftliche Verwertung erwarten lassen.
 
-1 Informationen für die Wahrnehmung von Urheber- und verwandten Schutzrechten
+<sup>2</sup> In der Regel wird pro Werkkategorie und für die verwandten Schutzrechte je nur einer Gesellschaft eine Bewilligung erteilt.
 
-dürfen nicht entfernt oder geändert werden.
-2 Geschützt sind elektronische Informationen zur Identifizierung von Werken und
+###### Art. 43 Dauer; Veröffentlichung
 
-anderen Schutzobjekten oder über Modalitäten und Bedingungen zu deren Verwendung sowie Zahlen oder Codes, die derartige Informationen darstellen, wenn ein
-solches Informationselement:
-a.
+<sup>1</sup> Die Bewilligung wird für fünf Jahre erteilt; sie kann jeweils für weitere fünf Jahre erneuert werden.
 
-an einem Ton-, Tonbild- oder Datenträger angebracht ist; oder
+<sup>2</sup> Erteilung, Erneuerung, Änderung, Entzug und Nichterneuerung der Bewilligung werden veröffentlicht.
 
-b.
+## 2a. Kapitel:[^49] Erweiterte Kollektivlizenzen
 
-im Zusammenhang mit einer unkörperlichen Wiedergabe eines Werkes oder
-eines anderen Schutzobjekts erscheint.
+###### Art. 43a
 
-3 Werke oder andere Schutzobjekte, an denen Informationen für die Wahrnehmung
+<sup>1</sup>
 
-von Urheber- und verwandten Schutzrechten entfernt oder geändert wurden, dürfen
-in dieser Form weder vervielfältigt, eingeführt, angeboten, veräussert oder sonstwie
-verbreitet noch gesendet, wahrnehmbar oder zugänglich gemacht werden.
+Eine Verwertungsgesellschaft kann für die Verwendung einer grösseren Anzahl veröffentlichter Werke und geschützter Leistungen die ausschliesslichen Rechte, für deren Verwertung sie nicht der Bewilligungspflicht von Artikel 41 untersteht, auch für Rechtsinhaber und -inhaberinnen wahrnehmen, die nicht von ihr vertreten werden, sofern die folgenden Voraussetzungen erfüllt sind:
 
-17
+- a. Die lizenzierte Verwendung beeinträchtigt nicht die normale Verwertung von geschützten Werken und geschützten Leistungen.
+- b. Die Verwertungsgesellschaft vertritt im Anwendungsbereich der Lizenz eine massgebende Anzahl von Rechtsinhabern und -inhaberinnen.
 
-231.1
+<sup>2</sup> Werke, die sich in Beständen öffentlicher oder öffentlich zugänglicher Bibliotheken, Archive oder anderer Gedächtnisinstitutionen befinden, gelten als veröffentlicht im Sinne von Absatz 1.
 
-Urheberrecht
+<sup>3</sup> Die Verwertungsgesellschaften machen die erweiterten Kollektivlizenzen vor deren Inkrafttreten in geeigneter Weise, insbesondere durch Veröffentlichung an leicht zugänglicher und auffindbarer Stelle, bekannt.
 
-4. Titel: Verwertungsgesellschaften
-1. Kapitel: Der Bundesaufsicht unterstellte Verwertungsbereiche
-Art. 40
-1 Der Bundesaufsicht sind unterstellt:
+<sup>4</sup> Rechtsinhaber und -inhaberinnen und Inhaber und Inhaberinnen einer ausschliesslichen Lizenz können von der Verwertungsgesellschaft, die eine erweiterte Kollektivlizenz erteilt, verlangen, dass ihre Rechte von einer bestimmten Kollektivlizenz ausgenommen werden; die Anwendbarkeit dieser Kollektivlizenz auf die betreffenden geschützten Werke oder die betreffenden geschützten Leistungen endet mit dem Zugang der Ausnahmeerklärung.
 
-a.
+<sup>5</sup> Auf erweiterte Kollektivlizenzen finden weder die Vorschriften über die Tarife (Art. 46 und 47) noch die Vorschriften über die Aufsicht über die Tarife (Art. 55–60) Anwendung; hingegen sind Erlöse aus diesen Verwertungen nach den Grundsätzen von Artikel 49 zu verteilen. Die Verwertung aufgrund des vorliegenden Artikels untersteht der Auskunfts- und Rechenschaftspflicht (Art. 50) und der Aufsicht über die Geschäftsführung (Art. 52–54).
 
-die Verwertung der ausschliesslichen Rechte zur Aufführung und Sendung
-nichttheatralischer Werke der Musik und zur Herstellung von Tonträgern
-oder Tonbildträgern solcher Werke;
+## 3. Kapitel: Pflichten der Verwertungsgesellschaften
 
-abis.38 das Geltendmachen von ausschliesslichen Rechten nach den Artikeln 22,
-22a22c und 24b;
-b.39 das Geltendmachen der in diesem Gesetz vorgesehenen Vergütungsansprüche nach den Artikeln 13, 20, 24c und 35.
-2 Der Bundesrat kann weitere Verwertungsbereiche der Bundesaufsicht unterstellen,
-
-wenn es das öffentliche Interesse erfordert.
-3 Die persönliche Verwertung der ausschliesslichen Rechte nach Absatz 1 Buch-
-
-stabe a durch den Urheber oder die Urheberin oder deren Erben ist nicht der Bundesaufsicht unterstellt.
-
-2. Kapitel: Bewilligung
-Art. 41
-
-Grundsatz
-
-Wer Rechte verwertet, die der Bundesaufsicht unterstellt sind, braucht eine Bewilligung des Instituts für geistiges Eigentum (IGE)40.
-Art. 42
-
-Voraussetzungen
-
-1 Bewilligungen erhalten nur Verwertungsgesellschaften, die:
-
-38
-39
-40
-
-18
-
-a.
-
-nach schweizerischem Recht gegründet wurden, ihren Sitz in der Schweiz
-haben und ihre Geschäfte von der Schweiz aus führen;
-
-b.
-
-die Verwertung von Urheberrechten oder verwandten Schutzrechten zum
-Hauptzweck haben;
-
-c.
-
-allen Rechtsinhabern und -inhaberinnen offen stehen;
-
-d.
-
-den Urhebern und Urheberinnen und den ausübenden Künstlern und Künstlerinnen ein angemessenes Mitbestimmungsrecht einräumen;
-
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-Ausdruck gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017
-(AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.
-
-Urheberrechtsgesetz
-
-231.1
-
-e.
-
-für die Einhaltung der gesetzlichen Vorschriften, insbesondere aufgrund ihrer Statuten, Gewähr bieten;
-
-f.
-
-eine wirksame und wirtschaftliche Verwertung erwarten lassen.
-
-2 In der Regel wird pro Werkkategorie und für die verwandten Schutzrechte je nur
-
-einer Gesellschaft eine Bewilligung erteilt.
-Art. 43
-
-Dauer; Veröffentlichung
-
-1 Die Bewilligung wird für fünf Jahre erteilt; sie kann jeweils für weitere fünf Jahre
-
-erneuert werden.
-2 Erteilung, Erneuerung, Änderung, Entzug und Nichterneuerung der Bewilligung
-
-werden veröffentlicht.
-
-3. Kapitel: Pflichten der Verwertungsgesellschaften
-Art. 44
-
-Verwertungspflicht
+###### Art. 44 Verwertungspflicht
 
 Die Verwertungsgesellschaften sind gegenüber den Rechtsinhabern und -inhaberinnen verpflichtet, die zu ihrem Tätigkeitsgebiet gehörenden Rechte wahrzunehmen.
-Art. 45
 
-Grundsätze der Geschäftsführung
+###### Art. 45 Grundsätze der Geschäftsführung
 
-1 Die Verwertungsgesellschaften müssen ihre Geschäfte nach den Grundsätzen einer
+<sup>1</sup> Die Verwertungsgesellschaften müssen ihre Geschäfte nach den Grundsätzen einer geordneten und wirtschaftlichen Verwaltung führen.
 
-geordneten und wirtschaftlichen Verwaltung führen.
-2 Sie müssen die Verwertung nach festen Regeln und nach dem Gebot der Gleich-
+<sup>2</sup> Sie müssen die Verwertung nach festen Regeln und nach dem Gebot der Gleichbehandlung besorgen.
 
-behandlung besorgen.
-3 Sie dürfen keinen eigenen Gewinn anstreben.
-4 Sie
+<sup>3</sup> Sie dürfen keinen eigenen Gewinn anstreben.
 
-schliessen nach Möglichkeit mit ausländischen Verwertungsgesellschaften
-Gegenseitigkeitsverträge ab.
-Art. 46
+<sup>4</sup> Sie schliessen nach Möglichkeit mit ausländischen Verwertungsgesellschaften Gegenseitigkeitsverträge ab.
 
-Tarifpflicht
+###### Art. 46 Tarifpflicht
 
-1 Die Verwertungsgesellschaften stellen für die von ihnen geforderten Vergütungen
+<sup>1</sup> Die Verwertungsgesellschaften stellen für die von ihnen geforderten Vergütungen Tarife auf.
 
-Tarife auf.
-2 Sie verhandeln über die Gestaltung der einzelnen Tarife mit den massgebenden
+<sup>2</sup> Sie verhandeln über die Gestaltung der einzelnen Tarife mit den massgebenden Nutzerverbänden.
 
-Nutzerverbänden.
-3 Sie legen die Tarife der Schiedskommission (Art. 55) zur Genehmigung vor und
+<sup>3</sup> Sie legen die Tarife der Schiedskommission (Art. 55) zur Genehmigung vor und veröffentlichen die genehmigten Tarife.
 
-veröffentlichen die genehmigten Tarife.
-Art. 47
+###### Art. 47 Gemeinsamer Tarif
 
-Gemeinsamer Tarif
+<sup>1</sup> Sind mehrere Verwertungsgesellschaften im gleichen Nutzungsbereich tätig, so stellen sie für die gleiche Verwendung von Werken oder Darbietungen einen gemeinsamen Tarif nach einheitlichen Grundsätzen auf und bezeichnen eine unter ihnen als gemeinsame Zahlstelle.
 
-1 Sind mehrere Verwertungsgesellschaften im gleichen Nutzungsbereich tätig, so
+<sup>2</sup> Der Bundesrat kann weitere Vorschriften über ihre Zusammenarbeit erlassen.
 
-stellen sie für die gleiche Verwendung von Werken oder Darbietungen einen ge-
+###### Art. 48 Grundlagen der Verteilung
 
-19
+<sup>1</sup> Die Verwertungsgesellschaften sind verpflichtet, ein Verteilungsreglement aufzustellen und es dem IGE zur Genehmigung zu unterbreiten.[^50]
 
-231.1
+<sup>2</sup> Mit Zustimmung des obersten Organs der Gesellschaft können Teile des Verwertungserlöses zum Zweck der Sozialvorsorge und einer angemessenen Kulturförderung verwendet werden.
 
-Urheberrecht
+###### Art. 49 Verteilung des Verwertungserlöses
 
-meinsamen Tarif nach einheitlichen Grundsätzen auf und bezeichnen eine unter ihnen als gemeinsame Zahlstelle.
-2 Der Bundesrat kann weitere Vorschriften über ihre Zusammenarbeit erlassen.
+<sup>1</sup> Die Verwertungsgesellschaften müssen den Verwertungserlös nach Massgabe des Ertrags der einzelnen Werke und Darbietungen verteilen. Sie haben zur Feststellung der Berechtigten alle ihnen zumutbaren Anstrengungen zu unternehmen.
 
-Art. 48
+<sup>2</sup> Ist diese Verteilung mit einem unzumutbaren Aufwand verbunden, so dürfen die Verwertungsgesellschaften das Ausmass des Ertrags schätzen; die Schätzungen müssen auf überprüfbaren und sachgerechten Gesichtspunkten beruhen.
 
-Grundlagen der Verteilung
+<sup>3</sup> Der Erlös soll zwischen den ursprünglichen Rechtsinhabern und -inhaberinnen und andern Berechtigten so aufgeteilt werden, dass den Urhebern und Urheberinnen und den ausübenden Künstlern und Künstlerinnen in der Regel ein angemessener Anteil verbleibt. Eine andere Verteilung ist zulässig, wenn der Aufwand unzumutbar wäre.
 
-1 Die Verwertungsgesellschaften sind verpflichtet, ein Verteilungsreglement aufzu-
+<sup>4</sup> Das Verteilungsreglement hebt vertragliche Abmachungen der ursprünglichen Rechtsinhaber und -inhaberinnen mit Dritten nicht auf.
 
-stellen und es der Aufsichtsbehörde (Art. 52 Abs. 1) zur Genehmigung zu unterbreiten.
-2 Mit Zustimmung des obersten Organs der Gesellschaft können Teile des Verwer-
+###### Art. 50 Auskunfts- und Rechenschaftspflicht
 
-tungserlöses zum Zweck der Sozialvorsorge und einer angemessenen Kulturförderung verwendet werden.
-Art. 49
+Die Verwertungsgesellschaften müssen dem IGE[^51] alle Auskünfte erteilen und alle Unterlagen zur Verfügung stellen, die für die Durchführung der Aufsicht erforderlich sind, sowie jährlich in einem Geschäftsbericht Rechenschaft über ihre Tätigkeit ablegen.
 
-Verteilung des Verwertungserlöses
+## 4. Kapitel: Auskunftspflicht gegenüber den Verwertungsgesellschaften
 
-1 Die Verwertungsgesellschaften müssen den Verwertungserlös nach Massgabe des
+###### Art. 51
 
-Ertrags der einzelnen Werke und Darbietungen verteilen. Sie haben zur Feststellung
-der Berechtigten alle ihnen zumutbaren Anstrengungen zu unternehmen.
-2 Ist diese Verteilung mit einem unzumutbaren Aufwand verbunden, so dürfen die
+<sup>1</sup> Soweit es ihnen zuzumuten ist, müssen die Werknutzer und -nutzerinnen den Verwertungsgesellschaften alle Auskünfte, welche diese für die Gestaltung und die Anwendung der Tarife sowie für die Verteilung des Erlöses benötigen, in einer Form erteilen, die dem Stand der Technik entspricht und eine automatische Datenverarbeitung zulässt.[^52]
 
-Verwertungsgesellschaften das Ausmass des Ertrags schätzen; die Schätzungen müssen auf überprüfbaren und sachgerechten Gesichtspunkten beruhen.
-3 Der Erlös soll zwischen den ursprünglichen Rechtsinhabern und -inhaberinnen und
+<sup>1bis</sup> Verwertungsgesellschaften sind berechtigt, die nach diesem Artikel erhaltenen Auskünfte untereinander auszutauschen, soweit dies zur Ausübung ihrer Tätigkeit erforderlich ist.[^53]
 
-andern Berechtigten so aufgeteilt werden, dass den Urhebern und Urheberinnen und
-den ausübenden Künstlern und Künstlerinnen in der Regel ein angemessener Anteil
-verbleibt. Eine andere Verteilung ist zulässig, wenn der Aufwand unzumutbar wäre.
-4 Das
+<sup>2</sup> Die Verwertungsgesellschaften sind verpflichtet, Geschäftsgeheimnisse zu wahren.
 
-Verteilungsreglement hebt vertragliche Abmachungen der ursprünglichen
-Rechtsinhaber und -inhaberinnen mit Dritten nicht auf.
-Art. 50
+## 5. Kapitel: Aufsicht über die Verwertungsgesellschaften
 
-Auskunfts- und Rechenschaftspflicht
+### 1. Abschnitt: Aufsicht über die Geschäftsführung
 
-Die Verwertungsgesellschaften müssen der Aufsichtsbehörde alle Auskünfte erteilen
-und alle Unterlagen zur Verfügung stellen, die für die Durchführung der Aufsicht
-erforderlich sind, sowie jährlich in einem Geschäftsbericht Rechenschaft über ihre
-Tätigkeit ablegen.
+###### Art. 52[^54] Aufsichtsbehörde
 
-4. Kapitel: Auskunftspflicht gegenüber den Verwertungsgesellschaften
-Art. 51
-1 Soweit es ihnen zuzumuten ist, müssen die Werknutzer und -nutzerinnen den Ver-
+Das IGE beaufsichtigt die Verwertungsgesellschaften.
 
-wertungsgesellschaften alle Auskünfte erteilen, welche diese für die Gestaltung und
-die Anwendung der Tarife sowie die Verteilung des Erlöses benötigen.
-2 Die Verwertungsgesellschaften sind verpflichtet, Geschäftsgeheimnisse zu wahren.
+###### Art. 53 Umfang der Aufsicht
 
-20
+<sup>1</sup> Das IGE überwacht die Geschäftsführung der Verwertungsgesellschaften und sorgt dafür, dass sie ihren Pflichten nachkommen. Sie prüft und genehmigt den Geschäftsbericht.
 
-Urheberrechtsgesetz
+<sup>2</sup> Sie kann über die Auskunftspflicht (Art. 50) Weisungen erlassen.
 
-231.1
+<sup>3</sup> Zur Ausübung ihrer Befugnisse kann sie auch nicht zur Bundesverwaltung gehörende Beauftragte beiziehen; diese unterstehen der Schweigepflicht.
 
-5. Kapitel: Aufsicht über die Verwertungsgesellschaften
-1. Abschnitt: Aufsicht über die Geschäftsführung
-Art. 52
+###### Art. 54 Massnahmen bei Pflichtverletzungen
 
-Aufsichtsbehörde
+<sup>1</sup> Kommt eine Verwertungsgesellschaft ihren Pflichten nicht nach, so setzt das IGE eine angemessene Frist zur Herstellung des rechtmässigen Zustandes; wird die Frist nicht eingehalten, so ergreift es die notwendigen Massnahmen.
 
-1 Das IGE (Aufsichtsbehörde) beaufsichtigt die Verwertungsgesellschaften.
-2 …41
+<sup>2</sup> Bei Ungehorsam gegen Verfügungen kann das IGE nach entsprechender Androhung die Bewilligung einschränken oder entziehen.
 
-Art. 53
+<sup>3</sup> Das IGE kann rechtskräftige Verfügungen auf Kosten der Verwertungsgesellschaft veröffentlichen.
 
-Umfang der Aufsicht
+### 2. Abschnitt: Aufsicht über die Tarife
 
-1 Die
+###### Art. 55 Eidgenössische Schiedskommission für die Verwertung <br>von Urheberrechten und verwandten Schutzrechten
 
-Aufsichtsbehörde überwacht die Geschäftsführung der Verwertungsgesellschaften und sorgt dafür, dass sie ihren Pflichten nachkommen. Sie prüft und genehmigt den Geschäftsbericht.
+<sup>1</sup> Die Eidgenössische Schiedskommission für die Verwertung von Urheberrechten und verwandten Schutzrechten (Schiedskommission) ist zuständig für die Genehmigung der Tarife der Verwertungsgesellschaften (Art. 46).
 
-2 Sie kann über die Auskunftspflicht (Art. 50) Weisungen erlassen.
-3 Zur Ausübung ihrer Befugnisse kann sie auch nicht zur Bundesverwaltung gehö-
+<sup>2</sup> Der Bundesrat wählt die Mitglieder. Er regelt Organisation und Verfahren der Schiedskommission im Rahmen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^55].
 
-rende Beauftragte beiziehen; diese unterstehen der Schweigepflicht.
-Art. 54
+<sup>3</sup> Die Schiedskommission nimmt für ihre Entscheidungen keine Weisungen entgegen; das Personal des Kommissionssekretariates untersteht für diese Tätigkeit dem Kommissionspräsidenten beziehungsweise der Kommissionspräsidentin.
 
-Massnahmen bei Pflichtverletzungen
+###### Art. 56 Zusammensetzung der Schiedskommission
 
-1 Kommt eine Verwertungsgesellschaft ihren Pflichten nicht nach, so setzt die Auf-
+<sup>1</sup> Die Schiedskommission besteht aus dem Präsidenten beziehungsweise der Präsidentin, zwei beisitzenden Mitgliedern, zwei Ersatzleuten sowie weiteren Mitgliedern.
 
-sichtsbehörde eine angemessene Frist zur Herstellung des rechtmässigen Zustandes;
-wird die Frist nicht eingehalten, so ergreift sie die notwendigen Massnahmen.
-2 Bei Ungehorsam gegen Verfügungen kann die Aufsichtsbehörde nach entspre-
+<sup>2</sup> Die weiteren Mitglieder werden von den Verwertungsgesellschaften und den massgebenden Nutzerverbänden von Werken und Darbietungen vorgeschlagen.
 
-chender Androhung die Bewilligung einschränken oder entziehen.
-3 Die Aufsichtsbehörde kann rechtskräftige Verfügungen auf Kosten der Verwer-
+###### Art. 57 Besetzung für den Entscheid
 
-tungsgesellschaft veröffentlichen.
+<sup>1</sup> Die Schiedskommission entscheidet mit fünf Mitgliedern: dem Präsidenten beziehungsweise der Präsidentin, zwei beisitzenden Mitgliedern und zwei weiteren Mitgliedern.
 
-2. Abschnitt: Aufsicht über die Tarife
-Art. 55
+<sup>2</sup> Der Präsident beziehungsweise die Präsidentin bezeichnet für jedes Geschäft die zwei weiteren Mitglieder, die sachkundig sein müssen. Dabei ist jeweils ein auf Vorschlag der Verwertungsgesellschaften und ein auf Vorschlag der Nutzerverbände gewähltes Mitglied zu berücksichtigen.
 
-Eidgenössische Schiedskommission für die Verwertung
-von Urheberrechten und verwandten Schutzrechten
+<sup>3</sup> Die Zugehörigkeit eines der sachkundigen Mitglieder zu einer Verwertungsgesellschaft oder einem Nutzerverband ist für sich allein kein Ausstandsgrund.
 
-1 Die Eidgenössische Schiedskommission für die Verwertung von Urheberrechten
+###### Art. 58 Administrative Aufsicht
 
-und verwandten Schutzrechten (Schiedskommission) ist zuständig für die Genehmigung der Tarife der Verwertungsgesellschaften (Art. 46).
-2 Der Bundesrat wählt die Mitglieder. Er regelt Organisation und Verfahren der
+<sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement ist administrative Aufsichtsbehörde der Schiedskommission.
 
-Schiedskommission im Rahmen des Verwaltungsverfahrensgesetzes vom 20. Dezember 196842.
+<sup>2</sup> Die Schiedskommission erstattet dem Departement alljährlich Bericht über ihre Geschäftsführung.
 
-41
-42
+###### Art. 59 Tarifgenehmigung
 
-Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Juli 2008
-(AS 2008 2421; BBl 2006 3389).
-SR 172.021
+<sup>1</sup> Die Schiedskommission genehmigt einen ihr vorgelegten Tarif, wenn er in seinem Aufbau und in den einzelnen Bestimmungen angemessen ist.
 
-21
+<sup>2</sup> Sie kann nach Anhörung der am Verfahren beteiligten Verwertungsgesellschaft und der Nutzerverbände (Art. 46 Abs. 2) Änderungen vornehmen.
 
-231.1
+<sup>3</sup> Rechtskräftig genehmigte Tarife sind für die Gerichte verbindlich.
 
-Urheberrecht
+###### Art. 60 Grundsatz der Angemessenheit
 
-3 Die Schiedskommission nimmt für ihre Entscheidungen keine Weisungen entge-
+<sup>1</sup>
 
-gen; das Personal des Kommissionssekretariates untersteht für diese Tätigkeit dem
-Kommissionspräsidenten beziehungsweise der Kommissionspräsidentin.
-Art. 56
+Bei der Festlegung der Entschädigung sind zu berücksichtigen:
 
-Zusammensetzung der Schiedskommission
+- a. der aus der Nutzung des Werks, der Darbietung, des Ton- oder Tonbildträgers oder der Sendung erzielte Ertrag oder hilfsweise der mit der Nutzung verbundene Aufwand;
+- b. die Art und Anzahl der benutzten Werke, Darbietungen, Ton- oder Tonbildträger oder Sendungen;
+- c. das Verhältnis geschützter zu ungeschützten Werken, Darbietungen, Ton-oder Tonbildträger oder Sendungen sowie zu anderen Leistungen.
 
-1 Die Schiedskommission besteht aus dem Präsidenten beziehungsweise der Präsi-
+<sup>2</sup> Die Entschädigung beträgt in der Regel höchstens zehn Prozent des Nutzungsertrags oder -aufwands für die Urheberrechte und höchstens drei Prozent für die verwandten Schutzrechte; sie ist jedoch so festzusetzen, dass die Berechtigten bei einer wirtschaftlichen Verwaltung ein angemessenes Entgelt erhalten.
 
-dentin, zwei beisitzenden Mitgliedern, zwei Ersatzleuten sowie weiteren Mitgliedern.
-2 Die weiteren Mitglieder werden von den Verwertungsgesellschaften und den mass-
+<sup>3</sup> Die Werkverwendungen nach Artikel 19 Absatz 1 Buchstabe b sind tariflich zu begünstigen.
 
-gebenden Nutzerverbänden von Werken und Darbietungen vorgeschlagen.
-Art. 57
+<sup>4</sup> Das Vermieten von Werkexemplaren nach Artikel 13 durch öffentliche oder öffentlich zugängliche Bibliotheken ist zur Wahrung des Vermittlungsauftrags dieser Institution tariflich zu begünstigen.[^56]
 
-Besetzung für den Entscheid
+# 5. Titel: Rechtsschutz
 
-1 Die Schiedskommission entscheidet mit fünf Mitgliedern: dem Präsidenten bezie-
+## 1. Kapitel: Zivilrechtlicher Schutz
 
-hungsweise der Präsidentin, zwei beisitzenden Mitgliedern und zwei weiteren Mitgliedern.
-2 Der Präsident beziehungsweise die Präsidentin bezeichnet für jedes Geschäft die
-zwei weiteren Mitglieder, die sachkundig sein müssen. Dabei ist jeweils ein auf Vorschlag der Verwertungsgesellschaften und ein auf Vorschlag der Nutzerverbände
-gewähltes Mitglied zu berücksichtigen.
-3 Die Zugehörigkeit eines der sachkundigen Mitglieder zu einer Verwertungsgesell-
+###### Art. 61 Feststellungsklage
 
-schaft oder einem Nutzerverband ist für sich allein kein Ausstandsgrund.
-Art. 58
+Wer ein rechtliches Interesse nachweist, kann gerichtlich feststellen lassen, ob ein Recht oder Rechtsverhältnis nach diesem Gesetz vorhanden ist oder fehlt.
 
-Administrative Aufsicht
+###### Art. 62 Leistungsklagen
 
-1 Das Eidgenössische Justiz- und Polizeidepartement ist administrative Aufsichts-
+<sup>1</sup>
 
-behörde der Schiedskommission.
-2 Die Schiedskommission erstattet dem Departement alljährlich Bericht über ihre
+Wer in seinem Urheber- oder verwandten Schutzrecht verletzt oder gefährdet wird, kann vom Gericht verlangen:
 
-Geschäftsführung.
-Art. 59
+- a. eine drohende Verletzung zu verbieten;
+- b. eine bestehende Verletzung zu beseitigen;
+- c.[^57] die beklagte Partei zu verpflichten, Herkunft und Menge der in ihrem Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
 
-Tarifgenehmigung
+<sup>1bis</sup> Eine Gefährdung von Urheber- oder verwandten Schutzrechten liegt insbesondere vor bei Handlungen nach den Artikeln 39*a* Absätze 1 und 3, 39*c* Absätze 1 und 3 sowie bei Verletzung der Pflichten nach Artikel 39*d*.[^58]
 
-1 Die Schiedskommission genehmigt einen ihr vorgelegten Tarif, wenn er in seinem
+<sup>2</sup> Vorbehalten bleiben die Klagen nach dem Obligationenrecht[^59] auf Schadenersatz, auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 
-Aufbau und in den einzelnen Bestimmungen angemessen ist.
-2 Sie kann nach Anhörung der am Verfahren beteiligten Verwertungsgesellschaft
+<sup>3</sup> Wer über eine ausschliessliche Lizenz verfügt, ist selbständig zur Klage berechtigt, sofern dies im Lizenzvertrag nicht ausdrücklich ausgeschlossen worden ist. Alle Lizenznehmer und Lizenznehmerinnen können einer Verletzungsklage beitreten, um ihren eigenen Schaden geltend zu machen.[^60]
 
-und der Nutzerverbände (Art. 46 Abs. 2) Änderungen vornehmen.
-3 Rechtskräftig genehmigte Tarife sind für die Gerichte verbindlich.
+###### Art. 63 Einziehung im Zivilverfahren
 
-Art. 60
+<sup>1</sup> Das Gericht kann die Einziehung und Verwertung oder Vernichtung der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.[^61]
 
-Grundsatz der Angemessenheit
+<sup>2</sup> Ausgenommen sind ausgeführte Werke der Baukunst.
 
-1 Bei der Festlegung der Entschädigung sind zu berücksichtigen:
+###### Art. 64[^62]
 
-a.
+###### Art. 65[^63] Vorsorgliche Massnahmen
 
-22
+Ersucht eine Person um die Anordnung vorsorglicher Massnahmen, so kann sie insbesondere verlangen, dass das Gericht Massnahmen anordnet:
 
-der aus der Nutzung des Werks, der Darbietung, des Ton- oder Tonbildträgers oder der Sendung erzielte Ertrag oder hilfsweise der mit der Nutzung
-verbundene Aufwand;
+- a. zur Beweissicherung;
+- b. zur Ermittlung der Herkunft widerrechtlich hergestellter oder in Verkehr gebrachter Gegenstände;
+- c. zur Wahrung des bestehenden Zustandes; oder
+- d. zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen.
 
-Urheberrechtsgesetz
+###### Art. 66 Veröffentlichung des Urteils
 
-231.1
+Das Gericht kann auf Antrag der obsiegenden Partei anordnen, dass das Urteil auf Kosten der anderen Partei veröffentlicht wird. Es bestimmt Art und Umfang der Veröffentlichung.
 
-b.
+###### Art. 66a[^64] Mitteilung von Urteilen
 
-die Art und Anzahl der benutzten Werke, Darbietungen, Ton- oder Tonbildträger oder Sendungen;
+Die Gerichte stellen rechtskräftige Urteile dem IGE in vollständiger Ausfertigung unentgeltlich zu.
 
-c.
+## 2. Kapitel: Strafbestimmungen
 
-das Verhältnis geschützter zu ungeschützten Werken, Darbietungen, Tonoder Tonbildträger oder Sendungen sowie zu anderen Leistungen.
+###### Art. 67 Urheberrechtsverletzung
 
-2 Die Entschädigung beträgt in der Regel höchstens zehn Prozent des Nutzungs-
+<sup>1</sup>
 
-ertrags oder -aufwands für die Urheberrechte und höchstens drei Prozent für die verwandten Schutzrechte; sie ist jedoch so festzusetzen, dass die Berechtigten bei einer
-wirtschaftlichen Verwaltung ein angemessenes Entgelt erhalten.
-3 Die Werkverwendungen nach Artikel 19 Absatz 1 Buchstabe b sind tariflich zu
+Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:[^65]
 
-begünstigen.
+- a. ein Werk unter einer falschen oder einer andern als der vom Urheber oder von der Urheberin bestimmten Bezeichnung verwendet;
+- b. ein Werk veröffentlicht;
+- c. ein Werk ändert;
+- d. ein Werk zur Schaffung eines Werks zweiter Hand verwendet;
+- e. auf irgendeine Weise Werkexemplare herstellt;
+- f. Werkexemplare anbietet, veräussert oder sonst wie verbreitet;
+- g. ein Werk direkt oder mit Hilfe irgendwelcher Mittel vorträgt, aufführt, vorführt oder anderswo wahrnehmbar macht;
+- g<sup>bis</sup>.[^66] ein Werk mit irgendwelchen Mitteln so zugänglich macht, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
+- h. ein Werk durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, sendet oder ein gesendetes Werk mittels technischer Einrichtungen, deren Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
+- i.[^67] ein zugänglich gemachtes, gesendetes oder weitergesendetes Werk wahrnehmbar macht;
+- k.[^68] sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen;
+- l. ein Computerprogramm vermietet.
 
-5. Titel: Rechtsschutz
-1. Kapitel: Zivilrechtlicher Schutz
-Art. 61
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^69]
 
-Feststellungsklage
+###### Art. 68 Unterlassung der Quellenangabe
 
-Wer ein rechtliches Interesse nachweist, kann gerichtlich feststellen lassen, ob ein
-Recht oder Rechtsverhältnis nach diesem Gesetz vorhanden ist oder fehlt.
-Art. 62
+Wer es vorsätzlich unterlässt, in den gesetzlich vorgesehenen Fällen (Art. 25 und 28) die benützte Quelle und, falls er in ihr genannt ist, den Urheber anzugeben, wird auf Antrag der in ihren Rechten verletzten Person mit Busse bestraft.
 
-Leistungsklagen
+###### Art. 69 Verletzung von verwandten Schutzrechten
 
-1 Wer in seinem Urheber- oder verwandten Schutzrecht verletzt oder gefährdet wird,
+<sup>1</sup>
 
-kann vom Gericht verlangen:
-a.
+Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:[^70]
 
-eine drohende Verletzung zu verbieten;
+- a. eine Werkdarbietung durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, sendet;
+- b. eine Werkdarbietung auf Ton‑, Tonbild- oder Datenträger aufnimmt;
+- c. Vervielfältigungsexemplare einer Werkdarbietung anbietet, veräussert oder sonst wie verbreitet;
+- d. eine gesendete Werkdarbietung mittels technischer Einrichtungen, deren Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
+- e.[^71] eine zugänglich gemachte, gesendete oder weitergesendete Werkdarbietung wahrnehmbar macht;
+- e<sup>bis</sup>.[^72] eine Werkdarbietung unter einem falschen oder einem anderen als dem vom ausübenden Künstler oder von der ausübenden Künstlerin bestimmten Künstlernamen verwendet;
+- e<sup>ter</sup>.[^73] eine Werkdarbietung, einen Ton- oder Tonbildträger oder eine Sendung mit irgendwelchen Mitteln so zugänglich macht, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
+- f. einen Ton- oder Tonbildträger vervielfältigt, die Vervielfältigungsexemplare anbietet, veräussert oder sonst wie verbreitet;
+- g. eine Sendung weitersendet;
+- h. eine Sendung auf Ton‑, Tonbild- oder Datenträger aufnimmt;
+- i. eine auf Ton‑, Tonbild- oder Datenträger festgelegte Sendung vervielfältigt oder solche Vervielfältigungsexemplare verbreitet;
+- k.[^74] sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem Besitz befindlichen Träger einer nach Artikel 33, 36 oder 37 geschützten Leistung, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
 
-b.
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^75]
 
-eine bestehende Verletzung zu beseitigen;
+###### Art. 69a[^76] Verletzung des Schutzes von technischen Massnahmen und <br>von Informationen für die Wahrnehmung von Rechten
 
-c.43 die beklagte Partei zu verpflichten, Herkunft und Menge der in ihrem Besitz
-befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
-1bis Eine Gefährdung von Urheber- oder verwandten Schutzrechten liegt insbesondere vor bei Handlungen nach den Artikeln 39a Absätze 1 und 3 sowie 39c
-Absätze 1 und 3.44
-2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht45 auf Schadenersatz,
-auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
-3 Wer über eine ausschliessliche Lizenz verfügt, ist selbständig zur Klage berechtigt,
+<sup>1</sup>
 
-sofern dies im Lizenzvertrag nicht ausdrücklich ausgeschlossen worden ist. Alle
-43
-44
-45
+Auf Antrag der in ihrem Schutz verletzten Person wird mit Busse bestraft, wer vorsätzlich und unrechtmässig:
 
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-SR 220
+- a. wirksame technische Massnahmen nach Artikel 39*a* Absatz 2 mit der Absicht umgeht, eine gesetzlich unerlaubte Verwendung von Werken oder anderen Schutzobjekten vorzunehmen;
+- b.
+  Vorrichtungen, Erzeugnisse oder Bestandteile herstellt, einführt, anbietet, veräussert oder sonst wie verbreitet, vermietet, zum Gebrauch überlässt, dafür wirbt oder zu Erwerbszwecken besitzt oder Dienstleistungen erbringt, die:
+  - 1. Gegenstand einer Verkaufsförderung, Werbung oder Vermarktung mit dem Ziel der Umgehung wirksamer technischer Massnahmen sind,
+  - 2. abgesehen von der Umgehung wirksamer technischer Massnahmen nur einen begrenzten wirtschaftlichen Zweck oder Nutzen haben, oder
+  - 3. hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die Umgehung wirksamer technischer Massnahmen zu ermöglichen oder zu erleichtern;
+- c. elektronische Informationen zur Wahrnehmung der Urheber- und verwandten Schutzrechte nach Artikel 39*c* Absatz 2 entfernt oder ändert;
+- d. Werke oder andere Schutzobjekte, an denen Informationen über die Wahrnehmung von Rechten nach Artikel 39*c* Absatz 2 entfernt oder geändert wurden, vervielfältigt, einführt, anbietet, veräussert oder sonstwie verbreitet, sendet, wahrnehmbar oder zugänglich macht.
 
-23
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
-231.1
+<sup>3</sup> Handlungen nach Absatz 1 Buchstaben c und d sind nur strafbar, wenn sie von einer Person vorgenommen werden, der bekannt ist oder den Umständen nach bekannt sein muss, dass sie damit die Verletzung eines Urheber- oder verwandten Schutzrechts veranlasst, ermöglicht, erleichtert oder verschleiert.
 
-Urheberrecht
+###### Art. 70[^77] Unerlaubte Geltendmachung von Rechten
 
-Lizenznehmer und Lizenznehmerinnen können einer Verletzungsklage beitreten, um
-ihren eigenen Schaden geltend zu machen.46
-Art. 63
+Wer ohne erforderliche Bewilligung (Art. 41) Urheber- oder verwandte Schutzrechte geltend macht, deren Verwertung der Bundesaufsicht unterstellt ist (Art. 40), wird mit Busse bestraft.
 
-Einziehung im Zivilverfahren
+###### Art. 71 Widerhandlungen in Geschäftsbetrieben
 
-1 Das Gericht kann die Einziehung und Verwertung oder Vernichtung der wider-
+Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^78] anwendbar.
 
-rechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.47
-2 Ausgenommen sind ausgeführte Werke der Baukunst.
+###### Art. 72[^79] Einziehung im Strafverfahren
 
-Art. 6448
-Art. 6549
+Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuches[^80] eingezogen werden.
 
-Vorsorgliche Massnahmen
+###### Art. 73 Strafverfolgung
 
-Ersucht eine Person um die Anordnung vorsorglicher Massnahmen, so kann sie
-insbesondere verlangen, dass das Gericht Massnahmen anordnet:
-a.
+<sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-zur Beweissicherung;
+<sup>2</sup> Widerhandlungen nach Artikel 70 werden vom IGE nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^81] verfolgt und beurteilt.
 
-b.
+## 3. Kapitel:[^82] Beschwerde an das Bundesverwaltungsgericht
 
-zur Ermittlung der Herkunft widerrechtlich hergestellter oder in Verkehr gebrachter Gegenstände;
+###### Art. 74
 
-c.
+<sup>1</sup> Gegen Verfügungen des IGE und der Schiedskommission kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
-zur Wahrung des bestehenden Zustandes; oder
+<sup>2</sup>
 
-d.
+Das Beschwerdeverfahren vor dem Bundesverwaltungsgericht richtet sich nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^83] und dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^84] (VwVG). Vorbehalten bleiben folgende Ausnahmen:
 
-zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen.
+- a. Beschwerden gegen Verfügungen der Schiedskommission haben keine aufschiebende Wirkung; eine Erteilung der aufschiebenden Wirkung im Einzelfall ist ausgeschlossen.
+- b. Artikel 53 VwVG ist nicht anwendbar.
+- c. Zur Einreichung einer Vernehmlassung setzt das Bundesverwaltungsgericht eine Frist von höchstens 30 Tagen; diese kann nicht erstreckt werden.
+- d. Ein weiterer Schriftenwechsel nach Artikel 57 Absatz 2 VwVG findet in der Regel nicht statt.[^85]
 
-Art. 66
+## 4. Kapitel: Hilfeleistung der Eidgenössischen Zollverwaltung[^86]
 
-Veröffentlichung des Urteils
+###### Art. 75[^87] Anzeige verdächtiger Waren
 
-Das Gericht kann auf Antrag der obsiegenden Partei anordnen, dass das Urteil auf
-Kosten der anderen Partei veröffentlicht wird. Es bestimmt Art und Umfang der
-Veröffentlichung.
-Art. 66a50
+<sup>1</sup> Die Eidgenössische Zollverwaltung (EZV) ist ermächtigt, die Inhaber und Inhaberinnen der Urheber- oder der verwandten Schutzrechte sowie die zugelassenen Verwertungsgesellschaften zu benachrichtigen, wenn der Verdacht besteht, dass die Ein-, Aus- oder Durchfuhr von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst.[^88]
 
-Mitteilung von Urteilen
+<sup>2</sup> In diesem Fall ist die EZV[^89] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit die antragsberechtigten Personen einen Antrag nach Artikel 76 Absatz 1 stellen können.
 
-Die Gerichte stellen rechtskräftige Urteile dem IGE in vollständiger Ausfertigung
-unentgeltlich zu.
+###### Art. 76 Antrag auf Hilfeleistung
 
-46
-47
-48
-49
-50
+<sup>1</sup> Haben Inhaber oder Inhaberinnen beziehungsweise klageberechtigte Lizenznehmer oder Lizenznehmerinnen von Urheber- oder von verwandten Schutzrechten oder eine zugelassene Verwertungsgesellschaft konkrete Anhaltspunkte dafür, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so können sie bei der EZV schriftlich beantragen, die Freigabe der Waren zu verweigern.[^90]
 
-24
+<sup>2</sup> Die Antragsteller haben alle ihnen greifbaren zweckdienlichen Angaben zu machen, welche die EZV benötigt, um über den Antrag entscheiden zu können. Sie übergeben ihr namentlich eine genaue Beschreibung der Waren.
 
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Aufgehoben durch Anhang I Ziff. II 9 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Fassung gemäss Anhang 1 Ziff. II 9 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft
-seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
+<sup>3</sup> Die EZV entscheidet endgültig über den Antrag. Sie kann eine Gebühr zur Deckung der Verwaltungskosten erheben.[^91]
 
-Urheberrechtsgesetz
+###### Art. 77[^92] Zurückbehalten von Waren
 
-231.1
+<sup>1</sup> Hat die EZV aufgrund eines Antrags nach Artikel 76 Absatz 1 den begründeten Verdacht, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so teilt sie dies einerseits dem Antragsteller oder der Antragstellerin und andererseits dem Anmelder, Besitzer oder Eigentümer beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin der Ware mit.[^93]
 
-2. Kapitel: Strafbestimmungen
-Art. 67
+<sup>2</sup> Die EZV behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller oder die Antragstellerin vorsorgliche Massnahmen erwirken kann.
 
-Urheberrechtsverletzung
+<sup>3</sup> In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
 
-1 Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu
+###### Art. 77a[^94] Proben oder Muster
 
-einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:51
-a.
+<sup>1</sup> Während des Zurückbehaltens der Ware ist die EZV ermächtigt, dem Antragsteller oder der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm oder ihr die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
-ein Werk unter einer falschen oder einer andern als der vom Urheber oder
-von der Urheberin bestimmten Bezeichnung verwendet;
+<sup>2</sup> Die Proben oder Muster werden auf Kosten des Antragstellers oder der Antragstellerin entnommen und versandt.
 
-b.
+<sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster beim Antragsteller oder bei der Antragstellerin, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-ein Werk veröffentlicht;
+###### Art. 77b[^95] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
-c.
+<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 77 Absatz 1 informiert die EZV den Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 77*a* Absatz 1.
 
-ein Werk ändert;
+<sup>2</sup> Der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin kann verlangen, zur Wahrung seiner beziehungsweise ihrer Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwesend zu sein.
 
-d.
+<sup>3</sup> Die EZV kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin die Übergabe von Proben oder Mustern verweigern.
 
-ein Werk zur Schaffung eines Werks zweiter Hand verwendet;
+###### Art. 77c[^96] Antrag auf Vernichtung der Ware
 
-e.
+<sup>1</sup> Zusammen mit dem Antrag nach Artikel 76 Absatz 1 kann der Antragsteller oder die Antragstellerin der EZV schriftlich beantragen, die Ware zu vernichten.
 
-auf irgendeine Weise Werkexemplare herstellt;
+<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt die EZV dies dem Anmelder, Besitzer oder Eigentümer beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin der Ware im Rahmen der Mitteilung nach Artikel 77 Absatz 1 mit.
 
-f.
+<sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 77 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-Werkexemplare anbietet, veräussert oder sonst wie verbreitet;
+###### Art. 77d[^97] Zustimmung
 
-g.
+<sup>1</sup> Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin erforderlich.
 
-ein Werk direkt oder mit Hilfe irgendwelcher Mittel vorträgt, aufführt, vorführt oder anderswo wahrnehmbar macht;
+<sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin die Vernichtung nicht innerhalb der Fristen nach Artikel 77 Absätze 2 und 3 ausdrücklich ablehnt.
 
-gbis.52 ein Werk mit irgendwelchen Mitteln so zugänglich macht, dass Personen
-von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
-h.
+###### Art. 77e[^98] Beweismittel
 
-ein Werk durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, sendet oder ein gesendetes Werk mittels technischer Einrichtungen,
-deren Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
+Vor der Vernichtung der Ware entnimmt die EZV Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-i.53 ein zugänglich gemachtes, gesendetes oder weitergesendetes Werk wahrnehmbar macht;
-k.54 sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem
-Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer
-Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen;
-l.
+###### Art. 77f[^99] Schadenersatz
 
-ein Computerprogramm vermietet.
+<sup>1</sup> Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich der Antragsteller oder die Antragstellerin für den entstandenen Schaden.
 
-2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
+<sup>2</sup> Hat der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin der Vernichtung schriftlich zugestimmt, so entstehen gegenüber dem Antragsteller oder der Antragstellerin auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der
-Freiheitsstrafe ist eine Geldstrafe zu verbinden.55
+###### Art. 77g[^100] Kosten
 
-51
-52
-53
-54
-55
+<sup>1</sup> Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers oder der Antragstellerin.
 
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
+<sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 77*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 77*f* Absatz 1.
 
-25
+###### Art. 77h[^101] Haftungserklärung und Schadenersatz
 
-231.1
-Art. 68
+<sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann die EZV das Zurückbehalten davon abhängig machen, dass der Antragsteller oder die Antragstellerin ihr eine Haftungserklärung abgibt. An deren Stelle kann die EZV vom Antragsteller oder von der Antragstellerin in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
-Urheberrecht
+<sup>2</sup> Der Antragsteller oder die Antragstellerin muss den Schaden, der durch das Zurückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
 
-Unterlassung der Quellenangabe
+# 5a. Titel:[^102] Bearbeitung von Personendaten zum Zweck der Strafantragsstellung oder der Strafanzeigeerstattung
 
-Wer es vorsätzlich unterlässt, in den gesetzlich vorgesehenen Fällen (Art. 25 und 28)
-die benützte Quelle und, falls er in ihr genannt ist, den Urheber anzugeben, wird auf
-Antrag der in ihren Rechten verletzten Person mit Busse bestraft.
-Art. 69
+###### Art. 77i
 
-Verletzung von verwandten Schutzrechten
+<sup>1</sup> Die Rechtsinhaber und -inhaberinnen, die in ihren Urheberrechten oder in ihren verwandten Schutzrechten verletzt werden, dürfen Personendaten bearbeiten, soweit dies zum Zweck der Strafantragsstellung oder der Strafanzeigeerstattung notwendig ist und sie rechtmässig darauf zugreifen können. Sie dürfen diese Daten auch für die adhäsionsweise Geltendmachung von zivilrechtlichen Ansprüchen oder für deren Geltendmachung nach abgeschlossenem Strafverfahren verwenden.
 
-1 Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu
+<sup>2</sup> Sie haben den Zweck der Datenbearbeitung, die Art der bearbeiteten Daten und den Umfang der Datenbearbeitung offenzulegen.
 
-einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:56
-a.
+<sup>3</sup> Sie dürfen die Personendaten nach Absatz 1 nicht mit Daten verknüpfen, die zu anderen Zwecken gesammelt wurden.
 
-eine Werkdarbietung durch Radio, Fernsehen oder ähnliche Verfahren, auch
-über Leitungen, sendet;
+# 6. Titel: Schlussbestimmungen
 
-b.
+## 1. Kapitel: Vollzug und Aufhebung bisherigen Rechts
 
-eine Werkdarbietung auf Ton-, Tonbild- oder Datenträger aufnimmt;
-
-c.
-
-Vervielfältigungsexemplare einer Werkdarbietung anbietet, veräussert oder
-sonst wie verbreitet;
-
-d.
-
-eine gesendete Werkdarbietung mittels technischer Einrichtungen, deren
-Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
-
-e.57 eine zugänglich gemachte, gesendete oder weitergesendete Werkdarbietung
-wahrnehmbar macht;
-ebis.58 eine Werkdarbietung unter einem falschen oder einem anderen als dem
-vom ausübenden Künstler oder von der ausübenden Künstlerin bestimmten
-Künstlernamen verwendet;
-eter.59 eine Werkdarbietung, einen Ton- oder Tonbildträger oder eine Sendung
-mit irgendwelchen Mitteln so zugänglich macht, dass Personen von Orten
-und zu Zeiten ihrer Wahl dazu Zugang haben;
-f.
-
-einen Ton- oder Tonbildträger vervielfältigt, die Vervielfältigungsexemplare
-anbietet, veräussert oder sonst wie verbreitet;
-
-g.
-
-eine Sendung weitersendet;
-
-h.
-
-eine Sendung auf Ton-, Tonbild- oder Datenträger aufnimmt;
-
-i.
-
-eine auf Ton-, Tonbild- oder Datenträger festgelegte Sendung vervielfältigt
-oder solche Vervielfältigungsexemplare verbreitet;
-
-k.60 sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem
-Besitz befindlichen Träger einer nach Artikel 33, 36 oder 37 geschützten
-Leistung, die widerrechtlich hergestellt oder in Verkehr gebracht worden
-56
-57
-58
-59
-60
-
-26
-
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-
-Urheberrechtsgesetz
-
-231.1
-
-sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
-2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
-
-verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der
-Freiheitsstrafe ist eine Geldstrafe zu verbinden.61
-Art. 69a62
-
-Verletzung des Schutzes von technischen Massnahmen und
-von Informationen für die Wahrnehmung von Rechten
-
-1 Auf Antrag der in ihrem Schutz verletzten Person wird mit Busse bestraft, wer
-
-vorsätzlich und unrechtmässig:
-a.
-
-wirksame technische Massnahmen nach Artikel 39a Absatz 2 mit der Absicht umgeht, eine gesetzlich unerlaubte Verwendung von Werken oder anderen Schutzobjekten vorzunehmen;
-
-b.
-
-Vorrichtungen, Erzeugnisse oder Bestandteile herstellt, einführt, anbietet,
-veräussert oder sonst wie verbreitet, vermietet, zum Gebrauch überlässt, dafür wirbt oder zu Erwerbszwecken besitzt oder Dienstleistungen erbringt,
-die:
-1. Gegenstand einer Verkaufsförderung, Werbung oder Vermarktung mit
-dem Ziel der Umgehung wirksamer technischer Massnahmen sind,
-2. abgesehen von der Umgehung wirksamer technischer Massnahmen nur
-einen begrenzten wirtschaftlichen Zweck oder Nutzen haben, oder
-3. hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden,
-um die Umgehung wirksamer technischer Massnahmen zu ermöglichen
-oder zu erleichtern;
-
-c.
-
-elektronische Informationen zur Wahrnehmung der Urheber- und verwandten Schutzrechte nach Artikel 39c Absatz 2 entfernt oder ändert;
-
-d.
-
-Werke oder andere Schutzobjekte, an denen Informationen über die Wahrnehmung von Rechten nach Artikel 39c Absatz 2 entfernt oder geändert
-wurden, vervielfältigt, einführt, anbietet, veräussert oder sonstwie verbreitet,
-sendet, wahrnehmbar oder zugänglich macht.
-
-2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
-
-verfolgt. Die Strafe ist Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
-3 Handlungen nach Absatz 1 Buchstaben c und d sind nur strafbar, wenn sie von
-
-einer Person vorgenommen werden, der bekannt ist oder den Umständen nach bekannt sein muss, dass sie damit die Verletzung eines Urheber- oder verwandten
-Schutzrechts veranlasst, ermöglicht, erleichtert oder verschleiert.
-
-61
-62
-
-Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497; BBl 2006 3389).
-
-27
-
-231.1
-Art. 7063
-
-Urheberrecht
-
-Unerlaubte Geltendmachung von Rechten
-
-Wer ohne erforderliche Bewilligung (Art. 41) Urheber- oder verwandte Schutzrechte
-geltend macht, deren Verwertung der Bundesaufsicht unterstellt ist (Art. 40), wird
-mit Busse bestraft.
-Art. 71
-
-Widerhandlungen in Geschäftsbetrieben
-
-Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197464 anwendbar.
-Art. 7265
-
-Einziehung im Strafverfahren
-
-Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuches66 eingezogen werden.
-Art. 73
-
-Strafverfolgung
-
-1 Die Strafverfolgung ist Sache der Kantone.
-2 Widerhandlungen nach Artikel 70 werden vom IGE nach dem Verwaltungsstraf-
-
-rechtsgesetz vom 22. März 197467 verfolgt und beurteilt.
-
-3. Kapitel:68 Beschwerde an das Bundesverwaltungsgericht
-Art. 74
-1 Gegen Verfügungen der Aufsichtsbehörde und der Schiedskommission kann beim
-
-Bundesverwaltungsgericht Beschwerde geführt werden.
-2 Beschwerden
-
-gegen Verfügungen der Schiedskommission haben nur aufschiebende Wirkung, wenn der Instruktionsrichter des Bundesverwaltungsgerichts dies
-von Amtes wegen oder auf Antrag einer Partei anordnet.
-
-63
-64
-65
-66
-67
-68
-
-28
-
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-SR 313.0
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-SR 311.0
-SR 313.0
-Fassung gemäss Anhang Ziff. 19 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-Urheberrechtsgesetz
-
-231.1
-
-4. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 7569
-
-Anzeige verdächtiger Waren
-
-1 Die Zollverwaltung ist ermächtigt, die Inhaber oder Inhaberinnen der Urheber-
-
-oder der verwandten Schutzrechte sowie die zugelassenen Verwertungsgesellschaften zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht,
-deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst.70
-2 In diesem Fall ist die Zollverwaltung ermächtigt, die Waren während drei Werk-
-
-tagen zurückzubehalten, damit die antragsberechtigten Personen einen Antrag nach
-Artikel 76 Absatz 1 stellen können.
-Art. 76
-
-Antrag auf Hilfeleistung
-
-1 Haben Inhaber oder Inhaberinnen beziehungsweise klageberechtigte Lizenznehmer
-
-oder Lizenznehmerinnen von Urheber- oder von verwandten Schutzrechten oder
-eine zugelassene Verwertungsgesellschaft konkrete Anhaltspunkte dafür, dass das
-Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet
-von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so können sie bei der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu
-verweigern.71
-2 Die Antragsteller haben alle ihnen greifbaren zweckdienlichen Angaben zu ma-
-
-chen, welche die Zollverwaltung benötigt, um über den Antrag entscheiden zu können. Sie übergeben ihr namentlich eine genaue Beschreibung der Waren.
-3 Die Zollverwaltung entscheidet endgültig über den Antrag. Sie kann eine Gebühr
-
-zur Deckung der Verwaltungskosten erheben.72
-Art. 7773
-
-Zurückbehalten von Waren
-
-1 Hat die Zollverwaltung aufgrund eines Antrags nach Artikel 76 Absatz 1 den
-
-begründeten Verdacht, dass das Verbringen ins schweizerische Zollgebiet oder aus
-dem schweizerischen Zollgebiet von Waren gegen die in der Schweiz geltende
-Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so
-teilt sie dies einerseits dem Antragsteller oder der Antragstellerin und andererseits
-69
-70
-71
-72
-73
-
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-
-29
-
-231.1
-
-Urheberrecht
-
-dem Anmelder, Besitzer oder Eigentümer beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin der Ware mit.74
-2 Die Zollverwaltung behält die Ware bis höchstens zehn Werktage vom Zeitpunkt
-
-der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller oder die Antragstellerin vorsorgliche Massnahmen erwirken kann.
-3 In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werk-
-
-tagen zurückbehalten.
-Art. 77a75
-
-Proben oder Muster
-
-1 Während des Zurückbehaltens der Ware ist die Zollverwaltung ermächtigt, dem
-
-Antragsteller oder der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu
-übergeben oder zuzusenden oder ihm oder ihr die Besichtigung der zurückbehaltenen Ware zu gestatten.
-2 Die Proben oder Muster werden auf Kosten des Antragstellers oder der Antrag-
-
-stellerin entnommen und versandt.
-3 Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Ver-
-
-bleiben Proben oder Muster beim Antragsteller oder bei der Antragstellerin, so
-unterliegen sie den Bestimmungen der Zollgesetzgebung.
-Art. 77b76
-
-Wahrung von Fabrikations- und Geschäftsgeheimnissen
-
-1 Gleichzeitig
-
-mit der Benachrichtigung nach Artikel 77 Absatz 1 informiert die
-Zollverwaltung den Anmelder, Besitzer oder Eigentümer beziehungsweise die
-Anmelderin, Besitzerin oder Eigentümerin der Ware über die mögliche Übergabe
-von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach
-Artikel 77a Absatz 1.
-
-2 Der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besit-
-
-zerin oder Eigentümerin kann verlangen, zur Wahrung seiner beziehungsweise ihrer
-Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwesend zu sein.
-3 Die Zollverwaltung kann auf begründeten Antrag des Anmelders, Besitzers oder
-
-Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin die
-Übergabe von Proben oder Mustern verweigern.
-
-74
-75
-76
-
-30
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-
-Urheberrechtsgesetz
-
-Art. 77c77
-
-231.1
-
-Antrag auf Vernichtung der Ware
-
-1 Zusammen mit dem Antrag nach Artikel 76 Absatz 1 kann der Antragsteller oder
-
-die Antragstellerin der Zollverwaltung schriftlich beantragen, die Ware zu vernichten.
-2 Wird ein Antrag auf Vernichtung gestellt, so teilt die Zollverwaltung dies dem
-
-Anmelder, Besitzer oder Eigentümer beziehungsweise der Anmelderin, Besitzerin
-oder Eigentümerin der Ware im Rahmen der Mitteilung nach Artikel 77 Absatz 1
-mit.
-3 Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 77
-
-Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
-Art. 77d78
-
-Zustimmung
-
-1 Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder
-
-Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin erforderlich.
-2 Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer
-beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin die Vernichtung
-nicht innerhalb der Fristen nach Artikel 77 Absätze 2 und 3 ausdrücklich ablehnt.
-
-Art. 77e79
-
-Beweismittel
-
-Vor der Vernichtung der Ware entnimmt die Zollverwaltung Proben oder Muster
-und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
-Art. 77f80
-
-Schadenersatz
-
-1 Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich
-
-der Antragsteller oder die Antragstellerin für den entstandenen Schaden.
-2 Hat der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin,
-
-Besitzerin oder Eigentümerin der Vernichtung schriftlich zugestimmt, so entstehen
-gegenüber dem Antragsteller oder der Antragstellerin auch dann keine Ansprüche
-auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
-
-77
-78
-79
-80
-
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-
-31
-
-231.1
-
-Urheberrecht
-
-Art. 77g81
-
-Kosten
-
-1 Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers oder der Antrag-
-
-stellerin.
-2 Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern
-
-nach Artikel 77e entscheidet das Gericht im Zusammenhang mit der Beurteilung der
-Schadenersatzansprüche nach Artikel 77f Absatz 1.
-Art. 77h82
-
-Haftungserklärung und Schadenersatz
-
-1 Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann die
-
-Zollverwaltung das Zurückbehalten davon abhängig machen, dass der Antragsteller
-oder die Antragstellerin ihr eine Haftungserklärung abgibt. An deren Stelle kann die
-Zollverwaltung vom Antragsteller oder von der Antragstellerin in begründeten
-Fällen eine angemessene Sicherheitsleistung verlangen.
-2 Der Antragsteller oder die Antragstellerin muss den Schaden, der durch das Zu-
-
-rückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist,
-ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als
-unbegründet erweisen.
-
-6. Titel: Schlussbestimmungen
-1. Kapitel: Vollzug und Aufhebung bisherigen Rechts
-Art. 78
-
-Ausführungsbestimmungen
+###### Art. 78 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 79
 
-Aufhebung von Bundesgesetzen
+###### Art. 79 Aufhebung von Bundesgesetzen
 
 Es werden aufgehoben:
 
-81
-82
-83
-84
+- a. das Bundesgesetz vom 7. Dezember 1922[^103] betreffend das Urheberrecht an Werken der Literatur und Kunst;
+- b. das Bundesgesetz vom 25. September 1940[^104] betreffend die Verwertung von Urheberrechten.
 
-32
+## 2. Kapitel: Übergangsbestimmungen
 
-a.
+###### Art. 80 Bestehende Schutzobjekte
 
-das Bundesgesetz vom 7. Dezember 192283 betreffend das Urheberrecht an
-Werken der Literatur und Kunst;
+<sup>1</sup> Dieses Gesetz gilt auch für Werke, Darbietungen, Ton- und Tonbildträger sowie Sendungen, die vor seinem Inkrafttreten geschaffen waren.
 
-b.
+<sup>2</sup> War die Verwendung eines Werkes, einer Darbietung, eines Ton- und Tonbildträgers oder einer Sendung, die nach diesem Gesetz widerrechtlich wäre, bisher erlaubt, so darf sie vollendet werden, wenn sie vor dem Inkrafttreten dieses Gesetzes begonnen wurde.
 
-das Bundesgesetz vom 25. September 194084 betreffend die Verwertung von
-Urheberrechten.
+###### Art. 81 Bestehende Verträge
 
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-[BS 2 817; AS 1955 855]
-[BS 2 834]
+<sup>1</sup> Vor Inkrafttreten dieses Gesetzes abgeschlossene Verträge über Urheber- oder verwandte Schutzrechte und aufgrund solcher Verträge getroffene Verfügungen bleiben nach dem bisherigen Recht wirksam.
 
-Urheberrechtsgesetz
+<sup>2</sup> Soweit nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf Rechte, die erst durch dieses Gesetz geschaffen werden.
 
-231.1
+<sup>3</sup> Die Artikel 13*a* und 35*a* sind nicht anwendbar auf Verträge, die vor Inkrafttreten der Änderung vom 27. September 2019 abgeschlossen wurden.[^105]
 
-2. Kapitel: Übergangsbestimmungen
-Art. 80
+###### Art. 81a[^106] Klagebefugnis von Lizenznehmern
 
-Bestehende Schutzobjekte
+Die Artikel 62 Absatz 3 und 65 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
-1 Dieses Gesetz gilt auch für Werke, Darbietungen, Ton- und Tonbildträger sowie
+###### Art. 82 Bewilligungen für die Verwertung von Urheberrechten
 
-Sendungen, die vor seinem Inkrafttreten geschaffen waren.
-2 War die Verwendung eines Werkes, einer Darbietung, eines Ton- und Tonbildträ-
+Die nach dem Bundesgesetz vom 25. September 1940[^107] betreffend die Verwertung von Urheberrechten zugelassenen Verwertungsgesellschaften müssen innert sechs Monaten nach Inkrafttreten dieses Gesetzes um eine neue Bewilligung (Art. 41) nachsuchen.
 
-gers oder einer Sendung, die nach diesem Gesetz widerrechtlich wäre, bisher erlaubt,
-so darf sie vollendet werden, wenn sie vor dem Inkrafttreten dieses Gesetzes begonnen wurde.
-Art. 81
+###### Art. 83 Tarife
 
-Bestehende Verträge
+<sup>1</sup> Nach altem Recht genehmigte Tarife der konzessionierten Verwertungsgesellschaften bleiben bis zum Ablauf ihrer Gültigkeitsdauer in Kraft.
 
-1 Vor Inkrafttreten dieses Gesetzes abgeschlossene Verträge über Urheber- oder ver-
+<sup>2</sup> Vergütungen nach den Artikeln 13, 20 und 35 sind ab Inkrafttreten dieses Gesetzes geschuldet; sie können ab Genehmigung des entsprechenden Tarifes geltend gemacht werden.
 
-wandte Schutzrechte und aufgrund solcher Verträge getroffene Verfügungen bleiben
-nach dem bisherigen Recht wirksam.
-2 Soweit
+## 3. Kapitel: Referendum und Inkrafttreten
 
-nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf
-Rechte, die erst durch dieses Gesetz geschaffen werden.
-Art. 81a85
+###### Art. 84
 
-Klagebefugnis von Lizenznehmern
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Die Artikel 62 Absatz 3 und 65 Absatz 5 sind nur auf Lizenzverträge anwendbar, die
-nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen
-oder bestätigt worden sind.
-Art. 82
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Bewilligungen für die Verwertung von Urheberrechten
+Datum des Inkrafttretens:[^108] 1. Juli 1993 <br>Art. 74 Abs. 1: 1. Januar 1994.
 
-Die nach dem Bundesgesetz vom 25. September 194086 betreffend die Verwertung
-von Urheberrechten zugelassenen Verwertungsgesellschaften müssen innert sechs
-Monaten nach Inkrafttreten dieses Gesetzes um eine neue Bewilligung (Art. 41)
-nachsuchen.
-Art. 83
-
-Tarife
-
-1 Nach
-
-altem Recht genehmigte Tarife der konzessionierten Verwertungsgesellschaften bleiben bis zum Ablauf ihrer Gültigkeitsdauer in Kraft.
-
-2 Vergütungen nach den Artikeln 13, 20 und 35 sind ab Inkrafttreten dieses Gesetzes
-
-geschuldet; sie können ab Genehmigung des entsprechenden Tarifes geltend gemacht werden.
-
-85
-86
-
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-[BS 2 834]
-
-33
-
-231.1
-
-3. Kapitel: Referendum und Inkrafttreten
-Art. 84
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens:87 1. Juli 1993
-Art. 74 Abs. 1: 1. Januar 1994.
-
-87
-
-34
-
-BRB vom 26. April 1993
-
-Urheberrecht
+[^1]: SR 101
+[^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^3]: BBl 1989 III 477
+[^4]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^5]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^6]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^7]: Eingefügt durch Art. 36 Ziff. 3 des Filmgesetzes vom 14. Dez. 2001 (AS 2002 1904; BBl 2000 5429). Fassung gemäss Ziff. II des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^8]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^9]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^10]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^11]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^12]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^13]: SR 784.40
+[^14]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 (AS 2008 2421; BBl 2006 3389). Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^15]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^16]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 (AS 2008 2421; BBl 2006 3389). Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^17]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^18]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^19]: SR 784.40
+[^20]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 (AS 2008 2421; BBl 2006 3389). Fassung gemäss Anhang des BB vom 21. Juni 2019 über die Genehmigung des Vertrags von Marrakesch über die Erleichterung des Zugangs zu veröffentlichten Werken für blinde, sehbehinderte oder sonst lesebehinderte Menschen und über seine Umsetzung, in Kraft seit 1. April 2020 (AS 2020 1013; BBl 2018 591).
+[^21]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^22]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^23]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^24]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^25]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^26]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^27]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^28]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^29]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^30]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^31]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^32]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^33]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^34]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^35]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^36]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^37]: SR 210
+[^38]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^39]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^40]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^41]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^42]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^43]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^44]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^45]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^46]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2421; BBl 2006 3389).
+[^47]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^48]: Ausdruck gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.
+[^49]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^50]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^51]: Ausdruck gemäss Ziff. I Abs. 1 des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^52]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^53]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^54]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^55]: SR 172.021
+[^56]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^57]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^58]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007 (AS 2008 2497; BBl 2006 3389). Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^59]: SR 220
+[^60]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^61]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^62]: Aufgehoben durch Anhang I Ziff. II 9 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^63]: Fassung gemäss Anhang 1 Ziff. II 9 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^64]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^65]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^66]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^67]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^68]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^69]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^70]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^71]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^72]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^73]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^74]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^75]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^76]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^77]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^78]: SR 313.0
+[^79]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^80]: SR 311.0
+[^81]: SR 313.0
+[^82]: Fassung gemäss Anhang Ziff. 19 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^83]: SR 173.32
+[^84]: SR 172.021
+[^85]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^86]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^87]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^88]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^89]: Ausdruck gemäss Ziff. I Abs. 2 des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^90]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^91]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^92]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^93]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^94]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^96]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^97]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^98]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^99]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^100]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^101]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^102]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^103]: [BS 2 817; AS 1955 855]
+[^104]: [BS 2 834]
+[^105]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^106]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^107]: [BS 2 834]
+[^108]: BRB vom 26. April 1993
