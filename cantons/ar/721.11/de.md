@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/8954/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 2. Dezember 2003 (Stand 1. Januar 2019)
+vom 2. Dezember 2003 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf das Gesetz vom 12. Mai 2003 über die Raumplanung und das
@@ -78,17 +78,17 @@ c)
 d)
 e)
 
+Art. 2
+
 Die beiden in Frage stehenden Grundstücke sind höchstens durch
-eine Quartierstrasse oder ein kleines Fliessgewässer voneinander getrennt;
+eine Quartierstrasse oder ein kleines Fliessgewässer voneinander
+getrennt;
 der Zonenzweck wird nicht unterlaufen;
 es stehen keine anderen öffentlichen Interessen entgegen;
 die betroffene Grundeigentümerschaft hat schriftlich auf die entsprechende Ausnützung auf ihrem Grundstück verzichtet;
 die zuständige Gemeindebehörde verfügt die Verpflichtung gemäss
 lit. d als öffentlich-rechtliche Eigentumsbeschränkung und lässt sie im
 Grundbuch anmerken.
-
-Art. 2
-
 Baumassenziffer
 
 1
@@ -104,8 +104,9 @@ gewachsener Boden angenommen werden.
 
 Ebenfalls als Baumasse zu berücksichtigen sind Anbauten gemäss
 Art. 11 Abs. 1. Nicht hinzuzurechnen sind dagegen Nebenbauten gemäss
-Art. 11 Abs. 2, nicht beheizbare Wintergärten und Veranden, alle mindestens
-dreiseitig offenen Bauteile wie Vordächer und Balkone sowie die Konstruktionsstärke der Aussenwand und des Daches. *
+Art. 11 Abs. 2, nicht beheizbare Wintergärten, Loggien und Veranden, alle
+mindestens dreiseitig offenen Bauteile wie Vordächer und Balkone sowie die
+Konstruktionsstärke der Aussenwand und des Daches. *
 4
 
 2
@@ -156,8 +157,8 @@ Als Untergeschoss gilt ein Stockwerk, dessen fertige Deckenoberkante
 nicht mehr als 1,30 m über dem Niveaupunkt liegt.
 3
 
-Als Dachgeschoss gilt ein Stockwerk, das im Dachraum liegt und einen
-Kniestock von höchstens 0,90 m aufweist.
+Als Dachgeschoss gilt ein Stockwerk, das im Dachraum liegt, einen Kniestock von höchstens 0,90 m aufweist und dessen Dachflächen maximal zur
+Hälfte der Fassadenlänge von Dachaufbauten durchbrochen werden. *
 4
 
 Der Kniestock wird gemessen von oberkant fertigem Boden bis unterkant
@@ -180,16 +181,17 @@ Niveaupunkt
 
 Als Niveaupunkt gilt der auf das gewachsene Terrain projizierte Schwerpunkt des kleinsten die Gebäudegrundfläche ohne Anbauten umfassenden
 Rechteckes.
-2
 
-Bei zusammengebauten und in der Höhe unterschiedlichen Häusern wird
-der Niveaupunkt für jeden einzelnen Gebäudeteil bestimmt.
 3
 
 721.11
 
 Ausserrhodische Gesetzessammlung
 
+2
+
+Bei zusammengebauten und in der Höhe unterschiedlichen Häusern wird
+der Niveaupunkt für jeden einzelnen Gebäudeteil bestimmt.
 3
 
 Bei speziellen Gelände- und Gebäudeformen legt die Baubewilligungsbehörde die massgebende Niveaupunkthöhe in sachgerechter Auslegung von
@@ -395,7 +397,8 @@ Gebäudehöhe max. 9 m;
 Firsthöhe max. 13 m;
 Gebäudelänge max. 25 m;
 Ausnützungsziffer 0,5;
-Mehrlängenzuschlag beträgt ¼ der die Gebäudelänge von 18 m überschreitenden Mehrlänge, exkl. Anbauten, jedoch höchstens 5 m.
+Mehrlängenzuschlag beträgt ¼ der die Gebäudelänge von 18 m
+überschreitenden Mehrlänge, exkl. Anbauten, jedoch höchstens 5 m.
 
 vgl. Art. 107 Baugesetz
 
@@ -857,12 +860,12 @@ m)
 
 Hochbauten, einschliesslich Vor-, An- und Aufbauten jeglicher Art;
 Tiefbauten wie Strassen, Wege, Plätze aller Art, Sport- und Freizeitanlagen, unterirdische Bauten, Schwimmbassins;
-Eingriffe ins Orts- oder Landschaftsbild wie Terrainveränderungen und
-Umgebungsgestaltungen, Campingplätze, Einrichtungen der Versorgung und Entsorgung, Aussenreklamen;
+Eingriffe ins Orts- oder Landschaftsbild wie Terrainveränderungen
+und Umgebungsgestaltungen, Campingplätze, Einrichtungen der Versorgung und Entsorgung, Aussenreklamen;
 Eingriffe in offene oder eingedolte Wasserläufe und in den Wasserhaushalt des Bodens (Drainagen, Entwässerungen);
 die Sicherheit von Menschen oder Sachen gefährdende Anlagen und
-Einbauten wie Einrichtungen zur Wärmeerzeugung, zur Lagerung und
-Verarbeitung von feuer- und explosionsgefährlichen sowie umweltgefährdenden Stoffen;
+Einbauten wie Einrichtungen zur Wärmeerzeugung, zur Lagerung
+und Verarbeitung von feuer- und explosionsgefährlichen sowie umweltgefährdenden Stoffen;
 die Umwelt belastende Anlagen wie Deponien, Feuerungs- und Tankanlagen, abwasserproduzierende Einrichtungen, Erdsonden und Erdkollektoren, Sondier- und Probebohrungen, Sendeanlagen, Lichtanlagen mit erheblichen Auswirkungen;
 die Umwelt belastende Produktionsanlagen;
 die Umwelt entlastende Anlagen wie Gewässerschutz- und Kanalisationsanlagen, Lärmschutzanlagen u.ä.;
@@ -900,29 +903,34 @@ Namentlich gilt dies auf dem gesamten Gemeindegebiet für:
 
 a)
 
+b)
+c)
+
+d)
+e) *
+
+f)
+
+g)
+
+1)
+
 Renovationen, die dem normalen Unterhalt dienen und gegenüber
 dem Bestehenden keine nach aussen sichtbare Veränderung mit sich
 bringen, ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung;
-b)
 Reparatur und Unterhaltarbeiten;
-c)
-mobile Tunnels und nicht fest installierte Treibhäuser mit einer Gesamtfläche von maximal 150 m² für den Gemüse- und Gartenbau während der Saison;
-d)
+mobile Tunnels und nicht fest installierte Treibhäuser mit einer Gesamtfläche von maximal 150 m² für den Gemüse- und Gartenbau
+während der Saison;
 ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
-e) * Mauern und geschlossene Einfriedungen, welche eine Höhe von
+Mauern und geschlossene Einfriedungen, welche eine Höhe von
 1,20 m nicht überschreiten, ausserhalb der Bauzone nur Natursteinmauern aus kleinformatigen Steinen bis 1,20 m Höhe;
-f)
-ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis
-zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 200 m²
-innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
-g)
+ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung)
+bis zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens
+200 m² innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
 das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen:
 1.
-auf bestehenden, rechtmässig erstellten Abstellflächen während
-der Nichtbetriebszeit, sofern ausreichend Abstellplätze für
-Motorfahrzeuge verbleiben;
-
-1)
+auf bestehenden, rechtmässig erstellten Abstellflächen während der Nichtbetriebszeit, sofern ausreichend Abstellplätze
+für Motorfahrzeuge verbleiben;
 
 Art. 85 Baugesetz
 
@@ -944,15 +952,14 @@ ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung:
 1.
 Parabolantennen bis zu 0,85 m Durchmesser, sofern sie bezüglich der Farbgebung dem Hintergrund angepasst werden;
 2.
-Kleinstsende- und Empfangsanlagen für Funkdienste, namentlich
-sog. Mikro- und Pikozell-Anlagen mit einer Leistung von weniger
-als 6 W (ERP);
-3. * nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer
-Fläche von 1,50 m²; an Kulturobjekten und in Ortsbildern von nationaler Bedeutung bis zu einer Fläche von 0,50 m²;
+Kleinstsende- und Empfangsanlagen für Funkdienste, namentlich sog. Mikro- und Pikozell-Anlagen mit einer Leistung
+von weniger als 6 W (ERP);
+3. *
+nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer Fläche von 1,50 m²; an Kulturobjekten und in Ortsbildern
+von nationaler Bedeutung bis zu einer Fläche von 0,50 m²;
 4.
-Fahnenstangen, Verkehrssignale, Strassentafeln, Strassenbeleuchtungseinrichtungen, Vermessungszeichen, einzelne Pfähle
-und Stangen, Messeinrichtungen, Schaltkästen, Hydranten und
-dergleichen;
+Fahnenstangen, Verkehrssignale, Strassentafeln, Strassenbeleuchtungseinrichtungen, Vermessungszeichen, einzelne
+Pfähle und Stangen, Messeinrichtungen, Schaltkästen, Hydranten und dergleichen;
 Gartenschwimmbecken, welche nur für eine begrenzte Dauer des
 Jahres aufgestellt bleiben, nicht fest mit dem Erdboden verbunden
 sind und keiner bewilligungspflichtigen Terrainveränderung bedürfen;
@@ -963,19 +970,25 @@ künstlerische Plastiken.
 3
 
 Zusätzlich bedürfen in den Bauzonen keiner Bewilligung und keiner Meldung, ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung:
-a) * mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und
-Pergolas bis 25 m² Grundfläche;
+a) *
 b)
-Bauten und Anlagen, die nicht länger als sechs Monate am gleichen
-Ort aufgestellt bleiben (Festhütten, Zirkuszelte, Tribünen usw.), zu beachten ist dabei Art. 15;
+
 c)
+
+d) *
+
+18
+
+mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und
+Pergolas bis 25 m² Grundfläche;
+Bauten und Anlagen, die nicht länger als sechs Monate am gleichen
+Ort aufgestellt bleiben (Festhütten, Zirkuszelte, Tribünen usw.), zu
+beachten ist dabei Art. 15;
 einzelne Kleinstbauten (Kleintierställe, Fahrradunterstände, Werkzeughäuschen, Hütte für hobbymässige Gartenbewirtschaftung oder
 Tierhaltung, usw.) von höchstens 2,50 m Gesamthöhe und einer
 Grundfläche von höchstens 6 m²;
-d) * Dachflächenfenster (maximal eines je Dachfläche von höchstens
+Dachflächenfenster (maximal eines je Dachfläche von höchstens
 1,50 m² aussen gemessener Fläche);
-
-18
 
 Ausserrhodische Gesetzessammlung
 
@@ -984,7 +997,8 @@ f) *
 
 721.11
 
-Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren Veränderungen verbunden sind.
+Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren
+Veränderungen verbunden sind.
 …
 
 4
@@ -1116,15 +1130,17 @@ i)
 Ausbauten innerhalb des bestehenden Bauvolumens;
 Kleinbauten gemäss Art. 11;
 Mauern sowie offenen und geschlossenen Einfriedungen soweit bewilligungspflichtig;
-Drainagen und Entwässerungen von Gebieten bis zu einer Fläche von
-20 a, sofern diese nicht innerhalb oder im Einzugsbereich einer Naturschutzzone oder Grundwasserschutzzone liegen;
-Aussenantennen und Solaranlagen zum privaten Gebrauch, soweit bewilligungspflichtig;
+Drainagen und Entwässerungen von Gebieten bis zu einer Fläche
+von 20 a, sofern diese nicht innerhalb oder im Einzugsbereich einer
+Naturschutzzone oder Grundwasserschutzzone liegen;
+Aussenantennen und Solaranlagen zum privaten Gebrauch, soweit
+bewilligungspflichtig;
 Terrainveränderungen (Aufschüttung, Abgrabung) von höchstens 2 m
 vertikaler Ausdehnung und einer veränderten Fläche von höchstens
 1 000 m²;
 Einbau von Heizanlagen und Öltanks;
-Parkplätzen, Dachaufbauten, Dachflächenfenstern bis insgesamt 2 m²
-aussen gemessener Fläche.
+Parkplätzen, Dachaufbauten, Dachflächenfenstern bis insgesamt
+2 m² aussen gemessener Fläche.
 
 Art. 45
 
@@ -1140,7 +1156,8 @@ b)
 c)
 d)
 
-Fassaden- und anderen baulichen Änderungen innerhalb der Bauzonen, welche nach aussen nur unwesentlich in Erscheinung treten (Einbau von Türen, Fenstern, Zweckänderung von Räumen usw.);
+Fassaden- und anderen baulichen Änderungen innerhalb der Bauzonen, welche nach aussen nur unwesentlich in Erscheinung treten
+(Einbau von Türen, Fenstern, Zweckänderung von Räumen usw.);
 Änderung der Raumaufteilung von bestehenden Wohnbauten;
 Einbau von Bädern, WC, Küchen, soweit damit nicht eine Wohnraumerweiterung verbunden ist;
 Abbrucharbeiten;
@@ -1152,7 +1169,8 @@ f)
 
 Ausserrhodische Gesetzessammlung
 
-Werkleitungen und Abwasseranschlüsse für Einzelliegenschaften ausserhalb von Naturschutz- und Grundwasserschutzzonen;
+Werkleitungen und Abwasseranschlüsse für Einzelliegenschaften
+ausserhalb von Naturschutz- und Grundwasserschutzzonen;
 provisorischen Bauten gemäss Art. 15, soweit nicht bewilligungsfrei.
 
 III. Allgemeiner Verfahrensablauf
@@ -1186,11 +1204,11 @@ c)
 
 Gesuchsformular unter Beilage der im Einzelnen erforderlichen rechnerischen Nachweise (Ausnützungsziffer usw.);
 Situationsplan, aus dem die genaue Lage des Grundstückes sowie
-Lage und Masse des Vorhabens und der Erschliessungs- und Entsorgungsanlagen ersichtlich sind. Ein Exemplar ist auf einer beglaubigten
-Kopie des gültigen Grundbuchplanes zu erstellen; bei Vorhaben gemäss Art. 44 und 45 genügt eine Fotokopie des gültigen Grundbuchplanes;
-Grundrissplan aller Geschosse in der Regel im Massstab 1:100 mit Angabe der technischen Anlagen (Feuerstätten usw.), der Zweckbestimmung der einzelnen Räume, der Boden- und Fensterflächen sowie der
-Hauptaussenmasse; in einem Plan ist die Umgebungsgestaltung einschliesslich Terrainveränderungen, Mauern, Parkplätze, Wege, Spielplätze, Freizeitanlagen usw. darzustellen; der Umgebungsplan hat sich
-innerhalb der Bauzone auf das ganze Baugrundstück zu erstrecken;
+Lage und Masse des Vorhabens und der Erschliessungs- und Entsorgungsanlagen ersichtlich sind. Ein Exemplar ist auf einer beglaubigten Kopie des gültigen Grundbuchplanes zu erstellen; bei Vorhaben
+gemäss Art. 44 und 45 genügt eine Fotokopie des gültigen Grundbuchplanes;
+Grundrissplan aller Geschosse in der Regel im Massstab 1:100 mit
+Angabe der technischen Anlagen (Feuerstätten usw.), der Zweckbestimmung der einzelnen Räume, der Boden- und Fensterflächen sowie der Hauptaussenmasse; in einem Plan ist die Umgebungsgestaltung einschliesslich Terrainveränderungen, Mauern, Parkplätze,
+Wege, Spielplätze, Freizeitanlagen usw. darzustellen; der Umgebungsplan hat sich innerhalb der Bauzone auf das ganze Baugrundstück zu erstrecken;
 
 Ausserrhodische Gesetzessammlung
 
@@ -1206,15 +1224,17 @@ i)
 
 721.11
 
-Schnitt- und Fassadenpläne in der Regel im Massstab 1:100 mit Angabe der Höhenkoten, des gewachsenen und gestalteten Terrains bis an
-die Grundstücksgrenzen sowie des massgeblichen Höhenbezugspunktes (in Meereshöhe oder Höhendifferenz zu gesichertem Fixpunkt). In Ortsbildschutzzonen sind die Nachbarbauten in den Fassadenplänen ebenfalls darzustellen;
+Schnitt- und Fassadenpläne in der Regel im Massstab 1:100 mit Angabe der Höhenkoten, des gewachsenen und gestalteten Terrains bis
+an die Grundstücksgrenzen sowie des massgeblichen Höhenbezugspunktes (in Meereshöhe oder Höhendifferenz zu gesichertem Fixpunkt). In Ortsbildschutzzonen sind die Nachbarbauten in den Fassadenplänen ebenfalls darzustellen;
 Baubeschrieb, soweit die beabsichtigte Ausführung aus den Plänen
 nicht ersichtlich ist;
-besondere Kanalisationseingabe mit Angabe von Leitungsdurchmesser, -gefälle und -material sowie unter Beilage der im kommunalen Abwasserreglement geforderten Unterlagen;
+besondere Kanalisationseingabe mit Angabe von Leitungsdurchmesser, -gefälle und -material sowie unter Beilage der im kommunalen
+Abwasserreglement geforderten Unterlagen;
 Schutzraumeingabe nach gesetzlichen Vorschriften;
 Projekt und Beschrieb für Heizungs- und Energieerzeugungsanlagen
-sowie für Tankanlagen für die Lagerung von umweltgefährdenden Stoffen, soweit diese Vorhaben nicht Gegenstand nachfolgender, eigener
-Bewilligungsverfahren bilden;
+sowie für Tankanlagen für die Lagerung von umweltgefährdenden
+Stoffen, soweit diese Vorhaben nicht Gegenstand nachfolgender,
+eigener Bewilligungsverfahren bilden;
 Anschlussgesuche für Wasser- und Energieversorgung.
 
 2
@@ -1222,8 +1242,8 @@ Anschlussgesuche für Wasser- und Energieversorgung.
 Bei allen Fassadenänderungen (z.B. Einbau von Fenstern, Türen, Vorplatzüberdachungen usw.) ist die ganze Fassade samt den beabsichtigten Änderungen darzustellen.
 3
 
-Bei Vorhaben mit erheblichen Terrainveränderungen, insbesondere bei Deponien und Kiesgruben, sind Höhenkurvenpläne und aussagekräftige
-Längs- und Querschnitte für den Zustand vor Inangriffnahme und nach Abschluss des Vorhabens sowie gegebenenfalls ein Etappierungsplan einzureichen.
+Bei Vorhaben mit erheblichen Terrainveränderungen, insbesondere bei Deponien und Kiesgruben, sind Höhenkurvenpläne und aussagekräftige Längsund Querschnitte für den Zustand vor Inangriffnahme und nach Abschluss
+des Vorhabens sowie gegebenenfalls ein Etappierungsplan einzureichen.
 4
 
 Falls die Beurteilung eines Gesuches es erfordert, können die Bewilligungs- und Koordinationsbehörden von der Gesuchstellerin oder dem Gesuchsteller weitere Unterlagen wie Modelle, Perspektiven, Schattendiagramme oder Fotos verlangen. Zur Verfahrensbeschleunigung können die Bewilligungs- und Koordinationsbehörden die Einreichung zusätzlicher Gesuchssätze verlangen.
@@ -1240,6 +1260,7 @@ b)
 
 Bestehend = schwarz
 Neu = rot
+
 23
 
 721.11
@@ -1616,6 +1637,8 @@ Inkrafttreten
 18.12.2018
 18.12.2018
 18.12.2018
+24.03.2020
+24.03.2020
 
 01.08.2011
 01.08.2011
@@ -1637,6 +1660,8 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2020
+01.04.2020
 
 30
 
@@ -1666,6 +1691,8 @@ Art. 19a
 Art. 39 Abs. 3, f)
 Art. 40a
 Art. 47 Abs. 7
+Art. 2 Abs. 3
+Art. 4 Abs. 3
 
 Änderung
 geändert
@@ -1699,6 +1726,8 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
 
 1193/2011, 804
 1193/2011, 804
@@ -1720,6 +1749,8 @@ eingefügt
 1372 / 2018, S. 1754
 1372 / 2018, S. 1754
 1372 / 2018, S. 1754
+1398 / 2020, S. 388
+1398 / 2020, S. 388
 
 Ausserrhodische Gesetzessammlung
 
@@ -1729,6 +1760,8 @@ Ausserrhodische Gesetzessammlung
 Element
 Art. 1 Abs. 2
 Art. 2 Abs. 3
+Art. 2 Abs. 3
+Art. 4 Abs. 3
 Titel 1.3.
 Art. 19a
 Art. 20 Abs. 1
@@ -1756,6 +1789,8 @@ Art. 61 Abs. 1
 Beschluss
 05.07.2011
 05.07.2011
+24.03.2020
+24.03.2020
 18.12.2018
 18.12.2018
 27.09.2016
@@ -1774,6 +1809,8 @@ Beschluss
 Inkrafttreten
 01.08.2011
 01.08.2011
+01.04.2020
+01.04.2020
 01.01.2019
 01.01.2019
 30.09.2016
@@ -1790,6 +1827,8 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1810,6 +1849,8 @@ geändert
 Lf. Nr. / Abl.
 1193/2011, 804
 1193/2011, 804
+1398 / 2020, S. 388
+1398 / 2020, S. 388
 1372 / 2018, S. 1754
 1372 / 2018, S. 1754
 1321 / 2016, S. 1332
