@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200101-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 1° gennaio 2020)
+dell’8 settembre 1999 (Stato 1° aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -74,10 +74,7 @@ Verifica dell’attività
 possano essere verificate e comprovate sulla scorta dei loro documenti. Prendono i
 provvedimenti organizzativi, amministrativi e tecnici necessari per la produzione e
 la gestione di documenti atti all’archiviazione.
-2 Ai servizi della Confederazione di cui all’articolo 1 capoverso 1 lettere b, c ed e
-
-della legge si applicano inoltre le Istruzioni del 13 luglio 19992 del Dipartimento
-federale dell’interno sulla gestione degli atti nell’amministrazione federale.
+2 ...2
 
 Capitolo 2: Tutela dei documenti
 Art. 4
@@ -85,11 +82,11 @@ Art. 4
 Insorgenza dell’obbligo di offerta dei documenti
 (art. 6 LAr)
 
-1 Si considera che i documenti non servono più in modo permanente ed essi devono
+1 Si considera che i documenti non servono più in modo permanente e che devono
 
 pertanto essere offerti all’Archivio federale quando il servizio tenuto ad offrirli non
-li utilizza più in modo frequente e regolare, tuttavia al più tardi dieci anni dopo
-l’ultima aggiunta di documenti.
+li utilizza più in modo frequente e regolare, tuttavia al più tardi cinque anni dopo
+l’ultima aggiunta di documenti.3
 2 Il termine di cui al capoverso 1 può essere prorogato dall’Archivio federale qualora
 
 il servizio tenuto ad offrire i suoi documenti possa dimostrare di avere ancora bisogno di essi.
@@ -118,10 +115,14 @@ devono essere indicate già al momento dell’offerta dei documenti.
 di istruzioni emanate dall’Archivio federale.
 
 2
+3
 
 2
 
-FF 1999 4679
+Abrogato dall’art. 20 n. 2 dell’O del 3 apr. 2019 sulla gestione elettronica degli affari
+nell’Amministrazione federale, con effetto dal 1° apr. 2020 (RU 2019 1311).
+Nuovo testo giusta l’art. 20 n. 2 dell’O del 3 apr. 2019 sulla gestione elettronica degli
+affari nell’Amministrazione federale, in vigore dal 1° apr. 2020 (RU 2019 1311).
 
 O sull’archiviazione
 
@@ -159,7 +160,7 @@ documenti.
 h della legge e all’articolo 2 capoverso 3 della presente ordinanza, per quanto esse
 adempiano compiti federali d’esecuzione a loro affidati, il Tribunale penale federale,
 il Tribunale amministrativo federale e le commissioni federali di ricorso e di arbitrato di cui all’articolo 1 capoverso 1 lettera d della legge (Allegato 1) comunicano
-all’Archivio federale se intendono archiviare in maniera autonoma i loro documenti.3
+all’Archivio federale se intendono archiviare in maniera autonoma i loro documenti.4
 3 L’Archivio federale acconsente all’archiviazione autonoma ai sensi del capoverso 2 se sono date le condizioni previste all’articolo 8 capoverso 1.
 4 I servizi di cui al capoverso 2 che non archiviano in maniera autonoma i loro
 
@@ -177,7 +178,7 @@ Garanzia di una prassi uniforme di archiviazione
 1 I servizi che archiviano in maniera autonoma i loro documenti, di cui all’articolo 1
 
 capoverso 1 lettere d, e e h della legge, concludono con l’Archivio federale un
-3
+4
 
 Nuovo testo giusta il n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento
 formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
@@ -500,11 +501,11 @@ le informazioni
 1 Prima di una decisione negativa o parzialmente positiva, al richiedente dev’essere
 
 concesso il diritto di essere udito. Su richiesta viene emanata una decisione impugnabile con ricorso.
-2 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19684
+2 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19685
 sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15
 capoverso 1 della legge.
 
-4
+5
 
 8
 
@@ -554,7 +555,7 @@ scono a scopo di lucro, l’Archivio federale può rinunciare all’indennizzo.
 5 Per l’utilizzazione a fini commerciali di archivi di servizi che archiviano in manie-
 
 ra autonoma i loro documenti, è necessario il consenso dell’Archivio federale.
-6 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19685
+6 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19686
 
 sulla procedura amministrativa.
 Art. 25
@@ -570,10 +571,10 @@ Art. 26
 
 Diritto vigente: abrogazione
 
-1 Il regolamento del 15 luglio 19666 per l’Archivio federale è abrogato.
+1 Il regolamento del 15 luglio 19667 per l’Archivio federale è abrogato.
 
-5
 6
+7
 
 RS 172.021
 [RU 1966 934, 1973 1591]
@@ -584,22 +585,22 @@ RS 172.021
 
 Libertà d’opinione e d'informazione
 
-2 L’articolo 15 dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla
+2 L’articolo 15 dell’ordinanza del 14 giugno 19938 relativa alla legge federale sulla
 
 protezione dei dati è abrogato.
 Art. 27
 
 Diritto vigente: modifica
 
-…8
+…9
 Art. 28
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-7
 8
+9
 
 10
 
@@ -610,7 +611,7 @@ Le mod. possono essere consultate alla RU 1999 2424.
 
 O sull’archiviazione
 
-Allegato 19
+Allegato 110
 (art. 2 cpv. 1)
 
 Elenco degli organi federali
@@ -620,7 +621,7 @@ a.
 
 Unità amministrative dell’Amministrazione federale centrale:
 
-Conformemente all’allegato dell’ordinanza del 25 novembre 199810 sull’organizzazione del Governo e dell’Amministrazione.
+Conformemente all’allegato dell’ordinanza del 25 novembre 199811 sull’organizzazione del Governo e dell’Amministrazione.
 
 b.
 
@@ -630,7 +631,7 @@ decentralizzate:
 Cancelleria federale
 –
 
-Incaricato federale della protezione dei dati e della trasparenza11
+Incaricato federale della protezione dei dati e della trasparenza12
 
 Dipartimento federale degli affari esteri
 –
@@ -652,11 +653,11 @@ Istituto svizzero di diritto comparato
 
 Dipartimento federale delle finanze
 
-9
-
 10
+
 11
 12
+13
 
 –
 
@@ -664,7 +665,7 @@ Controllo federale delle finanze
 
 –
 
-Autorità federale di sorveglianza dei mercati finanziari12
+Autorità federale di sorveglianza dei mercati finanziari13
 
 Nuovo testo giusta il n. I dell’O del DFI del 31 ott. 2003 (RU 2003 4525). Aggiornato dal
 n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale
@@ -683,7 +684,7 @@ cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 
 Libertà d’opinione e d'informazione
 
-Dipartimento federale dell'economia, della formazione e della ricerca13
+Dipartimento federale dell'economia, della formazione e della ricerca14
 –
 
 Commissione della concorrenza
@@ -723,7 +724,7 @@ Rappresentanze diplomatiche e consolari svizzere
 
 e.
 
-13
+14
 
 12
 
@@ -749,7 +750,7 @@ con effetto dal 1° gen. 2013.
 
 O sull’archiviazione
 
-Allegato 214
+Allegato 215
 (art. 2 cpv. 2)
 
 Elenco degli istituti federali autonomi e delle istituzioni
@@ -810,7 +811,7 @@ b.
 Istituti tenuti a offrire i loro documenti:
 –
 
-14
+15
 
 Istituto federale della proprietà intellettuale
 
@@ -822,10 +823,10 @@ Cassa pensioni della Confederazione PUBLICA
 
 Istituto federale di metrologia METAS
 
-Nuovo testo giusta il n. I dell’O del 30 nov. 2002 (RU 2003 2). Aggiornato dal n. 3
-dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare
-(RU 2008 5747) e dal n. 1 dell’all. all’O del 21 nov. 2012 sull’Istituto federale di
-metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2002 (RU 2003 2). Aggiornato dall’all. n. 3
+dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare (RU 2008 5747)
+e dall’all. n. 1 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, in vigore dal 1°
+gen. 2013 (RU 2012 6887).
 
 13
 
@@ -833,10 +834,10 @@ metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
 
 Libertà d’opinione e d'informazione
 
-Allegato 315
-(art. 14 cpv. 5)
+Allegato 316
 
-Elenco degli archivi con termine di protezione prorogato
+(art. 14 cpv. 5) Elenco degli archivi con termine di protezione
+prorogato
 (art. 12 cpv. 1 LAr)
 –
 
@@ -856,12 +857,12 @@ Titolo
 
 E1030.2
 
-50 anni
 Bundeskanzlei:
+50 anni
 Handakten Karl Huber, Bundeskanzler
 (1968–1981)
-50 anni
 Bundeskanzlei:
+50 anni
 Handakten Walter Buser, Bundeskanzler
 (1981–1991)
 50 anni
@@ -901,7 +902,7 @@ E1030.9
 E1050.3B
 E1050.3C
 
-15
+16
 
 14
 
@@ -934,7 +935,7 @@ Geschäftsprüfungskommissionen (1995–)
 E1050.8
 
 Bundesversammlung:
-Militärkommissionen (1946–1991)16
+Militärkommissionen (1946–1991)17
 
 E1050.31-01A
 
@@ -987,7 +988,7 @@ E1070
 E1070-03
 E1070-04
 
-16
+17
 
 Bundesversammlung:
 Sicherheitspolitische Kommissionen
