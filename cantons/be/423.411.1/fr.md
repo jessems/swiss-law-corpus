@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/117704/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.07.2018)
+du 13.11.2013 (état au 01.04.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -47,7 +47,7 @@ En règle générale, le canton subventionne les activités culturelles à haute
 de 50 pour cent au maximum du besoin de financement avéré.
 2
 
-Conformément aux conditions posées à l’article 14, alinéa 2 LEAC, il peut octroyer des subventions plus élevées, notamment dans le contexte de l’encoura gement du cinéma bernois ou encore lorsque le canton de Berne en tant qu’espace culturel bilingue s’en trouve particulièrement renforcé.
+Conformément aux conditions posées à l’article 14, alinéa 2 LEAC, il peut octroyer des subventions plus élevées, notamment dans le contexte de l’encouragement du cinéma bernois ou encore lorsque le canton de Berne en tant qu’espace culturel bilingue s’en trouve particulièrement renforcé.
 
 1)
 
@@ -66,16 +66,15 @@ Institutions culturelles d’importance nationale
 Le canton verse des subventions d’exploitation aux institutions culturelles suivantes, indépendamment d’une participation financière des communes:
 a
 b
-c
+c*
 d
-e
+e*
 
 Zentrum Paul Klee,
 Musée des Beaux-Arts de Berne,
-Musée suisse de l’habitat rural Ballenberg,
+Ballenberg - Musée suisse en plein air,
 Musée alpin suisse,
-Bourse suisse aux spectacles de l’atp– Association artistes – théâtre –
-promotion, Suisse.
+Bourse suisse aux spectacles.
 
 Art. 4
 Contrats de prestations
@@ -618,7 +617,7 @@ exercent une part prépondérante de leur activité professionnelle.
 
 3
 
-Les acteurs et actrices culturels, les formes d’expression culturelle des différents domaines, les régions et les deux sexes y sont représentés de manière
+Les acteurs et actrices culturels, les formes d’expression culturelle des diffé rents domaines, les régions et les deux sexes y sont représentés de manière
 appropriée.
 4
 
@@ -740,7 +739,7 @@ d’une autre nature liés à l’activité de la commission.
 Art. 45
 Indemnités journalières et remboursement des frais
 1
-Les membres des commissions culturelles ont droit à une indemnité journa lière et au remboursement des frais conformément à l’ordonnance du 2 juillet
+Les membres des commissions culturelles ont droit à une indemnité journalière et au remboursement des frais conformément à l’ordonnance du 2 juillet
 1980 concernant les indemnités journalières et de déplacement des membres
 des commissions cantonales1).
 2
@@ -789,7 +788,7 @@ l’alinéa 2, l’ancien droit continue à s’appliquer aux subventions d’ex
 versées aux institutions culturelles concernées, en particulier les ordonnances
 citées à l’article 51, chiffres 3 à 7. Les contrats de subventionnement conclus
 selon l’ancien droit, à l’exception de ceux qui concernent le Zentrum Paul Klee
-et le Musée des Beaux-Arts de Berne, conservent leur validité jusqu’à l’expira tion de la période contractuelle convenue, mais au plus tard jusqu’au 31 décembre 2016.
+et le Musée des Beaux-Arts de Berne, conservent leur validité jusqu’à l’expiration de la période contractuelle convenue, mais au plus tard jusqu’au 31 décembre 2016.
 4
 
 L’article 4 et les articles 11 à 14 s’appliquent aux contrats de prestations
@@ -815,7 +814,7 @@ Les actes législatifs suivants sont modifiés:
 2)
 
 Ordonnance du 10 juin 1998 sur l’aide financière du canton aux mesures
-prises et aux indemnités versées dans le cadre de l’aménagement du territoire (Ordonnance sur le financement de l’aménagement, OFA)1)
+prises et aux indemnités versées dans le cadre de l’aménagement du territoire (Ordonnance sur le financement de l’aménagement, OFA) 1)
 Ordonnance du 20 octobre 2004 sur les loteries (OL) 2)
 
 RSB 102.1
@@ -872,6 +871,17 @@ présente modification sont imputés à la compensation des charges conformémen
 
 423.411.1
 
+T2 Dispositions transitoires de la modification du 27.11.2019 *
+Art. T2-1 *
+1
+Les subventions d'exploitation allouées aux institutions culturelles visées à
+l'article A1-3, alinéa 2, lettres f et g et à l'article A1-6, alinéa 2, lettre e sont versées conformément aux dispositions de la législation sur l'encouragement des
+activités culturelles à partir du 1er janvier 2021.
+2
+
+Les transferts de charges entre le canton et les communes résultant de la
+présente modification sont imputés à la compensation des charges conformément à l'article 29b LPFC à partir du moment où ils interviennent.
+
 A1 Annexe 1: à l'article 10 *
 Art. A1-1 * Région Biel/Bienne-Seeland-Jura bernois
 1
@@ -892,37 +902,38 @@ La sous-région Biel/Bienne-Jura bernois se compose des communes suivantes:
 Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La
 Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan (BE),
 Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse, Villeret. *
-4
-
-Les institutions culturelles suivantes sont soutenues par l'ensemble des communes de la région Biel/Bienne-Seeland-Jura bernois:
-a
-b
-c
-d
-e
-f
-g
-h
-i
 1)
 
-Théâtre et Orchestre Bienne Soleure (commune-siège Biel/Bienne),
-Spectacles français (commune-siège Biel/Bienne),
-Bibliothèque de la Ville de Bienne (commune-siège Biel/Bienne),
-Nouveau Musée de Bienne (commune-siège Biel/Bienne),
-CentrePasquArt (commune-siège Biel/Bienne),
-PhotoforumPasquArt (commune-siège Biel/Bienne),
-Théâtre de la Grenouille (commune-siège Biel/Bienne),
-Journées photographiques de Bienne (commune-siège Biel/Bienne),
-Festival du Film Français d'Helvétie (commune-siège Biel/ Bienne).
 RSB 170.211
 
 423.411.1
 
 18
 
-5
+4
 
+Les institutions culturelles suivantes sont soutenues par l'ensemble des communes de la région Biel/Bienne-Seeland-Jura bernois: *
+a
+b*
+c
+d
+e*
+f*
+g*
+
+Théâtre et Orchestre Bienne Soleure (commune-siège Biel/Bienne),
+Nebia - Bienne spectaculaire (commune-siège Biel/Bienne),
+Bibliothèque de la Ville de Bienne (commune-siège Biel/Bienne),
+Nouveau Musée de Bienne (commune-siège Biel/Bienne),
+Centre d'art Pasquart (commune-siège Biel/Bienne),
+Photoforum Pasquart (commune-siège Biel/Bienne),
+La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre
+jeune public Bienne (commune-siège Biel/Bienne),
+h
+Journées photographiques de Bienne (commune-siège Biel/Bienne),
+i
+Festival du Film Français d'Helvétie (commune-siège Biel/ Bienne).
+5
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Biel/Bienne-Seeland:
 a
@@ -963,6 +974,11 @@ Bibliothèque régionale de La Neuveville (commune-siège La Neuveville).
 Art. A1-2 * Région Haute-Argovie
 1
 Les communes listées à l’annexe 1, chiffre 2 OCR forment la région Haute-Argovie.
+
+19
+
+423.411.1
+
 2
 
 Les institutions culturelles suivantes sont soutenues par les communes de la
@@ -987,20 +1003,20 @@ Les communes listées à l’annexe 1, chiffre 3 OCR forment la région Emmental
 Les institutions culturelles suivantes sont soutenues par les communes de la
 région Emmental:
 a
+b
+c*
+d
+e*
+f*
+g*
 
 Casino Theater Burgdorf (commune-siège Berthoud),
-
-19
-b
-c
-d
-e
-
-423.411.1
 Stadtbibliothek Burgdorf (commune-siège Berthoud),
-Kulturschloss Burgdorf (commune-siège Berthoud),
+Museum Schloss Burgdorf (commune-siège Berthoud),
 Regionalbibliothek Langnau (commune-siège Langnau),
-Regionalmuseum Chüechlihus (commune-siège Langnau).
+Regionalmuseum Chüechlihus (commune-siège Langnau),
+Museum Franz Gertsch (commune-siège Berthoud),
+Gotthelf Zentrum Emmental Lützelflüh (commune-siège Lützelflüh).
 
 Art. A1-4 * Région Berne-Mittelland
 1
@@ -1021,9 +1037,6 @@ i
 k
 l
 m
-n*
-o*
-p*
 
 BeJazz (commune-siège Köniz),
 Berner Kammerorchester (commune-siège Berne),
@@ -1037,6 +1050,14 @@ Kornhausforum (commune-siège Berne),
 Kulturhof Schloss Köniz (commune-siège Köniz),
 La Cappella (commune-siège Berne),
 Mühle Hunziken (commune-siège Rubigen),
+
+423.411.1
+n*
+o*
+p*
+
+20
+
 Reberhaus Bolligen (commune-siège Bolligen),
 Swiss Jazz Orchestra (commune-siège Berne),
 Schloss Jegenstorf (commune-siège Jegenstorf).
@@ -1048,17 +1069,11 @@ Les communes listées à l’annexe 1, chiffre 5 OCR forment la région ThouneOb
 
 La sous-région Thoune se compose des communes suivantes:
 
-Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Schwendibach, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal
-(BE), Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen,
-Wachseldorn, Wattenwil, Zwieselberg.
+Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn,
+Wattenwil, Zwieselberg. *
 3
 
 La sous-région Frutigen-Bas-Simmental se compose des communes suivantes:
-
-423.411.1
-
-20
-
 Adelboden, Aeschi bei Spiez, Därstetten, Diemtigen, Erlenbach im Simmental,
 Frutigen, Kandergrund, Kandersteg, Krattigen, Oberwil im Simmental, Reichenbach im Kandertal, Spiez, Wimmis.
 4
@@ -1094,7 +1109,13 @@ Schloss Spiez (commune-siège Spiez),
 Bibliothek Spiez (commune-siège Spiez),
 Swiss Chamber Music Festival (commune-siège Adelboden),
 Talmuseum Agensteinhaus (commune-siège Erlenbach).
+
+21
+
+423.411.1
+
 7
+
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Haut-Simmental-Gessenay:
 a
@@ -1116,17 +1137,17 @@ région Oberland oriental:
 a
 b
 c
-d
+d*
+e*
 
 Kunsthaus Interlaken (commune-siège Interlaken, Matten, Unterseen),
 Interlaken Classics (commune-siège Interlaken, Matten, Unterseen),
 Musikfestwoche Meiringen (commune-siège Meiringen),
-Stiftung Holzbildhauerei Brienz (commune-siège Brienz).
+Stiftung Holzbildhauerei Brienz (commune-siège Brienz),
+Bödeli Bibliothek Interlaken (commune-siège Interlaken, Matten, Unterseen).
 
-21
 Berne, le 13 novembre 2013
 
-423.411.1
 Au nom du Conseil-exécutif,
 le président: Neuhaus
 le chancelier: Auer
@@ -1162,6 +1183,22 @@ Décision
 23.05.2018
 23.05.2018
 23.05.2018
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 
 Entrée en vigueur
 01.01.2014
@@ -1189,6 +1226,22 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Elément
 
@@ -1221,6 +1274,22 @@ Art. A1-4 al. 2, o
 Art. A1-4 al. 2, p
 Art. 38 al. 3
 Art. 38 al. 4
+Art. 3 al. 1, c
+Art. 3 al. 1, e
+Titre T2
+Art. T2-1
+Art. A1-1 al. 4
+Art. A1-1 al. 4, b
+Art. A1-1 al. 4, e
+Art. A1-1 al. 4, f
+Art. A1-1 al. 4, g
+Art. A1-3 al. 2, c
+Art. A1-3 al. 2, e
+Art. A1-3 al. 2, f
+Art. A1-3 al. 2, g
+Art. A1-5 al. 2
+Art. A1-6 al. 2, d
+Art. A1-6 al. 2, e
 
 première version
 introduit
@@ -1245,6 +1314,22 @@ introduit
 modifié
 introduit
 introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
 modifié
 introduit
 
@@ -1273,6 +1358,22 @@ introduit
 18-041
 18-043
 18-043
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
 
 23
 
@@ -1284,6 +1385,8 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1, c
+Art. 3 al. 1, e
 Art. 16 al. 2, a
 Art. 16 al. 2, b
 Art. 16 al. 2, c
@@ -1292,14 +1395,25 @@ Art. 38 al. 3
 Art. 38 al. 4
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
 Titre A1
 Titre A1
 Art. A1-1
 Art. A1-1
 Art. A1-1 al. 2
 Art. A1-1 al. 3
+Art. A1-1 al. 4
+Art. A1-1 al. 4, b
+Art. A1-1 al. 4, e
+Art. A1-1 al. 4, f
+Art. A1-1 al. 4, g
 Art. A1-2
 Art. A1-3
+Art. A1-3 al. 2, c
+Art. A1-3 al. 2, e
+Art. A1-3 al. 2, f
+Art. A1-3 al. 2, g
 Art. A1-4
 Art. A1-4
 Art. A1-4
@@ -1307,9 +1421,14 @@ Art. A1-4 al. 2, n
 Art. A1-4 al. 2, o
 Art. A1-4 al. 2, p
 Art. A1-5
+Art. A1-5 al. 2
 Art. A1-6
+Art. A1-6 al. 2, d
+Art. A1-6 al. 2, e
 
 13.11.2013
+27.11.2019
+27.11.2019
 06.12.2017
 06.12.2017
 06.12.2017
@@ -1318,14 +1437,25 @@ Art. A1-6
 23.05.2018
 23.05.2018
 23.05.2018
+27.11.2019
+27.11.2019
 14.05.2014
 09.09.2015
 17.09.2014
 09.09.2015
 28.10.2015
 12.11.2014
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 09.09.2015
 09.09.2015
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 14.05.2014
 17.09.2014
 09.09.2015
@@ -1333,10 +1463,15 @@ Art. A1-6
 23.05.2018
 23.05.2018
 09.09.2015
+27.11.2019
 09.09.2015
+27.11.2019
+27.11.2019
 
 Entrée en vigueur
 01.01.2014
+01.04.2020
+01.04.2020
 01.03.2018
 01.03.2018
 01.03.2018
@@ -1345,14 +1480,25 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2020
+01.04.2020
 01.07.2014
 01.11.2015
 01.12.2014
 01.11.2015
 01.01.2016
 01.01.2015
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.11.2015
 01.11.2015
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.07.2014
 01.12.2014
 01.11.2015
@@ -1360,7 +1506,10 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.11.2015
+01.04.2020
 01.11.2015
+01.04.2020
+01.04.2020
 
 Modification
 
@@ -1370,29 +1519,47 @@ première version
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
 
 13-103
+20-001
+20-001
 18-003
 18-003
 18-003
@@ -1401,14 +1568,25 @@ modifié
 18-043
 18-041
 18-041
+20-001
+20-001
 14-50
 15-63
 14-83
 15-63
 15-89
 14-111
+20-001
+20-001
+20-001
+20-001
+20-001
 15-63
 15-63
+20-001
+20-001
+20-001
+20-001
 14-50
 14-83
 15-63
@@ -1416,4 +1594,11 @@ modifié
 18-041
 18-041
 15-63
+20-001
 15-63
+20-001
+20-001
+
+423.411.1
+
+24
