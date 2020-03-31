@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "916.141"
 title: "Ordonnance sur la viticulture et l'appellation des vins"
 lang: "fr"
-version: "2016-06-15"
-source: "https://www.lexfind.ch/tolv/47197/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8866"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ vu les articles 60 à 64 de la loi fédérale du 29 avril 1998 sur l'agriculture
 (LAgr)1),
 vu l'ordonnance fédérale du 14 novembre 2007 sur la viticulture et
 l'importation de vin (Ordonnance sur le vin)2),
-vu l'ordonnance du DFI du 29 novembre 2013 sur les boissons alcooliques3),
+vu l'ordonnance du DFI du 16 décembre 2016 sur les boissons3),5)
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -41,7 +41,7 @@ SECTION 2 : Culture de la vigne
 Surface viticole
 
 Art. 3 On entend également par surface cultivée uniformément en vigne au
-sens de l'article premier de l'ordonnance sur le vin 2) la culture en pergola,
+sens de l'article premier de l'ordonnance sur le vin2) la culture en pergola,
 sans palissage des sarments fructifères de l'année, mais dont un à deux
 sarments fructifères de l'année précédente sont tendus sur fil, pour autant que
 l'espace occupé par un cep n'excède pas 3,5 m2.
@@ -71,9 +71,8 @@ Endroits propices
 
 Art. 5 1 Il appartient au requérant d'établir que l'endroit choisi est propice à la
 viticulture.
-2 Ne pourront
+2 Ne pourront en règle générale pas être considérés comme propices à la
 
-en règle générale pas être considérés comme propices à la
 viticulture les endroits :
 a) qui sont situés à une altitude dépassant 800 m au-dessus du niveau de la
 mer;
@@ -183,6 +182,12 @@ par litre, peut être portée jusqu'à 400 milligrammes par litre.
 litre pour les vins qui ont subi une période de vieillissement d'au moins deux
 ans ou qui ont été élaborés selon des méthodes particulières et pour les vins
 ayant un titre alcoométrique volumique total égal ou supérieur à 13% vol.
+Edulcoration
+
+Art. 16a6) L'édulcoration est autorisée. Les limites et conditions fixées dans
+l'appendice 11 de l'annexe 9 de l'ordonnance du DFI du 16 décembre 2016
+sur les boissons3) sont applicables.
+
 Examen
 organoleptique
 
@@ -224,15 +229,15 @@ contrôle
 Art. 21 Le contrôle de la vendange s'effectue principalement selon le
 système de l'autocontrôle.
 
+4
+
+916.141
+
 Autorités de
 contrôle
 
 Art. 22 1 Le Service de l'économie rurale et le Service de la consommation et
 des affaires vétérinaires sont les autorités de contrôle.
-
-4
-
-916.141
 2 Ils définissent conjointement les critères tendant à une bonne surveillance
 
 de la filière sur la base de l'analyse des risques.
@@ -297,10 +302,16 @@ Le chancelier : Jean-Christophe Kübler
 2)
 3)
 4)
+5)
+
+6)
 
 RS 910.1
 RS 916.140
-RS 817.022.110
+RS 817.022.12
 RSJU 170.41
+Nouvelle teneur du préambule selon le ch. I de l'ordonnance du 7 avril 2020, en vigueur
+depuis le 1er avril 2020
+Introduit par le ch. I de l'ordonnance du 7 avril 2020, en vigueur depuis le 1er avril 2020
 
 6
