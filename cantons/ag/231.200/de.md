@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/2501/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/2815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-Vom 22.02.2005 (Stand 01.01.2018)
+Vom 22.02.2005 (Stand 01.04.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -115,19 +115,17 @@ beschliesst:
 
 ## 2.3. Aufsichtsbehörden
 
-###### § 14 1. Untere kantonale Aufsichtsbehörde a) über die Betreibungsämter
+###### § 14 1. Untere kantonale Aufsichtsbehörde über die Betreibungsämter \*
 
 <sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ist untere kantonale Aufsichtsbehörde über die Betreibungsämter ihres oder seines Bezirks. \*
 
 <sup>2</sup> Wird ein Betreibungskreis aus Gemeinden mehrerer Bezirke gebildet, führt die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident die Aufsicht, in deren oder dessen Bezirk das Betreibungsamt seinen Sitz hat. \*
 
-###### § 15 b) über das Konkursamt
+###### § 15 \* …
 
-<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident, in deren oder dessen Bezirk der Konkurs eröffnet wurde, ist die untere kantonale Aufsichtsbehörde über das Konkursamt. \*
+###### § 16 2. Obere kantonale Aufsichtsbehörde über die Betreibungsämter a) Grundsatz \*
 
-###### § 16 2. Obere kantonale Aufsichtsbehörde a) Grundsatz
-
-<sup>1</sup> Die Schuldbetreibungs- und Konkurskommission des Obergerichts ist obere kantonale Aufsichtsbehörde über die Betreibungsämter und das Konkursamt.
+<sup>1</sup> Die Schuldbetreibungs- und Konkurskommission des Obergerichts ist obere kantonale Aufsichtsbehörde über die Betreibungsämter. \*
 
 ###### § 17 b) Ausnahme: Schuldbetreibungs- und Konkurskommission des Obergerichts als einzige kantonale Aufsichtsbehörde
 
@@ -137,6 +135,10 @@ beschliesst:
 
 - a) die Durchführung von Inspektionen im Bereich der Betreibungsämter,
 - b) den Erlass von Weisungen.
+
+###### § 17a \* 2<sup>bis</sup>. Aufsichtsbehörde über das Konkursamt
+
+<sup>1</sup> Die Schuldbetreibungs- und Konkurskommission des Obergerichts ist einzige kantonale Aufsichtsbehörde über das Konkursamt.
 
 ###### § 18 3. Betreibungsinspektorat a) Organisation
 
@@ -277,6 +279,11 @@ Dr. Grünenfelder
 | 27.06.2017 | 01.01.2018 | § 15 Abs. 1 | geändert | 2017/9-09 |
 | 27.06.2017 | 01.01.2018 | § 20 | Titel geändert | 2017/9-09 |
 | 27.06.2017 | 01.01.2018 | § 20 Abs. 2 | geändert | 2017/9-09 |
+| 17.09.2019 | 01.04.2020 | § 14 | Titel geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 15 | aufgehoben | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 16 | Titel geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 16 Abs. 1 | geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 17a | eingefügt | 2020/1-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -284,9 +291,14 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 554 |
 | § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 361 |
+| § 14 | 17.09.2019 | 01.04.2020 | Titel geändert | 2020/1-06 |
 | § 14 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 14 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
+| § 15 | 17.09.2019 | 01.04.2020 | aufgehoben | 2020/1-06 |
 | § 15 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
+| § 16 | 17.09.2019 | 01.04.2020 | Titel geändert | 2020/1-06 |
+| § 16 Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2020/1-06 |
+| § 17a | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-06 |
 | § 20 | 27.06.2017 | 01.01.2018 | Titel geändert | 2017/9-09 |
 | § 20 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 20 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
