@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2019-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/2721/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/2813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.07.2019)
+Vom 10.03.1992 (Stand 01.04.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -131,13 +131,13 @@ beschliesst:
 
 - 1. Vom Regierungsrat
   -  die periodischen Wahlen in Kanton, Bezirken, Kreisen und Gemeinden;
-  -  die Ersatzwahlen für Behörden und Beamte des Kantons und der Bezirke;
+  -  die Ersatzwahlen für Behörden des Kantons;
   -  die Abstimmungen in kantonalen Angelegenheiten.
-- 2. \* Vom zuständigen Departement
-  -  die Ersatzwahlen für Behörden der Kreise;
-  -  die Ersatzwahlen für Gemeinderäte.
+- 2. \* Von der Staatskanzlei
+  -  die Ersatzwahlen für Behörden der Bezirke und Kreise;
+  -  …
 - 3. Vom Gemeinderat
-  -  die Ersatzwahlen für die Schulpflege und die von der Gemeinde zu wählenden Kommissionen;
+  -  die Ersatzwahlen für Gemeinderäte, die Schulpflege und die von der Gemeinde zu wählenden Kommissionen;
   -  die Wahlen von Abgeordneten in die Gemeindeverbände gemäss Gemeindeordnung;
   -  die Abstimmungen in Gemeindeangelegenheiten.
 - 4. Vom zuständigen Verbandsorgan die im Verbandsgebiet eines Gemeindeverbandes durchzuführenden Wahlen und Abstimmungen.
@@ -320,17 +320,25 @@ beschliesst:
 
 ###### § 29a \* 4. Erster Wahlgang a) Wahlvorschläge
 
-<sup>1</sup> Die Wahlvorschläge sind von 10 Stimmberechtigten des betreffenden Wahlkreises zu unterzeichnen und müssen bei Kantons-, Bezirks- und Kreiswahlen bis zum 58., bei den übrigen Wahlen bis zum 44. Tag vor dem Hauptwahltag jeweils bis spätestens 12.00 Uhr bei der zuständigen Behörde eintreffen. Nach Ablauf dieser Frist ist ein Rückzug der Anmeldung nicht mehr zulässig. \*
+<sup>1</sup> Die Wahlvorschläge sind von 10 Stimmberechtigten des betreffenden Wahlkreises zu unterzeichnen und müssen bei Kantons-, Bezirks- und Kreiswahlen im Allgemeinen bis zum 58., bei Wahlen von Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten bis zum 65., bei den übrigen Wahlen bis zum 44. Tag vor dem Hauptwahltag jeweils bis spätestens 12.00 Uhr bei der zuständigen Behörde eintreffen. Nach Ablauf dieser Fristen ist ein Rückzug der Anmeldung nicht mehr zulässig. \*
+
+<sup>1<sup>bis</sup></sup> Personen, die in verschiedenen Wahlkreisen oder auf mehreren Wahlvorschlägen desselben Wahlkreises gleichzeitig für die gleiche Funktion kandidieren, werden auf allen Wahlvorschlägen gestrichen. \*
 
 <sup>2</sup> Dem Wahlvorschlag sind ein Wahlfähigkeitsausweis und eine schriftliche Wahlannahmeerklärung beizulegen.
 
 <sup>3</sup> Kommt es zu einer Urnenwahl, sind die Vorgeschlagenen den Stimmberechtigten schriftlich zur Kenntnis zu bringen.
 
+<sup>3<sup>bis</sup></sup> Die Namen der als Bezirksgerichtspräsidentin oder Bezirksgerichtspräsident kandidierenden Personen sind unmittelbar nach Ablauf der Anmeldefrist beziehungsweise der Nachmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen. \*
+
 <sup>4</sup> Die Bekanntmachung, die Einreichungsstelle sowie der Inhalt und die Gestaltung der Wahlvorschläge werden in der Verordnung geregelt.
+
+###### § 29b \* a<sup>bis</sup>) Wahlen der Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten
+
+<sup>1</sup> Sind bei Gesamterneuerungswahlen und Ersatzwahlen von Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten mehrere Stellen zu besetzen, werden die einzelnen Stellen unter Angabe des Pensums nummeriert und separat ausgeschrieben.
 
 ###### § 30 \* b) Wahl mit Urnengang
 
-<sup>1</sup> Im ersten Wahlgang kann jeder wahlfähige Stimmberechtigte als Kandidat gültige Stimmen erhalten.
+<sup>1</sup> Im ersten Wahlgang kann jeder wahlfähige Stimmberechtigte als Kandidat gültige Stimmen erhalten. Davon ausgenommen sind die für das Amt als Bezirksgerichtspräsidentin oder Bezirksgerichtspräsident kandidierenden Personen. Diese müssen im Rahmen des Verfahrens gemäss den §§ 29a–30a vorgängig angemeldet sein. \*
 
 <sup>2</sup> Erreichen zu viele Kandidaten das absolute Mehr, sind jene mit den meisten Stimmen gewählt.
 
@@ -360,7 +368,9 @@ beschliesst:
 
 <sup>4</sup> Ein Rückzug der Anmeldung ist nicht zulässig.
 
-<sup>5</sup> Die Namen der angemeldeten Kandidaten sind unmittelbar nach Ablauf der Anmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen und den Stimmberechtigten mit dem Stimmzettel schriftlich zur Kenntnis zu bringen. \*
+<sup>5</sup> Die Namen der angemeldeten Kandidierenden sind unmittelbar nach Ablauf der Anmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen und den Stimmberechtigten mit dem Stimmzettel schriftlich zur Kenntnis zu bringen. \*
+
+<sup>6</sup> Bei Wahlen von Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten sind die Namen der Kandidierenden unmittelbar nach Ablauf der Anmeldefrist beziehungsweise der Nachmeldefrist in den amtlichen Publikationsorganen zu veröffentlichen und den Stimmberechtigten mit dem Stimmzettel schriftlich zur Kenntnis zu bringen. \*
 
 ###### § 33 \* c) Wahl ohne Urnengang, Ergänzungswahl
 
@@ -389,9 +399,11 @@ beschliesst:
 
 ###### § 36 8. Rücktritt während der Amtsdauer
 
-<sup>1</sup> Will eine gewählte Person während der Amtsdauer zurücktreten, hat sie dies der für die Genehmigung des Wahlprotokolls zuständigen Behörde oder dem zuständigen Departement schriftlich und begründet bekannt zu geben. \*
+<sup>1</sup> Will eine gewählte Person während der Amtsdauer zurücktreten, hat sie dies dem zuständigen Departement oder der zuständigen Behörde schriftlich und begründet bekannt zu geben. \*
 
-<sup>2</sup> Ein vorzeitiger Rücktritt wird auf den Zeitpunkt der Ersetzung wirksam.
+<sup>2</sup> Ein vorzeitiger Rücktritt wird in der Regel auf den Zeitpunkt der Ersetzung wirksam. Bei Krankheit oder Wohnsitzwechsel wird er ausnahmsweise sofort wirksam. \*
+
+<sup>3</sup> Ein vorzeitiger Rücktritt bedarf der Zustimmung des zuständigen Departements oder der zuständigen Behörde. Bei vorzeitigen Rücktritten von Richterinnen und Richtern ist die Justizleitung die zuständige Behörde. \*
 
 ## 3.2. Wahlen in der Gemeindeversammlung
 
@@ -443,7 +455,7 @@ beschliesst:
 
 - a) den Namen der Gemeinde, in der sämtliche Unterzeichner der Liste ihren politischen Wohnsitz haben;
 - b) \* die Bezeichnung des Erlasses oder des Beschlusses mit dem Datum der Verabschiedung durch den Grossen Rat;
-- c) \* den Hinweis, dass sich strafbar macht, wer unbefugt an einem Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB[^5]) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB);
+- c) \* den Hinweis, dass sich strafbar macht, wer unbefugt an einem Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB[^5] oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB);
 - d) \* die Namen und Adressen von mindestens 5 stimmberechtigten Urheberinnen und Urhebern des Referendums (Referendumskomitee).
 
 ###### § 43 4. Unterschrift
@@ -865,6 +877,21 @@ Bd. 14 S. 169
 | 15.01.2013 | 01.06.2013 | § 9 Abs. 2 | aufgehoben | 2013/2-02 |
 | 15.01.2013 | 01.06.2013 | § 9 Abs. 3 | aufgehoben | 2013/2-02 |
 | 28.08.2018 | 01.07.2019 | § 3 Abs. 3 | eingefügt | 2019/3-03 |
+| 17.09.2019 | 01.04.2020 | § 13 Abs. 1, lit. 1., b) | geändert | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 13 Abs. 1, lit. 2. | geändert | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 13 Abs. 1, lit. 2., a) | geändert | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 13 Abs. 1, lit. 2., b) | aufgehoben | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 13 Abs. 1, lit. 3., a) | geändert | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 29a Abs. 1 | geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 29a Abs. 1<sup>bis</sup> | eingefügt | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 29a Abs. 3<sup>bis</sup> | eingefügt | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 29b | eingefügt | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 30 Abs. 1 | geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 32 Abs. 5 | geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 32 Abs. 6 | eingefügt | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 36 Abs. 1 | geändert | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 36 Abs. 2 | geändert | 2020/1-04 |
+| 17.09.2019 | 01.04.2020 | § 36 Abs. 3 | eingefügt | 2020/1-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -886,8 +913,13 @@ Bd. 14 S. 169
 | § 12 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 12a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 12b | 01.07.2008 | 01.01.2010 | eingefügt | 2008 S. 477 |
+| § 13 Abs. 1, lit. 1., b) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
 | § 13 Abs. 1, lit. 2. | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 13 Abs. 1, lit. 2. | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
 | § 13 Abs. 1, lit. 2., a) | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 13 Abs. 1, lit. 2., a) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
+| § 13 Abs. 1, lit. 2., b) | 17.09.2019 | 01.04.2020 | aufgehoben | 2020/1-04 |
+| § 13 Abs. 1, lit. 3., a) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
 | § 13 Abs. 2 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-05 |
 | § 15a | 01.07.2008 | 01.01.2009 | eingefügt | 2008 S. 477 |
 | § 16 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
@@ -916,7 +948,12 @@ Bd. 14 S. 169
 | § 29a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 29a Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 29a Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
+| § 29a Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2020/1-06 |
+| § 29a Abs. 1<sup>bis</sup> | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-04 |
+| § 29a Abs. 3<sup>bis</sup> | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-06 |
+| § 29b | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-04 |
 | § 30 | 07.03.2000 | 01.07.2000 | totalrevidiert | 2000 S. 84 |
+| § 30 Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2020/1-06 |
 | § 30a | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
 | § 30b | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 32 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
@@ -924,6 +961,8 @@ Bd. 14 S. 169
 | § 32 Abs. 3 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 32 Abs. 3 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 32 Abs. 5 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
+| § 32 Abs. 5 | 17.09.2019 | 01.04.2020 | geändert | 2020/1-06 |
+| § 32 Abs. 6 | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-06 |
 | § 33 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
 | § 33 Abs. 3 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 34 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
@@ -932,6 +971,9 @@ Bd. 14 S. 169
 | § 34 Abs. 2, lit. c) | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
 | § 35 Abs. 2 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 36 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 36 Abs. 1 | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
+| § 36 Abs. 2 | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
+| § 36 Abs. 3 | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-04 |
 | Titel 4. | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | Titel 4.1. | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 40 Abs. 2 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 339 |
@@ -979,7 +1021,7 @@ Bd. 14 S. 169
 [^2]: SAR 171.100
 [^3]: SAR 171.200
 [^4]: SR 195.11
-[^5]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0
+[^5]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
 [^6]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
 [^7]: SAR 271.200
 [^8]: Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958, SAR 251.100
