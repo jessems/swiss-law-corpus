@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183062/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/192410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrats
 (Delegationsverordnung, DelV)
-Vom 10. April 2013 (Stand 1. März 2020)
+Vom 10. April 2013 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
@@ -36,11 +36,10 @@ die Genehmigung und die Inkraftsetzung der Grundbücher,
 d)
 die Herabsetzung und den Erlass von Grundbuchabgaben,
 e) * …
-f)
-die Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke, in
-Absprache mit der Staatskanzlei,
+f) * …
 g)
 die Aufsicht über die Grundbuchämter,
+
 1)
 2)
 
@@ -93,8 +92,8 @@ die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Sc
 2
 
 153.113
+dbis) * die Vertretung des Kantons an der Genossenschafter-Versammlung der Swisslos Interkantonale Landeslotterie Genossenschaft
 e)
-
 den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum
 an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz
 (VKG) vom 4. November 2009 1) sowie den Entscheid über die Anfertigung
@@ -130,7 +129,6 @@ Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässeru
 c)
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und
 Landschaftsschutz (NLD) vom 26. Februar 1985 5),
-
 1)
 2)
 3)
@@ -217,39 +215,45 @@ Allgemeines
 2 Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet, bleibt es bei der Zuständigkeit des Regierungsrats.
 3 Soweit die Departemente nachfolgend erstinstanzlich zuständig sind, verzichtet der
 Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz.
-
-1)
-
-SAR 131.100
-
-5
-
-153.113
-
 § 10
 Zuständigkeit des Departements Volkswirtschaft und Inneres
 1 Das Departement Volkswirtschaft und Inneres ist zuständig für
 a)
 Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die
-Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1),
+Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 2),
 b)
 Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss
-§ 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 2),
+§ 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 3),
+1)
+2)
+3)
+
+SAR 131.100
+SAR 171.100
+SAR 661.710
+
+5
+
+153.113
 c)
-Beschwerden gegen Verfügungen der Grundbuchämter,
 d)
-Beschwerden gegen Verfügungen des Strassenverkehrsamts,
-e) * …
+e) *
 f)
-Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
 g)
+
+h)
+
+Beschwerden gegen Verfügungen der Grundbuchämter,
+Beschwerden gegen Verfügungen des Strassenverkehrsamts,
+…
+Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
 Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts
 für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss
 § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen
-(Strafvollzugsverordnung, SMV) vom 9. Juli 2003 3),
-h)
+(Strafvollzugsverordnung, SMV) vom 9. Juli 2003 1),
 Beschwerden gegen Verfügungen des Amts für Wirtschaft und Arbeit (AWA)
 im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
+
 § 11
 Zuständigkeit des Departements Bildung, Kultur und Sport
 1 Das Departement Bildung, Kultur und Sport ist zuständig für *
@@ -258,7 +262,7 @@ der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen
 b) * …
 c) * Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden
 gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste)
-vom 3. Mai 2017 4).
+vom 3. Mai 2017 2).
 § 12
 Zuständigkeit des Departements Gesundheit und Soziales
 1 Das Departement Gesundheit und Soziales ist zuständig für
@@ -268,25 +272,25 @@ Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich
 b)
 Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und
 des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
-1)
-2)
-3)
-4)
-
-6
-
-SAR 171.100
-SAR 661.710
-SAR 253.111
-SAR 405.112
-
-153.113
 c) * …
 d)
 Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39
 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom
-28. August 2002 1),
+28. August 2002 3),
+
+1)
+2)
+3)
+
+6
+
+SAR 253.111
+SAR 405.112
+SAR 851.211
+
+153.113
 e)
+
 Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
 f) * Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen
 Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
@@ -308,7 +312,7 @@ Wasserversorgung,
 2.
 in Anwendung der Gewässerschutzgesetzgebung,
 3.
-über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 2),
+über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 1),
 4.
 über Verkehrsbeschränkungen und -anordnungen,
 b)
@@ -325,34 +329,35 @@ Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer
 Bewilligung,
 2.
 Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
+§ 14
+Instruktion und Entscheidfällung in nicht delegierten Bereichen
+1 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
+gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
 
 1)
-2)
 
-SAR 851.211
 SAR 991.100
 
 7
 
 153.113
-§ 14
-Instruktion und Entscheidfällung in nicht delegierten Bereichen
-1 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
-gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
 2 Folgende Entscheide sind an die Departemente delegiert:
+
 a)
+b)
+c)
+d)
+e)
+
+f)
+
 Erklärung des Verzichts auf den Entscheid, wenn die Beschwerdeführenden
 einer Sprungbeschwerde zustimmen,
-b)
 Fällung eines Nichteintretensentscheids bei Nichtbezahlung des Kostenvorschusses,
-c)
 Erteilung der Zustimmung zur Wiedererwägung,
-d)
 Fällung eines Teil- oder Zwischenentscheids,
-e)
 Fällung eines Entscheids bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs sowie Verlegung der
 Verfahrens- und Parteikosten,
-f)
 Festlegung der Höhe der Parteikosten.
 
 3. Weitere Bestimmungen
@@ -372,14 +377,15 @@ Rechtsmittelverfahren geschützt hat.
 § 16a * Verfahrensbeteiligung
 1 Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
 
-8
-
-153.113
 4. Übergangs- und Schlussbestimmungen
 § 17
 Übergangsbestimmung
 1 Im Zeitpunkt des Inkrafttretens hängige Verfahren werden nach der bisherigen
 Zuständigkeitsordnung zu Ende geführt.
+
+8
+
+153.113
 § 18
 Inkrafttreten
 1 Diese Verordnung tritt am 1. August 2013 in Kraft.
@@ -419,8 +425,10 @@ Beschluss
 29.08.2018
 05.09.2018
 15.05.2019
+26.06.2019
 15.01.2020
 15.01.2020
+11.11.2020
 
 10
 
@@ -446,8 +454,10 @@ Inkrafttreten
 01.11.2018
 01.01.2019
 01.02.2020
+01.04.2020
 01.03.2020
 01.03.2020
+01.01.2019
 
 Element
 § 2 Abs. 1, lit. g)
@@ -471,8 +481,10 @@ Element
 § 5 Abs. 1, lit. h)
 § 1 Abs. 1, lit. bbis)
 § 11 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. f)
 § 5 Abs. 1, lit. j)
 § 5 Abs. 1, lit. k)
+§ 2 Abs. 1, lit. dbis)
 
 Änderung
 eingefügt
@@ -496,7 +508,9 @@ eingefügt
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -521,8 +535,10 @@ AGS 2018/1-11
 AGS 2018/6-6
 AGS 2018/6-8
 AGS 2019/3-16
+AGS 2020/1-03
 AGS 2020/1-10
 AGS 2020/1-10
+AGS 2020/15-24
 
 153.113
 
@@ -530,7 +546,9 @@ AGS 2020/1-10
 Element
 § 1 Abs. 1, lit. bbis)
 § 1 Abs. 1, lit. e)
+§ 1 Abs. 1, lit. f)
 § 1 Abs. 1, lit. o)
+§ 2 Abs. 1, lit. dbis)
 § 2 Abs. 1, lit. g)
 § 2 Abs. 1, lit. g)
 § 5 Abs. 1, lit. h)
@@ -555,7 +573,9 @@ Element
 Beschluss
 05.09.2018
 27.09.2017
+26.06.2019
 29.04.2015
+11.11.2020
 10.04.2013
 27.09.2017
 29.08.2018
@@ -580,7 +600,9 @@ Beschluss
 Inkrafttreten
 01.01.2019
 01.01.2018
+01.04.2020
 01.07.2015
+01.01.2019
 01.01.2014
 01.01.2018
 01.11.2018
@@ -605,7 +627,9 @@ Inkrafttreten
 Änderung
 eingefügt
 aufgehoben
+aufgehoben
 geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -630,7 +654,9 @@ eingefügt
 AGS Fundstelle
 AGS 2018/6-8
 AGS 2017/9-15
+AGS 2020/1-03
 AGS 2015/3-12
+AGS 2020/15-24
 AGS 2013/7-6
 AGS 2017/9-15
 AGS 2018/6-6
