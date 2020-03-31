@@ -3,179 +3,256 @@ jurisdiction: "ZH"
 number: "142.11"
 title: "Verordnung über das Meldewesen und die Einwohnerregister"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/134383/de"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/142.11-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24073"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Meldewesen und Einwohnerregister (MERV)
+Verordnung über das Meldewesen und die Einwohnerregister (MERV)
 
-142.11
+(vom 14. Februar 2018)[^1][^2]
 
-Verordnung
-über das Meldewesen und die Einwohnerregister
-(MERV)
-(vom 14. Februar 2018)1, 2
 Der Regierungsrat,
-gestützt auf §§ 11 Abs. 3, 15 Abs. 3 und 32 des Gesetzes über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (MERG)3,
+
+gestützt auf §§ 11 Abs. 3, 15 Abs. 3 und 32 des Gesetzes über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (MERG)[^3],
+
 beschliesst:
 
-A. Zuständigkeit und Datenaustausch
-§ 1. 1 Das Gemeindeamt erfüllt die Aufgaben der Direktion nach Zuständigkeit
-§ 23 Abs. 5 und § 29 MERG.
-2 Es unterstützt die Gemeinden bei der Umsetzung der elektronischen Umzugsmeldung nach § 15 Abs. 2 MERG.
-§ 2. 1 Das Gemeindeamt liefert
-Datenlieferuna. dem Bundesamt für Statistik die Daten der Gemeinden nach gen an den Bund
-der Bundesgesetzgebung über die Registerharmonisierung (§ 21
-MERG),
-b. der Erhebungsstelle des Bundes die Daten nach Art. 67 Abs. 1
-Bst. a der Radio- und Fernsehverordnung vom 9. März 20078,
-c. dem Eidgenössischen Departement für auswärtige Angelegenheiten die Daten nach Art. 12 Abs. 4 und Art. 13 Abs. 3 des Auslandschweizergesetzes vom 26. September 20145.
-2 Es verwendet die Daten der kantonalen Einwohnerdatenplattform (KEP).
-3 Die Datenlieferung erfolgt über die zentrale Informatik- und
-Kommunikationsplattform des Bundes nach der Registerharmonisierungsverordnung vom 21. November 20077.
+# A. Zuständigkeit und Datenaustausch
 
-1. 7. 18 - 101
+###### § 1 Zuständigkeit
 
-1
+<sup>1</sup> Das Gemeindeamt erfüllt die Aufgaben der Direktion nach § 23 Abs. 5 und § 29 MERG.
 
-142.11
-Anwendung
-technischer
-Standards
+<sup>2</sup> Es unterstützt die Gemeinden bei der Umsetzung der elektronischen Meldungen nach § 15 MERG.[^4]
 
-Meldewesen und Einwohnerregister (MERV)
+###### § 2 Datenlieferungen an den Bund
 
-§ 3. 1 Die Umsetzung der elektronischen Meldungen nach § 15
-MERG und die Inbetriebnahme der technischen Schnittstellen nach
-§ 32 lit. b MERG richten sich nach dem aktuellen Stand der Technik,
-wie er insbesondere in den anerkannten technischen Standards des
-Vereins eCH* zum Ausdruck kommt. Diese Standards gelten insbesondere für die Schnittstellen der elektronischen
-a. Meldungen Dritter an die Gemeinden,
-b. Umzugsmeldungen,
-c. Meldungen der Gemeinden und den Datentransport in die KEP,
-d. Meldungen an die Datenbezüger und den Datenabruf aus der KEP.
-2 Das Gemeindeamt erlässt Weisungen über die anzuwendenden
-Versionen der Standards. Sie sind für die meldepflichtigen Personen,
-die Gemeinden und die Datenbezüger aus der KEP verbindlich.
+<sup>1</sup> Das Gemeindeamt liefert
 
-B. Meldepflichten und Einwohnerregister
-Identifikation
-meldepflichtiger Personen
+- a. dem Bundesamt für Statistik die Daten der Gemeinden nach der Bundesgesetzgebung über die Registerharmonisierung (§ 21 MERG),
+- b. der Erhebungsstelle des Bundes die Daten nach Art. 67 Abs. 1 Bst. a der Radio- und Fernsehverordnung vom 9. März 2007[^5],
+- c. dem Eidgenössischen Departement für auswärtige Angelegenheiten die Daten nach Art. 12 Abs. 4 und Art. 13 Abs. 3 des Auslandschweizergesetzes vom 26. September 2014[^6].
 
-§ 4. Die Gemeinden identifizieren meldepflichtige Personen
-a. am Schalter anhand von Ausweispapieren,
-b. bei einer elektronischen Umzugsmeldung anhand von Personendaten und der Versichertennummer nach dem Bundesgesetz vom
-20. Dezember 1946 über die Alters- und Hinterlassenenversicherung9.
+<sup>2</sup> Es verwendet die Daten der kantonalen Einwohnerdatenplattform (KEP).
 
-Aufenthalt
-von Schweizer
-Staatsangehörigen
+<sup>3</sup> Die Datenlieferung erfolgt über die zentrale Informatik- und Kommunikationsplattform des Bundes nach der Registerharmonisierungsverordnung vom 21. November 2007[^7].
 
-§ 5. Der Aufenthalt von Schweizer Staatsangehörigen setzt eine
-Niederlassung in einer Schweizer Gemeinde voraus.
+###### § 3 Anwendung technischer Standards
 
-Zugewiesene
-Asylsuchende
+<sup>1</sup> Die Umsetzung der elektronischen Meldungen nach § 15 MERG und die Inbetriebnahme der technischen Schnittstellen nach § 32 lit. b MERG richten sich nach dem aktuellen Stand der Technik, wie er insbesondere in den anerkannten technischen Standards des Vereins eCH\* zum Ausdruck kommt. Diese Standards gelten insbesondere für die Schnittstellen der elektronischen
 
-§ 6. Asylsuchende, die einer Gemeinde nach § 7 der Asylfürsorgeverordnung vom 25. Mai 20054 zugewiesen sind, sind im Einwohnerregister als niedergelassen einzutragen.
+- a. Meldungen Dritter an die Gemeinden,
+- b. Umzugsmeldungen,
+- c. Meldungen der Gemeinden und den Datentransport in die KEP,
+- d. Meldungen an die Datenbezüger und den Datenabruf aus der KEP.
 
-Einwohnerregister
-a. weitere Identifikatoren und
-Merkmale
+<sup>2</sup> Das Gemeindeamt erlässt Weisungen über die anzuwendenden Versionen der Standards. Sie sind für die meldepflichtigen Personen, die Gemeinden und die Datenbezüger aus der KEP verbindlich.
 
-§ 7. Die Gemeinden erfassen im Einwohnerregister folgende
-weitere Angaben zur personen- und familienrechtlichen Stellung von
-meldepflichtigen Personen (§ 11 Abs. 3 MERG):
-a. Ehe oder eingetragene Partnerschaft,
-b. Kindesverhältnisse,
-c. Massnahmen des Kindes- und Erwachsenenschutzes, die ihnen nach
-Art. 449 c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19076 mitgeteilt werden.
-* Bezugsquelle: Verein eCH, Mainaustrasse 30, Postfach, 8034 Zürich.
-Einsicht in die Standards unter www.ech.ch.
+# B. Meldepflichten und Einwohnerregister
 
-2
+###### § 4 Identifikation meldepflichtiger Personen
 
-Meldewesen und Einwohnerregister (MERV)
+Die Gemeinden identifizieren meldepflichtige Personen
 
-142.11
+- a. am Schalter anhand von Ausweispapieren,
+- b. bei einer elektronischen Umzugsmeldung anhand von Personendaten und der Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^8].
 
-§ 8. 1 Die Gemeinden halten ihre Einwohnerregister aktuell.
-b. Aktualisie2 Sie übermitteln täglich Mutationen ihrer Einwohnerregister der rung
-KEP. Den Gesamtbestand ihrer Personendaten übermitteln sie mindestens einmal jährlich nach den Vorgaben des Gemeindeamtes.
-3 Die Datenübermittlung an die KEP erfolgt über die zentrale Informatik- und Kommunikationsplattform des Bundes nach der Registerharmonisierungsverordnung7.
-§ 9. Die Gemeinden bereinigen ihre Register laufend. Sie halten c. Bereinigung
-sich an die Vorgaben des Gemeindeamtes und des Bundes.
-§ 10. 1 Vom Ertrag der Gebühr der Gemeinden für die elektroni- Gebühren
-sche Umzugsmeldung fallen für jede Meldung Fr. 10 an den Kanton. für die elektronische UmzugsDer Rest des Gebührenertrags fällt an die Zuzugsgemeinde.
-meldung
-2 Das Gemeindeamt rechnet periodisch mit den Gemeinden ab.
+###### § 5 Aufenthalt von Schweizer Staatsangehörigen
 
-C. Kantonale Einwohnerdatenplattform
-§ 11. 1 Öffentliche Organe, die Daten aus der KEP beziehen wol- Verfahren der
-len, weisen nach, dass die Voraussetzungen für die Datenbekanntgabe Datenbekanntgabe
-vorliegen. Sie bezeichnen
-a. Nachweis
-a. die gesetzliche Grundlage für die Aufgabenerfüllung, für die sie
-die Daten benötigen,
-b. die Organisationseinheit, an welche die Datenbekanntgabe erfolgen soll,
-c. die Identifikatoren und Merkmale, die sie beziehen wollen.
-2 Sie bestimmen, ob sie die Daten elektronisch aus der KEP abrufen und sich Datenänderungen melden lassen wollen.
-§ 12. 1 Das Gemeindeamt prüft das Gesuch und entscheidet über b. Prüfung und
-die Datenbekanntgabe. Es kann von den Gesuchstellern weitere An- Entscheid
-gaben verlangen und die Datenbekanntgabe an Bedingungen oder Auflagen knüpfen.
-2 Es beschränkt den Datenbezug, sodass nur die für die Erfüllung
-der gesetzlichen Aufgaben notwendigen Daten bezogen werden.
-3 Die Beschränkung des Datenbezugs in örtlicher Hinsicht richtet
-sich nach dem örtlichen Zuständigkeitsbereich des Datenbezügers und
-dem Bearbeitungszweck.
-§ 13. Die von den Datenbezügern auf Dauer aus der KEP abruf- c. Transparenz
-baren Daten nach § 23 Abs. 4 MERG werden im Anhang aufgeführt. über den Datenbezug
+Der Aufenthalt von Schweizer Staatsangehörigen setzt eine Niederlassung in einer Schweizer Gemeinde voraus.
 
-1. 7. 18 - 101
+###### § 6 Zugewiesene Asylsuchende
 
-3
+Asylsuchende, die einer Gemeinde nach § 7 der Asylfürsorgeverordnung vom 25. Mai 2005[^9] zugewiesen sind, sind im Einwohnerregister als niedergelassen einzutragen.
 
-142.11
+###### § 7[^4] Einwohnerregister – a. weitere Identifikatoren und Merkmale
 
-Meldewesen und Einwohnerregister (MERV)
+<sup>1</sup> Die Gemeinden erfassen im Einwohnerregister folgende weitere Angaben von meldepflichtigen Personen (§ 11 Abs. 3 MERG):
 
-Datenzugriff
-a. berechtigte
-Personen
+- a. Ehe oder eingetragene Partnerschaft,
+- b. Kindesverhältnisse, \* Bezugsquelle: Verein eCH, Mainaustrasse 30, Postfach, 8034 Zürich. Einsicht in die Standards unter www.ech.ch.
+- c. Massnahmen des Kindes- und Erwachsenenschutzes, die ihnen nach Art. 449 c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^10] mitgeteilt werden,
+- d. Datum Zivilstandsereignis,
+- e. Haushaltsnummer,
+- f. Todesort,
+- g. Nachweis der obligatorischen Krankenversicherung,
+- h. amtliche Namen des Vaters und der Mutter / der Elternteile bei der Geburt,
+- i. Sperre der Bekanntgabe von Personendaten an Private gemäss § 22 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^11].
 
-§ 14. 1 Die Datenbezüger bezeichnen die zugriffsberechtigten Personen und eine zuständige Ansprechperson.
-2 Das Gemeindeamt stellt sicher, dass nur die zugriffsberechtigten
-Personen Daten aus der KEP abrufen können.
+<sup>2</sup> Der Anhang legt fest, wie die Merkmale und Identifikatoren gemäss § 11 Abs. 2 lit. a und 3 MERG durch die Gemeinden zu führen sind.
 
-b. Protokollierung
+###### § 8 b. Aktualisierung
 
-§ 15. 1 Das Gemeindeamt protokolliert, wer auf welche Daten
-zugegriffen hat und wann der Zugriff erfolgt ist. Es wertet die Protokolle periodisch aus.
-2 Nicht mehr benötigte Protokolle sind nach Ablauf eines Jahres
-automatisiert zu löschen.
+<sup>1</sup> Die Gemeinden halten ihre Einwohnerregister aktuell.
 
-Ausnahmen
-vom Bezugsrecht und von
-der Bezugspflicht
+<sup>2</sup> Sie übermitteln täglich Mutationen ihrer Einwohnerregister der KEP. Den Gesamtbestand ihrer Personendaten übermitteln sie mindestens einmal jährlich nach den Vorgaben des Gemeindeamtes.
 
-§ 16. 1 Der Regierungsrat kann in begründeten Fällen von der
-Pflicht oder dem Recht zum Datenbezug aus der KEP Ausnahmen bewilligen (§ 32 lit. c MERG).
-2 Er kann die Datenbekanntgabe verweigern, wenn die Aufwendungen im Verhältnis zum verfolgten Zweck als unangemessen erscheinen. Er berücksichtigt bei seinem Entscheid insbesondere die Art der
-Daten und die Anzahl der jährlichen Bezüge.
+<sup>3</sup> Die Datenübermittlung an die KEP erfolgt über die zentrale Informatik- und Kommunikationsplattform des Bundes nach der Registerharmonisierungsverordnung[^7].
 
-1
+###### § 9 c. Bereinigung
 
-OS 73, 155; Begründung siehe ABl 2018-02-23.
-Inkrafttreten: 1. Juni 2018.
-3 LS 142.1.
-4 LS 851.13.
-5 SR 195.1.
-6 SR 210.
-7 SR 431.021.
-8 SR 784.401.
-9 SR 831.10.
-2
+<sup>1</sup> Die Gemeinden bereinigen ihre Register laufend. Sie halten sich an die Vorgaben des Gemeindeamtes und des Bundes.
 
-4
+<sup>2</sup> Die Gemeinden können die Daten ihrer Einwohnerinnen und Einwohner in der KEP einsehen.[^12]
+
+###### § 10[^4] Gebühren für die elektronischen Meldungen
+
+<sup>1</sup> Vom Ertrag der Gebühr der Gemeinden für die elektronische Umzugsmeldung fallen für jede Meldung Fr. 10 an den Kanton. Der Rest des Gebührenertrags fällt an die Zuzugsgemeinde.
+
+<sup>2</sup> Für die Nutzung der elektronischen Applikation für Meldungen Dritter wird der Gemeinde ein kostendeckender Betrag von höchstens Fr. 1 pro Meldung in Rechnung gestellt.
+
+<sup>3</sup> Das Gemeindeamt rechnet periodisch mit den Gemeinden ab. Beträge von weniger als Fr. 10 stellt es nicht in Rechnung.
+
+# C. Kantonale Einwohnerdatenplattform
+
+###### § 11 Verfahren der Datenbekanntgabe – a. Nachweis
+
+<sup>1</sup> Öffentliche Organe, die Daten aus der KEP beziehen wollen, weisen nach, dass die Voraussetzungen für die Datenbekanntgabe vorliegen. Sie bezeichnen
+
+- a. die gesetzliche Grundlage für die Aufgabenerfüllung, für die sie die Daten benötigen,
+- b. die Organisationseinheit, an welche die Datenbekanntgabe erfolgen soll,
+- c. die Identifikatoren und Merkmale, die sie beziehen wollen.
+
+<sup>2</sup> Sie bestimmen, ob sie die Daten elektronisch aus der KEP abrufen und sich Datenänderungen melden lassen wollen.
+
+###### § 12 b. Prüfung und Entscheid
+
+<sup>1</sup> Das Gemeindeamt prüft das Gesuch und entscheidet über die Datenbekanntgabe. Es kann von den Gesuchstellern weitere Angaben verlangen und die Datenbekanntgabe an Bedingungen oder Auflagen knüpfen.
+
+<sup>2</sup> Es beschränkt den Datenbezug, sodass nur die für die Erfüllung der gesetzlichen Aufgaben notwendigen Daten bezogen werden.
+
+<sup>3</sup> Die Beschränkung des Datenbezugs in örtlicher Hinsicht richtet sich nach dem örtlichen Zuständigkeitsbereich des Datenbezügers und dem Bearbeitungszweck.
+
+###### § 13[^4] c. Transparenz über den Datenbezug
+
+Das Gemeindeamt veröffentlicht auf seiner Website eine Liste der Datenbezüger und der von diesen aus der KEP nach § 23 Abs. 4 MERG bezogenen Daten.
+
+###### § 14 Datenzugriff – a. berechtigte Personen
+
+<sup>1</sup> Die Datenbezüger bezeichnen die zugriffsberechtigten Personen und eine zuständige Ansprechperson.
+
+<sup>2</sup> Das Gemeindeamt stellt sicher, dass nur die zugriffsberechtigten Personen Daten aus der KEP abrufen können.
+
+###### § 15 b. Protokollierung
+
+<sup>1</sup> Das Gemeindeamt protokolliert, wer auf welche Daten zugegriffen hat und wann der Zugriff erfolgt ist. Es wertet die Protokolle periodisch aus.
+
+<sup>2</sup> Nicht mehr benötigte Protokolle sind nach Ablauf eines Jahres automatisiert zu löschen.
+
+###### § 16 Ausnahmen vom Bezugsrecht und von der Bezugspflicht
+
+<sup>1</sup> Der Regierungsrat kann in begründeten Fällen von der Pflicht oder dem Recht zum Datenbezug aus der KEP Ausnahmen bewilligen (§ 32 lit. c MERG).
+
+<sup>2</sup> Er kann die Datenbekanntgabe verweigern, wenn die Aufwendungen im Verhältnis zum verfolgten Zweck als unangemessen erscheinen. Er berücksichtigt bei seinem Entscheid insbesondere die Art der Daten und die Anzahl der jährlichen Bezüge.
+
+*(Identifikatoren*
+
+(Identifikatoren und Merkmale)
+
+| **Gesetzliche**<br>**Grundlage** | Identifikator/Merkmal \* | Teilmerkmal \* | obligatorisch | obligatorisch, falls bekannt |
+|---|---|---|---|---|
+| Art. 6 des Bundesgesetzes vom<br>23. Juni 2006 über<br>die Harmonisierung<br>der Einwohnerregister<br>und anderer amtlicher<br>Personenregister |  |  |  |  |
+| Bst. a | 11 AHV-Versichertennummer |  | × |  |
+| Bst. e | 21 Name | 211 Amtlicher Name | × |  |
+|  |  | 212 Ledigname |  | × |
+|  |  | 213 Allianzname |  | × |
+|  |  | 214 Name im ausländischen Pass |  | × |
+|  |  | 215 Aliasname |  | × |
+|  |  | 216 Andere amtliche Namen |  | × |
+|  |  | 217 Name gemäss Deklaration |  | × |
+| Bst. f | 22 Vornamen | 221 Amtliche Vornamen | × |  |
+|  |  | 222 Rufname |  | × |
+|  |  | 223 Vornamen im ausländischen Pass |  | × |
+|  |  | 224 Vornamen gemäss Deklaration |  | × |
+| Bst. h | 31 Geburtsdatum |  | × |  |
+| Bst. h | 32 Geburtsort | 321 Status Geburtsort | × |  |
+|  |  | 322 Geburtsland |  | × |
+|  |  | 323 Geburtsort CH |  | × |
+|  |  | 324 Geburtsort Ausland |  | × |
+
+*\Die Nummerierung richtet sich nach Neuchâtel 2014*
+
+| Gesetzliche Grundlage | Identifikator/Merkmal \* | Teilmerkmal \* | **obligatorisch** **obligatorisch,**<br>**falls bekannt** |
+|---|---|---|---|
+| Bst. j | 33 Geschlecht |  | × |
+| Bst. k | 34 Zivilstand | 341 Zivilstand | × |
+|  |  | 343 Trennung | × |
+|  |  | 344 Auflösungsgrund | × |
+| Bst. u | 36 Todesdatum | 361 Beginn Todesdatum | × |
+| Bst. m | 41 Staatsangehörigkeit | 411 Status Staatsangehörigkeit | × |
+|  |  | 412 Staatsangehörigkeit | × |
+| Bst. i | 42 Heimatorte |  | × |
+| Bst. n | 43 Ausländerkategorie | 431 Kategorie | × |
+|  |  | 432 Gültig-ab-Datum | × |
+|  |  | 433 Gültig- bis-Datum | × |
+|  |  | 434 Einreisedatum | × |
+| Bst. b | 51 Meldegemeinde |  | × |
+| Bst. o | 52 Meldeverhältnis |  | × |
+| Bst. q | 531 Zuzugsdatum |  | × |
+| Bst. q | 532 Herkunftsort | 532.1 Herkunftsgemeinde | × |
+|  |  | 532.2 Status Herkunfts- staat | × |
+|  |  | 532.3 Herkunftsstaat | × |
+|  |  | 532.4 Herkunftsort Ausland | × |
+| Bst. r | 541 Wegzugsdatum |  | × |
+
+| **Gesetzliche**<br>**Grundlage**<br>**Identifikator/Merkmal\*** | Teilmerkmal\* | obligatorisch | obligatorisch, falls bekannt |
+|---|---|---|---|
+| Bst. r 542 Zielort | 542.1 Zielgemeinde | × |  |
+|  | 542.2 Status Zielstaat | × |  |
+|  | 542.3 Zielstaat |  | × |
+|  | 542.4 Zielort Ausland |  | × |
+|  | 542.5 Ziel Wohnadresse |  | × |
+| Bst. p 55 Gemeinde<br>Nebenwohnsitz |  | × |  |
+| Bst. p 56 Gemeinde<br>Hauptwohnsitz |  | × |  |
+| Bst. g 61 Zustelladresse |  | × |  |
+| Bst. g 621 Wohnadresse |  | × |  |
+| Bst. s 622 Umzugsdatum |  | × |  |
+| Bst. c 623 Gebäudeidentifikator (EGID) |  | × |  |
+| Bst. d 624 Haushaltsart |  | × |  |
+| Bst. d 625 Wohnungsidentifikator (EWID) |  | × |  |
+| Bst. l 71 Konfessionszugehörigkeit | 711 Konfessionszugehörigkeit | × |  |
+|  | 712 Datum Beginn der Gültigkeit der Konfessionszugehörigkeit |  | × |
+| Bst. t 72 Stimm- und<br>Wahlrecht | 721 Restriktion im Stimm- und Wahlrecht auf Bundesebene | × |  |
+
+*\ Die Nummerierung richtet sich nach Neuchâtel 2014*
+
+| § 7 MERV | Identifikator/Merkmal | Teilmerkmal \* | **obligatorisch** **obligatorisch,**<br>**falls bekannt** |
+|---|---|---|---|
+| lit. a | Ehe oder eingetragene Partnerschaft |  | × |
+| lit. b | Kindesverhältnisse |  | × |
+| lit. c | Massnahmen des Kindes- und Erwachsenenschutzes, die ihnen nach Art. 449 c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 mitgeteilt werden. |  | × |
+| lit. d | Datum Zivilstandsereignis | 351 Datum der letzten Zivilstandsänderung | × |
+|  |  | 352 Datum Trennungsbeginn | × |
+|  |  | 353 Datum Trennungsende | × |
+| lit. e | Haushaltsnummer |  | × |
+| lit. f | Todesort | 371 Status Todesort | × |
+|  |  | 372 Todesland | × |
+|  |  | 373 Todesort CH | × |
+|  |  | 374 Todesort Ausland | × |
+| lit. g | Nachweis der obligatorischen Krankenversicherung | (Ja/Nein) | × |
+| lit. h | Amtlicher Name des Vaters und der Mutter / der Elternteile bei der Geburt |  | × |
+| lit. i | Sperre der Bekanntgabe von Personendaten |  | × |
+
+| **§ 7 MERV** **Identifikator/Merkmal** | Teilmerkmal\* | obligatorisch | obligatorisch, falls bekannt |
+|---|---|---|---|
+| *Abs. 2* Persönliche<br>Identifikationsnummer<br>(Local ID) |  | × |  |
+| *Abs. 2* ZH-Nr. |  | × |  |
+| *Abs. 2* ZEMIS-Nummer |  | × |  |
+
+*\ Die Nummerierung richtet sich nach Neuchâtel 2014*
+
+[^1]: OS 73, 155; Begründung siehe ABl 2018-02-23.
+[^2]: Inkrafttreten: 1. Juni 2018.
+[^3]: LS 142.1.
+[^4]: Fassung gemässs RRB vom 12. Februar 2020 (OS 75, 69; ABl 2020-02-21). In Kraft seit 1. April 2020. \*Die Nummerierung richtet sich nach dem amtlichen Katalog der Merkmale des Bundesamtes für Statistik (BFS), \*Die Nummerierung richtet sich nach dem amtlichen Katalog der Merkmale des Bundesamtes für Statistik (BFS), Neuchâtel 2014 Die Nummerierung richtet sich nach dem amtlichen Katalog der Merkmale des Bundesamtes für Statistik (BFS), \*Die Nummerierung richtet sich nach dem amtlichen Katalog der Merkmale des Bundesamtes für Statistik (BFS), Neuchâtel 2014 Die Nummerierung richtet sich nach dem amtlichen Katalog der Merkmale des Bundesamtes für Statistik (BFS),
+[^5]: SR 784.401.
+[^6]: SR 195.1.
+[^7]: SR 431.021.
+[^8]: SR 831.10.
+[^9]: LS 851.13.
+[^10]: SR 210.
+[^11]: LS 170.4.
+[^12]: Eingefügt durch RRB vom 12. Februar 2020 (OS 75, 69; ABl 2020-02-21). In Kraft seit 1. April 2020.
