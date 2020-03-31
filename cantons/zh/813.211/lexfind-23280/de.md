@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.211"
 title: "Wohnsitzprüfungsverordnung"
 lang: "de"
-version: "2017-12-01"
-source: "https://www.lexfind.ch/tolv/130946/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185819/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23280"
 format: "pdf"
 ---
@@ -22,8 +22,7 @@ liche Organe die Wohnadresse einer Person feststellen können:
 a. die Gesundheitsdirektion
 1. für die Prüfung der Pflicht des Kantons zur Beteiligung an den Behandlungskosten gemäss der Sozialversicherungsgesetzgebung
 des Bundes,
-2. für die Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 5 des Einführungsgesetzes zum
-Krankenversicherungsgesetz vom 13. Juni 19994,
+2.6 für die Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 2 Abs. 1 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 29. April 20194,
 b. die Registerstelle gemäss § 2 des Krebsregistergesetzes vom 28. September 20153 für die Prüfung und Ergänzung der im Krebsregister
 zu registrierenden Personalien von Personen, bei denen eine Krebserkrankung diagnostiziert wurde.
 § 2. 1 Die Gemeinde meldet dem Kanton zu den Personen, die in Datendieser Gemeinde Wohnsitz haben, folgende Daten und deren Muta- bekanntgabe
@@ -45,7 +44,7 @@ erfolgt elektronisch über die bestehende Schnittstelle im Milva-Datenformat.
 Daten gemäss § 2 Abs. 1 mit Stichtag 1. Januar 2012 sowie sämtliche Datenbekanntgabe
 Mutationen der Daten bis zum Inkrafttreten dieser Verordnung.
 
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 1
 
@@ -86,6 +85,8 @@ Inkrafttreten: 1. Mai 2014.
 4 LS 832.01.
 5 Fassung gemäss RRB vom 6. September 2017 (OS 72, 519; ABl 2017-09-15).
 In Kraft seit 1. Dezember 2017.
+6 Fassung gemäss RRB vom 25. März 2020 (OS 75, 225; ABl 2020-04-03). In Kraft
+seit 1. April 2020.
 2
 
 2
