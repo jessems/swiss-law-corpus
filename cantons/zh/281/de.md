@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/123483/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -21,20 +21,20 @@ Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Regierungsrates vom 6. September 20062 und der Kommission für Staat und Gemeinden vom 20. April
 2007,
 beschliesst:
+
 1. Abschnitt: Betreibungswesen
 A. Betreibungskreise
 § 1. 1 Ein Betreibungskreis umfasst das Gebiet einer oder mehre- Im Allgemeinen
 rer, in der Regel im gleichen Bezirk liegenden politischen Gemeinden.
 Für die Städte Zürich und Winterthur können mehrere Kreise gebildet
 werden.14
-2 Der Regierungsrat legt nach Anhörung der Gemeinden die
-Betreibungskreise fest. Er berücksichtigt dabei insbesondere, dass die
-Betreibungsämter ihre Aufgabe in fachlicher und betriebswirtschaftlicher Hinsicht optimal erfüllen können. Er holt einen Bericht des
-Obergerichtes ein.12
-3 Umfasst ein Betreibungskreis mehrere, in verschiedenen Bezirken liegende Gemeinden, bestimmt sich seine Bezirkszugehörigkeit
-nach dem Sitz des betreffenden Betreibungsamtes.14
-§ 2.12 1 Umfasst ein Betreibungskreis mehrere Gemeinden, ver- Zusammenarbeit unter
-einbaren diese
+2 Der Regierungsrat legt nach Anhörung der Gemeinden die Betreibungskreise fest. Er berücksichtigt dabei insbesondere, dass die Betreibungsämter ihre Aufgabe in fachlicher und betriebswirtschaftlicher
+Hinsicht optimal erfüllen können. Er holt einen Bericht des Obergerichtes ein.12
+3 Umfasst ein Betreibungskreis mehrere, in verschiedenen Bezirken
+liegende Gemeinden, bestimmt sich seine Bezirkszugehörigkeit nach
+dem Sitz des betreffenden Betreibungsamtes.14
+§ 2.12 1 Umfasst ein Betreibungskreis mehrere Gemeinden, verein- Zusammenarbeit unter
+baren diese
 Gemeinden
 a. den Sitz und die Bezeichnung des Betreibungsamtes,
 b. wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der
@@ -42,7 +42,7 @@ Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeindevorstände19.
 Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 1
 
@@ -73,56 +73,65 @@ Gemeindevorstands19
 
 § 6.14 1 Der Gemeindevorstand19 beaufsichtigt das Betreibungsamt in organisatorischer und personeller Hinsicht, soweit die Aufsicht
 nicht in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
-2 Er kann soweit in die Geschäftsführung des Betreibungsamtes
-Einsicht nehmen, als es für die Organisation des Amtes, die Abrechnung der vom Amt erhobenen Gebühren und die Festsetzung der
-Löhne erforderlich ist.
+2 Er kann soweit in die Geschäftsführung des Betreibungsamtes Einsicht nehmen, als es für die Organisation des Amtes, die Abrechnung
+der vom Amt erhobenen Gebühren und die Festsetzung der Löhne erforderlich ist.
 3 Die Aufsichtsbehörden nach § 17 und der Gemeindevorstand19
 informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
+
+Zusätzlicher
+Inhalt des
+Betreibungsauszugs
+
+§ 6 a.24 1 Wird ein Betreibungsauszug über eine Person verlangt,
+klärt das Betreibungsamt, ob die Person im Betreibungskreis gemeldet
+ist oder während der letzten fünf Jahre gemeldet war.
+2 Das Betreibungsamt vermerkt auf dem Betreibungsauszug das Zuzugs- und das Wegzugsdatum, wenn diese innert der letzten fünf Jahre
+liegen, oder dass die Person innert dieser Frist nicht im Betreibungskreis
+gemeldet war.
 
 C. Betreibungsbeamtinnen und Betreibungsbeamte
 Wahlorgan
 
-§ 7.12 1 Die Wahl oder Ernennung der Betreibungsbeamtin oder
-des Betreibungsbeamten richtet sich nach dem Gesetz über die politischen Rechte4.
+§ 7.12 1 Die Wahl oder Ernennung der Betreibungsbeamtin oder des
+Betreibungsbeamten richtet sich nach dem Gesetz über die politischen
+Rechte4.
 2 Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich
 das Wahlorgan wie folgt:
 a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeindevorstand19 vor, ist der Gemeindevorstand19 der Sitzgemeinde
-Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder
-der Betreibungsbeamte gewählt oder ernannt wird.
-b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der
-Stimmberechtigten des Betreibungskreises an der Urne.
-3 Die Bezeichnung eines anderen Wahlorgans bedarf der Zustimmung der Mehrheit der Stimmenden im Betreibungskreis.
+Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der
+Betreibungsbeamte gewählt oder ernannt wird.
 
-Stellvertretung
-
-§ 8.14 Der Gemeindevorstand19 ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
 2
 
 EG SchKG
 
 281
 
-§ 9.13 1 Als Betreibungsbeamtin oder Betreibungsbeamter oder Wählbarkeitsals ordentliche Stellvertretung kann nur gewählt oder ernannt werden, voraussetzung
-wer über einen Wahlfähigkeitsausweis verfügt.
-2 Das Obergericht kann geeigneten Bewerberinnen und Bewerbern im Hinblick auf die Amtsausübung einen befristeten provisorischen Wahlfähigkeitsausweis ausstellen.
+b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der
+Stimmberechtigten des Betreibungskreises an der Urne.
+3 Die Bezeichnung eines anderen Wahlorgans bedarf der Zustimmung der Mehrheit der Stimmenden im Betreibungskreis.
+§ 8.14 Der Gemeindevorstand19 ernennt nach vorgängiger Anhö- Stellvertretung
+rung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
+§ 9.13 1 Als Betreibungsbeamtin oder Betreibungsbeamter oder als Wählbarkeitsordentliche Stellvertretung kann nur gewählt oder ernannt werden, wer voraussetzung
+über einen Wahlfähigkeitsausweis verfügt.
+2 Das Obergericht kann geeigneten Bewerberinnen und Bewerbern
+im Hinblick auf die Amtsausübung einen befristeten provisorischen
+Wahlfähigkeitsausweis ausstellen.
 § 10.14 Der Gemeindevorstand19 regelt die Arbeitsverhältnisse der ArbeitsBetreibungsbeamtin oder des Betreibungsbeamten und der weiteren verhältnis
-Mitarbeitenden des Betreibungsamtes. Diese Personen unterstehen
-dem Personalrecht der Gemeinde und werden von ihr entlöhnt.
+Mitarbeitenden des Betreibungsamtes. Diese Personen unterstehen dem
+Personalrecht der Gemeinde und werden von ihr entlöhnt.
 
 D. Wahlfähigkeitsausweis und Fähigkeitsprüfung
-§ 11.12 1 Das Obergericht erteilt den Wahlfähigkeitsausweis Be- Erteilung
+§ 11.12 1 Das Obergericht erteilt den Wahlfähigkeitsausweis Bewer- Erteilung
 und Entzug
-werberinnen und Bewerbern, die
+berinnen und Bewerbern, die
 des Wahlfähiga. handlungsfähig und vertrauenswürdig sind,
 keitsausweises
 b. die Fähigkeitsprüfung für Betreibungsbeamtinnen und Betreibungsbeamte bestanden haben.
-2 Es kann die Prüfung ganz oder teilweise erlassen, wenn die
-Bewerberin oder der Bewerber auf gleichwertige andere Weise die
-Fachkenntnisse nachweist, die für die pflichtgemässe Amtsführung
-erforderlich sind.
-3 Es entzieht einer Person den Wahlfähigkeitsausweis bei Verlust
-der Handlungsfähigkeit oder Vertrauenswürdigkeit oder bei einer
-Amtsentsetzung im Sinne von Art. 14 Abs. 2 Ziff. 4 SchKG9. Das Verfahren richtet sich nach § 19.
+2 Es kann die Prüfung ganz oder teilweise erlassen, wenn die Bewerberin oder der Bewerber auf gleichwertige andere Weise die Fachkenntnisse nachweist, die für die pflichtgemässe Amtsführung erforderlich sind.
+3 Es entzieht einer Person den Wahlfähigkeitsausweis bei Verlust der
+Handlungsfähigkeit oder Vertrauenswürdigkeit oder bei einer Amtsentsetzung im Sinne von Art. 14 Abs. 2 Ziff. 4 SchKG9. Das Verfahren
+richtet sich nach § 19.
 § 12.12 Zur Fähigkeitsprüfung wird zugelassen, wer
 Zulassung
 zur Prüfung
@@ -130,12 +139,8 @@ a. handlungsfähig und vertrauenswürdig ist,
 b. über eine berufsspezifische Vorbildung verfügt und
 c. während mehrerer Jahre auf einem Betreibungsamt praktisch tätig
 war.
-§ 13.12 1 Das Obergericht wählt auf seine Amtsdauer eine Prü- Prüfungsfungskommission, in der die Betreibungsbeamtinnen und Betreibungs- kommission
-beamten angemessen vertreten sind.
-2 Die Prüfungskommission entscheidet über die Zulassung zur
-Fähigkeitsprüfung und nimmt die Prüfung ab.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 3
 
@@ -143,21 +148,24 @@ Fähigkeitsprüfung und nimmt die Prüfung ab.
 
 EG SchKG
 
+Prüfungskommission
+
+§ 13.12 1 Das Obergericht wählt auf seine Amtsdauer eine Prüfungskommission, in der die Betreibungsbeamtinnen und Betreibungsbeamten angemessen vertreten sind.
+2 Die Prüfungskommission entscheidet über die Zulassung zur Fähigkeitsprüfung und nimmt die Prüfung ab.
+
 Gebühren
 
 § 14.12 1 Es werden folgende Gebühren erhoben:
 a. für die Erteilung oder den Entzug des Wahlfähigkeitsausweises
 Fr. 500 bis Fr. 2500,
 b. für die Durchführung der Prüfung Fr. 1000 bis Fr. 2500.
-2 Die Gebühr kann bei besonders hohem Aufwand bis auf das
-Doppelte erhöht und bei geringem Aufwand bis auf einen Fünftel
-herabgesetzt werden.
+2 Die Gebühr kann bei besonders hohem Aufwand bis auf das Doppelte erhöht und bei geringem Aufwand bis auf einen Fünftel herabgesetzt werden.
 
 Rechtsschutz
 
-§ 15.12 Gegen Entscheide des Obergerichts im Zusammenhang
-mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und
-gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41 ff. VRG5 erhoben werden.
+§ 15.12 Gegen Entscheide des Obergerichts im Zusammenhang mit
+der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen
+Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41 ff. VRG5 erhoben werden.
 
 2. Abschnitt: Konkurswesen
 § 16.14 Die Einteilung des Kantons in Konkurskreise und die
@@ -180,40 +188,36 @@ SchKG
 § 18.15 Soweit das Bundesrecht keine Regelung enthält, richten
 sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG6.
 
-Disziplinarverfahren
-
-§ 19.14 1 Die Einleitung eines Disziplinarverfahrens erfolgt auf
-Anzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte
-für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche
-Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen
-keine Verfahrensrechte zu.
-2 Im Übrigen richten sich das Verfahren und der Weiterzug nach
-§§ 83 f. GOG6.15
-
 4
 
 EG SchKG
 
 281
 
+§ 19.14 1 Die Einleitung eines Disziplinarverfahrens erfolgt auf An- Disziplinarzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte für eine verfahren
+Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche Einstellung
+im Amt angeordnet werden. Anzeigeerstattenden kommen keine Verfahrensrechte zu.
+2 Im Übrigen richten sich das Verfahren und der Weiterzug nach
+§§ 83 f. GOG6.15
+
 4. Abschnitt: Richterliche Behörden
 § 20.15 Die Zuständigkeit für Entscheide, die das SchKG9 richter- Zuständigkeit
 lichen Behörden zuweist, richtet sich nach dem GOG6.
-§ 21.15 Verfahren und Weiterzug richten sich nach den Bestim- Verfahren
-mungen der ZPO8, soweit das SchKG9 keine abweichenden Vorschriften enthält.
+§ 21.15 Verfahren und Weiterzug richten sich nach den Bestimmun- Verfahren
+gen der ZPO8, soweit das SchKG9 keine abweichenden Vorschriften enthält.
 
 5. Abschnitt: Weitere Zuständigkeiten
-§ 22.14 1 Depositenanstalt im Sinne von Art. 24 SchKG9 ist die Depositenanstalten
-Zürcher Kantonalbank.
+§ 22.14 1 Depositenanstalt im Sinne von Art. 24 SchKG9 ist die Zür- Depositenanstalten
+cher Kantonalbank.
 2 Das Obergericht kann in begründeten Fällen eine andere Bank
 als Depositenanstalt bezeichnen.
-§ 23.14 1 Für Schuldbetreibungen gegen Gemeinden sind die SchuldbetreiNotariate zuständig. Bei den Städten Zürich und Winterthur bestimmt bung gegen
+§ 23.14 1 Für Schuldbetreibungen gegen Gemeinden sind die Nota- Schuldbetreiriate zuständig. Bei den Städten Zürich und Winterthur bestimmt das bung gegen
 Körperschaften
-das Obergericht das zuständige Notariat.
+Obergericht das zuständige Notariat.
 des kantonalen
-2 Für Schuldbetreibungen gegen andere Körperschaften des kan- öffentlichen
+2 Für Schuldbetreibungen gegen andere Körperschaften des kanto- öffentlichen
 Rechts
-tonalen öffentlichen Rechts sind die Betreibungsämter zuständig.
+nalen öffentlichen Rechts sind die Betreibungsämter zuständig.
 
 6. Abschnitt: Schlussbestimmungen
 § 24. Das Obergericht regelt durch Verordnung namentlich fol- Ausführungsrecht
@@ -223,19 +227,20 @@ a. die näheren Voraussetzungen zur Erlangung des Wahlfähigkeitsausweises für 
 insbesondere hinsichtlich Ausbildung, Zulassung, Durchführung
 und Erlass der Fähigkeitsprüfung sowie der Gebühren, und für
 den Entzug des Wahlfähigkeitsausweises,
-b.12 die Zusammensetzung und Besetzung der Prüfungskommission
-sowie die Entschädigung der Mitglieder,
-c.14 die Organisation und Geschäftsführung der Betreibungsämter.
-§ 25.14 Das Einführungsgesetz zum Bundesgesetz über Schuld- Aufhebung bisherigen Rechts
-betreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
-
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 5
 
 281
 
 EG SchKG
+
+b.12 die Zusammensetzung und Besetzung der Prüfungskommission
+sowie die Entschädigung der Mitglieder,
+c.14 die Organisation und Geschäftsführung der Betreibungsämter.
+Aufhebung bisherigen Rechts
+
+§ 25.14 Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
 
 Änderungen
 bisherigen
@@ -250,8 +255,7 @@ b. Verwaltungsrechtspflegegesetz vom 24. Mai 19595: . . .11, 12
 § 27. 1 Betreibungsbeamtinnen und Betreibungsbeamte und ihre
 ordentliche Stellvertretung, die beim Inkrafttreten dieses Gesetzes im
 Amt sind, können ihr Amt ohne Wahlfähigkeitsausweis längstens ausüben:13
-a. bis zum Ablauf der Amtsdauer 2010 bis 2014, wenn sie gewählt
-sind,
+a. bis zum Ablauf der Amtsdauer 2010 bis 2014, wenn sie gewählt sind,
 b. bis Ende 2014 in den übrigen Fällen.
 2 Das Obergericht erteilt ihnen den Wahlfähigkeitsausweis ohne
 Fähigkeitsprüfung, wenn sie beim Inkrafttreten dieses Gesetzes langjährig, erfolgreich und mit angemessener Geschäftslast als Betreibungsbeamtinnen oder Betreibungsbeamte oder als ordentliche Stellvertretungen tätig waren.12
@@ -304,7 +308,9 @@ nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
 2019 aus der Liste entfernt.
 23 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
 mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-1. 1. 19 - 103
+24 Eingefügt durch G vom 9. September 2019 (OS 75, 107; ABl 2017-12-15). In
+Kraft seit 1. April 2020.
+1. 4. 20 - 108
 
 7
 
@@ -380,7 +386,7 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 9
 
