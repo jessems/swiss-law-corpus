@@ -4,8 +4,8 @@ sr: "814.600"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20190101-en-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20200401/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20200401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on the Avoidance and the Disposal of Waste
 (Waste Ordinance, ADWO)
-of 4 December 2015 (Status as of 1 January 2019)
+of 4 December 2015 (Status as of 1 April 2020)
 
 The Swiss Federal Council,
 on the basis of Articles 29, 30a letter c, 30b paragraph 1, 30c paragraph 3, 30d letter
@@ -64,19 +64,20 @@ SR 814.20
 1
 
 814.600
-
 Art. 3
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 Definitions
 
 In this Ordinance:
-a.
-
-municipal waste means waste from households and waste from businesses
-with fewer than 250 full-time employees the composition of which in ingredients and proportions is similar to waste from households;
-
+a.3 municipal waste means:
+1. waste from households,
+2. waste from businesses with fewer than 250 full-time employees the
+composition of which in ingredients and proportions is similar to waste
+from households,
+3. waste from public authorities the composition of which in ingredients
+and proportions is similar to waste from households;
 b.
 
 undertaking means a legal entity with its own identification number or such
@@ -85,7 +86,7 @@ entities combined in a group with a jointly organised waste disposal system;
 c.
 
 special waste means waste designated as special waste in the list of wastes
-issued in Article 2 of the Ordinance of 22 June 20053 on Movements of
+issued in Article 2 of the Ordinance of 22 June 20054 on Movements of
 Waste (OMW);
 
 d.
@@ -103,35 +104,40 @@ excavated material means material that is excavated or extracted in the
 course of construction work, with the exception of any topsoil and subsoil
 removed;
 
-fbis.4 mercury waste:
+fbis.5 mercury waste:
 1. waste that contains mercury or mercury compounds,
 2. mercury or mercury compounds originating from the treatment of mercury waste in terms of number 1; the foregoing does not apply to mercury that has been authorised for export under Annex 1.7 Numbers 2.2.4 or 4.2 of the Chemical Risk Reduction Ordinance of 18 May
-20055 (ORRChem),
+20056 (ORRChem),
 3. mercury or mercury compounds that is or are no longer required in industrial processes;
+g.
+
+waste disposal facility means an installation in which waste is treated, recovered, deposited or temporarily stored, with the exception of material extraction sites in which excavated material is recovered;
+
+h.7 ...
+i.
 
 3
 4
 5
 6
+7
 
 2
-
-g.
-
-waste disposal facility means an installation in which waste is treated, recovered, deposited or temporarily stored, with the exception of material extraction sites in which excavated material is recovered;
-
-h.
-
-temporary storage site means a waste disposal facility in which waste is
-stored for a limited time, with the exception of sites used to store waste for a
-short time at its place of origin;
-
-i.
 
 composting facility means a waste disposal facility in which biogenic waste
 decomposes while exposed to the air;
 
-j.6
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+SR 814.610
+Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
+SR 814.81
+Repealed by No I of the O of 12 Feb. 2020, with effect from 1 April 2020 (AS 2020 801).
+
+814.600
+
+Waste Ordinance
+
+j.8
 
 fermentation facility means a waste disposal facility in which biogenic waste
 is allowed to ferment in the absence of air;
@@ -139,15 +145,6 @@ is allowed to ferment in the absence of air;
 k.
 
 landfill means a waste disposal facility in which waste is deposited;
-
-SR 814.610
-Inserted by No. II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
-SR 814.81
-The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
-
-814.600
-
-Waste Ordinance
 
 l.
 
@@ -157,7 +154,7 @@ m. state of the art means the latest stage of development of procedures, install
 1. have been successfully tested in comparable facilities or activities in
 Switzerland or abroad or have been used successfully in trials and may
 be used in other facilities or activities in accordance with the rules of
-the technology; and
+the technology, and
 2. is economically viable in a medium-sized and economically sound enterprise in the relevant industry.
 
 Chapter 2
@@ -196,10 +193,13 @@ the required catchment areas.
 
 the matters mentioned in paragraph 1 letters c–e and shall if necessary designate
 intercantonal planning regions for this purpose.
-3 They shall review their waste management plans every five years and amend them
-if necessary.
-4 The cantons shall submit their waste management plans and the significant revisions thereof to the Federal Office for the Environment (FOEN).
 
+3 They shall review their waste management plans every five years and amend them
+
+if necessary.
+4 The cantons shall submit their waste management plans and the significant revi-
+
+sions thereof to the Federal Office for the Environment (FOEN).
 Art. 5
 
 Coordination with the spatial planning
@@ -207,18 +207,23 @@ Coordination with the spatial planning
 1 The cantons shall take account of the results of the waste management plan rele-
 
 vant to spatial planning in their structure plans.
-2 They shall indicate the planned locations of landfills in the landfill plan in their
-structure plans and ensure that the required land use zones are set aside.
+
+8
+
+The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
 
 3
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
+
+2 They shall indicate the planned locations of landfills in the landfill plan in their
+
+structure plans and ensure that the required land use zones are set aside.
+Art. 6
 
 Reporting
-
-Art. 6
 
 1 Each year, the cantons shall draw up publicly accessible lists with the following
 
@@ -228,19 +233,21 @@ a.
 quantities of types of waste mentioned in Annex 1 that are disposed of on
 their territory;
 
-b.7 facilities for treating construction waste on their territory in which more than
-1000 t waste is treated each year;
+b.9 facilities for treating construction waste and facilities for treating metallic
+waste on their territory in which more than 1000 t waste is treated each year;
 c.
 
 other waste disposal facilities on their territory in which more than 100 t
 waste is disposed of each year.
 
-2 The Federal Department of the Environment, Transport, Energy and Communications may the revise the types of waste specified in Annex 1 to take account of
+2 The Federal Department of the Environment, Transport, Energy and Communica-
+
+tions may the revise the types of waste specified in Annex 1 to take account of
 technical developments.
 3 The cantons shall submit a report to the FOEN on request on the operation and
-condition of the landfills on their territory.8 The report shall contain the following
-information in particular:
 
+condition of the landfills on their territory.10 The report shall contain the following
+information in particular:
 a.
 
 the quantity and type of the deposited waste as well as remaining quantities
@@ -249,8 +256,8 @@ of existing landfills;
 b.
 
 in the case of new landfills and alterations to existing landfill sites: evidence
-that the facilities on the site meet the requirements of Annex 2 numbers 2.1–
-2.4;
+that the facilities on the site satisfy the requirements of Annex 2 numbers
+2.1–2.4;
 
 c.
 
@@ -273,38 +280,38 @@ and authorities on how to avoid producing waste and to dispose of waste. Among
 other issues, they shall provide information on the recovery of waste and on
 measures to avoid throwing away small quantities of waste or leaving it lying
 around.
-2 Based on the reports from the cantons (Art. 6 para. 1), the FOEN shall publish
 
-reports on the quantities of waste disposed of throughout Switzerland and on existing waste disposal facilities as in Switzerland.
-
-7
-8
+9
+10
 
 4
 
-The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
 Amended by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
 
 814.600
 
 Waste Ordinance
 
-Training
+2 Based on the reports from the cantons (Art. 6 para. 1), the FOEN shall publish
 
+reports on the quantities of waste disposed of throughout Switzerland and on existing waste disposal facilities as in Switzerland.
 Art. 8
+
+Training
 
 In cooperation with the cantons and employment organisations, the Confederation
 shall ensure that persons carrying out activities in connection with the disposal of
 waste are taught the state of the art in their basic and continuing professional training.
-Mixing ban
-
 Art. 9
+
+Mixing ban
 
 Waste of one types may not be mixed with other waste or with aggregates if this is
 primarily intended to reduce the pollutant content of the waste by dilution and thereby to comply with regulations on the consignment, recovery or landfill of waste.
-Obligation to incinerate
-
 Art. 10
+
+Obligation to incinerate
 
 Municipal waste and waste of similar composition, sewage sludge, combustible
 fractions of construction waste and other combustible waste must be incinerated in
@@ -315,9 +322,12 @@ Section 2
 Avoidance of Waste
 
 Art. 11
-1 The FOEN and the cantons shall encourage the avoidance of waste through appropriate measures such as raising the awareness of and providing information to the
+1 The FOEN and the cantons shall encourage the avoidance of waste through appro-
+
+priate measures such as raising the awareness of and providing information to the
 public and businesses. In doing so, they shall work with the private sector organisations concerned.
 2 Any person who manufactures products must organise the production processes
+
 according to the state of the art so that as little waste as possible is produced and any
 waste that is produced contains as few substances as possible that harm the environment.
 
@@ -332,6 +342,13 @@ General recovery obligation according to the state of the art
 1 Waste must be recycled or recovered for energy provided recovery does less harm
 
 to the environment than:
+
+5
+
+814.600
+
+Protection of the Ecological Balance
+
 a.
 
 any other form of disposal; and
@@ -342,13 +359,7 @@ the manufacture of new products or the acquisition of other heating fuels.
 
 2 Recovery must be carried out according to the state of the art.
 
-5
-
-814.600
-
 Art. 13
-
-Protecting the Ecological Balance
 
 Municipal waste and waste of similar composition
 
@@ -362,18 +373,18 @@ a.
 
 special waste from households;
 
-b.
+b.11
 
-non-business-specific special waste of up to 20 kg per collection from businesses with fewer than 10 full-time employment positions.
+non-business-specific special waste of up to 20 kg per collection from businesses and public authorities with fewer than 10 full-time employment positions.
 
 3 They shall ensure that the infrastructure required to comply with paragraphs 1 and
 
 2 is provided, and in particular that collection points are set up. If necessary they
 shall also ensure that regular collections are made.
 4 The proprietors of waste from businesses with 250 or more full-time employment
+
 positions must as far as possible and reasonable collect and recycle the recoverable
 parts of their waste that are similar in their composition to municipal waste.
-
 Art. 14
 
 Biogenic waste
@@ -381,6 +392,7 @@ Biogenic waste
 1 Biogenic waste must be recovered solely by recycling or by fermentation, provid-
 
 ed:
+
 a.
 
 it is suitable for this purpose as a result of its properties, in particular its nutrient and pollutant content;
@@ -394,9 +406,9 @@ c.
 recovery is not prohibited by other provisions of federal law.
 
 2 Biogenic waste that need not be recovered in accordance with paragraph 1 must as
+
 far as possible and reasonable simply be recovered for energy or incinerated in
 appropriate facilities. In doing so, its energy content must be used.
-
 Art. 15
 
 Phosphorus-rich waste
@@ -407,24 +419,21 @@ from central waste water treatment plants or from the ash produced by the incine
 2 Phosphorus in animal and bone meal must be recycled, unless the animal and bone
 
 meal is used as animal feedstuffs.
-3 When recovering phosphorous from waste in accordance with paragraph 1 or 2, the
 
-pollutants in the waste must be removed according to the state of the art. If the
-phosphorous recovered is used to manufacture a fertiliser, the requirements of Annex 2.6 Number 2.2.4 ORRChem9 must also be met.10
-
-9
-10
+11
 
 6
 
-SR 814.81
-Amended by Annex No 1 of the O of 31 Oct. 2018, in force since 1 Jan. 2019
-(AS 2018 4205).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
 
 814.600
 
 Waste Ordinance
 
+3 When recovering phosphorous from waste in accordance with paragraph 1 or 2, the
+
+pollutants in the waste must be removed according to the state of the art. If the
+phosphorous recovered is used to manufacture a fertiliser, the requirements of Annex 2.6 Number 2.2.4 ORRChem12 must also be met.13
 Art. 16
 
 Information on the disposal of construction waste
@@ -442,10 +451,10 @@ b.
 construction waste containing substances that are hazardous to the environment or to health, such as polychlorinated biphenyls (PCBs), polycyclic aromatic hydrocarbons (PAHs), lead or asbestos, is expected.
 
 2 If the builder has prepared a waste management plan in accordance with paragraph
-
 1, it must prove to the authority responsible for the building permit at its request on
 completion of the construction work that the waste produced has been disposed of
 accordingly to the authority’s requirements.
+
 Art. 17
 
 Separation of construction waste
@@ -460,7 +469,7 @@ removed topsoil and subsoil, if possible without being mixed;
 
 b.
 
-unpolluted excavated material, excavated material that meets the requirements of Annex 3 number 2, and other excavated material, if possible without being mixed;
+unpolluted excavated material, excavated material that satisfies the requirements of Annex 3 number 2, and other excavated material, if possible without being mixed;
 
 c.
 
@@ -482,18 +491,30 @@ other waste.
 
 2 If the separation of other construction waste on the construction site is not opera-
 
-tionally possible, the waste must be separated in suitable facilities.11
+tionally possible, the waste must be separated in suitable facilities.14
 3 The authority may require further separation if additional parts of the waste may be
+
 recovered thereby.
 
+12
+13
+14
+
+SR 814.81
+Amended by Annex No 1 of the O of 31 Oct. 2018, in force since 1 Jan. 2019
+(AS 2018 4205).
+The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
+
+7
+
+814.600
 Art. 18
+
+Protection of the Ecological Balance
 
 Removed topsoil and subsoil
 
 1 Removed topsoil and subsoil must be recovered in full if possible provided:
-
-11
-12
 
 a.
 
@@ -502,18 +523,9 @@ it is suitable for the intended recovery owing to its properties;
 b.
 
 it meets the benchmark values in Annexes 1 and 2 of the Ordinance of 1 July
-199812 on the Pollution of Soil (SoilPO); and
-
-The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
-SR 814.12
-
-7
-
-814.600
+199815 on the Pollution of Soil (SoilPO); and
 
 c.
-
-Protecting the Ecological Balance
 
 it does not contain foreign substances or invasive alien organisms.
 
@@ -524,9 +536,9 @@ Art. 19
 
 Excavated material
 
-1 Excavated material that meets the requirements of Annex 3 number 1 (unpolluted
+1 Excavated material that satisfies the requirements of Annex 3 number 1 (unpollut-
 
-excavated material), must be recovered to the fullest extent possible as follows:
+ed excavated material), must be recovered to the fullest extent possible as follows:
 a.
 
 as construction material on building sites or landfills;
@@ -543,7 +555,7 @@ d.
 
 for permitted landscaping work.
 
-2 Excavated material that meets the requirements of Annex 3 number 2 must be
+2 Excavated material that satisfies the requirements of Annex 3 number 2 must be
 
 recovered to the fullest extent possible as follows:
 a.
@@ -554,26 +566,40 @@ b.
 
 as construction material for landfills of Types B–E;
 
-c.
+c.16 as a raw material in the manufacture of cement clinker;
+d.17 in the case of civil engineering work, on the site where the material is produced, provided any treatment required for the material is carried out on or
+directly adjacent to the site; Article 3 of the Contaminated Sites Ordinance
+of 26 August 199818 (CSO) remains reserved.
+3 Excavated material that does not satisfy the requirements of Annex 3 number 2
 
-as a substitute raw material in the manufacture of cement clinker;
-
-d.
-
-in the case of civil engineering work that produces the material at the site
-polluted by waste, provided any treatment required for the material is carried
-out at the polluted site; Article 3 of the Contaminated Sites Ordinance of 26.
-August 199813 (CSO) remains reserved.
-
-3 Excavated material that does not meet the requirements of Annex 3 number 2 may
-
-not be recovered. An exception is the recovery of excavated material that meets the
-requirements of Annex 5 number 2.3:
+may not be recovered. The foregoing does not apply to recovery at a cement works
+in accordance with Annex 4 number 1 and the recovery of excavated material that
+satisfies the requirements of Annex 5 number 2.3:19
 a.
 
 as construction material for landfills of Types C–E; or
 
-b.14 as part of the remediation of the contaminated site that produces the material; a any treatment required for the material is carried out at or directly adjacent to the contaminated site.
+b.20 as part of the remediation of the contaminated site that produces the material; a any treatment required for the material is carried out at or directly adjacent to the contaminated site.
+15
+16
+17
+18
+19
+20
+
+8
+
+SR 814.12
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+SR 814.680
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
+
+814.600
+
+Waste Ordinance
+
 Art. 20
 
 Mineral waste from the demolition of buildings and other structures
@@ -582,31 +608,22 @@ Mineral waste from the demolition of buildings and other structures
 
 mixed rubble and brick rubble must to the fullest extent possible be recovered as raw
 material for the manufacture of construction materials.
-2 Excavated asphalt containing more than 250 mg PAH per kg may not be not recovered.
+
+2 Excavated asphalt containing more than 250 mg PAH per kg may not be not re-
+
+covered.
 3 Concrete rubble must be recovered to the fullest extent possible as raw material for
 
 the manufacture of construction materials or as construction material for landfills.
-13
-14
-
-8
-
-SR 814.680
-The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
-
-814.600
-
-Waste Ordinance
+Art. 21
 
 Lightweight fraction from the shredding of waste containing metal
 
-Art. 21
-
 Metal fragments must be removed from the lightest fraction obtained by shredding
 waste containing metal (the lightweight fraction) and recycled.
-Sludge and sweepings from street gullies
-
 Art. 22
+
+Sludge and sweepings from street gullies
 
 1 Recoverable parts such as chippings, sand and gravel must be separated from
 
@@ -616,12 +633,12 @@ and recycled.
 
 street sweepings, municipal waste or waste of similar composition or with high
 biogenic content must be incinerated in appropriate facilities.
-Electric arc furnace slag15
-
 Art. 23
 
+Electric arc furnace slag21
+
 Electric arc furnace slag may only be recovered with the consent of the cantonal
-authority if:16
+authority if:22
 a.
 
 recovery is carried out in the course of construction work in hydraulically or
@@ -639,13 +656,26 @@ Recovery of waste in the production of cement and concrete
 1 Waste may be used as a raw material, as raw meal corrective substances, as heating
 
 fuels or as additives or aggregates in the production of cement and concrete provided
-it meets the requirements under Annex 4. However, mixed municipal waste may not
-be used as a raw material or as a heating fuel even if collected and subsequently
+it satisfies the requirements under Annex 4. However, mixed municipal waste may
+not be used as a raw material or as a heating fuel even if collected and subsequently
 sorted.
 2 Dusts from the exhaust filtering at facilities producing cement clinker must be
+
 recovered as aggregates for grinding cement clinker or as additives in the production
 of cement. The heavy metal content of the cement produced must not exceed the
 limit values in Annex 4 number 3.2.
+
+21
+22
+
+The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
+The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
+
+9
+
+814.600
+
+Protection of the Ecological Balance
 
 Section 4
 
@@ -653,40 +683,27 @@ Landfilling of Waste
 
 Art. 25
 
-General regulations17
+General regulations23
 
-1 Waste may only be deposited in landfills if the landfills meet the requirements of
+1 Waste may only be deposited in landfills if the landfills satisfy the requirements of
 
 Annex 5. The construction and operating licence may include additional restrictions.
-
-15
-16
-17
-
-The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
-The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
-Inserted by No. II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018
-(AS 2017 5963).
-
-9
-
-814.600
-
-Protecting the Ecological Balance
 
 2 If landfills comprise two or more compartments separated by structural measures,
 
 the requirements for the deposit of each type of waste apply to the compartment in
 which the respective type is deposited.
+
 3 Liquid, explosive, infectious and combustible waste may not be deposited.
 
-Art. 25a18
+Art. 25a24
 
 Mercury waste
 
 1 Mercury waste in terms of Article 3 letter fbis numbers 1 and 2 are environmentally
 
 compatible and must be disposed of according to the state of the art.
+
 2 Mercury waste in terms of Article 3 letter fbis number 3 are environmentally compatible and must be treated and deposited according to the state of the art.
 
 Chapter 4
@@ -712,11 +729,12 @@ Facility
 
 1 Proprietors of waste disposal facilities must:
 
-a.19 operate the facilities so that no harmful effects or nuisances are occasioned
+a.25 operate the facilities so that no harmful effects or nuisances are occasioned
 to the environment if possible;
 
-18
-19
+23
+24
+25
 
 10
 
@@ -729,22 +747,9 @@ c.
 
 dispose of residues forming in the facilities in an environmentally compatible manner;
 
-d.
-
-ensure that the energy content of the waste is exploited as far as possible in
-its disposal;
-
-e.
-
-keep a record of the accepted quantities of the types of waste mentioned in
-Annex 1 with details of their origin and of the residues and emissions arising
-in the facilities, and submit that record to the authority each year;
-
-f.
-
-ensure that they themselves and their staff have the required specialist
-knowledge to operate the facilities properly and provide the authority on its
-Inserted by No. II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018
+Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018
+(AS 2017 5963).
+Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 5963).
 The correction of 19 July 2016 relates to the French text only (AS 2016 2629).
 
@@ -752,7 +757,21 @@ The correction of 19 July 2016 relates to the French text only (AS 2016 2629).
 
 Waste Ordinance
 
+d.
+
+ensure that the energy content of the waste is exploited as far as possible in
+its disposal;
+
+e.26 keep a record of the accepted quantities of the types of waste mentioned in
+Annex 1 with details of their origin and of the residues and emissions arising
+in the facilities, and submit that record to the authority each year; the foregoing does not apply to temporary storage sites in accordance with Articles 29
+and 30;
+f.
+
+ensure that they themselves and their staff have the required specialist
+knowledge to operate the facilities properly and provide the authority on its
 request with the relevant proof of basic and continuing education and training;
+
 g.
 
 check and maintain the facilities regularly and in particular verify by measuring emissions whether the requirements of environmental and waters protection legislation are being met;
@@ -763,51 +782,52 @@ in the case of mobile facilities, ensure that waste produced at the operation
 site concerned is treated.
 
 2 Proprietors of waste disposal facilities that dispose of more than 100 t waste each
+
 year must draw up operating regulations that in particular specify the requirements
 for the operation of the facilities. They shall submit the regulations to the authority
 for feedback.
+Art. 28
 
 Supervision and rectification of defects
-
-Art. 28
 
 1 The authority shall check regularly whether a waste disposal facility complies with
 
 the environmental regulations.
+
 2 If it identifies defects, it shall require the proprietor of the facility to rectify the
+
 same within reasonable time.
 
 Section 2
 
 Temporary Storage Sites
 
-Art. 29
+Art. 2927
 
 Construction
 
-1 Temporary storage sites may be constructed if:
+1 Temporary storage sites may only be constructed if the requirements of environ-
 
-a.
+mental and in particular waters protection legislation are satisfied.
+2 At landfills, the material in temporary storage sites must satisfy the requirements
 
-they are constructed on a surface that is impermeable to water or are used to
-store only unpolluted excavated material;
+for the type of landfill concerned
+3 The waste stored temporarily must be kept separate from the waste landfill.
 
-b.
+26
+27
 
-a distance of two metres is maintained from the highest possible level of the
-groundwater table;
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
 
-c.
+11
 
-the structural elements guarantee that the waste water on surfaces impermeable to water can be collected, discharged and if necessary treated.
-
-2 No temporary storage site may be constructed on Type A landfills. On other types
-
-of landfill, the temporary storage of waste must be kept separate in a clearly recognisable manner from the waste landfill. The requirements of paragraph 1 letters a
-and c do not apply to a temporary storage site on Type B landfills.
+814.600
 Art. 30
 
-Operation
+Protection of the Ecological Balance
+
+Operation and provision of security28
 
 1 Waste may be temporarily stored for a maximum of five years. On expiry of the
 
@@ -815,53 +835,15 @@ storage period, the authority may on one occasion only extend the temporary stor
 by no more than five years provided suitable disposal was demonstrably not possible
 within the previous storage period.
 
-11
+2 Waste suitable for fermentation and decomposition that is compressed into bales
 
-814.600
+may be temporarily stored in landfills of types C-E and at facilities for the incineration of waste.29
+3 The cantonal authority may require the proprietors of temporary storage sites to
 
-Protecting the Ecological Balance
+provide security in the form of a bank guarantee or insurance to cover the costs of a
+damaging event.30
 
-2 Waste suitable for fermentation or decomposition, in particular corresponding parts
-of municipal waste and sewage sludge, may not be deposited temporarily. The
-temporary storage of the following is reserved:
-
-a.
-
-garden waste;
-
-b.
-
-waste intended for composting or fermentation at composting and fermentation facilities, provided storage is for no more than six months;
-
-c.
-
-waste compressed into bales at facilities for the incineration of waste suitable for fermentation and decomposition and in Type C–E landfills.
-
-3 In the event of disposal bottlenecks, the authority may authorise for no more than
-three months the temporary storage of waste intended for incineration that is not
-compressed into bales or which is not suitable for fermentation and decomposition.
-4 The following waste may be temporarily stored at temporary storage sites constructed on landfills:
-
-a.
-
-in Type B landfills: waste that may be deposited in Type A and B landfills;
-
-b.
-
-in Type C landfills: waste that may be deposited in Type A–C landfills and
-waste suitable for fermentation and decomposition that is compressed into
-bales;
-
-c.
-
-in Type D landfills of the: waste that may be deposited in Type A, B and D
-landfills and waste suitable for fermentation and decomposition that is compressed into bales;
-
-d.
-
-in Type E landfills: waste that may be deposited in Type A, B and E landfills
-and waste suitable for fermentation and decomposition that is compressed
-into bales.
+4 ...31
 
 Section 3
 
@@ -877,11 +859,8 @@ a.
 
 no diffuse waste gases are emitted;
 
-b.
-
-at facilities that treat liquid waste with a flashpoint below 55 °C and infectious special waste, such waste can be placed in the incineration chamber
+b.32 at facilities that treat liquid waste with a flashpoint below 60 °C and infectious special waste, such waste can be placed in the incineration chamber
 separately from the other waste and as directly as possible.
-
 Art. 32
 
 Operation
@@ -889,13 +868,6 @@ Operation
 1 Only waste that is suitable for incineration may be treated in facilities for the
 
 incineration of waste.
-
-12
-
-814.600
-
-Waste Ordinance
-
 2 Proprietors of facilities must operate them so that:
 
 a.
@@ -907,17 +879,31 @@ b.
 
 on treatment, halogenated organic compounds are broken down as completely as possible and only reform to a minimal extent;
 
-c.
-
-special waste that contains more than one per cent by weight of organically
+c.33 special waste that contains more than one per cent by weight of organically
 bonded halogens is treated at a minimum temperature of 1100 °C for at least
-2 seconds;
+2 seconds; the authority may permit other minimum temperatures and treatment times if it is proven that this does not result in more residues from in28
+29
+30
+31
+32
+33
 
-d.
+12
 
-liquid waste with a flashpoint below 55 °C and infectious special waste are
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+Repealed by No I of the O of 12 Feb. 2020, with effect from 1 April 2020 (AS 2020 801).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+
+814.600
+
+Waste Ordinance
+
+cineration and that the residues do not contain higher levels of organic pollutants such as PAKs, PCDDs, PCDFs or PCBs;
+d.34 liquid waste with a flashpoint below 60 °C and infectious special waste are
 placed in the incineration chamber separately from the other waste and as directly as possible;
-
 e.
 
 the slag contains no more than two per cent by weight unburned parts,
@@ -973,19 +959,27 @@ Operation
 1 In composting and fermentation facilities that accept more than 100 t of waste each
 
 year, biogenic waste may only be allowed to decompose or ferment if it is suitable
+for the relevant procedure due to its properties, and in particular its nutrient and
+pollutant content, and for recovery as fertiliser as defined in Article 5 of the Fertiliser Ordinance of 10 January 200135 (FertO). Waste that is fermented in facilities for
+
+34
+35
+
+Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+SR 916.171
+
 13
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
-for the relevant procedure due to its properties, and in particular its nutrient and
-pollutant content, and for recovery as fertiliser as defined in Article 5 of the Fertiliser Ordinance of 10 January 200120 (FertO). Waste that is fermented in facilities for
 co-fermentation in waste water treatment plants is exempt from the requirement of
 suitability as fertiliser.
-2 Packaged biogenic waste may only be allowed to decompose or ferment in composting and fermentation facilities in accordance with paragraph 1 other than waste
-water treatment plants if:
+2 Packaged biogenic waste may only be allowed to decompose or ferment in com-
 
+posting and fermentation facilities in accordance with paragraph 1 other than waste
+water treatment plants if:
 a.
 
 the packaging is bio-degradable and suitable for the procedure concerned; or
@@ -995,7 +989,7 @@ b.
 the packaging is as far as possible removed before or during decomposition
 or fermentation.
 
-3 The regulations in the FertO and the ORRChem21 relating to compost and digestates also apply.
+3 The regulations in the FertO and the ORRChem36 relating to compost and digestates also apply.
 
 Section 5
 
@@ -1030,22 +1024,23 @@ Type E for waste in accordance with Annex 5 number 5.
 2 Landfills may have compartments for different types in accordance with para-
 
 graph 1.
+
 3 Where landfills are made up of two or more compartments, the requirements for
+
 the relevant type of waste apply to the compartments concerned.
+Art. 36
 
 Location and structure of landfills
-
-Art. 36
 
 1 The requirements specified in Annex 2 apply to the location and the structure of
 
 landfills.
+
 2 Type E landfills may not be constructed underground. Other landfills may be
 
 constructed underground with the FOEN’s consent provided:
 
-20
-21
+36
 
 14
 
@@ -1058,21 +1053,20 @@ b.
 it is demonstrated that the landfills, with the exception of Type A landfills,
 cannot harm the environment until the end of the after-care phase;
 
-SR 916.171
+c.
+
+in the case of Type D landfills, only slag is deposited that originates from
+facilities in which municipal waste or waste of similar composition is incinerated and appropriate measures are taken to prevent the build-up of gases.
+
 SR 814.81
 
 814.600
 
 Waste Ordinance
 
-c.
-
-in the case of Type D landfills, only slag is deposited that originates from
-facilities in which municipal waste or waste of similar composition is incinerated and appropriate measures are taken to prevent the build-up of gases.
-
 3 In cases where it is permitted under the waters protection legislation to divert a
-body of flowing water for the construction of a landfill:
 
+body of flowing water for the construction of a landfill:
 a.
 
 the bodies of water must be diverted around the landfill;
@@ -1100,11 +1094,12 @@ c.
 Type D and Type E: 300 000 m3.
 
 2 If landfills comprise compartments for different types, the type of compartment
+
 with the largest exploitable minimum volume determines the minimum volume of
 the entire landfill
 3 The cantonal authorities may with the FOEN’s consent authorise the construction
-of landfills with lower volumes if this is appropriate given the geographical circumstances.
 
+of landfills with lower volumes if this is appropriate given the geographical circumstances.
 Art. 38
 
 Authorisation
@@ -1112,6 +1107,7 @@ Authorisation
 1 Any person who wishes to construct a landfill or a compartment requires a con-
 
 struction permit from the cantonal authority.
+
 2 Any person who wishes to operate a landfill or a compartment requires an operat-
 
 ing licence from the cantonal authority.
@@ -1146,19 +1142,20 @@ c.
 further requirements and conditions that are necessary for compliance with
 the environmental and waters protection legislation.
 
-15
-
-814.600
-
 Art. 40
-
-Protecting the Ecological Balance
 
 Operating licence
 
 1 The cantonal authority shall grant the operating licence for a landfill or a compart-
 
 ment if:
+
+15
+
+814.600
+
+Protection of the Ecological Balance
+
 a.
 
 the landfill structure has been constructed in accordance with the approved
@@ -1217,30 +1214,33 @@ Monitoring of collected leachate and the groundwater
 1 The proprietors of landfills must analyse the collected leachate at least twice each
 
 year.
+
 2 They must analyse the ground water at least twice each year if monitoring is re-
 
 quired to protect waters as a result of the hydrogeological conditions. For Type A
 landfills, groundwater monitoring is only required if they are located above exploitable underground waters or in the adjoining zones required for their protection.
+
 3 If monitoring of the groundwater is required in accordance with paragraph 2,
+
 proprietors must ensure that groundwater samples may be taken in the immediate
 vicinity of the landfill or the compartment, and if possible at three locations in the
 downstream area and one location in the upstream area.
 4 They must document the analyses and submit the results to the authority.
 
+Art. 42
+
+Closure plan
+
+1 The proprietor of a landfill or a compartment shall submit a plan for carrying out
+
+the required closure work to the cantonal authority at the earliest three years and at
+the latest six months before the closure of the landfill.
 16
 
 814.600
 
 Waste Ordinance
 
-Closure plan
-
-Art. 42
-
-1 The proprietor of a landfill or a compartment shall submit a plan for carrying out
-
-the required closure work to the cantonal authority at the earliest three years and at
-the latest six months before the closure of the landfill.
 2 The cantonal authority shall approve the plan if:
 
 a.
@@ -1256,9 +1256,10 @@ c.
 
 if applicable, provision is made in accordance with Article 53 paragraph 4
 for measures to ensure that the landfill causes no harm or nuisance to the environment.
-After-care
 
 Art. 43
+
+After-care
 
 1 The after-care phase for a landfill or a compartment begins after the closure of the
 
@@ -1278,7 +1279,7 @@ b.
 phase that:
 a.
 
-the facilities meet the requirements of Annex 2 number 2.1–2.4 and are
+the facilities satisfy the requirements of Annex 2 number 2.1–2.4 and are
 regularly inspected and maintained;
 
 b.
@@ -1288,18 +1289,14 @@ provided monitoring in accordance with Article 41 and Article 53 paragraph
 5 is required.
 
 3 The proprietor must ensure that the surface soil fertility is monitored for five years
+
 following closure of a landfill or a compartment.
 4 The cantonal authority shall specify the duration of the after-care phase and the
+
 obligations of the proprietor of the landfill in accordance with the paragraphs 2 and
 3 in the final operating licence for the landfill or compartment fest. It may exempt
-Type A landfills or compartments from requirements mentioned in paragraphs 2
-and 3.
-
-17
-
-814.600
-
-Protecting the Ecological Balance
+Type A landfills or compartments from requirements mentioned in paragraphs 2 and
+3.
 
 Chapter 5
 Section 1
@@ -1315,11 +1312,18 @@ Responsibilities of the Confederation and cantons
 
 the Confederation.
 2 If federal authorities are required to apply other federal acts or international law
+
 agreements or decisions that relate to matters regulated in this Ordinance, they shall
 also implement this Ordinance. Article 41 paragraphs 2 and 4 EPA govern the
+
+17
+
+814.600
+
+Protection of the Ecological Balance
+
 involvement of the FOEN and the cantons; statutory duties of confidentiality are
 reserved.
-
 Art. 45
 
 Geoinformation
@@ -1327,7 +1331,7 @@ Geoinformation
 The FOEN shall specify the minimum geodata models and representation models for
 basic geographical data under this Ordinance; in this respect it is designated as the
 specialist federal authority in Annex 1 to the Geoinformation Ordinance of 21 May
-200822.
+200837.
 Art. 46
 
 FOEN implementation guide
@@ -1344,27 +1348,12 @@ Art. 47
 
 Repeal of other legislation
 
-The Technical Ordinance on Waste of 10 December 199023 is repealed.
+The Technical Ordinance on Waste of 10 December 199038 is repealed.
 Art. 48
 
 Amendment of other legislation
 
 The amendment of other legislation is regulated in Annex 6.
-
-22
-23
-
-18
-
-SR 510.620
-[AS 1991 169 628, 1993 3022 No IV 4, 1996 905, 1998 2261 Art. 26, 2000 703 No II 15,
-2004 3079 Art. 43 para. 2 No 2, 2005 2695 No II 11 4199 Annex 3 No II 6,
-2007 2929 4477 No IV 32, 2008 2809 Annex 2 No 10 4771 Annex No II 1,
-2009 6259 No II III, 2011 2699 Annex 8 No II 1]
-
-814.600
-
-Waste Ordinance
 
 Section 3
 
@@ -1378,19 +1367,38 @@ Municipal waste
 2 Until 31 December 2018, waste from households and waste of similar composition
 
 is deemed to be municipal waste.
-Art. 5024
+Art. 5039
 
 Reporting
 
 The duty to report in accordance with Article 6 applies from 1 January 2021.
-Phosphorus-rich waste
+
+37
+38
+
+39
+
+18
+
+SR 510.620
+[AS 1991 169 628, 1993 3022 No IV 4, 1996 905, 1998 2261 Art. 26, 2000 703 No II 15,
+2004 3079 Art. 43 para. 2 No 2, 2005 2695 No II 11 4199 Annex 3 No II 6, 2007 2929
+4477 No IV 32, 2008 2809 Annex 2 No 10 4771 Annex No II 1, 2009 6259 No II III,
+2011 2699 Annex 8 No II 1]
+Amended by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
+
+814.600
+
+Waste Ordinance
 
 Art. 51
 
-The duty to recover phosphorus in accordance with Article 15 applies from 1 January 2026.
-Excavated asphalt
+Phosphorus-rich waste
 
+The duty to recover phosphorus in accordance with Article 15 applies from 1 January 2026.
 Art. 52
+
+Excavated asphalt
 
 1 Excavated asphalt containing more than 250 mg PAH per kg may be recovered in
 
@@ -1410,12 +1418,12 @@ shall retain the information for at least 25 years.
 2 Excavated asphalt containing more than 250 mg PAH per kg may be deposited
 
 until 31 December 2025 in a landfill of Type E.
-Art. 52a25
+Art. 52a40
 
 Wood ash
 
 Filter ash and dust from the incineration of wood that is not wood fuel as defined in
-Annex 5 number 31 paragraph 2 of the Air Pollution Control Ordinance of 16 December 198526 (OAPC) may be deposited until 1 November 2023 in landfills of
+Annex 5 number 31 paragraph 2 of the Air Pollution Control Ordinance of 16 December 198541 (OAPC) may be deposited until 1 November 2023 in landfills of
 types D and E (Annex 5 Nos 4.1 and 5.1).
 Art. 53
 
@@ -1424,32 +1432,34 @@ Existing landfills and compartments
 1 Landfills and compartments that came into operation before this Ordinance comes
 
 into force may continue in operation provided the requirements for granting an
-
-24
-25
-26
-
-Amended by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
-Inserted by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
-SR 814.318.142.1
-
-19
-
-814.600
-
-Protecting the Ecological Balance
-
 operating licence in accordance with Article 40 are met by 31 December 2020 at the
 latest.
 2 The cantonal authority shall assess by by 31 December 2020 at the latest whether
+
 the landfills or compartments will cause harm or nuisance to the environment or
 whether they are likely to cause harm or nuisance within 50 years of closure (risk
 assessment). The proprietors of the landfills shall provide the authority with the data
 required for this purpose.
 3 Where the risk assessment finds that a landfill or compartment is causing harm or
-nuisance to the environment or that there is a specific danger of such harm or nuisance, the landfill or compartment may not continue in operation unless improvements are made in accordance with the CSO27.
+nuisance to the environment or that there is a specific danger of such harm or nuisance, the landfill or compartment may not continue in operation unless improvements are made in accordance with the CSO42.
 4 Where the risk assessment finds that a landfill or compartment is likely to cause
+
 harm or nuisance within 50 years of closure or that there is a specific risk of such
+
+40
+41
+42
+
+Inserted by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
+SR 814.318.142.1
+SR 814.680
+
+19
+
+814.600
+
+Protection of the Ecological Balance
+
 harm or nuisance, the landfill or compartment may continue in operation, provided
 the potential harm or nuisance is prevented through appropriate measures.
 5 The proprietor of an existing landfill or an existing compartment with degassing
@@ -1462,15 +1472,16 @@ Other existing waste disposal facilities
 
 1 Waste disposal facilities other than landfills and compartments that come into
 
-operation before this Ordinance comes into force must meet the requirements of this
-Ordinance for structural modifications by 31 December 2020 at the latest. The other
-requirements apply from the date on which this Ordinance comes into force, subject
-to paragraphs 2 and 3.
+operation before this Ordinance comes into force must satisfy the requirements of
+this Ordinance for structural modifications by 31 December 2020 at the latest. The
+other requirements apply from the date on which this Ordinance comes into force,
+subject to paragraphs 2 and 3.
 2 The duty under Article 32 paragraph 2 letter a to use at least 55 per cent of the
 
 energy content of municipal waste and waste of similar composition in facilities for
 the incineration of waste applies from 1 January 2026.
 3 The duty under Article 32 paragraph 2 letter g to recover metals from filter ash
+
 produced in the treatment of municipal waste and waste of similar composition
 applies from 1 January 2021. Until that date, filter ash may be deposited in hydraulically bound form without the recovery of metals in Type C landfills or compartments.
 
@@ -1481,17 +1492,13 @@ Commencement
 Art. 55
 This Ordinance comes into force on 1 January 2016.
 
-27
-
 20
-
-SR 814.680
 
 814.600
 
 Waste Ordinance
 
-Annex 128
+Annex 143
 (Art. 6 para. 1 and 27 para. 1)
 
 Types of waste
@@ -1589,7 +1596,7 @@ Waste from the exploitation of natural resources
 Waste containing asbestos
 Other special mineral waste
 
-28
+43
 
 Revised by No II of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
 
@@ -1597,7 +1604,7 @@ Revised by No II of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 Code
 
@@ -1609,11 +1616,11 @@ Description of the waste
 4203
 
 Refractory materials
-Contaminated excavation waste not containing hazardous substances29
+Contaminated excavation waste not containing hazardous substances44
 Excavated asphalt containing from 250 to 1000 mg PAH per kg
 Mixed and contaminated construction waste not containing hazardous substances
-Uncontaminated excavation waste30
-Lightly contaminated excavation waste31
+Uncontaminated excavation waste45
+Lightly contaminated excavation waste46
 Concrete rubble
 Mixed rubble
 Brick rubble
@@ -1661,9 +1668,9 @@ Other mineral waste not subject to OMW controls
 7105
 7106
 7107
-29
-30
-31
+44
+45
+46
 
 22
 
@@ -1753,7 +1760,7 @@ Other combustible waste
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 Annex 2
 (Art. 6 para. 3, 36 para. 1, 42 para. 2 and 43 para. 2)
@@ -1805,7 +1812,7 @@ long term. The following minimum requirements apply:
 a. In the case of Type B landfills and compartments there must be a 2 m
 thick, largely homogeneous natural geological barrier with a mean hydraulic conductivity (k) of 1.0 × 10-7 m/s or the subsoil must be supplemented according to state-of-the-art civil engineering practice by at
 least 3 homogenous mineral layers with a mean k of 1.0 × 10-8 m/s that
-together have an overall thickness of 60 cm. If supplementing the subsoil, only material that meets the requirements of Annex 3 number 1
+together have an overall thickness of 60 cm. If supplementing the subsoil, only material that satisfies the requirements of Annex 3 number 1
 may be used.
 
 24
@@ -1822,18 +1829,18 @@ largely homogeneous, natural geological barrier with a mean k of 1.0 ×
 with a mean k of 1.0 × 10-7 m/s that is supplemented according to stateof-the-art civil engineering practice by at least 3 homogenous mineral
 layers with a mean k of 1.0 × 10-9 m/s that together have an overall
 thickness of 60 cm. When supplementing the subsoil, only material that
-meets the requirements of Annex 3 number 1 may be used.
+satisfies the requirements of Annex 3 number 1 may be used.
 
 1.2.3
 
 In the case of landfills and compartments of Types C and D, the requirements of number 1.2.2 letter b need not be met if:
 a. the landfill or the compartment cannot be constructed at a location that
-meets the requirements of number 1.2.2 letter b;
+satisfies the requirements of number 1.2.2 letter b;
 b. the landfill or the compartment is not constructed on karstic rock; and
 c. the subsoil is supplemented according to state-of-the-art civil engineering practice by at least 3 homogenous mineral layers with a mean k of
 1.0 × 10-9 m/s that together have an overall thickness of 80 cm. When
-supplementing the subsoil, only material that meets the requirements of
-Annex 3 number 1 may be used.
+supplementing the subsoil, only material that satisfies the requirements
+of Annex 3 number 1 may be used.
 
 1.2.4
 
@@ -1877,12 +1884,10 @@ than or equal to 1 x 10-9 m/s. It must be installed in at least three layers
 814.600
 
 b.
-
 c.
-
 d.
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 and each layer must be compacted separately and protected against drying out.
 Liner made of an asphalt: it must be at least 7 cm thick, be laid on a
@@ -1892,7 +1897,7 @@ Liner made of plastic membrane: it must be at least 2.5 mm thick and
 be laid on a mineral seal constructed in accordance with letter a that is
 at least 50 cm thick.
 Other liners: laboratory and field tests must prove that these are at least
-equivalent to the liners described in letters a-c.
+equivalent to the liners described in letters a–c.
 
 2.2.2
 
@@ -1901,7 +1906,7 @@ of the subsoil, the slope of the base and sides of the landfill and the characte
 
 2.2.3
 
-Only mineral materials that meet the requirements of Annex 3 number 1
+Only mineral materials that satisfy the requirements of Annex 3 number 1
 may be used for mineral liners.
 
 2.2.4
@@ -1922,7 +1927,7 @@ water from the Type B compartment enters the Type A compartment.
 Partitions between compartments where at least one is of Type C, D or E
 must guarantee no exchange of substances takes place between the compartments. The following are permitted:
 a. Mineral partitions: they must be 80 cm thick and have a mean k of less
-than or equal to 1 × 10-9 m/s.
+than or equal to 1  10-9 m/s.
 b. Other partitions: proof must be provided by means of laboratory and
 field tests that the partitions are equivalent to a mineral partition in accordance with letter a.
 
@@ -1972,7 +1977,7 @@ is required to ensure the stability of the landfill or of the compartment.
 
 Landfills and compartments of Types C, D and E must have a drainage
 system made up of the following elements:
-a. a drainage layer above the base and sides made of material that meets
+a. a drainage layer above the base and sides made of material that satisfies
 the requirements of Annex 5 number 2.3;
 b. drainage conduits laid in the drainage layer to collect and discharge the
 leachate;
@@ -2021,15 +2026,13 @@ closed as follows:
 27
 
 814.600
-
 a.
 b.
 
 c.
-
 d.
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 The incline of the surface must be sufficient to allow proper drainage.
 An appropriate seal and a drainage layer provided to prevent precipitation water from infiltrating into the landfill if this is required due to the
@@ -2042,11 +2045,10 @@ channelled around the landfill.
 
 2.5.2
 
-Only materials that meet the requirements of Annex 3 number 1 may be used
-for the uppermost thirds of the seal and the drainage layer. The lower layers
-of the seal may use materials that meet the requirements for deposit in the
-corresponding type of landfill and which are suitable for use in construction
-terms.
+Only materials that satisfy the requirements of Annex 3 number 1 may be
+used for the uppermost thirds of the seal and the drainage layer. The lower
+layers of the seal may use materials that satisfy the requirements for deposit
+in the corresponding type of landfill and which are suitable for use in construction terms.
 
 2.5.3
 
@@ -2104,20 +2106,20 @@ Benzo[a]pyrene
 50
 1
 50
-0,05
+0.05
 40
 50
-0,5
+0.5
 150
-0,5
-0,1
-0,1
+0.5
+0.1
+0.1
 1
 50
 1
-0,1
+0.1
 3
-0,3
+0.3
 
 *
 **
@@ -2125,22 +2127,20 @@ Benzo[a]pyrene
 ****
 *****
 
-∑7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, cis-1,2dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per)
-∑6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180
-∑C5- bis C10-hydrocarbons: area of FID chromatogram between n-pentane and ndecane multiplied by the response factor of n-hexane, minus ∑BTEX
-∑6BTEX: benzene, toluene, ethyl benzene, o-xylene, m-xylene, p-xylene
-∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene,
-phenanthrenw, anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene,
-benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene,
+7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, cis-1,2dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per)
+6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180
+C5- bis C10-hydrocarbons: area of FID chromatogram between n-pentane and ndecane multiplied by the response factor of n-hexane, minus BTEX
+6BTEX: benzene, toluene, ethyl benzene, o-xylene, m-xylene, p-xylene
+16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene,
+phenanthrenw, anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene, benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene,
 benzo[g,h,i]perylene, and indeno[1,2,3-c,d]pyrene
 
 29
 
 814.600
-
 2
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 Excavated material must be recovered in accordance with Article 19 paragraph 2 if:
 a. it consists to at least 95 per cent by weight of loose or broken rock and
@@ -2181,19 +2181,19 @@ Total organic carbon (TOC)
 250
 5
 250
-0,05
+0.05
 250
 250
 1
 500
-0,5
-0,5
+0.5
+0.5
 5
 250
 5
-0,5
-12,5
-1,5
+0.5
+12.5
+1.5
 10 000
 
 *, **, ***, ****, ***** see explanatory notes for number 1 letter c
@@ -2210,8 +2210,8 @@ specific case in accordance with the regulations on environmental and waters pro
 
 Waste Ordinance
 
-Annex 432
-(Art. 24)
+Annex 447
+(Art. 19 para. 3 and 24)
 
 Requirements applicable to waste from the production of cement
 and concrete
@@ -2224,7 +2224,7 @@ raw meal
 
 Waste may be used as a raw material in the production of cement clinker if
 the following limit values (total content) are not exceeded and the cement
-clinker produced meets the requirements of number 1.4:
+clinker produced satisfies the requirements of number 1.4:
 
 Substance
 
@@ -2242,7 +2242,7 @@ Nickel
 Mercury
 Thallium
 Zinc
-in
+Tin
 Volatile chlorinated hydrocarbons (CHCs)*
 Polychlorinated biphenyls (PCB)**
 Aliphatic hydrocarbons C5–C10***
@@ -2281,31 +2281,30 @@ Total organic carbon (TOC)
 ****
 *****
 
-32
+47
 
-∑7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, cis-1,2dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per)
-∑6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180
-∑C5- bis C10-hydrocarbons: area of FID chromatogram between n-pentane and ndecane multiplied by the response factor of n-hexane, minus ∑BTEX
-∑6BTEX: benzene, toluene, ethyl benzene, o-xylene, m-xylene, p-xylene
-∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene,
+7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, cis-1,2dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per)
+6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180
+C5- bis C10-hydrocarbons: area of FID chromatogram between n-pentane and ndecane multiplied by the response factor of n-hexane, minus BTEX
+6BTEX: benzene, toluene, ethyl benzene, o-xylene, m-xylene, p-xylene
+16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene,
 phenanthrenw, anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene,
 benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene,
 benzo[g,h,i]perylene, and indeno[1,2,3-c,d]pyrene
 
-The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
+Revised by No II of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
 
 31
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 1.2
 
 The authority may permit higher levels of organic substances in specific
-cases if proof is provided that appropriate measures are being taken to meet
-the requirements of the Air Pollution Control Ordinance of 16 December
-198533 (APCO) relating to limiting emissions of the substances concerned.
+cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December
+198548 (APCO) relating to limiting emissions of the substances concerned.
 
 1.3
 
@@ -2319,15 +2318,36 @@ material and raw meal corrective substances.
 
 1.4
 
+Excavated material may be used for producing cement clinker provided:
+a. the limit values in number 1.1 are not exceeded or any excess is not due
+to human activities;
+b. the limit values in number 1.1 for cadmium, mercury, thallium and organic substances are not exceeded or the requirements of number 1.2
+are satisfied; and
+c. the cement clinker produced satisfies the requirements of number 1.6.
+
+1.5
+
+Sludges from the processing of excavated material in accordance with number 1.4 may be used for producing cement clinker provided:
+a. the limit values in number 1.1 for cadmium, mercury, thallium and organic substances are not exceeded or the requirements of number 1.2
+are satisfied; and
+b. the cement clinker produced satisfies the requirements of number 1.6.
+
+1.6
+
 The heavy metal content of cement clinker produced using waste may not
 exceed the following limit values (total content), or any excess is not due to
 human activities:
+
+48
+
+32
+
 Substance
 
 Limit in mg/kg
 
-Arsenic
 Antimony
+Arsenic
 Lead
 Cadmium
 Chromium, total
@@ -2348,6 +2368,12 @@ Tin
 750
 50
 
+SR 814.318.142.1
+
+814.600
+
+Waste Ordinance
+
 2
 
 Using waste as heating fuel
@@ -2356,7 +2382,7 @@ Using waste as heating fuel
 
 In the production of cement clinker the following waste may be used as
 heating fuels in the main and second firing if the cement clinker produced
-meets the requirements of number 1.4:
+satisfies the requirements of number 1.4:
 a. waste that primarily consists of rubber and does not contain any mercury, such as used tyres;
 b. waste wood and wood residues, with the exception of waste wood and
 wood residues that have been impregnated with wood preservatives in a
@@ -2364,41 +2390,26 @@ printing process, are coated with halogenated organic compounds or
 have been treated intensively with wood preservatives such as pentachlorophenol, unless they are treated in the firing process at a minimum
 temperature of 1100 °C for at least 2 seconds;
 c. unmixed paper, cardboard, textile or plastic waste, unless recycling according to the state of the art is possible;
-
-33
-
-32
-
-SR 814.318.142.1
-
-814.600
-
-Waste Ordinance
-
-d.
-
-e.
-
-2.2
-
-organic solvents and used oil, with the exception of organic solvents
+d. organic solvents and used oil, with the exception of organic solvents
 and used oil that do not meet the limit values for PCBs and halogenated
 organic substances in number 2.2 letter a, unless they are treated in the
 firing process at a minimum temperature of 1100 °C for at least 2 seconds;
-sewage sludge from central waste water treatment plants, animal and
+e. sewage sludge from central waste water treatment plants, animal and
 bone meal, provided any phosphorus has been removed beforehand in
 accordance with Article 15.
 
+2.2
+
 Other waste may be used as heating fuel in the main and second firing,
-provided the cement clinker produced meets the requirements of number 1.4
-and the waste:
+provided the cement clinker produced satisfies the requirements of number
+1.4 and the waste:
 a. does not exceed not exceed the following limit values (total content):
 Substance
 
 Limit in mg/kg
 
-Arsenic
 Antimony
+Arsenic
 Lead
 Cadmium
 Chromium, total
@@ -2412,8 +2423,8 @@ Tin
 Polychlorinated biphenyls (PCB)*
 Halogenated organic substances, as chloride
 
-30
 300
+30
 500
 5
 500
@@ -2427,18 +2438,23 @@ Halogenated organic substances, as chloride
 10
 10 000
 
-* ∑6 congeners × 4.3 (IUPAC_No.): 28, 52, 101, 138, 153, 180
+* 6 congeners × 4.3 (IUPAC_No.): 28, 52, 101, 138, 153, 180
 
+33
+
+814.600
 b.
 c.
 2.3
+
+Protection of the Ecological Balance
 
 does not contain medical waste;
 does not contain unsafe waste, such as explosive or self-igniting waste.
 
 The authority may permit higher levels in specific cases if proof is provided
 that:
-a. appropriate measures are being taken to meet the requirements of the
+a. appropriate measures are being taken to satisfy the requirements of the
 APCO relating to limiting emissions of the substances concerned; and
 b. the heavy metal content of the cement clinker produced does not exceed
 the following limit values (total content), or any excess is not due to
@@ -2447,23 +2463,9 @@ substance
 
 limit in mg/kg
 
-Arsenic
 Antimony
+Arsenic
 Lead
-
-7.5
-7.5
-125
-33
-
-814.600
-
-Protecting the Ecological Balance
-
-substance
-
-limit in mg/kg
-
 Cadmium
 Chromium, total
 Cobalt
@@ -2472,6 +2474,9 @@ Nickel
 Zinc
 Tin
 
+7.5
+7.5
+125
 2.5
 125
 62.5
@@ -2502,6 +2507,13 @@ g. electric arc furnace slag from the production of unalloyed or low alloyed ste
 In the production of cement, dusts from the exhaust filtering of facilities
 producing cement clinker may be used as additives or aggregates provided
 the heavy metal content of the manufactured cement does not exceed the following limit values:
+
+34
+
+814.600
+
+Waste Ordinance
+
 Substance
 
 mg/kg
@@ -2525,13 +2537,7 @@ proof that the requirements of numbers 1–3 are being met. In doing so, they
 may with the consent of the authority limit chemical analyses to those substances in the case of which a contamination of waste is likely in view of the
 type and origin of the waste.
 
-34
-
-Waste Ordinance
-
 4.2
-
-814.600
 
 If waste contains substances hazardous to the environment for which there
 are no limit values in numbers 1–3, the authority shall specify a limit value
@@ -2541,9 +2547,9 @@ in each individual case with the FOEN’s consent in accordance with the regulat
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
-Annex 534
+Annex 549
 (Art. 19 para. 3, 25 para. 1, 35 para. 1, 39 para. 2 and 40 para. 3)
 
 Requirements for landfill waste
@@ -2551,10 +2557,10 @@ Requirements for landfill waste
 
 Type A acceptable waste
 The following waste may be deposited in Type A landfills and compartments, provided it is not contaminated with other waste:
-a. excavated material that meets the requirements of Annex 3 number 1,
+a. excavated material that satisfies the requirements of Annex 3 number 1,
 provided recoverable material is removed beforehand;
 b. gravel-wash sludge from the treatment of excavated material in accordance with letter a;
-c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO35;
+c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO50;
 d. bedload from sediment retention basins.
 
 2
@@ -2585,8 +2591,8 @@ b. The silica content must amount to at least 25 per cent by weight and the
 weight ratio of silica to calcium oxide must amount to at least 0.54.
 c. The vitrified residues may not be ground before being deposited.
 
-34
-35
+49
+50
 
 36
 
@@ -2605,7 +2611,7 @@ f.
 The solubility of the vitrified residues must be so low that following a
 three-day period of leaching at 90°C the concentration of silicon in the
 eluate is less than 12 mg/l and that of calcium is less than 15 mg/l. The
-100–125 µm fraction of the ground vitrified residues is used for the
+100–125 μm fraction of the ground vitrified residues is used for the
 leaching test. In that test, 50 mg of the ground residues is analysed in
 100 ml water.
 Particulate metals contained in the wastes are to be recovered prior to,
@@ -2640,12 +2646,15 @@ a. at least 95 per cent by weight of the dry matter of the waste must consist of
 b. it does not exceed the following limit values (total content):
 Substance
 
+Limit in mg/kg dry
+matter
+
 Antimony
 Arsenic
 Lead
 Cadmium
 Chromium, total
-Chromium VI
+Chromium (VI)
 Copper
 Nickel
 Mercury
@@ -2654,9 +2663,6 @@ Volatile chlorinated hydrocarbons (CHCs)*
 Polychlorinated biphenyls (PCB)**
 Aliphatic hydrocarbons C5–C10***
 Aliphatic hydrocarbons C10–C40
-
-Limit in mg/kg dry
-matter
 
 30
 30
@@ -2672,12 +2678,11 @@ matter
 1
 10
 500
-
 37
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 Substance
 
@@ -2705,12 +2710,12 @@ Total organic carbon (TOC)
 c.
 d.
 
-∑7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, cis-1,2dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per)
-∑6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180
-∑C5- bis C10-hydrocarbons: area of FID chromatogram between npentane and n-decane multiplied by the response factor of n-hexane,
-minus ∑BTEX
-∑6BTEX: benzene, toluene, ethyl benzene, o-xylene, m-xylene, pxylene
-∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2dihydroacenaphthylene, fluorene, phenanthrenw, anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene,
+7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, cis-1,2dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per)
+6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180
+C5- bis C10-hydrocarbons: area of FID chromatogram between npentane and n-decane multiplied by the response factor of n-hexane,
+minus BTEX
+6BTEX: benzene, toluene, ethyl benzene, o-xylene, m-xylene, pxylene
+16 EPA-PAH: naphthalene, acenaphthylene, 1,2dihydroacenaphthylene, fluorene, phenanthrenw, anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene,
 benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene,
 dibenz[a,h]anthracene, benzo[g,h,i]perylene, and indeno[1,2,3c,d]pyrene
 
@@ -2746,7 +2751,7 @@ Type C acceptable waste
 
 3.1
 
-The following waste may be deposited in Type C landfills and compartments, provided it meets the requirements of the numbers 3.2–3.5:
+The following waste may be deposited in Type C landfills and compartments, provided it satisfies the requirements of the numbers 3.2–3.5:
 a. residues from flue gas cleaning from facilities in which municipal waste
 or waste of similar composition is incinerated, provided metals are recovered beforehand in accordance with Article 32 paragraph 2 letter g;
 
@@ -2811,6 +2816,12 @@ Tin
 10.0 mg/L
 2.0 mg/L
 
+39
+
+814.600
+
+Protection of the Ecological Balance
+
 Test 2
 Substance
 
@@ -2821,29 +2832,6 @@ Cyanide (free)
 Chromium-(VI)
 Fluoride
 Nitrite
-
-5.0
-0.1
-0.1
-10.0
-1.0
-
-mg N/L
-mg CN-/L
-mg/L
-mg/L
-mg/L
-
-39
-
-814.600
-
-Protecting the Ecological Balance
-
-Substance
-
-Limit
-
 Sulfite
 Sulfide
 Phosphate
@@ -2851,17 +2839,27 @@ Dissolved organic carbon
 (DOC)
 pH value
 
+5.0
+0.1
+0.1
+10.0
+1.0
 1.0
 0.1
 10.0
 20.0
 
+mg N/L
+mg CN-/L
+mg/L
+mg/L
+mg/L
 mg/L
 mg/L
 mg P/L
 mg C/L
 
-6-12
+6–12
 
 3.3
 
@@ -2903,9 +2901,15 @@ Total organic carbon (TOC)
 
 3.5
 
+40
+
 The total mercury content of waste containing metal, and inorganic or poorly
 soluble waste in accordance with number 3.1 letter e may not exceed 5 mg
 per kg in relation to the dry matter,.
+
+814.600
+
+Waste Ordinance
 
 4
 
@@ -2922,28 +2926,14 @@ b. screen glass, after its coating has been completely removed;
 c. vitrified residues in accordance with number 2.2;
 d. slag containing no more than 20 000 mg TOC per kg from facilities in
 which special waste is incinerated;
-
-40
-
-Waste Ordinance
-
-e.
-f.
-
-g.
-
-h.
-
-814.600
-
-filter ash that has undergone acid scrubbing;
-bed and grate ash as well as filter ash and dust from the thermal use of
+e. filter ash that has undergone acid scrubbing;
+f. bed and grate ash as well as filter ash and dust from the thermal use of
 wood fuel in accordance with Annex 5 number 31 paragraph 1 of the
-Air Pollution Control Ordinance of 16 December 198536 (OAPC);
-bed and grate ash from the incineration of wood that is not wood fuel as
+Air Pollution Control Ordinance of 16 December 198551 (OAPC);
+g. bed and grate ash from the incineration of wood that is not wood fuel as
 defined in Annex 5 number 31 paragraph 2 OAPC containing no more
 than 20 000 mg TOC per kg;
-non-combustible mineral shot butt material.
+h. non-combustible mineral shot butt material.
 
 4.2
 
@@ -2964,13 +2954,39 @@ b. it contains no more than 20 000 mg TOC per kg.
 Forms of ash from the incineration of sewage sludge and non-combustible
 mineral shot butt material may be deposited in Type D landfills or compartments provided:
 a. they do not exceed the following limit values (total content):
+
+51
+
 Substance
+
+Limit in mg/kg
+in dry matter
 
 Antimony
 Arsenic
 Lead
 Cadmium
 Chromium, total
+
+50
+50
+2 000
+10
+1 000
+
+SR 814.318.142.1
+
+41
+
+814.600
+
+Protection of the Ecological Balance
+
+Substance
+
+Limit in mg/kg
+in dry matter
+
 Chromium (VI)
 Copper
 Nickel
@@ -2983,16 +2999,9 @@ Aliphatic hydrocarbons C10–C40
 Monocyclic aromatic hydrocarbons BTEX****
 Benzene
 Polycyclic aromatic hydrocarbons (PAH)*****
-36
+Benzo(a)pyrene
+Total organic carbon (TOC)
 
-Limit in mg/kg
-in dry matter
-
-50
-50
-2 000
-10
-1 000
 0,5
 5 000
 1 000
@@ -3005,23 +3014,6 @@ in dry matter
 10
 1
 25
-
-SR 814.318.142.1
-
-41
-
-814.600
-
-Protecting the Ecological Balance
-
-Substance
-
-Limit in mg/kg
-in dry matter
-
-Benzo(a)pyrene
-Total organic carbon (TOC)
-
 3
 20 000
 
@@ -3124,8 +3116,7 @@ leaching test over a period of 24 hours in distilled water.
 
 In specific cases, the cantonal authority may with the FOEN’s consent
 authorise the deposit of waste that is not in mentioned number 5.1 and which
-does not meet the requirements of number 5.2, provided no form of disposal
-other than landfill is technically feasible.
+does not satisfy the requirements of number 5.2, provided no form of disposal other than landfill is technically feasible.
 
 5.4
 
@@ -3140,12 +3131,11 @@ Proof and amendment of the limit values
 
 Proprietors of waste must prove that the requirements in numbers 1–5 have
 been met. In doing so, they may with the consent of the authority limit
-
 43
 
 814.600
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
 
 chemical analyses to those substances in the case of which a contamination
 of waste is likely in view of the type and origin of the waste.
@@ -3155,20 +3145,19 @@ of waste is likely in view of the type and origin of the waste.
 
 If waste contains substances hazardous to the environment for which there
 are no limit values in numbers 1–5, the authority shall specify a limit value
-in each individual case with the FOEN’s consent in accordance with the regulations in the environmental and waters protection legislation
+in each individual case with the FOEN’s consent in accordance with the regulations in the environmental and waters protection legislation.
 
 Waste Ordinance
 
 814.600
-
 Annex 6
 (Art. 48)
 
 Amendment of other legislation
 The following enactments are amended as follows:
-…37
+...52
 
-37
+52
 
 The amendments may be consulted under AS 2015 5699.
 
@@ -3178,4 +3167,4 @@ The amendments may be consulted under AS 2015 5699.
 
 46
 
-Protecting the Ecological Balance
+Protection of the Ecological Balance
