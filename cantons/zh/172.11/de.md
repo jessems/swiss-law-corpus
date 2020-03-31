@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182476/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -1077,6 +1077,8 @@ In Kraft seit 1. Januar 2020.
 Kraft seit 1. Januar 2020.
 53 Fassung gemäss RRB vom 23. Oktober 2019 (OS 75, 5; ABl 2019-12-13). In
 Kraft seit 1. Januar 2020.
+54 Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 76; ABl 2020-02-21). In
+Kraft seit 1. April 2020.
 
 24
 
@@ -1319,7 +1321,7 @@ Anhang 2: Gliederung der Direktionen
 (§ 59)
 1. Justiz und Inneres
 1.1 Verwaltungseinheiten mit Amtsstruktur
-a. Amt für Justizvollzug
+a.54 Justizvollzug und Wiedereingliederung
 b.11 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung
 Erwachsene)
 c.14 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
