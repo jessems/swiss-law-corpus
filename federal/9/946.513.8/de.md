@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20190601-de-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ technischen Vorschriften hergestellten Produkten und
 über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Juni 2019)
+vom 19. Mai 2010 (Stand am 1. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -155,10 +155,10 @@ tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des
 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 16. Dezember 201621 bewilligungspflichtig sind, sowie Lebensmittel,
 Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 31 der genannten Verordnung bewilligungspflichtig sind,
-10.22…,
+10.22…
 11. Fleisch, Fleischzubereitungen und Fleischerzeugnisse von Hauskaninchen aus in der Schweiz nicht zugelassener Haltungsform und ohne
 Deklaration nach den Artikeln 2, 3 und 5 LDV;
-c.
+
 12
 13
 14
@@ -171,7 +171,6 @@ c.
 21
 22
 
-die folgenden übrigen Produkte:
 Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017
 (AS 2017 2631).
 SR 817.06
@@ -192,10 +191,29 @@ Aufgehoben durch Ziff. I der V vom 12. April 2017, mit Wirkung seit 1. Mai 2017
 3
 
 946.513.8
+c.
+
+23
+24
+25
+26
+27
+28
+
+29
+30
+31
+32
+33
+34
+35
+
+4
 
 Aussenhandel
 
-1.23 …,
+die folgenden übrigen Produkte:
+1.23 …
 2. Eisenbahninfrastruktur und Eisenbahnfahrzeuge, die nicht den schweizerischen sicherheitsrelevanten Produktevorschriften gemäss folgenden
 Erlassen entsprechen:
 – Eisenbahngesetz vom 20. Dezember 195724
@@ -216,23 +234,6 @@ keine Europäische Technische Bewertung nach Artikel 13 BauPG ausgestellt wurde:
 – Feuerungsanlagen für Holz und Kohle; für diese Anlagen gelten
 die beiden letztgenannten Voraussetzungen des Einleitungssatzes
 nicht, sofern Mitgliedstaaten des Europäischen Wirtschaftsraumes
-
-23
-24
-25
-26
-27
-28
-
-29
-30
-31
-32
-33
-34
-35
-
-4
 
 Aufgehoben durch Ziff. I der V vom 12. April 2017, mit Wirkung seit 1. Mai 2017
 (AS 2017 2631).
@@ -281,8 +282,9 @@ Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur
 nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
 8.43 der Pelzdeklarationsverordnung vom 7. Dezember 201244 unterstellte
 Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach
-den Artikeln 3–7 der genannten Verordnung nicht erfüllen,
-9.45 andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 200646 Bestimmungen erlassen hat,
+den Artikeln 2a–7 der genannten Verordnung nicht erfüllen,
+9.45 andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Mess-
+
 36
 
 37
@@ -292,9 +294,9 @@ den Artikeln 3–7 der genannten Verordnung nicht erfüllen,
 41
 42
 43
+
 44
 45
-46
 
 Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
@@ -308,12 +310,12 @@ Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
 SR 944.021
 Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
 im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
-Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012, in Kraft seit
-1. März 2013 (AS 2013 579).
+Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012
+(AS 2013 579). Fassung gemäss Ziff. II der V vom 19. Febr. 2020, in Kraft seit
+1. April 2020 (AS 2020 611).
 SR 944.022
 Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
 (AS 2014 3121).
-SR 941.210
 
 5
 
@@ -321,6 +323,7 @@ SR 941.210
 
 Aussenhandel
 
+mittelverordnung vom 15. Februar 200646 Bestimmungen erlassen hat,
 insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
 10.47naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen
 nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
@@ -367,6 +370,7 @@ Markt produzieren.
 
 2 Das Gesuch muss enthalten:
 
+46
 47
 48
 
@@ -382,10 +386,7 @@ b.
 ein Verpackungsmuster mit Etikette in Originalform oder eine Abbildung
 davon in gedruckter oder elektronischer Form;
 
-c.
-
-Angaben über die Zusammensetzung sowie die wesentlichen Spezifikationen des Lebensmittels;
-
+SR 941.210
 Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
 (AS 2015 4171).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -394,6 +395,10 @@ Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 ang
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
+
+c.
+
+Angaben über die Zusammensetzung sowie die wesentlichen Spezifikationen des Lebensmittels;
 
 d.
 
@@ -414,14 +419,13 @@ in Verkehr ist; Gesuchsteller nach Absatz 1 Buchstabe d müssen glaubhaft
 machen, dass ein entsprechendes Lebensmittel in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig in Verkehr ist.
 
 3 Als Nachweis nach Absatz 2 Buchstabe e gilt eine Erklärung der Gesuchstellerin
-
 oder des Gesuchstellers, dass das Lebensmittel den massgebenden technischen
 Vorschriften nach Artikel 16a Absatz 1 Buchstabe a THG entspricht; die entsprechenden Rechtserlasse sind mit der amtlichen Fundstelle anzugeben.
 4 Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und
-
 Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit
 und Veterinärwesen (BLV)49 kann von den massgebenden technischen Vorschriften
 eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
+
 Art. 5
 
 Prüfung auf Vollständigkeit
@@ -442,11 +446,9 @@ Produktinformation
 
 Produktinformation nach Artikel 16e THG erfüllt.
 2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das BLV
-
 eine Änderung der Produktinformation einschliesslich der Sachbezeichnung nur
 verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
 Personen gefährden würde.
-3 Vorbehalten bleiben:
 
 49
 
@@ -458,6 +460,8 @@ Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 ang
 946.513.8
 
 Aussenhandel
+
+3 Vorbehalten bleiben:
 
 a.
 
@@ -506,13 +510,6 @@ mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
 20. Dezember 196853 über das Verwaltungsverfahren.
-Art. 8
-
-Inhalt von Allgemeinverfügungen
-
-1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG müssen enthalten:
-
-a.
 
 50
 51
@@ -520,8 +517,6 @@ a.
 53
 
 8
-
-eine das Lebensmittel identifizierende Beschreibung;
 
 SR 232.11
 SR 910.12
@@ -531,7 +526,17 @@ SR 172.021
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
+Art. 8
+
 946.513.8
+
+Inhalt von Allgemeinverfügungen
+
+1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG müssen enthalten:
+
+a.
+
+eine das Lebensmittel identifizierende Beschreibung;
 
 b.
 
@@ -547,9 +552,8 @@ d.
 die Auflage, dass die schweizerischen Vorschriften über den Arbeitnehmerund den Tierschutz eingehalten werden müssen, wenn die Lebensmittel in
 der Schweiz hergestellt werden.
 
-2 Die das Lebensmittel identifizierende Beschreibung muss so generisch wie mög-
+2 Die das Lebensmittel identifizierende Beschreibung muss so generisch wie möglich sein. Sie kann von der für das entsprechende Lebensmittel nach schweizerischem Recht geltenden Sachbezeichnung abweichen.
 
-lich sein. Sie kann von der für das entsprechende Lebensmittel nach schweizerischem Recht geltenden Sachbezeichnung abweichen.
 Art. 9
 
 Wirkung der Allgemeinverfügung
@@ -694,8 +698,8 @@ Entscheid der zuständigen Behörde des Bundes, längstens aber für die Dauer v
 zwei Monaten in Kraft.
 
 5 Das kantonale Kontrollorgan für Lebensmittel unterbreitet dem BLV vor einer
-
 Beanstandung:
+
 a.
 
 Fragen hinsichtlich der Auslegung von Allgemeinverfügungen nach Artikel 16d Absatz 2 THG;
@@ -714,7 +718,6 @@ Form einer Allgemeinverfügung nach Artikel 19 Absatz 7 THG, so veröffentlicht 
 diese im Bundesblatt.
 2 Sie zeigt den Eintritt der Rechtskraft der Allgemeinverfügung im Bundesblatt an.
 3 Die zuständige Behörde des Bundes informiert umgehend das zuständige kantonale
-
 Vollzugsorgan, das SECO und die Wettbewerbskommission über die Eröffnung
 einer Allgemeinverfügung und den Eintritt von deren Rechtskraft.
 
@@ -796,7 +799,9 @@ V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-1sexies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.63
+1sexies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlän-
+
+gert.63
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im

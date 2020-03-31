@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20190601-fr-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères et la
 surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er juin 2019)
+du 19 mai 2010 (Etat le 1er avril 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995 sur les
@@ -77,7 +77,7 @@ RS 814.81
 
 Commerce extérieur
 
-2.3 …
+2.3 ...
 3.4 les substances et les préparations dangereuses dont l’étiquette ne fait
 pas mention du fabricant conformément à l’art. 10, al. 3, let. a, de
 l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)5, de
@@ -112,7 +112,7 @@ les denrées alimentaires suivantes:
 la teneur en alcool conformément à l’art. 62, al. 1, de l’ordonnance du
 DFI du 16 décembre 2016 sur les boissons8,
 9
-2. …
+2. ...
 3. les produits du tabac et les produits contenant des succédanés de tabac
 dont l’emballage de vente au détail n’indique pas, comme le prévoit
 l’art. 16, al. 1, let. a et b, de la loi fédérale du 21 mars 1969 sur
@@ -149,7 +149,7 @@ l’ordonnance du DFI du 10 décembre 2007 concernant les mises en
 garde combinées sur les produits du tabac14; ne font pas exception au
 principe fixé à l’art. 16a, al. 1, LETC les cigarettes, le tabac à rouler et
 le tabac pour pipes à eau,
-5.15 …
+5.15 ...
 6. les œufs de consommation en coquille, les œufs au plat, les œufs cuits
 ainsi que les œufs cuits écalés (contenus dans des préparations gastronomiques) provenant d’élevages en batteries non admis en Suisse, qui
 ne sont pas assortis d’une déclaration conforme aux art. 2, 4 et 5 de
@@ -166,7 +166,7 @@ sur les denrées alimentaires et les objets usuels21, ainsi que les denrées
 alimentaires, les additifs et les auxiliaires technologiques qui sont des
 OGM, qui contiennent de tels organismes ou qui en sont issus, et qui
 sont soumis à autorisation en vertu de l’art. 31 de ladite ordonnance,
-10.22…
+10.22...
 11. la viande, les préparations de viande et les produits à base de viande
 provenant de lapins domestiques élevés selon un mode d’élevage non
 admis en Suisse et qui ne sont pas assortis d’une déclaration conforme
@@ -186,7 +186,7 @@ c.
 23
 
 les autres produits suivants:
-1.23 …
+1.23 ...
 RS 817.06
 RS 817.064
 Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5821).
@@ -228,10 +228,10 @@ ne sont pas couverts par une norme technique harmonisée selon l’art. 12
 de la loi fédérale du 21 mars 2014 sur les produits de construction
 (LPCo)31 et ne font pas l’objet d’une évaluation technique fondée sur
 un document d’évaluation européen au sens de l’art. 13 LPCo:
-– 32 …
-– 33 …
-– 34 …
-– 35 …
+– 32 ...
+– 33 ...
+– 34 ...
+– 35 ...
 – les installations de combustion à bois ou à charbon; les deux dernières conditions de la phrase introductive ne s’appliquent pas à
 ces installations, dans la mesure où les États membres de l’Espace
 économique européen peuvent édicter des prescriptions nationales
@@ -239,6 +239,7 @@ relatives aux émissions et au rendement divergentes du règlement
 (UE) 2015/118536,
 4. les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
 précieux37 qui ne sont pas conformes aux prescriptions concernant les
+
 24
 25
 26
@@ -291,15 +292,14 @@ combinaisons de tels appareils
 – les fours alimentés par le secteur
 – les ballons d’eau chaude ayant un volume de stockage ≤500 litres
 – les décodeurs (set-top-box) complexes alimentés par le secteur
-– les machines à café domestiques alimentées par le secteur
+– les machines à café domestiques alimentées par le secteur,
 6.40 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
 la déclaration concernant le bois et les produits en bois41 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
 à 4 de ladite ordonnance,
-7.42 les machines de chantier visées à l’art. 19a de l’OPair43, si elles ne
-satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
-8.44 les fourrures et les produits de la pelleterie soumis aux dispositions de
+7.42 les machines de chantier visées à l’art. 19a de l’OPair43, si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
+8.44 Les fourrures et les produits de la pelleterie soumis aux dispositions de
 l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des
-produits de la pelleterie45 qui ne respectent pas les art. 3 à 7 de ladite
+produits de la pelleterie45 qui ne respectent pas les art. 2a à 7 de ladite
 ordonnance,
 9.46 les compteurs d’électricité autres que les compteurs d’énergie active,
 pour lesquels le Département fédéral de justice et police a édicté des
@@ -315,6 +315,7 @@ courbe de charge,
 42
 43
 44
+
 45
 46
 47
@@ -327,8 +328,9 @@ RS 944.021
 Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de
 l’environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
 RS 814.318.142.1
-Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures, en vigueur
-depuis le 1er mars 2013 (RO 2013 579).
+Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures
+(RO 2013 579). Nouvelle teneur selon le ch. II de l’O du 19 fév. 2020, en vigueur depuis
+le 1er avr. 2020 (RO 2020 611).
 RS 944.022
 Introduit par le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 3121).
@@ -426,23 +428,21 @@ des prescriptions étrangères
 946.513.8
 
 l’objet que d’une harmonisation incomplète, la preuve qu’elle est conforme
-aux prescriptions techniques d’un Etat membre de l’UE ou de l’EEE;
+aux prescriptions techniques d’un État membre de l’UE ou de l’EEE;
 f.
 
 les documents ou les explications établissant de manière crédible que la denrée alimentaire est légalement sur le marché du pays aux prescriptions duquel il est fait référence; le requérant selon l’al. 1, let. d, doit établir de manière crédible que la denrée alimentaire correspondante est légalement sur le
 marché du pays aux prescriptions duquel il est fait référence.
 
-3 Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la
-
-demande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16a, al. 1, let. a, LETC; les actes législatifs
+3 Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la demande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16a, al. 1, let. a, LETC; les actes législatifs
 correspondants et leurs références officielles doivent être indiqués.
 4 La demande doit être rédigée dans une des langues officielles de la Confédération.
+
 Les données et les documents peuvent être rédigés en anglais et envoyés sur support
 électronique plutôt que sur support papier. L’Office fédéral de la sécurité alimentaire
 et des affaires vétérinaires (OSAV)50 peut exiger que les prescriptions techniques
 déterminantes soient traduites dans une des langues officielles de la Confédération
 ou en anglais.
-
 Art. 5
 
 Vérification de la demande
@@ -467,7 +467,6 @@ aux exigences en matière d’information sur le produit prévues à l’art. 16
 l’information sur le produit satisfait aux exigences prévues à l’al. 1,
 l’OSAV ne peut exiger la modification de l’information sur le produit, dénomination
 spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en danger la sécurité ou la santé des personnes.
-
 3 Sont réservées:
 
 a.
@@ -512,7 +511,7 @@ b.
 
 si les prescriptions techniques ne sont pas ou pas entièrement harmonisées
 dans l’UE: «Produit en Suisse selon les prescriptions techniques [nom de
-l’Etat membre concerné de l’UE ou de l’EEE]» (p. ex. «Produit en Suisse
+l’État membre concerné de l’UE ou de l’EEE]» (p. ex. «Produit en Suisse
 selon les prescriptions techniques de la Belgique»).
 
 Art. 7
@@ -524,10 +523,10 @@ Décisions de portée générale
 la Feuille fédérale.
 2 L’entrée en force des décisions est indiquée dans la Feuille fédérale.
 3 L’OSAV informe sans délai les organes d’exécution cantonaux et le Secrétariat
-
-d’Etat à l’économie (SECO) d’une décision de portée générale et de son entrée en
+d’État à l’économie (SECO) d’une décision de portée générale et de son entrée en
 force.
 4 Le rejet d’une demande est établi sous la forme d’une décision individuelle; le
+
 SECO en est informé.
 5 Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre
 
@@ -554,7 +553,7 @@ la mention des actes législatifs étrangers auxquels satisfait la denrée alime
 
 c.
 
-l’indication de l’Etat membre de l’UE ou de l’EEE dans lequel la denrée
+l’indication de l’État membre de l’UE ou de l’EEE dans lequel la denrée
 alimentaire est légalement sur le marché;
 
 RS 910.12
@@ -574,9 +573,9 @@ des travailleurs et à la protection des animaux doivent être respectées si la
 denrée alimentaire est fabriquée en Suisse.
 
 2 La description de la denrée alimentaire doit être aussi générique que possible. Elle
-
 peut différer de la dénomination spécifique que le droit suisse utilise pour désigner
 la denrée alimentaire correspondante.
+
 Art. 9
 
 Effets de la décision de portée générale
@@ -584,12 +583,12 @@ Effets de la décision de portée générale
 La décision de portée générale s’applique aux denrées alimentaires similaires:
 a.
 
-provenant d’un Etat membre de l’UE ou de l’EEE, si ces denrées:
+provenant d’un État membre de l’UE ou de l’EEE, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
 décision de portée générale,
 2. satisfont aux prescriptions techniques qui font l’objet de la décision de
 portée générale, et
-3. sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
+3. sont légalement sur le marché de l’État membre de l’UE ou de l’EEE
 auquel les prescriptions se réfèrent;
 
 b.
@@ -598,7 +597,7 @@ provenant de Suisse, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
 décision de portée générale,
 2. satisfont aux prescriptions techniques qui font l’objet de la décision de
-portée générale; et
+portée générale, et
 3. sont fabriquées dans le respect des dispositions suisses relatives à la
 protection des travailleurs et à la protection des animaux.
 
@@ -643,7 +642,7 @@ les produits et les denrées alimentaires désignés conformément à l’ordonn
 
 Art. 11
 
-Emolument
+Émolument
 
 L’OSAV perçoit un émolument forfaitaire de 500 francs pour le traitement d’une
 demande d’autorisation.
@@ -667,8 +666,8 @@ législatifs correspondants et leurs références officielles doivent être indi
 déclaration de conformité ou une attestation de conformité est nécessaire en vertu de
 ces prescriptions, elle doit être présentée.
 3 L’organe d’exécution peut exiger que les prescriptions techniques déterminantes
-
 soient traduites dans une des langues officielles de la Confédération ou en anglais.
+
 Art. 13
 
 Forme et déroulement
@@ -701,10 +700,10 @@ des prescriptions étrangères
 946.513.8
 
 3 Si un produit est mis sur le marché sur la base de prescriptions techniques suisses,
-
 la surveillance du marché se fonde sur ces prescriptions. Pour les denrées alimentaires dont la mise sur le marché n’a pas été autorisée par une décision de portée
 générale, la surveillance du marché s’exerce conformément à la législation sur les
 denrées alimentaires.
+
 Art. 14
 
 Mesures des organes d’exécution cantonaux
@@ -714,23 +713,20 @@ Mesures des organes d’exécution cantonaux
 avant de demander à l’autorité fédérale compétente de rendre une décision de portée
 générale.
 2 L’autorité fédérale se prononce dans les deux mois sur les mesures demandées par
-
 l’organe d’exécution cantonal.
 3 Si des soupçons sérieux donnent à penser qu’un danger grave et immédiat menace
 
 un intérêt public au sens de l’art. 4, al. 4, let. a à e, LETC, les organes d’exécution
 cantonaux prennent des mesures provisionnelles. Ils en informent sans délai l’autorité fédérale compétente.
-4 Les mesures provisionnelles prises par un organe d’exécution cantonal sont appli-
-
-cables jusqu’au jour où la décision de l’autorité fédérale compétente est rendue, mais
+4 Les mesures provisionnelles prises par un organe d’exécution cantonal sont applicables jusqu’au jour où la décision de l’autorité fédérale compétente est rendue, mais
 pendant deux mois au maximum.
 5 Avant de prononcer une contestation, l’organe cantonal de contrôle des denrées
-
 alimentaires s’informe auprès de l’OSAV:
+
 a.
 
 sur l’interprétation à donner aux décisions de portée générale mentionnées à
-l’art. 16d, al. 2, LETC; et
+l’art. 16d, al. 2, LETC, et
 
 b.
 
@@ -745,18 +741,10 @@ Publication des mesures
 la forme d’une décision de portée générale conformément à l’art. 19, al. 7, LETC, la
 décision est publiée dans la Feuille fédérale.
 2 L’entrée en force de la décision de portée générale est publiée dans la Feuille
-
 fédérale.
 3 L’autorité fédérale compétente informe sans délai l’organe d’exécution cantonal
-
 concerné, ainsi que le SECO et la Commission de la concurrence, d’une décision de
 portée générale et de son entrée en force.
-
-11
-
-946.513.8
-
-Commerce extérieur
 
 Section 5
 
@@ -769,6 +757,12 @@ Mise à jour des listes visées à l’art. 31, al. 2, LETC
 1 Les autorités fédérales compétentes pour la préparation, l’adoption ou la modifi-
 
 cation de prescriptions techniques signalent au SECO toutes les nouveautés liées:
+11
+
+946.513.8
+
+Commerce extérieur
+
 a.
 
 aux produits soumis à homologation;
@@ -810,12 +804,17 @@ conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de
 1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.62
 1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.63
 1sexies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.64
+2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
+
+teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie65.
 
 60
 61
 62
 63
 64
+65
 
 12
 
@@ -829,16 +828,13 @@ Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv
 (RO 2013 3669).
 Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016
 (RO 2016 2701).
+RS 730.01
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
-2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
-
-teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie65.
 3 Après l’entrée en vigueur de l’art. 6a, les denrées alimentaires qui ont été étique-
 
 tées selon le droit en vigueur peuvent encore être distribuées au consommateur
@@ -850,10 +846,8 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
 2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
 
-65
 66
 
-RS 730.01
 Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4421).
 
@@ -867,7 +861,7 @@ Annexe
 (art. 18)
 
 Modification du droit en vigueur
-…67
+...67
 
 67
 
