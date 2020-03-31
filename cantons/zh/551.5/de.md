@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/551.5-079.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/551.5-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -126,7 +126,7 @@ Der Gefängnisdienst teilt jedem Gefangenen eine Zelle zu und erteilt ihm die n�
 
 <sup>3</sup> Bei akuter Erkrankung ordnet das Gefängnispersonal das Nötige selbst an, wenn die zuständige Stelle nicht rechtzeitig verfügen kann. Diese ist so rasch wie möglich zu informieren.
 
-<sup>4</sup> Müssen die Polizeigefängnisse aus zwingenden Gründen (z. B. Brandausbruch oder bei bevorstehenden Polizeiaktionen, bei denen mit einer grösseren Zahl von Verhaftungen gerechnet werden muss) ganz oder teilweise geräumt werden, so kann die Versetzung in eine andere Haftanstalt angeordnet werden. Dabei kann die Unterstützung der Direktion der Gefängnisse Kanton Zürich und der Direktion der kantonalen Strafanstalt in Anspruch genommen werden. Die Versetzung in diese Haftanstalten hat nach Absprache mit dem Amt für Justizvollzug zu geschehen, soweit dies zeitlich möglich ist.[^7]
+<sup>4</sup> Müssen die Polizeigefängnisse aus zwingenden Gründen (z.B. Brandausbruch oder bei bevorstehenden Polizeiaktionen, bei denen mit einer grösseren Zahl von Verhaftungen gerechnet werden muss) ganz oder teilweise geräumt werden, so kann die Versetzung in eine andere Haftanstalt angeordnet werden. Dabei kann die Unterstützung der Direktion der Gefängnisse Kanton Zürich und der Direktion der kantonalen Strafanstalt in Anspruch genommen werden. Die Versetzung in diese Haftanstalten hat nach Absprache mit dem für Justizvollzug und Wiedereingliederung zuständigen Amt zu geschehen, soweit dies zeitlich möglich ist.[^7]
 
 ## 2. Effekten und Ausrüstung der Gefangenen
 
@@ -348,9 +348,9 @@ Nach Abklärung des Sachverhaltes, bei welchem der Beschwerte anzuhören ist, wi
 
 Die Disziplinarmassnahmen gemäss § 43 Ziff. 1 und 2 werden vom kantonalen Chef der Sicherheitspolizei verhängt. Die übrigen Disziplinarmassnahmen werden auf Antrag des Chefs der kantonalen Sicherheitspolizei durch den kantonalen Polizeikommandanten ausgefällt.
 
-###### § 47[^7] Vorbehalte der Justizvollzugsverordnung
+###### § 47[^13] Vorbehalte der Justizvollzugsverordnung
 
-Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplinarmassnahmen (§ 43), das Disziplinarverfahren (§ 45) und die Zuständigkeit (§ 46) nach der Justizvollzugsverordnung[^13]. Diese kann beim Gefängnisdienst zur Einsichtnahme bezogen werden.
+Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplinarmassnahmen (§ 43), das Disziplinarverfahren (§ 45) und die Zuständigkeit (§ 46) nach der Justizvollzugsverordnung[^14]. Diese kann beim Gefängnisdienst zur Einsichtnahme bezogen werden.
 
 ###### § 48 Vollzug des Arrestes
 
@@ -362,15 +362,15 @@ Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplina
 
 <sup>4</sup> Der Arrest wird für alle Gefangenenkategorien gemäss dem Disziplinarentscheid der zuständigen Stelle ausschliesslich in einem der Polizeigefängnisse vollzogen.
 
-## 10.[^14]
+## 10.[^15]
 
-###### § 49[^14]
+###### § 49[^15]
 
 # III. Besondere Bestimmungen
 
-###### § 50[^7] Polizeiverhaft in den Betrieben der Gefängnisse Kanton Zürich
+###### § 50[^13] Polizeiverhaft in den Betrieben der Gefängnisse Kanton Zürich
 
-<sup>1</sup> Für Gefangene, welche von den Polizeiorganen in den von der Direktion der Justiz und des Innern für den Vollzug des Verhaftes bezeichneten Zellen ausserhalb des Gefängnistraktes eingeschlossen und entlassen werden, finden die vorstehenden Bestimmungen ebenfalls Anwendung. Die Gefängnisse besorgen lediglich die Reinigung der Zellen, die Gefängniswäsche und den Unterhalt der Gefangenen nach den Vorschriften der Justizvollzugsverordnung[^13].
+<sup>1</sup> Für Gefangene, welche von den Polizeiorganen in den von der Direktion der Justiz und des Innern für den Vollzug des Verhaftes bezeichneten Zellen ausserhalb des Gefängnistraktes eingeschlossen und entlassen werden, finden die vorstehenden Bestimmungen ebenfalls Anwendung. Die Gefängnisse besorgen lediglich die Reinigung der Zellen, die Gefängniswäsche und den Unterhalt der Gefangenen nach den Vorschriften der Justizvollzugsverordnung[^14].
 
 <sup>2</sup> Die Polizeiorgane haben der Leitung des Gefängnisses von der Einweisung und Entlassung von Gefangenen unverzüglich Mitteilung zu machen.
 
@@ -386,11 +386,12 @@ Diese Verordnung tritt am 1. Juli 1975 in Kraft. Die Hausordnung für das Gefän
 [^4]: Fassung gemäss RRB vom 9. Dezember 1998 (OS 54, 915). In Kraft seit 1. Januar 1999.
 [^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
 [^6]: Aufgehoben durch RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai 1995.
-[^7]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 472). In Kraft seit 1. Januar 2005.
+[^7]: Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 81; ABl 2020-02-21). In Kraft seit 1. April 2020.
 [^8]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 612; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^9]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 801; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^10]: SR 311.0.
 [^11]: SR 312.0.
 [^12]: Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni 1997.
-[^13]: LS 331.1.
-[^14]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^13]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 472). In Kraft seit 1. Januar 2005.
+[^14]: LS 331.1.
+[^15]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
