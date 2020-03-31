@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "806a"
 title: "Psychotherapeutenverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/184842/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11723"
 format: "pdf"
 ---
 
 Nr. 806a
 Psychotherapeutenverordnung
-vom 16. April 2013 (Stand 1. Januar 2015)
+vom 16. April 2013 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005 1,
@@ -25,16 +25,15 @@ Geltungsbereich
 Die Verordnung regelt
 a.
 die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) für die psychologische Psychotherapie,
-b.
-die besonderen Rechte und Pflichten der Personen, welche die psychologische
-Psychotherapie fachlich selbständig und gewerbsmässig ausüben.
+b. * die besonderen Rechte und Pflichten der Personen, welche die psychologische
+Psychotherapie fachlich eigenverantwortlich ausüben.
 1
 
 § 2
 
 Dienststelle Gesundheit und Sport2
 Die Dienststelle Gesundheit und Sport beaufsichtigt Personen, die im Kanton die
-psychologische Psychotherapie fachlich selbständig ausüben.
+psychologische Psychotherapie fachlich eigenverantwortlich ausüben. *
 1
 
 2
@@ -78,33 +77,29 @@ d.
 § 3
 
 Grundsatz
-Die fachlich selbständige und gewerbsmässige Ausübung der psychologischen Psychotherapie ist bewilligungspflichtig.
+Die fachlich eigenverantwortliche Ausübung der psychologischen Psychotherapie ist
+bewilligungspflichtig. *
 1
 
 2
 
-Keine Bewilligung benötigt, wer die psychologische Psychotherapie unter der fachlichen Kontrolle eines Arztes oder einer Ärztin oder eines Psychotherapeuten oder einer
-Psychotherapeutin mit Berufsausübungsbewilligung ausübt.
+Keine Bewilligung benötigt, wer die psychologische Psychotherapie unter der fachlichen Kontrolle, in den Räumlichkeiten und im Namen und Auftrag eines Arztes oder einer Ärztin oder eines Psychotherapeuten oder einer Psychotherapeutin mit Berufsausübungsbewilligung ausübt (delegierte Psychotherapie). *
 
 § 4
 
 Bewilligungsvoraussetzungen
-Eine Bewilligung zur fachlich selbständigen und gewerbsmässigen Ausübung der
-psychologischen Psychotherapie wird an Gesuchstellende erteilt, welche die Voraussetzungen gemäss Artikel 24 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 20115 erfüllen.
+Eine Bewilligung zur fachlich eigenverantwortlichen Ausübung der psychologischen
+Psychotherapie wird an Gesuchstellende erteilt, welche die Voraussetzungen gemäss Artikel 24 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz,
+PsyG) vom 18. März 20115 erfüllen. *
 1
 
 § 5
 
 Bewilligungsgesuch
 Dem Gesuch sind beizufügen
-a.
-ein eidgenössischer oder ein als gleichwertig anerkannter ausländischer Weiterbildungstitel in Psychotherapie,
-b.
-ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des
-Herkunftsstaates,
-c.
-Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere,
-gleichwertige Sicherheiten.
+a. * der Nachweis eines eidgenössischen oder eines als gleichwertig anerkannten ausländischen Weiterbildungstitels in Psychotherapie,
+b. * ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates.
+c. * …
 Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 1
 
@@ -129,17 +124,18 @@ Nr. 806a
 Dienstleistungserbringerinnen und -erbringer
 Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die
 psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im
-Kanton Luzern selbständig ausüben wollen, haben dies bei der Dienststelle Gesundheit
-und Sport schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde
-einzureichen, welche diese Bewilligung erteilt hat.
+Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der
+Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der Meldung ist die Kopie
+der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. *
 1
 
 2
 
 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
 während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der
-Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der
-Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 20126 festgelegt ist.
+Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen
+sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012 6 festgelegt ist. *
 3
 
 Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen ihren
@@ -166,8 +162,7 @@ Einweisung von Patientinnen und Patienten in eine psychiatrische Klinik.
 § 8
 
 Meldepflicht
-Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat die Eröffnung, die Verlegung oder die Aufgabe der Praxis der Dienststelle Gesundheit und Sport rechtzeitig zu
-melden.
+Aufnahme, Verlegung und Einstellung der fachlich eigenverantwortlichen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 2 umgehend zu melden. *
 1
 
 6
@@ -260,23 +255,78 @@ Nr. 806a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1, b.
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 5 Abs. 1, a.
+§ 5 Abs. 1, b.
+§ 5 Abs. 1, c.
 §6
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 8 Abs. 1
 
 Beschlussdatum
 16.04.2013
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
 29.10.2013
+03.03.2020
+03.03.2020
+03.03.2020
 
 Inkrafttreten
 01.04.2013
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.12.2013
+01.04.2020
+01.04.2020
+01.04.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 164
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
 G 2013 570
+G 2020-015
+G 2020-015
+G 2020-015
 
 Nr. 806a
 
@@ -286,19 +336,74 @@ Nr. 806a
 Beschlussdatum
 16.04.2013
 29.10.2013
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
 
 Inkrafttreten
 01.04.2013
 01.12.2013
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 Erlass
 §6
+§ 1 Abs. 1, b.
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 5 Abs. 1, a.
+§ 5 Abs. 1, b.
+§ 5 Abs. 1, c.
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 8 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 
 Fundstelle G
 G 2013 164
 G 2013 570
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
