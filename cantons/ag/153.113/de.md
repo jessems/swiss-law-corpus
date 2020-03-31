@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2020-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2940/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2941/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.03.2020)
+Vom 10.04.2013 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -35,7 +35,7 @@ beschliesst:
 - c) die Genehmigung und die Inkraftsetzung der Grundbücher,
 - d) die Herabsetzung und den Erlass von Grundbuchabgaben,
 - e) \* …
-- f) die Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke, in Absprache mit der Staatskanzlei,
+- f) \* …
 - g) die Aufsicht über die Grundbuchämter,
 - h) die Anstellung und die Entlassung von Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der kantonalen Staatsanwaltschaft, sowie von Jugendanwältinnen und -anwälten,
 - i) den Erlass administrativer Weisungen betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
@@ -246,6 +246,7 @@ Grünenfelder
 | 29.08.2018 | 01.11.2018 | § 5 Abs. 1, lit. h) | geändert | 2018/6-06 |
 | 05.09.2018 | 01.01.2019 | § 1 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2018/6-08 |
 | 15.05.2019 | 01.02.2020 | § 11 Abs. 1, lit. a) | geändert | 2019/3-16 |
+| 26.06.2019 | 01.04.2020 | § 1 Abs. 1, lit. f) | aufgehoben | 2020/1-03 |
 | 15.01.2020 | 01.03.2020 | § 5 Abs. 1, lit. j) | geändert | 2020/1-10 |
 | 15.01.2020 | 01.03.2020 | § 5 Abs. 1, lit. k) | eingefügt | 2020/1-10 |
 | 11.11.2020 | 01.01.2019 | § 2 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2020/15-24 |
@@ -257,6 +258,7 @@ Grünenfelder
 | Erlass | 10.04.2013 | 01.08.2013 | Erstfassung | 2013/3-19 |
 | § 1 Abs. 1, lit. b<sup>bis</sup>) | 05.09.2018 | 01.01.2019 | eingefügt | 2018/6-08 |
 | § 1 Abs. 1, lit. e) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
+| § 1 Abs. 1, lit. f) | 26.06.2019 | 01.04.2020 | aufgehoben | 2020/1-03 |
 | § 1 Abs. 1, lit. o) | 29.04.2015 | 01.07.2015 | geändert | 2015/3-12 |
 | § 2 Abs. 1, lit. d<sup>bis</sup>) | 11.11.2020 | 01.01.2019 | eingefügt | 2020/15-24 |
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
