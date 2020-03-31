@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/56704/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi cantonale sur l'aménagement du
 territoire (RELCAT)
 
 Etat au
-1er mai 2019
+1er avril 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
@@ -135,10 +135,10 @@ bâtiment, qui ne comprend que des surfaces utiles secondaires et qui ne
 
 6)
 
-Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
 Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
 8) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-9) Abrogés par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+9) Abrogés par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
 10) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
 11) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
 12) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
@@ -977,7 +977,7 @@ d'un plan de quartier et indique les règles contraignantes à respecter en
 matière d'aménagement du territoire et de constructions.
 68)
 
-Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
 Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
 70) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
 71) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
@@ -1104,9 +1104,8 @@ avec le service.
 3
 
 Pour toute prestation supplémentaire par rapport à celles définies à l'alinéa 2,
-un émolument complémentaire est dû selon le temps consacré, aux 80% du
-tarif "honoraires des bureaux d'études" prévu par le service des ponts et
-chaussées pour l'année en cours.
+un émolument complémentaire est dû selon le temps consacré, conformément
+à l’arrêté relatif au tarif horaire des émoluments.
 c) plans spéciaux
 
 Art. 71c80) 1L’émolument est calculé à raison d'une taxe de base d'un
@@ -1116,8 +1115,7 @@ a) 2 francs par m2 de surface de vente, pour les centres d'achats jusqu'à 2’4
 m2 de surface de vente;
 b) 4 francs par m2 de surface de vente, pour les centres d'achats de plus de
 2’500 m2 de surface de vente;
-c) 100 francs par boxe de chevaux, pour les plans spéciaux concernant des
-manèges;
+
 76)
 
 Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
@@ -1125,15 +1123,19 @@ Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 24 mai 2006 (FO 2006 N
 du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
 78) Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
 N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-79) Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
-N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-80) Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
-N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+79) Teneur selon par A du 24 mai 2006 (FO 2006 N° 39), A du 22 novembre 2017 (FO 2017 N°
+47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril
+2020
+80) Teneur selon par A du 24 mai 2006 (FO 2006 N° 39), A du 22 novembre 2017 (FO 2017 N°
+47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril
+2020
 77)
 
 15
 
 701.02
+c) 100 francs par boxe de chevaux, pour les plans spéciaux concernant des
+manèges;
 d) 1% des garanties déposées, pour les plans d'extraction, à verser dès que
 les garanties à déposer sont connues;
 e) 0,50 franc par m2 de surface constructible, pour tous les autres plans
@@ -1147,15 +1149,14 @@ service.
 3
 
 Pour toute prestation supplémentaire par rapport à celles définies à l'alinéa 2,
-un émolument complémentaire est dû selon le temps consacré, aux 80% du
-tarif "honoraires des bureaux d'études" prévu par le service des ponts et
-chaussées pour l'année en cours.
+un émolument complémentaire est dû selon le temps consacré, conformément
+à l’arrêté relatif au tarif horaire des émoluments.
 d) modification de
 plans
 
 Art. 71d81) 1Pour les modifications des plans, l’émolument est calculé selon le
-temps consacré, aux 80% du tarif "honoraires des bureaux d'études" prévu par
-le service des ponts et chaussées pour l'année en cours.
+temps consacré, conformément à l’arrêté relatif au tarif horaire des
+émoluments.
 2
 
 Il en va de même des modifications des plans en cours de procédure et après
@@ -1185,9 +1186,8 @@ plus élevé que celui calculé conformément à la législation sur les
 constructions, c’est lui qui s’applique.
 2
 
-L’émolument est calculé selon le temps consacré, aux 80% du tarif
-"honoraires des bureaux d'études" prévu par le service des ponts et chaussées
-pour l'année en cours.
+L’émolument est calculé selon le temps consacré, conformément à l’arrêté
+relatif au tarif horaire des émoluments.
 2
 
 CHAPITRE 12
@@ -1197,6 +1197,19 @@ Participation
 Art. 72 Les participations du fonds sont octroyées en application de l'article
 41 LCAT par le Conseil d'Etat.
 
+81)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 22 novembre 2017 (FO
+2017 N° 47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet
+au 1er avril 2020
+82) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et
+modifié par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020
+83) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et
+modifié par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020
+
+16
+
+701.02
 Expropriation
 matérielle
 a) principe
@@ -1205,18 +1218,6 @@ Art. 72a84) 1Le fonds d’aménagement du territoire peut subventionner les
 dépenses imposées aux communes dans le cadre des procédures
 d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre a LCAT,
 lorsque:
-81)
-
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 22 novembre 2017
-(FO 2017 N° 47) avec effet au 1er janvier 2018
-82) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-83) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-84) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011 et
-modifié par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
-
-16
-
-701.02
 a) le canton a été dûment appelé en cause devant la commission;
 b) la demande ne concerne pas des parcelles pour lesquelles le canton avait
 exclu sa participation en cas d'expropriation matérielle.
@@ -1253,7 +1254,7 @@ foncier rural, en particulier ceux relatifs à l'accaparement de terres et au
 démantèlement de domaines entiers;
 b) le prix d'acquisition du bien-fonds n'excède pas huit fois la valeur de
 rendement établie selon la loi fédérale sur le droit foncier rural (LDFR) du 4
-octobre 1991.
+octobre 1991;
 c) le requérant engage ses propres ressources financières autant qu'on peut
 l'attendre de lui;
 d) abrogée.
@@ -1273,6 +1274,18 @@ l'emprunt
 Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
 loi fédérale sur le droit foncier rural, du 4 octobre 199187), jusqu'à concurrence
+84)
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011 et
+modifié par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+85) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1er janvier 2011
+86) Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
+avec effet au 1er janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
+87) RS 211.412.11
+
+17
+
+701.02
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1280,18 +1293,6 @@ règlement.
 Les emprunts, garantis par un droit de gage sous la forme d'hypothèque,
 seront amortis par des annuités équivalant au moins à la quinzième partie du
 capital primitif.
-
-85)
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
-avec effet au 1er janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
-87) RS 211.412.11
-86)
-
-17
-
-701.02
 Fin de l'aide
 
 Art. 75
@@ -1357,6 +1358,17 @@ notamment:
 a) de la capacité économique des communes et de la péréquation financière;
 b) de la superficie et de la population de la collectivité concernée par la
 mesure d'aménagement;
+88)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
+50) avec effet au 1er janvier 2011
+89) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+90) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1er janvier 2011
+91) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+
+18
+
+701.02
 c) de la politique cantonale en matière de développement territorial.
 d) modalités de
 versement de la
@@ -1365,18 +1377,6 @@ subvention
 Art. 78a92) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la sanction du Conseil d'Etat.
-88)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
-50) avec effet au 1er janvier 2011
-89) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-90) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-91) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-92) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-
-18
-
-701.02
 2
 
 Le Conseil d'Etat fixe les autres modalités du versement de la subvention et
@@ -1443,27 +1443,27 @@ Disposition transitoire à la modification du 30 mars 200996)
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
-
-Dispositions transitoires à la modification du 14 décembre 201697)
-Les articles 10a à 10i, 51a, 52b à 52g s’appliquent dès l’entrée en
-vigueur de l’adaptation des plans d’affectation cantonaux et communaux,
-1
-
-93)
+92)
 
 Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1er janvier 2011
+94) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
 95) RLN XVI 314
 96) FO 2009 N° 13
-97) FO 2016 N° 50 et FO 2017 N° 8
-94)
+93)
 
 19
 
 701.02
+
+Dispositions transitoires à la modification du 14 décembre 201697)
+Les articles 10a à 10i, 51a, 52b à 52g s’appliquent dès l’entrée en
+vigueur de l’adaptation des plans d’affectation cantonaux et communaux,
 découlant de la loi adaptant la législation cantonale à l'accord
 intercantonal harmonisant la terminologie dans le domaine des
 constructions (AIHC), du 6 novembre 201298).
+1
+
 2
 
 Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation
@@ -1522,20 +1522,22 @@ b) les zones de verdure ou les zones non constructibles prévues par un
 plan d'aménagement, ainsi que les forêts et les cours d'eau;
 c) une surface déjà prise en considération pour le calcul d'une densité,
 d'un indice d'utilisation du sol ou d'un taux d'occupation du sol.
+
+97)
+98)
+
+20
+
+FO 2016 N° 50 et FO 2017 N° 8
+Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
+effet au 1er janvier 2017
+
+701.02
 3
 
 Les zones non constructibles prévues par un plan spécial ou un plan de
 quartier lors d'un regroupement des constructions au sens des articles
 68 et 80 LCAT peuvent être prises en considération.
-
-98)
-
-20
-
-Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
-effet au 1er janvier 2017
-
-701.02
 
 Art. 14
 Taux d'occupation
@@ -1569,11 +1571,11 @@ Le volume apparent se mesure par rapport au terrain naturel.
 
 Schéma article 15, alinéa 3
 
-Art.16
-
 21
 
 701.02
+
+Art.16
 Indice d'utilisation
 du sol
 
@@ -1634,10 +1636,13 @@ Art. 20
 Champ
 d’application
 
+22
+
 Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
 habitables, ainsi qu'aux murs de soutènement.
-Art. 21
 
+701.02
+Art. 21
 Principes
 a) terrains inclinés
 et horizontaux
@@ -1661,9 +1666,6 @@ d'implantation, les gabarits ne s'appliquent pas dans la direction
 concernée.
 Art. 24
 
-22
-
-701.02
 d) croisement de
 gabarits
 
@@ -1725,6 +1727,10 @@ convention que concluent les propriétaires voisins (art. 11a LCAT).
 
 Si l'alignement n'existe que du côté où doit être construit le bâtiment, le
 gabarit est attaché à un alignement fictif.
+
+23
+
+701.02
 4
 
 Si le bâtiment est prévu sur une place, l'autorité communale donnera un
@@ -1751,11 +1757,8 @@ toitures à la mansarde ou les retraits, à l'intersection des combles
 supérieurs avec la façade;
 – pour les bâtiments à toits plats, au dernier élément plein de la
 construction, y compris les parapets pleins.
-
-23
-
-701.02
 Art. 31
+
 Règles applicables
 en fonction de la
 hauteur de
@@ -1839,16 +1842,18 @@ En présence d'un plan d'alignement, les gabarits suivants s'appliquent:
 Hauteur de corniche
 - égale ou inférieure à 20 mètres ...........................
 - supérieure à 20 mètres ........................................
+2
+
+Le gabarit est attaché à l'alignement opposé.
+
+24
 
 Degré du
 gabarit
 45
 60
 
-2
-
-Le gabarit est attaché à l'alignement opposé.
-
+701.02
 Art. 34
 Réserve en faveur
 des plans
@@ -1880,9 +1885,6 @@ des gabarits) et en dérogation aux articles 31 et 33 (règles applicables
 en fonction de la hauteur de corniche).
 Art. 36
 
-24
-
-701.02
 Représentation sur
 les plans
 a) en plan
