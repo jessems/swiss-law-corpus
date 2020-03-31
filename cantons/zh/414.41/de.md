@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/124477/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Volksschule und der Berufsfachschulen. Sie beteiligt sich an der Weiterbildung f
 didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im
 Team und die Entwicklung der Persönlichkeit.
 
-1. 4. 16 - 92
+1. 4. 20 - 108
 
 1
 
@@ -131,7 +131,7 @@ a. vollendetes 30. Altersjahr,
 b. Bachelorabschluss auf Hochschulstufe oder gleichwertige Ausbildung oder für die Kindergartenstufe Zulassungsausweis gemäss § 6,
 c. Berufserfahrung,
 d. erfolgreich abgeschlossenes Aufnahmeverfahren.
-1. 4. 16 - 92
+1. 4. 20 - 108
 
 3
 
@@ -226,7 +226,7 @@ C. Ausbildungsgänge
 für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der die KinderBildungsrat legt die Studienfächer gemäss dem Lehrplan der Volks- gartenstufe
 schule fest.
 
-1. 4. 16 - 92
+1. 4. 20 - 108
 
 5
 
@@ -280,8 +280,8 @@ Lehrkräfte
 für die
 Sekundarstufe II
 
-§ 20.14 Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrkräfte der Mittelschulen nach § 5 a
-des Universitätsgesetzes vom 15. März 19987.
+§ 20.19 Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrpersonen der Maturitätsschulen nach
+§ 2 a des Universitätsgesetzes vom 15. März 19987.
 
 3. Teil: Weiterbildung
 Weiterbildung
@@ -333,7 +333,7 @@ an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai
 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 2
 
-1. 4. 16 - 92
+1. 4. 20 - 108
 
 7
 
@@ -358,5 +358,7 @@ seit 1. März 2016.
 seit 1. März 2016.
 18 Aufgehoben durch G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In
 Kraft seit 1. März 2016.
+19 Fassung gemäss Universitätsgesetz vom 2. September 2019 (OS 75, 122; ABl
+2018-06-15). In Kraft seit 1. April 2020.
 
 8
