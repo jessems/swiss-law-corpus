@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Ordonnance du 14 octobre 2015 sur les exigences applicables aux moteurs de bateaux dans les eaux suisses (Ordonnance sur les moteurs de bateaux, OMBat)"
 short: "OMBat"
 lang: "fr"
-version: "2017-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20171219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20171219-fr-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20200401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les exigences applicables aux moteurs de bateaux
 dans les eaux suisses
 (Ordonnance sur les moteurs de bateaux, OMBat)
-du 14 octobre 2015 (Etat le 19 décembre 2017)
+du 14 octobre 2015 (Etat le 1er avril 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 11, 12 et 56, al. 1, de la loi fédérale du 3 octobre 1975 sur la navigation
@@ -78,8 +78,9 @@ RS 747.201
 3
 
 4
-
 5
+
+6
 
 2
 
@@ -110,23 +111,15 @@ i.
 
 régime nominal: le régime auquel le moteur fournit la puissance nominale;
 
-j.
+j.4
 
-puissance nominale: puissance permanente en kilowatt (kW) pour un régime
-nominal selon la 1re partie de la norme «DIN 6271-3, 1991, HubkolbenVerbrennungsmotoren; Anforderungen; Leistungstoleranzen; Ergänzende
-Festlegungen zu DIN ISO 3046 Teil 14» du Deutsches Institut für Normung
-e. V (DIN), ou de la norme «ISO 3046-1, 2002 , Moteurs alternatifs à combustion interne – Performances – Partie 1: Déclaration de la puissance et de
-la consommation de carburant et d’huile de lubrification, et méthodes d’essai
-– Exigences supplémentaires pour les moteurs d’usage général5» de
-l’International Organisation for Standardization (ISO) et fournie, sur le
-banc d’essai, à l’extrémité du vilebrequin, sur un autre élément correspondant ou, dans le cas des moteurs hors-bord, sur l’arbre de l’hélice; lorsque la puissance maximale est supérieure à 110 % de la puissance permanente, celle-ci équivaut à la puissance nominale pour l’homologation
-concernant les gaz d’échappement;
-
-k.
-
-constructeur: toute personne physique ou morale qui construit un moteur, le
-développe ou le fait construire en le commercialisant sous son propre nom
-ou sa propre marque;
+puissance nominale: la puissance permanente en kilowatt (kW) pour un régime nominal. Pour les moteurs de bateaux utilisés à titre professionnel, elle
+est déterminée conformément à la norme «ISO 3046-1, 2002, Moteurs alternatifs à combustion interne – Performances – Partie 1: Déclaration de la
+puissance et de la consommation de carburant et d’huile de lubrification, et
+méthodes d’essai – Exigences supplémentaires pour les moteurs d’usage général»5 et, pour les moteurs de tous les autres bateaux, elle est déterminée
+conformément à la norme «SN EN ISO 8665, 2018, Petits navires – Moteurs
+marins de propulsion alternatifs à combustion interne – Mesurage et déclaration de la puissance»6. La puissance est mesurée à l’extrémité du vilebrequin, sur un autre élément correspondant ou, dans le cas des moteurs horsbord, sur l’arbre de l’hélice. Lorsque la puissance maximale est supérieure à
+110 % de la puissance permanente, celle-ci équivaut à la puissance nominale;
 
 Règlement (CE) no 715/2007 du Parlement européen et du Conseil du 20 juin 2007 relatif
 à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et
@@ -137,80 +130,80 @@ Règlement (CE) no 692/2008 de la Commission du 18 juillet 2008 portant applicat
 modification du règlement (CE) no 715/2007 du Parlement européen et du Conseil du
 20 juin 2007 relatif à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la réparation et l’entretien des véhicules, JO L 199 du 28.7.2008; modifié en dernier lieu par le
 règlement (UE) no 136/2014, JO L 43 du 13.2.2014, p. 12.
-Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8400 Winterthour,
 www.snv.ch.
-Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8400 Winterthour,
 www.snv.ch.
 
 O sur les moteurs de bateaux
 
-l.
-
 747.201.3
+
+k.
+
+constructeur: toute personne physique ou morale qui construit un moteur, le
+développe ou le fait construire en le commercialisant sous son propre nom
+ou sa propre marque;
+
+l.
 
 transport professionnel: le transport de personnes ou de marchandises qui
 remplit par analogie les conditions du transport professionnel conformément
-à l’art. 2, al. 1, let. b, de la loi du 20 mars 2009 sur le transport de voyageurs6 et à ses dispositions d’exécution;
+à l’art. 2, al. 1, let. b, de la loi du 20 mars 2009 sur le transport de voyageurs7 et à ses dispositions d’exécution;
 
 m. mise à disposition sur le marché: toute remise, payante ou non, d’un bateau
 de sport, neuf ou non, ou d’un composant en vue d’une distribution ou d’un
 usage en Suisse dans le cadre d’une activité commerciale;
 n.
 
-mise en circulation: la première mise à disposition d’un produit sur le marché conformément à la let. m.
+mise en circulation: la première mise à disposition d’un produit sur le marché conformément à la let. m;
+
+o.8 système de post-traitement des gaz d’échappement: tous les éléments de
+construction qui contribuent à ce que les émissions de gaz d’échappement
+respectent les valeurs limites requises; il s’agit notamment de systèmes de
+réduction des émissions de particules et d’oxyde d’azote;
+p.9 organisme de contrôle technique: un organisme de contrôle désigné selon le
+droit national ou le règlement (UE) 2016/162810 (règlement UE-NRMM) en
+tant que service technique pour effectuer des examens et des contrôles des
+moteurs à combustion sur mandat de l’autorité compétente.
 
 Section 2
 Mise sur le marché, mise à disposition sur le marché et mise
 en exploitation
-Art. 3
+Art. 311
 
 Certificats et autorisations
 
-1 Quiconque met sur le marché, met à disposition sur le marché ou met en exploita-
+1 Quiconque met en circulation, met à disposition sur le marché ou met en exploita-
 
-tion des moteurs en vue de leur utilisation sur des bateaux en Suisse doit être en
-mesure de présenter l’un des certificats suivants:
-a.
+tion en Suisse des moteurs servant à la propulsion des bateaux de plaisance et des
+bateaux de sport visés à l’art. 2, al. 1, let. a, ch. 14 et 15, de l’ordonnance du 8 novembre 1978 sur la navigation intérieure12, doit présenter pour lesdits moteurs une
 
-une déclaration de conformité telle que visée à l’art. 15, par. 1 à 4, de la directive 2013/53/UE7 pour les moteurs de propulsion des bateaux de plaisance et des bateaux de sport visés à l’art. 2, al. 1, let. a, ch. 14 et 15, de
-l’ordonnance du 8 novembre 1978 sur la navigation intérieure8;
-
-b.
-
-une homologation de type telle que visée au chap. 8a du règlement de visite
-des bateaux du Rhin du 18 mai 1994 (RVBR)9 pour les moteurs à allumage
-par compression de bateaux utilisés pour le transport professionnel et dont la
-puissance entre dans le champ d’application du chap. 8a RVBR.
-
-c.
-
-une déclaration de conformité telle que visée dans la directive 2013/53/UE
-pour les moteurs à allumage par compression de bateaux utilisés pour le
-transport professionnel et dont la puissance n’entre pas dans le champ
-d’application du chap. 8a RVBR.
-
-d.10 une déclaration de conformité telle que visée dans la directive 2013/353/UE
-pour les moteurs à allumage commandé de bateaux utilisés pour le transport
-professionnel.
-2 Les certificats énumérés à l’al. 1, let. a à d, sont également admissibles pour les
-moteurs des bateaux de l’armée, des corps des gardes-frontière, des autorités, de la
-
-6
 7
-
 8
 9
 10
 
+11
+12
+
 RS 745.1
-Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative
-aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la directive
-94/25/CE, JO L 354 du 28.12.2013, p. 90.
+Introduite par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Introduite par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Règlement (UE) 2016/1628 du Parlement européen et du Conseil du 14 septembre 2016
+relatif aux exigences concernant les limites d'émission pour les gaz polluants et les particules polluantes et la réception par type pour les moteurs à combustion interne destinés
+aux engins mobiles non routiers, modifiant les règlements (UE) no 1024/2012 et (UE)
+no 167/2013 et modifiant et abrogeant la directive 97/68/CE, JO L 252 du 16.9.2016,
+p. 53
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
 RS 747.201.1
-RS 747.224.131. Non publié dans le RO.
-Erratum publié le 19 déc. 2017 (RO 2017 7641).
 
 3
 
@@ -218,33 +211,147 @@ Erratum publié le 19 déc. 2017 (RO 2017 7641).
 
 Navigation
 
-police et des organisations de sauvetage ainsi que pour les moteurs des bateaux
-utilisés pour effectuer des travaux.
-Art. 4
+déclaration de conformité telle que visée à l’art. 15, par. 1 à 4, de la directive
+2013/53/UE13 ou une réception par type telle que visée à l’al. 2, let. c, d ou e.
+2 Quiconque met en circulation, met à disposition sur le marché ou met en exploita-
 
-Equivalence d’autres certificats
+tion en Suisse des moteurs destinés à des bateaux utilisés pour le transport professionnel, doit présenter un des certificats suivants:
+a.
+
+une déclaration de conformité sur la base de la directive 2013/53/UE pour
+les moteurs à allumage commandé et à allumage par compression dont la
+puissance nominale est inférieure à 19 kW;
+
+b.
+
+une déclaration de conformité sur la base de la directive 2013/53/UE pour
+les moteurs hors-bord à allumage commandé et à allumage par compression
+dont la puissance nominale est supérieure ou égale à 19 kW;
+
+c.
+
+une réception par type pour les moteurs de la catégorie IWP14 visés à l’art. 4,
+par. 1, ch. 5, du règlement UE-NRMM15, qui servent directement ou indirectement à la propulsion d’un bateau et dont la puissance nominale est supérieure ou égale à 19 kW;
+
+d.
+
+une réception par type pour les moteurs de la catégorie IWA16 visés à
+l’art. 4, par. 1, ch. 6, du règlement UE-NRMM, qui servent à l’entraînement
+de génératrices, dans la mesure où l’énergie électrique de celles-ci ne sert
+pas directement ou indirectement à la propulsion de bateaux, et dont la puissance nominale est supérieure ou égale à 19 kW;
+
+e.
+
+une réception par type pour les moteurs de la catégorie NRE17 visés à l’art.
+4, par. 1, ch. 1, let. b, du règlement UE-NRMM, qui servent directement ou
+indirectement à la propulsion d’un bateau ou à l’entraînement de génératrices, et dont la puissance nominale ne dépasse pas 560 kW.
+
+3 Les certificats énumérés aux al. 1 et 2 sont également admissibles pour les moteurs
+des bateaux de l’armée, des corps des gardes-frontière, des autorités, de la police et
+des organisations de sauvetage ainsi que pour les moteurs des bateaux utilisés pour
+effectuer des travaux.
+4 Si un bateau pour lequel une autorisation d’exploiter (permis de navigation) a déjà
+
+été octroyée est affecté à une nouvelle utilisation, il y a lieu de présenter, avant
+l’octroi d’une nouvelle autorisation d’exploiter, une déclaration de conformité ou
+une réception par type visée à l’al. 2 et correspondant à la nouvelle utilisation.
+
+13
+
+14
+15
+16
+17
+
+4
+
+Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative
+aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la directive
+94/25/CE, JO L 354 du 28.12.2013, p. 90
+IWP = Inland Waterway Propulsion; moteurs servant à la propulsion de bateaux utilisés
+pour le transport professionnel.
+Cf. note de bas de page relative à l’art. 2, let. p.
+IWA = Inland Waterway Auxiliary; moteurs montés sur des bateaux utilisés pour le
+transport professionnel servant à la propulsion de groupes auxiliaires.
+NRE = Nonroad Engines; moteurs industriels dont la puissance de référence est inférieure
+à 560 kW et qui sont utilisés en lieu et place des moteurs de la phase V de catégorie IWP
+ou IWA.
+
+O sur les moteurs de bateaux
+
+Art. 418
+
+747.201.3
+
+Équivalence d’autres certificats
 
 1 Les exigences visées à l’art. 3 sont considérées comme remplies si, pour un mo-
 
 teur, un des certificats suivants est présenté:
 a.
 
-une réception par type conformément à la directive 97/68/CE11;
+une réception par type conformément au règlement (CE) no 595/200919 ou
+au règlement CEE-ONU no 49, révision 620;
 
 b.
 
-une réception conformément au règlement (CE) no 595/200912;
+un certificat d’expertise de type concernant les gaz d’échappement conformément à l’annexe C du règlement de la navigation sur le lac de Constance
+du 17 mars 1976 (RNC)21 pour les moteurs de bateaux de sport ou de bateaux de plaisance, établi après le 1er janvier 1996;
 
 c.
 
-un certificat d’expertise de type concernant les gaz d’échappement conformément à l’annexe C de l’ordonnance du 17 mars 1976 concernant la navigation sur le lac de Constance13.
+un permis valable de poser le moteur sur un bateau de navigation intérieure,
+établi par un État membre de la Commission centrale pour la navigation du
+Rhin (CCR); le permis doit être octroyé par un organisme de contrôle technique tel que visé à l’art. 2, let. p, ou par une autorité sur la base d’une réception par type conformément au règlement UE-NRMM22;
+
+d.
+
+un permis de poser le moteur sur un bateau de navigation intérieure, établi
+par un service autorisé reconnu par la CCR; le permis doit être octroyé par
+un organisme de contrôle technique tel que visé à l’art. 2, let. p, ou par une
+autorité sur la base d’une réception par type conformément au règlement
+UE-NRMM;
+
+e.
+
+un rapport d’essai établi par un organisme de contrôle technique pour un
+moteur de catégorie NRE d’une puissance nominale supérieure à 560 kW,
+duquel il ressort que les valeurs spécifiques admissibles pour les polluants
+CO, HC et NOx ainsi que la masse et le nombre de particules pour les moteurs de la sous-catégorie NRE-v/c-6 conformément à l’annexe II, tableau II1 du règlement UE-NRMM.
 
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
 communication (DETEC) peut reconnaître des déclarations de conformité et des
-réceptions par type qui ont été établies d’après d’autres prescriptions si ces prescriptions limitent les émissions des gaz d’échappement autant ou davantage que les
-dispositions visées à l’al. 1 et à l’art. 3.
+réceptions par type établies selon d’autres prescriptions si ces prescriptions limitent
+les émissions des gaz d’échappement dans la même mesure ou d’une manière plus
+stricte que les dispositions énumérées à l’al. 1 et à l’art. 3.
+
+18
+19
+
+20
+
+21
+22
+
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif
+à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et
+l’entretien des véhicules, et modifiant le règlement (CE) no 715/2007 et la directive
+2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE, JO L
+188 du 18.7.2009, p. 1; version du JO L 47 du 18.2.2014, p. 1
+Ce document est téléchargeable gratuitement sur le site Internet de la Commission économique pour l’Europe de l’Organisation des Nations unies (UNECE), www.unece.org >
+Our work > Transport > Areas of Work > Vehicle Regulations > Agreement and Regulations > UN Regulations (1958 Agreement) > UN Regulations (Addenda to the 1958
+Agreement) > Regs 41-60 > 49
+RS 747.223.1
+Cf. note de bas de page relative à l’art. 2, let. p.
+
+5
+
+747.201.3
 Art. 5
+
+Navigation
 
 Modification de moteurs avec déclaration de conformité ou réception
 par type
@@ -255,38 +362,20 @@ l’objet d’une modification importante, il y a lieu d’effectuer une nouvell
 de la conformité.
 2 Avant de procéder à la modification d’un moteur bénéficiant d’une réception par
 
-type valable et si la modification influe ou peut influer sur les caractéristiques indiquées dans la réception par type, l’exploitant du moteur doit vérifier auprès de
-l’autorité qui a délivré la réception si cette dernière devient caduque de par la modification.
+type valable ou d’un certificat tel que visé à l’art. 4, al. 1, et si la modification influe
+ou peut influer sur les caractéristiques indiquées dans la réception par type,
+l’exploitant du moteur doit vérifier auprès de l’organisme de contrôle technique visé
+à l’art. 2, let. p, ou auprès de l’autorité qui a délivré la réception si la validité de cette
+dernière ou du certificat devient caduque de par la modification. Si l’organisme de
+contrôle technique ou l’autorité qui a délivré le document confirme la validité, il y a
+lieu de présenter cette confirmation à l’autorité compétente pour l’admission du
+bateau.23
 3 Si une nouvelle déclaration de conformité ou une nouvelle réception par type est
-
 nécessaire, l’exploitant du moteur en informe l’autorité compétente pour établir
 l’autorisation d’exploiter le bateau concerné et lui présente la nouvelle déclaration
 ou réception.
 
-11
-
-12
-
-13
-
-4
-
-Directive 97/68/CE du Parlement européen et du Conseil du 16 décembre 1997 sur le
-rapprochement des législations des États membres relatives aux mesures contre les émissions de gaz et de particules polluants provenant des moteurs à combustion interne destinés aux engins mobiles non routiers, JO L 59 du 27.2.1998, p. 1; modifiée en dernier lieu
-par la directive 2012/46/UE, JO L 353 du 21.12.2012, p. 80.
-Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif
-à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et
-l’entretien des véhicules, et modifiant le règlement (CE) no 715/2007 et la directive
-2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE,
-JO L 188 du 18.7.2009, p. 1, modifié en dernier lieu par le règlement UE no 133/2014, JO
-L 47 du 18.2.2014, p. 1.
-RS 747.223.1
-
-O sur les moteurs de bateaux
-
 Art. 6
-
-747.201.3
 
 Procédure et prescriptions de forme
 
@@ -324,8 +413,18 @@ prescriptions de la présente ordonnance dans des conditions normales d’utilis
 en dépit de l’influence de facteurs variables auxquels le moteur peut être soumis, tels
 que la chaleur, le froid, les départs à froid répétés et les vibrations.
 2 Aucun moteur ne doit comprendre des éléments de construction qui mettent en
-
 marche, règlent, ralentissent ou mettent hors service un dispositif important pour les
+23
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+
+O sur les moteurs de bateaux
+
+747.201.3
+
 émissions dans le but de réduire l’efficacité des prescriptions de la présente ordonnance.
 Art. 8
 
@@ -341,52 +440,145 @@ Limitation des émissions de particules
 
 1 Sur les bateaux utilisés pour le transport professionnel, l’émission de particules des
 
-moteurs à allumage par compression dont la puissance dépasse 37 kW doit être
-limitée par des moyens appropriés.
+moteurs à allumage par compression dont la puissance nominale dépasse 37 kW doit
+être limitée par des moyens appropriés. Il en va de même lorsqu’un bateau pour
+lequel une autorisation d’exploiter (permis de navigation) a déjà été établie doit
+nouvellement être affecté au transport professionnel.24
 2 Le nombre de particules solides d’un diamètre de 23 nm et plus ne doit pas dépas-
 
 ser 1×1012 par kWh.
 3 Les moyens considérés comme appropriés pour limiter les émissions de particules
 
 sont:
-
-5
-
-747.201.3
-
-Navigation
-
 a.
 
 les systèmes pour lesquels il est attesté, conformément au programme de
-l’UN/ECE relatif à la mesure des particules14 dans les cycles déterminants
+l’UN/ECE relatif à la mesure des particules25 dans les cycles déterminants
 pour les bateaux visés par la norme EN ISO 8178-4 «Moteurs alternatifs à
 combustion interne – Mesurage des émissions de gaz d’échappement – Partie 4: Cycles d’essai en régime permanent pour différentes applications des
-moteurs»15, que le nombre de particules solides défini à l’al. 2 n’est pas dépassé;
+moteurs»26, que le nombre de particules solides défini à l’al. 2 n’est pas dépassé;
 
 b.
 
-les systèmes de filtres à particules conformément à la liste des filtres à particules16 de l’Office fédéral de l’environnement;
+les systèmes de filtres à particules conformément à la liste des filtres à particules27 de l’Office fédéral de l’environnement;
 
 c.
 
 les filtres équivalents en ce qui concerne les émissions.
 
+3bis Pour les moteurs des catégories IWP et IWA dont la puissance nominale est
+
+supérieure ou égale à 300 kW, la preuve du respect des exigences de limitation des
+émissions de particules est considérée comme apportée lorsqu’une réception par
+24
+25
+
+26
+
+27
+
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Ce programme peut être consulté gratuitement sur le site Internet de l’United Nations
+Economic Commission for Europe (UN/ECE) sous www.unece.org > Our work > Transport > Areas of work > Working parties and documents >> Working party on pollution
+and energy (GRPE) > Informal groups > Particle measurement programme (PMP) > PMP
+previsous sessions > 22nd session
+Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+www.snv.ch
+La liste des filtres à particules peut être téléchargée gratuitement sous
+www.bafu.admin.ch > Thèmes > Air > Mesures > Trafic ferroviaire, navigation et aviation > Prescriptions sur les gaz d’échappement > Liste des filtres à particules
+
+7
+
+747.201.3
+
+Navigation
+
+type conforme au règlement UE-NRMM28 est présentée, dont il ressort que les
+exigences relatives au nombre de particules visé à l’annexe II, tableaux II–5 et II–6
+du règlement UE-NRMM, sont respectées.29
+3ter Pour les moteurs de la catégorie NRE, la preuve du respect des exigences de
+
+limitation des émissions de particules est considérée comme apportée lorsqu’une
+réception par type conforme au règlement UE-NRMM est présentée, dont il ressort
+que les exigences relatives au nombre de particules visé à l’annexe II, tableaux II–1
+du règlement UE-NRMM, sont respectées.30
 4 Si un nouveau moteur à allumage par compression dont la puissance dépasse
 
-37 kW est posé dans un bateau admis au transport professionnel et dont l’émission
-de particules dépasse le nombre visé à l’al. 2, l’autorité compétente vérifie si la pose
-d’un filtre à particules tel que visé à l’al. 3, let. b ou c, est réalisable techniquement
-et supportable économiquement. Le cas échéant, le dispositif de gaz d’échappement
-doit être pourvu d’un système de filtre à particules.
-Art. 10
+37 kW est posé dans un bateau admis au transport professionnel (remotorisation) et
+dont l’émission de particules dépasse le nombre visé à l’al. 2, il peut être renoncé à
+un système de réduction des émissions de particules, s’il ressort de l’examen de
+l’autorité compétente que la pose d’un tel système n’est pas réalisable techniquement ni supportable économiquement.31
+Art. 9bis 32
+
+Limitation des émissions d’oxyde d’azote
+
+1 Les émissions d’oxyde d’azote de moteurs montés sur des bateaux utilisés pour le
+
+transport professionnel ne doivent pas dépasser les valeurs-limites de la phase V
+visée à l’art. 18, par. 2, du règlement UE-NRMM33, soit:
+a.
+
+pour les moteurs de la catégorie IWP: les valeurs de l’annexe II, tableau II–
+5;
+
+b.
+
+pour les moteurs de la catégorie IWA: les valeurs de l’annexe II, tableau II–
+6;
+
+c.
+
+pour les moteurs de la catégorie NRE: les valeurs de l’annexe II, tableau II–
+1.
+
+2 Les valeurs-limites visées à l’al. 1 s’appliquent également lorsqu’un bateau pour
+
+lequel une autorisation d’exploiter (permis de navigation) a déjà été établie doit
+nouvellement être affecté au transport professionnel.
+3 Pour les moteurs des catégories IWP, IWA et NRE, la preuve du respect des exigences de limitation des émissions d’oxyde d’azote est considérée comme apportée
+lorsqu’une réception par type conforme au règlement UE-NRMM est présentée, dont
+il ressort que les valeurs-limites du règlement UE-NRMM sont respectées.
+4 Si un nouveau moteur à allumage par compression est posé dans un bateau admis
+
+au transport professionnel (remotorisation), il peut être renoncé au montage d’un
+28
+29
+30
+31
+32
+33
+
+8
+
+Cf. note de bas de page relative à l’art. 2, let. p.
+Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Cf. note de bas de page relative à l’art. 2, let. p.
+
+O sur les moteurs de bateaux
+
+747.201.3
+
+système de réduction des émissions d’oxyde d’azote s’il ressort de l’examen de
+l’autorité compétente que le montage n’est techniquement pas possible.
+Art. 1034
 
 Prescriptions de service et d’entretien
 
 Des instructions écrites de service et d’entretien, élaborées par le constructeur,
-doivent être disponibles pour chaque moteur et pour chaque système de réduction
-des émissions de particules. Elles doivent contenir un mode d’emploi et les instructions nécessaires pour garantir un fonctionnement approprié des systèmes de contrôle des émissions. Les intervalles entre les travaux d’entretien importants pour les
-gaz d’échappement y sont mentionnés, de même que l’ampleur de ces travaux.
+doivent être disponibles pour chaque moteur et pour chaque système de posttraitement des gaz d’échappement. Elles doivent contenir un mode d’emploi du
+moteur ou du système de post-traitement des gaz d’échappement et indiquer les
+mesures nécessaires pour garantir un fonctionnement approprié des systèmes de
+contrôle des émissions, les intervalles entre les travaux d’entretien importants pour
+les émissions, de même que l’ampleur de ces travaux.
 Art. 11
 
 Contrôle de la production
@@ -399,29 +591,6 @@ la réception par type.
 
 sitions sur lesquelles se fonde la déclaration de conformité ou la réception par type
 du moteur.
-
-14
-
-15
-
-16
-
-6
-
-Ce programme peut être consulté gratuitement sur le site Internet de l’United Nations
-Economic Commission for Europe (UN/ECE) sous www.unece.org > Our work > Transport > Areas of work > Working parties and documents >> Working party on pollution
-and energy (GRPE) > Informal groups > Particle measurement programme (PMP) > PMP
-previsous sessions > 22nd session
-Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
-www.snv.ch
-La liste des filtres à particules peut être téléchargée gratuitement sous
-www.bafu.admin.ch > Thèmes > Air > Mesures > Trafic ferroviaire, navigation et aviation > Prescriptions sur les gaz d’échappement > Liste des filtres à particules
-
-O sur les moteurs de bateaux
-
-747.201.3
-
 3 Le constructeur sis en Suisse ou l’importateur est tenu de présenter les moteurs
 
 soumis au contrôle de la production ainsi que tous les documents nécessaires. Il
@@ -429,7 +598,7 @@ prend en charge l’ensemble des coûts jusqu’à la fin du contrôle de la pro
 particulier ceux qui relèvent de l’examen technique, ainsi que les éventuelles dépenses administratives de l’OFT.
 Art. 12
 
-Echec au contrôle de la production
+Échec au contrôle de la production
 
 1 S’ils échouent au contrôle de la production, les moteurs ou la famille de moteurs
 
@@ -438,6 +607,17 @@ peuvent plus être mis sur le marché, mis à disposition sur le marché, mis en
 ni exploités dans le champ d’application de la présente ordonnance.
 2 L’OFT informe les autorités compétentes des constatations faites dans ce domaine.
 
+34
+
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+
+9
+
+747.201.3
+
+Navigation
+
 Section 4
 Entretien périodique et contrôle périodique subséquent des gaz
 d’échappement
@@ -445,9 +625,10 @@ Art. 13
 
 Généralités
 
-1 Les moteurs et les systèmes de filtres à particules de bateaux immatriculés doivent
+1 Les moteurs et les systèmes de post-traitement des gaz d’échappement de bateaux
 
-être entretenus à intervalles réguliers selon les indications des constructeurs.
+immatriculés doivent être entretenus à intervalles réguliers selon les indications des
+constructeurs.35
 2 Tous les moteurs des bateaux immatriculés subissent des contrôles périodiques
 
 subséquents des gaz d’échappement.
@@ -461,12 +642,10 @@ des gaz d’échappement
 
 Les moteurs équipés du système «Onboard-Diagnose II» ou d’un système d’aide au
 diagnostic qui le remplace sont exemptés du contrôle périodique subséquent des gaz
-d’échappement si tout dysfonctionnement du moteur et du système de traitement des
-gaz d’échappements est indiqué de manière claire et visible à l’opérateur et si
-l’information correspondante (dysfonctionnement avec indication de l’heure du
-constat) est enregistrée dans l’appareil et consultable. En cas de dysfonctionnement,
-l’opérateur est tenu de faire remettre en état le moteur dans un délai d’un mois
-auprès d’un atelier spécialisé agréé par le fabricant.
+d’échappement si tout dysfonctionnement du moteur et du système de posttraitement des gaz d’échappement est indiqué de manière claire et visible à
+l’opérateur et si l’information correspondante (dysfonctionnement avec indication de
+l’heure du constat) est enregistrée dans l’appareil et consultable.36 En cas de dysfonctionnement, l’opérateur est tenu de faire remettre en état le moteur dans un délai
+d’un mois auprès d’un atelier spécialisé agréé par le fabricant.
 Art. 15
 
 Contrôle périodique des systèmes de filtre à particules
@@ -476,12 +655,6 @@ Contrôle périodique des systèmes de filtre à particules
 ment à l’art. 9 doivent être soumis à intervalles réguliers à une mesure du nombre de
 particules. Les résultats des mesures ne doivent pas dépasser la valeur comparative
 de 2,5×105 particules/cm3.
-7
-
-747.201.3
-
-Navigation
-
 2 Si le nombre de particules mesurées dépasse la valeur comparative fixée à l’al. 1, il
 y a lieu de prendre des mesures propres à rétablir le fonctionnement réglementaire
 du système de réduction des émissions de particules conformément à l’art. 9, al. 3.
@@ -489,7 +662,23 @@ L’exploitation des moteurs concernés n’est pas admise avant la réalisation
 mesures.
 3 Les mesures de particules ne se font qu’à l’aide d’instruments mesureurs de nano-
 
-particules des moteurs à combustion. Ces instruments doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure17 et de ses
+particules des moteurs à combustion. Ces instruments doivent répondre aux exi-
+
+35
+36
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+
+O sur les moteurs de bateaux
+
+747.201.3
+
+gences de l’ordonnance du 15 février 2006 sur les instruments de mesure37 et de ses
 dispositions d’exécution édictées par le Département fédéral de justice et police.
 
 Section 5
@@ -498,22 +687,16 @@ Autres dispositions
 
 Art. 16
 
-Emoluments de l’OFT
+Émoluments de l’OFT
 
 L’OFT perçoit des émoluments pour le contrôle de la production et pour les travaux
 complémentaires y relatifs. Les émoluments sont fixés d’après l’ordonnance du
-25 novembre 1998 sur les émoluments de l’OFT18.
+25 novembre 1998 sur les émoluments de l’OFT38.
 Art. 17
 
 Dispositions pénales
 
 Est puni d’une amende conformément à l’art. 48 LNI quiconque:
-
-17
-18
-
-8
-
 a.
 
 intentionnellement ou par négligence:
@@ -532,11 +715,6 @@ b.
 
 modifie intentionnellement des moteurs homologués de manière qu’ils dépassent les valeurs admissibles pour les gaz d’échappement.
 
-RS 941.210
-RS 742.102
-
-O sur les moteurs de bateaux
-
 Section 6
 
 Dispositions finales
@@ -545,16 +723,27 @@ Art. 18
 
 Dispositions d’exécution
 
-747.201.3
-
 1 Le DETEC édicte les dispositions d’exécution de la présente ordonnance, notam-
 
 ment au sujet du déroulement et de la périodicité des contrôles subséquents des gaz
 d’échappement ainsi que des mesures du nombre de particules émises par les moteurs équipés de systèmes de filtres à particules. Dans des cas particuliers, il peut
 autoriser des dérogations à certaines dispositions, lorsque le but visé est sauvegardé.
-2 Il édicte des directives sur l’exécution des dispositions relatives à l’équipement en
 
-filtres à particules des nouveaux moteurs de bateaux utilisés pour le transport professionnel.
+37
+38
+
+RS 941.210
+RS 742.102
+
+11
+
+747.201.3
+
+Navigation
+
+2 Il édicte des directives sur l’exécution des dispositions relatives à l’équipement en
+systèmes de post-traitement des gaz d’échappement des nouveaux moteurs de bateaux utilisés pour le transport professionnel.39
+
 Art. 19
 
 Dispositions transitoires
@@ -571,7 +760,7 @@ de la réception par type soient remplies;
 b.
 
 qu’ils aient été admis comme effets de déménagement conformément à
-l’annexe 5 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses19;
+l’annexe 5 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses40;
 
 c.
 
@@ -579,20 +768,31 @@ que leur puissance soit inférieure ou égale à 3 kW, qu’ils aient été intr
 ou construits en Suisse avant le 1er juin 2007 et qu’il ne s’agisse pas de moteurs deux temps à allumage commandé.
 
 2 Les moteurs introduits ou construits en Suisse avant le 31 décembre 1994 peuvent
-
-continuer à être exploités. Font exception les moteurs deux temps à allumage commandé.20
+continuer à être exploités. Font exception les moteurs deux temps à allumage commandé.41
 3 Les moteurs pour lesquels la déclaration de conformité a été établie sur la base de
-la directive 94/25/CE21 et qui ont été mis sur le marché ou en service dans l’UE ou
+la directive 94/25/CE42 et qui ont été mis sur le marché ou en service dans l’UE ou
 en Suisse avant le 18 janvier 2017 peuvent être mis à disposition sur le marché ou
-mis en service au-delà de cette date en Suisse.22 Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurslimite de ladite directive concernant les gaz d’échappement des moteurs quatre
+mis en service au-delà de cette date en Suisse.43 Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurslimite de ladite directive concernant les gaz d’échappement des moteurs quatre
 temps à allumage commandé.
+4 Les moteurs hors-bord à allumage commandé d’une puissance égale ou inférieure à
 
-19
-20
-21
+15 kW, construits par une petite ou moyenne entreprise et pour lesquels la déclaration de conformité a été établie sur la base de la directive 94/25/CE peuvent être mis
+à disposition sur le marché ou mis en exploitation en Suisse jusqu’au 18 janvier
+2020. Sont exclus de la présente disposition les moteurs deux temps à allumage
+commandé qui ne respectent pas les valeurs-limite de ladite directive concernant les
+gaz d’échappement des moteurs quatre temps à allumage commandé.
 
-22
+39
+40
+41
+42
 
+43
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
 [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313,
 2008 301]
 Erratum du 26 janv. 2016 (RO 2016 381).
@@ -602,33 +802,83 @@ membres relatives aux bateaux de plaisance, JO L 164 du 30.6.1994, p. 15; modifi
 dernier lieu par la directive 2003/44/CE, JO L 214 du 26.8.2003, p. 18.
 Erratum du 31 déc. 2015 (RO 2015 6003).
 
-9
+O sur les moteurs de bateaux
+
+Art. 19a44
 
 747.201.3
 
-Navigation
+Dispositions transitoires relatives à la modification
+du 19 février 2020
 
-4 Les moteurs hors-bord à allumage commandé d’une puissance égale ou inférieure à
+1 Les moteurs et les systèmes de post-traitement des gaz d’échappement mis en
+exploitation conformément aux dispositions de la présente ordonnance avant l’entrée
+en vigueur de la modification du 1er avril 2020 peuvent continuer à être exploités
+s’ils répondent aux exigences en vigueur jusqu’à la modification.
+2 L’ancien droit s’applique aux moteurs montés sur des bateaux destinés à être
 
-15 kW, construits par une petite ou moyenne entreprise et pour lesquels la déclaration de conformité a été établie sur la base de la directive 94/25/CE peuvent être mis
-à disposition sur le marché ou mis en exploitation en Suisse jusqu’au 18 janvier
-2020. Sont exclus de la présente disposition les moteurs deux temps à allumage
-commandé qui ne respectent pas les valeurs-limite de ladite directive concernant les
-gaz d’échappement des moteurs quatre temps à allumage commandé.
+utilisés pour le transport professionnel et dont la quille a été posée avant l’entrée en
+vigueur de la modification du 1er avril 2020.
+3 Les moteurs pour lesquels une réception par type a été établie conformément à la
+
+directive 97/68/CE45, telle que visée au chap. 8bis du règlement de visite des bateaux
+du Rhin du 18 mai 1994 (RVBR)46 pour les moteurs à allumage par compression, ou
+à l’annexe C RNC du 17 mars 197647 et qui ont été mis en circulation dans l’UE
+avant l’entrée en vigueur de la modification du 1er avril 2020, peuvent être mis à
+disposition sur le marché ou mis en service en Suisse jusqu’au 31 mars 2022. Les
+dispositions de l’art. 9bis, al. 4, sur le post-équipement de systèmes de filtres à particules sont réservées.
+4 Les moteurs pour lesquels une réception par type a été établie conformément à la
+
+directive 97/68/CE, telle que visée au chap. 8bis RVBR pour les moteurs à allumage
+par compression ou à l’annexe C RNC et qui ont été mis en circulation en Suisse
+avant l’entrée en vigueur de la modification du 1er avril 2020, peuvent être mis à
+disposition sur le marché ou rester en service en Suisse. Les dispositions de l’art. 9,
+al. 4, sur le post-équipement de systèmes de filtres à particules sont réservées.
+5 Si, sur un moteur à allumage par compression posé dans un bateau admis au trans-
+
+port professionnel pour lequel une autorisation d’exploiter (permis de navigation) a
+déjà été établie, un dégât se produit et requiert un remplacement à court terme du
+moteur, il peut être renoncé provisoirement à la pose d’un système de filtre à particules si ce dernier ne peut pas être acquis en temps utile. Le système de filtre à
+particules doit être posé sur le bateau au cours de la prochaine période d’entretien,
+au plus tard toutefois un an après la mise en exploitation du nouveau moteur. Les
+dispositions de l’art. 9, al. 4, sur le post-équipement de systèmes de filtres à particules sont réservées.
+
+44
+45
+
+46
+47
+
+Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020
+(RO 2020 715).
+Directive 97/68/CE du Parlement européen et du Conseil du 16 décembre 1997 sur le
+rapprochement des législations des États membres relatives aux mesures contre les émissions de gaz et de particules polluantes provenant des moteurs à combustion interne destinés aux engins mobiles non routiers, JO L 59 du 27.2.1998, p. 1; abrogée par le Règlement (UE) 2016/1628 du Parlement européen et du Conseil du 14 septembre 2016 relatif
+aux exigences concernant les limites d’émission pour les gaz polluants et les particules
+polluantes et la réception par type pour les moteurs à combustion interne destinés aux engins mobiles non routiers, modifiant les règlements (UE) no 1024/2012 et (UE)
+no 167/2013 et modifiant et abrogeant la directive 97/68/CE, JO L 252 du 16.9.2016,
+p. 53.
+RS 747.224.131
+RS 747.223.1
+
+13
+
+747.201.3
 Art. 20
+
+Navigation
 
 Abrogation d’un autre acte
 
-L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses23 est abrogée.
+L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses48 est abrogée.
 Art. 21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 février 2016.
 
-23
+48
 
-10
+14
 
 [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313,
 2008 301]
