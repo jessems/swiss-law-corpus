@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/414.253.811-096.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.253.811-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -49,17 +49,13 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Vertiefungen
 
 <sup>2</sup> Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist erst nach bestandenem Assessment möglich.
 
-###### § 5 Anrechnung von Credits
+###### § 5 Anrechnung von ECTS-Credits
 
-<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
+<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits[^5] werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 
 <sup>2</sup> Die Studienleitung entscheidet über Ausnahmen.
 
-###### § 6[^1] Überzählige Credits aus Wahl- oder Wahlpflichtmodulen
-
-<sup>1</sup> Die Belegung von Wahlpflicht- und Wahlmodulen kann mengenmässig beschränkt werden.
-
-<sup>2</sup> Werden mehr Wahlpflicht- oder Wahlmodule als nötig belegt, so gelten als überzählige Module diejenigen mit der tiefsten Bewertung. Diese werden nicht für die Berechnung der Abschlussnote herangezogen.
+###### § 6[^6]
 
 ###### § 7 Wiederholung von Modulen
 
@@ -69,7 +65,7 @@ Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen
 
 ###### § 8 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Das Departement Wirtschaft, Management und Recht der ZHAW stützt sich dabei auf die Vorgaben des Berufsmaturitätsreglements des Kantons Zürich vom 8. September 2014[^5].[^1]
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Das Departement Wirtschaft, Management und Recht der ZHAW stützt sich dabei auf die Vorgaben des Berufsmaturitätsreglements des Kantons Zürich vom 8. September 2014[^7].[^1]
 
 <sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
@@ -83,11 +79,11 @@ Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewi
 
 <sup>1</sup> Die ersten zwei Semester im Vollzeitstudium und die ersten drei Semester im Teilzeitstudium bilden die Assessmentstufe.
 
-<sup>2</sup> Die Assessmentstufe umfasst 60 Credits.
+<sup>2</sup> Die Assessmentstufe umfasst 60 ECTS-Credits[^5].
 
 ###### § 11 Modulgruppe
 
-<sup>1</sup> Die Assessmentstufe bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach Credits gewichtet.
+<sup>1</sup> Die Assessmentstufe bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach ECTS-Credits[^5] gewichtet.
 
 <sup>2</sup> Nicht bestandene Module der Assessmentstufe können nur nach Nichtbestehen des gesamten Assessments wiederholt werden.
 
@@ -106,9 +102,9 @@ Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewi
 - c. 240 ECTS-Notenpunkte erreicht wurden,
 - d. höchstens 12 Minus-ECTS-Notenpunkte erreicht wurden.
 
-<sup>2</sup> ECTS-Notenpunkte errechnen sich aus der Modulnote multipliziert mit der Anzahl Credits des Moduls.
+<sup>2</sup> ECTS-Notenpunkte errechnen sich aus der Modulnote multipliziert mit der Anzahl ECTS-Credits[^5] des Moduls.
 
-<sup>3</sup> Minus-ECTS-Notenpunkte errechnen sich aus der Differenz zwischen einer ungenügenden Note und der Note 4,0, multipliziert mit der Anzahl Credits des Moduls.
+<sup>3</sup> Minus-ECTS-Notenpunkte errechnen sich aus der Differenz zwischen einer ungenügenden Note und der Note 4,0, multipliziert mit der Anzahl ECTS-Credits[^5] des Moduls.
 
 # D. Hauptstudium
 
@@ -118,7 +114,7 @@ Der Beginn des Hauptstudiums in einer Vertiefung setzt das Bestehen des Assessme
 
 ###### § 15[^1] Modulgruppe
 
-<sup>1</sup> Das Hauptstudium bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach Credits gewichtet.
+<sup>1</sup> Das Hauptstudium bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach ECTS-Credits[^5] gewichtet.
 
 <sup>2</sup> Nicht bestandene Module des Hauptstudiums können nur nach Nichtbestehen des gesamten Hauptstudiums wiederholt werden.
 
@@ -149,17 +145,13 @@ Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäs
 
 <sup>4</sup> Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 
-###### § 19 Bachelorarbeit – a. Beginn
+###### § 19 Bachelorarbeit
 
 <sup>1</sup> Mit der Bachelorarbeit kann im Vollzeitstudium nach dem dritten Semester des Hauptstudiums, im Teilzeitstudium nach dem vierten Semester des Hauptstudiums begonnen werden.
 
 <sup>2</sup> Die Studienleitung kann Ausnahmen bewilligen.
 
-###### § 20 b. Nachbesserung
-
-<sup>1</sup> Eine ungenügende Bachelorarbeit kann einmal nachgebessert werden, wenn die Note nicht unter 3,5 liegt.
-
-<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
+###### § 20[^6]
 
 # F. Studienabschluss und Bachelordiplom
 
@@ -169,19 +161,30 @@ Das Bachelordiplom wird erteilt, wenn
 
 - a. das Assessment und das Hauptstudium bestanden sind,
 - b. die Bachelorarbeit bestanden ist,
-- c. mindestens 60 Credits im Hauptstudium an der ZHAW in einem Studiengang des Departements Wirtschaft, Management und Recht erreicht wurden.
+- c. mindestens 60 ECTS-Credits[^5] im Hauptstudium an der ZHAW in einem Studiengang des Departements Wirtschaft, Management und Recht erreicht wurden.
 
-###### § 22 Abschlussnote
+###### § 22[^5] Abschlussnote
 
-Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- und Wahlpflichtmodule im Assessment und im Hauptstudium zusammen. Die Modulnoten werden nach Credits gewichtet.
+Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- und der promotionsrelevanten Wahlpflichtmodule im Assessment und im Hauptstudium zusammen. Die Modulnoten werden nach ECTS-Credits gewichtet.
+
+###### § 22a[^8] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Die Studienleitung regelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 ###### § 23 Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 - a. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in [Vertiefungsrichtung],
-- b. [^6] Bachelor of Science ZFH in International Management,
-- c. [^7] Bachelor of Science ZFH in Wirtschaftsinformatik,
+- b. [^9] Bachelor of Science ZFH in International Management,
+- c. [^10] Bachelor of Science ZFH in Wirtschaftsinformatik,
 - d. Bachelor of Science ZFH in Wirtschaftsrecht.
 
 # G. Schlussbestimmungen
@@ -214,39 +217,39 @@ Studierende, die ihr Studium vor dem Herbstsemester 2009/ 2010 aufgenommen haben
 
 <sup>3</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# I. Übergangsbestimmungen zur Änderung vom 12. Juli 2011[^7]
+# I. Übergangsbestimmungen zur Änderung vom 12. Juli 2011[^10]
 
-###### § 28[^7] Allgemein
+###### § 28[^10] Allgemein
 
 Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in Business Information Technology begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 29[^7] Studierende im Assessment
+###### § 29[^10] Studierende im Assessment
 
 <sup>1</sup> Studierende, die das Assessment im Studiengang Betriebsökonomie mit Vertiefung in Business Information Technology nicht bestanden haben, wiederholen das Assessment im Studiengang Wirtschaftsinformatik.
 
 <sup>2</sup> Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
 
-###### § 30[^7] Studierende im Hauptstudium
+###### § 30[^10] Studierende im Hauptstudium
 
 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in Business Information Technology schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in Business Information Technology» ab.
 
-# J. Übergangsbestimmungen zur Änderung vom 3. November 2016[^6]
+# J. Übergangsbestimmungen zur Änderung vom 3. November 2016[^9]
 
-###### § 31[^6] Allgemein
+###### § 31[^9] Allgemein
 
 Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in International Management begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 32[^6] Studierende im Assessment
+###### § 32[^9] Studierende im Assessment
 
 <sup>1</sup> Studierende, die das Assessment im Studiengang Betriebsökonomie mit Vertiefung in International Management nicht bestanden haben, wiederholen das Assessment im Studiengang International Management.
 
 <sup>2</sup> Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
 
-###### § 33[^6] Studierende im Hauptstudium
+###### § 33[^9] Studierende im Hauptstudium
 
 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in International Management schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in International Management» ab.
 
-# Anhang[^6] zur Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^9] zur Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -268,7 +271,10 @@ www.zhaw.ch ) eingesehen werden.
 [^2]: OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
 [^3]: LS 414.252.3.
 [^4]: Aufgehoben durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^5]: LS 413.326.
-[^6]: Eingefügt durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^7]: Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
-[^8]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
+[^5]: Fassung gemäss B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^6]: Aufgehoben durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^7]: LS 413.326.
+[^8]: Eingefügt durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^9]: Eingefügt durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^10]: Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
+[^11]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
