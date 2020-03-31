@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.111"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/1622/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/2829/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die politischen Rechte
 
 (VGPR)
 
-Vom 25.11.1992 (Stand 01.01.2013)
+Vom 25.11.1992 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -237,6 +237,8 @@ beschliesst:
 
 <sup>2</sup> Die Anmeldung muss den Familien- und Vornamen, das Geburtsjahr, den Heimatort und bei Gemeindewahlen die Strasse und Hausnummer, bei den übrigen Wahlen den Wohnort der Vorgeschlagenen enthalten. Ferner ist die Partei oder die Gruppierung, welche einen Kandidaten vorschlägt, anzugeben.
 
+<sup>3</sup> Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten müssen einen Lebenslauf, einen Privatauszug aus dem Strafregister und eine Kopie des Anwaltspatents einreichen. \*
+
 ###### § 21c \* Gestaltung
 
 <sup>1</sup> Die Namen der angemeldeten Kandidaten sind mit den weiteren Angaben gemäss § 21b Abs. 2 und gegebenenfalls dem Vermerk «bisher» nach Anzahl Amtsjahren absteigend auf einem neutralen Informationsblatt aufzuführen. Bei gleicher Anzahl Amtsjahre und bei neu kandidierenden Personen entscheidet über die Reihenfolge jeweils das Alphabet.
@@ -382,6 +384,14 @@ beschliesst:
 <sup>1</sup> Die Wahlannahmeerklärung ist zusammen mit dem Wählbarkeitsausweis der Staatskanzlei einzureichen. \*
 
 <sup>2</sup> Die Beibringung eines Wählbarkeitsausweises ist nicht erforderlich bei Wiederwahlen oder wenn der Gewählte ein anderes öffentliches Amt bekleidet.
+
+###### § 37a \* Rücktritt während der Amtsdauer
+
+<sup>1</sup> Das Gesuch um Rücktritt während der Amtsdauer gemäss § 36 Abs. 1 GPR haben einzureichen:
+
+- a) Richterinnen und Richter bei der Justizleitung;
+- b) Schulrätinnen und Schulräte der Bezirke beim Departement Bildung, Kultur und Sport;
+- c) Mitglieder der vom Volk gewählten Behörden auf kommunaler Ebene beim Departement Volkswirtschaft und Inneres.
 
 ###### § 38 Ersatzwahl
 
@@ -559,6 +569,8 @@ Bd. 14 S. 191
 | 28.09.2011 | 01.01.2012 | § 34 Abs. 4 | aufgehoben | 2011/6-14 |
 | 28.09.2011 | 01.01.2012 | § 37 Abs. 1 | geändert | 2011/6-14 |
 | 30.05.2012 | 01.01.2013 | § 1 Abs. 1, lit. a) | geändert | 2012/6-07 |
+| 26.06.2019 | 01.04.2020 | § 21b Abs. 3 | eingefügt | 2020/1-02 |
+| 26.06.2019 | 01.04.2020 | § 37a | eingefügt | 2020/1-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -596,6 +608,7 @@ Bd. 14 S. 191
 | § 21b | 12.11.1997 | 01.01.1998 | eingefügt | 1997 S. 378 |
 | § 21b Abs. 1 | 17.05.2000 | 01.07.2000 | geändert | 2000 S. 91 |
 | § 21b Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 21b Abs. 3 | 26.06.2019 | 01.04.2020 | eingefügt | 2020/1-02 |
 | § 21c | 17.05.2000 | 01.07.2000 | totalrevidiert | 2000 S. 91 |
 | § 21d | 17.05.2000 | 01.07.2000 | totalrevidiert | 2000 S. 91 |
 | § 21e | 17.05.2000 | 01.07.2000 | aufgehoben | 2000 S. 91 |
@@ -630,6 +643,7 @@ Bd. 14 S. 191
 | § 35 | 17.05.2000 | 01.07.2000 | aufgehoben | 2000 S. 91 |
 | § 36 | 19.11.2008 | 01.01.2009 | aufgehoben | 2008 S. 520 |
 | § 37 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 37a | 26.06.2019 | 01.04.2020 | eingefügt | 2020/1-02 |
 | § 39 Abs. 3, lit. g) | 17.05.2000 | 01.07.2000 | eingefügt | 2000 S. 91 |
 | § 40 | 17.05.2000 | 01.07.2000 | totalrevidiert | 2000 S. 91 |
 | § 41 | 12.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 378 |
