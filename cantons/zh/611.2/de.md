@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/132230/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 1
 
@@ -154,7 +154,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 3
 
@@ -245,7 +245,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 5
 
@@ -328,7 +328,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 7
 
@@ -413,7 +413,7 @@ für Leasing
 rend, jene für Finanzierungsleasing als einmalig behandelt.14
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 9
 
@@ -501,7 +501,7 @@ durch Verfügung der zuständigen Stelle oder durch Unterzeichnung Ausgabenbewil
 des Rechnungsbelegs durch die berechtigte Person bewilligt.
 2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 11
 
@@ -597,7 +597,7 @@ ist oder
 c. dem Kanton Liegenschaften zukommen.
 3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 13
 
@@ -679,7 +679,9 @@ Kraft seit 1. August 2017.
 Kraft seit 1. April 2018.
 20 Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft
 seit 1. Januar 2019 (ABl 2019-02-01).
-1. 4. 19 - 104
+21 Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft
+seit 1. April 2020.
+1. 4. 20 - 108
 
 15
 
@@ -801,7 +803,7 @@ Mittelschulgesetz
 – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit
 anderen Kantonen
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 § 34
 
@@ -904,9 +906,9 @@ LS 722.1
 
 SR 742.101
 
-LS 832.01
+LS 832.0121
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 Opernhausgesetz
 – Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
@@ -948,10 +950,10 @@ Art. 19
 
 Art. 57
 
-§ 14 Abs. 2
+§ 14 Abs. 1
 
-§ 18 Abs. 4
-§ 18 a Abs. 6
+§ 15 Abs. 1
+§ 27 Abs. 1
 
 19
 
