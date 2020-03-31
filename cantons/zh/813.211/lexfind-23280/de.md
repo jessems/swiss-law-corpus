@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.211"
 title: "Wohnsitzprüfungsverordnung"
 lang: "de"
-version: "2017-12-01"
-source: "https://zh.odat.ch/cc/813.211-099.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/813.211-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23280"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,8 +22,8 @@ Der Kanton betreibt eine Datenbank, mit der folgende öffentliche Organe die Woh
 
 - a. die Gesundheitsdirektion
   - 1. für die Prüfung der Pflicht des Kantons zur Beteiligung an den Behandlungskosten gemäss der Sozialversicherungsgesetzgebung des Bundes,
-  - 2. für die Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 5 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 13. Juni 1999[^4],
-- b. die Registerstelle gemäss § 2 des Krebsregistergesetzes vom 28. September 2015[^5] für die Prüfung und Ergänzung der im Krebsregister zu registrierenden Personalien von Personen, bei denen eine Krebserkrankung diagnostiziert wurde.
+  - 2. [^4] für die Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 2 Abs. 1 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 29. April 2019[^5],
+- b. die Registerstelle gemäss § 2 des Krebsregistergesetzes vom 28. September 2015[^6] für die Prüfung und Ergänzung der im Krebsregister zu registrierenden Personalien von Personen, bei denen eine Krebserkrankung diagnostiziert wurde.
 
 ###### § 2 Datenbekanntgabe der Gemeinden
 
@@ -68,5 +68,6 @@ Die Gesundheitsdirektion trägt die Kosten der für die Datenlieferung nach § 2
 [^1]: OS 69, 187; Begründung siehe ABl 2014-02-14.
 [^2]: Inkrafttreten: 1. Mai 2014.
 [^3]: Fassung gemäss RRB vom 6. September 2017 (OS 72, 519; ABl 2017-09-15). In Kraft seit 1. Dezember 2017.
-[^4]: LS 832.01.
-[^5]: LS 818.41.
+[^4]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 225; ABl 2020-04-03). In Kraft seit 1. April 2020.
+[^5]: LS 832.01.
+[^6]: LS 818.41.
