@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.253.311-104.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.253.311-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -45,11 +45,11 @@ Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, d
   - Gebäudesysteme,
   - Services und Events,
   - Workplace,
-- d. Lebensmitteltechnologie
-  - Lebensmitteltechnologie,
-  - Getränketechnologie,
-  - Ernährung,
-- e. [^5] Umweltingenieurwesen
+- d. [^5] Lebensmitteltechnologie
+  - Food Safety and Quality,
+  - Food Management and Sustainability,
+  - Food Processing and Automation,
+- e. [^6] Umweltingenieurwesen
   - Umweltsysteme und Nachhaltige Entwicklung,
   - Biologische Landwirtschaft und Hortikultur,
   - Erneuerbare Energien und Ökotechnologien,
@@ -68,7 +68,7 @@ An der ZHAW oder andernorts erworbene Credits können höchstens zehn Jahre ab d
 
 Für nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter werden Aufnahmeprüfungen durchgeführt. Die Einzelheiten sind im Anhang geregelt.
 
-###### § 6[^6]
+###### § 6[^7]
 
 # C. Eintritt ins dritte Semester
 
@@ -84,15 +84,13 @@ Für nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter 
 
 <sup>1</sup> In mündlichen Modulprüfungen sowie bei Bachelorarbeiten werden zusätzlich zu den prüfenden Dozierenden Expertinnen und Experten beigezogen.
 
-<sup>2</sup> Die Experten und Expertinnen werden auf Antrag der Studiengangleitung durch die Studienleitung ernannt.
+<sup>2</sup> Die Expertinnen und Experten werden auf Antrag der Studiengangleitung durch die Studienleitung ernannt.[^5]
 
-###### § 9 b. Mündliche Prüfungen
+###### § 9[^5] b. Mündliche Prüfungen
 
-<sup>1</sup> Die Experten und Expertinnen führen bei mündlichen Prüfungen ein Protokoll.
+<sup>1</sup> Die Benotung erfolgt einvernehmlich zwischen der Expertin oder dem Experten und der prüfenden Dozentin oder dem prüfenden Dozenten. Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
 
-<sup>2</sup> Die Benotung erfolgt einvernehmlich zwischen dem Experten oder der Expertin und der prüfenden Dozentin oder dem prüfenden Dozenten. Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
-
-<sup>3</sup> Der Experte oder die Expertin kann bei der Studienleitung ein Gesuch um Korrektur der Note einreichen. Die Studienleitung entscheidet in Absprache mit der Studiengangleitung und dem prüfenden Dozenten oder der prüfenden Dozentin.
+<sup>2</sup> Die Expertin oder der Experte kann bei der Studienleitung ein Gesuch um Korrektur der Note einreichen. Die Studienleitung entscheidet in Absprache mit der Studiengangleitung und der prüfenden Dozentin oder dem prüfenden Dozenten.
 
 ###### § 10 Bachelorarbeit – a. Allgemein
 
@@ -118,11 +116,16 @@ Ein Modul ist bestanden, wenn
 - b. keine Kursnote unter 2,5 liegt und
 - c. alle Kurse, die nicht benotet werden, bestanden sind.
 
-###### § 14 Überzählige Module
+###### § 14[^5] Überzählige Credits aus Wahlpflichtmodulen
 
-<sup>1</sup> Überzählige Module oder Credits werden nicht berücksichtigt.
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
-<sup>2</sup> Massgebend sind die zuerst absolvierten Module. Bei Modulen, die im gleichen Semester abgelegt wurden, fallen jene mit den tieferen Noten als überzählig weg.
+<sup>2</sup> Die Studienleitung regelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 ###### § 15 Wiederholung von Leistungsnachweisen in Modulen
 
@@ -147,9 +150,9 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 Credits erworben oder anerkannt wurden.
 
-###### § 18 Abschlussnote
+###### § 18[^5] Abschlussnote
 
-Die Abschlussnote setzt sich aus den Modulnoten aller im Studium bewerteten Pflicht- und Wahlpflichtmodule zusammen. Die Modulnoten werden nach Credits gewichtet.
+Die Abschlussnote setzt sich aus den Noten aller promotionsrelevanten Module zusammen. Die Modulnoten werden nach Credits gewichtet.
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -165,29 +168,35 @@ Die Abschlussnote setzt sich aus den Modulnoten aller im Studium bewerteten Pfli
 
 <sup>2</sup> Studierende im Vollzeitstudium, die bis Ende Frühjahrssemester 2013 und Studierende im Teilzeitstudium, die bis Ende Frühjahrssemester 2016 ihr Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# H. Übergangsbestimmung zur Änderung vom 26. März 2015[^7]
+# H. Übergangsbestimmung zur Änderung vom 26. März 2015[^8]
 
-###### § 21[^7] Studiengang Umweltingenieurwesen
+###### § 21[^8] Studiengang Umweltingenieurwesen
 
 Studierende, die ihr Studium vor dem Herbstsemester 2015/ 2016 aufgenommen und dieses bis Ende Frühlingssemester 2017 beendet haben, schliessen mit den Vertiefungstiteln gemäss der vor der Änderung vom 26. März 2015 geltenden Regelung ab.
 
-# I. Übergangsbestimmung zur Änderung vom 10. Mai 2016[^8]
+# I. Übergangsbestimmung zur Änderung vom 10. Mai 2016[^9]
 
-###### § 22[^8] Studiengang Umweltingenieurwesen
+###### § 22[^9] Studiengang Umweltingenieurwesen
 
 Für Studierende, die ihr Studium vor dem Herbstsemester 2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
 
-# J. Übergangsbestimmungen zur Änderung vom 23. August 2018[^9]
+# J. Übergangsbestimmungen zur Änderung vom 23. August 2018[^10]
 
-###### § 23 Studiengang Facility Management
-
-<sup>9</sup>
+###### § 23[^10] Studiengang Facility Management
 
 <sup>1</sup> Studierende im Vollzeitstudium, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, und Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2017/2018 aufgenommen haben und dieses bis Ende Frühlingssemester 2021 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 23. August 2018 geltenden Regelung ab.
 
 <sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium per Herbstsemester 2017/2018 oder 2018/2019 aufgenommen haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 23. August 2018 geltenden Regelung ab.
 
-# Anhänge[^10] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
+# K. Übergangsbestimmungen zur Änderung vom 22. August 2019[^11]
+
+###### § 24[^11] Studiengang Lebensmitteltechnologie
+
+<sup>1</sup> Studierende im Vollzeitstudium, die ihr Studium vor dem Herbstsemester 2020/2021 aufgenommen haben, und Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2018/2019 aufgenommen und dieses bis Ende Frühlingssemester 2022 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierende, die im Herbstsemester 2022/2023 lediglich noch die Bachelorarbeit bestehen müssen. Diese Studierenden schliessen erst dann, wenn sie das Studium per Ende Herbstsemester 2022/2023 nicht beendet haben, mit den Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung ab.
+
+<sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium per Herbstsemester 2018/2019 oder 2019/2020 aufgenommen haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung ab.
+
+# Anhänge[^12] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Die Anhänge zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
 
@@ -207,10 +216,12 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: LS 414.252.3.
 [^3]: Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
 [^4]: Fassung gemäss B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^5]: Fassung gemäss B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
-[^6]: Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^7]: Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
-[^8]: Eingefügt durch B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
-[^9]: Eingefügt durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^10]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
-[^11]: Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
+[^5]: Fassung gemäss B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^6]: Fassung gemäss B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
+[^7]: Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^8]: Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
+[^9]: Eingefügt durch B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
+[^10]: Eingefügt durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^11]: Eingefügt durch B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^12]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^13]: Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
