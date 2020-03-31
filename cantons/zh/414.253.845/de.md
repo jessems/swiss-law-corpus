@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/134080/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ B. Zulassung zum Studium
 § 5.6 1 Zum Studium zugelassen werden können Bewerberinnen Vorausund Bewerber mit einem Bachelorabschluss von mindestens 180 ECTS- setzungen
 Credits:
 a. in Wirtschaftsrecht oder in einem gleichwertigen rechts- und wirtschaftswissenschaftlichen Studiengang,
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 1
 
@@ -71,9 +71,9 @@ Abweisung an
 einer anderen
 Hochschule
 
-§ 6 a.4 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
-wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
-bei der Studienleitung.
+§ 6 a.9 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei
+der Studiengangleitung.
 
 C. Module
 Modulkategorien
@@ -113,9 +113,9 @@ weise oder Module, die mit Noten zwischen 3,5 und 3,99 bewertet wurden, eine Nac
 3 Die Studiengangleitung entscheidet über Art, Umfang, Form und
 Zeitpunkt der Nachbesserung.
 4 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
-§ 13.6 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
-Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt von Modulen
-Termine und Modalitäten fest.
+§ 13.9 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
+Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung von Modulen
+legt Termine und Modalitäten fest.
 § 14. Mit der Masterarbeit kann begonnen werden, wenn 50 ECTS- Masterarbeit
 Credits6 erreicht sind.
 
@@ -126,7 +126,7 @@ ZFH in Management and Law» abgeschlossen.
 a.6 alle erforderlichen Pflichtmodule bestanden und
 b. 90 ECTS-Credits6 erreicht sind.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 Abschluss des
 Studiums
@@ -134,13 +134,25 @@ Studiums
 3
 
 414.253.845
-Abschlussnote
 
 Masterstudiengang Management and Law – ZHAW
 
-§ 17. Die Abschlussnote errechnet sich aus dem Durchschnitt
-sämtlicher Modulnoten. Die Modulnoten werden nach ECTS-Credits6
-gewichtet.
+Abschlussnote
+
+§ 17.9 Die Abschlussnote errechnet sich aus dem Durchschnitt der
+Noten der promotionsrelevanten Module. Die Modulnoten werden nach
+ECTS-Credits gewichtet.
+
+Überzählige
+ECTS-Credits
+aus Wahlpflichtmodulen
+
+§ 18.8 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+2 Die Studiengangleitung regelt,
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 1
 
@@ -155,6 +167,10 @@ seit 1. Februar 2018.
 seit 1. Februar 2019.
 7 Aufgehoben durch B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
+8 Eingefügt durch B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
+9 Fassung gemäss B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
 
 4
 
@@ -175,6 +191,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 5
