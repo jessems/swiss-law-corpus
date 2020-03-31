@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184881/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 545a
 Studien- und Prüfungsordnung
 der Wirtschaftswissenschaftlichen Fakultät der
 Universität Luzern
-vom 24. Januar 2018 (Stand 1. Januar 2019)
+vom 24. Januar 2018 (Stand 1. April 2020)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -229,8 +229,9 @@ Nr. 545a
 Innerhalb des Wahlpflichtbereichs sind Lehrveranstaltungen des gesamten Masterangebots der Fakultät wählbar. *
 3
 
-Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen drei Spezialisierungen zur Verfügung: «Politische Ökonomie» («Political Economics»), «Marktorientiertes Management» («Market-oriented Management») sowie «Gesundheitsökonomie
-und -management» («Health Economics and Management»). *
+Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen vier Spezialisierungen zur Verfügung: «Political Economics» («Politische Ökonomie»), «Marketoriented Management» («Marktorientierte Unternehmensführung»), «Health Economics
+and Management» («Gesundheitsökonomie und -management») und «Applied Data
+Science». *
 4
 
 Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der
@@ -408,20 +409,22 @@ Im Bachelorstudium können insgesamt maximal 90 Credits angerechnet werden, im
 Masterstudium maximal 45 Credits.
 5
 
-Leistungen, die bereits für einen Studienabschluss angerechnet worden sind, können
-nicht für einen weiteren Studienabschluss angerechnet werden.
+Bereits für einen Studienabschluss angerechnete Leistungen können nur angerechnet
+werden, wenn sie vom Inhalt und vom Umfang her den angebotenen Pflichtveranstaltungen entsprechen. Bei der Anrechnung wird die Herkunft der Leistung entsprechend gekennzeichnet. Im Wahlpflicht- und im Wahlbereich ist eine Anrechnung von Leistungen
+aus einem bereits erworbenen Studienabschluss nicht möglich. *
 6
 
 Im Falle inhaltlicher Äquivalenz werden im Pflichtbereich auch Fehlversuche bei der
 Anrechnung berücksichtigt.
-7
-
-Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb zum
-Zeitpunkt der Anrechnung nicht mehr als acht Jahre zurückliegt. *
 
 8
 
 Nr. 545a
+
+7
+
+Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb zum
+Zeitpunkt der Anrechnung nicht mehr als acht Jahre zurückliegt. *
 
 § 26
 
@@ -472,7 +475,8 @@ der Sprache der Lehrveranstaltung.
 2
 
 Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen.
-Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
+Der Antrag muss innerhalb des Anmeldezeitraumes für die Prüfungen schriftlich gestellt
+werden. *
 
 § 30
 
@@ -481,14 +485,14 @@ Zum Bestehen einer Prüfung muss mindestens die Note 4 erzielt werden. Bestanden
 Prüfungen können nicht wiederholt werden. Eine nichtbestandene Prüfung gilt als Fehlversuch.
 1
 
-2
-
-Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung frühestens in
-der folgenden Prüfungssession statt.
-
 Nr. 545a
 
 9
+
+2
+
+Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung im Folgejahr
+statt. *
 
 § 31
 
@@ -536,6 +540,10 @@ Der Ausschluss wird von der Fakultät verfügt.
 
 Ebenfalls vom weiteren Studium ausgeschlossen wird, wer die Bachelor- bzw. Masterarbeit auch im zweiten Versuch nicht bestanden hat.
 
+10
+
+Nr. 545a
+
 § 36
 
 Unkorrektheiten bei Prüfungen
@@ -547,18 +555,12 @@ mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung der
 Prüfung zu unterstützen,
 c.
 die Ruhe im Raum absichtlich zu stören,
-1
-
-10
-
-Nr. 545a
-
 d.
-
 weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt worden ist.
 2
 Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur
 Folge. Vorbehalten bleiben Sanktionen der Universität gemäss § 36 des Universitätsstatuts4.
+1
 
 § 37
 1
@@ -595,11 +597,6 @@ Abschluss des Studiums
 Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden und mit einer Gesamtnote von mindestens 4,0 abgeschlossen hat. *
 1
 
-2
-
-Wer das Studium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die
-bestandenen Einzelprüfungen.
-
 4
 
 SRL Nr. 539c
@@ -607,6 +604,11 @@ SRL Nr. 539c
 Nr. 545a
 
 11
+
+2
+
+Wer das Studium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die
+bestandenen Einzelprüfungen.
 
 § 40
 
@@ -721,6 +723,7 @@ Erlass
 § 13 Abs. 2
 § 14 Abs. 2
 § 14 Abs. 3
+§ 14 Abs. 3
 § 14 Abs. 4
 § 14 Abs. 5
 § 14 Abs. 6
@@ -729,8 +732,11 @@ Erlass
 § 21 Abs. 2, c.
 § 22 Abs. 1
 § 22 Abs. 2
+§ 25 Abs. 5
 § 25 Abs. 7
 § 27 Abs. 4
+§ 29 Abs. 2
+§ 30 Abs. 2
 § 31 Abs. 1
 § 32 Abs. 1
 § 39 Abs. 1
@@ -741,6 +747,7 @@ Beschlussdatum
 19.12.2018
 19.12.2018
 19.12.2018
+25.03.2020
 19.12.2018
 19.12.2018
 19.12.2018
@@ -749,8 +756,11 @@ Beschlussdatum
 19.12.2018
 19.12.2018
 19.12.2018
+25.03.2020
 19.12.2018
 19.12.2018
+25.03.2020
+25.03.2020
 19.12.2018
 19.12.2018
 19.12.2018
@@ -761,6 +771,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -769,8 +780,11 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2020
 01.01.2019
 01.01.2019
+01.04.2020
+01.04.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -778,6 +792,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -794,6 +809,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 Fundstelle G
@@ -801,6 +819,7 @@ G 2018-011
 G 2018-106
 G 2018-106
 G 2018-106
+G 2020-025
 G 2018-106
 G 2018-106
 G 2018-106
@@ -809,8 +828,11 @@ G 2018-106
 G 2018-106
 G 2018-106
 G 2018-106
+G 2020-025
 G 2018-106
 G 2018-106
+G 2020-025
+G 2020-025
 G 2018-106
 G 2018-106
 G 2018-106
@@ -840,6 +862,10 @@ Beschlussdatum
 19.12.2018
 19.12.2018
 19.12.2018
+25.03.2020
+25.03.2020
+25.03.2020
+25.03.2020
 
 Inkrafttreten
 01.08.2018
@@ -860,6 +886,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 Erlass
@@ -880,6 +910,10 @@ Erlass
 § 32 Abs. 1
 § 39 Abs. 1
 § 48
+§ 14 Abs. 3
+§ 25 Abs. 5
+§ 29 Abs. 2
+§ 30 Abs. 2
 
 Änderung
 Erstfassung
@@ -900,6 +934,10 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2018-011
@@ -920,3 +958,7 @@ G 2018-106
 G 2018-106
 G 2018-106
 G 2018-106
+G 2020-025
+G 2020-025
+G 2020-025
+G 2020-025
