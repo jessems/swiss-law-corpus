@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/52758/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539c
 Statut
 der Universität Luzern
-vom 12. Dezember 2001 (Stand 1. August 2019)
+vom 12. Dezember 2001 (Stand 1. April 2020)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -720,6 +720,9 @@ Amtszeitbeschränkung. *
 1
 
 Die Universität unterhält eine Ombudsstelle, die von einer oder mehreren Vertrauenspersonen geführt wird.
+1 bis
+
+Die Ombudsstelle wird vom Universitätsrat auf Antrag der Präsidentin oder des Präsidenten gewählt. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. *
 2
 
 Mitarbeitende und Studierende der Universität können sich in Konfliktsituationen mit
@@ -728,20 +731,24 @@ Universitätsangehörigen an die Ombudsstelle wenden und diese um Vermittlung er
 
 Die Ombudsstelle berät die an sie gelangenden Mitarbeitenden und Studierenden und
 strebt eine einvernehmliche Regelung an.
+4
+
+Die Ombudsstelle legt der Präsidentin oder dem Präsidenten des Universitätsrates jährlich einen schriftlichen Tätigkeitsbericht vor. *
 
 2.4 Bibliothek *
 § 26
 1
-2
 
 Universitätsbibliothek *
 Die Zentral- und Hochschulbibliothek Luzern ist zugleich Universitätsbibliothek. *
 
-Die Generalsekretärin oder der Generalsekretär ist verantwortlich für die Zusammenarbeit, einschliesslich der Leistungserbringung, der Qualitätskontrolle und der Abgeltung. *
-
 14
 
 Nr. 539c
+
+2
+
+Die Generalsekretärin oder der Generalsekretär ist verantwortlich für die Zusammenarbeit, einschliesslich der Leistungserbringung, der Qualitätskontrolle und der Abgeltung. *
 
 3 Angehörige der Universität
 3.1 Wissenschaftliches Universitätspersonal
@@ -785,15 +792,15 @@ von weiteren Aufgaben der Universität Luzern verpflichtet.
 
 Der Universitätsrat erlässt für die Berufung von Professorinnen und Professoren ein
 besonderes Berufungsreglement sowie Rahmenbestimmungen zuhanden der Fakultäten.
-4
-
-Die Ernennung ständiger Gastprofessorinnen und Gastprofessoren durch die Fakultäten
-bedarf der Bestätigung durch den Senat und den Universitätsrat.
 
 Nr. 539c
 
 15
 
+4
+
+Die Ernennung ständiger Gastprofessorinnen und Gastprofessoren durch die Fakultäten
+bedarf der Bestätigung durch den Senat und den Universitätsrat.
 5
 
 Für externe Gutachten, welche im Zusammenhang mit Berufungen oder Beförderungen
@@ -1642,6 +1649,8 @@ Element
 § 25 Abs. 3
 Titel 2.3a
 § 25a
+§ 25a Abs. 1 bis
+§ 25a Abs. 4
 Titel 2.4
 § 26
 § 26 Abs. 1
@@ -1670,6 +1679,8 @@ Beschlussdatum
 27.03.2019
 22.02.2013
 22.02.2013
+25.03.2020
+25.03.2020
 18.01.2017
 18.01.2017
 18.01.2017
@@ -1697,6 +1708,8 @@ Inkrafttreten
 01.08.2019
 01.08.2013
 01.08.2013
+01.04.2020
+01.04.2020
 01.03.2017
 01.03.2017
 01.03.2017
@@ -1722,6 +1735,8 @@ Inkrafttreten
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1751,6 +1766,8 @@ G 2017-120
 G 2019-013
 G 2013 196
 G 2013 196
+G 2020-023
+G 2020-023
 G 2017-015
 G 2017-015
 G 2017-015
@@ -2114,6 +2131,8 @@ Beschlussdatum
 27.03.2019
 27.03.2019
 27.03.2019
+25.03.2020
+25.03.2020
 
 Nr. 539c
 Inkrafttreten
@@ -2142,6 +2161,8 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2020
+01.04.2020
 
 Element
 § 14a Abs. 3
@@ -2169,6 +2190,8 @@ Titel 2.2.1a
 § 24 Abs. 3
 § 25 Abs. 2
 § 25 Abs. 3
+§ 25a Abs. 1 bis
+§ 25a Abs. 4
 
 Änderung
 aufgehoben
@@ -2196,6 +2219,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2017-015
@@ -2223,3 +2248,5 @@ G 2019-013
 G 2019-013
 G 2019-013
 G 2019-013
+G 2020-023
+G 2020-023
