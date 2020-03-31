@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.253.845-104.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.253.845-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,7 +66,7 @@ An der ZHAW oder andernorts erworbene ECTS-Credits[^5] werden während sechs Jah
 
 ###### § 6a[^7] Endgültige Abweisung an einer anderen Hochschule
 
-Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 
 # C. Module
 
@@ -108,9 +108,9 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 <sup>4</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
 
-###### § 13[^5] Wiederholung von Modulen
+###### § 13[^7] Wiederholung von Modulen
 
-Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt Termine und Modalitäten fest.
+Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung legt Termine und Modalitäten fest.
 
 ###### § 14 Masterarbeit
 
@@ -129,9 +129,20 @@ Der Mastertitel wird vergeben, wenn
 - a. [^5] alle erforderlichen Pflichtmodule bestanden und
 - b. 90 ECTS-Credits[^5] erreicht sind.
 
-###### § 17 Abschlussnote
+###### § 17[^7] Abschlussnote
 
-Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach ECTS-Credits[^5] gewichtet.
+Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
+
+###### § 18[^8] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Die Studiengangleitung regelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 # Anhang zur Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -155,4 +166,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 57; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
 [^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^6]: Aufgehoben durch B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^7]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^7]: Fassung gemäss B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^8]: Eingefügt durch B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^9]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
