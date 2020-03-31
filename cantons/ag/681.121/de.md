@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.121"
 title: "Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank"
 lang: "de"
-version: "2016-01-13"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/2212/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/3093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/96"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank
 
-Vom 03.04.2008 (Stand 13.01.2016)
+Vom 03.04.2008 (Stand 01.04.2020)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -86,8 +86,8 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - d) \* Erlass der weiteren aus der Risikopolitik abgeleiteten Reglemente Interne Kontrolle und Risikomanagement, Kredite, Handel, Liquiditäts- und Bilanzstrukturmanagement sowie Business Continuity Management,
 - e) \* Definition von risikopolitischen Vorgaben, welche die Risikobereitschaft sowie die daraus abgeleiteten Risikolimiten und Schwellenwerte für die relevanten Risikokategorien definieren,
 - f) \* Reglementierung, Einrichtung, Aufrechterhaltung, Überwachung und regelmässige Überprüfung einer angemessenen internen Kontrolle, welche der Grösse, Komplexität, Struktur und dem Risikoprofil der Bank angepasst ist,
-- g) Wahl und Abberufung der banken- und börsengesetzlichen Revisionsstelle und des Leiters der Internen Revision,
-- h) Behandlung der Berichte der banken- und börsengesetzlichen beziehungsweise der vom Regierungsrat eingesetzten Revisionsstelle und der Internen Revision,
+- g) \* Wahl und Abberufung der aufsichtsrechtlichen Prüfgesellschaft und des Leiters der Internen Revision,
+- h) \* Behandlung der Berichte der aufsichtsrechtlichen beziehungsweise der vom Regierungsrat eingesetzten Prüfgesellschaft und der Internen Revision,
 - i) Erlass eines Reglements für die Interne Revision,
 - k) \* Erlass eines Vergütungsreglements für die Geschäftsleitung[^2], eines Personalreglements sowie eines Bonusreglements,
 - l) Festlegung der Entschädigung der Mitglieder des Bankrats und der Ausschüsse[^3],
@@ -118,13 +118,13 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 ###### § 10 Sitzungen und Beschlussfassung des Bankrats
 
-<sup>1</sup> Der Bankrat tritt auf Einladung der Präsidentin oder des Präsidenten oder bei deren respektive dessen Verhinderung der Vizepräsidentin oder des Vizepräsidenten mindestens vierteljährlich zusammen. Überdies wird er auf Verlangen von einem seiner Mitglieder, der Geschäftsleitung, der Internen Revision respektive der banken- und börsengesetzlichen oder der vom Regierungsrat eingesetzten Revisionsstelle zu weiteren Sitzungen einberufen.
+<sup>1</sup> Der Bankrat tritt auf Einladung der Präsidentin oder des Präsidenten oder bei deren respektive dessen Verhinderung der Vizepräsidentin oder des Vizepräsidenten mindestens vierteljährlich zusammen. Überdies wird er auf Verlangen von einem seiner Mitglieder, der Geschäftsleitung, der Internen Revision respektive der aufsichtsrechtlichen oder der vom Regierungsrat eingesetzten Prüfgesellschaft zu weiteren Sitzungen einberufen. \*
 
-<sup>2</sup> Der Bankrat ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder anwesend ist. Bei Abstimmungen und Wahlen entscheidet das einfache Stimmenmehr. Die Präsidentin oder der Präsident des Bankrats stimmt mit, bei Stimmengleichheit zählt ihre respektive seine Stimme doppelt.
+<sup>2</sup> Der Bankrat ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder anwesend ist. In einer Telefon- oder Videokonferenz gilt ein Mitglied als anwesend, wenn es permanent und direkt mit den übrigen Sitzungsteilnehmern interagieren kann, sodass eine gemeinsame Willensbildung möglich ist. Bei Abstimmungen und Wahlen entscheidet das einfache Stimmenmehr. Die Präsidentin oder der Präsident des Bankrats stimmt mit, bei Stimmengleichheit zählt ihre respektive seine Stimme doppelt. \*
 
 <sup>3</sup> Abstimmungen und Wahlen erfolgen offen, sofern nicht die Mehrheit geheime Abstimmung verlangt. Die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Mitglieder und Vorsitzenden der Ausschüsse erfolgt geheim. In diesen Fällen entscheidet bei Stimmengleichheit das Los.
 
-<sup>4</sup> Auf Anordnung der Präsidentin oder des Präsidenten respektive bei deren oder bei dessen Verhinderung der Vizepräsidentin oder des Vizepräsidenten können Beschlüsse des Bankrats auch ohne mündliche Beratung durch schriftliche Zustimmung gefasst werden, sofern nicht ein Mitglied Beratung in einer Sitzung verlangt. Zirkulationsbeschlüsse bedürfen zu ihrer Gültigkeit der Einstimmigkeit aller abgegebenen Stimmen.
+<sup>4</sup> Auf Anordnung der Präsidentin oder des Präsidenten respektive bei deren oder bei dessen Verhinderung der Vizepräsidentin oder des Vizepräsidenten können Beschlüsse des Bankrats ausnahmsweise mittels einer Telefon- oder Videokonferenz oder, sofern nicht ein Mitglied mündliche Beratung verlangt, durch schriftlich oder in digitaler Form übermittelte Zustimmung gefasst werden (Zirkularbeschluss). Bei Telefon- oder Videokonferenzen gilt sinngemäss das Quorum des vorstehenden § 10 Abs. 2. Zirkulationsbeschlüsse bedürfen zu ihrer Gültigkeit der Einstimmigkeit aller abgegebenen Stimmen. \*
 
 <sup>5</sup> Über die Verhandlungen und Beschlüsse wird ein Protokoll geführt.
 
@@ -148,7 +148,7 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - e) Orientierung der Präsidentin oder des Präsidenten des Bankrats über erhebliche Änderungen in der Risikobeurteilung und bei extremen Marktsituationen,
 - f) Vorbereitung der Geschäfte des Bankrats und der Ausschüsse,
 - g) Teilnahme an den Sitzungen des Bankrats und der Ausschüsse mit beratender Stimme,
-- h) Behandlung der Berichte über die Ergebnisse der Prüfungen der Internen Revision und der banken- und börsengesetzlichen beziehungsweise der von Regierungsrat eingesetzten Revisionsstelle,
+- h) \* Behandlung der Berichte über die Ergebnisse der Prüfungen der Internen Revision und der aufsichtsrechtlichen beziehungsweise der vom Regierungsrat eingesetzten Prüfgesellschaft,
 - i) Festsetzung der Zinssätze und der Geschäftsbedingungen,
 - k) Anschaffungen im Rahmen der bewilligten Budgets beziehungsweise Überschreitungskompetenz beim Sachaufwand von 3 % p.a. (ohne Emissionsaufwand),
 - l) Entscheid über den Erwerb oder die Veräusserung von Beteiligungen bis zum Wert von Fr. 500'000.– sowie bei Strukturänderungen bestehender Beteiligungen aufgrund eines im Beteiligungsgrundvertrag vereinbarten Schlüssels,
@@ -198,7 +198,7 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 <sup>3</sup> Die Konzernleitung erteilt die Instruktion für die Wahl der Vertreter der Bank in die Verwaltungsräte von massgeblich beherrschten Tochter-, Beteiligungs- und von Enkelgesellschaften; die Entsendung eines Mitglieds der Geschäftsleitung bedarf der Zustimmung des Bankrats.
 
-<sup>4</sup> Die Interne Revision und die banken- und börsengesetzliche Revisionsstelle revidieren die massgeblich beherrschten Tochter- und Beteiligungsgesellschaften. Die Berichte der Revisionsstellen richten sich an die Organe der entsprechenden Gesellschaft, soweit der Bankrat nichts Zusätzliches bestimmt.
+<sup>4</sup> Die Interne Revision und die Prüfgesellschaft revidieren die massgeblich beherrschten Tochter- und Beteiligungsgesellschaften. Die Berichte der Prüfgesellschaft richten sich an die Organe der entsprechenden Gesellschaft, soweit der Bankrat nichts Zusätzliches bestimmt. \*
 
 # 3. Schlussbestimmungen
 
@@ -211,10 +211,6 @@ Aarau, 3. April 2008
 Bankrat
 
 Aargauische Kantonalbank
-
-*Von der Eidg. Finanzmarktaufsicht genehmigt am: 31. August 2015*
-
-*Vom Regierungsrat genehmigt am: 13. Januar 2016*
 
 2008 S. 314
 
@@ -238,6 +234,13 @@ Aargauische Kantonalbank
 | 19.11.2015 | 13.01.2016 | § 12 Abs. 2, lit. d) | geändert | 2016/1-05 |
 | 19.11.2015 | 13.01.2016 | § 12 Abs. 2, lit. m) | geändert | 2016/1-05 |
 | 19.11.2015 | 13.01.2016 | § 20 Abs. 1 | geändert | 2016/1-05 |
+| 23.03.2020 | 01.04.2020 | § 8 Abs. 1, lit. g) | geändert | 2020/3-01 |
+| 23.03.2020 | 01.04.2020 | § 8 Abs. 1, lit. h) | geändert | 2020/3-01 |
+| 23.03.2020 | 01.04.2020 | § 10 Abs. 1 | geändert | 2020/3-01 |
+| 23.03.2020 | 01.04.2020 | § 10 Abs. 2 | geändert | 2020/3-01 |
+| 23.03.2020 | 01.04.2020 | § 10 Abs. 4 | geändert | 2020/3-01 |
+| 23.03.2020 | 01.04.2020 | § 12 Abs. 2, lit. h) | geändert | 2020/3-01 |
+| 23.03.2020 | 01.04.2020 | § 19 Abs. 4 | geändert | 2020/3-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -248,6 +251,8 @@ Aargauische Kantonalbank
 | § 8 Abs. 1, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. e) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. f) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. g) | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
+| § 8 Abs. 1, lit. h) | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 8 Abs. 1, lit. k) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. n) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. o) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
@@ -255,9 +260,14 @@ Aargauische Kantonalbank
 | § 8 Abs. 3 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 9 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 9 Abs. 1<sup>bis</sup> | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
+| § 10 Abs. 1 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
+| § 10 Abs. 2 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
+| § 10 Abs. 4 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 12 Abs. 2, lit. c<sup>bis</sup>) | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
 | § 12 Abs. 2, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 12 Abs. 2, lit. h) | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 12 Abs. 2, lit. m) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 19 Abs. 4 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 20 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 
 [^1]: SAR 681.100
