@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20200101-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° gennaio 2020)
+del 9 novembre 2001 (Stato 1° aprile 2020)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -34,12 +34,8 @@ Farmacopea
 Per farmacopea si intendono:
 a.
 
-Pharmacopoea Europaea, 10a edizione7 (Ph. Eur. 10), del novembre 2018;
-
-b.
-
-Pharmacopoea Helvetica, 11a edizione8 (Ph. Helv. 11), del marzo 2012, il
-supplemento 11.1 alla Pharmacopoea Helvetica del giugno 2013, il supple-
+Pharmacopoea Europaea, 10a edizione7 (Ph. Eur. 10), del novembre 2018 e
+il supplemento 10.1 alla Pharmacopoea Europaea del marzo 2019;
 
 RU 2001 3008
 1
@@ -58,8 +54,8 @@ del 14 nov. 2018 (RS 812.212.1).
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 6 set. 2019, in vigore dal
-1° gen. 2020 (RU 2019 2963).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 nov. 2019, in vigore dal
+1° apr. 2020 (RU 2019 4769).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle
@@ -69,20 +65,18 @@ www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza de
 Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca
 sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti
 terapeutici (Swissmedic).
-8
-La Pharmacopoea Helvetica è edita da Swissmedic e può essere consultata all’indirizzo
-Internet: www.phhelv.ch o ottenuta presso l’UFCL, Vendita di pubblicazioni federali,
-3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste
-dall’OEm-Pub.
 
 1
 
 812.214.11
+b.
 
 Sostanze terapeutiche
 
-mento 11.2 alla Pharmacopoea Helvetica del maggio 2015 e il supplemento
+Pharmacopoea Helvetica, 11a edizione8 (Ph. Helv. 11), del marzo 2012, il
+supplemento 11.1 alla Pharmacopoea Helvetica del giugno 2013, il supplemento 11.2 alla Pharmacopoea Helvetica del maggio 2015 e il supplemento
 11.3 alla Pharmacopoea Helvetica del maggio 2019.
+
 Art. 1a9
 
 Farmacopee riconosciute
@@ -94,10 +88,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+8
+
 9
 
 2
 
+La Pharmacopoea Helvetica è edita da Swissmedic e può essere consultata all’indirizzo
+Internet www.phhelv.ch od ottenuta presso l’UFCL, Vendita di pubblicazioni federali,
+3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste
+dall’OEm-Pub.
 Introdotto dal n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
 fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 
