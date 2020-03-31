@@ -4,8 +4,8 @@ sr: "814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20200101-en-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20200401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20200401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Waters Protection Ordinance
 (WPO)
-of 28 October 1998 (Status as of 1 January 2020)
+of 28 October 1998 (Status as of 1 April 2020)
 
 The Swiss Federal Council,
 based on Articles 9, 14 paragraph 7, 16, 19 paragraph 1, 27 paragraph 2,
@@ -34,7 +34,6 @@ Purpose and principle
 1 This Ordinance shall facilitate the protection of surface and underground waters
 
 from harmful effects and enable their sustainable use.
-
 2 For this purpose, all measures taken under this Ordinance must take account of the
 
 ecological goals for waters (Annex 1).
@@ -323,7 +322,7 @@ Waters Protection Ordinance
 
 814.201
 
-c.8 …
+c.8 ...
 d.
 
 the operation of the plant in which sludge is incinerated may restricted or
@@ -2129,8 +2128,8 @@ bathing are not met (Annex 2 no 11 para. 1 let. e).82
 SR 814.01
 SR 822.11
 SR 832.20
-Source: Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur;
-www.snv.ch.
+Standards may be viewed free of charge or obtained for a fee from the Swiss Association
+for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
 
 27
@@ -3036,8 +3035,9 @@ made for particular natural conditions such as water discharge from mires, rare 
 Revised by Annex 2 No 4 of the Plant Protection Products Ordinance of 23 June 1999
 (AS 1999 2045), No II 9 of the O of 18 May 2005 on the Repeal and Amendment of
 Ordinances in connection with the Commencement of the Chemicals Act (AS 2005 2695),
-No III of the O of 4 Nov. 2015 (AS 2015 4791) and the correction of 2 Feb. 2016 (AS
-2016 473).
+No III of the O of 4 Nov. 2015 (AS 2015 4791), the correction of 2 Feb. 2016 (AS 2016
+473) and No I of the DETEC O of 13 Feb. 2020, in force since 1 April 2020 (AS 2020
+515).
 
 814.201
 
@@ -3049,69 +3049,184 @@ Parameter
 
 1
 
-Nitrate (NO – - N)
+Nitrogen compounds
+Nitrate (NO3– - N)
 
 2
 
+Heavy metals
 Lead (Pb)
+Cadmium (Cd)
+Chromium (Cr)
+Copper (Cu)
+Nickel (Ni)
+Mercury (Hg)
+Zinc (Zn)
 
 3
-
-Cadmium (Cd)
 
 4
 
-Chromium (Cr)
+Requirements
 
-5
+For waters which serve as a source of drinking water:
+5,6 mg/l N (corresponds to 25 mg/l Nitrate)
+0.01 mg/l Pb (total)1
+0.001 mg/l Pb (dissolved)
+0,2 µg/l Cd (total)1
+0.05 µg/l Cd (dissolved)
+0.005 mg/l Cr (total)1
+0.002 mg/l Cr (III und VI)
+0.005 mg/l Cu (total)1
+0.002 mg/l Cu (dissolved)
+0.01 mg/l Ni (total)1
+0.005 mg/l Ni (dissolved)
+0.03 µg/l Hg (total)1
+0.01 µg/l Hg (dissolved)
+0.02 mg/l Zn (total)1
+0.005 mg/l Zn (dissolved)
 
-Copper (Cu)
+Medicinal products
+0.18 µg/l
+Azithromycin
+(CAS-Nr. 83905-01-5)
+0.019 µg/l (constant)2
+0.19 µg/l
+Clarithromycin
+(CAS-Nr. 81103-11-9)
+0.12 µg/l (constant)2
+Diclofenac
+(CAS-Nr. 15307-86-5)
+0.05 µg/l (constant)2
+Organic pesticides (biocidal
+and plant protection products)
+For waters that serve as a source of
+drinking water:
 
-6
+Azoxystrobin
+(CAS-Nr. 131860-33-8)
+Chlorpyrifos
+(CAS-Nr. 2921-88-2)
+Cypermethrin
+(CAS-Nr. 52315-07-8)
+Cyprodinil
+(CAS-Nr. 121552-61-2)
+Diazinon
+(CAS-Nr. 333-41-5)
+Diuron
+(CAS-Nr. 330-54-1)
+Epoxiconazole
+(CAS-Nr. 133855-98-8)
+Imidacloprid
+(CAS-Nr. 138261-41-3)
 
-Nickel (Ni)
+For waters that do not serve as a
+source of drinking water:
 
-7
+0.1 µg/l per individual sub0.1 µg/l per individual
+stance unless regulated other- substance unless regulated
+wise below.
+otherwise below.
+0.55 µg/l
+0.2 µg/l (constant)2
+0.0044 µg/l
+0.0044 µg/l
+0.00046 µg/l (constant)2
+0.00046 µg/l (constant)2
+0.00044 µg/l
+0.00044 µg/l
+0.00003 µg/l (constant)2
+0.00003 µg/l (constant)2
+3.3 µg/l
+0.33 µg/l (constant)2
+0.02 µg/l
+0.02 µg/l
+0.012 µg/l (constant)2
+0.012 µg/l (constant)2
+0.25 µg/l
+0.07 µg/l (constant)2
+0.07 µg/l (constant)2
+0.24 µg/l
+0.2 µg/l (constant)2
+0.1 µg/l
+0.013 µg/l (constant)2
+0.013 µg/l (constant)2
 
-Mercury (Hg)
+41
 
-8
+814.201
 
-Zinc (Zn)
+No
 
-9
+Parameter
 
-Organic pesticides (biocidal and
-plant protection products)
+Isoproturon
+(CAS-Nr. 34123-59-6)
+MCPA
+(CAS-Nr. 94-74-6)
+Metazachlor
+(CAS-Nr. 67129-08-2)
+Metribuzin
+(CAS-Nr. 21087-64-9)
+Nicosulfuron
+(CAS-Nr. 111991-09-4)
+Pirimicarb
+(CAS-Nr. 23103-98-2)
+S-Metolachlor
+(CAS-Nr. 87392-12-9)
+Terbuthylazine
+(CAS-Nr. 5915-41-3)
+Terbutryn
+(CAS-Nr. 886-50-0)
+Thiacloprid
+(CAS-Nr. 111988-49-9)
+Thiamethoxam
+(CAS-Nr. 153719-23-4)
+1
 
-a
+2
+
+Protecting the Ecological Balance
 
 Requirements
-3
 
-For waters which serve as a source of drinking
-water:
-5.6 mg/l N (corresponds to 25 mg/l Nitrate)
-0.01 mg/l Pb (total)a
-0.001 mg/l Pb (dissolved)
-0.2 µg/l Cd (total)a
-0.05 µg/l Cd (dissolved)
-0.005 mg/l Cr (total)a
-0.002 mg/l Cr (III and VI)
-0.005 mg/l Cu (total)a
-0.002 mg/l Cu (dissolved)
-0.01 mg/l Ni (total)a
-0.005 mg/l Ni (dissolved)
-0.03 µg/l Hg (total)a
-0.01 µg/l Hg (dissolved)
-0.02 mg/l Zn (total)a
-0.005 mg/l Zn (dissolved)
-0.1 µg/l per individual substance unless regulated
-otherwise below.
+0.02 µg/l (constant)2
+0.058 µg/l (constant)2
+0.0087 µg/l (constant)2
+0.09 µg/l (constant)2
+
+0.065 µg/l (constant)2
+0.08 µg/l
+0.01 µg/l (constant)2
+0.042 µg/l (constant)2
+
+1.7 µg/l
+0.64 µg/l (constant)2
+6.4 µg/l
+0.66 µg/l (constant)2
+0.28 µg/l
+0.02 µg/l (constant)2
+0.87 µg/l
+0.058 µg/l (constant)2
+0.23 µg/l
+0.0087 µg/l (constant)2
+1.8 µg/l
+0.09 µg/l (constant)2
+3.3 µg/l
+0,69 µg/l (constant)2
+1.3 µg/l
+0,22 µg/l (constant)2
+0.34 µg/l
+0.065 µg/l (constant)2
+0.08 µg/l
+0.01 µg/l (constant)2
+1.4 µg/l
+0.042 µg/l (constant)2
 
 The dissolved concentration is determinant. If the value specified for the total concentration
 is respected, it may be assumed that the value for the dissolved concentration is also
 respected.
+Concentration determined over a period of 2 weeks.
 
 12
 
@@ -3142,16 +3257,16 @@ a reduced permeability of the bottom resulting from unnaturally high sedimentati
 be so changed by water withdrawals, water discharges and building activities that its
 self-purification capacity is reduced or the water quality in the body of water is made
 insufficient to sustain communities specific to it.
-4 The introduction or the withdrawal of heat must not alter the temperature in a
-watercourse by more than 3 °C above or below the temperature in its as near natural
-as possible state, or, in trout water stretches, by more than 1.5 °C; furthermore, the
 
-41
+42
 
 814.201
 
-Protecting the Ecological Balance
+Waters Protection Ordinance
 
+4 The introduction or the withdrawal of heat must not alter the temperature in a
+watercourse by more than 3 °C above or below the temperature in its as near natural
+as possible state, or, in trout water stretches, by more than 1.5 °C; furthermore, the
 water temperature must not exceed 25C°. These requirements apply after thorough
 mixing.
 5 The following numerical requirements apply to every water flow after thorough
@@ -3206,9 +3321,6 @@ subject to particular natural circumstances.
 
 3 For lakes, moreover, the following applies:
 
-2
-21
-
 a.
 
 the regulation of the lake waters, the discharge and extraction of water, the
@@ -3224,19 +3336,21 @@ animals such as worms to be able to inhabit the lake bottom throughout the
 year and in numbers as close as possible to natural abundance, subject to
 particular natural conditions.
 
+43
+
+814.201
+
+2
+21
+
+Protecting the Ecological Balance
+
 Underground waters
 General requirements
 
 1 The concentration of substances in the groundwater for which requirements are
 
 specified in No 22 should not continually increase.
-
-42
-
-814.201
-
-Waters Protection Ordinance
-
 2 The quality of the groundwater must be such that it does not pollute surface water
 
 after exfiltration.
@@ -3299,8 +3413,6 @@ Ammonium
 7
 8
 9
-10
-11
 
 Nitrate (NO3– - N)
 Sulphate (SO42 – )
@@ -3309,9 +3421,6 @@ Aliphatic hydrocarbons
 Monocyclic aromatic hydrocarbons
 Polycyclic aromatic hydrocarbons (PAH)
 Volatile organic halogens (VOX)
-Adsorbable organic halogens (AOX)
-Organic pesticides (biocidal products and
-plant protection products )
 
 2 mg/l C
 In oxic conditions: 0.08 mg/l N
@@ -3321,14 +3430,28 @@ In anoxic conditions: 0.4 mg/l N
 5.6 mg/l N (corresponds to 25 mg/l nitrate)
 40 mg/l SO42 –
 40 mg/l Cl –
+
+44
+
 0.001 mg/l per single substance
 0.001 mg/l per single substance
 0.1 µg/l per single substance
 0.001 mg/l per single substance
-0.01 mg/l X
-0.1 µg/l per single substance.
 
-43
+814.201
+
+Waters Protection Ordinance
+
+No. Parameter
+
+Requirement
+
+10 Adsorbable organic halogens (AOX)
+0.01 mg/l X
+11 Organic pesticides (biocidal products and 0.1 µg/l per single substance.
+plant protection products )
+
+45
 
 814.201
 
@@ -3382,7 +3505,7 @@ text only (AS 2017 509).
 114 One PE corresponds to one organic biodegradable load with a biochemical oxygen
 demand in 5 days of 60 g of oxygen per day.
 
-44
+46
 
 814.201
 
@@ -3420,7 +3543,7 @@ ing requirements apply:
 4
 5
 
-For waste water from plants of 10,000 PE or over the following requirements apply:
+For waste water from plants of 10.000 PE or over the following requirements apply:
 – discharge concentration: 45 mg/l O2 and
 – removal efficiency, with respect to raw waste water: 85%
 Dissolved organic carbon For waste water from plants of 2000 PE or over the following
@@ -3485,7 +3608,7 @@ the substances, determine their origin and if necessary specify
 the required procedures in accordance with Annexes 3.2 and
 3.3.
 
-45
+47
 
 814.201
 
@@ -3573,7 +3696,7 @@ the following requirements apply:
 
 In force from 1 Jan. 2021 (AS 2015 4791).
 
-46
+48
 
 814.201
 
@@ -3644,7 +3767,7 @@ waste water complied with the requirements in the
 first year; If the waste water does not comply with
 the requirements in any year, a further twelve samples at least must be analysed the following year.
 
-47
+49
 
 814.201
 
@@ -3723,7 +3846,7 @@ samples
 141–155
 156–171
 
-48
+50
 
 1
 2
@@ -3841,7 +3964,7 @@ the authorisation. In so doing they shall take account of international or natio
 
 Revised by No I of the O of 22 Oct. 2003, in force since 1 Jan. 2004 (AS 2003 4043).
 
-49
+51
 
 814.201
 
@@ -3916,7 +4039,7 @@ or volatile organic halogens or
 (VOX)
 0.1 mg/l X
 
-50
+52
 
 Column 2: requirements for
 discharge into public sewers
@@ -4056,7 +4179,7 @@ Oil:
 
 Available from the Federal Office for the Environment, 3003 Bern.
 
-51
+53
 
 814.201
 
@@ -4138,7 +4261,7 @@ degrease metals
 
 Surface treatment
 
-52
+54
 
 Volatile organic halogens (VOX):
 – 0.1 mg/l VOX (daily average)
@@ -4211,7 +4334,7 @@ Cadmium (Cd):
 – 0.2 mg/l Cd (monthly average)
 – 0.4 mg/l Cd (daily average)
 
-53
+55
 
 814.201
 
@@ -4287,7 +4410,7 @@ produce exclusively chlorine-free bleached pulp:
 Molecular chlorine ratio:
 – less than 0.05 to 0.1, according to type of pulp
 
-54
+56
 
 814.201
 
@@ -4397,7 +4520,7 @@ case.
 Silver (Ag):
 – 5 mg/l Ag
 
-55
+57
 
 814.201
 
@@ -4503,7 +4626,7 @@ Treatment units in which
 amalgam is processed, shall
 be equipped with an amalgam separator with a removal efficiency of at least 95%.
 
-56
+58
 
 Silver (Ag):
 50 mg/l Ag in cases where
@@ -4578,7 +4701,7 @@ a watercourse must not warm up by more than 3 °C above or below the temperature
 Revised by No I of the O of 11 April 2018, in force since 1 June 2018
 (AS 2018 1685).
 
-57
+59
 
 814.201
 
@@ -4661,7 +4784,7 @@ water only if it contains no detergent and has been sufficiently purified in a p
 sludge difficult and if the treatment efficiency of the plant is sufficient to eliminate
 potential water pollutants.
 
-58
+60
 
 Waters Protection Ordinance
 
@@ -4730,7 +4853,7 @@ Swimming pools
 Water from swimming pools may be discharged into a body of water only if it does
 not contain more than 0.05 mg/l (guide value) of disinfectant (e.g. active chlorine).
 
-59
+61
 
 814.201
 
@@ -4792,7 +4915,7 @@ of the pollution of the surface waters originates.
 
 119
 
-60
+62
 
 Revised by Annex 2 No 4 of Plant Protection Products Ordinance of 23 June 1999 (AS
 1999 2045), No II 9 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act (AS 2005 2695), No
@@ -4875,7 +4998,7 @@ the distance from Zone S1 to the outer border of Zone S2 shall amount to at
 least 100 m in the upstream direction; it may be less if hydrogeological investigations prove that the groundwater well or recharge installation are
 equally well protected by intact and relatively impermeable cover layers; and
 
-61
+63
 
 814.201
 b.
@@ -4940,7 +5063,7 @@ Water protection areas Au and Ao
 constitute a special risk to a body of water; in particular, the construction of storage
 tanks with more than 250 000 l usable volume and containing liquids that may
 
-62
+64
 
 Waters Protection Ordinance
 
@@ -5022,7 +5145,7 @@ industrial and commercial plants that place groundwater at risk;
 
 SR 814.81
 
-63
+65
 
 814.201
 
@@ -5087,7 +5210,7 @@ Zone Sm
 122
 123
 
-64
+66
 
 a.
 
@@ -5195,7 +5318,7 @@ SR 746.1
 SR 734.1
 SR 734.2
 
-65
+67
 
 814.201
 c.
@@ -5232,7 +5355,7 @@ must comply with requirements set out in No 222 paragraph 1.
 known, the corresponding areas must comply with the requirements set out in No
 221 paragraph 1.
 
-66
+68
 
 814.201
 
@@ -5305,7 +5428,7 @@ be taken and the deadlines by which these must be planned and implemented. The d
 Inserted by No II para. 2 of the O of 4 May 2011, in force since 1 June 2011
 (AS 2011 1955).
 
-67
+69
 
 814.201
 
@@ -5356,7 +5479,7 @@ measures and on the coordination of these measures in the catchment area.
 
 contain:
 
-68
+70
 
 a.
 
@@ -5415,12 +5538,12 @@ Regulations of 9 August 1972131 of the Federal Water Protection Commission.
 [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
 [AS 1981 1738]
 [AS 1972 1708]
-The amendments may be consulted under AS 1998 2863.
+The amendments may be consulted under AS 1998 2863..
 
-69
+71
 
 814.201
 
-70
+72
 
 Protecting the Ecological Balance
