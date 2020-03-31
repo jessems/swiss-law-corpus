@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200101-fr-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 1er janvier 2020)
+du 8 septembre 1999 (Etat le 1er avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 1998 sur l’archivage (loi, LAr)1,
@@ -79,9 +79,7 @@ Vérification de l’activité
 
 ce que ces documents permettent de vérifier ultérieurement leurs activités et d’en
 rendre compte. Ils prennent les mesures organisationnelles, administratives et techniques nécessaires à la constitution et à la gestion de documents archivables.
-2 En outre, les services fédéraux visés à l’art. 1, al. 1, let. b, c et e, de la loi sont
-soumis aux Instructions du Département fédéral de l’intérieur du 13 juillet 1999
-concernant la gestion des documents dans l’administration fédérale2.
+2 …2
 
 Chapitre 2
 
@@ -96,8 +94,8 @@ Archives fédérales
 1 Les documents ne sont plus utilisés en permanence et doivent par conséquent être
 
 proposés aux Archives fédérales lorsque le service tenu de les proposer ne les utilise
-plus de manière fréquente et régulière, l’échéance étant toutefois de dix ans après
-l’ajout du dernier document au dossier.
+plus de manière fréquente et régulière, l’échéance étant de cinq ans après l’ajout du
+dernier document au dossier.3
 2 Les Archives fédérales peuvent prolonger le délai fixé à l’al. 1 si le service tenu de
 
 leur proposer ses documents peut justifier qu’il en a encore besoin.
@@ -126,10 +124,14 @@ aux Archives fédérales.
 
 proposer les documents et du versement des documents.
 2
+3
 
 2
 
-FF 1999 4988
+Abrogé par l’art. 20, ch. 2, de l’O GEVER du 3 avr. 2019, avec effet au 1er avr. 2020
+(RO 2019 1311).
+Nouvelle teneur selon l’art. 20, ch. 2, de l’O GEVER du 3 avr. 2019, en vigueur depuis le
+1er avr. 2020 (RO 2019 1311).
 
 152.11
 
@@ -172,7 +174,7 @@ documents.
 de la loi et à l’art. 2, al. 3, de la présente ordonnance, pour autant qu’elles effectuent
 des tâches d’exécution que la Confédération leur a déléguées, le Tribunal pénal
 fédéral, le Tribunal administratif fédéral et les commissions fédérales de recours ou
-d’arbitrage visées à l’art. 1, al. 1, let. d, de la loi et mentionnées à l’annexe 1, indiquent aux Archives fédérales s’ils veulent archiver eux-mêmes leurs documents.3
+d’arbitrage visées à l’art. 1, al. 1, let. d, de la loi et mentionnées à l’annexe 1, indiquent aux Archives fédérales s’ils veulent archiver eux-mêmes leurs documents.4
 3 Les Archives fédérales leur accordent l’archivage autonome au sens de l’al. 2 si les
 
 conditions requises à l’art. 8, al. 1 sont réunies.
@@ -184,7 +186,7 @@ sont tenus de les proposer aux Archives fédérales. Ces dernières peuvent leur
 documents veillent, dans leur domaine de compétences, à ce que leurs documents
 permettent de vérifier ultérieurement leurs activités et d’en rendre compte.
 
-3
+4
 
 Nouvelle teneur selon le ch. IV 2 de l’O du 22 août 2007 relative à la mise à jour formelle
 du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2007 4477, 2008 3452).
@@ -537,7 +539,7 @@ communiquer des renseignements
 rant sera entendu. À sa demande, une décision sujette à recours sera rendue.
 2 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative4. La procédure de l’art. 15, al. 1, de la loi est réservée.
+administrative5. La procédure de l’art. 15, al. 1, de la loi est réservée.
 
 Chapitre 4
 
@@ -587,9 +589,9 @@ lucratif.
 commerciales des archives des services qui archivent eux-mêmes leurs documents.
 6 La procédure est régie par les dispositions de la loi fédérale du 20 décembre 1968
 
-sur la procédure administrative5.
-4
+sur la procédure administrative6.
 5
+6
 
 RS 172.021
 RS 172.021
@@ -615,24 +617,24 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-1 Le Règlement du 15 juillet 1966 pour les archives fédérales6 est abrogé.
+1 Le Règlement du 15 juillet 1966 pour les archives fédérales7 est abrogé.
 2 L’art. 15 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
 
-des données7 est abrogé.
+des données8 est abrogé.
 Art. 27
 
 Modifications du droit en vigueur
 
-…8
+…9
 Art. 28
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-6
 7
 8
+9
 
 10
 
@@ -643,7 +645,7 @@ Les mod. peuvent être consultées au RO 1999 2424.
 O sur l’archivage
 
 152.11
-Annexe 19
+Annexe 110
 (art. 2, al. 1)
 
 Liste des organes fédéraux
@@ -653,7 +655,7 @@ a.
 
 Unités administratives de l’administration fédérale centrale
 
-Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration10.
+Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration11.
 
 b.
 
@@ -663,7 +665,7 @@ décentralisée
 Chancellerie fédérale
 –
 
-Préposé fédéral à la protection des données et à la transparence11
+Préposé fédéral à la protection des données et à la transparence12
 
 Département fédéral des affaires étrangères
 –
@@ -692,14 +694,14 @@ Contrôle fédéral des finances
 
 Autorité fédérale de surveillance des marchés financiers
 
-Département fédéral de l’économie, de la formation et de la recherche12
+Département fédéral de l’économie, de la formation et de la recherche13
 –
 
-9
-
 10
+
 11
 12
+13
 
 Commission de la concurrence
 
@@ -775,7 +777,7 @@ Autorité indépendante d’examen des plaintes en matière de radio-télévisio
 O sur l’archivage
 
 152.11
-Annexe 213
+Annexe 214
 (art. 2, al. 2)
 
 Liste des établissements fédéraux autonomes et des institutions
@@ -831,7 +833,7 @@ l’Inspection fédérale de la sécurité nucléaire
 
 b.
 
-13
+14
 
 Sont soumis à l’obligation de proposer leurs documents aux
 Archives fédérales
@@ -858,7 +860,7 @@ de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur d
 
 Libertés d’opinion et d’information
 
-Annexe 314
+Annexe 315
 (art. 14, al. 5)
 
 Liste des archives soumises à un délai de protection prolongé
@@ -919,7 +921,7 @@ E1030.9
 E1050.3B
 E1050.3C
 
-14
+15
 
 14
 
@@ -935,8 +937,8 @@ versement 2002/114
 50 ans; ne vaut que pour le
 versement 2006/34
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2019, en vigueur depuis le
-1er janv. 2020 (RO 2019 3303).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4713).
 
 152.11
 
@@ -962,7 +964,7 @@ Geschäftsprüfungskommissionen (1995–)
 E1050.8
 
 Bundesversammlung:
-Militärkommissionen (1946–1991)15
+Militärkommissionen (1946–1991)16
 
 E1050.31-01A
 
@@ -1012,7 +1014,7 @@ E1070
 
 E1070-03
 
-15
+16
 
 Bundesversammlung:
 Sicherheitspolitische Kommissionen

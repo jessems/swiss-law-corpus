@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200101-de-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Archivierung
 152.11
 
 (Archivierungsverordnung, VBGA)
-vom 8. September 1999 (Stand am 1. Januar 2020)
+vom 8. September 1999 (Stand am 1. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Archivierungsgesetzes vom 26. Juni 19981
@@ -76,9 +76,7 @@ Nachvollziehbarkeit
 1 Die anbietepflichtigen Stellen sorgen für die Nachvollziehbarkeit und Nachweis-
 
 barkeit ihrer Geschäftstätigkeit in ihren Unterlagen. Sie treffen die organisatorischen, administrativen und technischen Massnahmen, die für die Bildung und Führung von archivfähigen Unterlagen erforderlich sind.
-2 Für die Bundesstellen nach Artikel 1 Absatz 1 Buchstaben b, c und e des Gesetzes
-gelten zudem die Weisungen vom 13. Juli 19992 des Eidgenössischen Departements
-des Innern über die Aktenführung.
+2 …2
 
 2. Kapitel: Sicherung der Unterlagen
 Art. 4
@@ -89,8 +87,8 @@ Eintritt der Anbietepflicht
 1 Unterlagen gelten als nicht mehr ständig benötigt und müssen deshalb dem Bun-
 
 desarchiv angeboten werden, wenn die anbietepflichtige Stelle keinen häufigen,
-regelmässigen Gebrauch mehr von ihnen macht, jedoch spätestens zehn Jahre nach
-dem letzten Aktenzuwachs.
+regelmässigen Gebrauch mehr von ihnen macht, jedoch spätestens fünf Jahre nach
+dem letzten Aktenzuwachs.3
 2 Die Frist nach Absatz 1 kann vom Bundesarchiv verlängert werden, wenn die
 anbietepflichtige Stelle begründet darlegen kann, dass sie die Unterlagen weiterhin
 benötigt.
@@ -121,10 +119,14 @@ bereits beim Anbieten anzugeben.
 in Weisungen.
 
 2
+3
 
 2
 
-BBl 1999 5428
+Aufgehoben durch Art. 20 Ziff. 2 der GEVER-Verordnung vom 3. April 2019, mit
+Wirkung seit 1. April 2020 (AS 2019 1311).
+Fassung gemäss Art. 20 Ziff. 2 der GEVER-Verordnung vom 3. April 2019, in Kraft seit
+1. April 2020 (AS 2019 1311).
 
 Archivierungsverordnung
 
@@ -162,7 +164,7 @@ selbstständig.
 2 Die weiteren Personen des öffentlichen oder privaten Rechts nach Artikel 1 Ab-
 
 satz 1 Buchstabe h des Gesetzes und nach Artikel 2 Absatz 3 der Verordnung, soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, das Bundesstrafgericht, das Bundesverwaltungsgericht sowie die Eidgenössischen Rekurs- und
-Schiedskommissionen nach Artikel 1 Absatz 1 Buchstabe d des Gesetzes (Anhang 1) teilen dem Bundesarchiv mit, ob sie ihre Unterlagen selbstständig archivieren wollen.3
+Schiedskommissionen nach Artikel 1 Absatz 1 Buchstabe d des Gesetzes (Anhang 1) teilen dem Bundesarchiv mit, ob sie ihre Unterlagen selbstständig archivieren wollen.4
 3 Das Bundesarchiv stimmt der selbstständigen Archivierung im Sinne von Absatz 2
 
 zu, wenn die Voraussetzungen nach Artikel 8 Absatz 1 gegeben sind.
@@ -182,7 +184,7 @@ Sicherstellung der einheitlichen Archivierungspraxis
 1 Selbstständig archivierende Stellen nach Artikel 1 Absatz 1 Buchstaben d, e und h
 des Gesetzes treffen mit dem Bundesarchiv eine Vereinbarung über die Bildung der
 
-3
+4
 
 Fassung gemäss Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
@@ -428,7 +430,7 @@ Schutzfrist nach Artikel 11 Absätze 1 und 2 des Gesetzes, wenn die Voraussetzun
 3 Die zuständige Behörde kann auf Antrag des Bundesarchivs die Einsichtnahme
 
 während der Schutzfrist bewilligen, wenn:
-a.4 keine gesetzlichen Vorschriften entgegenstehen; und
+a.5 keine gesetzlichen Vorschriften entgegenstehen; und
 b.
 
 keine überwiegenden schutzwürdigen öffentlichen oder privaten Interessen
@@ -457,7 +459,7 @@ hat.
 
 öffentlichung vorgelegt wird.
 
-4
+5
 
 AS 1999 2858
 
@@ -511,9 +513,9 @@ Verfahren bei Verweigerung der Einsichtnahme und Auskunft
 suchsteller oder der Gesuchstellerin das rechtliche Gehör zu gewähren. Auf Wunsch
 wird eine beschwerdefähige Verfügung erlassen.
 2 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom
-20. Dezember 19685 über das Verwaltungsverfahren. Vorbehalten bleibt das Verfahren nach Artikel 15 Absatz 1 des Gesetzes.
+20. Dezember 19686 über das Verwaltungsverfahren. Vorbehalten bleibt das Verfahren nach Artikel 15 Absatz 1 des Gesetzes.
 
-5
+6
 
 8
 
@@ -565,7 +567,7 @@ die gewerbliche Nutzung von Archivgut von selbstständig archivierenden
 Stellen ist die Zustimmung des Bundesarchivs erforderlich.
 
 6 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom
-20. Dezember 19686 über das Verwaltungsverfahren.
+20. Dezember 19687 über das Verwaltungsverfahren.
 
 Art. 25
 
@@ -576,7 +578,7 @@ Archivgut darf nicht veräussert werden, ausser wenn das Archivgut in zwei oder
 mehreren identischen Exemplaren vorhanden ist und die Kopien nicht mehr benötigt
 werden.
 
-6
+7
 
 SR 172.021
 
@@ -591,23 +593,23 @@ Art. 26
 
 Aufhebung bisherigen Rechts
 
-1 Das Reglement vom 15. Juli 19667 für das Bundesarchiv wird aufgehoben.
-2 Artikel 15 der Verordnung vom 14. Juni 19938 zum Bundesgesetz über den Datenschutz wird aufgehoben.
+1 Das Reglement vom 15. Juli 19668 für das Bundesarchiv wird aufgehoben.
+2 Artikel 15 der Verordnung vom 14. Juni 19939 zum Bundesgesetz über den Datenschutz wird aufgehoben.
 
 Art. 27
 
 Änderungen bisherigen Rechts
 
-…9
+…10
 Art. 28
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-7
 8
 9
+10
 
 10
 
@@ -619,7 +621,7 @@ Die Änderungen können unter AS 1999 2424 konsultiert werden.
 
 Archivierungsverordnung
 
-Anhang 110
+Anhang 111
 (Art. 2 Abs. 1)
 
 Liste der Bundesorgane
@@ -630,7 +632,7 @@ a.
 Verwaltungseinheiten der zentralen Bundesverwaltung:
 
 Nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199811.
+25. November 199812.
 
 b.
 
@@ -639,7 +641,7 @@ Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Die Bundeskanzlei
 –
 
-Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter12
+Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter13
 
 Eidgenössisches Departement für auswärtige Angelegenheiten
 –
@@ -666,16 +668,16 @@ Eidgenössische Finanzkontrolle
 
 –
 
-Eidgenössische Finanzmarktaufsicht13
+Eidgenössische Finanzmarktaufsicht14
 
-Eidgenössische Departement für Wirtschaft, Bildung und Forschung14
+Eidgenössische Departement für Wirtschaft, Bildung und Forschung15
 –
-10
-
 11
+
 12
 13
 14
+15
 
 Wettbewerbskommission
 Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003 (AS 2003 4525). Bereinigt
@@ -752,7 +754,7 @@ Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI)
 
 Archivierungsverordnung
 
-Anhang 215
+Anhang 216
 (Art. 2 Abs. 2)
 
 Liste der autonomen Anstalten und ähnlichen
@@ -808,7 +810,7 @@ Eidgenössisches Nuklearsicherheitsinspektorat
 
 b.
 
-15
+16
 
 Anbietepflichtige Stellen:
 –
@@ -832,7 +834,7 @@ Anhang Ziff. 3 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherhe
 
 Meinungs- und Informationsfreiheit
 
-Anhang 316
+Anhang 317
 (Art. 14 Abs. 5)
 
 Liste von Archivgut mit verlängerter Schutzfrist
@@ -900,7 +902,7 @@ E1030.9
 E1050.3B
 E1050.3C
 
-16
+17
 
 14
 
@@ -933,7 +935,7 @@ Geschäftsprüfungskommissionen (1995–)
 E1050.8
 
 Bundesversammlung:
-Militärkommissionen (1946–1991)17
+Militärkommissionen (1946–1991)18
 
 E1050.31-01A
 
@@ -995,7 +997,7 @@ E1070
 
 E1070-03
 
-17
+18
 
 Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Oktober 2003
 (SR 171.115), d. h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse

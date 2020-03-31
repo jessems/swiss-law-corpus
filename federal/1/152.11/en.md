@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200101-en-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20200401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20200401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 to the Federal Act on Archiving
 (Archiving Ordinance)
-of 8 September 1999 (Status as of 1 January 2020)
+of 8 September 1999 (Status as of 1 April 2020)
 
 The Swiss Federal Council,
 based on Article 24 of the Archiving Act of 26 June 19981 (ArchA),
@@ -81,10 +81,7 @@ Transparency
 that their activities can be verified and justified on the basis of those documents.
 They shall take the organisational, administrative and technical measures necessary
 for the production and management of documents fit for archiving.
-2 The directives of the Federal Department of Home Affairs on records management
-
-of 13 July 19992 apply to the federal bodies as per Art. 1 paragraph 1 letters b, c and
-e of the Act.
+2 ...2
 
 Chapter 2
 
@@ -100,11 +97,11 @@ Archives
 
 offered to the Federal Archives when the body bound to make such offer is no
 longer using them frequently and regularly. Such offer shall be made no later than
-ten years after the last addition to the records.
-
+five years after the last addition to the records.3
 2 The Federal Archives may extend the term of paragraph 1 if the body required to
 
 offer its documents can submit justification that it still needs them.
+
 3 Special categories of documents shall be offered and, where applicable, transferred
 
 immediately after drafting or signature. State Treaties shall be offered through the
@@ -119,20 +116,24 @@ Methods of obligatory offering and transfer of documents
 
 the documents are prepared so that they can be assessed for archival value and,
 where applicable, archived without extra expense.
+
 2 The body required to offer its documents to the Federal Archives shall suggest
 
 which documents are of archival value from a legal and administrative point of
 view.
-
 3 Requirements for special retention periods under Article 12 of the Act shall be
 
 indicated at the time of offering.
 
 2
+3
 
 2
 
-BBl 1999 5428
+Repealed by Art. 20 No 2 of the GEVER Ordinance of 3 April 2019, with effect from
+1 April 2020 (AS 2019 1311).
+Amended by Art. 20 No 2 of the GEVER Ordinance of 3 April 2019, in force since
+1 April 2020 (AS 2019 1311).
 
 Archiving Ordinance
 
@@ -174,7 +175,7 @@ federal institutions designated in Annex 2 shall archive their documents indepen
 
 Act and Article 2 paragraph 3 of the Ordinance who fulfil enforcement tasks assigned to them by the Confederation, the Federal Criminal Court; Federal Administrative Court and the Federal Appeal and Arbitration Commissions as per Art. 1
 paragraph 1 letter d of the Act (Annex 1) shall inform the Federal Archives whether
-they wish to archive their documents independently.3
+they wish to archive their documents independently.4
 3 The Federal Archives shall agree to independent archiving in the terms of para-
 
 graph 2 if the conditions of Article 8 paragraph 1 are met.
@@ -189,7 +190,7 @@ Archives may charge them the costs of such archiving.
 within their sphere of competence, ensure that their activities can be verified and
 justified on the basis of their documents.
 
-3
+4
 
 Amended by No IV 2 of the O of 22 Aug. 2007 on the Formal Revision of Federal
 Legislation, in force since 1 Aug. 2008 (AS 2007 4477, 2008 3452).
@@ -444,7 +445,7 @@ paragraph 1 are met.
 3 The competent authority may allow consultation during the retention period at the
 
 request of the Federal Archives if:
-a.4 there are no statutory provisions that prevent it; and
+a.5 there are no statutory provisions that prevent it; and
 b.
 
 there are no overriding and legitimate opposing public or private interests; or
@@ -474,7 +475,7 @@ the file that he or she is aware of the requirements and conditions.
 
 publication.
 
-4
+5
 
 AS 1999 2858
 
@@ -532,7 +533,7 @@ Procedure on refusal of consultation and information
 tially accept and application. An appealable ruling shall be issued on request.
 2 The procedure is governed by the provisions of the Administrative Procedure Act
 
-of 20 December 19685. The procedure under Article 15 paragraph 1 of the Act is
+of 20 December 19686. The procedure under Article 15 paragraph 1 of the Act is
 reserved.
 
 Chapter 4
@@ -547,7 +548,7 @@ Commercial use of archive records by the Federal Archives
 The Federal Archives may use archive records for commercial purposes if this does
 not impede the sovereign business of state, if third parties are not thereby wrongfully
 
-5
+6
 
 8
 
@@ -593,7 +594,7 @@ Federal Archives may waive the right to compensation.
 records of independent archiving bodies.
 6 The procedure is governed by the provisions of the Administrative Procedure Act
 
-of 20 December 19686.
+of 20 December 19687.
 Art. 25
 
 Exemption from the prohibition of transfer of ownership of archive
@@ -611,13 +612,13 @@ Art. 26
 
 Repeal of current legislation
 
-1 The Federal Archives Regulations of 15 July 19667 shall be repealed.
-2 Article 15 of the Ordinance of 14 June 19938 to the Federal Act on Data Protection
+1 The Federal Archives Regulations of 15 July 19668 shall be repealed.
+2 Article 15 of the Ordinance of 14 June 19939 to the Federal Act on Data Protection
 shall be repealed.
 
-6
 7
 8
+9
 
 SR 172.021
 [AS 1966 942, 1973 1591]
@@ -632,14 +633,14 @@ Freedom of Speech and Information
 
 Amendment of current legislation
 
-…9
+...10
 Art. 28
 
 Commencement
 
 This Ordinance comes into force on 1 October 1999.
 
-9
+10
 
 10
 
@@ -649,7 +650,7 @@ The amendments may be consulted under AS 1999 2424.
 
 Archiving Ordinance
 
-Annex 110
+Annex 111
 (Art. 2 para. 1)
 
 List of Federal Bodies
@@ -657,13 +658,13 @@ List of Federal Bodies
 
 a. Administrative units of the central Federal Administration
 In accordance with the Annex to the Government and Administration Organisation
-Ordinance of 25 November 199811.
+Ordinance of 25 November 199812.
 
 b. Administrative units of the decentralised Federal Administration
 The Federal Chancellery
 –
 
-Federal Data Protection and Information Commissioner12
+Federal Data Protection and Information Commissioner13
 
 Federal Department of Foreign Affairs
 –
@@ -690,17 +691,17 @@ Swiss Federal Audit Office
 
 –
 
-Swiss Financial Market Supervisory Authority13
+Swiss Financial Market Supervisory Authority14
 
-Federal Department of Economic Affairs, Education and Research14
+Federal Department of Economic Affairs, Education and Research15
 –
 
-10
-
 11
+
 12
 13
 14
+15
 
 Competition Commission
 
@@ -770,7 +771,7 @@ Independent Complaints Authority for Radio and Television (ICA)
 
 Archiving Ordinance
 
-Annex 215
+Annex 216
 (Art. 2 para. 2)
 
 List of Autonomous Institutions and similar Institutions of
@@ -824,7 +825,7 @@ Swiss Federal Nuclear Safety Inspectorate
 
 b. Institutions required to offer their records for archiving
 
-15
+16
 
 –
 
@@ -848,7 +849,7 @@ of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate (AS 20
 
 Freedom of Speech and Information
 
-Annex 316
+Annex 317
 (Art. 14 para. 5)
 
 List of Archive Records with Extended Retention Periods
@@ -867,7 +868,7 @@ Official Compilation.
 The current list is not translated. For further information, please consult the
 list in the Swiss language versions of the ArchO.
 
-16
+17
 
 14
 
