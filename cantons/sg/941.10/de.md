@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.10"
 title: "Kantonsratsbeschluss über die Zahl der Richter"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/185229/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über die Zahl der Richter*
-vom 27. November 1990 (Stand 1. Juli 2018)
+vom 27. November 1990 (Stand 1. April 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 14. August 19901 Kenntnis genommen und
@@ -53,11 +53,11 @@ Höchstzahl
 
 16
 12
-16
+18*
 
 20
 16
-20
+22*
 
 Art. 2*
 
@@ -136,6 +136,10 @@ Bestimmung
 Erlass
 Erlasstitel
 Art. 1
+Art. 1, Abs. 1, Tabelle,
+"Wil" / "Mindestzahl"
+Art. 1, Abs. 1, Tabelle,
+"Wil" / "Höchstzahl"
 Art. 2
 Art. 3
 Art. 3, Abs. 1, b)
@@ -148,6 +152,34 @@ Art. 5, Abs. 1, b)
 Grunderlass
 geändert
 geändert
+geändert
+
+nGS-Fundstelle
+26–28
+39–50
+44–54
+2020-007
+
+Erlassdatum
+27.11.1990
+17.02.2004
+01.06.2008
+19.02.2020
+
+Vollzugsbeginn
+01.07.1990
+keine Angabe
+keine Angabe
+01.04.2020
+
+geändert
+
+2020-007
+
+19.02.2020
+
+01.04.2020
+
 aufgehoben
 geändert
 geändert
@@ -156,10 +188,6 @@ geändert
 geändert
 geändert
 
-nGS-Fundstelle
-26–28
-39–50
-44–54
 38–55
 40–46
 2018-039
@@ -168,10 +196,6 @@ nGS-Fundstelle
 2017-027
 2017-027
 
-Erlassdatum
-27.11.1990
-17.02.2004
-01.06.2008
 25.09.2002
 25.04.2005
 28.11.2017
@@ -180,10 +204,6 @@ Erlassdatum
 20.09.2016
 20.09.2016
 
-Vollzugsbeginn
-01.07.1990
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 01.07.2018
@@ -203,6 +223,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 26–28
@@ -215,6 +236,11 @@ nGS-Fundstelle
 2017-027
 2018-039
 2018-039
+2020-007
+
+geändert
+
+2020-007
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -228,6 +254,7 @@ Erlassdatum
 20.09.2016
 28.11.2017
 28.11.2017
+19.02.2020
 
 Vollzugsbeginn
 01.07.1990
@@ -240,6 +267,11 @@ keine Angabe
 01.06.2017
 01.07.2018
 01.07.2018
+01.04.2020
+
+19.02.2020
+
+01.04.2020
 
 Bestimmung
 Erlass
@@ -252,5 +284,9 @@ Art. 5, Abs. 1, a)
 Art. 5, Abs. 1, b)
 Art. 3, Abs. 1, b)
 Art. 4, Abs. 1
+Art. 1, Abs. 1, Tabelle,
+"Wil" / "Mindestzahl"
+Art. 1, Abs. 1, Tabelle,
+"Wil" / "Höchstzahl"
 
 3
