@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/59050/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur les constructions (RELConstr.)
 
 Etat au
-1er mai 2019
+1er avril 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -66,7 +66,7 @@ commerciaux dans le cadre du dépôt de la demande de permis de construire
 afin d'accélérer leur traitement.
 RLN XII 334
 1) RSN 720.0
-2) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+2) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 3) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 4) Teneur selon A du 21 janvier 2004 (FO 2004 N° 7) et A du 12 novembre 2014 (FO 2014 N°
 46) avec effet au 1er décembre 2014
@@ -372,7 +372,7 @@ minime importance, qui ne sont pas dispensés de la procédure de permis
 6
 
 RS 700.1
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014 et
 modifié par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
 
 720.1
@@ -481,7 +481,7 @@ j) le service de l'aménagement du territoire pour les projets qui modifient les
 
 8
 
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014,
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014,
 modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 6 mai 2019
 (FO 2019 N° 19) avec effet au 1er mai 2019
 
@@ -547,7 +547,7 @@ d'assainissement et un plan de gestion des déchets.
 19)
 
 Teneur selon A du 2 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Abrogé par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 21) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 22) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 23) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
@@ -630,7 +630,7 @@ doivent être adaptables aux personnes handicapées physiques et sensorielles.
 10
 
 Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 720.1
 Adaptabilité
@@ -1045,10 +1045,10 @@ construire (SATAC).
 
 31)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 33) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-34) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+34) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 32)
 
 15
@@ -1180,7 +1180,7 @@ l'intermédiaire du SATAC.
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et modifié par A du 12 novembre 2014 (FO
 2014 N° 46) avec effet au 1er décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
 37) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-38) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+38) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 
 17
 
@@ -1319,7 +1319,7 @@ Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
 42) Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
 43) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-44) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+44) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 41)
 
 19
@@ -1392,7 +1392,7 @@ jusqu'à l'expiration du délai d'opposition.
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
 du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
-46) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+46) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 47) Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
 N° 46) avec effet au 1er décembre 2014
 48) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
@@ -1472,7 +1472,7 @@ Abrogé.
 49)
 50)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 21
@@ -1539,7 +1539,7 @@ Art. 5853)
 1Le service est chargé de:
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 53) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 52)
 
@@ -1614,10 +1614,10 @@ simplifiée
 54)
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 56) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 57) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-58) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+58) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 55)
 
 23
@@ -1688,10 +1688,10 @@ a) renseigner le requérant sur la procédure à suivre;
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-61) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+61) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 62) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 63) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 60)
 
 24
@@ -1759,7 +1759,7 @@ aux articles 57, alinéa 1, lettre a, et 58 du présent règlement.
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-67) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+67) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 68) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 66)
 
@@ -1839,13 +1839,13 @@ coordination suffisante et exerce les tâches prévues aux articles 65, 66, alin
 69)
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 71) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-73) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+73) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 74) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 75) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-76) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+76) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 70)
 
 26
@@ -1918,7 +1918,7 @@ service:
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 RSN 844.10
-79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 78)
 
 27
@@ -1955,9 +1955,8 @@ montant de 100 à 5.000 francs à charge du requérant.
 Les démarches effectuées par le département et les services afin d’obtenir du
 requérant le dépôt d’une demande de permis de construire ou l’exécution
 d’une décision de remise en état des lieux ne sont pas soumises au maximum
-de 5.000 francs et font l’objet d’un émolument calculé selon le temps consacré,
-aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
-ponts et chaussées pour l'année en cours.
+de 5’000 francs et font l’objet d’un émolument calculé selon le temps consacré,
+conformément à l’arrêté relatif au tarif horaire des émoluments.
 2
 
 Service
@@ -1979,16 +1978,17 @@ montant maximum de 25.000 francs calculé à raison d'une taxe de base de
 Le préavis de synthèse qui intervient sur un deuxième dossier identique après
 la péremption du permis de construire, le retrait du dossier ou un préavis
 négatif, fait l'objet d’un émolument à charge de la commune d'un montant
-
+maximum de 25.000 francs calculé à raison d'une taxe de base de 120 francs
+par dossier plus 2,5‰ du prix de la construction divisé par deux.
 80)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
 avec effet au 1er décembre 2014
 81) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 82) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-83) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
-avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au
-1er janvier 2018
+83) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A
+du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020
+(FO 2020 N° 14) avec effet au 1er avril 2020
 84) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014
 N° 46) avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec
 effet au 1er janvier 2018
@@ -1996,8 +1996,6 @@ effet au 1er janvier 2018
 28
 
 720.1
-maximum de 25.000 francs calculé à raison d'une taxe de base de 120 francs
-par dossier plus 2,5‰ du prix de la construction divisé par deux.
 La commune peut reporter l’émolument sur le maître de l'ouvrage.
 
 4
@@ -2007,8 +2005,8 @@ préconsultation
 
 Art. 91a85) 1Le préavis du service, sollicité par un requérant, avant une
 demande de sanction préalable ou définitive, fait l'objet d'un émolument
-calculé selon le temps consacré, aux 80% du tarif "honoraires des bureaux
-d'études" prévu par le service des ponts et chaussées pour l'année en cours.
+calculé selon le temps consacré, conformément à l’arrêté relatif au tarif horaire
+des émoluments.
 2
 
 L’émolument est à charge du requérant.
@@ -2023,10 +2021,10 @@ préavis négatif
 
 Art. 91b86) 1En cas de retrait de la demande ou de préavis négatif du service
 avant la mise à l'enquête publique et la mise en circulation du dossier,
-l’émolument à charge de la commune est d'un montant maximum de 50.000
-francs calculé à raison d'une taxe de base de 120 francs par dossier plus une
-taxe en fonction du temps consacré, aux 80% du tarif "honoraires des bureaux
-d'études" prévu par le service des ponts et chaussées pour l'année en cours.
+l’émolument à charge de la commune est d'un montant maximum de 50’000
+francs, calculé à raison d'une taxe de base de 120 francs par dossier plus une
+taxe en fonction du temps consacré, conformément à l’arrêté relatif au tarif
+horaire des émoluments.
 2
 
 En cas de retrait de la demande ou de préavis négatif du service après la
@@ -2076,16 +2074,18 @@ Voies de droit
 
 Art. 91d89) Toute décision prise en application des articles 91 et suivants du
 présent règlement est susceptible d'un recours auprès du Conseil d'Etat, puis
+
 85)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011, A du
-12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014 et A du 22 novembre
-2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-86) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014, A
+du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020
+(FO 2020 N° 14) avec effet au 1er avril 2020
+86) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014,
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du
+1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020
 87) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-88) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+88) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014 et
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
 89) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 29
