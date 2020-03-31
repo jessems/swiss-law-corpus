@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.21"
 title: "Verordnung über die Subventionen der Gebäudeversicherung an den Brandschutz"
 lang: "de"
-version: "2018-04-01"
-source: "https://zh.odat.ch/cc/861.21-100.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/861.21-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,9 +42,9 @@ Die GVZ trägt die Kosten für die Ausbildung der kommunalen Brandschutzbeauftra
 
 ## 1. Feuerwehrwesen
 
-###### § 4[^6] Subventionsempfänger und -ansätze
+###### § 4 Subventionsempfänger und -ansätze
 
-<sup>1</sup> Die GVZ gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
+<sup>1</sup> Die GVZ kann den Gemeinden und Betrieben an die anrechenbaren Kosten Subventionen von 50% für Pflichtfahrzeuge und -material gewähren.[^6]
 
 <sup>2</sup> Sie setzt die weiteren Bedingungen der Subventionsleistung fest.[^1]
 
@@ -117,7 +117,7 @@ Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. Ap
 [^3]: LS 861.1.
 [^4]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
 [^5]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 147; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
-[^6]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^6]: Fassung gemäss RRB vom 13. Dezember 2017 (OS 73, 148; ABl 2017-12-22). In Kraft seit 1. April 2020.
 [^7]: Aufgehoben durch RRB vom 13. Dezember 2017 (OS 73, 148; ABl 2017-12-22). In Kraft seit 1. April 2018.
 [^8]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
 [^9]: Aufgehoben durch RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
@@ -127,3 +127,4 @@ Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. Ap
 [^13]: LS 132.2.
 [^14]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
 [^15]: Fassung gemäss RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
+[^16]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
